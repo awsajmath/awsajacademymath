@@ -17,7 +17,7 @@ L = dict(
     title="Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
     ican="I can explain that a digit is worth 10 times as much as it is in the place to its right.",
     ccss="5.NBT.A.1",
-    wrm="Custom CCSS lesson · batch 5 · #1",
+    wrm="Custom CCSS lesson · #49",
     student_intro="In this lesson we will compare the value of the same digit in two places.",
     warm4=[
         dict(q='<p class="big">6 × 9 =</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),

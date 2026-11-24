@@ -1,4 +1,4 @@
-"""G4 · Points, lines, line segments and rays. Custom CCSS lesson #29 (4.G.A.1, first part).
+"""G4 · Points, lines, line segments and rays. Custom CCSS lesson #43 (4.G.A.1, first part).
 No White Rose step exists. Sources: the CCSS standard 4.G.A.1 (draw points, lines, line segments and rays; identify
 them in two-dimensional figures; angles and parallel and perpendicular lines come in the next lessons) and its Essential
 Element M.EE.4.G.1 (recognize parallel lines and intersecting lines) for the Tier 2 notes. Pictures: our own drawings:
@@ -53,7 +53,7 @@ L = dict(
     title="Points, lines, line segments and rays",
     ican="I can draw and name points, lines, line segments and rays.",
     ccss="4.G.A.1",
-    wrm="Custom CCSS lesson · #29",
+    wrm="Custom CCSS lesson · #43",
     student_intro="In this lesson we will draw and name points, lines, line segments and rays.",
     warm4=[
         dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),

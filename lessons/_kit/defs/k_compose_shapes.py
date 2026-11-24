@@ -1,5 +1,5 @@
 """Kindergarten · Compose shapes from smaller shapes.
-Custom CCSS lesson #60 (K.G.B.6: compose simple shapes to form larger shapes, e.g. "Can you join these two
+Custom CCSS lesson #4 (K.G.B.6: compose simple shapes to form larger shapes, e.g. "Can you join these two
 triangles with full sides touching to make a rectangle?"). No White Rose step exists. The site lists no Essential
 Element for K.G.B.6, so the Tier 2 access notes use real pattern blocks or paper shapes to join before the pictures.
 Pictures are our own: piece + piece = shape, shapes with their pieces shown dashed, outlines to split with a line."""
@@ -49,7 +49,7 @@ L = dict(
     title="Compose shapes from smaller shapes",
     ican="I can join small shapes to make a larger shape.",
     ccss="K.G.B.6",
-    wrm="Custom CCSS lesson · #60",
+    wrm="Custom CCSS lesson · #4",
     warm_domains=["Subtract", "Compare", "Length", "Place value"],
     warm4=W4, warm=WARM,
     prereq=[

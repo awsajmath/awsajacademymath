@@ -34,7 +34,7 @@ L = dict(
     title="Customary length and weight - inches, feet, yards, ounces and pounds",
     ican="I can convert feet to inches, yards to feet and pounds to ounces. I can record them in a table.",
     ccss="4.MD.A.1",
-    wrm="Custom CCSS lesson · batch 5 · #7",
+    wrm="Custom CCSS lesson · #47",
     student_intro="In this lesson we will convert big units to small units. We will use inches, feet, yards, ounces and pounds.",
     warm4=[
         dict(q='<p class="big">9 × 4 =</p>', a="36", slide="9 × 4 = ___", strand="Multiply", when="fluency", calc=True),

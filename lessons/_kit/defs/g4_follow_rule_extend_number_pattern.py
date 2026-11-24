@@ -1,4 +1,4 @@
-"""G4 · Follow a given rule to extend a number pattern (custom CCSS lesson #21, 4.OA.C.5).
+"""G4 · Follow a given rule to extend a number pattern (custom CCSS lesson #35, 4.OA.C.5).
 No White Rose step teaches this. Sources: CCSS 4.OA.C.5 and its Essential Element M.EE.4.OA.5 ("Use repeating
 patterns to make predictions": predict the next number on a number line with "add 2"), and the MW4K sheets the site
 lists (Patterns 03 "Showing pattern" hops on a number line, Patterns 05 growing and shrinking number series),
@@ -18,7 +18,7 @@ L = dict(
     title="Follow a given rule to extend a number pattern",
     ican="I can follow a rule to find the next numbers in a pattern.",
     ccss="4.OA.C.5",
-    wrm="Custom CCSS lesson · #21",
+    wrm="Custom CCSS lesson · #35",
     warm_domains=["Place value", "Fractions", "Measure", "Time"],
     warm=[
         dict(low=dict(q=f'The value of the 7 in 5,742 is<p class="big">{SBOX}</p>', a="700", slide="The value of the 7 in 5,742 is ___"),

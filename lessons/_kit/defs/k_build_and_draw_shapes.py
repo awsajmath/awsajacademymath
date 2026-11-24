@@ -1,5 +1,5 @@
 """Kindergarten · Build and draw shapes.
-Custom CCSS lesson #59 (K.G.B.5: model shapes in the world by building shapes from components, e.g. sticks and clay
+Custom CCSS lesson #3 (K.G.B.5: model shapes in the world by building shapes from components, e.g. sticks and clay
 balls, and drawing shapes). No White Rose step exists. The site lists no Essential Element for K.G.B.5, so the
 Tier 2 access notes use concrete building (real straws and play dough) and tracing before free drawing.
 Pictures are our own: shapes built from sticks with clay balls at the corners, piles of sticks and balls, dot paper."""
@@ -36,7 +36,7 @@ L = dict(
     title="Build and draw shapes",
     ican="I can build shapes with sticks and clay, and draw shapes.",
     ccss="K.G.B.5",
-    wrm="Custom CCSS lesson · #59",
+    wrm="Custom CCSS lesson · #3",
     warm_domains=["Add", "Length", "Counting", "Place value"],
     warm4=W4, warm=WARM,
     prereq=[

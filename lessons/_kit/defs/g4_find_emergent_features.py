@@ -1,4 +1,4 @@
-"""G4 · Find emergent features (e.g., units digit cycle) (custom CCSS lesson #20, 4.OA.C.5).
+"""G4 · Find emergent features (e.g., units digit cycle) (custom CCSS lesson #36, 4.OA.C.5).
 No White Rose step teaches this. Sources: CCSS 4.OA.C.5 ("identify apparent features of the pattern that were not
 explicit in the rule itself", e.g. "add 3" from 1 alternates odd and even) and its Essential Element M.EE.4.OA.5
 ("use repeating patterns to make predictions"), with the MW4K growing-pattern series the site lists for it, reworded
@@ -27,7 +27,7 @@ L = dict(
     title="Find emergent features (e.g., units digit cycle)",
     ican="I can spot features of a pattern that the rule does not say.",
     ccss="4.OA.C.5",
-    wrm="Custom CCSS lesson · #20",
+    wrm="Custom CCSS lesson · #36",
     warm_domains=["Fractions", "Money", "Shapes", "Measure"],
     warm=[
         dict(low=dict(q=f'8 equal slices. 3 are eaten. What fraction is eaten?<p class="big">{SBOX}</p>', a="3/8", slide="8 equal slices. 3 are eaten. What fraction is eaten? ___"),

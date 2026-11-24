@@ -22,7 +22,7 @@ L = dict(
     title="Multiplication as scaling",
     ican="I can tell if a product is greater or less than a factor without multiplying.",
     ccss="5.NF.B.5, 5.NF.B.5.A, 5.NF.B.5.B",
-    wrm="Custom CCSS lesson · batch 5 · #3",
+    wrm="Custom CCSS lesson · #58",
     student_intro="In this lesson we will see how multiplying makes a number greater or less.",
     warm4=[
         dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),

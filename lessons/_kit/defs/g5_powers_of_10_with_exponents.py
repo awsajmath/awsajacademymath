@@ -1,4 +1,4 @@
-"""G5 · Multiply and divide decimals by powers of 10 written with exponents (custom CCSS lesson #33, 5.NBT.A.2).
+"""G5 · Multiply and divide decimals by powers of 10 written with exponents (custom CCSS lesson #51, 5.NBT.A.2).
 No White Rose step exists. Written from the standard (explain patterns in the number of zeros of the product
 and in the placement of the decimal point when multiplying or dividing by a power of 10; use whole-number
 exponents to denote powers of 10), its Essential Element, and the idea of the MW4K sheets the site lists
@@ -21,7 +21,7 @@ L = dict(
     title="Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
     ican="I can multiply and divide by 10¹, 10² and 10³ and explain the pattern: the exponent tells how many places the digits move.",
     ccss="5.NBT.A.2",
-    wrm="Custom CCSS lesson · #33",
+    wrm="Custom CCSS lesson · #51",
     warm_domains=["Fractions", "Data", "Time", "Measurement"],
     warm=[
         dict(low=dict(q=f'Write as a mixed number.<p class="big">7/4 = {BOX}</p>', a="1¾", slide="Write as a mixed number: 7/4 = ___"),

@@ -25,7 +25,7 @@ L = dict(
     title="Classify two-dimensional figures in a hierarchy",
     ican="I can sort quadrilaterals by their properties and use the family tree.",
     ccss="5.G.B.3, 5.G.B.4",
-    wrm="Custom CCSS lesson · Awsaj supplement (W29)",
+    wrm="Custom CCSS lesson · #64",
     student_intro="In this lesson we will sort quadrilaterals by their sides and angles. We will see that one shape can have many names.",
     warm4=[
         dict(q=f'<p class="big">6 × 9 = {SBOX}</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),

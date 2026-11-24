@@ -1071,5 +1071,10 @@
     fractionlines: ['📏 Compare fraction lines', c => open('p-fractionlines', 'Compare fraction lines: tap or drag to line up', c, fractionlines, 90, 60)],
   });
   // for testing and for lessons that want to call a tool directly
-  window.AwsajTools = { open, num, fmt, keys: Object.keys(X) };
+  window.AwsajTools = { open, num, fmt, keys: Object.keys(X), frame, btn, fields, fld, svgXY, svgOpen, esc, T, R, fitSize, INK, GREEN, ORANGE };
+  // more tools (tools2.js: fingers, dice, dot cards, ruler, pattern blocks, ...): loaded right here, before player.js reads the tool list
+  if (!window.AwsajTools2 && document.readyState === 'loading') {
+    const me = document.currentScript && document.currentScript.src;
+    if (me) document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, 'tools2.js') + '"><\/script>');
+  }
 })();

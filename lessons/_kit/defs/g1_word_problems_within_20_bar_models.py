@@ -1,5 +1,5 @@
 """Grade 1 · Solve one-step word problems within 20 using bar models.
-Custom CCSS lesson #2 (1.OA.A.1: use addition and subtraction within 20 to solve word problems: adding to, taking from,
+Custom CCSS lesson #5 (1.OA.A.1: use addition and subtraction within 20 to solve word problems: adding to, taking from,
 putting together, taking apart and comparing, with unknowns in all positions, using objects, drawings and equations
 with a symbol for the unknown). No White Rose step exists.
 Sources: the CCSS standard and its Essential Element from the site data, EE.1.OA.1 (represent addition and subtraction
@@ -41,7 +41,7 @@ L = dict(
     title="Solve one-step word problems within 20 using bar models",
     ican="I can draw a bar model to solve a word problem within 20.",
     ccss="1.OA.A.1",
-    wrm="Custom CCSS lesson · #2",
+    wrm="Custom CCSS lesson · #5",
     warm_domains=["Add", "Place value", "Shape", "Add three numbers"],
     warm4=W4, warm=WARM,
     prereq=[

@@ -1,4 +1,4 @@
-"""G4 · Multiplicative comparison: times as many (custom CCSS lesson #23, 4.OA.A.1).
+"""G4 · Multiplicative comparison: times as many (custom CCSS lesson #38, 4.OA.A.1).
 No White Rose step exists. Written for SPED/ELL from the standard and its Essential Element.
 Key model: comparison bar models (one bar of 1 cell, the other n cells of the same size). Money is in dollars."""
 import svg
@@ -17,7 +17,7 @@ L = dict(
     title="Multiplicative comparison: times as many",
     ican="I can say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
     ccss="4.OA.A.1",
-    wrm="Custom CCSS lesson · #23",
+    wrm="Custom CCSS lesson · #38",
     warm_domains=["Fractions", "Add", "Place value", "Money"],
     warm=[
         dict(low=dict(q=f'A ribbon is cut into 6 equal parts. What fraction is 1 part?<p class="big">{SBOX}</p>', a="1/6", slide="A ribbon is cut into 6 equal parts. What fraction is 1 part? ___"),

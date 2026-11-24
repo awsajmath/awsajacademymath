@@ -65,7 +65,7 @@ L = dict(
     title="Fraction line plots",
     ican="I can make a line plot with fractions and use it to solve problems.",
     ccss="5.MD.B.2",
-    wrm="Custom CCSS lesson · Awsaj supplement (W25)",
+    wrm="Custom CCSS lesson · #63",
     student_intro="In this lesson we will make line plots with fractions. We will use them to answer questions.",
     warm4=[
         dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),

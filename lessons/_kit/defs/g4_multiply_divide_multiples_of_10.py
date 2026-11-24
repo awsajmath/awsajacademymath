@@ -1,4 +1,4 @@
-"""G4 · Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30). Custom CCSS lesson #27
+"""G4 · Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30). Custom CCSS lesson #34
 (4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6). No White Rose step exists. Sources: the CCSS standards (place value understanding to
 multiply and divide; 4.NBT.A.1 example 700 ÷ 70 = 10) and the Essential Elements M.EE.4.OA.4 (show one way to find a
 product) and M.EE.5.NBT.6 (division as fair and equal shares) for the Tier 2 access notes. Method: the basic fact, then
@@ -17,7 +17,7 @@ L = dict(
     title="Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
     ican="I can use a basic fact to multiply and divide multiples of 10.",
     ccss="4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6",
-    wrm="Custom CCSS lesson · #27",
+    wrm="Custom CCSS lesson · #34",
     student_intro="In this lesson we will use basic facts to multiply and divide multiples of 10.",
     warm4=[
         dict(q='<p class="big">56 ÷ 8 =</p>', a="7", slide="56 ÷ 8 = ___", strand="Divide", when="fluency", calc=True),

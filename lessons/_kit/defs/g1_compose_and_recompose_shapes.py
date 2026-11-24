@@ -1,5 +1,5 @@
 """Grade 1 · Compose and recompose shapes.
-Custom CCSS lesson #33 (1.G.A.2: compose two-dimensional shapes (rectangles, squares, trapezoids, triangles,
+Custom CCSS lesson #7 (1.G.A.2: compose two-dimensional shapes (rectangles, squares, trapezoids, triangles,
 half-circles and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, cones, cylinders) to
 create a composite shape, and compose new shapes from the composite shape). No White Rose step exists.
 Sources: the CCSS standard and its Essential Element from the site data, EE.1.G.2 (sort shapes of the same size and
@@ -56,7 +56,7 @@ L = dict(
     title="Compose and recompose shapes",
     ican="I can join shapes to make a new shape, and join those to make another shape.",
     ccss="1.G.A.2",
-    wrm="Custom CCSS lesson · #33",
+    wrm="Custom CCSS lesson · #7",
     warm_domains=["Add facts", "Counting", "Place value", "Add 2-digit numbers"],
     warm4=W4, warm=WARM,
     prereq=[

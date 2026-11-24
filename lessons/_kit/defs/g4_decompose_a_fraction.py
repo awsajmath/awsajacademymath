@@ -1,4 +1,4 @@
-"""G4 · Decompose a fraction into a sum of fractions (equations and drawings). Custom CCSS lesson #29 · 4.NF.B.3.b.
+"""G4 · Decompose a fraction into a sum of fractions (equations and drawings). Custom CCSS lesson #41 · 4.NF.B.3.b.
 No White Rose step exists. Sources: the CCSS standard 4.NF.B.3.b (decompose a fraction into a sum of fractions with the
 same denominator in more than one way, record each by an equation, justify with a visual fraction model:
 3/8 = 1/8 + 1/8 + 1/8; 3/8 = 1/8 + 2/8; 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8); the DLM Essential Elements nearest to
@@ -47,7 +47,7 @@ L = dict(
     title="Decompose a fraction into a sum of fractions (equations and drawings)",
     ican="I can break a fraction into parts and write it as an addition.",
     ccss="4.NF.B.3.b",
-    wrm="Custom CCSS lesson · #29",
+    wrm="Custom CCSS lesson · #41",
     warm_domains=["Place value", "Multiply and divide", "Measure", "Money"],
     warm=[
         dict(low=dict(q=f'6 thousands, 4 hundreds and 9 ones =<p class="big">{SBOX}</p>', a="6,409", slide="6 thousands, 4 hundreds and 9 ones = ___"),

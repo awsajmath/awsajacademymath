@@ -29,7 +29,7 @@ L = dict(
     title="Divide by a decimal",
     ican="I can divide by a decimal by asking “how many groups?” and by making the divisor a whole number.",
     ccss="5.NBT.B.7",
-    wrm="Custom CCSS lesson · #14",
+    wrm="Custom CCSS lesson · #53",
     warm_domains=["Fractions", "Measurement", "Time", "Geometry"],
     warm=[
         dict(low=dict(q=f'<p class="big">⅖ + ⅕ = {BOX}</p>', a="⅗", slide="⅖ + ⅕ = ___"),

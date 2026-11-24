@@ -1,4 +1,4 @@
-"""G5 · Form ordered pairs from corresponding terms (custom CCSS lesson #30, 5.OA.B.3).
+"""G5 · Form ordered pairs from corresponding terms (custom CCSS lesson #57, 5.OA.B.3).
 No White Rose step exists. Sources: CCSS 5.OA.B.3 (form ordered pairs of corresponding terms from two patterns and
 graph them on a coordinate plane; its "Add 3" and "Add 6" example), the Essential Element M.EE.5.OA.3 (identify and
 extend numerical patterns) for the SPED access notes, and the MW4K sheets the site lists (Coordinate Plane 02
@@ -34,7 +34,7 @@ L = dict(
     title="Form ordered pairs from corresponding terms",
     ican="I can make ordered pairs from two patterns and plot them on a coordinate grid.",
     ccss="5.OA.B.3",
-    wrm="Custom CCSS lesson · #30",
+    wrm="Custom CCSS lesson · #57",
     warm_domains=["Number", "Add", "Fractions", "Measurement"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 1,000.<p class="big">6,498 → {BOX}</p>', a="6,000", slide="Round 6,498 to the nearest 1,000."),

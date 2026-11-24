@@ -15,7 +15,7 @@ L = dict(
     title="Multiply decimals by decimals",
     ican="I can multiply decimals using a hundredths grid and a whole-number fact: tenths × tenths = hundredths.",
     ccss="5.NBT.B.7",
-    wrm="Custom CCSS lesson · #15",
+    wrm="Custom CCSS lesson · #52",
     warm_domains=["Fractions", "Measurement", "Geometry", "Time"],
     warm=[
         dict(low=dict(q=f'<p class="big">¾ = {BOX} eighths</p>', a="6", slide="¾ = ___ eighths"),

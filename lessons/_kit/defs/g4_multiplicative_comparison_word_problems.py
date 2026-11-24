@@ -1,5 +1,5 @@
 """G4 · Multiplicative comparison word problems: how many times as many? (unknown multiplier)
-(custom CCSS lesson #22, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
+(custom CCSS lesson #39, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
 Essential Element. Key model: comparison bar models; the unknown is ringed in orange. Additive comparison (how many
 more?) is drawn as the extra part of the long bar, so students can tell the two apart. Money is in dollars."""
 from lessons import SBOX, lines, yes_no, choices, _gd
@@ -38,7 +38,7 @@ L = dict(
     title="Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
     ican="I can divide to find how many times as many, and tell it apart from how many more.",
     ccss="4.OA.A.2",
-    wrm="Custom CCSS lesson · #22",
+    wrm="Custom CCSS lesson · #39",
     warm_domains=["Place value", "Fractions", "Time", "Subtract"],
     warm=[
         dict(low=dict(q=f'<p class="big">5,000 + 300 + 8 = {SBOX}</p>', a="5,308", slide="5,000 + 300 + 8 = ___"),

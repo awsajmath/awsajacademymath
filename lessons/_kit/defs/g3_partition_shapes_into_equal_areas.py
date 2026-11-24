@@ -1,4 +1,4 @@
-"""G3 · Partition shapes into equal areas. Custom CCSS lesson #32 · 3.G.A.2.
+"""G3 · Partition shapes into equal areas. Custom CCSS lesson #26 · 3.G.A.2.
 No White Rose step exists. Sources: the CCSS standard 3.G.A.2 (partition shapes into parts with equal areas; express
 the area of each part as a unit fraction of the whole: a shape cut into 4 parts of equal area, each part is 1/4 of
 the area); its Essential Element EE.3.G.2 (recognize that shapes can be cut into equal parts) for the SPED access
@@ -31,7 +31,7 @@ L = dict(
     title="Partition shapes into equal areas",
     ican="I can split a shape into parts with equal areas and name each part as a unit fraction.",
     ccss="3.G.A.2",
-    wrm="Custom CCSS lesson · #32",
+    wrm="Custom CCSS lesson · #26",
     warm_domains=["Place value", "Length", "Times", "Money"],
     warm=[
         dict(low=dict(q=f'4 hundreds, 2 tens, 9 ones.<p class="big">{SBOX}</p>', a="429", slide="4 hundreds, 2 tens, 9 ones = ___"),

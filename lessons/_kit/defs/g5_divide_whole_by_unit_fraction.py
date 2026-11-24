@@ -18,7 +18,7 @@ L = dict(
     title="Divide a whole number by a unit fraction",
     ican="I can divide a whole number by a unit fraction.",
     ccss="5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C",
-    wrm="Custom CCSS lesson · batch 5 · #5",
+    wrm="Custom CCSS lesson · #60",
     student_intro="In this lesson we will find how many unit fractions are in a whole number.",
     warm4=[
         dict(q='<p class="big">7 × 6 =</p>', a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),

@@ -1,5 +1,5 @@
 """Grade 2 · Measure and estimate in inches and feet.
-Custom CCSS lesson #36 (2.MD.A.3: estimate lengths using units of inches, feet, centimeters and meters; with 2.MD.A.1
+Custom CCSS lesson #14 (2.MD.A.3: estimate lengths using units of inches, feet, centimeters and meters; with 2.MD.A.1
 measuring with a ruler as the tool). No White Rose step exists (White Rose measures in metric only).
 Sources: the CCSS standard and its Essential Element from the site data, EE.2.MD.3 (order objects by length using
 non-standard units), used for the Tier 2 access notes. Pictures are our own: inch rulers with objects lined up."""
@@ -46,7 +46,7 @@ L = dict(
     title="Measure and estimate in inches and feet",
     ican="I can measure in inches and estimate lengths in inches and feet.",
     ccss="2.MD.A.3",
-    wrm="Custom CCSS lesson · #36",
+    wrm="Custom CCSS lesson · #14",
     warm_domains=["Add facts", "Odd and even", "Multiply", "Add to 100"],
     warm4=W4, warm=WARM,
     prereq=[

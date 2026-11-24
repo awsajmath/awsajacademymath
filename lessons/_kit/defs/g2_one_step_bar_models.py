@@ -15,7 +15,7 @@ L = dict(
     title="Solve one-step word problems using bar models",
     ican="I can draw a bar model to solve a word problem.",
     ccss="2.OA.A.1",
-    wrm="Custom CCSS lesson · #17",
+    wrm="Custom CCSS lesson · #10",
     warm_domains=["Number", "Shapes", "Mass", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">40 + 7 = {SBOX}</p>', a="47", slide="40 + 7 = ___"),

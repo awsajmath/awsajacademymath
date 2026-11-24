@@ -1,5 +1,5 @@
 """Kindergarten · Sort into categories, count each group and find the total.
-Custom CCSS lesson #48 (K.MD.B.3 classify objects into categories, count the number in each and sort by count;
+Custom CCSS lesson #2 (K.MD.B.3 classify objects into categories, count the number in each and sort by count;
 K.CC.B.5 count to answer "how many?" up to 20). No White Rose step exists.
 Sources: the CCSS standards and their Essential Elements from the site data: EE.K.MD.3 (classify objects by attributes,
 e.g. big / small) and EE.K.CC.6 (count out up to 3 objects from a larger set, one number name for each object), used
@@ -56,7 +56,7 @@ L = dict(
     title="Sort into categories, count each group and find the total",
     ican="I can sort things into groups, count each group and find the total.",
     ccss="K.MD.B.3, K.CC.B.5",
-    wrm="Custom CCSS lesson · #48",
+    wrm="Custom CCSS lesson · #2",
     warm_domains=["Add", "Compare", "Counting", "Place value"],
     warm4=W4, warm=WARM,
     prereq=[

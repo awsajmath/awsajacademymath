@@ -1,4 +1,4 @@
-"""G4 · Extend growing shape patterns (custom CCSS lesson #19, 4.OA.C.5).
+"""G4 · Extend growing shape patterns (custom CCSS lesson #37, 4.OA.C.5).
 No White Rose step teaches this. Sources: CCSS 4.OA.C.5 ("generate a number or shape pattern that follows a given
 rule; identify apparent features of the pattern") and its Essential Element M.EE.4.OA.5 ("use repeating patterns
 to make predictions": predict what comes next in a shape pattern). Pictures are drawn here: growing figures of unit
@@ -17,7 +17,7 @@ L = dict(
     title="Extend growing shape patterns",
     ican="I can find what is added each step and extend a growing shape pattern.",
     ccss="4.OA.C.5",
-    wrm="Custom CCSS lesson · #19",
+    wrm="Custom CCSS lesson · #37",
     warm_domains=["Place value", "Fractions", "Time", "Money"],
     warm=[
         dict(low=dict(q=f'Write in digits: three thousand, two hundred six.<p class="big">{SBOX}</p>', a="3,206", slide="Write in digits: three thousand, two hundred six. ___"),

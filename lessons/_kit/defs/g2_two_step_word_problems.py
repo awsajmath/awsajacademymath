@@ -15,7 +15,7 @@ L = dict(
     title="Solve two-step word problems identifying both operations",
     ican="I can solve a word problem in two steps and name each operation.",
     ccss="2.OA.A.1",
-    wrm="Custom CCSS lesson · #18",
+    wrm="Custom CCSS lesson · #11",
     warm_domains=["Number", "Fractions", "Length", "Time"],
     warm=[
         dict(low=dict(q=f'<p class="big">10 more than 46 = {SBOX}</p>', a="56", slide="10 more than 46 = ___"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Adding every number in the story. Big numbers before the two-step routine is secure.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, fractions, length, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from a bar.</li><li>“Left” means subtract.</li><li>Subtract tens.</li></ul>
-<div class="dnm"><b>Gate:</b> if one-step problems with a bar are not secure, stay on one step (lesson #17) before two steps.</div>""",
+<div class="dnm"><b>Gate:</b> if one-step problems with a bar are not secure, stay on one step (lesson #10) before two steps.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>two-step</b> = two jobs, two calculations</li><li><b>first</b> = step 1</li><li><b>then</b> = step 2, use the first answer</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we need to find first?”</li><li>“Add or subtract? How do you know?”</li><li>“Where does the step 1 answer go?”</li></ul>
 <h4>Routine</h4><p>Read it all, cover the end, do step 1, uncover, do step 2, check.</p>""",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “The whole is ___.”",
         tier2="Base 10: 4 tens and 2 tens 5 ones.",
         watch="Writing 15 (subtracting). Response: “The ? is on top: add.”",
-        stuck="Gate: if one-step bars are not secure, teach lesson #17 first."),
+        stuck="Gate: if one-step bars are not secure, teach lesson #10 first."),
     _gd(point="Left means subtract.", say="“Left: what stays after some go.”",
         ell="Gesture: wave goodbye for “left”.",
         tier2="Take counters away and count what stays.",

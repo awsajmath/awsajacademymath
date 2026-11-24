@@ -1,4 +1,4 @@
-"""G3 · Build a line plot from inch measurements. Custom CCSS lesson #25 (3.MD.B.4).
+"""G3 · Build a line plot from inch measurements. Custom CCSS lesson #32 (3.MD.B.4).
 No White Rose step exists. Sources: the CCSS standard 3.MD.B.4 (measure lengths with rulers marked in halves and fourths
 of an inch; show the data on a line plot with a scale in whole numbers, halves or quarters), its Essential Element
 M.EE.3.MD.4 (measure the length of objects with standard tools such as rulers) for the Tier 2 access notes, and MW4K line
@@ -26,7 +26,7 @@ L = dict(
     title="Build a line plot from inch measurements",
     ican="I can measure to the nearest half or quarter inch and show the data on a line plot.",
     ccss="3.MD.B.4",
-    wrm="Custom CCSS lesson · #25",
+    wrm="Custom CCSS lesson · #32",
     student_intro="In this lesson we will measure lengths in inches and show the data on a line plot.",
     warm4=[
         dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),

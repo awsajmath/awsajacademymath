@@ -1,5 +1,5 @@
 """Grade 2 · Read and write numbers to 1,000 in words, numerals and expanded form.
-Custom CCSS lesson #1 (2.NBT.A.3: read and write numbers to 1000 using base-ten numerals, number names and expanded
+Custom CCSS lesson #8 (2.NBT.A.3: read and write numbers to 1000 using base-ten numerals, number names and expanded
 form). No White Rose step exists. Sources: the CCSS standard and its Essential Element from the site data,
 EE.2.NBT.3 (identify numerals 1 to 30), used for the Tier 2 access notes. Pictures are our own: base-ten blocks and a
 hundreds / tens / ones chart; word lines for number names."""
@@ -34,7 +34,7 @@ L = dict(
     title="Read and write numbers to 1,000 in words, numerals and expanded form",
     ican="I can read and write numbers to 1,000 in numerals, words and expanded form.",
     ccss="2.NBT.A.3",
-    wrm="Custom CCSS lesson · #1",
+    wrm="Custom CCSS lesson · #8",
     warm_domains=["Add facts", "Fractions", "Money", "Subtract"],
     warm4=W4, warm=WARM,
     prereq=[

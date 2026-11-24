@@ -1,4 +1,4 @@
-"""G4 · Customary capacity: cups, pints, quarts and gallons. Custom CCSS lesson #32 (4.MD.A.1).
+"""G4 · Customary capacity: cups, pints, quarts and gallons. Custom CCSS lesson #46 (4.MD.A.1).
 No White Rose step exists. Sources: the CCSS standard 4.MD.A.1 (know relative sizes of units in one system; express a
 measurement in a larger unit in terms of a smaller unit; record equivalents in a two-column table) and its Essential
 Element M.EE.4.MD.1 (identify the smaller unit that makes up a larger unit) for the Tier 2 notes. Facts used:
@@ -19,7 +19,7 @@ L = dict(
     title="Customary capacity: cups, pints, quarts and gallons",
     ican="I can change gallons, quarts and pints into smaller units.",
     ccss="4.MD.A.1",
-    wrm="Custom CCSS lesson · #32",
+    wrm="Custom CCSS lesson · #46",
     student_intro="In this lesson we will change gallons, quarts and pints into smaller units.",
     warm4=[
         dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),

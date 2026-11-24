@@ -1,4 +1,4 @@
-"""G5 · Evaluate expressions with parentheses, brackets and braces. Custom CCSS lesson #25 (5.OA.A.1).
+"""G5 · Evaluate expressions with parentheses, brackets and braces. Custom CCSS lesson #54 (5.OA.A.1).
 No White Rose step exists. Sources: the CCSS standard, MW4K order-of-operations sheets (nested parentheses,
 parentheses / brackets / braces, comparing quantities) reworded and redrawn, and problems made for this class.
 Pictures: each grouping layer has its own color (( ) blue inside, [ ] green middle, { } purple outside), with a tinted
@@ -36,7 +36,7 @@ L = dict(
     title="Evaluate expressions with parentheses, brackets and braces",
     ican="I can work out expressions with ( ), [ ] and { }, from the inside out.",
     ccss="5.OA.A.1",
-    wrm="Custom CCSS lesson · #25",
+    wrm="Custom CCSS lesson · #54",
     warm_domains=["Number", "Add", "Geometry", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 6?<p class="big">36,250 → {BOX}</p>', a="6,000", slide="What is the value of the 6 in 36,250?"),

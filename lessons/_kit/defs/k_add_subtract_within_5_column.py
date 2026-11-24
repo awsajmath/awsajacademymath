@@ -1,5 +1,5 @@
 """Kindergarten · Add and subtract within 5 written vertically (column form).
-Custom CCSS lesson #32 (K.OA.A.5: fluently add and subtract within 5). No White Rose step exists.
+Custom CCSS lesson #1 (K.OA.A.5: fluently add and subtract within 5). No White Rose step exists.
 Sources: the CCSS standard; the site lists no EE for K.OA.A.5 and refers to M.EE.1.NBT.4 and M.EE.1.NBT.6
 (compose / decompose quantities to 5 in more than one way), used for the Tier 2 access notes. Pictures are our own:
 objects beside each column sum, crossed out for take away."""
@@ -36,7 +36,7 @@ L = dict(
     title="Add and subtract within 5 written vertically (column form)",
     ican="I can add and take away within 5 when the numbers go down.",
     ccss="K.OA.A.5",
-    wrm="Custom CCSS lesson · #32",
+    wrm="Custom CCSS lesson · #1",
     warm_domains=["Shape", "Compare", "Counting", "Number order"],
     warm4=W4, warm=WARM,
     prereq=[

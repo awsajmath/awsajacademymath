@@ -1,5 +1,5 @@
 """G2 · Add and subtract within 100 on a number line (jumps of tens and ones).
-Custom CCSS lesson (#28), no White Rose step: 2.MD.B.6 and 2.NBT.B.5. Numbers adapted from MW4K Two-Digit Addition
+Custom CCSS lesson (#13), no White Rose step: 2.MD.B.6 and 2.NBT.B.5. Numbers adapted from MW4K Two-Digit Addition
 (No Regrouping) and 2-Digit No Regrouping Subtraction Drills, redrawn as number lines. Lines have a mark for every 1
 and taller labeled marks on the tens; jumps of 10 are big arcs, jumps of 1 small arcs (+ green / blue, − red /
 purple). Students draw their own jumps on full-width lines with room above (defs/_g2_numberline.py)."""
@@ -24,7 +24,7 @@ L = dict(
     title="Add and subtract within 100 on a number line (jumps of tens and ones)",
     ican="I can add and subtract on a number line with jumps of tens and ones.",
     ccss="2.MD.B.6, 2.NBT.B.5",
-    wrm="Custom CCSS lesson · #28",
+    wrm="Custom CCSS lesson · #13",
     warm_domains=["Fractions", "Time", "Multiply", "Mass"],
     warm=[
         dict(low=dict(q=f'3 thirds = {SBOX} whole', a="1", slide="3 thirds = ___ whole"),

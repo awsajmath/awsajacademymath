@@ -1,4 +1,4 @@
-"""G4 · Add tenths and hundredths (rename tenths as hundredths). Custom CCSS lesson #28 (4.NF.C.5).
+"""G4 · Add tenths and hundredths (rename tenths as hundredths). Custom CCSS lesson #42 (4.NF.C.5).
 No White Rose step exists. Sources: the CCSS standard 4.NF.C.5 (express a fraction with denominator 10 as an equivalent
 fraction with denominator 100, and use this to add two fractions with denominators 10 and 100: 3/10 + 4/100 = 34/100).
 The standard has no Essential Element of its own (the site points to a Grade 7 one), so the Tier 2 notes use hundred
@@ -32,7 +32,7 @@ L = dict(
     title="Add tenths and hundredths (rename tenths as hundredths)",
     ican="I can rename tenths as hundredths and add them.",
     ccss="4.NF.C.5",
-    wrm="Custom CCSS lesson · #28",
+    wrm="Custom CCSS lesson · #42",
     student_intro="In this lesson we will rename tenths as hundredths and add.",
     warm4=[
         dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),

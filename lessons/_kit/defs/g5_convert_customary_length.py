@@ -19,7 +19,7 @@ L = dict(
     title="Convert customary units of length (inches, feet, yards, miles)",
     ican="I can convert between inches, feet, yards and miles.",
     ccss="5.MD.A.1",
-    wrm="Custom CCSS lesson · batch 5 · #6",
+    wrm="Custom CCSS lesson · #61",
     student_intro="In this lesson we will convert lengths between inches, feet, yards and miles.",
     warm4=[
         dict(q='<p class="big">8 × 12 =</p>', a="96", slide="8 × 12 = ___", strand="Multiply", when="fluency", calc=True),

@@ -1,4 +1,4 @@
-"""G2 · Odd and even numbers (custom CCSS lesson #27, 2.OA.C.3).
+"""G2 · Odd and even numbers (custom CCSS lesson #12, 2.OA.C.3).
 No White Rose step: written from CCSS 2.OA.C.3 and its Essential Element EE.2.OA.3 (equally distribute even numbers
 of objects between two groups). MW4K sheets the site lists for it used as problem ideas, reworded and redrawn:
 Number Sense 02 Group in Pairs (circle pairs, write odd or even), 13 Count and Identify, 01 Odd and Even
@@ -162,7 +162,7 @@ L = dict(
     title="Odd and even numbers",
     ican="I can tell if a number is odd or even. I can write an even number as a double.",
     ccss="2.OA.C.3",
-    wrm="Custom CCSS lesson · #27",
+    wrm="Custom CCSS lesson · #12",
     warm_domains=["Number", "Add", "Shapes", "Length"],
     warm=[
         dict(low=dict(q=f'What is <b>1 more</b>?<p class="big">39 → {SBOX}</p>', a="40", slide="1 more than 39 is ___"),

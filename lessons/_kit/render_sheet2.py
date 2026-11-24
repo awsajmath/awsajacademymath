@@ -454,7 +454,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
-    rows = max(calc_rows(_text(t)) for t in texts) + (2 if len(texts) > 1 else 0)
+    rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
@@ -570,7 +570,7 @@ def _cell(p, n, cls='', stars=None):
             return f'<div class="cell {cls} full">{head}<div class="pw">{pic}<div class="pwork">{side}</div></div></div>'
         side, ok = _answers(rest, GRADE, 96) if 'class="box' in rest else (rest, True)
         fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
-        if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side and 'ex' in cls.split():
+        if 'class="box' in rest and ok and fs and min(fs) >= .7 * F and 'ex' in cls.split():   # exit: keep it in half a page
             return f'<div class="cell {cls} full">{head}<div class="pw pwr">{pic}<div class="pwork">{side}</div></div></div>'
         below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
         return f'<div class="cell {cls} full stack">{head}{pic}<div class="pwork">{below}</div></div>'
@@ -881,7 +881,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         f = max(F * (wr if wordyf else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f): return max([1.12 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
-        av = avail * .94                                               # room for rounding in the estimate
+        av = avail * .9                                                # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
             if need(f) > av * 1.02: fits[0] = False

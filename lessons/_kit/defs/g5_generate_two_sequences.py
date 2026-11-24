@@ -1,4 +1,4 @@
-"""G5 · Generate two sequences using two different rules (custom CCSS lesson #31, 5.OA.B.3).
+"""G5 · Generate two sequences using two different rules (custom CCSS lesson #56, 5.OA.B.3).
 No White Rose step exists. Sources: CCSS 5.OA.B.3 and its example ("Add 3" and "Add 6" from 0: the second
 sequence is twice the first), the Essential Element M.EE.5.OA.3 (identify and extend numerical patterns) for the
 SPED access notes, and the MW4K sheets the site lists (Patterns 01 Multiplying or Dividing to Complete Numerical
@@ -23,7 +23,7 @@ L = dict(
     title="Generate two sequences using two different rules",
     ican="I can make two number patterns from two rules and compare the terms in the same place.",
     ccss="5.OA.B.3",
-    wrm="Custom CCSS lesson · #31",
+    wrm="Custom CCSS lesson · #56",
     warm_domains=["Number", "Add", "Fractions", "Coordinates"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 100.<p class="big">2,851 → {BOX}</p>', a="2,900", slide="Round 2,851 to the nearest 100."),

@@ -1,4 +1,4 @@
-"""G1 · Count on to 120 (custom CCSS lesson #13, 1.NBT.A.1).
+"""G1 · Count on to 120 (custom CCSS lesson #6, 1.NBT.A.1).
 White Rose has no step for counting past 100, so this lesson is written from the standard: count to 120 starting at
 any number less than 120; read and write numerals; represent a number of objects with a numeral.
 Sources: CCSS 1.NBT.A.1 and its Essential Elements (M.EE.1.NBT.1.a/b) for the access notes, and the MW4K sheet
@@ -21,7 +21,7 @@ L = dict(
     title="Count on to 120",
     ican="I can count on to 120 from any number, and read and write the numbers.",
     ccss="1.NBT.A.1",
-    wrm="Custom CCSS lesson · #13",
+    wrm="Custom CCSS lesson · #6",
     warm_domains=["Money", "Add", "Length", "Shapes"],
     warm=[
         dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60, grade="Grade 1")}', a="10 dh", slide="Which coin is worth more: 1 dh or 10 dh?"),

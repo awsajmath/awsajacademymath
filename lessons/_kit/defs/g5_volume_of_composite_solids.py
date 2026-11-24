@@ -47,7 +47,7 @@ L = dict(
     title="Volume of composite solids",
     ican="I can find the volume of a solid made of 2 rectangular prisms.",
     ccss="5.MD.C.5, 5.MD.C.5.C",
-    wrm="Custom CCSS lesson · Awsaj supplement (W24)",
+    wrm="Custom CCSS lesson · #62",
     student_intro="In this lesson we will find the volume of a solid made of 2 rectangular prisms. We will split it, find each volume, then add.",
     warm4=[
         dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),

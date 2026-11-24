@@ -18,7 +18,7 @@ L = dict(
     title="Find the area of a rectangle with fractional side lengths",
     ican="I can find the area of a rectangle with fraction side lengths.",
     ccss="5.NF.B.4.B",
-    wrm="Custom CCSS lesson · batch 5 · #4",
+    wrm="Custom CCSS lesson · #59",
     student_intro="In this lesson we will find the area of rectangles with fraction side lengths.",
     warm4=[
         dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),

@@ -1,4 +1,4 @@
-"""G4 · Multi-step word problems: divide and interpret the remainder (custom CCSS lesson #24, 4.OA.A.3).
+"""G4 · Multi-step word problems: divide and interpret the remainder (custom CCSS lesson #40, 4.OA.A.3).
 No White Rose step exists. Problems are written for SPED/ELL, some adapted from MW4K division word problems
 (stamps per page, teams of workers), all redrawn: dots in equal groups with the remainder in orange, bar models,
 and the four remainder decision cards (round up, drop it, it is the answer, share it)."""
@@ -20,7 +20,7 @@ L = dict(
     title="Multi-step word problems: divide and interpret the remainder",
     ican="I can divide and decide what the remainder means in a word problem.",
     ccss="4.OA.A.3",
-    wrm="Custom CCSS lesson · #24",
+    wrm="Custom CCSS lesson · #40",
     warm_domains=["Place value", "Measure", "Money", "Subtract"],
     warm=[
         dict(low=dict(q=f'<p class="frame">100 less than 3,025 = {SBOX}</p>', a="2,925", slide="100 less than 3,025 = ___"),

@@ -1,5 +1,5 @@
 """G5 · Write and interpret numerical expressions (words to expressions, expressions to words).
-Custom CCSS lesson #26 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
+Custom CCSS lesson #55 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
 ("add 8 and 7, then multiply by 2" is 2 × (8 + 7); 3 × (18932 + 921) is three times as large as 18932 + 921),
 and problems made for this class. Pictures: word cards (the first step is blue and goes in blue parentheses,
 "then" the second step goes outside), color-coded expressions, and bar models showing "times as large"
@@ -19,7 +19,7 @@ L = dict(
     title="Write and interpret numerical expressions (words to expressions, expressions to words)",
     ican="I can write words as an expression with ( ), and say what an expression means without working it out.",
     ccss="5.OA.A.2",
-    wrm="Custom CCSS lesson · #26",
+    wrm="Custom CCSS lesson · #55",
     warm_domains=["Number", "Add", "Time", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 4?<p class="big">54,321 → {BOX}</p>', a="4,000", slide="What is the value of the 4 in 54,321?"),

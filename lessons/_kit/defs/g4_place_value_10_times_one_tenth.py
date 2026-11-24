@@ -1,4 +1,4 @@
-"""G4 · Place value: 10 times and one tenth of a digit's value. Custom CCSS lesson #26 (4.NBT.A.1, 5.NBT.A.1).
+"""G4 · Place value: 10 times and one tenth of a digit's value. Custom CCSS lesson #33 (4.NBT.A.1, 5.NBT.A.1).
 No White Rose step exists. Sources: the CCSS standards 4.NBT.A.1 (a digit in one place represents ten times what it
 represents in the place to its right, e.g. 700 ÷ 70 = 10) and 5.NBT.A.1 (and 1/10 of what it represents in the place to
 its left, whole numbers only here), and the Essential Element M.EE.5.NBT.1 (compare numbers using place value models) for
@@ -19,7 +19,7 @@ L = dict(
     title="Place value: 10 times and one tenth of a digit's value",
     ican="I can explain that a digit is worth 10 times as much one place to the left.",
     ccss="4.NBT.A.1, 5.NBT.A.1",
-    wrm="Custom CCSS lesson · #26",
+    wrm="Custom CCSS lesson · #33",
     student_intro="In this lesson we will compare the value of a digit in two places.",
     warm4=[
         dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),

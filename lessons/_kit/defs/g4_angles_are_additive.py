@@ -1,4 +1,4 @@
-"""G4 · Angles are additive: find an unknown angle in a decomposed angle. Custom CCSS lesson #31 (4.MD.C.7).
+"""G4 · Angles are additive: find an unknown angle in a decomposed angle. Custom CCSS lesson #45 (4.MD.C.7).
 No White Rose step exists. Sources: the CCSS standard 4.MD.C.7 (angle measure is additive: when an angle is split into
 parts that do not overlap, the whole is the sum of the parts; add and subtract to find unknown angles on a diagram,
 using an equation with a symbol for the unknown) and the Essential Element M.EE.4.G.2 (attributes of shapes, the nearest
@@ -52,7 +52,7 @@ L = dict(
     title="Angles are additive: find an unknown angle in a decomposed angle",
     ican="I can add and subtract to find a missing angle.",
     ccss="4.MD.C.7",
-    wrm="Custom CCSS lesson · #31",
+    wrm="Custom CCSS lesson · #45",
     student_intro="In this lesson we will add and subtract to find a missing angle.",
     warm4=[
         dict(q='<p class="big">8 × 9 =</p>', a="72", slide="8 × 9 = ___", strand="Multiply", when="fluency", calc=True),

@@ -17,7 +17,7 @@ L = dict(
     title="Read and write decimals to thousandths in word form and expanded form",
     ican="I can read and write decimals to thousandths in word form and expanded form.",
     ccss="5.NBT.A.3.A",
-    wrm="Custom CCSS lesson · batch 5 · #2",
+    wrm="Custom CCSS lesson · #50",
     student_intro="In this lesson we will read decimals and write them in words and in expanded form.",
     warm4=[
         dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),

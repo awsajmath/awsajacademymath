@@ -27,7 +27,7 @@ L = dict(
     title="Measurement word problems: distance, time, mass, money and capacity",
     ican="I can solve word problems about distance, time, mass, money and capacity.",
     ccss="4.MD.A.2",
-    wrm="Custom CCSS lesson · batch 5 · #8",
+    wrm="Custom CCSS lesson · #48",
     student_intro="In this lesson we will solve word problems about measures. We will draw a bar model or a number line.",
     warm4=[
         dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
