@@ -89,10 +89,10 @@ L = dict(
              work=choices(["Yes", "No"]) + frame(f'800 ÷ 80 = {BOX}'), a="No. 800 ÷ 80 = 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Compare the 2 in 200 and the 2 in 20.", svg=pvchart([200, 20], hot={(0, 1), (1, 2)}, cw=70, rh=56, fs=34),
-             work=frame(f'200 is {BOX} times 20.'), a="10"),
         dict(wide=True, prompt="Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.", svg=pvchart([5280], hot={(0, 0)}, cw=70, rh=56, fs=34),
              work=choices(["3,507", "1,452", "5,013"]), a="3,507 (its 5 is 500, one tenth of 5,000)", multistep=False),
+        dict(wide=True, prompt="Compare the 2 in 200 and the 2 in 20.", svg=pvchart([200, 20], hot={(0, 1), (1, 2)}, cw=70, rh=56, fs=34),
+             work=frame(f'200 is {BOX} times 20.'), a="10"),
     ],
 )
 
@@ -217,11 +217,11 @@ finish(L, {
              tools=[{"k": "numberline", "from": 0, "to": 800, "step": 80, "labels": "all"}], reveals="Explains with place value."),
     ],
     "exit": [
-        dict(intro="Complete: the 2 in 200 is ___ times the 2 in 20.", point="The 2 moved one place to the left, from tens to hundreds, so it is worth 10 times as much.",
-             ell="Read aloud. Frame: “___ is 10 times ___.”", tier2="Allow counters.",
-             watch="Writing 100. Response: “Count the places.”", reveals="One place left = × 10.", tools=[PV(200)]),
         dict(intro="Find the number with a 5 worth one tenth of the 5 in 5,280.", point="The 5 in 5,280 is 5,000. One tenth is one place to the right: 500. 3,507 has a 5 in the hundreds.",
              ell="Frame: “The 5 in ___ is worth ___.”", tier2="Write each choice in a place value chart. Color the 5 red.",
              watch="Circling 1,452 (50 is one hundredth). Response: “One place right, not two.”", reveals="Picks the digit worth one tenth (test format, multiple choice).", tools=[PV(5280), PV(3507)]),
+        dict(intro="Compare the 2 in 200 and the 2 in 20.", point="The 2 moved one place to the left, from tens to hundreds, so it is worth 10 times as much.",
+             ell="Read aloud. Frame: “___ is 10 times ___.”", tier2="Allow counters.",
+             watch="Writing 100. Response: “Count the places.”", reveals="One place left = × 10.", tools=[PV(200)]),
     ],
 })

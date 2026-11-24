@@ -134,7 +134,7 @@ L = dict(
         dict(stars=2, prompt="Ron saves QR 3 a week. Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?",
              work=ANS("weeks"), multistep=True, a="3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks"),
         dict(stars=3, prompt="Sticker book A: 6 pages of 5 columns and 12 rows. Book B: 8 pages of 9 columns and 16 rows. How many more stickers does B hold?",
-             work=ANS("more stickers"), multistep=True, a="5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more"),
+             work=ANS("stickers"), multistep=True, a="5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more"),
         dict(stars=3, prompt="268 children need 1 bottle of water each. A pack of 6 costs QR 4. A pack of 9 costs QR 5. 1. Circle the cheaper packs. 2. Find how much cheaper.",
              work=choices(["packs of 6", "packs of 9"]) + ANS(money=True), multistep=True,
              a="Packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs × QR 4 = QR 180. Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper."),
