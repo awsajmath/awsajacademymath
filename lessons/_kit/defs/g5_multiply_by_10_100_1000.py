@@ -303,3 +303,4 @@ L["prereq"][2].update(q=f'3 is how many times the size of 0.3? Circle.{choices([
                       slide="3 is how many times the size of 0.3? 10, 100 or 1,000?")
 from defs._yb22 import warm_text
 warm_text(L, "multiply facts (fluency), decimal place value (last week), multiply 3-digit by 1-digit (last month), perimeter (last term)")
+L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)

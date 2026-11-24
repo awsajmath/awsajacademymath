@@ -200,3 +200,64 @@ for p, g in zip(L["exit"], [
     _gd(point="Split one whole 2 ways.", reveals="Finds more than one split of 6 (1 and 5, 4 and 2, 6 and 0).", ell="Teach “different” before they start: 2 models that are not the same.",
         tier2="Read aloud; allow 6 counters.", watch="Same split twice, or parts that do not make 6. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, K cap 4) ----------
+from defs._yb22 import add_intros, add_tools, big_boxes, warm_text, warm_guide
+from defs._w07_k import objs
+
+L["student_intro"] = "In this lesson we will find the parts and the whole in a part-whole model."
+L["warm4"] = [
+    dict(q=f'How many stars?<div class="vis">{objs("star", 6, per=3, s=40)}</div><p class="big">{BOX}</p>', a="6", slide="How many stars?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "tri", "circle")}</div>', a="the triangle (2nd shape)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
+    dict(q=f'5, 6, 7, ? Circle.{choices([8, 9])}', a="8", slide="5, 6, 7, ___ : 8 or 9?", strand="Order", when="last week", calc=False),
+    dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(200, 110)}</div>', a="the top line", slide="Circle the longer line.", strand="Length", when="last month", calc=False),
+]
+warm_text(L, "count objects (fluency), shape (last term), numbers in order (last week), length (last month)")
+L["warm_guide"] = warm_guide("Touch and count each star once; trace each shape; count on from 5 on fingers; lay a cube train along each line.")
+add_intros(L,
+    prereq=["In this problem we count the counters.", "In this problem we count the yellow counters.", "In this problem we find the whole: 4 and 3."],
+    ido=["In this problem we sort 5 animals into 2 parts.", "In this problem we split 7 cubes in 3 ways."],
+    wedo=["In this problem we draw the whole: 2 and 4.", "In this problem we find the whole on the side.",
+          "In this problem we find the whole at the bottom.", "In this problem we find 3 ways to split 4."],
+    youdo=["In this problem we find the parts and the whole: bees and ants.", "In this problem we draw the whole: 1 and 2.",
+           "In this problem we draw the whole: 3 and 3.", "In this problem we find the whole on the side.",
+           "In this problem we find the whole at the bottom.", "In this problem we find the whole: 4 and 4.",
+           "In this problem we split 5 in 3 ways.", "In this problem we check Tiny's model."],
+    exit=["In this problem we find the whole: 3 and 5.", "In this problem we split 6 in 2 ways."])
+PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+add_tools(L, "prereq", [[{"k": "counters", "n": 6}], [{"k": "counters", "n": 7}], [PW(7, 4, 3)]])
+add_tools(L, "ido", [[PW(5, 3, 2)], [PW(7, 1, 6), {"k": "counters", "n": 7}]])
+add_tools(L, "wedo", [[PW(6, 2, 4)], [PW(5, 4, 1)], [PW(8, 7, 1)], [PW(4, 3, 1)]])
+add_tools(L, "youdo", [[PW(6, 5, 1)], [PW(3, 1, 2)], [PW(6, 3, 3)], [PW(8, 2, 6)], [PW(9, 5, 4)], [PW(8, 4, 4)], [PW(5, 1, 4)], [PW(9, 7, 2)]])
+add_tools(L, "exit", [[PW(8, 3, 5)], [PW(6, 1, 5)]])
+# K cap 4 pages and a half-page exit: one model per exit problem; the 3-model We Do stays on the slides
+L["exit"][1] = dict(wide=True, prompt="The whole is 6. 2 is a part. Find the other part.", svg=pwm(6, 2, None, write=False),
+                    work=f'<p class="frame">The other part is {BOX}.</p>', a="4", guide=L["exit"][1]["guide"])
+L["exit"][1]["guide"] = _gd(intro="In this problem we find a missing part.", point="Whole 6, part 2: the other part is 4, because 2 and 4 make 6.",
+                            reveals="Uses the whole and one part to find the other part.", ell="Read it aloud. Point to the whole and the part.",
+                            tier2="Allow 6 counters: move 2 to one part.", watch="Writing 8 (added 6 and 2). Note it; reteach: a part is smaller than the whole.",
+                            tools=[PW(6, 2, 4)])
+L["wedo"].pop(3)
+big_boxes(L)
+# layout (K cap 4): students write the numbers in the circles of the model; the stem is said aloud (see the notes)
+for k, i in [("wedo", 0), ("wedo", 2), ("youdo", 1), ("youdo", 2), ("youdo", 3), ("youdo", 4), ("youdo", 5), ("exit", 0)]:
+    L[k][i]["work"] = ""
+    L[k][i]["prompt"] = L[k][i]["prompt"].replace("Complete the model and the sentences.", "Write the whole in the circle.")
+for k, i, w, a, b in [("wedo", 2, 8, 7, 1), ("youdo", 4, None, 5, 4), ("youdo", 5, None, 4, 4), ("exit", 0, None, 3, 5)]:
+    L[k][i]["svg"] = pwm(w, a, b, orient="up" if (k, i) in (("wedo", 2), ("youdo", 4)) else "down", hl=(k, i) == ("wedo", 2), write=w is None)
+L["wedo"][2].update(work=f'<p class="frame">Whole: {BOX}</p>', prompt="Where is the whole now? Write it.")
+L["youdo"][0]["work"] = f'<p class="frame">{BOX} bees. {BOX} ant.</p>'
+L["wedo"][1]["work"] = yes_no()
+L["youdo"][7]["work"] = yes_no()
+L["ido"][1].update(prompt="7 cubes. Show 2 ways.", svg=svg.side_by_side(pwm(7, 1, 6, r=40), pwm(7, 5, 2, r=40), gap=40),
+                   work=f'<p class="frame">The whole is always {BOX}.</p>', a="1 and 6, 5 and 2. The whole is always 7.")
+L["exit"][0]["prompt"] = "The parts are 3 and 5. Write the whole."
+# the models need no extra writing room (one number per circle): drop data-write so rows share a page
+for k in ("ido", "wedo", "youdo", "exit"):
+    for p in L[k]:
+        if isinstance(p.get("svg"), str): p["svg"] = p["svg"].replace(' data-write="1"', '')
+L["ido"].pop(1)  # 7 cubes in different ways: the parts change, the whole stays (now We Do 3 with 4 and You Do 7 with 5); K cap 4
+L["youdo"][0].update(prompt="5 bees and 1 ant. Write the whole in the circle.", work="", a="The whole is 6 (5 is a part, 1 is a part).")
+L["youdo"].pop(5); L["youdo"].pop(2)  # 6 You Do: Extra Practice stays at 2 pages
+L["youdo"].pop(4)  # 5 You Do: Extra Practice stays at 2 pages (splitting in 3 ways is in We Do discussion)

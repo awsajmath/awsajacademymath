@@ -173,3 +173,47 @@ for p, g in zip(L["exit"], [
     _gd(point="Read a 10s step.", reveals="20, 30 and 10s. Students who write 11, 12 assume every line goes up in 1s.", ell="Read “goes up in” aloud.",
         tier2="Read aloud; point to 0 and 10.", watch="Writing 1s. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, test formats, K cap 4) ----------
+from defs._yb22 import add_intros, add_tools, big_boxes, warm_text, warm_guide
+
+L["student_intro"] = "In this lesson we will find numbers on a number line to 50."
+L["warm4"] = [
+    dict(q=f'How many cars?<div class="vis">{objs("car", 8, per=4, s=40)}</div><p class="big">{SBOX}</p>', a="8", slide="How many cars?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the triangle (3rd shape)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
+    dict(q=f'Count in 10s. What comes next?{choices([31, 40])}', a="40", slide="10, 20, 30, ___ : 31 or 40?", strand="Count in 10s", when="last week", calc=False),
+    dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(3, 6)}</div>', a="the 2nd tower", slide="Circle the taller tower.", strand="Length", when="last month", calc=False),
+]
+L["warm4"][2]["q"] = f'10, 20, 30, ? Circle.{choices([31, 40])}'
+warm_text(L, "count objects (fluency), shape (last term), count in 10s (last week), height (last month)")
+L["warm_guide"] = warm_guide("Touch and count each car once; trace each shape; count in 10s on the hundred square; stand cubes side by side.")
+L["prereq"][0].update(q=f'36, 37, 38, ? Circle.{choices([39, 40])}', slide="36, 37, 38, ___ : 39 or 40?")
+L["prereq"][1].update(q=f'0, 10, 20, ? Circle.{choices([21, 30])}', slide="0, 10, 20, ___ : 21 or 30?")
+L["prereq"][2].update(q=f'1 more than 27? Circle.{choices([26, 28])}', slide="1 more than 27: 26 or 28?")
+add_intros(L,
+    prereq=["In this problem we count on from 36.", "In this problem we count in 10s.", "In this problem we find 1 more than 27."],
+    ido=["In this problem we compare a number track and a number line.", "In this problem we fill a number line in 1s.", "In this problem we fill a number line in 10s."],
+    wedo=["In this problem we circle all the numbers less than 23.", "In this problem we circle all the numbers greater than 45.",
+          "In this problem we find Ben's number.", "In this problem we check who is right: Sam or Mo."],
+    youdo=["In this problem we fill a number line from 20 to 30.", "In this problem we fill a number line from 40 to 50.",
+           "In this problem we fill a number line from 10 to 20.", "In this problem we fill a number line from 25 to 32.",
+           "In this problem we find the number at the arrow.", "In this problem we write the numbers at the arrows.",
+           "In this problem we find Max's number.", "In this problem we check Tiny's idea."],
+    exit=["In this problem we fill a number line from 30 to 35.", "In this problem we fill a number line in 10s."])
+def NL(a, b, step=1, marks=(), labels="all"):
+    return {"k": "numberline", "from": a, "to": b, "step": step, "labels": labels, "marks": list(marks)}
+add_tools(L, "prereq", [[NL(34, 40, marks=[39])], [NL(0, 50, 10, marks=[30])], [NL(25, 30, marks=[28])]])
+add_tools(L, "ido", [[NL(0, 50, 10), {"k": "numbertrack", "from": 0, "to": 50}], [NL(30, 40, marks=[33, 36, 38])], [NL(10, 50, 10, marks=[30, 40])]])
+add_tools(L, "wedo", [[NL(20, 30, marks=[23])], [NL(40, 50, marks=[45])], [NL(30, 40, marks=[37], labels="ends")], [NL(0, 50, 10, marks=[30])]])
+add_tools(L, "youdo", [[NL(20, 30, marks=[21, 24, 28])], [NL(40, 50, marks=[41, 44, 48])], [NL(10, 20, marks=[11, 14, 18])], [NL(25, 32)],
+                       [NL(20, 30, marks=[26], labels="ends")], [NL(0, 50, 10, marks=[10, 40])], [NL(40, 50, marks=[43, 46])], [NL(0, 50, 10)]])
+add_tools(L, "exit", [[NL(30, 35, marks=[32, 33, 34])], [NL(0, 50, 10, marks=[20, 30])]])
+# K cap 4 pages: the 10s line is practised in You Do 6; the 3-lines puzzle stays as a slide discussion
+L["ido"].pop(2)
+L["wedo"].pop(3)
+big_boxes(L)
+L["ido"][0].update(prompt="A number track and a number line. On a number line, where do the numbers go? Circle.",
+                   work=choices(["on the marks", "in boxes"]))
+L["wedo"][0]["wide"] = True
+L["wedo"][1]["wide"] = True

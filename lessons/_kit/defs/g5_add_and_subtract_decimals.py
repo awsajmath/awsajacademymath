@@ -291,3 +291,4 @@ L["wedo"][1].update(calc=False, prompt="Line up the points. Find the sum.", work
 L["wedo"][2]["multistep"] = False
 L["youdo"].pop(5)  # 7 You Do: keeps the sheet at 5 pages and Extra Practice at 2
 L["ido"].pop(1)  # the thousandths exchange stays in the We Do (15.027 + 9.58); keeps the sheet at 5 pages
+L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
