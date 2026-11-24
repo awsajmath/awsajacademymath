@@ -57,7 +57,7 @@
    "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-add-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
    "ccss": "1.NBT.C.4"
   },
@@ -1073,7 +1073,7 @@
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -1752,7 +1752,7 @@
    "path": "lessons/g5-add-and-subtract-simple-fractions/",
    "sheet": "lessons/g5-add-and-subtract-simple-fractions/sheet.pdf",
    "extra": "lessons/g5-add-and-subtract-simple-fractions/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 6 · Autumn Block 3 · Step 5",
    "ccss": "5.NF.A.1"
   },
@@ -2136,7 +2136,7 @@
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
    "extra": "lessons/k-20-30-40-and-50/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },

@@ -255,8 +255,22 @@ def index_entry(c, drafts_idx):
 
 
 def rsync(src, dst, delete):
+    """Mirror src into dst (no rsync here): copy every file that differs; delete=True also removes what src lacks."""
+    import filecmp
     os.makedirs(dst, exist_ok=True)
-    sh(['rsync', '-a'] + (['--delete'] if delete else []) + ['--exclude', '__pycache__', src.rstrip('/') + '/', dst.rstrip('/') + '/'])
+    keep = set()
+    for root, dirs, fs in os.walk(src):
+        dirs[:] = [d for d in dirs if d != '__pycache__']
+        rel = os.path.relpath(root, src); od = os.path.normpath(os.path.join(dst, rel)); os.makedirs(od, exist_ok=True)
+        keep.add(od)
+        for f in fs:
+            a_, b_ = os.path.join(root, f), os.path.join(od, f); keep.add(b_)
+            if not (os.path.isfile(b_) and filecmp.cmp(a_, b_, shallow=False)): shutil.copy2(a_, b_)
+    if delete:
+        for root, dirs, fs in os.walk(dst, topdown=False):
+            for f in fs:
+                if os.path.join(root, f) not in keep: os.remove(os.path.join(root, f))
+            if os.path.normpath(root) not in keep and not os.listdir(root): os.rmdir(root)
 
 
 def publish(ok):
@@ -514,6 +528,7 @@ def main(argv):
         if cm: commits.append(cm)
         if cm or not push: published.update(c['id'] for c in ok)
 
+    maybe_publish(final=True)                     # passes already in the caches go live first, before any new check
     with ThreadPoolExecutor(max(1, jobs)) as ex:
         pend = {ex.submit(run, c) for c in todo}
         while pend:

@@ -16,7 +16,7 @@ tfn = lambda *a, **k: _tfn(*a, **k) if k.get("write") else nc(_tfn(*a, **k))
 rods = lambda *a, **k: nc(_rods(*a, **k))
 bundles = lambda *a, **k: nc(_bundles(*a, **k))
 
-STEM = "There are {S} tens in {B}."
+STEM = "{S} tens = {B}"
 
 L = dict(
     id="K_20_30_40_and_50", warm_h=30, check_h=46,
@@ -39,7 +39,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How many?<div class="vis">{tfn(10, cell=28)}</div><p class="big">{SBOX}</p>', a="10", slide="A full ten frame. How many counters?"),
-        dict(q=f'How many tens? How many ones?<div class="vis">{tfn(12, cell=20)}</div>' + fr("{S} ten and {S} ones"), a="1 ten and 2 ones", slide="12: how many tens? How many ones?"),
+        dict(q=f'12 counters. How many full tens?<div class="vis">{tfn(12, cell=20)}</div><p class="big">{SBOX}</p>', a="1 (1 ten and 2 ones)", slide="12 counters: how many full tens?"),
         dict(q=f'<div class="vis">{rods(2, s=14)}</div><p class="big">2 tens = {SBOX}</p>', a="20", slide="2 tens is equal to ___"),
     ],
     intro=dict(
@@ -49,14 +49,12 @@ L = dict(
         stem="There are ___ ones in ___. There are ___ tens in ___.",
     ),
     ido=[
-        dict(prompt="Are these counters easy to count? We put them in ten frames.", svg=svg.stack(scatter(30, w=400, h=140), tfn(30, cell=26, per=3), gap=22),
-             work=fr("{S} ten frames are full, so I have made {B}."), a="3 ten frames are full, so I have made 30.",
+        dict(prompt="We put the counters in ten frames. How many tens? What number?", svg=svg.stack(scatter(30, w=400, h=140), tfn(30, cell=26, per=3), gap=22),
+             work=fr("{S} tens = {B}"), a="3 ten frames are full, so I have made 30.",
              notes="ASK: 'Easy to count?' (no: they move about). DO: Fill ten frames one at a time. SAY: '3 ten frames are full. 10, 20, 30. I have made 30.'"),
-        dict(prompt="How many straws? Count the bundles in tens.", svg=bundles(5, s=1.1), work=frs("There are {B} straws.", "There are {S} tens."),
+        dict(prompt="How many straws? Count the bundles in tens.", svg=bundles(5, s=1.1), work=frs("{B} straws", "{S} tens"),
              a="50 straws. 5 tens.",
              notes="DO: Touch each bundle: '10, 20, 30, 40, 50.' SAY: 'There are 50 ones in 50. There are 5 tens in 50.' Stress the plural: tens."),
-        dict(prompt="How many tens? What number?", svg=rods(4, s=22, gap=10), work=fr(STEM), a="There are 4 tens in 40.",
-             notes="SAY: 'Each rod is 1 ten.' Touch each rod: '1 ten, 2 tens, 3 tens, 4 tens.' Then count in tens: '10, 20, 30, 40.'"),
     ],
     wedo=[
         dict(prompt="Which pictures show 30? Circle the letters.",
@@ -67,29 +65,29 @@ L = dict(
              a="2 tens · 30 · 50 and 5 tens",
              notes="Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 50?' (5)."),
         dict(prompt="Mo scores 10 points for each bean bag in the hoop. Mo scores 50 points. How many bean bags are in the hoop?",
-             svg=_w(hoop_throw(0, 0, s=44)), work=fr("10, 20, 30, 40, 50.") + fr("Mo has {B} bean bags in the hoop."), a="5 bean bags",
+             svg=_w(hoop_throw(0, 0, s=44)), work=fr("10, 20, 30, 40, 50.") + fr("{B} bean bags"), a="5 bean bags",
              notes="DO: Draw a bean bag in the hoop for each 10 as you count: '10, 20, 30, 40, 50.' ASK: 'How many bean bags?' (5)."),
         dict(prompt="Tiny says: “19 is greater than 20, because 9 is greater than 0.” Is Tiny right?", svg=named([("19", 19), ("20", 20)], cell=22),
              work=yes_no() + fr("20 is " + pick("greater", "less") + " than 19."), a="No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.",
              notes="ASK: 'How many full tens in 20? In 19?' Build both on ten frames. SAY: '2 full tens is more than 1 ten and 9.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many straws?", svg=bundles(3, s=1.1), work=fr("There are {B} straws."), a="30 straws"),
-        dict(stars=1, prompt="Complete the sentences.", svg=tfn(20, cell=26, per=2), work=frs("There are {B} ones in 20.", "There are {S} tens in 20."), a="20 ones · 2 tens"),
+        dict(stars=1, prompt="How many straws?", svg=bundles(3, s=1.1), work=fr("{B} straws"), a="30 straws"),
+        dict(stars=1, prompt="Complete the sentences.", svg=tfn(20, cell=26, per=2), work=frs("{B} ones", "{S} tens"), a="20 ones · 2 tens"),
         dict(stars=1, prompt="How many tens? What number?", svg=rods(5, s=20, gap=8), work=fr(STEM), a="There are 5 tens in 50."),
         dict(stars=2, prompt="Count in tens. Complete the track.", svg=trk([10, None, 30, None, 50], cell=66, h=56, fs=27), a="20, 40"),
         dict(stars=2, prompt="Which pictures show 40? Circle the letters.",
              svg=options([("A", rods(4, s=16, gap=7)), ("B", loose(4, s=26)), ("C", tfn(40, cell=19, per=2)), ("D", bundles(3, loose=9, s=0.9))]),
              a="A and C. B is 4. D is 39."),
         dict(stars=2, prompt="Ali has 2 tens. Noor has 1 more ten than Ali. What is Noor's number?", svg=rods(2, s=20, gap=8),
-             work=frs("Noor has {S} tens.", "Noor's number is {B}."), a="3 tens. 30."),
-        dict(stars=3, prompt="Each bag has 10 dates. How many dates are there?", svg=packs10(5, s=44), work=fr("There are {B} dates."), a="50 dates"),
+             work=frs("{S} tens", "Noor: {B}"), a="3 tens. 30."),
+        dict(stars=3, prompt="Each bag has 10 dates. How many dates are there?", svg=packs10(5, s=44), work=fr("{B} dates"), a="50 dates"),
         dict(stars=3, prompt="Tiny says: “5 tens is equal to 5.” Is Tiny right?", svg=tfn(50, cell=19, per=5),
              work=yes_no() + fr("5 tens = {B}"), a="No. 5 tens is equal to 50."),
     ],
     exit=[
-        dict(wide=True, prompt="4 full ten frames. There are ___ tens in ___.", svg=tfn(40, cell=26, per=4), work=fr(STEM), a="There are 4 tens in 40."),
-        dict(wide=True, prompt="Ron has 4 tens. Sam has 1 more ten than Ron. What is Sam's number?", work=fr("Sam's number is {B}."), a="50"),
+        dict(wide=True, prompt="How many tens? What number?", svg=tfn(40, cell=26, per=4), work=fr(STEM), a="There are 4 tens in 40."),
+        dict(wide=True, prompt="Ron has 4 tens. Sam has 1 more ten than Ron. What is Sam's number?", work=fr("Sam: {B}"), a="50"),
     ],
 )
 
@@ -199,7 +197,6 @@ upgrade(L, {
         dict(intro="In this problem we put 30 counters into ten frames.", steps=["Loose counters are hard to count.", "Fill one frame at a time.", "Count the full frames: 10, 20, 30.", "Say: “I have made 30.”"],
              tools=[TF(30), {"k": "counters", "n": 30}], point="Groups of 10 are quicker to count than ones: 3 full tens is 30 ones."),
         dict(intro="In this problem we count bundles of 10 straws.", steps=["Touch each bundle.", "Count in tens: 10, 20, 30, 40, 50.", "Write 50 straws and 5 tens."], tools=[BU(5)]),
-        dict(intro="In this problem we count tens rods.", steps=["Count the rods: 4 tens.", "Count in tens: 10, 20, 30, 40.", "Write 4 and 40."], tools=[BU(4), H10(10, 20, 30, 40)]),
     ],
     "wedo": [
         dict(intro="In this problem we find the pictures that show 30.", steps=["Count the tens in each picture.", "Look for ones left over.", "Exactly 3 full tens is 30.", "Circle A and C."], tools=[TF(30), BU(2, 1)]),
@@ -226,3 +223,7 @@ upgrade(L, {
    "Say the dice number without counting, then check; lay real ribbons side by side; count back on fingers; count on from 10 along the line.",
    learn=dict(intro="In this part we learn 3 words: ones, ten, tens.",
               point="10 ones make 1 ten. Counting in tens is faster: 3 tens is 30 ones, so we say 10, 20, 30."))
+# sheet order (yb18): the half-width problems first, so the kept problems pair up on the 4-page sheet
+L["wedo"][2]["multistep"] = False
+L["wedo"] = [L["wedo"][i] for i in (2, 3, 0, 1)]
+L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 5, 3, 4, 6, 7)]

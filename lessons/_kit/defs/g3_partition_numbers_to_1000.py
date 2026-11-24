@@ -24,7 +24,7 @@ L = dict(
     ccss="2.NBT.A.1, 2.NBT.A.3",
     wrm="WRM Year 4 · Autumn Block 1 · Step 2",
     prereq=[
-        dict(q=f'<p class="big">47 = {SBOX} + 40</p>', a="7", slide="47 = ___ + 40"),
+        dict(q=eqs("47 = [] + 40", ar=1.6), a="7", slide="47 = ___ + 40"),
         dict(q=f'Complete. <div class="vis">{svg.part_whole(93, [90, None], r=26)}</div>', a="3", slide="93 = 90 + ___"),
         dict(q=f'Circle what the <b>3</b> is worth in 38.{choices([3, 30])}', a="30", slide="What is the 3 worth in 38?  3 or 30?"),
     ],

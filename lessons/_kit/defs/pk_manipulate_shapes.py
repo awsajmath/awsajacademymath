@@ -232,3 +232,5 @@ attach(L,
             watch="Says “moved it” only. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "manipulate")
+# the 12-counter ten frame a little smaller, so warm-up box 3 fits half the row and the check stays on page 1
+L["warm4"][2] = W4("Count the counters.", tenframe(10, 40, extra=2), "12", "Count the counters.", "Number", "last month")
