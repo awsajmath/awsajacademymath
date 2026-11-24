@@ -24,9 +24,11 @@ def choices(nums):
 # Qatari money (Tim, 24 Nov, Q7 and Q8): generic riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh; 100 dh = QR 1),
 # plain circles and notes, no real designs. No $, ¢, cents, dollars or US coin names anywhere.
 # Amounts: up to Grade 2 write the small unit ("120 dirhams"); from Grade 3 write riyals with dirhams ("QR 1.20").
-_COIN = {1: (21, '#e8c9a0'), 5: (23, '#d9d9d9'), 10: (24, '#e6e6e6'), 25: (26, '#f1df9a'), 50: (28, '#cfe3f5')}
+# One neutral color scheme on purpose (Tim): plain light-gray circles and plain light-gray rectangles with only the value,
+# never the real Qatari coin or note colors, portraits, emblems or patterns. Bigger coins for bigger values, nothing else.
+_COIN = {1: 25, 5: 27, 10: 28, 25: 30, 50: 32}
 QR_NOTES = (1, 5, 10, 50, 100, 200, 500)
-_NOTE_COL = {1: '#d9ead3', 5: '#f6e3b4', 10: '#f9cbcb', 50: '#d5e3f5', 100: '#d9f0e6', 200: '#ead7f2', 500: '#f2dccb'}
+COIN_FILL, NOTE_FILL = '#efefef', '#f4f4f4'
 
 
 def _gnum(grade):
@@ -51,19 +53,18 @@ def money(amount_dirhams, grade, short=False):
 
 
 def coins_svg(groups, gap=14, sep=34):
-    """Plain dirham coins: circles with the amount and "dh" (no real designs). groups: a list of dirham values, or a list
+    """Plain dirham coins: one neutral gray, only the value ("25 dh"), no real designs or colors. groups: a list of dirham values, or a list
     of such lists (groups drawn apart, e.g. to circle one). A value of 100 or more is drawn as a plain QR note."""
     if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
-    x, parts, H = 6, [], 64
+    x, parts, H = 6, [], 70
     for gi, g in enumerate(groups):
         for v in g:
             if v >= 100 and v % 100 == 0:
                 w, h = 92, 50
                 parts.append(_note(x, (H - h) / 2, v // 100, w, h)); x += w + gap; continue
-            r, col = _COIN.get(v, (26, '#eee'))
-            parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{col}" stroke="#333" stroke-width="2"/>'
-                         f'<text x="{x + r}" y="{H / 2 - 1}" font-size="17" font-family="Andika" font-weight="700" text-anchor="middle">{v}</text>'
-                         f'<text x="{x + r}" y="{H / 2 + 14}" font-size="11" font-family="Andika" font-weight="700" text-anchor="middle">dh</text>')
+            r = _COIN.get(v, 30)
+            parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{COIN_FILL}" stroke="#333" stroke-width="2"/>'
+                         f'<text x="{x + r}" y="{H / 2 + 5.5}" font-size="15" font-family="Andika" font-weight="700" text-anchor="middle">{v} dh</text>')
             x += 2 * r + gap
         x += sep - gap if gi < len(groups) - 1 else -gap
     W = x + 6
@@ -71,15 +72,13 @@ def coins_svg(groups, gap=14, sep=34):
 
 
 def _note(x, y, riyals, w=110, h=58):
-    col = _NOTE_COL.get(riyals, '#e8f0e0')
     fs = h * 0.42
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{col}" stroke="#333" stroke-width="2"/>'
-            f'<rect x="{x + 6}" y="{y + 6}" width="{w - 12}" height="{h - 12}" rx="3" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="4 3"/>'
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{NOTE_FILL}" stroke="#333" stroke-width="2"/>'
             f'<text x="{x + w / 2}" y="{y + h / 2 + fs * .36}" font-size="{fs:.0f}" font-family="Andika" font-weight="700" text-anchor="middle">QR {riyals}</text>')
 
 
 def notes_svg(groups, gap=14, sep=34, w=110, h=58):
-    """Plain riyal notes: rectangles with "QR 5" (no real designs). groups: a list of riyal values, or a list of lists."""
+    """Plain riyal notes: neutral gray rectangles with only the value ("QR 5"), no real designs or colors. groups: a list of riyal values, or a list of lists."""
     if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
     x, parts, H = 6, [], h + 8
     for gi, g in enumerate(groups):

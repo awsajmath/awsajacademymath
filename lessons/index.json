@@ -1432,6 +1432,17 @@
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
   {
+   "id": "K_Add_subtract_within_5_column",
+   "grade": "K",
+   "title": "Add and subtract within 5 written vertically (column form)",
+   "path": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+   "sheet": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/sheet.pdf",
+   "extra": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #32",
+   "ccss": "K.OA.A.5"
+  },
+  {
    "id": "K_Addition_add_more",
    "grade": "K",
    "title": "Addition - add more",

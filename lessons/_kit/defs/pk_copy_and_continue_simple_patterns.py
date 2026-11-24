@@ -4,9 +4,8 @@ three full repeats: carrot and apple, leaf and conker, stick and acorn; "What pa
 pattern. The ___ will come next."), the step page (notes and guidance, key questions, sentence stems, adult-led
 activities: drum "my turn, your turn", patterns outside with sticks and leaves, cubes and loose parts) and its Guide D
 teaching guide. All pictures are redrawn."""
-from defs._pk_b2 import (_gd, V, side, stack, frame, one, row, train, cards, guide, WARM_GUIDE, attach,
-                         RED, YEL, BLU, GRN)
-from defs._pk_a import choose, container
+from defs._pk_b2 import (_gd, V, side, stack, frame, one, row, train, cards, guide, WARM_GUIDE, attach, choose, container,
+                         RED, YEL, BLU)
 
 AB = lambda a, b, n=3: [a, b] * n
 
@@ -20,9 +19,9 @@ L = dict(
     wrm="WRM Reception · Autumn Block 2 · Step 5",
     student_intro="In this lesson we will copy a pattern and say what comes next.",
     warm4=[
-        dict(q=f'Circle the one that is the <b>same</b>.{V(side(frame(one("car", 90), pad=8, fill="#fff7d6"), choose(["ball", "car", "apple"], s=80, write=False), gap=50))}',
+        dict(q=f'<p>Circle the one that is the same.</p>{V(stack(frame(one("car", 100), pad=8, fill="#fff7d6"), choose(["ball", "car", "apple"], s=80, write=False), gap=26))}',
              a="the car (in the middle)", slide="Circle the one that is the same.", strand="Matching", when="last month"),
-        dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0.15, s=130), container("cup", 0.95, s=130), container("cup", 0.5, s=130), gap=40))}',
+        dict(q=f'<p>Circle the full cup.</p>{V(side(container("cup", 0.15, s=130), container("cup", 0.95, s=130), container("cup", 0.5, s=130), gap=40))}',
              a="the middle cup", slide="Circle the full cup.", strand="Capacity", when="last week"),
     ],
     prereq=[

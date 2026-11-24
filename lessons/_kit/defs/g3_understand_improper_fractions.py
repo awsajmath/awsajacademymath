@@ -305,7 +305,7 @@ L["warm4"] = [
     dict(q='<p class="big">57 + 26 =</p>', a="83", slide="57 + 26 = ___", strand="Add and subtract", when="fluency", calc=True),
     dict(q=f'Write how many dirhams.<div class="vis">{notes_svg([1], w=150, h=78)}</div><p class="frame">QR 1 = {BOX} dirhams</p>', a="100 dirhams",
          slide="QR 1 = ___ dirhams", strand="Money", when="last term", calc=False),
-    dict(q=f'Circle the <b>greater</b> fraction.{B([R(6, 2, nb=1, lab=(2, 6)), R(6, 5, nb=1, fill=C2, lab=(5, 6))], unit=200, h=44)}', a="5/6",
+    dict(q=f'Circle the <b>greater</b> fraction.{B([R(6, 2, nb=1, lab=(2, 6)), R(6, 5, nb=1, fill=C2, lab=(5, 6))], unit=120, h=40)}', a="5/6",
          slide="Circle the greater fraction: 2/6 or 5/6.", strand="Fractions", when="last week", calc=False),
     dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(3, 4, r=13, gap=36)}</div><p class="frame">{BOX} × {BOX} = 12</p>', a="3 × 4 = 12 (or 4 × 3 = 12)",
          slide="Write the multiplication for the array: ___ × ___ = 12", strand="Multiply", when="last month", calc=False),

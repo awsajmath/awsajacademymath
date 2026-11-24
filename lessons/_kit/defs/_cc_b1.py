@@ -84,7 +84,7 @@ def row(kind, n, take=0, col=None, s=46, gap=10, add=0, col2=None):
 
 
 # ---------------------------------------------------------------- column form (K)
-def col(a, op, b, c=None, fs=62, pic=None, blank=None):
+def col(a, op, b, c=None, fs=56, pic=None, blank=None):
     """a sum written in column form: a on top, op and b under it, a line, then the answer (None = a box).
     blank: 'a' or 'b' to leave that number as a box too."""
     cw = fs * 0.62

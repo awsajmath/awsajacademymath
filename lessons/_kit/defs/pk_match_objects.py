@@ -19,13 +19,13 @@ L = dict(
     wrm="WRM Reception · Autumn Block 1 · Step 1",
     warm_domains=["Colors", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Circle the <b>red</b> ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball."),
-             high=dict(q=f'Circle the <b>red</b> ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball.")),
-        dict(low=dict(q=f'Circle the <b>circle</b>.{V(choose(["triangle", "circle", "tile"], s=72, write=False))}', a="the circle (middle)", slide="Circle the circle."),
-             high=dict(q=f'Circle the <b>circle</b>.{V(choose(["triangle", "tile", "circle"], s=72, write=False))}', a="the circle (right)", slide="Circle the circle.")),
+        dict(low=dict(q=f'Circle the red ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball."),
+             high=dict(q=f'Circle the red ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball.")),
+        dict(low=dict(q=f'Circle the circle.{V(choose(["triangle", "circle", "tile"], s=72, write=False))}', a="the circle (middle)", slide="Circle the circle."),
+             high=dict(q=f'Circle the circle.{V(choose(["triangle", "tile", "circle"], s=72, write=False))}', a="the circle (right)", slide="Circle the circle.")),
     ],
     prereq=[
-        dict(q=f'What is this? Say: “I can see a ___.”{V(one("cow", 130))}', a="“I can see a cow.”", slide="What is this? Say: “I can see a ___.”"),
+        dict(q=f'What is this? Say: “I can see a ___.”{V(one("cow", 170))}', a="“I can see a cow.”", slide="What is this? Say: “I can see a ___.”"),
         dict(q=f'Show me: the same or different?{V(side(one("button", 100), one("button", 100), gap=60))}', a="the same", slide="Show me: the same or different?"),
     ],
     intro=dict(

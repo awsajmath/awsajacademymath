@@ -6,11 +6,38 @@ import math
 import svg
 from lessons import _gd  # noqa: F401
 from defs._w07_k import _place, _size, _w
-from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, line_of, plate, hand, drawbox,  # noqa: F401
+import re
+from defs import _pk_a as A
+from defs._pk_a import (pkpic, one, caption, numcard, line_of, plate, hand, drawbox, container, balance,  # noqa: F401
                         INK, BLU, HEAD, _F)
 from defs._k_addition import RED, YEL, GRN, BRN, ORG, K
 
-V = lambda s: f'<div class="vis">{s}</div>'
+_TAG = re.compile(r'<svg\b[^>]*>|</svg>')
+
+
+def flat(s):
+    """turn nested <svg> pictures into <g transform> groups, so the sheet sees one flat svg (no nested svgs to resize)."""
+    out, pos, stack_ = [], 0, []
+    for m in _TAG.finditer(s):
+        out.append(s[pos:m.start()]); pos = m.end(); t = m.group(0)
+        if t == '</svg>':
+            out.append('</svg>' if stack_.pop() == 'root' else '</g>')
+        elif not stack_:
+            stack_.append('root'); out.append(t)
+        else:
+            g = lambda a, d=0.0: float(re.search(rf'\b{a}="([-\d.]+)"', t).group(1)) if re.search(rf'\b{a}="', t) else d
+            vb = [float(v) for v in re.split(r'[ ,]+', re.search(r'viewBox="([^"]+)"', t).group(1).strip())]
+            sx, sy = g('width') / vb[2], g('height') / vb[3]
+            stack_.append('g'); out.append(f'<g transform="translate({g("x"):.2f},{g("y"):.2f}) scale({sx:.4f},{sy:.4f}) translate({-vb[0]},{-vb[1]})">')
+    out.append(s[pos:])
+    return ''.join(out)
+
+
+side = lambda *a, **k: flat(A.side(*a, **k))
+stack = lambda *a, **k: flat(A.stack(*a, **k))
+frame = lambda *a, **k: flat(A.frame(*a, **k))
+choose = lambda *a, **k: flat(A.choose(*a, **k))
+V = lambda s: f'<div class="vis">{flat(s)}</div>'
 PUR, PNK = "#7b4bb7", "#e85d9a"
 DASHB = f'fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"'
 

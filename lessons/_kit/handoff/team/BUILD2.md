@@ -27,3 +27,4 @@ Rules for every lesson you build:
 - Numbers as digits; one question per box; never two steps hidden in one sentence (split them: "1. ... 2. ...").
 - Teacher wording: short and step by step; sentence frames for students ("I see ___. There are ___.").
 - Read your text aloud once: if a 2nd-language 7-year-old could not follow it, simplify.
+- Coin labels (Tim, 24 Nov): from G3 the generic coin circles show riyal decimals (0.01, 0.05, 0.10, 0.25, 0.50) and amounts read QR 1.25; K to G2 coins show whole dirhams (25 dh). Still plain circles, no real designs.
