@@ -40,8 +40,8 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .cell .vis { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 26mm; margin: 1mm 0; }
 :root { --pic: 26mm; --wpic: 14mm; }
 body[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
-.cell .vis img, .cell .vis svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
-.warmrow .cell .vis img, .warmrow .cell .vis svg, .checkrow .cell .vis svg, .checkrow .cell .vis img { max-height: var(--wpic) !important; }
+.cell .vis > img, .cell .vis > svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
+.warmrow .cell .vis > img, .warmrow .cell .vis > svg, .checkrow .cell .vis > svg, .checkrow .cell .vis > img { max-height: var(--wpic) !important; }
 
 .cell.full .wide { flex: 1 1 auto; }
 .cell .frame, .cell .wline, .cell .choices, .cell .drawbox { flex: none; }

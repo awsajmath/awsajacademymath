@@ -22,7 +22,7 @@ def font_faces():
 
 def plain(s):
     s = re.sub(r"<svg.*?</svg>", "", s, flags=re.S)
-    s = re.sub(r'<span class="box[^"]*"></span>', " ___ ", s)
+    s = re.sub(r'<span class="box[^"]*"[^>]*></span>', " ___ ", s)
     s = re.sub(r"</p>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = H.unescape(s)
