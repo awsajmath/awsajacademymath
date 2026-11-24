@@ -40,8 +40,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Is it a square? <div class="vis">{pic(turn(SQUARE, 30), 90, "blue", write=False)}</div>{yes_no()}', a="Yes (a turned square is still a square)", slide="Is it a square?"),
-        dict(q=f'How many sides? <div class="vis">{pic(HEX, 90, "pink", write=False)}</div> {SBOX}', a="6", slide="How many sides does a hexagon have?"),
-        dict(q=f'How many vertices? <div class="vis">{pic(TRI, 90, "yellow", write=False)}</div> {SBOX}', a="3", slide="How many vertices does a triangle have?"),
+        dict(q=f'How many sides? <div class="vis">{pic(HEX, 90, "pink", write=False)}</div><p class="big">{SBOX}</p>', a="6", slide="How many sides does a hexagon have?"),
+        dict(q=f'How many vertices? <div class="vis">{pic(TRI, 90, "yellow", write=False)}</div><p class="big">{SBOX}</p>', a="3", slide="How many vertices does a triangle have?"),
     ],
     intro=dict(
         vocab=[("side", "one straight edge"), ("vertex", "where two sides meet"), ("straight", "no bends")],
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> start on a dot or corner, draw straight along the grid, count each side as you draw, stop at the right number and join back to the start.</div>
 <h4>Key model</h4><p>Squared or dotty paper and a ruler: count each side as you draw it.</p>
 <h4>Avoid</h4><p>Accepting a shape by its name only. Always count the sides and check they are straight. Tilted shapes are fine.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, time, subtract, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Review only: subtract facts, tens to 100, a take-away story, order numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: a turned square is still a square.</li><li>Count sides: a hexagon has 6.</li><li>Count vertices: a triangle has 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting sides and vertices is not secure, stay there. Run the WR TA pre-teach: hold up a hexagon, “6 vertices and 6 sides”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = one straight edge</li><li><b>vertex</b> = where two sides meet</li><li><b>straight</b> = no bends</li></ul>
@@ -107,75 +107,90 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: draw a square, rectangle, triangle and hexagon accurately. Leave the ★★★ octagon and the instructions problem until basic drawing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a shape with 5 straight sides: a pentagon. Shows: draws and names by counting sides.</li><li>Two identical rectangles: true. Shows: the same shape can be drawn more than once.</li></ul>
 <h4>Show call</h4><p>Draw a rectangle with a gap at one vertex, so two sides do not join. “Is this a rectangle? Why not?” (No. The sides do not join. Join back to the start.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I have drawn a ___ because it has ___ sides and ___ vertices.”</p><h4>Support</h4><p>Rulers, geoboards and elastic bands, shape tiles to trace.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Let students point before they write.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow cubes, base 10 blocks and a hundred square.")
 for p, g in zip(L["prereq"], [
-    _gd(point="A turned square is still a square.", say="“Is it a square? How do you know?”", ell="Frame: “It is a square because it has 4 equal sides.”",
+    _gd(intro="In this problem we check if a turned shape is a square.", point="A turned square is still a square.", say="“Is it a square? How do you know?”", ell="Frame: “It is a square because it has 4 equal sides.”",
         tier2="Turn a real square tile while students watch.", watch="Saying no because it is tilted. Response: “Turn it. Is it still 4 equal sides?”"),
-    _gd(point="Count the sides of a hexagon: 6.", say="“How many straight sides?”", ell="Point to each side and count together.",
+    _gd(intro="In this problem we count the sides of a hexagon.", point="Count the sides of a hexagon: 6.", say="“How many straight sides?”", ell="Point to each side and count together.",
         tier2="Mark a start dot; touch and count each side.", watch="Counting a side twice. Response: “Stop at your start dot.”"),
-    _gd(point="Count the vertices of a triangle: 3.", say="“How many vertices?”", ell="Gesture: pinch at each vertex and say “vertex”.",
+    _gd(intro="In this problem we count the vertices of a triangle.", point="Count the vertices of a triangle: 3.", say="“How many vertices?”", ell="Gesture: pinch at each vertex and say “vertex”.",
         tier2="Put a sticker on each vertex.", watch="Counting sides as vertices. Response: “A vertex is a point, where two sides meet.”",
         stuck="Gate: if sides and vertices are not secure, run the TA pre-teach (hexagon: 6 sides, 6 vertices)."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="A shape is defined by its number of straight sides (and vertices), not its size or tilt.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: side, vertex, straight.", point="A shape is defined by its number of straight sides (and vertices), not its size or tilt.",
                        ell="Pre-teach 3 words only: side, vertex, straight. Say each word, students repeat, trace a side on a tile.",
                        student="“I have drawn a ___ because it has ___ sides and ___ vertices.” Rehearse: choral, partner, on your own.",
                        tier2="Model first on a geoboard or dotty paper, then students copy. Keep the teacher's drawing on view.")
 for p, g in zip(L["ido"], [
-    _gd(point="Draw a rectangle along the grid lines: 4 straight sides, 2 long and 2 short.", steps="1. Start on the green dot. 2. Draw along a grid line: “1”. 3. Turn at a vertex: “2, 3, 4”. 4. Join to the start.",
+    _gd(intro="In this problem we draw a rectangle on squared paper.", point="Draw a rectangle along the grid lines: 4 straight sides, 2 long and 2 short.", steps="1. Start on the green dot. 2. Draw along a grid line: “1”. 3. Turn at a vertex: “2, 3, 4”. 4. Join to the start.",
         say="“Count each side as you draw it.”", student="“I have drawn a rectangle because it has 4 sides and 4 vertices.”",
         ell="Echo each count as the teacher draws.", tier2="Trace a rectangle tile on the grid first.",
         watch="Lines that miss the grid and go wobbly. Response: “Use the grid lines to keep it straight.”"),
-    _gd(point="Different size and shape, still a triangle: 3 straight sides.", say="“Are they both triangles? How do you know?”", student="“It is a triangle because it has 3 sides and 3 vertices.”",
+    _gd(intro="In this problem we draw 2 different triangles.", point="Different size and shape, still a triangle: 3 straight sides.", say="“Are they both triangles? How do you know?”", student="“It is a triangle because it has 3 sides and 3 vertices.”",
         ell="Teach “different”: big and small, tall and short.", tier2="Use a geoboard with elastic bands first.",
         watch="Only drawing the “usual” triangle. Response: “Draw a different one: bigger, tilted, still 3 sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="A hexagon is any shape with 6 straight sides.", say="“How many sides does a hexagon have? Count as you draw.”", ell="Partner A draws, partner B counts aloud.",
+    _gd(intro="In this problem we draw a hexagon.", point="A hexagon is any shape with 6 straight sides.", say="“How many sides does a hexagon have? Count as you draw.”", ell="Partner A draws, partner B counts aloud.",
         tier2="Give a hexagon tile to trace, then copy it.", watch="Drawing 5 sides and calling it a hexagon. Response: “Count each side out loud. Stop at 6.”"),
-    _gd(point="Sides must be straight; Tiny's shape is not a triangle.", say="“Are the sides straight? Check with a ruler.”", student="“It is not a triangle because the sides are not straight.”",
+    _gd(intro="In this problem we check Tiny's triangle.", point="Sides must be straight; Tiny's shape is not a triangle.", say="“Are the sides straight? Check with a ruler.”", student="“It is not a triangle because the sides are not straight.”",
         ell="Gesture: flat hand for straight, wavy hand for curved.", tier2="Lay a ruler along each side.",
         watch="Saying yes because it looks like a triangle. Response: “Count the straight sides. Are there any?”"),
-    _gd(point="4 vertices means 4 sides. A 4-sided shape does not have to be a square or a rectangle.", say="“Is there more than one answer?”", student="“My shape has 4 vertices and 4 sides. It is not a square.”",
+    _gd(intro="In this problem we draw Kim's shape with 4 vertices.", point="4 vertices means 4 sides. A 4-sided shape does not have to be a square or a rectangle.", say="“Is there more than one answer?”", student="“My shape has 4 vertices and 4 sides. It is not a square.”",
         ell="Frame: “It has ___ vertices. It has ___ sides.”", tier2="Put 4 counters on the dots first (not in a box shape), then join them.",
         watch="Starting a line away from a vertex and making an extra side. Response: “Start each line at a vertex.”"),
-    _gd(point="Reason about hidden parts: at least 4 sides, so not a triangle.", say="“How many sides can you see? Can it be a triangle?”", student="“It can not be a triangle because I can see 4 sides.”",
+    _gd(intro="In this problem we find out if Mo's shape can be a triangle.", point="Reason about hidden parts: at least 4 sides, so not a triangle.", say="“How many sides can you see? Can it be a triangle?”", student="“It can not be a triangle because I can see 4 sides.”",
         ell="Teach “at least”: 4 or more.", tier2="Trace each side you can see with a finger and count.",
         watch="“It must be a triangle” from the pointed top. Response: “It has at least 4 sides, so it is NOT a triangle.”"),
 ]): p["guide"] = g
 _draw = "1. Say how many sides. 2. Start on a dot. 3. Draw straight, count each side. 4. Join to the start. 5. Count the vertices."
 for p, g in zip(L["youdo"], [
-    _gd(point="Draw a square: 4 equal sides.", steps=_draw, tell="“Count the squares on each side. They must be the same.”",
+    _gd(intro="In this problem we draw a square.", point="Draw a square: 4 equal sides.", steps=_draw, tell="“Count the squares on each side. They must be the same.”",
         ell="Frame on the board: “A square has 4 sides and 4 vertices.”", tier2="Start on the green dot; trace a square tile first.",
         watch="A rectangle instead of a square. Response: “A square has 4 equal sides. Count the squares.”"),
-    _gd(point="Draw a rectangle: 2 long sides and 2 short sides.", steps=_draw, tell="“Count 6 squares for a long side and 2 squares for a short side.”",
+    _gd(intro="In this problem we draw a long rectangle.", point="Draw a rectangle: 2 long sides and 2 short sides.", steps=_draw, tell="“Count 6 squares for a long side and 2 squares for a short side.”",
         ell="Gesture long and short with hands.", tier2="Put a dot at each end of the long side first.",
         watch="Sides that do not meet at the start. Response: “Join back to your start dot.”"),
-    _gd(point="Draw a tall, thin triangle on dotty paper: still 3 straight sides.", steps=_draw, tell="“Pick 2 dots close together at the bottom and 1 dot high up. Join them.”",
+    _gd(intro="In this problem we draw a tall, thin triangle.", point="Draw a tall, thin triangle on dotty paper: still 3 straight sides.", steps=_draw, tell="“Pick 2 dots close together at the bottom and 1 dot high up. Join them.”",
         ell="Teach “tall” and “thin” with a gesture. Students say “1, 2, 3 sides” as they draw.", tier2="Circle 3 dots first, then join them with a ruler.",
         watch="Curved sides. Response: “Use a ruler. Are all the sides straight?”"),
-    _gd(point="★★ Two different squares: different sizes, both with 4 equal sides.", steps="1. Draw a small square. 2. Draw a bigger square. 3. Count the sides of each.", tell="“Different size is fine. Check that the sides are equal.”",
+    _gd(intro="In this problem we draw 2 different squares.", point="★★ Two different squares: different sizes, both with 4 equal sides.", steps="1. Draw a small square. 2. Draw a bigger square. 3. Count the sides of each.", tell="“Different size is fine. Check that the sides are equal.”",
         ell="Teach “different”: not the same size.", tier2="Give sizes: one 2 by 2, one 4 by 4.",
         watch="Drawing the same square twice. Response: “Make one bigger or tilt it.”"),
-    _gd(point="★★ Two different hexagons: each has 6 straight sides.", steps="1. Draw a hexagon, counting to 6. 2. Draw a different one: bigger, or a new shape. 3. Count the sides of each.", tell="“Count to 6 as you draw. Stop at 6. Make the second one look different.”",
+    _gd(intro="In this problem we draw 2 different hexagons.", point="★★ Two different hexagons: each has 6 straight sides.", steps="1. Draw a hexagon, counting to 6. 2. Draw a different one: bigger, or a new shape. 3. Count the sides of each.", tell="“Count to 6 as you draw. Stop at 6. Make the second one look different.”",
         ell="Word bank: hexagon = 6.", tier2="Put 6 counters on dots, then join them in order.",
         watch="5 or 7 sides. Response: “Count each side out loud as you draw.”", reveals="Draws a shape to a given number of sides."),
-    _gd(point="★★ It looks like a triangle but has 4 sides.", steps="1. Mark each side. 2. Count. 3. 3 sides? Then it is a triangle.", tell="“Look at the bottom. Is it one side or two?”",
+    _gd(intro="In this problem we check if Sam is right.", point="★★ It looks like a triangle but has 4 sides.", steps="1. Mark each side. 2. Count. 3. 3 sides? Then it is a triangle.", tell="“Look at the bottom. Is it one side or two?”",
         ell="Frame: “It is not a triangle because it has ___ sides.”", tier2="Forced choice: “3 sides or 4 sides?”",
         watch="Agreeing with Sam by look. Response: “Count the sides. A triangle has 3.”"),
-    _gd(point="★★★ 8 vertices means 8 sides: an octagon.", steps="1. 8 vertices means 8 sides. 2. Draw, counting each side. 3. Join to the start. 4. Name it.", tell="“It can be any shape with 8 straight sides.”",
+    _gd(intro="In this problem we draw a shape with 8 vertices.", point="★★★ 8 vertices means 8 sides: an octagon.", steps="1. 8 vertices means 8 sides. 2. Draw, counting each side. 3. Join to the start. 4. Name it.", tell="“It can be any shape with 8 straight sides.”",
         ell="Word bank: octagon = 8.", tier2="Put 8 counters on dots first.",
         watch="Losing count of the sides. Response: “Mark each side with a tick as you draw.”", reveals="Skip if overloaded."),
-    _gd(point="★★★ Follow position words: middle, above, below.", steps="1. Read one sentence. 2. Draw that shape. 3. Read the next. 4. Check the place: above, below.", tell="“Read all three before you start. Leave room above and below.”",
+    _gd(intro="In this problem we draw 3 shapes in the right places.", point="★★★ Follow position words: middle, above, below.", steps="1. Read one sentence. 2. Draw that shape. 3. Read the next. 4. Check the place: above, below.", tell="“Read all three before you start. Leave room above and below.”",
         ell="Teach above and below with a gesture.", tier2="Read one instruction at a time and cover the rest.",
         watch="Mixing up above and below. Response: “Above is higher up the page.”", reveals="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Draw and name a pentagon by counting sides.", ell="Read the prompt aloud.", tier2="Allow a ruler and a shape tile to trace.",
+    _gd(intro="In this problem we draw a shape with 5 straight sides.", point="Draw and name a pentagon by counting sides.", ell="Read the prompt aloud.", tier2="Allow a ruler and a shape tile to trace.",
         watch="Naming it by look. Response tomorrow: “Count the sides first, then name it.”", reveals="Draws and names by counting sides."),
-    _gd(point="The same shape can be drawn twice: true.", ell="Teach “the same”: same size, same shape.", tier2="Allow a geoboard to try it first.",
+    _gd(intro="In this problem we draw 2 rectangles that are the same.", point="The same shape can be drawn twice: true.", ell="Teach “the same”: same size, same shape.", tier2="Allow a geoboard to try it first.",
         watch="Saying no because each drawing must be different. Response: “Draw it, then draw it again.”", reveals="Reasons that a shape can be repeated."),
 ]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 boxes, 1-2 easier, 3-4 harder (Tim, 24 Nov). Never today's skill.
+L["warm4"] = [
+    dict(q='<p class="big">10 − 3 =</p>', a="7", slide="10 − 3 = ___", strand="Subtract", when="fluency", calc=True),
+    dict(q=f'Complete.<p class="frame">30 + {BOX} = 100</p>', a="70",
+         slide="30 + ___ = 100", strand="Add", when="last month", calc=False),
+    dict(q=f'There are 48 dates. 6 are eaten. How many are left?<p class="frame">{BOX} dates</p>', a="42 dates",
+         slide="There are 48 dates. 6 are eaten. How many are left?", strand="Subtract", when="last week", calc=False),
+    dict(q=f'Order from smallest to greatest.<div class="vis">{svg.digit_cards([41, 14, 40], w=64, h=52).replace('fill="white"', 'fill="#fff3c4"')}</div><p class="frame">{BOX} {BOX} {BOX}</p>', a="14, 40, 41",
+         slide="Order from smallest to greatest: 41, 14, 40", strand="Compare", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will draw 2D shapes with straight sides."
