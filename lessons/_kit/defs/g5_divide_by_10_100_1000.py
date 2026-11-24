@@ -228,3 +228,66 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Frame: “Jo is not correct because ___.”", tier2="Allow a place value chart.",
         watch="Agreeing with Jo. Note it: re-teach that digits move right."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, test formats) ----------
+from defs._yb22 import add_intros, add_tools, tf_rows, mc, calc, PV, big_boxes, warm_text, warm_guide, fix_prompts
+
+fix_prompts(L)
+L["wedo"][1]["calc"] = False
+L["youdo"][3]["calc"] = False
+L["prereq"][0] = dict(q=f'3.2 × 100 = ? Circle.{choices(["32", "320", "3,200"])}', a="320",
+                      slide="3.2 × 100 = ? 32, 320 or 3,200?", guide=L["prereq"][0]["guide"])
+L["prereq"][2] = dict(q=f'4,200 ÷ 100 = ? Circle.{choices(["42", "420", "4.2"])}', a="42",
+                      slide="4,200 ÷ 100 = ? 42, 420 or 4.2?", guide=L["prereq"][2]["guide"])
+L["wedo"][2]["svg"] = chain(["40.8", None, None], ["÷ 2", "÷ 10"], fs=34, bh=96, gap=80, minw=100)
+L["wedo"][3].update(prompt="Compare. Circle &lt;, &gt; or =.",
+                    work=f'<p class="big">5.7 ÷ 10</p>{choices(["&lt;", "&gt;", "="])}<p class="big">57 ÷ 100</p>')
+# test formats: 4-option multiple choice and true / false equations
+L["youdo"][1] = dict(stars=1, prompt="Which is equal to 48 ÷ 100? Circle it.", work=mc(["4.8", "0.48", "0.048", "4,800"]),
+                     a="b) 0.48 (the digits move 2 places to the right)",
+                     guide=_gd(point="★ Pick the quotient: ÷ 100 moves the digits 2 places to the right.",
+                               steps="1. ÷ 100: 2 places right. 2. 4 tens become 4 tenths; 8 ones become 8 hundredths. 3. Circle 0.48.",
+                               tell="“Dividing makes it smaller. 4,800 is bigger, so it cannot be right.”",
+                               ell="Read the 4 choices aloud. Frame: “48 ÷ 100 = ___ because the digits move ___ places.”",
+                               tier2="Put 48 on a place value chart; slide each counter 2 columns right.",
+                               watch="Circling 4.8 (1 place) or 0.048 (3 places). Response: “÷ 100 is 2 places. Count them on the chart.”"))
+L["youdo"][6] = dict(stars=3, prompt="Circle True or False for each one.",
+                     work=tf_rows("64 ÷ 10 = 6.4", "5,400 ÷ 100 = 540", "7 ÷ 1,000 = 0.007"),
+                     a="True. False (5,400 ÷ 100 = 54). True.",
+                     guide=_gd(point="★★★ Test each equation: count the places, then check.",
+                               steps="1. Read one equation. 2. Count the places for ÷ 10, ÷ 100, ÷ 1,000. 3. Move the digits right. 4. Same: True. Not the same: False.",
+                               tell="“Check every one. Zeros that only hold a place do not count as digits that move.”",
+                               ell="Teach True = right, False = not right. Frame: “It is false because ___.”",
+                               tier2="One place value chart; check one equation at a time.",
+                               watch="Calling 5,400 ÷ 100 = 540 true. Response: “5 thousands, 2 places right: 5 tens. 54.”",
+                               reveals="Checks a quotient with the place value rule."))
+L["student_intro"] = "In this lesson we will divide by 10, 100 and 1,000. The digits move to the right."
+L["warm4"] = [
+    dict(q=calc("56 ÷ 7 ="), a="8", slide="56 ÷ 7 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=calc("3.4 × 100 ="), a="340", slide="3.4 × 100 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=calc("1,000 − 368 ="), a="632", slide="1,000 − 368 = ___", strand="Subtract", when="last month", calc=True),
+    dict(q=f'Circle the triangle with a right angle.{choices(["right", "acute", "obtuse"])}', a="right",
+         slide="A triangle has one right angle. Is it right, acute or obtuse?", strand="Geometry", when="last term", calc=False),
+]
+L["warm4"][3]["q"] = f'A triangle has one right angle. What kind is it? Circle.{choices(["right", "acute", "obtuse"])}'
+warm_text(L, "divide facts (fluency), multiply by 100 (last week), subtract (last month), triangles (last term)")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; draw a square corner for box 4.")
+add_intros(L,
+    prereq=["In this problem we multiply a decimal by 100.", "In this problem we find the value of a digit.", "In this problem we divide a whole number by 100."],
+    ido=["In this problem we use the Gattegno chart to divide by 10 and 100.", "In this problem we divide 210 by 10.", "In this problem we divide 210 by 1,000."],
+    wedo=["In this problem we draw the arrows for 43.4 ÷ 100.", "In this problem we divide 123 by 1, 10, 100 and 1,000.",
+          "In this problem we divide by 20: by 2, then by 10.", "In this problem we compare two quotients."],
+    youdo=["In this problem we follow the arrows for 64 ÷ 10.", "In this problem we choose the answer to 48 ÷ 100.",
+           "In this problem we draw the arrows for 35 ÷ 100.", "In this problem we divide 3 numbers.",
+           "In this problem we find the missing numbers.", "In this problem we divide by 10 three times.",
+           "In this problem we check if each equation is true.", "In this problem we check Tiny's answer and explain."],
+    exit=["In this problem we divide 506 and 2.4 by 100.", "In this problem we check Jo's answer and explain."])
+C = ["Th", "H", "T", "O", "t", "h", "th"]
+add_tools(L, "prereq", [[PV("3.2", C[1:5])], [PV("5.06", ["O", "t", "h"])], [PV("4200", C[:4])]])
+add_tools(L, "ido", [[PV("3", ["O", "t"])], [PV("210", C[1:5])], [PV("210", C[1:6])]])
+add_tools(L, "wedo", [[PV("43.4", C[2:7])], [PV("123", C[1:7])], [PV("40.8", C[2:6])], [PV("5.7", C[3:6])]])
+add_tools(L, "youdo", [[PV("64", C[2:5])], [PV("48", C[2:6])], [PV("35", C[2:6])], [PV("614", C[1:7])],
+                       [PV("332", C[1:7])], [PV("586", C[1:7])], [PV("5400", C[:5])], [PV("3006", C[:6])]])
+add_tools(L, "exit", [[PV("506", C[1:6])], [PV("63", C[2:6])]])
+big_boxes(L)

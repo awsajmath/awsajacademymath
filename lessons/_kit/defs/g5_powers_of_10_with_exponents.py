@@ -237,3 +237,73 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “which way” = left or right.", tier2="Allow a place value chart.",
         watch="0.45 or 45,000. Note it: re-teach direction and counting places."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, test formats) ----------
+from defs._yb22 import add_intros, add_tools, tf_rows, mc, calc, PV, big_boxes, warm_text, warm_guide, fix_prompts
+
+fix_prompts(L)
+EXPL = f'<p class="frame">Each time the exponent goes up by 1, the digits move {BOX} more place to the {BOX}.</p>'
+L["wedo"][1]["work"] = EXPL
+L["wedo"][3]["work"] = EXPL
+L["prereq"][0] = dict(q=f'10 × 10 × 10 = ? Circle.{choices(["30", "100", "1,000"])}', a="1,000",
+                      slide="10 × 10 × 10 = ? 30, 100 or 1,000?", guide=L["prereq"][0]["guide"])
+L["prereq"][1] = dict(q=f'3.9 × 100 = ? Circle.{choices(["39", "390", "3.900"])}', a="390",
+                      slide="3.9 × 100 = ? 39, 390 or 3.900?", guide=L["prereq"][1]["guide"])
+L["prereq"][2] = dict(q=f'7.3 ÷ 10 = ? Circle.{choices(["73", "0.73", "0.073"])}', a="0.73",
+                      slide="7.3 ÷ 10 = ? 73, 0.73 or 0.073?", guide=L["prereq"][2]["guide"])
+# test formats (5.NBT.A.2 test item: × and ÷ by 10¹, 10², 10³ and explain the pattern): multiple choice, true / false
+L["youdo"][0] = dict(stars=1, prompt="Which is equal to 10³? Circle it.", work=mc(["30", "100", "1,000", "10,000"]),
+                     a="c) 1,000 (10 × 10 × 10)",
+                     guide=_gd(point="★ 10³ means 3 tens multiplied: 10 × 10 × 10 = 1,000, not 10 × 3.",
+                               steps="1. Read the exponent: 3. 2. Write 10 three times: 10 × 10 × 10. 3. Multiply: 1,000. 4. Circle c.",
+                               tell="“Look out: 10³ is not 10 × 3.”",
+                               ell="Read the choices aloud. Frame: “10³ means 10 × 10 × 10. It is ___.”",
+                               tier2="Use the powers of 10 table from Learn. Point to the row with exponent 3.",
+                               watch="Circling 30 (10 × 3). Response: “The exponent tells how many 10s we multiply. Write them out.”"))
+L["youdo"][6] = dict(stars=3, prompt="Circle True or False for each one.",
+                     work=tf_rows("5.82 × 10² = 582", "149.3 ÷ 10¹ = 1,493", "5.82 × 10³ = 5,820"),
+                     a="True. False (149.3 ÷ 10¹ = 14.93). True.",
+                     guide=_gd(point="★★★ Test each equation: the exponent is the number of places; × goes left, ÷ goes right.",
+                               steps="1. Read the exponent. 2. × : move the digits left. ÷ : move them right. 3. Compare with the answer. 4. Circle True or False.",
+                               tell="“Check the sign first: × or ÷? Then count the places.”",
+                               ell="Teach True = right, False = not right. Frame: “It is false because the digits move ___.”",
+                               tier2="Place value chart; check one equation at a time; say the stem for each.",
+                               watch="Calling 149.3 ÷ 10¹ = 1,493 true (moved the wrong way). Response: “÷ makes it smaller. Which way do the digits move?”",
+                               reveals="Uses the exponent and the sign together, as on the test."))
+L["student_intro"] = "In this lesson we will multiply and divide by 10¹, 10² and 10³. The exponent tells how many places the digits move."
+L["warm4"] = [
+    dict(q=calc("9 × 6 ="), a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=calc("2.47 × 10 ="), a="24.7", slide="2.47 × 10 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=calc("4,005 − 1,238 ="), a="2,767", slide="4,005 − 1,238 = ___", strand="Subtract", when="last month", calc=True),
+    dict(q=f'A square has a perimeter of 28 cm. Find one side.<p class="frame">{BOX} cm</p>', a="7 cm",
+         slide="A square has a perimeter of 28 cm. How long is one side?", strand="Measurement", when="last term", calc=False),
+]
+warm_text(L, "multiply facts (fluency), × 10 with decimals (last week), subtract (last month), perimeter (last term)")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; draw the square for box 4.")
+add_intros(L,
+    prereq=["In this problem we multiply 10s together.", "In this problem we multiply a decimal by 100.", "In this problem we divide a decimal by 10."],
+    ido=["In this problem we find 6 × 10¹, 10² and 10³ and look for the pattern.", "In this problem we multiply 4.6 by 10².", "In this problem we divide 52 by 10³."],
+    wedo=["In this problem we write numbers as powers of 10.", "In this problem we multiply 7.25 by 10¹, 10² and 10³ and explain.",
+          "In this problem we draw the arrows for 380 ÷ 10².", "In this problem we divide 450 by 10¹, 10² and 10³ and explain."],
+    youdo=["In this problem we choose the number equal to 10³.", "In this problem we follow the arrows for 3.4 × 10².",
+           "In this problem we draw the arrows for 68 ÷ 10¹.", "In this problem we multiply and divide by powers of 10.",
+           "In this problem we find the missing exponents.", "In this problem we find 3 numbers and order them.",
+           "In this problem we check if each equation is true.", "In this problem we share 640 g among 10³ paper clips."],
+    exit=["In this problem we multiply 6.3 by 10².", "In this problem we divide 45 by 10³ and explain the move."])
+C = ["Th", "H", "T", "O", "t", "h", "th"]
+add_tools(L, "prereq", [[{"k": "multchart", "col": 10}], [PV("3.9", C[1:5])], [PV("7.3", C[2:6])]])
+add_tools(L, "ido", [[PV("6", C[:4])], [PV("4.6", C[1:5])], [PV("52", C[2:7])]])
+add_tools(L, "wedo", [[PV("1000", C[:4])], [PV("7.25", C[:6])], [PV("380", C[1:5])], [PV("450", C[1:6])]])
+add_tools(L, "youdo", [[PV("1000", C[:4])], [PV("3.4", C[1:5])], [PV("68", C[2:5])], [PV("0.75", C[1:7])],
+                       [PV("2.5", C[:5])], [PV("6.5", C[1:5])], [PV("5.82", C[:6])], [PV("640", C[1:6])]])
+add_tools(L, "exit", [[PV("6.3", C[1:5])], [PV("45", C[2:7])]])
+big_boxes(L)
+# layout fixes
+EXPL2 = f'<p class="frame">The exponent goes up by one each time.</p><p class="frame">The digits move one more place to the:</p>{choices(["left", "right"])}'
+L["wedo"][1]["work"] = EXPL2
+L["wedo"][3]["work"] = EXPL2
+L["ido"][0]["wide"] = True
+L["youdo"][7]["wide"] = True
+L["ido"][0]["multistep"] = False
+L["youdo"][7]["multistep"] = False
