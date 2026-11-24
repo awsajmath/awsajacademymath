@@ -1,0 +1,591 @@
+"""Math word bank: one English term per idea, the same kid definition in every grade, sentence frames,
+and the Arabic school word with an English-letter transliteration (key words only, never sentences).
+
+Teacher's rule (Tim): "use standard language across grades: simple, ELL and SPED friendly but still accurate",
+one word bank and sentence frames used in teacher notes and slides; Arabic key words on student sheets, slides and
+teacher wording where appropriate; "with the arabic have english letter equivalent for those who cannot read arabic
+script, only use for key words not sentences".
+
+    from wordbank import ar, translit, entry, frames, standard, unknown_terms
+    ar("number line")        -> "خط الأعداد"
+    translit("Fractions")    -> "kasr"
+    standard("top-heavy")    -> "improper fraction"
+    frames("G2")             -> [(term, frame), ...] for every term first used in Grade 2 or before
+    unknown_terms(L)         -> vocab terms in lesson L that the bank does not know
+
+Arabic: Modern Standard Arabic school math words as used in Gulf (Qatar) classrooms, single words without the article
+where the word stands alone, no diacritics unless needed. conf="check" marks a word the teacher should confirm is the
+usual Qatari classroom word (these go on the teacher's decisions page). WORDBANK.md is the readable table.
+"""
+import re
+
+GRADES = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
+GRADE_NAME = {"PK4": "PK", "Kindergarten": "K", "Grade 1": "G1", "Grade 2": "G2", "Grade 3": "G3", "Grade 4": "G4", "Grade 5": "G5"}
+
+STRANDS = ["Counting", "Place value", "Add and subtract", "Multiply and divide", "Fractions", "Decimals and percents",
+           "Measurement", "Time", "Money", "Geometry", "Data", "Position and direction", "Algebra and patterns",
+           "Problem solving"]
+
+
+def E(term, strand, grade, kid, frames, ar, tr, conf="sure", syn=(), keep=(), avoid=()):
+    """syn: other words that mean this and that we replace with the term in teacher notes and slides.
+    keep: other words students still meet in problems (read them, but teach and say the term).
+    avoid: words we never use for this idea (standard() still maps them, so a check can flag them)."""
+    return dict(term=term, strand=strand, grade=grade, kid=kid, frames=list(frames), ar=ar, tr=tr, conf=conf,
+                syn=list(syn), keep=list(keep), avoid=list(avoid))
+
+
+BANK = [
+    # ------------------------------------------------------------------ Counting
+    E("count", "Counting", "PK", "Touch each one and say one number.", ["I count: 1, 2, 3, ___."], "عدّ", "'add"),
+    E("number", "Counting", "PK", "It tells how many.", ["The number is ___."], "عدد", "'adad"),
+    E("how many", "Counting", "PK", "The last number we say when we count.", ["There are ___."], "كم", "kam",
+      avoid=["the amount"]),
+    E("same", "Counting", "PK", "Not more, not fewer.", ["___ and ___ are the same."], "نفس العدد", "nafs al-'adad", "check",
+      syn=["the same", "same amount", "same number"]),
+    E("more", "Counting", "K", "A greater number of things.", ["___ has more than ___."], "أكثر", "akthar"),
+    E("fewer", "Counting", "PK", "A smaller number of things you count.", ["___ has fewer than ___."], "أقل", "aqall",
+      keep=["less"]),
+    E("1 more", "Counting", "PK", "The next number when we count.", ["1 more than ___ is ___."], "أكثر بواحد", "akthar bi-wahid", "check",
+      avoid=["plus one", "add one more"]),
+    E("1 less", "Counting", "PK", "The number just before.", ["1 less than ___ is ___."], "أقل بواحد", "aqall bi-wahid", "check"),
+    E("10 more", "Counting", "K", "The number with 1 more ten.", ["10 more than ___ is ___."], "أكثر بعشرة", "akthar bi-'ashara", "check"),
+    E("10 less", "Counting", "K", "The number with 1 less ten.", ["10 less than ___ is ___."], "أقل بعشرة", "aqall bi-'ashara", "check",
+      syn=["ten fewer", "10 fewer"]),
+    E("before", "Counting", "PK", "The number just before: 1 less.", ["___ comes before ___."], "قبل", "qabl", avoid=["behind"]),
+    E("after", "Counting", "PK", "The number just after: 1 more.", ["___ comes after ___."], "بعد", "ba'd", keep=["next"], avoid=["in front of"]),
+    E("between", "Counting", "K", "In the middle of two numbers.", ["___ is between ___ and ___."], "بين", "bayn"),
+    E("count on", "Counting", "G1", "Start at a number and say 1 more each time.", ["I start at ___. I count on: ___, ___, ___."], "العدّ التصاعدي", "al-'add at-tasa'udi", "check",
+      syn=["count forwards", "forwards"], avoid=["count up"]),
+    E("count back", "Counting", "G1", "Start at a number and say 1 less each time.", ["I start at ___. I count back: ___, ___, ___."], "العدّ التنازلي", "al-'add at-tanazuli", "check",
+      syn=["count backwards", "backwards"], avoid=["count down"]),
+    E("skip count", "Counting", "G1", "Count on by the same number each time.", ["I skip count in ___s: ___, ___, ___."], "العدّ القفزي", "al-'add al-qafzi", "check",
+      keep=["count in 2s", "count in 3s", "count in 5s", "count in 10s"], avoid=["jump count"]),
+    E("subitize", "Counting", "PK", "See how many without counting.", ["I see ___ without counting."], "إدراك العدد", "idrak al-'adad", "check",
+      syn=["without counting"]),
+    E("order", "Counting", "K", "Put numbers from smallest to greatest.", ["In order: ___, ___, ___."], "ترتيب", "tartib", syn=["in order"]),
+    E("greatest", "Counting", "K", "The one that is the most.", ["___ is the greatest."], "الأكبر", "al-akbar", syn=["biggest", "largest"]),
+    E("smallest", "Counting", "K", "The one that is the least.", ["___ is the smallest."], "الأصغر", "al-asghar", syn=["least"]),
+    E("number track", "Counting", "K", "Boxes with one number in each.", ["The missing number is ___."], "شريط الأعداد", "sharit al-a'dad", "check"),
+    E("number line", "Counting", "K", "Numbers at points on a line, in order.", ["___ is on the number line between ___ and ___."], "خط الأعداد", "khatt al-a'dad"),
+    E("mark", "Counting", "K", "A small line for one number.", ["The mark shows ___."], "علامة", "'alama", syn=["tick", "tick mark"]),
+    E("interval", "Counting", "G1", "The gap between two marks.", ["Each interval is worth ___."], "فترة", "fatra", "check",
+      syn=["equal intervals", "equal divisions", "gap"]),
+    E("halfway", "Counting", "K", "The middle of two numbers.", ["Halfway between ___ and ___ is ___."], "المنتصف", "al-muntasaf",
+      syn=["midpoint", "the middle"]),
+    E("hundred square", "Counting", "K", "A grid of the numbers 1 to 100.", ["___ is under ___ on the hundred square."], "لوحة المئة", "lawhat al-mi'a", "check",
+      avoid=["hundred chart", "number grid", "100 chart"]),
+    E("120 chart", "Counting", "G1", "The numbers 1 to 120 in rows of 10.", ["___ is 10 more than ___."], "لوحة 120", "lawhat 120", "check"),
+    E("five frame", "Counting", "PK", "A frame with 5 boxes in a row.", ["___ in the five frame. ___ more make 5."], "إطار الخمسة", "itar al-khamsa", "check"),
+    E("ten frame", "Counting", "K", "A frame with 10 boxes, 2 rows of 5.", ["___ in the ten frame. ___ more make 10."], "إطار العشرة", "itar al-'ashara", "check"),
+    E("estimate", "Counting", "K", "A close answer, not exact.", ["I estimate about ___."], "تقدير", "taqdir", keep=["about"], avoid=["guess"]),
+    E("even", "Counting", "G2", "Makes pairs with none left over.", ["___ is even because ___."], "زوجي", "zawji"),
+    E("odd", "Counting", "G2", "Makes pairs with 1 left over.", ["___ is odd because ___."], "فردي", "fardi"),
+    # ------------------------------------------------------------------ Place value
+    E("numeral", "Place value", "K", "A number written with digits: 114.", ["The numeral is ___."], "العدد بالأرقام", "al-'adad bil-arqam", "check"),
+    E("digit", "Place value", "G1", "One of the symbols 0 to 9.", ["The digit ___ is in the ___ place."], "رقم", "raqm", avoid=["figure"]),
+    E("ones", "Place value", "K", "Single things, not in a group of 10.", ["There are ___ ones."], "الآحاد", "al-ahad", avoid=["units", "unit"]),
+    E("ten", "Place value", "K", "10 ones together.", ["___ tens is ___."], "عشرة", "'ashara", syn=["tens", "group of 10", "groups of 10"], avoid=["a stick"]),
+    E("hundred", "Place value", "G1", "10 tens together.", ["___ hundreds is ___."], "مئة", "mi'a", syn=["hundreds"]),
+    E("thousand", "Place value", "G3", "10 hundreds together.", ["___ thousands is ___."], "ألف", "alf", syn=["thousands"]),
+    E("place", "Place value", "G1", "Where a digit is in a number.", ["The ___ is in the ___ place."], "منزلة", "manzila", avoid=["column"]),
+    E("value", "Place value", "G2", "What a digit is worth.", ["The value of the ___ is ___."], "قيمة", "qima"),
+    E("place value", "Place value", "G3", "A digit's place tells its value.", ["In ___, the ___ has a value of ___."], "القيمة المنزلية", "al-qima al-manziliyya"),
+    E("place value chart", "Place value", "G2", "A chart with a column for each place.", ["___ goes in the ___ column."], "جدول المنازل", "jadwal al-manazil", "check"),
+    E("represent", "Place value", "G1", "Stands for, is worth.", ["The ___ represents ___."], "يمثل", "yumaththil", syn=["represents", "stands for"]),
+    E("partition", "Place value", "G1", "Split a number into parts.", ["___ = ___ + ___."], "تجزئة", "tajzi'a", "check",
+      syn=["split", "break apart", "decompose"]),
+    E("exchange", "Place value", "G1", "Swap 10 of one place for 1 of the next.", ["I exchange 10 ___ for 1 ___."], "إعادة التجميع", "i'adat at-tajmi'", "check",
+      keep=["regroup"], avoid=["carry", "borrow"]),
+    E("placeholder", "Place value", "G3", "A 0 that keeps a place when it is empty.", ["The 0 is a placeholder in the ___ place."], "صفر", "sifr", "check",
+      syn=["place holder", "placeholder zero"]),
+    E("round", "Place value", "G3", "Change to the nearest ten, hundred, or other.", ["___ rounded to the nearest ___ is ___."], "تقريب", "taqrib",
+      syn=["nearest", "round to the nearest"], avoid=["round off"]),
+    E("compare", "Place value", "G1", "Find which is greater or less.", ["___ is greater than ___."], "مقارنة", "muqarana"),
+    E("greater than", "Place value", "K", "More than (>).", ["___ > ___. ___ is greater than ___."], "أكبر من", "akbar min",
+      syn=["more than", ">"], avoid=["bigger than"]),
+    E("less than", "Place value", "K", "Not as much as (<).", ["___ < ___. ___ is less than ___."], "أصغر من", "asghar min",
+      syn=["<"], avoid=["smaller than"]),
+    E("equal to", "Place value", "K", "The same value (=).", ["___ = ___. ___ is equal to ___."], "يساوي", "yusawi",
+      syn=["is equal to", "equals", "=", "equal"]),
+    E("multiple of 10", "Place value", "K", "A number in the 10 times table: 10, 20, 30.", ["___ is a multiple of 10."], "مضاعف العشرة", "muda'af al-'ashara",
+      syn=["multiple of 100", "multiple of 1,000", "next ten", "next 10"]),
+    E("symbol", "Place value", "G3", "A sign or letter that stands for something.", ["The symbol ___ stands for ___."], "رمز", "ramz"),
+    E("Roman numerals", "Place value", "G3", "Letters that stand for numbers: I, V, X.", ["___ in Roman numerals is ___."], "الأرقام الرومانية", "al-arqam ar-rumaniyya",
+      syn=["roman numeral"]),
+    # ------------------------------------------------------------------ Add and subtract
+    E("add", "Add and subtract", "K", "Put together to find the total.", ["___ + ___ = ___.", "I add ___ and ___."], "جمع", "jam'",
+      syn=["plus", "+", "join"], keep=["put together"]),
+    E("total", "Add and subtract", "PK", "The answer when we add.", ["The total is ___."], "المجموع", "al-majmu'",
+      syn=["sum", "in total", "in all"], keep=["altogether", "all together"]),
+    E("subtract", "Add and subtract", "K", "Take a part away.", ["___ − ___ = ___.", "I subtract ___ from ___."], "طرح", "tarh",
+      syn=["minus", "−", "take away"], avoid=["less"]),
+    E("left", "Add and subtract", "G2", "What is still there after we take away.", ["There are ___ left."], "الباقي", "al-baqi",
+      syn=["remaining", "left over", "spare"]),
+    E("difference", "Add and subtract", "G3", "How many more or fewer one is.", ["The difference between ___ and ___ is ___."], "الفرق", "al-farq",
+      keep=["how many more", "how many fewer"]),
+    E("part", "Add and subtract", "K", "Some of the whole.", ["___ and ___ are the parts."], "جزء", "juz'", syn=["the other part"], avoid=["piece", "bit"]),
+    E("whole", "Add and subtract", "K", "All of it, every part together.", ["The whole is ___."], "الكل", "al-kull"),
+    E("number bond", "Add and subtract", "K", "A whole and its two parts.", ["___ and ___ make ___."], "رابطة عددية", "rabita 'adadiyya", "check",
+      syn=["bond", "bond to 10", "bond to 100", "number bond to 10", "make 10", "make a ten", "complement"], avoid=["number pair"]),
+    E("part-whole model", "Add and subtract", "K", "A picture of the whole and its parts.", ["The whole is ___. The parts are ___ and ___."], "نموذج الجزء والكل", "namudhaj al-juz' wal-kull", "check"),
+    E("fact family", "Add and subtract", "K", "3 numbers, 2 add facts, 2 subtract facts.", ["___ + ___ = ___, so ___ − ___ = ___."], "عائلة الحقائق", "'a'ilat al-haqa'iq", "check",
+      avoid=["turnaround facts"]),
+    E("column method", "Add and subtract", "G2", "Line up the places; start with the ones.", ["Ones first: ___ + ___ = ___."], "الطريقة العمودية", "at-tariqa al-'amudiyya", "check",
+      syn=["line up", "ones first", "check each column"], avoid=["stack it"]),
+    E("column", "Add and subtract", "G2", "A line of places going down.", ["___ is in the ___ column."], "عمود", "'amud"),
+    E("row", "Multiply and divide", "G2", "A line going across.", ["There are ___ in each row."], "صف", "saff"),
+    E("inverse", "Add and subtract", "G2", "The operation that undoes it.", ["___ is the inverse of ___."], "العملية العكسية", "al-'amaliyya al-'aksiyya",
+      avoid=["opposite"]),
+    E("equation", "Add and subtract", "G4", "A number sentence with =.", ["___ = ___."], "معادلة", "mu'adala", syn=["number sentence"]),
+    E("operation", "Add and subtract", "G4", "+, −, × or ÷.", ["The operation is ___ because ___."], "عملية", "'amaliyya"),
+    E("bar model", "Add and subtract", "G2", "Bars that show the whole and its parts.", ["The whole bar is ___. One part is ___."], "نموذج الأشرطة", "namudhaj al-ashrita", "check"),
+    E("double", "Add and subtract", "G2", "Add the same number again: 2 times.", ["Double ___ is ___."], "ضعف", "di'f"),
+    E("cross a ten", "Add and subtract", "G1", "Go past a multiple of 10.", ["I make 10, then add ___."], "تجاوز العشرة", "tajawuz al-'ashara", "check",
+      syn=["across a 10", "across a ten", "bridge 10"]),
+    E("mental", "Add and subtract", "G5", "Done in your head.", ["I can do ___ in my head."], "الحساب الذهني", "al-hisab adh-dhihni", syn=["mental math", "in your head"]),
+    E("efficient", "Problem solving", "G2", "Quick and correct, with few steps.", ["The efficient way is ___ because ___."], "فعال", "fa''al", "check"),
+    E("step", "Problem solving", "G2", "One part of the working.", ["Step 1: ___. Step 2: ___."], "خطوة", "khutwa"),
+    E("strategy", "Problem solving", "G1", "A way to solve it.", ["My strategy is ___."], "استراتيجية", "istiratijiyya"),
+    E("check", "Problem solving", "G1", "Do it another way to see it is right.", ["I check with ___."], "تحقق", "tahaqquq"),
+    E("two-step", "Problem solving", "G2", "Needs two calculations, one after the other.", ["First ___. Then ___."], "خطوتان", "khutwatan", "check",
+      syn=["two steps", "multi-step", "first", "then", "one step at a time"]),
+    E("unknown", "Algebra and patterns", "G4", "The number we need to find.", ["The unknown is ___."], "المجهول", "al-majhul", syn=["missing number"]),
+    # ------------------------------------------------------------------ Multiply and divide
+    E("equal groups", "Multiply and divide", "G2", "Groups with the same number in each.", ["There are ___ equal groups of ___."], "مجموعات متساوية", "majmu'at mutasawiya",
+      syn=["groups of", "groups of 3", "each"], avoid=["lots of", "sets of"]),
+    E("multiply", "Multiply and divide", "G2", "Find the total of equal groups.", ["___ × ___ = ___.", "___ groups of ___ is ___."], "ضرب", "darb",
+      syn=["times", "×", "multiply by 3", "10 times"], avoid=["times-ing"]),
+    E("product", "Multiply and divide", "G4", "The answer when we multiply.", ["The product of ___ and ___ is ___."], "ناتج الضرب", "natij ad-darb"),
+    E("repeated addition", "Multiply and divide", "G2", "Add the same number again and again.", ["___ + ___ + ___ = ___ × ___."], "الجمع المتكرر", "al-jam' al-mutakarrir"),
+    E("array", "Multiply and divide", "G2", "Equal rows and equal columns.", ["___ rows of ___ is ___."], "مصفوفة", "masfufa"),
+    E("times table", "Multiply and divide", "G2", "The multiples of a number in order.", ["___ is in the ___ times table."], "جدول الضرب", "jadwal ad-darb",
+      syn=["times-table"]),
+    E("multiplication chart", "Multiply and divide", "G2", "All the times tables in a grid. Read down.", ["Column ___, down to row ___: ___."], "لوحة الضرب", "lawhat ad-darb", "check",
+      syn=["multiplication table", "times table square"], avoid=["times grid"]),
+    E("multiple", "Multiply and divide", "G2", "A number in a times table, like 3, 6, 9.", ["___ is a multiple of ___ because ___ × ___ = ___."], "مضاعف", "muda'af",
+      syn=["multiple of 2", "multiple of 3"]),
+    E("commutative", "Multiply and divide", "G2", "Swap the order, same answer.", ["___ × ___ = ___ × ___."], "خاصية الإبدال", "khassiyyat al-ibdal",
+      syn=["turnaround"]),
+    E("factor", "Multiply and divide", "G2", "A number that multiplies to make another.", ["___ is a factor of ___ because ___ × ___ = ___."], "عامل", "'amil"),
+    E("factor pair", "Multiply and divide", "G4", "Two factors that multiply to make a number.", ["___ and ___ are a factor pair of ___."], "زوج من العوامل", "zawj min al-'awamil", "check"),
+    E("common factor", "Multiply and divide", "G4", "A factor of both numbers.", ["___ is a common factor of ___ and ___."], "عامل مشترك", "'amil mushtarak"),
+    E("greatest common factor", "Multiply and divide", "G4", "The greatest factor of both numbers.", ["The greatest common factor of ___ and ___ is ___."], "العامل المشترك الأكبر", "al-'amil al-mushtarak al-akbar"),
+    E("common multiple", "Multiply and divide", "G4", "A multiple of both numbers.", ["___ is a common multiple of ___ and ___."], "مضاعف مشترك", "muda'af mushtarak",
+      syn=["first common multiple", "common"]),
+    E("prime number", "Multiply and divide", "G4", "Has exactly 2 factors: 1 and itself.", ["___ is prime because its factors are 1 and ___."], "عدد أولي", "'adad awwali",
+      syn=["prime"]),
+    E("composite number", "Multiply and divide", "G4", "Has more than 2 factors.", ["___ is composite because ___ × ___ = ___."], "عدد مركب", "'adad murakkab",
+      syn=["composite"]),
+    E("divide", "Multiply and divide", "G2", "Share into equal groups.", ["___ ÷ ___ = ___.", "___ shared into ___ equal groups is ___ each."], "قسمة", "qisma",
+      syn=["share equally", "split equally", "÷", "how many groups"], avoid=["goes into", "bus stop"]),
+    E("divisor", "Multiply and divide", "G4", "The number we divide by.", ["The divisor is ___."], "المقسوم عليه", "al-maqsum 'alayh"),
+    E("dividend", "Multiply and divide", "G4", "The number we divide.", ["The dividend is ___."], "المقسوم", "al-maqsum"),
+    E("quotient", "Multiply and divide", "G5", "The answer when we divide.", ["The quotient is ___."], "ناتج القسمة", "natij al-qisma"),
+    E("remainder", "Multiply and divide", "G4", "What is left over after making equal groups.", ["___ ÷ ___ = ___ r ___."], "باقي القسمة", "baqi al-qisma",
+      syn=["r"], avoid=["leftovers"]),
+    E("divisible by", "Multiply and divide", "G5", "Divides with no remainder.", ["___ is divisible by ___ because ___."], "يقبل القسمة على", "yaqbal al-qisma 'ala"),
+    E("short division", "Multiply and divide", "G4", "A written way to divide, one place at a time.", ["___ ÷ ___: ___ r ___."], "القسمة المختصرة", "al-qisma al-mukhtasara", "check"),
+    E("long division", "Multiply and divide", "G5", "Divide, Multiply, Subtract, Bring down (DMSB).", ["D: ___ ÷ ___. M: ___ × ___. S: ___ − ___. B: bring down ___."], "القسمة المطولة", "al-qisma al-mutawwala",
+      syn=["DMSB"]),
+    E("partial product", "Multiply and divide", "G4", "The product for one part of a number.", ["___ × ___ = ___ is a partial product."], "ناتج جزئي", "natij juz'i", "check"),
+    E("times as many", "Multiply and divide", "G4", "Copies of the smaller amount.", ["___ is ___ times as many as ___."], "أمثال", "amthal", "check",
+      syn=["times as large", "times the size", "10 times the size", "how many times as many"]),
+    E("exponent", "Multiply and divide", "G5", "A small raised number: how many times to multiply.", ["10 to the power ___ is ___."], "الأس", "al-uss"),
+    E("power of 10", "Multiply and divide", "G5", "10, 100, 1,000: 10s multiplied together.", ["___ is a power of 10."], "قوى العشرة", "quwa al-'ashara"),
+    # ------------------------------------------------------------------ Fractions
+    E("fraction", "Fractions", "G1", "Equal parts of a whole.", ["___ out of ___ equal parts is ___."], "كسر", "kasr"),
+    E("equal parts", "Fractions", "G3", "Parts that are the same size.", ["The whole has ___ equal parts."], "أجزاء متساوية", "ajza' mutasawiya",
+      syn=["equal area", "split equally"], avoid=["pieces", "bits"]),
+    E("half", "Fractions", "G2", "One of 2 equal parts.", ["___ is half of ___."], "نصف", "nisf", syn=["halves"]),
+    E("third", "Fractions", "G2", "One of 3 equal parts.", ["___ is one third of ___."], "ثلث", "thulth", syn=["thirds"]),
+    E("quarter", "Fractions", "G1", "One of 4 equal parts (a fourth).", ["___ is one quarter of ___."], "ربع", "rub'", syn=["quarters", "fourth", "fourths"]),
+    E("numerator", "Fractions", "G3", "The top number: how many parts.", ["The numerator is ___. It shows ___ parts."], "البسط", "al-bast"),
+    E("denominator", "Fractions", "G3", "The bottom number: equal parts in 1 whole.", ["The denominator is ___. There are ___ equal parts in 1 whole."], "المقام", "al-maqam"),
+    E("unit fraction", "Fractions", "G3", "A fraction with 1 as the numerator.", ["___ is a unit fraction."], "كسر الوحدة", "kasr al-wahda"),
+    E("non-unit fraction", "Fractions", "G3", "A fraction with a numerator more than 1.", ["___ is a non-unit fraction."], "كسر غير الوحدة", "kasr ghayr al-wahda", "check"),
+    E("improper fraction", "Fractions", "G3", "The numerator is the same as or greater than the denominator.", ["___ is an improper fraction because the numerator is the same as or greater than the denominator."], "كسر غير فعلي", "kasr ghayr fi'li",
+      avoid=["top-heavy"]),
+    E("mixed number", "Fractions", "G3", "Wholes and a fraction, like 1 3/4.", ["___ is ___ wholes and ___."], "عدد كسري", "'adad kasri",
+      syn=["whole number part", "fraction part"]),
+    E("equivalent fractions", "Fractions", "G3", "Fractions with the same value, different numbers.", ["___ is equivalent to ___."], "كسور متكافئة", "kusur mutakafi'a",
+      syn=["equivalent", "fraction family"], avoid=["the same fraction"]),
+    E("simplify", "Fractions", "G5", "Divide the numerator and denominator by the same number.", ["___ simplified is ___."], "تبسيط", "tabsit",
+      avoid=["reduce", "cancel"]),
+    E("whole number", "Fractions", "G3", "0, 1, 2, 3 and so on, no fraction.", ["___ is a whole number."], "عدد كلي", "'adad kulli"),
+    E("integer", "Fractions", "G5", "A whole number, or a whole number below 0.", ["___ is an integer."], "عدد صحيح", "'adad sahih"),
+    # ------------------------------------------------------------------ Decimals and percents
+    E("decimal", "Decimals and percents", "G4", "A number with a decimal point.", ["___ is ___ ones and ___ tenths."], "عدد عشري", "'adad 'ushri"),
+    E("decimal point", "Decimals and percents", "G5", "Separates the ones from the tenths.", ["The decimal point is between the ones and the tenths."], "الفاصلة العشرية", "al-fasila al-'ushriyya",
+      avoid=["dot"]),
+    E("tenth", "Decimals and percents", "G5", "One of 10 equal parts of 1 whole: 0.1.", ["___ is ___ tenths."], "جزء من عشرة", "juz' min 'ashara", syn=["tenths"]),
+    E("hundredth", "Decimals and percents", "G5", "One of 100 equal parts of 1 whole: 0.01.", ["___ is ___ hundredths."], "جزء من مئة", "juz' min mi'a", syn=["hundredths"]),
+    E("thousandth", "Decimals and percents", "G5", "One of 1,000 equal parts of 1 whole: 0.001.", ["___ is ___ thousandths."], "جزء من ألف", "juz' min alf", syn=["thousandths"]),
+    E("percent", "Decimals and percents", "G5", "Out of 100 (%).", ["___ % is ___ out of 100."], "نسبة مئوية", "nisba mi'awiyya", avoid=["per cent"]),
+    # ------------------------------------------------------------------ Measurement
+    E("length", "Measurement", "K", "How long something is.", ["The length is ___."], "الطول", "at-tul", syn=["long", "longer", "shorter"], avoid=["size"]),
+    E("height", "Measurement", "K", "How tall something is.", ["The height is ___."], "الارتفاع", "al-irtifa'", syn=["tall", "taller"]),
+    E("width", "Measurement", "G2", "How wide something is.", ["The width is ___."], "العرض", "al-'ard"),
+    E("distance", "Measurement", "G2", "How far it is.", ["The distance is ___."], "المسافة", "al-masafa"),
+    E("measure", "Measurement", "K", "Find how long, heavy or full. Start at 0.", ["It measures ___."], "قياس", "qiyas"),
+    E("unit", "Measurement", "G1", "What we measure with.", ["The unit is ___."], "وحدة", "wahda"),
+    E("ruler", "Measurement", "G1", "A tool to measure length. Start at 0.", ["The ruler shows ___."], "مسطرة", "mistara"),
+    E("mass", "Measurement", "G2", "How heavy something is.", ["The mass is ___."], "الكتلة", "al-kutla", syn=["heavy", "heavier", "lighter"], avoid=["weight"]),
+    E("capacity", "Measurement", "G2", "How much a container can hold.", ["The capacity is ___."], "السعة", "as-si'a"),
+    E("liquid volume", "Measurement", "G3", "How much liquid is in a container.", ["The liquid volume is ___."], "حجم السائل", "hajm as-sa'il", "check"),
+    E("perimeter", "Measurement", "G3", "The distance all the way around.", ["The perimeter is ___ + ___ + ___ + ___ = ___."], "المحيط", "al-muhit", avoid=["the outside"]),
+    E("area", "Measurement", "G3", "The space inside a shape, in squares.", ["The area is ___ square units."], "المساحة", "al-misaha", avoid=["the inside"]),
+    E("volume", "Measurement", "G5", "The space a solid takes up, in cubes.", ["The volume is ___ cubic units."], "الحجم", "al-hajm"),
+    E("convert", "Measurement", "G3", "Change to another unit, same amount.", ["___ is the same as ___."], "تحويل", "tahwil", avoid=["change it"]),
+    E("meter", "Measurement", "G2", "A unit of length: 1 m = 100 cm.", ["It is ___ meters."], "متر", "mitr"),
+    E("centimeter", "Measurement", "G2", "A small unit of length.", ["It is ___ cm."], "سنتيمتر", "santimitr"),
+    E("kilogram", "Measurement", "G2", "A unit of mass: 1 kg = 1,000 g.", ["It is ___ kg."], "كيلوغرام", "kilughram"),
+    E("liter", "Measurement", "G2", "A unit of liquid volume: 1 L = 1,000 mL.", ["It holds ___ L."], "لتر", "litr"),
+    E("temperature", "Measurement", "G3", "How hot or cold it is.", ["The temperature is ___ degrees."], "درجة الحرارة", "darajat al-harara"),
+    # ------------------------------------------------------------------ Time
+    E("hour", "Time", "G1", "60 minutes.", ["It takes ___ hours."], "ساعة", "sa'a"),
+    E("minute", "Time", "G1", "60 seconds.", ["It takes ___ minutes."], "دقيقة", "daqiqa"),
+    E("second", "Time", "G3", "A very short time. 60 make 1 minute.", ["It takes ___ seconds."], "ثانية", "thaniya"),
+    E("hour hand", "Time", "G1", "The short hand on a clock.", ["The hour hand points to ___."], "عقرب الساعات", "'aqrab as-sa'at", avoid=["little hand"]),
+    E("minute hand", "Time", "G1", "The long hand on a clock.", ["The minute hand points to ___."], "عقرب الدقائق", "'aqrab ad-daqa'iq", avoid=["big hand"]),
+    E("o'clock", "Time", "G1", "The minute hand points to 12.", ["It is ___ o'clock."], "تمامًا", "tamaman", "check"),
+    E("half past", "Time", "G1", "30 minutes after the hour.", ["It is half past ___."], "والنصف", "wan-nisf"),
+    E("quarter past", "Time", "G2", "15 minutes after the hour.", ["It is quarter past ___."], "والربع", "war-rub'"),
+    E("quarter to", "Time", "G2", "15 minutes before the hour.", ["It is quarter to ___."], "إلا ربعًا", "illa rub'an"),
+    E("a.m.", "Time", "G2", "Before 12 noon.", ["___ a.m. is in the morning."], "صباحًا", "sabahan", avoid=["morning time"]),
+    E("p.m.", "Time", "G2", "After 12 noon.", ["___ p.m. is after noon."], "مساءً", "masa'an"),
+    E("elapsed time", "Time", "G3", "How long from the start to the end.", ["From ___ to ___ is ___ minutes."], "الزمن المنقضي", "az-zaman al-munqadi", "check",
+      syn=["how long"], avoid=["time taken"]),
+    E("clock", "Time", "G1", "It shows the time.", ["The clock shows ___."], "ساعة", "sa'a"),
+    # ------------------------------------------------------------------ Money
+    E("money", "Money", "K", "Coins and notes we pay with.", ["I have ___ in all."], "نقود", "nuqud"),
+    E("coin", "Money", "K", "A round piece of money.", ["The coin is worth ___¢."], "قطعة نقدية", "qit'a naqdiyya"),
+    E("note", "Money", "G2", "Paper money.", ["The note is worth ___."], "ورقة نقدية", "waraqa naqdiyya", syn=["bill"]),
+    E("cents", "Money", "K", "Small units of money (¢). 100¢ = $1.", ["___¢ + ___¢ = ___¢."], "سنت", "sint", "check", syn=["cent", "¢"]),
+    E("dollars", "Money", "G2", "Units of money ($). $1 = 100¢.", ["It costs $___."], "دولار", "dular", syn=["dollar", "$"]),
+    E("riyals", "Money", "G2", "Qatar money (QR).", ["It costs QR ___."], "ريال", "riyal", syn=["riyal", "QR"]),
+    E("cost", "Money", "G2", "What you pay.", ["It costs ___."], "التكلفة", "at-taklifa", syn=["price"]),
+    E("change", "Money", "G2", "Money you get back.", ["My change is ___ − ___ = ___."], "الباقي", "al-baqi"),
+    # ------------------------------------------------------------------ Geometry
+    E("shape", "Geometry", "PK", "The outline of a thing: circle, square.", ["It is a ___."], "شكل", "shakl"),
+    E("2D shape", "Geometry", "G1", "A flat shape.", ["A ___ is a 2D shape with ___ sides."], "شكل ثنائي الأبعاد", "shakl thuna'i al-ab'ad", syn=["2d shape", "flat shape"]),
+    E("3D shape", "Geometry", "G1", "A solid shape.", ["A ___ is a 3D shape with ___ faces."], "شكل ثلاثي الأبعاد", "shakl thulathi al-ab'ad", syn=["3d shape", "solid shape", "solid"]),
+    E("side", "Geometry", "PK", "A straight edge of a 2D shape.", ["It has ___ sides."], "ضلع", "dil'", syn=["straight side"]),
+    E("corner", "Geometry", "PK", "Where 2 sides meet (PK to G1).", ["It has ___ corners."], "ركن", "rukn", "check"),
+    E("vertex", "Geometry", "G1", "A corner point where sides or edges meet.", ["It has ___ vertices."], "رأس", "ra's", syn=["vertices"], avoid=["point"]),
+    E("face", "Geometry", "G1", "A flat surface of a 3D shape.", ["It has ___ faces."], "وجه", "wajh"),
+    E("edge", "Geometry", "G1", "Where 2 faces meet.", ["It has ___ edges."], "حرف", "harf"),
+    E("curved surface", "Geometry", "G1", "A round surface, not flat.", ["A ___ has a curved surface."], "سطح منحن", "sath munhani", syn=["curved"]),
+    E("straight", "Geometry", "G1", "No bends, not curved.", ["The side is straight."], "مستقيم", "mustaqim"),
+    E("flat", "Geometry", "G1", "Not curved.", ["The face is flat."], "مسطح", "musattah"),
+    E("circle", "Geometry", "PK", "A round 2D shape with no corners.", ["It is a circle."], "دائرة", "da'ira"),
+    E("triangle", "Geometry", "PK", "A 2D shape with 3 sides.", ["It is a triangle: 3 sides."], "مثلث", "muthallath"),
+    E("square", "Geometry", "PK", "4 equal sides and 4 right angles.", ["It is a square: 4 equal sides."], "مربع", "murabba'"),
+    E("rectangle", "Geometry", "PK", "4 sides and 4 right angles.", ["It is a rectangle."], "مستطيل", "mustatil"),
+    E("pentagon", "Geometry", "G1", "A 2D shape with 5 sides.", ["It is a pentagon: 5 sides."], "شكل خماسي", "shakl khumasi", "check"),
+    E("hexagon", "Geometry", "G1", "A 2D shape with 6 sides.", ["It is a hexagon: 6 sides."], "شكل سداسي", "shakl sudasi", "check"),
+    E("quadrilateral", "Geometry", "G2", "A 2D shape with 4 sides.", ["A ___ is a quadrilateral."], "شكل رباعي", "shakl ruba'i"),
+    E("polygon", "Geometry", "G2", "A closed 2D shape with straight sides.", ["A ___ is a polygon."], "مضلع", "mudalla'"),
+    E("rhombus", "Geometry", "G3", "4 equal sides; angles may not be right angles.", ["It is a rhombus."], "معين", "mu'ayyan", avoid=["diamond"]),
+    E("cube", "Geometry", "K", "A 3D shape with 6 square faces.", ["It is a cube: 6 faces."], "مكعب", "muka''ab"),
+    E("rectangular prism", "Geometry", "G2", "A 3D shape with 6 rectangle faces.", ["It is a rectangular prism."], "متوازي مستطيلات", "mutawazi mustatilat", syn=["cuboid"], avoid=["box"]),
+    E("sphere", "Geometry", "K", "A round 3D shape, like a ball.", ["It is a sphere."], "كرة", "kura", avoid=["ball"]),
+    E("cone", "Geometry", "K", "A 3D shape with a circle face and a point.", ["It is a cone."], "مخروط", "makhrut"),
+    E("cylinder", "Geometry", "K", "A 3D shape with 2 circle faces.", ["It is a cylinder."], "أسطوانة", "ustuwana"),
+    E("pyramid", "Geometry", "G1", "A 3D shape with triangle faces meeting at a point.", ["It is a pyramid."], "هرم", "haram"),
+    E("angle", "Geometry", "G2", "The turn between two lines.", ["The angle is ___ degrees."], "زاوية", "zawiya"),
+    E("right angle", "Geometry", "G2", "A square corner: 90°.", ["It is a right angle."], "زاوية قائمة", "zawiya qa'ima"),
+    E("acute angle", "Geometry", "G4", "Less than a right angle.", ["___ is acute because it is less than 90°."], "زاوية حادة", "zawiya hadda", syn=["acute"]),
+    E("obtuse angle", "Geometry", "G4", "Between 90° and 180°.", ["___ is obtuse because it is more than 90°."], "زاوية منفرجة", "zawiya munfarija", syn=["obtuse"]),
+    E("parallel", "Geometry", "G4", "Lines that never meet.", ["___ and ___ are parallel."], "متوازيان", "mutawaziyan"),
+    E("perpendicular", "Geometry", "G4", "Lines that meet at a right angle.", ["___ and ___ are perpendicular."], "متعامدان", "muta'amidan"),
+    E("vertical", "Geometry", "G1", "Straight up and down.", ["The line is vertical."], "رأسي", "ra'si"),
+    E("horizontal", "Geometry", "G1", "Straight across.", ["The line is horizontal."], "أفقي", "ufuqi"),
+    E("line of symmetry", "Geometry", "G1", "A fold line where the halves match.", ["The line of symmetry cuts it into 2 matching halves."], "محور التماثل", "mihwar at-tamathul",
+      avoid=["mirror line"]),
+    E("symmetrical", "Geometry", "G1", "The same on both sides of a line.", ["It is symmetrical because ___."], "متماثل", "mutamathil"),
+    E("sort", "Geometry", "G1", "Put things into groups by a rule.", ["I sort by ___."], "تصنيف", "tasnif", syn=["group"]),
+    # ------------------------------------------------------------------ Data
+    E("data", "Data", "G1", "The numbers or facts we collect.", ["The data shows ___."], "البيانات", "al-bayanat", avoid=["information"]),
+    E("tally chart", "Data", "G1", "Marks in groups of 5 to count.", ["___ has ___ tally marks."], "جدول الإشارات", "jadwal al-isharat", "check", syn=["tally"]),
+    E("picture graph", "Data", "G1", "A graph that uses pictures.", ["Each picture stands for ___."], "التمثيل بالصور", "at-tamthil bis-suwar", "check", avoid=["pictogram"]),
+    E("bar graph", "Data", "G2", "A graph that uses bars.", ["The ___ bar shows ___."], "التمثيل بالأعمدة", "at-tamthil bil-a'mida", avoid=["bar chart"]),
+    E("line plot", "Data", "G2", "Xs above a number line.", ["___ Xs are above ___."], "التمثيل بالنقاط", "at-tamthil bin-niqat", "check", avoid=["dot plot"]),
+    E("table", "Data", "G1", "Rows and columns of data.", ["The table shows ___."], "جدول", "jadwal"),
+    E("key", "Data", "G2", "Tells what one picture is worth.", ["The key shows 1 picture = ___."], "مفتاح", "miftah"),
+    E("scale", "Data", "G3", "The numbers along the side of a graph.", ["The scale counts in ___s."], "مقياس الرسم", "miqyas ar-rasm", "check"),
+    E("most", "Data", "K", "The greatest number.", ["___ has the most."], "الأكثر", "al-akthar"),
+    E("least", "Data", "K", "The smallest number.", ["___ has the least."], "الأقل", "al-aqall"),
+    # ------------------------------------------------------------------ Position and direction
+    E("above", "Position and direction", "PK", "Higher than.", ["The ___ is above the ___."], "فوق", "fawq", syn=["on top of"]),
+    E("below", "Position and direction", "PK", "Lower than.", ["The ___ is below the ___."], "تحت", "taht", syn=["under"]),
+    E("next to", "Position and direction", "PK", "Right beside.", ["The ___ is next to the ___."], "بجانب", "bi-janib", avoid=["near"]),
+    E("in front of", "Position and direction", "PK", "Ahead of, facing you.", ["The ___ is in front of the ___."], "أمام", "amam"),
+    E("behind", "Position and direction", "PK", "At the back of.", ["The ___ is behind the ___."], "خلف", "khalf"),
+    E("inside", "Position and direction", "PK", "In it.", ["The ___ is inside the ___."], "داخل", "dakhil", syn=["in"]),
+    E("to the left", "Position and direction", "K", "The side of your left hand.", ["Turn to the left."], "يسار", "yasar", syn=["left side", "turn left"]),
+    E("to the right", "Position and direction", "K", "The side of your right hand.", ["Turn to the right."], "يمين", "yamin", syn=["right side", "turn right"]),
+    E("turn", "Position and direction", "G1", "Move around a point.", ["Make a ___ turn."], "دوران", "dawaran", syn=["quarter turn", "half turn", "full turn"]),
+    E("clockwise", "Position and direction", "G2", "The way clock hands move.", ["Turn ___ clockwise."], "مع عقارب الساعة", "ma'a 'aqarib as-sa'a"),
+    E("counterclockwise", "Position and direction", "G2", "The other way to clock hands.", ["Turn ___ counterclockwise."], "عكس عقارب الساعة", "'aks 'aqarib as-sa'a", avoid=["anticlockwise"]),
+    E("coordinates", "Position and direction", "G5", "A pair of numbers (x, y) for a point.", ["The coordinates are (___, ___)."], "الإحداثيات", "al-ihdathiyyat"),
+    E("ordered pair", "Position and direction", "G5", "(x, y): x first, then y.", ["The ordered pair is (___, ___)."], "زوج مرتب", "zawj murattab"),
+    E("axis", "Position and direction", "G5", "A number line on the grid: x across, y up.", ["The ___-axis goes ___."], "محور", "mihwar", syn=["axes", "x-axis", "y-axis"]),
+    E("origin", "Position and direction", "G5", "(0, 0), where the axes meet.", ["Start at the origin."], "نقطة الأصل", "nuqtat al-asl"),
+    E("plot", "Position and direction", "G5", "Mark a point: across x, then up y.", ["I plot (___, ___): across ___, up ___."], "تعيين نقطة", "ta'yin nuqta", "check"),
+    # ------------------------------------------------------------------ Algebra and patterns
+    E("pattern", "Algebra and patterns", "G1", "Numbers or shapes that follow a rule.", ["The pattern is ___, ___, ___."], "نمط", "namat", syn=["growing pattern"]),
+    E("rule", "Algebra and patterns", "G1", "What we do each time.", ["The rule is ___."], "قاعدة", "qa'ida", syn=["function"]),
+    E("term", "Algebra and patterns", "G4", "One number in a pattern.", ["The ___th term is ___."], "حد", "hadd", syn=["corresponding terms"]),
+    E("expression", "Algebra and patterns", "G5", "Numbers and signs with no =.", ["The expression ___ equals ___."], "عبارة عددية", "'ibara 'adadiyya"),
+    E("parentheses", "Algebra and patterns", "G5", "( ): do this part first.", ["Do (___) first."], "الأقواس", "al-aqwas", syn=["brackets", "braces"]),
+    E("order of operations", "Algebra and patterns", "G5", "Parentheses, then × and ÷, then + and −.", ["First ___, then ___."], "ترتيب العمليات", "tartib al-'amaliyyat", syn=["priority"]),
+    E("input", "Algebra and patterns", "G5", "The number that goes in.", ["The input is ___."], "المدخلة", "al-mudkhala", "check"),
+    E("output", "Algebra and patterns", "G5", "The number that comes out.", ["The output is ___."], "المخرجة", "al-mukhraja", "check"),
+]
+
+# PK4 and K say a simpler word for some terms (README "Fixed math words"); entry(term)["early"] gives it.
+EARLY = {"count on": "count forwards", "count back": "count backwards", "subtract": "take away", "vertex": "corner",
+         "1 more": "1 more", "equal to": "the same as", "greater than": "more than"}
+for _e in BANK:
+    _e["early"] = EARLY.get(_e["term"])
+
+# Words that only mean something with their lesson's picture (sentence words, not math terms): unknown_terms skips them.
+NOT_TERMS = {"all", "both", "full", "jump", "arrangement", "feature", "adjust", "added", "needed", "interpret", "alternate",
+             "not enough", "not enough tens", "no tens", "not equal", "stays the same", "start, end", "first number",
+             "last number", "one hundred ___", "closer to", "closer", "about", "ascending", "descending", "overlap",
+             "greatest place", "now", "pair", "digit sum", "ones digit", "units digit", "comma", "compare the wholes", "corresponding"}
+
+# ---------------------------------------------------------------- lookup
+_IRREG = {"vertices": "vertex", "axes": "axis", "halves": "half", "children": "child", "parentheses": "parentheses",
+          "ones": "ones", "tens": "tens", "hundreds": "hundreds", "thousands": "thousands", "cents": "cents",
+          "dollars": "dollars", "riyals": "riyals", "coordinates": "coordinates", "data": "data", "less": "less"}
+
+
+def _norm(s):
+    s = str(s or "")
+    s = re.sub(r"<[a-zA-Z/][^>]*>", "", s)          # HTML tags only, so "< and >" survives
+    s = s.replace("&gt;", ">").replace("&lt;", "<").replace("&amp;", "&").replace("’", "'").replace("‘", "'")
+    s = s.strip().lower()
+    s = re.sub(r"\s+", " ", s)
+    s = re.sub(r"^(a|an|the)\s+", "", s)
+    s = s.strip(" .,:;?!")
+    return s
+
+
+_INDEX = {}      # normalized word -> entry (term, syn, keep, avoid)
+_PRIMARY = {}    # normalized term -> entry
+
+
+def _add(k, e, primary=False):
+    k = _norm(k)
+    if not k: return
+    if primary: _PRIMARY[k] = e
+    _INDEX.setdefault(k, e)
+
+
+for _e in BANK:
+    _add(_e["term"], _e, True)
+for _e in BANK:
+    for _k in _e["syn"] + _e["keep"] + _e["avoid"]:
+        _add(_k, _e)
+# a primary term always wins over another entry's synonym of the same spelling
+_INDEX.update(_PRIMARY)
+
+# number patterns: "count in 4s", "multiple of 7", "add 20", "bond to 20", "10 more", "groups of 5"
+_PATTERNS = [
+    (r"^count in [\d,]+s$", "skip count"),
+    (r"^multiple of (10|100|1,?000)$", "multiple of 10"),
+    (r"^multiples? of [\d,]+$", "multiple"),
+    (r"^(add|plus) [\d,]+$", "add"),
+    (r"^(subtract|minus|take away) [\d,]+$", "subtract"),
+    (r"^(number )?bonds? (to|of) [\d,]+$", "number bond"),
+    (r"^groups? of [\d,]+$", "equal groups"),
+    (r"^[\d,]+ times table$", "times table"),
+    (r"^multiply by [\d,]+$", "multiply"),
+    (r"^divide by [\d,]+$", "divide"),
+    (r"^[\d,]+ (more|less|fewer)$", None),       # handled below
+]
+
+
+def _strip_sign(k):
+    # "add +", "subtract −", "greater than (>)", "+ plus", "= is equal to"
+    k = re.sub(r"\s*\([<>=+−×÷-]\)\s*$", "", k)
+    k = re.sub(r"^[<>=+−×÷]\s+", "", k)
+    k = re.sub(r"\s+[<>=+−×÷]$", "", k)
+    return k.strip()
+
+
+def _singular(k):
+    if k in _IRREG: return [_IRREG[k]]
+    out = []
+    if k.endswith("ies"): out.append(k[:-3] + "y")
+    if k.endswith("ices"): out.append(k[:-4] + "ex")
+    if k.endswith("es"): out.append(k[:-2])
+    if k.endswith("s") and not k.endswith("ss"): out.append(k[:-1])
+    # plural on the first word of a phrase: "factors pair" is rare, but "numbers lines" never; try last word only
+    return out
+
+
+def entry(term):
+    """The bank entry (a dict) for an English term, a synonym or a plural, or None."""
+    k = _norm(term)
+    if not k: return None
+    for cand in (k, _strip_sign(k)):
+        if cand in _INDEX: return _INDEX[cand]
+        for s in _singular(cand):
+            if s in _INDEX: return _INDEX[s]
+        for pat, to in _PATTERNS:
+            if re.match(pat, cand):
+                if to is None:
+                    m = re.match(r"^([\d,]+) (more|less|fewer)$", cand)
+                    n, w = m.group(1), m.group(2)
+                    if n in ("1", "10"): return _INDEX[n + (" more" if w == "more" else " less")]
+                    return _INDEX["more" if w == "more" else "fewer"]
+                return _INDEX[_norm(to)]
+    # "a/b" pairs like "before · after", "numerator / denominator": the first part's entry
+    parts = [p for p in re.split(r"\s*[·/]\s*|\s*,\s*| and ", k) if p]
+    if len(parts) > 1:
+        for p in parts:
+            e = entry(p)
+            if e: return e
+    return None
+
+
+def _pair(term, key):
+    """A chip that names two terms ("forwards · backwards", "numerator / denominator"): both words, joined with " · "."""
+    k = _norm(term)
+    parts = [p for p in re.split(r"\s*[·/]\s*", k) if p]
+    if len(parts) < 2: return None
+    es = [entry(p) for p in parts]
+    if not all(es) or len({e["term"] for e in es}) < 2: return None
+    return " · ".join(e[key] for e in es)
+
+
+def _whole(term):
+    """The entry when the whole term is known (not only one part of a pair)."""
+    k = _norm(term)
+    return entry(term) if k and (re.split(r"\s*[·/]\s*", k) == [k]) else None
+
+
+def ar(term):
+    """Arabic school word for an English math term (synonyms and plurals too), or None.
+    A chip naming two terms ("forwards · backwards") gives both words: "العدّ التصاعدي · العدّ التنازلي"."""
+    e = _whole(term)
+    if e: return e["ar"]
+    p = _pair(term, "ar")
+    if p: return p
+    e = entry(term)
+    return e["ar"] if e else None
+
+
+def translit(term):
+    """English-letter transliteration of the Arabic word (key words only), or None. Pairs as in ar()."""
+    e = _whole(term)
+    if e: return e["tr"]
+    p = _pair(term, "tr")
+    if p: return p
+    e = entry(term)
+    return e["tr"] if e else None
+
+
+def standard(term):
+    """The preferred English term for this word, or None if the bank does not know it."""
+    e = entry(term)
+    return e["term"] if e else None
+
+
+def is_avoid(term):
+    """True if this word is on an entry's avoid list (a word we do not use for that idea)."""
+    k = _norm(term)
+    e = entry(term)
+    return bool(e) and any(_norm(a) == k for a in e["avoid"])
+
+
+def _gidx(g):
+    g = GRADE_NAME.get(g, g)
+    return GRADES.index(g) if g in GRADES else len(GRADES)
+
+
+def frames(grade, only=False):
+    """[(term, frame), ...] for every term first used in this grade or before (only=True: this grade only)."""
+    gi = _gidx(grade)
+    return [(e["term"], f) for e in BANK for f in e["frames"]
+            if (_gidx(e["grade"]) == gi if only else _gidx(e["grade"]) <= gi)]
+
+
+def terms(grade=None, strand=None):
+    """Bank entries, optionally only those first used by this grade and/or in this strand."""
+    out = BANK
+    if grade is not None: out = [e for e in out if _gidx(e["grade"]) <= _gidx(grade)]
+    if strand is not None: out = [e for e in out if e["strand"] == strand]
+    return out
+
+
+def unknown_terms(L):
+    """Vocab terms in lesson L (intro.vocab) that the bank does not know (sentence-only words in NOT_TERMS are skipped)."""
+    out = []
+    for v in (L.get("intro") or {}).get("vocab") or []:
+        t = v[0] if isinstance(v, (list, tuple)) else v
+        if _norm(t) in NOT_TERMS: continue
+        if entry(t) is None: out.append(t)
+    return out
+
+
+def checks():
+    """Entries whose Arabic word the teacher should confirm."""
+    return [e for e in BANK if e["conf"] == "check"]
+
+
+RULES = """## Rules for teacher notes and slides
+1. Use the bank's term every time, in every grade. If a problem uses another word (sum, altogether, in all), read it, then say the bank's term.
+2. Steps are short imperative sentences, one action each, about 12 words or fewer: "Count the groups." Not "Now we are going to count the groups."
+3. Teach a term with its kid definition, word for word, the same in every grade. Show it with a picture or gesture.
+4. Students speak in the sentence frames. Rehearse: choral, partner, on your own.
+5. PK4 and K say the simpler word in the Early column (count forwards, take away, corner); the bank term starts in Grade 1.
+6. Grade 3 may say "the top number" and "the bottom number" beside numerator and denominator; from Grade 4 use numerator and denominator.
+7. Arabic: show the Arabic word and its English-letter form for key terms only (the vocab chips), never for sentences or frames.
+8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Generic money (cents, dollars, riyals; no coin names).
+9. Math rules: DMSB long division; the multiplication chart is read down the columns; never "add a zero" or "move the decimal point" (the digits move, the point stays).
+"""
+
+
+def to_markdown():
+    """WORDBANK.md: the bank as readable tables by strand, the rules, and the Arabic words to confirm."""
+    esc = lambda t: str(t).replace("|", "\\|")
+    by_g = {g: sum(1 for e in BANK if e["grade"] == g) for g in GRADES}
+    out = ["# Math word bank", "",
+           "One English term per idea, the same kid definition in every grade, sentence frames, and the Arabic school word with "
+           "an English-letter form so students who cannot read Arabic script can say it (key words only, never sentences).", "",
+           "Made from `lessons/_kit/wordbank.py` (`python3 wordbank.py --md > WORDBANK.md`). Grade is the grade the term is "
+           "first taught as a vocab chip in our lessons, or the CCSS grade where no lesson teaches it yet.", "",
+           "In code: `from wordbank import ar, translit, entry, frames, standard, unknown_terms`.", "",
+           f"**{len(BANK)} terms.** By grade first used: " + ", ".join(f"{g} {n}" for g, n in by_g.items()) +
+           f". **{len(checks())} Arabic words to confirm** (marked check).", "", RULES,
+           "## Early words (PK4 and K)", "", "| Term (Grade 1 on) | Say in PK4 and K |", "|---|---|"]
+    out += [f"| {k} | {v} |" for k, v in EARLY.items() if k != v]
+    for st in STRANDS:
+        rows = [e for e in BANK if e["strand"] == st]
+        if not rows: continue
+        rows.sort(key=lambda e: (_gidx(e["grade"]), e["term"].lower()))
+        out += ["", f"## {st}", "", "| Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |",
+                "|---|---|---|---|---|---|---|---|"]
+        for e in rows:
+            flag = " (check)" if e["conf"] == "check" else ""
+            also = ", ".join(e["keep"] + e["syn"])
+            out.append(f"| **{esc(e['term'])}** | {e['grade']} | {esc(e['kid'])} | {esc(' / '.join(e['frames']))} | "
+                       f"<span dir=\"rtl\" lang=\"ar\">{e['ar']}</span> | {esc(e['tr'])}{flag} | {esc(also)} | {esc(', '.join(e['avoid']))} |")
+    out += ["", "## Arabic words to confirm", "",
+            "These are the words I am least sure are the usual Qatari classroom word. Please confirm or give the word you use.", "",
+            "| Term | Arabic | Say it |", "|---|---|---|"]
+    out += [f"| {e['term']} | <span dir=\"rtl\" lang=\"ar\">{e['ar']}</span> | {e['tr']} |" for e in checks()]
+    return "\n".join(out) + "\n"
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["--md"]:
+        sys.stdout.write(to_markdown()); raise SystemExit
+    for a in sys.argv[1:] or ["number line", "Fractions", "top-heavy", "vertices", "count in 4s", "greater than (&gt;)"]:
+        print(f"{a!r:28} -> {standard(a)!r:24} {ar(a) or '-':22} {translit(a) or '-'}")
+    print(len(BANK), "terms,", len(checks()), "to check")

@@ -1,4 +1,4 @@
-"""G2 · The 3 times-table.
+"""G2 · The 3 times table.
 Sources: WRM Y3 Autumn Block 3 Step 8 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: equal groups of 3, arrays of 3s
 (an extra group in yellow to show "one more 3"), a 3s number track and a 1 to 30 square."""
@@ -15,8 +15,8 @@ L = dict(
     id="G2_The_3_times_table", warm_h=30, check_h=48,
     tools=["counters", "numberline", "hundred", "multchart"],
     grade="Grade 2",
-    title="The 3 times-table",
-    ican="I can count in 3s and use the 3 times-table to multiply and divide.",
+    title="The 3 times table",
+    ican="I can count in 3s and use the 3 times table to multiply and divide.",
     ccss="2.OA.C.4, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 8",
     warm_domains=["Number", "Add", "Money", "Time"],
@@ -36,7 +36,7 @@ L = dict(
         dict(q=f'How many groups of 3?<div class="vis">{groups(4, 3, r=8)}</div><p class="big">{SBOX} × 3</p>', a="4", slide="How many groups of 3?"),
     ],
     intro=dict(
-        vocab=[("groups of 3", "3 in each group"), ("multiple of 3", "a number in the 3 times-table"), ("divide", "share into equal groups")],
+        vocab=[("groups of 3", "equal groups with 3 in each"), ("multiple of 3", "a number in the 3 times table, like 3, 6, 9"), ("divide", "share into equal groups")],
         svg=track4([str(3 * i) for i in range(1, 13)], w=54, h=46, per_row=6).replace(' data-write="1"', ''),
         rule="Count in 3s: 3, 6, 9 … 36. 4 groups of 3: 4 × 3 = 12 and 3 × 4 = 12. So 12 ÷ 3 = 4 and 12 ÷ 4 = 3.",
         stem="___ groups of 3 = ___ × 3 = ___.",
@@ -59,7 +59,7 @@ L = dict(
         dict(prompt="How many counters?", svg=groups(7, 3, r=9, per_row=4, shape="box", color=GRN), work=sentence(3),
              a="7 groups of 3. 7 × 3 = 21",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together. Partners say: '7 groups of 3 = 7 × 3 = 21.'"),
-        dict(prompt="Shade the 3 times-table.", wide=True, svg=roomy(hsq(30, write=True)), work="",
+        dict(prompt="Shade the 3 times table.", wide=True, svg=roomy(hsq(30, write=True)), work="",
              a="3, 6, 9, 12, 15, 18, 21, 24, 27, 30",
              notes="Count in 3s while students shade. ASK: 'What pattern do you see?' (a diagonal pattern; odd, even, odd, even)."),
         dict(prompt="Complete.", work=frame(f'{BOX} × 3 = 27') + frame(f'18 ÷ 3 = {BOX}') + frame(f'3 × {BOX} = 30'),
@@ -94,14 +94,14 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 8 · The 3 times-table"
 L["guide_url"] = "https://drive.google.com/file/d/1BJG6GDy1hZUj-JYWl-jyWaYGFnejjsoN/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>The 3 times-table counts groups of 3; one array gives two × facts and two ÷ facts, and known facts build new ones: “___ groups of 3 = ___ × 3 = ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>The 3 times table counts groups of 3; one array gives two × facts and two ÷ facts, and known facts build new ones: “___ groups of 3 = ___ × 3 = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count in 3s from a group, read the array both ways, and use × to find ÷ (6 × 3 = 18, so 18 ÷ 3 = 6). Use 10 × 3 to find bigger facts.</div>
 <h4>Key model</h4><p>Equal groups of 3, arrays of 3s, the 3s track and the 1 to 30 square.</p>
 <h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way round (3 ÷ 18).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s from 12.</li><li>Recall 5 × 3.</li><li>Count groups of 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the TA pre-teach first: count in 3s on a track and build towers of 3.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = 3 in each group</li><li><b>multiple of 3</b> = a number in the 3 times-table</li><li><b>divide</b> = share into equal groups</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = equal groups with 3 in each</li><li><b>multiple of 3</b> = a number in the 3 times table, like 3, 6, 9</li><li><b>divide</b> = share into equal groups</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 3? Write that as ___ × 3.”</li><li>“If 6 × 3 = 18, what is 18 ÷ 3? How do you know?”</li><li>“You know 10 × 3. How can it help with 12 × 3?”</li></ul>
 <h4>Routine</h4><p>Count it in 3s, read the array, say the × fact, then the ÷ fact. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count on in 3s along the track: each jump is 3 more.</li><li>Read an array both ways (4 × 3 = 3 × 4).</li><li>From one array, write two × and two ÷ facts.</li><li>Build a bigger fact from known ones: 12 × 3 = 30 + 6.</li></ol>
@@ -141,7 +141,7 @@ for p, g in zip(L["prereq"], [
         tier2="Students touch each plate and tally one mark per plate.",
         watch="Answering 12 (the total). Response: “That is the counters. How many plates?”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="The 3 times-table counts groups of 3. One array gives × facts and ÷ facts.",
+L["learn_guide"] = _gd(point="The 3 times table counts groups of 3. One array gives × facts and ÷ facts.",
                        ell="Pre-teach 3 words only: groups of 3, multiple of 3, divide. Say each word, students repeat, point to the track.",
                        student="“___ groups of 3 = ___ × 3 = ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build groups of 3 with counters. Keep the 3s track on the board all lesson.")
@@ -223,11 +223,11 @@ for p, g in zip(L["youdo"], [
         steps=["Count the rows: 3. Count the columns: 5.", "Write 3 × 5 = 15 and 5 × 3 = 15.", "Divide: start with the total, 15.", "Write 15 ÷ 3 = 5 and 15 ÷ 5 = 3."],
         tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [5, 3]}],
         point="★★ Array to four facts.",
-        tell="“All four facts use the same three numbers. ÷ facts start with the biggest.”",
+        tell="“All four facts use the same three numbers. ÷ facts start with the total.”",
         ell="Point to rows and columns. Frame: “15 shared into groups of 3 is ___.”",
         tier2="Give a fact family triangle with 15, 3, 5. Cover one number to find each fact.",
         watch="Only one or two facts. Response: “Turn it round. Now start with 15.”",
-        reveals="Whether the student sees the turnaround and the inverse."),
+        reveals="Whether the student sees both × facts (commutative) and the inverse ÷ facts."),
     _gd(intro="We find the missing numbers. One fact has a 0.",
         steps=["___ ÷ 3 = 5: 5 groups of 3 is 15.", "3 × ___ = 24: count in 3s to 24.", "Count the groups: 8.", "___ × 3 = 0: 0 groups of 3 is 0."],
         tools=[{"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 24, "step": 3, "labels": "ends"}],
@@ -246,18 +246,18 @@ for p, g in zip(L["youdo"], [
         tier2="Count in 3s along the bar, touching each part.",
         watch="Writing 9 (6 + 3). Response: “That is adding. How many 3s?”"),
     _gd(intro="Mo and Eva have packets of stickers. Who has more?",
-        steps=["Find Mo's total: 7 × 3 = 21.", "Find Eva's total: 3 × 9 = 27.", "Compare: 27 is more than 21.", "Circle Eva."],
+        steps=["Find Mo's total: 7 × 3 = 21.", "Find Eva's total: 3 × 9 = 27.", "Compare: 27 is greater than 21.", "Circle Eva."],
         tools=[{"k": "equalgroups", "groups": 7, "each": 3, "total": "?", "answer": 21, "item": "stickers", "label": "Mo: 7 packets of 3"}, {"k": "equalgroups", "groups": 3, "each": 9, "total": "?", "answer": 27, "item": "stickers", "label": "Eva: 3 packets of 9"}, {"k": "multchart", "col": 3, "hit": [9, 3]}],
-        point="★★★ Compare two products.", student="“Eva has more. 27 is more than 21.”",
+        point="★★★ Compare two products.", student="“Eva has more. 27 is greater than 21.”",
         tell="“Find both totals before you choose. More packets does not always mean more stickers.”",
-        ell="Pre-teach “packet” and “more”. Frame: “___ has more because ___ is more than ___.”",
+        ell="Pre-teach “packet” and “more”. Frame: “___ has more because ___ is greater than ___.”",
         tier2="Smaller numbers first: “Mo has 2 packets of 3, Eva has 1 packet of 9.” Use the 3s track.",
         watch="Choosing Mo because 7 packets is more. Response: “Count the stickers, not the packets.”",
         reveals="Uses × to solve a word problem. Skip if overloaded."),
     _gd(intro="We use 12 × 3 = 36 to find new facts.",
-        steps=["Start at 36.", "13 × 3 is 1 more group of 3: 39.", "11 × 3 is 1 less group of 3: 33.", "15 × 3 is 3 more groups of 3: 45."],
+        steps=["Start at 36.", "13 × 3 is 1 more group of 3: 39.", "11 × 3 is 1 fewer group of 3: 33.", "15 × 3 is 3 more groups of 3: 45."],
         tools=[{"k": "array", "rows": 3, "cols": 13, "split": 12}, {"k": "multchart", "col": 3, "hit": [12, 3]}, {"k": "numberline", "from": 30, "to": 48, "step": 3, "labels": [36], "marks": [36]}],
-        point="★★★ Derive from 12 × 3 = 36.", say="“One more 3? One less 3?”",
+        point="★★★ Derive from 12 × 3 = 36.", say="“One more 3? One fewer 3?”",
         tell="“Use 36. Add or take away a 3, do not start again.”",
         ell="Frame: “12 threes is 36. One more three is ___.”",
         tier2="Give a bar of 12 threes. Add or cover parts.",

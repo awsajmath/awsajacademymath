@@ -1,0 +1,45 @@
+/* "Side by side" dock for the tool panels (dock.js). Load after player.css. */
+.panel .ph button.dk,.panel .ph button.dks{font-size:18px;font-weight:700;border:1px solid #888;border-radius:6px;padding:0 6px;margin-left:6px}
+.panel .ph button.dk.on{background:#ffd23f;color:#1b1b1b;border-color:#ffd23f}
+.panel .ph button.dks{display:none}
+body.dock-on .panel[data-docked="1"] .ph button.dks{display:inline-block}
+/* a docked panel keeps its place and its size (the dock scales it); Float to move it, resize it or zoom it */
+body.dock-on .panel[data-docked="1"] .ph{cursor:default}
+body.dock-on .panel[data-docked="1"] .rz,
+body.dock-on .panel[data-docked="1"] .ph button.zm,
+body.dock-on .panel[data-docked="1"] .ph button.zp{display:none}
+body.dock-on .panel[data-docked="1"]{transition:left .2s,top .2s}
+/* the slide and the student sheet leave room for the column (dock.js sets the two widths; the guide's width is in --dock-right) */
+body.dock-on #wrap{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+body.dock-on.sheetmode #sheet{left:var(--dock-left,0px);right:var(--dock-right,0px)}
+body.dock-on.sheetmode .spage{width:min(980px,94%)}
+@media print{body.dock-on #sheet{left:0!important;right:0!important}body.dock-on .spage{width:210mm!important}}
+.panel .ph button.dz{font-size:16px;border:1px solid #888;border-radius:6px;padding:0 5px;margin-left:6px}
+.panel .ph button.dz.on{background:#ffd23f;border-color:#ffd23f}
+/* zoom to the problem: the dimmed page around it (a click zooms out), and the teacher wording strip */
+.dk-dim{position:fixed;z-index:30;background:rgba(20,20,20,.55);cursor:zoom-out}
+#dockStrip{position:fixed;z-index:36;background:#f2f7ff;border:2px solid #1F5FA8;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.35);overflow:auto;padding:6px 12px 8px;font:15px/1.35 Andika,sans-serif;color:#1d2a3a;user-select:text}
+#dockStrip .dsh{font:700 14px Lexend,sans-serif;color:#1F5FA8;margin-bottom:3px}
+#dockStrip .dsb{display:block}
+#dockStrip.wide .dsb{column-count:2;column-gap:24px}
+#dockStrip .dsr{break-inside:avoid;margin:0 0 4px}
+#dockStrip .dsr p,#dockStrip .dsr ul{display:inline;margin:0;padding:0}
+#dockStrip .dsr ul li{display:inline}#dockStrip .dsr ul li+li:before{content:" · "}
+#dockStrip .dsl{font:700 12px Lexend,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#1F5FA8;margin-right:6px}
+#dockStrip .dsr.cw,#dockStrip .dsr.cw .dsl{color:#c62828}
+#dockStrip .dsr.ca .dsl{color:#c45a00}
+#dockStrip b.kw{color:#0d3b78}
+#dockStrip .gtools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 4px;break-inside:avoid}
+#dockStrip .gtools .gtl{font:700 13px Lexend,sans-serif;color:#1F5FA8}
+#dockStrip .gtools .gtb{font:600 14px Andika,sans-serif;border:1.5px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:16px;padding:3px 10px;cursor:pointer}
+#dockStrip .gtools .gtb:hover{background:#1F5FA8;color:#fff}
+/* the ⚙ settings button on the toolbar, and its menu */
+#dockMenu{position:fixed;right:10px;bottom:72px;z-index:60;display:none;width:min(380px,92vw);background:#fff;color:#1d2a3a;border:2px solid #333;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.4);padding:10px 14px 12px;font:15px/1.35 Andika,sans-serif}
+#dockMenu.open{display:block}
+#dockMenu h3{margin:0 0 8px;font:700 16px Lexend,sans-serif}
+#dockMenu label{display:block;margin:4px 0;cursor:pointer}
+#dockMenu label.dmi{display:inline-block;margin-right:16px}
+#dockMenu .dmz{font-weight:700}
+#dockMenu .dmg{font:700 13px Lexend,sans-serif;color:#1F5FA8;margin:10px 0 2px}
+#dockMenu input{width:18px;height:18px;vertical-align:-3px;margin-right:6px}
+@media print{.dk-dim,#dockStrip,#dockMenu{display:none!important}}

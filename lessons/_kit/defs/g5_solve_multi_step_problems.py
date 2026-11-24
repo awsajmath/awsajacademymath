@@ -58,7 +58,7 @@ L = dict(
         dict(q=f'<p class="big">4 m = {SBOX} cm</p>', a="400", slide="4 m = ___ cm"),
     ],
     intro=dict(
-        vocab=[("step", "one part of the working"), ("altogether", "add, the total"), ("left / spare", "take away what is used")],
+        vocab=[("step", "one part of the working"), ("altogether", "the total: add"), ("left / spare", "what is still there: subtract")],
         svg=planner(["6 × 15 = 90", "90 − 24 = 66"], answer="66", unit="cups"),
         rule="Read it twice. Ask: what can I work out first? Do one step at a time, and use each answer in the next step. Then check: did I answer the question?",
         stem="First I can work out ___. Then I can use that to find ___.",
@@ -74,7 +74,7 @@ L = dict(
     wedo=[
         dict(prompt="A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?",
              svg=vstack(tiles(), P(3, "tiles"), gap=14), work="", a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
-             notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Make the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
+             notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Convert so the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
         dict(prompt="Ron saves $3 every week. Mo saves $4 every week. How much do they save altogether in 13 weeks?",
              svg=P(2, "dollars"), work="", a="3 + 4 = $7 a week · 7 × 13 = $91",
              notes="Partner A finds what they save together each week (3 + 4 = 7). Partner B uses it: 7 × 13 = 91. Another way: 3 × 13 + 4 × 13 = 39 + 52 = 91. Same answer."),
@@ -123,7 +123,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× and ÷ methods: 55 × 6 = 330.</li><li>Choose the operation: “each box holds 6”, 4 boxes, so ×.</li><li>Convert units: 4 m = 400 cm.</li></ul>
 <div class="dnm"><b>Gate:</b> if × and ÷ methods are not secure, the calculating will swamp the planning. Run the TA pre-teach (846 ÷ 2 with place value counters), or allow a calculator so the focus stays on choosing the operation.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one part of the working</li><li><b>altogether</b> = add, the total</li><li><b>left / spare</b> = take away what is used</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one part of the working</li><li><b>altogether</b> = the total: add</li><li><b>left / spare</b> = what is still there: subtract</li></ul>
 <h4>Teacher words</h4><ul><li>“What can you work out first?”</li><li>“What calculation is needed for this step?”</li><li>“Now use that answer. What is the next step?”</li><li>“Have we answered the question that was asked?”</li></ul>
 <h4>Routine</h4><p>Read it twice, underline the facts and the question, plan the steps, solve each step, check the answer fits the question.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read twice; underline what is known and the final question.</li><li>Ask “What can I work out first?” and plan the steps.</li><li>Choose the operation for step 1 and calculate it.</li><li>Use that answer in step 2 (and 3).</li><li>Convert units if they differ before combining.</li><li>Combine, then check the answer matches the question.</li></ol>
@@ -141,7 +141,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line for rounding and a times table square.")
 for p, g in zip(L["prereq"], [
     _gd(intro="We multiply 55 by 6.",
-        steps=["Split 55 into 50 and 5.", "Work out 50 × 6 = 300 and 5 × 6 = 30.", "Add the parts: 300 + 30 = 330."],
+        steps=["Partition 55 into 50 and 5.", "Work out 50 × 6 = 300 and 5 × 6 = 30.", "Add the parts: 300 + 30 = 330."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "answer": 330}, {"k": "grid", "cols": 6, "rows": 5}],
         point="Multiply a 2-digit number by a 1-digit number.", say="“55 × 6: 50 × 6 and 5 × 6.”",
         ell="Frame: “50 times 6 is ___. 5 times 6 is ___.” Choral, then partners.",
@@ -151,10 +151,10 @@ for p, g in zip(L["prereq"], [
     _gd(intro="We choose the operation for boxes of eggs.",
         steps=["Read it: 4 boxes, 6 eggs in each.", "4 groups of 6: choose ×.", "Work out 4 × 6 = 24."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 6, "total": "?", "answer": 24, "item": "eggs"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "unit": "eggs", "answer": 24}],
-        point="Match the words to the operation: “each box holds” → ×.", say="“4 boxes, 6 in each. Add, take away, times or share?”", ell="Act it out with 4 cups and counters.",
+        point="Match the words to the operation: “each box holds” → ×.", say="“4 boxes, 6 in each. Add, subtract, multiply or divide?”", ell="Act it out with 4 cups and counters.",
         tier2="Forced choice: “+ or ×?” Then build 4 cups of 6.",
         watch="Choosing + (6 + 4). Say: “Is it 6 and 4 more, or 4 groups of 6?”"),
-    _gd(intro="We change meters to centimeters.",
+    _gd(intro="We convert meters to centimeters.",
         steps=["Say: 1 m = 100 cm.", "4 m is 4 × 100 cm.", "Write 400 cm."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 100, "total": "?", "unit": "cm", "answer": 400}, {"k": "numberline", "from": 0, "to": 400, "step": 100, "labels": [0, 100]}],
         point="Convert units before combining: 1 m = 100 cm.", say="“4 m is how many cm?”",
@@ -182,11 +182,11 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Tiles make a strip 4 m long. How many tiles?",
-        steps=["Step 1: length of 1 tile: 40 ÷ 5 = 8 cm.", "Step 2: make the units match: 4 m = 400 cm.", "Step 3: tiles: 400 ÷ 8 = 50.", "Check the question: how many tiles? 50."],
+        steps=["Step 1: length of 1 tile: 40 ÷ 5 = 8 cm.", "Step 2: convert so the units match: 4 m = 400 cm.", "Step 3: tiles: 400 ÷ 8 = 50.", "Check the question: how many tiles? 50."],
         tools=[{"k": "grid", "cols": 8, "rows": 5, "label": "1 tile: 5 cm wide, 40 cm²"}, {"k": "barmodel", "mode": "group", "total": 400, "each": 8, "groups": "?", "unit": "cm", "answer": 50, "label": "Step 3: tiles in 400 cm"}],
         point="Find a hidden fact first (one tile is 40 ÷ 5 = 8 cm long), and make the units match (4 m = 400 cm).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the number of tiles.”",
         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
-        tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Make the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
+        tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Convert so the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
     _gd(intro="Ron and Mo save every week. How much altogether in 13 weeks?",
         steps=["Step 1: altogether each week: 3 + 4 = $7.", "Step 2: 13 weeks: 7 × 13 = $91.", "Check the question: how much altogether? $91."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "$", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "unit": "$", "answer": 91, "label": "Step 2: 13 weeks"}],
@@ -214,8 +214,8 @@ for p, g in zip(L["youdo"], [
         steps=["Read it twice.", "Step 1: pencils in 5 packs: 5 × 8 = 40.", "Step 2: pencils left: 40 − 26 = 14.", "Check the question: how many left? 14 pencils."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs"}, {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [26, "?"], "unit": "pencils", "answer": 14, "label": "Step 2: left"}],
         point="★ × then −. Step 1 is started.",
-        tell="“Step 1 is started for you. Look out for “left”: that means take away.”",
-        ell="Pre-teach “pack” and “gives out”. Frame: “First I can work out the pencils. Then I take away 26.”",
+        tell="“Step 1 is started for you. Look out for “left”: that means subtract.”",
+        ell="Pre-teach “pack” and “gives out”. Frame: “First I can work out the pencils. Then I subtract 26.”",
         tier2="Draw 5 packs of 8 if needed.", watch="40 + 26. Say: “Ms Lee gives them out. More or fewer now?”"),
     _gd(intro="A cinema has rows of seats. How many seats are empty?",
         steps=["Step 1: all seats: 9 × 12 = 108.", "Step 2: empty seats: 108 − 85 = 23.", "Check the question: empty seats. 23."],
@@ -239,14 +239,14 @@ for p, g in zip(L["youdo"], [
         point="★★ × then ÷, and count the people: Nijah + 8 friends = 9.",
         tell="“Count everyone who shares. Look out: Nijah plays too.”",
         ell="Pre-teach “share equally” with a gesture: dealing out cards. Frame: “There are 9 people, so I ÷ 9.”",
-        tier2="Count the people with drawings: 1 Nijah and 8 friends. Times table square for ÷ 9.",
+        tier2="Count the people with drawings: 1 Nijah and 8 friends. Multiplication chart for ÷ 9.",
         watch="369 ÷ 8 (forgetting Nijah).", reveals="Reads the words carefully, not only the numbers."),
     _gd(intro="A car goes 13 miles in 15 minutes. How far in 3 hours?",
         steps=["Step 1: 4 × 15 minutes = 1 hour.", "Step 2: miles in 1 hour: 13 × 4 = 52.", "Step 3: miles in 3 hours: 52 × 3 = 156."],
         tools=[{"k": "clock", "time": "12:00", "to": "12:15", "label": "15 minutes"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 13, "total": "?", "unit": "miles", "answer": 52, "label": "Step 2: 1 hour"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 52, "total": "?", "unit": "miles", "answer": 156, "label": "Step 3: 3 hours"}],
         point="★★ Convert time: 15 minutes × 4 = 1 hour.",
-        tell="“Look out: the time is in minutes and hours. Change to 1 hour first.”",
-        ell="Draw a clock: shade 15 minutes, four times. Frame: “4 lots of 15 minutes is 1 hour.”",
+        tell="“Look out: the time is in minutes and hours. Convert to 1 hour first.”",
+        ell="Draw a clock: shade 15 minutes, four times. Frame: “4 groups of 15 minutes is 1 hour.”",
         tier2="Table: 15 min 13 miles, 30 min 26, 45 min 39, 60 min 52.",
         say="“How many 15 minutes in 1 hour?”", watch="13 × 3 = 39 (using 3 as minutes).", stuck="Step 1: miles in 1 hour. Step 2: × 3."),
     _gd(intro="Ron and Mo save for a games console. How many weeks?",
@@ -255,7 +255,7 @@ for p, g in zip(L["youdo"], [
         point="★★ + then ÷: savings per week, then weeks.",
         tell="“They save together, so add their savings first. Then find how many weeks.”",
         ell="Frame: “Together they save $7 a week, so I ÷ 7.”",
-        tier2="Use 7 × 50 = 350, then take one 7 away: 49.",
+        tier2="Use 7 × 50 = 350, then subtract one 7: 49.",
         watch="343 ÷ 3 or 343 ÷ 4. Say: “Is one person saving, or two?”"),
     _gd(intro="Two sticker books. How many more stickers does Book B hold?",
         steps=["Step 1: Book A, 1 page: 5 × 12 = 60.", "Step 2: Book A, 6 pages: 60 × 6 = 360.", "Step 3: Book B, 1 page: 9 × 16 = 144.", "Step 4: Book B, 8 pages: 144 × 8 = 1,152.", "Step 5: how many more: 1,152 − 360 = 792."],

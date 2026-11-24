@@ -588,3 +588,14 @@ def _load_defs():
                 import sys as _s; print(f'  skipped defs/{f}: {type(e).__name__}: {e}', file=_s.stderr); continue
             LESSONS.append(m.L); FRESH.update(getattr(m, 'FRESH', {}))
 _load_defs()
+
+
+# ---------- spaced warm-ups (spaced.py, SPACED.md): rows from last week, last month, last term and a fluency fact.
+# The hand-made warm-up stays in L['warm_hand']. SPACED=1 turns it on (off by default until the samples are checked).
+SPACED = __import__('os').environ.get('SPACED', '0') == '1'   # OFF until checked: run with SPACED=1
+if SPACED:
+    try:
+        import spaced as _spaced
+        _spaced.apply(LESSONS)
+    except Exception as _e:                      # a problem here must never stop a build: keep the hand-made warm-ups
+        import sys as _s; print(f'  spaced warm-ups skipped: {type(_e).__name__}: {_e}', file=_s.stderr)

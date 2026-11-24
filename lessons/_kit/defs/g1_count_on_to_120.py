@@ -37,7 +37,7 @@ L = dict(
         dict(q=f'<p class="big">10 tens = {SBOX}</p>', a="100", slide="10 tens = ___"),
     ],
     intro=dict(
-        vocab=[("count on", "start at a number and keep going"), ("one hundred ___", "101 is one hundred one"), ("120 chart", "numbers 1 to 120 in rows of 10")],
+        vocab=[("count on", "start at a number and say 1 more each time"), ("one hundred ___", "101 is one hundred one"), ("120 chart", "numbers 1 to 120 in rows of 10")],
         svg=hwin(91, rows=3, cols=10, cell=52, fs=21, shade=(100, 110, 120)),
         rule="After 100 the count goes on: 101, 102 ... 110 ... 120. The ones go 1 to 9 again, like 1 to 20.",
         stem="I start at ___. I count on: ___, ___, ___.",
@@ -90,7 +90,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 100.</li><li>Cross a ten: after 59 is 60.</li><li>10 tens = 100.</li></ul>
 <div class="dnm"><b>Gate:</b> if the count to 100 is not secure, stay there: count 50 to 100 on the hundred square first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = start at a number and keep going</li><li><b>one hundred ___</b> = 101 is one hundred one</li><li><b>120 chart</b> = numbers 1 to 120 in rows of 10</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = start at a number and say 1 more each time</li><li><b>one hundred ___</b> = 101 is one hundred one</li><li><b>120 chart</b> = numbers 1 to 120 in rows of 10</li></ul>
 <h4>Teacher words</h4><ul><li>“Start at ___. Count on.”</li><li>“What comes after 109? Say it slowly.”</li><li>“How do we write one hundred seven?”</li></ul>
 <h4>Routine</h4><p>Finger on the box, say it, write it. Choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Count on across 100 on a track.</li><li>Show the 120 chart: 101 starts a new row.</li><li>Cross 110 slowly.</li><li>Count bundles in tens, then count on the ones; write the numeral.</li></ol>
@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 120 chart and bundles on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Tiny and “count on 10” until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>96, 97, 98, 99, 100, 101. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: represents objects with a numeral.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>96, 97, 98, 99, 100, 101. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: writes the number for a set of objects.</li></ul>
 <h4>Show call</h4><p>Show 101, 110 and 111. “Which one is one hundred ten? How do you know?” (110: it comes after 109 on the 120 chart.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I start at ___. I count on: ___, ___, ___.” “___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.</p>""",
@@ -139,7 +139,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="We count the straws: tens, then ones.",
         steps=["Count the bundles in tens: 10, 20 ... 110.", "Count on the ones: 111, 112, 113, 114.", "Say: “11 tens and 4 ones. The number is 114.”", "Write 114."],
         tools=[{"k": "bundles", "tens": 11, "ones": 4}, {"k": "hundred", "end": 120, "window": [101, 120], "hide": [114]}],
-        point="Bundles: count tens, then ones; write the numeral.", say="“10, 20 ... 110. Then 111, 112, 113, 114.”", student="“11 tens and 4 ones. The number is 114.”",
+        point="Bundles: count the tens, then the ones; write the number.", say="“10, 20 ... 110. Then 111, 112, 113, 114.”", student="“11 tens and 4 ones. The number is 114.”",
         ell="Point: “bundle, ten” and “straw, one”.",
         tier2="EE access: count 4 loose straws and match to the numeral 4 first.", watch="Writing 1104. Response: “One hundred fourteen has 3 digits: 114.”"),
 ]): p["guide"] = g
@@ -153,7 +153,7 @@ for p, g in zip(L["wedo"], [
         steps=["Start at 99. Touch 100.", "Say: “After 100 comes 101.”", "Count on: 102. Then 103.", "Write 101, 102, 104."],
         tools=[{"k": "numbertrack", "from": 99, "to": 104, "hide": [101, 102, 104], "marker": 99}, {"k": "hundred", "end": 120, "window": [91, 110], "hide": [101, 102, 104]}],
         point="After 100 comes 101.", say="“What comes after 100?”", student="“After 100 comes 101.”", ell="Choral: “one hundred one, one hundred two.”",
-        tier2="Point to each box while counting.", watch="Writing 1001. Response: “Write 10, then change the last digit: 101.”"),
+        tier2="Point to each box while counting.", watch="Writing 1001. Response: “101 has 3 digits: 1 hundred, 0 tens, 1 one.”"),
     _gd(intro="Which number is one hundred seven?",
         steps=["Say: one hundred is 1, 0.", "7 ones go in the ones place.", "Circle 107."],
         tools=[{"k": "bundles", "tens": 10, "ones": 7}, {"k": "hundred", "end": 120, "window": [101, 120]}],
@@ -182,16 +182,16 @@ for p, g in zip(L["youdo"], [
     _gd(intro="We count back from 120.",
         steps=["Start at 120. Touch 119.", "Count back: 118, 117, 116.", "The numbers get smaller."],
         tools=[{"k": "numbertrack", "from": 116, "to": 120, "hide": [116, 117, 118], "marker": 120}, {"k": "hundred", "end": 120, "window": [111, 120], "hide": [116, 117, 118]}],
-        point="★★ Count back from 120.", ell="Point left: “back.”", tier2="Move a counter back on the chart.", tell="“Back means smaller.”", watch="Writing 121. Response: “Count back, not on.”"),
+        point="★★ Count back from 120.", ell="Point down: “count back.”", tier2="Move a counter back on the 120 chart.", tell="“Count back: the numbers get smaller.”", watch="Writing 121. Response: “Count back, not on.”"),
     _gd(intro="We count the straws: tens, then ones.",
         steps=["Count the bundles in tens: 10, 20 ... 100.", "Count on the ones: 101 ... 106.", "Say: “10 tens and 6 ones. The number is 106.”"],
         tools=[{"k": "bundles", "tens": 10, "ones": 6}, {"k": "hundred", "end": 120, "window": [101, 110], "hide": [106]}],
-        point="★★ Objects to a numeral.", ell="Frame: “10 tens and 6 ones. The number is 106.”", tier2="EE access: count the 6 loose straws first.",
+        point="★★ Objects to a number.", ell="Frame: “10 tens and 6 ones. The number is 106.”", tier2="EE access: count the 6 loose straws first.",
         tell="“10 bundles is 100.”", watch="Writing 16. Response: “10 bundles is 100, not 10.”"),
     _gd(intro="We fill the gaps in the 120 chart.",
-        steps=["Read along a row: count on 1.", "Look up or down a column: 10 more.", "Fill each gap."],
+        steps=["Read along a row: count on 1.", "Down a column is 10 more.", "Fill each gap."],
         tools=[{"k": "hundred", "end": 120, "window": [91, 120], "hide": [98, 100, 107, 109, 118, 120]}],
-        point="★★ 120 chart: down is 10 more.", ell="Teach “row” and “column”.", tier2="Give a full 120 chart.", tell="“Look above or beside each gap.”", watch="Writing 1010 for 100. Response: “After 99 comes 100.”"),
+        point="★★ 120 chart: down is 10 more.", ell="Teach “row” (across) and “column” (down).", tier2="Give a full 120 chart.", tell="“Look above or beside each gap.”", watch="Writing 1010 for 100. Response: “After 99 comes 100.”"),
     _gd(intro="Tiny counts 108, 109, 200. What comes after 109?",
         steps=["Count on: 108, 109.", "Say: “After 109 comes 110.”", "Is 200 one more than 109? No.", "Write 110."],
         tools=[{"k": "numbertrack", "from": 108, "to": 110, "hide": [110], "marker": 108}, {"k": "hundred", "end": 120, "window": [101, 120], "hide": [110]}],
@@ -210,6 +210,6 @@ for p, g in zip(L["exit"], [
     _gd(intro="We count the straws: tens, then ones.",
         steps=["Count the bundles in tens: 10, 20 ... 110.", "Count on the ones: 111, 112, 113.", "Write 113."],
         tools=[{"k": "bundles", "tens": 11, "ones": 3}, {"k": "hundred", "end": 120, "window": [101, 120], "hide": [113]}],
-        point="Represent objects with a numeral.", reveals="113. Counts tens past 100 and writes the numeral.", ell="Read aloud; point to bundles and straws.",
+        point="Write the number for a set of objects.", reveals="113. Counts tens past 100 and writes the numeral.", ell="Read aloud; point to bundles and straws.",
         tier2="EE access: count the 3 loose straws and match the numeral.", watch="Writing 1103 or 23. Note it for tomorrow."),
 ]): p["guide"] = g
