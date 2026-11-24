@@ -84,14 +84,14 @@ L = dict(
         dict(stars=2, prompt="Work out 31 × 7 with the part-whole model.", svg=split_mult(31, 7), work=fr(PW(31, 7)), a="210 + 7 = 217"),
         dict(calc=False, stars=2, prompt="Partition 36. Multiply each part by 3. Add the parts.",
              work=fr(PW(36, 3)), a="36 × 3 = 90 + 18 = 108"),
-        dict(stars=3, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=fr(PW(35, 6)) + fr(f"{BOX} seats"),
+        dict(stars=3, multistep=True, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=fr(PW(35, 6)) + fr(f"{BOX} seats"),
              a="35 × 6 = 180 + 30 = 210 seats"),
         dict(stars=3, prompt="Omar says 35 × 4 = 12 + 20 = 32. Is Omar correct?", work=choices(["Yes", "No"]) + fr(f"35 × 4 = {BOX} + {BOX} = {BOX}"),
              a="No. 35 is 30 and 5. 30 × 4 = 120, 5 × 4 = 20. 35 × 4 = 140."),
     ],
     exit=[
         dict(wide=True, prompt="Work out 28 × 3. Partition 28 first.", work=fr(PW(28, 3)), a="60 + 24 = 84"),
-        dict(wide=True, prompt="A box has 46 pens. Find the pens in 3 boxes.", work=fr(PW(46, 3)) + fr(f"{BOX} pens"), a="46 × 3 = 120 + 18 = 138 pens"),
+        dict(wide=True, multistep=True, prompt="A box has 46 pens. Find the pens in 3 boxes.", work=fr(PW(46, 3)) + fr(f"{BOX} pens"), a="46 × 3 = 120 + 18 = 138 pens"),
     ],
 )
 

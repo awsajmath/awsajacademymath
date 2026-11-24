@@ -76,8 +76,8 @@ L = dict(
              work=choices(["Yes", "No"]) + fr(f"301 × 3 = {BOX}"), a="No. 0 tens × 3 = 0 tens. 301 × 3 = 903."),
         dict(stars=2, prompt="Ron says 245 × 5 is greater than 1,000. Teddy says it ends in 5. Who is correct?",
              work=choices(["Ron", "Teddy", "Both", "Neither"]) + big("245 × 5 ="), calc=False, a="Both. 245 × 5 = 1,225."),
-        dict(stars=3, prompt="A bus travels 156 km each day. Find the km in 3 days.", work=big("156 × 3 =") + fr(f"{BOX} km"), calc=False, a="468 km"),
-        dict(stars=3, prompt="A school has 7 grades. Each grade has 112 students. Find the students.", work=big("112 × 7 =") + fr(f"{BOX} students"),
+        dict(stars=3, multistep=True, prompt="A bus travels 156 km each day. Find the km in 3 days.", work=big("156 × 3 =") + fr(f"{BOX} km"), calc=False, a="468 km"),
+        dict(stars=3, multistep=True, prompt="A school has 7 grades. Each grade has 112 students. Find the students.", work=big("112 × 7 =") + fr(f"{BOX} students"),
              calc=False, a="784 students"),
     ],
     exit=[

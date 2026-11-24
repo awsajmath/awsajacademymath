@@ -1106,5 +1106,14 @@
    "layout: 2 FAIL (p1 Check B num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more); p1 Extra You Do 6 num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more))"
   ],
   "checked": "2026-11-24 21:16"
+ },
+ "G3_Understand_improper_fractions": {
+  "hash": "20344e0f24c5356b39aa97ca62915f89c3255f6e27b26e7f84beb24b4203517d",
+  "pass": false,
+  "reasons": [
+   "fraction: 149 slash fraction(s) (slides: \"4/4\" in \"How many thirds in 1 whole? B 4/4 = ___ whole 4 4 = whole C Cou\"; slides: \"1/4\" in \"= whole C Count in quarters: 1/4, 2/4, ___, ___ 1 4 , 2 4 , 4\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:16"
  }
 }

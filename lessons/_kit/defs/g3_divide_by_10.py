@@ -87,9 +87,9 @@ L = dict(
         dict(stars=2, prompt="Divide 410 by 10 on the place value chart.", svg=chart(410), work=fr(f"410 ÷ 10 = {BOX}"), a="41"),
         dict(stars=2, prompt="Complete.", work=fr(f"270 ÷ 10 = {BOX}") + fr(f"720 ÷ 10 = {BOX}"), a="27 and 72"),
         dict(stars=2, prompt="Find the missing number.", work=fr(f"{BOX} ÷ 10 = 52") + fr(f"{BOX} ÷ 10 = 9"), a="520 and 90"),
-        dict(stars=3, prompt="Aisha has QR 3.40 in 0.10 coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
+        dict(stars=3, multistep=True, prompt="Aisha has QR 3.40 in 0.10 coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
              work=fr(f"QR 3.40 = {BOX} dirhams") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dirhams. 340 ÷ 10 = 34 coins."),
-        dict(stars=3, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
+        dict(stars=3, multistep=True, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f"480 ÷ 10 = {BOX}") + fr(f"840 ÷ 10 = {BOX}"), a="48 and 84"),

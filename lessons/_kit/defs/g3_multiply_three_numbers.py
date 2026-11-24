@@ -75,7 +75,7 @@ L = dict(
         dict(stars=2, prompt="Use the cards 3, 5 and 6. Write 2 different multiplications.", svg=cards([3, 5, 6]),
              work=vis(svg.stack(E3(None), E3(None), gap=16)),
              a="For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90. Every order makes 90."),
-        dict(stars=3, prompt="The library has 3 bookcases. Each bookcase has 4 shelves. Each shelf has 5 books. Find the books.",
+        dict(stars=3, multistep=True, prompt="The library has 3 bookcases. Each bookcase has 4 shelves. Each shelf has 5 books. Find the books.",
              work=fr(f"3 × 4 × 5 = {BOX} books"), a="60 books (4 × 5 = 20, 20 × 3 = 60)"),
         dict(stars=3, prompt="Write 30 as the product of 3 numbers. Find 2 ways.",
              svg=svg.stack(E3("30"), E3("30"), gap=16), work="", a="For example 2 × 3 × 5, 1 × 5 × 6, 1 × 3 × 10, 1 × 2 × 15 (any order)."),
