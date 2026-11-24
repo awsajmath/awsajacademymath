@@ -29,8 +29,8 @@ L = dict(
         dict(q='<p class="big">5 × 7 =</p>', a="35", slide="5 × 7 = ___", strand="Multiply", when="last month", calc=True),
     ],
     prereq=[
-        dict(q=f'Complete.{frame(f"1 cm = {SBOX} mm")}', a="10", slide="1 cm = ___ mm"),
-        dict(q=f'Complete.{frame(f"1 m = {SBOX} cm")}', a="100", slide="1 m = ___ cm"),
+        dict(q=f'Write how many mm are in 1 cm.{frame(f"{SBOX} mm")}', a="10 mm", slide="1 cm = ___ mm"),
+        dict(q=f'Write how many cm are in 1 m.{frame(f"{SBOX} cm")}', a="100 cm", slide="1 m = ___ cm"),
         dict(q=f'Circle the longer length.{choices(["1 m", "1 mm"])}', a="1 m", slide="Which is longer: 1 m or 1 mm?"),
     ],
     intro=dict(
@@ -69,8 +69,8 @@ L = dict(
              a="No. You can, but the number is very big. The best unit is m."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", work=frame(f'There are {BOX} mm in 1 cm.') + frame(f'There are {BOX} cm in 1 m.'), a="10 mm · 100 cm"),
-        dict(wide=True, prompt="1. Write 8 cm in mm. 2. Circle the longer length.",
+        dict(prompt="Write <, > or =.", work=f'<p class="big">50 cm {BOX} 1 m</p>', a="< (1 m = 100 cm)", calc=False),
+        dict(prompt="1. Write 8 cm in mm. 2. Circle the longer length.",
              work=frame(f'8 cm = {BOX} mm') + choices(["94 mm", "8 cm"]), a="80 mm, so 94 mm is longer"),
     ],
 )
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Thinking “centi” means 100 mm:</b> “Look at the ruler: 1 cm has 10 mm.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ruler and meter stick on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: choose a unit and recall 10 mm = 1 cm, 100 cm = 1 m. Leave ordering and the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 mm, 100 cm. Shows: recall of the facts.</li><li>94 mm is longer (8 cm = 80 mm). Shows: compares in the same unit.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 cm &lt; 1 m (1 m = 100 cm). Shows: uses the fact to compare.</li><li>94 mm is longer (8 cm = 80 mm). Shows: compares in the same unit.</li></ul>
 <h4>Show call</h4><p>“Which is longer, 2 m or 150 cm? How do you know?” (2 m = 200 cm.)</p>""",
     "Sheet": sheet_guide("“I would measure the ___ in ___.” “There are 10 mm in 1 cm.” “___ is longer because ___.”",
                          "Ruler, meter stick, real objects (crayon, eraser) and a picture of a field."),
@@ -197,9 +197,9 @@ finish(L, {
              reveals="Knows any unit can measure, and chooses the best one."),
     ],
     "exit": [
-        dict(intro="Complete the two facts.", point="10 mm in 1 cm; 100 cm in 1 m.",
-             ell="Read aloud. Frame: “There are ___ mm in 1 cm.”", tier2="No prompts; a ruler is allowed.",
-             watch="Swapping 10 and 100. Note it.", reveals="Recall of the facts."),
+        dict(intro="Compare 50 cm and 1 m.", point="Compare in the same unit: 1 m = 100 cm, and 50 cm is less than 100 cm, so 50 cm < 1 m.",
+             ell="Read aloud. Frame: “1 m is ___ cm, so 50 cm is ___ than 1 m.”", tier2="Allow a meter stick.",
+             watch="Writing > because 50 is more than 1. Note it: reteach “same unit first”.", reveals="Uses 100 cm = 1 m to compare.", tools=[CV("m-cm", [1])]),
         dict(intro="Compare 94 mm and 8 cm.", point="8 cm = 80 mm, so 94 mm is longer.",
              ell="Frame: “8 cm is ___ mm, so ___ is longer.”", tier2="Allow a ruler.",
              watch="Circling 8 cm, or 94 mm only because 94 > 8 without changing units. Note who writes 80 mm.",

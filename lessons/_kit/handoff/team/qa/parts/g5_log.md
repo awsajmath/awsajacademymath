@@ -24,6 +24,7 @@
 ## PK_Represent_6_7_and_8
 - [wording-sped-ell] Check A/B, You Do 1 and exit used "How many?" questions without a command verb; exit had 3 sentences incl. a question -> "Count the cars." / "Find how many. Do not count." / "Count the counters. Circle the number." / "1. Build 7 on the ten frame. 2. Find how many in the top row."
 - [layout-fill] Check A: 7 tiny cars in one line -> 2 rows (4 and 3) at s=78; Check B ten frame s=50 -> 64; You Do 2 match ten frames s=30 -> 40
+- [work-area] exit (after the reword to "1. ... 2. ...") was picked up by the multi-step detector and got grid paper, picture squeezed (check_layout FAIL) -> multistep=False
 
 ## PK_Represent_9_and_10
 - [fraction-slash] guide Title, Learn and Sheet text "9 / 10" rendered as a stacked fraction 9 over 10 -> written as "There are 9 altogether." / "There are 10 altogether." and "show 9? 10?"
@@ -40,7 +41,7 @@
 - [picture-mismatch] exit answer added a turned-triangle question that is not in the picture -> "the rectangle (turn it so it stands up)" (follow-up stays in the guide Exit notes)
 
 ## PK_Select_shapes_for_a_purpose
-- [repeat] You Do 3 "Circle the shape for the wheels" (scooter) repeated We Do 2 (wheels for the car) -> "Circle the shape for the door." (house with a dashed door; triangle, circle, tall rectangle), note rewritten; the old scooter picture was also tiny
+- [repeat] You Do 3 "Circle the shape for the wheels" (scooter) repeated We Do 2 (wheels for the car) -> "Circle the shape for the door." (house with a dashed door; triangle, circle, tall rectangle), note rewritten; the old scooter picture was also tiny; door picture laid out side by side with the choices so it fills the row
 - [wording-sped-ell] I Do / We Do prompts were questions ("Which shape does not belong?", "Which shape will we choose?", "Which shapes do we need?") -> "Find the shape that does not belong." / "... Find the shape." / "Find the shapes to build the boat." / "Find the one that does not belong. Explain why."
 - [picture-mismatch] exit answer included a wheel question not in the picture -> "yes: both are squares; one is turned" (wheel follow-up stays in the guide)
 
@@ -95,3 +96,10 @@
 - [repeat] We Do 1 (camel and log from 2 sides) was the same pictures as the exit; You Do 2 (cat hidden behind the box) was the same pictures as We Do 2 -> We Do 1 uses a cow (prompt, answer, notes, guide text); You Do 2 "Circle the picture where you can see the ball."; notes rewritten
 - [spelling-style] check_layout FAIL: UK spelling "visualise" in the sheet header -> not fixed: it is the lesson title (brief: keep titles exactly; the site links by title). See Needs shared fix.
 
+## Needs shared fix
+- check_layout.py check_text (UK regex): flags "visualise" in the lesson TITLE of PK_Visualise_from_different_positions (sheet header), the lesson's only FAIL. Titles must stay as the site spells them, so: exempt the title / header text from the UK-spelling check (or the lead decides to retitle it US with the slug kept, as was done for "Recognize and name 3-D shapes").
+- defs/_pk_w4.py color(): the warm-up answer text "the green crayon (on the right)" is long and spills over the box on the Warm-up answers slide (seen in PK_Sort_objects_to_a_type); shorten the answer (e.g. "the green one").
+- defs/_pk_b7.py wb("teen13") / wb("teen16"): the ten-frame and cube pictures in these warm-up boxes are small for PK (PK_Take_away, PK_Verbal_counting_*); raise their size params.
+- render_sheet2.py is_multistep(): PK prompts written as "1. ... 2. ..." or "Share 3 ... between 3 ... Circle how many each." are treated as multi-step word problems and get grid paper; suggest skipping the detector for grade PK4 (worked around per lesson with multistep=False).
+
+COUNTS reviewed=21 found=53 fixed=49 by type: repeat=18, wording-sped-ell=12, picture-mismatch=8, layout-fill=6, spelling-style=3, unanswerable=2, work-area=2, fraction-slash=1, other=1, math=0, count-mismatch=0, teacher-notes=0, omission=0, money=0, layout-overflow=0, layout-pages=0, ccss-test-type=0
