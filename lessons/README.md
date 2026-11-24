@@ -37,7 +37,7 @@ problem going below its minimum size, then every page is stretched so it is full
 A section bar stays with its first problem and the exit ticket stays whole.
 
 Grid paper: every problem that needs ordered working out, where digits must line up in columns, gets written working space
-on square grid paper (6 mm squares in Grades 4 and 5, larger in younger grades: see Writing space by grade). The grid is sized to the method:
+on square grid paper (7.5 mm squares in Grades 4 and 5, larger in younger grades: see Writing space by grade). The grid is sized to the method:
 - Addition and subtraction (both numbers 2 digits or more, including money and decimals such as $2.50 + $1.25): 5 squares
   high (a row for carried or exchanged digits, the first number, the second number with its sign, the answer, and a spare row
   for crossing out and rewriting) and the digits + 2 squares wide (the + or − sign, and an answer that grows a digit: a 5-digit
@@ -57,17 +57,18 @@ drawn place-value frame keep their own work space. `gridify()` and `muldiv_grid(
 confirm every such problem has one, and the page counts still fit.
 
 ### Writing space by grade
-Younger children write bigger and need more room, so every writing area scales with the grade (Teacher's rule: "for lower
-grades its larger areas to write ... grade appropriate/proportionate"). Grades 4 and 5 are the base; each younger grade is larger:
+Younger children write bigger and need more room, so every writing area scales with the grade (Teacher's rules: "for lower
+grades its larger areas to write ... grade appropriate/proportionate", then "for all make bigger"). Every grade is about a
+quarter larger than the first scale, and each younger grade steps up from the one above:
 
 | Grade | Answer box (w × h) | Writing line / frame line | Grid square | Drawing box | Pictures students write on |
 |---|---|---|---|---|---|
-| G4, G5 | 15 × 12 mm | 12 / 13 mm | 6 mm | 40 mm | × 1 |
-| G3 | 17 × 13.5 mm | 13.5 / 14.5 mm | 7 mm | 45 mm | × 1.12 |
-| G2 | 18 × 14.5 mm | 14.5 / 15.5 mm | 7.5 mm | 48 mm | × 1.2 |
-| G1 | 19.5 × 15.5 mm | 15.5 / 17 mm | 8 mm | 52 mm | × 1.3 |
-| K | 21 × 17 mm | 17 / 18 mm | 8.5 mm | 56 mm | × 1.4 |
-| PK4 | 23 × 19 mm | 19 / 20 mm | 9 mm | 62 mm | × 1.5 |
+| G4, G5 | 19 × 15 mm | 15 / 16.25 mm | 7.5 mm | 50 mm | × 1.25 |
+| G3 | 21 × 17 mm | 17 / 18 mm | 8.75 mm | 56 mm | × 1.4 |
+| G2 | 22.5 × 18 mm | 18 / 19.5 mm | 9.5 mm | 60 mm | × 1.5 |
+| G1 | 24.5 × 19.5 mm | 19.5 / 21 mm | 10 mm | 65 mm | × 1.63 |
+| K | 26 × 21 mm | 21 / 22.5 mm | 10.5 mm | 70 mm | × 1.75 |
+| PK4 | 29 × 24 mm | 24 / 25 mm | 11.25 mm | 78 mm | × 1.88 |
 
 `GRADE_SCALE` and `GRADE_CSS` in `render_sheet2.py` set these through a class on the sheet's body (g5, g4, g3, g2, g1, gk, gpk).
 When a sheet must tighten to fit its pages (levels 1 and 2), lines and drawing boxes shrink by a little from the grade's own
