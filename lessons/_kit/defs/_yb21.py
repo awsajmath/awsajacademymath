@@ -73,15 +73,16 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
             b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="{fill}" stroke="{INK}" stroke-width="2"/>'
             v = r.get(k, "")
             if v is None:
-                b += (f'<rect x="{x + 8}" y="{y + 8}" width="{cw - 16}" height="{rh - 16}" rx="5" fill="white" '
+                b += (f'<rect x="{x + 10}" y="{y + 8}" width="{cw - 20}" height="{rh - 20}" rx="5" fill="white" '
                       f'stroke="{INK}" stroke-width="2" stroke-dasharray="6 4"/>')
             elif v != "":
                 b += T(x + cw / 2, y + rh / 2 + fs * 0.36, v, fs)
-        if "O" in cols and cols.index("O") + 1 < n:
-            px = 4 + (cols.index("O") + 1) * cw
-            b += f'<circle cx="{px}" cy="{y + rh - 12}" r="7" fill="{INK}"/>'
         if labels and i in labels:
             b += T(4 + n * cw + 14, y + rh / 2 + 9, labels[i], 26, anchor="start", fill=ORANGE)
+    if "O" in cols and cols.index("O") + 1 < n:          # the decimal point, on top of the cells and boxes
+        px = 4 + (cols.index("O") + 1) * cw
+        for y in ys:
+            b += f'<circle cx="{px}" cy="{y + rh - 6}" r="6.5" fill="{INK}" stroke="white" stroke-width="1.5"/>'
     if shift and len(rows) >= 2:
         k_, d = shift
         y0, y1 = ys[0] + rh - 4, ys[1] + 6
@@ -91,6 +92,8 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
             j2 = j + (k_ if d == "right" else -k_)
             if not 0 <= j2 < n:
                 continue
+            if rows[0][k] == "0" and rows[1] and cols[j2] not in rows[1]:
+                continue                                  # a 0 that is no longer needed (2,400 ÷ 100 = 24)
             x0 = 4 + j * cw + cw / 2
             x1 = 4 + j2 * cw + cw / 2
             b += (f'<line x1="{x0:.1f}" y1="{y0}" x2="{x1:.1f}" y2="{y1 - 6}" stroke="{ORANGE}" stroke-width="3.5"/>'
