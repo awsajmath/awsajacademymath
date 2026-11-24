@@ -34,15 +34,15 @@ L = dict(
     warm=[
         dict(low=dict(q=f'How many tens are in 450?<p class="big">{SBOX}</p>', a="45", slide="How many tens are in 450? ___"),
              high=dict(q=f'How many hundreds are in 36,200?<p class="big">{SBOX}</p>', a="362", slide="How many hundreds are in 36,200? ___")),
-        dict(low=dict(q=f'2 quarters + 2 dimes + 2 pennies =<p class="big">{SBOX}¢</p>', a="72¢", slide="2 quarters + 2 dimes + 2 pennies = ___¢"),
-             high=dict(q=f'You have 90¢. You buy a 35¢ pencil and a 40¢ eraser. How much is left?<p class="big">{SBOX}¢</p>', a="15¢", slide="You have 90¢. You buy a 35¢ pencil and a 40¢ eraser. How much is left? ___¢")),
+        dict(low=dict(q=f'QR 1.50 + QR 0.25 =<p class="big">QR {SBOX}</p>', a="QR 1.75", slide="QR 1.50 + QR 0.25 = ___"),
+             high=dict(q=f'You have QR 0.90. You buy a QR 0.35 pencil and a QR 0.40 eraser. How much is left?<p class="big">QR {SBOX}</p>', a="QR 0.15", slide="You have QR 0.90. You spend QR 0.35 and QR 0.40. How much is left?")),
         dict(low=dict(q=f'Sides in all: 1 square and 1 pentagon.<p class="big">{SBOX}</p>', a="9 (4 + 5)", slide="Sides in all: 1 square and 1 pentagon. ___"),
              high=dict(q=f'Sides in all: 3 triangles and 1 octagon.<p class="big">{SBOX}</p>', a="17 (3 + 3 + 3 + 8)", slide="Sides in all: 3 triangles and 1 octagon. ___")),
         dict(low=dict(q=f'<p class="big">589 + 236 = {SBOX}</p>', a="825", slide="589 + 236 = ___"),
              high=dict(q=f'<p class="big">3,749 + 4,659 = {SBOX}</p>', a="8,408", slide="3,749 + 4,659 = ___")),
     ],
     prereq=[
-        dict(q=f'How many quarters make one whole?{pies(4, 4, r=36)}<p class="frame">{SBOX} quarters</p>', a="4",
+        dict(q=f'How many quarters make one whole?{pies(4, 4, r=36)}<p class="frame">{SBOX}</p>', a="4",
              slide="How many quarters make one whole?"),
         dict(q=f'Circle the mixed number.{choices(["7/3", "2 1/3"])}', a="2 1/3",
              slide="Which is the mixed number: 7/3 or 2 1/3?"),
@@ -252,3 +252,30 @@ for p, g in zip(L["exit"], [
         tier2="Times table square allowed. Read the yes or no question aloud.",
         watch="Writing 3 7/7 or circling Yes. Note it: re-teach with the strip picture."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide, rect
+L["warm4"] = [
+    dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Find the perimeter of the square.<div class="vis">{rect("9 cm", "9 cm", w=120, h=120)}</div><p class="frame">Perimeter = {BOX} cm</p>', a="36 cm",
+         slide="A square has sides of 9 cm. Find the perimeter.", strand="Measure", when="last term", calc=False),
+    dict(q=f'Is 51 a prime number?{yes_no()}', a="No: 3 × 17 = 51", slide="Is 51 a prime number?", strand="Prime numbers", when="last month", calc=False),
+    dict(q='<p class="big">43 ÷ 5 =</p>', a="8 r 3", slide="43 ÷ 5 = ___", strand="Divide", when="last week", calc=True),
+]
+L["student_intro"] = "In this lesson we will change improper fractions into mixed numbers. We will group the parts into wholes."
+warm_guide(L, ["multiply", "perimeter", "prime numbers", "divide with a remainder"])
+intros(L,
+    learn="In this part we learn 3 words: improper fraction, mixed number and remaining.",
+    prereq=["In this problem we count the quarters in one whole.", "In this problem we find the mixed number.",
+            "In this problem we divide and write the remainder."],
+    ido=["In this problem we circle each whole in 7 thirds.", "In this problem we group 23 sixths into wholes.",
+         "In this problem we convert 32 sevenths by dividing."],
+    wedo=["In this problem we circle each whole in 9 halves.", "In this problem we group 11 quarters into wholes.",
+          "In this problem we convert 22 thirds by dividing.", "In this problem we convert 107 tenths by dividing."],
+    youdo=["In this problem we group 7 quarters into wholes.", "In this problem we write the fraction, then convert it.",
+           "In this problem we shade 8 thirds, then convert.", "In this problem we divide to convert 10 thirds.",
+           "In this problem we divide to convert 27 quarters.", "In this problem we find the liters of juice.",
+           "In this problem we explain the mistake.", "In this problem we find the missing number."],
+    exit=["In this problem we convert 8 fifths.", "In this problem we convert 31 eighths by dividing."])
+fit_boxes(L)
