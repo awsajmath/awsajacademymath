@@ -1,7 +1,9 @@
 """G2 · Solve two-step word problems identifying both operations (custom CCSS lesson, 2.OA.A.1).
 No White Rose step: written from the standard. Each story is split into Step 1 and Step 2, each with its own bar
-model and its own operation (circle + or −); the Step 1 answer goes into Step 2. Within 100, US money."""
-from lessons import BOX, SBOX, _gd
+model and its own operation (circle + or −); the Step 1 answer goes into Step 2. Within 100, Qatari dirhams."""
+from lessons import BOX, SBOX, coins_svg, lines
+from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, choices as mc
+import svg as _S
 from defs._g2_w09 import bm, cmp, steps2, frame, eqn, vis, pick
 
 S1 = lambda t="{B} {S} {B} = {B}": eqn("Step 1: " + t)
@@ -43,10 +45,10 @@ L = dict(
              svg=steps2(bm("?", [28, 15], W=240, h=40), bm(43, [9, "?"], W=240, h=40)),
              work=S1("28 + 15 = {B}") + S2("{B} − 9 = {B}"), a="Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34",
              notes="DO: Read the whole story. Cover the last sentence. SAY: 'First, 15 get on. More, so the whole is missing: I add. 28 + 15 = 43.' Uncover. 'Then 9 get off. 43 is the new whole. I subtract: 34.' Say both: 'First I add, then I subtract.'"),
-        dict(prompt="Mia has 50¢. Mia buys a pencil for 15¢ and an eraser for 20¢. How much money is left?",
+        dict(prompt="Mia has 50 dirhams. Mia buys a pencil for 15 dirhams and an eraser for 20 dirhams. How many dirhams are left?",
              svg=steps2(bm("?", [15, 20], W=240, h=40), bm(50, [35, "?"], W=240, h=40)),
-             work=S1("15 + 20 = {B}¢") + S2("50 − {B} = {B}¢"), a="Step 1: add, 35¢ spent. Step 2: subtract, 50 − 35 = 15¢",
-             notes="ASK: 'What do we need first?' (how much Mia spends.) Add the two prices: 35¢. Then 'left' means subtract from 50¢: 15¢. Show it also works as 50 − 15 − 20."),
+             work=S1("15 + 20 = {B}") + S2("50 − {B} = {B}"), a="Step 1: add, 35 dirhams spent. Step 2: subtract, 50 − 35 = 15 dirhams",
+             notes="ASK: 'What do we need first?' (how much Mia spends.) Add the two prices: 35 dirhams. Then 'left' means subtract from 50: 15 dirhams. Show it also works as 50 − 15 − 20."),
     ],
     wedo=[
         dict(prompt="A shop has 45 apples. It sells 18 in the morning and 12 in the afternoon. How many are left?", svg="",
@@ -71,8 +73,8 @@ L = dict(
              work=OPS() + S1("50 − 12 = {B}") + S2("{B} + 20 = {B}"), a="−, + · 38 · 58"),
         dict(stars=1, prompt="A shop has 30 hats. It gets 20 more. Then it sells 15. How many hats now?", svg="",
              work=OPS() + S1("30 + 20 = {B}") + S2("{B} − 15 = {B}"), a="+, − · 50 · 35"),
-        dict(stars=2, prompt="Lily has 75¢. Lily spends 20¢ and then 35¢. How much is left?", svg="",
-             work=OPS() + S1() + S2(), a="−, − · 75 − 20 = 55 · 55 − 35 = 20¢ (or 20 + 35 = 55, 75 − 55 = 20¢)"),
+        dict(stars=2, prompt="Lily has 75 dirhams. Lily spends 20 dirhams. Then Lily spends 35 dirhams. How many dirhams are left?", svg="",
+             work=OPS() + S1() + S2(), a="−, − · 75 − 20 = 55 · 55 − 35 = 20 dirhams (or 20 + 35 = 55, 75 − 55 = 20 dirhams)"),
         dict(stars=2, prompt="Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
              svg=cmp("Tom", 18, "Kim", "?", diff=9, wa=18, wb=27, W=260, h=38, lw=60),
              work=OPS() + S1() + S2(), a="+, + · 18 + 9 = 27 · 18 + 27 = 45"),
@@ -143,11 +145,11 @@ for p, g in zip(L["ido"], [
         steps="1. Read it all. 2. Cover the end. 3. Step 1: add. 4. Uncover. 5. Step 2: subtract from 43.",
         watch="Answering 43. Response: “Then 9 get off. Is the story finished?”"),
     _gd(point="Add the prices, then subtract from the money.", say="“What do we need first?”",
-        student="“First I add the prices. Then I subtract from 50¢.”",
+        student="“First I add the prices. Then I subtract from 50 dirhams.”",
         ell="Teach “buys” and “left”. Frame: “Mia has ___ left.”",
-        tier2="Use dimes, nickels and pennies to pay.",
-        steps="1. Add 15¢ + 20¢. 2. Subtract that from 50¢.",
-        watch="Adding all three: 85¢. Response: “Can Mia spend more than 50¢?”"),
+        tier2="Use play dirham coins (10 dh, 5 dh) to pay.",
+        steps="1. Add 15 + 20 dirhams. 2. Subtract that from 50 dirhams.",
+        watch="Adding all three: 85. Response: “Can Mia spend more than 50 dirhams?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Two take-aways.", say="“Sells: add or subtract?”",
@@ -195,8 +197,8 @@ for p, g in zip(L["youdo"], [
         steps="1. 75 − 20. 2. Take 35 from that.",
         tell="“Spends twice: take away twice.”",
         ell="Teach “spends”.",
-        tier2="Coins: pay 20¢, then 35¢.",
-        watch="Adding everything: 130¢. Response: “Spending makes it less.”"),
+        tier2="Play dirham coins: pay 20, then 35.",
+        watch="Adding everything: 130 dirhams. Response: “Spending makes it less.”"),
     _gd(point="Compare, then altogether.",
         steps="1. Kim = 18 + 9. 2. Altogether = 18 + Kim.",
         tell="“Find Kim first. The answer is both children.”",
@@ -236,3 +238,126 @@ for p, g in zip(L["exit"], [
         watch="Answering 49. Response: “Altogether means both children.”",
         reveals="Finds the hidden first step."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb27 (24 Nov): spaced 4-box warm-up, student line, intro / steps / tools, Qatari dirhams,
+# every two-step problem students solve (We Do, You Do, exit) gets its own grid paper (work=True, multistep=True:
+# the step frames go, the working goes on the grid), a picture strip to circle the operation of each step, test
+# formats (choose the operations, true or false, explain why) ----------
+_F = 'font-family="Andika, sans-serif"'
+
+
+def opstrip(extra=None):
+    """Step 1 (+) (−) / Step 2 (+) (−): circles to circle the operation of each step (a picture, nothing to write)."""
+    b = ""
+    for r, lab in enumerate(("Step 1", "Step 2")):
+        y = 8 + r * 64
+        b += f'<text x="6" y="{y+36}" {_F} font-size="26" font-weight="700">{lab}</text>'
+        for c, op in enumerate(("+", "−")):
+            cx = 150 + c * 76
+            b += (f'<circle data-cell="0" cx="{cx}" cy="{y+26}" r="26" fill="white" stroke="#333" stroke-width="2.5"/>'
+                  f'<text x="{cx}" y="{y+38}" {_F} font-size="34" font-weight="700" text-anchor="middle">{op}</text>')
+    return _S._svg(270, 136, b)
+
+
+def pills(words, w=110):
+    """answer choices drawn as rounded boxes (a picture beside a grid work area): circle one."""
+    b = ""
+    for i, t in enumerate(words):
+        x = 4 + i * (w + 16)
+        b += (f'<rect data-cell="0" x="{x}" y="4" width="{w}" height="52" rx="14" fill="white" stroke="#333" stroke-width="2.5"/>'
+              f'<text x="{x+w/2}" y="40" {_F} font-size="26" font-weight="700" text-anchor="middle">{t}</text>')
+    return _S._svg(4 + len(words) * (w + 16), 60, b)
+
+
+MS = dict(work=True, multistep=True)
+L["prereq"][2]["q"] = f'Find the missing number.<p class="big">70 − {SBOX} = 40</p>'
+L["prereq"][2].update(a="30", slide="70 − ___ = 40")
+L["intro"]["vocab"] = [("two-step", "two jobs, two calculations"), ("operation", "add (+) or subtract (−)"), ("bar model", "a picture of each step")]
+L["intro"]["stem"] = "First I ___ because ___. Then I ___ because ___."
+for p in L["wedo"]:
+    p.update(MS)
+    if not p.get("svg"): p["svg"] = opstrip()
+L["wedo"][2]["prompt"] = "Ben has 24 cards. Sam has 13 more than Ben. How many cards do they have altogether? Use the bars."
+Y = L["youdo"]
+for i in (0, 1, 3, 4, 5, 6, 7):
+    Y[i].update(MS)
+    if not Y[i].get("svg"): Y[i]["svg"] = opstrip()
+Y[2] = dict(stars=1, prompt="A shop has 30 hats. It gets 20 more. Then it sells 15. Circle the operations for step 1 and step 2.",
+            work=mc(["+ then −", "− then +", "+ then +", "− then −"]), a="+ then − (30 + 20 = 50, 50 − 15 = 35 hats)")
+Y[5]["prompt"] = "62 people are on a train. 25 get off. Then 14 get on. Sara says 51 people are on the train now. True or false? Show your work."
+Y[5]["svg"] = pills(["True", "False"])
+Y[5]["a"] = "True: 62 − 25 = 37, then 37 + 14 = 51"
+Y[7]["prompt"] = "Some birds are on a roof. 16 more come. Then 20 fly away. Now there are 41. How many were there at first? Explain how you know."
+Y[7]["a"] = "41 + 20 = 61 · 61 − 16 = 45 birds at first. I work back: I add the 20 that flew away, then take away the 16 that came."
+for p in L["exit"]:
+    p.update(MS); p["svg"] = opstrip(); p.pop("wide", None)
+
+PW = lambda whole, parts, unit="": {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": unit}
+CP = lambda n1, a, n2, b, unit="": {"k": "barmodel", "mode": "compare", "bars": [{"label": n1, "value": a}, {"label": n2, "value": b}], "diff": "?", "unit": unit}
+COL = lambda a, b, op: {"k": "column", "op": op, "a": a, "b": b, "mode": "steps"}
+WARM4 = [
+    wcalc("2 × 6 =", "12", "Multiply", "fluency"),
+    Wm('<p class="frame">10 more than 46</p><p class="frame">= ' + BOX + '</p>', "56", "10 more than 46 = ___", "Place value", "last month"),
+    Wm('Count the money.' + f'<div class="vis">{coins_svg([50, 10, 10, 5], grade="Grade 2")}</div>' + '<p class="frame">' + BOX + ' dirhams</p>',
+       "75 dirhams", "Count the money: 50 dh, 10 dh, 10 dh, 5 dh. ___ dirhams", "Money", "last term"),
+    Wm('Circle the shape cut into quarters.' + f'<div class="vis">{_S._svg(250, 84, "".join(f"""<rect data-cell="0" x="{4+k*128}" y="4" width="110" height="76" fill="white" stroke="#333" stroke-width="2.5"/>""" + ("".join(f"""<line x1="{4+k*128+110*j/n}" y1="4" x2="{4+k*128+110*j/n}" y2="80" stroke="#333" stroke-width="2.5"/>""" for j in range(1, n))) for k, n in enumerate((3, 4))))}</div>',
+       "the second shape (4 equal parts)", "Circle the shape cut into quarters.", "Fractions", "last week"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we find the whole.", steps=["The parts are 40 and 25.", "The whole is missing: add.", "40 + 25 = 65."], tools=[PW("?", [40, 25])],
+             point="The whole is the two parts together, so we add them."),
+        dict(intro="In this problem we choose add or subtract.", steps=["Read “left”.", "Left means some went away.", "Circle subtract."], tools=[PW(10, [4, "?"])]),
+        dict(intro="In this problem we find how many tens to take away.", steps=["Start at 70.", "Count back in tens to 40: 60, 50, 40.", "3 tens: write 30."],
+             tools=[{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}],
+             say="“70 take away how many is 40?”", ell="Frame: “70 subtract ___ is equal to 40.”", watch="Writing 3. Response: “3 jumps of 10. How much?”",
+             point="Only the tens change: 7 tens take away 3 tens is 4 tens, so we took away 30."),
+    ],
+    "ido": [
+        dict(intro="In this problem children get on and off a bus.", tools=[PW("?", [28, 15], "children"), PW(43, [9, "?"], "children")],
+             point="Step 1 makes a new whole (43). Step 2 starts from that new whole, so the step 1 answer is used again."),
+        dict(intro="In this problem Mia buys 2 things.", tools=[PW("?", [15, 20], "dirhams"), PW(50, [35, "?"], "dirhams"), {"k": "coins", "coins": [25, 25], "price": "50 dh"}],
+             point="We find what Mia spends first, because we take the whole cost away from 50 dirhams."),
+    ],
+    "wedo": [
+        dict(intro="In this problem a shop sells apples twice.", steps=["Circle − and −.", "Step 1: 45 − 18 = 27.", "Step 2: 27 − 12 = 15."],
+             tools=[PW(45, [18, 12, "?"], "apples"), COL(45, 18, "-")]),
+        dict(intro="In this problem Kim uses some beads.", steps=["Circle + then −.", "Step 1: 32 + 26 = 58 beads.", "Step 2: 58 − 20 = 38."],
+             tools=[PW("?", [32, 26], "beads"), COL(32, 26, "+")]),
+        dict(intro="In this problem we compare, then find altogether.", steps=["Step 1: Sam = 24 + 13 = 37.", "Step 2: 24 + 37 = 61.", "Write 61 cards."],
+             tools=[CP("Ben", 24, "Sam", 37, "cards"), COL(24, 37, "+")]),
+        dict(intro="In this problem Jo finds shells, then gives some away.", steps=["Circle + then −.", "Step 1: 36 + 17 = 53.", "Step 2: 53 − 20 = 33."],
+             tools=[COL(36, 17, "+"), COL(53, 20, "-")]),
+    ],
+    "youdo": [
+        dict(intro="In this problem children leave the gym.", tools=[PW("?", [21, 14], "children"), PW(35, [10, "?"], "children")]),
+        dict(intro="In this problem we eat cookies, then bake more.", tools=[COL(50, 12, "-"), COL(38, 20, "+")]),
+        dict(intro="In this problem we choose the operations.", point="Gets more makes the number bigger: add. Sells makes it smaller: subtract. So + then −.",
+             steps="1. Read step 1: gets 20 more. 2. More: add. 3. Read step 2: sells 15. 4. Sells: subtract. 5. Circle + then −.",
+             tell="“Read each step. Does the number get bigger or smaller?”", ell="Teach “gets” and “sells” with a gesture. Frame: “First I ___ because ___.”",
+             tier2="Act it out with cubes: add 20 cubes, then take 15.", watch="Circling − then + (the order mixed up). Response: “What happens first in the story?”",
+             tools=[PW("?", [30, 20], "hats"), PW(50, [15, "?"], "hats")], reveals="Names both operations in order."),
+        dict(intro="In this problem Lily spends dirhams twice.", tools=[{"k": "coins", "coins": [50, 25], "price": "75 dh"}, COL(75, 20, "-")]),
+        dict(intro="In this problem we compare, then find altogether.", tools=[CP("Tom", 18, "Kim", 27, "marbles"), COL(18, 27, "+")]),
+        dict(intro="In this problem we check Sara's answer.", point="Work it out first: 62 − 25 = 37, then 37 + 14 = 51. Sara is right, so it is true.",
+             steps="1. Step 1: 62 − 25 = 37. 2. Step 2: 37 + 14 = 51. 3. Compare with 51. 4. Circle True.",
+             tell="“Work it out first. Then check Sara's answer.”", ell="Pre-teach “true” (right) and “false” (wrong): thumbs up, thumbs down.",
+             tier2="Base 10: exchange a ten for 62 − 25.", watch="Circling False without working. Response: “Show both steps on the grid first.”",
+             tools=[COL(62, 25, "-"), COL(37, 14, "+")]),
+        dict(intro="In this problem we find the empty seats.", tools=[PW(90, [38, 27, "?"], "seats"), COL(38, 27, "+")]),
+        dict(intro="In this problem we work back and explain.", tell="“Go backwards. Undo the last step first. Then say why.”",
+             ell="Frame: “I add 20 because ___. I subtract 16 because ___.”",
+             tools=[{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}]),
+    ],
+    "exit": [
+        dict(intro="In this problem books are taken, then put back.", steps=["Circle − then +.", "Step 1: 46 − 18 = 28.", "Step 2: 28 + 25 = 53."],
+             tools=[COL(46, 18, "-"), COL(28, 25, "+")]),
+        dict(intro="In this problem we compare, then find altogether.", steps=["Step 1: Amy = 34 + 15 = 49.", "Step 2: 34 + 49 = 83."],
+             tools=[CP("Sara", 34, "Amy", 49, "beads"), COL(34, 49, "+")]),
+    ],
+}, WARM4, "In this lesson we will solve word problems in two steps. We name the operation for each step.",
+   "Read every box aloud. Have a multiplication chart, base 10, play dirham coins and paper shapes to fold.",
+   learn=dict(intro="In this part we learn 3 words: two-step, operation, bar model.",
+              point="Step 1 makes a new number. Step 2 starts from that new number. We decide add or subtract from what happens in the story, not from one word."))
+finish(L)
