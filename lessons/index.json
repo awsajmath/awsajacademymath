@@ -1826,6 +1826,17 @@
    "ccss": "4.NF.A.1"
   },
   {
+   "id": "G5_Equivalent_fractions_on_a_number_line",
+   "grade": "G5",
+   "title": "Equivalent fractions on a number line",
+   "path": "lessons/g5-equivalent-fractions-on-a-number-line/",
+   "sheet": "lessons/g5-equivalent-fractions-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g5-equivalent-fractions-on-a-number-line/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 2",
+   "ccss": "4.NF.A.1"
+  },
+  {
    "id": "G5_Evaluate_expressions_with_brackets",
    "grade": "G5",
    "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -2140,7 +2151,7 @@
    "path": "lessons/k-compare-numbers-to-20/",
    "sheet": "lessons/k-compare-numbers-to-20/sheet.pdf",
    "extra": "lessons/k-compare-numbers-to-20/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 11",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },
