@@ -1,0 +1,188 @@
+"""G2 · Calculate perimeter.
+Sources: WRM Y3 Spring Block 2 (Length and perimeter) Step 12 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub), plus the G3 CCSS Measurement & Data test item (regular octagon, 8 equal sides of 4 inches). Pictures
+are redrawn (defs/_yb34.py): rectangles with 2 sides labeled (label the opposite sides), squares with equal-side ticks,
+an L shape (add every side once), a regular octagon. Missing side: subtract the known sides, then halve.
+Built by year batch yb34 in the new design (warm4, intros, tools, calc cells, test formats, work areas)."""
+from defs._yb34 import (lines, yes_no, Wm, wcalc, big, fr, frs, choices, mc, rect_lab, rpoly, reg_poly,
+                        note, attach, guide, gd, finish_warm, GRID, CONV)
+from defs._yb18 import labeled
+import svg
+
+SQ = {"k": "shapes2d", "shape": "square", "show": ["sides"]}
+RC = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
+OCT = {"k": "shapes2d", "shape": "octagon", "show": ["sides"]}
+LSH = [(0, 0), (2, 0), (2, 3), (6, 3), (6, 5), (0, 5)]
+LSH2 = [(0, 0), (3, 0), (3, 3), (7, 3), (7, 5), (0, 5)]
+
+L = dict(
+    id="G2_Calculate_perimeter", warm_h=30, check_h=46,
+    tools=["shapes2d", "grid", "convert"],
+    grade="Grade 2",
+    title="Calculate perimeter",
+    ican="I can calculate the perimeter of a shape. I add every side once.",
+    ccss="2.MD.B.5, 3.MD.D.8",
+    wrm="WRM Year 3 · Spring Block 2 · Step 12",
+    prereq=[
+        dict(q=f'How many cm is 30 mm?{fr("{B} cm")}', a="3 cm", slide="30 mm = ___ cm"),
+        dict(q=big("7 + 7 ="), a="14", slide="7 + 7 = ___", calc=True),
+        dict(q=f'Opposite sides of a rectangle are:{choices(["equal", "not equal"])}', a="equal", slide="Opposite sides of a rectangle are equal or not equal?"),
+    ],
+    intro=dict(
+        vocab=[("perimeter", "the distance all the way around"), ("opposite sides", "the 2 sides that face each other"),
+               ("equal", "the same length")],
+        svg=rect_lab(7, 3, "7 cm", "3 cm", None, None),
+        rule="Label every side. Opposite sides of a rectangle are equal. Add each side once.",
+        stem="Opposite sides are equal. The missing side is ___ cm because ___.",
+    ),
+    ido=[
+        dict(prompt="Find the perimeter of the rectangle.", svg=rect_lab(5, 3.2, "7 cm", "3 cm", None, None, fs=30),
+             work=frs("7 + 3 + 7 + 3 = {B} cm"), a="20 cm (or 7 + 7 = 14, 3 + 3 = 6, 14 + 6 = 20)",
+             notes="SAY: “Only 2 sides are labeled. Opposite sides are equal: the bottom is 7 cm, the left is 3 cm.” Write them on. Tick each side as you add: 20 cm. Show: 7 + 7 + 3 + 3 is the same."),
+        dict(prompt="Each side is 30 mm. Find the perimeter in cm.", svg=rect_lab(3, 3, "30 mm", None, None, None, ticks=[1, 1, 1, 1], maxh=130),
+             work=frs("30 mm = {B} cm", "3 + 3 + 3 + 3 = {B} cm"), a="3 cm. 12 cm.",
+             notes="ASK: “Which unit does the answer need?” cm. Convert first: 30 mm = 3 cm. 4 equal sides: 3, 6, 9, 12 cm."),
+        dict(prompt="Find the perimeter. Add every side once.", svg=rpoly(LSH, ["2 cm", "3 cm", "4 cm", "2 cm", "6 cm", "5 cm"], scale=44, fs=30),
+             work=fr("Perimeter = {B} cm"), a="2 + 3 + 4 + 2 + 6 + 5 = 22 cm",
+             notes="DO: Start at the top left corner. Tick each side as you add it: 2, 5, 9, 11, 17, 22. “6 sides, 6 ticks. 22 cm.”"),
+    ],
+    wedo=[
+        dict(prompt="Find the perimeter. Label the sides first.", svg=rect_lab(6, 2, "6 cm", "2 cm", None, None), work=fr("Perimeter = {B} cm"), a="16 cm (6 + 2 + 6 + 2)",
+             notes="Partners: A labels the 2 missing sides, B adds with ticks. 16 cm."),
+        dict(wide=True, prompt="Rosie says: 6 + 4 = 10, so the perimeter is 10 cm. Eva says it is 20 cm. Who is right? Explain.",
+             svg=rect_lab(6, 4, "6 cm", "4 cm", None, None, maxw=220, maxh=140, fs=30),
+             work=choices(["Rosie", "Eva"]) + lines(1), a="Eva. Rosie added only 2 sides. 6 + 4 + 6 + 4 = 20 cm.",
+             notes="ASK: “How many sides did Rosie add?” 2. “A rectangle has 4 sides.” Eva is right: 20 cm."),
+        dict(prompt="An octagon has 8 equal sides. Each side is 4 inches. Find the perimeter.", svg=reg_poly(8, "4 in", r=70),
+             work=fr("Perimeter = {B} inches"), a="32 inches (4 + 4 + 4 + 4 + 4 + 4 + 4 + 4, or 8 × 4)",
+             notes="ASK: “How many sides? All equal?” 8 sides of 4. Count in 4s: 4, 8, 12 ... 32 inches."),
+        dict(prompt="This rectangle has a perimeter of 18 cm. Find side a.", svg=rect_lab(6, 3, "6 cm", None, None, "a"), work=True,
+             a="6 + 6 = 12. 18 − 12 = 6. 6 = 3 + 3, so a = 3 cm.",
+             notes="SAY: “The 2 long sides are 6 + 6 = 12 cm. 18 − 12 = 6 cm is left for the 2 short sides. Half of 6 is 3. a = 3 cm.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find the perimeter.", svg=rect_lab(5, 3, "5 cm", "3 cm", None, None), work=fr("Perimeter = {B} cm"), a="16 cm (5 + 3 + 5 + 3)"),
+        dict(stars=1, prompt="Add the sides.", work=big("4 + 9 + 4 + 9 ="), a="26", calc=True),
+        dict(stars=1, prompt="Each side is 7 m. Find the perimeter.", svg=rect_lab(7, 7, "7 m", None, None, None, ticks=[1, 1, 1, 1], maxh=130),
+             work=fr("Perimeter = {B} m"), a="28 m (7 + 7 + 7 + 7)"),
+        dict(stars=2, prompt="Find the perimeter. Add every side once.", svg=rpoly(LSH2, ["3 cm", "3 cm", "4 cm", "2 cm", "7 cm", "5 cm"], scale=40, fs=30),
+             work=fr("Perimeter = {B} cm"), a="3 + 3 + 4 + 2 + 7 + 5 = 24 cm"),
+        dict(stars=2, prompt="A pentagon has 5 equal sides. Each side is 6 cm. Find the perimeter.", svg=reg_poly(5, "6 cm", r=64),
+             work=fr("Perimeter = {B} cm"), a="30 cm (6 + 6 + 6 + 6 + 6)"),
+        dict(stars=2, wide=True, prompt="Which shapes have a perimeter of 16 cm? Circle all of them.",
+             work=mc(["rectangle 8 cm by 2 cm", "square with 4 cm sides", "rectangle 6 cm by 2 cm", "square with 3 cm sides"]),
+             a="b) and c) (a is 20 cm, d is 12 cm)"),
+        dict(stars=3, prompt="A rectangle has a perimeter of 24 cm. It is 8 cm long. How wide is it?", work=True,
+             a="8 + 8 = 16. 24 − 16 = 8. Half of 8 is 4. It is 4 cm wide."),
+        dict(stars=3, prompt="A rectangle is 5 cm long and 20 mm wide. Find the perimeter in cm.", work=True,
+             a="20 mm = 2 cm. 5 + 2 + 5 + 2 = 14 cm."),
+    ],
+    exit=[
+        dict(wide=True, prompt="A rectangle is 7 cm by 4 cm. Find the perimeter.", svg=rect_lab(7, 4, "7 cm", "4 cm", None, None, maxh=110),
+             work=fr("Perimeter = {B} cm"), a="22 cm (7 + 4 + 7 + 4)"),
+        dict(wide=True, prompt="An octagon has 8 equal sides. Each side is 5 inches. Find the perimeter.", work=fr("Perimeter = {B} inches"),
+             a="40 inches (8 × 5)"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 12 · Calculate perimeter"
+L["guide_url"] = "https://drive.google.com/file/d/1SSmKeR17yc4dRzVpuQeuwJkrwc9iCpm3/view"
+L["guide"] = guide(
+    one="The perimeter is the distance all the way around, found by adding every side once: “Opposite sides of a rectangle are equal. The missing side is ___ cm because ___.”",
+    dnm="label every side first (opposite sides of a rectangle are equal); same unit first; tick each side as you add it.",
+    model="A shape with a length on every side; tick each side as it is added. For a square: 4 equal sides.",
+    avoid="A formula like “2 × (l + w)” taught as a rule. Confusing perimeter with the squares inside.",
+    strands=[], checks=["30 mm = 3 cm.", "7 + 7 = 14.", "Opposite sides of a rectangle are equal."],
+    gate="if sides are in cm and mm, convert to one unit first (30 mm = 3 cm) before adding.",
+    vocab=[("perimeter", "the distance all the way around"), ("opposite sides", "the 2 sides that face each other"), ("equal", "the same length")],
+    words=["“Label every side. Which sides are equal?”", "“Have I used every side once?”", "“Which unit does the answer need?”"],
+    routine="Read it → label every side → same unit? → add each side once, ticking → say the perimeter with its unit.",
+    route=["Rectangle with 2 labels: 7 + 3 + 7 + 3 = 20 cm (3 ways, same answer).", "Square of 30 mm: 3 cm each, 12 cm.", "L shape: 6 sides, 22 cm."],
+    ido_watch=["<b>Adds only the 2 labeled sides:</b> “How many sides? Label the other 2.”", "<b>Adds 30 + 30 + 30 + 30 in cm:</b> “Convert first: 30 mm = 3 cm.”"],
+    talk="A labels the missing sides and says “opposite sides are equal”. B adds with ticks. Swap.",
+    wedo_watch=["<b>Rosie's error (6 + 4 = 10):</b> “That is 2 sides. Go all the way around.”", "<b>Missing side: forgets to halve (6 cm):</b> “6 cm is for 2 sides. Share it.”"],
+    stuck="Give the shape with every side labeled; then remove one label at a time.",
+    indep="Check every student's first ★ problem within 2 minutes. Colored pencils for ticking sides. Grid areas: write each step.",
+    skip="Protect: label every side, add once, write the unit. Leave ★★★ 8 (mixed units) for fast finishers.",
+    exits=["7 cm by 4 cm: 22 cm. Adds all 4 sides and writes the unit.", "Octagon, 8 sides of 5 inches: 40 inches (the CCSS test item type)."],
+    show="Show Rosie's “6 + 4 = 10”. “What did Rosie forget? What is the perimeter?”",
+    stems="“Opposite sides are equal.” “The missing side is ___ cm because ___.” “The perimeter is ___ cm.”",
+    support="Shape cards with labeled sides, colored pencils for ticks, rulers, squared paper.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, opposite sides and equal.",
+                      point="We add every side once. Opposite sides of a rectangle are equal, so 2 labels tell us all 4 sides.",
+                      ell="Gesture: hands facing each other for “opposite”. Frame: “Opposite sides are equal.”",
+                      student="“Opposite sides are equal. The perimeter is ___ cm.” Choral, partner, alone.",
+                      tier2="Fold a paper rectangle: the opposite sides lie on top of each other.")
+finish_warm(L, [
+    wcalc("6 × 4 =", "24", "Multiply", "fluency"),
+    Wm(fr("40 mm = {B} cm"), "4 cm", "40 mm = ___ cm", "Length", "last week"),
+    Wm(big("100 cm − 35 cm = {B} cm"), "65 cm", "100 cm − 35 cm = ___ cm", "Subtract lengths", "last week"),
+    Wm(big("Half of 48 = {B}"), "24", "Half of 48 = ___", "Halving", "last month"),
+], "A 4 times table chart for box 1; a ruler for box 2; a meter stick for box 3; base 10 for box 4.")
+
+N = note
+attach(L, {
+    "prereq": [
+        N("In this problem we convert mm to cm.", "10 mm = 1 cm, so 30 mm = 3 cm.", "Frame: “30 mm = 3 cm.”", "Count 10, 20, 30 mm on a ruler: 1, 2, 3 cm.",
+          "Writing 300. Response: “mm are small. 10 of them make 1 cm.”", tools=[CONV("cm-mm", [1, 2, 3])]),
+        N("In this problem we double 7.", "7 + 7 = 14: 2 equal sides.", "Frame: “7 + 7 = 14.”", "Count on 7 from 7 with fingers.",
+          "Writing 13. Response: “Start at 7. Count on 7.”", tools=[GRID(8, 4)]),
+        N("In this problem we say what is true about opposite sides.", "Opposite sides of a rectangle are equal.", "Gesture: hands facing each other.",
+          "Fold a paper rectangle in half both ways.", "Circling not equal. Response: “Fold it: do they match?”",
+          stuck="Gate: if units are mixed, convert to one unit before adding.", tools=[RC]),
+    ],
+    "ido": [
+        N("In this problem we find the perimeter with 2 sides labeled.", "Opposite sides are equal: 7, 3, 7, 3. Add once each: 20 cm.", "Frame: “The bottom is also 7 cm.”",
+          "Write the missing labels in a color. Tick each side.", "Writing 10 (2 sides). Response: “Label all 4 sides first.”",
+          steps="1. Label the bottom: 7 cm. 2. Label the left: 3 cm. 3. Add with ticks: 20 cm. 4. Check: 7 + 7 + 3 + 3 = 20.",
+          student="“Opposite sides are equal.”", tools=[RC]),
+        N("In this problem we find the perimeter of a square in mm.", "Convert first: 30 mm = 3 cm. 4 equal sides: 12 cm.", "Frame: “30 mm is the same as 3 cm.”",
+          "Ruler: 30 mm ends at 3 cm.", "Writing 120 cm. Response: “Which unit? Convert first.”",
+          steps="1. Convert: 30 mm = 3 cm. 2. 4 equal sides. 3. 3 + 3 + 3 + 3 = 12. 4. Write cm.", tools=[CONV("cm-mm", [1, 2, 3]), SQ]),
+        N("In this problem we add the 6 sides of an L shape.", "Add every side once: 2 + 3 + 4 + 2 + 6 + 5 = 22 cm.", "Frame: “I used every side once.”",
+          "Tick each side in a color as you add it.", "Missing a short side. Response: “Count the ticks: 6 sides, 6 ticks.”",
+          steps="1. Count the sides: 6. 2. Start at a corner. 3. Add and tick: 2, 5, 9, 11, 17, 22. 4. 22 cm.", tools=[GRID(8, 8)]),
+    ],
+    "wedo": [
+        N("In this problem we label the sides, then add.", "6 + 2 + 6 + 2 = 16 cm.", "Frame: “The perimeter is ___ cm.”", "Write the 2 missing labels first.",
+          "Writing 8. Response: “4 sides. Label and add all 4.”", tools=[RC]),
+        N("In this problem we find who is right.", "Rosie added 2 sides only. Eva added all 4: 20 cm.", "Frame: “Eva is right because ___.”",
+          "Tick the sides Rosie used. Which are missing?", "Choosing Rosie. Response: “Did Rosie go all the way around?”", tools=[RC]),
+        N("In this problem we find the perimeter of an octagon.", "8 equal sides of 4 inches: 4, 8, 12, 16, 20, 24, 28, 32 inches.", "Frame: “8 sides of 4 is ___.”",
+          "Count in 4s on fingers, one finger per side.", "Writing 12 (adding 3 sides). Response: “How many sides? Count them.”", tools=[OCT]),
+        N("In this problem we find a missing side from the perimeter.", "Long sides: 6 + 6 = 12. 18 − 12 = 6 for 2 short sides. Half of 6 is 3 cm.",
+          "Frame: “The missing side is ___ cm because ___.”", "Draw it on the grid. Write 6 on both long sides first.",
+          "Writing 12 (18 − 6). Response: “There are 2 long sides of 6.”",
+          steps="1. Label both long sides: 6, 6. 2. 6 + 6 = 12. 3. 18 − 12 = 6. 4. 2 short sides share 6: 3 each.", tools=[RC]),
+    ],
+    "youdo": [
+        N("In this problem we find the perimeter of a rectangle.", "5 + 3 + 5 + 3 = 16 cm.", "Frame: “The perimeter is ___ cm.”", "Label the 2 missing sides first.",
+          "Writing 8. Response: “Label all 4 sides.”", steps="1. Label the bottom: 5. 2. Label the left: 3. 3. Add with ticks: 16 cm.",
+          tell="“Label every side before you add.”", tools=[RC]),
+        N("In this problem we add 4 sides.", "4 + 4 = 8. 9 + 9 = 18. 8 + 18 = 26.", "Frame: “I add the pairs.”", "Add the same numbers first.",
+          "Writing 13. Response: “Add all 4 numbers.”", steps="1. 4 + 4 = 8. 2. 9 + 9 = 18. 3. 8 + 18 = 26.", tell="“Pairs first.”", tools=[GRID(10, 5)]),
+        N("In this problem we find the perimeter of a square.", "4 equal sides of 7 m: 28 m.", "Frame: “All the sides are 7 m.”", "Write 7 on each side.",
+          "Writing 7 or 14. Response: “4 sides of 7.”", steps="1. 4 equal sides. 2. 7 + 7 = 14. 3. 14 + 14 = 28. 4. Write m.", tell="“The marks mean equal sides.”", tools=[SQ]),
+        N("In this problem we add every side of an L shape.", "3 + 3 + 4 + 2 + 7 + 5 = 24 cm.", "Frame: “I used every side once.”", "Tick each side in a color.",
+          "Missing a side. Response: “6 sides: 6 ticks.”", steps="1. Count the sides: 6. 2. Start at a corner. 3. Add and tick. 4. 24 cm.",
+          tell="“Tick every side you add.”", tools=[GRID(8, 6)]),
+        N("In this problem we find the perimeter of a pentagon.", "5 equal sides of 6 cm: 30 cm.", "Frame: “5 sides of 6 is ___.”", "Count in 6s on fingers.",
+          "Writing 24 (4 sides). Response: “A pentagon has 5 sides.”", steps="1. Count the sides: 5. 2. Each is 6 cm. 3. 6, 12, 18, 24, 30. 4. Write cm.",
+          tell="“Count the sides first.”", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}]),
+        N("In this problem we circle all the shapes with a perimeter of 16 cm.", "a) 20, b) 16, c) 16, d) 12: circle b and c.", "Read “circle all”: more than one.",
+          "Sketch each shape and label the sides.", "Circling only one. Response: “Check all 4.”",
+          steps="1. Find each perimeter. 2. Compare with 16. 3. Circle every 16.", tell="“There can be more than one answer.”", tools=[RC, SQ]),
+        N("In this problem we find how wide a rectangle is.", "8 + 8 = 16. 24 − 16 = 8 for 2 short sides. Half of 8 is 4 cm.", "Frame: “It is ___ cm wide because ___.”",
+          "Draw the rectangle on the grid. Label 8 and 8.", "Writing 16 (24 − 8). Response: “There are 2 long sides.”",
+          steps="1. Draw and label 8, 8. 2. 8 + 8 = 16. 3. 24 − 16 = 8. 4. Half of 8 = 4 cm.", tell="“Draw it. 2 long sides, 2 short sides.”", tools=[RC]),
+        N("In this problem we find a perimeter in mixed units.", "Convert first: 20 mm = 2 cm. 5 + 2 + 5 + 2 = 14 cm.", "Frame: “20 mm is the same as 2 cm.”",
+          "Ruler: 20 mm ends at 2 cm.", "Writing 50 (5 + 20 + 5 + 20). Response: “Same unit first.”",
+          steps="1. Convert: 20 mm = 2 cm. 2. Draw and label 5, 2, 5, 2. 3. Add: 14 cm.", tell="“Check the units before you add.”", tools=[CONV("cm-mm", [1, 2])]),
+    ],
+    "exit": [
+        N("In this problem we find the perimeter of a rectangle.", "7 + 4 + 7 + 4 = 22 cm.", "Read it aloud.", "Allow labeling the sides.",
+          "Writing 11. Note it; reteach all 4 sides.", reveals="Adds all 4 sides and writes the unit."),
+        N("In this problem we find the perimeter of an octagon.", "8 equal sides of 5 inches: 40 inches.", "Read it aloud. Point to “8 equal sides”.",
+          "Allow counting in 5s on fingers.", "Writing 5 or 13. Note it; reteach equal sides.", reveals="Uses equal sides (the CCSS test format)."),
+    ],
+})
