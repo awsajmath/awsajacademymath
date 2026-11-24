@@ -1,0 +1,171 @@
+"""G4 · Multiply a non-unit fraction by an integer.
+Sources: WRM Y5 Spring Block 2 (Fractions B) Step 2 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub), plus the G4 CCSS Number & Operations: Fractions test item (fraction × whole number with a mixed
+number answer: 1/2 × 7, 3 × 5/8). Pictures are redrawn (defs/_yb34.py): bars of equal parts with one color per lot,
+and a fraction number line with equal jumps. Repeated addition → multiply the numerator, keep the denominator;
+an improper answer becomes a mixed number. Every fraction is stacked (the renderer stacks a/b; boxes are box over box).
+Built by year batch yb34 in the new design (warm4, intros, tools, calc cells, test formats, work areas)."""
+from defs._yb34 import (lines, yes_no, Wm, wcalc, big, fr, ffr, ffrs, choices, mc, tf_rows, frac_lots, frac_jumps, fnum,
+                        note, attach, guide, gd, finish_warm, FBAR, NLF, MIX, GRID)
+
+L = dict(
+    id="G4_Multiply_a_non_unit_fraction_by_an_integer", warm_h=30, check_h=46,
+    tools=["fractionbar", "numberline", "mixedfrac", "grid"],
+    grade="Grade 4",
+    title="Multiply a non-unit fraction by an integer",
+    ican="I can multiply a fraction by a whole number. I write big answers as mixed numbers.",
+    ccss="4.NF.B.4",
+    wrm="WRM Year 5 · Spring Block 2 · Step 2",
+    prereq=[
+        dict(q=ffr("1/5 × 3 = {F}"), a="3/5", slide="1/5 × 3 = ___"),
+        dict(q=fr("2 + 2 + 2 is {B} lots of 2."), a="3", slide="2 + 2 + 2 is ___ lots of 2."),
+        dict(q=f'Write 8/7 as a mixed number.{ffr("{M}")}', a="1 1/7", slide="Write 8/7 as a mixed number."),
+    ],
+    intro=dict(
+        vocab=[("numerator", "the top number: how many parts"), ("denominator", "the bottom number: the size of the parts"),
+               ("integer", "a whole number")],
+        svg=frac_lots(2, 9, 3),
+        rule="Multiply the numerator by the integer. The denominator stays the same. If the numerator is bigger, write a mixed number.",
+        stem="___ lots of ___ is ___. The denominator stays the same.",
+    ),
+    ido=[
+        dict(prompt="Ron drinks 2/9 of a jug each day. He drinks for 3 days. How much does he drink?", svg=frac_lots(2, 9, 3),
+             work=ffrs("2/9 + 2/9 + 2/9 = {F}", "2/9 × 3 = {F}"), a="6/9. 6/9.",
+             notes="SAY: “3 lots of 2 ninths. Count the shaded ninths: 2, 4, 6. 6 ninths.” “Only the top changes: the parts are still ninths.”"),
+        dict(wide=True, prompt="Jump 4 times. Each jump is 2/7.", svg=frac_jumps(2, 7, 4, land="?"),
+             work=ffr("2/7 × 4 = {F} = {M}"), a="8/7 = 1 1/7",
+             notes="DO: Jump 2 sevenths 4 times: 2, 4, 6, 8 sevenths. “We passed 1. 7 sevenths make 1 whole, 1 seventh more: 1 and 1 seventh.”"),
+        dict(prompt="Multiply. Then simplify to a whole number.", work=ffr("5/6 × 6 = {F} = {B}"), a="30/6 = 5",
+             notes="THINK ALOUD: “5 × 6 = 30. 30 sixths. 6 sixths make 1 whole, so 30 sixths make 5 wholes.”"),
+    ],
+    wedo=[
+        dict(prompt="Use the bar. Complete.", svg=frac_lots(3, 8, 2), work=ffr("3/8 × 2 = {F}"), a="6/8",
+             notes="Partners: A counts the eighths in each lot, B writes. 3 + 3 = 6 eighths."),
+        dict(prompt="Multiply. Write a mixed number.", work=ffr("1/2 × 7 = {F} = {M}"), a="7/2 = 3 1/2",
+             notes="ASK: “7 halves. How many wholes?” 2 halves make 1: 6 halves = 3 wholes, 1 half left: 3 and 1 half."),
+        dict(prompt="Circle True or False for each one.", work=tf_rows("3/5 × 2 = 6/10", "2/9 × 4 = 8/9"), a="False (6/5). True.",
+             notes="ASK: “Did the parts change size?” No: still fifths. 3/5 × 2 = 6/5, not 6/10. Row 2: 2 × 4 = 8 ninths: true."),
+        dict(prompt="Which is equal to 3/4 × 3? Circle it.", work=mc(["9/12", "9/4", "3/12", "6/4"]), a="b) 9/4",
+             notes="ASK: “What happens to the denominator?” It stays 4. 3 × 3 = 9: 9 quarters."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Use the bar. Complete.", svg=frac_lots(2, 7, 3), work=ffr("2/7 × 3 = {F}"), a="6/7"),
+        dict(stars=1, prompt="Complete.", work=ffr("4/11 + 4/11 = 4/11 × {B} = {F}"), a="2. 8/11."),
+        dict(stars=1, prompt="Multiply.", work=ffr("3/10 × 3 = {F}"), a="9/10"),
+        dict(stars=2, prompt="Multiply. Write a mixed number.", work=ffr("3 × 5/8 = {F} = {M}"), a="15/8 = 1 7/8"),
+        dict(stars=2, wide=True, prompt="Jump 3 times. Each jump is 3/5. Write a mixed number.", svg=frac_jumps(3, 5, 3, land="?"),
+             work=ffr("3/5 × 3 = {F} = {M}"), a="9/5 = 1 4/5"),
+        dict(stars=2, prompt="Amna uses 3/4 of a cup of rice for 1 pot. She makes 5 pots. How many cups of rice does she use? Write a mixed number.",
+             work=True, a="3/4 × 5 = 15/4 = 3 3/4 cups"),
+        dict(stars=3, prompt="Tiny says 3/5 × 2 = 6/10. Is Tiny right? Explain.", work=yes_no() + lines(2),
+             a="No. Tiny multiplied the denominator too. The parts are still fifths: 6/5 = 1 1/5."),
+        dict(stars=3, prompt="Find the missing numbers.", work=ffr(f"{fnum(7)} × 3 = 12/7") + ffr("2/9 × {B} = 10/9"), a="4. 5."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Multiply.", work=ffr("2/9 × 4 = {F}"), a="8/9"),
+        dict(wide=True, prompt="Multiply. Write a mixed number.", work=ffr("3/8 × 5 = {F} = {M}"), a="15/8 = 1 7/8"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 2 · Step 2 · Multiply a non-unit fraction by an integer"
+L["guide_url"] = "https://drive.google.com/file/d/1wmy5e7dKLBVTlvaJjR80MJdaMHasp2BN/view"
+L["guide"] = guide(
+    one="Multiplying a non-unit fraction by an integer is repeated addition of that fraction: multiply the numerator by the integer and keep the denominator.",
+    dnm="the denominator stays the same (3/5 × 2 is 6/5, not 6/10); an improper answer becomes a mixed number.",
+    model="Bars of equal parts with each lot in its own color; a fraction number line with equal jumps.",
+    avoid="Multiplying the denominator too. Thinking the answer must be bigger than both numbers.",
+    strands=[], checks=["1/5 × 3 = 3/5.", "2 + 2 + 2 is 3 lots of 2.", "8/7 = 1 1/7."],
+    gate="if converting improper fractions to mixed numbers is not secure, keep answers at 1 or less first (as the TA pre-teach does).",
+    vocab=[("numerator", "the top number"), ("denominator", "the bottom number"), ("integer", "a whole number")],
+    words=["“3 lots of 2 ninths.”", "“Only the top changes. The parts stay ninths.”", "“How many wholes? How many parts left?”"],
+    routine="Write the repeated addition → write it as × → shade the lots → multiply the numerator → convert to a mixed number if needed.",
+    route=["2/9 × 3 as 2/9 + 2/9 + 2/9 = 6/9.", "2/7 × 4 = 8/7 = 1 1/7 on a number line.", "5/6 × 6 = 30/6 = 5."],
+    ido_watch=["<b>3/5 × 2 = 6/10:</b> “Did the parts get smaller? No: still fifths.”", "<b>Leaves 8/7:</b> “7 sevenths make 1 whole.”"],
+    talk="A says the repeated addition. B says the multiplication and the answer. Swap.",
+    wedo_watch=["<b>1/2 × 7 = 7/14:</b> “Halves stay halves: 7 halves.”", "<b>Circles 9/12:</b> “Check the denominator.”"],
+    stuck="Shade the lots on fraction strips, one color per lot, and count the parts.",
+    indep="Check every student's first ★ problem within 2 minutes. Fraction strips on every table. Grid areas: write each step.",
+    skip="Protect: multiply the numerator, keep the denominator, convert. Leave ★★★ 8 (missing numbers) for fast finishers.",
+    exits=["2/9 × 4 = 8/9: multiplies the numerator, keeps the denominator.", "3/8 × 5 = 15/8 = 1 7/8: multiplies, then converts (CCSS test format)."],
+    show="Show Tiny's 3/5 × 2 = 6/10. “Shade it. Are the parts tenths?”",
+    stems="“___ lots of ___ is ___.” “The denominator stays the same.” “___ is ___ wholes and ___ left.”",
+    support="Fraction strips, a fraction number line, the mixed numbers tool.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: numerator, denominator and integer.",
+                      point="× an integer means lots of the fraction. The parts do not change size, so only the numerator is multiplied.",
+                      ell="Point to the top and the bottom of a fraction card as you say the words. Frame: “___ lots of ___ is ___.”",
+                      student="“3 lots of 2 ninths is 6 ninths.” Choral, partner, alone.",
+                      tier2="Fraction strips: lay down 3 lots of 2 ninths and count the ninths.")
+finish_warm(L, [
+    wcalc("8 × 7 =", "56", "Multiply", "fluency"),
+    Wm(ffr("5/8 − 2/8 = {F}"), "3/8", "5/8 − 2/8 = ___", "Subtract fractions", "last week"),
+    Wm(ffr("11/4 = {M}"), "2 3/4", "Write 11/4 as a mixed number.", "Mixed numbers", "last month"),
+    Wm(f'Is 29 a prime number? Circle.{choices(["yes", "no"])}', "yes (only 1 × 29)", "Is 29 a prime number?", "Prime numbers", "last term"),
+], "A times table chart for box 1; fraction strips for boxes 2 and 3; counters for box 4.")
+
+N = note
+attach(L, {
+    "prereq": [
+        N("In this problem we multiply a unit fraction.", "3 lots of 1 fifth is 3 fifths.", "Frame: “3 lots of 1 fifth is 3 fifths.”",
+          "Fraction strip: shade 1 fifth 3 times.", "Writing 3/15. Response: “Are the parts still fifths?”", tools=[FBAR(5, 3)]),
+        N("In this problem we see repeated addition as lots of.", "2 + 2 + 2 is 3 lots of 2.", "Frame: “___ lots of 2.”",
+          "Count the 2s on fingers.", "Writing 6. Response: “How many 2s? Count them.”", tools=[GRID(8, 4)]),
+        N("In this problem we write 8 sevenths as a mixed number.", "7 sevenths make 1 whole; 1 seventh is left: 1 and 1 seventh.", "Frame: “8 sevenths is 1 whole and 1 seventh.”",
+          "Number line in sevenths to 2.", "Writing 1 8/7. Response: “Take 7 sevenths away for the whole.”",
+          stuck="Gate: if converting is not secure, keep answers at 1 or less first.", tools=[MIX(8, 7)]),
+    ],
+    "ido": [
+        N("In this problem we see 2/9 × 3 as repeated addition.", "3 lots of 2 ninths: 6 ninths. The parts stay ninths.", "Frame: “3 lots of 2 ninths is 6 ninths.”",
+          "Fraction strips in 3 colors.", "Writing 6/27. Response: “Are the parts smaller? No: still ninths.”",
+          steps="1. Add: 2/9 + 2/9 + 2/9. 2. Count the ninths: 6. 3. Write × 3. 4. 6/9.", student="“The denominator stays the same.”", tools=[FBAR(9, 6, 1)]),
+        N("In this problem we jump on a number line.", "4 jumps of 2 sevenths land on 8 sevenths = 1 and 1 seventh.", "Frame: “8 sevenths is 1 whole and 1 seventh.”",
+          "Count the jumps aloud: 2, 4, 6, 8 sevenths.", "Stopping at 1. Response: “Count all 4 jumps.”",
+          steps="1. Jump 2 sevenths 4 times. 2. Land on 8 sevenths. 3. 7 sevenths = 1 whole. 4. 1 and 1 seventh.",
+          tools=[NLF(2, 7), MIX(8, 7)]),
+        N("In this problem we multiply and get a whole number.", "5 × 6 = 30 sixths; 6 sixths = 1, so 30 sixths = 5.", "Frame: “30 sixths is 5 wholes.”",
+          "Mixed numbers tool: 30 sixths.", "Writing 30/36. Response: “The denominator stays 6.”",
+          steps="1. Multiply the numerator: 5 × 6 = 30. 2. Keep 6. 3. 30 ÷ 6 = 5 wholes.", tools=[MIX(30, 6)]),
+    ],
+    "wedo": [
+        N("In this problem we use a bar.", "2 lots of 3 eighths: 6 eighths.", "Frame: “2 lots of 3 eighths is 6 eighths.”", "Fraction strips in 2 colors.",
+          "Writing 6/16. Response: “Still eighths.”", tools=[FBAR(8, 6, 1)]),
+        N("In this problem we multiply 1/2 by 7.", "7 halves: 6 halves make 3 wholes, 1 half left: 3 and 1 half.", "Frame: “7 halves is 3 and 1 half.”",
+          "Draw 4 circles cut in half; shade 7 halves.", "Writing 7/14. Response: “Halves stay halves.”", tools=[MIX(7, 2)]),
+        N("In this problem we check 2 sentences.", "3/5 × 2 = 6/5 (still fifths), so row 1 is false. Row 2 is true.", "Teach: True = right. False = not right.",
+          "Shade 3 fifths twice on fifths strips.", "Calling row 1 true. Response: “Are the parts tenths?”", tools=[FBAR(5, 6, 2)]),
+        N("In this problem we choose 3/4 × 3.", "3 × 3 = 9 quarters: 9/4.", "Read the 4 choices aloud.", "Fraction strips: 3 lots of 3 quarters.",
+          "Circling 9/12. Response: “The denominator stays the same.”", tools=[FBAR(4, 9, 3)]),
+    ],
+    "youdo": [
+        N("In this problem we use a bar.", "3 lots of 2 sevenths: 6 sevenths.", "Frame: “3 lots of 2 sevenths is 6 sevenths.”", "Fraction strips.",
+          "Writing 6/21. Response: “Still sevenths.”", steps="1. Count the lots: 3. 2. Count the sevenths: 6. 3. Write 6/7.",
+          tell="“Only the top number changes.”", tools=[FBAR(7, 6, 1)]),
+        N("In this problem we write addition as multiplication.", "2 lots of 4 elevenths = 4/11 × 2 = 8/11.", "Frame: “2 lots of 4 elevenths.”",
+          "Count the 4/11s: how many?", "Writing 8/22. Response: “Elevenths stay elevenths.”", steps="1. Count the fractions added: 2. 2. Write × 2. 3. 4 × 2 = 8. 4. 8/11.",
+          tell="“How many lots? That is the integer.”", tools=[FBAR(11, 8, 1)]),
+        N("In this problem we multiply a fraction.", "3 × 3 = 9 tenths: 9/10.", "Frame: “3 lots of 3 tenths is 9 tenths.”", "Fraction strips.",
+          "Writing 9/30. Response: “Keep the tenths.”", steps="1. Multiply the numerator: 9. 2. Keep 10. 3. 9/10.", tell="“Keep the denominator.”", tools=[FBAR(10, 9, 1)]),
+        N("In this problem we multiply and write a mixed number.", "3 × 5 eighths = 15 eighths = 1 and 7 eighths.", "Frame: “15 eighths is 1 whole and 7 eighths.”",
+          "Mixed numbers tool: 15 eighths.", "Writing 15/24. Response: “Eighths stay eighths.”",
+          steps="1. 3 × 5 = 15. 2. 15/8. 3. 8 eighths = 1 whole. 4. 7 left: 1 7/8.", tell="“The integer can come first. It is the same.”", tools=[MIX(15, 8)]),
+        N("In this problem we jump on a number line.", "3 jumps of 3 fifths: 9 fifths = 1 and 4 fifths.", "Frame: “9 fifths is 1 whole and 4 fifths.”",
+          "Count each jump aloud.", "Writing 9/15. Response: “Still fifths.”", steps="1. Jump 3 fifths 3 times. 2. Land on 9/5. 3. 5 fifths = 1. 4. 1 4/5.",
+          tell="“Count the fifths. Past 1? Make a mixed number.”", tools=[NLF(2, 5)]),
+        N("In this problem we solve a 2-step word problem.", "3/4 × 5 = 15/4 = 3 and 3 quarters cups.", "Frame: “5 lots of 3 quarters is ___.”",
+          "Draw 5 cups on the grid; shade 3 quarters in each.", "Writing 15/20. Response: “The parts are quarters.”",
+          steps="1. Write 3/4 × 5. 2. 15/4. 3. 4 quarters = 1: 12 quarters = 3. 4. 3 left: 3 3/4 cups.", tell="“Multiply first. Then make a mixed number.”",
+          tools=[MIX(15, 4)]),
+        N("In this problem we check Tiny's answer.", "Tiny multiplied the denominator. Fifths stay fifths: 6/5 = 1 1/5.", "Frame: “Tiny is not right because ___.”",
+          "Shade it on fifths strips.", "Agreeing with Tiny. Response: “Shade it. Are the parts tenths?”",
+          steps="1. 3/5 × 2: 2 lots of 3 fifths. 2. 6 fifths. 3. Tiny wrote tenths. 4. Explain.", tell="“What happens to the denominator?”",
+          reveals="Knows why the denominator stays.", tools=[FBAR(5, 6, 2)]),
+        N("In this problem we find missing numbers.", "4 × 3 = 12, so the numerator is 4. 2 × 5 = 10, so the integer is 5.", "Frame: “___ × 3 = 12.”",
+          "Use the times tables.", "Writing 9 (12 − 3). Response: “It is ×, not +.”", steps="1. Look at the numerators. 2. Which times fact? 3. Write the missing number.",
+          tell="“Use a times table fact.”", tools=[GRID(10, 5)]),
+    ],
+    "exit": [
+        N("In this problem we multiply a fraction.", "2 × 4 = 8 ninths.", "Read it aloud.", "Allow fraction strips.",
+          "Writing 8/36. Note it; reteach keeping the denominator.", reveals="Multiplies the numerator, keeps the denominator."),
+        N("In this problem we multiply and convert.", "15/8 = 1 7/8.", "Read it aloud.", "Allow the mixed numbers tool.",
+          "Leaving 15/8 or writing 1 15/8. Note it; reteach converting.", reveals="Multiplies, then converts (the CCSS test format)."),
+    ],
+})

@@ -366,14 +366,14 @@ def frac_lots(n, d, lots, cell=None, W=380, h=46, gap=14, labels=True, fs=20):
     return svg._svg(round(16 + d * cell), round(y - gap + 6), body)
 
 
-def frac_jumps(n, d, lots, wholes=None, W=400, fs=24, land=True):
+def frac_jumps(n, d, lots, wholes=None, W=340, fs=26, land=True):
     """a number line from 0 in steps of 1 over d, whole numbers labeled big, `lots` jumps of n over d drawn above in
     red, the landing point labeled as a stacked fraction (land=True)."""
     wholes = wholes or max(1, -(-n * lots // d))
     x0, x1 = 24, W - 24
     N = wholes * d
     step = (x1 - x0) / N
-    y = 120
+    y = 150
     s = f'<line x1="{x0-8}" y1="{y}" x2="{x1+8}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
     for i in range(N + 1):
         x = x0 + i * step
@@ -388,8 +388,11 @@ def frac_jumps(n, d, lots, wholes=None, W=400, fs=24, land=True):
               f'<path d="M{b-2:.1f},{y-10} l-9,-6 M{b-2:.1f},{y-10} l-1,-11" stroke="{RED}" stroke-width="2.8" fill="none"/>')
     if land:
         xe = x0 + n * lots * step
-        if (n * lots) % d:
-            s += sfrac(xe, y + 44, n * lots, d, fs - 2, BLUE)
+        if (n * lots) % d:     # the landing point, in blue above the last jump (whole numbers stay below the line)
+            s += (f'<line x1="{xe:.1f}" y1="{y-6}" x2="{xe:.1f}" y2="{y-40}" stroke="{BLUE}" stroke-width="2" stroke-dasharray="4 3"/>'
+                  + sfrac(xe, 30, "?", d, fs - 2, BLUE) if land == "?" else
+                  f'<line x1="{xe:.1f}" y1="{y-6}" x2="{xe:.1f}" y2="{y-40}" stroke="{BLUE}" stroke-width="2" stroke-dasharray="4 3"/>'
+                  + sfrac(xe, 30, n * lots, d, fs - 2, BLUE))
     return svg._svg(W, y + 66, s)
 
 
@@ -517,3 +520,21 @@ def rect_rulers(w, h, ppc=34, fill=FILL, square=False):
         s += _ruler_v(x0 - gap, y0, h, ppc)
     s += _ruler_h(x0, y0 + gap, w, ppc)
     return svg._svg(x0 + w * ppc + 30, y0 + gap + 48, s)
+
+
+SFB = f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{BOX}</span></span>'   # fraction answer box
+MIXB = f'{BOX}{SFB}'                                                                                  # mixed number answer box
+
+
+def fnum(d):
+    """a fraction with a box for the numerator over d."""
+    return f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{d}</span></span>'
+
+
+def ffr(text):
+    """a frame line with {F} = fraction box, {M} = mixed number box, {B} = box."""
+    return f'<p class="frame">{text.replace("{F}", SFB).replace("{M}", MIXB).replace("{B}", BOX)}</p>'
+
+
+def ffrs(*t):
+    return "".join(ffr(x) for x in t)
