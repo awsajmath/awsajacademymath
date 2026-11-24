@@ -162,3 +162,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Missing Arabic words are added to the word bank and flagged "check" for Tim.
 - K and G2 page caps: move more We Do to Extra Practice (keep 2 on the sheet).
 - Tools that show "Coming soon" and are used by lessons get built (pattern blocks/tangram, ruler, unit measure, pattern maker, dice, fingers, bar model, dots).
+- CCSS batch 4 (for Tim): G4 line plots label in one denominator (2/8 not 1/4) for easy subtraction; G3 line plot reduces (1 1/2).
