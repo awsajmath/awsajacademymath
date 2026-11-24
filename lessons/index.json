@@ -1850,7 +1850,8 @@
    "title": "Count from 50 to 100",
    "path": "lessons/k-count-from-50-to-100/",
    "sheet": "lessons/k-count-from-50-to-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-count-from-50-to-100/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
