@@ -1,0 +1,205 @@
+"""G3 · Estimate answers.
+Sources: WRM Y4 Autumn Block 2 Step 9 teaching slides (flashback: rounding 365 and 8,365; Ron's TV and laptop: round to
+estimate the total; Whitney's 437 + 266; Sam and Alex, 3,065 − 1,657 rounded to the nearest 1,000 and 100; which
+additions and subtractions could an estimate be for; 385 + 567 estimate greater than the exact answer; Kim and Mo's
+points, whose estimate is more accurate; estimating helps find a mistake), the worksheet (607 + 395, 7,958 − 6,103,
+Tiny's mistake 795 − 503, Tom's and Dani's estimates, the estimate and exact table, Whitney and Dexter, the forest),
+TA pre-teach and its Guide D. Rounding on a number line (round_nl), then add or subtract the rounded numbers; compare
+the estimate with the exact answer. Money is Qatari riyals (QR)."""
+from lessons import BOX, choices, notes_svg
+from defs._cc_b5 import guide, finish5, warm_note
+from defs._wk14g3 import Q, frame, learn_note2
+from defs._b013 import poly
+from defs._b019 import round_nl, CMS, NLR
+
+CMA = lambda a, b: {"k": "columnmethod", "op": "+", "a": f"{a:,}", "b": f"{b:,}"}
+
+L = dict(
+    id="G3_Estimate_answers", warm_h=30, check_h=48,
+    tools=["numberline", "columnmethod", "pvchart", "barmodel"],
+    grade="Grade 3",
+    title="Estimate answers",
+    ican="I can estimate an answer. I round each number first.",
+    ccss="3.NBT.A.1, 3.NBT.A.2",
+    wrm="WRM Year 4 · Autumn Block 2 · Step 9",
+    student_intro="In this lesson we will round numbers to estimate an answer. We will check the exact answer is close.",
+    warm4=[
+        dict(q='<p class="big">48 ÷ 6 =</p>', a="8", slide="48 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
+        dict(q=f'Count the sides.<div class="vis">{poly(5, r=66, fill="#d6ecc4")}</div>' + frame(f'{BOX} sides'), a="5 sides",
+             slide="Count the sides of the shape. ___ sides", strand="Shapes", when="last term", calc=False),
+        dict(q=f'Find the total.<div class="vis">{notes_svg([50, 5, 5], w=80, h=48, gap=10)}</div>' + frame(f'QR {BOX}'), a="QR 60",
+             slide="Find the total: QR 50, QR 5 and QR 5. QR ___", strand="Money", when="last term", calc=False),
+        dict(q='Add.' + frame(f'2/5 + 1/5 = {BOX}'), a="3/5", slide="2/5 + 1/5 = ___", strand="Fractions", when="last month", calc=False),
+    ],
+    prereq=[
+        dict(q=f'Round 365 to the nearest 100.<div class="vis">{round_nl(300, 400, 365, 10, W=440)}</div>' + frame(f'{BOX}'), a="400",
+             slide="Round 365 to the nearest 100."),
+        dict(q='Round 8,365 to the nearest 1,000.' + frame(f'{BOX}'), a="8,000", slide="Round 8,365 to the nearest 1,000."),
+        dict(q='<p class="big">352 + 218 =</p>', a="570", slide="352 + 218 = ___", calc=True),
+    ],
+    intro=dict(
+        vocab=[("estimate", "a close answer, from rounding"), ("round", "change to the nearest 10, 100 or 1,000"),
+               ("exact", "the real answer from the column method")],
+        svg=round_nl(2000, 3000, 2138, 100, W=560),
+        rule="Round each number first. Then add or subtract the rounded numbers. The estimate is close, not exact.",
+        stem="___ rounds to ___, so the answer is about ___.",
+    ),
+    ido=[
+        dict(prompt="Ron has QR 3,800. A TV costs QR 2,138. A laptop costs QR 1,279. Can Ron buy both?",
+             work=frame(f'2,100 + 1,300 = {BOX}') + choices(["Yes", "No"]), a="QR 3,400. Yes: 3,400 is less than 3,800."),
+        dict(prompt="Whitney has QR 437. Whitney gets QR 266. 1. Estimate. 2. Find the exact answer.",
+             work=frame(f'Estimate: {BOX}') + frame(f'Exact: {BOX}'), a="Estimate 700. Exact 703: close."),
+        dict(prompt="Sam runs 3,065 m. Alex runs 1,657 m less. Estimate how far Alex runs.",
+             work=frame(f'{BOX} − {BOX} = {BOX} m'), a="3,100 − 1,700 = 1,400 m (exact 1,408 m)"),
+    ],
+    wedo=[
+        dict(prompt="Estimate 385 + 567. Round to the nearest 100.", work=frame(f'{BOX} + {BOX} = {BOX}'),
+             a="400 + 600 = 1,000 (exact 952: the estimate is greater)"),
+        dict(prompt="Kim has 3,568 points. Mo has 3,951 points. Estimate the total. Round to the nearest 100.",
+             work=frame(f'{BOX} + {BOX} = {BOX}'), a="3,600 + 4,000 = 7,600 (exact 7,519)"),
+        dict(prompt="Tiny says 795 − 503 is about 200. Is Tiny correct?", work=choices(["Yes", "No"]) + frame(f'{BOX} − {BOX} = {BOX}'),
+             a="No. 795 rounds to 800, not 700. 800 − 500 = 300."),
+        dict(prompt="An estimate is 800 + 300 = 1,100. Circle the addition it is for.", work=choices(["814 + 270", "870 + 270", "814 + 360"]),
+             a="814 + 270 (814 rounds to 800, 270 rounds to 300)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Estimate 712 + 289. Round to the nearest 100.", work=frame(f'{BOX} + {BOX} = {BOX}'),
+             a="700 + 300 = 1,000"),
+        dict(stars=1, prompt="Estimate 7,958 − 6,103. Round to the nearest 1,000.", work=frame(f'{BOX} − {BOX} = {BOX}'), a="8,000 − 6,000 = 2,000"),
+        dict(stars=1, prompt="Estimate 3,970 km − 1,850 km. Round to the nearest 100.", work=frame(f'{BOX} − {BOX} = {BOX} km'), a="4,000 − 1,900 = 2,100 km"),
+        dict(stars=2, prompt="1. Estimate 7,076 − 852. Round to the nearest 100. 2. Find the exact answer.",
+             work=frame(f'Estimate: {BOX}') + frame(f'Exact: {BOX}'), a="Estimate 7,100 − 900 = 6,200. Exact 6,224."),
+        dict(stars=2, prompt="Estimate 2,706 − 1,394. Whitney: 3,000 − 1,000 = 2,000. Dexter: 2,700 − 1,400 = 1,300. Whose estimate is closer?",
+             work=choices(["Whitney", "Dexter"]), a="Dexter (the exact answer is 1,312). Rounding to the nearest 100 is closer."),
+        dict(stars=2, prompt="Dani's estimate is 600 − 100 = 500. Write a subtraction it could be for.", work=frame(f'{BOX} − {BOX}'),
+             a="Any numbers that round to 600 and 100, for example 620 − 140."),
+        dict(stars=3, prompt="A forest has 2,638 trees. 1,172 more trees are planted. 1. Estimate the trees now. 2. Find the exact number.",
+             work=frame(f'Estimate: {BOX}') + frame(f'Exact: {BOX}'), a="Estimate 2,600 + 1,200 = 3,800. Exact 3,810."),
+        dict(stars=3, prompt="1. Estimate 1,994 + 1,994. Round to the nearest 1,000. 2. Find the exact answer.",
+             work=frame(f'Estimate: {BOX}') + frame(f'Exact: {BOX}'), a="Estimate 4,000. Exact 3,988."),
+    ],
+    exit=[
+        dict(prompt="Estimate 607 + 395. Round to the nearest 100.", work=frame(f'{BOX} + {BOX} = {BOX}'), a="600 + 400 = 1,000"),
+        dict(prompt="The exact answer is 1,002. Is your estimate close?", work=choices(["Yes", "No"]), a="Yes. 1,002 is close to 1,000."),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 2 · Step 9 · Estimate answers"
+L["guide_url"] = "https://drive.google.com/file/d/19fFBxeEFJPHjh2kZrH0mY7QqvZDHdBIX/view"
+STRANDS = ["divide facts", "shapes", "money", "fractions"]
+L["guide"] = guide(
+    one="Estimate a sum or difference by rounding each number first, then use the estimate to check the exact answer: “___ rounds to ___, so the answer is about ___.”",
+    dnm="round EACH number, then add or subtract the rounded numbers. The estimate is close, not the exact answer; still find the exact answer.",
+    model="Rounding on a number line (the halfway point marked), then the estimate and the exact answer side by side.",
+    avoid="Rounding the wrong way (795 to 700); treating the estimate as the answer; skipping the column method.",
+    strands=STRANDS,
+    checks=["365 rounds to 400 (nearest 100).", "8,365 rounds to 8,000 (nearest 1,000).", "352 + 218 = 570."],
+    gate="if rounding to the nearest 100 or 1,000 is not secure, run the WR TA pre-teach: mark the two round numbers and the halfway point on a number line.",
+    vocab=[("estimate", "a close answer, from rounding"), ("round", "change to the nearest 10, 100 or 1,000"),
+           ("exact", "the real answer from the column method")],
+    words=["“Round each number first.”", "“Is the answer about ___? Is your exact answer close?”", "“Which digit decides the rounding?”"],
+    routine="Round each number, add or subtract the rounded numbers, say “about ___”, find the exact answer, compare.",
+    route=["Ron: 2,100 + 1,300 = 3,400: he can buy both.", "437 + 266: about 700, exact 703.", "3,065 − 1,657: about 1,400 m."],
+    ido_watch=["<b>Rounds 795 down to 700:</b> “Look at the tens: 9. Round up.”",
+               "<b>Writes the estimate as the answer:</b> “About ___. Now find the exact answer.”"],
+    talk="Partner A rounds each number and says the stem; partner B adds or subtracts. Swap each problem.",
+    wedo_watch=["<b>Tiny's 200:</b> “795 is closer to 800 than 700.”", "<b>Rounds only one number:</b> “Round each number.”"],
+    stuck="Give a number line with the two round numbers and the halfway point marked.",
+    indep="Check every student's first ★ problem within 2 minutes. Number lines and squared paper on the tables.",
+    skip="Protect: round each number, then add or subtract. Leave Dani's reverse problem and Whitney and Dexter until rounding is secure.",
+    exits=["600 + 400 = 1,000. Shows: rounds each number, then adds.", "Yes. Shows: compares the estimate with the exact answer."],
+    show="Tiny's 795 − 503 is about 200. “What did Tiny do? Write a better estimate.” (800 − 500 = 300.)",
+    stems="“___ rounds to ___, so the answer is about ___.” “My exact answer is close to my estimate.”",
+    support="Number lines with round numbers and the halfway point; a Th | H | T | O chart to underline the deciding digit.",
+)
+L["warm_guide"] = warm_note(STRANDS, "Give counters for box 1, a shape to touch for box 2, play QR notes for box 3 and fraction strips for box 4.")
+L["learn_guide"] = learn_note2(
+    ["estimate", "round", "exact"], "Round each number first. Then add or subtract. The estimate is close, not exact.",
+    "“2,138 is close to 2,100. So the answer is about …?”", "“___ rounds to ___, so the answer is about ___.”",
+    "Mark the number on a number line between the two round numbers.",
+    "Calling the estimate the answer. Response: “About ___. Now find the exact answer.”",
+    ["estimate", "round", "add", "subtract"])
+
+finish5(L, {
+    "prereq": [
+        Q("In this problem we round 365 to the nearest 100.", "365 is past 350: round up.", ["365 is between 300 and 400.", "Halfway is 350.", "365 is past 350: 400."],
+          "“Is 365 closer to 300 or 400?”", "“365 rounds to ___.”", "Point to 300, 350 and 400.", "Use the number line.",
+          "Writing 300. Response: “Look at the tens: 6. Round up.”", [NLR(300, 400, 365, 10, 400)], words=["round", "number line"],
+          stuck="Gate: run the TA pre-teach on a number line."),
+        Q("In this problem we round 8,365 to the nearest 1,000.", "Look at the hundreds: 3. Round down.", ["8,365 is between 8,000 and 9,000.", "Halfway is 8,500.", "8,365 is before 8,500: 8,000."],
+          "“Which digit decides?”", "“8,365 rounds to ___.”", "Underline the hundreds digit.", "Use a number line.",
+          "Writing 8,400. Response: “Nearest 1,000, not 100.”", [NLR(8000, 9000, 8365, 100, 8000), {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "8,365"}],
+          words=["round", "thousands"]),
+        Q("In this problem we add 352 + 218.", "Column addition with one exchange.", ["Ones: 2 + 8 = 10. Exchange.", "Tens: 5 + 1 + 1 = 7.", "Hundreds: 3 + 2 = 5. Write 570."],
+          "“Which place first?”", "“___ ones added to ___ ones is ___.”", "Point to each place.", "Use counters.",
+          "Writing 5,610. Response: “10 ones: exchange for 1 ten.”", [CMA(352, 218)], words=["add", "exchange"]),
+    ],
+    "ido": [
+        Q("In this problem we estimate the cost of a TV and a laptop.", "Round each price. Add.", ["2,138 rounds to 2,100.", "1,279 rounds to 1,300.", "2,100 + 1,300 = 3,400.", "3,400 is less than 3,800: Yes."],
+          "“Can we know before the exact answer?”", "“2,138 rounds to 2,100, so the answer is about ___.”", "Point to each price tag.",
+          "Use a number line for each price.", "Rounding 1,279 to 1,200. Response: “Look at the tens: 7. Round up.”",
+          [NLR(2000, 3000, 2138, 100, 2100), NLR(1000, 2000, 1279, 100, 1300)], words=["estimate", "round", "riyal"]),
+        Q("In this problem we estimate 437 + 266. Then we find the exact answer.", "Estimate, then check the exact answer is close.",
+          ["437 rounds to 400. 266 rounds to 300.", "400 + 300 = 700.", "Exact: 437 + 266 = 703.", "703 is close to 700."],
+          "“Is the exact answer close to the estimate?”", "“My exact answer is close to my estimate.”", "Point: estimate, exact.", "Use a number line.",
+          "Rounding 266 to 200. Response: “Look at the tens: 6. Round up.”", [NLR(200, 300, 266, 10, 300), CMA(437, 266)], words=["estimate", "exact"]),
+        Q("In this problem we estimate how far Alex runs.", "Less: subtract the rounded numbers.", ["3,065 rounds to 3,100.", "1,657 rounds to 1,700.", "3,100 − 1,700 = 1,400 m."],
+          "“Less than Sam. Add or subtract?”", "“The answer is about ___ m.”", "Act out: Sam runs far, Alex runs less.", "Use a bar model.",
+          "Adding. Response: “Less: subtract.”", [NLR(3000, 3100, 3065, 10, 3100), CMS(3065, 1657)], words=["estimate", "subtract"]),
+    ],
+    "wedo": [
+        Q("In this problem we estimate 385 + 567.", "Round each to the nearest 100.", ["385 rounds to 400.", "567 rounds to 600.", "400 + 600 = 1,000."],
+          "“Both round up. Is the estimate greater or less?”", "“385 rounds to ___.”", "Partners round one number each.", "Use a number line.",
+          "Writing 300 for 385. Response: “Look at the tens: 8.”", [NLR(300, 400, 385, 10, 400), CMA(385, 567)], words=["estimate", "round"]),
+        Q("In this problem we estimate Kim's and Mo's total points.", "Round each to the nearest 100. Add.", ["3,568 rounds to 3,600.", "3,951 rounds to 4,000.", "3,600 + 4,000 = 7,600."],
+          "“What does 3,951 round to?”", "“The total is about ___.”", "Point to each name.", "Use a number line.",
+          "Rounding 3,951 to 3,900. Response: “Tens are 5: round up to 4,000.”", [NLR(3900, 4000, 3951, 10, 4000), CMA(3568, 3951)], words=["estimate", "total"]),
+        Q("In this problem we check Tiny's estimate for 795 − 503.", "795 rounds to 800, not 700.", ["795 rounds to 800.", "503 rounds to 500.", "800 − 500 = 300. Circle No."],
+          "“Is 795 closer to 700 or 800?”", "“Tiny is not correct because ___.”", "Point to 795 on a number line.", "Use a number line.",
+          "Agreeing with Tiny. Response: “795 is very close to 800.”", [NLR(700, 800, 795, 10, 800)], words=["round", "estimate"]),
+        Q("In this problem we find the addition for an estimate.", "Round each number. Check it matches.", ["814 rounds to 800. 270 rounds to 300.", "870 rounds to 900: no.", "360 rounds to 400: no.", "Circle 814 + 270."],
+          "“Which numbers round to 800 and 300?”", "“___ rounds to ___.”", "Partners check one card each.", "Use a number line.",
+          "Circling 870 + 270. Response: “870 rounds to 900.”", [NLR(800, 900, 870, 10, 900)], words=["round", "estimate"]),
+    ],
+    "youdo": [
+        Q("In this problem we estimate 712 + 289.", "★ Round each to the nearest 100.", ["712 rounds to 700.", "289 rounds to 300.", "700 + 300 = 1,000."],
+          "“Round each number first.”", "“712 rounds to ___.”", "Say the stem.", "Use a number line.",
+          "Rounding 289 to 200. Response: “Tens are 8: round up.”", [NLR(200, 300, 289, 10, 300)], words=["round", "estimate"], tell="“Look at the tens digit.”"),
+        Q("In this problem we estimate 7,958 − 6,103.", "★ Round to the nearest 1,000.", ["7,958 rounds to 8,000.", "6,103 rounds to 6,000.", "8,000 − 6,000 = 2,000."],
+          "“Which digit decides?”", "“The answer is about ___.”", "Underline the hundreds digit.", "Use a number line.",
+          "Rounding 7,958 to 7,000. Response: “Hundreds are 9: round up.”", [NLR(7000, 8000, 7958, 100, 8000)], words=["round", "thousands"],
+          tell="“Nearest 1,000: look at the hundreds.”"),
+        Q("In this problem we estimate 3,970 km − 1,850 km.", "★ Round to the nearest 100.", ["3,970 rounds to 4,000.", "1,850 rounds to 1,900.", "4,000 − 1,900 = 2,100 km."],
+          "“1,850 is halfway. Which way?”", "“The answer is about ___ km.”", "Point to the halfway point.", "Use a number line.",
+          "Rounding 1,850 to 1,800. Response: “Halfway rounds up.”", [NLR(1800, 1900, 1850, 10, 1900)], words=["round", "subtract"],
+          tell="“Halfway (5) rounds up.”"),
+        Q("In this problem we estimate 7,076 − 852. Then we find the exact answer.", "★★ Estimate, then check.", ["7,100 − 900 = 6,200.", "Exact: 7,076 − 852 = 6,224.", "6,224 is close to 6,200."],
+          "“Is your exact answer close?”", "“My exact answer is close to my estimate.”", "Point: estimate, exact.", "Use the column method.",
+          "Exact answer far away (7,224). Response: “Far from the estimate? Check it.”", [CMS(7076, 852), NLR(800, 900, 852, 10, 900)], words=["estimate", "exact"],
+          tell="“Estimate first. Then the column method.”"),
+        Q("In this problem we compare Whitney's and Dexter's estimates.", "★★ Rounding to 100 is closer than to 1,000.", ["Exact: 2,706 − 1,394 = 1,312.", "Whitney: 2,000. Dexter: 1,300.", "1,300 is closer: Dexter."],
+          "“Which estimate is closer to the exact answer?”", "“___ is closer because ___.”", "Point to each estimate.", "Use a number line.",
+          "Choosing Whitney. Response: “Find the exact answer. Which is closer?”", [CMS(2706, 1394)], words=["estimate", "compare"],
+          tell="“Find the exact answer first.”"),
+        Q("In this problem we write a subtraction for Dani's estimate.", "★★ Numbers that round to 600 and 100.", ["Pick a number that rounds to 600: 620.", "Pick a number that rounds to 100: 140.", "Write 620 − 140."],
+          "“Which numbers round to 600?”", "“___ rounds to 600.”", "Point to 550 to 649 on a line.", "Use a number line.",
+          "Writing 600 − 100. Response: “Choose numbers that ROUND to them.”", [NLR(500, 700, 620, 10)], words=["round", "estimate"],
+          tell="“Your numbers must round to 600 and 100.”"),
+        Q("In this problem we estimate the trees, then find the exact number.", "★★★ More planted: add.", ["2,600 + 1,200 = 3,800.", "Exact: 2,638 + 1,172 = 3,810.", "3,810 is close to 3,800."],
+          "“More trees: add or subtract?”", "“There are about ___ trees.”", "Act out planting more.", "Use a bar model.",
+          "Subtracting. Response: “More are planted: add.”", [CMA(2638, 1172), NLR(2600, 2700, 2638, 10, 2600)], words=["estimate", "add"],
+          tell="“Estimate first. Then the column method.”"),
+        Q("In this problem we estimate 1,994 + 1,994. Then we find the exact answer.", "★★★ Both round up: the estimate is greater.", ["1,994 rounds to 2,000.", "2,000 + 2,000 = 4,000.", "Exact: 3,988."],
+          "“Is the estimate greater or less than the exact answer?”", "“The estimate is greater because ___.”", "Point to both numbers.", "Use a number line.",
+          "Writing 2,000 as the estimate. Response: “Round both numbers. Add both.”", [CMA(1994, 1994), NLR(1000, 2000, 1994, 100, 2000)], words=["estimate", "exact"],
+          tell="“Round both numbers.”"),
+    ],
+    "exit": [
+        Q("In this problem we estimate 607 + 395.", "Round each, then add.", ["607 rounds to 600.", "395 rounds to 400.", "600 + 400 = 1,000."],
+          "“Round each number first.”", "“The answer is about ___.”", "Read the problem aloud once.", "Allow a number line.",
+          "Writing 1,002. Response: “Round first. That is the estimate.”", [NLR(300, 400, 395, 10, 400)], words=["estimate", "round"], reveals="Rounds each number, then adds."),
+        Q("In this problem we check the estimate against the exact answer.", "1,002 is close to 1,000.", ["Exact: 1,002.", "Estimate: 1,000.", "They are close: Yes."],
+          "“Is 1,002 close to 1,000?”", "“My estimate is close because ___.”", "Read the problem aloud once.", "Allow a number line.",
+          "Circling No (not equal). Response: “Close, not the same.”", [NLR(900, 1100, 1002, 10)], words=["estimate", "exact"], reveals="Compares the estimate with the exact answer."),
+    ],
+})
