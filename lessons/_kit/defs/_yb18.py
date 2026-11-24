@@ -412,7 +412,7 @@ def cbar(parts, fill=None, whole=None, cell=None, r=11, per=None, fs=28, bw=None
         b += (f'<path d="M6,40 Q6,24 20,24 L{W_/2-12},24 Q{W_/2},24 {W_/2},12 Q{W_/2},24 {W_/2+12},24 L{W_-20},24 Q{W_-6},24 {W_-6},40" '
               f'fill="none" stroke="{INK}" stroke-width="2.4"/>')
         if whole == "?":
-            b += f'<rect x="{W_/2-24}" y="-34" width="48" height="42" fill="white" stroke="{INK}" stroke-width="2.4" data-cell="1"/>'
+            b += f'<text x="{W_/2}" y="6" {F} font-size="{fs+4}" font-weight="700" text-anchor="middle" fill="{RED}">?</text>'
         else:
             b += f'<text x="{W_/2}" y="6" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{whole}</text>'
     y0 = -40 if whole is not None else 0

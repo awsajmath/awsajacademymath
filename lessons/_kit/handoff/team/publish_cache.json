@@ -62,5 +62,19 @@
    "layout: 2 FAIL (p1 Check B calc: problem type 6.1 mm, want at least 6.3 mm (large); p1 Check C calc: problem type 5.2 mm, want at least 6.3 mm (large))"
   ],
   "checked": "2026-11-24 20:42"
+ },
+ "G2_Compare_units_inches_feet_yards_cm": {
+  "hash": "192bc18a829a10307da1b492eae6b7f4e07c79ab70f3cf848279ff6d1a065e0b",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 I Do 1 space: picture uses 44% of the free height in its cell (34 of 78 mm): scale it up; p4 You Do 2 space: picture uses 50% of the free height in its cell (44 of 87 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 20:44"
+ },
+ "G2_Show_measurement_data_on_a_line_plot": {
+  "hash": "dab61e2df3c4237fcb826ce827344ac8220ae11a223eb01633719d4aadbbff75",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:44"
  }
 }

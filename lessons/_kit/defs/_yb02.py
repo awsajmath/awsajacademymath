@@ -220,3 +220,29 @@ def groups_frames(total=None):
     """There are ___ equal groups of ___.  /  ___ × ___ = ___"""
     t = "{B}" if total is None else str(total)
     return eq("There are {B} equal groups of {B}.") + eq(f"{{B}} × {{B}} = {t}")
+
+
+def up(p, intro, tools=None, steps=None, point=None, say=None):
+    """Upgrade an old problem note in place: put the student line (intro), the tools and, if given, the steps first;
+    optionally replace the Teaching point and Teacher words lines (to say WHY, not only HOW)."""
+    import re
+    from lessons import _gd
+    g = p.get("guide", "")
+    if point:
+        g = re.sub(r'<h4>Teaching point</h4><p>.*?</p>', lambda m: f'<h4>Teaching point</h4><p>{point}</p>', g, count=1)
+    if say:
+        if '<h4>Teacher words</h4>' in g:
+            g = re.sub(r'<h4>Teacher words</h4><p>.*?</p>', lambda m: f'<h4>Teacher words</h4><p>{say}</p>', g, count=1)
+        else:
+            g = g.replace('<h4>ELL access</h4>', f'<h4>Teacher words</h4><p>{say}</p><h4>ELL access</h4>', 1)
+    if steps and '<h4>How to do it</h4>' in g:
+        steps = None                                   # keep the old steps (You Do already has them)
+    p["guide"] = _gd(intro=intro, tools=tools, steps=steps) + g
+
+
+def upall(L, spec):
+    """spec = {section: [dict(intro=..., tools=..., steps=..., point=..., say=...), ...]} in problem order."""
+    for sec, items in spec.items():
+        assert len(items) == len(L[sec]), (L["id"], sec, len(items), len(L[sec]))
+        for p, k in zip(L[sec], items):
+            up(p, **k)

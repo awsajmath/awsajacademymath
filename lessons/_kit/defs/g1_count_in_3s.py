@@ -15,10 +15,10 @@ L = dict(
     tools=["hundred", "numberline", "cube", "counters"],
     grade="Grade 1",
     title="Count in 3s",
-    ican="I can count forwards and backwards in 3s.",
+    ican="I can count on and count back in 3s.",
     ccss="1.NBT.A.1",
     wrm="WRM Year 2 · Autumn Block 1 · Step 16",
-    warm_domains=["Add", "Time", "Data", "Money"],
+    warm_domains=["Add", "Time", "Data", "Length"],
     warm=[
         dict(low=dict(q=f'<p class="big">4 + 6 = {SBOX}</p>', a="10", slide="4 + 6 = ___"),
              high=dict(q=f'<p class="big">9 + 8 = {SBOX}</p>', a="17", slide="9 + 8 = ___")),
@@ -26,17 +26,17 @@ L = dict(
              high=dict(q=f'Which month comes <b>before</b> January?{choices(["December", "February"])}', a="December", slide="Which month comes before January: December or February?")),
         dict(low=dict(q=f'How many <b>triangles</b>?<div class="vis">{shape_mix(SHAPES)}</div> {SBOX}', a="3", slide="How many triangles?"),
              high=dict(q=f'How many shapes are <b>not</b> circles?<div class="vis">{shape_mix(SHAPES)}</div> {SBOX}', a="5", slide="How many shapes are not circles?")),
-        dict(low=dict(q=f'Which coin is worth 25 cents?{choices(["nickel", "quarter"])}', a="quarter", slide="Which coin is worth 25 cents: nickel or quarter?"),
-             high=dict(q=f'1 quarter and 2 pennies<p class="big">{SBOX} cents</p>', a="27", slide="1 quarter and 2 pennies = ___ cents")),
+        dict(low=dict(q=f'Which is <b>longer</b>?{choices(["a pencil", "a bus"])}', a="a bus", slide="Which is longer: a pencil or a bus?"),
+             high=dict(q=f'Which is <b>shortest</b>?{choices(["a door", "a book", "a desk"])}', a="a book", slide="Which is shortest: a door, a book or a desk?")),
     ],
     prereq=[
         dict(q=f'Count in 2s.<div class="vis">{trk([2, 4, 6, None], cell=52, h=50, fs=23)}</div>', a="8", slide="2, 4, 6, ___"),
-        dict(q=f'<p class="big">6 + 3 = {SBOX}</p>', a="9", slide="6 + 3 = ___"),
+        dict(q='<p class="big">6 + 3 =</p>', a="9", slide="6 + 3 = ___", calc=True),
         dict(q=f'How many plates? How many counters on each plate?<div class="vis">{groups(4, 3)}</div><p class="big">{SBOX} plates of {SBOX}</p>', a="4 plates of 3",
              slide="How many plates? How many counters on each plate?"),
     ],
     intro=dict(
-        vocab=[("count in 3s", "add 3 each time"), ("pattern", "the same jump again and again"), ("count back", "take away each time")],
+        vocab=[("count in 3s", "add 3 each time"), ("pattern", "the same jump again and again"), ("count back", "take away 3 each time")],
         svg=jumps(3, 5),
         rule="Count in 3s: add 3 each time. Count back in 3s: take away 3 each time.",
         stem="I count in 3s: ___, ___, ___. I add 3 each time.",
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=3, prompt="Count in 2s from 2 to 20. Count in 3s from 3 to 18. Which numbers are in both counts?", work=eq("{S}, {S}, {S}") + lines(1), a="6, 12, 18"),
     ],
     exit=[
-        dict(wide=True, prompt="Count in 3s. 63, 66, 69, ___, ___, 78", work=eq("63, 66, 69, {S}, {S}, 78"), a="72, 75"),
+        dict(wide=True, prompt="Count in 3s. Fill in the missing numbers.", work=eq("63, 66, 69, {S}, {S}, 78"), a="72, 75"),
         dict(wide=True, prompt="Count back in 3s from 90.", work=eq("90, {S}, {S}, {S}"), a="87, 84, 81"),
     ],
 )
@@ -86,7 +86,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the 3s have no simple ones pattern like the 5s and 10s, so students must add 3 each time. Count on 3 fingers to check.</div>
 <h4>Key model</h4><p>Plates of 3 and cube towers first, then a jump line, a number track and a hundred square.</p>
 <h4>Avoid</h4><p>Chanting with no check. Adding 2 or 4 by mistake and not noticing.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, time, data, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), place value, shapes, add 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 2s: 8.</li><li>6 + 3 = 9.</li><li>Equal groups: 4 plates of 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot add 3 to a number, practice counting on 3 with fingers first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 3s</b> = add 3 each time</li><li><b>pattern</b> = the same jump again and again</li><li><b>count back</b> = take away each time</li></ul>
@@ -101,11 +101,15 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: count forward in 3s from 0. Leave counting back and from other numbers (★★) and the reasoning (★★★) until the forward count is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>72, 75. Shows: counts in 3s from a larger number.</li><li>87, 84, 81. Shows: counts back in 3s.</li></ul>
 <h4>Show call</h4><p>Show “0, 3, 6, 10, 12”. “Which number is wrong? What should it be?” (10 should be 9.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I count in 3s.” “I add 3 each time.”</p><h4>Support</h4><p>A hundred square, plates of 3 counters and cubes on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point before they circle.")
-L["learn_guide"] = _gd(point="Counting in 3s adds 3 each time; counting back takes away 3.",
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point before they write.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: count in 3s, pattern, count back.",
+                       point="Each plate holds 3, so each new plate adds 3 to the total: counting in 3s is adding 3 each time. Counting back takes 3 away.",
                        ell="Pre-teach 3 words only: count in 3s, pattern, count back. Clap 3 times between numbers.",
                        student="“I count in 3s: 3, 6, 9.” Rehearse: choral, partner, on your own.",
                        tier2="Use real plates of 3 counters before the track.")
@@ -175,3 +179,61 @@ for p, g in zip(L["exit"], [
     _gd(point="Count back in 3s.", reveals="87, 84, 81.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Writing 80, 70. Note it for the warm-up tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design upgrade (year batch yb02): spaced warm-up, student lines, tools, the WHY in the notes ----------
+import svg as _svg
+from defs._yb02 import upall, W, calc as _calc, eq as _eq, picks as _picks
+L["student_intro"] = "In this lesson we will count on in 3s and count back in 3s."
+L["warm4"] = [
+    W(_calc("9 − 4"), "5", "9 − 4 = ___", "Subtract", "fluency", calc=True),
+    W(f'Count the tens and ones.<div class="vis">{_svg.base10(2, 7)}</div>' + _eq("{B} tens {B} ones"), "2 tens 7 ones (27)",
+      "Count the tens and ones. ___ tens ___ ones", "Place value", "last month"),
+    W(f'Circle the shape with 3 sides.<div class="vis">{_svg.shapes_row()}</div>', "the triangle", "Circle the shape with 3 sides.", "Shapes", "last term"),
+    W(_calc("46 + 30"), "76", "46 + 30 = ___", "Add", "last week", calc=True),
+]
+NT = lambda a, b, hide=(): {"k": "numbertrack", "from": a, "to": b, "hide": list(hide), "marker": a}
+H3 = lambda end, hide=(): {"k": "hundred", "end": end, "multiples": 3, "hide": list(hide)}
+J3 = lambda a, n, back=False: {"k": "numberline", "from": min(a, a - 3 * n if back else a), "to": max(a, a + 3 * n if not back else a),
+                               "jumps": [[a + (-3 if back else 3) * i, a + (-3 if back else 3) * (i + 1), "−3" if back else "+3"] for i in range(n)]}
+upall(L, {
+    "prereq": [
+        dict(intro="In this problem we count in 2s.", tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}]),
+        dict(intro="In this problem we add 3 to 6.", tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}], steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."]),
+        dict(intro="In this problem we count plates and counters.", tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}], steps=["Count the plates: 4.", "Count one plate: 3."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we count cube towers in 3s.", tools=[{"k": "cube"}, H3(30, (18, 21))],
+             steps=["Each tower has 3 more cubes.", "Say only the tower totals: 3, 6, 9, 12, 15.", "Add 3: 18. Add 3: 21."],
+             point="Each tower has 3 more cubes, so the count goes up by 3 each time."),
+        dict(intro="In this problem we jump in 3s on a number line.", tools=[J3(0, 5)],
+             steps=["Each jump is +3.", "0, 3, 6.", "6 add 3 is 9.", "Then 12, 15."], point="Equal jumps of 3 on the line: each landing number is 3 more."),
+        dict(intro="In this problem we count in 3s from 30.", tools=[H3(50, (39, 42, 45))],
+             steps=["Start at 36.", "Count on 3 fingers: 37, 38, 39.", "Then 42, 45."], point="We can count in 3s from any number in the pattern: add 3 each time."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we count in 3s to 27.", tools=[NT(3, 27, (9, 12, 15, 18, 21, 24))],
+             steps=["Read 3, 6.", "Add 3 each time.", "Check: 24 add 3 is 27."], point="The last number, 27, checks the count: 24 + 3 = 27."),
+        dict(intro="In this problem we count back in 3s from 39.", tools=[{"k": "numbertrack", "from": 15, "to": 39, "hide": [33, 30, 27, 24, 21, 18], "marker": 39}],
+             steps=["Read 39, 36.", "Take away 3 each time.", "Check: 18 take away 3 is 15."], point="Counting back undoes counting on: take away 3 each time."),
+        dict(intro="In this problem we find the number Tiny missed.", tools=[H3(30)],
+             steps=["Count in 3s and touch each colored number.", "After 15 comes 18.", "18 is not colored."], point="Every count in 3s must land on each multiple: 18 is missing."),
+        dict(intro="In this problem we find the wrong number in a count.", tools=[J3(22, 5)],
+             steps=["Start at 22.", "Add 3: 25, 28.", "28 add 3 is 31, not 30."], point="Check each jump: every step must be +3."),
+    ],
+    "youdo": [
+        dict(intro="In this problem we count plates of 3.", tools=[{"k": "equalgroups", "groups": 5, "each": 3, "total": 15}],
+             point="Each plate adds 3 more, so we count in 3s."),
+        dict(intro="In this problem we fill gaps counting in 3s.", tools=[NT(0, 21, (6, 9, 15, 18))]),
+        dict(intro="In this problem we circle the 3s on a number line.", tools=[J3(0, 5)]),
+        dict(intro="In this problem we count back in 3s from 60.", tools=[{"k": "numbertrack", "from": 45, "to": 60, "hide": [54, 51, 48], "marker": 60}]),
+        dict(intro="In this problem we count in 3s past 30.", tools=[NT(18, 33, (24, 27, 30, 33))]),
+        dict(intro="In this problem we check if we say a number.", tools=[H3(30)]),
+        dict(intro="In this problem we count stickers in 3s.", tools=[J3(12, 4)]),
+        dict(intro="In this problem we find numbers in both counts.", tools=[{"k": "hundred", "end": 20}]),
+    ],
+    "exit": [
+        dict(intro="In this problem we count in 3s past 69.", steps=["Read 63, 66, 69.", "Add 3: 72, 75.", "Check: 75 add 3 is 78."]),
+        dict(intro="In this problem we count back in 3s from 90.", steps=["Start at 90.", "Take away 3: 87, 84, 81."]),
+    ],
+})

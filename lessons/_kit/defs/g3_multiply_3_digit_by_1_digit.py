@@ -24,7 +24,7 @@ L = dict(
     wrm="WRM Year 4 · Spring Block 1 · Step 10",
     warm4=[
         W(big("305 − 128 ="), "177", "305 − 128 = ___", "Add and subtract", "fluency", calc=True),
-        W(f'Complete.{big(f"3/4 = {BOX}/8")}', "6/8", "3/4 = ___/8", "Fractions", "last week"),
+        W(f'Complete.{big(f"3/4 = {BOX} eighths")}', "6 eighths (6/8)", "3/4 = ___ eighths", "Fractions", "last week"),
         W(f'Complete.{big(f"1 kg = {BOX} g")}', "1,000 g", "1 kg = ___ g", "Measurement", "last month"),
         W(f'Count the right angles.{vis(RECT)}{fr(f"{BOX} right angles")}', "4 right angles", "How many right angles does a rectangle have?",
           "Shapes", "last term"),
@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q=big("34 × 3 ="), a="102", slide="34 × 3 = ___", calc=True),
         dict(q=vis(eq(["7", "×", "6", "=", None], fs=34, bw=70, bh=50)), a="42", slide="7 × 6 = ___"),
-        dict(q=vis(eq(["10 tens", "=", None, "hundred"], fs=30, bw=64, bh=48)), a="1", slide="10 tens = ___ hundred"),
+        dict(q=big(f"10 tens = {BOX} hundred"), a="1", slide="10 tens = ___ hundred"),
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten, or 10 tens for 1 hundred"), ("column method", "line up ones under ones; start with the ones"),
@@ -42,10 +42,10 @@ L = dict(
         stem="___ ones × ___ = ___ ones. I exchange ___ ten.",
     ),
     ido=[
-        dict(prompt="Work out 243 × 4 with place value counters.", svg=pv_rows(2, 4, 3, 4), work=fr(f"243 × 4 = {BOX}"), a="972",
+        dict(wide=True, prompt="Work out 243 × 4 with place value counters.", svg=pv_rows(2, 4, 3, 4), work=fr(f"243 × 4 = {BOX}"), a="972",
              notes="SAY: '243 × 4 is 4 groups of 243.' Ones: 12 ones. 'Exchange 10 ones for 1 ten: 2 ones left.' Tens: 16 tens and 1 more = 17 tens. "
                    "'Exchange 10 tens for 1 hundred: 7 tens left.' Hundreds: 8 and 1 more = 9. Read 972."),
-        dict(prompt="Work out 251 × 3. Use the column method.", svg=svg.side_by_side(pv_rows(2, 5, 1, 3, r=13), blank_col(251, 3), gap=24),
+        dict(wide=True, prompt="Work out 251 × 3. Use the column method.", svg=svg.side_by_side(pv_rows(2, 5, 1, 3, r=13), blank_col(251, 3), gap=24),
              work="", a="753 (3 ones; 15 tens: exchange 1 hundred, 5 tens; 6 + 1 = 7 hundreds)",
              notes="Point to the counters, then the same place in the column. 'Ones: 1 × 3 = 3.' 'Tens: 5 × 3 = 15 tens. Write 5, exchange 1 hundred: "
                    "write a small 1 under the hundreds.' 'Hundreds: 2 × 3 = 6, add the 1: 7.' 251 × 3 = 753."),
