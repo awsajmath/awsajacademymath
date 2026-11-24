@@ -10,7 +10,7 @@ from defs._g3_fractions import pwf
 
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 E = lambda *items, fs=40: xeq(list(items), fs=fs)
-SB = lambda d, segs, unit=330, h=54: W(segbar(d, segs, unit=unit, h=h))          # the parts set the picture's size
+SB = lambda d, segs, unit=250, h=44: nc(segbar(d, segs, unit=unit, h=h))         # a picture: the write-in boxes under it set its size
 PW = lambda whole, parts: pwf(whole, parts, r=50, fs=28, gap=34)
 PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
 
@@ -36,35 +36,35 @@ L = dict(
         stem="I have ___ sevenths, so I need ___ more sevenths to make 1 whole.",
     ),
     ido=[
-        dict(prompt="All the parts are shaded. Complete.", svg=vstack(SB(4, [4]), xeq([(None, None), "=", "1"], fs=40, write=True), gap=14), work="", a="4/4 = 1",
+        dict(prompt="All the parts are shaded. Complete.", svg=vstack(SB(4, [4]), xeq([(None, None), "=", "1"], fs=30, write=True), gap=14), work="", a="4/4 = 1",
              notes="SAY: 'The whole is divided into 4 equal parts. All 4 are shaded.' Write 4/4. 'When the numerator and the denominator are the same, the fraction is 1 whole.'"),
-        dict(prompt="Complete. Use the bar.", svg=vstack(SB(3, [1, 2]), xeq(["1", "=", (1, 3), "+", (None, None)], fs=40, write=True), gap=14), work="", a="2/3",
+        dict(prompt="Complete. Use the bar.", svg=vstack(SB(3, [1, 2]), xeq(["1", "=", (1, 3), "+", (None, None)], fs=30, write=True), gap=14), work="", a="2/3",
              notes="DO: point to the yellow part: 1 third. 'How many thirds are left?' Count: 2. SAY: '1 = 1/3 + 2/3. Say it the other way: 1 = 2/3 + 1/3.'"),
-        dict(prompt="Mo eats 3/7 of the dates. Dora eats the rest. Find the fraction Dora eats.", svg=vstack(SB(7, [3]), xeq([(3, 7), "+", (None, None), "=", "1"], fs=40, write=True), gap=14),
+        dict(prompt="Mo eats 3/7 of the dates. Dora eats the rest. Find the fraction Dora eats.", svg=vstack(SB(7, [3]), xeq([(3, 7), "+", (None, None), "=", "1"], fs=30, write=True), gap=14),
              work="", a="4/7",
              notes="THINK ALOUD: 'The whole bag is 1, that is 7 sevenths. Mo has 3 sevenths. How many more sevenths to make 7 sevenths?' 3 + 4 = 7. 'Dora eats 4/7.'"),
     ],
     wedo=[
-        dict(prompt="Complete. Use the bar.", svg=vstack(SB(5, [2]), xeq(["1", "=", (2, 5), "+", (None, None)], fs=40, write=True), gap=14), work="", a="3/5",
+        dict(prompt="Complete. Use the bar.", svg=vstack(SB(5, [2]), xeq(["1", "=", (2, 5), "+", (None, None)], fs=30, write=True), gap=14), work="", a="3/5",
              notes="Partner A shades or points to 2 fifths; partner B counts the empty parts: 3. Both say: 'I have 2 fifths, so I need 3 more fifths to make 1 whole.'"),
         dict(prompt="Complete the part-whole model.", svg=PW("1", [(5, 8), None]), work="", a="3/8",
              notes="ASK: 'The whole is 1: that is 8 eighths. One part is 5 eighths. What is the other part?' (3 eighths.) SAY: '5 + 3 = 8, so 5/8 + 3/8 = 1.'"),
         dict(prompt="True or false? Circle one.", svg=E((6, 6), "=", "1"), work=TF, a="True: all 6 sixths make 1 whole.",
              notes="ASK: 'How many parts in the whole? How many do we have?' (6 and 6.) SAY: 'All the parts: 1 whole.' Draw a bar of 6 and shade it all."),
-        dict(prompt="Find all the ways to make 1 with quarters.", svg=vstack(*[xeq(["1", "=", (None, 4), "+", (None, 4)], fs=34, write=True) for _ in range(3)], gap=10), work="",
+        dict(prompt="Find all the ways to make 1 with quarters.", svg=vstack(*[xeq(["1", "=", (None, 4), "+", (None, 4)], fs=28, write=True) for _ in range(3)], gap=8), work="",
              a="1/4 + 3/4, 2/4 + 2/4, 3/4 + 1/4",
              notes="Work in order: 'Start with 1 quarter. What makes 4 quarters?' (3 quarters.) Then 2 + 2, then 3 + 1. SAY: 'The numerators add to 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete. Use the bar.", svg=vstack(SB(6, [4]), xeq([(4, 6), "+", (None, None), "=", "1"], fs=40, write=True), gap=14), work="", a="2/6"),
-        dict(stars=1, prompt="Complete. Use the bar.", svg=vstack(SB(9, [3]), xeq(["1", "=", (3, 9), "+", (None, None)], fs=40, write=True), gap=14), work="", a="6/9"),
+        dict(stars=1, prompt="Complete. Use the bar.", svg=vstack(SB(6, [4]), xeq([(4, 6), "+", (None, None), "=", "1"], fs=30, write=True), gap=14), work="", a="2/6"),
+        dict(stars=1, prompt="Complete. Use the bar.", svg=vstack(SB(9, [3]), xeq(["1", "=", (3, 9), "+", (None, None)], fs=30, write=True), gap=14), work="", a="6/9"),
         dict(stars=1, prompt="Complete.", svg=xeq(["1", "=", (None, None), "+", (7, 10)], fs=44, write=True), work="", a="3/10"),
         dict(stars=2, prompt="Complete the part-whole model.", svg=PW("1", [(2, 7), None]), work="", a="5/7"),
         dict(stars=2, prompt="Circle all the fractions that are equal to 1.", svg="", work=choices(["5/5", "1/5", "8/8", "3/4"]), a="5/5 and 8/8"),
-        dict(stars=2, prompt="Complete. Use the bar.", svg=vstack(SB(6, [1, 2]), xeq(["1", "=", (1, 6), "+", (2, 6), "+", (None, None)], fs=36, write=True), gap=14), work="", a="3/6"),
+        dict(stars=2, prompt="Complete. Use the bar.", svg=vstack(SB(6, [1, 2]), xeq(["1", "=", (1, 6), "+", (2, 6), "+", (None, None)], fs=28, write=True), gap=14), work="", a="3/6"),
         dict(stars=3, prompt="A class has 28 children. 12/28 drink milk. 9/28 drink water. The rest drink juice. What fraction drink juice?",
-             svg="", work=True, a="7/28 (12 + 9 = 21, and 21 + 7 = 28)"),
-        dict(stars=3, prompt="Tiny says 3/8 + 3/8 = 1. True or false? Explain why.", svg=SB(8, [3]), work=TF + fr("3/8 + {B} = 1"), a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
+             svg="", work=True, multistep=True, a="7/28 (12 + 9 = 21, and 21 + 7 = 28)"),
+        dict(stars=3, prompt="Tiny says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=30, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", svg=xeq([(3, 7), "+", (None, None), "=", "1"], fs=44, write=True), work="", a="4/7"),

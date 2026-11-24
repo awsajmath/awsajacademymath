@@ -8,12 +8,10 @@
   "checked": "2026-11-24 20:51"
  },
  "G1_10s_and_1s_on_the_number_line_to_100": {
-  "hash": "691e0877d76b7a68b2110192f3e1f892cad31e319609b57f203260082b941cb6",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p2 Extra Exit 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 20:58"
+  "hash": "1630275c49cc674a8c3a0e078d212dae2e39600c4059402c1768ef9bb09e4ee6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:36"
  },
  "G1_10s_on_the_number_line_to_100": {
   "hash": "ff6af50cff4765f81e87a9622fcc30698b6dbf4bc215ff6e98e3712643e9a125",
@@ -1060,12 +1058,10 @@
   "checked": "2026-11-24 21:14"
  },
  "K_Estimate_on_a_number_line_to_50": {
-  "hash": "0982ed4aab8089d7469a0e7e8fe5faf100e6d326a76889bb280ea0ef98251720",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 21:15"
+  "hash": "025c3bf32295051210051b336a2abab4fb98d3d90ea5b96b4d84675ff413bd63",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:33"
  },
  "G1_Sort_2D_shapes": {
   "hash": "9c39ad82e086db46c249e1c247f247153b792d458a90a84cdf4d7fe85355b9fd",
@@ -1896,5 +1892,25 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 22:21"
+ },
+ "K_Addition_problems": {
+  "hash": "21c891f7d6b41fd71f4668e44dbac425e86fcb9871ea413632c0b10501acefa8",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p0 Extra Practice pages: Extra Practice sheet is 4 pages, cap is 2)"
+  ],
+  "checked": "2026-11-24 22:33"
+ },
+ "K_The_number_line_to_100": {
+  "hash": "518c509d740d9acd6227af87f3f6022867baa0a8b2a60a2fd7eb6573ba1c8243",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:34"
+ },
+ "G1_10_more_10_less": {
+  "hash": "3f3d7aaeae9e18a1106a32cf487cce1d7ecefee7b2485a432a54e82057897391",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:36"
  }
 }

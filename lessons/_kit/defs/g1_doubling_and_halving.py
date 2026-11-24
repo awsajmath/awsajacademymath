@@ -72,7 +72,7 @@ L = dict(
              work=yes_no() + eq("12 ÷ 2 = {B}"), a="No. Max took away 2. Half of 12 = 6"),
         dict(stars=2, prompt="Complete.", svg=pair(tframes(16), halves(16, r=11, gap=28), "halve", v=True),
              work=eqs("16 ÷ 2 = {B}"), a="8"),
-        dict(stars=2, wide=True, prompt="Double 3. Then double 30.", svg=pair(rods(3, s=22), rods(6, s=22), "double"),
+        dict(stars=2, wide=True, prompt="Double 3. Then double 30.", svg=pair(rods(3, s=16), rods(6, s=16), "double", v=True),
              work=eq("3 + 3 = {B}{SP}30 + 30 = {B}"), a="6 · 60"),
         dict(stars=3, prompt="Is Amir correct? Circle Yes or No.",
              svg=svg.stack(svg.speech("Kim", "Half of my number is 6.", 230), svg.speech("Amir", "Kim's number is 3.", 200), gap=8),

@@ -46,23 +46,23 @@ L = dict(
     intro=dict(
         vocab=[("tens", "groups of 10"), ("ones", "single ones, not in a 10"), ("total", "how many altogether")],
         svg=tens_ones(3, 5, s=24),
-        rule="Count the tens first: 10, 20, 30. Then count on the ones: 31, 32 … 35.",
+        rule="Count the tens: 10, 20, 30. Then count on the ones.",
         stem="There are ___ tens and ___ ones. There are ___ in total.",
     ),
     ido=[
-        dict(prompt="Count the counters. Complete the sentences.", svg=tfn(46, cell=24),
-             work=TOS, a="4 tens and 6 ones. The number is 46.",
+        dict(prompt="Count the counters. Complete.", svg=tfn(46, cell=24),
+             work=TO, a="4 tens and 6 ones (46)",
              notes="A full ten frame is 1 ten. Count the tens: 10, 20, 30, 40. Count on the ones: 41 … 46."),
-        dict(prompt="Count the pencils. Complete the sentences.", svg=pencil_packs(2, 8),
-             work=TOS, a="2 tens and 8 ones. The number is 28.",
+        dict(prompt="Count the pencils. Complete.", svg=pencil_packs(2, 8),
+             work=TO, a="2 tens and 8 ones (28)",
              notes="Each pack says 10. Count the packs: 10, 20. Count on: 21 … 28."),
-        dict(prompt="Count the tens and ones. Complete the sentences.", svg=tens_ones(4, 7),
-             work=TOS, a="4 tens and 7 ones. The number is 47.",
+        dict(prompt="Count the tens and ones. Complete.", svg=tens_ones(4, 7),
+             work=TO, a="4 tens and 7 ones (47)",
              notes="A rod is 1 ten. Count the rods: 10, 20, 30, 40. Count on the cubes: 41 … 47."),
     ],
     wedo=[
-        dict(prompt="Count the counters. Complete the sentences.", svg=tfn(35, cell=24, per=2),
-             work=TOS, a="3 tens and 5 ones. The number is 35.",
+        dict(prompt="Count the counters. Complete.", svg=tfn(35, cell=24, per=2),
+             work=TO, a="3 tens and 5 ones (35)",
              notes="Count the full frames in 10s: 10, 20, 30. Count on: 31 … 35."),
         dict(prompt="Kim has these tens. Ron has these ones. Find the number they make.",
              svg=svg.side_by_side(tfn(20, cell=24, per=1), group("counter", 3, s=40, per=3), gap=40),
@@ -151,19 +151,19 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: tens, ones, total."
                        tier2="Model before procedure: bundle 10 straws with a band, then count bundles and loose straws.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem 4 full ten frames and 6 more.",
-        steps=["Each full frame is 1 ten.", "Count the tens: 10, 20, 30, 40.", "Count on the ones: 41 … 46.", "Write 4, 6 and 46."],
+        steps=["Each full frame is 1 ten.", "Count the tens: 10, 20, 30, 40.", "Count on the ones: 41 … 46.", "Write 4 and 6. Say: “46 in total.”"],
         tools=[BU(4, 6), PV(46)],
         point="A full ten frame is a ten: 4 tens is 40, and 6 ones more is 46.", say="“How many full frames? Count them in 10s.”", student="“There are 4 tens and 6 ones. There are 46 in total.”",
         ell="Point to each frame: “ten”; each loose counter: “one”.", tier2="Cover the ones; count the tens; uncover.",
         watch="Counting every counter by 1s. Response: “A full frame is 10. Say 10.”"),
     _gd(intro="In this problem packs of 10 pencils and some single pencils.",
-        steps=["Each pack has 10.", "Count the packs: 10, 20.", "Count on the single pencils: 21 … 28.", "Write 2, 8 and 28."],
+        steps=["Each pack has 10.", "Count the packs: 10, 20.", "Count on the single pencils: 21 … 28.", "Write 2 and 8. Say: “28 in total.”"],
         tools=[BU(2, 8), PV(28)],
         point="The pack holds 10, so we do not open it: we count it as 10.", say="“The pack says 10. Count the packs in 10s.”", student="“There are 2 tens and 8 ones. There are 28 in total.”",
         ell="Teach “pack”: a group of 10 with a band.", tier2="Bundle real pencils or straws in 10s.",
         watch="Counting a pack as 1. Response: “The label says 10.”"),
     _gd(intro="In this problem rods and cubes: 4 tens and 7 ones.",
-        steps=["Each rod is 1 ten.", "Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41 … 47.", "Write 4, 7 and 47."],
+        steps=["Each rod is 1 ten.", "Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41 … 47.", "Write 4 and 7. Say: “47 in total.”"],
         tools=[BU(4, 7), PV(47)],
         point="A rod is 10 cubes joined: 1 ten. We count the rods in 10s first because each rod is worth 10, then count on the cubes.", say="“Tens first, then ones.”", student="“There are 4 tens and 7 ones. There are 47 in total.”",
         ell="Long hand for a rod, 1 finger for a cube.", tier2="Lay real rods and cubes on the picture.",
@@ -171,7 +171,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 3 full ten frames and 5 more.",
-        steps=["Count the full frames in 10s: 10, 20, 30.", "Count on: 31 … 35.", "Write 3, 5 and 35."],
+        steps=["Count the full frames in 10s: 10, 20, 30.", "Count on: 31 … 35.", "Write 3 and 5. Say: “35 in total.”"],
         tools=[BU(3, 5), PV(35)],
         point="Tens first, then ones: each full frame is 10, so 3 frames are 30, and the 5 extra counters make 35.", say="“How many tens? How many ones?”",
         ell="Partners say the stem together.", tier2="Real ten frames and counters.",
@@ -252,3 +252,4 @@ _wide3(L, n=2)
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
+_remove(L, "youdo", [1, 5])       # K cap: 34 on ten frames (as We Do 1) and draw 41 (as We Do 4) left out so Extra Practice keeps every other problem

@@ -64,7 +64,7 @@ def finish(L):
         for p in L[sec]:
             if p.get("guide"): p["guide"] = fwords(p["guide"])
             if p.get("notes"): p["notes"] = fwords(p["notes"])
-            if p.get("work") is True: p["calc"] = False
+            if p.get("work") is True: p["calc"] = False; p.setdefault("multistep", True)
     for k in ("warm_guide", "learn_guide"):
         if L.get(k): L[k] = fwords(L[k])
     if L.get("guide"):

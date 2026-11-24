@@ -47,7 +47,7 @@
    "path": "lessons/g1-add-three-1-digit-numbers/",
    "sheet": "lessons/g1-add-three-1-digit-numbers/sheet.pdf",
    "extra": "lessons/g1-add-three-1-digit-numbers/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 7",
    "ccss": "1.OA.A.2, 1.OA.B.3"
   },
@@ -793,6 +793,17 @@
    "slides": 20,
    "wrm": "Custom CCSS lesson · #21",
    "ccss": "2.G.A.2"
+  },
+  {
+   "id": "G2_Partition_the_whole",
+   "grade": "G2",
+   "title": "Partition the whole",
+   "path": "lessons/g2-partition-the-whole/",
+   "sheet": "lessons/g2-partition-the-whole/sheet.pdf",
+   "extra": "lessons/g2-partition-the-whole/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 1 · Step 3",
+   "ccss": "4.NF.B.3"
   },
   {
    "id": "G2_Read_write_numbers_to_1000",
@@ -1678,6 +1689,17 @@
    "ccss": "4.NBT.B.6"
   },
   {
+   "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+   "grade": "G4",
+   "title": "Equivalent fractions and decimals (hundredths)",
+   "path": "lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+   "sheet": "lessons/g4-equivalent-fractions-and-decimals-hundredths/sheet.pdf",
+   "extra": "lessons/g4-equivalent-fractions-and-decimals-hundredths/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 3",
+   "ccss": "4.NF.C.6"
+  },
+  {
    "id": "G4_Extend_growing_shape_patterns",
    "grade": "G4",
    "title": "Extend growing shape patterns",
@@ -2477,6 +2499,28 @@
    "ccss": "K.CC.A.1, 2.NBT.A.2"
   },
   {
+   "id": "K_Describe_position_forwards_and_backwards",
+   "grade": "K",
+   "title": "Describe position - forwards and backwards",
+   "path": "lessons/k-describe-position-forwards-and-backwards/",
+   "sheet": "lessons/k-describe-position-forwards-and-backwards/sheet.pdf",
+   "extra": "lessons/k-describe-position-forwards-and-backwards/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 3 · Step 3",
+   "ccss": "K.G.A.1"
+  },
+  {
+   "id": "K_Describe_position_left_and_right",
+   "grade": "K",
+   "title": "Describe position - left and right",
+   "path": "lessons/k-describe-position-left-and-right/",
+   "sheet": "lessons/k-describe-position-left-and-right/sheet.pdf",
+   "extra": "lessons/k-describe-position-left-and-right/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Summer Block 3 · Step 2",
+   "ccss": "K.G.A.1"
+  },
+  {
    "id": "K_Doubles",
    "grade": "K",
    "title": "Doubles",
@@ -2654,7 +2698,7 @@
    "path": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
    "sheet": "lessons/k-subtraction-take-away-cross-out-how-many-left/sheet.pdf",
    "extra": "lessons/k-subtraction-take-away-cross-out-how-many-left/extra.pdf",
-   "slides": 25,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 14",
    "ccss": "K.OA.A.1"
   },
@@ -2783,7 +2827,7 @@
    "path": "lessons/k-write-number-sentences/",
    "sheet": "lessons/k-write-number-sentences/sheet.pdf",
    "extra": "lessons/k-write-number-sentences/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
   },
