@@ -223,3 +223,8 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #ydpop .frame{font-size:46px}
 #ydpop .frame.huge{font-size:72px;margin-top:120px}
 body.popopen #pkBig{background:#FFC400;color:#111}
+#guide .gtools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 8px}
+#guide .gtools .gtl{font:700 13px Lexend,sans-serif;color:#1F5FA8}
+#guide .gtools .gtb{font:600 14px Andika,sans-serif;border:1.5px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:16px;padding:3px 10px;cursor:pointer}
+#guide .gtools .gtb:hover{background:#1F5FA8;color:#fff}
+#guide .gtools .gtb:disabled{opacity:.45;cursor:default;background:#fff;color:#1F5FA8}

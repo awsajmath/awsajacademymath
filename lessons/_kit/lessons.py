@@ -279,10 +279,20 @@ G4["guide"] = {
 # Each note draws on the whole guide: teaching point, teacher / student words, ELL language access, Tier 2 learning
 # access, the misconception to watch, and the caution, as fits the problem.
 def _gd(**k):
-    order = [('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
+    """One problem's teacher note. intro: one sentence that introduces the problem. steps: a list of short steps (or one
+    string). tools: the digital tools for this problem, each a dict {"k": tool key, ...its setup}, so the tool opens already
+    loaded with this problem's numbers (lessons/README.md "Teacher notes and tools")."""
+    import json as _j, html as _h
+    order = [('intro', 'Introduce'), ('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
              ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for'),
              ('stuck', 'If stuck'), ('reveals', 'This shows')]
-    return ''.join(f'<h4>{t}</h4><p>{k[x]}</p>' for x, t in order if k.get(x))
+    def body(x):
+        v = k[x]
+        if isinstance(v, (list, tuple)): return '<ol>' + ''.join(f'<li>{i}</li>' for i in v) + '</ol>'
+        return f'<p>{v}</p>'
+    tools = k.get('tools')
+    top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
+    return top + ''.join(f'<h4>{t}</h4>{body(x)}' for x, t in order if k.get(x))
 
 G1["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
 G1["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read each ★ question aloud for students who need it. Let them point to the answer before writing.")
