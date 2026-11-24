@@ -207,3 +207,88 @@ def side(*pics, gap=30):
 # ---------------------------------------------------------------- tools
 PVT = lambda v, cols=("Th", "H", "T", "O"): {"k": "pvchart", "cols": list(cols), "digits": v}
 COLT = lambda a, b, op="+": {"k": "column", "a": a, "b": b, "op": op}
+
+
+# ---------------------------------------------------------------- fraction bars (G2 compare and partition lessons)
+from defs._w09_g3g4 import cmp as fcmp, xeq, fbars, R, cards2, order_row, row, col, C1, C2, C3, C4  # noqa: E402,F401
+FILLS = [C1, C2, C3, C4]
+
+
+def bars(fr, unit=360, h=48, write=False, fs=30, label=True, big=False):
+    """same-length bars stacked, one per fraction (n, d): d equal parts, n shaded, the stacked fraction at the left.
+    write=True: nothing shaded (students shade)."""
+    out = fbars([R(d, 0 if write else n, lab=(n, d), fill=FILLS[i % 4]) for i, (n, d) in enumerate(fr)],
+                unit=unit, h=h, gap=12, fs=fs, write=write, label=label)
+    if big: return W(out)                      # alone in its cell: the parts size the picture (it fills the cell)
+    return out if write else nc(out)            # parts to look at, not write-in cells: the sheet sizes it as a picture
+
+
+def cmpc(a, b, fs=44):
+    """a ○ b where the circle is the one write-in cell (so the sheet scales the picture by it)."""
+    return fcmp(a, b, fs=fs).replace('<circle ', '<circle data-cell="1" ', 1)
+
+
+def pair(a, b, unit=230, write=False):
+    """two same-length bars and a < > circle under them (the circle sets the size; shading bars stay write-in)."""
+    return vstack(bars([a, b], unit=unit, h=44, write=write), cmpc(a, b), gap=8, write=True)
+
+
+def ordr(fr, asc=True, fs=28):
+    """fraction cards and an order row to write them in (smallest to greatest, or greatest to smallest)."""
+    from defs._g4_fractions_b import caption
+    items = []
+    for i in range(len(fr)):
+        items += [(None, None)] + ([("<" if asc else ">")] if i < len(fr) - 1 else [])
+    cap = caption("smallest  →  greatest" if asc else "greatest  →  smallest", fs=26)
+    return vstack(cards2(fr, fs=fs, write=False, ch=fs * 2.4), cap, xeq(items, fs=40, write=True, gap=10), gap=8)
+
+
+def segbar(d, segs, unit=380, h=56, lab=None, fs=30, nb=None):
+    """one bar of d equal parts shaded in colored runs: segs = [count, count, ...] (one color each)."""
+    return fbars([R(d, sum(segs), segs=[(k, FILLS[i % 4]) for i, k in enumerate(segs)], lab=lab, nb=nb)], unit=unit, h=h, fs=fs, label=lab is not None)
+
+
+FBT = lambda d, n=1: {"k": "fractionbar", "den": d, "shaded": n}
+FLT = lambda *dens: {"k": "fractionlines", "dens": list(dens)}
+CMPT = lambda a, b: {"k": "compare", "a": a, "b": b}
+
+
+def _size(s):
+    m = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', s[:s.index('>') + 1])
+    return float(m.group(1)), float(m.group(2))
+
+
+def _inner(s):
+    s = s.strip()
+    return s[s.index('>') + 1:s.rindex('</svg>')]
+
+
+def vstack(*svgs, gap=10, write=None):
+    """pictures one above the other, centered, as ONE flat svg (no nested <svg>, so the sheet can see the write-in
+    cells inside and scale the whole picture)."""
+    svgs = [x for x in svgs if x]
+    sz = [_size(x) for x in svgs]
+    Wd = max(w for w, _ in sz)
+    body, y = "", 0
+    for x, (w, h) in zip(svgs, sz):
+        body += f'<g transform="translate({(Wd - w) / 2:.1f},{y:.1f})">{_inner(x)}</g>'
+        y += h + gap
+    out = svg._svg(round(Wd), round(y - gap), body)
+    if write is None:
+        write = any('data-write' in x[:200] for x in svgs)
+    return W(out) if write else out
+
+
+def hstack(*svgs, gap=30, write=None):
+    """pictures side by side, bottoms lined up, as ONE flat svg."""
+    svgs = [x for x in svgs if x]
+    sz = [_size(x) for x in svgs]
+    Hh = max(h for _, h in sz)
+    body, x0 = "", 0
+    for x, (w, h) in zip(svgs, sz):
+        body += f'<g transform="translate({x0:.1f},{(Hh - h) / 2:.1f})">{_inner(x)}</g>'
+        x0 += w + gap
+    out = svg._svg(round(x0 - gap), round(Hh), body)
+    if write is None:
+        write = any('data-write' in x[:200] for x in svgs)
+    return W(out) if write else out

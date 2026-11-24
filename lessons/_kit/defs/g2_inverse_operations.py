@@ -1,9 +1,12 @@
 """G2 · Inverse operations.
 Sources: WRM Y3 Autumn Block 2 Step 21 teaching slides, worksheet, TA pre-teach, answers, true or false and its
 Guide D teaching guide (Curriculum Hub). Simplified to 2-digit numbers for SPED/ELL; pictures redrawn as part-whole
-models, bar models, arrow chains and number lines."""
+models, bar models, arrow chains and number lines.
+Year build yb23 (24 Nov): spaced 4-box warm-up (no US coins), fact families written as big number sentences beside a
+bar model, shorter checks, the 2-step book problem flagged multi-step, student line, intro and tools on every problem."""
 import svg
-from lessons import BOX, SBOX, yes_no, _gd
+from lessons import BOX, SBOX, yes_no
+from defs._yb18 import gd as _gd   # notes remember their fields (the yb23 upgrade adds intro and tools)
 from defs._g2_mult import chain
 from defs._g2_w09 import fam_grid, bm, nl, cards, frame, eqn, vis, pick, WR
 YN = lambda t='Correct?': frame(t + ' ' + pick('Yes', 'No'))
@@ -33,8 +36,8 @@ L = dict(
              high=dict(q=f'A cube has {SBOX} vertices.', a="8", slide="A cube has ___ vertices.")),
         dict(low=dict(q=f'<p class="big">2 × 7 = {SBOX}</p>', a="14", slide="2 × 7 = ___"),
              high=dict(q=f'<p class="big">{SBOX} × 5 = 35</p>', a="7", slide="___ × 5 = 35")),
-        dict(low=dict(q=f'<p class="big">4 dimes = {SBOX}¢</p>', a="40¢", slide="4 dimes = ___¢"),
-             high=dict(q=f'<p class="big">2 quarters and 2 dimes = {SBOX}¢</p>', a="70¢", slide="2 quarters and 2 dimes = ___¢")),
+        dict(low=dict(q=f'<p class="big">4 coins of 10 dh = {SBOX} dirhams</p>', a="40", slide="4 coins of 10 dh = ___ dirhams"),
+             high=dict(q=f'<p class="big">25 dh + 25 dh + 10 dh + 10 dh = {SBOX} dirhams</p>', a="70", slide="25 + 25 + 10 + 10 = ___ dirhams")),
     ],
     prereq=[
         dict(q=f'Find the whole.<div class="vis">{PW(None, [50, 3], r=28)}</div>', a="53", slide="The parts are 50 and 3. What is the whole?"),
@@ -122,7 +125,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of add is subtract.”</p><h4>Support</h4><p>Bar model strips, part-whole mats and base 10.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a cube, dimes and quarters on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning.", tier2="Read the questions aloud.")
 L["learn_guide"] = _gd(point="Add and subtract undo each other.",
                        ell="Pre-teach: inverse, whole, part. Gesture: walk forward (add), walk back (subtract).",
                        student="“The inverse of add is subtract.” Choral, partner, alone.",
@@ -240,3 +243,62 @@ for p, g in zip(L["exit"], [
         watch="Writing 50 − 28 = 22 again. Response: “Use an addition: part + part.”",
         reveals="Checks with the inverse, not a redo."),
 ]): p["guide"] = g
+
+# ---------- Year build yb23 (24 Nov): compact problems (page cap 5), spaced warm-up, intro / tools ----------
+from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big
+from lessons import coins_svg as _coins
+
+FAM = eqn("{B} + {B} = {B}") + eqn("{B} + {B} = {B}") + eqn("{B} − {B} = {B}") + eqn("{B} − {B} = {B}")
+L["ido"][1].update(work=eqn("82 − 39 = {B}") + frame("Is 39 + 43 = 82 correct? " + pick("Yes", "No")), a="43, so Yes, correct (82 − 43 = 39 also checks it)")
+L["wedo"][1].update(work=frame("33 + 21 = " + BOX) + frame("Is Ali correct? " + pick("Yes", "No")), a="33 + 21 = 54, not 64. No. (64 − 21 = 43)")
+L["wedo"][3].update(work=frame("100 − 75 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), a="100 − 75 = 25, not 35. No. (75 + 35 = 110)")
+L["youdo"][0].update(svg=bm(17, [9, 8], W=300), work=FAM)
+L["youdo"][5].update(svg=cards([24, 51, 75], w=80, h=60), work=FAM)
+L["youdo"][6].update(work=frame("74 − 46 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), a="74 − 46 = 28, not 38. No. (46 + 38 = 84)")
+L["youdo"][7].update(multistep=True, work=eqn("{B} pages left"), a="90 − 35 = 55 · 55 − 25 = 30 pages left · Check: 30 + 25 + 35 = 90")
+L["exit"][0].update(svg=bm(45, [32, 13], W=300), work=FAM)
+
+WARM4 = [
+    _calc("14 − 6 =", "8", "Subtraction", "fluency"),
+    _Wm(_big("100 − {B} = 64"), "36", "100 − ___ = 64", "Complements to 100", "last week"),
+    _Wm(_big("4 hundreds and 7 ones = {B}"), "407", "4 hundreds and 7 ones = ___", "Place value", "last month"),
+    _Wm(_wq("How many dirhams?", _coins([25, 25, 10], grade="Grade 2"), "{B} dirhams"), "60", "25 dh, 25 dh and 10 dh. How many dirhams?", "Money", "last term"),
+]
+BMT = lambda w, a, b: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [a, b]}
+PWT = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+_up(L, {
+    "prereq": [dict(intro="In this problem we find the whole from 2 parts.", tools=[PWT(53, 50, 3)]),
+               dict(intro="In this problem we use a fact we know.", tools=[BMT(13, 5, 8)]),
+               dict(intro="In this problem we undo + 10.", tools=[{"k": "numberline", "from": 40, "to": 60, "jumps": [[45, 55, "+10"], [55, 45, "−10"]]}])],
+    "ido": [dict(intro="In this problem we write a fact family.", tools=[BMT(13, 5, 8)]),
+            dict(intro="In this problem we check an addition with a subtraction.", steps=["The whole is 82.", "Take a part away: 82 − 39 = 43.", "43 is the other part: correct."], tools=[BMT(82, 39, 43)])],
+    "wedo": [dict(intro="In this problem a part is missing.", tools=[BMT(58, 33, 25)]),
+             dict(intro="In this problem we check Ali's subtraction.", steps=["Add the parts: 33 + 21 = 54.", "54 is not the whole 64.", "Ali is not correct."], tools=[PWT(64, 21, 43)]),
+             dict(intro="In this problem we check on a number line.", tools=[{"k": "numberline", "from": 30, "to": 50, "jumps": [[35, 50, "+15"]]}]),
+             dict(intro="In this problem we check Teddy's addition.", steps=["Take a part from the whole: 100 − 75 = 25.", "Teddy's other part is 35, not 25.", "Teddy is not correct."], tools=[BMT(110, 75, 35)])],
+    "youdo": [dict(intro="In this problem we write a fact family for 9, 8 and 17.", tools=[BMT(17, 9, 8)]),
+              dict(intro="In this problem we write 2 subtractions.", tools=[BMT(70, 30, 40)]),
+              dict(intro="In this problem we use the inverse.", tools=[{"k": "numberline", "from": 20, "to": 50, "jumps": [[26, 36, "+10"], [28, 48, "+20"]]}]),
+              dict(intro="In this problem we check a subtraction.", tools=[BMT(56, 23, 33)]),
+              dict(intro="In this problem we check and fix Sam's answer.", tools=[PWT(85, 32, 53)]),
+              dict(intro="In this problem we use 3 numbers.", tools=[BMT(75, 24, 51)]),
+              dict(intro="In this problem we check and fix Teddy's answer.", tools=[BMT(84, 46, 38)]),
+              dict(intro="In this problem Kim reads a book.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 90, "parts": [35, 25, 30]}])],
+    "exit": [dict(intro="In this problem we write a fact family.", steps=["2 additions: 32 + 13, 13 + 32.", "2 subtractions: 45 − 32, 45 − 13."]),
+             dict(intro="In this problem we check Lee's subtraction.", steps=["Add: 22 + 28 = 50.", "50 is the whole: Yes."])],
+}, WARM4, "In this lesson we will check addition with subtraction, and subtraction with addition. They undo each other.",
+   "Count back from 14 on a number line; jump to 70 then to 100; build 407 with base 10; count the coins in 25s, then 10s.",
+   learn=dict(intro="In this part we learn 3 words: inverse, whole, part.",
+              point="Addition puts the parts together to make the whole; subtraction takes a part away from the whole. Each one undoes the other, so one can check the other."))
+L["ido"][0].update(svg=bm(13, [5, 8], W=300), work=FAM)
+L["wedo"].pop(2)        # yb23: the number-line check moves out to keep the sheet at 5 pages (the same idea is in We Do 2 and 4)
+L["exit"][0].update(prompt="Write 2 subtractions for the bar.", work=eqn("{B} − {B} = {B}") + eqn("{B} − {B} = {B}"), a="45 − 32 = 13 · 45 − 13 = 32")
+L["youdo"][2]["stars"] = 2
+L["wedo"].pop(1)        # yb23: Ali's check moves out (Sam's check in You Do practices the same) to keep the sheet at 5 pages
+L["youdo"][6]["multistep"] = False
+L["youdo"].pop(1)       # yb23: "30 + 40 = 70, write the 2 subtractions" is the exit ticket's skill; moved out for the 5-page cap
+L["youdo"][5].update(work=frame("Check: 74 − 46 = " + BOX) + frame("Is Teddy correct? " + pick("Yes", "No")), calc=False)
+L["youdo"][1].update(prompt="26 + 10 = 36. Use the inverse.", work=eqn("36 − 10 = {B}"), a="26")
+_p = L["youdo"].pop(2); _p["stars"] = 3; L["youdo"].insert(4, _p)   # yb23: the 56 − 23 check as the first ★★★ (page cap)
+L["guide"]["Exit"] = L["guide"]["Exit"].replace("Fact family for 32, 13, 45. Shows: all four facts from one model.",
+                                                "45 − 32 = 13 and 45 − 13 = 32. Shows: whole − part = the other part.")

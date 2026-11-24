@@ -2,9 +2,12 @@
 Sources: WRM Y3 Autumn Block 2 Step 20 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: a number line from one hundred to the next with the halfway
 mark in red and an arrow at the number, so students see which hundred it is closer to (defs/_w07_g2.nl100). Exact
-answers use the column method (defs/_w07_g2.colm)."""
+answers use the column method (defs/_w07_g2.colm).
+Year build yb23 (24 Nov): spaced 4-box warm-up, Qatari money (dirhams), shorter one-line estimates, estimate-then-exact
+problems flagged multi-step so the exact answer is worked on grid paper, student line, intro and tools on every problem."""
 import svg
-from lessons import BOX, SBOX, choices, lines, _gd
+from lessons import BOX, SBOX, choices, lines
+from defs._yb18 import gd as _gd   # notes remember their fields (the yb23 upgrade adds intro and tools)
 from defs._w07_g2 import nl100, colm, side, speech, frame, eqn, eq, pick
 
 L = dict(
@@ -19,8 +22,8 @@ L = dict(
     warm=[
         dict(low=dict(q=f'How many minutes are in 1 hour? {SBOX}', a="60 minutes", slide="How many minutes are in 1 hour?"),
              high=dict(q=f'A quarter of an hour = {SBOX} minutes', a="15 minutes", slide="A quarter of an hour = ___ minutes")),
-        dict(low=dict(q=f'1 quarter and 1 nickel = {SBOX}¢', a="30¢", slide="1 quarter and 1 nickel = ___¢"),
-             high=dict(q=f'2 quarters, 2 dimes and 1 penny = {SBOX}¢', a="71¢", slide="2 quarters, 2 dimes and 1 penny = ___¢")),
+        dict(low=dict(q=f'25 dh and 5 dh = {SBOX} dirhams', a="30", slide="25 dh and 5 dh = ___ dirhams"),
+             high=dict(q=f'25 dh, 25 dh, 10 dh and 1 dh = {SBOX} dirhams', a="61", slide="25 dh, 25 dh, 10 dh and 1 dh = ___ dirhams")),
         dict(low=dict(q=f'Which shape can roll?{choices(["cube", "sphere"])}', a="sphere", slide="Which shape can roll: a cube or a sphere?"),
              high=dict(q=f'How many flat faces does a cone have? {SBOX}', a="1", slide="How many flat faces does a cone have?")),
         dict(low=dict(q=f'Juice: 7 children. Milk: 4 children. Water: 9 children. How many children in all? {SBOX}', a="20",
@@ -81,9 +84,8 @@ L = dict(
         dict(stars=3, prompt="A jug holds 813 ml of juice. Aisha pours out 495 ml. Is there enough juice left to fill a 300 ml cup?",
              work=eq("Estimate: {S} − {S} = {S}") + eqn("Exact: 813 − 495 = {B} ml") + frame(pick("Yes", "No")),
              a="800 − 500 = 300: too close to tell · Exact: 318 ml · Yes, 318 is more than 300"),
-        dict(stars=3, prompt="Sara has $200. Sara wants a toy for $135 and a book for $78. Does Sara have enough money?",
-             work=eq("Estimate: ${S} + ${S} = ${S}") + eqn("Exact: $135 + $78 = ${B}") + frame(pick("Yes", "No")),
-             a="140 + 80 = 220 · Exact: $213 · No, $213 is more than $200"),
+        dict(stars=3, prompt="Sara has 200 dirhams. Sara wants a toy for 135 dirhams and a book for 78 dirhams. Does Sara have enough money?",
+             work="", a="see the yb23 block below"),
     ],
     exit=[
         dict(wide=True, prompt="Estimate 806 − 291.", work=eq("806 is close to {B}. 291 is close to {B}.") + eq("Estimate: {B} − {B} = {B}"), a="800 − 300 = 500"),
@@ -218,10 +220,10 @@ for p, g in zip(L["youdo"], [
         watch="Answering from the estimate only. Response: “Is about 300 enough to fill 300 ml for sure?”",
         reveals="Knows when an estimate is not enough. Skip if overloaded."),
     _gd(point="Estimate with close tens to decide.",
-        steps="1. 135 is close to 140; 78 is close to 80. 2. About 220: more than 200. 3. Exact: $213. 4. No, not enough.",
+        steps="1. 135 is close to 140; 78 is close to 80. 2. About 220: more than 200. 3. Exact: 213 dirhams. 4. No, not enough.",
         tell="“Use close tens here. Hundreds would give 100 + 100 = 200: too rough.”",
         ell="Frame: “Sara has / does not have enough because ___.”",
-        tier2="Coins and bills, or base 10.",
+        tier2="Play dirham coins and riyal notes, or base 10.",
         watch="Using 100 + 100 = 200 and saying yes. Response: “Close tens give a better estimate here.”",
         reveals="Chooses a sensible estimate. Skip if overloaded."),
 ]): p["guide"] = g
@@ -237,3 +239,80 @@ for p, g in zip(L["exit"], [
         watch="Estimate 500 (39 to 0). Note who drops the 2-digit number.",
         reveals="Estimates and checks."),
 ]): p["guide"] = g
+
+# ---------- Year build yb23 (24 Nov): compact problems (page cap 5), spaced warm-up, money in dirhams ----------
+from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big
+from defs._yb18 import cards as _cards
+from defs._k_w09 import trk as _trk
+
+ES = lambda op: eq("Estimate: {S} " + op + " {S} = {S}")
+EX = ""   # the exact answer is worked and written on the grid
+
+
+def _set(sec, i, **kw):
+    p = L[sec][i]
+    for k in ("svg", "work", "multistep"):
+        if k in kw:
+            p[k] = kw.pop(k)
+    p.update(kw)
+
+
+L["prereq"][0].update(q='<p class="big">300 + 500 =</p>', calc=True)
+L["prereq"][2].update(q='<p class="big">700 − 200 =</p>', calc=True)
+_set("ido", 0, prompt="Estimate 119 + 486.", svg=side(nl100(100, 200, 119, Wd=420), nl100(400, 500, 486, Wd=420)), work=ES("+"),
+     a="119 is close to 100, 486 is close to 500 · 100 + 500 = 600 · (exact 605: close to 600, so sensible)")
+_set("ido", 1, work=ES("−") + frame("Is 327 sensible? " + pick("Yes", "No")),
+     a="550 − 20 = 530 · 327 is far from 530, so it is not sensible · Tiny took away 220 · Exact: 525")
+_set("wedo", 0, work=ES("+"), a="600 + 40 = 640 (exact 642)")
+_set("wedo", 1, work=ES("−"), a="300 − 100 = 200 (exact 214)")
+_set("wedo", 2, svg="", multistep=True, work=ES("+") + EX, a="300 + 50 = 350 · Exact: 344 · close to 350, so sensible")
+_set("wedo", 3, multistep=True, work=ES("+") + frame(pick("Yes", "No")), a="30 + 30 = 60, too close to tell · Exact: 63 · No, 63 is more than 60")
+_set("youdo", 0, work=ES("+"), a="200 + 300 = 500")
+_set("youdo", 1, multistep=True, work=ES("+") + EX, a="400 + 300 = 700 · Exact: 691")
+_set("youdo", 3, multistep=True, work=ES("−") + EX, a="700 − 200 = 500 · Exact: 511")
+_set("youdo", 4, multistep=True, work=ES("−") + EX, a="About 500 − 100 = 400 · Exact: 414")
+_set("youdo", 5, prompt="Yousef says 195 + 412 = 5107. Is it sensible? Explain why.", work=ES("+") + frame(pick("Yes", "No")),
+     a="200 + 400 = 600 · No: 5107 is far too big · Exact: 607")
+_set("youdo", 6, multistep=True, work=ES("−") + frame(pick("Yes", "No")), a="800 − 500 = 300: too close to tell · Exact: 318 ml · Yes, 318 is more than 300")
+_set("youdo", 7, prompt="Sara has 200 dirhams. A toy costs 135 dirhams. A book costs 78 dirhams. Does Sara have enough for both?", multistep=True,
+     work=ES("+") + frame(pick("Yes", "No")), a="140 + 80 = 220 · Exact: 213 dirhams · No, 213 is more than 200")
+_set("exit", 0, work=ES("−"), a="800 − 300 = 500")
+_set("exit", 1, prompt="Estimate 492 + 39. Then work it out exactly.", multistep=True, work=ES("+") + EX,
+     a="500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate")
+L["ido"][0]["notes"] = ("SAY: '119. Is it closer to 100 or 200?' Point to the red halfway mark. '100.' '486 is past halfway: 500.' "
+                        "'100 + 500 = 600. The answer is about 600.' Then work it out on the board: 605. ASK: 'Is 605 close to 600? So is it sensible?'")
+
+WARM4 = [
+    _calc("8 + 7 =", "15", "Addition", "fluency"),
+    _Wm(_big("100 − {B} = 64"), "36", "100 − ___ = 64", "Complements to 100", "last week"),
+    _Wm(_wq("Write in order. Smallest first.", _cards([325, 352, 235], w=96, h=60, fs=30), "{B}, {B}, {B}"), "235, 325, 352", "Order 325, 352, 235. Smallest first.", "Place value", "last month"),
+    _Wm(_wq("Count in 5s.", _trk([35, 40, 45, None], cell=64, h=56, fs=28)), "50", "35, 40, 45, ___", "Counting", "last term"),
+]
+NL = lambda lo, hi, v: {"k": "numberline", "from": lo, "to": hi, "step": 10, "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}
+COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
+_up(L, {
+    "prereq": [dict(intro="In this problem we add hundreds.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 300}]),
+               dict(intro="In this problem we find the closer hundred.", tools=[NL(500, 600, 599)]),
+               dict(intro="In this problem we subtract hundreds.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 700}])],
+    "ido": [dict(intro="In this problem we estimate 119 + 486.", steps=["119 is closer to 100.", "486 is closer to 500.", "100 + 500 = 600.", "The answer is about 600."],
+                 tools=[NL(100, 200, 119), NL(400, 500, 486), COL("+", 119, 486)]),
+            dict(intro="In this problem we check Tiny's answer.", steps=["547 is close to 550. 22 is close to 20.", "550 − 20 = 530.", "327 is far from 530: not sensible.", "Exact: 525."],
+                 tools=[COL("-", 547, 22)])],
+    "wedo": [dict(intro="In this problem we estimate 604 + 38.", steps=["604 is close to 600.", "38 is close to 40.", "600 + 40 = 640."], tools=[NL(30, 40, 38)]),
+             dict(intro="In this problem we estimate 307 − 93.", steps=["307 is close to 300.", "93 is close to 100.", "300 − 100 = 200."], tools=[NL(0, 100, 93)]),
+             dict(intro="In this problem we estimate, then work it out.", steps=["Estimate: 300 + 50 = 350.", "Exact on the grid: 344.", "344 is close to 350: sensible."], tools=[COL("+", 296, 48)]),
+             dict(intro="In this problem 2 classes want to go on 1 bus.", steps=["Estimate: 30 + 30 = 60.", "Too close to 60 to tell.", "Exact: 32 + 31 = 63.", "63 is more than 60: No."], tools=[COL("+", 32, 31)])],
+    "youdo": [dict(intro="In this problem we estimate 195 + 308.", tools=[NL(100, 200, 195), NL(300, 400, 308)]),
+              dict(intro="In this problem we estimate, then work out 412 + 279.", tools=[COL("+", 412, 279)]),
+              dict(intro="In this problem we find the closer hundred.", tools=[NL(400, 500, 486)]),
+              dict(intro="In this problem we estimate, then work out 705 − 194.", tools=[COL("-", 705, 194)]),
+              dict(intro="In this problem some children go on a trip.", tools=[COL("-", 511, 97)]),
+              dict(intro="In this problem we check Yousef's answer.", tools=[COL("+", 195, 412)]),
+              dict(intro="In this problem juice is poured out of a jug.", tools=[{"k": "jug", "value": 318}, COL("-", 813, 495)]),
+              dict(intro="In this problem Sara wants to buy 2 things.", tools=[{"k": "coins", "bills": [100, 100], "price": "213 dirhams", "grade": "G2"}, COL("+", 135, 78)])],
+    "exit": [dict(intro="In this problem we estimate 806 − 291.", steps=["806 is close to 800.", "291 is close to 300.", "800 − 300 = 500."]),
+             dict(intro="In this problem we estimate, then work out 492 + 39.", steps=["Estimate: 500 + 40 = 540.", "Exact: 531.", "531 is close to 540."])],
+}, WARM4, "In this lesson we will estimate. We change numbers to close tens or hundreds. Then we check if an answer is sensible.",
+   "Count on from 8 with fingers; jump to 70, then to 100 on a number line; build each number with base 10; count in 5s on the hundred square.",
+   learn=dict(intro="In this part we learn 3 words: estimate, closer to, about.",
+              point="An estimate uses close, easy numbers. It is not exact, but it shows about how big the answer is, so we can spot an answer that is far away."))

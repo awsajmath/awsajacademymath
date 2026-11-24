@@ -1,0 +1,203 @@
+"""Kindergarten · Understand 17, 18 and 19.
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 5 teaching slides, worksheet and its Guide D teaching guide.
+17, 18 and 19 are each 1 full ten and some ones: a full red ten frame and a second frame with 7, 8 or 9 yellow
+counters (and 3, 2 or 1 empty spaces). Write the ten first: 18, not 81 or 108. CCSS test format added (gaps_by_lesson):
+a full ten frame + a part ten frame written as 10 + ___ = ___. Year build yb40 (24 Nov)."""
+import svg
+from defs._k_w09 import trk
+from defs._yb40 import (N, attach, finish_warm, guide, gd, vis, fr, frs, pick, TF, wq, Wm, nc, calc, mc, cards, teen, tf1,
+                        rod_cubes, beadstring, pw, group, shape, balance, svgw, frames, teen_v, frames_v)
+
+S1 = "17 is 1 ten and {B} ones."
+PLUS = "10 + {B} = {B}"
+
+
+def one(kind, s=120):
+    return nc(svgw(s + 10, s + 10, shape(kind, 5 + s / 2, 5 + s / 2, s)))
+
+
+WARM4 = [
+    Wm(wq("Count the apples.", group("apple", 8, s=50, per=4), "{B}"), "8", "Count the apples.", "Counting", "fluency"),
+    Wm(wq("Count the sides.", one("triangle"), "{B}"), "3", "How many sides does a triangle have?", "Shape", "last term"),
+    Wm(wq("Circle the heavier one.", balance("book", "apple", tip="left", s=80, W=330)), "the book",
+       "Which is heavier: the book or the apple?", "Mass", "last week"),
+    calc("6 − 1 =", "5", "Subtraction", "last month"),
+]
+
+L = dict(
+    id="K_Understand_17_18_and_19", warm_h=30, check_h=48,
+    tools=["tenframe", "rekenrek", "partwhole", "numbertrack"],
+    grade="Kindergarten",
+    title="Understand 17, 18 and 19",
+    ican="I can show 17, 18 and 19 as 1 full ten and some ones.",
+    ccss="K.NBT.A.1",
+    wrm="WRM Year 1 · Spring Block 1 · Step 5",
+    prereq=[
+        dict(q=wq("Write the number.", teen_v(16, cell=40), "{B}"), a="16", slide="1 full ten and 6 ones. Write the number."),
+        dict(q=wq("Is the ten frame full?", tf1(10, cell=44)) + frs(pick("Yes", "No")), a="Yes", slide="Is the ten frame full? Yes or no?"),
+        dict(q=wq("What comes next?", trk([10, 11, 12, None], cell=64, h=60, fs=30)), a="13", slide="10, 11, 12, ___"),
+    ],
+    intro=dict(
+        vocab=[("ten frame", "10 spaces"), ("ones", "the extra counters"), ("empty", "no counter")],
+        svg=teen(17),
+        rule="Fill 1 ten frame: 1 ten. Count the ones. Write the ten first.",
+        stem="___ is made up of 1 full ten and ___ ones.",
+    ),
+    ido=[
+        dict(prompt="Complete the sentence.", svg=teen_v(17), work=fr(S1), a="7",
+             notes="The red frame is full: 1 ten. 7 yellow ones in the next frame. 17 is 1 full ten and 7 ones."),
+        dict(prompt="Write the number.", svg=teen_v(18), work=fr("{B}"), a="18",
+             notes="1 full ten and 8 ones is 18. The second frame has 2 empty spaces: 8 and 2 make 10."),
+    ],
+    wedo=[
+        dict(prompt="Complete the number sentence.", svg=frames([10, 7], cell=44), work=fr(PLUS),
+             a="10 + 7 = 17", notes="1 full ten is 10. 7 more ones. 10 + 7 = 17."),
+        dict(prompt="Count the beads. Write the number.", svg=beadstring(18, r=15), work=fr("{B}"), a="18",
+             notes="10 red beads is 1 ten. Count on the white beads: 11 to 18."),
+        dict(prompt="Circle the number.", svg=teen_v(19), work=mc(["17", "18", "19"]), a="c) 19",
+             notes="1 full ten and 9 ones is 19. Only 1 space is empty."),
+        dict(prompt="Tiny says: “Here are all the numbers from 11 to 19.” Write the missing number.",
+             svg=nc(cards(["11", "12", "13", "14", "15", "16", "17", "19"], w=62, h=60, fs=30, gap=10)), work=fr("{B}"), a="18",
+             notes="Count along: 16, 17, 18, 19. 18 is missing. 18 is 1 ten and 8 ones."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the number.", svg=teen_v(17), work=fr("{B}"), a="17"),
+        dict(stars=1, prompt="Count the empty spaces.", svg=teen_v(19), work=fr("Empty spaces: {B}"), a="1"),
+        dict(stars=1, prompt="Complete the sentence.", svg=teen_v(18), work=fr("18 is 1 ten and {B} ones."), a="8"),
+        dict(stars=2, prompt="Complete the number sentence.", svg=frames([10, 9], cell=44), work=fr(PLUS), a="10 + 9 = 19"),
+        dict(stars=2, prompt="Circle the number.", svg=rod_cubes(17, s=30), work=mc(["71", "17", "107"]), a="b) 17"),
+        dict(stars=2, prompt="Draw 18. Fill the first ten frame. Draw the ones in the next frame.", svg=teen_v(18, write=True),
+             a="10 counters in the first frame and 8 in the second frame"),
+        dict(stars=3, prompt="Tiny says: “This shows 108.” Circle True or False.", svg=teen_v(18), work=TF + fr("It shows {B}."),
+             a="False. It shows 18."),
+        dict(stars=3, prompt="Complete the part-whole model.", svg=pw(None, [10, 9]), a="19"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete the sentence.", svg=teen_v(19),
+             work=fr("19 is {B} ten and {B} ones."), a="1; 9"),
+        dict(wide=True, prompt="Write the number.", svg=frames([10, 8], cell=44), work=fr("{B}"), a="18"),
+    ],
+)
+L["student_intro"] = "In this lesson we will make 17, 18 and 19. Each one is 1 full ten and some ones."
+finish_warm(L, WARM4, "Touch each apple once; trace each side with a finger; point to the side that is down; use 6 cubes and take 1 away.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 5 · Understand 17, 18 and 19"
+L["guide_url"] = "https://drive.google.com/file/d/1oRBN1cF7nmAx_yHYQRaiQTfUNSYPDRGo/view"
+L["guide"] = guide(
+    one="17, 18 and 19 are each 1 full ten and some ones: “17 is made up of 1 full ten and 7 ones.”",
+    dnm="the 1 in 17 means 1 ten. Write the ten first, then the ones: 18, not 81 or 108.",
+    model="Two ten frames: one full (red) and one with 7, 8 or 9 ones (yellow). Name the empty spaces. Then a part-whole: 10 and 7.",
+    avoid="The number 20 or a second full ten (next lesson). Adding two teen numbers.",
+    strands=["counting (fluency)", "shape (last term)", "mass (last week)", "subtraction (last month)"],
+    checks=["16 on two frames: 16.", "A full ten frame: yes.", "10, 11, 12, 13."],
+    gate="if students cannot show 16 as 1 full ten and 6 ones, rebuild 16 on two ten frames with cubes before 17.",
+    vocab=[("ten frame", "10 spaces in 2 rows"), ("ones", "the extra counters"), ("empty", "a space with no counter")],
+    words=["“Is the ten frame full? So we have 1 ten.”", "“How many extra ones? How many empty spaces?”",
+           "“The ten comes first: write 1, then the ones.”"],
+    routine="Build it, touch and count, say the stem, write the number.",
+    route=["Recap 16: 1 full ten and 6 ones.", "Build 17: fill one frame, put 7 ones in the next.",
+           "Say “17 is made up of 1 full ten and 7 ones.”", "Do 18 and 19. Count the empty spaces each time.",
+           "Show the part-whole: 10 and 7. Write 17, ten first."],
+    ido_watch=["<b>Writes 108 for 18:</b> “The 1 already means 1 ten. Write 1, then 8.”",
+               "<b>Counts empty spaces as ones:</b> “Point to the empty spaces only. Count them.”"],
+    talk="Partner A builds a number on two ten frames. Partner B says the stem. Swap.",
+    wedo_watch=["<b>Writes 71 for 17:</b> “Which is the ten? We write the ten first.”",
+                "<b>Counts every counter from 1:</b> “The full frame is 10. Count on: 11, 12 ...”"],
+    stuck="Rebuild 16 (known), then add 1 more counter: 17. Give the forced choice “Is it 17 or 71?”",
+    indep="Check every student's first ★ problem within 2 minutes. Keep two ten frames and cubes on the tables.",
+    skip="Protect: build, say and write 17, 18, 19 as 1 full ten and ones. Leave the ★★★ problems until that is secure.",
+    exits=["1 and 9: reads 19 as 1 full ten and 9 ones.", "18 (not 108): writes the ten first."],
+    show="Show a full frame and a frame with 8 ones. “How many? How do you know?” (18: 1 full ten and 8 ones, 2 empty spaces.)",
+    stems="“___ is made up of 1 full ten and ___ ones.” “There are ___ empty spaces.”",
+    support="Two ten frames, red and yellow counters, a bead string and number cards 10 to 19.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: ten frame, ones, empty.",
+                      point="A full ten frame is 1 ten. The ones go in the next frame. The empty spaces show how many more make 2 full tens.",
+                      ell="Point to the full frame: “1 full ten.” Point to each yellow counter: “ones.” Point to a gap: “empty.” Students echo.",
+                      student="“17 is made up of 1 full ten and 7 ones.” Rehearse: choral, partner, on your own.",
+                      tier2="Build 17 with real counters on two ten frames. Fill the first frame before the second.")
+
+TF_ = lambda n: {"k": "tenframe", "count": n}
+PW = lambda w, a, b: {"k": "partwhole", "whole": w, "parts": [a, b]}
+NT = lambda a, b: {"k": "numbertrack", "from": a, "to": b}
+attach(L, {
+    "prereq": [
+        N("In this problem we read 1 full ten and 6 ones.", "A full frame is 10. 6 more ones make 16.",
+          ["Point to the full frame: 10.", "Count on: 11 to 16.", "Write 16."], "Frame: “16 is 1 full ten and 6 ones.”",
+          "Build 16 on two ten frames.", "Writing 61. Response: “Write the ten first: 1, then 6.”",
+          stuck="Gate: if 16 is not secure, stay on 16 with cubes before 17.", tools=[TF_(16)]),
+        N("In this problem we check a full ten frame.", "Every space has a counter, so it is 1 full ten.",
+          ["Look at every space.", "No empty space: full.", "Circle Yes."], "Gesture: sweep a hand over the full frame.",
+          "Count the counters 1 to 10 with a finger.", "Circling No (counts 9). Response: “Touch each one.”", tools=[TF_(10)]),
+        N("In this problem we count on from 10.", "After 12 comes 13.", ["Say 10, 11, 12.", "Say the next number.", "Write 13."],
+          "Choral count with a clap on 13.", "Point along a number track 10 to 15.", "Writing 31. Response: “Say it: thir-teen. 1 then 3.”",
+          tools=[NT(10, 20)]),
+    ],
+    "ido": [
+        N("In this problem we see 17 on two ten frames.", "The full frame is 1 ten. The 7 yellow ones make 17. The 1 in 17 is the ten.",
+          ["Point to the full frame: 1 ten.", "Count the yellow ones: 7.", "Say the stem.", "Write 7."],
+          "Frame: “17 is made up of 1 full ten and 7 ones.”", "Use two ten frames and counters.",
+          "Writing 17 in the box. Response: “How many ones in the second frame?”",
+          say="“Is the ten frame full? So how many tens?”", student="“17 is made up of 1 full ten and 7 ones.”", tools=[TF_(17)]),
+        N("In this problem we write 18.", "1 ten and 8 ones is 18. 8 ones and 2 empty spaces make a frame of 10.",
+          ["Full frame: 10.", "Count on: 11 to 18.", "Write 18.", "Count the empty spaces: 2."],
+          "Frame: “18 is 1 ten and 8 ones. There are 2 empty spaces.”", "Point to each empty space and count.",
+          "Writing 108. Response: “The 1 already means 1 ten. Write 1, then 8.”", tools=[TF_(18)]),
+    ],
+    "wedo": [
+        N("In this problem we write a teen number as 10 + ones.", "The full frame is 10. 7 more ones. 10 + 7 = 17.",
+          ["The full frame is 10.", "Count the ones: 7.", "Write 7.", "Write the total: 17."], "Frame: “10 + 7 = 17.”",
+          "Cover the second frame, then uncover it.", "Writing 10 + 7 = 107. Response: “The 1 is the ten. 1, then 7.”",
+          tools=[TF_(17)]),
+        N("In this problem we count beads on a bead string.", "10 red beads is 1 ten. Count on the white beads to 18.",
+          ["10 red beads: 1 ten.", "Count on: 11 to 18.", "Write 18."], "Partner A points, partner B counts on from 10.",
+          "Slide beads on a real bead string.", "Counting all from 1 and losing count. Response: “The red ones are 10. Start at 10.”",
+          tools=[{"k": "rekenrek", "beads": 20, "show": 18}]),
+        N("In this problem we choose the number for the ten frames.", "1 full ten and 9 ones is 19. 1 empty space.",
+          ["Full frame: 10.", "Count the ones: 9.", "Circle 19."], "Forced choice: “Is it 18 or 19?”",
+          "Count the empty spaces: 1 more makes 20.", "Circling 17. Response: “Count the yellow ones again.”", tools=[TF_(19)]),
+        N("In this problem we check Tiny's numbers.", "From 11 to 19 every number comes once. 18 is missing.",
+          ["Read the cards: 11 to 17.", "The next card is 19.", "Write 18."], "Frame: “18 is missing.”",
+          "Put number cards 11 to 19 in order.", "Writing 20. Response: “Count from 17: 17, 18, 19.”", tools=[NT(11, 19)]),
+    ],
+    "youdo": [
+        N("In this problem we write 17.", "1 full ten and 7 ones is 17.", ["Full frame: 10.", "Count on: 11 to 17.", "Write 17."],
+          "Frame: “The number is 17.”", "Touch each yellow counter.", "Writing 71. Response: “Write the ten first.”",
+          tell="“Start at 10. Count on the ones.”", tools=[TF_(17)]),
+        N("In this problem we count empty spaces.", "19 has 9 ones, so 1 space is empty.",
+          ["Look at the second frame.", "Point to the empty space.", "Write 1."], "Frame: “There is 1 empty space.”",
+          "Put a finger on each empty space.", "Writing 9 (the ones). Response: “Count the empty spaces only.”",
+          tell="“Empty means no counter.”", tools=[TF_(19)]),
+        N("In this problem we say 18 as 1 ten and ones.", "18 is 1 full ten and 8 ones.", ["Full frame: 1 ten.", "Count the ones: 8.", "Write 8."],
+          "Frame: “18 is made up of 1 full ten and 8 ones.”", "Use two ten frames and counters.",
+          "Writing 18. Response: “How many ones?”", tell="“Count the yellow ones.”", tools=[TF_(18)]),
+        N("In this problem we write 10 + 9.", "The full frame is 10. 9 more ones. 10 + 9 = 19.",
+          ["Full frame: 10.", "Count the ones: 9.", "Write 9, then 19."], "Frame: “10 + 9 = 19.”",
+          "Cover the full frame and say 10.", "Writing 109. Response: “1 ten and 9 ones. 1, then 9.”",
+          tell="“The first box is the ones. The last box is the total.”", tools=[TF_(19)]),
+        N("In this problem we read 1 ten and 7 ones.", "The rod is 1 ten. 7 cubes are ones. 17.",
+          ["The rod is 10.", "Count the cubes: 7.", "Circle 17."], "Forced choice: “17 or 71?”",
+          "Lay 10 cubes beside the rod.", "Circling 71. Response: “The ten comes first.”",
+          tell="“Look out: 71 and 107 are not right.”", tools=[{"k": "bundles", "tens": 1, "ones": 7}]),
+        N("In this problem we draw 18.", "Fill the first frame: 10. Then 8 ones in the next frame.",
+          ["Fill the first frame: 10 counters.", "Draw 8 in the next frame.", "Check: 2 empty spaces."],
+          "Frame: “18 is 1 full ten and 8 ones.”", "Use real counters first, then draw.",
+          "Drawing 18 in a row. Response: “Fill one ten frame first.”", tell="“Fill the first frame before the second.”", tools=[TF_(18)]),
+        N("In this problem we check Tiny's number.", "Tiny wrote 10 and then 8. The 1 is the ten, so it is 18.",
+          ["Count: 1 ten and 8 ones.", "Circle False.", "Write 18."], "Frame: “False. It shows 18.”",
+          "Write 18 on a place value card: 1 ten, 8 ones.", "Circling True. Response: “Do we write the 10 and then 8?”",
+          tell="“Read Tiny's number. Is it the same as the ten frames?”", reveals="Spots the 108 error. Skip if overloaded.", tools=[TF_(18)]),
+        N("In this problem we find the whole.", "The parts are 10 and 9. The whole is 19.",
+          ["Read the parts: 10 and 9.", "1 ten and 9 ones.", "Write 19."], "Frame: “10 and 9 make 19.”",
+          "Build the parts on two ten frames.", "Writing 109. Response: “1 ten, 9 ones: 19.”",
+          tell="“The whole goes in the top circle.”", reveals="Links the part-whole to the ten frames. Skip if overloaded.",
+          tools=[PW("?", 10, 9)]),
+    ],
+    "exit": [
+        N("In this problem we say 19 as 1 ten and ones.", "19 is 1 full ten and 9 ones.", ["Full frame: 1.", "Ones: 9."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 9 and 1 swapped. Note it for tomorrow.",
+          reveals="1 and 9: reads 19 as 1 ten and 9 ones."),
+        N("In this problem we write the number.", "1 ten and 8 ones is 18.", ["Full frame: 10.", "Count on: 18."],
+          "Read the question aloud.", "Read aloud.", "Writing 108. Note it.", reveals="18: writes the ten first."),
+    ],
+})

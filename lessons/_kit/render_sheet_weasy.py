@@ -396,8 +396,9 @@ def _final_html(M, pages, level, t, heights, sizes=None):
         def setsize(m):
             k = m.group(2)
             if k not in sizes: return m.group(0)
-            w, h = sizes[k]
+            w, h, alone = sizes[k]
             st = f'max-height:none !important;max-width:none !important;width:{w:.3f}px;height:{h:.3f}px;'
+            if alone: st += 'margin-left:auto !important;margin-right:auto !important;'   # one picture: centred in its box
             tag = m.group(0)
             if re.search(r'\sstyle="', tag): return re.sub(r'\sstyle="', f' style="{st}', tag, count=1)
             return tag.replace(f'data-wp="{k}"', f'data-wp="{k}" style="{st}"', 1)
@@ -443,7 +444,7 @@ def _picture_sizes(doc):
                         vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
                         nat = vb[3] if len(vb) == 4 else None
                 if nat: h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
-                sizes[k] = (h * ar, h)
+                sizes[k] = (h * ar, h, len(kids) == 1)
     return sizes
 
 
@@ -548,6 +549,7 @@ def _save_html(html, pdf_path):
     and the A4 @page rules stay, so Print -> Save as PDF gives the same pages."""
     import base64, shutil
     d = os.path.dirname(os.path.abspath(pdf_path))
+    if not os.path.isdir(d): return                  # check_layout lays sheets out without a folder to write to
     def font(m):
         path = unquote(urlparse(m.group(1)).path) if m.group(1).startswith('file:') else m.group(1)
         if path not in _FONT_URI:

@@ -3,7 +3,9 @@ Sources: WRM Y4 Spring Block 3 (Fractions) Step 3 teaching slides, worksheet, an
 (Curriculum Hub). Pictures are redrawn: mixed numbers as whole bars plus a part-shaded bar, part-whole models with
 mixed numbers, and missing-number sentences. Mixed numbers are split into a whole number and a fraction, and in other
 ways (3 2/5 = 1 + 2 2/5). No improper fractions, no comparing (W09)."""
-from lessons import SBOX, BOX, choices, lines, _gd
+from lessons import SBOX, BOX, choices, lines
+from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish
+from lessons import coins_svg
 from defs._w07_g3 import track, xeq, row, col, lab, M
 from defs._g3_fractions import pwf, mixbar
 from defs._g4_fractions import barsm
@@ -11,6 +13,7 @@ from defs._g4_fractions import barsm
 MX = lambda fs=30: xeq([("m", None, None, None)], fs=fs, write=True)
 PW = lambda whole, parts, r=48: pwf(whole, parts, r=r, fs=24, gap=30)
 Q = lambda *items: xeq(list(items), fs=30)
+PWB = lambda whole, parts, r=66: pwf(whole, parts, r=r, fs=32, gap=34)     # bigger, for 2 or 3 models in one cell
 
 L = dict(
     id="G3_Partition_a_mixed_number", warm_h=30, check_h=48,
@@ -49,7 +52,7 @@ L = dict(
              notes="SAY: 'Each bar is 1 whole.' Count the full bars: 1, 2. 'The last bar is split into 5 equal parts. 3 are shaded: 3/5.' 'So 2 wholes and 3/5: 2 3/5.' Write it."),
         dict(prompt="Partition the mixed number into a whole number and a fraction.", svg=PW(M(3, 1, 4), [None, None]), a="3 and 1/4: 3 1/4 = 3 + 1/4",
              notes="THINK ALOUD: 'The big number is the whole number part: 3. The fraction is 1/4.' Write 3 and 1/4 in the parts. SAY: '3 1/4 is 3 wholes and 1/4.' Write 3 1/4 = 3 + 1/4."),
-        dict(prompt="Partition 4 2/5 in two ways.", svg=row(PW(M(4, 2, 5), ["4", None]), PW(M(4, 2, 5), ["3", None]), gap=50),
+        dict(prompt="Partition 4 2/5 in two ways.", svg=row(PWB(M(4, 2, 5), ["4", None]), PWB(M(4, 2, 5), ["3", None]), gap=60),
              a="4 + 2/5 and 3 + 1 2/5",
              notes="First way: 4 and 2/5. SAY: 'Now I take only 3 of the wholes. 1 whole is left with the 2/5: 1 2/5.' Show it on bars: cover 3 bars. '4 2/5 = 3 + 1 2/5.'"),
     ],
@@ -66,24 +69,24 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="What mixed number is shown?", svg=mixbar(6, 3, 1, w=300, h=36), work=MX(), a="3 1/6"),
-        dict(stars=1, prompt="Complete the part-whole models.", svg=row(PW(M(3, 1, 2), ["3", None]), PW(M(1, 7, 9), [None, (7, 9)]), gap=50),
+        dict(stars=1, prompt="Complete the part-whole models.", svg=row(PWB(M(3, 1, 2), ["3", None]), PWB(M(1, 7, 9), [None, (7, 9)]), gap=60),
              a="1/2 and 1"),
         dict(stars=1, prompt="Complete.", svg=col(Q(M(7, 1, 5), "=", "box", "+", (1, 5)), Q("8", "+", (None, None), "=", M(8, 2, 9)), gap=12),
              a="7 and 2/9"),
         dict(stars=2, prompt="Complete the part-whole model.", svg=PW(M(5, 7, 9), ["3", None]), a="2 7/9"),
         dict(stars=2, prompt="Complete.", svg=col(Q(M(4, 3, 4), "=", "3", "+", ("m", None, None, None)), Q("2", "+", ("m", None, None, None), "=", M(5, 1, 3)), gap=12),
              a="1 3/4 and 3 1/3"),
-        dict(stars=2, prompt="Complete.", svg=col(Q(M(3, 1, 8), "+", (None, None), "=", M(3, 5, 8)), Q(("m", None, None, None), "+", (2, 8), "=", M(3, 5, 8)), gap=12),
-             a="4/8 and 3 3/8"),
+        dict(stars=2, prompt="Circle all the ways to make 3 5/8.", work=choices(["3 + 5/8", "2 + 1 5/8", "1 + 3 5/8", "3 1/8 + 4/8"]),
+             a="3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8 (1 + 3 5/8 is 4 5/8)"),
         dict(stars=3, prompt="Jack and Sam partition 6 4/7. Who is right?",
-             svg=row(lab(PW(M(6, 4, 7), ["6", (4, 7)]), "Jack"), lab(PW(M(6, 4, 7), ["2", M(4, 4, 7)]), "Sam"), gap=50),
+             svg=row(lab(PWB(M(6, 4, 7), ["6", (4, 7)]), "Jack"), lab(PWB(M(6, 4, 7), ["2", M(4, 4, 7)]), "Sam"), gap=60),
              work=choices(["Jack", "Sam", "Both"]), a="Both. 6 + 4/7 = 6 4/7 and 2 + 4 4/7 = 6 4/7."),
-        dict(stars=3, prompt="Partition 2 5/8 in three different ways.", svg=col(row(PW(M(2, 5, 8), [None, None], r=52), PW(M(2, 5, 8), [None, None], r=52), gap=50), PW(M(2, 5, 8), [None, None], r=52), gap=16),
+        dict(stars=3, prompt="Partition 2 5/8 in three different ways.", svg=row(PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), PWB(M(2, 5, 8), [None, None], r=60), gap=40),
              a="For example: 2 + 5/8, 1 + 1 5/8, 2 1/8 + 4/8 (or 1 2/8 + 1 3/8)."),
     ],
     exit=[
         dict(wide=True, prompt="Partition 4 2/3 into a whole number and a fraction.", svg=PW(M(4, 2, 3), [None, None]), work="", a="4 and 2/3"),
-        dict(wide=True, prompt="2 4/5 = 1 + ___", svg=Q(M(2, 4, 5), "=", "1", "+", ("m", None, None, None)), work="", a="1 4/5"),
+        dict(wide=True, prompt="Complete.", svg=Q(M(2, 4, 5), "=", "1", "+", ("m", None, None, None)), work="", a="1 4/5"),
     ],
 )
 
@@ -193,3 +196,61 @@ for p, g in zip(L["exit"], [
     _gd(point="Split the wholes.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Writing 4/5 or 1. Note it for tomorrow.", reveals="Knows the rest of the wholes stay with the fraction."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb24 (24 Nov): spaced 4-box warm-up (Qatari money), student line, intro / steps / tools,
+# the test's "circle all" format, teacher wording with fractions in words ----------
+MF = lambda w, n, d: {"k": "mixedfrac", "whole": w, "num": n, "den": d}
+FB = lambda w, n, d: {"k": "fractionbar", "den": d, "shaded": w * d + n, "bars": w + (1 if n else 0)}
+PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
+WARM4 = [
+    wcalc("6 × 8 =", "48", "Multiplication facts", "fluency"),
+    Wm(wq("Count the money.", coins_svg([100, 50, 25, 10], grade="Grade 3"), "QR {B}"), "QR 1.85",
+       "Count the money: QR 1, 0.50, 0.25, 0.10. QR ___", "Money", "last term"),
+    Wm(wq("Count on in fifths.", track([(1, 5), (2, 5), None, (4, 5)], fs=24, ch=76, minw=84), None), "3/5",
+       "Count on in fifths: 1/5, 2/5, ___, 4/5", "Fractions", "last week"),
+    wcalc("36 ÷ 4 =", "9", "Division facts", "last month"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we split 52 into tens and ones.", steps=["52 is 50 and 2.", "50 is one part.", "Write 2 in the empty part."], tools=[PWT(52, [50, "?"])]),
+        dict(intro="In this problem we count on in thirds past 1.", steps=["Say 2 thirds, 1.", "Count 1 more third.", "Write 1 and 1 third."], tools=[{"k": "numberline", "from": 0, "to": 2, "den": 3}]),
+        dict(intro="In this problem we name the shaded fraction.", steps=["Count all the equal parts: 5.", "Count the shaded parts: 3.", "Write 3 over 5."], tools=[{"k": "fractionbar", "den": 5, "shaded": 3}]),
+    ],
+    "ido": [
+        dict(intro="In this problem we read a mixed number from bars.", steps=["Count the full bars: 2 wholes.", "The last bar: 3 of 5 parts.", "Write 2 and 3 fifths."], tools=[FB(2, 3, 5), MF(2, 3, 5)],
+             point="Each full bar is 1 whole, so we count wholes first; the part-shaded bar is the fraction part. 2 and 3 fifths means 2 + 3 fifths."),
+        dict(intro="In this problem we split 3 and 1 quarter.", steps=["The whole number part is 3.", "The fraction part is 1 quarter.", "Write 3 and 1 quarter in the parts."], tools=[PWT("3 1/4", [3, "1/4"]), FB(3, 1, 4)]),
+        dict(intro="In this problem we split 4 and 2 fifths in two ways.", steps=["First way: 4 and 2 fifths.", "Second way: take only 3 wholes.", "1 whole and 2 fifths are left: 1 and 2 fifths."], tools=[FB(4, 2, 5)],
+             point="The amount does not change: we only move where the wholes go. 3 + 1 and 2 fifths is still 4 and 2 fifths."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we read 1 mixed number from bars.", steps=["Count the full bars: 1.", "The last bar: 5 of 6 parts.", "Write 1 and 5 sixths."], tools=[FB(1, 5, 6), MF(1, 5, 6)]),
+        dict(intro="In this problem we split 5 and 6 sevenths.", steps=["Whole number part: 5.", "Fraction part: 6 sevenths.", "Write them in the parts."], tools=[PWT("5 6/7", [5, "6/7"])]),
+        dict(intro="In this problem we find the missing part.", steps=["6 and 5 eighths = 6 + ?: the fraction is missing.", "4 + ? = 4 and 1 third: the fraction is missing.", "Write 5 eighths and 1 third."], tools=[MF(6, 5, 8), MF(4, 1, 3)]),
+        dict(intro="In this problem we take 1 whole from 3 and 2 fifths.", steps=["The whole is 3 and 2 fifths.", "One part is 1.", "2 wholes and 2 fifths are left."], tools=[PWT("3 2/5", [1, "?"]), FB(3, 2, 5)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we read a mixed number from bars.", tools=[FB(3, 1, 6), MF(3, 1, 6)]),
+        dict(intro="In this problem we complete two part-whole models.", tools=[PWT("3 1/2", [3, "?"]), PWT("1 7/9", ["?", "7/9"])]),
+        dict(intro="In this problem we find the missing whole or fraction.", tools=[MF(7, 1, 5), MF(8, 2, 9)]),
+        dict(intro="In this problem we take 3 wholes from 5 and 7 ninths.", tools=[PWT("5 7/9", [3, "?"]), FB(5, 7, 9)]),
+        dict(intro="In this problem the missing part is a mixed number.", tools=[FB(4, 3, 4), FB(5, 1, 3)]),
+        dict(intro="In this problem we circle all the ways to make 3 and 5 eighths.", tools=[FB(3, 5, 8), MF(3, 5, 8)],
+             point="Add the wholes, then add the eighths. A way is right when it makes 3 wholes and 5 eighths.",
+             steps="1. Look at one choice. 2. Add the whole numbers. 3. Add the eighths. 4. Is it 3 and 5 eighths? Circle it. 5. Check every choice.",
+             tell="“Circle ALL the right ways. There is more than one.”",
+             ell="Frame: “___ + ___ makes 3 and 5 eighths.”", tier2="Fraction bars: 3 whole bars and 5 eighths to move.",
+             watch="Circling 1 + 3 and 5 eighths. Response: “1 + 3 wholes is 4 wholes. Is that 3?”"),
+        dict(intro="In this problem we check Jack's and Sam's partitions.", tools=[FB(6, 4, 7)]),
+        dict(intro="In this problem we partition 2 and 5 eighths in three ways.", tools=[FB(2, 5, 8)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we split 4 and 2 thirds.", steps=["Whole number part: 4.", "Fraction part: 2 thirds.", "Write them in the parts."]),
+        dict(intro="In this problem 1 whole is one part.", steps=["2 and 4 fifths take 1 whole.", "1 whole and 4 fifths are left.", "Write 1 and 4 fifths."]),
+    ],
+}, WARM4, "In this lesson we will partition a mixed number. We split it into a whole number and a fraction, and in other ways.",
+   "Multiplication chart for 6 × 8; play coins; a fraction strip in fifths; 36 counters in 4 groups.",
+   learn=dict(intro="In this part we learn 3 words: partition, whole number part, fraction part.",
+              point="A mixed number is wholes plus a fraction, so we can split it at the wholes in many ways and the amount stays the same."))
+finish(L)

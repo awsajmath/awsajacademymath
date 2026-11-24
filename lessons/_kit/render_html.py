@@ -77,6 +77,43 @@ def frac_html(n, d, whole=None):
     return f'{w}<span class="sfrac"><span class="fn">{n}</span><span class="fd">{d}</span></span>'
 
 
+SVG_FRAC = re.compile(r'<text\b([^>]*)>\s*(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)\s*</text>')
+
+
+def _attr(attrs, name, default=None):
+    m = re.search(r'\b' + name + r'="([^"]*)"', attrs)
+    return m.group(1) if m else default
+
+
+def svg_fracs(svg):
+    """Fraction labels drawn in a picture ("<text>3/4</text>", "<text>1 1/4</text>") become stacked fractions: the
+    numerator above a short bar, the denominator below, centred where the label was. Only a <text> whose whole content
+    is a fraction (or a mixed number) is changed, and only when it has plain numeric x and y."""
+    def one(m):
+        attrs, whole, n, d = m.groups()
+        try:
+            x, y = float(_attr(attrs, 'x')), float(_attr(attrs, 'y'))
+            fs = float(re.sub(r'[^0-9.]', '', _attr(attrs, 'font-size', '16') or '16') or 16)
+        except (TypeError, ValueError):
+            return m.group(0)
+        anchor = _attr(attrs, 'text-anchor', 'start')
+        f2 = fs * .78
+        wfrac = max(len(n), len(d)) * f2 * .6 + f2 * .3
+        wwhole = len(whole) * fs * .6 + fs * .2 if whole else 0
+        total = wwhole + wfrac
+        left = x - total / 2 if anchor == 'middle' else (x - total if anchor == 'end' else x)
+        cx = left + wwhole + wfrac / 2
+        base = re.sub(r'\s(?:x|y|text-anchor|font-size|dominant-baseline)="[^"]*"', '', attrs)
+        out = ''
+        if whole:
+            out += f'<text{base} x="{left + wwhole / 2:.1f}" y="{y:.1f}" font-size="{fs:.1f}" text-anchor="middle">{whole}</text>'
+        out += (f'<text{base} x="{cx:.1f}" y="{y - fs * .38:.1f}" font-size="{f2:.1f}" text-anchor="middle">{n}</text>'
+                f'<line x1="{cx - wfrac / 2 + 1:.1f}" y1="{y - fs * .3:.1f}" x2="{cx + wfrac / 2 - 1:.1f}" y2="{y - fs * .3:.1f}" stroke="currentColor" stroke-width="{max(1.2, fs * .07):.1f}"/>'
+                f'<text{base} x="{cx:.1f}" y="{y + fs * .48:.1f}" font-size="{f2:.1f}" text-anchor="middle">{d}</text>')
+        return out
+    return SVG_FRAC.sub(one, svg)
+
+
 def stack_fracs(html):
     """Every "4/6", "1 1/4" and "¾" in the visible text of html becomes a stacked fraction. Tags, attributes, <svg>,
     <style>, <script>, <template> attributes and URLs are left alone (SVG pictures draw their own fractions)."""
@@ -84,7 +121,9 @@ def stack_fracs(html):
     out, i = [], 0
     skip = re.compile(r"<(svg|style|script)\b.*?</\1>|<[^>]+>|https?://\S+", re.S | re.I)
     for m in skip.finditer(html):
-        out.append(_frac_text(html[i:m.start()])); out.append(m.group(0)); i = m.end()
+        g = m.group(0)
+        if g[:4].lower() == '<svg': g = svg_fracs(g)                  # fraction labels inside pictures: stacked too
+        out.append(_frac_text(html[i:m.start()])); out.append(g); i = m.end()
     out.append(_frac_text(html[i:]))
     return "".join(out)
 
@@ -233,6 +272,7 @@ def slide(sec, inner, notes="", answer=""):
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
+    notes = stack_fracs(H.escape(notes or "", quote=False))          # notes are HTML now: fractions stacked there too
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
 def build(L, youdo=None, extra=None, exits=None):
@@ -340,7 +380,7 @@ TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()
 
 def render(L):
     S = build(L)
-    page = (TEMPLATE.replace("/*FONTS*/", font_faces())
+    page = (TEMPLATE.replace("/*FONTS*/", font_faces() + FRAC_CSS)
             .replace("<!--TITLE-->", esc(L["title"]) + " · " + esc(L["grade"]))
             .replace("<!--SLIDES-->", "\n".join(s["html"] for s in S))
             .replace("/*NOTES*/[]", json.dumps([s["notes"] for s in S]))

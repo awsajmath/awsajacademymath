@@ -1,0 +1,194 @@
+"""Kindergarten · Count by making groups of tens.
+Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 3 teaching slides, worksheet and its Guide D teaching guide.
+Counting in ones is slow and easy to lose. Make groups of ten, count the tens (10, 20, 30), then the ones left over:
+“There are 3 tens and 4 ones. There are 34 in total.” Numbers within 50; no tens and ones digits yet (next
+step). Check that every group really is ten (Sam's group of 9, Tiny's ten frames with 8 and 9). Year build yb40 (24 Nov)."""
+import svg
+from defs._k_w09 import trk
+from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, TF, wq, Wm, nc, calc, mc, tf1, frames, frames_grid,
+                        loops, rows10, pencil_packs, rods, row, balance, group, named)
+
+GT = "{B} tens and {B} ones"
+TOT = "{B} in total"
+
+WARM4 = [
+    Wm(wq("Count the stars.", group("star", 7, s=50, per=4), "{B}"), "7", "Count the stars.", "Counting", "fluency"),
+    Wm(wq("Circle the triangle.", row(["circle", "triangle", "square"], s=80, gap=30)), "the triangle", "Which shape is the triangle?",
+       "Shape", "last term"),
+    Wm(wq("Circle the heavier one.", balance("cup", "book", tip="right", s=80, W=330)), "the book",
+       "Which is heavier: the cup or the book?", "Mass", "last week"),
+    calc("5 − 2 =", "3", "Subtraction", "last month"),
+]
+
+L = dict(
+    id="K_Count_by_making_groups_of_tens", warm_h=30, check_h=48,
+    tools=["bundles", "tenframe", "counters", "hundred"],
+    grade="Kindergarten",
+    title="Count by making groups of tens",
+    ican="I can make groups of ten. I can count the tens and the ones to find how many in total.",
+    ccss="K.NBT.A.1, 1.NBT.A.1",
+    wrm="WRM Year 1 · Spring Block 3 · Step 3",
+    prereq=[
+        dict(q=wq("Count the counters.", tf1(10, cell=44), "{B}"), a="10", slide="Count the counters in the ten frame."),
+        dict(q=wq("Count in 10s.", trk([10, 20, 30, None], cell=64, h=60, fs=30)), a="40", slide="Count in 10s: 10, 20, 30, ___"),
+        dict(q=wq("Count the balls in the loop.", loops("ball", 1, 0, s=34), "{B}"), a="10", slide="How many balls are in the loop?"),
+    ],
+    intro=dict(
+        vocab=[("ten", "a group of 10"), ("ones", "the ones left over"), ("in total", "how many there are")],
+        svg=loops("star", 3, 4, s=30),
+        rule="Make groups of ten. Count the tens: 10, 20, 30. Then count on the ones.",
+        stem="There are ___ tens and ___ ones. There are ___ in total.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Count the groups of ten. Count the ones.", svg=loops("apple", 4, 2, s=30, gpr=2), work=frs(GT, TOT), a="4; 2; 42",
+             notes="4 groups of ten: 10, 20, 30, 40. Then the ones: 41, 42. 42 in total."),
+        dict(prompt="Circle groups of ten. Count.", svg=rows10("frog", 23, s=36, per=5), work=fr(TOT), a="23",
+             notes="Circle each row of 10: 2 groups of ten. 3 more. Count: 10, 20, 21, 22, 23."),
+    ],
+    wedo=[
+        dict(prompt="Each pack has 10 pencils. Count the pencils.", svg=pencil_packs(3, 4, s=1.2), work=fr(TOT), a="34",
+             notes="3 packs of ten: 10, 20, 30. 4 loose pencils: 31, 32, 33, 34."),
+        dict(prompt="Circle groups of ten. Count.", svg=rows10("ball", 41, s=32, per=5), work=fr(TOT), a="41",
+             notes="4 rows of 10: 10, 20, 30, 40. 1 more: 41."),
+        dict(prompt="Kim has packs. Max has loose pencils. Who has more?",
+             svg=named([pencil_packs(2, 4, s=1.0), pencil_packs(0, 24, s=0.8)], ["Kim", "Max"], gap=50),
+             work=mc(["Kim", "Max", "the same"]), a="c) the same",
+             notes="Kim: 2 tens and 4 more, 24. Max: count 24 loose pencils. Same number, a different look."),
+        dict(prompt="Sam says: “2 groups of ten and 4 more. That is 24.” Circle True or False.",
+             svg=loops("sweet", 2, 4, s=30, sizes=[10, 9], gpr=2), work=TF + fr(TOT), a="False. 23 in total.",
+             notes="Count the second group: only 9. So 1 group of ten, 9 more and 4 more: 23."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the groups of ten.", svg=loops("star", 2, 5, s=30, gpr=2), work=fr("{B} tens"), a="2"),
+        dict(stars=1, prompt="Count the groups of ten. Write the total.", svg=loops("apple", 3, 0, s=30, gpr=2), work=fr(TOT), a="30"),
+        dict(stars=1, prompt="Each pack has 10 pencils. Count the pencils.", svg=pencil_packs(4, 3, s=1.1), work=fr(TOT), a="43"),
+        dict(stars=2, prompt="Circle groups of ten. Count.", svg=rows10("frog", 32, s=34, per=5), work=fr(TOT), a="32"),
+        dict(stars=2, prompt="Circle groups of ten. Circle the number.", svg=rows10("ball", 27, s=34, per=5), work=mc(["207", "27", "72"]),
+             a="b) 27"),
+        dict(stars=2, prompt="Each rod is 10 cubes. Count the cubes.", svg=rods(3, 5, s=22), work=fr(TOT), a="35"),
+        dict(stars=3, prompt="Count the counters.", svg=frames_grid([10, 10, 10, 6], cell=34), work=fr(TOT), a="36"),
+        dict(stars=3, prompt="Circle the number for 4 groups of ten and 5 more.", work=mc(["405", "45", "54"]), a="b) 45"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle groups of ten. Count.", svg=rows10("crayon", 34, s=34), work=frs(GT, TOT), a="3; 4; 34"),
+        dict(wide=True, prompt="Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.", svg=frames([8, 9, 4], cell=40),
+             work=TF + fr(TOT), a="False. 21 in total."),
+    ],
+)
+L["student_intro"] = "In this lesson we will count big groups. We make groups of ten. Then we count the tens and the ones."
+finish_warm(L, WARM4, "Touch each star once; trace each shape with a finger; point to the side that is down; take 2 cubes away from 5.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 3 · Step 3 · Count by making groups of tens"
+L["guide_url"] = "https://drive.google.com/file/d/1fnbF_GNOiMnMMjDBEfikVzQu_46oAaAm/view"
+L["guide"] = guide(
+    one="Grouping into tens is faster and safer than counting in ones: “There are ___ tens and ___ ones. There are ___ in total.”",
+    dnm="a group of ten counts as 10, not 1. Count the tens (10, 20, 30), then count on the ones.",
+    model="Real objects bundled into groups of ten (straws with a band, cube rods, full ten frames), loose ones beside them.",
+    avoid="Writing the number before the groups are made. Tens and ones digits (next step).",
+    strands=["counting (fluency)", "shape (last term)", "mass (last week)", "subtraction (last month)"],
+    checks=["A full ten frame: 10.", "10, 20, 30, 40.", "A loop of 10 balls: 10."],
+    gate="if a child cannot count out 10 reliably, they cannot build a true ten: count 30 cubes into 3 groups of ten first.",
+    vocab=[("ten", "a group of 10"), ("ones", "the ones left over"), ("in total", "how many there are")],
+    words=["“Is there an easier way to count them?”", "“Count out ten and put them in a group.”",
+           "“How many groups of ten? How many more? So how many in total?”"],
+    routine="See it, touch it, say it, write it.",
+    route=["Count a pile in ones: it is hard to keep track.", "Agree a better way: make groups of ten.",
+           "Count out 10, bundle it: “That is 1 ten.” Repeat.", "Count the tens: 10, 20, 30. Then the ones.",
+           "Say the stem, then write the total. Then circle tens in pictures."],
+    ido_watch=["<b>Says 7 for 3 groups and 4 more:</b> “Each group is ten. Count in tens: 10, 20, 30. Then the ones.”",
+               "<b>Writes 304:</b> “3 tens is 30. The 4 goes in place of the 0: 34.”"],
+    talk="Partner A circles one group of ten and counts it. Partner B checks it is 10. Swap.",
+    wedo_watch=["<b>Agrees with Sam:</b> “Count that group. Is it really ten?”",
+                "<b>Says Kim has more:</b> “Count both. Packed or loose, 24 is 24.”"],
+    stuck="Give a smaller pile. Count and bundle one ten together, then hand over the rest.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep straws, bands and ten frames on the tables.",
+    skip="Protect: make groups of ten, count tens and ones, say the total. Leave Kim and Max and the ★★★ problems until that is secure.",
+    exits=["3, 4, 34: groups into tens and reads the total.", "False, 21: checks each group really is ten."],
+    show="Show Sam's sweets. “Count every group. Is each one really ten?” (No: one has 9. 2 groups of ten is wrong; 23 in total.)",
+    stems="“There are ___ tens and ___ ones.” “There are ___ in total.” “Ten ones make one ten.”",
+    support="Straws and bands, cubes, ten frames and a tens and ones mat on the tables.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: ten, ones, in total.",
+                      point="10 things in a group make 1 ten. We count the tens fast: 10, 20, 30. The ones are the things left over.",
+                      ell="Bundle 10 straws: “1 ten.” Point to loose straws: “ones.” Sweep both hands: “in total.” Students echo.",
+                      student="“There are 3 tens and 4 ones. There are 34 in total.” Rehearse: choral, partner, on your own.",
+                      tier2="Count out 10 straws one by one, put a band on: 1 ten. Do it again. Keep the bundles on a tens and ones mat.")
+
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+TF_ = lambda n: {"k": "tenframe", "count": n}
+HS = {"k": "hundred", "multiples": 10}
+attach(L, {
+    "prereq": [
+        N("In this problem we count a full ten frame.", "A full ten frame is 10.", ["Touch each counter.", "Count to 10.", "Write 10."],
+          "Frame: “There are 10.”", "Count with a finger on each counter.", "Writing 9 (skips one). Response: “Touch each one once.”",
+          stuck="Gate: if counting to 10 is not secure, count out 10 cubes together.", tools=[TF_(10)]),
+        N("In this problem we count in 10s.", "After 30 comes 40.", ["Say 10, 20, 30.", "Say the next ten.", "Write 40."],
+          "Choral count with a clap on each ten.", "Point down the 10s column of a hundred square.", "Writing 31. Response: “Jump a ten.”",
+          tools=[HS]),
+        N("In this problem we count a group in a loop.", "The loop holds 10 balls: 1 group of ten.", ["Touch each ball.", "Count to 10.", "Write 10."],
+          "Frame: “There are 10 in the loop.”", "Put a cube on each ball.", "Writing 1 (one loop). Response: “Count the balls inside.”",
+          tools=[{"k": "counters", "n": 10, "rows": 5}]),
+    ],
+    "ido": [
+        N("In this problem we count groups of ten and ones.", "Each loop is 1 ten, so we count in tens, then count on the ones.",
+          ["Count the loops in tens: 10, 20, 30, 40.", "Count on the ones: 41, 42.", "Write 4, 2 and 42."],
+          "Frame: “There are 4 tens and 2 ones. There are 42 in total.”", "Use 4 bundles of 10 straws and 2 straws.",
+          "Writing 6 (4 + 2). Response: “Each loop is ten. Count in tens.”",
+          say="“How many groups of ten? How many more?”", student="“There are 42 in total.”", tools=[BU(4, 2)]),
+        N("In this problem we make the groups of ten ourselves.", "2 rows of 5 frogs make 10. Circle them: 1 ten.",
+          ["Count 10 frogs. Circle them.", "Do it again.", "Count: 10, 20, 21, 22, 23.", "Write 23."],
+          "Frame: “There are 2 tens and 3 ones.”", "Cover the ones with a hand while you count the tens.",
+          "Circling 9 or 11. Response: “Count that group. Is it really ten?”", tools=[BU(2, 3)]),
+    ],
+    "wedo": [
+        N("In this problem we count packs of ten.", "Each pack is 1 ten. Count the packs in tens, then the loose pencils.",
+          ["Count the packs: 10, 20, 30.", "Count on: 31, 32, 33, 34.", "Write 34."],
+          "Partner A counts the packs, partner B counts on the ones.", "Use real bundles of 10 straws.",
+          "Writing 304. Response: “3 tens is 30. The 4 goes where the 0 is: 34.”", tools=[BU(3, 4)]),
+        N("In this problem we circle 4 groups of ten.", "4 groups of ten and 1 more is 41.",
+          ["Circle 10 balls (2 rows). Do it 4 times.", "Count in tens: 10, 20, 30, 40.", "Count on: 41."], "Frame: “There are 41 in total.”",
+          "Put a finger on each ball as you count a row.", "Writing 14. Response: “Groups of ten first, then the ones.”",
+          tools=[BU(4, 1)]),
+        N("In this problem we compare packs and loose pencils.", "2 packs and 4 is 24. 24 loose pencils is also 24. Same number.",
+          ["Count Kim's: 10, 20, 21 to 24.", "Count Max's: 24.", "Circle the same."], "Frame: “They have the same.”",
+          "Bundle Max's pencils into tens with bands.", "Circling Max (looks like more). Response: “Count both.”",
+          reveals="Sees that the look does not change the number. Skip if overloaded.", tools=[BU(2, 4)]),
+        N("In this problem we check Sam's groups.", "A group of ten must have 10. One group has 9, so it is not a ten.",
+          ["Count each group.", "The second group has 9.", "Circle False.", "Count all: 23."], "Frame: “False. There are 23 in total.”",
+          "Recount each group with cubes.", "Circling True. Response: “Count that group. Is it really ten?”", tools=[{"k": "counters", "n": 23}]),
+    ],
+    "youdo": [
+        N("In this problem we count the groups of ten.", "2 loops are 2 tens. 5 stars are left over: they are ones.",
+          ["Check each loop has 10.", "Count the loops: 2.", "Write 2."], "Frame: “There are 2 tens and 5 ones.”",
+          "Use 2 bundles of 10 and 5 straws.", "Writing 10 and 5. Response: “How many loops?”",
+          tell="“Count the loops first. Then the stars outside.”", tools=[BU(2, 5)]),
+        N("In this problem we count 3 groups of ten.", "3 tens is 30. No ones left over.", ["Count in tens: 10, 20, 30.", "Write 30."],
+          "Frame: “There are 30 in total.”", "Use 3 bundles of 10.", "Writing 3. Response: “Each loop is 10. Count in tens.”",
+          tell="“Count in tens.”", tools=[BU(3)]),
+        N("In this problem we count packs of 10 pencils.", "4 packs is 40. 3 more is 43.", ["Count the packs: 10, 20, 30, 40.", "Count on: 41, 42, 43.", "Write 43."],
+          "Frame: “There are 43 in total.”", "Use 4 bundles and 3 straws.", "Writing 7. Response: “Each pack is ten.”",
+          tell="“Count the packs in tens. Then count on.”", tools=[BU(4, 3)]),
+        N("In this problem we circle groups of ten.", "3 groups of ten and 2 more: 32.", ["Circle 3 groups of 10.", "Count: 10, 20, 30, 31, 32.", "Write 32."],
+          "Frame: “There are 3 tens and 2 ones.”", "Cross off each frog as you count.", "Circling groups of 5. Response: “A group of ten has 10.”",
+          tell="“Count 10 before you circle.”", tools=[BU(3, 2)]),
+        N("In this problem we circle the number.", "2 groups of ten and 7 more is 27.", ["Circle 2 groups of ten.", "Count on the ones: 27.", "Circle 27."],
+          "Forced choice: “27 or 72?”", "Use a tens and ones mat.", "Circling 207. Response: “2 tens is 20. The 7 goes in place of the 0.”",
+          tell="“Look out: 207 and 72 are not right.”", tools=[BU(2, 7)]),
+        N("In this problem each rod is 10 cubes.", "3 rods are 30. 5 cubes more: 35.", ["Count the rods: 10, 20, 30.", "Count on: 31 to 35.", "Write 35."],
+          "Frame: “There are 35 in total.”", "Use real cube rods.", "Writing 8 (3 + 5). Response: “Each rod is ten.”",
+          tell="“A rod is 10 cubes.”", tools=[BU(3, 5)]),
+        N("In this problem we count full ten frames.", "3 full frames are 30. 6 more: 36.", ["Check each frame: full is 10.", "Count: 10, 20, 30.", "Count on: 31 to 36."],
+          "Frame: “There are 36 in total.”", "Use real ten frames and counters.", "Writing 40 (counts the last frame as ten). Response: “Is it full?”",
+          tell="“Check each frame. Is it full?”", reveals="Checks a frame is full before counting it as ten. Skip if overloaded.", tools=[TF_(10)]),
+        N("In this problem there is no picture.", "4 groups of ten is 40. 5 more is 45.", ["Say 10, 20, 30, 40.", "Count on 5: 45.", "Circle 45."],
+          "Frame: “4 groups of ten and 5 more is 45.”", "Build it with 4 bundles and 5 straws.", "Circling 405. Response: “4 tens is 40. The 5 goes in place of the 0.”",
+          tell="“Build it first if you need to.”", reveals="Groups of ten without a picture. Skip if overloaded.", tools=[BU(4, 5)]),
+    ],
+    "exit": [
+        N("In this problem we circle groups of ten.", "3 groups of ten and 4 more: 34.", ["Circle 3 tens.", "Count on the ones."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 304 or 7. Note it.", reveals="3, 4, 34: groups into tens."),
+        N("In this problem we check Tiny's frames.", "The frames hold 8 and 9: not full, so not tens. 8, 9 and 4 is 21.",
+          ["Check each frame.", "Count all: 21."], "Read the question aloud.", "Read aloud.", "Agreeing with Tiny. Note it.",
+          reveals="Checks a group really is ten."),
+    ],
+})

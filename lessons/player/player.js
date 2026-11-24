@@ -133,7 +133,7 @@
     const a = slides[cur].querySelector('.answer');
     const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
     if (a) a.hidden = true;
-    $('notes').textContent = NOTES[cur] || '';
+    $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
     guideWhole = false; redraw(); renderPieces(); renderGuide(); store('pos', cur);
   }

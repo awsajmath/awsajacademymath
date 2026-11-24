@@ -10,7 +10,7 @@ from defs._yb23 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, fr
 from defs.g1_unit_fractions import cube_tower, ring_row
 from defs._k_w09 import trk
 
-FR3 = (frs("{S} equal parts", "{S} parts shaded") + frf("{F} is shaded"))
+FR3 = (frs("{S} equal parts", "{S} parts shaded") + frf("{F}"))
 
 
 def sq4(shaded=(), s=130, write=False):
@@ -36,28 +36,28 @@ L = dict(
     prereq=[
         dict(q=wq("How many equal parts?", rect_parts([1, 1, 1], w=210, h=80), "{B}"), a="3", slide="How many equal parts?"),
         dict(q=wq("How many parts are shaded?", tri4(shaded=(0, 1, 2), s=110), "{B}"), a="3", slide="How many parts are shaded?"),
-        dict(q=wq("What fraction is shaded?", circle_parts([90, 90, 90, 90], shaded=(0,), r=50)) + frf("{F}"), a="1/4", slide="What fraction is shaded?"),
+        dict(q=wq("Are the parts equal? Circle.", rect_parts([1, 2], w=180, h=80)) + yes_no(), a="no", slide="Are the parts equal?"),
     ],
     intro=dict(
         vocab=[("numerator", "the top number: parts shaded"), ("denominator", "the bottom number: equal parts"),
                ("non-unit fraction", "more than 1 part, top number greater than 1")],
         svg=tri4(shaded=(0, 1, 2), s=150),
         rule="Count all the equal parts: that is the bottom number (4). Count the shaded parts: that is the top number (3). 3/4 is shaded.",
-        stem="There are ___ equal parts. ___ parts are shaded. ___/___ is shaded.",
+        stem="There are ___ equal parts. ___ parts are shaded.",
     ),
     ido=[
         dict(prompt="What fraction is shaded?", svg=tri4(shaded=(0, 1, 2), s=160), work=FR3, a="4 equal parts. 3 parts shaded. 3/4 is shaded.",
              notes="Check the parts are equal. Count all of them: 4, the bottom number. Count the shaded parts: 3, the top number. 3/4."),
-        dict(prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1], shaded=(0, 2), w=90, h=200, vertical=False), work=FR3,
+        dict(prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1], shaded=(0, 2), w=120, h=240, vertical=False), work=frf("{F}"),
              a="3 equal parts. 2 parts shaded. 2/3 is shaded.", notes="The shaded parts do not have to touch. Count them: 2. 2/3."),
         dict(prompt="Which is a non-unit fraction? Circle A or B.", svg=labeled([rect_parts([1, 1, 1], (0,), w=200, h=80), rect_parts([1, 1, 1], (0, 1), w=200, h=80)], gap=50),
              work=choices(["A", "B"]), a="B: 2/3. A is 1/3, a unit fraction.",
              notes="A: 1 part shaded, 1/3, a unit fraction. B: 2 parts shaded, 2/3. The top number is more than 1: a non-unit fraction."),
     ],
     wedo=[
-        dict(prompt="What fraction is circled?", svg=ring_row("ball", 3, ring=(0, 1)), work=frs("{S} equal parts", "{S} circled") + frf("{F} is circled"),
+        dict(prompt="What fraction is circled?", svg=ring_row("ball", 3, ring=(0, 1)), work=frf("{F}"),
              a="3 equal parts. 2 circled. 2/3 is circled.", notes="3 balls: 3 equal parts. 2 are circled: 2/3."),
-        dict(prompt="What fraction is shaded?", svg=cube_tower(4, shaded=(0, 1), s=46), work=frf("{F} is shaded"), a="2/4",
+        dict(prompt="What fraction is shaded?", svg=cube_tower(4, shaded=(0, 1), s=46), work=frf("{F}"), a="2/4",
              notes="4 equal cubes. 2 are shaded: 2/4."),
         dict(prompt="Circle the non-unit fractions.", svg=labeled([circle_parts([90, 90, 90, 90], (0, 1), r=52), circle_parts([90, 90, 90, 90], (0,), r=52),
                                                                     rect_parts([1, 1, 1, 1, 1], (0, 1, 2), w=170, h=70)], gap=40),
@@ -66,12 +66,12 @@ L = dict(
              notes="4 equal parts: the bottom number. Shade 3 of them: the top number."),
     ],
     youdo=[
-        dict(stars=1, prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0, 1, 2), w=260, h=80), work=FR3,
+        dict(stars=1, prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0, 1, 2), w=260, h=80), work=frf("{F}"),
              a="5 equal parts. 3 shaded. 3/5"),
-        dict(stars=1, prompt="What fraction is shaded?", svg=circle_parts([120, 120, 120], shaded=(0, 1), r=62), work=frf("{F} is shaded"), a="2/3"),
-        dict(stars=1, prompt="What fraction is shaded?", svg=cube_tower(4, shaded=(0, 1, 2), s=42), work=frf("{F} is shaded"), a="3/4"),
+        dict(stars=1, prompt="What fraction is shaded?", svg=circle_parts([120, 120, 120], shaded=(0, 1), r=62), work=frf("{F}"), a="2/3"),
+        dict(stars=1, prompt="What fraction is shaded?", svg=cube_tower(4, shaded=(0, 1, 2), s=42), work=frf("{F}"), a="3/4"),
         dict(stars=2, prompt="Circle the non-unit fractions.", svg=frac_cards([(1, 2), (3, 4), (2, 3), (1, 5), (4, 5)]), a="3/4, 2/3 and 4/5"),
-        dict(stars=2, prompt="What fraction is circled?", svg=ring_row("apple", 4, ring=(0, 1, 2), s=46, gap=16), work=frf("{F} is circled"), a="3/4"),
+        dict(stars=2, prompt="What fraction is circled?", svg=ring_row("apple", 4, ring=(0, 1, 2), s=46, gap=16), work=frf("{F}"), a="3/4"),
         dict(stars=2, prompt="Shade 2/5 of the bar.", svg=rect_parts([1, 1, 1, 1, 1], w=280, h=80, write=True), a="any 2 of the 5 parts shaded"),
         dict(stars=3, prompt="Tiny says: “3/3 is not a fraction.” Circle True or False.", svg=circle_parts([120, 120, 120], shaded=(0, 1, 2), r=56),
              work=TF, a="False. 3/3 is a fraction: 3 of 3 equal parts, the whole."),
@@ -96,7 +96,7 @@ L["guide"] = guide(
     model="Shapes, bars and cube towers split into equal parts with several parts shaded; side by side with the unit fraction.",
     avoid="Counting only 1 shaded part. Saying 3/3 is not a fraction. Naming a fraction when the parts are not equal.",
     strands=["subtraction (fluency)", "fractions (last week)", "order (last month)", "counting (last term)"],
-    checks=["A bar in 3 equal parts.", "3 parts shaded.", "1/4 is shaded."],
+    checks=["A bar in 3 equal parts.", "3 parts shaded.", "1 big and 1 small part: not equal."],
     gate="if students cannot count equal parts and shaded parts, fold paper strips again (Unit fractions) before writing non-unit fractions.",
     vocab=[("numerator", "the top number: parts shaded"), ("denominator", "the bottom number: equal parts"),
            ("non-unit fraction", "more than 1 part, top number greater than 1")],
@@ -133,9 +133,10 @@ attach(L, {
         N("In this problem we count shaded parts.", "3 of the parts are shaded.", ["Touch each shaded part.", "Count: 1, 2, 3.", "Write 3."],
           "Frame: “3 parts are shaded.”", "Put a counter on each shaded part.", "Writing 4 (all parts). Response: “Only the shaded parts.”",
           tools=[SH("triangle")]),
-        N("In this problem we write a unit fraction.", "4 equal parts, 1 shaded: 1/4.", ["Count all the parts: 4.", "Count the shaded part: 1.", "Write 1 over 4."],
-          "Say “one quarter”.", "Fold a paper circle into 4.", "Writing 4/1. Response: “Shaded on top.”",
-          stuck="Gate: if students cannot write a unit fraction, revisit Unit fractions first.", tools=[FB(4, 1)]),
+        N("In this problem we check if the parts are equal.", "One part is bigger, so the parts are not equal: we cannot name a fraction yet.",
+          ["Look at the 2 parts.", "Same size? No.", "Circle no."], "Frame: “The parts are not equal.”",
+          "Cut the 2 parts out of paper and lay one on the other.", "Circling yes because there are 2 parts. Response: “Same size? Check.”",
+          stuck="Gate: if equal parts is not secure, revisit Unit fractions first.", tools=[SH("rectangle")]),
     ],
     "ido": [
         N("In this problem a triangle has 3 parts shaded.", "4 equal parts and 3 are shaded, so 3/4 is shaded.",

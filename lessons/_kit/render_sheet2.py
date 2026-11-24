@@ -267,6 +267,7 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .warmrow.w4 .cell.hasgrid { display: flex; }
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
 .exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
@@ -476,6 +477,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
+    if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
         band += f * 1.2; rows += 2
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
@@ -580,7 +582,7 @@ def is_multistep(p):
     """A problem that needs room to work (teacher, 24 Nov): flagged multistep=True (or work=True), or a word problem
     with 3 or more numbers, or 2 or more numbers and words such as "find the change", "altogether", "how many more"."""
     if p.get('multistep') is not None: return bool(p['multistep'])
-    if p.get('work') is True: return True
+    if p.get('work') is True or p.get('work_grid'): return True
     if p.get('calc'): return False
     raw = ' '.join(str(p.get(k, '') or '') for k in ('q', 'prompt', 'work'))
     if 'drawbox' in raw or 'gridpad' in raw or 'class="ch"' in raw or 'class="pick"' in raw or 'choices' in raw: return False
@@ -603,7 +605,8 @@ def with_workspace(cell, avail=66):
     filling the cell (the cell keeps its normal width)."""
     m = re.match(r'(<div\b[^>]*class=")([^"]*)("[^>]*>)(.*)</div>$', cell, re.S)
     if not m: return cell
-    if MSTEP_COMPACT:
+    side_ok = _answers(m.group(4), GRADE, avail)[1]           # the answer lines must fit the 40% side, else stack them
+    if MSTEP_COMPACT or not side_ok:
         sq = CALC_SQ.get(GRADE, 8)
         inner = re.sub(r'<div class="gridpad"[^>]*></div>', '', m.group(4)).replace('<div class="gapfill"></div>', '')
         cls = re.sub(r'\s+', ' ', ('hasgrid ' + m.group(2).replace('hasgrid', '').replace(' full', '')).strip())
@@ -644,10 +647,12 @@ def _cell(p, n, cls='', stars=None):
         fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
         if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side:
             return f'<div class="cell {cls} full">{head}<div class="pw">{pic}<div class="pwork">{side}</div></div></div>'
-        side, ok = _answers(rest, GRADE, 96) if 'class="box' in rest else (rest, True)
-        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
-        if 'class="box' in rest and ok and fs and min(fs) >= .7 * F and 'ex' in cls.split():   # exit: keep it in half a page
-            return f'<div class="cell {cls} full">{head}<div class="pw pwr">{pic}<div class="pwork">{side}</div></div></div>'
+        if 'ex' in cls.split() and 'class="box' in rest:       # exit ticket: keep it within half a page (picture beside)
+            for av, pwc in ((96, 'pw pwr'), (108, 'pw pwx')):
+                side, ok = _answers(rest, GRADE, av)
+                fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
+                if ok and fs and min(fs) >= .7 * F:
+                    return f'<div class="cell {cls} full">{head}<div class="{pwc}">{pic}<div class="pwork">{side}</div></div></div>'
         below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
         return f'<div class="cell {cls} full stack">{head}{pic}<div class="pwork">{below}</div></div>'
     cp = calc_parts(p)
@@ -787,6 +792,8 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
     WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
+    if WIDES and FULL_CHK < 0 and any(RH.is_calc(p) for i, p in enumerate(L['prereq']) if i not in WIDES):
+        FULL_CHK = min(WIDES); WIDES = set()          # a calculation never gets a narrow quarter slot: the wide one takes a row
     if WIDES and FULL_CHK < 0 and WIDE_CHK >= 0:   # the other checks must fit a quarter of the row, else the wide one gets a row of its own
         if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
                                      for i, p in enumerate(L['prereq']) if i not in WIDES):
@@ -957,7 +964,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
-            long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
+            _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
+            sumfirst = bool(re.search(r'\s=\s*$', _nobox)) and nb == 1 and u.strip().rstrip('.?! ').endswith('</span>')
+            long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
                 # an amount never breaks ("QR 1.35")
@@ -1076,7 +1085,11 @@ def _needs_full(cell, grade=None):
     PK4 to Grade 3: number tracks and number charts (counting to 100 or 120) always get the whole width."""
     if grade in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', cell, re.S)): return True
     for m in re.finditer(r'<svg\b[^>]*viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"[^>]*style="min-height:([0-9.]+)mm"', cell):
-        if float(m.group(3)) * float(m.group(1)) / float(m.group(2)) > 84: return True
+        if float(m.group(3)) * float(m.group(1)) / float(m.group(2)) > 84:
+            # only when its write-in cells would print under the number space at half width (a part-whole model at
+            # 84 mm is still fine): pictures grow later into the room they get
+            svg = cell[m.start():cell.find('</svg>', m.start()) + 6]
+            if _half_too_small(svg, grade or GRADE, 84): return True
     return False
 
 def _pull(q):

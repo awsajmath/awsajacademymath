@@ -12,11 +12,16 @@ from lessons import BOX, SBOX  # noqa: F401
 from defs._yb23 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, pick, choices, TF, wq, Wm, nc, W,  # noqa: F401
                         labeled, towers, cbar, plates, rect_parts, circle_parts, square_grid, tri4, frac_cards, cards,
                         F, INK, RED, YEL, GRN, BLU, SHADE, FBOX, frf, tf2, tf_row, group, domino, hands, two_rows)
-from defs._yb18 import dice, slots  # noqa: F401
-from defs._cc_b3 import icon as _icon, dial, jug  # noqa: F401
+from defs._yb18 import dice, slots, calc  # noqa: F401
+from defs._cc_b3 import icon as _icon, jug as _jug
 from defs._cc_b1 import obj
 
 WATER = "#8cc8f0"
+
+
+def jug(*a, **k):
+    """a measuring jug (defs._cc_b3.jug) marked as a plain picture (no write-in cells)."""
+    return nc(_jug(*a, **k))
 ICONS = set("apple clip melon book rice cup bucket bottle spoon pencil bag eraser tank dropper car chair pool can".split())
 
 
@@ -493,3 +498,25 @@ def loose(n, kind="counter", s=40, per=6, gap=10):
               if kind == "counter" else thing(kind, x, y + s * 0.48, s))
     rows = (n + per - 1) // per
     return nc(svg._svg(12 + min(n, per) * (s + gap) - gap, 12 + rows * (s + gap) - gap, b))
+
+
+def lettered_v(items, fs=40, gap=22, lw=60):
+    """pictures one under another, a big letter (A, B, C) to the left of each (to circle)."""
+    sizes = [_size(p) for p in items]
+    Wd = max(w for w, _ in sizes)
+    b, y = "", 4
+    for i, (p, (w, h)) in enumerate(zip(items, sizes)):
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', p.strip())
+        b += f'<g transform="translate({lw:.1f},{y:.1f})">{inner}</g>'
+        b += T(lw / 2 - 4, y + h / 2 + fs * 0.36, chr(65 + i), fs)
+        y += h + gap
+    return nc(svg._svg(lw + Wd + 6, y - gap + 4, b))
+
+
+def teen_v(n, cell=34, gap=14):
+    """a teen number on two ten frames, one under the other (full frame on top)."""
+    return nc(svg.stack(tf1(10, cell), tf1(n - 10, cell, col=YEL), gap=gap))
+
+
+def bignum(t, fs=72):
+    return nc(svg._svg(round(fs * 0.62 * len(str(t)) + 20), round(fs * 1.1), T(round(fs * 0.62 * len(str(t)) + 20) / 2, fs * 0.9, t, fs)))
