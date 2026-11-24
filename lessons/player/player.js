@@ -991,7 +991,13 @@
       (v.tr ? `<i class="kwtr">${esc(v.tr)}</i>` : '') + (v.m ? `<span class="kwm">${esc(v.m)}</span>` : '') + '</li>').join('') + '</ul></div>';
     return h ? `<div class="glesson">${h}</div>` : '';
   }
-  const withIntro = (html, intro) => intro && !STU_RE.test(html.replace(/<[^>]+>/g, ' ')) ? `<h4>Introduce</h4><p>${intro}</p>` + html : html;
+  // a problem's student-facing line (L.guideIntros per slide, guideProblems[q].intro) goes first when its note lacks one
+  const GI = L.guideIntros || [];
+  const withIntro = (html, intro) => {
+    if (!intro || /<h4>\s*Introduce/i.test(html)) return html;
+    const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), it = String(intro).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    return plain.includes(it) ? html : `<h4>Introduce</h4><p>${intro}</p>` + html;
+  };
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -1011,7 +1017,7 @@
       $('guideTitle').textContent = 'Guide D · Student sheet';
       html = lessonCard() + (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
     } else {
-      const sec = secOf(cur), mine = GS[cur] || '';
+      const sec = secOf(cur), mine = withIntro(GS[cur] || '', GI[cur]);
       $('guideTitle').textContent = 'Guide D · ' + (sec === 'Title' ? 'Lesson snapshot' : sec + ' · slide ' + (cur + 1));
       if (sec === 'Title' || sec === 'Learn') html += lessonCard();
       if (mine) html += `<div class="gthis"><div class="gph">This problem</div>${mine}</div>`;

@@ -452,15 +452,33 @@ def page_cap(L):
     return PAGE_CAP.get(L.get('grade'), 5)
 
 
-ONE_EXIT = {'Kindergarten', 'Grade 1', 'Grade 2'}  # Teacher: the main sheet's exit ticket shows only the first problem
-
-
 def move_order(youdo, grade=None):
     """The You Do problems that may go to the Extra Practice sheet, in the order they move: from the end, but the
-    first ★, the first ★★ and the first ★★★ always stay on the main sheet (PK4: only the first ★ and ★★ stay)."""
+    first ★, the first ★★ and the first ★★★ always stay on the main sheet (PK4: only the first ★ and ★★ stay).
+    Kindergarten (Tim, 24 Nov, Q5): every ★★★ problem moves first (from the end), then the rest as above."""
     stars = [p.get('stars', 1) for p in youdo]
+    if grade == 'Kindergarten':
+        three = [i for i in reversed(range(len(youdo))) if stars[i] >= 3]
+        keep = {stars.index(s) for s in set(stars) if s < 3}
+        return three + [i for i in reversed(range(len(youdo))) if i not in keep and i not in three]
     keep = {stars.index(s) for s in set(stars) if grade != 'PK4' or s < 3}
     return [i for i in reversed(range(len(youdo))) if i not in keep]
+
+
+def exit_plan(L, fc, cache):
+    """Tim, 24 Nov, Q6 (all grades): an exit ticket that fits in half a page stays as it is; otherwise it is made a
+    little smaller; if it is still too tall, only the first exit problem stays (the others go to Extra Practice).
+    Returns (exit indexes kept on the sheet, small)."""
+    nx = len(L['exit'])
+    allx = list(range(nx))
+    if nx == 0: return allx, False
+    for exits, small in ((allx, False), (allx, True), ([0], False), ([0], True)):
+        if exits == [0] and nx == 1: continue
+        M = Measure(*_parts(L, exits=exits, exit_small=small), fc, cache)
+        if M.exit is None: return exits, small
+        M.run([(0, '', [M.exit])], cap=True)
+        if M.h(0, '', M.exit) <= M.cap / 2 + 1: return exits, small
+    return [0], True
 
 
 def extra_path_for(pdf_path):
@@ -490,29 +508,35 @@ def build_pdf(L, pdf_path, extra_path=None):
     fc = FontConfiguration(); cache = {}
     cap = page_cap(L); n = len(L['youdo']); order = move_order(L['youdo'], L.get('grade'))
     nw, nx = len(L['wedo']), len(L['exit'])
-    exits = [0] if L.get('grade') in ONE_EXIT and nx else list(range(nx))
+    exits, small = exit_plan(L, fc, cache)
     if extra_path is None: extra_path = extra_path_for(pdf_path)
     best = None
-    # You Do problems move first (one at a time); only if the sheet is still over its cap does the last We Do move too
-    for wd in (False, True):
+    # You Do problems move first (one at a time); only if the sheet is still over its cap does the last We Do move too.
+    # Kindergarten (Q5): the ★★★ You Do problems, then the last We Do, then more You Do.
+    plans = [(False, r) for r in range(len(order) + 1)]
+    if L.get('grade') == 'Kindergarten':
+        n3 = sum(1 for p in L['youdo'] if p.get('stars', 1) >= 3)
+        plans = [(False, r) for r in range(n3 + 1)] + [(True, r) for r in range(n3, len(order) + 1)]
+    else:
+        plans += [(True, r) for r in range(len(order) + 1)]
+    for wd, r in plans:
         if wd and (best[0][0] == 0 or nw < 2 or 'wedo' in L.get('sheet_skip', ())): break
         wedo = list(range(nw - 1 if wd else nw))
-        for r in range(len(order) + 1):
-            keep = [i for i in range(n) if i not in order[:r]]
-            M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits), fc, cache)
-            level, t, pages, over0 = _plan(M, min(4, cap))
-            alone = M.exit is not None and len(pages[-1]) < 2
-            ok = not over0 and len(pages) <= cap and not alone
-            score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, wd, r)
-            if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages)
-            if ok: break
+        keep = [i for i in range(n) if i not in order[:r]]
+        M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small), fc, cache)
+        level, t, pages, over0 = _plan(M, min(4, cap))
+        alone = M.exit is not None and len(pages[-1]) < 2
+        ok = not over0 and len(pages) <= cap and not alone
+        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, wd, r)
+        if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages)
+        if ok: break
     _, keep, wedo, M, level, t, pages = best
     ok = best[0][0] == 0
     rep = _print(M, level, t, pages, fc, pdf_path)
     # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
     moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
              [['exit', i] for i in range(nx) if i not in exits])
-    rep.update(cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, extra=moved, extraPages=0, extraPdf=None)
+    rep.update(cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
     if moved:
         E = Measure(*_parts(L, extra=moved), fc)
         elevel, et, epages, eover = _plan(E)

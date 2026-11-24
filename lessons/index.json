@@ -476,7 +476,8 @@
    "title": "Solve one-step word problems using bar models",
    "path": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
    "sheet": "lessons/g2-solve-one-step-word-problems-using-bar-models/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-solve-one-step-word-problems-using-bar-models/extra.pdf",
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.OA.A.1"
   },

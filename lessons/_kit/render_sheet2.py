@@ -274,7 +274,7 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
-.box { height: calc(var(--ah) * var(--k)); }
+.box, .box.sm { height: calc(var(--ah) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
 .exitblk.exsm { --k: .88; }
@@ -745,12 +745,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
             html = re.sub(r'style="width:([0-9.]+)em"', lambda b: f'style="width:{float(b.group(1)) * sc:.2f}em;height:{1.35 * sc:.2f}em"', html)
-        hmin = .76 * H_                                                # Teacher: page-1 boxes no smaller than they need to be
+        hmin = H_                                                      # Tim, Q4: every box at least the grade's box height
         def box(b):
             w, h = float(b.group(1)), float(b.group(2)) if b.group(2) else 1.3
             if kind != 'big' and not b.group(2):
-                if not floor: return b.group(0)
-                hh = f'max(calc(var(--bh) * 1.25 * var(--k)), {hmin:.1f}mm)'   # page 1 frames: no box under the floor
+                hh = f'max(calc(var(--bh) * 1.25 * var(--k)), {hmin:.1f}mm)'   # frames: no box under the grade's height
                 return f'style="width:min(max({w:.2f}em, {hmin:.1f}mm), calc(2.1 * {hh}));height:{hh}"'
             hh = f'max({h:.2f}em, {hmin:.1f}mm)'
             return f'style="width:min({w:.2f}em, calc(2.1 * {hh}));height:{hh}"'
