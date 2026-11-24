@@ -1,7 +1,7 @@
 """G3 · Fractions on a number line.
 Sources: WRM Y3 Spring Block 3 (Fractions) Step 7 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn: number lines from 0 to 1 with 0 and 1 marked clearly and exact equal
-intervals, boxes over the intervals, blank lines with faint guide dots to draw equal parts, a line with unequal
+intervals, boxes over the intervals, blank lines with grey guide dots to draw equal parts, a line with unequal
 intervals (non-example), and lines to match. Students count the intervals (spaces), not the marks. 0 to 1 only."""
 from lessons import SBOX, BOX, choices, lines, _gd
 from defs._w07_g3 import iline, rparts, xeq, row, col, lab, says_t
@@ -19,17 +19,17 @@ L = dict(
     ican="I can split a number line from 0 to 1 into equal intervals and name each interval as a fraction.",
     ccss="3.NF.A.2",
     wrm="WRM Year 3 · Spring Block 3 · Step 7",
-    warm_domains=["Place value", "Add and subtract", "Times", "Length"],
+    warm_domains=["Place value", "Add and subtract", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'6 hundreds, 3 tens, 0 ones.<p class="big">{SBOX}</p>', a="630", slide="6 hundreds, 3 tens, 0 ones = ___"),
+        dict(low=dict(q=f'Which is greater?{choices([389, 398])}', a="398", slide="Which is greater: 389 or 398?"),
              high=dict(q=f'What is 100 less than 1,000?<p class="big">{SBOX}</p>', a="900", slide="What is 100 less than 1,000?")),
         dict(low=dict(q=f'<p class="big">47 + 47 = {SBOX}</p>', a="94", slide="47 + 47 = ___"),
              high=dict(q=f'<p class="big">621 − 385 = {SBOX}</p>', a="236", slide="621 − 385 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 5 = {SBOX}</p>', a="45", slide="9 × 5 = ___"),
+        dict(low=dict(q=f'Count in 4s: 12, 16, 20, ___<p class="big">{SBOX}</p>', a="24", slide="Count in 4s: 12, 16, 20, ___"),
              high=dict(q=f'<p class="big">9 × 9 = {SBOX}</p>', a="81", slide="9 × 9 = ___")),
-        dict(low=dict(q=f'A crayon is 9 cm. A pen is 15 cm. How much longer is the pen?<p class="big">{SBOX} cm</p>', a="6 cm",
-                      slide="A crayon is 9 cm. A pen is 15 cm. How much longer is the pen?"),
-             high=dict(q=f'1 m take away 45 cm.<p class="big">{SBOX} cm</p>', a="55 cm", slide="1 m − 45 cm = ___ cm")),
+        dict(low=dict(q=f'What shape is each face of a cube?{choices(["square", "triangle", "circle"])}', a="square",
+                      slide="What shape is each face of a cube: square, triangle or circle?"),
+             high=dict(q=f'How many corners does a cube have?<p class="big">{SBOX}</p>', a="8", slide="How many corners does a cube have?")),
     ],
     prereq=[
         dict(q=f'How many equal parts? {barsm(5, 0, n=1, w=260, h=44)}<p class="big">{SBOX}</p>', a="5", slide="How many equal parts are in the bar?"),
@@ -83,7 +83,9 @@ L = dict(
              work=f'<p class="frame">I drew {BOX} marks.</p>', a="5 marks (every 2nd dot)."),
         dict(stars=2, prompt="How many marks do you draw between 0 and 1?", svg="",
              work=f'<p class="frame">8 equal intervals: {BOX} marks</p><p class="frame">10 equal intervals: {BOX} marks</p>', a="7 marks and 9 marks"),
-        dict(stars=3, prompt="Put a dot on 1/4 and on 3/4.", svg=iline(4, w=520, fs=26, write=True), a="Dots on the 1st and 3rd marks after 0."),
+        dict(stars=3, prompt="Ali's line shows quarters. Ali wants eighths. Draw a mark in the middle of each interval.", svg=iline(4, w=520, fs=26, guides=8, write=True),
+             work=f'<p class="frame">I drew {BOX} more marks.</p>' + xeq(["Each interval is now", (None, None)], fs=26, write=True),
+             a="4 more marks (one in the middle of each quarter). Now there are 8 equal intervals: each is 1/8."),
         dict(stars=3, prompt="Which line is the odd one out? Why?",
              svg=col(lab(iline(4, w=360, fs=20), "A", fs=20), lab(iline(4, w=520, fs=20), "B", fs=20), lab(iline(5, w=460, fs=20), "C", fs=20), gap=6),
              work=choices(["A", "B", "C"]) + f'<p class="frame">because</p>{lines(1)}', a="C. It shows fifths (5 intervals). A and B show quarters, even though they are different lengths."),
@@ -102,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the denominator is the number of intervals (spaces). There is 1 more interval than marks between 0 and 1. Intervals must be equal.</div>
 <h4>Key model</h4><p>A number line from 0 to 1 with 0 and 1 marked clearly. Hop a finger along each interval.</p>
 <h4>Avoid</h4><p>Lines past 1 (next lesson) and comparing. Do not count the marks to find the denominator.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count equal parts: 5.</li><li>Equal intervals: A.</li><li>Name 1/3.</li></ul>
 <div class="dnm"><b>Gate:</b> if students choose B, fold a paper strip into equal parts and lay it along a line before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = a line with numbers in order</li><li><b>interval</b> = the space between two marks</li><li><b>equal intervals</b> = spaces that are all the same size</li></ul>
@@ -120,7 +122,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” “I drew ___ marks.”</p><h4>Support</h4><p>Paper strips to fold, rulers, number lines from 0 to 1.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a ruler for the length row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a cube to hold for the shapes row.")
 L["learn_guide"] = _gd(point="Count the intervals, not the marks. n equal intervals: each is 1/n.",
                        ell="Pre-teach 3 words: number line, interval (spread finger and thumb between two marks), equal intervals.",
                        student="“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” Rehearse: choral, partner, alone.",
@@ -184,11 +186,11 @@ for p, g in zip(L["youdo"], [
         steps="1. 8 intervals: 7 marks. 2. 10 intervals: 9 marks.",
         tell="“Draw it if you are not sure.”", ell="Frame: “___ intervals: ___ marks.”",
         tier2="Draw a quick line to check.", watch="Writing 8 and 10. Response: “Draw 8 marks. How many spaces?”"),
-    _gd(point="★★★ Mark a fraction as a point.", student="“1/4 is 1 interval from 0. 3/4 is 3 intervals from 0.”",
-        steps="1. 4 intervals: quarters. 2. Hop 1 from 0: dot 1/4. 3. Hop 3 from 0: dot 3/4.",
-        tell="“A fraction on a line is how far from 0.”", ell="Frame: “___ is ___ hops from 0.”",
-        tier2="Hop with a finger.", watch="Dot in the middle of an interval. Response: “Put the dot on the mark.”",
-        reveals="Moves from intervals to points (3.NF.A.2). Skip if overloaded."),
+    _gd(point="★★★ Cut every interval in half: quarters become eighths.", student="“I drew 4 more marks. Now there are 8 equal intervals. Each is 1/8.”",
+        steps="1. Count the intervals: 4. 2. Draw a mark in the middle of each one: 4 marks. 3. Count the intervals again: 8. 4. Each is 1/8.",
+        tell="“Cut every quarter in half.”", ell="Frame: “I drew ___ more marks. Each interval is ___.”",
+        tier2="Fold a paper strip into 4, then fold it in half again and count the parts.", watch="Drawing 8 more marks. Response: “You need 8 intervals. You already have 4.”",
+        reveals="Links halving each interval to a new unit fraction. Skip if overloaded."),
     _gd(point="★★★ Same fraction, different line lengths.", student="“C is the odd one out. It shows fifths.”",
         steps="1. Count intervals on each line. 2. A: 4, B: 4, C: 5. 3. Length does not change the fraction.",
         tell="“Count spaces, not length.”", ell="Frame: “___ is the odd one out because ___.”",

@@ -16,17 +16,21 @@ L = dict(
     ican="I can find and place mixed numbers on a number line.",
     ccss="3.NF.A.2",
     wrm="WRM Year 4 · Spring Block 3 · Step 4",
-    warm_domains=["Place value", "Add and subtract", "Times", "Time"],
+    warm_domains=["Data", "Add and subtract", "Times", "Time"],
     warm=[
-        dict(low=dict(q=f'What is the value of the 5 in 507?<p class="big">{SBOX}</p>', a="500", slide="What is the value of the 5 in 507?"),
-             high=dict(q=f'Count in 5s: 485, 490, 495, ___<p class="big">{SBOX}</p>', a="500", slide="Count in 5s: 485, 490, 495, ___")),
+        dict(low=dict(q=f'Hobby vote: drawing 11, reading 15, singing 7. How many more chose reading than singing?<p class="big">{SBOX}</p>', a="8",
+                      slide="Hobby vote: drawing 11, reading 15, singing 7. How many more chose reading than singing?"),
+             high=dict(q=f'Hobby vote: drawing 11, reading 15, singing 7. How many children voted in all?<p class="big">{SBOX}</p>', a="33",
+                       slide="Hobby vote: drawing 11, reading 15, singing 7. How many children voted in all?")),
         dict(low=dict(q=f'<p class="big">66 + 27 = {SBOX}</p>', a="93", slide="66 + 27 = ___"),
              high=dict(q=f'<p class="big">504 − 178 = {SBOX}</p>', a="326", slide="504 − 178 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 2 = {SBOX}</p>', a="18", slide="9 × 2 = ___"),
-             high=dict(q=f'<p class="big">48 ÷ 8 = {SBOX}</p>', a="6", slide="48 ÷ 8 = ___")),
+        dict(low=dict(q=f'<p class="big">27 ÷ 3 = {SBOX}</p>', a="9", slide="27 ÷ 3 = ___"),
+             high=dict(q=f'A pack has 6 juice boxes. How many juice boxes are in 7 packs?<p class="big">{SBOX}</p>', a="42",
+                       slide="A pack has 6 juice boxes. How many juice boxes are in 7 packs?")),
         dict(low=dict(q=f'The hour hand is just before 8. The minute hand points to 9. It is<p class="big">7:{SBOX}</p>', a="45",
                       slide="The hour hand is just before 8. The minute hand points to 9. It is 7:___"),
-             high=dict(q=f'What time is 20 minutes after 3:30?<p class="big">{SBOX}</p>', a="3:50", slide="What time is 20 minutes after 3:30?")),
+             high=dict(q=f'The hour hand is just before 3. The minute hand points to 11. What time is it?<p class="big">{SBOX}</p>', a="2:55",
+                       slide="The hour hand is just before 3. The minute hand points to 11. What time is it?")),
     ],
     prereq=[
         dict(q=f'What number is the arrow pointing to? {wline(0, 100, 10, 5, arrow=30, w=420, fs=20)}', a="30", slide="What number is the arrow pointing to?"),
@@ -75,7 +79,7 @@ L = dict(
              work="".join(f'<p class="frame">{t}</p>' + choices(["left", "right"]) for t in ("4 1/4", "4 9/10", "4 2/8", "4 3/5")),
              a="4 1/4 left, 4 9/10 right, 4 2/8 left, 4 3/5 right"),
         dict(stars=3, prompt="Draw an arrow to show about where 4 7/8 is on each line.", svg=col(mline(1, 4, 5, w=480, fs=26, write=True), mline(1, 3, 5, w=480, fs=26, write=True), gap=10),
-             a="Very close to 5, just before it, on both lines (1 interval of 8 before 5)."),
+             a="Just before 5 on both lines: 4 7/8 is 1/8 of a whole before 5."),
     ],
     exit=[
         dict(wide=True, prompt="A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?", svg=mline(6, 2, 3, w=480, fs=24, arrows={4: None}),
@@ -92,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count the intervals between two whole numbers (not the marks) to find the fraction. Start counting at the whole number before the point, not at 0.</div>
 <h4>Key model</h4><p>Number lines between whole numbers, every whole number labelled, with arrows and boxes.</p>
 <h4>Avoid</h4><p>Improper fractions and comparing (W09). Do not start every count at 0.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a whole-number line: 30.</li><li>Count on past 1: 1 2/5.</li><li>Name an interval: 1/4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read 30 on the line, practise counting in 10s along a line before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>interval</b> = the space between two marks</li><li><b>midpoint</b> = halfway between two whole numbers</li></ul>

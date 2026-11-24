@@ -16,18 +16,18 @@ L = dict(
     ican="I can choose an efficient way to multiply and explain why.",
     ccss="3.OA.B.5",
     wrm="WRM Year 4 · Spring Block 1 · Step 15",
-    warm_domains=["Place value", "Add and subtract", "Shapes", "Length"],
+    warm_domains=["Place value", "Add and subtract", "Shapes", "Time"],
     warm=[
-        dict(low=dict(q=f'What is the <b>7</b> worth in 274?{choices([7, 70, 700])}', a="70", slide="What is the 7 worth in 274?  7, 70 or 700?"),
+        dict(low=dict(q=f'What is the <b>6</b> worth in 615?{choices([6, 60, 600])}', a="600", slide="What is the 6 worth in 615?  6, 60 or 600?"),
              high=dict(q=f'What is 100 more than 856?<p class="big">{SBOX}</p>', a="956", slide="What is 100 more than 856?")),
-        dict(low=dict(q=f'<p class="big">64 + 28 = {SBOX}</p>', a="92", slide="64 + 28 = ___"),
+        dict(low=dict(q=f'<p class="big">38 + 54 = {SBOX}</p>', a="92", slide="38 + 54 = ___"),
              high=dict(q=f'<p class="big">540 − 263 = {SBOX}</p>', a="277", slide="540 − 263 = ___")),
-        dict(low=dict(q=f'How many corners do 2 triangles have in all?<p class="big">{SBOX}</p>', a="6", slide="How many corners do 2 triangles have in all?"),
-             high=dict(q=f'How many sides in all: 2 hexagons and 1 triangle?<p class="big">{SBOX}</p>', a="15", slide="How many sides in all: 2 hexagons and 1 triangle?")),
-        dict(low=dict(q=f'A book is 24 cm long. A pencil is 16 cm long. How much longer is the book?<p class="big">{SBOX} cm</p>', a="8 cm",
-                      slide="A book is 24 cm long. A pencil is 16 cm long. How much longer is the book? ___ cm"),
-             high=dict(q=f'A table is 75 cm tall. A chair is 48 cm tall. How much taller is the table?<p class="big">{SBOX} cm</p>', a="27 cm",
-                       slide="A table is 75 cm tall. A chair is 48 cm tall. How much taller is the table? ___ cm")),
+        dict(low=dict(q=f'Which shape has 5 sides?{choices(["triangle", "pentagon", "hexagon"])}', a="pentagon", slide="Which shape has 5 sides: triangle, pentagon or hexagon?"),
+             high=dict(q=f'A shape has 1 more side than a pentagon. What shape is it?{choices(["square", "hexagon", "octagon"])}', a="hexagon",
+                       slide="A shape has 1 more side than a pentagon. What shape is it: square, hexagon or octagon?")),
+        dict(low=dict(q=f'Quarter to 6 is<p class="big">5:{SBOX}</p>', a="45", slide="Quarter to 6 = 5:___"),
+             high=dict(q=f'The hour hand is just past 3. The minute hand points to 2. It is<p class="big">3:{SBOX}</p>', a="10",
+                       slide="The hour hand is just past 3. The minute hand points to 2. It is 3:___")),
     ],
     prereq=[
         dict(q=f'<p class="big">8 × 10 = {SBOX}</p>', a="80", slide="8 × 10 = ___"),
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> same answer, different routes. When you adjust from a fact (6 × 10 − 12), take away the right amount: the extra groups, not 1.</div>
 <h4>Key model</h4><p>A counter array: split it (partition), halve it and double (factor), or add columns and cross them out (adjust).</p>
 <h4>Avoid</h4><p>Forcing one method for every question. Column multiplication (W18). Doubling AND halving the same number.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, shapes, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, shapes, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 10 facts: 8 × 10 = 80.</li><li>Doubling: double 16 = 32.</li><li>Factor pairs: 8 = 2 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if × 10 facts and doubling are not secure, students cannot choose between methods. Secure one reliable method (partition with an array) first, then compare.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = the fewest, easiest steps</li><li><b>partition</b> = split a number into parts</li><li><b>factor</b> = a number you multiply</li></ul>
@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“___ × ___ = ___ + ___ = ___.” “The most efficient method is ___ because it has fewer, easier steps.”</p><h4>Support</h4><p>Counters for arrays and a multiplication chart.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Have shape cards and a ruler for the shape and length rows.")
+                      tier2="Read the ★ questions aloud. Have shape cards and a clock face with hands.")
 L["learn_guide"] = _gd(point="Same answer, different routes. Choose the one with fewer, easier steps.",
                        ell="Pre-teach 3 words: efficient, partition, factor. Show “split” with two hands pulling apart.",
                        student="“The most efficient method is ___ because it has fewer, easier steps.” Rehearse: choral, partner, alone.",

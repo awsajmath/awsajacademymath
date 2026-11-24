@@ -255,7 +255,7 @@ def iline(n, w=520, fs=24, over=None, boxes=False, blank=False, guides=0, uneven
     """A 0 to 1 number line. n equal intervals (inner markers at k/n); uneven = list of inner marker positions
     (fractions of the line) instead; blank = only 0 and 1 (students draw the markers).
     over = token written over every interval (e.g. (1, 4)); boxes = a write-in box over every interval.
-    guides = k faint dots under the line at k equal steps (help to draw equal parts).
+    guides = k grey guide dots under the line at k equal steps (help to draw equal parts).
     above = {marker index: token} labels over markers; mark = marker index with an orange dot."""
     x0 = 30
     y = 30 + (fs * 2.4 + 14 if (over or boxes or above) else 0)
@@ -284,7 +284,7 @@ def iline(n, w=520, fs=24, over=None, boxes=False, blank=False, guides=0, uneven
         body += _frac(x, y - 22 - fs * 1.1, tk[0], tk[1], fs)
     if guides:
         for k in range(1, guides):
-            body += f'<circle cx="{x0 + w * k / guides:.1f}" cy="{y + 9}" r="2.6" fill="#9aa3ad"/>'
+            body += f'<circle cx="{x0 + w * k / guides:.1f}" cy="{y + 10}" r="4.2" fill="#5f6b78"/>'
     if mark is not None:
         body += f'<circle cx="{x0 + pos[mark] * w:.1f}" cy="{y}" r="8" fill="{ORANGE}" stroke="#222" stroke-width="1.5"/>'
     s = svg._svg(round(x0 * 2 + w), round(y + 34 + fs * 1.4), body)
@@ -308,7 +308,7 @@ def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=
     X = lambda i: x0 + w * i / n
     sp = w / n
     bw = bw or min(70, sp - 8)
-    top = (fs * 2.6 + 34) if arrows else (34 if mid else 14)
+    top = (fs * 2.6 + 50) if arrows else (34 if mid else 14)
     y = top + 20
     body = f'<line x1="{x0 - 14}" y1="{y}" x2="{X(n) + 14}" y2="{y}" stroke="#222" stroke-width="3"/>'
     for i in range(n + 1):
@@ -334,8 +334,9 @@ def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=
             body += _box(x - 36, 4, 72, fs * 2.6)
         else:
             body += _tok(x - _tok_w(tk, fs) / 2, 4 + fs * 1.3, tk, fs)
-        body += (f'<line x1="{x:.1f}" y1="{top - 4}" x2="{x:.1f}" y2="{y - 22}" stroke="{ORANGE}" stroke-width="3.4"/>'
-                 f'<polygon points="{x - 8:.1f},{y - 28} {x + 8:.1f},{y - 28} {x:.1f},{y - 14}" fill="{ORANGE}"/>')
+        y0 = 4 + fs * 2.6 + 4                  # the shaft starts just under the label or box
+        body += (f'<line x1="{x:.1f}" y1="{y0:.1f}" x2="{x:.1f}" y2="{y - 30}" stroke="{ORANGE}" stroke-width="3.6"/>'
+                 f'<polygon points="{x - 10:.1f},{y - 32} {x + 10:.1f},{y - 32} {x:.1f},{y - 14}" fill="{ORANGE}"/>')
     H = y + 30 + fs * 2.6 + (14 if boxes else 4)
     blank = bool(boxes) or (arrows is not None and None in arrows.values())
     return _wr(svg._svg(round(X(n) + 34), round(H), body), write if write is not None else blank)

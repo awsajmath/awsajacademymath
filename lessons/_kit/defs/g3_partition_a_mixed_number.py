@@ -20,14 +20,16 @@ L = dict(
     ican="I can split a mixed number into a whole number and a fraction, and in other ways.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 3",
-    warm_domains=["Place value", "Add and subtract", "Times", "Money"],
+    warm_domains=["Place value", "Add and subtract", "Time", "Money"],
     warm=[
         dict(low=dict(q=f'What is the value of the 9 in 194?<p class="big">{SBOX}</p>', a="90", slide="What is the value of the 9 in 194?"),
              high=dict(q=f'What is 10 more than 795?<p class="big">{SBOX}</p>', a="805", slide="What is 10 more than 795?")),
         dict(low=dict(q=f'<p class="big">56 + 35 = {SBOX}</p>', a="91", slide="56 + 35 = ___"),
-             high=dict(q=f'<p class="big">800 − 365 = {SBOX}</p>', a="435", slide="800 − 365 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 5 = {SBOX}</p>', a="40", slide="8 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 9 = {SBOX}</p>', a="63", slide="7 × 9 = ___")),
+             high=dict(q=f'<p class="big">800 − 347 = {SBOX}</p>', a="453", slide="800 − 347 = ___")),
+        dict(low=dict(q=f'The hour hand is between 1 and 2. The minute hand points to 6. It is<p class="big">1:{SBOX}</p>', a="30",
+                      slide="The hour hand is between 1 and 2. The minute hand points to 6. It is 1:___"),
+             high=dict(q=f'The hour hand is just before 12. The minute hand points to 10. It is<p class="big">11:{SBOX}</p>', a="50",
+                       slide="The hour hand is just before 12. The minute hand points to 10. It is 11:___")),
         dict(low=dict(q=f'4 dimes and 3 pennies.<p class="big">{SBOX} ¢</p>', a="43¢", slide="4 dimes and 3 pennies = ___ cents"),
              high=dict(q=f'1 quarter, 4 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="75¢", slide="1 quarter, 4 dimes and 2 nickels = ___ cents")),
     ],
@@ -93,7 +95,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the fraction part keeps its denominator. When we split off some wholes, the rest of the wholes stay with the fraction.</div>
 <h4>Key model</h4><p>Whole bars plus a part-shaded bar, and a part-whole model with mixed numbers.</p>
 <h4>Avoid</h4><p>Improper fractions (W09). Do not write 3 2/5 = 3 + 2: the fraction is 2/5, not 2.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Part-whole with whole numbers: 52 = 50 + 2.</li><li>Count on past 1: 1 1/3.</li><li>Name 3/5.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot fill a part-whole model with whole numbers, model 52 = 50 + 2 with base 10 blocks first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>whole number part</b> = the 2 in 2 3/4</li><li><b>fraction part</b> = the 3/4 in 2 3/4</li></ul>
@@ -111,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is made of ___ wholes and ___.” “___ = ___ + ___.”</p><h4>Support</h4><p>Fraction strips, part-whole mats.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face with hands and real coins.")
 L["learn_guide"] = _gd(point="A mixed number = a whole number + a fraction. The wholes can be split in other ways too.",
                        ell="Pre-teach 3 words: partition (break apart with hands), whole number part, fraction part (point to each part of 2 3/4).",
                        student="“___ is made of ___ wholes and ___.” Rehearse: choral, partner, alone.",

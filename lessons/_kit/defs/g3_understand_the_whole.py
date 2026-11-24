@@ -22,14 +22,15 @@ L = dict(
     ican="I can say how many equal parts make 1 whole and find the parts needed to make 1 whole.",
     ccss="3.NF.A.1",
     wrm="WRM Year 4 · Spring Block 3 · Step 1",
-    warm_domains=["Place value", "Add and subtract", "Times", "Time"],
+    warm_domains=["Money", "Add and subtract", "Times", "Time"],
     warm=[
-        dict(low=dict(q=f'Count in 10s: 470, 480, 490, ___<p class="big">{SBOX}</p>', a="500", slide="Count in 10s: 470, 480, 490, ___"),
-             high=dict(q=f'Count back in 100s: 920, 820, 720, ___<p class="big">{SBOX}</p>', a="620", slide="Count back in 100s: 920, 820, 720, ___")),
+        dict(low=dict(q=f'5 dimes and 4 pennies.<p class="big">{SBOX} ¢</p>', a="54¢", slide="5 dimes and 4 pennies = ___ cents"),
+             high=dict(q=f'Which is more money: 3 quarters or 8 dimes?{choices(["3 quarters", "8 dimes"])}', a="8 dimes (80¢ is more than 75¢)",
+                       slide="Which is more money: 3 quarters or 8 dimes?")),
         dict(low=dict(q=f'<p class="big">27 + 44 = {SBOX}</p>', a="71", slide="27 + 44 = ___"),
              high=dict(q=f'<p class="big">415 + 286 = {SBOX}</p>', a="701", slide="415 + 286 = ___")),
-        dict(low=dict(q=f'<p class="big">7 × 5 = {SBOX}</p>', a="35", slide="7 × 5 = ___"),
-             high=dict(q=f'<p class="big">9 × 8 = {SBOX}</p>', a="72", slide="9 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">28 ÷ 7 = {SBOX}</p>', a="4", slide="28 ÷ 7 = ___"),
+             high=dict(q=f'A box holds 8 eggs. How many eggs are in 7 boxes?<p class="big">{SBOX}</p>', a="56", slide="A box holds 8 eggs. How many eggs are in 7 boxes?")),
         dict(low=dict(q=f'The hour hand is just past 4. The minute hand points to 3. It is<p class="big">4:{SBOX}</p>', a="15",
                       slide="The hour hand is just past 4. The minute hand points to 3. It is 4:___"),
              high=dict(q=f'The hour hand is just before 9. The minute hand points to 11. It is<p class="big">8:{SBOX}</p>', a="55",
@@ -76,7 +77,7 @@ L = dict(
         dict(stars=1, prompt="How many equal parts make the whole? What is each part?", svg=BAR(6, 0, w=380), work=WH(), a="6 equal parts. Each part is 1/6."),
         dict(stars=1, prompt="How many equal parts make the whole? What is each part?", svg=GRID(3, 3, s=46), work=WH(), a="9 equal parts. Each part is 1/9."),
         dict(stars=1, prompt="Which shapes are split into equal parts?",
-             svg=row(lab(cparts([0, 1 / 3, 2 / 3], r=52), "A"), lab(rparts([0.25, 0.6], w=140, h=80), "B"), lab(GRID(2, 2, s=48), "C"), lab(triparts(0.35, w=120, h=100), "D"), gap=22),
+             svg=row(lab(cparts([0, 1 / 3, 2 / 3], r=52), "A"), lab(rparts([0.18, 0.4], w=140, h=80), "B"), lab(GRID(2, 2, s=48), "C"), lab(triparts(0.35, w=120, h=100), "D"), gap=22),
              work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(stars=2, prompt="What fraction is shaded? What fraction is not shaded?", svg=BAR(9, 4, w=450),
              work=SN(),
@@ -107,7 +108,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> parts must be equal to name a fraction. When all the parts are there, it is 1 whole: 6/6 = 1. The shaded and unshaded parts together make the whole.</div>
 <h4>Key model</h4><p>Bars, circles and grids cut into equal parts. Count the parts in the whole, then the shaded parts.</p>
 <h4>Avoid</h4><p>Improper fractions greater than 1 and comparing fractions (W09). Do not accept “4 parts, so quarters” without checking the parts are equal.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, add and subtract, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a fraction: 2/5.</li><li>Unit fraction: 1/6.</li><li>Equal parts: No.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read 2/5, review numerator and denominator with a fraction strip before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of the shape, every part</li><li><b>equal parts</b> = the same size</li><li><b>unit fraction</b> = 1 equal part, like 1/6</li></ul>
@@ -125,7 +126,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ equal parts in 1 whole. Each part is 1/___.” “___ and ___ make 1 whole.”</p><h4>Support</h4><p>Fraction strips, paper circles, coloured pencils.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face with hands.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and a clock face with hands.")
 L["learn_guide"] = _gd(point="The denominator is the number of equal parts in 1 whole. All the parts make 1.",
                        ell="Pre-teach 3 words with gestures: whole (circle both arms), equal parts (two hands the same height), unit fraction (hold up 1 finger).",
                        student="“There are ___ equal parts in 1 whole. Each part is 1/___.” Rehearse: choral, partner, alone.",

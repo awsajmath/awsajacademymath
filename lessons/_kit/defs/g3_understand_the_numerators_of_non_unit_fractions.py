@@ -24,15 +24,15 @@ L = dict(
     warm_domains=["Place value", "Add and subtract", "Times", "Data"],
     warm=[
         dict(low=dict(q=f'What is the value of the 3 in 836?<p class="big">{SBOX}</p>', a="30", slide="What is the value of the 3 in 836?"),
-             high=dict(q=f'8 hundreds and 14 ones.<p class="big">{SBOX}</p>', a="814", slide="8 hundreds and 14 ones = ___")),
+             high=dict(q=f'Write 500 + 6 + 40 as a number.<p class="big">{SBOX}</p>', a="546", slide="Write 500 + 6 + 40 as a number.")),
         dict(low=dict(q=f'<p class="big">49 + 36 = {SBOX}</p>', a="85", slide="49 + 36 = ___"),
              high=dict(q=f'<p class="big">703 − 256 = {SBOX}</p>', a="447", slide="703 − 256 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 6 = {SBOX}</p>', a="18", slide="3 × 6 = ___"),
+        dict(low=dict(q=f'<p class="big">5 × 5 = {SBOX}</p>', a="25", slide="5 × 5 = ___"),
              high=dict(q=f'<p class="big">81 ÷ 9 = {SBOX}</p>', a="9", slide="81 ÷ 9 = ___")),
-        dict(low=dict(q=f'How we come to school: bus 8, car 5. How many children in all?<p class="big">{SBOX}</p>', a="13",
-                      slide="How we come to school: bus 8, car 5. How many children in all?"),
-             high=dict(q=f'How we come to school: bus 12, car 9, walk 15. How many more walk than come by car?<p class="big">{SBOX}</p>', a="6",
-                       slide="How we come to school: bus 12, car 9, walk 15. How many more walk than come by car?")),
+        dict(low=dict(q=f'Fruit vote: mango 17, banana 9. How many more chose mango?<p class="big">{SBOX}</p>', a="8",
+                      slide="Fruit vote: mango 17, banana 9. How many more chose mango?"),
+             high=dict(q=f'Fruit vote: mango 17, banana 9, grapes 14. How many votes in all?<p class="big">{SBOX}</p>', a="40",
+                       slide="Fruit vote: mango 17, banana 9, grapes 14. How many votes in all?")),
     ],
     prereq=[
         dict(q=f'What fraction is shaded? {PIE(4, 1, r=46)}{FR(28)}', a="1/4", slide="What fraction is shaded?"),
@@ -68,9 +68,9 @@ L = dict(
              notes="ASK each time: 'Which numerator is more than 1?' Chorus the answer. Watch for students who pick the larger denominator."),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the sentences.", svg=BAR(4, 3, w=360),
-             work=f'<p class="frame">{BOX} out of {BOX} equal parts are shaded.</p><p class="frame">{BOX} is shaded. {BOX} is not shaded.</p>',
-             a="3 out of 4. 3/4 is shaded. 1/4 is not shaded."),
+        dict(stars=1, prompt="Complete the sentences.", svg=BAR(8, 5, w=400),
+             work=f'<p class="frame">{BOX} out of {BOX} equal parts are shaded.</p><p class="frame">The fraction shaded is {BOX}.</p>',
+             a="5 out of 8. The fraction shaded is 5/8."),
         dict(stars=1, prompt="What fraction of each shape is shaded?",
              svg=row(col(PIE(5, 2, r=54), FR(30), gap=6), col(BAR(6, 5, w=200, h=54), FR(30), gap=6), col(GRID(3, 3, 4, s=34), FR(30), gap=6), gap=30),
              a="2/5, 5/6, 4/9"),
@@ -92,7 +92,7 @@ L = dict(
              a="3/6 and 3/4. Same: 3 parts shaded (numerator 3). Different: the circles have 6 and 4 equal parts (denominators)."),
     ],
     exit=[
-        dict(wide=True, prompt="A shape has 5 equal parts. 3 parts are shaded. What fraction is shaded?", svg=BAR(5, 3, w=320, h=56), work="", a="3/5"),
+        dict(wide=True, prompt="A shape has 7 equal parts. 5 parts are shaded. What fraction is shaded?", svg=BAR(7, 5, w=360, h=56), work="", a="5/7"),
         dict(wide=True, prompt="5/6 is ___ lots of 1/6.", svg="", work="", a="5"),
     ],
 )
@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a paper strip folded into 4; colour one part at a time and count: 1 quarter, 2 quarters, 3 quarters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count all parts, count shaded parts, write the fraction. Leave the ★★★ problems until the routine is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 equal parts, 3 shaded: 3/5. Shows: reads both numbers.</li><li>5/6 is 5 lots of 1/6. Shows: the numerator counts unit parts.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 equal parts, 5 shaded: 5/7. Shows: reads both numbers.</li><li>5/6 is 5 lots of 1/6. Shows: the numerator counts unit parts.</li></ul>
 <h4>Show call</h4><p>A bar of 7 equal parts with 2 shaded. Sam writes 2/5. Lina writes 2/7. “Who is right?” (Lina. Sam used only the parts not shaded for the bottom.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is split into ___ equal parts. ___ of the parts are shaded.” “___/___ is ___ lots of 1/___.”</p><h4>Support</h4><p>Fraction strips, paper circles, coloured pencils.</p>""",
@@ -163,10 +163,10 @@ for p, g in zip(L["wedo"], [
         watch="Picking 1/9 over 5/9. Response: “Look at the numerator.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Read a bar: 3/4 shaded, 1/4 not shaded.",
-        steps="1. Count all the parts: 4. 2. Count the shaded: 3. 3. Write 3/4. 4. Count the white: 1/4.",
+    _gd(point="Read a bar: 5 out of 8 equal parts, 5/8 shaded.",
+        steps="1. Count all the parts: 8. 2. Count the shaded: 5. 3. Write 5/8.",
         tell="“All the parts go on the bottom.”", ell="Frame: “___ out of ___ equal parts.”",
-        tier2="Touch and count the parts.", watch="Writing 3/1 for shaded. Response: “Bottom = all parts.”"),
+        tier2="Touch and count the parts.", watch="Writing 5/3 (shaded over white). Response: “Bottom = all 8 parts.”"),
     _gd(point="Name the fraction in three models.",
         steps="1. Count all the parts. 2. Count the shaded parts. 3. Write top and bottom.",
         tell="“Bottom first: count everything.”", ell="Frame: “___/___ is shaded.”",
@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Name a non-unit fraction.", ell="Read the task aloud once.", tier2="Picture on the sheet; no prompting.",
-        watch="Writing 3/2 or 5/3. Note it for tomorrow.", reveals="Reads numerator and denominator."),
+        watch="Writing 5/2 or 7/5. Note it for tomorrow.", reveals="Reads numerator and denominator."),
     _gd(point="Numerator = number of unit parts.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Writing 6. Note it for tomorrow.", reveals="5/6 is 5 lots of 1/6."),
 ]): p["guide"] = g

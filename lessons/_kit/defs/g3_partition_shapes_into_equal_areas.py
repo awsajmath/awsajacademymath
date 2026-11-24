@@ -20,7 +20,7 @@ SQ_STRIP = [[(0, 0), (0, 1), (1, 0), (1, 1)], [(2, 0), (2, 1), (3, 0), (3, 1)],
 UNEQ4 = [[(0, 0)], [(1, 0), (1, 1)], [(0, 1), (0, 2)], [(0, 3), (1, 2), (1, 3)]]              # 1, 2, 2, 3 squares
 ILJ = [[(0, 0), (0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (2, 1), (2, 2)], [(1, 1), (1, 2), (1, 3), (2, 3)]]
 UNEQ3 = [[(0, 0), (1, 0)], [(0, 1), (1, 1)], [(0, 2), (0, 3), (1, 2), (1, 3)]]                # 2, 2, 4 squares
-OII = [[(0, 0), (0, 1), (1, 0), (1, 1)], [(0, c) for c in range(2, 6)], [(1, c) for c in range(2, 6)]]
+TLL = [[(0, 0), (0, 1), (0, 2)], [(1, 0), (2, 0), (2, 1)], [(1, 1), (1, 2), (2, 2)]]                # a strip + 2 L shapes, 3 squares each
 EIGHTHS = [k / 8 for k in range(8)]
 EQ = lambda: f'<p class="frame">There are {BOX} equal parts. Each part is {BOX} of the area.</p>'
 
@@ -32,14 +32,16 @@ L = dict(
     ican="I can split a shape into parts with equal areas and name each part as a unit fraction.",
     ccss="3.G.A.2",
     wrm="Custom CCSS lesson · #32",
-    warm_domains=["Place value", "Add and subtract", "Times", "Money"],
+    warm_domains=["Place value", "Length", "Times", "Money"],
     warm=[
         dict(low=dict(q=f'4 hundreds, 2 tens, 9 ones.<p class="big">{SBOX}</p>', a="429", slide="4 hundreds, 2 tens, 9 ones = ___"),
              high=dict(q=f'What is 10 less than 503?<p class="big">{SBOX}</p>', a="493", slide="What is 10 less than 503?")),
-        dict(low=dict(q=f'<p class="big">75 − 38 = {SBOX}</p>', a="37", slide="75 − 38 = ___"),
-             high=dict(q=f'<p class="big">268 + 357 = {SBOX}</p>', a="625", slide="268 + 357 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 8 = {SBOX}</p>', a="16", slide="2 × 8 = ___"),
-             high=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___")),
+        dict(low=dict(q=f'A glue stick is 9 cm long. A ruler is 30 cm long. How much longer is the ruler?<p class="big">{SBOX} cm</p>', a="21 cm",
+                      slide="A glue stick is 9 cm long. A ruler is 30 cm long. How much longer is the ruler? ___ cm"),
+             high=dict(q=f'A plant was 38 cm tall. It grew 25 cm. How tall is it now?<p class="big">{SBOX} cm</p>', a="63 cm",
+                       slide="A plant was 38 cm tall. It grew 25 cm. How tall is it now? ___ cm")),
+        dict(low=dict(q=f'3 bags with 9 dates in each. How many dates?<p class="big">{SBOX}</p>', a="27", slide="3 bags with 9 dates in each. How many dates?"),
+             high=dict(q=f'<p class="big">32 ÷ 4 = {SBOX}</p>', a="8", slide="32 ÷ 4 = ___")),
         dict(low=dict(q=f'1 quarter and 2 dimes.<p class="big">{SBOX} ¢</p>', a="45¢", slide="1 quarter and 2 dimes = ___ cents"),
              high=dict(q=f'3 quarters, 3 nickels and 2 pennies.<p class="big">{SBOX} ¢</p>', a="92¢", slide="3 quarters, 3 nickels and 2 pennies = ___ cents")),
     ],
@@ -83,8 +85,8 @@ L = dict(
              notes="ASK: 'How many parts?' (4.) 'Are they the same size?' (No.) SAY: '4 parts, but not equal parts, so they are not fourths.' Thumbs up or down first, then the reason."),
     ],
     youdo=[
-        dict(stars=1, prompt="What fraction of the area is the shaded part?", svg=rparts([0.2, 0.4, 0.6, 0.8], w=360, h=110, shade={0}), work=EQ(),
-             a="5 equal parts. The shaded part is 1/5 of the area."),
+        dict(stars=1, prompt="What fraction of the area is the shaded part?", svg=rparts([k / 6 for k in range(1, 6)], w=360, h=110, shade={0}), work=EQ(),
+             a="6 equal parts. The shaded part is 1/6 of the area."),
         dict(stars=1, prompt="What fraction of the area is the shaded part?", svg=cparts(EIGHTHS, r=80, shade={0}), work=EQ(),
              a="8 equal parts. The shaded part is 1/8 of the area."),
         dict(stars=1, prompt="Which shapes are split into equal parts?",
@@ -106,7 +108,7 @@ L = dict(
         dict(wide=True, prompt="A rectangle is split into 3 equal parts. What fraction of the area is each part?", svg=rparts([1 / 3, 2 / 3], w=300, h=100),
              work="", a="1/3"),
         dict(wide=True, prompt="Look at the shape on your sheet. Count the squares. Are the parts equal? What fraction of the area is each part?",
-             svg=G(OII, s=40), work="", a="Yes: 4 squares each. Each part is 1/3 of the area."),
+             svg=G(TLL, s=46), work="", a="Yes: 3 squares each. Each part is 1/3 of the area."),
     ],
 )
 
@@ -118,7 +120,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> equal parts must have the same AREA, not the same look. Count the squares to check. Parts that are not equal are not fourths (or thirds), even if there are 4 (or 3).</div>
 <h4>Key model</h4><p>Shapes made of grid squares, cut with thick lines. Count the squares in each part.</p>
 <h4>Avoid</h4><p>Non-unit fractions (next lesson), formal area units (W19). Do not accept “4 parts, so fourths” without checking the parts are equal.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, length, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the squares that cover a rectangle: 8.</li><li>Halves: equal parts only (A).</li><li>Name one of 4 equal parts: one fourth.</li></ul>
 <div class="dnm"><b>Gate:</b> if students choose B (unequal parts) as halves, stop. Fold paper squares into equal and unequal parts and lay them on top of each other before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>area</b> = the space inside a shape</li><li><b>equal area</b> = the same amount of space</li><li><b>unit fraction</b> = 1 of the equal parts, like 1/4</li></ul>
@@ -131,12 +133,12 @@ L["guide"] = {
 <h4>If stuck</h4><p>Halves and fourths of a 2 by 4 rectangle first. Cut paper grids and lay parts on top of each other.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and coloured pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts, check equal, name 1/n. Leave the ★★★ problems (same area, different shapes) until equal parts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A 2 by 2 square and two strips of 4: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
-<h4>Show call</h4><p>A 2 by 4 rectangle cut into a 2 by 2 square and a 1 by 4 strip. Ben says, “Not halves: one is a square and one is a strip.” “Is Ben right?” (No. 4 squares each: halves.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A strip of 3 squares and two L shapes of 3 squares: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
+<h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Ben says, “Not halves: halves must be rectangles.” “Is Ben right?” (No. 4 squares each: same area, so halves.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The shape is split into ___ equal parts. Each part is 1/___ of the area.” “The parts are not equal because ___.”</p><h4>Support</h4><p>Squared paper, paper shapes to fold, coloured pencils.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins for the money row and a ruler for the length row.")
 L["learn_guide"] = _gd(point="Equal parts have equal area. They do not need the same shape. Each part is 1/n of the whole.",
                        ell="Pre-teach 3 words: area (sweep a hand over the inside), equal area, unit fraction. Students repeat and point.",
                        student="“The shape is split into ___ equal parts. Each part is 1/___ of the area.” Rehearse: choral, partner, alone.",
@@ -179,10 +181,10 @@ for p, g in zip(L["wedo"], [
         watch="Saying yes (counts 4 parts). Response: “Fourths are 4 EQUAL parts.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Name the unit fraction: 5 equal parts.",
-        steps="1. Count the parts: 5. 2. Check they are equal. 3. Each part is 1/5.",
+    _gd(point="Name the unit fraction: 6 equal parts.",
+        steps="1. Count the parts: 6. 2. Check they are equal. 3. Each part is 1/6.",
         tell="“Count the parts, not the lines.”", ell="Frame: “There are ___ equal parts.”",
-        tier2="Number the parts 1 to 5.", watch="Writing 1/4 (counts lines). Response: “Count the spaces.”"),
+        tier2="Number the parts 1 to 6.", watch="Writing 1/5 (counts the lines inside). Response: “Count the spaces.”"),
     _gd(point="Circle in 8 equal parts: 1/8.",
         steps="1. Count the parts: 8. 2. They are equal. 3. The shaded part is 1/8.",
         tell="“Put a dot in each part as you count.”", ell="Frame: “The shaded part is 1/___ of the area.”",
@@ -221,6 +223,6 @@ for p, g in zip(L["exit"], [
         tier2="Shape on the sheet; no prompting.", watch="Writing 3 or 1/2. Note who cannot name the unit fraction.",
         reveals="Names the unit fraction from equal parts."),
     _gd(point="Equal area with different shapes.", ell="Read the task aloud once.",
-        tier2="No adult prompting.", watch="Saying not equal (a square and strips). Note it for tomorrow.",
+        tier2="No adult prompting.", watch="Saying not equal (a strip and L shapes). Note it for tomorrow.",
         reveals="Checks equal area by counting squares: 1/3 each."),
 ]): p["guide"] = g
