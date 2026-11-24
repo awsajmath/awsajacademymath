@@ -89,7 +89,10 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
   background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
 body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
-body[data-level="2"] .gwrap .gridpad { --sq: 5mm; } body[data-level="2"] .warmrow .big { font-size: 16pt; }
+/* page 1 too tall: t1 then t2 tighten page 1 only */
+.p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
+.p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
 .gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
 .gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
@@ -126,6 +129,12 @@ function paginate(){
     return document.querySelectorAll('.page').length + (over ? 100 : 0);
   }
   window.__pack = pack;
+  // page 1 (I can, warm-up, check) never moves: if it is too tall, tighten page 1 itself first (t1, then t2),
+  // so the other pages keep their full sizes
+  const p1 = blocks.find(b => b.classList.contains('p1'));
+  const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
+  pack(0);
+  for (const t of ['t1', 't2']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
   let best = 0, bestN = pack(0);
   for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
   if (+document.body.dataset.level !== best) pack(best);

@@ -6,5 +6,5 @@ function next(){ if(i>=D.length){document.getElementById('h').textContent='Done:
  const d=D[i++];const f=document.createElement('iframe');f.src=d+'/sheet-draft.html';document.body.appendChild(f);let n=0;
  const poll=setInterval(()=>{n++;let b='';try{const el=[...f.contentDocument.querySelectorAll('div')].find(x=>/DRAFT SHEET CHECK/.test(x.textContent)&&x.children.length===0);if(el)b=el.textContent;}catch(e){}
   if(b||n>60){clearInterval(poll);const m=b.match(/(\d+) pages; overflow: (.*)/);const pg=m?+m[1]:-1, ov=m?m[2]:'timeout';
-   const tr=document.createElement('tr');if(pg>4||pg<0||ov!=='none')tr.className='bad';tr.innerHTML='<td>'+d+'</td><td>'+(G.has(d)?'grid':'')+'</td><td>'+pg+'</td><td>'+ov+'</td>';t.appendChild(tr);f.remove();next();}},250);}
+   const tr=document.createElement('tr');if(pg>4||pg<0||ov.trim()!=='none')tr.className='bad';tr.innerHTML='<td>'+d+'</td><td>'+(G.has(d)?'grid':'')+'</td><td>'+pg+'</td><td>'+ov+'</td>';t.appendChild(tr);f.remove();next();}},250);}
 next();</script>
