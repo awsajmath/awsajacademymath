@@ -8,8 +8,9 @@ from defs.k_number_bonds_to_10 import pw
 from defs._k_w09 import tfn
 from defs._yb01 import (warrow, group, w4, wpics, wshape, wcmp, wtens, take_row, plain_row, vis, big, fr, frs, choices, TF, beside)
 
-FTN = frs("First there were {B}.", "Then {B} were taken away.", "Now there are {B}.")
-NOW = fr("Now there are {B}.")
+# QA g6: short frames (the long story frames wrapped onto 6 lines in half cells: 7 pages); the full stem is said aloud
+FTN = frs("First: {B}", "Taken away: {B}", "Left: {B}")
+NOW = fr("Left: {B}")
 
 W4, WARM = w4([
     wpics("star", 7, "stars"),
@@ -76,17 +77,17 @@ L = dict(
         dict(stars=2, prompt="9 counters. 6 are taken away. Complete the sentences.", svg=tfn(9, take=6, cell=52),
              work=FTN, a="First there were 9. Then 6 were taken away. Now there are 3."),
         dict(stars=2, prompt="7 cookies. 6 are eaten. Cross out 6 cookies.", svg=plain_row(7, "cookie", write=True),
-             work=fr("Now there is {B} cookie."), a="Cross out 6. Now there is 1 cookie."),
+             work=NOW, a="Cross out 6. Left: 1 cookie."),
         dict(stars=3, prompt="8 sweets. 3 are eaten. Kim says 5 are left. Circle True or False.", svg=take_row(8, 3, "sweet"),
              work=TF, a="True. 8 take away 3 leaves 5."),
         dict(stars=3, prompt="2 were taken away. Now there are 3. Find how many there were first.", svg=take_row(5, 2, "counter"),
-             work=fr("First there were {B}."), a="5. Count all of them, crossed out too: 3 left and 2 taken away is 5."),
+             work=fr("First: {B}"), a="5. Count all of them, crossed out too: 3 left and 2 taken away is 5."),
     ],
     exit=[
         dict(wide=True, prompt="6 cookies. Cross out 4. Count how many are left.", svg=plain_row(6, "cookie", write=True),
              work=NOW, a="Cross out 4. Now there are 2."),
         dict(wide=True, prompt="Complete the sentences.", svg=take_row(5, 3, "counter"),
-             work=frs("First there were 5.", "Then 3 were taken away.", "Now there are {B}."), a="2"),
+             work=frs("First: 5", "Taken away: 3", "Left: {B}"), a="2"),
     ],
 )
 L["student_intro"] = "In this lesson we will take away by crossing out. Then we count how many are left."
