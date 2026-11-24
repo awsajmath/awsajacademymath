@@ -169,17 +169,17 @@ def _tick(x1, y1, x2, y2, n=1):
 def rpoly(pts, labels, scale=40, fs=26, fill=FILL, ticks=None, pad=None, write=False, name=None):
     """a polygon from points in units (x right, y down), drawn at `scale` px per unit. labels: one per edge (edge i runs
     from point i to point i+1); None = no label, "?" (red) = unknown, "" = an empty box to write in. ticks: one count per
-    edge (equal-side marks) or None. Labels sit outside the shape, at the middle of each edge."""
+    edge (equal-side marks) or None. Labels sit outside the shape, at the middle of each edge. The picture is cropped
+    to what is drawn (shape and labels), so it scales up big in its cell."""
     n = len(pts)
     area = sum(pts[i][0] * pts[(i + 1) % n][1] - pts[(i + 1) % n][0] * pts[i][1] for i in range(n))
     sgn = 1 if area > 0 else -1          # screen coords: area > 0 = clockwise
-    lw = max([len(str(l)) for l in labels if l] + [3]) * fs * 0.55
-    pad = pad if pad is not None else max(lw + 14, 60)
-    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-    ox, oy = pad - min(xs) * scale, fs + 26 - min(ys) * scale
-    P = [(ox + x * scale, oy + y * scale) for x, y in pts]
-    Wd = (max(xs) - min(xs)) * scale + 2 * pad
-    Ht = (max(ys) - min(ys)) * scale + 2 * (fs + 26)
+    P = [(x * scale, y * scale) for x, y in pts]
+    bx = [p[0] for p in P]; by = [p[1] for p in P]
+    box = [min(bx) - 12, min(by) - 12, max(bx) + 12, max(by) + 12]
+
+    def grow(x0, y0, x1, y1):
+        box[0] = min(box[0], x0); box[1] = min(box[1], y0); box[2] = max(box[2], x1); box[3] = max(box[3], y1)
     body = f'<path d="{_poly_path(P)}" fill="{fill}" stroke="{INK}" stroke-width="3.2" stroke-linejoin="round"/>'
     wr = False
     for i in range(n):
@@ -192,22 +192,28 @@ def rpoly(pts, labels, scale=40, fs=26, fill=FILL, ticks=None, pad=None, write=F
         L = math.hypot(x2 - x1, y2 - y1) or 1
         nx, ny = sgn * (y2 - y1) / L, -sgn * (x2 - x1) / L     # outward normal
         mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        tw = len(str(lab)) * fs * .56
         if lab == "":
             wr = True
             bw, bh = 74, 44
-            cx, cy = mx + nx * (bh / 2 + 12 if abs(ny) > .5 else bw / 2 + 12), my + ny * (bh / 2 + 12 if abs(ny) > .5 else bw / 2 + 12)
+            off = bh / 2 + 12 if abs(ny) > .5 else bw / 2 + 12
+            cx, cy = mx + nx * off, my + ny * off
             body += f'<rect x="{cx-bw/2:.1f}" y="{cy-bh/2:.1f}" width="{bw}" height="{bh}" rx="5" fill="white" stroke="#555" stroke-width="2"/>'
+            grow(cx - bw / 2 - 4, cy - bh / 2 - 4, cx + bw / 2 + 4, cy + bh / 2 + 4)
             continue
         if abs(ny) >= abs(nx):        # horizontal edge: label above or below
             ty = my + (-14 if ny < 0 else fs + 8)
             body += T(mx, ty, lab, fs, "700", lab_col(lab))
+            grow(mx - tw / 2 - 4, ty - fs - 4, mx + tw / 2 + 4, ty + 8)
         else:                          # vertical (or steep) edge: label left or right
             tx = mx + (12 if nx > 0 else -12)
             body += T(tx, my + fs * 0.36, lab, fs, "700", lab_col(lab), "start" if nx > 0 else "end")
+            grow(tx - (0 if nx > 0 else tw) - 4, my - fs, tx + (tw if nx > 0 else 0) + 4, my + fs)
     if name:
         cx = sum(p[0] for p in P) / n; cy = sum(p[1] for p in P) / n
         body += T(cx, cy + fs * 0.36, name, fs + 2, "700")
-    s = svg._svg(round(Wd), round(Ht), body)
+    w, h = box[2] - box[0], box[3] - box[1]
+    s = svg._svg(round(w), round(h), f'<g transform="translate({-box[0]:.1f},{-box[1]:.1f})">{body}</g>')
     return W(s) if (write or wr) else s
 
 
@@ -437,11 +443,11 @@ def share_bar(total, d, n=None, each=None, W=380, h=58, fs=26, counters=False, a
 def colc(*a, **k):
     """the column method (defs/_yb24.colm) moved a little right: the + or - sign on the left made it look off center."""
     s = colm(*a, **k)
-    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)"', s)
+    m = re.match(r'(<svg\b[^>]*viewBox="0 0 )([\d.]+) ([\d.]+)(" width=")([\d.]+)("[^>]*>)(.*)</svg>$', s, re.S)
     if not m: return s
-    w = float(m.group(1)) + 12
-    s = s.replace(m.group(0), f'viewBox="-12 0 {w:g} {m.group(2)}" width="{w:g}"', 1)
-    return s
+    w = float(m.group(2)) + 12
+    return f'{m.group(1)}{w:g} {m.group(3)}{m.group(4)}{w:g}{m.group(6)}<g transform="translate(12,0)">{m.group(7)}</g></svg>'
+
 
 
 def hstack(*pics, gap=30):

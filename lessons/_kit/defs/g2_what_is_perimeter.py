@@ -1,0 +1,190 @@
+"""G2 · What is perimeter?
+Sources: WRM Y3 Spring Block 2 (Length and perimeter) Step 10 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn (defs/_yb34.py): open and closed shapes (a gap in the edge), shapes with a length
+on every side, and shapes on squared paper (count the sides of the squares along the thick edge, never the squares
+inside). Only what perimeter is: trace, count and add; no formula.
+Built by year batch yb34 in the new design (warm4, intros, tools, calc cells, test formats, work areas)."""
+from defs._yb34 import (lines, yes_no, Wm, wcalc, big, fr, frs, choices, rect_lab, rpoly, grid_shape, open_closed,
+                        note, attach, guide, gd, finish_warm, GRID, W)
+from defs._yb18 import labeled
+
+U = "= 1 cm"
+SQ = {"k": "shapes2d", "shape": "square", "show": ["sides"]}
+RC = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
+TR = {"k": "shapes2d", "shape": "right triangle", "show": ["sides"]}
+
+
+def two(a, b):
+    return labeled([a, b], gap=60)
+
+
+L = dict(
+    id="G2_What_is_perimeter", warm_h=30, check_h=46,
+    tools=["shapes2d", "grid", "ruler"],
+    grade="Grade 2",
+    title="What is perimeter?",
+    ican="I can explain what perimeter is. I can find it by adding the sides.",
+    ccss="2.MD.A.1, 3.MD.D.8",
+    wrm="WRM Year 3 · Spring Block 2 · Step 10",
+    prereq=[
+        dict(q=big("6 + 6 ="), a="12", slide="6 + 6 = ___", calc=True),
+        dict(q=fr("A rectangle has {B} sides."), a="4 sides", slide="How many sides does a rectangle have?"),
+        dict(q=fr("A pentagon has {B} sides."), a="5 sides", slide="How many sides does a pentagon have?"),
+    ],
+    intro=dict(
+        vocab=[("perimeter", "the total length all the way around the edge"), ("sides", "the straight edges of a shape"),
+               ("closed", "no gaps: you can go all the way around")],
+        svg=rect_lab(4, 2, "4 cm", "2 cm", "4 cm", "2 cm"),
+        rule="Perimeter is the total length around the edge of a closed shape. Trace all the way around. Add all the sides.",
+        stem="Perimeter is the total length around the edge.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Trace the edge with your finger. Which shape has a perimeter? Circle it.",
+             svg=two(open_closed("square"), open_closed("square", gap=False)), work=choices(["A", "B"]), a="B. It is closed. A has a gap.",
+             notes="DO: Trace shape A. “Stop! There is a gap. A is open: no perimeter.” Trace B back to the start: “B is closed. It has a perimeter.”"),
+        dict(prompt="Each side is 2 cm. Find the perimeter.", svg=rect_lab(2, 2, "2 cm", "2 cm", "2 cm", "2 cm", ticks=[1, 1, 1, 1]),
+             work=fr("2 + 2 + 2 + 2 = {B} cm"), a="8 cm",
+             notes="SAY: “Start at the corner. Go all the way around: 2, 4, 6, 8. The perimeter is 8 cm.”"),
+        dict(prompt="Count the sides of the squares on the edge. Find the perimeter.", svg=grid_shape([(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3)], 4, 5, unit=U),
+             work=fr("Perimeter = {B} cm"), a="10 cm (3 + 2 + 3 + 2)",
+             notes="DO: Put a dot on each side of a square along the thick edge as you count: 1, 2, 3 along the top ... 10. SAY: “Count the edge, not the squares inside.”"),
+    ],
+    wedo=[
+        dict(prompt="Find the perimeter. Add all the sides.", svg=rect_lab(5, 3, "5 cm", "3 cm", "5 cm", "3 cm"),
+             work=fr("5 + 3 + 5 + 3 = {B} cm"), a="16 cm",
+             notes="Trace and say each side: 5, 3, 5, 3. Add: 5 + 5 = 10, 3 + 3 = 6, 16 cm."),
+        dict(prompt="Find the perimeter of the shape.", svg=grid_shape([(1, 1), (2, 1), (2, 2), (2, 3)], 4, 5, unit=U), work=fr("Perimeter = {B} cm"), a="10 cm",
+             notes="Partners: A dots each side on the edge, B counts. Watch the corner squares: 2 sides each. 10 cm."),
+        dict(wide=True, prompt="Which shapes have a perimeter? Circle all of them.",
+             svg=labeled([open_closed("triangle", s=100, gap=False), open_closed("square", s=100), open_closed("pentagon", s=100, gap=False),
+                          open_closed("triangle", s=100)], gap=40),
+             work=choices(["A", "B", "C", "D"]), a="A and C (they are closed)",
+             notes="ASK: “Can you go all the way around?” A yes, B gap, C yes, D gap. Circle A and C."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Each side is 3 cm. Find the perimeter.", svg=rect_lab(3, 3, "3 cm", "3 cm", "3 cm", "3 cm", ticks=[1, 1, 1, 1]),
+             work=fr("3 + 3 + 3 + 3 = {B} cm"), a="12 cm"),
+        dict(stars=1, prompt="Find the perimeter.", svg=grid_shape([(1, 1), (1, 2), (2, 1), (2, 2)], 4, 4, unit=U), work=fr("Perimeter = {B} cm"), a="8 cm"),
+        dict(stars=1, wide=True, prompt="Circle the closed shape.", svg=labeled([open_closed("pentagon", s=100), open_closed("L", s=100, gap=False),
+                                                                              open_closed("triangle", s=100)], gap=50),
+             work=choices(["A", "B", "C"]), a="B"),
+        dict(stars=2, prompt="Find the perimeter. Add all the sides.", svg=rpoly([(0, 0), (0, 4), (3, 4)], ["4 cm", "3 cm", "5 cm"], scale=60, fs=30),
+             work=fr("Perimeter = {B} cm"), a="12 cm (4 + 3 + 5)"),
+        dict(stars=2, prompt="Find the perimeter.", svg=grid_shape([(1, c) for c in range(1, 5)] + [(2, c) for c in range(1, 5)], 4, 6, unit=U),
+             work=fr("Perimeter = {B} cm"), a="12 cm (4 + 2 + 4 + 2)"),
+        dict(stars=2, wide=True, prompt="Max counts the squares inside. He says the perimeter is 6 cm. Is Max right? Explain.",
+             svg=grid_shape([(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3)], 4, 5, cell=56, unit=U), work=yes_no() + fr("Perimeter = {B} cm") + lines(1),
+             a="No. Max counted the inside. Count the edge: 10 cm."),
+        dict(stars=3, prompt="A garden is a rectangle. It is 6 m long and 4 m wide. Sara walks all the way around it. How far does she walk?",
+             work=True, a="6 + 4 + 6 + 4 = 20 m"),
+        dict(stars=3, prompt="This shape has a perimeter of 8 cm. Draw a different shape with a perimeter of 8 cm.",
+             svg=W(grid_shape([(1, 1), (1, 2), (1, 3)], 4, 8, unit=U)), work="", a="For example a square of 2 by 2 squares (2 + 2 + 2 + 2 = 8 cm)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Each side is 4 cm. Find the perimeter.", svg=rect_lab(4, 4, "4 cm", "4 cm", "4 cm", "4 cm", ticks=[1, 1, 1, 1], maxh=120),
+             work=fr("Perimeter = {B} cm"), a="16 cm (4 + 4 + 4 + 4)"),
+        dict(wide=True, prompt="Why does an open shape have no perimeter? Complete.", work=fr("An open shape has a {B}.") + fr("You cannot go all the way {B}."),
+             a="gap. around."),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 10 · What is perimeter?"
+L["guide_url"] = "https://drive.google.com/file/d/1o9Lgh-Po6o53JBvLVDTcdQ-qUCFPB7O4/view"
+L["guide"] = guide(
+    one="Perimeter is the total distance all the way around the edge of a closed shape: “Perimeter is the total length around the edge. This shape is closed, so it has a perimeter.”",
+    dnm="only a closed shape has a perimeter; perimeter is the edge, not the space inside.",
+    model="Finger-trace the outline, lay a string around the edge, count the sides of the squares along the edge on squared paper.",
+    avoid="Counting or shading the squares inside (that is area, later). A “side × 4” rule: this step is what perimeter is, not a formula.",
+    strands=[], checks=["6 + 6 = 12.", "A rectangle has 4 sides.", "A pentagon has 5 sides."],
+    gate="if “closed or open” is not secure, stay here. Sort a few shape cards into closed and open before starting.",
+    vocab=[("perimeter", "the length all the way around"), ("sides", "the straight edges of a shape"), ("closed", "no gaps")],
+    words=["“Trace all the way around the edge with your finger.”", "“Is the shape closed? Then it has a perimeter.”",
+           "“Add all the sides: that total is the perimeter.”", "“Count the squares along the edge, not inside.”"],
+    routine="Is it closed? → trace the edge back to the start → lay the string → count or add the sides → say the perimeter with its unit.",
+    route=["Open or closed: only B has a perimeter.", "A square of 2 cm sides: 2 + 2 + 2 + 2 = 8 cm.", "On squared paper: count each side on the edge once: 10 cm."],
+    ido_watch=["<b>Counts the squares inside:</b> “Perimeter is the edge only. Trace the outline.”", "<b>Gives an open shape a perimeter:</b> “Is there a gap? Then no perimeter.”"],
+    talk="A traces the edge and says “all the way around”. B counts or adds the sides. Swap.",
+    wedo_watch=["<b>Misses a corner square's second side:</b> “Corner squares touch the edge on 2 sides.”", "<b>Skips a side:</b> “Start at a dot. Stop back at the dot.”"],
+    stuck="Lay a string around the shape, then straighten it on a ruler to see the total length.",
+    indep="Check every student's first ★ problem within 2 minutes. Squared paper, string and rulers on the tables.",
+    skip="Protect: trace the edge, say “perimeter”, count or add round the edge. Leave ★★★ 8 (draw your own shape) until counting is secure.",
+    exits=["A square with 4 cm sides: 16 cm. Adds every side.", "An open shape has a gap: you cannot go all the way around."],
+    show="Display one closed and one open shape. “Which has a perimeter? Trace it. What does perimeter mean?”",
+    stems="“The perimeter is the length all the way around.” “It is closed, so it has a perimeter.” “2 + 2 + 2 + 2 = 8, so the perimeter is 8 cm.”",
+    support="String, rulers, squared paper, shape cards (open and closed).")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: perimeter, sides and closed.",
+                      point="Perimeter is a length: the whole way around the edge. Only a closed shape has one, because we must get back to the start.",
+                      ell="Gesture: trace a big rectangle in the air while saying “perimeter”. Frame: “Perimeter is the total length around the edge.”",
+                      student="“Perimeter is the total length around the edge.” Choral, partner, alone.",
+                      tier2="Lay a string around a book. Straighten it on a ruler: that length is the perimeter.")
+finish_warm(L, [
+    wcalc("5 + 5 + 5 + 5 =", "20", "Add", "fluency"),
+    Wm(big("Double 35 = {B}"), "70", "Double 35 = ___", "Doubling", "last month"),
+    Wm(f'Is 47 odd or even? Circle.{choices(["odd", "even"])}', "odd", "Is 47 odd or even?", "Odd and even", "last month"),
+    Wm(big("82 cm − 47 cm = {B} cm"), "35 cm", "82 cm − 47 cm = ___ cm", "Subtract lengths", "last week"),
+], "Counters for boxes 1 and 2; a hundred square for box 3; base 10 for box 4.")
+
+N = note
+attach(L, {
+    "prereq": [
+        N("In this problem we add 2 equal sides.", "Double 6 is 12: two sides of 6 cm make 12 cm.", "Frame: “6 + 6 = 12.”", "Count on from 6 with fingers.",
+          "Writing 11. Response: “Start at 6. Count on 6 more.”", tools=[GRID(8, 4)]),
+        N("In this problem we count the sides of a rectangle.", "A rectangle has 4 straight sides.", "Point and count: “1 side, 2 sides ...”",
+          "Put a dot on each side as you count.", "Counting corners and sides together (8). Response: “Sides are the straight edges.”", tools=[RC]),
+        N("In this problem we count the sides of a pentagon.", "A pentagon has 5 sides.", "Frame: “A pentagon has ___ sides.”",
+          "Dot each side, then count the dots.", "Counting a side twice. Response: “Start at a dot. Stop when you get back.”",
+          stuck="Gate: if students cannot find each side once, practise dotting sides before perimeter.", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}]),
+    ],
+    "ido": [
+        N("In this problem we find which shape has a perimeter.", "Only a closed shape has a perimeter: we can go all the way around.", "Gesture: trace in the air. Frame: “It is closed, so it has a perimeter.”",
+          "Trace both shapes with a finger on the sheet.", "Circling A. Response: “Trace A. Can you get back to the start?”",
+          steps="1. Trace A: there is a gap. 2. Trace B: back to the start. 3. B is closed. 4. Circle B.", student="“B is closed, so it has a perimeter.”", tools=[SQ]),
+        N("In this problem we add the 4 sides of a square.", "Go all the way around: 2 + 2 + 2 + 2 = 8 cm.", "Frame: “2 + 2 + 2 + 2 = 8, so the perimeter is 8 cm.”",
+          "4 sticks of 2 cm: lay them in a square, count along.", "Adding only 2 sides (4). Response: “Go all the way around: 4 sides.”",
+          steps="1. Start at a corner. 2. Say each side: 2, 2, 2, 2. 3. Add: 8. 4. Write cm.", tools=[SQ]),
+        N("In this problem we count the edge on squared paper.", "Each side of a square on the edge is 1 cm. Count them once: 10 cm.", "Frame: “I counted the sides around the edge.”",
+          "Put a dot on each side as you count. Stop at the first dot.", "Counting the 6 squares inside. Response: “Edge only, not inside.”",
+          steps="1. Start at a corner. 2. Dot each side on the thick edge. 3. Count the dots: 10. 4. Perimeter 10 cm.", tools=[GRID(5, 4)]),
+    ],
+    "wedo": [
+        N("In this problem we add the sides of a rectangle.", "5 + 3 + 5 + 3 = 16 cm. Opposite sides match.", "Frame: “The perimeter is ___ cm.”",
+          "Tick each side as you add it.", "Adding 5 + 3 = 8 only. Response: “4 sides: trace all the way around.”", tools=[RC]),
+        N("In this problem we count the edge of an L shape.", "Corner squares touch the edge on 2 or 3 sides. Count every side once: 10 cm.", "Frame: “I count the sides on the edge.”",
+          "Dot the sides. Use a different color at the corners.", "Counting squares (4). Response: “Count the sides on the thick line.”", tools=[GRID(5, 4)]),
+        N("In this problem we circle all the closed shapes.", "A and C are closed. B and D have gaps.", "Read “circle all”: more than one answer.",
+          "Trace each shape with a finger: gap or no gap?", "Circling only one. Response: “All means every closed shape.”", tools=[SQ]),
+    ],
+    "youdo": [
+        N("In this problem we add the 4 sides of a square.", "3 + 3 + 3 + 3 = 12 cm.", "Frame: “The perimeter is ___ cm.”", "Tick each side as you add.",
+          "Adding 2 sides (6). Response: “A square has 4 sides.”", steps="1. Write 3 for each side. 2. Add: 3, 6, 9, 12. 3. Write cm.",
+          tell="“Go all the way around. Use every side.”", tools=[SQ]),
+        N("In this problem we count the edge of a square on squared paper.", "2 + 2 + 2 + 2 = 8 cm.", "Frame: “I counted ___ sides.”",
+          "Dot each side on the edge.", "Writing 4 (the squares). Response: “Count the edge, not the squares.”",
+          steps="1. Start at a corner. 2. Dot each side on the thick edge. 3. Count: 8. 4. Write cm.", tell="“Count the sides on the thick line.”", tools=[GRID(4, 4)]),
+        N("In this problem we find the closed shape.", "Only B has no gap.", "Read the word “closed”: no gaps.", "Trace each with a finger.",
+          "Circling A. Response: “Look for the gap.”", steps="1. Trace A. 2. Trace B. 3. Trace C. 4. Circle the one with no gap.",
+          tell="“Closed means you get back to the start.”", tools=[SQ]),
+        N("In this problem we add the sides of a triangle.", "4 + 3 + 5 = 12 cm.", "Frame: “The perimeter is ___ cm.”", "Tick each side as you add it.",
+          "Adding only 2 sides. Response: “A triangle has 3 sides.”", steps="1. Find the 3 sides. 2. Add: 4 + 3 = 7. 3. 7 + 5 = 12. 4. Write cm.",
+          tell="“Count the sides first: how many?”", tools=[TR]),
+        N("In this problem we count the edge of a rectangle.", "4 + 2 + 4 + 2 = 12 cm.", "Frame: “I counted the sides on the edge.”",
+          "Dot the sides; count the long sides, then the short sides.", "Writing 8 (the squares). Response: “Sides on the edge.”",
+          steps="1. Count the top: 4. 2. The side: 2. 3. The bottom: 4. 4. The other side: 2. 5. Add: 12.", tell="“Do not count inside.”", tools=[GRID(6, 4)]),
+        N("In this problem we check Max's answer and explain.", "Max counted the squares inside (area). The edge is 10 cm.", "Frame: “Max is not right because ___.”",
+          "Dot the edge, then compare with Max's count.", "Agreeing with Max. Response: “Perimeter is the edge, not inside.”",
+          steps="1. Count the edge: 10. 2. Max says 6. 3. Max counted squares inside. 4. Explain.", tell="“Perimeter is around the edge.”",
+          reveals="Separates perimeter from the space inside.", tools=[GRID(5, 4)]),
+        N("In this problem we find how far Sara walks around a garden.", "Around means all 4 sides: 6 + 4 + 6 + 4 = 20 m.", "Frame: “Sara walks ___ m.”",
+          "Draw the rectangle on the grid. Write 6 or 4 on each side.", "Adding 6 + 4 = 10. Response: “All the way around: 4 sides.”",
+          steps="1. Draw a rectangle. 2. Label: 6, 4, 6, 4. 3. Add: 20. 4. Write m.", tell="“Draw it first. Label every side.”", tools=[RC]),
+        N("In this problem we draw a shape with a perimeter of 8 cm.", "Many shapes work: a 2 by 2 square has 2 + 2 + 2 + 2 = 8.", "Frame: “My shape has a perimeter of 8 cm.”",
+          "Give 8 short sticks to lay on the grid first.", "Drawing 8 squares (area). Response: “8 sides on the edge, not 8 squares.”",
+          steps="1. Draw a shape on the lines. 2. Count the edge. 3. Change it until the edge is 8.", tell="“Count the edge of your shape.”", tools=[GRID(8, 4)]),
+    ],
+    "exit": [
+        N("In this problem we find the perimeter of a square.", "4 + 4 + 4 + 4 = 16 cm.", "Read it aloud.", "Allow tick marks on each side.",
+          "Writing 8 (2 sides). Note it; reteach “all the way around”.", reveals="Adds every side of the boundary."),
+        N("In this problem we explain why an open shape has no perimeter.", "It has a gap: you cannot go all the way around.", "Read the frames aloud.",
+          "Show an open shape to trace.", "Leaving it blank. Note it; trace an open shape together.", reveals="Uses the closed rule and the meaning of perimeter."),
+    ],
+})
