@@ -46,8 +46,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the fact.", svg=plates(5, 2, r=15, color=RED), work=eq("{B} × 2 = {B}"), a="5 × 2 = 10"),
         dict(stars=1, prompt="Each column has 2. Write the fact.", svg=array(2, 3, r=17, gap=46, color=YEL), work=eq("3 × 2 = {B}"), a="6"),
-        dict(stars=1, prompt="Count in 2s.", q=calc("8 × 2"), work=calc("8 × 2"), a="16", calc=True),
-        dict(stars=2, prompt="Count in 2s.", work=calc("10 × 2"), a="20", calc=True),
+        dict(stars=1, prompt="", work=calc("8 × 2"), a="16", calc=True),
+        dict(stars=2, prompt="", work=calc("10 × 2"), a="20", calc=True),
         dict(stars=2, prompt="Find the missing number.", work=eq("{B} × 2 = 8"), a="4"),
         dict(stars=2, prompt="Circle the numbers in the 2 times-table.", work=picks(7, 12, 15, 16, 20), a="12, 16, 20"),
         dict(stars=3, prompt="Omar has 8 stickers. Sara has 2 times as many. How many stickers does Sara have?",
@@ -55,7 +55,7 @@ L = dict(
         dict(stars=3, prompt="Is 7 × 2 odd or even? Circle it.", work=picks("odd", "even") + eq("7 × 2 = {B}"), a="even · 14"),
     ],
     exit=[
-        dict(wide=True, prompt="Count in 2s.", work=calc("6 × 2"), a="12", calc=True),
+        dict(wide=True, prompt="Count in 2s. Complete.", work=eq("6 × 2 = {B}"), a="12"),
         dict(wide=True, prompt="Find the missing number.", work=eq("{B} × 2 = 14"), a="7"),
     ],
 )

@@ -48,5 +48,19 @@
    "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
   "checked": "2026-11-24 20:40"
+ },
+ "G1_Multiplication_sentences": {
+  "hash": "fd42fb8db6597796178b117a9e516f648a7ec616bb51ef495dcba746f4690a98",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:42"
+ },
+ "G1_Word_problems_within_20_bar_models": {
+  "hash": "aa10a3ff197704550fef648f282cd9876abd16b1d4b1dababdb4f19537946ab2",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Check B calc: problem type 6.1 mm, want at least 6.3 mm (large); p1 Check C calc: problem type 5.2 mm, want at least 6.3 mm (large))"
+  ],
+  "checked": "2026-11-24 20:42"
  }
 }

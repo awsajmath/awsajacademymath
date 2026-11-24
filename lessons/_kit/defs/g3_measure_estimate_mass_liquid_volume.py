@@ -6,7 +6,7 @@ involving mass and volume) for the SPED access notes; our own problems. US spell
 units written g, kg, mL, L (lessons/README.md "Fixed math words"; the title keeps the site's spelling).
 Pictures: kitchen scales with a round dial and measuring jugs with a scale, drawn with svg; simple object pictures."""
 from lessons import SBOX, BOX, choices, _gd
-from defs._cc_b3 import dial, jug, icon, row, lab, bar
+from defs._cc_b3 import dial, jug, icon, row, lab, bar, area
 
 FR = lambda t: f'<p class="frame">{t}</p>'
 
@@ -21,15 +21,15 @@ L = dict(
     student_intro="In this lesson we will read scales and jugs, and choose g or kg, mL or L.",
     warm4=[
         dict(q=f'<p class="big">36 + 45 = {SBOX}</p>', a="81", slide="36 + 45 = ___", strand="Add and subtract", when="fluency", calc=True),
-        dict(q=f'A rectangle is 5 cm by 4 cm. Find the area.<p class="big">{SBOX} square cm</p>', a="20 square cm",
+        dict(q=f'Find the area.{area(4, 5, s=30, top="5 cm", left="4 cm")}<p class="big">{SBOX} square cm</p>', a="20 square cm",
              slide="A rectangle is 5 cm by 4 cm. Find the area.", strand="Area", when="last month"),
-        dict(q=f'Find the perimeter. A rectangle is 6 cm by 2 cm.<p class="big">{SBOX} cm</p>', a="16 cm",
+        dict(q=f'Find the perimeter.{area(2, 6, s=34, grid=False, top="6 cm", left="2 cm")}<p class="big">{SBOX} cm</p>', a="16 cm",
              slide="A rectangle is 6 cm by 2 cm. Find the perimeter.", strand="Perimeter", when="last week"),
         dict(q=f'<p class="big">7 × 9 = {SBOX}</p>', a="63", slide="7 × 9 = ___", strand="Multiplication", when="last term", calc=True),
     ],
     warm_domains=["Add and subtract", "Perimeter"],
     prereq=[
-        dict(q=f'Count in 100s.<p class="big">100, 200, {SBOX}</p>', a="300", slide="Count in 100s: 100, 200, ___"),
+        dict(q=f'Count in 100s.<p class="big">200, {SBOX}</p>', a="300", slide="Count in 100s: 100, 200, ___"),
         dict(q=f'Find 50 more than 100.<p class="big">{SBOX}</p>', a="150", slide="Find 50 more than 100."),
         dict(q=f'Circle the heavier one.{row(lab(icon("apple", 70), "A"), lab(icon("melon", 70), "B"), gap=20)}{choices(["A", "B"])}', a="B (the melon)",
              slide="Which is heavier: A, the apple, or B, the melon?"),

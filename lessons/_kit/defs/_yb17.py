@@ -292,7 +292,7 @@ def addbars(a, b, total=True, unit=None, h=46, fs=30, lab_total="box", split=Fal
     D, x, y, f, which = conv(a, b)
     s = x + y
     nb = max(1, -(-s // D))
-    unit = unit or (300 if nb == 1 else 230)
+    unit = unit or (300 if nb == 1 else 170)
     rows = []
     for t, c, k in ((a, C1, x), (b, C2, y)):
         if split and t[-1] != D:
@@ -619,7 +619,7 @@ def n_seq(terms, step, ans, places=1, you=True, intro=None, watch=None, tell=Non
     jumps = [[round(terms[i], places), round(terms[i] + step, places), ("+" if inc else "−") + " " + f(s)] for i in range(len(terms) - 1)]
     d = dict(intro=intro or f"We find the rule and the next term.", point=pt, steps=st,
              ell=ell or f"Frame: “The sequence is {'increasing' if inc else 'decreasing'}. The rule is {rule}. The next term is ___.”",
-             tier2=tier2 or f"Number line: write {('+' if inc else '−')} {f(s)} above each jump, then count on from the last term.",
+             tier2=tier2 or f"Number line: write {('+' if inc else '−')} {f(s)} above each jump, then count {'on' if inc else 'back'} from the last term.",
              watch=watch or f"Finding the rule from one gap only. Response: “Does {rule} work every time? Check all the terms.”",
              tools=[{"k": "numberline", "from": max(0, lo), "to": hi, "step": s, "decimals": places,
                      "labels": "ends", "jumps": jumps}, pv_dec(f(terms[-1]), ("O", "t", "h") if places == 2 else ("O", "t"))])

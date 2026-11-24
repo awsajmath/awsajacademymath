@@ -32,7 +32,7 @@ L = dict(
     ],
     warm_domains=["Division", "Time"],
     prereq=[
-        dict(q=f'Write how many quarters make 1 whole.<p class="big">{SBOX}</p>', a="4", slide="Write how many quarters make 1 whole."),
+        dict(q=f'Count the quarters.{rparts([0.25, 0.5, 0.75], w=200, h=56, shade=set())}<p class="big">{SBOX}</p>', a="4", slide="Count the quarters in 1 whole."),
         dict(q=f'Write the fraction that is shaded.{rparts([0.25, 0.5, 0.75], w=200, h=56, shade={0, 1, 2})}<p class="big">{SBOX}</p>', a="3/4",
              slide="Write the fraction that is shaded."),
         dict(q=f'Find the length of the pencil.{ruler_in(4, obj=3, u=60, quarter=False)}<p class="big">{SBOX} inches</p>', a="3 inches", slide="Find the length of the pencil."),

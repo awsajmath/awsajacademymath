@@ -10,7 +10,7 @@ from defs._cc_b3 import area, lshape
 from defs._w07_g3 import clock
 
 FR = lambda t: f'<p class="frame">{t}</p>'
-AB = lambda u=None: FR(f'A = {BOX}&nbsp;&nbsp; B = {BOX}') + FR(f'{BOX} + {BOX} = {BOX}')
+AB = lambda u=None: FR(f'A {BOX} + B {BOX}') + FR(f'= {BOX}' + (f' {u}' if u else ''))
 SPL = lambda **k: area(s=34, **k)
 
 L = dict(
