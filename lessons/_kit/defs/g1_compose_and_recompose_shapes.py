@@ -44,7 +44,7 @@ S3 = lambda *n: {"k": "shapes3d", "shapes": list(n)}
 
 W4, WARM = w4([
     dict(q=big("9 + 6 = {B}"), a="15", slide="9 + 6 = ___", strand="Add facts", when="fluency", calc=True),
-    dict(q=f'Count in 5s.{big("5, 10, 15, {B}")}', a="20", slide="Count in 5s: 5, 10, 15, ___", strand="Counting", when="last term"),
+    dict(q=f'<p>Count in 5s.</p>{big("10, 15, {B}")}', a="20", slide="Count in 5s: 10, 15, ___", strand="Counting", when="last term"),
     dict(q=f'Count. How many?{vis(svg.base10(4, 7, s=11))}{big("{B}")}', a="47", slide="4 tens and 7 ones. How many?", strand="Place value", when="last term"),
     dict(q=big("23 + 14 = {B}"), a="37", slide="23 + 14 = ___", strand="Add 2-digit numbers", when="last month", calc=True),
 ])

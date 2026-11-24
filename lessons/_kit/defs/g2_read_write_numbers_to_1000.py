@@ -39,7 +39,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count. How many?{vis(svg.base10(3, 6, s=10))}{big("{B}")}', a="36", slide="3 tens and 6 ones. How many?"),
-        dict(q=big("100 = {B} tens"), a="10", slide="100 = ___ tens"),
+        dict(q=f'<p>How many tens make 100?</p>{big("{B} tens")}', a="10", slide="100 = ___ tens"),
         dict(q=f'Write the number.{vis(pv_table(3, 4, 2, cw=80, hh=50, fs=30))}{big("{B}")}', a="342", slide="3 hundreds, 4 tens, 2 ones. Write the number."),
     ],
     intro=dict(

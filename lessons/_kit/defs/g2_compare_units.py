@@ -10,6 +10,7 @@ from defs._cc_b2 import (measure, measure_two, cubes_vs, bm, frame, vis, finish,
 
 NL = lambda a, b, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(marks)}
 
+
 L = dict(
     id="G2_Compare_units_inches_feet_yards_cm", warm_h=30, check_h=46,
     tools=["numberline", "cube", "grid", "counters"],
@@ -39,7 +40,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Find the length of the ribbon in small cubes. Then find it in big cubes.", svg=cubes_vs("ribbon", 8, 4),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="8 small cubes · 4 big cubes"),
+             work=frame(f'{BOX} small') + frame(f'{BOX} big'), a="8 small cubes · 4 big cubes"),
         dict(prompt="Find the length of the pencil in inches and in centimeters.", svg=measure_two("pencil", 4),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="4 inches · about 10 cm"),
         dict(prompt="Order the units from shortest to longest.", work=choices(["yard", "inch", "centimeter", "foot"]) + frame(f'{BOX} {BOX} {BOX} {BOX}'),
@@ -47,7 +48,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the length of the straw in small cubes. Then find it in big cubes.", svg=cubes_vs("straw", 10, 5),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="10 small cubes · 5 big cubes"),
+             work=frame(f'{BOX} small') + frame(f'{BOX} big'), a="10 small cubes · 5 big cubes"),
         dict(prompt="Find the length of the marker in inches and in centimeters.", svg=measure_two("marker", 6),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="6 inches · about 15 cm"),
         dict(prompt="Complete.", work=f'<p class="big">1 yard = {BOX} feet</p>', a="3"),
@@ -58,7 +59,7 @@ L = dict(
         dict(stars=1, prompt="Find the length of the eraser in inches and in centimeters.", svg=measure_two("eraser", 2, n_in=4),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="2 inches · about 5 cm"),
         dict(stars=1, prompt="Find the length of the crayon in small cubes. Then find it in big cubes.", svg=cubes_vs("crayon", 6, 3),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="6 small cubes · 3 big cubes"),
+             work=frame(f'{BOX} small') + frame(f'{BOX} big'), a="6 small cubes · 3 big cubes"),
         dict(stars=1, prompt="Complete.", work=f'<p class="big">1 foot = {BOX} inches</p>', a="12"),
         dict(stars=2, prompt="Find the length of the glue stick in inches and in centimeters.", svg=measure_two("glue", 3, n_in=5),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="3 inches · about 8 cm"),
