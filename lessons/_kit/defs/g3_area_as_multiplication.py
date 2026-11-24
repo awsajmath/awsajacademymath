@@ -78,7 +78,7 @@ L = dict(
         dict(stars=3, prompt="Circle the 2 rectangles with an area of 12 square units.",
              svg=row(lab(area(3, 4, s=24), "A"), lab(area(2, 6, s=24), "B"), lab(area(3, 5, s=24), "C"), gap=24), work=choices(["A", "B", "C"]),
              a="A (3 × 4 = 12) and B (2 × 6 = 12). C is 15."),
-        dict(stars=3, wide=True, prompt="A classroom floor is 9 m long and 6 m wide. Each tile is 1 square m. Find how many tiles cover it.",
+        dict(stars=3, wide=True, prompt="A classroom floor is 9 m long and 6 m wide. Square meter tiles cover it. Find how many tiles.",
              svg=area(6, 9, s=30, grid=False, top="9 m", left="6 m"), work=SQ("tiles"), a="6 × 9 = 54 tiles"),
     ],
     exit=[

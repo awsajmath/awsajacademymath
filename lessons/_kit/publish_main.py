@@ -407,6 +407,28 @@ def publish_round(ok, push, new_ids):
     return None
 
 
+_last_fetch = [0.0]
+
+
+def fetch_shards(every_s=120):
+    """Copy shard caches pushed by checker machines (branches origin/chk*: handoff/team/publish_cache_*of*.json) into
+    the drafts tree. Only `git fetch` and `git show`: the drafts working tree's branch and index are not touched."""
+    if time.time() - _last_fetch[0] < every_s: return
+    _last_fetch[0] = time.time()
+    if sh(['git', '-C', DRAFT, 'fetch', '-q', 'origin'], check=False, timeout=120).returncode: return
+    refs = sh(['git', '-C', DRAFT, 'for-each-ref', '--format=%(refname:short)', 'refs/remotes/origin/chk*'], check=False).stdout.split()
+    for ref in refs:
+        ls = sh(['git', '-C', DRAFT, 'ls-tree', '--name-only', ref, 'lessons/_kit/handoff/team/'], check=False).stdout.split()
+        for path in ls:
+            if not re.search(r'/publish_cache_\d+of\d+\.json$', path): continue
+            r = sh(['git', '-C', DRAFT, 'show', f'{ref}:{path}'], check=False)
+            if r.returncode: continue
+            try: json.loads(r.stdout)
+            except Exception: continue
+            dst = os.path.join(DRAFT, path); tmp = dst + '.tmp'
+            open(tmp, 'w', encoding='utf-8').write(r.stdout); os.replace(tmp, dst)
+
+
 def read_caches(path):
     """The main cache plus every shard cache (publish_cache_<i>of<N>.json, from --check-only --shard runs)."""
     import glob
@@ -443,6 +465,9 @@ def main(argv):
     cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
 
     def merge():                                  # results from the shard caches (and older hashes) that still match
+        if cache_path == CACHE:
+            try: fetch_shards()
+            except Exception as e: print('  shard fetch failed:', e, flush=True)
         for k, vs in read_caches(cache_path).items():
             c = next((c for c in cands if c['id'] == k), None)
             if c is None or cache.get(k, {}).get('hash') == c['hash']: continue

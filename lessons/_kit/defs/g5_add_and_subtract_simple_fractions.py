@@ -3,7 +3,7 @@ Sources: the step's Guide D teaching guide, teaching slides (same denominator fl
 7/12 − 1/4 and 7/12 + 1/4 on bar models; 3/8 + ?/24 = 13/24; 1/2 − 3/16 − 1/4; Tiny's 3/5 + 1/15 = 4/20) and worksheet
 (add, subtract, difference, part-whole, juice). One denominator is a multiple of the other; no mixed numbers yet.
 Pictures are our own: fraction bars of the same length; for subtraction the parts taken away are crossed out."""
-from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
+from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
                         scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pas, n_as, subbars, addbars, eqs2, coord, W)
 
 E = lambda *it, fs=40: xeq(list(it), fs=fs)
@@ -33,7 +33,7 @@ L = dict(
     intro=dict(
         vocab=[("denominator", "the bottom number: the equal parts in 1 whole"), ("equivalent fractions", "fractions with the same value: 1/4 = 3/12"),
                ("simplify", "divide the numerator and the denominator by the same number")],
-        svg=stack(subbars((7, 12), (1, 4), unit=300), E((7, 12), "−", (3, 12), "=", (4, 12), "=", (1, 3), fs=32)),
+        svg=stack(subbars((7, 12), (1, 4), unit=260), E((7, 12), "−", (3, 12), "=", (4, 12), "=", (1, 3), fs=32)),
         rule="Make the denominators the same. Add or subtract the numerators. The denominator stays the same. Simplify if you can.",
         stem="I change ___ to ___. ___ − ___ = ___. In its simplest form it is ___.",
     ),
@@ -46,7 +46,7 @@ L = dict(
         pas((1, 3), (1, 6), a="2/6 + 1/6 = 3/6 = 1/2"),
         pas((5, 8), (1, 4), "−", a="5/8 − 2/8 = 3/8"),
         dict(prompt="Find the missing numerator.", svg=E((3, 8), "+", (None, 24), "=", (13, 24), fs=46), a="4 (3/8 = 9/24; 9/24 + 4/24 = 13/24)"),
-        dict(prompt="Tiny says 3/5 + 1/15 = 4/20. Is Tiny right?", svg=E((3, 5), "+", (1, 15), "=", (None, 15), "=", (None, None), fs=38),
+        dict(prompt="Tiny says 3/5 + 1/15 = 4/20. Is Tiny right?", svg=col(E((3, 5), "+", (1, 15), "=", (None, 15), fs=38), E("=", (None, None), fs=38), gap=4),
              work=choices(["Yes", "No"]), a="No. 9/15 + 1/15 = 10/15 = 2/3."),
     ],
     youdo=[
@@ -57,10 +57,10 @@ L = dict(
         dict(stars=2, prompt="Find 7/10 − 1/5.", work='<p class="big">7/10 − 1/5 =</p>', calc=True, a="7/10 − 2/10 = 5/10 = 1/2"),
         pas((3, 4), (3, 8), "−", stars=2, bars=False, prompt="A jug has 3/4 liter of juice. Mo drinks 3/8 liter. Find how much is left.",
             a="6/8 − 3/8 = 3/8 liter"),
-        dict(stars=3, prompt="Find 1/2 − 3/16 − 1/4.", work=True, svg=col(E((None, 16), "−", (3, 16), "−", (None, 16), "=", (None, 16), fs=40), gap=4),
+        dict(stars=3, prompt="Find 1/2 − 3/16 − 1/4.", **WORK, svg=col(E((None, 16), "−", (3, 16), "−", (None, 16), fs=40), E("=", (None, 16), fs=40), gap=4),
              a="8/16 − 3/16 − 4/16 = 1/16"),
-        dict(stars=3, prompt="The whole is 9/10. One part is 2/5. Find the other part.", work=True,
-             svg=stack(fbars([R(10, 9, fill=C1, lab=(9, 10)), R(5, 2, fill=C2, lab=(2, 5))], unit=300, h=44, fs=30), E((9, 10), "−", (None, 10), "=", (None, 10), "=", (None, None), fs=36)),
+        dict(stars=3, prompt="The whole is 9/10. One part is 2/5. Find the other part.", **WORK,
+             svg=stack(fbars([R(10, 9, fill=C1, lab=(9, 10)), R(5, 2, fill=C2, lab=(2, 5))], unit=230, h=44, fs=30), col(E((9, 10), "−", (None, 10), "=", (None, 10), fs=36), E("=", (None, None), fs=36), gap=4)),
              a="9/10 − 4/10 = 5/10 = 1/2"),
     ],
     exit=[

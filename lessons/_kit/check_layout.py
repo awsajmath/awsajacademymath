@@ -512,6 +512,27 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 if dig and ops and min(ops) < .8 * max(dig):
                     add('FAIL', pi, S.label(anc, el), 'num-size', f'operator {min(ops) / S.mm:.1f} mm beside {max(dig) / S.mm:.1f} mm digits (want at least 0.8 x)')
 
+    # ---- multi-step problems have a grid working area of at least 40% of their row (teacher, 24 Nov)
+    try:
+        import render_html as _RH2
+        W4 = _RH2.warm4(L)
+    except Exception: W4 = []
+    def prob_of(q):
+        kind, _, i = (q or '').partition('-')
+        try:
+            if kind == 'warm': return W4[int(i)]
+            return L[{'pre': 'prereq'}.get(kind, kind)][int(i)]
+        except (KeyError, ValueError, IndexError): return None
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            if 'cell' not in _cls(el) or S.first(el)[1] is not b: continue
+            pr = prob_of(el.get('data-q'))
+            if pr is None or not R2.is_multistep(dict(pr)): continue
+            gw = sum(S.w(x) for x, a in P['boxes'] if el in a and ({'mgrid', 'gridpad', 'cgrid'} & _cls(x.element)))
+            row = S.w(b) if 'full' in _cls(el) else S.w(P['pbody']) if P['pbody'] is not None else S.w(b)
+            if gw < .4 * row - 1: add('FAIL', pi, S.label(anc, el), 'grid', f'multi-step problem has {gw:.0f} mm of grid working space, needs 40% of its row ({.4 * row:.0f} mm)')
+
     # ---- every problem links to its own teacher wording and tools (player guide: LESSON.guideProblems[data-q])
     try:
         import render_html as _RH

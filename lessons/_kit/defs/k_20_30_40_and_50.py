@@ -4,12 +4,17 @@ TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redr
 then full ten frames, bundles of 10 straws, base 10 tens, a Base 10 | Number | How many tens? table, labeled
 picture choices, a bean-bag hoop and bags of 10 dates."""
 import svg
-from lessons import SBOX, choices, yes_no, _gd
+from lessons import SBOX, choices, yes_no
 from defs.k_number_bonds_to_10 import wshapes
 from defs._k_w09 import tfn, trk, rods, bundles, tens_tab, trays
 from defs._k_w10 import hoop_throw
 from defs._g1_w10 import packs10
 from defs._w07_k import scatter, options, loose, named, ribbons, fr, frs, pick, _w
+from defs._yb18 import gd as _gd, upgrade, nc, big, wq, Wm, nl20, dice
+_tfn, _rods, _bundles = tfn, rods, bundles
+tfn = lambda *a, **k: _tfn(*a, **k) if k.get("write") else nc(_tfn(*a, **k))
+rods = lambda *a, **k: nc(_rods(*a, **k))
+bundles = lambda *a, **k: nc(_bundles(*a, **k))
 
 STEM = "There are {S} tens in {B}."
 
@@ -172,3 +177,52 @@ for p, g in zip(L["exit"], [
     _gd(point="1 more ten.", reveals="50. Students who write 41 added 1 one, not 1 ten.", ell="Read “1 more ten” aloud with a rod.",
         tier2="Read aloud; allow rods.", watch="Writing 41. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb18 (24 Nov): spaced 4-box warm-up, student line, intro / steps / tools on every note ----------
+WARM4 = [
+    Wm(wq("How many dots?", dice(5), "{B}"), "5", "How many dots?", "Counting", "fluency"),
+    Wm(wq("Circle the <b>longer</b> ribbon.", ribbons(120, 220)), "the bottom ribbon", "Circle the longer ribbon.", "Length", "last term"),
+    Wm(wq("Count back. Write the number.", trk([10, 9, 8, None], cell=62, h=58, fs=27)), "7", "Count back: 10, 9, 8, ___", "Count back", "last month"),
+    Wm(wq("What number is the arrow on?", nl20(arrow=17, lo=10, hi=20, unit=42, fs=26), "{B}"), "17", "What number is the arrow on?", "Number line", "last week"),
+]
+TF = lambda n: {"k": "tenframe", "count": n, "frames": max(1, (n + 9) // 10)}
+BU = lambda t, o=0: {"k": "bundles", "tens": t, "ones": o}
+H10 = lambda *s: {"k": "hundred", "end": 50, "window": [1, 50], "shade": list(s)}
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we look at a full ten frame.", steps=["Look: every box is full.", "A full frame is 10.", "Write 10."], tools=[TF(10)]),
+        dict(intro="In this problem we find the tens and ones in 12.", steps=["Count the full frame: 1 ten.", "Count the rest: 2 ones.", "Write 1 and 2."], tools=[TF(12), BU(1, 2)]),
+        dict(intro="In this problem we count 2 tens.", steps=["Touch each rod: 10, 20.", "Write 20."], tools=[BU(2)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we put 30 counters into ten frames.", steps=["Loose counters are hard to count.", "Fill one frame at a time.", "Count the full frames: 10, 20, 30.", "Say: “I have made 30.”"],
+             tools=[TF(30), {"k": "counters", "n": 30}], point="Groups of 10 are quicker to count than ones: 3 full tens is 30 ones."),
+        dict(intro="In this problem we count bundles of 10 straws.", steps=["Touch each bundle.", "Count in tens: 10, 20, 30, 40, 50.", "Write 50 straws and 5 tens."], tools=[BU(5)]),
+        dict(intro="In this problem we count tens rods.", steps=["Count the rods: 4 tens.", "Count in tens: 10, 20, 30, 40.", "Write 4 and 40."], tools=[BU(4), H10(10, 20, 30, 40)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we find the pictures that show 30.", steps=["Count the tens in each picture.", "Look for ones left over.", "Exactly 3 full tens is 30.", "Circle A and C."], tools=[TF(30), BU(2, 1)]),
+        dict(intro="In this problem we complete a tens table.", steps=["Count the rods in each row.", "Count in tens to find the number.", "Write the tens and the number."], tools=[BU(3)]),
+        dict(intro="In this problem Mo scores 10 points for each bean bag.", steps=["Count in tens: 10, 20, 30, 40, 50.", "Draw 1 bean bag for each 10.", "Count the bean bags: 5."],
+             tools=[{"k": "numberline", "from": 0, "to": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]]}]),
+        dict(intro="In this problem we check Tiny's idea about 19 and 20.", steps=["20 has 2 full tens.", "19 has 1 ten and 9 ones.", "More tens is greater.", "Circle no and greater."], tools=[TF(19), TF(20)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we count bundles of straws.", tools=[BU(3)]),
+        dict(intro="In this problem we find the ones and tens in 20.", tools=[TF(20)]),
+        dict(intro="In this problem we count tens rods.", tools=[BU(5)]),
+        dict(intro="In this problem we count in tens on a track.", tools=[H10(10, 20, 30, 40, 50)]),
+        dict(intro="In this problem we find the pictures that show 40.", tools=[BU(4), TF(40)]),
+        dict(intro="In this problem Noor has 1 more ten than Ali.", tools=[BU(3)]),
+        dict(intro="In this problem each bag has 10 dates.", tools=[BU(5)]),
+        dict(intro="In this problem we check Tiny's idea about 5 tens.", tools=[TF(50)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we count 4 full ten frames.", steps=["Count the frames in tens: 10, 20, 30, 40.", "Write 4 and 40."]),
+        dict(intro="In this problem Sam has 1 more ten than Ron.", steps=["Ron has 4 tens: 40.", "1 more ten: 5 tens.", "Write 50."]),
+    ],
+}, WARM4, "In this lesson we will make 20, 30, 40 and 50 with tens. We will count the tens: 10, 20, 30.",
+   "Say the dice number without counting, then check; lay real ribbons side by side; count back on fingers; count on from 10 along the line.",
+   learn=dict(intro="In this part we learn 3 words: ones, ten, tens.",
+              point="10 ones make 1 ten. Counting in tens is faster: 3 tens is 30 ones, so we say 10, 20, 30."))

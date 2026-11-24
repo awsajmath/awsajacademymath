@@ -46,5 +46,105 @@
    "layout: 2 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 13.7 mm right; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
   ],
   "checked": "2026-11-24 20:56"
+ },
+ "PK_Composition_of_1_2_and_3": {
+  "hash": "3dbf021f26578f02952b83739f751250921878e68f6dc22f8cc22e5e17a9336d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:56"
+ },
+ "PK_Compare_numbers_to_10": {
+  "hash": "2134fb9c3744988da4a3bf3eb3959c6fa0765c4cf875f8c22ae7bf958e5987ba",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:56"
+ },
+ "PK_Composition_of_1_5": {
+  "hash": "9c9be0edb90356e02a9714b35fe74c7a5ed475e2387a16babdd8a0d8696dbb09",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Composition_of_4_and_5": {
+  "hash": "fed8d512f2b9c1aee6b52ca97a0211a5a9de466ebd485af0c3c8c40eec456ebe",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Composition_to_10": {
+  "hash": "8aa6165e0a17cf307f472edce8e01706f563b710cdfad8961bb3b23755697ba8",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Exit 1 space: picture uses 19% of the free height in its cell (14 of 72 mm): scale it up; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Doubles_to_10_find_a_double": {
+  "hash": "cc0e999f333565af8365b25f58b1ba12a2c9cb9011e9d879cb0b196ebcb7a61b",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Exit 1 space: picture uses 25% of the free height in its cell (18 of 72 mm): scale it up; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Find_0_to_5": {
+  "hash": "5e886bda8a4480655a29651c803cb80ed824f434e78c1a4668ed099946db1ff1",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Introduce_zero": {
+  "hash": "d601dcaf87287249e9f743e7447031fbf0cd3ca8925f0f56af930795d10640c0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Make_pairs_odd_and_even": {
+  "hash": "66742ef00deaff533c4ff748d010218887acd0b2fcd48bcdf6984605550b74b4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Represent_0_to_5": {
+  "hash": "d4ce2803d80dd2de8660a815ecea11f7ea73e18138acb12ea8301924239b993d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Sort_objects_to_a_type": {
+  "hash": "a9c6efd50f30162eedc32795cbd5bece1492b27d2a8d4a9083c1830d8c5d92ac",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Subitise_0_to_5": {
+  "hash": "7284f6b6548a05c537e492589d348596c9556e484bb813b8134d536f22e0c024",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Subitise_4_and_5": {
+  "hash": "29d8f776d01743bd17ed6ee9988b2b5a4ca2bbf08b2bbd04fc8277a6a1f7cb58",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Take_away": {
+  "hash": "c75d6b24abf3038f9f3a914911cd93c8186257e22c1fe4f1851b0c4a2c425c04",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Verbal_counting_beyond_20": {
+  "hash": "927085a9ac5bb1069100cbff5d64e8431e8ad7724b3a18f5296ffb78dac1a1fe",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Verbal_counting_patterns": {
+  "hash": "eca6b9b87bcc31bc33f9d4042e608d0d605eec9b8dccd7e3e066ac60e7e251d4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:01"
  }
 }

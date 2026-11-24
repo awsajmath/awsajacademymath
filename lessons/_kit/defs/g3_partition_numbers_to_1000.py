@@ -4,15 +4,16 @@ and its Guide D teaching guide (Curriculum Hub). MW4K core sheets for this step:
 28 (value of the underlined digit). Pictures are redrawn: base-10 and counters in place value order for SPED/ELL."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import eqs
 from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 
 def ns(n, k=3, given=None):
     """number sentence: n = ___ + ___ + ___ (given = {index: value} fills some parts)."""
     given = given or {}
     parts = [str(given[i]) if i in given else BOX for i in range(k)]
-    return f'<p class="frame">{n} = ' + ' + '.join(parts) + '</p>'
+    return eqs(f"{n} = " + " + ".join("[]" if p == BOX else p for p in parts))
 
-HTO = f'<p class="frame hto">{SBOX} hundreds {SBOX} tens {SBOX} ones</p>'
+HTO = eqs("[] hundreds [] tens [] ones", fs=30, bw=60, bh=46)
 
 L = dict(
     id="G3_Partition_numbers_to_1000", warm_h=30, check_h=48,
@@ -25,7 +26,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">47 = {SBOX} + 40</p>', a="7", slide="47 = ___ + 40"),
         dict(q=f'Complete. <div class="vis">{svg.part_whole(93, [90, None], r=26)}</div>', a="3", slide="93 = 90 + ___"),
-        dict(q=f'What is the <b>3</b> worth in 38?{choices([3, 30])}', a="30", slide="What is the 3 worth in 38?  3 or 30?"),
+        dict(q=f'Circle what the <b>3</b> is worth in 38.{choices([3, 30])}', a="30", slide="What is the 3 worth in 38?  3 or 30?"),
     ],
     intro=dict(
         vocab=[("partition", "split into parts"), ("hundreds, tens, ones", "the 3 places"), ("place holder", "a 0 that keeps a place")],
@@ -47,7 +48,7 @@ L = dict(
              notes="ASK: 'Which counters are hundreds?' Sort them first: 100s, then 10s, then 1s. Count each group, then write the values."),
         dict(prompt="Complete the part-whole model.", svg=svg.part_whole(735, [700, None, None]), work=ns(735, 3, {0: 700}), a="30 and 5. 735 = 700 + 30 + 5",
              notes="ASK: 'What is the 3 worth? What is the 5 worth?' Partners say the stem together."),
-        dict(prompt="What number is shown? Partition it.", svg=svg.pv_chart(6, 3, 1), work=HTO + f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>',
+        dict(prompt="Write the number shown. Partition it.", svg=svg.pv_chart(6, 3, 1), work=eqs("[] hundreds [] tens [] ones", "[] = [] + [] + []", fs=30, bw=60, bh=46),
              a="6 hundreds, 3 tens, 1 one. 631 = 600 + 30 + 1",
              notes="Count each column. SAY: 'There are 6 hundreds, 3 tens and 1 one. The number is 631.' Then the values."),
         dict(prompt="Partition 283.", svg=svg.base10_hto(2, 8, 3), work=ns(283, 3, {0: 200}), a="283 = 200 + 80 + 3",
@@ -56,22 +57,22 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Partition 364.", svg=svg.base10_hto(3, 6, 4), work=ns(364, 3, {0: 300}), a="364 = 300 + 60 + 4"),
         dict(stars=1, prompt="Complete the part-whole model.", svg=svg.part_whole(491, [400, None, None]), work=ns(491), a="491 = 400 + 90 + 1"),
-        dict(stars=1, prompt="What number is shown? Partition it.", svg=svg.pv_counters(2, 1, 6), work=f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>',
+        dict(stars=1, prompt="Write the number shown. Partition it.", svg=svg.pv_counters(2, 1, 6), work=eqs("[] = [] + [] + []"),
              a="216 = 200 + 10 + 6"),
-        dict(stars=2, prompt="Complete.", work=f'<p class="frame">328 = {BOX} + 20 + 8</p><p class="frame">249 = 200 + {BOX} + 9</p><p class="frame">804 = {BOX} + 4</p>',
+        dict(stars=2, prompt="Complete.", work=eqs("328 = [] + 20 + 8", "249 = 200 + [] + 9", "804 = [] + 4"),
              a="300 · 40 · 800"),
-        dict(stars=2, prompt="What number is shown? Partition it.", svg=svg.pv_chart(5, 0, 7), work=f'<p class="frame">{BOX} = {BOX} + {BOX}</p>',
+        dict(stars=2, prompt="Write the number shown. Partition it.", svg=svg.pv_chart(5, 0, 7), work=eqs("[] = [] + []"),
              a="507 = 500 + 7"),
         dict(stars=2, prompt="Tiny says 435 = 4 + 3 + 5. Is Tiny correct?", svg=svg.speech("Tiny", "435 = 4 + 3 + 5", 200),
              work=yes_no() + ns(435), a="No. 435 = 400 + 30 + 5"),
         dict(stars=3, prompt="Use all 3 cards. Make a number greater than 500. Partition it.", svg=svg.digit_cards([3, 8, 6]),
-             work=f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>', a="e.g. 638 = 600 + 30 + 8 (or 683, 836, 863)"),
-        dict(stars=3, prompt="What are the missing numbers?", work=f'<p class="frame">{BOX} = 900 + 40</p><p class="frame">{BOX} = 700 + 5</p><p class="frame">{BOX} = 60 + 3 + 200</p>',
+             work=eqs("[] = [] + [] + []"), a="e.g. 638 = 600 + 30 + 8 (or 683, 836, 863)"),
+        dict(stars=3, prompt="Find the missing numbers.", work=eqs("[] = 900 + 40", "[] = 700 + 5", "[] = 60 + 3 + 200"),
              a="940 · 705 · 263"),
     ],
     exit=[
         dict(wide=True, prompt="Partition 486.", work=ns(486), a="486 = 400 + 80 + 6"),
-        dict(wide=True, prompt="Complete.", work=f'<p class="frame">250 = 200 + {BOX}</p><p class="frame">405 = 400 + {BOX}</p>', a="50 · 5"),
+        dict(wide=True, prompt="Complete.", work=eqs("250 = 200 + []", "405 = 400 + []"), a="50 · 5"),
     ],
 )
 
@@ -215,3 +216,53 @@ for p, g in zip(L["exit"], [
         watch="Writing 405 = 400 + 50 or 250 = 200 + 5. Note it for tomorrow.",
         reveals="The place-holder zero. Students who write 405 = 400 + 50 need tomorrow's pre-teach."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design (year batch yb04): spaced 4-box warm-up, student line, intro, steps and tools on every note ----------
+from lessons import money_svg  # noqa: E402
+PV = lambda n: {"k": "pvchart", "digits": n}
+PWT = lambda w, parts: {"k": "partwhole", "whole": w, "parts": parts}
+upgrade(L, warm4=[
+    W(big("63 − 28 ="), "35", "63 − 28 = ___", "Add and subtract", "fluency", calc=True),
+    W(f'Subtract the fractions.{big(f"7/8 − 3/8 = {BOX}")}', "4/8", "7/8 − 3/8 = ___", "Fractions", "last week"),
+    W(f'Write the total.{vis(money_svg([1], [25], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 1.25", "A QR 1 note and a 0.25 coin. Total = QR ___",
+      "Money", "last month"),
+    W(f'Circle the longer length.{choices(["45 cm", "1 m"])}', "1 m", "Circle the longer length: 45 cm or 1 m.", "Measurement", "last term"),
+], student_intro="In this lesson we will partition 3-digit numbers into hundreds, tens and ones.",
+   warm_tier2="Read the boxes aloud. Have a 100 square, fraction strips, play QR notes and coins, and a meter stick.",
+   learn=dict(intro="In this lesson we will partition numbers to 1,000."),
+   extra={
+    "prereq": [
+        dict(intro="In this problem we partition 47.", steps=["47 is 4 tens and 7 ones.", "4 tens = 40.", "Write 7."], tools=[PWT(47, [40, 7]), PV(47)]),
+        dict(intro="In this problem we find the missing part of 93.", steps=["The whole is 93.", "One part is 90.", "93 − 90 = 3."], tools=[PWT(93, [90, "?"])]),
+        dict(intro="In this problem we find what the 3 is worth in 38.", steps=["Find the place of the 3: tens.", "3 tens = 30.", "Circle 30."], tools=[PV(38)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we partition 259.", steps=["Count the hundreds: 2. Worth 200.", "Count the tens: 5. Worth 50.", "Count the ones: 9.", "Write 259 = 200 + 50 + 9."],
+             tools=[PV(259), PWT(259, [200, 50, 9])]),
+        dict(intro="In this problem we partition 182 in a part-whole model.", steps=["Write the whole: 182.", "Hundreds part: 100.", "Tens part: 80. Ones part: 2.", "Write the number sentence."],
+             tools=[PWT(182, [100, 80, 2])]),
+        dict(intro="In this problem we partition 609. There are no tens.", steps=["6 hundreds = 600.", "0 tens: nothing to write.", "9 ones = 9.", "Write 609 = 600 + 9."],
+             tools=[PV(609)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we sort the counters and partition 425.", steps=["Sort: hundreds, tens, ones.", "Count each group: 4, 2, 5.", "Write the values: 400 + 20 + 5."], tools=[PV(425)]),
+        dict(intro="In this problem we complete the part-whole model for 735.", steps=["The 7 is worth 700.", "The 3 is worth 30.", "The 5 is worth 5."], tools=[PWT(735, [700, "?", "?"])]),
+        dict(intro="In this problem we read the place value chart and partition the number.", steps=["Count each column: 6, 3, 1.", "The number is 631.", "Write 600 + 30 + 1."], tools=[PV(631)]),
+        dict(intro="In this problem we partition 283.", steps=["2 hundreds = 200.", "8 tens = 80.", "3 ones = 3."], tools=[PV(283), PWT(283, [200, 80, 3])]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we partition 364.", tools=[PV(364)]),
+        dict(intro="In this problem we complete the part-whole model for 491.", tools=[PWT(491, [400, "?", "?"])]),
+        dict(intro="In this problem we write the number shown by counters and partition it.", tools=[PV(216)]),
+        dict(intro="In this problem we find the missing parts.", tools=[PV(328), PV(804)]),
+        dict(intro="In this problem we read a chart with no tens and partition the number.", tools=[PV(507)]),
+        dict(intro="In this problem we check Tiny: 435 = 4 + 3 + 5.", tools=[PV(435), PWT(435, [400, 30, 5])]),
+        dict(intro="In this problem we make a number greater than 500 with 3 cards.", tools=[PV(638)]),
+        dict(intro="In this problem we find the numbers from their parts.", tools=[PV(940), PV(705), PV(263)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we partition 486.", steps=["400 + 80 + 6."], tools=[PV(486)]),
+        dict(intro="In this problem we partition 250 and 405 into 2 parts.", steps=["250 = 200 + 50.", "405 = 400 + 5."], tools=[PV(250), PV(405)]),
+    ],
+})

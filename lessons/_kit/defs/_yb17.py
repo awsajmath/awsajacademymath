@@ -666,7 +666,7 @@ def pas(f1, f2, op="+", bars=True, split=False, prompt=None, simp_line=True, **k
     work = eqs2(f1, f2, op, simp_line=simp_line)
     d = dict(prompt=prompt or f"Find {fs_(f1)} {op} {fs_(f2)}.")
     if bars is True:
-        top = addbars(f1, f2, total=False, split=split, lab_total=None) if op == "+" else subbars(f1, f2, split=split)
+        top = addbars(f1, f2, total=False, split=split, lab_total=None, unit=230) if op == "+" else subbars(f1, f2, split=split, unit=230)
         d["svg"] = stack(top, work, gap=22)
     elif bars:
         d["svg"] = stack(bars, work, gap=22)
@@ -722,24 +722,22 @@ def cmp_work(a, b, D=None, fs=36, conv_line=True):
     """compare a and b: '2/3 = □/12   3/4 = □/12' then '2/3 ◯ 3/4' (D None: only the circle line)."""
     lines = []
     if D and conv_line:
-        items = []
         for t in (a, b):
             if t[-1] != D:
-                items += ([t, "=", (None, D)] if not items else ["   ", t, "=", (None, D)])
-        if items:
-            lines.append(xeq(items, fs=fs * 0.9))
+                lines.append(xeq([t, "=", (None, D)], fs=fs))
     lines.append(xeq([a, "o", b], fs=fs + 6))
     return W(col(*lines, gap=8))
 
 
-def cmp_bars(a, b, D=None, unit=300, h=44, fs=30):
+def cmp_bars(a, b, D=None, unit=240, h=44, fs=30):
     """two bars of the same length (cut into D parts when D is given, so the parts line up)."""
     r1 = R(D, a[0] * D // a[1], fill=C1, lab=a) if D else R(a[1], a[0], fill=C1, lab=a)
     r2 = R(D, b[0] * D // b[1], fill=C2, lab=b) if D else R(b[1], b[0], fill=C2, lab=b)
     return fbars([r1, r2], unit=unit, h=h, fs=fs)
 
 
-def pcmp(a, b, D=None, bars=True, prompt="Write &lt;, &gt; or =.", split=True, **kw):
+def pcmp(f1, f2, D=None, bars=True, prompt="Write &lt;, &gt; or =.", split=True, **kw):
+    a, b = f1, f2
     work = cmp_work(a, b, D)
     d = dict(prompt=prompt)
     if bars is True:
@@ -774,7 +772,7 @@ def coord(x, y, label, xmax=6, ymax=5, cell=34):
     return col(grid(xmax, ymax, cell=cell, pts=[(x, y, label)]), pair(label, None, None, fs=30, bw=46), gap=8)
 
 
-def fl(d, hi=1, w=260, fs=34, k=None, box=True, lab=(), name=None, mixed=False, given=None):
+def fl(d, hi=1, w=210, fs=34, k=None, box=True, lab=(), name=None, mixed=False, given=None):
     """a fraction number line 0..hi in steps of 1/d: whole numbers labeled, fraction labels at the steps in lab,
     tick k marked (orange dot and arrow) with a write-in fraction under it (box=True), or a given label (given=(n, d)).
     name: a letter on the left (A, B) for a pair of lines. mixed=True writes labels past 1 as mixed numbers."""
@@ -811,6 +809,19 @@ def fl(d, hi=1, w=260, fs=34, k=None, box=True, lab=(), name=None, mixed=False, 
     return W(s) if (k is not None and box and not given) else s
 
 
-def fl2(d1, d2, k1, k2, hi=1, w=260, fs=34, lab1=(), lab2=(), box1=True, box2=True, given1=None, given2=None):
+def fl2(d1, d2, k1, k2, hi=1, w=210, fs=34, lab1=(), lab2=(), box1=True, box2=True, given1=None, given2=None):
     """two lines of the same length (A over B): the same point marked on both."""
     return col(fl(d1, hi, w, fs, k1, box1, lab1, "A", given=given1), fl(d2, hi, w, fs, k2, box2, lab2, "B", given=given2), gap=4)
+
+
+def _work_ok():
+    """work=True (multi-step grid area, Tim 24 Nov) only once the slide renderer accepts it (render_html.py)."""
+    try:
+        import os
+        src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "render_html.py"), encoding="utf-8").read()
+        return "is True" in src and "work" in src[src.find("is True") - 200:src.find("is True") + 50]
+    except Exception:
+        return False
+
+
+WORK = {"work": True} if _work_ok() else {}

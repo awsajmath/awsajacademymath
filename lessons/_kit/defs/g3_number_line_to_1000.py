@@ -4,7 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn large,
 write-in boxes, for SPED/ELL (defs/_g3_place_value.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big, fit  # noqa: E402  (24 Nov design: intro, steps and tools added below)
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big, fit, eq  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_place_value import nline
 
 # the lesson routine as a sentence frame
@@ -21,9 +21,9 @@ L = dict(
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 3",
     prereq=[
-        dict(q=f'Find 100 less than 700.<p class="big">{BOX}</p>', a="600", slide="100 less than 700 = ___"),
-        dict(q=f'10 groups of 100 make 1,000.<p class="big">1,000 ÷ 10 = {SBOX}</p>', a="100", slide="1,000 ÷ 10 = ___"),
-        dict(q=f'Count the <b>intervals</b> (gaps).{vis(fit(nline(0, 100, 5, W=300), 1.6))}{fr(f"{BOX} intervals")}', a="5", slide="How many intervals (gaps) from 0 to 100?"),
+        dict(q=f'100 less than 700?{big(BOX)}', a="600", slide="100 less than 700 = ___"),
+        dict(q=vis(eq(["1,000", "÷", "10", "=", None], fs=34, bw=70, bh=50)), a="100", slide="1,000 ÷ 10 = ___"),
+        dict(q=f'Find each gap.{vis(fit(nline(0, 100, 5, W=300), 1.4))}{big(BOX)}', a="20", slide="0 to 100 in 5 equal intervals. Each interval = ___"),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("difference", "end − start"), ("midpoint", "halfway between two marks")],
@@ -92,7 +92,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A big number line: find the whole, count the gaps, divide, then count on or halve.</p>
 <h4>Avoid</h4><p>Rounding and comparing numbers. They are later steps. Never read an arrow before finding the interval value.</p>""",
     "Warm-up": "",  # set by upgrade() below
-    "Check": """<h4>Prerequisite check</h4><ul><li>100 less than 700: 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Count intervals, not marks: 0 to 100 with 5 gaps.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>100 less than 700: 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Each interval: 0 to 100 in 5 gaps is 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot divide the whole by the number of intervals, every later step stalls: the whole method is a division. Secure 1,000 ÷ 10 = 100 and a bar model 100 ÷ 5 = 20 first, then return to the number line. Run the TA pre-teach (0 to 100 line, count gaps, halve for midpoints).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the difference between the start and the end?”</li><li>“How many intervals? Count the gaps.”</li><li>“Whole ÷ intervals: what is each step worth?”</li><li>“Halfway between these two: what is the midpoint?”</li></ul>
@@ -250,7 +250,11 @@ upgrade(L, warm4=[
              tools=[NL(0, 1000, 100, labels="all", marks=[700, 600])]),
         dict(intro="In this problem we divide 1,000 by 10.", steps=["10 groups of 100 make 1,000.", "So each group is 100.", "Write 100."],
              tools=[{"k": "equalgroups", "groups": 10, "each": 100, "total": 1000}, {"k": "pvchart", "digits": 1000}]),
-        dict(intro="In this problem we count the intervals from 0 to 100.", steps=["Point to each gap.", "Count the gaps: 5.", "Write 5."],
+        dict(intro="In this problem we find each interval from 0 to 100.", steps=["The difference is 100.", "There are 5 intervals.", "100 ÷ 5 = 20."],
+             point="Each interval is the whole shared equally: 100 ÷ 5 = 20. This is the routine for the whole lesson.",
+             say="“5 equal gaps make 100. What is one gap worth?”", ell="Teach: “interval = gap”. Frame: “Each interval is ___.”",
+             tier2="Draw a 0 to 100 line with 5 gaps. Count on in 20s.",
+             watch="Writing 5 (the number of gaps). Response: “5 gaps. What is ONE gap worth?”",
              tools=[NL(0, 100, 20, labels="ends")]),
     ],
     "ido": [

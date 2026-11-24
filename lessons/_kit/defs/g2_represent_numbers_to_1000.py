@@ -20,7 +20,7 @@ def mixed(h, t, o):
 
 
 def labelled(letter, pic):
-    t = svg._svg(40, 60, f'<text x="6" y="42" font-family="Andika, sans-serif" font-size="30" font-weight="700">{letter}</text>')
+    t = svg._svg(86, 60, f'<text x="4" y="42" font-family="Andika, sans-serif" font-size="30" font-weight="700">{letter}</text>')
     return svg.side_by_side(t, pic, gap=8)
 
 
@@ -53,7 +53,7 @@ L = dict(
              notes="THINK ALOUD: 'The pieces are mixed up. I sort them first: hundreds, then tens, then ones.' Circle each kind in a different color. SAY: 'The order of the pieces does not change the number: 316.'"),
     ],
     wedo=[
-        dict(prompt="There are 100 sweets in each box. How many sweets?", svg=mixed(6, 0, 5),
+        dict(prompt="Count the sweets. A box has 100.", svg=mixed(6, 0, 5),
              work=eq("{B} sweets"), a="605 sweets (6 hundreds, 0 tens, 5 ones)",
              notes="Count the boxes in 100s, then the ones. ASK: 'How many tens?' (none.) SAY: 'We write 0 in the tens place: 605.'"),
         dict(prompt="Circle 342 crayons.", svg=_w(mixed(5, 6, 5)), work="",
@@ -69,7 +69,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="What number is shown?", svg=B10(4, 3, 1), work=eq("{B}"), a="431"),
         dict(stars=1, prompt="The pieces are mixed up. What number is shown?", svg=base10_jumble(5, 2, 9, s=7, maxw=380), work=eq("{B}"), a="529"),
-        dict(stars=1, prompt="There are 100 sweets in each box and 10 in each bag. How many sweets?", svg=mixed(2, 7, 0),
+        dict(stars=1, prompt="Count the sweets. A box has 100. A bag has 10.", svg=mixed(2, 7, 0),
              work=eq("{B} sweets"), a="270 sweets"),
         dict(stars=2, prompt="Complete the part-whole model.", svg=svg.part_whole(None, [500, 20, 7]), work="", a="527"),
         dict(stars=2, wide=True, prompt="Draw base 10 to show 540.", svg=pv3(0, 0, 0, blank=True, cw=190), work="",

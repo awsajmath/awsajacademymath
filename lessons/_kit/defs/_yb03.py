@@ -54,7 +54,7 @@ def counter(cx, cy, r, kind):
             f'<text x="{cx}" y="{cy+fs*0.35:.1f}" {_F} font-weight="700" font-size="{fs:.1f}" fill="{tc}" text-anchor="middle">{v}</text>')
 
 
-def pv3(h, t, o, cw=150, r=17, mode="counters", heads=("Hundreds", "Tens", "Ones"), blank=False):
+def pv3(h, t, o, cw=150, r=17, mode="counters", heads=("Hundreds", "Tens", "Ones"), blank=False, kinds=("h", "t", "o")):
     """place value chart Hundreds | Tens | Ones with labeled counters (2 columns of up to 5 in each place).
     mode 'digits' writes the digits instead; blank=True leaves it empty to draw in."""
     hh = 36
@@ -62,6 +62,7 @@ def pv3(h, t, o, cw=150, r=17, mode="counters", heads=("Hundreds", "Tens", "Ones
     bh = 9 + per * (2 * r + 5) if mode == "counters" else 70
     body = ""
     for i, (k, n) in enumerate((("h", h), ("t", t), ("o", o))):
+        kc = kinds[i]
         x = 2 + i * cw
         body += (f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{PV_HEAD[k]}" stroke="#222" stroke-width="1.8"/>'
                  f'<text x="{x+cw/2}" y="{2+hh/2+7}" {_F} font-size="20" font-weight="700" text-anchor="middle">{heads[i]}</text>'
@@ -73,7 +74,7 @@ def pv3(h, t, o, cw=150, r=17, mode="counters", heads=("Hundreds", "Tens", "Ones
             d = 2 * r + 5
             x0 = x + cw / 2 - (ncol - 1) * d / 2
             for j in range(n):
-                body += counter(x0 + (j // per) * d, 2 + hh + 7 + r + (j % per) * d, r, k)
+                body += counter(x0 + (j // per) * d, 2 + hh + 7 + r + (j % per) * d, r, kc)
         else:
             body += f'<text x="{x+cw/2}" y="{2+hh+bh/2+15}" {_F} font-weight="700" font-size="42" text-anchor="middle">{n}</text>'
     s = svg._svg(4 + 3 * cw, 4 + hh + bh, body)

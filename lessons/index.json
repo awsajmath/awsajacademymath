@@ -56,7 +56,8 @@
    "title": "Add two 2-digit numbers (across a 10)",
    "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-add-two-2-digit-numbers-across-a-10/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
    "ccss": "1.NBT.C.4"
   },
@@ -502,6 +503,17 @@
    "extra": "lessons/g2-hundreds/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 4",
+   "ccss": "2.NBT.A.1"
+  },
+  {
+   "id": "G2_Hundreds_tens_and_ones",
+   "grade": "G2",
+   "title": "Hundreds, tens and ones",
+   "path": "lessons/g2-hundreds-tens-and-ones/",
+   "sheet": "lessons/g2-hundreds-tens-and-ones/sheet.pdf",
+   "extra": "lessons/g2-hundreds-tens-and-ones/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 8",
    "ccss": "2.NBT.A.1"
   },
   {
@@ -1060,7 +1072,8 @@
    "title": "Partition numbers to 1,000",
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -1733,6 +1746,17 @@
    "ccss": "5.NBT.B.7"
   },
   {
+   "id": "G5_Add_and_subtract_simple_fractions",
+   "grade": "G5",
+   "title": "Add and subtract simple fractions",
+   "path": "lessons/g5-add-and-subtract-simple-fractions/",
+   "sheet": "lessons/g5-add-and-subtract-simple-fractions/sheet.pdf",
+   "extra": "lessons/g5-add-and-subtract-simple-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 5",
+   "ccss": "5.NF.A.1"
+  },
+  {
    "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
    "grade": "G5",
    "title": "Classify two-dimensional figures in a hierarchy",
@@ -1762,6 +1786,28 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 3",
    "ccss": "4.OA.B.4, 6.NS.B.4"
+  },
+  {
+   "id": "G5_Compare_and_order_denominator",
+   "grade": "G5",
+   "title": "Compare and order (denominator)",
+   "path": "lessons/g5-compare-and-order-denominator/",
+   "sheet": "lessons/g5-compare-and-order-denominator/sheet.pdf",
+   "extra": "lessons/g5-compare-and-order-denominator/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 3",
+   "ccss": "4.NF.A.2"
+  },
+  {
+   "id": "G5_Compare_and_order_numerator",
+   "grade": "G5",
+   "title": "Compare and order (numerator)",
+   "path": "lessons/g5-compare-and-order-numerator/",
+   "sheet": "lessons/g5-compare-and-order-numerator/sheet.pdf",
+   "extra": "lessons/g5-compare-and-order-numerator/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 4",
+   "ccss": "4.NF.A.2"
   },
   {
    "id": "G5_Compare_digit_values",
@@ -2089,7 +2135,8 @@
    "title": "20, 30, 40 and 50",
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-20-30-40-and-50/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
@@ -2210,6 +2257,17 @@
    "ccss": "K.CC.A.1, 2.NBT.A.2"
   },
   {
+   "id": "K_Doubles",
+   "grade": "K",
+   "title": "Doubles",
+   "path": "lessons/k-doubles/",
+   "sheet": "lessons/k-doubles/sheet.pdf",
+   "extra": "lessons/k-doubles/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 4",
+   "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
    "id": "K_Estimate_on_a_number_line_to_50",
    "grade": "K",
    "title": "Estimate on a number line to 50",
@@ -2247,7 +2305,7 @@
    "path": "lessons/k-find-a-part/",
    "sheet": "lessons/k-find-a-part/sheet.pdf",
    "extra": "lessons/k-find-a-part/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
    "ccss": "K.OA.A.3"
   },
@@ -2271,6 +2329,17 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 1",
    "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "K_Missing_number_problems",
+   "grade": "K",
+   "title": "Missing number problems",
+   "path": "lessons/k-missing-number-problems/",
+   "sheet": "lessons/k-missing-number-problems/sheet.pdf",
+   "extra": "lessons/k-missing-number-problems/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 10",
+   "ccss": "K.OA.A.1, 1.OA.D.8"
   },
   {
    "id": "K_Number_bonds_to_10",
@@ -2336,13 +2405,24 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "K_Subtraction_on_a_number_line",
+   "grade": "K",
+   "title": "Subtraction on a number line",
+   "path": "lessons/k-subtraction-on-a-number-line/",
+   "sheet": "lessons/k-subtraction-on-a-number-line/sheet.pdf",
+   "extra": "lessons/k-subtraction-on-a-number-line/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 16",
+   "ccss": "K.OA.A.1"
+  },
+  {
    "id": "K_Systematic_number_bonds_within_10",
    "grade": "K",
    "title": "Systematic number bonds within 10",
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
    "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },

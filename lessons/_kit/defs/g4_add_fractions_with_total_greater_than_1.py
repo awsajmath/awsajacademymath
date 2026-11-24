@@ -3,7 +3,7 @@ Sources: the step's Guide D teaching guide, teaching slides (2/3 + 5/6 on bars t
 3/5 + 1/2 + 6/10, Annie's 11/20 + 4/5 km) and worksheet (bars, additions, tins, missing numerators).
 One denominator is a multiple of the other; the total passes 1, so the improper answer is also written as a mixed number.
 Pictures are our own: fraction bars of the same length; the total runs into a second whole bar."""
-from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
+from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
                         addbars, scale, n_add, n_gen, tools_fb, tools_fl, tools_imp, tools_mx, stack, MC, eqa, markall, vis, padd, times_bars)
 import svg as _s
 
@@ -59,7 +59,7 @@ L = dict(
         dict(stars=2, prompt="Find 7/9 + 2/3.", work='<p class="big">7/9 + 2/3 =</p>', calc=True, a="7/9 + 6/9 = 13/9 = 1 4/9"),
         padd((3, 4), (5, 8), stars=2, bars=False, prompt="Ali walks 3/4 km. Then Ali walks 5/8 km. Find how far Ali walks.",
              a="6/8 + 5/8 = 11/8 = 1 3/8 km"),
-        dict(stars=3, prompt="Find 3/5 + 1/2 + 6/10.", svg=col(E((3, 5), "+", (1, 2), "+", (6, 10), fs=40),
+        dict(stars=3, prompt="Find 3/5 + 1/2 + 6/10.", **WORK, svg=col(E((3, 5), "+", (1, 2), "+", (6, 10), fs=40),
                                                                 E("=", (None, 10), "+", (None, 10), "+", (None, 10), fs=40),
                                                                 E("=", (None, 10), "=", ("m", None, None, 10), fs=40), gap=4),
              a="6/10 + 5/10 + 6/10 = 17/10 = 1 7/10"),

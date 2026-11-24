@@ -3,7 +3,7 @@ Sources: the step's Guide D teaching guide, teaching slides (bars with the same 
 3/7 and 6/11 by a common numerator or a common denominator; 2 3/8 and 2 1/5; 5/7, 3/8, 2/9 against 1/2) and worksheet
 (strips and the rule, scores, mixed numbers, method choice). Pictures are our own: bars of the same length with the same
 number of parts shaded, so the smaller parts show."""
-from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
+from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
                         scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pcmp, cmp_bars, cmp_work, order_row, seq, W)
 
 E = lambda *it, fs=40: xeq(list(it), fs=fs)
@@ -11,16 +11,12 @@ FL = lambda dens, marks=None: tools_fl(dens, 1, marks)
 
 
 def bars3(fr):
-    return fbars([R(t[1], t[0], fill=c, lab=t) for t, c in zip(fr, (C1, C2, C3))], unit=300, h=40, fs=28)
+    return fbars([R(t[1], t[0], fill=c, lab=t) for t, c in zip(fr, (C1, C2, C3))], unit=240, h=40, fs=28)
 
 
 def cnum(a, b, N, fs=36):
     """common numerator working: 'a = N/□   b = N/□' then 'a ◯ b'."""
-    items = []
-    for t in (a, b):
-        if t[0] != N:
-            items += ([t, "=", (N, None)] if not items else ["   ", t, "=", (N, None)])
-    lines = [xeq(items, fs=fs * 0.9)] if items else []
+    lines = [xeq([t, "=", (N, None)], fs=fs) for t in (a, b) if t[0] != N]
     lines.append(xeq([a, "o", b], fs=fs + 6))
     return W(col(*lines, gap=8))
 
@@ -96,7 +92,7 @@ L = dict(
         dict(stars=2, prompt="Write &lt;, &gt; or =.", svg=cnum((3, 8), (6, 13), 6), a="3/8 = 6/16; 6/16 &lt; 6/13, so 3/8 &lt; 6/13"),
         dict(stars=3, prompt="Compare each fraction with 1/2. Circle the greater fraction.", svg=E((5, 7), "and", (3, 8), fs=44),
              work=choices(["5/7", "3/8"]), a="5/7 (5/7 &gt; 1/2 and 3/8 &lt; 1/2)"),
-        dict(stars=3, prompt="Write &lt;, &gt; or =.", svg=E(("m", 2, 3, 8), "o", ("m", 2, 1, 5), fs=44), work=True,
+        dict(stars=3, prompt="Write &lt;, &gt; or =.", svg=E(("m", 2, 3, 8), "o", ("m", 2, 1, 5), fs=44), **WORK,
              a="The wholes are the same. 3/8 = 3/8 and 1/5 = 3/15; 3/8 &gt; 3/15, so 2 3/8 &gt; 2 1/5"),
     ],
     exit=[

@@ -3,7 +3,7 @@ Sources: the step's Guide D teaching guide, teaching slides (same denominator: c
 11/18 > 2/3; one denominator a multiple of the other: change one; neither: find a common multiple and change both;
 Rosie and Amir's cakes 5/6 and 4/5) and worksheet (compare, order sets, explain). Pictures are our own: two bars of the
 same length cut into the common denominator, so the parts line up; a < > = circle to write in."""
-from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
+from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
                         scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pcmp, cmp_bars, cmp_work, order_row,
                         coord, flist, W)
 
@@ -13,11 +13,7 @@ FL = lambda dens, marks=None: tools_fl(dens, 1, marks)
 
 def order3(fr, D, asc=True):
     """three fractions: the change line (to D) and the order row."""
-    items = []
-    for t in fr:
-        if t[1] != D:
-            items += ([t, "=", (None, D)] if not items else ["   ", t, "=", (None, D)])
-    lines = [xeq(items, fs=30)] if items else []
+    lines = [xeq([t, "=", (None, D)], fs=34) for t in fr if t[1] != D]
     lines.append(order_row(3, "<" if asc else ">", fs=36, asc=asc))
     return W(col(*lines, gap=8))
 
@@ -71,9 +67,9 @@ L = dict(
         pcmp((5, 6), (2, 3), 6, stars=2, bars=False, a="5/6 &gt; 4/6, so 5/6 &gt; 2/3"),
         pcmp((3, 4), (5, 6), 12, stars=2, bars=False, a="9/12 &lt; 10/12, so 3/4 &lt; 5/6"),
         dict(stars=2, prompt="Order from smallest to greatest.", svg=order3([(2, 3), (5, 9), (7, 9)], 9), a="6/9, 5/9, 7/9: 5/9, 2/3, 7/9"),
-        dict(stars=3, prompt="Amir eats 5/6 of a cake. Rosie eats 4/5 of the same size cake. Who eats more?", work=True,
+        dict(stars=3, prompt="Amir eats 5/6 of a cake. Rosie eats 4/5 of the same size cake. Who eats more?", **WORK,
              svg=cmp_work((5, 6), (4, 5), 30), a="25/30 &gt; 24/30. Amir eats more."),
-        dict(stars=3, prompt="Order from smallest to greatest.", svg=order3([(3, 4), (5, 8), (7, 12)], 24), work=True,
+        dict(stars=3, prompt="Order from smallest to greatest.", svg=order3([(3, 4), (5, 8), (7, 12)], 24), **WORK,
              a="18/24, 15/24, 14/24: 7/12, 5/8, 3/4"),
     ],
     exit=[
