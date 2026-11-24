@@ -45,19 +45,19 @@ def _box(q, pic, a, slide, strand, when, topic, help_):
 # ---------- fluency ----------
 def dots(n):
     return _box("Count the dots.", die(n, s=130), str(n), "Count the dots.", "Number", "fluency",
-                "counting dots", "touch each dot as you count")
+                "counting dots", "touch each dot once; the last number says how many")
 
 
 def fingers(n):
     return _box("Count the fingers.", hand(n, s=140), str(n), "Count the fingers.", "Number", "fluency",
-                "counting fingers", "show the same fingers and count them")
+                "counting fingers", "show the same fingers on your hand and count them")
 
 
 def nextnum(seq):
     nx = seq[-1] + 1
     return _box("Find the next number.", side(numcards(seq, w=64, h=76, fs=50, gap=16, write=False), _qbox(68), gap=16),
                 str(nx), f'{", ".join(map(str, seq))}, ... Find the next number.', "Number", "fluency",
-                "the next number", "count along a floor number track")
+                "the next number", "step along a floor number track: the next number is 1 more")
 
 
 # ---------- before school ----------
@@ -76,7 +76,7 @@ def same(target, kinds, when="last month"):
     i = kinds.index(target)
     where = ["on the left", "in the middle", "on the right"][i] if len(kinds) == 3 else f"number {i + 1}"
     return _box("Circle the one that is the same.", stack(_target(target, 90), _opts(kinds, s=74), gap=26), f"the {target} ({where})",
-                "Circle the one that is the same.", "Matching", when, "matching", "hold up a real object and find its match")
+                "Circle the one that is the same.", "Matching", when, "matching", "hold up a real object; compare its shape and color to find the match")
 
 
 def more(kind, a, b, word="more", when="last month"):
@@ -84,7 +84,7 @@ def more(kind, a, b, word="more", when="last month"):
     return _box(f'Circle the set with <b>{word}</b>.',
                 side(F(grid_of(kind, a, per=3, s=56, gap=12)), F(grid_of(kind, b, per=3, s=56, gap=12)), gap=30),
                 f"the set on the {big} ({max(a, b) if word == 'more' else min(a, b)} {_pl(kind)})", f"Circle the set with {word}.",
-                "Compare amounts", when, "compare amounts", "line the two sets up one to one")
+                "Compare amounts", when, "compare amounts", "line the two sets up one to one: the set with some left over has more")
 
 
 # ---------- size, mass, capacity (Block 2, Block 8) ----------
@@ -92,7 +92,7 @@ def big(kind, word="big", order="bs", when="last month"):
     left = (order == "bs") == (word == "big")
     return _box(f'Circle the <b>{word}</b> {kind}.', bigsmall(kind, big=130, small=64, order=order),
                 f"the {word} {kind} (on the {'left' if left else 'right'})", f"Circle the {word} {kind}.", "Size", when,
-                "big and small", "hold a big and a small real object")
+                "big and small", "stand a big and a small real object side by side")
 
 
 def heavy(a, b, heavier="right", word="heavier", when="last term"):
@@ -100,14 +100,14 @@ def heavy(a, b, heavier="right", word="heavier", when="last term"):
     name = b if pick == "right" else a
     return _box(f'Circle the <b>{word}</b> one.', balance(a, b, heavy=heavier),
                 f"the {name} (its side is {'down' if word == 'heavier' else 'up'})", f"Circle the {word} one.", "Mass", when,
-                "heavier and lighter", "hold the two real objects, one in each hand")
+                "heavier and lighter", "hold one object in each hand: the heavier one pushes the pan down")
 
 
 def full(kind="cup", word="full", when="last term"):
     ans = "left" if word == "full" else "right"
     return _box(f'Circle the <b>{word}</b> {kind}.', side(container(kind, 1.0, s=140), container(kind, 0.0, s=140), gap=50),
                 f"the {word} {kind} (on the {ans})", f"Circle the {word} {kind}.", "Capacity", when,
-                "full and empty", "pour water into a real cup")
+                "full and empty", "pour water into a real cup up to the top: full")
 
 
 # ---------- patterns (Block 2) ----------
@@ -116,7 +116,7 @@ def pattern_next(kinds, choices, ans, when="last month"):
     where = ["on the left", "in the middle", "on the right"][i]
     return _box("Circle what comes next.", stack(_pattern(kinds), _opts(choices, s=62), gap=22),
                 f"the {ans} ({where})", f"{', '.join(kinds)}, ... Circle what comes next.", "Patterns", when,
-                "patterns", "say the pattern aloud together")
+                "patterns", "say the pattern aloud together and find the part that repeats")
 
 
 # ---------- numbers ----------
@@ -124,7 +124,7 @@ def count(kind, n, nums, when="last month"):
     return _box(f'Count the {_pl(kind)}. Circle the number.',
                 stack(line_of(kind, n, s=66, gap=18), numcards(nums, w=64, h=76, fs=50, gap=26, write=False), gap=22),
                 str(n), f"Count the {_pl(kind)}. Circle the number.", "Number", when, "counting",
-                "put a counter on each picture as you count")
+                "put a counter on each picture; the last number says how many")
 
 
 def one_more(kind, n, nums, when="last week"):
@@ -133,13 +133,13 @@ def one_more(kind, n, nums, when="last week"):
     pic = stack(side(line_of(kind, n, s=66, gap=14), extra, gap=34), numcards(nums, w=64, h=76, fs=50, gap=26, write=False), gap=22)
     return _box(f'Count the {_pl(kind)} and 1 more. Circle the number.', pic, str(n + 1),
                 f"Count {n} {_pl(kind)} and 1 more. Circle the number.", "Number", when, "1 more",
-                "put 1 more real counter and count forwards")
+                "put 1 more real counter and count on from the number you have")
 
 
 def zero(kind="cookie", n=2, when="last month"):
     return _box("Circle the plate with <b>0</b>.", side(plate_of(n, kind, s=150), plate_of(0, s=150), gap=40),
                 "the empty plate (on the right)", "Circle the plate with 0.", "Number", when, "zero",
-                "show a real empty plate: 0")
+                "show a real empty plate: nothing on it is 0")
 
 
 # ---------- shapes, position, time ----------
@@ -147,7 +147,7 @@ def shape_pick(target, kinds, name, when="last month"):
     i = kinds.index(target)
     where = ["on the left", "in the middle", "on the right"][i]
     return _box(f'Circle the <b>{name}</b>.', side(*[F(shape(k, s=96)) for k in kinds], gap=24), f"the {name} ({where})",
-                f"Circle the {name}.", "Shapes", when, "shapes", "trace each shape with a finger")
+                f"Circle the {name}.", "Shapes", when, "shapes", "trace each shape with a finger and count its corners")
 
 
 def position(item, where, ref, other, word=None, when="last month"):
@@ -161,7 +161,7 @@ def position(item, where, ref, other, word=None, when="last month"):
 def night(when="last month"):
     return _box("Circle the <b>night</b> picture.", side(sky(True, s=130), sky(False, s=130), gap=30),
                 "the picture on the right (the moon)", "Circle the night picture.", "Time", when, "day and night",
-                "talk about what we see at night")
+                "talk about what we see in the sky at night")
 
 
 # ---------- put the 4 boxes on a lesson ----------
@@ -187,7 +187,7 @@ def w4(L, boxes):
         "Read every box aloud. Children point first, then circle."
     L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
                           steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
-                          point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+                          point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder. Ask “How do you know?” so children explain with the picture.",
                           tier2=tier)
     return L
 

@@ -78,7 +78,7 @@
     const gOpen = document.body.classList.contains('guideopen');
     // the tool column (dock.js, "Side by side") also takes its width off the slide area
     const dockW = window.AwsajDock && window.AwsajDock.reserve ? window.AwsajDock.reserve() : 0;
-    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0) - dockW, h = window.innerHeight - 64;
+    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0) - dockW, h = window.innerHeight - 64 - ((window.AwsajNav && window.AwsajNav.top) || 0);   // nav.js top bar
     scale = Math.min(w / 1600, h / 900) * 0.995;
     stage.style.transform = `scale(${scale})`;
   }
@@ -1155,4 +1155,10 @@
     if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
   }
+  // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
+  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
+    go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
+    sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
+      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+      let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
 })();

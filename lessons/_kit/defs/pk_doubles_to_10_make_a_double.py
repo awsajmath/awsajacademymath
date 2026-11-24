@@ -42,7 +42,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 12",
     warm_domains=["Mass", "Number"],
     prereq=[
-        dict(q=f'Count the top row. Circle the number.{V(side(dframe(3, 0, s=50), numcards([2, 3, 4], w=60, h=72, fs=46), gap=30))}', a="3",
+        dict(q=f'Count the top row. Circle the number.{V(stack(dframe(3, 0, s=50), numcards([2, 3, 4], w=60, h=72, fs=46), gap=18))}', a="3",
              slide="Count the top row. Circle the number."),
         dict(q=f'Circle the double.{V(side(F(dframe(2, 2, s=44, cols=3)), F(dframe(2, 3, s=44, cols=3)), gap=30))}', a="the left frame (2 and 2)",
              slide="Circle the double: the same in each row."),
@@ -84,7 +84,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw the same spots on the other wing.", svg=ladybird(3, 0, s=230, write=True),
              a="3 spots drawn: double 3 is 6"),
-        dict(stars=1, prompt="Draw the same in the bottom row. Make double 2.", svg=dframe(2, 0, s=60, cols=3, write=True),
+        dict(stars=1, prompt="Draw the same in the bottom row. Show double 2.", svg=dframe(2, 0, s=60, cols=3, write=True),
              a="2 dots drawn in the bottom row: double 2 is 4"),
         dict(stars=2, prompt="Draw the same dots on the other side.", svg=domino(4, 0, s=130).replace('<svg ', '<svg data-write="1" ', 1),
              a="4 dots drawn on the empty side: double 4 is 8"),

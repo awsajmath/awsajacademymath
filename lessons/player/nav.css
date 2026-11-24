@@ -1,0 +1,56 @@
+/* Top bar: ☰ Contents and 🖨 Print (nav.js). Load after player.css. */
+body.hasnav #wrap,body.hasnav #sheet{top:52px}
+body.hasnav #guide{top:58px}
+#navbar{position:fixed;left:0;right:0;top:0;height:52px;background:#1d1d1d;border-bottom:1px solid #333;display:flex;align-items:center;gap:12px;padding:0 10px;z-index:49;color:#eee;font:15px Lexend,'Segoe UI',sans-serif}
+#navbar .nb{height:42px;border-radius:10px;padding:0 18px;font:700 18px Lexend,'Segoe UI',sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px;flex:none;white-space:nowrap}
+#navbar .nb .ni{font-size:20px;line-height:1}
+#navbar .nb-toc{background:#0f766e;color:#fff;border:2px solid #5fc9bd}
+#navbar .nb-toc:hover,#navbar .nb-toc.on{background:#14958a}
+#navbar .nb-print{background:#ffd23f;color:#1b1b1b;border:2px solid #fff;box-shadow:0 0 0 3px rgba(255,210,63,.3);margin-left:auto}
+#navbar .nb-print:hover,#navbar .nb-print.on{background:#ffe27a}
+#navWhere{font-size:15px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+#navWhere b{color:#fff}
+#navTitle{flex:1 1 auto;min-width:0;text-align:center;font:700 16px Lexend,sans-serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#navTitle small{font-weight:400;color:#bbb;font-size:14px}
+@media (max-width:900px){#navTitle{display:none}#navbar .nb{padding:0 12px;font-size:16px}}
+body.dock-zoom #navbar{display:none}
+/* the sheet view's Print (with my writing) is in the Print menu now */
+body.navprint #printBtn{display:none}
+
+/* pop-up panels (under the top bar) */
+.navpop{position:fixed;top:58px;z-index:70;display:none;flex-direction:column;background:#fff;color:#1b1b1b;border-radius:14px;
+  box-shadow:0 14px 44px rgba(0,0,0,.45);border:2px solid #1d1d1d;max-height:calc(100vh - 140px);font:16px Lexend,'Segoe UI',sans-serif;overflow:hidden}
+.navpop.open{display:flex}
+#navTocBox{left:10px;width:min(640px,calc(100vw - 20px))}
+#navPrintBox{right:10px;width:min(430px,calc(100vw - 20px))}
+.navpop .nph{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#1d1d1d;color:#fff;flex:none}
+.navpop .nph b{font-size:18px}
+.navpop .npx{margin-left:auto;background:#333;color:#fff;border:1px solid #555;border-radius:8px;height:38px;min-width:40px;font-size:18px;cursor:pointer}
+.navpop .seg{display:inline-flex;border:2px solid #fff;border-radius:10px;overflow:hidden;margin-left:8px}
+.navpop .seg button{border:0;background:#3a3f48;color:#eee;font:700 14px Lexend,sans-serif;padding:7px 12px;cursor:pointer}
+.navpop .seg button.on{background:#ffd23f;color:#1b1b1b}
+.navpop .npb{overflow:auto;padding:8px 12px 12px}
+/* contents */
+.ntp{display:flex;align-items:flex-start;gap:8px;border-left:6px solid var(--pc);border-radius:8px;padding:5px 8px 5px 8px;margin:5px 0;background:#f6f7f9}
+.ntp.here{background:#fffbe6;outline:2px solid #ffc400}
+.ntsec{display:flex;align-items:center;gap:9px;flex:none;width:168px;min-height:40px;text-align:left;background:none;border:0;padding:6px 2px;font:700 19px Lexend,sans-serif;color:#111;cursor:pointer;border-radius:6px}
+.ntsec:hover:not([disabled]){background:#e9edf3}
+.ntsec .dot{width:14px;height:14px;border-radius:50%;background:var(--pc);flex:none}
+.ntsec small{display:none}.ntp.here .ntsec{color:#7a5400}
+.ntis{display:flex;flex-wrap:wrap;gap:6px;padding:0;flex:1;min-width:0}
+.npnote{font:13px Lexend,sans-serif;color:#555;margin:2px 2px 6px}
+.nti{min-width:46px;height:40px;padding:0 12px;border-radius:9px;border:2px solid var(--pc);background:#fff;color:#111;font:700 16px Lexend,sans-serif;cursor:pointer}
+.nti:hover:not([disabled]){background:var(--pc);color:#fff}
+.nti.here{background:#ffd23f;border-color:#b38600}
+.navpop button[disabled]{opacity:.38;cursor:default}
+/* print */
+.nps{font:700 12px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#666;margin:10px 2px 4px}
+.npi-row{display:flex;gap:6px;align-items:stretch;margin:6px 0}
+.npi{flex:1;display:flex;align-items:center;gap:12px;text-align:left;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:10px 12px;cursor:pointer;color:#111}
+.npi:hover{background:#ffd23f;border-color:#b38600}
+.npi .ic{font-size:26px;line-height:1;flex:none;width:32px;text-align:center}
+.npi b{display:block;font:700 18px Lexend,sans-serif}.npi small{display:block;font:13.5px Lexend,sans-serif;color:#555;margin-top:2px}
+.npo{display:flex;align-items:center;padding:0 10px;border-radius:12px;border:2px solid #c9d6ea;color:#1F5FA8;font:700 13px Lexend,sans-serif;text-decoration:none;white-space:nowrap}
+.npo:hover{background:#e7f0fb}
+#navPrintFrame{position:fixed;right:0;bottom:0;width:2px;height:2px;border:0;opacity:0;pointer-events:none}
+@media print{#navbar,.navpop,#navPrintFrame{display:none!important}}

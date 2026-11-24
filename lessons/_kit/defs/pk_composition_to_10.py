@@ -75,9 +75,9 @@ L = dict(
              notes="Children work with a partner: one finds a part, the other finds the part that makes 8. "
                    "Check by counting all. Ask: 'Is there another way to make 8?' (4 and 4, 5 and 3)"),
         dict(prompt="Find the dots on the bottom. The top shows 4.", svg=side(dice(4, s=150), stack(NC(7, .8), qbox(80), gap=20), gap=60),
-             a="3: the top and the bottom of a dice always make 7",
-             notes="SAY: 'I have a secret: the top and the bottom of a dice always make 7.' Roll: 4 on top. "
-                   "ASK: '4 and what make 7?' Count on: 5, 6, 7: 3. Turn the dice over: 3! Try more rolls."),
+             a="3 (4 and 3 make 7; turn the dice to check)",
+             notes="Roll a big dice. Turn it over and count top and bottom together: 7. Roll again and count again: 7. "
+                   "ASK: 'Is it 7 every time? How do you know?' Then: 4 on top. '4 and what make 7?' Show 4 fingers, count on 5, 6, 7: 3 more fingers. Turn the dice over to check: 3."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle 2 plates that make 5.", svg=_w(stack(NC(5, .7), plates(3, 2, 4, r=13, step=30), gap=18)),
@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Resources</h4><p>Dot plates 0 to 10, a spinner 5 to 10, ten frames, dice, picture cards 0 to 10 for the magic number game, play dough and sprinkles.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>The whole is 7: 4 and 3.</li><li>The whole is 10: 6 and 4 (count on from 6).</li></ol>
 <h4>Watch for</h4><ul><li><b>Picks any two plates:</b> “Count all the dots. Is it the whole?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Two plates that make 6, 9 and 8, then the magic dice (the top and bottom make 7).</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Two plates that make 6, 9 and 8, then the magic dice (children count top and bottom and find they make 7).</p>
 <h4>Watch for</h4><ul><li><b>Says only one part:</b> “What is the other part?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Dot plates, counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: two plates that make a whole to 6. Leave 10 (★★) and drawing 8 two ways (★★★) until wholes to 6 are secure.</p>""",
@@ -172,10 +172,10 @@ for p, g in zip(L["wedo"], [
         tools=[PW(8, 2, 6), TF(2, 6)],
         point="2 and 6 make 8; there are other ways.", say="“Is there another way to make 8?”", student="“2 and 6 make 8.”",
         ell="Partner talk with the stem.", tier2="Use 8 counters and split them.", watch="Thinking only one way works. Response: “Try 4 and 4.”"),
-    _gd(intro="Magic dice: the top and bottom make 7.",
+    _gd(intro="In this problem we find the dots on the bottom.",
         steps=["The top shows 4.", "Count on to 7: 5, 6, 7.", "That is 3.", "Turn the dice: 3!"],
         tools=[PW(7, 4, "?"), {"k": "dots"}],
-        point="Find the missing part of 7.", say="“4 and what make 7?”", student="“The bottom is 3.”",
+        point="7 is the whole and 4 is one part. The rest of 7 is the other part: 3.", say="“4 and what make 7? How do you know?”", student="“The bottom is 3.”",
         ell="Frame: “4 and ___ make 7.”", tier2="7 counters: cover 4, count the rest.", watch="Saying 4 again. Response: “Count on from 4 to 7.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

@@ -53,6 +53,7 @@ def tenframe(n=0, kind="counter", s=60, col=None, cols=None, write=False):
         if i < n:
             c = cols[i] if cols else col
             body += _item(kind, x + s / 2, y + s / 2, s * 0.76, c)
+    if not write: body += '<g data-cell="0"></g>'   # a picture, not write-in cells: the sheet must not size the frame as number boxes (data-cell marker, not an off-white fill)
     out = svg._svg(5 * s + 8, 2 * s + 8, body)
     return _w(out) if write else out
 
@@ -183,6 +184,7 @@ def dframe(top=0, bottom=0, s=60, cols=5, ct="R", cb="B", write=False):
             body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
             if i < n:
                 body += _item("counter", x + s / 2, y + s / 2, s * 0.76, c)
+    if not write: body += '<g data-cell="0"></g>'   # a picture, not write-in cells: the sheet must not size the frame as number boxes (data-cell marker, not an off-white fill)
     out = svg._svg(cols * s + 8, 2 * s + 8, body)
     return _w(out) if write else out
 
@@ -240,6 +242,7 @@ def vframe(n, s=54, col="R"):
         body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
         if i < n:
             body += _item("counter", x + s / 2, y + s / 2, s * 0.78, col)
+    body += '<g data-cell="0"></g>'   # a picture, not write-in cells: the sheet must not size the frame as number boxes (data-cell marker, not an off-white fill)
     return svg._svg(2 * s + 8, 5 * s + 8, body)
 
 

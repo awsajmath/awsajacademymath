@@ -28,7 +28,7 @@ L = dict(
     warm_domains=["Height", "Number"],
     prereq=[
         dict(q=f'Count the stars.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="Count the stars."),
-        dict(q=f'Circle the ten frame with <b>10</b>.{V(side(tenframe(9, s=48), tenframe(10, s=48), gap=40))}', a="the full frame", slide="Circle the ten frame with 10."),
+        dict(q=f'Circle the ten frame with <b>10</b>.{V(stack(tenframe(9, s=48), tenframe(10, s=48), gap=20))}', a="the full frame", slide="Circle the ten frame with 10."),
     ],
     intro=dict(
         vocab=[("altogether", "all of them"), ("arrangement", "the way we lay them out"), ("the same", "not changed")],

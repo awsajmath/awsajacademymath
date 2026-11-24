@@ -328,9 +328,10 @@ def tenframe(n=0, s=60, col=RED, write=False):
     body = ""
     for i in range(10):
         x, y = 4 + (i % 5) * s, 4 + (i // 5) * s
-        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#fefefe" stroke="{INK}" stroke-width="2.6"/>'   # not pure white: a box to color, not a number box
+        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
         if i < n:
             body += f'<circle cx="{x+s/2}" cy="{y+s/2}" r="{s*0.36}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>'
+    body += '<g data-cell="0"></g>'   # always a box to color, not a number box (data-cell marker, not an off-white fill)
     out = svg._svg(5 * s + 8, 2 * s + 8, body)
     return _w(out) if write else out
 
