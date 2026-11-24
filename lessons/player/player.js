@@ -56,6 +56,7 @@
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
+  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕ Extra Practice</button>
   <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
   <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
 </div>`);
@@ -75,7 +76,9 @@
 
   function fit() {
     const gOpen = document.body.classList.contains('guideopen');
-    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0), h = window.innerHeight - 64;
+    // the tool column (dock.js, "Side by side") also takes its width off the slide area
+    const dockW = window.AwsajDock && window.AwsajDock.reserve ? window.AwsajDock.reserve() : 0;
+    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0) - dockW, h = window.innerHeight - 64;
     scale = Math.min(w / 1600, h / 900) * 0.995;
     stage.style.transform = `scale(${scale})`;
   }
@@ -492,9 +495,9 @@
         (frac ? '<span>each whole in <input type="number" min="2" max="60" class="d"> parts</span>'
               : `<span${open ? ' hidden' : ''}>step <input type="number" step="any" class="s"></span>`) +
         ' <button class="go">Draw</button> <button class="lb"></button>' +
-        (jumps.length ? ' <button class="nj"></button> <button class="aj">All jumps</button> <button class="hj">Hide jumps</button>' : '') +
+        (jumps.length ? ' <button class="nj"></button> <button class="aj" title="Show every jump at once">Show all</button> <button class="hj" title="Hide the jumps and start again">Hide all</button>' : '') +
         '</div><div class="svg nlsvg"></div><div class="nlhint">Tap a number to show or hide it.' + (anyQ ? ' Tap ? to see the answer.' : '') +
-        (jumps.length ? ' Tap above the line for the next jump.' : '') + '</div>';
+        (jumps.length ? ' The jumps are hidden: tap Next jump (or above the line) to show them one by one, or Show all.' : '') + '</div>';
       const q = s => b.querySelector(s), inA = q('.a'), inZ = q('.z'), inS = q('.s'), inD = q('.d'), box = q('.svg');
       inA.value = a0; inZ.value = z0; if (inS) inS.value = s0; if (inD) inD.value = D0;
       const render = () => {
@@ -601,7 +604,7 @@
           else if (r.j.t) g += `<text x="${xm}" y="${y1 - r.h - 10}" font-size="${jfs}" font-weight="700" text-anchor="middle" fill="#1F5FA8" pointer-events="none">${esc(r.j.t)}</text>`;
         });
         box.innerHTML = g + '</svg>';
-        const nj = q('.nj'); if (nj) { nj.textContent = `Next jump ▶ (${shown}/${jumps.length})`; nj.disabled = shown >= jumps.length; }
+        const nj = q('.nj'); if (nj) { nj.textContent = `Next jump ▶ (${shown}/${jumps.length})`; nj.disabled = shown >= jumps.length; q('.aj').disabled = shown >= jumps.length; q('.hj').disabled = !shown; }
         q('.lb').textContent = 'Labels: ' + ({ set: 'some', all: 'all', ends: 'ends', none: 'none' })[lmode];
       };
       q('.go').onclick = render;
@@ -917,6 +920,78 @@
     f.style.left = (m.l * 100) + '%'; f.style.width = ((m.r - m.l) * 100) + '%';
     pg.el.appendChild(f); renderGuide();
   }
+  /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
+     ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
+     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+  const GKIND = [
+    ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
+    ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
+    ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+  const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;   // these need no small label
+  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
+  function noteKind(t) { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; }
+  function shapeHost(el) {
+    const top = [], lead = [], tools = [], blocks = []; let part = null;
+    const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
+      if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
+    [...el.childNodes].forEach(n => {
+      if (n.nodeType === 3 && !n.textContent.trim()) return;
+      if (n.nodeType === 1 && n.matches('.gph, .gqh')) return top.push(n);
+      if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
+      if (n.nodeType === 1 && n.tagName === 'H4') {
+        const t = n.textContent.trim(), k = noteKind(t);
+        const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
+        part = { sub, nodes: [] }; blockOf(k[0], k[2]).parts.push(part); return;
+      }
+      if (part) return part.nodes.push(n);
+      // a student-facing line before any heading still goes first
+      if (STU_RE.test(n.textContent || '')) { part = null; blockOf('stu', 'For the class').parts.push({ sub: '', nodes: [n] }); return; }
+      lead.push(n);
+    });
+    const ORDER_K = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
+    blocks.sort((a, b) => ORDER_K.indexOf(a.kind) - ORDER_K.indexOf(b.kind));
+    el.textContent = '';
+    top.forEach(n => el.appendChild(n));
+    const add = b => {
+      const d = document.createElement('div'); d.className = 'gblk k-' + b.kind;
+      const h = document.createElement('div'); h.className = 'gbh'; h.textContent = b.label; d.appendChild(h);
+      b.parts.forEach(pt => {
+        const l = document.createElement('div'); l.className = 'gbl';
+        if (pt.sub) { const s = document.createElement('b'); s.className = 'gsub'; s.textContent = pt.sub + ': ';
+          const f = pt.nodes[0]; if (f && f.nodeType === 1 && f.tagName === 'P') f.insertBefore(s, f.firstChild); else l.appendChild(s); }
+        pt.nodes.forEach(n => l.appendChild(n)); d.appendChild(l);
+      });
+      el.appendChild(d);
+    };
+    blocks.filter(b => b.kind === 'stu').forEach(add);
+    lead.forEach(n => el.appendChild(n));
+    blocks.filter(b => b.kind !== 'stu').forEach(add);
+    tools.forEach(n => el.appendChild(n));
+  }
+  function shapeNotes(html) {
+    const box = document.createElement('div'); box.innerHTML = html;
+    [box, ...box.querySelectorAll('*')].filter(e => [...e.children].some(c => c.tagName === 'H4')).forEach(shapeHost);
+    return box.innerHTML;
+  }
+  // the lesson's student line and its key words (English, Arabic script, English-letter transliteration)
+  const vocabList = () => (L.vocab || L.keyWords || []).map(v => {
+    const isAr = x => /[؀-ۿ]/.test(x || '');
+    if (Array.isArray(v)) return isAr(v[1]) ? { en: v[0], ar: v[1], tr: v[2] } : { en: v[0], m: v[1], ar: v[2], tr: v[3] };
+    return v && typeof v === 'object' ? { en: v.en || v.w || v.term || v.word, m: v.m || v.meaning, ar: v.ar || v.arabic, tr: v.tr || v.translit } : { en: String(v) };
+  }).filter(v => v.en);
+  function lessonCard() {
+    const si = L.studentIntro || L.student_intro || '', vs = vocabList();
+    let h = si ? `<div class="gblk k-stu"><div class="gbh">For the class</div><div class="gbl"><p>${si}</p></div></div>` : '';
+    if (vs.length) h += '<div class="gblk k-kw"><div class="gbh">Key words</div><ul class="gkwl">' + vs.map(v =>
+      `<li><b class="kwen">${esc(v.en)}</b>` + (v.ar ? `<span class="kwar" lang="ar" dir="rtl">${esc(v.ar)}</span>` : '') +
+      (v.tr ? `<i class="kwtr">${esc(v.tr)}</i>` : '') + (v.m ? `<span class="kwm">${esc(v.m)}</span>` : '') + '</li>').join('') + '</ul></div>';
+    return h ? `<div class="glesson">${h}</div>` : '';
+  }
+  const withIntro = (html, intro) => intro && !STU_RE.test(html.replace(/<[^>]+>/g, ' ')) ? `<h4>Introduce</h4><p>${intro}</p>` + html : html;
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -924,27 +999,27 @@
     let html = '';
     if (guideWhole) {
       $('guideTitle').textContent = 'Guide D · whole lesson';
-      html = ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
+      html = lessonCard() + ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
     } else if (mode === 'sheet' && sheetQ && GP[sheetQ.q]) {
       const gq = GP[sheetQ.q];
       $('guideTitle').textContent = 'Guide D · Sheet page ' + (sheetQ.p + 1) + ' · ' + gq.label;
-      if (gq.html) html += `<div class="gthis"><div class="gph">This problem: ${gq.label}</div>${gq.html}</div>`;
+      if (gq.sec === 'Learn') html += lessonCard();
+      if (gq.html || gq.intro) html += `<div class="gthis"><div class="gph">This problem: ${gq.label}</div>${withIntro(gq.html || '', gq.intro)}</div>`;
       if (G[gq.sec]) html += `<div class="gpart"><div class="gph">This part of the lesson: ${gq.sec}</div>${G[gq.sec]}</div>`;
       if (G.Sheet) html += `<div class="gpart"><div class="gph">Student sheet</div>${G.Sheet}</div>`;
     } else if (mode === 'sheet') {
       $('guideTitle').textContent = 'Guide D · Student sheet';
-      html = (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
+      html = lessonCard() + (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
     } else {
       const sec = secOf(cur), mine = GS[cur] || '';
       $('guideTitle').textContent = 'Guide D · ' + (sec === 'Title' ? 'Lesson snapshot' : sec + ' · slide ' + (cur + 1));
+      if (sec === 'Title' || sec === 'Learn') html += lessonCard();
       if (mine) html += `<div class="gthis"><div class="gph">This problem</div>${mine}</div>`;
       if (G[sec]) html += `<div class="gpart"><div class="gph">${sec === 'Title' ? 'Lesson snapshot' : 'This part of the lesson: ' + sec}</div>${G[sec]}</div>`;
     }
     // key teacher wording (anything in curly quotes) stands out in bold
     html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
-    // colour coding: misconceptions (Watch for) in red; ELL and Tier 2 / SPED access in orange
-    html = html.replace(/<h4>(Watch for[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="cw">$1</h4>$2<$3 class="cw">')
-               .replace(/<h4>((?:ELL|Tier 2|SPED)[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="ca">$1</h4>$2<$3 class="ca">');
+    html = shapeNotes(html);
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
     // this problem's tools: each button opens the tool already set up with the problem's numbers
     $('guideBody').querySelectorAll('.gtools').forEach(box => {
@@ -967,6 +1042,23 @@
   }
   $('guideBtn').onclick = () => toggleGuide(); $('guideX').onclick = () => toggleGuide(false);
   if (!Object.keys(G).length && !GS.some(Boolean)) $('guideBtn').style.display = 'none';
+
+  /* ---------- Extra Practice (the problems that did not fit on the sheet) ----------
+     L.extra is the Extra Practice sheet (extra.pdf). On the slides the button goes to the Extra Practice slides at the end
+     (press it again to go back); in the student sheet view it opens the Extra Practice sheet in a new tab. */
+  const XP0 = slides.findIndex(sl => /Extra Practice/i.test((sl.querySelector('.bar') || {}).textContent || ''));
+  let xpBack = null;
+  if (L.extra || XP0 >= 0) $('xpBtn').hidden = false;
+  function extraPractice() {
+    if ($('xpBtn').hidden) return;
+    if (mode === 'sheet' || XP0 < 0) {
+      if (L.extra) window.open(L.extra, '_blank', 'noopener'); else { setMode('slides'); show(XP0); }
+      return;
+    }
+    if (cur >= XP0) { show(xpBack != null ? xpBack : 0); xpBack = null; }
+    else { xpBack = cur; show(XP0); toast('Extra Practice: for early finishers or another day.'); }
+  }
+  $('xpBtn').onclick = extraPractice;
 
   /* ---------- feedback ---------- */
   const QKEY = 'awsaj_feedback_queue';
@@ -1037,7 +1129,7 @@
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
-    else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb();
+    else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
     else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
   });
@@ -1048,4 +1140,9 @@
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
   if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
+  // two tools side by side and zoom to the problem (dock.js): loaded here when the page does not load it itself
+  if (PLAYER_DIR && !window.AwsajDock && !document.querySelector('script[src*="dock.js"]')) {
+    if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
+  }
 })();

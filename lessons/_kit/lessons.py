@@ -21,27 +21,78 @@ def yes_no():
 def choices(nums):
     return '<p class="choices">' + "".join(f'<span class="ch">{n}</span>' for n in nums) + '</p>'
 
-# Generic money (Teacher, Nov 24: "Don't have US money problems because we are in Qatar have generic money using circles
-# with amounts of cents 25 cent sign", "and generic dollars or riyal"): plain circles with the amount and the cent sign,
-# no coin names or real designs. Notes are plain rectangles ("$5", "QR 5").
-_COIN = {1: (15, '#e8c9a0'), 5: (17, '#d9d9d9'), 10: (16, '#e6e6e6'), 25: (20, '#f1df9a'), 50: (22, '#cfe3f5'), 100: (24, '#f6c9c9')}
+# Qatari money (Tim, 24 Nov, Q7 and Q8): generic riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh; 100 dh = QR 1),
+# plain circles and notes, no real designs. No $, ¢, cents, dollars or US coin names anywhere.
+# Amounts: up to Grade 2 write the small unit ("120 dirhams"); from Grade 3 write riyals with dirhams ("QR 1.20").
+_COIN = {1: (21, '#e8c9a0'), 5: (23, '#d9d9d9'), 10: (24, '#e6e6e6'), 25: (26, '#f1df9a'), 50: (28, '#cfe3f5')}
+QR_NOTES = (1, 5, 10, 50, 100, 200, 500)
+_NOTE_COL = {1: '#d9ead3', 5: '#f6e3b4', 10: '#f9cbcb', 50: '#d5e3f5', 100: '#d9f0e6', 200: '#ead7f2', 500: '#f2dccb'}
+
+
+def _gnum(grade):
+    """'Grade 3' / 'G3' / 'PK4' / 'Kindergarten' / 3 -> 0 to 5 (PK4 and K are 0)."""
+    if isinstance(grade, int): return grade
+    g = str(grade or '')
+    d = [c for c in g if c.isdigit()]
+    if g.upper().startswith('PK') or g.upper().startswith('K'): return 0
+    return int(d[0]) if d else 5
+
+
+def money(amount_dirhams, grade, short=False):
+    """The written form of an amount in dirhams for a grade.
+    money(25, 'Grade 1') -> '25 dirhams'; money(120, 'Grade 2') -> '120 dirhams'; money(120, 'Grade 3') -> 'QR 1.20';
+    money(2000, 'Grade 5') -> 'QR 20'; money(1, 'K') -> '1 dirham'; short=True writes 'dh' ('25 dh')."""
+    n = int(round(amount_dirhams))
+    if _gnum(grade) >= 3 and n >= 100:
+        r, d = divmod(n, 100)
+        return f'QR {r:,}' if d == 0 else f'QR {r:,}.{d:02d}'
+    if short: return f'{n:,} dh'
+    return f'{n:,} dirham' + ('' if n == 1 else 's')
 
 
 def coins_svg(groups, gap=14, sep=34):
-    """groups: a list of cent values, or a list of such lists (groups drawn apart, e.g. to circle one)."""
+    """Plain dirham coins: circles with the amount and "dh" (no real designs). groups: a list of dirham values, or a list
+    of such lists (groups drawn apart, e.g. to circle one). A value of 100 or more is drawn as a plain QR note."""
     if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
-    x, parts, H = 6, [], 56
+    x, parts, H = 6, [], 64
     for gi, g in enumerate(groups):
         for v in g:
-            r, col = _COIN.get(v, (20, '#eee'))
-            fs = 15 if v < 100 else 13
+            if v >= 100 and v % 100 == 0:
+                w, h = 92, 50
+                parts.append(_note(x, (H - h) / 2, v // 100, w, h)); x += w + gap; continue
+            r, col = _COIN.get(v, (26, '#eee'))
             parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{col}" stroke="#333" stroke-width="2"/>'
-                         f'<text x="{x + r}" y="{H / 2 + fs * .36}" font-size="{fs}" font-family="Andika" font-weight="700" text-anchor="middle">{v}¢</text>')
+                         f'<text x="{x + r}" y="{H / 2 - 1}" font-size="17" font-family="Andika" font-weight="700" text-anchor="middle">{v}</text>'
+                         f'<text x="{x + r}" y="{H / 2 + 14}" font-size="11" font-family="Andika" font-weight="700" text-anchor="middle">dh</text>')
             x += 2 * r + gap
         x += sep - gap if gi < len(groups) - 1 else -gap
     W = x + 6
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:13mm">{"".join(parts)}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:14mm">{"".join(parts)}</svg>'
 
+
+def _note(x, y, riyals, w=110, h=58):
+    col = _NOTE_COL.get(riyals, '#e8f0e0')
+    fs = h * 0.42
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{col}" stroke="#333" stroke-width="2"/>'
+            f'<rect x="{x + 6}" y="{y + 6}" width="{w - 12}" height="{h - 12}" rx="3" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="4 3"/>'
+            f'<text x="{x + w / 2}" y="{y + h / 2 + fs * .36}" font-size="{fs:.0f}" font-family="Andika" font-weight="700" text-anchor="middle">QR {riyals}</text>')
+
+
+def notes_svg(groups, gap=14, sep=34, w=110, h=58):
+    """Plain riyal notes: rectangles with "QR 5" (no real designs). groups: a list of riyal values, or a list of lists."""
+    if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
+    x, parts, H = 6, [], h + 8
+    for gi, g in enumerate(groups):
+        for v in g:
+            parts.append(_note(x, 4, v, w, h)); x += w + gap
+        x += sep - gap if gi < len(groups) - 1 else -gap
+    W = x + 6
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:14mm">{"".join(parts)}</svg>'
+
+
+def money_svg(notes=(), coins=(), gap=14):
+    """Notes then coins in one row: money_svg([1], [25, 10]) draws a QR 1 note, a 25 dh coin and a 10 dh coin."""
+    return coins_svg([*(v * 100 for v in notes), *coins], gap=gap)
 
 
 def track_html(cells):

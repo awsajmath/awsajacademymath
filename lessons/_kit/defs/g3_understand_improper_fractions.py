@@ -1,11 +1,47 @@
 """G3 · Understand improper fractions.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 6 teaching slides, worksheet, TA pre-teach, answers, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of whole bars of the same length (every
-part counted across the wholes), blank bars to shade, and a double number line (mixed numbers above, improper
-fractions below)."""
+part counted across the wholes), blank bars to shade, and a double number line: two separate lines lined up, wholes and
+mixed numbers on the top line, quarters on the bottom line, dashed links between equal points (Tim, 24 Nov: the words
+must match the picture)."""
 from lessons import SBOX, BOX, choices, _gd
-from defs._w09_g3g4 import M, nl, xeq, cards2, bubble, row, col, R, C1, C2, C3
+from defs._w09_g3g4 import M, nl, xeq, cards2, bubble, row, col, R, C1, C2, C3, _t, ORANGE
 from defs._g4_fractions_b import fbars
+from defs._g4_fractions import _tok, _tok_w
+import svg
+
+
+def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
+    """A double number line: two separate lines, the same length, one above the other, lined up at every point.
+    Top line: wholes and mixed numbers (0, 1, 1 1/4, 2). Bottom line: the fractions in d-ths (0/4 ... 8/4).
+    Dashed links join the points that are equal (each whole, and the point `hit`, drawn in orange)."""
+    n, x0 = hi * d, 40
+    X = lambda i: x0 + w * i / n
+    y1 = fs * 2.4 + 12           # top line (labels above it)
+    y2 = y1 + gap                # bottom line (labels below it)
+    b = ""
+    for y in (y1, y2):
+        b += f'<line x1="{x0 - 16}" y1="{y}" x2="{X(n) + 16}" y2="{y}" stroke="#222" stroke-width="3"/>'
+    for i in range(n + 1):
+        big = i % d == 0
+        for y in (y1, y2):
+            b += f'<line x1="{X(i):.1f}" y1="{y - (16 if big else 11)}" x2="{X(i):.1f}" y2="{y + (16 if big else 11)}" stroke="#222" stroke-width="{3 if big else 2}"/>'
+        if big or i == hit:
+            col = ORANGE if i == hit else "#8a9099"
+            b += f'<line x1="{X(i):.1f}" y1="{y1 + 20}" x2="{X(i):.1f}" y2="{y2 - 20}" stroke="{col}" stroke-width="{3 if i == hit else 2}" stroke-dasharray="7 6"/>'
+        # top: wholes, and the mixed number at hit
+        if big:
+            b += _t(X(i), y1 - 26, i // d, fs + 4)
+        elif i == hit:
+            tk = M(i // d, i % d, d)
+            b += _tok(X(i) - _tok_w(tk, fs) / 2, y1 - 22 - fs * 1.15, tk, fs)
+        # bottom: every point in d-ths
+        tk = (i, d)
+        b += _tok(X(i) - _tok_w(tk, fs * .8) / 2, y2 + 22 + fs * .92, tk, fs * .8)
+    if hit is not None:
+        b += f'<circle cx="{X(hit):.1f}" cy="{y1}" r="8" fill="{ORANGE}"/><circle cx="{X(hit):.1f}" cy="{y2}" r="8" fill="{ORANGE}"/>'
+    H = y2 + 30 + fs * 2.2
+    return svg._svg(round(X(n) + 40), round(H), b)
 
 B = lambda rows, unit=110, h=50, write=False: fbars(rows, unit=unit, h=h, gap=12, fs=30, bgap=10, write=write)
 W = lambda n, d: xeq([(n, d), "=", "box", "wholes" if n != d else "whole"], fs=36, write=True)
@@ -48,9 +84,9 @@ L = dict(
              a="All equal 3 wholes. The parts are different sizes: thirds, fifths, tenths.",
              notes="ASK: 'What is the same?' (3 whole bars.) 'What is different?' (The number of parts.) SAY: '9/3, 15/5 and 30/10 are all 3 wholes. The denominator is the parts in ONE whole, not the number of wholes.'"),
         dict(wide=True, prompt="Where is 5/4? Use the double number line.",
-             svg=nl(4, 0, 2, w=560, fs=32, top={4: "1", 5: M(1, 1, 4), 8: "2"}, marks={i: (i, 4) for i in range(1, 9) if i != 4}),
+             svg=dnl(),
              a="5/4 = 1 1/4",
-             notes="SAY: 'Mixed numbers on top. Improper fractions below.' Count on in quarters from 0: 1/4, 2/4, 3/4, 4/4 (= 1), 5/4. 'Look up: 5/4 is the same point as 1 1/4.'"),
+             notes="SAY: 'Two number lines, lined up. Wholes and mixed numbers on the top line. Quarters on the bottom line.' Count on in quarters on the bottom line from 0: 1/4, 2/4, 3/4, 4/4 (= 1), 5/4. Follow the dashed line up: '5/4 is the same point as 1 1/4.'"),
     ],
     wedo=[
         dict(prompt="Complete the sentence.", svg=B([R(3, 12, nb=4, lab=None)], unit=100, h=50),
@@ -95,7 +131,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1f_tt9_UznJqSj7LtqWLOulYCwCFN9
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>An improper fraction has a numerator the same as or greater than the denominator, so it is 1 whole or more: “There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.”</p>
 <div class="dnm"><b>Do not miss:</b> “greater than OR equal to”: 5/5 is improper too. The denominator is the parts in ONE whole, not the number of wholes.</div>
-<h4>Key model</h4><p>Equal parts across whole bars, then a double number line (mixed on top, improper below).</p>
+<h4>Key model</h4><p>Equal parts across whole bars, then a double number line: two lines lined up, wholes and mixed numbers on the top line, quarters on the bottom line.</p>
 <h4>Avoid</h4><p>A formal conversion rule (next steps). Build it from the picture.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thirds in 1 whole: 3.</li><li>n/n = 1 whole: 4/4 = 1.</li><li>Count in unit fractions: 1/4, 2/4, 3/4, 4/4.</li></ul>
@@ -103,7 +139,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = the numerator is the same as or greater than the denominator</li><li><b>numerator</b> = the top number: how many parts</li><li><b>denominator</b> = the bottom number: equal parts in 1 whole</li></ul>
 <h4>Teacher words</h4><ul><li>“How many thirds in 1 whole? In 2 wholes?”</li><li>“Count all the equal parts across the wholes.”</li><li>“Is the numerator the same as or greater than the denominator? Then it is improper.”</li></ul>
 <h4>Routine</h4><p>Read it, shade or count the parts, say the stem, write it, check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>4/4 = 1, 8/4 = 2, 12/4 = 3.</li><li>Same wholes, different parts: 9/3, 15/5, 30/10.</li><li>Between wholes: the double number line, 5/4 = 1 1/4.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>4/4 = 1, 8/4 = 2, 12/4 = 3.</li><li>Same wholes, different parts: 9/3, 15/5, 30/10.</li><li>Between wholes: the double number line (two lines lined up), 5/4 = 1 1/4.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Fractions can't be bigger than 1”:</b> shade 2 wholes in thirds: “6/3 is more than 1.”</li><li><b>Denominator = number of wholes:</b> “Denominator = parts in ONE whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in 1 whole, partner B counts all the shaded parts; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Jack (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Tiny (misses 5/5):</b> “Same as counts too.”</li></ul>
@@ -157,11 +193,11 @@ for p, g in zip(L["ido"], [
         ell="Frame: “___ is the same. ___ is different.”", tier2="Lay 3 whole strips beside each row.",
         watch="Reading 30/10 as 30 wholes. Response: “Denominator = parts in ONE whole. Count the bars.”"),
     _gd(intro="We find 5/4 on the double number line.",
-        steps=["Count in quarters from 0.", "Stop at 4/4: 1 whole.", "Count on 1 more quarter: 5/4.", "Look up: 5/4 is 1 1/4."],
+        steps=["Count in quarters on the bottom line from 0.", "Stop at 4/4: 1 whole.", "Count on 1 more quarter: 5/4.", "Follow the dashed line up: 5/4 is 1 1/4."],
         tools=[{"k": "numberline", "from": 0, "to": 2, "den": 4, "marks": [{"at": 1.25, "show": "?"}], "answer": "1 1/4"}, {"k": "fractionbar", "den": 4, "shaded": 5, "bars": 2}],
-        point="Improper fractions between wholes on a double line.", say="“Count on in quarters. Look up.”",
+        point="Improper fractions between wholes on a double number line.", say="“Count on in quarters. Look up.”",
         student="“5/4 is the same as 1 1/4.”",
-        ell="Point: top = mixed numbers, bottom = improper fractions.", tier2="Count the jumps aloud with a finger from 0.",
+        ell="Point: top line = wholes and mixed numbers, bottom line = quarters.", tier2="Count the jumps aloud with a finger from 0.",
         watch="Counting tick marks from 1. Response: “Count jumps from 0.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [

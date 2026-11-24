@@ -63,6 +63,118 @@ def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))
 def bar(label, title, sec):
     return f'<div class="bar" style="background:{SEC[sec]}"><span>{esc(label)}</span><small>{esc(title)}</small></div>'
 
+BOXRE = re.compile(r'<span class="box[^"]*"[^>]*></span>')
+CALC_LINE = re.compile(r'^\s*\(?\s*[\d.,]+(?:\s*[+−\-×÷x]\s*\(?[\d.,]+\)?)+\s*=\s*□\s*$')
+
+
+def is_calc(item, text_key="q"):
+    """A bare calculation ("57 + 26 = [ ]", "8 × 7 = [ ]"): no picture, one answer box at the end. calc=True forces it,
+    calc=False turns it off (Tim, 24 Nov, Q3: these cells are grid paper with the problem across the top, option A)."""
+    if item.get("calc") is not None: return bool(item["calc"])
+    h = item.get(text_key, "") if text_key else item.get("prompt", "") + " " + item.get("work", "")
+    if "<svg" in h or "<img" in h or item.get("img") or item.get("svg") or "drawbox" in h: return False
+    if len(BOXRE.findall(h)) != 1: return False
+    t = H.unescape(re.sub(r"<[^>]+>", " ", BOXRE.sub(" □ ", h))).replace("\xa0", " ")
+    return bool(CALC_LINE.match(re.sub(r"\s+", " ", t)))
+
+
+def calc_text(item, text_key="q"):
+    """The printed problem of a bare calculation without its answer box: "57 + 26 =" (HTML, inline tags kept)."""
+    h = item.get(text_key, "") if text_key else item.get("prompt", "") + " " + item.get("work", "")
+    h = BOXRE.sub("", h)
+    h = re.sub(r"</?(p|div|span)\b[^>]*>", " ", h)
+    return re.sub(r"\s+", " ", h).strip()
+
+
+def warm4(L):
+    """The warm-up as 4 boxes, easy to hard (Tim, 24 Nov, Q1, Q2, Q11): L["warm4"] if the lesson has it, else made from
+    the old warm rows (row 1 ★, row 2 ★, row 3 ★★, row 4 ★★), so every lesson shows the new layout."""
+    out = []
+    if L.get("warm4"):
+        for w in L["warm4"][:4]: out.append(dict(w))
+    else:
+        rows, doms = L.get("warm", []), L.get("warm_domains", [])
+        for i, r in enumerate(rows[:4]):
+            side = r.get("low" if i < 2 else "high") or r.get("low") or r.get("high")
+            w = dict(side); w.setdefault("strand", doms[i] if i < len(doms) else "")
+            out.append(w)
+    for w in out:
+        w.setdefault("slide", plain(w.get("q", ""))); w.setdefault("a", ""); w.setdefault("strand", "")
+        w["calc"] = is_calc(w)
+    return out
+
+
+# warm-up slide: 2 x 2 big boxes (the player's .wcell keeps its picking; these rules only size the 4-box grid)
+W4_CSS = ('<style>.w4grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-top:16px}'
+          '.w4grid .wcell{position:relative;height:340px;flex-direction:column;justify-content:center;gap:12px;padding:20px 26px}'
+          '.w4grid .wcell.span2{grid-column:1 / 3}.w4grid .wcell .badge{position:absolute;left:16px;top:16px}'
+          '.w4grid .wtag{position:absolute;right:18px;top:14px;font:400 22px Lexend;color:#8a6a4a}'
+          '.w4grid .wtxt{flex:none;font-size:42px;text-align:center;margin:0 40px}.w4grid .wcalc .wtxt{font-size:72px;font-weight:700}'
+          '.w4grid .wvis svg,.w4grid .wvis img{max-height:170px;max-width:640px}'
+          '.w4ans .acell{height:340px}.w4ans .avis svg,.w4ans .avis img{max-height:120px;max-width:520px}</style>')
+
+
+# ---------- teacher wording (Tim, 24 Nov, Q9): the student-facing line first, then Say, Do, Watch for, ELL / Tier 2,
+# one short line each. Built from the problem's Guide D note (lessons._gd) and its old notes.
+def guide_parts(g):
+    """{heading: text} from a Guide D note (<h4>Heading</h4><p>..</p> or <ol><li>..</li></ol>)."""
+    out = {}
+    for m in re.finditer(r"<h4[^>]*>(.*?)</h4>\s*(.*?)(?=<h4|$)", g or "", re.S):
+        body = m.group(2)
+        items = re.findall(r"<li>(.*?)</li>", body, re.S)
+        txt = " ".join(f"{k + 1}. {plain(x)}" for k, x in enumerate(items)) if items else plain(body)
+        out[plain(m.group(1))] = re.sub(r"\s+", " ", txt).strip()
+    return out
+
+
+def _short(t, n=170):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    if len(t) <= n: return t
+    cut = t[:n].rsplit(" ", 1)[0]
+    return cut.rstrip(",;:") + " ..."
+
+
+def notes_text(intro="", say="", do="", watch="", ell="", tier2=""):
+    lines = []
+    if intro: lines.append(f"STUDENTS: {_short(intro, 200)}")
+    if say: lines.append(f"SAY: {_short(say)}")
+    if do: lines.append(f"DO: {_short(do, 220)}")
+    if watch: lines.append(f"WATCH FOR: {_short(watch)}")
+    acc = " | ".join(x for x in (f"ELL: {_short(ell, 110)}" if ell else "", f"Tier 2: {_short(tier2, 110)}" if tier2 else "") if x)
+    if acc: lines.append(f"ELL / TIER 2: {acc}")
+    return "\n".join(lines)
+
+
+def student_line(p):
+    """The student-facing line of a problem note: _gd(intro=...) ("In this problem we ...")."""
+    return guide_parts(p.get("guide", "")).get("Introduce", "")
+
+
+def teacher_notes(p, fallback=""):
+    """Slide notes for one problem in Tim's order: student line, Say, Do, Watch for, ELL / Tier 2."""
+    g = guide_parts(p.get("guide", ""))
+    do = g.get("How to do it") or p.get("notes", "") or fallback
+    say = g.get("Teacher words") or g.get("Tell students") or g.get("Students say", "")
+    return notes_text(g.get("Introduce", ""), say, do, g.get("Watch for", ""), g.get("ELL access", ""), g.get("Tier 2 access", ""))
+
+
+def key_words(L):
+    """The Learn words with their Arabic and an English-letter transliteration (Tim, Q10: key words only, never
+    sentences): [{"w", "m", "ar", "tr"}]; ar and tr are "" when the word bank has no Arabic for the word."""
+    try:
+        import wordbank as WB
+    except Exception:
+        WB = None
+    out = []
+    for w, m in L["intro"]["vocab"]:
+        ar = tr = ""
+        if WB:
+            try: ar, tr = WB.ar(w) or "", WB.translit(w) or ""
+            except Exception: pass
+        out.append({"w": w, "m": m, "ar": ar, "tr": tr})
+    return out
+
+
 def slide(sec, inner, notes="", answer=""):
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
@@ -79,20 +191,25 @@ def build(L, youdo=None, extra=None, exits=None):
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
                    f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
                    f'SAY: "Today we will learn: {L["ican"]}" Students repeat it (choral, then partner).'))
-    # warm-up (both columns)
-    rows = ""
-    for i, r in enumerate(L["warm"]):
-        rows += "".join(f'<div class="wcell"><b class="badge">{i+1}</b><div class="wtxt">{esc(r[sd]["slide"])}</div>'
-                        f'{visual(r[sd], "wvis") if "Count the dots" not in r[sd]["slide"] else ""}</div>' for sd in ("low", "high"))
-    S.append(slide("Warm-up", bar("Warm-up", T, "Warm-up") +
-                   f'<div class="wgrid"><div class="whead">★ Try this</div><div class="whead">★★ Challenge</div>{rows}</div>',
-                   "Students do ONE side on page 1. 4 minutes."))
-    for side, lab in (("low", "★ Try this"), ("high", "★★ Challenge")):
-        cells = "".join(f'<div class="acell"><b class="badge">{i+1}</b><div class="atxt">{esc(r[side]["slide"])}</div>'
-                        f'{visual(r[side], "avis") if "Count the dots" not in r[side]["slide"] else ""}'
-                        f'<div class="aval">= {esc(r[side]["a"])}</div></div>' for i, r in enumerate(L["warm"]))
-        S.append(slide("Warm-up", bar(f"Warm-up answers: {lab}", T, "Warm-up") + f'<div class="agrid">{cells}</div>',
-                       f"Students check {lab}. Work any missed problem out in its box."))
+    # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
+    # A box takes a whole row only when its picture needs the width. The slide shows the same 4 as the sheet.
+    W4 = warm4(L)
+    cells = ""
+    for i, w in enumerate(W4):
+        v = visual(w, "wvis") if "Count the dots" not in w["slide"] else ""
+        big = " wcalc" if w.get("calc") else ""
+        span = " span2" if w.get("full") else ""
+        cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
+                  f'<div class="wtxt">{esc(w["slide"])}</div>{v}</div>')
+    S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
+                   notes_text(intro="In this warm-up we will practice 4 problems from earlier lessons.",
+                              do="Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes.",
+                              watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
+    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{esc(w["slide"])}</div>'
+                     f'{visual(w, "avis") if "Count the dots" not in w["slide"] else ""}'
+                     f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
+    S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
+                   notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
     # check + answers
     def check_cells(show):
         out = ""
