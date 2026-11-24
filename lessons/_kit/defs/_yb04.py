@@ -428,9 +428,17 @@ def fit(pic, ar=2.0):
     return re.sub(r'height="[\d.]+"', f'height="{H2:.1f}"', pic, count=1)
 
 
-def eqs(*lines, fs=34, bw=72, bh=52, ar=None):
+def eqs(*lines, fs=34, bw=72, bh=52, ar=None, split=True):
     """number sentences drawn as one picture (they scale to the cell, never cross its edge): each line is a string with
     tokens split by spaces, "[]" = a landscape write-in box. Example: eqs("328 = [] + 20 + 8", "804 = [] + 4")."""
-    pics = [eq([None if t == "[]" else t for t in ln.split()], fs=fs, bw=bw, bh=bh).replace(' data-write="1"', '') for ln in lines]
-    s = pics[0] if len(pics) == 1 else svg.stack(*pics, gap=14)
+    rows = []
+    for ln in lines:
+        t = ln.split()
+        if split and len(t) > 5 and "=" in t:            # long sentence: "259 =" on one line, the parts under it
+            k = t.index("=") + 1
+            rows += [t[:k], t[k:]]
+        else:
+            rows.append(t)
+    pics = [eq([None if x == "[]" else x for x in r], fs=fs, bw=bw, bh=bh).replace(' data-write="1"', '') for r in rows]
+    s = pics[0] if len(pics) == 1 else svg.stack(*pics, gap=10)
     return vis(fit(s, ar) if ar else s)
