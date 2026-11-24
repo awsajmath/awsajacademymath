@@ -6,7 +6,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#2b2b2b;font-family:Andika,'Segoe UI',sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
 #wrap{position:absolute;inset:0 0 64px 0;display:flex;align-items:center;justify-content:center}
-#stage{position:relative;width:1600px;height:900px;background:#fff;transform-origin:center center;box-shadow:0 6px 30px rgba(0,0,0,.4);overflow:hidden}
+#stage{position:relative;flex:none;width:1600px;height:900px;background:#fff;transform-origin:center center;box-shadow:0 6px 30px rgba(0,0,0,.4);overflow:hidden}
 section{position:absolute;inset:0;display:none;padding:0 50px}
 section.on{display:block}
 #paper,#ink,#manip{position:absolute;inset:0}
@@ -122,11 +122,11 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 .spage .plabel{position:absolute;right:-6px;top:-18px;font:12px Lexend,sans-serif;color:#ddd}
 .sheetmsg{color:#eee;font:18px Lexend,sans-serif;text-align:center;margin-top:80px;line-height:1.6}
 .sheetmsg a{color:#ffd84d}
-#guide{position:fixed;right:10px;top:10px;bottom:74px;width:min(430px,40vw);background:#f2f7ff;border:2px solid #1F5FA8;border-radius:12px;z-index:44;display:none;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+#guide{position:fixed;right:6px;top:6px;bottom:70px;width:min(330px,28vw);background:#f2f7ff;border:2px solid #1F5FA8;border-radius:12px;z-index:44;display:none;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 #guide.open{display:flex}
 #guide .gh{background:#1F5FA8;color:#fff;padding:8px 12px;border-radius:9px 9px 0 0;font:700 15px Lexend,sans-serif;display:flex;justify-content:space-between;align-items:center}
 #guide .gh button{background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
-#guide .gb{padding:12px 14px;overflow:auto;font:17px/1.45 Andika,sans-serif;color:#1d2a3a}
+#guide .gb{padding:10px 12px;overflow:auto;font:15px/1.4 Andika,sans-serif;color:#1d2a3a}
 #guide .gb h4{font:700 14px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1F5FA8;margin:12px 0 4px}
 #guide .gb h4:first-child{margin-top:0}
 #guide .gb ul{margin:4px 0 6px 18px;padding:0}#guide .gb li{margin:3px 0}
@@ -159,8 +159,8 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 #guide .gq{border-left:4px solid #9cc3f0;padding:2px 0 2px 10px;margin:8px 0}
 #guide .gqh{font:700 14px Lexend,sans-serif;color:#1F5FA8}
 #guide .gb p{margin:2px 0 6px}#guide .gsrc a{color:#1F5FA8}
-body.guideopen #wrap{right:min(450px,42vw)}
-body.guideopen.sheetmode #sheet{right:min(450px,42vw)}
+body.guideopen #wrap{right:calc(min(330px,28vw) + 10px)}
+body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #bar{scrollbar-width:thin}
 
 .stephide{visibility:hidden}

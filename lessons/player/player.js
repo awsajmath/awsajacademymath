@@ -69,8 +69,8 @@
 
   function fit() {
     const gOpen = document.body.classList.contains('guideopen');
-    const w = window.innerWidth - (gOpen ? Math.min(450, window.innerWidth * 0.42) : 0), h = window.innerHeight - 64;
-    scale = Math.min(w / 1600, h / 900) * 0.98;
+    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0), h = window.innerHeight - 64;
+    scale = Math.min(w / 1600, h / 900) * 0.995;
     stage.style.transform = `scale(${scale})`;
   }
   window.addEventListener('resize', fit); fit();
