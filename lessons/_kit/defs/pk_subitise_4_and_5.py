@@ -80,7 +80,7 @@ L = dict(
              svg=_w(stack(side(P(P5_RING, 150), P(P4_PAIRS, 150), gap=36), side(P(P5_2AND3, 150), gap=0), gap=24)),
              a="the ring of 5 and the 2 and 3 plate (both 5)"),
         dict(stars=3, prompt="Draw 5 dots on the plate.", svg=_w(plate([], s=260)),
-             a="5 dots in any arrangement; child says how they see them (for example 2 and 3)"),
+             a="5 dots in any arrangement; a partner sees 5 without counting"),
     ],
     exit=[
         dict(wide=True, prompt="Quick! How many dots? Show me on your fingers.", svg=side(P(P4_SLANT, 190), P("5scat", 190), gap=80), work="",
@@ -94,7 +94,7 @@ L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · 
 L["guide_url"] = "https://drive.google.com/file/d/1ESzQpZlIBppj2dcRA_A_eEqjKck6LXDg/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Children see 4 and 5 in a flash, without counting, and show them on their fingers: “I can see ___ without counting.”</p>
-<div class="dnm"><b>Do not miss:</b> 4 is not always the dice square. Children see small groups (2 and 2, 3 and 2) and put them together.</div>
+<div class="dnm"><b>Do not miss:</b> 4 is not always the dice square. 4 in a line, an L or a T is still 4; 5 in a line or a pyramid is still 5.</div>
 <h4>Key model</h4><p>Paper dot plates flashed for 2 seconds, then hidden. Fingers show the number.</p>
 <h4>Avoid</h4><p>Leaving the plate up so children count one by one. Numbers past 5. Writing numerals.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle or colour. Rotate: shapes, sorting.</p>""",
@@ -162,9 +162,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Same number, different arrangement.", ell="Frame: “They both have 5.”", tier2="Copy each plate with counters.",
         steps="1. Look at each plate. 2. Say how many. 3. Find 2 that are the same. 4. Circle them.", tell="“Different place, same number.”",
         watch="Circling plates that look alike. Response: “How many on each? Count to check.”"),
-    _gd(point="★★★ Make your own arrangement of 5.", ell="Frame: “I drew 5. I see 2 and 3.”", tier2="Put 5 counters on the plate first, then draw a dot under each.",
-        steps="1. Draw one dot. 2. Keep going: 2, 3, 4, 5. 3. Stop at 5. 4. Say how you see them.", tell="“Make 5 your way.”",
-        watch="Drawing 6 or more. Response: “Count your dots. Cross one out.”", reveals="Can make 5 in a new arrangement and see its parts. Skip if overloaded."),
+    _gd(point="★★★ Make your own arrangement of 5.", ell="Frame: “I drew 5 dots.”", tier2="Put 5 counters on the plate first, then draw a dot under each.",
+        steps="1. Draw one dot. 2. Keep going: 2, 3, 4, 5. 3. Stop at 5. 4. Show a partner: can they see 5 in a flash?", tell="“Make 5 your way.”",
+        watch="Drawing 6 or more. Response: “Count your dots. Cross one out.”", reveals="Can make 5 in a new arrangement. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="See 4 and 5 in a flash and show them on fingers.", reveals="Shows 4 and 5 fingers without counting. Note who counts dot by dot or says the wrong number.",

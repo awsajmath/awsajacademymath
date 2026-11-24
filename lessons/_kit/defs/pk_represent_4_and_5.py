@@ -8,7 +8,7 @@ import svg
 from lessons import _gd
 from defs._w07_k import _w
 from defs._pk_a import (pkpic, one, choose, frame, side, stack, caption, numcards, line_of, grid_of, pos, fiveframe, hand,
-                        cake, trace_num, loop_around, drawbox, dice_of, numcard)
+                        cake, loop_around, drawbox, dice_of, numcard)
 
 V = lambda s: f'<div class="vis">{s}</div>'
 F = lambda s: frame(s, pad=8)
@@ -86,8 +86,8 @@ L = dict(
              a="5 candles drawn on the cake"),
         dict(stars=1, prompt="Colour 4 boxes. Leave 1 gap.", svg=_w(fiveframe(0, s=86)),
              a="4 boxes coloured, 1 box left white"),
-        dict(stars=2, prompt="Count, then trace the number.", svg=_w(side(grid_of("camel", 4, per=2, s=92, gap=30), trace_num(4, h=190), gap=26)),
-             a="4 (the 4 traced)"),
+        dict(stars=2, prompt="How many camels? Circle the number.", svg=_w(stack(grid_of("camel", 4, per=2, s=96, gap=34), numcards([3, 4, 5], w=74, h=86, fs=58, gap=40, write=False), gap=26)),
+             a="4 (the 4 circled)"),
         dict(stars=3, prompt="Draw 4 dots a different way.", svg=_w(stack(line_of("dot", 4, s=44, gap=26), drawbox(260, 200, write=False), gap=26)),
              a="4 dots in a new arrangement (not a line)"),
     ],
@@ -105,7 +105,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Children show 4 and 5 in different ways (objects, fingers, five frames, drawings) and say: “There are ___ altogether. I can see ___ and ___.”</p>
 <div class="dnm"><b>Do not miss:</b> moving objects does not change how many. A full five frame is 5; one gap is 4.</div>
 <h4>Key model</h4><p>The five frame and real shells moved into new arrangements, then counted to check.</p>
-<h4>Avoid</h4><p>The + sign and number sentences. Writing numerals (tracing or matching is fine). Numbers past 5.</p>""",
+<h4>Avoid</h4><p>The + sign and number sentences. Writing or tracing numerals: numerals are only matched. Numbers past 5.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: position, size.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 5 shells.</li><li>Find the numeral 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 5 objects one to one, pause. Count real shells into a five frame, one in each box.</div>""",
@@ -117,8 +117,8 @@ L["guide"] = {
     "We Do": """<h4>Whole-class activities</h4><p>See 1 and 3 dates, show 5 on one or two hands, a five frame with a gap, Kipper's birthday cakes matched to the card, then dough cakes with candles.</p>
 <h4>Watch for</h4><ul><li><b>Counts the gap on the five frame:</b> “Count only the counters.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Counters and a five frame on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: make 5, make 4. Leave the tracing (★★) and the new arrangement (★★★) until children can make 4 and 5 with objects.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Point to the full five frame: “How many?” (5) “Show me 5 on your fingers.”</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: make 5, make 4. Leave the camels (★★) and the new arrangement (★★★) until children can make 4 and 5 with objects.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Point to the full five frame: “How many?” (5) “Show me 5 on your fingers. Can you show it a different way?” (one hand, or 3 and 2)</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
 <h4>Show call</h4><p>Show 5 on one hand and 5 on two hands (3 and 2). “Is it the same number? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___ altogether.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
@@ -168,9 +168,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Show 4 on a five frame: 1 gap.", ell="Say “colour 4” and show 4 fingers.", tier2="Put 4 counters on the five frame first.",
         steps="1. Colour one box, say 1. 2. Then 2, 3, 4. 3. Stop. 4. One box stays white.", tell="“4 is one gap.”",
         watch="Colouring all 5. Response: “How many did you colour? We need 4.”"),
-    _gd(point="★★ Count 4 and trace the numeral 4.", ell="Frame: “There are 4 camels.”", tier2="Trace the 4 with a finger first.",
-        steps="1. Touch and count the camels. 2. Say 4. 3. Trace the 4 along the dots.", tell="“The last number tells how many.”",
-        watch="Tracing in pieces. Response: “Start at the top. Keep your pencil on the dots.”"),
+    _gd(point="★★ Count 4 in a new arrangement and match it to the numeral 4.", ell="Frame: “There are 4 camels.”", tier2="Put a counter on each camel, then line the counters up to count.",
+        steps="1. Touch and count the camels. 2. Say 4. 3. Find the card that says 4. 4. Circle it.", tell="“The last number tells how many.”",
+        watch="Circling 5 (counted a camel twice). Response: “Touch each camel once. How many? Find that number.”"),
     _gd(point="★★★ Show 4 a different way.", ell="Frame: “I see 2 and 2. Still 4.”", tier2="Move 4 counters into a new shape first.",
         steps="1. Look at the 4 in a line. 2. Draw 4 dots in a new shape. 3. Count to check: 4.", tell="“Different way, same number.”",
         watch="Copying the line. Response: “Can you make a square? A tower?”", reveals="Can show 4 in a new arrangement. Skip if overloaded."),

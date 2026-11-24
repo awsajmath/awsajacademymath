@@ -77,8 +77,8 @@ L = dict(
     wrm="WRM Reception · Autumn Block 5 · Step 4",
     warm_domains=["Mass", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Feather or brick: circle the <b>heavier</b> one.{V(balance("feather", "brick", heavy="right", s=72))}', a="the brick (its side is down)", slide="Feather or brick: circle the heavier one."),
-             high=dict(q=f'Dog or cat: circle the <b>lighter</b> one.{V(balance("dog", "cat", heavy="left", s=74))}', a="the cat (its side is up)", slide="Dog or cat: circle the lighter one.")),
+        dict(low=dict(q=f'Feather or brick: circle the <b>heavier</b> one.{V(balance("feather", "brick", heavy="right"))}', a="the brick (its side is down)", slide="Feather or brick: circle the heavier one."),
+             high=dict(q=f'Dog or cat: circle the <b>lighter</b> one.{V(balance("dog", "cat", heavy="left"))}', a="the cat (its side is up)", slide="Dog or cat: circle the lighter one.")),
         dict(low=dict(q=f'Circle the <b>circle</b>.{V(choose(["tri_thin", "circle", "triangle"], s=70, write=False))}', a="the middle shape", slide="Circle the circle."),
              high=dict(q=f'Circle the shape with <b>3 corners</b>.{V(choose(["jarlid", "bun", "tile"], s=70, write=False))}', a="the blue triangle (on the right)", slide="Circle the shape with 3 corners.")),
     ],
@@ -115,10 +115,10 @@ L = dict(
              a="the tower of 3 (1 more than 2)",
              notes="Build cube towers of 1, 2, 4 and 5 in a staircase with a gap. ASK: 'Each tower is 1 more. What goes here?' A child builds it: 2 cubes, then 1 more: 3. "
                    "Point along the staircase: '1, 2, 3, 4, 5. Each one is 1 more.'"),
-        dict(prompt="The hungry caterpillar eats 1 more each day. How many on day 4?", svg=_days([("apple", 1), ("pear", 2), ("orange", 3), (None, 4)]),
+        dict(prompt="The hungry caterpillar eats 1 more each day. How many on day 4?", svg=_days([("apple", 1), ("pear", 2), ("plum", 3), (None, 4)]),
              a="4 strawberries on day 4 (1 more than 3)",
-             notes="Tell the story: 'On Monday he ate 1 apple. On Tuesday, 2 pears. On Wednesday, 3 oranges.' Point to each row and count. "
-                   "ASK: 'On Thursday he ate 1 more. How many strawberries?' Children build it with cubes: 3 and 1 more: 4. All say: '1 more than 3 is 4.'"),
+             notes="Tell the story: 'On Monday the caterpillar ate 1 apple. On Tuesday, 2 pears. On Wednesday, 3 plums.' Point to each row and count. "
+                   "ASK: 'On Thursday the caterpillar ate 1 more. How many strawberries?' Children build it with cubes: 3 and 1 more: 4. All say: '1 more than 3 is 4.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Draw 1 more date on the dish.", svg=_w(_dish(3)),
@@ -126,7 +126,7 @@ L = dict(
         dict(stars=1, prompt="2 balls, 1 more. Circle how many.",
              svg=_w(stack(side(line_of("ball", 2, s=78, gap=20), one("ball", 78, "#3f9b3a"), gap=40), track(1, 5, s=72), gap=24)),
              a="3"),
-        dict(stars=2, prompt="Circle the group with 1 more.",
+        dict(stars=2, prompt="Here are 3 ducks. Circle the group with 1 more.",
              svg=_w(stack(frame(line_of("duck", 3, s=68, gap=14), pad=10, fill="#fff7d6"), side(F(grid_of("duck", 4, per=2, s=56, gap=12)), F(grid_of("duck", 5, per=3, s=56, gap=12)), gap=24), gap=26)),
              a="the group of 4 ducks (on the left)"),
         dict(stars=3, prompt="Draw 1 more flower.", svg=_w(_vase(4)),
@@ -198,7 +198,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Each tower is 1 more than the one before.", say="“What goes in the gap?”", student="“3. It is 1 more than 2.”",
         ell="Point along the towers: 1, 2, ?, 4, 5.", tier2="Build the towers with real cubes.",
         watch="Building 4 cubes. Response: “Stand it next to 2. Is it 1 more?”"),
-    _gd(point="1 more each day: 1, 2, 3, then 4.", say="“He ate 1 more. How many on Thursday?”", student="“1 more than 3 is 4.”",
+    _gd(point="1 more each day: 1, 2, 3, then 4.", say="“The caterpillar ate 1 more. How many on Thursday?”", student="“1 more than 3 is 4.”",
         ell="Say the days and show fingers: 1, 2, 3, 4.", tier2="Build each day with cubes.",
         watch="Saying 3 for Thursday. Response: “Is it 1 more? Count: 3 ... 4.”"),
 ]): p["guide"] = g
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the dates: 3. 2. Draw 1 more. 3. Count on: 3 ... 4.", tell="“Draw just one.”",
         watch="Drawing 2 or more. Response: “1 more is one. Cross out the extra.”"),
     _gd(point="Find 1 more than 2 on the track.", ell="Frame: “1 more than 2 is 3.”", tier2="Put a finger on 2, then step one place.",
-        steps="1. Count the red balls: 2. 2. 1 more: 3. 3. Find 3 on the track. 4. Circle it.", tell="“The next number.”",
+        steps="1. Count the yellow balls: 2. 2. 1 more: 3. 3. Find 3 on the track. 4. Circle it.", tell="“The next number.”",
         watch="Circling 2. Response: “We added one. Step one place along.”"),
     _gd(point="★★ Find the group with 1 more than 3.", ell="Frame: “This group has 4. It is 1 more.”", tier2="Put 3 counters, then add 1; find the group with the same.",
         steps="1. Count the ducks at the top: 3. 2. 1 more is 4. 3. Count each group. 4. Circle the 4.", tell="“1 more than 3 is 4.”",

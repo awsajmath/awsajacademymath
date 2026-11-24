@@ -493,6 +493,14 @@ def _cone(cx, cy, h, col):
             f'<rect x="{cx-h*0.65}" y="{cy+h*0.72}" width="{h*1.3}" height="{h*0.18}" rx="3" fill="{col or ORG}" {K}/>')
 
 
+def _plum(cx, cy, h, col):
+    c = col or "#6a2c91"
+    return (f'<ellipse cx="{cx}" cy="{cy+h*0.1}" rx="{h*0.78}" ry="{h*0.82}" fill="{c}" {K}/>'
+            f'<path d="M{cx},{cy-h*0.6} Q{cx-h*0.12},{cy+h*0.2} {cx},{cy+h*0.85}" fill="none" stroke="#4a1d66" stroke-width="1.6"/>'
+            f'<line x1="{cx}" y1="{cy-h*0.68}" x2="{cx+h*0.12}" y2="{cy-h*0.98}" stroke="#6b3f17" stroke-width="3"/>'
+            f'<ellipse cx="{cx+h*0.38}" cy="{cy-h*0.86}" rx="{h*0.26}" ry="{h*0.11}" fill="{GRN}" stroke="{INK}" stroke-width="1.2"/>')
+
+
 def _bucket(cx, cy, h, col):
     return (f'<path d="M{cx-h*0.6},{cy-h*0.5} Q{cx},{cy-h*1.1} {cx+h*0.6},{cy-h*0.5}" fill="none" stroke="{INK}" stroke-width="2.4"/>'
             f'<path d="M{cx-h*0.7},{cy-h*0.5} L{cx+h*0.7},{cy-h*0.5} L{cx+h*0.55},{cy+h*0.85} L{cx-h*0.55},{cy+h*0.85} Z" fill="{col or RED}" {K}/>')
@@ -504,7 +512,7 @@ MORE = {"teddy": _teddy, "shell": _shell, "date": _date, "camel": _camel, "bun":
         "hat_trace": lambda cx, cy, h, c: _hat(cx, cy, h, c, True), "sailboat": _sailboat,
         "sail_trace": lambda cx, cy, h, c: _sailboat(cx, cy, h, c, True), "tent": _tent, "cakeslice": _cakeslice,
         "tile": _tile, "tile_down": lambda cx, cy, h, c: _tile(cx, cy, h, c, True), "roundsign": _roundsign, "cone": _cone,
-        "bucket": _bucket,
+        "bucket": _bucket, "plum": _plum,
         "circle": lambda cx, cy, h, c: f'<circle cx="{cx}" cy="{cy}" r="{h*0.85}" fill="{c or "#9ecbe8"}" stroke="{INK}" stroke-width="2.4"/>',
         "triangle": lambda cx, cy, h, c: _tri(cx, cy, h, c or "#f6b8d0", f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'),
         "tri_thin": lambda cx, cy, h, c: f'<polygon points="{cx-h*0.5},{cy-h*0.85} {cx+h*0.6},{cy+h*0.8} {cx-h*0.7},{cy+h*0.55}" fill="{c or "#f6b8d0"}" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/>',
@@ -582,8 +590,8 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
             body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by - s * 0.12) + _box_front(bx, by, bw, bh)
         elif where == "on":
             body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, by - bh * 0.09 - s / 2)
-        elif where == "behind":
-            body += it(bx + bw * 0.56, by - s * 0.3) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
+        elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in
+            body += it(bx + bw * 1.1, gy - bh * 0.22 - s / 2) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
         elif where == "front":
             body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.5, gy - s / 2 - 2)
         else:                                    # next to
@@ -640,22 +648,23 @@ def container(kind, level, s=120, col=None):
     return svg._svg(W + (14 if kind == "cup" else 4), H, body)
 
 
-def balance(left, right, heavy="left", s=80, W=340):
-    """a balance: two pans; the heavier side is down."""
-    tilt = 26 if heavy == "left" else -26
-    cx, cy = W / 2, 70
-    import math as m
-    a = m.atan2(tilt, W * 0.36)
-    lx, ly = cx - W * 0.36, cy + tilt
-    rx, ry = cx + W * 0.36, cy - tilt
-    body = (f'<polygon points="{cx-30},{cy+130} {cx+30},{cy+130} {cx+8},{cy} {cx-8},{cy}" fill="#888" {K}/>'
+def balance(left, right, heavy="left", s=110, W=None, col=(None, None)):
+    """a balance: two pans; the heavier side is down. Big objects (s) so it reads on a PK4 sheet; col = colours of the 2 objects."""
+    W = W or s * 3.3
+    tilt = s * 0.2 if heavy == "left" else -s * 0.2
+    cy = s + abs(tilt) - 14                                  # room above the raised pan for its object
+    off = W / 2 - s * 0.62 - 6                               # pan centres sit inside the picture
+    cx = W / 2
+    lx, ly = cx - off, cy + tilt
+    rx, ry = cx + off, cy - tilt
+    body = (f'<polygon points="{cx-26},{cy+s*0.75} {cx+26},{cy+s*0.75} {cx+7},{cy} {cx-7},{cy}" fill="#888" {K}/>'
             f'<line x1="{lx}" y1="{ly}" x2="{rx}" y2="{ry}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
             f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}"/>')
-    for x, y, k in ((lx, ly, left), (rx, ry, right)):
+    for x, y, k, c in ((lx, ly, left, col[0]), (rx, ry, right, col[1])):
         body += (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+18}" stroke="{INK}" stroke-width="2"/>'
-                 f'<path d="M{x-s*0.7},{y+18} L{x+s*0.7},{y+18} Q{x},{y+42} {x-s*0.7},{y+18} Z" fill="#c9ccd1" {K}/>')
-        body += pkpic(k, x, y + 18 - s / 2 + 4, s)
-    return svg._svg(W, cy + 136, body)
+                 f'<path d="M{x-s*0.62},{y+18} L{x+s*0.62},{y+18} Q{x},{y+42} {x-s*0.62},{y+18} Z" fill="#c9ccd1" {K}/>')
+        body += pkpic(k, x, y + 18 - s / 2 + 4, s, c)
+    return svg._svg(W, cy + s * 0.75 + 6, body)
 
 
 # ---------- numbers ----------

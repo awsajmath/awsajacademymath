@@ -77,12 +77,12 @@ L = dict(
                        a="the middle bottle", slide="Circle the bottle with the least water.")),
         dict(low=dict(q=f'Circle the ball <b>under</b> the table.{V(side(F(pos("ball", "on", "table", W=180, H=130)), F(pos("ball", "under", "table", W=180, H=130)), gap=24))}',
                       a="the picture on the right", slide="Circle the ball under the table."),
-             high=dict(q=f'Circle the teddy <b>in front of</b> the box.{V(side(F(pos("teddy", "behind", "box", W=170, H=140, s=66)), F(pos("teddy", "front", "box", W=170, H=140, s=62)), gap=24))}',
-                       a="the picture on the right", slide="Circle the teddy in front of the box.")),
+             high=dict(q=f'Circle the teddy <b>behind</b> the box.{V(side(F(pos("teddy", "front", "box", W=170, H=140, s=62)), F(pos("teddy", "behind", "box", W=170, H=140, s=80)), gap=24))}',
+                       a="the picture on the right (teddy at the back, part hidden)", slide="Circle the teddy behind the box.")),
     ],
     prereq=[
         dict(q=f'Count back. Which number is next?{V(side(numcards([5, 4, 3], w=64, h=76, fs=50, gap=16, write=False), _qbox(68), gap=16))}', a="2", slide="5, 4, 3, ... Which number is next?"),
-        dict(q=f'Which plate has <b>fewer</b> buns?{V(side(F(grid_of("bun", 5, per=3, s=52, gap=12)), F(grid_of("bun", 4, per=2, s=52, gap=12)), gap=30))}', a="the plate on the right (4 buns)", slide="Which plate has fewer buns?"),
+        dict(q=f'Which group has <b>fewer</b> buns?{V(side(F(grid_of("bun", 5, per=3, s=52, gap=12)), F(grid_of("bun", 4, per=2, s=52, gap=12)), gap=30))}', a="the group on the right (4 buns)", slide="Which group has fewer buns?"),
     ],
     intro=dict(
         vocab=[("less", "not as many"), ("take away", "one goes away"), ("before", "the number just before")],
@@ -121,7 +121,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Cross out 1 balloon.", svg=_w(line_of("balloon", 3, s=120, gap=30)),
              a="1 balloon crossed out; 2 balloons left"),
-        dict(stars=1, prompt="Colour how many cars stay.", svg=_w(stack(_drive_away(4, s=78), track(1, 5, s=72), gap=24)),
+        dict(stars=1, prompt="Count the cars that stay. Colour that number.", svg=_w(stack(_drive_away(4, s=78), track(1, 5, s=72), gap=24)),
              a="3 coloured on the track"),
         dict(stars=2, prompt="Match each group to 1 less.", svg=match([grid_of("frog", 5, per=3, s=62, gap=10), grid_of("frog", 3, per=3, s=62, gap=10)],
                                                                      [grid_of("frog", 2, per=2, s=62, gap=10), grid_of("frog", 4, per=2, s=62, gap=10)], gap=30),
@@ -168,9 +168,9 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count back from 5.", say="“5, 4, 3, ... what comes next?”", ell="Fold fingers down as you count back.",
         tier2="Walk backwards along a floor track from 5.",
         watch="Saying 4 again or jumping to 1. Response: “Count back slowly with me: 5, 4, 3 ... 2.”"),
-    _gd(point="Compare 2 groups: fewer.", say="“Which plate has fewer buns?”", ell="Teach “fewer” with hands: one hand lower.",
+    _gd(point="Compare 2 groups: fewer.", say="“Which group has fewer buns?”", ell="Teach “fewer” with hands: one hand lower.",
         tier2="Match buns one to one with counters.",
-        watch="Choosing the bigger plate. Response: “Count each plate. Which number is smaller?”",
+        watch="Choosing the bigger group. Response: “Count each group. Which number is smaller?”",
         stuck="Gate: if a child cannot count back from 5, do the rocket count on a floor track before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="1 less is the number before when we count.",

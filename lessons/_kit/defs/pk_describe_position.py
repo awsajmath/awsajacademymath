@@ -26,8 +26,8 @@ L = dict(
                       a="2", slide="How many birds? Circle the number."),
              high=dict(q=f'Circle the dice with <b>3</b> dots.{V(side(dice(1, s=80), dice(3, s=80), dice(2, s=80), gap=30))}', a="the middle dice", slide="Circle the dice with 3 dots.")),
         dict(low=dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0, s=100), container("cup", 1, s=100), gap=50))}', a="the cup on the right", slide="Circle the full cup."),
-             high=dict(q=f'Circle the cup with the <b>most</b> juice.{V(side(container("cup", 0.45, s=90, col=None), container("cup", 0.85, s=90), container("cup", 0.2, s=90), gap=30))}',
-                       a="the middle cup", slide="Circle the cup with the most juice.")),
+             high=dict(q=f'Circle the cup with the <b>most</b> water.{V(side(container("cup", 0.45, s=90, col=None), container("cup", 0.85, s=90), container("cup", 0.2, s=90), gap=30))}',
+                       a="the middle cup", slide="Circle the cup with the most water.")),
     ],
     prereq=[
         dict(q=f'Circle the teddy.{V(choose(["ball", "car", "teddy"], s=80, write=False))}', a="the teddy (on the right)", slide="Circle the teddy."),
@@ -43,7 +43,7 @@ L = dict(
     ido=[
         dict(prompt="Where is teddy?", svg=pos("teddy", "under", "table", W=420, H=300),
              a="“Teddy is under the table.”",
-             notes="SAY: 'Where's my teddy? I am looking ... I can see him!' DO: Point to the table top, then slowly move your finger down to the teddy. "
+             notes="SAY: 'Where's my teddy? I am looking ... There it is!' DO: Point to the table top, then slowly move your finger down to the teddy. "
                    "SAY: 'The table is on top. Teddy is lower down. Teddy is under the table.' Children point down and say: 'Teddy is under the table.' "
                    "Put a real teddy under a real table to show it."),
         dict(prompt="Where is teddy now?", svg=pos("teddy", "between", "cones", W=420, H=260),
@@ -56,10 +56,10 @@ L = dict(
              a="“Teddy is in the box.”",
              notes="ASK: 'Where is teddy?' Take answers. Use a real box: put teddy inside. SAY: 'Teddy is inside the box. Teddy is in the box.' "
                    "Choral, then partners: one child says the sentence, the other points."),
-        dict(prompt="Where's my teddy? Find him!", svg=pos("teddy", "behind", "bush", W=420, H=300),
+        dict(prompt="Where's my teddy? Find teddy!", svg=pos("teddy", "behind", "bush", W=420, H=300),
              a="“Teddy is behind the bush.”",
              notes="Play the hide game: children cover their eyes while you hide a real teddy behind something in the room (a chair, the curtain). "
-                   "ASK: 'Where's my teddy?' A child finds it and says where it was: 'Teddy is behind the chair.' Then look at the slide: 'We can only see his head. Teddy is behind the bush.'"),
+                   "ASK: 'Where's my teddy?' A child finds it and says where it was: 'Teddy is behind the chair.' Then look at the slide: 'We can only see teddy's head. Teddy is behind the bush.'"),
         dict(prompt="Which duck is on the box?", svg=side(F(pos("duck", "in", "box", W=240, H=190)), F(pos("duck", "on", "box", W=240, H=190)), gap=50),
              a="The duck on the right is on the box. The other duck is in the box.",
              notes="ASK: 'Which duck is on the box?' Children point. A child comes up and touches it. SAY: 'On is on top. In is inside.' "
@@ -71,7 +71,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the cat on the table.",
-             svg=_w(stack(F(pos("cat", "under", "table", W=250, H=170)), F(pos("cat", "on", "table", W=250, H=170)), gap=20)),
+             svg=_w(stack(F(pos("cat", "under", "table", W=250, H=190, s=74)), F(pos("cat", "on", "table", W=250, H=190, s=74)), gap=20)),
              a="the bottom picture (the cat on the table)"),
         dict(stars=1, prompt="Colour the duck under the chair.",
              svg=_w(stack(F(pos("duck", "on", "chair", W=250, H=170, s=64, icol="white")), F(pos("duck", "under", "chair", W=250, H=170, s=64, icol="white")), gap=20)),
@@ -140,18 +140,18 @@ for p, g in zip(L["ido"], [
         watch="Saying “next to”. Response: “There is a cone on this side and on this side. Teddy is between.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="In means inside.", say="“Where is teddy? Is he inside?”", student="“Teddy is in the box.”",
+    _gd(point="In means inside.", say="“Where is teddy? Is teddy inside?”", student="“Teddy is in the box.”",
         ell="Cupped hands for in.", tier2="The child puts a real teddy in a real box.",
         watch="Saying “Teddy is box.” Response: “Teddy is in the box. Say it with me.”"),
-    _gd(point="Behind means at the back; we may only see part of it.", say="“We can only see his head. Where is teddy?”", student="“Teddy is behind the bush.”",
+    _gd(point="Behind means at the back; we may only see part of it.", say="“We can only see teddy's head. Where is teddy?”", student="“Teddy is behind the bush.”",
         ell="Stand behind a chair and say “behind”.", tier2="Play the hide game with a real teddy behind a chair.",
-        watch="Saying “in the bush”. Response: “Is he inside the bush? He is at the back. Behind.”"),
+        watch="Saying “in the bush”. Response: “Is teddy inside the bush? Teddy is at the back. Behind.”"),
     _gd(point="In and on are different.", say="“Which duck is on the box? Which is in?”", student="“This duck is on the box.”",
         ell="Flat hand on top for on, cupped hands for in.", tier2="Put a real cube on and in a cup first.",
         watch="Choosing the duck in the box. Response: “On is on top. Can you see it on the top?”"),
     _gd(point="Follow a spoken position instruction.", say="“Put teddy behind the box.”", student="“Teddy is behind the box.”",
         ell="Say the word and show the action at the same time.", tier2="Give one word at a time and model first.",
-        watch="Putting teddy in front of the box. Response: “Can you see him? Behind means at the back.”"),
+        watch="Putting teddy in front of the box. Response: “Can you see teddy? Behind means at the back.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find on in a picture (not under).", ell="Frame: “The cat is on the table.”", tier2="Put a real toy on a table first.",

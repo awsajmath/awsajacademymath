@@ -80,9 +80,9 @@ L = dict(
     warm_domains=["Patterns", "Mass"],
     warm=[
         dict(low=dict(q=f'What comes next? Draw it or say it.{V(pattern(["apple", "pear", "apple", "pear", "apple"], s=62))}', a="pear", slide="What comes next? apple, pear, apple, pear, apple, ..."),
-             high=dict(q=f'What comes next? Draw it or say it.{V(pattern(["car", "ball", "ball", "car", "ball", "ball", "car"], s=50, gap=10))}', a="ball", slide="What comes next? car, ball, ball, car, ball, ball, car, ...")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{V(balance("teddy", "balloon", heavy="left", s=78))}', a="the teddy (its side is down)", slide="Circle the heavier one."),
-             high=dict(q=f'Circle the <b>lighter</b> one.{V(balance("apple", "balloon", heavy="left", s=74))}', a="the balloon (its side is up)", slide="Circle the lighter one.")),
+             high=dict(q=f'What comes next? Draw it or say it.{V(pattern(["car", "ball", "ball", "car", "ball"], s=62))}', a="ball", slide="What comes next? car, ball, ball, car, ball, ...")),
+        dict(low=dict(q=f'Circle the <b>heavier</b> one.{V(balance("teddy", "balloon", heavy="left", col=(None, "#2f6fd1")))}', a="the teddy (its side is down)", slide="Circle the heavier one."),
+             high=dict(q=f'Circle the <b>lighter</b> one.{V(balance("apple", "balloon", heavy="left", col=(None, "#2f6fd1")))}', a="the balloon (its side is up)", slide="Circle the lighter one.")),
     ],
     prereq=[
         dict(q=f'Colour the circle.{V(choose(["triangle", "circle"], s=90, col="white", write=False))}', a="the circle (on the right)", slide="Colour the circle."),
@@ -135,8 +135,8 @@ L = dict(
              a="the hat and the sail traced along the dots"),
         dict(stars=2, prompt="Match each one to its shape.", svg=match([one("orange", 96), one("tent", 96)], [one("triangle", 80, "white"), one("circle", 80, "white")], gap=50),
              a="orange to the circle, tent to the triangle"),
-        dict(stars=3, prompt="Circle the odd one out.",
-             svg=_w(stack(side(frame(one("tile", 96), pad=8), frame(one("cakeslice", 96), pad=8), gap=26), side(frame(one("tile_down", 96), pad=8), gap=0), gap=26)),
+        dict(stars=3, prompt="Circle the one that is <b>not</b> a triangle.",
+             svg=_w(stack(side(frame(one("tile", 96, "#f6d2e0"), pad=8), frame(one("cakeslice", 96), pad=8), gap=26), side(frame(one("tile_down", 96, "#f6d2e0"), pad=8), gap=0), gap=26)),
              a="the cake slice (one side is curved)"),
     ],
     exit=[
