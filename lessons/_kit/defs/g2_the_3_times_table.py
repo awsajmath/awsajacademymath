@@ -11,6 +11,8 @@ def mult():
     return frame(f'{BOX} × {BOX} = {BOX}')
 
 
+from lessons import BOX
+
 L = dict(
     id="G2_The_3_times_table", warm_h=30, check_h=48,
     tools=["counters", "numberline", "hundred", "multchart"],
@@ -25,8 +27,8 @@ L = dict(
              high=dict(q=f'<p class="big">706 = 700 + {SBOX}</p>', a="6", slide="706 = 700 + ___")),
         dict(low=dict(q=f'<p class="big">9 + 4 = {SBOX}</p>', a="13", slide="9 + 4 = ___"),
              high=dict(q=f'<p class="big">38 + 5 = {SBOX}</p>', a="43", slide="38 + 5 = ___")),
-        dict(low=dict(q=f'How much money?{coins_svg([10, 10, 1, 1, 1])}<p class="big">{SBOX}¢</p>', a="23¢", slide="10¢ + 10¢ + 1¢ + 1¢ + 1¢ = ___¢"),
-             high=dict(q=f'How much money?{coins_svg([25, 10, 10])}<p class="big">{SBOX}¢</p>', a="45¢", slide="25¢ + 10¢ + 10¢ = ___¢")),
+        dict(low=dict(q=f'How much money?{coins_svg([10, 10, 1, 1, 1])}<p class="big">{SBOX} dirhams</p>', a="23 dirhams", slide="10 dh + 10 dh + 1 dh + 1 dh + 1 dh = ___ dirhams"),
+             high=dict(q=f'How much money?{coins_svg([25, 10, 10])}<p class="big">{SBOX} dirhams</p>', a="45 dirhams", slide="25 dh + 10 dh + 10 dh = ___ dirhams")),
         dict(low=dict(q=f'Which is <b>longer</b>?{choices(["50 minutes", "1 hour"])}', a="1 hour (60 minutes)", slide="Which is longer: 50 minutes or 1 hour?"),
              high=dict(q=f'<p class="big">half an hour = {SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
     ],
@@ -98,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count in 3s from a group, read the array both ways, and use × to find ÷ (6 × 3 = 18, so 18 ÷ 3 = 6). Use 10 × 3 to find bigger facts.</div>
 <h4>Key model</h4><p>Equal groups of 3, arrays of 3s, the 3s track and the 1 to 30 square.</p>
 <h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way round (3 ÷ 18).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, money, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, money, number bonds to 100, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s from 12.</li><li>Recall 5 × 3.</li><li>Count groups of 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the TA pre-teach first: count in 3s on a track and build towers of 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = equal groups with 3 in each</li><li><b>multiple of 3</b> = a number in the 3 times table, like 3, 6, 9</li><li><b>divide</b> = share into equal groups</li></ul>
@@ -116,7 +118,10 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, play coins marked 1¢, 10¢ and 25¢, and a clock on the table.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have base ten, play dirham coins (1, 5, 10, 25, 50 dh) and a bar model card on the table.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 3s from 12.",
         steps=["Read 12, 15, 18.", "Add 3 to 18.", "Write 21."],
@@ -141,7 +146,7 @@ for p, g in zip(L["prereq"], [
         tier2="Students touch each plate and tally one mark per plate.",
         watch="Answering 12 (the total). Response: “That is the counters. How many plates?”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="The 3 times table counts groups of 3. One array gives × facts and ÷ facts.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: groups of 3, multiple of 3, divide.", point="The 3 times table counts groups of 3. One array gives × facts and ÷ facts.",
                        ell="Pre-teach 3 words only: groups of 3, multiple of 3, divide. Say each word, students repeat, point to the track.",
                        student="“___ groups of 3 = ___ × 3 = ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build groups of 3 with counters. Keep the 3s track on the board all lesson.")
@@ -284,3 +289,16 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 # sheet order: the 1 to 30 square last, as a full row
 L["wedo"] = [L["wedo"][i] for i in (0, 1, 3, 2)]
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q='<p class="big">9 + 6 =</p>', a="15", slide="9 + 6 = ___", strand="Add", when="fluency", calc=True),
+    dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1])}</div><p class="frame">{BOX} dirhams</p>', a="47 dirhams",
+         slide="Count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),
+    dict(q=f'Complete.<div class="vis">{svg.bar_model([65, (35, "?")], whole=100, unit=3.4)}</div><p class="frame">65 + {BOX} = 100</p>', a="35",
+         slide="65 + ___ = 100", strand="Add and subtract", when="last month", calc=False),
+    dict(q=f'Ali has 34 stickers. Ali gets 25 more. Find how many now.<div class="vis">{svg.bar_model([34, 25], whole="?", unit=4)}</div><p class="frame">Ali has {BOX} stickers.</p>',
+         a="59 stickers (34 + 25 = 59)", slide="Ali has 34 stickers. Ali gets 25 more. How many now?", strand="Word problems", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will count in 3s. We will use the 3 times table to multiply and divide."

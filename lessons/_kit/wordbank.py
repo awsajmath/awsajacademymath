@@ -52,8 +52,12 @@ BANK = [
     E("10 more", "Counting", "K", "The number with 1 more ten.", ["10 more than ___ is ___."], "أكثر بعشرة", "akthar bi-'ashara", "check"),
     E("10 less", "Counting", "K", "The number with 1 less ten.", ["10 less than ___ is ___."], "أقل بعشرة", "aqall bi-'ashara", "check",
       syn=["ten fewer", "10 fewer"]),
+    E("next", "Counting", "PK", "The number just after: 1 more.", ["The next number is ___."], "التالي", "at-tali"),
+    E("now", "Counting", "PK", "How many there are after the change.", ["Now there are ___."], "الآن", "al-an"),
+    E("one hundred", "Place value", "G1", "100: ten tens. 101 is one hundred one.", ["one hundred ___ is 1___."], "مئة", "mi'a",
+      keep=["one hundred ___"]),
     E("before", "Counting", "PK", "The number just before: 1 less.", ["___ comes before ___."], "قبل", "qabl", avoid=["behind"]),
-    E("after", "Counting", "PK", "The number just after: 1 more.", ["___ comes after ___."], "بعد", "ba'd", keep=["next"], avoid=["in front of"]),
+    E("after", "Counting", "PK", "The number just after: 1 more.", ["___ comes after ___."], "بعد", "ba'd", avoid=["in front of"]),
     E("between", "Counting", "K", "In the middle of two numbers.", ["___ is between ___ and ___."], "بين", "bayn"),
     E("count on", "Counting", "G1", "Start at a number and say 1 more each time.", ["I start at ___. I count on: ___, ___, ___."], "العدّ التصاعدي", "al-'add at-tasa'udi", "check",
       syn=["count forwards", "forwards"], avoid=["count up"]),
@@ -259,11 +263,14 @@ BANK = [
     E("clock", "Time", "G1", "It shows the time.", ["The clock shows ___."], "ساعة", "sa'a"),
     # ------------------------------------------------------------------ Money
     E("money", "Money", "K", "Coins and notes we pay with.", ["I have ___ in all."], "نقود", "nuqud"),
-    E("coin", "Money", "K", "A round piece of money.", ["The coin is worth ___¢."], "قطعة نقدية", "qit'a naqdiyya"),
+    E("coin", "Money", "K", "A round piece of money.", ["The coin is worth ___ dirhams."], "قطعة نقدية", "qit'a naqdiyya"),
     E("note", "Money", "G2", "Paper money.", ["The note is worth ___."], "ورقة نقدية", "waraqa naqdiyya", syn=["bill"]),
-    E("cents", "Money", "K", "Small units of money (¢). 100¢ = $1.", ["___¢ + ___¢ = ___¢."], "سنت", "sint", "check", syn=["cent", "¢"]),
-    E("dollars", "Money", "G2", "Units of money ($). $1 = 100¢.", ["It costs $___."], "دولار", "dular", syn=["dollar", "$"]),
-    E("riyals", "Money", "G2", "Qatar money (QR).", ["It costs QR ___."], "ريال", "riyal", syn=["riyal", "QR"]),
+    # Qatari money only (Tim, 24 Nov, Q7 and Q8): dirham coins (1, 5, 10, 25, 50 dh) and riyal notes; 100 dirhams = QR 1.
+    # Up to Grade 2 write dirhams ("120 dirhams"); from Grade 3 write riyals with dirhams ("QR 1.20"). No $, ¢, cents, dollars.
+    E("dirhams", "Money", "K", "Small units of Qatar money (dh). 100 dirhams = QR 1.", ["___ dirhams + ___ dirhams = ___ dirhams."], "درهم", "dirham",
+      syn=["dirham", "dh"], avoid=["cents", "cent", "¢"]),
+    E("riyals", "Money", "G2", "Qatar money (QR). QR 1 = 100 dirhams.", ["It costs QR ___."], "ريال", "riyal", syn=["riyal", "QR"],
+      avoid=["dollars", "dollar", "$"]),
     E("cost", "Money", "G2", "What you pay.", ["It costs ___."], "التكلفة", "at-taklifa", syn=["price"]),
     E("change", "Money", "G2", "Money you get back.", ["My change is ___ − ___ = ___."], "الباقي", "al-baqi"),
     # ------------------------------------------------------------------ Geometry
@@ -353,13 +360,12 @@ for _e in BANK:
 # Words that only mean something with their lesson's picture (sentence words, not math terms): unknown_terms skips them.
 NOT_TERMS = {"all", "both", "full", "jump", "arrangement", "feature", "adjust", "added", "needed", "interpret", "alternate",
              "not enough", "not enough tens", "no tens", "not equal", "stays the same", "start, end", "first number",
-             "last number", "one hundred ___", "closer to", "closer", "about", "ascending", "descending", "overlap",
-             "greatest place", "now", "pair", "digit sum", "ones digit", "units digit", "comma", "compare the wholes", "corresponding"}
+             "last number", "closer to", "closer", "about", "ascending", "descending", "overlap",
+             "greatest place", "pair", "digit sum", "ones digit", "units digit", "comma", "compare the wholes", "corresponding"}
 
 # ---------------------------------------------------------------- lookup
 _IRREG = {"vertices": "vertex", "axes": "axis", "halves": "half", "children": "child", "parentheses": "parentheses",
-          "ones": "ones", "tens": "tens", "hundreds": "hundreds", "thousands": "thousands", "cents": "cents",
-          "dollars": "dollars", "riyals": "riyals", "coordinates": "coordinates", "data": "data", "less": "less"}
+          "ones": "ones", "tens": "tens", "hundreds": "hundreds", "thousands": "thousands", "dirhams": "dirhams", "riyals": "riyals", "coordinates": "coordinates", "data": "data", "less": "less"}
 
 
 def _norm(s):
@@ -545,7 +551,7 @@ RULES = """## Rules for teacher notes and slides
 5. PK4 and K say the simpler word in the Early column (count forwards, take away, corner); the bank term starts in Grade 1.
 6. Grade 3 may say "the top number" and "the bottom number" beside numerator and denominator; from Grade 4 use numerator and denominator.
 7. Arabic: show the Arabic word and its English-letter form for key terms only (the vocab chips), never for sentences or frames.
-8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Generic money (cents, dollars, riyals; no coin names).
+8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Qatari money only: dirhams and riyals (dh coins, QR notes); no $, ¢, cents, dollars or coin names.
 9. Math rules: DMSB long division; the multiplication chart is read down the columns; never "add a zero" or "move the decimal point" (the digits move, the point stays).
 """
 

@@ -22,6 +22,11 @@ Rules checked (rule name in the report):
   grid        grid paper runs to the sides of its cell (2 mm each side); G4 and G5 squares 8 mm
   text        em dash, banned words, US coin names, UK spellings
   selfcheck   "I can do this." and "I need more practice."
+  calc        Tim Q3: bare calculations are option A cells (grid edge to edge, at most 35% of the cell not grid,
+              squares by grade, large type, no answer box)
+  box-fit     a lone answer box is wide enough for its answer (WARN)
+  pages       also: the Extra Practice PDF is at most 2 pages
+  text        also: money words ($, ¢, cent, dollar, US coin names) FAIL (Qatari money only)
 """
 import os, re, sys, json, time
 B = os.path.dirname(os.path.abspath(__file__))
@@ -30,8 +35,10 @@ sys.path.insert(0, B)
 SAMPLES = ['PK_1_more', 'K_Count_from_50_to_100', 'G1_Count_on_to_120', 'G2_The_3_times_table',
            'G3_Understand_improper_fractions', 'G4_Multiples', 'G5_Solve_multi_step_problems']
 PAGE_CAP = {'PK4': 2, 'Kindergarten': 4}           # every other grade: 5
+EXTRA_CAP = 2                                      # Extra Practice PDF: at most 2 pages (every grade)
 PAGE_W, PAGE_H = 210.0, 297.0
 CAP_RATIO = 0.725                                  # Andika cap height / font size (digits are cap height)
+CALC_LINE = re.compile(r'^\s*\(?\s*[\d.,]+(?:\s*[+\u2212\-×÷]\s*\(?[\d.,]+\)?)+\s*=\s*□\s*$')
 SECTION = {'warm': 'Warm-up', 'pre': 'Check', 'learn': 'Learn', 'ido': 'I Do', 'wedo': 'We Do', 'youdo': 'You Do',
            'exit': 'Exit'}
 
@@ -222,10 +229,10 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
     for (pi, lab), hw in box_seen.items():
         if H_:
             hmin = min(h for h, _ in hw)
-            if hmin < .75 * H_:
-                add('FAIL', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, needs at least {.75 * H_:.1f} (0.75 x {H_} mm); {len(hw)} box(es)')
-            elif hmin < .9 * H_:
-                add('WARN', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, under {.9 * H_:.1f} (0.9 x {H_} mm)')
+            if hmin < .9 * H_:          # Tim, Q4: boxes are tall, at least the grade's box height
+                add('FAIL', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, needs at least {.9 * H_:.1f} (0.9 x {H_} mm); {len(hw)} box(es)')
+            elif hmin < .98 * H_:
+                add('WARN', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, under the grade box height {H_} mm')
         wide = [(h, w) for h, w in hw if w > 2.2 * h]
         if wide:
             h, w = max(wide, key=lambda t: t[1] / t[0])
@@ -384,6 +391,75 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                     f'grid paper stops short of the cell sides: {l:.1f} mm left, {r:.1f} mm right (want 2 mm or less)'
                     + (' (page 1, beside the sum)' if compact else ''))
 
+    # ---- option A calculation cells (Tim, Q3) and empty share (35%)
+    H_ = R2.ANS_H.get(G) or 15
+    sqA = getattr(R2, 'CALC_SQ', {}).get(G, 8)
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            c = _cls(el)
+            if 'cell' not in c or S.first(el)[1] is not b or not b.height: continue
+            lab = S.label(anc, el)
+            if 'calcA' in c:
+                g = next((x for x, a in P['boxes'] if el in a and 'cgrid' in _cls(x.element)), None)
+                q = next((x for x, a in P['boxes'] if el in a and 'cq' in _cls(x.element) and type(x).__name__ != 'LineBox'), None)
+                if g is None: add('FAIL', pi, lab, 'calc', 'option A cell has no grid paper'); continue
+                share = 1 - S.h(g) / S.h(b)
+                if share > .35: add('FAIL', pi, lab, 'calc', f'option A cell: {share:.0%} of the cell is not grid paper (over 35%)')
+                if abs(S.w(g) - S.w(b)) > 1.5: add('FAIL', pi, lab, 'calc', 'option A grid does not run edge to edge')
+                try: sq = g.style['background_size'][0][0].value / S.mm
+                except Exception: sq = None
+                if sq and abs(sq - sqA) > .6: add('FAIL', pi, lab, 'calc', f'option A grid squares {sq:.1f} mm, want {sqA} mm')
+                if S.h(g) < 2.5 * sqA: add('FAIL', pi, lab, 'calc', f'option A grid only {S.h(g):.0f} mm tall (under 2.5 squares)')
+                if q is not None:
+                    fs = q.style['font_size'] / S.mm
+                    if fs < .45 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.45 * H_:.1f} mm (large)')
+                if any('box' in _cls(d) for d in el.iter()): add('FAIL', pi, lab, 'calc', 'option A cell has an answer box (the answer goes on the grid)')
+                continue
+            # a bare calculation that is not an option A cell
+            nbox = sum(1 for d in el.iter() if 'box' in _cls(d) and d.tag == 'span')
+            if nbox == 1 and not any(d.tag in ('svg', 'img') or str(d.tag).endswith('svg') for d in el.iter()):
+                t = ' '.join(''.join(d.itertext()) if 'box' not in _cls(d) else ' □ ' for d in el
+                             if not ({'num', 'dtag', 'stars'} & _cls(d)))
+                t = re.sub(r'\s+', ' ', t.replace('\xa0', ' ')).strip()
+                if CALC_LINE.match(t): add('FAIL', pi, lab, 'calc', f'bare calculation "{t}" is not an option A grid cell')
+            # empty share: page-1 cells (warm-up and check) are judged at 35% (WARN), with pictures and work counted as ink
+            if not (lab.startswith('Warm-up') or lab.startswith('Check')): continue
+            spans = []
+            for x, a in P['boxes']:
+                if el not in a: continue
+                xc = _cls(x.element)
+                if type(x).__name__ in ('TextBox', 'InlineBlockBox') or 'Replaced' in type(x).__name__ or ({'gridpad', 'nline', 'choices', 'vis'} & xc):
+                    if 'vis' in xc or 'Replaced' in type(x).__name__ or type(x).__name__ == 'InlineBlockBox' or 'gridpad' in xc or (getattr(x, 'text', '') or '').strip():
+                        spans.append((x.border_box_y(), x.border_box_y() + x.border_height()))
+            spans.sort(); cov, cur = 0, None
+            for y0, y1 in spans:
+                if cur and y0 <= cur[1]: cur[1] = max(cur[1], y1)
+                else:
+                    if cur: cov += cur[1] - cur[0]
+                    cur = [y0, y1]
+            if cur: cov += cur[1] - cur[0]
+            empty = 1 - cov / b.height
+            if empty > .35 + .2:
+                add('WARN', pi, lab, 'space', f'{S.h(b):.0f} mm box is {empty:.0%} empty (aim for 35% or less)')
+
+    # ---- box fit: a lone answer box is wide enough for its answer (Tim, Q4: width fitted to the answer)
+    ans = {}
+    for k in ('prereq', 'ido', 'wedo', 'youdo', 'exit'):
+        for i, p in enumerate(L.get(k, [])): ans[f'{"pre" if k == "prereq" else k}-{i}'] = p.get('a', '')
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            q = el.get('data-q')
+            if not q or q not in ans or S.first(el)[1] is not b: continue
+            bx = [x for x, a in P['boxes'] if el in a and 'box' in _cls(x.element) and x.element.tag == 'span' and type(x).__name__ != 'LineBox']
+            if len(bx) != 1: continue
+            a = re.sub(r'[^\d.,/]', '', str(ans[q]).split(' ')[0])
+            if not a: continue
+            need = len(a) * .55 * .7 * S.h(bx[0]) + 2          # handwritten digits about 0.7 of the box tall, 0.55 wide
+            if S.w(bx[0]) < .8 * need:
+                add('WARN', pi, S.label(anc, el), 'box-fit', f'answer box {S.w(bx[0]):.0f} mm wide, answer "{ans[q]}" needs about {need:.0f} mm')
+
     # ---- self-check
     sc = [S.els[k] for k in S.byel if 'selfcheck' in _cls(S.els[k])]
     if extra: pass
@@ -401,6 +477,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
 BANNED = re.compile(r'\b(pigs?|piglets?|hogs?|hams?|pork|lard|sows?|bacon)\b', re.I)
 COINS = re.compile(r'\b(penny|pennies|nickels?|dimes?)\b', re.I)
 QUARTER_COIN = re.compile(r'\bquarters?\b(?=[^.]{0,30}(¢|cents?|coins?|money|\$))|(coins?|¢|cents?)[^.]{0,30}\bquarters?\b', re.I)
+MONEY = re.compile(r'[$¢]|\b(?:cents?|dollars?|quarters? coin|half[- ]dollar)\b', re.I)   # Tim, Q7-Q8: no US money at all
 UK = re.compile(r'\b(\w*(?:colour|centre|litre|metre|favourite|neighbour|behaviour|honour|labour|organis|recognis|realis|memoris|'
                 r'summaris|categoris|emphasis(?:e|ed|es|ing)\b|visualis|apologis|criticis|prioritis|maximis|minimis|utilis|finalis|'
                 r'analys(?:e|ed|es|ing)\b|practis)\w*|greys?)\b', re.I)
@@ -427,6 +504,7 @@ def check_text(html, rep):
         for w in sorted({m.group(0).lower() for m in BANNED.finditer(text)}): add('FAIL', f'banned word "{w}"')
         for w in sorted({m.group(0).lower() for m in COINS.finditer(text)}): add('FAIL', f'US coin name "{w}"')
         if QUARTER_COIN.search(text): add('FAIL', 'US coin name "quarter" (as a coin)')
+        for w in sorted({m.group(0).lower() for m in MONEY.finditer(text)}): add('FAIL', f'money word "{w}" (Qatari money only: QR notes, dh coins)')
         for w in sorted({m.group(0).lower() for m in UK.finditer(text)}): add('FAIL', f'UK spelling "{w}" (use US spelling)')
     # dedupe (the same word in several chunks of one label)
     seen, ded = set(), []
@@ -463,6 +541,9 @@ def run_one(args):
         if rep.get('overCap'): F.append({'level': 'FAIL', 'page': 0, 'label': '', 'rule': 'pages',
                                          'msg': 'renderer could not keep the sheet within its page cap'})
         xdoc = written.get(extra)
+        if xdoc is not None and len(xdoc.pages) > EXTRA_CAP:
+            F.append({'level': 'FAIL', 'page': 0, 'label': 'Extra Practice', 'rule': 'pages',
+                      'msg': f'Extra Practice sheet is {len(xdoc.pages)} pages, cap is {EXTRA_CAP}'})
         if xdoc is not None:                      # the Extra Practice sheet: same layout rules, no cap, no exit ticket
             xr = {'overflow': rep.get('extraOverflow') or [], 'map': []}
             for f in check_sheet(L, RW, R2, xdoc, xr, '', extra=True):

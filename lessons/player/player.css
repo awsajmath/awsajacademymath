@@ -79,7 +79,7 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 #count{min-width:70px;text-align:center}
 #lessonTools{display:flex;gap:6px;flex:none}
 #bar>*{flex:none}
-@media (max-width:1500px){#bar button{padding:0 8px;font-size:14px}}
+@media (max-width:1800px){#bar button{padding:0 8px;font-size:14px}}
 #more{position:fixed;bottom:70px;left:50%;transform:translateX(-50%);background:#1d1d1d;border:1px solid #444;border-radius:10px;padding:8px;display:none;gap:6px;flex-wrap:wrap;max-width:90vw;z-index:60}
 #more.open{display:flex}#more button{background:#333;color:#eee;border:1px solid #444;border-radius:8px;height:42px;padding:0 12px;cursor:pointer}
 /* ---------- floating panels ---------- */
@@ -204,7 +204,7 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #more button{text-align:left}#more button.mine{background:#2d4a2d;border-color:#4b7a4b}
 #lessonTools{display:none!important}
 /* fit the whole toolbar on a laptop or Chromebook screen (1366 px) without scrolling */
-@media (max-width:1500px){#bar{gap:4px;padding:0 6px}#bar button{min-width:38px;height:40px;padding:0 6px}#bar .sw{width:26px;height:26px;min-width:26px}#bar .sz{min-width:30px;width:30px}#bar .sep{margin:0 2px}#bar .pick button{min-width:34px;padding:0 6px}}
+@media (max-width:1800px){#bar{gap:4px;padding:0 6px}#bar button{min-width:38px;height:40px;padding:0 6px}#bar .sw{width:26px;height:26px;min-width:26px}#bar .sz{min-width:30px;width:30px}#bar .sep{margin:0 2px}#bar .pick button{min-width:34px;padding:0 6px}}
 @media (max-width:1400px){#bar button{font-size:13px}#bar .grp{gap:4px}#bar .modeseg{margin:0 3px}#bar .modeseg button{padding:6px 9px;font-size:14px}#bar .sizes{gap:2px}#bar .sz{min-width:28px;width:28px}}
 /* You Do pop-up: one problem, big, over the You Do slide; the pen draws on top of it (#ink is z-index 5) */
 #ydpop{position:absolute;inset:18px;z-index:4;background:#fff;border:8px solid #FFC400;border-radius:22px;box-shadow:0 0 0 2000px rgba(0,0,0,.45),0 0 40px rgba(255,196,0,.6);overflow:hidden}
@@ -278,3 +278,4 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 #guide .glesson{margin-bottom:10px}
 #guide .gq > .gtools,#guide .gthis > .gtools{margin-top:6px}
 #bar #xpBtn{background:#2E7D32;border-color:#4b9b50}
+@media (max-width:1440px){#bar #xpBtn .xl{display:none}#bar{gap:3px}#bar .sep{margin:0 1px}}

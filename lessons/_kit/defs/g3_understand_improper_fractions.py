@@ -46,6 +46,9 @@ def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
 B = lambda rows, unit=110, h=50, write=False: fbars(rows, unit=unit, h=h, gap=12, fs=30, bgap=10, write=write)
 W = lambda n, d: xeq([(n, d), "=", "box", "wholes" if n != d else "whole"], fs=36, write=True)
 
+from lessons import notes_svg
+import svg
+
 L = dict(
     id="G3_Understand_improper_fractions", warm_h=30, check_h=48,
     tools=["numberline", "grid", "counters", "dots"],
@@ -62,8 +65,8 @@ L = dict(
              high=dict(q=f'<p class="big">506 − 248 = {SBOX}</p>', a="258", slide="506 − 248 = ___")),
         dict(low=dict(q=f'<p class="big">2 × 9 = {SBOX}</p>', a="18", slide="2 × 9 = ___"),
              high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
-        dict(low=dict(q=f'1 dollar.<p class="big">{SBOX} ¢</p>', a="100¢", slide="1 dollar = ___ cents"),
-             high=dict(q=f'$1 take away 35¢.<p class="big">{SBOX} ¢</p>', a="65¢", slide="$1 − 35¢ = ___ cents")),
+        dict(low=dict(q=f'Write how many dirhams.{notes_svg([1])}<p class="big">QR 1 = {BOX} dirhams</p>', a="100 dirhams", slide="QR 1 = ___ dirhams"),
+             high=dict(q=f'QR 1 − 35 dirhams.<p class="big">{BOX} dirhams</p>', a="65 dirhams", slide="QR 1 − 35 dirhams = ___ dirhams")),
     ],
     prereq=[
         dict(q=f'How many thirds in 1 whole? {B([R(3, 3, lab=None)], unit=180, h=40)}<p class="frame">{SBOX} thirds</p>', a="3", slide="How many thirds in 1 whole?"),
@@ -133,7 +136,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> “greater than OR equal to”: 5/5 is improper too. The denominator is the parts in ONE whole, not the number of wholes.</div>
 <h4>Key model</h4><p>Equal parts across whole bars, then a double number line: two lines lined up, wholes and mixed numbers on the top line, quarters on the bottom line.</p>
 <h4>Avoid</h4><p>A formal conversion rule (next steps). Build it from the picture.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, money, fractions, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thirds in 1 whole: 3.</li><li>n/n = 1 whole: 4/4 = 1.</li><li>Count in unit fractions: 1/4, 2/4, 3/4, 4/4.</li></ul>
 <div class="dnm"><b>Gate:</b> if n/n = 1 whole is not secure, stay here. Run the TA pre-teach: count in thirds and fifths on a line to 3/3 and 5/5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = the numerator is the same as or greater than the denominator</li><li><b>numerator</b> = the top number: how many parts</li><li><b>denominator</b> = the bottom number: equal parts in 1 whole</li></ul>
@@ -151,7 +154,10 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” “It is improper because the numerator is the same as or greater than the denominator.”</p><h4>Support</h4><p>Fraction strips and a 0 to 3 number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have play coins marked in ¢ and a $1 note for the money row.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have play QR 1 notes and dirham coins, fraction strips and counters.")
 L["learn_guide"] = _gd(point="Count every equal part across the wholes. Numerator the same as or greater than the denominator: 1 whole or more.",
                        ell="Pre-teach 3 words: improper fraction, numerator, denominator. Point to the top number and the bottom number.",
                        student="“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” Rehearse: choral, partner, alone.",
@@ -292,3 +298,16 @@ for p, g in zip(L["exit"], [
         tier2="Forced choice per card.", watch="Missing 5/5. Response: “Same as counts.”",
         reveals="Knows the full rule: same as or greater than."),
 ]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q='<p class="big">57 + 26 =</p>', a="83", slide="57 + 26 = ___", strand="Add and subtract", when="fluency", calc=True),
+    dict(q=f'Write how many dirhams.<div class="vis">{notes_svg([1], w=150, h=78)}</div><p class="frame">QR 1 = {BOX} dirhams</p>', a="100 dirhams",
+         slide="QR 1 = ___ dirhams", strand="Money", when="last term", calc=False),
+    dict(q=f'Circle the <b>greater</b> fraction.{B([R(6, 2, nb=1, lab=(2, 6)), R(6, 5, nb=1, fill=C2, lab=(5, 6))], unit=200, h=44)}', a="5/6",
+         slide="Circle the greater fraction: 2/6 or 5/6.", strand="Fractions", when="last week", calc=False),
+    dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(3, 4, r=13, gap=36)}</div><p class="frame">{BOX} × {BOX} = 12</p>', a="3 × 4 = 12 (or 4 × 3 = 12)",
+         slide="Write the multiplication for the array: ___ × ___ = 12", strand="Multiply", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will count equal parts past 1 whole. We will name improper fractions."

@@ -329,7 +329,7 @@ G4["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the first multiple of a number is the number itself (3 × 1 = 3).</div>
 <h4>Key model</h4><p>Counter arrays beside the fact list n, 2n, 3n…, then a number line of multiples.</p>
 <h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Rosie and Jack (★★★) is reasoning only: do not teach the term.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, place value, fractions, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: rounding, subtract, divide, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 5, 10… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the TA pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>skip count</b> = count on by the same number</li></ul>
@@ -470,7 +470,10 @@ for p, g in zip(G1["exit"], [
 ]): p["guide"] = g
 
 G4["guide_url"] = "https://drive.google.com/file/d/13XCDNSQ2-8hbDvCvnoXB3C3zMIYL6c5z/view"
-G4["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a place value chart and a clock ready.")
+G4["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have a number line, a place value chart and a clock ready.")
 for p, g in zip(G4["prereq"], [
     _gd(intro="In this problem we skip count in 5s from 0.",
         steps=["Read 0, 5, 10.", "Add 5 each time.", "Write 15, 20, 25."],
@@ -494,7 +497,7 @@ for p, g in zip(G4["prereq"], [
         tier2="Count in 5s on a number line and stop when you reach 30.",
         watch="Saying yes without a fact. Response: “Prove it: 5 × ___ = 30.”"),
 ]): p["guide"] = g
-G4["learn_guide"] = _gd(point="A multiple is any number in the times table: the number times a whole number.", ell="Pre-teach three words only: multiple, times table, skip count. Say each, students repeat, point to the arrays.", student="“___ is a multiple of ___ because ___ × ___ = ___.” Rehearse: choral, partner, on your own.", tier2="Model before procedure: counter arrays beside the fact list 3, 6, 9, then a number line of multiples. Keep both visible.")
+G4["learn_guide"] = _gd(intro="In this part we learn 3 words: multiple, times table, skip count.", point="A multiple is any number in the times table: the number times a whole number.", ell="Pre-teach three words only: multiple, times table, skip count. Say each, students repeat, point to the arrays.", student="“___ is a multiple of ___ because ___ × ___ = ___.” Rehearse: choral, partner, on your own.", tier2="Model before procedure: counter arrays beside the fact list 3, 6, 9, then a number line of multiples. Keep both visible.")
 for p, g in zip(G4["ido"], [
     _gd(intro="In this problem we write the first 3 multiples of 3.",
         steps=["Build 1 row of 3: 3 × 1 = 3.", "Build 2 rows of 3: 3 × 2 = 6.", "Build 3 rows of 3: 3 × 3 = 9.", "Say: “6 is a multiple of 3 because 3 × 2 = 6.”"],
@@ -625,6 +628,19 @@ for p, g in zip(G4["exit"], [
         watch="Yes or no with no reason. Response: “Finish the sentence: I know because…”",
         reveals="Tests membership with a reason."),
 ]): p["guide"] = g
+
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+G4["warm4"] = [
+    dict(q=f'Round 4,372 to the nearest 100.<div class="vis">{svg.round_line(4300, 4400, 4372)}</div><p class="frame">{BOX}</p>', a="4,400",
+         slide="Round 4,372 to the nearest 100.", strand="Place value", when="last month", calc=False),
+    dict(q='<p class="big">506 − 248 =</p>', a="258", slide="506 − 248 = ___", strand="Add and subtract", when="fluency", calc=True),
+    dict(q='<p class="big">73 ÷ 4 =</p>', a="18 r 1", slide="73 ÷ 4 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Find how long from 8:10 to 8:45.<div class="vis">{svg.side_by_side(svg.clock(8, 10, label=True), svg.clock(8, 45, label=True), gap=40)}</div><p class="frame">{BOX} minutes</p>',
+         a="35 minutes", slide="How long is it from 8:10 to 8:45? ___ minutes", strand="Time", when="last term", calc=False),
+]
+G4["student_intro"] = "In this lesson we will find multiples of a number."
 
 
 # ---------- more lessons: one file per lesson in defs/ (each defines L, and FRESH if it has redrawn pictures) ----------

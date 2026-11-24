@@ -12,6 +12,8 @@ from defs._k_w09 import trk, hwin, bundles
 T = dict(cell=64, h=56, fs=26)
 TENS = "{S} tens and {S} ones. The number is {B}."
 
+from lessons import BOX
+
 L = dict(
     id="G1_Count_on_to_120", warm_h=30, check_h=46,
     tools=["hundred", "rod", "cube", "numberline", "counters"],
@@ -22,8 +24,8 @@ L = dict(
     wrm="Custom CCSS lesson · #13",
     warm_domains=["Money", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60)}', a="10¢", slide="Which coin is worth more: 1¢ or 10¢?"),
-             high=dict(q=f'Circle the group with more money.{coins_svg([[1, 1, 1, 1], [5]], sep=60)}', a="5¢ (more than 4¢)", slide="Which is more money: four 1¢ coins or one 5¢ coin?")),
+        dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60)}', a="10 dh", slide="Which coin is worth more: 1 dh or 10 dh?"),
+             high=dict(q=f'Circle the group with more money.{coins_svg([[1, 1, 1, 1], [5]], sep=60)}', a="5 dh (more than 4 dh)", slide="Which is more money: four 1 dh coins or one 5 dh coin?")),
         dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
              high=dict(q=f'<p class="big">9 + 5 = {SBOX}</p>', a="14", slide="9 + 5 = ___")),
         dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a door", "a chair"])}', a="a door", slide="Which is taller: a door or a chair?"),
@@ -87,7 +89,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> after 99 comes 100, after 109 comes 110 (not 200). One hundred seven is written 107, not 1007 or 170.</div>
 <h4>Key model</h4><p>Number tracks, the 120 chart (rows of 10), and bundles of 10 straws for “how many”.</p>
 <h4>Avoid</h4><p>Starting from 1 every time. Hundreds place value (later).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, add, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, compare, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 100.</li><li>Cross a ten: after 59 is 60.</li><li>10 tens = 100.</li></ul>
 <div class="dnm"><b>Gate:</b> if the count to 100 is not secure, stay there: count 50 to 100 on the hundred square first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = start at a number and say 1 more each time</li><li><b>one hundred ___</b> = 101 is one hundred one</li><li><b>120 chart</b> = numbers 1 to 120 in rows of 10</li></ul>
@@ -104,7 +106,10 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I start at ___. I count on: ___, ___, ___.” “___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes and a ten frame.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow cubes, a ten frame and a number track.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count on from 97 to 100.",
         steps=["Touch 97, 98, 99.", "Say the number after 99.", "Write 100."],
@@ -122,7 +127,7 @@ for p, g in zip(L["prereq"], [
         point="10 tens = 100.", say="“Count the tens: 10, 20 ... 100.”", ell="Choral count in tens.", tier2="Count 10 real bundles.",
         watch="Writing 10. Response: “10 tens. Count in tens.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="The 1 to 9 pattern repeats after 100 and after 110.", ell="Pre-teach 3 words: count on, one hundred ___, 120 chart. Read 101 to 105 chorally.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: count on, one hundred ___, 120 chart.", point="The 1 to 9 pattern repeats after 100 and after 110.", ell="Pre-teach 3 words: count on, one hundred ___, 120 chart. Read 101 to 105 chorally.",
                        student="“I start at ___. I count on: ___, ___, ___.” Rehearse: choral, partner, on your own.",
                        tier2="EE access: count on in 1s with a finger on a track; start at 1 to 30 if needed, then 95 to 105.")
 for p, g in zip(L["ido"], [
@@ -213,3 +218,14 @@ for p, g in zip(L["exit"], [
         point="Write the number for a set of objects.", reveals="113. Counts tens past 100 and writes the numeral.", ell="Read aloud; point to bundles and straws.",
         tier2="EE access: count the 3 loose straws and match the numeral.", watch="Writing 1103 or 23. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q='<p class="big">6 + 4 =</p>', a="10", slide="6 + 4 = ___", strand="Add", when="fluency", calc=True),
+    dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(4, 3)}</div><p class="frame">{BOX} tens {BOX} ones</p>', a="4 tens 3 ones (43)",
+         slide="Count the tens and ones. ___ tens ___ ones", strand="Place value", when="last month", calc=False),
+    dict(q=f'Circle the <b>greatest</b> number.{choices([46, 64, 40])}', a="64", slide="Circle the greatest number: 46, 64, 40.", strand="Compare", when="last week", calc=False),
+    dict(q='<p class="big">13 − 5 =</p>', a="8", slide="13 − 5 = ___", strand="Subtract", when="last term", calc=True),
+]
+L["student_intro"] = "In this lesson we will count on to 120. We will read and write the numbers."

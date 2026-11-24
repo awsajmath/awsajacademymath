@@ -476,6 +476,8 @@ def apply(LESSONS, verbose=False):
     pool, _ = build_pool(LESSONS, W)
     report = {}
     for L in LESSONS:
+        if L.get('warm4'):                       # a hand-written 4-box spaced warm-up (the 7 samples) is never replaced
+            report[L['id']] = [dict(row=0, where='hand-made warm4')]; continue
         hand, hdom = L['warm_hand'], L['warm_domains_hand']
         rows = select(L, pool, W)
         warm, doms, notes, picked = [], [], [], []
@@ -495,6 +497,17 @@ def apply(LESSONS, verbose=False):
         if not any(rows[:len(hand)]): report[L['id']] = picked; continue
         L['warm'], L['warm_domains'], L['warm_spaced'] = warm, doms, picked
         L['warm_sources'] = notes
+        # 4-box warm-up (Tim, 24 Nov, Q1, Q2, Q11): boxes 1-2 easier (row 1 and 2 low), boxes 3-4 harder (row 3 and 4 high)
+        WHEN = {'last week': 'last week', 'last month': 'last month', 'earlier work': 'fluency'}
+        w4 = []
+        for r, side in ((0, 'low'), (1, 'low'), (2, 'high'), (3, 'high')):
+            if r >= len(warm): break
+            q = warm[r][side]
+            where = picked[r].get('where', '')
+            w4.append(dict(q=q.get('q', ''), a=q.get('a', ''), slide=q.get('slide', ''), strand=doms[r] if r < len(doms) else '',
+                           when=WHEN.get(where, 'last term' if where in ('last term', 'the grade below') else ('fluency' if r == 3 else where)),
+                           calc=is_calc(q.get('slide', '') or text(q.get('q', '')))))
+        if len(w4) == 4: L['warm4'] = w4
         lst = ''.join(f'<li>{_h.escape(n)}</li>' for n in notes)
         L['warm_guide'] = f'<h4>Spaced review</h4><p>Each row reviews earlier work: last week, last month, last term, then a quick calculation.</p><ol>{lst}</ol>' + L.get('warm_guide', '')
         G = L.get('guide')

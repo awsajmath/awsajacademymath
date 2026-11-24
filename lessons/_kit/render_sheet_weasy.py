@@ -481,6 +481,21 @@ def exit_plan(L, fc, cache):
     return [0], True
 
 
+EXTRA_CAP = 2                                      # Teacher: the Extra Practice PDF is at most 2 pages (every grade)
+
+
+def drop_extra(L, moved):
+    """The next Extra Practice problem to leave out when the sheet is over EXTRA_CAP pages, or None:
+    a We Do first (the last one), then the latest ★★★ You Do, then ★★, then ★, never the last one of a star level."""
+    wd = [x for x in moved if x[0] == 'wedo']
+    if wd: return wd[-1]
+    yd = [x for x in moved if x[0] == 'youdo']
+    for st in (3, 2, 1):
+        same = [x for x in yd if L['youdo'][x[1]].get('stars', 1) == st]
+        if len(same) > 1: return same[-1]
+    return None
+
+
 def extra_path_for(pdf_path):
     d, f = os.path.split(pdf_path)
     if f == 'sheet.pdf': return os.path.join(d, 'extra.pdf')
@@ -537,13 +552,23 @@ def build_pdf(L, pdf_path, extra_path=None):
     moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
              [['exit', i] for i in range(nx) if i not in exits])
     rep.update(cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
+    dropped = []
     if moved:
-        E = Measure(*_parts(L, extra=moved), fc)
-        elevel, et, epages, eover = _plan(E)
+        # Teacher rule: the Extra Practice sheet is at most EXTRA_CAP pages. If the moved problems need more, the
+        # lowest-priority ones are left out: extra We Do first, then the latest ★★★ (then ★★, ★) You Do, always
+        # keeping at least one You Do of each star level that moved.
+        while True:
+            E = Measure(*_parts(L, extra=moved), fc)
+            elevel, et, epages, eover = _plan(E, EXTRA_CAP)
+            if len(epages) <= EXTRA_CAP and not eover: break
+            x = drop_extra(L, moved)
+            if x is None: break
+            moved.remove(x); dropped.append(x)
         er = _print(E, elevel, et, epages, fc, extra_path)
-        rep.update(extraPages=er['pages'], extraPdf=os.path.basename(extra_path), extraOverflow=er['overflow'])
+        rep.update(extra=moved, extraPages=er['pages'], extraPdf=os.path.basename(extra_path), extraOverflow=er['overflow'])
     elif os.path.exists(extra_path):
         os.remove(extra_path)                     # no Extra Practice any more: take away an old one
+    rep['dropped'] = dropped
     return rep
 
 

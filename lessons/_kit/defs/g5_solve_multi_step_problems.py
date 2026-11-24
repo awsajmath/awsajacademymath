@@ -32,6 +32,8 @@ def P(n, unit="", first=None):
     return planner(st, unit=unit)
 
 
+import svg
+
 L = dict(
     id="G5_Solve_multi_step_problems", warm_h=30, check_h=48,
     tools=["multchart", "numberline", "grid", "counters"],
@@ -120,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> break the problem into ordered steps; each step's answer feeds the next. Stop only when you have answered the question that was asked.</div>
 <h4>Key model</h4><p>The step planner: a numbered box for each step, arrows to the next step, then a red Answer box with the unit.</p>
 <h4>Avoid</h4><p>Rushing to one calculation; stopping at a middle step (466 seats, not 35 spare); mixing units (m and cm).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, prime numbers, decimals, angles.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× and ÷ methods: 55 × 6 = 330.</li><li>Choose the operation: “each box holds 6”, 4 boxes, so ×.</li><li>Convert units: 4 m = 400 cm.</li></ul>
 <div class="dnm"><b>Gate:</b> if × and ÷ methods are not secure, the calculating will swamp the planning. Run the TA pre-teach (846 ÷ 2 with place value counters), or allow a calculator so the focus stays on choosing the operation.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one part of the working</li><li><b>altogether</b> = the total: add</li><li><b>left / spare</b> = what is still there: subtract</li></ul>
@@ -138,7 +140,10 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I can work out ___. Then I can use that to find ___.” · “My answer is ___, which answers ‘how many ___?’”</p><h4>Support</h4><p>Every problem has a step planner: one box per step, then the answer with its unit.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line for rounding and a times table square.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Allow a times table square and a place value chart.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we multiply 55 by 6.",
         steps=["Partition 55 into 50 and 5.", "Work out 50 × 6 = 300 and 5 × 6 = 30.", "Add the parts: 300 + 30 = 330."],
@@ -162,7 +167,7 @@ for p, g in zip(L["prereq"], [
         tier2="Count in 100s on fingers: 100, 200, 300, 400.",
         watch="Writing 40. Say: “How many cm in 1 meter? So in 4?”", stuck="Show a meter stick: 100 cm. 4 of them."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Solve a multi-step problem one step at a time, using each answer in the next step.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: step, altogether, left or spare.", point="Solve a multi-step problem one step at a time, using each answer in the next step.",
                        ell="Pre-teach 3 words only: step, altogether, left / spare. Underline the facts and the question before explaining.",
                        student="“First I can work out ___. Then I can use that to find ___.” Rehearse the plan (not the answer): choral, partner, on your own.",
                        tier2="Model before procedure: the step planner, one numbered box per step. Do not solve the whole problem in one go.")
@@ -290,3 +295,14 @@ for p, g in zip(L["exit"], [
         watch="22 boxes (rounding up), or 561 ÷ 24 without taking 45 off first.",
         reveals="Multi-step with a remainder. Students who write 22 rounded up: “Is the 22nd box full?”"),
 ]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.", strand="Prime numbers", when="last week", calc=False),
+    dict(q='<p class="big">0.3 × 4 =</p>', a="1.2", slide="0.3 × 4 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">34° + {BOX}° = 90°</p>', a="56°",
+         slide="Find the missing angle. 34° + ___° = 90°", strand="Angles", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will solve word problems in steps. We will check that we answer the question."

@@ -430,7 +430,6 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     prompt: an optional short instruction printed small above the problem."""
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
-    w = max(_em(_text(text)), 2) * 1.06
     w = max(_em(_text(text)), 2) * 1.18
     f = min(.72 * H_, (avail - 30) / w)                                # type: big, but the line fits the band
     rows = calc_rows(_text(text))

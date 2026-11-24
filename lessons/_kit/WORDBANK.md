@@ -6,7 +6,7 @@ Made from `lessons/_kit/wordbank.py` (`python3 wordbank.py --md > WORDBANK.md`).
 
 In code: `from wordbank import ar, translit, entry, frames, standard, unknown_terms`.
 
-**240 terms.** By grade first used: PK 25, K 42, G1 49, G2 53, G3 25, G4 22, G5 24. **48 Arabic words to confirm** (marked check).
+**242 terms.** By grade first used: PK 27, K 42, G1 50, G2 52, G3 25, G4 22, G5 24. **47 Arabic words to confirm** (marked check).
 
 ## Rules for teacher notes and slides
 1. Use the bank's term every time, in every grade. If a problem uses another word (sum, altogether, in all), read it, then say the bank's term.
@@ -16,7 +16,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 5. PK4 and K say the simpler word in the Early column (count forwards, take away, corner); the bank term starts in Grade 1.
 6. Grade 3 may say "the top number" and "the bottom number" beside numerator and denominator; from Grade 4 use numerator and denominator.
 7. Arabic: show the Arabic word and its English-letter form for key terms only (the vocab chips), never for sentences or frames.
-8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Generic money (cents, dollars, riyals; no coin names).
+8. Never use a word in a term's "Do not use" column. No em dashes. US spelling. Qatari money only: dirhams and riyals (dh coins, QR notes); no $, ¢, cents, dollars or coin names.
 9. Math rules: DMSB long division; the multiplication chart is read down the columns; never "add a zero" or "move the decimal point" (the digits move, the point stays).
 
 ## Early words (PK4 and K)
@@ -36,12 +36,14 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 |---|---|---|---|---|---|---|---|
 | **1 less** | PK | The number just before. | 1 less than ___ is ___. | <span dir="rtl" lang="ar">أقل بواحد</span> | aqall bi-wahid (check) |  |  |
 | **1 more** | PK | The next number when we count. | 1 more than ___ is ___. | <span dir="rtl" lang="ar">أكثر بواحد</span> | akthar bi-wahid (check) |  | plus one, add one more |
-| **after** | PK | The number just after: 1 more. | ___ comes after ___. | <span dir="rtl" lang="ar">بعد</span> | ba'd | next | in front of |
+| **after** | PK | The number just after: 1 more. | ___ comes after ___. | <span dir="rtl" lang="ar">بعد</span> | ba'd |  | in front of |
 | **before** | PK | The number just before: 1 less. | ___ comes before ___. | <span dir="rtl" lang="ar">قبل</span> | qabl |  | behind |
 | **count** | PK | Touch each one and say one number. | I count: 1, 2, 3, ___. | <span dir="rtl" lang="ar">عدّ</span> | 'add |  |  |
 | **fewer** | PK | A smaller number of things you count. | ___ has fewer than ___. | <span dir="rtl" lang="ar">أقل</span> | aqall | less |  |
 | **five frame** | PK | A frame with 5 boxes in a row. | ___ in the five frame. ___ more make 5. | <span dir="rtl" lang="ar">إطار الخمسة</span> | itar al-khamsa (check) |  |  |
 | **how many** | PK | The last number we say when we count. | There are ___. | <span dir="rtl" lang="ar">كم</span> | kam |  | the amount |
+| **next** | PK | The number just after: 1 more. | The next number is ___. | <span dir="rtl" lang="ar">التالي</span> | at-tali |  |  |
+| **now** | PK | How many there are after the change. | Now there are ___. | <span dir="rtl" lang="ar">الآن</span> | al-an |  |  |
 | **number** | PK | It tells how many. | The number is ___. | <span dir="rtl" lang="ar">عدد</span> | 'adad |  |  |
 | **same** | PK | Not more, not fewer. | ___ and ___ are the same. | <span dir="rtl" lang="ar">نفس العدد</span> | nafs al-'adad (check) | the same, same amount, same number |  |
 | **subitize** | PK | See how many without counting. | I see ___ without counting. | <span dir="rtl" lang="ar">إدراك العدد</span> | idrak al-'adad (check) | without counting |  |
@@ -82,6 +84,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **digit** | G1 | One of the symbols 0 to 9. | The digit ___ is in the ___ place. | <span dir="rtl" lang="ar">رقم</span> | raqm |  | figure |
 | **exchange** | G1 | Swap 10 of one place for 1 of the next. | I exchange 10 ___ for 1 ___. | <span dir="rtl" lang="ar">إعادة التجميع</span> | i'adat at-tajmi' (check) | regroup | carry, borrow |
 | **hundred** | G1 | 10 tens together. | ___ hundreds is ___. | <span dir="rtl" lang="ar">مئة</span> | mi'a | hundreds |  |
+| **one hundred** | G1 | 100: ten tens. 101 is one hundred one. | one hundred ___ is 1___. | <span dir="rtl" lang="ar">مئة</span> | mi'a | one hundred ___ |  |
 | **partition** | G1 | Split a number into parts. | ___ = ___ + ___. | <span dir="rtl" lang="ar">تجزئة</span> | tajzi'a (check) | split, break apart, decompose |  |
 | **place** | G1 | Where a digit is in a number. | The ___ is in the ___ place. | <span dir="rtl" lang="ar">منزلة</span> | manzila |  | column |
 | **represent** | G1 | Stands for, is worth. | The ___ represents ___. | <span dir="rtl" lang="ar">يمثل</span> | yumaththil | represents, stands for |  |
@@ -229,14 +232,13 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 
 | Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |
 |---|---|---|---|---|---|---|---|
-| **cents** | K | Small units of money (¢). 100¢ = $1. | ___¢ + ___¢ = ___¢. | <span dir="rtl" lang="ar">سنت</span> | sint (check) | cent, ¢ |  |
-| **coin** | K | A round piece of money. | The coin is worth ___¢. | <span dir="rtl" lang="ar">قطعة نقدية</span> | qit'a naqdiyya |  |  |
+| **coin** | K | A round piece of money. | The coin is worth ___ dirhams. | <span dir="rtl" lang="ar">قطعة نقدية</span> | qit'a naqdiyya |  |  |
+| **dirhams** | K | Small units of Qatar money (dh). 100 dirhams = QR 1. | ___ dirhams + ___ dirhams = ___ dirhams. | <span dir="rtl" lang="ar">درهم</span> | dirham | dirham, dh | cents, cent, ¢ |
 | **money** | K | Coins and notes we pay with. | I have ___ in all. | <span dir="rtl" lang="ar">نقود</span> | nuqud |  |  |
 | **change** | G2 | Money you get back. | My change is ___ − ___ = ___. | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |  |  |
 | **cost** | G2 | What you pay. | It costs ___. | <span dir="rtl" lang="ar">التكلفة</span> | at-taklifa | price |  |
-| **dollars** | G2 | Units of money ($). $1 = 100¢. | It costs $___. | <span dir="rtl" lang="ar">دولار</span> | dular | dollar, $ |  |
 | **note** | G2 | Paper money. | The note is worth ___. | <span dir="rtl" lang="ar">ورقة نقدية</span> | waraqa naqdiyya | bill |  |
-| **riyals** | G2 | Qatar money (QR). | It costs QR ___. | <span dir="rtl" lang="ar">ريال</span> | riyal | riyal, QR |  |
+| **riyals** | G2 | Qatar money (QR). QR 1 = 100 dirhams. | It costs QR ___. | <span dir="rtl" lang="ar">ريال</span> | riyal | riyal, QR | dollars, dollar, $ |
 
 ## Geometry
 
@@ -383,7 +385,6 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | liquid volume | <span dir="rtl" lang="ar">حجم السائل</span> | hajm as-sa'il |
 | o'clock | <span dir="rtl" lang="ar">تمامًا</span> | tamaman |
 | elapsed time | <span dir="rtl" lang="ar">الزمن المنقضي</span> | az-zaman al-munqadi |
-| cents | <span dir="rtl" lang="ar">سنت</span> | sint |
 | corner | <span dir="rtl" lang="ar">ركن</span> | rukn |
 | pentagon | <span dir="rtl" lang="ar">شكل خماسي</span> | shakl khumasi |
 | hexagon | <span dir="rtl" lang="ar">شكل سداسي</span> | shakl sudasi |

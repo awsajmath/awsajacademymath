@@ -67,6 +67,9 @@ def _days(rows, s=84, gap=16):
     return svg._svg(w, y - gap + 4, body)
 
 
+from defs.k_number_bonds_to_10 import wshapes
+from defs._pk_a import dice, pos
+
 L = dict(
     id="PK_1_more", warm_h=30, check_h=46,
     tools=["tenframe", "counters", "cube", "numberline"],
@@ -147,7 +150,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count forwards from the number you have. Do not start again from 1.</div>
 <h4>Key model</h4><p>A five frame and a 1 to 5 number track side by side: put 1 more counter, step one place along.</p>
 <h4>Avoid</h4><p>The + and = signs and number sentences. Numbers past 5.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: mass, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, shape, position, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 4 strawberries.</li><li>Say the number after 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say the number after 1, 2, 3 and 4, pause. Chant 1 to 5 on a floor track, stopping and saying the next number.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = the next number when we count</li><li><b>next</b> = the number just after: 1 more</li><li><b>now</b> = how many there are after</li></ul>
@@ -165,8 +168,10 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “Now there are ___.”</p><h4>Support</h4><p>A five frame and counters: add a real counter before drawing.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 4 slides and adult-led ideas (five frames and 1 to 5 tracks, The Very Hungry Caterpillar with cubes, a 5-page counting book, a bus route, staircase towers); sheet ideas from the MW4K Adding One Set sheets, redrawn. Materials: five frames, counters, multilink cubes, a floor number track 1 to 5, The Very Hungry Caterpillar book.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
-                      tier2="Read every question aloud. Let children point before they circle. Help: hold a real brick and a feather; trace each shape with a finger and count the corners.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; trace each shape with a finger; hold a real ball and box; hold a real teddy and a brick.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the strawberries. How many?",
         steps=["Touch each strawberry once.", "Say one number for each strawberry.", "Say the last number: 4."],
@@ -182,7 +187,7 @@ for p, g in zip(L["prereq"], [
         watch="Saying 5. Response: “Count with me: 1, 2, 3 ... stop. Next is?”",
         stuck="Gate: if a child cannot say the next number, chant 1 to 5 on a floor track before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="1 more is the next number when we count.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: 1 more, next, now.", point="1 more is the next number when we count.",
                        ell="Pre-teach 3 words: 1 more (hold up 1 more finger), next (step forward), now (point down: here, now).",
                        student="“1 more than ___ is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Add a real counter to a five frame and step one place on a floor track.")
@@ -260,3 +265,14 @@ for p, g in zip(L["exit"], [
         ell="Frame: “1 more than ___ is ___.”", tier2="Allow the child to add a real counter.",
         watch="Pointing to 3 on the track. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q=f'Count the dots.{V(dice(3, s=130))}', a="3", slide="Count the dots.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Circle the triangle.{V(wshapes("circle", "tri", "square"))}', a="the triangle (in the middle)", slide="Circle the triangle.", strand="Shape", when="last month", calc=False),
+    dict(q=f'Circle the ball <b>in</b> the box.{V(side(F(pos("ball", "front", "box", W=170, H=140)), F(pos("ball", "in", "box", W=170, H=140)), gap=24))}',
+         a="the second picture (the ball is in the box)", slide="Circle the ball in the box.", strand="Position", when="last week", calc=False),
+    dict(q=f'Circle the <b>heavier</b> one.{V(balance("teddy", "brick", heavy="right"))}', a="the brick (its side is down)", slide="Circle the heavier one.", strand="Mass", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will find 1 more."
