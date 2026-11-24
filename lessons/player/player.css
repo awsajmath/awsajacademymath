@@ -208,8 +208,11 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #ydpop[hidden],#ydhead[hidden]{display:none}
 #ydhead{position:absolute;left:26px;right:26px;top:26px;z-index:6;display:flex;align-items:center;justify-content:space-between;background:#C0392B;color:#fff;height:78px;padding:0 18px 0 28px;border-radius:14px 14px 0 0;font:700 34px Lexend,Andika,sans-serif}
 #ydhead .ypx{font:700 30px Lexend,Andika,sans-serif;background:#fff;color:#C0392B;border:0;border-radius:14px;height:60px;padding:0 22px;cursor:pointer}
-#ydhead .ypx:hover{background:#FFF6CC}
-#ydpop .ypb{position:relative;margin-top:78px;height:calc(100% - 78px)}
+#ydhead .ypx:hover,#ydhead .ypp:hover,#ydhead .ypf:hover{background:#FFF6CC}
+#ydhead .ypn{display:flex;gap:12px}
+#ydhead .ypp,#ydhead .ypf{font:700 30px Lexend,Andika,sans-serif;background:#FFC400;color:#111;border:0;border-radius:14px;height:60px;padding:0 22px;cursor:pointer}
+#ydpop .ypi{position:relative;padding-bottom:12px;transform-origin:top center}
+#ydpop .ypb{position:relative;margin-top:78px;height:calc(100% - 78px);overflow:hidden}
 #ydpop .badge.pb{position:absolute;left:28px;top:28px;background:#C0392B;width:70px;height:70px;font-size:36px}
 #ydpop .prompt{font-size:54px;margin:34px 110px 0}
 #ydpop .prompt .st{color:#C0392B}

@@ -105,7 +105,7 @@
   }
   function stepProblem(d) {
     if (mode === 'sheet') return stepSheetProblem(d);
-    if (pop >= 0) return setPick(pop + d);
+    if (pop >= 0) return stepPop(d);
     const ps = probs();
     if (ps.length && pick + d >= 0 && pick + d < ps.length) return setPick(pick === -1 ? (d > 0 ? 0 : ps.length - 1) : pick + d);
     if (ps.length && pick === -1) return setPick(d > 0 ? 0 : ps.length - 1);
@@ -129,21 +129,24 @@
 
   /* ---------- You Do pop-up: one problem, big, for the whole class ---------- */
   // Click a problem on the You Do slide (or pick it with ▲ ▼ and press ⤢ or Enter). The pen works on it, with its own ink.
-  // ↑ ↓, ◀ ▶ and the arrow keys move between problems; ✕ or Esc closes it. The yellow glow and Guide D note follow.
+  // ◀ Back and Next ▶ on its title bar, ↑ ↓, the toolbar ◀ ▶ and the arrow keys cycle through the problems (after the last
+  // comes the first); ✕ Close or Esc closes it. The yellow glow and Guide D note follow the problem shown.
   const popEl = document.createElement('div'); popEl.id = 'ydpop'; popEl.hidden = true;
-  popEl.innerHTML = '<div class="ypb"></div>';
+  popEl.innerHTML = '<div class="ypb"><div class="ypi"></div></div>';
   // the title bar sits above the ink, so ✕ Close works with the pen on
   const popHead = document.createElement('div'); popHead.id = 'ydhead'; popHead.hidden = true;
-  popHead.innerHTML = '<span class="ypt"></span><button class="ypx" title="Close (Esc)">✕ Close</button>';
+  popHead.innerHTML = '<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">◀ Back</button><button class="ypf" title="Next problem (↓ or →)">Next ▶</button><button class="ypx" title="Close (Esc)">✕ Close</button></span>';
   ink.before(popEl); ink.after(popHead);
   const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
   function openPop(n) {
     const ts = popTpl(); if (!ts.length || mode !== 'slides') return false;
     pop = Math.max(0, Math.min(ts.length - 1, n));
-    const body = popEl.querySelector('.ypb'); body.replaceChildren(ts[pop].content.cloneNode(true));
+    const body = popEl.querySelector('.ypi');
+    body.replaceChildren(ts[pop].content.cloneNode(true));
     fitSvgs(body);
     popHead.querySelector('.ypt').textContent = `You Do ${pop + 1} of ${ts.length}`;
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    fitPop(); body.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', fitPop, { once: true }); });
     if (pick !== pop) setPick(pop);
     redraw(); return true;
   }
@@ -153,7 +156,16 @@
     if (!quiet) redraw();
     return true;
   }
+  function fitPop() {                       // shrink a tall problem so all of it shows
+    const box = popEl.querySelector('.ypb'), body = popEl.querySelector('.ypi');
+    body.style.transform = ''; const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
+    if (k < 1) body.style.transform = `scale(${k})`;
+  }
+  // cycle through the You Do problems without closing: after the last comes the first again
+  function stepPop(d) { const n = popTpl().length; if (n) setPick((pop + d + n) % n); }
   popHead.querySelector('.ypx').onclick = () => closePop();
+  popHead.querySelector('.ypp').onclick = () => stepPop(-1);
+  popHead.querySelector('.ypf').onclick = () => stepPop(1);
 
   /* ---------- slide ink ---------- */
   const inkKey = () => pop >= 0 ? cur + ':y' + pop : cur;      // the You Do pop-up has its own ink for each problem
@@ -216,8 +228,8 @@
     if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
   };
-  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? setPick(pop - 1) : show(cur - 1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? setPick(pop + 1) : (revealNext() || show(cur + 1));
+  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : show(cur - 1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || show(cur + 1));
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
