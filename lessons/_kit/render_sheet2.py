@@ -880,7 +880,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)
         f = max(F * (wr if wordyf else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
-        def need(f): return max([1.12 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+        def need(f):
+            g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
+            return max([1.12 * (t * g + n * (max(b * g, floor_w) + .3 * g)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .9                                                # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
@@ -900,7 +902,14 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
-            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', html)
+            dg = lambda h: re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
+            parts_ = re.split(r'(<span class="u(?: wd(?: lead)?)?">)', html)
+            out2, mode = [], None
+            for x in parts_:
+                if x.startswith('<span class="u'): mode = 'wd' if 'wd' in x else 'u'
+                if mode == 'u' and x == '<span class="u">': out2.append(f'<span class="u" style="font-size:{FD:.2f}mm">'); continue
+                out2.append(dg(x) if mode == 'wd' and not x.startswith('<span class="u') else x)
+            html = ''.join(out2)
         fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]

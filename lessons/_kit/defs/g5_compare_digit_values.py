@@ -5,6 +5,7 @@ and its EE M.EE.5.NBT.1 (compare numbers up to 99 using place value models) for 
 Pictures: place value charts (whole numbers and decimals) and a strip of places with × 10 arrows, all our own."""
 import svg
 from lessons import BOX, choices, _gd
+from defs._cc_b2 import WR
 from defs._cc_b5 import (pv, pv_two, place_strip, frame, vis, finish, warm_guide, N, guide, learn_guide, calc)
 
 PV = lambda d, cols=None: {"k": "pvchart", "digits": d, **({"cols": cols} if cols else {})}
@@ -56,12 +57,12 @@ L = dict(
              work=frame(f'The 7 in A is {BOX} times the 7 in B.'), a="10 (7,000 is 10 times 700)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Write the value of each 5.", svg=pv(["T", "O"], ["5", "5"], cw=120, rh=130, fs=64, hfs=22),
+        dict(stars=1, prompt="Write the value of each 5.", svg=WR(pv(["T", "O"], ["5", "5"], cw=150, rh=96, fs=56, hfs=22)),
              work=frame(f'tens: {BOX}') + frame(f'ones: {BOX}'), a="50 · 5"),
         dict(stars=1, prompt="Complete.", work=f'<p class="big">10 × 40 = {BOX}</p>', a="400"),
         dict(stars=1, prompt="Compare the two 8s in 880.", svg=pv(["H", "T", "O"], ["8", "8", "0"]),
              work=choices(["800 is 10 times 80.", "800 is 1/10 of 80."]), a="10 times 80"),
-        dict(stars=2, wide=True, prompt="Write the value of each 3.", svg=pv(["O", "t", "h"], ["0", "3", "3"], cw=120, rh=120, fs=60, hfs=20),
+        dict(stars=2, wide=True, prompt="Write the value of each 3.", svg=WR(pv(["O", "t", "h"], ["0", "3", "3"], cw=150, rh=96, fs=56, hfs=20)),
              work=frame(f'tenths: {BOX}') + frame(f'hundredths: {BOX}') + frame(f'0.3 = {BOX} × 0.03'), a="0.3 · 0.03 · 10"),
         dict(stars=2, prompt="Complete.", work=f'<p class="big">1/10 of 600 = {BOX}</p>', a="60"),
         dict(stars=2, prompt="Complete.", work=f'<p class="big">1/10 of 0.5 = {BOX}</p>', a="0.05"),
