@@ -599,6 +599,17 @@
    "ccss": "2.OA.C.4, 3.OA.A.1"
   },
   {
+   "id": "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange",
+   "grade": "G2",
+   "title": "Multiply a 2-digit number by a 1-digit number - with exchange",
+   "path": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/",
+   "sheet": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/sheet.pdf",
+   "extra": "lessons/g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 5",
+   "ccss": "3.OA.B.5, 4.NBT.B.5"
+  },
+  {
    "id": "G2_Multiply_by_3",
    "grade": "G2",
    "title": "Multiply by 3",
@@ -1198,7 +1209,8 @@
    "title": "Subtract from whole amounts",
    "path": "lessons/g3-subtract-from-whole-amounts/",
    "sheet": "lessons/g3-subtract-from-whole-amounts/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-subtract-from-whole-amounts/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
@@ -2371,7 +2383,8 @@
    "title": "Order numbers to 20",
    "path": "lessons/k-order-numbers-to-20/",
    "sheet": "lessons/k-order-numbers-to-20/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-order-numbers-to-20/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 12",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },

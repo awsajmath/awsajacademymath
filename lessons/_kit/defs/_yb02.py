@@ -246,3 +246,13 @@ def upall(L, spec):
         assert len(items) == len(L[sec]), (L["id"], sec, len(items), len(L[sec]))
         for p, k in zip(L[sec], items):
             up(p, **k)
+
+
+def pad_right(s, px=30):
+    """widen a picture on the right (keeps a left-side sign from pushing the picture off center)."""
+    import re
+    w = float(re.search(r'width="([\d.]+)"', s).group(1))
+    vb = re.search(r'viewBox="([^"]+)"', s).group(1).split()
+    vb[2] = str(float(vb[2]) + px)
+    s = re.sub(r'viewBox="[^"]+"', f'viewBox="{" ".join(vb)}"', s, count=1)
+    return re.sub(r'width="[\d.]+"', f'width="{w + px}"', s, count=1)

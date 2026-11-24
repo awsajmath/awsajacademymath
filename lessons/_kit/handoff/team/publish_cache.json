@@ -1032,5 +1032,79 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:11"
+ },
+ "PK_Find_6_7_and_8": {
+  "hash": "ea9a9a53fd6a0f11e3cfb4eaab769fd6f2e239997432dabff424ec979ff2a295",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:11"
+ },
+ "PK_How_many_did_I_take_away": {
+  "hash": "b32e57cd5d42d8c7ec44640191fe8b02e1e2905e3cdba81cc432c0b1bbe59055",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:12"
+ },
+ "PK_Make_arrangements_of_10": {
+  "hash": "348f7d53e79cf384332a318bfb7341bc68b40e43b4f226f3917466525e9e834d",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 7.2 mm below the page body; p1 Check A overflow: problem ends 7.2 mm below the page body ...)"
+  ],
+  "checked": "2026-11-24 21:12"
+ },
+ "PK_Recognise_and_name_3_D_shapes": {
+  "hash": "67208de43435685eca8eb70e63776738d9c98484ae192c5fe9ab26628971f6b3",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:12"
+ },
+ "G4_Solve_problems_mult_and_div": {
+  "hash": "15ed5beebf2f36e66e0c2fc567b42df12fd62a488fc729166a4894340110efb9",
+  "pass": false,
+  "reasons": [
+   "layout: 34 FAIL (p0  pages: 6 pages, cap for Grade 4 is 5 (move the rest to Extra Practice); p2 I Do 1 center: picture off center: 0.8 mm left, 30.7 mm right; p2 I Do 1 center: answer line off center: 0.3 mm left, 108.1 mm right ...)"
+  ],
+  "checked": "2026-11-24 21:13"
+ },
+ "G1_Count_in_2s_5s_and_10s": {
+  "hash": "bf649dd264010bd622e63030deb55613a3d1b14c10a64349d2781f6dca12ff1e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:14"
+ },
+ "K_Estimate_on_a_number_line_to_50": {
+  "hash": "0982ed4aab8089d7469a0e7e8fe5faf100e6d326a76889bb280ea0ef98251720",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:15"
+ },
+ "G1_Sort_2D_shapes": {
+  "hash": "9c39ad82e086db46c249e1c247f247153b792d458a90a84cdf4d7fe85355b9fd",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:15"
+ },
+ "PK_Build_numbers_beyond_10_14_20": {
+  "hash": "1f334c125fe743c6f8db838d62d85c653238192fe3d28d9cac538bd2f196108e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:15"
+ },
+ "PK_Find_1_2_and_3": {
+  "hash": "3e97cf10202c680d22cde882c6ff9e58facc0214767903259ed37c4c63be5859",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:16"
+ },
+ "G5_Form_expressions": {
+  "hash": "8a6bdeb44421a86142fe6bb4945eadadfa35672bf3181b7acd53aad182f765a9",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Check B num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more); p1 Extra You Do 6 num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:16"
  }
 }

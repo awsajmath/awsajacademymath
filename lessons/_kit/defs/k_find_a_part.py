@@ -38,7 +38,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Complete the bond.<div class="vis">{grid_counters(2, 2)}</div><p class="big">2 + {SBOX} = 4</p>', a="2", slide="What goes with 2 to make 4?"),
-        dict(q=f'Circle the <b>whole</b>.<div class="vis">{svg.part_whole(6, [5, 1], r=24).replace(' data-write="1"', '')}</div>{choices([6, 5, 1])}', a="6", slide="Which number is the whole: 6, 5 or 1?"),
+        dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many altogether?"),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 4], r=24)}</div>', a="8", slide="The parts are 4 and 4. What is the whole?"),
     ],
     intro=dict(
@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model with counters: the whole on top, one part shown, the other part hidden (a closed hand or a cup).</p>
 <h4>Avoid</h4><p>The − sign and the 5 − 3 = ___ form. That is the next step. Do not say “take away” or “minus” yet.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count in 10s (last month), count to 100 (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: what goes with 2 to make 4?</li><li>Part-whole model: which circle is the whole?</li><li>Find the whole from 2 parts: 4 and 4 make 8.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: what goes with 2 to make 4?</li><li>The whole is all of it: 5 and 1 make 6.</li><li>Find the whole from 2 parts: 4 and 4 make 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not fluent, finding a part becomes counting. Secure bonds to 5 and 10 with counters first, and run the TA pre-teach (3 red + 1 yellow counters on a part-whole mat) before 3 + ___ = 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>the other part</b> = the missing part</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What is one of the parts?”</li><li>“What is the other part? How do you know?”</li><li>“How can you use number bonds to help you?”</li><li>“What is the addition sentence?”</li></ul>
@@ -141,10 +141,10 @@ for p, g in zip(L["prereq"], [
         ell="Students say “2 and 2 make 4.”", tier2="Count the empty circles. Give 4 real counters to cover the circles.",
         watch="Writing 6 (adding 2 and 4). Say: “4 is the total. What goes with 2?”",
         stuck="Gate: if bonds are not fluent, rehearse bonds to 5, then to 10, with counters before the lesson."),
-    _gd(intro="In this problem we find the whole.", steps=['Look at 6, 5 and 1.', 'The whole is all of it: the biggest.', 'Circle 6.'], tools=[{"k": "partwhole", "whole": 6, "parts": [5, 1]}],
-        point="The whole is all of it: the top circle, the biggest number.", say="“Which circle is the whole? Which are the parts?”",
-        ell="Point and chorus: “whole”, “part”, “part”.", tier2="Put 6 counters on the whole circle, then split them 5 and 1.",
-        watch="Circling 5 (the first number). Say: “The whole is all of it. Which is the biggest?”"),
+    _gd(intro="In this problem we count 5 red and 1 yellow: the whole.", steps=['Count the red: 5.', 'Count on the yellow: 6.', 'Write 6.'], tools=[{"k": "partwhole", "whole": "?", "parts": [5, 1], "answer": 6}, {"k": "counters", "n": 6}],
+        point="The whole is all of it: both parts together.", say="“How many red? How many yellow? How many altogether?”",
+        ell="Sweep both hands round both colors for “altogether”. Frame: “The whole is 6.”", tier2="Touch each counter once.",
+        watch="Writing 5 (one part). Say: “The whole is all of them. Count the yellow too.”"),
     _gd(intro="In this problem the parts are 4 and 4. We find the whole.", steps=['Point to the parts: 4 and 4.', 'Count on from 4: 5, 6, 7, 8.', 'Write 8.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 4], "answer": 8}, {"k": "tenframe", "count": 8}],
         point="Find the whole: put the parts together.", say="“The parts are 4 and 4. What is the whole?”",
         ell="Stem: “4 is a part, 4 is a part and 8 is the whole.”", tier2="Count on from 4 with counters: 5, 6, 7, 8.",
