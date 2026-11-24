@@ -88,7 +88,7 @@ L = dict(
         dict(stars=2, prompt="Complete the chain. Then work out 6.058 × 1,000.",
              svg=chain(["6.058", None, None, None], ["× 10", "× 10", "× 10"], fs=26, gap=80, minw=88),
              work=S("6.058 × 1,000 = □"), a="60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000)."),
-        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Is Kim correct? Explain the mistake.",
+        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Is Kim correct? Explain.",
              svg=svg.speech("Kim", "14.3 × 200 = 28.600", 230),
              work=yes_no() + f'<p class="frame">14.3 × 200 = {SBOX}</p>' + lines(1),
              a="Kim is not correct. 14.3 × 2 = 28.6. Then × 100 moves the digits 2 places left: 2,860. Zeros after the point do not change 28.6."),
