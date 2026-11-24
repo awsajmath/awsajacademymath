@@ -1,0 +1,204 @@
+"""PK4 · Compare numbers to 10 (Spring Block 5, Step 2).
+Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 2: the teaching slides (dominoes: what do you see, how do
+you see it, 3 and 5 is 8, 6 and 3 is 9; sort dominoes into fewer than 9 spots, 9 spots and more than 9 spots, then the
+same for 10), the step page (key questions, sentence stems, adult-led ideas: vote for a favorite book with cube towers,
+a handful of buttons on a ten frame, compare with a partner) and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_b5 import (V, finish, tenframe, domino, rows_match, heights, container, numcards, line_of, tens_of, side, stack,
+                         frame, caption, drawspace, RED, BLU, GRN, YEL, PNK, PUR, ORG, _w)
+
+TF = lambda n, n2=None: {"k": "tenframe", "count": n, **({"frames": 2, "count2": n2} if n2 is not None else {})}
+CT = lambda n: {"k": "counters", "n": n, "color": "red", "rows": 5}
+F = lambda s: frame(s, pad=10)
+
+L = dict(
+    id="PK_Compare_numbers_to_10", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "cube", "numbertrack"],
+    grade="PK4",
+    title="Compare numbers to 10",
+    ican="I can say which group has more and which has fewer.",
+    ccss="K.CC.C.6, K.CC.C.7",
+    wrm="WRM Reception · Spring Block 5 · Step 2",
+    student_intro="In this lesson we will line up two groups and find which has more, which has fewer, or if they are the same.",
+    warm_domains=["Capacity", "Height"],
+    warm4=[
+        dict(q=f'<p>Circle the <b>empty</b> cup.</p>{V(side(container("cup", 0.6), container("cup", 1.0), container("cup", 0.0), gap=36))}',
+             a="the right cup", slide="Circle the empty cup.", strand="Capacity", when="last term"),
+        dict(q=f'<p>Circle the <b>tallest</b> tower.</p>{V(heights([("tower", 3, GRN), ("tower", 2, PUR), ("tower", 5, ORG)], gap=46))}',
+             a="the orange tower (right)", slide="Circle the tallest tower.", strand="Height", when="last week"),
+    ],
+    prereq=[
+        dict(q=f'<p>Which group has <b>more</b>? Circle it.</p>{V(stack(F(line_of("apple", 5, s=40, gap=10)), F(line_of("apple", 2, s=40, gap=10)), gap=16))}',
+             a="the 5 apples (top)", slide="Which group has more? Circle it."),
+        dict(q=f'<p>Count. Circle the number.</p>{V(stack(tenframe(9, s=48), numcards([8, 9, 10], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
+             a="9", slide="Count the counters. Circle the number."),
+    ],
+    intro=dict(
+        vocab=[("more", "the bigger number: some left over"), ("fewer", "the smaller number: not enough"), ("the same", "they match, none left over")],
+        svg=rows_match(10, 8, "apple", "pear", s=50, lines=True),
+        rule="Line up the two groups. Match one to one. The group with some left over has more.",
+        stem="___ has more than ___. ___ has fewer than ___.",
+    ),
+    ido=[
+        dict(prompt="Apples and pears. Which group has more?", svg=rows_match(10, 8, "apple", "pear", s=64, lines=True),
+             a="the apples: 10 apples is more than 8 pears",
+             notes="SAY: 'I line them up. One apple, one pear.' Draw a line for each pair. 'Two apples have no pear. The apples have more.' "
+                   "Count each row: 'There are 10 apples and 8 pears. 10 is more than 8.' Then: 'The pears have fewer.'"),
+        dict(prompt="What do you see? How do you see it?", svg=domino(6, 3, s=150),
+             a="“There are 6 here and 3 here. There are 9 dots altogether.”",
+             notes="Show the domino. ASK: 'What do you see?' SAY: 'I see 6 here and 3 here.' Count all the dots together: 1 to 9. "
+                   "'There are 9 dots altogether.' Keep this domino for sorting next."),
+    ],
+    wedo=[
+        dict(prompt="Sort the dominoes: fewer than 9 spots, 9 spots, more than 9 spots.",
+             svg=stack(side(domino(4, 5, s=64), domino(5, 5, s=64), domino(3, 3, s=64), domino(5, 4, s=64), gap=22),
+                       side(caption(F(drawspace(150, 70)), "fewer than 9", fs=22), caption(F(drawspace(150, 70)), "9 spots", fs=22),
+                            caption(F(drawspace(150, 70)), "more than 9", fs=22), gap=24), gap=30),
+             a="fewer than 9: 3 and 3 (6); 9 spots: 4 and 5, 5 and 4; more than 9: 5 and 5 (10)",
+             notes="Children count the spots on each domino. ASK: 'Is it 9? Fewer than 9? More than 9?' A child moves each domino into a box. "
+                   "SAY: '6 is fewer than 9. 10 is more than 9.' Point out that 4 and 5 and 5 and 4 both make 9."),
+        dict(prompt="Which ten frame has more?", svg=side(F(tenframe(10, s=62)), F(tenframe(9, s=62)), gap=50),
+             a="the full ten frame: 10 is more than 9",
+             notes="ASK: 'Which has more? How do you know?' A child points to the empty box: 'This one has a gap. It has 9. The full one has 10.' "
+                   "All say: '10 is more than 9.' Then: '9 is fewer than 10.'"),
+        dict(prompt="We voted for a book. Which book has more votes?",
+             svg=heights([("tower", 6, BLU), ("tower", 8, RED)], gap=120, labels=["Book A", "Book B"]),
+             a="Book B: 8 votes is more than 6 votes",
+             notes="Each child puts a cube on the book they like. Build a cube tower for each book and stand them side by side. "
+                   "ASK: 'Which tower is taller? Which book has more votes?' Count each tower: 6 and 8. '8 is more than 6.'"),
+        dict(prompt="Sara and Ali took buttons. Who has more?", svg=stack(caption(F(tenframe(7, s=50, col=PUR)), "Sara", fs=26), caption(F(tenframe(7, s=50, col=GRN)), "Ali", fs=26), gap=20),
+             a="They have the same: 7 and 7",
+             notes="Grab a handful of buttons and put them on a ten frame; a partner does the same. ASK: 'Who has more?' "
+                   "Match the rows one to one: 'None left over. Sara and Ali have the same number.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Which group has more? Circle it.", svg=_w(rows_match(9, 6, "ball", "car", s=56, gap=10)),
+             a="the balls (top row): 9 is more than 6"),
+        dict(stars=1, prompt="Circle the ten frame with fewer.", svg=_w(stack(tenframe(10, s=54), tenframe(7, s=54), gap=24)),
+             a="the bottom ten frame (7)"),
+        dict(stars=2, prompt="Circle the 2 dominoes with the same number of spots.", svg=_w(stack(side(domino(6, 3, s=58), domino(5, 5, s=58), gap=24), domino(4, 5, s=58), gap=22)),
+             a="6 and 3, and 4 and 5 (both 9)"),
+        dict(stars=3, prompt="Draw a group with more dots than this group.", svg=_w(stack(F(tens_of("dot", 8, s=30, gap=12)), drawspace(300, 170), gap=20)),
+             a="9 or 10 dots drawn (more than 8)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Which has more? Then: are these the same number, or different?",
+             svg=side(rows_match(10, 9, "strawberry", "cookie", s=40, gap=10), F(rows_match(5, 5, "star", "star", s=34, gap=8)), gap=50), work="",
+             a="10 strawberries is more than 9 cookies; the two rows of stars are the same (5 and 5, none left over)"),
+    ],
+)
+L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+finish(L)
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 2 · Compare numbers to 10"
+L["guide_url"] = "https://drive.google.com/file/d/1bhGiBk-CeWs87iQCJnQPb3h6_Isi6OG1/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Children line up two groups one to one and say which has more, which has fewer, or that they are the same.</p>
+<div class="dnm"><b>Do not miss:</b> match one to one; the group with some left over has more.</div>
+<h4>Key model</h4><p>Two rows lined up one under the other, a line joining each pair; ten frames side by side.</p>
+<h4>Avoid</h4><p>The &lt; and &gt; signs. Judging by how long a row looks when the objects are spread out.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: capacity, height.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Which group has more: 5 apples or 2?</li><li>Count 9 on a ten frame.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot count a set to 10 or say which has more of 5 and 2, go back to Find 9 and 10 and compare small groups first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = the bigger number: some left over</li><li><b>fewer</b> = the smaller number: not enough</li><li><b>the same</b> = they match, none left over</li></ul>
+<h4>Teacher words</h4><ul><li>“Which has more? Which has fewer?”</li><li>“How many did you count? How do you know?”</li></ul>
+<h4>Routine</h4><p>Line them up, match one to one, look for any left over, count to check, say the stem.</p>
+<h4>Resources</h4><p>Ten frames, counters, dominoes, buttons, multilink cubes, two picture books for the vote.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>10 apples and 8 pears lined up: the apples have more.</li><li>A domino: 6 here and 3 here, 9 altogether.</li></ol>
+<h4>Watch for</h4><ul><li><b>Thinks a spread-out row has more:</b> “Line them up. Match one to one.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Sort dominoes (fewer than 9, 9, more than 9), 10 and 9 on ten frames, a book vote with cube towers, then Sara's and Ali's buttons (the same).</p>
+<h4>Watch for</h4><ul><li><b>Says “less” for fewer:</b> “We say fewer for things we count.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: more and fewer of two groups. Leave same (★★) and drawing more (★★★) until more and fewer are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>“Here are 10 and 9. Which has more?” (the 10)</li><li>“Two matched rows, none left over: same or different?” (the same)</li></ul>
+<h4>Show call</h4><p>Spread 6 counters out in a long line and 8 bunched up. “Which has more? Let us match them.”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“___ has more than ___.” “___ has fewer than ___.” “There are the same number of ___.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 5 Step 2 slides and adult-led ideas (book vote, buttons on a ten frame, sort dominoes), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="We look back at full and empty, and at the tallest tower.", point="Warm-up is review, not new learning.",
+                      tier2="Read each box aloud. Use a real empty cup. Build the towers with cubes.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="Two groups of apples. Which has more?",
+        steps=["Look at both groups.", "Count each: 5 and 2.", "Circle the group with more."],
+        tools=[CT(5)],
+        point="Compare small groups.", say="“Which has more?”", ell="Gesture: arms wide for more.",
+        tier2="Real counters in two rows.", watch="Circling the group of 2. Response: “Count them. Which has more?”"),
+    _gd(intro="Count the counters.",
+        steps=["Count the top row: 5.", "Count on: 6, 7, 8, 9.", "Circle 9."],
+        tools=[TF(9)],
+        point="Count to 9 reliably.", say="“How many did you count?”", ell="Frame: “There are 9.”",
+        tier2="Touch each counter.", watch="Saying 10. Response: “Is the frame full?”",
+        stuck="Gate: if counting to 10 is not secure, redo Find 9 and 10 with touch and count."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this lesson we will line up two groups and find which has more, which has fewer, or if they are the same.",
+                       point="Match one to one; the group with some left over has more.",
+                       ell="Pre-teach 3 words: more (arms wide), fewer (hands close), the same (two hands level).",
+                       student="“___ has more than ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Two rows of real counters, one under the other.")
+for p, g in zip(L["ido"], [
+    _gd(intro="10 apples and 8 pears. Which group has more?",
+        steps=["Line up the rows.", "Match one apple to one pear.", "Two apples are left over.", "Say: “10 is more than 8.”"],
+        tools=[TF(10, 8), CT(10)],
+        point="Matching shows which has more.", say="“One apple, one pear.”", student="“The apples have more. The pears have fewer.”",
+        ell="Frame: “___ has more than ___.”", tier2="Real fruit or counters to match.", watch="Counting only one row. Response: “Count both rows.”"),
+    _gd(intro="Look at the domino. What do you see?",
+        steps=["Count this side: 6.", "Count that side: 3.", "Count all: 9.", "Say: “There are 9 dots altogether.”"],
+        tools=[TF(6, 3)],
+        point="Find how many spots on a domino.", say="“What do you see? How do you see it?”", student="“I see 6 and 3. There are 9 altogether.”",
+        ell="Frame: “There are ___ here and ___ here.”", tier2="Put a counter on each spot.", watch="Counting a spot twice. Response: “Touch each spot once.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="Count each domino. Is it 9, fewer than 9, or more than 9?",
+        steps=["Count the spots.", "Is it 9?", "If not: is it more or fewer?", "Put it in the right box."],
+        tools=[TF(9), {"k": "numbertrack", "from": 1, "to": 10, "marker": 9}],
+        point="Compare numbers to 9.", say="“Is it fewer than 9 or more than 9?”", student="“6 is fewer than 9. 10 is more than 9.”",
+        ell="Frame: “___ is fewer than 9.”", tier2="Use the number track: fewer is before 9, more is after.", watch="Calling 10 fewer. Response: “Find 10 on the track. Before or after 9?”"),
+    _gd(intro="Two ten frames. Which has more?",
+        steps=["Look for an empty box.", "One frame is full: 10.", "One has a gap: 9.", "Say: “10 is more than 9.”"],
+        tools=[TF(10, 9)],
+        point="10 is more than 9.", say="“How do you know?”", student="“10 is more than 9. 9 is fewer than 10.”",
+        ell="Frame: “___ is more than ___.”", tier2="Lay one frame above the other.", watch="Saying they are the same. Response: “Is there a gap?”"),
+    _gd(intro="Which book has more votes?",
+        steps=["Stand the towers side by side.", "Find the taller tower.", "Count: 6 and 8.", "Say: “8 is more than 6.”"],
+        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Book A", "value": 6}, {"label": "Book B", "value": 8}], "unit": "votes"}, {"k": "cube"}],
+        point="Cube towers compare two numbers.", say="“Which book has more votes?”", student="“Book B has more votes.”",
+        ell="Frame: “Book ___ has more.”", tier2="Each child adds their own cube.", watch="Choosing by color. Response: “Which tower is taller? Count them.”"),
+    _gd(intro="Sara and Ali took buttons. Who has more?",
+        steps=["Count Sara's: 7.", "Count Ali's: 7.", "Match them: none left over.", "Say: “They have the same.”"],
+        tools=[TF(7, 7)],
+        point="Equal groups match with none left over.", say="“Who has more?”", student="“Sara and Ali have the same number.”",
+        ell="Two hands level: “the same”.", tier2="Match real buttons one to one.", watch="Saying one has more. Response: “Match them. Any left over?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="Balls and cars. Which group has more?",
+        steps=["Match each ball to a car.", "Look for some left over.", "Circle the group with more."],
+        tools=[TF(9, 6), CT(9)],
+        point="Find the group with more.", ell="Frame: “The balls have more.”", tier2="Draw lines to match first.",
+        tell="“Match one to one. Who has some left over?”", watch="Circling the cars. Response: “Which row has some with no partner?”"),
+    _gd(intro="Two ten frames. Which has fewer?",
+        steps=["Count each frame.", "Find the one with more empty boxes.", "Circle the one with fewer."],
+        tools=[TF(10, 7)],
+        point="Find the group with fewer.", ell="Frame: “7 is fewer than 10.”", tier2="Forced choice: point to one frame.",
+        tell="“Fewer has more empty boxes.”", watch="Circling the full frame. Response: “Fewer is the smaller number.”"),
+    _gd(intro="Three dominoes. Two have the same number of spots.",
+        steps=["Count each domino.", "Find two with the same number: 9 and 9.", "Circle those two."],
+        tools=[TF(6, 3), TF(4, 5)],
+        point="★★ Same number can look different.", ell="Frame: “These have the same number.”", tier2="Put counters on each domino and count.",
+        tell="“Count all the spots on each one.”", watch="Choosing the two that look alike. Response: “Count them. Are they the same number?”"),
+    _gd(intro="Draw a group with more dots than 8.",
+        steps=["Count the dots: 8.", "Draw dots in the box.", "Count yours: more than 8."],
+        tools=[TF(8), CT(9)],
+        point="★★★ Make a group with more.", ell="Frame: “My group has more.”", tier2="Build it with counters first.",
+        tell="“More than 8: 9 or 10.”", watch="Drawing 8. Response: “Is 8 more than 8? Add one more.”",
+        reveals="Can make a group with more. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="Which has more? Are the stars the same?",
+        steps=["Match the strawberries and cookies.", "One strawberry is left over: 10 is more.", "Match the stars: none left over.", "Say: “They are the same.”"],
+        tools=[TF(10, 9)],
+        point="Compare 10 and 9; recognize equal sets.", reveals="Says 10 has more and matched sets are the same. Note who judges by length.",
+        ell="Frames: “___ has more.” “They are the same.”", tier2="Allow counters to match.",
+        watch="Judging by length. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g

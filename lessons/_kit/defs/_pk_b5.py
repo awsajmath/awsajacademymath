@@ -456,7 +456,7 @@ def tenframe(n, s=62, col=RED, n2=0, col2=YEL, kind=None, write=False):
     body = f'<rect x="2" y="2" width="{5*s+4}" height="{2*s+4}" rx="6" fill="#fff8e6" stroke="{INK}" stroke-width="3"/>'
     for i in range(10):
         x, y = 4 + (i % 5) * s, 4 + (i // 5) * s
-        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.2"/>'
+        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{"#ffffff" if write else "white"}" stroke="{INK}" stroke-width="2.2"/>'
         if i < n + n2:
             c = col if i < n else col2
             body += (pkpic(kind, x + s / 2, y + s / 2, s * 0.78, c) if kind else counter_dot(x + s / 2, y + s / 2, s * 0.36, c))
@@ -465,14 +465,15 @@ def tenframe(n, s=62, col=RED, n2=0, col2=YEL, kind=None, write=False):
 
 
 GROUPS = {1: [(0, 0)], 2: [(-.5, 0), (.5, 0)], 3: [(0, -.55), (-.55, .45), (.55, .45)], 4: [(-.5, -.5), (.5, -.5), (-.5, .5), (.5, .5)],
-          5: [(-.6, -.6), (.6, -.6), (0, 0), (-.6, .6), (.6, .6)], 6: [(-.5, -.9), (.5, -.9), (-.5, 0), (.5, 0), (-.5, .9), (.5, .9)]}
+          5: [(-.75, -.75), (.75, -.75), (0, 0), (-.75, .75), (.75, .75)], 6: [(-.5, -.9), (.5, -.9), (-.5, 0), (.5, 0), (-.5, .9), (.5, .9)]}
 
 
 def dotgroups(parts, r=15, gap=70, cols=None, step=34, plate=False):
     """dot clusters side by side (conceptual subitizing): parts = [4, 2] gives a group of 4 and a group of 2.
     cols = colors per group (default all black); plate=True draws the groups on one paper plate."""
     cols = cols or [INK] * len(parts)
-    ws = [step * 2 + 2 * r for _ in parts]
+    r = min(r, step * 0.42)                  # dots never touch
+    ws = [step * 2.4 + 2 * r for _ in parts]
     W = sum(ws) + gap * (len(parts) - 1)
     H = step * 2 + 2 * r + step * 0.9
     body, x = "", 0
@@ -485,7 +486,7 @@ def dotgroups(parts, r=15, gap=70, cols=None, step=34, plate=False):
         body += "".join(f'<circle cx="{cx+dx*step}" cy="{cy+dy*step}" r="{r}" fill="{c}"/>' for dx, dy in pts)
         x += w + gap
     if plate:
-        R = max(W, H) / 2 + 26
+        R = max(W, H) / 2 + 14
         out = svg._svg(2 * R + 8, 2 * R + 8,
                        f'<circle cx="{R+4}" cy="{R+4}" r="{R}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
                        f'<circle cx="{R+4}" cy="{R+4}" r="{R*0.86}" fill="none" stroke="#c9ccd1" stroke-width="2"/>'
