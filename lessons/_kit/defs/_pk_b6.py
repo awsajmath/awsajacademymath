@@ -291,3 +291,118 @@ def alien(eyes=2, teeth=0, spots=0, arms=0, hairs=0, s=220, col="#4f7fd8", write
         body += f'<circle cx="{cx+x*s}" cy="{top+y*s*0.85}" r="{s*0.035}" fill="#3fb24a" stroke="{INK}" stroke-width="1.2"/>'
     out = svg._svg(W, bot + 6, body)
     return _w(out) if write else out
+
+
+# ---------- 2-D and 3-D shapes ----------
+def solid3(kind, s=130, col="blue"):
+    """a 3-D solid for 4-year-olds (no dashed hidden edges): cube, cuboid, tall, pyramid, cylinder, cone, sphere."""
+    return solid(kind, s, col, hidden=False)
+
+
+def flat(kind, s=110, col="#36b3e0"):
+    """a flat 2-D shape, like a paint print: square, rect, circle, triangle."""
+    if kind == "square":
+        b = f'<rect x="4" y="4" width="{s}" height="{s}" fill="{col}" stroke="{INK}" stroke-width="2.6"/>'; W, H = s, s
+    elif kind == "rect":
+        b = f'<rect x="4" y="4" width="{s*1.6}" height="{s*0.75}" fill="{col}" stroke="{INK}" stroke-width="2.6"/>'; W, H = s * 1.6, s * 0.75
+    elif kind == "circle":
+        b = f'<circle cx="{4+s/2}" cy="{4+s/2}" r="{s/2}" fill="{col}" stroke="{INK}" stroke-width="2.6"/>'; W, H = s, s
+    else:
+        b = f'<polygon points="{4+s/2},4 {4+s},{4+s*0.88} 4,{4+s*0.88}" fill="{col}" stroke="{INK}" stroke-width="2.6" stroke-linejoin="round"/>'; W, H = s, s * 0.88
+    return svg._svg(W + 8, H + 8, b)
+
+
+def obj(kind, s=140):
+    """everyday objects shaped like 3-D shapes: can, icecream, dice, gift, ball, hat, box, orange, drum, tent."""
+    K2 = f'stroke="{INK}" stroke-width="3" stroke-linejoin="round"'
+    if kind == "can":                    # cylinder
+        w, h = s * 0.55, s * 0.85; rx, ry = w / 2, w * 0.17; x0, y0 = 4, 4 + ry
+        b = (f'<path d="M{x0},{y0} L{x0},{y0+h} A{rx},{ry} 0 0 0 {x0+w},{y0+h} L{x0+w},{y0} Z" fill="#d62828" {K2}/>'
+             f'<rect x="{x0}" y="{y0+h*0.3}" width="{w}" height="{h*0.38}" fill="#fff4cc"/>'
+             f'<path d="M{x0},{y0} L{x0},{y0+h} A{rx},{ry} 0 0 0 {x0+w},{y0+h} L{x0+w},{y0}" fill="none" {K2}/>'
+             f'<ellipse cx="{x0+rx}" cy="{y0}" rx="{rx}" ry="{ry}" fill="#c9ccd1" {K2}/>')
+        return svg._svg(w + 8, h + 2 * ry + 8, b)
+    if kind == "drum":
+        w, h = s * 0.8, s * 0.55; rx, ry = w / 2, w * 0.17; x0, y0 = 4, 4 + ry
+        b = (f'<path d="M{x0},{y0} L{x0},{y0+h} A{rx},{ry} 0 0 0 {x0+w},{y0+h} L{x0+w},{y0} Z" fill="#2f8fd8" {K2}/>'
+             + "".join(f'<line x1="{x0+i*w/6}" y1="{y0+(8 if i % 2 else h*0.1)}" x2="{x0+(i+1)*w/6}" y2="{y0+h}" stroke="#f2d02a" stroke-width="4"/>' for i in range(6))
+             + f'<path d="M{x0},{y0} L{x0},{y0+h} A{rx},{ry} 0 0 0 {x0+w},{y0+h} L{x0+w},{y0}" fill="none" {K2}/>'
+             f'<ellipse cx="{x0+rx}" cy="{y0}" rx="{rx}" ry="{ry}" fill="#fff8e8" {K2}/>')
+        return svg._svg(w + 8, h + 2 * ry + 8, b)
+    if kind == "icecream":               # cone (upside down) with a scoop
+        w = s * 0.55; t = 4 + w * 0.45
+        b = (f'<polygon points="4,{t+s*0.2} {4+w},{t+s*0.2} {4+w/2},{t+s*0.85}" fill="#e0a95b" {K2}/>'
+             + f'<circle cx="{4+w/2}" cy="{t+s*0.08}" r="{w*0.45}" fill="#f4a6c6" {K2}/>')
+        return svg._svg(w + 8, t + s * 0.85 + 6, b)
+    if kind == "dice":
+        out = solid("cube", s * 0.75, "#fafafa", hidden=False)
+        return out
+    if kind == "gift":
+        return solid("cube", s * 0.75, "pink", hidden=False)
+    if kind == "box":                    # a cereal box (cuboid) with a bowl on the front
+        w, h, d = s * 0.5, s * 0.8, s * 0.18
+        b = (f'<polygon points="4,{4+d} {4+d},4 {4+w+d},4 {4+w},{4+d}" fill="#ffcf73" {K2}/>'
+             f'<polygon points="{4+w},{4+d} {4+w+d},4 {4+w+d},{4+h} {4+w},{4+h+d}" fill="#c9782a" {K2}/>'
+             f'<rect x="4" y="{4+d}" width="{w}" height="{h}" fill="#f28c28" {K2}/>'
+             f'<rect x="{4+w*0.15}" y="{4+d+h*0.12}" width="{w*0.7}" height="{h*0.22}" rx="4" fill="white" stroke="{INK}" stroke-width="1.5"/>'
+             f'<path d="M{4+w*0.18},{4+d+h*0.6} A{w*0.32},{w*0.26} 0 0 0 {4+w*0.82},{4+d+h*0.6} Z" fill="white" stroke="{INK}" stroke-width="2"/>'
+             + "".join(f'<circle cx="{4+w*x}" cy="{4+d+h*0.57}" r="{w*0.06}" fill="#e0a95b"/>' for x in (0.35, 0.5, 0.65)))
+        return svg._svg(w + d + 8, h + d + 8, b)
+    if kind == "brick":
+        return solid("cuboid", s * 0.9, "red", hidden=False)
+    if kind == "ball":
+        r = s * 0.38
+        b = (f'<circle cx="{4+r}" cy="{4+r}" r="{r}" fill="white" {K2}/>'
+             f'<path d="M{4+r},{4} A{r},{r} 0 0 1 {4+2*r},{4+r} L{4+r},{4+r} Z" fill="#d62828"/>'
+             f'<path d="M{4},{4+r} A{r},{r} 0 0 0 {4+r},{4+2*r} L{4+r},{4+r} Z" fill="#2f8fd8"/>'
+             f'<path d="M{4+2*r},{4+r} A{r},{r} 0 0 1 {4+r},{4+2*r} L{4+r},{4+r} Z" fill="#f2d02a"/>'
+             f'<circle cx="{4+r}" cy="{4+r}" r="{r}" fill="none" {K2}/>')
+        return svg._svg(2 * r + 8, 2 * r + 8, b)
+    if kind == "orange":
+        return solid("sphere", s * 0.7, "orange")
+    if kind == "hat":
+        return solid("cone", s * 0.8, "purple", hidden=False)
+    if kind == "tent":
+        return solid("pyramid", s * 0.9, "yellow", hidden=False)
+    raise ValueError(kind)
+
+
+def footprints(prints, s=80, gap=30, col="#36b3e0"):
+    """a row of paint prints (flat 2-D shapes)."""
+    return side(*[flat(k, s, col) for k in prints], gap=gap)
+
+
+def _dims(s):
+    import re
+    return float(re.search(r'width="([\d.]+)"', s).group(1)), float(re.search(r'height="([\d.]+)"', s).group(1))
+
+
+def _fit(s, x, y, cw, ch):
+    """place svg s inside the box (x, y, cw, ch), keeping its shape, centered."""
+    import re
+    w, h = _dims(s)
+    k = min(cw / w, ch / h)
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    return (f'<svg x="{x + (cw - w*k)/2:.1f}" y="{y + (ch - h*k)/2:.1f}" width="{w*k:.1f}" height="{h*k:.1f}" '
+            f'viewBox="0 0 {w} {h}">{inner}</svg>')
+
+
+def match_cols(lefts, rights, cw=130, ch=110, gap=150, vgap=22):
+    """match with a line: pictures down the left, pictures down the right, a big dot beside each to join."""
+    n = max(len(lefts), len(rights))
+    W = 2 * cw + gap + 8
+    body = ""
+    for col, items in ((0, lefts), (1, rights)):
+        for j, s in enumerate(items):
+            x = 4 + col * (cw + gap); y = 4 + j * (ch + vgap)
+            body += _fit(s, x, y, cw, ch)
+            dx = x + cw + 22 if col == 0 else x - 22
+            body += f'<circle cx="{dx}" cy="{y+ch/2}" r="9" fill="{INK}"/>'
+    return _w(svg._svg(W, n * (ch + vgap) - vgap + 8, body))
+
+
+def row_fit(items, cw=120, ch=120, gap=30, write=False):
+    """pictures in a row, each fitted into the same size box (on one baseline-free middle line)."""
+    body = "".join(_fit(s, 4 + i * (cw + gap), 4, cw, ch) for i, s in enumerate(items))
+    out = svg._svg(len(items) * (cw + gap) - gap + 8, ch + 8, body)
+    return _w(out) if write else out
