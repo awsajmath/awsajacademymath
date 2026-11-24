@@ -1,0 +1,190 @@
+"""Grade 2 · Measure and estimate in inches and feet.
+Custom CCSS lesson #36 (2.MD.A.3: estimate lengths using units of inches, feet, centimeters and meters; with 2.MD.A.1
+measuring with a ruler as the tool). No White Rose step exists (White Rose measures in metric only).
+Sources: the CCSS standard and its Essential Element from the site data, EE.2.MD.3 (order objects by length using
+non-standard units), used for the Tier 2 access notes. Pictures are our own: inch rulers with objects lined up."""
+import svg
+from lessons import _gd
+from defs._cc_b1 import w4, ruler, fr, choices, vis, big
+
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+IN = fr("{B} inches")
+UNIT = choices(["inches", "feet"])
+
+
+def RU(n, start=0, to=6):
+    return {"k": "ruler", "unit": "in", "length": to, "start": start, "end": start + n}
+
+
+def NL(a, b, to=6):
+    return {"k": "numberline", "from": 0, "to": to, "jumps": [[a, b, f"{b - a} in"]]}
+
+
+def dots_groups(g, n, r=9, gap=24, sep=26):
+    """g groups of n dots in rings (equal groups picture)."""
+    body, x = "", 6
+    for _ in range(g):
+        w = n * gap
+        body += f'<rect x="{x}" y="4" width="{w + 8}" height="{2*r + 22}" rx="16" fill="none" stroke="#222" stroke-width="2"/>'
+        for i in range(n):
+            body += f'<circle cx="{x + 4 + gap/2 + i*gap}" cy="{4 + r + 11}" r="{r}" fill="#2f6fd1"/>'
+        x += w + 8 + sep
+    return svg._svg(round(x - sep + 6), 2 * r + 30, body)
+
+
+W4, WARM = w4([
+    dict(q=big("9 + 8 = {B}"), a="17", slide="9 + 8 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'Circle the <b>even</b> number.{choices([7, 12])}', a="12", slide="Circle the even number: 7 or 12.", strand="Odd and even", when="last month"),
+    dict(q=f'3 groups of 4. How many?{vis(dots_groups(3, 4))}{big("{B}")}', a="12", slide="3 groups of 4. How many in all?", strand="Multiply", when="last month"),
+    dict(q=big("70 + {B} = 100"), a="30", slide="70 + ___ = 100", strand="Add to 100", when="last term"),
+])
+
+L = dict(
+    id="G2_Measure_estimate_inches_feet", warm_h=30, check_h=46,
+    tools=["ruler", "numberline", "unitmeasure", "grid"],
+    grade="Grade 2",
+    title="Measure and estimate in inches and feet",
+    ican="I can measure in inches and estimate lengths in inches and feet.",
+    ccss="2.MD.A.3",
+    wrm="Custom CCSS lesson · #36",
+    warm_domains=["Add facts", "Odd and even", "Multiply", "Add to 100"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Circle the <b>longer</b> one.{vis(svg.stack(ruler(6, 40, 5, "pencil", rule=False), ruler(6, 40, 3, "crayon", rule=False), gap=6))}', a="the pencil", slide="Circle the longer one: the pencil or the crayon."),
+        dict(q=f'Start measuring at {{B}} on a ruler.'.replace("{B}", '<span class="box sm"></span>'), a="0", slide="On a ruler, where do we start measuring?"),
+        dict(q=f'Circle the <b>longer</b> unit.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+    ],
+    intro=dict(
+        vocab=[("inch (in)", "a small unit: about 1 paper clip long"), ("foot (ft)", "12 inches: about 1 ruler long"), ("estimate", "a close answer, not exact")],
+        svg=ruler(6, 56, 4, "pencil"),
+        rule="Line up the end with 0. Read the number at the other end. Small things: inches. Big things: feet.",
+        stem="The ___ is about ___ inches long.",
+    ),
+    ido=[
+        dict(prompt="Measure the pencil.", svg=ruler(6, 60, 5, "pencil"), work=IN, a="5 inches",
+             notes="DO: Point to 0. SAY: “The pencil starts at 0.” Slide your finger to the tip: 5. SAY: “The pencil is 5 inches long.”"),
+        dict(prompt="A classroom door is tall. Circle the better unit.", work=UNIT, a="feet",
+             notes="THINK ALOUD: “A door is much longer than my hand. Feet is the bigger unit.” Hold up a 1-foot ruler beside the door."),
+        dict(prompt="A ruler is 1 foot long. How many inches is 1 foot?", svg=ruler(12, 30), work=IN, a="12 inches",
+             notes="DO: Count the inches on a real 12-inch ruler: 1 to 12. SAY: “1 foot is 12 inches.”"),
+    ],
+    wedo=[
+        dict(prompt="Measure the crayon.", svg=ruler(6, 60, 3, "crayon"), work=IN, a="3 inches",
+             notes="Partners: A checks the start is at 0, B reads the end. Say the stem together."),
+        dict(prompt="Measure the key.", svg=ruler(6, 60, 2, "key"), work=IN, a="2 inches",
+             notes="ASK: “Where does the key start? Where does it end?” Read the number at the end."),
+        dict(prompt="About how long is a classroom door? Circle.", work=choices(["7 inches", "7 feet"]), a="7 feet",
+             notes="ASK: “Is a door as long as 7 paper clips?” (No.) “As long as 7 rulers?” (Yes, about.)"),
+        dict(prompt="The ribbon does not start at 0. Count the inches.", svg=ruler(6, 60, 4, "ribbon", start=1), work=IN, a="4 inches (from 1 to 5)",
+             notes="SAY: “It starts at 1, not 0. Count the spaces: 1 to 2, 2 to 3, 3 to 4, 4 to 5.” That is 4 inches. Check: 5 − 1 = 4."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Measure the eraser.", svg=ruler(6, 60, 2, "eraser"), work=IN, a="2 inches"),
+        dict(stars=1, prompt="Measure the ribbon.", svg=ruler(6, 60, 6, "ribbon"), work=IN, a="6 inches"),
+        dict(stars=1, prompt="A pencil is short. Circle the better unit.", work=UNIT, a="inches"),
+        dict(stars=2, prompt="The spoon does not start at 0. Count the inches.", svg=ruler(6, 60, 3, "spoon", start=2), work=IN, a="3 inches (from 2 to 5)"),
+        dict(stars=2, prompt="About how long is a teacher's desk? Circle.", work=choices(["4 inches", "4 feet"]), a="4 feet"),
+        dict(stars=2, prompt="About how long is a pencil? Circle.", work=choices(["6 inches", "6 feet"]), a="6 inches"),
+        dict(stars=3, prompt="Tiny says the pencil is 6 inches long. True or false?", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
+        dict(stars=3, prompt="1 foot is 12 inches. How many inches are 2 feet?", work=fr("2 feet = {B}"), a="24 inches"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Measure the crayon.", svg=ruler(6, 60, 4, "crayon"), work=IN, a="4 inches"),
+        dict(wide=True, prompt="About how long is a car? Circle.", work=choices(["12 inches", "12 feet"]), a="12 feet"),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure in inches and estimate lengths in inches and feet."
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.A.3"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We measure small things in inches with a ruler (start at 0) and estimate: small things in inches, big things in feet (1 foot = 12 inches): “The ___ is about ___ inches long.”</p>
+<div class="dnm"><b>Do not miss:</b> line up the end with 0, not with the edge of the ruler. When the object does not start at 0, count the inch spaces.</div>
+<h4>Key model</h4><p>A real 12-inch ruler, paper clips (about 1 inch), and a 1-foot strip to hold up beside big things.</p>
+<h4>Avoid</h4><p>Half inches (Grade 3). Converting feet to inches past 2 feet. Yards (next lesson).</p>
+<h4>Standard and EE</h4><p>2.MD.A.3. EE.2.MD.3: order objects by length using non-standard units.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, odd and even, multiply, add to 100.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Compare 2 lengths.</li><li>Start measuring at 0.</li><li>1 m is longer than 1 cm.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot compare 2 lengths, line up real objects side by side first (EE.2.MD.3).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inch (in)</b> = a small unit: about 1 paper clip long</li><li><b>foot (ft)</b> = 12 inches: about 1 ruler long</li><li><b>estimate</b> = a close answer, not exact</li></ul>
+<h4>Teacher words</h4><ul><li>“Line up the end with 0.”</li><li>“Read the number at the other end.”</li><li>“Small thing or big thing? Inches or feet?”</li></ul>
+<h4>Routine</h4><p>Measure a real object, then the picture. Estimate first, then check. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Measure from 0 and read the end.</li><li>Choose inches or feet for a big thing.</li><li>1 foot = 12 inches on a real ruler.</li></ol>
+<h4>Watch for</h4><ul><li><b>Starts at 1 or at the ruler's edge:</b> “Find 0. Line up the end.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A picks an object. B estimates: “about ___ inches” or “about ___ feet”. A measures. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Reads the start number when the object starts at 1:</b> “Count the spaces, or subtract.”</li><li><b>Says 7 inches for a door:</b> “Hold up 7 paper clips. Is the door that short?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rulers and paper clips on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: measuring from 0 and choosing the unit. Leave Tiny and 2 feet until secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>4 inches. Shows: measures from 0.</li><li>12 feet. Shows: estimates a big object in feet.</li></ul>
+<h4>Show call</h4><p>Show a crayon lined up from 1 to 4. “Kim says 4 inches. Is that right?” (No: 1 to 4 is 3 inches.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The ___ is about ___ inches long.” “A ___ is big, so I use feet.”</p><h4>Support</h4><p>A real ruler, paper clips, a 1-foot strip. EE access: order 3 objects by length with paper clips first.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: make 10 (9 + 1 + 7); pair up 12 cubes; count the dots in 4s; count on in tens from 70.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we compare 2 lengths.", steps=["Look at both ends.", "Which goes further?", "Circle the pencil."], tools=[RU(5)],
+        point="Compare lengths.", say="“Which is longer?”", ell="Gesture: hands apart for “longer”.", tier2="EE access: line up 2 real objects.",
+        watch="Circling the thicker one. Response: “Longer is about end to end.”", stuck="Gate: compare and order real objects first."),
+    _gd(intro="In this problem we find where to start on a ruler.", steps=["Find the first mark.", "It is 0.", "Write 0."], tools=[RU(1)],
+        point="Start at 0.", say="“Where do we start measuring?”", ell="Frame: “We start at 0.”", tier2="Point to 0 on a real ruler.", watch="Writing 1. Response: “Look left of 1.”"),
+    _gd(intro="In this problem we find the longer unit.", steps=["1 cm is small: a fingertip.", "1 m is big: a big step.", "Circle 1 m."], tools=[{"k": "ruler"}],
+        point="Unit size.", say="“Which unit is longer?”", ell="Show with fingers and arms.", tier2="Hold a meter stick and a cube.", watch="Circling 1 cm. Response: “Show me 1 cm. Show me 1 m.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: inch, foot and estimate.", point="Measure from 0. Choose inches for small things and feet for big things.",
+                       ell="Pre-teach 3 words: inch, foot, estimate. Show a paper clip (about 1 inch) and a 12-inch ruler (1 foot).",
+                       student="“The ___ is about ___ inches long.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access: order 3 objects by length with paper clips before using the ruler.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we measure a pencil.", steps=["Line up the end with 0.", "Look at the tip.", "Read: 5.", "Write 5 inches."], tools=[RU(5)],
+        point="Measure from 0.", say="“The pencil starts at 0.”", student="“The pencil is 5 inches long.”", ell="Point to 0, then to 5.", tier2="Measure a real pencil.",
+        watch="Reading 6 (the next number). Response: “Read the number at the tip.”"),
+    _gd(intro="In this problem we choose inches or feet for a door.", steps=["A door is big.", "Big things: feet.", "Circle feet."], tools=[{"k": "ruler"}],
+        point="Choose the unit.", say="“Small thing or big thing?”", student="“A door is big, so I use feet.”", ell="Gesture: small and big.", tier2="Hold a 1-foot ruler by the door.",
+        watch="Circling inches. Response: “How many paper clips would that be? Too many.”"),
+    _gd(intro="In this problem we find how many inches are in 1 foot.", steps=["Count the inches: 1 to 12.", "Write 12."], tools=[{"k": "ruler", "length": 12}],
+        point="1 foot = 12 inches.", say="“Count the inches.”", student="“1 foot is 12 inches.”", ell="Choral count to 12.", tier2="Use a real 12-inch ruler.",
+        watch="Writing 10. Response: “Count to the end of the ruler.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we measure a crayon.", steps=["Check: the end is at 0.", "Read the tip: 3.", "Write 3 inches."], tools=[RU(3)],
+        point="Measure from 0.", say="“Where does it start? Where does it end?”", student="“The crayon is 3 inches long.”", ell="Partners say the stem.", tier2="Measure a real crayon.",
+        watch="Writing 4. Response: “Read the number at the tip.”"),
+    _gd(intro="In this problem we measure a key.", steps=["The key starts at 0.", "It ends at 2.", "Write 2 inches."], tools=[RU(2)],
+        point="Measure a short object.", say="“Read the end.”", student="“The key is 2 inches long.”", ell="Frame: “It ends at 2.”", tier2="Use 2 paper clips to check.",
+        watch="Writing 1. Response: “Look at the end of the key, not the ring.”"),
+    _gd(intro="In this problem we estimate a door.", steps=["Think: 7 paper clips or 7 rulers?", "A door is big.", "Circle 7 feet."], tools=[{"k": "ruler", "length": 12}],
+        point="Estimate with a sense of size.", say="“Is a door as short as 7 paper clips?”", student="“A door is about 7 feet tall.”", ell="Show 7 paper clips.", tier2="Hold up a 1-foot strip.",
+        watch="Circling 7 inches. Response: “7 inches is shorter than a pencil.”"),
+    _gd(intro="In this problem the ribbon starts at 1.", steps=["Find the start: 1. Find the end: 5.", "Count the spaces: 4.", "Or subtract: 5 − 1 = 4."], tools=[RU(4, start=1), NL(1, 5)],
+        point="Measure when not at 0.", say="“Count the spaces, not the marks.”", student="“The ribbon is 4 inches long.”", ell="Frame: “It starts at 1. It ends at 5.”", tier2="Hop a finger across each space.",
+        watch="Writing 5. Response: “It does not start at 0. Count the spaces.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we measure an eraser.", steps=["The end is at 0.", "Read the other end: 2.", "Write 2."], tools=[RU(2)],
+        point="★ Measure from 0.", tell="“Check the start is at 0.”", ell="Frame: “The eraser is 2 inches long.”", tier2="Use 2 paper clips.", watch="Writing 3. Response: “Read the end.”"),
+    _gd(intro="In this problem we measure a ribbon.", steps=["The end is at 0.", "Read the other end: 6.", "Write 6."], tools=[RU(6)],
+        point="★ Measure from 0.", tell="“Read the number at the end.”", ell="Frame: “The ribbon is 6 inches long.”", tier2="Put a finger on each inch.", watch="Writing 5. Response: “Look at the very end.”"),
+    _gd(intro="In this problem we choose a unit for a pencil.", steps=["A pencil is small.", "Small things: inches.", "Circle inches."], tools=[{"k": "ruler"}],
+        point="★ Choose the unit.", tell="“Small thing: inches.”", ell="Gesture: small.", tier2="Hold a pencil by a ruler.", watch="Circling feet. Response: “Is a pencil as long as a ruler?”"),
+    _gd(intro="In this problem the spoon starts at 2.", steps=["Start: 2. End: 5.", "Count the spaces: 3.", "Or: 5 − 2 = 3."], tools=[RU(3, start=2), NL(2, 5)],
+        point="★★ Measure when not at 0.", tell="“Count the spaces.”", ell="Frame: “It starts at 2.”", tier2="Hop a finger across each space.", watch="Writing 5. Response: “Subtract the start: 5 − 2.”"),
+    _gd(intro="In this problem we estimate a teacher's desk.", steps=["A desk is big.", "4 rulers long, not 4 paper clips.", "Circle 4 feet."], tools=[{"k": "ruler", "length": 12}],
+        point="★★ Estimate in feet.", tell="“Think: paper clips or rulers?”", ell="Read the choices aloud.", tier2="Lay 4 rulers along a desk.", watch="Circling 4 inches. Response: “4 inches is shorter than your hand.”"),
+    _gd(intro="In this problem we estimate a pencil.", steps=["A pencil is small.", "About 6 paper clips.", "Circle 6 inches."], tools=[RU(6)],
+        point="★★ Estimate in inches.", tell="“6 feet is taller than a person.”", ell="Read the choices aloud.", tier2="Hold a pencil by a ruler.", watch="Circling 6 feet. Response: “Is a pencil taller than you?”"),
+    _gd(intro="In this problem Tiny says the pencil is 6 inches.", steps=["The pencil starts at 1.", "It ends at 6.", "6 − 1 = 5 inches.", "Circle False."], tools=[RU(5, start=1), NL(1, 6)],
+        point="★★★ Spot Tiny's mistake.", tell="“Where does the pencil start?”", ell="Frame: “Tiny is wrong. It is 5 inches.”", tier2="Count the spaces with a finger.",
+        watch="Circling True. Response: “Tiny read the end only. Check the start.”", reveals="Measures when not at 0. Skip if overloaded."),
+    _gd(intro="In this problem we find how many inches are in 2 feet.", steps=["1 foot is 12 inches.", "2 feet: 12 + 12.", "Write 24."], tools=[{"k": "numberline", "from": 0, "to": 24, "step": 12, "labels": "all", "jumps": [[0, 12, "1 ft"], [12, 24, "1 ft"]]}],
+        point="★★★ Feet to inches.", tell="“Add 12 for each foot.”", ell="Frame: “2 feet is 24 inches.”", tier2="Lay 2 rulers end to end.", watch="Writing 14. Response: “Each foot is 12 inches.”",
+        reveals="Links feet and inches. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we measure a crayon.", steps=["The end is at 0.", "Read the tip: 4."], tools=[RU(4)],
+        point="Measure from 0.", reveals="4 inches.", ell="Read the prompt aloud.", tier2="Allow paper clips.", watch="Writing 5. Note it for tomorrow."),
+    _gd(intro="In this problem we estimate a car.", steps=["A car is big.", "Circle 12 feet."], tools=[{"k": "ruler", "length": 12}],
+        point="Estimate in feet.", reveals="12 feet.", ell="Read the prompt aloud.", tier2="Read the choices aloud.", watch="Circling 12 inches. Note it for tomorrow."),
+]): p["guide"] = g

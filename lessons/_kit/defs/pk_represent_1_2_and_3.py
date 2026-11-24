@@ -35,7 +35,7 @@ L = dict(
     ido=[
         dict(prompt="Baby Bear is 3 today. Count the bears.", svg=side(one("bear", 150), one("bear", 120), one("bear", 90), gap=40),
              a="3. “There are 3 bears altogether.”",
-             notes="Tell the story: 'Baby Bear is 3 today. Mummy Bear, Daddy Bear and Baby Bear have a party.' Touch and count the bears: 1, 2, 3. "
+             notes="Tell the story: 'Baby Bear is 3 today. Mama Bear, Papa Bear and Baby Bear have a party.' Touch and count the bears: 1, 2, 3. "
                    "Sweep over all: 'There are 3 bears altogether.' The last number is how many."),
         dict(prompt="Count the cups. 1 cup for each bear.", svg=row(["mug"] * 3, s=110, gap=40),
              a="3. “There are 3 cups altogether.”",
@@ -126,7 +126,7 @@ attach(L, {
             ell="Sweep your hand: “altogether.”", tier2="Use 3 real teddies.", watch="Saying “1, 2, 3” but not the total. Response: “So how many altogether?”"),
         _gd(intro="Each bear needs 1 cup. How many cups?", steps=["Put 1 cup for each bear.", "Touch and count: 1, 2, 3.", "Say: “There are 3 cups altogether.”"],
             tools=N(3), point="1 for each: 3 bears, 3 cups.", say="“How many cups do we need?”", student="“There are 3 cups altogether.”",
-            ell="Point: “1 for Mummy, 1 for Daddy, 1 for Baby Bear.”", tier2="Put a real cup in front of each teddy.",
+            ell="Point: “1 for Mama Bear, 1 for Papa Bear, 1 for Baby Bear.”", tier2="Put a real cup in front of each teddy.",
             watch="Putting 2 cups. Response: “Does each bear have a cup?”"),
     ],
     "wedo": [
