@@ -196,3 +196,27 @@ finish(L, {
              watch="Counting in 6s and making a mistake. Response: “Switch the factors.”", reveals="Uses the commutative property."),
     ],
 })
+
+# ---------- CCSS test gap (G3 OA test Q7): distributive property written with parentheses, no calculating (branch tgaps) ----------
+from defs._tgaps import exit_swap
+L["youdo"].insert(3, dict(stars=2, wide=True, prompt="3 × (5 + 2) = 21. Do not work it out. Complete.",
+    work=f'<p class="big">(3 × 5) + (3 × 2) = {SBOX}</p>', a="21 (the same: 3 rows of 7 split into 5 and 2)", calc=False,
+    guide=_gd(intro="In this problem the brackets show a split array: 3 rows of (5 + 2).",
+        point="★★ Distributive property: 3 × (5 + 2) is 3 rows of 7. Splitting each row into 5 and 2 gives (3 × 5) + (3 × 2). "
+              "The dots do not change, only how we group them, so the answer is the same: 21.",
+        steps=["Read the brackets first: 5 + 2 is one group of 7.", "3 × (5 + 2) means 3 rows of 7.",
+               "(3 × 5) + (3 × 2) is the same array, split into 5 and 2.", "Same array, same answer: write 21."],
+        tools=[{"k": "grid", "rows": 3, "cols": 7, "split": 5}, {"k": "counters", "n": 21}],
+        tell="“Same rows, same dots. The answer does not change.”",
+        ell="Teach “brackets”: do this part together. Frame: “3 × (5 + 2) is the same as (3 × 5) + (3 × 2).”",
+        tier2="Draw a 3 by 7 array. Draw a line after 5 columns. Point to each part as you read the brackets.",
+        watch="Working it out (15 + 6) and making an error. Response: “Look at the first line. It is the same array. What is the answer?”")))
+exit_swap(L, dict(wide=True, prompt="4 × (7 + 5) = 48. Do not work it out. Complete.",
+    work=f'<p class="big">(4 × 7) + (4 × 5) = {SBOX}</p>', a="48", calc=False,
+    guide=_gd(intro="In this problem we use the distributive property without working it out.",
+        steps=["4 × (7 + 5) is 4 rows of 12.", "(4 × 7) + (4 × 5) splits the 12 into 7 and 5.", "Same array, same answer: 48."],
+        tools=[{"k": "grid", "rows": 4, "cols": 12, "split": 7}],
+        point="Splitting a factor does not change the product.",
+        reveals="48. Students who calculate (28 + 20) are correct but do not yet trust the property.",
+        ell="Read the brackets aloud: “4 times 7 plus 5.”", tier2="Read aloud; give a 4 by 12 grid to split.",
+        watch="Writing a different number. Note it for tomorrow.")), steps=["Read the fact: 6 × 7 = 42.", "Switch the factors: 7 × 6.", "Same array turned, same product: 42."])

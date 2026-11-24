@@ -182,3 +182,20 @@ finish(L, {
           "Read the problem aloud once.", "Allow a fraction bar.", "Circling < (any fraction makes less).", reveals="Knows a fraction can be greater than 1."),
     ],
 })
+
+# ---------- CCSS test gap (G5 NF test Q9): compare 2 products with the same first factor, without multiplying, and explain (branch tgaps) ----------
+from lessons import lines
+L["youdo"].insert(6, dict(stars=3, prompt="Do not multiply. Which product is greater? Circle it. Explain.",
+    work='<p class="big">A: 3/8 × 1/2 &nbsp;&nbsp; B: 3/8 × 1/3</p>' + choices(["A", "B", "They are equal"])
+         + frame("It is greater because") + lines(1),
+    a="A. Both start with 3/8. 1/2 is greater than 1/3, so 3/8 × 1/2 is greater (half of 3/8 is more than a third of 3/8).",
+    guide=_gd(intro="In this problem both products start with 3/8. We compare the second factors to find the greater product.",
+        point="★★★ Multiplying by a fraction scales: 3/8 × 1/2 is half of 3/8, and 3/8 × 1/3 is one third of 3/8. "
+              "Half of an amount is more than a third of the same amount, because 1/2 is greater than 1/3. So A is greater.",
+        steps=["Find what is the same: 3/8 in both.", "Find what is different: 1/2 and 1/3.", "Compare: 1/2 is greater than 1/3.",
+               "So half of 3/8 is more than a third of 3/8. Circle A.", "Explain: “A is greater because 1/2 is greater than 1/3.”"],
+        tools=[FB(8, 3), FB(2, 1), FB(3, 1)],
+        tell="“Same first factor. Compare the second factors.”",
+        ell="Frame: “A is greater because 1/2 is greater than 1/3.” Read 1/2 as “one half”.",
+        tier2="Fold 2 paper strips with 3/8 shaded. Fold one in half and one in thirds. Which piece is bigger?",
+        watch="Circling B because 3 is greater than 2. Response: “Is 1 third bigger or smaller than 1 half? Fold a strip.”")))

@@ -205,3 +205,20 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count frogs and cats.", steps=["Count the frogs: 5.", "Count the cats: 3.", "Count all: 8."], tools=[{"k": "counters", "n": 8}],
         point="Count sorted groups; find the total.", reveals="5, 3, total 8.", ell="Read the prompt aloud.", tier2="Allow fingers.", watch="Recounting from 1. Note it; teach count on tomorrow."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (K MD test Q5): sort ONE mixed row by coloring, then count each kind and the total (branch tgaps) ----------
+from defs._tgaps import vehicles_row
+_p = dict(stars=2, prompt="Color the cars red. Color the boats blue. Count each group.",
+          svg=vehicles_row("cbbcbcb"), work=frs("Cars {B} Boats {B}", "In all {B}"),
+          a="Cars 3, boats 4, in all 7",
+          guide=_gd(intro="In this problem the cars and boats are mixed up in one row. We sort them by coloring.",
+              point="★★ This is the test format: coloring sorts the row into 2 groups. Each thing gets one color, so we can count each group "
+                    "and no thing is counted twice. The 2 groups together are all the things: 3 and 4 make 7.",
+              steps=["Point to each picture: “car” or “boat”?", "Color every car red.", "Color every boat blue.",
+                     "Count the red ones: 3. Write 3.", "Count the blue ones: 4. Write 4.", "Count them all: 7. Write 7."],
+              tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}],
+              tell="“Color first. Then count one color at a time.”",
+              ell="Point and name each picture first: “car”, “boat”. Frame: “There are ___ cars.”",
+              tier2="Put a red counter on each car and a blue counter on each boat. Then color.",
+              watch="Counting a car again with the boats. Response: “Touch only the red ones. Say one number for each.”"))
+L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet

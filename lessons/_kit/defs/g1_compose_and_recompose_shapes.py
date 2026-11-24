@@ -215,3 +215,44 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 2.", "Count the top row: 2.", "Write 4."], tools=[S3("cube")],
         point="A new solid is made of cubes we can count: every cube counts once, even the ones on top.", reveals="4.", ell="Read the prompt aloud.", tier2="Allow real cubes.", watch="Counting faces. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G1 G test Q4, Q5): DRAW lines inside a big shape to show the given pieces (branch tgaps) ----------
+from defs._cc_b1 import W as _Wr
+_TRI1 = [(0, 0), H[0], H[1]]
+_RHOM = [(0, 0), H[0], H[1], H[2]]
+
+
+def _with_pieces(big, *pieces, gap=34):
+    """the big outline to draw in, then the pieces it is made of (small, colored) beside it, marked "use"."""
+    return _Wr(svg.side_by_side(big, svg.stack(*pieces, gap=12), gap=gap))
+
+
+_HEX_OUT = tiles([(H, "white")], cell=150, mode="outline", out=H)
+_CIRC_OUT = tiles([(CIRC, "white")], cell=150, mode="outline", out=CIRC)
+L["wedo"].insert(2, dict(prompt="Draw lines in the hexagon. Show 4 triangles and 1 rhombus.",
+    svg=_with_pieces(_HEX_OUT, svg.side_by_side(*[P(_TRI1, "green", 40)] * 2, gap=6), svg.side_by_side(*[P(_TRI1, "green", 40)] * 2, gap=6), P(_RHOM, "blue", 40)),
+    a="2 lines from the center make the rhombus (2 triangles joined); 3 more lines from the center make 4 triangles",
+    notes="A hexagon is 6 triangles. 2 triangles side by side make 1 rhombus. So 4 triangles and 1 rhombus fill it.",
+    guide=_gd(intro="In this problem we draw lines inside a hexagon. The lines show 4 triangles and 1 rhombus.",
+        point="A big shape can be made of smaller shapes. The hexagon is 6 triangles from the center. "
+              "2 of those triangles together make 1 rhombus, so 4 triangles and 1 rhombus fill the hexagon with no gaps.",
+        steps=["Find the center of the hexagon. Put a dot.", "Draw a line from the dot to a corner. Do it for 5 corners next to each other.",
+               "Count the triangles: 4, and one wide shape with 4 sides: the rhombus.", "Check: 4 triangles and 1 rhombus. No gaps."],
+        tools=[{"k": "patternblocks"}, SH("hexagon", "equilateral triangle", "rhombus")],
+        say="“Where do the pieces fit? Do they cover the hexagon with no gaps?”",
+        student="“I see 4 triangles and 1 rhombus. They make the hexagon.”",
+        ell="Point and name: hexagon, triangle, rhombus. Frame: “I drew ___ triangles and ___ rhombus.”",
+        tier2="Lay real pattern blocks on the hexagon first. Trace round each block. Then draw the lines.",
+        watch="Drawing 6 triangles (no rhombus). Response: “Which 2 triangles can join to make the rhombus? Rub out the line between them.”")))
+L["youdo"].insert(4, dict(stars=2, prompt="Draw lines in the circle. Show 1 half circle and 2 quarter circles.",
+    svg=_with_pieces(_CIRC_OUT, P(SEMI, "orange", 44), svg.side_by_side(P(QUART, "purple", 44), P(QUART2, "purple", 44), gap=8)),
+    a="1 line across the middle (2 halves), then 1 line from the center down to the edge (splits one half into 2 quarters)",
+    guide=_gd(intro="In this problem we draw lines inside a circle: 1 half circle and 2 quarter circles.",
+        point="★★ 2 quarter circles make 1 half circle, and 2 half circles make a whole circle. So 1 half and 2 quarters fill the circle.",
+        steps=["Draw a line across the middle of the circle. Now there are 2 halves.", "Leave the top half.",
+               "Draw a line from the center down to the edge. The bottom half is now 2 quarters.", "Count: 1 half, 2 quarters."],
+        tools=[{"k": "patternblocks"}, SH("circle", "half circle", "quarter circle")],
+        tell="“Halves first. Then cut one half into 2 quarters.”",
+        ell="Frame: “2 quarters make 1 half.” Show it with paper circles.",
+        tier2="Fold a paper circle in half, then fold one half again. Open it and trace the folds.",
+        watch="Drawing 4 quarters. Response: “Is there still a half circle? Rub out one line.”")))

@@ -216,3 +216,29 @@ finish(L, {
              watch="Writing 50. Response: “One place right.”", reveals="One place right = ÷ 10.", tools=[PV(5000)]),
     ],
 })
+
+# ---------- CCSS test gap (G4 NBT test Q2): choose WHICH number has a digit worth 10 times / 1/10 of a digit (branch tgaps) ----------
+from defs._tgaps import exit_swap
+L["youdo"].insert(3, dict(stars=2, prompt="Which number has a 6 worth 10 times the 6 in 4,365? Circle it.",
+    work=choices(["a) 2,618", "b) 6,203", "c) 1,960", "d) 7,036"]), a="a) 2,618 (600 is 10 times 60)",
+    guide=_gd(intro="In this problem we find the value of the 6 in 4,365. Then we find a number where the 6 is worth 10 times as much.",
+        point="★★ Each place is 10 times the place to its right. The 6 in 4,365 is in the tens: 60. 10 times 60 is 600, "
+              "so we need a 6 one place to the LEFT, in the hundreds.",
+        steps=["Find the 6 in 4,365. It is in the tens place: 60.", "10 times 60 = 600. 600 is in the hundreds place.",
+               "Check each choice: where is its 6?", "2,618: the 6 is in the hundreds. Circle a)."],
+        tools=[PV(4365), PV(2618)],
+        tell="“Find the place first. 10 times moves one place to the left.”",
+        ell="Frame: “The 6 in 4,365 is worth ___. The 6 in ___ is worth ___.”",
+        tier2="Write each choice in a place value chart. Color the 6. Compare the columns.",
+        watch="Circling b) 6,203 (the biggest number). Response: “We compare the 6s, not the numbers. What is the 6 in 6,203 worth?”")))
+exit_swap(L, dict(wide=True, prompt="Which number has a 4 worth 1/10 of the 4 in 32,427? Circle it.",
+    work=choices(["a) 43,803", "b) 19,542", "c) 24,170", "d) 51,409"]), a="b) 19,542 (40 is 1/10 of 400)",
+    guide=_gd(intro="In this problem we find a 4 worth one tenth of the 4 in 32,427.",
+        steps=["The 4 in 32,427 is in the hundreds: 400.", "1/10 of 400 is 40: the tens place.", "Find a 4 in the tens: 19,542. Circle b)."],
+        tools=[PV(32427, ("TTh", "Th", "H", "T", "O")), PV(19542, ("TTh", "Th", "H", "T", "O"))],
+        point="One tenth of a place is the place to its right.",
+        reveals="b). Students who circle d) found the same place, not one tenth.",
+        ell="Read “one tenth of” aloud.", tier2="Read aloud; give a place value chart.",
+        watch="Circling d) 51,409. Note it for tomorrow.")), steps=["Put 5,000 in the place value chart.", "One tenth: move each digit 1 place to the right.", "5 thousands becomes 5 hundreds: 500."])
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

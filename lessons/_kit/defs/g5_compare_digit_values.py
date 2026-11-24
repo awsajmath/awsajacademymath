@@ -214,3 +214,29 @@ finish(L, {
           "Circling 10 times. Note: these students choose by the number of digits.", reveals="Uses the 1/10 direction."),
     ],
 })
+
+# ---------- CCSS test gap (G5 NBT test Q1): choose the NUMBER whose digit is 10 times / 1/10 of a digit in a decimal (branch tgaps) ----------
+from defs._tgaps import exit_swap
+L["youdo"].insert(3, dict(stars=2, prompt="Which number has a 5 worth 10 times the 5 in 345.29? Circle it.",
+    work=choices(["a) 4,645.71", "b) 851.36", "c) 5,102.4", "d) 93.58"]), a="b) 851.36 (the 5 is worth 50; 50 is 10 times 5)",
+    guide=_gd(intro="In this problem we find what the 5 in 345.29 is worth. Then we find a 5 worth 10 times as much.",
+        point="★★ Each place is worth 10 times the place to its right. The 5 in 345.29 is in the ones: 5. "
+              "10 times 5 is 50, so we need a 5 one place to the LEFT, in the tens.",
+        steps=["Find the 5 in 345.29: the ones place. It is worth 5.", "10 times 5 = 50: the tens place.",
+               "Look at the 5 in each choice. Say its place.", "851.36: the 5 is in the tens. Circle b)."],
+        tools=[PV("345.29", ["H", "T", "O", "t", "h"]), PV("851.36", ["H", "T", "O", "t", "h"])],
+        tell="“Find the place of each 5. 10 times is 1 place to the left.”",
+        ell="Frame: “The 5 in ___ is worth ___. 50 is 10 times 5.”",
+        tier2="Write 345.29 and each choice in a place value chart. Line up the decimal points. Color each 5.",
+        watch="Circling a) 4,645.71 (the biggest number). Response: “Compare the 5s, not the numbers. What is that 5 worth?”")))
+exit_swap(L, dict(wide=True, prompt="Which number has an 8 worth 1/10 of the 8 in 157.82? Circle it.",
+    work=choices(["a) 82.4", "b) 3.08", "c) 618.5", "d) 0.8"]), a="b) 3.08 (0.08 is 1/10 of 0.8)",
+    guide=_gd(intro="In this problem we find an 8 worth one tenth of the 8 in 157.82.",
+        steps=["The 8 in 157.82 is in the tenths: 0.8.", "1/10 of 0.8 is 0.08: the hundredths.", "3.08 has an 8 in the hundredths. Circle b)."],
+        tools=[PV("157.82", ["H", "T", "O", "t", "h"])],
+        point="1/10 of a place is the place to its right.",
+        reveals="b). Students who circle d) 0.8 picked the same place, not 1/10.",
+        ell="Read “one tenth of” aloud.", tier2="Read aloud; give a place value chart with decimals.",
+        watch="Circling d) 0.8. Note it for tomorrow.")), tell="“Find the place first. Then 10 times or 1/10.”")
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

@@ -216,3 +216,22 @@ finish(L, {
              tools=[BAR(("mat", 40), ("rug", "?"), 66, "inches")]),
     ],
 })
+
+# ---------- CCSS test gap (G2 MD test Q6): start, change, end on a field; the change is unknown (branch tgaps) ----------
+from defs._tgaps import field_line
+L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter line. He runs to the 54-meter line. Find how far he runs.",
+    svg=field_line(17, 54), work=frame(f"17 + {BOX} = 54") + frame(f"Ali runs {BOX} m"),
+    a="17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m",
+    guide=_gd(intro="In this problem Ali runs on a field. We know where he starts and where he stops. We find how far he runs.",
+        point="★★ How far = the gap between the start and the stop, like the difference between 2 lengths. "
+              "17 + ? = 54, so we can count on from 17 to 54, or subtract 54 − 17. Both find the gap: 37 m.",
+        steps=["Find the start on the field: 17.", "Find the stop: 54.", "Write it as 17 + ? = 54.",
+               "Count on: 17 + 3 = 20, 20 + 30 = 50, 50 + 4 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
+        tools=[NL(17, 54, [3, 30, 4]), {"k": "barmodel", "whole": 54, "parts": [17, "?"]}],
+        tell="“How far is the gap from start to stop. Count on from the start.”",
+        ell="Act it out: walk from one line to another. Frame: “Ali starts at ___. He stops at ___. He runs ___ m.”",
+        tier2="Use a 0 to 60 number line. Put a finger on 17. Jump to 20, then 50, then 54.",
+        watch="Adding 17 + 54 = 71. Response: “Did Ali run past 54? The stop is 54, so the answer is less than 54.”")))
+# Page caps: the field problem takes the place of the paper strip problem (the same "___ longer, find the length" type is in
+# We Do 3, You Do ★★★ 2 and Exit 2), so the Extra Practice sheet stays within 2 pages.
+L["youdo"] = [p for p in L["youdo"] if not p["prompt"].startswith("The paper strip is 25 cm.")]

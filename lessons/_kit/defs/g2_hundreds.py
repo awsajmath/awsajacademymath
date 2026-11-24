@@ -252,3 +252,17 @@ for p, g in zip(L["exit"], [
         watch="Writing 10 hundred. Response: “10 hundreds has a new name.”",
         reveals="Renames 10 hundreds as 1 thousand."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G2 NBT test Q3): loose tens rods, how many groups of 100? (branch tgaps) ----------
+L["youdo"].insert(3, dict(stars=2, prompt="Count the tens. How many groups of 100 can you make?", svg=rods(15, s=9, gap=6),
+    work=eqs("{B} tens", "{B} group of 100 and {B} tens left"), a="15 tens. 1 group of 100 and 5 tens left.",
+    guide=_gd(intro="In this problem there are 15 loose ten rods. We make groups of 100.",
+        point="★★ 10 tens make 1 hundred, because 10 rods of 10 is 100 cubes, the same as 1 flat. "
+              "15 tens is 10 tens and 5 more tens, so we can make 1 group of 100 with 5 tens left.",
+        steps=["Count the rods in 10s: 10, 20 … 150. There are 15 tens.", "Circle 10 rods. That is 1 group of 100.",
+               "Count the rods not circled: 5 tens.", "Write 15, 1 and 5."],
+        tools=[{"k": "bundles", "tens": 15, "ones": 0}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 150}],
+        tell="“Circle 10 rods. 10 tens make 1 hundred.”",
+        ell="Frame: “10 tens make 1 hundred. There are ___ tens left.”",
+        tier2="Use 15 real rods. Lay 10 rods on a hundred flat to see they match. Then count what is left.",
+        watch="Writing 15 groups or 2 groups. Response: “How many tens make 1 hundred? Is 15 enough for 2 hundreds?”")))

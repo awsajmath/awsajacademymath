@@ -164,3 +164,17 @@ finish(L, {
           "Writing 72. Note who multiplies both ways.", reveals="Divides for small to big."),
     ],
 })
+
+# ---------- CCSS test gap (G5 MD test Q2): add 2 lengths in feet, give the total in inches (branch tgaps) ----------
+L["youdo"].insert(6, dict(stars=3, multistep=True, prompt="Ali jumps 6 feet. Omar jumps 5 feet. Find how many inches they jump in all.",
+    work=frame(f'1. 6 feet + 5 feet = {BOX} feet') + frame(f'2. {BOX} feet = {BOX} inches'),
+    a="1. 11 feet 2. 11 × 12 = 132 inches",
+    guide=_gd(intro="In this problem we add 2 jumps in feet. Then we change the total to inches.",
+        point="★★★ Two steps. Add first in the same unit: 6 feet + 5 feet = 11 feet. Then convert big to small: each foot is 12 inches, "
+              "so 11 feet is 11 groups of 12 = 132 inches. (Converting each jump first also works: 72 + 60 = 132.)",
+        steps=["Add the feet: 6 + 5 = 11 feet.", "1 foot = 12 inches.", "11 × 12: 10 × 12 = 120, 1 × 12 = 12.", "120 + 12 = 132. Write 132 inches."],
+        tools=[CV(11, 12, "inches"), MC(12)],
+        tell="“Add the feet first. Then multiply by 12.”",
+        ell="Frame: “They jump ___ feet. ___ feet is ___ inches.”",
+        tier2="Lay 11 foot rulers in a row. Count the inches in 12s.",
+        watch="Writing 11 inches, or 6 × 5. Response: “What unit does the question ask for? Is it feet or inches?”")))

@@ -203,3 +203,48 @@ for p, g in zip(L["exit"], [
     _gd(point="Marks between = intervals − 1.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Writing 5 or 6. Note it for tomorrow.", reveals="Knows how to draw equal intervals."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G3 NF test Q5, Q6): label a NON-unit fraction as a point; which letter shows a fraction (branch tgaps) ----------
+from defs._tgaps import exit_swap
+import svg
+
+
+def _lettered(n, pts, w=520, fs=26):
+    """a 0 to 1 line in n intervals with dots and letters over some markers: pts = {marker index: letter}."""
+    import re
+    s = iline(n, w=w, fs=fs)
+    vw, vh = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', s).groups())
+    inner = s[s.index('>') + 1:s.rindex('</svg>')]
+    add = "".join(f'<circle cx="{30 + k / n * w:.1f}" cy="30" r="8" fill="#e8772e" stroke="#222" stroke-width="1.5"/>'
+                  f'<text x="{30 + k / n * w:.1f}" y="2" font-size="{fs}" font-weight="bold" text-anchor="middle" font-family="Arial">{t}</text>'
+                  for k, t in pts.items())
+    return svg._svg(round(vw), round(vh + 30), f'<g transform="translate(0,30)">{inner}{add}</g>')
+
+
+L["youdo"].insert(3, dict(stars=2, prompt="Split the line into 6 equal parts. Mark 5/6 as point A.", svg=iline(1, w=480, fs=26, blank=True, guides=12),
+    a="5 marks between 0 and 1 at the sixths; point A on the 5th mark (one interval before 1)",
+    guide=_gd(intro="In this problem we split a line into sixths. Then we mark 5/6 with the letter A.",
+        point="★★ 5/6 means 5 intervals of 1/6 from 0. It is a point, not a space: A goes on the 5th mark, one sixth before 1.",
+        steps=["Use every second dot: draw 5 marks. Now there are 6 equal intervals.", "Each interval is 1/6.",
+               "Start at 0. Hop 5 intervals: 1/6, 2/6, 3/6, 4/6, 5/6.", "Put a dot on that mark. Write A above it."],
+        tools=[{"k": "numberline", "from": 0, "to": 1, "step": "1/6", "labels": ["0", "1"]}],
+        tell="“Hop the spaces from 0. Stop on the 5th mark.”",
+        ell="Frame: “A is 5 sixths. I hopped 5 intervals from 0.”",
+        tier2="Fold a paper strip into 6 equal parts. Lay it on the line. Count 5 parts from 0.",
+        watch="Putting A in the middle of the 5th space. Response: “A fraction is a point on a mark. Put A on the mark where the 5th hop lands.”")))
+exit_swap(L, dict(wide=True, prompt="Which letter shows 1/6? Circle it.", svg=_lettered(6, {1: "A", 3: "B", 5: "C"}),
+    work=choices(["A", "B", "C"]), a="A",
+    guide=_gd(intro="In this problem the line is in sixths. We find the letter at 1/6.",
+        steps=["Count the intervals: 6. Each is 1/6.", "Hop 1 interval from 0.", "The letter there is A. Circle A."],
+        tools=[{"k": "numberline", "from": 0, "to": 1, "step": "1/6", "labels": ["0", "1"]}],
+        point="1/6 is 1 interval from 0.",
+        reveals="A. Students who circle C may count back from 1, or read 5/6.",
+        ell="Read the letters aloud.", tier2="Read aloud; let them hop with a finger.",
+        watch="Circling B or C. Note it for tomorrow.")), steps=["5 intervals need 2 end marks: 0 and 1.", "The marks between make the other spaces.", "Marks between = intervals − 1: 5 − 1 = 4."])
+# Page caps: none of these is a multi-step word problem, but the sheet's word-count test gave some of them a grid working
+# area ("How many equal intervals ...? What fraction ...?"). Mark them single-step so the sheet keeps to 5 pages.
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _q in L[_k]:
+        _q.setdefault("multistep", False)
+# The exit holds 1 problem on this sheet: the test item (which letter shows 1/6) goes first; the 7 intervals item follows.
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

@@ -2,9 +2,9 @@
 No White Rose step: written from the standard (strategies based on place value and properties of operations) and
 its Essential Element EE.2.NBT.6 (compose and decompose numbers up to 10 with concrete models). One routine all
 lesson: tens first, then ones, look for a 10 in the ones, then put them together. Base 10 pictures, a tens and ones
-chart, US coins."""
+chart, Qatari dirham coins."""
 import svg
-from lessons import BOX, SBOX, _gd
+from lessons import BOX, SBOX, _gd, coins_svg
 from defs._g2_w09 import plus, digit_chart, coins, frame, eqn, vis
 
 b10 = lambda n, s=11: svg.base10(n // 10, n % 10, s=s)
@@ -62,9 +62,9 @@ L = dict(
              work=eqn("Ones: 5 + 3 + 2 + 8 = {B}") + eqn("Tens: 2 + 1 + 3 + 1 = {B} tens"),
              a="Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88",
              notes="MODEL then share: 'Line up tens under tens, ones under ones.' Ones: 8 + 2 = 10, + 5 + 3 = 18. Write 8 ones and move 1 ten to the tens. Tens: 2 + 1 + 3 + 1 + 1 = 8 tens. Answer 88. Check with base 10."),
-        dict(prompt="How much money? 25¢ + 10¢ + 25¢ + 25¢", svg=coins([25, 10, 25, 25], per_row=4),
-             work=TO() + TOT(), a="Tens 20 + 10 + 20 + 20 = 70. Ones 5 + 5 + 5 = 15. 85¢",
-             notes="SAY: 'Ones first this time: 5 + 5 = 10, + 5 = 15.' Tens: 70. '70¢ + 15¢ = 85¢.' Show it with real coins."),
+        dict(prompt="How much money? 25 dh + 10 dh + 25 dh + 25 dh", svg=coins_svg([25, 10, 25, 25], grade="Grade 2"),
+             work=TO() + TOT(), a="Tens 20 + 10 + 20 + 20 = 70. Ones 5 + 5 + 5 = 15. 85 dirhams",
+             notes="SAY: 'Ones first this time: 5 + 5 = 10, + 5 = 15.' Tens: 70. '70 + 15 = 85 dirhams.' Show it with coins: 25 dh, 10 dh, 25 dh, 25 dh."),
     ],
     youdo=[
         dict(stars=1, prompt="12 + 23 + 31", svg=plus(b10(12), b10(23), b10(31)),
@@ -77,8 +77,8 @@ L = dict(
              work=TO() + TOT(), a="Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55"),
         dict(stars=2, prompt="13 + 24 + 16 + 21 in the chart.", svg=digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)], sign=["+", "+", "+", "="]),
              work="", a="Ones 3 + 4 + 6 + 1 = 14: write 4, carry 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7. 74"),
-        dict(stars=2, prompt="Toys cost 15¢, 22¢, 18¢ and 25¢. How much altogether?", svg="",
-             work=TO() + TOT() + frame(f'{BOX}¢'), a="Tens 60. Ones 5 + 2 + 8 + 5 = 20. 80¢"),
+        dict(stars=2, prompt="Toys cost 15 dh, 22 dh, 18 dh and 25 dh. How much altogether?", svg="",
+             work=TO() + TOT() + frame(f'{BOX} dirhams'), a="Tens 60. Ones 5 + 2 + 8 + 5 = 20. 80 dirhams"),
         dict(stars=3, prompt="28 + 19 + 12 + 31", svg="",
              work=TO() + TOT(), a="Tens 20 + 10 + 10 + 30 = 70. Ones 8 + 9 + 2 + 1 = 20. 90"),
         dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is Ray right? Find the mistake.", svg="",
@@ -166,9 +166,9 @@ for p, g in zip(L["wedo"], [
         steps="1. Add the ones. 2. Write the ones; move the ten. 3. Add the tens with the new ten.",
         watch="Writing 718. Response: “18 ones is 1 ten and 8 ones.”"),
     _gd(point="Add money: tens and ones.", say="“Ones first: 5 + 5 + 5.”",
-        ell="Pre-teach quarter 25¢, dime 10¢, nickel 5¢.",
+        ell="Pre-teach the coins: 25 dh, 10 dh. Say “dirhams”. Frame: “It is ___ dirhams.”",
         tier2="Real coins.",
-        watch="Counting coins (4) not cents. Response: “Add the cents.”"),
+        watch="Counting coins (4) not dirhams. Response: “Add the dirhams on each coin.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Three numbers: tens, ones, together.",
@@ -202,11 +202,11 @@ for p, g in zip(L["youdo"], [
         tier2="Base 10 beside the chart.",
         watch="Writing 614. Response: “14 ones is 1 ten and 4 ones.”"),
     _gd(point="Add four prices.",
-        steps="1. Tens: 10 + 20 + 10 + 20 = 60. 2. Ones: 5 + 2 + 8 + 5 = 20. 3. Together: 80¢.",
+        steps="1. Tens: 10 + 20 + 10 + 20 = 60. 2. Ones: 5 + 2 + 8 + 5 = 20. 3. Together: 80 dirhams.",
         tell="“8 and 2 make 10. 5 and 5 make 10.”",
-        ell="Teach “cost”. Frame: “Altogether it costs ___¢.”",
+        ell="Teach “cost”. Frame: “Altogether it costs ___ dirhams.”",
         tier2="Real coins or base 10.",
-        watch="Writing 60¢ (ones lost). Response: “The ones made 20: 2 more tens.”"),
+        watch="Writing 60 dirhams (ones lost). Response: “The ones made 20: 2 more tens.”"),
     _gd(point="Ones make 20: two new tens.",
         steps="1. Tens: 70. 2. Ones: 8 + 2 = 10, 9 + 1 = 10. 3. 70 + 20.",
         tell="“Find two 10s in the ones.”",
