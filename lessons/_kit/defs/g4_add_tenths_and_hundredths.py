@@ -43,7 +43,7 @@ L = dict(
              a="12", slide="Find 2/5 of 30.", strand="Fractions", when="last month"),
     ],
     prereq=[
-        dict(q=f'Write as a fraction.<div class="vis">{xeq(["23 hundredths =", (None, 100)], fs=34)}</div>', a="23/100", slide="Write 23 hundredths as a fraction."),
+        dict(q=f'Write 23 hundredths as a fraction.<div class="vis">{xeq([(None, 100)], fs=44)}</div>', a="23/100", slide="Write 23 hundredths as a fraction."),
         dict(q=f'Complete.<div class="vis">{xeq([(1, 10), "=", (None, 100)], fs=40)}</div>', a="10/100", slide="1/10 = ___/100"),
         dict(q=f'Find the sum.<div class="vis">{xeq([(3, 10), "+", (4, 10), "=", (None, 10)], fs=40)}</div>', a="7/10", slide="3/10 + 4/10 = ___/10"),
     ],
