@@ -360,12 +360,10 @@
   "checked": "2026-11-24 23:35"
  },
  "G1_Compose_and_recompose_shapes": {
-  "hash": "d8d5033d939b5ba2eb67936d4f3825502571a04d696ed1ee656a20a6874f1a99",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 4.8 mm tall beside 18.0 mm boxes (ratio 0.27, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 21:00"
+  "hash": "5e160fc85094b763180edee3a872ab1774e5ac0e7313d581ae8cb79da0797cf8",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:46"
  },
  "G1_Recognise_the_equivalence_of_a_half_and_two_quarters": {
   "hash": "7ea5a8e98487fc63b8ad459ed80d043ee1af483ec4efb3601b9bf1b16250264a",
