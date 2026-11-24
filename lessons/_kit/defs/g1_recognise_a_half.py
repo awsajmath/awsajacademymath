@@ -1,0 +1,191 @@
+"""Grade 1 · Recognise a half.
+Sources: WRM Y2 Summer Block 1 (Fractions) Step 3 teaching slides (1 out of 2 equal parts is one half; write 1 over 2;
+is it a half?; which part is shaded does not matter; draw the missing half), worksheet, answers, true or false, TA
+pre-teach and its Guide D teaching guide (Curriculum Hub). Only halves: no quarters taught. CCSS test format added:
+"How much is shaded? Circle it." with word choices (one quarter, two quarters, one half, one whole). Fractions are
+always stacked (1 over 2). Pictures are our own: shapes split into 2 equal or unequal parts, squared paper to finish a
+half, plates of cubes. Year build yb33."""
+import svg
+from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, choices, wq, Wm, calc, W,
+                        plates, rect_parts, square_grid, circle_parts, kite2, blank, labeled, nl100)
+from defs.k_find_a_half_of_an_object_or_a_shape import other, HOUSE_H, TRI_H
+from defs._yb33 import xeq, gurl
+
+YN = choices(["Yes", "No"])
+TF = choices(["True", "False"])
+FR = vis(xeq([(None, None)], fs=46))          # a stacked fraction to write: box over a bar over box
+SHP = lambda name: {"k": "shapes2d", "shape": name, "show": ["symmetry"]}
+FB = {"k": "fractionbar", "den": 2, "shaded": 1}
+
+WARM4 = [
+    calc("14 − 6 =", "8", "Subtraction", "fluency"),
+    Wm(wq("How many equal parts?", square_grid(1, 3, s=120), "{B}"), "3", "How many equal parts?", "Equal parts", "last week"),
+    Wm(wq("Circle the greater number.", None, None) + choices(["43", "34"]), "43", "Circle the greater number: 43 or 34.", "Compare", "last month"),
+    Wm(wq("What number is the arrow on?", nl100(70), "{B}"), "70", "What number is the arrow on?", "Number line", "last term"),
+]
+
+L = dict(
+    id="G1_Recognise_a_half", warm_h=30, check_h=46,
+    tools=["shapes2d", "fractionbar", "counters", "grid"],
+    grade="Grade 1",
+    title="Recognise a half",
+    ican="I can find and write one half: 1 of 2 equal parts.",
+    ccss="1.G.A.3",
+    wrm="WRM Year 2 · Summer Block 1 · Step 3",
+    prereq=[
+        dict(q=wq("Are the 2 parts equal?", rect_parts([1, 1], w=170, h=90), None) + choices(["equal", "unequal"]), a="equal", slide="Are the 2 parts equal?"),
+        dict(q=wq("How many equal parts?", circle_parts([180, 180], r=55), "{B}"), a="2", slide="How many equal parts?"),
+        dict(q=wq("Share 10 cubes onto 2 plates. How many on each?", W(plates([0, 0], per=3, s=52)), "{B}"), a="5", slide="Share 10 cubes onto 2 plates."),
+    ],
+    intro=dict(
+        vocab=[("half", "1 of 2 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of the shape")],
+        svg=svg.side_by_side(circle_parts([180, 180], shaded=(0,), r=90), xeq([(1, 2)], fs=60), gap=60),
+        rule="A half is 1 of 2 equal parts. We write 1 over 2: the 2 is the equal parts, the 1 is the part shaded.",
+        stem="1 out of 2 equal parts is one half.",
+    ),
+    ido=[
+        dict(prompt="Is one half shaded? Circle yes or no.", svg=circle_parts([180, 180], shaded=(0,), r=80), work=YN, a="Yes. 1 of 2 equal parts.",
+             notes="2 parts. Fold: they match, so they are equal. 1 is shaded: one half."),
+        dict(prompt="Write the fraction that is shaded.", svg=rect_parts([1, 1], shaded=(1,), w=220, h=110), work=FR, a="1/2",
+             notes="The bottom number is the equal parts: 2. The top number is the parts shaded: 1."),
+        dict(prompt="Is one half shaded? Circle yes or no.", svg=rect_parts([1, 2], shaded=(0,), w=220, h=110), work=YN, a="No. The 2 parts are not equal.",
+             notes="2 parts, but fold it: they do not match. Unequal parts are not halves."),
+    ],
+    wedo=[
+        dict(prompt="Circle all the shapes that show one half.", svg=labeled([rect_parts([1, 1], shaded=(0,), w=120, h=80),
+             rect_parts([1, 1], shaded=(1,), w=120, h=80, vertical=False), circle_parts([120, 120, 120], shaded=(0,), r=45)]), a="A and B",
+             notes="A and B: 2 equal parts, 1 shaded. Which part is shaded does not matter. C has 3 parts: not a half."),
+        dict(prompt="Color one half of the square.", svg=W(rect_parts([1, 1], w=150, h=150)), a="color 1 of the 2 parts",
+             notes="2 equal parts. Color 1 of them. Say: “1 out of 2 equal parts is one half.”"),
+        dict(prompt="Draw the other half of the house.", svg=other(HOUSE_H, 8, 7, 4), a="a matching half on the right of the red line",
+             notes="The red line is the fold. Count squares from the line: the other half is the same on the other side."),
+        dict(prompt="Tiny says: “I shaded the bigger half.” Circle True or False.", svg=rect_parts([3, 2], shaded=(0,), w=220, h=100),
+             work=TF, a="False. Halves are equal. There is no bigger half."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Is one half shaded? Circle yes or no.", svg=kite2(shaded=(0,), w=120, h=170), work=YN, a="Yes"),
+        dict(stars=1, prompt="Color one half of the circle.", svg=W(circle_parts([180, 180], r=75)), a="color 1 of the 2 parts"),
+        dict(stars=1, prompt="Write the fraction that is shaded.", svg=rect_parts([1, 1], shaded=(0,), w=200, h=100, vertical=False), work=FR, a="1/2"),
+        dict(stars=2, prompt="How much is shaded? Circle it.", svg=circle_parts([180, 180], shaded=(1,), r=70),
+             work=choices(["one quarter", "two quarters", "one half", "one whole"]), a="one half"),
+        dict(stars=2, prompt="Is one half shaded? Circle yes or no.", svg=circle_parts([120, 120, 120], shaded=(0,), r=95), work=YN,
+             a="No. There are 3 parts, not 2 equal parts."),
+        dict(stars=2, prompt="Draw 1 line. Split the rectangle in half.", svg=blank("rect", s=100), a="1 line through the middle"),
+        dict(stars=3, prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right of the red line"),
+        dict(stars=3, prompt="There are 8 cubes. Share them onto 2 plates. How many is one half?", svg=W(plates([0, 0], per=3, s=52)), work=fr("One half of 8 is {B}."),
+             a="4"),
+    ],
+    exit=[
+        dict(prompt="Split the square in half. Shade 1 part. Write the fraction.", svg=blank("square", s=90), work=FR, wide=True, a="1/2"),
+        dict(prompt="Is one half shaded? Explain.", svg=rect_parts([1, 3], shaded=(0,), w=200, h=100), work=YN + fr("The parts are {B}."),
+             a="No. The parts are not equal (unequal)."),
+    ],
+)
+
+L["student_intro"] = "In this lesson we will find one half: 1 of 2 equal parts. We write it 1 over 2."
+finish_warm(L, WARM4, "Give counters for box 1, a paper strip to fold for box 2 and a hundred square for boxes 3 and 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 3 · Recognise a half"
+L["guide_url"] = gurl("G1", 8, 3)
+L["guide"] = guide(
+    one="One half is 1 of 2 equal parts of a whole, written 1 over 2 (the 2 is the equal parts, the 1 is the part shaded): “1 out of 2 equal parts is one half.”",
+    dnm="the 2 parts must be equal. There is no “bigger half”. Which part is shaded does not matter. 3 parts is never halves.",
+    model="Whole shape, fold into 2 equal parts, shade 1, write 1 over 2 (the bar means the whole is split).",
+    avoid="Quarters and thirds as teaching (only in the test-format choices). The words numerator and denominator in every answer.",
+    strands=["subtraction facts (fluency)", "equal parts (last week)", "compare (last month)", "number line (last term)"],
+    checks=["Equal or unequal: 2 equal parts.", "How many equal parts: 2.", "Share 10 cubes onto 2 plates: 5."],
+    gate="if students judge halves by looks or accept unequal parts, stop. Re-teach equal parts with the fold test before writing 1 over 2.",
+    vocab=[("half", "1 of 2 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of the shape")],
+    words=["“Are the 2 parts equal? How do you know?”", "“How many equal parts? How many shaded?”", "“1 out of 2 equal parts is one half.”",
+           "“Does it matter which part is shaded?”"],
+    routine="Fold, check equal, shade 1, say the stem, write 1 over 2. Choral, partner, alone.",
+    route=["A circle in 2 equal parts, 1 shaded: one half.", "Write 1 over 2: 2 equal parts, 1 shaded.", "2 unequal parts: not a half."],
+    ido_watch=["<b>Calling unequal parts a half</b>: “Fold it. Do the parts match?”", "<b>Writing 2 over 1</b>: “The bottom says how many equal parts.”"],
+    talk="Partner A says “equal” or “unequal”; partner B says “half” or “not a half” and why. Stem: “1 out of 2 equal parts is one half.”",
+    wedo_watch=["<b>Agreeing with Tiny</b>: “Can a half be bigger? Fold it.”", "<b>Circling C</b>: “How many parts? Are halves 3 parts?”"],
+    stuck="Forced choice: “Are the parts equal: yes or no?” Then: “How many parts are shaded?”",
+    indep="Check every student's first ★ problem within 2 minutes. Paper shapes to fold, a ruler and cubes ready.",
+    skip="Protect: is it a half? and write 1 over 2. Leave the triangle and the cubes (★★★) for later.",
+    exits=["Split a square, shade 1 part, write 1 over 2. Shows: makes and writes a half.",
+           "2 unequal parts: not a half, because the parts are not equal. Shows: judges by equal parts and explains."],
+    show="Show a rectangle in 2 unequal parts: “Is one half shaded? How do you know?” (No: the parts are not equal.)",
+    stems="“1 out of 2 equal parts is one half.” · “It is not a half because the parts are not equal.”",
+    support="Paper shapes to fold, colored pencils, a ruler, cubes and 2 plates.",
+)
+L["learn_guide"] = gd(intro="In this lesson we will find one half: 1 of 2 equal parts. We write it 1 over 2.",
+    point="A half is 1 of 2 EQUAL parts: fold the circle and the 2 parts match. The 2 in 1 over 2 says the whole is split into 2 equal parts; the 1 says 1 part is shaded.",
+    ell="Pre-teach half, equal parts, whole. Fold a paper circle as you say “2 equal parts”. Point to the 2, then to the 1.",
+    student="“1 out of 2 equal parts is one half.” Choral, partner, alone.",
+    tier2="Fold a paper circle, open it, shade 1 part; cut along the fold and stack the parts: they match.",
+    watch="Students who say “the bigger half”. Response: “Halves are equal. Fold and check.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we check if the 2 parts are equal.", "Equal parts are the same size: fold and they match.",
+          ["Look at the 2 parts.", "Fold in your head: do they match?", "Circle equal."], "Frame: “The parts are equal.”", "Fold a paper rectangle.",
+          "Circling unequal. Response: “Is one part bigger?”", tools=[SHP("rectangle")]),
+        N("In this problem we count the equal parts.", "The circle is split into 2 equal parts.", ["Touch each part.", "Count: 2.", "Write 2."],
+          "Frame: “There are 2 equal parts.”", "Fold a paper circle.", "Writing 1. Response: “Count all the parts.”", tools=[SHP("circle")]),
+        N("In this problem we share 10 cubes onto 2 plates.", "Sharing equally: 1 for this plate, 1 for that plate. Each gets 5.",
+          ["Draw 1 cube on each plate.", "Keep going to 10.", "Count 1 plate: 5."], "Frame: “Each plate has 5.”", "Real cubes and 2 plates.",
+          "Unequal plates. Response: “Do both plates have the same?”", tools=[{"k": "counters", "n": 10, "rows": 5}],
+          stuck="Gate: if equal parts is shaky, run the TA pre-teach (share 10 cubes onto 2 plates) first."),
+    ],
+    "ido": [
+        N("In this problem we check if one half is shaded.", "2 equal parts and 1 shaded: one half.", ["Count the parts: 2.", "Are they equal? Yes.", "1 shaded: circle Yes."],
+          "Frame: “1 out of 2 equal parts is one half.”", "Fold a paper circle.", "Saying no because the line goes up and down. Response: “Are the parts equal?”",
+          tools=[SHP("circle"), FB], say="“2 equal parts. 1 is shaded. One half.”"),
+        N("In this problem we write the fraction.", "Write 1 over 2: the bottom is the equal parts (2), the top is the parts shaded (1).",
+          ["Count the equal parts: 2. Write 2 at the bottom.", "Count the shaded parts: 1. Write 1 on top."], "Frame: “2 equal parts. 1 shaded. 1 over 2.”",
+          "Point to the bar: it means split.", "Writing 2 over 1. Response: “Which number is the equal parts?”", tools=[FB], say="“The bottom number is how many equal parts.”"),
+        N("In this problem we check unequal parts.", "2 parts that are not equal are not halves.", ["Count the parts: 2.", "Are they equal? No.", "Circle No."],
+          "Frame: “It is not a half because the parts are not equal.”", "Cut and stack the 2 paper parts.", "Saying yes because there are 2 parts. Response: “Fold it. Do they match?”",
+          tools=[SHP("rectangle")], say="“2 parts, but not equal. Not a half.”"),
+    ],
+    "wedo": [
+        N("In this problem we circle all the halves.", "A and B have 2 equal parts with 1 shaded, either part. C has 3 parts.",
+          ["A: 2 equal parts, 1 shaded: yes.", "B: 2 equal parts, 1 shaded: yes.", "C: 3 parts: no.", "Circle A and B."], "Frame: “___ shows one half because ___.”",
+          "Paper copies to fold.", "Circling only A. Response: “Does it matter which part is shaded?”", tools=[SHP("rectangle")]),
+        N("In this problem we color one half.", "Color 1 of the 2 equal parts.", ["Count the parts: 2.", "Color 1."], "Frame: “I color 1 of the 2 equal parts.”",
+          "Fold a paper square.", "Coloring both. Response: “A half is 1 part.”", tools=[SHP("square")]),
+        N("In this problem we draw the other half.", "The red line is the fold: the other half is the same, flipped.",
+          ["Find the red line.", "Count squares from the line to each corner.", "Draw the same on the other side."], "Frame: “The other half is the same.”",
+          "A mirror on the red line.", "A different shape. Response: “Count the squares from the line.”", tools=[{"k": "grid"}]),
+        N("In this problem Tiny says “the bigger half”.", "Halves are always equal. Unequal parts are not halves.", ["Look at the 2 parts.", "One is bigger.", "Circle False."],
+          "Thumbs down for false. Frame: “Halves are equal.”", "Fold the paper copy.", "Agreeing with Tiny. Response: “Can one half be bigger?”", tools=[SHP("rectangle")]),
+    ],
+    "youdo": [
+        N("In this problem we check the kite.", "The line splits the kite into 2 equal parts; 1 is shaded.", ["1. Count the parts: 2.", "2. Equal? Yes.", "3. Circle Yes."],
+          "Frame: “1 out of 2 equal parts is one half.”", "Fold a paper kite.", "Saying no (it looks different). Response: “Fold it.”", tell="“Check: are the parts equal?”",
+          tools=[SHP("kite")]),
+        N("In this problem we color one half of the circle.", "Color 1 of the 2 equal parts.", ["1. Count 2 equal parts.", "2. Color 1."],
+          "Frame: “I color 1 part.”", "Fold a paper circle.", "Coloring both. Response: “Just 1 part.”", tell="“Color just 1 part.”", tools=[SHP("circle")]),
+        N("In this problem we write the fraction.", "2 equal parts, 1 shaded: 1 over 2.", ["1. Count the equal parts: 2 at the bottom.", "2. Count the shaded: 1 on top."],
+          "Frame: “1 over 2.”", "Point to each part as you count.", "Writing 2 over 1. Response: “The bottom is the equal parts.”", tell="“Bottom: equal parts. Top: shaded.”",
+          tools=[FB]),
+        N("In this problem we circle how much is shaded.", "★★ 2 equal parts, 1 shaded: one half. This is the test format with words.",
+          ["1. Count the equal parts: 2.", "2. Count the shaded: 1.", "3. Circle one half."], "Read each choice aloud and point.", "Forced choice: “one half or one whole?”",
+          "Circling one whole. Response: “Is all of it shaded?”", tell="“Read every choice.”", tools=[SHP("circle"), FB]),
+        N("In this problem we check 3 parts.", "★★ 3 parts is not halves: a half is 1 of 2 equal parts.", ["1. Count the parts: 3.", "2. Halves need 2.", "3. Circle No."],
+          "Frame: “It is not a half because there are 3 parts.”", "Fold a paper circle in half: 2 parts.", "Circling Yes. Response: “How many parts for halves?”",
+          tell="“Count the parts first.”", tools=[SHP("circle")]),
+        N("In this problem we split a rectangle in half.", "★★ 1 line through the middle makes 2 equal parts.", ["1. Find the middle.", "2. Draw 1 line.", "3. Check: equal?"],
+          "Frame: “2 equal parts.”", "Fold a paper rectangle; draw on the fold.", "A line off the middle. Response: “Fold to check.”", tell="“Use a ruler. Go through the middle.”",
+          tools=[SHP("rectangle")]),
+        N("In this problem we draw the other half of the triangle.", "★★★ The other half matches the first, on the other side of the red line.",
+          ["1. Find the red line.", "2. Count squares to the corner.", "3. Draw the same on the right."], "Frame: “The halves match.”", "A mirror on the line.",
+          "A slanted side on the wrong side. Response: “Count the squares.”", tell="“Count squares from the red line.”", tools=[{"k": "grid"}],
+          reveals="Makes a half. Skip if overloaded."),
+        N("In this problem we find one half of 8 cubes.", "★★★ Share 8 onto 2 plates equally: 4 each, so one half of 8 is 4.",
+          ["1. Draw 1 cube on each plate.", "2. Keep going to 8.", "3. Count 1 plate: 4."], "Frame: “One half of 8 is 4.”", "8 real cubes and 2 plates.",
+          "Writing 8. Response: “How many on 1 plate?”", tell="“Share 1 at a time.”", tools=[{"k": "counters", "n": 8, "rows": 4}],
+          reveals="Half of a set. Skip if overloaded."),
+    ],
+    "exit": [
+        N("In this problem we make and write a half.", "2 equal parts, shade 1, write 1 over 2.", ["Draw 1 line through the middle.", "Shade 1 part.", "Write 1 over 2."],
+          "Read it aloud.", "Read aloud; allow a paper square.", "2 over 1 or unequal parts. Note it for tomorrow.", tools=[SHP("square"), FB], reveals="Makes and writes a half."),
+        N("In this problem we check and explain.", "The parts are not equal, so it is not a half.", ["Look at the parts.", "Not equal: circle No.", "Write: not equal."],
+          "Read it aloud. Frame: “The parts are ___.”", "Read aloud.", "Circling Yes. Note it for tomorrow.", tools=[SHP("rectangle")],
+          reveals="Judges by equal parts and explains (test format: explain)."),
+    ],
+})
