@@ -423,6 +423,9 @@
     }
     // key teacher wording (anything in curly quotes) stands out in bold
     html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
+    // colour coding: misconceptions (Watch for) in red; ELL and Tier 2 / SPED access in orange
+    html = html.replace(/<h4>(Watch for[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="cw">$1</h4>$2<$3 class="cw">')
+               .replace(/<h4>((?:ELL|Tier 2|SPED)[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="ca">$1</h4>$2<$3 class="ca">');
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;

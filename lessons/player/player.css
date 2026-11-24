@@ -181,3 +181,6 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 /* sheet view: the problem the guide is talking about */
 .sfocus{position:absolute;border:3px solid #1F5FA8;border-radius:10px;background:rgba(31,95,168,.06);pointer-events:none;box-sizing:border-box;margin:-4px;padding:4px;box-shadow:0 0 0 4px rgba(31,95,168,.15)}
 #guide .gb b.kw{color:#0d3b78;font-weight:700}
+#guide .gb .cw{color:#c62828}#guide .gb h4.cw{color:#c62828}
+#guide .gb .ca{color:#c45a00}#guide .gb h4.ca{color:#c45a00}
+#guide .gb .cw b.kw,#guide .gb .ca b.kw{color:inherit}
