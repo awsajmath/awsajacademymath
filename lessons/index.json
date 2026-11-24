@@ -41,6 +41,16 @@
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
   {
+   "id": "G3_Number_line_to_1000",
+   "grade": "G3",
+   "title": "Number line to 1,000",
+   "path": "lessons/g3-number-line-to-1000/",
+   "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
+   "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
    "id": "G3_Partition_numbers_to_1000",
    "grade": "G3",
    "title": "Partition numbers to 1,000",
@@ -49,6 +59,26 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
+   "id": "G3_Represent_numbers_to_10000",
+   "grade": "G3",
+   "title": "Represent numbers to 10,000",
+   "path": "lessons/g3-represent-numbers-to-10000/",
+   "sheet": "lessons/g3-represent-numbers-to-10000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
+   "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G3_Thousands",
+   "grade": "G3",
+   "title": "Thousands",
+   "path": "lessons/g3-thousands/",
+   "sheet": "lessons/g3-thousands/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 4",
+   "ccss": "4.NBT.A.1, 4.NBT.A.2"
   },
   {
    "id": "G4_Convert_improper_fractions_to_mixed_numbers",
