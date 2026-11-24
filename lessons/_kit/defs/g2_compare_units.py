@@ -1,4 +1,4 @@
-"""G2 · Compare units: inches, feet, yards and centimetres. Custom CCSS lesson #15 (2.MD.A.2, 2.MD.A.3).
+"""G2 · Compare units: inches, feet, yards and centimeters. Custom CCSS lesson #15 (2.MD.A.2, 2.MD.A.3).
 No White Rose step. Sources: the CCSS standards (measure one object twice with two units and say how the two numbers
 relate to the size of the unit; estimate in inches, feet, centimeters, meters), the EE M.EE.2.MD.3 for 2.MD.A.3
 ("Order objects by length using non-standard units."; the site data has no EE for 2.MD.A.2), MW4K "Length · 02
@@ -14,7 +14,8 @@ L = dict(
     id="G2_Compare_units_inches_feet_yards_cm", warm_h=30, check_h=46,
     tools=["numberline", "cube", "grid", "counters"],
     grade="Grade 2",
-    title="Compare units: inches, feet, yards and centimetres",
+    title="Compare units: inches, feet, yards and centimeters",
+    slug="g2-compare-units-inches-feet-yards-and-centimetres",  # keeps the live URL after the US-spelling title change
     ican="I can measure one object in two units and compare the numbers.",
     ccss="2.MD.A.2, 2.MD.A.3",
     wrm="Custom CCSS lesson · #15",
