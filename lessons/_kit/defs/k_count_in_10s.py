@@ -4,7 +4,7 @@ answers, true or false, and its Guide D teaching guide (Curriculum Hub). Picture
 full ten frames, trays of 10, rows of 10 bread rolls, bags of 10 and big 10s number tracks."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
-from lessons import SBOX, choices, yes_no, _gd
+from lessons import SBOX, BOX, choices, yes_no, _gd
 from defs._k_w09 import tfn, trk, trays, beads, hwin, fr, frs, TF
 from defs._g1_w10 import rows10, packs10
 
@@ -170,3 +170,61 @@ for p, g in zip(L["exit"], [
         ell="Read aloud. Teach “will Sam say” as “does Sam say”.", tier2="Read aloud; let them fill the track first.",
         watch="Saying no because 26 is not a ten. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, test formats) ----------
+from defs._yb22 import add_intros, add_tools, big_boxes, warm_text, warm_guide
+from defs._w07_k import objs, two_groups
+
+L["student_intro"] = "In this lesson we will count in 10s to 50 and back."
+L["warm4"] = [
+    dict(q=f'How many stars?<div class="vis">{objs("star", 7, per=4, s=40)}</div><p class="big">{SBOX}</p>', a="7", slide="How many stars?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the <b>circle</b>.<div class="vis">{wshapes("square", "tri", "circle")}</div>', a="the circle (3rd shape)", slide="Circle the circle.", strand="Shape", when="last term", calc=False),
+    dict(q=f'What comes next?<div class="vis">{trk([36, 37, 38, None], cell=50, h=48, fs=24)}</div>', a="39", slide="36, 37, 38, ___", strand="Count to 50", when="last week", calc=False),
+    dict(q=f'Circle the group with <b>more</b>.<div class="vis">{two_groups("apple", 6, 9, s=30)}</div>', a="the 2nd group (9 apples)", slide="Which group has more apples?", strand="Compare", when="last month", calc=False),
+]
+warm_text(L, "count objects (fluency), shape (last term), count to 50 (last week), compare groups (last month)")
+L["warm_guide"] = warm_guide("Touch and count each star once; trace each shape with a finger; count on from 36 on the hundred square; count both groups.")
+# test format (K.CC.A.1): 3-option choice "What comes next when we count in 10s?"
+L["youdo"][5] = dict(stars=2, prompt="Count in 10s. What comes next? Circle.", svg=trk([10, 20, 30, None], cell=66, h=58, fs=28),
+                     work=choices([31, 40, 50]), a="40",
+                     guide=_gd(point="★★ Each step in 10s adds one whole ten: 30, then 40.",
+                               steps="1. Say the track: 10, 20, 30. 2. One more ten. 3. Circle 40.",
+                               tell="“Counting in 10s, the last digit stays 0.”",
+                               ell="Read the 3 choices aloud. Frame: “After 30 comes ___.”",
+                               tier2="Add a full ten frame for each number on the track; count the frames in 10s.",
+                               watch="Circling 31 (counted on 1). Response: “Are we counting in 1s or in 10s? Add a whole ten.”"))
+add_intros(L,
+    prereq=["In this problem we count a full ten frame.", "In this problem we find fifty.", "In this problem we count in 10s."],
+    ido=["In this problem we count the bead string in 10s.", "In this problem we count full ten frames.", "In this problem we count rows of 10."],
+    wedo=["In this problem we count in 10s on a track.", "In this problem we count back in 10s.",
+          "In this problem we circle the numbers Tiny says.", "In this problem we count in 10s on the hundred square."],
+    youdo=["In this problem we count trays of 10 muffins.", "In this problem we count groups of 10 apples.", "In this problem we count full ten frames.",
+           "In this problem we count in 10s on a track.", "In this problem we count back in 10s.", "In this problem we choose what comes next.",
+           "In this problem we check if Tom has enough balloons.", "In this problem we check Tiny's idea."],
+    exit=["In this problem we count back in 10s.", "In this problem we count in 10s from 6."])
+TF = lambda n: {"k": "tenframe", "count": 10, "frames": n}
+HS = lambda sh: {"k": "hundred", "window": [1, 50], "shade": sh}
+NT = lambda a, b, hide=(): {"k": "numbertrack", "from": a, "to": b, "hide": list(hide)}
+add_tools(L, "prereq", [[{"k": "tenframe", "count": 10}], [HS([15, 50])], [HS([10, 20, 30, 40])]])
+add_tools(L, "ido", [[{"k": "rekenrek", "beads": 100, "show": 50}], [{"k": "counters", "n": 40, "rows": 10}], [{"k": "counters", "n": 30, "rows": 10}]])
+add_tools(L, "wedo", [[HS([0, 10, 20, 30, 40, 50][1:])], [HS([10, 20, 30, 40])], [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40, 50])]])
+add_tools(L, "youdo", [[{"k": "counters", "n": 30, "rows": 10}], [{"k": "counters", "n": 20, "rows": 10}], [{"k": "counters", "n": 20, "rows": 10}],
+                       [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40, 50])], [HS([10, 20, 30, 40])], [{"k": "bundles", "tens": 5, "ones": 0}],
+                       [{"k": "counters", "n": 30, "rows": 10}]])
+add_tools(L, "exit", [[HS([10, 20, 30, 40, 50])], [HS([6, 16, 26, 36, 46])]])
+big_boxes(L)
+# layout: short frames (big digits beside the boxes), smaller pictures in the check row
+G2 = frs("{B} groups of 10", "{B} altogether")
+L["ido"][2]["work"] = G2
+L["youdo"][0]["work"] = frs("{B} trays of 10", "{B} muffins")
+L["youdo"][1]["work"] = G2
+L["prereq"][0]["q"] = f'How many?<div class="vis">{tfn(10, cell=22)}</div><p class="big">{BOX}</p>'
+L["prereq"][2]["q"] = f'Count in 10s.<div class="vis">{trk([10, 20, 30, None], cell=36, h=44, fs=20)}</div>'
+big_boxes(L)
+L["prereq"][0].update(q=f'A full ten frame has how many? Circle.{choices([5, 10])}', slide="A full ten frame has how many? 5 or 10?")
+L["prereq"][2].update(q=f'10, 20, 30, ? Circle.{choices([31, 40])}', a="40", slide="10, 20, 30, ___ : 31 or 40?")
+L["ido"].pop(2)  # groups of 10 objects are practised in You Do 1 and 2; K cap 4 pages
+L["wedo"].pop(3)  # counting in 10s on the hundred square stays as a tool (Tools row); K cap 4 pages
+L["ido"][0]["wide"] = False; L["ido"][1]["wide"] = False
+L["ido"].pop(1)  # full ten frames are practised in You Do 3; K cap 4 pages
