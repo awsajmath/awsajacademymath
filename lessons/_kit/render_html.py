@@ -1,5 +1,5 @@
 """Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
-Same slides as the pptx, plus built-in writing, highlighting and maths tools."""
+Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
@@ -67,8 +67,12 @@ def slide(sec, inner, notes="", answer=""):
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
-def build(L):
+def build(L, youdo=None, extra=None):
+    """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
+    Extra Practice sheet. Those get an "Extra Practice" section at the end, after the exit ticket, one slide each."""
     T = L["title"]; S = []
+    yk = list(range(len(L["youdo"]))) if youdo is None else list(youdo)
+    ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
                    f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
@@ -122,20 +126,25 @@ def build(L):
                      p.get("notes", ""), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(L["youdo"]))
+    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(ys))
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
-                   for i, p in enumerate(L["youdo"]))
+                   for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
                    "Check every student's first ★ problem within 2 minutes."))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(L["youdo"]))
-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a coloured pen."))
+    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
+    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a colored pen."))
     ex = ""
     for i, p in enumerate(L["exit"]):
         v = visual(p, "evis") if p.get("img") else ""
         ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or ("<div class=frame>" + lines_html(plain(p["work"])) + "</div>" if p.get("work") else "")}</div>'
     S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need one more day.</div>',
                    "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in L["exit"]), " | ".join(p["a"] for p in L["exit"])))
+    # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
+    for n, i in enumerate(extra or []):
+        p = L["youdo"][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") else ""
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
+                       p.get("notes", "") or "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day.", p["a"]))
     return S
 
 TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()

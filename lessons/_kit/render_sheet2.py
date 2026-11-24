@@ -74,6 +74,11 @@ body[data-level="1"] .exitblk .row .cell { min-height: 42mm; } body[data-level="
 body[data-level="1"] .support { margin: 0.5mm 0 1mm; }
 body[data-level="2"] .cell .vis { min-height: 17mm; }
 body[data-level="2"] .exitblk .row .cell { min-height: 36mm; } body[data-level="2"] .cell .drawbox { min-height: 26mm; }
+/* Teacher: the exit ticket is half a page (the other half is You Do practice), so its boxes keep their own size
+   and never stretch toward a full page */
+.exitblk .row .cell, body[data-level="1"] .exitblk .row .cell, body[data-level="2"] .exitblk .row .cell { min-height: 0; }
+.exitblk .cut, body[data-level="1"] .exitblk .cut, body[data-level="2"] .exitblk .cut { margin: 0.5mm 0 1mm; }
+.exitblk .bar.sec-exit { margin-top: 0.5mm; }
 body[data-level="2"] .row { margin-top: 1.6mm; } body[data-level="2"] .bar { margin-top: 2mm; }
 
 body[data-level="1"] .cut, body[data-level="2"] .cut { margin: 2mm 0; }
@@ -391,14 +396,17 @@ def _tag(html, key):
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
-def build_html(L):
+def build_html(L, youdo=None, extra=None):
+    """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
+    extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
+    with the same header, boxes and grid paper."""
     global GRADE
     GRADE = L.get('grade', '')
     s = STYLE
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{L["title"]}<small>{L["grade"]} · Awsaj Academy</small></div>')
+            f'<div class="title">{L["title"]}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
     foot = f'<span>{L["grade"]} · {L["wrm"]} · {L["ccss"]} · Awsaj Academy</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
@@ -420,6 +428,20 @@ def build_html(L):
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
+    if extra is not None:                                                    # the Extra Practice sheet: You Do problems only
+        rs = rows([_tag(_cell(L['youdo'][i], n + 1, 'youdo', L['youdo'][i]['stars']), f'youdo-{i}') for n, i in enumerate(extra)])
+        if rs:
+            blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
+            for r in rs[1:]: blk(r, grow=True)
+    else: _main(L, blk, rows, G_, youdo)
+    pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
+    pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
+            f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
+            f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
+
+
+def _main(L, blk, rows, G_, youdo=None):
     # ---- page 1: I can, warm-up, check (always one page)
     ican = L['ican'][6:] if L['ican'].startswith('I can ') else L['ican']
     warm_cells = []
@@ -459,19 +481,15 @@ def build_html(L):
     if 'wedo' not in skip: section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
             [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'wedo-{i}') for i, p in enumerate(L['wedo'])])
     ys = L['youdo']
+    keep = list(range(len(ys))) if youdo is None else list(youdo)
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
-            [_tag(_cell(p, i + 1, 'youdo', p['stars']), f'youdo-{i}') for i, p in enumerate(ys)],
+            [_tag(_cell(ys[i], n + 1, 'youdo', ys[i]['stars']), f'youdo-{i}') for n, i in enumerate(keep)],
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
     exc = [_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit'])]
     ex = ''.join(rows(exc)) if (G_ in FILL_GRADES or any(_needs_full(_num_space(c, G_), G_) for c in exc)) else f'<div class="row">{ex}</div>'
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>', 'exitblk', grow=True)
-    pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
-    pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
-            f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
-            f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
 
 # Number space by grade (Teacher: PK to G2 "1/2 inch to 3/4 inch big for numbers", G3 big too): the smallest write-in

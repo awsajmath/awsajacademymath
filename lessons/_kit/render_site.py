@@ -22,6 +22,7 @@ REDRAW_KEYS = set()                                   # image keys (file name wi
 
 
 def slug(L):
+    if L.get('slug'): return L['slug']                 # a fixed slug keeps a live URL when the title changes
     g = GRADE_ID.get(L['grade'], L['grade']).lower()
     return g + '-' + re.sub(r'[^a-z0-9]+', '-', re.sub(r'(\d),(\d)', r'\1\2', L['title'].lower())).strip('-')
 
@@ -43,21 +44,27 @@ def render(L):
         o = R.outer_svg(p.get('q', ''))
         return f'<div class="{cls}">{o}</div>' if o else ''
     R.visual = visual
-    S = R.build(L)
+    # student sheet first: it decides which You Do problems fit (at most 5 pages; PK4 2, K 4) and which go to
+    # extra.pdf, the Extra Practice sheet, which the slides then show at the end
+    import render_sheet2
+    rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
+    yk = rep.get('youdo') or list(range(len(L['youdo']))); xk = rep.get('extra') or []
+    has_extra = bool(xk) and os.path.exists(os.path.join(out, 'extra.pdf'))
+    S = R.build(L, yk, xk)
     gid = GRADE_ID.get(L['grade'], L['grade'])
     # per-slide "this problem" Guide D notes, in the same order render_html.build makes the slides
     def joined(items, label):
         return ''.join(f'<div class="gq"><div class="gqh">{label(i, p)}</div>{p["guide"]}</div>' for i, p in enumerate(items) if p.get('guide'))
     pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
-    yd = joined(L['youdo'], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
+    yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
     ex = joined(L['exit'], lambda i, p: f'Exit {i + 1}')
     per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
-    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex]
+    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L['youdo'][i].get('guide', '') for i in xk]
     assert len(per) == len(S), (len(per), len(S))
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
               'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
               'guide': L.get('guide', {}), 'guideSlides': per, 'guideSrc': L.get('guide_src', ''),
-              'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf'}
+              'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None}
     page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -82,14 +89,12 @@ def render(L):
 </html>
 '''
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
-    # student sheet: planned A4 pages, always full, 4 pages (5 only when needed), printed by the built-in builder (render_sheet_weasy.py)
-    import render_sheet2
-    rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
+    # student sheet (built above): planned A4 pages, always full, printed by the built-in builder (render_sheet_weasy.py)
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
         t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../player/fonts/')
         open(os.path.join(out, 'sheet.html'), 'w', encoding='utf-8').write(t)
         lesson['sheet'] = 'sheet.html'
-    print('  sheet:', rep['pages'], 'pages', '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
+    print('  sheet:', rep['pages'], 'pages', '+ extra', rep.get('extraPages', 0), '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
     ip = os.path.join(out, 'index.html'); t = open(ip, encoding='utf-8').read()
     if rep.get('draft'): t = t.replace('"sheet": "sheet.pdf"', '"sheet": "sheet.html"', 1)
     if rep.get('youdoPage'):                     # the You Do slide names the sheet page where You Do starts
@@ -100,14 +105,17 @@ def render(L):
     for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):
-            lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {i + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            num = (yk.index(i) + 1 if i in yk else len(yk) + xk.index(i) + 1) if key == 'youdo' else i + 1
+            lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            if key == 'youdo' and i in xk: lab = f'Extra Practice {xk.index(i) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', '')}
     extra = {'sheetMap': rep.get('map', []), 'guideProblems': gp}
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
     open(ip, 'w', encoding='utf-8').write(t)
     return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
-            'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'), 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+            'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'),
+            'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
 
 
 if __name__ == '__main__':

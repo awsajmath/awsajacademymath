@@ -161,8 +161,8 @@ def _paint_order(s):
     return PAINT_ORDER_RE.sub(two, s)
 
 
-def _parts(L):
-    h = _paint_order(_chrome_borders(R2.build_html(L)))
+def _parts(L, **kw):
+    h = _paint_order(_chrome_borders(R2.build_html(L, **kw)))
     css = _between(h, '<style>', '</style>')
     bc = re.search(r'<body class="([^"]*)"', h)                  # the grade class (body.g1 ...): the sizes by grade hang on it
     css = f'/*bodyclass:{bc.group(1) if bc else ""}*/' + css
@@ -238,13 +238,30 @@ PAGE_CONTENT = (296.5 - 9 - 7) * PX_PER_MM          # .page height less its padd
 
 class Measure:
     """Heights of the blocks (margin box, as flex items of .pbody: 188 mm wide) at each level, page 1 at each tightening."""
-    def __init__(self, css, head, foot, blocks, fc):
+    def __init__(self, css, head, foot, blocks, fc, cache=None):
         self.css, self.head, self.foot, self.blocks, self.fc = css, head, foot, blocks, fc
         self.p1 = next((i for i, b in enumerate(blocks) if re.match(r'<div[^>]*class="blk p1\b', b)), None)
-        self.H, self.nprob, self.cap = {}, {}, None
+        self.exit = next((i for i, b in enumerate(blocks) if re.match(r'<div[^>]*class="blk exitblk\b', b)), None)
+        # heights are kept by the block's own html (ids taken out), so a sheet built again with fewer You Do
+        # problems measures only the rows that changed
+        self.keys = [re.sub(r' data-(?:bi|wp)="\d+"', '', b) for b in blocks]
+        self.C = cache if cache is not None else {}
+        self.cap = self.C.get('cap')
+        self.top = self.C.get('top')
+
+    @property
+    def nprob(self):
+        return [self.C[('n', k)] for k in self.keys]
+
+    def h(self, lv, t, j):
+        return self.C[(lv, t if j == self.p1 else None, self.keys[j])]
 
     def run(self, wants, cap=False):
         """wants: list of (level, t, block indexes); t is the page-1 tightening (used only for block p1)."""
+        wants = [(lv, t, [i for i in idx if (lv, t if i == self.p1 else None, self.keys[i]) not in self.C]) for lv, t, idx in wants]
+        wants = [w for w in wants if w[2]]
+        if cap and self.cap is not None: cap = False
+        if not wants and not cap: return
         secs = []
         if cap: secs.append(f'<div data-level="0" data-m="cap">{_page(self.head, self.foot, "", "Page 1 of 1")}</div>')
         for lv, t, idx in wants:
@@ -265,13 +282,20 @@ class Measure:
                 bi = el.get('data-bi')
                 if bi is None or cur is None: continue
                 bi = int(bi); lv, t = cur.split(':')
-                self.H[(int(lv), t if bi == self.p1 else None, bi)] = b.margin_height()
-                if bi not in self.nprob:
-                    self.nprob[bi] = sum(1 for r in el.iter() if 'row' in _classes(r) and not {'warmrow', 'checkrow'} & set(_classes(r))
+                self.C[(int(lv), t if bi == self.p1 else None, self.keys[bi])] = b.margin_height()
+                if ('n', self.keys[bi]) not in self.C:
+                    self.C[('n', self.keys[bi])] = sum(1 for r in el.iter() if 'row' in _classes(r) and not {'warmrow', 'checkrow'} & set(_classes(r))
                                          for c in r if 'cell' in _classes(c))
 
+        if self.cap is not None: self.C['cap'], self.C['top'] = self.cap, self.top
+
     def height(self, lv, t):
-        return lambda j: self.H[(lv, t if j == self.p1 else None, j)]
+        """Block heights for packing. The exit ticket is planned as the bottom half of its page (Teacher: "make exit
+        tickets half a page so the other half can be practice"), or its own height if that is more."""
+        def f(j):
+            v = self.h(lv, t, j)
+            return max(v, self.cap / 2) if j == self.exit else v
+        return f
 
 
 # ---------------------------------------------------------------- 2. pack (PAGINATE_JS pack())
@@ -287,24 +311,36 @@ def _pack(blocks, height, nprob, cap):
     return pages, len(pages) + (100 if over else 0), over
 
 
-def _plan(M):
+def _plan(M, most=4):
     """Same choices as PAGINATE_JS: tighten page 1 (t1, t2, t3) while it is too tall, then pack at level 0,
-    and try levels 1 and 2 only when level 0 needs more than 4 pages. Measures only what it needs."""
+    and try levels 1 and 2 only when level 0 needs more than `most` pages (4, or the grade's cap if smaller).
+    Measures only what it needs."""
     n = len(M.blocks); allb = list(range(n))
     M.run([(0, '', allb)], cap=True)
     t = ''
     if M.p1 is not None:
         for nxt in T_STEPS[1:]:
-            if M.H[(0, t, M.p1)] <= M.cap + 2: break
+            if M.h(0, t, M.p1) <= M.cap + 2: break
             t = nxt
             M.run([(0, t, [M.p1])])
     best, (pages, bestN, over) = 0, _pack(M.blocks, M.height(0, t), M.nprob, M.cap)
     for lv in (1, 2):
-        if bestN <= 4: break
+        if bestN <= most: break
         M.run([(lv, t, allb)])
         pg, nn, ov = _pack(M.blocks, M.height(lv, t), M.nprob, M.cap)
         if nn < bestN: best, bestN, pages, over = lv, nn, pg, ov
+    _shift(M, pages, M.height(best, t))
     return best, t, pages, over
+
+
+def _shift(M, pages, h):
+    """The exit ticket is the bottom half of a page whose top half holds the last You Do problems: when it would sit
+    alone on the last page, the last block of the page before moves down to it (if the two fit)."""
+    if M.exit is None or len(pages) < 2 or pages[-1] != [M.exit] or len(pages[-2]) < 2: return
+    j = pages[-2][-1]
+    if re.match(r'<div[^>]*data-newpage="1"', M.blocks[j]) or j == M.p1: return
+    if h(j) + h(M.exit) <= M.cap + 1:
+        pages[-2].pop(); pages[-1].insert(0, j)
 
 
 # ---------------------------------------------------------------- 3-5. lay out, grow pictures, print
@@ -326,8 +362,10 @@ def _fill(M, pages, level, t):
     """Chrome's flex column with .fill: every .blk.grow gets its height plus an equal share of the room left."""
     h = M.height(level, t); out = {}
     for pg in pages:
-        grow = [j for j in pg if re.match(r'<div[^>]*class="blk[^"]*\bgrow\b', M.blocks[j])]
+        grow = [j for j in pg if re.match(r'<div[^>]*class="blk[^"]*\bgrow\b', M.blocks[j]) and j != M.exit]
         free = M.cap - sum(h(j) for j in pg)
+        if M.exit in pg:                          # the exit ticket keeps its half page; the You Do above it grows
+            out[M.exit] = h(M.exit)                # never more: it must not grow to fill a page
         for j in grow: out[j] = h(j) + max(0, free) / len(grow)
     return out
 
@@ -338,7 +376,10 @@ def _final_html(M, pages, level, t, heights, sizes=None):
         b = _add_class(M.blocks[j], t) if j == M.p1 else M.blocks[j]
         if j in heights: b = b.replace('<div ', f'<div style="height:{heights[j]:.3f}px" ', 1)
         return b
-    body = ''.join(_page(M.head, M.foot, ''.join(blk(j) for j in pg), f'Page {i + 1} of {n}', fill=True)
+    def gap(pg):                                  # an exit ticket alone on its page still sits in the bottom half
+        if M.exit is None or pg != [M.exit]: return ''
+        return f'<div style="height:{max(0, M.cap - heights.get(M.exit, 0)):.3f}px"></div>'
+    body = ''.join(_page(M.head, M.foot, gap(pg) + ''.join(blk(j) for j in pg), f'Page {i + 1} of {n}', fill=True)
                    for i, pg in enumerate(pages))
     body = body.replace('<div class="pbody fill">', f'<div class="pbody fill" style="height:{M.cap:.3f}px;top:{M.top:.3f}px">')
     html = _doc(M.css, f'<div id="pages" data-level="{level}">{body}</div>')
@@ -401,12 +442,28 @@ def _report(doc, level):
     return {'map': out_map, 'pages': len(doc.pages), 'youdoPage': yd, 'level': level, 'overflow': over}
 
 
-def build_pdf(L, pdf_path):
-    """Print the student sheet for lesson L to pdf_path with WeasyPrint. Returns the print_sheet.js report:
-    {map, pages, youdoPage, level, overflow}."""
-    fc = FontConfiguration()
-    M = Measure(*_parts(L), fc)
-    level, t, pages, over0 = _plan(M)
+PAGE_CAP = {'PK4': 2, 'Kindergarten': 4}          # Teacher: student sheet at most PK4 2 pages, K 4, Grade 1 to 5 5
+
+
+def page_cap(L):
+    return PAGE_CAP.get(L.get('grade'), 5)
+
+
+def move_order(youdo):
+    """The You Do problems that may go to the Extra Practice sheet, in the order they move: from the end, but the
+    first ★, the first ★★ and the first ★★★ always stay on the main sheet."""
+    stars = [p.get('stars', 1) for p in youdo]
+    keep = {stars.index(s) for s in set(stars)}
+    return [i for i in reversed(range(len(youdo))) if i not in keep]
+
+
+def extra_path_for(pdf_path):
+    d, f = os.path.split(pdf_path)
+    if f == 'sheet.pdf': return os.path.join(d, 'extra.pdf')
+    return os.path.join(d, os.path.splitext(f)[0] + '_extra.pdf')
+
+
+def _print(M, level, t, pages, fc, pdf_path):
     heights = _fill(M, pages, level, t)
     doc = _render(_final_html(M, pages, level, t, heights), fc)
     sizes = _picture_sizes(doc)
@@ -416,6 +473,38 @@ def build_pdf(L, pdf_path):
     if len(doc.pages) != len(pages):              # a page broke in two: count it as overflow on the planned page
         rep['overflow'] = sorted(set(rep['overflow']) | {len(pages)})
     doc.write_pdf(pdf_path)
+    return rep
+
+
+def build_pdf(L, pdf_path, extra_path=None):
+    """Print the student sheet for lesson L to pdf_path with WeasyPrint, at most page_cap(L) pages. You Do problems
+    that do not fit move (from the end, see move_order) to a second PDF, the Extra Practice sheet, at extra_path
+    (default: extra.pdf beside sheet.pdf, else <name>_extra.pdf). Returns the print_sheet.js report
+    {map, pages, youdoPage, level, overflow} plus youdo (kept indexes), extra (moved indexes), extraPages, extraPdf, cap."""
+    fc = FontConfiguration(); cache = {}
+    cap = page_cap(L); n = len(L['youdo']); order = move_order(L['youdo'])
+    if extra_path is None: extra_path = extra_path_for(pdf_path)
+    best = None
+    for r in range(len(order) + 1):
+        keep = [i for i in range(n) if i not in order[:r]]
+        M = Measure(*_parts(L, youdo=keep), fc, cache)
+        level, t, pages, over0 = _plan(M, min(4, cap))
+        alone = M.exit is not None and len(pages[-1]) < 2
+        ok = not over0 and len(pages) <= cap and not alone
+        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, r)
+        if best is None or score < best[0]: best = (score, keep, M, level, t, pages)
+        if ok: break
+    _, keep, M, level, t, pages = best
+    rep = _print(M, level, t, pages, fc, pdf_path)
+    moved = [i for i in range(n) if i not in keep]
+    rep.update(cap=cap, overCap=not ok, youdo=keep, extra=moved, extraPages=0, extraPdf=None)
+    if moved:
+        E = Measure(*_parts(L, extra=moved), fc)
+        elevel, et, epages, eover = _plan(E)
+        er = _print(E, elevel, et, epages, fc, extra_path)
+        rep.update(extraPages=er['pages'], extraPdf=os.path.basename(extra_path), extraOverflow=er['overflow'])
+    elif os.path.exists(extra_path):
+        os.remove(extra_path)                     # no Extra Practice any more: take away an old one
     return rep
 
 
@@ -451,6 +540,7 @@ if __name__ == '__main__':
         it = map(_one, [(i, out) for i in ids])
     for lid, grade, rep, err, dt in it:
         if err: print(lid, grade, 'ERROR', err, flush=True); continue
-        print(lid, grade, 'pages', rep['pages'], 'level', rep['level'], 'youdo p', rep['youdoPage'],
+        print(lid, grade, 'pages', rep['pages'], f"(cap {rep['cap']}{' OVER' if rep['overCap'] else ''})", 'extra', rep['extraPages'],
+              'moved', [i + 1 for i in rep['extra']], 'level', rep['level'], 'youdo p', rep['youdoPage'],
               'overflow', rep['overflow'], f'{dt:.1f}s', flush=True)
     print(f'{len(ids)} sheets in {time.time() - t0:.0f}s', flush=True)
