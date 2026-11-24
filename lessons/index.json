@@ -81,6 +81,17 @@
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
   },
   {
+   "id": "G1_Compare_number_sentences",
+   "grade": "G1",
+   "title": "Compare number sentences",
+   "path": "lessons/g1-compare-number-sentences/",
+   "sheet": "lessons/g1-compare-number-sentences/sheet.pdf",
+   "extra": "lessons/g1-compare-number-sentences/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 20",
+   "ccss": "1.OA.D.7"
+  },
+  {
    "id": "G1_Compare_numbers",
    "grade": "G1",
    "title": "Compare numbers",

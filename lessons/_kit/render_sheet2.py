@@ -762,13 +762,18 @@ FILL_GRADES = {'PK4', 'Kindergarten', 'Grade 1', 'Grade 2', 'Grade 3', 'Grade 4'
 def _cells(svg):
     """heights of the write-in cells drawn in a picture (white boxes with an outline, white circles)."""
     hs, sz = [], []
-    marked = 'data-cell=' in svg                                # explicit write-in cells (data-cell="1") win over guessing
+    marked = 'data-cell="1"' in svg                             # explicit write-in cells (data-cell="1") win over guessing
     for r in _RECT.findall(svg):
-        if marked and 'data-cell=' not in r: continue
-        if not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r: continue
+        if 'data-cell="0"' in r or (marked and 'data-cell="1"' not in r): continue
+        if not marked and (not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r): continue
         w, h = _NUM('width', r), _NUM('height', r)
         if w and h and 22 <= h <= 140 and 22 <= w <= 160 and 0.45 <= w / h <= 2.4: hs.append(h); sz.append((w, h))
     for c in re.findall(r'<circle\b[^>]*>', svg):              # part-whole circles students write in
+        if 'data-cell="0"' in c or (marked and 'data-cell="1"' not in c): continue
+        if 'data-cell="1"' in c:
+            rr = _NUM('r', c)
+            if rr: hs.append(rr * 1.4)
+            continue
         if not re.search(r'fill="(white|#fff|#ffffff)"', c) or 'stroke=' not in c: continue
         rr = _NUM('r', c)
         if rr and 14 <= rr <= 80: hs.append(rr * 1.4)
