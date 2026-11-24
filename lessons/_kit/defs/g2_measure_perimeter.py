@@ -1,0 +1,177 @@
+"""G2 · Measure perimeter.
+Sources: WRM Y3 Spring Block 2 (Length and perimeter) Step 11 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn (defs/_yb34.py): rectangles with a cm ruler under the bottom side and one up the
+left side (0 at the corner), so the side lengths are read from the rulers on any printer; squares with equal-side ticks.
+Real measuring is done on real objects (a sticky note, an eraser) with the students' own rulers. Measure each side,
+then add; equal sides measured once. No formula yet.
+Built by year batch yb34 in the new design (warm4, intros, tools, calc cells, test formats, work areas)."""
+from defs._yb34 import (lines, yes_no, Wm, wcalc, big, fr, frs, choices, mc, tf_rows, rect_lab, rect_rulers, grid_shape,
+                        note, attach, guide, gd, finish_warm, GRID, RULER, W)
+from defs._yb16 import on_ruler
+
+U = "= 1 cm"
+SQ = {"k": "shapes2d", "shape": "square", "show": ["sides"]}
+RC = {"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}
+
+
+def draw_grid(cols=8, rows=5):
+    return W(grid_shape([], rows, cols, cell=40, unit=U))
+
+
+L = dict(
+    id="G2_Measure_perimeter", warm_h=30, check_h=46,
+    tools=["ruler", "shapes2d", "grid"],
+    grade="Grade 2",
+    title="Measure perimeter",
+    ican="I can measure each side of a shape. I add the sides to find the perimeter.",
+    ccss="2.MD.A.1, 3.MD.D.8",
+    wrm="WRM Year 3 · Spring Block 2 · Step 11",
+    prereq=[
+        dict(q=fr("A square has {B} sides."), a="4 sides", slide="How many sides does a square have?"),
+        dict(q=big("22 + 22 ="), a="44", slide="22 + 22 = ___", calc=True),
+        dict(q=f'A ruler: where do you start? Circle.{choices(["0", "1"])}', a="0", slide="Where do you start measuring on a ruler: 0 or 1?"),
+    ],
+    intro=dict(
+        vocab=[("measure", "find the length with a ruler"), ("side", "one straight edge of a shape"), ("total", "all the sides added together")],
+        svg=rect_rulers(6, 4),
+        rule="Line up 0 with the end of a side. Read the cm. Measure every side. Add all the sides.",
+        stem="I measured each side and added them.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Read the rulers. Find the perimeter of the rectangle.", svg=rect_rulers(6, 4),
+             work=frs("6 + 4 + 6 + 4 = {B} cm"), a="20 cm",
+             notes="SAY: “The bottom ruler starts at 0 at the corner. It ends at 6: 6 cm. The side ruler ends at 4: 4 cm.” “Opposite sides are the same: 6, 4, 6, 4.” 10 + 10 = 20 cm."),
+        dict(prompt="All the sides of the square are 6 m. Find the perimeter.", svg=rect_lab(6, 6, "6 m", None, None, None, ticks=[1, 1, 1, 1], maxh=140),
+             work=fr("6 + 6 + 6 + 6 = {B} m"), a="24 m",
+             notes="ASK: “Do we need to measure every side? How do you know?” The marks show the sides are equal. 6, 12, 18, 24 m."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Read the rulers. Find the perimeter.", svg=rect_rulers(5, 3), work=fr("Perimeter = {B} cm"), a="16 cm (5 + 3 + 5 + 3)",
+             notes="Partners: A reads the bottom ruler (5 cm), B reads the side ruler (3 cm). Both say “5, 3, 5, 3”. 16 cm."),
+        dict(prompt="Use your ruler. Measure each side of a sticky note. Find the perimeter.", work=frs("Side: {B} cm", "Side: {B} cm", "Perimeter: {B} cm"),
+             a="A 7.5 cm sticky note: about 8 cm each side, 32 cm (answers vary).",
+             notes="Model 0 at the corner. Students measure 2 sides, then say: “Opposite sides are the same.” Add all 4 sides."),
+        dict(prompt="Tiny measures a rectangle. Tiny says the top is 8 cm and the bottom is 6 cm. Can Tiny be right? Explain.",
+             work=yes_no() + lines(1), a="No. Opposite sides of a rectangle are equal. Measure again.",
+             notes="ASK: “What do we know about opposite sides of a rectangle?” They are equal. “Tiny did not start at 0. Measure again.”"),
+        dict(prompt="A square has sides of 4 cm. Find the perimeter. Circle it.", work=mc(["8 cm", "12 cm", "16 cm", "4 cm"]), a="c) 16 cm",
+             notes="ASK: “How many sides? All the same?” 4 + 4 + 4 + 4 = 16. Why not 8? 8 adds only 2 sides."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Read the rulers. Find the perimeter.", svg=rect_rulers(4, 2), work=fr("Perimeter = {B} cm"), a="12 cm (4 + 2 + 4 + 2)"),
+        dict(stars=1, prompt="All the sides are equal. Read the ruler. Find the perimeter.", svg=rect_rulers(3, 3, square=True),
+             work=fr("Perimeter = {B} cm"), a="12 cm (3 + 3 + 3 + 3)"),
+        dict(stars=1, prompt="Add the sides.", work=big("7 + 3 + 7 + 3 ="), a="20", calc=True),
+        dict(stars=2, prompt="A rectangle is 8 cm long and 5 cm wide. Find the perimeter.", work=True, a="8 + 5 + 8 + 5 = 26 cm"),
+        dict(stars=2, prompt="Use your ruler. Measure your eraser. Find the perimeter.", work=frs("Length: {B} cm", "Width: {B} cm", "Perimeter: {B} cm"),
+             a="Answers vary: length + width + length + width."),
+        dict(stars=2, prompt="Circle True or False for each one.", work=tf_rows("A square with 5 cm sides has a perimeter of 20 cm.", "A 6 cm by 2 cm rectangle has a perimeter of 8 cm."),
+             a="True. False (6 + 2 + 6 + 2 = 16 cm)."),
+        dict(stars=3, prompt="Draw a square with a perimeter of 12 cm.", svg=draw_grid(8, 5), work=fr("Each side is {B} cm."), a="3 cm"),
+        dict(stars=3, prompt="Draw 2 different rectangles. Each has a perimeter of 12 cm.", svg=draw_grid(10, 6), work="",
+             a="For example 1 by 5, 2 by 4 (or a 3 by 3 square)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Read the rulers. Find the perimeter.", svg=rect_rulers(5, 2), work=fr("Perimeter = {B} cm"), a="14 cm (5 + 2 + 5 + 2)"),
+        dict(wide=True, prompt="A square has a perimeter of 16 cm. How long is one side?", work=fr("One side is {B} cm."), a="4 cm (4 + 4 + 4 + 4 = 16)"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 11 · Measure perimeter"
+L["guide_url"] = "https://drive.google.com/file/d/1Xwo3lN7o8Wzx4VJY462BXb1hvMRAzwCd/view"
+L["guide"] = guide(
+    one="To find a perimeter, measure every side with a ruler and add them all: “I measured each side and added them: 6 + 4 + 6 + 4 = 20 cm.”",
+    dnm="0 lines up with the end of the side; measure every side once (tick it); opposite sides of a rectangle are equal.",
+    model="A ruler laid along one side at a time (0 at the corner), the lengths written on the sides, then added.",
+    avoid="Guessing lengths. A “× 4” or “2 × (l + w)” rule: that is the next step.",
+    strands=[], checks=["A square has 4 sides.", "22 + 22 = 44.", "A ruler starts at 0."],
+    gate="ruler use must be secure: 0 at the end of the side. If students start at 1 or at the ruler's edge, reteach 0 first.",
+    vocab=[("measure", "find the length with a ruler"), ("side", "one straight edge"), ("total", "all the sides added")],
+    words=["“Line up 0 with the corner.”", "“Read the cm at the other end.”", "“Tick each side as you measure it.”", "“Add all the sides.”"],
+    routine="Line up 0 → read the cm → write it on the side → tick it → move round → add all the sides.",
+    route=["Rectangle with rulers: 6, 4, 6, 4 = 20 cm.", "Square of 6 m: equal sides, 6 + 6 + 6 + 6 = 24 m.", "Then (You Do ★★★): draw a square with a given perimeter."],
+    ido_watch=["<b>Starts at 1:</b> “Where is 0? Put 0 on the corner.”", "<b>Adds only 2 sides:</b> “Perimeter is all the sides: 4 of them.”"],
+    talk="A measures and says the length. B writes it on the side and ticks it. Swap for the next side.",
+    wedo_watch=["<b>Opposite sides not equal (Tiny):</b> “Opposite sides of a rectangle are equal: measure again.”", "<b>Circles 8 cm:</b> “Count the sides you added.”"],
+    stuck="Give the shape with 2 sides already labeled; the student finds the other 2 and adds.",
+    indep="Check every student's first ★ problem within 2 minutes. Every student has a cm ruler, a sticky note and an eraser.",
+    skip="Protect: measure from 0, write each side, add all sides. Leave ★★★ 8 (2 rectangles) for fast finishers.",
+    exits=["Rulers 5 and 2: 14 cm. Reads lengths and adds all 4 sides.", "Square, perimeter 16 cm: one side 4 cm. Works back from the total."],
+    show="Show a ruler laid from 1, not 0. “What did they do? What is the real length?”",
+    stems="“I measured each side and added them.” “The opposite sides are the same.” “The perimeter is ___ cm.”",
+    support="cm rulers, sticky notes, erasers, squared paper, a shape with sides labeled.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: measure, side and total.",
+                      point="The perimeter is all the side lengths added. A ruler gives each length; 0 must sit on the corner.",
+                      ell="Gesture: slide a finger along one side for “side”. Frame: “I measured each side and added them.”",
+                      student="“I measured each side and added them.” Choral, partner, alone.",
+                      tier2="Measure a real sticky note together: one side at a time, a tick on each.")
+finish_warm(L, [
+    wcalc("4 × 5 =", "20", "Multiply", "fluency"),
+    Wm(big("36 cm + 25 cm = {B} cm"), "61 cm", "36 cm + 25 cm = ___ cm", "Add lengths", "last week"),
+    Wm(big("4, 8, 12, {B}"), "16", "4, 8, 12, ___", "4 times table", "last month"),
+    Wm(f'Is 63 odd or even? Circle.{choices(["odd", "even"])}', "odd", "Is 63 odd or even?", "Odd and even", "last month"),
+], "A 4 times table chart for boxes 1 and 3; base 10 for box 2; a hundred square for box 4.")
+
+N = note
+attach(L, {
+    "prereq": [
+        N("In this problem we say how many sides a square has.", "A square has 4 equal sides.", "Frame: “A square has 4 sides.”",
+          "Dot each side of a square card.", "Writing 2. Response: “Trace it. Count every side.”", tools=[SQ]),
+        N("In this problem we double 22.", "22 + 22 = 44: 2 tens + 2 tens, 2 ones + 2 ones.", "Frame: “22 + 22 = 44.”",
+          "Base 10: build 22 two times.", "Writing 4 or 404. Response: “Tens with tens, ones with ones.”", tools=[GRID(8, 4)]),
+        N("In this problem we say where to start on a ruler.", "We start at 0: the length is the space from 0 to the end.", "Frame: “I start at 0.”",
+          "Put a real ruler on a pencil: line up 0 with the tip.", "Circling 1. Response: “From 1 to 2 is only 1 cm. Start at 0.”",
+          stuck="Gate: if 0 on the ruler is not secure, reteach measuring before the lesson.", tools=[RULER(0, 5, 10, "pencil")]),
+    ],
+    "ido": [
+        N("In this problem we read 2 rulers and add the sides.", "Bottom 6 cm, side 4 cm; opposite sides match: 6 + 4 + 6 + 4 = 20 cm.", "Frame: “The bottom is ___ cm. The side is ___ cm.”",
+          "Point to 0 on each ruler, then to the end.", "Reading the end of the ruler strip, not the corner. Response: “Read where the side ends.”",
+          steps="1. Find 0 at the corner. 2. Read the bottom: 6 cm. 3. Read the side: 4 cm. 4. Write all 4 sides. 5. Add: 20 cm.",
+          student="“I measured each side and added them.”", tools=[RULER(0, 6, 10, "stick"), RC]),
+        N("In this problem we use equal sides.", "The marks show 4 equal sides: measure one, use it 4 times. 24 m.", "Frame: “All the sides are the same.”",
+          "Write 6 m on every side first.", "Writing 6 m. Response: “That is one side. Perimeter is all 4.”",
+          steps="1. Read one side: 6 m. 2. The marks: all equal. 3. Add 4 sides: 6, 12, 18, 24. 4. Write m.", tools=[SQ]),
+    ],
+    "wedo": [
+        N("In this problem we read the rulers and find the perimeter.", "5 + 3 + 5 + 3 = 16 cm.", "Frame: “The perimeter is ___ cm.”",
+          "Write each length on its side before adding.", "Adding 5 + 3 only (8). Response: “4 sides: say all 4.”", tools=[RULER(0, 5, 10, "stick"), RC]),
+        N("In this problem we measure a real sticky note.", "Measure from 0 at the corner. Add all 4 sides.", "Frame: “I measured each side and added them.”",
+          "Hold the ruler with the student; mark 0 with a finger.", "Starting at 1. Response: “Where is 0?”", tools=[RULER(0, 8, 15, "stick")]),
+        N("In this problem we check Tiny's measuring.", "Opposite sides of a rectangle are equal, so 8 and 6 cannot both be right.", "Frame: “Tiny is not right because ___.”",
+          "Fold a paper rectangle: the opposite sides match.", "Saying yes. Response: “Fold it. Are the top and bottom the same?”", tools=[RC]),
+        N("In this problem we choose the perimeter of a square.", "4 + 4 + 4 + 4 = 16 cm: c).", "Read the 4 choices aloud.",
+          "Write 4 on each side of a square sketch.", "Circling 8 cm (2 sides). Response: “How many sides did you add?”", tools=[SQ]),
+    ],
+    "youdo": [
+        N("In this problem we read the rulers.", "4 + 2 + 4 + 2 = 12 cm.", "Frame: “The perimeter is ___ cm.”", "Write each length on its side.",
+          "Adding 2 sides (6). Response: “All 4 sides.”", steps="1. Read the bottom: 4. 2. Read the side: 2. 3. Write all 4 sides. 4. Add: 12 cm.",
+          tell="“Read where the side ends. Add all 4 sides.”", tools=[RULER(0, 4, 10, "stick")]),
+        N("In this problem we find the perimeter of a square.", "One side 3 cm; 4 equal sides: 12 cm.", "Frame: “All the sides are ___ cm.”",
+          "Write 3 on each side.", "Writing 3. Response: “That is one side. Add 4 sides.”", steps="1. Read the ruler: 3 cm. 2. All 4 sides are 3. 3. 3 + 3 + 3 + 3 = 12 cm.",
+          tell="“The marks mean the sides are equal.”", tools=[SQ]),
+        N("In this problem we add 4 sides.", "7 + 3 + 7 + 3 = 20. Pair the 7s and the 3s: 14 + 6.", "Frame: “7 + 7 = 14. 3 + 3 = 6.”",
+          "Add the same numbers first.", "Writing 10 (2 sides). Response: “Add all 4 numbers.”", steps="1. 7 + 7 = 14. 2. 3 + 3 = 6. 3. 14 + 6 = 20.",
+          tell="“Add the pairs first.”", tools=[GRID(10, 5)]),
+        N("In this problem we find the perimeter from 2 lengths.", "The 2 sides we do not see are the same: 8 + 5 + 8 + 5 = 26 cm.", "Frame: “Opposite sides are the same.”",
+          "Draw the rectangle on the grid. Label all 4 sides.", "Adding 8 + 5 = 13. Response: “A rectangle has 4 sides. Draw it.”",
+          steps="1. Draw a rectangle. 2. Label 8, 5, 8, 5. 3. Add: 26 cm.", tell="“Draw it. Label every side.”", tools=[RC]),
+        N("In this problem we measure a real eraser.", "Measure length and width from 0. Perimeter = length + width + length + width.", "Frame: “The length is ___ cm.”",
+          "Mark 0 at the corner with a finger.", "Measuring only 2 sides for the perimeter. Response: “Add all 4 sides.”",
+          steps="1. 0 at the corner. 2. Measure the length. 3. Measure the width. 4. Add all 4 sides.", tell="“0 at the corner every time.”", tools=[RULER(0, 6, 10, "stick")]),
+        N("In this problem we check 2 sentences.", "5 + 5 + 5 + 5 = 20: True. 6 + 2 + 6 + 2 = 16, not 8: False.", "Teach: True = right. False = not right.",
+          "Sketch each shape. Label the sides.", "Calling the second true. Response: “8 is only 2 sides. Add all 4.”",
+          steps="1. Sketch the shape. 2. Label every side. 3. Add. 4. Same number? True. Not the same? False.", tell="“Check every side.”", tools=[SQ, RC]),
+        N("In this problem we draw a square with a perimeter of 12 cm.", "4 equal sides make 12, so each side is 3 cm.", "Frame: “Each side is ___ cm.”",
+          "Share 12 counters into 4 equal groups.", "Drawing 12 squares. Response: “12 is the edge.”",
+          steps="1. 4 equal sides. 2. Try 3: 3 + 3 + 3 + 3 = 12. 3. Draw 3 along each side. 4. Check: 12.", tell="“Count the edge of your square.”", tools=[GRID(8, 5)]),
+        N("In this problem we draw 2 rectangles with a perimeter of 12 cm.", "Length + width must be 6: 1 and 5, 2 and 4 (3 and 3 is a square).", "Frame: “My rectangle is ___ by ___.”",
+          "Give 12 short sticks to build rectangles first.", "Making 12 squares. Response: “Count the edge, not the inside.”",
+          steps="1. Draw a rectangle. 2. Count the edge. 3. Change it until it is 12. 4. Draw a different one.", tell="“Length and width add to 6.”", tools=[GRID(10, 6)]),
+    ],
+    "exit": [
+        N("In this problem we read the rulers and add.", "5 + 2 + 5 + 2 = 14 cm.", "Read it aloud.", "Allow a finger on each ruler.",
+          "Writing 7. Note it; reteach all 4 sides.", reveals="Reads lengths and adds all the sides."),
+        N("In this problem we find one side of a square.", "4 equal sides make 16: 4 cm.", "Read it aloud.", "Allow 16 counters to share into 4.",
+          "Writing 16 or 12. Note it; reteach equal sides.", reveals="Works back from a perimeter to a side."),
+    ],
+})
