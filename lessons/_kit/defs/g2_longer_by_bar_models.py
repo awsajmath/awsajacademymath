@@ -5,7 +5,7 @@ same unit, using drawings such as drawings of rulers and equations with a symbol
 (ideas only, redrawn). Pictures: comparison bars (two bars, the dashed gap is the difference, red ? = the unknown) and
 two objects over one ruler."""
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b2 import (cmp, bm, measure_set, frame, vis, pick, finish, sheet_guide, warm_guide)
+from defs._cc_b2 import (cmpb as cmp, bm, measure_set, frame, vis, pick, finish, sheet_guide, warm_guide)
 
 PM = pick("+", "−")
 OP = lambda a, b, u: frame(f'{a} {PM} {b} = ?') + frame(f'? = {BOX} {"in" if u == "inches" else u}')   # circle + or −
@@ -42,11 +42,11 @@ L = dict(
     ido=[
         dict(prompt="The red ribbon is 45 cm. The blue ribbon is 28 cm. How much longer is the red ribbon?", svg=cmp("blue", 28, "red", 45),
              work=EQ("45 − 28 = ?", "cm"), a="45 − 28 = ? · ? = 17 cm"),
+        dict(prompt="The red rope is 30 inches. The blue rope is 15 inches longer. How long is the blue rope?",
+             svg=cmp("red", 30, "blue", "?", diff=15, wa=30, wb=45), work=EQ("30 + 15 = ?", "inches"), a="30 + 15 = ? · ? = 45 inches"),
         dict(prompt="How much longer is the pencil than the crayon?", wide=True,
              svg=measure_set([("A", "pencil", 9), ("B", "crayon", 5)], "in", n=10, ppu=40),
              work=EQ("9 − 5 = ?", "inches"), a="9 − 5 = ? · ? = 4 inches"),
-        dict(prompt="The red rope is 30 inches. The blue rope is 15 inches longer. How long is the blue rope?",
-             svg=cmp("red", 30, "blue", "?", diff=15, wa=30, wb=45), work=EQ("30 + 15 = ?", "inches"), a="30 + 15 = ? · ? = 45 inches"),
     ],
     wedo=[
         dict(prompt="Omar's stick is 52 cm. Sara's stick is 36 cm. How much longer is Omar's stick?", svg=cmp("Sara", 36, "Omar", 52),
@@ -139,16 +139,16 @@ finish(L, {
              say="“Which ribbon is longer? Where is the gap?”", student="“The red ribbon is 17 cm longer than the blue ribbon.”",
              ell="Pre-teach “longer” with two strips. Frame: “The ___ is ___ cm longer.”", tier2="Cube trains of 28 and 45 side by side.",
              watch="Writing 73 (adding). Response: “Is the ? a bar or the gap?”", tools=[BAR(("blue", 28), ("red", 45), 17, "cm")]),
-        dict(intro="We compare two objects on one ruler.", point="Read both lengths, then subtract.",
-             steps=["Pencil: 9 inches.", "Crayon: 5 inches.", "9 − 5 = 4."],
-             say="“Count the inches from the crayon's end to the pencil's end.”", student="“The pencil is 4 inches longer.”",
-             ell="Frame: “The ___ is ___ inches longer than the ___.”", tier2="Count the inch spaces between the two red lines.",
-             watch="Writing 9 (the pencil's length). Response: “How much longer: the gap only.”", tools=[NL(0, 10, [[5, 9, "+4"]])]),
         dict(intro="We find the longer length.", point="The longer bar is the ?: add.",
              steps=["Red: 30.", "Blue is 15 longer.", "Blue = 30 + 15 = 45."],
              say="“Is the ? the gap or a bar?”", student="“The ? is the long bar, so I add.”",
              ell="Frame: “The blue rope is ___ inches.”", tier2="Cube train of 30, add 15 more.",
              watch="Writing 15. Response: “15 is the gap. Find the whole blue bar.”", tools=[BAR(("red", 30), ("blue", "?"), 45, "inches")]),
+        dict(intro="We compare two objects on one ruler.", point="Read both lengths, then subtract.",
+             steps=["Pencil: 9 inches.", "Crayon: 5 inches.", "9 − 5 = 4."],
+             say="“Count the inches from the crayon's end to the pencil's end.”", student="“The pencil is 4 inches longer.”",
+             ell="Frame: “The ___ is ___ inches longer than the ___.”", tier2="Count the inch spaces between the two red lines.",
+             watch="Writing 9 (the pencil's length). Response: “How much longer: the gap only.”", tools=[NL(0, 10, [[5, 9, "+4"]])]),
     ],
     "wedo": [
         dict(intro="We compare two sticks.", point="52 − 36 = 16.",

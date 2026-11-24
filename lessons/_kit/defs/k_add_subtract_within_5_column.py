@@ -55,7 +55,7 @@ L = dict(
              notes="DO: Point to the 2 apples, then the 1 more. SAY: “2 add 1 is 3.” Point down the column: 2, add 1, the line, 3."),
         dict(prompt="Count. Write the answer.", svg=col(4, M, 1, pic=row("ball", 4, take=1, s=60, col=YEL)), a="3",
              notes="DO: Count 4 balls. Cross 1 out. Count the balls left: 3. SAY: “4 take away 1 is 3.” Write 3 under the line."),
-        dict(prompt="Write it down. Write the answer.", svg=svg.side_by_side(
+        dict(prompt="Write 1 + 3 in a column. Write the answer.", svg=svg.side_by_side(
             svg._svg(220, 80, '<text x="110" y="58" font-family="Andika, sans-serif" font-size="50" font-weight="700" text-anchor="middle">1 + 3 =</text>'),
             col(1, "+", 3, blank=None), gap=30), a="1 + 3 = 4 · column: 1, + 3, line, 4",
              notes="THINK ALOUD: “Same sum, but down. 1 on top. + 3 under it. Draw the line. 1 add 3 is 4.” Count on fingers: 1, then 2, 3, 4."),
@@ -65,7 +65,7 @@ L = dict(
              notes="Partners: A counts the blue cars, B counts the red cars. Together: “3 add 2 is 5.”"),
         dict(prompt="Count. Write the answer.", svg=col(5, M, 2, pic=row("star", 5, take=2, s=60)), a="3",
              notes="ASK: “How many stars at the start? How many crossed out? How many left?” Say: “5 take away 2 is 3.”"),
-        dict(prompt="Use your fingers. Write the answer.", svg=col(2, "+", 2), a="4",
+        dict(prompt="Count on your fingers. Write the answer.", svg=col(2, "+", 2), a="4",
              notes="Show 2 fingers on one hand, 2 on the other. Count all: 1, 2, 3, 4. ASK: “Is it add or take away? Look at the sign.”"),
         dict(prompt=f"Circle the column that shows 4 {M} 3.", svg=svg.side_by_side(col(4, "+", 3, 7, fs=60), col(4, M, 3, 1, fs=60), gap=70), a=f"the 2nd one (4 {M} 3 = 1)",
              notes="ASK: “Which sign do we need? Take away.” Point to the sign in each column first."),
@@ -78,7 +78,7 @@ L = dict(
         dict(stars=2, prompt="Write the answer.", svg=col(5, M, 1), a="4"),
         dict(stars=2, prompt="Write the answer.", svg=col(0, "+", 4), a="4"),
         dict(stars=3, prompt="Write the missing number.", svg=col(2, "+", None, 5, blank="b"), a="3 (2 + 3 = 5)"),
-        dict(stars=3, prompt=f"Tiny writes 4 {M} 1 = 5. True or false?", svg=col(4, M, 1, 5), work=TF + fr("4 take away 1 is {B}."),
+        dict(stars=3, prompt=f"Circle True or False. Tiny writes 4 {M} 1 = 5.", svg=col(4, M, 1, 5), work=TF + fr("4 take away 1 is {B}."),
              a="False. 4 take away 1 is 3."),
     ],
     exit=[

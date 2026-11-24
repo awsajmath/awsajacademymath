@@ -15,11 +15,14 @@ def work3(t, h, order="th", fs=32):
     """the working: t/10 + h/100 = __/100 + h/100 = __/100 (order 'ht' writes the hundredths first)."""
     a, b = ((t, 10), (h, 100)) if order == "th" else ((h, 100), (t, 10))
     a2, b2 = ((None, 100), (h, 100)) if order == "th" else ((h, 100), (None, 100))
-    return col(xeq([a, "+", b], fs=fs), xeq(["=", a2, "+", b2], fs=fs), xeq(["=", (None, 100)], fs=fs), gap=0)
+    return xeq([a, "+", b, "=", a2, "+", b2, "=", (None, 100)], fs=fs)
 
 
 def pic(t, h, order="th", fs=32):
-    return side(grid100(t, h, cell=24), work3(t, h, order, fs), gap=26)
+    a, b = ((t, 10), (h, 100)) if order == "th" else ((h, 100), (t, 10))
+    a2, b2 = ((None, 100), (h, 100)) if order == "th" else ((h, 100), (None, 100))
+    eq = col(xeq([a, "+", b], fs=fs), xeq(["=", a2, "+", b2, "=", (None, 100)], fs=fs), gap=0)
+    return side(grid100(t, h, cell=24), eq, gap=26)
 
 
 L = dict(
@@ -36,25 +39,25 @@ L = dict(
         dict(q=f'Complete the chain.<div class="vis">{chain([6, None, None], ["× 10", "× 10"], fs=30, gap=96)}</div>', a="60, 600",
              slide="Complete: 6 × 10 = ___, then × 10 = ___", strand="Place value", when="last term"),
         dict(q='<p class="big">1,236 × 4 =</p>', a="4,944", slide="1,236 × 4 = ___", strand="Multiply", when="last term", calc=True),
-        dict(q=f'Find 2/5 of 30.<div class="vis">{counters(5, 6, 1, r=16, cols=3, ggap=16)}</div><p class="frame">{BOX}</p>',
+        dict(q=f'Find 2/5 of 30.<div class="vis">{counters(5, 6, 1, r=16, cols=2, ggap=16)}</div><p class="frame">{BOX}</p>',
              a="12", slide="Find 2/5 of 30.", strand="Fractions", when="last month"),
     ],
     prereq=[
-        dict(q=f'Write the fraction shaded.<div class="vis">{grid100(0, 23, cell=16)}</div>{xeq([(None, 100)], fs=30)}', a="23/100", slide="What fraction of the grid is shaded?"),
+        dict(q=f'Write as a fraction.<div class="vis">{xeq(["23 hundredths =", (None, 100)], fs=34)}</div>', a="23/100", slide="Write 23 hundredths as a fraction."),
         dict(q=f'Complete.<div class="vis">{xeq([(1, 10), "=", (None, 100)], fs=40)}</div>', a="10/100", slide="1/10 = ___/100"),
         dict(q=f'Find the sum.<div class="vis">{xeq([(3, 10), "+", (4, 10), "=", (None, 10)], fs=40)}</div>', a="7/10", slide="3/10 + 4/10 = ___/10"),
     ],
     intro=dict(
         vocab=[("tenth", "1 of 10 equal parts of 1 whole"), ("hundredth", "1 of 100 equal parts of 1 whole"),
                ("equivalent fractions", "fractions with the same value: 3/10 = 30/100")],
-        svg=side(grid100(3, 4, cell=24), col(xeq([(3, 10), "+", (4, 100)], fs=32), xeq(["=", (30, 100), "+", (4, 100)], fs=32), xeq(["=", (34, 100)], fs=32), gap=0), gap=26),
+        svg=side(grid100(3, 4, cell=24), col(xeq([(3, 10), "+", (4, 100)], fs=32), xeq(["=", (30, 100), "+", (4, 100), "=", (34, 100)], fs=32), gap=0), gap=26),
         rule="Rename the tenths as hundredths: 1 tenth = 10 hundredths. Then add the hundredths.",
         stem="___ tenths = ___ hundredths. ___ hundredths + ___ hundredths = ___ hundredths.",
     ),
     ido=[
         dict(prompt="Find 3/10 + 4/100.", svg=pic(3, 4), a="30/100 + 4/100 = 34/100"),
-        dict(prompt="Find 6/10 + 25/100.", svg=pic(6, 25), a="60/100 + 25/100 = 85/100"),
-        dict(prompt="Find 4/100 + 7/10.", svg=pic(7, 4, "ht"), a="4/100 + 70/100 = 74/100"),
+        dict(prompt="Find 6/10 + 25/100.", svg=work3(6, 25, fs=36), a="60/100 + 25/100 = 85/100"),
+        dict(prompt="Find 4/100 + 7/10.", svg=work3(7, 4, "ht", fs=36), a="4/100 + 70/100 = 74/100"),
     ],
     wedo=[
         dict(prompt="Find 2/10 + 5/100.", svg=pic(2, 5), a="20/100 + 5/100 = 25/100"),
@@ -66,20 +69,20 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find 1/10 + 6/100.", svg=pic(1, 6), a="10/100 + 6/100 = 16/100"),
-        dict(stars=1, prompt="Find 4/10 + 3/100.", svg=pic(4, 3), a="40/100 + 3/100 = 43/100"),
+        dict(stars=1, prompt="Find 4/10 + 3/100.", svg=work3(4, 3, fs=36), a="40/100 + 3/100 = 43/100"),
         dict(stars=1, prompt="Complete.", svg=side(grid100(7, 0, cell=22), xeq([(7, 10), "=", (None, 100)], fs=40), gap=26), a="70/100"),
         dict(stars=2, prompt="Find 8/10 + 11/100.", svg=work3(8, 11, fs=36), a="80/100 + 11/100 = 91/100"),
         dict(stars=2, prompt="Find 15/100 + 6/10.", svg=work3(6, 15, "ht", fs=36), a="15/100 + 60/100 = 75/100"),
         dict(stars=2, prompt="Find the missing number.", svg=xeq([(3, 10), "+", (None, 100), "=", (52, 100)], fs=40), a="22/100 (30/100 + 22/100 = 52/100)"),
-        dict(stars=3, prompt="Find 3/10 + 2/10 + 7/100.", svg=col(xeq([(3, 10), "+", (2, 10), "+", (7, 100)], fs=32), xeq(["=", (None, 10), "+", (7, 100)], fs=32),
-                                                                   xeq(["=", (None, 100), "+", (7, 100)], fs=32), xeq(["=", (None, 100)], fs=32), gap=0),
+        dict(stars=3, prompt="Find 3/10 + 2/10 + 7/100.", svg=col(xeq([(3, 10), "+", (2, 10), "+", (7, 100), "=", (None, 10), "+", (7, 100)], fs=32),
+                                                                   xeq(["=", (None, 100), "+", (7, 100), "=", (None, 100)], fs=32), gap=0),
              a="5/10 + 7/100 = 50/100 + 7/100 = 57/100"),
         dict(stars=3, prompt="Mona reads 4/10 of a book on Monday. Mona reads 35/100 on Tuesday. Find how much Mona reads in all.",
              svg=work3(4, 35, fs=34), a="40/100 + 35/100 = 75/100 of the book"),
     ],
     exit=[
-        dict(wide=True, prompt="Find 5/10 + 7/100.", svg=work3(5, 7, fs=34), a="50/100 + 7/100 = 57/100"),
-        dict(wide=True, prompt="Find 2/100 + 6/10.", svg=work3(6, 2, "ht", fs=34), a="2/100 + 60/100 = 62/100"),
+        dict(wide=True, prompt="Find 5/10 + 7/100.", svg=xeq([(5, 10), "+", (7, 100), "=", (None, 100), "+", (7, 100), "=", (None, 100)], fs=40), a="50/100 + 7/100 = 57/100"),
+        dict(wide=True, prompt="Find 2/100 + 6/10.", svg=xeq([(2, 100), "+", (6, 10), "=", (2, 100), "+", (None, 100), "=", (None, 100)], fs=40), a="2/100 + 60/100 = 62/100"),
     ],
 )
 

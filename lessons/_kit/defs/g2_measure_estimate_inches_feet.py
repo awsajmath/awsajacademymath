@@ -61,17 +61,17 @@ L = dict(
         stem="The ___ is about ___ inches long.",
     ),
     ido=[
-        dict(prompt="Measure the pencil.", svg=ruler(6, 60, 5, "pencil"), work=IN, a="5 inches",
+        dict(prompt="Find the length of the pencil.", svg=ruler(6, 60, 5, "pencil"), work=IN, a="5 inches",
              notes="DO: Point to 0. SAY: “The pencil starts at 0.” Slide your finger to the tip: 5. SAY: “The pencil is 5 inches long.”"),
-        dict(prompt="A classroom door is tall. Circle the better unit.", work=UNIT, a="feet",
+        dict(prompt="Circle the better unit for a classroom door.", work=UNIT, a="feet",
              notes="THINK ALOUD: “A door is much longer than my hand. Feet is the bigger unit.” Hold up a 1-foot ruler beside the door."),
         dict(prompt="A ruler is 1 foot long. How many inches is 1 foot?", svg=ruler(12, 30), work=IN, a="12 inches",
              notes="DO: Count the inches on a real 12-inch ruler: 1 to 12. SAY: “1 foot is 12 inches.”"),
     ],
     wedo=[
-        dict(prompt="Measure the crayon.", svg=ruler(6, 60, 3, "crayon"), work=IN, a="3 inches",
+        dict(prompt="Find the length of the crayon.", svg=ruler(6, 60, 3, "crayon"), work=IN, a="3 inches",
              notes="Partners: A checks the start is at 0, B reads the end. Say the stem together."),
-        dict(prompt="Measure the key.", svg=ruler(6, 60, 2, "key"), work=IN, a="2 inches",
+        dict(prompt="Find the length of the key.", svg=ruler(6, 60, 2, "key"), work=IN, a="2 inches",
              notes="ASK: “Where does the key start? Where does it end?” Read the number at the end."),
         dict(prompt="About how long is a classroom door? Circle.", work=choices(["7 inches", "7 feet"]), a="7 feet",
              notes="ASK: “Is a door as long as 7 paper clips?” (No.) “As long as 7 rulers?” (Yes, about.)"),
@@ -79,17 +79,17 @@ L = dict(
              notes="SAY: “It starts at 1, not 0. Count the spaces: 1 to 2, 2 to 3, 3 to 4, 4 to 5.” That is 4 inches. Check: 5 − 1 = 4."),
     ],
     youdo=[
-        dict(stars=1, prompt="Measure the eraser.", svg=ruler(6, 60, 2, "eraser"), work=IN, a="2 inches"),
-        dict(stars=1, prompt="Measure the ribbon.", svg=ruler(6, 60, 6, "ribbon"), work=IN, a="6 inches"),
-        dict(stars=1, prompt="A pencil is short. Circle the better unit.", work=UNIT, a="inches"),
+        dict(stars=1, prompt="Find the length of the eraser.", svg=ruler(6, 60, 2, "eraser"), work=IN, a="2 inches"),
+        dict(stars=1, prompt="Find the length of the ribbon.", svg=ruler(6, 60, 6, "ribbon"), work=IN, a="6 inches"),
+        dict(stars=1, prompt="Circle the better unit for a pencil.", work=UNIT, a="inches"),
         dict(stars=2, prompt="The spoon does not start at 0. Count the inches.", svg=ruler(6, 60, 3, "spoon", start=2), work=IN, a="3 inches (from 2 to 5)"),
         dict(stars=2, prompt="About how long is a teacher's desk? Circle.", work=choices(["4 inches", "4 feet"]), a="4 feet"),
         dict(stars=2, prompt="About how long is a pencil? Circle.", work=choices(["6 inches", "6 feet"]), a="6 inches"),
-        dict(stars=3, prompt="Tiny says the pencil is 6 inches long. True or false?", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
+        dict(stars=3, prompt="Circle True or False. Tiny says the pencil is 6 inches long.", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
         dict(stars=3, prompt="1 foot is 12 inches. How many inches are 2 feet?", work=fr("2 feet = {B}"), a="24 inches"),
     ],
     exit=[
-        dict(wide=True, prompt="Measure the crayon.", svg=ruler(6, 60, 4, "crayon"), work=IN, a="4 inches"),
+        dict(wide=True, prompt="Find the length of the crayon.", svg=ruler(6, 60, 4, "crayon"), work=IN, a="4 inches"),
         dict(wide=True, prompt="About how long is a car? Circle.", work=choices(["12 inches", "12 feet"]), a="12 feet"),
     ],
 )
@@ -101,7 +101,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We measure small things in inches with a ruler (start at 0) and estimate: small things in inches, big things in feet (1 foot = 12 inches): “The ___ is about ___ inches long.”</p>
 <div class="dnm"><b>Do not miss:</b> line up the end with 0, not with the edge of the ruler. When the object does not start at 0, count the inch spaces.</div>
 <h4>Key model</h4><p>A real 12-inch ruler, paper clips (about 1 inch), and a 1-foot strip to hold up beside big things.</p>
-<h4>Avoid</h4><p>Half inches (Grade 3). Converting feet to inches past 2 feet. Yards (next lesson).</p>
+<h4>Note</h4><p>The rulers on the sheet are not true size: measure real objects with a real ruler too.</p><h4>Avoid</h4><p>Half inches (Grade 3). Converting feet to inches past 2 feet. Yards (next lesson).</p>
 <h4>Standard and EE</h4><p>2.MD.A.3. EE.2.MD.3: order objects by length using non-standard units.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, odd and even, multiply, add to 100.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare 2 lengths.</li><li>Start measuring at 0.</li><li>1 m is longer than 1 cm.</li></ul>

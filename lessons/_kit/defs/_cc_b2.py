@@ -391,3 +391,29 @@ def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
     body += ruler_body(x0, ry, n, ppu, unit)
     W = x0 + n * ppu + 16
     return fit(svg._svg(W, ry + 52, body))
+
+
+def cmpb(n1, a, n2, b, diff="?", W=250, h=58, lw=96, wa=None, wb=None, fs=30):
+    """comparison bars for half-width cells (bigger numbers than _g2_w09.cmp): n1 has a (shorter, top), n2 has b.
+    The dashed gap is the difference with `diff` in it. a, b or diff may be '?' (red) or None (empty box to write in);
+    wa / wb = drawn lengths when a value is not a number."""
+    wa = wa or (a if isinstance(a, (int, float)) else 1)
+    wb = wb or (b if isinstance(b, (int, float)) else 1)
+    u = W / wb
+
+    def cell(x, y, w, v, fill):
+        if v is None:
+            return f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+        col = QRED if v == "?" else INK
+        return (f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" fill="{fill}" stroke="{INK}" stroke-width="2.4"/>'
+                f'<text x="{x+w/2:.1f}" y="{y+h/2+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="{700 if v == "?" else 400}" fill="{col}" text-anchor="middle">{v}</text>')
+    y2 = h + 22
+    body = (f'<text x="4" y="{4+h/2+8}" {F} font-weight="700" font-size="23">{n1}</text>' + cell(lw, 4, wa * u, a, "#dcebfa")
+            + f'<text x="4" y="{y2+h/2+8}" {F} font-weight="700" font-size="23">{n2}</text>' + cell(lw, y2, wb * u, b, "#e3f3dc"))
+    gx = lw + wa * u
+    body += f'<rect x="{gx:.1f}" y="4" width="{W-wa*u:.1f}" height="{h}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>'
+    if diff is not None:
+        col = QRED if diff == "?" else INK
+        body += f'<text x="{gx+(W-wa*u)/2:.1f}" y="{4+h/2+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" fill="{col}" text-anchor="middle">{diff}</text>'
+    out = svg._svg(lw + W + 6, y2 + h + 4, body)
+    return WR(out) if None in (a, b, diff) else out

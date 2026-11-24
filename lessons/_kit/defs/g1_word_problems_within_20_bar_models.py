@@ -84,7 +84,7 @@ L = dict(
              work=fr("? = {B}"), a="whole ?, parts 7 and 8 · 7 + 8 = 15 cars"),
         dict(stars=3, prompt="Some fish are in a tank. 6 more fish go in. Now there are 13 fish. How many fish were in the tank at first?", svg=bm(13, ["?", 6], W=BW),
              work=fr("? = {B}"), a="? + 6 = 13 · ? = 7 fish"),
-        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. True or false?", svg=bm(18, [9, "?"], W=BW), work=TF + EQ(18, "−", 9),
+        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + EQ(18, "−", 9),
              a="False. A part is missing, so subtract: 18 − 9 = 9 cookies."),
     ],
     exit=[

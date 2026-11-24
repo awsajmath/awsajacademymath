@@ -73,7 +73,7 @@ L = dict(
         dict(stars=2, prompt="Write 560 in words.", work=WORDS, a="five hundred sixty"),
         dict(stars=2, prompt="Write the numeral for 40 + 7 + 900.", work=NUM, a="947"),
         dict(stars=2, prompt="Write 805 in expanded form.", work=EXP2, a="800 + 5"),
-        dict(stars=3, prompt="Tiny writes three hundred four as 3004. True or false?", work=TF + fr("three hundred four = {B}"), a="False. Three hundred four is 304."),
+        dict(stars=3, prompt="Circle True or False. Tiny writes three hundred four as 3004.", work=TF + fr("three hundred four = {B}"), a="False. Three hundred four is 304."),
         dict(stars=3, prompt="Circle the 2 that are the same as 470.", work=choices(["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"]),
              a="400 + 70 and four hundred seventy"),
     ],

@@ -53,7 +53,7 @@ L = dict(
     ido=[
         dict(prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(TRI, 140), work=fr("{S} sides") + choices(["triangle", "square"]),
              a="3 sticks · triangle", notes="DO: Touch each stick: 1, 2, 3. Touch each ball: 1, 2, 3. SAY: “I used 3 sticks and 3 balls. I made a triangle.”"),
-        dict(prompt="Finish the square. Draw the last side.", svg=sticks(SQ, 130, missing=(2,)), a="a line along the dashed side",
+        dict(prompt="Complete the square. Draw the last side.", svg=sticks(SQ, 130, missing=(2,)), a="a line along the dashed side",
              notes="THINK ALOUD: “A square has 4 sides. I see 3 sticks. 1 is missing.” Draw it along the dashed line, ball to ball."),
     ],
     wedo=[
@@ -68,14 +68,14 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Count the sides.", svg=sticks(TRI2, 130), work=fr("{S} sides"), a="3"),
-        dict(stars=1, prompt="Finish the triangle. Draw the last side.", svg=sticks(TRI, 130, missing=(1,)), a="a line along the dashed side"),
+        dict(stars=1, prompt="Complete the triangle. Draw the last side.", svg=sticks(TRI, 130, missing=(1,)), a="a line along the dashed side"),
         dict(stars=1, prompt="Count the sticks and balls. Circle the shape you can build.", svg=kit(3, 3), work=choices(["triangle", "square"]), a="triangle"),
         dict(stars=2, prompt="Draw over the dashed lines. Count the sides.", svg=dotgrid(6, 5, 38, dashed=[BOXT]), work=fr("{S} sides"), a="a rectangle · 4 sides"),
         dict(stars=2, prompt="Count the sides.", svg=sticks(PENT, 130), work=fr("{S} sides"), a="5 sticks (a pentagon)"),
         dict(stars=2, prompt="Draw a triangle. Use the dots.", svg=dotgrid(5, 4, 40), a="any triangle: 3 straight sides, 3 corners"),
-        dict(stars=3, prompt="Tiny says: “I can build a square with 3 sticks.” True or false?", svg=kit(3, 4), work=TF + fr("A square needs {S} sticks."),
+        dict(stars=3, prompt="Circle True or False. Tiny says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("A square needs {S} sticks."),
              a="False. A square needs 4 sticks."),
-        dict(stars=3, prompt="Draw a shape with 4 sides. Make it not a square.", svg=dotgrid(6, 5, 38), a="for example a rectangle 3 dots by 1 dot"),
+        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 5, 38), a="for example a rectangle 3 dots by 1 dot"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(SQ, 120), work=fr("{S} sides") + choices(["triangle", "square"]), a="4 sticks · square"),
