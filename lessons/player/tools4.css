@@ -1,1 +1,14 @@
-/* styles for tools4.js */
+/* styles for tools4.js (it also uses the .tk classes in tools.css) */
+.t4 .tk-view{overflow:hidden}
+.t4-svg .t4-drag{cursor:grab;touch-action:none}
+.t4-svg .t4-drag:active{cursor:grabbing}
+.t4-svg .tk-sq{cursor:pointer}
+.t4-dig{transition:transform .6s ease,opacity .4s ease}
+.t4-words{display:flex;flex-wrap:wrap;gap:6px 8px;justify-content:center;padding:4px 0;font:700 18px Andika,sans-serif}
+.t4-words span{padding:3px 12px;border:2px solid #2f6fbd;border-radius:999px;background:#eef6ff;color:#1d2a3a}
+.t4-cap{color:#2f6fbd}
+.t4-data{font-weight:400;font-size:20px;color:#444}
+.t4-err{font:700 18px Andika,sans-serif;color:#d62839;padding:20px}
+.t4 .tk-btns button.t4-reset{background:#fff;border-color:#8a94a3;color:#555}
+.t4-range{width:160px;accent-color:#2f6fbd}
+.t4 .tk-out sup{font-size:.6em}
