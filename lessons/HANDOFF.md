@@ -2,6 +2,19 @@
 
 Written 24 Nov 2026 so a fresh Claude Code session can carry on from cold. Teacher and owner: Tim (Grade 5 teacher and curriculum coordinator, Awsaj Academy, Doha; time zone Asia/Qatar). Keep this file and the branch pushed after every step.
 
+## Fix next (Tim's last look, 24 Nov 21:20 Qatar; do these first)
+Screenshots: lessons/_kit/handoff/tim-feedback-2026-11-24/ (calc-cells-too-small.png, money-box-tiny.png, double-number-line-one-line.png).
+1. **Calculation cells still too small** (57 + 26 =, 506 − 248 = in the warm-up/check cells): small problem text, small answer box, small grid, lots of empty cell. Tim: "On these its still too small, not sure what rule we need or what design we need. Maybe no boxes? Maybe the whole area is graph paper within the box." Build each option on 2 or 3 sample cells (G2 and G4), show Tim, use his pick everywhere:
+   - (a) Whole cell is grid paper edge to edge (G4/5 8 mm squares, bigger for lower grades), the problem in large type across the top, no answer box: the answer is written on the grid.
+   - (b) Problem in large type (about 0.6 × ANS_H tall), a grid filling the rest of the cell width, and one large answer box under it about 2 × the digit height.
+   - (c) No grid in small cells: problem large and centered, answer box the same height as the digits and wide enough for the answer; grid only in full-width cells.
+   Add to check_layout.py: problem text, answer space and grid scale to the cell; FAIL when more than a set share (suggest 35%) of a calculation cell is empty.
+2. **Money cell** ("1 dollar. [ ] ¢", G3 Understand improper fractions low warm-up, defs/g3_understand_improper_fractions.py line 29): box tiny, wording odd. Use "1 dollar = [ ] ¢" with a full-size box (ANS_H) and a generic money picture (plain $1 note or 100¢ circle, lessons.coins_svg).
+3. **"Where is 5/4? Use the double number line."** (G3 Understand improper fractions, page 2): Tim reads it as an error, because the words say double number line but one line shows (labels above and below one line, plus a floating 1 1/4). Fix: draw two separate aligned lines (wholes and mixed numbers on the top line, quarters on the bottom line, dashed links between equal points), or change the wording to "Use the number line." Check every "double number line" item the same way: defs/g3_understand_improper_fractions.py, defs/g3_equivalent_fractions_on_a_number_line.py, defs/_w09_g3g4.py. New README rule: wording must match the picture.
+4. **Page caps still over** (Tim not yet answered): K 5 pages (cap 4), G2 6 (cap 5). Suggested: shorten G2's exit to one × and one ÷ fact, and move more K We Do to Extra Practice. G5's two exit problems take more than half a page (one exit problem for G3 to G5 too?). Ask Tim.
+5. **Teacher wording layout** (Tim): colored headings and shading per part, student-facing words first ("In this lesson we will ..."), teacher notes under. See README "Teacher wording layout". Not built.
+6. Then the rest of "Next steps, in order" below, then rebuild the 7 samples (scripts/samp.sh), run check_layout.py, and send them to Tim. Push to main only on his yes.
+
 ## Where things are
 - Repo: timjmills/awsajacademymath. Live site: GitHub Pages from `main` at https://timjmills.github.io/awsajacademymath/ (live commit ce52fb6, 171 lessons in lessons/index.json).
 - Work branch: `drafts-w09` (draft PR #1). Everything below that is "not live" sits here. Push to main ONLY when Tim approves the samples.
@@ -69,6 +82,7 @@ Everything from the 24 Nov session is on drafts-w09 under lessons/_kit/handoff/ 
 - history/review-w09/: W09 G3/G4 review (PDFs, pages, html, scripts).
 - history/scripts/: one-off scripts used while building (notes = teacher-note writers per grade, warm and warmK = warm-up builders, variety = problem-variety fixes).
 - history/task-notes/: thread task notes from the project folder.
+- tim-feedback-2026-11-24/: Tim's last three screenshots (see Fix next).
 Design docs elsewhere in the repo: lessons/README.md (design rules), lessons/_kit/TOOLS_SPEC.md, lessons/_kit/TOOLS_CATALOGUE.md, lessons/_kit/WORDBANK.md, lessons/_kit/SPACED.md, lessons/_kit/decisions/.
 
 ## Next steps, in order

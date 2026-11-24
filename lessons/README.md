@@ -271,6 +271,9 @@ Tim's rules for every student sheet (24 Nov). Build to them, and check every she
 
 Answers so far: "twice as tall" read as taller boxes, not yet confirmed.
 
+**Still failing (Tim, 24 Nov, last look; screenshots in lessons/_kit/handoff/tim-feedback-2026-11-24/):** calculation cells such as 57 + 26 and 506 − 248 still look too small: the printed problem, the answer box and the grid sit small in a mostly empty cell. Tim: "not sure what rule we need or what design we need. Maybe no boxes? Maybe the whole area is graph paper within the box." Size rule to add to check_layout.py: the problem text, the answer space and any grid scale to the cell, and no more than a set share of the cell (suggest 35%) is left empty; FAIL above it. Layout options for Tim to pick are in HANDOFF "Fix next".
+**Wording must match the picture:** if the words say "double number line" (or two bars, three groups), the picture shows exactly that. Check every item where the stem names a model.
+
 ## Lesson content rules (every grade)
 - Fidelity: each lesson follows its White Rose small step (Teaching Guide, slides, worksheet, answers) or, for a custom lesson,
   its CCSS standard and Essential Element. Simplify for SPED and ELL students (2 to 3 years below grade level, Arabic L1), keep the objective.
