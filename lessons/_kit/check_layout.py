@@ -566,7 +566,10 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if want not in t: add('FAIL', npages - 1, 'Exit ticket', 'selfcheck', f'self-check is missing "{want}" (reads "{t}")')
 
     # ---- text
-    if html: F.extend(check_text(html, rep))
+    if html:                       # the lesson and step titles keep the site's (White Rose) spelling for now
+        for t in (L.get('title'), L.get('wrm')):
+            if t: html = html.replace(t, ' ')
+        F.extend(check_text(html, rep))
     return F
 
 

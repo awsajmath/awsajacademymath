@@ -9,7 +9,8 @@ from defs._k_w09 import tfn, trk
 from defs._k_w11 import pwc
 from defs._k_w13 import nline, think, RED
 from defs.k_number_bonds_to_10 import wtowers
-from defs._yb01 import (w4, wcount, wtrack, wtens, take_row, plain_row, nl10, vis, big, fr, choices, TF, beside, MINUS)
+from defs.k_number_bonds_to_10 import wlines
+from defs._yb01 import (warrow, w4, wcount, wtrack, wtens, take_row, plain_row, nl10, vis, big, fr, choices, TF, beside, MINUS)
 
 M = MINUS
 
@@ -24,9 +25,9 @@ STEM = "If ___ is the whole and ___ is a part, then the other part must be ___."
 
 W4, WARM = w4([
     wcount(8),
-    dict(q=f'Circle the <b>taller</b> tower.{vis(wtowers(3, 6, s=22))}', a="the tower on the right", slide="Circle the taller tower.", strand="Height", when="last term"),
+    dict(q=f'Circle the <b>longer</b> line.{vis(wlines(210, 120))}', a="the top line", slide="Circle the longer line.", strand="Length", when="last term"),
     wtrack("Count in 10s.", [40, 50, 60, None], 70),
-    wtens(9),
+    warrow(90),
 ])
 
 L = dict(
@@ -37,11 +38,11 @@ L = dict(
     ican="I can find the missing number in a number sentence.",
     ccss="K.OA.A.1, 1.OA.D.8",
     wrm="WRM Year 1 · Spring Block 2 · Step 10",
-    warm_domains=["Counting", "Height", "Count in 10s", "Place value"],
+    warm_domains=["Counting", "Length", "Count in 10s", "Number line"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find 1 less than 6.{vis(trk([None, 6, 7], **T))}', a="5", slide="Find 1 less than 6."),
-        dict(q=f'Complete.{big("9 − 4 = 5")}{big("9 − 5 = {B}")}', a="4", slide="9 − 4 = 5. So 9 − 5 = ___"),
+        dict(q=f'Find 1 less than 6.{big("1 less than 6 is {B}")}', a="5", slide="Find 1 less than 6."),
+        dict(q=f'9 − 4 = 5. Complete.{big("9 − 5 = {B}")}', a="4", slide="9 − 4 = 5. So 9 − 5 = ___"),
         dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 4], r=24))}', a="7", slide="The parts are 3 and 4. Find the whole."),
     ],
     intro=dict(
@@ -110,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> ask “Is the box a part or the whole?” A part can never be bigger than the whole.</div>
 <h4>Key model</h4><p>Part-whole model with counters, First, Then, Now stories, a 0 to 10 number line.</p>
 <h4>Avoid</h4><p>Adding every number in sight (5 + 9 = 14 for 5 + ___ = 9). Kindergarten numbers stay within 10.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), height (last term), count in 10s (last month), tens (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count in 10s (last month), number line to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 less than 6 is 5.</li><li>Related facts: 9 − 4 = 5, so 9 − 5 = 4.</li><li>Find the whole: 3 and 4 make 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot find the whole from 2 parts, stay with part-whole counters before any boxes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>missing number</b> = the number in the box</li><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li></ul>
@@ -130,8 +131,8 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Point to each picture as you read. Frames: “There are ___.” “This tower is taller.”",
-    tier2="Touch each counter once; stand real cube towers side by side; count in 10s on fingers; slide a finger along each rod: “10.”")
+    ell="Point to each picture as you read. Frames: “There are ___.” “This line is longer.”",
+    tier2="Touch each counter once; lay a pencil along each line; count in 10s on fingers; count the tens along the line: 10, 20, 30.")
 PW = lambda w, a, b, ans=None: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **({"answer": ans} if ans is not None else {}))
 NLF = lambda start, n, ans=None: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [start],
                                    "jumps": [[start + i, start + i + 1, ""] for i in range(n)]}

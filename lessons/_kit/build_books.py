@@ -649,7 +649,7 @@ def index_html(manifest):
             meta = f"{b['pages']} pages · {b['mb']:.1f} MB"
             prog = f"{b['ready']} of {b['total']} lessons ready" + (f" · {b['total'] - b['ready']} coming soon" if b['total'] > b['ready'] else '')
             pct = round(100 * b['ready'] / b['total']) if b['total'] else 0
-            cards += (f'<a class="{cls}" href="{esc(b["href"])}" download>'
+            cards += (f'<a class="{cls}" href="{esc(b["href"])}" target="_blank" rel="noopener">'
                       f'<span class="lab">{esc(b["label"])}</span><span class="nm">{esc(b["name"])}</span>'
                       f'<span class="wk">{esc(b["weeks"])}</span><span class="bar"><i style="width:{pct}%"></i></span>'
                       f'<span class="pr">{esc(prog)}</span><span class="meta">↓ PDF · {esc(meta)}</span></a>')
@@ -670,12 +670,12 @@ nav {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }}
 nav a {{ color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 4px 12px; font-size: 14px; font-weight: 600; }}
 main {{ padding: 8px 16px 40px; }}
 h2 {{ font-size: 21px; margin: 26px 0 10px; color: var(--navy); }}
-.grid {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }}
+.grid {{ display: flex; flex-wrap: wrap; gap: 10px; }}
 .book {{ display: flex; flex-direction: column; gap: 3px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
-  text-decoration: none; color: inherit; min-width: 0; }}
+  text-decoration: none; color: inherit; min-width: 0; flex: 1 1 230px; max-width: 100%; }}
 .book:hover {{ border-color: var(--navy); box-shadow: 0 2px 10px rgba(31,78,140,.12); }}
 .book.none {{ background: transparent; border-style: dashed; color: #888; }} .book.none .lab {{ color: #aaa; }}
-.book.year {{ background: var(--light); border-color: #a0b4ce; grid-column: 1 / -1; }}
+.book.year {{ background: var(--light); border-color: #a0b4ce; flex-basis: 100%; }}
 .lab {{ font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--orange); }}
 .nm {{ font-weight: 700; font-size: 16.5px; line-height: 1.25; }}
 .wk, .pr {{ font-size: 13px; color: var(--ink2); }}

@@ -44,7 +44,7 @@ L = dict(
         stem="The number after ___ is ___. The number before ___ is ___.",
     ),
     ido=[
-        dict(prompt="Add 1 cube each time. Complete the number track.", svg=svg.stack(svg.side_by_side(b10(18, s=12), b10(19, s=12), b10(20, s=12), gap=64), trk([18, 19, 20, None, None, None], **T), gap=14),
+        dict(prompt="Count forwards. 1 more each time. Complete the number track.", svg=trk([18, 19, 20, None, None, None], **T),
              work=fr("After 20: {B}"), a="21, 22, 23. The number after 20 is 21.",
              notes="DO: Show 18 in base 10. Add one cube: '19.' Add one more: 'ten ones make a second ten: 20.' SAY: '1 more than 20 is 21.' Fill 21, 22, 23."),
         dict(prompt="Count backwards. Complete the number track.", svg=trk([32, 31, None, None, None, None], **T),

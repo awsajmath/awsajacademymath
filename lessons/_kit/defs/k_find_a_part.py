@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the box in 3 + ___ = 5 is the missing part, not the total. Never add the two numbers you can see (3 + 5 = 8 is bigger than the whole). Use bonds, not counting.</div>
 <h4>Key model</h4><p>Part-whole model with counters: the whole on top, one part shown, the other part hidden (a closed hand or a cup).</p>
 <h4>Avoid</h4><p>The − sign and the 5 − 3 = ___ form. That is the next step. Do not say “take away” or “minus” yet.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), height (last term), count in 10s (last month), count to 100 (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count in 10s (last month), count to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: what goes with 2 to make 4?</li><li>Part-whole model: which circle is the whole?</li><li>Find the whole from 2 parts: 4 and 4 make 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not fluent, finding a part becomes counting. Secure bonds to 5 and 10 with counters first, and run the TA pre-teach (3 red + 1 yellow counters on a part-whole mat) before 3 + ___ = 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>the other part</b> = the missing part</li></ul>
@@ -133,8 +133,8 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    ell="Point to each picture as you read. Frames: “There are ___.” “This tower is the shortest.”",
-    tier2="Touch each apple once; stand real cube towers side by side; count in 10s on fingers; count forwards on the hundred square from 88.")
+    ell="Point to each picture as you read. Frames: “There are ___.” “This line is the shortest.”",
+    tier2="Touch each apple once; lay a pencil along each line; count in 10s on fingers; count forwards on the hundred square from 88.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find what goes with 2 to make 4.", steps=['Count the red: 2.', 'Count the empty circles: 2.', 'Write 2.'], tools=[{"k": "partwhole", "whole": 4, "parts": [2, "?"], "answer": 2}, {"k": "counters", "n": 4}],
         point="Bonds within 10: what goes with 2 to make 4?", say="“2 plus what is equal to 4?”",
@@ -240,10 +240,10 @@ for p, g in zip(L["exit"], [
 from defs._yb01 import w4, wpics, wtrack, beside, vis
 L["warm4"], L["warm"] = w4([
     wpics("apple", 7, "apples"),
-    dict(q=f'Circle the <b>shortest</b> tower.{vis(wtowers(4, 6, 2, s=22))}', a="the 3rd tower", slide="Circle the shortest tower.", strand="Height", when="last term"),
+    dict(q=f'Circle the <b>shortest</b> line.{vis(wlines(160, 220, 90))}', a="the bottom line", slide="Circle the shortest line.", strand="Length", when="last term"),
     wtrack("Count in 10s.", [10, 20, None, 40], 30),
     wtrack("Count forwards.", [88, 89, None, 91], 90, strand="Count to 100", when="last week"),
 ])
-L["warm_domains"] = ["Counting", "Height", "Count in 10s", "Count to 100"]
+L["warm_domains"] = ["Counting", "Length", "Count in 10s", "Count to 100"]
 L["student_intro"] = "In this lesson we will find the other part when we know the whole and 1 part."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

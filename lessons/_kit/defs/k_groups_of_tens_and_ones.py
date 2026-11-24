@@ -18,7 +18,7 @@ W4, WARM = w4([
     wpics("ball", 6, "balls"),
     wshape("circle", ("square", "tri", "circle"), "the circle (on the right)"),
     wcmp("bigger", [18, 13], 18),
-    dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 2], r=30))}', a="5", slide="The parts are 3 and 2. Find the whole.", strand="Part-whole", when="last week"),
+    dict(q=f'Find the whole.{big("3 + 2 = {B}")}', a="5", slide="3 + 2 = ___", strand="Part-whole", when="last week", calc=True),
 ])
 
 L = dict(
@@ -33,7 +33,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count the counters.{vis(tfn(14, cell=22))}{big("{B}")}', a="14", slide="Count the counters."),
-        dict(q=f'Count forwards.{vis(trk([37, 38, 39, None], **T))}', a="40", slide="Count forwards: 37, 38, 39, ___"),
+        dict(q=f'Count forwards.{big("37, 38, 39, {B}")}', a="40", slide="Count forwards: 37, 38, 39, ___"),
         dict(q=f'Count in 10s.{vis(rods(5, s=14, gap=6))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
     ],
     intro=dict(
@@ -122,7 +122,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “___ is bigger.”",
-    tier2="Touch each ball once; trace each shape; find both numbers on a number track; put 3 and 2 counters together.")
+    tier2="Touch each ball once; trace each shape; find both numbers on a number track; put 3 and 2 counters together and count them all.")
 BU = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
 PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
 for p, g in zip(L["prereq"], [

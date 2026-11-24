@@ -57,7 +57,7 @@
    "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-add-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
    "ccss": "1.NBT.C.4"
   },
@@ -1187,7 +1187,8 @@
    "title": "Subtract from mixed numbers",
    "path": "lessons/g3-subtract-from-mixed-numbers/",
    "sheet": "lessons/g3-subtract-from-mixed-numbers/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-subtract-from-mixed-numbers/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
@@ -2233,7 +2234,7 @@
    "path": "lessons/k-count-from-20-to-50/",
    "sheet": "lessons/k-count-from-20-to-50/sheet.pdf",
    "extra": "lessons/k-count-from-20-to-50/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
@@ -2265,7 +2266,7 @@
    "path": "lessons/k-doubles/",
    "sheet": "lessons/k-doubles/sheet.pdf",
    "extra": "lessons/k-doubles/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 4",
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
@@ -2318,7 +2319,7 @@
    "path": "lessons/k-groups-of-tens-and-ones/",
    "sheet": "lessons/k-groups-of-tens-and-ones/sheet.pdf",
    "extra": "lessons/k-groups-of-tens-and-ones/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 4",
    "ccss": "K.NBT.A.1, 1.NBT.B.2"
   },
@@ -2339,7 +2340,7 @@
    "path": "lessons/k-missing-number-problems/",
    "sheet": "lessons/k-missing-number-problems/sheet.pdf",
    "extra": "lessons/k-missing-number-problems/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 10",
    "ccss": "K.OA.A.1, 1.OA.D.8"
   },
@@ -2402,7 +2403,7 @@
    "path": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
    "sheet": "lessons/k-subtraction-take-away-cross-out-how-many-left/sheet.pdf",
    "extra": "lessons/k-subtraction-take-away-cross-out-how-many-left/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 14",
    "ccss": "K.OA.A.1"
   },
@@ -2424,7 +2425,7 @@
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
    "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },
@@ -2465,7 +2466,7 @@
    "path": "lessons/k-write-number-sentences/",
    "sheet": "lessons/k-write-number-sentences/sheet.pdf",
    "extra": "lessons/k-write-number-sentences/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
   },
