@@ -113,8 +113,8 @@ def clocks(times, r=70, gap=40, letters=True, **kw):
 
 
 def clock_digi(h, m, r=80, gap=40):
-    """a blank clock beside a digital time (draw the hands to show the time)."""
-    return nc(svg.side_by_side(digi(f"{h}:{m:02d}"), blank(r), gap=gap))
+    """a digital time above a big blank clock (draw the hands to show the time)."""
+    return nc(svg.stack(digi(f"{h}:{m:02d}", w=170, h=74, fs=44), blank(r), gap=10))
 
 
 def line12(arrow=None, unit=46, fs=26, lo=1, hi=12):
@@ -237,3 +237,14 @@ def ans_row(*words):
 
 def twobox(a_text, b_text):
     return fr(a_text) + fr(b_text)
+
+
+def blank5(r=88):
+    """a clock face with no hands and the minutes (5, 10 ... 60) round the outside: draw the hands."""
+    return clk(None, hands=False, five=True, r=r)
+
+
+def count5(vals, cell=64, h=58, fs=28):
+    """a row of boxes counting in 5s (None = an empty box to write in)."""
+    from defs._k_w09 import trk
+    return trk(vals, cell=cell, h=h, fs=fs)
