@@ -56,7 +56,7 @@
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
-  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕ Extra Practice</button>
+  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕ Extra</button>
   <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
   <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
 </div>`);

@@ -253,7 +253,8 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
 .warmrow.w4 .cell { min-height: calc(60mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
-.warmrow.w4 .cell > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
+.warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
+.warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
 .warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
 .warmrow.w4 .cell > p.ans, .warmrow.w4 .cell > .gwrap, .warmrow.w4 .cell > .vis, .warmrow.w4 .cell > p, .warmrow.w4 .cell > .choices { margin-left: 6mm; margin-right: 6mm; }
 .warmrow.w4 .cell .vis { flex: 1 1 auto; min-height: calc(var(--wpic) * 1.2 * var(--k)); }
@@ -430,7 +431,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
     w = max(_em(_text(text)), 2) * 1.06
-    f = min(.8 * H_, (avail - 20) / w)                                # type: big, but the line fits the band
+    w = max(_em(_text(text)), 2) * 1.18
+    f = min(.72 * H_, (avail - 30) / w)                                # type: big, but the line fits the band
     rows = calc_rows(_text(text))
     band = f * 1.35 + 5 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
@@ -553,7 +555,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
-        if not fits or _needs_full(_num_space(c, G_), G_):
+        if _needs_full(_num_space(c, G_), G_):            # Tim, Q2: a whole row only when the picture needs it
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             c = _answers(gridify(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'), G_, 176, .72, True)[0]
             wc.append(_num_space(c, G_, avail=176, hmax=48))
@@ -570,7 +572,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
         if RH.is_calc(p):
-            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=60)
+            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=38 if WIDE_CHK >= 0 else 60)
         q = _vis(_pull(p['q']))
         wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
         narrow = WIDE_CHK >= 0 and not wide
