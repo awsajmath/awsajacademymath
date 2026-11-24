@@ -40,7 +40,7 @@ L = dict(
         vocab=[("split the divisor", "8 = 2 × 4, so ÷ 8 is ÷ 2, then ÷ 4"),
                ("one step at a time", "divide by one number, then by the other"),
                ("efficient", "quick and accurate for these numbers")],
-        svg=row(split_array(8, 5, 4), C(["40", "20", "5"], ["÷ 2", "÷ 4"]), gap=40),
+        svg=row(split_array(8, 4, 4), C(["32", "16", "4"], ["÷ 2", "÷ 4"]), gap=40),
         rule="To divide by 8, split 8 into 2 × 4: divide by 2, then by 4. Split the divisor with ×, never with +.",
         stem="___ = ___ × ___, so I divide by ___, then by ___.",
     ),
@@ -82,8 +82,8 @@ L = dict(
              a="2, 3, 4, 6 and 7 (2,436 ÷ 2 = 1,218, ÷ 3 = 812, ÷ 4 = 609, ÷ 6 = 406, ÷ 7 = 348)"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="192 ÷ 6. Divide by 2, then by 3.", svg=C(["192", None, None], ["÷ 2", "÷ 3"]), a="96, then 32. 192 ÷ 6 = 32"),
-        dict(wide=True, work=S("16 ÷ 4 = □", "1,600 ÷ 4 = □"), prompt="Use a known fact to work out 1,600 ÷ 4.", a="4 · 400"),
+        dict(wide=True, work=f'<p class="frame">396 ÷ 6 = {BOX}</p>', prompt="Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.", svg=C(["396", None, None], ["÷ 2", "÷ 3"]), a="396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66"),
+        dict(wide=True, work=f'<p class="big">1,200 ÷ 4 = {BOX}</p>', prompt="12 ÷ 4 = 3. Use this fact to work out 1,200 ÷ 4.", a="300 (12 hundreds ÷ 4 = 3 hundreds)"),
     ],
 )
 
@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters or a dot array: halve, then share.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, multiplication charts (read down the column) and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: dividing in two steps with a split divisor. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>192 ÷ 6 = 32. Shows: ÷ 2, then ÷ 3.</li><li>1,600 ÷ 4 = 400. Shows: uses a known fact.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>396 ÷ 6: 198, then 66. Shows: splits 6 into 2 × 3 and divides in two steps.</li><li>12 ÷ 4 = 3, so 1,200 ÷ 4 = 300. Shows: scales a known fact by 100.</li></ul>
 <h4>Show call</h4><p>“Tiny works out 486 ÷ 9 as 486 ÷ 3, then ÷ 3. Is that right?” (Yes: 162, then 54, because 3 × 3 = 9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ = ___ × ___, so I divide by ___, then by ___.” “This way is quicker because ___.”</p><h4>Support</h4><p>Dot arrays, counters, multiplication chart.</p>""",
@@ -199,10 +199,10 @@ for p, g in zip(L["youdo"], [
         reveals="Links the split divisor to no remainder."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="÷ 6 in two steps.", ell="Read the prompt aloud. Frame: “192 divided by 2 is ___.”",
-        tier2="Allow counters.", watch="Writing 96 and stopping. Response: “Now ÷ 3.”",
-        reveals="Divides in two steps: 32."),
-    _gd(point="Use a known fact.", ell="Frame: “16 hundreds divided by 4 is ___ hundreds.”",
-        tier2="Allow a place value chart.", watch="Writing 4,000. Response: “16 hundreds ÷ 4 is 4 hundreds.”",
-        reveals="Scales a fact: 400."),
+    _gd(point="÷ 6 in two steps.", ell="Read the prompt aloud. Frame: “396 divided by 2 is ___.”",
+        tier2="Allow short division for each step.", watch="Writing 198 and stopping. Response: “Now ÷ 3.”",
+        reveals="Divides in two steps: 66."),
+    _gd(point="Use a known fact.", ell="Frame: “12 hundreds divided by 4 is ___ hundreds.”",
+        tier2="Allow a place value chart.", watch="Writing 3,000. Response: “12 hundreds ÷ 4 is 3 hundreds.”",
+        reveals="Scales a fact by 100: 300."),
 ]): p["guide"] = g

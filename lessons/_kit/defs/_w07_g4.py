@@ -27,24 +27,33 @@ HEADS = ["O", "T", "H", "Th", "TTh"]
 
 # ---------------------------------------------------------------- column method (long multiplication)
 def lmul(top, bot, p1=None, p2=None, total=None, labels=None, heads=True, cols=4, cell=50, fs=30, ink=INK,
-         zero_red=True, write=None):
+         zero_red=True, write=None, xrow=False):
     """2-digit × 2-digit column method on squared paper: a sign column and `cols` digit columns.
     Rows: top number, × bottom number, ones row (p1), tens row (p2), total. Each of p1 / p2 / total is a string
     right-aligned in the columns (None or '' = empty cells to write in; ' ' = empty cell; '?' = a yellow box
     for a missing digit). The last digit of p2 is drawn red when it is the placeholder 0.
-    labels = (text beside p1, text beside p2), e.g. ('(23 × 1)', '(23 × 30)')."""
+    labels = (text beside p1, text beside p2), e.g. ('(23 × 1)', '(23 × 30)').
+    xrow = add a short tinted strip under each partial product row for the small exchanged digits."""
     hh = 30 if heads else 0
+    xs = round(cell * 0.5) if xrow else 0
+    # top of each row: top, bot, p1, p2, total (a strip of height xs follows p1 and p2)
+    ry = [0, cell, 2 * cell, 3 * cell + xs, 4 * cell + 2 * xs]
     lw = 0
     if labels:
         lw = max(len(t) for t in labels if t) * fs * 0.42 + 24
     ncol = cols + 1
     Wd = 8 + ncol * cell + lw
-    Hd = 8 + hh + 5 * cell
+    Hd = 8 + hh + 5 * cell + 2 * xs
     ox, oy = 4, 4 + hh
     body = ""
     for r in range(5):
         for c in range(ncol):
-            body += _cell(ox + c * cell, oy + r * cell, cell)
+            body += _cell(ox + c * cell, oy + ry[r], cell)
+    if xrow:
+        for r in (2, 3):
+            for c in range(ncol):
+                body += (f'<rect x="{ox + c * cell:.1f}" y="{oy + ry[r] + cell:.1f}" width="{cell}" height="{xs}" '
+                         f'fill="#fff8d6" stroke="#b9c9d8" stroke-width="1.4" stroke-dasharray="4 3"/>')
     if heads:
         names = ["Th", "H", "T", "O"][-cols:] if cols <= 4 else (["TTh", "Th", "H", "T", "O"][-cols:])
         for i, nm in enumerate(names):
@@ -59,7 +68,7 @@ def lmul(top, bot, p1=None, p2=None, total=None, labels=None, heads=True, cols=4
         s = str(s)
         for i, ch in enumerate(reversed(s)):
             c = ncol - 1 - i
-            x, y = ox + c * cell, oy + r * cell
+            x, y = ox + c * cell, oy + ry[r]
             if ch == "?":
                 body += f'<rect x="{x + 5}" y="{y + 5}" width="{cell - 10}" height="{cell - 10}" rx="5" fill="{YEL}" stroke="#9a7b00" stroke-width="2"/>'
                 blank = True
@@ -73,13 +82,12 @@ def lmul(top, bot, p1=None, p2=None, total=None, labels=None, heads=True, cols=4
     put(p2, 3, ink, red_last_zero=zero_red)
     put(total, 4, ink)
     x2 = ox + ncol * cell
-    body += f'<line x1="{ox}" y1="{oy + 2 * cell}" x2="{x2}" y2="{oy + 2 * cell}" stroke="#222" stroke-width="3"/>'
-    body += f'<line x1="{ox}" y1="{oy + 4 * cell}" x2="{x2}" y2="{oy + 4 * cell}" stroke="#222" stroke-width="3"/>'
-    body += f'<line x1="{ox}" y1="{oy + 5 * cell}" x2="{x2}" y2="{oy + 5 * cell}" stroke="#222" stroke-width="3"/>'
+    for yl in (ry[2], ry[4], ry[4] + cell):
+        body += f'<line x1="{ox}" y1="{oy + yl}" x2="{x2}" y2="{oy + yl}" stroke="#222" stroke-width="3"/>'
     if labels:
         for k, t in enumerate(labels):
             if t:
-                body += _t(x2 + 12, oy + (2 + k) * cell + cell / 2 + 8, t, round(fs * 0.7), w="700", fill="#666", anchor="start")
+                body += _t(x2 + 12, oy + ry[2 + k] + cell / 2 + 8, t, round(fs * 0.7), w="700", fill="#666", anchor="start")
     s = svg._svg(round(Wd), round(Hd), body)
     return W(s, blank if write is None else write)
 

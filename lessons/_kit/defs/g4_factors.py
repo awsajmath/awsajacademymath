@@ -24,8 +24,8 @@ L = dict(
         dict(low=dict(q=f'<p class="big">805 − 368 = {SBOX}</p>', a="437", slide="805 − 368 = ___"),
              high=dict(q=f'<p class="big">52,000 − 17,465 = {BOX}</p>', a="34,535", slide="52,000 − 17,465 = ___")),
         dict(low=dict(q=f'Circle the unit fraction.{choices(["3/5", "1/6", "2/3"])}', a="1/6", slide="Circle the unit fraction: 3/5, 1/6, 2/3"),
-             high=dict(q=f'Order from smallest to greatest: 1/3, 1/10, 1/5{lines(1)}', a="1/10, 1/5, 1/3", slide="Order from smallest to greatest: 1/3, 1/10, 1/5")),
-        dict(low=dict(q=f'A jug holds 9 L of water. You pour out 4 L. How much is left?<p class="big">{SBOX} L</p>', a="5 L", slide="A jug holds 9 L of water. You pour out 4 L. How much is left?"),
+             high=dict(q=f'Order from smallest to greatest: 1/3, 1/8, 1/4{lines(1)}', a="1/8, 1/4, 1/3", slide="Order from smallest to greatest: 1/3, 1/8, 1/4")),
+        dict(low=dict(q=f'A bucket has 24 L of water. 9 L is poured out. How much is left?<p class="big">{SBOX} L</p>', a="15 L", slide="A bucket has 24 L of water. 9 L is poured out. How much is left?"),
              high=dict(q=f'A tank has 45 L of water. 18 L is used, then 7 L is added. How much is in the tank now?<p class="big">{SBOX} L</p>', a="34 L", slide="A tank has 45 L of water. 18 L is used, then 7 L is added. How much is in the tank now?")),
         dict(low=dict(q=f'Recess is from 10:20 to 10:45. How long is it?<p class="big">{SBOX} minutes</p>', a="25 minutes", slide="Recess is from 10:20 to 10:45. How long is it?"),
              high=dict(q=f'Lunch is from 10:48 to 11:15. How long is it?<p class="big">{SBOX} minutes</p>', a="27 minutes", slide="Lunch is from 10:48 to 11:15. How long is it?")),
@@ -78,7 +78,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, work="", prompt="Find all the factors of 54.", a="1, 2, 3, 6, 9, 18, 27, 54"),
-        dict(wide=True, work=yes_no() + lines(1), prompt="Is 9 a factor of 74? Explain how you know.", a="No: 9 × 8 = 72 and 9 × 9 = 81, so 74 is not in the 9 times table"),
+        dict(wide=True, work=yes_no() + lines(1), prompt="Tiny says 17 has no factors. Is Tiny right? Explain.", a="No. 1 × 17 = 17, so 1 and 17 are factors of 17. 17 has only these 2 factors"),
     ],
 )
 
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters: try to make equal rows.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and multiplication charts (read down the column) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: finding factor pairs in order. Leave the ★★★ reasoning until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54. Shows: finds all factor pairs.</li><li>9 is not a factor of 74. Shows: uses facts to check.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54. Shows: finds all factor pairs.</li><li>Tiny says 17 has no factors: wrong, 17 has 1 and 17. Shows: 1 and the number itself are always factors.</li></ul>
 <h4>Show call</h4><p>“Is 7 a factor of 60? How do you know?” (No: 7 × 8 = 56 and 7 × 9 = 63.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a factor of ___ because ___ × ___ = ___.” “___ is not a factor of ___ because ___.”</p><h4>Support</h4><p>Counters, multiplication chart, factor bug template.</p>""",
@@ -197,7 +197,7 @@ for p, g in zip(L["exit"], [
     _gd(point="All factors in order.", ell="Read the prompt aloud. Frame: “The factors of 54 are ___.”",
         tier2="Allow a multiplication chart.", watch="Missing 3 and 18. Response: “Try 3.”",
         reveals="Finds all factors: 1, 2, 3, 6, 9, 18, 27, 54."),
-    _gd(point="Check a factor.", ell="Frame: “9 is not a factor of 74 because ___.”",
-        tier2="Allow a multiplication chart.", watch="Saying yes. Response: “Is 74 in the 9 times table?”",
-        reveals="Uses facts to check: no."),
+    _gd(point="1 and the number are always factors.", ell="Frame: “Tiny is wrong because 1 × 17 = ___.”",
+        tier2="Allow 17 counters: make 1 row of 17.", watch="Agreeing with Tiny. Response: “Can you make 1 row of 17?”",
+        reveals="Every number has 1 and itself as factors: 1 and 17."),
 ]): p["guide"] = g

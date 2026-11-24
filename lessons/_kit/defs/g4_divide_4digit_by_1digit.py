@@ -39,7 +39,7 @@ L = dict(
                ("exchange", "1 thousand left over makes 10 hundreds"),
                ("placeholder", "a 0 in the answer when a place has no groups")],
         svg=col(dmsb(), bus("2468", 2, "1234"), gap=18),
-        rule="Start with the thousands. Divide, multiply, subtract, then exchange what is left. Do the same in every place.",
+        rule="Start with the thousands. Divide, Multiply, Subtract, Bring down: bring what is left to the next digit and write it small (exchange). Do the same in every place.",
         stem="There are ___ groups of ___ in ___. I exchange ___ for ___.",
     ),
     ido=[
@@ -79,8 +79,10 @@ L = dict(
              svg=colmul("1045", "6", cell=52), work=f'<p class="big">{BOX} ÷ 6 = 1,045</p>', a="1,045 × 6 = 6,270"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="6,375 ÷ 5. Use short division.", svg=bus("6375", 5), a="6 ÷ 5 = 1 r 1, 13 ÷ 5 = 2 r 3, 37 ÷ 5 = 7 r 2, 25 ÷ 5 = 5. 6,375 ÷ 5 = 1,275"),
-        dict(wide=True, work="", prompt="9,624 ÷ 3. Use short division.", svg=bus("9624", 3), a="9 ÷ 3 = 3, 6 ÷ 3 = 2, 2 ÷ 3 = 0 r 2, 24 ÷ 3 = 8. 9,624 ÷ 3 = 3,208"),
+        dict(wide=True, work="", prompt="Work out 6,115 ÷ 5. Use short division.", svg=bus("6115", 5), a="6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3. 6,115 ÷ 5 = 1,223"),
+        dict(wide=True, work=f'<p class="frame">In the tens place I write {SBOX}</p><p class="frame">9,306 ÷ 3 = {BOX}</p>',
+             prompt="Work out 9,306 ÷ 3. What goes in the tens place?", svg=bus("9306", 3),
+             a="0 (no 3s in 0 tens). 9 ÷ 3 = 3, 3 ÷ 3 = 1, 0 ÷ 3 = 0, 6 ÷ 3 = 2. 9,306 ÷ 3 = 3,102"),
     ],
 )
 
@@ -105,7 +107,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters: exchange one thousand counter for 10 hundreds.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: 4-digit short division with exchanges. Leave the ★★★ two-step problem until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6,375 ÷ 5 = 1,275. Shows: exchanges in three places.</li><li>9,624 ÷ 3 = 3,208. Shows: writes the 0 in the tens.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6,115 ÷ 5 = 1,223. Shows: exchanges in three places.</li><li>9,306 ÷ 3 = 3,102, with 0 in the tens. Shows: writes the placeholder 0.</li></ul>
 <h4>Show call</h4><p>“4,215 ÷ 5 = 843. Why is there no thousands digit?” (4 thousands cannot make a group of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of ___ in ___.” “I exchange ___ for ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
@@ -157,7 +159,7 @@ for p, g in zip(L["wedo"], [
         watch="Writing 129. Response: “What goes in the tens?”"),
     _gd(point="Exchange when the first digit is small (Tiny).", say="“Can we exchange 3 thousands?”", student="“Tiny is wrong. 3,150 divided by 7 is 450.”",
         ell="Frame: “I exchange 3 thousands for 30 hundreds.”", tier2="Counters: swap 3 thousands for 30 hundreds.",
-        watch="Writing 0,450. Response: “No digit in the thousands: start with 4.”"),
+        watch="Writing the answer as 0,450. Response: “The 0 above the 3 only holds the place. The answer is 450.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Divide each place.",
@@ -197,9 +199,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Exchange in three places.", ell="Read the prompt aloud. Frame: “There are ___ fives in ___.”",
-        tier2="Allow a multiplication chart.", watch="Writing 1,275 r 0 or losing a remainder. Response: “Exchange each remainder.”",
-        reveals="Short division with exchanges: 1,275."),
-    _gd(point="0 in the tens.", ell="Frame: “There are no threes in 2, so I write ___.”",
-        tier2="Allow counters.", watch="Writing 328. Response: “Check: 328 × 3.”",
-        reveals="Writes the placeholder 0: 3,208."),
+        tier2="Allow a multiplication chart.", watch="Writing 1,001 (lost the remainders). Response: “Bring each 1 left over to the next digit.”",
+        reveals="Short division with exchanges: 1,223."),
+    _gd(point="0 in the tens.", ell="Frame: “There are no threes in 0, so I write ___.”",
+        tier2="Allow counters: the tens column is empty.", watch="Writing 312. Response: “Check: 312 × 3. What goes in the tens?”",
+        reveals="Writes the placeholder 0: 3,102."),
 ]): p["guide"] = g

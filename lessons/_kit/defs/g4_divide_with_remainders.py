@@ -26,7 +26,7 @@ L = dict(
         dict(low=dict(q=f'How many vertices does a pentagon have?<p class="big">{SBOX}</p>', a="5", slide="How many vertices does a pentagon have? ___"),
              high=dict(q=f'Name a quadrilateral with 4 right angles that is not a square.{lines(1)}', a="a rectangle", slide="Name a quadrilateral with 4 right angles that is not a square.")),
         dict(low=dict(q=f'A melon is 900 g. An apple is 200 g. How much heavier is the melon?<p class="big">{SBOX} g</p>', a="700 g", slide="A melon is 900 g. An apple is 200 g. How much heavier is the melon?"),
-             high=dict(q=f'<p class="big">750 g + 480 g = {SBOX} g</p>', a="1,230 g", slide="750 g + 480 g = ___ g")),
+             high=dict(q=f'A bag of rice is 750 g. A bag of lentils is 480 g. What is the total mass?<p class="big">{SBOX} g</p>', a="1,230 g", slide="A bag of rice is 750 g. A bag of lentils is 480 g. What is the total mass?")),
         dict(low=dict(q=f'Circle the fraction equal to 1/2.{choices(["2/4", "2/3", "1/4"])}', a="2/4", slide="Circle the fraction equal to 1/2: 2/4, 2/3, 1/4"),
              high=dict(q=f'<p class="big">3/4 = {SBOX}/8</p>', a="6", slide="3/4 = ___/8")),
     ],
@@ -48,7 +48,7 @@ L = dict(
              work=f'<p class="frame">17 ÷ 3 = {BOX} r {BOX}</p>', a="17 ÷ 3 = 5 r 2: 5 triangles, 2 sticks left",
              notes="SAY: 'Each ring is one triangle: 5 triangles. 2 sticks are left. They cannot make a triangle.' Write 17 ÷ 3 = 5 r 2. ASK: 'Could the remainder be 3?' (No: 3 sticks make another triangle.)"),
         dict(prompt="6,253 ÷ 4", svg=B("6253", 4), a="6 ÷ 4 = 1 r 2, 22 ÷ 4 = 5 r 2, 25 ÷ 4 = 6 r 1, 13 ÷ 4 = 3 r 1. 6,253 ÷ 4 = 1,563 r 1",
-             notes="THINK ALOUD with DMSB in each place. At the ones: '13 ÷ 4 = 3, 3 × 4 = 12, 13 − 12 = 1. There is no next place, so the 1 is the remainder.' Write r 1. CHECK: 1,563 × 4 + 1 = 6,253."),
+             notes="THINK ALOUD with DMSB in each place. At the ones: '13 ÷ 4 = 3, 3 × 4 = 12, 13 − 12 = 1. There is no digit left to bring down, so the 1 is the remainder.' Write r 1. CHECK: 1,563 × 4 + 1 = 6,253."),
         dict(prompt="Mo says 4,628 ÷ 5 = 924 r 8. Is Mo right?", svg=row(says_t("Mo", "4,628 ÷ 5 = 924 r 8", w=330, fs=24), B("4628", 5), gap=30),
              work=yes_no() + f'<p class="frame">4,628 ÷ 5 = {BOX} r {BOX}</p>', a="No. A remainder of 8 is more than 5, so there is another group of 5. 4,628 ÷ 5 = 925 r 3",
              notes="ASK: 'Can the remainder be 8 when we divide by 5?' (No: 8 has another 5 in it.) Redo: 4 ÷ 5 = 0 r 4, 46 ÷ 5 = 9 r 1, 12 ÷ 5 = 2 r 2, 28 ÷ 5 = 5 r 3. Answer 925 r 3."),
@@ -80,9 +80,9 @@ L = dict(
              a="303, 310, 317 or 324 (for example 303 ÷ 7 = 43 r 2)"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="5,327 ÷ 4. Use short division.", svg=B("5327", 4), a="5 ÷ 4 = 1 r 1, 13 ÷ 4 = 3 r 1, 12 ÷ 4 = 3, 7 ÷ 4 = 1 r 3. 5,327 ÷ 4 = 1,331 r 3"),
-        dict(wide=True, work=f'<p class="big">{BOX}</p>' + lines(1), prompt="What is the greatest remainder you can have when you divide by 6? Explain.",
-             a="5: a remainder of 6 would make another group of 6"),
+        dict(wide=True, work="", prompt="Work out 8,407 ÷ 4. Use short division.", svg=B("8407", 4), a="8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3. 8,407 ÷ 4 = 2,101 r 3"),
+        dict(wide=True, work=f'<p class="big">{BOX}</p>' + lines(1), prompt="When you divide by 8, what is the greatest possible remainder? Why?",
+             a="7: a remainder of 8 would make another group of 8"),
     ],
 )
 
@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Counters: make groups of the divisor and look at what is left.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: short division with a remainder. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5,327 ÷ 4 = 1,331 r 3. Shows: short division with a remainder.</li><li>Greatest remainder for ÷ 6 is 5. Shows: remainder less than the divisor.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8,407 ÷ 4 = 2,101 r 3. Shows: short division with a remainder.</li><li>Greatest remainder for ÷ 8 is 7. Shows: remainder less than the divisor.</li></ul>
 <h4>Show call</h4><p>“5,626 ÷ 5 = 1,124 r 6. Is it correct?” (No: 1,125 r 1.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ÷ ___ = ___ remainder ___.” “The remainder is less than ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
@@ -121,7 +121,7 @@ L["learn_guide"] = _gd(point="The remainder is what is left over, and it is less
 for p, g in zip(L["prereq"], [
     _gd(point="Short division, no remainder.", say="“One place at a time.”",
         ell="Frame: “848 divided by 4 is ___.”", tier2="DMSB card.",
-        watch="Writing 2,012. Response: “3 digits in, 3 digits out here.”"),
+        watch="Writing 21 (stopped after the tens). Response: “Divide every place, the ones too.”"),
     _gd(point="A fact with a remainder.", say="“How many 4s in 13? What is left?”",
         ell="Frame: “13 divided by 4 is ___ remainder ___.”", tier2="13 counters: ring groups of 4.",
         watch="Writing 3 r 4. Response: “4 left makes another group.”",
@@ -199,9 +199,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Short division with a remainder.", ell="Read the prompt aloud. Frame: “The remainder is ___.”",
-        tier2="Allow a multiplication chart.", watch="Writing 1,331 r 3 as 13,313. Response: “Write r before the remainder.”",
-        reveals="Divides and writes the remainder: 1,331 r 3."),
+        tier2="Allow a multiplication chart.", watch="Writing 211 r 3 (dropped the 0). Response: “0 tens ÷ 4 = 0. Write the 0.”",
+        reveals="Divides and writes the remainder: 2,101 r 3."),
     _gd(point="Remainder less than the divisor.", ell="Frame: “The greatest remainder is ___ because ___.”",
-        tier2="Allow counters.", watch="Writing 6. Response: “6 makes another group of 6.”",
-        reveals="Knows the remainder rule: 5."),
+        tier2="Allow counters.", watch="Writing 8. Response: “8 left makes another group of 8.”",
+        reveals="Knows the remainder rule: 7."),
 ]): p["guide"] = g

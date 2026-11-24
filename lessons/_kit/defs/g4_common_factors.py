@@ -98,7 +98,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, subtract, money, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>All factors of 15: 1, 3, 5, 15.</li><li>Is 4 a factor of 30? No.</li><li>Is 1 a factor of 13? Yes.</li></ul>
 <div class="dnm"><b>Gate:</b> if listing factors is not secure, use factor bugs and a multiplication chart (read down the column) first.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>common</b> = shared, in both</li><li><b>common factor</b> = a factor of both numbers</li><li><b>greatest common factor</b> = the biggest one</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>common</b> = shared, in both</li><li><b>common factor</b> = a factor of both numbers</li><li><b>greatest common factor</b> = the biggest one (White Rose says “highest common factor”; we use the CCSS words)</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it a factor of the first number? Of the second?”</li><li>“Which numbers are in both lists?”</li><li>“Which common factor is the greatest?”</li></ul>
 <h4>Routine</h4><p>List the factors of each number in order, ring the numbers in both lists, then find the greatest.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>14 and 21: two lists, ring 1 and 7.</li><li>9 and 15: a Venn diagram.</li><li>16 and 24: the greatest common factor, 8.</li></ol>

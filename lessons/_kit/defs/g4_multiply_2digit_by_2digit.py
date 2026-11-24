@@ -9,7 +9,7 @@ from defs.g4_recognise_equivalent_fractions import row
 from defs._g4_fractions import col
 from defs._w07_g4 import lmul, area
 
-M = lmul
+M = lambda *a, **k: lmul(*a, xrow=True, **k)   # dashed strip under each partial product for exchanged digits
 TINY = lambda name, t: says_t(name, t, w=360, fs=24)
 
 L = dict(
@@ -22,7 +22,7 @@ L = dict(
     wrm="WRM Year 5 · Spring Block 1 · Step 3",
     warm_domains=["Fractions", "Time", "Money", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">5/10 {SBOX} 7/10</p>', a="&lt;", slide="Write <, > or =: 5/10 ○ 7/10"),
+        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">5/8 {SBOX} 7/8</p>', a="&lt;", slide="Write <, > or =: 5/8 ○ 7/8"),
              high=dict(q=f'Write &lt;, &gt; or =.<p class="big">3/4 {SBOX} 3/6</p>', a="&gt; (quarters are bigger than sixths)", slide="Write <, > or =: 3/4 ○ 3/6")),
         dict(low=dict(q=f'Lunch starts at 12:10. It lasts 25 minutes. It ends at<p class="big">{SBOX}</p>', a="12:35", slide="Lunch starts at 12:10. It lasts 25 minutes. It ends at ___"),
              high=dict(q=f'A film starts at 11:50 a.m. It lasts 35 minutes. It ends at<p class="big">{SBOX}</p>', a="12:25 p.m.", slide="A film starts at 11:50 a.m. It lasts 35 minutes. It ends at ___")),
@@ -81,9 +81,10 @@ L = dict(
              work=f'<p class="frame">{BOX} tiles</p>', a="64 × 38 = 512 + 1,920 = 2,432 tiles"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="26 × 34. Use the column method.", svg=M("26", "34"), a="104 + 780 = 884"),
-        dict(wide=True, work=yes_no() + f'<p class="frame">53 × 42 = {BOX}</p>', prompt="Ali says 53 × 42 = 318. Is Ali right? Find the correct answer.",
-             svg=M("53", "42"), a="No. Estimate 50 × 40 = 2,000. 53 × 42 = 106 + 2,120 = 2,226"),
+        dict(wide=True, work="", prompt="Work out 23 × 14. Use the column method.", svg=M("23", "14"), a="23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"),
+        dict(wide=True, work=f'<p class="frame">Estimate: 50 × 60 = {BOX}</p><p class="frame">The mistake is {BOX}</p><p class="frame">47 × 63 = {BOX}</p>',
+             prompt="Kim says 47 × 63 = 423. Estimate to show Kim is wrong. Then find the mistake.",
+             svg=M("47", "63"), a="Estimate 50 × 60 = 3,000, so 423 is far too small. Kim multiplied by 6, not 6 tens (no placeholder 0). 47 × 63 = 141 + 2,820 = 2,961"),
     ],
 )
 
@@ -108,10 +109,10 @@ L["guide"] = {
 <h4>If stuck</h4><p>Draw the area model and match each box to a row.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and multiplication charts on the tables (read the chart down the columns).</p>
 <h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problems until two column problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>26 × 34 = 884. Shows: two partial products with the placeholder.</li><li>Ali's 53 × 42 = 318 is wrong: 2,226. Shows: estimates and spots the missing placeholder.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Kim's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Kim multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
 <h4>Show call</h4><p>True or false: 43 × 76 = 76 × 43. “Which way is easier to work out? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“First I multiply ___ by ___ ones. Then I multiply ___ by ___ tens.” “I add ___ and ___.”</p><h4>Support</h4><p>Squared paper grids, area model, multiplication chart.</p>""",
+<h4>Sentence stems</h4><p>“First I multiply ___ by ___ ones. Then I multiply ___ by ___ tens.” “I add ___ and ___.”</p><h4>Support</h4><p>Squared paper grids (write exchanged digits small in the dashed strip under each row), area model, multiplication chart.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
                       tier2="Read the ★ questions aloud. Have play coins, a clock and fraction strips ready.")
@@ -199,10 +200,10 @@ for p, g in zip(L["youdo"], [
         reveals="Uses the method in an array context."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Two partial products with the placeholder.", ell="Read the prompt aloud. Frame: “First I multiply 26 by 4.”",
-        tier2="Allow an area model.", watch="Writing 182 (no placeholder). Response: “3 is 3 tens.”",
-        reveals="Column method: 884."),
-    _gd(point="Estimate and spot the error.", ell="Frame: “Ali is ___ because ___.”",
-        tier2="Allow a multiplication chart.", watch="Agreeing with 318. Response: “Estimate: 50 × 40.”",
-        reveals="Uses an estimate to check: 2,226."),
+    _gd(point="Two partial products with the placeholder.", ell="Read the prompt aloud. Frame: “First I multiply 23 by 4.”",
+        tier2="Allow an area model.", watch="Writing 115 (no placeholder). Response: “The 1 is 1 ten: placeholder 0, so 230.”",
+        reveals="Column method: 92 + 230 = 322."),
+    _gd(point="Estimate and name the error.", ell="Frame: “Kim is wrong because ___.”",
+        tier2="Allow a multiplication chart.", watch="Agreeing with 423. Response: “Estimate: 50 × 60. Is 423 close?”",
+        reveals="Uses an estimate and the placeholder: 2,961."),
 ]): p["guide"] = g

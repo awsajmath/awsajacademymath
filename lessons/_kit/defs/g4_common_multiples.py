@@ -94,7 +94,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A common multiple is a number in the times tables of both numbers; list the multiples of each and find the numbers in both lists: “___ is a common multiple of ___ and ___ because it is in both lists.”</p>
 <div class="dnm"><b>Do not miss:</b> multiplying the two numbers gives a common multiple, but not always the first one. 6 × 10 = 60, but 30 comes first.</div>
 <h4>Key model</h4><p>Two rows of multiples with the common ones ringed. A hundred square with one set shaded and the other ringed.</p>
-<h4>Avoid</h4><p>“Lowest common multiple” as a formal term (later). Mixing up multiples and factors.</p>""",
+<h4>Avoid</h4><p>“Least common multiple” (LCM) as a formal term: it comes in Grade 6 (6.NS.B.4). Say “the first common multiple”. Mixing up multiples and factors.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add, money, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 9s: 27, 36, 45.</li><li>Spot multiples of 6: 12, 24, 36.</li><li>List multiples of 4: 4, 8, 12, 16, 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in steps is not secure, use a multiplication chart and read down the column.</div>""",
