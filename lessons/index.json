@@ -431,6 +431,26 @@
    "ccss": "6.EE.A.2.A"
   },
   {
+   "id": "G5_Form_ordered_pairs",
+   "grade": "G5",
+   "title": "Form ordered pairs from corresponding terms",
+   "path": "lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+   "sheet": "lessons/g5-form-ordered-pairs-from-corresponding-terms/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #30",
+   "ccss": "5.OA.B.3"
+  },
+  {
+   "id": "G5_Generate_two_sequences",
+   "grade": "G5",
+   "title": "Generate two sequences using two different rules",
+   "path": "lessons/g5-generate-two-sequences-using-two-different-rules/",
+   "sheet": "lessons/g5-generate-two-sequences-using-two-different-rules/sheet.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #31",
+   "ccss": "5.OA.B.3"
+  },
+  {
    "id": "G5_Order_of_operations",
    "grade": "G5",
    "title": "Order of operations",
@@ -449,6 +469,16 @@
    "slides": 16,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
    "ccss": "4.OA.A.3"
+  },
+  {
+   "id": "G5_The_first_quadrant",
+   "grade": "G5",
+   "title": "The first quadrant",
+   "path": "lessons/g5-the-first-quadrant/",
+   "sheet": "lessons/g5-the-first-quadrant/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
+   "ccss": "5.G.A.1, 5.G.A.2"
   },
   {
    "id": "G5_Write_and_interpret_numerical_expressions",
