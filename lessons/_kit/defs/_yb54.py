@@ -198,9 +198,11 @@ def cuboid(l, w, h, s=34, col="A"):
     return solid((0, 0, 0, l, w, h, col), s=s)
 
 
-def layers(l, w, n, s=30, gap=18, col="A"):
+def layers(l, w, n, s=30, gap=18, col="A", across=False):
     """a cuboid shown as n separate layers, one above the other (pulled apart)."""
     pics = [solid((0, 0, 0, l, w, 1, col), s=s) for _ in range(n)]
+    if across:
+        return lettered(pics, letters=[f"layer {i + 1}" for i in range(n)], gap=gap, fs=22)
     return nc(svg.stack(*pics, gap=gap))
 
 
