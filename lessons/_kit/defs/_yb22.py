@@ -65,3 +65,21 @@ def fix_prompts(L):
     for k in ("prereq", "ido", "wedo", "youdo", "exit"):
         for p in L[k]:
             if p.get("prompt"): p["prompt"] = p["prompt"].replace("Work out", "Find").replace("work out", "find")
+
+
+# ---------- K money (Qatari dirham coins, plain circles; K to G2 coins read "25 dh") ----------
+def kcoins(*groups, gap=18, sep=40):
+    """K coin row: plain gray circles labeled "25 dh" (lessons.coins_svg), groups drawn apart."""
+    from lessons import coins_svg
+    gs = [list(g) for g in groups] if groups and isinstance(groups[0], (list, tuple)) else [list(groups)]
+    return coins_svg(gs, gap=gap, sep=sep, grade="Kindergarten").replace("min-height:14mm", "min-height:26mm")
+
+
+def kmoney(notes=(), coins=()):
+    from lessons import money_svg
+    return money_svg(notes, coins, gap=18, grade="Kindergarten").replace("min-height:14mm", "min-height:26mm")
+
+
+def kfr(t):
+    """K frame: {B} = box."""
+    return f'<p class="frame">{t.replace("{B}", BOX)}</p>'
