@@ -145,3 +145,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - PK batch 2 (for Tim): 10 of 11 built. Subitise 4 and 5 is an older lesson (title spelled "Subitize") still in the old design: to upgrade. Titles keep the site's "Subitise" spelling so links match; lesson text says "subitize". WRM horses drawn as sheep; "Mama Bear, Papa Bear".
 - PK warm-up (Tim, 24 Nov): PK uses the same 4 boxes in a 2x2 grid as other grades (not 2).
 - Picture + sentence in one cell (Tim, 24 Nov): stack them, picture big on top (full width), the number sentence below in large type with landscape boxes. Never a small picture beside small text. Digits at least half the box height.
+- Samples (24 Nov): Tim approved the 7 samples; only flag was the picture+sentence stacking (being fixed). After that fix: roll out to live lessons in the Q14 order.
