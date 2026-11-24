@@ -876,7 +876,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
-        lo = FD if digits else .5 * F
+        lo = FD if digits and not wordy else .5 * F                    # a sentence: its digits are enlarged instead (below)
         f = max(F * (wr if wordy else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f): return max([1.08 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
@@ -897,6 +897,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
+        if digits and wordy and f < FD:                                # teacher: digits at least half the box height
+            em = FD / f
+            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{em:.2f}em">{m.group(2)}</span>', html)
         fsz = f'max(calc({f:.2f}mm * var(--k)), {min(f, lo):.2f}mm)' if digits else f'calc({f:.2f}mm * var(--k))'
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]

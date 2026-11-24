@@ -150,3 +150,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Every PDF is also saved as HTML (Tim, 24 Nov): sheet.html beside sheet.pdf, extra.html beside extra.pdf, so pages are easy to update. The real source is still the lesson defs file.
 - Sheet HTML hooks (Tim, 24 Nov): every problem in sheet.html and extra.html links to its own teacher wording and tools in the player (data-q per problem).
 - PK batch 8 (for Tim): sharing/grouping lessons (B16 S1-3) carry 'K.CC.B.5 (readiness)', pacing has no code: keep or blank? No pattern-block/tangram tool yet (uses 2D/3D shapes tools). Third duplicate title: Find 2-D shapes within 3-D shapes (W24 and W32).
+- PK batch 7 (for Tim): Al Sadu woven band + floor tiles as Qatar pattern context; names Tiny (they), Amir, Noor, Mo, Ali, Sara; take-away uses 'Draw an X on' (Cross out not in verb list: add it?); WRM slide error fixed (11 comes after 10, not 12).
