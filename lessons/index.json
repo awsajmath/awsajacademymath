@@ -21,6 +21,16 @@
    "ccss": "1.NBT.B.2"
   },
   {
+   "id": "G2_Odd_and_even_numbers",
+   "grade": "G2",
+   "title": "Odd and even numbers",
+   "path": "lessons/g2-odd-and-even-numbers/",
+   "sheet": "lessons/g2-odd-and-even-numbers/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #27",
+   "ccss": "2.OA.C.3"
+  },
+  {
    "id": "G2_The_4_times_table",
    "grade": "G2",
    "title": "The 4 times-table",
