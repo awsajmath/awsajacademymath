@@ -152,7 +152,7 @@ def ftn(kind, first, more, now=True, col=None, col2=None, w=230, h=170, write=Fa
     return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
 
 
-def nline(start=None, jumps=0, circles=(), lo=0, hi=10, unit=50, blanks=(), write=False):
+def nline(start=None, jumps=0, circles=(), lo=0, hi=10, unit=50, blanks=(), write=False, fs=26):
     """big 0-10 number line. Jumps of 1 drawn as arcs from `start`; numbers in `circles` ringed;
     numbers in `blanks` left as empty boxes to write in."""
     n = hi - lo
@@ -165,15 +165,15 @@ def nline(start=None, jumps=0, circles=(), lo=0, hi=10, unit=50, blanks=(), writ
         if v in blanks:
             body += f'<rect x="{x-15}" y="{y0+16}" width="30" height="34" fill="white" stroke="#222" stroke-width="2"/>'
         else:
-            body += f'<text x="{x}" y="{y0+42}" {_F} font-size="26" text-anchor="middle">{v}</text>'
+            body += f'<text x="{x}" y="{y0+16+fs}" {_F} font-size="{fs}" text-anchor="middle">{v}</text>'
         if v in circles:
-            body += f'<circle cx="{x}" cy="{y0+33}" r="19" fill="none" stroke="{BLU}" stroke-width="3"/>'
+            body += f'<circle cx="{x}" cy="{y0+16+fs*0.64}" r="{fs*0.73}" fill="none" stroke="{BLU}" stroke-width="3"/>'
     if start is not None:
         for j in range(jumps):
             a, b = x0 + (start - lo + j) * unit, x0 + (start - lo + j + 1) * unit
             body += (f'<path d="M{a+3},{y0-14} Q{(a+b)/2},{y0-62} {b-3},{y0-14}" fill="none" stroke="{RED}" stroke-width="3"/>'
                      f'<polygon points="{b-3},{y0-13} {b-12},{y0-24} {b+1},{y0-26}" fill="{RED}"/>')
-    s = svg._svg(W, y0 + 58, body)
+    s = svg._svg(W, y0 + 32 + fs, body)
     return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
 
 

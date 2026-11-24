@@ -1,0 +1,158 @@
+"""Kindergarten · Fact families - addition facts.
+Sources: WRM Y1 Autumn Block 2 Step 4 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-colour ten frames, part-whole models,
+bar models and digit cards, big and uncluttered for SPED/ELL Kindergarten students. Addition facts only."""
+import svg
+from lessons import BOX, SBOX, yes_no, choices, _gd
+from defs._k_addition import rect_big, triangle_big
+from defs._k_w11 import crow, pwc, pw, bar, cards, tf2, add_sent, whole_sent, fam4, TF
+
+
+def tf(a, b, cell=56):
+    return tf2(a, b, cell=cell, write=True)
+
+
+L = dict(
+    id="K_Fact_families_addition_facts", warm_h=30, check_h=48,
+    tools=["counters", "tenframe", "cube", "dots"],
+    grade="Kindergarten",
+    title="Fact families - addition facts",
+    ican="I can write 4 addition facts for 2 parts and a whole.",
+    ccss="K.OA.A.1, K.OA.A.3, 1.OA.B.3",
+    wrm="WRM Year 1 · Autumn Block 2 · Step 4",
+    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm=[
+        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(5, per_row=5, r=12, gap=32)}</div>', a="5", slide="How many dots?"),
+             high=dict(q=f'How many?<div class="vis">{svg.dots(10, per_row=5, r=12, gap=32)}</div>', a="10", slide="How many dots?")),
+        dict(low=dict(q=f'What comes next?<p class="big">3, 4, 5, {SBOX}</p>', a="6", slide="3, 4, 5, ___"),
+             high=dict(q=f'Fill the gap.<p class="big">6, {SBOX}, 8, 9</p>', a="7", slide="6, ___, 8, 9")),
+        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([5, 1])}', a="1", slide="Which is smaller: 5 or 1?"),
+             high=dict(q=f'<b>1 less</b> than 10 is<p class="big">{SBOX}</p>', a="9", slide="1 less than 10 is ___")),
+        dict(low=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?"),
+             high=dict(q=f'How many corners?<div class="vis">{rect_big()}</div>', a="4", slide="How many corners does a rectangle have?")),
+    ],
+    prereq=[
+        dict(q=f'Circle the <b>whole</b>.<div class="vis">{svg.part_whole(6, [4, 2], r=24)}</div>{choices([6, 4, 2])}', a="6", slide="The whole is 6, the parts are 4 and 2. Which number is the whole?"),
+        dict(q=f'Complete.<div class="vis">{crow(3, 1, r=14, gap=34, split=True)}</div><p class="big">3 + 1 = {SBOX}</p>', a="4", slide="3 red and 1 yellow. 3 + 1 = ___"),
+        dict(q=f'True or false?<p class="big">5 = 3 + 2</p><p class="choices"><span class="ch">True</span><span class="ch">False</span></p>', a="True", slide="5 = 3 + 2. True or false?"),
+    ],
+    intro=dict(
+        vocab=[("part", "some of it"), ("whole", "all of it"), ("fact family", "all the facts with the same parts and whole")],
+        svg=svg.side_by_side(pw(8, [5, 3], r=56, fs=44), tf2(5, 3, cell=64), gap=50),
+        rule="Swap the 2 parts. The whole stays the same. 1 part-whole model gives 4 facts.",
+        stem="___ plus ___ is equal to ___. ___ is equal to ___ plus ___.",
+    ),
+    ido=[
+        dict(prompt="3 on the bus. 2 more get on.", svg=tf(3, 2),
+             work=add_sent() + whole_sent(), a="3 + 2 = 5 and 5 = 3 + 2",
+             notes="TELL the story: 'First there were 3 children on the bus. Then 2 more got on. Now there are 5.' Point: 3 red, 2 yellow. Write 3 + 2 = 5. Then whole first: 5 = 3 + 2. Read both: 'is equal to'."),
+        dict(prompt="Swap the colours.", svg=tf(2, 3),
+             work=add_sent() + whole_sent(), a="2 + 3 = 5 and 5 = 2 + 3",
+             notes="DO: Move the colours: now 2 red first, then 3 yellow. SAY: 'Same parts. Same whole. Swapped.' Write 2 + 3 = 5 and 5 = 2 + 3."),
+        dict(prompt="Write the fact family.", svg=pw(8, [5, 3]),
+             work=fam4(), a="5 + 3 = 8, 3 + 5 = 8, 8 = 5 + 3, 8 = 3 + 5",
+             notes="DO: Point to the parts 5 and 3, then the whole 8. Write the 4 facts in order: 5 + 3 = 8, 3 + 5 = 8, 8 = 5 + 3, 8 = 3 + 5. SAY: 'All the facts with the same parts and whole are a fact family.' Touch the model 4 times."),
+    ],
+    wedo=[
+        dict(prompt="Swap the parts.", svg=pw(9, [5, 4]),
+             work=add_sent(5, 4) + add_sent(4, 5), a="5 + 4 = 9 and 4 + 5 = 9",
+             notes="ASK: 'Which are the parts? Which is the whole?' Partners say: '5 plus 4 is equal to 9. 4 plus 5 is equal to 9.' Like Tiny: 'You can just swap the numbers.' Only the parts swap."),
+        dict(prompt="Tiny writes 4 = 9 + 5. Is Tiny right?", svg=pw(9, [5, 4]),
+             work=yes_no() + whole_sent(9), a="No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)",
+             notes="ASK: 'Point to the whole. Can the whole move into a part?' No. 'Only the parts swap. 9 is the whole.' Write 9 = 5 + 4."),
+        dict(prompt="Bar model: whole on top.", svg=bar(10, 6, 4),
+             work=whole_sent(10) + whole_sent(10), a="10 = 6 + 4 and 10 = 4 + 6",
+             notes="SAY: 'The bar model is like the part-whole model. The whole is on top. The parts are below.' Point to each. Write 10 = 6 + 4 and 10 = 4 + 6."),
+        dict(prompt="Both parts are 5. Write the facts.", svg=tf(5, 5),
+             work=add_sent() + whole_sent(), a="5 + 5 = 10 and 10 = 5 + 5. Only 2 facts",
+             notes="ASK: 'If we swap 5 and 5, what happens?' It looks the same. SAY: 'Both parts are the same, so there are only 2 facts.' 5 + 5 = 10, 10 = 5 + 5."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Swap the parts.", svg=pw(6, [4, 2]),
+             work=add_sent(4, 2) + add_sent(2, 4), a="4 + 2 = 6 and 2 + 4 = 6"),
+        dict(stars=1, prompt="Whole first.", svg=pw(7, [6, 1]),
+             work=whole_sent(7, 6) + whole_sent(7, 1), a="7 = 6 + 1 and 7 = 1 + 6"),
+        dict(stars=1, prompt="Write 2 facts.", svg=tf(3, 4),
+             work=add_sent() + add_sent(), a="3 + 4 = 7 and 4 + 3 = 7"),
+        dict(stars=2, prompt="Write the fact family.", svg=bar(3, 2, 1, w=260),
+             work=fam4(), a="2 + 1 = 3, 1 + 2 = 3, 3 = 2 + 1, 3 = 1 + 2"),
+        dict(stars=2, prompt="Write the fact family.", svg=pw(10, [6, 4]),
+             work=fam4(), a="6 + 4 = 10, 4 + 6 = 10, 10 = 6 + 4, 10 = 4 + 6"),
+        dict(stars=2, prompt="Both parts are 5.", svg=bar(10, 5, 5, w=260),
+             work=add_sent() + whole_sent(), a="5 + 5 = 10 and 10 = 5 + 5"),
+        dict(stars=3, prompt="Use the cards. Write the fact family.", svg=cards(6, 9, 3),
+             work=fam4(), a="6 + 3 = 9, 3 + 6 = 9, 9 = 6 + 3, 9 = 3 + 6"),
+        dict(stars=3, prompt="Tiny wrote 2 + 4 = 6 and 4 + 2 = 6. Write the 2 missing facts.", svg=pw(6, [2, 4]),
+             work=whole_sent(6) + whole_sent(6), a="6 = 2 + 4 and 6 = 4 + 2"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Parts 6 and 1. Whole 7. Write all the facts.", svg=pw(7, [6, 1]),
+             work=fam4(), a="6 + 1 = 7, 1 + 6 = 7, 7 = 6 + 1, 7 = 1 + 6"),
+        dict(wide=True, prompt="Is this right? 3 = 5 + 2", svg=pw(5, [3, 2]),
+             work=yes_no() + whole_sent(5), a="No. 5 is the whole. 5 = 3 + 2"),
+    ],
+)
+
+# ---------- Guide D (Y1 Aut B2 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 2 · Step 4 · Fact families - addition facts"
+L["guide_url"] = "https://drive.google.com/file/d/1Wro5YsWOs8dI68IZVkhvXooES1s8eGuZ/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>One part-whole picture makes a family of 4 addition facts, because the parts can swap: “___ plus ___ is equal to ___” and “___ is equal to ___ plus ___.”</p>
+<div class="dnm"><b>Do not miss:</b> only the parts swap. The whole stays the whole (5 = 3 + 2, never 3 = 5 + 2). Doubles give only 2 facts.</div>
+<h4>Key model</h4><p>Part-whole model and a two-colour ten frame, then 4 sentences. Then the bar model and digit cards.</p>
+<h4>Avoid</h4><p>Subtraction facts, the − sign and the word “times”. Addition only in this step.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name the whole in a part-whole model.</li><li>Complete a number sentence for a picture (last lesson): 3 + 1 = 4.</li><li>Read = as “is equal to”: 5 = 3 + 2 is true.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot point to the parts and the whole, stop. Run the TA pre-teach (bus story 3 + 2 = 5 on a part-whole model) before fact families.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>fact family</b> = all the facts with the same parts and whole</li></ul>
+<h4>Teacher words</h4><ul><li>“Which numbers are the parts? Which is the whole?”</li><li>“Can the parts change place? Can the whole change place? Why?”</li><li>“Swap the 2 parts. Is the whole still the same?”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Tell the bus story: 3 + 2 = 5.</li><li>Swap the colours on the ten frame: 2 + 3 = 5.</li><li>Name the parts and whole on a part-whole model.</li><li>Build all 4 facts from one model.</li><li>Say the rule: “You can just swap the parts.”</li></ol>
+<h4>Watch for</h4><ul><li><b>Misses a fact:</b> touch the model 4 times: part + part, other part + part, whole = part + part, whole = other part + part.</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A points to the parts and the whole. Partner B says a fact. Swap until all 4 are said.</p>
+<h4>Watch for</h4><ul><li><b>Moves the whole into a part (4 = 9 + 5):</b> “Only the parts swap. 9 is the whole.”</li><li><b>Writes 4 facts for 5 + 5:</b> “Both parts are 5. Swapping looks the same. Only 2.”</li></ul>
+<h4>If stuck</h4><p>Use small parts first (1 + 2), build all 4 facts, then come back.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the part-whole mat, ten frames and + / = cards on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: one part-whole model, all 4 facts. Leave the digit-card task and the ★★★ questions until the 4-fact family is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 6 and 1, whole 7: 6 + 1 = 7, 1 + 6 = 7, 7 = 6 + 1, 7 = 1 + 6. Shows: writes the full family of 4.</li><li>3 = 5 + 2: No, 5 is the whole: 5 = 3 + 2. Shows: keeps the whole as the whole.</li></ul>
+<h4>Show call</h4><p>Show whole 7, parts 2 and 5: “Write the whole fact family. How do you know you have them all?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.” “The parts can swap. The whole stays the same.”</p><h4>Support</h4><p>Part-whole mat, two-colour counters, ten frames, digit cards and + / = cards on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+for p, g in zip(L["prereq"], [
+    _gd(point="The whole is all of it: the biggest number.", say="“Which are the parts? Which is the whole?”", tier2="Point to the top circle: the whole.",
+        stuck="Gate: if the parts and whole are not secure, run the TA pre-teach (bus story on a part-whole model)."),
+    _gd(point="Complete a number sentence from a picture.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one colour."),
+    _gd(point="= means is equal to; the whole can go first.", say="“Read it: 5 is equal to 3 plus 2.”", watch="Saying false because the answer is not at the end."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="One part-whole model makes 4 facts: the parts swap, the whole stays.",
+                       ell="Pre-teach 3 words only: part, whole, fact family. Say it, students repeat, point to the model.",
+                       student="“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: double-sided counters on a part-whole mat. Move the 2 colours to show a + b, then b + a, before writing.")
+for p, g in zip(L["ido"], [
+    _gd(point="A first, then, now story gives 3 + 2 = 5 and 5 = 3 + 2.", say="“First 3. Then 2 more. Now 5.”", ell="Act out the bus with 5 students.", student="“3 plus 2 is equal to 5.”"),
+    _gd(point="Swap the parts: the whole stays the same.", say="“Same parts, same whole, swapped.”", student="“The parts can swap. The whole stays the same.”", tier2="Move the real counters."),
+    _gd(point="Build all 4 facts from one part-whole model.", say="“Which numbers are the parts? Which is the whole?”", watch="Missing a fact: touch the model 4 times.",
+        student="“5 + 3 = 8, 3 + 5 = 8, 8 = 5 + 3, 8 = 3 + 5.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Swap the 2 parts.", say="“Can the parts change place?”", ell="Partners say the facts together, then one alone.", watch="Swapping the whole too."),
+    _gd(point="The whole cannot move into a part.", say="“Point to the whole. Is 4 the whole?”", student="“Tiny is wrong. 9 is the whole. 9 = 5 + 4.”", reveals="Keeps the whole as the whole."),
+    _gd(point="Bar model: whole on top, parts below.", say="“Where is the whole? Where are the parts?”", tier2="Lay cubes on the bar: 6 red, 4 yellow."),
+    _gd(point="Doubles give only 2 facts.", say="“Swap 5 and 5. What happens?”", student="“Both parts are the same, so there are only 2 sentences.”", watch="Writing 4 facts for 5 + 5."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Swap the parts.", tier2="Put real counters on the circles and swap them."),
+    _gd(point="Whole first, both orders.", watch="Writing 6 = 7 + 1: “The whole goes first.”"),
+    _gd(point="Read the ten frame both ways.", watch="Writing the same fact twice."),
+    _gd(point="★★ Fact family from a bar model.", watch="Missing a fact: touch the model 4 times.", ell="Point: whole on top, parts below."),
+    _gd(point="★★ Fact family from a part-whole model.", reveals="Writes all 4 facts unaided."),
+    _gd(point="★★ Doubles: only 2 facts.", student="“Both parts are 5, so there are only 2.”"),
+    _gd(point="★★★ Digit cards: find the whole first.", say="“Which card is the biggest? That is the whole.”", reveals="Finds the whole from 3 numbers. Skip if overloaded."),
+    _gd(point="★★★ Find the missing facts.", reveals="Knows a family has 4 facts. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Generate the full family of 4.", reveals="Writes all 4 facts. Students with 2 facts need to touch the model 4 times tomorrow."),
+    _gd(point="Keep the whole as the whole and explain the error.", reveals="Says No, 5 is the whole. Students who say Yes need part-whole work with real counters."),
+]): p["guide"] = g

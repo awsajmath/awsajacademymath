@@ -1,0 +1,163 @@
+"""Kindergarten · Systematic number bonds within 10.
+Sources: WRM Y1 Autumn Block 2 Step 6 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counter "ladders" (one more counter turned
+over on each row), two-colour ten frames and bar models, big and uncluttered for SPED/ELL Kindergarten students."""
+import svg
+from lessons import BOX, SBOX, yes_no, choices, _gd
+from defs._k_addition import rect_big, triangle_big
+from defs._k_w11 import crow, ladder, bar, tf2, add_sent, two_sents, sums_grid
+
+
+def tf(a, b=0, cell=56):
+    return tf2(a, b, cell=cell, write=True)
+
+
+def listing(items):
+    """a list of bonds in boxes, a blank shown as an empty box."""
+    return sums_grid(items, cols=len(items) if len(items) <= 4 else 4, w=112, h=58)
+
+
+L = dict(
+    id="K_Systematic_number_bonds_within_10", warm_h=30, check_h=48,
+    tools=["counters", "tenframe", "cube", "dots"],
+    grade="Kindergarten",
+    title="Systematic number bonds within 10",
+    ican="I can find all the bonds to a number, in order.",
+    ccss="K.OA.A.3",
+    wrm="WRM Year 1 · Autumn Block 2 · Step 6",
+    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm=[
+        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?"),
+             high=dict(q=f'How many?<div class="vis">{svg.dots(10, per_row=5, r=12, gap=32)}</div>', a="10", slide="How many dots?")),
+        dict(low=dict(q=f'What comes next?<p class="big">1, 2, 3, {SBOX}</p>', a="4", slide="1, 2, 3, ___"),
+             high=dict(q=f'Count back.<p class="big">9, 8, 7, {SBOX}</p>', a="6", slide="9, 8, 7, ___")),
+        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([7, 2])}', a="2", slide="Which is smaller: 7 or 2?"),
+             high=dict(q=f'<b>1 less</b> than 6 is<p class="big">{SBOX}</p>', a="5", slide="1 less than 6 is ___")),
+        dict(low=dict(q=f'How many corners?<div class="vis">{rect_big()}</div>', a="4", slide="How many corners does a rectangle have?"),
+             high=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?")),
+    ],
+    prereq=[
+        dict(q=f'Complete.<div class="vis">{bar(9, 6, 3, w=200, h=40)}</div><p class="big">6 + 3 = {SBOX}</p>', a="9", slide="Bar model: 6 + 3 = ___"),
+        dict(q=f'How many dots?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?"),
+        dict(q=f'What bond?<div class="vis">{tf2(5, 2, cell=26)}</div><p class="big">5 + {SBOX} = 7</p>', a="2", slide="5 red and 2 yellow. 5 + ___ = 7"),
+    ],
+    intro=dict(
+        vocab=[("bond", "2 parts that make a number"), ("in order", "one step at a time"), ("all", "none missing")],
+        svg=ladder(4),
+        rule="Start with all red. Turn over 1 counter each time. Work in order, then you find all the bonds.",
+        stem="___ red and ___ yellow. ___ and ___ are a bond to ___.",
+    ),
+    ido=[
+        dict(prompt="All the bonds to 4, in order.", svg=ladder(4, cols=2), wide=True,
+             work=f'<p class="frame">There are {BOX} bonds to 4.</p>', a="5 bonds: 4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4",
+             notes="DO: Start with 4 red counters: '4 red and 0 yellow. 4 and 0 are a bond to 4.' Turn over 1 counter: '3 red and 1 yellow.' Keep going, one at a time. Point: the red goes down 1, the yellow goes up 1. Stop when all are yellow: 0 + 4. 'In order, so we miss none. 5 bonds.'"),
+        dict(prompt="What comes next?", svg=ladder(5, given=2, rows=3),
+             work='', a="3 + 2 = 5",
+             notes="THINK ALOUD: '5 + 0, 4 + 1. What comes next? Turn over one more counter: 3 red and 2 yellow. 3 + 2 = 5.' Write it in the boxes."),
+        dict(prompt="Same numbers, swapped.", svg=svg.stack(crow(1, 4, split=True), crow(4, 1, split=True), gap=20).replace('<svg ', '<svg data-write="1" ', 1),
+             work=add_sent() + add_sent(), a="1 + 4 = 5 and 4 + 1 = 5",
+             notes="SAY: '1 red and 4 yellow: 1 + 4 = 5. 4 red and 1 yellow: 4 + 1 = 5. Same numbers, swapped. They are 2 different sentences, and both are in our list.'"),
+    ],
+    wedo=[
+        dict(prompt="Complete all the bonds to 6.", svg=ladder(6, given=2, cols=2), wide=True,
+             work='', a="6 + 0, 5 + 1, 4 + 2, 3 + 3, 2 + 4, 1 + 5, 0 + 6 (all = 6)",
+             notes="ASK: 'What comes after 5 + 1? Turn over one more.' Partners say each row: '4 red and 2 yellow. 4 and 2 are a bond to 6.' Point to the pattern: red goes down 1, yellow goes up 1."),
+        dict(prompt="Which bond to 7 is missing?", svg=listing(["7 + 0", "6 + 1", "5 + 2", "", "3 + 4", "2 + 5", "1 + 6", "0 + 7"]),
+             work=add_sent(None, None, 7), a="4 + 3 = 7",
+             notes="ASK: 'Read the list in order. What comes after 5 + 2?' The red goes down 1: 4. The yellow goes up 1: 3. 4 + 3 = 7."),
+        dict(prompt="Tiny found 2 + 1 and 1 + 2 for 3. Has Tiny found them all?", svg=crow(0, 0, 3, write=True),
+             work=yes_no() + add_sent(None, None, 3) + add_sent(None, None, 3), a="No. Missing 3 + 0 = 3 and 0 + 3 = 3",
+             notes="ASK: 'Start with all red. What bond?' 3 + 0. 'All yellow?' 0 + 3. Tiny forgot the 0 bonds. In order: 3 + 0, 2 + 1, 1 + 2, 0 + 3."),
+        dict(prompt="All red. Then all yellow.", wide=True, svg=svg.side_by_side(tf2(5, 0, cell=56), tf2(0, 5, cell=56), gap=50).replace('<svg ', '<svg data-write="1" ', 1),
+             work=add_sent() + add_sent(), a="5 + 0 = 5 and 0 + 5 = 5",
+             notes="Use a two-colour ten frame: all red first. SAY: '5 red and 0 yellow. 5 and 0 are a bond to 5.' Turn them all: '0 red and 5 yellow.' Both 0 bonds are in the list."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the bonds to 3.", svg=ladder(3, given=1),
+             work='', a="3 + 0, 2 + 1, 1 + 2, 0 + 3"),
+        dict(stars=1, prompt="What comes next?", svg=listing(["5 + 0", "4 + 1", "3 + 2", ""]),
+             work=add_sent(None, None, 5), a="2 + 3 = 5"),
+        dict(stars=1, prompt="All yellow. What bond?", svg=crow(0, 5),
+             work=add_sent(None, None, 5), a="0 + 5 = 5"),
+        dict(stars=2, prompt="Which bond to 6 is missing?", svg=listing(["6 + 0", "5 + 1", "4 + 2", "", "2 + 4", "1 + 5", "0 + 6"]),
+             work=add_sent(None, None, 6), a="3 + 3 = 6"),
+        dict(stars=2, prompt="Colour the counters. Find all the bonds to 5.", svg=ladder(5, colour=True, cols=2), wide=True,
+             work='', a="5 + 0, 4 + 1, 3 + 2, 2 + 3, 1 + 4, 0 + 5"),
+        dict(stars=2, prompt="Same numbers, swapped.", svg=crow(2, 6, split=True),
+             work=add_sent(2, 6) + add_sent(), a="2 + 6 = 8 and 6 + 2 = 8"),
+        dict(stars=3, prompt="Eva found 2 + 3, 4 + 1, 0 + 5, 3 + 2, 5 + 0 for 5. Which is missing?", svg=crow(0, 0, 5, write=True),
+             work=add_sent(None, None, 5), a="1 + 4 = 5"),
+        dict(stars=3, prompt="Find all the bonds to 4.", svg=ladder(4, given=0, colour=True, cols=2), wide=True,
+             work='', a="4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write all the bonds to 5 in order.", svg=ladder(5, given=1),
+             work='', a="5 + 0, 4 + 1, 3 + 2, 2 + 3, 1 + 4, 0 + 5"),
+        dict(wide=True, prompt="Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all?", svg=ladder(4, start=1, rows=3),
+             work=yes_no() + add_sent(None, None, 4) + add_sent(None, None, 4), a="No. Missing 4 + 0 and 0 + 4"),
+    ],
+)
+
+# ---------- Guide D (Y1 Aut B2 Step 6), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 2 · Step 6 · Systematic number bonds within 10"
+L["guide_url"] = "https://drive.google.com/file/d/1Qrm1kzNwgzDoW4OYrzbykSbgqHoNUICv/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number has a fixed set of bonds. Working in order, turning over one counter at a time, finds every bond with none missed: “___ red and ___ yellow. ___ and ___ are a bond to ___.”</p>
+<div class="dnm"><b>Do not miss:</b> work in order (5 + 0, 4 + 1, 3 + 2...). Include the 0 bonds at both ends. Swapped pairs (2 + 3 and 3 + 2) are 2 sentences.</div>
+<h4>Key model</h4><p>Ten frame or a row of double-sided counters: turn one over each time.</p>
+<h4>Avoid</h4><p>Accepting a list in random order as “all of them”.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read a bar model: 6 + 3 = 9 (fact family flashback).</li><li>Count dots: 7.</li><li>Read a bond from a ten frame: 5 and 2 make 7.</li></ul>
+<div class="dnm"><b>Gate:</b> if bonds to a number are not known at all, this step is too soon. Secure number bonds within 10 first. Here we only put them in order.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond</b> = 2 parts that make a number</li><li><b>in order</b> (systematic) = one step at a time</li><li><b>all</b> = none missing</li></ul>
+<h4>Teacher words</h4><ul><li>“Start with all red. What bond do you see?”</li><li>“Turn over 1 counter. What bond now?”</li><li>“What comes next? How do you know?”</li><li>“Have we found them all? How do you know?”</li></ul>
+<h4>Routine</h4><p>Turn one, say the stem, write it. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Start with all red: 4 + 0.</li><li>Turn over 1 counter: 3 + 1.</li><li>Keep going, one at a time, until all yellow: 0 + 4.</li><li>Show the pattern: red goes down 1, yellow goes up 1.</li><li>Count the bonds: one more than the number.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writes 3 + 2 and 2 + 3 as one:</b> show both on the frame: “Same numbers, swapped. 2 sentences.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A turns one counter. Partner B says “___ red and ___ yellow.” Both say the bond. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Random order, a bond missed:</b> “Put them in order. What comes after 0 + 6?”</li><li><b>Forgets the 0 bonds:</b> “All red: 4 and 0. All yellow: 0 and 4.”</li></ul>
+<h4>If stuck</h4><p>Use real double-sided counters and turn one over each time.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep double-sided counters and ten frames on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: start with all red, turn one at a time, write each bond. Leave the ★★★ questions until bonds to 5 in order are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>All the bonds to 5 in order: 5 + 0, 4 + 1, 3 + 2, 2 + 3, 1 + 4, 0 + 5. Shows: a complete ordered set with the 0 bonds.</li><li>Tiny's 3 + 1, 2 + 2, 1 + 3 for 4: No, missing 4 + 0 and 0 + 4. Shows: spots a missing bond.</li></ul>
+<h4>Show call</h4><p>Show a list with one bond missing: “Has she found them all? Which is missing? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ red and ___ yellow. ___ and ___ are a bond to ___.”</p><h4>Support</h4><p>Double-sided counters and ten frames on the tables. Keep red as the first number and yellow as the second.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Read a bar model: whole on top, parts below.", say="“6 plus 3 is equal to?”", tier2="Count on from 6."),
+    _gd(point="Count a dot pattern.", say="“How many dots? Can you see 2 parts?”", watch="Counting a dot twice."),
+    _gd(point="Read a bond from a ten frame.", say="“How many red? How many yellow?”",
+        stuck="Gate: if bonds are not known at all, go back to number bonds within 10 first."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Working in order finds every bond with none missed.",
+                       ell="Pre-teach 3 words only: bond, in order, all. Show “in order” with a staircase gesture.",
+                       student="“___ red and ___ yellow. ___ and ___ are a bond to ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: a row of real double-sided counters. Turn one over each time, then write.")
+for p, g in zip(L["ido"], [
+    _gd(point="Start with all red and turn over 1 counter each time.", say="“Start with all red. What bond do you see? Turn over 1.”", student="“4 red and 0 yellow. 4 and 0 are a bond to 4.”",
+        tier2="Do it with real counters next to the picture.", ell="Point to each row as you say it; students echo."),
+    _gd(point="Find what comes next in the pattern.", say="“What comes next? How do you know?”", student="“3 red and 2 yellow. 3 + 2 = 5.”", watch="Jumping to a random bond."),
+    _gd(point="Swapped pairs are 2 different sentences.", say="“Same numbers, swapped.”", watch="Writing 1 + 4 and 4 + 1 as one bond."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Complete an ordered list of bonds.", say="“What comes after 5 + 1?”", ell="Partners say each row together.", watch="Losing the order: point to the red going down 1."),
+    _gd(point="Use the order to spot a missing bond.", say="“Read the list in order. What is missing?”", tier2="Build the missing row with counters.", reveals="Uses the pattern to find a gap."),
+    _gd(point="Do not forget the 0 bonds.", say="“Start with all red. What bond?”", student="“Tiny is wrong. 3 + 0 and 0 + 3 are missing.”", watch="Thinking 0 is not a bond."),
+    _gd(point="The 0 bonds are at both ends of the list.", say="“All red: 5 and 0. All yellow: 0 and 5.”", tier2="Turn all 5 counters over at once."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Complete the bonds to 3 in order.", tier2="Use 3 real counters, turn one each time."),
+    _gd(point="What comes next in the pattern?", watch="Writing 3 + 2 again."),
+    _gd(point="All yellow is a bond too: 0 + 5.", watch="Writing 5 + 5."),
+    _gd(point="★★ Spot the missing bond to 6.", watch="Writing 4 + 2 again: “What comes after 4 + 2?”"),
+    _gd(point="★★ Colour each row, one more yellow each time.", tier2="Put counters on the circles first, then colour.", watch="Colouring the same row twice."),
+    _gd(point="★★ Same numbers, swapped.", student="“2 + 6 = 8 and 6 + 2 = 8.”"),
+    _gd(point="★★★ Put a jumbled list in order to find the gap.", tier2="Write each bond on a card and put the cards in order.", reveals="Values working in order. Skip if overloaded."),
+    _gd(point="★★★ Find all the bonds to 4 alone.", reveals="Generates a complete ordered set. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Generate a complete ordered set with the 0 bonds.", reveals="Writes all 6 bonds to 5 in order. Students who miss the 0 bonds need tomorrow's pre-teach."),
+    _gd(point="Spot missing bonds.", reveals="Says No: 4 + 0 and 0 + 4 are missing. Students who say Yes do not yet see 0 as a part."),
+]): p["guide"] = g

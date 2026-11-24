@@ -161,6 +161,16 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "K_Fact_families_addition_facts",
+   "grade": "K",
+   "title": "Fact families - addition facts",
+   "path": "lessons/k-fact-families-addition-facts/",
+   "sheet": "lessons/k-fact-families-addition-facts/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
+   "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
+  },
+  {
    "id": "K_Number_bonds_to_10",
    "grade": "K",
    "title": "Number bonds to 10",
@@ -169,6 +179,36 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 7",
    "ccss": "K.OA.A.4"
+  },
+  {
+   "id": "K_Number_bonds_within_10",
+   "grade": "K",
+   "title": "Number bonds within 10",
+   "path": "lessons/k-number-bonds-within-10/",
+   "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
+   "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Systematic_number_bonds_within_10",
+   "grade": "K",
+   "title": "Systematic number bonds within 10",
+   "path": "lessons/k-systematic-number-bonds-within-10/",
+   "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
+   "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Write_number_sentences",
+   "grade": "K",
+   "title": "Write number sentences",
+   "path": "lessons/k-write-number-sentences/",
+   "sheet": "lessons/k-write-number-sentences/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
+   "ccss": "K.OA.A.1"
   }
  ]
 }
