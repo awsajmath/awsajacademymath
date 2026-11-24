@@ -1746,7 +1746,8 @@
    "title": "Equivalent fractions on a number line",
    "path": "lessons/g3-equivalent-fractions-on-a-number-line/",
    "sheet": "lessons/g3-equivalent-fractions-on-a-number-line/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-equivalent-fractions-on-a-number-line/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 9",
    "ccss": "3.NF.A.2, 3.NF.A.3.A"
   },
@@ -1809,7 +1810,8 @@
    "title": "Fractions on a number line",
    "path": "lessons/g3-fractions-on-a-number-line/",
    "sheet": "lessons/g3-fractions-on-a-number-line/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-fractions-on-a-number-line/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
    "ccss": "3.NF.A.2"
   },
