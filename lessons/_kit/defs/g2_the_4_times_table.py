@@ -165,8 +165,9 @@ L = dict(
              work=yes_no() + f'<p class="frame">3 × 4 = {BOX}</p>', a="No. Double 6 again: 3 × 4 = 12"),
     ],
     exit=[
-        dict(wide=True, prompt="Here is an array: 4 rows of 7. Write 4 facts.", svg=array(4, 7, r=11, gap=29), work=facts4(pair=False),
-             a="4 × 7 = 28, 7 × 4 = 28, 28 ÷ 4 = 7, 28 ÷ 7 = 4"),
+        dict(wide=True, prompt="Here is an array: 4 rows of 7. Write a × fact and a ÷ fact.", svg=array(4, 7, r=11, gap=29),
+             work=f'<p class="frame">{BOX} × {BOX} = {BOX}</p><p class="frame">{BOX} ÷ {BOX} = {BOX}</p>',
+             a="4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)"),
         dict(wide=True, prompt="Use doubling to find 8 × 4.", work=f'<p class="frame">8 × 2 = {BOX}</p><p class="frame">Double it: 8 × 4 = {BOX}</p>',
              a="8 × 2 = 16, so 8 × 4 = 32"),
     ],
@@ -193,7 +194,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 6 × 4 nearer 12 or 24?” Then explain with doubling.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and the 2s and 4s tracks visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Teddy problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28, 7 × 4 = 28, 28 ÷ 4 = 7, 28 ÷ 7 = 4. Shows: array to turnaround and inverse.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds). Shows: array to × and inverse ÷.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
 <h4>Show call</h4><p>Show a 4 × 9 array. “Give me four facts. How do you know?” (4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",
@@ -222,7 +223,7 @@ L["learn_guide"] = _gd(point="The 4 times-table counts equal groups of 4. 4 is d
 for p, g in zip(L["ido"], [
     _gd(point="One array shows four facts: × 4, its turnaround, and two ÷ facts.", say="“Where do you see 4: the rows or the columns? What four facts can you write?”",
         student="“4 rows of 8 is 32. 8 columns of 4 is 32. 4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, 32 ÷ 8 = 4.”",
-        ell="Point to a row, then a column, then say the fact. Keep “4 lots of 8” and “8 lots of 4” linked to the picture.",
+        ell="Point to a row, then a column, then say the fact. Keep “4 groups of 8” and “8 groups of 4” linked to the picture.",
         tier2="Give a fact family triangle with 32, 4, 8. Cover one number for each fact.",
         watch="Writing only one fact. Response: “Turn it: same array, three more facts.”"),
     _gd(point="× 4 is double × 2. Line up the 2s track and the 4s track.", say="“4 is double 2. So how can 6 × 2 help you find 6 × 4?”",
@@ -305,14 +306,46 @@ for p, g in zip(L["youdo"], [
         reveals="Whether the student knows × 4 is double, then double again."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Write four facts for a 4 × 7 array.",
+    _gd(point="Write a × fact and a ÷ fact for a 4 × 7 array.",
         ell="Read the prompt aloud and point to a row. Frame: “4 rows of 7 is ___.”",
         tier2="Allow a fact family triangle with 28, 4, 7.",
         watch="Writing 4 ÷ 28. Response: “Start with the total.”",
-        reveals="Array to turnaround and inverse: 4 × 7, 7 × 4, 28 ÷ 4, 28 ÷ 7."),
+        reveals="Array to × and inverse ÷: 4 × 7 = 28 and 28 ÷ 4 = 7 (or the turnarounds)."),
     _gd(point="Find 8 × 4 by doubling 8 × 2.",
         ell="Point to “Double it”. Frame: “Double 16 is ___.”",
         tier2="Allow the 2s and 4s tracks.",
         watch="Writing 16 for 8 × 4. Response: “16 is 8 × 2. Double again.”",
         reveals="Double-double from the 2s. Students who write 16 doubled once only and need more practice with the two tracks."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year build yb07, 24 Nov rules): 4 spaced warm-up boxes, student lines, intro on every note ----------
+from lessons import coins_svg as _coins
+from defs._cc_b1 import outline as _outline, PENT as _PENT
+from defs._yb07 import (w4 as _w4, big as _big, vis as _vis, add_intros as _add_intros, warm_guide as _warm_guide,
+                        upgrade_notes as _upgrade_notes)
+L["warm4"], L["warm"] = _w4([
+    dict(q=_big("8 + 9 = {B}"), a="17", slide="8 + 9 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'How many sides?{_vis(_outline(_PENT, 110, "orange"))}<p class="big">{SBOX} sides</p>', a="5 sides",
+         slide="How many sides does this shape have?", strand="Shapes", when="last term"),
+    dict(q=f'Count the money.{_vis(_coins([25, 10, 10, 5], grade="Grade 2"))}<p class="big">{SBOX} dirhams</p>', a="50 dirhams",
+         slide="25 dh, 10 dh, 10 dh and 5 dh. How many dirhams?", strand="Money", when="last term"),
+    dict(q=_big("92 − 45 = {B}"), a="47", slide="92 − 45 = ___", strand="Subtract", when="last month", calc=True),
+])
+L["warm_domains"] = ["Add facts", "Shapes", "Money", "Subtract"]
+L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, shapes, money, subtract.</p>"""
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _warm_guide("Read every box aloud. Help: make 10 (8 + 2 + 7); touch each side as you count; count the coins from the biggest; subtract 40, then 5.")
+L["student_intro"] = "In this lesson we will count in 4s and use the 4 times-table to multiply and divide."
+_add_intros(L, {
+    "prereq": ["In this problem we count in 4s.", "In this problem we find 6 × 2.", "In this problem we count an array: 3 rows of 4."],
+    "ido": ["In this problem we write 4 facts from an array.", "In this problem we use the 2s to find the 4s."],
+    "wedo": ["In this problem we count in 4s on a track.", "In this problem 7 plates have 4 apples each.", "In this problem we write 4 facts from an array.",
+             "In this problem we double to find 11 × 4."],
+    "youdo": ["In this problem we count groups of 4.", "In this problem we count in 4s on a track.", "In this problem we complete 4 times-table facts.",
+              "In this problem we write 4 facts from an array.", "In this problem we double to find 9 × 4.", "In this problem we find missing numbers.",
+              "In this problem we compare facts with <, > or =.", "In this problem we check if Teddy is correct."],
+    "exit": ["In this problem we write a × fact and a ÷ fact from an array.", "In this problem we double to find 8 × 4."],
+}, learn="In this part we learn 3 words: equal groups, array and double.")
+for _sec, _i in (("ido", 0), ("wedo", 2), ("youdo", 3)):
+    L[_sec][_i]["wide"] = True          # 4 facts from an array need the full width
+_upgrade_notes(L)

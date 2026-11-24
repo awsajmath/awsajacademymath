@@ -278,3 +278,38 @@ def guide_url(grade, block, step):
     except Exception:
         pass
     return ""
+
+
+def _intro_html(text):
+    return f'<h4>Introduce</h4><p>{text}</p>'
+
+
+def add_intro(g, text):
+    """put an Introduce line first in a built _gd note (after its tools row), as _gd(intro=...) does."""
+    if not g or 'Introduce</h4>' in g:
+        return g
+    i = g.index('</div>') + 6 if g.startswith('<div class="gtools"') else 0
+    return g[:i] + _intro_html(text) + g[i:]
+
+
+def add_intros(L, intros, learn=None):
+    """intros: {section: [student-facing line per problem]} for upgraded lessons whose notes have no intro yet."""
+    for sec, lines in intros.items():
+        assert len(lines) == len(L[sec]), (sec, len(lines), len(L[sec]))
+        for p, t in zip(L[sec], lines):
+            p["guide"] = add_intro(p.get("guide", ""), t)
+    if learn:
+        L["learn_guide"] = add_intro(L.get("learn_guide", ""), learn)
+
+
+def curly(s):
+    """straight single quotes round spoken words ('A pair is 2.') become curly double quotes; apostrophes stay."""
+    import re
+    return re.sub(r"(?<![A-Za-z0-9])'([^']*?[^\s'])'(?![A-Za-z0-9])", "“\\1”", s or "")
+
+
+def upgrade_notes(L):
+    for sec in ("ido", "wedo"):
+        for p in L[sec]:
+            if p.get("notes"):
+                p["notes"] = curly(p["notes"])

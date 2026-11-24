@@ -394,3 +394,28 @@ for p, g in zip(L["exit"], [
         watch="Writing 10 + 8. Response: “Are the two numbers the same?”",
         reveals="An even number as a sum of two equal addends. Students who write 10 + 8 need more sharing with cubes."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year build yb07, 24 Nov rules): 4 spaced warm-up boxes, student lines, intro on every note ----------
+from defs._yb07 import w4 as _w4, big as _big, add_intros as _add_intros, warm_guide as _warm_guide, upgrade_notes as _upgrade_notes
+L["warm4"], L["warm"] = _w4([
+    dict(q=_big("3 × 5 = {B}"), a="15", slide="3 × 5 = ___", strand="Times tables", when="last week", calc=True),
+    dict(q=_big("60 + {B} = 100"), a="40", slide="60 + ___ = 100", strand="Bonds to 100", when="last month"),
+    dict(q=f'A quadrilateral has {SBOX} vertices.', a="4", slide="A quadrilateral has ___ vertices.", strand="Shapes", when="last term"),
+    dict(q=_big("47 + 38 = {B}"), a="85", slide="47 + 38 = ___", strand="Add", when="last term", calc=True),
+])
+L["warm_domains"] = ["Times tables", "Bonds to 100", "Shapes", "Add"]
+L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, bonds to 100, shapes, add.</p>"""
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _warm_guide("Read every box aloud. Help: count in 3s 5 times; count on in 10s from 60; touch each corner as you count; add tens, then ones.")
+L["student_intro"] = "In this lesson we will find out if a number is odd or even, and write an even number as a double."
+_add_intros(L, {
+    "prereq": ["In this problem we count in 2s.", "In this problem we add a double: 5 + 5.", "In this problem we check if 2 groups are equal."],
+    "ido": ["In this problem we make pairs with 9 counters.", "In this problem we put 12 cubes in pairs and write a double."],
+    "wedo": ["In this problem we circle pairs in 11.", "In this problem we count in 2s and find the even numbers.",
+             "In this problem we share 14 into 2 equal groups.", "In this problem we decide if 16 is odd or even."],
+    "youdo": ["In this problem we circle pairs in 7.", "In this problem we look at 8 cubes and write a double.", "In this problem we circle odd or even for 3 numbers.",
+              "In this problem we complete doubles facts.", "In this problem we find the even numbers.", "In this problem 10 children make 2 equal lines.",
+              "In this problem we check if Sam is correct about 13.", "In this problem we solve a number riddle."],
+    "exit": ["In this problem we circle pairs in 15.", "In this problem we write 18 as a double."],
+}, learn="In this part we learn 3 words: pair, even and odd.")
+_upgrade_notes(L)
