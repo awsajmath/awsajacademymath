@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="Convert 360 seconds to minutes.", svg=table(["seconds", "minutes"], [["60", "1"], ["120", "2"], ["360", "?"]], cw=[190, 190], rh=60, fs=34),
              work=fr("360 seconds = {B} minutes"), a="6", notes="Count the 60s in 360: 360 ÷ 60 = 6. 6 × 6 = 36, so 6 × 60 = 360."),
         dict(wide=True, prompt="It is 11:49. Find the time 52 minutes later.",
-             svg=tline([(0, "11:49"), (.21, "12:00"), (1, "12:41")], [(0, 1, "+11 min"), (1, 2, "+41 min")]),
+             svg=tline([(0, "11:49"), (.21, "12:00"), (1, "")], [(0, 1, "+11 min"), (1, 2, "+41 min")]),
              work=fr("52 minutes later it is {B}"), a="12:41", notes="Jump to the next o'clock first: 11:49 + 11 minutes = 12:00. 52 − 11 = 41 more minutes: 12:41."),
     ],
     wedo=[

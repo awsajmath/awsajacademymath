@@ -36,7 +36,8 @@ L = dict(
     id="G2_Convert_pounds_and_pence", warm_h=30, check_h=46,
     tools=["coins", "partwhole", "hundred", "pvchart"],
     grade=G2,
-    title="Convert pounds and pence (US: dollars & cents)",
+    title="Convert riyals and dirhams",
+    slug="g2-convert-pounds-and-pence-us-dollars-cents",  # old title "Convert pounds and pence (US: dollars & cents)": the slug keeps the live URL
     ican="I can change riyals and dirhams into dirhams, and back.",
     ccss="2.MD.C.8",
     wrm="WRM Year 3 · Summer Block 2 · Step 2",

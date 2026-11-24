@@ -73,7 +73,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the size of the turn.", svg=turn("up", 0.5, True), work=SIZE3, a="half turn"),
         dict(stars=1, prompt="Circle the direction of the turn.", svg=turn("down", 0.25, True), work=DIR3, a="clockwise (a quarter turn)"),
-        dict(stars=1, prompt="Draw the arrow after a quarter turn clockwise.", svg=W(turn("up", 0.25, True, show_end=False)), work="",
+        dict(stars=1, prompt="Draw the arrow after a quarter turn clockwise.", svg=W(turn("up", 0.25, True, s=280, show_end=False)), work="",
              a="An arrow pointing right"),
         dict(stars=2, prompt="Sara faces east. Sara makes a half turn. Which way does Sara face now?", svg=compass4(face="E"),
              work=fr("Sara faces {B}."), a="west"),

@@ -59,7 +59,8 @@ L = dict(
     id="G2_Subtract_money", warm_h=30, check_h=46,
     tools=["coins", "barmodel", "numberline", "column"],
     grade="Grade 2",
-    title="Subtract money (US: dollars & cents)",
+    title="Subtract money (riyals and dirhams)",
+    slug="g2-subtract-money-us-dollars-cents",  # old title "Subtract money (US: dollars & cents)": the slug keeps the live URL
     ican="I can subtract amounts of money in riyals and dirhams.",
     ccss="2.MD.C.8",
     wrm="WRM Year 3 · Summer Block 2 · Step 4",

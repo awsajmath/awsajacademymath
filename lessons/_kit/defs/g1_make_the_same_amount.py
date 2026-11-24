@@ -31,7 +31,8 @@ L = dict(
     id="G1_Make_the_same_amount", warm_h=30, check_h=46,
     tools=["coins", "partwhole", "numbertrack", "hundred"],
     grade="Grade 1",
-    title="Make the same amount (US: dollars & cents)",
+    title="Make the same amount (riyals and dirhams)",
+    slug="g1-make-the-same-amount-us-dollars-cents",  # old title "Make the same amount (US: dollars & cents)": the slug keeps the live URL
     ican="I can make the same amount of money in different ways.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 5",

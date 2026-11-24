@@ -30,7 +30,7 @@ L = dict(
     wrm="WRM Year 5 · Summer Block 5 · Step 2",
     prereq=[
         calc("3 × 1,000 =", "3,000", "Multiply by 1,000", "check"),
-        calc("9,000 ÷ 1,000 =", "9", "Divide by 1,000", "check"),
+        dict(q=wq("How many 1,000s make 9,000?", None, "{B}"), a="9", slide="9,000 ÷ 1,000 = ___"),
         dict(q=wq("Complete.", None, "1 cm = {B} mm"), a="10", slide="1 cm = ___ mm"),
     ],
     intro=dict(

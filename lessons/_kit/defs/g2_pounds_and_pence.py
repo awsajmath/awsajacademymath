@@ -40,7 +40,8 @@ L = dict(
     id="G2_Pounds_and_pence", warm_h=30, check_h=46,
     tools=["coins", "hundred", "numberline"],
     grade=G2,
-    title="Pounds and pence (US: dollars & cents)",
+    title="Riyals and dirhams",
+    slug="g2-pounds-and-pence-us-dollars-cents",  # old title "Pounds and pence (US: dollars & cents)": the slug keeps the live URL
     ican="I can count riyals and dirhams. 1 riyal is 100 dirhams.",
     ccss="2.MD.C.8",
     wrm="WRM Year 3 · Summer Block 2 · Step 1",

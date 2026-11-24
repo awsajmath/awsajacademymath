@@ -55,7 +55,8 @@ L = dict(
     id="G1_Count_money_pence", warm_h=30, check_h=46,
     tools=["coins", "numbertrack", "hundred", "numberline"],
     grade="Grade 1",
-    title="Count money - pence (US: dollars & cents)",
+    title="Count money - dirhams",
+    slug="g1-count-money-pence-us-dollars-cents",  # old title "Count money - pence (US: dollars & cents)": the slug keeps the live URL
     ican="I can count coins to find how much money.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 1",

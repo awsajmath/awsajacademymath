@@ -27,7 +27,8 @@ L = dict(
     id="G2_Add_money", warm_h=30, check_h=46,
     tools=["coins", "barmodel", "partwhole", "numberline"],
     grade="Grade 2",
-    title="Add money (US: dollars & cents)",
+    title="Add money (riyals and dirhams)",
+    slug="g2-add-money-us-dollars-cents",  # old title "Add money (US: dollars & cents)": the slug keeps the live URL
     ican="I can add amounts of money in riyals and dirhams.",
     ccss="2.MD.C.8",
     wrm="WRM Year 3 · Summer Block 2 · Step 3",

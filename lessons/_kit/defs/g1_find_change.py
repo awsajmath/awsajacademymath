@@ -24,7 +24,8 @@ L = dict(
     id="G1_Find_change", warm_h=30, check_h=46,
     tools=["coins", "numberline", "partwhole", "column"],
     grade="Grade 1",
-    title="Find change (US: dollars & cents)",
+    title="Find change (riyals and dirhams)",
+    slug="g1-find-change-us-dollars-cents",  # old title "Find change (US: dollars & cents)": the slug keeps the live URL
     ican="I can find change from QR 1 and from riyals.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 9",

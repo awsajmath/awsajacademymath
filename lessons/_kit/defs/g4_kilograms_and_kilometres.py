@@ -15,7 +15,7 @@ PV = lambda d: {"k": "pvchart", "cols": ["TTh", "Th", "H", "T", "O"], "digits": 
 WARM4 = [
     calc("9 × 7 =", "63", "Multiply", "fluency"),
     Wm(wq("Write 45% as a decimal.", None, "45% = {B}"), "0.45", "45% = ___", "Percentages", "last week"),
-    Wm(wq("Order from smallest to greatest.", None, "0.4 · 0.35 · 0.5"), "0.35, 0.4, 0.5", "Order 0.4, 0.35, 0.5", "Compare decimals", "last month"),
+    Wm(wq("Order from smallest to greatest.", None, "0.4 · 0.35 · 0.5") + fr("{B}, {B}, {B}"), "0.35, 0.4, 0.5", "Order 0.4, 0.35, 0.5", "Compare decimals", "last month"),
     calc("5,204 − 1,867 =", "3,337", "Subtract 4-digit numbers", "last term"),
 ]
 
@@ -29,7 +29,7 @@ L = dict(
     wrm="WRM Year 5 · Summer Block 5 · Step 1",
     prereq=[
         calc("6 × 1,000 =", "6,000", "Multiply by 1,000", "check"),
-        calc("4,000 ÷ 1,000 =", "4", "Divide by 1,000", "check"),
+        dict(q=wq("How many 1,000s make 4,000?", None, "{B}"), a="4", slide="4,000 ÷ 1,000 = ___"),
         dict(q=wq("Complete.", None, "1 m = {B} cm"), a="100", slide="1 m = ___ cm"),
     ],
     intro=dict(

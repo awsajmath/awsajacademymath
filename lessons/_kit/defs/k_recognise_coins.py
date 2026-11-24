@@ -14,8 +14,8 @@ L = dict(
     id="K_Recognise_coins", warm_h=30, check_h=46,
     tools=["coins", "counters", "numcards"],
     grade="Kindergarten",
-    title="Recognize coins",
-    slug="k-recognise-coins",  # site title is "Recognise coins (US: dollars & cents)": lead to rename it (no US money words, Tim Q7-Q8)
+    title="Recognize coins (dirhams)",
+    slug="k-recognise-coins",  # site title renamed to "Recognise coins (dirhams)" (was "(US: dollars & cents)", Tim Q7-Q8)
     ican="I can name coins and say their value in dirhams.",
     ccss="",
     wrm="WRM Year 1 · Summer Block 5 · Step 2",

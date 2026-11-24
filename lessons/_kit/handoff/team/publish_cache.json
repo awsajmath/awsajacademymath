@@ -366,13 +366,12 @@
   "checked": "2026-11-24 23:46"
  },
  "G1_Recognise_the_equivalence_of_a_half_and_two_quarters": {
-  "hash": "7ea5a8e98487fc63b8ad459ed80d043ee1af483ec4efb3601b9bf1b16250264a",
+  "hash": "3362a31d7e9b8a17cec6757f342cadead034bdaa132accc36b3c7aa8259b73ac",
   "pass": false,
   "reasons": [
-   "fraction: 306 slash fraction(s) (slides: \"1/2\" in \"rs A What fraction is shaded: 1/2 or 1/4? B What fraction is sh\"; slides: \"1/4\" in \"at fraction is shaded: 1/2 or 1/4? B What fraction is shaded: 1\" ...)",
-   "layout: not checked (fix the above first)"
+   "layout: 3 FAIL (p3 ido-2 contain: fd sticks out 1.5 mm past the bottom edge of its cell; p4 wedo-2 contain: fd sticks out 1.5 mm past the bottom edge of its cell; p2 Extra exit-1 contain: fd sticks out 1.0 mm past the bottom edge of its cell)"
   ],
-  "checked": "2026-11-24 21:00"
+  "checked": "2026-11-24 23:55"
  },
  "K_Subtraction_take_away_How_many_left": {
   "hash": "0568dee30fc1d157e694780fb6c3ed4848925032ab0b99415f73d573dd416966",
@@ -381,12 +380,12 @@
   "checked": "2026-11-24 23:42"
  },
  "G1_Introduce_the_multiplication_symbol": {
-  "hash": "4ea4ec172978caa59146d129ca7673b006c38a09e24f2088024090fbf8ad1b9c",
+  "hash": "613519f26dc3f33cf2264e3a3a668c35b5d69df847d8a1ab5a36088eab0615a8",
   "pass": false,
   "reasons": [
    "layout: 1 FAIL (p1 Check C calc: problem type 5.8 mm, want at least 6.3 mm (large))"
   ],
-  "checked": "2026-11-24 21:59"
+  "checked": "2026-11-24 23:50"
  },
  "G2_Compare_units_inches_feet_yards_cm": {
   "hash": "ec3299875aff5249a3063e463366783bbc19522889d379f7c997a2be641b26f3",
@@ -696,12 +695,10 @@
   "checked": "2026-11-24 23:37"
  },
  "G1_Measure_in_metres": {
-  "hash": "7e1639b0e5d6259b60ccafad42648effc74bc9d00548d76aa801808e9c5454f1",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p0 Sheet text: UK spelling \"metres\" (use US spelling))"
-  ],
-  "checked": "2026-11-24 21:01"
+  "hash": "4dc1cd556df34263dc474c50cc1639aff7cbd35a5cc67b324e863255ee3f8c98",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:52"
  },
  "K_Subtraction_take_away_cross_out": {
   "hash": "551086640cb9f0b01a9825ce3050c404b169340b8cc68646947ac094cce7beeb",
@@ -710,10 +707,12 @@
   "checked": "2026-11-24 23:42"
  },
  "G1_The_2_times_table": {
-  "hash": "05ea18d3fe4c6236053db5e00253ebbb9798cf88778a8b3abaaef72cbcca0c08",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:59"
+  "hash": "d82c4a9209eda417e455dd72aeff3a9739bb305433b912adabcb214070377957",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p4 You Do 3 calc: option A cell: 40% of the cell is not grid paper (over 35%); p4 You Do 4 calc: option A cell: 40% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-24 23:56"
  },
  "G2_Count_in_50s": {
   "hash": "c424daa7f7c143b0dc371f212ef31be1f016800476cbc993ade3daef2427f06d",
@@ -1289,46 +1288,37 @@
   "checked": "2026-11-24 23:41"
  },
  "G1_Find_the_whole": {
-  "hash": "f62e57a844b4eaca30bf756fa6e5279e2cc7c0c5cff7e78dd771a87f1a76dade",
+  "hash": "e9856998c4516cdcfe878eb403621b4cca5a5056448edd011c129f49f9e93b0c",
   "pass": false,
   "reasons": [
    "fraction: 12 slash fraction(s) (slides: \"1/3\" in \"part or the whole? A part. 2. 1/3: draw 3 boxes. 3. Copy 4 into\"; slides: \"1/4\" in \"e part is the number 5. SAY: “1/4 of 20 is 5.” DO: 1. 1/4: 4 eq\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:56"
+  "checked": "2026-11-24 23:48"
  },
  "G1_Doubling_and_halving": {
-  "hash": "087fbd71db906c0ef451a90e4320469425953a524cd76c6183e85712077607dc",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p2 Extra You Do 6 space: picture uses 49% of the free height in its cell (30 of 62 mm): scale it up)"
-  ],
-  "checked": "2026-11-24 21:56"
+  "hash": "03838eb1e31996b1408a11ef051c0cb178ad94710852ef15c5020cfc416b1bc9",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:48"
  },
  "G1_Equal_and_unequal_parts": {
-  "hash": "a9ac112870f17355bd434f6ba250322ae7a6c3f6195f529441ced04a1c8aff9d",
-  "pass": false,
-  "reasons": [
-   "layout: 6 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 27.1 mm below the page body; p1 Check A overflow: problem ends 24.8 mm below the page body ...)"
-  ],
-  "checked": "2026-11-24 21:57"
+  "hash": "701130fbfdcc4cec484196bc88716fd380cafaca02762297ad72099c867134ea",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:48"
  },
  "G1_Unit_fractions": {
-  "hash": "8394477b4eecdd7d25588d5ab4aed2f77d661793a2aa51751b82420d7a533aac",
-  "pass": false,
-  "reasons": [
-   "fraction: 34 slash fraction(s) (slides: \"1/4\" in \"qual parts. 1 part is shaded. 1/4 is shaded.” DO: 1. Check: the\"; slides: \"1/4\" in \"the shaded parts: 1. 4. Write 1/4. WATCH FOR: Writing 4/1. Resp\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-24 21:59"
+  "hash": "c0531426294ffcf0942f52b02caf9785e79ab03f5ecbe334c0ecfdda8fcb39c6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:57"
  },
  "G1_Missing_number_problems": {
-  "hash": "b2859958c517b519b3bdaf466d70a117e56eb9e18d64ae6a48f648a67f462744",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
-  ],
-  "checked": "2026-11-24 21:58"
+  "hash": "26e5a41899b28b6ec415ad9be34618972d9c7108c4405ed19aab2e950159cd05",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:52"
  },
  "G2_Equivalent_fractions_as_bar_models": {
   "hash": "1566ca74e58ecef0f78451bd0b72cfa9e288a4b70e7462d1a981eff93f6f1902",
@@ -1349,18 +1339,16 @@
   "checked": "2026-11-24 21:30"
  },
  "G1_Multiplication_sentences": {
-  "hash": "49156d15511d2cf6f8d308e1877387ca8e104e3cc903acd48da27b1ce81c54f0",
+  "hash": "b3461e7b32dbb0da3daa2b5a7441512cb0ed564e1afe6e4037154268e70425ff",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:59"
+  "checked": "2026-11-24 23:53"
  },
  "G1_Word_problems_within_20_bar_models": {
-  "hash": "f0ee5ed5604771eaf11ec717dd9138e125953ecd8673a9a4a57f9d0dab1b1031",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p1 Check B calc: problem type 5.9 mm, want at least 6.3 mm (large); p1 Check C calc: problem type 5.0 mm, want at least 6.3 mm (large))"
-  ],
-  "checked": "2026-11-24 21:31"
+  "hash": "fbc81fa6cf73453fb44aaa8bb6a30364e48d04ea2eb0db2c3d70c527f8cd9a6b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:57"
  },
  "G2_Hundreds": {
   "hash": "5ebff00defc76c88ef7e9a8346a2fbc1ee9911069c15b99b426ff48661aaaa92",
@@ -2289,5 +2277,63 @@
    "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more))"
   ],
   "checked": "2026-11-24 23:47"
+ },
+ "G1_Count_vertices_on_3D_shapes": {
+  "hash": "0f6a1bc3109ee55b0f0093577fc137190fa65f1656a1b8aadca5ef18f0b6f47b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:47"
+ },
+ "G1_Fact_families_addition_and_subtraction_bonds_within_20": {
+  "hash": "ddc8b6e5046c9eb64ae072729e3b0a4c4dc23095aab55e245fd6e47e79e60c44",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:50"
+ },
+ "G1_Make_patterns_with_2D_and_3D_shapes": {
+  "hash": "08ccd1f5063db75b4d233dc4516e68fdf84aa4d0c4a58519fdea5540e8c413f0",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:51"
+ },
+ "G1_Measure_in_centimetres": {
+  "hash": "88f5a7dfbfbc59b4361275de485d83abfc9ea6a6b290aeeaf7977773a3e6481e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:51"
+ },
+ "G1_Odd_and_even_numbers": {
+  "hash": "74876d056b63265e62a08681347835cdbaf1aa0fe651583ef95163462ed00be0",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check A calc: problem type 5.8 mm, want at least 6.3 mm (large))"
+  ],
+  "checked": "2026-11-24 23:53"
+ },
+ "G1_Recognise_2D_and_3D_shapes": {
+  "hash": "ff31169b34d3fc463233e89c50628bdd9f0b2fbf6fdcc981b264334f1566817c",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:54"
+ },
+ "G1_Partition_numbers_to_100": {
+  "hash": "43c9758d168c7aedc8b2ff44246a47718a575c45fd3ddb59735231b07a6ea0b9",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 Extra You Do 5 space: picture uses 42% of the free height in its cell (59 of 141 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 23:54"
+ },
+ "G1_Sort_3D_shapes": {
+  "hash": "1bfb120d40b16167809513e8683f102e469b6b0b133843e06af206e8f982a0d8",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Warm-up 3 num-size: digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more); p2 Extra You Do 8 space: picture uses 44% of the free height in its cell (30 of 68 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 23:55"
  }
 }

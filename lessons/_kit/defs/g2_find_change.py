@@ -21,7 +21,8 @@ L = dict(
     id="G2_Find_change", warm_h=30, check_h=46,
     tools=["coins", "numberline", "barmodel", "column"],
     grade="Grade 2",
-    title="Find change (US: dollars & cents)",
+    title="Find change (riyals and dirhams)",
+    slug="g2-find-change-us-dollars-cents",  # old title "Find change (US: dollars & cents)": the slug keeps the live URL
     ican="I can find change by counting up.",
     ccss="1.OA.A.1, 2.MD.C.8",
     wrm="WRM Year 3 · Summer Block 2 · Step 5",

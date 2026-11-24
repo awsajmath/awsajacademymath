@@ -27,7 +27,7 @@ L = dict(
     id="K_Count_in_coins", warm_h=30, check_h=46,
     tools=["coins", "numbertrack", "hundred"],
     grade="Kindergarten",
-    title="Count in coins",
+    title="Count in coins (dirhams)",
     slug="k-count-in-coins",
     ican="I can count coins in 1s, 5s and 10s to find the total.",
     ccss="",

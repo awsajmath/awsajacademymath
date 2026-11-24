@@ -55,7 +55,7 @@ L = dict(
     prereq=[
         dict(q=wq("Find the perimeter.", rect(6, 3)) + big("{B} cm"), a="18 cm", slide="2 × (6 + 3) = ___"),
         dict(q=wq("Count the sides.", plain(L_A)) + big("{B} sides"), a="6 sides", slide="Count the sides: touch each one."),
-        calc("8 + 3 + 3 + 5 =", "19", "Add", "check"),
+        calc("8 + 3 + 5 =", "16", "Add", "check"),
     ],
     intro=dict(
         vocab=[("rectilinear shape", "a shape with straight sides and only right angles"), ("side", "a straight edge of a shape"),
@@ -112,7 +112,7 @@ L["guide"] = guide(
     model="A labeled L shape; a finger traces around from one corner, ticking each side.",
     avoid="Finding missing lengths (next step); area; adding a side twice.",
     strands=["multiply (fluency)", "area (last week)", "divide 2-digit by 1-digit (last month)", "rounding (last term)"],
-    checks=["Perimeter of a 6 cm by 3 cm rectangle: 18 cm.", "Counts the 6 sides of an L shape.", "Adds 4 numbers: 19."],
+    checks=["Perimeter of a 6 cm by 3 cm rectangle: 18 cm.", "Counts the 6 sides of an L shape.", "Adds 3 numbers: 16."],
     gate="if students lose track of sides, give a colored pencil to tick each side as it is added.",
     vocab=[("rectilinear shape", "a shape with straight sides and only right angles"), ("side", "a straight edge of a shape"),
            ("perimeter", "the distance all the way around a shape")],
@@ -146,8 +146,8 @@ attach(L, {
           "Frame: “The perimeter is 18 cm.”", "Label all 4 sides first.", "Writing 9. Response: “That is half way around.”", tools=[G(6, 3)]),
         N("In this problem we count sides.", "Each straight edge is one side; this L shape has 6.", ["Start at a corner.", "Touch and count each side.", "Write 6."],
           "Frame: “The shape has 6 sides.”", "Put a counter on each side.", "Counting 4. Response: “Count the short inside sides too.”", tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}]),
-        N("In this problem we add 4 numbers.", "Add in any order: 8 + 3 + 3 + 5 = 19.", ["Add 8 + 3 = 11.", "Add 3 = 14.", "Add 5 = 19."],
-          "Frame: “The total is 19.”", "Use a number line for each jump.", "Missing a number. Response: “Tick each number.”"),
+        N("In this problem we add 3 numbers.", "Add in any order: 8 + 3 + 5 = 16.", ["Add 8 + 3 = 11.", "Add 5 = 16."],
+          "Frame: “The total is 16.”", "Use a number line for each jump.", "Missing a number. Response: “Tick each number.”"),
     ],
     "ido": [
         N("In this problem we find a perimeter on a grid.", "Each square edge is 1 cm, so the sides are 3, 2, 2, 2, 5, 4: 18 cm.",

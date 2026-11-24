@@ -42,7 +42,8 @@ L = dict(
     id="G1_Count_money_pounds", warm_h=30, check_h=46,
     tools=["coins", "numbertrack", "hundred", "numberline"],
     grade="Grade 1",
-    title="Count money - pounds (notes and coins) (US: dollars & cents)",
+    title="Count money - riyals (notes and coins)",
+    slug="g1-count-money-pounds-notes-and-coins-us-dollars-cents",  # old title "Count money - pounds (notes and coins) (US: dollars & cents)": the slug keeps the live URL
     ican="I can count riyal notes to find how much money.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 2",

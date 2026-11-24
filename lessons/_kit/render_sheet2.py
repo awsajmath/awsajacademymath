@@ -311,7 +311,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
 .qtxt { flex: none; }
 .checkrow .cell.vcell { display: flex; flex-direction: column; }
-.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: auto; align-self: stretch; box-sizing: border-box; margin-left: 0; margin-right: 0; }
 .warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
 .checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
@@ -477,7 +477,15 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
-    band = f * 1.3 + 3 + (6 if prompt else 0)
+    lines1 = None
+    if len(texts) == 1 and f < .4 * H_:                 # a long calculation in a narrow slot: two balanced lines
+        t0 = texts[0]
+        ops = [m.start() for m in re.finditer(r'\s[+\u2212×÷-]\s', t0)]
+        if ops:
+            mid = len(t0) / 2; k = min(ops, key=lambda o: abs(o - mid))
+            lines1 = [t0[:k].strip(), t0[k:].strip()]
+            f = min(cap, (colw - 14) / (max(_em(_text(x)) for x in lines1) * 1.15))
+    band = f * 1.3 * (2 if lines1 else 1) + 3 + (6 if prompt else 0)
     if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
         band += f * 1.2; rows += 2
@@ -488,7 +496,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
-        body = (f'<div class="cband">{head}<p class="cq" style="font-size:{f:.2f}mm">{texts[0]}</p></div><div class="cgrid"></div>')
+        cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
+        body = (f'<div class="cband">{head}{cq1}</div><div class="cgrid"></div>')
     else:
         cols = ''.join(f'<div class="csub"><div class="cband"><p class="cq" style="font-size:{f:.2f}mm">{t}</p></div><div class="cgrid"></div></div>'
                        for t in texts)

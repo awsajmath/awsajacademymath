@@ -8,10 +8,11 @@ Year build yb57."""
 from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, wtrack, rows_of, ringed, kids, mc, fin, N, guide,
                         learn_guide, warm_guide, CNT, EQG, wide3)
 from defs._yb01 import tens_ones  # noqa: F401
-from defs._k_w09 import tfn
+from defs._k_w09 import tfn, trk
 from defs._yb57 import ring_rows, ring_grid
 
-GROUPS = lambda: fr("There are {B} groups.")
+GROUPS = lambda: fr("{B} groups")
+GOF = lambda k: fr("{B} groups of %d" % k)
 
 W4, WARM = w4([
     dict(q=f'Count the counters.{vis(tfn(9, cell=40))}{big("{B}")}', a="9", slide="Count the counters.", strand="Counting", when="fluency"),
@@ -31,9 +32,9 @@ L = dict(
     student_intro="In this lesson we will put things into equal groups. Then we count the groups.",
     warm4=W4, warm=WARM, warm_domains=["Counting", "Shape", "Compare", "Count to 100"],
     prereq=[
-        dict(q=f'Count in 2s.{big("2, 4, 6, {B}")}', a="8",
+        dict(q=f'Count in 2s.{vis(trk([2, 4, 6, None], cell=70, h=66, fs=34))}', a="8",
              slide="Count in 2s: 2, 4, 6, ___"),
-        dict(q=f'Are the groups equal?{vis(ringed([3, 3, 3], "apple", s=40))}{choices(["Yes", "No"])}', a="Yes",
+        dict(q=f'Are the groups equal?{vis(ring_rows([3, 3, 3], "apple", s=40, vgap=14))}{choices(["Yes", "No"])}', a="Yes",
              slide="Are the 3 groups equal?"),
         dict(q=f'Count the stars.{vis(rows_of(8, 4, "star", s=40, gap=10))}{big("{B}")}', a="8", slide="Count the stars."),
     ],
@@ -45,40 +46,37 @@ L = dict(
         stem="There are ___ equal groups of ___. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="8 balls. Circle groups of 2.", svg=ringed([2, 2, 2, 2], "ball", s=50),
-             work=fr("There are {B} equal groups of 2."), a="4",
+        dict(prompt="8 balls. Circle groups of 2.", svg=ring_grid(8, 2, 2, "ball", s=60, sep=40),
+             work=GOF(2), a="4",
              notes="8 altogether. Ring 2, then 2 more, until none are left. Count the rings: 4 groups of 2."),
-        dict(prompt="6 children. Make groups of 3.", svg=ringed([3, 3], "child", s=56),
-             work=fr("There are {B} equal groups of 3."), a="2",
-             notes="6 children altogether. 3 in a group, then 3 more. Count the groups: 2."),
     ],
     wedo=[
-        dict(prompt="Circle groups of 2.", svg=rows_of(6, 6, "star", s=50, gap=14, write=True), work=GROUPS(), a="3"),
-        dict(prompt="Circle groups of 4.", svg=rows_of(8, 8, "apple", s=46, gap=10, write=True), work=GROUPS(), a="2"),
-        dict(prompt="12 counters. Tiny says: “6 groups of 2.” Circle True or False.", svg=ring_grid(12, 2, 6, s=40), work=TF,
+        dict(prompt="6 children. Circle groups of 3.", svg=rows_of(6, 3, "child", s=66, gap=20, write=True), work=GOF(3), a="2"),
+        dict(prompt="Circle groups of 4.", svg=rows_of(8, 4, "apple", s=58, gap=16, write=True), work=GOF(4), a="2"),
+        dict(prompt="12 counters. Tiny says: “6 groups of 2.” Circle True or False.", svg=ring_grid(12, 2, 3, s=44, sep=30), work=TF,
              a="True. Count the rings: 6 groups of 2."),
-        dict(prompt="Circle groups of 5.", svg=ring_rows([10, 10], s=40, ring=False, write=True), work=GROUPS(), a="4"),
+        dict(prompt="Circle groups of 5.", svg=rows_of(20, 5, "counter", s=44, gap=12, write=True), work=GOF(5), a="4"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle groups of 2.", svg=rows_of(6, 6, "cookie", s=50, gap=14, write=True), work=GROUPS(), a="3"),
-        dict(stars=1, prompt="Count the groups.", svg=ringed([3, 3, 3], "apple", s=40),
-             work=fr("There are {B} equal groups of 3."), a="3"),
-        dict(stars=1, prompt="Circle groups of 5.", svg=rows_of(10, 10, "star", s=40, gap=8, write=True), work=GROUPS(), a="2"),
-        dict(stars=2, prompt="Are the groups equal? Circle Yes or No.", svg=ringed([3, 2, 3], "ball", s=44), work=choices(["Yes", "No"]),
+        dict(stars=1, prompt="Circle groups of 2.", svg=rows_of(6, 4, "cookie", s=60, gap=18, write=True), work=GOF(2), a="3"),
+        dict(stars=1, prompt="Count the groups.", svg=ring_rows([3, 3, 3], "apple", s=52, vgap=18),
+             work=GOF(3), a="3"),
+        dict(stars=1, prompt="Circle groups of 5.", svg=rows_of(10, 5, "star", s=56, gap=14, write=True), work=GOF(5), a="2"),
+        dict(stars=2, prompt="Are the groups equal? Circle Yes or No.", svg=ring_rows([3, 2, 3], "ball", s=52, vgap=18), work=choices(["Yes", "No"]),
              a="No. One group has 2."),
-        dict(stars=2, prompt="Circle groups of 3.", svg=rows_of(12, 6, "sweet", s=46, gap=12, write=True), work=GROUPS(), a="4"),
-        dict(stars=2, prompt="10 counters. Make groups of 2. How many groups? Circle it.", svg=rows_of(10, 10, "counter", s=40, gap=10, write=True),
+        dict(stars=2, prompt="Circle groups of 3.", svg=rows_of(12, 6, "sweet", s=50, gap=12, write=True), work=GOF(3), a="4"),
+        dict(stars=2, prompt="10 counters. Make groups of 2. How many groups? Circle it.", svg=rows_of(10, 4, "counter", s=52, gap=16, write=True),
              work=mc(["2", "5", "10"]), a="b) 5"),
-        dict(stars=3, prompt="Circle groups of 10.", svg=ring_rows([10, 10], "counter", s=36, ring=False, write=True),
-             work=fr("There are {B} groups of 10."), a="2"),
-        dict(stars=3, prompt="8 counters. Tiny says: “4 groups of 2.” Circle True or False.", svg=rows_of(8, 8, "counter", s=40, gap=10, write=True),
+        dict(stars=3, prompt="Circle groups of 10.", svg=ring_rows([10, 10], "counter", s=40, ring=False, write=True),
+             work=GOF(10), a="2"),
+        dict(stars=3, prompt="8 counters. Tiny says: “4 groups of 2.” Circle True or False.", svg=rows_of(8, 4, "counter", s=54, gap=16, write=True),
              work=TF, a="True. Circle groups of 2: 4 groups."),
     ],
     exit=[
-        dict(wide=True, prompt="8 counters. Circle groups of 2.", svg=rows_of(8, 8, "counter", s=46, gap=12, write=True),
-             work=fr("There are {B} equal groups of 2."), a="4"),
-        dict(wide=True, prompt="30 counters. Circle groups of 10.", svg=ring_rows([10, 10, 10], "counter", s=34, ring=False, write=True),
-             work=GROUPS(), a="3"),
+        dict(wide=True, prompt="8 counters. Circle groups of 2.", svg=rows_of(8, 4, "counter", s=54, gap=16, write=True),
+             work=GOF(2), a="4"),
+        dict(wide=True, prompt="30 counters. Circle groups of 10.", svg=ring_rows([10, 10, 10], "counter", s=40, ring=False, write=True),
+             work=GOF(10), a="3"),
     ],
 )
 
@@ -141,15 +139,12 @@ fin(L, {
           "Saying 8. Response: “That is altogether. How many GROUPS?”",
           say="“Put them in equal groups of 2. How many groups did you make?”", student="“There are 4 equal groups of 2. There are 8 altogether.”",
           tools=[EQG(4, 2, "balls")]),
-        N("In this problem 6 children make groups of 3.", "3 in a group, then 3 more: 2 groups, because 3 and 3 make 6.",
-          ["Count all: 6.", "Ring 3 children.", "Ring 3 more.", "Count the groups: 2."],
-          "Act it out: 6 students stand in groups of 3.", "Students stand in hoops on the floor.",
-          "Saying 3. Response: “3 is in each group. How many groups?”", student="“There are 2 equal groups of 3.”", tools=[EQG(2, 3, "children")]),
     ],
     "wedo": [
-        N("In this problem we circle groups of 2.", "6 stars in groups of 2 make 3 groups: 2, 4, 6.", ["Ring 2 stars.", "Ring 2 more, then 2 more.", "Count the rings: 3."],
-          "Partners: A rings, B counts. Frame: “There are 3 groups.”", "6 counters on the desk; push 2 together at a time.",
-          "Ringing 3 in a group. Response: “Groups of 2. Count each ring.”", tools=[EQG(3, 2, "stars")]),
+        N("In this problem 6 children make groups of 3.", "3 in a group, then 3 more: 2 groups, because 3 and 3 make 6.",
+          ["Count all: 6.", "Ring 3 children.", "Ring 3 more.", "Count the groups: 2."],
+          "Act it out: 6 students stand in groups of 3. Frame: “There are 2 groups of 3.”", "Students stand in hoops on the floor.",
+          "Writing 3. Response: “3 is in each group. How many groups?”", tools=[EQG(2, 3, "children")]),
         N("In this problem we circle groups of 4.", "8 apples in groups of 4 make 2 groups: 4 and 4.", ["Count 4 apples. Ring them.", "Ring the next 4.", "Count the rings: 2."],
           "Count to 4 with fingers, then ring.", "Cover 4 apples with a hand, then the next 4.", "Writing 4. Response: “4 is in each group. How many groups?”",
           tools=[EQG(2, 4, "apples")]),

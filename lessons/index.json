@@ -216,23 +216,12 @@
   {
    "id": "G1_Count_money_pence",
    "grade": "G1",
-   "title": "Count money - pence (US: dollars & cents)",
+   "title": "Count money - dirhams",
    "path": "lessons/g1-count-money-pence-us-dollars-cents/",
    "sheet": "lessons/g1-count-money-pence-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g1-count-money-pence-us-dollars-cents/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 1",
-   "ccss": "2.MD.C.8"
-  },
-  {
-   "id": "G1_Count_money_pounds",
-   "grade": "G1",
-   "title": "Count money - pounds (notes and coins) (US: dollars & cents)",
-   "path": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/",
-   "sheet": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/sheet.pdf",
-   "extra": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/extra.pdf",
-   "slides": 18,
-   "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
    "ccss": "2.MD.C.8"
   },
   {
@@ -244,6 +233,17 @@
    "extra": "lessons/g1-count-money-pounds-and-pence/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 3",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Count_money_pounds",
+   "grade": "G1",
+   "title": "Count money - riyals (notes and coins)",
+   "path": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/",
+   "sheet": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-count-money-pounds-notes-and-coins-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 2",
    "ccss": "2.MD.C.8"
   },
   {
@@ -376,6 +376,17 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "G1_Find_change",
+   "grade": "G1",
+   "title": "Find change (riyals and dirhams)",
+   "path": "lessons/g1-find-change-us-dollars-cents/",
+   "sheet": "lessons/g1-find-change-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-find-change-us-dollars-cents/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 9",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G1_Find_the_whole",
    "grade": "G1",
    "title": "Find the whole",
@@ -427,6 +438,17 @@
    "extra": "lessons/g1-make-a-pound/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 8",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Make_the_same_amount",
+   "grade": "G1",
+   "title": "Make the same amount (riyals and dirhams)",
+   "path": "lessons/g1-make-the-same-amount-us-dollars-cents/",
+   "sheet": "lessons/g1-make-the-same-amount-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-make-the-same-amount-us-dollars-cents/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 5",
    "ccss": "2.MD.C.8"
   },
   {
@@ -515,6 +537,17 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 1",
    "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Recognise_a_third",
+   "grade": "G1",
+   "title": "Recognise a third",
+   "path": "lessons/g1-recognise-a-third/",
+   "sheet": "lessons/g1-recognise-a-third/sheet.pdf",
+   "extra": "lessons/g1-recognise-a-third/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 7",
+   "ccss": ""
   },
   {
    "id": "G1_Recognise_three_quarters",
@@ -691,6 +724,17 @@
    "ccss": "2.MD.B.6, 2.NBT.B.5"
   },
   {
+   "id": "G2_Add_money",
+   "grade": "G2",
+   "title": "Add money (riyals and dirhams)",
+   "path": "lessons/g2-add-money-us-dollars-cents/",
+   "sheet": "lessons/g2-add-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-add-money-us-dollars-cents/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 3",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G2_Add_two_numbers_across_a_100",
    "grade": "G2",
    "title": "Add two numbers (across a 100)",
@@ -732,6 +776,17 @@
    "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 12",
    "ccss": "2.MD.B.5, 3.MD.D.8"
+  },
+  {
+   "id": "G2_Collect_and_represent_data",
+   "grade": "G2",
+   "title": "Collect and represent data",
+   "path": "lessons/g2-collect-and-represent-data/",
+   "sheet": "lessons/g2-collect-and-represent-data/sheet.pdf",
+   "extra": "lessons/g2-collect-and-represent-data/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 5",
+   "ccss": "2.MD.D.10"
   },
   {
    "id": "G2_Compare_and_order_non_unit_fractions",
@@ -800,6 +855,17 @@
    "ccss": "2.NBT.B.5"
   },
   {
+   "id": "G2_Convert_pounds_and_pence",
+   "grade": "G2",
+   "title": "Convert riyals and dirhams",
+   "path": "lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+   "sheet": "lessons/g2-convert-pounds-and-pence-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-convert-pounds-and-pence-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 2",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G2_Doubling_and_halving",
    "grade": "G2",
    "title": "Doubling and halving",
@@ -808,6 +874,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
    "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
+  },
+  {
+   "id": "G2_Draw_bar_charts",
+   "grade": "G2",
+   "title": "Draw bar charts",
+   "path": "lessons/g2-draw-bar-charts/",
+   "sheet": "lessons/g2-draw-bar-charts/sheet.pdf",
+   "extra": "lessons/g2-draw-bar-charts/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 4",
+   "ccss": "2.MD.D.10"
   },
   {
    "id": "G2_Draw_polygons",
@@ -908,6 +985,28 @@
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
   {
+   "id": "G2_Find_change",
+   "grade": "G2",
+   "title": "Find change (riyals and dirhams)",
+   "path": "lessons/g2-find-change-us-dollars-cents/",
+   "sheet": "lessons/g2-find-change-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-find-change-us-dollars-cents/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 5",
+   "ccss": "1.OA.A.1, 2.MD.C.8"
+  },
+  {
+   "id": "G2_Fractions_and_scales",
+   "grade": "G2",
+   "title": "Fractions and scales",
+   "path": "lessons/g2-fractions-and-scales/",
+   "sheet": "lessons/g2-fractions-and-scales/sheet.pdf",
+   "extra": "lessons/g2-fractions-and-scales/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 6",
+   "ccss": ""
+  },
+  {
    "id": "G2_Hundreds",
    "grade": "G2",
    "title": "Hundreds",
@@ -939,6 +1038,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 21",
    "ccss": "2.NBT.B.7, 3.NBT.A.2"
+  },
+  {
+   "id": "G2_Make_connections",
+   "grade": "G2",
+   "title": "Make connections",
+   "path": "lessons/g2-make-connections/",
+   "sheet": "lessons/g2-make-connections/sheet.pdf",
+   "extra": "lessons/g2-make-connections/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 10",
+   "ccss": "2.NBT.B.5, 2.NBT.B.9"
   },
   {
    "id": "G2_Make_decisions",
@@ -980,7 +1090,7 @@
    "path": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
    "sheet": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/sheet.pdf",
    "extra": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/extra.pdf",
-   "slides": 23,
+   "slides": 18,
    "wrm": "Custom CCSS lesson · #16",
    "ccss": "2.MD.D.9"
   },
@@ -1001,7 +1111,8 @@
    "title": "Multiples of 10",
    "path": "lessons/g2-multiples-of-10/",
    "sheet": "lessons/g2-multiples-of-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-multiples-of-10/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
    "ccss": "2.NBT.A.2, 3.NBT.A.3"
   },
@@ -1150,7 +1261,7 @@
    "path": "lessons/g2-reasoning-with-fractions-of-an-amount/",
    "sheet": "lessons/g2-reasoning-with-fractions-of-an-amount/sheet.pdf",
    "extra": "lessons/g2-reasoning-with-fractions-of-an-amount/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 6",
    "ccss": "3.NF.A.1, 3.OA.A.3"
   },
@@ -1175,6 +1286,28 @@
    "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 5",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
+   "id": "G2_Pounds_and_pence",
+   "grade": "G2",
+   "title": "Riyals and dirhams",
+   "path": "lessons/g2-pounds-and-pence-us-dollars-cents/",
+   "sheet": "lessons/g2-pounds-and-pence-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-pounds-and-pence-us-dollars-cents/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 1",
+   "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G2_Sharing_and_grouping",
+   "grade": "G2",
+   "title": "Sharing and grouping",
+   "path": "lessons/g2-sharing-and-grouping/",
+   "sheet": "lessons/g2-sharing-and-grouping/sheet.pdf",
+   "extra": "lessons/g2-sharing-and-grouping/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 5",
+   "ccss": "3.OA.A.2"
   },
   {
    "id": "G2_Show_measurement_data_on_a_line_plot",
@@ -1226,9 +1359,21 @@
    "title": "Solve two-step word problems identifying both operations",
    "path": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
    "sheet": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #18",
+   "extra": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #11",
    "ccss": "2.OA.A.1"
+  },
+  {
+   "id": "G2_Subtract_10s_across_a_100",
+   "grade": "G2",
+   "title": "Subtract 10s across a 100",
+   "path": "lessons/g2-subtract-10s-across-a-100/",
+   "sheet": "lessons/g2-subtract-10s-across-a-100/sheet.pdf",
+   "extra": "lessons/g2-subtract-10s-across-a-100/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 9",
+   "ccss": "2.NBT.B.7"
   },
   {
    "id": "G2_Subtract_2digit_from_3digit",
@@ -1253,6 +1398,17 @@
    "ccss": "4.NF.B.3"
   },
   {
+   "id": "G2_Subtract_money",
+   "grade": "G2",
+   "title": "Subtract money (riyals and dirhams)",
+   "path": "lessons/g2-subtract-money-us-dollars-cents/",
+   "sheet": "lessons/g2-subtract-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g2-subtract-money-us-dollars-cents/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 2 · Step 4",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G2_Subtract_two_numbers_across_a_10",
    "grade": "G2",
    "title": "Subtract two numbers (across a 10)",
@@ -1268,7 +1424,8 @@
    "title": "Subtract two numbers (across a 100)",
    "path": "lessons/g2-subtract-two-numbers-across-a-100/",
    "sheet": "lessons/g2-subtract-two-numbers-across-a-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-subtract-two-numbers-across-a-100/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 16",
    "ccss": "2.NBT.B.7"
   },
@@ -1279,7 +1436,7 @@
    "path": "lessons/g2-the-3-times-table/",
    "sheet": "lessons/g2-the-3-times-table/sheet.pdf",
    "extra": "lessons/g2-the-3-times-table/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 8",
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
@@ -1292,6 +1449,17 @@
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 11",
    "ccss": "2.OA.C.4, 3.OA.C.7"
+  },
+  {
+   "id": "G2_Two_way_tables",
+   "grade": "G2",
+   "title": "Two-way tables",
+   "path": "lessons/g2-two-way-tables/",
+   "sheet": "lessons/g2-two-way-tables/sheet.pdf",
+   "extra": "lessons/g2-two-way-tables/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 5 · Step 6",
+   "ccss": "2.MD.D.10"
   },
   {
    "id": "G2_Use_am_and_pm",
@@ -1325,6 +1493,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 1",
    "ccss": "2.MD.B.6"
+  },
+  {
+   "id": "G2_What_is_perimeter",
+   "grade": "G2",
+   "title": "What is perimeter?",
+   "path": "lessons/g2-what-is-perimeter/",
+   "sheet": "lessons/g2-what-is-perimeter/sheet.pdf",
+   "extra": "lessons/g2-what-is-perimeter/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 10",
+   "ccss": "2.MD.A.1, 3.MD.D.8"
   },
   {
    "id": "G2_Years_months_and_days",
@@ -1397,8 +1576,8 @@
    "path": "lessons/g3-build-a-line-plot-from-inch-measurements/",
    "sheet": "lessons/g3-build-a-line-plot-from-inch-measurements/sheet.pdf",
    "extra": "lessons/g3-build-a-line-plot-from-inch-measurements/extra.pdf",
-   "slides": 20,
-   "wrm": "Custom CCSS lesson · #25",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #32",
    "ccss": "3.MD.B.4"
   },
   {
@@ -1536,7 +1715,7 @@
    "path": "lessons/g3-divide-by-10/",
    "sheet": "lessons/g3-divide-by-10/sheet.pdf",
    "extra": "lessons/g3-divide-by-10/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 5",
    "ccss": "4.NBT.A.1, 5.NBT.A.2"
   },
@@ -1556,7 +1735,8 @@
    "title": "Equivalent fraction families",
    "path": "lessons/g3-equivalent-fraction-families/",
    "sheet": "lessons/g3-equivalent-fraction-families/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-equivalent-fraction-families/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 10",
    "ccss": "3.NF.A.3.B, 4.NF.A.1"
   },
@@ -1684,7 +1864,7 @@
    "path": "lessons/g3-measure-to-the-half-and-quarter-inch/",
    "sheet": "lessons/g3-measure-to-the-half-and-quarter-inch/sheet.pdf",
    "extra": "lessons/g3-measure-to-the-half-and-quarter-inch/extra.pdf",
-   "slides": 18,
+   "slides": 17,
    "wrm": "Custom CCSS lesson · #31",
    "ccss": "3.MD.B.4"
   },
@@ -2304,6 +2484,17 @@
    "ccss": "4.NF.C.6"
   },
   {
+   "id": "G4_Estimate_volume",
+   "grade": "G4",
+   "title": "Estimate volume",
+   "path": "lessons/g4-estimate-volume/",
+   "sheet": "lessons/g4-estimate-volume/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 6 · Step 3",
+   "ccss": "5.MD.C.3, 5.MD.C.4 (readiness)"
+  },
+  {
    "id": "G4_Extend_growing_shape_patterns",
    "grade": "G4",
    "title": "Extend growing shape patterns",
@@ -2394,6 +2585,17 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #30",
    "ccss": "4.MD.B.4"
+  },
+  {
+   "id": "G4_Lines_of_symmetry",
+   "grade": "G4",
+   "title": "Lines of symmetry",
+   "path": "lessons/g4-lines-of-symmetry/",
+   "sheet": "lessons/g4-lines-of-symmetry/sheet.pdf",
+   "extra": "lessons/g4-lines-of-symmetry/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 5",
+   "ccss": "4.G.A.3"
   },
   {
    "id": "G4_Measurement_word_problems",
@@ -2574,6 +2776,17 @@
    "ccss": "4.NF.A.1"
   },
   {
+   "id": "G4_Reflection_in_horizontal_and_vertical_lines",
+   "grade": "G4",
+   "title": "Reflection in horizontal and vertical lines",
+   "path": "lessons/g4-reflection-in-horizontal-and-vertical-lines/",
+   "sheet": "lessons/g4-reflection-in-horizontal-and-vertical-lines/sheet.pdf",
+   "extra": "lessons/g4-reflection-in-horizontal-and-vertical-lines/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 6",
+   "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
    "id": "G4_Short_division",
    "grade": "G4",
    "title": "Short division",
@@ -2626,13 +2839,24 @@
    "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
+   "id": "G4_Translation_with_coordinates",
+   "grade": "G4",
+   "title": "Translation with coordinates",
+   "path": "lessons/g4-translation-with-coordinates/",
+   "sheet": "lessons/g4-translation-with-coordinates/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 4",
+   "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
    "id": "G4_Understand_and_use_degrees",
    "grade": "G4",
    "title": "Understand and use degrees",
    "path": "lessons/g4-understand-and-use-degrees/",
    "sheet": "lessons/g4-understand-and-use-degrees/sheet.pdf",
    "extra": "lessons/g4-understand-and-use-degrees/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 5 · Summer Block 1 · Step 1",
    "ccss": "4.MD.C.5"
   },
@@ -2805,6 +3029,17 @@
    "ccss": "5.NBT.B.7"
   },
   {
+   "id": "G5_Dual_bar_charts",
+   "grade": "G5",
+   "title": "Dual bar charts",
+   "path": "lessons/g5-dual-bar-charts/",
+   "sheet": "lessons/g5-dual-bar-charts/sheet.pdf",
+   "extra": "lessons/g5-dual-bar-charts/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 2",
+   "ccss": "3.MD.B.3"
+  },
+  {
    "id": "G5_Equivalent_fractions_and_simplifying",
    "grade": "G5",
    "title": "Equivalent fractions and simplifying",
@@ -2920,6 +3155,17 @@
    "slides": 17,
    "wrm": "Custom CCSS lesson · #31",
    "ccss": "5.OA.B.3"
+  },
+  {
+   "id": "G5_Measure_and_classify_angles",
+   "grade": "G5",
+   "title": "Measure and classify angles",
+   "path": "lessons/g5-measure-and-classify-angles/",
+   "sheet": "lessons/g5-measure-and-classify-angles/sheet.pdf",
+   "extra": "lessons/g5-measure-and-classify-angles/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 1",
+   "ccss": "4.MD.C.5, 4.MD.C.6"
   },
   {
    "id": "G5_Mental_calculations_and_estimation",
@@ -3162,6 +3408,28 @@
    "ccss": "K.G.B.5"
   },
   {
+   "id": "K_Compare_capacity",
+   "grade": "K",
+   "title": "Compare capacity",
+   "path": "lessons/k-compare-capacity/",
+   "sheet": "lessons/k-compare-capacity/sheet.pdf",
+   "extra": "lessons/k-compare-capacity/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 7",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "K_Compare_groups_by_matching",
+   "grade": "K",
+   "title": "Compare groups by matching",
+   "path": "lessons/k-compare-groups-by-matching/",
+   "sheet": "lessons/k-compare-groups-by-matching/sheet.pdf",
+   "extra": "lessons/k-compare-groups-by-matching/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 10",
+   "ccss": "K.CC.C.6 (readiness)"
+  },
+  {
    "id": "K_Compare_numbers",
    "grade": "K",
    "title": "Compare numbers",
@@ -3236,6 +3504,17 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
+  },
+  {
+   "id": "K_Count_in_coins",
+   "grade": "K",
+   "title": "Count in coins (dirhams)",
+   "path": "lessons/k-count-in-coins/",
+   "sheet": "lessons/k-count-in-coins/sheet.pdf",
+   "extra": "lessons/k-count-in-coins/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 4",
+   "ccss": ""
   },
   {
    "id": "K_Describe_position_above_and_below",
@@ -3384,7 +3663,7 @@
    "path": "lessons/k-make-equal-groups-grouping/",
    "sheet": "lessons/k-make-equal-groups-grouping/sheet.pdf",
    "extra": "lessons/k-make-equal-groups-grouping/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 8",
    "ccss": ""
   },
@@ -3455,7 +3734,7 @@
   {
    "id": "K_Recognise_notes",
    "grade": "K",
-   "title": "Recognise notes (US: dollars & cents)",
+   "title": "Recognise notes (QR riyals)",
    "path": "lessons/k-recognise-notes-us-dollars-cents/",
    "sheet": "lessons/k-recognise-notes-us-dollars-cents/sheet.pdf",
    "extra": "lessons/k-recognise-notes-us-dollars-cents/extra.pdf",
@@ -3475,13 +3754,24 @@
    "ccss": "K.G.A.2, K.G.A.3"
   },
   {
+   "id": "K_Recognise_coins",
+   "grade": "K",
+   "title": "Recognize coins (dirhams)",
+   "path": "lessons/k-recognise-coins/",
+   "sheet": "lessons/k-recognise-coins/sheet.pdf",
+   "extra": "lessons/k-recognise-coins/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 2",
+   "ccss": ""
+  },
+  {
    "id": "K_Sort_count_find_total",
    "grade": "K",
    "title": "Sort into categories, count each group and find the total",
    "path": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
    "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
    "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
-   "slides": 23,
+   "slides": 25,
    "wrm": "Custom CCSS lesson · #2",
    "ccss": "K.MD.B.3, K.CC.B.5"
   },

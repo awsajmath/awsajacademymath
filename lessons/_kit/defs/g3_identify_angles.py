@@ -32,7 +32,7 @@ L = dict(
              slide="Which angle is a quarter turn?"),
         dict(q=wq("How many right angles does a rectangle have?", rect(5, 3, labels="none")) + big("{B}"), a="4",
              slide="Count the right angles in a rectangle."),
-        dict(q=wq("Write the turn.", turn("up", 0.5, True, s=150)) + big("{B} turn"), a="half", slide="The arrow makes a ___ turn."),
+        dict(q=wq("Write the turn.", turn("up", 0.5, True, s=230)) + big("{B} turn"), a="half", slide="The arrow makes a ___ turn."),
     ],
     intro=dict(
         vocab=[("right angle", "a quarter turn"), ("acute angle", "less than a right angle"),

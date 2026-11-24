@@ -89,3 +89,129 @@ def ring_grid(n, size, per_row, kind="counter", s=44, gap=8, ring=True, write=Fa
                   f'fill="none" stroke="{RING}" stroke-width="3.4"/>')
     out = svg._svg(2 * pad + 16 + min(k, per_row) * (gw + sep + 16) - sep - 16, 2 * pad + 8 + rows * (s + 30) - 30, b)
     return W(out) if write else out
+
+
+# ---------------------------------------------------------------- G1: thirds
+SHADE = "#9ecbe8"
+
+
+def piece_and_space(pw=70, ph=90, area=250):
+    """a small shaded rectangle (1 third of a shape) on the left of an empty dotted drawing area (draw the whole)."""
+    b = (f'<rect x="6" y="{6 + area / 2 - ph / 2:.1f}" width="{pw}" height="{ph}" fill="{SHADE}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
+         f'<rect x="{pw + 40}" y="6" width="{area * 1.3:.0f}" height="{area}" fill="white" stroke="#999" stroke-width="1.6" stroke-dasharray="6 6" data-cell="1"/>')
+    return W(svg._svg(pw + 46 + area * 1.3, area + 12, b))
+
+
+# ---------------------------------------------------------------- G2: fractions on scales (whole = 1)
+def _sbox(x, y, bw=46, bh=40):
+    """an empty stacked fraction box (box over a bar over a box) centered at x, bar at y."""
+    return (f'<rect x="{x - bw / 2:.1f}" y="{y - bh - 6:.1f}" width="{bw}" height="{bh}" fill="white" stroke="{INK}" stroke-width="2.2"/>'
+            f'<line x1="{x - bw / 2 - 4:.1f}" y1="{y:.1f}" x2="{x + bw / 2 + 4:.1f}" y2="{y:.1f}" stroke="{INK}" stroke-width="2.6"/>'
+            f'<rect x="{x - bw / 2:.1f}" y="{y + 6:.1f}" width="{bw}" height="{bh}" fill="white" stroke="{INK}" stroke-width="2.2"/>')
+
+
+def _arrow_down(x, y, col=RED, L=46):
+    return (f'<line x1="{x:.1f}" y1="{y - L}" x2="{x:.1f}" y2="{y - 14}" stroke="{col}" stroke-width="5"/>'
+            f'<polygon points="{x:.1f},{y - 2} {x - 11:.1f},{y - 20} {x + 11:.1f},{y - 20}" fill="{col}"/>')
+
+
+def fline(d, arrow=None, labels="ends", boxes=(), unit="", w=560, fs=30, hl=None):
+    """a 0 to 1 scale (number line) in d equal parts. labels: 'ends' (0 and 1), 'all' (stacked fractions at every
+    mark) or a list of mark indexes; boxes: marks with an empty stacked box to write in; arrow: a red arrow above
+    mark k. unit: written after 0 and 1 ('m', 'kg'). hl: shade the first hl parts (the parts counted)."""
+    x0, y = 50, 96
+    step = w / d
+    b = ""
+    if hl:
+        b += f'<rect x="{x0}" y="{y - 14}" width="{hl * step:.1f}" height="28" fill="#fff07a" data-cell="0"/>'
+    b += f'<line x1="{x0}" y1="{y}" x2="{x0 + w}" y2="{y}" stroke="{INK}" stroke-width="3.6"/>'
+    show = set(range(d + 1)) if labels == "all" else ({0, d} if labels == "ends" else set(labels) | {0, d})
+    for k in range(d + 1):
+        x = x0 + k * step
+        end = k in (0, d)
+        b += f'<line x1="{x:.1f}" y1="{y - (22 if end else 16)}" x2="{x:.1f}" y2="{y + (22 if end else 16)}" stroke="{INK}" stroke-width="{3.6 if end else 2.8}"/>'
+        if k in boxes:
+            b += _sbox(x, y + 76)
+        elif k in show:
+            if end:
+                t = ("0" if k == 0 else "1") + (f" {unit}" if unit else "")
+                b += T(x, y + 30 + fs, t, fs)
+            else:
+                b += sfrac(x, y + 30 + fs, k, d, fs)
+    if arrow is not None:
+        b += _arrow_down(x0 + arrow * step, y - 4)
+    H = y + (130 if boxes or (labels not in ("ends",)) else 50 + fs)
+    out = svg._svg(round(2 * x0 + w), round(H), b)
+    return W(out) if boxes else nc(out)
+
+
+def ruler1(d, upto, w=560, fs=28, ribbon="#e64b8b", labels="ends", boxes=()):
+    """a 1 meter stick (0 m to 1 m) marked in d equal parts, a ribbon lying on it from 0 to mark `upto`."""
+    x0, y = 50, 70
+    step = w / d
+    b = (f'<rect x="{x0 - 14}" y="{y}" width="{w + 28}" height="56" rx="6" fill="#f7e2a8" stroke="{INK}" stroke-width="2.6"/>'
+         f'<rect x="{x0}" y="{y - 40}" width="{upto * step:.1f}" height="30" rx="6" fill="{ribbon}" stroke="{INK}" stroke-width="2"/>')
+    for k in range(d + 1):
+        x = x0 + k * step
+        b += f'<line x1="{x:.1f}" y1="{y}" x2="{x:.1f}" y2="{y + (34 if k in (0, d) else 26)}" stroke="{INK}" stroke-width="3"/>'
+    b += T(x0, y + 50 + fs, "0 m", fs) + T(x0 + w, y + 50 + fs, "1 m", fs)
+    for k in boxes:
+        b += _sbox(x0 + k * step, y + 112)
+    out = svg._svg(round(2 * x0 + w), round(y + (170 if boxes else 64 + fs)), b)
+    return W(out) if boxes else nc(out)
+
+
+def jug1(d, k, wd=170, ht=260, fs=28, label="1 liter", marks=True, name=None):
+    """a measuring jug: the top line is 1 liter, d equal parts marked on the side, water up to mark k."""
+    x0, y0 = 30, 46
+    bot = y0 + ht
+    lvl = bot - ht * k / d
+    b = ""
+    b += f'<rect x="{x0}" y="{lvl:.1f}" width="{wd}" height="{bot - lvl:.1f}" fill="{WATER}" data-cell="0"/>'
+    b += (f'<path d="M{x0},{y0 - 20} L{x0},{bot} L{x0 + wd},{bot} L{x0 + wd},{y0 - 20}" fill="none" stroke="{INK}" stroke-width="4"/>'
+          f'<path d="M{x0 + wd},{y0 + 10} C{x0 + wd + 56},{y0 + 10} {x0 + wd + 56},{y0 + ht * .55} {x0 + wd},{y0 + ht * .55}" fill="none" stroke="{INK}" stroke-width="7"/>')
+    if marks:
+        for i in range(1, d + 1):
+            y = bot - ht * i / d
+            b += f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + (wd * .42 if i == d else wd * .3):.1f}" y2="{y:.1f}" stroke="{INK}" stroke-width="3"/>'
+        b += T(x0 + wd * .45 + 6, y0 + fs * .35, label, fs - 2, anchor="start")
+    if name:
+        b += T(x0 + wd / 2, bot + fs + 10, name, fs + 4)
+    return nc(svg._svg(round(x0 + wd + 70), round(bot + (fs + 22 if name else 10)), b))
+
+
+def dial1(d, k, r=150, fs=28, unit="kg", needle=RED):
+    """a weighing scale window: a half-circle dial from 0 kg (left) to 1 kg (right) in d equal parts, the needle on
+    mark k (k may be a fraction of a part)."""
+    cx, cy = r + 40, r + 30
+    b = (f'<rect x="10" y="10" width="{2 * r + 60}" height="{r + 86}" rx="22" fill="#e7ebef" stroke="{INK}" stroke-width="3"/>'
+         f'<path d="M{cx - r},{cy} A{r},{r} 0 0 1 {cx + r},{cy} Z" fill="white" stroke="{INK}" stroke-width="3"/>')
+    for i in range(d + 1):
+        a = math.pi - math.pi * i / d
+        L = 28 if i in (0, d) else 22
+        b += (f'<line x1="{cx + r * math.cos(a):.1f}" y1="{cy - r * math.sin(a):.1f}" x2="{cx + (r - L) * math.cos(a):.1f}" '
+              f'y2="{cy - (r - L) * math.sin(a):.1f}" stroke="{INK}" stroke-width="3"/>')
+    b += T(cx - r + 6, cy + fs + 8, "0", fs, anchor="start") + T(cx + r - 4, cy + fs + 8, f"1 {unit}", fs, anchor="end")
+    a = math.pi - math.pi * k / d
+    b += (f'<line x1="{cx}" y1="{cy}" x2="{cx + (r - 30) * math.cos(a):.1f}" y2="{cy - (r - 30) * math.sin(a):.1f}" stroke="{needle}" '
+          f'stroke-width="6" stroke-linecap="round"/><circle cx="{cx}" cy="{cy}" r="9" fill="{INK}"/>')
+    return nc(svg._svg(2 * r + 80, r + 106, b))
+
+
+def row(pics, gap=40, fs=34, letters=True, valign="bottom"):
+    """pictures side by side (bottoms lined up), a letter A, B, C under each."""
+    sizes = []
+    for p in pics:
+        m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', p)
+        sizes.append((float(m.group(1)), float(m.group(2))))
+    H = max(h for _, h in sizes)
+    b, x = "", 4
+    for i, (p, (w, h)) in enumerate(zip(pics, sizes)):
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', p.strip())
+        y = H - h if valign == "bottom" else (H - h) / 2
+        b += f'<svg x="{x:.1f}" y="{y:.1f}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">{inner}</svg>'
+        if letters:
+            b += T(x + w / 2, H + fs + 8, chr(65 + i), fs)
+        x += w + gap
+    out = svg._svg(round(x - gap + 4), round(H + (fs + 14 if letters else 4)), b)
+    return W(out) if any('data-write' in p[:200] for p in pics) else out

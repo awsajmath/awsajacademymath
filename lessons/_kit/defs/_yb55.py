@@ -415,3 +415,26 @@ def arow(specs, R=90, fs=36, gap=24, letters=True, lens=None):
         if letters:
             b += T(x + cw / 2, ch + fs + 4, chr(65 + i), fs)
     return svgw(len(pics) * (cw + gap) - gap, ch + (fs + 14 if letters else 4), b)
+
+
+def pg_draw(cats, vals, key="1 child", head=("Choice", "Number"), r=20, gap=8, per=7, fs=28, rh=64, lab_w=140, num_w=110):
+    """a picture graph to draw, with the data in the same rows: label | number | empty row to draw circles in.
+    vals = the totals (shown) ; the key under it."""
+    dw = per * (2 * r + gap) + 24
+    Wd = lab_w + num_w + dw + 8
+    b = ""
+    y = 4
+    for x, w, t in ((4, lab_w, head[0]), (4 + lab_w, num_w, head[1]), (4 + lab_w + num_w, dw, "Picture graph")):
+        b += f'<rect x="{x}" y="{y}" width="{w}" height="{rh * 0.8:.0f}" fill="#dcebfa" stroke="{INK}" stroke-width="2.2"/>' + T(x + w / 2, y + rh * 0.4 + fs * 0.33, t, fs - 2)
+    y += rh * 0.8
+    for c, v in zip(cats, vals):
+        b += (f'<rect x="4" y="{y:.0f}" width="{lab_w}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2.2"/>' + T(4 + lab_w / 2, y + rh / 2 + fs * 0.36, c, fs)
+              + f'<rect x="{4 + lab_w}" y="{y:.0f}" width="{num_w}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2.2"/>'
+              + T(4 + lab_w + num_w / 2, y + rh / 2 + fs * 0.36, v, fs, w="400")
+              + f'<rect x="{4 + lab_w + num_w}" y="{y:.0f}" width="{dw}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2.2" data-cell="1"/>')
+        y += rh
+    ky = y + 40
+    b += (T(4 + lab_w + num_w - 10, ky, "Key:", fs, anchor="end")
+          + f'<circle cx="{4 + lab_w + num_w + 12 + r}" cy="{ky - 9}" r="{r}" fill="{BARS[0]}" stroke="{INK}" stroke-width="2"/>'
+          + T(4 + lab_w + num_w + 22 + 2 * r, ky, f"= {key}", fs, anchor="start"))
+    return svgw(Wd, ky + 14, b, True)

@@ -55,7 +55,7 @@ L = dict(
         dict(prompt="Write 3,500 m in km and m.", svg=bar_parts("3,500 m", ["1,000 m", "1,000 m", "1,000 m", "500 m"]),
              work=fr("3,500 m = {B} km {B} m"), a="3 km 500 m"),
         dict(prompt="1 km is split into 4 equal parts. Find 1 part.", svg=bar_parts("1 km = 1,000 m", ["250 m", "250 m", "?", "250 m"], blank=2),
-             work=fr("1 part = {B} m"), a="250 m"),
+             work=fr("{B} m"), a="250 m"),
     ],
     youdo=[
         dict(stars=1, prompt="Convert.", work=fr("3 km = {B} m"), a="3,000 m"),

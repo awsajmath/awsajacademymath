@@ -251,7 +251,7 @@ def shape_angles(kind="trap", fs=30):
         labs = ["a", "b", "c", "d"]
     elif kind == "house":
         pts = [(0, 2), (3, 0), (6, 2), (6, 5), (0, 5)]
-        P = [(30 + x * 50, 30 + y * 50) for x, y in pts]
+        P = [(30 + x * 80, 30 + y * 80) for x, y in pts]
         labs = ["a", "b", "c", "d", "e"]
     else:  # right triangle
         pts = [(0, 0), (0, 4), (6, 4)]
