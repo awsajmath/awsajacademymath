@@ -143,3 +143,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - PK batch 4 (for Tim): two PK lessons are titled "Compare capacity" (autumn B2 S3 and spring); the spring one has id PK_Compare_capacity_spring. Word bank needs Arabic for full, pair, short, different; "long" should be طويل (tawil) not الطول. "ladybird" written "ladybug", "pebbles" written "stones".
 - PK batch 3 (for Tim): second "Compare mass" (spring, PK_Compare_mass_spring). PK warm-up count: brief says 2 boxes, PK_1_more sample has 4 (2x2); batches 1-4 mostly used 2. Tim to choose 2 or 4 for PK.
 - PK batch 2 (for Tim): 10 of 11 built. Subitise 4 and 5 is an older lesson (title spelled "Subitize") still in the old design: to upgrade. Titles keep the site's "Subitise" spelling so links match; lesson text says "subitize". WRM horses drawn as sheep; "Mama Bear, Papa Bear".
+- PK warm-up (Tim, 24 Nov): PK uses the same 4 boxes in a 2x2 grid as other grades (not 2).

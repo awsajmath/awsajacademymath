@@ -1600,7 +1600,7 @@
    "path": "lessons/k-build-and-draw-shapes/",
    "sheet": "lessons/k-build-and-draw-shapes/sheet.pdf",
    "extra": "lessons/k-build-and-draw-shapes/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #59",
    "ccss": "K.G.B.5"
   },
@@ -1825,6 +1825,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 5 · Step 4",
    "ccss": "K.CC.B.4"
+  },
+  {
+   "id": "PK_Build_numbers_beyond_10_14_20",
+   "grade": "PK",
+   "title": "Build numbers beyond 10 (14-20)",
+   "path": "lessons/pk-build-numbers-beyond-10-14-20/",
+   "sheet": "lessons/pk-build-numbers-beyond-10-14-20/sheet.pdf",
+   "extra": "lessons/pk-build-numbers-beyond-10-14-20/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 3",
+   "ccss": "K.CC.B.5, K.NBT.A.1"
   },
   {
    "id": "PK_Combine_2_groups",
