@@ -203,3 +203,17 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 /* fit the whole toolbar on a laptop or Chromebook screen (1366 px) without scrolling */
 @media (max-width:1500px){#bar{gap:4px;padding:0 6px}#bar button{min-width:38px;height:40px;padding:0 6px}#bar .sw{width:26px;height:26px;min-width:26px}#bar .sz{min-width:30px;width:30px}#bar .sep{margin:0 2px}#bar .pick button{min-width:34px;padding:0 6px}}
 @media (max-width:1400px){#bar button{font-size:13px}#bar .grp{gap:4px}#bar .modeseg{margin:0 3px}#bar .modeseg button{padding:6px 9px;font-size:14px}#bar .sizes{gap:2px}#bar .sz{min-width:28px;width:28px}}
+/* You Do pop-up: one problem, big, over the You Do slide; the pen draws on top of it (#ink is z-index 5) */
+#ydpop{position:absolute;inset:18px;z-index:4;background:#fff;border:8px solid #FFC400;border-radius:22px;box-shadow:0 0 0 2000px rgba(0,0,0,.45),0 0 40px rgba(255,196,0,.6);overflow:hidden}
+#ydpop[hidden],#ydhead[hidden]{display:none}
+#ydhead{position:absolute;left:26px;right:26px;top:26px;z-index:6;display:flex;align-items:center;justify-content:space-between;background:#C0392B;color:#fff;height:78px;padding:0 18px 0 28px;border-radius:14px 14px 0 0;font:700 34px Lexend,Andika,sans-serif}
+#ydhead .ypx{font:700 30px Lexend,Andika,sans-serif;background:#fff;color:#C0392B;border:0;border-radius:14px;height:60px;padding:0 22px;cursor:pointer}
+#ydhead .ypx:hover{background:#FFF6CC}
+#ydpop .ypb{position:relative;margin-top:78px;height:calc(100% - 78px)}
+#ydpop .badge.pb{position:absolute;left:28px;top:28px;background:#C0392B;width:70px;height:70px;font-size:36px}
+#ydpop .prompt{font-size:54px;margin:34px 110px 0}
+#ydpop .prompt .st{color:#C0392B}
+#ydpop .pvis img,#ydpop .pvis svg{max-width:1350px;max-height:500px}
+#ydpop .frame{font-size:46px}
+#ydpop .frame.huge{font-size:72px;margin-top:120px}
+body.popopen #pkBig{background:#FFC400;color:#111}

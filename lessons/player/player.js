@@ -35,7 +35,7 @@
   <button id="fs" title="Full screen (F)">⛶</button>
   <span class="sep"></span>
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
-  <span class="pick" title="Pick a problem, even with the pen on (↑ and ↓ keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button></span>
+  <span class="pick" title="Pick a problem, even with the pen on (↑ and ↓ keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
   <span class="sep"></span>
   <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
@@ -89,12 +89,13 @@
   // picking a problem: slides with several problems (warm-up, check, You Do, exit) glow yellow on the picked one,
   // and its Guide D note glows too. ↑ / ↓ (or the ▲ ▼ buttons) step through problems with any tool on, pen included.
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
-  let pick = -1;
+  let pick = -1, pop = -1;
   const probs = i => [...slides[i === undefined ? cur : i].querySelectorAll(PROB_SEL)];
   function setPick(n) {
     const ps = probs(); pick = ps.length ? Math.max(0, Math.min(ps.length - 1, n)) : -1;
     ps.forEach((el, k) => el.classList.toggle('picked', k === pick));
     applyGuidePick(true);
+    if (pop >= 0 && pick >= 0 && pick !== pop) openPop(pick);
   }
   function applyGuidePick(scroll) {
     const gs = [...document.querySelectorAll('#guideBody .gthis .gq')];
@@ -104,6 +105,7 @@
   }
   function stepProblem(d) {
     if (mode === 'sheet') return stepSheetProblem(d);
+    if (pop >= 0) return setPick(pop + d);
     const ps = probs();
     if (ps.length && pick + d >= 0 && pick + d < ps.length) return setPick(pick === -1 ? (d > 0 ? 0 : ps.length - 1) : pick + d);
     if (ps.length && pick === -1) return setPick(d > 0 ? 0 : ps.length - 1);
@@ -111,6 +113,7 @@
     show(j); const n = probs().length; if (n) setPick(d > 0 ? 0 : n - 1);
   }
   function show(i) {
+    closePop(true);
     const back = i < cur;
     cur = Math.max(0, Math.min(slides.length - 1, i));
     steps().forEach(x => x.classList.toggle('stephide', !back));
@@ -124,8 +127,37 @@
     guideWhole = false; redraw(); renderPieces(); renderGuide(); store('pos', cur);
   }
 
+  /* ---------- You Do pop-up: one problem, big, for the whole class ---------- */
+  // Click a problem on the You Do slide (or pick it with ▲ ▼ and press ⤢ or Enter). The pen works on it, with its own ink.
+  // ↑ ↓, ◀ ▶ and the arrow keys move between problems; ✕ or Esc closes it. The yellow glow and Guide D note follow.
+  const popEl = document.createElement('div'); popEl.id = 'ydpop'; popEl.hidden = true;
+  popEl.innerHTML = '<div class="ypb"></div>';
+  // the title bar sits above the ink, so ✕ Close works with the pen on
+  const popHead = document.createElement('div'); popHead.id = 'ydhead'; popHead.hidden = true;
+  popHead.innerHTML = '<span class="ypt"></span><button class="ypx" title="Close (Esc)">✕ Close</button>';
+  ink.before(popEl); ink.after(popHead);
+  const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
+  function openPop(n) {
+    const ts = popTpl(); if (!ts.length || mode !== 'slides') return false;
+    pop = Math.max(0, Math.min(ts.length - 1, n));
+    const body = popEl.querySelector('.ypb'); body.replaceChildren(ts[pop].content.cloneNode(true));
+    fitSvgs(body);
+    popHead.querySelector('.ypt').textContent = `You Do ${pop + 1} of ${ts.length}`;
+    popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
+    if (pick !== pop) setPick(pop);
+    redraw(); return true;
+  }
+  function closePop(quiet) {
+    if (pop < 0) return false;
+    pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen');
+    if (!quiet) redraw();
+    return true;
+  }
+  popHead.querySelector('.ypx').onclick = () => closePop();
+
   /* ---------- slide ink ---------- */
-  function redraw() { ctx.clearRect(0, 0, 1600, 900); (strokes[cur] || []).forEach(s => drawStroke(ctx, s)); }
+  const inkKey = () => pop >= 0 ? cur + ':y' + pop : cur;      // the You Do pop-up has its own ink for each problem
+  function redraw() { ctx.clearRect(0, 0, 1600, 900); (strokes[inkKey()] || []).forEach(s => drawStroke(ctx, s)); }
   function drawStroke(c, s) {
     if (!s.p.length) return;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
@@ -152,7 +184,7 @@
     const end = () => { if (drawing) { drawing = null; save(); } };
     cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
   }
-  bindInk(ink, () => strokes[cur] || [], l => strokes[cur] = l, redraw, 1, () => store('ink', strokes));
+  bindInk(ink, () => strokes[inkKey()] || [], l => strokes[inkKey()] = l, redraw, 1, () => store('ink', strokes));
   let lastSheetPage = 0;
   function onDraw(cv) { if (cv.dataset.page) lastSheetPage = +cv.dataset.page; }
 
@@ -177,21 +209,26 @@
   document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
   $('undo').onclick = () => {
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
-    else { (strokes[cur] || []).pop(); redraw(); store('ink', strokes); }
+    else { (strokes[inkKey()] || []).pop(); redraw(); store('ink', strokes); }
   };
   $('clear').onclick = () => {
     if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
+    if (pop >= 0) { strokes[inkKey()] = []; redraw(); store('ink', strokes); return; }
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
   };
-  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : show(cur - 1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : (revealNext() || show(cur + 1));
+  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? setPick(pop - 1) : show(cur - 1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? setPick(pop + 1) : (revealNext() || show(cur + 1));
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
     box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
   }));
-  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => { if (tool === 'point' && si === cur) setPick(k); })));
+  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
+    if (tool !== 'point' || si !== cur) return;
+    setPick(k); if (el.matches('.ylist:not(.ans) > li')) openPop(k);
+  })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
+  $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for the You Do problems. Go to the You Do slide first.'); };
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
     a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
@@ -397,7 +434,7 @@
     }
   }
   function setMode(m) {
-    mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
+    closePop(true); mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
     $('sheetBtns').style.display = m === 'sheet' ? '' : 'none';
@@ -541,6 +578,15 @@
   };
   updateFbCount(); flush().catch(() => { });
 
+  function fitSvgs(root) {
+    root.querySelectorAll('section svg[width][height], #ydpop svg[width][height]').forEach(sv => {
+      const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
+      const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
+      if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
+      const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
+    });
+  }
+
   /* ---------- keys ---------- */
   document.addEventListener('keydown', e => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
@@ -549,7 +595,8 @@
     else if (['ArrowLeft', 'PageUp'].includes(e.key)) $('prev').click();
     else if (e.key === 'ArrowDown') { e.preventDefault(); stepProblem(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); stepProblem(-1); }
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
-    else if (e.key === 'Escape') setTool('point'); else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
+    else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
@@ -558,12 +605,7 @@
 
   const start = parseInt((location.hash.match(/slide=(\d+)/) || [])[1] || load('pos', 0), 10) || 0;
   // drawn (svg) pictures: scale each one up to fill its picture area on the slide, keeping its shape
-  document.querySelectorAll('#stage section svg[width][height]').forEach(sv => {
-    const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
-    const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
-    if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
-    const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
-  });
+  fitSvgs(document.querySelector('#stage'));
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
   if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
