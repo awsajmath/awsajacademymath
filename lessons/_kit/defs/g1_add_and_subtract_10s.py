@@ -121,7 +121,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or remove rods, ones stay the same. Leave the ★★★ sticker track and shape problems until the tens are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 + 20 = 44 and 57 − 20 = 37. Shows: adds and subtracts multiples of 10.</li><li>77 − 20 = 37 + 20: true, both 57. Shows: reasons with tens on both sides.</li></ul>
-<h4>Show call</h4><p>Show 42 in base 10. “Add 20: how many rods? Now subtract 30. Which digit never changed?” (the ones, 2)</p>""",
+<h4>Show call</h4><p>Show 36 in base 10. “Add 20: how many rods? Now subtract 30. Which digit never changed?” (56, then 26; the ones, 6)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“To add 20 I add 2 tens. The ones stay the same.” “4 + 2 = 6, so 40 + 20 = 60.”</p><h4>Support</h4><p>Base 10, a number line and a hundred square on the tables.</p>""",
 }

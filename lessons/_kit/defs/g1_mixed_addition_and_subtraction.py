@@ -101,18 +101,18 @@ L = dict(
     wrm="WRM Year 2 · Autumn Block 2 · Step 19",
     warm_domains=["Money", "Data", "Time", "Shapes"],
     warm=[
-        dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
+        dict(low=dict(q=f'Which coin is worth more?{choices(["a dime", "a nickel"])}', a="a dime", slide="Which coin is worth more: a dime or a nickel?"),
              high=dict(q=f'2 dimes and 1 nickel =<p class="big">{SBOX} cents</p>', a="25", slide="2 dimes and 1 nickel = ___ cents")),
         dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✓ ✗ ✓ ✗</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✓ ✓ ✗ ✓ ✗"),
              high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✗</p>', a="✗ (6 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✗")),
         dict(low=dict(q=f'Which time is <b>later</b>?{choices(["4 o’clock", "half past 4"])}', a="half past 4", slide="Which time is later: 4 o’clock or half past 4?"),
              high=dict(q=f'The short hand is between 9 and 10. The long hand points to 6. What time is it?<p class="big">half past {SBOX}</p>', a="half past 9", slide="The short hand is between 9 and 10. The long hand points to 6. What time is it? half past ___")),
-        dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the middle shape", slide="Circle the square."),
-             high=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners.")),
+        dict(low=dict(q=f'Which has fewer sides?{choices(["a square", "a triangle"])}', a="a triangle", slide="Which has fewer sides: a square or a triangle?"),
+             high=dict(q=f'2 squares have {SBOX} corners altogether.', a="8", slide="2 squares have ___ corners altogether.")),
     ],
     prereq=[
-        dict(q=f'<p class="big">45 − 23</p>Circle one.{choices(["add", "subtract"])}', a="subtract", slide="45 − 23: add or subtract?"),
-        dict(q=f'<p class="big">45 + 23 = {SBOX}</p>', a="68", slide="45 + 23 = ___"),
+        dict(q=f'<p class="big">63 − 21</p>Circle one.{choices(["add", "subtract"])}', a="subtract", slide="63 − 21: add or subtract?"),
+        dict(q=f'<p class="big">31 + 26 = {SBOX}</p>', a="57", slide="31 + 26 = ___"),
         dict(q=f'<div class="vis">{svg.rod(10, 12)}</div><p class="frame">1 ten = {SBOX} ones</p>', a="10", slide="1 ten = ___ ones"),
     ],
     intro=dict(
@@ -153,7 +153,7 @@ L = dict(
         dict(stars=2, prompt="Ron has 34 counters. 17 are blue. The rest are green. How many are green?",
              svg=bar(34, [17, None], [17, 17]),
              work=f'<p class="frame">34 {SBOX} 17 = {BOX}</p>', a="34 − 17 = 17 green"),
-        dict(stars=3, prompt="Mo has 34 blue counters. He has 17 more green. How many green?",
+        dict(stars=3, prompt="Mo has 34 blue counters. Mo has 17 more green counters than blue. How many green counters?",
              svg=compare("blue", 34, "green", 17),
              work=f'<p class="frame">34 {SBOX} 17 = {BOX}</p>', a="34 + 17 = 51 green"),
         dict(stars=3, prompt="Sam has 35. Kim has 16 less than Sam. Max has 28 more than Kim. Find Max.",
@@ -176,7 +176,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Number line (on for +, back for −), base 10 with exchange, and the bar model (whole and parts).</p>
 <h4>Avoid</h4><p>The formal column method. It is not taught yet. Do not let the words “sum” or “difference” decide on their own.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, data, time, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Read + and −: 45 − 23 is a subtraction.</li><li>Add two 2-digit numbers, no exchange: 45 + 23 = 68.</li><li>1 ten = 10 ones.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read + and −: 63 − 21 is a subtraction.</li><li>Add two 2-digit numbers, no exchange: 31 + 26 = 57.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if adding and subtracting two 2-digit numbers without exchange is not secure, stay there. Run the TA pre-teach: build 17 + 21, then 48 − 14 with base 10, before mixing in exchanges.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add (+)</b> = join, count on</li><li><b>subtract (−)</b> = take away, find the difference</li><li><b>exchange</b> = swap 1 ten for 10 ones</li></ul>
 <h4>Teacher words</h4><ul><li>“Look at the symbol first: add or subtract?”</li><li>“Which column do we look at first? The ones.”</li><li>“Can the ones take away? If not, exchange 1 ten for 10 ones.”</li><li>“Difference means subtract. How far apart are they?”</li></ul>
@@ -189,7 +189,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a number line on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the symbol, model with base 10 or the number line, answer. Leave the ★★★ “thinking of a number” problems until the + or − choice is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 + 16 = 61 and 45 − 16 = 29. Shows: chooses + or − and exchanges across a ten.</li><li>11 more than my number is 68: 68 − 11 = 57. Shows: turns “more than” into a subtraction to find the part.</li></ul>
-<h4>Show call</h4><p>Show 45 + 23 and 45 − 23 side by side: “Same numbers. Why are the answers different? Which symbol tells you what to do?”</p>""",
+<h4>Show call</h4><p>Show 57 + 21 and 57 − 21 side by side (78 and 36): “Same numbers. Why are the answers different? Which symbol tells you what to do?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The symbol is ___, so I ___.” Teacher models: “This is an addition, so I add.”</p><h4>Support</h4><p>Keep base 10 (rods and cubes) and a 0 to 100 number line on the tables.</p>""",
 }
@@ -199,9 +199,9 @@ for p, g in zip(L["prereq"], [
         ell="Point to the symbol and name it: “minus, subtract”. Frame: “The symbol is ___, so I ___.”",
         tier2="Give two cards, + and −; students hold up the one that matches.",
         watch="Looking only at the numbers. Response: “Point to the symbol first. What does it say?”"),
-    _gd(point="Add two 2-digit numbers, no exchange.", say="“Show 45 + 23 with base 10. Ones first.”",
-        ell="Frame: “5 ones + 3 ones = ___ ones. 4 tens + 2 tens = ___ tens.”",
-        tier2="Build 45, add 2 rods and 3 cubes, count.",
+    _gd(point="Add two 2-digit numbers, no exchange.", say="“Show 31 + 26 with base 10. Ones first.”",
+        ell="Frame: “1 one + 6 ones = ___ ones. 3 tens + 2 tens = ___ tens.”",
+        tier2="Build 31, add 2 rods and 6 cubes, count.",
         watch="Adding a ten to a one. Response: “Ones with ones, tens with tens.”",
         stuck="Gate: if this is not secure, run the TA pre-teach (17 + 21, then 48 − 14 with base 10) before the main lesson."),
     _gd(point="1 ten is the same as 10 ones.", say="“How many ones in 1 ten?”",

@@ -60,8 +60,8 @@ L = dict(
              notes="Point to 68. 'Go up one row: 58. That is 10 less. Go down one row: 78. That is 10 more.' Eva says: 'When I add or subtract 10, the ones digit stays the same.' ASK: 'Where are the numbers on the square?' (straight above and below)."),
     ],
     wedo=[
-        dict(prompt="Use base 10. Find 10 less and 10 more than 56.", svg=ml_chart(56, show=(False, True, False), s=13),
-             work=eqs("10 less than 56 is {B}", "10 more than 56 is {B}"), a="46 · 66",
+        dict(prompt="Use base 10. Find 10 less and 10 more than 29.", svg=ml_chart(29, show=(False, True, False), s=13),
+             work=eqs("10 less than 29 is {B}", "10 more than 29 is {B}"), a="19 · 39",
              notes="Partners: A draws 56 with 1 rod fewer, B draws 56 with 1 rod more. ASK: 'Which digit changed? Which stayed the same?'"),
         dict(prompt="Tiny says: “10 more than 33 is 34. 10 less than 33 is 32.” Do you agree?", svg=hwin(21, rows=3, cols=10, hi={33: YEL_HI, 32: RED_HI, 34: RED_HI}, cell=44),
              work=yes_no() + eqs("10 more than 33 is {B}", "10 less than 33 is {B}"), a="No. Tiny found 1 more and 1 less. 10 more is 43, 10 less is 23.",
@@ -69,8 +69,8 @@ L = dict(
         dict(prompt="Complete the sentences.", work=eqs("10 more than 23 is {B}", "10 less than 23 is {B}", "10 more than {B} is 43", "10 less than {B} is 73"), a="33 · 13 · 33 · 83",
              notes="ASK: 'In the last two the start number is missing. 10 more than what is 43? Think: 10 less than 43.' (33). '10 less than what is 73?' (83)."),
         dict(prompt="Each fruit is 10¢ cheaper. What are the new prices?",
-             svg=fruit_prices([("apple", 15), ("pear", 22), ("banana", 35), ("orange", 68)]),
-             work=eqs("15¢ → {S}¢ &nbsp; 22¢ → {S}¢", "35¢ → {S}¢ &nbsp; 68¢ → {S}¢"), a="5¢ · 12¢ · 25¢ · 58¢",
+             svg=fruit_prices([("apple", 15), ("pear", 22), ("banana", 35), ("orange", 86)]),
+             work=eqs("15¢ → {S}¢ &nbsp; 22¢ → {S}¢", "35¢ → {S}¢ &nbsp; 86¢ → {S}¢"), a="5¢ · 12¢ · 25¢ · 76¢",
              notes="SAY: 'Cheaper means less money. 10¢ cheaper is 10 less.' ASK: 'What is 10 less than 15?' (5). Partners do the rest."),
     ],
     youdo=[

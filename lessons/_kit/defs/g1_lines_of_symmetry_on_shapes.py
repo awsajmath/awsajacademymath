@@ -5,7 +5,8 @@ shown; half shapes to complete sit on squared grids."""
 import svg
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._g1_shapes import (pic, pics, paper, frame, GAP, GAPS, RED, INK, FILLS,
-                             SQUARE, TRI, PENT, HEX, RECT, HOUSE, RIGHT_TRI, ISO, TALL_RECT, DIAMOND, TRAP, HOUSE_R, CROSS)
+                             SQUARE, TRI, PENT, HEX, RECT, HOUSE, RIGHT_TRI, ISO, TALL_RECT, DIAMOND, TRAP, HOUSE_R, CROSS,
+                             KITE, PARA)
 
 
 def wsvg(s):
@@ -71,9 +72,9 @@ L = dict(
              notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A round?' (It still has no vertical line of symmetry.)"),
     ],
     wedo=[
-        dict(prompt="Tiny drew this line. Is it a line of symmetry?", svg=pic(RIGHT_TRI, 140, "green", vline=1, write=False),
-             work=yes_no() + frame(f'The two sides are not the {GAP}'), a="No. Both sides are not the same.",
-             notes="SAY: 'Tiny says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: one side is a thin point, the other is big.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
+        dict(prompt="Tiny drew this line. Is it a line of symmetry?", svg=pic(PARA, 140, "green", vline=1.3, write=False),
+             work=yes_no() + frame(f'The two sides are not the {GAP}'), a="No. The two sides are not the same.",
+             notes="SAY: 'Tiny says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
         dict(prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HOUSE, 120, "pink", write=False), pic(DIAMOND, 120, "yellow", write=False), gap=50)),
              a="a line straight down the middle of each shape, from the top vertex to the bottom",
              notes="ASK: 'Where is the middle? Put your finger on the top vertex.' Draw with a ruler, straight up and down, from top to bottom. ASK: 'Is it vertical? Is it in the middle? Fold: do the halves match?'"),
@@ -91,7 +92,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Tick the shapes with a vertical line of symmetry.",
              svg=pics([(RECT, "yellow"), ("circle", "blue"), (RIGHT_TRI, "pink"), (SQUARE, "green"), (ISO, "purple"), (HOUSE_R, "orange")], size=120, per=6, box="side"),
              a="A, B, D and E. C and F have no vertical line of symmetry."),
-        dict(stars=1, prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HOUSE, 120, "blue", write=False), pic(CROSS, 120, "green", write=False), gap=50)),
+        dict(stars=1, prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(TRAP, 120, "blue", write=False), pic(KITE, 120, "green", write=False), gap=50)),
              a="a vertical line down the middle of each shape"),
         dict(stars=1, prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HEX, 120, "pink", write=False), pic(PENT, 120, "yellow", write=False), gap=50)),
              a="a vertical line down the middle of each shape"),
@@ -160,7 +161,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="A line in the middle is not always a line of symmetry.", say="“Fold on Tiny's line. Do the halves match?”", student="“Tiny is wrong. Both sides are not the same.”",
-        ell="Frame: “The two sides are not the same.”", tier2="Cut out the triangle and fold on Tiny's line.",
+        ell="Frame: “The two sides are not the same.”", tier2="Cut out the shape and fold on Tiny's line.",
         watch="Agreeing because the line is in the middle. Response: “Middle is not enough. The halves must match.”", reveals="Whether students test by folding."),
     _gd(point="Draw the line from the top vertex straight down the middle.", steps="1. Find the top middle. 2. Ruler straight down. 3. Fold to check.", say="“Is it vertical? Is it in the middle?”",
         ell="Students say “up and down, in the middle” as they draw.", tier2="Mark the top and bottom middle points with dots first, then join with a ruler.",
@@ -178,7 +179,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Fold each shape on a vertical line: tick if the halves match.", steps="1. Imagine a line straight down the middle. 2. Fold in your head or with a mirror. 3. Match? Tick it.", tell="“Look out for shapes that only match if you fold them the other way.”",
         ell="Students say “match” or “no match” for each letter.", tier2="Give cut-outs of C and F to fold.",
         watch="Ticking the arrow (F): it folds top to bottom, not left to right. Response: “Is the fold line straight up and down?”"),
-    _gd(point="Draw a vertical line of symmetry on a house shape and a cross.", steps=_fold, tell="“Start at the top vertex. Go straight down.”",
+    _gd(point="Draw a vertical line of symmetry on a trapezoid and a kite.", steps=_fold, tell="“Find the middle of the top. Go straight down.”",
         ell="Frame: “I know this is a line of symmetry because it folds onto itself.”", tier2="Dot the top and bottom middle points first.",
         watch="A slanted line. Response: “Use a ruler. Straight up and down.”"),
     _gd(point="Draw a vertical line on a hexagon and a pentagon.", steps=_fold, tell="“The line goes through the middle of the top.”",

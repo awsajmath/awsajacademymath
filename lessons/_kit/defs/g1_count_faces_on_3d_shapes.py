@@ -83,7 +83,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="How many faces?", svg=mh(solid("cube", 140, "yellow"), 28), work=faces("cube"), a="A cube has 6 faces."),
         dict(stars=1, prompt="How many faces?", svg=mh(solid("tall", 150, "blue"), 28), work=faces("cuboid"), a="A cuboid has 6 faces."),
-        dict(stars=1, prompt="How many faces?", svg=mh(solid("pyramid", 140, "orange"), 28), work=faces("pyramid"), a="A square-based pyramid has 5 faces."),
+        dict(stars=1, prompt="How many faces?", svg=mh(solid("tetra", 140, "orange"), 28), work=faces("pyramid"), a="A triangle-based pyramid has 4 faces."),
         dict(stars=2, prompt="Tiny says a cube is the only shape with 6 faces. Agree?", svg=mh(solid("cuboid", 150, "green"), 30),
              work=yes_no() + frame(f'A {GAP} has 6 faces too.'), a="No. A cuboid has 6 faces too."),
         dict(stars=2, wide=True, prompt="How many faces? Write in the box.", svg=mh(solids(["cuboid", "pyramid", "cube", "prism"], 120, ["pink", "blue", "purple", "green"], box=True), 36),
@@ -91,9 +91,9 @@ L = dict(
         dict(stars=2, wide=True, prompt="Match. Write the letter.", svg=mh(svg.side_by_side(solids(["cylinder", "sphere", "cone"], 100, ["orange", "red", "purple"]),
                                       match_cards(["1 circle face, 1 curved surface", "2 circle faces, 1 curved surface", "no faces, 1 curved surface"]), gap=50), 40).replace('<svg ', '<svg data-write="1" ', 1),
              a="cone C · cylinder A · sphere B"),
-        dict(stars=3, prompt="5 of the same shape have 10 circle faces. Which shape?", svg=solids(["cylinder", "cone", "sphere"], 80, ["teal", "green", "red"]),
-             work=frame(f'Jo has 5 {GAP}'), a="5 cylinders (2 circle faces each: 2, 4, 6, 8, 10)"),
-        dict(stars=3, prompt="18 stickers: 1 on each face of some cubes. How many cubes?", svg=solid("cube", 110, "orange"),
+        dict(stars=3, prompt="Jo has 5 of the same shape. They have 10 circle faces in all. Which shape?", svg=solids(["cylinder", "cone", "sphere"], 80, ["teal", "green", "red"]),
+             work=frame(f'Jo has 5 {GAP}'), a="cylinders (2 circle faces each: 2, 4, 6, 8, 10)"),
+        dict(stars=3, prompt="Dan has 18 stickers. Dan puts 1 on each face of some cubes. How many cubes?", svg=solid("cube", 110, "orange"),
              work=frame(f'Dan can cover {BOX} cubes.'), a="3 cubes (6 + 6 + 6 = 18)"),
     ],
     exit=[
@@ -124,7 +124,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, pyramid, prism, cylinder, cone, sphere. Sticky dots to mark counted faces.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the faces of a cube and a cuboid with a solid, and Tiny's “only shape with 6 faces”. Leave Jo's 10 circle faces and Dan's stickers until face counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Cuboid 6 faces, cylinder 2 faces and 1 curved surface. Shows: separates a face from a curved surface.</li><li>A square-based pyramid has 4 faces: false, 5. Shows: the base face is not forgotten.</li></ul>
-<h4>Show call</h4><p>Hold up a square-based pyramid: “How many faces? Prove it by touching each one.” (5: one square and four triangles.)</p>""",
+<h4>Show call</h4><p>Hold up a real cube with a sticky dot on the 3 faces you can see: “How many faces have no dot? Prove it by touching each one.” (3: the back, the bottom and one side. 3 + 3 = 6.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ faces.” “The 2D shapes that make the faces of a ___ are ___.”</p><h4>Support</h4><p>Real solids, nets, sticky dots, paint or play dough to print faces.</p>""",
 }
@@ -173,9 +173,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="An upright cuboid still has 6 faces.", steps=_count, tell="“Standing up or lying down, count every face.”",
         ell="Students say the stem aloud before writing.", tier2="Use a real box.",
         watch="Writing 4 (only the long faces). Response: “Count the top and the bottom too.”"),
-    _gd(point="A square-based pyramid has 5 faces.", steps=_count, tell="“Look out for the square face on the bottom.”",
-        ell="Word bank: square, triangle.", tier2="Real pyramid; turn it over to see the base.",
-        watch="Writing 4. Response: “Turn it over. Count the bottom.”"),
+    _gd(point="A triangle-based pyramid has 4 faces: all triangles.", steps=_count, tell="“Look out for the triangle face on the bottom.”",
+        ell="Word bank: triangle, pyramid.", tier2="Real triangle-based pyramid; turn it over to see the base.",
+        watch="Writing 3 (missing the base) or 5 (thinking every pyramid has 5). Response: “Turn it over. Touch and count each face.”"),
     _gd(point="★★ A cuboid has 6 faces too, so Tiny is wrong.", steps="1. Count the faces of the cuboid. 2. Compare with a cube: 6. 3. Say who is right.", tell="“Count the faces of the shape in the picture.”",
         ell="Frame: “A ___ has 6 faces too.”", tier2="Hold a cube and a box together.",
         watch="Agreeing with Tiny. Response: “Count the box. How many faces?”"),

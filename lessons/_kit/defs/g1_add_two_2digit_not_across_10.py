@@ -44,8 +44,8 @@ L = dict(
              high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✗ ✓ ✓ ✗ ✓</p>', a="✓ (5 ✓, 4 ✗)", slide="Which has more votes, ✓ or ✗? ✓ ✗ ✓ ✗ ✗ ✓ ✓ ✗ ✓")),
         dict(low=dict(q=f'The pen is 6 cubes long. The crayon is 4 cubes long. Which is <b>longer</b>?{choices(["the pen", "the crayon"])}', a="the pen", slide="The pen is 6 cubes long. The crayon is 4 cubes long. Which is longer?"),
              high=dict(q=f'Three toy snakes are 8, 5 and 9 cubes long. How long is the <b>shortest</b>?<p class="big">{SBOX} cubes</p>', a="5 cubes", slide="Three toy snakes are 8, 5 and 9 cubes long. How long is the shortest? ___ cubes")),
-        dict(low=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
-             high=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides.")),
+        dict(low=dict(q=f'Which has <b>more</b> sides?{choices(["a pentagon", "a hexagon"])}', a="a hexagon (6 sides)", slide="Which has more sides: a pentagon or a hexagon?"),
+             high=dict(q=f'2 triangles have {SBOX} sides altogether.', a="6", slide="2 triangles have ___ sides altogether.")),
     ],
     prereq=[
         dict(q=f'What is 42? <div class="vis">{svg.base10(4, 2)}</div><p class="frame">{SBOX} tens {SBOX} ones</p>', a="4 tens 2 ones", slide="42 = ___ tens ___ ones"),
@@ -76,7 +76,7 @@ L = dict(
              work=ns("+", 11, 36) + ns("+", 36, 11), a="47 · 47. The order does not matter.",
              notes="SAY: 'Tommy started with 11 and added 36. Annie started with 36 and added 11.' Work out both. ASK: 'Which way do you prefer? Why?' (start with the larger number)."),
         dict(prompt="Rosie has 12 marbles. Mo has 13 more than Rosie. How many does Mo have? How many altogether?",
-             svg=fit(named([("Rosie", svg.packs(1, 2, "ball")), ("Mo", svg.packs(2, 5, "ball"))]), 260),
+             svg=fit(named([("Rosie", svg.packs(1, 2, "ball")), ("Mo: 13 more", svg.packs(1, 3, "ball"))], lw=140), 300),
              work=eq("Mo: 12 + 13 = {B}") + eq("Altogether: 12 + {B} = {B}"), a="Mo has 25 · altogether 12 + 25 = 37",
              notes="ASK: 'Does Mo have 13?' (no, 13 MORE than Rosie). Work out Mo first: 12 + 13 = 25. Then altogether: 12 + 25 = 37. Tiny said 25 altogether: that is only Mo."),
     ],
@@ -124,7 +124,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a Tens / Ones chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: build, combine ones, combine tens, recombine, number sentence. Leave the ★★★ missing digits and compare problems until the base 10 method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 + 25: 8 ones, 6 tens, 68. Shows: combines each place and recombines.</li><li>Ron 42, Jo 23: 65 altogether. Shows: applies it to a context with no exchange.</li></ul>
-<h4>Show call</h4><p>True or false: “25 + 43 = 68.” Prove it with tens and ones. (True: 5 + 3 = 8 ones, 2 + 4 = 6 tens.)</p>""",
+<h4>Show call</h4><p>True or false: “26 + 51 = 77.” Prove it with tens and ones. (True: 6 + 1 = 7 ones, 2 + 5 = 7 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ones + ___ ones = ___ ones. ___ tens + ___ tens = ___ tens. So ___ + ___ = ___.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
 }

@@ -7,7 +7,8 @@ from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs.g1_count_sides_on_2d_shapes import shape as side_shape
 from defs._g1_shapes import (pic, pics, turn, star, _F, FILLS, INK, frame, GAP,
                              SQUARE, TRI, PENT, HEX, OCT, RECT, THIN, L_SHAPE, ARROW, TRI_R, CHEVRON, BOW, KIM5,
-                             KITE, ARROW7, PENT_FAT)
+                             KITE, ARROW7, PENT_FAT, HOUSE_R)
+from defs.g1_count_sides_on_2d_shapes import C_HEX
 
 
 def vsent(name=None):
@@ -85,7 +86,7 @@ L = dict(
              notes="DO: Point to the top left corner of the square. SAY: 'Two sides meet here. This is a vertex.' Circle it. Circle and count all 4. Write 4. Do the pentagon (5) and the triangle (3) the same way. ASK: 'How did you count the vertices?' Then the octagon: circle and count 8. Students say: 'An octagon has 8 vertices.'"),
         dict(prompt="Mo puts a dot on each vertex.", svg=pic(turn(PENT_FAT, 12), 200, "yellow", mo=True), work=frame(f'This shape has {BOX} vertices.'),
              a="5 vertices",
-             notes="SAY: 'Mo puts a dot on each vertex as he counts. Then he counts the dots.' Count the dots with the class: 1 to 5. ASK: 'Why does a dot help?' (You do not count a vertex twice. You do not miss one.)"),
+             notes="SAY: 'Mo puts a dot on each vertex. Then Mo counts the dots.' Count the dots with the class: 1 to 5. ASK: 'Why does a dot help?' (You do not count a vertex twice. You do not miss one.)"),
     ],
     wedo=[
         dict(prompt="Circle each vertex. How many?", svg=pic(BOW, 130, "purple"), work=frame(f'This shape has {BOX} vertices.'), a="6 vertices",
@@ -103,11 +104,11 @@ L = dict(
              notes="ASK: 'How many vertices on each one?' Count each shape together. SAY: 'A circle has no vertices: it has no straight sides.' Tick the ones with 4: square, rectangle, kite."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the vertices.", svg=svg.side_by_side(pic(PENT, 130, "orange", write=False), pic(TRI, 130, "blue", write=False), gap=50).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=1, prompt="Count the vertices.", svg=svg.side_by_side(pic(turn(PENT, 36), 130, "orange", write=False), pic(turn(TRI, 90), 130, "blue", write=False), gap=50).replace('<svg ', '<svg data-write="1" ', 1),
              work=vsent("pentagon") + vsent("triangle"), a="A pentagon has 5 vertices. A triangle has 3 vertices."),
-        dict(stars=1, prompt="Count the vertices. Name it.", svg=pic(SQUARE, 130, "green"), work=vsent(), a="A square has 4 vertices."),
-        dict(stars=1, prompt="Count the vertices. Name it.", svg=pic(HEX, 130, "pink"), work=vsent(), a="A hexagon has 6 vertices."),
-        dict(stars=2, prompt="Mark each vertex. How many?", svg=pic(star(5), 200, "yellow"), work=frame(f'The star has {BOX} vertices.'), a="10 vertices"),
+        dict(stars=1, prompt="Count the vertices. Name it.", svg=pic(turn(SQUARE, 45), 130, "green"), work=vsent(), a="A square has 4 vertices."),
+        dict(stars=1, prompt="Count the vertices. Name it.", svg=pic(turn(HEX, 30), 130, "pink"), work=vsent(), a="A hexagon has 6 vertices."),
+        dict(stars=2, prompt="Mark each vertex. How many?", svg=pic(star(4), 200, "yellow"), work=frame(f'The star has {BOX} vertices.'), a="8 vertices"),
         dict(stars=2, wide=True, prompt="Tick the shapes with 4 vertices.",
              svg=pics([(TRI_R, "pink"), (turn(SQUARE, 20), "yellow"), (ARROW, "purple"), (L_SHAPE, "green"), (THIN, "orange"), (PENT, "blue")], size=130, per=6, box="side"),
              a="B, C and E"),
@@ -116,12 +117,12 @@ L = dict(
              a="A, C and D"),
         dict(stars=3, prompt="More vertices than a triangle, fewer than a hexagon?",
              svg=svg.side_by_side(pic(TRI, 80, "blue", write=False), pic(HEX, 80, "pink", write=False), gap=60),
-             work=frame(f'It has {BOX} vertices.') + frame(f'It could be a {GAP}'), a="a square, rectangle or kite (4 vertices) or a pentagon (5 vertices)"),
+             work=frame(f'It has {BOX} vertices.') + frame(f'It could be a {GAP}'), a="4 or 5. It could be a square, a rectangle or a kite (4 vertices), or a pentagon (5 vertices)."),
         dict(stars=3, prompt="Count the vertices in each term.", svg=pattern(),
              work=frame(f'Term 4 will have {BOX} vertices.'), a="4, 7, 11. Term 4 (square, triangle, square, triangle) has 14 vertices."),
     ],
     exit=[
-        dict(wide=True, prompt="Count the vertices.", svg=svg.side_by_side(pic(PENT, 120, "green", write=False), pic(HEX, 120, "purple", write=False), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(wide=True, prompt="Count the vertices.", svg=svg.side_by_side(pic(HOUSE_R, 120, "green", write=False), pic(C_HEX, 120, "purple", write=False), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              work=vsent("pentagon") + vsent("hexagon"), a="A pentagon has 5 vertices. A hexagon has 6 vertices."),
         dict(wide=True, prompt="Circle each vertex. Count.", svg=pic(ARROW7, 130, "orange"), work=frame(f'This shape has {BOX} vertices.'), a="7 vertices"),
     ],
@@ -146,8 +147,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Star counted as 5 (Tiny):</b> “Mark every point where two sides meet.” Circle all 10.</li><li><b>Sides and vertices with different counts:</b> count both on the same shape: they match.</li><li><b>“2 vertices” is possible:</b> try to draw it, the sides will not close. The fewest is 3.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape cards and pencils for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: define vertex, mark, count on standard shapes. Leave the ★★★ pattern and “what could it be” until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A pentagon has 5 vertices, a hexagon has 6. Shows: counts vertices on named shapes.</li><li>Arrow shape: 7 vertices. Shows: marking method, no missed vertices.</li></ul>
-<h4>Show call</h4><p>Show a star or arrow. “How many vertices? How do you know you counted them all?” Expect: “I marked every one.”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A wonky pentagon has 5 vertices, a wonky hexagon has 6. Shows: counts vertices on named shapes, whatever they look like.</li><li>Arrow shape: 7 vertices. Shows: marking method, no missed vertices.</li></ul>
+<h4>Show call</h4><p>Show a cross shape (like a plus sign). “How many vertices? How do you know you counted them all?” (12.) Expect: “I marked every one.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ vertices.” “I marked each vertex, so I counted them all.”</p><h4>Support</h4><p>Shape cards, dot stickers to put on vertices, a pencil to circle each vertex.</p>""",
 }
@@ -197,9 +198,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="A hexagon has 6 vertices.", steps=_steps + " 5. Write the name.", tell="“6 vertices: which shape is that?”",
         ell="Word bank on the board with a picture for each name.", tier2="Put a counter on each vertex, then count the counters.",
         watch="Losing the start. Response: “Put a dot at the start vertex.”"),
-    _gd(point="★★ A star has inside and outside vertices: 10.", steps="1. Circle the 5 points. 2. Circle the 5 inside vertices. 3. Count all the circles.", tell="“Look inside the star. Two sides meet there too.”",
+    _gd(point="★★ A star has inside and outside vertices: 8.", steps="1. Circle the 4 points. 2. Circle the 4 inside vertices. 3. Count all the circles.", tell="“Look inside the star. Two sides meet there too.”",
         ell="Gesture: point in, point out.", tier2="Use two colours: one for outside points, one for inside.",
-        watch="Writing 5 (Tiny's mistake). Response: “Do two sides meet here? Circle it.”"),
+        watch="Writing 4 (only the points). Response: “Do two sides meet here? Circle it.”"),
     _gd(point="★★ Count every shape, whatever it looks like.", steps="1. Circle the vertices of each shape. 2. Count. 3. Tick if it is 4.", tell="“Look out for shapes that look like triangles but have 4 vertices.”",
         ell="Students say “It has ___ vertices” for each letter.", tier2="Do one shape at a time; cover the rest with paper.",
         watch="Missing the arrow (C) or the thin rectangle (E). Response: “Count them. Both have 4.”", reveals="Counts every shape instead of picking by look."),
