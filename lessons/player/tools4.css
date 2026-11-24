@@ -12,3 +12,17 @@
 .t4 .tk-btns button.t4-reset{background:#fff;border-color:#8a94a3;color:#555}
 .t4-range{width:160px;accent-color:#2f6fbd}
 .t4 .tk-out sup{font-size:.6em}
+/* readouts: one item per box with clear spacing, also on pages without tools.css */
+.t4 .tk-out{display:flex;flex-wrap:wrap;gap:10px 0;justify-content:center;align-items:center;font:700 24px Andika,sans-serif;color:#1d2a3a;padding:6px 0}
+.t4 .tk-out:empty{display:none}
+.t4 .tk-out>span{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px;padding:2px 18px}
+.t4 .tk-out>span+span{border-left:2px solid #d0d6de}
+.t4 .tk-out>span .tk-hq,.t4 .tk-out>span .tk-num{display:inline-block}
+.t4 .tk-hq{display:inline-block;min-width:54px;padding:2px 12px;margin:0 4px;border:3px dashed #E07B00;border-radius:8px;color:#E07B00;text-align:center;cursor:pointer;background:#fff}
+.t4 .tk-hq.on{border:3px solid #1E7B34;color:#1E7B34}
+.t4 .tk-num{display:inline-block;padding:2px 12px;border:3px solid #1d2a3a;border-radius:8px;background:#fff}
+.t4 .tk-btns{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:6px 0}
+.t4 .tk-btns button{font:700 16px Andika,sans-serif;padding:7px 12px;border:2px solid #333;border-radius:8px;background:#f4f4f4;cursor:pointer}
+.t4 .tk-set{font:15px Andika,sans-serif;color:#444;border-top:1px solid #ddd;margin-top:4px;padding-top:4px}
+.t4 .tk-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 2px}
+.t4 .tk-svg{display:block;margin:0 auto;max-width:100%;height:auto;user-select:none;-webkit-user-select:none}

@@ -354,7 +354,7 @@
         if (brackets && i % U === 0) { const x2 = x + Math.min(U, per - (i % per)) * (S + 8) - 8; g += `<path d="M${x + 2} ${y + S + 26}v8H${x2 - 2}v-8" stroke="${BLUE}" stroke-width="3" fill="none"/>`; }
       });
       f.view.innerHTML = svgOpen(W, H) + g + '</svg>';
-      out(f, `<span>Pattern: ${hq(st, 'unit', unit.split('').join(' '))}</span><span>Repeats every ${hq(st, 'len', U)}</span>`);
+      out(f, `<span>Pattern: ${hq(st, 'unit', unit.split('').join(' '))}</span><span>Repeats every: ${hq(st, 'len', U)} items</span>`);
     }
     f.view.addEventListener('click', e => {
       const s = e.target.closest && e.target.closest('[data-s]'); if (!s) return;
@@ -866,7 +866,7 @@
       g += `<g class="tk-sq" data-sign="1"><rect x="${W / 2 - 62}" y="100" width="124" height="124" rx="16" fill="#fff" stroke="${okc}" stroke-width="5" ${mine ? '' : 'stroke-dasharray="10 6"'}/>${T(W / 2, 160, mine || 'tap', mine ? 84 : 24, mine ? okc : GRAY)}</g>`;
       f.view.innerHTML = svgOpen(W, H) + g + '</svg>';
       const sa = isQ(a) ? (fin(av) ? fmt(av) : '?') : String(a), sb = isQ(b) ? (fin(bv) ? fmt(bv) : '?') : String(b);
-      out(f, `<span>Sign: ${hq(st, 's', right)}</span><span>${hq(st, 'w', sa + ' ' + (WORD[right] || '') + ' ' + sb)}</span>` + (checked ? `<span style="color:${mine === right ? GREEN : RED}">${mine === right ? 'Correct!' : 'Try again.'}</span>` : ''));
+      out(f, `<span>Sign: ${hq(st, 's', right)}</span><span>Say it: ${hq(st, 'w', sa + ' ' + (WORD[right] || '') + ' ' + sb)}</span>` + (checked ? `<span style="color:${mine === right ? GREEN : RED}">${mine === right ? 'Correct!' : 'Try again.'}</span>` : ''));
     }
     f.view.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-sign]')) { const o = ['', '<', '>', '=']; mine = o[(o.indexOf(mine) + 1) % 4]; checked = false; draw(); } });
     ['<', '>', '='].forEach(s => btn(f.btns, s, () => { mine = s; checked = false; draw(); }));
