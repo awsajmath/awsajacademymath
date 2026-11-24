@@ -25,9 +25,9 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 1 · Step 8",
     warm_domains=["Subtract", "Shapes", "Money", "Word problems"],
     prereq=[
-        dict(q=eq("165 = 100 + 60 + {B}"), a="5", slide="165 = 100 + 60 + ___"),
-        dict(q=eq("384 = 300 + {B} + 4"), a="80", slide="384 = 300 + ___ + 4"),
-        dict(q=eq("500 = {B} hundreds"), a="5", slide="500 = ___ hundreds"),
+        dict(q=calc("200 + 50"), a="250", slide="200 + 50 = ___", calc=True),
+        dict(q="Find the value of the 8 in 384." + eq("{B}"), a="80", slide="What is the 8 in 384 worth? ___"),
+        dict(q="Find how many hundreds are in 500." + eq("{B}"), a="5", slide="How many hundreds are in 500? ___"),
     ],
     intro=dict(
         vocab=[("place value chart", "Hundreds, Tens, Ones columns"), ("digit", "one symbol: 0 to 9"), ("value", "what a digit is worth")],
@@ -49,7 +49,7 @@ L = dict(
              notes="ASK: 'How many hundreds in 423?' (4.) Draw 4 circles marked 100 in the Hundreds column. Then 2 tens, then 3 ones. Partners check: 'Does it show 423?'"),
         dict(prompt="What number is shown?", svg=pv3(3, 0, 5), work=eq("{B}"), a="305",
              notes="ASK: 'How many tens?' (none.) SAY: 'The tens column is empty, so we write 0 tens: 305.'"),
-        dict(prompt="Eva makes a number with 7 counters. 4 are hundreds. The rest are tens or ones. Find a number Eva could make.",
+        dict(multistep=False, prompt="Eva makes a number with 7 counters. 4 are hundreds. The rest are tens or ones. Find a number Eva could make.",
              svg=counters_loose("hhhh", r=22, cols=4), work=eq("{B}"), a="430, 421, 412 or 403",
              notes="SAY: '4 hundreds is 400. There are 3 more counters.' Try 3 tens: 430. Try 2 tens and 1 one: 421. ASK: 'Is there another way?'"),
         dict(prompt="Whitney says, “I have 3 tens, 8 ones and 4 hundreds.” Find Whitney's number.",
@@ -66,8 +66,8 @@ L = dict(
              svg=svg.side_by_side(pv3(0, 5, 1, kinds=("h", "h", "o")), svg.speech("Tiny", "My number is 51.", 200), gap=20),
              work=yes_no() + eq("The number is {B}."), a="No. The 100 counters are in the tens column. The number is 501"),
         dict(stars=3, wide=True, multistep=True, prompt="Tommy has 4 hundreds, 21 tens and 14 ones. Find Tommy's number.",
-             work=eq("Tommy's number is {B}."), a="624 (400 + 210 + 14)"),
-        dict(stars=3, prompt="Mo makes a number with 6 counters. 3 are hundreds. The rest are tens or ones. Find 2 numbers Mo could make.",
+             work=eq("{B}"), a="624 (400 + 210 + 14)"),
+        dict(stars=3, multistep=False, prompt="Mo makes a number with 6 counters. 3 are hundreds. The rest are tens or ones. Find 2 numbers Mo could make.",
              svg=counters_loose("hhh", r=22, cols=3), work=eqs("{B}", "{B}"), a="Any 2 of 330, 321, 312, 303"),
     ],
     exit=[
@@ -97,7 +97,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Place value counters in a Hundreds, Tens, Ones chart, linked to base 10.</p>
 <h4>Avoid</h4><p>“A bigger counter is worth more.” Writing the parts in the order they are said (263 for 2 tens, 6 ones, 3 hundreds).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, money, word problems.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>165 = 100 + 60 + 5.</li><li>384 = 300 + 80 + 4.</li><li>500 = 5 hundreds.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>200 + 50 = 250.</li><li>The 8 in 384 is worth 80.</li><li>500 is 5 hundreds.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot partition a 3-digit number into hundreds, tens and ones with base 10, run the TA pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place value chart</b> = Hundreds, Tens, Ones columns</li><li><b>digit</b> = one symbol: 0 to 9</li><li><b>value</b> = what a digit is worth</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column shows hundreds?”</li><li>“What is this counter worth? How do you know?”</li><li>“What is the same about base 10 and the counters? What is different?”</li></ul>
@@ -124,11 +124,11 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: place value chart, 
     student="“___ is made of ___ hundreds, ___ tens and ___ ones.” Rehearse: choral, partner, on your own.",
     tier2="Model first: put a flat beside a 100 counter, a rod beside a 10 counter. Same value, different look.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we find the missing ones.", steps=["165 is 100 and 60 and 5.", "Write 5."],
-        tools=[{"k": "partwhole", "whole": 165, "parts": [100, 60, "?"], "answer": 5}], point="Partition into hundreds, tens, ones.",
-        say="“What is left after 100 and 60?”", ell="Frame: “165 is 100, 60 and ___.”", tier2="Build 165 with base 10.",
-        watch="Writing 65. Response: “60 is already there. How many ones?”", stuck="Gate: if partitioning is not secure, run the TA pre-teach."),
-    _gd(intro="In this problem we find the missing tens.", steps=["384: the 8 is in the tens place.", "8 tens is 80.", "Write 80."],
+    _gd(intro="In this problem we add 200 and 50.", steps=["200 is 2 hundreds.", "50 is 5 tens.", "Write 250."],
+        tools=[{"k": "pvchart", "digits": 250}], point="Hundreds and tens join to make one number.",
+        say="“2 hundreds and 5 tens. What number?”", ell="Frame: “200 and 50 make ___.”", tier2="Build it with base 10.",
+        watch="Writing 2050. Response: “Say it: 2 hundreds, 5 tens. How many digits?”", stuck="Gate: if partitioning is not secure, run the TA pre-teach."),
+    _gd(intro="In this problem we find the value of the 8 in 384.", steps=["384: the 8 is in the tens place.", "8 tens is 80.", "Write 80."],
         tools=[{"k": "pvchart", "digits": 384}], point="The tens digit 8 is worth 80.", say="“What is the 8 worth?”",
         ell="Frame: “The 8 is worth ___.”", tier2="Use a place value chart.", watch="Writing 8. Response: “8 tens. What is that worth?”"),
     _gd(intro="In this problem we find the hundreds in 500.", steps=["500 is 5 flats.", "Write 5."],

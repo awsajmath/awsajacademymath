@@ -833,7 +833,7 @@
    "path": "lessons/g3-area-as-multiplication/",
    "sheet": "lessons/g3-area-as-multiplication/sheet.pdf",
    "extra": "lessons/g3-area-as-multiplication/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #28",
    "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B"
   },
@@ -895,7 +895,7 @@
    "path": "lessons/g3-distributive-and-additive-area/",
    "sheet": "lessons/g3-distributive-and-additive-area/sheet.pdf",
    "extra": "lessons/g3-distributive-and-additive-area/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "Custom CCSS lesson · #29",
    "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
   },
@@ -955,8 +955,8 @@
    "title": "Find the rule in an input-output table",
    "path": "lessons/g3-find-the-rule-in-an-input-output-table/",
    "sheet": "lessons/g3-find-the-rule-in-an-input-output-table/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g3-find-the-rule-in-an-input-output-table/extra.pdf",
+   "slides": 17,
    "wrm": "Custom CCSS lesson · #24",
    "ccss": "3.OA.D.9"
   },
@@ -988,7 +988,7 @@
    "path": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
    "sheet": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/sheet.pdf",
    "extra": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "Custom CCSS lesson · #30",
    "ccss": "3.MD.A.2"
   },
@@ -1073,7 +1073,7 @@
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -1176,7 +1176,7 @@
    "path": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
    "sheet": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/sheet.pdf",
    "extra": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/extra.pdf",
-   "slides": 18,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #27",
    "ccss": "3.NBT.A.2, 3.OA.D.8"
   },
@@ -1227,7 +1227,7 @@
    "path": "lessons/g3-two-step-word-problems-with-the-four-operations/",
    "sheet": "lessons/g3-two-step-word-problems-with-the-four-operations/sheet.pdf",
    "extra": "lessons/g3-two-step-word-problems-with-the-four-operations/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #25",
    "ccss": "3.OA.D.8"
   },
@@ -2136,7 +2136,7 @@
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
    "extra": "lessons/k-20-30-40-and-50/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },

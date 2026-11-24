@@ -235,12 +235,11 @@ set_warm(L, "manipulate")
 
 
 def _tf12(s=54):
-    """a full ten frame and 2 more counters stacked beside it (narrower than 2 in a row, so warm-up box 3 fits half the
-    row and the check stays on page 1)."""
+    """a full ten frame and 2 more counters under it (narrow enough for half the row, so the check stays on page 1)."""
     body = tenframe(10, s).split(">", 1)[1].rsplit("</svg>", 1)[0]
     for j in range(2):
-        body += f'<circle cx="{4+5*s+24+s/2}" cy="{4+s/2+j*s}" r="{s*0.38}" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
-    return svg._svg(8 + 6 * s + 24, 8 + 2 * s, body)
+        body += f'<circle cx="{4+s/2+j*s}" cy="{4+2*s+20+s/2}" r="{s*0.38}" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
+    return svg._svg(8 + 5 * s, 8 + 3 * s + 20, body)
 
 
 L["warm4"][2] = W4("Count the counters.", _tf12(), "12", "Count the counters.", "Number", "last month")

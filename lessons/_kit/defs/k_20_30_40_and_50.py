@@ -80,7 +80,7 @@ L = dict(
              svg=options([("A", rods(4, s=16, gap=7)), ("B", loose(4, s=26)), ("C", tfn(40, cell=19, per=2)), ("D", bundles(3, loose=9, s=0.9))]),
              a="A and C. B is 4. D is 39."),
         dict(stars=2, prompt="Ali has 2 tens. Noor has 1 more ten than Ali. What is Noor's number?", svg=rods(2, s=20, gap=8),
-             work=frs("{S} tens", "Noor: {B}"), a="3 tens. 30."),
+             work=fr("Noor: {B}"), a="3 tens. 30."),
         dict(stars=3, prompt="Each bag has 10 dates. How many dates are there?", svg=packs10(5, s=44), work=fr("{B} dates"), a="50 dates"),
         dict(stars=3, prompt="Tiny says: “5 tens is equal to 5.” Is Tiny right?", svg=tfn(50, cell=19, per=5),
              work=yes_no() + fr("5 tens = {B}"), a="No. 5 tens is equal to 50."),
@@ -225,5 +225,4 @@ upgrade(L, {
               point="10 ones make 1 ten. Counting in tens is faster: 3 tens is 30 ones, so we say 10, 20, 30."))
 # sheet order (yb18): the half-width problems first, so the kept problems pair up on the 4-page sheet
 L["wedo"][2]["multistep"] = False
-L["wedo"] = [L["wedo"][i] for i in (2, 3, 0, 1)]
 L["youdo"] = [L["youdo"][i] for i in (0, 1, 2, 5, 3, 4, 6, 7)]
