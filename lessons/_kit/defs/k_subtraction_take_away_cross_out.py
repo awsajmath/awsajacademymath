@@ -277,6 +277,3 @@ for _k in ("ido", "wedo", "youdo", "exit"):
 for _k in ("ido", "wedo", "youdo", "exit"):
     for _p in L[_k]:
         _p["multistep"] = False
-
-# K cap 4 pages (qa1): the I Do is modelled on the slides ("Watch"), so it stays on the slides only.
-L["sheet_skip"] = ["ido"]
