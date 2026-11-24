@@ -1,0 +1,353 @@
+"""G4 · Recognise equivalent fractions.
+Sources: WRM Y5 Autumn Block 4 (Fractions A) Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet,
+true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg:
+fraction bars, fraction wall rows, stacked fractions and the ×/÷ arrow pairs, large and uncluttered for SPED/ELL."""
+import svg
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+
+F = "Andika, sans-serif"
+BLUE = "#9ecbe8"
+ORANGE = "#E08A1E"
+
+
+# ---------------------------------------------------------------- fraction svg helpers
+def _box(x, y, w, h):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="white" stroke="#222" stroke-width="2" rx="3"/>'
+
+
+def _frac(cx, cy, n, d, fs=30):
+    """Stacked fraction centred at (cx, cy) = the fraction line. n or d None = an empty box to write in."""
+    out = ""
+    w = max(len(str(n if n is not None else "00")), len(str(d if d is not None else "00"))) * fs * 0.6 + 10
+    out += f'<line x1="{cx - w/2}" y1="{cy}" x2="{cx + w/2}" y2="{cy}" stroke="#222" stroke-width="2.5"/>'
+    bh, bw = fs * 1.05, fs * 1.25
+    if n is None:
+        out += _box(cx - bw/2, cy - bh - 5, bw, bh)
+    else:
+        out += f'<text x="{cx}" y="{cy - fs*0.25}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle">{n}</text>'
+    if d is None:
+        out += _box(cx - bw/2, cy + 5, bw, bh)
+    else:
+        out += f'<text x="{cx}" y="{cy + fs*0.98}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle">{d}</text>'
+    return out
+
+
+def _fw(n, d, fs=30):
+    """width taken by a stacked fraction."""
+    return max(len(str(n if n is not None else "00")), len(str(d if d is not None else "00"))) * fs * 0.6 + 10
+
+
+def eq(items, fs=34, write=False):
+    """A row of tokens: (n, d) tuples are stacked fractions (None = box), strings are symbols such as '='."""
+    x, body, gap = 8, "", 16
+    cy = fs * 1.3 + 4
+    for it in items:
+        if isinstance(it, tuple):
+            w = max(_fw(*it, fs=fs), fs * 1.25 + 4)
+            body += _frac(x + w/2, cy, it[0], it[1], fs)
+            x += w + gap
+        else:
+            w = len(it) * fs * 0.55 + 6
+            body += f'<text x="{x + w/2}" y="{cy + fs*0.35}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle">{it}</text>'
+            x += w + gap
+    s = svg._svg(round(x - gap + 8), round(cy + fs * 1.3 + 6), body)
+    return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
+
+
+def bar(d, k, w=300, h=46, label=None, shade=BLUE, fs=30):
+    """A bar split into d equal parts with the first k shaded. label = (n, d) or 'box' drawn to the right."""
+    body = ""
+    cw = w / d
+    for i in range(d):
+        body += f'<rect x="{4 + i*cw:.1f}" y="4" width="{cw:.1f}" height="{h}" fill="{shade if i < k else "white"}" stroke="#222" stroke-width="2"/>'
+    W = w + 8
+    H = h + 8
+    if label:
+        n_, d_ = (None, None) if label == "box" else label
+        lw = max(_fw(n_, d_, fs), fs * 1.25 + 4)
+        body += _frac(w + 22 + lw/2, 4 + h/2, n_, d_, fs)
+        W = w + 30 + lw
+        pad = max(0, fs * 1.25 - h/2)
+        body = f'<g transform="translate(0 {pad:.0f})">{body}</g>'
+        H = pad + h/2 + 4 + fs * 1.4 + 6
+    s = svg._svg(round(W), round(H), body)
+    return s.replace('<svg ', '<svg data-write="1" ', 1) if label == "box" or (label and None in label) else s
+
+
+def bars(rows, w=180, h=30, gap=8):
+    """Several bars of the same length in ONE flat svg: rows = list of (d, k)."""
+    body = ""
+    for r, (d, k) in enumerate(rows):
+        y, cw = 4 + r * (h + gap), w / d
+        for i in range(d):
+            body += f'<rect x="{4 + i*cw:.1f}" y="{y}" width="{cw:.1f}" height="{h}" fill="{BLUE if i < k else "white"}" stroke="#222" stroke-width="2"/>'
+    return svg._svg(w + 8, len(rows) * (h + gap) - gap + 8, body)
+
+
+def wall(rows, w=420, h=44, whole=True, labels=True, fs=15):
+    """Fraction wall: rows = list of (d, k): d equal parts, the first k shaded. Unit fraction labels in each part."""
+    body, y = "", 4
+    if whole:
+        body += f'<rect x="4" y="{y}" width="{w}" height="{h}" fill="#eef3f8" stroke="#222" stroke-width="2"/>'
+        body += f'<text x="{4 + w/2}" y="{y + h/2 + 6}" font-family="{F}" font-size="18" font-weight="700" text-anchor="middle">1 whole</text>'
+        y += h
+    for d, k in rows:
+        cw = w / d
+        for i in range(d):
+            x = 4 + i * cw
+            body += f'<rect x="{x:.1f}" y="{y}" width="{cw:.1f}" height="{h}" fill="{BLUE if i < k else "white"}" stroke="#222" stroke-width="2"/>'
+            if labels:
+                cx, cy = x + cw/2, y + h/2
+                body += (f'<text x="{cx:.1f}" y="{cy - 3:.1f}" font-family="{F}" font-size="{fs}" text-anchor="middle">1</text>'
+                         f'<line x1="{cx - 7:.1f}" y1="{cy + 1:.1f}" x2="{cx + 7:.1f}" y2="{cy + 1:.1f}" stroke="#222" stroke-width="1.3"/>'
+                         f'<text x="{cx:.1f}" y="{cy + fs:.1f}" font-family="{F}" font-size="{fs}" text-anchor="middle">{d}</text>')
+        y += h
+    return svg._svg(w + 8, y + 4, body)
+
+
+def _op(cx, cy, op, fs=30):
+    """Operation label such as '×4' on a white patch over the arc. op = ('×', 4) or ('×', None) for a box."""
+    sym, v = op
+    if v is None:
+        return (f'<rect x="{cx - 44}" y="{cy - 24}" width="88" height="48" fill="white"/>'
+                f'<text x="{cx - 22}" y="{cy + 10}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle" fill="{ORANGE}">{sym}</text>'
+                + _box(cx - 6, cy - 21, 46, 42))
+    return (f'<rect x="{cx - 34}" y="{cy - 20}" width="68" height="40" fill="white"/>'
+            f'<text x="{cx}" y="{cy + 10}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle" fill="{ORANGE}">{sym}{v}</text>')
+
+
+def arrows(a, b, top, bot, mark=None, fs=44, ask=True):
+    """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labelled top and an arrow
+    under the denominators labelled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
+    x1, x2, cy = 80, 250, 118
+    body = ""
+    ty, by = cy - fs - 12, cy + fs + 16
+    m = (x1 + x2) / 2
+    body += f'<path d="M {x1} {ty} Q {m} {ty - 70} {x2 - 4} {ty}" fill="none" stroke="{ORANGE}" stroke-width="3.5"/>'
+    body += f'<polygon points="{x2-2},{ty+2} {x2-20},{ty-6} {x2-8},{ty-18}" fill="{ORANGE}"/>'
+    body += f'<path d="M {x1} {by} Q {m} {by + 70} {x2 - 4} {by}" fill="none" stroke="{ORANGE}" stroke-width="3.5"/>'
+    body += f'<polygon points="{x2-2},{by-2} {x2-20},{by+6} {x2-8},{by+18}" fill="{ORANGE}"/>'
+    body += _op(m, ty - 35, top) + _op(m, by + 35, bot)
+    body += _frac(x1, cy, *a, fs=fs) + _frac(x2, cy, *b, fs=fs)
+    body += f'<text x="{m}" y="{cy + 15}" font-family="{F}" font-size="{fs}" font-weight="700" text-anchor="middle">=</text>'
+    W = 330
+    if mark == "yes":
+        body += f'<path d="M 320 {cy} l 12 14 l 24 -30" fill="none" stroke="#2E7D32" stroke-width="6" stroke-linecap="round"/>'
+        W = 370
+    elif mark == "no":
+        body += f'<path d="M 318 {cy-16} l 30 30 M 348 {cy-16} l -30 30" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/>'
+        W = 370
+    if ask:                                   # circle Yes or No: "Are they equivalent?"
+        for i, t in enumerate(("Yes", "No")):
+            y = cy - 58 + i * 66
+            body += (f'<rect x="{W + 6}" y="{y}" width="86" height="50" rx="10" fill="white" stroke="#7a8794" stroke-width="2"/>'
+                     f'<text x="{W + 49}" y="{y + 34}" font-family="{F}" font-size="28" font-weight="700" text-anchor="middle">{t}</text>')
+        W += 100
+    s = svg._svg(W, 2 * cy + 2, body)
+    blank = None in a or None in b or top[1] is None or bot[1] is None
+    return s.replace('<svg ', '<svg data-write="1" ', 1) if blank else s
+
+
+def cards(fracs, fs=30, cw=92, ch=104, gap=18):
+    """A row of fraction cards to circle."""
+    body = ""
+    for i, (n, d) in enumerate(fracs):
+        x = 4 + i * (cw + gap)
+        body += f'<rect x="{x}" y="4" width="{cw}" height="{ch}" rx="10" fill="#f4f8fc" stroke="#7a8794" stroke-width="2"/>'
+        body += _frac(x + cw/2, 4 + ch/2, n, d, fs)
+    return svg._svg(4 + len(fracs) * (cw + gap) - gap + 4, ch + 8, body).replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def tiny(words, w=330):
+    """Tiny's speech bubble with stacked fractions: words = list of tokens, (n, d) = fraction, str = text."""
+    body = f'<rect x="3" y="3" width="{w}" height="150" rx="14" fill="white" stroke="#222" stroke-width="2"/>'
+    body += f'<text x="16" y="30" font-family="{F}" font-weight="700" font-size="18">Tiny:</text>'
+    x = 16
+    for t in words[0]:
+        if isinstance(t, tuple):
+            body += _frac(x + 22, 66, t[0], t[1], 22); x += 50
+        else:
+            body += f'<text x="{x}" y="74" font-family="{F}" font-size="19">{t}</text>'; x += len(t) * 9.5 + 6
+    body += f'<text x="16" y="128" font-family="{F}" font-size="19">{words[1]}</text>'
+    return svg._svg(w + 6, 156, body)
+
+
+def row(*svgs, gap=24):
+    """Pictures side by side, centred vertically. Keeps data-write if any part has it."""
+    import re
+    dims = [(float(re.search(r'width="([\d.]+)"', x).group(1)), float(re.search(r'height="([\d.]+)"', x).group(1))) for x in svgs]
+    H = max(h for _, h in dims)
+    parts, x0 = "", 0
+    for sv, (w, h) in zip(svgs, dims):
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', sv)
+        vb = re.search(r'viewBox="([^"]+)"', sv).group(1)
+        parts += f'<svg x="{x0}" y="{(H - h) / 2}" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        x0 += w + gap
+    out = svg._svg(round(x0 - gap), round(H), parts)
+    return out.replace('<svg ', '<svg data-write="1" ', 1) if any('data-write' in x for x in svgs) else out
+
+
+FR = lambda s: f'<span style="white-space:nowrap;font-weight:700">{s}</span>'
+REASON = f'<p class="frame">They are {SBOX} equivalent because {SBOX}</p>'
+
+L = dict(
+    id="G4_Recognise_equivalent_fractions", warm_h=30, check_h=50,
+    tools=["grid", "numberline", "multchart", "counters"],
+    grade="Grade 4",
+    title="Recognise equivalent fractions",
+    ican="I can tell if two fractions are equivalent.",
+    ccss="4.NF.A.1",
+    wrm="WRM Year 5 · Autumn Block 4 · Step 3",
+    warm_domains=["Fractions", "Times", "Factors", "Divide"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(4, 1, w=200, h=40, label="box")}', a="1/4", slide="What fraction is shaded?"),
+             high=dict(q=f'What fraction is shaded? {bar(5, 3, w=200, h=40, label="box")}', a="3/5", slide="What fraction is shaded?")),
+        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+             high=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___")),
+        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
+             high=dict(q=f'List all the factors of 12.{lines(1)}', a="1, 2, 3, 4, 6, 12", slide="List all the factors of 12.")),
+        dict(low=dict(q=f'<p class="big">20 ÷ 5 = {SBOX}</p>', a="4", slide="20 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">36 ÷ 9 = {SBOX}</p>', a="4", slide="36 ÷ 9 = ___")),
+    ],
+    prereq=[
+        dict(q=f'Complete. {eq([(1, 2), "=", (None, 6)], fs=30, write=True)}', a="3", slide="1/2 = ___/6"),
+        dict(q=f'List the common factors of 20 and 24.<p class="frame">{SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4",
+             slide="List the common factors of 20 and 24."),
+        dict(q=f'Are the shaded parts the same size?{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}',
+             a="Yes. 1/2 = 2/4", slide="1/2 and 2/4: are the shaded parts the same size?"),
+    ],
+    intro=dict(
+        vocab=[("equivalent", "the same value, different numbers"), ("numerator / denominator", "the top number / the bottom number"),
+               ("common factor", "a number that divides both")],
+        svg=svg.stack(wall([(4, 3), (8, 6)], w=440), eq([(3, 4), "=", (6, 8)], fs=34), gap=8),
+        rule="Multiply (or divide) the numerator AND the denominator by the SAME number. Then the fractions are equivalent.",
+        stem="___ is equivalent to ___ because both are × ___ (or ÷ ___).",
+    ),
+    ido=[
+        dict(wide=True, prompt="Look at the fraction wall. Find a fraction equivalent to 3/4.",
+             svg=row(wall([(4, 3), (8, 6)], w=380), eq([(3, 4), "=", (None, 8)], fs=44, write=True), gap=24),
+             work="", a="6/8. 3/4 = 6/8",
+             notes="DO: Run your finger along the 3 shaded quarters, then along the shaded eighths. SAY: 'They take up the same amount. 3 quarters is the same as 6 eighths.' Write 3/4 = 6/8. Then show 3 × 2 = 6 and 4 × 2 = 8: 'Both are × 2.'"),
+        dict(prompt="Is 3/5 equivalent to 12/20?", svg=arrows((3, 5), (12, 20), ("×", None), ("×", None)),
+             a="Yes. Both are × 4.",
+             notes="THINK ALOUD: 'What is 3 multiplied by to get 12? × 4. What is 5 multiplied by to get 20? × 4. Both are × 4, the same number. So they are equivalent.' Trace the top arrow, then the bottom arrow."),
+        dict(prompt="Is 2/5 equivalent to 10/30?", svg=arrows((2, 5), (10, 30), ("×", None), ("×", None)),
+             a="No. The top is × 5 but the bottom is × 6.",
+             notes="SAY: 'Check BOTH arrows.' 2 × 5 = 10, so the top is × 5. 5 × 6 = 30, so the bottom is × 6. 'They are not the same number, so the fractions are NOT equivalent.' Write the ✗."),
+    ],
+    wedo=[
+        dict(prompt="Use the fraction wall. Complete the equivalent fractions.",
+             svg=svg.stack(wall([(3, 2), (6, 4), (12, 8)], w=380, h=40, whole=False), row(eq([(2, 3), "=", (None, 6), "=", (None, 12)], fs=40, write=True)), gap=6).replace("<svg ", '<svg data-write="1" ', 1),
+             work="", a="2/3 = 4/6 = 8/12",
+             notes="ASK: 'Line up the rows. How many sixths take up the same space as 2 thirds? How many twelfths?' Partners point along each row, then say the stem."),
+        dict(prompt="Write the missing numbers. Are the fractions equivalent?", svg=arrows((1, 3), (4, 12), ("×", None), ("×", None)),
+             a="× 4 and × 4. Yes, equivalent.",
+             notes="ASK: 'What is 1 multiplied by to get 4? What is 3 multiplied by to get 12?' Both × 4. Partners say: 'They are equivalent because both are × 4.'"),
+        dict(prompt="Divide to check. Is 8/12 equivalent to 2/3?", svg=arrows((8, 12), (2, 3), ("÷", None), ("÷", None)),
+             a="÷ 4 and ÷ 4. Yes, 8/12 = 2/3.",
+             notes="ASK: 'What can we divide 8 and 12 by?' (4 is a common factor). 8 ÷ 4 = 2, 12 ÷ 4 = 3. 'Both ÷ 4, so they are equivalent.'"),
+        dict(prompt="Is 2/5 equivalent to 12/25?", svg=arrows((2, 5), (12, 25), ("×", None), ("×", None)),
+             a="No. The top is × 6, the bottom is × 5.",
+             notes="Cold call: 'What is the top × by? The bottom?' × 6 and × 5. 'Not the same, so not equivalent.' Students show yes / no on fingers first."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the equivalent fractions.",
+             svg=svg.stack(wall([(2, 1), (4, 2), (8, 4)], w=360, h=40, whole=False), eq([(1, 2), "=", (None, 4), "=", (None, 8)], fs=40, write=True), gap=6).replace("<svg ", '<svg data-write="1" ', 1),
+             a="1/2 = 2/4 = 4/8"),
+        dict(stars=1, prompt="Are the shaded parts the same size? Complete.",
+             svg=svg.stack(bar(3, 1, w=240, h=40, label=(1, 3), fs=34), bar(6, 2, w=240, h=40, label=(None, 6), fs=34), gap=12), work=yes_no(), a="Yes. 1/3 = 2/6"),
+        dict(stars=1, prompt="Write the missing numbers. Are they equivalent? Circle.", svg=arrows((1, 5), (5, 25), ("×", None), ("×", None)),
+             a="× 5 and × 5. Yes."),
+        dict(stars=2, prompt="Write the missing numbers. Are they equivalent? Circle.", svg=arrows((4, 7), (8, 21), ("×", None), ("×", None)),
+             a="× 2 and × 3. No."),
+        dict(stars=2, prompt="Divide. Write the missing numbers. Are they equivalent? Circle.", svg=arrows((3, 21), (1, 7), ("÷", None), ("÷", None)),
+             a="÷ 3 and ÷ 3. Yes."),
+        dict(stars=2, prompt="Circle the fractions equivalent to 1/8.", svg=cards([(4, 32), (3, 10), (100, 800), (10, 18), (5, 40)]),
+             a="4/32, 100/800, 5/40"),
+        dict(stars=3, prompt="Tiny is wrong. Explain why.",
+             svg=tiny([["", (16, 20), "and", (20, 25), "are not equivalent"], "because 16 does not go into 20."]),
+             work=lines(2), a="Both are equivalent to 4/5: 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5. So they are equivalent."),
+        dict(stars=3, prompt="Circle the fractions equivalent to 9/12.", svg=cards([(18, 24), (12, 15), (81, 108), (3, 4), (36, 60)]),
+             a="18/24, 81/108, 3/4"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Is 3/4 equivalent to 12/16? Show how.", svg=arrows((3, 4), (12, 16), ("×", None), ("×", None)),
+             work="", a="Yes. Both are × 4."),
+        dict(wide=True, prompt="Which are equal to 5/7: 10/14, 6/8 or 50/70? Circle them.", svg=cards([(10, 14), (6, 8), (50, 70)]),
+             work="", a="10/14 and 50/70"),
+    ],
+)
+
+# ---------- Guide D (Y5 Aut B4 Step 3), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 3 · Recognise equivalent fractions"
+L["guide_url"] = "https://drive.google.com/file/d/1Ft1K7wvokHHQWWjGl-vNPemBPtDcF8n1/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Two fractions are equivalent when the numerator AND the denominator are multiplied (or divided) by the same number: “They are equivalent because both are × ___.”</p>
+<div class="dnm"><b>Do not miss:</b> check BOTH parts. 2/5 and 10/30: the top is × 5 but the bottom is × 6, so they are NOT equivalent.</div>
+<h4>Key model</h4><p>The fraction wall: line up the rows to see the same amount. Then the × / ÷ arrows.</p>
+<h4>Avoid</h4><p>Do not ask for simplest form. This step is recognise, not simplify.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, factors, divide.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find an equivalent fraction by ×: 1/2 = 3/6.</li><li>Common factors of 20 and 24: 1, 2, 4.</li><li>Read bars or a fraction wall: 1/2 and 2/4 are the same size.</li></ul>
+<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognise equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li><li><b>common factor</b> = a number that divides both</li></ul>
+<h4>Teacher words</h4><ul><li>“Line up the rows. Do they take up the same amount?”</li><li>“What is the numerator × by? Is the denominator × by the same?”</li><li>“Are they equivalent? How do you know?”</li><li>“What common factor can you divide both by?”</li></ul>
+<h4>Routine</h4><p>Read it, line up the wall, say the structure (“both × 4”), decide yes or no, justify. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Line up rows on the fraction wall: 3/4 = 6/8.</li><li>Name the relationship: “both × the same number.”</li><li>A × pair where both arrows match: 3/5 = 12/20.</li><li>A non-example where they do not: 2/5 and 10/30.</li></ol>
+<h4>Watch for</h4><ul><li><b>Checks only the top:</b> “Check BOTH arrows. Do they match?”</li><li><b>Adds: “3/4 = 4/5, both + 1”:</b> “What do you × 3 by to get 4? We use × or ÷, never +.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A finds the top arrow, partner B finds the bottom arrow. Together: “Same number? Equivalent!”</p>
+<h4>Watch for</h4><ul><li><b>Only knows the × direction:</b> “What common factor divides both?” 8/12 ÷ 4 = 2/3.</li><li><b>“Common factor” unclear:</b> list the factors of both numbers, ring the shared ones, chorus.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Are both × by the SAME number, yes or no?” Then explain.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a fraction wall and a times table square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognising is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 and 12/16: yes, both × 4. Shows: checks both multipliers match.</li><li>Circle the fractions equal to 5/7: 10/14 and 50/70. Shows: recognises equivalents and rejects 6/8.</li></ul>
+<h4>Show call</h4><p>Show 2/5 = 10/30 with × 5 on top and × 6 below: “Equivalent? How do you know?” (No, the multipliers are different.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ is equivalent to ___ because both are × ___.”</p><h4>Support</h4><p>Fraction wall, fraction strips and a times table square on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Find an equivalent fraction by multiplying both parts.", say="“2 × 3 = 6. So 1 × 3 = ?”", tier2="Draw a bar in halves and a bar in sixths of the same length.",
+        stuck="Gate: if this fails, run the TA pre-teach (1/3 and 2/6 bars) before the main lesson."),
+    _gd(point="A common factor divides both numbers.", say="“Factors of 20? Factors of 24? Which are in both lists?”", ell="Ring the shared factors in both lists; say “common means in both”.",
+        stuck="Gate: if common factors are shaky, recap factors of 12 together before the We Do division problems."),
+    _gd(point="Equal shaded length means equal value.", say="“Line them up. Do they take up the same amount?”", ell="Point along each shaded part: “same size”.",
+        watch="Saying 2/4 is bigger because it has more pieces."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Equivalent fractions have the same value. Both parts are × or ÷ by the same number.",
+                       ell="Pre-teach 3 words only: equivalent, numerator / denominator, common factor. Say each word, students repeat, point to the wall.",
+                       student="“___ is equivalent to ___ because both are × ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: line up two wall rows so the same length spans different pieces (3/4 = 6/8) before any arrows. Keep the wall visible.")
+for p, g in zip(L["ido"], [
+    _gd(point="Read equivalent fractions off a fraction wall.", say="“Line up the rows. Do they take up the same amount?”", student="“3/4 is equivalent to 6/8.”",
+        ell="Point along the shaded row, then say the stem; students echo.", watch="Counting the unshaded parts. “Count only the shaded parts.”"),
+    _gd(point="Equivalent: both parts × the same number.", say="“What is the numerator × by? Is the denominator × by the same?”", student="“They are equivalent. Both are × 4.”",
+        tier2="Reduce load: give the top arrow, ask only for the bottom one first.", watch="Checking only the top arrow."),
+    _gd(point="Non-example: the arrows do not match, so not equivalent.", say="“Check BOTH arrows. Do they match?”", student="“Not equivalent. The top is × 5 but the bottom is × 6.”",
+        watch="Accepting it because the top works (× 5). 10/30 is really 1/3.", reveals="Whether students check both parts."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="A family of equivalent fractions: 2/3 = 4/6 = 8/12.", say="“How many sixths fit under 2 thirds? How many twelfths?”", tier2="Lay real fraction strips on the picture.",
+        watch="Reading the whole row instead of the shaded part."),
+    _gd(point="Find the missing multiplier, top and bottom.", say="“1 × what = 4? 3 × what = 12?”", ell="Partner A says the top, partner B the bottom, then both say the stem.",
+        watch="Adding: 1 + 3 = 4 and 3 + 9 = 12. “We × or ÷, never +.”"),
+    _gd(point="Recognise by dividing by a common factor.", say="“What common factor divides 8 and 12?” (4)", student="“I divided the top and bottom by 4.”",
+        watch="Only knows the × direction.", stuck="List the factors of 8 and 12, ring the shared ones."),
+    _gd(point="Check both arrows: × 6 and × 5 do not match.", say="“Are both × by the SAME number, yes or no?”", ell="Forced choice first, then the reason.",
+        watch="Saying yes because 12 and 25 are both bigger."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Read the wall: 1/2 = 2/4 = 4/8.", tier2="Run a finger down from the end of the shaded half."),
+    _gd(point="Bars of the same length: 1/3 and 2/6 are the same size.", tier2="Lay one bar on the other with fraction strips.", watch="Writing 1/6 (counting the parts wrongly)."),
+    _gd(point="Missing multipliers: both × 5, so yes.", watch="Writing + 4 and + 20."),
+    _gd(point="★★ Missing multipliers that do not match: × 2 and × 3.", watch="Answering yes after checking only the top.", reveals="Checks both parts."),
+    _gd(point="★★ Divide by a common factor: ÷ 3 and ÷ 3.", watch="Trying to multiply 3/21 to get 1/7.", stuck="“What divides 3 and 21?”"),
+    _gd(point="★★ Test each card against 1/8: is the bottom 8 times the top?", tier2="Test one card at a time; cover the others.", watch="Circling 10/18 because 18 ends in 8."),
+    _gd(point="★★★ Tiny looks at 16 and 20 across the fractions, not at a shared factor.", student="“Tiny is wrong. Both are equivalent to 4/5.”",
+        reveals="Recognises equivalence through a common fraction. Skip if overloaded."),
+    _gd(point="★★★ Equivalent by × (18/24, 81/108) and by ÷ (3/4).", watch="Circling 12/15 (both + 3).", reveals="Both directions. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="3/4 and 12/16: both × 4, so equivalent.", reveals="Checks both multipliers match."),
+    _gd(point="10/14 (× 2) and 50/70 (× 10) are equal to 5/7. 6/8 is not (+ 1).", reveals="Recognises equivalents. Students who circle 6/8 add instead of multiply: re-teach tomorrow."),
+]): p["guide"] = g

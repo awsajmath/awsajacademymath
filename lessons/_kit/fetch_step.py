@@ -28,8 +28,14 @@ def step_files(grade, block, step):
 
 def download(fid, path):
     url = f'https://drive.google.com/uc?export=download&id={fid}'
-    with urllib.request.urlopen(url, timeout=120) as r, open(path, 'wb') as f:
-        f.write(r.read())
+    with urllib.request.urlopen(url, timeout=120) as r:
+        data, html = r.read(), 'text/html' in r.headers.get('Content-Type', '')
+    if html:   # large files: Drive shows a "can't scan for viruses" page first, so confirm the download
+        url = f'https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t'
+        with urllib.request.urlopen(url, timeout=180) as r:
+            data = r.read()
+    with open(path, 'wb') as f:
+        f.write(data)
 
 
 if __name__ == '__main__':
