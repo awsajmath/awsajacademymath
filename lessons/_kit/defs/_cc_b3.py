@@ -86,7 +86,7 @@ def iotable(ins, outs, heads=("In", "Out"), cw=78, ch=62, hw=86, fs=30, rule=Non
         b += _box(x0, y, hw, ch, "#dbe8f5" if k == 0 else "#fde3c6", 2.5) + T(x0 + hw / 2, y + ch * .64, h, fs * .8)
         for i, v in enumerate(vals):
             x = x0 + hw + i * cw
-            b += _box(x, y, cw, ch, "white", 2.5)
+            b += _box(x, y, cw, ch, "#fefefe" if v is not None else "#fff3b0", 2.5)
             if v is not None: b += T(x + cw / 2, y + ch * .66, v, fs)
     W = x0 * 2 + hw + n * cw
     H = y0 * 2 + 2 * ch
