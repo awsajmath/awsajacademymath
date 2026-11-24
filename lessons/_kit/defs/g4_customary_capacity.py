@@ -27,7 +27,7 @@ L = dict(
              slide="Is it a line, a line segment or a ray?", strand="Geometry", when="last term"),
         dict(q='<p class="big">3,648 ÷ 4 =</p>', a="912", slide="3,648 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["0.6", "o", "0.45"], fs=44)}</div>', a="0.6 &gt; 0.45",
-             slide="Write &lt;, &gt; or =: 0.6 ___ 0.45", strand="Decimals", when="last month"),
+             slide="Write <, > or =: 0.6 ___ 0.45", strand="Decimals", when="last month"),
     ],
     prereq=[
         dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),

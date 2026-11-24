@@ -94,13 +94,13 @@ L = dict(
              a="the orange square"),
         dict(stars=1, prompt="Circle the shape above the square.", svg=arrange([[shp("tri", 92, RED)], [shp("square", 84, SQB)], [shp("circle", 86, C_CIR)]], cell=118, write=True),
              a="the red triangle (at the top)"),
-        dict(stars=2, prompt="Circle the shape between the 2 circles.", svg=arrange([[shp("circle", 90, PUR), shp("square", 86, ORG), shp("circle", 90, PUR)], [shp("tri", 92, C_TRI), None, shp("rect", 96, C_RECT)]], cell=130, write=True),
+        dict(stars=2, prompt="Circle the shape between the 2 circles.", svg=arrange([[shp("circle", 90, PUR), shp("square", 86, ORG), shp("circle", 90, PUR)], [shp("tri", 92, C_TRI), None, shp("rect", 72, C_RECT)]], cell=130, write=True),
              a="the orange square"),
         dict(stars=3, prompt="Draw a triangle above the square.", svg=arrange([[None, None], [None, shp("square", 90, SQB)], [shp("circle", 86, C_CIR), None]], cell=120, write=True),
              a="a triangle drawn in the space higher up than the square"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the square. Say where it is.", svg=arrange([[shp("tri", 96, RED), shp("circle", 90, C_CIR)], [shp("square", 90, SQB), shp("rect", 84, C_RECT)]], cell=160, write=True), work="",
+        dict(wide=True, prompt="Find the square. Explain where it is.", svg=arrange([[shp("tri", 96, RED), shp("circle", 90, C_CIR)], [shp("square", 90, SQB), shp("rect", 84, C_RECT)]], cell=160, write=True), work="",
              a="for example: “The square is below the triangle.” and “The square is next to the green rectangle.”"),
     ],
 )

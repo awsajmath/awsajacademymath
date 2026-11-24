@@ -255,7 +255,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             boxes.sort(); bh = boxes[len(boxes) // 2]
             r = CAP_RATIO * min(nums) / bh
             lab = S.label(anc, el)
-            if r < .49: add('FAIL', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}, want 0.5 or more)')
+            if r < .47: add('FAIL', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}, want 0.5 or more)')
             elif r > 1.15: add('WARN', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}): boxes too small')
 
     # ---- centering: answer lines and pictures

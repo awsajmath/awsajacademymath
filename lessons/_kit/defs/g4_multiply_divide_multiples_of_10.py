@@ -22,7 +22,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">56 ÷ 8 =</p>', a="7", slide="56 ÷ 8 = ___", strand="Divide", when="fluency", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["45,099", "o", "45,909"], fs=36)}</div>', a="45,099 &lt; 45,909",
-             slide="Write &lt;, &gt; or =: 45,099 ___ 45,909", strand="Place value", when="last month"),
+             slide="Write <, > or =: 45,099 ___ 45,909", strand="Place value", when="last month"),
         dict(q='<p class="big">60,000 − 23,450 =</p>', a="36,550", slide="60,000 − 23,450 = ___", strand="Add and subtract", when="last week", calc=True),
         dict(q=f'Find 3/8 + 4/8.<div class="vis">{fbars([R(8, 3), R(8, 4, fill="#f6b26b")], unit=240, h=36, fs=26)}</div><p class="frame">{BOX}</p>',
              a="7/8", slide="Find 3/8 + 4/8.", strand="Fractions", when="last term"),

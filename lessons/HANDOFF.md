@@ -149,3 +149,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - CCSS batch 1 (for Tim): 8 lessons. G2 inch rulers on the sheet are not true size (guide says measure real objects with a real ruler). K sort and K build-shapes have 2 I Do to hold 4 pages.
 - Every PDF is also saved as HTML (Tim, 24 Nov): sheet.html beside sheet.pdf, extra.html beside extra.pdf, so pages are easy to update. The real source is still the lesson defs file.
 - Sheet HTML hooks (Tim, 24 Nov): every problem in sheet.html and extra.html links to its own teacher wording and tools in the player (data-q per problem).
+- PK batch 8 (for Tim): sharing/grouping lessons (B16 S1-3) carry 'K.CC.B.5 (readiness)', pacing has no code: keep or blank? No pattern-block/tangram tool yet (uses 2D/3D shapes tools). Third duplicate title: Find 2-D shapes within 3-D shapes (W24 and W32).

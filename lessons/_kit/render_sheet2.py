@@ -252,7 +252,7 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
-.warmrow.w4 .cell { min-height: calc(50mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
 .warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
@@ -266,10 +266,10 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
-.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
-.cell.calcA .cband > .dtag { display: block; float: none; text-align: right; line-height: 1; margin: 0 1mm 0 0; }
+.cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
 .cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
 .cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
 .cell.calcA .chead .cpr { margin-top: 0.5mm; }
@@ -451,11 +451,11 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
     texts = text if isinstance(text, list) else [text]
-    cap = .5 * H_ if 'wcell' in cls else .62 * H_                  # warm-up boxes are half height: a slimmer band
+    cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
-    f = min(cap, min((colw - (13 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
+    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts)
-    band = f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
+    band = f * 1.3 + 3 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
@@ -698,7 +698,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
     WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
-    if WIDES and FULL_CHK < 0:              # the other checks must fit a quarter of the row, else the wide one gets a row of its own
+    if WIDES and FULL_CHK < 0 and WIDE_CHK >= 0:   # the other checks must fit a quarter of the row, else the wide one gets a row of its own
         if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
                                      for i, p in enumerate(L['prereq']) if i not in WIDES):
             FULL_CHK = min(WIDES); WIDES = set()
@@ -858,7 +858,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
-            long_ = nb and ' ' in txt.strip() and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
+            long_ = nb and ' ' in txt.strip() and ',' not in txt and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together

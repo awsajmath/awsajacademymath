@@ -69,7 +69,7 @@ L = dict(
              work=frame(f'4/5 × 2/3 = {BOX} {SQ}'), a="8/15 square units"),
         dict(stars=3, prompt="A mat is 1 1/2 m long and 1/2 m wide. Find its area.", svg=rect_sides("1 1/2 m", "1/2 m", W=330, H=120),
              work=frame(f'{BOX} m²'), a="3/4 m² (3/2 × 1/2 = 3/4)"),
-        dict(stars=3, prompt="Rectangle A is 1/2 m by 1/2 m. Rectangle B is 1/4 m by 1 m. Circle the one with the greater area.",
+        dict(stars=3, prompt="Rectangle A is 1/2 m by 1/2 m. Rectangle B is 1/4 m by 1 m. Compare the areas. Circle.",
              work=choices(["A", "B", "the same"]), a="the same (both are 1/4 m²)"),
     ],
     exit=[

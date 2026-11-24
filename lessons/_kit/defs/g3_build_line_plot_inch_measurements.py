@@ -31,7 +31,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq([(3, 8), "o", (5, 8)], fs=40)}</div>',
-             a="3/8 &lt; 5/8", slide="Write &lt;, &gt; or =: 3/8 ___ 5/8", strand="Fractions", when="last term"),
+             a="3/8 &lt; 5/8", slide="Write <, > or =: 3/8 ___ 5/8", strand="Fractions", when="last term"),
         dict(q='<p class="big">4,205 − 1,368 =</p>', a="2,837", slide="4,205 − 1,368 = ___", strand="Add and subtract", when="last term", calc=True),
         dict(q=f'Find how long it is from 9:15 to 9:50.<div class="vis">{svg.side_by_side(svg.clock(9, 15, label=True), svg.clock(9, 50, label=True), gap=40)}</div><p class="frame">{BOX} minutes</p>',
              a="35 minutes", slide="How long is it from 9:15 to 9:50? ___ minutes", strand="Time", when="last month"),

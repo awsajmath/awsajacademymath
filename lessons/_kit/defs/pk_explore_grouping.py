@@ -19,8 +19,8 @@ L = dict(
     ccss="K.CC.B.5 (readiness)",
     wrm="WRM Reception · Summer Block 4 · Step 3",
     prereq=[
-        dict(q=f'Is it shared equally? Circle yes or no.{V(stack(share_row([3, 3], "teddy", "cookie", s=44, ws=80, w=170), thumbs(70), gap=14))}', a="yes (3 and 3)",
-             slide="Is it shared equally? Circle yes or no."),
+        dict(q=f'Compare the plates. Circle yes if they are equal.{V(stack(share_row([3, 3], "teddy", "cookie", s=44, ws=80, w=170), thumbs(70), gap=14))}', a="yes (3 and 3)",
+             slide="Compare the plates. Circle yes if they are equal."),
         dict(q=f'Count the sheep.{V(crossed("sheep", 8, 0, s=66, gap=18, per=4))}', a="8", slide="Count the sheep."),
     ],
     intro=dict(
@@ -59,11 +59,11 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the groups of 2. Circle the number.", svg=stack(loops([2, 2, 2], "duck", s=60, gap=24), numcards([2, 3, 4]), gap=24),
              a="3"),
-        dict(stars=1, prompt="Draw loops. Make groups of 2.", svg=spread(6, "ball", per=3, s=70, gx=40, gy=40),
+        dict(stars=1, prompt="Draw a loop round each group of 2.", svg=spread(6, "ball", per=3, s=70, gx=40, gy=40),
              a="3 loops with 2 balls in each"),
         dict(stars=2, prompt="Circle the equal groups.", svg=stack(frame(fields([2, 2, 2], "sheep", 50, w=150, per=3, gap=10), pad=10), frame(fields([3, 1, 2], "sheep", 50, w=150, per=3, gap=10), pad=10), gap=20, write=True),
              a="the top fields (2, 2, 2)"),
-        dict(stars=3, prompt="Draw loops. Make groups of 3. Circle the one left over.", svg=spread(7, "apple", per=4, s=66, gx=36, gy=40),
+        dict(stars=3, prompt="Draw a loop round each group of 3. Circle the one left over.", svg=spread(7, "apple", per=4, s=66, gx=36, gy=40),
              a="2 groups of 3; 1 apple left over"),
     ],
     exit=[

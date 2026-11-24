@@ -228,3 +228,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The ___ is next to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
         watch="Pointing to the sheep on the model. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[1], _E[0], w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last month")])

@@ -221,3 +221,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “___ is a part and ___ is a part.”", tier2="Allow real counters.",
         watch="Saying 8 for the other part. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(5), _E[0], w.shape_pick("square", ["square", "triangle", "circle"], "square", when="last term"), _E[1]])

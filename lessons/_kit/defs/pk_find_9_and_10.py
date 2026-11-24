@@ -203,3 +203,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “There are ___ altogether.”", tier2="Allow counters on the strawberries.",
         watch="Saying 10 for 9 strawberries. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[0], w.full("bottle", "empty", when="last month"), _E[1]])

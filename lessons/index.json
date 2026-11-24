@@ -522,7 +522,7 @@
    "path": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
    "sheet": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/sheet.pdf",
    "extra": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/extra.pdf",
-   "slides": 18,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #21",
    "ccss": "2.G.A.2"
   },
@@ -864,6 +864,17 @@
    "ccss": "3.G.A.2"
   },
   {
+   "id": "G3_Properties_of_multiplication",
+   "grade": "G3",
+   "title": "Properties of multiplication: commutative, identity and distributive",
+   "path": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+   "sheet": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/sheet.pdf",
+   "extra": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #22",
+   "ccss": "3.OA.B.5"
+  },
+  {
    "id": "G3_Represent_numbers_to_1000",
    "grade": "G3",
    "title": "Represent numbers to 1,000",
@@ -1013,17 +1024,6 @@
    "slides": 20,
    "wrm": "Custom CCSS lesson · #28",
    "ccss": "4.NF.C.5"
-  },
-  {
-   "id": "G4_Angles_are_additive",
-   "grade": "G4",
-   "title": "Angles are additive: find an unknown angle in a decomposed angle",
-   "path": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-   "sheet": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/sheet.pdf",
-   "extra": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/extra.pdf",
-   "slides": 21,
-   "wrm": "Custom CCSS lesson · #31",
-   "ccss": "4.MD.C.7"
   },
   {
    "id": "G4_Common_factors",
@@ -1905,6 +1905,28 @@
    "ccss": "K.CC.B.4"
   },
   {
+   "id": "PK_Add_more",
+   "grade": "PK",
+   "title": "Add more",
+   "path": "lessons/pk-add-more/",
+   "sheet": "lessons/pk-add-more/sheet.pdf",
+   "extra": "lessons/pk-add-more/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 2 · Step 1",
+   "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
+   "id": "PK_Build_numbers_beyond_10_10_13",
+   "grade": "PK",
+   "title": "Build numbers beyond 10 (10 -13)",
+   "path": "lessons/pk-build-numbers-beyond-10-10-13/",
+   "sheet": "lessons/pk-build-numbers-beyond-10-10-13/sheet.pdf",
+   "extra": "lessons/pk-build-numbers-beyond-10-10-13/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 1",
+   "ccss": "K.CC.B.5, K.NBT.A.1"
+  },
+  {
    "id": "PK_Build_numbers_beyond_10_14_20",
    "grade": "PK",
    "title": "Build numbers beyond 10 (14-20)",
@@ -2015,6 +2037,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "PK_Compose_shapes",
+   "grade": "PK",
+   "title": "Compose shapes",
+   "path": "lessons/pk-compose-shapes/",
+   "sheet": "lessons/pk-compose-shapes/sheet.pdf",
+   "extra": "lessons/pk-compose-shapes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 5",
+   "ccss": "K.G.B.6"
+  },
+  {
    "id": "PK_Composition",
    "grade": "PK",
    "title": "Composition",
@@ -2070,6 +2103,17 @@
    "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
+   "id": "PK_Continue_patterns_beyond_10_10_13",
+   "grade": "PK",
+   "title": "Continue patterns beyond 10 (10-13)",
+   "path": "lessons/pk-continue-patterns-beyond-10-10-13/",
+   "sheet": "lessons/pk-continue-patterns-beyond-10-10-13/sheet.pdf",
+   "extra": "lessons/pk-continue-patterns-beyond-10-10-13/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 2",
+   "ccss": "K.CC.A.2, K.CC.B.4"
+  },
+  {
    "id": "PK_Continue_patterns_beyond_10_14_20",
    "grade": "PK",
    "title": "Continue patterns beyond 10 (14-20)",
@@ -2079,6 +2123,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 1 · Step 4",
    "ccss": "K.CC.A.2, K.CC.B.4"
+  },
+  {
+   "id": "PK_Copy_2_D_shape_pictures",
+   "grade": "PK",
+   "title": "Copy 2-D shape pictures",
+   "path": "lessons/pk-copy-2-d-shape-pictures/",
+   "sheet": "lessons/pk-copy-2-d-shape-pictures/sheet.pdf",
+   "extra": "lessons/pk-copy-2-d-shape-pictures/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 7",
+   "ccss": "K.G.B.6"
   },
   {
    "id": "PK_Copy_and_continue_simple_patterns",
@@ -2156,6 +2211,28 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 2 · Step 3",
    "ccss": "K.MD.A.1"
+  },
+  {
+   "id": "PK_Explore_grouping",
+   "grade": "PK",
+   "title": "Explore grouping",
+   "path": "lessons/pk-explore-grouping/",
+   "sheet": "lessons/pk-explore-grouping/sheet.pdf",
+   "extra": "lessons/pk-explore-grouping/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 3",
+   "ccss": "K.CC.B.5 (readiness)"
+  },
+  {
+   "id": "PK_Explore_sharing",
+   "grade": "PK",
+   "title": "Explore sharing",
+   "path": "lessons/pk-explore-sharing/",
+   "sheet": "lessons/pk-explore-sharing/sheet.pdf",
+   "extra": "lessons/pk-explore-sharing/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 1",
+   "ccss": "K.CC.B.5 (readiness)"
   },
   {
    "id": "PK_Explore_simple_patterns",
@@ -2254,6 +2331,17 @@
    "extra": "lessons/pk-how-many-did-i-add/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 2 · Step 2",
+   "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
+   "id": "PK_How_many_did_I_take_away",
+   "grade": "PK",
+   "title": "How many did I take away",
+   "path": "lessons/pk-how-many-did-i-take-away/",
+   "sheet": "lessons/pk-how-many-did-i-take-away/sheet.pdf",
+   "extra": "lessons/pk-how-many-did-i-take-away/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
@@ -2356,6 +2444,17 @@
    "ccss": ""
   },
   {
+   "id": "PK_Patterns_in_the_environment",
+   "grade": "PK",
+   "title": "Patterns in the environment",
+   "path": "lessons/pk-patterns-in-the-environment/",
+   "sheet": "lessons/pk-patterns-in-the-environment/sheet.pdf",
+   "extra": "lessons/pk-patterns-in-the-environment/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 6 · Step 7",
+   "ccss": ""
+  },
+  {
    "id": "PK_Represent_0_to_5",
    "grade": "PK",
    "title": "Represent 0 to 5",
@@ -2433,6 +2532,17 @@
    "ccss": "K.G.A.1"
   },
   {
+   "id": "PK_Sharing",
+   "grade": "PK",
+   "title": "Sharing",
+   "path": "lessons/pk-sharing/",
+   "sheet": "lessons/pk-sharing/sheet.pdf",
+   "extra": "lessons/pk-sharing/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 2",
+   "ccss": "K.CC.B.5 (readiness)"
+  },
+  {
    "id": "PK_Sort_objects_to_a_type",
    "grade": "PK",
    "title": "Sort objects to a type",
@@ -2504,8 +2614,8 @@
    "title": "Verbal counting patterns",
    "path": "lessons/pk-verbal-counting-patterns/",
    "sheet": "lessons/pk-verbal-counting-patterns/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/pk-verbal-counting-patterns/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Summer Block 1 · Step 6",
    "ccss": "K.CC.A.1, K.CC.A.2"
   }

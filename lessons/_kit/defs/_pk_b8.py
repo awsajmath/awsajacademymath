@@ -507,7 +507,7 @@ def track_gap(nums, gap, s=74):
     body = ""
     for i, n in enumerate(nums):
         x = 4 + i * s
-        body += f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        body += f'<rect data-cell="1" x="{x}" y="4" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
         t = "?" if n == gap else n
         body += f'<text x="{x+s/2}" y="{4+s*0.7}" {_F} font-size="{s*0.55}" font-weight="700" fill="{BLU if n == gap else INK}" text-anchor="middle">{t}</text>'
     return svg._svg(8 + len(nums) * s, s + 8, body)
@@ -567,7 +567,7 @@ def _warms():
         "tr17": (W4("Find the missing number.", track_gap([15, 16, 17, 18, 19], 17), "17", "15, 16, ?, 18, 19. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
         "tr20": (W4("Find the missing number.", track_gap([18, 19, 20, 21, 22], 20), "20", "18, 19, ?, 21, 22. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
         "tr22": (W4("Find the missing number.", track_gap([20, 21, 22, 23, 24], 22), "22", "20, 21, ?, 23, 24. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
-        "pattern": (W4("What comes next? Circle it.", pat, "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"), "Say the pattern aloud together."),
+        "pattern": (W4("Circle what comes next.", pat, "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"), "Say the pattern aloud together."),
         "double": (W4("Count all the dots.", domino(3, 3, 110), "6 (3 and 3: a double)", "Count all the dots.", "Number", "last term"), "Touch each dot as you count."),
         "dbl_pick": (W4("Circle the double.", grid2([domino(3, 1, 80), domino(2, 2, 80), domino(4, 1, 80)], gap=16), "the middle domino (2 and 2)",
                         "Circle the double.", "Number", "last term"), "A double has the same on both sides."),
@@ -593,8 +593,8 @@ def _warms():
         "socks": (W4("Circle the sock with no partner.", socks(3), "the orange sock", "Circle the sock with no partner.", "Number", "last term"), "Match the socks in pairs with your finger."),
         "sq2": (W4("Circle the 2 squares.", opts(shp("square", 70, ORG), shp("circle", 70), shp("square", 66, BLU, rot=45), shp("tri", 76), gap=16), "the 2 squares (one is turned)",
                    "Circle the 2 squares.", "Shape", "last week"), "Turn a real square tile."),
-        "cut2": (W4("Cut on the line. Circle the 2 shapes you get.", stack(cut("sq_diag", 120), opts(pieces("2tri_sq", 60, 14), pieces("2rect", 60, 14), gap=30), gap=20),
-                    "the 2 triangles", "Cut on the line. Which 2 shapes do you get?", "Shape", "last week"), "Cut a real paper square."),
+        "cut2": (W4("Circle the 2 shapes the cut makes.", stack(cut("sq_diag", 120), opts(pieces("2tri_sq", 60, 14), pieces("2rect", 60, 14), gap=30), gap=20),
+                    "the 2 triangles", "Circle the 2 shapes the cut makes.", "Shape", "last week"), "Cut a real paper square."),
         "copy": (W4("Circle the copy that is the same.", stack(frame(pic(house(), u=50), pad=8, fill="#fff7d6"), opts(pic(house(window=False), u=40), pic(house(), u=40), gap=30), gap=20),
                     "the house on the right (with the window)", "Circle the copy that is the same.", "Shape", "last week"), "Point to each shape in turn."),
         "cube": (W4("Circle the cube.", opts(solid("cylinder", 80), solid("cube", 80), solid("cone", 80), gap=16), "the cube (in the middle)", "Circle the cube.", "Shape", "last month"),

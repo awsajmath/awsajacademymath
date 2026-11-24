@@ -119,7 +119,7 @@ L = dict(
         dict(stars=3, prompt="Draw 3 lines. Make 4 small triangles.", svg=dots_tri(150), a="3 lines join the dots: 4 small triangles"),
     ],
     exit=[
-        dict(wide=True, prompt="Make the triangle with shapes. How many pieces?", svg=side(pic([OUT(BIG)], u=120), grid2([shp("trap", 150), shp("tri", 74), shp("rho", 110), shp("tri", 74)], per=2, write=False), gap=50, write=True), work="",
+        dict(wide=True, prompt="Show the triangle with shapes. Count the pieces.", svg=side(pic([OUT(BIG)], u=120), grid2([shp("trap", 150), shp("tri", 74), shp("rho", 110), shp("tri", 74)], per=2, write=False), gap=50, write=True), work="",
              a="any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; then the same triangle a different way"),
     ],
 )

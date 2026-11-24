@@ -218,3 +218,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “Double ___ is ___.”", tier2="Allow counters on each side of the cards.",
         watch="Showing 4 and 1 more. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([4, 5, 6]), w.full("cup", "full", when="last term"), _E[0], _E[1]])

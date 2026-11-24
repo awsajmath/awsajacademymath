@@ -60,7 +60,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the plates that are fair.", svg=stack(PAIR(3, 3), PAIR(4, 2), gap=24, write=True),
              a="the top plates (3 and 3)"),
-        dict(stars=1, prompt="Is it fair? Circle yes or no.", svg=stack(PAIR(3, 1, "apple"), thumbs(80), gap=24),
+        dict(stars=1, prompt="Compare the plates. Circle yes if it is fair.", svg=stack(PAIR(3, 1, "apple"), thumbs(80), gap=24),
              a="no (3 and 1: one plate has more)"),
         dict(stars=2, prompt="Share the 4 cookies. Draw them on the plates.", svg=to_share(4, 2, "cookie", s=56, ws=100, w=190),
              a="2 cookies on each plate"),
@@ -68,7 +68,7 @@ L = dict(
              a="2 apples on each plate"),
     ],
     exit=[
-        dict(wide=True, prompt="Is it fair? Circle yes or no.", svg=side(PAIR(5, 2, "strawberry", 46), thumbs(90), gap=50, write=True), work="",
+        dict(wide=True, prompt="Compare the plates. Circle yes if it is fair.", svg=side(PAIR(5, 2, "strawberry", 46), thumbs(90), gap=50, write=True), work="",
              a="no (5 and 2); then the child shares 4 objects between 2 friends: 2 and 2"),
     ],
 )

@@ -109,7 +109,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the paper strips that are 1 inch long.", svg=ans(fplot(0, 2, 2, D_y1, what="Paper strip length", unit="inches"), "strips"),
              work="", a="3 strips"),
-        dict(stars=1, prompt="Count all the X's. How many days are there?", svg=ans(fplot(0, 1, 4, D_y2, what="Water for a plant each day", unit="liters"), "days"),
+        dict(stars=1, prompt="Count all the X's. Write the number of days.", svg=ans(fplot(0, 1, 4, D_y2, what="Water for a plant each day", unit="liters"), "days"),
              work="", a="7 days"),
         dict(stars=1, prompt="Draw an X for each pencil length.", svg=make(D_y3, 0, 2, 2, "Pencil length", "inches"), work="",
              a="½: 2 X · 1: 1 X · 1½: 3 X"),
@@ -121,7 +121,7 @@ L = dict(
              svg=ans(fplot(0, 1, 8, D_y6, what="Ribbon length", unit="inches", fixed=True), "more"), work="", a="4 − 2 = 2 more"),
         dict(stars=3, prompt="Find the total water in all 6 cups.", svg=ans(fplot(0, 1, 4, D_y7, what="Water in cups", unit="liters"), "liters"),
              work="", a="¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters"),
-        dict(stars=3, prompt="Pour the water from 8 beakers together. Share it equally in the 8 beakers. Find the water in each beaker.",
+        dict(stars=3, prompt="1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.",
              svg=ans(fplot(0, 1, 4, D_y8, what="Water in beakers", unit="liters"), "liter"), work="",
              a="Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½ liter in each beaker."),
     ],

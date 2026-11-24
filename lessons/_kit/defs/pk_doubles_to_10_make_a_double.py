@@ -229,3 +229,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I have made double ___.”", tier2="Allow real counters on a ten frame.",
         watch="Unequal rows. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(4), w.shape_pick("triangle", ["triangle", "circle", "square"], "triangle", when="last term"), _E[0], _E[1]])

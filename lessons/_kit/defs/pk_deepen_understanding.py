@@ -251,3 +251,8 @@ for p, g in zip(L["exit"], [
         ell="Frames: “There are ___ altogether.” “I used ___ because ...”", tier2="Allow pointing and counting with the teacher.",
         watch="Saying 5. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([7, 8, 9]), _E[1], w.night(when="last term"), _E[0]])

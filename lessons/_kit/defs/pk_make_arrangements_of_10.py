@@ -225,3 +225,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “___ here and ___ here. ___ altogether.”", tier2="Allow the child to touch and count real pom-poms.",
         watch="Recounting to a different total. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), w.shape_pick("triangle", ["circle", "square", "triangle"], "triangle", when="last term"), _E[0], _E[1]])

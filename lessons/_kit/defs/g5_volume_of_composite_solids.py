@@ -86,7 +86,7 @@ L = dict(
              a="A: 2 × 3 × 4 = 24 cm³ · B: 5 × 3 × 2 = 30 cm³ · Total: 54 cm³"),
         dict(prompt="Find the volume of the solid.", svg=with_sum(S_w3, "cm³"), work="",
              a="A: 5 × 3 × 2 = 30 cm³ · B: 2 × 3 × 2 = 12 cm³ · Total: 42 cm³"),
-        dict(prompt="The school stage has 2 blocks. Find the total volume.", svg=with_sum(S_w4, "m³"), work="",
+        dict(prompt="The school stage is 2 blocks. Find the total volume.", svg=with_sum(S_w4, "m³"), work="",
              a="A: 6 × 3 × 1 = 18 m³ · B: 3 × 3 × 1 = 9 m³ · Total: 27 m³"),
     ],
     youdo=[
@@ -105,7 +105,7 @@ L = dict(
              svg=sum_col(), work="", a="A: 4 × 3 × 2 = 24 cm³ · B: 5 × 2 × 2 = 20 cm³ · Total: 44 cm³"),
         dict(stars=3, prompt="The whole solid is 5 cm tall. Find the volume.", svg=with_sum(_missing(), "cm³"), work="",
              a="Bottom prism: 4 × 3 × 2 = 24 cm³ · Top prism: height 5 − 2 = 3 cm, 2 × 3 × 3 = 18 cm³ · Total: 42 cm³"),
-        dict(stars=3, prompt="Omar says the volume is 7 × 3 × 5 = 105 cm³. Find the correct volume.", svg=with_sum(S_y8), work="",
+        dict(stars=3, prompt="Omar says the volume is 7 × 3 × 5 = 105 cm³. Omar is wrong. Find the correct volume.", svg=with_sum(S_y8), work="",
              a="78 cm³ (A: 4 × 3 × 5 = 60, B: 3 × 3 × 2 = 18, 60 + 18 = 78). Omar used one big prism 7 cm long and 5 cm tall."),
     ],
     exit=[
