@@ -1,0 +1,240 @@
+"""Kindergarten · The number line to 20.
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 8 teaching slides, worksheet, TA pre-teach, TA worksheet,
+answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: marked number lines in
+1s with write-in boxes under the missing marks (start given, end given, middle given), Ron's number and Tiny's
+start/end mistake. Reading and labeling a marked line only: no estimating, no adding on the line (later steps)."""
+from lessons import SBOX, choices, _gd
+from defs._g2_numberline import nl
+from defs._k_w09 import tfn, fr
+from defs._w07_k import objs, two_groups
+from defs._k_w11 import crow
+from defs.k_number_bonds_to_10 import wshapes
+from defs._yb09 import add_intros, add_tools, labels_only
+
+W = 600
+
+
+def ones(a, b, miss, W=W, fs=28):
+    """a 1s number line a..b; numbers in `miss` get an empty box under their mark."""
+    return nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v not in miss], boxes=miss, W=W, fs=fs)
+
+
+def NL(a, b, hide=(), marks=(), labels="all"):
+    """the number-line tool set up with this problem's line; hidden numbers show '?' until tapped."""
+    return {"k": "numberline", "from": a, "to": b, "step": 1, "labels": labels,
+            "marks": [{"at": v, "show": "?"} for v in hide] + list(marks)}
+
+
+L = dict(
+    id="K_The_number_line_to_20", warm_h=30, check_h=46,
+    tools=["numberline", "numbertrack", "tenframe", "counters"],
+    grade="Kindergarten",
+    title="The number line to 20",
+    ican="I can label a number line to 20.",
+    ccss="K.CC.A.3",
+    wrm="WRM Year 1 · Spring Block 1 · Step 8",
+    warm_domains=["Count", "Shape", "Add", "Count in 10s"],
+    warm=[
+        dict(low=dict(q=f'How many stars?<div class="vis">{objs("star", 8, per=4, s=30)}</div><p class="big">{SBOX}</p>', a="8", slide="How many stars?"),
+             high=dict(q=f'How many stars?<div class="vis">{objs("star", 12, per=6, s=34)}</div><p class="big">{SBOX}</p>', a="12", slide="How many stars?")),
+        dict(low=dict(q=f'Circle the circle.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the circle", slide="Circle the circle."),
+             high=dict(q=f'Circle the triangle.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the triangle", slide="Circle the triangle.")),
+        dict(low=dict(q=f'<b>1 more</b> than 9 is<p class="big">{SBOX}</p>', a="10", slide="1 more than 9 is ___"),
+             high=dict(q=f'<b>1 less</b> than 15 is<p class="big">{SBOX}</p>', a="14", slide="1 less than 15 is ___")),
+        dict(low=dict(q=f'Count in 10s: 10, 20, 30. Circle the next number.{choices([31, 40])}', a="40", slide="10, 20, 30, ___"),
+             high=dict(q=f'Count in 10s: 50, 60, 70. Circle the next number.{choices([80, 71])}', a="80", slide="50, 60, 70, ___")),
+    ],
+    prereq=[
+        dict(q=f'14, 15, ... Circle the next number.{choices([16, 61])}', a="16", slide="14, 15, ___"),
+        dict(q=f'<b>1 less</b> than 13 is<p class="big">{SBOX}</p>', a="12", slide="1 less than 13 is ___"),
+        dict(q=f'Write <b>seventeen</b>.<p class="big">{SBOX}</p>', a="17", slide="Write seventeen."),
+    ],
+    intro=dict(
+        vocab=[("number line", "a line with marks; each mark is one number"), ("first number", "where the line starts"),
+               ("last number", "where the line ends")],
+        svg=nl(0, 20, 20, labels="all", W=760, fs=24),
+        rule="Each mark is one number. Read the start and the end. Count on or count back in 1s.",
+        stem="The first number is ___. The last number is ___.",
+    ),
+    ido=[
+        dict(prompt="Complete the number line.", svg=ones(10, 20, (16, 17, 18, 19, 20)),
+             work=fr("The last number is {B}."), a="16, 17, 18, 19, 20. The last number is 20.",
+             notes="SAY: 'The first number is 10. Each mark is one number.' Point to 15: 'The next mark is 1 more: 16.' "
+                   "Finger on the mark, then write ON the mark. Count on to 20. 'The last number is 20.'"),
+        dict(prompt="Complete the number line. Count back.", svg=ones(10, 20, (10, 11, 12, 13)),
+             work=fr("The first number is {B}."), a="13, 12, 11, 10. The first number is 10.",
+             notes="THINK ALOUD: 'I can see 14 to 20. The marks before 14 are 1 less each time.' Point left and count back: "
+                   "'13, 12, 11, 10.' 'The first number is 10.'"),
+        dict(prompt="Complete the number line. Count on and back.", svg=ones(8, 16, (8, 9, 10, 14, 15, 16)),
+             a="8, 9, 10 · 14, 15, 16",
+             notes="ASK: 'Which numbers can you see?' (11, 12, 13). 'After 13: count on, 14, 15, 16. Before 11: count back, 10, 9, 8.' "
+                   "SAY: 'The first number is 8. The last number is 16.' This line does not start at 0 or 10."),
+    ],
+    wedo=[
+        dict(prompt="Write the missing numbers.", svg=nl(10, 20, 10, labels=[10, 11, 15, 19, 20], boxes=(13, 17), W=W, fs=28),
+             a="13, 17",
+             notes="Partners: A puts a finger on 11 and counts on mark by mark; B writes 13. Then from 15: 16, 17. "
+                   "ASK: 'How did you work it out?' ('I counted on from 11.')"),
+        dict(prompt="Ron's number is after 13. Circle a number Ron could have.", svg=labels_only(nl(10, 20, 10, labels="all", red=[13], W=W, fs=26)),
+             work=choices([9, 12, 16]), a="16 (any number from 14 to 20 is after 13)",
+             notes="ASK: 'Where is 13? After 13 means further along: to the right.' Test each card: 'Is 9 after 13? Is 12?' "
+                   "16 is after 13. SAY: 'Many numbers can be right: 14 to 20.'"),
+        dict(prompt="Complete the number line.", svg=ones(5, 12, (6, 10, 11, 12)),
+             a="6 · 10, 11, 12",
+             notes="ASK: 'What is the first number? 5. Then 1 more: 6.' Count on from 9: 10, 11, 12. 'The last number is 12.'"),
+        dict(prompt="Tiny says the start is 10. Is Tiny right? Circle.", svg=labels_only(nl(9, 19, 10, labels=[12, 13], W=W, fs=28)),
+             work=choices(["Yes", "No"]), a="No. Count back from 12: 11, 10, 9. The start is 9. The end is 19.",
+             notes="ASK: 'Which numbers can you see? 12 and 13.' Count back mark by mark: 11, 10, 9. 'The start is 9, not 10.' "
+                   "Count on from 13 to the end: 19. SAY: 'Read the marks. Do not guess the start.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the number line.", svg=ones(0, 10, (3, 6, 9)), a="3, 6, 9"),
+        dict(stars=1, prompt="Complete the number line.", svg=ones(10, 20, (12, 15, 18)), a="12, 15, 18"),
+        dict(stars=1, prompt="Complete the number line.", svg=ones(10, 20, (17, 18, 19, 20)), a="17, 18, 19, 20"),
+        dict(stars=2, prompt="Complete the number line. Count back.", svg=nl(13, 18, 5, labels=[17, 18], boxes=(13, 14, 15, 16), W=W, fs=28),
+             a="16, 15, 14, 13"),
+        dict(stars=2, prompt="Complete the number line.", svg=nl(10, 16, 6, labels=[12, 13], boxes=(10, 11, 14, 15, 16), W=W, fs=28),
+             a="10, 11 · 14, 15, 16"),
+        dict(stars=2, prompt="Write the number at the arrow.", svg=nl(10, 20, 10, labels=[10, 20], arrows=[(14, None)], W=W, fs=28),
+             a="14"),
+        dict(stars=3, prompt="Write the start and the end.", svg=nl(9, 19, 10, labels=[12, 13], boxes=(9, 19), W=W, fs=28),
+             a="The start is 9. The end is 19."),
+        dict(stars=3, prompt="Count back from 20. Complete the number line.", svg=nl(16, 20, 4, labels=[20], boxes=(16, 17, 18, 19), W=W, fs=28),
+             a="19, 18, 17, 16"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete the number line.", svg=nl(8, 13, 5, labels=[8, 11, 13], boxes=(9, 10, 12), W=W, fs=28),
+             a="9, 10, 12"),
+        dict(wide=True, prompt="Write the 2 numbers before 20.", svg=nl(17, 20, 3, labels=[17, 20], boxes=(18, 19), W=W, fs=28),
+             a="18, 19"),
+    ],
+)
+
+# ---------- Guide D (Y1 Spr B1 Step 8), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 8 · The number line to 20"
+L["guide_url"] = "https://drive.google.com/file/d/1jE4nBYQxdXB6pXlyZ7ns9YgW6L-PiGRf/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number line is split into equal parts and each mark is one number; read the start and end, then label the marks by counting on or back in 1s: “The first number is ___. The last number is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> write the number ON the mark, not in the gap. Read the numbers you can see: a teens line does not always start at 10 or end at 20.</div>
+<h4>Key model</h4><p>A big marked 0 to 20 number line; work in the teens, 10 to 20. Finger on the mark, say the number, then write it.</p>
+<h4>Avoid</h4><p>Estimating on an unmarked line, or adding and subtracting along the line: those are later steps.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), count in 10s (last month).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 14, 15, 16.</li><li>1 less: 1 less than 13 is 12.</li><li>Write teen numbers: seventeen is 17.</li></ul>
+<div class="dnm"><b>Gate:</b> if counting back in 1s is shaky, stay here: several lines are given end first. Run the TA pre-teach (0 to 10 line, sort digit cards), then chant 20 back to 10 along a big line.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = a line with marks; each mark is one number</li><li><b>first number</b> = where the line starts</li><li><b>last number</b> = where the line ends</li></ul>
+<h4>Teacher words</h4><ul><li>“Where does the number line start? Where does it end?”</li><li>“Is it counting on in 1s, or back in 1s?”</li><li>“Which numbers can you already see? Point to them.”</li><li>“Write the number ON the mark, not in the gap.”</li></ul>
+<h4>Routine</h4><p>See it, touch the mark, say the number, write it on the mark. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Name the parts: marks, start, end.</li><li>Read the numbers you can see; check it goes up in 1s.</li><li>Start given: count on to fill the marks.</li><li>End given: count back in 1s.</li><li>Middle given: count both ways.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writes between the marks:</b> “Finger on the mark first, then write.”</li><li><b>Only counts on:</b> “Start at the first number you can see and count back.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to a mark. B says the number and how they know. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Thinks a teens line starts at 10:</b> “What numbers can you see? Count back from those.”</li><li><b>Ron: only one answer:</b> “Any number after 13 works: 14 to 20.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big 0 to 20 line on the wall and small lines on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: read the numbers you can see, then count on in 1s on a 10 to 20 line. Leave the end-given and middle-given lines and Tiny's start and end (★★★) until counting on is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 9, 10, 11, 12, 13: counts on in 1s and writes on the mark.</li><li>18, 19 before 20: counts back from the end.</li></ul>
+<h4>Show call</h4><p>Show a line with only 12 and 13 on it. “Tiny says the start is 10 and the end is 20. What mistake has Tiny made?” (Count the marks: the start is 9 and the end is 19.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More problems are on the Extra Practice sheet.</p>
+<h4>Sentence stems</h4><p>“The first number is ___. The last number is ___.” “It counts on / back in 1s.”</p><h4>Support</h4><p>A big 0 to 20 number line, a bead string and number cards 11 to 20 on the tables.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point first. Help: touch and count each star once; trace each shape with a finger; count on from 5 with fingers; count in 10s with ten rods.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on in 1s: 14, 15, then 16.", say="“14, 15, what comes next?”", ell="Choral count with a finger on each number.",
+        tier2="Count along a number track to 20.", watch="Circling 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
+    _gd(point="1 less is the number before.", say="“What is 1 less than 13?”", ell="Frame: “1 less than 13 is 12.” Point back for less.",
+        tier2="Count back on a number track: 13, then 12.", watch="Writing 14 (1 more). Response: “Less goes back. Count back 1.”",
+        stuck="Gate: if counting back is shaky, run the TA pre-teach and chant 20 back to 10 first."),
+    _gd(point="Write teen numbers: seven-TEEN is 17.", say="“Seven-TEEN: 1 ten and 7. Write it.”", ell="Stretch the ending: seven-TEEN, seven-TY.",
+        tier2="Show 1 ten frame and 7 counters for 17.", watch="Writing 71. Response: “Seventeen is 1 ten and 7: 17.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, first number and last number.",
+                       point="Each mark on a number line is one number. The marks go up in 1s, so we count on or back from a number we know.",
+                       ell="Pre-teach 3 words: number line, first number, last number. Point to each on the big line. Students echo.",
+                       student="“The first number is ___. The last number is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: walk a floor number line, one step for each mark, and say each number.")
+for p, g in zip(L["ido"], [
+    _gd(point="Start given: count on in 1s, one number on each mark.", steps=["Read 10 to 15.", "Put a finger on the next mark: 16.", "Count on to the end.", "Say: “The last number is 20.”"],
+        say="“Finger on the mark, then write.”", student="“The last number is 20.”", ell="Touch and say each mark together.",
+        tier2="Put a counter on each mark as you count.", watch="Writing 16 in the gap between marks. Response: “On the line, not the gap.”"),
+    _gd(point="End given: count back in 1s.", steps=["Read 14 to 20.", "Point to the mark before 14.", "Count back: 13, 12, 11, 10.", "Say: “The first number is 10.”"],
+        say="“Before 14 is 1 less: 13.”", student="“The first number is 10.”", ell="Point left and say “back” as you count.",
+        tier2="Forced choice: “Count on or count back?”", watch="Writing 15 before 14 (counting on). Response: “The marks before 14 are smaller.”"),
+    _gd(point="Middle given: count on and count back.", steps=["Read 11, 12, 13.", "Count on: 14, 15, 16.", "Count back: 10, 9, 8.", "Say the start and the end."],
+        say="“This line starts at 8, not 10.”", student="“The first number is 8. The last number is 16.”", ell="Frame: “The first number is ___.”",
+        tier2="Cover the left side while counting on, then the right side while counting back.",
+        watch="Writing 0 or 10 at the start. Response: “Count back from 11. What do you land on?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Find a hidden number by counting on from one you can see.", steps=["Find 11.", "Count on mark by mark: 12, 13.", "Find 15. Count on: 16, 17."],
+        say="“How did you work it out?”", student="“I counted on from 11.”", ell="Frame: “I counted on from ___.”",
+        tier2="Touch each mark with a counter.", watch="Writing 12 for 13 (skipping a mark). Response: “Touch every mark.”"),
+    _gd(point="After 13 means further along the line: to the right.", steps=["Find 13.", "Point to the right: after 13.", "Test each card: is it after 13?", "Circle 16."],
+        say="“Is 9 after 13? Is 12?”", student="“16 is after 13.”", ell="Teach “after” with a pointing hand moving right.",
+        tier2="Put a counter on 13; slide it right and read the numbers it passes.", watch="Circling 12. Response: “12 is before 13. Look to the right.”"),
+    _gd(point="Count on from the start, and count on from the middle.", steps=["The start is 5. 1 more: 6.", "Read 7, 8, 9.", "Count on: 10, 11, 12."],
+        say="“What comes after 5?”", student="“The last number is 12.”", ell="Choral count along the line.",
+        tier2="Use a number track 5 to 12 beside the line.", watch="Writing 20 after 9. Response: “1 more than 9 is 10.”"),
+    _gd(point="Read the marks; do not guess the start. Count back from 12.", steps=["Read 12 and 13.", "Count back: 11, 10, 9.", "The start is 9.", "Circle No."],
+        say="“Count back to the start. What do you land on?”", student="“Tiny is not right. The start is 9.”", ell="Frame: “The start is ___.”",
+        tier2="Put a finger on 12 and hop back one mark at a time.", watch="Circling Yes (teens start at 10). Response: “Count the marks before 12.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Fill gaps on 0 to 10.", steps=["Point to 0.", "Touch each mark and count.", "Write the number on each box."],
+        tell="“Touch every mark. Do not skip.”", ell="Say the numbers aloud as you point.", tier2="Put a counter on each mark.",
+        watch="Writing 4 at 3. Response: “Touch 0, 1, 2, then 3.”"),
+    _gd(point="Fill gaps on 10 to 20.", steps=["Start at 10.", "Count on to each box.", "Write 12, 15, 18."],
+        tell="“Check: 20 comes at the end.”", ell="Read “twelve” together first.", tier2="Use a bead string from 10.",
+        watch="Writing 21 for 12. Response: “Twelve: 1 ten and 2.”"),
+    _gd(point="Start given: count on to the end.", steps=["Read 10 to 16.", "Count on: 17, 18, 19, 20.", "Say: “The last number is 20.”"],
+        tell="“Count on from 16.”", ell="Frame: “The last number is 20.”", tier2="Cover the boxes you are not doing.",
+        watch="Writing 16 again. Response: “Start after 16.”"),
+    _gd(point="★★ End given: count back.", steps=["Read 17, 18.", "Count back: 16, 15, 14, 13."],
+        tell="“Count back from 17. Each mark is 1 less.”", ell="Point left and say “back”.", tier2="Forced choice: “On or back?”",
+        watch="Writing 18, 19 (counting on). Response: “The boxes come before 17.”"),
+    _gd(point="★★ Middle given: count both ways.", steps=["Read 12, 13.", "Count back: 11, 10.", "Count on: 14, 15, 16."],
+        tell="“Count back on the left. Count on on the right.”", ell="Frame: “The first number is 10.”", tier2="Cover one side at a time.",
+        watch="Writing 0 at the start. Response: “Count back from 12: 11, 10.”"),
+    _gd(point="★★ Read a mark at the arrow by counting on.", steps=["Start at 10.", "Touch each mark: 11, 12, 13.", "Stop at the arrow: 14."],
+        tell="“Touch every mark from 10.”", ell="Frame: “The arrow is at ___.”", tier2="Count the marks with a counter.",
+        watch="Writing 15 or 13. Response: “Count again from 10. Touch each mark.”"),
+    _gd(point="★★★ Find the start and the end from 2 numbers.", steps=["Read 12, 13.", "Count back to the start: 11, 10, 9.", "Count on to the end: 14 ... 19."],
+        tell="“Do not guess 10 and 20. Count the marks.”", ell="Frame: “The start is 9. The end is 19.”", tier2="Write each number lightly on every mark first.",
+        watch="Writing 10 and 20. Response: “Count back from 12. Where do you stop?”", reveals="Reads the marks, not a guess. Skip if overloaded."),
+    _gd(point="★★★ Count back from the end, 20.", steps=["Read 20.", "Count back: 19, 18, 17, 16."],
+        tell="“Each mark is 1 less.”", ell="Chant 20 back to 16 together.", tier2="Use fingers to count back.",
+        watch="Writing 21. Response: “Back means smaller.”", reveals="Counts back in 1s. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Count on in 1s and write on the mark.", reveals="9, 10, 12. Students who write in the gaps need tomorrow's pre-teach.", ell="Read the question aloud.",
+        tier2="Read aloud; let them touch the marks.", watch="Skipping a mark. Note it; do not correct during the exit ticket."),
+    _gd(point="Count back from the end.", reveals="18, 19.", ell="Teach “before” as “to the left” once.",
+        tier2="Read aloud; point to 20 first.", watch="Writing 21, 22. Note it for tomorrow."),
+]): p["guide"] = g
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+add_intros(L,
+    prereq=["In this problem we count on from 14.", "In this problem we find 1 less than 13.", "In this problem we write seventeen."],
+    ido=["In this problem we count on from 10 to 20.", "In this problem we count back from 14.", "In this problem we count on and count back."],
+    wedo=["In this problem we find 2 hidden numbers.", "In this problem we find Ron's number.", "In this problem we count on from 5.",
+          "In this problem we check Tiny's start."],
+    youdo=["In this problem we count on from 0 to 10.", "In this problem we count on from 10 to 20.", "In this problem we count on to 20.",
+           "In this problem we count back from 17.", "In this problem we count on and count back.", "In this problem we read the arrow.",
+           "In this problem we find the start and the end.", "In this problem we count back from 20."],
+    exit=["In this problem we count on from 8.", "In this problem we count back from 20."])
+add_tools(L, "prereq", [[{"k": "numbertrack", "from": 14, "to": 16, "hide": [16], "marker": 14}], [{"k": "numbertrack", "from": 10, "to": 15, "hide": [12]}],
+                        [{"k": "tenframe", "count": 10, "frames": 2, "count2": 7}]])
+add_tools(L, "ido", [[NL(10, 20, [16, 17, 18, 19, 20])], [NL(10, 20, [10, 11, 12, 13])], [NL(8, 16, [8, 9, 10, 14, 15, 16])]])
+add_tools(L, "wedo", [[NL(10, 20, [13, 17])], [NL(10, 20, marks=[13])], [NL(5, 12, [6, 10, 11, 12])], [NL(9, 19, [9, 10, 11, 14, 15, 16, 17, 18, 19])]])
+add_tools(L, "youdo", [[NL(0, 10, [3, 6, 9])], [NL(10, 20, [12, 15, 18])], [NL(10, 20, [17, 18, 19, 20])], [NL(13, 18, [13, 14, 15, 16])],
+                       [NL(10, 16, [10, 11, 14, 15, 16])], [NL(10, 20, [14])], [NL(9, 19, [9, 19])], [NL(16, 20, [16, 17, 18, 19])]])
+add_tools(L, "exit", [[NL(8, 13, [9, 10, 12])], [NL(17, 20, [18, 19])]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'How many stars?<div class="vis">{objs("star", 8, per=4, s=30)}</div><p class="big">{SBOX}</p>', a="8", slide="How many stars?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the circle.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the circle (in the middle)", slide="Circle the circle.", strand="Shape", when="last term", calc=False),
+    dict(q=f'5 and 2 more. Circle how many altogether.{choices([7, 3])}', a="7", slide="5 and 2 more. How many altogether?", strand="Add together", when="last week", calc=False),
+    dict(q=f'30, 40, 50, ... Circle the next ten.{choices([51, 60])}', a="60", slide="Count in 10s: 30, 40, 50, ___", strand="Count in 10s", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will label a number line to 20. Each mark is one number."
