@@ -61,7 +61,7 @@ L = dict(
              a="60 × 4 = 240. 240 ÷ 6 = 40. 2,400 ÷ 4 = 600. (6 × 400 = 2,400, not 240.)"),
         dict(stars=2, prompt="Circle True or False for each one.", wide=True,
              work=tf_rows("6 × 800 = 8 × 600", "72 ÷ 8 = 720 ÷ 8", "4 × 900 = 9 × 400"), a="True. False. True."),
-        dict(stars=2, wide=True, work=True,
+        dict(stars=2, wide=True, work=True, multistep=True,
              prompt="3 machines make toys. Each machine makes 400 toys. The toys are packed into 6 boxes equally. How many toys are in each box?",
              a="3 × 400 = 1,200 toys. 1,200 ÷ 6 = 200 toys in each box."),
         dict(stars=3, prompt="Teddy finds 9 × 700. Annie finds 7 × 900. Who gets the greater answer? Explain.",
