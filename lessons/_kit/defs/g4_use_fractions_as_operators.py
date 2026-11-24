@@ -187,3 +187,8 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 big_boxes(L)
 finish(L)
+
+# warm-up slide text and answers go to the player as raw text: fractions in words, never a slash (Tim, 24 Nov)
+from defs._yb24 import fwords as _fw
+for _w in L["warm4"]:
+    _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])

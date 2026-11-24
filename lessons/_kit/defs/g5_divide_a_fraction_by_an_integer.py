@@ -200,3 +200,8 @@ L["wedo"].pop(3)  # the ribbon story is the same move as Ali's pizza (You Do) an
 L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]   # the 2-step juice problem keeps its grid on the sheet
 big_boxes(L)
 finish(L)
+
+# warm-up slide text and answers go to the player as raw text: fractions in words, never a slash (Tim, 24 Nov)
+from defs._yb24 import fwords as _fw
+for _w in L["warm4"]:
+    _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
