@@ -23,7 +23,7 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 3 · Step 2",
     warm_domains=["More/less", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'Draw <b>1 more</b> counter. How many now?<div class="vis">{tfn(8, cell=26, write=True)}</div><p class="big">{SBOX}</p>', a="9", slide="Draw 1 more counter. How many now?"),
+        dict(low=dict(q=f'Here are 8 counters. Add <b>1 more</b>. How many now?<div class="vis">{tfn(8, cell=26)}</div><p class="big">{SBOX}</p>', a="9", slide="Here are 8 counters. Add 1 more. How many now?"),
              high=dict(q=f'There are 17 cubes. Add <b>1 more</b> cube. How many now?<p class="big">{SBOX}</p>', a="18", slide="There are 17 cubes. Add 1 more cube. How many now?")),
         dict(low=dict(q=f'Which is <b>less</b>, 10 or 7? Circle it.{choices([10, 7])}', a="7", slide="Which is less, 10 or 7? Circle it."),
              high=dict(q=f'Which number is the <b>smallest</b>? Circle it.{choices([9, 5, 7])}', a="5", slide="Which number is the smallest? Circle it: 9, 5 or 7.")),
