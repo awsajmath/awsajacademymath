@@ -51,7 +51,7 @@ if __name__ == '__main__':
         try:
             if f['n'].lower().endswith('.pptx'):          # teaching slides: convert to PDF with LibreOffice
                 px = os.path.join(out, k + '.pptx'); download(f['id'], px)
-                subprocess.run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', out, px], capture_output=True, timeout=300)
+                subprocess.run(['soffice', f'-env:UserInstallation=file:///tmp/lo_profile_{os.getpid()}', '--headless', '--convert-to', 'pdf', '--outdir', out, px], capture_output=True, timeout=300)   # own profile: parallel runs do not clash
             else:
                 download(f['id'], p)
         except Exception as e:
