@@ -185,3 +185,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - yb40 (for Tim): Ordinal numbers labelled K.CC.B.4 (readiness) (no site code): confirm. K 'groups of tens' uses '___ tens and ___ ones'.
 - K page cap result (for Tim): K sheets now hold 2 I Do, 3-4 We Do, 4-6 You Do; some K problems ask for one sentence and students say the swapped fact aloud; pictures on pages 2-3 print smaller (part-whole ~26 mm); Systematic bonds ladder boxes ~12-15 mm (under the 20 mm K size). Alternative: allow K 5 pages. G3 Two-step now has 1 I Do.
 - yb39 (for Tim): G2 support lessons use site codes 3.NF.A.1 + 3.OA.A.2/A.3; G4 Thousandths built from Guide D (slides did not convert).
+- yb47 (for Tim): CCSS labels added for support lessons with no site code: Draw polygons 2.G.A.1; Use scales 2.MD.B.6; mass/capacity 2.MD.B.6 + 3.MD.A.2; equivalent mass/capacity 2.NBT.B.7 + 3.MD.A.2 (confirm). G3 rectilinear shapes not to scale (all lengths labeled).

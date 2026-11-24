@@ -5,6 +5,7 @@ Kindergarten support-block lesson. Qatari money only (Tim, 24 Nov): plain gray r
 "one QR 10 note = two QR 5 notes = ten QR 1 notes" (Qatar has a QR 1 note, not a coin). No adding to a total, no change.
 Year build yb23 (24 Nov)."""
 import svg
+from defs._k_w09 import trk
 from defs._yb23 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, TF, wq, Wm, calc, nc, W,
                         notes, note_sets, slots, labeled, towers, nl20, group, F, INK)
 from lessons import _note
@@ -45,7 +46,7 @@ L = dict(
     wrm="WRM Year 1 · Summer Block 5 · Step 3",
     prereq=[
         dict(q=wq("Circle the <b>greater</b> number.") + choices([5, 10]), a="10", slide="Circle the greater number: 5 or 10."),
-        dict(q=wq("Count in 5s.", None, "5, 10, 15, {B}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
+        dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
         dict(q=wq("Circle the <b>smaller</b> number.") + choices([50, 10]), a="10", slide="Circle the smaller number: 50 or 10."),
     ],
     intro=dict(

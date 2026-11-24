@@ -6,13 +6,13 @@ side is shown (missing lengths are the next step). Simplified for Grade 3 (SPED 
 problem with its own working grid, 4-option multiple choice, "circle all that apply", True / False, "Explain".
 Year build yb48."""
 from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, rect, gridshape, poly,
-                        lettered_row, regpoly)
+                        lettered_row, regpoly, raw_row)
 
 G = lambda c, r: {"k": "grid", "cols": c, "rows": r}
 
 L_A = [(0, 0), (3, 0), (3, 2), (5, 2), (5, 4), (0, 4)]                 # 3, 2, 2, 2, 5, 4 = 18
 L_B = [(0, 0), (6, 0), (6, 2), (3, 2), (3, 5), (0, 5)]                 # 6, 2, 3, 3, 3, 5 = 22
-U_C = [(0, 0), (2, 0), (2, 3), (6, 3), (6, 0), (8, 0), (8, 5), (0, 5)]  # 2, 3, 4, 3, 2, 5, 8, 5 = 32
+U_C = [(0, 0), (7, 0), (7, 2), (5, 2), (5, 5), (2, 5), (2, 2), (0, 2)]  # 7, 2, 2, 3, 3, 3, 2, 2 = 24 (a T shape)
 S_D = [(0, 0), (2, 0), (2, 2), (4, 2), (4, 4), (0, 4)]                 # 2, 2, 2, 2, 4, 4 = 16
 L_E = [(0, 0), (8, 0), (8, 3), (5, 3), (5, 6), (0, 6)]                 # 8, 3, 3, 3, 5, 6 = 28
 L_F = [(0, 0), (4, 0), (4, 2), (2, 2), (2, 5), (0, 5)]                 # 4, 2, 2, 3, 2, 5 = 18
@@ -23,7 +23,7 @@ L_J = [(0, 0), (7, 0), (7, 4), (4, 4), (4, 6), (0, 6)]                 # 7, 4, 3
 L_K = [(0, 0), (4, 0), (4, 2), (2, 2), (2, 4), (0, 4)]                 # 4, 2, 2, 2, 2, 4 = 16
 L_X = [(0, 0), (7, 0), (7, 3), (4, 3), (4, 5), (0, 5)]                 # 7, 3, 3, 2, 4, 5 = 24
 
-lab = lambda pts, unit="cm", sc=60: poly(pts, "auto", unit, sc, 30, right=True)
+lab = lambda pts, unit="cm", sc=60: poly(pts, "auto", unit, sc, 42, right=True)
 plain = lambda pts, sc=50: poly(pts, None, "cm", sc, 30, right=True)
 
 
@@ -33,7 +33,7 @@ def which_shapes():
 
 
 def two_shapes():
-    return lettered_row([lab(L_K, sc=55), lab([(0, 0), (5, 0), (5, 2), (0, 2)], sc=55)], h=170)
+    return raw_row([lab(L_K, sc=45), lab([(0, 0), (5, 0), (5, 2), (0, 2)], sc=45)])
 
 
 WARM4 = [
@@ -71,8 +71,8 @@ L = dict(
         dict(prompt="Find the perimeter.", svg=lab(L_B), work=fr("6 + 2 + 3 + 3 + 3 + 5 = {B} cm"), a="22 cm",
              notes="6 sides, so 6 numbers in the sum. Tick each side as you add it."),
         dict(prompt="Find the perimeter. Tick each side as you add it.", svg=lab(U_C, sc=50),
-             work=frs("The shape has {B} sides.", "The perimeter is {B} cm."), a="8 sides; 32 cm",
-             notes="8 sides: 2 + 3 + 4 + 3 + 2 + 5 + 8 + 5 = 32 cm. Count the numbers in your sum: 8."),
+             work=frs("The shape has {B} sides.", "The perimeter is {B} cm."), a="8 sides; 24 cm",
+             notes="8 sides: 7 + 2 + 2 + 3 + 3 + 3 + 2 + 2 = 24 cm. Count the numbers in your sum: 8."),
     ],
     wedo=[
         dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S_D, 46), work=fr("The perimeter is {B} cm."), a="16 cm"),
@@ -89,10 +89,10 @@ L = dict(
         dict(stars=2, prompt="Circle all the rectilinear shapes.", svg=which_shapes(), work=choices(["A", "B", "C", "D"]), a="A and B"),
         dict(stars=2, prompt="A rug has 6 sides. The sides are 4 m, 2 m, 2 m, 3 m, 2 m and 5 m. Find the perimeter.",
              work=fr("The perimeter is {B} m."), a="18 m", multistep=True),
-        dict(stars=3, prompt="Tiny says: “The perimeter is 27 cm.” Explain Tiny's mistake.", svg=lab(U_C, sc=50),
-             work=frs("Tiny missed a side of {B} cm.", "The perimeter is {B} cm."), a="Tiny missed a 5 cm side; 32 cm", multistep=True),
+        dict(stars=3, prompt="Tiny says: “The perimeter is 21 cm.” Explain Tiny's mistake.", svg=lab(U_C, sc=50),
+             work=frs("Tiny missed a side of {B} cm.", "The perimeter is {B} cm."), a="Tiny missed a 3 cm side; 24 cm", multistep=False),
         dict(stars=3, prompt="Which shape has the greater perimeter? Circle A or B.", svg=two_shapes(),
-             work=frs("A: {B} cm", "B: {B} cm") + choices(["A", "B"]), a="A: 16 cm, B: 14 cm. A is greater.", multistep=True),
+             work=frs("A: {B} cm", "B: {B} cm") + choices(["A", "B"]), a="A: 16 cm, B: 14 cm. A is greater.", multistep=False),
     ],
     exit=[
         dict(wide=True, prompt="Find the perimeter.", svg=lab(L_X), work=frs("The shape has {B} sides.", "The perimeter is {B} cm."),
@@ -129,7 +129,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: count the sides, tick and add. Leave the Explain and compare items until it is secure.",
     exits=["6 sides; 24 cm.", "False: the shape has 6 sides."],
-    show="Show the U shape. “How many sides? How many numbers must be in the sum? Why?” (8.)",
+    show="Show the T shape. “How many sides? How many numbers must be in the sum? Why?” (8.)",
     stems="“The shape has ___ sides, so I add ___ lengths.” “The perimeter is ___ cm.” “Tiny missed a side of ___ cm.”",
     support="Grid paper, colored pencils to tick sides, shapes cut from card.",
 )
@@ -157,7 +157,7 @@ attach(L, {
         N("In this problem every side is labeled.", "6 sides means 6 numbers: 6 + 2 + 3 + 3 + 3 + 5 = 22 cm.",
           ["Count the sides: 6.", "Tick each side as you add.", "Write 22 cm."], "Frame: “I add 6 lengths.”",
           "Cover the sides already added with sticky notes.", "Adding 5 numbers. Response: “6 sides, 6 numbers.”", tools=[G(7, 6)]),
-        N("In this problem the shape has 8 sides.", "8 sides means 8 numbers in the sum; 32 cm.",
+        N("In this problem the shape has 8 sides.", "8 sides means 8 numbers in the sum; 24 cm.",
           ["Count the sides: 8.", "Add each side once.", "Count the numbers: 8."], "Frame: “The shape has 8 sides, so I add 8 lengths.”",
           "Color each side after it is added.", "Missing an inside side. Response: “Count the numbers in your sum.”",
           student="“My sum has 8 numbers. That matches.”", tools=[G(7, 6)]),
@@ -180,8 +180,8 @@ attach(L, {
         N("In this problem we add 6 sides.", "5 + 2 + 3 + 2 + 2 + 4 = 18 cm.", ["Count the sides: 6.", "Add: 18 cm."],
           "Frame: “I add 6 lengths.”", "Tick each side.", "Writing 14. Response: “How many numbers?”",
           tell="“Tick each side.”", tools=[G(6, 5)]),
-        N("In this problem we count sides.", "The U shape has 8 sides.", ["Start at a corner.", "Count: 8."],
-          "Frame: “The shape has 8 sides.”", "Put a counter on each side.", "Writing 6. Response: “Count inside the U too.”",
+        N("In this problem we count sides.", "The T shape has 8 sides.", ["Start at a corner.", "Count: 8."],
+          "Frame: “The shape has 8 sides.”", "Put a counter on each side.", "Writing 6. Response: “Count the short sides too.”",
           tell="“Touch every side.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}]),
         N("In this problem the unit is meters.", "7 + 4 + 3 + 2 + 4 + 6 = 26 m.", ["Count the sides: 6.", "Add: 26 m."],
           "Frame: “The perimeter is 26 m.”", "Tick each side.", "Writing cm. Response: “Check the unit.”",
@@ -193,9 +193,9 @@ attach(L, {
         N("In this problem a rug has 6 sides.", "Add the 6 lengths: 4 + 2 + 2 + 3 + 2 + 5 = 18 m.", ["Write the 6 numbers.", "Add: 18 m."],
           "Pre-teach “rug”. Frame: “The perimeter is ___ m.”", "Give a picture of an L shape to label.", "Adding 5 numbers. Response: “6 sides, 6 numbers.”",
           tell="“Use the grid to add.”"),
-        N("In this problem we find Tiny's mistake.", "The real perimeter is 32 cm; 32 − 27 = 5, so Tiny missed a 5 cm side.",
-          ["Find the perimeter: 32 cm.", "32 − 27 = 5.", "Tiny missed 5 cm."], "Frame: “Tiny missed a side of ___ cm.”",
-          "Tick each side as you add.", "Writing 27. Response: “Find the real perimeter first.”",
+        N("In this problem we find Tiny's mistake.", "The real perimeter is 24 cm; 24 − 21 = 3, so Tiny missed a 3 cm side.",
+          ["Find the perimeter: 24 cm.", "24 − 21 = 3.", "Tiny missed 3 cm."], "Frame: “Tiny missed a side of ___ cm.”",
+          "Tick each side as you add.", "Writing 21. Response: “Find the real perimeter first.”",
           tell="“Find the perimeter first. Then compare.”", reveals="Reasons about a missed side. Skip if overloaded.", tools=[G(7, 6)]),
         N("In this problem we compare 2 perimeters.", "A: 4 + 2 + 2 + 2 + 2 + 4 = 16. B: 2 × (5 + 2) = 14. A is greater.",
           ["Find A: 16 cm.", "Find B: 14 cm.", "Circle A."], "Frame: “A is greater because 16 > 14.”",

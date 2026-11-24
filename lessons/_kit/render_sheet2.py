@@ -1001,6 +1001,9 @@ def _box_em(nd):
     return max(1.1, .56 * nd + .5)
 
 
+UNIT_WORDS = re.compile(r'\b(?:ones?|tens?|hundreds?|thousands?|minutes?|hours?|seconds?|days?|weeks?|cm|mm|km|kg|ml|dirhams?|riyals?|wholes?|halves|thirds?|quarters?|fifths?|sixths?|eighths?|tenths?|groups?|rows?|degrees?)\b', re.I)
+
+
 def _answers(cell, grade, avail, wr=.72, floor=False):
     """Size every answer line in a cell for avail mm of width. Returns (html, fits). fits is False when a line, kept
     whole, needs more room than 3/4 of its size allows (the caller then gives the problem the whole width)."""
@@ -1066,7 +1069,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = (bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
-                  and not re.search(r'[A-Za-z]{3,}', re.sub(r'^\s*[A-Z][a-z]+:', '', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner)))))   # a bare number sentence (units like cm, kg, and a "Mo:" label allowed)
+                  and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', re.sub(r'^\s*[A-Z][a-z]+:', '', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner))))))   # a bare number sentence (units, place-value words and a "Mo:" label allowed)
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
         wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)

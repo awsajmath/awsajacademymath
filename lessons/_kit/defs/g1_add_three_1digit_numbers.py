@@ -62,7 +62,7 @@ L = dict(
     wedo=[
         dict(prompt="Make 10 first.", work=frs("7 + 6 + 3 = {S}"), calc=False, a="16 (7 + 3 = 10, 10 + 6 = 16)",
              notes="Which 2 make 10? 7 and 3. Then 10 + 6 = 16."),
-        dict(prompt="Find the total.", svg=dots3(4, 8, 2), work=fr(S3), a="4 + 8 + 2 = 14",
+        dict(prompt="Find the total.", wide=True, svg=dots3(4, 8, 2), work=fr(S3), a="4 + 8 + 2 = 14",
              notes="8 red and 2 yellow make 10. 10 + 4 = 14."),
         dict(prompt="Sara has 3 pens, 5 pencils and 7 crayons. How many does Sara have in all?", multistep=True,
              work=fr("{S} in all"), a="3 + 5 + 7 = 15 (3 + 7 = 10, 10 + 5 = 15)",

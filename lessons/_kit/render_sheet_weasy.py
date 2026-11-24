@@ -398,8 +398,7 @@ def _final_html(M, pages, level, t, heights, sizes=None):
             if k not in sizes: return m.group(0)
             w, h, alone = sizes[k]
             st = f'max-height:none !important;max-width:none !important;width:{w:.3f}px;height:{h:.3f}px;'
-            if alone is not None:                     # one picture: centred in its box (explicit margin; flex auto margins are not reliable here)
-                st += f'margin-left:{max(0, alone):.2f}px !important;margin-right:0 !important;align-self:flex-start;'
+            if alone is not None: st += 'margin-left:auto !important;margin-right:auto !important;'   # one picture: centred in its box
             tag = m.group(0)
             if re.search(r'\sstyle="', tag): return re.sub(r'\sstyle="', f' style="{st}', tag, count=1)
             return tag.replace(f'data-wp="{k}"', f'data-wp="{k}" style="{st}"', 1)

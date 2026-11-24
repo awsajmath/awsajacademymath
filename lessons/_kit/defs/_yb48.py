@@ -55,7 +55,7 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
     bx = [p[0] for p in P]
     by = [p[1] for p in P]
     labs = []
-    order = sorted(range(n), key=lambda i: abs(P[(i + 1) % n][1] - P[i][1]) < 1e-9)   # vertical sides first
+    order = sorted(range(n), key=lambda i: abs(P[(i + 1) % n][1] - P[i][1]) >= 1e-9)   # horizontal sides first
     for i in order:
         if labels is None: break
         lab = labels if labels == "auto" else labels[i]
@@ -69,17 +69,27 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
         dx, dy = x2 - x1, y2 - y1
         d = math.hypot(dx, dy) or 1
         nx, ny = dy / d * sgn, -dx / d * sgn        # outward normal
+        ux, uy = dx / d, dy / d
         hw = len(str(lab)) * fs * 0.29            # half the text width
         off = fs * 0.75 + abs(nx) * hw
         lx, ly = (x1 + x2) / 2 + nx * off, (y1 + y2) / 2 + ny * off
         ux, uy = dx / d, dy / d
-        for _ in range(12):                      # slide along the side until it clears the labels already placed
-            hit = [(ox, oy, ow) for ox, oy, ow in [(a[0], a[1], a[3]) for a in labs]
-                   if abs(ox - lx) < ow + hw + 6 and abs(oy - ly) < fs * 1.05]
-            if not hit: break
-            ox, oy, _w = hit[0]
-            sdir = 1 if (lx - ox) * ux + (ly - oy) * uy >= 0 else -1
-            lx, ly = lx + ux * sdir * fs * 0.5, ly + uy * sdir * fs * 0.5
+        def clear(x, y):
+            return not any(abs(a[0] - x) < a[3] + hw + 6 and abs(a[1] - y) < fs * 1.1 for a in labs)
+        if not clear(lx, ly):
+            mx0, my0 = (x1 + x2) / 2, (y1 + y2) / 2
+            cands = []
+            for k in range(1, 10):
+                st = k * fs * 0.4
+                for sd in (1, -1):
+                    cx_, cy_ = lx + ux * sd * st, ly + uy * sd * st
+                    t = (cx_ - mx0) * ux + (cy_ - my0) * uy           # stay beside the side
+                    if abs(t) <= d / 2: cands.append((cx_, cy_))
+                cands.append((lx + nx * st, ly + ny * st))
+            for cx_, cy_ in cands:
+                if clear(cx_, cy_):
+                    lx, ly = cx_, cy_
+                    break
         labs.append((lx, ly, str(lab), hw))
         bx += [lx - hw - 4, lx + hw + 4]
         by += [ly - fs * 0.6, ly + fs * 0.6]
@@ -144,7 +154,7 @@ def gridshape(pts, scale=44, fill=FILL):
 
 
 # ---------------------------------------------------------------- regular polygons
-def regpoly(n, side=None, unit="cm", R=118, fs=32, ticks=True, fill=FILL, labels=None, irregular=None):
+def regpoly(n, side=None, unit="cm", R=100, fs=40, ticks=True, fill=FILL, labels=None, irregular=None):
     """a regular polygon with n sides, flat bottom; `side` labels the bottom side; ticks marks every side as equal.
     irregular: list of n radii factors to draw a NOT regular polygon (non-example)."""
     pts = []
@@ -195,19 +205,25 @@ def angle(deg, rot=0, R=150, mark=True, arc=True, label=None, fs=34, dot=True, c
     return svgw(Wd, Hd, b)
 
 
-def angles_row(specs, R=110, gap=30, fs=40, letters=True, h=None):
-    """several angles side by side, a big letter under each. specs: [(deg, rot), ...] or degrees."""
+def angles_row(specs, R=110, gap=30, fs=40, letters=True, h=None, cols=None):
+    """several angles in a grid (2 per row when there are 3 or more), a big letter under each.
+    specs: [(deg, rot), ...] or degrees."""
     pics = [angle(*(s if isinstance(s, tuple) else (s, 0)), R=R) for s in specs]
-    sizes = [_wh(p) for p in pics]
-    H = h or max(hh for _, hh in sizes)
-    x, b = 0, ""
-    for i, (p, (w_, h_)) in enumerate(zip(pics, sizes)):
-        inner, _ = place(p, x, (H - h_) / 2)
+    cols = cols or (2 if len(pics) >= 3 else len(pics))
+    cw = max(_wh(p)[0] for p in pics)
+    ch = h or max(_wh(p)[1] for p in pics)
+    rowh = ch + (fs * 1.5 if letters else 0) + 16
+    b = ""
+    for i, p in enumerate(pics):
+        w_, h_ = _wh(p)
+        x0 = (i % cols) * (cw + gap)
+        y0 = (i // cols) * rowh
+        inner, _ = place(p, x0 + (cw - w_) / 2, y0 + (ch - h_) / 2)
         b += inner
         if letters:
-            b += _lab(x + w_ / 2, H + fs * 0.8, "ABCDEFG"[i], fs)
-        x += w_ + gap
-    return svgw(x - gap, H + (fs * 1.5 if letters else 0), b)
+            b += _lab(x0 + cw / 2, y0 + ch + fs * 0.75, "ABCDEFG"[i], fs)
+    rows = (len(pics) + cols - 1) // cols
+    return svgw(cols * (cw + gap) - gap, rows * rowh - 16, b)
 
 
 def _wh(s):
@@ -216,7 +232,7 @@ def _wh(s):
     return float(m.group(1)), float(m.group(2))
 
 
-def draw_space(w=300, h=170, dots=True, cell=34):
+def draw_space(w=340, h=230, dots=True, cell=34):
     """dot paper to draw angles on (students write into it)."""
     b = ""
     if dots:
@@ -463,3 +479,16 @@ def raw_row(pics, gap=40, fs=40, letters=True):
         if letters: b += _lab(x + w_ / 2, H + fs * 0.9, "ABCDEFG"[i], fs)
         x += w_ + gap
     return svgw(x - gap, H + (fs * 1.6 if letters else 0), b)
+
+
+def quarters_circle(R=90, shade=4):
+    """a circle split into 4 equal quarters, `shade` of them shaded."""
+    c = R + 8
+    b = ""
+    for i in range(4):
+        a0, a1 = math.radians(90 - 90 * i), math.radians(-90 * i)
+        x0, y0 = c + R * math.cos(a0), c - R * math.sin(a0)
+        x1, y1 = c + R * math.cos(a1), c - R * math.sin(a1)
+        f = BLUE_L if i < shade else "white"
+        b += f'<path d="M{c},{c} L{x0:.1f},{y0:.1f} A{R},{R} 0 0 1 {x1:.1f},{y1:.1f} Z" fill="{f}" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+    return svgw(2 * c, 2 * c, b)

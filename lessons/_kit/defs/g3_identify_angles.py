@@ -37,7 +37,7 @@ L = dict(
     intro=dict(
         vocab=[("right angle", "a quarter turn"), ("acute angle", "less than a right angle"),
                ("obtuse angle", "greater than a right angle, less than a half turn")],
-        svg=angles_row([(40, 0), (90, 0), (130, 0)], R=120),
+        svg=angles_row([(40, 0), (90, 0), (130, 0)], R=120, cols=3),
         rule="Compare with a right angle. Less is acute. Greater is obtuse.",
         stem="This angle is ___ than a right angle, so it is ___.",
     ),
@@ -73,7 +73,7 @@ L = dict(
              a="False. B is acute: the size of the turn matters, not the length of the lines."),
     ],
     exit=[
-        dict(wide=True, prompt="Write acute, right or obtuse for each angle.", svg=angles_row([(40, 0), (90, 0), (130, 0)], R=110),
+        dict(wide=True, prompt="Write acute, right or obtuse for each angle.", svg=angles_row([(40, 0), (90, 0), (130, 0)], R=110, cols=3),
              work=frs("A: {B}", "B: {B}", "C: {B}"), a="A acute, B right, C obtuse"),
         dict(wide=True, prompt="Circle True or False. An acute angle is a greater turn than a right angle.", work=TF,
              a="False. An acute angle is less than a quarter turn."),

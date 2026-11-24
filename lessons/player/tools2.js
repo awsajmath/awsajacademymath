@@ -1163,6 +1163,8 @@
     triangle: c => `<path d="M50 10 L90 84 L10 84 Z" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`,
     heart: c => `<path d="M50 86 C20 64 8 46 14 30 C20 14 42 12 50 30 C58 12 80 14 86 30 C92 46 80 64 50 86 Z" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`,
   };
+  // pictures drawn side-on, facing right (car) or left (fish): turned so that they face up, the way the character faces
+  const SIDE_ON = { car: -90, fish: 90 };
   const SHAPE_COL = { circle: 'blue', square: 'red', triangle: 'green', heart: 'pink' };
   const PIC = k => { k = String(k == null ? '' : k).toLowerCase(); return SHAPE_ICON[k] ? (c => SHAPE_ICON[k](colOf(c || SHAPE_COL[k]))) : ICON[k] ? (c => ICON[k](colOf(c || KIND_COL[k]))) : null; };
   function charSVG(kind, s, col) {
@@ -1185,7 +1187,7 @@
     // a shape: no pointer (it does not face a way); a picture (teddy, car, ...) with a red pointer above its head showing which way it faces
     if (SHAPE_ICON[kind]) return `<g transform="scale(${k}) translate(-46 -46) scale(.92)">${PIC(kind)(col)}</g>`;
     return `<g transform="scale(${k})"><path d="M-20 -54 L0 -82 L20 -54 Z" fill="#e5484d" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
-      `<g transform="translate(-46 -46) scale(.92)">${ICON[kind](colOf(col || KIND_COL[kind] || 'brown'))}</g></g>`;
+      `<g transform="${SIDE_ON[kind] ? `rotate(${SIDE_ON[kind]}) ` : ''}translate(-46 -46) scale(.92)">${ICON[kind](colOf(col || KIND_COL[kind] || 'brown'))}</g></g>`;
   }
   const TURN_NAME = ['no turn', 'quarter turn', 'half turn', 'three-quarter turn', 'full turn'];
   const turnName = q => q <= 4 ? TURN_NAME[q] : q % 4 === 0 ? (q / 4) + ' full turns' : q + ' quarter turns';
@@ -1384,11 +1386,13 @@
         for (let i = 0; i < C; i++) for (let j = 0; j < Rr; j++) g += `<rect x="${bx + i * cellS}" y="${by + j * cellS}" width="${cellS}" height="${cellS}" fill="${(i + j) % 2 ? '#eef6e8' : '#f7fbf3'}" stroke="#8fae7e" stroke-width="2"/>`;
         g += `<rect x="${bx}" y="${by}" width="${gw}" height="${gh}" fill="none" stroke="${INK}" stroke-width="4"/>`;
       }
-      // start marker
+      // start marker (none on a picture grid with no character)
       const [sx, sy] = at(st._s[0], st._s[1]), q = cellS * 0.46;
+      if (!noChar()) {
       g += coords() ? `<circle cx="${sx}" cy="${sy}" r="${q * 0.7}" fill="none" stroke="${GREEN}" stroke-width="4" stroke-dasharray="7 5"/>`
         : `<rect x="${sx - q}" y="${sy - q}" width="${q * 2}" height="${q * 2}" rx="8" fill="#c8f0d2" stroke="${GREEN}" stroke-width="3"/>`;
       g += (coords() ? T(sx + 8, sy - q * 0.95, 'Start', clamp(cellS * 0.26, 14, 18), GREEN, 'start') : T(sx, sy + q - 12, 'Start', clamp(cellS * 0.2, 12, 18), GREEN));
+      }
       pts.obst.forEach(o => { if (!inside(o[0], o[1])) return; const [ox, oy] = at(o[0], o[1]), r = cellS * 0.42; g += `<g><rect x="${ox - r}" y="${oy - r}" width="${2 * r}" height="${2 * r}" rx="8" fill="#8d8d8d" stroke="${INK}" stroke-width="3"/><path d="M${ox - r} ${oy} h${2 * r} M${ox} ${oy - r} v${r} M${ox - r / 2} ${oy} v${r} M${ox + r / 2} ${oy} v${r}" stroke="#5c5c5c" stroke-width="3"/></g>`; });
       pts.items.forEach(it => { g += itemSVG(it, true); });
       if (showPts) pts.hidden.forEach(it => { g += itemSVG(it, true); });
@@ -1515,7 +1519,12 @@
       pad.innerHTML = '';
       const B = (l, fn, cls) => { const x2 = btn(pad, l, () => { if (!busy) fn(); }); x2.className = cls; return x2; };
       if (mode === 'turns') {
-        B('↰ Turn left', () => move('L'), 'tl'); B('⬆ Forwards', () => move('f'), 'fw'); B('↱ Turn right', () => move('R'), 'tr'); B('⬇ Backwards', () => move('b'), 'bw');
+        // a track (one row or one column): no turns, only forwards and backwards
+        const track = Rr === 1 || C === 1;
+        if (!track) B('↰ Turn left', () => move('L'), 'tl');
+        B('⬆ Forwards', () => move('f'), 'fw');
+        if (!track) B('↱ Turn right', () => move('R'), 'tr');
+        B('⬇ Backwards', () => move('b'), 'bw');
       } else {
         B('↑ Up', () => move('up'), 'up'); B('← Left', () => move('left'), 'lf'); B('→ Right', () => move('right'), 'rt'); B('↓ Down', () => move('down'), 'dn');
       }

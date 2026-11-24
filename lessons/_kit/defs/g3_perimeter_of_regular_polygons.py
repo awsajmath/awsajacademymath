@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="A regular pentagon has a perimeter of 35 cm. Find the length of 1 side.", svg=regpoly(5, "?"),
              work=fr("35 ÷ 5 = {B} cm"), a="7 cm"),
         dict(stars=3, prompt="A square has a perimeter of 24 cm. A regular triangle has a perimeter of 24 cm. Find 1 side of each.",
-             work=frs("Square: 24 ÷ 4 = {B} cm", "Triangle: 24 ÷ 3 = {B} cm"), a="6 cm; 8 cm", multistep=True),
+             work=frs("Square: 24 ÷ 4 = {B} cm", "Triangle: 24 ÷ 3 = {B} cm"), a="6 cm; 8 cm", multistep=False),
         dict(stars=3, prompt="Tiny says: “A regular octagon with 2 cm sides has a greater perimeter than a square with 5 cm sides.” Explain why Tiny is wrong.",
              work=frs("Octagon: {B} cm", "Square: {B} cm"), a="Octagon 16 cm, square 20 cm. The square is greater.", multistep=True),
     ],

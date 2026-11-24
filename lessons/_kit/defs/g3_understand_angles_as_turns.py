@@ -6,12 +6,23 @@ clock. US word: counterclockwise (WRM: anticlockwise). Simplified for Grade 3 (S
 4-option multiple choice, "circle all that apply", True / False, "Explain", a 2-step turn problem with its own working
 grid. Year build yb48."""
 from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, W, calc, mc, rect, turn, arrow,
-                        compass4, clock_turn, angles_row, turns_row)
+                        compass4, clock_turn, angles_row, turns_row, quarters_circle)
 
 TU = lambda start="up": {"k": "turns", "start": start}
 SIZE = pick("quarter", "half", "three-quarter", "full")
 DIRN = pick("clockwise", "counterclockwise")
-DESC = fr(SIZE) + fr(DIRN)
+SIZES = ["quarter", "half", "three-quarter"]
+
+
+def TM(size, cw):
+    """4 lettered choices for a turn: the answer, the same size the other way, and 2 other sizes (fixed order)."""
+    d = "clockwise" if cw else "counterclockwise"
+    o = "counterclockwise" if cw else "clockwise"
+    others = [x for x in SIZES if x != size]
+    opts = sorted({f"{size} turn {d}", f"{size} turn {o}", f"{others[0]} turn {d}", f"{others[1]} turn {o}"},
+                  key=lambda t: (SIZES.index(t.split(" turn")[0]), t))
+    ans = f"{size} turn {d}"
+    return mc(opts), f"{'abcd'[opts.index(ans)]}) {ans}"
 TURNS = ["quarter turn", "half turn", "three-quarter turn", "full turn"]
 
 WARM4 = [
@@ -34,7 +45,7 @@ L = dict(
         dict(q=wq("Write the way the arrow points.", arrow("right", 120)) + big("{B}"), a="right", slide="up, down, left or right?"),
         dict(q=wq("Circle the right angle.", angles_row([(50, 10), (90, 0), (140, 0)], R=100)) + fr(pick("A", "B", "C")), a="B",
              slide="Which angle is a right angle?"),
-        dict(q=wq("How many quarters make 1 whole?", turns_row([1], R=70)) + big("{B} quarters"), a="4", slide="___ quarters make 1 whole."),
+        dict(q=wq("How many quarters make 1 whole?", quarters_circle()) + big("{B} quarters"), a="4", slide="___ quarters make 1 whole."),
     ],
     intro=dict(
         vocab=[("quarter turn", "1 of 4 equal parts of a full turn"), ("clockwise", "the way the hands of a clock turn"),
@@ -44,23 +55,21 @@ L = dict(
         stem="The arrow makes a ___ turn ___.",
     ),
     ido=[
-        dict(prompt="Describe the turn. Circle the size. Circle the direction.", svg=turn("up", 0.25, True), work=DESC,
-             a="quarter turn, clockwise", notes="The arrow starts up and ends right: a quarter of a full turn, the way a clock turns."),
-        dict(prompt="Describe the turn. Circle the size. Circle the direction.", svg=turn("up", 0.5, False), work=DESC,
-             a="half turn, counterclockwise", notes="Up to down is 2 quarter turns: a half turn. The arc goes against the clock."),
+        dict(prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.25, True), work=TM("quarter", True)[0], a=TM("quarter", True)[1], notes="The arrow starts up and ends right: a quarter of a full turn, the way a clock turns."),
+        dict(prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.5, False), work=TM("half", False)[0], a=TM("half", False)[1], notes="Up to down is 2 quarter turns: a half turn. The arc goes against the clock."),
         dict(prompt="Mo faces north. Mo makes a quarter turn clockwise. Which way does Mo face now?", svg=compass4(face="N"),
              work=fr("Mo faces {B}."), a="east", notes="Turn the way the clock turns: north to east is a quarter turn."),
     ],
     wedo=[
-        dict(prompt="Describe the turn.", svg=turn("right", 0.75, True), work=DESC, a="three-quarter turn, clockwise"),
-        dict(prompt="Describe the turn.", svg=turn("left", 0.25, False), work=DESC, a="quarter turn, counterclockwise"),
+        dict(prompt="Describe the turn. Circle the answer.", svg=turn("right", 0.75, True), work=TM("three-quarter", True)[0], a=TM("three-quarter", True)[1]),
+        dict(prompt="Describe the turn. Circle the answer.", svg=turn("left", 0.25, False), work=TM("quarter", False)[0], a=TM("quarter", False)[1]),
         dict(prompt="The minute hand turns from 12 to 6. Circle the turn.", svg=clock_turn(0, 6), work=mc(TURNS), a="b) half turn"),
         dict(prompt="Tiny says: “A half turn clockwise and a half turn counterclockwise end in the same place.” Circle True or False.",
              svg=turns_row([0.5], R=80), work=TF, a="True. Both end facing the opposite way."),
     ],
     youdo=[
-        dict(stars=1, prompt="Describe the turn.", svg=turn("up", 0.5, True), work=DESC, a="half turn, clockwise"),
-        dict(stars=1, prompt="Describe the turn.", svg=turn("down", 0.25, True), work=DESC, a="quarter turn, clockwise"),
+        dict(stars=1, prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.5, True), work=TM("half", True)[0], a=TM("half", True)[1]),
+        dict(stars=1, prompt="Describe the turn. Circle the answer.", svg=turn("down", 0.25, True), work=TM("quarter", True)[0], a=TM("quarter", True)[1]),
         dict(stars=1, prompt="Draw the arrow after a quarter turn clockwise.", svg=W(turn("up", 0.25, True, show_end=False)), work="",
              a="An arrow pointing right"),
         dict(stars=2, prompt="Sara faces east. Sara makes a half turn. Which way does Sara face now?", svg=compass4(face="E"),
@@ -76,7 +85,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="The arrow starts pointing up. It ends pointing right. Describe the turn.", svg=turn("up", 0.25, True, s=170),
-             work=DESC, a="quarter turn, clockwise"),
+             work=TM("quarter", True)[0], a=TM("quarter", True)[1]),
         dict(wide=True, prompt="I face north. I make a half turn. Which way do I face now?", svg=compass4(face="N", R=90),
              work=fr("I face {B}."), a="south"),
     ],
@@ -104,7 +113,7 @@ L["guide"] = guide(
     ido_watch=["<b>Gives only the size:</b> “Which way did it turn? Follow the arc.”",
                "<b>Mixes clockwise and counterclockwise:</b> “Hold up the clock. Turn the hand the same way.”"],
     talk="Partner A turns their body; partner B describes it: “You made a ___ turn ___.” Swap.",
-    wedo_watch=["<b>Counts 3 quarters as 3/4 of the clock wrongly:</b> “Count the quarters with your finger: 1, 2, 3.”",
+    wedo_watch=["<b>Names a three-quarter turn as a quarter turn:</b> “Count the quarters with your finger: 1, 2, 3.”",
                 "<b>Says the half turns end in different places:</b> “Try both with your arrow.”"],
     stuck="Give an arrow card on a paper fastener and a 4-part circle; count quarter turns aloud.",
     indep="Check every student's first ★ problem within 2 minutes. An arrow card on every desk.",
@@ -153,7 +162,7 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we describe a half turn.", "Up to down is a half turn; the arc goes clockwise.", ["Count: 2 quarters.", "Follow the arc."],
-          "Frame: “A half turn clockwise.”", "Use an arrow card.", "Circling quarter. Response: “Count the quarters.”", tell="“Circle 2 words: size and direction.”", tools=[TU("up")]),
+          "Frame: “A half turn clockwise.”", "Use an arrow card.", "Circling quarter. Response: “Count the quarters.”", tell="“Check the size and the direction.”", tools=[TU("up")]),
         N("In this problem the arrow starts down.", "Down to left, clockwise: a quarter turn clockwise.", ["Start: down.", "End: left.", "Circle quarter and clockwise."],
           "Frame: “A quarter turn clockwise.”", "Turn the paper so the start points up.", "Circling counterclockwise. Response: “Follow the arc.”",
           tell="“Find the start first.”", tools=[TU("down")]),

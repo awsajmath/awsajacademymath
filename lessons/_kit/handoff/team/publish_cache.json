@@ -344,18 +344,20 @@
   "checked": "2026-11-24 23:24"
  },
  "K_Compare_numbers": {
-  "hash": "5f80e4c787adf4319bd177938cef2d493b5a4615a67a6dae84eeb577b9430414",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:51"
- },
- "K_Recognise_and_name_2D_shapes": {
-  "hash": "6b41ceeef74b2326ca7f642764f38a363b82de2091a2af9838345418e88ea43b",
+  "hash": "89bb433ecd7aace27245bf233ec76f187eb52c94ba7f01cef68b3c3cfc649581",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p0 Sheet text: UK spelling \"recognise\" (use US spelling))"
+   "layout: 10 FAIL (p1 Warm-up 1 center: picture off center: 16.8 mm left, 5.6 mm right; p1 Check A center: picture off center: 36.0 mm left, 12.0 mm right; p1 Check B center: picture off center: 22.2 mm left, 7.4 mm right ...)"
   ],
-  "checked": "2026-11-24 21:00"
+  "checked": "2026-11-24 23:27"
+ },
+ "K_Recognise_and_name_2D_shapes": {
+  "hash": "2e5cc03dec7b01100add10a8d535d3daa2d22eaefcfe387d3bc0190b6c84ced1",
+  "pass": false,
+  "reasons": [
+   "layout: 10 FAIL (p1 Check B center: picture off center: 17.3 mm left, 5.8 mm right; p1 Check C center: picture off center: 19.5 mm left, 6.5 mm right; p2 I Do 1 center: picture off center: 15.7 mm left, 5.2 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:35"
  },
  "G1_Compose_and_recompose_shapes": {
   "hash": "d8d5033d939b5ba2eb67936d4f3825502571a04d696ed1ee656a20a6874f1a99",
@@ -674,24 +676,28 @@
   "checked": "2026-11-24 23:24"
  },
  "K_Compose_shapes": {
-  "hash": "a8decce454655684fd9ed88a544dca5019594e7da41a9c1117e0c937d694c712",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:00"
- },
- "K_Measure_length_using_objects": {
-  "hash": "bb114faa7db14d93b7d9120b6e25ce56d0167e3edd582b816c727966256f1017",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:00"
- },
- "K_Sort_2D_shapes": {
-  "hash": "4c573a9f15da4a6a595cb575fa7e558c395e8b8d6856de53edfb2e4f95a508ea",
+  "hash": "ef3af44cbe8ae60728fdd866f14d002980c599dffb55b280c67b2bbefa5212ef",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 3 num-size: digits 7.7 mm tall beside 20.0 mm boxes (ratio 0.39, want 0.5 or more))"
+   "layout: 9 FAIL (p1 Warm-up 4 center: picture off center: 39.1 mm left, 13.0 mm right; p1 Check B center: picture off center: 6.2 mm left, 2.1 mm right; p3 We Do 3 center: picture off center: 74.4 mm left, 24.8 mm right ...)"
   ],
-  "checked": "2026-11-24 21:00"
+  "checked": "2026-11-24 23:27"
+ },
+ "K_Measure_length_using_objects": {
+  "hash": "4689e80f1e2f2f639cb3affaff2bebcba27406b4fd85e40f9d6b1eacaf12a871",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p1 Check C center: picture off center: 19.8 mm left, 6.6 mm right; p3 We Do 3 center: picture off center: 44.3 mm left, 14.8 mm right; p4 You Do 1 center: picture off center: 15.2 mm left, 5.1 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:33"
+ },
+ "K_Sort_2D_shapes": {
+  "hash": "1c01f9f76e85c807402aaaed57615b591d9460b7e4a1d0aefad8d930d3219643",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p1 Warm-up 2 center: picture off center: 11.8 mm left, 3.9 mm right; p1 Check C center: picture off center: 18.1 mm left, 6.0 mm right; p3 We Do 1 center: picture off center: 60.5 mm left, 20.2 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:37"
  },
  "G1_Measure_in_metres": {
   "hash": "7e1639b0e5d6259b60ccafad42648effc74bc9d00548d76aa801808e9c5454f1",
@@ -1227,56 +1233,58 @@
   "checked": "2026-11-24 23:23"
  },
  "K_Add_subtract_within_5_column": {
-  "hash": "e8d569920e2c007c7841167e8fe4f2edccf86bd527b1484f633406bc2c11a5d1",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 5.4 mm tall beside 20.0 mm boxes (ratio 0.27, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 21:23"
+  "hash": "1dc805b7af7bab54b3fb7a8a9ed04e4495e3685f52dc154245c7d35409cb8c6c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:25"
  },
  "K_Build_and_draw_shapes": {
-  "hash": "f264f00b1b1f256d1f87ff00d71017b224cefeea6d914f55b0c206a8b5fa2da2",
+  "hash": "9337821b0f97c92337cdeb60ccb89159f3ca8e75f37a12b3fcca9cb798706628",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 3 num-size: digits 5.4 mm tall beside 20.0 mm boxes (ratio 0.27, want 0.5 or more))"
+   "layout: 14 FAIL (p1 Warm-up 2 center: picture off center: 5.5 mm left, 1.8 mm right; p1 Warm-up 4 center: picture off center: 36.1 mm left, 12.0 mm right; p1 Check B center: picture off center: 22.3 mm left, 7.4 mm right ...)"
   ],
-  "checked": "2026-11-24 21:24"
+  "checked": "2026-11-24 23:26"
  },
  "K_Find_a_half_of_an_object_or_a_shape": {
-  "hash": "e621107ac30fc2e867f389ec41f7b2b57ba651f9f6c1317cff76519b4d4824ad",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:24"
+  "hash": "105a45ca169da33440fce8d05c16e90fcc6e70767613f1b8ddeed680cec52ed3",
+  "pass": false,
+  "reasons": [
+   "layout: 18 FAIL (p1 Check A center: picture off center: 15.9 mm left, 5.3 mm right; p1 Check B center: picture off center: 15.9 mm left, 5.3 mm right; p2 I Do 1 center: picture off center: 38.2 mm left, 12.7 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:30"
  },
  "K_Doubles": {
-  "hash": "5158f88726549780c4e3c30faa62c162a3df44e88e513f0dd6dcc78d93f438bf",
+  "hash": "f6fac46ba15396933c594248b10f76955e13b2acdbcbe9b75ed94f84f8583d1c",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (check_layout error: no such lesson)"
+   "layout: 5 FAIL (p3 We Do 3 center: picture off center: 24.0 mm left, 8.0 mm right; p4 You Do 1 center: picture off center: 98.4 mm left, 32.8 mm right; p4 You Do 2 center: picture off center: 11.6 mm left, 3.9 mm right ...)"
   ],
-  "checked": "2026-11-24 21:50"
+  "checked": "2026-11-24 23:31"
  },
  "K_Recognise_a_half_of_an_object_or_a_shape": {
-  "hash": "2c416ca9200618d8d59fb9becf1c3eb3ad959c8dd68387bd5d8ec5360e7ed303",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:25"
+  "hash": "ce92b1dc6de34d88aadf475ebdcc8bcc2d6b243fc8bce3dad4a8f6c7f103f3bc",
+  "pass": false,
+  "reasons": [
+   "layout: 18 FAIL (p1 Check A center: picture off center: 9.2 mm left, 3.1 mm right; p1 Check B center: picture off center: 20.7 mm left, 6.9 mm right; p2 I Do 1 center: picture off center: 31.6 mm left, 10.5 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:34"
  },
  "K_Sort_count_find_total": {
-  "hash": "5cdc896c2c71560c9049de448f4195eb7124f4be9c6482970deabbeea78d5251",
+  "hash": "c5d4129110d2040e4f4b45a1e582c34298d43e8a999c43f0eb23d45fc6fc1ae7",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 3 num-size: digits 5.4 mm tall beside 20.0 mm boxes (ratio 0.27, want 0.5 or more))"
+   "layout: 6 FAIL (p1 Warm-up 4 center: picture off center: 38.3 mm left, 12.8 mm right; p3 You Do 4 center: picture off center: 22.5 mm left, 7.5 mm right; p0  pages: renderer could not keep the sheet within its page cap ...)"
   ],
-  "checked": "2026-11-24 21:26"
+  "checked": "2026-11-24 23:39"
  },
  "K_Missing_number_problems": {
-  "hash": "47d10b43416fab82c9f749229956c792ede416079aa4f4f653b5729579397bb6",
+  "hash": "afeef6b11a65ca410e3c85f5735243826fef829c98a68e4cf02395b694d1357e",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+   "layout: 10 FAIL (p1 Warm-up 4 center: picture off center: 7.9 mm left, 2.6 mm right; p2 I Do 1 center: picture off center: 36.3 mm left, 12.1 mm right; p2 I Do 2 center: picture off center: 34.9 mm left, 11.6 mm right ...)"
   ],
-  "checked": "2026-11-24 21:52"
+  "checked": "2026-11-24 23:34"
  },
  "K_Subtraction_on_a_number_line": {
   "hash": "905fac2b4023b2b11eece822b34192b6759b01d5180a7381c3c423ac2cda042e",
@@ -1772,12 +1780,12 @@
   "checked": "2026-11-24 23:04"
  },
  "K_Groups_of_tens_and_ones": {
-  "hash": "c06a1aaad74fe5ac3350a4d2e5a00bd7f3b67686cd6d52f978847abc81c7b00c",
+  "hash": "40354150590482de12172555fb79322a6fb36d1870a77814ab6373b5d33461da",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+   "layout: 12 FAIL (p1 Warm-up 1 center: picture off center: 13.4 mm left, 4.5 mm right; p1 Check C center: picture off center: 4.5 mm left, 1.5 mm right; p2 I Do 1 center: picture off center: 65.5 mm left, 21.8 mm right ...)"
   ],
-  "checked": "2026-11-24 21:53"
+  "checked": "2026-11-24 23:32"
  },
  "G2_Hundreds_tens_and_ones": {
   "hash": "feaef3da7772992451463c3b950c61a5eb7edec7f29fe43aa2bff461d7f32b9a",
@@ -2193,5 +2201,59 @@
    "layout: 1 FAIL (p4 We Do 3 space: picture uses 46% of the free height in its cell (47 of 101 mm): scale it up)"
   ],
   "checked": "2026-11-24 23:11"
+ },
+ "K_1_more_and_1_less": {
+  "hash": "4f4740fe3b157cf0c71a5957718d4d6888478869112cc1e56717a425455786bc",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:25"
+ },
+ "K_Count_in_2s": {
+  "hash": "79d97241cca8eb1573281a7d80d0f5ff5fefb500fb43a81137acf6f31fc9c1d2",
+  "pass": false,
+  "reasons": [
+   "layout: 8 FAIL (p2 I Do 2 center: picture off center: 46.1 mm left, 15.4 mm right; p3 We Do 1 center: picture off center: 62.5 mm left, 20.8 mm right; p4 You Do 1 center: picture off center: 120.7 mm left, 40.2 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:28"
+ },
+ "K_Measure_length_in_centimetres": {
+  "hash": "e1ec3f6a0458e174f60b8f1a3eba91c2d73fd5b4a62aa4780fe18a1a4d7caa02",
+  "pass": false,
+  "reasons": [
+   "layout: 7 FAIL (p1 Warm-up 1 center: picture off center: 22.5 mm left, 7.5 mm right; p2 I Do 1 center: picture off center: 19.1 mm left, 6.4 mm right; p2 I Do 2 center: picture off center: 51.5 mm left, 17.2 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:32"
+ },
+ "K_Recognise_notes": {
+  "hash": "d237d99b4c964a9639b9ff3ea9fea83d9c851390f83f84ef3be02b1fa18b0612",
+  "pass": false,
+  "reasons": [
+   "layout: 11 FAIL (p1 Warm-up 1 center: picture off center: 60.3 mm left, 20.1 mm right; p3 I Do 3 center: picture off center: 63.7 mm left, 21.2 mm right; p3 We Do 1 center: picture off center: 8.2 mm left, 2.7 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:36"
+ },
+ "K_Sort_3D_shapes": {
+  "hash": "d9480854a65dc8896f1811547caa917b501e3d4e838a53249a2f102326183640",
+  "pass": false,
+  "reasons": [
+   "layout: 14 FAIL (p1 Check C center: picture off center: 16.9 mm left, 5.6 mm right; p2 I Do 1 center: picture off center: 29.3 mm left, 9.8 mm right; p2 I Do 2 center: picture off center: 77.5 mm left, 25.8 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:38"
+ },
+ "K_Sort_objects": {
+  "hash": "178aa7e4e9efe3af1aab0c253de4a567e6510f65ff4b4dcb18d480400547115e",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p1 Warm-up 4 num-size: digits 7.7 mm tall beside 20.0 mm boxes (ratio 0.39, want 0.5 or more); p3 You Do 4 center: picture off center: 6.9 mm left, 2.3 mm right; p4 Exit 1 center: picture off center: 42.1 mm left, 14.0 mm right ...)"
+  ],
+  "checked": "2026-11-24 23:39"
+ },
+ "K_Subtraction_find_a_part": {
+  "hash": "8ef2f349bc17f836c1dd309230a7c38c4603f027afad28bb7033cea7cc0e42f9",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 6.5 mm tall beside 20.0 mm boxes (ratio 0.32, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:40"
  }
 }
