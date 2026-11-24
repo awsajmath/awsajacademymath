@@ -178,7 +178,7 @@ def stack(*svgs, gap=10):
     return _svg(W, y - gap, parts)
 
 def dot_rows(rows_list, per=3, r=10, gap=28):
-    """groups of `per` dots: one block per entry (n rows), labelled '= ?' left blank."""
+    """groups of `per` dots: one block per entry (n rows), labeled '= ?' left blank."""
     blocks = []
     for n in rows_list:
         body = ""
@@ -223,7 +223,7 @@ def _rod(x, y, s):
     return b
 
 def base10_hto(h, t, o, s=7):
-    """organised base-10: hundreds (flats), then tens (rods), then ones (cubes in pairs), left to right."""
+    """organized base-10: hundreds (flats), then tens (rods), then ones (cubes in pairs), left to right."""
     body, x = "", 4
     for _ in range(h):
         body += _flat(x, 4, s); x += 10 * s + 8
@@ -269,7 +269,7 @@ def pv_counters(h, t, o, r=17, per_col=3, jumble=False):
     return _svg(x - 12, 8 + per_col * (2 * r + 6) - 6, body)
 
 def pv_chart(h, t, o, mode="counters", cw=120, r=11):
-    """place value chart Hundreds | Tens | Ones. mode: counters (grey dots), digits, values, blank."""
+    """place value chart Hundreds | Tens | Ones. mode: counters (gray dots), digits, values, blank."""
     hh, rows = 30, 3
     body_h = 96 if mode == "counters" else 58
     body = ""
@@ -316,3 +316,90 @@ def digit_cards(digits, w=46, h=60):
         body += (f'<rect x="{x}" y="3" width="{w}" height="{h}" rx="6" fill="white" stroke="#222" stroke-width="2"/>'
                  f'<text x="{x+w/2}" y="{3+h/2+13}" {_F} font-weight="700" font-size="36" text-anchor="middle">{d}</text>')
     return _svg(len(digits) * (w + 12) - 6, h + 6, body)
+
+
+# ---------------------------------------------------------------- warm-up pictures (spaced 4-box warm-up, 24 Nov)
+import math as _m
+
+
+def clock(h, m, r=62, label=False):
+    """A plain analog clock face showing h:m (12 numbers, minute ticks, short hour hand, long minute hand)."""
+    c = r + 6
+    b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="#222" stroke-width="3"/>'
+    for i in range(60):
+        a = _m.radians(i * 6)
+        r1 = r - (9 if i % 5 == 0 else 5)
+        b += (f'<line x1="{c + r1 * _m.sin(a):.1f}" y1="{c - r1 * _m.cos(a):.1f}" x2="{c + (r - 2) * _m.sin(a):.1f}" '
+              f'y2="{c - (r - 2) * _m.cos(a):.1f}" stroke="#222" stroke-width="{2 if i % 5 == 0 else 1}"/>')
+    fs = r * 0.27
+    for n in range(1, 13):
+        a = _m.radians(n * 30)
+        b += f'<text x="{c + (r - 22) * _m.sin(a):.1f}" y="{c - (r - 22) * _m.cos(a) + fs * .36:.1f}" {_F} font-size="{fs:.0f}" text-anchor="middle">{n}</text>'
+    am = _m.radians(m * 6)
+    ah = _m.radians((h % 12) * 30 + m * 0.5)
+    b += f'<line x1="{c}" y1="{c}" x2="{c + r * .5 * _m.sin(ah):.1f}" y2="{c - r * .5 * _m.cos(ah):.1f}" stroke="#222" stroke-width="6" stroke-linecap="round"/>'
+    b += f'<line x1="{c}" y1="{c}" x2="{c + r * .8 * _m.sin(am):.1f}" y2="{c - r * .8 * _m.cos(am):.1f}" stroke="#1f4e8c" stroke-width="4" stroke-linecap="round"/>'
+    b += f'<circle cx="{c}" cy="{c}" r="5" fill="#222"/>'
+    H = 2 * c
+    if label:
+        b += f'<text x="{c}" y="{H + 24}" {_F} font-size="22" font-weight="700" text-anchor="middle">{h}:{m:02d}</text>'
+        H += 32
+    return _svg(2 * c, H, b)
+
+
+def bar_model(parts, whole="?", unit=4.0, h=48, fs=22, fill="#d6ecd0"):
+    """A bar model: the whole bar on top (with its label, "?" = unknown) and the parts below, sized by value.
+    parts: list of numbers (a part may be given as (value, "?") to show "?" in it)."""
+    vals = [p[0] if isinstance(p, tuple) else p for p in parts]
+    W = sum(vals) * unit
+    x0, y1, y2 = 6, 6, 6 + h + 10
+    b = (f'<rect x="{x0}" y="{y1}" width="{W}" height="{h}" fill="#fff8e1" stroke="#222" stroke-width="2"/>'
+         f'<text x="{x0 + W / 2}" y="{y1 + h / 2 + fs * .36}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{whole}</text>')
+    x = x0
+    for p, v in zip(parts, vals):
+        t = p[1] if isinstance(p, tuple) else p
+        b += (f'<rect x="{x}" y="{y2}" width="{v * unit}" height="{h}" fill="{fill}" stroke="#222" stroke-width="2"/>'
+              f'<text x="{x + v * unit / 2}" y="{y2 + h / 2 + fs * .36}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{t}</text>')
+        x += v * unit
+    return _svg(W + 12, y2 + h + 6, b)
+
+
+def round_line(lo, hi, val, w=420, fs=22, fmt="{:,}"):
+    """A number line from lo to hi (10 equal steps) with an arrow to val: for rounding to the nearer end."""
+    x0 = 30
+    X = lambda v: x0 + w * (v - lo) / (hi - lo)
+    y = fs * 2.4 + 16
+    b = f'<line x1="{x0 - 10}" y1="{y}" x2="{x0 + w + 10}" y2="{y}" stroke="#222" stroke-width="3"/>'
+    for i in range(11):
+        x = x0 + w * i / 10
+        big = i in (0, 5, 10)
+        b += f'<line x1="{x:.1f}" y1="{y - (14 if big else 8)}" x2="{x:.1f}" y2="{y + (14 if big else 8)}" stroke="#222" stroke-width="{3 if i in (0, 10) else 1.6}"/>'
+    for v in (lo, hi):
+        b += f'<text x="{X(v):.1f}" y="{y + 22 + fs}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{fmt.format(v)}</text>'
+    xv = X(val)
+    b += (f'<text x="{xv:.1f}" y="{fs + 4}" {_F} font-size="{fs}" font-weight="700" fill="#c4560c" text-anchor="middle">{fmt.format(val)}</text>'
+          f'<line x1="{xv:.1f}" y1="{fs + 12}" x2="{xv:.1f}" y2="{y - 14}" stroke="#c4560c" stroke-width="3"/>'
+          f'<polygon points="{xv - 7:.1f},{y - 22} {xv + 7:.1f},{y - 22} {xv:.1f},{y - 8}" fill="#c4560c"/>')
+    return _svg(w + 2 * x0, y + 30 + fs, b)
+
+
+def right_angle_split(a, r=150, fs=22, show_b=False):
+    """A right angle split into two angles by a ray: a° (labeled) and the other part "?" (90 − a)."""
+    ox, oy = 20, r + 16
+    rad = _m.radians(a)
+    b = (f'<line x1="{ox}" y1="{oy}" x2="{ox + r}" y2="{oy}" stroke="#222" stroke-width="3"/>'
+         f'<line x1="{ox}" y1="{oy}" x2="{ox}" y2="{oy - r}" stroke="#222" stroke-width="3"/>'
+         f'<line x1="{ox}" y1="{oy}" x2="{ox + r * _m.cos(rad):.1f}" y2="{oy - r * _m.sin(rad):.1f}" stroke="#1f4e8c" stroke-width="3"/>'
+         f'<rect x="{ox}" y="{oy - 16}" width="16" height="16" fill="none" stroke="#222" stroke-width="2"/>')
+    m1, m2 = _m.radians(a / 2), _m.radians(a + (90 - a) / 2)
+    rr = r * 0.62
+    b += f'<text x="{ox + rr * _m.cos(m1):.1f}" y="{oy - rr * _m.sin(m1) + fs * .36:.1f}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{a}°</text>'
+    b += f'<text x="{ox + rr * _m.cos(m2):.1f}" y="{oy - rr * _m.sin(m2) + fs * .36:.1f}" {_F} font-size="{fs}" font-weight="700" fill="#c4560c" text-anchor="middle">{90 - a if show_b else "?"}{"°" if show_b else ""}</text>'
+    return _svg(ox + r + 10, oy + 8, b)
+
+
+def dot_array(rows, cols, r=11, gap=30, color="#2f6fd1"):
+    """An array of dots: rows by cols, in neat rows and columns."""
+    b = "".join(f'<circle cx="{8 + r + c * gap}" cy="{8 + r + rr * gap}" r="{r}" fill="{color}" stroke="#222" stroke-width="1.5"/>'
+                for rr in range(rows) for c in range(cols))
+    return _svg(16 + 2 * r + (cols - 1) * gap, 16 + 2 * r + (rows - 1) * gap, b)

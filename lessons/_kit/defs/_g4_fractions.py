@@ -143,7 +143,7 @@ def says(name, tokens, w=330, fs=24):
 
 
 def bottles(n, w=58, h=130, gap=14):
-    """n juice bottles, each labelled 1/2 l."""
+    """n juice bottles, each labeled 1/2 l."""
     body = ""
     for i in range(n):
         x = 6 + i * (w + gap)
@@ -157,7 +157,7 @@ def bottles(n, w=58, h=130, gap=14):
 
 
 def col(*svgs, gap=10):
-    """Pictures one under another, centred. Keeps data-write if any part has it."""
+    """Pictures one under another, centered. Keeps data-write if any part has it."""
     import re
     dims = [(float(re.search(r'width="([\d.]+)"', x).group(1)), float(re.search(r'height="([\d.]+)"', x).group(1))) for x in svgs]
     W = max(w for w, _ in dims)
@@ -190,7 +190,7 @@ def split_bars(d, k, s, w=320, h=46, shade_bottom=True, gap=14):
 
 
 def fline(d, split=1, w=460, fs=28, label_split=False):
-    """A 0 to 1 number line in d equal steps, labelled with stacked fractions below; each step is cut by small
+    """A 0 to 1 number line in d equal steps, labeled with stacked fractions below; each step is cut by small
     dashed ticks into `split` smaller steps (blue) for students to count."""
     x0, x1, y = 24, 24 + w, 40
     body = f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="#222" stroke-width="3"/>'

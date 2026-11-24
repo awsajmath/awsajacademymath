@@ -1,6 +1,6 @@
 """Shared drawings for the G1 W09 lessons (WRM Y2 Autumn Block 2 Steps 4, 8, 9: Bonds to 100 (tens),
 Add to the next 10, Add across a 10; and the custom CCSS lesson Count on to 120).
-Not a lesson (name starts with _). Big, organised pictures for SPED/ELL: a 100-bead rekenrek, two groups of tens rods,
+Not a lesson (name starts with _). Big, organized pictures for SPED/ELL: a 100-bead rekenrek, two groups of tens rods,
 a shaded hundred square."""
 import svg
 from lessons import BOX, SBOX

@@ -15,17 +15,17 @@ L = dict(
     title="Multiply decimals by decimals",
     ican="I can multiply decimals using a hundredths grid and a whole-number fact: tenths × tenths = hundredths.",
     ccss="5.NBT.B.7",
-    wrm="Custom CCSS lesson · #15",
-    warm_domains=["Times", "× decimals", "÷ 10, ÷ 100", "Fractions"],
+    wrm="Custom CCSS lesson · #52",
+    warm_domains=["Fractions", "Measurement", "Geometry", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {BOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 4 = {BOX}</p>', a="48", slide="12 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">0.3 × 4 = {BOX}</p>', a="1.2", slide="0.3 × 4 = ___"),
-             high=dict(q=f'<p class="big">0.06 × 7 = {BOX}</p>', a="0.42", slide="0.06 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">36 ÷ 10 = {BOX}</p>', a="3.6", slide="36 ÷ 10 = ___"),
-             high=dict(q=f'<p class="big">12 ÷ 100 = {BOX}</p>', a="0.12", slide="12 ÷ 100 = ___")),
-        dict(low=dict(q=f'<p class="frame">3 tenths = {SBOX}</p>', a="0.3", slide="3 tenths = ___ (as a decimal)"),
-             high=dict(q=f'<p class="frame">12 hundredths = {SBOX}</p>', a="0.12", slide="12 hundredths = ___ (as a decimal)")),
+        dict(low=dict(q=f'<p class="big">¾ = {BOX} eighths</p>', a="6", slide="¾ = ___ eighths"),
+             high=dict(q=f'<p class="big">⅔ = {BOX} twelfths</p>', a="8", slide="⅔ = ___ twelfths")),
+        dict(low=dict(q=f'<p class="big">4 m = {BOX} cm</p>', a="400", slide="4 m = ___ cm"),
+             high=dict(q=f'<p class="big">3 km 250 m = {BOX} m</p>', a="3,250", slide="3 km 250 m = ___ m")),
+        dict(low=dict(q=f'Is a 120° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="obtuse (more than 90°)", slide="Is a 120° angle acute, right or obtuse?"),
+             high=dict(q=f'Angles on a straight line add to 180°.<p class="big">65° + {BOX}° = 180°</p>', a="115°", slide="Angles on a straight line add to 180°. 65° + ___° = 180°")),
+        dict(low=dict(q=f'<p class="big">3 hours = {BOX} minutes</p>', a="180", slide="3 hours = ___ minutes"),
+             high=dict(q=f'<p class="frame">150 minutes = {SBOX} hours {SBOX} minutes</p>', a="2 hours 30 minutes", slide="150 minutes = ___ hours ___ minutes")),
     ],
     prereq=[
         dict(q=f'<p class="big">3 × 4 = {BOX}</p>', a="12", slide="3 × 4 = ___"),
@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Work out 2.4 × 0.2. Estimate first.",
              work=S("Estimate: 2 × 0.2 = □", "24 × 2 = □", "2.4 × 0.2 = □"), a="0.4. 48. 0.48.",
              notes="ASK: “24 tenths × 2 tenths = ?” 48 hundredths = 0.48. “Is 0.48 close to our estimate 0.4? Yes.”"),
-        dict(prompt="Apples cost $1.20 a pound. Max buys 2.5 pounds. How much does he pay?",
+        dict(prompt="Apples cost $1.20 a pound. Max buys 2.5 pounds. How much does Max pay?",
              work=S("12 × 25 = □", "$1.20 × 2.5 = $□"), a="300. $3.00.",
              notes="SAY: “1.2 × 2.5: 12 × 25 = 300 hundredths = 3.00.” Estimate: “about $1 × 2.5 = $2.50, a bit more.” Write money with 2 places: $3.00."),
     ],
@@ -84,7 +84,7 @@ L = dict(
              work=S("35 × 4 = □", "3.5 × 0.4 = □"), a="140. 1.40 = 1.4."),
         dict(stars=3, prompt="Kim says: “0.3 × 0.2 = 0.6.” Is Kim correct? Explain.",
              work=yes_no() + lines(2), a="No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2."),
-        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Ella buys 1.5 yards. How much does she pay?",
+        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Ella buys 1.5 yards. How much does Ella pay?",
              work=S("24 × 15 = □", "$2.40 × 1.5 = $□"), a="360. $3.60."),
     ],
     exit=[
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> tenths × tenths gives HUNDREDTHS (0.3 × 0.2 = 0.06, not 0.6). Multiplying two numbers less than 1 gives a smaller answer.</div>
 <h4>Key model</h4><p>The 10 × 10 grid = 1 whole; columns = tenths; the green overlap = the product. Then the whole-number fact and ÷ 100.</p>
 <h4>Avoid</h4><p>“Count the decimal places” as a trick before the grid makes sense. Estimating is the check.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, decimal × whole number, ÷ 10 and ÷ 100, tenths and hundredths.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 × 4 = 12.</li><li>12 hundredths = 0.12.</li><li>0.3 × 4 = 1.2.</li></ul>
 <div class="dnm"><b>Gate:</b> students must write hundredths as a decimal. If not, shade 12 squares of a grid and say “12 hundredths, 0.12” first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1, one column</li><li><b>hundredth</b> = 0.01, one small square</li><li><b>product</b> = the answer to ×, the overlap</li></ul>
@@ -113,15 +113,15 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A shades or says the whole-number fact. Partner B says “___ tenths × ___ tenths = ___ hundredths.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>0.2 × 0.9 = 1.8:</b> “Tenths × tenths = hundredths.”</li><li><b>Money:</b> write 2 places: $3.00.</li></ul>
 <h4>If stuck</h4><p>Back to the grid. Forced choice: “Is the answer more or less than 0.9?”</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundredths grids and coloured pencils on every desk.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundredths grids and colored pencils on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the grid problems and tenths × tenths facts. Leave ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.6 × 0.3 = 0.18. Shows: tenths × tenths = hundredths.</li><li>1.4 × 0.2 = 0.28. Shows: uses a whole-number fact and place value.</li></ul>
-<h4>Show call</h4><p>Kim's 0.3 × 0.2 = 0.6: “Shade it. How many squares?”</p>""",
+<h4>Show call</h4><p>A student writes 0.4 × 0.2 = 0.8. “Shade it. How many squares? Is 0.8 smaller than 0.2?” (0.08)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, coloured pencils, a place value chart.</p>""",
+<h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, colored pencils, a place value chart.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall the whole-number fact.", say="“3 × 4?”",
         ell="Frame: “3 times 4 is 12.”", tier2="Draw a 3 by 4 array.",
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(point="0.3 × 0.4: the overlap is 12 hundredths.", say="“0.3 of 0.4. Count the green squares.”",
         student="“3 tenths × 4 tenths = 12 hundredths, so 0.3 × 0.4 = 0.12.”",
         steps="1. Shade 3 columns. 2. Shade 4 rows. 3. Count the overlap: 12. 4. Write 0.12.",
-        ell="Point and say “columns”, “rows”, “overlap”.", tier2="Real grid and two colours.",
+        ell="Point and say “columns”, “rows”, “overlap”.", tier2="Real grid and two colors.",
         watch="Writing 1.2 or 0.7. “Count the green squares: each is one hundredth.”"),
     _gd(point="Link the grid to 5 × 7 = 35.", say="“The overlap is 5 by 7.”",
         student="“5 tenths × 7 tenths = 35 hundredths.”",
@@ -152,13 +152,13 @@ for p, g in zip(L["ido"], [
     _gd(point="Whole-number fact, then hundredths.", say="“12 tenths × 3 tenths = 36 hundredths.”",
         student="“1.2 × 0.3 = 0.36 because 12 × 3 = 36.”",
         steps="1. Estimate: about 0.3. 2. 12 × 3 = 36. 3. Tenths × tenths: hundredths. 4. 0.36.",
-        ell="Point to each line and say “tenths”, “hundredths”.", tier2="Place value chart: put 36, slide 2 places.",
+        ell="Point to each line and say “tenths”, “hundredths”.", tier2="Place value chart: put 36, slide the digits 2 places right.",
         watch="Writing 3.6. “Check the estimate: about 0.3.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Shade and count: 0.24.", say="“How many squares are in both colours?”",
+    _gd(point="Shade and count: 0.24.", say="“How many squares are in both colors?”",
         ell="Frame: “The overlap is 24 hundredths.”", tier2="Give the grid with columns shaded.",
-        watch="Shading 6 rows and 4 rows. “Columns go up and down.”"),
+        watch="Shading 6 rows instead of 6 columns. “Columns go up and down.”"),
     _gd(point="2 tenths × 9 tenths = 18 hundredths.", say="“Is the answer more or less than 0.9?”",
         ell="Partners say the stem together.", tier2="Grid: shade 2 columns, 9 rows.",
         watch="Writing 1.8. “Tenths × tenths = hundredths: 0.18.”"),

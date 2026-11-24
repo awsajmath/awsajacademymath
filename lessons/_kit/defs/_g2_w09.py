@@ -138,7 +138,7 @@ def op_pick(label=""):
 
 
 def steps2(b1, b2):
-    """two bars, one under the other, labelled Step 1 and Step 2."""
+    """two bars, one under the other, labeled Step 1 and Step 2."""
     out = named([("Step 1", b1), ("Step 2", b2)], lw=82)
     return WR(out) if ('data-write' in b1[:120] or 'data-write' in b2[:120]) else out
 

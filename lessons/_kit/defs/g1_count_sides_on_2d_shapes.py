@@ -47,6 +47,7 @@ PLUS = [(1, 0), (2, 0), (2, 1), (3, 1), (3, 2), (2, 2), (2, 3), (1, 3), (1, 2), 
 TINY6 = [(0, 0.45), (0.75, 0), (0.8, 0.45), (2.6, 0.45), (2.1, 1.8), (0.5, 1.8)]  # 6 sides, one short side easy to miss
 KIM5 = [(0, 0.35), (0.35, 0), (2, 0), (2, 2), (0, 2)]                 # looks like a square, 5 sides
 KIM5B = [(0, 0), (2, 0), (2, 1.65), (1.65, 2), (0, 2)]
+KIM6 = [(0.35, 0), (2, 0), (2, 1.65), (1.65, 2), (0, 2), (0, 0.35)]  # looks like a square, 6 sides (2 corners cut)
 PENT_IRR = [(0.2, 0), (2.2, 0.3), (2.6, 1.6), (1.0, 2.2), (0, 1.3)]  # irregular pentagon
 
 
@@ -164,16 +165,16 @@ L = dict(
     ican="I can count the sides of a 2D shape and use them to name the shape.",
     ccss="1.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 2",
-    warm_domains=["Number", "Add", "Subtract", "Measure"],
+    warm_domains=["Number", "Add", "Time", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">6, 7, 8, {SBOX}</p>', a="9", slide="What comes next? 6, 7, 8, ___"),
-             high=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___")),
+        dict(low=dict(q=f'<p class="big">4 tens 6 ones = {SBOX}</p>', a="46", slide="4 tens 6 ones = ___"),
+             high=dict(q=f'What comes next?<p class="big">108, 109, {SBOX}</p>', a="110", slide="What comes next? 108, 109, ___")),
         dict(low=dict(q=f'<p class="big">4 + 3 = {SBOX}</p>', a="7", slide="4 + 3 = ___"),
              high=dict(q=f'<p class="big">23 + 10 = {SBOX}</p>', a="33", slide="23 + 10 = ___")),
-        dict(low=dict(q=f'<p class="big">9 − 2 = {SBOX}</p>', a="7", slide="9 − 2 = ___"),
-             high=dict(q=f'<p class="big">50 − 20 = {SBOX}</p>', a="30", slide="50 − 20 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(4)}</div> {SBOX} cubes', a="4 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'What day comes after <b>Wednesday</b>?{choices(["Thursday", "Tuesday"])}', a="Thursday", slide="What day comes after Wednesday? Thursday or Tuesday?"),
+             high=dict(q=f'3 hours after 9 o’clock is<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="3 hours after 9 o’clock is ___ o’clock")),
+        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a palm tree", "a chair"])}', a="a palm tree", slide="Which is taller: a palm tree or a chair?"),
+             high=dict(q=f'Ribbon 11 cubes, rope 9 cubes, string 13 cubes. Which is the <b>shortest</b>?{choices(["ribbon", "rope", "string"])}', a="the rope (9 cubes)", slide="Ribbon 11 cubes, rope 9 cubes, string 13 cubes. Which is the shortest?")),
     ],
     prereq=[
         dict(q=f'What is this shape called? <div class="vis">{circle_pic()}</div>{choices(["circle", "square", "triangle"])}', a="circle", slide="What is this shape called? circle, square or triangle?"),
@@ -209,10 +210,10 @@ L = dict(
              notes="ASK: 'What do we do before we name a shape?' (count the sides). Mark and count together: 5. SAY: 'It looks like a square, but it has 5 sides. It is a pentagon.' Do not name by look."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the sides of each shape.", svg=svg.side_by_side(shape(PENT, 150, "orange"), shape(TRI, 150, "blue"), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=1, prompt="Count the sides of each shape.", svg=svg.side_by_side(shape(turn(PENT, 36), 150, "orange"), shape(turn(TRI, 90), 150, "blue"), gap=40).replace('<svg ', '<svg data-write="1" ', 1),
              work=sides() + sides(), a="A pentagon has 5 sides. A triangle has 3 sides."),
-        dict(stars=1, prompt="Count the sides. Name it.", svg=shape(SQUARE, 160, "green"), work=sides(), a="A square has 4 sides."),
-        dict(stars=1, prompt="Count the sides. Name the shape.", svg=shape(HEX, 170, "pink"), work=sides(), a="A hexagon has 6 sides."),
+        dict(stars=1, prompt="Count the sides. Name it.", svg=shape(turn(SQUARE, 45), 160, "green"), work=sides(), a="A square has 4 sides."),
+        dict(stars=1, prompt="Count the sides. Name the shape.", svg=shape(turn(HEX, 30), 170, "pink"), work=sides(), a="A hexagon has 6 sides."),
         dict(stars=2, prompt="Tiny says it is a triangle. Right?",
              svg=shape(ARROW, 180, "pink"),
              work=YN_SIDES, a="No. It has 4 sides. A triangle has 3 sides."),
@@ -231,8 +232,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Mark each side. Count. Name it.", svg=shape(PENT_IRR, 170, "blue"), work=NAME, a="It has 5 sides. It is a pentagon."),
-        dict(wide=True, prompt="Kim says it is a square. Right?", svg=shape(KIM5B, 170, "grey"),
-             work=yes_no() + NAME, a="No. It has 5 sides. It is a pentagon."),
+        dict(wide=True, prompt="Kim says it is a square. Right?", svg=shape(KIM6, 170, "grey"),
+             work=yes_no() + NAME, a="No. It has 6 sides. It is a hexagon."),
     ],
 )
 
@@ -244,7 +245,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> pick a start, mark each side once as you count, stop at the start. Name the shape by its number of sides, never by how it looks.</div>
 <h4>Key model</h4><p>A real shape tile: trace each side with a finger and mark it once while counting.</p>
 <h4>Avoid</h4><p>Counting vertices (corners). That is the next step. Keep the words side and corner apart. A curved edge is not a side.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a common 2D shape: circle.</li><li>Straight or curved: A is curved.</li><li>Count reliably to about 12: 9 sticks.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot tell straight from curved, or does not know a 2D shape is flat, stay here. The WR TA pre-teach is essential: give each child a tile, trace and count each side together.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = a straight line on the edge</li><li><b>straight</b> = not curved, not bent</li><li><b>2D shape</b> = a flat shape</li></ul>
@@ -257,8 +258,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Place a counter on each side as it is counted, then count the counters. Go back to a triangle or square, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and a pencil for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: trace, mark, count, name. Leave the ★★★ sticks problem and the 12-sided shapes until counting on regular shapes is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li><li>Kim says it is a square but it has 5 sides. Shows: count over look.</li></ul>
-<h4>Show call</h4><p>Tiny's shape: “Tiny says this is a pentagon. Is Tiny right? Prove it by counting.” (No, a side was missed.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Mark and count an irregular pentagon: 5 sides. Shows: counts and names with the stem.</li><li>Kim says it is a square but it has 6 sides (a hexagon). Shows: count over look.</li></ul>
+<h4>Show call</h4><p>Draw a long, thin shape with 7 sides. “Mo says it has 6 sides. Is Mo right? Prove it by marking each side.” (No: it has 7 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ straight sides.” “I know this shape is a ___ because it has ___ sides.”</p><h4>Support</h4><p>Shape tiles, counters to place on sides, and a pencil to mark each side.</p>""",
 }
@@ -288,7 +289,7 @@ for p, g in zip(L["ido"], [
         ell="Point and trace before explaining; students echo each count.", tier2="Hold a real tile of each shape while counting.", watch="Counting corners instead of sides: trace the line, not the point. Losing the start point: put a dot at the start corner."),
     _gd(point="Mark each side as you count it (Eva's strategy).", say="“Mark it so you do not count it twice.”", student="“I mark each side so I only count it once.”",
         ell="Pre-teach “mark” and “tricky”. Students make a small dash in the air as you mark each side.",
-        tier2="Give a paper copy of the shape to mark with a coloured pencil.",
+        tier2="Give a paper copy of the shape to mark with a colored pencil.",
         watch="Double-counting or skipping on a wonky shape. Response: “Mark each side once. Stop at your first mark.”", stuck="Place a counter on each side, then count the counters."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -298,7 +299,7 @@ for p, g in zip(L["wedo"], [
         watch="Counting each notched end as one side (it is 2). Response: “Trace it. Does the line turn? Then it is a new side.”"),
     _gd(point="With many sides, marking stops you missing one.", say="“How do you know you have counted all the sides?”", student="“Every side has a mark.”",
         ell="Count aloud slowly together, one number per mark. Frame: “This shape has ___ sides.”",
-        tier2="Mark with a coloured pencil; count the marks.",
+        tier2="Mark with a colored pencil; count the marks.",
         watch="Losing the start and counting round twice. Response: “Put a dot at the start. Stop when you get back to it.”",
         stuck="Go back to a 6-sided shape first, then return."),
     _gd(point="Check that every side has a mark.", say="“Look at Tiny's marks. Is every side marked?”", student="“Tiny is wrong. Tiny missed a side. It has 6 sides.”",
@@ -370,7 +371,7 @@ for p, g in zip(L["exit"], [
         tier2="Allow a counter on each side; read the stem aloud.",
         watch="Naming it by look or missing a side. Response: “Mark each side. Stop at your start.”",
         reveals="Counts and names with the stem: a pentagon has 5 sides."),
-    _gd(point="Kim names by look; the shape has 5 sides.",
+    _gd(point="Kim names by look; the shape has 6 sides.",
         ell="Frame: “Kim is wrong. It has ___ sides. It is a ___.”",
         tier2="Read the question aloud; allow counters on the sides.",
         watch="Saying yes because it looks square. Response: “Count the sides. A square has 4.”",

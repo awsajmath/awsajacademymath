@@ -1,0 +1,199 @@
+"""PK4 · Find 0 to 5 (WRM Reception Spring Block 1 Step 2).
+Sources: the teaching slides (how many can you see? a dot plate of 5, a box of 4 strawberries: “I can see ___”; where
+can you see 0? numerals, fingers, a fist, a blank card, an empty pot: sort into 0 and not 0), the step page (notes and
+guidance, key questions, sentence stems, adult-led learning: find a partner with the same amount, skittles and bean bags
+in a bucket, sort zero and not zero cards, the give-away game on five frames) and its Guide D teaching guide.
+All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, track, hand, match, pkpic, INK
+from defs._pk_b3 import V, opts, shape, dish, fishbowl, fist, blank, dotcard, dplate, hoops_txt, act, skycard
+import svg
+
+
+def _bucket(n, s=200):
+    """a bucket with n bean bags inside (0 = empty)."""
+    body = "".join(pkpic("beanbag", s * 0.3 + (i % 3) * s * 0.2, s * 0.32 - (i // 3) * s * 0.14, s * 0.24, ["#e8524a", "#2f6fd1", "#3fae5a", "#f2c300", "#7b4bb7"][i]) for i in range(n))
+    body += (f'<path d="M{s*0.12},{s*0.4} L{s*0.88},{s*0.4} L{s*0.78},{s*0.96} L{s*0.22},{s*0.96} Z" fill="#7a4bb7" stroke="{INK}" stroke-width="2.4"/>'
+             f'<ellipse cx="{s*0.5}" cy="{s*0.4}" rx="{s*0.38}" ry="{s*0.06}" fill="#9b72cf" stroke="{INK}" stroke-width="2.4"/>')
+    return svg._svg(s, s, body)
+
+
+L = dict(
+    id="PK_Find_0_to_5", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "numbertrack", "dots"],
+    grade="PK4",
+    title="Find 0 to 5",
+    ican="I can find how many, from 0 to 5.",
+    ccss="K.CC.B.4, K.CC.B.5",
+    wrm="WRM Reception · Spring Block 1 · Step 2",
+    warm_domains=["Time", "Number"],
+    prereq=[
+        dict(q=f'Circle the card that shows zero.{V(side(dotcard(2, 100), blank(100, 100), dotcard(4, 100), gap=30))}', a="the empty card (in the middle)",
+             slide="Circle the card that shows zero."),
+        dict(q=f'Count the fingers.{V(hand(3, 150))}', a="3", slide="Count the fingers."),
+    ],
+    intro=dict(
+        vocab=[("how many", "the number we count"), ("zero", "none, nothing there"), ("count", "say one number for each thing")],
+        svg=track(0, 5, s=80),
+        rule="We can find 0, 1, 2, 3, 4 or 5 in many ways.",
+        stem="I can see ___.",
+    ),
+    ido=[
+        dict(prompt="Count each dot.", svg=dplate(pts=[(-0.7, -0.8), (-0.7, -0.1), (-0.7, 0.6), (0.1, 0.6), (0.8, 0.6)], s=230),
+             a="5. “I can see 5.”",
+             notes="SHOW the dot plate. Touch and count each dot: '1, 2, 3, 4, 5.' SAY: 'I can see 5.' "
+                   "Show 5 fingers and the 5 card. All say: 'I can see 5.'"),
+        dict(prompt="Count the strawberries.", svg=frame(stack(line_of("strawberry", 2, s=90, gap=40), line_of("strawberry", 2, s=90, gap=40), gap=20), pad=20),
+             a="4. “I can see 4.”",
+             notes="SHOW the box of strawberries. Count: '1, 2, 3, 4.' SAY: 'I can see 4.' Find the 4 card on the track. "
+                   "ASK: 'How many fingers show 4?'"),
+    ],
+    wedo=[
+        dict(prompt="Sort: 0 or not 0.", svg=hoops_txt(("0", "not 0"), inside=((blank(60, 70), fist(80)), (numcard(2, w=60, h=70, fs=50), hand(3, 80))), w=270, h=160),
+             a="0: the blank card and the fist. Not 0: the 2 card and 3 fingers.",
+             notes="Give out cards: numerals, dot cards, fingers, a blank card, a fist. A child names a card and puts it in a hoop. "
+                   "ASK: 'How many? Is it zero?' Frame: 'I can see ___.'"),
+        dict(prompt="Count the bean bags in the bucket.", svg=side(_bucket(2, 200), _bucket(0, 200), gap=60),
+             a="2 bean bags, then 0 bean bags (zero)",
+             notes="Throw 3 bean bags at a bucket outside. Count how many land in. ASK: 'How many in the bucket?' "
+                   "Then a turn where none land in: 'Zero bean bags.' Children record their score with a numeral card."),
+        dict(prompt="Find your partner: the same amount.", svg=side(numcard(3, w=90, h=110, fs=76), dotcard(3, 110), hand(3, 130), gap=36),
+             a="3, 3 dots and 3 fingers show the same amount",
+             notes="Give each child a card (numerals, dots, fingers, 0 to 5). SAY: 'Find a partner with the same amount.' "
+                   "ASK: 'How do you know it is the same?' Frame: 'I counted 3. You have 3.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the balls. Circle the number.", svg=stack(line_of("ball", 2, s=80, gap=30), numcards([1, 2, 3], w=64, h=76, fs=54, gap=26, write=False), gap=24, write=True),
+             a="2"),
+        dict(stars=1, prompt="Circle the card that shows 0.", svg=side(dotcard(3, 100), blank(100, 100), dotcard(1, 100), gap=36, write=True),
+             a="the empty card (in the middle)"),
+        dict(stars=2, prompt="Match the cards with the same amount.", svg=match([hand(2, 100), blank(80, 90)], [0, 2], gap=60),
+             a="2 fingers to 2; the empty card to 0"),
+        dict(stars=3, prompt="Count the fish. Circle the number.", svg=stack(fishbowl(0, 140), numcards([0, 1, 2], w=64, h=76, fs=54, gap=26, write=False), gap=18, write=True),
+             a="0"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle the card that shows zero.", svg=side(dotcard(4, 120), blank(120, 120), hand(2, 140), gap=60, write=True), work="",
+             a="the empty card; on each card: 4, 0, 2"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+L["warm4"] = [
+    dict(q=f'Circle the <b>night</b> picture.{V(opts(skycard(False, 120), skycard(True, 120), gap=40))}', a="the dark sky with the moon (on the right)",
+         slide="Circle the night picture.", strand="Time", when="last week", calc=False),
+    dict(q=f'Count each dot.{V(dplate(4, s=140))}', a="4", slide="Count each dot.", strand="Number", when="last month", calc=False),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
+L["student_intro"] = "In this lesson we will find how many, from 0 to 5."
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 1 · Step 2 · Find 0 to 5"
+L["guide_url"] = "https://drive.google.com/file/d/1oI3C35gASLnyJzveP0zMPtjUiVfRcmQk/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We find any amount from 0 to 5 shown in different ways (dots, objects, fingers, a numeral, a blank card): “I can see ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a blank card and a fist show zero.</div>
+<h4>Key model</h4><p>Mixed cards (numerals, dots, fingers, a blank card) and 2 hoops: 0 and not 0.</p>
+<h4>Avoid</h4><p>1 more, 1 less and adding: this step is finding amounts.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: night, dots to 4.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Point to the card that shows zero.</li><li>Count 3 fingers.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child does not know zero, go back to Step 1: an empty five frame and the 0 card.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many</b> = the number we count</li><li><b>zero</b> = none, nothing there</li><li><b>count</b> = say one number for each thing</li></ul>
+<h4>Teacher words</h4><ul><li>“How many can you see?”</li><li>“Where can you see zero?”</li><li>“How many different ways can you find 3?”</li></ul>
+<h4>Resources</h4><p>Picture, dot, finger and numeral cards 0 to 5, blank cards, 2 hoops, bean bags and a bucket, five frames, None the Number (book).</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>A dot plate of 5: touch and count.</li><li>A box of 4 strawberries.</li><li>Say “I can see ___.” each time.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts a dot twice:</b> “Touch each dot once.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Sort 0 and not 0, bean bags in a bucket, find a partner with the same amount.</p>
+<h4>Watch for</h4><ul><li><b>Misses zero (a blank card, a fist):</b> “How many can you see? None. That is 0.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and a 0 to 5 track on the tables. Check every child's first ★ within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: count and circle the number, find 0. Leave the empty bowl (★★★) for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, on the carpet)</h4><ul><li>“How many on each card?” 4, 0, 2.</li><li>“Which card shows zero? Which hoop?” The blank card, in the 0 hoop.</li></ul>
+<h4>Show call</h4><p>Show an empty hand. “How many fingers? Where does it go?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“I can see ___.” “I counted ___.”</p><h4>Support</h4><p>Counters to place on each picture.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning.",
+                      tier2="Read every question aloud. Let children point first. Help: “Is it light or dark?”; touch each dot.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="We find the card with zero.", steps=["Look at each card.", "Find the card with no dots.", "Circle it."],
+        tools=[{"k": "tenframe", "count": 0}],
+        point="Zero means none. An empty card has no dots, so it shows 0.", say="“Which card shows zero? How do you know?”", ell="Frame: “There are zero dots.”",
+        tier2="Hold up real cards.", watch="Circling 2 dots. Response: “Zero is none. Which card has none?”",
+        stuck="Gate: if zero is not secure, re-run Step 1 with an empty five frame and the 0 card."),
+    _gd(intro="We count the fingers.", steps=["Touch each finger.", "Say one number for each.", "Say the last number: 3."],
+        tools=[{"k": "counters", "n": 3, "color": "red"}],
+        point="Count the fingers that are up: one number for each.", say="“How many fingers? How do you know?”", ell="Show 3 fingers with the class.",
+        tier2="Hold up your own 3 fingers and count.", watch="Counting the thumb that is down. Response: “Count only the fingers that are up.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="We can find 0 to 5 in many ways.",
+                       ell="Pre-teach 3 words: how many (open hands), zero (empty hands), count (touch each).",
+                       student="“I can see ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Use real objects and a five frame.")
+for p, g in zip(L["ido"], [
+    _gd(intro="We count the dots on the plate.",
+        steps=["Touch the first dot: 1.", "Touch each dot: 2, 3, 4, 5.", "Say: “I can see 5.”"],
+        tools=[{"k": "dots", "n": 5}, {"k": "tenframe", "count": 5}],
+        point="Touch and count: one number for each dot. The last number tells how many: 5.", say="“How many can you see? How do you know?”", student="“I can see 5.”",
+        ell="Show 5 fingers.", tier2="Put a counter on each dot.",
+        watch="Touching a dot twice. Response: “One number for each dot. Put a counter on it.”"),
+    _gd(intro="We count the strawberries.",
+        steps=["Count the top row: 1, 2.", "Count the next row: 3, 4.", "Say: “I can see 4.”"],
+        tools=[{"k": "tenframe", "count": 4}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 4}],
+        point="Count to find 4: keep counting across both rows.", say="“How many strawberries? How do you know?”", student="“I can see 4.”",
+        ell="Frame: “I can see ___.”", tier2="Count real strawberries or counters.",
+        watch="Starting again at the new row. Response: “The first ones are counted. Keep counting: 3, 4.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="We sort cards into 0 and not 0.",
+        steps=["Name the card.", "Count: how many?", "Put it in a hoop.", "Say: “I can see ___.”"],
+        tools=[{"k": "tenframe", "count": 0}],
+        point="Zero means none: a blank card and a fist both show none.", say="“Is it zero? How do you know?”", student="“I can see 0.”",
+        ell="Forced choice: “0 or not 0?”", tier2="Start with the blank card and the 2 card.",
+        watch="Putting the fist in not 0. Response: “How many fingers can you see? None. So it is 0.”"),
+    _gd(intro="We count the bean bags in the bucket.",
+        steps=["Count the bean bags: 2.", "Look at the empty bucket.", "Say: “There are zero bean bags.”"],
+        tools=[{"k": "counters", "n": 2, "color": "red"}],
+        point="When none land in, there are no bean bags in the bucket, so the score is 0.", say="“How many in the bucket? How do you know?”", student="“I can see 0.”",
+        ell="Frame: “There are ___ bean bags.”", tier2="Count bean bags out of a real bucket.",
+        watch="Counting the bucket. Response: “We count the bean bags inside, not the bucket. None: 0.”"),
+    _gd(intro="We find the same amount.",
+        steps=["Count your card.", "Find a card with the same number.", "Say: “I counted 3. You have 3.”"],
+        tools=[{"k": "dots", "n": 3}, {"k": "numbertrack", "from": 0, "to": 5, "marker": 3}],
+        point="3 dots, 3 fingers and the numeral 3 are the same amount: count each to check.", say="“How do you know it is the same?”", student="“I counted 3.”",
+        ell="Frame: “I counted ___.”", tier2="Give cards 0 to 3 only.",
+        watch="Matching by color. Response: “Color does not tell how many. Count. Is it the same number?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we count the balls.",
+        steps=["Touch each ball.", "Say how many: 2.", "Circle 2."],
+        tools=[{"k": "numbertrack", "from": 0, "to": 5, "marker": 2}],
+        point="Count the balls: one number each. The last number is how many.", ell="Frame: “I can see 2.”", tier2="Put a counter on each ball.",
+        tell="“Touch each one.”", watch="Circling 1. Response: “Count again. Touch each one.”"),
+    _gd(intro="In this problem we find 0.",
+        steps=["Look at each card.", "Find the card with no dots.", "Circle it."],
+        tools=[{"k": "tenframe", "count": 0}],
+        point="An empty card shows 0: there are no dots.", ell="Frame: “There are zero dots.”", tier2="Count the dots on each card together.",
+        tell="“Look for none.”", watch="Circling 1 dot. Response: “1 dot is something. Zero is none.”"),
+    _gd(intro="In this problem we match the same amount.",
+        steps=["Count the fingers: 2.", "Draw a line to 2.", "Look at the empty card: 0.", "Draw a line to 0."],
+        tools=[{"k": "numbertrack", "from": 0, "to": 5}],
+        point="★★ Match an amount to its numeral: count, then find the number.", ell="Frame: “I counted ___.”", tier2="Do the first line together.",
+        tell="“Start at the dot.”", watch="Matching the empty card to 2. Response: “How many on the card? None: that is 0.”"),
+    _gd(intro="In this problem we count the fish.",
+        steps=["Look in the bowl.", "Count the fish: none.", "Circle 0."],
+        tools=[{"k": "numbertrack", "from": 0, "to": 5, "marker": 0}],
+        point="★★★ No fish in the bowl means 0: zero is how many when there are none.", ell="Frame: “There are zero fish.”", tier2="Use a real bowl with no fish.",
+        tell="“Zero can be an answer.”", watch="Circling 1. Response: “Can you see a fish? None. So 0.”",
+        reveals="Accepts 0 as a count."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="Find the card that shows zero.",
+        steps=["Count each card: 4, 0, 2.", "Circle the card with zero.", "Say which hoop: 0."],
+        tools=[{"k": "numbertrack", "from": 0, "to": 5}],
+        point="Find amounts 0 to 5 and spot zero: none.", reveals="Counts each card and sorts the blank card into 0.",
+        ell="Frame: “I can see ___.”", tier2="Let the child touch each dot.",
+        watch="Saying 1 for the blank card. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [_E[0], _E[1], w.shape_pick("square", ["circle", "square", "triangle"], "square", when="last month"), w.heavy("feather", "teddy", "right", when="last term")])

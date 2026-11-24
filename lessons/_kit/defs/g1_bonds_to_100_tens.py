@@ -18,13 +18,13 @@ L = dict(
     ican="I can use bonds to 10 to find bonds to 100 in tens.",
     ccss="1.NBT.B.2, 1.NBT.C.4, K.OA.A.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 4",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Data", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 tens = {SBOX}</p>', a="60", slide="6 tens = ___"),
-             high=dict(q=f'<p class="big">47 = {SBOX} tens {SBOX} ones</p>', a="4 tens 7 ones", slide="47 = ___ tens ___ ones")),
-        dict(low=dict(q=f'<p class="big">5 + 4 = {SBOX}</p>', a="9", slide="5 + 4 = ___"),
-             high=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+        dict(low=dict(q=f'How many days are in a week?<p class="big">{SBOX} days</p>', a="7", slide="How many days are in a week? ___ days"),
+             high=dict(q=f'Tomorrow is <b>Friday</b>. What day is today?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Tomorrow is Friday. What day is today? Thursday or Saturday?")),
+        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓"),
+             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗</p>', a="✗ (5 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗")),
+        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a camel", "a cat"])}', a="a camel", slide="Which is taller: a camel or a cat?"),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
              high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),
@@ -45,14 +45,14 @@ L = dict(
              notes="SAY: '3 sticks and 7 sticks: 3 + 7 = 10 sticks.' Count in tens: '10, 20, 30 ... 100.' 'Same digits. Now they are tens: 30 + 70 = 100.'"),
         dict(prompt="What bonds can you see?", svg=tens2(1, 9, s=14), work=eqs("1 + 9 = {B}", "10 + {B} = 100"), a="1 + 9 = 10 · 10 + 90 = 100",
              notes="THINK ALOUD: '1 ten and 9 tens. 1 + 9 = 10, so 10 + 90 = 100.' Write the ones bond above the tens bond."),
-        dict(prompt="How many more to make 100?", svg=rek(4, r=8), work=eq("40 + {B} = 100"), a="60",
-             notes="DO: Count the red rows in tens: 40. ASK: 'How many white rows?' 6 rows: 60. SAY: '4 + 6 = 10, so 40 + 60 = 100.' All 100 beads stay."),
+        dict(prompt="How many more to make 100?", svg=rek(7, r=8), work=eq("70 + {B} = 100"), a="30",
+             notes="DO: Count the red rows in tens: 70. ASK: 'How many white rows?' 3 rows: 30. SAY: '7 + 3 = 10, so 70 + 30 = 100.' All 100 beads stay."),
     ],
     wedo=[
         dict(prompt="Write the bond to 100.", svg=hsq(5, cell=20), work=eq("{B} + {B} = 100"), a="50 + 50 = 100",
              notes="ASK: 'How many rows are yellow? 5 tens: 50. How many white? 50.' Partners say: 'If 5 + 5 = 10, then 50 + 50 = 100.'"),
-        dict(prompt="How many more to make 100?", svg=rek(8, r=8), work=eq("80 + {B} = 100"), a="20",
-             notes="ASK: 'What goes with 8 to make 10? 2. So 80 + 20 = 100.' Count the white rows to check."),
+        dict(prompt="How many more to make 100?", svg=rek(9, r=8), work=eq("90 + {B} = 100"), a="10",
+             notes="ASK: 'What goes with 9 to make 10? 1. So 90 + 10 = 100.' Count the white row to check: 1 row is 10."),
         dict(prompt="Tiny says: “3 + 7 = 10, so 30 + 7 = 100.” What mistake has Tiny made?", work=lines(1) + eq("30 + {B} = 100"),
              a="Tiny only made one number into tens. 30 + 70 = 100.",
              notes="ASK: 'Is 30 + 7 really 100? It is 37!' SAY: 'Both numbers become tens: 30 and 70.' Build it with rods to check."),
@@ -62,13 +62,13 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="How many more to make 100?", svg=rek(6, r=8), work=eq("60 + {B} = 100"), a="40"),
         dict(stars=1, prompt="What bonds can you see?", svg=tens2(2, 8, s=14), work=eqs("2 + 8 = {B}", "20 + 80 = {B}"), a="10 · 100"),
-        dict(stars=1, prompt="Fill in the missing numbers.", work=eqs("7 + {B} = 10", "70 + {B} = 100"), a="3 · 30"),
-        dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{B} + 10 = 100", "100 = 40 + {B}", "50 + {B} = 100"), a="90 · 60 · 50"),
+        dict(stars=1, prompt="Fill in the missing numbers.", work=eqs("5 + {B} = 10", "50 + {B} = 100"), a="5 · 50"),
+        dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{B} + 10 = 100", "100 = 40 + {B}", "{B} + 20 = 100"), a="90 · 60 · 80"),
         dict(stars=2, prompt="Use the bond to 10.", work=eqs("{S} + {S} = 10, so", "{S} + {S} = 100.", "{S} + {S} = 10, so", "{S} + {S} = 100."), a="Any 2, e.g. 6 + 4 = 10, 60 + 40 = 100 · 9 + 1 = 10, 90 + 10 = 100"),
         dict(stars=2, prompt="Complete the pattern. What do you notice?", work=eqs("10 + 90 = 100", "20 + {B} = 100", "30 + {B} = 100", "40 + {B} = 100"),
              a="80 · 70 · 60: one number goes up 10, the other goes down 10."),
-        dict(stars=3, prompt="Tiny says: “2 + 80 = 100.” Is Tiny right?", svg=tens2(2, 8, s=12), work=yes_no() + eq("{B} + 80 = 100"),
-             a="No. 2 + 80 = 82. 20 + 80 = 100."),
+        dict(stars=3, prompt="Tiny says: “6 + 40 = 100.” Is Tiny right?", svg=tens2(6, 4, s=12), work=yes_no() + eq("{B} + 40 = 100"),
+             a="No. 6 + 40 = 46. 60 + 40 = 100."),
         dict(stars=3, prompt="Write 3 different bonds to 100. Use tens.", work=eqs("{B} + {B} = 100", "{B} + {B} = 100", "{B} + {B} = 100"),
              a="Any 3, e.g. 10 + 90, 50 + 50, 70 + 30"),
     ],
@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> same digits, now counting tens. BOTH numbers become tens: 30 + 7 is not 100. Tiny's 2 + 80 = 100 is wrong.</div>
 <h4>Key model</h4><p>Tens rods to 100, then the 100-bead rekenrek (100 stays whole and visible).</p>
 <h4>Avoid</h4><p>Bonds to 100 that are not tens (45 + 55): later.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 3 + 7.</li><li>1 ten = 10 ones.</li><li>Count in tens to 100.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach (recall all bonds to 10) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones</li><li><b>hundred</b> = 10 tens</li><li><b>bond to 100</b> = 2 numbers that make 100</li></ul>
@@ -100,11 +100,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the bond off rods and the rekenrek, and ___ + ___ = 100. Leave the pattern and own bonds (★★★) until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40 + 60 = 100, 4 tens + 6 tens. Shows: reads and states the tens bond.</li><li>80 + 20 = 100. Shows: maps the bond to 10 to 100 with reasons.</li></ul>
-<h4>Show call</h4><p>“Tiny says 2 + 80 = 100. What do you think?”</p>""",
+<h4>Show call</h4><p>Tiny says: “2 + 8 = 10, so 2 + 80 = 100.” “Do you agree? Fix it.” (No: 20 + 80 = 100.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = 10, then ___ + ___ = 100.”</p><h4>Support</h4><p>Tens rods, a rekenrek or hundred square, a bonds to 10 strip.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow base 10 and cubes.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds to 10.", say="“What goes with 3 to make 10?”", ell="Frame: “3 and 7 make 10.”", tier2="Fill a ten frame: 3 red, count the empty squares.",
         watch="Writing 13. Response: “3 and what make 10?”", stuck="Gate: if bonds to 10 are slow, run the TA pre-teach first."),
@@ -121,14 +121,14 @@ for p, g in zip(L["ido"], [
         ell="Point to each group: “3 tens, 7 tens.”", tier2="Students split 10 real rods 3 and 7.", watch="Writing 37. Response: “Count all the rods in tens.”"),
     _gd(point="1 ten and 9 tens.", say="“1 + 9 = 10, so 10 + 90 = 100.”", student="“10 + 90 = 100.”", ell="Frame: “1 ten and 9 tens make 10 tens.”",
         tier2="Cover the 9 rods, count 1; uncover, count on in tens.", watch="Writing 9 for 90. Response: “9 rods. Each is 10.”"),
-    _gd(point="Read the bond off the rekenrek.", say="“How many white rows?”", student="“40 + 60 = 100.”", steps="1. Count red rows: 4 tens, 40. 2. Count white rows: 6 tens, 60. 3. 40 + 60 = 100.",
-        ell="Teach “row”: run a finger along it.", tier2="Cover the red rows and count the white ones.", watch="Writing 6. Response: “6 rows of 10 is 60.”"),
+    _gd(point="Read the bond off the rekenrek.", say="“How many white rows?”", student="“70 + 30 = 100.”", steps="1. Count red rows: 7 tens, 70. 2. Count white rows: 3 tens, 30. 3. 70 + 30 = 100.",
+        ell="Teach “row”: run a finger along it.", tier2="Cover the red rows and count the white ones.", watch="Writing 3. Response: “3 rows of 10 is 30.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Half of 100: 50 + 50.", say="“How many rows are yellow?”", student="“If 5 + 5 = 10, then 50 + 50 = 100.”", ell="Partners say the stem together.",
         tier2="Count the yellow rows with a finger.", watch="Writing 5 + 5. Response: “Each row is 10.”"),
-    _gd(point="How many more tens to 100.", say="“What goes with 8 to make 10?”", student="“80 + 20 = 100.”", ell="Frame: “8 and 2 make 10.”",
-        tier2="Count the white rows.", watch="Writing 2. Response: “2 rows of 10.”"),
+    _gd(point="How many more tens to 100.", say="“What goes with 9 to make 10?”", student="“90 + 10 = 100.”", ell="Frame: “9 and 1 make 10.”",
+        tier2="Count the white row.", watch="Writing 1. Response: “1 row of 10 is 10.”"),
     _gd(point="Both numbers must be tens.", say="“Is 30 + 7 really 100?”", student="“Tiny made only 30 into tens. It is 30 + 70.”",
         ell="Frame: “Tiny is wrong because ___.”", tier2="Build 30 + 7 with base 10: it is 37.", watch="Agreeing with Tiny. Response: “Build it. Count it.”"),
     _gd(point="Check each with its bond to 10.", say="“Which bond is not 10?”", student="“2 + 9 = 11, so 20 + 90 is not 100.”", ell="Teach “NOT”: shake head.",
@@ -139,8 +139,8 @@ for p, g in zip(L["youdo"], [
         tell="“Count rows, not beads. Each row is 10.”", watch="Writing 4. Response: “4 tens is 40.”"),
     _gd(point="Rods: 2 + 8 and 20 + 80.", ell="Point and say “2 tens, 8 tens”.", tier2="Copy with real rods.", steps="1. Count rods: 2 and 8. 2. 2 + 8 = 10. 3. In tens: 20 + 80 = 100.",
         tell="“First the ones bond, then the tens bond.”", watch="Writing 10 for the second line. Response: “10 tens is 100.”"),
-    _gd(point="Bond to 10, then to 100.", ell="Read both lines aloud.", tier2="Give a bonds to 10 strip.", steps="1. 7 + 3 = 10. 2. Same digits as tens: 70 + 30 = 100.",
-        tell="“The second answer has a 0 too.”", watch="Writing 3 in both. Response: “70 needs 3 tens.”"),
+    _gd(point="Bond to 10, then to 100.", ell="Read both lines aloud.", tier2="Give a bonds to 10 strip.", steps="1. 5 + 5 = 10. 2. Same digits as tens: 50 + 50 = 100.",
+        tell="“Same digit. Now it is tens.”", watch="Writing 5 in both. Response: “50 needs 5 tens: 50.”"),
     _gd(point="★★ Missing number in different places.", ell="Read “100 = 40 + ___” as “100 is 40 and ___”.", tier2="Use the rekenrek for each.",
         steps="1. Find the tens you know. 2. Bond to 10 for that digit. 3. Write it as tens.", tell="“Look out: 100 can be on the left.”",
         watch="Writing 6 for 60. Response: “Tens: 6 tens is 60.”"),
@@ -150,9 +150,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Pattern: one up 10, one down 10.", ell="Teach “goes up” and “goes down” with hands.", tier2="Use the rekenrek: move one row each time.",
         steps="1. 20 + ? : bond for 2 is 8, so 80. 2. Then 70. 3. Then 60.", tell="“What changes? What stays 100?”",
         watch="Writing 90 again. Response: “2 + 9 is not 10.”"),
-    _gd(point="★★★ Spot the error: 2 is not 20.", ell="Frame: “Tiny is wrong. 2 + 80 is 82.”", tier2="Build 2 + 80 with base 10.",
-        steps="1. 2 + 80 = 82, not 100. 2. Circle No. 3. 20 + 80 = 100.", tell="“Is 2 a ten?”", watch="Agreeing with Tiny. Response: “Count it: 80, 81, 82.”",
-        reveals="Rejects the add-a-zero error. Skip if overloaded."),
+    _gd(point="★★★ Spot the error: 6 is not 60.", ell="Frame: “Tiny is wrong. 6 + 40 is 46.”", tier2="Build 6 + 40 with base 10.",
+        steps="1. 6 + 40 = 46, not 100. 2. Circle No. 3. 60 + 40 = 100.", tell="“Is 6 a ten?”", watch="Agreeing with Tiny. Response: “Count it: 40, 41 ... 46.”",
+        reveals="Knows both numbers must be tens. Skip if overloaded."),
     _gd(point="★★★ Find bonds yourself.", ell="Frame: “___ + ___ = 100.”", tier2="Allow the rekenrek.", steps="1. Think of a bond to 10. 2. Make both numbers tens. 3. Do 3 different ones.",
         tell="“Make each bond different.”", watch="Writing 50 + 50 three times. Response: “Can you find a new one?”", reveals="Works systematically. Skip if overloaded."),
 ]): p["guide"] = g

@@ -16,16 +16,16 @@ L = dict(
     ican="I can divide a decimal by a whole number by sharing each place value column, exchanging when I need to.",
     ccss="5.NBT.B.7",
     wrm="WRM Year 6 · Spring Block 3 · Step 8",
-    warm_domains=["Times", "Divide", "Decimals", "× 10, × 100"],
+    warm_domains=["Fractions", "Measurement", "Geometry", "Patterns"],
     warm=[
-        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
-             high=dict(q=f'<p class="big">8 × 12 = {BOX}</p>', a="96", slide="8 × 12 = ___")),
-        dict(low=dict(q=f'<p class="big">84 ÷ 4 = {BOX}</p>', a="21", slide="84 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">645 ÷ 5 = {BOX}</p>', a="129", slide="645 ÷ 5 = ___")),
-        dict(low=dict(q=f'<p class="frame">The value of the 3 in 4.37 is {SBOX}</p>', a="0.3 (3 tenths)", slide="The value of the 3 in 4.37 is ___"),
-             high=dict(q=f'<p class="frame">The value of the 7 in 12.07 is {SBOX}</p>', a="0.07 (7 hundredths)", slide="The value of the 7 in 12.07 is ___")),
-        dict(low=dict(q=f'<p class="big">3.6 × 10 = {BOX}</p>', a="36", slide="3.6 × 10 = ___"),
-             high=dict(q=f'<p class="big">0.45 × 100 = {BOX}</p>', a="45", slide="0.45 × 100 = ___")),
+        dict(low=dict(q=f'Circle the bigger fraction.{choices(["⅜", "⅝"])}', a="⅝", slide="Which is bigger: ⅜ or ⅝?"),
+             high=dict(q=f'Circle the bigger fraction.{choices(["⅔", "¾"])}', a="¾ (it is ¼ from 1; ⅔ is ⅓ from 1)", slide="Which is bigger: ⅔ or ¾?")),
+        dict(low=dict(q=f'<p class="big">6 kg = {BOX} g</p>', a="6,000", slide="6 kg = ___ g"),
+             high=dict(q=f'<p class="frame">4,500 g = {SBOX} kg {SBOX} g</p>', a="4 kg 500 g", slide="4,500 g = ___ kg ___ g")),
+        dict(low=dict(q=f'How many lines of symmetry does a rectangle have?<p class="big">{BOX}</p>', a="2", slide="How many lines of symmetry does a rectangle have?"),
+             high=dict(q=f'How many lines of symmetry does a regular hexagon have?<p class="big">{BOX}</p>', a="6", slide="How many lines of symmetry does a regular hexagon have?")),
+        dict(low=dict(q=f'Rule: add 25.<p class="big">40, 65, 90, {BOX}</p>', a="115", slide="Rule: add 25. 40, 65, 90, ___"),
+             high=dict(q=f'Rule: subtract 15.<p class="big">200, 185, 170, {SBOX}, {SBOX}</p>', a="155, 140", slide="Rule: subtract 15. 200, 185, 170, ___, ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">24 ÷ 2 = {BOX}</p>', a="12", slide="24 ÷ 2 = ___"),
@@ -37,7 +37,7 @@ L = dict(
                ("exchange", "swap 1 one for 10 tenths")],
         svg=dpv([0, 1, 2], groups=2, labels="0.24 ÷ 2 = 0.12"),
         rule="Share each column into equal groups, starting with the biggest. Exchange what is left over. Keep the decimal point in line.",
-        stem="___ shared into ___ equal groups is ___ each.",
+        stem="I know ___ ÷ ___ = ___, so I also know ___ ÷ ___ = ___.",
     ),
     ido=[
         dict(prompt="24 ÷ 2 = 12. What is 2.4 ÷ 2? What is 0.24 ÷ 2?",
@@ -55,17 +55,17 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Work out 4.08 ÷ 4.",
-             svg=dpv([1, 0, 2], groups=4, gap=34, r=15),
+             svg=dpv([4, 0, 8], per_row=4, gap=34, r=15),
              work=S("4.08 ÷ 4 = □"), a="1.02",
-             notes="ASK: “How many tenths in each group?” None. “Write 0 to hold the place: 1.02, not 1.2.”"),
+             notes="Partners share the counters into 4 rows. ASK: “How many tenths in each group?” None. “Write 0 to hold the place: 1.02, not 1.2.”"),
         dict(prompt="Work out 6.45 ÷ 3 with short division.",
              svg=bus("6.45", 3),
              work=S("6.45 ÷ 3 = □"), a="2.15",
              notes="Partners: “6 ÷ 3 = 2. Point up. 4 ÷ 3 = 1 r 1: exchange. 15 ÷ 3 = 5.” 2.15."),
-        dict(prompt="Work out 4.2 ÷ 4. Add a zero to keep going.",
+        dict(prompt="Work out 4.2 ÷ 4. Exchange the tenths left over for hundredths.",
              svg=bus("4.20", 4),
              work=S("4.2 ÷ 4 = □"), a="1.05",
-             notes="ASK: “2 tenths ÷ 4?” 0, with 2 left. “Exchange for 20 hundredths: 4.2 = 4.20.” 20 ÷ 4 = 5. Answer 1.05."),
+             notes="ASK: “2 tenths ÷ 4?” 0, with 2 left. “Exchange 2 tenths for 20 hundredths. 4.2 has 0 hundredths, so the hundredths column is there to use: 4.2 = 4.20.” 20 ÷ 4 = 5. Answer 1.05."),
         dict(prompt="36 ÷ 6 = 6. Use this to complete.",
              work=S("3.6 ÷ 6 = □", "0.36 ÷ 6 = □"), a="0.6 and 0.06",
              notes="ASK: “3.6 is 10 times smaller than 36. So the answer is?” 0.6. “0.36 is 100 times smaller.” 0.06."),
@@ -102,29 +102,29 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 3 · Step 8 · Divide decimals by integers"
 L["guide_url"] = "https://drive.google.com/file/d/11cAw9SjFX29fFX3Zy4Ju8Mk335LX1yO7/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Divide a decimal by a whole number by sharing each column (ones, tenths, hundredths) into equal groups, exchanging what is left over, with the decimal point lined up. “___ shared into ___ equal groups is ___ each.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Divide a decimal by a whole number by sharing each column (ones, tenths, hundredths) into equal groups, exchanging what is left over, with the decimal point lined up. “I know ___ ÷ ___ = ___, so I also know ___ ÷ ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> an empty column needs a 0 to hold the place (4.08 ÷ 4 = 1.02, not 1.2). The point goes straight up.</div>
 <h4>Key model</h4><p>Place value counters shared into rows → short division on squared paper.</p>
-<h4>Avoid</h4><p>Short division before the counters make sense. Moving the point.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, decimal place value, × 10 and × 100.</p>""",
+<h4>Avoid</h4><p>Short division before the counters make sense. Saying “move the point”: the point stays and lines up.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, number patterns.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>24 ÷ 2 = 12.</li><li>1 one = 10 tenths.</li><li>96 ÷ 3 = 32 by short division.</li></ul>
 <div class="dnm"><b>Gate:</b> students must know 1 one = 10 tenths and use short division with whole numbers. If not, run the TA Pre-teach with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1</li><li><b>hundredth</b> = 0.01</li><li><b>exchange</b> = swap 1 one for 10 tenths (or 1 tenth for 10 hundredths)</li></ul>
 <h4>Routine</h4><p>Make it with counters → share the biggest column → exchange leftovers → next column → read one group.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>24 ÷ 2 → 2.4 ÷ 2 → 0.24 ÷ 2: 10 times smaller.</li><li>3.96 ÷ 3: share each column, no exchange.</li><li>5.28 ÷ 4: exchange 1 one for 10 tenths.</li></ol>
-<h4>Watch for</h4><ul><li><b>Leftover ignored:</b> “1 one is left. Exchange it for 10 tenths.”</li><li><b>Point moved:</b> “Drop the point straight up into the answer.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Leftover ignored:</b> “1 one is left. Exchange it for 10 tenths.”</li><li><b>Point in the wrong place:</b> “Take the point straight up into the answer.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the column and shares. Partner B says what is left and exchanges. Swap.</p>
-<h4>Watch for</h4><ul><li><b>1.2 for 4.08 ÷ 4:</b> “No tenths in each group: write 0.”</li><li><b>Stops at a remainder:</b> “Add a 0 and exchange into hundredths.”</li></ul>
+<h4>Watch for</h4><ul><li><b>1.2 for 4.08 ÷ 4:</b> “No tenths in each group: write 0.”</li><li><b>Stops at a remainder:</b> “Exchange the tenths left over for hundredths: 2 tenths = 20 hundredths.”</li></ul>
 <h4>If stuck</h4><p>Back to counters: “Make 4.2. Share into 4 rows.”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and squared paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: sharing with counters and short division without exchange. Leave ★★★ until exchange is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7.32 ÷ 3 = 2.44. Shows: exchange with the point lined up.</li><li>82.4 ÷ 4 = 20.6. Shows: scales the answer by 10.</li></ul>
-<h4>Show call</h4><p>Jo's 4.12 ÷ 2 = 2.6: “Where did the 0 go?”</p>""",
+<h4>Show call</h4><p>Show two answers to 6.12 ÷ 3: 2.4 and 2.04. “Which is right? Why does the zero matter?” (2.04)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“___ shared into ___ equal groups is ___ each.” “I exchange 1 ___ for 10 ___.”</p><h4>Support</h4><p>Place value counters, a place value chart, squared paper.</p>""",
+<h4>Sentence stems</h4><p>“I know ___ ÷ ___ = ___, so I also know ___ ÷ ___ = ___.” “___ shared into ___ equal groups is ___ each.” “I exchange 1 ___ for 10 ___.”</p><h4>Support</h4><p>Place value counters, a place value chart, squared paper.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a number line.")
 for p, g in zip(L["prereq"], [
     _gd(point="Divide a 2-digit number.", say="“Share 2 tens and 4 ones into 2 groups.”",
         ell="Frame: “24 shared into 2 groups is 12.”", tier2="Base 10 blocks into 2 rows.",
@@ -139,11 +139,11 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Share each column into equal groups. Exchange leftovers. Keep the point in line.",
                        ell="Pre-teach 3 words: tenth, hundredth, exchange. Act out exchange: give 1, get 10.",
-                       student="“___ shared into ___ equal groups is ___ each.” Choral, partner, alone.",
+                       student="“I know ___ ÷ ___ = ___, so I also know ___ ÷ ___ = ___.” “___ shared into ___ equal groups is ___ each.” Choral, partner, alone.",
                        tier2="Counters and a place value chart on the desk. One column at a time.")
 for p, g in zip(L["ido"], [
     _gd(point="10 times smaller number, 10 times smaller answer.", say="“2.4 is 10 times smaller than 24.”",
-        student="“2.4 shared into 2 groups is 1.2 each.”",
+        student="“I know 24 ÷ 2 = 12, so I also know 2.4 ÷ 2 = 1.2.”",
         steps="1. 24 ÷ 2 = 12. 2. 2.4 is 10 times smaller. 3. So 1.2. 4. Then 0.12.",
         ell="Point to each column as you say “ones”, “tenths”.", tier2="Counters: share 2 ones and 4 tenths.",
         watch="Writing 12 for 2.4 ÷ 2. “Is 12 bigger than 2.4? Check the place value.”"),
@@ -160,12 +160,12 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="0 holds the tenths place: 1.02.", say="“How many tenths in each group?”",
-        ell="Frame: “There are no tenths, so I write 0.”", tier2="Counters: show the empty tenths column.",
+        ell="Frame: “There are no tenths, so I write 0.”", tier2="Counters: share 4 ones and 8 hundredths into 4 rows.",
         watch="Writing 1.2. “Where are the 2 hundredths? Hold the tenths with 0.”"),
     _gd(point="Short division with one exchange: 2.15.", say="“4 ÷ 3 = 1, 1 left. Exchange.”",
         ell="Partners say each step aloud.", tier2="Counters alongside the written method.",
         watch="Point in the wrong place. “Point straight up.”"),
-    _gd(point="Add a 0 to keep dividing: 1.05.", say="“4.2 is the same as 4.20.”",
+    _gd(point="Exchange leftover tenths for hundredths: 1.05.", say="“2 tenths left: exchange them for 20 hundredths.”",
         ell="Teach “the same as”.", tier2="Swap 2 tenths for 20 hundredths with counters.",
         watch="Stopping at 1.0 r 2. “Exchange the 2 tenths into hundredths.”"),
     _gd(point="Use a known fact, then scale.", say="“10 times smaller, so the answer is?”",

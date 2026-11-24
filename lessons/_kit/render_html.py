@@ -1,5 +1,5 @@
 """Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
-Same slides as the pptx, plus built-in writing, highlighting and maths tools."""
+Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lessons import LESSONS, FRESH
@@ -63,30 +63,204 @@ def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))
 def bar(label, title, sec):
     return f'<div class="bar" style="background:{SEC[sec]}"><span>{esc(label)}</span><small>{esc(title)}</small></div>'
 
+# ---------- stacked fractions (teacher rule: never "4/6"; numerator over a bar over denominator, same size as the text)
+VULGAR = {"½": (1, 2), "⅓": (1, 3), "⅔": (2, 3), "¼": (1, 4), "¾": (3, 4), "⅕": (1, 5), "⅖": (2, 5), "⅗": (3, 5), "⅘": (4, 5),
+          "⅙": (1, 6), "⅚": (5, 6), "⅐": (1, 7), "⅛": (1, 8), "⅜": (3, 8), "⅝": (5, 8), "⅞": (7, 8), "⅑": (1, 9), "⅒": (1, 10)}
+FRAC_RE = re.compile(r"(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])|([" + "".join(VULGAR) + r"])")
+FRAC_CSS = (".sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}"
+            ".sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}"
+            ".sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}")
+
+
+def frac_html(n, d, whole=None):
+    w = f'<span class="mixw">{whole}</span>' if whole else ""
+    return f'{w}<span class="sfrac"><span class="fn">{n}</span><span class="fd">{d}</span></span>'
+
+
+def stack_fracs(html):
+    """Every "4/6", "1 1/4" and "¾" in the visible text of html becomes a stacked fraction. Tags, attributes, <svg>,
+    <style>, <script>, <template> attributes and URLs are left alone (SVG pictures draw their own fractions)."""
+    if not html or not (("/" in html) or any(c in html for c in VULGAR)): return html
+    out, i = [], 0
+    skip = re.compile(r"<(svg|style|script)\b.*?</\1>|<[^>]+>|https?://\S+", re.S | re.I)
+    for m in skip.finditer(html):
+        out.append(_frac_text(html[i:m.start()])); out.append(m.group(0)); i = m.end()
+    out.append(_frac_text(html[i:]))
+    return "".join(out)
+
+
+def _frac_text(t):
+    def one(m):
+        if m.group(4): n, d = VULGAR[m.group(4)]; return frac_html(n, d)
+        return frac_html(m.group(2), m.group(3), m.group(1))
+    return FRAC_RE.sub(one, t)
+
+
+def frac_box(html, answer):
+    """A single answer box whose answer is a fraction becomes a stacked pair: box over a bar over box."""
+    a = str(answer or "").strip()
+    if not re.fullmatch(r"\d+\s*/\s*\d+|[" + "".join(VULGAR) + r"]", a): return html
+    if len(BOXRE.findall(html)) != 1: return html
+    return BOXRE.sub(lambda m: f'<span class="sfrac fbox"><span class="fn">{m.group(0)}</span><span class="fd">{m.group(0)}</span></span>', html)
+
+
+BOXRE = re.compile(r'<span class="box[^"]*"[^>]*></span>')
+CALC_LINE = re.compile(r'^\s*\(?\s*[\d.,]+(?:\s*[+−\-×÷x]\s*\(?[\d.,]+\)?)+\s*=\s*□\s*$')
+
+
+def is_calc(item, text_key="q"):
+    """A bare calculation ("57 + 26 = [ ]", "8 × 7 = [ ]"): no picture, one answer box at the end. calc=True forces it,
+    calc=False turns it off (Tim, 24 Nov, Q3: these cells are grid paper with the problem across the top, option A)."""
+    if item.get("calc") is not None: return bool(item["calc"])
+    h = item.get(text_key, "") if text_key else item.get("prompt", "") + " " + item.get("work", "")
+    if "<svg" in h or "<img" in h or item.get("img") or item.get("svg") or "drawbox" in h: return False
+    if len(BOXRE.findall(h)) != 1: return False
+    t = H.unescape(re.sub(r"<[^>]+>", " ", BOXRE.sub(" □ ", h))).replace("\xa0", " ")
+    return bool(CALC_LINE.match(re.sub(r"\s+", " ", t)))
+
+
+def calc_text(item, text_key="q"):
+    """The printed problem of a bare calculation without its answer box: "57 + 26 =" (HTML, inline tags kept)."""
+    h = item.get(text_key, "") if text_key else item.get("prompt", "") + " " + item.get("work", "")
+    h = BOXRE.sub("", h)
+    h = re.sub(r"</?(p|div|span)\b[^>]*>", " ", h)
+    return re.sub(r"\s+", " ", h).strip()
+
+
+def warm4(L):
+    """The warm-up as 4 boxes, easy to hard (Tim, 24 Nov, Q1, Q2, Q11): L["warm4"] if the lesson has it, else made from
+    the old warm rows (row 1 ★, row 2 ★, row 3 ★★, row 4 ★★), so every lesson shows the new layout."""
+    out = []
+    if L.get("warm4"):
+        for w in L["warm4"][:4]: out.append(dict(w))
+    else:
+        rows, doms = L.get("warm", []), L.get("warm_domains", [])
+        for i, r in enumerate(rows[:4]):
+            side = r.get("low" if i < 2 else "high") or r.get("low") or r.get("high")
+            w = dict(side); w.setdefault("strand", doms[i] if i < len(doms) else "")
+            out.append(w)
+    for w in out:
+        w.setdefault("slide", plain(w.get("q", ""))); w.setdefault("a", ""); w.setdefault("strand", "")
+        w["calc"] = is_calc(w)
+    return out
+
+
+# warm-up slide: 2 x 2 big boxes (the player's .wcell keeps its picking; these rules only size the 4-box grid)
+W4_CSS = ('<style>.w4grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin-top:16px}'
+          '.w4grid .wcell{position:relative;height:340px;flex-direction:column;justify-content:center;gap:12px;padding:20px 26px}'
+          '.w4grid .wcell.span2{grid-column:1 / 3}.w4grid .wcell .badge{position:absolute;left:16px;top:16px}'
+          '.w4grid .wtag{position:absolute;right:18px;top:14px;font:400 22px Lexend;color:#8a6a4a}'
+          '.w4grid .wtxt{flex:none;font-size:42px;text-align:center;margin:0 40px}.w4grid .wcalc .wtxt{font-size:72px;font-weight:700}'
+          '.w4grid .wvis svg,.w4grid .wvis img{max-height:170px;max-width:640px}'
+          '.w4ans .acell{height:340px}.w4ans .avis svg,.w4ans .avis img{max-height:120px;max-width:520px}</style>')
+
+
+# ---------- teacher wording (Tim, 24 Nov, Q9): the student-facing line first, then Say, Do, Watch for, ELL / Tier 2,
+# one short line each. Built from the problem's Guide D note (lessons._gd) and its old notes.
+def guide_parts(g):
+    """{heading: text} from a Guide D note (<h4>Heading</h4><p>..</p> or <ol><li>..</li></ol>)."""
+    out = {}
+    for m in re.finditer(r"<h4[^>]*>(.*?)</h4>\s*(.*?)(?=<h4|$)", g or "", re.S):
+        body = m.group(2)
+        items = re.findall(r"<li>(.*?)</li>", body, re.S)
+        txt = " ".join(f"{k + 1}. {plain(x)}" for k, x in enumerate(items)) if items else plain(body)
+        out[plain(m.group(1))] = re.sub(r"\s+", " ", txt).strip()
+    return out
+
+
+def _short(t, n=170):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    if len(t) <= n: return t
+    cut = t[:n].rsplit(" ", 1)[0]
+    return cut.rstrip(",;:") + " ..."
+
+
+def notes_text(intro="", say="", do="", watch="", ell="", tier2=""):
+    lines = []
+    if intro: lines.append(f"STUDENTS: {_short(intro, 200)}")
+    if say: lines.append(f"SAY: {_short(say)}")
+    if do: lines.append(f"DO: {_short(do, 220)}")
+    if watch: lines.append(f"WATCH FOR: {_short(watch)}")
+    acc = " | ".join(x for x in (f"ELL: {_short(ell, 110)}" if ell else "", f"Tier 2: {_short(tier2, 110)}" if tier2 else "") if x)
+    if acc: lines.append(f"ELL / TIER 2: {acc}")
+    return "\n".join(lines)
+
+
+def student_line(p):
+    """The student-facing line of a problem note: _gd(intro=...) ("In this problem we ...")."""
+    return guide_parts(p.get("guide", "")).get("Introduce", "")
+
+
+def teacher_notes(p, fallback=""):
+    """Slide notes for one problem in Tim's order: student line, Say, Do, Watch for, ELL / Tier 2."""
+    g = guide_parts(p.get("guide", ""))
+    do = g.get("How to do it") or p.get("notes", "") or fallback
+    say = g.get("Teacher words") or g.get("Tell students") or g.get("Students say", "")
+    return notes_text(g.get("Introduce", ""), say, do, g.get("Watch for", ""), g.get("ELL access", ""), g.get("Tier 2 access", ""))
+
+
+def key_words(L):
+    """The Learn words with their Arabic and an English-letter transliteration (Tim, Q10: key words only, never
+    sentences): [{"w", "m", "ar", "tr"}]; ar and tr are "" when the word bank has no Arabic for the word."""
+    try:
+        import wordbank as WB
+    except Exception:
+        WB = None
+    out = []
+    for w, m in L["intro"]["vocab"]:
+        ar = tr = ""
+        if WB:
+            try: ar, tr = WB.ar(w) or "", WB.translit(w) or ""
+            except Exception: pass
+        out.append({"w": w, "m": m, "ar": ar, "tr": tr})
+    return out
+
+
+SBOX = ('<span class="sbox" style="display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;'
+        'vertical-align:middle;margin:0 .12em;background:#fff"></span>')
+
+
 def slide(sec, inner, notes="", answer=""):
+    # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
+    inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
+        r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
+    inner, a = stack_fracs(inner), stack_fracs(a)
+    if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
-def build(L):
+def build(L, youdo=None, extra=None, exits=None):
+    """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
+    Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
+    Those get an "Extra Practice" section at the end, after the exit ticket, one slide each, in the order and with the
+    numbers of extra.pdf. exits: indexes of the exit problems on the sheet; the exit slide shows only those."""
     T = L["title"]; S = []
+    yk = list(range(len(L["youdo"]))) if youdo is None else list(youdo)
+    ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
-                   f'SAY: "Today we will learn: {L["ican"]}" Students repeat it (choral, then partner).'))
-    # warm-up (both columns)
-    rows = ""
-    for i, r in enumerate(L["warm"]):
-        rows += "".join(f'<div class="wcell"><b class="badge">{i+1}</b><div class="wtxt">{esc(r[sd]["slide"])}</div>'
-                        f'{visual(r[sd], "wvis") if "Count the dots" not in r[sd]["slide"] else ""}</div>' for sd in ("low", "high"))
-    S.append(slide("Warm-up", bar("Warm-up", T, "Warm-up") +
-                   f'<div class="wgrid"><div class="whead">★ Try this</div><div class="whead">★★ Challenge</div>{rows}</div>',
-                   "Students do ONE side on page 1. 4 minutes."))
-    for side, lab in (("low", "★ Try this"), ("high", "★★ Challenge")):
-        cells = "".join(f'<div class="acell"><b class="badge">{i+1}</b><div class="atxt">{esc(r[side]["slide"])}</div>'
-                        f'{visual(r[side], "avis") if "Count the dots" not in r[side]["slide"] else ""}'
-                        f'<div class="aval">= {esc(r[side]["a"])}</div></div>' for i, r in enumerate(L["warm"]))
-        S.append(slide("Warm-up", bar(f"Warm-up answers: {lab}", T, "Warm-up") + f'<div class="agrid">{cells}</div>',
-                       f"Students check {lab}. Work any missed problem out in its box."))
+                   f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>',
+                   notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
+                              say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
+    # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
+    # A box takes a whole row only when its picture needs the width. The slide shows the same 4 as the sheet.
+    W4 = warm4(L)
+    cells = ""
+    for i, w in enumerate(W4):
+        v = visual(w, "wvis")
+        big = " wcalc" if w.get("calc") else ""
+        span = " span2" if w.get("full") else ""
+        cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
+                  f'<div class="wtxt">{esc(w["slide"])}</div>{v}</div>')
+    S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
+                   notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
+                              do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
+                              watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
+    acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{esc(w["slide"])}</div>'
+                     f'{visual(w, "avis")}'
+                     f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
+    S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
+                   notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
     # check + answers
     def check_cells(show):
         out = ""
@@ -97,15 +271,20 @@ def build(L):
                     f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
         return out
     S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
-                   "Students answer the 3 checks on page 1. Note anyone who misses one."))
-    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', "Students tick their answers."))
+                   notes_text("Let's see what we already know.", do=f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one.")))
+    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students tick their answers.")))
     # learn
     I = L["intro"]
-    chips = "".join(f'<div class="chip"><b>{esc(w)}</b> = {esc(m)}</div>' for w, m in I["vocab"])
+    chips = "".join(f'<div class="chip"><b>{esc(k["w"])}</b> = {esc(k["m"])}'
+                    + (f'<div class="arw"><span lang="ar" dir="rtl">{esc(k["ar"])}</span> <i>({esc(k["tr"])})</i></div>' if k["ar"] else "")
+                    + '</div>' for k in key_words(L))
+    chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
+             '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
                    f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
                    f'<div class="rule">Rule: {esc(I["rule"])}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
-                   "Say each word; students repeat. Point to the picture as you say the rule."))
+                   notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
+                              do="Point to the picture as you say the rule.")))
     # problems
     def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
@@ -119,23 +298,35 @@ def build(L):
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
         return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{body}',
-                     p.get("notes", ""), p["a"])
+                     teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(L["youdo"]))
+    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(ys))
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
-                   for i, p in enumerate(L["youdo"]))
+                   for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
-                   "Check every student's first ★ problem within 2 minutes."))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(L["youdo"]))
-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a coloured pen."))
-    ex = ""
-    for i, p in enumerate(L["exit"]):
-        v = visual(p, "evis") if p.get("img") else ""
-        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or "<div class=frame>" + lines_html(plain(p["work"])) + "</div>"}</div>'
-    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need one more day.</div>',
-                   "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in L["exit"]), " | ".join(p["a"] for p in L["exit"])))
+                   notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
+    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
+    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
+    def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
+        v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
+        o = outer_svg(p.get("work", "")) if not v else None
+        if o: v = f'<div class="evis">{o}</div>'
+        work = plain(p.get("work", ""))
+        return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
+    ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
+    for i, p in enumerate(xs):
+        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{exit_body(p)}</div>'
+    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
+                   notes_text("Show me what you learned today.", do="Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs)),
+                   " | ".join(p["a"] for p in xs)))
+    # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
+    for n, x in enumerate(extra or []):
+        kind, i = ("youdo", x) if isinstance(x, int) else x
+        p = L[kind][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
+                       teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 
 TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()

@@ -52,7 +52,7 @@ def _grid(items, x0, y0, per, s, gap=8):
 
 
 def hoops(left, right, labels=("", ""), s=42, per=None, write=False, rows=None):
-    """two green hoops side by side with pictures inside (left, right = lists of (kind, colour)).
+    """two green hoops side by side with pictures inside (left, right = lists of (kind, color)).
     labels are written under the hoops. Empty lists = empty hoops to draw in."""
     n = max(len(left), len(right), 1)
     per = per or (2 if n <= 4 else 3 if n <= 6 else 4)
@@ -142,8 +142,8 @@ def _fill(cx, cy, r, v, fs):
 
 def pwm(whole, a, b, orient="down", r=46, fs=36, labels=False, hl=False, write=True):
     """part-whole model in any direction. orient: down (whole on top), up (whole at the bottom),
-    left (whole on the left), right (whole on the right). Each value: number, ('c', n[, colour]) counters,
-    list of (kind, colour) pictures, or None (empty circle to write or draw in).
+    left (whole on the left), right (whole on the right). Each value: number, ('c', n[, color]) counters,
+    list of (kind, color) pictures, or None (empty circle to write or draw in).
     labels=True writes the words whole / part instead of values. hl=True rings the whole in blue."""
     d = 2.15 * r
     if orient in ("down", "up"):

@@ -1,4 +1,4 @@
-"""G5 · Form ordered pairs from corresponding terms (custom CCSS lesson #30, 5.OA.B.3).
+"""G5 · Form ordered pairs from corresponding terms (custom CCSS lesson #57, 5.OA.B.3).
 No White Rose step exists. Sources: CCSS 5.OA.B.3 (form ordered pairs of corresponding terms from two patterns and
 graph them on a coordinate plane; its "Add 3" and "Add 6" example), the Essential Element M.EE.5.OA.3 (identify and
 extend numerical patterns) for the SPED access notes, and the MW4K sheets the site lists (Coordinate Plane 02
@@ -34,17 +34,17 @@ L = dict(
     title="Form ordered pairs from corresponding terms",
     ican="I can make ordered pairs from two patterns and plot them on a coordinate grid.",
     ccss="5.OA.B.3",
-    wrm="Custom CCSS lesson · #30",
-    warm_domains=["Number", "Add", "Times", "Patterns"],
+    wrm="Custom CCSS lesson · #57",
+    warm_domains=["Number", "Add", "Fractions", "Measurement"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 1,000.<p class="big">6,498 → {BOX}</p>', a="6,000", slide="Round 6,498 to the nearest 1,000."),
              high=dict(q=f'Round to the nearest tenth.<p class="big">3.96 → {BOX}</p>', a="4.0", slide="Round 3.96 to the nearest tenth.")),
-        dict(low=dict(q=f'<p class="big">560 + 380 = {BOX}</p>', a="940", slide="560 + 380 = ___"),
+        dict(low=dict(q=f'<p class="big">5,600 + 3,850 = {BOX}</p>', a="9,450", slide="5,600 + 3,850 = ___"),
              high=dict(q=f'<p class="big">6,000 − 3,548 = {BOX}</p>', a="2,452", slide="6,000 − 3,548 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 3 = {BOX}</p>', a="27", slide="9 × 3 = ___"),
-             high=dict(q=f'<p class="big">84 ÷ 7 = {BOX}</p>', a="12", slide="84 ÷ 7 = ___")),
-        dict(low=dict(q=f'Add 4 from 0.<p class="big">0, 4, 8, {SBOX}</p>', a="12", slide="Add 4 from 0: 0, 4, 8, ___"),
-             high=dict(q=f'Add 3 and Add 9 from 0. Each B term is {SBOX} times the A term.', a="3", slide="Add 3 and Add 9 from 0. Each B term is ___ times the A term.")),
+        dict(low=dict(q=f'<p class="big">¼ of 36 = {BOX}</p>', a="9", slide="¼ of 36 = ___"),
+             high=dict(q=f'<p class="big">⅚ of 42 = {BOX}</p>', a="35", slide="⅚ of 42 = ___")),
+        dict(low=dict(q=f'<p class="big">5 L = {BOX} mL</p>', a="5,000", slide="5 L = ___ mL"),
+             high=dict(q=f'<p class="big">2 L 400 mL = {BOX} mL</p>', a="2,400", slide="2 L 400 mL = ___ mL")),
     ],
     prereq=[
         dict(q=f'Write the point.<p class="big">across 2, up 6</p><p class="big">( {SBOX} , {SBOX} )</p>', a="(2, 6)", slide="Write the point: across 2, up 6."),
@@ -93,8 +93,8 @@ L = dict(
         dict(stars=1, prompt="Make an ordered pair from each column.",
              svg=TP([("Add 1", [0, 1, 2, 3]), ("Add 3", [0, 3, 6, 9])], [(None, None)] * 4, per=2), work="", a="(0, 0), (1, 3), (2, 6), (3, 9)"),
         dict(stars=1, prompt="Plot the pairs. Join them.",
-             svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(1, 3)", "(2, 6)", "(3, 9)"], fs=30, gap=18), gap=24), 56),
-             work="", a="(0, 0), (1, 3), (2, 6), (3, 9) make a straight line."),
+             svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(3, 2)", "(6, 4)", "(9, 6)"], fs=30, gap=18), gap=24), 56),
+             work="", a="(0, 0), (3, 2), (6, 4), (9, 6) make a straight line."),
         dict(stars=1, prompt="Fill in the table. Then write the pairs.",
              svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)"),
         dict(stars=2, prompt="Read the points. Write the pairs. What are the two rules?",
@@ -126,9 +126,9 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Corresponding terms of two patterns make ordered pairs (x, y): the x pattern gives the first number, the y pattern the second; plotted, the points make a straight line. “The ordered pair is (___, ___).”</p>
 <div class="dnm"><b>Do not miss:</b> keep the order: x term first, y term second, from the SAME column. (1, 2) and (2, 1) are different points.</div>
-<h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colours. A big grid; one grid counts in 2s on the y-axis.</p>
+<h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colors. A big grid; one grid counts in 2s on the y-axis.</p>
 <h4>Avoid</h4><p>Mixing terms from different columns. Start every pattern at 0 so the × relationship shows. No negative numbers.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, patterns (yesterday).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, measurement.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Write a point from across and up: (2, 6).</li><li>Extend a pattern: add 3 from 0 gives 9 next.</li><li>Name y in (4, 8): 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read or plot a point across-then-up, re-teach The first quadrant routine (finger on the origin, across, up) before forming pairs.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>corresponding terms</b> = in the same column</li><li><b>ordered pair</b> = (x, y), x first</li><li><b>plot</b> = mark the point: across x, up y</li></ul>
@@ -142,11 +142,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students keep a finger in one column while writing a pair.</p>
 <h4>Skip if overloaded</h4><p>Protect: form pairs from columns and plot on the 0 to 10 grid. Reduce or skip the ★★★ scaled grid and the (7, 21) reasoning until pairs are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>(0, 0), (2, 6), (4, 12), (6, 18). Shows: forms pairs from corresponding terms.</li><li>Each y is 3 times x. Shows: sees the relationship in the pairs.</li></ul>
-<h4>Show call</h4><p>Tiny's pair (6, 3) from the column x = 3, y = 6: “Is that the same point? Plot both and see.”</p>""",
+<h4>Show call</h4><p>“Are (5, 10) and (10, 5) the same point? Plot both and see.” (No: across 5, up 10 is a different place from across 10, up 5. Order matters.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ordered pair is (___, ___).” · “I go across ___ and up ___.” · “Each y is ___ times x.”</p><h4>Support</h4><p>Large grid and a ruler on every table. x is blue, y is red in the table, the pair boxes and the axes.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and a times chart.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and fraction strips.")
 for p, g in zip(L["prereq"], [
     _gd(point="Across, then up, gives (x, y).", say="“Across 2 is x. Up 6 is y.”", ell="Gesture across, then up; students say “across 2, up 6”.",
         tier2="Trace it on a small grid with a finger.", watch="Writing (6, 2). Response: “Across comes first.”",
@@ -154,7 +154,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Extend a pattern from a rule.", say="“Add 3 to the last term.”", ell="Frame: “6 add 3 is ___.”",
         tier2="Jump in 3s on the number line tool.", watch="Writing 7 (adding 1). Response: “The rule is add 3.”"),
     _gd(point="In (x, y) the second number is y.", say="“Which number is second?”", ell="Point and say “x first, y second”; students echo.",
-        tier2="Colour the 4 blue and the 8 red.", watch="Saying 4. Response: “4 is first: that is x. y is second.”"),
+        tier2="Color the 4 blue and the 8 red.", watch="Saying 4. Response: “4 is first: that is x. y is second.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Corresponding terms make ordered pairs: the x term first, the y term second. Plotted, they make a line.",
                        ell="Pre-teach 3 words only: corresponding terms, ordered pair, plot. Point to a column for “corresponding”.",
@@ -162,7 +162,7 @@ L["learn_guide"] = _gd(point="Corresponding terms make ordered pairs: the x term
                        tier2="EE access (M.EE.5.OA.3): extend one pattern first. Cover the table with two cards so only one column shows; read top then bottom.")
 for p, g in zip(L["ido"], [
     _gd(point="Each column makes one pair: (x term, y term).", say="“x is 1, y is 2: the pair is (1, 2).”", student="“The ordered pair is (1, 2).”",
-        ell="Point to the blue x row and the red y row; match the colours to the pair boxes.", tier2="Show one column at a time with two cards.",
+        ell="Point to the blue x row and the red y row; match the colors to the pair boxes.", tier2="Show one column at a time with two cards.",
         watch="Writing (2, 1). Response: “Blue x row first. Which number is in the blue row?”",
         steps="1. Finger on one column. 2. Top (x) first. 3. Bottom (y) second. 4. Write (x, y)."),
     _gd(point="Plot each pair; the points make a straight line.", say="“Across x, up y, dot. What do you notice?”", student="“The points make a straight line.”",
@@ -190,7 +190,7 @@ for p, g in zip(L["youdo"], [
         tier2="Cover the other columns with two cards.", watch="Writing (3, 1). Response: “Blue row first: (1, 3).”"),
     _gd(point="Plot the pairs and join them.", steps="1. Read the pair. 2. Across x. 3. Up y. 4. Dot. 5. Join with a ruler.",
         tell="“Across first, then up. The dots should make a straight line. If one is off the line, check it.”", ell="Say “across ___, up ___” for each pair.",
-        tier2="Use a counter first.", watch="Plotting (1, 3) at (3, 1). Response: “Across 1, then up 3.”"),
+        tier2="Use a counter first.", watch="Plotting (3, 2) at (2, 3). Response: “Across 3, then up 2.”"),
     _gd(point="Fill the patterns, then make pairs.", steps="1. Fill x: add 1. 2. Fill y: add 4. 3. Make a pair from each column.",
         tell="“Use each row's rule. Then pair up the columns.”", ell="Frame: “The rule is add ___.”",
         tier2="Number line in 4s for the y row.", watch="Filling y with add 1. Response: “Read the red rule: add 4.”"),
@@ -217,5 +217,5 @@ for p, g in zip(L["exit"], [
     _gd(point="Form pairs from corresponding terms.", ell="Point to the x list and the y list before starting.", tier2="Allow two cards to cover columns.",
         watch="Writing (6, 2). Response: “x first.”", reveals="Forms ordered pairs in the right order."),
     _gd(point="Each y is 3 times x.", ell="Frame: “Each y is ___ times x.”", tier2="Allow the times chart.",
-        watch="Writing 4 (6 − 2). Response: “Check 12 and 4: is it 4 more?”", reveals="Sees the relationship. Students who answer “4 more” need the column check again."),
+        watch="Writing 4 (6 − 2). Response: “Check the pair (4, 12): is 12 four more than 4?”", reveals="Sees the relationship. Students who answer “4 more” need the column check again."),
 ]): p["guide"] = g

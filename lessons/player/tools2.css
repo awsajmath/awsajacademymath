@@ -1,0 +1,33 @@
+/* Awsaj lesson player: tools2.js (fingers, dice, dot cards, number cards, picture counters, pattern blocks, position,
+   pattern maker, measuring tools). Loaded by tools2.js itself. Shares the .tk frame from tools.css. */
+.tk-finger,.tk-die,.tk-pm,.tk-pal-i,.tk-pb-pal,.tk-pan,.tk-inpan,.tk-dc,.tk-lp,.tk-jug,.tk-cover,[data-sign]{cursor:pointer}
+.tk-pb,.tk-pos,.tk-um,.tk-robj,.tk-ruler,.tk-needle,.tk-ray{cursor:grab}
+.tk-umend,.tk-rend{cursor:ew-resize}
+.tk-out .tk-big{font-size:56px;line-height:1;color:#1d2a3a}
+.tk-out .tk-small{font-size:20px;font-weight:700}
+.tk-out .tk-warn{color:#c0392b}
+.tk-out .tk-tag{font-size:20px;padding:2px 10px;border-radius:12px;background:#ffe08a}
+.tk-out .tk-word{color:#1E7B34}
+.tk-btns button.tk-main{background:#ffe08a;border-color:#b8900a}
+.tk-sel{font:700 16px Andika,sans-serif;padding:6px 8px;border:2px solid #333;border-radius:8px;background:#fff}
+.tk-numrow{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;padding:6px 0 0}
+.tk-numrow button{font:700 20px Andika,sans-serif;min-width:46px;padding:5px 10px;border:2px solid #333;border-radius:8px;background:#fff;cursor:pointer}
+.tk-numrow button:active{background:#ffe08a}
+/* palettes (picture counters, balance) */
+.tk-pal{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;align-items:center;padding:4px 0 6px}
+.tk-pi{width:56px;height:56px;padding:4px;border:2px solid #bbb;border-radius:10px;background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.tk-pi.on{border-color:#1d2a3a;background:#fff8dc}
+.tk-pi svg{display:block}
+.tk-sw{width:34px;height:34px;border:2px solid #555;border-radius:50%;cursor:pointer;padding:0}
+.tk-sw.on{outline:3px solid #1d2a3a;outline-offset:2px}
+.tk-psep{width:12px}
+/* mats with HTML pieces */
+.tk-objmat{height:420px}
+.tk-obj{position:absolute;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.tk-obj svg{display:block;width:100%;height:100%;pointer-events:none}
+.tk-obj.sel{outline:3px dashed #2f6fbd;outline-offset:2px;border-radius:8px}
+.tk-hoop{position:absolute;top:30px;width:360px;height:360px;border:6px solid #e5484d;border-radius:50%;pointer-events:none;box-sizing:border-box}
+.tk-cards{background:#eef3f8;border-color:#b9c7d6}
+.tk-card{position:absolute;display:flex;align-items:center;justify-content:center;background:#fff;border:3px solid #1d2a3a;border-radius:12px;box-shadow:0 3px 6px rgba(0,0,0,.25);
+  font-family:Andika,sans-serif;font-weight:700;color:#1d2a3a;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-sizing:border-box}
+.tk-card.down{background:repeating-linear-gradient(45deg,#3d5a80 0 12px,#4f6f97 12px 24px)}

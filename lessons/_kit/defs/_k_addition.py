@@ -10,7 +10,7 @@ K = 'stroke="#222" stroke-width="1.8"'
 
 
 def icon(kind, cx, cy, s=34, col=None):
-    """one simple picture, centred at (cx, cy), about s wide."""
+    """one simple picture, centered at (cx, cy), about s wide."""
     h = s / 2
     if kind == "bear":
         c = col or BRN
@@ -89,7 +89,7 @@ def icon(kind, cx, cy, s=34, col=None):
 
 
 def icon_frame(items, cell=46, write=False):
-    """ten frame holding pictures: items = list of (kind, colour or None), filled in order."""
+    """ten frame holding pictures: items = list of (kind, color or None), filled in order."""
     body = ""
     for i in range(10):
         c, r = i % 5, i // 5
@@ -103,7 +103,7 @@ def icon_frame(items, cell=46, write=False):
 
 
 def tower(a, b, s=30, c2=GRN):
-    """cube tower lying flat: a red cubes, then b cubes of colour c2."""
+    """cube tower lying flat: a red cubes, then b cubes of color c2."""
     body = "".join(f'<rect x="{4+i*s}" y="4" width="{s}" height="{s}" fill="{RED if i < a else c2}" stroke="#222" stroke-width="2"/>'
                    for i in range(a + b))
     return svg._svg(8 + (a + b) * s, s + 8, body)

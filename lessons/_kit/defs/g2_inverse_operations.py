@@ -5,7 +5,7 @@ models, bar models, arrow chains and number lines."""
 import svg
 from lessons import BOX, SBOX, yes_no, _gd
 from defs._g2_mult import chain
-from defs._g2_w09 import fam_grid, bm, nl, cards, frame, eqn, vis, pick
+from defs._g2_w09 import fam_grid, bm, nl, cards, frame, eqn, vis, pick, WR
 YN = lambda t='Correct?': frame(t + ' ' + pick('Yes', 'No'))
 
 PW = svg.part_whole
@@ -25,16 +25,16 @@ L = dict(
     ican="I can use the inverse to check addition and subtraction.",
     ccss="2.NBT.B.7, 3.NBT.A.2",
     wrm="WRM Year 3 · Autumn Block 2 · Step 21",
-    warm_domains=["Number", "Add", "Multiply", "Money"],
+    warm_domains=["Time", "Shapes", "Multiply", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 more than 34 = {SBOX}</p>', a="44", slide="10 more than 34 = ___"),
-             high=dict(q=f'<p class="big">100 more than 456 = {SBOX}</p>', a="556", slide="100 more than 456 = ___")),
-        dict(low=dict(q=f'<p class="big">30 + 40 = {SBOX}</p>', a="70", slide="30 + 40 = ___"),
-             high=dict(q=f'<p class="big">35 + 65 = {SBOX}</p>', a="100", slide="35 + 65 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___"),
-             high=dict(q=f'<p class="big">16 × 10 = {SBOX}</p>', a="160", slide="16 × 10 = ___")),
+        dict(low=dict(q=f'Half past 4 is 4:{SBOX}', a="30", slide="Half past 4 is 4:___"),
+             high=dict(q=f'Quarter to 6 is 5:{SBOX}', a="45", slide="Quarter to 6 is 5:___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} vertices.', a="8", slide="A cube has ___ vertices.")),
+        dict(low=dict(q=f'<p class="big">2 × 7 = {SBOX}</p>', a="14", slide="2 × 7 = ___"),
+             high=dict(q=f'<p class="big">{SBOX} × 5 = 35</p>', a="7", slide="___ × 5 = 35")),
         dict(low=dict(q=f'<p class="big">4 dimes = {SBOX}¢</p>', a="40¢", slide="4 dimes = ___¢"),
-             high=dict(q=f'<p class="big">$1 = {SBOX}¢</p>', a="100¢", slide="$1 = ___¢")),
+             high=dict(q=f'<p class="big">2 quarters and 2 dimes = {SBOX}¢</p>', a="70¢", slide="2 quarters and 2 dimes = ___¢")),
     ],
     prereq=[
         dict(q=f'Find the whole.<div class="vis">{PW(None, [50, 3], r=28)}</div>', a="53", slide="The parts are 50 and 3. What is the whole?"),
@@ -48,7 +48,7 @@ L = dict(
         stem="___ is the whole. ___ and ___ are the parts. The inverse of add is subtract.",
     ),
     ido=[
-        dict(prompt="Write the fact family.", svg=svg.side_by_side(bm(13, [5, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+        dict(prompt="Write the fact family.", svg=WR(svg.side_by_side(bm(13, [5, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)),
              work="", a="5 + 8 = 13 · 8 + 5 = 13 · 13 − 5 = 8 · 13 − 8 = 5",
              notes="SAY: '13 is the whole. 5 and 8 are the parts.' Two additions: part + part = whole, either order. Two subtractions: whole − part = the other part. ASK: 'Where does the whole go in a subtraction?' (first)."),
         dict(prompt="39 + 43 = 82. Check it with subtraction.", svg=bm(82, [39, 43], W=340),
@@ -70,29 +70,29 @@ L = dict(
         dict(prompt="Teddy says 75 + 35 = 100. Check with subtraction.", svg=bm(100, [75, 35], W=340),
              work=frame("100 − 75 = " + BOX) + frame("Is Teddy correct?" + " " + pick("Yes", "No")) + eqn("75 + 35 = {B}"),
              a="100 − 75 = 25, not 35. No. 75 + 35 = 110",
-             notes="SAY: 'If Teddy is right, 100 − 75 should be 35.' It is 25. ASK: 'Why does doing 75 + 35 again not help?' (He could make the same mistake.)"),
+             notes="SAY: 'If Teddy is right, 100 − 75 should be 35.' It is 25. ASK: 'Why does doing 75 + 35 again not help?' (The same mistake could happen again.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Write the fact family.", svg=svg.side_by_side(bm(17, [9, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+        dict(stars=1, prompt="Write the fact family.", svg=WR(svg.side_by_side(bm(17, [9, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)),
              work="", a="9 + 8 = 17 · 8 + 9 = 17 · 17 − 9 = 8 · 17 − 8 = 9"),
         dict(stars=1, prompt="30 + 40 = 70. Write the two subtractions.", svg=bm(70, [30, 40], W=300),
              work=eqn("70 − {B} = {B}") + eqn("70 − {B} = {B}"), a="70 − 30 = 40 · 70 − 40 = 30"),
         dict(stars=1, prompt="Use the inverse.", svg="",
              work=eqn("26 + 10 = 36, so 36 − 10 = {B}") + eqn("48 − 20 = 28, so 28 + 20 = {B}"), a="26 · 48"),
-        dict(stars=2, prompt="56 − 23 = 33. Check with addition.", svg=bm(56, [23, 33], W=300),
+        dict(stars=2, prompt="56 − 23 = 33. Check with addition.", svg=bm("?", [23, 33], W=300),
              work=frame("33 + 23 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")), a="56. Yes, correct"),
         dict(stars=2, prompt="Sam says 85 − 32 = 63. Check it. Fix it.", svg=PW(85, [32, None], r=32),
              work=frame("63 + 32 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("85 − 32 = {B}"), a="63 + 32 = 95, so No. 85 − 32 = 53"),
-        dict(stars=2, prompt="Use the 3 numbers. Write the fact family.", svg=svg.side_by_side(cards([24, 51, 75], w=64, h=50, per_row=1), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+        dict(stars=2, prompt="Use the 3 numbers. Write the fact family.", svg=WR(svg.side_by_side(cards([24, 51, 75], w=64, h=50, per_row=1), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)),
              work="", a="24 + 51 = 75 · 51 + 24 = 75 · 75 − 24 = 51 · 75 − 51 = 24"),
         dict(stars=3, prompt="Teddy says 46 + 38 = 74. Check with subtraction. Fix it.", svg="",
              work=frame("74 − 46 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("46 + 38 = {B}"), a="74 − 46 = 28, not 38. No. 46 + 38 = 84"),
-        dict(stars=3, prompt="Kim's book has 90 pages. She reads 35 pages, then 25 pages. How many pages are left? Check your answer.", svg="",
+        dict(stars=3, prompt="Kim's book has 90 pages. Kim reads 35 pages, then 25 pages. How many pages are left? Check your answer.", svg="",
              work=eqn("90 − 35 = {B}") + eqn("{B} − 25 = {B}") + eqn("Check: {B} + 25 + 35 = 90"), a="55 · 30 pages left · 30 + 25 + 35 = 90"),
     ],
     exit=[
         dict(wide=True, prompt="Write the fact family.",
-             work=vis(svg.side_by_side(bm(45, [32, 13], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)), a="32 + 13 = 45 · 13 + 32 = 45 · 45 − 32 = 13 · 45 − 13 = 32"),
+             work=vis(WR(svg.side_by_side(bm(45, [32, 13], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22))), a="32 + 13 = 45 · 13 + 32 = 45 · 45 − 32 = 13 · 45 − 13 = 32"),
         dict(wide=True, prompt="Lee says 50 − 28 = 22. Write an addition to check.",
              work=eqn("{B} + {B} = {B}") + frame("Is Lee correct?" + " " + pick("Yes", "No")), a="22 + 28 = 50. Yes"),
     ],
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a check uses the INVERSE, not the same sum again. Always take a part from the whole.</div>
 <h4>Key model</h4><p>Part-whole and bar models: whole on top, parts below; the fact family.</p>
 <h4>Avoid</h4><p>Subtracting a part from a part. Redoing the same calculation as a “check”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, multiply, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, multiply, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from parts.</li><li>A related fact (5 + 8 = 13, so 13 − 8).</li><li>+10 then −10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find a missing part or whole, run the TA pre-teach (50 and 3, then missing parts) before fact families.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite, it undoes</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
@@ -122,7 +122,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of add is subtract.”</p><h4>Support</h4><p>Bar model strips, part-whole mats and base 10.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and dimes on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a cube, dimes and quarters on the table.")
 L["learn_guide"] = _gd(point="Add and subtract undo each other.",
                        ell="Pre-teach: inverse, whole, part. Gesture: walk forward (add), walk back (subtract).",
                        student="“The inverse of add is subtract.” Choral, partner, alone.",

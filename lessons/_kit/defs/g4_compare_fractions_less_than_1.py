@@ -29,16 +29,16 @@ L = dict(
     ican="I can compare two fractions and use <, > or =.",
     ccss="4.NF.A.2",
     wrm="WRM Year 5 · Autumn Block 4 · Step 6",
-    warm_domains=["Fractions", "Times", "Mixed numbers", "Compare"],
+    warm_domains=["Place value", "Time", "Measure", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(5, 2, w=200, h=40, label="box")}', a="2/5", slide="What fraction is shaded?"),
-             high=dict(q=f'Complete. {xeq([(1, 3), "=", (None, 12)], fs=26)}', a="4/12", slide="1/3 = ___/12")),
-        dict(low=dict(q=f'<p class="big">7 × 3 = {SBOX}</p>', a="21", slide="7 × 3 = ___"),
-             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
-        dict(low=dict(q=f'Write as a mixed number. {xeq([(5, 4), "=", ("m", None, None, 4)], fs=26)}', a="1 1/4", slide="5/4 as a mixed number"),
-             high=dict(q=f'Write as a mixed number. {xeq([(17, 5), "=", ("m", None, None, 5)], fs=26)}', a="3 2/5", slide="17/5 as a mixed number")),
-        dict(low=dict(q='<p class="big">47 ◯ 74</p>', a="47 < 74", slide="Write <, > or =: 47 ○ 74"),
-             high=dict(q='<p class="big">3,082 ◯ 3,208</p>', a="3,082 < 3,208", slide="Write <, > or =: 3,082 ○ 3,208")),
+        dict(low=dict(q=f'<p class="frame">1,000 more than 6,450 = {SBOX}</p>', a="7,450", slide="1,000 more than 6,450 = ___"),
+             high=dict(q=f'<p class="frame">10,000 more than 395,200 = {SBOX}</p>', a="405,200", slide="10,000 more than 395,200 = ___")),
+        dict(low=dict(q=f'Break starts at 10:15. It lasts 20 minutes. It ends at<p class="big">{SBOX}</p>', a="10:35", slide="Break starts at 10:15. It lasts 20 minutes. It ends at ___"),
+             high=dict(q=f'The lesson starts at 11:40. It lasts 50 minutes. It ends at<p class="big">{SBOX}</p>', a="12:30", slide="The lesson starts at 11:40. It lasts 50 minutes. It ends at ___")),
+        dict(low=dict(q=f'A rectangle is 9 cm by 4 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="26 cm", slide="A rectangle is 9 cm by 4 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle has a perimeter of 30 cm. It is 10 cm long. How wide is it?<p class="big">{SBOX} cm</p>', a="5 cm", slide="A rectangle has a perimeter of 30 cm. It is 10 cm long. How wide is it? ___ cm")),
+        dict(low=dict(q=f'Name a shape with 8 sides.{lines(1)}', a="an octagon", slide="Name a shape with 8 sides."),
+             high=dict(q=f'A rhombus has 4 equal sides. Is every rhombus a square?{choices(["Yes", "No"])}', a="No: its corners may not be square corners", slide="A rhombus has 4 equal sides. Is every rhombus a square?")),
     ],
     prereq=[
         dict(q=f'Complete. {xeq([(2, 5), "=", (None, 20)], fs=26)}', a="8/20", slide="2/5 = ___/20"),
@@ -78,9 +78,9 @@ L = dict(
              a="2/5 = 6/15, so 2/5 < 7/15",
              notes="ASK: '5 × what = 15?' (× 3.) 'So 2 × 3 = 6.' 2/5 = 6/15. 'Now compare 6/15 and 7/15.' Partner A finds the equivalent fraction, partner B writes the sign."),
         dict(prompt="Tiny is comparing. Is Tiny right?",
-             svg=col(bubble("Tiny", [(2, 3), "&lt;", (2, 9)], fs=40), pair((2, 3), (2, 9)), gap=8),
-             work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 2/3 > 2/9 (thirds are bigger than ninths).",
-             notes="Cold call: 'Tiny says 2/3 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
+             svg=col(bubble("Tiny", [(4, 5), "&lt;", (4, 9)], fs=40), pair((4, 5), (4, 9)), gap=8),
+             work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 4/5 > 4/9 (fifths are bigger than ninths).",
+             notes="Cold call: 'Tiny says 4/5 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Shade the bars. Then write &lt;, &gt; or =.", svg=col(pair((1, 4), (3, 4), write=True), cmp((1, 4), (3, 4), fs=44), gap=12),
@@ -119,7 +119,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> only compare numerators when the denominators match. “Bigger denominator = bigger fraction” is the big error (Tiny: 2/3 &lt; 2/9).</div>
 <h4>Key model</h4><p>Two aligned fraction bars of the same length, then a common denominator by equivalence.</p>
 <h4>Avoid</h4><p>Cross-multiplying tricks. Adding or subtracting fractions (a later step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, mixed numbers, compare.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, time, measure, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent fractions: 2/5 = 8/20.</li><li>Name the numerator.</li><li>Position against one half: 3/8 is less than 1/2.</li></ul>
 <div class="dnm"><b>Gate:</b> if equivalent fractions are shaky, students cannot find a common denominator. Run the TA pre-teach: 10 cubes, “3 cubes or 7 cubes?”, then each cube is a tenth: 3/10 and 7/10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = find which is greater or smaller</li><li><b>&lt; and &gt;</b> = less than / greater than</li><li><b>denominator</b> = the size of each part</li></ul>
@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is greater than ___ because ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have a clock ready for the time row.")
 for p, g in zip(L["prereq"], [
     _gd(point="Make an equivalent fraction: multiply top and bottom by the same number.", say="“5 × what = 20? So 2 × 4 = ?”",
         ell="Point to the top, then the bottom: “times 4, times 4”.", tier2="Times table square; give the × 4 arrow.",
@@ -173,10 +173,10 @@ for p, g in zip(L["wedo"], [
     _gd(point="Same numerator: 3/10 &lt; 3/4.", say="“Which bar has the bigger parts?”", ell="Choral: “Same numerator, the greater denominator is smaller.”",
         tier2="Lay a quarters strip over a tenths strip.", watch="Choosing 3/10 because 10 is bigger. “More parts, smaller parts.”"),
     _gd(point="Make a common denominator: 2/5 = 6/15, then 6/15 &lt; 7/15.", say="“5 × what = 15?”", ell="Partner A says the multiplier, partner B the new numerator.",
-        tier2="Times table square: find 15 in the 5 row.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
+        tier2="Times table square: find 15 in the 5 column.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
         stuck="Forced choice: “× 3 or + 10?”"),
-    _gd(point="Reject Tiny's rule: 2/3 &gt; 2/9.", say="“Tiny says 2/3 is less. Is Tiny right? How do you know?”",
-        student="“Tiny is wrong. Thirds are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
+    _gd(point="Reject Tiny's rule: 4/5 &gt; 4/9.", say="“Tiny says 4/5 is less. Is Tiny right? How do you know?”",
+        student="“Tiny is wrong. Fifths are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
         tier2="Point to the two shaded lengths first, then decide.", watch="Agreeing with Tiny. “Which shaded part is longer?”",
         reveals="Whether students reject “bigger denominator = bigger”."),
 ]): p["guide"] = g
@@ -220,5 +220,5 @@ for p, g in zip(L["exit"], [
     _gd(point="3/4 = 6/8, so 3/4 &gt; 5/8.", ell="Read the answer aloud with “greater than”.", tier2="Allow a fraction wall.",
         watch="Writing &lt; because 5 &gt; 3. “Make the denominators the same first.”", reveals="Common denominator by equivalence."),
     _gd(point="3/10 &gt; 3/23: same numerator.", ell="Frame: “Same numerator, the greater denominator is smaller.”", tier2="Draw two quick bars.",
-        watch="Writing &lt; because 23 is bigger.", reveals="Same numerator rule. Students who say 3/23 is greater need the bar pre-teach tomorrow."),
+        watch="Writing &lt; because 23 is bigger. Note it: re-teach with two bars tomorrow.", reveals="Same numerator rule. Students who say 3/23 is greater need the bar pre-teach tomorrow."),
 ]): p["guide"] = g

@@ -1,0 +1,201 @@
+"""PK4 · Take away (WRM Reception Summer Block 2 Step 3).
+Sources: the teaching slides (currant buns on a plate and a ten frame: first there were 10, then 2 were taken away,
+now there are 8 left; 8 take away 3 is 5; 5 take away 2 is 3; 3 take away 1 is 2; Ten Currant Buns), the step page
+(notes and guidance, key questions, sentence stems "First there were ___. Then ___ were taken away. Now there are ___
+left."; adult-led learning: fingers, ten frames, Splash! small-world stories, Ten Currant Buns with more than one bun,
+a treasure game with hidden objects) and its Guide D teaching guide. All pictures are redrawn."""
+from defs._pk_a import side, stack, caption, hand
+from defs._pk_b7 import (wb, V, finish, attach, warm_guide, gdict, _gd, tf, cards, group, plate, panel, story, opts)
+
+TF = lambda n: {"k": "tenframe", "count": n}
+NT = lambda m=None, **k: {"k": "numbertrack", "from": 10, "to": 0, **({"marker": m} if m is not None else {}), **k}
+CT = lambda n: {"k": "counters", "n": n, "color": "red"}
+
+L = dict(
+    id="PK_Take_away", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "numbertrack", "fingers"],
+    grade="PK4",
+    title="Take away",
+    ican="I can take away and say how many are left.",
+    ccss="K.OA.A.1, K.OA.A.2",
+    wrm="WRM Reception · Summer Block 2 · Step 3",
+    warm_domains=["Number", "Capacity", "Numbers to 20", "Counting to 30"],
+    prereq=[
+        dict(q=f'Count the buns. Circle how many.{V(stack(plate(7, "bun", s=58, per=4), cards([6, 7, 8], w=84, h=96, fs=56, gap=30), gap=30))}',
+             a="7", slide="Count the buns. Circle how many."),
+        dict(q=f'5 fingers. Put 1 down. Circle the hand.{V(stack(hand(5, s=130), opts(hand(4, s=110), hand(3, s=110), gap=40), gap=24))}',
+             a="the hand with 4 fingers (on the left)", slide="Show 5 fingers. Put 1 down. Circle the hand."),
+    ],
+    intro=dict(
+        vocab=[("take away", "move some out"), ("left", "the ones that stay"), ("now", "after we take some away")],
+        svg=story(panel(group("bun", 5, s=56), "First"), panel(group("bun", 5, s=56, cross=2), "Then"), panel(group("bun", 3, s=56), "Now")),
+        rule="When we take away, the group gets smaller.",
+        stem="First there were ___. Then ___ were taken away. Now there are ___ left.",
+    ),
+    ido=[
+        dict(prompt="First there were 10 buns. Then 2 were taken away. How many are left?", svg=side(group("bun", 10, s=62, cross=2), tf(8, 0, 2, s=56), gap=50),
+             a="8. “Now there are 8 left.”",
+             notes="Sing Ten Currant Buns. Put 10 counters on the ten frame: 'First there were 10 buns.' Take 2 off and push them aside: 'Then 2 were taken away.' "
+                   "Count what is left: '8.' All say: 'Now there are 8 left.'"),
+        dict(prompt="First there were 8 buns. Then 3 were taken away. How many are left?", svg=side(group("bun", 8, s=62, per=4, cross=3), tf(5, 0, 3, s=56), gap=50),
+             a="5. “Now there are 5 left.”",
+             notes="8 counters on the frame. A child takes 3 away, one at a time. ASK: 'Are there more or fewer now?' (fewer) "
+                   "Count the counters left: 5. All say the story."),
+    ],
+    wedo=[
+        dict(prompt="First there were 5 buns. Then 2 were taken away. How many are left?", svg=side(group("bun", 5, s=66, cross=2), tf(3, 0, 2, s=56), gap=50),
+             a="3",
+             notes="A child is the shopper and takes 2 buns. Children see 3 left without counting. "
+                   "Frame: 'Now there are 3 left.'"),
+        dict(prompt="First there were 3 buns. Then 1 was taken away. How many are left?", svg=side(group("bun", 3, s=70, cross=1), tf(2, 0, 1, s=56), gap=50),
+             a="2",
+             notes="Take 1 bun. ASK: 'How many are left?' (2) SAY: 'Taking away 1 is 1 less.' "
+                   "Children show 3 fingers and put 1 down."),
+        dict(prompt="First 7 counters. Take away 3. How many are left?", svg=tf(4, 0, 3, s=80),
+             a="4. “Now there are 4 left.”",
+             notes="Show the 7 card. Children build 7 on their ten frames, then take away 3 and push them aside. "
+                   "Count the counters left: 4. Say the story with a partner."),
+        dict(prompt="The treasure game: 6 shells. 2 are taken. How many are left?", svg=group("shell", 6, s=80, per=3, cross=2),
+             a="4 shells left",
+             notes="Child 1 closes their eyes. Child 2 takes 2 shells and hides them. Child 1 counts the shells left: 4. "
+                   "Frame: 'There are 4 left. 2 were taken away.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Draw an X on 2 apples. Circle how many are left.", svg=stack(group("apple", 6, s=70, per=3), cards([4, 6, 2], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+             a="X on 2 apples; 4 are left (on the left)"),
+        dict(stars=1, prompt="3 ducks swim away. Circle how many are left.", svg=stack(group("duck", 7, s=62, per=4, cross=3), cards([3, 4, 7], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+             a="4 (in the middle)"),
+        dict(stars=2, prompt="Draw an X on 3 buns. Circle how many are left.", svg=stack(plate(8, "bun", s=58, per=4), cards([5, 3, 8], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+             a="X on 3 buns; 5 are left (on the left)"),
+        dict(stars=3, prompt="Draw an X on 4 fish. Circle how many are left.", svg=stack(group("fish", 10, s=60, per=5), cards([4, 6, 10], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+             a="X on 4 fish; 6 are left (in the middle)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="First 7 buns. Take away 3. Circle how many are left.", svg=side(plate(7, "bun", s=66, per=4, cross=3), cards([3, 4, 7], w=96, h=110, fs=66, gap=40), gap=60), work="",
+             a="4 are left. Then: “I had 5, now I have 3”: 2 were taken away"),
+    ],
+)
+
+finish(L, [
+    wb("count7", "fluency"),
+    wb("full", "last term"),
+    wb("teen13", "last month"),
+    wb("after29", "last week"),
+], "In this lesson we will take away. We will say how many are left.")
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 2 · Step 3 · Take away"
+L["guide_url"] = "https://drive.google.com/file/d/1xBbiEW05T0nMXHnuDIeXXKBEZYO2s9cr/view"
+L["guide"] = gdict(
+    one="Taking some away makes a group smaller. Children tell the story: “First there were ___. Then ___ were taken away. Now there are ___ left.”",
+    dnm="really take the objects away, then count or see what is left.",
+    model="Real objects on a ten frame: push the ones taken away to the side, then count what is left.",
+    avoid="The − sign, the word “minus” and written number sentences. Objects and stories only, within 10.",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 7 counters (fluency), the full glass (capacity), 13 as 10 and 3 (numbers to 20), after 29 (counting to 30).",
+    check=["Count 7 buns.", "Show 5 fingers, put 1 down: 4 (1 less)."],
+    gate="if children cannot show 1 less with fingers, stay there first. Taking away more than one builds on 1 less.",
+    words=[("take away", "move some out"), ("left", "the ones that stay"), ("now", "after we take some away")],
+    tw=["“How many are there first?”", "“How many were taken away?”", "“How many are left? How many now?”", "“Show me: take some away.”"],
+    routine="See it, touch it, take it away, say how many are left.",
+    ido=["10 buns, take away 2: 8 left.", "8 buns, take away 3: 5 left.", "Say the whole story each time."],
+    ido_watch=("Says the number taken away (2), not left (8)", "“That is how many went. How many stayed?”"),
+    wedo="5 take away 2, 3 take away 1, 7 counters take away 3, the treasure game with shells.",
+    wedo_watch=("Adds instead of taking away", "“Take away means some go. Are there more or fewer now?”"),
+    youdo="Read each prompt aloud. Counters and ten frames on the tables. Children put an X on the ones taken away, then count what is left.",
+    skip="Protect: take away 2 apples and the ducks. Leave the buns (★★) and the fish (★★★) until “left” is secure.",
+    exit_items=["First 7 buns, take away 3: “Now there are 4 left.”", "“I had 5, now I have 3. How many did I take away?” (2: a preview of the next step)"],
+    showcall="Put 6 counters on a ten frame. Take away 2. “Tell me the story: first, then, now.”",
+    stems=["“First there were ___.”", "“Then ___ were taken away.”", "“Now there are ___ left.”", "“There are fewer because I took some away.”"],
+    support="Use a total of 3 or 4 so children can see how many are left without counting.",
+    resources="WRM Reception Summer Block 2 Step 3 slides and adult-led ideas (fingers, ten frames, Splash! small-world stories, Ten Currant Buns, a treasure game). Materials: ten frames, counters, play-dough buns or pictures, shells, toy ducks, crayons.",
+)
+L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; pour water into a real glass; count along a track.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: take away, left, now.", point="When we take away, the group gets smaller.",
+                       ell="Pre-teach: take away (push a counter off), left (point to the ones that stay), now (point down: here, now).",
+                       student="“First there were ___. Then ___ were taken away. Now there are ___ left.” Rehearse: choral, partner, on your own.",
+                       tier2="Take away one at a time and keep the removed ones in view.")
+attach(L,
+    prereq=[
+        _gd(intro="In this problem we count the buns.",
+            steps=["Touch each bun once.", "Say the last number: 7.", "Circle 7."],
+            tools=[CT(7), TF(7)],
+            point="Touch each bun once. The last number tells how many.", say="“How many buns are there?”", ell="Frame: “There are 7 buns.”",
+            tier2="Put a counter on each bun.", watch="Counting a bun twice. Response: “Touch each one once.”"),
+        _gd(intro="In this problem we show 1 less with fingers.",
+            steps=["Show 5 fingers.", "Put 1 finger down.", "Count: 4.", "Circle the hand with 4."],
+            tools=[{"k": "fingers", "n": 4}],
+            point="1 less is taking away 1: put 1 finger down and the group is 1 smaller.", say="“Show 5. Now put 1 down. What happened?”", ell="Frame: “Now there are 4.”",
+            tier2="Do it with real fingers first.", watch="Circling 3. Response: “Put just 1 down.”",
+            stuck="Gate: if a child cannot show 1 less with fingers, practice it before taking away more."),
+    ],
+    ido=[
+        _gd(intro="In this problem we take away 2 buns from 10.",
+            steps=["Say: “First there were 10.”", "Take 2 away: push them aside.", "Count what is left: 8.", "Say: “Now there are 8 left.”"],
+            tools=[TF(10), NT(10)],
+            point="Taking away makes the group smaller. Count the ones that stay to find how many are left.", say="“How many are left? How do you know?”", student="“Now there are 8 left.”",
+            ell="Point to the ones left: “left.”", tier2="Use real counters on a ten frame.",
+            watch="Saying 2. Response: “2 went. How many stayed?”"),
+        _gd(intro="In this problem we take away 3 buns from 8.",
+            steps=["Say: “First there were 8.”", "Take 3 away, one at a time.", "Count what is left: 5.", "Say the story."],
+            tools=[TF(8), NT(8)],
+            point="Take away more than 1: more go, so fewer are left.", say="“More or fewer now?”", student="“Now there are 5 left.”",
+            ell="Forced choice: “more or fewer?”", tier2="Cover the ones taken away.",
+            watch="Recounting all 8. Response: “Count only the ones left.”"),
+    ],
+    wedo=[
+        _gd(intro="In this problem we take away 2 buns from 5.",
+            steps=["Say: “First there were 5.”", "Take 2 away.", "See what is left: 3."],
+            tools=[TF(5), NT(5)],
+            point="Look at the ones that stayed. See how many are left without counting.", say="“How many are left?”", student="“Now there are 3 left.”",
+            ell="Frame: “Then ___ were taken away.”", tier2="Act it out as a shopper.",
+            watch="Saying 2. Response: “Point to the ones that stayed.”"),
+        _gd(intro="In this problem we take away 1 bun from 3.",
+            steps=["Say: “First there were 3.”", "Take 1 away.", "See what is left: 2."],
+            tools=[TF(3), {"k": "fingers", "n": 2}],
+            point="Taking away 1 is 1 less. 3 buns, 1 goes: 2 are left.", say="“What is 1 less than 3?”", student="“Now there are 2 left.”",
+            ell="Show 3 fingers, put 1 down.", tier2="Use real buns or counters.",
+            watch="Saying 4. Response: “We took one away. More or fewer?”"),
+        _gd(intro="In this problem we take away 3 counters from 7.",
+            steps=["Build 7 on the ten frame.", "Take away 3.", "Count what is left: 4.", "Tell the story to a partner."],
+            tools=[TF(7), NT(7)],
+            point="Take away on a ten frame: counters come off, so the empty boxes show what went.", say="“Show me: take some away.”", student="“Now there are 4 left.”",
+            ell="Frame: “First ___. Then ___. Now ___ left.”", tier2="Take away one counter at a time.",
+            watch="Adding 3. Response: “Take away means some go.”"),
+        _gd(intro="In this problem we play the treasure game.",
+            steps=["Count the shells: 6.", "Close your eyes. 2 are taken.", "Count the shells left: 4."],
+            tools=[CT(6), TF(6)],
+            point="Count only what is left. The hidden ones have gone.", say="“How many are left?”", student="“There are 4 left.”",
+            ell="Frame: “There are ___ left.”", tier2="Start with 4 shells.",
+            watch="Counting the hidden shells. Response: “Count only the ones you can see.”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we take away 2 apples.",
+            steps=["Count the apples: 6.", "Draw an X on 2 apples.", "Count the apples left: 4.", "Circle 4."],
+            tools=[TF(6), NT(6)],
+            point="6 take away 2: X shows the 2 that went. Count the ones with no X: 4 are left.", ell="Frame: “Now there are 4 left.”", tier2="Take away 2 real counters first.",
+            tell="“X means taken away.”", watch="Circling 2. Response: “Count the ones with no X.”"),
+        _gd(intro="In this problem we find how many ducks are left.",
+            steps=["Count the ducks: 7.", "Find the 3 with an X.", "Count the ducks left: 4.", "Circle 4."],
+            tools=[TF(7), NT(7)],
+            point="3 ducks swam away. Count the ducks that stay: 7 take away 3 leaves 4.", ell="Frame: “3 swam away. 4 are left.”", tier2="Cover the crossed ducks.",
+            tell="“Count the ducks that stay.”", watch="Circling 7. Response: “3 swam away. Count the rest.”"),
+        _gd(intro="In this problem we take away 3 buns from 8.",
+            steps=["Count the buns: 8.", "Draw an X on 3 buns.", "Count the buns left: 5.", "Circle 5."],
+            tools=[TF(8), NT(8)],
+            point="★★ X on 3 shows they went. The 5 with no X are left.", ell="Frame: “Now there are 5 left.”", tier2="Use real counters on the plate.",
+            tell="“X on just 3.”", watch="Circling 3. Response: “3 went. How many stayed?”"),
+        _gd(intro="In this problem we take away 4 fish from 10.",
+            steps=["Count the fish: 10.", "Draw an X on 4 fish.", "Count the fish left: 6.", "Circle 6."],
+            tools=[TF(10), NT(10)],
+            point="★★★ 4 go from a full 10. The fish with no X are left: 6.", ell="Frame: “Now there are 6 left.”", tier2="Take away 4 real counters from a full ten frame.",
+            tell="“Count the fish with no X.”", watch="Circling 4. Response: “That is how many went.”",
+            reveals="Takes away and counts what is left. Skip if overloaded."),
+    ],
+    exit=[
+        _gd(intro="In this problem we take away 3 buns from 7.",
+            steps=["Count the buns: 7.", "3 are crossed out: taken away.", "Count the buns left: 4.", "Circle 4."],
+            tools=[TF(7), NT(7)],
+            point="Take away and say how many are left; see that taken away and left are different.", reveals="Says 4 left; says 2 were taken for 5 to 3. Note who circles the number taken away.",
+            ell="Frame: “Now there are ___ left.”", tier2="Allow real counters.",
+            watch="Circling 3. Note it; do not correct during the exit ticket."),
+    ],
+)

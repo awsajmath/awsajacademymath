@@ -1,0 +1,230 @@
+"""PK4 · Describe positions (Summer Block 5, Step 6).
+Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 6: the teaching slides (photos of familiar places:
+the children are in front of the school; the trees are behind the playground; the ball is in between the slide and the
+rocking horse; a fruit shop: the oranges are under the bananas, the apples are above the carrots), the step page (notes
+and guidance, key questions, sentence stems, adult-led activities: describe photos of familiar places; act out
+We're Going on a Bear Hunt in a small-world scene; describe the positions of characters in story pictures) and its
+Guide D teaching guide. All pictures are redrawn. (Autumn Block 4 Step 4 "Describe position" is a different lesson.)"""
+import svg
+from lessons import _gd
+from defs._w07_k import _w
+from defs._pk_a import side, stack, frame, dice, grid_of, balance, choose, INK
+from defs._pk_b9c import scene, shelf
+from defs._pk_b3 import opts, shape
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=8)
+
+
+def school(kids=True, W=380, H=260):
+    sp = [("school", W / 2, H * 0.72, H * 0.52)]
+    if kids:
+        sp += [("child", W * 0.36, H * 0.95, H * 0.3, "#e85d9a"), ("child", W * 0.5, H * 0.95, H * 0.3), ("child", W * 0.64, H * 0.95, H * 0.3, "#3fae5a")]
+    return scene(sp, W, H, sky=True)
+
+
+def playground(ball=True, trees=True, W=400, H=250):
+    sp = []
+    if trees:
+        sp += [("tree", W * 0.2, H * 0.55, H * 0.45), ("tree", W * 0.5, H * 0.52, H * 0.42), ("tree", W * 0.8, H * 0.55, H * 0.45)]
+    sp += [("slide", W * 0.22, H * 0.94, H * 0.55), ("swing", W * 0.78, H * 0.94, H * 0.55)]
+    if ball:
+        sp += [("ball", W * 0.5, H * 0.94, H * 0.17)]
+    return scene(sp, W, H, sky=True)
+
+
+def bus(bird=True, W=360, H=260):
+    sp = [("bus", W / 2, H * 0.93, H * 0.42)]
+    if bird:
+        sp += [("bird", W / 2, H * 0.36, H * 0.2)]
+    return scene(sp, W, H, mat=False, sky=True)
+
+
+L = dict(
+    id="PK_Describe_positions", warm_h=30, check_h=46,
+    tools=["cube", "counters", "timer"],
+    grade="PK4",
+    title="Describe positions",
+    ican="I can say where things are.",
+    ccss="K.G.A.1",
+    wrm="WRM Reception · Summer Block 5 · Step 6",
+    warm_domains=["Number", "Mass", "Doubles", "Shape"],
+    warm=[
+        dict(low=dict(q=f'Count the apples.{V(grid_of("apple", 6, per=3, s=60, gap=16))}', a="6", slide="Count the apples."),
+             high=dict(q=f'Circle the <b>double</b>.{V(side(F(side(dice(2, s=80), dice(2, s=80), gap=12)), F(side(dice(2, s=80), dice(3, s=80), gap=12)), gap=30))}',
+                       a="the 2 and 2 (on the left)", slide="Circle the double.")),
+        dict(low=dict(q=f'Circle the <b>heavier</b> one.{V(balance("feather", "teddy", heavy="right"))}', a="the teddy (its side is down)", slide="Circle the heavier one."),
+             high=dict(q=f'Circle the <b>square</b>.{V(opts(shape("circle", 70), shape("square", 70), shape("tri", 70)))}', a="the square (in the middle)", slide="Circle the square.")),
+    ],
+    prereq=[
+        dict(q=f'Circle the teddy <b>in front of</b> the box.{V(side(F(scene([("teddy", 110, 120, 60), ("box", 100, 180, 120)], 200, 190)), F(scene([("box", 95, 150, 110), ("teddy", 100, 185, 70)], 200, 190)), gap=30))}',
+             a="the second picture (the teddy is in front of the box)", slide="Circle the teddy in front of the box."),
+        dict(q=f'Show the slide. Show the swing.{V(F(playground(ball=False, trees=False, W=300, H=190)))}',
+             a="points to the slide, then to the swing", slide="Show the slide. Show the swing."),
+    ],
+    intro=dict(
+        vocab=[("above", "higher up"), ("under", "lower down"), ("in between", "in the middle of 2 things")],
+        svg=side(shelf(["banana", "plum", "apple"], W=300, s=56), playground(W=320, H=200), gap=30),
+        rule="Position words tell where a thing is.",
+        stem="The ___ is ___ the ___.",
+    ),
+    ido=[
+        dict(prompt="Find the children.", svg=school(),
+             a="“The children are in front of the school.”",
+             notes="Show the school picture. SAY: 'I can see the school. I can see 3 children.' Point to the door, then to the children: "
+                   "'The children are in front of the school.' All say it. Children stand in front of the classroom door and say it again."),
+        dict(prompt="Find the plums.", svg=shelf(["banana", "plum", "apple"], W=360, s=66),
+             a="“The plums are under the bananas.” (The plums are above the apples.)",
+             notes="Show the fruit shelf. Name each row: bananas, plums, apples. Point to the plums, then up to the bananas. "
+                   "SAY: 'The plums are under the bananas.' Hold a flat hand up (bananas) and a fist under it (plums). All say it."),
+    ],
+    wedo=[
+        dict(prompt="Find the trees.", svg=playground(ball=False),
+             a="“The trees are behind the playground.” (behind the slide and the swing)",
+             notes="Show the playground. ASK: 'What can you see?' (a slide, a swing, trees) 'Where are the trees?' "
+                   "A child points. Help: 'The slide is at the front. The trees are at the back.' All say: 'The trees are behind the playground.'"),
+        dict(prompt="Find the apples. Explain: above or under?", svg=shelf(["pear", "apple", "strawberry"], W=360, s=66),
+             a="“The apples are above the strawberries.” (The apples are under the pears.)",
+             notes="Name each row. A child points to the apples, then to the strawberries. ASK: 'Are the apples higher up or lower down?' "
+                   "(higher up) All say: 'The apples are above the strawberries.' Challenge: 'Where are the apples from the pears?' (under)"),
+        dict(prompt="Find the bird.", svg=bus(),
+             a="“The bird is above the bus.”",
+             notes="Show the bus picture. ASK: 'Where is the bird?' Children point up. SAY: 'Higher up: above.' All say: 'The bird is above the bus.' "
+                   "Then act out a story walk with a teddy: 'Teddy goes under the table. Teddy goes in between the chairs.' Children say where teddy is."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the dog under the bench.",
+             svg=_w(side(F(scene([("bench", 110, 195, 120), ("dog", 110, 118, 62)], 220, 220)), F(scene([("bench", 110, 195, 120), ("dog", 110, 200, 64)], 220, 220)), gap=20)),
+             a="the picture on the right"),
+        dict(stars=1, prompt="Circle the fruit under the bananas.", svg=_w(shelf(["banana", "strawberry", "pear"], W=330, s=60)),
+             a="the strawberries (the middle shelf)"),
+        dict(stars=2, prompt="Draw a ball in front of the school.", svg=_w(school(kids=False, W=340, H=260)),
+             a="a ball drawn at the front of the school (on the grass)"),
+        dict(stars=3, prompt="Draw a bird above the bus.", svg=_w(bus(bird=False, W=340, H=270)),
+             a="a bird drawn higher up than the bus"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the ball. Explain: “It is in between the ___ and the ___.”", svg=playground(W=460, H=270), work="",
+             a="“The ball is in between the slide and the swing.”"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Sum B5 Step 6), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 6 · Describe positions"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Position words tell where a thing is. Children say where one thing is from another: “The ___ is ___ the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> always name both things: “The ball is in between the slide and the swing,” not just “there”.</div>
+<h4>Key model</h4><p>Pictures of familiar places (a school, a playground, a fruit shop shelf, a bus stop); real toys to act it out.</p>
+<h4>Avoid</h4><p>Left and right, and maps. Words alone, no pointing, only at the end.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, mass, doubles, shape.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find the teddy in front of the box.</li><li>Point to and name 2 things in a picture.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot point to in front of and behind, place a real toy and name where it is first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>above</b> = higher up</li><li><b>under</b> = lower down</li><li><b>in between</b> = in the middle of 2 things</li></ul>
+<h4>Teacher words</h4><ul><li>“Where is the ___?”</li><li>“Is the ___ in front of or behind the ___?”</li><li>“Is it above or under?”</li></ul>
+<h4>Routine</h4><p>Name the 2 things, point from one to the other, say the stem with both names.</p>
+<h4>Resources</h4><p>Picture cards (school, playground, fruit shelf, bus), a teddy, a toy bench, a dog, real fruit on 3 shelves, We're Going on a Bear Hunt.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Name what you can see.</li><li>Point to one thing, then the other.</li><li>Say the stem: “The children are in front of the school.”</li></ol>
+<h4>Watch for</h4><ul><li><b>Says “there” or “here”:</b> “Use a position word. The plums are ___ the bananas.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>The trees behind the playground, the apples above the strawberries, the bird above the bus, then a story walk with a teddy.</p>
+<h4>Watch for</h4><ul><li><b>Mixes above and under:</b> flat hand up for the top thing, fist under it: “higher up is above.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. A teddy and a box on the tables to act it out.</p>
+<h4>Skip if overloaded</h4><p>Protect: say where a thing is with one position word. Leave the drawing (★★ and ★★★) until under and above are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, spoken, one child at a time)</h4><ul><li>Playground picture: “Where is the ball?” (in between the slide and the swing)</li><li>If time, words only, no pointing: “Where are the children in the school picture?” (in front of the school)</li></ul>
+<h4>Show call</h4><p>Show the fruit shelf. “Where are the plums? Where are the apples?” Draw out under and above with full sentences.</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“The ___ is ___ the ___.” “The ___ is in between the ___ and the ___.”</p><h4>Support</h4><p>Act it out with a real toy before circling or drawing.</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 6 slides and adult-led ideas (photos of familiar places; act out We're Going on a Bear Hunt; describe characters in story pictures). Materials: picture cards, small-world toys, a bench, real fruit.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: touch each apple; hold a real feather and teddy; count both dice; trace each shape with a finger.")
+POS = {"k": "position"}
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the teddy in front of the box.",
+        steps=["Look at both pictures.", "Find the teddy you can see all of.", "Circle it."],
+        tools=[POS], point="In front of means at the front: nothing is in the way, so we see all of the teddy.", say="“Where is the teddy? How do you know?”", ell="Frame: “The teddy is in front of the box.”",
+        tier2="Put a real teddy in front of, then behind, a box.",
+        watch="Circling the teddy behind. Response: “Is the box in the way? Then the teddy is behind it.”"),
+    _gd(intro="In this problem we point to things in the playground.",
+        steps=["Look at the picture.", "Point to the slide.", "Point to the swing."],
+        tools=[{"k": "objects"}], point="Name 2 things in a scene, so we can say where one is from the other.", say="“Name the slide. Name the swing. How do you know which is which?”", ell="Frame: “This is the ___.”",
+        tier2="Point and name one thing at a time; act out a slide and a swing.",
+        watch="Mixing up the slide and the swing. Response: “The slide goes down. The swing goes back and forth.”",
+        stuck="Gate: if a child cannot name 2 things, look and name one thing at a time first."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: above, under, in between.", point="Position words tell where a thing is.",
+                       ell="Pre-teach 3 words with gestures: above (hand up high), under (hand low), in between (stand in the middle of 2 children).",
+                       student="“The ___ is ___ the ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Act each word out with a real toy and a table.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we say where the children are.",
+        steps=["Name the school.", "Name the children.", "Point from the children to the school.", "Say: “The children are in front of the school.”"],
+        tools=[POS], point="A position sentence names both things and the word between them: the children, in front of, the school.", say="“Where are the children from the school? How do you know?”", student="“The children are in front of the school.”",
+        ell="Stand in front of the classroom door and say it.", tier2="Use a toy house and 3 toy people.",
+        watch="Saying “at school”. Response: “Yes. Where are they from the school? Nothing is in the way: in front of.”"),
+    _gd(intro="In this problem we say where the plums are.",
+        steps=["Name the rows: bananas, plums, apples.", "Point to the plums.", "Look up: the bananas.", "Say: “The plums are under the bananas.”"],
+        tools=[POS], point="Under means lower down than the other thing: the plums' shelf is below the bananas.", say="“Are the plums above or under the bananas? How do you know?”", student="“The plums are under the bananas.”",
+        ell="Flat hand up (bananas), fist under it (plums).", tier2="Put real fruit on 2 shelves.",
+        watch="Saying “above”. Response: “Point to the plums. Now point to the bananas. Which is higher up?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we say where the trees are.",
+        steps=["Name the slide, the swing, the trees.", "The slide and the swing are at the front.", "The trees are at the back.", "Say: “The trees are behind the playground.”"],
+        tools=[POS], point="Behind means at the back of the other thing: the playground is in the way.", say="“Where are the trees? How do you know?”", student="“The trees are behind the playground.”",
+        ell="Frame: “The ___ are behind the ___.”", tier2="Stand a toy tree behind a toy slide.",
+        watch="Saying “up”. Response: “They look high, but they are at the back. The playground is in the way: behind.”"),
+    _gd(intro="In this problem we say where the apples are.",
+        steps=["Name the rows: pears, apples, strawberries.", "Point to the apples.", "Point to the strawberries.", "Say: “The apples are above the strawberries.”"],
+        tools=[POS], point="Above means higher up than the other thing. We compare the apples with the strawberries only.", say="“Are the apples above or under the strawberries? How do you know?”", student="“The apples are above the strawberries.”",
+        ell="Forced choice: “above or under?”", tier2="Hold a real apple up high and a strawberry low.",
+        watch="Naming the pears as the other thing. Response: “We look at the apples and the strawberries. Which is higher?”"),
+    _gd(intro="In this problem we say where the bird is.",
+        steps=["Name the bus.", "Name the bird.", "The bird is higher up.", "Say: “The bird is above the bus.”"],
+        tools=[POS], point="Above means higher up, not touching: the bird is in the air over the bus.", say="“Where is the bird? Is it on the bus? How do you know?”", student="“The bird is above the bus.”",
+        ell="Children reach up high: “above”.", tier2="Hold a toy bird above a toy bus.",
+        watch="Saying “on the bus”. Response: “Is it touching the bus? No. It is higher up: above.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the dog under the bench.",
+        steps=["Look at both pictures.", "Find the dog lower down than the seat.", "Circle it."],
+        tools=[POS], point="Under means lower down: the dog is below the seat of the bench.", ell="Frame: “The dog is under the bench.”",
+        tier2="Put a toy dog on and under a toy bench.", tell="“Under is lower down.”",
+        watch="Circling the dog on the bench. Response: “On is on top. Under is lower down. Which dog is lower?”"),
+    _gd(intro="In this problem we find the fruit under the bananas.",
+        steps=["Find the bananas.", "Look at the shelf lower down.", "Circle the strawberries."],
+        tools=[POS], point="Under is the shelf just lower down than the bananas.", ell="Frame: “The strawberries are under the bananas.”",
+        tier2="Point to the bananas, then slide your finger down one shelf.", tell="“Find the bananas first.”",
+        watch="Circling the pears at the bottom. Response: “Under is the next shelf down. Which one is just under?”"),
+    _gd(intro="In this problem we draw a ball in front of the school.",
+        steps=["Find the school.", "Find the front: the grass by the door.", "Draw a ball there."],
+        tools=[POS], point="★★ In front of: at the front, so nothing is in the way.", ell="Frame: “The ball is in front of the school.”",
+        tier2="Put a real ball in front of a toy house first.", tell="“Draw it on the grass, at the front.”",
+        watch="Drawing the ball on the roof. Response: “That is on the school. In front is at the front, on the grass.”"),
+    _gd(intro="In this problem we draw a bird above the bus.",
+        steps=["Find the bus.", "Look higher up.", "Draw a bird above the bus."],
+        tools=[POS], point="★★★ Above means higher up, not touching.", ell="Frame: “The bird is above the bus.”",
+        tier2="Hold a toy bird above a toy bus first.", tell="“Above is higher up.”",
+        watch="Drawing the bird under the bus. Response: “Show me above with your hand. Higher than the bus.”", reveals="Places a thing from a position word. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we say where the ball is.",
+        steps=["Name the slide.", "Name the swing.", "Find the ball in the middle.", "Say: “The ball is in between the slide and the swing.”"],
+        tools=[POS], point="In between with 2 named things: the ball has a thing on each side.",
+        reveals="Says “in between” and names both things. Then, words only: “The children are in front of the school.”",
+        ell="Frame: “The ball is in between the ___ and the ___.”", tier2="Allow the child to point to each thing first.",
+        watch="Naming only one thing. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+L["warm4"] = [
+    dict(q=f'Count the apples.{V(grid_of("apple", 6, per=3, s=60, gap=16))}', a="6", slide="Count the apples.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Circle the <b>heavier</b> one.{V(balance("feather", "teddy", heavy="right"))}', a="the teddy (its side is down)", slide="Circle the heavier one.", strand="Mass", when="last term", calc=False),
+    dict(q=f'Circle the <b>double</b>.{V(side(F(side(dice(2, s=70, face="#fffbea"), dice(2, s=70, face="#fffbea"), gap=8)), F(side(dice(2, s=70, face="#fffbea"), dice(3, s=70, face="#fffbea"), gap=8)), gap=16))}',
+         a="the left one (2 and 2)", slide="Circle the double.", strand="Doubles", when="last month", calc=False),
+    dict(q=f'Circle the <b>square</b>.{V(opts(shape("circle", 70), shape("square", 70), shape("tri", 70)))}', a="the square (in the middle)", slide="Circle the square.",
+         strand="Shape", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will say where things are."

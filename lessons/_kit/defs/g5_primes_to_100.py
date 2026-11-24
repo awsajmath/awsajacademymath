@@ -17,16 +17,16 @@ L = dict(
     ican="I can tell if a number is prime: it has exactly two factors, 1 and itself.",
     ccss="4.OA.B.4",
     wrm="WRM Year 6 · Autumn Block 2 · Step 5",
-    warm_domains=["Times", "Divide", "Divisibility", "Add"],
+    warm_domains=["Add", "Decimals", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 8 = {BOX}</p>', a="48", slide="6 × 8 = ___"),
-             high=dict(q=f'<p class="big">11 × 7 = {BOX}</p>', a="77", slide="11 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">42 ÷ 6 = {BOX}</p>', a="7", slide="42 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
-        dict(low=dict(q=f'Is 135 divisible by 5?{choices(["Yes", "No"])}', a="Yes: it ends in 5", slide="Is 135 divisible by 5?"),
-             high=dict(q=f'Is 471 divisible by 3?{choices(["Yes", "No"])}', a="Yes: 4 + 7 + 1 = 12", slide="Is 471 divisible by 3?")),
-        dict(low=dict(q=f'<p class="big">48 + 37 = {BOX}</p>', a="85", slide="48 + 37 = ___"),
+        dict(low=dict(q=f'<p class="big">3,240 + 1,350 = {BOX}</p>', a="4,590", slide="3,240 + 1,350 = ___"),
              high=dict(q=f'<p class="big">2,675 + 4,836 = {BOX}</p>', a="7,511", slide="2,675 + 4,836 = ___")),
+        dict(low=dict(q=f'Circle the bigger number.{choices(["0.7", "0.65"])}', a="0.7 (0.70 > 0.65)", slide="Which is bigger: 0.7 or 0.65?"),
+             high=dict(q=f'Circle the smallest number.{choices(["0.5", "0.45", "0.405"])}', a="0.405", slide="Which is smallest: 0.5, 0.45 or 0.405?")),
+        dict(low=dict(q=f'<p class="big">3 × ⅕ = {BOX}</p>', a="⅗", slide="3 × ⅕ = ___"),
+             high=dict(q=f'<p class="big">5 × ⅔ = {BOX}</p>', a="3⅓ (10 thirds)", slide="5 × ⅔ = ___")),
+        dict(low=dict(q=f'Break starts at 9:50. It lasts 25 minutes.<p class="big">It ends at {BOX}</p>', a="10:15", slide="Break starts at 9:50. It lasts 25 minutes. It ends at ___"),
+             high=dict(q=f'A trip leaves at 7:35 and takes 2 hours 50 minutes.<p class="big">It arrives at {BOX}</p>', a="10:25", slide="A trip leaves at 7:35 and takes 2 hours 50 minutes. It arrives at ___")),
     ],
     prereq=[
         dict(q=f'List all the factors of 8.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4, 8", slide="List all the factors of 8."),
@@ -55,7 +55,7 @@ L = dict(
              notes="SAY: 'Cross out 1: one factor. Ring 2, then cross out every multiple of 2. Ring 3, cross out its multiples. Then 5.' Point: 'What is left is prime.' Read the primes to 19 aloud together."),
     ],
     wedo=[
-        dict(prompt="Is 9 prime?", svg=arrays(9, [(1, 9), (3, 3)], r=8, gap=22),
+        dict(prompt="Is 9 prime?", svg=arrays(9, [(1, 9), (3, 3)], r=8, gap=22, label=False),
              work=yes_no() + S("9 = □ × □"), a="No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
              notes="ASK: 'How many rectangles can you make?' Two. 'So more than two factors.' Partners say: '9 is composite because 9 = 3 × 3.'"),
         dict(prompt="Tiny says: “All prime numbers are odd.” Do you agree?",
@@ -65,15 +65,15 @@ L = dict(
              svg=factor_tree((24, [(None, [None, None]), (6, [None, None])])),
              work=S("24 = □ × □ × □ × □"), a="24 → 4 × 6 → 2 × 2 × 2 × 3. 24 = 2 × 2 × 2 × 3.",
              notes="SAY: 'Split 24 into two factors: 4 and 6. Is 4 prime? No: split again, 2 × 2. Is 6 prime? No: 2 × 3.' 'Stop when every end is prime.' Ring the ends."),
-        dict(prompt="Is 51 prime? Use a divisibility rule.",
-             work=S("5 + 1 = □", "51 = 3 × □") + yes_no(), a="5 + 1 = 6, so 51 ÷ 3. 51 = 3 × 17. Not prime.",
-             notes="ASK: '51 is not in our times tables. Is it prime?' Test 3: digit sum 6. '51 = 3 × 17, so it is composite.' 'Always test; don't guess.'"),
+        dict(prompt="Is 57 prime? Use a divisibility rule.",
+             work=S("5 + 7 = □", "57 = 3 × □") + yes_no(), a="5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
+             notes="ASK: '57 is not in our times tables. Is it prime?' Test 3: digit sum 12. '57 = 3 × 19, so it is composite.' 'Always test; don't guess.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([1, 2, 3, 4, 5, 6, 7]), a="2, 3, 5, 7"),
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([17, 22, 9, 36, 21, 35, 23]), a="17, 23"),
         dict(stars=1, prompt="List the factors of 13. Is 13 prime?",
-             svg=arrays(13, [(1, 13)], r=8, gap=22), work=S("Factors: □ □") + yes_no(), a="1, 13. Yes, 13 is prime."),
+             svg=arrays(13, [(1, 13)], r=8, gap=22, label=False), work=S("Factors: □ □") + yes_no(), a="1, 13. Yes, 13 is prime."),
         dict(stars=2, prompt="Prove that 18 is not prime.",
              work=S("18 = □ × □") + lines(1), a="18 = 2 × 9 (or 3 × 6). 18 has more than 2 factors."),
         dict(stars=2, prompt="Cross out the numbers that are not prime.",
@@ -99,8 +99,8 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number is prime when it has exactly two factors, 1 and itself; composite numbers have more. “___ is prime because it has exactly two factors.” “___ is composite because ___ = ___ × ___.”</p>
 <div class="dnm"><b>Do not miss:</b> 1 is not prime (one factor). 2 is prime (the only even prime).</div>
 <h4>Key model</h4><p>The one-rectangle array: a prime makes only one rectangle (1 × n). Then the sieve and factor trees.</p>
-<h4>Avoid</h4><p>Calling numbers outside the times tables prime without testing (51 = 3 × 17, 87 = 3 × 29).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, divisibility, add.</p>""",
+<h4>Avoid</h4><p>Calling numbers outside the times tables prime without testing (51 = 3 × 17, 57 = 3 × 19, 87 = 3 × 29). Index notation (2³ × 3): repeated × is enough.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, decimals, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>All the factors of 8: 1, 2, 4, 8.</li><li>A factor divides with no remainder: 3 is a factor of 12.</li><li>Divisibility: 51 is ÷3 (digit sum 6).</li></ul>
 <div class="dnm"><b>Gate:</b> students must list all the factors of a number. If not, build arrays with counters first (TA Pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides with no remainder</li><li><b>prime</b> = exactly 2 factors: 1 and itself</li><li><b>composite</b> = more than 2 factors</li></ul>
@@ -108,17 +108,17 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Factors of 7 and 8: count them.</li><li>Settle 1 (not prime) and 2 (prime, even).</li><li>Sieve 1 to 30: the primes are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</li></ol>
 <h4>Watch for</h4><ul><li><b>“1 is prime”:</b> “List the factors of 1. Only one.”</li><li><b>Missing a factor pair:</b> “Work up from 1 in order.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the factors. Partner B says the stem. Swap.</p>
-<h4>Watch for</h4><ul><li><b>“All primes are odd” (Tiny):</b> “Factors of 2? Only 1 and 2.”</li><li><b>Stops the factor tree early:</b> “Is 4 prime? Split again.”</li><li><b>51 looks prime:</b> “Use divisibility: 5 + 1 = 6.”</li></ul>
+<h4>Watch for</h4><ul><li><b>“All primes are odd” (Tiny):</b> “Factors of 2? Only 1 and 2.”</li><li><b>Stops the factor tree early:</b> “Is 4 prime? Split again.”</li><li><b>57 looks prime:</b> “Use divisibility: 5 + 7 = 12.”</li></ul>
 <h4>If stuck</h4><p>Use a friendly number first (is 6 prime? is 5 prime?), then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: the exactly-two-factors definition, primes to 19, one factor tree. Leave the ★★★ problems until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Is 2 prime? Yes: factors 1 and 2; the only even prime. Shows: even prime and justifying.</li><li>Prime factors of 30: 2 × 3 × 5. Shows: factor tree to primes.</li></ul>
-<h4>Show call</h4><p>Show 2, 51 and 29. “Which are prime? Prove it by counting factors.” (2 and 29; 51 = 3 × 17.)</p>""",
+<h4>Show call</h4><p>Show 53, 69 and 59. “Which are prime? Prove it by counting factors.” (53 and 59; 69 = 3 × 23, digit sum 15.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is prime because it has exactly two factors.” “___ is composite because ___ = ___ × ___.”</p><h4>Support</h4><p>Counters, a hundred square, a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square and the divisibility rules card.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="List all the factors.", say="“Start at 1. Work up in pairs.”",
         ell="Frame: “The factors of 8 are 1, 2, 4 and 8.”", tier2="Build 8 counters in rectangles: 1 × 8, 2 × 4.",
@@ -148,7 +148,7 @@ for p, g in zip(L["ido"], [
     _gd(point="The sieve finds primes: cross out 1 and the multiples of 2, 3, 5.", say="“Cross out the multiples. What is left?”",
         steps="1. Cross out 1. 2. Ring 2, cross its multiples. 3. Ring 3, cross its multiples. 4. Ring 5, cross its multiples.",
         ell="Teach “multiples” and “cross out”. Chorus the primes to 19.",
-        tier2="Hundred square and a coloured pencil per step.",
+        tier2="Hundred square and a colored pencil per step.",
         watch="Crossing out 2, 3 or 5. “Is 2 a multiple of 2? Its only factors are 1 and 2: keep it.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -163,9 +163,9 @@ for p, g in zip(L["wedo"], [
         ell="Teach “prime factor”. Frame: “The prime factors of 24 are 2, 2, 2 and 3.”",
         tier2="Give the first split (4 and 6).",
         watch="Stopping at 4. “Is 4 prime? Split it.”"),
-    _gd(point="Test before calling it prime: 51 = 3 × 17.", say="“51 is not in our tables. Test it.”",
-        ell="Frame: “51 is composite because 51 = 3 × 17.”", tier2="Rules card: ÷3 row.",
-        watch="Calling 51 prime. “Digit sum 6: divisible by 3.”"),
+    _gd(point="Test before calling it prime: 57 = 3 × 19.", say="“57 is not in our tables. Test it.”",
+        ell="Frame: “57 is composite because 57 = 3 × 19.”", tier2="Rules card: ÷3 row.",
+        watch="Calling 57 prime. “Digit sum 12: divisible by 3.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Primes to 7: 2, 3, 5, 7.",

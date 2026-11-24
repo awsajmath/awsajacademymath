@@ -1,9 +1,9 @@
 """Shared fraction drawings for the G4 W13 lessons (WRM Y5 Autumn Block 4 Steps 6 to 9, plus the custom
 CCSS lesson 'Decompose a fraction into a sum of fractions'). Builds on defs/_g4_fractions.py and
 defs/g4_recognise_equivalent_fractions.py (imported, never edited):
-  xeq     an equation row like eqm, plus coloured fractions ('c', n, d, colour) and < > = circles ('o' or ('o', '<'))
-  fbars   rows of fraction bars of the same length, with a stacked label, coloured parts, crossed-out parts
-  nline   a number line in equal fraction steps, with marked points and coloured hops
+  xeq     an equation row like eqm, plus colored fractions ('c', n, d, color) and < > = circles ('o' or ('o', '<'))
+  fbars   rows of fraction bars of the same length, with a stacked label, colored parts, crossed-out parts
+  nline   a number line in equal fraction steps, with marked points and colored hops
   cards2  fraction cards that can also hold mixed numbers
   order_row  write-in boxes with < (or >) between and a 'smallest → greatest' caption
 """
@@ -57,8 +57,8 @@ def _blank(items):
 
 
 def xeq(items, fs=38, write=None, gap=12):
-    """A row of tokens. (n, d) fraction, ('m', w, n, d) mixed number, ('c', n, d, colour) fraction on a coloured
-    patch, ('cm', w, n, d, colour) coloured mixed number, 'o' empty circle for < > =, ('o', '>') filled circle,
+    """A row of tokens. (n, d) fraction, ('m', w, n, d) mixed number, ('c', n, d, color) fraction on a colored
+    patch, ('cm', w, n, d, color) colored mixed number, 'o' empty circle for < > =, ('o', '>') filled circle,
     'box' write-in box, str text such as '+' or '='. None anywhere = a box to write in."""
     x, body = 8, ""
     cy = fs * 1.3 + 4
@@ -94,7 +94,7 @@ def order_row(n=4, sym="<", fs=36, asc=True, cap=True):
 # ---------------------------------------------------------------- fraction bars
 def R(d, k=0, **kw):
     """One row for fbars: d equal parts per bar, k parts shaded in all.
-    kw: segs=[(count, colour), ...] shade by colour instead of one fill; fill=colour; cross=n parts crossed out
+    kw: segs=[(count, color), ...] shade by color instead of one fill; fill=color; cross=n parts crossed out
     (the last n shaded); lab=(n, d) / ('m', w, n, d) / 'box' / None label at the left (default k/d); nb=number of bars."""
     return dict(d=d, k=k, **kw)
 
@@ -155,8 +155,8 @@ def nline(d, hi=1, w=520, fs=26, labels="all", marks=(), hops=(), ring=(), tick_
     """A number line from 0 to hi in steps of 1/d.
     labels: 'all' (every step as a fraction), 'ends' (only whole numbers), 'none', or a set of step numbers to label.
     marks: step numbers to show with a dot and an arrow down from a label above.
-    hops: [(steps, colour, label)] coloured jumps from 0 in turn; label = (n, d), None (a box) or '' (no label).
-    tick_boxes: a write-in box under every unlabelled tick."""
+    hops: [(steps, color, label)] colored jumps from 0 in turn; label = (n, d), None (a box) or '' (no label).
+    tick_boxes: a write-in box under every unlabeled tick."""
     n = d * hi
     x0, x1 = 28, 28 + w
     top = 0

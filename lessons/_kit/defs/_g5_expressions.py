@@ -1,8 +1,8 @@
-"""Shared drawings for the G5 order-of-operations / expressions lessons: colour-coded brackets (each nesting layer its
-own colour, with a tinted band behind it), numbered step badges under the operations in the order they are done,
+"""Shared drawings for the G5 order-of-operations / expressions lessons: color-coded brackets (each nesting layer its
+own color, with a tinted band behind it), numbered step badges under the operations in the order they are done,
 and step-by-step "ladders". Not a lesson (the leading underscore stops auto-loading).
 
-Layer colours: ( ) blue, [ ] green, { } purple. The same colours are used on every page and slide."""
+Layer colors: ( ) blue, [ ] green, { } purple. The same colors are used on every page and slide."""
 import re
 from fractions import Fraction
 from svg import _svg
@@ -144,7 +144,7 @@ def _tw(t, fs):
 
 
 def expr(s, fs=40, steps=False, step_nums=None, bands=True, blank_answer=False, pad=8):
-    """an expression with colour-coded brackets. bands: a tinted band behind each bracket layer.
+    """an expression with color-coded brackets. bands: a tinted band behind each bracket layer.
     steps: numbered orange badges under each operation in the order it is worked out (step_nums: override list
     of (op_token_index, label), label None = blank circle). blank_answer: add '= [box]' at the end."""
     toks = tokens(s)
@@ -209,7 +209,7 @@ def expr(s, fs=40, steps=False, step_nums=None, bands=True, blank_answer=False, 
 
 
 def key(fs=24):
-    """the colour key: ( ) inside layer, [ ] middle layer, { } outside layer."""
+    """the color key: ( ) inside layer, [ ] middle layer, { } outside layer."""
     body, x = "", 4
     for o, name in (("(", "( ) inside"), ("[", "[ ] middle"), ("{", "{ } outside")):
         col, tint = LAYER[o]
@@ -323,7 +323,7 @@ def pyramid(hi=None, w=250, h=200, labels=True):
 
 
 def counters(rows, groups, extra=0, r=13, gap=31, crossed=0):
-    """an array of counters: `rows` rows, each row made of groups [(count, colour)], a small gap between groups.
+    """an array of counters: `rows` rows, each row made of groups [(count, color)], a small gap between groups.
     extra = loose counters on their own after the array (blue). crossed = cross out the last n counters of each row."""
     body = ""
     tot = sum(c for c, _ in groups)
@@ -394,8 +394,8 @@ def groups(s):
 
 
 def layer_strip(s, fs=36, show=False):
-    """the expression (colour bands), and under it one box per layer, innermost first, each outlined in its
-    layer colour and labelled '( ) =', '[ ] =', '{ } =', then a red Answer box. Students write the value of each
+    """the expression (color bands), and under it one box per layer, innermost first, each outlined in its
+    layer color and labeled '( ) =', '[ ] =', '{ } =', then a red Answer box. Students write the value of each
     layer. show=True fills the values in (for answers / teacher models)."""
     e = expr(s, fs=fs)
     w0 = float(re.search(r'width="([\d.]+)"', e).group(1)); h0 = float(re.search(r'height="([\d.]+)"', e).group(1))
@@ -427,7 +427,7 @@ def layer_strip(s, fs=36, show=False):
 # ---------------------------------------------------------------- words and expressions
 def chunks(first, second, fs=24):
     """a words-to-expression card: [first step] --then--> [second step]. The first step is blue (it goes in
-    parentheses), the second is grey (it goes outside)."""
+    parentheses), the second is gray (it goes outside)."""
     w1 = len(first) * fs * 0.5 + fs * 1.4
     w2 = len(second) * fs * 0.5 + fs * 1.4
     gap = fs * 3.2
@@ -447,8 +447,8 @@ def chunks(first, second, fs=24):
 
 
 def bar_copies(inner, n, fs=22, label=None, unit_w=None):
-    """compare model: one bar labelled `inner` on top; under it n bars of the same length end to end, with a brace
-    labelled (default 'n × (inner)'). Shows 'n times as large' without working anything out."""
+    """compare model: one bar labeled `inner` on top; under it n bars of the same length end to end, with a brace
+    labeled (default 'n × (inner)'). Shows 'n times as large' without working anything out."""
     col, tint = LAYER["("]
     bw = unit_w or max(len(inner) * fs * 0.52 + fs * 1.2, fs * 5)
     bh = fs * 1.9
@@ -469,7 +469,7 @@ def bar_copies(inner, n, fs=22, label=None, unit_w=None):
 
 
 def chunks_v(first, second, fs=26):
-    """the word card, stacked: [first step] (blue, '1st: in ( )'), 'then' arrow down, [second step] (grey, '2nd: outside')."""
+    """the word card, stacked: [first step] (blue, '1st: in ( )'), 'then' arrow down, [second step] (gray, '2nd: outside')."""
     col, tint = LAYER["("]
     w = max(len(first), len(second)) * fs * 0.5 + fs * 1.4
     h = fs * 1.8
@@ -491,7 +491,7 @@ def chunks_v(first, second, fs=26):
 
 def bar_stack(inner, n, fs=24, label=None):
     """compare model, stacked: one bar `inner` on top; under it n copies of the same bar, with a brace on the right
-    labelled (default 'n of them'). Shows 'n times as large' without working anything out."""
+    labeled (default 'n of them'). Shows 'n times as large' without working anything out."""
     col, tint = LAYER["("]
     bw = max(len(inner) * fs * 0.52 + fs * 1.2, fs * 5)
     bh = fs * 1.6

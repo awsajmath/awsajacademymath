@@ -15,16 +15,16 @@ L = dict(
     ican="I can subtract a 2-digit number and exchange 1 ten for 10 ones.",
     ccss="1.NBT.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 18",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Money", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(2, 7)}</div> {SBOX}', a="27", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 more than 89 is {SBOX}</p>', a="99", slide="10 more than 89 is ___")),
-        dict(low=dict(q=f'<p class="big">3 + 4 = {SBOX}</p>', a="7", slide="3 + 4 = ___"),
-             high=dict(q=f'<p class="big">36 + 23 = {SBOX}</p>', a="59", slide="36 + 23 = ___")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the top line", slide="Circle the shorter line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(8)}</div> {SBOX} cubes', a="8 cubes", slide="How many cubes long is the pencil?")),
-        dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the square (middle)", slide="Circle the square."),
-             high=dict(q=f'A rectangle has {SBOX} sides.', a="4", slide="A rectangle has ___ sides.")),
+        dict(low=dict(q=f'1 hour after 2 o’clock is<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="1 hour after 2 o’clock is ___ o’clock"),
+             high=dict(q=f'Tomorrow is <b>Sunday</b>. What day was yesterday?{choices(["Friday", "Monday"])}', a="Friday", slide="Tomorrow is Sunday. What day was yesterday? Friday or Monday?")),
+        dict(low=dict(q=f'Which coin is worth more?{choices(["a nickel", "a penny"])}', a="a nickel", slide="Which coin is worth more: a nickel or a penny?"),
+             high=dict(q=f'1 dime and 1 nickel =<p class="big">{SBOX} cents</p>', a="15", slide="1 dime and 1 nickel = ___ cents")),
+        dict(low=dict(q=f'Which is <b>shorter</b>?{choices(["a spoon", "a broom"])}', a="a spoon", slide="Which is shorter: a spoon or a broom?"),
+             high=dict(q=f'Order the lengths, shortest first: 9 cubes, 4 cubes, 7 cubes<p class="big">{SBOX}, {SBOX}, {SBOX}</p>', a="4, 7, 9 cubes", slide="Order the lengths, shortest first: 9 cubes, 4 cubes, 7 cubes")),
+        dict(low=dict(q=f'Which has more corners?{choices(["a triangle", "a hexagon"])}', a="a hexagon", slide="Which has more corners: a triangle or a hexagon?"),
+             high=dict(q=f'A square and a triangle have {SBOX} corners altogether.', a="7", slide="A square and a triangle have ___ corners altogether.")),
     ],
     prereq=[
         dict(q=f'<p class="big">13 − 3 = {SBOX}</p>', a="10", slide="13 − 3 = ___"),
@@ -92,7 +92,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the exchange is the whole lesson. After it, there is one ten fewer. Always take the second ones digit from the first (3 − 5, not 5 − 3).</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart: swap a rod for 10 cubes, then cross out.</p>
 <h4>Avoid</h4><p>Subtracting the smaller ones digit from the larger to avoid the exchange.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>13 − 3 = 10.</li><li>1 ten = 10 ones.</li><li>15 − 6 = 9 (subtract across 10).</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say 1 ten = 10 ones, stay here. Physically swap one rod for ten cubes and count. The exchange is the whole lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap a ten for ten ones</li><li><b>not enough</b> = too few</li><li><b>ones, tens</b> = the columns</li></ul>
@@ -105,8 +105,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to taking ones only (34 − 5), then a 2-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a Tens / Ones chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: spot the exchange, exchange, take away. Leave the ★★★ difference and fact family problems until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognises and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
-<h4>Show call</h4><p>Show 34 − 5 in base 10: “Are there enough ones? What do we do? One ten becomes…?”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
+<h4>Show call</h4><p>Show 41 − 6 in base 10: “Are there enough ones? What do we do? One ten becomes…?” (10 ones: 3 tens and 11 ones, 35)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are not enough ones, so I exchange 1 ten for 10 ones.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
 }
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
         reveals="Sees addition and subtraction as inverses. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Recognise and do the exchange.",
+    _gd(point="Recognize and do the exchange.",
         ell="Frame: “Yes, there are not enough ones, so I exchange.”",
         tier2="Base 10 on the table.",
         watch="Writing 22 (did 5 − 3). Response: “3 ones on top. Can 3 take away 5?”",

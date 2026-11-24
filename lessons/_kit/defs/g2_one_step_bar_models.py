@@ -15,15 +15,15 @@ L = dict(
     title="Solve one-step word problems using bar models",
     ican="I can draw a bar model to solve a word problem.",
     ccss="2.OA.A.1",
-    wrm="Custom CCSS lesson · #17",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    wrm="Custom CCSS lesson · #10",
+    warm_domains=["Number", "Shapes", "Mass", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">40 + 7 = {SBOX}</p>', a="47", slide="40 + 7 = ___"),
              high=dict(q=f'<p class="big">300 + 60 + 9 = {SBOX}</p>', a="369", slide="300 + 60 + 9 = ___")),
-        dict(low=dict(q=f'<p class="big">23 + 10 = {SBOX}</p>', a="33", slide="23 + 10 = ___"),
-             high=dict(q=f'<p class="big">36 + 27 = {SBOX}</p>', a="63", slide="36 + 27 = ___")),
-        dict(low=dict(q=f'<p class="big">48 − 10 = {SBOX}</p>', a="38", slide="48 − 10 = ___"),
-             high=dict(q=f'<p class="big">62 − 25 = {SBOX}</p>', a="37", slide="62 − 25 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
+             high=dict(q=f'A triangle-based pyramid has {SBOX} faces.', a="4", slide="A triangle-based pyramid has ___ faces.")),
+        dict(low=dict(q=f'A watermelon is 3 {SBOX}. g or kg?', a="kg", slide="A watermelon is 3 ___. g or kg?"),
+             high=dict(q=f'A banana is 120 {SBOX}. g or kg?', a="g", slide="A banana is 120 ___. g or kg?")),
         dict(low=dict(q=f'<p class="big">5 dimes = {SBOX}¢</p>', a="50¢", slide="5 dimes = ___¢"),
              high=dict(q=f'<p class="big">3 quarters = {SBOX}¢</p>', a="75¢", slide="3 quarters = ___¢")),
     ],
@@ -53,9 +53,9 @@ L = dict(
         dict(prompt="27 children are on a bus. 18 more get on. How many children are on the bus now?", svg=bm("?", [27, 18], W=320),
              work=EQ(27, "+", 18, "?", u="children"), a="27 + 18 = ? · ? = 45",
              notes="Partners: A reads, B points to the ?. ASK: 'Whole or part missing?' (whole.) Add. Watch for 27 − 18 because of 'more'."),
-        dict(prompt="Jo had 30 cards. She got some more. Now she has 47. How many cards did she get?", svg=bm(47, [30, "?"], W=320),
+        dict(prompt="Jo had 30 cards. Then Jo got some more. Now Jo has 47. How many cards did Jo get?", svg=bm(47, [30, "?"], W=320),
              work=eqn("30 + ? = 47 &nbsp;&nbsp; ? = {B} cards"), a="30 + ? = 47 · ? = 17",
-             notes="SAY: 'The ? is in the middle of the story.' ASK: 'Is 47 the whole?' (yes: now she has 47.) 'A part is missing, so subtract: 47 − 30 = 17.' Check: 30 + 17 = 47."),
+             notes="SAY: 'The ? is in the middle of the story.' ASK: 'Is 47 the whole?' (yes: now Jo has 47.) 'A part is missing, so subtract: 47 − 30 = 17.' Check: 30 + 17 = 47."),
         dict(prompt="Some birds are in a tree. 12 fly away. 25 are left. How many birds were there at first?", svg=bm("?", [12, 25], W=320),
              work=eqn("? − 12 = 25 &nbsp;&nbsp; ? = {B} birds"), a="? − 12 = 25 · ? = 37 birds",
              notes="SAY: 'We do not know the start.' ASK: 'The birds that flew and the birds left: are they parts?' (yes.) 'The whole is missing, so add: 12 + 25 = 37.' Check: 37 − 12 = 25."),
@@ -70,13 +70,13 @@ L = dict(
              work=EQ(56, "−", 31, "?"), a="56 − 31 = ? · ? = 25"),
         dict(stars=1, prompt="23 boys and 14 girls are in a class. How many children? Fill in the bar.", svg=bm(None, [None, None], W=300),
              work=eqn("{B} + {B} = ? &nbsp;&nbsp; ? = {B} "), a="Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37"),
-        dict(stars=2, prompt="Max has 72 marbles. He gives 35 away. How many are left?", svg=bm(72, [35, "?"], W=300),
+        dict(stars=2, prompt="Max has 72 marbles. Max gives 35 away. How many are left?", svg=bm(72, [35, "?"], W=300),
              work=eqn("{B} − {B} = ? &nbsp;&nbsp; ? = {B} "), a="72 − 35 = ? · ? = 37"),
         dict(stars=2, prompt="A red ribbon is 45 cm. A blue ribbon is 28 cm. How much longer is the red ribbon?", svg=cmp("blue", 28, "red", 45, diff="?"),
              work=eqn("{B} − {B} = ? &nbsp;&nbsp; ? = {B} cm"), a="45 − 28 = ? · ? = 17 cm"),
         dict(stars=2, prompt="There were 38 cars. More cars came. Now there are 60 cars. How many came?", svg=bm(60, [38, "?"], W=300),
              work=eqn("38 + ? = 60 &nbsp;&nbsp; ? = {B} "), a="38 + ? = 60 · ? = 22"),
-        dict(stars=3, prompt="Pia spent 26¢. Now she has 48¢. How much did she have at first? Fill in the bar.", svg=bm(None, [None, None], W=300),
+        dict(stars=3, prompt="Pia spent 26¢. Now Pia has 48¢. How much did Pia have at first? Fill in the bar.", svg=bm(None, [None, None], W=300),
              work=eqn("? − 26 = 48 &nbsp;&nbsp; ? = {B} ¢"), a="Bar: ? on top, 26 and 48 below. ? = 74¢"),
         dict(stars=3, prompt="Kay has 44 books. Tom has 19 more books than Kay. How many books does Tom have?", svg=cmp("Kay", 44, "Tom", "?", diff=19, wa=44, wb=63),
              work=eqn("{B} + {B} = ? &nbsp;&nbsp; ? = {B} "), a="44 + 19 = ? · ? = 63 books"),
@@ -96,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> decide from the BAR, not from one word. “More” can mean subtract (How many more?).</div>
 <h4>Key model</h4><p>Part-whole bar (whole on top, parts below) and comparison bars (two bars, the gap is the difference).</p>
 <h4>Avoid</h4><p>Key-word tricks on their own. Large numbers before the bar is secure.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, shapes, mass, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A missing part in a bar.</li><li>“Altogether” means add.</li><li>Add a multiple of 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find a missing part to 10 with a bar, stay with objects and numbers within 20 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bar model</b> = a picture of the story</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
@@ -113,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “The ? is the whole, so I add.” “The ? is a part, so I subtract.”</p><h4>Support</h4><p>Counters, cubes, blank bar strips and coins.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10, a pyramid shape and coins on the table.")
 L["learn_guide"] = _gd(point="A bar shows the story: whole on top, parts below.",
                        ell="Pre-teach 3 words: bar model, whole, part. Act out a story with cubes, then draw it.",
                        student="“The whole is ___. The parts are ___ and ___.” Choral, partner, alone.",
@@ -161,7 +161,7 @@ for p, g in zip(L["wedo"], [
         watch="Subtracting. Response: “More got on. Are there more or fewer now?”"),
     _gd(point="Change unknown: the ? is in the middle.", say="“Is 47 the whole?”",
         student="“30 + ? = 47. ? = 17.”",
-        ell="Teach “some more” = we do not know how many. Frame: “She got ___ cards.”",
+        ell="Teach “some more” = we do not know how many. Frame: “Jo got ___ cards.”",
         tier2="Count on from 30 to 47 on a number line.",
         watch="Adding 30 + 47. Response: “47 is the whole. A part is missing.”"),
     _gd(point="Start unknown: the whole is missing.", say="“The birds that flew and the birds left are parts.”",
@@ -173,7 +173,7 @@ for p, g in zip(L["wedo"], [
         student="“Lee needs 25¢ more.”",
         ell="Teach “costs” and “need”. Frame: “Lee needs ___ more.”",
         tier2="Dimes and pennies: count on from 40¢ to 65¢.",
-        watch="Adding 65 + 40. Response: “The gap is what he needs. Subtract.”"),
+        watch="Adding 65 + 40. Response: “The gap is what Lee needs. Subtract.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Put together: add.",
@@ -214,10 +214,10 @@ for p, g in zip(L["youdo"], [
         watch="Writing 98. Response: “Is 60 the whole?”"),
     _gd(point="Start unknown: the whole is missing.",
         steps="1. Spent and left are parts. 2. ? on top. 3. Add 26 + 48.",
-        tell="“At first means before she spent. That is the whole.”",
+        tell="“At first means before Pia spent. That is the whole.”",
         ell="Teach “spent” and “at first”.",
         tier2="Coins: 26¢ and 48¢ together.",
-        watch="Subtracting 48 − 26 = 22. Response: “Did she have more at first, or less?”",
+        watch="Subtracting 48 − 26 = 22. Response: “Did Pia have more at first, or less?”",
         reveals="Solves a start-unknown problem."),
     _gd(point="Compare: the bigger amount is missing, so add.",
         steps="1. Kay's bar: 44. 2. Tom's bar: 44 and 19 more. 3. Add.",

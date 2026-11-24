@@ -1,0 +1,33 @@
+/* Awsaj lesson player: interactive maths tools (tools.js). Big and clear for a projector or touch board. */
+.tk{font-family:Andika,sans-serif;color:#1d2a3a;max-width:920px}
+.tk-view{touch-action:none;text-align:center}
+.tk-svg{display:block;margin:0 auto;max-width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.tk-q,.tk-part,.tk-sq,.tk-bundle,.tk-bead,.tk-pvcol{cursor:pointer}
+.tk-marker{cursor:grab}
+.tk-bead{transition:transform .25s ease}
+.tk-out{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;align-items:center;font:700 26px Andika,sans-serif;padding:4px 0}
+.tk-out:empty{display:none}
+.tk-hq{display:inline-block;min-width:54px;padding:2px 12px;margin:0 4px;border:3px dashed #E07B00;border-radius:8px;color:#E07B00;text-align:center;cursor:pointer;background:#fff}
+.tk-hq.on{border:3px solid #1E7B34;color:#1E7B34}
+.tk-num{display:inline-block;padding:2px 12px;border:3px solid #1d2a3a;border-radius:8px;background:#fff}
+.tk-btns input.tk-den{font:16px Andika,sans-serif;width:48px;padding:5px;border:2px solid #333;border-radius:8px;text-align:center}
+.tk-btns{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:6px 0}
+.tk-btns:empty{display:none}
+.tk-btns button{font:700 16px Andika,sans-serif;padding:7px 12px;border:2px solid #333;border-radius:8px;background:#f4f4f4;cursor:pointer}
+.tk-btns button:active{background:#ffe08a}
+.tk-set{font:15px Andika,sans-serif;color:#444;border-top:1px solid #ddd;margin-top:4px;padding-top:4px}
+.tk-set summary{cursor:pointer;font-weight:700;color:#666}
+.tk-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 2px}
+.tk-row label{display:flex;align-items:center;gap:4px}
+.tk-row input[type=text]{font:16px Andika,sans-serif;padding:3px 6px;border:1.5px solid #bbb;border-radius:6px}
+.tk-row select{font:16px Andika,sans-serif;padding:3px}
+.tk-row input[type=checkbox]{width:20px;height:20px}
+/* money mat: generic coins (circles with the amount) and notes (plain rectangles) */
+.tk-mat{position:relative;width:900px;height:380px;max-width:100%;background:#f3efe2;border:2px solid #c9bf9f;border-radius:12px;overflow:hidden;touch-action:none}
+.tk-coin,.tk-bill{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:grab;touch-action:none;user-select:none;box-sizing:border-box}
+.tk-coin{border-radius:50%;border:3px solid rgba(0,0,0,.45);box-shadow:inset 0 0 0 4px rgba(255,255,255,.35),0 2px 4px rgba(0,0,0,.3)}
+.tk-coin b{font:700 22px Andika,sans-serif;line-height:1;text-align:center}
+.tk-coin small{font:700 14px Andika,sans-serif;line-height:1.1;margin-top:2px;text-align:center}
+.tk-bill{width:176px;height:80px;border-radius:6px;background:#e6e6e6;border:3px solid #777;color:#222;box-shadow:inset 0 0 0 5px #f4f4f4,0 2px 4px rgba(0,0,0,.3)}
+.tk-bill b{font:700 34px Andika,sans-serif;line-height:1}
+.tk-bill small{font:13px Andika,sans-serif}

@@ -1,7 +1,7 @@
 """G2 · Add and subtract within 100 on a number line (jumps of tens and ones).
-Custom CCSS lesson (#28), no White Rose step: 2.MD.B.6 and 2.NBT.B.5. Numbers adapted from MW4K Two-Digit Addition
+Custom CCSS lesson (#13), no White Rose step: 2.MD.B.6 and 2.NBT.B.5. Numbers adapted from MW4K Two-Digit Addition
 (No Regrouping) and 2-Digit No Regrouping Subtraction Drills, redrawn as number lines. Lines have a mark for every 1
-and taller labelled marks on the tens; jumps of 10 are big arcs, jumps of 1 small arcs (+ green / blue, − red /
+and taller labeled marks on the tens; jumps of 10 are big arcs, jumps of 1 small arcs (+ green / blue, − red /
 purple). Students draw their own jumps on full-width lines with room above (defs/_g2_numberline.py)."""
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._g2_numberline import nl, ones_line, hops, frame
@@ -24,27 +24,27 @@ L = dict(
     title="Add and subtract within 100 on a number line (jumps of tens and ones)",
     ican="I can add and subtract on a number line with jumps of tens and ones.",
     ccss="2.MD.B.6, 2.NBT.B.5",
-    wrm="Custom CCSS lesson · #28",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    wrm="Custom CCSS lesson · #13",
+    warm_domains=["Fractions", "Time", "Multiply", "Mass"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 more than 46 = {SBOX}</p>', a="56", slide="10 more than 46 = ___"),
-             high=dict(q=f'<p class="big">10 less than 83 = {SBOX}</p>', a="73", slide="10 less than 83 = ___")),
-        dict(low=dict(q=f'<p class="big">7 + 2 = {SBOX}</p>', a="9", slide="7 + 2 = ___"),
-             high=dict(q=f'<p class="big">25 + 4 = {SBOX}</p>', a="29", slide="25 + 4 = ___")),
+        dict(low=dict(q=f'3 thirds = {SBOX} whole', a="1", slide="3 thirds = ___ whole"),
+             high=dict(q=f'A quarter of 12 = {SBOX}', a="3", slide="A quarter of 12 = ___")),
+        dict(low=dict(q=f'Half past 10 is 10:{SBOX}', a="30", slide="Half past 10 is 10:___"),
+             high=dict(q=f'Quarter to 12 is 11:{SBOX}', a="45", slide="Quarter to 12 is 11:___")),
         dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["10 cm", "1 m"])}', a="1 m", slide="Which is longer: 10 cm or 1 m?"),
-             high=dict(q=f'Halfway between 300 and 400.<p class="big">{SBOX}</p>', a="350", slide="Halfway between 300 and 400 = ___")),
+             high=dict(q=f'<p class="big">4 × 7 = {SBOX}</p>', a="28", slide="4 × 7 = ___")),
+        dict(low=dict(q=f'Which is <b>heavier</b>?{choices(["5 kg", "50 g"])}', a="5 kg", slide="Which is heavier: 5 kg or 50 g?"),
+             high=dict(q=f'A school bag is about…{choices(["3 g", "3 kg", "300 kg"])}', a="3 kg", slide="A school bag is about 3 g, 3 kg or 300 kg?")),
     ],
     prereq=[
         dict(q=f'Count on in 10s.<p class="big">24, 34, 44, {SBOX}</p>', a="54", slide="Count on in 10s: 24, 34, 44, ___"),
         dict(q=f'<p class="big">23 = {SBOX} tens and {SBOX} ones</p>', a="2 tens and 3 ones", slide="23 = ___ tens and ___ ones"),
-        dict(q=f'One jump of +1. {nl(35, 40, 5, labels="all", jumps=[(37, 38, "+1")], dots=[37], W=300, fs=24)}<p class="big">37 + 1 = {SBOX}</p>', a="38",
+        dict(q=f'One jump of +1. {nl(35, 40, 5, labels=[35, 37, 40], jumps=[(37, 38, "+1")], dots=[37], W=300, fs=24)}<p class="big">37 + 1 = {SBOX}</p>', a="38",
              slide="One jump of +1 from 37. 37 + 1 = ___"),
     ],
     intro=dict(
         vocab=[("jump", "a move along the number line"), ("forwards", "+ : jump to bigger numbers"), ("backwards", "− : jump to smaller numbers")],
-        svg=ones_line(30, 60, jumps=hops(34, [10, 10, 1, 1, 1]), dots=[34], draw=True),
+        svg=ones_line(40, 70, jumps=hops(41, [10, 10, 1]), dots=[41], draw=True),
         rule="Start at the first number. Split the other number into tens and ones. Jump the tens first, then the ones. + jumps forwards, − jumps backwards.",
         stem="Start at ___. Jump ___ tens and ___ ones. I land on ___.",
     ),
@@ -66,7 +66,7 @@ L = dict(
         dict(prompt="Write the number sentence for these jumps.", svg=ones_line(30, 60, jumps=hops(57, [-10, -10, -1, -1]), dots=[57], draw=True, W=440, fs=24),
              work=frame(f'{BOX} − {BOX} = {BOX}'), a="57 − 22 = 35",
              notes="ASK: 'Which way are the jumps going?' (Back, so minus.) 'How many tens? Ones?' (2 tens, 2 ones: 22.) 'Where did we land?' (35.) Cold call the sentence: 57 − 22 = 35."),
-        dict(prompt="Ben has 45¢. He gets 30¢ more. How much does he have now? Draw the jumps.", svg=ones_line(40, 80, dots=[45], room=60, draw=True, W=440, fs=24),
+        dict(prompt="Ben has 45¢. Ben gets 30¢ more. How much does Ben have now? Draw the jumps.", svg=ones_line(40, 80, dots=[45], room=60, draw=True, W=440, fs=24),
              work=frame(f'45¢ + 30¢ = {BOX}¢'), a="3 jumps of 10: 55, 65, 75 · 45¢ + 30¢ = 75¢",
              notes="ASK: 'Does Ben get more or less money?' (More, so add, jump forwards.) '30 is 3 tens and 0 ones.' Jump 55, 65, 75. SAY: 'Ben has 75 cents.'"),
     ],
@@ -102,33 +102,33 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To add or subtract on a number line, start at the first number, split the other number into tens and ones, and jump the tens first, then the ones: “Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p>
 <div class="dnm"><b>Do not miss:</b> + jumps forwards (to bigger numbers), − jumps backwards. A jump of 10 lands on the same ones digit: 34, 44, 54.</div>
-<h4>Key model</h4><p>A number line with a mark for every 1 and labelled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
+<h4>Key model</h4><p>A number line with a mark for every 1 and labeled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
 <h4>Standards</h4><p>2.MD.B.6: represent sums and differences within 100 on a number line diagram. 2.NBT.B.5: add and subtract within 100 using place value.</p>
 <h4>Avoid</h4><p>Counting every 1 from the start (34, 35, 36 …). Regrouping algorithms; this lesson is about jumps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, multiply, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 10s from any number: 24, 34, 44, 54.</li><li>Split a 2-digit number into tens and ones: 23 = 2 tens and 3 ones.</li><li>One jump of +1 on a number line.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practise on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practice on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>jump</b> = a move along the number line</li><li><b>forwards</b> = + (to bigger numbers)</li><li><b>backwards</b> = − (to smaller numbers)</li></ul>
 <h4>Teacher words</h4><ul><li>“Where do we start? Put a dot.”</li><li>“How many tens? How many ones?”</li><li>“Forwards or backwards?”</li><li>“Where did you land?”</li></ul>
 <h4>Routine</h4><p>Dot the start, split the number, jump tens, jump ones, write the landing. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Put a dot on the start number.</li><li>Split the other number into tens and ones.</li><li>Draw the big jumps of 10, saying each landing.</li><li>Draw the small jumps of 1.</li><li>Say and write the answer.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the start as a jump:</b> “The dot is where we stand. The first jump lands on the next number.”</li><li><b>Jumps forwards for −:</b> “Minus goes back, to the smaller numbers.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws the tens jumps and says each landing; partner B draws the ones jumps; both say the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Jumps of 10 drawn as 10 small jumps:</b> “One big jump is 10. Use the labelled tens to check.”</li><li><b>Mixes tens and ones:</b> “Tens first, all of them. Then ones.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Jumps of 10 drawn as 10 small jumps:</b> “One big jump is 10. Use the labeled tens to check.”</li><li><b>Mixes tens and ones:</b> “Tens first, all of them. Then ones.”</li></ul>
 <h4>If stuck</h4><p>Build the second number with rods and cubes. Move one rod for each big jump and one cube for each small jump.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the hundred square and the Learn line on display.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens jumps forwards and back, then tens and ones. Leave the ★★★ crossing a ten and Sam's error until jumps without crossing are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 + 25 = 68. Shows: tens then ones forwards.</li><li>86 − 34 = 52. Shows: tens then ones backwards.</li></ul>
-<h4>Show call</h4><p>Show a student's 65 − 13 drawn forwards. “Which way should the jumps go? How do you know?”</p>""",
+<h4>Show call</h4><p>Show a student's 58 − 14 drawn forwards, landing on 72. “Which way should the jumps go? How do you know?” (Back: 48, 47, 46, 45, 44, so 58 − 14 = 44.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p><h4>Support</h4><p>Rods and cubes on the tables; a hundred square to check each jump of 10.</p>
 <h4>SPED access (EE.2.MD.6: use a number line to add one more unit)</h4><p>Access version: jumps of +1 and +10 only, on a floor number line or a number path. Students step one more each time and say where they land.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use the hundred square for 10 more and 10 less.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper strip cut into thirds, 12 counters and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s from a number that is not a ten.", say="“24, 34, 44… what comes next? What stays the same?”", ell="Choral count with a hand jump for each ten.",
         tier2="Finger on 24 on the hundred square; move down one row each time.", watch="Saying 45 (adding 1). Response: “The ones digit stays 4. Only the tens change.”",
-        stuck="Gate: if this is not secure, practise on the hundred square before any number line work."),
+        stuck="Gate: if this is not secure, practice on the hundred square before any number line work."),
     _gd(point="Split a 2-digit number into tens and ones.", say="“23: how many tens? How many ones?”", ell="Frame: “23 is ___ tens and ___ ones.”",
         tier2="Build 23 with 2 rods and 3 cubes.", watch="Writing 20 tens and 3 ones. Response: “Count the rods: just 2 tens.”"),
     _gd(point="One jump of +1 lands on the next number.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand hop.",
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(point="Add with jumps: 34 + 23 is 2 jumps of 10, then 3 jumps of 1.", steps="1. Dot on 34. 2. Split 23: 2 tens, 3 ones. 3. Jump +10, +10. 4. Jump +1, +1, +1. 5. Say where you land.",
         say="“Start at 34. Jump 2 tens: 44, 54. Jump 3 ones: 55, 56, 57.”", student="“Start at 34. Jump 2 tens and 3 ones. I land on 57.”",
         ell="Point to each arc and chorus the landing number.", tier2="Build 23 with 2 rods and 3 cubes and move one piece per jump.",
-        watch="Counting 23 single jumps of 1. Response: “Tens are big jumps. Use the labelled tens.”"),
+        watch="Counting 23 single jumps of 1. Response: “Tens are big jumps. Use the labeled tens.”"),
     _gd(point="Subtract with jumps back: 68 − 25.", steps="1. Dot on 68. 2. Split 25: 2 tens, 5 ones. 3. Jump −10, −10. 4. Jump −1 five times.",
         say="“Minus means jump back. 58, 48. Then 47, 46, 45, 44, 43.”", student="“Start at 68. Jump 2 tens and 5 ones back. I land on 43.”",
         ell="Gesture: hand moves left for “back”. Students copy.", tier2="Cover the numbers above 68 with paper so only “back” is possible.",
@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: the ones jumps go past 60. Keep counting.”", ell="Say each landing aloud.", tier2="Use a ten frame to show 58 + 5 crossing 60.",
         watch="Stopping at 60 or writing 513. Response: “Count each small jump: 59, 60, 61, 62, 63.”", reveals="Crossing a ten on the line. Skip if overloaded."),
     _gd(point="★★★ Sam jumped forwards for minus.", steps="1. Is it + or −? 2. Start at 65. 3. Jump back 1 ten, 3 ones. 4. Compare with Sam.",
-        tell="“Check the sign first. Minus goes back.”", ell="Frame: “Sam is wrong because he jumped ___.”", tier2="Forced choice: “Is 65 − 13 more or less than 65?”",
+        tell="“Check the sign first. Minus goes back.”", ell="Frame: “Sam is wrong because Sam jumped ___.”", tier2="Forced choice: “Is 65 − 13 more or less than 65?”",
         watch="Agreeing with Sam. Response: “Taking away makes it smaller. Is 78 smaller than 65?”", reveals="Direction of + and −. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

@@ -46,7 +46,7 @@ def groups(n, per, r=10, color=BLUE, per_row=6, gap=14, shape="plate"):
 
 
 def jumps(step, n, blanks=(), unit=None, show=None, arcs=True, start=0):
-    """number line from `start` with a tick at every multiple of `step` up to n jumps, arcs labelled +step.
+    """number line from `start` with a tick at every multiple of `step` up to n jumps, arcs labeled +step.
     blanks = jump numbers (1..n) whose label is an empty box to write in. show = how many arcs to draw (default n)."""
     unit = unit or (64 if n <= 6 else 52)
     show = n if show is None else show
@@ -89,7 +89,7 @@ def bar(per, n, whole=None, w=None, h=44, color="#d6ecd0"):
 
 def hsq(upto=50, shade=(), ring=(), cell=34, write=False, fill="#fde2a7"):
     """hundred square (1..upto) with big cells. shade = numbers filled, ring = numbers circled.
-    write=True marks it as a picture students colour in."""
+    write=True marks it as a picture students color in."""
     body = ""
     for i in range(upto):
         v = i + 1; c, r = i % 10, i // 10
@@ -104,7 +104,7 @@ def hsq(upto=50, shade=(), ring=(), cell=34, write=False, fill="#fde2a7"):
 
 
 def coins(vals, r10=24, r5=27, gap=10, per_row=8):
-    """US coins as labelled circles: 10 = dime (small), 5 = nickel (bigger), 1 = penny, 25 = quarter."""
+    """US coins as labeled circles: 10 = dime (small), 5 = nickel (bigger), 1 = penny, 25 = quarter."""
     rad = {1: 22, 5: r5, 10: r10, 25: 31}
     fill = {1: "#e3a36b", 5: "#d9dde2", 10: "#d9dde2", 25: "#d9dde2"}
     body, x, y, rowH = "", 4, 4, 2 * max(rad[v] for v in vals)
@@ -123,7 +123,7 @@ def coins(vals, r10=24, r5=27, gap=10, per_row=8):
 
 
 def chain(vals, labels, w=62, h=50):
-    """a chain of boxes joined by labelled arrows, e.g. 7 -double-> 14 -double-> 28. None = blank box."""
+    """a chain of boxes joined by labeled arrows, e.g. 7 -double-> 14 -double-> 28. None = blank box."""
     body, x = "", 4
     aw = 92
     for i, v in enumerate(vals):
@@ -181,7 +181,7 @@ def vis(pic):
 
 
 def cols_array(rows, cols, extra=0, r=12, gap=32, color=BLUE, extra_color=YEL):
-    """an array of `cols` columns of `rows`; the last `extra` columns in another colour (one more group)."""
+    """an array of `cols` columns of `rows`; the last `extra` columns in another color (one more group)."""
     body = ""
     for j in range(cols):
         c = extra_color if j >= cols - extra else color

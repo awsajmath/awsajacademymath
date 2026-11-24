@@ -29,14 +29,14 @@ L = dict(
     ican="I can find 10 more and 10 less than a number.",
     ccss="1.NBT.C.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 13",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Money", "Subtract", "Data", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(2, 4)}</div> {SBOX}', a="24", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">1 less than 40 is {SBOX}</p>', a="39", slide="1 less than 40 is ___")),
-        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
-             high=dict(q=f'<p class="big">50 − 3 = {SBOX}</p>', a="47", slide="50 − 3 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'A quarter is worth<p class="big">{SBOX} cents</p>', a="25", slide="A quarter is worth ___ cents."),
+             high=dict(q=f'Which is more money?{choices(["1 quarter", "4 nickels"])}', a="1 quarter (25 cents)", slide="Which is more money: 1 quarter or 4 nickels?")),
+        dict(low=dict(q=f'<p class="big">8 − 3 = {SBOX}</p>', a="5", slide="8 − 3 = ___"),
+             high=dict(q=f'<p class="big">14 − 6 = {SBOX}</p>', a="8", slide="14 − 6 = ___")),
+        dict(low=dict(q=f'Fruit vote: apple 3, date 5, banana 2. Which has the <b>most</b> votes?{choices(["apple", "date", "banana"])}', a="date (5 votes)", slide="Fruit vote: apple 3, date 5, banana 2. Which has the most votes?"),
+             high=dict(q=f'Which kind has the <b>most</b>? {SBOX}<p class="big">● ▲ ● ■ ▲ ● ● ■ ▲ ●</p>', a="● (5 ●, 3 ▲, 2 ■)", slide="Which kind has the most? ● ▲ ● ■ ▲ ● ● ■ ▲ ●")),
         dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
              high=dict(q=f'A circle has {SBOX} corners.', a="0", slide="A circle has ___ corners.")),
     ],
@@ -60,8 +60,8 @@ L = dict(
              notes="Point to 68. 'Go up one row: 58. That is 10 less. Go down one row: 78. That is 10 more.' Eva says: 'When I add or subtract 10, the ones digit stays the same.' ASK: 'Where are the numbers on the square?' (straight above and below)."),
     ],
     wedo=[
-        dict(prompt="Use base 10. Find 10 less and 10 more than 56.", svg=ml_chart(56, show=(False, True, False), s=13),
-             work=eqs("10 less than 56 is {B}", "10 more than 56 is {B}"), a="46 · 66",
+        dict(prompt="Use base 10. Find 10 less and 10 more than 29.", svg=ml_chart(29, show=(False, True, False), s=13),
+             work=eqs("10 less than 29 is {B}", "10 more than 29 is {B}"), a="19 · 39",
              notes="Partners: A draws 56 with 1 rod fewer, B draws 56 with 1 rod more. ASK: 'Which digit changed? Which stayed the same?'"),
         dict(prompt="Tiny says: “10 more than 33 is 34. 10 less than 33 is 32.” Do you agree?", svg=hwin(21, rows=3, cols=10, hi={33: YEL_HI, 32: RED_HI, 34: RED_HI}, cell=44),
              work=yes_no() + eqs("10 more than 33 is {B}", "10 less than 33 is {B}"), a="No. Tiny found 1 more and 1 less. 10 more is 43, 10 less is 23.",
@@ -69,8 +69,8 @@ L = dict(
         dict(prompt="Complete the sentences.", work=eqs("10 more than 23 is {B}", "10 less than 23 is {B}", "10 more than {B} is 43", "10 less than {B} is 73"), a="33 · 13 · 33 · 83",
              notes="ASK: 'In the last two the start number is missing. 10 more than what is 43? Think: 10 less than 43.' (33). '10 less than what is 73?' (83)."),
         dict(prompt="Each fruit is 10¢ cheaper. What are the new prices?",
-             svg=fruit_prices([("apple", 15), ("pear", 22), ("banana", 35), ("orange", 68)]),
-             work=eqs("15¢ → {S}¢ &nbsp; 22¢ → {S}¢", "35¢ → {S}¢ &nbsp; 68¢ → {S}¢"), a="5¢ · 12¢ · 25¢ · 58¢",
+             svg=fruit_prices([("apple", 15), ("pear", 22), ("banana", 35), ("orange", 86)]),
+             work=eqs("15¢ → {S}¢ &nbsp; 22¢ → {S}¢", "35¢ → {S}¢ &nbsp; 86¢ → {S}¢"), a="5¢ · 12¢ · 25¢ · 76¢",
              notes="SAY: 'Cheaper means less money. 10¢ cheaper is 10 less.' ASK: 'What is 10 less than 15?' (5). Partners do the rest."),
     ],
     youdo=[
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 10 more is one more ten, not one more. On the hundred square, go down a row for 10 more, up a row for 10 less.</div>
 <h4>Key model</h4><p>Base 10 on a 10 less | Number | 10 more chart (add or take 1 rod), then the hundred square.</p>
 <h4>Avoid</h4><p>Other multiples of 10 (20, 30 more is Step 14). Moving left or right on the hundred square.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, subtract, data, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 10, 20, 30, 40, 50.</li><li>Tens and ones: 56 is 5 tens and 6 ones.</li><li>1 less than 17 is 16.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say how many tens are in a 2-digit number, stop. Build 2 or 3 numbers with base 10 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>10 more</b> = one more ten</li><li><b>10 less</b> = one less ten</li><li><b>stays the same</b> = does not change</li></ul>

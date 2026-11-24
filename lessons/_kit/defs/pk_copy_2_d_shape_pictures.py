@@ -1,0 +1,188 @@
+"""PK4 · Copy 2-D shape pictures (WRM Reception Summer Block 3 Step 7).
+Sources: the teaching slides (a dog made of a rectangle, a circle, triangles and legs: what shapes can you see? how are
+the shapes arranged? I can see ...; now it is your turn to copy this shape picture; a flower of triangles round a
+circle; a castle; Your turn: copy complex shape pictures with your own shapes and talk about the positions), the step
+page and its Guide D teaching guide (the same shape, in the same place, turned the same way). All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import frame, side, stack
+from defs._pk_b8 import (set_warm, V, P, C, draw, shp, opts, grid2, pic, dog, house, flower, rocket, boat, rect, arrow, attach, guide,
+                         C_SQ, C_TRI, C_CIR, RED, BLU, YEL, PUR, ORG)
+
+S = lambda **k: [{"k": "shapes2d", **k}]
+MODEL = lambda s: frame(s, pad=12, fill="#fff7d6")
+
+
+def tray(*svgs):
+    """a tray of loose shapes to copy with."""
+    return frame(side(*svgs, gap=20), pad=12, fill="#eef3f7")
+
+
+def house_sqwin(u=50):
+    """a wrong copy: the window is a square."""
+    return pic([P(rect(0, 1.2, 2.2, 1.9), C_SQ), P([(-0.2, 1.2), (2.4, 1.2), (1.1, 0)], RED), P(rect(0.35, 1.6, 0.55, 0.55), "#7cc4f0")], u=u)
+
+
+def dog_nohead(u=60):
+    return pic([it for i, it in enumerate(dog()) if i != 4], u=u)
+
+
+L = dict(
+    id="PK_Copy_2_D_shape_pictures", warm_h=30, check_h=46,
+    tools=["shapes2d", "numbertrack", "counters"],
+    grade="PK4",
+    title="Copy 2-D shape pictures",
+    ican="I can copy a shape picture.",
+    ccss="K.G.B.6",
+    wrm="WRM Reception · Summer Block 3 · Step 7",
+    prereq=[
+        dict(q=f'Circle the circle.{V(opts(shp("square", 80), shp("tri", 88), shp("circle", 80)))}', a="the circle (on the right)", slide="Circle the circle."),
+        dict(q=f'Circle the shape <b>above</b> the square.{V(frame(stack(shp("tri", 90, RED), shp("square", 84, BLU), shp("circle", 84), gap=20), pad=16, fill="#fbf7ee"))}',
+             a="the red triangle (at the top)", slide="Circle the shape above the square."),
+    ],
+    intro=dict(
+        vocab=[("copy", "make it the same"), ("place", "where it goes"), ("turn", "spin it round")],
+        svg=side(MODEL(pic(house(), u=55)), arrow(), pic(house(), u=55), gap=30),
+        rule="To copy a picture, use the same shapes in the same places, turned the same way.",
+        stem="I can see a ___. I made a ___ using ___.",
+    ),
+    ido=[
+        dict(prompt="What shapes can you see? How are they arranged?", svg=pic(dog(), u=95),
+             a="a rectangle (body), a circle (head), triangles (ears and tail), thin rectangles (legs)",
+             notes="Point to each part. ASK: 'What shape is the body?' (a rectangle) 'The head?' (a circle) 'The ears?' (triangles) "
+                   "ASK: 'Where is the head?' (next to the body, at the top) All say: 'I can see a circle. It is the head.'"),
+        dict(prompt="Copy the dog. Same shapes, same places.", svg=side(MODEL(pic(dog(), u=60)), tray(shp("rect", 90, C_SQ), shp("circle", 60, "#3fae5a"), shp("tri", 50, PUR), shp("tall", 60, BLU)), gap=40),
+             a="the same dog made with real shapes: each shape in the same place, turned the same way",
+             notes="SAY: 'First I put the body.' Place a rectangle. 'Next the head: a circle, at the top, next to the body.' "
+                   "Then the legs, ears and tail. Turn the ears: 'I turned the triangle to match.' ASK: 'Is it the same?'"),
+    ],
+    wedo=[
+        dict(prompt="What shapes can you see in the flower?", svg=pic(flower(), u=80),
+             a="a circle in the middle, 6 triangles round it, a long thin rectangle (the stem)",
+             notes="ASK: 'What shapes can you see?' Count the triangles together: 6. ASK: 'Where are the triangles?' (round the circle) "
+                   "Frame: 'I can see ___ triangles round the circle.'"),
+        dict(prompt="Copy the flower on top of the outline.", svg=side(MODEL(pic(flower(), u=55)), pic(flower("line"), u=55), gap=40),
+             a="each shape placed on its outline: the circle first, then the triangles, then the stem",
+             notes="Give each pair the outline and real shapes. SAY: 'Put each shape on its outline.' ASK: 'Do you need to turn it?' "
+                   "Then copy the flower next to the model, with no outline."),
+        dict(prompt="Where does the triangle go? Copy the boat.", svg=side(MODEL(pic(boat(), u=60)), tray(shp("tri", 70, YEL, rot=90), shp("trap", 130), shp("long", 60, "#7a4a24")), gap=40),
+             a="the triangle goes above the red shape, next to the mast; it is turned so the long side faces the mast",
+             notes="ASK: 'Where does the triangle go?' (above the red shape, next to the mast) 'Is it turned?' A child places it. "
+                   "Frame: 'The triangle goes above the ___.'"),
+        dict(prompt="Is my copy the same? What is different?", svg=side(MODEL(pic(rocket(), u=55)), pic(rocket(tip_rot=180), u=55), gap=60),
+             a="not the same: the top triangle is turned the wrong way (point down)",
+             notes="Hold up a copy next to the model. ASK: 'Is it the same? What is the same? What is different?' "
+                   "A child fixes it: 'I turned the triangle to match.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the copy that is the same.", svg=stack(MODEL(pic(house(), u=55)), opts(pic(house(window=False), u=45), house_sqwin(45), pic(house(), u=45), gap=14), gap=20),
+             a="the house on the right (round window)"),
+        dict(stars=1, prompt="Color the shapes to match.", svg=stack(MODEL(pic(boat(), u=55)), pic(boat("line"), u=75, write=True), gap=20),
+             a="the copy colored to match: red bottom, brown mast, yellow sail"),
+        dict(stars=2, prompt="Circle the copy that is the same.", svg=stack(MODEL(pic(rocket(), u=48)), opts(pic(rocket(tip_rot=180), u=40), pic(rocket(), u=40), pic(rocket()[:1] + rocket()[3:], u=40), gap=14), gap=20),
+             a="the middle rocket"),
+        dict(stars=3, prompt="Draw the missing shape.", svg=stack(MODEL(pic(dog(), u=50)), dog_nohead(70), gap=20, write=True),
+             a="a circle drawn for the head, at the top next to the body"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Copy the house. Draw the 2 missing shapes.", svg=side(MODEL(pic(house(), u=75)), pic([P(rect(0, 1.2, 2.2, 1.9), C_SQ)], u=75), gap=60, write=True), work="",
+             a="a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+L["student_intro"] = "In this lesson we will copy shape pictures. We will use the same shapes in the same places."
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 3 · Step 7 · Copy 2-D shape pictures"
+L["guide_url"] = "https://drive.google.com/file/d/1_WMzP5Kv91q0Ib-mKBryWWBOZuUYbC81/view"
+L["guide"] = guide(
+    one_line="A picture is made of separate 2-D shapes. To copy it we match each shape, its place and its turn: “I can see a ___. I made a ___ using ___.”",
+    dnm="the same shape, in the same place, turned the same way.",
+    model="Real gummed shapes or pattern blocks: first on top of the picture, then next to it.",
+    avoid="Drawing shapes freehand (except the last You Do). Naming sides or vertices. 3-D talk.",
+    warm="",
+    check=["Point to the circle.", "Find the shape above the square (Step 4)."],
+    gate="if a child cannot say above, below or next to, practice with 2 tiles first (Step 4).",
+    words=["<b>copy</b> = make it the same", "<b>place</b> = where it goes", "<b>turn</b> = spin it round"],
+    tw=["“What shapes can you see?”", "“How are the shapes arranged? Where does it go?”", "“How have you turned the shape to match?”"],
+    resources="Gummed paper shapes or pattern blocks, printed models (dog, flower, boat, rocket, house) and outline copies, a tray per pair.",
+    ido_route=["Dog: name each shape and say where it is.", "Copy the dog: body first, then head, legs, ears, tail.", "Check: same shape, same place, same turn."],
+    ido_watch=["<b>Right shapes, wrong places:</b> “Where does it go? Next to what?”"],
+    wedo="Name the flower shapes, copy the flower on its outline, place the boat's sail, spot the difference in a rocket copy.",
+    wedo_watch=["<b>Ignores a turned shape:</b> hold the 2 side by side: “Is it turned the same way?”"],
+    youdo="Read each prompt aloud. Real shapes on the tables to build each picture first.",
+    skip="Protect: copy on top of the picture; spot the same copy. Leave the drawing (★★★) for later.",
+    exit_items=["“Copy this small picture.” (house: square, triangle, circle window: right shapes in the right places)", "“Which shapes can you see, and where?” (names a shape and a position word)"],
+    show_call="Hold one child's copy next to the model: “Is it the same? What is the same? What is different?”",
+    stems="“I can see a ___.” “I made a ___ using ___.” “The triangle goes on top.” “I turned the triangle to match.”",
+    support="Hand over one shape at a time. Cover the rest of the picture with paper. Match on top before copying beside.")
+attach(L,
+    prereq=[
+        _gd(intro="We find the circle.", steps=["Look at each shape.", "Find the round shape.", "Circle it."], tools=S(shapes=["square", "triangle", "circle"]),
+            point="A circle is round all the way round, with no corners.", say="“Point to the circle. How do you know?”", ell="Frame: “This is a circle.”", tier2="Run a finger round a real circle.",
+            watch="Circling the square. Response: “Run your finger round it. Is it round, or does it have corners?”"),
+        _gd(intro="We find the shape above the square.", steps=["Find the square.", "Look up.", "Circle the shape above it."], tools=S(shapes=["triangle", "square", "circle"]),
+            point="Above means higher up. The triangle is higher than the square.", say="“Which shape is above the square? How do you know?”", ell="Hand above your head: above.", tier2="Stack 2 real tiles.",
+            watch="Circling the circle (below). Response: “Above is up, higher than the square. Which shape is higher?”",
+            stuck="Gate: no position words? Practice above and next to with 2 tiles first."),
+    ],
+    ido=[
+        _gd(intro="We look at the dog. What shapes can you see?", steps=["Point to the body: a rectangle.", "Point to the head: a circle.", "Point to the ears: triangles.", "Say where each one is."],
+            tools=S(shapes=["rectangle", "circle", "triangle"]),
+            point="A picture is made of separate shapes. Each part of the dog is a shape we know.", say="“What shape is the head? How do you know?”", student="“I can see a circle. It is the head.”",
+            ell="Frame: “I can see a ___.”", tier2="Cover all but one part.",
+            watch="Naming the animal, not the shape. Response: “Yes, a dog. What shape is its body? It has 4 sides.”"),
+        _gd(intro="We copy the dog.", steps=["Put the body first.", "Put the head next to the body.", "Put the legs under the body.", "Turn the ears to match."],
+            tools=S(shapes=["rectangle", "circle", "triangle"]),
+            point="A copy is the same when each shape is the same, in the same place, turned the same way.", say="“Where does it go? Which way does it turn? How do you know?”", student="“I made a dog using a rectangle, a circle and triangles.”",
+            ell="Frame: “I made a ___ using ___.”", tier2="Build on top of the printed dog first.",
+            watch="Ears pointing the wrong way. Response: “Look at the model. Which way does the ear point? Turn it to match.”"),
+    ],
+    wedo=[
+        _gd(intro="We find the shapes in the flower.", steps=["Find the circle.", "Count the triangles: 6.", "Find the stem: a long rectangle."],
+            tools=S(shapes=["circle", "triangle", "rectangle"]),
+            point="Name and count the shapes in a picture, so we know which pieces we need to copy it.", say="“What shapes can you see? How many triangles?”", student="“I can see 6 triangles round the circle.”",
+            ell="Frame: “I can see ___ ___.”", tier2="Put a counter on each triangle.",
+            watch="Missing the stem. Response: “Look down. The stem is a part too. What shape is it?”"),
+        _gd(intro="We copy the flower on its outline.", steps=["Put the circle on its outline.", "Put each triangle on its outline.", "Turn each one to fit.", "Put the stem."],
+            tools=S(shapes=["circle", "triangle"]),
+            point="An outline helps us copy: a shape fits when its sides match the outline.", say="“Do you need to turn it? How do you know?”", student="“I turned the triangle to fit.”",
+            ell="Frame: “I turned the ___.”", tier2="Give the exact shapes needed.",
+            watch="Leaving triangles off the outline. Response: “Match each outline. Turn it until the sides fit.”"),
+        _gd(intro="We find where the triangle goes in the boat.", steps=["Look at the model.", "Find the sail.", "Put the triangle above the red shape.", "Turn it to match."],
+            tools=S(shapes=["triangle", "trapezoid"]),
+            point="Place and turn matter. The sail goes above the boat, so the copy looks the same.", say="“Where does the triangle go? How do you know?”", student="“The triangle goes above the red shape.”",
+            ell="Frame: “The ___ goes above the ___.”", tier2="Point to the place on the model first.",
+            watch="Putting the sail under the boat. Response: “Look at the model. Is it above or below?”"),
+        _gd(intro="We check a copy. Is it the same?", steps=["Look at the model.", "Look at the copy.", "Find what is different.", "Fix it."],
+            tools=S(shapes=["triangle", {"name": "triangle", "rotate": 180}]),
+            point="Check the turn as well as the shape. A triangle that points down is a different place in the picture.", say="“What is the same? What is different?”", student="“The triangle is turned.”",
+            ell="Point to the same part on both pictures.", tier2="Lay the copy on top of the model.",
+            watch="Saying it is the same. Response: “Look at the top. Which way does it point on the model?”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we find the copy that is the same.", steps=["Look at the model house.", "Check each copy: shapes and places.", "Circle the one that is the same."],
+            tools=S(shapes=["square", "triangle", "circle"]),
+            point="The same copy has the same shapes in the same places: a circle window, like the model.", ell="Frame: “It has a circle window.”", tier2="Point to each shape on the model, then on the copy.",
+            tell="“Check every shape.”", watch="Circling the house with the square window. Response: “What shape is the window on the model? Round: a circle.”"),
+        _gd(intro="In this problem we color the copy to match.", steps=["Look at the model.", "Find the same shape on the copy.", "Color it the same color."],
+            tools=S(shapes=["trapezoid", "triangle", "rectangle"]),
+            point="Match each shape in the copy to the same shape in the model.", ell="Frame: “The sail is yellow.”", tier2="Color one shape at a time.",
+            tell="“One shape at a time.”", watch="Mixing up the colors. Response: “Point to that shape on the model. What color is it?”"),
+        _gd(intro="In this problem we find the copy that is the same.", steps=["Look at the model rocket.", "Check the top, the sides, the window.", "Circle the same one."],
+            tools=S(shapes=["triangle", "rectangle", "circle"]),
+            point="★★ Check the turn and every part: the tip must point the same way as the model.", ell="Frame: “It is the same.”", tier2="Lay each copy next to the model.",
+            tell="“Look at the top triangle.”", watch="Circling the turned tip. Response: “Which way does the model point? Up. Does this one?”"),
+        _gd(intro="In this problem we draw the missing shape.", steps=["Look at the model dog.", "Find the missing part: the head.", "Draw a circle in the same place."],
+            tools=S(shapes=["circle"]),
+            point="★★★ Copy the shape and its place: the head is a circle at the top.", ell="Frame: “I drew a circle for the head.”", tier2="Put a real circle there first.",
+            tell="“Same place as the model.”", watch="Drawing the head at the bottom. Response: “Where is the head on the model? At the top.”",
+            reveals="Uses shape and position to copy."),
+    ],
+    exit=[
+        _gd(intro="Copy the house. Draw the 2 missing shapes.",
+            steps=["Look at the model.", "Draw the roof: a triangle on top.", "Draw the window: a circle.", "Say what you see."],
+            tools=S(shapes=["square", "triangle", "circle"]),
+            point="Copy shape and position; say which shape goes where.", reveals="Draws a triangle on top and a circle window; says “I can see a triangle on top of the square.”",
+            ell="Frame: “I can see a ___ on top of the ___.”", tier2="Allow real tiles instead of drawing.",
+            watch="Shapes in the wrong place. Note it; do not correct during the exit ticket."),
+    ])
+set_warm(L, "copy")

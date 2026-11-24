@@ -1,0 +1,203 @@
+"""PK4 · Order and sequence time (Spring Block 4, Step 6).
+Sources: WRM Reception Spring Block 4 (Length, height and time) Step 6: the teaching slides (sing a days of the week song;
+a week timetable: on Thursday Jo bakes cakes, on Saturday Jo plays football, on Sunday Jo goes to the park; order key
+events in a school week), the step page (key questions, sentence stems, adult-led ideas: Mr Wolf's Week and Jasper's
+Beanstalk, sequence pictures of making a sandwich, a class timetable, first / next / then / after / finally) and its
+Guide D teaching guide. Our week strip starts on Sunday, as the school week does in Qatar. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_b5 import (V, finish, sandtimer, cards, week, shapes, heights, drawspace, side, stack, frame, scene, RED, BLU, GRN, YEL, PNK, PUR, ORG, _w)
+
+TRACK = lambda n, marker=None, hide=(): {"k": "numbertrack", "from": 1, "to": n, **({"marker": marker} if marker else {}), **({"hide": list(hide)} if hide else {})}
+
+L = dict(
+    id="PK_Order_and_sequence_time", warm_h=30, check_h=46,
+    tools=["numbertrack", "timer", "counters"],
+    grade="PK4",
+    title="Order and sequence time",
+    ican="I can put pictures in order: first, then, finally.",
+    ccss="",
+    wrm="WRM Reception · Spring Block 4 · Step 6",
+    student_intro="In this lesson we will order events.",
+    warm_domains=["Shapes", "Height"],
+    warm4=[
+        dict(q=f'<p>Circle the <b>triangle</b>.</p>{V(shapes(["square", "triangle", "circle"], s=62, gap=14))}',
+             a="the triangle (middle)", slide="Circle the triangle.", strand="Shapes", when="last term"),
+        dict(q=f'<p>Circle the <b>taller</b> tower.</p>{V(heights([("tower", 2, PUR), ("tower", 4, ORG)], gap=70))}',
+             a="the orange tower", slide="Circle the taller tower.", strand="Height", when="last week"),
+    ],
+    prereq=[
+        dict(q=f'<p>Circle what happens first.</p>{V(cards(["plant", "seed"], s=110, gap=30))}',
+             a="the seed (right)", slide="Circle what happens first: seed or flower."),
+        dict(q=f'<p>Circle the timer that has <b>finished</b>.</p>{V(side(sandtimer(120, sand=1), sandtimer(120, sand=0), gap=50))}',
+             a="the left timer (all the sand at the bottom)", slide="Circle the timer that has finished."),
+    ],
+    intro=dict(
+        vocab=[("first", "what happens at the start"), ("then", "what happens after that"), ("finally", "what happens at the end")],
+        svg=cards(["bread", "bread_cheese", "sandwich"], s=140, gap=26, labels=["first", "then", "finally"]),
+        rule="Some things happen in order. Say what happens first, then, finally.",
+        stem="First ___, then ___, finally ___.",
+    ),
+    ido=[
+        dict(prompt="Order the steps for a cheese sandwich.", svg=cards(["bread", "bread_cheese", "sandwich"], s=170, gap=30, labels=["1", "2", "3"]),
+             a="First the bread, then the cheese, finally the sandwich is ready.",
+             notes="Show real bread and cheese (or picture cards). Hold up a finger for each step. SAY: 'First, I take the bread. "
+                   "Then, I put on the cheese. Finally, I put the bread on top.' All say it with fingers: first, then, finally."),
+        dict(prompt="Find Thursday. Jo bakes cookies.", svg=week({4: "cookie"}, s=96),
+             a="Point to Thursday: “On Thursday Jo bakes cookies.”",
+             notes="Sing the days of the week, pointing to each day from Sunday. Stop at Thursday: 'On Thursday Jo bakes cookies.' "
+                   "ASK: 'Which day comes before Thursday?' (Wednesday) 'Which day comes after Thursday?' (Friday)"),
+    ],
+    wedo=[
+        dict(prompt="Find the day after Friday.", svg=week({4: "cookie", 5: "flower"}, s=96, qmark=6),
+             a="Saturday",
+             notes="Point to Friday: 'On Friday Jo goes to the park.' Sing the days and stop: 'Friday, ...?' A child points to the next day. "
+                   "All say: 'Saturday comes after Friday.'"),
+        dict(prompt="Order the plant pictures.", svg=cards(["plant", "seed", "sprout"], s=160, gap=30),
+             a="First the seed, then the sprout, finally the flower.",
+             notes="ASK: 'What happens first?' A child moves the seed card to the start. 'What happens then?' (the sprout) 'Finally?' (the flower) "
+                   "All say: 'First the seed, then the sprout, finally the flower.'"),
+        dict(prompt="Order the chick pictures.", svg=cards(["chick", "egg", "egg_crack"], s=160, gap=30),
+             a="First the egg, then the crack, finally the chick.",
+             notes="ASK: 'What do we see first?' (the egg) 'Then?' (the egg cracks) 'Finally?' (the chick comes out) "
+                   "Children act it: curl up small (egg), wiggle (crack), stand up (chick)."),
+        dict(prompt="Find Tuesday. Show the ball for P.E.", svg=week({}, s=96, qmark=2),
+             a="on Tuesday",
+             notes="Make a class timetable. Sing the days and point. ASK: 'When do we have P.E.?' (Tuesday) "
+                   "A child sticks the ball picture on Tuesday. Add other events: library, swimming, a special day."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle what comes first.", svg=_w(cards(["sandwich", "bread"], s=140, gap=60)),
+             a="the bread (right)"),
+        dict(stars=1, prompt="Circle what happens next.",
+             svg=_w(stack(cards(["seed", "sprout"], s=96, gap=18), cards(["seed", "plant"], s=96, gap=60), gap=26)),
+             a="the flower (bottom right)"),
+        dict(stars=2, prompt="Write 1, 2, 3. Order the towers.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
+             a="3, 1, 2 (the tower of 1 is first, then 3, then 5)"),
+        dict(stars=3, prompt="Draw what happens finally.", svg=_w(side(cards(["egg", "egg_crack"], s=110, gap=20), drawspace(124, 124), gap=20)),
+             a="a chick drawn in the last box"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Order the pictures. Explain: “First ___, then ___.”", svg=cards(["sandwich", "bread", "bread_cheese"], s=110, gap=40), work="",
+             a="First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)"),
+    ],
+)
+L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+finish(L)
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 4 · Step 6 · Order and sequence time"
+L["guide_url"] = "https://drive.google.com/file/d/1N2cgn7JA-m-3dIKo6sVe--3w5LZBzf7v/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Children order the days of the week and the steps of a task: “First ___, then ___, finally ___.”</p>
+<div class="dnm"><b>Do not miss:</b> say the order words with a finger for each step.</div>
+<h4>Key model</h4><p>Three picture cards in a row, and the class week strip from Sunday to Saturday.</p>
+<h4>Avoid</h4><p>Clock times and dates. More than 3 or 4 pictures at once.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: shapes, height.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Seed or flower: what happens first?</li><li>Which timer has finished?</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot order 2 pictures, order 2 first (seed, flower), then 3.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>first</b> = what happens at the start</li><li><b>then</b> = what happens after that</li><li><b>finally</b> = what happens at the end</li></ul>
+<h4>Teacher words</h4><ul><li>“What happens first?”</li><li>“What did we do yesterday? What will we do tomorrow?”</li><li>“Which day comes after ___?”</li></ul>
+<h4>Routine</h4><p>Look at all the pictures, find the first, then the next, then the last; say it with fingers.</p>
+<h4>Resources</h4><p>A class week strip (Sunday to Saturday) with movable pictures, sequence cards (sandwich, plant, chick), bread and cheese, Mr Wolf's Week or Jasper's Beanstalk.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Make a sandwich: first, then, finally.</li><li>The week: on Thursday Jo bakes cookies.</li></ol>
+<h4>Watch for</h4><ul><li><b>Says “and then, and then”:</b> “Use first, then, finally.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>The day after Friday, a plant in order, a chick in order, then P.E. on the class timetable.</p>
+<h4>Watch for</h4><ul><li><b>Orders left to right as shown:</b> “Is that what happens first? Think about it.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Picture cards to move on the tables. Check every child's first ★ problem within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: what comes first and next. Leave numbering three (★★) and drawing the end (★★★) until ordering two is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child orders the sandwich cards: “First ___, then ___, finally ___.”</li><li>“Which day comes after Tuesday?” (Wednesday)</li></ul>
+<h4>Show call</h4><p>Muddle the sandwich pictures. “Put these in order and tell me: first, then, finally.”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“First ___, then ___, finally ___.” “Tomorrow is ___.” “Yesterday was ___.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 4 Step 6 slides and adult-led ideas (days of the week stories, a sandwich in pictures, a class timetable), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="We look back at shapes and taller towers.", point="Warm-up is review, not new learning.",
+                      tier2="Read each box aloud. Trace the shapes with a finger. Build the towers with cubes.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="A seed and a flower. What happens first?",
+        steps=["Look at both pictures.", "Think: which comes before?", "Circle the seed."],
+        tools=[TRACK(2, 1)],
+        point="The seed comes first, because the flower grows from the seed.", say="“What happens first?”", ell="Hold up 1 finger: “first”.",
+        tier2="Use real seeds and a real plant.", watch="Circling the flower. Response: “Does the flower come from the seed?”"),
+    _gd(intro="Two timers. Which has finished?",
+        steps=["Look where the sand is.", "Find all the sand at the bottom.", "Circle that timer."],
+        tools=[{"k": "timer"}],
+        point="Time passes while the sand runs down. All the sand at the bottom means finished (Talk about time).", say="“Where is the sand when it is finished?”", ell="Words: start, finished.",
+        tier2="Turn a real sand timer and watch.", watch="Circling the full top. Response: “Has the sand run down yet?”",
+        stuck="Gate: if a child cannot order 2 pictures, order 2 first (seed, flower) and sing the days daily before the lesson."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this lesson we will order events.",
+                       point="Things happen in order: first, then, finally.",
+                       ell="Pre-teach 3 words with fingers: first (1 finger), then (2 fingers), finally (3 fingers).",
+                       student="“First ___, then ___, finally ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Move real picture cards; act out each step.")
+for p, g in zip(L["ido"], [
+    _gd(intro="We make a cheese sandwich, step by step.",
+        steps=["First: the bread.", "Then: the cheese.", "Finally: the sandwich.", "Say it with 3 fingers."],
+        tools=[TRACK(3)],
+        point="A task has steps in order. Bread comes first: no bread, no sandwich.", say="“What do I do first?”", student="“First the bread, then the cheese, finally the sandwich.”",
+        ell="One finger for each step.", tier2="Use real bread and cheese.", watch="Starting with the sandwich. Response: “Can we eat it yet?”"),
+    _gd(intro="Look at Jo's week. On Thursday Jo bakes cookies.",
+        steps=["Sing the days and point.", "Stop at Thursday.", "Say: “On Thursday Jo bakes cookies.”", "Say the day before and the day after."],
+        tools=[TRACK(7, 5)],
+        point="The days always come in the same order, so we can say which day comes next.", say="“Which day comes after Thursday?”", student="“On Thursday Jo bakes cookies.”",
+        ell="Frame: “On ___ Jo ___.”", tier2="Point along the week strip.", watch="Saying Monday comes after Thursday. Response: “Sing the days again.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="On Friday Jo goes to the park. What day is next?",
+        steps=["Find Friday.", "Step one day along.", "Say: “Saturday comes after Friday.”"],
+        tools=[TRACK(7, 6, [7])],
+        point="After means the next day. Sing the days and stop at the one after Friday.", say="“Which day comes after Friday?”", student="“Saturday comes after Friday.”",
+        ell="Frame: “___ comes after ___.”", tier2="Move a peg along the week strip.", watch="Saying Thursday. Response: “After means the next day.”"),
+    _gd(intro="The plant pictures are mixed up.",
+        steps=["Find what happens first: the seed.", "Then: the sprout.", "Finally: the flower.", "Say it in order."],
+        tools=[TRACK(3)],
+        point="A plant grows in order: seed, sprout, flower. Each picture comes from the one before.", say="“What happens first?”", student="“First the seed, then the sprout, finally the flower.”",
+        ell="Fingers: 1, 2, 3.", tier2="Move real cards into a row.", watch="Keeping the mixed order. Response: “Does the flower come first?”"),
+    _gd(intro="The chick pictures are mixed up.",
+        steps=["First: the egg.", "Then: the egg cracks.", "Finally: the chick comes out.", "Act it out."],
+        tools=[TRACK(3)],
+        point="The chick grows inside the egg, so the egg comes first and the chick comes last.", say="“What do we see first?”", student="“First the egg, then the crack, finally the chick.”",
+        ell="Act: curl up, wiggle, stand up.", tier2="Order 2 first, then add the third.", watch="Putting the chick first. Response: “Where did the chick come from?”"),
+    _gd(intro="We have P.E. on Tuesday. Put the ball there.",
+        steps=["Sing the days and point.", "Stop at Tuesday.", "Put the ball on Tuesday."],
+        tools=[TRACK(7, 3)],
+        point="Each event has its day. Sing the days in order and stop at that day.", say="“When do we have P.E.?”", student="“We have P.E. on Tuesday.”",
+        ell="Frame: “We have ___ on ___.”", tier2="Count along the days with a finger.", watch="Putting it on Monday. Response: “Sing and stop at Tuesday.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="Bread and a sandwich. What comes first?",
+        steps=["Look at both pictures.", "Think: which comes before?", "Circle the bread."],
+        tools=[TRACK(2, 1)],
+        point="First means at the start. We need bread first to make a sandwich.", ell="Frame: “First the bread.”", tier2="Use real bread and a real sandwich.",
+        tell="“First means at the start.”", watch="Circling the sandwich. Response: “Can we make a sandwich with no bread?”"),
+    _gd(intro="A seed, then a sprout. What happens next?",
+        steps=["Look at the top row: seed, sprout.", "Look at the two pictures below.", "Circle the one that comes next: the flower."],
+        tools=[TRACK(3, 2, [3])],
+        point="Next comes after the sprout, because the sprout grows into a flower.", ell="Frame: “Next comes the flower.”", tier2="Cover the bottom row; say the top row first.",
+        tell="“What happens after the sprout?”", watch="Circling the seed. Response: “Did the seed come before or after?”"),
+    _gd(intro="Three towers. Put them in order: 1 cube, 3 cubes, 5 cubes.",
+        steps=["Find the tower with 1 cube: write 1.", "Find the tower with 3 cubes: write 2.", "Find the tower with 5 cubes: write 3."],
+        tools=[{"k": "cube"}, TRACK(3)],
+        point="★★ The tower grows: 1 cube, then 3, then 5. The smallest is first.", ell="Frame: “First 1 cube, then 3, finally 5.”", tier2="Build the 3 towers and line them up.",
+        tell="“Start with the smallest tower.”", watch="Writing 1, 2, 3 left to right. Response: “Which tower is first?”"),
+    _gd(intro="An egg, then a crack. What happens finally?",
+        steps=["Look at the egg, then the crack.", "Think: what comes out?", "Draw the chick in the last box."],
+        tools=[TRACK(3, 2, [3])],
+        point="★★★ Finally means at the end. After the egg cracks, the chick comes out.", ell="Frame: “Finally the chick comes out.”", tier2="Act it out first.",
+        tell="“Finally means at the end.”", watch="Drawing another egg. Response: “What happens after the egg cracks?”",
+        reveals="Can finish a 3-step sequence. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="The sandwich pictures are mixed up.",
+        steps=["Find what happens first.", "Then the next step.", "Finally the end.", "Say: “First ___, then ___, finally ___.”"],
+        tools=[TRACK(3)],
+        point="Order 3 pictures and name the day after.", reveals="Orders the task and uses first, then, finally; names the day after. Note who keeps the mixed order.",
+        ell="Frame: “First ___, then ___, finally ___.”", tier2="Allow moving real cards.",
+        watch="Keeping the mixed order. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(4), _E[0], _E[1], w.count("duck", 6, [5, 6, 7], when="last month")])

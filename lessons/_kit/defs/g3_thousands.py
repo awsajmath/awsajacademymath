@@ -16,16 +16,16 @@ L = dict(
     ican="I can count in 1,000s and say how many hundreds make a thousand.",
     ccss="4.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 1 · Step 4",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Time", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___"),
-             high=dict(q=f'What is 100 more than 800?<p class="big">{SBOX}</p>', a="900", slide="What is 100 more than 800?")),
-        dict(low=dict(q=f'<p class="big">50 + 50 = {SBOX}</p>', a="100", slide="50 + 50 = ___"),
-             high=dict(q=f'<p class="big">300 + 400 = {SBOX}</p>', a="700", slide="300 + 400 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 10 = {SBOX}</p>', a="40", slide="4 × 10 = ___"),
-             high=dict(q=f'<p class="big">10 × 10 = {SBOX}</p>', a="100", slide="10 × 10 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+        dict(low=dict(q=f'<p class="big">1/4 + 2/4 = {SBOX}</p>', a="3/4", slide="1/4 + 2/4 = ___"),
+             high=dict(q=f'<p class="big">2 − 1/3 = {SBOX}</p>', a="1 2/3", slide="2 − 1/3 = ___")),
+        dict(low=dict(q=f'Half past 11.<p class="big">11:{SBOX}</p>', a="30", slide="Half past 11 = 11:___"),
+             high=dict(q=f'The minute hand points to 4. It is<p class="big">6:{SBOX}</p>', a="20", slide="The minute hand points to 4. It is 6:___")),
+        dict(low=dict(q=f'<p class="big">5 × 6 = {SBOX}</p>', a="30", slide="5 × 6 = ___"),
+             high=dict(q=f'<p class="big">9 × 7 = {SBOX}</p>', a="63", slide="9 × 7 = ___")),
+        dict(low=dict(q=f'How many edges does a cube have?<p class="big">{SBOX}</p>', a="12", slide="How many edges does a cube have?"),
+             high=dict(q=f'How many sides in all: 1 triangle and 2 hexagons?<p class="big">{SBOX}</p>', a="15", slide="How many sides in all: 1 triangle and 2 hexagons?")),
     ],
     prereq=[
         dict(q=f'How many tens make 100? {counters_row("t", 10, r=13, gap=4)} {SBOX} tens', a="10", slide="How many tens make 100?"),
@@ -55,9 +55,9 @@ L = dict(
         dict(prompt="Count in 1,000s. Complete the number track.", svg=ntrack(["1,000", "2,000", "", "4,000", ""], w=84),
              work="", a="3,000 · 5,000",
              notes="Choral count in 1,000s with fingers. ASK: 'What comes after 2,000?' Partners fill the track and read it aloud."),
-        dict(prompt="Count back in 1,000s. Complete the number track.", svg=ntrack(["9,000", "8,000", "", "", "5,000"], w=84),
-             work="", a="7,000 · 6,000",
-             notes="Tiny counted back 8,000, 7,900. ASK: 'Is each jump 1,000 or 100?' SAY: 'Each jump is 1,000: 8,000, 7,000, 6,000.'"),
+        dict(prompt="Count back in 1,000s. Complete the number track.", svg=ntrack(["7,000", "6,000", "", "", "3,000"], w=84),
+             work="", a="5,000 · 4,000",
+             notes="Tiny counted back 6,000, 5,900. ASK: 'Is each jump 1,000 or 100?' SAY: 'Each jump is 1,000: 6,000, 5,000, 4,000.'"),
         dict(prompt="Count the hundreds. Complete.", svg=frames100(4, cell=24),
              work=f'<p class="frame">{BOX} hundreds = {BOX} thousands</p>', a="40 hundreds = 4 thousands",
              notes="ASK: 'How many hundreds in one frame?' (10). Count frames in tens of hundreds: 10, 20, 30, 40. SAY: '40 hundreds = 4 thousands.' Partners say the stem."),
@@ -73,11 +73,11 @@ L = dict(
         dict(stars=2, prompt="Count back in 1,000s. Complete the number track.", svg=ntrack(["10,000", "", "8,000", "", "6,000"], w=84), work="", a="9,000 · 7,000"),
         dict(stars=2, prompt="How many thousands?", svg=frames100(3, cell=24),
              work=f'<p class="frame">30 hundreds = {BOX} thousands</p><p class="frame">The number is {BOX}</p>', a="3 thousands · 3,000"),
-        dict(stars=2, prompt="Complete.", work=f'<p class="frame">There are {BOX} hundreds in 7,000.</p><p class="frame">8,000 = {BOX} hundreds</p><p class="frame">{BOX} = 50 hundreds</p>',
-             a="70 · 80 · 5,000"),
+        dict(stars=2, prompt="Complete.", work=f'<p class="frame">There are {BOX} hundreds in 6,000.</p><p class="frame">8,000 = {BOX} hundreds</p><p class="frame">{BOX} = 50 hundreds</p>',
+             a="60 · 80 · 5,000"),
         dict(stars=3, prompt="Rosie counts in thousands from 0. Is Rosie correct?", svg=svg.speech("Rosie", "I always say|an even number.", 210),
              work=yes_no() + f'<p class="frame">I know because {lines(1)}</p>', a="Yes. Every multiple of 1,000 ends in 0, so it is even."),
-        dict(stars=3, prompt="Each sticker is worth 1,000 points.", work=f'<p class="frame">Dexter has 9 stickers. He has {BOX} points.</p><p class="frame">Amir has 4 fewer stickers. Amir has {BOX} points.</p>',
+        dict(stars=3, prompt="Each sticker is worth 1,000 points.", work=f'<p class="frame">Dexter has 9 stickers. Dexter has {BOX} points.</p><p class="frame">Amir has 4 fewer stickers. Amir has {BOX} points.</p>',
              a="9,000 points · 5,000 points"),
     ],
     exit=[
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1,000 = 10 hundreds. Count in 1,000s, not 100s (from 8,000 the next is 7,000, not 7,900). Thousands need three zeros and a comma: 3,000.</div>
 <h4>Key model</h4><p>The base-10 thousand cube, and a ten frame of 100-counters beside it.</p>
 <h4>Avoid</h4><p>Partitioning 4-digit or 5-digit numbers. They are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 tens = 1 hundred.</li><li>Count in 100s: 700, 800, 900.</li><li>Hundreds in 400: 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 tens = 1 hundred is not secure, stay here: hundreds cannot be bundled into thousands first. Run the TA pre-teach: “Make 400 using hundreds. How many hundreds are in 400?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousand</b> = 10 hundreds</li><li><b>multiple of 1,000</b> = 1,000, 2,000, 3,000 …</li><li><b>comma</b> = it sits after the thousands: 1,000</li></ul>
@@ -103,16 +103,16 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count in 1,000s with jars, forwards then back.</li><li>Write each as a numeral and a word (mind the comma).</li><li>Build 1,000 as one cube: 1, 10, 100, 1,000.</li><li>Fill a ten frame: 10 hundreds = 1 thousand.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 3,00 or 30:</b> “Thousands need three zeros: 3,000.”</li><li><b>1,000 ≠ 10 × 100:</b> fill the ten frame. “Count the hundreds: ten of them.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points and counts in 1,000s; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Counting back in 100s (8,000, 7,900):</b> “Each jump is 1,000. 8,000, 7,000, 6,000.”</li><li><b>“4,000 has 4 hundreds”:</b> “Each thousand is 10 hundreds, so 40 hundreds.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counting back in 100s (6,000, 5,900):</b> “Each jump is 1,000. 6,000, 5,000, 4,000.”</li><li><b>“4,000 has 4 hundreds”:</b> “Each thousand is 10 hundreds, so 40 hundreds.”</li></ul>
 <h4>If stuck</h4><p>Use 2 frames first (20 hundreds = 2 thousands), then 4.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a thousand cube and a ten frame of 100-counters on show.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 1,000s, 10 hundreds = 1 thousand, hundreds in a multiple. Leave the ★★★ “even thousands” reasoning until the ten frame model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Count back from 8,000: 7,000, 6,000, 5,000. Shows: counting back in 1,000s (not 100s).</li><li>There are 70 hundreds in 7,000. Shows: unitising hundreds into thousands.</li></ul>
-<h4>Show call</h4><p>Show a ten frame of ten 100-counters beside a thousand cube. “Why are these equal? How many hundreds in one thousand?”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Count back from 8,000: 7,000, 6,000, 5,000. Shows: counting back in 1,000s (not 100s).</li><li>There are 70 hundreds in 7,000. Shows: unitizing hundreds into thousands.</li></ul>
+<h4>Show call</h4><p>Show two ten frames of 100-counters beside two thousand cubes. “Why are these equal? How many hundreds in 2,000?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”</p><h4>Support</h4><p>Keep 100 place value counters, ten frames and a thousand cube on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 100s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face, shape cards and a cube.")
 L["learn_guide"] = _gd(point="1,000 is 10 hundreds. A thousand cube is 10 times bigger than a hundred flat.", ell="Pre-teach 3 words only: thousand, multiple of 1,000, comma. Say each word, students repeat, point to the cube.",
                        student="“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill a ten frame with ten 100-counters and put a thousand cube beside it. Keep both visible all lesson.")
@@ -150,11 +150,11 @@ for p, g in zip(L["wedo"], [
         ell="Partners read the track aloud together.",
         tier2="Count on fingers in thousands, one finger per box.",
         watch="Writing 2,100 (counting in 100s). Response: “Look at the jump from 1,000 to 2,000. Keep that jump.”"),
-    _gd(point="Count back in 1,000s.", say="“Each jump is 1,000. 8,000, 7,000…”",
-        ell="Teach “count back” with a hand stepping down. Choral: “9,000, 8,000, 7,000.”",
+    _gd(point="Count back in 1,000s.", say="“Each jump is 1,000. 7,000, 6,000…”",
+        ell="Teach “count back” with a hand stepping down. Choral: “7,000, 6,000, 5,000.”",
         tier2="Use a 0 to 10,000 number line and jump back.",
-        watch="Tiny's error: 8,000, 7,900 (counting back in 100s). Response: “Is each jump 1,000 or 100?”"),
-    _gd(point="Unitise: 40 hundreds = 4 thousands.", say="“How many hundreds in one frame? So in 4 frames?”", student="“40 hundreds are equal to 4 thousands.”",
+        watch="Tiny's error: 6,000, 5,900 (counting back in 100s). Response: “Is each jump 1,000 or 100?”"),
+    _gd(point="Unitize: 40 hundreds = 4 thousands.", say="“How many hundreds in one frame? So in 4 frames?”", student="“40 hundreds are equal to 4 thousands.”",
         ell="Frame: “1 frame is 10 hundreds. 4 frames are ___ hundreds.”",
         tier2="Cover all but one frame and count it, then uncover one frame at a time: 10, 20, 30, 40.",
         stuck="Use 2 frames first: 20 hundreds = 2 thousands.", watch="“4,000 has 4 hundreds.” Response: “Each thousand is 10 hundreds.”"),
@@ -169,7 +169,7 @@ for p, g in zip(L["youdo"], [
         tell="“Count in thousands, not in ones.”",
         ell="Frame: “There are ___ thousands. The number is ___.”",
         tier2="Touch each cube and say “1,000, 2,000, 3,000.”",
-        watch="Writing 3 or 300."),
+        watch="Writing 3 or 300. Response: “Each cube is 1,000. Say it: 1,000, 2,000, 3,000.”"),
     _gd(point="Count jars in 1,000s; numeral and word.",
         steps="1. Each jar is 1,000. 2. Count the jars in thousands: 1,000 … 6,000. 3. Write 6,000. 4. Write the word: six thousand.",
         tell="“Write the number and the word. A thousand number has three zeros.”",
@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
         tell="“You are counting back. The numbers get smaller by 1,000 each time.”",
         ell="Frame: “1,000 less than ___ is ___.”",
         tier2="Use a 0 to 10,000 number line and jump back with a finger.",
-        watch="9,900 (counting back in 100s).", reveals="Counts back in 1,000s, not 100s."),
+        watch="9,900 (counting back in 100s). Response: “Is each jump 1,000 or 100? Look at 8,000.”", reveals="Counts back in 1,000s, not 100s."),
     _gd(point="★★ 30 hundreds = 3 thousands = 3,000.",
         steps="1. Each frame is 10 hundreds. 2. Count the frames: 3. 3. “30 hundreds = 3 thousands.” 4. Write 3,000.",
         tell="“One full frame of 100-counters is 1 thousand.”",
@@ -195,11 +195,11 @@ for p, g in zip(L["youdo"], [
         tier2="Cover all but one frame: “10 hundreds is 1 thousand.”",
         watch="Writing 300 or 30,000. Response: “How many frames? Each is 1,000.”"),
     _gd(point="★★ Hundreds in a multiple of 1,000.",
-        steps="1. Each thousand is 10 hundreds. 2. 7 thousands = 70 hundreds. 3. 8 thousands = 80 hundreds. 4. 50 hundreds = 5 thousands = 5,000.",
+        steps="1. Each thousand is 10 hundreds. 2. 6 thousands = 60 hundreds. 3. 8 thousands = 80 hundreds. 4. 50 hundreds = 5 thousands = 5,000.",
         tell="“Look out: the last one goes the other way. Hundreds back to thousands.”",
         ell="Frame: “1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”",
-        tier2="Give ten frames of 100-counters; build 7,000 with 7 frames and count the hundreds.",
-        watch="7 hundreds in 7,000.", reveals="Unitising both ways (7,000 → 70 hundreds, 50 hundreds → 5,000)."),
+        tier2="Give ten frames of 100-counters; build 6,000 with 6 frames and count the hundreds.",
+        watch="6 hundreds in 6,000. Response: “Each thousand is 10 hundreds. 6 thousands is how many hundreds?”", reveals="Unitizing both ways (6,000 → 60 hundreds, 50 hundreds → 5,000)."),
     _gd(point="★★★ Every multiple of 1,000 is even.", student="“Rosie is correct. They all end in 0.”",
         steps="1. Count in thousands: 1,000, 2,000, 3,000. 2. Look at the ones digit of each. 3. They all end in 0. 4. A number ending in 0 is even.",
         tell="“Look at the last digit of each number you say.”",
@@ -210,7 +210,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Count stickers in 1,000s, then 4 fewer.",
         steps="1. Dexter: 9 stickers = 9,000 points. 2. Amir: 9 − 4 = 5 stickers. 3. 5 stickers = 5,000 points. 4. Write both answers.",
         tell="“Find how many stickers first. Then change stickers into points.”",
-        ell="Pre-teach “fewer” = less. Frame: “Amir has ___ stickers, so he has ___ points.”",
+        ell="Pre-teach “fewer” = less. Frame: “Amir has ___ stickers, so Amir has ___ points.”",
         tier2="Draw 9 circles; cross out 4.",
         watch="Writing 4,000 for Amir or 9,000 − 4 = 8,996. Response: “4 fewer stickers, not 4 fewer points.”",
         reveals="Applies counting in 1,000s to a story."),
@@ -224,6 +224,6 @@ for p, g in zip(L["exit"], [
     _gd(point="There are 70 hundreds in 7,000.",
         ell="Read the sentence aloud once; point to “hundreds”.",
         tier2="No ten frames; no adult prompting.",
-        watch="Writing 7 or 700. Note who does not unitise.",
-        reveals="Unitising. Students who write 7 need the ten frame model again tomorrow."),
+        watch="Writing 7 or 700. Note who does not unitize.",
+        reveals="Unitizing. Students who write 7 need the ten frame model again tomorrow."),
 ]): p["guide"] = g

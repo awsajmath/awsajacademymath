@@ -83,7 +83,7 @@ def pic(kind, cx, cy, s=40, col=None):
 
 def who_has(rows, s=44, per=None, lw=None, write=True):
     """story bands: each row = (label, items) or (label, items, mark).
-    items is a list of (kind, colour) pictures, or the string "?" for an unknown amount (a box with ?).
+    items is a list of (kind, color) pictures, or the string "?" for an unknown amount (a box with ?).
     mark (for example "+") is drawn in red before the pictures."""
     pad = 10
     if per is None:
@@ -119,7 +119,7 @@ def many(kind, n, col=None):
 
 
 def tf3(a, b=0, c=0, cell=46, write=True):
-    """ten frame with up to 3 colours: a red, b yellow, c blue counters, the rest empty."""
+    """ten frame with up to 3 colors: a red, b yellow, c blue counters, the rest empty."""
     body = ""
     for i in range(10):
         cc, r = i % 5, i // 5
@@ -133,7 +133,7 @@ def tf3(a, b=0, c=0, cell=46, write=True):
 
 
 def nline(lo=0, hi=10, start=None, jumps=(), circles=(), unit=46, fs=26, write=True):
-    """0 to 10 number line. jumps = list of (count, colour) hops of 1 drawn as arcs from `start`, one after another.
+    """0 to 10 number line. jumps = list of (count, color) hops of 1 drawn as arcs from `start`, one after another.
     Numbers in `circles` are ringed."""
     n = hi - lo
     x0, y0 = 22, 80
@@ -280,7 +280,7 @@ def vstack(*svgs, gap=14):
 
 
 def pics_row(items, s=48, gap=8):
-    """one row of pictures: items = list of (kind, colour)."""
+    """one row of pictures: items = list of (kind, color)."""
     body = "".join(pic(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s * 0.92, c) for i, (k, c) in enumerate(items))
     return svg._svg(8 + len(items) * (s + gap) - gap, s + 8, body)
 
@@ -298,7 +298,7 @@ def crossed(n, k, r=20, gap=50):
 
 
 def pw_pics(whole, a, b, r=58, s=46):
-    """part-whole model with pictures in the parts: a and b are lists of (kind, colour); the whole shows `whole`
+    """part-whole model with pictures in the parts: a and b are lists of (kind, color); the whole shows `whole`
     (None = empty to write in)."""
     gap = 34
     W = 4 * r + gap + 8

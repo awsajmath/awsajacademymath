@@ -1,8 +1,8 @@
 """G4 · Multiplicative comparison word problems: how many times as many? (unknown multiplier)
-(custom CCSS lesson #22, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
+(custom CCSS lesson #39, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
 Essential Element. Key model: comparison bar models; the unknown is ringed in orange. Additive comparison (how many
 more?) is drawn as the extra part of the long bar, so students can tell the two apart. Money is in dollars."""
-from lessons import SBOX, lines, yes_no, _gd
+from lessons import SBOX, lines, yes_no, choices, _gd
 from defs._g4_problems import S, BLUE, LORANGE
 from defs._w10_g4g5 import cmp_bars, PINK
 
@@ -11,14 +11,14 @@ TA = lambda a, b: ANS(f"{a} is □ times as many as {b}.")
 
 
 def U(sn, small, bn, big, k, plain=False, unit=None, sl=None, bl=None):
-    """unknown multiplier: small bar of 1 cell, long bar of k cells (dashed) labelled '? times'."""
+    """unknown multiplier: small bar of 1 cell, long bar of k cells (dashed) labeled '? times'."""
     unit = unit or (60 if k <= 6 else 50)
     return cmp_bars([dict(name=sn, n=1, cell=sl or str(small), right=sl or str(small), fill=LORANGE),
                      dict(name=bn, n=k, dashed=True, plain=plain, mid="? times", right=bl or str(big))], unit=unit, lw=86, h=44)
 
 
 def P(sn, small, bn, big, k, unit=None, cell=None, right_b="?"):
-    """unknown product or unknown small amount: small bar of 1 cell, long bar of k labelled cells."""
+    """unknown product or unknown small amount: small bar of 1 cell, long bar of k labeled cells."""
     unit = unit or (60 if k <= 6 else 50)
     return cmp_bars([dict(name=sn, n=1, cell=str(small), right=str(small), fill=LORANGE),
                      dict(name=bn, n=k, cell=cell or str(small), right=right_b)], unit=unit, lw=86, h=44)
@@ -38,17 +38,17 @@ L = dict(
     title="Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
     ican="I can divide to find how many times as many, and tell it apart from how many more.",
     ccss="4.OA.A.2",
-    wrm="Custom CCSS lesson · #22",
-    warm_domains=["Times", "Divide", "Compare", "Subtract"],
+    wrm="Custom CCSS lesson · #39",
+    warm_domains=["Place value", "Fractions", "Time", "Subtract"],
     warm=[
-        dict(low=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___"),
-             high=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">20 ÷ 4 = {SBOX}</p>', a="5", slide="20 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">54 ÷ 9 = {SBOX}</p>', a="6", slide="54 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="frame">10 is {SBOX} times as many as 5.</p>', a="2", slide="10 is ___ times as many as 5."),
-             high=dict(q=f'<p class="frame">{SBOX} is 6 times as many as 7.</p>', a="42", slide="___ is 6 times as many as 7.")),
-        dict(low=dict(q=f'<p class="big">50 − 18 = {SBOX}</p>', a="32", slide="50 − 18 = ___"),
-             high=dict(q=f'<p class="big">700 − 245 = {SBOX}</p>', a="455", slide="700 − 245 = ___")),
+        dict(low=dict(q=f'<p class="big">5,000 + 300 + 8 = {SBOX}</p>', a="5,308", slide="5,000 + 300 + 8 = ___"),
+             high=dict(q=f'<p class="frame">60,000 + 4,000 + 70 + 2 = {SBOX}</p>', a="64,072", slide="60,000 + 4,000 + 70 + 2 = ___")),
+        dict(low=dict(q=f'Which fraction is equal to 1 whole?{choices(["3/4", "4/4", "1/4"])}', a="4/4", slide="Which fraction is equal to 1 whole: 3/4, 4/4 or 1/4?"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">5/8 ◯ 5/6</p>', a="5/8 < 5/6", slide="Write <, > or =: 5/8 ○ 5/6")),
+        dict(low=dict(q=f'What time is 15 minutes before 9:00?<p class="big">{SBOX}</p>', a="8:45", slide="What time is 15 minutes before 9:00? ___"),
+             high=dict(q=f'What time is 35 minutes before 1:10?<p class="big">{SBOX}</p>', a="12:35", slide="What time is 35 minutes before 1:10? ___")),
+        dict(low=dict(q=f'<p class="big">524 − 186 = {SBOX}</p>', a="338", slide="524 − 186 = ___"),
+             high=dict(q=f'<p class="big">6,003 − 2,457 = {SBOX}</p>', a="3,546", slide="6,003 − 2,457 = ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">24 ÷ 6 = {SBOX}</p>', a="4", slide="24 ÷ 6 = ___"),
@@ -132,9 +132,9 @@ L["guide"] = {
 <h4>Key model</h4><p>Comparison bars: the small bar is 1 cell; the long bar is copies of it. “Times” = count the copies. “More” = the extra (pink) part.</p>
 <h4>Avoid</h4><p>Do not teach “times means multiply”. When the times is the unknown, we divide.</p>
 <h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then count how many copies make the big amount; numbers within 30.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, compare, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, time, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Divide: 24 ÷ 6 = 4.</li><li>Missing factor: □ × 5 = 30.</li><li>Read a comparison: 15 is 3 times as many as 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if □ × 5 = 30 is not secure, practise missing factors with a times table square first. That is the whole lesson in small.</div>""",
+<div class="dnm"><b>Gate:</b> if □ × 5 = 30 is not secure, practice missing factors with a times table square first. That is the whole lesson in small.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many times as many?</b> = divide: big ÷ small</li><li><b>how many more?</b> = subtract: big − small</li><li><b>unknown</b> = the number we find (n or ?)</li></ul>
 <h4>Three kinds</h4><ul><li>Times unknown: 18 = n × 6, n = 18 ÷ 6.</li><li>Big amount unknown: d = 4 × 12.</li><li>Small amount unknown: 72 = 8 × b, b = 72 ÷ 8.</li></ul>
 <h4>Routine</h4><p>Read it, draw the bars, ask “times or more?”, write the equation with a letter, solve, check.</p>""",
@@ -146,12 +146,12 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: times as many (divide) vs more (subtract) with bars. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Lily $28 is 4 times as much as Sam: 28 ÷ 4 = $7. Shows: finds the small amount.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “Ben has 24 times as many.” “Is 24 the times or the more?”</p>""",
+<h4>Show call</h4><p>Show a sample answer: “Nora has 30 beads. Sara has 5. Nora has 25 times as many.” Ask: “Is 25 the times or the more? How many 5s make 30?” (6 times as many.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, a “Times? ÷ · More? −” card.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Divide: how many 6s in 24?", say="“How many 6s make 24?”",
         ell="Read aloud: “24 divided by 6 is 4.” Students echo.", tier2="Skip count 6s on fingers: 6, 12, 18, 24.",
@@ -159,7 +159,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Missing factor: the times is unknown.", say="“What times 5 makes 30?”",
         ell="Point to the box: “the unknown”. Frame: “6 times 5 is 30.”", tier2="Times table square: find 30 in the 5 column.",
         watch="Writing 25 (30 − 5) or 150. “What times 5?”",
-        stuck="Gate: practise missing factors on the times table square before the lesson."),
+        stuck="Gate: practice missing factors on the times table square before the lesson."),
     _gd(point="Read a comparison from bars: 3 copies of 5.", say="“How many copies of 5?”",
         ell="Frame: “15 is 3 times as many as 5.”", tier2="Count the cells with a finger.",
         watch="Writing 10 (15 − 5). “Count the copies, not the extra.”"),
@@ -176,12 +176,12 @@ for p, g in zip(L["ido"], [
         tier2="Paper strips: lay the 6-inch strip along the 18-inch strip 3 times.",
         watch="Answering 12 (18 − 6). “That is how much longer. How many copies?”"),
     _gd(point="Same numbers, two questions: more → 12 − 4 = 8; times → 12 ÷ 4 = 3.", say="“More or times?”",
-        ell="Underline “more” in one colour and “times” in another. Frame: “More means subtract. Times means divide.”",
+        ell="Underline “more” in one color and “times” in another. Frame: “More means subtract. Times means divide.”",
         tier2="Cubes: 12 and 4. Show the extra 8, then show 3 towers of 4.",
         watch="Giving 8 for both. “Is 12 eight copies of 4?”"),
     _gd(point="Small amount unknown: 72 = 8 × b, b = 72 ÷ 8 = 9.", say="“8 equal cells make $72. What is one cell?”",
         ell="Teach “costs” and “times as much”. Frame: “The ball costs $9.”",
-        tier2="Times table square: find 72 in the 8 row.",
+        tier2="Times table square: find 72 in the 8 column.",
         watch="Answering 576 (72 × 8). “Is a ball more than a bike?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -221,12 +221,12 @@ for p, g in zip(L["youdo"], [
         steps="1. Shirt $8, jacket $56. 2. 56 = n × 8. 3. n = 56 ÷ 8 = 7.",
         tell="“Times as much is the same as times as many.”",
         ell="Teach “jacket”, “shirt”. Frame: “The jacket costs 7 times as much.”",
-        tier2="Times table square: 8 row, find 56.", watch="Answering $48 (56 − 8). “Times or more?”"),
+        tier2="Times table square: 8 column, find 56.", watch="Answering $48 (56 − 8). “Times or more?”"),
     _gd(point="★★ Small amount unknown: 90 = 9 × h, h = 10.",
         steps="1. The bike is 9 helmets. 2. 90 = 9 × h. 3. h = 90 ÷ 9 = 10. 4. Check: 9 × 10 = 90.",
         tell="“The helmet costs less. Your answer must be smaller than $90.”",
         ell="Teach “helmet”. Point to “that is 9 times as much as”.",
-        tier2="Draw 9 cells for the bike; share $90.", watch="Answering $810 (90 × 9). “Is a helmet dearer than a bike?”"),
+        tier2="Draw 9 cells for the bike; share $90.", watch="Answering $810 (90 × 9). “Does a helmet cost more than a bike?”"),
     _gd(point="★★ Write the equation with n: 42 = n × 6, n = 7.",
         steps="1. Big first: 42 = n × 6. 2. Divide: 42 ÷ 6 = 7. 3. n = 7.",
         tell="“Put the big number before the =. n is the times.”",

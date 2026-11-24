@@ -5,13 +5,15 @@ carried between the steps, tall machines with several inputs, input / output tab
 box first). Numbers only: no letters (that is Step 3)."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_algebra import machine, tall_machine, io_table, vstack, hstack
+from defs._yb09 import add_intros, add_tools
 
 W = BOX
 SAME = '<p class="frame">Same output? Circle: &nbsp; <b>Yes</b> &nbsp; / &nbsp; <b>No</b></p>'
 
 
 def pair(a, b):
-    return hstack(a, b, gap=56)
+    """two pictures, one above the other, so each is drawn big (Tim: pictures big, fill the cell)."""
+    return vstack(a, b, gap=26)
 
 
 L = dict(
@@ -19,17 +21,17 @@ L = dict(
     tools=["multchart", "numberline", "counters", "grid"],
     grade="Grade 5",
     title="2-step function machines",
-    ican="I can use a 2-step function machine, and work backwards to find the input.",
+    ican="I can use a 2-step function machine. I can work backwards to find the input.",
     ccss="5.OA.A.2",
     wrm="WRM Year 6 · Spring Block 2 · Step 2",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Time", "Fractions"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 10.<p class="big">6,482 → {BOX}</p>', a="6,480", slide="Round 6,482 to the nearest 10."),
              high=dict(q=f'Round to the nearest whole number.<p class="big">2.68 → {BOX}</p>', a="3", slide="Round 2.68 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">470 + 230 = {BOX}</p>', a="700", slide="470 + 230 = ___"),
+        dict(low=dict(q=f'<p class="big">4,470 + 2,230 = {BOX}</p>', a="6,700", slide="4,470 + 2,230 = ___"),
              high=dict(q=f'<p class="big">10,000 − 3,725 = {BOX}</p>', a="6,275", slide="10,000 − 3,725 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 7 = {BOX}</p>', a="63", slide="9 × 7 = ___"),
-             high=dict(q=f'<p class="big">15 × 6 = {BOX}</p>', a="90", slide="15 × 6 = ___")),
+        dict(low=dict(q=f'Practice starts at 3:20. It lasts 45 minutes.<p class="big">It ends at {BOX}</p>', a="4:05", slide="Practice starts at 3:20. It lasts 45 minutes. It ends at ___"),
+             high=dict(q=f'A bus leaves at 6:45. The trip takes 2 hours 30 minutes.<p class="big">It arrives at {BOX}</p>', a="9:15", slide="A bus leaves at 6:45. The trip takes 2 hours 30 minutes. It arrives at ___")),
         dict(low=dict(q=f'<p class="big">⅓ of 15 = {BOX}</p>', a="5", slide="⅓ of 15 = ___"),
              high=dict(q=f'<p class="big">⅖ of 25 = {BOX}</p>', a="10", slide="⅖ of 25 = ___")),
     ],
@@ -41,7 +43,7 @@ L = dict(
     intro=dict(
         vocab=[("function", "a rule, like × 2"), ("inverse", "the step that undoes it: ÷ 2 undoes × 2"),
                ("in order", "the first box, then the next box")],
-        svg=machine(3, ["× 2", "+ 1"], 7, mids=[6]),
+        svg=machine(4, ["× 3", "− 2"], 10, mids=[12]),
         rule="Do the first box, then carry the number into the next box. To find the input, start at the output and undo the last box first.",
         stem="First I ___, then I ___.",
     ),
@@ -69,7 +71,7 @@ L = dict(
              notes="ASK: 'What was the last box?' (− 3). 'What undoes − 3?' (+ 3). Students write + 3 and − 10 in the red boxes. 8 + 3 = 11, 11 − 10 = 1. Check forwards: 1 + 10 = 11, 11 − 3 = 8."),
         dict(wide=True, prompt="Find both outputs. Are they the same?",
              svg=pair(machine(2, ["× 4", "× 6"], None, mids=[None]), machine(2, ["× 2", "× 12"], None, mids=[None])),
-             work=f'<p class="frame">Same output? Circle: &nbsp; <b>Yes</b> &nbsp; / &nbsp; <b>No</b> &nbsp;&nbsp; One step: {W}</p>',
+             work=SAME + f'<p class="frame">One step: {W}</p>',
              a="Top: 8, then 48. Bottom: 4, then 48. Yes. One step: × 24 (× 4 × 6 = × 24 = × 2 × 12).",
              notes="Partners run one machine each, then compare. ASK: 'Why are they the same?' (both are × 24). SAY: 'Only multiplying? Then the order is safe, and we can write one step: × 24.' ASK: 'Can × 5 then + 4 be one step?' Try an input: no."),
     ],
@@ -90,10 +92,10 @@ L = dict(
         dict(stars=3, prompt="Write one step that gives the same output. Check with an input.",
              work=(f'<p class="frame">× 5 then × 2 = {W}</p><p class="frame">+ 12 then − 2 = {W}</p>'
                    f'<p class="frame">× 8 then ÷ 2 = {W}</p>'), a="× 10 · + 10 · × 4"),
-        dict(stars=3, prompt="Tickets cost $3 each. Delivery costs $2. Ali buys 4 tickets. How much does he pay?",
+        dict(stars=3, prompt="A ticket costs QR 3. Delivery costs QR 2. Ali buys 4 tickets. Find how much Ali pays.",
              svg=machine(4, ["× 3", "+ 2"], None, mids=[None]),
-             work=f'<p class="frame">Sam pays $20. He buys {SBOX} tickets.</p>',
-             a="Ali: 4 × 3 = 12, 12 + 2 = $14. Sam: 20 − 2 = 18, 18 ÷ 3 = 6 tickets."),
+             work=f'<p class="frame">Ali pays QR {SBOX}</p>',
+             a="4 × 3 = 12, 12 + 2 = 14. Ali pays QR 14."),
     ],
     exit=[
         dict(wide=True, prompt="Find the output. Input 3, then × 5, then + 4.", svg=machine(3, ["× 5", "+ 4"], None, mids=[None]),
@@ -111,7 +113,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> two functions run left to right. A different order can give a different output. Backwards: start at the output and undo the last box first.</div>
 <h4>Key model</h4><p>Two linked boxes: input → [op] → [op] → output, with a small box for the number carried between the steps and red curved arrows for the inverse.</p>
 <h4>Avoid</h4><p>Writing the machine as algebra (2n + 1): that is Step 3. Keep it as machines and arithmetic.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), order of operations (last week), decimals × whole numbers (last month), rounding (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1-step machine (Step 1): 5 → × 3 → 15.</li><li>Inverse operations: × 5 is undone by ÷ 5.</li><li>Run a 1-step machine backwards: ? → − 8 → 2, the input is 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse operations are not secure, backward work will fail. Rehearse “What undoes this?” for ×, ÷, +, − before the lesson. TA pre-teach: 1-step machines with a missing function, then feed one output into the next machine.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>function</b> = a rule</li><li><b>inverse</b> = the operation that undoes it</li><li><b>in order</b> = one box, then the next</li></ul>
@@ -125,11 +127,14 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write the middle number in the small box every time.</p>
 <h4>Skip if overloaded</h4><p>Protect: run forwards, run backwards (inverse in reverse order), and “order can matter”. Reduce or skip: the one-step and ticket problems until forwards and backwards are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li><li>× 5 then − 4 gives 51: undo − 4 (51 + 4 = 55), then undo × 5 (55 ÷ 5 = 11). Shows: finds a missing input with the inverse in reverse order.</li></ul>
-<h4>Show call</h4><p>Show × 2 → + 1 and + 1 → × 2 with input 1. “Same functions. Why are the outputs different?”</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Show call</h4><p>Show × 3 → − 1 and − 1 → × 3 with input 4 (outputs 11 and 9). “Same functions. Why are the outputs different?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___, that gives ___, then I ___.” · “To undo it I ___ first, then ___.”</p><h4>Support</h4><p>A times table square on the table. The small box between the steps holds the middle number.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line for rounding and a times table square.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow a multiplication chart. Box 2: “Multiply before you add.” Box 4: a number line from 3 to 4 in tenths.")
 for p, g in zip(L["prereq"], [
     _gd(point="A 1-step machine: do the rule to the input.", say="“5 goes in. The rule is × 3. What comes out?”", student="“If the input is 5, then the output is 15.”",
         ell="Point: input, function, output. Frame: “If the input is ___, then the output is ___.”",
@@ -143,7 +148,7 @@ for p, g in zip(L["prereq"], [
         ell="Trace the arrow and say “backwards”. Frame: “To find the input, I do + 8.”",
         watch="2 − 8 (the same operation). Say: “Is the input bigger or smaller than 2?”", tier2="Trace the arrow back from the output to the input with a finger."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Two functions run in order, left to right. Carry the middle number from box 1 to box 2.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: function, inverse and in order.", point="Two functions run in order, left to right. Carry the middle number from box 1 to box 2.",
                        ell="Pre-teach 3 words only: function, inverse, in order. Point to box 1, then box 2, tracing the arrow, before saying the rule.",
                        student="“First I ___, then I ___.” and “To undo it I ___ first, then ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: write the middle number in the small box between the steps. Cover box 2 while doing box 1.")
@@ -161,7 +166,7 @@ for p, g in zip(L["wedo"], [
         ell="Partner A runs the top machine, partner B the bottom; compare.",
         tier2="Two counters for input 1 on each machine. Act out × 2 and + 1 with real counters.",
         watch="Saying both are 3 without running the bottom. Say: “Run it. Do not guess.”",
-        reveals="Students who say the outputs match are over-generalising (the WR-flagged error). Let the 3 and 4 speak."),
+        reveals="Students who say the outputs match are over-generalizing (the WR-flagged error). Let the 3 and 4 speak."),
     _gd(point="A table runs the same 2-step machine on every input.", student="“First I × 5, that gives ___, then I + 2.”", ell="Partner A does box 1, partner B does box 2.",
         tier2="Do one row at a time and write the middle number beside the row.",
         watch="Adding 5 each time from the last output and not using the machine for 10."),
@@ -209,17 +214,17 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “Teddy is ___ because the outputs are ___ and ___.”",
         tier2="Real counters for input 1. Act out each machine.",
         watch="Agreeing with Teddy because the same boxes are used. Say: “Run them. What did you get?”",
-        student="“Teddy is wrong. The outputs are 7 and 15. The order matters.”", reveals="Over-generalising “order never matters”."),
+        student="“Teddy is wrong. The outputs are 7 and 15. The order matters.”", reveals="Over-generalizing “order never matters”."),
     _gd(point="★★★ Reduce 2 steps to 1 and check with an input.",
         steps="1. Pick an input, like 1. 2. Run both steps. 3. Ask “What one step gets the same output?” 4. Test it on a second input.",
         tell="“Use a small input like 1 or 2 to test. Look out: × then × combine by multiplying.”",
         ell="Frame: “× 5 then × 2 is the same as × ___.” Pre-teach “the same as”.",
         watch="× 5 then × 2 written as × 7 (adding the numbers). Say: “Try input 1. Do you get 7 or 10?”", reveals="× and × combine by multiplying; + and − combine by adding and subtracting.", tier2="Skip if overloaded."),
     _gd(point="★★★ A word problem is a 2-step machine: tickets × 3, then + 2.",
-        steps="1. Tickets: 4 × 3 = 12. 2. Add delivery: 12 + 2 = $14. 3. Sam backwards: 20 − 2 = 18. 4. 18 ÷ 3 = 6 tickets.",
-        tell="“Delivery is paid once. Going backwards, take the delivery off first.”",
-        ell="Pre-teach “ticket”, “delivery”, “each”. Point to the × 3 box: “$3 each”.",
-        student="“First I × 3, then I + 2.” Backwards: “I − 2 first, then ÷ 3.”", watch="Forgetting delivery, or taking it off last when going backwards. Say: “What was the last box?”", tier2="Skip if overloaded."),
+        steps="1. Tickets: 4 × 3 = 12. 2. Add delivery: 12 + 2 = 14. 3. Write QR 14.",
+        tell="“Delivery is paid one time. Do the tickets first, then add the delivery.”",
+        ell="Pre-teach “ticket”, “delivery”, “each”. Point to the × 3 box: “QR 3 for each ticket”.",
+        student="“First I × 3, that gives 12, then I + 2.”", watch="Forgetting delivery, or adding it to each ticket (4 × 5 = 20). Say: “Delivery is paid one time. Which box is it?”", tier2="Draw 4 tickets with QR 3 on each, then 1 delivery box. Skip if overloaded.", reveals="Stretch: Sam pays QR 20. How many tickets? Backwards: 20 − 2 = 18, 18 ÷ 3 = 6."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Forwards: 3 × 5 = 15, 15 + 4 = 19.",
@@ -233,3 +238,38 @@ for p, g in zip(L["exit"], [
         watch="51 ÷ 5 first (not a whole number), or 51 − 4 (the same operation).",
         reveals="Finds a missing input with the inverse in reverse order. Students who write 51 ÷ 5 first need the red-arrow routine again."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+FM = lambda inp, rules, out, **k: dict(k="functionmachine", input=inp, rules=rules, output=out, **k)
+add_intros(L,
+    prereq=["In this problem we run a 1-step machine.", "In this problem we find what undoes × 5.", "In this problem we find the input of a 1-step machine."],
+    ido=["In this problem we find the output. We do the first box, then the next box.", "In this problem we find the input. We undo the last box first."],
+    wedo=["In this problem we change the order of 2 boxes. We compare the outputs.", "In this problem we use 1 machine to complete a table.",
+          "In this problem we find the input. We undo − 3, then + 10.", "In this problem we compare 2 machines that only multiply."],
+    youdo=["In this problem we find the output: × 5, then + 2.", "In this problem we find the output: − 3, then ÷ 2.",
+           "In this problem we complete a table with a 2-step machine.", "In this problem we find the input. We undo + 4, then × 3.",
+           "In this problem we find the input. We undo × 4, then − 3.", "In this problem we check Teddy. Does the order matter?",
+           "In this problem we write 2 steps as 1 step.", "In this problem a 2-step machine finds the cost of tickets."],
+    exit=["In this problem we find the output.", "In this problem we find the input."])
+add_tools(L, "prereq", [[FM(5, ["× 3"], "?", answer=15)], [{"k": "multchart", "col": 5}], [FM("?", ["− 8"], 2, answer=10)]])
+add_tools(L, "ido", [[FM(3, ["× 2", "+ 1"], "?", answer=7)], [FM("?", ["× 2", "+ 1"], 11, answer=5)]])
+add_tools(L, "wedo", [[FM(1, ["× 2", "+ 1"], "?", answer=3), FM(1, ["+ 1", "× 2"], "?", answer=4)],
+                      [{"k": "ruletable", "inputs": [1, 2, 3, 10], "rule": "× 5, + 2"}],
+                      [FM("?", ["+ 10", "− 3"], 8, answer=1), {"k": "numberline", "from": 0, "to": 12, "jumps": [[8, 11, "+ 3"], [11, 1, "− 10"]]}],
+                      [FM(2, ["× 4", "× 6"], "?", answer=48), FM(2, ["× 2", "× 12"], "?", answer=48)]])
+add_tools(L, "youdo", [[FM(2, ["× 5", "+ 2"], "?", answer=12)], [FM(13, ["− 3", "÷ 2"], "?", answer=5)],
+                       [{"k": "ruletable", "inputs": [1, 5, 8, "?"], "outputs": ["?", "?", "?", 39], "rule": "× 5, + 4"}],
+                       [FM("?", ["× 3", "+ 4"], 19, answer=5)], [FM("?", ["− 3", "× 4"], 40, answer=13)],
+                       [FM(1, ["× 5", "+ 2"], "?", answer=7), FM(1, ["+ 2", "× 5"], "?", answer=15)],
+                       [FM(1, ["× 5", "× 2"], "?", answer=10)], [FM(4, ["× 3", "+ 2"], "?", answer=14), {"k": "coins", "bills": [1, 1, 1], "price": "QR 3"}]])
+add_tools(L, "exit", [[FM(3, ["× 5", "+ 4"], "?", answer=19)], [FM("?", ["× 5", "− 4"], 51, answer=11)]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'<p class="big">7 × 8 = {BOX}</p>', a="56", slide="7 × 8 = ___", strand="Times facts", when="fluency", calc=True),
+    dict(q=f'<p class="big">4 + 3 × 5 = {BOX}</p>', a="19", slide="4 + 3 × 5 = ___", strand="Order of operations", when="last week", calc=True),
+    dict(q=f'<p class="big">1.25 × 4 = {BOX}</p>', a="5", slide="1.25 × 4 = ___", strand="Decimals × whole numbers", when="last month", calc=True),
+    dict(q=f'Round 3.47 to the nearest tenth.{choices([3.4, 3.5, 3.0])}', a="3.5", slide="Round 3.47 to the nearest tenth: 3.4, 3.5 or 3.0?", strand="Round decimals", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will use 2-step function machines. We do the boxes in order. We work backwards to find the input."

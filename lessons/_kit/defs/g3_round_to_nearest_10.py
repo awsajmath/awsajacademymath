@@ -1,7 +1,7 @@
 """G3 · Round to the nearest 10.
 Sources: WRM Y4 Autumn Block 1 Step 14 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Rounding number lines are redrawn big and full width, with the
-halfway mark a tall red line labelled 'halfway' (rline, defs/_g3_rounding.py)."""
+halfway mark a tall red line labeled 'halfway' (rline, defs/_g3_rounding.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_rounding import rline
@@ -27,16 +27,16 @@ L = dict(
     ican="I can round a number to the nearest 10.",
     ccss="3.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 14",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Shapes", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
-             high=dict(q=f'The next multiple of 10 after 370:<p class="big">{SBOX}</p>', a="380", slide="What is the next multiple of 10 after 370?")),
-        dict(low=dict(q=f'<p class="big">4 + {SBOX} = 10</p>', a="6", slide="4 + ___ = 10"),
-             high=dict(q=f'<p class="big">204 + {SBOX} = 210</p>', a="6", slide="204 + ___ = 210")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 cm = {SBOX} mm</p>', a="10", slide="1 cm = ___ mm"),
-             high=dict(q=f'<p class="big">5 cm = {SBOX} mm</p>', a="50", slide="5 cm = ___ mm")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["3/7", "6/7"])}', a="6/7", slide="Which is bigger: 3/7 or 6/7?"),
+             high=dict(q=f'<p class="big">2 − 3/4 = {SBOX}</p>', a="1 1/4", slide="2 − 3/4 = ___")),
+        dict(low=dict(q=f'How many sides does an octagon have?<p class="big">{SBOX}</p>', a="8", slide="How many sides does an octagon have?"),
+             high=dict(q=f'How many corners in all: 2 triangles and 2 squares?<p class="big">{SBOX}</p>', a="14", slide="How many corners in all: 2 triangles and 2 squares?")),
+        dict(low=dict(q=f'<p class="big">4 × 9 = {SBOX}</p>', a="36", slide="4 × 9 = ___"),
+             high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
+        dict(low=dict(q=f'4 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="50¢", slide="4 dimes and 2 nickels = ___ cents"),
+             high=dict(q=f'An apple costs 45¢. A banana costs 38¢. Total?<p class="big">{SBOX} ¢</p>', a="83¢", slide="An apple costs 45¢. A banana costs 38¢. Total = ___ cents")),
     ],
     prereq=[
         dict(q=f'What is the <b>ones</b> digit in 73?<p class="big">{SBOX}</p>', a="3", slide="What is the ones digit in 73?"),
@@ -74,11 +74,11 @@ L = dict(
              notes="ASK: 'Which numbers are between 235 and 244?' Test each with a partner: '234 is closer to 230. 235 goes to 240.' 245 goes to 250."),
     ],
     youdo=[
-        dict(stars=1, prompt="Round 27 to the nearest 10.", svg=rline(20, 30, 10, value=27, **HALF), work=RS(27), a="30"),
-        dict(stars=1, prompt="Round 23 to the nearest 10.", svg=rline(20, 30, 10, value=23, **HALF), work=RS(23), a="20"),
-        dict(stars=1, prompt="Round 45 to the nearest 10.", svg=rline(40, 50, 10, value=45, **HALF), work=RS(45), a="50 (a 5 goes to the next ten)"),
+        dict(stars=1, prompt="Round 27 to the nearest 10.", svg=rline(20, 30, 10, value=27, labels=[20, 25, 30], **HALF), work=RS(27), a="30"),
+        dict(stars=1, prompt="Round 23 to the nearest 10.", svg=rline(20, 30, 10, value=23, labels=[20, 25, 30], **HALF), work=RS(23), a="20"),
+        dict(stars=1, prompt="Round 45 to the nearest 10.", svg=rline(40, 50, 10, value=45, labels=[40, 45, 50], **HALF), work=RS(45), a="50 (a 5 goes to the next ten)"),
         dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(41) + RS(79) + RS(99), a="40 · 80 · 100"),
-        dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(712) + RS(125) + RS(898), a="710 · 130 · 900"),
+        dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(712) + RS(125) + RS(697), a="710 · 130 · 700"),
         dict(stars=2, prompt="Circle the numbers that round to 380.", work=choices([389, 379, 371, 381, 375, 385]), a="379, 381, 375"),
         dict(stars=3, prompt="Annie says 562 rounded to the nearest 10 is 570. Is Annie correct?", work=yes_no() + RS(562),
              a="No. The ones digit is 2, so 562 is closer to 560."),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> find the two multiples of 10 either side and choose the closer one. A ones digit of 5 goes to the next ten.</div>
 <h4>Key model</h4><p>A number line with both multiples of 10 and the halfway mark (…5) shown in red.</p>
 <h4>Avoid</h4><p>Saying “round up” or “round down” (children add or subtract). Rounding to 100 or 1,000 (later steps).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Identify the ones digit.</li><li>Name the multiples of 10 either side: 73 is between 70 and 80.</li><li>Know a multiple of 10 ends in 0 (300 is one).</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot name the multiple of 10 before and after a number, stop and build that first: the whole method rests on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = ends in 0</li><li><b>nearest</b> = closest</li><li><b>round</b> = say which ten it is closest to</li></ul>
@@ -114,16 +114,16 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: two multiples, closer, the ones digit and the 5 rule on 2-digit numbers. Leave 3-digit numbers and the ★★★ reasoning until 2-digit rounding is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Round 34, 145, 898: 30, 150, 900. Shows: the ones digit and the 5 rule.</li><li>761 and 763 round to 760 (765 and 767 go to 770). Shows: the 5 or more rule.</li></ul>
-<h4>Show call</h4><p>Show 75 on the line. “It is exactly halfway: which ten do we round to, and what is the rule?”</p>""",
+<h4>Show call</h4><p>Show 85 on an 80 to 90 line. “It is exactly halfway: which ten do we round to, and what is the rule?” (90)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 10 is ___.”</p><h4>Support</h4><p>A 0 to 100 number line and a hundred square.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a ruler for cm and mm.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards and real coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find the ones digit.", say="“Which digit is in the ones?”", ell="Point and say: “tens, ones”.", tier2="Write 73 in a tens | ones chart.",
         watch="Saying 7. Response: “The ones is the last digit.”"),
     _gd(point="The multiple of 10 after 73 is 80.", say="“Count on in 10s from 70.”", ell="Frame: “___ is between ___ and ___.”", tier2="Use the hundred square: find 73, look along the row.",
-        watch="Saying 74. Response: “A multiple of 10 ends in 0.”", stuck="Gate: if this is not secure, practise the ten before and after on a 0 to 100 line first."),
+        watch="Saying 74. Response: “A multiple of 10 ends in 0.”", stuck="Gate: if this is not secure, practice the ten before and after on a 0 to 100 line first."),
     _gd(point="Multiples of 10 end in 0, including 300.", say="“Does it end in 0?”", ell="Teach “multiple of 10 = ends in 0”.", tier2="Count in 10s to check 40.",
         watch="Leaving out 300. Response: “300 ends in 0, so it is a multiple of 10.”"),
 ]): p["guide"] = g
@@ -136,7 +136,7 @@ for p, g in zip(L["ido"], [
         student="“73 rounded to the nearest 10 is 70.”", ell="Point to 70, then 80, then the arrow; choral echo.", tier2="Hop a finger along the jumps.",
         watch="Saying “round down to 60”. Response: “Never down: it is closer to 70.”"),
     _gd(point="Exactly halfway: a 5 goes to the next ten, so 75 → 80.", say="“5 jumps back, 5 jumps on. A 5 goes to the next multiple of 10.”", student="“A 5 rounds to the next multiple of 10.”",
-        ell="Point to the red halfway mark and say “halfway”.", tier2="Colour the halfway mark red on a personal line.", watch="Answering 70 or “both”. Response: “It is the rule: 5 goes to the next ten.”"),
+        ell="Point to the red halfway mark and say “halfway”.", tier2="Color the halfway mark red on a personal line.", watch="Answering 70 or “both”. Response: “It is the rule: 5 goes to the next ten.”"),
     _gd(point="3-digit numbers: same method. 144 → 140.", say="“Which multiples of 10 are before and after 144?”", ell="Frame: “The multiples of 10 are ___ and ___.”",
         tier2="Cover the hundreds digit: think 44.", watch="Writing 100 or 200 (rounding to the hundred). Response: “Nearest 10: the answer ends in 0, close to 144.”"),
 ]): p["guide"] = g
@@ -154,13 +154,13 @@ for p, g in zip(L["youdo"], [
     _gd(point="27 is after halfway: 30.", steps="1. The two tens: 20 and 30. 2. Is 27 before or after the red halfway mark? 3. After: 30.", tell="“Look at the red halfway mark.”",
         ell="Frame: “27 rounds to ___.”", tier2="Count the jumps each way.", watch="Writing 20. Response: “Count the jumps to 30: 3.”"),
     _gd(point="23 is before halfway: 20.", steps="1. The two tens: 20 and 30. 2. Before or after halfway? 3. Before: 20.", tell="“Fewer jumps means closer.”",
-        ell="Point to 20, say “closer”.", tier2="Hop a finger back to 20.", watch="Writing 30 (round up habit). Response: “Which end is closer?”"),
+        ell="Point to 20, say “closer”.", tier2="Hop a finger back to 20.", watch="Writing 30 (always going to the next ten). Response: “Which end is closer?”"),
     _gd(point="45 is exactly halfway: 50.", steps="1. The two tens: 40 and 50. 2. 45 is on the red halfway mark. 3. A 5 goes to the next ten.", tell="“On halfway? Go to the next ten.”",
         ell="Say the rule: “A 5 rounds to the next ten.”", tier2="Point to the red mark.", watch="Writing 40. Response: “Halfway goes to the next ten.”"),
     _gd(point="★★ Use the ones digit: 0 to 4 back, 5 to 9 on.", steps="1. Find the two tens. 2. Check the ones digit. 3. Less than 5: the ten before. 5 or more: the next ten.",
         tell="“99 is between 90 and 100.”", ell="Say each number aloud before rounding.", tier2="Draw a quick line for 99.", watch="99 → 90 or 910. Response: “The next ten after 90 is 100.”"),
-    _gd(point="★★ 3-digit numbers: 712, 125, 898.", steps="1. Find the two tens (710 and 720). 2. Check the ones. 3. Write the closer ten.", tell="“Only the tens and ones change.”",
-        ell="Frame: “___ is between ___ and ___.”", tier2="Cover the hundreds digit.", watch="898 → 800 or 890. Response: “898 is between 890 and 900. 8 is 5 or more.”"),
+    _gd(point="★★ 3-digit numbers: 712, 125, 697.", steps="1. Find the two tens (710 and 720). 2. Check the ones. 3. Write the closer ten.", tell="“Only the tens and ones change.”",
+        ell="Frame: “___ is between ___ and ___.”", tier2="Cover the hundreds digit.", watch="697 → 600 or 690. Response: “697 is between 690 and 700. 7 is 5 or more.”"),
     _gd(point="★★ Which numbers round to 380? 375 to 384.", steps="1. Test each number. 2. Find its two tens. 3. Circle it if it is closer to 380.", tell="“375 goes to 380. 385 goes to 390.”",
         ell="Say: “___ rounds to ___.”", tier2="Draw a 370 to 390 line.", watch="Circling 385. Response: “385 is halfway between 380 and 390: next ten.”"),
     _gd(point="★★★ Annie used the tens digit: 562 → 560.", steps="1. 562 is between 560 and 570. 2. Ones digit 2: before halfway. 3. 560.", tell="“Check the ones, not the tens.”",

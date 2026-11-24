@@ -18,14 +18,14 @@ L = dict(
     ican="I can choose a quick way to multiply and solve a word problem.",
     ccss="4.OA.A.3",
     wrm="WRM Year 5 · Spring Block 1 · Step 6",
-    warm_domains=["Times", "Factors", "× 10 and 100", "Add"],
+    warm_domains=["Fractions", "Time", "Money", "Add"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 4 = {SBOX}</p>', a="48", slide="12 × 4 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
-             high=dict(q=f'Write the factor pairs of 18.{lines(1)}', a="1 × 18, 2 × 9, 3 × 6", slide="Write the factor pairs of 18.")),
-        dict(low=dict(q=f'<p class="big">35 × 10 = {SBOX}</p>', a="350", slide="35 × 10 = ___"),
-             high=dict(q=f'<p class="big">51 × 100 = {SBOX}</p>', a="5,100", slide="51 × 100 = ___")),
+        dict(low=dict(q=f'Circle the smaller fraction.{choices(["1/3", "1/10"])}', a="1/10", slide="Which is smaller: 1/3 or 1/10?"),
+             high=dict(q=f'<p class="big">4/6 = {SBOX}/3</p>', a="2 (2/3)", slide="4/6 = ___/3")),
+        dict(low=dict(q=f'Ali reads from 5:05 for 40 minutes. Ali stops at<p class="big">{SBOX}</p>', a="5:45", slide="Ali reads from 5:05 for 40 minutes. Ali stops at ___"),
+             high=dict(q=f'Ali reads from 5:50 to 6:25. How many minutes?<p class="big">{SBOX} minutes</p>', a="35", slide="Ali reads from 5:50 to 6:25. How many minutes? ___ minutes")),
+        dict(low=dict(q=f'Is 3 quarters more than 8 dimes?{choices(["Yes", "No"])}', a="No: 75¢ is less than 80¢", slide="Is 3 quarters more than 8 dimes?"),
+             high=dict(q=f'Is 7 dimes more than 13 nickels?{choices(["Yes", "No"])}', a="Yes: 70¢ is more than 65¢", slide="Is 7 dimes more than 13 nickels?")),
         dict(low=dict(q=f'<p class="big">456 + 237 = {SBOX}</p>', a="693", slide="456 + 237 = ___"),
              high=dict(q=f'<p class="big">1,470 + 299 = {SBOX}</p>', a="1,769", slide="1,470 + 299 = ___")),
     ],
@@ -89,13 +89,13 @@ L = dict(
              work=S("390 + □ = □"), a="26 × 16 = 390 + 26 = 416"),
         dict(stars=3, prompt="Tiny: “45 × 99 = 4,500 − 1 = 4,499.” Is Tiny right?",
              work=yes_no() + lines(2), a="No. × 99 is × 100 subtract 1 lot of 45: 4,500 − 45 = 4,455."),
-        dict(stars=3, prompt="Lorry: 123 km × 43 days. Train: 132 km × 34 days. Which goes further?",
+        dict(stars=3, prompt="Truck: 123 km × 43 days. Train: 132 km × 34 days. Which goes further?",
              work=S("123 × 43 = □", "132 × 34 = □") + f'<p class="frame" style="line-height:10mm">The {SBOX} goes {SBOX} km further.</p>',
-             a="Lorry 5,289 km, train 4,488 km. The lorry travels 801 km further."),
+             a="Truck 5,289 km, train 4,488 km. The truck travels 801 km further."),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 51 × 99 in a quick way.", svg=adjust_bar(51, 99),
-             work=S("51 × 100 = □", "□ − 51 = □"), a="5,100 − 51 = 5,049"),
+        dict(wide=True, prompt="Work out 51 × 99 in a quick way.",
+             work=S("51 × 100 = □", "51 × 99 = □ − □ = □"), a="5,100 − 51 = 5,049"),
         dict(wide=True, prompt="1,462 × 27 = 39,474. Use it to work out 1,462 × 28.",
              work=S("39,474 + □ = □"), a="39,474 + 1,462 = 40,936"),
     ],
@@ -109,9 +109,9 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> × 99 is × 100 subtract ONE LOT of the number, not 1. 37 × 99 = 3,700 − 37 = 3,663.</div>
 <h4>Key model</h4><p>Bar model for the word problem; area bar to adjust from a near fact (× 100 then subtract); factor pairs to split the multiplier (× 12 = × 3 × 4).</p>
 <h4>Avoid</h4><p>Insisting on long multiplication every time. “Efficient” is not “the only correct way”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, × 10 and 100, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, money, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 100: 100 × 35 = 3,500.</li><li>Factors of 12: 1, 2, 3, 4, 6, 12.</li><li>Choose × from a story (12 flights of 1,497 miles).</li></ul>
-<div class="dnm"><b>Gate:</b> if × 10 / × 100 is shaky, practise on a place value chart first. If factor pairs are shaky, list them systematically: 1 × 12, 2 × 6, 3 × 4.</div>""",
+<div class="dnm"><b>Gate:</b> if × 10 / × 100 is shaky, practice on a place value chart first. If factor pairs are shaky, list them systematically: 1 × 12, 2 × 6, 3 × 4.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = quick, fewer steps</li><li><b>factor pair</b> = two numbers that multiply to make a number</li><li><b>adjust</b> = change a little (× 100, then take away 1 lot)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the problem asking: which operation?”</li><li>“Is there a more efficient method than long multiplication?”</li><li>“× 99 means × 100 then subtract how much?”</li><li>“What do you need to do first? Then what?”</li></ul>
 <h4>Routine</h4><p>Read the problem, decide the operation, choose a method, say “I chose ___ because ___”, solve, check against an estimate.</p>""",
@@ -121,20 +121,20 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>× 101: takes away instead of adding.</b> “Is 101 more or less than 100?”</li><li><b>Stops after one part (12 × 85 only):</b> “You found one group. What about the 8 children?”</li></ul>
 <h4>If stuck</h4><p>Offer two methods: “Which is quicker, and why?” before they explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and place value chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tiny, lorry and train) until the adjust method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tiny, truck and train) until the adjust method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>51 × 99 = 5,100 − 51 = 5,049. Shows: adjusts from a near fact and subtracts the whole number.</li><li>1,462 × 28 = 39,474 + 1,462 = 40,936. Shows: adjusts from a known product.</li></ul>
-<h4>Show call</h4><p>Show 37 × 99: “Which is more efficient: long multiplication or × 100 then subtract? Prove it.”</p>""",
+<h4>Show call</h4><p>Show 64 × 99: “Which is more efficient: long multiplication or × 100 then subtract? Prove it.” (6,400 − 64 = 6,336.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The strategy I chose is ___ because ___. First I ___, then I ___.”</p><h4>Support</h4><p>Times table square, place value chart, mini-whiteboards.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have play coins and a clock ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="× 100 moves each digit 2 places.", say="“What is 35 × 100?”",
         ell="Read it aloud: “100 times 35”. Frame: “100 × 35 = 3,500.” Students echo.",
         tier2="Place value chart: slide the digits 2 places left.",
         watch="Writing 350 (only × 10) or 35,00. “× 100 moves 2 places. Fill the empty places with 0.”",
-        stuck="Gate: practise × 10 and × 100 on the chart first."),
+        stuck="Gate: practice × 10 and × 100 on the chart first."),
     _gd(point="List factors in pairs.", say="“1 × 12, 2 × ?, 3 × ?”",
         ell="Teach “factor” = a number that times to make 12. Frame: “1 and 12 are a factor pair.”",
         watch="Missing 1 and 12. “Start with 1 times what?”", tier2="Arrays of 12 counters."),
@@ -172,7 +172,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Factor pair: × 12 = × 3 × 4. 1,452.", say="“Which factor pair of 12 can we use?”",
         ell="Partner A says “121 × 3 = 363”, partner B says “363 × 4 = 1,452”.",
         tier2="Give the factor pairs of 12 on a card. × 4 as double, double.",
-        stuck="List the factor pairs of 12 first.", watch="Using × 3 then × 9."),
+        stuck="List the factor pairs of 12 first.", watch="Using × 3 then × 9 (3 + 9 = 12). “Multiply the factors: does 3 × 9 make 12?”"),
     _gd(point="Two products, then add: $1,340.", say="“You found one group. What about the 8 children?”",
         ell="Teach “raise” = collect money and “altogether” = all together. Frame: “First I ___, then I ___, then I added.”",
         tier2="One bar for each group of children.", watch="Stopping at 1,020. “Did you find the 8 children too?”"),
@@ -220,11 +220,11 @@ for p, g in zip(L["youdo"], [
         tier2="Draw the area bar for 45 × 99 and point to the strip.",
         watch="Agreeing with Tiny. “How wide is the strip we take away?”",
         reveals="Understands the adjust. Skip if overloaded."),
-    _gd(point="★★★ Two products, compare, then subtract: lorry, 801 km.",
-        steps="1. Lorry: 123 × 43 = 5,289. 2. Train: 132 × 34 = 4,488. 3. Bigger is the lorry. 4. 5,289 − 4,488 = 801 km.",
+    _gd(point="★★★ Two products, compare, then subtract: truck, 801 km.",
+        steps="1. Truck: 123 × 43 = 5,289. 2. Train: 132 × 34 = 4,488. 3. Bigger is the truck. 4. 5,289 − 4,488 = 801 km.",
         tell="“Find both distances first. Then find the difference.”",
-        ell="Teach “further” = a longer way. Frame: “The lorry goes 801 km further.”",
-        tier2="Do the lorry only, with a grid method frame.",
+        ell="Teach “further” = a longer way. Frame: “The truck goes 801 km further.”",
+        tier2="Do the truck only, with a grid method frame.",
         watch="Guessing from the digits (same digits, so the same). “Work out both.”",
         stuck="“First find each distance, then compare.”", reveals="Multi-step planning. Skip if overloaded."),
 ]): p["guide"] = g

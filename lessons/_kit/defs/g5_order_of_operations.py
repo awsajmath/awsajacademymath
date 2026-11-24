@@ -1,8 +1,8 @@
 """G5 · Order of operations.
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: WRM's priority pyramid,
-counter arrays, and expressions with colour-coded brackets and numbered step badges (1 = do this first).
-Powers are on the pyramid (as in WRM) but not practised: CCSS 5.OA.A.1 has no exponents. Money is in dollars."""
+counter arrays, and expressions with color-coded brackets and numbered step badges (1 = do this first).
+Powers are on the pyramid (as in WRM) but not practiced: CCSS 5.OA.A.1 has no exponents. Money is in dollars."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import expr, pyramid, counters, RED_C, BLUE_C, YEL_C, tokens
 from defs._g5_algebra import vstack, hstack
@@ -12,6 +12,11 @@ def ops_blank(s):
     """step badges left blank under every operation (students number the order)."""
     t = tokens(s)
     return [(i, None) for i, x in enumerate(t) if x in "+−×÷"]
+
+
+def _w(sv):
+    """mark a picture as write-in (students draw brackets or number steps on it)."""
+    return sv if "data-write" in sv[:80] else sv.replace("<svg ", '<svg data-write="1" ', 1)
 
 
 def Q(s, fs=40):
@@ -27,14 +32,14 @@ L = dict(
     ican="I can use the order of operations: brackets first, then × and ÷, then + and −.",
     ccss="5.OA.A.1",
     wrm="WRM Year 6 · Autumn Block 2 · Step 15",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Measurement", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is 10 more?<p class="big">4,995 → {BOX}</p>', a="5,005", slide="What is 10 more than 4,995?"),
              high=dict(q=f'Round to the nearest whole number.<p class="big">7.48 → {BOX}</p>', a="7", slide="Round 7.48 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">528 + 300 = {BOX}</p>', a="828", slide="528 + 300 = ___"),
+        dict(low=dict(q=f'<p class="big">5,280 + 1,340 = {BOX}</p>', a="6,620", slide="5,280 + 1,340 = ___"),
              high=dict(q=f'<p class="big">3,000 − 1,275 = {BOX}</p>', a="1,725", slide="3,000 − 1,275 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 9 = {BOX}</p>', a="54", slide="6 × 9 = ___"),
-             high=dict(q=f'<p class="big">84 ÷ 4 = {BOX}</p>', a="21", slide="84 ÷ 4 = ___")),
+        dict(low=dict(q=f'<p class="big">6 m = {BOX} cm</p>', a="600", slide="6 m = ___ cm"),
+             high=dict(q=f'<p class="big">2 km 80 m = {BOX} m</p>', a="2,080", slide="2 km 80 m = ___ m")),
         dict(low=dict(q=f'<p class="big">⅕ of 20 = {BOX}</p>', a="4", slide="⅕ of 20 = ___"),
              high=dict(q=f'<p class="big">⅔ of 18 = {BOX}</p>', a="12", slide="⅔ of 18 = ___")),
     ],
@@ -50,7 +55,7 @@ L = dict(
         stem="The ___ has greater priority, so I do it first.",
     ),
     ido=[
-        dict(prompt="Dexter has 6 bags of 5 apples. He adds 1 more apple to each bag. How many apples?",
+        dict(prompt="Dexter has 6 bags of 5 apples. Dexter adds 1 more apple to each bag. How many apples?",
              svg=hstack(counters(6, [(5, RED_C), (1, BLUE_C)], r=11, gap=27), expr("6 × (5 + 1)", steps=True), gap=24),
              work=f'<p class="frame">6 × (5 + 1) = {SBOX}</p>', a="36. (Not 6 × 5 + 1 = 31: that adds only 1 apple.)",
              notes="Show the counters: 6 rows, each 5 red and 1 blue. SAY: 'Each bag gets 1 more, so each bag has 5 + 1.' Write 6 × (5 + 1). 'Brackets first: 5 + 1 = 6. Then 6 × 6 = 36.' Contrast: 6 × 5 + 1 = 31 adds only ONE apple. 'The brackets change the answer.'"),
@@ -69,7 +74,7 @@ L = dict(
         dict(prompt="Number the steps. Then work it out.", svg=Q("20 − 12 ÷ 4"), work="", a="Step 1: 12 ÷ 4 = 3. Step 2: 20 − 3 = 17.",
              notes="ASK: '÷ or − first?' (÷ has greater priority). 12 ÷ 4 = 3, then 20 − 3 = 17. Watch for 20 − 12 = 8, 8 ÷ 4 = 2."),
         dict(prompt="Tiny says 10 + 6 × 2 = 32. Is Tiny correct? Add brackets to make 32.",
-             svg=expr("10 + 6 × 2", steps=True),
+             svg=_w(expr("10 + 6 × 2", step_nums=ops_blank("10 + 6 × 2"))),
              work=f'{choices(["Yes", "No"])}<p class="frame">10 + 6 × 2 = {SBOX}</p><p class="frame">Brackets: 10 + 6 × 2 = 32</p>',
              a="No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
              notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Tiny worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
@@ -85,18 +90,18 @@ L = dict(
              work=f'{choices(["A: 4 × 1 + 2", "B: 4 × (1 + 2)"])}<p class="frame">= {SBOX}</p>', a="B: 4 × (1 + 2) = 12"),
         dict(stars=2, prompt="Number the steps. Then work it out.", svg=Q("24 ÷ 4 + 2 × 3", fs=36), work="", a="24 ÷ 4 = 6, 2 × 3 = 6, 6 + 6 = 12"),
         dict(stars=2, prompt="Draw brackets to make each one correct.",
-             svg=vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18),
+             svg=_w(vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
              work="", a="(100 − 100) ÷ 10 = 0 · (3 + 2) × 4 = 20"),
-        dict(stars=3, prompt="Annie has 35 stickers. She gives 3 friends 7 stickers each. Write one calculation. How many are left?",
+        dict(stars=3, prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many are left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Annie has {SBOX} left.</p>',
              a="35 − 3 × 7 = 35 − 21 = 14"),
-        dict(stars=3, prompt="Dora has $100. She is given $25 more. She buys 7 books for $5 each. Write one calculation. How much is left?",
+        dict(stars=3, prompt="Dora has $100. Dora is given $25 more. Then Dora buys 7 books for $5 each. Write one calculation. How much is left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Dora has ${SBOX} left.</p>',
              a="100 + 25 − 7 × 5 = 125 − 35 = $90"),
     ],
     exit=[
         dict(wide=True, prompt="Work it out: 25 + 9 × 13", svg=Q("25 + 9 × 13"), work="", a="9 × 13 = 117, 25 + 117 = 142"),
-        dict(wide=True, prompt="Draw brackets to make it correct: 5 + 5 × 5 = 50", svg=expr("5 + 5 × 5 = 50", fs=40), work="", a="(5 + 5) × 5 = 50"),
+        dict(wide=True, prompt="Draw brackets to make it correct: 5 + 5 × 5 = 50", svg=_w(expr("5 + 5 × 5 = 50", fs=40)), work="", a="(5 + 5) × 5 = 50"),
     ],
 )
 
@@ -107,8 +112,8 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A calculation with more than one operation is not always done left to right: brackets first, then × and ÷, then + and −. “Which operation has greater priority? Do that part first.”</p>
 <div class="dnm"><b>Do not miss:</b> operations have a priority order, and brackets change what you do first. × and ÷ share a level; + and − share a level: on one level, work left to right.</div>
 <h4>Key model</h4><p>WRM's priority pyramid (brackets, powers, × ÷, + −) with counter arrays. Orange step badges under the signs show the order: 1 first.</p>
-<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practised (not in CCSS 5.OA.A.1).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the TA pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = a way to work something out (+ − × ÷)</li><li><b>priority</b> = do it first</li><li><b>brackets</b> = do this part first</li></ul>
@@ -122,7 +127,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write 1, 2 (3) in the orange circles before calculating.</p>
 <h4>Skip if overloaded</h4><p>Protect: × ÷ before + −, and brackets first, proven with counters. Reduce or skip: the ★★★ word problems until the core order is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>25 + 9 × 13 = 142 (× first). Shows: applies × before +.</li><li>(5 + 5) × 5 = 50. Shows: uses brackets to control the order.</li></ul>
-<h4>Show call</h4><p>Tiny: 10 + 6 × 2 = 32. “Do you agree? How do you make it correct?” (Add brackets: (10 + 6) × 2 = 32; without them = 22.)</p>""",
+<h4>Show call</h4><p>Tiny: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ has greater priority, so I do it first.” · “Brackets come first, so I do ___.”</p><h4>Support</h4><p>Keep a printed priority pyramid on every table. Brackets are always blue.</p>""",
 }
@@ -147,7 +152,7 @@ L["learn_guide"] = _gd(point="Operations have a priority order: brackets, then �
                        student="“The ___ has greater priority, so I do it first.” Rehearse: choral, partner, on your own.",
                        tier2="Keep the pyramid visible beside every calculation. Contrast, don't just tell: 6 × 5 + 1 = 31 beside 6 × (5 + 1) = 36.")
 for p, g in zip(L["ido"], [
-    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did he add?”", student="“Brackets come first, so I do 5 + 1.”",
+    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did Dexter add?”", student="“Brackets come first, so I do 5 + 1.”",
         ell="Pre-teach “each bag”. Point to every row as you say “each”.",
         tier2="Count the blue counters: one in every row.",
         watch="Writing 6 × 5 + 1 = 31. Say: “That adds 1 apple. How many blue counters are there?”",
@@ -207,7 +212,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Number ÷ and × first (same level, left to right): 24 ÷ 4 = 6, then 2 × 3 = 6. 2. Then + last: 6 + 6 = 12.",
         tell="“There are two top-level operations. Do both before the +.”",
         ell="Frame: “The ÷ and × have greater priority, so I do them first.”",
-        tier2="Ring 24 ÷ 4 and 2 × 3 in two colours. Write each answer under it.",
+        tier2="Ring 24 ÷ 4 and 2 × 3 in two colors. Write each answer under it.",
         watch="Working left to right: 24 ÷ 4 = 6, 6 + 2 = 8, 8 × 3 = 24."),
     _gd(point="★★ Insert brackets to make the calculation correct.",
         steps="1. Work it out with no brackets. 2. Try brackets round two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",

@@ -1,8 +1,8 @@
-"""Shared drawings for the G5 coordinate and pattern lessons (W13): first-quadrant grids with labelled axes,
+"""Shared drawings for the G5 coordinate and pattern lessons (W13): first-quadrant grids with labeled axes,
 points to read or plot, across-then-up traces, ordered-pair write boxes, and two-row sequence tables with rule labels.
 Not a lesson (the leading underscore stops auto-loading).
 
-Colours: x (across) is blue, y (up) is red, on every grid, table and slide. Pattern A gives x; pattern B gives y.
+Colors: x (across) is blue, y (up) is red, on every grid, table and slide. Pattern A gives x; pattern B gives y.
 Every drawing with a blank to fill gets data-write="1" so the sheet gives it more room."""
 import re
 from svg import _svg
@@ -57,8 +57,8 @@ def vstack(*svgs, gap=16, center=True):
 def grid(xmax=10, ymax=10, xstep=1, ystep=1, cell=30, pts=(), lines=(), trace=None, hline=None, vline=None,
          write=False, fs=None, xcol=XC, ycol=YC, label_every=1, dot=7):
     """A first-quadrant grid. One square = xstep across and ystep up (use ystep=2 for a 0-24 axis).
-    pts: (x, y) or (x, y, label) or (x, y, label, colour); a label may be '' for no label.
-    lines: (list of (x, y), closed, colour) polylines joining points.
+    pts: (x, y) or (x, y, label) or (x, y, label, color); a label may be '' for no label.
+    lines: (list of (x, y), closed, color) polylines joining points.
     trace: (x, y) draws the across arrow (orange) then the up arrow (green) from the origin.
     hline / vline: a highlighted line y = hline or x = vline.
     write=True marks the grid as a picture students plot on (data-write)."""
@@ -118,7 +118,7 @@ def grid(xmax=10, ymax=10, xstep=1, ystep=1, cell=30, pts=(), lines=(), trace=No
 
 
 def sketch(pts, corners=(), lines=(), w=330, h=250, fs=19, xmax=None, ymax=None):
-    """Axes with no grid and no numbers (WRM's 'not to scale' sketch). pts: (x, y, text, colour, blank)
+    """Axes with no grid and no numbers (WRM's 'not to scale' sketch). pts: (x, y, text, color, blank)
     where text is the coordinate label; blank=True draws '( □ , □ )' instead."""
     xmax = xmax or max(p[0] for p in pts) * 1.3
     ymax = ymax or max(p[1] for p in pts) * 1.3
@@ -151,7 +151,7 @@ def sketch(pts, corners=(), lines=(), w=330, h=250, fs=19, xmax=None, ymax=None)
 
 # ------------------------------------------------------------------ ordered pairs to write
 def pair(label="", x=None, y=None, fs=28, bw=44):
-    """'A ( □ , □ )' as one svg row. None = a box to write in; a value is written in its colour."""
+    """'A ( □ , □ )' as one svg row. None = a box to write in; a value is written in its color."""
     lw = fs * 0.9 * len(label) + (12 if label else 0)
     b = _t(2, fs + 8, label, fs, INK, "700", "start") if label else ""
     x0 = lw
@@ -291,7 +291,7 @@ def big(s, mm=56):
 
 
 def axis_line(n=6, dot=None, vertical=False, unit=40, fs=20, col=None):
-    """a single labelled axis 0..n (across, or up when vertical) with an optional dot."""
+    """a single labeled axis 0..n (across, or up when vertical) with an optional dot."""
     col = col or (YC if vertical else XC)
     b = ""
     if not vertical:

@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 2 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: big part-whole (cherry) models with counters,
 animals or numbers, turned in all 4 directions. Still no + or = sentence (that is Step 3)."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_w11 import crow
 from defs._k_w10 import pwm, many, pps, pps1, wps, there_are, tower, RED, YEL, BLU, PNK
@@ -11,7 +12,7 @@ C = lambda n, col=RED: ("c", n, col)
 
 
 def three(*models, gap=26):
-    """2 or 3 small models: 2 side by side, a third one centred underneath."""
+    """2 or 3 small models: 2 side by side, a third one centered underneath."""
     row = svg.side_by_side(*models[:2], gap=gap)
     if len(models) > 2:
         import re
@@ -33,16 +34,16 @@ L = dict(
     ican="I can show the parts and the whole in a part-whole model.",
     ccss="K.OA.A.3",
     wrm="WRM Year 1 · Autumn Block 2 · Step 2",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(3, r=12, gap=32)}</div>', a="3", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">5, 6, 7, {SBOX}</p>', a="8", slide="5, 6, 7, ___"),
              high=dict(q=f'Count back.<p class="big">10, 9, 8, {SBOX}</p>', a="7", slide="10, 9, 8, ___")),
-        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([4, 9])}', a="9", slide="Which is bigger: 4 or 9?"),
-             high=dict(q=f'<b>1 more</b> than 9 is<p class="big">{SBOX}</p>', a="10", slide="1 more than 9 is ___")),
-        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
-             high=dict(q=f'How many corners?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many corners does a triangle have?")),
+        dict(low=dict(q=f'Circle the number <b>five</b>.{choices([3, 5, 8])}', a="5", slide="Which number is five: 3, 5 or 8?"),
+             high=dict(q=f'Circle the number <b>twelve</b>.{choices([20, 12, 2])}', a="12", slide="Which number is twelve: 20, 12 or 2?")),
+        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "tri", "circle")}</div>', a="the triangle (2nd shape)", slide="Circle the triangle."),
+             high=dict(q=f'Circle the <b>2</b> squares.<div class="vis">{wshapes("square_s", "rect", "square")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 squares.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(200, 100)}</div>', a="the bottom line", slide="Circle the shorter line."),
+             high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(200, 120, 160)}</div>', a="the top line", slide="Circle the longest line.")),
     ],
     prereq=[
         dict(q=f'How many counters?<div class="vis">{crow(6)}</div><p class="big">{SBOX}</p>', a="6", slide="How many counters are there?"),
@@ -64,34 +65,34 @@ L = dict(
              notes="DO: Put 7 cubes in the whole. 'Show me 1 is a part and 6 is a part.' Move them. 'Have you still got 7?' Repeat for 5 and 2, then 3 and 4. SAY: 'The parts change. The whole stays 7.'"),
     ],
     wedo=[
-        dict(prompt="Complete the model and the sentences.", svg=pwm(None, C(3), C(1)),
-             work=pps(), a="3 is a part. 1 is a part. The whole is 4.",
-             notes="ASK: 'Which circles are the parts? How many in each? How many altogether?' Students draw 4 counters in the whole, then say the stem."),
-        dict(prompt="Tiny says the whole is always on top. Where is the whole?", svg=pwm(C(5), C(3), C(2), orient="left", hl=True, write=False),
-             work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No, Tiny is wrong. The whole is on the left: 5. 3 is a part. 2 is a part.",
+        dict(prompt="Complete the model and the sentences.", svg=pwm(None, C(2), C(4)),
+             work=pps(), a="2 is a part. 4 is a part. The whole is 6.",
+             notes="ASK: 'Which circles are the parts? How many in each? How many altogether?' Students draw 6 counters in the whole, then say the stem."),
+        dict(prompt="Tiny says the whole is always on top. Where is the whole?", svg=pwm(C(5), C(4), C(1), orient="left", hl=True, write=False),
+             work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No, Tiny is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.",
              notes="ASK: 'Which circle holds all of them? That is the whole.' Point along the lines: both parts join to it. 'The whole can be on the side.'"),
-        dict(prompt="Where is the whole now?", svg=pwm(8, 5, 3, orient="up", hl=True, write=False),
-             work=pps(), a="5 is a part. 3 is a part. The whole is 8.",
-             notes="Turn a real model upside down. ASK: 'Where do the 2 lines join? That is the whole.' Partners say: '5 is a part. 3 is a part. The whole is 8.'"),
+        dict(prompt="Where is the whole now?", svg=pwm(8, 7, 1, orient="up", hl=True, write=False),
+             work=pps(), a="7 is a part. 1 is a part. The whole is 8.",
+             notes="Turn a real model upside down. ASK: 'Where do the 2 lines join? That is the whole.' Partners say: '7 is a part. 1 is a part. The whole is 8.'"),
         dict(prompt="The whole is 4. Find 3 ways.", svg=three(pwm(4, 3, None, r=40), pwm(4, 2, None, r=40), pwm(4, 4, None, r=40)),
              work='<p class="frame">Write the missing parts.</p>', a="1, 2, 0 (4 and 0: zero is a part)",
              notes="Use 4 real counters. ASK: '3 is a part. How many in the other part?' Last one: '4 is a part. What is left?' (none, 0). SAY: 'Zero can be a part.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="There are 4 bugs altogether.", svg=pwm(None, many("bee", 3), many("ant", 1), r=58, write=False),
-             work=there_are("There are {B} bees and {B} ant.") + f'<p class="frame">The whole is {BOX}.</p>', a="3 bees and 1 ant. The whole is 4."),
+        dict(stars=1, prompt="There are 6 bugs altogether.", svg=pwm(None, many("bee", 5), many("ant", 1), r=58, write=False),
+             work=there_are("There are {B} bees and {B} ant.") + f'<p class="frame">The whole is {BOX}.</p>', a="5 bees and 1 ant. The whole is 6."),
         dict(stars=1, prompt="Draw counters in the whole.", svg=pwm(None, C(1), C(2)),
              work=pps(), a="1 is a part. 2 is a part. The whole is 3."),
-        dict(stars=1, prompt="Draw counters in the whole.", svg=pwm(None, C(2), C(2)),
-             work=pps(), a="2 is a part. 2 is a part. The whole is 4."),
-        dict(stars=2, prompt="The whole is on the side. Complete it.", svg=pwm(None, C(2), C(3), orient="left"),
-             work=wps(), a="5 is the whole. 2 is a part. 3 is a part."),
-        dict(stars=2, prompt="The whole is at the bottom. Complete it.", svg=pwm(None, 4, 2, orient="up", write=False),
-             work=pps(), a="4 is a part. 2 is a part. The whole is 6."),
-        dict(stars=2, prompt="Complete the model and the sentences.", svg=pwm(None, 4, 3, write=False),
-             work=pps(), a="4 is a part. 3 is a part. The whole is 7."),
-        dict(stars=3, prompt="The whole is 6. Complete it in 3 different ways.", svg=three(pwm(6, None, None, r=40), pwm(6, None, None, r=40), pwm(6, None, None, r=40, orient="left")),
-             work=f'<p class="frame">The whole is always 6.</p>', a="Any 3 different, e.g. 1 and 5, 2 and 4, 3 and 3 (6 and 0 is fine too)."),
+        dict(stars=1, prompt="Draw counters in the whole.", svg=pwm(None, C(3), C(3)),
+             work=pps(), a="3 is a part. 3 is a part. The whole is 6."),
+        dict(stars=2, prompt="The whole is on the side. Complete it.", svg=pwm(None, C(2), C(6), orient="left"),
+             work=wps(), a="8 is the whole. 2 is a part. 6 is a part."),
+        dict(stars=2, prompt="The whole is at the bottom. Complete it.", svg=pwm(None, 5, 4, orient="up", write=False),
+             work=pps(), a="5 is a part. 4 is a part. The whole is 9."),
+        dict(stars=2, prompt="Complete the model and the sentences.", svg=pwm(None, 4, 4, write=False),
+             work=pps(), a="4 is a part. 4 is a part. The whole is 8."),
+        dict(stars=3, prompt="The whole is 5. Complete it in 3 different ways.", svg=three(pwm(5, None, None, r=40), pwm(5, None, None, r=40), pwm(5, None, None, r=40, orient="left")),
+             work=f'<p class="frame">The whole is always 5.</p>', a="Any 3 different, e.g. 1 and 4, 2 and 3, 5 and 0."),
         dict(stars=3, prompt="Tiny says: 7 is a part. 2 is a part. The whole is 5. Is Tiny right?", svg=pwm(5, 7, 2, write=False),
              work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No. A part cannot be bigger than the whole. The whole is 9."),
     ],
@@ -111,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the whole is the circle both parts join to, wherever it is. A part is never bigger than the whole.</div>
 <h4>Key model</h4><p>Part-whole (cherry) model with real counters or objects placed in the circles.</p>
 <h4>Avoid</h4><p>Any + or = sentence (Step 3). Do not always draw the whole on top.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10.</li><li>Count one part of a group.</li><li>Parts and whole (Step 1): 4 and 3, the whole is 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if “part” and “whole” are not secure, stay on Step 1. Run the TA pre-teach: place 2 number pieces on top of the whole to make 9.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>part-whole model</b> = a picture of the parts and the whole</li></ul>
@@ -125,11 +126,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a laminated part-whole model and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name whole and parts, complete one model, say the stem. Leave the turned models and the “3 ways” / Tiny problems until one model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 5: the whole is 8. Shows: reads the model, says the stem.</li><li>The whole is 6: 2 different models (1 and 5, 4 and 2, 6 and 0...). Shows: finds more than one split.</li></ul>
-<h4>Show call</h4><p>Show the model with the whole at the bottom (5 and 3 on top, 8 below): “Where is the whole? How do you know?”</p>""",
+<h4>Show call</h4><p>Show a model with the whole at the bottom (6 and 3 on top, 9 below): “Where is the whole? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ is the whole.”</p><h4>Support</h4><p>Counters on the tables. Students can put real counters in the printed circles before they draw or write.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count a group one by one.", say="“Touch and count.”", ell="Frame: “There are ___ counters.” Choral, then partner.",
         tier2="Give 6 real counters to slide as they count.", watch="Counting a counter twice. Response: “Touch each one once.”"),
@@ -153,40 +154,40 @@ for p, g in zip(L["ido"], [
         watch="Thinking only one split is right. Response: “Show me a different way. Is it still 7?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Draw the whole from the parts.", say="“How many altogether?”", ell="Frame: “3 is a part. 1 is a part. The whole is 4.”",
-        tier2="Put 3 and 1 real counters in the parts, then slide them all up into the whole.", watch="Drawing 3 in the whole. Response: “The whole holds both parts. Count them all.”"),
+    _gd(point="Draw the whole from the parts.", say="“How many altogether?”", ell="Frame: “2 is a part. 4 is a part. The whole is 6.”",
+        tier2="Put 2 and 4 real counters in the parts, then slide them all up into the whole.", watch="Drawing 4 in the whole. Response: “The whole holds both parts. Count them all.”"),
     _gd(point="The whole is not always on top.", say="“Which circle holds all of them?”", student="“Tiny is wrong. The whole is 5.”",
         ell="Teach “on top” and “on the side” with gestures. Thumbs down for Tiny.", tier2="Forced choice: point to 2 circles: “Is this the whole or a part?”",
         watch="Saying the top circle is the whole. Response: “Where do the lines join? That is the whole.”"),
-    _gd(point="The whole can be at the bottom.", say="“Where do the 2 lines join?”", student="“5 is a part. 3 is a part. The whole is 8.”",
+    _gd(point="The whole can be at the bottom.", say="“Where do the 2 lines join?”", student="“7 is a part. 1 is a part. The whole is 8.”",
         ell="Teach “bottom” by pointing. Frame: “The whole is at the bottom.”", tier2="Turn a real laminated model upside down while they watch.",
-        watch="Calling 5 the whole because it is on top. Response: “Is 5 all of them? Count 5 and 3.”"),
+        watch="Calling 7 the whole because it is on top. Response: “Is 7 all of them? Count 7 and 1.”"),
     _gd(point="Find the missing part; zero can be a part.", say="“3 is a part. How many in the other part?”", student="“4 is a part. 0 is a part. The whole is 4.”",
         ell="Show an empty hand for “zero”. Frame: “3 and ___ make 4.”", tier2="Use 4 real counters: put 3 in a part, move the rest.",
         watch="Writing 4 in the last part. Response: “4 are used. How many are left? 0.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Read the parts from pictures; find the whole.", steps="1. Count the bees: 3. 2. Count the ants: 1. 3. Count all the bugs: 4. 4. Write 4 in the whole.",
-        tell="“Bees are one part. The ant is the other part. All the bugs are the whole.”", ell="Point and name: bee, ant, bugs. Frame: “There are 3 bees and 1 ant.”",
-        tier2="Tick each bug as you count it.", watch="Writing 3 in the whole. Response: “Count the ant too.”"),
+    _gd(point="Read the parts from pictures; find the whole.", steps="1. Count the bees: 5. 2. Count the ants: 1. 3. Count all the bugs: 6. 4. Write 6 in the whole.",
+        tell="“Bees are one part. The ant is the other part. All the bugs are the whole.”", ell="Point and name: bee, ant, bugs. Frame: “There are 5 bees and 1 ant.”",
+        tier2="Tick each bug as you count it.", watch="Writing 5 in the whole. Response: “Count the ant too.”"),
     _gd(point="Draw counters in the whole.", steps="1. Count each part. 2. Draw the same counters in the whole. 3. Count the whole: 3. 4. Write the stem.",
         tell="“Draw every counter from both parts in the whole.”", ell="Frame: “1 is a part. 2 is a part. The whole is 3.”",
         tier2="Put real counters on the parts, then slide them up.", watch="Drawing only 2. Response: “Look at both parts.”"),
-    _gd(point="Draw counters in the whole.", steps="1. Count each part: 2 and 2. 2. Draw 4 in the whole. 3. Write the stem.",
-        tell="“Both parts are 2. Draw them all in the whole.”", ell="Partners say the stem before they write.",
-        tier2="Use real counters on the printed model.", watch="Writing 2 as the whole (same parts). Response: “2 and 2. Count them all: 4.”"),
-    _gd(point="★★ The whole on the side.", steps="1. Find the circle the lines join: the whole. 2. Count each part: 2 and 3. 3. Draw 5 in the whole. 4. Write the stem.",
-        tell="“The whole is the circle the 2 lines join. It is on the side.”", ell="Frame: “5 is the whole.” Point to the side circle.",
+    _gd(point="Draw counters in the whole.", steps="1. Count each part: 3 and 3. 2. Draw 6 in the whole. 3. Write the stem.",
+        tell="“Both parts are 3. Draw them all in the whole.”", ell="Partners say the stem before they write.",
+        tier2="Use real counters on the printed model.", watch="Writing 3 as the whole (same parts). Response: “3 and 3. Count them all: 6.”"),
+    _gd(point="★★ The whole on the side.", steps="1. Find the circle the lines join: the whole. 2. Count each part: 2 and 6. 3. Draw 8 in the whole. 4. Write the stem.",
+        tell="“The whole is the circle the 2 lines join. It is on the side.”", ell="Frame: “8 is the whole.” Point to the side circle.",
         tier2="Turn the sheet so the whole is on top, then turn it back.", watch="Drawing in a part circle. Response: “Where do the lines join?”"),
-    _gd(point="★★ The whole at the bottom, with numbers.", steps="1. Find where the lines join: the bottom circle. 2. The parts are 4 and 2. 3. Count on: 5, 6. 4. Write 6 in the whole.",
-        tell="“The whole is at the bottom this time.”", ell="Frame: “4 is a part. 2 is a part. The whole is 6.”",
-        tier2="Show 4 and 2 with real counters, then join them.", watch="Writing 4 or 2 at the bottom. Response: “The whole is all of them: 4 and 2.”"),
-    _gd(point="★★ Parts as numbers: find the whole.", steps="1. The parts are 4 and 3. 2. Count on from 4: 5, 6, 7. 3. Write 7 in the whole. 4. Write the stem.",
-        tell="“Start at the bigger part and count on.”", ell="Frame: “The whole is ___.” Say it to a partner.",
-        tier2="Draw 4 and 3 dots, then count them all.", watch="Writing 43 or 1. Response: “Join the parts. How many altogether?”"),
-    _gd(point="★★★ One whole, 3 different splits.", steps="1. Take 6 counters. 2. Split them into 2 parts. 3. Write the parts. 4. Make a new split for the next model.",
-        tell="“Each model must be different. Count: is it still 6?”", ell="Frame: “___ is a part. ___ is a part. The whole is 6.”",
-        tier2="Move 6 real counters between the 2 part circles.", watch="Parts that do not make 6 (like 3 and 4). Response: “Count both parts. Is it 6?”",
+    _gd(point="★★ The whole at the bottom, with numbers.", steps="1. Find where the lines join: the bottom circle. 2. The parts are 5 and 4. 3. Count on from 5: 6, 7, 8, 9. 4. Write 9 in the whole.",
+        tell="“The whole is at the bottom this time.”", ell="Frame: “5 is a part. 4 is a part. The whole is 9.”",
+        tier2="Show 5 and 4 with real counters, then join them.", watch="Writing 5 or 4 at the bottom. Response: “The whole is all of them: 5 and 4.”"),
+    _gd(point="★★ Parts as numbers: find the whole.", steps="1. The parts are 4 and 4. 2. Count on from 4: 5, 6, 7, 8. 3. Write 8 in the whole. 4. Write the stem.",
+        tell="“Start at one part and count on.”", ell="Frame: “The whole is ___.” Say it to a partner.",
+        tier2="Draw 4 and 4 dots, then count them all.", watch="Writing 44 or 0. Response: “Join the parts. How many altogether?”"),
+    _gd(point="★★★ One whole, 3 different splits.", steps="1. Take 5 counters. 2. Split them into 2 parts. 3. Write the parts. 4. Make a new split for the next model.",
+        tell="“Each model must be different. Count: is it still 5?”", ell="Frame: “___ is a part. ___ is a part. The whole is 5.”",
+        tier2="Move 5 real counters between the 2 part circles.", watch="Parts that do not make 5 (like 3 and 3). Response: “Count both parts. Is it 5?”",
         reveals="Sees many splits of one whole. Skip if overloaded."),
     _gd(point="★★★ A part is never bigger than the whole.", steps="1. Look at the parts: 7 and 2. 2. Is 7 bigger than 5? Yes. 3. Tiny is wrong. 4. Count 7 and 2: the whole is 9.",
         tell="“The whole is all of it. A part cannot be bigger.”", ell="Thumbs down for wrong. Frame: “Tiny is wrong. The whole is ___.”",

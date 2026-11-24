@@ -5,12 +5,14 @@ one bar per whole with the parts taken away crossed out, pies, a fraction number
 stacked-fraction equations with write-in boxes."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_fractions import cbar, pwf, fnl, eqm, col, row, says, pies, M, COLS
 
 E = lambda *items, fs=34: eqm(list(items), fs=fs)
 pic = lambda *s: col(*s, gap=14)
 MINUS = "−"
 BL = [COLS[1]]
+WR = lambda s: s.replace("<svg ", '<svg data-write="1" ', 1)   # students cross out on it
 
 
 def wb(d, wholes, take, h=40, w=330):
@@ -30,17 +32,6 @@ L = dict(
     ican="I can subtract a fraction from a whole number.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 14",
-    warm_domains=["Fractions", "Subtract", "Times", "Time"],
-    warm=[
-        dict(low=dict(q=f'{E((4, 6), MINUS, (1, 6), "=", (None, 6), fs=26)}', a="3/6", slide="4/6 − 1/6 = ___"),
-             high=dict(q=f'{E((9, 10), MINUS, (4, 10), "=", (None, 10), fs=26)}', a="5/10", slide="9/10 − 4/10 = ___")),
-        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
-             high=dict(q=f'<p class="big">100 − 35 = {SBOX}</p>', a="65", slide="100 − 35 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 6 = {SBOX}</p>', a="12", slide="2 × 6 = ___"),
-             high=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'Half an hour.<p class="big">{SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
-    ],
     prereq=[
         dict(q=f'1 whole = how many fifths? {E("1", "=", (None, 5), fs=30)}', a="5/5", slide="1 whole = ___ fifths"),
         dict(q=f'{E((8, 8), MINUS, (2, 8), "=", (None, 8), fs=28)}', a="6/8", slide="8/8 − 2/8 = ___"),
@@ -48,15 +39,15 @@ L = dict(
     ],
     intro=dict(
         vocab=[("whole", "one complete amount"), ("improper fraction", "numerator bigger than denominator"), ("remaining", "what is left")],
-        svg=pic(wb(8, 2, 5), E("2", MINUS, (5, 8), "=", M(1, 3, 8))),
+        svg=pic(wb(8, 2, 7), E("2", MINUS, (7, 8), "=", M(1, 1, 8))),
         rule="Change each whole into parts (1 = 8/8). Then cross out the fraction.",
         stem="There are ___ eighths in 1 whole, so there are ___ eighths in ___ wholes.",
     ),
     ido=[
         dict(prompt="Work out 1 − 3/10.", svg=pic(wb(10, 1, 3), E("1", MINUS, (3, 10), "=", (None, 10))), work=in_whole(10, "tenths"), a="1 = 10/10. 10/10 − 3/10 = 7/10",
              notes="SAY: '1 whole is 10 tenths. 1 = 10/10.' Cross out 3 tenths. Count what is left: 7 tenths. SAY: 'First there was 1. Then 3/10 was subtracted. Now there is 7/10 remaining.'"),
-        dict(prompt="Work out 2 − 5/8. Draw one bar for each whole.", svg=pic(wb(8, 2, 5), E("2", MINUS, (5, 8), "=", M(None, None, 8))), work=in_whole(8, "eighths", 2), a="2 = 16/8. 2 − 5/8 = 1 3/8",
-             notes="SAY: 'There are 8 eighths in 1 whole, so 16 eighths in 2 wholes.' Cross out 5 eighths on the second bar. ASK: 'How many whole bars are left?' (1). 'And eighths?' (3). Write 1 3/8."),
+        dict(prompt="Work out 2 − 3/5. Draw one bar for each whole.", svg=pic(wb(5, 2, 3), E("2", MINUS, (3, 5), "=", M(None, None, 5))), work=in_whole(5, "fifths", 2), a="2 = 10/5. 2 − 3/5 = 1 2/5",
+             notes="SAY: 'There are 5 fifths in 1 whole, so 10 fifths in 2 wholes.' Cross out 3 fifths on the second bar. ASK: 'How many whole bars are left?' (1). 'And fifths?' (2). Write 1 2/5."),
         dict(prompt="Work out 2 − 10/8. 10/8 is more than 1 whole!", svg=pic(wb(8, 2, 10), E("2", MINUS, (10, 8), "=", (None, 8))), work="", a="6/8",
              notes="THINK ALOUD: '10/8 is more than 1 whole. Cross out one whole bar (8/8), then 2 more eighths.' Count what is left: 6 eighths. SAY: '2 − 10/8 = 6/8.'"),
     ],
@@ -65,9 +56,9 @@ L = dict(
              notes="Partners: A says '1 = 8/8', B crosses out 5 and counts: 3/8."),
         dict(prompt="Work out 3 − 5/3.", svg=pic(wb(3, 3, 5, h=36), E("3", MINUS, (5, 3), "=", (None, 3), "=", M(None, None, 3), fs=30)), work="", a="4/3 = 1 1/3",
              notes="ASK: 'Is 5/3 more than 1 whole?' (Yes.) Cross out one whole bar and 2 more thirds. Count: 1 whole and 1 third left. Write 4/3 = 1 1/3."),
-        dict(prompt="Alex says 4 − 3/4 = 1/4. Is Alex correct?", svg=says("Alex", ["4", MINUS, (3, 4), "=", (1, 4)], w=300, fs=30),
-             work=yes_no() + f'<p class="frame">4 − 3/4 = {BOX}</p>', a="No. 4 = 16/4, so 4 − 3/4 = 13/4 = 3 1/4. Alex used 4 quarters, not 4 wholes.",
-             notes="ASK: 'Is the 4 four quarters or four wholes?' Draw 4 bars. SAY: '4 is 4 wholes = 16 quarters. Cross out 3 quarters: 3 1/4.'"),
+        dict(prompt="Huan says 3 − 2/5 = 1/5. Is Huan correct?", svg=says("Huan", ["3", MINUS, (2, 5), "=", (1, 5)], w=300, fs=30),
+             work=yes_no() + f'<p class="frame">3 − 2/5 = {BOX}</p>', a="No. 3 = 15/5, so 3 − 2/5 = 13/5 = 2 3/5. Huan used 3 fifths, not 3 wholes.",
+             notes="ASK: 'Is the 3 three fifths or three wholes?' Draw 3 bars. SAY: '3 is 3 wholes = 15 fifths. Cross out 2 fifths: 2 3/5.'"),
         dict(wide=True, prompt="2 − ? = 1 5/8. Count back from 2 to find the missing fraction.", svg=row(fnl(8, 1, lo=1, start=8, jump=-3, w=440, fs=24, marks={5: M(1, 5, 8)}), E("2", MINUS, (None, None), "=", M(1, 5, 8)), gap=30),
              work="", a="3/8",
              notes="SAY: 'Start at 2. Count back in eighths until you reach 1 5/8: 1 7/8, 1 6/8, 1 5/8. That is 3 jumps: 3/8.'"),
@@ -78,10 +69,10 @@ L = dict(
         dict(stars=1, prompt="Work out 2 − 5/7.", svg=pic(wb(7, 2, 5), E("2", MINUS, (5, 7), "=", M(None, None, None))), work="", a="1 2/7"),
         dict(stars=2, prompt="Work out 4 − 5/7.", svg=E("4", MINUS, (5, 7), "=", M(None, None, 7)), work=f'<p class="frame">4 = {SBOX}/7</p>', a="4 = 28/7. 4 − 5/7 = 3 2/7"),
         dict(stars=2, prompt="Work out 3 − 8/5.", svg=pic(wb(5, 3, 8, h=34), E("3", MINUS, (8, 5), "=", M(None, None, 5), fs=30)), work="", a="1 2/5 (7/5)"),
-        dict(stars=2, prompt="Aisha has 4 pies. She gives 5/8 of a pie to Mo. How much pie does Aisha have left?", svg=pies(8, 32, r=34, gap=12),
+        dict(stars=2, prompt="Aisha has 4 pies. Aisha gives 5/8 of a pie to Mo. How much pie does Aisha have left?", svg=WR(pies(8, 32, r=34, gap=12)),
              work=f'<p class="frame">{SBOX} whole pies and {SBOX}/8 of a pie</p>', a="3 whole pies and 3/8 (3 3/8)"),
-        dict(stars=3, prompt="Teddy has 4 litres of juice. He pours 3/4 of a litre into each of 3 jugs. How much juice is left?",
-             svg=wb(4, 4, 0, h=30, w=300), work=f'<p class="frame">{BOX} litres are left.</p>', a="3/4 × 3 = 9/4 = 2 1/4 l poured. 4 − 2 1/4 = 1 3/4 litres left"),
+        dict(stars=3, prompt="Teddy has 4 liters of juice. Teddy pours 3/4 of a liter into each of 3 jugs. How much juice is left?",
+             svg=WR(wb(4, 4, 0, h=30, w=300)), work=f'<p class="frame">{BOX} liters are left.</p>', a="3/4 + 3/4 + 3/4 = 9/4 = 2 1/4 liters poured. 4 − 2 1/4 = 1 3/4 liters left"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E("4", MINUS, (None, None), "=", M(3, 3, 8)), work="", a="5/8"),
     ],
     exit=[
@@ -98,16 +89,16 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> in 4 − 3/4 the 4 means 4 wholes (16/4), not 4 quarters. Answer 3 1/4, not 1/4.</div>
 <h4>Key model</h4><p>Bar model split into equal parts: one bar per whole.</p>
 <h4>Avoid</h4><p>Subtracting the numerator from the whole number; leaving an improper answer.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, time.</p>""",
+    "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>1 whole = 5/5.</li><li>8/8 − 2/8 = 6/8.</li><li>8/4 = 2 wholes.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say “1 = 8/8”, stay here. Run the TA pre-teach: shade 6/6 = 1 whole, then 8/4 = 2 wholes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = one complete amount</li><li><b>improper fraction</b> = numerator bigger than denominator</li><li><b>remaining</b> = what is left</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts are in 1 whole? So 1 = what fraction?”</li><li>“Draw one bar for each whole number.”</li><li>“Is the fraction bigger than 1 whole? Then exchange a whole bar first.”</li><li>“How many wholes and how many parts are left?”</li></ul>
 <h4>Routine</h4><p>Read it, draw bars, cross off parts, say “First there was ___. Then ___ was subtracted. Now there is ___ remaining.”</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Rewrite 1 whole as n/n.</li><li>1 − a fraction: 10/10 − 3/10.</li><li>From more than 1: one bar per whole (2 − 5/8).</li><li>A fraction bigger than 1: cross out a whole bar first (2 − 10/8).</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Rewrite 1 whole as n/n.</li><li>1 − a fraction: 10/10 − 3/10.</li><li>From more than 1: one bar per whole (2 − 3/5).</li><li>A fraction bigger than 1: cross out a whole bar first (2 − 10/8).</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgetting the wholes (2 − 2/3 = 1/3):</b> “Show 2 bars. How many wholes are left?”</li><li><b>One bar for 2 − 10/8:</b> “10/8 is more than 1 whole. Draw a second bar.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the whole as a fraction; partner B crosses out and counts; swap.</p>
-<h4>Watch for</h4><ul><li><b>4 − 3/4 = 1/4 (Alex):</b> “4 is 4 wholes = 16/4.”</li><li><b>Counting the wrong way on the number line:</b> start at 2, count back in eighths.</li></ul>
+<h4>Watch for</h4><ul><li><b>3 − 2/5 = 1/5 (Huan):</b> “3 is 3 wholes = 15/5.”</li><li><b>Counting the wrong way on the number line:</b> start at 2, count back in eighths.</li></ul>
 <h4>If stuck</h4><p>Start with a fraction equal to 1 whole (8/8 − 2/8), and a smaller denominator.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: rewrite a whole as n/n, subtract with a bar, write a mixed number. Leave the word problems and missing fractions until single-whole subtraction is secure.</p>""",
@@ -116,7 +107,6 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ eighths in 1 whole, so there are ___ eighths in ___ wholes.”</p><h4>Support</h4><p>Fraction strips: one strip per whole.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade and cross out on a strip for the fraction questions.")
 L["learn_guide"] = _gd(point="Turn each whole into equal parts first, then take the fraction away.", ell="Pre-teach: whole, improper fraction, remaining. Stem: “First there was ___. Then ___ was subtracted. Now there is ___ remaining.”",
                        student="“There are 8 eighths in 1 whole, so there are 16 eighths in 2 wholes.”", tier2="Model before procedure: fold or cross a whole strip into parts before writing.")
 for p, g in zip(L["prereq"], [
@@ -139,10 +129,10 @@ for p, g in zip(L["ido"], [
         ell="Pre-teach “remaining” = what is left. Students echo the full stem.",
         tier2="Give a tenths strip; students cross out 3 pieces and count what is left.",
         watch="Writing 2/10 (subtracting 1 from 3). Response: “Change the 1 into tenths first.”"),
-    _gd(point="One bar per whole; the answer is a mixed number.", say="“16 eighths in 2 wholes. Cross out 5.”",
-        ell="Frame: “There are 8 eighths in 1 whole, so there are ___ eighths in 2 wholes.”",
+    _gd(point="One bar per whole; the answer is a mixed number.", say="“10 fifths in 2 wholes. Cross out 3.”",
+        ell="Frame: “There are 5 fifths in 1 whole, so there are ___ fifths in 2 wholes.”",
         tier2="Students lay two strips and cross out on the second.",
-        watch="Writing 3/8 (dropping the whole). Response: “Is the first bar still there? Write the 1.”"),
+        watch="Writing 2/5 (dropping the whole). Response: “Is the first bar still there? Write the 1.”"),
     _gd(point="A fraction bigger than 1: cross out a whole bar first.", say="“10/8 is 1 whole and 2 eighths.”",
         ell="Teach “more than 1 whole”: top bigger than bottom. Gesture a full bar, then two fingers.",
         tier2="Cross out the whole first bar, then 2 eighths on the second bar.",
@@ -157,10 +147,10 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “4/3 is the same as 1 and ___ third.”",
         tier2="Three thirds strips: cross out one full strip, then 2 thirds on the next.",
         watch="Leaving 4/3 without the mixed number. Response: “How many wholes are in 4/3?”"),
-    _gd(point="Spot the error: 4 means 4 wholes.", student="“Alex is wrong. 4 is 16 quarters. 4 − 3/4 = 3 1/4.”",
-        ell="Frame: “Alex is not correct because 4 is 4 ___.”",
-        tier2="Draw 4 quarter bars and cross out 3 quarters on the last one.",
-        watch="Agreeing with Alex. Response: “Is the 4 four quarters or four wholes?”",
+    _gd(point="Spot the error: 3 means 3 wholes.", student="“Huan is wrong. 3 is 15 fifths. 3 − 2/5 = 2 3/5.”",
+        ell="Frame: “Huan is not correct because 3 is 3 ___.”",
+        tier2="Draw 3 fifths bars and cross out 2 fifths on the last one.",
+        watch="Agreeing with Huan. Response: “Is the 3 three fifths or three wholes?”",
         reveals="Understands the whole number as wholes."),
     _gd(point="Missing fraction: count back from 2 to 1 5/8.", say="“Start at 2. How many eighths back?”",
         ell="Teach “count back” with a hand hopping left. Students say each jump: “1 7/8, 1 6/8, 1 5/8.”",
@@ -180,7 +170,7 @@ for p, g in zip(L["youdo"], [
         tell="“Take the thirds from one bar only. The other bar stays whole.”",
         ell="Frame: “There is ___ whole bar and ___ third left.”",
         tier2="Cover the first bar with a card while you cross out on the second.",
-        watch="Writing 1/3 (forgetting the whole)."),
+        watch="Writing 1/3 (forgetting the whole). Response: “Is the first bar still there? Write the 1.”"),
     _gd(point="2 − a fraction.",
         steps="1. Use 2 bars of sevenths. 2. Cross out 5 sevenths on the second bar. 3. 1 whole bar stays. 4. 2 sevenths left: 1 2/7.",
         tell="“Look out: one whole bar stays. Write it in your answer.”",
@@ -209,9 +199,9 @@ for p, g in zip(L["youdo"], [
         watch="Writing 3/8 (losing the whole pies). Response: “How many pies did nobody touch?”",
         reveals="Applies it to a story."),
     _gd(point="★★★ Two steps: 3 jugs of 3/4 = 9/4 = 2 1/4; 4 − 2 1/4.",
-        steps="1. Find what is poured: 3/4 + 3/4 + 3/4 = 9/4. 2. 9/4 = 2 1/4 litres. 3. 4 − 2 1/4. 4. 1 3/4 litres left.",
+        steps="1. Find what is poured: 3/4 + 3/4 + 3/4 = 9/4. 2. 9/4 = 2 1/4 liters. 3. 4 − 2 1/4. 4. 1 3/4 liters left.",
         tell="“There are two steps. First find how much is poured, then take it from 4.”",
-        ell="Pre-teach “pours”, “jug”, “each” and “litres”. Frame: “___ litres are left.”",
+        ell="Pre-teach “pours”, “jug”, “each” and “liters”. Frame: “___ liters are left.”",
         tier2="Use the 4 bars: cross out 9 quarters.",
         watch="Doing 4 − 3/4 only (one jug). Response: “How many jugs? Pour into all 3.”",
         reveals="Plans two steps. Skip if overloaded."),

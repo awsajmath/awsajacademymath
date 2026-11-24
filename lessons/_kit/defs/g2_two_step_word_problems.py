@@ -15,17 +15,17 @@ L = dict(
     title="Solve two-step word problems identifying both operations",
     ican="I can solve a word problem in two steps and name each operation.",
     ccss="2.OA.A.1",
-    wrm="Custom CCSS lesson · #18",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    wrm="Custom CCSS lesson · #11",
+    warm_domains=["Number", "Fractions", "Length", "Time"],
     warm=[
         dict(low=dict(q=f'<p class="big">10 more than 46 = {SBOX}</p>', a="56", slide="10 more than 46 = ___"),
              high=dict(q=f'<p class="big">10 less than 403 = {SBOX}</p>', a="393", slide="10 less than 403 = ___")),
-        dict(low=dict(q=f'<p class="big">32 + 25 = {SBOX}</p>', a="57", slide="32 + 25 = ___"),
-             high=dict(q=f'<p class="big">48 + 36 = {SBOX}</p>', a="84", slide="48 + 36 = ___")),
-        dict(low=dict(q=f'<p class="big">67 − 24 = {SBOX}</p>', a="43", slide="67 − 24 = ___"),
-             high=dict(q=f'<p class="big">80 − 47 = {SBOX}</p>', a="33", slide="80 − 47 = ___")),
-        dict(low=dict(q=f'<p class="big">25¢ + 10¢ = {SBOX}¢</p>', a="35¢", slide="25¢ + 10¢ = ___¢"),
-             high=dict(q=f'<p class="big">$1 − 35¢ = {SBOX}¢</p>', a="65¢", slide="$1 − 35¢ = ___¢")),
+        dict(low=dict(q=f'2 halves = {SBOX} whole', a="1", slide="2 halves = ___ whole"),
+             high=dict(q=f'A quarter of 8 = {SBOX}', a="2", slide="A quarter of 8 = ___")),
+        dict(low=dict(q=f'A spoon is 18 {SBOX} long. cm or m?', a="cm", slide="A spoon is 18 ___ long. cm or m?"),
+             high=dict(q=f'A car is 4 {SBOX} long. cm or m?', a="m", slide="A car is 4 ___ long. cm or m?")),
+        dict(low=dict(q=f'<p class="big">1 day = {SBOX} hours</p>', a="24", slide="1 day = ___ hours"),
+             high=dict(q=f'Quarter to 9 is 8:{SBOX}', a="45", slide="Quarter to 9 is 8:___")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{bm("?", [40, 25], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="65", slide="The parts are 40 and 25. What is the whole?"),
@@ -43,10 +43,10 @@ L = dict(
              svg=steps2(bm("?", [28, 15], W=240, h=40), bm(43, [9, "?"], W=240, h=40)),
              work=S1("28 + 15 = {B}") + S2("{B} − 9 = {B}"), a="Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34",
              notes="DO: Read the whole story. Cover the last sentence. SAY: 'First, 15 get on. More, so the whole is missing: I add. 28 + 15 = 43.' Uncover. 'Then 9 get off. 43 is the new whole. I subtract: 34.' Say both: 'First I add, then I subtract.'"),
-        dict(prompt="Mia has 50¢. She buys a pencil for 15¢ and an eraser for 20¢. How much money is left?",
+        dict(prompt="Mia has 50¢. Mia buys a pencil for 15¢ and an eraser for 20¢. How much money is left?",
              svg=steps2(bm("?", [15, 20], W=240, h=40), bm(50, [35, "?"], W=240, h=40)),
              work=S1("15 + 20 = {B}¢") + S2("50 − {B} = {B}¢"), a="Step 1: add, 35¢ spent. Step 2: subtract, 50 − 35 = 15¢",
-             notes="ASK: 'What do we need first?' (how much she spends.) Add the two prices: 35¢. Then 'left' means subtract from 50¢: 15¢. Show it also works as 50 − 15 − 20."),
+             notes="ASK: 'What do we need first?' (how much Mia spends.) Add the two prices: 35¢. Then 'left' means subtract from 50¢: 15¢. Show it also works as 50 − 15 − 20."),
     ],
     wedo=[
         dict(prompt="A shop has 45 apples. It sells 18 in the morning and 12 in the afternoon. How many are left?", svg="",
@@ -54,24 +54,24 @@ L = dict(
              notes="Partners: A reads step 1, B reads step 2. ASK: 'Sells: add or subtract?' Both steps subtract. Draw a bar of 45 cut into 18, 12 and ?."),
         dict(prompt="There are 32 red and 26 blue beads. Kim uses 20 beads. How many beads are left?", svg="",
              work=OPS() + S1("32 + 26 = {B}") + S2("{B} − 20 = {B}"), a="+, − · 58 · 38",
-             notes="ASK: 'What must we find first?' (all the beads.) Add, then 'uses' means subtract. SAY: 'First I add because I need all the beads. Then I subtract because she uses some.'"),
+             notes="ASK: 'What must we find first?' (all the beads.) Add, then 'uses' means subtract. SAY: 'First I add because I need all the beads. Then I subtract because Kim uses some.'"),
         dict(prompt="Ben has 24 cards. Sam has 13 more than Ben. How many cards do they have altogether?",
-             svg=steps2(cmp("Ben", 24, "Sam", "?", diff=13, wa=24, wb=37, W=230, h=36, lw=60), bm("?", [24, 37], W=240, h=40)),
+             svg=steps2(cmp("Ben", 24, "Sam", "?", diff=13, wa=24, wb=37, W=230, h=36, lw=60), bm("?", [24, None], widths=[24, 37], W=240, h=40)),
              work=S1("24 + 13 = {B}") + S2("24 + {B} = {B}"), a="Step 1: add, Sam has 37. Step 2: add, 24 + 37 = 61",
-             notes="SAY: 'Step 1: find Sam's cards. More than Ben: his bar is longer. 24 + 13 = 37.' 'Step 2: altogether: Ben's and Sam's: 24 + 37 = 61.' ASK: 'Why is 37 not the answer?'"),
-        dict(prompt="Jo has 36 shells. She finds 17 more. Then she gives 20 away. How many shells now?", svg="",
+             notes="SAY: 'Step 1: find Sam's cards. More than Ben: Sam's bar is longer. 24 + 13 = 37.' 'Step 2: altogether: Ben's and Sam's: 24 + 37 = 61.' ASK: 'Why is 37 not the answer?'"),
+        dict(prompt="Jo has 36 shells. Jo finds 17 more. Then Jo gives 20 away. How many shells now?", svg="",
              work=OPS() + S1() + S2(), a="+, − · 36 + 17 = 53 · 53 − 20 = 33",
              notes="Now students write the whole number sentences. ASK: 'Which numbers go in step 1?' (36, 17.) 'What goes first in step 2?' (the step 1 answer, 53)."),
     ],
     youdo=[
         dict(stars=1, prompt="21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
-             svg=steps2(bm("?", [21, 14], W=220, h=38), bm(35, [10, "?"], W=220, h=38)),
+             svg=steps2(bm("?", [21, 14], W=220, h=38), bm(None, [10, "?"], widths=[10, 25], W=220, h=38)),
              work=S1("21 + 14 = {B}") + S2("{B} − 10 = {B}"), a="35 · 25"),
         dict(stars=1, prompt="There are 50 cookies. We eat 12. Then we bake 20 more. How many cookies now?", svg="",
              work=OPS() + S1("50 − 12 = {B}") + S2("{B} + 20 = {B}"), a="−, + · 38 · 58"),
         dict(stars=1, prompt="A shop has 30 hats. It gets 20 more. Then it sells 15. How many hats now?", svg="",
              work=OPS() + S1("30 + 20 = {B}") + S2("{B} − 15 = {B}"), a="+, − · 50 · 35"),
-        dict(stars=2, prompt="Lily has 75¢. She spends 20¢ and then 35¢. How much is left?", svg="",
+        dict(stars=2, prompt="Lily has 75¢. Lily spends 20¢ and then 35¢. How much is left?", svg="",
              work=OPS() + S1() + S2(), a="−, − · 75 − 20 = 55 · 55 − 35 = 20¢ (or 20 + 35 = 55, 75 − 55 = 20¢)"),
         dict(stars=2, prompt="Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
              svg=cmp("Tom", 18, "Kim", "?", diff=9, wa=18, wb=27, W=260, h=38, lw=60),
@@ -96,11 +96,11 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a two-step story into Step 1 and Step 2, name the operation for each, and use the Step 1 answer in Step 2: “First I ___ because ___. Then I ___ because ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the Step 1 answer is not the final answer. Re-read the question after Step 1.</div>
-<h4>Key model</h4><p>Two bar models, one under the other, labelled Step 1 and Step 2.</p>
+<h4>Key model</h4><p>Two bar models, one under the other, labeled Step 1 and Step 2.</p>
 <h4>Avoid</h4><p>Adding every number in the story. Big numbers before the two-step routine is secure.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, fractions, length, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from a bar.</li><li>“Left” means subtract.</li><li>Subtract tens.</li></ul>
-<div class="dnm"><b>Gate:</b> if one-step problems with a bar are not secure, stay on one step (lesson #17) before two steps.</div>""",
+<div class="dnm"><b>Gate:</b> if one-step problems with a bar are not secure, stay on one step (lesson #10) before two steps.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>two-step</b> = two jobs, two calculations</li><li><b>first</b> = step 1</li><li><b>then</b> = step 2, use the first answer</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we need to find first?”</li><li>“Add or subtract? How do you know?”</li><li>“Where does the step 1 answer go?”</li></ul>
 <h4>Routine</h4><p>Read it all, cover the end, do step 1, uncover, do step 2, check.</p>""",
@@ -111,11 +111,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and blank bar strips out.</p>
 <h4>Skip if overloaded</h4><p>Protect: the ★ problems where the steps are written. Leave the ★★★ problems (empty seats, working back) until the routine is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>−, +: 28, then 53. Shows: names both operations and keeps the order.</li><li>+, +: 49, then 83. Shows: “more than” then altogether.</li></ul>
-<h4>Show call</h4><p>Show a student who stopped at 49. “Is 49 what the question asks?”</p>""",
+<h4>Show call</h4><p>New story: “Ali has 20 cards. Omar has 6 more. How many altogether?” Show a student who stopped at 26. “Is 26 what the question asks?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___ because ___. Then I ___ because ___.” “The step 1 answer is ___.”</p><h4>Support</h4><p>Base 10, counters, coins and blank bar strips.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, 8 counters, a ruler and a clock on the table.")
 L["learn_guide"] = _gd(point="Two steps: do step 1, then use its answer in step 2.",
                        ell="Pre-teach first, then, two-step. Hold up 1 finger for step 1, 2 for step 2.",
                        student="“First I ___ because ___. Then I ___ because ___.” Choral, partner, alone.",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “The whole is ___.”",
         tier2="Base 10: 4 tens and 2 tens 5 ones.",
         watch="Writing 15 (subtracting). Response: “The ? is on top: add.”",
-        stuck="Gate: if one-step bars are not secure, teach lesson #17 first."),
+        stuck="Gate: if one-step bars are not secure, teach lesson #10 first."),
     _gd(point="Left means subtract.", say="“Left: what stays after some go.”",
         ell="Gesture: wave goodbye for “left”.",
         tier2="Take counters away and count what stays.",
@@ -144,10 +144,10 @@ for p, g in zip(L["ido"], [
         watch="Answering 43. Response: “Then 9 get off. Is the story finished?”"),
     _gd(point="Add the prices, then subtract from the money.", say="“What do we need first?”",
         student="“First I add the prices. Then I subtract from 50¢.”",
-        ell="Teach “buys” and “left”. Frame: “She has ___ left.”",
+        ell="Teach “buys” and “left”. Frame: “Mia has ___ left.”",
         tier2="Use dimes, nickels and pennies to pay.",
         steps="1. Add 15¢ + 20¢. 2. Subtract that from 50¢.",
-        watch="Adding all three: 85¢. Response: “Can she spend more than she has?”"),
+        watch="Adding all three: 85¢. Response: “Can Mia spend more than 50¢?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Two take-aways.", say="“Sells: add or subtract?”",
@@ -156,7 +156,7 @@ for p, g in zip(L["wedo"], [
         tier2="Base 10: take 18 away, then 12.",
         watch="Adding 18 + 12 and stopping at 30. Response: “That is how many sold. How many left?”"),
     _gd(point="Add to find all, then subtract.", say="“What must we find first?”",
-        student="“First I add the beads. Then I subtract the ones she uses.”",
+        student="“First I add the beads. Then I subtract the ones Kim uses.”",
         ell="Teach “uses”. Frame: “There are ___ beads left.”",
         tier2="Red and blue cube trains, then remove 20.",
         watch="Subtracting 26 − 20 first. Response: “Find all the beads first.”"),
@@ -165,7 +165,7 @@ for p, g in zip(L["wedo"], [
         ell="Teach “more than”. Frame: “Sam has ___ cards.”",
         tier2="Cube towers: Ben 24, Sam 24 and 13.",
         steps="1. Sam = 24 + 13. 2. Altogether = 24 + Sam.",
-        watch="Answering 37. Response: “That is Sam. Altogether means both boys.”"),
+        watch="Answering 37. Response: “That is Sam. Altogether means both children.”"),
     _gd(point="Write both number sentences.", say="“Which numbers go in step 1?”",
         student="“36 + 17 = 53. 53 − 20 = 33.”",
         ell="Frame: “Step 1: ___. Step 2: ___.”",
@@ -233,6 +233,6 @@ for p, g in zip(L["exit"], [
     _gd(point="Compare, then altogether.",
         ell="Frame: “Amy has ___. Altogether ___.”",
         tier2="Allow cube towers.",
-        watch="Answering 49. Response: “Altogether means both girls.”",
+        watch="Answering 49. Response: “Altogether means both children.”",
         reveals="Finds the hidden first step."),
 ]): p["guide"] = g

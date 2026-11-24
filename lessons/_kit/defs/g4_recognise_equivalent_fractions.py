@@ -1,4 +1,4 @@
-"""G4 · Recognise equivalent fractions.
+"""G4 · Recognize equivalent fractions.
 Sources: WRM Y5 Autumn Block 4 (Fractions A) Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg:
 fraction bars, fraction wall rows, stacked fractions and the ×/÷ arrow pairs, large and uncluttered for SPED/ELL."""
@@ -16,7 +16,7 @@ def _box(x, y, w, h):
 
 
 def _frac(cx, cy, n, d, fs=30):
-    """Stacked fraction centred at (cx, cy) = the fraction line. n or d None = an empty box to write in."""
+    """Stacked fraction centered at (cx, cy) = the fraction line. n or d None = an empty box to write in."""
     out = ""
     w = max(len(str(n if n is not None else "00")), len(str(d if d is not None else "00"))) * fs * 0.6 + 10
     out += f'<line x1="{cx - w/2}" y1="{cy}" x2="{cx + w/2}" y2="{cy}" stroke="#222" stroke-width="2.5"/>'
@@ -117,8 +117,8 @@ def _op(cx, cy, op, fs=30):
 
 
 def arrows(a, b, top, bot, mark=None, fs=44, ask=True):
-    """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labelled top and an arrow
-    under the denominators labelled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
+    """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labeled top and an arrow
+    under the denominators labeled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
     x1, x2, cy = 80, 250, 118
     body = ""
     ty, by = cy - fs - 12, cy + fs + 16
@@ -173,7 +173,7 @@ def tiny(words, w=330):
 
 
 def row(*svgs, gap=24):
-    """Pictures side by side, centred vertically. Keeps data-write if any part has it."""
+    """Pictures side by side, centered vertically. Keeps data-write if any part has it."""
     import re
     dims = [(float(re.search(r'width="([\d.]+)"', x).group(1)), float(re.search(r'height="([\d.]+)"', x).group(1))) for x in svgs]
     H = max(h for _, h in dims)
@@ -194,24 +194,25 @@ L = dict(
     id="G4_Recognise_equivalent_fractions", warm_h=30, check_h=50,
     tools=["grid", "numberline", "multchart", "counters"],
     grade="Grade 4",
-    title="Recognise equivalent fractions",
+    title="Recognize equivalent fractions",
+    slug="g4-recognise-equivalent-fractions",  # keep live URL after US spelling title change
     ican="I can tell if two fractions are equivalent.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 3",
-    warm_domains=["Fractions", "Times", "Factors", "Divide"],
+    warm_domains=["Time", "Measure", "Shapes", "Money"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(4, 1, w=200, h=40, label="box")}', a="1/4", slide="What fraction is shaded?"),
-             high=dict(q=f'What fraction is shaded? {bar(5, 3, w=200, h=40, label="box")}', a="3/5", slide="What fraction is shaded?")),
-        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
-             high=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
-             high=dict(q=f'List all the factors of 12.{lines(1)}', a="1, 2, 3, 4, 6, 12", slide="List all the factors of 12.")),
-        dict(low=dict(q=f'<p class="big">20 ÷ 5 = {SBOX}</p>', a="4", slide="20 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">36 ÷ 9 = {SBOX}</p>', a="4", slide="36 ÷ 9 = ___")),
+        dict(low=dict(q=f'It is 8:40. What time will it be in 20 minutes?<p class="big">{SBOX}</p>', a="9:00", slide="It is 8:40. What time will it be in 20 minutes? ___"),
+             high=dict(q=f'It is 8:47. What time will it be in 25 minutes?<p class="big">{SBOX}</p>', a="9:12", slide="It is 8:47. What time will it be in 25 minutes? ___")),
+        dict(low=dict(q=f'A rectangle is 8 cm by 3 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="22 cm", slide="A rectangle is 8 cm by 3 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A square has sides of 11 m. Perimeter =<p class="big">{SBOX} m</p>', a="44 m", slide="A square has sides of 11 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'How many faces does a cube have?<p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have? ___"),
+             high=dict(q=f'How many faces does a square pyramid have?<p class="big">{SBOX}</p>', a="5", slide="How many faces does a square pyramid have? ___")),
+        dict(low=dict(q=f'Ali has QR 3. Sara has QR 2.50. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (QR 3 is more than QR 2.50)", slide="Ali has QR 3. Sara has QR 2.50. Who has more money?"),
+             high=dict(q=f'Ali has QR 6. Sara has QR 5.25 and QR 0.50. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (QR 6 is more than QR 5.75)", slide="Ali has QR 6. Sara has QR 5.25 and QR 0.50. Who has more money?")),
     ],
     prereq=[
         dict(q=f'Complete. {eq([(1, 2), "=", (None, 6)], fs=30, write=True)}', a="3", slide="1/2 = ___/6"),
-        dict(q=f'List the common factors of 20 and 24.<p class="frame">{SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4",
+        dict(q=f'List the common factors of 20 and 24.<p class="frame"><span class="box" style="min-width:40mm;min-height:14mm"></span></p>', a="1, 2, 4",
              slide="List the common factors of 20 and 24."),
         dict(q=f'Are the shaded parts the same size?{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}',
              a="Yes. 1/2 = 2/4", slide="1/2 and 2/4: are the shaded parts the same size?"),
@@ -231,9 +232,9 @@ L = dict(
         dict(prompt="Is 3/5 equivalent to 12/20?", svg=arrows((3, 5), (12, 20), ("×", None), ("×", None)),
              a="Yes. Both are × 4.",
              notes="THINK ALOUD: 'What is 3 multiplied by to get 12? × 4. What is 5 multiplied by to get 20? × 4. Both are × 4, the same number. So they are equivalent.' Trace the top arrow, then the bottom arrow."),
-        dict(prompt="Is 2/5 equivalent to 10/30?", svg=arrows((2, 5), (10, 30), ("×", None), ("×", None)),
-             a="No. The top is × 5 but the bottom is × 6.",
-             notes="SAY: 'Check BOTH arrows.' 2 × 5 = 10, so the top is × 5. 5 × 6 = 30, so the bottom is × 6. 'They are not the same number, so the fractions are NOT equivalent.' Write the ✗."),
+        dict(prompt="Is 2/3 equivalent to 8/15?", svg=arrows((2, 3), (8, 15), ("×", None), ("×", None)),
+             a="No. The top is × 4 but the bottom is × 5.",
+             notes="SAY: 'Check BOTH arrows.' 2 × 4 = 8, so the top is × 4. 3 × 5 = 15, so the bottom is × 5. 'They are not the same number, so the fractions are NOT equivalent.' Write the ✗."),
     ],
     wedo=[
         dict(prompt="Use the fraction wall. Complete the equivalent fractions.",
@@ -285,27 +286,27 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Two fractions are equivalent when the numerator AND the denominator are multiplied (or divided) by the same number: “They are equivalent because both are × ___.”</p>
 <div class="dnm"><b>Do not miss:</b> check BOTH parts. 2/5 and 10/30: the top is × 5 but the bottom is × 6, so they are NOT equivalent.</div>
 <h4>Key model</h4><p>The fraction wall: line up the rows to see the same amount. Then the × / ÷ arrows.</p>
-<h4>Avoid</h4><p>Do not ask for simplest form. This step is recognise, not simplify.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, factors, divide.</p>""",
+<h4>Avoid</h4><p>Do not ask for simplest form. This step is recognize, not simplify.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, measure, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find an equivalent fraction by ×: 1/2 = 3/6.</li><li>Common factors of 20 and 24: 1, 2, 4.</li><li>Read bars or a fraction wall: 1/2 and 2/4 are the same size.</li></ul>
-<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognise equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
+<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognize equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li><li><b>common factor</b> = a number that divides both</li></ul>
 <h4>Teacher words</h4><ul><li>“Line up the rows. Do they take up the same amount?”</li><li>“What is the numerator × by? Is the denominator × by the same?”</li><li>“Are they equivalent? How do you know?”</li><li>“What common factor can you divide both by?”</li></ul>
 <h4>Routine</h4><p>Read it, line up the wall, say the structure (“both × 4”), decide yes or no, justify. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Line up rows on the fraction wall: 3/4 = 6/8.</li><li>Name the relationship: “both × the same number.”</li><li>A × pair where both arrows match: 3/5 = 12/20.</li><li>A non-example where they do not: 2/5 and 10/30.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Line up rows on the fraction wall: 3/4 = 6/8.</li><li>Name the relationship: “both × the same number.”</li><li>A × pair where both arrows match: 3/5 = 12/20.</li><li>A non-example where they do not: 2/3 and 8/15.</li></ol>
 <h4>Watch for</h4><ul><li><b>Checks only the top:</b> “Check BOTH arrows. Do they match?”</li><li><b>Adds: “3/4 = 4/5, both + 1”:</b> “What do you × 3 by to get 4? We use × or ÷, never +.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the top arrow, partner B finds the bottom arrow. Together: “Same number? Equivalent!”</p>
 <h4>Watch for</h4><ul><li><b>Only knows the × direction:</b> “What common factor divides both?” 8/12 ÷ 4 = 2/3.</li><li><b>“Common factor” unclear:</b> list the factors of both numbers, ring the shared ones, chorus.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Are both × by the SAME number, yes or no?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a fraction wall and a times table square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognising is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 and 12/16: yes, both × 4. Shows: checks both multipliers match.</li><li>Circle the fractions equal to 5/7: 10/14 and 50/70. Shows: recognises equivalents and rejects 6/8.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognizing is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 and 12/16: yes, both × 4. Shows: checks both multipliers match.</li><li>Circle the fractions equal to 5/7: 10/14 and 50/70. Shows: recognizes equivalents and rejects 6/8.</li></ul>
 <h4>Show call</h4><p>Show 2/5 = 10/30 with × 5 on top and × 6 below: “Equivalent? How do you know?” (No, the multipliers are different.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is equivalent to ___ because both are × ___.”</p><h4>Support</h4><p>Fraction wall, fraction strips and a times table square on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+                      tier2="Read the ★ questions aloud. Have a clock and a cube ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find an equivalent fraction by multiplying both parts.", say="“2 × 3 = 6. So 1 × 3 = ?”",
         ell="Point up for numerator, down for denominator. Frame: “1/2 is equivalent to 3/6.”",
@@ -334,28 +335,28 @@ for p, g in zip(L["ido"], [
     _gd(point="Equivalent: both parts × the same number.", say="“What is the numerator × by? Is the denominator × by the same?”", student="“They are equivalent. Both are × 4.”",
         ell="Trace each arrow and say “top” and “bottom”. Students echo the stem.",
         tier2="Reduce load: give the top arrow, ask only for the bottom one first.", watch="Checking only the top arrow. “Check BOTH arrows.”"),
-    _gd(point="Non-example: the arrows do not match, so not equivalent.", say="“Check BOTH arrows. Do they match?”", student="“Not equivalent. The top is × 5 but the bottom is × 6.”",
+    _gd(point="Non-example: the arrows do not match, so not equivalent.", say="“Check BOTH arrows. Do they match?”", student="“Not equivalent. The top is × 4 but the bottom is × 5.”",
         ell="Teach “not equivalent” with a head shake and the ✗. Students echo the stem.",
-        tier2="Times table square: find 10 in the 2 row and 30 in the 5 row.",
-        watch="Accepting it because the top works (× 5). 10/30 is really 1/3.", reveals="Whether students check both parts."),
+        tier2="Times table square: find 8 in the 2 column and 15 in the 3 column.",
+        watch="Accepting it because the top works (× 4). “Check BOTH arrows. Is 3 × 4 equal to 15?”", reveals="Whether students check both parts."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="A family of equivalent fractions: 2/3 = 4/6 = 8/12.", say="“How many sixths fit under 2 thirds? How many twelfths?”",
         ell="Teach “family” = a group that belongs together. Partners point along each row, then say the stem.",
         tier2="Lay real fraction strips on the picture.",
-        watch="Reading the whole row instead of the shaded part."),
+        watch="Reading the whole row instead of the shaded part. “Run your finger to the end of the blue only.”"),
     _gd(point="Find the missing multiplier, top and bottom.", say="“1 × what = 4? 3 × what = 12?”",
         ell="Partner A says the top, partner B the bottom, then both say the stem.",
-        tier2="Times table square: find 12 in the 3 row.",
+        tier2="Times table square: find 12 in the 3 column.",
         watch="Adding: 1 + 3 = 4 and 3 + 9 = 12. “We × or ÷, never +.”"),
-    _gd(point="Recognise by dividing by a common factor.", say="“What common factor divides 8 and 12?” (4)", student="“I divided the top and bottom by 4.”",
+    _gd(point="Recognize by dividing by a common factor.", say="“What common factor divides 8 and 12?” (4)", student="“I divided the top and bottom by 4.”",
         ell="Chopping gesture for “divide”. Frame: “8 ÷ 4 = 2 and 12 ÷ 4 = 3.”",
         tier2="Give a list of factors of 8 and 12 to ring.",
-        watch="Only knows the × direction.", stuck="List the factors of 8 and 12, ring the shared ones."),
+        watch="Only knows the × direction. “What common factor divides 8 and 12?”", stuck="List the factors of 8 and 12, ring the shared ones."),
     _gd(point="Check both arrows: × 6 and × 5 do not match.", say="“Are both × by the SAME number, yes or no?”",
         ell="Forced choice first, then the reason. Frame: “Not equivalent because the top is × 6 and the bottom is × 5.”",
         tier2="Fill in the bottom arrow first (5 × 5 = 25), then test the top: 2 × 5 = 10, not 12.",
-        watch="Saying yes because 12 and 25 are both bigger."),
+        watch="Saying yes because 12 and 25 are both bigger. “Bigger is not enough. Is 2 × 5 equal to 12?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Read the wall: 1/2 = 2/4 = 4/8.",
@@ -367,51 +368,79 @@ for p, g in zip(L["youdo"], [
         steps="1. Look at both shaded lengths. 2. Same size? Circle Yes. 3. Count the shaded sixths: 2. 4. Write 2/6.",
         tell="“Look at the length of the shading, not the number of pieces.”",
         ell="Frame: “Yes, they are the same size. 1/3 = 2/6.”",
-        tier2="Lay one bar on the other with fraction strips.", watch="Writing 1/6 (counting the parts wrongly)."),
+        tier2="Lay one bar on the other with fraction strips.", watch="Writing 1/6 (counting the parts wrongly). “Count the shaded sixths only: 1, 2.”"),
     _gd(point="Missing multipliers: both × 5, so yes.",
         steps="1. Top: 1 × ? = 5. It is 5. 2. Bottom: 5 × ? = 25. It is 5. 3. Same number, so circle Yes.",
         tell="“Find both arrows. If they match, they are equivalent.”",
         ell="Frame: “They are equivalent because both are × 5.”",
-        tier2="Times table square: find 25 in the 5 row.",
+        tier2="Times table square: find 25 in the 5 column.",
         watch="Writing + 4 and + 20. “Times, not add.”"),
     _gd(point="★★ Missing multipliers that do not match: × 2 and × 3.",
         steps="1. Top: 4 × ? = 8. It is 2. 2. Bottom: 7 × ? = 21. It is 3. 3. They do not match, so circle No.",
         tell="“Look out: check the bottom arrow too, even if the top works.”",
         ell="Frame: “Not equivalent because the top is × 2 and the bottom is × 3.”",
         tier2="Do the bottom arrow first with the times table square.",
-        watch="Answering yes after checking only the top.", reveals="Checks both parts."),
+        watch="Answering yes after checking only the top. “Now check the bottom: 7 × 2 = 14, not 21.”", reveals="Checks both parts."),
     _gd(point="★★ Divide by a common factor: ÷ 3 and ÷ 3.",
         steps="1. Top: 3 ÷ ? = 1. It is 3. 2. Bottom: 21 ÷ ? = 7. It is 3. 3. Same number, so circle Yes.",
         tell="“This one gets smaller. Divide, do not multiply.”",
         ell="Chopping gesture for “divide”. Frame: “They are equivalent because both are ÷ 3.”",
         tier2="Count in 3s to 21 on fingers.",
-        watch="Trying to multiply 3/21 to get 1/7.", stuck="“What divides 3 and 21?”"),
+        watch="Trying to multiply 3/21 to get 1/7. “The numbers get smaller. Divide.”", stuck="“What divides 3 and 21?”"),
     _gd(point="★★ Test each card against 1/8: is the bottom 8 times the top?",
         steps="1. For each card, times the top by 8. 2. Does it make the bottom? 3. Circle 4/32, 100/800, 5/40.",
         tell="“For 1/8 the bottom is 8 times the top. Check each card.”",
         ell="Frame: “4 × 8 = 32, so 4/32 is equivalent.”",
-        tier2="Test one card at a time; cover the others.", watch="Circling 10/18 because 18 ends in 8."),
+        tier2="Test one card at a time; cover the others.", watch="Circling 10/18 because 18 ends in 8. “10 × 8 = 80, not 18. Check with ×.”"),
     _gd(point="★★★ Tiny looks at 16 and 20 across the fractions, not at a shared factor.", student="“Tiny is wrong. Both are equivalent to 4/5.”",
         steps="1. Simplify 16/20: ÷ 4 is 4/5. 2. Simplify 20/25: ÷ 5 is 4/5. 3. Both are 4/5, so they are equivalent. 4. Write why Tiny is wrong.",
         tell="“Make both fractions simpler. Do they meet at the same fraction?”",
         ell="Frame: “Tiny is wrong because both are equivalent to ___.”",
         tier2="Give the hint: “Both are equal to 4/5. Check one.”",
         watch="Agreeing with Tiny because 16 does not go into 20. “Divide each fraction. What do you get?”",
-        reveals="Recognises equivalence through a common fraction. Skip if overloaded."),
+        reveals="Recognizes equivalence through a common fraction. Skip if overloaded."),
     _gd(point="★★★ Equivalent by × (18/24, 81/108) and by ÷ (3/4).",
         steps="1. Simplify 9/12: ÷ 3 is 3/4. 2. Test each card with × or ÷. 3. Check top and bottom use the same number. 4. Circle 18/24, 81/108, 3/4.",
         tell="“Some cards are bigger and some are smaller. Look out for cards that just add.”",
         ell="Frame: “18/24 is equivalent because both are × 2.”",
         tier2="Give three cards only (18/24, 12/15, 3/4).",
-        watch="Circling 12/15 (both + 3).", reveals="Both directions. Skip if overloaded."),
+        watch="Circling 12/15 (both + 3). “Both + 3 is adding. Adding does not keep the value. Check with × or ÷.”", reveals="Both directions. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="3/4 and 12/16: both × 4, so equivalent.", reveals="Checks both multipliers match.",
         ell="Read the question aloud. Point to “show how” = write the arrows.",
         tier2="Times table square allowed. No other help: this is the check.",
         watch="Writing × 4 on top only, or + 8. Note it for tomorrow; no help during the exit."),
-    _gd(point="10/14 (× 2) and 50/70 (× 10) are equal to 5/7. 6/8 is not (+ 1).", reveals="Recognises equivalents. Students who circle 6/8 add instead of multiply: re-teach tomorrow.",
+    _gd(point="10/14 (× 2) and 50/70 (× 10) are equal to 5/7. 6/8 is not (+ 1).", reveals="Recognizes equivalents. Students who circle 6/8 add instead of multiply: re-teach tomorrow.",
         ell="Read the question aloud. Point to “equal to” = equivalent.",
         tier2="Read each card aloud. Times table square allowed.",
         watch="Circling 6/8 (both + 1). Note it: re-teach with the arrows."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'1 quarter is the same as 2 eighths.{bars([(4, 1), (8, 2)], w=260, h=36)}<p class="frame">1/4 = {BOX}/8</p>', a="2",
+         slide="1/4 = ___/8", strand="Fractions", when="last week", calc=False),
+    dict(q=f'Round 6,750 to the nearest 1,000.<p class="frame">{BOX}</p>', a="7,000", slide="Round 6,750 to the nearest 1,000.",
+         strand="Rounding", when="last term", calc=False),
+    dict(q='<p class="big">84 ÷ 3 =</p>', a="28", slide="84 ÷ 3 = ___", strand="Divide", when="last month", calc=True),
+]
+L["student_intro"] = "In this lesson we will decide if two fractions are equivalent. We will check the numerator and the denominator."
+warm_guide(L, ["multiply", "fractions", "rounding", "divide"], "Read each box aloud. Allow a times table square and a fraction wall.")
+intros(L,
+    learn="In this part we learn 3 words: equivalent, numerator and denominator, and common factor.",
+    prereq=["In this problem we find a fraction equal to 1/2.", "In this problem we find the common factors of 20 and 24.",
+            "In this problem we compare two shaded bars."],
+    ido=["In this problem we use the fraction wall to find a fraction equal to 3/4.", "In this problem we check if 3/5 and 12/20 are equivalent.",
+         "In this problem we check if 2/3 and 8/15 are equivalent."],
+    wedo=["In this problem we use the fraction wall to complete equivalent fractions.", "In this problem we check if 1/3 and 4/12 are equivalent.",
+          "In this problem we divide to check if 8/12 and 2/3 are equivalent.", "In this problem we check if 2/5 and 12/25 are equivalent."],
+    youdo=["In this problem we use the fraction wall to complete equivalent fractions.", "In this problem we compare two shaded bars.",
+           "In this problem we check if 1/5 and 5/25 are equivalent.", "In this problem we check if 4/7 and 8/21 are equivalent.",
+           "In this problem we divide to check if 3/21 and 1/7 are equivalent.", "In this problem we find fractions equal to 1/8.",
+           "In this problem we explain why Tiny is wrong.", "In this problem we find fractions equal to 9/12."],
+    exit=["In this problem we check if 3/4 and 12/16 are equivalent.", "In this problem we find fractions equal to 5/7."])
+fit_boxes(L)

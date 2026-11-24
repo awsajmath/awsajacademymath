@@ -9,6 +9,14 @@ from defs.g1_mixed_addition_and_subtraction import jline
 from defs._g1_w10 import bridge_line, digit_row, eq, eqs, two_steps
 
 
+def pad_top(s, d=20):
+    """give a number line room above a long jump, so its label is not cut off."""
+    import re
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"', s)
+    w, h = m.group(1), float(m.group(2)) + d
+    return s.replace(m.group(0), f'viewBox="0 {-d} {w} {h:g}" width="{w}" height="{h:g}"', 1)
+
+
 def pw(n, a=None, b=None):
     return svg.part_whole(n, [a, b], r=34, gap=22)
 
@@ -21,16 +29,16 @@ L = dict(
     ican="I can subtract a 1-digit number by jumping back to the ten first.",
     ccss="1.OA.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 12",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Data", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(4, 2)}</div> {SBOX}', a="42", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 less than 67 is {SBOX}</p>', a="57", slide="10 less than 67 is ___")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___")),
+        dict(low=dict(q=f'What day comes after <b>Friday</b>?{choices(["Saturday", "Thursday"])}', a="Saturday", slide="What day comes after Friday? Saturday or Thursday?"),
+             high=dict(q=f'Lunch is at 11 o’clock. Play is 1 hour later. What time is play?<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="Lunch is at 11 o’clock. Play is 1 hour later. What time is play? ___ o’clock")),
+        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✓ ✗ ✓ ✗ ✓ ✓ ✓</p>', a="6", slide="Class vote. How many ✓? ✓ ✓ ✗ ✓ ✗ ✓ ✓ ✓"),
+             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓</p>', a="✗ (5 ✗, 4 ✓)", slide="Which has more votes, ✓ or ✗? ✓ ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(9)}</div> {SBOX} cubes', a="9 cubes", slide="How many cubes long is the pencil?")),
-        dict(low=dict(q=f'Circle the <b>circle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
-             high=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides.")),
+        dict(low=dict(q=f'Circle the shape with <b>no</b> corners. <div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the shape with no corners."),
+             high=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides.")),
     ],
     prereq=[
         dict(q=f'<p class="big">40 − 6 = {SBOX}</p>', a="34", slide="40 − 6 = ___"),
@@ -39,8 +47,8 @@ L = dict(
     ],
     intro=dict(
         vocab=[("partition", "split into parts"), ("cross a ten", "stop on the ten on the way"), ("exchange", "swap 1 ten for 10 ones")],
-        svg=svg.side_by_side(svg.part_whole(8, [6, 2], r=34), bridge_line(27, 37, hops=[(36, 30), (30, 28)], ring=30, unit=40), gap=30),
-        rule="Split the number you take away. Jump back to the ten first. Then take away the rest. 36 − 8: 36 − 6 = 30, 30 − 2 = 28.",
+        svg=svg.side_by_side(svg.part_whole(7, [5, 2], r=34), bridge_line(27, 37, hops=[(35, 30), (30, 28)], ring=30, unit=40), gap=30),
+        rule="Split the number you take away. Jump back to the ten first. Then take away the rest. 35 − 7: 35 − 5 = 30, 30 − 2 = 28.",
         stem="I subtract ___ to reach the ten, then subtract another ___.",
     ),
     ido=[
@@ -55,12 +63,12 @@ L = dict(
         dict(prompt="Work out 43 − 7. Split 7 to reach 40.", svg=bridge_line(34, 44, ring=40, unit=40, write=True),
              work=two_steps(43, 7), a="7 = 3 and 4 · 43 − 3 = 40 · 40 − 4 = 36",
              notes="ASK: 'How many to get from 43 back to 40?' (3). 'So 7 is 3 and ...?' (4). Partners draw the 2 jumps and say: 'I subtract 3 to reach the ten, then subtract another 4.'"),
-        dict(prompt="Use the number line.", svg=bridge_line(16, 22, unit=50),
-             work=eqs("22 − 2 = {S} &nbsp; 22 − 3 = {S}", "22 − 5 = {S} &nbsp; 22 − 6 = {S}"), a="20 · 19 · 17 · 16",
-             notes="SAY: '22 − 2 lands on the ten: 20.' ASK: 'What about 22 − 3? We cross the ten.' Point: 20, then 19. Watch for 29: 'Going back from 20 comes 19.'"),
+        dict(prompt="Use the number line.", svg=bridge_line(26, 32, unit=50),
+             work=eqs("32 − 2 = {S} &nbsp; 32 − 3 = {S}", "32 − 5 = {S} &nbsp; 32 − 6 = {S}"), a="30 · 29 · 27 · 26",
+             notes="SAY: '32 − 2 lands on the ten: 30.' ASK: 'What about 32 − 3? We cross the ten.' Point: 30, then 29. Watch for 39: 'Going back from 30 comes 29.'"),
         dict(prompt="What do you notice? What comes next?", work=eqs("43 − 5 = {S} &nbsp; 53 − 5 = {S}", "63 − 5 = {S} &nbsp; {S} − 5 = {S}"), a="38 · 48 · 58 · 73 − 5 = 68",
              notes="ASK: 'What stays the same? The ones answer is 8 each time. The tens go up by 1.' Next: 73 − 5 = 68."),
-        dict(prompt="Find the missing number.", svg=bridge_line(23, 33, hops=[(30, 23)], unit=36),
+        dict(prompt="Find the missing number.", svg=pad_top(bridge_line(23, 33, hops=[(30, 23)], unit=36)),
              work=eq("32 − {B} = 30 − 7"), a="30 − 7 = 23, so 32 − 9 = 23. The missing number is 9.",
              notes="ASK: 'What is 30 − 7?' (23). 'So 32 take away what lands on 23?' Count the jumps from 32 back to 23: 9. Or: 32 is 2 more than 30, so take 2 more: 9."),
     ],
@@ -74,7 +82,7 @@ L = dict(
         dict(stars=2, prompt="Use base 10. Work out 31 − 4.", svg=fit(to_chart([(3, 1)], s=13, cs=21, write=True), 300),
              work=eq("31 − 4 = {B}"), a="Exchange: 2 tens and 11 ones. 11 − 4 = 7. 31 − 4 = 27"),
         dict(stars=2, prompt="Complete the subtractions.", work=eqs("14 − 9 = {S} &nbsp; 17 − 8 = {S}", "15 − 7 = {S} &nbsp; 12 − 3 = {S}"), a="5 · 9 · 8 · 9"),
-        dict(stars=2, prompt="Complete the subtractions.", work=eqs("31 − 7 = {S} &nbsp; 46 − 9 = {S}", "32 − 8 = {S} &nbsp; 74 − 9 = {S}"), a="24 · 37 · 24 · 65"),
+        dict(stars=2, prompt="Complete the subtractions.", work=eqs("31 − 7 = {S} &nbsp; 64 − 9 = {S}", "32 − 8 = {S} &nbsp; 74 − 9 = {S}"), a="24 · 55 · 24 · 65"),
         dict(stars=3, prompt="Tiny says: “34 − 7 = 33, because 7 − 4 = 3.” Is Tiny correct?", svg=bridge_line(26, 34, ring=30, unit=40, write=True),
              work=yes_no() + eq("34 − 7 = {B}"), a="No. Tiny took 4 from 7. 34 − 4 = 30, 30 − 3 = 27."),
         dict(stars=3, prompt="Use the digit cards to make a subtraction: 2-digit − 1-digit.", svg=digit_row([6, 7, 2]),
@@ -98,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 36 − 8: split 8 into 6 and 2, 36 − 6 = 30, 30 − 2 = 28. Stop on the ten.</div>
 <h4>Key model</h4><p>Part-whole (split the number taken away) and a 2-jump number line; base 10 for the exchange.</p>
 <h4>Avoid</h4><p>Column subtraction and borrowing notation. One big uncontrolled jump.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from a multiple of 10: 40 − 6 = 34.</li><li>Partition: 8 is 6 and 2.</li><li>Reach the ten: 15 − 5 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> bridging fails if students cannot reach the ten. Secure “how many to get to the ten?” first (32 to 30 is 2). Use the TA pre-teach number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>cross a ten</b> = stop on the ten on the way</li><li><b>exchange</b> = swap a ten for ten ones</li></ul>
@@ -107,12 +115,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count back across a ten (33 − 5); link to 13 − 5.</li><li>Find how many to get to the ten (45 to 40 is 5).</li><li>Split the number taken away (8 = 5 and 3).</li><li>Jump to the ten, then the rest.</li><li>Show the base 10 exchange; compare methods.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Can't take 7 from 3”:</b> “You can. Cross the ten. Jump to 20 first.”</li><li><b>Splits the wrong number:</b> “Split the number we take away.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says how many to reach the ten, partner B says the rest. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Gets to 20 then says 29:</b> “Going back from 20 comes 19.” Point along the line.</li><li><b>One jump past the ten:</b> “First stop on the ten, then finish.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Gets to 30 then says 39:</b> “Going back from 30 comes 29.” Point along the line.</li><li><b>One jump past the ten:</b> “First stop on the ten, then finish.”</li></ul>
 <h4>If stuck</h4><p>Give the small fact first (13 − 5), then add a ten and repeat (23 − 5).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10, part-whole mats and 0 to 100 number lines on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: split, jump to the ten, subtract the rest. Leave base 10 (★★ 4), the bigger numbers and the digit cards until bridging is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>36 − 8: 8 = 6 and 2, 30, 28. Shows: partitions and bridges the ten.</li><li>46 − 9 = 37 and a method choice. Shows: chooses an efficient method.</li></ul>
-<h4>Show call</h4><p>Show 45 − 8: “How do we split 8 to reach 40? Where do we land?” (5 and 3, 40, 37)</p>""",
+<h4>Show call</h4><p>Show 53 − 6: “How do we split 6 to reach 50? Where do we land?” (3 and 3, 50, 47)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I subtract ___ to reach the ten, then subtract another ___.”</p><h4>Support</h4><p>Base 10, part-whole mats and number lines on the tables.</p>""",
 }
@@ -124,16 +132,16 @@ for p, g in zip(L["prereq"], [
         tier2="Break a stick of 8 cubes into 6 and the rest.", watch="Writing 14 (added). Response: “8 is the whole. The parts are smaller.”"),
     _gd(point="Take away the ones to land on the ten.", say="“15 take away 5 lands on?”", ell="Frame: “15 take away 5 is 10.”",
         tier2="Show 15 on a ten frame plus 5; remove the 5.", watch="Writing 20 or 11. Response: “Take away all 5 ones. What is left?”",
-        stuck="Gate: if reaching the ten is not secure, practise “32 to 30 is 2” on the TA pre-teach number line."),
+        stuck="Gate: if reaching the ten is not secure, practice “32 to 30 is 2” on the TA pre-teach number line."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Split the number you take away so the first jump lands on the ten.",
                        ell="Pre-teach 3 words only: partition, cross a ten, exchange. Point to the ringed ten on the line.",
-                       student="“I subtract 6 to reach the ten, then subtract another 2.” Rehearse: choral, partner, on your own.",
-                       tier2="Model with a real number line and 2 coloured jumps. Keep the part-whole beside it.")
+                       student="“I subtract 5 to reach the ten, then subtract another 2.” Rehearse: choral, partner, on your own.",
+                       tier2="Model with a real number line and 2 colored jumps. Keep the part-whole beside it.")
 for p, g in zip(L["ido"], [
     _gd(point="Split to reach the ten, then subtract the rest.", say="“How many to get back to 40?”", student="“I subtract 5 to reach the ten, then subtract another 3.”",
         steps="1. How many to reach 40? 5. 2. Split 8: 5 and 3. 3. 45 − 5 = 40. 4. 40 − 3 = 37.",
-        ell="Point to the ringed 40: “the ten”. Students repeat the stem.", tier2="Use 2 colours for the 2 jumps.",
+        ell="Point to the ringed 40: “the ten”. Students repeat the stem.", tier2="Use 2 colors for the 2 jumps.",
         watch="Splitting 45 instead of 8. Response: “Split the number we take away.”"),
     _gd(point="Base 10: exchange a ten when there are not enough ones.", say="“3 ones. Can we take 7?”", student="“I exchange 1 ten for 10 ones. 13 − 7 = 6.”",
         ell="Act out “not enough”: try to take 7 cubes from 3.", tier2="Swap a real rod for 10 cubes.",
@@ -143,8 +151,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="Split 7 into 3 and 4 to reach 40.", say="“How many from 43 back to 40?”", student="“I subtract 3 to reach the ten, then subtract another 4.”",
         ell="Partners: A says the first jump, B the second.", tier2="Give the first part (3); they find the second.",
         watch="Landing on 44 or 30. Response: “Stop on 40 first. Then 4 more back.”"),
-    _gd(point="Land on the ten, then cross it.", say="“22 − 2 lands on the ten. What about 22 − 3?”", ell="Frame: “22 take away 3 is ___.”",
-        tier2="Finger on 22; count back aloud.", watch="Saying 29 after 20. Response: “Going back from 20 comes 19.”"),
+    _gd(point="Land on the ten, then cross it.", say="“32 − 2 lands on the ten. What about 32 − 3?”", ell="Frame: “32 take away 3 is ___.”",
+        tier2="Finger on 32; count back aloud.", watch="Saying 39 after 30. Response: “Going back from 30 comes 29.”"),
     _gd(point="Pattern: the ones answer stays, the tens go up.", say="“What stays the same? What comes next?”", student="“The answer always ends in 8.”",
         ell="Frame: “The ones are 8. The tens go up by 1.”", tier2="Do 13 − 5 = 8 first, then add a ten each time.",
         watch="Writing 48, 58 for 43 − 5. Response: “Did we cross the ten? 43 − 3 = 40, then 2 more.”"),

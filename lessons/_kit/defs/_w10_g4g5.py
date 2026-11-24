@@ -185,7 +185,7 @@ def digit_sum(n, fs=30, blank=True):
 
 # ---------------------------------------------------------------- arrays for factor pairs
 def arrays(n, pairs, r=9, gap=24, label=True, fs=22):
-    """Dot rectangles for n: one for each (rows, cols) in pairs, side by side, labelled rows × cols."""
+    """Dot rectangles for n: one for each (rows, cols) in pairs, side by side, labeled rows × cols."""
     body, x = "", 8
     H = 0
     for (a, b) in pairs:

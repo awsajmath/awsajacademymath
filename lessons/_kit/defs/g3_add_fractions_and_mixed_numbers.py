@@ -25,16 +25,16 @@ L = dict(
     ican="I can add a fraction to a whole number or a mixed number.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 12",
-    warm_domains=["Fractions", "Add", "Times", "Measure"],
+    warm_domains=["Place value", "Add", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'{E((2, 6), "+", (3, 6), "=", (None, 6), fs=26)}', a="5/6", slide="2/6 + 3/6 = ___"),
-             high=dict(q=f'{E((4, 10), "+", (5, 10), "=", (None, 10), fs=26)}', a="9/10", slide="4/10 + 5/10 = ___")),
-        dict(low=dict(q=f'<p class="big">25 + 10 = {SBOX}</p>', a="35", slide="25 + 10 = ___"),
-             high=dict(q=f'<p class="big">345 + 30 = {SBOX}</p>', a="375", slide="345 + 30 = ___")),
+        dict(low=dict(q=f'<p class="big">508 = 500 + {SBOX}</p>', a="8", slide="508 = 500 + ___"),
+             high=dict(q=f'Which is greater?{choices(["6 hundreds", "58 tens"])}', a="6 hundreds (600 > 580)", slide="Which is greater: 6 hundreds or 58 tens?")),
+        dict(low=dict(q=f'<p class="big">64 + 29 = {SBOX}</p>', a="93", slide="64 + 29 = ___"),
+             high=dict(q=f'<p class="big">538 + 276 = {SBOX}</p>', a="814", slide="538 + 276 = ___")),
         dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___")),
-        dict(low=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g"),
-             high=dict(q=f'Half of 1 kg.<p class="big">{SBOX} g</p>', a="500", slide="Half of 1 kg = ___ g")),
+             high=dict(q=f'<p class="big">7 × 7 = {SBOX}</p>', a="49", slide="7 × 7 = ___")),
+        dict(low=dict(q=f'4 dimes and 3 nickels.<p class="big">{SBOX} ¢</p>', a="55¢", slide="4 dimes and 3 nickels = ___ cents"),
+             high=dict(q=f'You have $1. You spend 65¢. What is left?<p class="big">{SBOX} ¢</p>', a="35¢", slide="You have $1. You spend 65¢. What is left? ___ cents")),
     ],
     prereq=[
         dict(q=f'Split it into a whole and a fraction. {pwf(M(3, 2, 5), [None, None], r=40, fs=22)}', a="3 and 2/5", slide="Split 3 2/5 into a whole and a fraction."),
@@ -66,16 +66,16 @@ L = dict(
              svg=row(fnl(7, 2, lo=1, start=4, jump=6, w=460, fs=24, marks={4: M(1, 4, 7)}), E(M(1, 4, 7), "+", (6, 7), "=", M(None, None, 7), fs=34), gap=20),
              work=f'<p class="frame">I can partition 6/7 into {BOX} and {BOX}.</p>', a="Partition 6/7 into 3/7 and 3/7. 1 4/7 + 6/7 = 2 3/7",
              notes="ASK: 'How many sevenths from 1 4/7 to 2?' (3). 'So partition 6/7 into 3/7 and 3/7.' Jump 3 to 2, then 3 more: 2 3/7."),
-        dict(prompt="Whitney says 1 2/5 + 1/5 = 4/5. Is Whitney correct?", svg=says("Whitney", [M(1, 2, 5), "+", (1, 5), "=", (4, 5)], w=300, fs=30),
-             work=yes_no() + f'<p class="frame">1 2/5 + 1/5 = {BOX}</p>', a="No. 1 2/5 + 1/5 = 1 3/5. Whitney added the whole to the numerator.",
-             notes="ASK: 'What does the 1 mean in 1 2/5?' (1 whole, not 1 fifth). SAY: 'Keep the whole. Add only the fractions: 1 3/5.'"),
+        dict(prompt="Whitney says 1 4/9 + 2/9 = 7/9. Is Whitney correct?", svg=says("Whitney", [M(1, 4, 9), "+", (2, 9), "=", (7, 9)], w=300, fs=30),
+             work=yes_no() + f'<p class="frame">1 4/9 + 2/9 = {BOX}</p>', a="No. 1 4/9 + 2/9 = 1 6/9. Whitney added the whole to the numerator.",
+             notes="ASK: 'What does the 1 mean in 1 4/9?' (1 whole, not 1 ninth). SAY: 'Keep the whole. Add only the fractions: 1 6/9.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Add 1 1/8 + 5/8.", svg=pic(mbar(8, 9, 5), E(M(1, 1, 8), "+", (5, 8), "=", M(None, None, 8))), work="", a="1 6/8"),
         dict(stars=1, prompt="Add 1 2/5 + 2/5.", svg=pic(mbar(5, 7, 2), E(M(1, 2, 5), "+", (2, 5), "=", M(None, None, 5))), work="", a="1 4/5"),
         dict(stars=1, prompt="Add 2 + 3/4.", svg=pic(mbar(4, 8, 3, h=32), E("2", "+", (3, 4), "=", M(None, None, None))), work="", a="2 3/4"),
-        dict(stars=2, prompt="Shade the bars. Add 2 3/8 + 2/8.", svg=pic(cbar(8, [], n=3, h=32, w=340, gap=10, write=True), E(M(2, 3, 8), "+", (2, 8), "=", M(None, None, 8), fs=30)),
-             work="", a="2 5/8"),
+        dict(stars=2, prompt="Shade the bars. Add 2 4/8 + 3/8.", svg=pic(cbar(8, [], n=3, h=32, w=340, gap=10, write=True), E(M(2, 4, 8), "+", (3, 8), "=", M(None, None, 8), fs=30)),
+             work="", a="2 7/8"),
         dict(stars=2, prompt="Start on 1 7/9. Jump forward 5/9.", svg=pic(fnl(9, 2, lo=1, start=7, jump=5, w=480, fs=24, marks={7: M(1, 7, 9)}), E(M(1, 7, 9), "+", (5, 9), "=", M(None, None, 9), fs=30)),
              work="", a="2 3/9"),
         dict(stars=2, prompt="Add 4 3/6 + 5/6.", svg=E(M(4, 3, 6), "+", (5, 6), "=", M(None, None, 6)), work=f'<p class="frame">3/6 + 5/6 = {SBOX}/6</p>', a="5 2/6 (3/6 + 5/6 = 8/6 = 1 2/6)"),
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> in 1 3/7 the 1 is a whole, not part of the fraction. Do not leave 1 6/5: regroup to 2 1/5.</div>
 <h4>Key model</h4><p>Bar model (one bar per whole) and a number line that starts on the mixed number (best for crossing a whole).</p>
 <h4>Avoid</h4><p>Subtracting fractions and different denominators. They come later.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a mixed number: 3 2/5 = 3 and 2/5.</li><li>Add same-denominator fractions: 2/5 + 2/5 = 4/5.</li><li>Improper to mixed: 7/5 = 1 2/5.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot partition a mixed number (3 2/5 → 3 + 2/5), stop and run the WR TA pre-teach first. Every method here depends on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole and a fraction</li><li><b>partition</b> = split into parts</li><li><b>improper fraction</b> = top bigger than bottom</li></ul>
@@ -111,11 +111,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction + whole, then fraction + mixed number without crossing. Leave the number line crossing and ★★★ reasoning until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/10 + 6/10 = 2 9/10. Shows: adding to a mixed number, no crossing.</li><li>1 4/5 + 3/5 = 2 2/5. Shows: crossing a whole and converting the improper part.</li></ul>
-<h4>Show call</h4><p>Whitney's 1 2/5 + 1/5 = 4/5. “What mistake has she made?” (She added the whole to the numerator; 1 3/5.)</p>""",
+<h4>Show call</h4><p>Whitney's 1 2/5 + 1/5 = 4/5. “What mistake has Whitney made?” (Whitney added the whole to the numerator; 1 3/5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade a strip for the fraction questions.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real dimes and nickels for the money row.")
 L["learn_guide"] = _gd(point="Keep the whole; add only the fractions; regroup when the fractions make a whole.", ell="Pre-teach 3 words only: mixed number, partition, improper fraction. Say “one and two sixths”.",
                        student="“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”",
                        tier2="Model before procedure: lay fraction strips so students see the whole stay and the fractions combine.")
@@ -151,7 +151,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Keep the 3 wholes; add the eighths.", say="“How many whole bars? Keep them.”",
         ell="Partners say the stem together: “The denominators are the same, so I add the numerators.”",
-        tier2="Cover the 3 full bars; students count only the coloured eighths on the last bar.",
+        tier2="Cover the 3 full bars; students count only the colored eighths on the last bar.",
         watch="Adding 3 to the numerator (8/8). Response: “The 3 is 3 whole bars. Keep them.”"),
     _gd(point="Keep the whole; add the fifths.", say="“What stays the same?”",
         ell="Frame: “The ___ stays the same. I add ___ fifths and ___ fifths.” Cold call, then choral.",
@@ -162,10 +162,10 @@ for p, g in zip(L["wedo"], [
         tier2="Use the bars: fill the second bar first, then put the leftover sevenths on the next bar.",
         watch="One big jump that miscounts across the whole. Response: “Stop at 2 first. How many jumps are left?”",
         stuck="Use the bars: fill the second bar first."),
-    _gd(point="Spot the error: the whole was added to the numerator.", student="“Whitney is wrong. The 1 is a whole. 1 2/5 + 1/5 = 1 3/5.”",
+    _gd(point="Spot the error: the whole was added to the numerator.", student="“Whitney is wrong. The 1 is a whole. 1 4/9 + 2/9 = 1 6/9.”",
         ell="Pre-teach “correct” and “wrong” with thumbs up and down. Frame: “Whitney is ___ because ___.”",
-        tier2="Build 1 2/5 with strips, add 1 fifth, and compare with Whitney's 4/5.",
-        watch="Agreeing with Whitney. Response: “What does the 1 mean in 1 2/5? Is it 1 fifth or 1 whole?”",
+        tier2="Build 1 4/9 with strips, add 2 ninths, and compare with Whitney's 7/9.",
+        watch="Agreeing with Whitney. Response: “What does the 1 mean in 1 4/9? Is it 1 ninth or 1 whole?”",
         reveals="Understands the whole in a mixed number."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -187,24 +187,24 @@ for p, g in zip(L["youdo"], [
         ell="Say “2 and 3 quarters” together; point to “and” in the answer.",
         tier2="Two full quarter strips and 3 quarter pieces on the table; say it as you place them.",
         watch="Writing 5/4 or 2/4. Response: “The 2 is 2 whole bars. Keep it as a whole.”"),
-    _gd(point="★★ Shade 2 3/8, then 2/8 more.",
-        steps="1. Shade 2 full bars. 2. Shade 3 eighths on the third bar. 3. Shade 2 more eighths. 4. Count: 2 and 5 eighths.",
+    _gd(point="★★ Shade 2 4/8, then 3/8 more.",
+        steps="1. Shade 2 full bars. 2. Shade 4 eighths on the third bar. 3. Shade 3 more eighths. 4. Count: 2 and 7 eighths.",
         tell="“A whole bar is all 8 parts. Shade 2 whole bars first.”",
-        ell="Point to “shade” and do the colouring gesture. Frame: “I shaded ___ bars and ___ eighths.”",
+        ell="Point to “shade” and do the coloring gesture. Frame: “I shaded ___ bars and ___ eighths.”",
         tier2="Shade 2 full bars first.",
-        watch="Shading 3 parts per bar. Response: “2 means 2 whole bars. Colour every part of them.”"),
+        watch="Shading 4 parts per bar. Response: “2 means 2 whole bars. Color every part of them.”"),
     _gd(point="★★ Number line across a whole: 2 3/9.",
         steps="1. Put a finger on 1 7/9. 2. Jump 2 ninths to 2. 3. Jump the last 3 ninths. 4. Write 2 3/9.",
         tell="“Start on 1 7/9, not 0. Stop at 2, then keep jumping.”",
         ell="Frame: “I can partition 5/9 into 2/9 and 3/9.” Rehearse with a partner first.",
         tier2="Draw each jump as an arc and count the arcs out loud; stop at 5.",
-        watch="Starting at 0.", reveals="Starts on the mixed number and regroups."),
+        watch="Starting at 0. Response: “Put your finger on 1 7/9 first. Jump from there.”", reveals="Starts on the mixed number and regroups."),
     _gd(point="★★ 3/6 + 5/6 = 8/6 = 1 2/6, so 5 2/6.",
         steps="1. “Keep the whole”: 4. 2. Add the fractions: 3/6 + 5/6 = 8/6. 3. 6/6 is 1 whole: 8/6 = 1 2/6. 4. 4 + 1 2/6 = 5 2/6.",
         tell="“Watch out: your fraction may be more than 1 whole. Change it and add the whole on.”",
         ell="Teach “more than 1 whole”: top bigger than bottom. Frame: “8/6 is 1 whole and ___ sixths.”",
         tier2="Two sixths strips: fill the first with 6 sixths, put the extra 2 on the second.",
-        watch="Leaving 4 8/6.", reveals="Converts the improper part."),
+        watch="Leaving 4 8/6. Response: “Is 8/6 more than 1 whole? Make the whole and add it to the 4.”", reveals="Converts the improper part."),
     _gd(point="★★★ Improve Tiny's answer: 5 13/10 = 6 3/10.", student="“13 tenths is 1 whole and 3 tenths.”",
         steps="1. Look at 13/10. 2. “10 tenths make 1 whole.” 3. 13/10 = 1 3/10. 4. 5 + 1 3/10 = 6 3/10.",
         tell="“Tiny's answer is not wrong, but the fraction is too big. Make a whole out of it.”",
@@ -217,7 +217,7 @@ for p, g in zip(L["youdo"], [
         tell="“The box is on the left. Do the adding on the right, then write the answer in the box.”",
         ell="Teach “equals” = “is the same as”. Students read the sentence aloud using those words.",
         tier2="Rewrite it the usual way on a whiteboard first: 2 5/8 + 7/8 = box.",
-        watch="Thinking the box must be on the right.", reveals="Reads = as “the same as”."),
+        watch="Thinking the box must be on the right, or writing 2 5/8. Response: “The = sign means is the same as. What is 2 5/8 + 7/8?”", reveals="Reads = as “the same as”."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Add a fraction to a mixed number, no crossing.",

@@ -61,7 +61,7 @@ def _item(it):
 
 def _body(it, ox, oy, size, sw=4):
     """draw one shape (polygon or circle / oval / semicircle) fitted in a size box at (ox, oy).
-    item keys: p, fill, rings (True or 'num'), vline (x in shape units), dots [(x, y, colour)], dash (outline only)."""
+    item keys: p, fill, rings (True or 'num'), vline (x in shape units), dots [(x, y, color)], dash (outline only)."""
     it = _item(it)
     p = it["p"]
     x0, y0, x1, y1 = _bounds(p)
@@ -206,7 +206,7 @@ def paper(cols=10, rows=7, cell=30, kind="square", draw=(), start=None, vline=No
 
 # ---------------------------------------------------------------- sorting hoops
 def hoops(labels, groups=None, w=260, h=200, gap=28, size=58, per=2, write=None):
-    """two (or more) labelled sorting hoops. labels: text or None (a blank label to write on).
+    """two (or more) labeled sorting hoops. labels: text or None (a blank label to write on).
     groups: one list of shape items per hoop (or None for empty hoops to write or draw in)."""
     pad, top = 8, 26
     body = ""

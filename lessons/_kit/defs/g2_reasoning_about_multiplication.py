@@ -1,7 +1,7 @@
 """G2 · Reasoning about multiplication.
 Sources: WRM Y3 Spring Block 1 Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two arrays side by side,
-each labelled with its multiplication, so students compare by structure (same factors swapped, or the same
+each labeled with its multiplication, so students compare by structure (same factors swapped, or the same
 factor with more lots), and bar models for sharing the same whole into more or fewer parts."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
@@ -13,7 +13,7 @@ RED, BLUE, YEL, GRN = "#e04a3a", "#2f86d6", "#f2c300", "#3a9a4a"
 
 
 def label(s, text, size=26):
-    """a picture with its calculation written underneath, centred."""
+    """a picture with its calculation written underneath, centered."""
     W = max(_w(s), 14 * len(text) + 10)
     t = svg._svg(W, size + 12, f'<text x="{W/2}" y="{size+4}" {_F} font-size="{size}" font-weight="700" text-anchor="middle">{text}</text>')
     return svg.stack(_ctr(s, W), t, gap=8)
@@ -29,7 +29,7 @@ def _bottom(s, H):
 
 
 def compare(a, la, b, lb, gap=46):
-    """two pictures side by side, each labelled underneath, bottoms lined up."""
+    """two pictures side by side, each labeled underneath, bottoms lined up."""
     A, B = label(a, la), label(b, lb)
     H = max(_h(A), _h(B))
     return svg.side_by_side(_bottom(A, H), _bottom(B, H), gap=gap)
@@ -52,7 +52,7 @@ def bar(whole, n, w=300, h=46, show=True, color="#fdeebd"):
 
 
 def bars(whole, n1, n2, show=True, w=200):
-    """two bar models of the same whole, side by side, each labelled with its division."""
+    """two bar models of the same whole, side by side, each labeled with its division."""
     a = label(bar(whole, n1, w, show=show), f'{whole} ÷ {n1}', 24)
     b = label(bar(whole, n2, w, show=show), f'{whole} ÷ {n2}', 24)
     return svg.side_by_side(a, b, gap=40)
@@ -86,16 +86,16 @@ L = dict(
     ican="I can compare multiplications and divisions with <, > or =.",
     ccss="2.OA.C.4, 3.OA.B.5",
     wrm="WRM Year 3 · Spring Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Time", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 3s.<p class="big">3, 6, 9, {SBOX}</p>', a="12", slide="Count in 3s: 3, 6, 9, ___"),
-             high=dict(q=f'Count in 4s.<p class="big">12, 16, 20, {SBOX}</p>', a="24", slide="Count in 4s: 12, 16, 20, ___")),
+        dict(low=dict(q=f'<p class="big">5 tens and 7 ones = {SBOX}</p>', a="57", slide="5 tens and 7 ones = ___"),
+             high=dict(q=f'<p class="big">900 + 4 = {SBOX}</p>', a="904", slide="900 + 4 = ___")),
         dict(low=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___"),
              high=dict(q=f'<p class="big">37 + 20 = {SBOX}</p>', a="57", slide="37 + 20 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 4 = {SBOX}</p>', a="8", slide="2 × 4 = ___"),
-             high=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1000", slide="1 kg = ___ g")),
+        dict(low=dict(q=f'Half past 6 is 6:{SBOX}', a="30", slide="Half past 6 is 6:___"),
+             high=dict(q=f'Quarter past 7 is 7:{SBOX}', a="15", slide="Quarter past 7 is 7:___")),
+        dict(low=dict(q=f'Write g or kg.<p>A bag of rice is 2 {SBOX}. A pencil is 5 {SBOX}.</p>', a="2 kg, 5 g", slide="Write g or kg: a bag of rice is 2 ___, a pencil is 5 ___"),
+             high=dict(q=f'A cat is about…{choices(["4 g", "4 kg", "40 kg"])}', a="4 kg", slide="A cat is about 4 g, 4 kg or 40 kg?")),
     ],
     prereq=[
         dict(q=f'What does <b>5 × 4</b> mean?{choices(["5 lots of 4", "5 + 4"])}', a="5 lots of 4", slide="What does 5 × 4 mean?  5 lots of 4, or 5 + 4?"),
@@ -105,14 +105,14 @@ L = dict(
     ],
     intro=dict(
         vocab=[("lots of", "groups of"), ("factor", "a number we multiply"), ("commutative", "swap the order, same answer")],
-        svg=compare(array(3, 5, r=11, gap=30), "3 × 5", array(5, 3, r=11, gap=30, color=BLUE), "5 × 3", gap=70),
-        rule="Turn the array: 3 × 5 = 5 × 3. Swap the factors, the answer stays the same. Same factor? Compare the other number.",
+        svg=compare(array(2, 4, r=11, gap=30), "2 × 4", array(4, 2, r=11, gap=30, color=BLUE), "4 × 2", gap=70),
+        rule="Turn the array: 2 × 4 = 4 × 2. Swap the factors, the answer stays the same. Same factor? Compare the other number.",
         stem="___ lots of ___. The factors are the same the other way round, so they are equal.",
     ),
     ido=[
-        dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(5, 4), "5 × 4", array(4, 5, color=BLUE), "4 × 5")),
-             work=cmp("5 × 4", "4 × 5"), a="5 × 4 = 4 × 5 (20 = 20)",
-             notes="DO: Point to the rows. SAY: '5 lots of 4.' Then the other array: '4 lots of 5.' Turn the first array (or rotate your hand). SAY: 'It is the same array turned round. The factors are the same, just swapped. So they are equal.' Write =. ASK: 'Did we need to work it out?' (No.)"),
+        dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(4, 3), "4 × 3", array(3, 4, color=BLUE), "3 × 4")),
+             work=cmp("4 × 3", "3 × 4"), a="4 × 3 = 3 × 4 (12 = 12)",
+             notes="DO: Point to the rows. SAY: '4 lots of 3.' Then the other array: '3 lots of 4.' Turn the first array (or rotate your hand). SAY: 'It is the same array turned round. The factors are the same, just swapped. So they are equal.' Write =. ASK: 'Did we need to work it out?' (No.)"),
         dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(2, 6, color=GRN), "2 × 6", array(2, 7, color=GRN), "7 × 2")),
              work=cmp("2 × 6", "7 × 2"), a="2 × 6 < 7 × 2 (12 < 14)",
              notes="THINK ALOUD: 'Is there a factor that is the same? Yes, 2. So I compare the other numbers: 6 lots of 2 and 7 lots of 2. 7 lots of 2 is more.' Write <. SAY: 'The picture of 2 × 6 is not smaller by luck: it has one fewer column of 2.'"),
@@ -127,9 +127,9 @@ L = dict(
         dict(prompt="Write &lt;, &gt; or =.", svg=roomy(compare(array(5, 6, r=10, gap=26), "5 × 6", array(4, 6, r=10, gap=26, color=BLUE), "4 × 6")),
              work=cmp("5 × 6", "4 × 6"), a="5 × 6 > 4 × 6 (30 > 24)",
              notes="ASK: 'Which factor is the same?' (6). 'So compare the other one: 5 lots of 6 or 4 lots of 6?' Cold call one student to say the sentence: '5 lots of 6 is more than 4 lots of 6.'"),
-        dict(prompt="Write &lt;, &gt; or =.", svg=roomy(bars(18, 2, 3)),
+        dict(prompt="Write &lt;, &gt; or =.", svg=roomy(bars(18, 2, 3, show=False)),
              work=cmp("18 ÷ 2", "18 ÷ 3"), a="18 ÷ 2 > 18 ÷ 3 (9 > 6)",
-             notes="ASK: 'Same whole? How many parts in each?' Partners: A says 'fewer parts', B says 'so each part is bigger'. Then check with the bars: 9 and 6."),
+             notes="ASK: 'Same whole? How many parts in each?' Partners: A says 'fewer parts', B says 'so each part is bigger'. Then check: 18 ÷ 2 = 9 and 18 ÷ 3 = 6. Write 9 and 6 in the bars."),
         dict(wide=True, prompt="Write a number to make it true. Draw it.",
              svg=roomy(compare(array(3, 8, r=10, gap=27), "3 lots of 8", draw_box(250, 92), "? lots of 8", gap=60)),
              work=f'<p class="frame">3 × 8 &gt; 8 × {BOX}</p>', a="0, 1 or 2 (any number less than 3)",
@@ -144,18 +144,18 @@ L = dict(
              a="= · < · >"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("4 × 3", "2 × 6") + cmp("8 × 3", "4 × 6") + cmp("5 × 3", "3 × 4"),
              a="= · = · >"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("24 ÷ 2", "24 ÷ 3") + cmp("30 ÷ 10", "30 ÷ 6") + cmp("20 ÷ 2", "20 ÷ 5"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("24 ÷ 2", "24 ÷ 3") + cmp("30 ÷ 10", "30 ÷ 6") + cmp("16 ÷ 2", "16 ÷ 4"),
              a="> · < · >"),
         dict(stars=2, prompt="Share 12 slices into 4 bowls, or onto 3 plates. Which has more: a bowl or a plate?",
              svg=bars(12, 4, 3, show=False),
              work=f'<p class="frame">12 ÷ 4 = {BOX}</p><p class="frame">12 ÷ 3 = {BOX}</p>' + choices(["bowl", "plate"]),
              a="3 · 4 · a plate (4 > 3)"),
-        dict(stars=3, prompt="Tiny says 6 × 3 is more than 3 × 6. Is Tiny correct?",
-             svg=svg.speech("Tiny", "6 × 3 is more. It starts with 6.", 290),
-             work=yes_no() + cmp("6 × 3", "3 × 6"), a="No. The factors are swapped, so they are equal: 18 = 18"),
+        dict(stars=3, prompt="Tiny says 8 × 4 is more than 4 × 8. Is Tiny correct?",
+             svg=svg.speech("Tiny", "8 × 4 is more. It starts with 8.", 290),
+             work=yes_no() + cmp("8 × 4", "4 × 8"), a="No. The factors are swapped, so they are equal: 32 = 32"),
         dict(stars=3, prompt="Write a number to make it true.",
-             work=f'<p class="frame">7 × 3 &gt; {BOX} × 3</p><p class="frame">4 × 5 = 5 × {BOX}</p><p class="frame">2 × 9 &lt; {BOX} × 2</p>',
-             a="any number 0 to 6 · 4 · 10 or more"),
+             work=f'<p class="frame">7 × 3 &gt; {BOX} × 3</p><p class="frame">6 × 4 = 4 × {BOX}</p><p class="frame">2 × 9 &lt; {BOX} × 2</p>',
+             a="any number 0 to 6 · 6 · 10 or more"),
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =. How do you know?",
@@ -176,7 +176,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> reason, do not always calculate. Use commutativity (4 × 5 = 5 × 4) and the same factor (compare the other number). Same whole shared into more parts gives smaller parts.</div>
 <h4>Key model</h4><p>Arrays turned round to show a × b = b × a; bar models for division shares.</p>
 <h4>Avoid</h4><p>Formal column multiplication (a later step). Accepting “it looks bigger”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read × as “lots of”: 5 × 4 is 5 lots of 4.</li><li>Match an array to a multiplication: 2 rows of 5 is 2 × 5.</li><li>Recall a fact: 4 × 5 = 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say what 5 × 4 means as “5 lots of 4”, reasoning will not work. Run the TA pre-teach first: arrange 15 cubes into 5 groups of 3, then 3 groups of 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>lots of</b> = groups of</li><li><b>factor</b> = a number we multiply</li><li><b>commutative</b> = swap the order, same answer</li></ul>
@@ -194,7 +194,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ lots of ___.” “The factors are the same the other way round, so they are equal.” “7 lots of 2 is more than 6 lots of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 3s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read × as “lots of”.", say="“What does 5 × 4 mean?”",
         ell="Chorus: “5 lots of 4.” Point to 5 groups of 4 cubes.",
@@ -215,10 +215,10 @@ L["learn_guide"] = _gd(point="Turn an array round: the total stays the same, so 
                        student="“___ lots of ___. The factors are the same the other way round, so they are equal.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the array in counters, then turn it so students SEE it is the same before writing a sign.")
 for p, g in zip(L["ido"], [
-    _gd(point="Commutativity: 5 × 4 = 4 × 5.", say="“Read it as lots of. Are the factors the same, just swapped?”",
-        student="“5 lots of 4 and 4 lots of 5. The factors are the same the other way round, so they are equal.”",
-        ell="Point to the rows, say “5 lots of 4”, then compare. Pre-teach the signs: “less than”, “greater than”, “equal to”.",
-        tier2="Build 5 rows of 4 counters on paper and turn the paper round.",
+    _gd(point="Commutativity: 4 × 3 = 3 × 4.", say="“Read it as lots of. Are the factors the same, just swapped?”",
+        student="“4 lots of 3 and 3 lots of 4. The factors are the same the other way round, so they are equal.”",
+        ell="Point to the rows, say “4 lots of 3”, then compare. Pre-teach the signs: “less than”, “greater than”, “equal to”.",
+        tier2="Build 4 rows of 3 counters on paper and turn the paper round.",
         watch="“This side has more” (judging by shape). Response: “Turn the array. Count both.”"),
     _gd(point="Same factor: compare the other number.", say="“Same number here, so compare the other one.”",
         student="“7 lots of 2 is more than 6 lots of 2.”",
@@ -271,7 +271,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Are the factors swapped? Write =. 2. Is one factor the same? Compare the other. 3. Write the sign.",
         tell="“Look before you work it out. Check for swapped or same numbers.”",
         ell="Pre-teach “swapped” by swapping two cards. Students say “swapped” or “same” for each one.",
-        tier2="Highlight the matching factor on each line with a colour.",
+        tier2="Highlight the matching factor on each line with a color.",
         watch="Working out every fact in full. Response: “Which number is the same? Do you need to calculate?”"),
     _gd(point="★★ No shared factor: work out both or use a known fact (4 × 3 = 12 = 2 × 6).",
         steps="1. Check for swapped or same factors. 2. If none, work out each side. 3. Compare the totals.",
@@ -296,7 +296,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read both as “lots of”. 2. Are the factors swapped? 3. Work out both to check. 4. Is Tiny correct?",
         tell="“The first number does not decide. Check both totals.”",
         ell="Pre-teach “correct” = right. Frame: “Tiny is not correct because ___.”",
-        tier2="Build 6 × 3 with counters and turn it to 3 × 6.",
+        tier2="Build 8 × 4 with counters and turn it to 4 × 8.",
         watch="Agreeing with Tiny. Response: “Turn the array. Did any counters change?”",
         reveals="Whether the student uses commutativity to reason."),
     _gd(point="★★★ Reason to find all the missing numbers.", say="“Is there more than one answer?”",

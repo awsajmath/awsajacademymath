@@ -1,4 +1,4 @@
-"""Shared drawings for the G3 place value lessons (WRM Y4 Autumn Block 1): number lines to 1,000 (labelled or blank
+"""Shared drawings for the G3 place value lessons (WRM Y4 Autumn Block 1): number lines to 1,000 (labeled or blank
 marks, arrows, write-in boxes), thousand cubes, 1,000 place value counters, the Th | H | T | O chart, ten frames of
 100-counters, jars of 1,000, number tracks and the Gattegno chart. Not a lesson file (leading underscore)."""
 import svg
@@ -27,7 +27,7 @@ def nline(start, end, n, labels="ends", arrows=(), boxes=(), W=640, unit="", fs=
     """Number line from start to end with n equal intervals.
     labels: "ends", "all", "none" or a list of values to print under their marks.
     arrows: list of (value, text). text None = empty box to write in; '' = arrow only; 'A' etc. = printed in a box.
-    boxes: values whose (unlabelled) marks get an empty write-in box underneath.
+    boxes: values whose (unlabeled) marks get an empty write-in box underneath.
     jumps: draw count-on arcs from start up to this value (one per interval).
     hl: index of one interval to highlight (bracket above it).
     extra_marks: values that get a mark even when n=1 (e.g. a midpoint mark)."""
@@ -132,7 +132,7 @@ def _counter(cx, cy, r, kind, grey=False):
 
 
 def counters_row(kind, n, r=20, gap=8, cols=None):
-    """n labelled counters of one kind, in rows of `cols` (default: one row)."""
+    """n labeled counters of one kind, in rows of `cols` (default: one row)."""
     cols = cols or n
     b = "".join(_counter(4 + r + (i % cols) * (2 * r + gap), 4 + r + (i // cols) * (2 * r + gap), r, kind) for i in range(n))
     rows = (n + cols - 1) // cols
@@ -157,7 +157,7 @@ def frames100(nframes, cell=30, per_row=2):
 # ---------------------------------------------------------------- Th | H | T | O chart
 def pv4(th, h, t, o, mode="counters", cw=108, foot=None, body=None):
     """place value chart Thousands | Hundreds | Tens | Ones.
-    mode: counters (coloured, labelled), grey (unlabelled: the column gives the value), base10, digits, blank."""
+    mode: counters (colored, labeled), gray (unlabeled: the column gives the value), base10, digits, blank."""
     hh = 32
     bh = body or {"base10": 150, "digits": 64, "blank": 120}.get(mode, 112)
     b = ""

@@ -20,16 +20,16 @@ L = dict(
     ican="I can find 1, 10, 100 or 1,000 more or less than a number.",
     ccss="2.NBT.B.8, 4.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 8",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Data", "Times", "Time"],
     warm=[
-        dict(low=dict(q=f'Count in 1,000s.<p class="big">2,000, 3,000, {SBOX}</p>', a="4,000", slide="Count in 1,000s: 2,000, 3,000, ___"),
-             high=dict(q=f'What is the <b>7</b> worth in 3,724?{choices([7, 70, 700])}', a="700", slide="What is the 7 worth in 3,724?  7, 70 or 700?")),
-        dict(low=dict(q=f'<p class="big">70 + 20 = {SBOX}</p>', a="90", slide="70 + 20 = ___"),
-             high=dict(q=f'<p class="big">340 + 200 = {SBOX}</p>', a="540", slide="340 + 200 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">4 × 100 = {SBOX}</p>', a="400", slide="4 × 100 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 m", "1 km"])}', a="1 km", slide="Which is longer: 1 m or 1 km?"),
-             high=dict(q=f'<p class="big">1 km = {SBOX} m</p>', a="1,000", slide="1 km = ___ m")),
+        dict(low=dict(q=f'<p class="big">5/7 − 2/7 = {SBOX}</p>', a="3/7", slide="5/7 − 2/7 = ___"),
+             high=dict(q=f'<p class="big">1 − 5/8 = {SBOX}</p>', a="3/8", slide="1 − 5/8 = ___")),
+        dict(low=dict(q=f'Class vote: lions 13, camels 8. How many more chose lions?<p class="big">{SBOX}</p>', a="5", slide="Class vote: lions 13, camels 8. How many more chose lions?"),
+             high=dict(q=f'Class vote: lions 13, camels 8, falcons 11. How many votes in all?<p class="big">{SBOX}</p>', a="32", slide="Class vote: lions 13, camels 8, falcons 11. How many votes in all?")),
+        dict(low=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___"),
+             high=dict(q=f'<p class="big">8 × 8 = {SBOX}</p>', a="64", slide="8 × 8 = ___")),
+        dict(low=dict(q=f'Quarter past 2.<p class="big">2:{SBOX}</p>', a="15", slide="Quarter past 2 = 2:___"),
+             high=dict(q=f'The minute hand points to 11. It is<p class="big">9:{SBOX}</p>', a="55", slide="The minute hand points to 11. It is 9:___")),
     ],
     prereq=[
         dict(q=f'How many <b>hundreds</b> are in 3,615?<p class="big">{SBOX}</p>', a="6", slide="How many hundreds are in 3,615?"),
@@ -79,7 +79,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete the table.", svg=ml_table(2906), work="", a="2,806 · 2,896 · 2,906 · 2,916 · 3,006"),
         dict(stars=3, prompt="Rosie says 100 more than 8,950 is 8,1050. Is Rosie correct?", work=yes_no() + f'<p class="frame">100 more than 8,950 is {BOX}</p>',
              a="No. 10 hundreds make 1 thousand: 9,050."),
-        dict(stars=3, prompt="Dora adds one more counter to 1,314. Circle the numbers she could make.",
+        dict(stars=3, prompt="Dora adds one more counter to 1,314. Circle the numbers Dora could make.",
              work=choices(["2,314", "1,404", "1,324", "1,315", "1,415"]), a="2,314 · 1,324 · 1,315 (not 1,404 or 1,415)"),
     ],
     exit=[
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> change only the matching column, and watch for an exchange when the column is 9 (or 0 for less).</div>
 <h4>Key model</h4><p>The Th | H | T | O place value chart with counters: add or take away one counter in the matching column.</p>
 <h4>Avoid</h4><p>Teaching it as written column addition or subtraction. Never give the rule “only one digit ever changes”: it fails on 100 more than 4,907 = 5,007.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a 4-digit number in a chart: 3,615 has 6 hundreds.</li><li>10 more or less to 1,000: 10 more than 132 is 142.</li><li>Exchange: ten tens make one hundred.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say how many hundreds or tens are in a 4-digit number, stay here. Run the WR TA Pre-teach and build the number in the chart before finding more or less.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column</b> = a place: thousands, hundreds, tens or ones</li><li><b>more / less</b> = add / take away one counter</li><li><b>exchange</b> = swap 10 for 1 in the next column</li></ul>
@@ -112,11 +112,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a place value chart and counters on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: more and less with no exchange, saying which column changed, and the more or less table. Leave the ★★★ reasoning (Rosie, Dora) until the chart method is secure. Keep the inverse: the exit ticket checks it.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>100 more than 3,904 = 4,004: hundreds and thousands changed. Shows: crossing a boundary and the 0 placeholder.</li><li>1,000 more than Ron's number is 3,942: Ron's number is 2,942. Shows: the inverse.</li></ul>
-<h4>Show call</h4><p>Display 4,907. “Find 100 more. Which columns change, and why do we write a 0?”</p>""",
+<h4>Show call</h4><p>Display 7,960. “Find 100 more. Which columns change, and why do we write a 0?” (8,060)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ more than ___ is ___. The ___ column changed.”</p><h4>Support</h4><p>A Th | H | T | O chart and place value counters on every table.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 3,724 and 340 + 200.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and a clock face.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a 4-digit number: 3,615 has 6 hundreds.", say="“How many thousands, hundreds, tens and ones in 3,615?”",
         ell="Point to each digit and say its column name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, column by column.",
@@ -172,13 +172,13 @@ for p, g in zip(L["youdo"], [
         watch="Writing 9,1 or 911. Response: “The hundreds are empty. Write 0 to hold the column.”"),
     _gd(steps="1. Read the heading. 2. Find the column (10 or 100). 3. Add or take away 1 there. 4. Write the number in the box.", tell="“Blue boxes are less. Green boxes are more. Watch for 9s and 0s.”",
         point="★★ The more or less table for 2,906.", ell="Read each heading aloud, then write.", tier2="Do the two easy boxes (10 more, 100 less) first.",
-        watch="10 less than 2,906: no tens, so exchange (2,896). Response: “No tens? Exchange 1 hundred.”", reveals="Whether the student can handle both exchanges."),
+        watch="For 10 less, writing 2,996 or saying “impossible” (no tens). Response: “No tens? Exchange 1 hundred for 10 tens first: 2,896.”", reveals="Whether the student can handle both exchanges."),
     _gd(steps="1. Build 8,950. 2. Add 1 hundred: 10 hundreds. 3. Exchange for 1 thousand. 4. Write the number with 4 digits.", tell="“A 4-digit number has only 4 digits. Is 8,1050 a real number?”",
         point="★★★ Spot the error: 8,1050 is not a number; 10 hundreds make 1 thousand.", student="“Rosie is wrong. Ten hundreds is one thousand, so it is 9,050.”",
         ell="Frame: “Rosie is wrong because ___.”", tier2="Build 8,950 with counters and add one hundred.", watch="Agreeing with Rosie. Response: “Can one column hold 10?”",
         reveals="Understands exchange, not just a rule."),
     _gd(steps="1. Add a 1,000 counter: write the number. 2. Do the same for 100, 10 and 1. 3. Circle the numbers you made.", tell="“One counter changes one column only.”",
-        point="★★★ One more counter in any column: 1,000, 100, 10 or 1 more.", ell="Frame: “If she adds a ___ counter, she makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
+        point="★★★ One more counter in any column: 1,000, 100, 10 or 1 more.", ell="Frame: “If Dora adds a ___ counter, Dora makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
         watch="Circling 1,404 (two columns changed). Response: “One counter changes one column.”", reveals="Can reason about all four columns. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

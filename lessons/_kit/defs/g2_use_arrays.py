@@ -31,16 +31,16 @@ L = dict(
     ican="I can read an array in rows and in columns.",
     ccss="2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 2",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Number", "Subtract", "Shapes", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">1 more than 59 = {SBOX}</p>', a="60", slide="1 more than 59 = ___"),
              high=dict(q=f'<p class="big">10 more than 295 = {SBOX}</p>', a="305", slide="10 more than 295 = ___")),
-        dict(low=dict(q=f'<p class="big">4 + 4 + 4 = {SBOX}</p>', a="12", slide="4 + 4 + 4 = ___"),
-             high=dict(q=f'<p class="big">48 + 6 = {SBOX}</p>', a="54", slide="48 + 6 = ___")),
-        dict(low=dict(q=f'<p class="big">15 − 5 = {SBOX}</p>', a="10", slide="15 − 5 = ___"),
-             high=dict(q=f'<p class="big">72 − 8 = {SBOX}</p>', a="64", slide="72 − 8 = ___")),
+        dict(low=dict(q=f'<p class="big">78 − 35 = {SBOX}</p>', a="43", slide="78 − 35 = ___"),
+             high=dict(q=f'<p class="big">91 − 46 = {SBOX}</p>', a="45", slide="91 − 46 = ___")),
+        dict(low=dict(q=f'A quadrilateral has {SBOX} sides.', a="4", slide="A quadrilateral has ___ sides."),
+             high=dict(q=f'A cuboid has {SBOX} edges.', a="12", slide="A cuboid has ___ edges.")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([10, 10, 1])}</div><p class="big">{SBOX}¢</p>', a="21¢", slide="2 dimes and a penny. How much?"),
-             high=dict(q=f'How much?<div class="vis">{coins([25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="40¢", slide="A quarter, a dime and a nickel. How much?")),
+             high=dict(q=f'How much?<div class="vis">{coins([25, 25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="65¢", slide="2 quarters, a dime and a nickel. How much?")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 lots of 2 = {SBOX}</p>', a="8", slide="4 lots of 2 = ___"),
@@ -66,14 +66,14 @@ L = dict(
              work=frame(f'{BOX} rows of {BOX}: {BOX} × {BOX} = {BOX}') + frame(f'{BOX} columns of {BOX}: {BOX} × {BOX} = {BOX}'),
              a="3 rows of 4: 3 × 4 = 12. 4 columns of 3: 4 × 3 = 12",
              notes="Partner A sweeps across and says the rows fact. Partner B sweeps down and says the columns fact. ASK: 'Are the totals the same?' (12 and 12.)"),
-        dict(prompt="12 counters. Can you make 5 equal rows?", svg=scatter(12, w=320, h=120),
-             work=yes_no() + frame(f'I can make {BOX} rows of {BOX}.'), a="No (2 rows of 5 is 10, 2 left over). Yes: 2 rows of 6, 3 rows of 4, 4 rows of 3, 6 rows of 2",
-             notes="DO: Deal 12 counters into 5 rows: 3, 3, 2, 2, 2. ASK: 'Are the rows equal?' (No.) SAY: 'Not every number of rows works. Every row must be the same.' Then find one that works together: 3 rows of 4."),
+        dict(prompt="14 counters. Can you make 4 equal rows?", svg=scatter(14, w=320, h=120),
+             work=yes_no() + frame(f'I can make {BOX} rows of {BOX}.'), a="No (4 rows of 3 is 12, 2 left over). Yes: 2 rows of 7 or 7 rows of 2",
+             notes="DO: Deal 14 counters into 4 rows: 4, 4, 3, 3. ASK: 'Are the rows equal?' (No.) SAY: 'Not every number of rows works. Every row must be the same.' Then find one that works together: 2 rows of 7."),
         dict(prompt="Draw an array for 2 × 6.", svg=WR(draw_box(300, 170)),
              work=frame(f'There are {BOX} rows of {BOX}.') + frame(f'2 × 6 = {BOX}'), a="2 rows of 6. 2 × 6 = 12",
              notes="SAY: '2 × 6: 2 rows of 6.' Draw the first row of 6 dots together, then the second row lined up under it. ASK: 'Is every row the same? Are the columns straight?'"),
         dict(prompt="Tiny says 5 × 5 = 24. What mistake has Tiny made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
-             work=choices(["The rows are not equal.", "He counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
+             work=choices(["The rows are not equal.", "Tiny counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
              notes="ASK: 'Count each row.' (5, 5, 5, 5, 4.) SAY: 'The last row has 4. The rows are not equal, so it is not an array, and it is not 5 × 5.' ASK: 'What is 5 × 5?' (25.)"),
     ],
     youdo=[
@@ -92,7 +92,7 @@ L = dict(
              work=frame(f'The total is {BOX}.'), a="5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. The total is 20"),
         dict(stars=3, prompt="Tiny says 4 × 5 = 14. What mistake has Tiny made?", svg=arr(4, 5, r=12, gap=32, hollow=True),
              work=frame(f'The middle is {BOX}.') + frame(f'4 × 5 = {BOX}'), a="The middle is empty, so it is not an array. 4 × 5 = 20"),
-        dict(stars=3, prompt="Mo has 8 counters. He gets 10 more. What arrays can he make with all of them?", svg=arr(2, 4, r=12, gap=34),
+        dict(stars=3, prompt="Mo has 8 counters. Mo gets 10 more. What arrays can Mo make with all of them?", svg=arr(2, 4, r=12, gap=34),
              work=frame(f'Mo has {BOX} counters.') + mult() + mult(), a="18 counters. 2 × 9, 9 × 2, 3 × 6, 6 × 3 (also 1 × 18, 18 × 1)"),
     ],
     exit=[
@@ -111,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one array = two multiplications with the same total (3 × 5 = 5 × 3). Rows and columns must be equal and filled.</div>
 <h4>Key model</h4><p>Counters in an array, read by rows, then by columns.</p>
 <h4>Avoid</h4><p>Rushing to the × fact before saying the repeated addition. Saying the two facts give different totals.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equal groups: 4 lots of 2.</li><li>Repeated addition: 5 + 5 + 5.</li><li>Row or column?</li></ul>
 <div class="dnm"><b>Gate:</b> if “lots of” and repeated addition are not secure, stay here. Run the TA pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔</li><li><b>column</b> = goes down ↕</li><li><b>array</b> = equal rows and equal columns</li></ul>
@@ -125,11 +125,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables to build each array.</p>
 <h4>Skip if overloaded</h4><p>Protect: read rows, read columns, write both facts, and one non-example. Leave the card match and Mo's 18 until reading one array both ways is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 10: 4 × 10 = 40 and 10 × 4 = 40. Shows: one array as two facts.</li><li>12 counters, 5 equal rows? No: the rows would not be equal. Shows: reasoning about non-examples.</li></ul>
-<h4>Show call</h4><p>Show 4 rows of 10. “Say two multiplications for this array. How do you know they are equal?”</p>""",
+<h4>Show call</h4><p>Show 2 rows of 7. “Say two multiplications for this array. How do you know they are equal?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “I can see ___ × ___ and ___ × ___.” “They are equal because the total is the same.”</p><h4>Support</h4><p>Counters, squared paper and a ruler for drawing straight rows.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and a hundred square on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, base ten and a box on the table.")
 L["learn_guide"] = _gd(point="One array, two multiplications, same total.",
                        ell="Pre-teach 3 words only: row (sweep across), column (sweep down), array. Students copy the gesture as they say the word.",
                        student="“There are ___ rows of ___. There are ___ columns of ___.” Rehearse: choral, partner, on your own.",
@@ -168,11 +168,11 @@ for p, g in zip(L["wedo"], [
         ell="Partners use the frame: “There are ___ rows of ___.” then “___ columns of ___.”",
         tier2="Give a 3 × 4 array of counters; move a ruler across, then down.",
         watch="Writing 3 × 4 twice. Response: “Now count the columns. How many columns?”"),
-    _gd(point="Not every number of rows works: rows must be equal.", say="“Deal them into 5 rows. Are the rows equal?”",
-        student="“No, I can't make 5 equal rows. I can make 3 rows of 4.”",
+    _gd(point="Not every number of rows works: rows must be equal.", say="“Deal them into 4 rows. Are the rows equal?”",
+        student="“No, I can't make 4 equal rows. I can make 2 rows of 7.”",
         ell="Pre-teach “left over”. Frame: “I can make ___ rows of ___.”",
-        tier2="Give 12 real counters to deal into 5 rows.",
-        watch="Saying yes and making rows of 3, 3, 2, 2, 2. Response: “Is every row the same?”"),
+        tier2="Give 14 real counters to deal into 4 rows.",
+        watch="Saying yes and making rows of 4, 4, 3, 3. Response: “Is every row the same?”"),
     _gd(point="Draw an array: rows first, lined up.", say="“2 × 6 is 2 rows of 6.”",
         student="“I drew 2 rows of 6. 2 × 6 = 12.”",
         ell="Frame: “I drew ___ rows of ___.”",
@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing 3 columns of 4 (reading rows). Response: “Columns go down. Count the lines down.”"),
     _gd(point="Both repeated additions and both facts.",
         steps="1. Columns: add 2 for each column. 2. Write the ×. 3. Rows: add 4 for each row. 4. Write the ×.",
-        tell="“Count the boxes: four boxes means four 2s.”",
+        tell="“Count the columns: four columns means four 2s.”",
         ell="Frame: “4 columns of 2 is ___. 2 rows of 4 is ___.”",
         tier2="Build it with 8 counters; move a column apart at a time.",
         watch="Writing 2 × 4 = 6 (adding the numbers). Response: “2 rows of 4. Count them: 8.”"),
@@ -235,7 +235,7 @@ for p, g in zip(L["youdo"], [
         tell="“Use all 18. Every row must be the same.”",
         ell="Frame: “Mo can make ___ rows of ___.”",
         tier2="Give 18 real counters to arrange.",
-        watch="Using 8 counters only. Response: “He gets 10 more. How many now?”",
+        watch="Using 8 counters only. Response: “Mo gets 10 more. How many now?”",
         reveals="Systematic search for arrays. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

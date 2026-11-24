@@ -97,16 +97,16 @@ L = dict(
     ican="I can count in 4s and use the 4 times-table.",
     ccss="2.OA.C.4, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 11",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Shapes", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 2s.<p class="big">6, 8, 10, {SBOX}</p>', a="12", slide="Count in 2s: 6, 8, 10, ___"),
-             high=dict(q=f'Count in 50s.<p class="big">50, 100, 150, {SBOX}</p>', a="200", slide="Count in 50s: 50, 100, 150, ___")),
+        dict(low=dict(q=f'<p class="big">7 tens and 4 ones = {SBOX}</p>', a="74", slide="7 tens and 4 ones = ___"),
+             high=dict(q=f'<p class="big">1 more than 399 = {SBOX}</p>', a="400", slide="1 more than 399 = ___")),
         dict(low=dict(q=f'<p class="big">8 + 4 = {SBOX}</p>', a="12", slide="8 + 4 = ___"),
              high=dict(q=f'<p class="big">46 + 30 = {SBOX}</p>', a="76", slide="46 + 30 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 × 5 = ___"),
-             high=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">100 cm = {SBOX} m</p>', a="1", slide="100 cm = ___ m")),
+        dict(low=dict(q=f'A rectangle has {SBOX} vertices.', a="4", slide="A rectangle has ___ vertices."),
+             high=dict(q=f'A triangle-based pyramid has {SBOX} edges.', a="6", slide="A triangle-based pyramid has ___ edges.")),
+        dict(low=dict(q=f'A spoon is about 30 {SBOX}. g or kg?', a="g", slide="A spoon is about 30 ___. g or kg?"),
+             high=dict(q=f'Which is the <b>lightest</b>?{choices(["2 kg", "20 g", "200 g"])}', a="20 g", slide="Which is the lightest: 2 kg, 20 g or 200 g?")),
     ],
     prereq=[
         dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
@@ -133,9 +133,9 @@ L = dict(
              svg=track4(["4", "8", "12", "", "", "24", "", "32", "", "40", "", "48"], per_row=6),
              work="", a="16, 20, 28, 36, 44",
              notes="Count in 4s together, finger on each box. ASK: 'What comes after 12? How do you know?' (add 4). Students write, then show."),
-        dict(prompt="7 bags. 4 apples in each bag. How many apples?", svg=groups(7, color=RED), work=mult(),
+        dict(prompt="7 plates. 4 apples on each plate. How many apples?", svg=groups(7, color=RED), work=mult(),
              a="7 × 4 = 28",
-             notes="ASK: 'How many groups? How many in each group?' Count in 4s together, touching each bag. Partners say: '7 groups of 4 = 28. 7 × 4 = 28.'"),
+             notes="ASK: 'How many groups? How many in each group?' Count in 4s together, touching each plate. Partners say: '7 groups of 4 = 28. 7 × 4 = 28.'"),
         dict(prompt="Here is an array. Write 4 facts.", svg=array(4, 6, color=BLUE), work=facts4(),
              a="4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4",
              notes="Partner A points to a row, partner B says the fact. Swap for the columns. ASK: 'What two division facts can we see?' (24 ÷ 4 = 6, 24 ÷ 6 = 4)."),
@@ -145,8 +145,8 @@ L = dict(
              notes="Cold call: '11 × 2? Now double it.' SAY: '4 is double 2, so 11 × 4 is double 22.' Check: double 22 is 44. Count on from 40 in the 4s: 44."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many? Complete.", svg=groups(3, color=YEL),
-             work=f'<p class="frame">{BOX} groups of 4 = {BOX}</p><p class="frame">{BOX} × 4 = {BOX}</p>', a="3 groups of 4 = 12. 3 × 4 = 12"),
+        dict(stars=1, prompt="How many? Complete.", svg=groups(5, color=YEL),
+             work=f'<p class="frame">{BOX} groups of 4 = {BOX}</p><p class="frame">{BOX} × 4 = {BOX}</p>', a="5 groups of 4 = 20. 5 × 4 = 20"),
         dict(stars=1, prompt="Count in 4s. Fill in the missing numbers.", svg=track4(["0", "4", "8", "", "16", "", "24", ""], per_row=4),
              work="", a="12, 20, 28"),
         dict(stars=1, prompt="Complete.", work=f'<p class="frame">2 × 4 = {BOX}</p><p class="frame">5 × 4 = {BOX}</p><p class="frame">10 × 4 = {BOX}</p>',
@@ -180,7 +180,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one array shows four facts (× 4, its turnaround, and two ÷ facts). × 4 is double, then double again.</div>
 <h4>Key model</h4><p>Equal groups of 4, an array of 4 rows, and the 2s track above the 4s track.</p>
 <h4>Avoid</h4><p>Rote chanting only. Counting in 4s from 0 as the only method. The 8 times-table and written methods are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Recall the 2 times-table: 6 × 2 = 12.</li><li>Read an array: 3 rows of 4 = 12.</li></ul>
 <div class="dnm"><b>Gate:</b> the doubling strategy fails without the 2 times-table. If the 2s are not secure, run the TA pre-teach first: build towers of 4 cubes and count on in 4s.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = groups with the same number in each</li><li><b>array</b> = rows and columns</li><li><b>double</b> = 2 times as many</li></ul>
@@ -194,11 +194,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and the 2s and 4s tracks visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: array to four facts, and double from the 2s. Leave the ★★★ compare and Teddy problems until the core facts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 7 array: 4 × 7 = 28, 7 × 4 = 28, 28 ÷ 4 = 7, 28 ÷ 7 = 4. Shows: array to turnaround and inverse.</li><li>8 × 2 = 16, double it: 8 × 4 = 32. Shows: double-double from the 2s.</li></ul>
-<h4>Show call</h4><p>Show a 4 × 7 array. “Give me four facts. Now use your 2s to check 7 × 4 by doubling.”</p>""",
+<h4>Show call</h4><p>Show a 4 × 9 array. “Give me four facts. How do you know?” (4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 2s together on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a pyramid shape and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 4s from 4.", say="“4, 8, 12… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 12 comes ___.”",
@@ -209,7 +209,7 @@ for p, g in zip(L["prereq"], [
         ell="Read “6 times 2” as “6 groups of 2”. Frame: “6 groups of 2 is ___.”",
         tier2="Count in 2s on fingers: 2, 4, 6, 8, 10, 12.",
         watch="Writing 8 (6 + 2). Response: “Times means groups. 6 groups of 2. Count in 2s.”",
-        stuck="Gate: the 4s build on the 2s. If the 2s are not secure, practise the 2s first."),
+        stuck="Gate: the 4s build on the 2s. If the 2s are not secure, practice the 2s first."),
     _gd(point="Read an array: rows times the number in each row.", say="“How many rows? How many in each row?”",
         ell="Point: “row” (across), then count. Students point and repeat.",
         tier2="Cover all but one row with paper; reveal one row at a time and count on in 4s.",
@@ -238,8 +238,8 @@ for p, g in zip(L["wedo"], [
         watch="Steps of 2 or 5 (writing 14 or 15 after 12). Response: “Check with 24: is it 4 more each time?”"),
     _gd(point="Equal groups to a × 4 fact.", say="“How many groups? How many in each group?”", student="“There are 7 groups of 4. 7 × 4 = 28.”",
         ell="Partners say the stem together, then one alone.",
-        tier2="Touch each bag and count on in 4s; use double, double (7, 14, 28) to check.",
-        watch="Writing 4 × 4 (counting the counters in one bag twice). Response: “How many bags?”"),
+        tier2="Touch each plate and count on in 4s; use double, double (7, 14, 28) to check.",
+        watch="Writing 4 × 4 (counting the counters on one plate twice). Response: “How many plates?”"),
     _gd(point="Array to four facts.", say="“Point to a row. Say the fact. Now a column.”", student="“4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4.”",
         ell="Read “÷” as “shared into groups of”. Partners take turns saying one fact each.",
         tier2="Cover the array with paper and reveal one row at a time, counting in 6s, then one column at a time in 4s.",
@@ -252,11 +252,11 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Equal groups of 4 to a × fact.",
-        steps="1. Count the groups. 2. Count in one group. 3. Count in 4s: “4, 8, 12.” 4. Write “groups × 4”.",
+        steps="1. Count the groups. 2. Count in one group. 3. Count in 4s: “4, 8, 12, 16, 20.” 4. Write “groups × 4”.",
         tell="“The first box is the groups. The total is all the counters.”",
-        ell="Students read the stem aloud with a partner: “3 groups of 4 = ___.”",
-        tier2="Build 3 groups of 4 with counters first.",
-        watch="Writing 3 or 4 as the total. Response: “Count all the counters in 4s.”"),
+        ell="Students read the stem aloud with a partner: “5 groups of 4 = ___.”",
+        tier2="Build 5 groups of 4 with counters first.",
+        watch="Writing 5 or 4 as the total. Response: “Count all the counters in 4s.”"),
     _gd(point="Count in 4s from 0 on a track.",
         steps="1. Read the numbers given. 2. Add 4 each time. 3. Check with 16 and 24.",
         tell="“Every step is 4. Use the numbers that are there to check.”",
@@ -298,7 +298,7 @@ for p, g in zip(L["youdo"], [
         reveals="Reasoning with groups. Skip if overloaded."),
     _gd(point="★★★ Teddy doubles once and stops.", student="“Teddy is wrong. 3 × 2 = 6. Double it again: 3 × 4 = 12.”",
         steps="1. Check 3 × 2. 2. Double it to get 3 × 4. 3. Is Teddy correct? Write the right answer.",
-        tell="“Look at what Teddy did. How many times did he double?”",
+        tell="“Look at what Teddy did. How many times did Teddy double?”",
         ell="Pre-teach “correct” = right. Frame: “Teddy is not correct because ___.”",
         tier2="Build 3 groups of 4 with counters and count them.",
         watch="Agreeing with Teddy because 3 × 2 = 6 is right. Response: “That is 3 × 2. Is it 3 × 4?”",

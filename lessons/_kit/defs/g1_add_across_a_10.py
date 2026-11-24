@@ -3,7 +3,7 @@ Sources: WRM Y2 Autumn Block 2 Step 9 teaching slides, worksheet, TA pre-teach, 
 Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two ten frames with the added counters in yellow,
 a part-whole model to split the number we add, and a ones number line with a jump to the ten and a jump on."""
 import svg
-from lessons import SBOX, yes_no, _gd
+from lessons import SBOX, yes_no, _gd, choices
 from defs._g1_w10 import bridge_line, eq, eqs
 from defs._k_w09 import tfn, b10
 from defs._g1_w09 import pw_split
@@ -24,14 +24,14 @@ L = dict(
     ican="I can add across a 10 by making the ten first.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 9",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Money", "Data", "Time", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">38 = {SBOX} tens {SBOX} ones</p>', a="3 tens 8 ones", slide="38 = ___ tens ___ ones"),
-             high=dict(q=f'<p class="big">10 less than 72 is {SBOX}</p>', a="62", slide="10 less than 72 is ___")),
-        dict(low=dict(q=f'<p class="big">46 + {SBOX} = 50</p>', a="4", slide="46 + ___ = 50"),
-             high=dict(q=f'<p class="big">{SBOX} + 83 = 90</p>', a="7", slide="___ + 83 = 90")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(8)}</div> {SBOX} cubes', a="8 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
+             high=dict(q=f'Which is more money?{choices(["2 nickels", "8 pennies"])}', a="2 nickels (10 cents)", slide="Which is more money: 2 nickels or 8 pennies?")),
+        dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗</p>', a="6", slide="Class vote. How many ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗"),
+             high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓</p>', a="✗ (3 ✗, 6 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓")),
+        dict(low=dict(q=f'The long hand points to 12. The short hand points to 3. What time is it?<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="The long hand points to 12. The short hand points to 3. What time is it? ___ o’clock"),
+             high=dict(q=f'The long hand points to 6. The short hand is between 6 and 7. What time is it?{choices(["half past 6", "half past 7"])}', a="half past 6", slide="The long hand points to 6. The short hand is between 6 and 7. What time is it? half past 6 or half past 7?")),
         dict(low=dict(q=f'A rectangle has {SBOX} sides.', a="4", slide="A rectangle has ___ sides."),
              high=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides.")),
     ],
@@ -42,8 +42,8 @@ L = dict(
     ],
     intro=dict(
         vocab=[("make a ten", "fill up to 10 first"), ("split", "break a number into 2 parts"), ("across a 10", "go past a ten")],
-        svg=svg.side_by_side(tfn(8, cell=40, add=5, frames=2), pw_split(5, 2, 3, r=32), gap=40),
-        rule="8 + 5: 8 needs 2 to make 10. Split 5 into 2 and 3. 8 + 2 = 10, then 10 + 3 = 13.",
+        svg=svg.side_by_side(tfn(8, cell=40, add=6, frames=2), pw_split(6, 2, 4, r=32), gap=40),
+        rule="8 + 6: 8 needs 2 to make 10. Split 6 into 2 and 4. 8 + 2 = 10, then 10 + 4 = 14.",
         stem="The bond to 10 for ___ is ___. Then I need to add ___ more.",
     ),
     ido=[
@@ -65,7 +65,7 @@ L = dict(
              notes="ASK: 'Bond for 5? 5. Split 7 into 5 and 2.' Draw a jump to 30, then 2 more: 32."),
         dict(prompt="Work out 59 + 5.", svg=bridge_line(59, 65, unit=56, write=True), work=two(59, 5), a="59 + 1 = 60, 60 + 4 = 64",
              notes="ASK: 'How many to the next ten?' (1). 'Split 5 into 1 and 4.' 59 + 1 = 60, 60 + 4 = 64."),
-        dict(prompt="Jack works out 78 + 6. He says: “8 + 2 = 10, but how many more?”", svg=pw_split(6, 2, None, r=26), work=two(78, 6), a="78 + 2 = 80, 80 + 4 = 84",
+        dict(prompt="Jack works out 78 + 6. Jack says: “8 + 2 = 10, but how many more?”", svg=pw_split(6, 2, None, r=26), work=two(78, 6), a="78 + 2 = 80, 80 + 4 = 84",
              notes="ASK: 'Jack used 2 of the 6. How many are left?' (4). 'So 80 + 4 = 84.'"),
     ],
     youdo=[
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Work out 7 + 5. Make the ten first.", svg=svg.side_by_side(tfn(7, cell=30, add=5, frames=2, per=1), pw_split(5, 3, None, r=28), gap=24),
              work=eqs("7 + 3 = {S}", "10 + {S} = {S}"), a="7 + 3 = 10, 10 + 2 = 12"),
         dict(stars=1, prompt="Work out 9 + 6. Make the ten first.", svg=pw_split(6, None, None, r=28), work=eqs("9 + {S} = 10", "10 + {S} = {S}"), a="9 + 1 = 10, 10 + 5 = 15"),
-        dict(stars=2, prompt="Complete the additions.", work=eqs("14 + 7 = {B}", "18 + 4 = {B}", "19 + 6 = {B}", "16 + 5 = {B}"), a="21 · 22 · 25 · 21"),
+        dict(stars=2, prompt="Complete the additions.", work=eqs("14 + 7 = {B}", "13 + 9 = {B}", "19 + 6 = {B}", "4 + 19 = {B}"), a="21 · 22 · 25 · 23"),
         dict(stars=2, prompt="Work out 47 + 5.", svg=b10(47, s=12, add=5), work=two(47, 5), a="47 + 3 = 50, 50 + 2 = 52"),
         dict(stars=2, prompt="Complete the additions.", work=eqs("25 + 6 = {B}", "38 + 4 = {B}", "54 + 8 = {B}", "9 + 57 = {B}"), a="31 · 42 · 62 · 66"),
         dict(stars=3, prompt="Max says: “17 + 5 = 21.” Is Max right?", svg=bridge_line(17, 23, unit=50, write=True), work=yes_no() + eq("17 + 5 = {B}"),
@@ -82,7 +82,7 @@ L = dict(
              a="76 + 4 = 80, 80 + 4 = 84"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 8 + 5 by making a ten.", svg=tfn(8, cell=28, add=5, frames=2),
+        dict(wide=True, prompt="Work out 8 + 5 by making a ten. Draw 5 counters.", svg=tfn(8, cell=28, frames=2, write=True),
              work=eq("The bond to 10 for 8 is {S}.") + eq("10 + {S} = {S}"), a="2 · 10 + 3 = 13"),
         dict(wide=True, prompt="Work out 18 + 4.", svg=bridge_line(18, 23, unit=60, write=True), work=eq("18 + 4 = {B}"), a="22 (make 20 first)"),
     ],
@@ -96,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> split the number we add using the bond to 10 (6 + 5: 5 is 4 and 1). It works with 2-digit numbers too: 18 + 7 = 18 + 2 + 5 = 25.</div>
 <h4>Key model</h4><p>Ten frame and counters, then the part-whole split, then the number line (jump to the ten, then jump on).</p>
 <h4>Avoid</h4><p>The column method. Counting on in ones without making the ten.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make a ten</b> = fill up to 10 first</li><li><b>split</b> = break a number into 2 parts</li><li><b>across a 10</b> = go past a ten</li></ul>
@@ -107,13 +107,13 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A says the bond and the split, B does the two jumps. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Forgets the rest (78 + 6 = 80):</b> “You used 2 of the 6. How many are left?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and number lines on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: 1-digit + 1-digit with ten frames, then 18 + 4. Leave 2-digit starts above 40 and the ★★★ until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: 1-digit + 1-digit with ten frames, then the number line from 16. Leave 2-digit starts above 40 and the ★★★ until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 + 5: bond 2, then 10 + 3 = 13. Shows: bridges through 10.</li><li>18 + 4 = 22. Shows: bridges to the next ten from a 2-digit start.</li></ul>
-<h4>Show call</h4><p>“Which ten did you make first?” (20)</p>""",
+<h4>Show call</h4><p>Show 47 ___ 39 + 7. “Which is greater? Do not work it out. How does making the ten help?” (39 + 1 = 40, so 39 + 7 is 46: 47 is greater.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. Then I need to add ___ more.”</p><h4>Support</h4><p>Ten frames, counters, a bonds to 10 strip and number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow base 10 and cubes.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Have a clock with hands ready to show the time.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bond to 10 for 8.", say="“8 needs how many to make 10?”", ell="Frame: “8 and 2 make 10.”", tier2="Fill a ten frame with 8 counters.",
         watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),
@@ -152,7 +152,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="9 + 6: split 6.", ell="Point to the part-whole: whole on top.", tier2="Give 6 cubes to split.", steps="1. 9 needs 1. 2. 6 is 1 and 5. 3. 10 + 5 = 15.",
         tell="“Write 1 and 5 in the circles.”", watch="Writing 16. Response: “10 + 5, not 10 + 6.”"),
     _gd(point="★★ No picture: make the ten.", ell="Say the stem for each.", tier2="Allow a ten frame or line.", steps="1. Bond for the ones. 2. Split the second number. 3. Ten plus the rest.",
-        tell="“Which ten do you make first?”", watch="19 + 6 = 24. Response: “19 + 1 = 20, then 5 more.”"),
+        tell="“Which ten do you make first? For 4 + 19, start with 19.”", watch="19 + 6 = 24. Response: “19 + 1 = 20, then 5 more.”"),
     _gd(point="★★ Base 10: 47 + 5.", ell="Frame: “47 needs 3 to make 50.”", tier2="Exchange 10 cubes for a rod.", steps="1. 47 needs 3. 2. 5 is 3 and 2. 3. 47 + 3 = 50. 4. 50 + 2 = 52.",
         tell="“The yellow cubes fill the ten, then 2 more.”", watch="Writing 412. Response: “10 ones make a new ten.”"),
     _gd(point="★★ Bigger numbers, same steps.", ell="Read 9 + 57 as “57 and 9”.", tier2="Cover all but one line.", steps="1. Bond for the ones. 2. Make the ten. 3. Add the rest.",

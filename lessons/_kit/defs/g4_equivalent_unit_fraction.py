@@ -15,16 +15,16 @@ L = dict(
     ican="I can find fractions that are equivalent to a unit fraction.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 1",
-    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm_domains=["Place value", "Measure", "Shapes", "Subtract"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(3, 1, w=200, h=40, label="box")}', a="1/3", slide="What fraction is shaded?"),
-             high=dict(q=f'What fraction is shaded? {bar(8, 3, w=220, h=40, label="box")}', a="3/8", slide="What fraction is shaded?")),
-        dict(low=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___"),
-             high=dict(q=f'<p class="big">6 × 8 = {SBOX}</p>', a="48", slide="6 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">12 ÷ 3 = {SBOX}</p>', a="4", slide="12 ÷ 3 = ___"),
-             high=dict(q=f'<p class="big">56 ÷ 7 = {SBOX}</p>', a="8", slide="56 ÷ 7 = ___")),
-        dict(low=dict(q=f'<p class="big">47 + 36 = {SBOX}</p>', a="83", slide="47 + 36 = ___"),
-             high=dict(q=f'<p class="big">365 + 478 = {SBOX}</p>', a="843", slide="365 + 478 = ___")),
+        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">3,409 ◯ 3,490</p>', a="3,409 < 3,490", slide="Write <, > or =: 3,409 ○ 3,490"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">207,815 ◯ 270,158</p>', a="207,815 < 270,158", slide="Write <, > or =: 207,815 ○ 270,158")),
+        dict(low=dict(q=f'A triangle has sides of 9 cm, 6 cm and 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="21 cm", slide="A triangle has sides of 9 cm, 6 cm and 6 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 25 m by 12 m. Perimeter =<p class="big">{SBOX} m</p>', a="74 m", slide="A rectangle is 25 m by 12 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'I have 5 sides. What am I?{lines(1)}', a="a pentagon", slide="I have 5 sides. What am I?"),
+             high=dict(q=f'I have 4 square corners. My sides are not all equal. What am I?{lines(1)}', a="a rectangle", slide="I have 4 square corners. My sides are not all equal. What am I?")),
+        dict(low=dict(q=f'<p class="big">732 − 458 = {SBOX}</p>', a="274", slide="732 − 458 = ___"),
+             high=dict(q=f'<p class="big">9,000 − 6,725 = {SBOX}</p>', a="2,275", slide="9,000 − 6,725 = ___")),
     ],
     prereq=[
         dict(q=f'A unit fraction has 1 on top. Circle the unit fractions.{choices(["1/4", "3/4", "1/7", "2/5"])}', a="1/4 and 1/7",
@@ -47,9 +47,9 @@ L = dict(
         dict(prompt="Split each third into 2. Find a fraction equivalent to 1/3.", svg=col(fline(3, split=2, w=420), eqm([(1, 3), "=", (None, 6)], fs=40), gap=6),
              a="1/3 = 2/6",
              notes="THINK ALOUD: 'The line is in thirds. The blue dashes split each third into 2, so now it is in sixths.' Count the jumps to 1/3: 1, 2 sixths. 'Same point on the line, so 1/3 = 2/6.'"),
-        dict(prompt="Multiply the numerator and the denominator by 3.", svg=arrows((1, 4), (None, 12), ("×", 3), ("×", 3), ask=False),
-             a="1/4 = 3/12",
-             notes="SAY: 'The denominator 4 became 12. 4 × 3 = 12. Whatever I do to the bottom, I do to the top.' 1 × 3 = 3. Write 3/12. 'We multiply, we never add.'"),
+        dict(prompt="Multiply the numerator and the denominator by 3.", svg=arrows((1, 2), (None, 6), ("×", 3), ("×", 3), ask=False),
+             a="1/2 = 3/6",
+             notes="SAY: 'The denominator 2 became 6. 2 × 3 = 6. Whatever I do to the bottom, I do to the top.' 1 × 3 = 3. Write 3/6. 'We multiply, we never add.'"),
     ],
     wedo=[
         dict(prompt="Use the bars. Find a fraction equivalent to 1/6.", svg=col(split_bars(6, 1, 2, w=360), eqm([(1, 6), "=", (None, 12)], fs=40), gap=8),
@@ -66,8 +66,8 @@ L = dict(
              notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eva's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the bars. Complete 1/4 = ?/12.", svg=col(split_bars(4, 1, 3, w=360), eqm([(1, 4), "=", (None, 12)], fs=40), gap=8),
-             a="1/4 = 3/12"),
+        dict(stars=1, prompt="Use the bars. Complete 1/4 = ?/16.", svg=col(split_bars(4, 1, 4, w=360), eqm([(1, 4), "=", (None, 16)], fs=40), gap=8),
+             a="1/4 = 4/16"),
         dict(stars=1, prompt="Use the bars. Complete 1/5 = ?/10.", svg=col(split_bars(5, 1, 2, w=360), eqm([(1, 5), "=", (None, 10)], fs=40), gap=8),
              a="1/5 = 2/10"),
         dict(stars=1, prompt="Use the number line. Complete 1/2 = ?/8.", svg=col(fline(2, split=4, w=420), eqm([(1, 2), "=", (None, 8)], fs=40), gap=6),
@@ -79,16 +79,16 @@ L = dict(
              a="1/4 = 6/24 and 1/9 = 3/27"),
         dict(stars=2, prompt="Write three fractions equivalent to 1/3.", svg=eqm([(1, 3), "=", (None, None), "=", (None, None), "=", (None, None)], fs=36),
              a="For example 2/6, 3/9, 4/12"),
-        dict(stars=3, prompt="Tiny is wrong. What mistake did Tiny make?", svg=says("Tiny", [(1, 6), "=", (3, 8)], w=240, fs=28),
-             work=lines(2), a="Tiny added 2 to the top and the bottom. We must multiply: 1/6 = 3/18 (both × 3)."),
+        dict(stars=3, prompt="Tiny is wrong. What mistake did Tiny make?", svg=says("Tiny", [(1, 5), "=", (3, 7)], w=240, fs=28),
+             work=lines(2), a="Tiny added 2 to the top and the bottom. We must multiply: 1/5 = 3/15 (both × 3)."),
         dict(stars=3, prompt="Circle the fractions equivalent to 1/8.", svg=cards([(2, 16), (3, 10), (5, 40), (4, 12), (10, 80)]),
              a="2/16, 5/40, 10/80"),
     ],
     exit=[
         dict(wide=True, prompt="Complete. Show the × arrows.", svg=arrows((1, 4), (None, 12), ("×", None), ("×", None), ask=False),
              work="", a="× 3: 1/4 = 3/12"),
-        dict(wide=True, prompt="Use the bars. Write a fraction equivalent to 1/3.", svg=col(split_bars(3, 1, 2, w=340), eqm([(1, 3), "=", (None, None)], fs=38), gap=8),
-             work="", a="1/3 = 2/6 (also 3/9, 4/12 ...)"),
+        dict(wide=True, prompt="Use the bars. Write a fraction equivalent to 1/3.", svg=col(split_bars(3, 1, 4, w=340), eqm([(1, 3), "=", (None, None)], fs=38), gap=8),
+             work="", a="1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)"),
     ],
 )
 
@@ -100,33 +100,33 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> multiply, never add. Tiny's 1/6 = 3/8 adds 2 to both; the real answer is 3/18.</div>
 <h4>Key model</h4><p>A fraction strip or bar split again, then a number line, then the × arrows.</p>
 <h4>Avoid</h4><p>Do not jump to the × rule before the strip shows the split. Do not use a different multiplier top and bottom.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A unit fraction has 1 as its numerator.</li><li>Read a fraction from a bar: 1/6.</li><li>1/2 and 2/4 are the same amount.</li></ul>
 <div class="dnm"><b>Gate:</b> if “equal parts” and “unit fraction” are not secure, stay concrete. Run the TA pre-teach: shade 1/2, fold again, count the parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit fraction</b> = 1 on top</li><li><b>equivalent</b> = the same amount, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it still the same amount? How many parts now?”</li><li>“Split each part into ___ more equal parts.”</li><li>“Multiply the numerator and the denominator by the same number.”</li><li>“Do we multiply or add? Show me on the strip.”</li></ul>
 <h4>Routine</h4><p>Read it, split the strip, count the parts, say the stem, write it, then check with × arrows.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Split each quarter into 2: 1/4 = 2/8.</li><li>Split the number line: 1/3 = 2/6.</li><li>Link to ×: 1/4 = 3/12, both × 3.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Split each quarter into 2: 1/4 = 2/8.</li><li>Split the number line: 1/3 = 2/6.</li><li>Link to ×: 1/2 = 3/6, both × 3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts all the parts as the numerator:</b> “Count only the shaded parts.”</li><li><b>Adds the same number:</b> “Show 1/6 on a strip. Is 3/8 the same amount?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the bottom arrow, partner B finds the top arrow. Together: “Same number? Equivalent!”</p>
 <h4>Watch for</h4><ul><li><b>Different multiplier top and bottom:</b> “Same number top and bottom.”</li><li><b>Miscounts the parts on the strip:</b> count together, label each part.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Multiply or add?” Check on the strip, then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: strip split and the × same number method. Leave the ★★★ problems until the strips are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 3/12 with × 3 arrows. Shows: multiplies both parts by the same number.</li><li>A fraction equivalent to 1/3 from the bars: 2/6. Shows: reads equivalence from a model.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 3/12 with × 3 arrows. Shows: multiplies both parts by the same number.</li><li>A fraction equivalent to 1/3 from the bars: 4/12. Shows: reads equivalence from a model.</li></ul>
 <h4>Show call</h4><p>Show Tiny's 1/6 = 3/8: “What mistake did Tiny make?” (Added 2 to both instead of multiplying.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“It is the same amount, just more equal parts. ___ is equivalent to ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart.")
 for p, g in zip(L["prereq"], [
     _gd(point="A unit fraction has 1 as its numerator.", say="“A unit fraction has 1 as its ___.”",
         ell="Point to the top number of each card and say “one” or “not one”. Frame: “1/4 is a unit fraction. It has 1 on top.”",
         tier2="Cover the bottom numbers so students look only at the top.",
         watch="Circling 3/4 because 4 is the same as in 1/4. “Look at the top. Is it 1?”"),
     _gd(point="Read a fraction: shaded parts over all equal parts.", say="“How many equal parts? How many shaded?”",
-        ell="Point to “shaded” (coloured). Frame: “1 out of 6 parts is shaded. It is 1/6.”",
+        ell="Point to “shaded” (colored). Frame: “1 out of 6 parts is shaded. It is 1/6.”",
         tier2="Touch and count every part once, then the shaded part.",
         watch="Writing 1/5 (counting unshaded parts). “Count all the parts.”",
         stuck="Gate: if this fails, run the TA pre-teach (shade 1/2, fold again) first."),
@@ -148,10 +148,10 @@ for p, g in zip(L["ido"], [
         ell="Point to “sixths”. Frame: “1 third is 2 sixths.” Chorus.",
         tier2="Jump along the line with a finger: 1 sixth, 2 sixths.",
         watch="Counting the marks from 1, not the jumps from 0. “Start at 0. Count the jumps.”"),
-    _gd(point="Multiply both by the same number: 1/4 = 3/12.", say="“Multiply the numerator and the denominator by the same number.”", student="“I multiply the top and bottom by 3.”",
+    _gd(point="Multiply both by the same number: 1/2 = 3/6.", say="“Multiply the numerator and the denominator by the same number.”", student="“I multiply the top and bottom by 3.”",
         ell="Point up for numerator, down for denominator. Students say: “Top × 3, bottom × 3.”",
-        tier2="Times table square: run a finger along the 3 row to 3 and 12.",
-        watch="Adding 8 to get 12 and then adding 8 to the 1. “We multiply, we never add.”"),
+        tier2="Times table square: run a finger down the 3 column to 3 and 6.",
+        watch="Adding 4 to get 6 and then adding 4 to the 1. “We multiply, we never add.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Read the split bar: 1/6 = 2/12.", say="“How many parts now? How many shaded?”",
@@ -163,20 +163,20 @@ for p, g in zip(L["wedo"], [
         tier2="Lay a fraction strip on the picture.", watch="Shading only 1 small part. “Shade up to the same line as the top bar.”"),
     _gd(point="Find the multiplier from the denominators: × 4, so 4/20.", say="“5 × what = 20?”",
         ell="Frame: “5 × 4 = 20, so 1 × 4 = 4.” Partner A says the bottom, partner B the top.",
-        tier2="Times table square: find 20 in the 5 row.",
+        tier2="Times table square: find 20 in the 5 column.",
         watch="Different multipliers: 1/5 = 5/20. “Same number on both arrows.”"),
     _gd(point="Use the relationship: the denominator is 5 times the numerator, so 5/25.", say="“1 × what = 5? So 5 × 5 = ?”",
         ell="Teach “5 times” = 5 groups of. Frame: “The bottom is 5 times the top.”",
         tier2="Smaller step first: 1/5 = 2/? then 5/?.",
         watch="Writing 10 (adding 5 to 5). “The bottom is 5 times the top. 5 × 5?”",
-        reveals="Can use × in either direction.", stuck="Times table square: find the 5 row."),
+        reveals="Can use × in either direction.", stuck="Times table square: find the 5 column."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Read the split bar: 1/4 = 3/12.",
-        steps="1. Each quarter is split into 3. 2. Count all the small parts: 12. 3. Count the shaded small parts: 3. 4. Write 3/12.",
+    _gd(point="Read the split bar: 1/4 = 4/16.",
+        steps="1. Each quarter is split into 4. 2. Count all the small parts: 16. 3. Count the shaded small parts: 4. 4. Write 4/16.",
         tell="“Count the small parts under the shaded quarter.”",
-        ell="Frame: “1/4 is equivalent to 3/12.” Say it to your partner.",
-        tier2="Count each small shaded part.", watch="Writing 1/12. “How many small parts are shaded?”"),
+        ell="Frame: “1/4 is equivalent to 4/16.” Say it to your partner.",
+        tier2="Count each small shaded part.", watch="Writing 1/16. “How many small parts are shaded?”"),
     _gd(point="Read the split bar: 1/5 = 2/10.",
         steps="1. Each fifth is split into 2. 2. Count the shaded small parts: 2. 3. Write 2/10.",
         tell="“The bottom bar has 10 parts. How many match the shaded fifth?”",
@@ -192,41 +192,70 @@ for p, g in zip(L["youdo"], [
         steps="1. Look at the bottoms: 7 × ? = 28. It is 4. 2. Do the same to the top: 1 × 4 = 4. 3. Write × 4 on both arrows.",
         tell="“Use the numbers you know. 7 became 28. What did we times by?”",
         ell="Frame: “7 × 4 = 28, so 1 × 4 = 4.”",
-        tier2="Times table square: find 28 in the 7 row.",
+        tier2="Times table square: find 28 in the 7 column.",
         watch="Writing 21/28 (adding 21). “Is it add or times?”"),
     _gd(point="★★ Missing numerator or denominator: 6/24, 3/27.",
         steps="1. 1/4 = 6/?: 1 × 6 = 6, so 4 × 6 = 24. 2. 1/9 = ?/27: 9 × 3 = 27, so 1 × 3 = 3.",
         tell="“Find the multiplier from the pair you know. Use it on the other one.”",
         ell="Frame: “1 × 6 = 6, so 4 × 6 = 24.”",
         tier2="Draw the arrows first and write the multiplier on them.",
-        stuck="“1 × what = 6? So 4 × 6 = ?”", watch="Writing 9/27 (using + 8)."),
+        stuck="“1 × what = 6? So 4 × 6 = ?”", watch="Writing 9/27 (using + 8). “9 + 18 = 27. Is that times? 9 × 3 = 27, so 1 × 3.”"),
     _gd(point="★★ Make your own family: × 2, × 3, × 4.",
         steps="1. × 2 top and bottom: 2/6. 2. × 3: 3/9. 3. × 4: 4/12.",
         tell="“Pick a number. Times the top and the bottom by it.”",
         ell="Frame: “I multiplied by ___. 1/3 = ___.”",
         watch="Using different numbers (2/9). “Same number on top and bottom.”",
         reveals="Can generate equivalents.", tier2="Use the fraction wall rows."),
-    _gd(point="★★★ Tiny added 2 to both. Multiply: 1/6 = 3/18.", student="“Tiny added. We must multiply the top and bottom by the same number.”",
-        steps="1. What did Tiny do? 1 + 2 = 3, 6 + 2 = 8. 2. Say “Tiny added.” 3. Multiply instead: 1 × 3 = 3, 6 × 3 = 18. 4. Write the reason.",
+    _gd(point="★★★ Tiny added 2 to both. Multiply: 1/5 = 3/15.", student="“Tiny added. We must multiply the top and bottom by the same number.”",
+        steps="1. What did Tiny do? 1 + 2 = 3, 5 + 2 = 7. 2. Say “Tiny added.” 3. Multiply instead: 1 × 3 = 3, 5 × 3 = 15. 4. Write the reason.",
         tell="“Look at how each number changed. Did Tiny add or times?”",
         ell="Frame: “Tiny ___ 2. We must ___.” Partners say it before writing.",
         tier2="Forced choice: “Did Tiny add or multiply?” Then write one sentence.",
-        watch="Saying the bottom should be 9 or 12 without a reason. “What did Tiny do to each number?”",
+        watch="Saying the bottom should be 10 or 15 without a reason. “What did Tiny do to each number?”",
         reveals="Rejects the add error. Skip if overloaded."),
     _gd(point="★★★ Test each card: is the bottom 8 times the top?",
         steps="1. For each card, times the top by 8. 2. Does it make the bottom? 3. Circle 2/16, 5/40, 10/80.",
         tell="“For 1/8 the bottom is 8 times the top. Check each card.”",
         ell="Frame: “2 × 8 = 16, so 2/16 is equivalent.”",
         tier2="Give two cards only (2/16 and 3/10) and use the times table square.",
-        watch="Circling 4/12 or 3/10.", reveals="Uses the relationship. Skip if overloaded."),
+        watch="Circling 4/12 or 3/10. “Check: 4 × 8 = 32, not 12. Is the bottom 8 times the top?”", reveals="Uses the relationship. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="1/4 = 3/12, both × 3.", reveals="Multiplies both parts by the same number.",
         ell="Read the instruction aloud. Point to “arrows” on the picture.",
         tier2="Times table square allowed. No other help: this is the check.",
         watch="Writing + 8 on the arrows or 9/12. Note it for tomorrow; no help during the exit."),
-    _gd(point="From the bars: 1/3 = 2/6.", reveals="Reads equivalence from a model. Students who add need the strip pre-teach tomorrow.",
+    _gd(point="From the bars: 1/3 = 4/12.", reveals="Reads equivalence from a model. Students who add need the strip pre-teach tomorrow.",
         ell="Point to “equivalent” on the word wall. Students may use: “1/3 is equivalent to ___.”",
         tier2="Read the instruction aloud. Let them count the small parts with a pencil.",
-        watch="Writing 1/6. Note it: re-teach with the strips."),
+        watch="Writing 1/12. Note it: re-teach with the strips."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">4 × 6 =</p>', a="24", slide="4 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'A box holds 6 eggs. How many eggs are in 5 boxes?<p class="frame">{BOX} eggs</p>', a="30",
+         slide="A box holds 6 eggs. How many eggs are in 5 boxes?", strand="Multiply", when="last week", calc=False),
+    dict(q=f'Circle the bigger fraction.{choices(["1/3", "1/5"])}', a="1/3", slide="Which is bigger: 1/3 or 1/5?",
+         strand="Fractions", when="last term", calc=False),
+    dict(q=f'Is 29 a prime number?{yes_no()}', a="Yes: its only factors are 1 and 29", slide="Is 29 a prime number?",
+         strand="Prime numbers", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will find fractions equivalent to a unit fraction. We split each part into equal smaller parts."
+warm_guide(L, ["multiply", "word problems", "compare fractions", "prime numbers"])
+intros(L,
+    learn="In this part we learn 3 words: unit fraction, equivalent, numerator and denominator.",
+    prereq=["In this problem we find the unit fractions.", "In this problem we name the shaded fraction.",
+            "In this problem we compare 1/2 and 2/4."],
+    ido=["In this problem we split quarters to find a fraction equal to 1/4.", "In this problem we split thirds to find a fraction equal to 1/3.",
+         "In this problem we multiply the top and the bottom by 3."],
+    wedo=["In this problem we split sixths to find a fraction equal to 1/6.", "In this problem we shade a bar to find a fraction equal to 1/3.",
+          "In this problem we multiply to complete a fraction equal to 1/5.", "In this problem we use the times 5 pattern."],
+    youdo=["In this problem we use bars to complete 1/4 = ?/16.", "In this problem we use bars to complete 1/5 = ?/10.",
+           "In this problem we use a number line to complete 1/2 = ?/8.", "In this problem we find the missing numbers for 1/7.",
+           "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 1/3.",
+           "In this problem we find Tiny's mistake.", "In this problem we find fractions equal to 1/8."],
+    exit=["In this problem we complete a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/3."])
+fit_boxes(L)

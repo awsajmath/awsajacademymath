@@ -4,6 +4,7 @@ Guide D teaching guide (Curriculum Hub). Simplified to 2-digit numbers for SPED/
 drawn as a bar model (whole known: subtract; parts known: add), then solved with an efficient method."""
 from lessons import BOX, SBOX, _gd
 from defs._g2_w09 import bm, cmp, nl, frame, eqn, vis, pick
+from defs._g2_mult import chain
 
 OP = lambda: frame("I need to " + pick("add", "subtract"))
 
@@ -15,16 +16,16 @@ L = dict(
     ican="I can choose to add or subtract and pick a quick way.",
     ccss="2.NBT.B.5, 2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 22",
-    warm_domains=["Number", "Bonds", "Multiply", "Money"],
+    warm_domains=["Fractions", "Length", "Multiply", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 less than 57 = {SBOX}</p>', a="47", slide="10 less than 57 = ___"),
-             high=dict(q=f'<p class="big">100 less than 742 = {SBOX}</p>', a="642", slide="100 less than 742 = ___")),
-        dict(low=dict(q=f'<p class="big">40 + {SBOX} = 100</p>', a="60", slide="40 + ___ = 100"),
-             high=dict(q=f'<p class="big">65 + {SBOX} = 100</p>', a="35", slide="65 + ___ = 100")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">{SBOX} × 10 = 250</p>', a="25", slide="___ × 10 = 250")),
-        dict(low=dict(q=f'<p class="big">50¢ + 25¢ = {SBOX}¢</p>', a="75¢", slide="50¢ + 25¢ = ___¢"),
-             high=dict(q=f'<p class="big">$1 − 40¢ = {SBOX}¢</p>', a="60¢", slide="$1 − 40¢ = ___¢")),
+        dict(low=dict(q=f'4 quarters = {SBOX} whole', a="1", slide="4 quarters = ___ whole"),
+             high=dict(q=f'1 half = {SBOX} quarters', a="2", slide="1 half = ___ quarters")),
+        dict(low=dict(q=f'A crayon is 9 {SBOX} long. cm or m?', a="cm", slide="A crayon is 9 ___ long. cm or m?"),
+             high=dict(q=f'A classroom is 8 {SBOX} long. cm or m?', a="m", slide="A classroom is 8 ___ long. cm or m?")),
+        dict(low=dict(q=f'<p class="big">10 × 4 = {SBOX}</p>', a="40", slide="10 × 4 = ___"),
+             high=dict(q=f'<p class="big">5 × 9 = {SBOX}</p>', a="45", slide="5 × 9 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides."),
+             high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
     ],
     prereq=[
         dict(q=f'“How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
@@ -38,15 +39,15 @@ L = dict(
         stem="___ is a part and ___ is a part, so I need to add.",
     ),
     ido=[
-        dict(prompt="Ron scores 67 points, then 28 points. What is his total score?", svg=bm("?", [67, 28], W=340),
+        dict(prompt="Ron scores 67 points, then 28 points. What is Ron's total score?", svg=bm("?", [67, 28], W=340),
              work=OP() + eqn("67 + 28 = {B}"), a="Add: 67 + 28 = 95",
              notes="ASK: 'Do we know the whole or the parts?' (the parts). SAY: '67 is a part and 28 is a part, so I need to add.' Quick way: 67 + 30 = 97, then take back 2: 95."),
-        dict(prompt="A baker has 64 cookies. She sells 26. How many are left?", svg=bm(64, [26, "?"], W=340),
+        dict(prompt="A baker has 64 cookies. The baker sells 26. How many are left?", svg=bm(64, [26, "?"], W=340),
              work=OP() + eqn("64 − 26 = {B}"), a="Subtract: 64 − 26 = 38",
              notes="ASK: 'Where is the whole?' (64, on top). SAY: '64 is the whole and 26 is a part, so I need to subtract.' Count back 20 to 44, then 6 to 38."),
     ],
     wedo=[
-        dict(prompt="Filip has $56. He has $18 more than Nijah. How much does Nijah have?", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
+        dict(prompt="Filip has $56. Filip has $18 more than Nijah. How much does Nijah have?", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
              work=OP() + eqn("56 − 18 = {B}"), a="Subtract: $56 − $18 = $38",
              notes="Draw Filip's longer bar. ASK: 'Who has more?' (Filip.) 'So Nijah's bar is shorter by 18.' SAY: '56 is the whole and 18 is a part, so I subtract.' Quick way: −20 then +2."),
         dict(prompt="Circle + (add) or − (subtract).", svg="",
@@ -57,25 +58,26 @@ L = dict(
         dict(prompt="Factory A packs 37 boxes. B packs 28. C packs 16. How many altogether?", svg=bm("?", [37, 28, 16], W=360),
              work=OP() + eqn("37 + 28 + 16 = {B}"), a="Add: 81",
              notes="SAY: 'Three parts, so add.' Quick way: tens first, 30 + 20 + 10 = 60; ones 7 + 8 + 6 = 21; 60 + 21 = 81."),
-        dict(prompt="62 + 29. Use a quick way.", svg=nl(60, 95, 7, labels=[60, 65, 70, 75, 80, 85, 90, 95], jumps=[(62, 92, "+30"), (92, 91, "−1")], W=440),
-             work=eqn("62 + 30 = {B}") + eqn("{B} − 1 = {B}"), a="92 · 92 − 1 = 91",
+        dict(prompt="62 + 29. Use a quick way: + 30, then − 1.", svg=chain([62, None, None], ["+30", "−1"]),
+             work=eqn("62 + 29 = {B}"), a="62 → 92 → 91. 62 + 29 = 91",
              notes="MODEL first: 29 is nearly 30. ASK: 'What is 29 close to?' (30.) Add 30: 92. We added 1 too many: take 1 away: 91."),
     ],
     youdo=[
-        dict(stars=1, prompt="Mo scores 45 points, then 32 points. What is his total?", svg=bm("?", [45, 32], W=300),
+        dict(stars=1, prompt="Mo scores 45 points, then 32 points. What is Mo's total?", svg=bm("?", [45, 32], W=300),
              work=OP() + eqn("45 + 32 = {B}"), a="Add: 77"),
         dict(stars=1, prompt="There are 80 cookies. 35 are eaten. How many are left?", svg=bm(80, [35, "?"], W=300),
              work=OP() + eqn("80 − 35 = {B}"), a="Subtract: 45"),
         dict(stars=1, prompt="Circle + (add) or − (subtract).", svg="",
-             work=frame("altogether " + pick("+", "−")) + frame("left " + pick("+", "−"))
-             + frame("difference " + pick("+", "−")), a="add · subtract · subtract"),
+             work=frame("A. 26 red cups and 41 blue cups. How many cups in total? " + pick("+", "−"))
+             + frame("B. 70 dates. 30 are eaten. How many dates are there now? " + pick("+", "−"))
+             + frame("C. Sara has 52¢. Ben has 24¢. How much more does Sara have? " + pick("+", "−")), a="A add · B subtract · C subtract"),
         dict(stars=2, prompt="Car A goes 45 miles. Car B goes 26 miles further than Car A. How far does Car B go?", svg=cmp("Car A", 45, "Car B", "?", diff=26, wa=45, wb=71),
              work=OP() + eqn("45 {S} 26 = {B} miles"), a="Add: 45 + 26 = 71 miles"),
-        dict(stars=2, prompt="Mia has 92¢. She spends 39¢. How much is left?", svg=bm(92, [39, "?"], W=300),
+        dict(stars=2, prompt="Mia has 92¢. Mia spends 39¢. How much is left?", svg=bm(92, [39, "?"], W=300),
              work=OP() + eqn("92 − 39 = {B}¢"), a="Subtract: 53¢ (92 − 40 = 52, + 1 = 53)"),
         dict(stars=2, prompt="58 + 19. Use a quick way.", svg="",
              work=eqn("58 + 20 = {B}") + eqn("{B} − 1 = {B}"), a="78 · 78 − 1 = 77"),
-        dict(stars=3, prompt="Tommy starts with 24. He adds 50. Then he subtracts 15. What number does he end with?", svg="",
+        dict(stars=3, prompt="Tommy starts with 24. Add 50. Then subtract 15. What number does Tommy end with?", svg="",
              work=eqn("24 + 50 = {B}") + eqn("{B} − 15 = {B}"), a="74 · 74 − 15 = 59"),
         dict(stars=3, prompt="There are 31 green and 46 blue marbles. There are 20 fewer yellow marbles than green and blue together. How many yellow?", svg="",
              work=eqn("31 + 46 = {B}") + eqn("{B} − 20 = {B}"), a="77 · 77 − 20 = 57 yellow"),
@@ -93,9 +95,9 @@ L["guide_url"] = "https://drive.google.com/file/d/1do-JMchT5rwyAVTB-lSldwskFRdPW
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Make two decisions: which operation (the bar shows whole or parts) and which method (the quickest): “___ is a part and ___ is a part, so I need to add.”</p>
 <div class="dnm"><b>Do not miss:</b> draw the bar before deciding. Know the whole? Subtract. Know the parts? Add.</div>
-<h4>Key model</h4><p>Bar model, then a number line for quick methods (−20 then +1).</p>
+<h4>Key model</h4><p>Bar model, then jumps for quick methods (+30 then −1, −20 then +1).</p>
 <h4>Avoid</h4><p>Teaching a new method. This step chooses between methods already known.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, bonds, multiply, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, multiply, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>“Altogether” means add.</li><li>“Difference” means subtract.</li><li>A missing part: 52 + ___ = 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot add and subtract 2-digit numbers accurately, stop. Run the TA pre-teach ($25 + $17; difference of 72 and 43) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = the whole: add</li><li><b>left / difference</b> = a part: subtract</li><li><b>efficient</b> = quick, few steps</li></ul>
@@ -112,7 +114,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a part and ___ is a part, so I need to add.” “___ is the whole and ___ is a part, so I need to subtract.”</p><h4>Support</h4><p>Bar model strips, base 10 and number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper circle cut into quarters, a ruler and a box on the table.")
 L["learn_guide"] = _gd(point="The bar shows the operation: whole known, subtract; parts known, add.",
                        ell="Pre-teach: altogether, left, difference, efficient. Point to the whole and parts while saying them.",
                        student="“___ is a part and ___ is a part, so I need to add.” Choral, partner, alone.",
@@ -151,7 +153,7 @@ for p, g in zip(L["wedo"], [
         student="“56 is the whole and 18 is a part, so I need to subtract.”",
         ell="Teach “more than” with two towers. Frame: “Nijah has ___.”",
         tier2="Two cube towers: 56 and a shorter one.",
-        watch="Adding 56 + 18 because of “more”. Response: “Nijah has less. Her bar is shorter.”"),
+        watch="Adding 56 + 18 because of “more”. Response: “Nijah has less. Nijah's bar is shorter.”"),
     _gd(point="Decide the operation only.", say="“Whole or part? Add or subtract?”",
         ell="Partners read each line and point to the key word.",
         tier2="Forced choice: hold up + or − cards.",
@@ -162,9 +164,9 @@ for p, g in zip(L["wedo"], [
         tier2="Add tens first, then ones, with base 10.",
         watch="Adding only two numbers. Response: “Point to every part. Did you add all three?”"),
     _gd(point="Near 30: add 30, take 1 back.", say="“29 is nearly 30.”",
-        student="“62 + 30 = 92, then − 1: 91.”",
+        student="“62 + 30 = 92, then − 1: 91.”", steps="1. Add 30: 92. 2. Take 1 back: 91.",
         ell="Frame: “29 is nearly ___.”",
-        tier2="Jump on a number line: one big jump, one small back.",
+        tier2="Write 92 in the middle box first, then 91.",
         watch="Adding 1 again: 93. Response: “We added 1 too many. Take it away.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -181,11 +183,11 @@ for p, g in zip(L["youdo"], [
         tier2="Count back on a number line: 80, 50, 45.",
         watch="Writing 115. Response: “Can the part be bigger than 80?”"),
     _gd(point="Key words tell the operation.",
-        steps="1. Read the question. 2. Find the key word. 3. Circle.",
-        tell="“Altogether: add. Left and difference: subtract.”",
-        ell="Point to the key word in each line before circling.",
-        tier2="Give + and − cards to hold up.",
-        watch="Circling add for difference. Response: “Difference means how far apart.”"),
+        steps="1. Read the question. 2. Find the key words. 3. Whole or part? 4. Circle.",
+        tell="“In total: add. Eaten and how much more: subtract.”",
+        ell="Pre-teach “in total” = altogether and “how much more” = difference. Point to the key words before circling.",
+        tier2="Give + and − cards to hold up; read each line aloud.",
+        watch="Circling + for C because of “more”. Response: “How much more means the difference. Subtract.”"),
     _gd(point="Further than: the longer bar. Add.",
         steps="1. Car A is 45. 2. Car B is 26 more. 3. Add.",
         tell="“Car B goes further: its bar is longer.”",
@@ -222,7 +224,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="Altogether: parts known, add.",
         ell="Read aloud. Point to “altogether”.",
-        tier2="Give the bar with the parts already labelled.",
+        tier2="Give the bar with the parts already labeled.",
         watch="Subtracting. Response: “Altogether: is the ? the whole?”",
         reveals="Chooses the operation from the words and the bar."),
     _gd(point="An efficient method.",

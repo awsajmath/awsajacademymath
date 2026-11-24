@@ -18,16 +18,16 @@ L = dict(
     ican="I can find halfway and estimate where numbers go on a number line to 1,000.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 11",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Money", "Shapes", "Multiply", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___"),
-             high=dict(q=f'6 hundreds, 4 tens, 2 ones.<p class="big">{SBOX}</p>', a="642", slide="6 hundreds, 4 tens, 2 ones = ___")),
-        dict(low=dict(q=f'<p class="big">50 + 50 = {SBOX}</p>', a="100", slide="50 + 50 = ___"),
-             high=dict(q=f'<p class="big">350 + 100 = {SBOX}</p>', a="450", slide="350 + 100 = ___")),
+        dict(low=dict(q=f'<p class="big">4 nickels = {SBOX}¢</p>', a="20¢", slide="4 nickels = ___¢"),
+             high=dict(q=f'<p class="big">$1 = {SBOX} quarters</p>', a="4", slide="$1 = ___ quarters")),
+        dict(low=dict(q=f'A shape with 6 sides is a…{choices(["pentagon", "hexagon"])}', a="hexagon", slide="A shape with 6 sides is a pentagon or a hexagon?"),
+             high=dict(q=f'A cone has {SBOX} flat face.', a="1", slide="A cone has ___ flat face.")),
         dict(low=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___"),
              high=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+        dict(low=dict(q=f'Which is <b>lighter</b>?{choices(["2 kg", "200 g"])}', a="200 g", slide="Which is lighter: 2 kg or 200 g?"),
+             high=dict(q=f'Order from <b>lightest</b>: 4 kg, 40 g, 400 g<p class="big">{SBOX}, {SBOX}, {SBOX}</p>', a="40 g, 400 g, 4 kg", slide="Order from lightest: 4 kg, 40 g, 400 g")),
     ],
     prereq=[
         dict(q=f'<p class="big">Half of 10 = {SBOX}</p>', a="5", slide="Half of 10 = ___"),
@@ -36,7 +36,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("estimate", "a close, sensible guess"), ("halfway", "the middle"), ("closer to", "nearer to")],
-        svg=nl(0, 1000, 2, labels="all", red=[500], arrows=[(800, "800")]),
+        svg=nl(0, 1000, 2, labels="all", red=[500], arrows=[(600, "600")]),
         rule="Find halfway first. Is the number more or less than halfway? Which end is it closer to? Then estimate.",
         stem="___ is more / less than halfway, so it is closer to ___.",
     ),
@@ -44,9 +44,9 @@ L = dict(
         dict(wide=True, prompt="Write the missing numbers.", svg=nl(100, 200, 10, labels=[100, 110, 150, 200], arrows=[(120, None), (185, None)]),
              work=HALF(180, 190), a="120 · 185 (halfway between 180 and 190)",
              notes="SAY: 'Each interval is worth 10.' Jump 100, 110, 120: write 120. ASK: 'Is the next arrow on a mark?' (No.) 'It is between 180 and 190, right in the middle. Halfway between 180 and 190 is 185.'"),
-        dict(wide=True, prompt="Write the missing numbers.", svg=nl(0, 1000, 10, labels=[0, 100, 200, 500, 800, 900, 1000], arrows=[(250, None), (850, None)]),
-             work=HALF(200, 300) + HALF(800, 900), a="250 · 850",
-             notes="SAY: 'Each interval is worth 100.' Point between 200 and 300. THINK ALOUD: 'Half of 100 is 50. 200 + 50 = 250.' Same for 850. ASK: 'Why can we not say 300?' (It is not on the mark.)"),
+        dict(wide=True, prompt="Write the missing numbers.", svg=nl(0, 1000, 10, labels=[0, 100, 200, 500, 800, 900, 1000], arrows=[(450, None), (850, None)]),
+             work=HALF(400, 500) + HALF(800, 900), a="450 · 850",
+             notes="SAY: 'Each interval is worth 100.' Point between 400 and 500. THINK ALOUD: 'Half of 100 is 50. 400 + 50 = 450.' Same for 850. ASK: 'Why can we not say 300?' (It is not on the mark.)"),
         dict(wide=True, prompt="Estimate where 30 belongs. Draw an arrow.", svg=nl(0, 50, 1, labels="ends", red=[25], draw=True, room=30),
              work=frame(f'Halfway between 0 and 50 is {BOX}') + frame(f'30 is {pick("more", "less")} than halfway.') + frame(f'30 is closer to {BOX} than to 0.'),
              a="Halfway is 25. 30 is more than halfway, so it is closer to 50. The arrow goes just right of 25.",
@@ -76,15 +76,15 @@ L = dict(
              work=frame(f'99 is to the {pick("left", "right")}') + frame(f'501 is to the {pick("left", "right")}'), a="99: left · 501: right (just after halfway)"),
         dict(stars=2, prompt="Estimate the numbers the arrows are pointing to.", svg=nl(300, 400, 10, labels=[300, 350, 400], arrows=[(315, None), (355, None), (385, None)], **H),
              work="", a="about 315 · about 355 · about 385 (each interval is worth 10)"),
-        dict(stars=2, prompt="Estimate where 200, 350 and 800 belong. Draw arrows.", svg=nl(0, 1000, 4, labels=[0, 500, 1000], draw=True, room=34, **H),
-             work=frame(f'Each mark is worth {BOX}'), a="Marks are 250, 500, 750. 200: just before 250 · 350: between 250 and 500 · 800: just after 750"),
+        dict(stars=2, prompt="Estimate where 200, 400 and 900 belong. Draw arrows.", svg=nl(0, 1000, 4, labels=[0, 500, 1000], draw=True, room=34, **H),
+             work=frame(f'Each mark is worth {BOX}'), a="Marks are 250, 500, 750. 200: just before 250 · 400: between 250 and 500, closer to 500 · 900: between 750 and 1,000, closer to 1,000"),
         dict(stars=2, prompt="Estimate where 506, 545 and 599 belong. Draw arrows.", svg=nl(500, 600, 1, labels="ends", red=[550], red_labels=True, draw=True, room=34, **H),
              work="", a="506: very close to 500 · 545: just before 550 (halfway) · 599: right next to 600"),
         dict(stars=3, prompt="Tiny put 109 here. Is Tiny correct?", svg=nl(100, 200, 1, labels="ends", arrows=[(190, "109")], draw=True, **H),
              work=yes_no() + frame("Draw a better arrow."), a="No. 109 is only 9 more than 100, so it goes just after 100, not near 200."),
-        dict(stars=3, prompt="Whitney put her number here. Draw an arrow for the same number on the other line.",
-             svg=svg.stack(nl(0, 1000, 1, labels="ends", arrows=[(250, "")], W=400, fs=26), nl(0, 500, 1, labels="ends", draw=True, room=20, W=400, fs=26), gap=8),
-             work=frame(f'Whitney’s number is about {BOX}'), a="About 250 (a quarter of the way to 1,000). On 0 to 500, 250 is halfway."),
+        dict(stars=3, prompt="Whitney put a number here. Draw an arrow for the same number on the other line.",
+             svg=svg.stack(nl(0, 1000, 1, labels="ends", arrows=[(400, "")], W=400, fs=26), nl(0, 500, 1, labels="ends", draw=True, room=20, W=400, fs=26), gap=8),
+             work=frame(f'Whitney’s number is about {BOX}'), a="About 400 (a little less than halfway to 1,000). On 0 to 500, 400 is near the end: 100 before 500."),
     ],
     exit=[
         dict(wide=True, prompt="Is 934 closer to 900 or 1,000?", svg=nl(900, 1000, 10, labels=[900, 950, 1000], red=[950], arrows=[(934, "934")], W=420, fs=24, abw=70),
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> numbers between marks are estimated. Find the midpoint first, then decide which end is nearer.</div>
 <h4>Key model</h4><p>A number line split at halfway (red mark), then into quarters for a closer estimate.</p>
 <h4>Avoid</h4><p>Treating an estimate as one exact answer: partners may differ and both be sensible. Do not put every between-number at halfway.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, multiply, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Half of 10 = 5.</li><li>100 ÷ 2 = 50.</li><li>1,000 ÷ 2 = 500.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find the midpoint of a range, estimating is not accessible. Secure “halfway between 0 and 1,000 is 500” before the Learn slide. Run the TA pre-teach (read exact values on a 0 to 1,000 line first).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a close, sensible guess</li><li><b>halfway</b> (midpoint) = the middle</li><li><b>closer to</b> = nearer to</li></ul>
@@ -116,11 +116,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept sensible estimates: two partners can differ and both be right.</p>
 <h4>Skip if overloaded</h4><p>Protect: halfway, closer to, place and explain. Leave the ★★★ Tiny and Whitney problems until closer-to on 100s is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>934 is closer to 900 than 1,000. Shows: closer-to reasoning between marks.</li><li>250 goes a quarter of the way along 0 to 1,000. Shows: placing and justifying an estimate.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 109 arrow on the 100 to 200 line. “What mistake has Tiny made? Show a better estimate.”</p>""",
+<h4>Show call</h4><p>Show Ron's arrow for 685 drawn just after 600 on a 0 to 1,000 line in 100s. “What mistake has Ron made? Show a better estimate.” (685 is past halfway between 600 and 700, so it is closer to 700.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway between ___ and ___ is ___.” “___ is more / less than halfway, so it is closer to ___.”</p><h4>Support</h4><p>Keep a big 0 to 1,000 line with 500 in red, and 100 flats, on display.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use 100 flats to count in 100s.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, a cone shape and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halve a small number.", say="“Half of 10? Share 10 into 2 equal groups.”", ell="Frame: “Half of 10 is ___.”", tier2="Split 10 cubes into two equal towers.",
         watch="Answering 2 or 20. Response: “Half means 2 equal parts. How many in each?”"),
@@ -137,8 +137,8 @@ for p, g in zip(L["ido"], [
     _gd(point="Read exact values, then a halfway point: 185 is halfway between 180 and 190.", steps="1. Find the interval value. 2. Count to the marks. 3. For a between-point, halve the interval.",
         say="“Each interval is worth 10. Halfway between 180 and 190 is 185.”", student="“Halfway between 180 and 190 is 185.”", ell="Point and chorus “between” and “halfway”.",
         tier2="Zoom in: draw 180 to 190 with 10 small marks.", watch="Writing 190 (snapping to the mark). Response: “Is it on the mark? No. It is halfway.”"),
-    _gd(point="Halfway between hundreds: half of 100 is 50, so 250 and 850.", say="“Half of 100 is 50. 200 + 50 = 250.”", student="“Halfway between 800 and 900 is 850.”",
-        ell="Frame: “Halfway between ___ and ___ is ___.”", tier2="Use 100 flats: half a flat is 50.", watch="Writing 300 or 205. Response: “Half of one interval. The interval is 100, so half is 50.”"),
+    _gd(point="Halfway between hundreds: half of 100 is 50, so 450 and 850.", say="“Half of 100 is 50. 400 + 50 = 450.”", student="“Halfway between 800 and 900 is 850.”",
+        ell="Frame: “Halfway between ___ and ___ is ___.”", tier2="Use 100 flats: half a flat is 50.", watch="Writing 500 or 405. Response: “Half of one interval. The interval is 100, so half is 50.”"),
     _gd(point="No marks: find halfway (25), then more or less than halfway.", steps="1. Halve the line. 2. More or less than halfway? 3. Closer to which end? 4. Draw.",
         say="“30 is more than 25, so it goes just after halfway, closer to 50.”", student="“30 is more than halfway, so it is closer to 50.”",
         ell="Pair “closer to” with “nearer to” and point to each end.", tier2="Forced choice: “Is 30 before or after the red mark?”",
@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
         tell="“Each jump is 10, not 100.”", ell="Frame: “It is about ___.”", tier2="Write 310, 320 … lightly under the marks.",
         watch="Writing 3, 5, 8 or 500. Response: “Start at 300. Count in 10s.”"),
     _gd(point="★★ Quarters: 4 parts of 1,000 are 250 each.", steps="1. 1,000 ÷ 4 = 250. 2. Label 250, 500, 750. 3. Place each number near its closest mark.",
-        tell="“Label the marks first: 250, 500, 750.”", ell="Frame: “200 is just before 250.”", tier2="Give the marks labelled.",
+        tell="“Label the marks first: 250, 500, 750.”", ell="Frame: “200 is just before 250.”", tier2="Give the marks labeled.",
         watch="Thinking the marks are 100, 200, 300. Response: “4 parts for 1,000. 1,000 ÷ 4.”"),
     _gd(point="★★ No marks inside: use halfway (550) to estimate.", steps="1. Find halfway: 550. 2. More or less than halfway? 3. How close to an end?",
         tell="“506 is very close to 500. 599 is very close to 600.”", ell="Frame: “___ is close to ___.”", tier2="Forced choice: “Near 500, near 550, or near 600?”",
@@ -178,9 +178,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Tiny's 109 is far too near 200.", steps="1. Find halfway (150). 2. 109 is less than halfway. 3. 109 is only 9 past 100.",
         tell="“Look at the ones: 109 is just after 100.”", ell="Frame: “Tiny is wrong because ___.”", tier2="Zoom: 100 to 110 on a ones line.",
         watch="Agreeing because 9 is big. Response: “109 is 100 and 9 more. Just after 100.”", reveals="Place value inside estimating. Skip if overloaded."),
-    _gd(point="★★★ The same number on a different line: 250 is a quarter of 1,000 but half of 500.", steps="1. Estimate Whitney's number (about 250). 2. Find halfway on 0 to 500. 3. Draw.",
+    _gd(point="★★★ The same number on a different line: 400 is less than halfway on 0 to 1,000 but near the end of 0 to 500.", steps="1. Estimate Whitney's number (about 400). 2. Find halfway on 0 to 500 (250). 3. 400 is past halfway, close to 500. Draw.",
         tell="“The number stays the same. Its place on the line changes.”", ell="Frame: “Whitney's number is about ___.”", tier2="Give the halfway mark on each line in red.",
-        watch="Drawing the arrow in the same place on both lines. Response: “The end is 500 now. Where is 250?”", reveals="Position depends on the scale. Skip if overloaded."),
+        watch="Drawing the arrow in the same place on both lines. Response: “The end is 500 now. Where is 400?”", reveals="Position depends on the scale. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Closer-to reasoning between marks: 934 is closer to 900.", ell="Frame: “934 is closer to ___.”", tier2="Forced choice with 950 marked.",

@@ -4,6 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (svg.py an
 jars of 100 and 10, base 10 in place value order or jumbled, place value counters and an empty H | T | O chart."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_place_value import objects_hto, base10_jumble, pv3_blank, counters_row
 
 HTO = f'<p class="frame hto">{SBOX} hundreds {SBOX} tens {SBOX} ones</p>'
@@ -17,17 +18,6 @@ L = dict(
     ican="I can show a 3-digit number with base 10 and counters and write the number.",
     ccss="2.NBT.A.1, 2.NBT.A.3",
     wrm="WRM Year 4 · Autumn Block 1 · Step 1",
-    warm_domains=["Number", "Add", "Times", "Time"],
-    warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
-             high=dict(q=f'Count in 100s.<p class="big">100, 200, 300, {SBOX}</p>', a="400", slide="Count in 100s: 100, 200, 300, ___")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">40 + 40 = {SBOX}</p>', a="80", slide="40 + 40 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
-             high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'Half past 3<p class="big">3:{SBOX}</p>', a="30", slide="Half past 3 = 3:___")),
-    ],
     prereq=[
         dict(q=f'What is a flat worth? {svg.base10_hto(1, 0, 0, s=6)}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
         dict(q=f'<p class="big">100 + 100 + 100 + 100 = {SBOX}</p>', a="400", slide="100 + 100 + 100 + 100 = ___"),
@@ -62,7 +52,7 @@ L = dict(
         dict(stars=1, prompt="What number is shown?", svg=svg.base10_hto(2, 3, 6, s=9), work=NUM, a="2 hundreds, 3 tens, 6 ones. 236."),
         dict(stars=1, prompt="What number is shown?", svg=svg.pv_counters(4, 1, 7, r=19), work=NUM, a="417"),
         dict(stars=2, prompt="What number is shown?", svg=svg.base10_hto(3, 1, 0, s=9), work=NUM, a="3 hundreds, 1 ten, 0 ones. 310."),
-        dict(stars=2, prompt="The counters are mixed up. What number is shown?", svg=svg.pv_counters(4, 0, 6, r=19, jumble=True), work=NUM, a="406"),
+        dict(stars=2, prompt="The counters are mixed up. What number is shown?", svg=svg.pv_counters(5, 0, 8, r=19, jumble=True), work=NUM, a="508"),
         dict(stars=2, prompt="Draw counters to show 606.", svg=pv3_blank(), work="", a="6 hundred-counters, 0 ten-counters, 6 one-counters"),
         dict(stars=3, prompt="Dora says 64. Whitney says 406. Tommy says 460. Who is correct?", svg=svg.pv_counters(4, 0, 6, r=19),
              work=f'{choices(["Dora", "Whitney", "Tommy"])}', a="Whitney. 4 hundreds, 0 tens, 6 ones = 406."),
@@ -71,7 +61,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.", work=NUM, a="306"),
-        dict(wide=True, prompt="Dani wants to make 634. She has 3 hundreds, 1 ten and 3 ones. Which counters are missing?",
+        dict(wide=True, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Which counters are missing?",
              work=f'<p class="frame">{SBOX} hundreds {SBOX} tens {SBOX} one</p>', a="3 hundreds, 2 tens, 1 one"),
     ],
 )
@@ -84,7 +74,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the VALUE of each piece or counter, not how many there are. An empty column gets a 0 place holder: 204, 650.</div>
 <h4>Key model</h4><p>Base 10 and place value counters, sorted into hundreds, tens and ones, then the stem sentence.</p>
 <h4>Avoid</h4><p>Comparing, ordering and the number line. They are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, time.</p>""",
+    "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Value of a base 10 piece: a flat is 100.</li><li>Count in 100s: 100 + 100 + 100 + 100 = 400.</li><li>Read counters: 3 tens and 5 ones = 35.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say what a flat, rod and cube are worth (100, 10, 1) or cannot count on in 10s and 100s, stop: they cannot count the columns. Run the TA pre-teach first (name each piece, then build 427 and 305).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>value</b> = how much it is worth</li><li><b>place value</b> = the column tells the value</li><li><b>place holder</b> = a 0 for an empty column</li></ul>
@@ -102,7 +92,6 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, place value counters and an H | T | O chart on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers.")
 L["learn_guide"] = _gd(point="Each part's value depends on its column: hundreds, tens, ones.", ell="Pre-teach 3 words only: value, place value, place holder. Point to each column and say its value.",
                        student="“There are ___ hundreds, ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: put base 10 into H | T | O columns before reading. Keep the chart visible.")
@@ -171,19 +160,19 @@ for p, g in zip(L["youdo"], [
         tell="“Read the number on each counter. That is what it is worth.”",
         ell="Point and say each counter's value: “hundred, hundred…”.",
         tier2="Tick each counter as you count it into a column.",
-        watch="Writing 12 (the number of counters)."),
+        watch="Writing 12 (the number of counters). Response: “Read the number on each counter. What is it worth?”"),
     _gd(point="★★ No ones: 310.",
         steps="1. Count the flats: 3. 2. Count the rods: 1. 3. Count the cubes: none, so 0. 4. Write 310.",
         tell="“Look out for an empty column. It still needs a 0.”",
         ell="Students say “no ones” and point to the empty space before writing.",
         tier2="Put a 0 card in the ones column of an H | T | O chart.",
-        watch="Writing 31.", reveals="Uses the place holder 0 in the ones column."),
-    _gd(point="★★ Jumbled counters with no tens: 406.",
-        steps="1. Sort the counters: 100s, 10s, 1s. 2. Count the 100s: 4. 3. 10s: none, write 0. 4. 1s: 6. Write 406.",
+        watch="Writing 31. Response: “There are no ones. What do we write to hold the ones place?”", reveals="Uses the place holder 0 in the ones column."),
+    _gd(point="★★ Jumbled counters with no tens: 508.",
+        steps="1. Sort the counters: 100s, 10s, 1s. 2. Count the 100s: 5. 3. 10s: none, write 0. 4. 1s: 8. Write 508.",
         tell="“The counters are mixed up. Sort them first, then check for an empty column.”",
-        ell="Frame: “There are 4 hundreds, no tens and 6 ones. The number is ___.”",
-        tier2="Tick each counter in a colour for its column: hundreds one colour, ones another.",
-        watch="Writing 46 or 64.", reveals="Sorts by value and uses the place holder."),
+        ell="Frame: “There are 5 hundreds, no tens and 8 ones. The number is ___.”",
+        tier2="Tick each counter in a color for its column: hundreds one color, ones another.",
+        watch="Writing 58 or 85. Response: “Are there any tens? What holds the tens place?”", reveals="Sorts by value and uses the place holder."),
     _gd(point="★★ Draw 606: the tens column stays empty.",
         steps="1. Read 606: 6 hundreds, 0 tens, 6 ones. 2. Draw 6 hundred counters. 3. Leave the tens column empty. 4. Draw 6 one counters.",
         tell="“There are two 6s, but they are worth different amounts. Watch the columns.”",
@@ -202,7 +191,7 @@ for p, g in zip(L["youdo"], [
         tell="“Compare one column at a time: what Kim needs and what Kim has.”",
         ell="Pre-teach “missing” = not there yet. Frame: “Kim needs ___ more hundreds.”",
         tier2="Build 452 next to what Kim has; compare each column.",
-        watch="Writing 452 or 251 (the numbers, not the gap). Response: “How many more does she need?”",
+        watch="Writing 452 or 251 (the numbers, not the gap). Response: “How many more does Kim need?”",
         reveals="Compares column by column. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

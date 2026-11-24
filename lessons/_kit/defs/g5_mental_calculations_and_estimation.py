@@ -17,16 +17,16 @@ L = dict(
     ican="I can choose a quick mental strategy for a calculation, and round to estimate and check.",
     ccss="5.OA.A.2, 4.NBT.A.3",
     wrm="WRM Year 6 · Autumn Block 2 · Step 16",
-    warm_domains=["Times", "Divide", "Add", "Rounding"],
+    warm_domains=["Fractions", "Measurement", "Geometry", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">8 × 9 = {BOX}</p>', a="72", slide="8 × 9 = ___"),
-             high=dict(q=f'<p class="big">7 × 12 = {BOX}</p>', a="84", slide="7 × 12 = ___")),
-        dict(low=dict(q=f'<p class="big">54 ÷ 6 = {BOX}</p>', a="9", slide="54 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">121 ÷ 11 = {BOX}</p>', a="11", slide="121 ÷ 11 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 40 = {BOX}</p>', a="76", slide="36 + 40 = ___"),
-             high=dict(q=f'<p class="big">470 + 300 = {BOX}</p>', a="770", slide="470 + 300 = ___")),
-        dict(low=dict(q=f'<p class="frame">47 rounded to the nearest 10 is {SBOX}</p>', a="50", slide="Round 47 to the nearest 10."),
-             high=dict(q=f'<p class="frame">3,481 rounded to the nearest 1,000 is {SBOX}</p>', a="3,000", slide="Round 3,481 to the nearest 1,000.")),
+        dict(low=dict(q=f'<p class="big">2½ = {BOX} halves</p>', a="5", slide="2½ = ___ halves"),
+             high=dict(q=f'<p class="big">3⅜ = {BOX} eighths</p>', a="27", slide="3⅜ = ___ eighths")),
+        dict(low=dict(q=f'<p class="big">2 m 45 cm = {BOX} cm</p>', a="245", slide="2 m 45 cm = ___ cm"),
+             high=dict(q=f'<p class="frame">1,250 m = {SBOX} km {SBOX} m</p>', a="1 km 250 m", slide="1,250 m = ___ km ___ m")),
+        dict(low=dict(q=f'Are lines that meet at a right angle parallel or perpendicular?{choices(["parallel", "perpendicular"])}', a="perpendicular", slide="Are lines that meet at a right angle parallel or perpendicular?"),
+             high=dict(q=f'How many pairs of parallel sides does a rectangle have?<p class="big">{BOX}</p>', a="2", slide="How many pairs of parallel sides does a rectangle have?")),
+        dict(low=dict(q=f'<p class="big">5 minutes = {BOX} seconds</p>', a="300", slide="5 minutes = ___ seconds"),
+             high=dict(q=f'<p class="big">2 days 6 hours = {BOX} hours</p>', a="54", slide="2 days 6 hours = ___ hours")),
     ],
     prereq=[
         dict(q=f'<p class="frame">39 rounded to the nearest 10 is {SBOX}</p>', a="40", slide="Round 39 to the nearest 10."),
@@ -61,10 +61,10 @@ L = dict(
         dict(prompt="Work out 3,001 − 2,999.",
              work=S("3,001 − 2,999 = □"), a="2",
              notes="SAY: “The numbers are close. Count on: 2,999 to 3,000 is 1, 3,000 to 3,001 is 1. So 2.” “Don't use a column method!”"),
-        dict(prompt="Estimate 790 − 210. Round to the nearest 100.",
-             svg=round_line(700, 800, 10, 790, near=800),
-             work=S("790 − 210 ≈ □ − □ = □"), a="800 − 200 = 600",
-             notes="SAY: “790 is near 800. 210 is near 200. 800 − 200 = 600.” “≈ means about.” The exact answer is 580: close to 600."),
+        dict(prompt="Estimate 680 − 410. Round to the nearest 100.",
+             svg=round_line(600, 700, 10, 680, near=700, blank=True),
+             work=S("680 − 410 ≈ □ − □ = □"), a="700 − 400 = 300",
+             notes="ASK: “Is 680 closer to 600 or 700?” Ring 700 on the line. “410 is near 400. 700 − 400 = 300.” “≈ means about.” The exact answer is 270: close to 300."),
         dict(prompt="Work out 15 × 14. Use factors or double and halve.",
              work=S("15 × 14 = 30 × □ = □"), a="30 × 7 = 210",
              notes="ASK: “Which can we halve? 14 → 7. Double 15 → 30. 30 × 7 = 210.” Or factors: 3 × 5 × 2 × 7 = 21 × 10."),
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> after rounding, adjust back (39 + 13: 40 + 13 = 53, then − 1). Round to the right place for the size of the number.</div>
 <h4>Key model</h4><p>The strategy card and a rounding number line.</p>
 <h4>Avoid</h4><p>A column method for everything. Forcing one strategy on every question.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, add tens, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>39 rounds to 40.</li><li>Double 18 = 36.</li><li>40 + 13 = 53.</li></ul>
 <div class="dnm"><b>Gate:</b> students must round to the nearest 10 and add a multiple of 10 mentally. If not, run the TA Pre-teach with a number line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mental</b> = in your head</li><li><b>estimate</b> = a close answer (≈)</li><li><b>round</b> = change to a near, easy number</li></ul>
@@ -113,17 +113,17 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>39 + 13: partition, then round and adjust.</li><li>34 − 29: same difference (35 − 30).</li><li>36 × 5: double and halve (18 × 10).</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgets to adjust:</b> “You added 1 to round. Take it back off.”</li><li><b>Doubles both:</b> “Halve one, double the other.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names a strategy. Partner B says why it fits the numbers. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Column method for 3,001 − 2,999:</b> “The numbers are close. Count on.”</li><li><b>Rounds 790 to 790:</b> “Nearest 100: 700 or 800?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Column method for 3,001 − 2,999:</b> “The numbers are close. Count on.”</li><li><b>Leaves 680 as 680:</b> “Nearest 100: 600 or 700?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Partition or round and adjust?” then “Why?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Strategy card and a number line on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: one addition strategy and rounding to estimate. Leave ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>57 + 35 = 92 with a named strategy. Shows: chooses a mental strategy.</li><li>790 − 210 ≈ 600. Shows: rounds to estimate.</li></ul>
-<h4>Show call</h4><p>Two ways to 39 + 13: “Which was quicker for these numbers? Why?”</p>""",
+<h4>Show call</h4><p>“48 × 19 is less than 1,000. True or false? Estimate to decide.” (50 × 20 = 1,000. Both numbers were rounded up, so 48 × 19 is less: true.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“I used ___ because ___.” “___ is close to ___, so ___.”</p><h4>Support</h4><p>Strategy card, number line, hundred square.</p>""",
+<h4>Sentence stems</h4><p>“I used ___ because ___.” “___ is close to ___, so ___.” “___ rounded to the nearest ___ is ___.” “I rounded ___ to ___, then adjusted by ___.”</p><h4>Support</h4><p>Strategy card, number line, hundred square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a number line.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Round to the nearest 10.", say="“Is 39 closer to 30 or 40?”",
         ell="Frame: “39 rounds to 40.”", tier2="Number line 30 to 40: point to 39.",
@@ -164,8 +164,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="Close numbers: count on.", say="“How far from 2,999 to 3,001?”",
         ell="Teach “count on” with finger hops.", tier2="Number line 2,998 to 3,002.",
         watch="Column method with errors. “The numbers are close. Count on.”"),
-    _gd(point="Round both to the nearest 100, then subtract.", say="“Is 790 closer to 700 or 800?”",
-        ell="Teach “≈” = about.", tier2="Number line 700 to 800.",
+    _gd(point="Round both to the nearest 100, then subtract.", say="“Is 680 closer to 600 or 700?”",
+        ell="Teach “≈” = about. Frame: “680 rounded to the nearest 100 is ___.”", tier2="Number line 600 to 700: ring the nearer hundred.",
         watch="Rounding to the nearest 10. “Nearest 100: 700 or 800?”"),
     _gd(point="Halve 14, double 15: 30 × 7.", say="“Which number is even? Halve that one.”",
         ell="Frame: “I halved ___ and doubled ___.”", tier2="Give the choice: halve 14 or 15?",
@@ -194,7 +194,7 @@ for p, g in zip(L["youdo"], [
         watch="Writing $5.01 or $4.99. “Count on: 1 cent, then $4.”"),
     _gd(point="★★ Round each to the nearest 100, then subtract.",
         steps="1. 720 ≈ 700. 2. 290 is near 300: ring it on the line. 3. 700 − 300 = 400.",
-        tell="“Fill the box on the line first. Look at the tens digit.”",
+        tell="“Ring the nearer hundred on the line first. Look at the tens digit.”",
         ell="Teach “≈” = about.", tier2="Number line with 700 and 800 marked too.",
         watch="Rounding 290 to 200. “9 tens: round up.”"),
     _gd(point="★★ Round prices to estimate a total.",
@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="57 + 35 = 92 with a strategy named.", reveals="Chooses and names a mental strategy.",
         ell="Read it aloud. Point to the strategy card.", tier2="Strategy card allowed. No other help.",
-        watch="A column method or no strategy named. Note it: practise naming strategies."),
+        watch="A column method or no strategy named. Note it: practice naming strategies."),
     _gd(point="790 − 210 ≈ 800 − 200 = 600.", reveals="Rounds to estimate.",
         ell="Read it aloud. Point to “≈”.", tier2="Allow a number line.",
         watch="Exact answer only (580). Note it: re-teach “estimate means round first”."),

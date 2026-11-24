@@ -1,0 +1,220 @@
+"""PK4 · Explore even and odd (Spring Block 5, Step 13).
+Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 13: the teaching slides (aliens with 3 eyes, 5 teeth and 7
+spots, and with 2 eyes, 4 arms and 6 hairs, each shown on a ten frame filled 2 by 2: "___ is an odd / even number"),
+the step page (notes and guidance, key questions, sentence stems, adult-led activities: One Odd Day and odd and even
+pictures, pair-wise patterns on ten frames sorted into 2 equal or unequal groups, number shapes in a feely bag, cubes)
+and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import side, stack, frame, choose, line_of
+from defs._pk_b6 import alien, vframe, pairs, hands, numcards, rows_of
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=12)
+BLUE, GREEN = "#4f7fd8", "#3fb24a"
+
+
+def show(a, n):
+    """an alien beside a stood-up ten frame filled 2 by 2."""
+    return side(a, vframe(n, s=50), gap=50)
+
+
+L = dict(
+    id="PK_Explore_even_and_odd", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "cube", "numbertrack"],
+    grade="PK4",
+    title="Explore even and odd",
+    ican="I can say if a number is odd or even.",
+    ccss="",
+    wrm="WRM Reception · Spring Block 5 · Step 13",
+    warm_domains=["Shape", "Number"],
+    prereq=[
+        dict(q=f'Count the cars.{V(rows_of([4, 4], "car", s=58, gap=14))}', a="8", slide="Count the cars."),
+        dict(q=f'Circle the 2 groups that are the same.{V(stack(F(side(rows_of([3], "apple", s=50, gap=10), rows_of([3], "apple", s=50, gap=10), gap=40)), F(side(rows_of([3], "apple", s=50, gap=10), rows_of([2], "apple", s=50, gap=10), gap=40)), gap=18))}',
+             a="the first box (3 and 3)", slide="Circle the 2 groups that are the same."),
+    ],
+    intro=dict(
+        vocab=[("even", "everyone has a partner"), ("odd", "one is left over"), ("partner", "a pair of 2")],
+        svg=side(F(pairs(6, s=46)), F(pairs(5, s=46)), gap=50),
+        rule="Even: everyone has a partner. Odd: one is left over.",
+        stem="___ is odd / even because ___.",
+    ),
+    ido=[
+        dict(prompt="Count the eyes. Find: odd or even.", svg=show(alien(eyes=3, s=220, col=BLUE), 3),
+             a="3 eyes. One is left over: “3 is odd.”",
+             notes="Count the eyes: 3. Put 3 counters in the stood-up ten frame, 2 by 2. ASK: 'Does everyone have a partner?' "
+                   "Point to the counter on its own: 'One is left over. 3 is an odd number.'"),
+        dict(prompt="Count the eyes. Find: odd or even.", svg=show(alien(eyes=2, s=220, col=GREEN), 2),
+             a="2 eyes. Everyone has a partner: “2 is even.”",
+             notes="Count the eyes: 2. Put 2 counters side by side. SAY: 'Everyone has a partner. None left over. 2 is an even number.' "
+                   "Children show 2 fingers, one on each hand, and touch them together: partners."),
+    ],
+    wedo=[
+        dict(prompt="Count the teeth. Find: odd or even.", svg=show(alien(eyes=3, teeth=5, s=220, col=BLUE), 5),
+             a="5 teeth. One is left over: “5 is odd.”",
+             notes="A child counts the teeth: 5. Children fill the ten frame 2 by 2 with you. ASK: 'Is anyone left over?' (yes, 1) "
+                   "All say: '5 is odd because one is left over.'"),
+        dict(prompt="Count the arms. Find: odd or even.", svg=show(alien(eyes=2, arms=4, s=200, col=GREEN), 4),
+             a="4 arms. Everyone has a partner: “4 is even.”",
+             notes="Count the arms: 4. Fill the frame 2 by 2: 2 rows, full. ASK: 'Does everyone have a partner?' (yes) "
+                   "All say: '4 is even because everyone has a partner.'"),
+        dict(prompt="Count the hairs. Find: odd or even.", svg=show(alien(eyes=2, hairs=6, s=220, col=GREEN), 6),
+             a="6 hairs. Everyone has a partner: “6 is even.”",
+             notes="Count the hairs: 6. Fill 2 by 2: 3 full rows. ASK: 'Is anyone left over?' (no) "
+                   "Children pair up 6 cubes on the table to check: even."),
+        dict(prompt="Count the spots. Find: odd or even.", svg=show(alien(eyes=3, spots=7, s=220, col=BLUE), 7),
+             a="7 spots. One is left over: “7 is odd.”",
+             notes="Count the spots: 7. Fill 2 by 2. ASK: 'Is 7 big, so it is even?' (No: we pair them to check.) One is left over: 7 is odd. "
+                   "Then the feely bag: a child takes a number shape and pairs up cubes to say odd or even."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the apple with no partner.", svg=F(pairs(5, "apple", s=78, gap=20)),
+             a="the apple on its own (top right): 5 is odd"),
+        dict(stars=1, prompt="Circle the group where everyone has a partner.", svg=side(F(pairs(4, s=52)), F(pairs(5, s=52)), gap=40),
+             a="the group of 4 (on the left): 4 is even"),
+        dict(stars=2, prompt="Circle the alien with an even number of eyes.", svg=side(alien(eyes=3, s=150, col=BLUE), alien(eyes=4, s=150, col=GREEN), gap=20),
+             a="the green alien (4 eyes)"),
+        dict(stars=3, prompt="1. Draw 5 spots. 2. Circle pairs. 3. Explain: odd or even.", svg=alien(eyes=2, s=260, col="#f2c94c", write=True),
+             a="5 spots: 2 pairs and one left over, so 5 is odd"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Show the counters in pairs. Explain: odd or even.",
+             svg=side(F(line_of("counter", 4, s=58, gap=16)), F(line_of("counter", 5, s=58, gap=16, col="#2f8fd8")), gap=50), work="",
+             a="4 is even (everyone has a partner); 5 is odd (one left over)"),
+    ],
+)
+L["warm4"] = [
+    dict(q=f'Circle the <b>square</b> shape.{V(choose(["triangle", "cube", "circle"], s=70, write=False))}', a="the square",
+         slide="Circle the square.", strand="Shape", when="last term", calc=False),
+    dict(q=f'Find double 4. Circle the number.{V(side(hands(4, 4, s=100, gap=12), numcards([5, 8, 9], w=58, h=70, fs=44), gap=30))}', a="8",
+         slide="Double 4 is ___.", strand="Number: doubles", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will find odd and even."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Spr B5 Step 13), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 13 · Explore even and odd"
+L["guide_url"] = "https://drive.google.com/file/d/1VU_Z57_M5keOtV0akwItpfkYAHS6J3CM/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number is even when everything pairs up, and odd when one is left over. Children say: “Everyone has a partner, so it is even.” “One is left over, so it is odd.”</p>
+<div class="dnm"><b>Do not miss:</b> pair them up to check. Do not guess by size.</div>
+<h4>Key model</h4><p>A ten frame stood up and filled 2 by 2 (pairs); cubes put into pairs.</p>
+<h4>Avoid</h4><p>Rules like “even numbers end in 0, 2, 4”; writing digits; number sentences.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the square), box 2 is harder (double 4). Read each one aloud; children point first, then circle.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 8 cars.</li><li>Find 2 equal groups (3 and 3).</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot match 2 groups one to one, practise matching objects 2 by 2 before odd and even.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>even</b> = everyone has a partner, none left over</li><li><b>odd</b> = one is left over</li><li><b>partner</b> = a pair of 2 (2 children hold hands)</li></ul>
+<h4>Teacher words</h4><ul><li>“Let's pair them up, 2 by 2.”</li><li>“Is anyone left over? Does everyone have a partner?”</li><li>“Is the number odd or even? How do you know?”</li></ul>
+<h4>Resources</h4><p>Ten frames (stood up), counters, cubes, number shapes 1 to 10 in a feely bag, the book One Odd Day, paper for odd and even pictures.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count the eyes: 3. Fill 2 by 2: one left over, odd.</li><li>2 eyes: everyone has a partner, even.</li></ol>
+<h4>Watch for</h4><ul><li><b>Does not pair to check:</b> model 2 by 2 on the ten frame every time.</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Teeth (5), arms (4), hairs (6), spots (7): count, fill 2 by 2, say odd or even; then the feely bag with number shapes.</p>
+<h4>Watch for</h4><ul><li><b>“Big numbers are even”:</b> “Let's pair them. Is anyone left over?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes on the tables for pairing. Check every child's first ★ within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: pair, ask “anyone left over?”, say odd or even. Use small sets (2, then 3). Leave the ★★★ drawing until pairing is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, cubes or ten frame)</h4><ul><li>“Pair up 4 counters. Odd or even?” (even: everyone has a partner)</li><li>“Pair up 5. Odd or even?” (odd: one is left over)</li></ul>
+<h4>Show call</h4><p>Show a set of 5 and a set of 6 cubes. “Pair them up. Which is odd? Which is even? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“Everyone has a partner, so it is even.” “One is left over, so it is odd.” “___ is odd / even because ___.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 5 Step 13 slides (odd and even aliens) and adult-led ideas (One Odd Day pictures, pair-wise ten frames, the feely bag, cubes), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.", point="Warm-up is review, not new learning: shapes (last term) and doubles (last week).",
+                      tier2="Read each box aloud. Let children point before they circle. Help: trace the square's 4 sides; show 4 fingers on each hand.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count the cars.",
+        steps=["Touch each car once.", "Say one number for each car.", "Say the last number: 8."],
+        tools=[{"k": "counters", "n": 8, "color": "red", "rows": 4}, {"k": "tenframe", "count": 8}],
+        point="Count to 10: touch each car once, row by row. The last number is how many.", say="“Touch and count these. How do you know you got them all?”", ell="Frame: “There are 8 cars.”",
+        tier2="Move a counter onto each car as you count.",
+        watch="Missing a car in the second row. Response: “Touch each one. Go along the row, then the next row.”"),
+    _gd(intro="In this problem we find 2 groups that are the same.",
+        steps=["Count each group in a box.", "3 and 3: the same.", "3 and 2: not the same.", "Circle 3 and 3."],
+        tools=[{"k": "counters", "n": 6, "color": "red"}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
+        point="Groups are the same when we can match them up with none left over.", say="“Are these 2 groups the same? How do you know?”", ell="Forced choice: “Same or different?”",
+        tier2="Match the apples 2 by 2 with a finger.",
+        watch="Circling the box with more. Response: “Match them up. Is one left over? Then they are not the same.”",
+        stuck="Gate: if a child cannot match 2 groups, practise matching objects 2 by 2 first."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: even, odd, partner.", point="Even: everyone has a partner. Odd: one is left over.",
+                       ell="Pre-teach 3 words: even (2 children hold hands), odd (one child alone), partner (a pair of 2).",
+                       student="“Everyone has a partner, so it is even.” “One is left over, so it is odd.” Rehearse: choral, partner, on your own.",
+                       tier2="Pre-pair counters into 2s for the child; keep the ten frame stood up.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we count the alien's eyes and pair them up.",
+        steps=["Count the eyes: 3.", "Put 3 counters 2 by 2.", "Is one left over? Yes.", "Say: “3 is odd.”"],
+        tools=[{"k": "tenframe", "count": 3}, {"k": "counters", "n": 3, "color": "red", "rows": 2}],
+        point="Odd: when we pair them, one is left over with no partner. 3 eyes: a pair and 1 more.", say="“Does everyone have a partner? So is it odd or even?”", student="“3 is odd because one is left over.”",
+        ell="Point to the lone counter: “left over”.", tier2="Pair 3 real cubes.",
+        watch="Calling 3 even. Response: “Pair them. Is one alone? Then it is odd.”"),
+    _gd(intro="In this problem we count 2 eyes and pair them up.",
+        steps=["Count the eyes: 2.", "Put 2 counters side by side.", "Is one left over? No.", "Say: “2 is even.”"],
+        tools=[{"k": "tenframe", "count": 2}, {"k": "counters", "n": 2, "color": "red", "rows": 2}],
+        point="Even: everyone has a partner, none left over. 2 eyes make 1 pair.", say="“Everyone has a partner. None left over. So it is ...?”", student="“2 is even because everyone has a partner.”",
+        ell="Two children hold hands: partners.", tier2="Touch 2 fingers together.",
+        watch="Mixing up the words. Response: “Pair them. Partners for all: even. One alone: odd.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we count the teeth and pair them up.",
+        steps=["Count the teeth: 5.", "Fill the frame 2 by 2.", "Is one left over? Yes.", "Say: “5 is odd.”"],
+        tools=[{"k": "tenframe", "count": 5}, {"k": "counters", "n": 5, "color": "red", "rows": 2}],
+        point="5 is odd: 2 pairs and one left over.", say="“Is anyone left over? So is 5 odd or even?”", student="“5 is odd because one is left over.”",
+        ell="Frame: “___ is odd because ___.”", tier2="Pair 5 cubes on the table.",
+        watch="Counting the pairs (2) not the teeth. Response: “Point to each tooth. How many teeth? Then pair them.”"),
+    _gd(intro="In this problem we count the arms and pair them up.",
+        steps=["Count the arms: 4.", "Fill the frame 2 by 2.", "Is one left over? No.", "Say: “4 is even.”"],
+        tools=[{"k": "tenframe", "count": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}],
+        point="4 is even: 2 pairs, everyone has a partner.", say="“Does everyone have a partner? How do you know?”", student="“4 is even because everyone has a partner.”",
+        ell="Choral, then partner: say the stem.", tier2="Match arm to arm with your hands.",
+        watch="Saying odd because there are 2 rows. Response: “Look for one on its own. Is there one? No: even.”"),
+    _gd(intro="In this problem we count the hairs and pair them up.",
+        steps=["Count the hairs: 6.", "Fill the frame 2 by 2.", "Is one left over? No.", "Say: “6 is even.”"],
+        tools=[{"k": "tenframe", "count": 6}, {"k": "counters", "n": 6, "color": "red", "rows": 2}],
+        point="6 is even: pair them 2 by 2 and none is left over.", say="“Pair them up, 2 by 2. Is one left over? So is 6 odd or even?”", student="“6 is even because everyone has a partner.”",
+        ell="Frame: “___ is even because ___.”", tier2="Pair 6 cubes on the table.",
+        watch="Miscounting the hairs. Response: “Touch each one once.”"),
+    _gd(intro="In this problem we count the spots and pair them up.",
+        steps=["Count the spots: 7.", "Fill the frame 2 by 2.", "Is one left over? Yes.", "Say: “7 is odd.”"],
+        tools=[{"k": "tenframe", "count": 7}, {"k": "counters", "n": 7, "color": "red", "rows": 2}],
+        point="Do not guess by size: pair to check. 7 is odd.", say="“Is 7 big, so it is even? Let's check.”", student="“7 is odd because one is left over.”",
+        ell="Forced choice first: “Anyone left over: yes or no?”", tier2="Pair 7 cubes, then point to the one left.",
+        watch="Guessing by size. Response: “Let's pair them. Is anyone left over?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the apple with no partner.",
+        steps=["Look at the pairs: top and bottom.", "Find the apple on its own.", "Circle it.", "Say: “5 is odd.”"],
+        tools=[{"k": "counters", "n": 5, "color": "red", "rows": 2}, {"k": "tenframe", "count": 5}],
+        point="Odd: one apple is left over with no partner.", ell="Frame: “This one is left over.”", tier2="Put cubes on the apples and pair them.",
+        tell="“Look for the one on its own.”",
+        watch="Circling a pair. Response: “Does this one have a partner? Find the one with no partner.”"),
+    _gd(intro="In this problem we find where everyone has a partner.",
+        steps=["Look at each group.", "Check each one has a partner.", "One left over: odd.", "Circle the even group: 4."],
+        tools=[{"k": "counters", "n": 4, "color": "red", "rows": 2}, {"k": "tenframe", "count": 4}],
+        point="Even: everyone has a partner, so none is left over.", ell="Frame: “Everyone has a partner, so it is even.”", tier2="Cover one group at a time.",
+        tell="“Look for one left over.”",
+        watch="Circling the group of 5 (more). Response: “More is not even. Is one left over in this group?”"),
+    _gd(intro="In this problem we find the alien with even eyes.",
+        steps=["Count each alien's eyes.", "Pair them up with a finger.", "3: one left over, odd.", "4: partners, even. Circle it."],
+        tools=[{"k": "tenframe", "count": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}],
+        point="★★ Count, pair, decide: 4 eyes make 2 pairs, so 4 is even.", ell="Frame: “4 is even because ___.”", tier2="Put counters on the eyes and pair them.",
+        tell="“Even means everyone has a partner.”",
+        watch="Circling the alien with 3 eyes. Response: “Pair them. Is one left over? Then it is odd.”"),
+    _gd(intro="In this problem we draw 5 spots and pair them up.",
+        steps=["Draw 5 spots.", "Join 2 spots with a line.", "Join 2 more.", "One is left over: odd."],
+        tools=[{"k": "counters", "n": 5, "color": "red", "rows": 2}, {"k": "tenframe", "count": 5}],
+        point="★★★ Draw 5 and pair them: 2 pairs and one left over, so 5 is odd.", ell="Frame: “5 is odd because one is left over.”",
+        tier2="Pair 5 cubes first, then draw.", tell="“Draw 5 spots. Then join them 2 by 2.”",
+        watch="Drawing 6 spots. Response: “Count your spots. Stop at 5.”", reveals="Explains odd with a drawing. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we pair up 4 counters and 5 counters.",
+        steps=["Pair up the 4 counters.", "Everyone has a partner: even.", "Pair up the 5 counters.", "One is left over: odd."],
+        tools=[{"k": "counters", "n": 4, "color": "red", "rows": 2}, {"k": "counters", "n": 5, "color": "yellow", "rows": 2}],
+        point="Pair to check, then say odd or even and why.",
+        reveals="Pairs the counters and names even (4) and odd (5) with a reason. Note who guesses without pairing.",
+        ell="Frame: “___ is odd / even because ___.”", tier2="Allow real cubes to pair.",
+        watch="Guessing without pairing. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[0], w.count("star", 9, [8, 9, 10], when="last month"), _E[1]])

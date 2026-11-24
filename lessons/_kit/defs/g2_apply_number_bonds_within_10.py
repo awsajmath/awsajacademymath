@@ -4,7 +4,7 @@ Guide D teaching guide (Curriculum Hub). Pictures redrawn for SPED/ELL: place va
 part-whole models and bar models."""
 import svg
 from lessons import BOX, SBOX, choices, yes_no, _gd
-from defs._g2_w09 import bm, plus, frame, eqn, vis, story, pick
+from defs._g2_w09 import bm, plus, frame, eqn, vis, story, pick, WR
 
 pv = svg.pv_counters
 PW = svg.part_whole
@@ -17,16 +17,16 @@ L = dict(
     ican="I can use a number bond I know to add and subtract tens and hundreds.",
     ccss="2.OA.B.2",
     wrm="WRM Year 3 · Autumn Block 2 · Step 1",
-    warm_domains=["Number", "Count", "Shapes", "Money"],
+    warm_domains=["Fractions", "Length", "Shapes", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">5 tens and 2 ones = {SBOX}</p>', a="52", slide="5 tens and 2 ones = ___"),
-             high=dict(q=f'<p class="big">400 + 30 + 6 = {SBOX}</p>', a="436", slide="400 + 30 + 6 = ___")),
-        dict(low=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___"),
-             high=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___")),
-        dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
-             high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),
-        dict(low=dict(q=f'<p class="big">3 dimes = {SBOX}¢</p>', a="30¢", slide="3 dimes = ___¢"),
-             high=dict(q=f'<p class="big">2 quarters = {SBOX}¢</p>', a="50¢", slide="2 quarters = ___¢")),
+        dict(low=dict(q=f'1 whole = {SBOX} halves', a="2", slide="1 whole = ___ halves"),
+             high=dict(q=f'1 whole = {SBOX} thirds', a="3", slide="1 whole = ___ thirds")),
+        dict(low=dict(q=f'A pencil is 15 {SBOX} long. cm or m?', a="cm", slide="A pencil is 15 ___ long. cm or m?"),
+             high=dict(q=f'A door is 2 {SBOX} tall. cm or m?', a="m", slide="A door is 2 ___ tall. cm or m?")),
+        dict(low=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} edges.', a="12", slide="A cube has ___ edges.")),
+        dict(low=dict(q=f'A dime, a nickel and 2 pennies = {SBOX}¢', a="17¢", slide="A dime, a nickel and 2 pennies = ___¢"),
+             high=dict(q=f'2 quarters and a nickel = {SBOX}¢', a="55¢", slide="2 quarters and a nickel = ___¢")),
     ],
     prereq=[
         dict(q=f'<p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
@@ -44,7 +44,7 @@ L = dict(
              work=eqn("5 ones + 2 ones = {B} ones") + eqn("5 tens + 2 tens = {B} tens") + eqn("50 + 20 = {B}"),
              a="7 ones · 7 tens · 70",
              notes="DO: Count 5 ones and 2 ones: 7 ones. Swap each 1 for a 10 counter. SAY: 'Same shape. Now they are tens. 5 tens + 2 tens = 7 tens. 7 tens is 70.' ASK: 'What changed? The digits or the unit?' (the unit)."),
-        dict(prompt="Use the fact you know.", svg=svg.side_by_side(PW(6, [2, 4], r=30), PW(60, [20, 40], r=30), PW(None, [200, 400], r=30), gap=26),
+        dict(prompt="Use the fact you know.", svg=WR(svg.side_by_side(PW(6, [2, 4], r=30), PW(60, [20, 40], r=30), PW(None, [200, 400], r=30), gap=26)),
              work=eqn("2 + 4 = {B}") + eqn("20 + 40 = {B}") + eqn("200 + 400 = {B}"),
              a="6 · 60 · 600",
              notes="SAY: 'I know 2 + 4 = 6.' Point to the tens model: 'So 2 tens + 4 tens = 6 tens: 60.' Then hundreds: 'So 200 + 400 = 600.' Chorus the stem: 'I know 2 + 4 = 6, so 20 + 40 = 60.'"),
@@ -60,10 +60,10 @@ L = dict(
         dict(prompt="It works for subtraction too.", svg=svg.side_by_side(pv(0, 0, 9, r=13), pv(0, 9, 0, r=13), gap=40),
              work=eqn("9 − 2 = {B}") + eqn("90 − 20 = {B} &nbsp;&nbsp;&nbsp; 900 − 200 = {B}"), a="7 · 70 · 700",
              notes="Cross out 2 ones, then 2 tens. SAY: '9 − 2 = 7, so 9 tens − 2 tens = 7 tens: 70.' ASK: 'What will 900 − 200 be? How do you know?'"),
-        dict(prompt="Fill in the missing parts.", svg=svg.side_by_side(PW(100, [70, None], r=32), PW(100, [90, None], r=32), gap=50),
+        dict(prompt="Fill in the missing parts.", svg=WR(svg.side_by_side(PW(100, [70, None], r=32), PW(100, [90, None], r=32), gap=50)),
              work=eqn("70 + {B} = 100") + eqn("90 + {B} = 100"), a="30 · 10",
              notes="ASK: 'What goes with 7 to make 10?' (3) 'So what goes with 70 to make 100?' (30.) Same for 9 and 1, 90 and 10."),
-        dict(prompt="Kim has 400 pencils. She buys 500 more. How many does she have now?", svg=bm("?", [400, 500], W=360),
+        dict(prompt="Kim has 400 pencils. Kim buys 500 more. How many pencils does Kim have now?", svg=bm("?", [400, 500], W=360),
              work=eqn("400 + 500 = {B}") + frame(f'Kim has {BOX} pencils.'), a="900 pencils",
              notes="ASK: 'Which fact helps?' (4 + 5 = 9.) SAY: '4 hundreds + 5 hundreds = 9 hundreds: 900.' Point to the ? on the whole."),
     ],
@@ -74,7 +74,7 @@ L = dict(
              work=eqn("6 tens + 3 tens = {B} tens") + eqn("60 + 30 = {B}"), a="9 tens · 90"),
         dict(stars=1, prompt="Use the fact you know.", svg="",
              work=eqn("8 − 5 = {B}") + eqn("80 − 50 = {B} &nbsp;&nbsp;&nbsp; 800 − 500 = {B}"), a="3 · 30 · 300"),
-        dict(stars=2, prompt="Fill in the missing parts.", svg=svg.side_by_side(PW(100, [60, None], r=32), PW(90, [20, None], r=32), gap=40),
+        dict(stars=2, prompt="Fill in the missing parts.", svg=WR(svg.side_by_side(PW(100, [60, None], r=32), PW(90, [20, None], r=32), gap=40)),
              work="", a="40 · 70"),
         dict(stars=2, prompt="Write four number sentences.", svg=bm(60, [20, 40], W=320),
              work=eqn("{B} + {B} = 60") + eqn("{B} + {B} = 60") + eqn("60 − {B} = {B}") + eqn("60 − {B} = {B}"),
@@ -83,7 +83,7 @@ L = dict(
              work=eqn("200 + 300 = {B}") + eqn("{B} + 300 = 700") + eqn("900 − {B} = 600"), a="500 · 400 · 300"),
         dict(stars=3, prompt="There are 400 girls in a school. There are 100 more boys than girls. How many children altogether?", svg="",
              work=eqn("Boys: 400 + 100 = {B}") + eqn("Altogether: 400 + {B} = {B}"), a="Boys 500. Altogether 400 + 500 = 900"),
-        dict(stars=3, prompt="Max adds two tens numbers. He gets 70. Write 3 different additions.", svg="",
+        dict(stars=3, prompt="Max adds two tens numbers and gets 70. Write 3 different additions.", svg="",
              work=eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70"),
              a="Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)"),
     ],
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> scale EVERY number. 30 + 5 = 80 is wrong: 30 + 50 = 80.</div>
 <h4>Key model</h4><p>Place value counters (same shape, bigger unit), part-whole and bar models.</p>
 <h4>Avoid</h4><p>Column methods and exchanging. This is mental, related facts only.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, count, shapes, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10.</li><li>Missing part in a part-whole model.</li><li>4 tens = 40.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not recalled, stay here. Run the TA pre-teach (ten frame, all bonds to 10) before scaling.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number bond</b> = 2 parts that make a whole</li><li><b>tens</b> = groups of 10</li><li><b>hundreds</b> = groups of 100</li></ul>
@@ -115,11 +115,11 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters out.</p>
 <h4>Skip if overloaded</h4><p>Protect: recall the bond, scale × 10, say the stem. Leave the ★★★ problems and the hundreds rows until tens are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: scales all parts.</li><li>Tiny is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
-<h4>Show call</h4><p>Show “3 + 5 = 8”. “So what is 30 + 50? 300 + 500? How do you know?”</p>""",
+<h4>Show call</h4><p>Show “1 + 8 = 9”. “So what is 10 + 80? 100 + 800? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10, shapes and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a ruler, a cube and real coins on the table.")
 L["learn_guide"] = _gd(point="Same digits, bigger unit: ones, tens, hundreds.",
                        ell="Pre-teach 3 words: number bond, tens, hundreds. Say the unit every time: “6 tens + 2 tens = 8 tens.”",
                        student="“I know ___ + ___ = ___, so ___ + ___ = ___.” Choral, partner, alone.",

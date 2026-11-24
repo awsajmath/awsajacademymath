@@ -1,0 +1,29 @@
+/* Awsaj lesson player: column method tool (toolscol.js). Big and clear for a projector or touch board. */
+.tc{font-family:Andika,sans-serif;color:#1d2a3a;max-width:980px;outline:none}
+.tc-view{text-align:center}
+.tc-svg{display:block;margin:0 auto;max-width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.tc-svg [data-h],.tc-svg [data-slot]{cursor:pointer}
+.tc-out{display:flex;flex-direction:column;align-items:center;gap:6px;padding:4px 0}
+.tc-out:empty{display:none}
+.tc-cap{display:flex;gap:10px;align-items:center;justify-content:center;font:700 24px Andika,sans-serif;text-align:center;max-width:900px;min-height:40px;line-height:1.25}
+.tc-hint{font-size:19px;font-weight:400;color:#444}
+.tc-tag{flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:#E07B00;color:#fff;font:700 24px Andika,sans-serif}
+.tc-n{font:15px Andika,sans-serif;color:#777}
+.tc-pv{font:20px Andika,sans-serif;color:#2f6fbd}
+.tc-err{font:700 20px Andika,sans-serif;color:#d62839;padding:14px;text-align:center}
+.tc-dmsb{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;font:17px Andika,sans-serif}
+.tc-dmsb span{padding:3px 10px;border:2px solid #ccd6e3;border-radius:20px;color:#666}
+.tc-dmsb span.on{border-color:#E07B00;background:#ffe1ad;color:#1d2a3a;font-weight:700}
+.tc-btns,.tc-pad{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:5px 0}
+.tc-btns:empty,.tc-pad:empty{display:none}
+.tc-btns button,.tc-pad button{font:700 17px Andika,sans-serif;padding:8px 13px;border:2px solid #333;border-radius:8px;background:#f4f4f4;cursor:pointer;touch-action:manipulation}
+.tc-btns button.tc-main{background:#dff0e2;border-color:#1E7B34}
+.tc-btns button:disabled{opacity:.4;cursor:default}
+.tc-pad button.tc-dig{min-width:52px;font-size:24px;padding:6px 0}
+.tc-btns button:active,.tc-pad button:active{background:#ffe08a}
+.tc-set{font:15px Andika,sans-serif;color:#444;border-top:1px solid #ddd;margin-top:4px;padding-top:4px}
+.tc-set summary{cursor:pointer;font-weight:700;color:#666}
+.tc-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 2px}
+.tc-row label{display:flex;align-items:center;gap:4px}
+.tc-row input[type=text]{font:16px Andika,sans-serif;padding:3px 6px;border:1.5px solid #bbb;border-radius:6px}
+.tc-row select{font:16px Andika,sans-serif;padding:3px}

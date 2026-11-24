@@ -1,8 +1,8 @@
 """G5 · Write and interpret numerical expressions (words to expressions, expressions to words).
-Custom CCSS lesson #26 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
+Custom CCSS lesson #55 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
 ("add 8 and 7, then multiply by 2" is 2 × (8 + 7); 3 × (18932 + 921) is three times as large as 18932 + 921),
 and problems made for this class. Pictures: word cards (the first step is blue and goes in blue parentheses,
-"then" the second step goes outside), colour-coded expressions, and bar models showing "times as large"
+"then" the second step goes outside), color-coded expressions, and bar models showing "times as large"
 without working anything out."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import expr, chunks, chunks_v, bar_stack
@@ -19,21 +19,21 @@ L = dict(
     title="Write and interpret numerical expressions (words to expressions, expressions to words)",
     ican="I can write words as an expression with ( ), and say what an expression means without working it out.",
     ccss="5.OA.A.2",
-    wrm="Custom CCSS lesson · #26",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    wrm="Custom CCSS lesson · #55",
+    warm_domains=["Number", "Add", "Time", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 4?<p class="big">54,321 → {BOX}</p>', a="4,000", slide="What is the value of the 4 in 54,321?"),
              high=dict(q=f'Round to the nearest 1,000.<p class="big">63,749 → {BOX}</p>', a="64,000", slide="Round 63,749 to the nearest 1,000.")),
-        dict(low=dict(q=f'<p class="big">725 + 175 = {BOX}</p>', a="900", slide="725 + 175 = ___"),
+        dict(low=dict(q=f'<p class="big">4,725 + 1,150 = {BOX}</p>', a="5,875", slide="4,725 + 1,150 = ___"),
              high=dict(q=f'<p class="big">12,000 − 4,560 = {BOX}</p>', a="7,440", slide="12,000 − 4,560 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
-             high=dict(q=f'<p class="big">125 × 8 = {BOX}</p>', a="1,000", slide="125 × 8 = ___")),
+        dict(low=dict(q=f'<p class="frame">2 hours 15 minutes = {SBOX} minutes</p>', a="135", slide="2 hours 15 minutes = ___ minutes"),
+             high=dict(q=f'<p class="frame">400 seconds = {SBOX} minutes {SBOX} seconds</p>', a="6 minutes 40 seconds", slide="400 seconds = ___ minutes ___ seconds")),
         dict(low=dict(q=f'<p class="big">¼ of 28 = {BOX}</p>', a="7", slide="¼ of 28 = ___"),
              high=dict(q=f'<p class="big">⅜ of 40 = {BOX}</p>', a="15", slide="⅜ of 40 = ___")),
     ],
     prereq=[
-        dict(q=f'<p class="big">(8 + 7) × 2 = {SBOX}</p>', a="30", slide="(8 + 7) × 2 = ___"),
-        dict(q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
+        dict(q=f'<p class="big">(5 + 7) × 2 = {SBOX}</p>', a="24", slide="(5 + 7) × 2 = ___"),
+        dict(calc=True, q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
         dict(q=f'Which is “the sum of 4 and 5”?{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Which is “the sum of 4 and 5”?"),
     ],
     intro=dict(
@@ -77,7 +77,7 @@ L = dict(
         dict(stars=2, prompt="Which is larger? Do not work it out.",
              svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
              work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
-        dict(stars=3, prompt="Sam has 12 stickers. He gets 8 more. Then he shares them equally among 4 friends. Write one expression.",
+        dict(stars=3, prompt="Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.",
              work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
         dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Fix the expression.",
              work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
@@ -95,15 +95,15 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We turn words into expressions (“add 8 and 7, then multiply by 2” is 2 × (8 + 7)) and read what an expression means without working it out (3 × (18,932 + 921) is 3 times as large as 18,932 + 921).</p>
 <div class="dnm"><b>Do not miss:</b> the first step goes in parentheses; “then …” goes outside. A number × ( ) tells how many times as large: no calculating needed.</div>
-<h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a grey card (outside). Bar models: one bar, and the same bar 3 times.</p>
+<h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a gray card (outside). Bar models: one bar, and the same bar 3 times.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.2: write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (8 + 7) × 2 = 30.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, time, fractions.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (5 + 7) × 2 = 24.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if the operation words (sum, difference, product, double, share) are not secure, pre-teach a word-to-sign card before the lesson: add / sum / plus → +; subtract / difference / from → −; multiply / times / product / double → ×; divide / share / half → ÷.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>expression</b> = numbers and signs, no =</li><li><b>sum / product</b> = add / multiply</li><li><b>times as large</b> = that many of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What happens first? Put it in parentheses.”</li><li>“What happens then? It goes outside.”</li><li>“Do we need to work it out to compare?”</li><li>“How many of them are there?”</li></ul>
 <h4>Routine</h4><p>Words to expression: read it, find “then”, write the first step in ( ), add the second step outside. Expression to words: say the inside first, then the outside.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Words card: add 8 and 7 (blue), then multiply by 2 (grey).</li><li>Write (8 + 7), then 2 × (8 + 7). Show the bar: two of the same bar.</li><li>Interpret 3 × (18,932 + 921) with bars: 3 times as large, no calculating.</li><li>We Do: −, ÷, expression to words, and “half as large”.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Words card: add 8 and 7 (blue), then multiply by 2 (gray).</li><li>Write (8 + 7), then 2 × (8 + 7). Show the bar: two of the same bar.</li><li>Interpret 3 × (18,932 + 921) with bars: 3 times as large, no calculating.</li><li>We Do: −, ÷, expression to words, and “half as large”.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 2 × 8 + 7:</b> “Which part is first? It needs parentheses.”</li><li><b>Calculating huge numbers:</b> “Do we need to? How many of them?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A writes the first step in parentheses, partner B adds the second step; swap. Stem: “First ___, then ___. I write ___.”</p>
 <h4>Watch for</h4><ul><li><b>“Subtract 3 from 10” written 3 − 10:</b> “from 10” means start at 10.</li><li><b>3 ÷ (6 + 9):</b> for ÷ the order matters; the group is divided by 3.</li></ul>
@@ -111,16 +111,16 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students may underline “then” in each prompt.</p>
 <h4>Skip if overloaded</h4><p>Protect: words to expression with ( ), and “n × ( ) is n times as large”. Reduce or skip: the sticker story and Tiny's error.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 × (9 + 6). Shows: writes the first step in parentheses and the second outside.</li><li>2 × (3,456 + 128) is 2 times as large. Shows: interprets without evaluating.</li></ul>
-<h4>Show call</h4><p>Show 2 × 8 + 7 beside 2 × (8 + 7). “Which one matches ‘add 8 and 7, then multiply by 2’? How do you know?”</p>""",
+<h4>Show call</h4><p>Show 4 × 7 + 2 beside 4 × (7 + 2). “Which one matches ‘add 7 and 2, then multiply by 4’? How do you know?” (4 × (7 + 2): the first step goes in parentheses.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, grey second step.</p>""",
+<h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, gray second step.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
 for p, g in zip(L["prereq"], [
     _gd(point="Parentheses first.", say="“What is inside the parentheses? Do that first.”",
-        ell="Cup two hands round 8 + 7 and say “parentheses first”.",
-        tier2="Two towers of 15 cubes (8 + 7 each).",
-        watch="8 + 14 = 22 (× first). Say: “Parentheses beat ×. What is 8 + 7?”"),
+        ell="Cup two hands round 5 + 7 and say “parentheses first”.",
+        tier2="Two towers of 12 cubes (5 + 7 each).",
+        watch="5 + 14 = 19 (× first). Say: “Parentheses beat ×. What is 5 + 7?”"),
     _gd(point="double = × 2.", ell="Gesture: two hands, the same amount in each.",
         tier2="Counters: 9 in each hand, then count all.",
         watch="Writing 11 (9 + 2). Say: “Double means two of them: 9 and 9.”"),
@@ -220,3 +220,27 @@ for p, g in zip(L["exit"], [
         watch="Working out 3,456 + 128, or writing 3,584. Note who calculates.",
         reveals="Interprets without evaluating. Students who calculate need the bar model again."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">81 ÷ 9 =</p>', a="9", slide="81 ÷ 9 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.",
+         strand="Prime numbers", when="last week", calc=False),
+    dict(q='<p class="big">2.5 × 10 =</p>', a="25", slide="2.5 × 10 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q='<p class="big">7,003 − 2,648 =</p>', a="4,355", slide="7,003 − 2,648 = ___", strand="Subtract", when="last term", calc=True),
+]
+L["student_intro"] = "In this lesson we will write expressions from words. We will say what an expression means in words."
+warm_guide(L, ["divide", "prime numbers", "decimals", "subtract"])
+_w = "In this problem we write an expression from words."
+intros(L,
+    learn="In this part we learn the words expression, sum, product and times as large.",
+    prereq=["In this problem we work out the parentheses first.", "In this problem we double a number.",
+            "In this problem we find the sum of 4 and 5."],
+    ido=[_w, "In this problem we compare two expressions without working them out."],
+    wedo=[_w, _w, "In this problem we match words to an expression.", "In this problem we compare two expressions without working them out."],
+    youdo=[_w, _w, "In this problem we choose the expression that matches the words.", "In this problem we write an expression in words.",
+           "In this problem we compare without working it out.", "In this problem we find which is larger.",
+           "In this problem we write one expression for a story.", "In this problem we check what Tiny says."],
+    exit=[_w, "In this problem we compare without working it out."])
+fit_boxes(L)

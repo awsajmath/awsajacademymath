@@ -5,6 +5,7 @@ tall machines with several inputs, input / output tables and inverse arrows. Num
 import svg
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_algebra import machine, tall_machine, io_table
+from defs._yb09 import add_intros, add_tools
 
 W = BOX
 
@@ -14,28 +15,28 @@ L = dict(
     tools=["multchart", "numberline", "counters", "grid"],
     grade="Grade 5",
     title="1-step function machines",
-    ican="I can use a function machine to find the output, and work backwards to find the input.",
+    ican="I can use a function machine to find the output. I can work backwards to find the input.",
     ccss="5.OA.A.2",
     wrm="WRM Year 6 · Spring Block 2 · Step 1",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Measurement", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 7?<p class="big">4,723 → {BOX}</p>', a="700", slide="What is the value of the 7 in 4,723?"),
              high=dict(q=f'Round to 1 decimal place.<p class="big">3.46 → {BOX}</p>', a="3.5", slide="Round 3.46 to 1 decimal place.")),
-        dict(low=dict(q=f'<p class="big">250 + 130 = {BOX}</p>', a="380", slide="250 + 130 = ___"),
+        dict(low=dict(q=f'<p class="big">2,500 + 1,370 = {BOX}</p>', a="3,870", slide="2,500 + 1,370 = ___"),
              high=dict(q=f'<p class="big">6,000 − 2,450 = {BOX}</p>', a="3,550", slide="6,000 − 2,450 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 6 = {BOX}</p>', a="48", slide="8 × 6 = ___"),
-             high=dict(q=f'<p class="big">125 × 4 = {BOX}</p>', a="500", slide="125 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">¼ of 12 = {BOX}</p>', a="3", slide="¼ of 12 = ___"),
+        dict(low=dict(q=f'<p class="big">3 feet = {BOX} inches</p>', a="36", slide="3 feet = ___ inches"),
+             high=dict(q=f'<p class="big">4 pounds = {BOX} ounces</p>', a="64", slide="4 pounds = ___ ounces")),
+        dict(low=dict(q=f'<p class="big">⅙ of 54 = {BOX}</p>', a="9", slide="⅙ of 54 = ___"),
              high=dict(q=f'<p class="big">⅔ of 30 = {BOX}</p>', a="20", slide="⅔ of 30 = ___")),
     ],
     prereq=[
-        dict(q=f'<p class="big">5 × 6 = {SBOX}</p><p class="big">45 − 9 = {SBOX}</p>', a="30 · 36", slide="5 × 6 = ___ · 45 − 9 = ___"),
+        dict(q=f'<p class="big">45 − 9 = {SBOX}</p>', a="36", slide="45 − 9 = ___", calc=True),
         dict(q=f'What undoes + 9?{choices(["+ 9", "− 9", "× 9"])}', a="− 9", slide="What undoes + 9?"),
         dict(q=f'Find the missing number.<p class="big">12 × {SBOX} = 84</p>', a="7", slide="12 × ___ = 84"),
     ],
     intro=dict(
         vocab=[("input", "the number that goes in"), ("function", "the rule, like × 6"), ("output", "the number that comes out")],
-        svg=machine(5, ["× 6"], 30),
+        svg=machine(8, ["+ 4"], 12),
         rule="The machine does the same rule to every input. To find the output, do the rule. To find the input, do the inverse.",
         stem="If the input is ___, then the output is ___.",
     ),
@@ -56,7 +57,7 @@ L = dict(
              work=f'<p class="frame">27 + 9 = {SBOX}</p>', a="36",
              notes="Partner A reads the input and the rule. Partner B says: 'If the input is 27, then the output is 36.' Swap."),
         dict(prompt="Find the input. Work backwards.", svg=machine(None, ["+ 15"], 32, back=[None]),
-             work=f'<p class="frame">32 {SBOX} 15 = {SBOX}</p>', a="32 − 15 = 17",
+             work=f'<p class="frame">The input is {SBOX}</p>', a="32 − 15 = 17",
              notes="ASK: 'The rule is + 15. What undoes + 15?' (− 15). Students write − 15 in the red box. 32 − 15 = 17. Check: 17 + 15 = 32."),
         dict(prompt="Find the missing function.", svg=tall_machine([(60, 75), (112, 127)], [None]),
              work=f'<p class="frame">The rule is {W}</p>', a="+ 15",
@@ -75,9 +76,9 @@ L = dict(
              svg=io_table([1, 2, 5, None, 16], [2, None, None, 18, None], ("Bicycles", "Wheels")),
              work="", a="4, 10, 9, 32"),
         dict(stars=2, prompt="Find the input. Work backwards.", svg=machine(None, ["− 2"], 21, back=[None]),
-             work=f'<p class="frame">21 {SBOX} 2 = {SBOX}</p>', a="21 + 2 = 23"),
+             work=f'<p class="frame">The input is {SBOX}</p>', a="21 + 2 = 23"),
         dict(stars=2, prompt="Find the input. Work backwards.", svg=machine(None, ["× 10"], 350, back=[None]),
-             work=f'<p class="frame">350 {SBOX} 10 = {SBOX}</p>', a="350 ÷ 10 = 35"),
+             work=f'<p class="frame">The input is {SBOX}</p>', a="350 ÷ 10 = 35"),
         dict(stars=2, prompt="Complete the function machine.",
              svg=tall_machine([(8, None), (None, 14), (25, None), (None, 40)], ["+ 10"]),
              work="", a="18 · 4 · 35 · 30"),
@@ -101,10 +102,10 @@ L["guide_url"] = "https://drive.google.com/file/d/1mxYGAJmF-SqKIIoVrTaueQ7KM53YN
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A function machine does one operation to an input to give an output: “If the input is ___, then the output is ___. To find the input, I do the inverse.”</p>
 <div class="dnm"><b>Do not miss:</b> input → [ rule ] → output. The machine does the same rule to every input. Forwards: do the rule. Backwards: do the inverse.</div>
-<h4>Key model</h4><p>A labelled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
+<h4>Key model</h4><p>A labeled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
 <h4>Avoid</h4><p>Letters and expressions (Step 3), 2-step machines (Step 2), and negative numbers from subtraction this step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 5 × 6 = 30, 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), primes (last week), common factors (last month), division (last term).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse operations are not secure, finding the input will fail. Run the TA pre-teach: choose a function (for example “+ 5”), a student passes an input on a whiteboard, you hand back the output.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>input</b> = the number that goes in</li><li><b>function</b> = the rule</li><li><b>output</b> = the number that comes out</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the input? What is the function? What is the output?”</li><li>“Do the rule. What comes out?”</li><li>“This machine is just a calculation. Which one?”</li><li>“We know the output. How do we get back to the input?”</li><li>“Which operation undoes this one?”</li></ul>
@@ -118,14 +119,17 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: name the parts and run machines forwards. Reduce or skip: inputs by inverse, missing functions and the Dora / Dexter reasoning until forward machines are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 → × 2 → 100. Shows: does the operation to the input.</li><li>□ → + 9 → 45, the input is 36 (45 − 9). Shows: uses the inverse to find the input.</li></ul>
 <h4>Show call</h4><p>True or false: “If the function changes and the input stays the same, the output will change.” False: 2 + 2 = 4 and 2 × 2 = 4. It depends on the new function.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If the input is ___, then the output is ___.” · “To find the input, I do the inverse: ___.”</p><h4>Support</h4><p>A times table square on the table. Students may write the calculation under each machine.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow a multiplication chart for boxes 1, 2 and 3. Box 2: “A prime has only 2 factors: 1 and itself.”")
 for p, g in zip(L["prereq"], [
-    _gd(point="Quick number facts with × and −.", say="“5 × 6? 45 − 9?”",
-        ell="Point to each sign and say it: “times”, “minus”. Frame: “5 times 6 is ___.”",
-        tier2="Times table square for 5 × 6. Count back from 45 for − 9.",
+    _gd(point="A quick subtraction fact: 45 − 9.", say="“45 − 9? Take 10, then add 1 back.”",
+        ell="Point to the sign and say it: “minus”. Frame: “45 minus 9 is ___.”",
+        tier2="Count back from 45 on a number line: − 10, then + 1.",
         watch="45 − 9 = 34 or 46 from miscounting back. Say: “Take 10, then give 1 back: 35, 36.”",
         stuck="If facts are slow, use small numbers in the machines today."),
     _gd(point="Each operation has an inverse that undoes it.", say="“+ 9 is undone by …?”",
@@ -138,7 +142,7 @@ for p, g in zip(L["prereq"], [
         tier2="Count in 12s: 12, 24, 36 … on fingers.",
         watch="Writing 72 (84 − 12). Say: “Check it: is 12 × 72 equal to 84?”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="A function is a rule done to an input. The machine does the same rule to every input.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: input, function and output.", point="A function is a rule done to an input. The machine does the same rule to every input.",
                        ell="Pre-teach 3 words only: input = number in; function = the rule; output = number out. Point input, function, output, then say what happens.",
                        student="“If the input is ___, then the output is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: act it out. You are the machine “× 6”: a student hands you 5 on a whiteboard, you hand back 30.")
@@ -230,3 +234,44 @@ for p, g in zip(L["exit"], [
         watch="54 (45 + 9, the same operation). Note who writes it for the pre-teach.",
         reveals="Uses the inverse to find the input. Students who write 54 need the backwards routine again with the red arrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+FM = lambda inp, rule, out, **k: dict(k="functionmachine", input=inp, rules=[rule], output=out, **k)
+add_intros(L,
+    prereq=["In this problem we subtract 9 from 45.", "In this problem we find what undoes + 9.", "In this problem we find a missing number."],
+    ido=["In this problem we find the rule for dogs and legs.", "In this problem we find the output. The rule is × 6.",
+         "In this problem we find the input. We work backwards."],
+    wedo=["In this problem we find the output. The rule is + 9.", "In this problem we find the input. We undo + 15.",
+          "In this problem we find the missing rule.", "In this problem we check Tiny's rule. We look for another rule."],
+    youdo=["In this problem we find the output. The rule is − 7.", "In this problem we find the output. The rule is ÷ 10.",
+           "In this problem we complete a table for bicycles and wheels.", "In this problem we find the input. We undo − 2.",
+           "In this problem we find the input. We undo × 10.", "In this problem we complete a machine with 4 rows.",
+           "In this problem we find the missing rule from 3 pairs.", "In this problem we test 2 rules: Dora's and Dexter's."],
+    exit=["In this problem we find the output.", "In this problem we find the input."])
+add_tools(L, "prereq", [[{"k": "numberline", "from": 30, "to": 50, "jumps": [[45, 35, "− 10"], [35, 36, "+ 1"]]}], [{"k": "numberline", "from": 0, "to": 20, "jumps": [[5, 14, "+ 9"], [14, 5, "− 9"]]}], [{"k": "multchart", "col": 12}]])
+add_tools(L, "ido", [[{"k": "ruletable", "inputs": [1, 2, 3, 5, 10], "rule": "× 4"}, {"k": "multchart", "col": 4}],
+                     [FM(5, "× 6", "?", answer=30), {"k": "multchart", "col": 6, "hit": [5, 6]}],
+                     [FM("?", "− 3", 46, answer=49), {"k": "numberline", "from": 40, "to": 50, "jumps": [[46, 49, "+ 3"]]}]])
+add_tools(L, "wedo", [[FM(27, "+ 9", "?", answer=36), {"k": "numberline", "from": 25, "to": 40, "jumps": [[27, 37, "+ 10"], [37, 36, "− 1"]]}],
+                      [FM("?", "+ 15", 32, answer=17), {"k": "numberline", "from": 15, "to": 35, "jumps": [[32, 22, "− 10"], [22, 17, "− 5"]]}],
+                      [{"k": "ruletable", "inputs": [60, 112], "outputs": [75, 127], "rule": "?"}],
+                      [FM(5, "?", 15, answers=["+ 10", "× 3"]), {"k": "multchart", "col": 3}]])
+add_tools(L, "youdo", [[FM(50, "− 7", "?", answer=43), {"k": "numberline", "from": 40, "to": 50}],
+                       [FM(50, "÷ 10", "?", answer=5), {"k": "multchart", "col": 10}],
+                       [{"k": "ruletable", "inputs": [1, 2, 5, "?", 16], "outputs": [2, "?", "?", 18, "?"], "rule": "× 2"}],
+                       [FM("?", "− 2", 21, answer=23), {"k": "numberline", "from": 18, "to": 25}],
+                       [FM("?", "× 10", 350, answer=35), {"k": "pvchart", "digits": 350}],
+                       [{"k": "ruletable", "inputs": [8, "?", 25, "?"], "outputs": ["?", 14, "?", 40], "rule": "+ 10"}],
+                       [{"k": "ruletable", "inputs": [2, 5, 10], "outputs": [10, 25, 50], "rule": "?"}, {"k": "multchart", "col": 5}],
+                       [FM(6, "?", 15, answers=["+ 9", "× 2.5"])]])
+add_tools(L, "exit", [[FM(50, "× 2", "?", answer=100)], [FM("?", "+ 9", 45, answer=36)]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___", strand="Times facts", when="fluency", calc=True),
+    dict(q=f'Circle the prime numbers.{choices([9, 13, 21, 29])}', a="13 and 29", slide="Which are prime numbers: 9, 13, 21, 29?", strand="Primes", when="last week", calc=False),
+    dict(q=f'Circle the common factors of 12 and 18.{choices([2, 4, 6, 9])}', a="2 and 6", slide="Which are common factors of 12 and 18: 2, 4, 6, 9?", strand="Common factors", when="last month", calc=False),
+    dict(q=f'<p class="big">672 ÷ 4 = {BOX}</p>', a="168", slide="672 ÷ 4 = ___", strand="Division", when="last term", calc=True),
+]
+L["student_intro"] = "In this lesson we will use function machines. We find the output. We work backwards to find the input."

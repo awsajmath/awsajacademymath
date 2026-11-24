@@ -1,10 +1,11 @@
 """Kindergarten · Fact families - the eight facts.
 Sources: WRM Y1 Autumn Block 2 Step 13 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: part-whole models, rows of pictures,
-two-colour counters and digit cards, big and uncluttered for SPED/ELL Kindergarten students.
+two-color counters and digit cards, big and uncluttered for SPED/ELL Kindergarten students.
 Note: on this site the step comes before "Subtraction - find a part", so the minus sign is introduced here gently,
 always read off the part-whole model (whole first)."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
@@ -30,22 +31,22 @@ L = dict(
     ican="I can write the 8 facts for 2 parts and a whole.",
     ccss="K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
     wrm="WRM Year 1 · Autumn Block 2 · Step 13",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{group("bird", 3, s=34)}</div>', a="3", slide="How many birds?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(6, per_row=3, r=12, gap=32)}</div>', a="6", slide="How many dots?")),
-        dict(low=dict(q=f'What comes next?<p class="big">5, 6, 7, {SBOX}</p>', a="8", slide="5, 6, 7, ___"),
-             high=dict(q=f'Count back.<p class="big">9, 8, 7, {SBOX}</p>', a="6", slide="9, 8, 7, ___")),
+        dict(low=dict(q=f'What comes next?<p class="big">8, 9, 10, {SBOX}</p>', a="11", slide="8, 9, 10, ___"),
+             high=dict(q=f'Count back.<p class="big">14, 13, 12, {SBOX}</p>', a="11", slide="14, 13, 12, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([6, 10])}', a="10", slide="Which is bigger: 6 or 10?"),
-             high=dict(q=f'<b>1 less</b> than 5 is<p class="big">{SBOX}</p>', a="4", slide="1 less than 5 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{square()}</div>', a="4", slide="How many corners does a square have?")),
+             high=dict(q=f'Circle the <b>smaller</b> number.{choices([18, 13])}', a="13", slide="Which is smaller: 18 or 13?")),
+        dict(low=dict(q=f'Circle the <b>small</b> circle.<div class="vis">{wshapes("square", "circle_s", "circle")}</div>', a="the small circle (2nd shape)", slide="Circle the small circle."),
+             high=dict(q=f'Circle the <b>2</b> rectangles.<div class="vis">{wshapes("square", "rect_tall", "rect")}</div>', a="the 2nd and 3rd shapes", slide="Circle the 2 rectangles.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(210, 120)}</div>', a="the bottom line", slide="Circle the shorter line."),
+             high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{wpencils(180, 120, 180)}</div>', a="the top and bottom pencils", slide="Circle the 2 pencils that are the same length.")),
     ],
     prereq=[
-        dict(q=f'Write 2 additions.<div class="vis">{svg.part_whole(8, [5, 3], r=24)}</div><p class="big">5 + 3 = {SBOX}</p><p class="big">3 + 5 = {SBOX}</p>',
-             a="8 and 8", slide="5 + 3 = ___ and 3 + 5 = ___"),
-        dict(q=f'Whole first.<div class="vis">{svg.part_whole(8, [5, 3], r=24)}</div><p class="big">8 = 5 + {SBOX}</p>', a="3", slide="8 = 5 + ___"),
-        dict(q=f'5 take away 2.<div class="vis">{crossed(5, 2, r=14, gap=36)}</div><p class="big">{SBOX} are left</p>', a="3", slide="5 counters. Take away 2. How many are left?"),
+        dict(q=f'Write 2 additions.<div class="vis">{svg.part_whole(8, [7, 1], r=24)}</div><p class="big">7 + 1 = {SBOX}</p><p class="big">1 + 7 = {SBOX}</p>',
+             a="8 and 8", slide="7 + 1 = ___ and 1 + 7 = ___"),
+        dict(q=f'Whole first.<div class="vis">{svg.part_whole(10, [8, 2], r=24)}</div><p class="big">10 = 8 + {SBOX}</p>', a="2", slide="10 = 8 + ___"),
+        dict(q=f'7 take away 1.<div class="vis">{crossed(7, 1, r=14, gap=36)}</div><p class="big">{SBOX} are left</p>', a="6", slide="7 counters. Take away 1. How many are left?"),
     ],
     intro=dict(
         vocab=[("whole", "all of it"), ("part", "some of it"), ("fact family", "all 8 facts from the same 3 numbers")],
@@ -84,16 +85,16 @@ L = dict(
              work=two_col(sb(7, 4), sb(7, 3)), a=f"7 {M} 4 = 3 and 7 {M} 3 = 4",
              notes="ASK: 'What is the whole? 7. The parts? 4 and 3.' Cover the red with your hand: 'Take away 4, 3 are left.' "
                    f"Write 7 {M} 4 = 3. Cover the yellow: 7 {M} 3 = 4."),
-        dict(prompt=f"3 + 4 = 7, 4 + 3 = 7, 7 {M} 3 = 4, 7 {M} 4 = 3. There are 4 more facts. True or false?", svg=pw(7, [3, 4]),
-             work=TF + f'<p class="frame">7 = 3 + {SBOX} &nbsp; 4 = 7 {M} {SBOX}</p>', a=f"True. 7 = 3 + 4, 7 = 4 + 3, 4 = 7 {M} 3, 3 = 7 {M} 4",
-             notes="COUNT the facts on the board: 4. 'A fact family has 8. Which are missing?' The whole-first ones: 7 = 3 + 4, 7 = 4 + 3, "
-                   f"4 = 7 {M} 3, 3 = 7 {M} 4. True."),
+        dict(prompt=f"1 + 8 = 9, 8 + 1 = 9, 9 {M} 1 = 8, 9 {M} 8 = 1. There are 4 more facts. True or false?", svg=pw(9, [1, 8]),
+             work=TF + f'<p class="frame">9 = 1 + {SBOX} &nbsp; 8 = 9 {M} {SBOX}</p>', a=f"True. 9 = 1 + 8, 9 = 8 + 1, 8 = 9 {M} 1, 1 = 9 {M} 8",
+             notes="COUNT the facts on the board: 4. 'A fact family has 8. Which are missing?' The whole-first ones: 9 = 1 + 8, 9 = 8 + 1, "
+                   f"8 = 9 {M} 1, 1 = 9 {M} 8. True."),
     ],
     youdo=[
-        dict(stars=1, prompt="Finish the facts.", svg=pw(6, [4, 2], r=46, fs=38),
-             work=two_col(ad(4, 2) + ad(2, 4), sb(6, 4) + sb(6, 2)), a="6, 6, 2, 4"),
-        dict(stars=1, prompt="Finish the facts. The whole is first.", svg=pw(8, [5, 3], r=46, fs=38),
-             work=two_col(ad(5, None, 8, eq_first=True) + ad(None, 5, 8, eq_first=True), sb(8, 5) + sb(8, 3)), a="3, 3, 3, 5"),
+        dict(stars=1, prompt="Finish the facts.", svg=pw(3, [2, 1], r=46, fs=38),
+             work=two_col(ad(2, 1) + ad(1, 2), sb(3, 2) + sb(3, 1)), a="3, 3, 1, 2"),
+        dict(stars=1, prompt="Finish the facts. The whole is first.", svg=pw(8, [6, 2], r=46, fs=38),
+             work=two_col(ad(6, None, 8, eq_first=True) + ad(None, 6, 8, eq_first=True), sb(8, 6) + sb(8, 2)), a="2, 2, 2, 6"),
         dict(stars=1, prompt="3 sheep and 5 cows. Finish the facts.",
              svg=who_has([("Sheep", many("sheep", 3)), ("Cows", many("cow", 5))], lw=112),
              work=two_col(ad(3, 5) + ad(5, 3), sb(8, 3) + sb(8, 5)), a="8, 8, 5, 3"),
@@ -108,14 +109,13 @@ L = dict(
         dict(stars=3, wide=True, prompt="Use the cards. Write 4 subtract facts.", svg=cards(4, 6, 10),
              work=two_col(sb() + sb(), sb(eq_first=True) + sb(eq_first=True)),
              a=f"10 {M} 4 = 6, 10 {M} 6 = 4, 6 = 10 {M} 4, 4 = 10 {M} 6"),
-        dict(stars=3, wide=True, prompt="2 T-shirts have spots. 3 do not. Write all 8 facts.",
-             svg=who_has([("Spots", many("spotty", 2)), ("Plain", [("shirt", "#f28c28"), ("shirt", "#2f6fd1"), ("shirt", "#d62828")])], lw=104),
-             work=fam8(5, 2, 3), a=fam8_text(5, 2, 3)),
+        dict(stars=3, wide=True, prompt="1 T-shirt has spots. 3 do not. Write all 8 facts.",
+             svg=who_has([("Spots", many("spotty", 1)), ("Plain", [("shirt", "#f28c28"), ("shirt", "#2f6fd1"), ("shirt", "#d62828")])], lw=104),
+             work=fam8(4, 1, 3), a=fam8_text(4, 1, 3)),
     ],
     exit=[
-        dict(wide=True, prompt="The 4 add facts are done. Finish the 4 subtract facts.", svg=pw(7, [2, 5]),
-             work=two_col(sb(7, 2) + sb(7, 5), sb(7, 2, eq_first=True) + sb(7, 5, eq_first=True)),
-             a=f"7 {M} 2 = 5, 7 {M} 5 = 2, 5 = 7 {M} 2, 2 = 7 {M} 5"),
+        dict(wide=True, prompt="The whole is 7. The parts are 2 and 5. Write all 8 facts.", svg=pw(7, [2, 5], r=34, fs=30),
+             work=fam8(7, 2, 5), a=fam8_text(7, 2, 5)),
         dict(wide=True, prompt=f"8 {M} 3 = 5, so 3 {M} 8 = 5. True or false?", svg=pw(8, [3, 5]),
              work=TF + f'<p class="frame">The whole is {BOX}.</p>', a=f"False. The whole (8) must come first. 3 {M} 8 does not work"),
     ],
@@ -130,8 +130,8 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model (whole on top, two parts below), with counters or cubes on the mat.</p>
 <h4>Avoid</h4><p>Flipping a subtraction (5 {M} 2 = 3 so 2 {M} 5 = 3). Missing-number problems: first read all 8 facts from a model.</p>
 <h4>Site order</h4><p>On this site this lesson comes before “Subtraction - find a part”, so the {M} sign is new: read every subtract fact off the model as “whole take away a part leaves the other part”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Addition fact families: from 5, 3 and 8, write 2 additions.</li><li>The whole first: 8 = 5 + 3.</li><li>Take away: 5 counters, take away 2, 3 are left.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Addition fact families: from 7, 1 and 8, write 2 additions.</li><li>The whole first: 10 = 8 + 2.</li><li>Take away: 7 counters, take away 1, 6 are left.</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure (which number is the whole, which are the parts), stay there. Run the WR TA pre-teach (counters on a part-whole model, then the 4 addition facts) first.</div>""",
     "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>fact family</b> = all 8 facts from the same 3 numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“What addition sentences can you write? Can you write them another way?”</li><li>“Now the subtractions: the whole always comes first, before the {M}.”</li><li>“How do you know you have found them all?”</li></ul>
@@ -143,28 +143,28 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers (2, 1, 3) first, then come back to the model.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep part-whole mats, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: from one model, write the add facts and the subtract facts with the whole first. Leave the digit cards and the full 8-fact T-shirt question until 4 facts are secure.</p>""",
-    "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 7: the 4 add facts are given; students write 7 {M} 2 = 5, 7 {M} 5 = 2, 5 = 7 {M} 2, 2 = 7 {M} 5 to finish the family of 8. Shows: subtract facts with the whole placed correctly.</li><li>8 {M} 3 = 5 so 3 {M} 8 = 5: False. Shows: knows subtraction does not swap.</li></ul>
+    "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 7: all 8 facts. 2 + 5 = 7, 5 + 2 = 7, 7 = 2 + 5, 7 = 5 + 2, 7 {M} 2 = 5, 7 {M} 5 = 2, 5 = 7 {M} 2, 2 = 7 {M} 5. Shows: writes all 8 with the whole placed correctly.</li><li>8 {M} 3 = 5 so 3 {M} 8 = 5: False. Shows: knows subtraction does not swap.</li></ul>
 <h4>Show call</h4><p>Bag and cup: 5 counters split between a bag and a cup. “Write 8 number sentences for your split. How do you know you have them all?”</p>""",
     "Sheet": f"""<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-colour counters, cubes and + / {M} / = cards on the tables.</p>""",
+<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-color counters, cubes and + / {M} / = cards on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Addition fact family: the parts swap, the whole stays.", say="“From 5, 3 and 8, write 2 additions.”",
-        ell="Stem: “5 plus 3 is equal to 8.”", tier2="Counters on the model: move the 2 parts.",
-        watch="Writing 2 (5 take 3). Say: “Plus means put together. 5 and 3 make?”",
+    _gd(point="Addition fact family: the parts swap, the whole stays.", say="“From 7, 1 and 8, write 2 additions.”",
+        ell="Stem: “7 plus 1 is equal to 8.”", tier2="Counters on the model: move the 2 parts.",
+        watch="Writing 6 (7 take 1). Say: “Plus means put together. 7 and 1 make?”",
         stuck="Gate: if this is not secure, revisit “Fact families - addition facts” first."),
-    _gd(point="The whole can come first: 8 = 5 + 3.", say="“Read it: 8 is equal to 5 plus what?”",
+    _gd(point="The whole can come first: 10 = 8 + 2.", say="“Read it: 10 is equal to 8 plus what?”",
         ell="Read “=” as “is equal to”.", tier2="Point to the whole circle, then a part.",
-        watch="Writing 13 (adding 8 and 5). Say: “8 is the whole. 5 is a part. Find the other part.”"),
-    _gd(point="Take away: some go, the rest are left.", say="“5 counters. Take away 2. How many are left?”",
-        ell="Gesture “take away”: sweep 2 counters off the table. Students say “3 are left.”", tier2="Use 5 real counters and remove 2.",
-        watch="Counting all 5, crossed ones too. Say: “The crossed ones are gone. Count the ones left.”"),
+        watch="Writing 18 (adding 10 and 8). Say: “10 is the whole. 8 is a part. Find the other part.”"),
+    _gd(point="Take away: some go, the rest are left.", say="“7 counters. Take away 1. How many are left?”",
+        ell="Gesture “take away”: sweep 1 counter off the table. Students say “6 are left.”", tier2="Use 7 real counters and remove 1.",
+        watch="Counting all 7, the crossed one too. Say: “The crossed ones are gone. Count the ones left.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="One part-whole model gives 8 facts: 4 add, 4 subtract.",
                        ell="Pre-teach 3 words only: whole, part, fact family. Point to the model as you say each; students repeat.",
                        student="“___ is a part, ___ is a part and ___ is the whole.” Rehearse: choral, partner, on your own.",
-                       tier2="Keep a part-whole mat with counters on the desk; read every fact off the model. Colour the whole one colour, the parts another.",
+                       tier2="Keep a part-whole mat with counters on the desk; read every fact off the model. Color the whole one color, the parts another.",
                        watch=f"Flipping subtraction like addition. Say: “Add facts can swap. Subtract facts can not: the whole comes first, before the {M}.”")
 for p, g in zip(L["ido"], [
     _gd(point=f"2 add facts and 2 subtract facts from one picture. The {M} means take away.",
@@ -193,19 +193,19 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing with Tiny because the numbers match. Say: “Check: is the whole in the right place?”"),
     _gd(point="Read subtract facts off a picture: cover a part.", say="“What is the whole? Take away the red. How many are left?”",
         student=f"“7 {M} 4 = 3.”", ell="Gesture: cover the red counters with your hand, say “take away 4”.",
-        tier2="Real counters: 4 red, 3 yellow. Remove one colour at a time.",
+        tier2="Real counters: 4 red, 3 yellow. Remove one color at a time.",
         watch=f"Writing 4 {M} 7. Say: “7 is all of them. Start with 7.”"),
     _gd(point="A fact family has 8. Find the 4 whole-first facts.", say="“How many facts are there? How many more do we need?”",
-        student="“There are 4 more: 7 = 3 + 4, 7 = 4 + 3, 4 = 7 − 3, 3 = 7 − 4.”", ell="Count the facts aloud together: 1, 2, 3, 4.",
+        student="“There are 4 more: 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8.”", ell="Count the facts aloud together: 1, 2, 3, 4.",
         tier2="Give a card for each fact; students lay out 8.", watch="Saying false because they only know 4. Say: “Can you write each one the other way round?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="2 add facts, 2 subtract facts from one model.", steps=f"1. The whole is 6. 2. Add the parts. 3. 6 {M} a part.",
+    _gd(point="2 add facts, 2 subtract facts from one model.", steps=f"1. The whole is 3. 2. Add the parts: 2 + 1 = 3. 3. 3 {M} a part: 3 {M} 2 = 1.",
         tell=f"“The answer to an add fact is the whole. The answer to a {M} fact is a part.”", ell="Say the stem before writing.",
-        tier2="Counters on the model; cover a part to subtract.", watch=f"Writing 10 for 6 {M} 4. Say: “Take away means fewer. 6 take away 4.”"),
-    _gd(point="Whole first: 8 = 5 + ___, and 8 − 5.", steps=f"1. The whole is 8. 2. 8 = 5 + 3. 3. 8 {M} 5 = 3.",
-        tell="“The whole can go first. The box is a part.”", ell="Read “8 is equal to 5 plus ___.”",
-        tier2="8 counters: move 5, count the rest.", watch="Writing 13 (adding 8 and 5). Say: “8 is the whole. Find the part.”"),
+        tier2="Counters on the model; cover a part to subtract.", watch=f"Writing 5 for 3 {M} 2 (adding). Say: “Take away means fewer. 3 take away 2.”"),
+    _gd(point="Whole first: 8 = 6 + ___, and 8 − 6.", steps=f"1. The whole is 8. 2. 8 = 6 + 2. 3. 8 {M} 6 = 2.",
+        tell="“The whole can go first. The box is a part.”", ell="Read “8 is equal to 6 plus ___.”",
+        tier2="8 counters: move 6, count the rest.", watch="Writing 14 (adding 8 and 6). Say: “8 is the whole. Find the part.”"),
     _gd(point="Make a model from a picture: sheep and cows.", steps=f"1. Count the sheep: 3. 2. Count the cows: 5. 3. The whole: 8. 4. Write the facts.",
         tell="“Count each animal row. All the animals are the whole.”", ell="Pre-teach “sheep” and “cows”: point and say.",
         tier2="Draw a part-whole model first: 8 on top, 3 and 5 below.", watch=f"Writing 8 {M} 8. Say: “Take away a part, not the whole.”"),
@@ -222,14 +222,14 @@ for p, g in zip(L["youdo"], [
         tell="“The biggest number is the whole.”", ell="Point to each card and name it: whole, part, part.",
         tier2="Draw a part-whole model with the 3 cards first.", watch=f"Writing 4 {M} 10. Say: “Which card is the whole?”",
         reveals="Finds the whole from 3 numbers. Skip if overloaded."),
-    _gd(point="★★★ The full family of 8 from a picture.", steps="1. Spots: 2. No spots: 3. Whole: 5. 2. 4 add facts. 3. 4 subtract facts. 4. Count: 8.",
+    _gd(point="★★★ The full family of 8 from a picture.", steps="1. Spots: 1. No spots: 3. Whole: 4. 2. 4 add facts. 3. 4 subtract facts. 4. Count: 8.",
         tell="“Count your facts. You need 8.”", ell="Pre-teach “spots”: point to the spotty T-shirts.",
         tier2="Draw the part-whole model first. Give the 4 add facts first, then the 4 subtract facts.",
         watch="Stopping at 4 facts. Say: “Can you write each one another way?”", reveals="Writes all 8. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Finish the family of 8: the 4 subtract facts, whole first.", ell="Read the 4 add facts aloud first.", tier2="Counters on the model allowed.",
-        watch=f"Writing 2 {M} 7 or only 2 facts. Say: “The whole comes first. Can you write each one the other way?”",
+    _gd(point="Write the family of 8 from 2, 5 and 7, whole first in every subtract fact.", ell="Read the question aloud. Point to the whole and the parts.", tier2="Counters on the model allowed.",
+        watch=f"Writing 2 {M} 7 or only 4 facts. Say: “The whole comes first. Can you write each one the other way?”",
         reveals="Completes all 8 with the whole placed correctly. Students who flip need the cover-a-part routine tomorrow."),
     _gd(point="Subtraction is not like addition: it does not swap.", ell="Forced choice: “True or false?”", tier2="Try it with 3 counters: can you take away 8?",
         watch="Saying true because addition swaps. Say: “The whole comes first. 3 is a part.”", reveals="Knows subtraction does not swap."),

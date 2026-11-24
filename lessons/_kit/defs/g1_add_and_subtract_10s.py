@@ -32,16 +32,16 @@ L = dict(
     ican="I can add and subtract 10s. The ones stay the same.",
     ccss="1.NBT.C.4, 1.NBT.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 14",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Data", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
-             high=dict(q=f'What number? <div class="vis">{svg.base10(5, 3)}</div> {SBOX}', a="53", slide="What number is shown?")),
-        dict(low=dict(q=f'<p class="big">5 + 3 = {SBOX}</p>', a="8", slide="5 + 3 = ___"),
-             high=dict(q=f'<p class="big">12 + 5 = {SBOX}</p>', a="17", slide="12 + 5 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(3)}</div> {SBOX} cubes', a="3 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✓ ✗ ✓ ✗ ✓ ✓ ✗</p>', a="4", slide="Class vote. How many ✗? ✗ ✓ ✗ ✓ ✗ ✓ ✓ ✗"),
+             high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗ ✗</p>', a="✗ (4 ✗, 5 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗ ✗")),
+        dict(low=dict(q=f'<p class="big">9 + 2 = {SBOX}</p>', a="11", slide="9 + 2 = ___"),
+             high=dict(q=f'<p class="big">7 + 8 = {SBOX}</p>', a="15", slide="7 + 8 = ___")),
+        dict(low=dict(q=f'Which is <b>longer</b>?{choices(["a bus", "a bike"])}', a="a bus", slide="Which is longer: a bus or a bike?"),
+             high=dict(q=f'Omar is shorter than Mona. Mona is shorter than Ali. Who is the <b>shortest</b>?{choices(["Omar", "Mona", "Ali"])}', a="Omar", slide="Omar is shorter than Mona. Mona is shorter than Ali. Who is the shortest?")),
         dict(low=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
-             high=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides.")),
+             high=dict(q=f'A hexagon has {SBOX} corners.', a="6", slide="A hexagon has ___ corners.")),
     ],
     prereq=[
         dict(q=f'<p class="big">6 − 3 = {SBOX}</p>', a="3", slide="6 − 3 = ___"),
@@ -55,9 +55,9 @@ L = dict(
         stem="To add ___, I add ___ tens. The ones stay the same.",
     ),
     ido=[
-        dict(prompt="Alex has 4 packs of 10 balloons. She buys 2 more packs. Then she uses 3 packs.", svg=svg.packs(4, 0),
+        dict(prompt="Alex has 4 packs of 10 balloons. Alex buys 2 more packs. Then Alex uses 3 packs.", svg=svg.packs(4, 0),
              work=eq("40 + 20 = {B}") + eq("60 − 30 = {B}"), a="40 + 20 = 60 · 60 − 30 = 30",
-             notes="SAY: '4 packs is 40. She buys 2 more packs: 4 tens + 2 tens = 6 tens, 60.' 'She uses 3 packs: 6 tens − 3 tens = 3 tens, 30.' ASK: 'What do you notice?' Write 4 + 2 = 6 and 6 − 3 = 3 beside them: 'The same facts, but with tens.'"),
+             notes="SAY: '4 packs is 40. Alex buys 2 more packs: 4 tens + 2 tens = 6 tens, 60.' 'Alex uses 3 packs: 6 tens − 3 tens = 3 tens, 30.' ASK: 'What do you notice?' Write 4 + 2 = 6 and 6 − 3 = 3 beside them: 'The same facts, but with tens.'"),
         dict(prompt="Use base 10. Find 20 more than 42.", svg=fit(to_chart([(4, 2), (2, 0)], s=14, cs=22), 330),
              work=eq("4 tens + 2 tens = {S} tens") + ns("+", 42, 20), a="6 tens · 42 + 20 = 62",
              notes="SAY: 'Ron says: I need to add 2 tens.' Add 2 rods. '6 tens and 2 ones. 62.' ASK: 'What happened to the tens? What happened to the ones?' (the tens went up by 2, the ones stayed the same)."),
@@ -78,15 +78,15 @@ L = dict(
              notes="SAY: '30 is 3 tens, so 3 jumps back of 10.' Partners count back together: 77, 67, 57."),
     ],
     youdo=[
-        dict(stars=1, prompt="Kim has 4 boxes of 10 marbles. She buys 3 more boxes. How many now?", svg=svg.packs(4, 0, "ball"),
+        dict(stars=1, prompt="Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. How many now?", svg=svg.packs(4, 0, "ball"),
              work=eq("Kim has {B}") + eq("40 + 30 = {B}"), a="40 · 70"),
-        dict(stars=1, prompt="Tom has 7 boxes of 10 marbles. He gives 5 boxes to Sam. How many now?", svg=svg.packs(7, 0, "ball"),
+        dict(stars=1, prompt="Tom has 7 boxes of 10 marbles. Tom gives 5 boxes to Sam. How many now?", svg=svg.packs(7, 0, "ball"),
              work=eq("Tom has {B}") + eq("70 − 50 = {B}"), a="70 · 20"),
         dict(stars=1, prompt="What addition is shown?", svg=to_chart([(2, 5), (1, 0)], s=14, cs=22), work=eq("{B} + {B} = {B}"), a="25 + 10 = 35"),
         dict(stars=2, prompt="What subtraction is shown?", svg=to_chart([(3, 4)], cross=[(1, 0)], s=14, cs=22), work=eq("{B} − {B} = {B}"), a="34 − 10 = 24"),
         dict(stars=2, prompt="Use base 10. Add the tens.", work=eq("31 + 20 = {B}") + eq("17 + 50 = {B}") + eq("40 + 16 = {B}"), a="51 · 67 · 56"),
         dict(stars=2, prompt="Use base 10. Take away the tens.", work=eq("34 − 20 = {B}") + eq("68 − 30 = {B}") + eq("46 − 40 = {B}") + eq("82 − 50 = {B}"), a="14 · 38 · 6 · 32"),
-        dict(stars=3, prompt="Max has 6 stickers. He gets 10 more every day for 8 days. How many does he have?", svg=svg.stack(track_w(["6", "", "", "", ""]), track_w(["", "", "", ""]), gap=10).replace("<svg ", '<svg data-write="1" ', 1),
+        dict(stars=3, prompt="Max has 6 stickers. Max gets 10 more every day for 8 days. How many does Max have?", svg=svg.stack(track_w(["6", "", "", "", ""]), track_w(["", "", "", ""]), gap=10).replace("<svg ", '<svg data-write="1" ', 1),
              work=eq("Max has {B} stickers."), a="16, 26, 36, 46, 56, 66, 76, 86 · 86 stickers"),
         dict(stars=3, prompt="Use the shapes. Complete.", svg=shape_key(),
              work=eq("triangle + square = {B}") + eq("triangle − circle = {B}") + eq("square − triangle = {B}"), a="70 · 20 · 10"),
@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> +20 = add 2 tens, not 2 ones. The ones never change in this step.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart (add or remove whole rods), then a number line or hundred square in jumps of 10.</p>
 <h4>Avoid</h4><p>Crossing a 10 or exchanging. The ones never change here.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Known fact: 6 − 3 = 3.</li><li>Count packs of 10: 50.</li><li>10 more than 66 is 76.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 more / 10 less is not secure, teach that first. This step repeats that move several times: start by adding one rod, then two.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add 20</b> = add 2 tens</li><li><b>subtract 30</b> = take away 3 tens</li><li><b>stays the same</b> = does not change</li></ul>
@@ -121,7 +121,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add or remove rods, ones stay the same. Leave the ★★★ sticker track and shape problems until the tens are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 + 20 = 44 and 57 − 20 = 37. Shows: adds and subtracts multiples of 10.</li><li>77 − 20 = 37 + 20: true, both 57. Shows: reasons with tens on both sides.</li></ul>
-<h4>Show call</h4><p>Show 42 in base 10. “Add 20: how many rods? Now subtract 30. Which digit never changed?” (the ones, 2)</p>""",
+<h4>Show call</h4><p>Show 36 in base 10. “Add 20: how many rods? Now subtract 30. Which digit never changed?” (56, then 26; the ones, 6)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“To add 20 I add 2 tens. The ones stay the same.” “4 + 2 = 6, so 40 + 20 = 60.”</p><h4>Support</h4><p>Base 10, a number line and a hundred square on the tables.</p>""",
 }
@@ -190,7 +190,7 @@ for p, g in zip(L["youdo"], [
         tell="“Gives means take away. Take away whole boxes of 10.”",
         ell="Act out “gives” by handing something away. Frame: “Tom has ___. 70 − 50 = ___.”",
         tier2="Students cross out 5 packs on the picture, then count the rest in tens.",
-        watch="Taking away 5 marbles (65). Response: “He gives 5 boxes. 5 boxes is 5 tens.”"),
+        watch="Taking away 5 marbles (65). Response: “Tom gives 5 boxes. 5 boxes is 5 tens.”"),
     _gd(point="Read the addition from base 10.",
         steps="1. Read the first number: 2 tens 5 ones, 25. 2. Read what is added: 1 ten, 10. 3. Count the total: 35.",
         tell="“Look at what is added. Is it a rod or cubes?”",

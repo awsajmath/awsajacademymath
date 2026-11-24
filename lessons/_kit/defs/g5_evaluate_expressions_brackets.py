@@ -1,7 +1,7 @@
-"""G5 · Evaluate expressions with parentheses, brackets and braces. Custom CCSS lesson #25 (5.OA.A.1).
+"""G5 · Evaluate expressions with parentheses, brackets and braces. Custom CCSS lesson #54 (5.OA.A.1).
 No White Rose step exists. Sources: the CCSS standard, MW4K order-of-operations sheets (nested parentheses,
 parentheses / brackets / braces, comparing quantities) reworded and redrawn, and problems made for this class.
-Pictures: each grouping layer has its own colour (( ) blue inside, [ ] green middle, { } purple outside), with a tinted
+Pictures: each grouping layer has its own color (( ) blue inside, [ ] green middle, { } purple outside), with a tinted
 band behind it; orange step badges show the order; a working ladder shows one step per box."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import expr, key, ladder_grid, layer_strip, tokens, groups, ev, OPEN
@@ -36,17 +36,17 @@ L = dict(
     title="Evaluate expressions with parentheses, brackets and braces",
     ican="I can work out expressions with ( ), [ ] and { }, from the inside out.",
     ccss="5.OA.A.1",
-    wrm="Custom CCSS lesson · #25",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    wrm="Custom CCSS lesson · #54",
+    warm_domains=["Number", "Add", "Geometry", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 6?<p class="big">36,250 → {BOX}</p>', a="6,000", slide="What is the value of the 6 in 36,250?"),
              high=dict(q=f'Round to 1 decimal place.<p class="big">5.73 → {BOX}</p>', a="5.7", slide="Round 5.73 to 1 decimal place.")),
-        dict(low=dict(q=f'<p class="big">640 + 260 = {BOX}</p>', a="900", slide="640 + 260 = ___"),
+        dict(low=dict(q=f'<p class="big">3,640 + 2,260 = {BOX}</p>', a="5,900", slide="3,640 + 2,260 = ___"),
              high=dict(q=f'<p class="big">9,100 − 4,350 = {BOX}</p>', a="4,750", slide="9,100 − 4,350 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 7 = {BOX}</p>', a="56", slide="8 × 7 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
-        dict(low=dict(q=f'<p class="big">½ of 50 = {BOX}</p>', a="25", slide="½ of 50 = ___"),
-             high=dict(q=f'<p class="big">⅗ of 35 = {BOX}</p>', a="21", slide="⅗ of 35 = ___")),
+        dict(low=dict(q=f'How many lines of symmetry does a square have?<p class="big">{BOX}</p>', a="4", slide="How many lines of symmetry does a square have?"),
+             high=dict(q=f'How many lines of symmetry does a regular octagon have?<p class="big">{BOX}</p>', a="8", slide="How many lines of symmetry does a regular octagon have?")),
+        dict(low=dict(q=f'<p class="big">⅙ of 42 = {BOX}</p>', a="7", slide="⅙ of 42 = ___"),
+             high=dict(q=f'<p class="big">⅜ of 32 = {BOX}</p>', a="12", slide="⅜ of 32 = ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">3 + 4 × 2 = {SBOX}</p>', a="11", slide="3 + 4 × 2 = ___"),
@@ -56,16 +56,16 @@ L = dict(
     intro=dict(
         vocab=[("parentheses", "( ) the inside layer"), ("brackets", "[ ] the middle layer"), ("braces", "{ } the outside layer")],
         svg=vstack(key(), expr("{20 − [2 × (3 + 1)]} ÷ 4", steps=True), gap=14),
-        rule="Work from the inside out: ( ) first, then [ ], then { }. Inside each layer: × and ÷ before + and −. Write the value of each layer in its colour box.",
+        rule="Work from the inside out: ( ) first, then [ ], then { }. Inside each layer: × and ÷ before + and −. Write the value of each layer in its color box.",
         stem="First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.",
     ),
     ido=[
         dict(wide=True, prompt="Work from the inside out. Rewrite the line after each step.", svg=MODEL("2 × [3 + (10 − 4)]"), work="",
              a="2 × [3 + 6] · 2 × 9 · 18",
-             notes="Point to the colours: blue ( ) is inside, green [ ] is around it. SAY: 'Inside out. The blue parentheses first: 10 − 4 = 6.' Rewrite: 2 × [3 + 6]. 'Now the green brackets: 3 + 6 = 9.' Rewrite: 2 × 9. 'Last: 18.' One step on each line, and copy everything you did not use."),
+             notes="Point to the colors: blue ( ) is inside, green [ ] is around it. SAY: 'Inside out. The blue parentheses first: 10 − 4 = 6.' Rewrite: 2 × [3 + 6]. 'Now the green brackets: 3 + 6 = 9.' Rewrite: 2 × 9. 'Last: 18.' One step on each line, and copy everything you did not use."),
         dict(wide=True, prompt="Three layers. Rewrite the line after each step.", svg=MODEL("{20 − [2 × (3 + 1)]} ÷ 4"), work="",
              a="{20 − [2 × 4]} ÷ 4 · {20 − 8} ÷ 4 · 12 ÷ 4 · 3",
-             notes="SAY: 'Blue first: 3 + 1 = 4. Green next: 2 × 4 = 8. Purple next: 20 − 8 = 12. Then what is left: 12 ÷ 4 = 3.' Students point to each colour as you say it. Watch for 20 − 2 = 18 (starting on the left)."),
+             notes="SAY: 'Blue first: 3 + 1 = 4. Green next: 2 × 4 = 8. Purple next: 20 − 8 = 12. Then what is left: 12 ÷ 4 = 3.' Students point to each color as you say it. Watch for 20 − 2 = 18 (starting on the left)."),
     ],
     wedo=[
         dict(prompt="Work from the inside out. Write the value of each layer.", svg=LAD("[(6 + 4) × 3] − 5"), work="",
@@ -90,11 +90,11 @@ L = dict(
         dict(stars=2, prompt="Three layers. Work from the inside out.", svg=LAD("{50 − [4 × (2 + 3)]} ÷ 3", fs=32), work="",
              a=A("{50 − [4 × (2 + 3)]} ÷ 3")),
         dict(stars=2, prompt="Work out both. Are they equal? Circle = or ≠.",
-             svg=vstack(expr("(18 − 6) ÷ 3", blank_answer=True, steps=True), expr("2 × (5 − 3)", blank_answer=True, steps=True), gap=14),
+             svg=vstack(expr("(18 − 6) ÷ 3", blank_answer=True, step_nums=steps_blank("(18 − 6) ÷ 3")), expr("2 × (5 − 3)", blank_answer=True, step_nums=steps_blank("2 × (5 − 3)")), gap=14),
              work=f'<p class="frame"><b>=</b> &nbsp; or &nbsp; <b>≠</b></p>', a="4 and 4. = (equal)"),
         dict(stars=3, prompt="Three layers. Work from the inside out.", svg=LAD("{[(3 + 5) × 2] − 6} × 5", fs=32), work="",
              a=A("{[(3 + 5) × 2] − 6} × 5")),
-        dict(stars=3, prompt="Draw ( ) and [ ] to make it true.", svg=expr("2 × 3 + 4 − 1 = 12", fs=40, bands=False),
+        dict(stars=3, prompt="Draw ( ) and [ ] to make it true.", svg=expr("2 × 3 + 4 − 1 = 12", fs=40, bands=False).replace("<svg ", '<svg data-write="1" ', 1),
              work=f'<p class="frame">Check: {WB}</p>', a="2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)"),
     ],
     exit=[
@@ -110,25 +110,25 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Grouping symbols tell us what to do first: work from the inside out, ( ) then [ ] then { }, using × ÷ before + − inside each layer, and write one step in each box.</p>
 <div class="dnm"><b>Do not miss:</b> the innermost group is always first, whatever symbol it uses. After each step, rewrite the whole expression: copy everything you did not use.</div>
-<h4>Key model</h4><p>Colour layers: ( ) blue inside, [ ] green middle, { } purple outside, with a tinted band behind each layer. The working ladder: one shorter expression per line.</p>
+<h4>Key model</h4><p>Color layers: ( ) blue inside, [ ] green middle, { } purple outside, with a tinted band behind each layer. The working ladder: one shorter expression per line.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.1: use parentheses, brackets, or braces in numerical expressions, and evaluate expressions with these symbols. Builds on Order of operations (WRM Y6 Aut B2 Step 15).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× before +: 3 + 4 × 2 = 11.</li><li>Parentheses first: (3 + 4) × 2 = 14.</li><li>÷ before −: 12 − 6 ÷ 2 = 9.</li></ul>
 <div class="dnm"><b>Gate:</b> if one layer of parentheses is not secure (B), stay with one layer today: the ★ problems and the ( ) lines of each ladder. Use counters to show (3 + 4) × 2 as 2 rows of 7.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>parentheses</b> = ( ), the inside layer</li><li><b>brackets</b> = [ ], the middle layer</li><li><b>braces</b> = { }, the outside layer</li></ul>
-<h4>Teacher words</h4><ul><li>“Which layer is inside? Start there.”</li><li>“Work it out, then rewrite the whole line.”</li><li>“What did you not use? Copy it down.”</li><li>“Which colour is next?”</li></ul>
+<h4>Teacher words</h4><ul><li>“Which layer is inside? Start there.”</li><li>“Work it out, then rewrite the whole line.”</li><li>“What did you not use? Copy it down.”</li><li>“Which color is next?”</li></ul>
 <h4>Routine</h4><p>Read it, find the inside layer (blue), work it out, rewrite the line, next layer, repeat. Check: one number left.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show the colour key: blue inside, green middle, purple outside.</li><li>Two layers: 2 × [3 + (10 − 4)], one step per box.</li><li>Three layers: {20 − [2 × (3 + 1)]} ÷ 4.</li><li>Then We Do: compare with and without parentheses (= or ≠), and fix an error.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show the color key: blue inside, green middle, purple outside.</li><li>Two layers: 2 × [3 + (10 − 4)], one step per box.</li><li>Three layers: {20 − [2 × (3 + 1)]} ÷ 4.</li><li>Then We Do: compare with and without parentheses (= or ≠), and fix an error.</li></ol>
 <h4>Watch for</h4><ul><li><b>Starting on the left:</b> “Which layer is inside?”</li><li><b>Dropping numbers when rewriting:</b> “Copy everything you did not use.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the next layer and its calculation, partner B writes the new line; swap. Stem: “First I work out the ( ): ___. Then the [ ]: ___.”</p>
 <h4>Watch for</h4><ul><li><b>Treating [ ] as a different operation:</b> brackets are grouping, like parentheses, just the next layer out.</li><li><b>Removing brackets too early:</b> keep [ ] until there is one number inside.</li></ul>
 <h4>If stuck</h4><p>Cover all but the blue layer with a finger. Work only that, then uncover the next layer.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Coloured pencils (blue, green, purple) help students trace each layer.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Colored pencils (blue, green, purple) help students trace each layer.</p>
 <h4>Skip if overloaded</h4><p>Protect: one and two layers, inside out, one step per box. Reduce or skip: the three-layer ★★★ problem and drawing brackets.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>[(8 + 2) × 3] − 4 = 26. Shows: two layers, inside out.</li><li>{24 ÷ [2 × (1 + 2)]} + 5 = 9. Shows: three layers, and ÷ inside a group.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 3 × [2 + (8 − 6)] = 8 beside the correct ladder (12). “Where did Tiny start? Where should he start?”</p>""",
+<h4>Show call</h4><p>Show Tiny's working for 4 × [5 − (3 − 1)]: 4 × 5 = 20, 20 − 3 = 17, 17 − 1 = 16. “Where did Tiny start? Where should Tiny start?” (The blue layer: 3 − 1 = 2, then 5 − 2 = 3, then 4 × 3 = 12.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.”</p><h4>Support</h4><p>Each ladder gives one box per step. The colour key is on the Learn page.</p>""",
+<h4>Sentence stems</h4><p>“First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.”</p><h4>Support</h4><p>Each ladder gives one box per step. The color key is on the Learn page.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
 for p, g in zip(L["prereq"], [
@@ -147,16 +147,16 @@ for p, g in zip(L["prereq"], [
         watch="12 − 6 = 6, ÷ 2 = 3. Say: “Ring the ÷ first. What is 6 ÷ 2?”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Grouping symbols are layers. Work from the inside out: ( ), then [ ], then { }.",
-                       ell="Pre-teach 3 words only: parentheses, brackets, braces. Point to each colour as you say the word: blue inside, green middle, purple outside.",
+                       ell="Pre-teach 3 words only: parentheses, brackets, braces. Point to each color as you say the word: blue inside, green middle, purple outside.",
                        student="“First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.” Rehearse: choral, partner, on your own.",
                        tier2="Access (EE-style): show layers with real cups: a small cup inside a bigger cup inside a box. Open the smallest first. One step per box, with a box for each line.")
 for p, g in zip(L["ido"], [
     _gd(point="Two layers: ( ) inside [ ]. Inside out, one step per box.", say="“Blue first. Work it out. Rewrite the whole line.”", student="“First I work out the ( ): 6. Then the [ ]: 9.”",
-        ell="Point to each colour before you say it.",
+        ell="Point to each color before you say it.",
         tier2="Nesting cups: open the small blue cup (10 − 4) first, then the green one.",
         watch="2 × 3 = 6 first (starting on the left). Say: “Which layer is inside?”"),
-    _gd(point="Three layers: ( ) inside [ ] inside { }, then the ÷ outside.", say="“Which colour is next?”",
-        ell="Students point and say the colour word with you: “blue, green, purple”.",
+    _gd(point="Three layers: ( ) inside [ ] inside { }, then the ÷ outside.", say="“Which color is next?”",
+        ell="Students point and say the color word with you: “blue, green, purple”.",
         tier2="Cover all but the blue layer, then uncover.",
         watch="Dropping the ÷ 4 when rewriting: “Copy everything you did not use.”"),
 ]): p["guide"] = g
@@ -173,7 +173,7 @@ for p, g in zip(L["wedo"], [
         watch="Circling = because the numbers and signs are the same. Say: “Work both out first. Then decide.”",
         reveals="Understands grouping changes the order, so the value."),
     _gd(point="Find the error: Tiny ignored the brackets.", say="“How did Tiny get 8?”", student="“Tiny is wrong. The ( ) is first, so it is 12.”",
-        ell="Frame: “Tiny is wrong because he started ___.” Partners rehearse.",
+        ell="Frame: “Tiny is wrong because Tiny started ___.” Partners rehearse.",
         tier2="Forced choice: “Did Tiny start with the blue layer or with 3 × 2?”",
         watch="Agreeing with Tiny after doing 3 × 2 first themselves. Say: “Find the blue layer. Start there.”",
         reveals="Can explain the inside-out rule."),
@@ -188,7 +188,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★ Two layers: ( ) inside [ ].",
         steps="1. Blue ( ): 2 + 3 = 5. 2. Green [ ]: 10 − 5 = 5. 3. Outside: 5 × 4 = 20.",
         tell="“Start in the middle with the blue layer. Then work out to the green.”",
-        ell="Say the colours as you go: “blue, green, outside”.",
+        ell="Say the colors as you go: “blue, green, outside”.",
         watch="10 − 2 = 8 first, giving [8 + 3]. Say: “Which layer is inside?”",
         tier2="Trace the blue layer with a blue pencil first."),
     _gd(point="★ Two layers with − inside the brackets.",
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Blue ( ): 2 + 3 = 5. 2. Green [ ]: 4 × 5 = 20. 3. Purple { }: 50 − 20 = 30. 4. Outside: 30 ÷ 3 = 10.",
         tell="“Three layers: blue, green, purple, then outside. Copy everything you did not use.”",
         ell="Students say the layer word as they work: “parentheses, brackets, braces”.",
-        tier2="Real nesting cups on the table, or the three coloured pencils.",
+        tier2="Real nesting cups on the table, or the three colored pencils.",
         watch="Dropping a number when rewriting.", stuck="Cover all but the blue layer."),
     _gd(point="★★ Compare two expressions: both are 4, so =.",
         steps="1. Top: 18 − 6 = 12, 12 ÷ 3 = 4. 2. Bottom: 5 − 3 = 2, 2 × 2 = 4. 3. Compare 4 and 4. 4. Circle =.",
@@ -229,13 +229,38 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Two layers: 10, 30, 26.",
-        ell="Point to the colour key once: “blue, green, outside”.",
-        tier2="Allow coloured pencils to trace each layer.",
+        ell="Point to the color key once: “blue, green, outside”.",
+        tier2="Allow colored pencils to trace each layer.",
         watch="Starting with 2 × 3, or forgetting the − 4. Note it for the pre-teach.",
-        reveals="Works inside out. Students who write 38 (8 + 2 × 3 … ) ignored the grouping."),
+        reveals="Works inside out. Students who write 10 did 2 × 3 first (8 + 6 − 4) and ignored the grouping."),
     _gd(point="Three layers with ÷ inside a group: 3, 6, 4, 9.",
         ell="Read the expression aloud once with the layer words.",
         tier2="Cover all but the blue layer to start.",
         watch="24 ÷ 2 = 12 first (left to right inside the braces). Note who does this.",
         reveals="Handles three layers. Students who stop at 4 forgot the + 5 outside."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">12 × 6 =</p>', a="72", slide="12 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Circle a common multiple of 4 and 6.{choices([16, 18, 24])}', a="24", slide="Circle a common multiple of 4 and 6: 16, 18, 24.",
+         strand="Multiples", when="last week", calc=False),
+    dict(q='<p class="big">0.4 × 3 =</p>', a="1.2", slide="0.4 × 3 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q=f'Round 248,615 to the nearest 10,000.<p class="frame">{BOX}</p>', a="250,000", slide="Round 248,615 to the nearest 10,000.",
+         strand="Rounding", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will work out expressions with ( ), [ ] and { }. We work from the inside out."
+warm_guide(L, ["multiply", "common multiples", "decimals", "rounding"])
+intros(L,
+    learn="In this part we learn 3 words: parentheses, brackets and braces.",
+    prereq=["In this problem we multiply before we add.", "In this problem we work out the parentheses first.",
+            "In this problem we divide before we subtract."],
+    ido=["In this problem we work from the inside out with 2 layers.", "In this problem we work from the inside out with 3 layers."],
+    wedo=["In this problem we write the value of each layer.", "In this problem we write the value of each layer.",
+          "In this problem we compare two expressions.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we work out one layer.", "In this problem we work from the inside out.", "In this problem we work from the inside out.",
+           "In this problem we work from the inside out.", "In this problem we work out 3 layers.", "In this problem we compare two expressions.",
+           "In this problem we work out 3 layers.", "In this problem we draw ( ) and [ ] to make it true."],
+    exit=["In this problem we work from the inside out.", "In this problem we work out 3 layers."])
+fit_boxes(L)

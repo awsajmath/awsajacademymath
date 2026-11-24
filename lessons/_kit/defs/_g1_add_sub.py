@@ -1,6 +1,6 @@
 """Shared drawings and frames for the G1 (WRM Y2 Autumn Block 2) 2-digit addition and subtraction lessons.
 Not auto-loaded (leading underscore). Base 10 is drawn WRM style in a Tens / Ones chart: tens as horizontal rods
-stacked one under another, ones as cubes in rows of 5, so the picture is organised and easy to count."""
+stacked one under another, ones as cubes in rows of 5, so the picture is organized and easy to count."""
 import math
 import svg
 from lessons import BOX, SBOX
@@ -102,7 +102,7 @@ def draw_box(w=300, h=130, label=""):
 
 
 def jumps(start, n, step=10, unit=46, labels=None):
-    """number line from start with n jumps of `step` (negative = back); every landing number labelled.
+    """number line from start with n jumps of `step` (negative = back); every landing number labeled.
     labels: False = leave landing numbers blank (boxes) for students to fill."""
     pts = [start + i * step for i in range(n + 1)]
     lo = min(pts)

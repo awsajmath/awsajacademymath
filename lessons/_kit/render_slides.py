@@ -147,13 +147,13 @@ def youdo_answer_slide(prs, S, L):
         badge(s, S, 0.5, y + 0.05, i + 1)
         text(s, 1.15, y, 6.2, gap, "★" * p["stars"] + "  " + plain(p["prompt"]), 18, False, anchor=MSO_ANCHOR.MIDDLE)
         text(s, 7.4, y, 5.5, gap, p["a"], 22, True, ANS, anchor=MSO_ANCHOR.MIDDLE)
-    notes(s, "Students mark their own You Do work with a coloured pen. Circle any they got wrong and fix them.")
+    notes(s, "Students mark their own You Do work with a colored pen. Circle any they got wrong and fix them.")
 
 FRAME = {"G1_Recognise_tens_and_ones": "There are ___ tens and ___ ones.\nThe number is ___.",
          "G4_Multiples": "___ is a multiple of ___ because ___ × ___ = ___."}
 
 def problem_slide(prs, S, L, label, n, p, stars=0):
-    """Problem centred on the slide with open space all around for the teacher to write."""
+    """Problem centered on the slide with open space all around for the teacher to write."""
     s = prs.slides.add_slide(prs.slide_layouts[6])
     header(s, S, label, L["title"])
     st = ("★" * stars + "  ") if stars else ""
@@ -238,7 +238,7 @@ def build(L, key):
             picture(s, vp, x + 0.1, 2.6, 3.9, 4.3)
         else:
             text(s, x + 0.1, 2.0, 3.9, 4.2, p["slide"], 40, True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
-    notes(s, "DO: Students answer the 3 checks on page 1. Walk and look. If a student misses a check, sit with them for the I Do and use the support strip.\nANSWERS: " +
+    notes(s, f"DO: Students answer the {len(L['prereq'])} checks on page 1. Walk and look. If a student misses a check, sit with them for the I Do and use the support strip.\nANSWERS: " +
           " | ".join(f'{chr(65+i)}: {p["a"]}' for i, p in enumerate(L["prereq"])))
     check_answer_slide(prs, S, L)
     # 4 Learn

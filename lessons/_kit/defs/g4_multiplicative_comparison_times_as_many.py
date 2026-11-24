@@ -1,4 +1,4 @@
-"""G4 · Multiplicative comparison: times as many (custom CCSS lesson #23, 4.OA.A.1).
+"""G4 · Multiplicative comparison: times as many (custom CCSS lesson #38, 4.OA.A.1).
 No White Rose step exists. Written for SPED/ELL from the standard and its Essential Element.
 Key model: comparison bar models (one bar of 1 cell, the other n cells of the same size). Money is in dollars."""
 import svg
@@ -17,17 +17,17 @@ L = dict(
     title="Multiplicative comparison: times as many",
     ican="I can say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
     ccss="4.OA.A.1",
-    wrm="Custom CCSS lesson · #23",
-    warm_domains=["Times", "Add", "Place value", "Divide"],
+    wrm="Custom CCSS lesson · #38",
+    warm_domains=["Fractions", "Add", "Place value", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
+        dict(low=dict(q=f'A ribbon is cut into 6 equal parts. What fraction is 1 part?<p class="big">{SBOX}</p>', a="1/6", slide="A ribbon is cut into 6 equal parts. What fraction is 1 part? ___"),
+             high=dict(q=f'Which is equal to 2 wholes?{choices(["2/4", "8/4", "4/8"])}', a="8/4", slide="Which is equal to 2 wholes: 2/4, 8/4 or 4/8?")),
+        dict(low=dict(q=f'<p class="big">428 + 315 = {SBOX}</p>', a="743", slide="428 + 315 = ___"),
              high=dict(q=f'<p class="big">2,458 + 1,375 = {SBOX}</p>', a="3,833", slide="2,458 + 1,375 = ___")),
         dict(low=dict(q=f'<p class="frame">470 = {SBOX} hundreds {SBOX} tens</p>', a="4 hundreds 7 tens", slide="470 = ___ hundreds ___ tens"),
              high=dict(q=f'<p class="frame">6,305 = 6,000 + {SBOX} + 5</p>', a="300", slide="6,305 = 6,000 + ___ + 5")),
-        dict(low=dict(q=f'<p class="big">18 ÷ 3 = {SBOX}</p>', a="6", slide="18 ÷ 3 = ___"),
-             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+        dict(low=dict(q=f'4 dimes + 3 nickels =<p class="big">{SBOX}¢</p>', a="55¢", slide="4 dimes + 3 nickels = ___¢"),
+             high=dict(q=f'A snack is 80¢. You have 2 quarters. How much more do you need?<p class="big">{SBOX}¢</p>', a="30¢", slide="A snack is 80¢. You have 2 quarters. How much more do you need? ___¢")),
     ],
     prereq=[
         dict(q=f'Look at the groups.{groups(15, 5, r=10)}<p class="frame">5 + 5 + 5 = {SBOX} × 5 = {SBOX}</p>', a="3 × 5 = 15",
@@ -81,17 +81,17 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Write the equation.",
-             svg=times_bars(6, 3, "6", "18", right_b="18", unit=56), work=S("□ = □ × □"), a="18 = 3 × 6"),
+             svg=times_bars(7, 4, "7", "28", right_b="28", unit=56), work=S("□ = □ × □"), a="28 = 4 × 7"),
         dict(stars=1, prompt="20 = 4 × 5. Finish the sentence.",
              svg=times_bars(5, 4, "5", "20", right_b="20", unit=56), work=TA("20", "5"), a="20 is 4 times as many as 5."),
         dict(stars=1, prompt="15 is 3 times as many as 5. Write the equation.",
              svg=times_bars(5, 3, "5", "15", right_b="15", unit=56), work=S("□ = □ × □"), a="15 = 3 × 5"),
         dict(stars=2, prompt="42 = 6 × 7. Write two sentences.",
              work=TA("42", "7") + TA("42", "6"), a="42 is 6 times as many as 7. 42 is 7 times as many as 6."),
-        dict(stars=2, prompt="Kim has $9. Joe has 4 times as much money. How much does Joe have?",
-             svg=cmp_bars([dict(name="Kim", n=1, cell="$9", right="$9", fill=LORANGE),
-                           dict(name="Joe", n=4, cell="$9", right="?")], unit=56, lw=80),
-             work=S("j = □ × □", "Joe has $□"), a="j = 4 × 9 = 36. Joe has $36."),
+        dict(stars=2, prompt="Kim has $8. Joe has 4 times as much money. How much does Joe have?",
+             svg=cmp_bars([dict(name="Kim", n=1, cell="$8", right="$8", fill=LORANGE),
+                           dict(name="Joe", n=4, cell="$8", right="?")], unit=56, lw=80),
+             work=S("j = □ × □", "Joe has $□"), a="j = 4 × 8 = 32. Joe has $32."),
         dict(stars=2, prompt="Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
              svg=cmp_bars([dict(name="Mia", n=5, cell="", fill="white"), dict(name="Leo", n=5, cell="", fill="white")],
                           unit=50, lw=80, write=True),
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Comparison bars: a small bar of 1 cell, and a big bar made of copies of that cell. Count the copies: that is the “times”.</p>
 <h4>Avoid</h4><p>Do not teach “times as many” as a key word alone. Always show the copies on the bar.</p>
 <h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then make 2, 3 or 4 copies; numbers within 30.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, place value, divide.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, place value, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition as multiplication: 5 + 5 + 5 = 3 × 5.</li><li>A times fact: 6 × 4 = 24.</li><li>Double as 2 times: 2 × 8 = 16.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot link 5 + 5 + 5 to 3 × 5, build it with cube towers first: one tower of 5, then 3 towers of 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at two amounts</li><li><b>times as many</b> = the small amount again and again</li><li><b>equation</b> = a number sentence with =</li></ul>
@@ -133,12 +133,12 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: say and write one comparison from a bar. Leave the two-sentence and ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>30 = 6 × 5 two ways. Shows: reads an equation as a comparison both ways.</li><li>Puppy 9 pounds, dog 4 times as much: d = 4 × 9 = 36. Shows: writes a comparison as an equation with a letter.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “12 is 3 more than 4.” “Is 12 three more than 4? What is it?”</p>""",
+<h4>Show call</h4><p>Show a sample answer: “16 = 2 × 8 means 16 is 2 more than 8.” Ask: “What is 2 more than 8? What is 16?” (16 is 2 times as many as 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, comparison bar strips.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square and base 10 blocks.")
+                      tier2="Read the ★ questions aloud. Allow base 10 blocks and play coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Repeated addition is multiplication: 3 groups of 5 = 3 × 5.", say="“How many groups? How many in each?”",
         ell="Point to “groups”. Frame: “There are 3 groups of 5.”", tier2="Build 3 cube towers of 5.",
@@ -166,7 +166,7 @@ for p, g in zip(L["ido"], [
         ell="Sentence frames on the board for both. Choral read each one.",
         tier2="Build 5 towers of 7 cubes; then regroup as 7 towers of 5.",
         watch="Thinking 35 = 5 × 7 has only one meaning. “Look at the bottom bars: 7 fives.”"),
-    _gd(point="Words to an equation: “is” means =, “6 times as many as 4” means 6 × 4.", say="“What does ‘is’ mean in maths?”",
+    _gd(point="Words to an equation: “is” means =, “6 times as many as 4” means 6 × 4.", say="“What does ‘is’ mean in math?”",
         ell="Write the sentence and the equation one under the other; draw arrows from each word to its symbol.",
         tier2="Give the frame □ = □ × □ and point to each box as you read.",
         watch="Writing 24 × 6 = 4. “The big amount goes first, then =.”"),
@@ -188,11 +188,11 @@ for p, g in zip(L["wedo"], [
         watch="Choosing B because it has a 3. “Is 7 three copies of 4?”", reveals="Separates additive from multiplicative comparison."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Bars to equation: 18 = 3 × 6.",
-        steps="1. Small bar: 6. 2. Count the copies: 3. 3. Write big = copies × small: 18 = 3 × 6.",
+    _gd(point="Bars to equation: 28 = 4 × 7.",
+        steps="1. Small bar: 7. 2. Count the copies: 4. 3. Write big = copies × small: 28 = 4 × 7.",
         tell="“Count the cells in the long bar. That is the times number.”",
-        ell="Frame: “18 is 3 times as many as 6.” Say it, then write it.",
-        tier2="Point and count the cells with a pencil.", watch="Writing 18 = 6 × 6. “How many cells did you count?”"),
+        ell="Frame: “28 is 4 times as many as 7.” Say it, then write it.",
+        tier2="Point and count the cells with a pencil.", watch="Writing 28 = 7 × 7. “How many cells did you count?”"),
     _gd(point="Equation to sentence: 20 is 4 times as many as 5.",
         steps="1. Find the big number: 20. 2. Find 5 in the equation. 3. The other number is the times: 4. 4. Write it.",
         tell="“The number after ‘is’ is how many copies.”",
@@ -208,16 +208,16 @@ for p, g in zip(L["youdo"], [
         tell="“Use both numbers. Each one gets a turn as the small amount.”",
         ell="Frame both sentences; partners say them before writing.",
         tier2="Draw a quick bar for 7 with 6 copies.", watch="Writing the same sentence twice. “Swap the 6 and the 7.”"),
-    _gd(point="★★ Money: j = 4 × 9 = $36.",
-        steps="1. Kim has $9. 2. Joe has 4 copies of $9. 3. j = 4 × 9 = 36. 4. Answer: Joe has $36.",
-        tell="“Times as much money means copies of $9. Look out: do not add 4.”",
+    _gd(point="★★ Money: j = 4 × 8 = $32.",
+        steps="1. Kim has $8. 2. Joe has 4 copies of $8. 3. j = 4 × 8 = 32. 4. Answer: Joe has $32.",
+        tell="“Times as much money means copies of $8. Look out: do not add 4.”",
         ell="Point to “times as much”. Frame: “Joe has 4 times as much as Kim.”",
-        tier2="Times table square: find 4 × 9. Or skip count 9s on the cells.",
-        watch="Answering $13 (9 + 4). “Is it 4 more dollars or 4 copies of $9?”"),
+        tier2="Times table square: find 4 × 8. Or skip count 8s on the cells.",
+        watch="Answering $12 (8 + 4). “Is it 4 more dollars or 4 copies of $8?”"),
     _gd(point="★★ Draw it: shade 1 cell for Mia, 3 cells for Leo; l = 3 × 7 = 21.",
         steps="1. Shade 1 cell for Mia and write 7. 2. Shade 3 cells for Leo, 7 in each. 3. l = 3 × 7 = 21.",
         tell="“Every cell is 7. Leo's bar is 3 copies.”",
-        ell="Teach “shade” = colour in. Frame: “Leo has 3 times as many as Mia.”",
+        ell="Teach “shade” = color in. Frame: “Leo has 3 times as many as Mia.”",
         tier2="Build with cubes first: 1 tower of 7, then 3 towers.",
         watch="Shading 7 cells. “Each cell stands for 7 stickers.”"),
     _gd(point="★★★ Tiny mixes up more and times: 12 is 3 times as many as 4.", student="“Tiny is wrong. 3 more than 4 is 7. 12 is 3 times as many as 4.”",

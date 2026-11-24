@@ -6,6 +6,7 @@ a Number | Words | Roman numeral table and a Roman numeral clock."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_rounding import roman_key, roman_cards, roman_parts, clock_roman, machine, trio
+from defs._g3_place_value import write
 
 ROM = lambda t: f'<span style="font-family:Georgia,serif;font-weight:700">{t}</span>'
 
@@ -17,21 +18,21 @@ L = dict(
     ican="I can read and write Roman numerals to 100.",
     ccss="Enrichment (UK curriculum, no CCSS)",
     wrm="WRM Year 4 · Autumn Block 1 · Step 13",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Money", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">72 = 70 + {SBOX}</p>', a="2", slide="72 = 70 + ___"),
-             high=dict(q=f'<p class="big">100 − 10 = {SBOX}</p>', a="90", slide="100 − 10 = ___")),
-        dict(low=dict(q=f'<p class="big">50 + 10 + 10 = {SBOX}</p>', a="70", slide="50 + 10 + 10 = ___"),
-             high=dict(q=f'<p class="big">50 + 10 + 10 + 5 + 1 = {SBOX}</p>', a="76", slide="50 + 10 + 10 + 5 + 1 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
-             high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} min</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'<p class="big">½ hour = {SBOX} min</p>', a="30", slide="Half an hour = ___ minutes")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["2/9", "6/9"])}', a="6/9", slide="Which is bigger: 2/9 or 6/9?"),
+             high=dict(q=f'<p class="big">3/10 + 4/10 + 2/10 = {SBOX}</p>', a="9/10", slide="3/10 + 4/10 + 2/10 = ___")),
+        dict(low=dict(q=f'6 nickels.<p class="big">{SBOX} ¢</p>', a="30¢", slide="6 nickels = ___ cents"),
+             high=dict(q=f'1 quarter, 3 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="65¢", slide="1 quarter, 3 dimes and 2 nickels = ___ cents")),
+        dict(low=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___"),
+             high=dict(q=f'<p class="big">48 ÷ 6 = {SBOX}</p>', a="8", slide="48 ÷ 6 = ___")),
+        dict(low=dict(q=f'How many vertices does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many vertices does a hexagon have?"),
+             high=dict(q=f'How many corners in all: 2 squares and 1 pentagon?<p class="big">{SBOX}</p>', a="13", slide="How many corners in all: 2 squares and 1 pentagon?")),
     ],
     prereq=[
         dict(q=f'What number is {ROM("IV")}?{choices([4, 6])}', a="4", slide="What number is IV?  4 or 6?"),
         dict(q=f'What number is {ROM("IX")}?{choices([9, 11])}', a="9", slide="What number is IX?  9 or 11?"),
-        dict(q=f'What number is {ROM("VII")}?{choices([7, 3])}', a="7", slide="What number is VII?  7 or 3?"),
+        dict(q=f'<p class="big">72 = 70 + {SBOX}</p>', a="2", slide="72 = 70 + ___"),
     ],
     intro=dict(
         vocab=[("symbol", "a letter: I, V, X, L, C"), ("value", "what it is worth"), ("represents", "stands for")],
@@ -68,7 +69,7 @@ L = dict(
         dict(stars=1, prompt="What number is it?", work=f'<p class="frame">{ROM("LXXI")} = {BOX}</p><p class="frame">{ROM("XVIII")} = {BOX}</p>', a="71 · 18"),
         dict(stars=2, prompt="Write each number in Roman numerals.", work=f'<p class="frame">55 = {BOX}</p><p class="frame">72 = {BOX}</p><p class="frame">41 = {BOX}</p>',
              a="LV · LXXII · XLI"),
-        dict(stars=2, wide=True, prompt="Complete the function machines.", svg=svg.side_by_side(machine("LXI", "+ 10"), machine("LXXV", "− 1", plus=False), gap=40),
+        dict(stars=2, wide=True, prompt="Complete the function machines.", svg=write(svg.side_by_side(machine("LXI", "+ 10"), machine("LXXV", "− 1", plus=False), gap=40)),
              work="", a="LXXI (71) · LXXIV (74)"),
         dict(stars=2, prompt="Complete the table.", svg=trio([(26, "twenty-six", None), (None, None, "XIII")]), work="", a="XXVI · 13, thirteen"),
         dict(stars=3, prompt="XXXXVIIII is 49 in Roman numerals. True or false?", work=yes_no().replace("Yes", "True").replace("No", "False") + f'<p class="frame">49 = {BOX}</p>',
@@ -78,8 +79,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write 64 and 99 in Roman numerals.", work=f'<p class="frame">64 = {BOX}</p><p class="frame">99 = {BOX}</p>', a="LXIV · XCIX"),
-        dict(wide=True, prompt="Which is greater, XL or LX? Why?", work=f'<p class="frame">XL = {BOX} &nbsp; LX = {BOX}</p><p class="frame">{BOX} is greater.</p>',
-             a="LX. XL = 40, LX = 60."),
+        dict(wide=True, prompt="What number is XCVII? How do you know?", work=f'<p class="frame">XC = {BOX} &nbsp; VII = {BOX}</p><p class="frame">XCVII = {BOX}</p>',
+             a="XC = 90 · VII = 7 · XCVII = 97"),
     ],
 )
 
@@ -92,7 +93,7 @@ L["guide"] = {
 <h4>Key model</h4><p>The I V X L C reference card, and a hundred square: the tens change, the ones part repeats.</p>
 <h4>Avoid</h4><p>Numbers over 100, D and M. Reading IX as “one, ten”.</p>
 <h4>CCSS note</h4><p>Not in CCSS K-5. Teach as enrichment, or use the day for extra place value practice.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, money, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Roman numerals to XII on a clock.</li><li>4 is IV, not IIII (one before five).</li><li>Partition into tens and ones: 72 = 70 + 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if IV and IX (subtract) are not secure, stop and rebuild them before L and C. XL and XC are the same idea one place up.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symbol</b> = the letter</li><li><b>value</b> = what it is worth</li><li><b>represents</b> = stands for</li></ul>
@@ -105,20 +106,20 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Before or after?” before “How much?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the I V X L C card on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: the five values, the add or subtract rule, convert both ways. Leave the ★★★ dice problem until reading and writing are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>64 = LXIV and 99 = XCIX. Shows: number to numeral, tens then ones.</li><li>LX (60) is greater than XL (40). Shows: position matters.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>64 = LXIV and 99 = XCIX. Shows: number to numeral, tens then ones.</li><li>XCVII = 97 (XC = 90, VII = 7). Shows: reading by position.</li></ul>
 <h4>Show call</h4><p>Display XL and LX. “Same letters: why are these different? Which is greater?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The letter ___ represents ___.”</p><h4>Support</h4><p>The I V X L C card on every table and a hundred square.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use tens and ones for 50 + 10 + 10.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and shape cards.")
 for p, g in zip(L["prereq"], [
     _gd(point="4 is IV: one before five, so 5 − 1.", say="“Why is 4 written IV?”", ell="Teach “before” and “after” with two cards and a gesture.", tier2="Show a Roman numeral clock: find IV.",
         watch="Choosing 6. Response: “The I is before the V. One before five is 4.”",
         stuck="Gate: if IV and IX are not secure, rebuild them before L and C."),
     _gd(point="9 is IX: one before ten.", say="“One before ten is…?”", ell="Frame: “I is before X, so I subtract.”", tier2="Use the clock: IX is next to X.",
         watch="Choosing 11. Response: “XI would be 11. The I is after.”"),
-    _gd(point="Roman numerals to XII on a clock.", say="“Point to III. Point to IX.”", ell="Say each numeral and its number as you point.", tier2="Count round the clock face together.",
-        watch="Reading IIII. Response: “Count the I's: 3.”"),
+    _gd(point="Partition into tens and ones: 72 = 70 + 2.", say="“72 is 7 tens and 2 ones. 70 + ___?”", ell="Frame: “72 = ___ tens and ___ ones.”", tier2="Build 72 with tens and ones in a place value chart.",
+        watch="Writing 72 or 7. Response: “70 is the tens. What is left in the ones?”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Five symbols, I V X L C. Read left to right and add, unless a smaller value comes first, then subtract.",
                        ell="Pre-teach 3 words: symbol, value, represents. Students chant the card: “I represents 1 …”.",
@@ -149,7 +150,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Read a numeral: XXIV = 24.", steps="1. XX = 20. 2. IV = 4 (I before V). 3. 20 + 4 = 24.", tell="“Look for a small letter before a big one.”",
         ell="Frame: “Eva lives at number ___.”", tier2="Group the cards: XX | IV.", watch="Answering 26. Response: “I is before V, so subtract.”"),
     _gd(point="Read numerals by adding values.", steps="1. Write the value under each letter. 2. All after? Add. 3. Write the number.", tell="“Values that go down: add them.”",
-        ell="Point to each letter and say its value.", tier2="Cover all but one letter at a time.", watch="LXXI as 50 + 10 + 10 + 1 = 61. Response: “Count the X's: 2.”"),
+        ell="Point to each letter and say its value.", tier2="Cover all but one letter at a time.", watch="Reading LXXI as 61 (missing an X). Response: “Count the X's: 2.”"),
     _gd(point="★★ Number to numeral, including 40s.", steps="1. Partition. 2. Write the tens: 50 = L, 70 = LXX, 40 = XL. 3. Write the ones. 4. Join.",
         tell="“40 is 10 less than 50: XL.”", ell="Frame: “___ = ___ and ___.”", tier2="Partition on the whiteboard first.", watch="XXXXI for 41. Response: “Never 4 of the same letter.”"),
     _gd(point="★★ Machines: +10 adds an X, −1 changes the ones.", steps="1. Change to a number. 2. Do the sum. 3. Change back to Roman numerals.",
@@ -166,6 +167,6 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="64 = LXIV, 99 = XCIX.", ell="Read the numbers aloud.", tier2="Allow the key card.", watch="IC for 99. Response: “Tens then ones: XC and IX.”",
         reveals="Number to numeral, tens then ones."),
-    _gd(point="Position matters: XL = 40, LX = 60.", ell="Frame: “___ is greater because ___.”", tier2="Allow letter cards.", watch="Saying they are equal. Response: “Before or after?”",
-        reveals="Students who say equal need the TA pre-teach tomorrow."),
+    _gd(point="Read by position: XC = 90, VII = 7, so XCVII = 97.", ell="Frame: “XC is ___ because the X is before the C.”", tier2="Allow the key card and letter cards.", watch="Writing 117 (adding XC as 110). Response: “Is the X before or after the C?”",
+        reveals="Students who write 117 need the TA pre-teach tomorrow."),
 ]): p["guide"] = g

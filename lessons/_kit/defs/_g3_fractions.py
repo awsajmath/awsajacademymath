@@ -1,7 +1,7 @@
 """Shared fraction drawings for the G3 (WRM Y4 Spring Block 3) add and subtract fractions lessons.
 Not a lesson file (leading underscore). Builds on the stacked-fraction helpers of the G4 fraction lessons:
 eqm (equation rows with stacked fractions, mixed numbers and write-in boxes), _frac, row and col.
-New here: bars coloured by addend (with crossed-out parts for subtraction), a fraction part-whole model and a
+New here: bars colored by addend (with crossed-out parts for subtraction), a fraction part-whole model and a
 fraction number line with count-on / count-back jumps."""
 import svg
 from defs.g4_recognise_equivalent_fractions import _box, _frac, _fw, row, F
@@ -19,7 +19,7 @@ def _wr(s):
 
 
 def cbar(d, parts=(), n=None, w=380, h=52, cross=0, write=False, gap=14, cols=None):
-    """Bars each cut into d equal parts, filled in order with `parts` (a list of counts, one colour each),
+    """Bars each cut into d equal parts, filled in order with `parts` (a list of counts, one color each),
     running on to the next bar past a whole. n = number of bars (default just enough).
     cross = the last `cross` shaded parts are crossed out (taken away). write = students shade it."""
     cols = cols or COLS
@@ -44,7 +44,7 @@ def cbar(d, parts=(), n=None, w=380, h=52, cross=0, write=False, gap=14, cols=No
 
 
 def wbars(d, wholes, frac, w=300, h=46, gap=12, cross=0):
-    """A mixed number as bars: `wholes` full bars then one bar with `frac` parts shaded (all one colour).
+    """A mixed number as bars: `wholes` full bars then one bar with `frac` parts shaded (all one color).
     cross = parts crossed out from the end (take away)."""
     return cbar(d, [wholes * d + frac], w=w, h=h, gap=gap, cross=cross, cols=[COLS[1]])
 

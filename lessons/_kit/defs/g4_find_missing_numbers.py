@@ -18,14 +18,14 @@ L = dict(
     ican="I can find a missing number by seeing how two calculations are related.",
     ccss="4.OA.A.3",
     wrm="WRM Year 5 · Autumn Block 2 · Step 8",
-    warm_domains=["Add", "Subtract", "Times", "Place value"],
+    warm_domains=["Fractions", "Shapes", "Measure", "Place value"],
     warm=[
-        dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
-             high=dict(q=f'<p class="big">3,465 + 2,748 = {SBOX}</p>', a="6,213", slide="3,465 + 2,748 = ___")),
-        dict(low=dict(q=f'<p class="big">92 − 45 = {SBOX}</p>', a="47", slide="92 − 45 = ___"),
-             high=dict(q=f'<p class="big">5,204 − 1,638 = {SBOX}</p>', a="3,566", slide="5,204 − 1,638 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 9 = {SBOX}</p>', a="108", slide="12 × 9 = ___")),
+        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">1/3 ◯ 1/5</p>', a="1/3 > 1/5", slide="Write <, > or =: 1/3 ○ 1/5"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">2/4 ◯ 1/2</p>', a="2/4 = 1/2", slide="Write <, > or =: 2/4 ○ 1/2")),
+        dict(low=dict(q=f'A shape has 5 sides. Is it a quadrilateral?{yes_no()}', a="No: a quadrilateral has 4 sides", slide="A shape has 5 sides. Is it a quadrilateral?"),
+             high=dict(q=f'Is a square a rhombus?{yes_no()}', a="Yes: it has 4 equal sides", slide="Is a square a rhombus?")),
+        dict(low=dict(q=f'A triangle has sides of 5 cm, 7 cm and 8 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="20 cm", slide="A triangle has sides of 5 cm, 7 cm and 8 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 13 cm by 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="38 cm", slide="A rectangle is 13 cm by 6 cm. Perimeter = ___ cm")),
         dict(low=dict(q=f'<p class="frame">10 more than 1,995 = {SBOX}</p>', a="2,005", slide="10 more than 1,995 = ___"),
              high=dict(q=f'<p class="frame">1,000 less than 12,640 = {SBOX}</p>', a="11,640", slide="1,000 less than 12,640 = ___")),
     ],
@@ -78,8 +78,8 @@ L = dict(
         dict(stars=2, prompt="105 + 783 = 100 + □", svg=ADD(105, 783, 100, 788, ("− 5", "+ 5")), work=S("The missing number is □"), a="788"),
         dict(stars=2, prompt="2,342 − 676 = 2,542 − □", svg=SUB(676, 2342, 876, 2542, "+ 200"), work=S("The missing number is □"), a="876"),
         dict(stars=2, prompt="9,996 − 5,016 = 10,000 − □", work=S("The missing number is □"), a="5,020"),
-        dict(stars=3, prompt="True or false? 6,475 − 399 = 6,476 − 400",
-             work=choices(["True", "False"]) + lines(2), a="True. 1 was added to both numbers, so the difference stays the same."),
+        dict(stars=3, prompt="True or false? 5,238 − 199 = 5,237 − 200",
+             work=choices(["True", "False"]) + lines(2), a="False. 199 went up 1 but 5,238 went down 1. For the same difference, both go up 1: 5,239 − 200."),
         dict(stars=3, prompt="23 + 48 = 25 + △. What is △?",
              work=S("△ = □") + lines(1), a="△ = 46. 23 went up 2, so 48 goes down 2."),
     ],
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> totals and differences behave in opposite ways. Same total: move the numbers opposite ways. Same difference: move both the same way.</div>
 <h4>Key model</h4><p>Bar model for a total (two bars, same length). Number line for a difference (the red gap keeps its length).</p>
 <h4>Avoid</h4><p>Working out both full calculations. Moving both numbers in an addition.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add, subtract, times, place value.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, measure, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Inverse: 80 + 40 = 120, so 120 − 80 = 40.</li><li>Part-whole: whole 50, part 30, other part 20.</li><li>Subtract across zeros: 1,000 − 473 = 527.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse is not secure, students cannot use a fact family. Run the TA Pre-teach first: 40 + 80 = 120, check by subtracting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite operation</li><li><b>total</b> = the answer to an addition</li><li><b>difference</b> = the gap between two numbers</li></ul>
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ was subtracted from the first number, so ___ must be added to the second number.”</p><h4>Support</h4><p>Bar strips, a number line, a “Total: opposite ways · Difference: same way” card.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a number line or place value chart.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart.")
 for p, g in zip(L["prereq"], [
     _gd(point="Inverse: subtraction undoes addition.", say="“80 + 40 = 120. What subtraction checks it?”",
         ell="Teach “inverse” = opposite. Frame: “120 − 80 = 40.”", tier2="Bar: 120 on top, 80 and 40 below.",
@@ -200,17 +200,17 @@ for p, g in zip(L["youdo"], [
         tell="“How far is 9,996 from 10,000?”",
         ell="Frame: “4 was added to both.”", tier2="Count on 9,997, 9,998, 9,999, 10,000 on fingers.",
         watch="Writing 5,012. “Same way, not opposite.”"),
-    _gd(point="★★★ True: +1 to both keeps the difference.", student="“True, because 1 was added to both numbers.”",
-        steps="1. Difference. 2. 6,475 → 6,476 is +1; 399 → 400 is +1. 3. Same way: true.",
+    _gd(point="★★★ False: the numbers moved opposite ways, so the difference changed.", student="“False, because 1 was added to 199 but 1 was subtracted from 5,238.”",
+        steps="1. Difference. 2. 199 → 200 is +1; 5,238 → 5,237 is −1. 3. Opposite ways: false. 4. Fix it: 5,239 − 200.",
         tell="“Check both numbers. Did they move the same way?”",
-        ell="Frame: “It is true because ___.”", tier2="Draw the two number lines quickly.",
-        watch="Saying false because the numbers changed. “Is the gap the same?”",
+        ell="Frame: “It is false because ___.”", tier2="Draw the two number lines quickly.",
+        watch="Saying true because 199 became 200. “Did 5,238 move the same way?”",
         reveals="Reasons without calculating. Skip if overloaded."),
     _gd(point="★★★ Symbols: 23 up 2, so 48 down 2. △ = 46.",
         steps="1. Total. 2. 23 → 25 is +2. 3. 48 − 2 = 46.",
         tell="“△ is just a missing number. Total: opposite ways.”",
         ell="Teach “symbol”: △ stands for a number.", tier2="Draw the two bars.",
-        watch="Writing 50. “23 went up, so 48 goes down.”", reveals="Generalises the rule. Skip if overloaded."),
+        watch="Writing 50. “23 went up, so 48 goes down.”", reveals="Generalizes the rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Same total: +4, −4. 271.", reveals="Keeps the total the same.",
@@ -220,3 +220,38 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Point to the − sign.", tier2="Allow a number line sketch.",
         watch="Writing 514 (opposite ways). Note it: re-teach with the number line."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide, rect
+L["warm4"] = [
+    dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Ali has 4 pens. Sara has 3 times as many.<p class="frame">Sara has {BOX} pens.</p>', a="12",
+         slide="Ali has 4 pens. Sara has 3 times as many. How many pens does Sara have?", strand="Times as many", when="last week", calc=False),
+    dict(q=f'Find the perimeter.<div class="vis">{rect("13 cm", "6 cm")}</div><p class="frame">Perimeter = {BOX} cm</p>', a="38 cm",
+         slide="A rectangle is 13 cm by 6 cm. Find the perimeter.", strand="Measure", when="last term", calc=False),
+    dict(q='<p class="big">96 ÷ 4 =</p>', a="24", slide="96 ÷ 4 = ___", strand="Divide", when="last month", calc=True),
+]
+L["student_intro"] = "In this lesson we will find missing numbers. We will see how two calculations are related."
+warm_guide(L, ["multiply", "times as many", "perimeter", "divide"], "Read each box aloud. Allow a times table square. Draw the 4 sides for the perimeter.")
+intros(L,
+    learn="In this part we learn 3 words: inverse, total and difference.",
+    prereq=["In this problem we use a fact to check with subtraction.", "In this problem we find the missing part of a bar.",
+            "In this problem we subtract from 1,000."],
+    ido=["In this problem we use one fact to find three more.", "In this problem we keep the total the same.",
+         "In this problem we keep the difference the same."],
+    wedo=["In this problem we keep the total the same.", "In this problem we make 100 and keep the total the same.",
+          "In this problem we keep the difference the same.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we keep the total the same."] * 2 + ["In this problem we keep the difference the same."]
+          + ["In this problem we keep the total the same with bigger numbers.", "In this problem we keep the difference the same with bigger numbers.",
+             "In this problem we make 10,000 and keep the difference the same.", "In this problem we decide true or false.",
+             "In this problem we find the number a symbol stands for."],
+    exit=["In this problem we keep the total the same.", "In this problem we keep the difference the same."])
+fit_boxes(L)
+# the number sentence itself, big under the picture (Tim: picture on top, sentence below), not a long frame that wraps
+from defs._yb05 import B as _B
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        if "The missing number is" in _p.get("work", "") and "□" in _p.get("prompt", ""):
+            _w = max(24, round(len(_p["a"].split()[0]) * 6.4 + 4))
+            _p["work"] = '<p class="frame">' + _p["prompt"].replace("□", _B(_w)) + '</p>'

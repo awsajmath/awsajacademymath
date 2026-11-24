@@ -4,6 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn large,
 write-in boxes, for SPED/ELL (defs/_g3_place_value.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big, fit, eq  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_place_value import nline
 
 # the lesson routine as a sentence frame
@@ -19,21 +20,10 @@ L = dict(
     ican="I can find the value of each interval and read numbers on a number line to 1,000.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Measure"],
-    warm=[
-        dict(low=dict(q=f'<p class="big">352 = 300 + {SBOX} + 2</p>', a="50", slide="352 = 300 + ___ + 2"),
-             high=dict(q=f'6 hundreds, 0 tens, 8 ones.<p class="big">{SBOX}</p>', a="608", slide="6 hundreds, 0 tens, 8 ones = ___")),
-        dict(low=dict(q=f'<p class="big">40 + 30 = {SBOX}</p>', a="70", slide="40 + 30 = ___"),
-             high=dict(q=f'<p class="big">250 + 100 = {SBOX}</p>', a="350", slide="250 + 100 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
-             high=dict(q=f'<p class="big">60 ÷ 10 = {SBOX}</p>', a="6", slide="60 ÷ 10 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
-    ],
     prereq=[
-        dict(q=f'Count back in 100s.<p class="big">900, 800, 700, {SBOX}</p>', a="600", slide="Count back in 100s: 900, 800, 700, ___"),
-        dict(q=f'10 groups of 100 make 1,000.<p class="big">1,000 ÷ 10 = {SBOX}</p>', a="100", slide="1,000 ÷ 10 = ___"),
-        dict(q=f'How many <b>intervals</b> (gaps)? {nline(0, 100, 5, W=330)} {SBOX}', a="5", slide="How many intervals (gaps) from 0 to 100?"),
+        dict(q=f'100 less than 700?{big(BOX)}', a="600", slide="100 less than 700 = ___"),
+        dict(q=vis(eq(["1,000", "÷", "10", "=", None], fs=34, bw=70, bh=50)), a="100", slide="1,000 ÷ 10 = ___"),
+        dict(q=f'Find each gap.{vis(fit(nline(0, 100, 5, W=300), 1.4))}{big(BOX)}', a="20", slide="0 to 100 in 5 equal intervals. Each interval = ___"),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("difference", "end − start"), ("midpoint", "halfway between two marks")],
@@ -43,52 +33,52 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="Complete the number line.", svg=nline(0, 1000, 10, labels=[0, 1000], boxes=[100 * i for i in range(1, 10)]),
-             work=STEPS, a="1,000 · 10 intervals · 1,000 ÷ 10 = 100 each: 100, 200, 300, 400, 500, 600, 700, 800, 900",
+             work=DIV, a="1,000 · 10 intervals · 1,000 ÷ 10 = 100 each: 100, 200, 300, 400, 500, 600, 700, 800, 900",
              notes="SAY: 'The start is 0. The end is 1,000. The difference is 1,000.' Point to each GAP and count: 1, 2 … 10. SAY: 'There are 10 intervals. 1,000 ÷ 10 = 100. Each interval is worth 100.' Count on and write 100, 200 … 900."),
-        dict(prompt="What numbers are the arrows pointing to?", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(200, None), (700, None)], jumps=200, W=420),
-             work=f'<p class="frame">Each interval is {BOX}</p>', a="200 and 700 (each interval is 100)",
-             notes="ASK: 'What is each interval worth?' (100). Jump with your finger from 0: 100, 200. Write 200. For 700: start at 500 (it is labelled) and count on 600, 700. SAY: 'Find the step first. Then count on.'"),
-        dict(wide=True, prompt="Find the midpoints. What numbers are the arrows pointing to?", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(250, None), (850, None)], W=420),
-             work=f'<p class="frame">1st arrow: between {BOX} and {BOX}, so {BOX}</p><p class="frame">2nd arrow: between {BOX} and {BOX}, so {BOX}</p>',
-             a="250 (between 200 and 300) and 850 (between 800 and 900)",
-             notes="SAY: 'Halfway between 0 and 1,000 is 500. Count on in 100s to label the marks.' POINT: 'The first arrow is between 200 and 300. Halfway is 250.' Then 'between 800 and 900, so 850.'"),
+        dict(prompt="Write the numbers the arrows point to.", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(300, None), (700, None)], jumps=300, W=420),
+             work=f'<p class="frame">Each interval is {BOX}</p>', a="300 and 700 (each interval is 100)",
+             notes="ASK: 'What is each interval worth?' (100). Jump with your finger from 0: 100, 200, 300. Write 300. For 700: start at 500 (it is labeled) and count on 600, 700. SAY: 'Find the step first. Then count on.'"),
+        dict(wide=True, prompt="Find the midpoints. Write the numbers the arrows point to.", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(350, None), (550, None)], W=600),
+             work=f'<p class="frame">{BOX} and {BOX}</p>',
+             a="350 (between 300 and 400) and 550 (between 500 and 600)",
+             notes="SAY: 'Halfway between 0 and 1,000 is 500. Count on in 100s to label the marks.' POINT: 'The first arrow is between 300 and 400. Halfway is 350.' Then 'between 500 and 600, so 550.'"),
     ],
     wedo=[
         dict(wide=True, prompt="Complete the number line.", svg=nline(300, 400, 10, labels=[300, 400], boxes=[300 + 10 * i for i in range(1, 10)]),
-             work=STEPS, a="100 · 10 intervals · 100 ÷ 10 = 10 each: 310, 320 … 390",
+             work=DIV, a="100 · 10 intervals · 100 ÷ 10 = 10 each: 310, 320 … 390",
              notes="ASK: 'What is the difference between 300 and 400?' (100). 'How many intervals?' Count the gaps together. 'So each interval is…?' (10). Partners count on in 10s and fill the boxes."),
-        dict(wide=True, prompt="What numbers are the arrows pointing to?", svg=nline(0, 500, 10, labels=[0, 500], arrows=[(150, None), (350, None), (450, None)]),
+        dict(wide=True, prompt="Write the numbers the arrows point to.", svg=nline(0, 500, 10, labels=[0, 500], arrows=[(150, None), (350, None), (450, None)]),
              work=DIV, a="150, 350, 450 (500 ÷ 10 = 50 each)",
              notes="Tiny says number lines always go up in 10s, 20s or 100s. ASK: 'Is that true here?' Find the step: 500 ÷ 10 = 50. Count on in 50s together: 50, 100, 150."),
         dict(prompt="Draw an arrow to 250 and to 650.", svg=nline(0, 1000, 10, labels=[0, 500, 1000], W=400),
              work="", a="250: halfway between 200 and 300 · 650: halfway between 600 and 700",
              notes="SAY: 'Each interval is 100.' Count on to 200. ASK: 'Is 250 on a mark? No. It is halfway: the midpoint of 200 and 300.' Students draw the arrow, then show a partner. Same for 650."),
-        dict(prompt="What is the midpoint?", svg=nline(800, 900, 2, labels=[800, 900], arrows=[(850, None)], W=360),
-             work=f'<p class="frame">100 ÷ 2 = {BOX}</p><p class="frame">The midpoint is {BOX}</p>', a="850",
-             notes="ASK: 'What is the difference?' (100). 'Half of 100?' (50). 'So the midpoint is 800 + 50.' Cold call the stem: 'The midpoint is 850.'"),
+        dict(prompt="Find the midpoint.", svg=nline(500, 600, 2, labels=[500, 600], arrows=[(550, None)], W=360),
+             work=f'<p class="frame">100 ÷ 2 = {BOX}</p><p class="frame">The midpoint is {BOX}</p>', a="550",
+             notes="ASK: 'What is the difference?' (100). 'Half of 100?' (50). 'So the midpoint is 500 + 50.' Cold call the stem: 'The midpoint is 550.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the number line.", svg=nline(0, 500, 5, labels=[0, 100, 400, 500], boxes=[200, 300], W=380),
              work="", a="200 · 300"),
-        dict(stars=1, prompt="What numbers are the arrows pointing to?", svg=nline(0, 500, 5, labels=[0, 500], arrows=[(200, None), (400, None)], W=380),
+        dict(stars=1, prompt="Write the numbers the arrows point to.", svg=nline(0, 500, 5, labels=[0, 500], arrows=[(200, None), (400, None)], W=380),
              work="", a="200 · 400 (each interval is 100)"),
-        dict(stars=1, prompt="What numbers are the arrows pointing to?", svg=nline(500, 1000, 5, labels=[500, 1000], arrows=[(600, None), (900, None)], W=380),
+        dict(stars=1, prompt="Write the numbers the arrows point to.", svg=nline(500, 1000, 5, labels=[500, 1000], arrows=[(600, None), (900, None)], W=380),
              work="", a="600 · 900 (each interval is 100)"),
-        dict(stars=2, prompt="Each interval is 250. What number is B?", svg=nline(0, 1000, 4, labels=[0, 500, 1000], arrows=[(250, "B")], W=380),
+        dict(stars=2, prompt="Each interval is 250. Find B.", svg=nline(0, 1000, 4, labels=[0, 500, 1000], arrows=[(250, "B")], W=380),
              work=f'<p class="frame">B = {BOX}</p>', a="B = 250 (the midpoint of 0 and 500)"),
-        dict(stars=2, prompt="Tiny says each interval is 100. Is Tiny correct?", svg=nline(0, 500, 10, labels=[0, 500], W=380),
-             work=yes_no() + f'<p class="frame">500 ÷ 10 = {BOX}</p>', a="No. 500 ÷ 10 = 50, so each interval is 50."),
-        dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=nline(400, 500, 10, labels=[400, 500], arrows=[(420, None), (450, None), (480, None)], W=420),
+        dict(stars=2, prompt="Tiny says each interval is 10. Is Tiny correct?", svg=nline(0, 200, 10, labels=[0, 200], W=380),
+             work=yes_no() + f'<p class="frame">200 ÷ 10 = {BOX}</p>', a="No. 200 ÷ 10 = 20, so each interval is 20."),
+        dict(stars=2, prompt="Write the numbers the arrows point to.", svg=nline(400, 500, 10, labels=[400, 500], arrows=[(420, None), (450, None), (480, None)], W=420),
              work=DIV, a="420 · 450 · 480 (100 ÷ 10 = 10 each)"),
-        dict(stars=3, prompt="Estimate the numbers the arrows are pointing to.", svg=nline(0, 1000, 2, labels=[0, 500, 1000], arrows=[(250, None), (900, None)], W=380),
+        dict(stars=3, prompt="Estimate the numbers the arrows point to.", svg=nline(0, 1000, 2, labels=[0, 500, 1000], arrows=[(250, None), (900, None)], W=380),
              work="", a="about 250 · about 900"),
         dict(stars=3, prompt="The apples weigh 300 g. Draw an arrow to 300 g.", svg=nline(0, 1000, 10, labels=[0, 1000], unit="g", W=400),
              work=f'<p class="frame">Each interval is {BOX} g</p>', a="Arrow on the 3rd mark after 0 g. Each interval is 100 g."),
     ],
     exit=[
-        dict(wide=True, prompt="What is each interval worth? What number is the arrow pointing to?", svg=nline(0, 1000, 10, labels=[0, 1000], arrows=[(200, None)], W=420),
+        dict(wide=True, prompt="Write what each interval is worth. Write the number at the arrow.", svg=nline(0, 1000, 10, labels=[0, 1000], arrows=[(200, None)], W=420),
              work=f'<p class="frame">Each interval is {BOX}</p>', a="100 each · the arrow is at 200"),
-        dict(wide=True, prompt="What is the midpoint of 800 and 900?", svg=nline(800, 900, 2, labels=[800, 900], arrows=[(850, None)], W=360),
+        dict(wide=True, prompt="Find the midpoint of 800 and 900.", svg=nline(800, 900, 2, labels=[800, 900], arrows=[(850, None)], W=360),
              work="", a="850 (100 ÷ 2 = 50)"),
     ],
 )
@@ -101,8 +91,8 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the marks. 0 to 1,000 has 11 marks but 10 intervals. A midpoint is half of one interval.</div>
 <h4>Key model</h4><p>A big number line: find the whole, count the gaps, divide, then count on or halve.</p>
 <h4>Avoid</h4><p>Rounding and comparing numbers. They are later steps. Never read an arrow before finding the interval value.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 100s: 900, 800, 700, 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Count intervals, not marks: 0 to 100 with 5 gaps.</li></ul>
+    "Warm-up": "",  # set by upgrade() below
+    "Check": """<h4>Prerequisite check</h4><ul><li>100 less than 700: 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Each interval: 0 to 100 in 5 gaps is 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot divide the whole by the number of intervals, every later step stalls: the whole method is a division. Secure 1,000 ÷ 10 = 100 and a bar model 100 ÷ 5 = 20 first, then return to the number line. Run the TA pre-teach (0 to 100 line, count gaps, halve for midpoints).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the difference between the start and the end?”</li><li>“How many intervals? Count the gaps.”</li><li>“Whole ÷ intervals: what is each step worth?”</li><li>“Halfway between these two: what is the midpoint?”</li></ul>
@@ -112,17 +102,16 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A points to each gap and counts; partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>“Lines always go up in 10s, 20s or 100s”:</b> “Count the gaps and divide. Here it is 50s.”</li><li><b>Assuming each step is 100:</b> always do end − start, then ÷ intervals first.</li></ul>
 <h4>If stuck</h4><p>Start on a 0 to 100 line with 10 gaps (each is 10), then scale up to 1,000.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labelled 0 to 1,000 line on the board.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labeled 0 to 1,000 line on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the whole, count intervals, divide, count on. Leave the ★★★ estimating and the measuring scale until reading a marked line is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 1,000 line, 10 intervals: 100 each, the arrow is at 200. Shows: interval value and count on.</li><li>Midpoint of 800 and 900: 850. Shows: midpoint by halving an interval.</li></ul>
-<h4>Show call</h4><p>Show a 0 to 500 line marked in 50s. “Do you agree with Tiny that number lines always go up in 10s, 20s or 100s? How do you know?” (Count the gaps.)</p>""",
+<h4>Show call</h4><p>Show a 0 to 600 line with 4 intervals. “Do you agree with Tiny that number lines always go up in 10s, 20s or 100s? How do you know?” (No: count the gaps, 600 ÷ 4 = 150 each.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.”</p><h4>Support</h4><p>Keep a large 0 to 1,000 number line visible, and 100 flats to show each interval is 100.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 352 and 250 + 100.")
 L["learn_guide"] = _gd(point="Each interval is worth the whole divided by the number of intervals.", ell="Pre-teach 3 words only: interval, difference, midpoint. Point to the gap, the ends and the middle as you say each word.",
                        student="“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labelled line up all lesson.")
+                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labeled line up all lesson.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count back in 100s.", say="“900, 800, 700… what comes next?”",
         ell="Choral count back with a hand stepping down. Frame: “After 700 comes ___.”",
@@ -143,17 +132,17 @@ for p, g in zip(L["ido"], [
         ell="Point to each gap as the class counts aloud.",
         tier2="Lay 10 hundred flats along a floor line, one per gap.",
         watch="Counting 11 marks and dividing by 11. Response: “Point to the gaps. How many hops from 0 to 1,000?”"),
-    _gd(point="Read an arrow: find the step, then count on.", say="“Each interval is 100. Jump: 100, 200.”",
+    _gd(point="Read an arrow: find the step, then count on.", say="“Each interval is 100. Jump: 100, 200, 300.”",
         ell="Frame: “Each interval is ___. The arrow points to ___.” Partners say it after you.",
         tier2="Draw the jumps as arcs; count each arc.",
         watch="Reading the arrow before finding the interval value. Response: “Step first. What is one gap worth?”"),
     _gd(point="Use the midpoint you know (500) to label the marks, then find each arrow's midpoint.",
         steps="1. 500 is halfway. 2. Label the marks: 100, 200 … 900. 3. Find the two marks around the arrow. 4. The arrow is halfway between them.",
-        say="“Halfway between 0 and 1,000 is 500. Count on in 100s. The arrow is between 200 and 300. Halfway is 250.”",
+        say="“Halfway between 0 and 1,000 is 500. Count on in 100s. The arrow is between 300 and 400. Halfway is 350.”",
         student="“It is between ___ and ___, so it is ___.”",
         ell="Teach “halfway” with a hand chop in the middle of a gap.",
-        tier2="Write the 100s under the marks first. Fold a strip from 200 to 300 to find the middle.",
-        watch="Writing the next mark (300 or 900). “Is it on a mark or between two marks?”"),
+        tier2="Write the 100s under the marks first. Fold a strip from 300 to 400 to find the middle.",
+        watch="Writing the next mark (400 or 600). Response: “Is it on a mark or between two marks?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Same routine on a zoomed line: 300 to 400 in 10 gaps is 10 each.", say="“What is the difference? How many intervals?”",
@@ -168,10 +157,10 @@ for p, g in zip(L["wedo"], [
         ell="Teach “draw an arrow” with a pointing gesture. Frame: “250 is halfway between ___ and ___.”",
         tier2="Label every hundred lightly first, then place the arrows.",
         watch="Putting 250 on the 2nd or 3rd mark. Response: “Is 250 a hundred? Then it is between two marks.”"),
-    _gd(point="The midpoint of 800 and 900: half the difference.", say="“Difference 100. Half is 50. 800 + 50.”",
+    _gd(point="The midpoint of 500 and 600: half the difference.", say="“Difference 100. Half is 50. 500 + 50.”",
         ell="Frame: “Half of 100 is ___. The midpoint is ___.”",
         tier2="Use 10 tens rods for the 100; split them into two equal piles.",
-        watch="Writing 50 (forgetting to add on from 800). Response: “Start at 800. Go halfway.”",
+        watch="Writing 50 (forgetting to add on from 500). Response: “Start at 500. Go halfway.”",
         stuck="Use a 0 to 100 line first: the midpoint is 50."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -197,27 +186,27 @@ for p, g in zip(L["youdo"], [
         steps="1. Read the clue: each interval is 250. 2. Start at 0. 3. Jump one interval: 0 + 250. 4. B = 250.",
         tell="“The step is given to you. Do not use 100.”",
         ell="Frame: “Each interval is 250, so B is ___.”",
-        tier2="“500 is labelled. Halfway to 500 is…?”",
+        tier2="“500 is labeled. Halfway to 500 is…?”",
         watch="Answering 100 (assuming steps of 100). Response: “Read the clue again. What is each interval?”"),
-    _gd(point="★★ Tiny's mistake: each interval is 50, not 100.", student="“Tiny is wrong. 500 ÷ 10 = 50.”",
-        steps="1. Difference: 500. 2. Count the gaps: 10. 3. 500 ÷ 10 = 50. 4. Compare with Tiny: 100 is wrong.",
+    _gd(point="★★ Tiny's mistake: each interval is 20, not 10.", student="“Tiny is wrong. 200 ÷ 10 = 20.”",
+        steps="1. Difference: 200. 2. Count the gaps: 10. 3. 200 ÷ 10 = 20. 4. Compare with Tiny: 10 is wrong.",
         tell="“Do not trust Tiny. Count the gaps yourself and divide.”",
-        ell="Frame: “Tiny is not correct because 500 ÷ 10 = ___.”",
-        tier2="Count in 100s along the line: do you reach 500 at the end, or 1,000?",
-        watch="Agreeing with Tiny. Response: “Count on in 100s. Where do you end?”",
+        ell="Frame: “Tiny is not correct because 200 ÷ 10 = ___.”",
+        tier2="Count in 10s along the line: do you reach 200 at the end, or 100?",
+        watch="Agreeing with Tiny. Response: “Count on in 10s. Where do you end?”",
         reveals="Interval value is computed, not assumed."),
     _gd(point="★★ 400 to 500 in 10 gaps: 10 each.",
         steps="1. Difference: 500 − 400 = 100. 2. 10 gaps. 3. 100 ÷ 10 = 10. 4. Count on in 10s from 400 to each arrow.",
         tell="“The line is only 100 long. The steps will be small.”",
         ell="Choral count in 10s from 400. Frame: “The arrows point to ___, ___ and ___.”",
         tier2="Give 10 tens rods to lay across the 10 gaps.",
-        watch="Writing 600, 900 (steps of 100).", reveals="Whether the student finds the interval value before reading."),
+        watch="Writing 600, 900 and 1,200 (steps of 100). Response: “Find the difference first: 100 ÷ 10 = 10 each.”", reveals="Whether the student finds the interval value before reading."),
     _gd(point="★★★ Estimate with only a midpoint mark.",
         steps="1. Find the midpoint: 500. 2. Is the arrow nearer 0 or 500? 3. Halfway to 500 is 250. 4. Write “about ___”.",
         tell="“There are no small marks. Use the middle to help you guess close.”",
         ell="Pre-teach “estimate” = a close guess. Frame: “It is about ___.”",
         tier2="Fold a strip of the line in half and in half again to make quarter marks.",
-        watch="Exact-answer anxiety: any answer close to 250 and 900 is good.", reveals="Uses the midpoint 500 to estimate. Skip if overloaded."),
+        watch="Guessing far off (e.g. 100 for the first arrow). Response: “Is it nearer 0 or 500? Halfway to 500 is 250.” Any answer close to 250 and 900 is good.", reveals="Uses the midpoint 500 to estimate. Skip if overloaded."),
     _gd(point="★★★ A measuring scale is a number line: each interval is 100 g.",
         steps="1. Difference: 1,000 g. 2. 10 gaps. 3. 1,000 ÷ 10 = 100 g. 4. Count 100, 200, 300 and draw the arrow.",
         tell="“The g means grams. It is still a number line, so use the same steps.”",
@@ -238,3 +227,74 @@ for p, g in zip(L["exit"], [
         watch="Writing 900 or 50. Note who adds a whole interval or forgets to start at 800.",
         reveals="Midpoint by halving an interval. Students who write 900 added a whole interval."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design (year batch yb04): spaced 4-box warm-up, student line, intro, steps and tools on every note ----------
+from lessons import money_svg  # noqa: E402
+NL = lambda lo, hi, step, **k: dict({"k": "numberline", "from": lo, "to": hi, "step": step}, **k)
+upgrade(L, warm4=[
+    W(big("7 × 4 ="), "28", "7 × 4 = ___", "Multiply", "fluency", calc=True),
+    W(f'Add the fractions.{big(f"3/9 + 4/9 = {BOX}")}', "7/9", "3/9 + 4/9 = ___", "Fractions", "last week"),
+    W(f'Write the total.{vis(money_svg([5], [50], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 5.50", "A QR 5 note and a 0.50 coin. Total = QR ___",
+      "Money", "last month"),
+    W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it? (3:40)", "Time", "last term"),
+], student_intro="In this lesson we will find what each interval on a number line is worth. Then we read and place numbers to 1,000.",
+   warm_tier2="Read the boxes aloud. Have a multiplication chart, fraction strips, play QR notes and coins, and a clock.",
+   learn=dict(intro="In this lesson we will read number lines to 1,000."),
+   extra={
+    "prereq": [
+        dict(intro="In this problem we find 100 less than 700.", steps=["Find 700 on the number line.", "Jump back 100.", "Write 600."],
+             point="Count back in 100s: 100 less changes only the hundreds digit.", say="“700. 100 less is…?”",
+             ell="Frame: “100 less than 700 is ___.”", tier2="Count back on fingers, one finger for each hundred.",
+             watch="Writing 690 (10 less). Response: “We take away a whole hundred.”",
+             tools=[NL(0, 1000, 100, labels="all", marks=[700, 600])]),
+        dict(intro="In this problem we divide 1,000 by 10.", steps=["10 groups of 100 make 1,000.", "So each group is 100.", "Write 100."],
+             tools=[{"k": "equalgroups", "groups": 10, "each": 100, "total": 1000}, {"k": "pvchart", "digits": 1000}]),
+        dict(intro="In this problem we find each interval from 0 to 100.", steps=["The difference is 100.", "There are 5 intervals.", "100 ÷ 5 = 20."],
+             point="Each interval is the whole shared equally: 100 ÷ 5 = 20. This is the routine for the whole lesson.",
+             say="“5 equal gaps make 100. What is one gap worth?”", ell="Teach: “interval = gap”. Frame: “Each interval is ___.”",
+             tier2="Draw a 0 to 100 line with 5 gaps. Count on in 20s.",
+             watch="Writing 5 (the number of gaps). Response: “5 gaps. What is ONE gap worth?”",
+             tools=[NL(0, 100, 20, labels="ends")]),
+    ],
+    "ido": [
+        dict(intro="In this problem we find what each interval is worth from 0 to 1,000.",
+             steps=["Find the difference: 1,000 − 0 = 1,000.", "Count the intervals: 10.", "Divide: 1,000 ÷ 10 = 100.", "Count on in 100s. Write each number."],
+             tools=[NL(0, 1000, 100, labels=[0, 1000], marks=[{"at": 100 * i, "show": "?"} for i in range(1, 10)], answers=[str(100 * i) for i in range(1, 10)])]),
+        dict(intro="In this problem we read two arrows on a 0 to 1,000 line.",
+             steps=["Find each interval: 100.", "Count on from 0: 100, 200, 300.", "Start at 500 for the other arrow: 600, 700."],
+             tools=[NL(0, 1000, 100, labels=[0, 500, 1000], marks=[{"at": 300, "show": "?"}, {"at": 700, "show": "?"}], answers=["300", "700"])]),
+        dict(intro="In this problem we find two midpoints.",
+             tools=[NL(0, 1000, 100, labels=[0, 500, 1000], marks=[{"at": 350, "show": "?"}, {"at": 550, "show": "?"}], answers=["350", "550"])]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we fill a line from 300 to 400.",
+             steps=["Difference: 400 − 300 = 100.", "Count the intervals: 10.", "100 ÷ 10 = 10 each.", "Count on in 10s: 310 … 390."],
+             tools=[NL(300, 400, 10, labels=[300, 400])]),
+        dict(intro="In this problem we read 3 arrows on a 0 to 500 line.",
+             steps=["Difference: 500.", "10 intervals: 500 ÷ 10 = 50.", "Count on in 50s to each arrow: 150, 350, 450."],
+             tools=[NL(0, 500, 50, labels=[0, 500], marks=[{"at": 150, "show": "?"}, {"at": 350, "show": "?"}, {"at": 450, "show": "?"}], answers=["150", "350", "450"])]),
+        dict(intro="In this problem we draw arrows to 250 and 650.",
+             steps=["Each interval is 100.", "Find 200 and 300.", "250 is halfway: draw the arrow.", "Do the same for 650."],
+             tools=[NL(0, 1000, 100, labels=[0, 500, 1000], marks=[250, 650])]),
+        dict(intro="In this problem we find the midpoint of 500 and 600.",
+             steps=["Difference: 600 − 500 = 100.", "Half of 100 is 50.", "500 + 50 = 550."],
+             tools=[NL(500, 600, 50, labels=[500, 600], marks=[{"at": 550, "show": "?"}], answers=["550"])]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we fill in the missing hundreds.", tools=[NL(0, 500, 100, labels=[0, 100, 400, 500])]),
+        dict(intro="In this problem we read 2 arrows on a 0 to 500 line.", tools=[NL(0, 500, 100, labels="ends", marks=[200, 400])]),
+        dict(intro="In this problem we read 2 arrows on a 500 to 1,000 line.", tools=[NL(500, 1000, 100, labels="ends", marks=[600, 900])]),
+        dict(intro="In this problem we find B. Each interval is 250.", tools=[NL(0, 1000, 250, labels=[0, 500, 1000], marks=[{"at": 250, "show": "?"}], answers=["250"])]),
+        dict(intro="In this problem we check Tiny. Tiny says each interval is 10.", tools=[NL(0, 200, 20, labels="ends")]),
+        dict(intro="In this problem we read 3 arrows on a 400 to 500 line.", tools=[NL(400, 500, 10, labels="ends", marks=[420, 450, 480])]),
+        dict(intro="In this problem we estimate 2 arrows on a line with only a midpoint mark.", tools=[NL(0, 1000, 500, labels="all", marks=[250, 900])]),
+        dict(intro="In this problem we draw an arrow to 300 g on a scale.", tools=[NL(0, 1000, 100, labels="ends", marks=[300])]),
+    ],
+    "exit": [
+        dict(intro="In this problem we find each interval and read the arrow.", steps=["1,000 ÷ 10 = 100 each.", "Count on 2 intervals: 200."],
+             tools=[NL(0, 1000, 100, labels="ends", marks=[200])]),
+        dict(intro="In this problem we find the midpoint of 800 and 900.", steps=["Difference: 100.", "Half of 100 is 50.", "800 + 50 = 850."],
+             tools=[NL(800, 900, 50, labels="ends", marks=[850])]),
+    ],
+})

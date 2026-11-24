@@ -52,10 +52,11 @@
   <button id="clear" title="Clear ink on this slide or page">🗑</button>
   <span class="sep"></span>
   <span id="lessonTools" hidden></span>
-  <button id="moreBtn" class="toolsbtn" title="Maths tools for this lesson and the tool library">🧰 Tools ▾</button>
+  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">🧰 Tools ▾</button>
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
+  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕<span class="xl"> Extra</span></button>
   <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
   <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
 </div>`);
@@ -75,7 +76,9 @@
 
   function fit() {
     const gOpen = document.body.classList.contains('guideopen');
-    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0), h = window.innerHeight - 64;
+    // the tool column (dock.js, "Side by side") also takes its width off the slide area
+    const dockW = window.AwsajDock && window.AwsajDock.reserve ? window.AwsajDock.reserve() : 0;
+    const w = window.innerWidth - (gOpen ? Math.min(330, window.innerWidth * 0.28) + 10 : 0) - dockW, h = window.innerHeight - 64 - ((window.AwsajNav && window.AwsajNav.top) || 0);   // nav.js top bar
     scale = Math.min(w / 1600, h / 900) * 0.995;
     stage.style.transform = `scale(${scale})`;
   }
@@ -263,26 +266,96 @@
     (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
     store('pieces', pieces); renderPieces(); setTool('point');
   }
+  const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+  const PIECE_CLASS = { rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf', flat: 'flat',
+    p100: 'pvc h', p10: 'pvc t', p1: 'pvc o', pvchart: 'pvchart', gridp: 'gridp' };
+  const PIECE_TIPS = {
+    tenframe: 'Tap a box to put a counter in it (tap again to change its color, then to take it out). Drag to move. Drag the corner to resize. Double-click to remove.',
+    pvx: 'Tap a column to add a counter. Tap a counter to take it away. Drag to move. Drag the corner to resize. Double-click to remove.',
+    gridp: 'Tap a square to shade it. Write on it with the pen. Drag to move. Drag the corner to resize. Double-click to remove.' };
+  // place value: column heading -> power of ten and name (Th H T O for whole numbers, O t h for decimals)
+  const PV = { M: [6, 'Millions'], HTh: [5, 'Hundred thousands'], TTh: [4, 'Ten thousands'], Th: [3, 'Thousands'], H: [2, 'Hundreds'],
+    T: [1, 'Tens'], O: [0, 'Ones'], t: [-1, 'Tenths'], h: [-2, 'Hundredths'], th: [-3, 'Thousandths'] };
+  const PVN = {}; Object.keys(PV).forEach(k => { PVN[PV[k][1].toLowerCase()] = PV[k]; });
+  const E2C = { 6: 'M', 5: 'HTh', 4: 'TTh', 3: 'Th', 2: 'H', 1: 'T', 0: 'O', '-1': 't', '-2': 'h', '-3': 'th' };
+  const PVC = { 6: '#5b2a86', 5: '#a0438f', 4: '#1e8c80', 3: '#1f5fa8', 2: '#3f9b3a', 1: '#f2b705', 0: '#e04a3a', '-1': '#7b4fb0', '-2': '#1e8c80', '-3': '#8a5a2b' };
+  const PVL = { 6: '#e2d5f0', 5: '#f0d8ec', 4: '#cfece8', 3: '#d6e4f7', 2: '#d6ecd0', 1: '#fdeebd', 0: '#f8cfca', '-1': '#e7dcf5', '-2': '#cfece8', '-3': '#eadbc8' };
+  const pvPlace = h => { const p = PV[h] || PVN[String(h).toLowerCase()]; return p ? { e: p[0], name: p[1] } : null; };
+  const pvValue = e => e >= 0 ? String(Math.pow(10, e)) : '0.' + '0'.repeat(-e - 1) + '1';
+  const pvW = n => n <= 3 ? 260 : n === 4 ? 230 : n === 5 ? 200 : n === 6 ? 175 : 150;
+  // build a piece's element (its look and content); the slide adds dragging, a panel adds nothing more
+  function buildPiece(pc) {
+    const d = document.createElement('div');
+    let cls = PIECE_CLASS[pc.k] || '';
+    if (pc.k === 'tenframe') {
+      const f = pc.f || [];
+      const cells = (o, m) => { let h = ''; for (let i = o; i < o + m; i++) h += `<div data-i="${i}">${f[i] ? `<i class="${f[i] === 2 ? 'y' : 'r'}"></i>` : ''}</div>`; return h; };
+      if (f.length > 10) { cls = 'tf2'; d.innerHTML = `<div class="tf">${cells(0, 10)}</div><div class="tf">${cells(10, 10)}</div>`; }
+      else d.innerHTML = cells(0, f.length === 5 ? 5 : 10);   // a five frame (PK) is one row of 5
+    }
+    if (pc.k === 'p100' || pc.k === 'p10' || pc.k === 'p1') d.textContent = pc.k.slice(1);
+    if (pc.k === 'pvchart' && !pc.cols) d.innerHTML = '<div>Hundreds</div><div>Tens</div><div>Ones</div><i></i><i></i><i></i>';
+    if (pc.k === 'pvchart' && pc.cols) {
+      cls = 'pvx';
+      const n = pc.cols.length, pl = pc.cols.map(pvPlace);
+      d.style.gridTemplateColumns = `repeat(${n}, ${pvW(n)}px)`;
+      let h = pc.cols.map((c, i) => { const p = pl[i];
+        return `<div class="pvh" style="background:${p ? PVL[p.e] : '#eee'}"><b>${esc(c)}</b>${p ? `<small>${p.name}</small>` : ''}</div>`; }).join('');
+      h += pc.cols.map((c, i) => {
+        const p = pl[i], k = (pc.n && pc.n[i]) || 0; let s = '';
+        if (p) { const t = pvValue(p.e); for (let j = 0; j < k; j++) s += `<i class="pvk${k > 12 ? ' sm' : ''} l${Math.min(5, t.length)}" style="background:${PVC[p.e]};color:${p.e === 1 ? '#111' : '#fff'}">${t}</i>`; }
+        return `<div class="pvb${p && p.e === -1 ? ' dp' : ''}" data-i="${i}">${s}</div>`;
+      }).join('');
+      d.innerHTML = h;
+    }
+    if (pc.k === 'gridp') {
+      const sq = pc.sq || 40, sh = new Set(pc.sh || []);
+      d.style.gridTemplateColumns = `repeat(${pc.c}, ${sq}px)`; d.style.gridAutoRows = sq + 'px';
+      let h = ''; for (let i = 0; i < pc.c * pc.r; i++) h += `<div class="gc${sh.has(i) ? ' on' : ''}" data-i="${i}"></div>`;
+      d.innerHTML = h;
+    }
+    d.className = 'piece ' + cls;
+    return d;
+  }
+  // a tap (no drag) on a piece: flip a counter, fill a ten-frame box, add or take a place-value counter, shade a grid square
+  function tapPiece(pc, t) {
+    if (pc.k === 'red' || pc.k === 'yellow') { pc.k = pc.k === 'red' ? 'yellow' : 'red'; return true; }
+    if (!t || !t.closest) return false;
+    if (pc.k === 'tenframe') {
+      const c = t.closest('[data-i]'); if (!c) return false;
+      const i = +c.dataset.i; if (!pc.f) pc.f = Array(10).fill(0);
+      pc.f[i] = ((pc.f[i] || 0) + 1) % 3; return true;
+    }
+    if (pc.k === 'pvchart' && pc.cols) {
+      const b = t.closest('.pvb'); if (!b) return false;
+      const i = +b.dataset.i; pc.n = pc.n || pc.cols.map(() => 0);
+      if (t.closest('.pvk')) { pc.n[i] = Math.max(0, (pc.n[i] || 0) - 1); return true; }
+      if (pvPlace(pc.cols[i]) && (pc.n[i] || 0) < 20) { pc.n[i] = (pc.n[i] || 0) + 1; return true; }
+      return false;
+    }
+    if (pc.k === 'gridp') {
+      const c = t.closest('.gc'); if (!c) return false;
+      const i = +c.dataset.i, sh = new Set(pc.sh || []);
+      if (sh.has(i)) sh.delete(i); else sh.add(i);
+      pc.sh = [...sh]; return true;
+    }
+    return false;
+  }
   function renderPieces() {
     manip.innerHTML = '';
     (pieces[cur] || []).forEach((pc, i) => {
-      const d = document.createElement('div');
-      d.className = 'piece ' + ({ rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf', flat: 'flat',
-        p100: 'pvc h', p10: 'pvc t', p1: 'pvc o', pvchart: 'pvchart' }[pc.k]);
-      if (pc.k === 'tenframe') d.innerHTML = '<div></div>'.repeat(10);
-      if (pc.k === 'p100' || pc.k === 'p10' || pc.k === 'p1') d.textContent = pc.k.slice(1);
-      if (pc.k === 'pvchart') d.innerHTML = '<div>Hundreds</div><div>Tens</div><div>Ones</div><i></i><i></i><i></i>';
+      const d = buildPiece(pc);
       d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
       d.style.transform = 'scale(' + (pc.s || 1) + ')';
-      d.title = 'Drag to move. Drag the corner to resize. Double-click to remove. Counters: click to flip colour.';
+      d.title = PIECE_TIPS[pc.k === 'pvchart' && pc.cols ? 'pvx' : pc.k] || 'Drag to move. Drag the corner to resize. Double-click to remove. Counters: click to flip color.';
       const rz = document.createElement('b'); rz.className = 'rz'; rz.title = 'Drag to make bigger or smaller'; d.appendChild(rz);
       let rs;
       rz.addEventListener('pointerdown', e => { e.stopPropagation(); rz.setPointerCapture(e.pointerId); const r = d.getBoundingClientRect(); rs = { x: e.clientX, w: r.width, s: pc.s || 1 }; });
       rz.addEventListener('pointermove', e => { if (!rs) return; e.stopPropagation();
         pc.s = Math.max(0.3, Math.min(5, rs.s * (rs.w + e.clientX - rs.x) / rs.w)); d.style.transform = 'scale(' + pc.s + ')'; });
       rz.addEventListener('pointerup', e => { e.stopPropagation(); rs = null; store('pieces', pieces); });
-      let sx, sy, ox, oy, moved;
-      d.addEventListener('pointerdown', e => { d.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = pc.x; oy = pc.y; moved = false; e.stopPropagation(); });
+      let sx, sy, ox, oy, moved, downT;
+      d.addEventListener('pointerdown', e => { downT = e.target; d.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = pc.x; oy = pc.y; moved = false; e.stopPropagation(); });
       d.addEventListener('pointermove', e => {
         if (sx === undefined) return;
         const dx = (e.clientX - sx) / scale, dy = (e.clientY - sy) / scale;
@@ -291,7 +364,7 @@
       });
       d.addEventListener('pointerup', () => {
         sx = undefined; store('pieces', pieces);
-        if (!moved && (pc.k === 'red' || pc.k === 'yellow')) { pc.k = pc.k === 'red' ? 'yellow' : 'red'; store('pieces', pieces); renderPieces(); }
+        if (!moved && tapPiece(pc, downT)) { store('pieces', pieces); renderPieces(); }
       });
       d.addEventListener('dblclick', () => { pieces[cur].splice(i, 1); store('pieces', pieces); renderPieces(); });
       manip.appendChild(d);
@@ -326,56 +399,333 @@
     h.addEventListener('pointerup', () => sx = undefined);
   }
   const PANEL_ZOOM = {};
-  const TOOLS = {
-    hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: pick a colour, then click or drag over squares', b => {
-      const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
-      let pick = COLS[0], down = false, mode = null;
-      let t = '<div class="hpal">' + COLS.map((c, k) => `<button class="sw${k ? '' : ' on'}" data-c="${c}" style="background:${c}"></button>`).join('') +
-        '<button class="sw er" data-c="" title="Eraser">⌫</button><button class="clr">Clear all</button></div><table class="hs">';
-      for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td>${r * 10 + c}</td>`; t += '</tr>'; }
-      b.innerHTML = t + '</table>';
-      b.querySelectorAll('.sw').forEach(sw => sw.onclick = () => { pick = sw.dataset.c; b.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === sw)); });
-      const paint = td => { td.style.background = mode; td.dataset.c = mode; };
-      b.querySelectorAll('td').forEach(td => {
-        td.addEventListener('pointerdown', e => { e.preventDefault(); down = true; mode = (td.dataset.c === pick && pick) ? '' : pick; paint(td); });
-        td.addEventListener('pointerenter', () => { if (down) paint(td); });
-      });
-      document.addEventListener('pointerup', () => down = false);
-      b.querySelector('.hs').addEventListener('pointerdown', e => { if (e.target.tagName === 'TD') e.target.releasePointerCapture && e.target.releasePointerCapture(e.pointerId); });
-      b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.style.background = ''; td.dataset.c = ''; });
-    }, 60, 60)],
-    multchart: ['✖️ Times chart', () => panel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
-      let t = '<table class="mc"><tr><td class="h">×</td>';
-      for (let c = 1; c <= 12; c++) t += `<td class="h" data-c="${c}">${c}</td>`;
-      t += '</tr>';
-      for (let r = 1; r <= 12; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let c = 1; c <= 12; c++) t += `<td data-rr="${r}" data-cc="${c}">${r * c}</td>`; t += '</tr>'; }
-      b.innerHTML = t + '</table>';
-      const cells = [...b.querySelectorAll('td[data-rr]')];
-      const clear = () => cells.forEach(x => x.className = '');
-      b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.cc === h.dataset.c) x.className = 'col'; }); });
-      b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.rr === h.dataset.r) x.className = 'row'; }); });
-      cells.forEach(x => x.onclick = () => { clear(); cells.forEach(y => { if (y.dataset.cc === x.dataset.cc && +y.dataset.rr <= +x.dataset.rr) y.className = 'col'; if (y.dataset.rr === x.dataset.rr && +y.dataset.cc <= +x.dataset.cc) y.className = 'row'; }); x.className = 'hit'; });
-    }, 60, 40)],
-    numberline: ['📏 Number line', () => panel('p-nl', 'Number line', b => {
-      b.innerHTML = '<div class="nlctl">From <input type="number" value="0" class="a"> to <input type="number" value="50" class="z"> step <input type="number" value="5" class="s"> <button class="go">Draw</button></div><div class="svg"></div>';
-      const draw = () => {
-        const a = +b.querySelector('.a').value, z = +b.querySelector('.z').value, s = Math.max(1, +b.querySelector('.s').value);
-        const n = Math.max(1, Math.round((z - a) / s)), W = 900, u = (W - 40) / n;
-        let g = `<svg width="${W}" height="80"><line x1="20" y1="30" x2="${W - 20}" y2="30" stroke="#222" stroke-width="3"/>`;
-        for (let i = 0; i <= n; i++) { const x = 20 + i * u; g += `<line x1="${x}" y1="18" x2="${x}" y2="42" stroke="#222" stroke-width="2"/><text x="${x}" y="68" font-size="18" text-anchor="middle" font-family="Andika">${a + i * s}</text>`; }
-        b.querySelector('.svg').innerHTML = g + '</svg>';
+  /* ---------- tools opened already set up with a problem's numbers ----------
+     The guide's tool buttons call TOOLS[k][1](cfg) with the problem's setup (cfg.k is the tool key). From the Tools menu a
+     tool gets no cfg (or a click event) and opens as before, with its own controls. */
+  const cfgOf = c => (c && typeof c === 'object' && typeof c.k === 'string') ? c : null;
+  function parseNum(v) {                      // 12, "12", "1,200", "3/4", "1 1/4", "−2"
+    if (typeof v === 'number') return v;
+    if (typeof v !== 'string') return NaN;
+    const s = v.trim().replace(/[−–]/g, '-').replace(/,/g, '');
+    let m = s.match(/^(-?)(\d+)\s+(\d+)\/(\d+)$/);
+    if (m) return (m[1] ? -1 : 1) * (+m[2] + m[3] / m[4]);
+    m = s.match(/^(-?\d*\.?\d+)\/(\d*\.?\d+)$/);
+    if (m) return m[1] / m[2];
+    return s === '' ? NaN : +s;
+  }
+  const num = (v, d) => { const x = parseNum(v); return Number.isFinite(x) ? x : d; };
+  const int = (v, d) => { const x = parseNum(v); return Number.isFinite(x) ? Math.round(x) : d; };
+  const nums = l => (Array.isArray(l) ? l : l == null ? [] : [l]).map(parseNum).filter(x => Number.isFinite(x));
+  const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
+  const mod = (x, m) => ((x % m) + m) % m;
+  const nice = x => { const p = Math.pow(10, Math.floor(Math.log10(x))), r = x / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * p; };
+  const dpl = x => { const s = String(+x); if (/e-/.test(s)) return 6; const i = s.indexOf('.'); return i < 0 ? 0 : s.length - i - 1; };
+  // a set-up tool replaces its open panel (keeping where the teacher put it), so the teacher can step through problems
+  function openPanel(id, title, bodyFn, x, y, cfg) {
+    const old = $(id);
+    if (old && cfg) {
+      const l = old.style.left, t = old.style.top; old.remove();
+      panel(id, title, bodyFn, x, y);
+      const p = $(id); if (p) { p.style.left = l; p.style.top = t; }
+      return;
+    }
+    panel(id, title, bodyFn, x, y);
+  }
+  const placeAt = (w, h) => ({ x: Math.max(20, 1600 - w - 60), y: Math.max(110, 900 - h - 50) });
+  // set-up pieces: on the slides they sit under the pen (and replace this tool's last set-up pieces on the slide);
+  // in the student sheet view they open in a panel, so the sheet stays in view
+  function showPieces(k, list, title, per) {
+    list.forEach(pc => { pc.src = k; });
+    if (mode === 'sheet') return piecePanel(k, title, list, per);
+    const rest = (pieces[cur] || []).filter(pc => pc.src !== k);
+    pieces[cur] = k === 'pvchart' ? list.concat(rest) : rest.concat(list);
+    store('pieces', pieces); renderPieces(); setTool('point');
+  }
+  function piecePanel(k, title, list, per) {
+    const id = 'p-pc-' + k;
+    if (!PANEL_ZOOM[id]) PANEL_ZOOM[id] = clamp(scale || 1, 0.5, 1);
+    openPanel(id, title, b => {
+      const box = document.createElement('div'); box.className = 'pcpanel' + (per ? ' ctrs' : '');
+      if (per) box.style.gridTemplateColumns = `repeat(${per}, 56px)`;
+      const draw = () => { box.innerHTML = ''; list.forEach((pc, i) => { const d = buildPiece(pc); d.dataset.pi = i; box.appendChild(d); }); };
+      box.addEventListener('click', e => { const d = e.target.closest && e.target.closest('[data-pi]'); if (d && tapPiece(list[+d.dataset.pi], e.target)) draw(); });
+      draw(); b.appendChild(box);
+    }, 160, 90, true);
+  }
+  function pvDigits(d) {
+    if (d == null || d === '?') return null;
+    const m = String(d).replace(/[,\s]/g, '').replace(/^[−-]/, '').match(/^(\d*)(?:\.(\d*))?$/);
+    return m && (m[1] || m[2]) ? { ip: m[1] || '0', fp: m[2] || '' } : null;
+  }
+  function pvCols(c) {
+    if (Array.isArray(c.cols) && c.cols.length) return c.cols.slice(0, 10).map(String);
+    const g = pvDigits(c.digits), hi = clamp(g ? g.ip.replace(/^0+/, '').length - 1 : 2, 2, 6), lo = g ? -Math.min(3, g.fp.length) : 0;
+    const out = []; for (let e = hi; e >= lo; e--) out.push(E2C[e]); return out;
+  }
+  function pvCounts(cols, d) {
+    const g = pvDigits(d);
+    return cols.map(h => { const p = pvPlace(h); if (!g || !p) return 0; return p.e >= 0 ? +(g.ip[g.ip.length - 1 - p.e] || 0) : +(g.fp[-p.e - 1] || 0); });
+  }
+
+  /* number line: cfg from, to, step, labels ("all" | "ends" | "none" | [values]), marks ([values] or {at, show:"?", label, answer}),
+     jumps ([[from, to, "label", answer?]], shown one at a time), open (no ticks), den (fraction ticks), decimals (places) */
+  function numberLine(raw) {
+    const c = cfgOf(raw), C = c || {}, W = 1000;
+    const D0 = int(C.den, 0), frac = D0 >= 2, open = !!C.open;
+    const jumps = (Array.isArray(C.jumps) ? C.jumps : []).filter(j => Array.isArray(j))
+      .map(j => ({ a: parseNum(j[0]), b: parseNum(j[1]), t: j[2] == null ? '' : String(j[2]), ans: j[3] }))
+      .filter(j => Number.isFinite(j.a) && Number.isFinite(j.b));
+    const marks = (Array.isArray(C.marks) ? C.marks : C.marks == null ? [] : [C.marks])
+      .map(m => m && typeof m === 'object' ? { v: parseNum(m.at), q: m.show === '?', t: m.label, ans: m.answer } : { v: parseNum(m) })
+      .filter(m => Number.isFinite(m.v));
+    const setVals = Array.isArray(C.labels) ? nums(C.labels) : null;
+    const vs = jumps.reduce((l, j) => l.concat([j.a, j.b]), []).concat(marks.map(m => m.v), setVals || []);
+    let a0 = c ? num(C.from, NaN) : 0, z0 = c ? num(C.to, NaN) : 50;
+    if (!Number.isFinite(a0)) a0 = vs.length ? Math.min(...vs) : 0;
+    if (!Number.isFinite(z0)) z0 = vs.length ? Math.max(...vs) : a0 + 10;
+    if (z0 === a0) z0 = a0 + 10;
+    const s0 = c ? num(C.step, 1) : 5;
+    const fixed = C.decimals != null && Number.isFinite(parseNum(C.decimals)) ? clamp(int(C.decimals, 0), 0, 6) : null;
+    const modes = setVals ? ['set', 'all', 'ends', 'none'] : ['all', 'ends', 'none'];
+    let lmode = setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all';
+    let shown = 0; const rev = new Set(), flip = new Set();
+    openPanel('p-nl', 'Number line', b => {
+      const anyQ = marks.some(m => m.q) || jumps.some(j => j.t === '?');
+      b.innerHTML = '<div class="nlctl">From <input type="number" step="any" class="a"> to <input type="number" step="any" class="z"> ' +
+        (frac ? '<span>each whole in <input type="number" min="2" max="60" class="d"> parts</span>'
+              : `<span${open ? ' hidden' : ''}>step <input type="number" step="any" class="s"></span>`) +
+        ' <button class="go">Draw</button> <button class="lb"></button>' +
+        (jumps.length ? ' <button class="nj"></button> <button class="aj" title="Show every jump at once">Show all</button> <button class="hj" title="Hide the jumps and start again">Hide all</button>' : '') +
+        '</div><div class="svg nlsvg"></div><div class="nlhint">Tap a number to show or hide it.' + (anyQ ? ' Tap ? to see the answer.' : '') +
+        (jumps.length ? ' The jumps are hidden: tap Next jump (or above the line) to show them one by one, or Show all.' : '') + '</div>';
+      const q = s => b.querySelector(s), inA = q('.a'), inZ = q('.z'), inS = q('.s'), inD = q('.d'), box = q('.svg');
+      inA.value = a0; inZ.value = z0; if (inS) inS.value = s0; if (inD) inD.value = D0;
+      const render = () => {
+        let a = parseNum(inA.value), z = parseNum(inZ.value);
+        if (!Number.isFinite(a)) a = 0; if (!Number.isFinite(z)) z = a + 10;
+        if (z < a) { const t = a; a = z; z = t; } if (z === a) z = a + 1;
+        let D = 0, s;
+        if (frac) { D = clamp(int(inD.value, D0), 2, 60); s = 1 / D; }
+        else { s = parseNum(inS ? inS.value : 1); if (!(s > 0)) s = 1; if ((z - a) / s > 400) { s = nice((z - a) / 100); if (inS) inS.value = s; } }
+        const n = clamp(Math.round((z - a) / s), 1, 400);
+        const N0 = frac ? Math.round(a * D) : 0, aligned = !frac && Math.abs(a / s - Math.round(a / s)) < 1e-6;
+        const gIdx = i => frac ? N0 + i : aligned ? Math.round(a / s) + i : i;
+        const val = i => frac ? (N0 + i) / D : a + i * s;
+        const places = fixed != null ? fixed : Math.min(6, Math.max(dpl(s), dpl(a)));
+        const fmt = v => { if (Math.abs(v) < 1e-9) v = 0; return v.toLocaleString('en-US', { minimumFractionDigits: fixed != null ? places : 0, maximumFractionDigits: places }).replace('-', '−'); };
+        const fs = open ? 30 : n <= 10 ? 34 : n <= 16 ? 30 : n <= 24 ? 26 : n <= 40 ? 22 : 20;
+        const f2 = Math.round(fs * 0.78), LH = frac ? 2 * f2 + 14 : fs + 10;
+        const fracTxt = v => { const N = Math.round(Math.abs(v) * D), w = Math.floor(N / D), r = N % D; return w ? (r ? `${w} ${r}/${D}` : String(w)) : `${r}/${D}`; };
+        // a label: its width (to thin crowded labels) and its drawing; fractions are stacked, wholes are bigger
+        const lab = v => {
+          if (!frac) { const t = fmt(v); return { w: t.length * fs * 0.58, svg: (x, y, col = '#111') => `<text x="${x}" y="${y + fs * 0.9}" font-size="${fs}" text-anchor="middle" fill="${col}">${t}</text>` }; }
+          const N = Math.round(v * D), sg = N < 0 ? '−' : '', A = Math.abs(N), w = Math.floor(A / D), r = A % D;
+          if (!r) { const t = sg + w, F = Math.round(fs * 1.15); return { w: t.length * F * 0.6, svg: (x, y, col = '#111') => `<text x="${x}" y="${y + LH / 2 + F * 0.35}" font-size="${F}" font-weight="700" text-anchor="middle" fill="${col}">${t}</text>` }; }
+          const wt = w ? sg + w : sg, ww = wt ? wt.length * fs * 0.6 + 5 : 0, fw = Math.max(String(r).length, String(D).length) * f2 * 0.62 + 10;
+          return { w: ww + fw, svg: (x, y, col = '#111') => { const x0 = x - (ww + fw) / 2, fx = x0 + ww + fw / 2;
+            return (wt ? `<text x="${x0}" y="${y + LH / 2 + fs * 0.35}" font-size="${fs}" font-weight="700" fill="${col}">${wt}</text>` : '') +
+              `<text x="${fx}" y="${y + f2 * 0.95}" font-size="${f2}" text-anchor="middle" fill="${col}">${r}</text>` +
+              `<line x1="${fx - fw / 2 + 3}" y1="${y + f2 + 4}" x2="${fx + fw / 2 - 3}" y2="${y + f2 + 4}" stroke="${col}" stroke-width="2.5"/>` +
+              `<text x="${fx}" y="${y + 2 * f2 + 7}" font-size="${f2}" text-anchor="middle" fill="${col}">${D}</text>`; } };
+        };
+        const key = v => String(Math.round(v * 1e6));
+        const inR = v => v >= a - 1e-9 && v <= z + 1e-9;
+        // the points: every tick, or (open number line) only the jumps' ends, the marks and the labels asked for
+        let pts;
+        if (open) {
+          const m = new Map(), add = v => { if (inR(v)) m.set(key(v), v); };
+          jumps.forEach(j => { add(j.a); add(j.b); }); marks.forEach(k => add(k.v)); (setVals || []).forEach(add);
+          if (lmode === 'ends') { add(a); add(z); }
+          pts = [...m.values()].sort((p, r) => p - r).map((v, i) => ({ i, v }));
+        } else { pts = []; for (let i = 0; i <= n; i++) pts.push({ i, v: val(i) }); }
+        pts.forEach(p => { p.L = lab(p.v); p.key = key(p.v); });
+        const lw = Math.max(20, ...pts.map(p => p.L.w));
+        const PX = clamp(lw / 2 + 14, 40, 100), X = v => PX + (v - a) / (z - a) * (W - 2 * PX), u = (W - 2 * PX) / n;
+        pts.forEach(p => { p.x = X(p.v); });
+        // crowded ticks: label every k-th tick, on round numbers (or on wholes for fractions), and the ends when there is room
+        let thin = () => true;
+        if (!open) {
+          const cand = frac ? [...Array(D).keys()].map(x => x + 1).filter(x => D % x === 0).concat([2, 5, 10, 20, 50].map(x => x * D))
+                            : [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
+          const k = cand.find(x => x * u >= lw + 12) || cand[cand.length - 1];
+          const on = p => mod(gIdx(p.i), k) === 0, gap = Math.ceil((lw + 12) / u);
+          let firstOn = -1, lastOn = -1; pts.forEach(p => { if (on(p)) { if (firstOn < 0) firstOn = p.i; lastOn = p.i; } });
+          thin = p => on(p) || (p.i === 0 && (firstOn < 0 || firstOn >= gap)) || (p.i === n && (lastOn < 0 || n - lastOn >= gap));
+        }
+        const qAt = new Set(marks.filter(m => m.q).map(m => key(m.v)));
+        const markKeys = new Set(marks.filter(m => !m.q).map(m => key(m.v)));
+        const firstA = jumps.length ? key(jumps[0].a) : null, ends = new Set();
+        jumps.slice(0, shown).forEach(j => { ends.add(key(j.a)); ends.add(key(j.b)); });
+        const base = p => lmode === 'none' ? false
+          : lmode === 'ends' ? (Math.abs(p.v - a) < 1e-9 || Math.abs(p.v - z) < 1e-9)
+          : lmode === 'set' ? setVals.some(x => Math.abs(x - p.v) < 1e-6)
+          : open ? (!jumps.length || p.key === firstA || ends.has(p.key) || markKeys.has(p.key)) : thin(p);
+        const vis = p => !qAt.has(p.key) && (base(p) !== flip.has(p.key));
+        // layout: jumps above the line, labels below
+        const arcs = jumps.map((j, idx) => ({ j, idx, xa: X(j.a), xb: X(j.b) })).filter(r => inR(r.j.a) && inR(r.j.b));
+        arcs.forEach(r => { r.h = clamp(Math.abs(r.xb - r.xa) * 0.5, 36, 130); });
+        const jfs = 30, top = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 26 : marks.some(m => m.t != null && m.t !== '') ? 44 : 14;
+        const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 22;
+        const qBox = (k, cx, y, w, h, L, ans) => {
+          const r = rev.has(k);
+          let s = `<g data-q="${k}" style="cursor:pointer"><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="8" fill="${r ? '#e6f4ea' : '#fff7d6'}" stroke="${r ? '#1E7B34' : '#C0392B'}" stroke-width="3"${r ? '' : ' stroke-dasharray="8 5"'}/>`;
+          if (!r) s += `<text x="${cx}" y="${y + h / 2 + 12}" font-size="34" font-weight="700" text-anchor="middle" fill="#C0392B">?</text>`;
+          else if (ans != null) s += `<text x="${cx}" y="${y + h / 2 + 11}" font-size="30" font-weight="700" text-anchor="middle" fill="#1E7B34">${esc(ans)}</text>`;
+          else s += L.svg(cx, y + 4, '#1E7B34');
+          return s + '</g>';
+        };
+        let g = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Andika, sans-serif">`;
+        if (jumps.length) g += `<rect data-nj="1" x="0" y="0" width="${W}" height="${lineY - 24}" fill="none" pointer-events="all"/>`;
+        g += `<line x1="${X(a) - 14}" y1="${lineY}" x2="${X(z) + 14}" y2="${lineY}" stroke="#222" stroke-width="4" stroke-linecap="round"/>`;
+        const hw = open ? 40 : Math.max(24, u);
+        pts.forEach(p => {
+          const gi = gIdx(p.i);
+          const t = open ? 14 : frac ? (mod(gi, D) === 0 ? 22 : D % 2 === 0 && mod(gi, D / 2) === 0 ? 16 : 12)
+            : n <= 10 ? 16 : mod(gi, 10) === 0 ? 22 : mod(gi, 5) === 0 ? 16 : 12;
+          g += `<line x1="${p.x}" y1="${lineY - t}" x2="${p.x}" y2="${lineY + t}" stroke="#222" stroke-width="${t >= 22 ? 4 : 3}"/>`;
+          g += `<rect data-t="${p.key}" x="${p.x - hw / 2}" y="${lineY - 24}" width="${hw}" height="${H - lineY + 24}" fill="none" pointer-events="all"/>`;
+          if (vis(p)) g += `<g pointer-events="none">${p.L.svg(p.x, y0)}</g>`;
+        });
+        marks.forEach((m, mi) => {
+          if (!inR(m.v)) return; const x = X(m.v);
+          g += `<circle cx="${x}" cy="${lineY}" r="10" fill="#C0392B" pointer-events="none"/>`;
+          if (m.t != null && m.t !== '') g += `<text x="${x}" y="${lineY - 20}" font-size="26" font-weight="700" text-anchor="middle" fill="#C0392B" pointer-events="none">${esc(m.t)}</text>`;
+          if (m.q) { const L = lab(m.v); g += qBox('m' + mi, x, y0 - 6, Math.max(64, (m.ans != null ? String(m.ans).length * 18 : L.w) + 24), LH + 10, L, m.ans); }
+        });
+        arcs.forEach(r => {
+          if (r.idx >= shown) return;
+          const y1 = lineY - 4, xm = (r.xa + r.xb) / 2, cy = y1 - 2 * r.h;
+          g += `<path d="M${r.xa} ${y1} Q${xm} ${cy} ${r.xb} ${y1}" fill="none" stroke="#1F5FA8" stroke-width="4" pointer-events="none"/>`;
+          let dx = r.xb - xm, dy = y1 - cy; const dl = Math.hypot(dx, dy) || 1; dx /= dl; dy /= dl;
+          const bx = r.xb - dx * 16, by = y1 - dy * 16;
+          g += `<polygon points="${r.xb},${y1} ${bx - dy * 8},${by + dx * 8} ${bx + dy * 8},${by - dx * 8}" fill="#1F5FA8" pointer-events="none"/>`;
+          const d = r.j.b - r.j.a, diff = (d >= 0 ? '+' : '−') + (frac ? fracTxt(d) : fmt(Math.abs(d)));
+          if (r.j.t === '?') { const ans = r.j.ans != null ? String(r.j.ans) : diff; g += qBox('j' + r.idx, xm, y1 - r.h - jfs - 22, Math.max(70, ans.length * 18 + 24), jfs + 16, null, ans); }
+          else if (r.j.t) g += `<text x="${xm}" y="${y1 - r.h - 10}" font-size="${jfs}" font-weight="700" text-anchor="middle" fill="#1F5FA8" pointer-events="none">${esc(r.j.t)}</text>`;
+        });
+        box.innerHTML = g + '</svg>';
+        const nj = q('.nj'); if (nj) { nj.textContent = `Next jump ▶ (${shown}/${jumps.length})`; nj.disabled = shown >= jumps.length; q('.aj').disabled = shown >= jumps.length; q('.hj').disabled = !shown; }
+        q('.lb').textContent = 'Labels: ' + ({ set: 'some', all: 'all', ends: 'ends', none: 'none' })[lmode];
       };
-      b.querySelector('.go').onclick = draw; draw();
-    }, 120, 120)],
-    tenframe: ['🔟 Ten frame', () => addPiece('tenframe')],
+      q('.go').onclick = render;
+      [inA, inZ, inS, inD].forEach(x => x && x.addEventListener('keydown', e => { if (e.key === 'Enter') render(); }));
+      q('.lb').onclick = () => { lmode = modes[(modes.indexOf(lmode) + 1) % modes.length]; flip.clear(); render(); };
+      if (jumps.length) {
+        q('.nj').onclick = () => { if (shown < jumps.length) shown++; render(); };
+        q('.aj').onclick = () => { shown = jumps.length; render(); };
+        q('.hj').onclick = () => { shown = 0; [...rev].forEach(k => { if (k[0] === 'j') rev.delete(k); }); render(); };
+      }
+      box.addEventListener('click', e => {
+        const t = e.target; if (!t || !t.closest) return;
+        const qb = t.closest('[data-q]'), tk = t.closest('[data-t]');
+        if (qb) { const k = qb.getAttribute('data-q'); if (rev.has(k)) rev.delete(k); else rev.add(k); }
+        else if (tk) { const k = tk.getAttribute('data-t'); if (flip.has(k)) flip.delete(k); else flip.add(k); }
+        else if (t.closest('[data-nj]') && shown < jumps.length) shown++;
+        else return;
+        render();
+      });
+      render();
+    }, 120, 120, c);
+  }
+  const TOOLS = {
+    hundred: ['🔢 100 square', cfg => {
+      const c = cfgOf(cfg), start = c && int(c.start, 1) === 0 ? 0 : 1, rows = c && int(c.end, 100) >= 120 ? 12 : 10;
+      const name = rows === 12 ? '120 chart' : start === 0 ? '0 to 99 chart' : '100 square';
+      openPanel('p-hundred', name + ': pick a color, then click or drag over squares', b => {
+        const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
+        let pick = COLS[0], down = false, mode = null;
+        const shade = new Set(c ? nums(c.shade) : []), hide = new Set(c ? nums(c.hide) : []), mult = c ? int(c.multiples, 0) : 0;
+        let r0 = 0, r1 = rows - 1;
+        const w = c ? nums(c.window) : [];
+        if (w.length >= 2) { const rowOf = v => clamp(Math.floor((v - start) / 10), 0, rows - 1); r0 = rowOf(Math.min(w[0], w[1])); r1 = rowOf(Math.max(w[0], w[1])); }
+        let t = '<div class="hpal">' + COLS.map((cc, k) => `<button class="sw${k ? '' : ' on'}" data-c="${cc}" style="background:${cc}"></button>`).join('') +
+          '<button class="sw er" data-c="" title="Eraser">⌫</button>' + (hide.size ? '<button class="shw">Show all</button>' : '') + '<button class="clr">Clear all</button></div><table class="hs' + (c ? ' big' : '') + '">';
+        for (let r = r0; r <= r1; r++) {
+          t += '<tr>';
+          for (let k = 0; k < 10; k++) {
+            const v = start + r * 10 + k, bg = shade.has(v) ? COLS[0] : mult > 0 && v > 0 && v % mult === 0 ? COLS[2] : '';
+            t += `<td data-v="${v}"` + (bg ? ` data-c="${bg}" style="background:${bg}"` : '') + (hide.has(v) ? ' class="hid"></td>' : `>${v}</td>`);
+          }
+          t += '</tr>';
+        }
+        b.innerHTML = t + '</table>';
+        b.querySelectorAll('.sw').forEach(sw => sw.onclick = () => { pick = sw.dataset.c; b.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === sw)); });
+        const paint = td => { td.style.background = mode; td.dataset.c = mode; };
+        const reveal = td => { td.classList.remove('hid'); td.textContent = td.dataset.v; };
+        b.querySelectorAll('td').forEach(td => {
+          td.addEventListener('pointerdown', e => { e.preventDefault(); if (td.classList.contains('hid')) return reveal(td); down = true; mode = (td.dataset.c === pick && pick) ? '' : pick; paint(td); });
+          td.addEventListener('pointerenter', () => { if (down && !td.classList.contains('hid')) paint(td); });
+        });
+        document.addEventListener('pointerup', () => down = false);
+        b.querySelector('.hs').addEventListener('pointerdown', e => { if (e.target.tagName === 'TD') e.target.releasePointerCapture && e.target.releasePointerCapture(e.pointerId); });
+        b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.style.background = ''; td.dataset.c = ''; });
+        const shw = b.querySelector('.shw'); if (shw) shw.onclick = () => b.querySelectorAll('td.hid').forEach(reveal);
+      }, 60, 60, c);
+    }],
+    multchart: ['✖️ Times chart', cfg => {
+      const c = cfgOf(cfg), N = c ? clamp(int(c.upTo, 12), 1, 20) : 12;
+      openPanel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
+        let t = '<table class="mc"><tr><td class="h">×</td>';
+        for (let k = 1; k <= N; k++) t += `<td class="h" data-c="${k}">${k}</td>`;
+        t += '</tr>';
+        for (let r = 1; r <= N; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let k = 1; k <= N; k++) t += `<td data-rr="${r}" data-cc="${k}">${r * k}</td>`; t += '</tr>'; }
+        b.innerHTML = t + '</table>';
+        const cells = [...b.querySelectorAll('td[data-rr]')], heads = [...b.querySelectorAll('td.h')];
+        const clear = () => { cells.forEach(x => x.className = ''); heads.forEach(h => h.classList.remove('hh')); };
+        const head = (a, v) => { const h = b.querySelector(`td[data-${a}="${v}"]`); if (h) h.classList.add('hh'); };
+        const colAt = k => { cells.forEach(x => { if (+x.dataset.cc === k) x.className = 'col'; }); head('c', k); };
+        const rowAt = r => { cells.forEach(x => { if (+x.dataset.rr === r) x.className = 'row'; }); head('r', r); };
+        const hitAt = (r, k) => {
+          cells.forEach(y => { if (+y.dataset.cc === k && +y.dataset.rr <= r) y.className = 'col'; if (+y.dataset.rr === r && +y.dataset.cc <= k) y.className = 'row'; });
+          const x = cells.find(y => +y.dataset.rr === r && +y.dataset.cc === k); if (x) x.className = 'hit';
+          head('c', k); head('r', r);
+        };
+        b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); colAt(+h.dataset.c); });
+        b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); rowAt(+h.dataset.r); });
+        cells.forEach(x => x.onclick = () => { clear(); hitAt(+x.dataset.rr, +x.dataset.cc); });
+        if (c) {
+          const hit = nums(c.hit), col = int(c.col, 0), row = int(c.row, 0);
+          if (hit.length >= 2) hitAt(Math.round(hit[0]), Math.round(hit[1]));
+          else if (col && row) hitAt(row, col);
+          else { if (col) colAt(col); if (row) rowAt(row); }
+        }
+      }, 60, 40, c);
+    }],
+    numberline: ['📏 Number line', cfg => numberLine(cfg)],
+    tenframe: ['🔟 Ten frame', cfg => {
+      const c = cfgOf(cfg); if (!c) return addPiece('tenframe');
+      if (c.five) {
+        const f = Array(5).fill(0); for (let i = 0; i < clamp(int(c.count, 0), 0, 5); i++) f[i] = 1;
+        return showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, 70))], 'Five frame: tap a box to put a counter in it');
+      }
+      const cnt = clamp(int(c.count, 0), 0, 20), has2 = Number.isFinite(parseNum(c.count2));
+      const two = int(c.frames, 0) === 2 || has2 || cnt > 10;
+      let p = cnt, q = 0; if (has2) { p = Math.min(cnt, 10); q = clamp(int(c.count2, 0), 0, 10); } else if (cnt > 10) { p = 10; q = cnt - 10; }
+      const f = Array(two ? 20 : 10).fill(0);
+      for (let i = 0; i < Math.min(p, 10); i++) f[i] = 1;
+      for (let i = 0; i < q; i++) f[10 + i] = has2 ? 2 : 1;          // a second number gets the other color
+      showPieces('tenframe', [Object.assign({ k: 'tenframe', f }, placeAt(330, two ? 290 : 135))], (two ? 'Double ten frame' : 'Ten frame') + ': tap a box to put a counter in it');
+    }],
     rod: ['▮ Ten rod', () => addPiece('rod')],
     cube: ['▪ One cube', () => addPiece('cube')],
-    counters: ['🔴 Counter', () => addPiece('red')],
+    counters: ['🔴 Counter', cfg => {
+      const c = cfgOf(cfg); if (!c) return addPiece('red');
+      const n = clamp(int(c.n, 10), 1, 100), col = c.color === 'yellow' ? 'yellow' : 'red';
+      const per = clamp(int(c.rows, n <= 5 ? n : n <= 10 ? 5 : 10), 1, 20), g = 60, o = placeAt(per * g, Math.ceil(n / per) * g), list = [];
+      for (let j = 0; j < n; j++) list.push({ k: col, x: o.x + (j % per) * g, y: o.y + Math.floor(j / per) * g });
+      showPieces('counters', list, n + ' counters: tap one to flip its color', per);
+    }],
     flat: ['🟩 Hundred flat', () => addPiece('flat')],
     pv100: ['🟢 100', () => addPiece('p100')],
     pv10: ['🟡 10', () => addPiece('p10')],
     pv1: ['🔴 1', () => addPiece('p1')],
-    pvchart: ['▥ Place value chart', () => { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); }],
+    pvchart: ['▥ Place value chart', cfg => {
+      const c = cfgOf(cfg);
+      if (!c) { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); return; }
+      const cols = pvCols(c), w = cols.length * pvW(cols.length) + 6, h = 376;
+      showPieces('pvchart', [{ k: 'pvchart', cols, n: pvCounts(cols, c.digits), x: Math.max(20, (1600 - w) / 2), y: Math.max(110, 900 - h - 40) }],
+        'Place value chart: tap a column to add a counter, tap a counter to take it away');
+    }],
     timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
       b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
       let left = 0, iv = null; const out = b.querySelector('.timer');
@@ -383,7 +733,12 @@
       b.querySelectorAll('[data-m]').forEach(x => x.onclick = () => { clearInterval(iv); left = 60 * x.dataset.m; tick(); iv = setInterval(() => { left--; if (left <= 0) { left = 0; clearInterval(iv); iv = null; } tick(); }, 1000); });
       b.querySelector('.stop').onclick = () => { clearInterval(iv); iv = null; };
     }, window.innerWidth - 360, 60)],
-    grid: ['▦ Grid paper', () => { paper.className = paper.className === 'grid' ? '' : 'grid'; }],
+    grid: ['▦ Grid paper', cfg => {
+      const c = cfgOf(cfg), C = c ? clamp(int(c.cols, 0), 0, 40) : 0, R = c ? clamp(int(c.rows, 0), 0, 30) : 0;
+      if (!C && !R) { paper.className = paper.className === 'grid' ? '' : 'grid'; return; }   // no size: the whole-slide grid paper, on or off
+      const cc = C || 10, rr = R || 10, sq = clamp(Math.floor(Math.min(64, 1300 / cc, 700 / rr)), 20, 64);
+      showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq }, placeAt(cc * sq + 4, rr * sq + 4))], `Grid paper ${cc} × ${rr}: tap a square to shade it`);
+    }],
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
@@ -432,8 +787,11 @@
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');
     if (!L.sheet) { box.innerHTML = '<div class="sheetmsg">This lesson has no student sheet yet.</div>'; return; }
-    if (/\.html?$/i.test(L.sheet)) {
-      try { await loadHtmlSheet(box); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
+    // the sheet's HTML twin (sheet.html, saved beside sheet.pdf) is shown when the lesson has one: same pages, same
+    // problem map (data-q on every problem), so clicks, arrow keys, the guide and each problem's tools work the same
+    const hsrc = L.sheetHtml || (/\.html?$/i.test(L.sheet) ? L.sheet : '');
+    if (hsrc) {
+      try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
@@ -463,18 +821,19 @@
   }
   // A sheet still waiting for its PDF is a web page (sheet.html, laid out by its own script). Each of its A4 pages is shown
   // in its own frame, with an ink canvas on top, so the pens, page count and Print work as they do for a PDF.
-  async function loadHtmlSheet(box) {
+  async function loadHtmlSheet(box, src) {
+    src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     const fr = document.createElement('iframe');
     fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
-    fr.src = L.sheet; document.body.appendChild(fr);
+    fr.src = src; document.body.appendChild(fr);
     await new Promise((ok, no) => { fr.onload = ok; fr.onerror = () => no(new Error('not found')); });
     const w = fr.contentWindow, d = fr.contentDocument;
     for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
     const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
     const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
-    const base = new URL(L.sheet, location.href).href, lvl = d.body.dataset.level || '';
+    const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
     const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
@@ -565,6 +924,84 @@
     f.style.left = (m.l * 100) + '%'; f.style.width = ((m.r - m.l) * 100) + '%';
     pg.el.appendChild(f); renderGuide();
   }
+  /* Teacher wording layout (README "Teacher wording layout"): every note shows the student-facing line first
+     ("In this lesson we will ...", "In this problem we ..."), then shaded blocks with colored headings, one per kind,
+     in the same order in every lesson: Point, Do, Say, Watch for, ELL / Tier 2, then the Tools row. */
+  const GKIND = [
+    ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
+    ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
+    ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+  const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;   // these need no small label
+  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
+  function noteKind(t) { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; }
+  function shapeHost(el) {
+    const top = [], lead = [], tools = [], blocks = []; let part = null;
+    const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
+      if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
+    [...el.childNodes].forEach(n => {
+      if (n.nodeType === 3 && !n.textContent.trim()) return;
+      if (n.nodeType === 1 && n.matches('.gph, .gqh')) return top.push(n);
+      if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
+      if (n.nodeType === 1 && n.tagName === 'H4') {
+        const t = n.textContent.trim(), k = noteKind(t);
+        const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
+        part = { sub, nodes: [] }; blockOf(k[0], k[2]).parts.push(part); return;
+      }
+      if (part) return part.nodes.push(n);
+      // a student-facing line before any heading still goes first
+      if (STU_RE.test(n.textContent || '')) { part = null; blockOf('stu', 'For the class').parts.push({ sub: '', nodes: [n] }); return; }
+      lead.push(n);
+    });
+    const ORDER_K = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
+    blocks.sort((a, b) => ORDER_K.indexOf(a.kind) - ORDER_K.indexOf(b.kind));
+    el.textContent = '';
+    top.forEach(n => el.appendChild(n));
+    const add = b => {
+      const d = document.createElement('div'); d.className = 'gblk k-' + b.kind;
+      const h = document.createElement('div'); h.className = 'gbh'; h.textContent = b.label; d.appendChild(h);
+      b.parts.forEach(pt => {
+        const l = document.createElement('div'); l.className = 'gbl';
+        if (pt.sub) { const s = document.createElement('b'); s.className = 'gsub'; s.textContent = pt.sub + ': ';
+          const f = pt.nodes[0]; if (f && f.nodeType === 1 && f.tagName === 'P') f.insertBefore(s, f.firstChild); else l.appendChild(s); }
+        pt.nodes.forEach(n => l.appendChild(n)); d.appendChild(l);
+      });
+      el.appendChild(d);
+    };
+    blocks.filter(b => b.kind === 'stu').forEach(add);
+    lead.forEach(n => el.appendChild(n));
+    blocks.filter(b => b.kind !== 'stu').forEach(add);
+    tools.forEach(n => el.appendChild(n));
+  }
+  function shapeNotes(html) {
+    const box = document.createElement('div'); box.innerHTML = html;
+    [box, ...box.querySelectorAll('*')].filter(e => [...e.children].some(c => c.tagName === 'H4')).forEach(shapeHost);
+    return box.innerHTML;
+  }
+  // the lesson's student line and its key words (English, Arabic script, English-letter transliteration)
+  const vocabList = () => (L.vocab || L.keyWords || []).map(v => {
+    const isAr = x => /[؀-ۿ]/.test(x || '');
+    if (Array.isArray(v)) return isAr(v[1]) ? { en: v[0], ar: v[1], tr: v[2] } : { en: v[0], m: v[1], ar: v[2], tr: v[3] };
+    return v && typeof v === 'object' ? { en: v.en || v.w || v.term || v.word, m: v.m || v.meaning, ar: v.ar || v.arabic, tr: v.tr || v.translit } : { en: String(v) };
+  }).filter(v => v.en);
+  function lessonCard() {
+    const si = L.studentIntro || L.student_intro || '', vs = vocabList();
+    let h = si ? `<div class="gblk k-stu"><div class="gbh">For the class</div><div class="gbl"><p>${si}</p></div></div>` : '';
+    if (vs.length) h += '<div class="gblk k-kw"><div class="gbh">Key words</div><ul class="gkwl">' + vs.map(v =>
+      `<li><b class="kwen">${esc(v.en)}</b>` + (v.ar ? `<span class="kwar" lang="ar" dir="rtl">${esc(v.ar)}</span>` : '') +
+      (v.tr ? `<i class="kwtr">${esc(v.tr)}</i>` : '') + (v.m ? `<span class="kwm">${esc(v.m)}</span>` : '') + '</li>').join('') + '</ul></div>';
+    return h ? `<div class="glesson">${h}</div>` : '';
+  }
+  // a problem's student-facing line (L.guideIntros per slide, guideProblems[q].intro) goes first when its note lacks one
+  const GI = L.guideIntros || [];
+  const withIntro = (html, intro) => {
+    if (!intro || /<h4>\s*Introduce/i.test(html)) return html;
+    const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), it = String(intro).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    return plain.includes(it) ? html : `<h4>Introduce</h4><p>${intro}</p>` + html;
+  };
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -572,28 +1009,39 @@
     let html = '';
     if (guideWhole) {
       $('guideTitle').textContent = 'Guide D · whole lesson';
-      html = ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
+      html = lessonCard() + ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
     } else if (mode === 'sheet' && sheetQ && GP[sheetQ.q]) {
       const gq = GP[sheetQ.q];
       $('guideTitle').textContent = 'Guide D · Sheet page ' + (sheetQ.p + 1) + ' · ' + gq.label;
-      if (gq.html) html += `<div class="gthis"><div class="gph">This problem: ${gq.label}</div>${gq.html}</div>`;
+      if (gq.sec === 'Learn') html += lessonCard();
+      if (gq.html || gq.intro) html += `<div class="gthis"><div class="gph">This problem: ${gq.label}</div>${withIntro(gq.html || '', gq.intro)}</div>`;
       if (G[gq.sec]) html += `<div class="gpart"><div class="gph">This part of the lesson: ${gq.sec}</div>${G[gq.sec]}</div>`;
       if (G.Sheet) html += `<div class="gpart"><div class="gph">Student sheet</div>${G.Sheet}</div>`;
     } else if (mode === 'sheet') {
       $('guideTitle').textContent = 'Guide D · Student sheet';
-      html = (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
+      html = lessonCard() + (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
     } else {
-      const sec = secOf(cur), mine = GS[cur] || '';
+      const sec = secOf(cur), mine = withIntro(GS[cur] || '', GI[cur]);
       $('guideTitle').textContent = 'Guide D · ' + (sec === 'Title' ? 'Lesson snapshot' : sec + ' · slide ' + (cur + 1));
+      if (sec === 'Title' || sec === 'Learn') html += lessonCard();
       if (mine) html += `<div class="gthis"><div class="gph">This problem</div>${mine}</div>`;
       if (G[sec]) html += `<div class="gpart"><div class="gph">${sec === 'Title' ? 'Lesson snapshot' : 'This part of the lesson: ' + sec}</div>${G[sec]}</div>`;
     }
     // key teacher wording (anything in curly quotes) stands out in bold
     html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
-    // colour coding: misconceptions (Watch for) in red; ELL and Tier 2 / SPED access in orange
-    html = html.replace(/<h4>(Watch for[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="cw">$1</h4>$2<$3 class="cw">')
-               .replace(/<h4>((?:ELL|Tier 2|SPED)[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="ca">$1</h4>$2<$3 class="ca">');
+    html = shapeNotes(html);
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
+    // this problem's tools: each button opens the tool already set up with the problem's numbers
+    $('guideBody').querySelectorAll('.gtools').forEach(box => {
+      let list = []; try { list = JSON.parse(box.dataset.tools || '[]'); } catch (e) { }
+      box.innerHTML = '<span class="gtl">Tools:</span>';
+      list.forEach(cfg => {
+        const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
+        b.className = 'gtb'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+        if (t) b.onclick = () => t[1](cfg); else { b.disabled = true; b.title = 'Coming soon'; }
+        box.appendChild(b);
+      });
+    });
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
     applyGuidePick(false);
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
@@ -604,6 +1052,23 @@
   }
   $('guideBtn').onclick = () => toggleGuide(); $('guideX').onclick = () => toggleGuide(false);
   if (!Object.keys(G).length && !GS.some(Boolean)) $('guideBtn').style.display = 'none';
+
+  /* ---------- Extra Practice (the problems that did not fit on the sheet) ----------
+     L.extra is the Extra Practice sheet (extra.pdf). On the slides the button goes to the Extra Practice slides at the end
+     (press it again to go back); in the student sheet view it opens the Extra Practice sheet in a new tab. */
+  const XP0 = slides.findIndex(sl => /Extra Practice/i.test((sl.querySelector('.bar') || {}).textContent || ''));
+  let xpBack = null;
+  if (L.extra || XP0 >= 0) $('xpBtn').hidden = false;
+  function extraPractice() {
+    if ($('xpBtn').hidden) return;
+    if (mode === 'sheet' || XP0 < 0) {
+      if (L.extra) window.open(L.extra, '_blank', 'noopener'); else { setMode('slides'); show(XP0); }
+      return;
+    }
+    if (cur >= XP0) { show(xpBack != null ? xpBack : 0); xpBack = null; }
+    else { xpBack = cur; show(XP0); toast('Extra Practice: for early finishers or another day.'); }
+  }
+  $('xpBtn').onclick = extraPractice;
 
   /* ---------- feedback ---------- */
   const QKEY = 'awsaj_feedback_queue';
@@ -674,7 +1139,7 @@
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
-    else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb();
+    else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
     else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
   });
@@ -685,4 +1150,15 @@
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
   if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
+  // two tools side by side and zoom to the problem (dock.js): loaded here when the page does not load it itself
+  if (PLAYER_DIR && !window.AwsajDock && !document.querySelector('script[src*="dock.js"]')) {
+    if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'dock.js'; document.body.appendChild(sc);
+  }
+  // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
+  window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
+    go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
+    sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
+      const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+      let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
 })();
