@@ -12,6 +12,11 @@ V = lambda s: f'<div class="vis">{s}</div>'
 F = lambda s: frame(s, pad=8)
 RYB = lambda r, y, b: ["R"] * r + ["Y"] * y + ["B"] * b
 
+def _pic(s):
+    """a ten frame as a picture: its squares are not write-in boxes (keeps the check cell from being sized as a number track)."""
+    return s.replace('<rect ', '<rect data-cell="0" ')
+
+
 L = dict(
     id="PK_Bonds_to_10_3_parts", warm_h=30, check_h=46,
     tools=["tenframe", "counters", "partwhole", "numbertrack"],
@@ -22,7 +27,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 10",
     warm_domains=["Position", "Number"],
     prereq=[
-        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(tenframe(6, s=60), numcards([3, 4, 5], w=60, h=72, fs=46), gap=18))}', a="4",
+        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(_pic(tenframe(6, s=60)), numcards([3, 4, 5], w=60, h=72, fs=46), gap=18))}', a="4",
              slide="Count the gaps. Circle how many more make 10."),
         dict(q=f'Count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Count all the ducks."),
     ],

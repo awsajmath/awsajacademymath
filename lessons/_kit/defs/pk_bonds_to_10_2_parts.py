@@ -101,7 +101,7 @@ L = dict(
              a="any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show 2 parts of 10. Explain: “___ and ___ make 10.” 2. Find the part with 8.",
+        dict(wide=True, multistep=False, prompt="1. Show 2 parts of 10. Explain: “___ and ___ make 10.” 2. Find the part with 8.",
              svg=side(tenframe(0, s=60), tenframe(8, s=60), qbox(80), gap=40), work="",
              a="any two parts that make 10 (for example 6 and 4); the other part of 8 is 2"),
     ],

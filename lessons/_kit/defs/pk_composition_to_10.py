@@ -90,7 +90,7 @@ L = dict(
              a="any two parts that make 8, for example 4 and 4, 5 and 3, 6 and 2"),
     ],
     exit=[
-        dict(wide=True, prompt="Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”", svg=side(NC(8), plates(3, 4, 5, 2, r=14, step=32), gap=40), work="",
+        dict(wide=True, multistep=False, prompt="Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”", svg=side(NC(8), plates(3, 4, 5, 2, r=14, step=32), gap=40), work="",
              a="3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)"),
     ],
 )
