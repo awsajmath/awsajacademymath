@@ -98,7 +98,7 @@ SHAPES = {
     "rectangle": [(-1, -.6), (1, -.6), (1, .6), (-1, .6)],
     "triangle": [(0, -1), (.9, .8), (-.9, .8)],                 # isosceles
     "equilateral": [(0, -.95), (.95, .7), (-.95, .7)],
-    "right triangle": [(-.9, -.9), (-.9, .9), (.9, .9)],
+    "right triangle": [(-.6, -.95), (-.6, .95), (.65, .95)],
     "scalene": [(-.9, .8), (.95, .8), (-.3, -.9)],
     "rhombus": [(0, -1), (.65, 0), (0, 1), (-.65, 0)],
     "kite": [(0, -1), (.6, -.35), (0, 1), (-.6, -.35)],
@@ -316,7 +316,7 @@ def dbar(cats, a, b_, step, top, key=("A", "B"), cols=("#2f6fd1", "#f2a33a"), yl
         s += T(x0 + Wd / 2, 24, title, fs + 2)
     # key
     kx = x0 + Wd / 2 - 150
-    for i, (k, c) in enumerate(zip(key, cols)):
+    for i, (k, c) in enumerate(zip(key, cols) if b_ is not None else ()):
         s += f'<rect x="{kx + i * 170}" y="36" width="26" height="20" fill="{c}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
         s += T(kx + i * 170 + 34, 53, k, fs - 2, anchor="start")
     if minor:
@@ -332,8 +332,9 @@ def dbar(cats, a, b_, step, top, key=("A", "B"), cols=("#2f6fd1", "#f2a33a"), yl
     for i, cat in enumerate(cats):
         cx = x0 + cw * (i + .5)
         bw = cw * .3
-        for j, (val, c) in enumerate(((a[i], cols[0]), (b_[i], cols[1]))):
-            x = cx - bw - 2 if j == 0 else cx + 2
+        pairs = ((a[i], cols[0]), (b_[i], cols[1])) if b_ is not None else ((a[i], cols[0]),)
+        for j, (val, c) in enumerate(pairs):
+            x = (cx - bw - 2 if j == 0 else cx + 2) if b_ is not None else cx - bw / 2
             if val is not None:
                 s += f'<rect x="{x:.1f}" y="{Y(val):.1f}" width="{bw:.1f}" height="{ph * val / top:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.8" data-cell="0"/>'
         s += T(cx, y0 + ph + fs + 6, cat, fs - 2, w="400")
@@ -343,7 +344,7 @@ def dbar(cats, a, b_, step, top, key=("A", "B"), cols=("#2f6fd1", "#f2a33a"), yl
         s += (f'<text x="18" y="{y0 + ph / 2}" font-family="Andika, sans-serif" font-size="{fs - 2}" font-weight="700" fill="{INK}" '
               f'text-anchor="middle" transform="rotate(-90 18 {y0 + ph / 2})">{ylab}</text>')
     out = svg._svg(round(x0 + Wd + 16), round(y0 + ph + fs + 18), s)
-    wr = (None in a or None in b_) if write is None else write
+    wr = (None in a or (b_ is not None and None in b_)) if write is None else write
     return W(out) if wr else nc(out)
 
 
@@ -379,3 +380,23 @@ def protractor(deg, rot=0, R=200, fs=18, arms=True, label=None, ghost=None):
 
 def tools_clock(t, to=None):
     return {"k": "clock", "time": t, **({"to": to} if to else {})}
+
+
+def lines3(fs=30):
+    """3 lines with big letters: A horizontal, B vertical, C diagonal."""
+    b = (f'<line x1="20" y1="90" x2="160" y2="90" stroke="{BLU}" stroke-width="6" stroke-linecap="round"/>'
+         f'<line x1="270" y1="20" x2="270" y2="160" stroke="{BLU}" stroke-width="6" stroke-linecap="round"/>'
+         f'<line x1="380" y1="30" x2="500" y2="150" stroke="{BLU}" stroke-width="6" stroke-linecap="round"/>'
+         + T(90, 205, "A", fs) + T(270, 205, "B", fs) + T(440, 205, "C", fs))
+    return nc(svg._svg(520, 220, b))
+
+
+def dotgrid(cols=9, rows=7, cell=38):
+    """a plain square grid to draw on (students write)."""
+    o = 6
+    b = ""
+    for c in range(cols + 1):
+        b += f'<line x1="{o + c * cell}" y1="{o}" x2="{o + c * cell}" y2="{o + rows * cell}" stroke="#9fb4c8" stroke-width="1.5"/>'
+    for r in range(rows + 1):
+        b += f'<line x1="{o}" y1="{o + r * cell}" x2="{o + cols * cell}" y2="{o + r * cell}" stroke="#9fb4c8" stroke-width="1.5"/>'
+    return W(svg._svg(2 * o + cols * cell, 2 * o + rows * cell, b))

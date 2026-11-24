@@ -366,7 +366,7 @@ def bar_parts(total_lab, parts, w=520, h=64, fs=28, unit_top=None, blank=None):
     return svgw(w + 20, fs * 1.6 + h + 10, b)
 
 
-def dnl(top, bottom, w=560, fs=26, unit_top="km", unit_bot="m", blanks=(), hl=None):
+def dnl(top, bottom, w=540, fs=36, unit_top="km", unit_bot="m", blanks=(), hl=None):
     """a double number line: top values (unit_top) over bottom values (unit_bot) at equal marks. blanks: indexes in
     the bottom row shown as an empty box (a '?' in red when the index is negative: -i-1 for the top row)."""
     n = len(top)
@@ -392,10 +392,10 @@ def dnl(top, bottom, w=560, fs=26, unit_top="km", unit_bot="m", blanks=(), hl=No
     return svgw(w, yb + fs * 1.8, b)
 
 
-def table(head, rows, cw=None, rh=56, fs=30, hfill="#dcebfa"):
+def table(head, rows, cw=None, rh=60, fs=38, hfill="#dcebfa"):
     """a plain table: head = [col titles], rows = [[cells]]; '?' cells are red."""
     nc_ = len(head)
-    cw = cw or [170] * nc_
+    cw = cw or [150] * nc_
     Wd = sum(cw) + 8
     Hd = rh * (len(rows) + 1) + 8
     b = ""

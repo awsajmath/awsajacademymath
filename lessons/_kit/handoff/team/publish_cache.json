@@ -12,18 +12,18 @@
   "checked": "2026-11-24 22:36"
  },
  "G1_10s_on_the_number_line_to_100": {
-  "hash": "ff6af50cff4765f81e87a9622fcc30698b6dbf4bc215ff6e98e3712643e9a125",
+  "hash": "36d5a381823cbed6c08253a38ddc49d5bb176242dc43c188352609a38f2c088e",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:53"
+  "checked": "2026-11-24 23:45"
  },
  "G1_Compare_number_sentences": {
-  "hash": "b4bbf5c9d0ebef0a9ac82131ba61bd41e348ca6a613b71e8b01343a7a2ac1294",
+  "hash": "a0243e821769e1a59fc19ea824a67d4bcb1e5fadc169d19344b6e3a1df5559c3",
   "pass": false,
   "reasons": [
    "layout: 1 FAIL (p1 warm-2 contain: gridpad sticks out 0.7 mm past the bottom edge of its cell)"
   ],
-  "checked": "2026-11-24 21:55"
+  "checked": "2026-11-24 23:45"
  },
  "PK_Combine_2_groups": {
   "hash": "730d07674777704b4f5008e67e00015cf9abb9168d985c44ec45d267c83804a2",
@@ -377,12 +377,10 @@
   "checked": "2026-11-24 21:00"
  },
  "K_Subtraction_take_away_How_many_left": {
-  "hash": "4d69fd3ffc8480d3c63f1d7586a3da103a9b70c98695e1419efd86f9f864584e",
-  "pass": false,
-  "reasons": [
-   "layout: 3 FAIL (p2 Extra You Do 7 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Extra You Do 7 center: answer line off center: 6.9 mm left, 119.4 mm right; p2 Extra youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
-  ],
-  "checked": "2026-11-24 21:00"
+  "hash": "0568dee30fc1d157e694780fb6c3ed4848925032ab0b99415f73d573dd416966",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:42"
  },
  "G1_Introduce_the_multiplication_symbol": {
   "hash": "4ea4ec172978caa59146d129ca7673b006c38a09e24f2088024090fbf8ad1b9c",
@@ -708,12 +706,10 @@
   "checked": "2026-11-24 21:01"
  },
  "K_Subtraction_take_away_cross_out": {
-  "hash": "b205cee8ba822caa870d67c56f975b79fd9ecdaee3954e5593c8f7abf484df65",
-  "pass": false,
-  "reasons": [
-   "layout: 3 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p2 Extra Exit 2 space: picture uses 44% of the free height in its cell (28 of 65 mm): scale it up)"
-  ],
-  "checked": "2026-11-24 21:56"
+  "hash": "551086640cb9f0b01a9825ce3050c404b169340b8cc68646947ac094cce7beeb",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:42"
  },
  "G1_The_2_times_table": {
   "hash": "05ea18d3fe4c6236053db5e00253ebbb9798cf88778a8b3abaaef72cbcca0c08",
@@ -1287,10 +1283,12 @@
   "checked": "2026-11-24 23:34"
  },
  "K_Subtraction_on_a_number_line": {
-  "hash": "905fac2b4023b2b11eece822b34192b6759b01d5180a7381c3c423ac2cda042e",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:54"
+  "hash": "6a333f782c576d1c1757812d8125c3e0c9604db4c16e25569e48921cc4a05108",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p3 I Do 3 space: picture uses 40% of the free height in its cell (20 of 50 mm): scale it up; p4 Exit 1 space: picture uses 33% of the free height in its cell (20 of 60 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 23:41"
  },
  "G1_Find_the_whole": {
   "hash": "f62e57a844b4eaca30bf756fa6e5279e2cc7c0c5cff7e78dd771a87f1a76dade",
@@ -2255,5 +2253,35 @@
    "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 6.5 mm tall beside 20.0 mm boxes (ratio 0.32, want 0.5 or more))"
   ],
   "checked": "2026-11-24 23:40"
+ },
+ "K_The_number_line_to_20": {
+  "hash": "005bc73074d8a12e7b3a600c76e210a82f403ff0a91e9b15d9c81f5469ae014e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:43"
+ },
+ "K_Unitising": {
+  "hash": "2040f1db0ac070406c236c725d5a59f6f322b99655589a0b60d27e94711a6921",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:44"
+ },
+ "G1_Add_three_1digit_numbers": {
+  "hash": "26ecc1afd43ae36213eaaf67528089e78f9e440e549918625693201c2fc25a1c",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"1/4\" in \"1/4\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 23:44"
+ },
+ "G1_Bonds_to_10": {
+  "hash": "e8f7533fd50c767e8c99363eed00bda1b335df6926d0d4d4abf4f0c9df4ada18",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"1/2\" in \"1/2\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 23:44"
  }
 }

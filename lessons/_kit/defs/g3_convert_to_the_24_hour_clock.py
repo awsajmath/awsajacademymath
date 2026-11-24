@@ -39,7 +39,7 @@ L = dict(
         stem="It is p.m., so I add 12 to the hour. It is a.m., so the hour stays the same.",
     ),
     ido=[
-        dict(prompt="Write 8:45 a.m. on the 24-hour clock.", svg=hstack(dclock("8:45", sky="day"), gap=0), work=fr("{B}"), a="08:45",
+        dict(prompt="Write 8:45 a.m. on the 24-hour clock.", svg=dclock("8:45", sky="day"), work=fr("{B}"), a="08:45",
              notes="a.m., so the hour stays 8. Write 4 digits: 08:45."),
         dict(prompt="Write 8:45 p.m. on the 24-hour clock.", svg=dclock("8:45", sky="night"), work=fr("{B}"), a="20:45",
              notes="p.m., so add 12 to the hour: 8 + 12 = 20. The minutes stay 45: 20:45."),

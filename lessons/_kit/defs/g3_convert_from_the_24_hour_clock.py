@@ -1,0 +1,170 @@
+"""Grade 3 · Convert from the 24 hour clock.
+Sources: WRM Y4 Summer Block 3 (Time) Step 5 teaching slides and its Guide D teaching guide (Curriculum Hub).
+A 24-hour time before 12:00 is a.m., 12:00 and after is p.m.; subtract 12 from the hour only when it is 13 or more
+(18:10 = 6:10 p.m.), keep it for 00 to 12 (09:00 = 9:00 a.m.); 00:45 is 12:45 a.m. and 12:30 is 12:30 p.m.; the
+minutes never change; then show the time on an analog clock. CCSS 3.MD.A.1 (test: draw the hands, elapsed time).
+Test formats: 4-option multiple choice, True / False, "Explain why". Simplified for Grade 3 (SPED / ELL).
+Pictures are our own. Year build yb56."""
+from defs._yb56 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, clock, dclock, day24,
+                        hstack, tools_clock as CL)
+
+DL = {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all"}
+
+WARM4 = [
+    calc("9 × 4 =", "36", "Multiply", "fluency"),
+    Wm(wq("Write 3:15 p.m. on the 24-hour clock.", None, "{B}"), "15:15", "3:15 p.m. on the 24-hour clock?", "Time", "last week"),
+    Wm(wq("Find the change. You pay QR 5. It costs QR 3.40.", None, "QR {B}"), "1.60", "Pay QR 5 for QR 3.40: change?", "Money", "last month"),
+    dict(q='<p class="big">5,000 − 1,250 =</p>', a="3,750", slide="5,000 − 1,250 = ___", strand="Subtract 4-digit numbers", when="last term", calc=True),
+]
+
+L = dict(
+    id="G3_Convert_from_the_24_hour_clock", warm_h=30, check_h=46,
+    tools=["clock", "numberline", "grid"],
+    grade="Grade 3",
+    title="Convert from the 24 hour clock",
+    ican="I can write 24-hour clock times as a.m. and p.m. times.",
+    ccss="3.MD.A.1",
+    wrm="WRM Year 4 · Summer Block 3 · Step 5",
+    prereq=[
+        dict(q=wq("Write 3:00 p.m. on the 24-hour clock.", None, "{B}"), a="15:00", slide="3:00 p.m. on the 24-hour clock?"),
+        dict(q='<p class="big">18 − 12 =</p>', a="6", slide="18 − 12 = ___", calc=True),
+        dict(q="8:00 p.m. is in the ... Circle one." + choices(["morning", "evening"]), a="evening", slide="Is 8:00 p.m. in the morning or the evening?"),
+    ],
+    intro=dict(
+        vocab=[("24-hour clock", "counts the hours of the day from 00 to 23"), ("a.m.", "before 12 noon: 00:00 to 11:59"),
+               ("p.m.", "12 noon and after: 12:00 to 23:59")],
+        svg=day24([(7, "07:00"), (19, "19:00")]),
+        rule="Hour 00 to 11: a.m. Hour 12 to 23: p.m. Hour 13 or more: subtract 12. The minutes stay the same.",
+        stem="The hour is 18, so 18 − 12 = 6. It is 6:10 p.m.",
+    ),
+    ido=[
+        dict(prompt="Write 09:00 as a 12-hour time.", svg=dclock("09:00"), work=fr("{B} a.m."), a="9:00 a.m.",
+             notes="The hour 09 is before 12, so it is a.m. Do not subtract: 9:00 a.m."),
+        dict(prompt="Write 18:10 as a 12-hour time.", svg=dclock("18:10"), work=fr("{B} p.m."), a="6:10 p.m.",
+             notes="The hour 18 is 13 or more: 18 − 12 = 6. The minutes stay 10: 6:10 p.m."),
+        dict(wide=True, prompt="Write 00:45 as a 12-hour time.", svg=day24([(0.75, "00:45")]), work=fr("{B} a.m."), a="12:45 a.m.",
+             notes="00 is midnight, the start of the day. Midnight is 12 a.m., so 00:45 is 12:45 a.m."),
+    ],
+    wedo=[
+        dict(prompt="Write 21:12 as a 12-hour time.", svg=dclock("21:12"), work=fr("{B} p.m."), a="9:12 p.m."),
+        dict(prompt="Dani says: “12:30 is 12:30 a.m.” Circle True or False.", svg=dclock("12:30"), work=TF,
+             a="False. 12:00 and after is p.m.: 12:30 p.m."),
+        dict(prompt="Draw the hands to show 19:50.", svg=hstack(dclock("19:50"), clock(None, r=110, write=True), gap=30), work="",
+             a="7:50 p.m.: minute hand on 10, hour hand nearly at 8."),
+        dict(prompt="A train leaves at 16:45. It arrives 30 minutes later. Write the arrival time as a 12-hour time.", svg=None, work=True, multistep=True,
+             a="16:45 + 15 minutes = 17:00. + 15 minutes = 17:15. 17 − 12 = 5: 5:15 p.m."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write 15:00 as a 12-hour time.", svg=dclock("15:00"), work=fr("{B} p.m."), a="3:00 p.m."),
+        dict(stars=1, prompt="Write 07:20 as a 12-hour time.", svg=dclock("07:20"), work=fr("{B} a.m."), a="7:20 a.m."),
+        dict(stars=1, prompt="Write 23:05 as a 12-hour time.", svg=dclock("23:05"), work=fr("{B} p.m."), a="11:05 p.m."),
+        dict(stars=2, prompt="Which is the same as 20:40? Circle one.", svg=None, work=mc(["2:40 p.m.", "8:40 a.m.", "8:40 p.m.", "10:40 p.m."]), a="c) 8:40 p.m."),
+        dict(stars=2, prompt="Tiny says: “07:00 is 7:00 p.m.” Circle True or False.", svg=None, work=TF, a="False. 07 is before 12: 7:00 a.m."),
+        dict(stars=2, prompt="Draw the hands to show 14:25.", svg=hstack(dclock("14:25"), clock(None, r=110, write=True), gap=30), work="",
+             a="2:25 p.m.: minute hand on 5, hour hand just past 2."),
+        dict(stars=3, prompt="Lunch starts at 11:50. It lasts 40 minutes. Write the end time as a 12-hour time.", svg=None, work=True, multistep=True,
+             a="11:50 + 10 minutes = 12:00. + 30 minutes = 12:30. 12:30 is p.m.: 12:30 p.m."),
+        dict(stars=3, prompt="Tiny says: “To change a 24-hour time, always subtract 12.” Explain why Tiny is wrong.", svg=None,
+             work=fr("09:00 is {B} a.m.") + fr("Subtract 12 only when the hour is {B} or more."), a="9:00; 13"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write 18:10 as a 12-hour time.", svg=None, work=fr("{B} p.m."), a="6:10 p.m."),
+        dict(wide=True, prompt="Write 00:45 as a 12-hour time.", svg=None, work=fr("{B} a.m."), a="12:45 a.m."),
+    ],
+)
+L["student_intro"] = "In this lesson we will change 24-hour clock times to a.m. and p.m. times."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, the day line for box 2, QR notes and coins for box 3 and grid paper for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 3 · Step 5 · Convert from the 24 hour clock"
+L["guide_url"] = "https://drive.google.com/file/d/1K5fO3Q7SPTRo9pRlzTb82jKsV3TuTpEx/view"
+L["guide"] = guide(
+    one="A 24-hour time before 12:00 is a.m. and 12:00 or later is p.m.; subtract 12 from the hour only when it is 13 or more: “The hour is 18, so 18 − 12 = 6. It is 6:10 p.m.”",
+    dnm="Do not subtract 12 from every time: 07:00 is 7:00 a.m. 00:30 is 12:30 a.m. and 12:30 is 12:30 p.m. The minutes never change.",
+    model="The day number line from Step 4 read upward: 24-hour times below, 12-hour times above; then set the hands on a clock.",
+    avoid="“Always take 12.” Changing the minutes. Writing 0:30 or 24:00.",
+    strands=["multiply (fluency)", "time (last week)", "money (last month)", "subtract 4-digit numbers (last term)"],
+    checks=["3:00 p.m. = 15:00.", "18 − 12 = 6.", "8:00 p.m. is in the evening."],
+    gate="if students are unsure that before 12:00 is a.m. and 12:00 and after is p.m., fix that on the day line before any subtracting.",
+    vocab=[("24-hour clock", "counts the hours of the day from 00 to 23"), ("a.m.", "before 12 noon: 00:00 to 11:59"),
+           ("p.m.", "12 noon and after: 12:00 to 23:59")],
+    words=["“Is this time before 12:00, or 12:00 and after? So a.m. or p.m.?”", "“Is the hour 13 or more? Then subtract 12.”",
+           "“What happens to the minutes?” (nothing)", "“Show me midnight. Show me noon.”"],
+    routine="Read the hours and minutes, decide a.m. or p.m., subtract 12 only for 13 to 23, keep the minutes, write the label.",
+    route=["Read the 24-hour time aloud: hours, then minutes.", "Before 12:00 is a.m.; 12:00 and after is p.m.", "Hour 13 or more: subtract 12.",
+           "Keep the minutes.", "Special times: 00:xx is 12:xx a.m.; 12:xx is 12:xx p.m.", "Then show it on an analog clock."],
+    ido_watch=["<b>Subtracts from 09:00:</b> “Is the hour 13 or more? No: keep it. 9:00 a.m.”",
+               "<b>Writes 0:45:</b> “We never say 0 o'clock. 00 is midnight: 12:45 a.m.”"],
+    talk="Partner A reads the 24-hour time; partner B asks “Is the hour 13 or more?” and writes the 12-hour time. Swap.",
+    wedo_watch=["<b>Agrees with Dani (12:30 a.m.):</b> “12:00 and after is p.m. Find 12:30 on the line.”",
+                "<b>Draws the hour hand on 19:</b> “Change to a 12-hour time first: 7:50.”"],
+    stuck="Forced choice “subtract 12 or keep it?”; whole hours before hours with minutes; day line on the desk.",
+    indep="Check every student's first ★ problem within 2 minutes. Day line strip on every desk. Read each question aloud.",
+    skip="Protect: the a.m. or p.m. decision and subtracting 12 for 13 to 23. Leave drawing the hands and the ★★★ problems until the digital change is secure.",
+    exits=["18:10 = 6:10 p.m.: subtracts 12, keeps the minutes.", "00:45 = 12:45 a.m.: midnight."],
+    show="Show 07:00 and 19:00. “Which one needs − 12? Change both.” (7:00 a.m., 7:00 p.m.)",
+    stems="“It is before 12:00, so it is a.m.” “The hour is 18, so 18 − 12 = 6, it is p.m.” “The minutes stay the same.”",
+    support="A day number line strip, digital display cards, geared clocks, a 12 to 23 subtraction strip (13 → 1 ... 23 → 11).",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: 24-hour clock, a.m., p.m.",
+                      point="The 24-hour clock keeps counting after noon, so to get back to the 12-hour clock we take away the 12 hours already gone: 19 − 12 = 7.",
+                      ell="Point to the a.m. half: “before 12:00”. Point to the p.m. half: “12:00 and after”. Students echo.",
+                      student="“07:00 is 7:00 a.m. 19:00 is 7:00 p.m.” Rehearse: choral, partner, on your own.",
+                      tier2="Give the day line strip; students find the 24-hour time below and read the 12-hour time straight above it.",
+                      watch="Students who subtract 12 from 07:00. Response: “Is 07 13 or more? Then keep it.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we recall the p.m. rule.", "p.m.: add 12 to the hour: 3 + 12 = 15.", ["p.m.: add 12.", "Write 15:00."], "Frame: “3:00 p.m. is 15:00.”",
+          "Use the day line.", "Writing 03:00. Response: “p.m. adds 12.”", tools=[DL]),
+        N("In this problem we subtract 12.", "18 − 12 = 6: this undoes the + 12.", ["Start at 18.", "Count back 12.", "Write 6."], "Frame: “18 − 12 = 6.”",
+          "Count back on a number line.", "Writing 30. Response: “Subtract: count back.”", tools=[{"k": "numberline", "from": 0, "to": 24, "step": 1}]),
+        N("In this problem we choose morning or evening.", "p.m. is after noon: 8:00 p.m. is in the evening.", ["p.m. is after noon.", "Circle evening."], "Frame: “8:00 p.m. is in the evening.”",
+          "Point to the p.m. half of the day line.", "Circling morning. Response: “Is it dark at 8:00 p.m.?”"),
+    ],
+    "ido": [
+        N("In this problem the hour is before 12.", "09 is before 12, so a.m. and no subtracting: 9:00 a.m.", ["Is the hour 13 or more? No.", "Keep 9.", "Write 9:00 a.m."],
+          "Frame: “It is before 12:00, so it is a.m.”", "Point to 09:00 on the day line, then up.", "Writing −3:00. Response: “Is 09 13 or more?”",
+          say="“Is this time before 12:00, or 12:00 and after?”", tools=[DL]),
+        N("In this problem the hour is 18.", "18 is 13 or more: 18 − 12 = 6; the minutes stay 10: 6:10 p.m.", ["Is the hour 13 or more? Yes.", "18 − 12 = 6.", "Write 6:10 p.m."],
+          "Frame: “The hour is 18, so 18 − 12 = 6. It is p.m.”", "Use the subtraction strip 13 → 1 ... 23 → 11.", "Writing 6:22. Response: “Only the hour changes.”", tools=[DL]),
+        N("In this problem the hour is 00.", "00 is midnight, the start of the day: 12 a.m.; so 00:45 is 12:45 a.m.", ["00 is midnight.", "Midnight is 12 a.m.", "Write 12:45 a.m."],
+          "Frame: “00:45 is 12:45 a.m.”", "Point to the start of the day line.", "Writing 0:45. Response: “We never say 0 o'clock.”", student="“00:00 is 12:00 a.m.”", tools=[DL]),
+    ],
+    "wedo": [
+        N("In this problem the hour is 21.", "21 − 12 = 9: 9:12 p.m.", ["21 is 13 or more.", "21 − 12 = 9.", "Write 9:12 p.m."], "Frame: “The hour is 21, so 21 − 12 = 9.”",
+          "Use the subtraction strip.", "Writing 9:00. Response: “Keep the minutes: 12.”", tools=[DL]),
+        N("In this problem we check Dani.", "12:00 and after is p.m., so 12:30 is 12:30 p.m.", ["12:30 is after noon.", "So p.m.", "Circle False."], "Frame: “12:00 and after is p.m.”",
+          "Point to noon on the day line.", "Circling True. Response: “Is 12:30 before or after noon?”", tools=[DL]),
+        N("In this problem we draw the hands.", "19:50 is 7:50 p.m.: the minute hand on 10 (50 minutes), the hour hand nearly at 8.", ["19 − 12 = 7: 7:50 p.m.", "Draw the long hand on 10.", "Draw the short hand nearly at 8."],
+          "Frame: “19:50 is ten to 8 in the evening.”", "Set a geared clock first, then draw.", "Hour hand on 8 exactly. Response: “It is not 8 o'clock yet.”", tools=[CL("7:50")]),
+        N("In this problem we add time, then convert.", "16:45 + 30 minutes = 17:15; 17 − 12 = 5: 5:15 p.m.", ["16:45 + 15 = 17:00.", "+ 15 more = 17:15.", "17 − 12 = 5: 5:15 p.m."],
+          "Frame: “First I add. Then I change to a 12-hour time.”", "Draw a time line on the grid.", "Writing 16:75. Response: “60 minutes make the next hour.”", tools=[CL("4:45", "5:15"), DL]),
+    ],
+    "youdo": [
+        N("In this problem the hour is 15.", "15 − 12 = 3: 3:00 p.m.", ["15 − 12 = 3.", "Write 3:00."], "Frame: “15:00 is 3:00 p.m.”", "Use the subtraction strip.",
+          "Writing 15:00 p.m. Response: “Subtract 12.”", tell="“Is the hour 13 or more?”", tools=[DL]),
+        N("In this problem the hour is 07.", "07 is before 12: keep it, 7:20 a.m.", ["07 is before 12.", "Keep 7.", "Write 7:20."], "Frame: “It is before 12:00, so it is a.m.”",
+          "Point to 07:00 on the day line.", "Writing 19:20. Response: “Do not add or subtract.”", tell="“Before 12:00: keep the hour.”", tools=[DL]),
+        N("In this problem the hour is 23.", "23 − 12 = 11: 11:05 p.m.", ["23 − 12 = 11.", "Keep 05.", "Write 11:05."], "Frame: “23:05 is 11:05 p.m.”",
+          "Count back 12 on a number line.", "Writing 11:17. Response: “The minutes stay 05.”", tell="“Keep the minutes.”", tools=[DL]),
+        N("In this problem we choose the 12-hour time.", "20 − 12 = 8 and it is p.m.: 8:40 p.m.", ["20 − 12 = 8.", "p.m.", "Circle c."], "Frame: “20:40 is 8:40 p.m.”",
+          "Cross out the a.m. answer first.", "Circling 2:40 p.m. Response: “20 − 12 is not 2.”", tell="“Read all 4 answers.”", tools=[DL]),
+        N("In this problem we check Tiny.", "07 is before 12, so it is a.m.: 7:00 a.m.", ["07 is before 12.", "Circle False."], "Frame: “07:00 is 7:00 a.m.”",
+          "Point to 07:00 on the day line.", "Circling True. Response: “Is 07:00 before noon?”", tell="“Before 12:00 is a.m.”", tools=[DL]),
+        N("In this problem we draw the hands.", "14:25 is 2:25 p.m.: the minute hand on 5, the hour hand just past 2.", ["14 − 12 = 2: 2:25.", "Draw the long hand on 5.", "Draw the short hand just past 2."],
+          "Frame: “14:25 is 2:25 p.m.”", "Change to a 12-hour time first; use a geared clock.", "Hour hand on 14 (no 14 on the clock). Response: “Change it first.”",
+          tell="“Change to a 12-hour time first.”", tools=[CL("2:25")]),
+        N("In this problem we find an end time.", "11:50 + 10 minutes = 12:00; + 30 = 12:30; 12:30 is p.m.", ["11:50 + 10 = 12:00.", "+ 30 = 12:30.", "12:30 is p.m."],
+          "Frame: “First I jump to 12:00. Then I add 30 more.”", "Draw a time line on the grid.", "Writing 12:30 a.m. Response: “12:00 and after is p.m.”",
+          tell="“Jump to the o'clock first.”", reveals="Elapsed time across noon. Skip if overloaded.", tools=[CL("11:50", "12:30"), DL]),
+        N("In this problem Tiny is wrong.", "09:00 is already 9:00 a.m.; subtract 12 only for 13 to 23.", ["09:00 is 9:00 a.m.", "Subtract only for 13 or more.", "Write the words."],
+          "Frame: “Subtract 12 only when the hour is 13 or more.”", "Show 09:00 and 21:00 on the day line.", "Writing 12. Response: “Is 12:00 13 or more?”",
+          tell="“Use an a.m. example.”", reveals="Explains when to subtract 12. Skip if overloaded.", tools=[DL]),
+    ],
+    "exit": [
+        N("In this problem the hour is 18.", "18 − 12 = 6: 6:10 p.m.", ["Subtract 12."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 6:22 or 18:10 p.m. Note it.",
+          reveals="Subtracts 12; keeps the minutes."),
+        N("In this problem the hour is 00.", "00 is midnight: 12:45 a.m.", ["00 is midnight."], "Read the question aloud.", "Read aloud.", "Writing 0:45. Note it.",
+          reveals="Knows midnight is 12 a.m."),
+    ],
+})

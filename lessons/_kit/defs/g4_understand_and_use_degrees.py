@@ -11,6 +11,7 @@ from defs._yb48 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, T
 PR = lambda d: {"k": "protractor", "deg": d}
 AK = lambda d: {"k": "angle", "deg": d}
 TU = {"k": "turns", "start": "up"}
+KR = lambda *ds: "".join(fr(f"{d}°&nbsp; " + pick("acute", "right", "obtuse")) for d in ds)
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiply", "fluency"),
@@ -62,7 +63,7 @@ L = dict(
         dict(stars=1, prompt="Write the degrees.", svg=turn_deg(0.75, R=100), work=fr("A three-quarter turn = {B}°"), a="270°"),
         dict(stars=1, prompt="Ali faces east. Ali turns 180°. Which way does Ali face now?", svg=compass4(face="E"),
              work=fr("Ali faces {B}."), a="west"),
-        dict(stars=2, prompt="Write acute, right or obtuse.", work=frs("45°: {B}", "90°: {B}", "120°: {B}", "179°: {B}"),
+        dict(stars=2, prompt="Circle acute, right or obtuse.", work=KR(45, 90, 120, 179),
              a="acute, right, obtuse, obtuse"),
         dict(stars=2, prompt="The minute hand turns from 12 to 6. How many degrees does it turn?", svg=clock_turn(0, 6),
              work=fr("It turns {B}°."), a="180°"),
@@ -74,9 +75,9 @@ L = dict(
              work=TF + fr("A 360° turn is a {B} turn."), a="False. 360° is a full turn; 300° stops 60° short.", multistep=True),
     ],
     exit=[
+        dict(wide=True, prompt="Circle acute, obtuse or right for each angle.", work=KR(89, 91, 174, 90),
+             a="89° acute, 91° obtuse, 174° obtuse, 90° right"),
         dict(wide=True, prompt="Write the degrees.", work=frs("A full turn = {B}°", "A quarter turn = {B}°"), a="360°; 90°"),
-        dict(wide=True, prompt="Write acute, obtuse or right.", work=frs("89°: {B}", "91°: {B}", "174°: {B}", "90°: {B}"),
-             a="acute, obtuse, obtuse, right"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure turns in degrees. A full turn is 360°."
@@ -107,7 +108,7 @@ L["guide"] = guide(
     stuck="Use a circle cut into 4 quarters labeled 90°; add pieces to build each turn.",
     indep="Check every student's first ★ problem within 2 minutes. Read each word problem aloud.",
     skip="Protect: quarter 90°, half 180°, full 360° and acute, right, obtuse. Leave the 2-step and Explain items until it is secure.",
-    exits=["360°; 90°.", "89° acute, 91° obtuse, 174° obtuse, 90° right."],
+    exits=["89° acute, 91° obtuse, 174° obtuse, 90° right.", "360°; 90°."],
     show="Write 89° and 91°. “Which is acute? How do you know?” (89° is less than 90°.)",
     stems="“A ___ turn is ___°.” “___° is less than 90°, so it is acute.” “___° is greater than 90°, so it is obtuse.”",
     support="Paper circles in quarters, a compass on the floor, a teaching clock, an angle maker.",
@@ -171,9 +172,9 @@ attach(L, {
           tell="“Think: what is a full turn?”", reveals="Knows 360° is a full turn. Skip if overloaded.", tools=[PR(180)]),
     ],
     "exit": [
-        N("In this problem we write 2 turns.", "360°; 90°.", ["Full, then quarter."], "Read the question aloud.",
-          "Read aloud; no prompting.", "Writing 100 or 25. Note it.", reveals="Knows the benchmark degrees."),
         N("In this problem we name angles from degrees.", "89 acute, 91 obtuse, 174 obtuse, 90 right.", ["Compare with 90°."], "Read the question aloud.",
           "Read aloud.", "89 or 91 named right. Note it.", reveals="Classifies by degrees."),
+        N("In this problem we write 2 turns.", "360°; 90°.", ["Full, then quarter."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 100 or 25. Note it.", reveals="Knows the benchmark degrees."),
     ],
 })

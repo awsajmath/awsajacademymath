@@ -36,7 +36,7 @@ L = dict(
     intro=dict(
         vocab=[("millimeter (mm)", "a very short length: 10 mm = 1 cm"), ("centimeter (cm)", "100 cm = 1 m"),
                ("convert", "change units: 1 m = 100 cm")],
-        svg=table(["1 cm", "1 m", "1 m", "1 km"], [["10 mm", "100 cm", "1,000 mm", "1,000 m"]], cw=[150] * 4),
+        svg=table(["1 cm", "1 m", "1 m", "1 km"], [["10 mm", "100 cm", "1,000 mm", "1,000 m"]], cw=[180] * 4),
         rule="Find the fact for the 2 units. Big to small: multiply. Small to big: divide.",
         stem="There are ___ ___ in 1 ___, so I multiply / divide by ___.",
     ),

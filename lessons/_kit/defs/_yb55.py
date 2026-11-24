@@ -394,3 +394,24 @@ def holds_row(items, gap=60):
         b += inner
         x += w + gap
     return svgw(x - gap, H, b)
+
+
+# ---------------------------------------------------------------- angles in one row (G3)
+def arow(specs, R=90, fs=36, gap=24, letters=True, lens=None):
+    """angles side by side in ONE row, equal cells, a big letter under each. specs: degrees (the angle opens upward,
+    split evenly about the vertical) or (deg, rot). lens: arm length per angle (default R)."""
+    pics = []
+    for i, s in enumerate(specs):
+        d, r = (s if isinstance(s, tuple) else (s, 90 - s / 2))
+        pics.append(angle(d, r, R=(lens[i] if lens else R)))
+    cw = max(_wh(p)[0] for p in pics)
+    ch = max(_wh(p)[1] for p in pics)
+    b = ""
+    for i, p in enumerate(pics):
+        w_, h_ = _wh(p)
+        x = i * (cw + gap)
+        inner, _ = place(p, x + (cw - w_) / 2, ch - h_, w_)
+        b += inner
+        if letters:
+            b += T(x + cw / 2, ch + fs + 4, chr(65 + i), fs)
+    return svgw(len(pics) * (cw + gap) - gap, ch + (fs + 14 if letters else 4), b)

@@ -1,0 +1,199 @@
+"""Grade 3 · Quadrilaterals.
+Sources: WRM Y4 Summer Block 4 (Shape) Step 5 teaching slides, worksheet, answers, true / false and its Guide D teaching
+guide (Curriculum Hub). A quadrilateral is a closed 2D shape with 4 straight sides and 4 vertices. Square, rectangle,
+rhombus, parallelogram, trapezoid (US for trapezium) and kite are told apart by equal sides (tick marks), right angles
+(square marks) and parallel sides (arrows). A square is a special rectangle and a special rhombus. Simplified for Grade 3
+(SPED / ELL). CCSS test types added (gaps_by_lesson, G3 Geometry test, 3.G.A.1): circle all the quadrilaterals in a
+mixed set (We Do), write 2 attributes of a shape (We Do, You Do), circle all the rectangles, rhombuses and squares (You Do
+and Exit), draw 2 quadrilaterals and 2 shapes that are not quadrilaterals (You Do). Year build yb55. The site lists this
+title in G3 W24 as a support-block lesson (and Quadrilaterals again in W29)."""
+from defs._yb55 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, qshape, qrow, qgrid, draw_space)
+
+S2 = {"k": "shapes2d"}
+SH = lambda *s, show=("sides", "angles"): {"k": "shapes2d", "shapes": list(s), "show": list(show)}
+YN = pick("Yes", "No")
+
+WARM4 = [
+    calc("9 × 4 =", "36", "Multiplication facts", "fluency"),
+    calc("QR 10 − QR 6.50 =", "QR 3.50", "Money", "last week"),
+    calc("5 cm + 5 cm + 5 cm + 5 cm =", "20 cm", "Perimeter", "last month"),
+    Wm(big("Round 4,385 to the nearest 100.") + big("{B}"), "4,400", "Round 4,385 to the nearest 100.", "Rounding", "last term"),
+]
+
+L = dict(
+    id="G3_Quadrilaterals", warm_h=30, check_h=46,
+    tools=["shapes2d", "geoboard", "dots", "angle"],
+    grade="Grade 3",
+    title="Quadrilaterals",
+    ican="I can name quadrilaterals by their sides and angles.",
+    ccss="3.G.A.1",
+    wrm="WRM Year 4 · Summer Block 4 · Step 5",
+    prereq=[
+        dict(q=wq("Count the sides.", qshape("pentagon", 120, marks=False)) + big("{B} sides"), a="5", slide="How many sides?"),
+        dict(q=wq("Count the right angles.", qshape("rectangle", 90, marks=False)) + big("{B} right angles"), a="4",
+             slide="How many right angles does a rectangle have?"),
+        dict(q=wq("Circle the name of the shape.", qshape("triangle", 110, marks=False)) + fr(pick("triangle", "square", "pentagon")), a="triangle",
+             slide="Name the shape."),
+    ],
+    intro=dict(
+        vocab=[("quadrilateral", "a 2D shape with 4 straight sides and 4 vertices"), ("parallel", "lines that never meet"),
+               ("right angle", "a square corner: a quarter turn")],
+        svg=qrow(["square", "rectangle", "rhombus", "trapezoid"], s=80),
+        rule="Check the equal sides, the right angles and the parallel sides. Then name it.",
+        stem="This is a ___ because it has ___.",
+    ),
+    ido=[
+        dict(prompt="Is it a quadrilateral? Circle Yes or No.", svg=qrow(["quad", "pentagon", "curved"], s=100, marks=False),
+             work=frs(f"A: {YN}", f"B: {YN}", f"C: {YN}"), a="A Yes; B No; C No",
+             notes="A has 4 straight sides and 4 vertices. B has 5 sides. C has a curved side."),
+        dict(prompt="Circle the name of the shape.", svg=qshape("rectangle", 120), work=fr(pick("square", "rectangle", "rhombus")), a="rectangle",
+             notes="4 right angles. Opposite sides are equal, but not all 4 sides."),
+        dict(prompt="Circle the name of the shape.", svg=qshape("rhombus", 130), work=fr(pick("square", "rectangle", "rhombus")), a="rhombus",
+             notes="4 equal sides (the ticks), but no right angles."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Circle all the quadrilaterals.",
+             svg=qgrid(["square", "kite", "hexagon", "trapezoid", "triangle", "parallelogram"], per=6, cw=150, ch=170,
+                       rots=[45, 0, 0, 0, 0, 0], s=80), work="", a="A, B, D, F"),
+        dict(prompt="Circle the name of the shape.", svg=qshape("trapezoid", 120, par=True), work=fr(pick("trapezoid", "parallelogram", "kite")),
+             a="trapezoid"),
+        dict(prompt="Circle True or False. A square is a rectangle.", svg=qshape("square", 110), work=TF,
+             a="True. A square has 4 right angles, so it is a special rectangle."),
+        dict(prompt="Write 2 attributes of this shape.", svg=qshape("rectangle", 110), work=frs("It has {B} sides.", "It has {B} right angles."),
+             a="4 sides; 4 right angles"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the name of the shape.", svg=qshape("square", 120), work=fr(pick("square", "rectangle", "rhombus")), a="square"),
+        dict(stars=1, prompt="Circle the name of the shape.", svg=qshape("parallelogram", 100, par=True),
+             work=fr(pick("rhombus", "parallelogram", "trapezoid")), a="parallelogram"),
+        dict(stars=1, prompt="Count the right angles.", svg=qshape("dtrap", 120), work=big("{B} right angles"), a="2"),
+        dict(stars=2, wide=True, prompt="Circle all the rectangles, rhombuses and squares.",
+             svg=qgrid(["rectangle", "kite", "rhombus", "trapezoid", "square", "tallrect"], per=6, cw=150, ch=170,
+                       rots=[0, 0, 0, 0, 45, 0], s=80, marks=True), work="", a="A, C, E, F"),
+        dict(stars=2, prompt="Write 2 attributes of this shape.", svg=qshape("trapezoid", 110, par=True),
+             work=frs("It has {B} sides.", "It has {B} pair of parallel sides."), a="4 sides; 1 pair of parallel sides"),
+        dict(stars=2, prompt="Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.", svg=qshape("rhombus", 110),
+             work=TF + fr("It is a {B}. It has no right angles."), a="False. It is a rhombus."),
+        dict(stars=3, prompt="1. Draw 2 different quadrilaterals. 2. Draw 2 shapes that are not quadrilaterals.", work=draw_space(w=360, h=210),
+             a="for example a square and a kite; a triangle and a pentagon"),
+        dict(stars=3, prompt="A shape has 4 sides and 4 right angles. Its sides are not all equal. Circle the name.",
+             work=mc(["square", "rectangle", "rhombus"]), a="b) rectangle"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle all the rectangles, rhombuses and squares.", svg=qgrid(["square", "trapezoid", "rhombus", "kite"], per=4, cw=170, ch=170, s=80, marks=True),
+             work="", a="A and C"),
+        dict(wide=True, prompt="A shape has 4 equal sides and no right angles. Circle the name.", work=mc(["square", "rhombus", "rectangle"]),
+             a="b) rhombus"),
+    ],
+)
+L["student_intro"] = "In this lesson we will name quadrilaterals. We look at their sides and their angles."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, coins for box 2, a ruler for box 3 and a number line for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 4 · Step 5 · Quadrilaterals"
+L["guide_url"] = "https://drive.google.com/file/d/1FiFkhfj0yHoNiSK5Eg9cUoXVbXH4_qN7/view"
+L["guide"] = guide(
+    one="A quadrilateral is a closed 2D shape with 4 straight sides and 4 vertices; we name each kind by its equal sides, right angles and parallel sides.",
+    dnm="name a shape from ALL its attributes, not one: 4 equal sides with no right angles is a rhombus, not a square. A square is a special rectangle.",
+    model="A property check on each shape: tick marks for equal sides, square marks for right angles, arrows for parallel sides.",
+    avoid="“diamond” (say rhombus); naming a shape from one attribute; measuring angles in degrees.",
+    strands=["multiplication facts (fluency)", "money (last week)", "perimeter (last month)", "rounding (last term)"],
+    checks=["Counts 5 sides.", "A rectangle has 4 right angles.", "Names a triangle."],
+    gate="if sides, vertices and right angles are not secure, count them on shape cards with a right angle checker first.",
+    vocab=[("quadrilateral", "4 straight sides, 4 vertices"), ("parallel", "lines that never meet"), ("right angle", "a square corner")],
+    words=["“How many straight sides? How many vertices?”", "“Are any sides equal? Are there right angles?”", "“How many pairs of parallel sides?”"],
+    routine="Count the sides, mark equal sides and right angles, look for parallel sides, name it, say why.",
+    route=["Quadrilateral or not: 4 straight sides, closed, 4 vertices.", "Rectangle: 4 right angles.", "Square: 4 right angles and 4 equal sides.",
+           "Rhombus: 4 equal sides. Parallelogram: 2 pairs of parallel sides.", "Trapezoid: 1 pair of parallel sides. Kite: 2 pairs of equal sides next to each other.",
+           "Sort, circle all, write attributes, draw."],
+    ido_watch=["<b>Calls a curved shape a quadrilateral:</b> “Are all the sides straight?”",
+               "<b>Calls a rhombus a square:</b> “A square also has 4 right angles. Check the corners.”"],
+    talk="Partner A points to the marks; partner B says “This is a ___ because it has ___.”",
+    wedo_watch=["<b>Misses the turned square:</b> “Turn the page. Count the sides.”",
+                "<b>Says a square is not a rectangle:</b> “Does it have 4 right angles? Then it is a rectangle too.”"],
+    stuck="Sort by one attribute first (right angles: yes or no), then add the next.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep shape cards and a right angle checker on the desk.",
+    skip="Protect: quadrilateral or not, and naming square, rectangle, rhombus. Leave the drawing and the clue item until it is secure.",
+    exits=["A and C.", "b) rhombus."],
+    show="Show a rhombus and a square. “Both have 4 equal sides. Which is the square? How do you know?” (The one with right angles.)",
+    stems="“This is a ___ because it has ___.” “A quadrilateral has 4 straight sides and 4 vertices.”",
+    support="Shape cards, geoboards, dot paper, right angle checkers, rulers.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: quadrilateral, parallel, right angle.",
+                      point="All quadrilaterals have 4 straight sides; their other attributes (equal sides, right angles, parallel sides) give each kind its name.",
+                      ell="Gesture: arms side by side for parallel, arms in an L for a right angle. “Quad means 4.”",
+                      student="“A quadrilateral has 4 straight sides and 4 vertices.” Rehearse: choral, partner, on your own.",
+                      tier2="Give shape cards to touch: count the sides and the vertices with a finger.",
+                      watch="Students who call a rhombus a “diamond”. Response: “We say rhombus.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we count sides.", "A pentagon has 5 straight sides.", ["Touch each side.", "Count: 5."], "Frame: “It has 5 sides.”",
+          "Mark the first side with a dot.", "Counting 4. Response: “Start at the dot.”", tools=[SH("pentagon", show=("sides",))]),
+        N("In this problem we count right angles.", "A rectangle has 4 square corners: 4 right angles.", ["Check each corner.", "Count: 4."],
+          "Frame: “A rectangle has 4 right angles.”", "Use a right angle checker.", "Writing 2. Response: “Check all 4 corners.”",
+          tools=[SH("rectangle", show=("angles",))]),
+        N("In this problem we name a shape.", "3 straight sides: a triangle.", ["Count the sides.", "Circle triangle."], "Frame: “It is a triangle.”",
+          "Count the sides with a finger.", "Circling square. Response: “How many sides?”", tools=[SH("triangle", show=("sides",))]),
+    ],
+    "ido": [
+        N("In this problem we check for a quadrilateral.", "A quadrilateral is closed, with 4 straight sides and 4 vertices. Only A is.",
+          ["Count the sides of A, B, C.", "Check the sides are straight.", "Circle Yes for A only."], "Frame: “A is a quadrilateral because it has 4 straight sides.”",
+          "Trace each side with a finger.", "Yes for C. Response: “Is the top side straight?”", say="“How many straight sides? How many vertices?”",
+          tools=[SH("pentagon", "square", show=("sides", "vertices"))]),
+        N("In this problem we name a rectangle.", "4 right angles and opposite sides equal: a rectangle.", ["Check the corners: 4 right angles.", "Check the sides: not all equal.", "Circle rectangle."],
+          "Frame: “It is a rectangle because it has 4 right angles.”", "Use the checker on each corner.", "Circling square. Response: “Are all 4 sides equal?”",
+          tools=[SH("rectangle")]),
+        N("In this problem we name a rhombus.", "4 equal sides (the ticks) but no right angles: a rhombus.", ["Look at the ticks: 4 equal sides.", "Check the corners: no right angles.", "Circle rhombus."],
+          "Frame: “It is a rhombus because it has 4 equal sides and no right angles.”", "Put the checker on a corner.", "Circling square. Response: “Is there a right angle?”",
+          student="“A rhombus has 4 equal sides.”", tools=[SH("rhombus")]),
+    ],
+    "wedo": [
+        N("In this problem we circle all the quadrilaterals.", "A, B, D and F have 4 straight sides. A is a turned square.",
+          ["Count the sides of each shape.", "Circle every shape with 4 sides."], "Frame: “A is a quadrilateral. It has 4 sides.”",
+          "Write the number of sides under each shape first.", "Missing A or B. Response: “Count the sides. Turning does not change it.”",
+          tools=[SH("square", "kite", "hexagon", "trapezoid", show=("sides",))]),
+        N("In this problem we name a trapezoid.", "Only 1 pair of parallel sides (the arrows): a trapezoid.", ["Find the arrows.", "1 pair of parallel sides.", "Circle trapezoid."],
+          "Frame: “It is a trapezoid because it has 1 pair of parallel sides.”", "Lay 2 pencils on the top and bottom sides.", "Circling parallelogram. Response: “Are the slanted sides parallel?”",
+          tools=[SH("trapezoid")]),
+        N("In this problem we check a statement.", "A rectangle has 4 right angles. A square has 4 right angles too, so it is a rectangle.",
+          ["Say what a rectangle needs.", "Check the square.", "Circle True."], "Frame: “A square is a special rectangle.”", "Check the square's corners with the checker.",
+          "Circling False. Response: “Does it have 4 right angles?”", tools=[SH("square", "rectangle")]),
+        N("In this problem we write attributes.", "An attribute is something true about the shape: 4 sides, 4 right angles.",
+          ["Count the sides: 4.", "Count the right angles: 4."], "Frame: “It has 4 sides. It has 4 right angles.”", "Point to each side, then each corner.",
+          "Writing “it is long”. Response: “Count sides or angles.”", tools=[SH("rectangle")]),
+    ],
+    "youdo": [
+        N("In this problem we name a shape.", "4 equal sides and 4 right angles: a square.", ["1. Look at the ticks.", "2. Look at the corners.", "3. Circle square."],
+          "Frame: “It is a square.”", "Use the checker.", "Circling rhombus. Response: “Are there right angles?”", tell="“Check the sides and the corners.”",
+          tools=[SH("square")]),
+        N("In this problem we name a shape.", "2 pairs of parallel sides, sides not all equal, no right angles: a parallelogram.",
+          ["1. Find the arrows: 2 pairs.", "2. Check the sides: not all equal.", "3. Circle parallelogram."], "Frame: “It is a parallelogram.”",
+          "Lay pencils on each pair of sides.", "Circling rhombus. Response: “Are all 4 sides equal?”", tell="“Look for the arrows.”", tools=[SH("parallelogram")]),
+        N("In this problem we count right angles.", "Only the 2 left corners are square: 2 right angles.", ["1. Check each corner.", "2. Count the square marks."],
+          "Frame: “It has 2 right angles.”", "Put the checker in each corner.", "Writing 4. Response: “Check the slanted corners.”",
+          tell="“Check all 4 corners.”", tools=[SH("trapezoid", show=("angles",))]),
+        N("In this problem we circle all the rectangles, rhombuses and squares.", "A and F are rectangles, C is a rhombus, E is a turned square.",
+          ["1. Check each shape for right angles.", "2. Check for 4 equal sides.", "3. Circle the ones that fit."], "Frame: “E is a square. It is turned.”",
+          "Cross out the shapes that are not quadrilaterals first.", "Circling the kite. Response: “Are its 4 sides equal?”",
+          tell="“Circle all. A turned shape keeps its name.”", tools=[SH("rectangle", "rhombus", "square", "kite")]),
+        N("In this problem we write attributes.", "A trapezoid has 4 sides and exactly 1 pair of parallel sides.", ["1. Count the sides.", "2. Count the pairs of arrows."],
+          "Frame: “It has 1 pair of parallel sides.”", "Lay 2 pencils on the arrows.", "Writing 2 pairs. Response: “Are the slanted sides parallel?”",
+          tell="“Count sides, then parallel pairs.”", tools=[SH("trapezoid")]),
+        N("In this problem we explain Tiny's mistake.", "4 equal sides but no right angles: a rhombus, not a square.",
+          ["1. Check the corners.", "2. Circle False.", "3. Write rhombus."], "Frame: “It is a rhombus. It has no right angles.”", "Use the checker on a corner.",
+          "Agreeing with Tiny. Response: “What else does a square need?”", tell="“A square needs right angles too.”", tools=[SH("rhombus", "square")]),
+        N("In this problem we draw shapes.", "Quadrilaterals have 4 straight sides; the others must not (3 sides, 5 sides).",
+          ["1. Join 4 dots for a quadrilateral.", "2. Draw a different one.", "3. Join 3 or 5 dots for the others."],
+          "Frame: “This is a quadrilateral. It has 4 sides.”", "Use a geoboard first, then copy it.", "Drawing 2 rectangles of the same kind. Response: “Make them different.”",
+          tell="“Use a ruler. Join the dots.”", reveals="Knows the definition well enough to make examples. Skip if overloaded.", tools=[{"k": "dots"}]),
+        N("In this problem we use clues.", "4 right angles but the sides are not all equal: a rectangle.", ["1. Read each clue.", "2. Cross out the shapes that do not fit.", "3. Circle b."],
+          "Frame: “It is a rectangle because ___.”", "Hold shape cards; remove each card a clue rules out.", "Circling square. Response: “Are the sides all equal?”",
+          tell="“Check every clue.”", reveals="Names a shape from its attributes. Skip if overloaded.", tools=[SH("square", "rectangle", "rhombus")]),
+    ],
+    "exit": [
+        N("In this problem we circle all the rectangles, rhombuses and squares.", "A is a square, C is a rhombus.", ["Check each shape."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Circling the kite. Note it.", reveals="Sorts quadrilaterals by attributes."),
+        N("In this problem we name a shape from clues.", "4 equal sides, no right angles: rhombus.", ["Read the clues."], "Read the question aloud.",
+          "Read aloud.", "Circling square. Note it.", reveals="Uses all the attributes, not one."),
+    ],
+})

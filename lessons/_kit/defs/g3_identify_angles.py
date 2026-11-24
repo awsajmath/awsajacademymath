@@ -73,8 +73,8 @@ L = dict(
              a="False. B is acute: the size of the turn matters, not the length of the lines."),
     ],
     exit=[
-        dict(wide=True, prompt="Write acute, right or obtuse for each angle.", svg=angles_row([(40, 0), (90, 0), (130, 0)], R=110, cols=3),
-             work=frs("A: {B}", "B: {B}", "C: {B}"), a="A acute, B right, C obtuse"),
+        dict(wide=True, prompt="Circle acute, right or obtuse for each angle.", svg=angles_row([(40, 0), (90, 0), (130, 0)], R=110, cols=3),
+             work="".join(fr(f"{x}&nbsp; " + KIND) for x in "ABC"), a="A acute, B right, C obtuse"),
         dict(wide=True, prompt="Circle True or False. An acute angle is a greater turn than a right angle.", work=TF,
              a="False. An acute angle is less than a quarter turn."),
     ],
