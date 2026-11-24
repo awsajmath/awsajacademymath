@@ -133,7 +133,7 @@ def build(L):
     ex = ""
     for i, p in enumerate(L["exit"]):
         v = visual(p, "evis") if p.get("img") else ""
-        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or "<div class=frame>" + lines_html(plain(p["work"])) + "</div>"}</div>'
+        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or ("<div class=frame>" + lines_html(plain(p["work"])) + "</div>" if p.get("work") else "")}</div>'
     S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need one more day.</div>',
                    "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in L["exit"]), " | ".join(p["a"] for p in L["exit"])))
     return S

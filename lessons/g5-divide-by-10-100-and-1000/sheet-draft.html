@@ -153,12 +153,12 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
 /* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
    5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
    digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
-.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(5 * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(var(--gr, 5) * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
 .warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(var(--grs, 4) * var(--sq) + 0.6mm); }
 /* page 1 too tall: t1 then t2 tighten page 1 only */
 .p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
