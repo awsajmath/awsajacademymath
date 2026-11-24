@@ -137,8 +137,7 @@
    "title": "Count in 3s",
    "path": "lessons/g1-count-in-3s/",
    "sheet": "lessons/g1-count-in-3s/sheet.pdf",
-   "extra": "lessons/g1-count-in-3s/extra.pdf",
-   "slides": 21,
+   "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 16",
    "ccss": "1.NBT.A.1"
   },
@@ -810,8 +809,7 @@
    "title": "Number line to 1,000",
    "path": "lessons/g3-number-line-to-1000/",
    "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
-   "extra": "lessons/g3-number-line-to-1000/extra.pdf",
-   "slides": 21,
+   "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
@@ -1116,7 +1114,7 @@
    "path": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
    "sheet": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/sheet.pdf",
    "extra": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/extra.pdf",
-   "slides": 19,
+   "slides": 17,
    "wrm": "Custom CCSS lesson · #47",
    "ccss": "4.MD.A.1"
   },
@@ -2013,7 +2011,8 @@
    "title": "Write number sentences",
    "path": "lessons/k-write-number-sentences/",
    "sheet": "lessons/k-write-number-sentences/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-write-number-sentences/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
   },
