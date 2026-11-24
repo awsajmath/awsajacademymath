@@ -100,7 +100,8 @@ def pairs(n, r=15, gap=8, color=BLUE, left_color=RED, per_row=None, ring=True):
     k = n // 2
     cw = 2 * r + gap + 10
     body = ""
-    per_row = per_row or (k + (n % 2))
+    cols = k + (n % 2)
+    per_row = per_row or (cols if cols <= 5 else (cols + 1) // 2)
     for i in range(k + (n % 2)):
         x = 6 + (i % per_row) * cw + r + 4
         y0 = 6 + (i // per_row) * (4 * r + 3 * gap + 16) + r + 4
@@ -144,10 +145,10 @@ def rclock(h=None, m=0, r=110, show=True, blanks=(), hands=True):
         r1 = r - (10 if long else 5)
         body += (f'<line x1="{c + r1 * math.sin(a):.1f}" y1="{c - r1 * math.cos(a):.1f}" x2="{c + (r - 2) * math.sin(a):.1f}" '
                  f'y2="{c - (r - 2) * math.cos(a):.1f}" stroke="{INK}" stroke-width="{2.4 if long else 1}"/>')
-    fs = r * 0.2
+    fs = r * 0.155
     for hh in range(1, 13):
         a = math.radians(hh * 30)
-        rr = r - fs * 1.35
+        rr = r * 0.72
         x, y = c + rr * math.sin(a), c - rr * math.cos(a)
         if hh in blanks:
             bw, bh = fs * 2.1, fs * 1.3
