@@ -1,0 +1,222 @@
+"""PK4 · Identify and name shapes with 4 sides (WRM Reception Autumn Block 6 Step 1).
+Sources: the teaching slides (a square: 4 sides; a rectangle: 4 sides; sort shapes into 4 sides / not 4 sides, a turned
+square in the 4 sides hoop), the step page (notes and guidance, key questions, sentence stems, adult-led learning: explore
+squares and rectangles in different orientations, Bear in a Square, hide and find shapes and sort them into 2 hoops, build
+squares and rectangles with craft sticks) and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import line_of, frame, side, stack, caption, one, hoops2, drawbox, INK
+from defs._pk_b3 import V, opts, shape, outline, SQ, RC
+import svg
+
+F = lambda s: frame(s, pad=10)
+
+
+def _sticks(n_sides, s=150):
+    """craft sticks laid out as a square (4) with the sticks drawn thick and brown."""
+    c = 'stroke="#c58b4a" stroke-width="12" stroke-linecap="round"'
+    a, b = 14, s - 14
+    sides = [(a, a, b, a), (b, a, b, b), (b, b, a, b), (a, b, a, a)][:n_sides]
+    return svg._svg(s, s, "".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" {c}/>' for x1, y1, x2, y2 in sides))
+
+
+def _lines():
+    """a straight line and a curved line (straight or round?)."""
+    st = svg._svg(170, 110, f'<line x1="15" y1="55" x2="155" y2="55" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>')
+    cu = svg._svg(170, 110, f'<path d="M15,85 Q85,-15 155,85" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>')
+    return opts(st, cu, gap=30)
+
+
+def _count_sides(kind, s=150, col=None):
+    """a shape with the numbers 1 to 4 beside its sides (counting the sides)."""
+    sh = shape(kind, s, col)
+    w, h = float(sh.split('width="')[1].split('"')[0]), float(sh.split('height="')[1].split('"')[0])
+    m = 40
+    body = f'<svg x="{m}" y="{m}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">' + sh.split('>', 1)[1].rsplit('</svg>', 1)[0] + '</svg>'
+    t = lambda x, y, n: f'<text x="{x}" y="{y}" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#2f6fd1" text-anchor="middle">{n}</text>'
+    body += t(m + w / 2, m - 8, 1) + t(m + w + 22, m + h / 2 + 11, 2) + t(m + w / 2, m + h + 34, 3) + t(m - 20, m + h / 2 + 11, 4)
+    return svg._svg(w + 2 * m, h + 2 * m, body)
+
+
+L = dict(
+    id="PK_Identify_and_name_shapes_with_4_sides", warm_h=30, check_h=46,
+    tools=["shapes2d", "counters", "grid"],
+    grade="PK4",
+    title="Identify and name shapes with 4 sides",
+    ican="I can find and name squares and rectangles.",
+    ccss="K.G.A.2",
+    wrm="WRM Reception · Autumn Block 6 · Step 1",
+    warm_domains=["Number", "Size"],
+    prereq=[
+        dict(q=f'Count the cubes. Touch each one.{V(line_of("cube", 4, s=72, gap=24))}', a="4", slide="Count the cubes. Touch each one."),
+        dict(q=f'Circle the <b>straight</b> line.{V(_lines())}', a="the first line (it is straight)", slide="Circle the straight line."),
+    ],
+    intro=dict(
+        vocab=[("square", "4 sides, all the same length"), ("rectangle", "4 sides: 2 long, 2 short"), ("side", "a straight edge of a shape")],
+        svg=side(caption(shape("square", 120), "square"), caption(shape("rect", 120), "rectangle"), gap=60),
+        rule="Squares and rectangles have 4 straight sides and 4 corners.",
+        stem="This shape is a ___. It has 4 sides.",
+    ),
+    ido=[
+        dict(prompt="Count the sides of the square.", svg=_count_sides("square", 170),
+             a="4 sides. “This shape is a square. It has 4 sides.”",
+             notes="SHOW a real thin square tile. SAY: 'This is a square.' Trace each side with a finger: 'Side 1, 2, 3, 4.' "
+                   "Touch each corner: 'Corner 1, 2, 3, 4.' All say: 'This shape is a square. It has 4 sides.'"),
+        dict(prompt="Count the sides of the rectangle.", svg=_count_sides("rect", 170),
+             a="4 sides. “This shape is a rectangle. It has 4 sides.”",
+             notes="SHOW a rectangle tile. Trace and count: '1, 2, 3, 4. A rectangle has 4 sides too.' Point: '2 long sides, 2 short sides.' "
+                   "All say: 'This shape is a rectangle. It has 4 sides.'"),
+    ],
+    wedo=[
+        dict(prompt="Find the shapes with 4 sides.", svg=side(shape("square", 90), shape("circle", 90), shape("tall", 90), shape("tri", 90), shape("rect", 90), gap=30),
+             a="the square, the tall rectangle and the wide rectangle",
+             notes="Put real shapes on the carpet. A child picks one up and traces it: 'How many sides?' Count together. "
+                   "ASK: 'Does it have 4 sides?' Put the 4-sided shapes in a hoop. All say: 'It has 4 sides.'"),
+        dict(prompt="Sort the shapes: 4 sides or not 4 sides.", svg=hoops2(labels=(shape("square", 46), shape("circle", 46)), w=240, h=140,
+                                                                          inside=((shape("rect", 60), shape("square", 54, rot=45)), (shape("circle", 56), shape("tri", 56)))),
+             a="4 sides: the rectangle and the turned square. Not 4 sides: the circle and the triangle.",
+             notes="Lay out 2 hoops. Hold up each shape. Count the sides together, then a child puts it in a hoop. "
+                   "ASK: 'Why does it go here?' Frame: 'It has 4 sides.' / 'It does not have 4 sides.'"),
+        dict(prompt="Count the sides. Is it still a square?", svg=side(shape("square", 120), shape("square", 110, rot=45), gap=60),
+             a="Yes. It still has 4 sides. It is still a square.",
+             notes="SHOW a square tile. Turn it onto its corner. ASK: 'Is it still a square?' Count the sides: '1, 2, 3, 4.' "
+                   "SAY: 'We turned it. It is still a square.' Turn it back and forth."),
+        dict(prompt="Count the sticks. Make a square.", svg=side(_sticks(4), shape("square", 120), gap=60),
+             a="4 sticks make a square.",
+             notes="Give each pair 4 craft sticks. SAY: 'Make a square.' Count the sticks: '4 sticks, 4 sides.' "
+                   "ASK: 'Can you make a rectangle?' (use 2 long and 2 short sticks)."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the square.", svg=opts(shape("circle", 100), shape("square", 100), shape("tri", 100), write=True),
+             a="the square (in the middle)"),
+        dict(stars=1, prompt="Color the shapes with 4 sides.", svg=opts(shape("rect", 96, fill=False), shape("circle", 96, col="white"), shape("square", 96, fill=False), write=True),
+             a="the rectangle and the square"),
+        dict(stars=2, prompt="Circle the rectangle.", svg=opts(shape("square", 100), shape("tri", 100), shape("tall", 100), write=True),
+             a="the tall rectangle (on the right)"),
+        dict(stars=3, prompt="Draw a shape with 4 sides.", svg=drawbox(320, 200),
+             a="a square or a rectangle (4 straight sides)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle the shapes with 4 sides.", svg=side(shape("square", 110), shape("circle", 110), shape("rect", 110), shape("tri", 110), gap=50, write=True), work="",
+             a="the square and the rectangle; the child counts 4 sides on the rectangle"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+L["warm4"] = [
+    dict(q=f'Count the apples.{V(line_of("apple", 3, s=80, gap=28))}', a="3", slide="Count the apples.", strand="Number", when="last month", calc=False),
+    dict(q=f'Circle the <b>big</b> teddy.{V(opts(one("teddy", 60), one("teddy", 120), gap=40))}', a="the big teddy (on the right)",
+         slide="Circle the big teddy.", strand="Size", when="last term", calc=False),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
+L["student_intro"] = "In this lesson we will find squares and rectangles. We will count 4 sides."
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 6 · Step 1 · Identify and name shapes with 4 sides"
+L["guide_url"] = "https://drive.google.com/file/d/1fI4okd7tT6ENndtf1GS1moVzY-wo-8tV/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Squares and rectangles both have 4 straight sides and 4 corners. Children say: “This shape is a ___. It has 4 sides.”</p>
+<div class="dnm"><b>Do not miss:</b> show shapes turned different ways. A turned square is still a square.</div>
+<h4>Key model</h4><p>Real thin shape tiles: trace each side with a finger and count to 4.</p>
+<h4>Avoid</h4><p>The word “vertex”. Defining a square as “not a rectangle”.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: counting to 3, big and small.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 4 cubes.</li><li>Point to the straight line.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot touch-count to 4, give a real square tile and count the 4 sides one by one before any naming.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>square</b> = 4 sides, all the same length</li><li><b>rectangle</b> = 4 sides: 2 long, 2 short</li><li><b>side</b> = a straight edge</li></ul>
+<h4>Teacher words</h4><ul><li>“Touch and count the sides.”</li><li>“Is this side straight?”</li><li>“Does it have 4 sides?”</li></ul>
+<h4>Resources</h4><p>Thin square and rectangle tiles, circles and triangles, 2 hoops, craft sticks, Bear in a Square (book).</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Trace and count the sides of a square: 4.</li><li>Trace and count the sides of a rectangle: 4.</li><li>Say the stem each time.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts a side twice:</b> “Start at the top. Touch each side once.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Find the 4-sided shapes, sort into 2 hoops, turn a square, make a square with 4 sticks.</p>
+<h4>Watch for</h4><ul><li><b>Sorts by color or size:</b> “Count the sides. Sort by that.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Shape tiles on the tables. Check every child's first ★ within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: find the square, find the rectangle. Leave the drawing (★★★) for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child circles the square and the rectangle.</li><li>Child touches and counts the sides of the rectangle: 4.</li></ul>
+<h4>Show call</h4><p>Hold up a square, a rectangle and a triangle. “Which 2 have 4 sides? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“This shape is a ___.” “It has 4 sides.”</p><h4>Support</h4><p>A real shape tile to hold and trace.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning.",
+                      tier2="Read every question aloud. Let children point before they circle. Help: touch each apple; hold up a big and a small teddy.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="We count the cubes.", steps=["Touch each cube once.", "Say one number for each cube.", "Say the last number: 4."],
+        tools=[{"k": "counters", "n": 4, "color": "red"}],
+        point="Count to 4, touching each once.", say="“How many cubes?”", ell="Frame: “There are 4 cubes.”",
+        tier2="Move each cube as you count it.", watch="Touching a cube twice. Response: “One number for each cube.”"),
+    _gd(intro="We find the straight line.", steps=["Run a finger along each line.", "Say: “straight” or “round”.", "Circle the straight line."],
+        tools=[{"k": "shapes2d"}],
+        point="A straight side does not bend.", say="“Is it straight or round?”", ell="Gesture: flat hand for straight, curved hand for round.",
+        tier2="Give a ruler (straight) and a hoop (round) to feel.", watch="Circling the curve. Response: “Run your finger. Does it bend?”",
+        stuck="Gate: if a child cannot tell straight from round, trace a square tile and a circle tile first."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Squares and rectangles have 4 straight sides.",
+                       ell="Pre-teach 3 words: square, rectangle, side. Point to each picture and say it; children repeat.",
+                       student="“This shape is a ___. It has 4 sides.” Rehearse: choral, partner, on your own.",
+                       tier2="Hold a real tile: trace each side, count, say “4 sides”.")
+for p, g in zip(L["ido"], [
+    _gd(intro="Here is a square. We count its sides.",
+        steps=["Trace side 1 with a finger.", "Trace sides 2, 3 and 4.", "Say: “This shape is a square. It has 4 sides.”"],
+        tools=[{"k": "shapes2d", "shape": "square"}],
+        point="A square has 4 straight sides.", say="“Touch and count the sides.”", student="“It has 4 sides.”",
+        ell="Point to each side and say “side”.", tier2="Trace a real square tile.",
+        watch="Missing a side. Response: “Start here. Go all the way round.”"),
+    _gd(intro="Here is a rectangle. We count its sides.",
+        steps=["Trace each side: 1, 2, 3, 4.", "Point to the 2 long sides and the 2 short sides.", "Say: “This shape is a rectangle. It has 4 sides.”"],
+        tools=[{"k": "shapes2d", "shape": "rectangle"}],
+        point="A rectangle has 4 sides too.", say="“How many sides?”", student="“It has 4 sides.”",
+        ell="Gesture long and short with your hands.", tier2="Trace a real rectangle tile.",
+        watch="Saying a rectangle is not 4 sides. Response: “Count with me: 1, 2, 3, 4.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="We find the shapes with 4 sides.",
+        steps=["Point to one shape.", "Count its sides.", "Say: “4 sides” or “not 4 sides”."],
+        tools=[{"k": "shapes2d"}],
+        point="Count the sides to find squares and rectangles.", say="“Does it have 4 sides?”", student="“It has 4 sides.”",
+        ell="Forced choice: “4 sides or not 4 sides?”", tier2="Hold each real shape and trace it.",
+        watch="Choosing by color. Response: “Count the sides.”"),
+    _gd(intro="We sort the shapes into 2 hoops.",
+        steps=["Hold up a shape.", "Count the sides.", "Put it in a hoop.", "Say why."],
+        tools=[{"k": "shapes2d"}],
+        point="Sort by the number of sides.", say="“Which hoop? Why?”", student="“It has 4 sides.”",
+        ell="Frame: “It has / does not have 4 sides.”", tier2="Start with a square and a circle only.",
+        watch="Putting the turned square in the wrong hoop. Response: “Count its sides. 4.”"),
+    _gd(intro="We turn the square. Is it still a square?",
+        steps=["Count the sides of the square: 4.", "Turn it.", "Count again: 4.", "Say: “It is still a square.”"],
+        tools=[{"k": "shapes2d", "shape": "square"}],
+        point="Turning a shape does not change it.", say="“Is it still a square?”", student="“It is still a square.”",
+        ell="Act it out: turn your hand.", tier2="Turn a real tile slowly.",
+        watch="Calling it a diamond. Response: “Count the sides. It is a square on its corner.”"),
+    _gd(intro="We make a square with sticks.",
+        steps=["Take 4 sticks.", "Join the ends.", "Count the sides: 4."],
+        tools=[{"k": "shapes2d", "shape": "square"}],
+        point="4 sticks make 4 sides.", say="“How many sticks do we need?”", student="“4 sticks.”",
+        ell="Count the sticks aloud together.", tier2="Lay sticks on a drawn square outline.",
+        watch="Leaving gaps. Response: “The ends touch at the corners.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the square.",
+        steps=["Look at each shape.", "Count the sides.", "Circle the square."],
+        tools=[{"k": "shapes2d"}],
+        point="Find the square.", ell="Say: “This shape is a square.”", tier2="Give a real square tile to match.",
+        tell="“Count the sides.”", watch="Circling the circle. Response: “Does it have sides?”"),
+    _gd(intro="In this problem we color the shapes with 4 sides.",
+        steps=["Count the sides of each shape.", "Color the shapes with 4 sides."],
+        tools=[{"k": "shapes2d"}],
+        point="Color every shape with 4 sides.", ell="Frame: “It has 4 sides.”", tier2="Put a finger on each side and count.",
+        tell="“There are 2 shapes with 4 sides.”", watch="Coloring only the square. Response: “Count the rectangle's sides.”"),
+    _gd(intro="In this problem we find the rectangle.",
+        steps=["Count the sides of each shape.", "Find 2 long sides and 2 short sides.", "Circle the rectangle."],
+        tools=[{"k": "shapes2d"}],
+        point="★★ A tall rectangle is still a rectangle.", ell="Frame: “This shape is a rectangle.”", tier2="Match with a real rectangle tile, turned up.",
+        tell="“Look for 2 long sides.”", watch="Circling the square. Response: “Are all the sides the same?”"),
+    _gd(intro="In this problem we draw a shape with 4 sides.",
+        steps=["Draw 1 straight side.", "Draw 3 more sides.", "Count the sides: 4."],
+        tools=[{"k": "grid"}],
+        point="★★★ Draw 4 straight sides that join.", ell="Frame: “I drew a ___.”", tier2="Trace round a tile first.",
+        tell="“Use straight lines.”", watch="Drawing a circle. Response: “Make straight sides.”", reveals="Draws a closed 4-sided shape."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="Find the shapes with 4 sides.",
+        steps=["Point to each shape.", "Count its sides.", "Circle the square and the rectangle.", "Touch and count the rectangle's sides."],
+        tools=[{"k": "shapes2d"}],
+        point="Find and name squares and rectangles.", reveals="Circles both 4-sided shapes and counts 4 on the rectangle.",
+        ell="Frame: “This shape is a ___. It has 4 sides.”", tier2="Let the child hold real tiles.",
+        watch="Circling only the square. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g

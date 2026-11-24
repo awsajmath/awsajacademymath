@@ -267,7 +267,7 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
-.cell.calcA .cband > .dtag { position: absolute; right: 3mm; top: 2mm; float: none; }
+.cell.calcA .cband > .dtag { display: block; float: none; text-align: right; line-height: 1; margin: 0 1mm 0 0; }
 .cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
 .cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
 .cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
@@ -275,7 +275,8 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
-.box, .box.sm { height: calc(var(--ah) * var(--k)); }
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); }
+.frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
 .exitblk.exsm { --k: .88; }
@@ -433,7 +434,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     w = max(_em(_text(text)), 2) * 1.12
     f = min(.62 * H_, (avail - 13) / w)                                # type: big, but the line fits the band
     rows = calc_rows(_text(text))
-    band = f * 1.3 + 4 + (6 if prompt else 0)
+    band = f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
             f'<div class="cband"><span class="num">{num}</span>{tag}{pr}<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{text}</p></div>'
@@ -726,7 +727,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         lead = re.match(r'^((?:[^<]|</?b>){4,}?[.?!:])\s+(.+)$', units[0], re.S) if units else None
         if lead and 'box' in lead.group(2): units[:1] = [lead.group(1), lead.group(2)]   # "Count in 3s." | "12, 15, 18, _"
         if len(units) > 1 and 'box' not in units[0] and not re.search(r'\d', _text(units[0])): units[0] = f'{units[0]}'
-        out, widest, total = [], 0, 0
+        out, widest, total, parts = [], 0, 0, []
         for u in units:
             txt = _text(_BOXT.sub(' ', u)).replace('&nbsp;', ' ')
             nums = re.findall(r'\d[\d,.]*', txt)
@@ -734,24 +735,29 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             if re.search(r'[+×]', txt): nd += 1
             bw = _box_em(nd)
             nb = len(_BOXT.findall(u))
-            bwf = max(bw, .75 * H_ / F) if nb else bw               # boxes never print under 3/4 of the grade's height
+            bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1):
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
                 u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
-                w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bw + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
-                out.append(f'<span class="u wd">{u}</span>')
+                w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
+                out.append(f'<span class="u wd{"" if nb else " lead"}">{u}</span>')
+                if not nb: parts.append((w, 0, 0))
             else:
                 w = _em(txt) + nb * (bwf + .3)
+                parts.append((_em(txt), nb, bw))
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
-        wordy = any('u wd' in o for o in out)
+        wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         f = F * (wr if wordy else 1)                                  # sentence words print smaller; boxes keep their height
         if wordy and total * 1.08 * f > avail: f = max(min(f, 2 * avail / (total * 1.08)), .5 * F)   # at most 2 lines
-        need = widest * 1.08 * f
-        if need > avail:
-            f = avail / (widest * 1.08)
-            if f < .75 * F * (.75 if wordy else 1): fits[0] = False
+        floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
+        def need(f): return max([1.08 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+        if need(f) > avail:
+            if wordy: f = avail / (widest * 1.08)
+            else:
+                while need(f) > avail and f > .3 * F: f *= .97
+            if f < .75 * F * (.75 if wordy else 1) or need(f) > avail * 1.02: fits[0] = False
         html = "".join(out)
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
@@ -761,9 +767,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             w, h = float(b.group(1)), float(b.group(2)) if b.group(2) else 1.3
             if kind != 'big' and not b.group(2):
                 hh = f'max(calc(var(--bh) * 1.25 * var(--k)), {hmin:.1f}mm)'   # frames: no box under the grade's height
-                return f'style="width:min(max({w:.2f}em, {.75 * hmin:.1f}mm), calc(2.1 * {hh}));height:{hh}"'
-            hh = f'max({h:.2f}em, {hmin:.1f}mm)'
-            return f'style="width:min({w:.2f}em, calc(2.1 * {hh}));height:{hh}"'
+            else: hh = f'max({h:.2f}em, {hmin:.1f}mm)'
+            # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
+            return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         return f'<p class="ans {kind}{extra}" style="font-size:calc({f:.2f}mm * var(--k))">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
@@ -804,8 +810,8 @@ def _half_too_small(cell, grade, half=84):
         if not vb: continue
         W, Hh = float(vb.group(1)), float(vb.group(2))
         hs, _ = _cells(svg)
-        if hs and min(hs) * half / W < D: return True
-        if W / Hh > 5: return True
+        if hs and min(hs) * half / W < .85 * D: return True
+        if W / Hh > 6: return True
     return False
 
 

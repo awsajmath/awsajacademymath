@@ -65,18 +65,18 @@ L = dict(
                    "then put the next 2: shell, feather. All say the pattern aloud to the end."),
     ],
     youdo=[
-        dict(stars=1, prompt="Color the next cube.", svg=train(AB(RED, BLU), s=74, blanks=1, write=True),
+        dict(stars=1, prompt="Color the next cube.", svg=train(AB(RED, BLU), s=74, blanks=1),
              a="red"),
         dict(stars=1, prompt="Circle what comes next.",
-             svg=stack(row(["ball", "car", "ball", "car", "ball"], s=84, blanks=1), choose(["ball", "car"], s=84, write=False), gap=30),
+             svg=side(row(["ball", "car", "ball", "car", "ball"], s=70, blanks=1), choose(["ball", "car"], s=60, gap=14, write=False), gap=50),
              a="the car"),
-        dict(stars=2, prompt="Color to copy the pattern.", svg=stack(train(AB(RED, YEL), s=66), train([], s=66, blanks=6), gap=30, write=True),
-             a="red, yellow, red, yellow, red, yellow"),
+        dict(stars=2, prompt="Color to copy the pattern.", svg=side(train(AB(RED, YEL, 2), s=64), train([], s=64, blanks=4), gap=60, write=True),
+             a="red, yellow, red, yellow"),
         dict(stars=3, prompt="Draw the next 2.", svg=row(AB("counter", "ring"), s=74, blanks=2, q=False, write=True),
              a="a dot, then a ring (red counter, then empty circle)"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy the train. Add the next cube.", svg=stack(train([RED, BLU, RED, BLU], s=80), train([], s=80, blanks=5), gap=30),
+        dict(wide=True, prompt="Copy the train. Add the next cube.", svg=stack(train([RED, BLU, RED, BLU], s=64), train([], s=64, blanks=5), gap=24),
              work="", a="red, blue, red, blue, then red. “The red comes next.”"),
     ],
 )

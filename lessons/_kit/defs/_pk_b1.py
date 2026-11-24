@@ -233,6 +233,11 @@ def find_row(tkind, kinds, s=80, ts=100, tcol=None, cols=None):
     return _w(stack(target(tkind, ts, tcol), choose(kinds, s=s, col=cols, write=False), gap=26))
 
 
+def find_side(tkind, kinds, s=84, ts=96, tcol=None, cols=None):
+    """the target on the left, the boxed choices on the right (short, for the check row)."""
+    return side(target(tkind, ts, tcol), choose(kinds, s=s, col=cols, write=False), gap=44)
+
+
 def shadow(kind, s=90):
     return one("shadow_" + kind, s)
 
@@ -243,14 +248,15 @@ def lunchbox(items, W=300, H=170, s=64, gap=None, col="#8cc63f", blank=0):
     gap = gap if gap is not None else (W - 40 - n * s) / max(n - 1, 1)
     body = ""
     x0 = 20 + s / 2
+    cy = H * 0.58 - s / 2
     for i, k in enumerate(list(items) + [None] * blank):
         cx = x0 + i * (s + gap)
         if k:
-            body += pkpic(k, cx, H * 0.36, s)
+            body += pkpic(k, cx, cy, s)
         else:
-            body += f'<circle cx="{cx}" cy="{H*0.36}" r="{s/2}" fill="white" stroke="{GREY}" stroke-width="3" stroke-dasharray="8 6"/>'
-    body += (f'<path d="M4,{H*0.42} L{W-4},{H*0.42} L{W-22},{H-4} L22,{H-4} Z" fill="{col}" stroke="{INK}" stroke-width="2.8" opacity="0.95"/>'
-             f'<line x1="10" y1="{H*0.52}" x2="{W-10}" y2="{H*0.52}" stroke="#5d8f22" stroke-width="3"/>')
+            body += f'<circle cx="{cx}" cy="{cy}" r="{s/2}" fill="white" stroke="{GREY}" stroke-width="3" stroke-dasharray="8 6"/>'
+    body += (f'<path d="M4,{H*0.5} L{W-4},{H*0.5} L{W-22},{H-4} L22,{H-4} Z" fill="{col}" stroke="{INK}" stroke-width="2.8"/>'
+             f'<line x1="10" y1="{H*0.6}" x2="{W-10}" y2="{H*0.6}" stroke="#5d8f22" stroke-width="3"/>')
     return svg._svg(W, H, body)
 
 

@@ -46,7 +46,7 @@ DASHB = f'fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"'
 def row(kinds, s=80, gap=18, col=None, blanks=0, q=True, write=False):
     """pictures in a line (a pattern), then `blanks` dashed boxes to draw in (with a ? when q)."""
     cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)
-    body = "".join(pkpic(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s, c) for i, (k, c) in enumerate(zip(kinds, cols)))
+    body = "".join(apic(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s, c) for i, (k, c) in enumerate(zip(kinds, cols)))
     for j in range(blanks):
         x = 4 + (len(kinds) + j) * (s + gap)
         body += f'<rect x="{x}" y="4" width="{s}" height="{s}" rx="10" {DASHB}/>'
@@ -102,12 +102,28 @@ def _sq(cx, cy, h, col):
     return f'<rect x="{cx-h*0.8}" y="{cy-h*0.8}" width="{h*1.6}" height="{h*1.6}" rx="4" fill="{col or "#ffd84a"}" {K}/>'
 
 
-ACT = {"clap": _clap, "jump": _jump}
+def _bowl(cx, cy, h, col):
+    return (f'<path d="M{cx-h*0.95},{cy-h*0.2} L{cx+h*0.95},{cy-h*0.2} Q{cx+h*0.85},{cy+h*0.75} {cx},{cy+h*0.75} Q{cx-h*0.85},{cy+h*0.75} {cx-h*0.95},{cy-h*0.2} Z" fill="{col or "#9ecbe8"}" {K}/>'
+            f'<ellipse cx="{cx}" cy="{cy-h*0.2}" rx="{h*0.95}" ry="{h*0.16}" fill="#d6ecfa" {K}/>')
+
+
+def _spoon(cx, cy, h, col):
+    return (f'<line x1="{cx-h*0.85}" y1="{cy+h*0.7}" x2="{cx+h*0.2}" y2="{cy-h*0.25}" stroke="#9aa3ad" stroke-width="{h*0.16}" stroke-linecap="round"/>'
+            f'<ellipse cx="{cx+h*0.45}" cy="{cy-h*0.48}" rx="{h*0.42}" ry="{h*0.28}" fill="#c9ccd1" {K} transform="rotate(-45 {cx+h*0.45} {cy-h*0.48})"/>')
+
+
+def _mug(cx, cy, h, col):
+    return (f'<path d="M{cx+h*0.45},{cy-h*0.35} Q{cx+h*1.0},{cy-h*0.35} {cx+h*0.95},{cy+h*0.05} Q{cx+h*0.9},{cy+h*0.35} {cx+h*0.42},{cy+h*0.3}" fill="none" stroke="{INK}" stroke-width="{h*0.1}"/>'
+            f'<path d="M{cx-h*0.7},{cy-h*0.6} L{cx+h*0.55},{cy-h*0.6} L{cx+h*0.42},{cy+h*0.7} L{cx-h*0.57},{cy+h*0.7} Z" fill="{col or "white"}" {K}/>')
+
+
+ACT = {"clap": _clap, "jump": _jump, "bowl": _bowl, "spoon": _spoon, "mug": _mug}
 
 
 def apic(kind, cx, cy, s, col=None):
     """pkpic plus action pictures (clap, jump) and a square tile."""
-    if kind in ACT: return ACT[kind](cx, cy, s / 2)
+    if kind in ("clap", "jump"): return ACT[kind](cx, cy, s / 2)
+    if kind in ACT: return ACT[kind](cx, cy, s / 2, col)
     if kind == "square": return _sq(cx, cy, s / 2, col)
     return pkpic(kind, cx, cy, s, col)
 
@@ -343,3 +359,20 @@ def kebab(kinds, s=80):
             f'<polygon points="{W-4},{s/2+6} {W-22},{s/2} {W-22},{s/2+12}" fill="#b07a3a"/>')
     body += "".join(pkpic(k, 30 + s / 2 + i * (s + 6), s / 2 + 6, s) for i, k in enumerate(kinds))
     return svg._svg(W, s + 12, body)
+
+
+def pcard(inner, size=150):
+    """a square picture card (all cards the same size), flat."""
+    return flat(A.card(inner, size=size))
+
+
+def dice(n, s=110):
+    return A.dice(n, s=s)
+
+
+def numcards(nums, gap=30, **k):
+    return flat(A.numcards(nums, gap=gap, write=False, **k))
+
+
+def ff(n, s=70, kind="counter", col=None):
+    return A.fiveframe(n, kind=kind, s=s, col=col)

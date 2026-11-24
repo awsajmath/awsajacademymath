@@ -26,8 +26,8 @@ L = dict(
         dict(q=f'<p class="big">46 + 27 = {SBOX}</p>', a="73", slide="46 + 27 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
-        dict(q=f'Find the length.<div class="vis">{measure("crayon", 6, "cm", n=9)}</div><p class="big">{SBOX} cm</p>', a="6 cm", slide="How long is the crayon? ___ cm"),
-        dict(q=f'Find the length.<div class="vis">{measure("pencil", 5, "in", n=7)}</div><p class="big">{SBOX} inches</p>', a="5 inches", slide="How long is the pencil? ___ inches"),
+        dict(q=f'Find the length.<div class="vis">{measure("crayon", 4, "cm", n=5, ppu=44, word=False)}</div><p class="big">{SBOX} cm</p>', a="4 cm", slide="How long is the crayon? ___ cm"),
+        dict(q=f'Find the length.<div class="vis">{measure("pencil", 5, "in", n=6, word=False)}</div><p class="big">{SBOX} inches</p>', a="5 inches", slide="How long is the pencil? ___ inches"),
         dict(q=f'Circle the answer.<p class="big">12 inches = 1 {SBOX}</p>{choices(["foot", "yard"])}', a="foot", slide="12 inches = 1 ___. Foot or yard?"),
     ],
     intro=dict(
@@ -113,9 +113,9 @@ T2 = lambda inch: [NL(0, inch + 1, [inch]), {"k": "cube"}]
 finish(L, {
     "prereq": [
         dict(intro="We find the length of the crayon in centimeters.", point="Start at 0, read the end.",
-             steps=["Put your finger on 0.", "Slide to the end of the crayon.", "Read the number: 6 cm."],
+             steps=["Put your finger on 0.", "Slide to the end of the crayon.", "Read the number: 4 cm."],
              ell="Frame: “It is ___ centimeters.”", tier2="Use a real ruler and a real crayon.",
-             watch="Reading 7 (counting the marks from 1). Response: “Start at 0. Count the spaces.”", tools=[NL(0, 9, [6])],
+             watch="Reading 5 (counting the marks from 1). Response: “Start at 0. Count the spaces.”", tools=[NL(0, 5, [4])],
              stuck="Gate: if students do not start at 0, practice with a real ruler first."),
         dict(intro="We find the length of the pencil in inches.", point="Read an inch ruler from 0.",
              steps=["Find 0 under the pencil.", "Read the number at the tip: 5."],

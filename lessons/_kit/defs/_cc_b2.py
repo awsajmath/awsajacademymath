@@ -84,7 +84,7 @@ def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, col
     n = n or int(start + length + 1.5)
     ppu = ppu or (56 if unit == "in" else 32)
     x0 = 22
-    oy, ry = 12, 12 + h + 22
+    oy, ry = 8, 8 + h + 12
     a, b = x0 + start * ppu, x0 + (start + length) * ppu
     body = thing(kind, a, b, oy, h=h, color=color)
     if guides:
@@ -93,8 +93,9 @@ def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, col
     body += ruler_body(x0, ry, n, ppu, unit)
     W = x0 + n * ppu + 22
     if word:
-        body += f'<text x="{x0-10}" y="{ry+48+26}" {F} font-size="20" fill="#555">{UNIT_WORD.get(unit, unit)}</text>'
-    return svg._svg(W, ry + 48 + (34 if word else 6), body)
+        body += f'<text x="{x0+n*ppu+16:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
+        W += 62
+    return svg._svg(W, ry + 52, body)
 
 
 def measure_two(kind, inches, color=None, n_in=None):
@@ -104,10 +105,10 @@ def measure_two(kind, inches, color=None, n_in=None):
     n_in = n_in or int(inches + 1)
     n_cm = int(n_in * 2.54)
     x0 = 22
-    h = 30
-    oy = 10
-    r1 = oy + h + 18
-    r2 = r1 + 48 + 30
+    h = 26
+    oy = 6
+    r1 = oy + h + 12
+    r2 = r1 + 48 + 14
     a, b = x0, x0 + inches * ppi
     body = thing(kind, a, b, oy, h=h, color=color)
     body += f'<line x1="{b:.1f}" y1="{oy+h/2:.1f}" x2="{b:.1f}" y2="{r2}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
@@ -117,7 +118,7 @@ def measure_two(kind, inches, color=None, n_in=None):
     body += ruler_body(x0, r2, n_cm, ppc, "cm", fs=15)
     body += f'<text x="{x0+n_cm*ppc+16:.0f}" y="{r2+30}" {F} font-size="20" fill="#555">cm</text>'
     W = x0 + max(n_in * ppi, n_cm * ppc) + 84
-    return svg._svg(W, r2 + 52, body)
+    return svg._svg(W, r2 + 50, body)
 
 
 def cubes_vs(kind, small, big, s_small=34, s_big=68, color=None):
@@ -125,10 +126,10 @@ def cubes_vs(kind, small, big, s_small=34, s_big=68, color=None):
     x0, h, oy = 14, 30, 8
     L = small * s_small
     body = thing(kind, x0, x0 + L, oy, h=h, color=color)
-    y1 = oy + h + 14
+    y1 = oy + h + 10
     for i in range(small):
         body += f'<rect x="{x0+i*s_small}" y="{y1}" width="{s_small}" height="{s_small}" fill="#7cc16b" stroke="{INK}" stroke-width="1.4"/>'
-    y2 = y1 + s_small + 14
+    y2 = y1 + s_small + 10
     for i in range(big):
         body += f'<rect x="{x0+i*s_big}" y="{y2}" width="{s_big}" height="{s_big}" fill="#4f8fd6" stroke="{INK}" stroke-width="1.6"/>'
     return svg._svg(x0 + L + 16, y2 + s_big + 6, body)
@@ -353,3 +354,24 @@ def frac_rect(parts, shaded, w=200, h=70):
     for i in range(parts):
         b += f'<rect x="{4+i*w/parts:.1f}" y="4" width="{w/parts:.1f}" height="{h}" fill="{"#9fc6ef" if i < shaded else "white"}" stroke="{INK}" stroke-width="2.2"/>'
     return svg._svg(w + 8, h + 8, b)
+
+
+def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
+    """a set of objects, each in its own row with a letter (A, B, C), all starting at 0 above ONE ruler.
+    items: [(letter, kind, length)]. Red dashed lines drop from each object's end to the ruler."""
+    ppu = ppu or (56 if unit == "in" else 32)
+    n = n or int(max(L for _, _, L in items) + 1.5)
+    x0 = 44
+    body = ""
+    ry = 6 + len(items) * (h + gap)
+    body += f'<line x1="{x0}" y1="4" x2="{x0}" y2="{ry}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
+    for i, (lt, kind, L) in enumerate(items):
+        y = 6 + i * (h + gap)
+        body += f'<text x="6" y="{y+h*0.8:.1f}" {F} font-size="24" font-weight="700">{lt}</text>'
+        body += thing(kind, x0, x0 + L * ppu, y, h=h)
+        xe = x0 + L * ppu
+        body += f'<line x1="{xe:.1f}" y1="{y+h/2:.1f}" x2="{xe:.1f}" y2="{ry}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
+    body += ruler_body(x0, ry, n, ppu, unit)
+    W = x0 + n * ppu + 16
+    body += f'<text x="{W:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
+    return svg._svg(W + 62, ry + 52, body)

@@ -5,7 +5,7 @@ Sources: WRM Reception Autumn Block 1 Step 2: the teaching slides (four picture 
 pictures, tidy-up time with picture labels; shadow matching in the notes) and its Guide D teaching guide.
 All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_b1 import (one, choose, frame, side, stack, card, row, match, target, shadow, _w, V, RED, BLU, YEL)
+from defs._pk_b1 import (find_side, one, choose, frame, side, stack, card, row, match, target, shadow, _w, V, RED, BLU, YEL)
 
 
 def cards(kinds, s=76, size=104, gap=22):
@@ -42,7 +42,7 @@ L = dict(
              high=dict(q=f'Circle the yellow duck.{V(choose(["duck", "duck", "duck"], s=72, col=[RED, BLU, YEL], write=False))}', a="the yellow duck (right)", slide="Circle the yellow duck.")),
     ],
     prereq=[
-        dict(q=f'Find one the same as this.{V(stack(target("spoon", 110), choose(["mug", "spoon", "key"], s=90, write=False), gap=20))}', a="the spoon (middle)", slide="Find one the same as this."),
+        dict(q=f'Find one the same as this.{V(find_side("spoon", ["mug", "spoon", "key"]))}', a="the spoon (middle)", slide="Find one the same as this."),
         dict(q=f'What is this? Say: “I can see a ___.”{V(one("pear", 150))}', a="“I can see a pear.”", slide="What is this? Say: “I can see a ___.”"),
     ],
     intro=dict(

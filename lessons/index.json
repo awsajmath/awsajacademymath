@@ -1695,6 +1695,17 @@
    "ccss": ""
   },
   {
+   "id": "PK_Create_simple_patterns",
+   "grade": "PK",
+   "title": "Create simple patterns",
+   "path": "lessons/pk-create-simple-patterns/",
+   "sheet": "lessons/pk-create-simple-patterns/sheet.pdf",
+   "extra": "lessons/pk-create-simple-patterns/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 6",
+   "ccss": ""
+  },
+  {
    "id": "PK_Describe_position",
    "grade": "PK",
    "title": "Describe position",
@@ -1703,6 +1714,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 4 · Step 4",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Explore_capacity",
+   "grade": "PK",
+   "title": "Explore capacity",
+   "path": "lessons/pk-explore-capacity/",
+   "sheet": "lessons/pk-explore-capacity/sheet.pdf",
+   "extra": "lessons/pk-explore-capacity/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 2 · Step 3",
+   "ccss": "K.MD.A.1"
   },
   {
    "id": "PK_Find_4_and_5",
@@ -1755,6 +1777,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 4 · Step 3",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Sort_objects_to_a_type",
+   "grade": "PK",
+   "title": "Sort objects to a type",
+   "path": "lessons/pk-sort-objects-to-a-type/",
+   "sheet": "lessons/pk-sort-objects-to-a-type/sheet.pdf",
+   "extra": "lessons/pk-sort-objects-to-a-type/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 4",
+   "ccss": "K.MD.B.3"
   },
   {
    "id": "PK_Subitise_4_and_5",
