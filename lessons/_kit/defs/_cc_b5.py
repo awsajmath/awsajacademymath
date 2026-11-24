@@ -244,7 +244,7 @@ def area_rect(a, b, shade=True, cell=None, W=240, H=240, label=True, units=1, sh
         s += _flab(x0 - fs * 0.85, y0 + H - float(b) * uy / 2 + 2, b, BLUE, fs)
     if sq_lab:
         s += T(x0 + W - 8, y0 + 24, "1 unit²" if units == 1 else "", 16, "700", "#555", "end")
-    return svg._svg(x0 + W + 8, y0 + H + fs * 2.2, s)
+    return WR(svg._svg(x0 + W + 8, y0 + H + fs * 2.2, s))
 
 
 def _flab(x, y, v, fill=INK, fs=22):
@@ -260,11 +260,11 @@ def _flab(x, y, v, fill=INK, fs=22):
 def rect_sides(a_txt, b_txt, W=300, H=170, fill=None, unit="", fs=40, name=None):
     """a plain rectangle with its two side lengths written (text, e.g. '3/4 m'). For You Do word problems.
     name: a big letter (A, B) inside the rectangle."""
-    x0, y0 = 30 + fs * 2.6, 10
+    x0, y0 = 30 + fs * 3.1, 10
     s = (f'<rect x="{x0}" y="{y0}" width="{W}" height="{H}" fill="{fill or FILL["green"]}" stroke="{INK}" stroke-width="2.6"/>')
     if name: s += T(x0 + W / 2, y0 + H / 2 + fs * 0.4, name, fs * 1.1, "700")
     s += _ftxt(x0 + W / 2, y0 + H + fs * 1.4, a_txt, fs)
-    s += _ftxt(x0 - fs * 1.7, y0 + H / 2 + 8, b_txt, fs)
+    s += _ftxt(x0 - fs * 2.2, y0 + H / 2 + 8, b_txt, fs)
     return svg._svg(x0 + W + 14, y0 + H + fs * 2.3, s)
 
 

@@ -1,0 +1,261 @@
+"""G1 · Doubling and halving (support block).
+Sources: WRM Y2 Spring Block 2 Step 11 teaching slides, worksheet, answers, TA pre-teach and TA worksheet, true or
+false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: ten frames with the first
+amount in red and the same amount again in yellow (double), counters dealt into 2 equal boxes (half), cubes and tens
+rods. Drawing helpers come from the G2 lesson of the same step (defs/g2_doubling_and_halving.py)."""
+import svg
+from lessons import yes_no, _gd, coins_svg
+from defs.g2_doubling_and_halving import tframes, pair, halves, two_way, cubes_box, rods, labelled, two_groups
+from defs._yb03 import eq, eqs, calc, picks, vis, W, _w
+
+L = dict(
+    id="G1_Doubling_and_halving", warm_h=30, check_h=48,
+    tools=["tenframe", "counters", "equalgroups", "bundles", "numberline"],
+    grade="Grade 1",
+    title="Doubling and halving",
+    ican="I can double a number and halve a number.",
+    ccss="2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
+    wrm="WRM Year 2 · Spring Block 2 · Step 11",
+    warm_domains=["Add", "Place value", "Money", "Time"],
+    prereq=[
+        dict(q=calc("5 + 5"), a="10", slide="5 + 5 = ___", calc=True),
+        dict(q=f'Count in 2s.{eq("2, 4, 6, {B}")}', a="8", slide="Count in 2s: 2, 4, 6, ___"),
+        dict(q=f'Are the 2 parts <b>equal</b>?<div class="vis">{two_groups(4, 2)}</div>{yes_no()}',
+             a="No (4 and 2)", slide="Are the 2 parts equal? 4 counters and 2 counters."),
+    ],
+    intro=dict(
+        vocab=[("double", "the same amount again (× 2)"), ("half", "one of 2 equal parts (÷ 2)"), ("equal parts", "parts that are the same")],
+        svg=two_way(tframes(5), tframes(5, 5)),
+        rule="Double: the same amount again. Double 5 = 5 + 5 = 10. Half: 2 equal parts. Half of 10 = 5.",
+        stem="Double ___ is ___.  Half of ___ is ___.",
+    ),
+    ido=[
+        dict(prompt="Double 3.", svg=pair(tframes(3), tframes(3, 3), "double"),
+             work=eqs("3 + 3 = {B}", "3 × 2 = {B}", "Double 3 = {B}"),
+             a="3 + 3 = 6, 3 × 2 = 6, double 3 = 6",
+             notes="DO: Point to the 3 red counters. Add 3 yellow, one at a time. SAY: 'The same amount again. 3 + 3 = 6. 2 groups of 3: 3 × 2 = 6. Double 3 is 6.'"),
+        dict(prompt="Half of 10.", svg=pair(tframes(10), halves(10), "halve"),
+             work=eqs("10 ÷ 2 = {B}", "Half of 10 = {B}"),
+             a="10 ÷ 2 = 5, half of 10 = 5",
+             notes="DO: Deal 10 counters into 2 boxes: 'one for you, one for you.' SAY: 'The 2 parts are equal: 5 and 5. Half of 10 is 5. 10 ÷ 2 = 5.'"),
+    ],
+    wedo=[
+        dict(prompt="Which picture shows doubling? Circle A or B.",
+             svg=svg.stack(labelled("A", pair(tframes(4), tframes(4, 2))), labelled("B", pair(tframes(4), tframes(4, 4))), gap=18),
+             work=picks("A", "B"), a="B (4 and 4 more = 8). A only adds 2.",
+             notes="ASK: 'In A, how many red? How many yellow? The same amount again?' (No, only 2.) 'In B?' (4 and 4.) Students say: 'B shows doubling.'"),
+        dict(prompt="Double 5.", svg=pair(tframes(5), tframes(5, 5), "double"),
+             work=eqs("5 + 5 = {B}", "5 × 2 = {B}", "Double 5 = {B}"), a="5 + 5 = 10, 5 × 2 = 10, double 5 = 10",
+             notes="Partners: A says 'double 5 is 5 + 5', B says 'that is 5 × 2'. Count the counters to check: 10."),
+        dict(prompt="Which picture shows halving? Circle A or B.",
+             svg=svg.stack(labelled("A", pair(tframes(8), halves(8))), labelled("B", pair(tframes(8), two_groups(5, 3))), gap=18),
+             work=picks("A", "B"), a="A (4 and 4: 2 equal parts). B is 5 and 3, not equal.",
+             notes="ASK: 'Count each part. Are the 2 parts equal?' A: 4 and 4, yes. B: 5 and 3, no. SAY: 'Half means 2 equal parts.'"),
+        dict(prompt="Double 2 is 4. So what is double 20?", svg=pair(rods(2), rods(4), "double"),
+             work=eqs("Double 2 = {B}", "Double 20 = {B}"), a="Double 2 = 4, so double 20 = 40",
+             notes="SAY: '2 tens. Double it: 4 tens. 4 tens is 40.' ASK: 'Double 3 is 6. So double 30 is?' (60)."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Draw the double. Complete.", svg=pair(cubes_box(4), cubes_box(0, w=280), write=True, v=True),
+             work=eq("Double 4 = {B}"), a="Draw 4 more cubes (8 in all). Double 4 = 8"),
+        dict(stars=1, prompt="Complete.", svg=pair(tframes(6), tframes(6, 6), "double"),
+             work=eqs("Double 6 = 6 + {B}", "Double 6 = {B}"), a="6 · 12"),
+        dict(stars=1, prompt="Draw counters to show half of 8.", svg=pair(tframes(8), halves(8, show=False), "halve", write=True, v=True),
+             work=eq("Half of 8 = {B}"), a="4 in each box. Half of 8 = 4"),
+        dict(stars=2, prompt="Max says half of 12 is 10. Is Max correct?",
+             svg=svg.stack(svg.speech("Max", "Half of 12 is 10.", 200), tframes(12), gap=10),
+             work=yes_no() + eq("Half of 12 = {B}"), a="No. Max took away 2. Half of 12 = 6"),
+        dict(stars=2, prompt="Complete.", svg=pair(tframes(16), halves(16, r=11, gap=28), "halve"),
+             work=eqs("16 ÷ 2 = {B}", "Half of 16 = {B}"), a="8 · 8"),
+        dict(stars=2, prompt="Complete.", svg=pair(rods(3), rods(6), "double"),
+             work=eqs("Double 3 = {B}", "Double 30 = {B}"), a="6 · 60"),
+        dict(stars=3, prompt="Is Amir correct?",
+             svg=svg.stack(svg.speech("Kim", "Half of my number is 6.", 230), svg.speech("Amir", "Kim's number is 3.", 200), gap=8),
+             work=yes_no() + eq("Kim's number is {B}."), a="No. Amir halved 6. Double 6 = 12, so Kim's number is 12"),
+        dict(stars=3, prompt="Find the missing numbers.",
+             work=eqs("Double {B} = 14", "Half of {B} = 5"), a="7 · 10"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Double 9.", work=vis(pair(tframes(9), tframes(9, 9), "double")) + eqs("9 + 9 = {B}", "Double 9 = {B}"),
+             a="9 + 9 = 18, double 9 = 18"),
+        dict(wide=True, prompt="Half of 14. Draw counters in the boxes.", work=vis(pair(tframes(14), halves(14, r=11, gap=28, show=False), "halve", write=True)) + eq("Half of 14 = {B}"),
+             a="7 in each box. Half of 14 = 7"),
+    ],
+)
+
+L["warm4"] = [
+    W(calc("9 + 5"), "14", "9 + 5 = ___", "Add", "fluency", calc=True),
+    W(f'Count the tens and ones.<div class="vis">{svg.base10(4, 3)}</div>' + eq("{B} tens {B} ones"), "4 tens 3 ones (43)",
+      "Count the tens and ones. ___ tens ___ ones", "Place value", "last month"),
+    W(f'Count the money.<div class="vis">{coins_svg([10, 5, 1, 1], grade="Grade 1")}</div>' + eq("{B} dirhams"), "17 dirhams",
+      "Count the money: 10 dh, 5 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last term"),
+    W(f'Write the time.<div class="vis">{svg.clock(4, 0)}</div>' + eq("{B} o’clock"), "4 o’clock",
+      "Write the time. ___ o’clock (the hour hand points to 4)", "Time", "last week"),
+]
+L["student_intro"] = "In this lesson we will double a number and halve a number. Double means the same again. Half means 2 equal parts."
+
+# ---------- Guide D (Y2 Spr B2 Step 11), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 11 · Doubling and halving"
+L["guide_url"] = "https://drive.google.com/file/d/1HKzE47va5dWHzDhqmRlJIZN-eDhxWxvd/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Double means the same amount again (× 2); half means 2 equal parts (÷ 2); halving undoes doubling: “Double ___ is ___.” “Half of ___ is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> doubling is NOT adding 2, and halving is NOT taking away 2. The 2 parts of a half must be equal.</div>
+<h4>Key model</h4><p>Ten frames: fill the same amount again to double; deal into 2 equal boxes to halve.</p>
+<h4>Avoid</h4><p>Halving odd numbers. Calling unequal parts “half”.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, money, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Add a number to itself: 5 + 5.</li><li>Count in 2s.</li><li>Are the 2 parts equal?</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot add a number to itself or see equal parts, run the TA pre-teach first: build 4 and 4 on a ten frame; split 8 cubes into 2 equal towers.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>equal parts</b> = parts that are the same</li></ul>
+<h4>Teacher words</h4><ul><li>“Does this show doubling? How do you know?”</li><li>“Doubling is the same amount again. Is that adding 2?”</li><li>“Are the 2 parts equal? Then it is half.”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stems: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Double: the same amount again on a ten frame.</li><li>Write it as + and as × 2.</li><li>Half: deal into 2 equal boxes.</li><li>Write it as ÷ 2.</li></ol>
+<h4>Watch for</h4><ul><li><b>Double 3 = 5</b> (adding 2): “Show 3. Now 3 more.”</li><li><b>Half of 10 = 8</b> (taking 2): “Share into 2 equal boxes.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A says “double ___ is ___ + ___”, partner B says the × 2 fact; swap.</p>
+<h4>Watch for</h4><ul><li><b>Choosing the +2 picture:</b> count the red and the yellow.</li><li><b>Unequal parts called half:</b> count each part.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Doubling or adding 2?” “Halving or taking 2?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: double with a picture, half with a picture, Max's mistake. Leave double 30 and Kim's number until the model is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 9 = 9 + 9 = 18. Shows: doubling is the same amount again.</li><li>Half of 14 = 7. Shows: halving makes 2 equal parts.</li></ul>
+<h4>Show call</h4><p>Show “Double ___ = 16”. “How can halving help you find the missing number?” (Half of 16 is 8.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.”</p><h4>Support</h4><p>Ten frames, two-color counters and 2 sharing boxes on the tables.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have counters, base ten, play dirham coins and a clock on the table.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: double, half, equal parts.",
+    point="Double is the same amount again, so the amount gets 2 times bigger. Half is 2 equal parts, so it undoes double.",
+    ell="Pre-teach 3 words only. Gesture: two hands showing the same amount for “double”; one hand cutting down the middle for “half”.",
+    student="“Double ___ is ___.” “Half of ___ is ___.” Rehearse: choral, partner, on your own.",
+    tier2="Model first: build 5 on a ten frame, then 5 more. Deal 10 counters into 2 boxes. Keep both on the board.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we add 5 and 5.", steps=["Show 5 fingers. Show 5 more.", "Count all: 10."],
+        tools=[{"k": "tenframe", "count": 5, "count2": 5, "frames": 2}],
+        point="Adding a number to itself is the start of doubling.", say="“5 and 5 more. How many?”",
+        ell="Frame: “5 and 5 is ___.”", tier2="Two hands, 5 fingers each. Count all.",
+        watch="Writing 55. Response: “5 fingers and 5 fingers. Count them.”",
+        stuck="Gate: if this is not secure, build 4 and 4 on a ten frame before the lesson."),
+    _gd(intro="In this problem we count in 2s.", steps=["Read 2, 4, 6.", "Add 2 to 6.", "Write 8."],
+        tools=[{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": [2, 4, 6], "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]], "marks": [{"at": 8, "show": "?"}], "answer": 8}],
+        point="Count in 2s: each step is 2 more.", say="“2, 4, 6… what comes next?”",
+        ell="Choral count, clap on each number. Frame: “After 6 comes ___.”", tier2="Jump along a number line in 2s with a finger.",
+        watch="Writing 7. Response: “We jump 2 each time. 6 and 2 more.”"),
+    _gd(intro="In this problem we look at 2 parts. Are they equal?", steps=["Count the top part: 4.", "Count the bottom part: 2.", "4 and 2 are not the same. Circle No."],
+        tools=[{"k": "counters", "n": 6, "rows": 4}],
+        point="Equal parts have the same number in each part.", say="“Count each part. Are they the same?”",
+        ell="Pre-teach “equal” with two hands level. Frame: “The parts are / are not equal.”", tier2="Line the counters up one to one: 2 have no partner.",
+        watch="Saying yes because there are 2 parts. Response: “2 parts, yes. But are they the same?”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we double 3.",
+        steps=["Show 3 red counters.", "Add 3 yellow: the same amount again.", "Count all: 6.", "Write 3 + 3 = 6, 3 × 2 = 6, double 3 = 6."],
+        tools=[{"k": "tenframe", "count": 3}, {"k": "equalgroups", "groups": 2, "each": 3, "total": "?", "answer": 6}],
+        point="Double is the same amount again, so 3 + 3 and 2 groups of 3 (3 × 2) show the same thing.", say="“3 and the same again. Is that adding 2?”",
+        student="“Double 3 is 6. It is 3 × 2.”",
+        ell="Point to red, then yellow: “3 … and 3 again.” Students echo the stem twice.",
+        tier2="Students copy it on their own ten frame with real counters.",
+        watch="Double 3 = 5 (adding 2). Response: “Show 3. Now 3 more, not 2.”"),
+    _gd(intro="In this problem we find half of 10.",
+        steps=["Show 10 counters.", "Deal them into 2 boxes: one for you, one for you.", "Count one box: 5.", "Write 10 ÷ 2 = 5 and half of 10 = 5."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 5, "total": 10}, {"k": "tenframe", "count": 10}],
+        point="Half means 2 equal parts. Dealing one at a time keeps the parts equal.", say="“Are the 2 parts equal? How many in one part?”",
+        student="“Half of 10 is 5. It is 10 ÷ 2.”",
+        ell="Gesture “half”: a hand cutting down the middle. Frame: “Half of 10 is ___.”",
+        tier2="Give 10 real counters and 2 paper plates to deal onto.",
+        watch="Half of 10 = 8 (taking 2). Response: “Share into 2 equal boxes. How many in each?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the picture that shows doubling.",
+        steps=["Look at A: 4 red, then 2 yellow.", "Look at B: 4 red, then 4 yellow.", "The same amount again is B. Circle B."],
+        tools=[{"k": "tenframe", "count": 4, "count2": 4, "frames": 2}],
+        point="Double adds the same amount again, not 2.", say="“Is the yellow the same as the red?”",
+        student="“B shows doubling. 4 and 4 more.”",
+        ell="Partners point and say: “4 red. 4 yellow. The same.”", tier2="Cover the red, count the yellow, then compare.",
+        watch="Circling A. Response: “Count the yellow. Is it 4, the same as the red?”"),
+    _gd(intro="In this problem we double 5.",
+        steps=["Show 5 red.", "Add 5 yellow.", "Count all: 10.", "Write 5 + 5, 5 × 2 and double 5."],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}],
+        point="Double 5 fills the ten frame: 5 and 5 more is 10.", say="“Double 5 is 5 + 5. What is that as × 2?”",
+        student="“Double 5 is 10. It is 5 × 2.”",
+        ell="Partners say the stem together, then one alone.", tier2="Show 5 fingers on each hand.",
+        watch="Writing 5 × 2 = 7. Response: “2 groups of 5. Count them: 10.”"),
+    _gd(intro="In this problem we find the picture that shows halving.",
+        steps=["Count the 2 parts in A: 4 and 4.", "Count the 2 parts in B: 5 and 3.", "Equal parts is A. Circle A."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+        point="Half means 2 EQUAL parts. 5 and 3 is 2 parts, but not halves.", say="“Count each part. Are they equal?”",
+        student="“A shows halving. 4 and 4 are equal.”",
+        ell="Frame: “The parts are equal / not equal.”", tier2="Match the counters one to one across the 2 parts.",
+        watch="Circling B. Response: “5 and 3. Is that the same in each?”"),
+    _gd(intro="In this problem we use double 2 to find double 20.",
+        steps=["Double 2 is 4.", "20 is 2 tens.", "Double 2 tens is 4 tens.", "4 tens is 40."],
+        tools=[{"k": "bundles", "tens": 2, "ones": 0}, {"k": "bundles", "tens": 4, "ones": 0}],
+        point="Doubling tens works like doubling ones: double 2 tens is 4 tens.", say="“2 tens. Double it. How many tens?”",
+        student="“Double 2 is 4, so double 20 is 40.”",
+        ell="Point to each rod: “1 ten, 2 tens.” Frame: “Double ___ tens is ___ tens.”", tier2="Use real tens rods or bundles of 10 straws.",
+        watch="Double 20 = 22. Response: “20 is 2 tens. Double the tens.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we draw the double of 4 cubes.",
+        steps=["Count the cubes: 4.", "Draw 4 cubes in the empty box.", "Count all: 8.", "Write double 4 = 8."],
+        tools=[{"k": "tenframe", "count": 4, "count2": 4, "frames": 2}],
+        point="Draw the same amount again.", tell="“Draw the same number of cubes, not 2 more.”",
+        ell="Frame: “Double 4 is ___.”", tier2="Build it with real cubes first.",
+        watch="Drawing 2 cubes. Response: “Count the top box: 4. Draw 4.”"),
+    _gd(intro="In this problem we double 6.",
+        steps=["Count the red: 6.", "Count the yellow: 6 more.", "Write 6 + 6.", "Count all: 12."],
+        tools=[{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}],
+        point="Double 6 is 6 + 6.", tell="“The second number is the same as the first.”",
+        ell="Read the sentence aloud before writing.", tier2="Count the yellow counters with a finger.",
+        watch="Writing 6 + 2. Response: “The same amount again. How many yellow?”"),
+    _gd(intro="In this problem we draw half of 8.",
+        steps=["Deal 8 counters into the 2 boxes: one, one.", "Check each box has the same.", "Count one box: 4.", "Write half of 8 = 4."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 4, "total": 8}],
+        point="Halve by dealing into 2 equal parts.", tell="“Draw one in each box, then one in each box again.”",
+        ell="Say “one for you, one for you” while drawing.", tier2="Deal real counters first, then draw.",
+        watch="5 and 3 in the boxes. Response: “Are the boxes equal? Move one.”"),
+    _gd(intro="In this problem we check Max's answer: half of 12.",
+        steps=["Deal 12 into 2 equal parts.", "Count one part: 6.", "Max says 10. 10 is 12 take away 2.", "Circle No. Write 6."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": 12}, {"k": "tenframe", "count": 12}],
+        point="★★ Half is not taking away 2.", tell="“Half means 2 equal parts. Is 10 and 10 equal to 12?”",
+        ell="Pre-teach “correct”. Frame: “Max is not correct. Half of 12 is ___.”", tier2="Give 12 counters to deal.",
+        watch="Agreeing with Max. Response: “Double 10 is 20, not 12. Try again.”"),
+    _gd(intro="In this problem we find half of 16.",
+        steps=["Look at the 2 boxes.", "Count one box: 8.", "Write 16 ÷ 2 = 8 and half of 16 = 8."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}],
+        point="★★ Half and ÷ 2 are the same thing.", tell="“Count only one box for the answer.”",
+        ell="Read “÷ 2” as “shared into 2 equal parts”.", tier2="Cover one box with a hand.",
+        watch="Writing 16. Response: “That is both boxes. How many in one box?”"),
+    _gd(intro="In this problem we use double 3 to find double 30.",
+        steps=["Double 3 is 6.", "30 is 3 tens.", "Double 3 tens is 6 tens: 60."],
+        tools=[{"k": "bundles", "tens": 3, "ones": 0}, {"k": "bundles", "tens": 6, "ones": 0}],
+        point="★★ Double tens like ones: 3 tens doubled is 6 tens.", tell="“Count the rods in tens.”",
+        ell="Frame: “Double 3 tens is ___ tens.”", tier2="Use bundles of 10 straws.",
+        watch="Double 30 = 33. Response: “Double the tens: 3 tens and 3 tens.”"),
+    _gd(intro="In this problem we find Kim's number. Half of it is 6.",
+        steps=["Half of Kim's number is 6.", "So the 2 equal parts are 6 and 6.", "6 + 6 = 12.", "Amir halved 6. Circle No."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 6, "total": "?", "answer": 12}],
+        point="★★★ Doubling undoes halving: double 6 is 12.", tell="“6 is one half. Find the whole number.”",
+        ell="Frame: “Half of 12 is 6, so Kim's number is 12.”", tier2="Put 6 counters in each of 2 boxes. Count all.",
+        watch="Agreeing 3. Response: “Half of 3 is not 6. Check: what is half of 12?”",
+        reveals="Uses the inverse. Skip if overloaded."),
+    _gd(intro="In this problem we find the missing numbers.",
+        steps=["Double what is 14? Half of 14 is 7.", "Check: 7 + 7 = 14.", "Half of what is 5? Double 5 is 10.", "Check: half of 10 is 5."],
+        tools=[{"k": "tenframe", "count": 14}, {"k": "equalgroups", "groups": 2, "each": 5, "total": "?", "answer": 10}],
+        point="★★★ Use halving to find a double, and doubling to find a half.", tell="“Check your answer: does it work?”",
+        ell="Frame: “Double ___ is 14.”", tier2="Use counters: build 14, deal into 2 boxes.",
+        watch="Double ___ = 14 answered 28. Response: “Double 28 is more than 14. Halve 14.”",
+        reveals="Double and half undo each other. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we double 9.", steps=["Count the red: 9.", "9 yellow: the same again.", "9 + 9 = 18."],
+        tools=[{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}],
+        point="Double 9 is 9 + 9.", ell="Read the prompt aloud.", tier2="Allow counters on a ten frame.",
+        watch="Writing 11 (9 + 2). Response: “The same amount again: 9 more.”",
+        reveals="Doubling is the same amount again, not adding 2."),
+    _gd(intro="In this problem we find half of 14.", steps=["Draw 14 counters into 2 boxes, one at a time.", "Check the boxes are equal.", "Count one box: 7."],
+        tools=[{"k": "equalgroups", "groups": 2, "each": 7, "total": 14}],
+        point="Half of 14 is 2 equal parts of 7.", ell="Frame: “Half of 14 is ___.”", tier2="Allow 14 real counters.",
+        watch="Writing 12 (taking 2). Response: “Share into 2 equal boxes.”",
+        reveals="Halving makes 2 equal parts."),
+]): p["guide"] = g

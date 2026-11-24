@@ -106,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> moving objects does not change how many. A full five frame is 5; one gap is 4.</div>
 <h4>Key model</h4><p>The five frame and real shells moved into new arrangements, then counted to check.</p>
 <h4>Avoid</h4><p>The + sign and number sentences. Writing or tracing numerals: numerals are only matched. Numbers past 5.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: position, size.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. Read every box aloud; children point first, then circle. Rotate: position, size.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 5 shells.</li><li>Find the numeral 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 5 objects one to one, pause. Count real shells into a five frame, one in each box.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them</li><li><b>the same</b> = the same how many</li><li><b>full</b> = no gaps left</li></ul>
@@ -120,17 +120,17 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: make 5, make 4. Leave the camels (★★) and the new arrangement (★★★) until children can make 4 and 5 with objects.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Point to the full five frame: “How many?” (5) “Show me 5 on your fingers. Can you show it a different way?” (one hand, or 3 and 2)</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
 <h4>Show call</h4><p>Show 5 on one hand and 5 on two hands (3 and 2). “Is it the same number? How do you know?” A child counts to prove it.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___ altogether.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 3 slides and adult-led ideas (Kipper's birthday dough cakes and cards, shells in patterns, fingers, tiles); sheet ideas from the MW4K Count and Color, Matching Objects and Numbers, and Coloring the Candies sheets, redrawn. Materials: shells or dates, five frames, counters, play dough, straws for candles, birthday cards 1 to 5, square tiles.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: put a real ball in a box and next to it; hold a big and a small apple side by side.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count 5 objects, touching each once.", say="“How many shells?”", ell="Frame: “There are 5 shells.”",
+    _gd(point="Touch each shell once and say one number. The last number tells how many: 5.", say="“How many shells?”", ell="Frame: “There are 5 shells.”",
         tier2="Move 5 real shells into a five frame as you count.",
         watch="Stopping at 4 or counting one twice. Response: “Touch each shell once. One number for each.”"),
-    _gd(point="Recognize the numeral 4.", say="“Which one is 4?”", ell="Say “four” and show 4 fingers.",
+    _gd(point="The numeral 4 tells how many: as many as 4 fingers.", say="“Which one is 4?”", ell="Say “four” and show 4 fingers.",
         tier2="Trace a big 4 with a finger.",
         watch="Circling 5. Response: “Show me 4 fingers. Now find the number that says 4.”",
         stuck="Gate: if a child cannot count 5 objects one to one, count real shells into a five frame first."),
@@ -140,38 +140,38 @@ L["learn_guide"] = _gd(point="4 and 5 can look different ways. Count to check: i
                        student="“There are ___ altogether. I can see ___ and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Make 4 with real shells, move them, count again.")
 for p, g in zip(L["ido"], [
-    _gd(point="Count 4 shells in a line.", say="“Touch and count. How many altogether?”", student="“There are 4 shells altogether.”",
+    _gd(point="Touch and count. The last number we say, 4, tells how many altogether.", say="“Touch and count. How many altogether?”", student="“There are 4 shells altogether.”",
         ell="Show 4 fingers as you count.", tier2="Count real shells moved one by one.",
         watch="Counting again when asked how many. Response: “You said 4. So there are 4.”"),
-    _gd(point="Moving objects does not change how many.", say="“Did I add any? Did I take any away?”", student="“I can see 2 and 2. Still 4.”",
+    _gd(point="Moving objects does not change how many. We did not add any or take any away.", say="“Did I add any? Did I take any away?”", student="“I can see 2 and 2. Still 4.”",
         ell="Two hands level: “the same”.", tier2="Let the child move the shells and count again.",
         watch="Saying “more” because it looks bigger. Response: “Count to check. 4 and 4. The same.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="See 4 as 1 and 3.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
+    _gd(point="See 4 as 1 and 3: 2 small groups that make 4 altogether.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
         ell="Frame: “I can see ___ and ___.”", tier2="Move real dates into the 2 groups.",
         watch="Saying “1 and 3 is 13”. Response: “How many altogether? Count them: 4.”"),
-    _gd(point="Show 5 on one hand or two hands.", say="“Can you show 5 another way?”", student="“3 and 2. It is still 5.”",
+    _gd(point="Show 5 on one hand or two hands: count, and both are 5.", say="“Can you show 5 another way?”", student="“3 and 2. It is still 5.”",
         ell="Show 5 with one hand, then 3 and 2, and say “five” each time.", tier2="Show 5 with fingers on a table, folding and unfolding.",
         watch="Showing 3 and 3. Response: “Count your fingers. Is it 5?”"),
-    _gd(point="A five frame with 1 gap shows 4; full shows 5.", say="“Is it full? How many gaps?”", student="“There are 4. 1 gap.”",
+    _gd(point="A five frame has 5 boxes. 1 gap means 1 less than 5: 4. Full is 5.", say="“Is it full? How many gaps?”", student="“There are 4. 1 gap.”",
         ell="Pat each box and say “full” or “gap”.", tier2="Fill a real five frame with counters.",
         watch="Counting the empty box. Response: “Count only the counters.”"),
-    _gd(point="Match a number of candles to the numeral on a card.", say="“Which cake has 4 candles?”", student="“This cake has 4 candles.”",
+    _gd(point="Count the candles, not the size of the cake. The card says how many.", say="“Which cake has 4 candles?”", student="“This cake has 4 candles.”",
         ell="Say “candle” and point to each one.", tier2="Put a counter on each candle as you count.",
         watch="Choosing the bigger cake. Response: “Count the candles. Is it 4?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Make 5 by drawing.", ell="Frame: “I drew 5 candles.”", tier2="Put 5 straws or counters on the cake first, then draw.",
+    _gd(point="Draw one candle at a time and count. Stop when you say 5.", ell="Frame: “I drew 5 candles.”", tier2="Put 5 straws or counters on the cake first, then draw.",
         steps="1. Draw one candle and say 1. 2. Draw 2, 3, 4, 5. 3. Stop at 5. 4. Count to check.", tell="“Stop when you say 5.”",
         watch="Drawing more than 5. Response: “Count your candles. Cross out the extra.”"),
-    _gd(point="Show 4 on a five frame: 1 gap.", ell="Say “color 4” and show 4 fingers.", tier2="Put 4 counters on the five frame first.",
-        steps="1. Color one box, say 1. 2. Then 2, 3, 4. 3. Stop. 4. One box stays white.", tell="“4 is one gap.”",
+    _gd(point="A five frame holds 5. 4 fills all but one box, so 1 gap is left.", ell="Say “color 4” and show 4 fingers.", tier2="Put 4 counters on the five frame first.",
+        steps="1. Color one box, say 1. 2. Then 2, 3, 4. 3. Stop. 4. One box stays white.", tell="“The frame holds 5. 4 leaves one gap.”",
         watch="Coloring all 5. Response: “How many did you color? We need 4.”"),
     _gd(point="★★ Count 4 in a new arrangement and match it to the numeral 4.", ell="Frame: “There are 4 camels.”", tier2="Put a counter on each camel, then line the counters up to count.",
         steps="1. Touch and count the camels. 2. Say 4. 3. Find the card that says 4. 4. Circle it.", tell="“The last number tells how many.”",
         watch="Circling 5 (counted a camel twice). Response: “Touch each camel once. How many? Find that number.”"),
-    _gd(point="★★★ Show 4 a different way.", ell="Frame: “I see 2 and 2. Still 4.”", tier2="Move 4 counters into a new shape first.",
+    _gd(point="★★★ Show 4 a different way. Count to check: a new shape, still 4.", ell="Frame: “I see 2 and 2. Still 4.”", tier2="Move 4 counters into a new shape first.",
         steps="1. Look at the 4 in a line. 2. Draw 4 dots in a new shape. 3. Count to check: 4.", tell="“Different way, same number.”",
         watch="Copying the line. Response: “Can you make a square? A tower?”", reveals="Can show 4 in a new arrangement. Skip if overloaded."),
 ]): p["guide"] = g

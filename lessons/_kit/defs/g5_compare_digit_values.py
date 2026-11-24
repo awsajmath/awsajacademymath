@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(prompt="Compare the two 3s in 33.", svg=pv(["T", "O"], ["3", "3"]),
              work=frame(f'tens: {BOX}') + frame(f'30 = {BOX} × 3'), a="30 · 10 (30 is 10 times 3)"),
-        dict(prompt="Compare the two 4s in 0.44.", svg=pv(["O", "t", "h"], ["0", "4", "4"]),
+        dict(wide=True, prompt="Compare the two 4s in 0.44.", svg=pv(["O", "t", "h"], ["0", "4", "4"]),
              work=frame(f'0.4 = {BOX} × 0.04') + frame(f'0.04 = {BOX} of 0.4'), a="10 · 1/10 (0.4 is 10 times 0.04; 0.04 is 1/10 of 0.4)"),
         dict(prompt="Compare the two 5s in 550.", svg=pv(["H", "T", "O"], ["5", "5", "0"]),
              work=frame(f'500 is {BOX} times 50.'), a="10"),

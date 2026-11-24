@@ -6,6 +6,8 @@ import svg
 from lessons import BOX, choices, money_svg
 from defs._yb04 import (finish, N, guide, warm_guide, gd, W, vis, fr, big, eq, cards, arr_groups)
 
+E3 = lambda last: eq([None, "×", None, "×", None, "=", last], fs=34, bw=66, bh=52)
+
 L = dict(
     id="G3_Multiply_three_numbers", warm_h=30, check_h=48,
     tools=["array", "multchart", "counters", "equalgroups"],
@@ -22,10 +24,10 @@ L = dict(
         W(f'Write the time.{vis(svg.clock(4, 35, r=70))}{fr(f"{BOX} : {BOX}")}', "4:35", "What time is it? (4:35)", "Time", "last term"),
     ],
     prereq=[
-        dict(q=f'Complete.{big(f"5 × 6 = {BOX}")}{big(f"6 × 5 = {BOX}")}', a="30 and 30", slide="5 × 6 = ___ and 6 × 5 = ___"),
-        dict(q=f'Write the multiplication.{vis(svg.dot_array(3, 4, r=13, gap=36))}{fr(f"{BOX} × {BOX} = {BOX}")}', a="3 × 4 = 12",
-             slide="Write the multiplication for the array (3 rows of 4)."),
-        dict(q=f'Complete the factor pair.{big(f"4 × {BOX} = 24")}', a="6", slide="4 × ___ = 24"),
+        dict(q=f'{big(f"5 × 6 = {BOX}")}{big(f"6 × 5 = {BOX}")}', a="30 and 30", slide="5 × 6 = ___ and 6 × 5 = ___"),
+        dict(q=f'Count the dots.{vis(svg.dot_array(3, 4, r=10, gap=27))}{fr(f"3 × 4 = {BOX}")}', a="12",
+             slide="3 rows of 4 dots: 3 × 4 = ___"),
+        dict(q=f'Find the factor.{vis(eq(["4", "×", None, "=", "24"], fs=34, bw=60, bh=50))}', a="6", slide="4 × ___ = 24"),
     ],
     intro=dict(
         vocab=[("factor", "a number we multiply"), ("product", "the answer when we multiply"), ("order", "which number comes first")],
@@ -42,7 +44,7 @@ L = dict(
              work=fr(f"2 × 5 × 3 = 10 × 3 = {BOX}") + fr(f"3 × 5 × 2 = 15 × 2 = {BOX}"), a="30 and 30. The order does not change the product.",
              notes="Write 2 × 5 × 3. 'First 2 × 5 = 10. Then 10 × 3 = 30.' Swap the cards: 3 × 5 × 2. '3 × 5 = 15. 15 × 2 = 30.' "
                    "ASK: 'Same product?' (Yes.) SAY: 'The factors are the same, so the product is the same.'"),
-        dict(prompt="Find the easiest pair first. Work out 2 × 9 × 5.", svg=eq(["2", "×", "9", "×", "5", "=", None], fs=44),
+        dict(prompt="Find the easiest pair first. Work out 2 × 9 × 5.",
              work=fr(f"2 × 5 = {BOX}") + fr(f"{BOX} × 9 = {BOX}"), a="2 × 5 = 10. 10 × 9 = 90.",
              notes="THINK ALOUD: '2 × 9 is 18, then 18 × 5 is hard. Is there an easier pair? 2 × 5 = 10.' Circle 2 and 5. "
                    "'10 × 9 = 90.' SAY: 'I chose 2 × 5 because it makes 10.'"),
@@ -51,10 +53,10 @@ L = dict(
         dict(prompt="Write the multiplications for the arrays.", svg=arr_groups(3, 2, 4, label=True),
              work=fr(f"2 × 4 = {BOX}") + fr(f"{BOX} × 3 = {BOX}"), a="2 × 4 = 8. 8 × 3 = 24.",
              notes="ASK: 'What is one array?' (2 × 4 = 8.) 'How many arrays?' (3.) Partners say the stem: 'First 2 × 4 = 8. Then 8 × 3 = 24.'"),
-        dict(prompt="Find the easiest pair. Work out 2 × 4 × 5.", svg=eq(["2", "×", "4", "×", "5", "=", None], fs=44),
+        dict(prompt="Find the easiest pair. Work out 2 × 4 × 5.",
              work=fr(f"{BOX} × {BOX} = {BOX}") + fr(f"{BOX} × {BOX} = {BOX}"), a="2 × 5 = 10. 10 × 4 = 40.",
              notes="ASK: 'Which pair makes 10?' (2 and 5.) Circle them. '10 × 4 = 40.' Cold call one student to say the stem."),
-        dict(prompt="True or false? 12 × 4 = 2 × 6 × 4", svg=eq(["12 × 4", "=", "2 × 6 × 4"], fs=40),
+        dict(prompt="True or false? 12 × 4 = 2 × 6 × 4", svg=eq(["12 × 4", "=", "2 × 6 × 4"], fs=34),
              work=choices(["True", "False"]) + fr(f"2 × 6 = {BOX}"), a="True. 2 × 6 = 12, so both sides are 12 × 4 = 48.",
              notes="ASK: 'What is 2 × 6?' (12.) 'So 2 × 6 × 4 is 12 × 4.' Both sides are the same. True. No need to work out 48."),
         dict(prompt="Eggs come in boxes of 2 rows of 3. Find the eggs in 4 boxes.", svg=arr_groups(4, 2, 3),
@@ -64,19 +66,19 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the multiplications for the arrays.", svg=arr_groups(2, 2, 5, label=True),
              work=fr(f"2 × 5 = {BOX}") + fr(f"{BOX} × 2 = {BOX}"), a="2 × 5 = 10. 10 × 2 = 20."),
-        dict(stars=1, prompt="Work out 2 × 3 × 6.", q=big("2 × 3 × 6 ="), calc=True, a="36 (2 × 3 = 6, 6 × 6 = 36)"),
-        dict(stars=1, prompt="Complete. Work out 2 × 5 × 7.", svg=eq(["2", "×", "5", "×", "7", "=", None], fs=44),
+        dict(stars=1, prompt="", work=big("2 × 3 × 6 ="), calc=True, a="36 (2 × 3 = 6, 6 × 6 = 36)"),
+        dict(stars=1, prompt="Complete. Work out 2 × 5 × 7.",
              work=fr(f"2 × 5 = {BOX}") + fr(f"{BOX} × 7 = {BOX}"), a="2 × 5 = 10. 10 × 7 = 70."),
-        dict(stars=2, prompt="Work out 3 × 6 × 10.", q=big("3 × 6 × 10 ="), calc=True, a="180 (3 × 6 = 18, 18 × 10 = 180)"),
-        dict(stars=2, prompt="True or false? 7 × 8 = 7 × 4 × 2", svg=eq(["7 × 8", "=", "7 × 4 × 2"], fs=40),
+        dict(stars=2, prompt="", work=big("3 × 6 × 10 ="), calc=True, a="180 (3 × 6 = 18, 18 × 10 = 180)"),
+        dict(stars=2, prompt="True or false? 7 × 8 = 7 × 4 × 2", svg=eq(["7 × 8", "=", "7 × 4 × 2"], fs=34),
              work=choices(["True", "False"]) + fr(f"4 × 2 = {BOX}"), a="True. 4 × 2 = 8."),
         dict(stars=2, prompt="Use the cards 3, 5 and 6. Write 2 different multiplications.", svg=cards([3, 5, 6]),
-             work=fr(f"{BOX} × {BOX} × {BOX} = {BOX}") + fr(f"{BOX} × {BOX} × {BOX} = {BOX}"),
+             work=vis(svg.stack(E3(None), E3(None), gap=16)),
              a="For example 3 × 5 × 6 = 90 and 5 × 6 × 3 = 90. Every order makes 90."),
         dict(stars=3, prompt="The library has 3 bookcases. Each bookcase has 4 shelves. Each shelf has 5 books. Find the books.",
-             svg=eq(["3", "×", "4", "×", "5", "=", None], fs=40), work=fr(f"{BOX} books"), a="60 books (4 × 5 = 20, 20 × 3 = 60)"),
-        dict(stars=3, prompt="Write 30 as the product of 3 numbers. Find 2 ways.", svg=eq([None, "×", None, "×", None, "=", "30"], fs=40, bw=80),
-             work=fr(f"{BOX} × {BOX} × {BOX} = 30"), a="For example 2 × 3 × 5, 1 × 5 × 6, 1 × 3 × 10, 1 × 2 × 15 (any order)."),
+             work=fr(f"3 × 4 × 5 = {BOX} books"), a="60 books (4 × 5 = 20, 20 × 3 = 60)"),
+        dict(stars=3, prompt="Write 30 as the product of 3 numbers. Find 2 ways.",
+             svg=svg.stack(E3("30"), E3("30"), gap=16), work="", a="For example 2 × 3 × 5, 1 × 5 × 6, 1 × 3 × 10, 1 × 2 × 15 (any order)."),
     ],
     exit=[
         dict(wide=True, prompt="Work out 3 × 4 × 5. Circle the pair you multiply first.", svg=eq(["3", "×", "4", "×", "5", "=", None], fs=44),
@@ -132,8 +134,8 @@ finish(L, {
           ["Work out 5 × 6.", "Work out 6 × 5.", "Say: “Same factors, same product.”"],
           "Frame: “5 × 6 = ___. 6 × 5 = ___.”", "Show a 5 by 6 array, then turn it: same dots.",
           "Different answers. Response: “Turn the array. Did any dots go away?”", tools=[AR(5, 6), MC(6, 5)]),
-        N("In this problem we write the multiplication for an array.", "An array shows rows × columns: 3 rows of 4 is 12.",
-          ["Count the rows: 3.", "Count in each row: 4.", "Write 3 × 4 = 12."],
+        N("In this problem we find the product for an array.", "An array shows rows × columns: 3 rows of 4 is 12.",
+          ["Count the rows: 3.", "Count in each row: 4.", "Multiply: 3 × 4 = 12."],
           "Point: rows go across. Frame: “There are ___ rows of ___.”", "Cover all rows but one. Count the dots in one row.",
           "Writing 3 + 4 = 7. Response: “3 rows of 4. Is that add or groups of?”", tools=[AR(3, 4)]),
         N("In this problem we find the factor that goes with 4 to make 24.", "Factors multiply to make the product. 4 groups of 6 make 24.",

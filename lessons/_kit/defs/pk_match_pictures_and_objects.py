@@ -126,11 +126,11 @@ L["warm_guide"] = _gd(intro="We start with matching and colors.", point="Warm-up
                       watch="Circling the car (also a toy). Response: “Is it the same? Look again.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="Here is a spoon. Find one the same.", steps=["Look at the spoon on top.", "Touch the one that is the same."],
-        point="Match object to object (last lesson).", say="“Find one the same as this.”", ell="Frame: “The spoon matches the spoon.”",
+        point="Match object to object (last lesson): the same shape and the same color.", say="“Find one the same as this. How do you know?”", ell="Frame: “The spoon matches the spoon.”",
         tier2="Use 2 real spoons and a cup.", watch="Touching the key (also metal). Response: “Same shape? Look again.”",
         stuck="Gate: pair real objects (two spoons) before using cards."),
     _gd(intro="Look. What is this?", steps=["Look at the picture.", "Say: “I can see a pear.”"],
-        point="Name the object first.", say="“What is this?”", ell="Frame: “I can see a ___.”", tier2="Show a real pear to touch.",
+        point="Name the object first. The name helps us find its picture.", say="“What is this?”", ell="Frame: “I can see a ___.”", tier2="Show a real pear to touch.",
         watch="Calling it an apple. Response: “It is a pear. Say: pear.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will match objects to their pictures.", point="An object can match its picture.",
@@ -140,39 +140,39 @@ L["learn_guide"] = _gd(intro="In this lesson we will match objects to their pict
                        watch="Matching by color only (a red ball to a red apple card). Response: “Same color. Same thing?”")
 for p, g in zip(L["ido"], [
     _gd(intro="Here is a pear. We find its picture card.", steps=["Say: “I can see a pear.”", "Hold it next to each card: “Same?”", "Put it on the pear card.", "Say the stem."],
-        tools=[{"k": "objects"}], point="Match the object to its picture card.", say="“Same? No. Same? Yes!”", student="“The pear matches the picture.”",
+        tools=[{"k": "objects"}], point="Hold the pear on each card. The picture that shows the same thing is the match.", say="“Same? No. Same? Yes!”", student="“The pear matches the picture.”",
         ell="Point: “pear”, “pear”.", tier2="Use a real pear and 2 cards only.", watch="Choosing the acorn (also brown or round). Response: “Is it a pear? Look again.”"),
     _gd(intro="Here is a sheep. We find its picture card.", steps=["Say: “I can see a sheep.”", "Find the sheep card.", "Put the sheep on it.", "Say the stem."],
-        tools=[{"k": "objects"}], point="The picture shows the same thing.", say="“How do you know the picture matches?”", student="“The sheep matches the picture.”",
+        tools=[{"k": "objects"}], point="The picture shows the same thing, even when it is smaller: the same shape, the same color.", say="“How do you know the picture matches?”", student="“The sheep matches the picture.”",
         ell="Frame: “They are the same.”", tier2="Use a toy sheep on the card.", watch="Saying it does not match because the card is small. Response: “Same thing. Same shape.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="Here is a button. Who can find its card?", steps=["Name it: “button”.", "Find the button card.", "Say why they match."],
-        tools=[{"k": "objects"}], point="Match and say why.", say="“How do you know?”", student="“The button matches the picture. Same color, same shape.”",
+        tools=[{"k": "objects"}], point="Match and say why: the same color and the same shape as the real button.", say="“How do you know?”", student="“The button matches the picture. Same color, same shape.”",
         ell="Echo: “same color”, “same shape”.", tier2="Give a real button to place on the card.", watch="Pointing without words. Response: “Same color? Same shape?”"),
     _gd(intro="A shadow is a dark picture. It has the same shape.", steps=["Look at the teddy.", "Look at each shadow's shape.", "Find the teddy shape."],
-        tools=[{"k": "objects"}], point="Match an object to its shadow by shape.", say="“Same shape?”", student="“The teddy matches the shadow.”",
+        tools=[{"k": "objects"}], point="A shadow has no color, only shape. Look at the shape: ears, beak, handle.", say="“Same shape? How do you know?”", student="“The teddy matches the shadow.”",
         ell="Teach “shadow” with a lamp and a real teddy.", tier2="Trace the shadow's edge with a finger.", watch="Choosing the duck shadow. Response: “Trace it. Does it have ears?”"),
     _gd(intro="We play snap. Are the cards the same?", steps=["Turn over 2 cards.", "Look: same or different?", "If the same, shout “match!”"],
-        tools=[{"k": "timer"}], point="Match picture to picture.", say="“Are they the same?”", student="“Match! They are the same.”",
+        tools=[{"k": "timer"}], point="Two cards match when they show the same thing.", say="“Are they the same? What is the same?”", student="“Match! They are the same.”",
         ell="Shout the word together: “match!”", tier2="Play with only 3 kinds of cards.", watch="Shouting “match” for any 2 cards. Response: “Look again. Same?”"),
     _gd(intro="It is tidy-up time. Where does the pencil go?", steps=["Look at the pencil.", "Look at each label.", "Find the pencil picture.", "Put the pencil in that box."],
-        tools=[{"k": "objects"}], point="The picture label shows where it belongs.", say="“Where does this belong?”", student="“The pencil goes here. It matches the picture.”",
+        tools=[{"k": "objects"}], point="The picture on the label shows what is in the box. Match the object to the picture.", say="“Where does this belong?”", student="“The pencil goes here. It matches the picture.”",
         ell="Frame: “It goes here.”", tier2="Use the real class boxes and labels.", watch="Putting it in the nearest box. Response: “Look at the picture. Same?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Here is a mug. Find its picture card.", steps=["Look at the mug.", "Look at each card.", "Circle the mug card."],
-        tools=[{"k": "objects"}], point="★ Match the object to its card.", ell="Frame: “The mug matches the picture.”", tier2="Give a real mug and 2 cards.",
+        tools=[{"k": "objects"}], point="★ The card that matches shows the same thing as the mug.", ell="Frame: “The mug matches the picture.”", tier2="Give a real mug and 2 cards.",
         tell="“Find the card that is the same.”", watch="Circling the key. Response: “Is it a mug? Look again.”"),
     _gd(intro="Match each one to its shadow.", steps=["Touch the teddy.", "Find the teddy shape.", "Draw a line, dot to dot.", "Do the duck, then the mug."],
-        tools=[{"k": "objects"}], point="★ Match by shape.", ell="Say each name, then “shadow”.", tier2="Do the first line together.",
+        tools=[{"k": "objects"}], point="★ A shadow shows only the shape. Find the same shape: ears, beak, handle.", ell="Say each name, then “shadow”.", tier2="Do the first line together.",
         tell="“Look at the shape. Ears? Beak? Handle?”", watch="Lines straight across. Response: “Same shape? Find the teddy.”"),
     _gd(intro="Match each object to its picture card.", steps=["Touch the apple.", "Find the apple card.", "Draw a line.", "Do the car, then the fish."],
-        tools=[{"k": "objects"}], point="★★ Object to card, 3 pairs.", ell="Frame: “The ___ matches the picture.”", tier2="Cover 2 rows; do one at a time.",
+        tools=[{"k": "objects"}], point="★★ Each object has one card that shows the same thing. One line for each pair.", ell="Frame: “The ___ matches the picture.”", tier2="Cover 2 rows; do one at a time.",
         tell="“One line for each object.”", watch="Two lines to one card. Response: “Each card has one match.”"),
     _gd(intro="Snap! 2 cards are the same.", steps=["Look at each card.", "Find 2 that are the same.", "Circle both."],
-        tools=[{"k": "objects"}], point="★★★ Find the matching pair of pictures.", ell="Frame: “The ball matches the ball.”", tier2="Cover the car and cat first.",
-        tell="“Circle 2 cards.”", watch="Circling only one ball. Response: “Snap needs 2 cards. Find the other one.”",
+        tools=[{"k": "objects"}], point="★★★ Find 2 cards that show the same thing. That is a matching pair.", ell="Frame: “The ball matches the ball.”", tier2="Cover the car and cat first.",
+        tell="“Find 2 cards that are the same. Circle both.”", watch="Circling only one ball. Response: “Snap needs 2 cards. Find the other one.”",
         reveals="Matches picture to picture. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

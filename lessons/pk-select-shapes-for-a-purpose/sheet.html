@@ -216,7 +216,7 @@ body.fillg .rule { flex: 1 1 100%; font-size: calc(13pt * var(--fs)); margin-top
 body.fillg .stem { flex: 1 1 100%; font-size: calc(12pt * var(--fs)); }
 body.fillg .support > div { flex: 1 1 0; width: auto !important; font-size: calc(12.5pt * var(--fs)); }
 body.fillg .support svg[data-hs] { height: 82mm; max-width: 62%; }
-body.fillg div[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 72mm; }
+body.fillg div[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 56mm; } body.fillg div[data-level="1"] .support svg[data-hs], div[data-level="1"] .support svg[data-hs] { height: 68mm; }
 /* answer lines (lessons/README.md "Design rules"): centered; a problem and its boxes stay on one line; numbers about
    the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
 body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
@@ -242,7 +242,7 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
-.warmrow.w4 .cell { min-height: calc(50mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
 .warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
@@ -254,12 +254,17 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
 .exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
+/* working grids fill the rest of their cell: down to the bottom edge and out to both sides (teacher, 24 Nov) */
+.row > .cell.hasgrid > .gridpad, .warmrow.w4 .cell.hasgrid > .gridpad { flex: 1 1 auto; align-self: stretch; height: auto !important;
+  min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
+div[data-level="1"] .row > .cell.hasgrid > .gridpad, div[data-level="2"] .row > .cell.hasgrid > .gridpad,
+div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
-.cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
-.cell.calcA .cband > .dtag { display: block; float: none; text-align: right; line-height: 1; margin: 0 1mm 0 0; }
+.cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
 .cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 1px solid #9fb6cf; }
 .cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
 .cell.calcA .chead .cpr { margin-top: 0.5mm; }

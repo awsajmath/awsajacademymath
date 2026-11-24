@@ -219,7 +219,7 @@ def fplot(lo, hi, den, data=(), ppu=None, rows=None, blank=False, unit="inches",
     cnt = {}
     for v in data:
         cnt[Fr(v)] = cnt.get(Fr(v), 0) + 1
-    rows = rows or max([5] + [c + 1 for c in cnt.values()])
+    rows = rows or max([4] + [c + 1 for c in cnt.values()])
     xs_h = 25
     top = 8
     base = top + rows * xs_h + 12

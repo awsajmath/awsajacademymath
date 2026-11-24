@@ -81,22 +81,22 @@ def bar_whole(parts, whole=None, unit=9, h=50, fs=22):
 
 
 # ---------------------------------------------------------------- ten frames side by side (two sides of =)
-def tf(n, cell=30, col=RED, add=0, col2=YEL, empty_after=None):
-    """one or two ten frames with n counters; the last `add` in col2 (another color: a second part)."""
+def tf(n, cell=30, col=RED, add=0, col2=YEL, frames=None):
+    """ten frames with n counters, one under another; the last `add` in col2 (another color: a second part)."""
     total = n + add
-    nf = max(1, (total + 9) // 10)
+    nf = frames or max(1, (total + 9) // 10)
     fw, fh, gx = 5 * cell, 2 * cell, 12
     body = ""
     for f in range(nf):
-        x0 = 4 + f * (fw + gx)
+        x0, y0 = 4, 4 + f * (fh + gx)
         for i in range(10):
             k = f * 10 + i
-            x, y = x0 + (i % 5) * cell, 4 + (i // 5) * cell
+            x, y = x0 + (i % 5) * cell, y0 + (i // 5) * cell
             body += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="white" stroke="#222" stroke-width="2"/>'
             if k < total:
                 c = col2 if k >= n else col
                 body += f'<circle cx="{x + cell / 2}" cy="{y + cell / 2}" r="{cell * .37}" fill="{c}" stroke="#222" stroke-width="1.4"/>'
-    return svg._svg(8 + nf * fw + (nf - 1) * gx, 8 + fh, body)
+    return svg._svg(8 + fw, 8 + nf * fh + (nf - 1) * gx, body)
 
 
 def sides(left, right, mid="=", gap=26, fs=40):
@@ -199,3 +199,24 @@ def guides(L, key, notes):
     assert len(notes) == len(L[key]), (key, len(notes), len(L[key]))
     for p, g in zip(L[key], notes):
         p["guide"] = g
+
+
+def say(name, text, fs=24, w=None):
+    """a big speech box: the name in bold, then the words; '|' starts a new line."""
+    lines = [name + ":"] + text.split("|")
+    w = w or int(max(len(l) for l in lines) * fs * 0.52 + 36)
+    h = 18 + len(lines) * (fs + 10)
+    body = f'<rect x="3" y="3" width="{w}" height="{h}" rx="14" fill="white" stroke="#222" stroke-width="2.4"/>'
+    for i, ln in enumerate(lines):
+        body += (f'<text x="18" y="{14 + (i + 1) * (fs + 10) - 6}" {_F} font-size="{fs}"'
+                 f'{" font-weight=\"700\"" if i == 0 else ""}>{ln}</text>')
+    return svg._svg(w + 6, h + 6, body)
+
+
+DRAW = '<div class="drawbox"></div>'
+
+
+def groups_frames(total=None):
+    """There are ___ equal groups of ___.  /  ___ × ___ = ___"""
+    t = "{B}" if total is None else str(total)
+    return eq("There are {B} equal groups of {B}.") + eq(f"{{B}} × {{B}} = {t}")

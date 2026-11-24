@@ -7,6 +7,7 @@ from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, pw, RED, YEL, GR
 from defs._k_w09 import tfn, trk, rods, b10
 from defs._k_addition import icon, BLU
 from defs._k_w11 import crow
+from defs._cc_b1 import obj
 
 _F = 'font-family="Andika, sans-serif"'
 MINUS = "−"
@@ -52,7 +53,7 @@ def w4(items):
 def group(kind, n, s=52, per=5, col=None, gap=10):
     """n pictures in rows of `per`."""
     rows = max(1, (n + per - 1) // per)
-    body = "".join(icon(kind, 6 + s / 2 + (i % per) * (s + gap), 6 + s / 2 + (i // per) * (s + gap), s * 0.9, col) for i in range(n))
+    body = "".join(obj(kind, 6 + s / 2 + (i % per) * (s + gap), 6 + s / 2 + (i // per) * (s + gap), s * 0.9, col) for i in range(n))
     return svg._svg(12 + min(n, per) * (s + gap) - gap, 12 + rows * (s + gap) - gap, body)
 
 
@@ -87,7 +88,7 @@ def take_row(n, take, kind="counter", s=56, gap=12, per=10, col=None):
         if kind == "counter":
             body += f'<circle cx="{cx}" cy="{cy}" r="{s*0.42}" fill="{col or RED}" stroke="#222" stroke-width="2.2"/>'
         else:
-            body += icon(kind, cx, cy, s * 0.9, col)
+            body += obj(kind, cx, cy, s * 0.9, col)
         if i >= n - take:
             h = s * 0.46
             body += (f'<line x1="{cx-h}" y1="{cy-h}" x2="{cx+h}" y2="{cy+h}" stroke="#222" stroke-width="4.5" stroke-linecap="round"/>'
@@ -240,3 +241,15 @@ def wtens(n):
 def warrow(n):
     return dict(q=f'What number is the arrow on?{vis(nl100(n))}{big("{B}")}', a=str(n), slide="What number is the arrow on?",
                 strand="Number line", when="last week")
+
+
+def beside(L, parts=("ido", "wedo", "youdo"), skip=()):
+    """K sheets (yb01): a picture with a number sentence goes in a WIDE cell, the picture beside the sentence
+    (render_sheet2._cell puts a leading <div class="vis"> picture beside the answer boxes), so a 3-box sentence
+    stays on one line and two problems fit on a page. skip = (part, index) pairs to leave as they are."""
+    for k in parts:
+        for i, p in enumerate(L[k]):
+            if (k, i) in skip or not p.get("svg") or 'class="box' not in p.get("work", ""):
+                continue
+            p["work"] = f'<div class="vis">{p.pop("svg")}</div>' + p["work"]
+            p["wide"] = True

@@ -154,7 +154,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a triangle needs 3 straight sides and 3 corners. Some things are almost a circle or almost a triangle (a bumpy tree slice, a cake slice with a curved side).</div>
 <h4>Key model</h4><p>Trace the edge with a finger: round all the way, or straight side, corner, 3 times.</p>
 <h4>Avoid</h4><p>Teaching new shape names (square, rectangle). Calling a shape a triangle only because it is pointy.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then draw or circle. Rotate: patterns, mass.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. Read every box aloud; children point first, then draw or circle. Rotate: patterns, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a circle and color it.</li><li>Find a triangle and circle it.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot yet name a circle and a triangle, pause. Hold, feel and name real shapes (a hoop, a triangle block) before finding them in pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>round</b> = curved all the way</li><li><b>straight side</b> = a side that does not bend</li><li><b>corner</b> = where 2 straight sides meet</li></ul>
@@ -168,17 +168,17 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: find a circle, find a triangle. Leave the match (★★) and the almost triangle (★★★) until children find both shapes in pictures.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On the picture: points to a triangle flag and to the round sign, and says “I can see a triangle / circle.”</li><li>If time: hold up a real triangle block. “Is it a triangle? How do you know?” (3 straight sides, 3 corners)</li></ul>
 <h4>Show call</h4><p>Show a picture of a roundabout sign and a slice of watermelon. “Which is a circle? Which is almost a triangle?” A child traces to prove it.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see a ___.” “It is round.” “It has 3 straight sides and 3 corners.”</p><h4>Support</h4><p>Real circles and triangles to hold and trace.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 4 Step 3 slides and adult-led ideas (photo talk, shape hunt, shape walk, dough prints); sheet ideas from the MW4K Coloring, Tracing, and Drawing Circles and Triangles sets, redrawn. Materials: 2 hoops, circle and triangle cards, play dough, jar lids, bottle tops, triangle blocks, a clock, a toy wheel, a paper flag.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they draw. Help: build the pattern with real fruit and toys and say it together; hold a teddy and a balloon, one in each hand: “Which pulls your hand down?”")
 for p, g in zip(L["prereq"], [
-    _gd(point="Find and name a circle.", say="“Which one is round all the way?”", ell="Show a real hoop and say “circle” together.",
+    _gd(point="A circle is round all the way, with no corners. Trace it to check.", say="“Which one is round all the way?”", ell="Show a real hoop and say “circle” together.",
         tier2="Feel a real circle and a real triangle in a bag first; name each one.",
         watch="Coloring the triangle. Response: trace both shapes with a finger: “Which has corners?”"),
-    _gd(point="Find and name a triangle.", say="“Which one has 3 corners?”", ell="Frame: “This is a triangle.”",
+    _gd(point="A triangle has 3 straight sides and 3 corners. Count the corners to check.", say="“Which one has 3 corners?”", ell="Frame: “This is a triangle.”",
         tier2="Count the corners of a real triangle block, touching each one.",
         watch="Circling a circle because it is first. Response: “Look at all of them. Which has corners?”",
         stuck="Gate: if a child cannot name circle and triangle, hold and name real shapes before the lesson."),
@@ -196,13 +196,13 @@ for p, g in zip(L["ido"], [
         watch="Counting the same corner twice. Response: “Start here. Touch each corner once.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Find circles and triangles in a familiar scene.", say="“What shapes can you see?”", student="“I can see a circle.” “I can see a triangle.”",
+    _gd(point="Look for round all the way (circle) or 3 straight sides (triangle). Count corners to check.", say="“What shapes can you see?”", student="“I can see a circle.” “I can see a triangle.”",
         ell="Point and say the shape name together.", tier2="Forced choice: “Is the sun a circle or a triangle?”",
         watch="Naming the door or the house. Response: “Count its corners. 4. Is it a triangle? No.”"),
-    _gd(point="Some things are almost a circle.", say="“Is it round all the way?”", student="“It is a circle.” “It is almost a circle.”",
+    _gd(point="Some things are almost a circle. Bumpy or not round all the way means it is not a circle.", say="“Is it round all the way?”", student="“It is a circle.” “It is almost a circle.”",
         ell="Teach “almost” with a hand: thumb up for yes, wobbly hand for almost.", tier2="Trace a real plate and a real leaf or stone.",
         watch="Calling the tree slice a circle. Response: “Trace it slowly. Is it bumpy?”"),
-    _gd(point="Sort real things into circles and triangles.", say="“Round all the way, or 3 straight sides?”", student="“It is a circle. It goes in this hoop.”",
+    _gd(point="Sort by shape, not by what it is. Trace it and count the corners.", say="“Round all the way, or 3 straight sides?”", student="“It is a circle. It goes in this hoop.”",
         ell="Hold up the shape card for each hoop while saying its name.", tier2="Sort 2 objects only, one of each.",
         watch="Putting the sandwich in the circle hoop because it is food. Response: “Trace it. Count the corners.”"),
     _gd(point="A round object makes a circle print; a triangle block makes a triangle print.", say="“Which one made this print? How do you know?”",
@@ -210,16 +210,16 @@ for p, g in zip(L["wedo"], [
         watch="Matching by color. Response: “Look at the shape of the print. Round or 3 corners?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Find the circles among everyday things.", ell="Frame: “The wheel is a circle.”", tier2="Trace each picture with a finger first.",
+    _gd(point="Round all the way, with no corners, is a circle. Trace the outside of each thing.", ell="Frame: “The wheel is a circle.”", tier2="Trace each picture with a finger first.",
         steps="1. Look at each picture. 2. Trace its edge. 3. Round all the way? Circle it.", tell="“Round all the way is a circle.”",
         watch="Circling the cheese (has a round hole). Response: “Trace the outside. Does it have corners?”"),
-    _gd(point="Trace a triangle in a picture: 3 straight sides.", ell="Say “straight side, corner” as they trace.", tier2="Trace a triangle block on the table first.",
+    _gd(point="Trace a triangle in a picture: 3 straight sides meet at 3 corners.", ell="Say “straight side, corner” as they trace.", tier2="Trace a triangle block on the table first.",
         steps="1. Put your pencil on a dot at a corner. 2. Follow the dots to the next corner. 3. Do 3 sides. 4. Stop where you started.", tell="“3 straight sides, 3 corners.”",
         watch="Lifting the pencil and missing a side. Response: “Count your sides. Do you have 3?”"),
-    _gd(point="★★ Match an object to its shape.", ell="Frame: “The tent is a triangle.”", tier2="Hold a real orange and a triangle block.",
+    _gd(point="★★ The outside of each thing shows its shape. Trace it, then find the same shape.", ell="Frame: “The tent is a triangle.”", tier2="Hold a real orange and a triangle block.",
         steps="1. Look at the orange. 2. Round or 3 corners? 3. Draw a line to that shape. 4. Do the tent.", tell="“Find the same shape.”",
         watch="Joining straight across. Response: “Is the orange a triangle? Find the circle.”"),
-    _gd(point="★★★ An almost triangle has a curved side.", ell="Frame: “It is not a triangle. It has a curved side.”", tier2="Run a finger along each side: straight or curved?",
+    _gd(point="★★★ An almost triangle has a curved side. A triangle has 3 straight sides.", ell="Frame: “It is not a triangle. It has a curved side.”", tier2="Run a finger along each side: straight or curved?",
         steps="1. Trace each shape. 2. Are all 3 sides straight? 3. Circle the one with a curved side.", tell="“A triangle has 3 straight sides.”",
         watch="Circling the upside-down triangle. Response: “Turn the page. It is still a triangle.”", reveals="Knows a triangle in any direction. Skip if overloaded."),
 ]): p["guide"] = g

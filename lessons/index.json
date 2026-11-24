@@ -755,6 +755,17 @@
    "ccss": "3.NF.A.1"
   },
   {
+   "id": "G3_Divide_by_10",
+   "grade": "G3",
+   "title": "Divide by 10",
+   "path": "lessons/g3-divide-by-10/",
+   "sheet": "lessons/g3-divide-by-10/sheet.pdf",
+   "extra": "lessons/g3-divide-by-10/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 5",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2"
+  },
+  {
    "id": "G3_Efficient_multiplication",
    "grade": "G3",
    "title": "Efficient multiplication",
@@ -1023,6 +1034,17 @@
    "sheet": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 9",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Add_fractions_within_1",
+   "grade": "G4",
+   "title": "Add fractions within 1",
+   "path": "lessons/g4-add-fractions-within-1/",
+   "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
+   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
    "ccss": "4.NF.B.3"
   },
   {
@@ -1471,7 +1493,7 @@
    "path": "lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
    "sheet": "lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/sheet.pdf",
    "extra": "lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "Custom CCSS lesson · #49",
    "ccss": "5.NBT.A.1"
   },
@@ -1892,7 +1914,8 @@
    "title": "Fact families - addition facts",
    "path": "lessons/k-fact-families-addition-facts/",
    "sheet": "lessons/k-fact-families-addition-facts/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-fact-families-addition-facts/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
   },
@@ -1912,7 +1935,8 @@
    "title": "Find a part",
    "path": "lessons/k-find-a-part/",
    "sheet": "lessons/k-find-a-part/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/k-find-a-part/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
    "ccss": "K.OA.A.3"
   },
@@ -1942,7 +1966,8 @@
    "title": "Number bonds within 10",
    "path": "lessons/k-number-bonds-within-10/",
    "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-number-bonds-within-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
    "ccss": "K.OA.A.3"
   },
@@ -1978,12 +2003,24 @@
    "ccss": "K.MD.B.3, K.CC.B.5"
   },
   {
+   "id": "K_Subtraction_take_away_cross_out",
+   "grade": "K",
+   "title": "Subtraction - take away cross out (How many left )",
+   "path": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
+   "sheet": "lessons/k-subtraction-take-away-cross-out-how-many-left/sheet.pdf",
+   "extra": "lessons/k-subtraction-take-away-cross-out-how-many-left/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 14",
+   "ccss": "K.OA.A.1"
+  },
+  {
    "id": "K_Systematic_number_bonds_within_10",
    "grade": "K",
    "title": "Systematic number bonds within 10",
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },
@@ -2024,7 +2061,7 @@
    "path": "lessons/k-write-number-sentences/",
    "sheet": "lessons/k-write-number-sentences/sheet.pdf",
    "extra": "lessons/k-write-number-sentences/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
   },

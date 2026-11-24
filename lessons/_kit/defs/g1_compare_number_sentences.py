@@ -4,7 +4,7 @@ guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two bar models on one
 greater side), rows of counters to cross out, and Tiny's speech bubble."""
 import svg
 from lessons import BOX, yes_no, _gd
-from defs._yb02 import eq, eqs, calc, picks, W, bars, guides, _w
+from defs._yb02 import say, eq, eqs, calc, picks, W, bars, guides, _w
 
 CMP = "{B}"     # the box between two sides: write <, > or =
 
@@ -13,13 +13,15 @@ def cmp(a, b):
     return eq(f"{a} {CMP} {b}")
 
 
-def two_bars(r1, r2, n1, n2, unit=11):
-    return bars([r1, r2], unit=unit, names=[n1, n2], nw=118, h=54, fs=24)
+def two_bars(r1, r2, n1, n2, unit=None):
+    """two bars on one scale; the longer bar is about 420 wide whatever the numbers."""
+    u = 420 / max(sum(r1), sum(r2))
+    return bars([r1, r2], unit=u, names=[n1, n2], nw=150, h=66, fs=30)
 
 
 def cross_rows(a, b, n1, n2):
     """two rows of counters to cross out (students write on them)."""
-    return _w(svg.stack(svg.dots(a, a, r=15, gap=40), svg.dots(b, b, r=15, gap=40), gap=22))
+    return _w(svg.stack(svg.dots(a, a, r=20, gap=52), svg.dots(b, b, r=20, gap=52), gap=30))
 
 
 L = dict(
@@ -33,9 +35,9 @@ L = dict(
     warm_domains=["Add", "Place value", "Place value", "Shapes"],
     warm=[],
     prereq=[
-        dict(q=f'Write &lt;, &gt; or =.{cmp(26, 28)}', a="26 < 28", slide="Write <, > or =: 26 ___ 28"),
+        dict(q=f'Circle the <b>greater</b> number.{picks(26, 28)}', a="28", slide="Circle the greater number: 26 or 28."),
         dict(q=calc("14 + 25"), a="39", slide="14 + 25 = ___", calc=True),
-        dict(q=f'Write &lt;, &gt; or =.{cmp("40 + 5", 45)}', a="40 + 5 = 45", slide="Write <, > or =: 40 + 5 ___ 45"),
+        dict(q=f'Is 40 + 5 <b>equal to</b> 45?{yes_no()}', a="Yes", slide="Is 40 + 5 equal to 45?"),
     ],
     intro=dict(
         vocab=[("greater than", "> more"), ("less than", "< fewer, smaller"), ("equal to", "= the same")],
@@ -47,9 +49,6 @@ L = dict(
         dict(prompt="Compare. Use the bar models.", svg=two_bars([3, 6], [7, 1], "3 + 6", "7 + 1", unit=14),
              work=cmp("3 + 6", "7 + 1"), a="3 + 6 > 7 + 1 (9 > 8)",
              notes="DO: Point to each bar. SAY: '3 + 6 is 9. 7 + 1 is 8. The top bar is longer.' Write >. SAY: '3 + 6 is greater than 7 + 1.'"),
-        dict(prompt="Work out each side. Then compare.", work=eqs("14 + 25 = {B}", "55 − 23 = {B}") + cmp("14 + 25", "55 − 23"),
-             a="39 · 32 · 14 + 25 > 55 − 23",
-             notes="THINK ALOUD: '14 + 25 = 39. 55 − 23 = 32. 39 is greater than 32.' Write >. Read the whole line with the stem."),
         dict(prompt="Compare. Do not work it out.", svg=two_bars([14, 7], [14, 9], "14 + 7", "14 + 9", unit=8),
              work=cmp("14 + 7", "14 + 9"), a="14 + 7 < 14 + 9",
              notes="SAY: 'Both sides start with 14. What is different? 7 and 9. 9 is more, so 14 + 9 is greater.' Point to the extra part of the bottom bar."),
@@ -62,7 +61,7 @@ L = dict(
              work=cmp("9 − 3", "9 − 4"), a="9 − 3 > 9 − 4 (6 > 5)",
              notes="DO: Cross out together. ASK: 'Which row has more left?' SAY: 'We took away more on the bottom, so less is left.'"),
         dict(prompt="Tiny compares 45 − 11 and 45 − 24. Is Tiny right?",
-             svg=svg.speech("Tiny", "45 − 24 is greater. 24 is greater than 11.", w=320),
+             svg=say("Tiny", "45 − 24 is greater.|24 is greater than 11."),
              work=yes_no() + cmp("45 − 11", "45 − 24"), a="No. 45 − 11 > 45 − 24",
              notes="ASK: 'Which side takes away more?' (45 − 24.) 'Take away more, less is left.' So 45 − 11 is greater. Check: 34 and 21."),
         dict(prompt="Tommy says 14 − 5 = 14 + 5. Is Tommy right?",
@@ -89,6 +88,10 @@ L = dict(
     ],
 )
 
+for _k in ("ido", "wedo", "youdo"):
+    for _p in L[_k]:
+        _p["wide"] = True
+
 L["student_intro"] = "In this lesson we will compare two number sentences. We will write <, > or =."
 
 L["warm4"] = [
@@ -108,12 +111,12 @@ L["guide"] = {
 <h4>Key model</h4><p>Two bar models on one scale: the longer bar is the greater side. Counters to cross out for subtraction.</p>
 <h4>Avoid</h4><p>Comparing one number only. Thinking the same digits always mean equal. Working out every side when the parts show the answer.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, 10 more, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Point < > = the right way: 26 < 28.</li><li>Add within 100: 14 + 25 = 39.</li><li>A sentence and a number: 40 + 5 = 45.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find the greater number: 28.</li><li>Add within 100: 14 + 25 = 39.</li><li>A sentence has a value: 40 + 5 is equal to 45.</li></ul>
 <div class="dnm"><b>Gate:</b> if < > = are not secure, stay there: build 26 and 28 with base 10 and say “28 is greater than 26.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greater than</b> (>)</li><li><b>less than</b> (<)</li><li><b>equal to</b> (=)</li></ul>
 <h4>Teacher words</h4><ul><li>“Which whole side is greater? How do you know?”</li><li>“Is this side add or subtract?”</li><li>“Can you tell without working it out?”</li></ul>
 <h4>Routine</h4><p>Build both sides, compare the bars, choose the symbol, say the stem. Choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Bars: 3 + 6 and 7 + 1.</li><li>Work out both sides, then compare.</li><li>Same first part: look only at what is different.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Bars: 3 + 6 and 7 + 1.</li><li>Same first part: look only at what is different.</li></ol>
 <h4>Watch for</h4><ul><li><b>Symbol the wrong way:</b> “The open side faces the greater side.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A reads the left side, B reads the right side, both choose the symbol and say the stem.</p>
 <h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Tiny):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tommy):</b> “One adds, one subtracts.”</li></ul>""",
@@ -136,19 +139,19 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: greater than, less 
 
 BARS = lambda a, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": a[0], "value": a[1]}, {"label": b[0], "value": b[1]}]}
 guides(L, "prereq", [
-    _gd(intro="In this problem we compare 26 and 28.", steps=["Look at the tens: both 2.", "Look at the ones: 6 and 8.", "Write <."],
+    _gd(intro="In this problem we find the greater number.", steps=["Look at the tens: both 2.", "Look at the ones: 6 and 8.", "Circle 28."],
         tools=[{"k": "compare", "a": 26, "b": 28}],
-        point="< and > point the right way.", say="“The open side faces the greater number.”", ell="Frame: “26 is less than 28.”",
-        tier2="Build both with base 10.", watch="Writing >. Response: “Which is more? The open side faces it.”",
+        point="< and > point the right way.", say="“The open side faces the greater number.”", ell="Frame: “28 is greater than 26.”",
+        tier2="Build both with base 10.", watch="Circling 26. Response: “Same tens. Which has more ones?”",
         stuck="Gate: if the symbols are not secure, rehearse with base 10 before the lesson."),
     _gd(intro="In this problem we add 14 and 25.", steps=["Add the ones: 4 + 5 = 9.", "Add the tens: 1 + 2 = 3 tens.", "Write 39."],
         tools=[{"k": "bundles", "tens": 3, "ones": 9}],
         point="Add 2-digit numbers.", say="“Ones first, then tens.”", ell="Frame: “4 ones and 5 ones make 9 ones.”",
         tier2="Build with base 10.", watch="Writing 3 9 as 12. Response: “Ones with ones, tens with tens.”"),
-    _gd(intro="In this problem we compare 40 + 5 with 45.", steps=["Work out 40 + 5.", "It is 45.", "Write =."],
+    _gd(intro="In this problem we check if 40 + 5 is equal to 45.", steps=["Work out 40 + 5.", "It is 45.", "Circle Yes."],
         tools=[{"k": "compare", "a": 45, "b": 45}],
         point="A number sentence has a value.", say="“40 + 5 has the value 45.”", ell="Frame: “40 + 5 is equal to 45.”",
-        tier2="Show 4 tens and 5 ones.", watch="Writing < because 5 < 45. Response: “Compare the whole side: 40 + 5.”"),
+        tier2="Show 4 tens and 5 ones.", watch="Circling No because 5 is not 45. Response: “Look at the whole side: 40 + 5.”"),
 ])
 guides(L, "ido", [
     _gd(intro="In this problem we compare 3 + 6 and 7 + 1 with bars.",
@@ -157,12 +160,6 @@ guides(L, "ido", [
         point="The bar shows the value of the whole side: 9 is longer than 8.", say="“Look at the whole bar, not one part.”",
         student="“3 + 6 is greater than 7 + 1.”", ell="Point to each bar and say its value.", tier2="Build 2 towers: 3 + 6 cubes and 7 + 1 cubes.",
         watch="Choosing < because 7 > 3. Response: “Compare the whole bars.”"),
-    _gd(intro="In this problem we work out each side, then compare.",
-        steps=["14 + 25 = 39.", "55 − 23 = 32.", "39 is greater than 32.", "Write >."],
-        tools=[{"k": "compare", "a": 39, "b": 32}],
-        point="Work out both values, then compare tens, then ones.", say="“39 and 32: same tens, 9 ones is more.”",
-        student="“14 + 25 is greater than 55 − 23.”", ell="Frame: “___ is greater than ___.”", tier2="Use base 10 for each side.",
-        watch="Comparing 55 with 14. Response: “Compare the answers, not the first numbers.”"),
     _gd(intro="In this problem we compare without working it out.",
         steps=["What is the same? 14.", "What is different? 7 and 9.", "9 is more, so 14 + 9 is greater.", "Write <."],
         tools=[BARS(("14 + 7", 21), ("14 + 9", 23))],

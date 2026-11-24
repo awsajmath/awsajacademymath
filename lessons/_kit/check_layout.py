@@ -250,7 +250,8 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if S.first(el)[1] is not b: continue
             leaves = S.leaves(b)
             boxes = [S.h(x) for x in leaves if 'box' in _cls(getattr(x, 'element', None))]
-            nums = [x.style['font_size'] / S.mm for x in leaves if type(x).__name__ == 'TextBox' and re.search(r'\d', x.text or '')]
+            nums = [x.style['font_size'] / S.mm for x in leaves if type(x).__name__ == 'TextBox'
+                    and re.search(r'(?<![A-Za-z\d])\d[\d,.]*(?![A-Za-z\d])', x.text or '')]   # numbers, not "3s" or "5th"
             if not boxes or not nums: continue
             boxes.sort(); bh = boxes[len(boxes) // 2]
             r = CAP_RATIO * min(nums) / bh

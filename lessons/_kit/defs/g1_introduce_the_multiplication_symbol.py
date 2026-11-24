@@ -1,0 +1,189 @@
+"""G1 · Introduce the multiplication symbol (support block; WRM Year 2 content).
+Sources: WRM Y2 Spring Block 2 Step 4 worksheet, answers, TA pre-teach and its Guide D teaching guide (Curriculum Hub).
+Pictures are redrawn for SPED/ELL: plates and boxes of counters in dice patterns (each plate is one group).
+Fixed math words: "equal groups", "groups of" and "times" (never "lots of")."""
+import svg
+from lessons import _gd
+from defs._yb02 import eq, calc, picks, W, guides, plates, groups_frames, DRAW, RED, GRN, YEL
+
+L = dict(
+    id="G1_Introduce_the_multiplication_symbol", warm_h=30, check_h=46,
+    tools=["equalgroups", "counters", "array", "numberline"],
+    grade="Grade 1",
+    title="Introduce the multiplication symbol",
+    ican="I can write equal groups as an addition and as a multiplication with ×.",
+    ccss="3.OA.A.1",
+    wrm="WRM Year 2 · Spring Block 2 · Step 4",
+    warm_domains=["Subtract", "Add", "Place value", "Shapes"],
+    warm=[],
+    prereq=[
+        dict(q=f'How many groups? How many in each group?<div class="vis">{plates(3, 2, r=10)}</div>' + eq("{S} groups of {S}"),
+             a="3 groups of 2", slide="How many groups? How many in each group?"),
+        dict(q=calc("2 + 2 + 2"), a="6", slide="2 + 2 + 2 = ___", calc=True),
+        dict(q='Count in 5s.' + eq("5, 10, 15, {S}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
+    ],
+    intro=dict(
+        vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("multiply", "× means groups of, times")],
+        svg=plates(4, 3, r=14),
+        rule="4 equal groups of 3: 3 + 3 + 3 + 3 = 12. We can write 4 × 3 = 12. The 4 is the groups. The 3 is in each group.",
+        stem="___ groups of ___ is ___ + ___ + ___. It is ___ × ___.",
+    ),
+    ido=[
+        dict(prompt="Complete the sentences.", svg=plates(4, 3, r=15),
+             work=eq("There are {B} equal groups of {B}.") + eq("3 + 3 + 3 + 3 = {B}") + eq("{B} × {B} = {B}"),
+             a="4 groups of 3 · 12 · 4 × 3 = 12",
+             notes="DO: Touch each plate: 'One group, two, three, four. 3 on each plate.' Write one 3 for each group: 3 + 3 + 3 + 3 = 12. SAY: 'A shorter way: 4 groups of 3 is 4 × 3.' Point to the 4 (groups) and the 3 (in each)."),
+        dict(prompt="Write the addition. Then write the multiplication.", svg=plates(5, 4, r=13, color=RED),
+             work=eq("4 + 4 + 4 + 4 + 4 = {B}") + eq("{B} × 4 = {B}"), a="20 · 5 × 4 = 20",
+             notes="THINK ALOUD: '5 plates. 4 on each plate. I add one 4 for each plate: 4, 8, 12, 16, 20. 5 groups of 4 is 5 × 4 = 20.'"),
+    ],
+    wedo=[
+        dict(prompt="Complete the sentences.", svg=plates(2, 3, r=16, color=GRN),
+             work=groups_frames(6) + eq("{B} + {B} = 6"), a="2 groups of 3 · 2 × 3 = 6 · 3 + 3 = 6",
+             notes="ASK: 'How many groups? How many in each group?' Choral: '2 groups of 3. 3 + 3. 2 × 3.'"),
+        dict(prompt="Complete the sentences.", svg=plates(3, 6, r=12, shape="box", color=RED),
+             work=groups_frames(18) + eq("{B} + {B} + {B} = 18"), a="3 groups of 6 · 3 × 6 = 18 · 6 + 6 + 6 = 18",
+             notes="SAY: 'Each box is one group.' Partners: A counts the boxes, B counts one box. Then write the × together."),
+        dict(prompt="Write the addition as a multiplication.", work=eq("5 + 5 + 5 = {B} × {B}"), a="3 × 5",
+             notes="ASK: 'How many 5s?' Touch each 5: 1, 2, 3. 'So 3 groups of 5: 3 × 5.'"),
+        dict(prompt="Write the multiplication as an addition.", work=eq("2 × 10 = {B} + {B}"), a="10 + 10",
+             notes="SAY: '2 × 10 is 2 groups of 10. One 10 for each group: 10 + 10.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the sentences.", svg=plates(4, 5, r=13), work=groups_frames(20), a="4 groups of 5 · 4 × 5 = 20"),
+        dict(stars=1, prompt="Complete the sentences.", svg=plates(2, 4, r=16, color=GRN),
+             work=eq("{B} + {B} = 8") + eq("{B} × {B} = 8"), a="4 + 4 = 8 · 2 × 4 = 8"),
+        dict(stars=1, prompt="Write the addition as a multiplication.", work=eq("2 + 2 + 2 + 2 = {B} × {B}"), a="4 × 2"),
+        dict(stars=2, prompt="Write the multiplication as an addition.", work=eq("3 × 5 = {B} + {B} + {B}"), a="5 + 5 + 5"),
+        dict(stars=2, prompt="Use counters. Find the missing number.", work=eq("3 × {B} = 12"), a="4"),
+        dict(stars=2, prompt="Use counters. Find the missing number.", work=eq("{B} × 4 = 8"), a="2"),
+        dict(stars=3, prompt="1. Draw 3 groups of 5. 2. Write the multiplication.", work=DRAW + eq("{B} × {B} = {B}"), a="3 groups of 5 · 3 × 5 = 15"),
+        dict(stars=3, prompt="The total is 16. Write a multiplication.", work=eq("{B} × {B} = 16"), a="8 × 2, 2 × 8, 4 × 4, 16 × 1 or 1 × 16"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write the addition. Then write the multiplication.", svg=plates(3, 4, r=12, color=YEL),
+             work=eq("{B} + {B} + {B} = {B}") + eq("{B} × {B} = {B}"), a="4 + 4 + 4 = 12 · 3 × 4 = 12"),
+        dict(wide=True, prompt="Write the addition as a multiplication.", work=eq("2 + 2 + 2 + 2 + 2 = {B} × {B}"), a="5 × 2"),
+    ],
+)
+for _k in ("ido", "wedo", "youdo"):
+    for _p in L[_k]:
+        _p["wide"] = True
+
+L["student_intro"] = "In this lesson we will write equal groups with the × symbol."
+
+L["warm4"] = [
+    W(calc("10 − 3"), "7", "10 − 3 = ___", "Subtract", "fluency", calc=True),
+    W(calc("35 + 20"), "55", "35 + 20 = ___", "Add", "last week", calc=True),
+    W(f'Circle the number <b>between</b> 46 and 48.{picks(45, 47, 49)}', "47", "Circle the number between 46 and 48: 45, 47, 49.", "Place value", "last month"),
+    W(f'Count the sides.<div class="vis">{svg.triangle()}</div>' + eq("{B} sides"), "3 sides", "A triangle has ___ sides.", "Shapes", "last term"),
+]
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 4 · Introduce the multiplication symbol"
+L["guide_url"] = "https://drive.google.com/file/d/1zEBLRy3Mr5dKgad01CKdoyEOISxdwsol/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Equal groups added again and again can be written with ×: 3 + 3 + 3 + 3 = 4 × 3, read “4 groups of 3” or “4 times 3”.</p>
+<div class="dnm"><b>Do not miss:</b> one number in the addition for each GROUP, not for each counter. In 4 × 3, the 4 is the groups and the 3 is in each group.</div>
+<h4>Key model</h4><p>Plates (each plate is one group), then repeated addition, then the × sentence.</p>
+<h4>Avoid</h4><p>Times-table drills. Saying “lots of” (our word is “groups of”). Marking 3 × 5 wrong for 5 groups of 3: both make 15.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), add 10s, place value, shapes.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>See equal groups: 3 groups of 2.</li><li>Repeated addition: 2 + 2 + 2 = 6.</li><li>Count in 5s.</li></ul>
+<div class="dnm"><b>Gate:</b> if repeated addition of equal groups is not secure, stay there: draw 3 groups of 2 and write 2 + 2 + 2 first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>multiply</b> (×) = groups of, times</li></ul>
+<h4>Teacher words</h4><ul><li>“How many equal groups? How many in each group?”</li><li>“Write it as adding: one number for each group.”</li><li>“Write the groups first, then how many in each.”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, write it: addition first, then ×.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>4 plates of 3: say the groups, write 3 + 3 + 3 + 3.</li><li>Show × as a shorter way: 4 × 3.</li><li>5 plates of 4: addition, then ×.</li></ol>
+<h4>Watch for</h4><ul><li><b>A number for each counter:</b> “One number for each GROUP.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A counts the groups, B counts one group; both say “___ groups of ___ is ___ × ___.”</p>
+<h4>Watch for</h4><ul><li><b>Writes + for ×:</b> “× means groups of. Point to the groups.”</li><li><b>Swaps the numbers:</b> “How many groups? That number first.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: picture, repeated addition, × sentence. Leave the drawing and “total 16” (★★★) until one × sentence is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 plates of 4: 4 + 4 + 4 = 12 and 3 × 4 = 12. Shows: groups to + to ×.</li><li>2 + 2 + 2 + 2 + 2 = 5 × 2. Shows: repeated addition to ×.</li></ul>
+<h4>Show call</h4><p>Show 3 plates of 5 and 5 plates of 3. “True or false: both show 15?” (True: 3 × 5 and 5 × 3.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ groups of ___ is ___ + ___ + ___. It is ___ × ___.”</p><h4>Support</h4><p>Counters and paper plates.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow cubes, a ten frame and a hundred square.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: equal groups, repeated addition, multiply.",
+    point="× is a short way to write equal groups added: 4 groups of 3 is 3 + 3 + 3 + 3, and we write 4 × 3.",
+    ell="Pre-teach 3 words with real plates. Chorus “groups of” and “times” for ×.",
+    student="“___ groups of ___ is ___ × ___.” Rehearse: choral, partner, on your own.",
+    tier2="Lay out real plates and counters before any writing. Start with 2 groups of 3.")
+
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+guides(L, "prereq", [
+    _gd(intro="In this problem we count groups and how many in each.", steps=["Count the plates: 3.", "Count one plate: 2.", "Say: “3 groups of 2.”"],
+        tools=[EG(3, 2)], point="See equal groups.", say="“How many plates? How many on each plate?”", ell="Frame: “___ groups of ___.”",
+        tier2="Use real plates.", watch="Writing 6 groups. Response: “Count the plates, not the counters.”",
+        stuck="Gate: if this is not secure, build equal groups with real plates first."),
+    _gd(intro="In this problem we add 2 three times.", steps=["2 + 2 = 4.", "4 + 2 = 6.", "Write 6."],
+        tools=[{"k": "numberline", "from": 0, "to": 6, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}],
+        point="Repeated addition.", say="“Add 2 again and again.”", ell="Frame: “2 and 2 and 2 make ___.”",
+        tier2="Use cubes in pairs.", watch="Writing 222 or 4. Response: “Add each 2.”"),
+    _gd(intro="In this problem we count in 5s.", steps=["Say 5, 10, 15.", "Add 5 more.", "Write 20."],
+        tools=[{"k": "hundred", "end": 30, "multiples": 5}], point="Skip count in 5s.", say="“Add 5 each time.”", ell="Clap on each number.",
+        tier2="Use a hundred square.", watch="Writing 16. Response: “Add 5, not 1.”"),
+])
+guides(L, "ido", [
+    _gd(intro="In this problem we write 4 groups of 3 two ways.",
+        steps=["Touch each plate: 4 groups.", "Count one plate: 3.", "Write one 3 for each plate: 3 + 3 + 3 + 3 = 12.", "Write 4 × 3 = 12."],
+        tools=[EG(4, 3)], point="× is a short way to write equal groups added. The 4 is the groups; the 3 is in each group.",
+        say="“4 groups of 3 is 4 × 3.”", student="“There are 4 equal groups of 3.”", ell="Read × as “groups of” and “times”.",
+        tier2="Put real counters on 4 plates.", watch="Writing 3 + 3 + 3 (missing a group). Response: “One 3 for each plate. Touch and say.”"),
+    _gd(intro="In this problem we write 5 groups of 4.",
+        steps=["Count the plates: 5.", "4 on each plate.", "Add: 4, 8, 12, 16, 20.", "Write 5 × 4 = 20."],
+        tools=[EG(5, 4), {"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": [0, 4, 8, 12, 16, 20]}],
+        point="The addition has one 4 for each plate, so 5 × 4.", say="“How many 4s did I add? 5.”", student="“5 groups of 4 is 5 × 4.”",
+        ell="Point to each plate as you add.", tier2="Count on in 4s on a number line.", watch="Writing 4 × 5. Response: “Both are 20. Today we write the groups first.”"),
+])
+guides(L, "wedo", [
+    _gd(intro="In this problem we write 2 groups of 3.", steps=["Count the groups: 2.", "Count one group: 3.", "Write 2 × 3 = 6.", "Write 3 + 3 = 6."],
+        tools=[EG(2, 3)], point="Picture, addition and × all show the same groups.", say="“How many groups? How many in each?”",
+        student="“2 groups of 3 is 2 × 3.”", ell="Choral read each line.", tier2="Use real plates.", watch="Writing 2 + 3. Response: “One 3 for each group.”"),
+    _gd(intro="In this problem each box is one group.", steps=["Count the boxes: 3.", "Count one box: 6.", "Write 3 × 6 = 18.", "Write 6 + 6 + 6 = 18."],
+        tools=[EG(3, 6)], point="A box is a group too.", say="“Each box is one group.”", student="“There are 3 equal groups of 6.”",
+        ell="Frame: “There are ___ equal groups of ___.”", tier2="Count on 6 more each time.", watch="Writing 18 groups. Response: “Count the boxes.”"),
+    _gd(intro="In this problem we change an addition into ×.", steps=["Count the 5s: 3.", "3 groups of 5.", "Write 3 × 5."],
+        tools=[EG(3, 5)], point="Count how many times the number is added.", say="“How many 5s?”", student="“5 + 5 + 5 is 3 × 5.”",
+        ell="Touch each 5 and count.", tier2="Build 3 groups of 5 cubes.", watch="Writing 5 × 5. Response: “How many 5s are there?”"),
+    _gd(intro="In this problem we change × into an addition.", steps=["2 × 10 is 2 groups of 10.", "One 10 for each group.", "Write 10 + 10."],
+        tools=[EG(2, 10)], point="× back to repeated addition.", say="“2 groups of 10.”", student="“2 × 10 is 10 + 10.”",
+        ell="Frame: “___ × ___ is ___ + ___.”", tier2="Use 2 ten rods.", watch="Writing 2 + 10. Response: “2 groups OF 10.”"),
+])
+guides(L, "youdo", [
+    _gd(intro="In this problem we write 4 groups of 5.", steps=["1. Count the plates.", "2. Count one plate.", "3. Write the groups first, then in each."],
+        tools=[EG(4, 5)], point="Groups first, then in each group.", tell="“Count the plates first.”", ell="Frame: “There are ___ equal groups of ___.”",
+        tier2="Use real plates.", watch="Writing 5 groups of 4. Response: “How many plates?”"),
+    _gd(intro="In this problem we write 2 groups of 4.", steps=["1. One 4 for each plate: 4 + 4.", "2. 2 groups of 4: 2 × 4."],
+        tools=[EG(2, 4)], point="Addition and × show the same groups.", tell="“One number for each plate.”", ell="Choral: “2 groups of 4.”",
+        tier2="Count the counters to check: 8.", watch="Writing 2 + 4. Response: “What is on each plate?”"),
+    _gd(intro="In this problem we change 2 + 2 + 2 + 2 into ×.", steps=["1. Count the 2s.", "2. That many groups of 2.", "3. Write it with ×."],
+        tools=[EG(4, 2)], point="4 twos is 4 × 2.", tell="“Touch each 2 and count.”", ell="Frame: “There are ___ twos.”",
+        tier2="Build pairs of cubes.", watch="Writing 2 × 2. Response: “How many 2s?”"),
+    _gd(intro="In this problem we change 3 × 5 into an addition.", steps=["1. 3 × 5 is 3 groups of 5.", "2. Write one 5 for each group."],
+        tools=[EG(3, 5)], point="★★ × back to addition.", tell="“3 groups, so 3 numbers.”", ell="Frame: “3 groups of 5.”",
+        tier2="Draw 3 circles with 5 dots.", watch="Writing 3 + 3 + 3 + 3 + 3. Response: “That is 5 groups of 3. Both make 15, but here we write 3 groups of 5.”"),
+    _gd(intro="In this problem we find how many in each group.", steps=["1. 3 groups. Total 12.", "2. Share 12 counters onto 3 plates.", "3. Count one plate: 4."],
+        tools=[EG(3, 4)], point="★★ Use counters to find the missing number.", tell="“Put the same number on each plate.”", ell="Frame: “3 groups of ___ is 12.”",
+        tier2="Give 12 counters and 3 plates.", watch="Writing 9 (12 − 3). Response: “Check: 3 groups of 9 is not 12.”"),
+    _gd(intro="In this problem we find how many groups.", steps=["1. 4 in each group. Total 8.", "2. Make groups of 4 from 8 counters.", "3. Count the groups: 2."],
+        tools=[EG(2, 4)], point="★★ Find the number of groups.", tell="“Make groups of 4 until none are left.”", ell="Frame: “___ groups of 4 is 8.”",
+        tier2="Give 8 counters.", watch="Writing 4. Response: “4 groups of 4 is 16.”"),
+    _gd(intro="In this problem we draw 3 groups of 5.", steps=["1. Draw 3 circles.", "2. Draw 5 dots in each.", "3. Write 3 × 5 = 15."],
+        tools=[EG(3, 5)], point="★★★ Draw a picture for ×.", tell="“Every group has the same number.”", ell="Frame: “I drew 3 groups of 5.”",
+        tier2="Draw circles for them; they add the dots.", watch="Drawing 5 groups of 3. Response: “3 circles first.”", reveals="Moves from × to a picture. Skip if overloaded."),
+    _gd(intro="In this problem we find a multiplication for 16.", steps=["1. Take 16 counters.", "2. Make equal groups.", "3. Write groups × in each = 16."],
+        tools=[{"k": "counters", "n": 16}], point="★★★ Many × sentences can make one total.", tell="“Every group must be the same size.”",
+        ell="Frame: “___ groups of ___ is 16.”", tier2="Try groups of 2 first.", watch="Writing 8 × 8. Response: “Count it: 8 groups of 8 is much more.”",
+        reveals="Sees a total in many ways. Skip if overloaded."),
+])
+guides(L, "exit", [
+    _gd(intro="In this problem we write 3 groups of 4 two ways.", steps=["4 + 4 + 4 = 12.", "3 × 4 = 12."],
+        point="Groups to + to ×.", reveals="Students who write 3 + 4 mix groups and counters.", ell="Read aloud.", tier2="Read aloud.",
+        watch="Writing 4 × 3. Accept it (also 12); note it."),
+    _gd(intro="In this problem we change an addition into ×.", steps=["Count the 2s: 5.", "5 × 2."],
+        point="Repeated addition to ×.", reveals="5 × 2.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 2 × 2. Note it for tomorrow."),
+])
