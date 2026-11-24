@@ -220,3 +220,38 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Point to the − sign.", tier2="Allow a number line sketch.",
         watch="Writing 514 (opposite ways). Note it: re-teach with the number line."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide, rect
+L["warm4"] = [
+    dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Ali has 4 pens. Sara has 3 times as many.<p class="frame">Sara has {BOX} pens.</p>', a="12",
+         slide="Ali has 4 pens. Sara has 3 times as many. How many pens does Sara have?", strand="Times as many", when="last week", calc=False),
+    dict(q=f'Find the perimeter.<div class="vis">{rect("13 cm", "6 cm")}</div><p class="frame">Perimeter = {BOX} cm</p>', a="38 cm",
+         slide="A rectangle is 13 cm by 6 cm. Find the perimeter.", strand="Measure", when="last term", calc=False),
+    dict(q='<p class="big">96 ÷ 4 =</p>', a="24", slide="96 ÷ 4 = ___", strand="Divide", when="last month", calc=True),
+]
+L["student_intro"] = "In this lesson we will find missing numbers. We will see how two calculations are related."
+warm_guide(L, ["multiply", "times as many", "perimeter", "divide"], "Read each box aloud. Allow a times table square. Draw the 4 sides for the perimeter.")
+intros(L,
+    learn="In this part we learn 3 words: inverse, total and difference.",
+    prereq=["In this problem we use a fact to check with subtraction.", "In this problem we find the missing part of a bar.",
+            "In this problem we subtract from 1,000."],
+    ido=["In this problem we use one fact to find three more.", "In this problem we keep the total the same.",
+         "In this problem we keep the difference the same."],
+    wedo=["In this problem we keep the total the same.", "In this problem we make 100 and keep the total the same.",
+          "In this problem we keep the difference the same.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we keep the total the same."] * 2 + ["In this problem we keep the difference the same."]
+          + ["In this problem we keep the total the same with bigger numbers.", "In this problem we keep the difference the same with bigger numbers.",
+             "In this problem we make 10,000 and keep the difference the same.", "In this problem we decide true or false.",
+             "In this problem we find the number a symbol stands for."],
+    exit=["In this problem we keep the total the same.", "In this problem we keep the difference the same."])
+fit_boxes(L)
+# the number sentence itself, big under the picture (Tim: picture on top, sentence below), not a long frame that wraps
+from defs._yb05 import B as _B
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        if "The missing number is" in _p.get("work", "") and "□" in _p.get("prompt", ""):
+            _w = max(24, round(len(_p["a"].split()[0]) * 6.4 + 4))
+            _p["work"] = '<p class="frame">' + _p["prompt"].replace("□", _B(_w)) + '</p>'

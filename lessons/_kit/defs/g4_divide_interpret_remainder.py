@@ -27,16 +27,16 @@ L = dict(
              high=dict(q=f'<p class="frame">100,000 less than 1,000,000 = {SBOX}</p>', a="900,000", slide="100,000 less than 1,000,000 = ___")),
         dict(low=dict(q=f'A rectangle is 8 cm by 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="28 cm", slide="A rectangle is 8 cm by 6 cm. Perimeter = ___ cm"),
              high=dict(q=f'A field is 45 m by 30 m. Perimeter =<p class="big">{SBOX} m</p>', a="150 m", slide="A field is 45 m by 30 m. Perimeter = ___ m")),
-        dict(low=dict(q=f'3 quarters + 4 nickels =<p class="big">{SBOX}¢</p>', a="95¢", slide="3 quarters + 4 nickels = ___¢"),
-             high=dict(q=f'Is 11 dimes more than 4 quarters?{yes_no()}', a="Yes: 110¢ is more than 100¢", slide="Is 11 dimes more than 4 quarters?")),
+        dict(low=dict(q=f'QR 5 + QR 10 =<p class="big">QR {SBOX}</p>', a="QR 15", slide="QR 5 + QR 10 = ___"),
+             high=dict(q=f'Is QR 1.10 more than QR 1?{yes_no()}', a="Yes: QR 1.10 is 10 dirhams more", slide="Is QR 1.10 more than QR 1?")),
         dict(low=dict(q=f'<p class="big">800 − 345 = {SBOX}</p>', a="455", slide="800 − 345 = ___"),
              high=dict(q=f'<p class="big">7,200 − 3,456 = {SBOX}</p>', a="3,744", slide="7,200 − 3,456 = ___")),
     ],
     prereq=[
-        dict(q=f'Look at the groups.{groups(14, 4, r=9)}<p class="frame">14 ÷ 4 = {SBOX} r {SBOX}</p>', a="3 r 2",
+        dict(q=f'Look at the groups.{groups(14, 4, r=9)}<p class="frame">14 ÷ 4 =</p><p class="frame">{SBOX}</p>', a="3 r 2",
              slide="14 ÷ 4 = ___ r ___"),
-        dict(q=f'<p class="frame">29 ÷ 6 = {SBOX} r {SBOX}</p>', a="4 r 5", slide="29 ÷ 6 = ___ r ___"),
-        dict(q=f'1 pizza is shared equally by 4 people. Each person gets<p class="frame">{SBOX} / {SBOX}</p>', a="1/4",
+        dict(q=f'<p class="frame">29 ÷ 6 = {SBOX}</p>', a="4 r 5", slide="29 ÷ 6 = ___ r ___"),
+        dict(q=f'1 pizza is shared by 4 people. What does each get?<p class="frame">{SBOX}</p>', a="1/4",
              slide="1 pizza shared equally by 4 people. Each person gets ___"),
     ],
     intro=dict(
@@ -49,15 +49,15 @@ L = dict(
     ido=[
         dict(wide=True, prompt="26 children go to the zoo. Each car takes 4 children. How many cars are needed?",
              svg=row(groups(26, 4, r=11), one_card("up"), gap=40),
-             work=S("26 ÷ 4 = □ r □") + ANS("cars"), a="26 ÷ 4 = 6 r 2. Round up: 7 cars.",
+             work=S("26 ÷ 4 = □") + ANS("cars"), a="26 ÷ 4 = 6 r 2. Round up: 7 cars.",
              notes="DO: Ring the groups of 4: 6 full cars. Point to the 2 orange children: 'Can they stay at home? No. They need a car too.' SAY: 'The remainder is 2, so the answer is 7 cars, because everyone must go.' Point to the Round up card: 'Needed means add 1 more.'"),
         dict(prompt="Muffins are packed in boxes of 6. There are 32 muffins. How many full boxes are there?",
              svg=col(groups(32, 6, r=9), one_card("drop"), gap=10),
-             work=S("32 ÷ 6 = □ r □") + ANS("full boxes"), a="32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
+             work=S("32 ÷ 6 = □") + ANS("full boxes"), a="32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
              notes="THINK ALOUD: '32 ÷ 6 = 5 r 2. The question says FULL boxes. The 2 muffins do not fill a box.' Cross out the remainder: 'Drop it. 5 full boxes.' Underline the word full."),
         dict(prompt="30 stickers are shared equally by 4 friends. How many stickers are left over?",
              svg=col(groups(30, 4, r=9, max_row=4), one_card("ans"), gap=10),
-             work=S("30 ÷ 4 = □ r □") + ANS("stickers left"), a="30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers.",
+             work=S("30 ÷ 4 = □") + ANS("stickers left"), a="30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers.",
              notes="SAY: 'Each friend gets 7, and 2 are left.' Underline 'left over': 'The question asks for the remainder. It is the answer: 2.' Contrast: 'If it asked how many each, the answer would be 7.'"),
     ],
     wedo=[
@@ -66,48 +66,48 @@ L = dict(
                  f'<circle cx="{50 + i*50}" cy="55" r="22" fill="#F6B73C" stroke="#222" stroke-width="2.5"/>'
                  + (f'<line x1="{50 + i*50}" y1="33" x2="{50 + i*50}" y2="77" stroke="#222" stroke-width="2.5"/>' if i == 4 else '')
                  for i in range(5))), one_card("share"), gap=24),
-             work=S("5 ÷ 2 = □ r □") + f'<p class="frame">Each gets {SBOX} and {SBOX}/{SBOX} pizzas</p>', a="5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
+             work=S("5 ÷ 2 = □") + f'<p class="frame">Each gets {SBOX} pizzas</p>', a="5 ÷ 2 = 2 r 1. Share the last pizza: 2 1/2 pizzas each.",
              notes="ASK: 'Can we cut a pizza?' Yes. 'Each person gets 2 whole pizzas. The last pizza is cut in half.' Partners say: 'The remainder is 1, so we share it. Each gets 2 and a half.'"),
-        dict(prompt="A bus holds 40 people. 130 people go on a trip. How many buses are needed?",
+        dict(wide=True, prompt="A bus holds 40 people. 130 people go on a trip. How many buses are needed?",
              svg=bar_model(["40", "40", "40", "10"], "130", None, fills=[BLUE, BLUE, BLUE, LORANGE]),
-             work=S("130 ÷ 40 = □ r □") + f'{DEC}' + ANS("buses"), a="130 ÷ 40 = 3 r 10. Round up: 4 buses.",
+             work=S("130 ÷ 40 = □") + f'{DEC}' + ANS("buses"), a="130 ÷ 40 = 3 r 10. Round up: 4 buses.",
              notes="ASK: 'Who sits in the orange part?' 10 people. 'Can they stay behind?' Partners choose a card, then say the stem. 4 buses."),
         dict(prompt="Sam has 3 packs of 15 cards. Sam puts 6 cards on each page. How many pages can Sam fill?",
              svg=bar_model(["15", "15", "15"], "c = ?", "3 packs"),
-             work=S("3 × 15 = c,  c = □", "□ ÷ 6 = □ r □") + DEC + ANS("full pages"), a="c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
+             work=S("3 × 15 = c,  c = □", "c ÷ 6 = □") + DEC + ANS("full pages"), a="c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
              notes="SAY: 'Two steps. First the cards: 3 × 15 = c. c is the unknown.' c = 45. 'Then the pages: 45 ÷ 6 = 7 r 3.' ASK: 'Fill means full pages. Drop it or round up?' Drop it: 7."),
         dict(prompt="4 classes of 23 children have lunch. A table seats 6. How many tables are needed?",
              svg=bar_model(["23", "23", "23", "23"], "n = ?", "4 classes"),
-             work=S("4 × 23 = n,  n = □", "□ ÷ 6 = □ r □") + DEC + ANS("tables"), a="n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables.",
+             work=S("4 × 23 = n,  n = □", "n ÷ 6 = □") + DEC + ANS("tables"), a="n = 92. 92 ÷ 6 = 15 r 2. Round up: 16 tables.",
              notes="Cold call: step 1 (4 × 23 = 92), step 2 (92 ÷ 6 = 15 r 2). 'Is it reasonable? 90 ÷ 6 = 15, so about 15 or 16.' Needed: round up, 16 tables."),
     ],
     youdo=[
         dict(stars=1, prompt="22 eggs. A box holds 6. How many full boxes?",
-             svg=groups(22, 6, r=9), work=S("22 ÷ 6 = □ r □") + DEC + ANS("full boxes"), a="22 ÷ 6 = 3 r 4. Drop it: 3 full boxes."),
+             svg=groups(22, 6, r=9), work=S("22 ÷ 6 = □") + DEC + ANS("full boxes"), a="22 ÷ 6 = 3 r 4. Drop it: 3 full boxes."),
         dict(stars=1, prompt="17 children. A tent sleeps 3. How many tents are needed?",
-             svg=groups(17, 3, r=9), work=S("17 ÷ 3 = □ r □") + DEC + ANS("tents"), a="17 ÷ 3 = 5 r 2. Round up: 6 tents."),
+             svg=groups(17, 3, r=9), work=S("17 ÷ 3 = □") + DEC + ANS("tents"), a="17 ÷ 3 = 5 r 2. Round up: 6 tents."),
         dict(stars=1, prompt="4 children share 25 pencils. How many are left over?",
-             svg=groups(25, 4, r=9), work=S("25 ÷ 4 = □ r □") + DEC + ANS("left over"), a="25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."),
+             svg=groups(25, 4, r=9), work=S("25 ÷ 4 = □") + DEC + ANS("left over"), a="25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."),
         dict(stars=2, prompt="2 children share 7 cakes. How much cake each?",
              svg=svg._svg(370, 70, ''.join(
                  f'<circle cx="{34 + i*50}" cy="35" r="22" fill="#F6B73C" stroke="#222" stroke-width="2.5"/>' for i in range(7))),
-             work=S("7 ÷ 2 = □ r □") + DEC + f'<p class="frame">Each gets {SBOX} and {SBOX}/{SBOX} cakes</p>', a="7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each."),
+             work=S("7 ÷ 2 = □") + DEC + f'<p class="frame">Each gets {SBOX} cakes</p>', a="7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each."),
         dict(stars=2, prompt="A boat takes 8. 60 people ride. How many trips are needed?",
              svg=bar_model(["8", "8", "8", "…", "8", "?"], "60", None, fills=[BLUE] * 5 + [LORANGE]),
-             work=S("60 ÷ 8 = □ r □") + DEC + ANS("trips"), a="60 ÷ 8 = 7 r 4. Round up: 8 trips."),
+             work=S("60 ÷ 8 = □") + DEC + ANS("trips"), a="60 ÷ 8 = 7 r 4. Round up: 8 trips."),
         dict(stars=2, prompt="5 packs of 10 beads. 8 beads per bracelet. How many bracelets?",
              svg=bar_model(["10", "10", "10", "10", "10"], "b = ?", "5 packs"),
-             work=S("5 × 10 = b,  b = □", "□ ÷ 8 = □ r □") + ANS("bracelets"), a="b = 50. 50 ÷ 8 = 6 r 2. Drop it: 6 bracelets."),
+             work=S("5 × 10 = b,  b = □", "b ÷ 8 = □") + ANS("bracelets"), a="b = 50. 50 ÷ 8 = 6 r 2. Drop it: 6 bracelets."),
         dict(stars=3, prompt="38 people, 5 per van. Tiny: “7 r 3, so 7 vans.” Right?",
              work=yes_no() + lines(2), a="No. 7 vans carry 35 people, so 3 people are left. Round up: 8 vans."),
         dict(stars=3, prompt="3 classes of 25. A bus holds 30. Buses needed? Empty seats?",
-             work=S("3 × 25 = □", "□ ÷ 30 = □ r □", "□ buses,  □ empty seats"), a="75 ÷ 30 = 2 r 15. Round up: 3 buses. 90 − 75 = 15 empty seats."),
+             work=S("3 × 25 = n,  n = □", "n ÷ 30 = □", "Buses: □", "Empty seats: □"), a="75 ÷ 30 = 2 r 15. Round up: 3 buses. 90 − 75 = 15 empty seats."),
     ],
     exit=[
         dict(wide=True, prompt="51 people come to a party. A table seats 6. How many tables are needed?",
-             work=S("51 ÷ 6 = □ r □") + ANS("tables"), a="51 ÷ 6 = 8 r 3. Round up: 9 tables."),
+             work=S("51 ÷ 6 = □") + ANS("tables"), a="51 ÷ 6 = 8 r 3. Round up: 9 tables."),
         dict(wide=True, prompt="There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?",
-             work=S("4 × 12 = □", "□ ÷ 5 = □ r □") + ANS("full plates"), a="48 ÷ 5 = 9 r 3. Drop it: 9 full plates."),
+             work=S("4 × 12 = n,  n = □", "n ÷ 5 = □") + ANS("full plates"), a="48 ÷ 5 = 9 r 3. Drop it: 9 full plates."),
     ],
 )
 
@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The remainder is ___, so the answer is ___ because ___.”</p><h4>Support</h4><p>Counters and cups, a times table square, the four decision cards on the table.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Have play coins and a place value chart ready.")
+                      tier2="Read the ★ questions aloud. Have a place value chart ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a remainder from equal groups.", say="“How many full groups? How many left?”",
         ell="Point to “groups” and “left”. Frame: “There are 3 groups of 4 and 2 left.”",
@@ -250,3 +250,34 @@ for p, g in zip(L["exit"], [
         tier2="Read aloud and allow the times table square. Accept the steps written on the frame.",
         watch="Writing 10 plates or 12 ÷ 5 (skipping step 1). Note it: re-teach with the cards."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">56 ÷ 7 =</p>', a="8", slide="56 ÷ 7 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=f'Is 7 a factor of 42?{yes_no()}', a="Yes: 7 × 6 = 42", slide="Is 7 a factor of 42?", strand="Factors", when="last month", calc=False),
+    dict(q=f'Write the number.<p>3 thousands, 4 hundreds,<br>0 tens, 5 ones</p><p class="frame">{BOX}</p>', a="3,405",
+         slide="Write the number: 3 thousands, 4 hundreds, 0 tens, 5 ones.", strand="Place value", when="last term", calc=False),
+    dict(q='<p class="big">47 + 38 = 50 + □</p>', a="35", slide="47 + 38 = 50 + ___", strand="Missing numbers", when="last week", calc=True),
+]
+L["student_intro"] = "In this lesson we will divide in word problems. We will decide what the remainder means."
+warm_guide(L, ["divide", "factors", "place value", "missing numbers"])
+intros(L,
+    learn="In this part we learn 3 words: remainder, interpret and needed.",
+    prereq=["In this problem we find a remainder from groups.", "In this problem we divide with a remainder.",
+            "In this problem we share 1 pizza equally."],
+    ido=["In this problem we find how many cars are needed.", "In this problem we find how many full boxes.",
+         "In this problem we find how many stickers are left over."],
+    wedo=["In this problem we share pizzas equally.", "In this problem we find how many buses are needed.",
+          "In this problem we find how many pages Sam can fill.", "In this problem we find how many tables are needed."],
+    youdo=["In this problem we find how many full boxes.", "In this problem we find how many tents are needed.",
+           "In this problem we find how many pencils are left over.", "In this problem we share cakes equally.",
+           "In this problem we find how many trips are needed.", "In this problem we find how many bracelets.",
+           "In this problem we check what Tiny says.", "In this problem we find buses and empty seats."],
+    exit=["In this problem we find how many tables are needed.", "In this problem we find how many full plates."])
+fit_boxes(L, minw=34)
+from defs._yb05 import DEC2
+for _k in ("wedo", "youdo"):
+    for _p in L[_k]:
+        _p["work"] = _p["work"].replace(DEC, DEC2)
