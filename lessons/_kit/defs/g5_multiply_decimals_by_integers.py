@@ -226,3 +226,58 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud: “5 tenths times 3.”", tier2="Allow a place value chart.",
         watch="0.15 for both, or 15. Note it: re-teach tenths and hundredths."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, test formats (true or
+# false, multiple choice), a multi-step mass problem with grid paper beside it, landscape answer boxes.
+from defs._yb25 import up, mc, tf_rows, split_frames
+FR = lambda t: f'<p class="frame">{t}</p>'
+L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("0.08 × 3 = 0.24", "0.6 × 7 = 42", "1.5 × 2 = 3"),
+                     a="True (8 × 3 = 24 hundredths), False (0.6 × 7 = 4.2), True (15 tenths × 2 = 30 tenths)",
+                     guide=_gd(point="★ Use the whole-number fact, then keep the place value: 6 tenths × 7 = 42 tenths = 4.2.",
+                               steps="1. Find the fact: 6 × 7 = 42. 2. Say it in tenths: 42 tenths. 3. 42 tenths = 4.2. 4. Compare and circle.",
+                               tell="“Estimate: 0.6 × 7 is less than 7.”",
+                               ell="Frame: “___ tenths × 7 = ___ tenths.”", tier2="Place value counters: 7 groups of 6 tenths, exchange 10 tenths for 1.",
+                               watch="Circling True for 0.6 × 7 = 42. Response: “Is 42 less than 7? Say it in tenths.”"))
+L["youdo"][5] = dict(stars=2, prompt="Find 5.2 × 4. Circle the answer.", work=mc(["20.8", "2.08", "208", "20.08"]), a="a) 20.8",
+                     guide=_gd(point="★★ 52 × 4 = 208, and 5.2 has 1 decimal place: 20.8. Estimate: 5 × 4 = 20.",
+                               steps="1. Estimate: 5 × 4 = 20. 2. 52 × 4 = 208. 3. 1 decimal place: 20.8. 4. Circle a).",
+                               tell="“Estimate first. Which choice is about 20?”", ell="Read the choices aloud. Frame: “5.2 × 4 = ___.”",
+                               tier2="Column method on squared paper, points lined up.",
+                               watch="Circling 20.08 or 208. Response: “Is it about 20? How many decimal places?”"))
+L["youdo"][7] = dict(stars=3, prompt="A jar of dates has a mass of 3.25 kg. A shop has 4 jars and 1 bag of rice of 2.5 kg. Find the total mass.",
+                     work=FR(f"4 jars: {BOX} kg") + FR(f"Total: {BOX} kg"), multistep=True,
+                     a="3.25 × 4 = 13 kg. 13 + 2.5 = 15.5 kg",
+                     guide=_gd(point="★★★ Two steps: multiply for the 4 jars (3.25 × 4 = 13.00 kg), then add the rice: 15.5 kg.",
+                               steps="1. 3.25 × 4: 5 × 4 = 20 hundredths, exchange. 2. 13.00 kg. 3. 13 + 2.5 = 15.5 kg.",
+                               tell="“2 steps: the jars first. Then add the rice.”",
+                               ell="Teach “mass” and “total”. Frame: “The total mass is ___ kg.”",
+                               tier2="Column method for step 1. A bar model: 4 equal parts, then 2.5 more.",
+                               watch="Writing 13.00 then stopping, or 3.25 × 5. Response: “Is the rice a jar? Add it last.”",
+                               reveals="Multi-step problem with decimal × integer."))
+up(L,
+   warm4=[
+       dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 0.45 × 10.<p class="frame">{BOX}</p>', a="4.5", slide="0.45 × 10 = ___", strand="Decimals", when="last week"),
+       dict(q='<p class="big">47 × 36 =</p>', a="1,692", slide="47 × 36 = ___", strand="Multiply", when="last month", calc=True),
+       dict(q=f'How many minutes are in 2 hours?<p class="frame">{BOX} minutes</p>', a="120 minutes",
+            slide="How many minutes are in 2 hours?", strand="Time", when="last term"),
+   ],
+   student_intro="In this lesson we will multiply decimals by whole numbers. We exchange 10 tenths for 1 one.",
+   strands=["multiply facts", "decimals", "multiply", "time"],
+   tier2="Read each box aloud. Allow a multiplication chart, a place value chart, grid paper and a clock.",
+   learn_intro="In this part we learn 3 words: integer, tenth and exchange.",
+   prereq=["In this problem we multiply a 2-digit number.", "In this problem we exchange 10 tenths.",
+           "In this problem we write a decimal in tenths."],
+   ido=["In this problem we multiply 0.6 by 4 with counters.", "In this problem we multiply 2.4 by 3.",
+        "In this problem we multiply 2.83 by 3 in columns."],
+   wedo=["In this problem we use 7 × 6 to multiply decimals.", "In this problem we find how far Alex runs.",
+         "In this problem we multiply 4.01 by 6 in columns.", "In this problem we use 213 × 4 to multiply decimals."],
+   youdo=["In this problem we multiply 0.7 by 2 with counters.", "In this problem we multiply 3.2 by 3 with counters.",
+          "In this problem we decide true or false.", "In this problem we multiply 4.86 by 4.",
+          "In this problem we multiply 2.09 by 6.", "In this problem we choose the answer to 5.2 × 4.",
+          "In this problem we check what Amir says.", "In this problem we find the total mass."],
+   exit=["In this problem we multiply 4.3 by 4.", "In this problem we use 5 × 3 to multiply decimals."])
+split_frames(L)
+L["prereq"][2]["q"] = f'<p class="frame">0.4 =</p><p class="frame">{BOX} tenths</p>'

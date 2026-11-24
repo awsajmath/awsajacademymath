@@ -201,3 +201,55 @@ for p, g in zip(L["exit"], [
         tier2="Allow 17 counters: make 1 row of 17.", watch="Agreeing with Tiny. Response: “Can you make 1 row of 17?”",
         reveals="Every number has 1 and itself as factors: 1 and 17."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# test formats (multiple choice, true or false), a grid beside the multi-step problem, landscape answer boxes.
+from lessons import coins_svg
+from defs._yb25 import up, mc, tf_rows
+L["prereq"][1] = dict(q=f'Circle the factor pair of 14.{mc(["2 × 7", "3 × 5", "4 × 4"])}', a="a) 2 × 7",
+                      slide="Which is a factor pair of 14: 2 × 7, 3 × 5 or 4 × 4?",
+                      guide=_gd(point="A factor pair multiplies to make the number: 2 × 7 = 14.", say="“Which one makes 14?”",
+                                ell="Frame: “___ times ___ is 14.”", tier2="14 counters: make 2 equal rows.",
+                                watch="Circling 3 × 5 (adds to 8? or is 15). Response: “Work out each one. Which is 14?”",
+                                stuck="Gate: if this is not secure, make arrays with counters first."))
+L["youdo"][3]["work"] = f'<p class="frame">1 × 50 = 50</p><p class="frame">2 × {BOX} = 50</p><p class="frame">5 × {BOX} = 50</p><div class="wline"></div>'
+L["youdo"][5] = dict(stars=2, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("3 is a factor of 27.", "5 is a factor of 32.", "8 is a factor of 48."),
+                     a="True (3 × 9), False (32 ÷ 5 = 6 r 2), True (8 × 6)",
+                     guide=_gd(point="★★ True or false: a factor divides with no remainder.",
+                               steps="1. Find the fact: 3 × 9 = 27. 2. 32 ÷ 5 has a remainder: false. 3. 8 × 6 = 48: true.",
+                               tell="“Find the multiplication fact. No fact means false.”", ell="Frame: “It is true because ___ × ___ = ___.”",
+                               tier2="Multiplication chart: read down the column.",
+                               watch="Circling True for 5 and 32. Response: “Count in 5s: 30, 35. Is 32 there?”"))
+up(L,
+   warm4=[
+       dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 47 × 10.<p class="frame">{BOX}</p>', a="470", slide="47 × 10 = ___", strand="Place value", when="last week"),
+       dict(q='<p class="big">4,136 − 2,578 =</p>', a="1,558", slide="4,136 − 2,578 = ___", strand="Subtract", when="last month", calc=True),
+       dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>',
+            a="QR 0.95", slide="Find the total: 0.50, 0.25, 0.10 and 0.10.", strand="Money", when="last term"),
+   ],
+   student_intro="In this lesson we will find factors. Factors come in pairs that multiply to make the number.",
+   strands=["multiply facts", "place value", "subtract", "money"],
+   tier2="Read each box aloud. Allow a multiplication chart, grid paper and play coins (QR 0.50, 0.25, 0.10).",
+   learn_intro="In this part we learn 3 words: factor, factor pair and product.",
+   prereq=["In this problem we recall a multiplication fact.", "In this problem we choose a factor pair of 14.",
+           "In this problem we check for a remainder."],
+   ido=["In this problem we make arrays to find the factors of 21.", "In this problem we fill a factor bug for 28.",
+        "In this problem we use a factor rainbow for 36."],
+   wedo=["In this problem we fill a factor bug for 22.", "In this problem we check if 6 is a factor of 42.",
+         "In this problem we find all the factors of 45.", "In this problem we check what Mo says."],
+   youdo=["In this problem we read factors from an array.", "In this problem we fill a factor bug for 26.",
+          "In this problem we circle the factors of 35.", "In this problem we find all the factors of 50.",
+          "In this problem we check if 7 is a factor of 56.", "In this problem we decide true or false.",
+          "In this problem we find a number from its factors.", "In this problem we find a number with exactly 2 factors."],
+   exit=["In this problem we find all the factors of 54.", "In this problem we check what Tiny says about 17."])
+L["guide"]["Check"] = L["guide"]["Check"].replace("A fact that makes 14: 2 × 7.", "Choose the factor pair of 14: 2 × 7.")
+L["youdo"][6]["work"] = True    # multi-step: grid paper beside it
+L["youdo"][7]["work"] = f'<p class="frame">{BOX} or {BOX}</p>'
+# the multi-step problem goes last so it keeps a full grid beside it (Extra Practice when the sheet is full)
+L["youdo"][6], L["youdo"][7] = L["youdo"][7], L["youdo"][6]
+L["youdo"][7]["prompt"] = "A 2-digit number has 1, 2, 3 and 7 as factors. 1. Multiply 2 × 3 × 7. 2. Find the 2-digit numbers that work."
+L["youdo"][4]["work"] = yes_no() + f'<p class="frame">7 × {BOX} = 56</p>'
+L["youdo"][7]["multistep"] = True
