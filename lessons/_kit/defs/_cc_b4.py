@@ -157,14 +157,14 @@ def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, capti
     return WR(out) if (blank or label is not None) else out
 
 
-def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3, fixed=False):
+def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3, fixed=False, caption="Length (inches)"):
     """'Show the data': the data list (in rows of `per`) at the left, a blank line plot at the right (students draw X)."""
     cnt = {}
     for v in vals:
         cnt[Fr(v)] = cnt.get(Fr(v), 0) + 1
     rows = rows or max(cnt.values()) + 1
     lst = hgrid(vals, title=title, per=per, den=d if fixed else None)
-    return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label, fixed=fixed), gap=30))
+    return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label, fixed=fixed, caption=caption), gap=30))
 
 
 def hgrid(vals, fs=28, per=3, title=None, cw=None, den=None):

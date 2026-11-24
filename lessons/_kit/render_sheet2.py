@@ -268,6 +268,7 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
 .cell.calcA .cband > .dtag { display: block; float: none; text-align: right; line-height: 1; margin: 0 1mm 0 0; }
+.cell.calcA .cgap { display: inline-block; width: 2.2em; }
 .cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
 .cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
 .cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
@@ -440,28 +441,39 @@ def calc_rows(t):
 
 
 def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
-    """One option A cell. text: the problem without its box ("57 + 26 ="); avail: the cell width in mm (to size the type).
-    prompt: an optional short instruction printed small above the problem."""
+    """One option A cell. text: the problem without its box ("57 + 26 ="), or a list of such problems (several bare
+    calculations in one cell); avail: the cell width in mm (to size the type). prompt: a short instruction above it."""
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
-    w = max(_em(_text(text)), 2) * 1.12
-    f = min(.62 * H_, (avail - 13) / w)                                # type: big, but the line fits the band
-    rows = calc_rows(_text(text))
-    band = f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
+    texts = text if isinstance(text, list) else [text]
+    ws = [max(_em(_text(t)), 2) * 1.12 for t in texts]
+    one = sum(ws) + 2.2 * (len(ws) - 1)                              # all on one line, 2 em apart
+    f1 = min(.62 * H_, (avail - 13) / one)
+    if len(texts) == 1 or f1 >= .5 * H_:
+        f, lines = f1, ['<span class="cgap"></span>'.join(texts)]
+    else:
+        f, lines = min(.62 * H_, (avail - 13) / max(ws)), texts       # one problem a line
+    rows = max(calc_rows(_text(t)) for t in texts)
+    band = len(lines) * f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
+    cq = ''.join(f'<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{t}</p>' for t in lines)
     return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
-            f'<div class="cband"><span class="num">{num}</span>{tag}{pr}<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{text}</p></div>'
+            f'<div class="cband"><span class="num">{num}</span>{tag}{pr}{cq}</div>'
             f'<div class="cgrid"></div></div>')
 
 
 def calc_parts(p):
-    """(prompt, problem text) when a problem's work is a bare calculation, else None. A short instruction with no
-    numbers ("Work it out.") may come first; the calculation is the only answer box."""
+    """(prompt, problem text or list of texts) when a problem's work is bare calculation(s), else None. The prompt is
+    printed small above ("Work it out.", "Use 12 × 3 = 36 to work these out."); each calculation has one answer box,
+    at its end, and nothing else is in the work (no picture, no words)."""
     if p.get('calc') is False or p.get('img') or p.get('svg') or p.get('big') or p.get('wide'): return None
     pr, wk = p.get('prompt', ''), p.get('work', '')
     if '<svg' in pr + wk or '<img' in pr + wk: return None
-    if RH.is_calc({'q': wk, 'calc': p.get('calc')}) and not re.search(r'\d', _text(pr)):
-        return pr, RH.calc_text({'q': wk})
+    frames = re.findall(r'<p class="(?:frame|big)">(.*?)</p>', wk, re.S)
+    if frames and re.sub(r'<p class="(?:frame|big)">.*?</p>', '', wk, flags=re.S).strip() == '' and \
+            all(RH.is_calc({'q': fr}) for fr in frames):
+        ts = [RH.calc_text({'q': fr}) for fr in frames]
+        return pr, ts if len(ts) > 1 else ts[0]
     if not wk.strip() and RH.is_calc({'q': pr, 'calc': p.get('calc')}):
         return '', RH.calc_text({'q': pr})
     if p.get('calc'):

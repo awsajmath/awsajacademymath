@@ -414,7 +414,7 @@ def _empty_pot(s=46):
 
 
 # ---------- warm-up helpers ----------
-def ribbon(L, col=RED, h=30):
+def ribbon(L, col=RED, h=48):
     return svg._svg(L + 8, h + 8, f'<rect x="4" y="4" width="{L}" height="{h}" rx="{h/2}" fill="{col}" stroke="{INK}" stroke-width="2.4"/>')
 
 
@@ -543,7 +543,7 @@ def _warms():
         "hand5": (W4("How many fingers?", hand(5, 170), "5", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
         "tf9": (W4("Count the counters.", tenframe(9, 56), "9", "Count the counters.", "Number", "fluency"), "Touch each counter."),
         "tf6": (W4("Count the counters.", tenframe(6, 56), "6", "Count the counters.", "Number", "fluency"), "Touch each counter."),
-        "stars6": (W4("Count the stars.", line_of("star", 6, s=64, gap=14), "6", "Count the stars.", "Number", "fluency"), "Touch each star."),
+        "stars6": (W4("Count the stars.", crossed("star", 6, 0, s=70, gap=16, per=3), "6", "Count the stars.", "Number", "fluency"), "Touch each star."),
         "cars": (W4("3 cars are parked. 2 more come. Count the cars.", car3, "5 cars (3 and 2 more)", "3 cars are parked. 2 more come. Count the cars.", "Addition", "last week"),
                  "Count with real toy cars: 3, then 2 more."),
         "apples": (W4("4 apples. 1 more comes. Count the apples.", side(crossed("apple", 4, 0, s=70, per=2), arrow(), crossed("apple", 1, 0, s=70), gap=26), "5 apples",
@@ -568,7 +568,7 @@ def _warms():
         "tr22": (W4("Which number is missing?", track_gap([20, 21, 22, 23, 24], 22), "22", "20, 21, ?, 23, 24. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
         "pattern": (W4("What comes next? Circle it.", pat, "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"), "Say the pattern aloud together."),
         "double": (W4("Count all the dots.", domino(3, 3, 110), "6 (3 and 3: a double)", "Count all the dots.", "Number", "last term"), "Touch each dot as you count."),
-        "dbl_pick": (W4("Circle the double.", opts(domino(3, 1, 80), domino(2, 2, 80), domino(4, 1, 80), gap=16), "the middle domino (2 and 2)",
+        "dbl_pick": (W4("Circle the double.", grid2([domino(3, 1, 80), domino(2, 2, 80), domino(4, 1, 80)], gap=16), "the middle domino (2 and 2)",
                         "Circle the double.", "Number", "last term"), "A double has the same on both sides."),
         "bonds": (W4("How many empty boxes?", tenframe(7, 56), "3", "How many empty boxes?", "Number", "last term"), "Touch each empty box."),
         "longer": (W4("Circle the <b>longer</b> ribbon.", stack(ribbon(150, BLU), ribbon(260, RED), gap=40), "the red ribbon (at the bottom)", "Circle the longer ribbon.", "Length", "last term"),

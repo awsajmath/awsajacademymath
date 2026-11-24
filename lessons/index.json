@@ -516,6 +516,17 @@
    "ccss": "2.OA.C.3"
   },
   {
+   "id": "G2_Partition_rectangle_rows_columns_squares",
+   "grade": "G2",
+   "title": "Partition a rectangle into rows and columns of squares",
+   "path": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+   "sheet": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/sheet.pdf",
+   "extra": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #21",
+   "ccss": "2.G.A.2"
+  },
+  {
    "id": "G2_Read_write_numbers_to_1000",
    "grade": "G2",
    "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1172,6 +1183,17 @@
    "slides": 17,
    "wrm": "Custom CCSS lesson · #21",
    "ccss": "4.OA.C.5"
+  },
+  {
+   "id": "G4_Line_plots_with_fractions",
+   "grade": "G4",
+   "title": "Line plots with fractions",
+   "path": "lessons/g4-line-plots-with-fractions/",
+   "sheet": "lessons/g4-line-plots-with-fractions/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #30",
+   "ccss": "4.MD.B.4"
   },
   {
    "id": "G4_Divide_and_interpret_the_remainder",
