@@ -52,7 +52,7 @@ L = dict(
                    "All say: 'I know it is a cuboid because it has rectangle faces.'"),
     ],
     wedo=[
-        dict(prompt="Use the clue. What is the shape?", svg=side(clue(["It has 2 circle faces.", "It has a curved surface."]), solid("cylinder", 150, "green"), gap=40),
+        dict(prompt="Use the clue. What is the shape?", svg=stack(clue(["It has 2 circle faces.", "It has a curved surface."]), opts(solid("cube", 100), solid("cylinder", 100, "green"), solid("pyramid", 110, "orange")), gap=20),
              a="a cylinder (a tin)",
              notes="Read the clue. Partners feel a tin. ASK: 'Where are the circle faces?' (top and bottom) 'Where is it curved?' "
                    "All say: 'I know it is a cylinder because it has 2 circle faces.'"),
