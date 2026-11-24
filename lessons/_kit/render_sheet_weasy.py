@@ -544,15 +544,15 @@ def build_pdf(L, pdf_path, extra_path=None):
     best = None
     # You Do problems move first (one at a time); only if the sheet is still over its cap does the last We Do move too.
     # Kindergarten (Q5): the ★★★ You Do problems, then the last We Do, then more You Do.
-    plans = [(False, r) for r in range(len(order) + 1)]
+    # then more We Do, from the end, while at least 2 We Do stay on the sheet (teacher, 24 Nov)
+    nwm = max(0, nw - 2) if 'wedo' not in L.get('sheet_skip', ()) else 0
     if L.get('grade') == 'Kindergarten':
         n3 = sum(1 for p in L['youdo'] if p.get('stars', 1) >= 3)
-        plans = [(False, r) for r in range(n3 + 1)] + [(True, r) for r in range(n3, len(order) + 1)]
+        plans = [(0, r) for r in range(n3 + 1)] + [(m, r) for m in range(1, nwm + 1) for r in range(n3, len(order) + 1)]
     else:
-        plans += [(True, r) for r in range(len(order) + 1)]
+        plans = [(m, r) for m in range(nwm + 1) for r in range(len(order) + 1)]
     for wd, r in plans:
-        if wd and (best[0][0] == 0 or nw < 2 or 'wedo' in L.get('sheet_skip', ())): break
-        wedo = list(range(nw - 1 if wd else nw))
+        wedo = list(range(nw - wd))
         keep = [i for i in range(n) if i not in order[:r]]
         M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small), fc, cache)
         level, t, pages, over0 = _plan(M, min(4, cap))

@@ -228,3 +228,7 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I can see a ___.”", tier2="Allow the child to trace the shape before naming it.",
         watch="Pointing to the post as a triangle. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+w.w4(L, [w.dots(3), w.old(L, 1, "last month"), w.old(L, 0, "last month"), w.one_more("apple", 2, [2, 3, 4], when="last week")])

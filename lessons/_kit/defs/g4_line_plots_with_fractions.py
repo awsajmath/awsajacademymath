@@ -7,7 +7,7 @@ same denominator, 2/8 not 1/4, so the fractions are easy to add and subtract), b
 and fraction equations with write-in boxes."""
 from fractions import Fraction as Fr
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b4 import (lplot, show, xeq, side, col, frame, finish, sheet_guide, warm_guide)
+from defs._cc_b4 import (WR, lplot, show, xeq, side, col, frame, finish, sheet_guide, warm_guide)
 
 E = lambda n, d=8: Fr(n, d)
 P = lambda lo, hi, d, data, **k: lplot(lo, hi, d, data, fixed=True, **k)
@@ -18,7 +18,7 @@ SUB = lambda d: xeq([(None, d), "−", (None, d), "=", (None, d)], fs=40)
 
 def diff(plot, d):
     """a line plot with the subtraction to write beside it."""
-    return side(plot, SUB(d), gap=40)
+    return WR(side(plot, SUB(d), gap=40))
 
 
 L = dict(
@@ -57,14 +57,14 @@ L = dict(
         dict(wide=True, prompt="Find the difference between the longest and the shortest leaf.",
              svg=diff(P(0, 1, 8, [E(2), E(3), E(4), E(4), E(6), E(7)], W=560), 8), a="7/8 − 2/8 = 5/8 inch"),
         dict(wide=True, prompt="3 bugs are 3/8 inch long. Find their total length.",
-             svg=side(P(0, 1, 8, [E(1), E(3), E(3), E(3), E(4), E(6)], W=560), xeq([(3, 8), "+", (3, 8), "+", (3, 8), "=", (None, 8)], fs=36), gap=30),
+             svg=WR(side(P(0, 1, 8, [E(1), E(3), E(3), E(3), E(4), E(6)], W=560), xeq([(3, 8), "+", (3, 8), "+", (3, 8), "=", (None, 8)], fs=36), gap=30)),
              a="9/8 = 1 1/8 inches"),
     ],
     wedo=[
-        dict(wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 4), E(2, 4), E(2, 4), E(3, 4), E(4, 4), E(5, 4)], 0, 2, 4, "Water in cups (liters)", caption="Water (liters)", W=600, fixed=True),
+        dict(wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 4), E(2, 4), E(2, 4), E(3, 4), E(4, 4), E(5, 4)], 0, 2, 4, "Water in cups (liters)", caption="Water (liters)", W=780, fixed=True, per=2),
              a="1/4: 1 X · 2/4: 2 X · 3/4: 1 X · 1: 1 X · 1 1/4: 1 X"),
         dict(wide=True, prompt="Find the difference between the longest and the shortest ribbon.",
-             svg=diff(P(0, 2, 4, [E(1, 4), E(3, 4), E(3, 4), E(5, 4), E(7, 4)], W=600), 4), a="7/4 − 1/4 = 6/4 = 1 2/4 inches"),
+             svg=diff(P(0, 2, 4, [E(1, 4), E(3, 4), E(3, 4), E(5, 4), E(7, 4)], W=760, fs=23), 4), a="7/4 − 1/4 = 6/4 = 1 2/4 inches"),
         dict(prompt="Find how many leaves are longer than 4/8 inch.", svg=P(0, 1, 8, [E(2), E(4), E(4), E(5), E(6), E(6), E(7)]),
              work=frame(f'{BOX} leaves'), a="4 leaves"),
         dict(prompt="Tiny says the difference between the longest and the shortest is 5/8. Is Tiny right?",
@@ -80,12 +80,12 @@ L = dict(
         dict(stars=2, wide=True, prompt="Show the data on the line plot.", svg=show([E(2), E(4), E(4), E(5), E(7), E(4)], 0, 1, 8, "Seed lengths (inches)", W=600, fixed=True),
              a="2/8: 1 X · 4/8: 3 X · 5/8: 1 X · 7/8: 1 X"),
         dict(stars=2, wide=True, prompt="4 erasers are 2/8 inch thick. Find their total.",
-             svg=side(P(0, 1, 8, [E(1), E(2), E(2), E(2), E(2), E(5)], W=520, caption="Thickness (inches)"), xeq([(2, 8), "+", (2, 8), "+", (2, 8), "+", (2, 8), "=", (None, 8)], fs=32), gap=24),
+             svg=WR(side(P(0, 1, 8, [E(1), E(2), E(2), E(2), E(2), E(5)], W=520, caption="Thickness (inches)"), xeq([(2, 8), "+", (2, 8), "+", (2, 8), "+", (2, 8), "=", (None, 8)], fs=32), gap=24)),
              a="8/8 = 1 inch"),
         dict(stars=2, wide=True, prompt="Find the difference between the longest and the shortest.",
-             svg=diff(P(1, 3, 4, [E(5, 4), E(6, 4), E(8, 4), E(9, 4), E(11, 4)], W=600), 4), a="2 3/4 − 1 1/4 = 1 2/4 inches"),
+             svg=diff(P(1, 3, 4, [E(5, 4), E(6, 4), E(8, 4), E(9, 4), E(11, 4)], W=760, fs=23), 4), a="2 3/4 − 1 1/4 = 1 2/4 inches"),
         dict(stars=3, wide=True, prompt="Pour all the 3/4 liter bottles into one jug. Find how much water.",
-             svg=side(P(0, 1, 4, [E(1, 4), E(3, 4), E(2, 4), E(3, 4), E(3, 4)], W=440, caption="Water (liters)"), xeq([(None, 4), "+", (None, 4), "+", (None, 4), "=", (None, 4)], fs=34), gap=30),
+             svg=WR(side(P(0, 1, 4, [E(1, 4), E(3, 4), E(2, 4), E(3, 4), E(3, 4)], W=440, caption="Water (liters)"), xeq([(None, 4), "+", (None, 4), "+", (None, 4), "=", (None, 4)], fs=34), gap=30)),
              a="9/4 = 2 1/4 liters"),
         dict(stars=3, prompt="1. Find the longest. 2. Find how much longer it is than 4/8 inch.",
              svg=P(0, 1, 8, [E(2), E(3), E(4), E(5), E(5), E(7)]), work=frame(f'1. {BOX} inch') + frame(f'2. {BOX} inch'),

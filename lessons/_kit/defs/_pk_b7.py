@@ -278,7 +278,7 @@ def chart(lo, hi, per=10, s=54, hide=(), fill=None, write=False):
     for i, v in enumerate(nums):
         x, y = 4 + (i % per) * s, 4 + (i // per) * s
         if v in hide:
-            b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" rx="6" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+            b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" rx="6" fill="{PAPER}" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
             continue
         f = (fill or {}).get(v, PAPER)
         b += (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{f}" stroke="{INK}" stroke-width="2"/>'

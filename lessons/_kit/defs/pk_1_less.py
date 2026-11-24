@@ -218,3 +218,7 @@ for p, g in zip(L["exit"], [
         ell="Frame: “1 less than ___ is ___.”", tier2="Allow the child to step back on a floor track.",
         watch="Pointing to 4 as before 3. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+w.w4(L, [w.fingers(4), w.old(L, 0, "last month"), w.old(L, 1, "last week"), w.same("teddy", ["ball", "teddy", "duck"], when="last term")])

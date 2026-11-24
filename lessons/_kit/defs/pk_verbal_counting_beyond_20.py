@@ -21,7 +21,7 @@ L = dict(
     wrm="WRM Reception · Summer Block 1 · Step 5",
     warm_domains=["Length", "Patterns", "Shapes", "Numbers to 20"],
     prereq=[
-        dict(q=f'Count the fish. Circle how many.{V(stack(rows5("fish", 17, s=54), cards([16, 17, 18], w=80, h=92, fs=52, gap=26), gap=34))}',
+        dict(q=f'Count the fish. Circle how many.{V(stack(rows5("fish", 17, s=54, per=6), cards([16, 17, 18], w=80, h=92, fs=52, gap=40), gap=26))}',
              a="17", slide="Count the fish. Circle how many."),
         dict(q=f'Circle what comes after 19.{V(stack(ntrack(16, 20, s=66, hide=(20,)), cards([20, 10], w=90, h=104, fs=60, gap=60), gap=36))}',
              a="20", slide="16, 17, 18, 19 ... Circle what comes after 19."),

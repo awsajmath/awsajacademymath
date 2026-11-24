@@ -195,3 +195,7 @@ for p, g in zip(L["exit"], [
         ell="Frame: “There are 5 cookies.”", tier2="Allow the child to move each cookie card as they count.",
         watch="Touching one cookie twice (says 6). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+w.w4(L, [w.dots(3), w.old(L, 0, "last month"), w.shape_pick("circle", ["triangle", "square", "circle"], "circle", when="last week"), w.old(L, 1, "last term")])

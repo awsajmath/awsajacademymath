@@ -252,7 +252,7 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
-.warmrow.w4 .cell { min-height: calc(54mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell { min-height: calc(50mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
 .warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
@@ -269,7 +269,9 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
 .cell.calcA .cband > .dtag { display: block; float: none; text-align: right; line-height: 1; margin: 0 1mm 0 0; }
-.cell.calcA .cgap { display: inline-block; width: 2.2em; }
+.cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
+.cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
+.cell.calcA .chead .cpr { margin-top: 0.5mm; }
 .cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
 .cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
 .cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
@@ -443,24 +445,27 @@ def calc_rows(t):
 
 def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     """One option A cell. text: the problem without its box ("57 + 26 ="), or a list of such problems (several bare
-    calculations in one cell); avail: the cell width in mm (to size the type). prompt: a short instruction above it."""
+    calculations in one cell: each gets its own column of grid paper); avail: the cell width in mm (to size the type).
+    prompt: a short instruction above it."""
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
     texts = text if isinstance(text, list) else [text]
-    ws = [max(_em(_text(t)), 2) * 1.12 for t in texts]
-    one = sum(ws) + 2.2 * (len(ws) - 1)                              # all on one line, 2 em apart
-    f1 = min(.62 * H_, (avail - 13) / one)
-    if len(texts) == 1 or f1 >= .5 * H_:
-        f, lines = f1, ['<span class="cgap"></span>'.join(texts)]
-    else:
-        f, lines = min(.62 * H_, (avail - 13) / max(ws)), texts       # one problem a line
+    cap = .5 * H_ if 'wcell' in cls else .62 * H_                  # warm-up boxes are half height: a slimmer band
+    colw = (avail - 3 * (len(texts) - 1)) / len(texts)
+    f = min(cap, min((colw - (13 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts)
-    band = len(lines) * f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
+    band = f * 1.3 + 4 + (6 if prompt else 0) + (3.5 if tag else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
-    cq = ''.join(f'<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{t}</p>' for t in lines)
+    head = f'<span class="num">{num}</span>{tag}{pr}'
+    if len(texts) == 1:
+        body = (f'<div class="cband">{head}<p class="cq" style="font-size:{f:.2f}mm">{texts[0]}</p></div><div class="cgrid"></div>')
+    else:
+        cols = ''.join(f'<div class="csub"><div class="cband"><p class="cq" style="font-size:{f:.2f}mm">{t}</p></div><div class="cgrid"></div></div>'
+                       for t in texts)
+        body = f'<div class="cband chead">{head}</div><div class="cmulti">{cols}</div>'
+        band += 4
     return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
-            f'<div class="cband"><span class="num">{num}</span>{tag}{pr}{cq}</div>'
-            f'<div class="cgrid"></div></div>')
+            f'{body}</div>')
 
 
 def calc_parts(p):
@@ -559,15 +564,20 @@ def _cell(p, n, cls='', stars=None):
         head = f'<div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
         F = ANS_H.get(GRADE, 15) / 1.35
         side, ok = _answers(rest, GRADE, 70) if 'class="box' in rest else (rest, True)
-        fs = [float(x) for x in re.findall(r'font-size:calc\(([0-9.]+)mm', side)]
+        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:max\()?calc\(([0-9.]+)mm', side)]
         if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side:
             return f'<div class="cell {cls} full">{head}<div class="pw">{pic}<div class="pwork">{side}</div></div></div>'
+        side, ok = _answers(rest, GRADE, 96) if 'class="box' in rest else (rest, True)
+        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:max\()?calc\(([0-9.]+)mm', side)]
+        if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side and 'ex' in cls.split():
+            return f'<div class="cell {cls} full">{head}<div class="pw pwr">{pic}<div class="pwork">{side}</div></div></div>'
         below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
         return f'<div class="cell {cls} full stack">{head}{pic}<div class="pwork">{below}</div></div>'
     cp = calc_parts(p)
     if cp:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
-        return calc_cell(cp[1], '', n, st, cls, avail=176 if 'full' in cls else 92.5, prompt=cp[0]).replace('data-q="" ', '')
+        multi = isinstance(cp[1], list)
+        return calc_cell(cp[1], '', n, st, cls + (' full' if multi else ''), avail=176 if 'full' in cls or multi else 92.5, prompt=cp[0]).replace('data-q="" ', '')
     html = _head(RS.cell(p, n, cls, stars))
     if 'class="vis"' not in html and 'drawbox' not in html:   # text-only problems get a growing work space
         html = html[:-len('</div>')] + '<div class="gapfill"></div></div>'
@@ -847,7 +857,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             nb = len(_BOXT.findall(u))
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
-            if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1):
+            FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
+            long_ = nb and ' ' in txt.strip() and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
+            if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
                 u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
@@ -859,16 +871,16 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
-        f = F * (wr if wordy else 1)                                  # sentence words print smaller; boxes keep their height
-        if wordy and total * 1.08 * f > avail: f = max(min(f, 2 * avail / (total * 1.08)), .5 * F)   # at most 2 lines
+        digits = bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
+        FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
+        lo = FD if digits else .5 * F
+        f = max(F * (wr if wordy else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f): return max([1.08 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
-            if wordy: f = av / (widest * 1.08)
-            else:
-                while need(f) > av and f > .3 * F: f *= .97
-            if f < .75 * F * (.75 if wordy else 1) or need(f) > av * 1.02: fits[0] = False
+            while need(f) > av and f > lo: f = max(lo, f * .97)
+            if need(f) > av * 1.02: fits[0] = False
         html = "".join(out)
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
@@ -882,7 +894,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
-        return f'<p class="ans {kind}{extra}" style="font-size:calc({f:.2f}mm * var(--k))">{html}</p>'
+        fsz = f'max(calc({f:.2f}mm * var(--k)), {min(f, lo):.2f}mm)' if digits else f'calc({f:.2f}mm * var(--k))'
+        return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
 
 def _split_top(inner):

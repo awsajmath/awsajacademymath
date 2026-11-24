@@ -186,3 +186,8 @@ attach(L, {
             watch="Counting aloud while looking. Note it; do not correct during the exit ticket."),
     ],
 })
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([1, 2, 3]), _E[0], w.position("ball", "under", "table", "on", when="last week"), _E[1]])

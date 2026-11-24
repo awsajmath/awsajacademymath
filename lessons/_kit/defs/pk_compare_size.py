@@ -177,3 +177,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The ___ is bigger than the ___.”", tier2="Allow real apples.",
         watch="Mixing up bigger and smaller. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(2), w.same("star", ["star", "balloon", "fish"]), _E[0], _E[1]])

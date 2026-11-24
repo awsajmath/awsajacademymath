@@ -147,3 +147,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Picture + sentence in one cell (Tim, 24 Nov): stack them, picture big on top (full width), the number sentence below in large type with landscape boxes. Never a small picture beside small text. Digits at least half the box height.
 - Samples (24 Nov): Tim approved the 7 samples; only flag was the picture+sentence stacking (being fixed). After that fix: roll out to live lessons in the Q14 order.
 - CCSS batch 1 (for Tim): 8 lessons. G2 inch rulers on the sheet are not true size (guide says measure real objects with a real ruler). K sort and K build-shapes have 2 I Do to hold 4 pages.
+- Every PDF is also saved as HTML (Tim, 24 Nov): sheet.html beside sheet.pdf, extra.html beside extra.pdf, so pages are easy to update. The real source is still the lesson defs file.

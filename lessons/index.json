@@ -522,7 +522,7 @@
    "path": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
    "sheet": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/sheet.pdf",
    "extra": "lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/extra.pdf",
-   "slides": 20,
+   "slides": 18,
    "wrm": "Custom CCSS lesson · #21",
    "ccss": "2.G.A.2"
   },
@@ -1867,7 +1867,8 @@
    "title": "1 less",
    "path": "lessons/pk-1-less/",
    "sheet": "lessons/pk-1-less/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-1-less/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 5",
    "ccss": "K.CC.B.4"
   },
@@ -2080,12 +2081,35 @@
    "ccss": ""
   },
   {
+   "id": "PK_Create_sorting_rules",
+   "grade": "PK",
+   "title": "Create sorting rules",
+   "path": "lessons/pk-create-sorting-rules/",
+   "sheet": "lessons/pk-create-sorting-rules/sheet.pdf",
+   "extra": "lessons/pk-create-sorting-rules/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 6",
+   "ccss": "K.MD.B.3"
+  },
+  {
+   "id": "PK_Decompose_shapes",
+   "grade": "PK",
+   "title": "Decompose shapes",
+   "path": "lessons/pk-decompose-shapes/",
+   "sheet": "lessons/pk-decompose-shapes/sheet.pdf",
+   "extra": "lessons/pk-decompose-shapes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 6",
+   "ccss": "K.G.B.6"
+  },
+  {
    "id": "PK_Describe_position",
    "grade": "PK",
    "title": "Describe position",
    "path": "lessons/pk-describe-position/",
    "sheet": "lessons/pk-describe-position/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-describe-position/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 4 · Step 4",
    "ccss": "K.G.A.1"
   },
@@ -2156,12 +2180,24 @@
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
+   "id": "PK_Find_2_D_shapes_within_3_D_shapes_summer",
+   "grade": "PK",
+   "title": "Find 2-D shapes within 3-D shapes",
+   "path": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/",
+   "sheet": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/sheet.pdf",
+   "extra": "lessons/pk-find-2-d-shapes-within-3-d-shapes-summer/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 8",
+   "ccss": "K.G.A.3, K.G.B.4"
+  },
+  {
    "id": "PK_Find_4_and_5",
    "grade": "PK",
    "title": "Find 4 and 5",
    "path": "lessons/pk-find-4-and-5/",
    "sheet": "lessons/pk-find-4-and-5/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-find-4-and-5/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 1",
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
@@ -2314,7 +2350,8 @@
    "title": "Represent 4 and 5",
    "path": "lessons/pk-represent-4-and-5/",
    "sheet": "lessons/pk-represent-4-and-5/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-represent-4-and-5/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 3",
    "ccss": "K.CC.A.3, K.CC.B.5"
   },
@@ -2357,7 +2394,8 @@
    "title": "Shapes in the environment",
    "path": "lessons/pk-shapes-in-the-environment/",
    "sheet": "lessons/pk-shapes-in-the-environment/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-shapes-in-the-environment/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 4 · Step 3",
    "ccss": "K.G.A.1"
   },
@@ -2400,9 +2438,32 @@
    "title": "Subitise 4 and 5",
    "path": "lessons/pk-subitise-4-and-5/",
    "sheet": "lessons/pk-subitise-4-and-5/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-subitise-4-and-5/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 2",
    "ccss": "K.CC.B.5"
+  },
+  {
+   "id": "PK_Verbal_counting_beyond_20",
+   "grade": "PK",
+   "title": "Verbal counting beyond 20",
+   "path": "lessons/pk-verbal-counting-beyond-20/",
+   "sheet": "lessons/pk-verbal-counting-beyond-20/sheet.pdf",
+   "extra": "lessons/pk-verbal-counting-beyond-20/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 5",
+   "ccss": "K.CC.A.1"
+  },
+  {
+   "id": "PK_Verbal_counting_patterns",
+   "grade": "PK",
+   "title": "Verbal counting patterns",
+   "path": "lessons/pk-verbal-counting-patterns/",
+   "sheet": "lessons/pk-verbal-counting-patterns/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Reception · Summer Block 1 · Step 6",
+   "ccss": "K.CC.A.1, K.CC.A.2"
   }
  ]
 }

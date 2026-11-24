@@ -180,3 +180,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “There are zero ___.”", tier2="Use 2 real plates.",
         watch="Circling the full plate. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(5), _E[0], _E[1], w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last term")])

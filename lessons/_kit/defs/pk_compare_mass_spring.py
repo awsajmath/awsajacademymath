@@ -190,3 +190,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The ___ is heavier. It went down.”", tier2="Use a real scale.",
         watch="Circling the higher side. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [_E[0], w.zero(when="last week"), _E[1], w.shape_pick("triangle", ["circle", "triangle", "square"], "triangle", when="last term")])

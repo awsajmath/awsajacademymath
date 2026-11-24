@@ -37,8 +37,8 @@ L = dict(
              a="35 minutes", slide="How long is it from 9:15 to 9:50? ___ minutes", strand="Time", when="last month"),
     ],
     prereq=[
-        dict(q=f'Find the length to the nearest half inch.<div class="vis">{measure_f("crayon", 2.5, div=2, n=3, ppu=80)}</div><p class="frame">{BOX} inches</p>',
-             a="2 1/2 inches", slide="Find the length of the crayon to the nearest half inch."),
+        dict(q=f'Find the length to the nearest half inch.<div class="vis">{measure_f("crayon", 1.5, div=2, n=2, ppu=90)}</div><p class="frame">{BOX} inches</p>',
+             a="1 1/2 inches", slide="Find the length of the crayon to the nearest half inch."),
         dict(q=f'Find how many X marks are above 3.<div class="vis">{lplot(1, 4, 1, [1, 2, 2, 3, 3, 3, 4], caption="", W=330, rows=3)}</div><p class="frame">{BOX}</p>',
              a="3", slide="How many X marks are above 3?"),
         dict(q=f'Circle the longer length.<p class="frame">(inches)</p>{choices(["2 1/4", "2 3/4"])}', a="2 3/4 inches", slide="Circle the longer length: 2 1/4 inches or 2 3/4 inches."),
@@ -90,7 +90,7 @@ L = dict(
              svg=show([m(1, 1, 4), m(1, 1, 2), m(1, 1, 4), 2, m(1, 3, 4), m(1, 1, 4)], 1, 2, 4, "Key lengths (inches)"),
              a="1 1/4: 3 X · 1 1/2: 1 X · 1 3/4: 1 X · 2: 1 X"),
         dict(stars=2, prompt="Find how many shells are longer than 2 inches.",
-             svg=lplot(1, 3, 4, [m(1, 3, 4), 2, m(2, 1, 4), m(2, 1, 4), m(2, 1, 2), 2, m(2, 3, 4)], W=760, fs=21),
+             svg=lplot(1, 3, 4, [m(1, 3, 4), 2, m(2, 1, 4), m(2, 1, 4), m(2, 1, 2), 2, m(2, 3, 4)], W=820),
              work=frame(f'{BOX} shells'), a="4 shells"),
         dict(stars=3, wide=True, prompt="1. Complete the scale. 2. Show the data.",
              svg=show([m(2, 1, 4), m(2, 1, 2), m(2, 1, 4), m(2, 3, 4)], 2, 3, 4, "Leaf lengths (inches)", label={Fr(2), Fr(3)}, per=2),
@@ -144,10 +144,10 @@ L["learn_guide"] = _gd(
 LP = {"k": "lineplot"}
 finish(L, {
     "prereq": [
-        dict(intro="We find the length to the nearest half inch.", point="The end is at the middle mark between 2 and 3: 2 1/2.",
-             steps=["Start at 0.", "Follow the red line at the end.", "It is at the half mark after 2."],
-             ell="Point to the long marks and the middle mark. Frame: “It is ___ inches.”", tier2="Real ruler: put a finger on 2 and on 3, then on the middle.",
-             watch="Writing 2 or 3. Response: “Is the end on a long mark or the middle mark?”", tools=[NL(0, 4, 2, ["5/2"])],
+        dict(intro="We find the length to the nearest half inch.", point="The end is at the middle mark between 1 and 2: 1 1/2.",
+             steps=["Start at 0.", "Follow the red line at the end.", "It is at the half mark after 1."],
+             ell="Point to the long marks and the middle mark. Frame: “It is ___ inches.”", tier2="Real ruler: put a finger on 1 and on 2, then on the middle.",
+             watch="Writing 1 or 2. Response: “Is the end on a long mark or the middle mark?”", tools=[NL(0, 2, 2, ["3/2"])],
              stuck="Gate: practice finding the half-inch mark on a real ruler."),
         dict(intro="We count the X marks above 3.", point="Each X is one measurement.",
              steps=["Find 3 on the line.", "Count up the column.", "There are 3 X marks."],

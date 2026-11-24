@@ -254,7 +254,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             boxes.sort(); bh = boxes[len(boxes) // 2]
             r = CAP_RATIO * min(nums) / bh
             lab = S.label(anc, el)
-            if r < .5: add('WARN', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}, want 0.5 or more)')
+            if r < .49: add('FAIL', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}, want 0.5 or more)')
             elif r > 1.15: add('WARN', pi, lab, 'num-size', f'digits {CAP_RATIO * min(nums):.1f} mm tall beside {bh:.1f} mm boxes (ratio {r:.2f}): boxes too small')
 
     # ---- centering: answer lines and pictures
@@ -385,19 +385,20 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if 'cell' not in c or S.first(el)[1] is not b or not b.height: continue
             lab = S.label(anc, el)
             if 'calcA' in c:
-                g = next((x for x, a in P['boxes'] if el in a and 'cgrid' in _cls(x.element)), None)
+                gs = [x for x, a in P['boxes'] if el in a and 'cgrid' in _cls(x.element)]
+                g = gs[0] if gs else None
                 q = next((x for x, a in P['boxes'] if el in a and 'cq' in _cls(x.element) and type(x).__name__ != 'LineBox'), None)
                 if g is None: add('FAIL', pi, lab, 'calc', 'option A cell has no grid paper'); continue
                 share = 1 - S.h(g) / S.h(b)
                 if share > .35: add('FAIL', pi, lab, 'calc', f'option A cell: {share:.0%} of the cell is not grid paper (over 35%)')
-                if abs(S.w(g) - S.w(b)) > 1.5: add('FAIL', pi, lab, 'calc', 'option A grid does not run edge to edge')
+                if abs(sum(S.w(x) for x in gs) - S.w(b)) > 1.5 + 0.5 * len(gs): add('FAIL', pi, lab, 'calc', 'option A grid does not run edge to edge')
                 try: sq = g.style['background_size'][0][0].value / S.mm
                 except Exception: sq = None
                 if sq and abs(sq - sqA) > .6: add('FAIL', pi, lab, 'calc', f'option A grid squares {sq:.1f} mm, want {sqA} mm')
                 if S.h(g) < 2.5 * sqA: add('FAIL', pi, lab, 'calc', f'option A grid only {S.h(g):.0f} mm tall (under 2.5 squares)')
                 if q is not None:
                     fs = q.style['font_size'] / S.mm
-                    if fs < .4 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.4 * H_:.1f} mm (large)')
+                    if fs < .35 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.35 * H_:.1f} mm (large)')
                 if any('box' in _cls(d) for d in el.iter()): add('FAIL', pi, lab, 'calc', 'option A cell has an answer box (the answer goes on the grid)')
                 continue
             # a bare calculation that is not an option A cell

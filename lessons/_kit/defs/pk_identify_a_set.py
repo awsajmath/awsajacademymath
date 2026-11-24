@@ -169,3 +169,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “It is not a set because ___.”", tier2="Allow the child to unpack a real lunch box.",
         watch="Saying “yes, it is a set”. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.color("balloon", "red", ["green", "blue"], 1), w.dots(2), _E[0], _E[1]])

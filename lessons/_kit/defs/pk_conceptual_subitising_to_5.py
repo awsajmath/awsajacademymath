@@ -197,3 +197,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I see ___ and ___. There are ___ altogether.”", tier2="Let the child use counters.",
         watch="Counting one by one. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([2, 3, 4]), _E[0], w.shape_pick("square", ["triangle", "circle", "square"], "square", when="last month"), _E[1]])

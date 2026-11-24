@@ -183,3 +183,8 @@ attach(L, {
             watch="Adding blue. Note it; do not correct during the exit ticket."),
     ],
 })
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(2), _E[0], _E[1], w.more("cookie", 2, 5, when="last month")])

@@ -110,8 +110,8 @@ def measure_set_f(items, div=2, n=None, ppu=80, h=26, gap=14):
 
 
 # ---------------------------------------------------------------- line plots with fractions
-def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, caption="Length (inches)", fs=26, W=520,
-          label=None, xh=30, fixed=False):
+def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, caption="Length (inches)", fs=32, W=560,
+          label=None, xh=38, fixed=False):
     """a line plot from lo to hi (whole numbers) with a tick every 1/d; every tick labeled (reduced: 1 1/2, not 1 2/4),
     or only the ticks in `label` (a set of Fractions; the others get a write-in box). data: Fractions, one X each.
     rows: the height in X marks (default: the tallest column). blank=True: students draw the X marks (data-write).
@@ -151,8 +151,8 @@ def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, capti
         b += f'<rect x="{x-20:.1f}" y="{top-2}" width="40" height="{base-top}" rx="7" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>'
     H = lab_y + fs * 1.45
     if caption:
-        b += T(Wt / 2, H + 12, caption, 20, w="400", fill="#444")
-        H += 20
+        b += T(Wt / 2, H + 16, caption, 24, w="400", fill="#444")
+        H += 26
     out = svg._svg(round(Wt), round(H), b)
     return WR(out) if (blank or label is not None) else out
 
@@ -167,7 +167,7 @@ def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3, fixed=Fals
     return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label, fixed=fixed, caption=caption), gap=30))
 
 
-def hgrid(vals, fs=28, per=3, title=None, cw=None, den=None):
+def hgrid(vals, fs=34, per=3, title=None, cw=None, den=None):
     """a data list in a yellow box, `per` values to a row (Fractions as mixed numbers)."""
     cw = cw or max(_tok_w(tok(v, den), fs) for v in vals) + 24
     nr = math.ceil(len(vals) / per)
@@ -417,7 +417,7 @@ import re  # noqa: E402
 
 
 # ---------------------------------------------------------------- angles (G4)
-def angle_split(parts, unknown=None, whole=None, R=210, fs=30, show_whole=True, right=False, start=0, write=None):
+def angle_split(parts, unknown=None, whole=None, R=200, fs=40, show_whole=True, right=False, start=0, write=None):
     """an angle at a vertex (bottom left) split by rays into parts (degrees, counterclockwise from the bottom ray).
     unknown: index of the part shown as '?' (or 'whole' for the total). whole: the label for the whole angle (an arc
     outside), e.g. '90°'. right: draw the right-angle square. Rays are drawn with arrows."""

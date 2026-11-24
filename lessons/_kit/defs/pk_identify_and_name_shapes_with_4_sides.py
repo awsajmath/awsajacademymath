@@ -220,3 +220,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “This shape is a ___. It has 4 sides.”", tier2="Let the child hold real tiles.",
         watch="Circling only the square. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(4), _E[0], _E[1], w.position("ball", "under", "table", "on", when="last month")])
