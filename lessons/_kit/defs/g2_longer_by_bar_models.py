@@ -26,7 +26,7 @@ L = dict(
         dict(q=f'<p class="big">7 + 6 = {SBOX}</p>', a="13", slide="7 + 6 = ___", strand="Add and subtract", when="fluency", calc=True),
         dict(q=f'A triangle has {SBOX} vertices.', a="3", slide="A triangle has ___ vertices.", strand="Shapes", when="last term"),
         dict(q=f'Circle. 17 is{choices(["odd", "even"])}', a="odd", slide="Is 17 odd or even?", strand="Number", when="last month"),
-        dict(q=f'Write &lt; or &gt;.<p class="big">467 {SBOX} 476</p>', a="&lt;", slide="467 ___ 476: write < or >", strand="Place value", when="last term"),
+        dict(q=f'<p>Write &lt; or &gt;.</p><p class="big">467 {SBOX} 476</p>', a="&lt;", slide="467 ___ 476: write < or >", strand="Place value", when="last term"),
     ],
     prereq=[
         dict(q=f'<p class="big">45 − 20 = {SBOX}</p>', a="25", slide="45 − 20 = ___", calc=True),
@@ -80,7 +80,7 @@ L = dict(
         dict(wide=True, prompt="The green ribbon is 29 cm. The black ribbon is 64 cm. Find how much longer the black ribbon is.",
              work=vis(cmp("green", 29, "black", 64)) + OP(64, 29, "cm"), a="64 − 29 = ? · ? = 35 cm"),
         dict(wide=True, prompt="The mat is 40 inches. The rug is 26 inches longer. Find the length of the rug.",
-             work=vis(cmp("mat", 40, "rug", "?", diff=26, wa=40, wb=66)) + OP(40, 26, "inches"), a="40 + 26 = ? · ? = 66 inches"),
+             svg=cmp("mat", 40, "rug", "?", diff=26, wa=40, wb=66), work=OP(40, 26, "inches"), a="40 + 26 = ? · ? = 66 inches"),
     ],
 )
 

@@ -35,7 +35,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
-        dict(q=f'What comes <b>after</b> 59?<p class="big">{SBOX}</p>', a="60", slide="What comes after 59?"),
+        dict(q=f'<p>What comes <b>after</b>?</p><p class="big">59, {SBOX}</p>', a="60", slide="What comes after 59?"),
         dict(q=f'<p class="big">10 tens = {SBOX}</p>', a="100", slide="10 tens = ___"),
     ],
     intro=dict(

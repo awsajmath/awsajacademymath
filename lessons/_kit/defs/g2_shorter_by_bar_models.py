@@ -74,14 +74,14 @@ L = dict(
              svg=cmp("card", None, "poster", None, wa=38, wb=75), work=OP(75, 38, "cm"), a="Bars: card 38, poster 75 · 75 − 38 = ? · ? = 37 cm"),
         dict(stars=3, prompt="The red ribbon is 52 cm. It is 16 cm shorter than the blue ribbon. Find the length of the blue ribbon.",
              svg=cmp("red", 52, "blue", "?", diff=16, wa=52, wb=68), work=OP(52, 16, "cm"), a="52 + 16 = ? · ? = 68 cm"),
-        dict(stars=3, prompt="The crayon is 9 cm. The pencil is 19 cm. The marker is 14 cm. Find how much shorter the crayon is than the pencil.",
+        dict(stars=3, multistep=False, prompt="The crayon is 9 cm. The pencil is 19 cm. The marker is 14 cm. Find how much shorter the crayon is than the pencil.",
              svg=cmp("crayon", None, "pencil", None, wa=9, wb=19), work=OP(19, 9, "cm"), a="Bars: crayon 9, pencil 19 · 19 − 9 = ? · ? = 10 cm (the marker is not needed)"),
     ],
     exit=[
         dict(wide=True, prompt="The white rope is 71 inches. The black rope is 36 inches. Find how much shorter the black rope is.",
              work=vis(cmp("black", 36, "white", 71)) + OP(71, 36, "inches"), a="71 − 36 = ? · ? = 35 inches"),
         dict(wide=True, prompt="The stick is 58 cm. The straw is 24 cm shorter. Find the length of the straw.",
-             work=vis(cmp("straw", "?", "stick", 58, diff=24, wa=34, wb=58)) + OP(58, 24, "cm"), a="58 − 24 = ? · ? = 34 cm"),
+             svg=cmp("straw", "?", "stick", 58, diff=24, wa=34, wb=58), work=OP(58, 24, "cm"), a="58 − 24 = ? · ? = 34 cm"),
     ],
 )
 

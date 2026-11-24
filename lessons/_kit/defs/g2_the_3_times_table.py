@@ -7,6 +7,11 @@ from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._g2_mult import (cols_array, groups, array, facts4, track4, hsq, bar, label, roomy, pw, vis, frame, sentence, BLUE, RED, GRN, YEL)
 
 
+def groups3():
+    """___ × 3 = ___ for equal groups of 3 (one short line, so the digits print as big as the boxes)."""
+    return frame(f'{BOX} × 3 = {BOX}')
+
+
 def mult():
     return frame(f'{BOX} × {BOX} = {BOX}')
 
@@ -33,7 +38,7 @@ L = dict(
              high=dict(q=f'<p class="big">half an hour = {SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
     ],
     prereq=[
-        dict(q=f'Count in 3s.<p class="big">12, 15, 18, {SBOX}</p>', a="21", slide="Count in 3s: 12, 15, 18, ___"),
+        dict(q=f'Count in 3s.<div class="vis">{track4(["12", "15", "18", ""])}</div>', a="21", slide="Count in 3s: 12, 15, 18, ___"),
         dict(q=f'<p class="big">5 × 3 = {SBOX}</p>', a="15", slide="5 × 3 = ___"),
         dict(q=f'How many groups of 3?<div class="vis">{groups(4, 3, r=8)}</div><p class="big">{SBOX} × 3</p>', a="4", slide="How many groups of 3?"),
     ],
@@ -58,7 +63,7 @@ L = dict(
              svg=track4(["3", "6", "", "12", "", "18", "", "", "27", "", "33", ""], per_row=6), work="",
              a="9, 15, 21, 24, 30, 36",
              notes="Count in 3s together, finger on each box. ASK: 'What comes after 18? How do you know?' (add 3). Students write, then show."),
-        dict(prompt="How many counters?", svg=groups(7, 3, r=9, per_row=4, shape="box", color=GRN), work=sentence(3),
+        dict(prompt="How many counters?", svg=groups(7, 3, r=9, per_row=4, shape="box", color=GRN), work=groups3(),
              a="7 groups of 3. 7 × 3 = 21",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together. Partners say: '7 groups of 3 = 7 × 3 = 21.'"),
         dict(prompt="Shade the 3 times table.", wide=True, svg=roomy(hsq(30, write=True)), work="",
@@ -69,7 +74,7 @@ L = dict(
              notes="Cold call: 'How many 3s make 27? Count in 3s on your fingers.' For 18 ÷ 3: 'How many groups of 3 in 18?' (6). SAY: 'Use the × fact to find the ÷ fact.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg=groups(5, 3, r=10, color=YEL), work=sentence(3), a="5 groups of 3. 5 × 3 = 15"),
+        dict(stars=1, prompt="Complete.", svg=groups(5, 3, r=10, color=YEL), work=groups3(), a="5 groups of 3. 5 × 3 = 15"),
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", svg=track4(["0", "3", "6", "", "", "15", "", ""], per_row=4),
              work="", a="9, 12, 18, 21"),
         dict(stars=1, prompt="Complete.", work=frame(f'2 × 3 = {BOX}') + frame(f'6 × 3 = {BOX}') + frame(f'10 × 3 = {BOX}'), a="6 · 18 · 30"),
@@ -83,11 +88,12 @@ L = dict(
              work=frame(f'13 × 3 = {BOX}') + frame(f'11 × 3 = {BOX}') + frame(f'3 × 15 = {BOX}'), a="39 · 33 · 45"),
     ],
     exit=[
-        dict(wide=True, prompt="An array has 6 groups of 3. Write two × and two ÷ facts.",
-             work=vis(label(cols_array(3, 6, r=11, gap=30), "6 columns of 3", 22)) + facts4(),
-             a="6 × 3 = 18, 3 × 6 = 18, 18 ÷ 3 = 6, 18 ÷ 6 = 3"),
+        dict(wide=True, prompt="An array has 6 groups of 3. Write a × fact and a ÷ fact.",
+             svg=label(cols_array(3, 6, r=11, gap=30), "6 columns of 3", 22),
+             work=frame(f'{BOX} × {BOX} = {BOX}') + frame(f'{BOX} ÷ {BOX} = {BOX}'),
+             a="6 × 3 = 18, 18 ÷ 3 = 6"),
         dict(wide=True, prompt="Use 12 × 3 = 36 to find 14 × 3.",
-             work=vis(label(cols_array(3, 14, extra=2, r=7, gap=19), "12 groups of 3, then 2 more", 20)) + frame(f'14 × 3 = 36 + {BOX} = {BOX}'),
+             svg=label(cols_array(3, 14, extra=2, r=7, gap=19), "12 groups of 3, then 2 more", 20), work=frame(f'14 × 3 = 36 + {BOX} = {BOX}'),
              a="36 + 6 = 42"),
     ],
 )
@@ -113,7 +119,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 7 × 3 21 or 24?” Then count in 3s to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the 3s track and counters visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 3s, groups of 3 to the × fact, and the linked ÷ fact. Leave the ★★★ stickers and 12 × 3 problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18, 3 × 6 = 18, 18 ÷ 3 = 6, 18 ÷ 6 = 3. Shows: links groups of 3 to × and ÷.</li><li>14 × 3 = 36 + 6 = 42. Shows: derives a fact from a known fact.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18 and 18 ÷ 3 = 6. Shows: links groups of 3 to × and ÷.</li><li>14 × 3 = 36 + 6 = 42. Shows: derives a fact from a known fact.</li></ul>
 <h4>Show call</h4><p>Show 19 × 3. “Use a fact you know to work it out.” Share two ways: 10 × 3 + 9 × 3 = 30 + 27, or 20 × 3 − 3 = 60 − 3. Both give 57.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",
@@ -126,7 +132,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 3s from 12.",
         steps=["Read 12, 15, 18.", "Add 3 to 18.", "Write 21."],
         tools=[{"k": "numberline", "from": 12, "to": 21, "step": 1, "labels": [12, 15, 18], "jumps": [[12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"]], "marks": [{"at": 21, "show": "?"}], "answer": 21}, {"k": "multchart", "col": 3}],
-        point="Count on in 3s from 12.", say="“12, 15, 18… keep going.”",
+        point="Count on in 3s from 12: each jump is 3 more.", say="“12, 15, 18… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 18 comes ___.”",
         tier2="Count along a 3s track with a finger.",
         watch="19 (adding 1). Response: “18 and 3 more. Count on 3 fingers: 19, 20, 21.”",
@@ -270,10 +276,10 @@ for p, g in zip(L["youdo"], [
         reveals="Using a known fact. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we write 4 facts. The array has 6 groups of 3.",
-        steps=["Count in 3s down the columns: 18.", "Write 6 × 3 = 18 and 3 × 6 = 18.", "Divide: start with the total, 18.", "Write 18 ÷ 3 = 6 and 18 ÷ 6 = 3."],
+    _gd(intro="In this problem we write a × fact and a ÷ fact. The array has 6 groups of 3.",
+        steps=["Count in 3s down the columns: 18.", "Write 6 × 3 = 18.", "Divide: start with the total, 18.", "Write 18 ÷ 3 = 6."],
         tools=[{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [6, 3]}],
-        point="Two × and two ÷ facts from 6 groups of 3.",
+        point="A × fact and a ÷ fact from 6 groups of 3: the same array shows both.",
         ell="Read the prompt aloud. Point to × and ÷.",
         tier2="Allow a fact family triangle with 18, 6, 3.",
         watch="Writing 3 ÷ 18. Response: “Start with the total.”",
@@ -296,7 +302,7 @@ L["warm4"] = [
     dict(q='<p class="big">9 + 6 =</p>', a="15", slide="9 + 6 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="47 dirhams",
          slide="Count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),
-    dict(q=f'Complete.<div class="vis">{svg.bar_model([65, (35, "?")], whole=100, unit=3.4)}</div><p class="frame">65 + {BOX} = 100</p>', a="35",
+    dict(q=f'Complete.<div class="vis">{svg.bar_model([65, (35, "?")], whole=100, unit=3.4)}</div><p class="frame">The missing part is {BOX}.</p>', a="35",
          slide="65 + ___ = 100", strand="Add and subtract", when="last month", calc=False),
     dict(q=f'Ali has 34 stickers. Ali gets 25 more. Find how many now.<div class="vis">{svg.bar_model([34, 25], whole="?", unit=4)}</div><p class="frame">Ali has {BOX} stickers.</p>',
          a="59 stickers (34 + 25 = 59)", slide="Ali has 34 stickers. Ali gets 25 more. How many now?", strand="Word problems", when="last week", calc=False),
