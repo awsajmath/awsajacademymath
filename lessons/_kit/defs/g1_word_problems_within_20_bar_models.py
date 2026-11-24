@@ -45,7 +45,7 @@ L = dict(
     warm_domains=["Add", "Place value", "Shape", "Add three numbers"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find the missing part.{fr("9 = 5 + {B}")}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
+        dict(q=f'Complete the part-whole model.{vis(svg.part_whole(9, [5, None], r=30, gap=30))}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
         dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", calc=True),
         dict(q='<p class="big">12 − 4 =</p>', a="8", slide="12 − 4 = ___", calc=True),
     ],
@@ -68,7 +68,7 @@ L = dict(
              notes="Partners: A reads, B points to the ?. ASK: “Whole or part missing?” (whole.) Add. Make 10: 9 + 1 + 6."),
         dict(prompt="There are 14 balloons. 5 pop. How many balloons are left?", svg=bm(14, [5, "?"], W=BW), work=EQ(14, "−", 5), a="14 − 5 = 9 balloons",
              notes="ASK: “What is the whole?” (14.) A part is missing: subtract. Count back on a number line: 14, 13 ... 9."),
-        dict(prompt="Huda has 6 books. Huda gets some more. Now Huda has 11 books. How many books did Huda get?", svg=bm(11, [6, "?"], W=BW), work=fr("6 + ? = 11 &nbsp; ? = {B}"),
+        dict(prompt="Huda has 6 books. Huda gets some more. Now Huda has 11 books. How many books did Huda get?", svg=bm(11, [6, "?"], W=BW), work=fr("6 + {B} = 11"),
              a="6 + ? = 11 · ? = 5 books", notes="SAY: “The ? is in the middle of the story.” ASK: “Is 11 the whole?” (yes.) A part is missing: 11 − 6 = 5."),
         dict(prompt="Ben has 10 cars. Sam has 4 more cars than Ben. How many cars does Sam have?", svg=cmp("Ben", 10, "Sam", "?", diff=4, W=BW, wb=14), work=EQ(10, "+", 4),
              a="10 + 4 = 14 cars", notes="ASK: “Who has more?” (Sam.) Sam's bar is Ben's bar and 4 more. Add: 10 + 4 = 14."),

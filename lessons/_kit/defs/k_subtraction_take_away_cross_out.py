@@ -9,7 +9,7 @@ from defs._k_w09 import tfn
 from defs._yb01 import (warrow, group, w4, wpics, wshape, wcmp, wtens, take_row, plain_row, vis, big, fr, frs, choices, TF, beside)
 
 # QA g6: short frames (the long story frames wrapped onto 6 lines in half cells: 7 pages); the full stem is said aloud
-FTN = frs("First: {B}", "Taken away: {B}", "Left: {B}")
+FTN = fr("Left: {B}")
 NOW = fr("Left: {B}")
 
 W4, WARM = w4([
@@ -41,41 +41,41 @@ L = dict(
         stem="First there were ___. Then ___ were taken away. Now there are ___.",
     ),
     ido=[
-        dict(prompt="5 birds. 3 fly away. Complete the sentences.", svg=take_row(5, 3, "bird"),
+        dict(prompt="5 birds. 3 fly away. Count how many are left.", svg=take_row(5, 3, "bird"),
              work=FTN, a="First there were 5. Then 3 were taken away. Now there are 2.",
              notes="Count all 5. Cross out 3, one at a time. Count only the birds left: 2."),
-        dict(prompt="7 apples. 5 are eaten. Cross out 5 apples.", svg=plain_row(7, "apple", write=True),
-             work=FTN, a="Cross out 5. First 7, then 5 taken away, now 2.",
+        dict(prompt="7 apples. 5 are eaten. Cross out 5 apples. Count how many are left.", svg=plain_row(7, "apple", write=True),
+             work=NOW, a="Cross out 5. First 7, then 5 taken away, now 2.",
              notes="Cross out 5 apples from the end, saying 1, 2, 3, 4, 5. Count the apples left: 2."),
         dict(prompt="8 counters. Cross out 5. Count how many are left.", svg=plain_row(8, col="white", write=True),
              work=NOW, a="Cross out 5. Now there are 3.",
              notes="Cross out 5 counters. Cover them with your hand. Count what is left: 3."),
     ],
     wedo=[
-        dict(prompt="6 children on the bus. 2 get off. Complete the sentences.", svg=take_row(6, 2, "child"),
+        dict(prompt="6 children on the bus. 2 get off. Count how many are left.", svg=take_row(6, 2, "child"),
              work=FTN, a="First there were 6. Then 2 were taken away. Now there are 4.",
              notes="The crossed-out children got off the bus. Count the children still on: 4."),
         dict(prompt="7 cars. 2 drive away. Tiny says now there are 9. Circle True or False.", svg=take_row(7, 2, "car"),
              work=TF + NOW, a="False. Now there are 5.",
              notes="Tiny counted on. Take away means fewer. Count only the cars left: 5."),
-        dict(prompt="8 counters. 3 are taken away. Complete the sentences.", svg=tfn(8, take=3, cell=52),
-             work=FTN, a="First there were 8. Then 3 were taken away. Now there are 5.",
+        dict(prompt="8 counters. 3 are taken away. Count how many are left.", svg=tfn(8, take=3, cell=52),
+             work=NOW, a="First there were 8. Then 3 were taken away. Now there are 5.",
              notes="The crossed-out counters are gone. Count the counters left: 5."),
-        dict(prompt="10 counters. 4 are taken away. Complete the sentences.", svg=tfn(10, take=4, cell=52),
-             work=FTN, a="First there were 10. Then 4 were taken away. Now there are 6.",
+        dict(prompt="10 counters. 4 are taken away. Count how many are left.", svg=tfn(10, take=4, cell=52),
+             work=NOW, a="First there were 10. Then 4 were taken away. Now there are 6.",
              notes="A full ten frame is 10. Cross out 4. Count what is left: 6."),
     ],
     youdo=[
-        dict(stars=1, prompt="5 frogs. 1 jumps away. Complete the sentences.", svg=take_row(5, 1, "frog"),
+        dict(stars=1, prompt="5 frogs. 1 jumps away. Count how many are left.", svg=take_row(5, 1, "frog"),
              work=FTN, a="First there were 5. Then 1 was taken away. Now there are 4."),
-        dict(stars=1, prompt="6 balls. 3 are taken away. Complete the sentences.", svg=take_row(6, 3, "ball"),
-             work=FTN, a="First there were 6. Then 3 were taken away. Now there are 3."),
+        dict(stars=1, prompt="6 balls. 3 are taken away. Count how many are left.", svg=take_row(6, 3, "ball"),
+             work=NOW, a="First there were 6. Then 3 were taken away. Now there are 3."),
         dict(stars=1, prompt="4 bears. 2 are taken away. Count how many are left.", svg=take_row(4, 2, "bear"),
              work=NOW, a="Now there are 2."),
-        dict(stars=2, prompt="9 apples. 4 are eaten. Cross out 4 apples.", svg=plain_row(9, "apple", write=True),
-             work=FTN, a="Cross out 4. First 9, then 4 taken away, now 5."),
-        dict(stars=2, prompt="9 counters. 6 are taken away. Complete the sentences.", svg=tfn(9, take=6, cell=52),
-             work=FTN, a="First there were 9. Then 6 were taken away. Now there are 3."),
+        dict(stars=2, prompt="9 apples. 4 are eaten. Cross out 4 apples. Count how many are left.", svg=plain_row(9, "apple", write=True),
+             work=NOW, a="Cross out 4. First 9, then 4 taken away, now 5."),
+        dict(stars=2, prompt="9 counters. 6 are taken away. Count how many are left.", svg=tfn(9, take=6, cell=52),
+             work=NOW, a="First there were 9. Then 6 were taken away. Now there are 3."),
         dict(stars=2, prompt="7 cookies. 6 are eaten. Cross out 6 cookies.", svg=plain_row(7, "cookie", write=True),
              work=NOW, a="Cross out 6. Left: 1 cookie."),
         dict(stars=3, prompt="8 sweets. 3 are eaten. Kim says 5 are left. Circle True or False.", svg=take_row(8, 3, "sweet"),
@@ -86,7 +86,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="6 cookies. Cross out 4. Count how many are left.", svg=plain_row(6, "cookie", write=True),
              work=NOW, a="Cross out 4. Now there are 2."),
-        dict(wide=True, prompt="Complete the sentences.", svg=take_row(5, 3, "counter"),
+        dict(wide=True, prompt="Count how many are left.", svg=take_row(5, 3, "counter"),
              work=frs("First: 5", "Taken away: 3", "Left: {B}"), a="2"),
     ],
 )
@@ -168,7 +168,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 6 children are on the bus. 2 get off.",
-        steps=["Count all the children: 6.", "Count the crossed-out children: 2. They got off.", "Count the children still on: 4.", "Complete the sentences."],
+        steps=["Count all the children: 6.", "Count the crossed-out children: 2. They got off.", "Count the children still on: 4.", "Count how many are left."],
         tools=[OB("child", 6), CT(6)],
         point="Getting off the bus is taking away. The children still on the bus are left.", say="“First there were 6. Then 2 got off. How many are still on?”",
         ell="Act it out: 6 students sit on chairs, 2 stand up and walk away.", tier2="Use 6 counters on a drawn bus; move 2 off.",
@@ -180,13 +180,13 @@ for p, g in zip(L["wedo"], [
         ell="Thumbs down for false. Frame: “Tiny is wrong. Now there are ___.”", tier2="Forced choice: “Are there 9 or 5 cars left?”",
         watch="Agreeing with Tiny. Response: “Did cars come or go? Count the cars left.”"),
     _gd(intro="In this problem a ten frame has 8 counters. 3 are taken away.",
-        steps=["Count all the counters: 8.", "Find the 3 crossed out.", "Count the counters left: 5.", "Complete the sentences."],
+        steps=["Count all the counters: 8.", "Find the 3 crossed out.", "Count the counters left: 5.", "Count how many are left."],
         tools=[TFK(8), CT(8)],
         point="On a ten frame, the counters left are easy to see: 5 is the top row.", say="“Which are taken away? How many are left?”",
         ell="Partners say the stem together, then one alone.", tier2="Put real counters on the frame; take 3 off.",
         watch="Counting the empty squares. Response: “Count counters, not squares. Only the ones not crossed out.”"),
     _gd(intro="In this problem a full ten frame: 10 counters. 4 are taken away.",
-        steps=["A full ten frame is 10.", "Find the 4 crossed out.", "Count the counters left: 6.", "Complete the sentences."],
+        steps=["A full ten frame is 10.", "Find the 4 crossed out.", "Count the counters left: 6.", "Count how many are left."],
         tools=[TFK(10), CT(10)],
         point="Start with the whole: 10. Taking 4 away leaves 6.", say="“First 10. Then 4 taken away. Now?”",
         ell="Frame: “First there were 10.” Choral, then partner.", tier2="Real counters on a ten frame; remove 4 into a cup.",
@@ -194,12 +194,12 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 5 frogs. 1 jumps away.", point="Take away 1: the frogs left are 1 fewer.",
-        steps=["Count all the frogs: 5.", "1 is crossed out.", "Count the frogs left: 4.", "Complete the sentences."],
+        steps=["Count all the frogs: 5.", "1 is crossed out.", "Count the frogs left: 4.", "Count how many are left."],
         tools=[OB("frog", 5), CT(5)], tell="“Count only the frogs that are not crossed out.”",
         ell="Hop your hand for “jumps away”. Frame: “Now there are ___.”", tier2="Put counters on the frogs; take 1 off.",
         watch="Writing 5. Response: “1 jumped away. Is it still here?”"),
     _gd(intro="In this problem 6 balls. 3 are taken away.", point="Cross-outs are gone: half of the balls are left.",
-        steps=["Count all the balls: 6.", "Count the crossed out: 3.", "Count the balls left: 3.", "Complete the sentences."],
+        steps=["Count all the balls: 6.", "Count the crossed out: 3.", "Count the balls left: 3.", "Count how many are left."],
         tools=[OB("ball", 6), CT(6)], tell="“First is all of them. Now is only the ones left.”",
         ell="Point to each line of the stem as you read it.", tier2="Cover the crossed balls with a card.",
         watch="Writing 6 in “Now”. Response: “Now means after. Count the ones left.”"),
@@ -209,12 +209,12 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “Now there are 2.”", tier2="Use 4 real teddies or counters; take 2 away.",
         watch="Writing 4. Response: “Cover the crossed bears. How many now?”"),
     _gd(intro="In this problem 9 apples. 4 are eaten. You cross them out.", point="★★ Cross out one for each apple eaten, then count what is left.",
-        steps=["Count all the apples: 9.", "Cross out 4, saying 1, 2, 3, 4.", "Count the apples not crossed out: 5.", "Complete the sentences."],
+        steps=["Count all the apples: 9.", "Cross out 4, saying 1, 2, 3, 4.", "Count the apples not crossed out: 5.", "Count how many are left."],
         tools=[OB("apple", 9, "red"), TFK(9)], tell="“Cross out from the end. Say a number for each cross.”",
         ell="Mime eating for “eaten”. Frame: “Then 4 were taken away.”", tier2="Remove 4 real counters first, then cross out.",
         watch="Crossing out 5 or 3. Response: “Count your crosses. Is it 4?”"),
     _gd(intro="In this problem 9 counters. 6 are taken away.", point="★★ Many are taken away, so few are left: 3.",
-        steps=["Count all the counters: 9.", "Count the crossed out: 6.", "Count the counters left: 3.", "Complete the sentences."],
+        steps=["Count all the counters: 9.", "Count the crossed out: 6.", "Count the counters left: 3.", "Count how many are left."],
         tools=[TFK(9), CT(9)], tell="“Count the counters with no cross.”",
         ell="Partners read the stem to each other.", tier2="Real counters on a ten frame; take 6 off.",
         watch="Writing 6 in “Now”. Response: “6 went away. How many are left?”"),
@@ -243,3 +243,13 @@ for p, g in zip(L["exit"], [
         ell="Read the sentences aloud with the class.", tier2="Read aloud; let them cover the crossed counters.", watch="Writing 5 or 8. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+# QA (g6): the sheet builder sizes white shapes in a picture as write-in boxes; counters and ten-frame squares here are
+# to cross out, not to write in, so they are drawn off-white (as in k_subtraction_take_away_how_many_left.py).
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        if _p.get("svg"):
+            _p["svg"] = _p["svg"].replace('fill="white"', 'fill="#fffffe"')
+# QA (g6): one-step take-away stories with the picture to cross out: no grid working area (the auto check saw "how many")
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _p["multistep"] = False

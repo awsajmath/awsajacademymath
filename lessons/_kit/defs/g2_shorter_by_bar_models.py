@@ -4,7 +4,8 @@ same unit, using drawings such as drawings of rulers and equations with a symbol
 ("Increase or decrease length by adding or subtracting unit(s)."), MW4K "Length · 03 Measuring and Comparing Lengths"
 (ideas only, redrawn). Pictures: comparison bars (shorter on top, the dashed gap is the difference, red ? = the
 unknown) and two objects over one ruler."""
-from lessons import BOX, SBOX, choices, _gd
+import re
+from lessons import BOX, SBOX, choices, _gd, coins_svg
 from defs._cc_b2 import (cmpb as cmp, measure_set, nl_arrow, frame, vis, pick, finish, sheet_guide, warm_guide)
 
 PM = pick("+", "−")
@@ -13,6 +14,10 @@ OP = lambda a, b, u: f'<p class="big">{a} {PM} {b} = ?</p>' + frame(f'? = {BOX} 
 EQ = lambda e, u: f'<p class="big">{e}</p>' + frame(f'? = {BOX} {UN(u)}')
 BAR = lambda a, b, d=None, u="": {"k": "barmodel", "mode": "compare", "bars": [{"label": a[0], "value": a[1]}, {"label": b[0], "value": b[1]}], "diff": "?", "unit": u, "answer": d}
 NL = lambda a, b, j: {"k": "numberline", "from": a, "to": b, "step": 1, "labels": [a, b], "jumps": j}
+
+# the shared nl_arrow clips its last label ("1000") at the right edge: widen the picture and write 1,000
+NL1000 = re.sub(r'viewBox="0 0 (\d+) 80" width="\d+"', lambda m: f'viewBox="0 0 {int(m.group(1)) + 26} 80" width="{int(m.group(1)) + 26}"',
+                nl_arrow(0, 1000, 100, 600, unit=34, label_every=5)).replace('>1000<', '>1,000<')
 
 L = dict(
     id="G2_Solve_shorter_by_problems_bar_models", warm_h=30, check_h=46,
@@ -24,9 +29,9 @@ L = dict(
     wrm="Custom CCSS lesson · #20",
     student_intro="In this lesson we will draw bars to compare two lengths. We will find how much shorter one is.",
     warm4=[
-        dict(q=f'<p class="big">15 − 7 = {SBOX}</p>', a="8", slide="15 − 7 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Count the money.<div class="vis">{coins_svg([50, 25], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="75 dirhams", slide="Count the money: 50 dh, 25 dh. ___ dirhams", strand="Money", when="last term"),
         dict(q=f'<p class="big">10 × 6 = {SBOX}</p>', a="60", slide="10 × 6 = ___", strand="Multiply", when="last month", calc=True),
-        dict(q=f'Write the number at the arrow.<div class="vis">{nl_arrow(0, 1000, 100, 600, unit=34, label_every=5)}</div><p class="big">{SBOX}</p>', a="600", slide="The number line goes from 0 to 1,000. Which number is the arrow at?", strand="Number line", when="last month"),
+        dict(q=f'Write the number at the arrow.<div class="vis">{NL1000}</div><p class="big">{SBOX}</p>', a="600", slide="The number line goes from 0 to 1,000. Which number is the arrow at?", strand="Number line", when="last month"),
         dict(q=f'<p class="big">85 − 37 = {SBOX}</p>', a="48", slide="85 − 37 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
@@ -74,13 +79,13 @@ L = dict(
              svg=cmp("card", None, "poster", None, wa=38, wb=75), work=OP(75, 38, "cm"), a="Bars: card 38, poster 75 · 75 − 38 = ? · ? = 37 cm"),
         dict(stars=3, prompt="The red ribbon is 52 cm. It is 16 cm shorter than the blue ribbon. Find the length of the blue ribbon.",
              svg=cmp("red", 52, "blue", "?", diff=16, wa=52, wb=68), work=OP(52, 16, "cm"), a="52 + 16 = ? · ? = 68 cm"),
-        dict(stars=3, prompt="The crayon is 9 cm. The pencil is 19 cm. The marker is 14 cm. Find how much shorter the crayon is than the pencil.",
+        dict(stars=3, multistep=False, prompt="The crayon is 9 cm. The pencil is 19 cm. The marker is 14 cm. Find how much shorter the crayon is than the pencil.",
              svg=cmp("crayon", None, "pencil", None, wa=9, wb=19), work=OP(19, 9, "cm"), a="Bars: crayon 9, pencil 19 · 19 − 9 = ? · ? = 10 cm (the marker is not needed)"),
     ],
     exit=[
-        dict(wide=True, prompt="The white rope is 71 inches. The black rope is 36 inches. Find how much shorter the black rope is.",
+        dict(prompt="The white rope is 71 inches. The black rope is 36 inches. Find how much shorter the black rope is.",
              work=vis(cmp("black", 36, "white", 71)) + OP(71, 36, "inches"), a="71 − 36 = ? · ? = 35 inches"),
-        dict(wide=True, prompt="The stick is 58 cm. The straw is 24 cm shorter. Find the length of the straw.",
+        dict(prompt="The stick is 58 cm. The straw is 24 cm shorter. Find the length of the straw.",
              work=vis(cmp("straw", "?", "stick", 58, diff=24, wa=34, wb=58)) + OP(58, 24, "cm"), a="58 − 24 = ? · ? = 34 cm"),
     ],
 )
@@ -92,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> “shorter by” and “longer by” are the same gap; when the shorter length is the ?, subtract; when the longer length is the ?, add.</div>
 <h4>Key model</h4><p>Comparison bars (shorter on top, longer below, dashed gap), and two objects over one ruler.</p>
 <h4>Avoid</h4><p>“Shorter means subtract” as a key word (see the ★★★ red and blue ribbon). Mixed units in one problem.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: subtract facts, multiply by 10, number line to 1,000, subtract 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: money, multiply by 10, number line to 1,000, subtract 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract tens.</li><li>Find the shorter length.</li><li>Find the gap between two bars.</li></ul>
 <div class="dnm"><b>Gate:</b> if the gap is not secure, build both bars with cubes and count the extra cubes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>shorter</b> = has less length</li><li><b>difference</b> = how much longer or shorter</li><li><b>compare</b> = look at two lengths: which is longer, which is shorter</li></ul>
@@ -108,7 +113,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show “The red ribbon is 16 cm shorter than the blue ribbon (52 cm)” with ? on red. Then swap the ? to blue. “What changes?”</p>""",
     "Sheet": sheet_guide("“The ___ is ___ cm shorter than the ___.” “The ? is the gap, so I subtract.”", "Cubes, paper strips, rulers, a number line to 100."),
 }
-L["warm_guide"] = warm_guide(["subtract facts", "multiply by 10", "number line to 1,000", "subtract 2-digit numbers"], "Give counters for box 1, a 10s track for box 2 and base ten for box 4.")
+L["warm_guide"] = warm_guide(["money", "multiply by 10", "number line to 1,000", "subtract 2-digit numbers"], "Give play coins for box 1, a 10s track for box 2 and base ten for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will draw bars to find how much shorter.",
     point="Two bars: the dashed gap is the difference, for “longer by” and “shorter by”.",
@@ -119,7 +124,7 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We subtract tens.", point="5 tens − 3 tens = 2 tens.",
+        dict(intro="We subtract tens.", point="50 is 5 tens and 30 is 3 tens: 5 tens − 3 tens = 2 tens = 20.",
              steps=["50 is 5 tens.", "Take away 3 tens.", "2 tens = 20."],
              ell="Frame: “50 − 30 = ___.”", tier2="Base ten: take away 3 rods.",
              watch="Writing 80. Response: “Take away, not add.”",
@@ -128,7 +133,7 @@ finish(L, {
              steps=["Both are in cm.", "14 is less than 19.", "Circle 14 cm."],
              ell="Frame: “___ is shorter.”", tier2="Show 14 and 19 on a ruler.",
              watch="Circling 19 cm. Response: “Which number is smaller?”"),
-        dict(intro="We find the gap between two bars.", point="10 − 6 = 4.",
+        dict(intro="We find the gap between two bars.", point="Both bars start at the same place, so the gap is the longer bar minus the shorter bar: 10 − 6 = 4.",
              steps=["Bar A is 6.", "Bar B is 10.", "Count on from 6 to 10: 4."],
              ell="Frame: “The gap is ___.”", tier2="Cube trains of 6 and 10; count the extra cubes.",
              watch="Writing 16 (adding). Response: “The gap is the extra bit only.”", tools=[BAR(("A", 6), ("B", 10), 4)]),
@@ -151,66 +156,66 @@ finish(L, {
              watch="Writing 3 (the crayon's length). Response: “How much shorter: the gap only.”", tools=[NL(0, 9, [[3, 8, "+5"]])]),
     ],
     "wedo": [
-        dict(intro="We compare two ribbons.", point="43 − 27 = 16.",
+        dict(intro="We compare two ribbons.", point="Same start, so the dashed gap is how much shorter: 43 − 27 = 16.",
              steps=["Find the gap.", "Circle −.", "43 − 27 = 16."],
              ell="Partners: A points to the gap, B circles + or −.", tier2="Count on from 27 to 43 on a number line.",
              watch="Writing 70. Response: “The ? is the gap. Subtract.”", tools=[BAR(("Hamad", 27), ("Mariam", 43), 16, "cm")]),
-        dict(intro="We compare two objects on a ruler.", point="7 − 3 = 4.",
+        dict(intro="We compare two objects on a ruler.", point="Both objects start at 0, so the difference of the ends is how much shorter: 7 − 3 = 4.",
              steps=["Pencil: 7.", "Eraser: 3.", "7 − 3 = 4."],
              ell="Frame: “The eraser is ___ inches shorter.”", tier2="Count the spaces between the red lines.",
              watch="Writing 3. Response: “How much shorter, not how long.”", tools=[NL(0, 8, [[3, 7, "+4"]])]),
-        dict(intro="We find the shorter straw.", point="35 − 14 = 21.",
+        dict(intro="We find the shorter straw.", point="The straw bar is the stick bar minus the gap, so subtract: 35 − 14 = 21.",
              steps=["Stick: 35.", "Straw is 14 shorter.", "Subtract: 35 − 14."],
              ell="Frame: “The straw is ___ cm.”", tier2="Base ten: 35, take away 14.",
              watch="Writing 49. Response: “The straw is shorter than 35.”", tools=[BAR(("straw", "?"), ("stick", 35), 21, "cm")]),
-        dict(intro="We fill the bars, then compare.", point="90 − 55 = 35.",
+        dict(intro="We fill the bars, then compare.", point="The shorter object gets the shorter bar; the dashed gap is how much shorter: 90 − 55 = 35.",
              steps=["Write 55 in the strip bar.", "Write 90 in the board bar.", "Subtract."],
              ell="Frame: “The strip is ___ cm shorter.”", tier2="Number cards 55 and 90 to place.",
              watch="Writing 45. Response: “Count on from 55: +5 to 60, +30 to 90.”", tools=[BAR(("strip", 55), ("board", 90), 35, "cm")]),
     ],
     "youdo": [
-        dict(intro="Compare the eraser and the ruler.", point="12 − 5 = 7.",
+        dict(intro="Compare the eraser and the ruler.", point="Same start, so the dashed gap is how much shorter: 12 − 5 = 7.",
              steps=["1. Find the gap.", "2. Circle −.", "3. Write cm."],
              tell="“The ? is the gap. Subtract.”", ell="Frame: “The eraser is ___ cm shorter.”",
              tier2="Cube trains of 5 and 12.", watch="Writing 17. Response: “Is the ? a bar?”", tools=[BAR(("eraser", 5), ("ruler", 12), 7, "cm")]),
-        dict(intro="Compare two objects on a ruler.", point="6 − 4 = 2.",
+        dict(intro="Compare two objects on a ruler.", point="Both objects start at 0, so the difference of the ends is how much shorter: 6 − 4 = 2.",
              steps=["1. Read each length.", "2. Circle −.", "3. Write in."],
              tell="“Read where each object ends.”", ell="Frame: “The crayon is ___ inches shorter.”",
              tier2="Count the spaces between the red lines.", watch="Writing 4. Response: “How much shorter?”", tools=[NL(0, 7, [[4, 6, "+2"]])]),
-        dict(intro="Compare two ribbons.", point="70 − 40 = 30.",
+        dict(intro="Compare two ribbons.", point="Same start, so the dashed gap is how much shorter: 70 − 40 = 30.",
              steps=["1. Find the gap.", "2. Subtract tens.", "3. Write cm."],
              tell="“Count back in tens.”", ell="Frame: “The blue ribbon is ___ cm shorter.”",
              tier2="Base ten rods.", watch="Writing 110. Response: “Subtract to find the gap.”", tools=[BAR(("blue", 40), ("green", 70), 30, "cm")]),
-        dict(intro="Compare two ropes.", point="83 − 46 = 37.",
+        dict(intro="Compare two ropes.", point="Same start, so the dashed gap is how much shorter: 83 − 46 = 37.",
              steps=["1. Circle −.", "2. Subtract: 83 − 46.", "3. Check: 46 + 37 = 83."],
              tell="“Exchange a ten if you need to.”", ell="Frame: “Sara's rope is ___ inches shorter.”",
              tier2="Count on from 46: +4 to 50, +33 to 83.", watch="Writing 43 (6 − 3 and 8 − 4). Response: “Count on from 46 to check.”",
              tools=[BAR(("Sara", 46), ("Ali", 83), 37, "inches")]),
-        dict(intro="Find the length of the bench.", point="64 − 25 = 39.",
+        dict(intro="Find the length of the bench.", point="The bench bar is the table bar minus the gap, so subtract: 64 − 25 = 39.",
              steps=["1. The bench is the ? bar.", "2. It is 25 shorter than 64.", "3. Subtract."],
              tell="“The bench is shorter than the table.”", ell="Frame: “The bench is ___ inches.”",
              tier2="Base ten: 64, take away 25.", watch="Writing 89. Response: “Shorter: the bench is less than 64.”", tools=[BAR(("bench", "?"), ("table", 64), 39, "inches")]),
-        dict(intro="Fill the bars, then compare.", point="75 − 38 = 37.",
+        dict(intro="Fill the bars, then compare.", point="The shorter object gets the shorter bar; the dashed gap is how much shorter: 75 − 38 = 37.",
              steps=["1. Write 38 in the card bar.", "2. Write 75 in the poster bar.", "3. Subtract."],
              tell="“The shorter object gets the shorter bar.”", ell="Frame: “The card is ___ cm shorter.”",
              tier2="Number cards 38 and 75 to place.", watch="Writing 43. Response: “Exchange a ten: 75 is 6 tens 15 ones.”",
              tools=[BAR(("card", 38), ("poster", 75), 37, "cm")]),
-        dict(intro="Find the blue ribbon.", point="Blue is the long bar: 52 + 16 = 68.",
+        dict(intro="Find the blue ribbon.", point="Red is 16 shorter, so blue is red plus the gap: blue is the long bar, so add: 52 + 16 = 68.",
              steps=["1. Red is 52.", "2. Red is shorter, so blue is longer.", "3. Add: 52 + 16."],
              tell="“Careful: the ? is the long bar.”", ell="Frame: “The blue ribbon is ___ cm.”",
              tier2="Cube train of 52, add 16.", watch="Writing 36 (subtracting). Response: “Is blue longer or shorter than red?”",
              tools=[BAR(("red", 52), ("blue", "?"), 68, "cm")], reveals="Chooses the operation from the bars, not the word."),
-        dict(intro="Compare the crayon and the pencil.", point="19 − 9 = 10. The marker is extra.",
+        dict(intro="Compare the crayon and the pencil.", point="Only the crayon and the pencil are compared, so the marker is extra; the gap is 19 − 9 = 10.",
              steps=["1. Cross out the marker.", "2. Write 9 and 19 in the bars.", "3. Subtract."],
              tell="“Use only the crayon and the pencil.”", ell="Frame: “The crayon is ___ cm shorter.”",
              tier2="Cover the marker sentence.", watch="Using 14. Response: “Which two objects does the question name?”",
              tools=[BAR(("crayon", 9), ("pencil", 19), 10, "cm")], reveals="Picks the numbers the question needs."),
     ],
     "exit": [
-        dict(intro="Compare two ropes.", point="71 − 36 = 35.",
+        dict(intro="Compare two ropes.", point="Same start, so the dashed gap is how much shorter: 71 − 36 = 35.",
              ell="Read aloud. Point to “shorter”.", tier2="Allow cubes or a number line.",
              watch="Writing 107. Response: “The ? is the gap.”", reveals="Finds how much shorter.", tools=[BAR(("black", 36), ("white", 71), 35, "inches")]),
-        dict(intro="Find the straw's length.", point="58 − 24 = 34.",
+        dict(intro="Find the straw's length.", point="The straw bar is the stick bar minus the gap, so subtract: 58 − 24 = 34.",
              ell="Frame: “The straw is ___ cm.”", tier2="Allow base ten.",
              watch="Writing 82. Response: “The straw is shorter than the stick.”", reveals="Finds the shorter length.",
              tools=[BAR(("straw", "?"), ("stick", 58), 34, "cm")]),

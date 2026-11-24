@@ -85,3 +85,21 @@
 - [layout-overflow] Check B "100 = [ ] tens" crossed its cell edge (overflow + split FAIL) -> "Write how many tens are in 100. [ ] tens"
 - [other] warm-up boxes 1 (8 + 7) and 4 (56 − 23) one strand -> box 1 now "Circle the time" (half past 7); Rotate line and warm_domains updated
 - [teacher-notes] 20 Points were labels ("Words to numeral.", "0 holds a place.") -> each says why (each digit is worth its place; 0 holds the tens place so 605 not 65; a flat is 10 rods)
+
+## G2_Record_measurement_data_in_a_table
+- [layout-pages] 6 pages (cap 5) + 5 center FAILs: the five "1. Find the length ... 2. Write the lengths in the table." problems were auto-read as multi-step and got grid work areas they do not need (the answer goes in the table) -> multistep=False on those 5; now 5 pages, level 0, 0 FAIL
+- [layout-overflow] Warm-up 2 num-size FAIL ("25, 30, 35, [ ]" at 4.6 mm) -> sequence in large type, answer box below
+- [other] warm-up boxes 1 (6 + 9) and 4 (65 − 40) one strand -> box 1 now "Count the money" (25 + 5 + 1 = 31 dirhams); Rotate line and warm guide updated
+- [teacher-notes] 20 Points were bare ("Find every 7.", "Straw 4, crayon 3.") -> each says why (each row is one object/child; same unit so the biggest number is the longest; round to the closer mark)
+
+## G2_Represent_numbers_to_1000
+- [teacher-notes] 11 Points were labels ("Count flats in 100s.", "Read base 10 in order.") -> each says why (each flat is 10 tens so count in 100s; each piece keeps its value so mixed-up pieces make the same number; need minus see)
+- [layout-pages] exit 2 (draw 307) sits in Extra Practice by the renderer's exit rule; tried half-width exits, the renderer still keeps one -> left (allowed by Q6)
+- math, counts in pictures, wording checked: all correct
+
+## G2_Solve_shorter_by_problems_bar_models
+- [picture-mismatch] Warm-up 3 number line: the end label "1000" was cut off at the right edge ("100C") by the shared nl_arrow -> local widened copy (NL1000) in the def, label written 1,000 (helper bug in Needs shared fix)
+- [other] warm-up boxes 1 (15 − 7) and 4 (85 − 37) one strand -> box 1 now "Count the money" (50 + 25 = 75 dirhams); Rotate line and warm guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [layout-fill] You Do 8 (extra-information problem, one subtraction) was auto-read as multi-step: grid area, center + space FAIL alone on Extra page 2 -> multistep=False; Extra Practice is now 1 page, 0 FAIL
+- [teacher-notes] 16 Points were bare equations ("43 − 27 = 16.") -> each says why (same start, so the dashed gap is how much shorter; the shorter bar is the longer bar minus the gap)

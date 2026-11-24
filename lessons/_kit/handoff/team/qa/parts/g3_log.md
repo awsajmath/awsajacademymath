@@ -101,3 +101,10 @@
 ## PK_Find_9_and_10
 - [picture-mismatch] You Do ★★★ answer "9 rings colored" but the prompt and picture say circles -> "9 circles colored"
 - [spelling-style] watch "the grey bead" -> "the gray bead"
+
+## Needs shared fix
+- lessons/_kit/defs/_pk_b5.py `heights(..., labels=...)`: the svg width ends 12 px after the last item, so a label wider than a narrow tower is clipped ("short" on the PK_Explore_height Learn slide). Proposed: widen W by max(0, label_width/2 - item_width/2) on each side (or pad W by ~40 px when labels are given).
+- lessons/_kit/defs/_pk_w4.py `color()` (and other helpers with long answers, e.g. "the yellow star (on the left)"): on the Warm-up answers slide the answer is drawn over the picture when it is long (seen in PK_Explore_sorting_techniques, PK_Find_1_2_and_3). Proposed: short answers in the helpers ("the green apple", "yellow star") or the player places the warm-up answer below the picture / shrinks it to fit. I shortened the long local answers in my own defs.
+- Renderer (render_sheet2 / PK Extra Practice layout): PK_Explore_even_and_odd Extra Practice puts its 2 items on 2 pages with one item per page (within the cap of 2, but a mostly empty page); worth checking why the ★ item takes a full row.
+
+COUNTS reviewed=22 found=58 fixed=54 by type: math=0, picture-mismatch=8, count-mismatch=1, unanswerable=2, wording-sped-ell=9, teacher-notes=1, omission=0, fraction-slash=0, money=0, layout-overflow=8, layout-fill=9, layout-pages=1, work-area=0, ccss-test-type=0, spelling-style=8, repeat=11, other=0

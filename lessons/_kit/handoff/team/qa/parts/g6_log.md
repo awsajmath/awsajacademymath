@@ -95,3 +95,13 @@
 - [wording-sped-ell] Warm-up 4 "What number is the arrow on?" (shared helper warrow) -> overridden in the def: "Write the number the arrow is on."
 - [layout-fill] the 0 to 10 number lines in half cells are small (Check B, We Do, You Do) -> not fixed: full rows would push the K sheet over 4 pages
 - [omission] We Do 3 (write the subtraction for 10 back 4) and We Do 4 (Sam's stickers) dropped by the Extra cap -> not fixed
+
+## K_Subtraction_take_away_cross_out
+- [layout-pages] sheet was 7 pages (cap 4): the 3-line story frames ("First there were [] . Then [] were taken away. Now there are [].") wrapped to 6 lines in half cells and every cell grew to a full page -> one frame "Left: []" per problem (the First, Then, Now story stays as the Learn stem and in the steps, said aloud); prompts "Complete the sentences." -> "Count how many are left."; multistep=False (the auto check gave the apple stories a grid); counters drawn off-white (white shapes are read as write-in boxes). Now 6 pages, nothing dropped -> not fixed: still 2 over the cap; every row still takes about half a page (renderer sizing of these take_row / write pictures; Needs shared look)
+- [ccss-test-type] OA test Q1 (cubes picture − cubes picture = __) -> not fixed: this WRM step teaches take away before the − sign (the sign is the next lesson, K_Subtraction_take_away_How_many_left, which writes whole − taken away = left)
+
+## K_Subtraction_take_away_How_many_left
+- [ccss-test-type] OA test Q1 (cubes picture − cubes picture = ___) missing -> You Do 2 is now "Count the cubes. Write the answer." 5 cubes − 4 cubes, 5 − 4 = [box] (notes written); it replaces "Cross out 1" (6 − 1)
+- [wording-sped-ell] "How many counters?", "How many?", "How many are left?", "True or false?", "Is Tiny right?" -> "Count the counters.", "Write how many are left.", "Circle True or False.", "... Circle Yes or No."
+- [layout-overflow] Extra You Do 7 (balloons, multi-step with grid): check_layout "picture off center 111 mm" -> not fixed: the centering check measures the problem against the whole cell, not the left part beside the work grid (Needs shared fix)
+- [omission] We Do 3, We Do 4, You Do 6 and You Do 8 dropped by the Extra cap -> not fixed

@@ -185,8 +185,8 @@ L = dict(
     ccss="1.G.A.3, 3.NF.A.3.B",
     wrm="WRM Year 2 · Summer Block 1 · Step 12",
     prereq=[
-        dict(q=f'Circle the fraction that is shaded.<div class="vis">{pie(2, 1, r=34)}</div>{choices(["1/2", "1/4"])}', a="1/2", slide="Circle the fraction that is shaded: 1/2 or 1/4."),
-        dict(q=f'Circle the fraction that is shaded.<div class="vis">{bar(4, 1, w=200, h=40)}</div>{choices(["1/2", "1/4"])}', a="1/4", slide="Circle the fraction that is shaded: 1/2 or 1/4."),
+        dict(q=f'Circle the shaded fraction.<div class="vis">{pie(2, 1, r=34)}</div>{choices(["1/2", "1/4"])}', a="1/2", slide="Circle the shaded fraction: 1/2 or 1/4."),
+        dict(q=f'Circle the shaded fraction.<div class="vis">{bar(4, 1, w=200, h=40)}</div>{choices(["1/2", "1/4"])}', a="1/4", slide="Circle the shaded fraction: 1/2 or 1/4."),
         dict(q=f'Count the parts.<div class="vis">{bar(4, 2, w=200, h=40)}</div><p class="frame">{SBOX} parts</p><p class="frame">{SBOX} shaded</p>', a="4 equal parts, 2 parts shaded",
              slide="How many equal parts? How many parts are shaded?"),
     ],
