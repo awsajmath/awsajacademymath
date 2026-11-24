@@ -73,6 +73,8 @@ def pkpic(kind, cx, cy, s=50, col=None):
         return f'<circle cx="{cx}" cy="{cy}" r="{h*0.7}" fill="{col or INK}"/>'
     if kind == "ring":                       # an empty circle to colour in
         return f'<circle cx="{cx}" cy="{cy}" r="{h*0.8}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+    if kind in MORE:
+        return MORE[kind](cx, cy, h, col)
     return kpic(kind, cx, cy, s, col)
 
 
@@ -222,7 +224,7 @@ def caption(inner, text, fs=26, gap=12):
 def match(lefts, rights, gap=70, vgap=26, write=True):
     """match with a line: picture cards down the left, numeral cards down the right, a big dot beside each to join."""
     L = [frame(s, pad=10) for s in lefts]
-    R = [numcard(n, w=80, h=86, fs=58) for n in rights]
+    R = [frame(n, pad=10) if isinstance(n, str) else numcard(n, w=80, h=86, fs=58) for n in rights]   # a right item can be a picture too
     lw = max(_size(s)[0] for s in L)
     rw = max(_size(s)[0] for s in R)
     rowh = max(max(_size(s)[1] for s in L), max(_size(s)[1] for s in R))
@@ -250,9 +252,13 @@ def hoops2(labels=(4, 5), w=230, h=150, fs=60, write=False, inside=((), ())):
     body = ""
     for i, lab in enumerate(labels):
         x = 4 + i * (w + 40)
-        body += (f'<rect x="{x+w/2-36}" y="4" width="72" height="80" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>'
-                 f'<text x="{x+w/2}" y="{4+40+fs*0.36}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{lab}</text>'
-                 f'<ellipse cx="{x+w/2}" cy="{100+h/2}" rx="{w/2}" ry="{h/2}" fill="white" stroke="{HOOP}" stroke-width="8"/>')
+        if isinstance(lab, str) and lab.startswith("<svg"):     # a picture label (e.g. a shape) instead of a numeral
+            lw_, lh_ = _size(lab)
+            body += f'<rect x="{x+w/2-40}" y="4" width="80" height="80" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>' + _place(lab, x + w / 2 - lw_ / 2, 44 - lh_ / 2)
+        else:
+            body += (f'<rect x="{x+w/2-36}" y="4" width="72" height="80" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>'
+                     f'<text x="{x+w/2}" y="{4+40+fs*0.36}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{lab}</text>')
+        body += (f'<ellipse cx="{x+w/2}" cy="{100+h/2}" rx="{w/2}" ry="{h/2}" fill="white" stroke="{HOOP}" stroke-width="8"/>')
         items = inside[i] if i < len(inside) else ()
         if items:
             sz = [_size(s) for s in items]
@@ -303,3 +309,472 @@ def touch_count(kind, n, s=64, gap=22, col=None):
     body += "".join(f'<text x="{6+s/2+i*(s+gap)}" y="{s+46}" {_F} font-size="30" font-weight="700" fill="{BLU}" text-anchor="middle">{i+1}</text>'
                     for i in range(n))
     return svg._svg(12 + n * (s + gap) - gap, s + 56, body)
+
+
+# ---------- more pictures (weeks 7 and 8): each draws centred at (cx, cy) inside about [-h, h] ----------
+DASH = 'stroke-dasharray="9 7"'
+
+
+def _teddy(cx, cy, h, col):
+    c = col or "#b0743c"
+    return (f'<ellipse cx="{cx}" cy="{cy+h*0.42}" rx="{h*0.5}" ry="{h*0.5}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx}" cy="{cy+h*0.48}" rx="{h*0.26}" ry="{h*0.3}" fill="#e8c9a0"/>'
+            f'<ellipse cx="{cx-h*0.52}" cy="{cy+h*0.3}" rx="{h*0.16}" ry="{h*0.3}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx+h*0.52}" cy="{cy+h*0.3}" rx="{h*0.16}" ry="{h*0.3}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx-h*0.3}" cy="{cy+h*0.88}" rx="{h*0.22}" ry="{h*0.13}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx+h*0.3}" cy="{cy+h*0.88}" rx="{h*0.22}" ry="{h*0.13}" fill="{c}" {K}/>'
+            f'<circle cx="{cx-h*0.36}" cy="{cy-h*0.72}" r="{h*0.18}" fill="{c}" {K}/>'
+            f'<circle cx="{cx+h*0.36}" cy="{cy-h*0.72}" r="{h*0.18}" fill="{c}" {K}/>'
+            f'<circle cx="{cx}" cy="{cy-h*0.4}" r="{h*0.42}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx}" cy="{cy-h*0.28}" rx="{h*0.18}" ry="{h*0.13}" fill="#e8c9a0"/>'
+            f'<circle cx="{cx}" cy="{cy-h*0.33}" r="{h*0.06}" fill="{INK}"/>'
+            f'<circle cx="{cx-h*0.15}" cy="{cy-h*0.5}" r="{h*0.05}" fill="{INK}"/>'
+            f'<circle cx="{cx+h*0.15}" cy="{cy-h*0.5}" r="{h*0.05}" fill="{INK}"/>')
+
+
+def _shell(cx, cy, h, col):
+    c = col or "#f7c59f"
+    ridges = "".join(f'<line x1="{cx}" y1="{cy+h*0.7}" x2="{cx+h*0.8*__import__("math").sin(a)}" y2="{cy+h*0.7-h*1.3*__import__("math").cos(a)}" stroke="#b5714a" stroke-width="1.4"/>'
+                     for a in (-0.9, -0.45, 0, 0.45, 0.9))
+    return (f'<path d="M{cx},{cy+h*0.7} L{cx-h*0.9},{cy-h*0.1} Q{cx},{cy-h*1.15} {cx+h*0.9},{cy-h*0.1} Z" fill="{c}" {K}/>' + ridges +
+            f'<rect x="{cx-h*0.25}" y="{cy+h*0.6}" width="{h*0.5}" height="{h*0.25}" rx="3" fill="{c}" {K}/>')
+
+
+def _date(cx, cy, h, col):
+    c = col or "#7a3e1d"
+    return (f'<ellipse cx="{cx}" cy="{cy}" rx="{h*0.45}" ry="{h*0.85}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx-h*0.15}" cy="{cy-h*0.3}" rx="{h*0.1}" ry="{h*0.3}" fill="#b5703f"/>'
+            f'<rect x="{cx-h*0.12}" y="{cy-h*0.98}" width="{h*0.24}" height="{h*0.16}" rx="2" fill="#c9a24b" stroke="{INK}" stroke-width="1"/>')
+
+
+def _camel(cx, cy, h, col):
+    c = col or "#d9a85b"
+    legs = "".join(f'<rect x="{cx+dx*h-h*0.07}" y="{cy+h*0.2}" width="{h*0.14}" height="{h*0.72}" fill="{c}" {K}/>' for dx in (-0.6, -0.35, 0.3, 0.55))
+    return (legs + f'<ellipse cx="{cx-h*0.02}" cy="{cy+h*0.1}" rx="{h*0.75}" ry="{h*0.32}" fill="{c}" {K}/>'
+            f'<ellipse cx="{cx-h*0.05}" cy="{cy-h*0.18}" rx="{h*0.38}" ry="{h*0.32}" fill="{c}" {K}/>'
+            f'<path d="M{cx+h*0.6},{cy} Q{cx+h*0.82},{cy-h*0.35} {cx+h*0.72},{cy-h*0.62}" fill="none" stroke="{INK}" stroke-width="{h*0.24+1.8}" stroke-linecap="round"/>'
+            f'<path d="M{cx+h*0.6},{cy} Q{cx+h*0.82},{cy-h*0.35} {cx+h*0.72},{cy-h*0.62}" fill="none" stroke="{c}" stroke-width="{h*0.24}" stroke-linecap="round"/>'
+            f'<ellipse cx="{cx+h*0.82}" cy="{cy-h*0.66}" rx="{h*0.22}" ry="{h*0.13}" fill="{c}" {K}/>'
+            f'<circle cx="{cx+h*0.8}" cy="{cy-h*0.7}" r="{h*0.04}" fill="{INK}"/>')
+
+
+def _bun(cx, cy, h, col):
+    c = col or "#e3a957"
+    dots = "".join(f'<circle cx="{cx+dx*h}" cy="{cy+dy*h}" r="{h*0.06}" fill="#5a2d14"/>' for dx, dy in ((-0.4, 0.2), (0.35, 0.25), (0, 0.4), (-0.15, 0.05), (0.45, -0.05)))
+    return (f'<ellipse cx="{cx}" cy="{cy+h*0.15}" rx="{h*0.85}" ry="{h*0.55}" fill="{c}" {K}/>' + dots +
+            f'<path d="M{cx-h*0.6},{cy-h*0.12} Q{cx},{cy-h*0.62} {cx+h*0.6},{cy-h*0.12} Q{cx},{cy-h*0.28} {cx-h*0.6},{cy-h*0.12} Z" fill="white" stroke="{INK}" stroke-width="1.2"/>'
+            f'<circle cx="{cx}" cy="{cy-h*0.42}" r="{h*0.13}" fill="{RED}" {K}/>')
+
+
+def _feather(cx, cy, h, col):
+    c = col or "#9fd3f0"
+    return (f'<path d="M{cx-h*0.75},{cy+h*0.75} Q{cx-h*0.6},{cy-h*0.5} {cx+h*0.75},{cy-h*0.75} Q{cx+h*0.5},{cy+h*0.55} {cx-h*0.75},{cy+h*0.75} Z" fill="{c}" {K}/>'
+            f'<line x1="{cx-h*0.85}" y1="{cy+h*0.85}" x2="{cx+h*0.6}" y2="{cy-h*0.6}" stroke="{INK}" stroke-width="1.6"/>')
+
+
+def _brick(cx, cy, h, col):
+    c = col or "#c4552d"
+    return (f'<rect x="{cx-h*0.9}" y="{cy-h*0.45}" width="{h*1.8}" height="{h*0.9}" rx="3" fill="{c}" {K}/>'
+            f'<line x1="{cx-h*0.9}" y1="{cy}" x2="{cx+h*0.9}" y2="{cy}" stroke="#7a2e14" stroke-width="1.6"/>'
+            f'<line x1="{cx}" y1="{cy-h*0.45}" x2="{cx}" y2="{cy}" stroke="#7a2e14" stroke-width="1.6"/>'
+            f'<line x1="{cx-h*0.45}" y1="{cy}" x2="{cx-h*0.45}" y2="{cy+h*0.45}" stroke="#7a2e14" stroke-width="1.6"/>'
+            f'<line x1="{cx+h*0.45}" y1="{cy}" x2="{cx+h*0.45}" y2="{cy+h*0.45}" stroke="#7a2e14" stroke-width="1.6"/>')
+
+
+def _wheel(cx, cy, h, col):
+    import math as m
+    sp = "".join(f'<line x1="{cx}" y1="{cy}" x2="{cx+h*0.62*m.cos(a):.1f}" y2="{cy+h*0.62*m.sin(a):.1f}" stroke="#777" stroke-width="2"/>' for a in [i * m.pi / 4 for i in range(8)])
+    return (f'<circle cx="{cx}" cy="{cy}" r="{h*0.9}" fill="#333" {K}/><circle cx="{cx}" cy="{cy}" r="{h*0.66}" fill="#ddd" {K}/>' + sp +
+            f'<circle cx="{cx}" cy="{cy}" r="{h*0.14}" fill="#555" {K}/>')
+
+
+def _clock(cx, cy, h, col):
+    import math as m
+    ticks = "".join(f'<line x1="{cx+h*0.7*m.cos(a):.1f}" y1="{cy+h*0.7*m.sin(a):.1f}" x2="{cx+h*0.8*m.cos(a):.1f}" y2="{cy+h*0.8*m.sin(a):.1f}" stroke="{INK}" stroke-width="2.4"/>'
+                    for a in [i * m.pi / 6 for i in range(12)])
+    return (f'<circle cx="{cx}" cy="{cy}" r="{h*0.92}" fill="{col or "#2f6fd1"}" {K}/><circle cx="{cx}" cy="{cy}" r="{h*0.84}" fill="white" {K}/>' + ticks +
+            f'<line x1="{cx}" y1="{cy}" x2="{cx}" y2="{cy-h*0.55}" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+            f'<line x1="{cx}" y1="{cy}" x2="{cx+h*0.38}" y2="{cy+h*0.1}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{h*0.06}" fill="{INK}"/>')
+
+
+def _tri(cx, cy, h, fill, extra=K, down=False):
+    if down:
+        return f'<polygon points="{cx-h*0.9},{cy-h*0.75} {cx+h*0.9},{cy-h*0.75} {cx},{cy+h*0.8}" fill="{fill}" {extra}/>'
+    return f'<polygon points="{cx},{cy-h*0.85} {cx+h*0.92},{cy+h*0.75} {cx-h*0.92},{cy+h*0.75}" fill="{fill}" {extra}/>'
+
+
+def _warnsign(cx, cy, h, col):
+    return (f'<rect x="{cx-h*0.06}" y="{cy+h*0.5}" width="{h*0.12}" height="{h*0.5}" fill="#888" {K}/>'
+            f'<polygon points="{cx},{cy-h*0.95} {cx+h*0.95},{cy+h*0.62} {cx-h*0.95},{cy+h*0.62}" fill="{RED}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>'
+            f'<polygon points="{cx},{cy-h*0.6} {cx+h*0.68},{cy+h*0.46} {cx-h*0.68},{cy+h*0.46}" fill="white"/>'
+            f'<rect x="{cx-h*0.06}" y="{cy-h*0.25}" width="{h*0.12}" height="{h*0.4}" rx="2" fill="{INK}"/><circle cx="{cx}" cy="{cy+h*0.3}" r="{h*0.07}" fill="{INK}"/>')
+
+
+def _cheese(cx, cy, h, col):
+    holes = "".join(f'<circle cx="{cx+dx*h}" cy="{cy+dy*h}" r="{h*r}" fill="#e0b400"/>' for dx, dy, r in ((-0.2, 0.3, 0.12), (0.3, 0.45, 0.09), (0.02, -0.15, 0.08)))
+    return _tri(cx, cy, h, col or "#ffd84a") + holes
+
+
+def _plate(cx, cy, h, col):
+    return f'<circle cx="{cx}" cy="{cy}" r="{h*0.92}" fill="white" stroke="{INK}" stroke-width="2.4"/><circle cx="{cx}" cy="{cy}" r="{h*0.62}" fill="none" stroke="#9aa3ad" stroke-width="2"/>'
+
+
+def _treeslice(cx, cy, h, col):
+    import math as m
+    pts = " ".join(f'{cx+h*(0.9+0.08*m.sin(3*a)+0.05*m.cos(5*a))*m.cos(a):.1f},{cy+h*(0.82+0.07*m.cos(2*a))*m.sin(a):.1f}' for a in [i * m.pi / 24 for i in range(48)])
+    rings = "".join(f'<ellipse cx="{cx+h*0.05}" cy="{cy}" rx="{h*r*1.05}" ry="{h*r*0.9}" fill="none" stroke="#a0662f" stroke-width="1.5"/>' for r in (0.2, 0.4, 0.6))
+    return f'<polygon points="{pts}" fill="#e7b77a" stroke="#6b3f17" stroke-width="5"/>' + rings
+
+
+def _sandwich(cx, cy, h, col):
+    return (_tri(cx, cy, h, "#f3d9a4", f'stroke="#b07a3a" stroke-width="5" stroke-linejoin="round"') +
+            f'<line x1="{cx-h*0.55}" y1="{cy+h*0.45}" x2="{cx+h*0.55}" y2="{cy+h*0.45}" stroke="{GRN}" stroke-width="4"/>')
+
+
+def _flag(cx, cy, h, col):
+    return _tri(cx, cy, h, col or "#e85d9a", down=True)
+
+
+def _jarlid(cx, cy, h, col):
+    import math as m
+    teeth = "".join(f'<line x1="{cx+h*0.8*m.cos(a):.1f}" y1="{cy+h*0.8*m.sin(a):.1f}" x2="{cx+h*0.92*m.cos(a):.1f}" y2="{cy+h*0.92*m.sin(a):.1f}" stroke="{INK}" stroke-width="1.5"/>' for a in [i * m.pi / 14 for i in range(28)])
+    return f'<circle cx="{cx}" cy="{cy}" r="{h*0.92}" fill="{col or "#d9534f"}" {K}/>' + teeth + f'<circle cx="{cx}" cy="{cy}" r="{h*0.6}" fill="none" stroke="white" stroke-width="2"/>'
+
+
+def _triblock(cx, cy, h, col):
+    return _tri(cx, cy, h, col or ORG, f'stroke="{INK}" stroke-width="2" stroke-linejoin="round"') + _tri(cx, cy + h * 0.12, h * 0.45, "#ffb766", 'stroke="none"')
+
+
+def _fork(cx, cy, h, col):
+    tines = "".join(f'<rect x="{cx+dx*h-h*0.04}" y="{cy-h*0.9}" width="{h*0.08}" height="{h*0.5}" rx="2" fill="#aab" {K}/>' for dx in (-0.24, -0.08, 0.08, 0.24))
+    return (tines + f'<path d="M{cx-h*0.3},{cy-h*0.42} L{cx+h*0.3},{cy-h*0.42} Q{cx+h*0.3},{cy-h*0.1} {cx+h*0.06},{cy-h*0.05} L{cx+h*0.06},{cy+h*0.9} '
+            f'L{cx-h*0.06},{cy+h*0.9} L{cx-h*0.06},{cy-h*0.05} Q{cx-h*0.3},{cy-h*0.1} {cx-h*0.3},{cy-h*0.42} Z" fill="#aab" {K}/>')
+
+
+def _hat(cx, cy, h, col, trace=False):
+    if trace:
+        return (_tri(cx, cy, h, "white", f'stroke="#888" stroke-width="4" {DASH} stroke-linejoin="round"') +
+                f'<circle cx="{cx}" cy="{cy-h*0.9}" r="{h*0.12}" fill="none" stroke="#888" stroke-width="2"/>')
+    stripes = "".join(f'<line x1="{cx-h*0.92*f}" y1="{cy-h*0.85+h*1.6*f}" x2="{cx+h*0.92*f}" y2="{cy-h*0.85+h*1.6*f}" stroke="white" stroke-width="3"/>' for f in (0.4, 0.7))
+    return _tri(cx, cy, h, col or PUR) + stripes + f'<circle cx="{cx}" cy="{cy-h*0.9}" r="{h*0.13}" fill="{YEL}" {K}/>'
+
+
+def _sailboat(cx, cy, h, col, trace=False):
+    sail = (f'<polygon points="{cx},{cy-h*0.92} {cx},{cy+h*0.3} {cx-h*0.75},{cy+h*0.3}" fill="white" stroke="#888" stroke-width="4" {DASH} stroke-linejoin="round"/>' if trace else
+            f'<polygon points="{cx},{cy-h*0.92} {cx},{cy+h*0.3} {cx-h*0.75},{cy+h*0.3}" fill="{col or "#f7f2d0"}" {K}/>')
+    return (sail + f'<line x1="{cx+h*0.04}" y1="{cy-h*0.95}" x2="{cx+h*0.04}" y2="{cy+h*0.45}" stroke="#6b3f17" stroke-width="3"/>'
+            f'<path d="M{cx-h*0.9},{cy+h*0.42} L{cx+h*0.9},{cy+h*0.42} L{cx+h*0.6},{cy+h*0.8} L{cx-h*0.6},{cy+h*0.8} Z" fill="#b5703f" {K}/>')
+
+
+def _tent(cx, cy, h, col):
+    return (_tri(cx, cy, h, col or GRN, f'stroke="{INK}" stroke-width="2" stroke-linejoin="round"') +
+            f'<polygon points="{cx},{cy-h*0.1} {cx+h*0.3},{cy+h*0.75} {cx-h*0.3},{cy+h*0.75}" fill="#1f5f2a"/>')
+
+
+def _cakeslice(cx, cy, h, col):
+    return (f'<path d="M{cx-h*0.85},{cy+h*0.7} L{cx+h*0.55},{cy-h*0.85} Q{cx+h*1.15},{cy+h*0.05} {cx+h*0.75},{cy+h*0.7} Z" fill="#f6d2e0" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>'
+            f'<path d="M{cx+h*0.55},{cy-h*0.85} Q{cx+h*1.15},{cy+h*0.05} {cx+h*0.75},{cy+h*0.7}" fill="none" stroke="#8a4b2a" stroke-width="7"/>'
+            f'<circle cx="{cx+h*0.3}" cy="{cy-h*0.2}" r="{h*0.12}" fill="{RED}" {K}/>')
+
+
+def _tile(cx, cy, h, col, down=False):
+    return _tri(cx, cy, h, col or BLU, f'stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"', down)
+
+
+def _roundsign(cx, cy, h, col):
+    return (f'<rect x="{cx-h*0.06}" y="{cy+h*0.3}" width="{h*0.12}" height="{h*0.68}" fill="#888" {K}/>'
+            f'<circle cx="{cx}" cy="{cy-h*0.25}" r="{h*0.68}" fill="{col or BLU}" {K}/><circle cx="{cx}" cy="{cy-h*0.25}" r="{h*0.48}" fill="none" stroke="white" stroke-width="4"/>')
+
+
+def _cone(cx, cy, h, col):
+    return (f'<polygon points="{cx},{cy-h*0.9} {cx+h*0.45},{cy+h*0.72} {cx-h*0.45},{cy+h*0.72}" fill="{col or ORG}" {K}/>'
+            f'<polygon points="{cx-h*0.24},{cy-h*0.05} {cx+h*0.24},{cy-h*0.05} {cx+h*0.31},{cy+h*0.25} {cx-h*0.31},{cy+h*0.25}" fill="white"/>'
+            f'<rect x="{cx-h*0.65}" y="{cy+h*0.72}" width="{h*1.3}" height="{h*0.18}" rx="3" fill="{col or ORG}" {K}/>')
+
+
+def _bucket(cx, cy, h, col):
+    return (f'<path d="M{cx-h*0.6},{cy-h*0.5} Q{cx},{cy-h*1.1} {cx+h*0.6},{cy-h*0.5}" fill="none" stroke="{INK}" stroke-width="2.4"/>'
+            f'<path d="M{cx-h*0.7},{cy-h*0.5} L{cx+h*0.7},{cy-h*0.5} L{cx+h*0.55},{cy+h*0.85} L{cx-h*0.55},{cy+h*0.85} Z" fill="{col or RED}" {K}/>')
+
+
+MORE = {"teddy": _teddy, "shell": _shell, "date": _date, "camel": _camel, "bun": _bun, "feather": _feather, "brick": _brick,
+        "wheel": _wheel, "clock": _clock, "warnsign": _warnsign, "cheese": _cheese, "plate": _plate, "treeslice": _treeslice,
+        "sandwich": _sandwich, "flag": _flag, "jarlid": _jarlid, "triblock": _triblock, "fork": _fork, "hat": _hat,
+        "hat_trace": lambda cx, cy, h, c: _hat(cx, cy, h, c, True), "sailboat": _sailboat,
+        "sail_trace": lambda cx, cy, h, c: _sailboat(cx, cy, h, c, True), "tent": _tent, "cakeslice": _cakeslice,
+        "tile": _tile, "tile_down": lambda cx, cy, h, c: _tile(cx, cy, h, c, True), "roundsign": _roundsign, "cone": _cone,
+        "bucket": _bucket,
+        "circle": lambda cx, cy, h, c: f'<circle cx="{cx}" cy="{cy}" r="{h*0.85}" fill="{c or "#9ecbe8"}" stroke="{INK}" stroke-width="2.4"/>',
+        "triangle": lambda cx, cy, h, c: _tri(cx, cy, h, c or "#f6b8d0", f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'),
+        "tri_thin": lambda cx, cy, h, c: f'<polygon points="{cx-h*0.5},{cy-h*0.85} {cx+h*0.6},{cy+h*0.8} {cx-h*0.7},{cy+h*0.55}" fill="{c or "#f6b8d0"}" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/>',
+        }
+
+
+def one(kind, s=100, col=None):
+    """one picture as its own svg, s by s."""
+    return svg._svg(s + 8, s + 8, pkpic(kind, 4 + s / 2, 4 + s / 2, s, col))
+
+
+def choose(kinds, s=90, gap=26, col=None, write=True):
+    """pictures side by side, each in its own box (to circle or colour one)."""
+    cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)
+    out = side(*[frame(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
+    return _w(out) if write else out
+
+
+# ---------- position scenes ----------
+def _table(x, y, w, h, col="#b07a3a"):
+    """a table: top at y, legs down to y+h."""
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h*0.14}" rx="4" fill="{col}" {K}/>'
+            f'<rect x="{x+w*0.06}" y="{y+h*0.14}" width="{w*0.07}" height="{h*0.86}" fill="{col}" {K}/>'
+            f'<rect x="{x+w*0.87}" y="{y+h*0.14}" width="{w*0.07}" height="{h*0.86}" fill="{col}" {K}/>')
+
+
+def _chair(x, y, w, h, col="#2f6fd1"):
+    """a chair seen from the side, seat at y+h*0.45, back on the left."""
+    sy = y + h * 0.45
+    return (f'<rect x="{x}" y="{y}" width="{w*0.1}" height="{h}" fill="{col}" {K}/>'
+            f'<rect x="{x}" y="{sy}" width="{w}" height="{h*0.1}" rx="3" fill="{col}" {K}/>'
+            f'<rect x="{x+w*0.9}" y="{sy}" width="{w*0.1}" height="{h*0.55}" fill="{col}" {K}/>')
+
+
+def _box_back(x, y, w, h, col="#d9a85b"):
+    return f'<polygon points="{x},{y} {x+w*0.12},{y-h*0.18} {x+w*1.12},{y-h*0.18} {x+w},{y}" fill="#a87a3a" {K}/>'
+
+
+def _box_front(x, y, w, h, col="#d9a85b"):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{col}" {K}/>'
+            f'<polygon points="{x+w},{y} {x+w*1.12},{y-h*0.18} {x+w*1.12},{y+h*0.82} {x+w},{y+h}" fill="#c08c45" {K}/>')
+
+
+def _bush(x, y, w, h):
+    return "".join(f'<circle cx="{x+w*fx}" cy="{y+h*fy}" r="{h*r}" fill="#4caf50" {K}/>' for fx, fy, r in ((0.25, 0.6, 0.4), (0.75, 0.6, 0.4), (0.5, 0.42, 0.45), (0.5, 0.7, 0.35)))
+
+
+def _tree(x, y, w, h):
+    return (f'<rect x="{x+w*0.42}" y="{y+h*0.45}" width="{w*0.16}" height="{h*0.55}" fill="#8a5a2b" {K}/>'
+            f'<ellipse cx="{x+w/2}" cy="{y+h*0.3}" rx="{w*0.48}" ry="{h*0.3}" fill="#4caf50" {K}/>')
+
+
+def pos(item, where, ref, W=260, H=200, s=None, icol=None):
+    """one position picture: `item` (a picture kind) placed `where` (on, under, in, behind, front, between, next, beside)
+    a `ref` (table, chair, box, cones, bush, tree, trees)."""
+    s = s or (H * 0.45 if (ref, where) == ("box", "behind") else H * 0.36)
+    gy = H - 6                                  # ground line
+    body = f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>'
+    it = lambda x, y: pkpic(item, x, y, s, icol) if item else ""      # item None: the place alone (to draw in)
+    if ref in ("table", "chair"):
+        tw, th = W * 0.62, H * 0.5
+        tx, ty = (W - tw) / 2, gy - th
+        draw = _table(tx, ty, tw, th) if ref == "table" else _chair(tx, gy - th * 1.5, tw, th * 1.5)
+        top = ty if ref == "table" else gy - th * 1.5 + th * 1.5 * 0.45
+        if where == "on":
+            body += draw + it(W / 2, top - s / 2)
+        elif where == "under":
+            body += draw + it(W / 2, gy - s / 2 - 2)
+        else:                                    # next to
+            body += draw + it(W - s / 2 - 4, gy - s / 2 - 2)
+    elif ref == "box":
+        bw, bh = W * 0.45, H * 0.36
+        bx, by = (W - bw * 1.12) / 2, gy - bh
+        if where == "in":
+            body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by - s * 0.12) + _box_front(bx, by, bw, bh)
+        elif where == "on":
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, by - bh * 0.09 - s / 2)
+        elif where == "behind":
+            body += it(bx + bw * 0.56, by - s * 0.3) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
+        elif where == "front":
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.5, gy - s / 2 - 2)
+        else:                                    # next to
+            bx = 8
+            body += _box_back(bx, by, bw, bh) + _box_front(bx, by, bw, bh) + it(W - s / 2 - 8, gy - s / 2 - 2)
+    elif ref in ("cones", "trees"):
+        cw = H * 0.5 if ref == "cones" else W * 0.26
+        x1, x2 = W * 0.22, W * 0.78
+        draw = ""
+        for x in (x1, x2):
+            draw += pkpic("cone", x, gy - cw / 2, cw) if ref == "cones" else _tree(x - cw / 2, gy - H * 0.85, cw, H * 0.85)
+        if where == "between":
+            body += draw + it(W / 2, gy - s / 2 - 2)
+        else:                                    # next to (outside, on the left)
+            body += draw.replace('', '') + it(s / 2 + 2, gy - s / 2 - 2)
+    elif ref in ("bush", "tree"):
+        bw, bh = W * 0.55, H * 0.7
+        bx, by = (W - bw) / 2, gy - bh
+        draw = _bush(bx, by, bw, bh) if ref == "bush" else _tree(bx, gy - H * 0.95, bw, H * 0.95)
+        if where == "behind":
+            body += it(bx + bw * 0.86, by + bh * 0.18) + draw if ref == "bush" else it(bx + bw * 0.5, gy - s * 0.55) + draw
+        else:                                    # in front of
+            body += draw + it(bx + bw * 0.5, gy - s / 2 + 2)
+    return svg._svg(W, H, body)
+
+
+# ---------- capacity, mass ----------
+def container(kind, level, s=120, col=None):
+    """a cup, bucket, bottle or jug with water (level 0 = empty .. 1 = full)."""
+    W, H = s * 0.8, s
+    body = ""
+    if kind == "bottle":
+        x0, x1, top = W * 0.18, W * 0.82, H * 0.3
+        wy = top + (H - 6 - top) * (1 - level)
+        body += f'<clipPath id="bt{int(level*100)}{s}"><rect x="{x0}" y="{top}" width="{x1-x0}" height="{H-6-top}" rx="10"/></clipPath>'
+        body += f'<rect x="{x0}" y="{wy}" width="{x1-x0}" height="{H-6-wy}" fill="#7cc4f0" clip-path="url(#bt{int(level*100)}{s})"/>' if level > 0 else ""
+        body += (f'<path d="M{W*0.4},{H*0.06} L{W*0.4},{H*0.18} Q{x0},{H*0.22} {x0},{top} L{x0},{H-16} Q{x0},{H-6} {x0+10},{H-6} L{x1-10},{H-6} Q{x1},{H-6} {x1},{H-16} '
+                 f'L{x1},{top} Q{x1},{H*0.22} {W*0.6},{H*0.18} L{W*0.6},{H*0.06} Z" fill="none" stroke="{INK}" stroke-width="2.6"/>'
+                 f'<rect x="{W*0.37}" y="2" width="{W*0.26}" height="{H*0.07}" rx="3" fill="{col or BLU}" {K}/>')
+    else:                                        # cup or bucket: wider at the top
+        tl, tr, bl, br, top = W * 0.08, W * 0.92, W * 0.2, W * 0.8, H * 0.22
+        bot = H - 6
+        wy = top + (bot - top) * (1 - level)
+        f = lambda y: (tl + (bl - tl) * (y - top) / (bot - top), tr + (br - tr) * (y - top) / (bot - top))
+        if level > 0:
+            a, b = f(wy)
+            body += f'<polygon points="{a},{wy} {b},{wy} {br},{bot} {bl},{bot}" fill="#7cc4f0"/>'
+        body += f'<polygon points="{tl},{top} {tr},{top} {br},{bot} {bl},{bot}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
+        if kind == "bucket":
+            body += f'<path d="M{tl+4},{top} Q{W/2},{-H*0.15} {tr-4},{top}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
+            body += f'<line x1="{tl}" y1="{top}" x2="{tr}" y2="{top}" stroke="{col or RED}" stroke-width="7"/>'
+        else:
+            body += f'<path d="M{tr-4},{top+H*0.12} Q{W+8},{top+H*0.12} {W+4},{top+H*0.35} Q{W+2},{top+H*0.5} {tr-W*0.06},{top+H*0.5}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
+    return svg._svg(W + (14 if kind == "cup" else 4), H, body)
+
+
+def balance(left, right, heavy="left", s=80, W=340):
+    """a balance: two pans; the heavier side is down."""
+    tilt = 26 if heavy == "left" else -26
+    cx, cy = W / 2, 70
+    import math as m
+    a = m.atan2(tilt, W * 0.36)
+    lx, ly = cx - W * 0.36, cy + tilt
+    rx, ry = cx + W * 0.36, cy - tilt
+    body = (f'<polygon points="{cx-30},{cy+130} {cx+30},{cy+130} {cx+8},{cy} {cx-8},{cy}" fill="#888" {K}/>'
+            f'<line x1="{lx}" y1="{ly}" x2="{rx}" y2="{ry}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}"/>')
+    for x, y, k in ((lx, ly, left), (rx, ry, right)):
+        body += (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+18}" stroke="{INK}" stroke-width="2"/>'
+                 f'<path d="M{x-s*0.7},{y+18} L{x+s*0.7},{y+18} Q{x},{y+42} {x-s*0.7},{y+18} Z" fill="#c9ccd1" {K}/>')
+        body += pkpic(k, x, y + 18 - s / 2 + 4, s)
+    return svg._svg(W, cy + 136, body)
+
+
+# ---------- numbers ----------
+def plate(pts, s=170, dot=None):
+    """a paper dot plate: pts are dot centres in units -1..1."""
+    r = s / 2
+    body = (f'<circle cx="{r+4}" cy="{r+4}" r="{r}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+            f'<circle cx="{r+4}" cy="{r+4}" r="{r*0.8}" fill="none" stroke="#c9ccd1" stroke-width="2"/>')
+    body += "".join(f'<circle cx="{r+4+x*r*0.55}" cy="{r+4+y*r*0.55}" r="{r*0.12}" fill="{dot or RED}"/>' for x, y in pts)
+    return svg._svg(s + 8, s + 8, body)
+
+
+PLATES = {"4sq": [(-0.6, -0.6), (0.6, -0.6), (-0.6, 0.6), (0.6, 0.6)], "4line": [(-1.1, 0), (-0.37, 0), (0.37, 0), (1.1, 0)],
+          "4T": [(-0.8, -0.5), (0, -0.5), (0.8, -0.5), (0, 0.55)], "4L": [(-0.5, -0.9), (-0.5, -0.1), (-0.5, 0.7), (0.4, 0.7)],
+          "4diam": [(0, -0.85), (-0.8, 0), (0.8, 0), (0, 0.85)], "4zig": [(-0.9, 0.3), (-0.3, -0.4), (0.3, 0.3), (0.9, -0.4)],
+          "5dice": [(-0.7, -0.7), (0.7, -0.7), (0, 0), (-0.7, 0.7), (0.7, 0.7)], "5line": [(-1.2, 0), (-0.6, 0), (0, 0), (0.6, 0), (1.2, 0)],
+          "5pyr": [(0, -0.75), (-0.45, 0), (0.45, 0), (-0.9, 0.75), (0.9, 0.75)], "5W": [(-1, -0.5), (-0.5, 0.45), (0, -0.5), (0.5, 0.45), (1, -0.5)],
+          "5scat": [(-0.8, -0.5), (0.2, -0.9), (0.9, -0.1), (-0.3, 0.35), (0.5, 0.8)], "5cross": [(0, -0.8), (-0.8, 0), (0, 0), (0.8, 0), (0, 0.8)],
+          "3line": [(-0.8, 0), (0, 0), (0.8, 0)], "3tri": [(0, -0.6), (-0.6, 0.5), (0.6, 0.5)]}
+
+
+def hand(n, s=150, col="#f2c9a0"):
+    """an open hand with n fingers up (thumb counts as one when n is 5)."""
+    W, H = s * 0.8, s
+    body = f'<rect x="{W*0.12}" y="{H*0.45}" width="{W*0.66}" height="{H*0.5}" rx="{W*0.2}" fill="{col}" {K}/>'
+    fx = [W * 0.17, W * 0.33, W * 0.49, W * 0.65]
+    up = min(n, 4) if n < 5 else 4
+    for i, x in enumerate(fx):
+        hh = H * (0.42 if i in (1, 2) else 0.36) if i < up else H * 0.1
+        body += f'<rect x="{x}" y="{H*0.5-hh}" width="{W*0.13}" height="{hh+H*0.1}" rx="{W*0.065}" fill="{col}" {K}/>'
+    body += f'<rect x="{W*0.12}" y="{H*0.48}" width="{W*0.66}" height="{H*0.3}" fill="{col}"/>'
+    if n >= 5:
+        body += f'<rect x="{W*0.72}" y="{H*0.42}" width="{W*0.13}" height="{H*0.34}" rx="{W*0.065}" fill="{col}" {K} transform="rotate(35 {W*0.78} {H*0.7})"/>'
+    else:
+        body += f'<ellipse cx="{W*0.74}" cy="{H*0.66}" rx="{W*0.09}" ry="{H*0.08}" fill="{col}" {K}/>'
+    return svg._svg(W + 8, H + 4, body)
+
+
+def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):
+    """a five frame with n pictures in the first boxes; ghost = extra dashed circles (a place to draw 1 more)."""
+    body = ""
+    for i in range(5):
+        x = 4 + i * s
+        body += f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        if i < n:
+            body += pkpic(kind, x + s / 2, 4 + s / 2, s * 0.78, col)
+    out = svg._svg(5 * s + 8, s + 8, body)
+    return _w(out) if write else out
+
+
+def track(lo=1, hi=5, s=70, ring=(), fill=None, write=False):
+    """a big number track; numbers in ring are circled in blue; fill = {number: colour}."""
+    body = ""
+    for i, v in enumerate(range(lo, hi + 1)):
+        x = 4 + i * s
+        f = (fill or {}).get(v, "white")
+        body += (f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="{f}" stroke="{INK}" stroke-width="2.6"/>'
+                 f'<text x="{x+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.6}" font-weight="700" text-anchor="middle">{v}</text>')
+        if v in ring:
+            body += f'<circle cx="{x+s/2}" cy="{4+s/2}" r="{s*0.42}" fill="none" stroke="{BLU}" stroke-width="4"/>'
+    out = svg._svg((hi - lo + 1) * s + 8, s + 8, body)
+    return _w(out) if write else out
+
+
+def trace_num(n, h=150):
+    """a big dotted numeral to trace."""
+    w = h * 0.7
+    return svg._svg(w, h, f'<text x="{w/2}" y="{h*0.86}" {_F} font-size="{h}" font-weight="400" text-anchor="middle" fill="none" stroke="#666" stroke-width="4" stroke-dasharray="8 6">{n}</text>')
+
+
+def cake(n, s=220, card=None):
+    """a birthday cake with n candles (and, if card, a birthday card with that numeral beside it)."""
+    W, H = s, s * 0.85
+    body = (f'<rect x="{W*0.1}" y="{H*0.5}" width="{W*0.8}" height="{H*0.4}" rx="10" fill="#f6b8d0" {K}/>'
+            f'<path d="M{W*0.1},{H*0.6} Q{W*0.2},{H*0.7} {W*0.3},{H*0.6} Q{W*0.4},{H*0.7} {W*0.5},{H*0.6} Q{W*0.6},{H*0.7} {W*0.7},{H*0.6} Q{W*0.8},{H*0.7} {W*0.9},{H*0.6}" fill="none" stroke="white" stroke-width="5"/>'
+            f'<rect x="{W*0.04}" y="{H*0.9}" width="{W*0.92}" height="{H*0.07}" rx="4" fill="#ddd" {K}/>')
+    for i in range(n):
+        x = W * 0.5 + (i - (n - 1) / 2) * W * 0.15
+        body += (f'<rect x="{x-W*0.025}" y="{H*0.28}" width="{W*0.05}" height="{H*0.22}" fill="{[BLU, YEL, GRN, PUR, ORG][i % 5]}" {K}/>'
+                 f'<path d="M{x},{H*0.12} Q{x+W*0.04},{H*0.22} {x},{H*0.27} Q{x-W*0.04},{H*0.22} {x},{H*0.12} Z" fill="#ffb300" stroke="{ORG}" stroke-width="1.4"/>')
+    out = svg._svg(W, H, body)
+    if card is not None:
+        out = side(numcard(card, w=90, h=110, fs=72, fill="#fff3c4"), out, gap=30)
+    return out
+
+
+def towers(ns, s=36, gap=26, missing=None):
+    """cube towers standing on one line (a staircase); a None height leaves a dashed gap."""
+    H = max(n for n in ns if n) * s
+    body = ""
+    for i, n in enumerate(ns):
+        x = 4 + i * (s + gap)
+        if n is None:
+            body += f'<rect x="{x}" y="{4}" width="{s}" height="{H}" fill="none" stroke="#9aa3ad" stroke-width="2" stroke-dasharray="6 5"/>'
+            body += f'<text x="{x+s/2}" y="{4+H/2+12}" {_F} font-size="34" font-weight="700" fill="#9aa3ad" text-anchor="middle">?</text>'
+            continue
+        for j in range(n):
+            body += f'<rect x="{x}" y="{4+H-(j+1)*s}" width="{s}" height="{s}" fill="{[RED, BLU, GRN, YEL, PUR][i % 5]}" {K}/>'
+    return svg._svg(8 + len(ns) * (s + gap) - gap, H + 8, body)
+
+
+def pattern(kinds, s=70, gap=14, col=None):
+    """a repeating pattern in a row, then an empty dashed box for what comes next."""
+    cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)
+    body = "".join(pkpic(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s, c) for i, (k, c) in enumerate(zip(kinds, cols)))
+    x = 4 + len(kinds) * (s + gap)
+    body += (f'<rect x="{x}" y="4" width="{s}" height="{s}" rx="10" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+             f'<text x="{x+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+    return svg._svg(x + s + 4, s + 8, body)
+
+
+def bag(n_out=0, kind="cube", s=180, col=None):
+    """a cloth bag (contents hidden) with n_out pictures beside it, just taken out."""
+    body = (f'<path d="M{s*0.28},{s*0.25} Q{s*0.02},{s*0.55} {s*0.1},{s*0.88} Q{s*0.5},{s*1.02} {s*0.9},{s*0.88} Q{s*0.98},{s*0.55} {s*0.72},{s*0.25} Z" fill="#e8d3a8" stroke="{INK}" stroke-width="3"/>'
+            f'<path d="M{s*0.26},{s*0.24} Q{s*0.5},{s*0.32} {s*0.74},{s*0.24}" fill="none" stroke="{RED}" stroke-width="5"/>')
+    W = s
+    for i in range(n_out):
+        body += pkpic(kind, s + 50 + i * 70, s * 0.7, 56, col)
+        W = s + 90 + i * 70
+    if n_out:
+        body += f'<path d="M{s*0.8},{s*0.4} Q{s+20},{s*0.25} {s+36},{s*0.52}" fill="none" stroke="{BLU}" stroke-width="4" marker-end=""/><polygon points="{s+30},{s*0.5} {s+44},{s*0.5} {s+38},{s*0.6}" fill="{BLU}"/>'
+    return svg._svg(W, s, body)

@@ -136,7 +136,8 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 / 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>""",
+<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 / 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
+<h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 1 slides and adult-led ideas (hoop sort, picture cards, feely bag); sheet ideas from the MW4K Count the Pictures and Identifying Number 4s sheets, redrawn. Materials: 2 hoops, picture cards showing 4 and 5, multilink cubes, a feely bag, counters, a big dice.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
                       tier2="Read every question aloud. Let children point before they circle. Help: hold up a real big ball and a small ball; line up 3 toy cars; put real fruit and a toy car on the table and ask “Can we eat it?”")

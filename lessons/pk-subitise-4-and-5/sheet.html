@@ -1,0 +1,231 @@
+<!doctype html><html><head><meta charset="utf-8"><style>.bar.sec-warmup { background:#D9731A; color:#fff; border:2px solid #D9731A; }
+.bar.sec-check { background:#6A4C93; color:#fff; border:2px solid #6A4C93; }
+.bar.sec-learn { background:#1E8C80; color:#fff; border:2px solid #1E8C80; }
+.bar.sec-ido { background:#1F5FA8; color:#fff; border:2px solid #1F5FA8; }
+.bar.sec-wedo { background:#2E7D32; color:#fff; border:2px solid #2E7D32; }
+.bar.sec-youdo { background:#C0392B; color:#fff; border:2px solid #C0392B; }
+.bar.sec-exit { background:#444444; color:#fff; border:2px solid #444444; }
+
+@font-face { font-family: Andika; src: url('../player/fonts/andika-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Andika; src: url('../player/fonts/andika-latin-700-normal.woff'); font-weight: 700; }
+@font-face { font-family: Lexend; src: url('../player/fonts/lexend-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Lexend; src: url('../player/fonts/lexend-latin-700-normal.woff'); font-weight: 700; }
+
+* { box-sizing: border-box; }
+body { font-family: Andika, 'DejaVu Sans', sans-serif; font-size: 12.5pt; color: #111; margin: 0; }
+.foot { string-set: foot content(); height: 0; overflow: hidden; font-size: 1pt; color: white; }
+.runhead { position: running(head); }
+.p1 { page-break-after: always; }
+.keep { page-break-inside: avoid; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+.title { font-family: Lexend, sans-serif; font-weight: 700; font-size: 16pt; text-align: center;
+  border-bottom: 2.5px solid #111; padding: 0.5mm 0 1mm; margin-bottom: 2mm; }
+.title small { font-family: Andika; font-weight: 400; font-size: 9.5pt; color: #555; display: block; }
+.ican { background: #e8f0fa; border: 2px solid #1f4e8c; border-radius: 0; padding: 1.5mm 3mm;
+  font-weight: 700; font-size: 13pt; margin-bottom: 1mm; }
+.bar { background: #1f4e8c; color: #fff; border: 2px solid #1f4e8c; border-radius: 0;
+  font-family: Lexend, sans-serif; font-weight: 700; font-size: 12pt; padding: 1mm 3mm; margin: 2.5mm 0 1.5mm; }
+.bar .hint { font-family: Andika; font-weight: 400; font-size: 10pt; margin-left: 3mm; }
+table.warm { width: 100%; border-collapse: collapse; }
+table.warm th { font-family: Lexend; font-size: 10.5pt; text-align: left; padding: 1mm 2mm; color: #1f4e8c; }
+table.warm td { border: 1.5px solid #1f4e8c; padding: 1.5mm 2.5mm; vertical-align: top; width: 47%; }
+table.warm td { width: 50%; height: 31mm; }
+table.warm .big { font-size: 21pt; }
+table.warm .box { width: 15mm; height: 12mm; }
+.dtag { float: right; font-size: 8pt; color: #777; }
+table.warm td.dom { width: 6%; border: 0; font-size: 8pt; color: #666; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; padding: 0; }
+.grid { display: block; }
+table.gt { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 2.2mm; margin: -2.2mm 0 0; }
+table.gt tr { page-break-inside: avoid; }
+table.gt td.gc { vertical-align: top; padding: 0; }
+table.gt td.gap { width: 2.5mm; }
+table.wide { width: 100%; } table.wide td { vertical-align: middle; }
+.cell { border: 1.5px solid #1f4e8c; border-radius: 0; padding: 2.5mm 3mm; height: 100%; }
+.cell.youdo { min-height: 50mm; }
+.cell.youdo.full { min-height: 0; }
+.frame .box { width: 12mm; }
+.cell.ex { min-height: 62mm; }
+.grid .cell:nth-child(2n) { margin-right: 0; }
+.cell.full { width: 100%; }
+.grid .cell.third:nth-child(2n) { margin-right: 2%; }
+.grid .cell.third:nth-child(3n) { margin-right: 0; }
+.num { display: inline-block; background: #1f4e8c; color: #fff; border-radius: 50%; width: 6mm; height: 6mm;
+  text-align: center; font-weight: 700; font-size: 10pt; line-height: 6mm; margin-right: 1.5mm; }
+.stars { color: #1f4e8c; font-size: 10pt; margin-right: 1mm; font-family: 'DejaVu Sans'; }
+.prompt { font-weight: 700; }
+.vis { text-align: center; margin: 1mm 0; }
+table.warm .vis svg { max-height: 15mm; width: auto; }
+.cell.third { min-height: 50mm; }
+.cell.third .vis svg { max-height: 26mm; }
+.cell.third .big { font-size: 20pt; }
+.vis img { max-width: 100%; max-height: 25mm; }
+.vis svg { max-width: 100%; max-height: 26mm; width: auto; height: auto; }
+.cell.full .vis svg { max-height: 30mm; }
+.cell.youdo .vis svg { max-height: 22mm; }
+.cell.youdo .vis img { max-height: 25mm; }
+.big { font-size: 18pt; text-align: center; margin: 1mm 0; letter-spacing: 0.5px; }
+.bigline { font-size: 17pt; text-align: center; margin: 2mm 0; word-spacing: 6mm; }
+.box { display: inline-block; width: 15mm; height: 12mm; border: 1.6px solid #111; vertical-align: middle; margin: 0 1mm; background: #fff; }
+.box.sm { width: 13mm; height: 11mm; }
+.frame { margin: 1mm 0; line-height: 13mm; }
+.wline { border-bottom: 1.2px solid #111; height: 12mm; }
+.choices { text-align: center; margin: 2mm 0; }
+.ch { display: inline-block; font-size: 20pt; padding: 0.5mm 3mm; margin: 0 1.2mm; }
+.pick { display: inline-block; border: 1.5px solid #111; border-radius: 6px; padding: 1.5mm 6mm; font-size: 14pt; margin-right: 4mm; font-weight: 700; }
+.drawbox { border: 1.5px dashed #777; height: 44mm; margin-top: 2mm; }
+.match { display: grid; grid-template-columns: 1fr 1fr; align-items: center; justify-items: center; row-gap: 2mm; }
+.match .mt { font-size: 18pt; font-weight: 700; border: 1.5px solid #111; padding: 0 4mm; }
+.remember { border-left: 8px solid #1E8C80 !important; border: 1.5px solid #1f4e8c; border-radius: 0; padding: 2mm 3mm; display: flex; gap: 4mm; align-items: center; }
+.remember { border-left: 8px solid #1E8C80; }
+.remember .words { flex: 1; }
+.chip { display: inline-block; border: 1.3px solid #111; border-radius: 4px; padding: 0.3mm 2mm; margin: 0 1mm 1mm 0; font-size: 10.5pt; }
+.chip b { font-weight: 700; }
+.rule { font-weight: 700; margin-top: 1mm; }
+.stem { font-size: 11pt; margin-top: 1mm; }
+.support { font-size: 11pt; margin: 1mm 0 3mm; display: flex; align-items: center; gap: 4mm; page-break-inside: avoid; }
+.support.side { float: right; width: 52mm; display: block; text-align: center; border: 1.2px dashed #777; padding: 2mm; margin: 0 0 2mm 3mm; font-size: 9.5pt; }
+.cut { border-top: 2px dashed #777; text-align: center; font-size: 9pt; color: #777; margin: 5mm 0; }
+.selfcheck { margin-top: 3mm; font-size: 12pt; }
+.selfcheck span { display: inline-block; margin-right: 8mm; }
+.selfcheck i { display: inline-block; width: 6mm; height: 6mm; border: 1.6px solid #111; vertical-align: middle; margin-right: 2mm; }
+.wrapside .grid .cell { width: 100%; }
+
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; background: #fff; }
+#pool { position: absolute; left: -9999px; top: 0; width: 188mm; }
+.page { width: 210mm; height: 296.5mm; padding: 9mm 11mm 7mm; box-sizing: border-box; display: flex; flex-direction: column;
+  page-break-after: always; break-after: page; overflow: hidden; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.phead { flex: none; }
+.phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.phead .hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+.pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.blk { flex: none; }
+.fill .blk.grow { flex: 1 1 auto; }
+.blk.grow { display: flex; flex-direction: column; min-height: 0; }
+.row { display: flex; gap: 3mm; flex: 1 1 auto; min-height: 0; margin-top: 2.2mm; }
+.row > .cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; height: auto; }
+.cell .vis { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 26mm; margin: 1mm 0; }
+:root { --pic: 26mm; --wpic: 14mm; }
+body[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+.cell .vis > img, .cell .vis > svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
+.warmrow .cell .vis > img, .warmrow .cell .vis > svg, .checkrow .cell .vis > svg, .checkrow .cell .vis > img { max-height: var(--wpic) !important; }
+
+.cell.full .wide { flex: 1 1 auto; }
+.cell .frame, .cell .wline, .cell .choices, .cell .drawbox { flex: none; }
+.cell .drawbox { flex: 1 1 auto; min-height: 40mm; }
+.cell .gapfill { flex: 1 1 auto; min-height: 6mm; }
+.warmrow .cell { min-height: 19mm; display: block; } .checkrow .cell { display: block; }
+.qh { flex: none; line-height: 1.35; }
+.pw { flex: 1 1 auto; display: flex; gap: 4mm; align-items: stretch; min-height: 0; }
+.pw > .vis { flex: 1.3 1 0; margin: 0; } .pw > .pwork { flex: 1 1 0; display: flex; flex-direction: column; justify-content: center; }
+.support .hsq svg, .support > svg { max-height: none; }
+.support svg[data-hs] { height: 52mm; width: auto; max-width: 70%; }
+body[data-level="2"] .support svg[data-hs] { height: 46mm; }
+.support svg:not([data-hs]) { max-width: 100%; height: auto; }
+.row > .cell.youdo { min-height: 34mm; } body[data-level="1"] .row > .cell.youdo { min-height: 26mm; } body[data-level="2"] .row > .cell.youdo { min-height: 0; }
+.row > .cell.ex { min-height: 0; }
+.warmrow .cell .vis { min-height: var(--wpic); } .checkrow .cell .vis { min-height: var(--wpic) !important; }
+.warmrow .big { font-size: 21pt; }
+.whead { display: flex; gap: 3mm; margin-top: 1mm; } .whead div { flex: 1; font: 700 10.5pt Lexend, sans-serif; color: #1f4e8c; padding: 0 1mm; }
+.checkrow .cell { min-height: 32mm; }
+.checkrow .cell .vis { height: 24mm; } body[data-level="2"] .checkrow .cell .vis { height: 20mm; }
+.choices .ch { border: 1.4px solid #9aa3ad; border-radius: 3mm; padding: 0.3mm 4mm; margin: 0 2mm; }
+.frame.hto { white-space: nowrap; font-size: 12.5pt; }
+/* pictures students write into (part-whole models) get more room */
+.cell .vis:has(svg[data-write]) { min-height: 36mm !important; } body[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: 30mm !important; }
+
+.exitblk .row .cell { min-height: 50mm; }
+body[data-level="1"] .cell .vis { min-height: 21mm; }
+body[data-level="1"] .exitblk .row .cell { min-height: 42mm; } body[data-level="1"] .cell .drawbox { min-height: 32mm; }
+body[data-level="1"] .support { margin: 0.5mm 0 1mm; }
+body[data-level="2"] .cell .vis { min-height: 17mm; }
+body[data-level="2"] .exitblk .row .cell { min-height: 36mm; } body[data-level="2"] .cell .drawbox { min-height: 26mm; }
+body[data-level="2"] .row { margin-top: 1.6mm; } body[data-level="2"] .bar { margin-top: 2mm; }
+
+body[data-level="1"] .cut, body[data-level="2"] .cut { margin: 2mm 0; }
+body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line-height: 12mm; } body[data-level="1"] .gapfill { min-height: 3mm; }
+body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
+body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
+.remember { margin-top: 1mm; }
+/* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
+   5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
+   digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(var(--gr, 5) * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+  background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
+  background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(var(--grs, 4) * var(--sq) + 0.6mm); }
+/* page 1 too tall: t1 then t2 tighten page 1 only */
+.p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
+.p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
+.p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 3mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
+body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
+.bar { margin: 3mm 0 0; }
+.p1 .bar:first-of-type { margin-top: 2mm; }
+</style></head><body><template id="headTpl"><div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div><div class="title">Subitise 4 and 5<small>PK4 · Awsaj Academy</small></div></template><template id="footTpl"><span>PK4 · WRM Reception · Autumn Block 5 · Step 2 · K.CC.B.5 · Awsaj Academy</span></template><div id="pages"></div><div id="pool"><div class="blk p1 grow"><div class="ican">I can: see 4 and 5 without counting.</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div><div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div><div class="row warmrow"><div data-q="warm" class="cell"><span class="num">1</span><span class="dtag">Shapes</span>Colour the <b>triangles</b>.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 100.0" width="352.0" height="100.0"><svg x="0" y="0.0" width="100.0" height="100.0" viewBox="0 0 100.0 100.0"><rect x="3" y="3" width="94.0" height="94.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="78.0" height="78.0" viewBox="0 0 78 78"><polygon points="39.0,9.25 71.2,65.25 6.799999999999997,65.25" fill="white" stroke="#222" stroke-width="2.4" stroke-linejoin="round"/></svg></svg><svg x="126.0" y="0.0" width="100.0" height="100.0" viewBox="0 0 100.0 100.0"><rect x="3" y="3" width="94.0" height="94.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="78.0" height="78.0" viewBox="0 0 78 78"><circle cx="39.0" cy="39.0" r="29.75" fill="white" stroke="#222" stroke-width="2.4"/></svg></svg><svg x="252.0" y="0.0" width="100.0" height="100.0" viewBox="0 0 100.0 100.0"><rect x="3" y="3" width="94.0" height="94.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="78.0" height="78.0" viewBox="0 0 78 78"><polygon points="39.0,9.25 71.2,65.25 6.799999999999997,65.25" fill="white" stroke="#222" stroke-width="2.4" stroke-linejoin="round"/></svg></svg></svg></div></div><div data-q="warm" class="cell"><span class="num">1</span><span class="dtag">Shapes</span>Circle <b>all</b> the triangles.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.0 90.0" width="408.0" height="90.0"><svg x="0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><polygon points="19.0,8.5 52.0,58.0 13.0,50.5" fill="white" stroke="#222" stroke-width="2.4" stroke-linejoin="round"/></svg></svg><svg x="106.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="34.0" r="25.5" fill="white" stroke="#222" stroke-width="2.4"/></svg></svg><svg x="212.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><polygon points="7.0,11.5 61.0,11.5 34.0,58.0" fill="white" stroke="#222" stroke-width="2.2" stroke-linejoin="round"/></svg></svg><svg x="318.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><polygon points="62.5,34.0 62.9,37.5 62.1,40.8 60.5,44.0 58.3,46.8 56.0,49.3 53.5,51.4 50.9,53.1 47.9,54.4 44.5,55.4 40.9,56.0 37.4,56.4 34.0,56.5 30.9,56.4 27.8,56.0 24.5,55.4 20.9,54.4 16.9,53.1 13.0,51.4 9.6,49.3 7.4,46.8 6.5,44.0 6.7,40.8 7.5,37.5 8.5,34.0 9.3,30.5 9.9,27.2 10.6,24.0 11.6,21.2 13.2,18.7 15.4,16.6 18.0,14.9 20.9,13.6 23.8,12.6 26.9,12.0 30.3,11.6 34.0,11.5 37.9,11.6 41.8,12.0 45.2,12.6 47.9,13.6 49.8,14.9 51.1,16.6 52.5,18.7 54.2,21.2 56.4,24.0 58.8,27.2 61.0,30.5" fill="#e7b77a" stroke="#6b3f17" stroke-width="5"/><ellipse cx="35.5" cy="34.0" rx="6.300000000000001" ry="5.4" fill="none" stroke="#a0662f" stroke-width="1.5"/><ellipse cx="35.5" cy="34.0" rx="12.600000000000001" ry="10.8" fill="none" stroke="#a0662f" stroke-width="1.5"/><ellipse cx="35.5" cy="34.0" rx="18.900000000000002" ry="16.2" fill="none" stroke="#a0662f" stroke-width="1.5"/></svg></svg></svg></div></div></div><div class="row warmrow"><div data-q="warm" class="cell"><span class="num">2</span><span class="dtag">Sorting</span>Circle the ball that is a <b>different</b> colour.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.0 90.0" width="408.0" height="90.0"><svg x="0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="34.0" r="24.0" fill="#d33" stroke="#222" stroke-width="1.8"/><path d="M10.0,34.0 Q34.0,19.0 58.0,34.0" fill="none" stroke="#222" stroke-width="1.5"/></svg></svg><svg x="106.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="34.0" r="24.0" fill="#d33" stroke="#222" stroke-width="1.8"/><path d="M10.0,34.0 Q34.0,19.0 58.0,34.0" fill="none" stroke="#222" stroke-width="1.5"/></svg></svg><svg x="212.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="34.0" r="24.0" fill="#2f6fd1" stroke="#222" stroke-width="1.8"/><path d="M10.0,34.0 Q34.0,19.0 58.0,34.0" fill="none" stroke="#222" stroke-width="1.5"/></svg></svg><svg x="318.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="34.0" r="24.0" fill="#d33" stroke="#222" stroke-width="1.8"/><path d="M10.0,34.0 Q34.0,19.0 58.0,34.0" fill="none" stroke="#222" stroke-width="1.5"/></svg></svg></svg></div></div><div data-q="warm" class="cell"><span class="num">2</span><span class="dtag">Sorting</span>Circle <b>all</b> the red things.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.0 90.0" width="408.0" height="90.0"><svg x="0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><circle cx="34.0" cy="37.0" r="23.400000000000002" fill="#d62828" stroke="#222" stroke-width="1.8"/><line x1="34.0" y1="16.0" x2="37.0" y2="5.5" stroke="#5a3b1a" stroke-width="2.5"/><ellipse cx="43.6" cy="9.400000000000002" rx="7.5" ry="3.5999999999999996" fill="#3f9b3a"/></svg></svg><svg x="106.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><path d="M10.0,22.0 Q22.0,58.0 58.0,31.0 Q28.0,44.5 10.0,22.0 Z" fill="#f2c300" stroke="#222" stroke-width="1.8"/></svg></svg><svg x="212.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><rect x="19.0" y="16.0" width="30.0" height="15.0" rx="4.5" fill="#d62828" stroke="#222" stroke-width="1.8"/><rect x="5.5" y="29.5" width="57.0" height="18.0" rx="4.5" fill="#d62828" stroke="#222" stroke-width="1.8"/><circle cx="19.0" cy="49.0" r="7.5" fill="#333"/><circle cx="49.0" cy="49.0" r="7.5" fill="#333"/></svg></svg><svg x="318.0" y="0.0" width="90.0" height="90.0" viewBox="0 0 90.0 90.0"><rect x="3" y="3" width="84.0" height="84.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="11" y="11" width="68.0" height="68.0" viewBox="0 0 68 68"><ellipse cx="34.0" cy="38.5" rx="18.6" ry="22.5" fill="#9ccc3c" stroke="#222" stroke-width="1.8"/><circle cx="34.0" cy="23.5" r="12.6" fill="#9ccc3c" stroke="#222" stroke-width="1.8"/><ellipse cx="34.0" cy="38.5" rx="18.0" ry="21.599999999999998" fill="#9ccc3c"/><line x1="34.0" y1="16.0" x2="37.0" y2="5.5" stroke="#5a3b1a" stroke-width="2.5"/><ellipse cx="43.6" cy="9.400000000000002" rx="7.5" ry="3.5999999999999996" fill="#3f9b3a"/></svg></svg></svg></div></div></div><div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow"><div data-q="pre-0" class="cell third"><span class="num">A</span>How many dots? Show me on your fingers.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 158" width="158" height="158"><circle cx="79.0" cy="79.0" r="75.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="79.0" cy="79.0" r="60.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="79.0" cy="54.25" r="9.0" fill="#d62828"/><circle cx="54.25" cy="99.625" r="9.0" fill="#d62828"/><circle cx="103.75" cy="99.625" r="9.0" fill="#d62828"/></svg></div></div><div data-q="pre-1" class="cell third"><span class="num">B</span>How many cars? Touch and count.<div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 82" width="364" height="82"><rect x="23.5" y="20.0" width="35.0" height="17.5" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><rect x="7.75" y="35.75" width="66.5" height="21.0" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><circle cx="23.5" cy="58.5" r="8.75" fill="#333"/><circle cx="58.5" cy="58.5" r="8.75" fill="#333"/><rect x="117.5" y="20.0" width="35.0" height="17.5" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><rect x="101.75" y="35.75" width="66.5" height="21.0" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><circle cx="117.5" cy="58.5" r="8.75" fill="#333"/><circle cx="152.5" cy="58.5" r="8.75" fill="#333"/><rect x="211.5" y="20.0" width="35.0" height="17.5" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><rect x="195.75" y="35.75" width="66.5" height="21.0" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><circle cx="211.5" cy="58.5" r="8.75" fill="#333"/><circle cx="246.5" cy="58.5" r="8.75" fill="#333"/><rect x="305.5" y="20.0" width="35.0" height="17.5" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><rect x="289.75" y="35.75" width="66.5" height="21.0" rx="5.25" fill="#d62828" stroke="#222" stroke-width="1.8"/><circle cx="305.5" cy="58.5" r="8.75" fill="#333"/><circle cx="340.5" cy="58.5" r="8.75" fill="#333"/></svg></div></div></div></div><div class="blk  grow"><div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div><div class="row "><div data-q="youdo-0" class="cell youdo"><div class="qh"><span class="num">1</span><span class="stars">★</span><span class="prompt">Colour the plate with 4 dots.</span></div><div class="vis"><svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376.0 168.0" width="376.0" height="168.0"><svg x="0" y="0.0" width="168.0" height="168.0" viewBox="0 0 168 168"><circle cx="84.0" cy="84.0" r="80.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="84.0" cy="84.0" r="64.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="84.0" cy="46.599999999999994" r="9.6" fill="#d62828"/><circle cx="48.8" cy="84.0" r="9.6" fill="#d62828"/><circle cx="119.2" cy="84.0" r="9.6" fill="#d62828"/><circle cx="84.0" cy="121.4" r="9.6" fill="#d62828"/></svg><svg x="208.0" y="0.0" width="168.0" height="168.0" viewBox="0 0 168 168"><circle cx="84.0" cy="84.0" r="80.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="84.0" cy="84.0" r="64.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="53.199999999999996" cy="53.199999999999996" r="9.6" fill="#d62828"/><circle cx="114.80000000000001" cy="53.199999999999996" r="9.6" fill="#d62828"/><circle cx="84.0" cy="84.0" r="9.6" fill="#d62828"/><circle cx="53.199999999999996" cy="114.80000000000001" r="9.6" fill="#d62828"/><circle cx="114.80000000000001" cy="114.80000000000001" r="9.6" fill="#d62828"/></svg></svg></div></div><div data-q="youdo-1" class="cell youdo"><div class="qh"><span class="num">2</span><span class="stars">★</span><span class="prompt">Match each plate to the hand.</span></div><div class="vis"><svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460.0 414.0" width="460.0" height="414.0"><svg x="0.0" y="0.0" width="194.0" height="194.0" viewBox="0 0 194.0 194.0"><rect x="3" y="3" width="188.0" height="188.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="13" y="13" width="168.0" height="168.0" viewBox="0 0 168 168"><circle cx="84.0" cy="84.0" r="80.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="84.0" cy="84.0" r="64.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="84.0" cy="48.8" r="9.6" fill="#d62828"/><circle cx="48.8" cy="84.0" r="9.6" fill="#d62828"/><circle cx="84.0" cy="84.0" r="9.6" fill="#d62828"/><circle cx="119.2" cy="84.0" r="9.6" fill="#d62828"/><circle cx="84.0" cy="119.2" r="9.6" fill="#d62828"/></svg></svg><circle cx="214.0" cy="97.0" r="8" fill="#222"/><svg x="0.0" y="220.0" width="194.0" height="194.0" viewBox="0 0 194.0 194.0"><rect x="3" y="3" width="188.0" height="188.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="13" y="13" width="168.0" height="168.0" viewBox="0 0 168 168"><circle cx="84.0" cy="84.0" r="80.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="84.0" cy="84.0" r="64.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="48.8" cy="84.0" r="9.6" fill="#d62828"/><circle cx="84.0" cy="84.0" r="9.6" fill="#d62828"/><circle cx="119.2" cy="84.0" r="9.6" fill="#d62828"/></svg></svg><circle cx="214.0" cy="317.0" r="8" fill="#222"/><svg x="314.0" y="12.0" width="146.0" height="170.0" viewBox="0 0 146.0 170.0"><rect x="3" y="3" width="140.0" height="164.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="13" y="13" width="120.0" height="144.0" viewBox="0 0 120.0 144"><rect x="13.44" y="63.0" width="73.92" height="70.0" rx="22.400000000000002" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="19.040000000000003" y="19.6" width="14.56" height="64.4" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="36.96" y="11.200000000000003" width="14.56" height="72.8" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="54.879999999999995" y="11.200000000000003" width="14.56" height="72.8" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="72.8" y="56.0" width="14.56" height="28.0" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="13.44" y="67.2" width="73.92" height="42.0" fill="#f2c9a0"/><ellipse cx="82.88" cy="92.4" rx="10.08" ry="11.200000000000001" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/></svg></svg><circle cx="294.0" cy="97.0" r="8" fill="#222"/><svg x="314.0" y="232.0" width="146.0" height="170.0" viewBox="0 0 146.0 170.0"><rect x="3" y="3" width="140.0" height="164.0" rx="14" fill="white" stroke="#777" stroke-width="2.4"/><svg x="13" y="13" width="120.0" height="144.0" viewBox="0 0 120.0 144"><rect x="13.44" y="63.0" width="73.92" height="70.0" rx="22.400000000000002" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="19.040000000000003" y="19.6" width="14.56" height="64.4" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="36.96" y="11.200000000000003" width="14.56" height="72.8" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="54.879999999999995" y="11.200000000000003" width="14.56" height="72.8" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="72.8" y="19.6" width="14.56" height="64.4" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8"/><rect x="13.44" y="67.2" width="73.92" height="42.0" fill="#f2c9a0"/><rect x="80.64" y="58.8" width="14.56" height="47.6" rx="7.28" fill="#f2c9a0" stroke="#222" stroke-width="1.8" transform="rotate(35 87.36 98.0)"/></svg></svg><circle cx="294.0" cy="317.0" r="8" fill="#222"/></svg></div></div></div></div><div class="blk  grow"><div class="row "><div data-q="youdo-2" class="cell youdo"><div class="qh"><span class="num">3</span><span class="stars">★★</span><span class="prompt">Circle 2 plates that are the same.</span></div><div class="vis"><svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352.0 340.0" width="352.0" height="340.0"><svg x="0.0" y="0" width="352.0" height="158.0" viewBox="0 0 352.0 158.0"><svg x="0" y="0.0" width="158.0" height="158.0" viewBox="0 0 158 158"><circle cx="79.0" cy="79.0" r="75.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="79.0" cy="79.0" r="60.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="79.0" cy="41.875" r="9.0" fill="#d62828"/><circle cx="114.475" cy="67.45" r="9.0" fill="#d62828"/><circle cx="100.8625" cy="109.1125" r="9.0" fill="#d62828"/><circle cx="57.1375" cy="109.1125" r="9.0" fill="#d62828"/><circle cx="43.525" cy="67.45" r="9.0" fill="#d62828"/></svg><svg x="194.0" y="0.0" width="158.0" height="158.0" viewBox="0 0 158 158"><circle cx="79.0" cy="79.0" r="75.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="79.0" cy="79.0" r="60.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="48.0625" cy="60.4375" r="9.0" fill="#d62828"/><circle cx="48.0625" cy="97.5625" r="9.0" fill="#d62828"/><circle cx="109.9375" cy="60.4375" r="9.0" fill="#d62828"/><circle cx="109.9375" cy="97.5625" r="9.0" fill="#d62828"/></svg></svg><svg x="97.0" y="182.0" width="158.0" height="158.0" viewBox="0 0 158.0 158.0"><svg x="0" y="0.0" width="158.0" height="158.0" viewBox="0 0 158 158"><circle cx="79.0" cy="79.0" r="75.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="79.0" cy="79.0" r="60.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="46.0" cy="58.375" r="9.0" fill="#d62828"/><circle cx="46.0" cy="99.625" r="9.0" fill="#d62828"/><circle cx="99.625" cy="46.0" r="9.0" fill="#d62828"/><circle cx="99.625" cy="79.0" r="9.0" fill="#d62828"/><circle cx="99.625" cy="112.0" r="9.0" fill="#d62828"/></svg></svg></svg></div></div><div data-q="youdo-3" class="cell youdo"><div class="qh"><span class="num">4</span><span class="stars">★★★</span><span class="prompt">Draw 5 dots on the plate.</span></div><div class="vis"><svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 268" width="268" height="268"><circle cx="134.0" cy="134.0" r="130.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="134.0" cy="134.0" r="104.0" fill="none" stroke="#c9ccd1" stroke-width="2"/></svg></div></div></div></div><div class="blk exitblk grow"><div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div><div class="row"><div data-q="exit-0" class="cell ex full"><div class="qh"><span class="num">1</span><span class="prompt">Quick! How many dots? Show me on your fingers.</span></div><div class="vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476.0 198.0" width="476.0" height="198.0"><svg x="0" y="0.0" width="198.0" height="198.0" viewBox="0 0 198 198"><circle cx="99.0" cy="99.0" r="95.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="99.0" cy="99.0" r="76.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="59.8125" cy="59.8125" r="11.4" fill="#d62828"/><circle cx="85.9375" cy="85.9375" r="11.4" fill="#d62828"/><circle cx="112.0625" cy="112.0625" r="11.4" fill="#d62828"/><circle cx="138.1875" cy="138.1875" r="11.4" fill="#d62828"/></svg><svg x="278.0" y="0.0" width="198.0" height="198.0" viewBox="0 0 198 198"><circle cx="99.0" cy="99.0" r="95.0" fill="white" stroke="#222" stroke-width="2.6"/><circle cx="99.0" cy="99.0" r="76.0" fill="none" stroke="#c9ccd1" stroke-width="2"/><circle cx="57.199999999999996" cy="72.875" r="11.4" fill="#d62828"/><circle cx="109.45" cy="51.974999999999994" r="11.4" fill="#d62828"/><circle cx="146.025" cy="93.775" r="11.4" fill="#d62828"/><circle cx="83.325" cy="117.2875" r="11.4" fill="#d62828"/><circle cx="125.125" cy="140.8" r="11.4" fill="#d62828"/></svg></svg></div></div></div><div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div></div></div><script>
+window.addEventListener('load', () => document.fonts.ready.then(paginate));
+function paginate(){
+  const mm = v => v * 96 / 25.4;
+  const pool = document.getElementById('pool'), pages = document.getElementById('pages');
+  const HEAD = document.getElementById('headTpl').innerHTML, FOOT = document.getElementById('footTpl').innerHTML;
+  function newPage(){ const p = document.createElement('div'); p.className = 'page';
+    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
+    pages.appendChild(p); return p.querySelector('.pbody'); }
+  const blocks = [...pool.children];
+  // Pack with the roomiest minimum sizes first; if that needs more than 4 pages, try tighter minimums
+  // (level 1, then 2). Writing boxes never shrink. Keep the level that gives the fewest pages.
+  function pack(level) {
+    document.body.dataset.level = level;
+    blocks.forEach(b => pool.appendChild(b)); pages.innerHTML = '';
+    let body = newPage();
+    const fits = () => body.scrollHeight <= body.clientHeight + 1;
+    for (const b of blocks) {
+      if (b.dataset.newpage === '1' && body.children.length) body = newPage();
+      body.appendChild(b);
+      // at most 6 problems on a practice page (SPED rule: 4-6 per page)
+      const nprob = body.querySelectorAll('.row:not(.warmrow):not(.checkrow) > .cell').length;
+      if ((!fits() || nprob > 6) && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
+    }
+    // a page that still overflows (page 1 cannot move its warm-up or check) counts as worse than any extra page
+    const over = [...document.querySelectorAll('.pbody')].some(b => b.scrollHeight > b.clientHeight + 2);
+    return document.querySelectorAll('.page').length + (over ? 100 : 0);
+  }
+  window.__pack = pack;
+  // page 1 (I can, warm-up, check) never moves: if it is too tall, tighten page 1 itself first (t1, then t2),
+  // so the other pages keep their full sizes
+  const p1 = blocks.find(b => b.classList.contains('p1'));
+  const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
+  pack(0);
+  for (const t of ['t1', 't2', 't3']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
+  let best = 0, bestN = pack(0);
+  for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
+  if (+document.body.dataset.level !== best) pack(best);
+  // fill: every page grows its problems to the full height, then pictures grow into the room
+  document.querySelectorAll('.pbody').forEach(pb => pb.classList.add('fill'));
+  // grow each picture to fill its box, keeping its shape (pictures in a box share the room)
+  document.querySelectorAll('.cell .vis, .remember .vis').forEach(v => {
+    const els = [...v.querySelectorAll(':scope > img, :scope > svg')]; if (!els.length) return;
+    const room = v.clientHeight - 6, w = v.clientWidth - 6;
+    els.forEach(el => {
+      let ar;
+      if (el.tagName.toLowerCase() === 'img') ar = (el.naturalWidth || 1) / (el.naturalHeight || 1);
+      else { const vb = (el.getAttribute('viewBox') || '').split(/[ ,]+/).map(Number); ar = vb.length === 4 && vb[3] ? vb[2] / vb[3] : (el.clientWidth || 1) / (el.clientHeight || 1); }
+      const h = Math.max(20, Math.min(room, w / ar));
+      el.style.setProperty('max-height', 'none', 'important'); el.style.setProperty('max-width', 'none', 'important');
+      el.style.height = h + 'px'; el.style.width = (h * ar) + 'px';
+    });
+  });
+  const all = document.querySelectorAll('.page');
+  all.forEach((p, i) => p.querySelector('.pn').textContent = 'Page ' + (i + 1) + ' of ' + all.length);
+  // report: how full each page was before stretching (for the build log)
+  window.__report = { pages: all.length, level: best };
+  window.__done = true;
+}
+</script></body></html>
