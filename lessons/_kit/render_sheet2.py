@@ -136,7 +136,7 @@ function paginate(){
   const p1 = blocks.find(b => b.classList.contains('p1'));
   const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
   pack(0);
-  for (const t of ['t1', 't2', 't3']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
+  for (const t of ['t1', 't2', 't3', 't4']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
   let best = 0, bestN = pack(0);
   for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
   if (+document.body.dataset.level !== best) pack(best);
@@ -180,16 +180,16 @@ WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subt
 # drawing boxes and pictures students write on. The page-fit levels shrink from the grade's own size, not below it.
 GRADE_SCALE = {'Grade 5': 'g5', 'Grade 4': 'g4', 'Grade 3': 'g3', 'Grade 2': 'g2', 'Grade 1': 'g1', 'Kindergarten': 'gk', 'PK4': 'gpk'}
 GRADE_CSS = """
-body { --bw: 16mm; --bh: 12.5mm; --fl: 13.5mm; --wl: 12.5mm; --sqg: 6.5mm; --db: 42mm; --fs: 1; --pic: 26mm; --wpic: 14mm; --k: 1; }
+body { --bw: 16mm; --bh: 12.5mm; --fl: 13.5mm; --wl: 12.5mm; --sqg: 8mm; --db: 42mm; --fs: 1; --pic: 34mm; --wpic: 18mm; --k: 1; }
 body.g3 { --bw: 26mm; --bh: 12.5mm; --fl: 16mm; --wl: 15mm; --sqg: 9mm; --db: 50mm; --fs: 1.12; --pic: 32mm; --wpic: 18mm; }
 body.g2 { --bw: 26mm; --bh: 13.5mm; --fl: 17mm; --wl: 16mm; --sqg: 9.5mm; --db: 55mm; --fs: 1.2; --pic: 36mm; --wpic: 20mm; }
 body.g1 { --bw: 26mm; --bh: 15mm; --fl: 19mm; --wl: 18mm; --sqg: 10mm; --db: 60mm; --fs: 1.3; --pic: 40mm; --wpic: 22mm; }
 body.gk { --bw: 24mm; --bh: 17mm; --fl: 21mm; --wl: 20mm; --sqg: 10.5mm; --db: 68mm; --fs: 1.4; --pic: 44mm; --wpic: 24mm; }
 body.gpk { --bw: 24mm; --bh: 19mm; --fl: 23mm; --wl: 22mm; --sqg: 11mm; --db: 75mm; --fs: 1.5; --pic: 48mm; --wpic: 26mm; }
-body.g4[data-level="1"], body.g5[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body.g4[data-level="2"], body.g5[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+body.g4[data-level="1"], body.g5[data-level="1"] { --pic: 30mm; --wpic: 16mm; } body.g4[data-level="2"], body.g5[data-level="2"] { --pic: 26mm; --wpic: 14mm; }
 body.g3[data-level] { --pic: 32mm; --wpic: 18mm; } body.g2[data-level] { --pic: 36mm; --wpic: 20mm; } body.g1[data-level] { --pic: 40mm; --wpic: 22mm; }
 body.gk[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk[data-level] { --pic: 48mm; --wpic: 26mm; }
-.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
 .frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
@@ -222,6 +222,15 @@ body.fillg .stem { flex: 1 1 100%; font-size: calc(12pt * var(--fs)); }
 body.fillg .support > div { flex: 1 1 0; width: auto !important; font-size: calc(12.5pt * var(--fs)); }
 body.fillg .support svg[data-hs] { height: 82mm; max-width: 62%; }
 body.fillg[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 72mm; }
+/* answer lines (lessons/README.md "Design rules"): centered; a problem and its boxes stay on one line; numbers about
+   the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
+body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
+  line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
+body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
+body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
+body.fillg .cell .vis { text-align: center; }
+body.fillg .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin-left: 0.5mm; margin-right: 0.5mm; }
 .nline { position: relative; height: 13mm; margin: 1mm 3mm 2mm; border-bottom: 0.5mm solid #333; }
 .nline i { position: absolute; bottom: -2.2mm; width: 0; height: 4mm; border-left: 0.5mm solid #333; } .nline i + i { right: 0; }
 .nline i:first-child { left: 0; }
@@ -325,7 +334,7 @@ def _text(html):
 
 # grid squares (mm): (the grade's smallest, the biggest). Squares grow so the grid reaches out toward the sides
 # of its cell (about 4/5 of the width); the grid stays 5 high and digits + 2 wide (lessons/README.md "Grid paper").
-SQ_GRID = {'Grade 5': (6.5, 10), 'Grade 4': (6.5, 10), 'Grade 3': (9, 11), 'Grade 2': (9.5, 11.5), 'Grade 1': (10, 12),
+SQ_GRID = {'Grade 5': (8, 11), 'Grade 4': (8, 11), 'Grade 3': (9, 11), 'Grade 2': (9.5, 11.5), 'Grade 1': (10, 12),
            'Kindergarten': (10.5, 12), 'PK4': (11, 12)}
 TIMESPAN = re.compile(r'(how long|how many (minutes|hours)|from)\b[^<]*\b\d{1,2}:\d{2}\b[^<]*\b\d{1,2}:\d{2}', re.I)
 
@@ -400,13 +409,14 @@ def build_html(L):
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
-            if not FULL.match(c) and _needs_full(_num_space(c, G_), G_):
+            half, fits = _answers(c, G_, 76)
+            if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
-                out.append([_num_space(c, G_, avail=172, hmax=64)])
+                out.append([_num_space(_answers(c, G_, 164)[0], G_, avail=172, hmax=64)])
             else:
-                pend.append(_num_space(c, G_, avail=82, hmax=60))
+                pend.append(_num_space(half, G_, avail=82, hmax=60))
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
@@ -415,11 +425,16 @@ def build_html(L):
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row[k]["q"])}</div>', True), G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
+        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(_answers(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(_pull(row[k]["q"]))}</div>', True), G_, 74, .6)[0], G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
     def chk(i, p):
-        q = _vis(p['q'])
-        wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S))
-        return _num_space(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, avail=82 if wide else 50, hmax=22)
+        q = _vis(_pull(p['q']))
+        wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
+        narrow = WIDE_CHK >= 0 and not wide
+        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48))[0], G_, avail=82 if wide else 50, hmax=22)
+    if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
+        _w = [not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
+        WIDE_CHK = _w.index(True) if True in _w else -1
+    else: WIDE_CHK = -1
     check = ''.join(chk(i, p) for i, p in enumerate(L['prereq']))
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
@@ -451,7 +466,7 @@ def build_html(L):
     exc = [_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit'])]
     ex = ''.join(rows(exc)) if (G_ in FILL_GRADES or any(_needs_full(_num_space(c, G_), G_) for c in exc)) else f'<div class="row">{ex}</div>'
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
-        f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
+        f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>', 'exitblk', grow=True)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
@@ -519,6 +534,75 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
     return re.sub(r'<svg\b.*?</svg>', fix, html, flags=re.S)
 
 
+
+# Answer lines (Teacher, Nov 24; lessons/README.md "Design rules"): box height in mm by grade. Numbers print about the
+# size of the box (font = box height / 1.35), boxes are about twice as tall as the first samples and as wide as the
+# answer needs, every line is centered, and a problem never splits from its boxes.
+ANS_H = {'PK4': 22, 'Kindergarten': 20, 'Grade 1': 18, 'Grade 2': 17, 'Grade 3': 16, 'Grade 4': 15, 'Grade 5': 15}
+_ANS = re.compile(r'<p class="(frame|big)((?: [\w-]+)*)">(.*?)</p>', re.S)
+_BOXT = re.compile(r'<span class="box( sm)?"></span>')
+_CW = {**{c: .56 for c in '0123456789'}, ',': .28, '.': .28, ' ': .28, '+': .62, '−': .62, '-': .4, '×': .62, '÷': .62, '=': .62,
+       '<': .62, '>': .62, '¢': .5, '$': .56, '(': .33, ')': .33, '/': .4, ':': .28}
+
+
+def _em(t):
+    """estimated width in em of plain text (Andika)."""
+    return sum(_CW.get(c, .62 if c.isupper() else .5) for c in t)
+
+
+def _box_em(nd):
+    return max(1.1, .56 * nd + .5)
+
+
+def _answers(cell, grade, avail, wr=.72):
+    """Size every answer line in a cell for avail mm of width. Returns (html, fits). fits is False when a line, kept
+    whole, needs more room than 3/4 of its size allows (the caller then gives the problem the whole width)."""
+    H_ = ANS_H.get(grade)
+    if not H_ or grade not in FILL_GRADES: return cell, True
+    F = H_ / 1.35                                                     # font size in mm
+    runs = re.findall(r'\d[\d,]*(?:\.\d+)?', _text(re.sub(r'<svg\b.*?</svg>', ' ', cell, flags=re.S)))
+    cell_nd = max((len(r.replace(',', '')) for r in runs), default=2)
+    cell = re.sub(r',\s*</p>\s*<p class="frame">', ', ', cell)
+    fits = [True]
+    def one(m):
+        kind, extra, inner = m.group(1), m.group(2), m.group(3)
+        if 'class="box' not in inner or '<svg' in inner or 'class="pick"' in inner: return m.group(0)
+        units = [u for u in re.split(r'(?:&nbsp;|\s){3,}|<br\s*/?>', inner) if u.strip()]
+        lead = re.match(r'^((?:[^<]|</?b>){4,}?[.?!:])\s+(.+)$', units[0], re.S) if units else None
+        if lead and 'box' in lead.group(2): units[:1] = [lead.group(1), lead.group(2)]   # "Count in 3s." | "12, 15, 18, _"
+        if len(units) > 1 and 'box' not in units[0] and not re.search(r'\d', _text(units[0])): units[0] = f'{units[0]}'
+        out, widest, total = [], 0, 0
+        for u in units:
+            txt = _text(_BOXT.sub(' ', u)).replace('&nbsp;', ' ')
+            nums = re.findall(r'\d[\d,.]*', txt)
+            nd = max((len(n) for n in nums), default=0) or min(cell_nd, 6)
+            if re.search(r'[+×]', txt): nd += 1
+            bw = _box_em(nd)
+            nb = len(_BOXT.findall(u))
+            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
+            if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1):
+                # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
+                u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
+                w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bw + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
+                out.append(f'<span class="u wd">{u}</span>')
+            else:
+                w = _em(txt) + nb * (bw + .3)
+                out.append(f'<span class="u">{u}</span>')
+            widest = max(widest, w); total += w + .8
+        wordy = any('u wd' in o for o in out)
+        f = F * (wr if wordy else 1)                                  # sentence words print smaller; boxes keep their height
+        if wordy and total * 1.08 * f > avail: f = max(min(f, 2 * avail / (total * 1.08)), .5 * F)   # at most 2 lines
+        need = widest * 1.08 * f
+        if need > avail:
+            f = avail / (widest * 1.08)
+            if f < .75 * F * (.75 if wordy else 1): fits[0] = False
+        html = "".join(out)
+        if wordy:                                                      # box height stays the grade's answer height
+            sc = min(F / f, 1.6)
+            html = re.sub(r'style="width:([0-9.]+)em"', lambda b: f'style="width:{float(b.group(1)) * sc:.2f}em;height:{1.35 * sc:.2f}em"', html)
+        return f'<p class="ans {kind}{extra}" style="font-size:calc({f:.2f}mm * var(--k))">{html}</p>'
+    return _ANS.sub(one, cell), fits[0]
+
 def _needs_full(cell, grade=None):
     """A problem whose picture, at its number-space height, is wider than half the page gets the whole width.
     PK4 to Grade 3: number tracks and number charts (counting to 100 or 120) always get the whole width."""
@@ -526,6 +610,15 @@ def _needs_full(cell, grade=None):
     for m in re.finditer(r'<svg\b[^>]*viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"[^>]*style="min-height:([0-9.]+)mm"', cell):
         if float(m.group(3)) * float(m.group(1)) / float(m.group(2)) > 84: return True
     return False
+
+def _pull(q):
+    """warm-up / check: 'text <p class="big">boxes</p>' becomes one answer line (Teacher: numbers about the size of the boxes)."""
+    t = q.strip()
+    if 'class="box' in t and not re.search(r'<(p|div|svg|table)\b', t) and len(_text(t)) <= 70: return f'<p class="big">{t}</p>'
+    m = re.match(r'^((?:[^<]|<b>[^<]*</b>|<i>[^<]*</i>){1,60}?)\s*<p class="big">(.*?)</p>$', t, re.S)
+    if not m or '<' in re.sub(r'</?(b|i)>', '', m.group(1)) or 'class="box' not in m.group(2): return q
+    return f'<p class="big">{m.group(1).strip()} {m.group(2)}</p>'
+
 
 def _vis(q):
     """Warm-up / check content: wrap a bare <svg> in a .vis box so it can grow."""

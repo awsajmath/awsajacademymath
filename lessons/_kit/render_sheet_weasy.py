@@ -232,7 +232,7 @@ def _bottom(box):
 
 
 # ---------------------------------------------------------------- 1. measure
-T_STEPS = ['', 't1', 't1 t2', 't1 t2 t3']
+T_STEPS = ['', 't1', 't1 t2', 't1 t2 t3', 't1 t2 t3 t4']
 PAGE_CONTENT = (296.5 - 9 - 7) * PX_PER_MM          # .page height less its padding
 
 

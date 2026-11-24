@@ -21,6 +21,29 @@ def yes_no():
 def choices(nums):
     return '<p class="choices">' + "".join(f'<span class="ch">{n}</span>' for n in nums) + '</p>'
 
+# Generic money (Teacher, Nov 24: "Don't have US money problems because we are in Qatar have generic money using circles
+# with amounts of cents 25 cent sign", "and generic dollars or riyal"): plain circles with the amount and the cent sign,
+# no coin names or real designs. Notes are plain rectangles ("$5", "QR 5").
+_COIN = {1: (15, '#e8c9a0'), 5: (17, '#d9d9d9'), 10: (16, '#e6e6e6'), 25: (20, '#f1df9a'), 50: (22, '#cfe3f5'), 100: (24, '#f6c9c9')}
+
+
+def coins_svg(groups, gap=14, sep=34):
+    """groups: a list of cent values, or a list of such lists (groups drawn apart, e.g. to circle one)."""
+    if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
+    x, parts, H = 6, [], 56
+    for gi, g in enumerate(groups):
+        for v in g:
+            r, col = _COIN.get(v, (20, '#eee'))
+            fs = 15 if v < 100 else 13
+            parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{col}" stroke="#333" stroke-width="2"/>'
+                         f'<text x="{x + r}" y="{H / 2 + fs * .36}" font-size="{fs}" font-family="Andika" font-weight="700" text-anchor="middle">{v}¢</text>')
+            x += 2 * r + gap
+        x += sep - gap if gi < len(groups) - 1 else -gap
+    W = x + 6
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:13mm">{"".join(parts)}</svg>'
+
+
+
 def track_html(cells):
     return f'<div class="vis">{svg.track(cells)}</div>'
 
@@ -397,92 +420,135 @@ for p, g in zip(G1["exit"], [
 G4["guide_url"] = "https://drive.google.com/file/d/13XCDNSQ2-8hbDvCvnoXB3C3zMIYL6c5z/view"
 G4["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a place value chart and a clock ready.")
 for p, g in zip(G4["prereq"], [
-    _gd(point="Skip count from 0 in equal steps.", say="“0, 5, 10… keep going.”",
+    _gd(intro="We skip count in 5s from 0.",
+        steps=["Read 0, 5, 10.", "Add 5 each time.", "Write 15, 20, 25."],
+        tools=[{"k": "numberline", "from": 0, "to": 25, "step": 5, "labels": [0, 5, 10]}, {"k": "multchart", "col": 5}],
+        point="Skip count from 0 in equal steps.", say="“0, 5, 10… keep going.”",
         ell="Choral count in 5s with a clap on each step. Frame: “After 10 comes ___.”",
         tier2="Count on fingers or along a number line.",
         watch="Uneven steps. Response: “Each jump is 5. Jump 5 from 10.”"),
-    _gd(point="Recall a times table fact.", say="“Count in 5s. What is 5 × 6?”",
+    _gd(intro="5 × 6 is 6 groups of 5.",
+        steps=["Read 5 × 6 as 6 groups of 5.", "Skip count in 5s six times.", "Write 30."],
+        tools=[{"k": "multchart", "col": 5, "hit": [6, 5]}, {"k": "equalgroups", "groups": 6, "each": 5, "total": "?", "answer": 30}],
+        point="Recall a times table fact.", say="“Count in 5s. What is 5 × 6?”",
         ell="Read “×” as “times” and “lots of”. Frame: “5 times 6 is ___.”",
         tier2="Provide a times table square.",
         watch="Adding (11). Response: “Times means lots of. 6 lots of 5: count in 5s six times.”",
         stuck="Gate: if a student cannot say one times table reliably, run the TA pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson."),
-    _gd(point="Meaning of “times table”.", say="“Is 30 in the 5 times table? How do you know?”", ell="Forced choice first: “Yes or no?” then the reason.",
+    _gd(intro="Is 30 in the 5 times table?",
+        steps=["Skip count in 5s from 0.", "Stop at 30.", "Prove it: 5 × 6 = 30. Circle Yes."],
+        tools=[{"k": "multchart", "col": 5, "hit": [6, 5]}, {"k": "numberline", "from": 0, "to": 30, "step": 5, "labels": "all"}],
+        point="Meaning of “times table”.", say="“Is 30 in the 5 times table? How do you know?”", ell="Forced choice first: “Yes or no?” then the reason.",
         tier2="Count in 5s on a number line and stop when you reach 30.",
         watch="Saying yes without a fact. Response: “Prove it: 5 × ___ = 30.”"),
 ]): p["guide"] = g
 G4["learn_guide"] = _gd(point="A multiple is any number in the times table: the number times a whole number.", ell="Pre-teach three words only: multiple, times table, skip count. Say each, students repeat, point to the arrays.", student="“___ is a multiple of ___ because ___ × ___ = ___.” Rehearse: choral, partner, on your own.", tier2="Model before procedure: counter arrays beside the fact list 3, 6, 9, then a number line of multiples. Keep both visible.")
 for p, g in zip(G4["ido"], [
-    _gd(point="The 1st multiple of 3 is 3 (3 × 1). Then 6, 9.", say="“The first multiple of 3 is 3, because 3 × 1 = 3.”", student="“6 is a multiple of 3 because 3 × 2 = 6.”",
+    _gd(intro="We write the first 3 multiples of 3.",
+        steps=["Build 1 row of 3: 3 × 1 = 3.", "Build 2 rows of 3: 3 × 2 = 6.", "Build 3 rows of 3: 3 × 3 = 9.", "Say: “6 is a multiple of 3 because 3 × 2 = 6.”"],
+        tools=[{"k": "counters", "n": 9, "color": "red", "rows": 3}, {"k": "multchart", "col": 3}],
+        point="The 1st multiple of 3 is 3 (3 × 1). Then 6, 9.", say="“The first multiple of 3 is 3, because 3 × 1 = 3.”", student="“6 is a multiple of 3 because 3 × 2 = 6.”",
         ell="Pre-teach “first, second, third” with fingers. Students echo the stem for 6 and 9.",
         tier2="Build each row of 3 with counters.", watch="Leaving out the number itself (starting at 6). Start every list at n × 1."),
-    _gd(point="Test each number against the times table, with a reason.", say="Think aloud: “Is 35 in the 7 times table? 7 × 5 = 35. Yes.” For 84, count on from 70: 77, 84.", ell="Use the stem for one number aloud, students repeat it.",
+    _gd(intro="Which numbers are in the 7 times table?",
+        steps=["Read down the 7s column.", "Test each number: 7 × ___ = ?", "Find 35 (7 × 5), 70 (7 × 10) and 84 (7 × 12).", "Circle 35, 70 and 84."],
+        tools=[{"k": "multchart", "col": 7}, {"k": "numberline", "from": 0, "to": 84, "step": 7, "labels": "all"}],
+        point="Test each number against the times table, with a reason.", say="Think aloud: “Is 35 in the 7 times table? 7 × 5 = 35. Yes.” For 84, count on from 70: 77, 84.", ell="Use the stem for one number aloud, students repeat it.",
         tier2="Give a list of the 7 times table to tick against; test one number at a time.",
         watch="Thinking 5 is a multiple of 7 because it is in 35: 7 is the first multiple."),
 ]): p["guide"] = g
 for p, g in zip(G4["wedo"], [
-    _gd(point="Equal rows show the multiples: 5, 10, 15, 20.", say="“How many in each row? Count in 5s together.”", student="“These numbers are all multiples of 5.”",
+    _gd(intro="The ten frames show equal rows of 5.",
+        steps=["Count the counters in each row: 5.", "Skip count in 5s: 5, 10, 15, 20.", "Say: “These numbers are all multiples of 5.”"],
+        tools=[{"k": "counters", "n": 20, "color": "red", "rows": 5}, {"k": "multchart", "col": 5}],
+        point="Equal rows show the multiples: 5, 10, 15, 20.", say="“How many in each row? Count in 5s together.”", student="“These numbers are all multiples of 5.”",
         ell="Point to “multiple” and say it together. Frame: “These numbers are all multiples of ___.”",
         tier2="Point to each row as the class counts.",
         watch="Writing 1, 2, 3, 4 (counting rows). Response: “How many counters altogether so far?”"),
-    _gd(point="Find the step first (+9), then count on in equal jumps.", say="“What is the step?”",
+    _gd(intro="We find the step, then fill the track.",
+        steps=["Find the step: 9 − 0 = 9.", "Add 9 to fill each gap.", "Check: 45 and 81 land in their boxes."],
+        tools=[{"k": "multchart", "col": 9}, {"k": "numberline", "from": 0, "to": 90, "step": 9, "labels": [0, 9, 45, 81]}],
+        point="Find the step first (+9), then count on in equal jumps.", say="“What is the step?”",
         ell="Pre-teach “step” as “how much it jumps each time”. Frame: “The step is ___.”",
         tier2="Use the multiplication chart: read down the 9s column.",
         watch="Miscounting steps in a track (unequal skip counting). Response: “Check: does 45 land in the right box?”"),
-    _gd(point="List multiples of 2 starting with 2.", say="Choral skip count.",
+    _gd(intro="We list the multiples of 2 up to 20.",
+        steps=["Start at 2: 2 × 1 = 2.", "Skip count in 2s.", "Stop at 20."],
+        tools=[{"k": "multchart", "col": 2}, {"k": "hundred", "end": 100, "window": [1, 20]}],
+        point="List multiples of 2 starting with 2.", say="Choral skip count.",
         ell="Choral count in 2s, then partners take turns saying the next one.",
         tier2="Use a hundred square and shade every second number.",
         watch="Starting at 0 or 4: 2 itself is the first multiple."),
-    _gd(point="Test each number with the stem.", say="Partners: “Is it in the 3 times table? 3 × ___ = ___.”", ell="Partner A asks, partner B answers with the stem, then swap.",
+    _gd(intro="Which numbers are multiples of 3?",
+        steps=["Read down the 3s column.", "Test each number: 3 × ___ = ?", "Circle 6, 18 and 21."],
+        tools=[{"k": "multchart", "col": 3}, {"k": "numberline", "from": 0, "to": 33, "step": 3, "labels": "all"}],
+        point="Test each number with the stem.", say="Partners: “Is it in the 3 times table? 3 × ___ = ___.”", ell="Partner A asks, partner B answers with the stem, then swap.",
         tier2="Give the 3 times table list to check each number.",
         watch="Circling 13 or 23 because they have a 3 in them. Response: “Is it in the 3 times table? 3 × what?”",
         stuck="Use a smaller table first (2s or 5s), then return to 3s."),
 ]): p["guide"] = g
 for p, g in zip(G4["youdo"], [
-    _gd(point="List multiples of 4 from 4.",
-        steps="1. Start at 4 (4 × 1). 2. Add 4 each time. 3. Stop at 20.",
+    _gd(intro="We list the multiples of 4 up to 20.",
+        steps=["Start at 4: 4 × 1 = 4.", "Add 4 each time.", "Stop at 20."],
+        tools=[{"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": [0]}, {"k": "multchart", "col": 4}, {"k": "counters", "n": 20, "color": "red", "rows": 4}],
+        point="List multiples of 4 from 4.",
         tell="“Start with 4 itself. Stop when you reach 20.”",
         ell="Frame: “The multiples of 4 are ___.”",
         tier2="Build rows of 4 counters, or jump in 4s on a number line.",
         watch="Leaving out 4 (lists 8, 12, 16). Response: “What is 4 × 1?”"),
-    _gd(point="Count in 7s; find the step first.",
-        steps="1. Find the step: 14 − 7 = 7. 2. Add 7 to fill each gap. 3. Check you land on 42 and 70.",
+    _gd(intro="We skip count in 7s to fill the track.",
+        steps=["Find the step: 14 − 7 = 7.", "Add 7 to fill each gap.", "Check: 42 and 70 land in their boxes."],
+        tools=[{"k": "numberline", "from": 0, "to": 70, "step": 7, "labels": [7, 14, 21, 42, 49, 70]}, {"k": "multchart", "col": 7}],
+        point="Count in 7s; find the step first.",
         tell="“Check your count with the numbers already in the track.”",
         ell="Choral count in 7s before writing. Frame: “After 21 comes ___.”",
         tier2="Times table square or the times chart tool.",
         watch="Adding 10 instead of 7. Response: “The step is 7. What is 21 + 7?”"),
-    _gd(point="Count in 8s; the track starts at 0.",
-        steps="1. Find the step: 16 − 8 = 8. 2. Fill the first box: 8 − 8 = 0. 3. Add 8 to fill each gap.",
+    _gd(intro="We skip count in 8s. The track starts before 8.",
+        steps=["Find the step: 16 − 8 = 8.", "Fill the first box: 8 − 8 = 0.", "Add 8 to fill each gap.", "Check: 40 lands in its box."],
+        tools=[{"k": "numberline", "from": 0, "to": 80, "step": 8, "labels": [8, 16, 40]}, {"k": "multchart", "col": 8}],
+        point="Count in 8s; the track starts at 0.",
         tell="“Look out: the first box comes before 8.”",
         ell="Frame: “The step is 8. Before 8 comes ___.”",
         tier2="Use the number line tool to jump in 8s.",
         watch="Unequal jumps. Response: “Check that 40 lands in its box.”"),
-    _gd(point="★★ Multiples of 5 end in 5 or 0.",
-        steps="1. Look at the last digit of each number. 2. 5 or 0? It is a multiple of 5. 3. Circle it.",
+    _gd(intro="Which numbers are multiples of 5?",
+        steps=["Look at the ones digit of each number.", "5 or 0: it is a multiple of 5.", "Circle 25, 40, 70 and 85."],
+        tools=[{"k": "hundred", "end": 100, "multiples": 5}, {"k": "multchart", "col": 5}],
+        point="★★ Multiples of 5 end in 5 or 0.",
         tell="“Look at the ones digit. It must be 5 or 0.”",
         ell="Frame: “___ is a multiple of 5 because it ends in ___.”",
         tier2="Count in 5s on a number line and circle the numbers you land on.",
         watch="Circling 53 because it has a 5. Response: “Look at the ones digit. Is it 5 or 0?” (20 and 110 have no 5 but are multiples.)"),
-    _gd(point="★★ Multiples of an even number are even.", student="“47 is not a multiple of 4 because multiples of 4 are even and 47 is odd.”",
-        steps="1. Multiples of 4: 4, 8, 12… all even. 2. Is 47 even or odd? 3. Write the reason with “because”.",
+    _gd(intro="Is 47 a multiple of 4?",
+        steps=["Skip count in 4s: 40, 44, 48.", "47 is not in the 4 times table.", "Multiples of 4 are even. 47 is odd.", "Circle No. Write the reason."],
+        tools=[{"k": "numberline", "from": 40, "to": 48, "step": 1, "labels": "all", "marks": [40, 44, 48], "jumps": [[40, 44, "+4"], [44, 48, "+4"]]}, {"k": "multchart", "col": 4}],
+        point="★★ Multiples of an even number are even.", student="“47 is not a multiple of 4 because multiples of 4 are even and 47 is odd.”",
         tell="“Think: are the multiples of 4 odd or even?”",
         ell="Pre-teach “even” and “odd”. Give the stem above to copy.",
         tier2="Count in 4s past 40 on a number line: 44, 48. Is 47 there?",
         watch="Answering yes or no with no reason. Response: “Finish the sentence: I know because…”"),
-    _gd(point="★★ Test each number against the 8 times table.",
-        steps="1. Test each number: 8 × ___ = ? 2. Find the one with no fact. 3. Circle it.",
+    _gd(intro="Which number is not a multiple of 8?",
+        steps=["Read down the 8s column.", "Test each number: 8 × ___ = ?", "6 has no fact. Circle 6."],
+        tools=[{"k": "multchart", "col": 8}, {"k": "numberline", "from": 0, "to": 64, "step": 8, "labels": "all"}],
+        point="★★ Test each number against the 8 times table.",
         tell="“Look out: you circle the one that is not a multiple.”",
         ell="Pre-teach “not”. Frame: “___ is not a multiple of 8.”",
         tier2="Give the 8 times table list to tick against.",
         watch="Choosing 56 because it is big. Response: “Check: 8 × 7 = 56. So 56 is a multiple.”"),
-    _gd(point="★★★ Anchor on a fact you know, then step in 15s.",
-        steps="1. Anchor: 15 × 10 = 150 (10 lots of 15). 2. Count back in 15s: 135, 120, 105. 3. Stop: 90 is less than 100.",
+    _gd(intro="We find the multiples of 15 between 100 and 160.",
+        steps=["Start from a fact: 15 × 10 = 150.", "Count back in 15s: 135, 120, 105.", "90 is less than 100. Stop.", "Write 105, 120, 135, 150."],
+        tools=[{"k": "numberline", "from": 90, "to": 165, "step": 15, "labels": [90, 150], "marks": [100, 160]}],
+        point="★★★ Anchor on a fact you know, then step in 15s.",
         tell="“Start from a fact you know. Then jump 15 each time.”",
         ell="Pre-teach “between” with two hands apart: 100 here, 160 here. Frame: “The multiples of 15 between 100 and 160 are ___.”",
         tier2="Card with 15, 30, 45, 60, 75, 90; count on in 15s from 90 on a number line.",
         watch="Writing 100 or 160, or missing 105. Response: “Is 100 in the 15 times table? Check each jump is 15.”",
         reveals="Whether students can step on from a known multiple. Skip if overloaded."),
-    _gd(point="★★★ Reason: a number can be a multiple of several numbers.",
-        steps="1. List multiples of 10. 2. Test each for 3 and 5 (Rosie). 3. Find one that works for both: 30.",
+    _gd(intro="Rosie and Jack each think of a number. Could it be the same?",
+        steps=["List the multiples of 10: 10, 20, 30 ...", "Test each one: is it a multiple of 3 and 5?", "30 works for Rosie and Jack.", "Circle Yes. Write 30."],
+        tools=[{"k": "hundred", "end": 100, "multiples": 10}, {"k": "multchart", "col": 3}, {"k": "multchart", "col": 5}],
+        point="★★★ Reason: a number can be a multiple of several numbers.",
         tell="“The number must work for Rosie and for Jack.”",
         ell="Read each speech bubble aloud. Frame: “They could both be thinking of ___.”",
         tier2="Give lists of multiples of 3 and 10 to compare.",
@@ -490,12 +556,18 @@ for p, g in zip(G4["youdo"], [
         reveals="Whether students can reason systematically (30, 60, 90…). Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(G4["exit"], [
-    _gd(point="List the first five multiples of 6.",
+    _gd(intro="We write the first five multiples of 6.",
+        steps=["Start at 6: 6 × 1 = 6.", "Add 6 each time.", "Write 6, 12, 18, 24, 30."],
+        tools=[{"k": "multchart", "col": 6}, {"k": "numberline", "from": 0, "to": 30, "step": 6, "labels": [0]}],
+        point="List the first five multiples of 6.",
         ell="Frame on the board: “The first five multiples of 6 are ___.”",
         tier2="Allow the number line on page 2.",
         watch="Starting at 0 or 12. Response: “What is 6 × 1?”",
         reveals="Can skip count and list, starting at 6."),
-    _gd(point="Multiples of 6 are even. 57 is odd, so it is not a multiple of 6.",
+    _gd(intro="Is 57 a multiple of 6?",
+        steps=["Skip count in 6s: 48, 54, 60.", "57 is not in the 6 times table.", "Multiples of 6 are even. 57 is odd.", "Circle No. Write the reason."],
+        tools=[{"k": "numberline", "from": 48, "to": 60, "step": 1, "labels": "all", "marks": [48, 54, 60], "jumps": [[48, 54, "+6"], [54, 60, "+6"]]}, {"k": "multchart", "col": 6}],
+        point="Multiples of 6 are even. 57 is odd, so it is not a multiple of 6.",
         ell="Frame: “57 is not a multiple of 6 because multiples of 6 are ___ and 57 is ___.”",
         tier2="Count in 6s on the number line on page 2: 54, 60. Is 57 there?",
         watch="Yes or no with no reason. Response: “Finish the sentence: I know because…”",
