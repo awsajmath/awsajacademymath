@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Circle the words that fit.", work=fr("Twenty is " + pick("equal to", "greater than") + " 20."), a="Twenty is equal to 20.",
              notes="ASK: 'What number is twenty?' Write 20 under the word. SAY: 'They are the same number. Twenty is equal to 20.'"),
         dict(prompt="Write &lt; or &gt;.", work=big("19 {B} 20"), a="19 &lt; 20",
-             notes="Partners: A says the sentence ('14 is greater than 9'), B writes the symbol. Swap for 19 and 20. Use the number line: 20 is further along."),
+             notes="Partners: A says the sentence ('19 is less than 20'), B writes the symbol. Use the number line: 20 is further along."),
         dict(prompt="Jar B has more sweets than jar A. Jar B has fewer sweets than jar C. How many sweets could be in jar B?",
              svg=jars([12, "?", 17]), work=fr("Jar B could have {B} sweets."), a="13, 14, 15 or 16 (any one)",
              notes="ASK: 'More than 12 and fewer than 17: what numbers are between?' Find 12 and 17 on the line. Point to 13, 14, 15, 16. Any one is right."),

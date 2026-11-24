@@ -4,7 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn large,
 write-in boxes, for SPED/ELL (defs/_g3_place_value.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big, fit  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_place_value import nline
 
 # the lesson routine as a sentence frame
@@ -23,7 +23,7 @@ L = dict(
     prereq=[
         dict(q=f'Find 100 less than 700.<p class="big">{BOX}</p>', a="600", slide="100 less than 700 = ___"),
         dict(q=f'10 groups of 100 make 1,000.<p class="big">1,000 ÷ 10 = {SBOX}</p>', a="100", slide="1,000 ÷ 10 = ___"),
-        dict(q=f'Count the <b>intervals</b> (gaps).{vis(nline(0, 100, 5, W=330))}{fr(f"{BOX} intervals")}', a="5", slide="How many intervals (gaps) from 0 to 100?"),
+        dict(q=f'Count the <b>intervals</b> (gaps).{vis(fit(nline(0, 100, 5, W=300), 1.6))}{fr(f"{BOX} intervals")}', a="5", slide="How many intervals (gaps) from 0 to 100?"),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("difference", "end − start"), ("midpoint", "halfway between two marks")],

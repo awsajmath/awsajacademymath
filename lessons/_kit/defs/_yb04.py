@@ -412,3 +412,17 @@ def b10_groups(tens, ones, times, s=11, per_row=4):
     cols = min(times, per_row)
     rows = (times + per_row - 1) // per_row
     return svg._svg(8 + cols * gw + (cols - 1) * 18, 8 + rows * gh + (rows - 1) * 18, b)
+
+
+def fit(pic, ar=2.0):
+    """keep a picture at most `ar` times wider than tall (blank room above and below), so the sheet keeps it in a
+    half-width or third-width cell."""
+    import re
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', pic)
+    if not m: return pic
+    W_, H_ = float(m.group(1)), float(m.group(2))
+    if W_ / H_ <= ar: return pic
+    H2 = W_ / ar
+    pad = (H2 - H_) / 2
+    pic = pic.replace(m.group(0), f'viewBox="0 {-pad:.1f} {W_:g} {H2:.1f}"', 1)
+    return re.sub(r'height="[\d.]+"', f'height="{H2:.1f}"', pic, count=1)
