@@ -201,3 +201,40 @@ def shown(s):
     """a picture students only look at (ten frames, charts): its white cells are not write-in cells, so the sheet
     sizes it as a picture, not by the number space."""
     return s.replace('fill="white"', 'fill="#fefefe"')
+
+
+def poly(n, r=46):
+    """a regular polygon with n sides (plain outline)."""
+    import math
+    pts = " ".join(f"{60 + r * math.sin(2 * math.pi * k / n):.1f},{58 - r * math.cos(2 * math.pi * k / n):.1f}" for k in range(n))
+    return svg._svg(120, 112, f'<polygon points="{pts}" fill="#eaf3fb" stroke="#222" stroke-width="4"/>')
+
+
+def add_note(g, intro=None, why=None, tools=None):
+    """Upgrade an existing Guide D note (HTML from lessons._gd): put the student-facing Introduce line first (after the
+    Tools row), add a Tools row, and add a 'why' sentence to the Teaching point (conceptual understanding)."""
+    import json as _j, html as _h
+    top = ""
+    if g.startswith('<div class="gtools"'):
+        k = g.index('></div>') + len('></div>')
+        top, g = g[:k], g[k:]
+    elif tools:
+        top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>'
+    if why:
+        h = '<h4>Teaching point</h4><p>'
+        if h in g:
+            i = g.index(h) + len(h); j = g.index('</p>', i)
+            g = g[:j].rstrip() + ' ' + why + g[j:]
+        else:
+            g = f'{h}{why}</p>' + g
+    if intro and '<h4>Introduce</h4>' not in g:
+        g = f'<h4>Introduce</h4><p>{intro}</p>' + g
+    return top + g
+
+
+def upgrade(L, notes):
+    """notes = {"prereq": [(intro, why, tools), ...], "ido": [...], ...}: apply add_note to every problem's guide."""
+    for k, rows in notes.items():
+        for p, row in zip(L[k], rows):
+            intro, why, tools = (list(row) + [None, None])[:3]
+            p["guide"] = add_note(p["guide"], intro, why, tools)

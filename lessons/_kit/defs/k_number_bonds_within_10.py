@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{tower(4, 0, s=34)}</div><p class="big">{SBOX}</p>', a="4", slide="Count the cubes."),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div>', a="8", slide="The parts are 5 and 3. Find the whole."),
-        dict(q=f'Complete.<p class="big">3 + 7 = {SBOX}</p>', a="10", slide="3 + 7 = ___", calc=True),
+        dict(q=f'Count them all.<div class="vis">{tf2(3, 7, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="3 red and 7 yellow. How many altogether?"),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],
@@ -106,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one whole has many bonds. 0 can be a part (0 + 8 = 8). The swap counts (1 + 3 and 3 + 1).</div>
 <h4>Key model</h4><p>Part-whole model with double-sided counters, ten frame and cube towers.</p>
 <h4>Avoid</h4><p>Rushing to recall drills. Changing the whole. Keep it about splitting a whole.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count backwards (last month), tens (last week).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count backwards (last month), number line to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Add 3 + 7 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the TA pre-teach: 7 counters, all one color, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond</b> = 2 parts that make the whole</li></ul>
@@ -128,7 +128,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     ell="Point to each picture as you read. Frames: “There are ___.” “This line is longer.”",
-    tier2="Touch each cube once; lay a pencil along each line; count backwards on a number track; slide a finger along each rod: “10.”")
+    tier2="Touch each ball once; lay a pencil along each line; count backwards on a number track; count in 10s along the line.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the cubes.", steps=['Touch each cube once.', 'Say the numbers: 1, 2, 3, 4.', 'Write 4.'], tools=[{"k": "counters", "n": 4}],
         point="Count a set once; the last number is how many.", say="“Touch and count. How many cubes?”", watch="Counting a cube twice. Response: “Touch each cube once as you count.”",
@@ -216,14 +216,17 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 
 # ---------- yb01 (24 Nov): spaced 4-box warm-up, student line, pictures beside the sentences
-from defs._yb01 import w4, wtrack, wtens, big, vis, beside
+from defs._yb01 import w4, wtrack, wtens, wpics, warrow, big, vis, beside
 from defs._k_w11 import tower as _tw
 L["warm4"], L["warm"] = w4([
-    dict(q=f'Count the cubes.{vis(wtowers(8, s=24))}{big("{B}")}', a="8", slide="Count the cubes.", strand="Counting", when="fluency"),
+    wpics("ball", 8, "balls"),
     dict(q=f'Circle the <b>longer</b> line.{vis(wlines(130, 220))}', a="the bottom line", slide="Circle the longer line.", strand="Length", when="last term"),
     wtrack("Count backwards.", [18, 17, 16, None], 15),
-    wtens(5),
+    warrow(50),
 ])
-L["warm_domains"] = ["Counting", "Length", "Count backwards", "Place value"]
+L["warm_domains"] = ["Counting", "Length", "Count backwards", "Number line"]
 L["student_intro"] = "In this lesson we will split a whole into 2 parts in different ways. The 2 parts are a number bond."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

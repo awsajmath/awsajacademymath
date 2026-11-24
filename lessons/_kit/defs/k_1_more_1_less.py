@@ -14,8 +14,8 @@ trk = lambda vals, **k: nc(_trk(vals, **k)) if None not in vals else _trk(vals, 
 
 
 
-MORE = "1 more is {B}"
-LESS = "1 less is {B}"
+MORE = "1 more: {B}"
+LESS = "1 less: {B}"
 
 L = dict(
     id="K_1_more_1_less", warm_h=30, check_h=46,
@@ -38,8 +38,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'1 more than 12?<div class="vis">{tfn(12, cell=24, frames=2)}</div><p class="big">{SBOX}</p>', a="13", slide="1 more than 12 is ___"),
-        dict(q=f'<div class="vis">{b10(34, s=10)}</div><p class="big">{SBOX} tens {SBOX} ones</p>', a="3 tens 4 ones", slide="How many tens? How many ones?"),
-        dict(q=f'<div class="vis">{trk([27, 28, 29, None], cell=46, h=46, fs=22)}</div>What comes after 29?', a="30", slide="What comes after 29?"),
+        dict(q=f'34. How many tens?<div class="vis">{nc(b10(34, s=10))}</div><p class="big">{SBOX}</p>', a="3 (3 tens and 4 ones)", slide="34: how many tens?"),
+        dict(q=f'What comes after 29?<div class="vis">{trk([27, 28, 29, None], cell=46, h=46, fs=22)}</div>', a="30", slide="What comes after 29?"),
     ],
     intro=dict(
         vocab=[("1 more", "count on 1"), ("1 less", "count back 1"), ("before · after", "1 less · 1 more")],
@@ -52,15 +52,13 @@ L = dict(
              notes="DO: Count the full frames: 10, 20, 30. Then 31 to 35. Add 1 yellow counter. SAY: '35 and 1 more is 36. 1 more than 35 is 36.'"),
         dict(prompt="What is 1 less than 35?", svg=tfn(35, cell=30, per=2, take=1), work=fr(LESS), a="1 less than 35 is 34.",
              notes="DO: Cross out 1 counter. SAY: 'I take 1 away. 1 less than 35 is 34.' ASK: 'Which digit changed? The ones: 5 to 4. The tens stay 3.'"),
-        dict(prompt="Find 1 less and 1 more than 43.", svg=ml3(43), work=frs(LESS, MORE), a="1 less than 43 is 42. 1 more than 43 is 44.",
-             notes="DO: Make 43 with base 10: 4 tens, 3 ones. Take 1 cube: 42. Put it back and add 1 cube: 44. SAY: 'Add a ONE, not a ten.'"),
     ],
     wedo=[
         dict(prompt="What is 1 more than 46? Use the track.", svg=trk(list(range(43, 50)), cell=56, h=54, fs=26, ring=(46,)),
-             work=fr("1 more is {B}"), a="47 is 1 more than 46.",
+             work=fr(MORE), a="47 is 1 more than 46.",
              notes="ASK: 'Where is 46? 1 more is 1 step to the right.' Partners: finger on 46, step 1 right, say: '47 is 1 more than 46.'"),
         dict(prompt="What is 1 less than 39? Use the track.", svg=trk(list(range(35, 42)), cell=56, h=54, fs=26, ring=(39,)),
-             work=fr("1 less is {B}"), a="38 is 1 less than 39.",
+             work=fr(LESS), a="38 is 1 less than 39.",
              notes="ASK: '1 less is 1 step which way?' (left). Finger on 39, step 1 left. Partners say: '38 is 1 less than 39.'"),
         dict(prompt="What is 1 more than 49?", svg=tfn(49, cell=28, per=2, add=1), work=fr(MORE), a="1 more than 49 is 50.",
              notes="ASK: 'The yellow counter fills the frame. How many full frames now? 5. That is 50.' SAY: 'Here the tens digit changes too: 49, 50.'"),
@@ -71,20 +69,20 @@ L = dict(
         dict(stars=1, prompt="17 counters. Add 1 more. How many now?", svg=tfn(17, cell=32, per=2, add=1), work=fr(MORE), a="1 more than 17 is 18."),
         dict(stars=1, prompt="22 counters. Take 1 away. How many now?", svg=tfn(22, cell=30, per=2, take=1), work=fr(LESS), a="1 less than 22 is 21."),
         dict(stars=1, prompt="What is 1 more and 1 less than 14? Use the track.", svg=trk(list(range(11, 18)), cell=56, h=54, fs=26, ring=(14,)),
-             work=frs("1 more: {B}", "1 less: {B}"), a="15 and 13"),
-        dict(stars=2, prompt="Fill in the table.", svg=lmt([(None, 31, None), (None, 45, None)]), a="30, 31, 32 · 44, 45, 46"),
+             work=fr("1 more: {S} · 1 less: {S}"), a="15 and 13"),
+        dict(stars=2, prompt="Fill in the table.", svg=lmt([(None, 45, None)]), a="44 and 46"),
         dict(stars=2, prompt="Write 1 less and 1 more.", svg=ml3(38, s=11), a="37 and 39"),
-        dict(stars=2, prompt="Make each number.", work=frs("1 more than 26 is {B}.", "1 more than 36 is {B}.", "1 less than 41 is {B}.", "1 less than 10 is {B}."),
-             a="27 · 37 · 40 · 9"),
-        dict(stars=3, prompt="Fill in the missing numbers.", svg=svg.stack(trk(list(range(22, 29)), cell=50, h=46, fs=23), trk(list(range(38, 45)), cell=50, h=46, fs=23), gap=12),
-             work=frs("1 more than {B} is 24.", "1 less than {B} is 27.", "1 more than {B} is 42."), a="23 · 28 · 41"),
+        dict(stars=2, prompt="Make each number.", work=frs("1 more than 36: {B}", "1 less than 41: {B}"),
+             a="37 · 40"),
+        dict(stars=3, prompt="Fill in the missing numbers.", svg=trk(list(range(22, 29)), cell=50, h=46, fs=23),
+             work=frs("1 more than {B} is 24.", "1 less than {B} is 27."), a="23 · 28"),
         dict(stars=3, prompt="Kim says: “My number has 3 tens. 1 more than my number has 1 one.” What is Kim's number?",
              svg=trk(list(range(28, 33)), cell=62, h=56, fs=28), work=choices([29, 30, 31]), a="30. 3 tens, and 1 more is 31."),
     ],
     exit=[
-        dict(wide=True, prompt="Fill in the numbers.", svg=svg.stack(trk(list(range(26, 33)), cell=56, h=50, fs=25), trk(list(range(36, 43)), cell=56, h=50, fs=25), gap=12),
-             work=frs("1 more than 29: {B}", "1 less than 40: {B}"), a="30 and 39"),
-        dict(wide=True, prompt="1 more than 34 is ___. Which digit changed?", svg=b10(34, s=12, add=1),
+        dict(wide=True, prompt="What is 1 less than 40? Use the track.", svg=trk(list(range(36, 43)), cell=56, h=50, fs=25, ring=(40,)),
+             work=fr(LESS), a="39"),
+        dict(wide=True, prompt="What is 1 more than 34? Which digit changed?",
              work=fr(MORE) + '<p class="frame">The <span class="pick">tens</span> <span class="pick">ones</span> digit changed.</p>',
              a="35. The ones digit changed."),
     ],
@@ -109,10 +107,10 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Finger on the number. 1 more: step right. 1 less: step left. Partner says the stem.</p>
 <h4>Watch for</h4><ul><li><b>1 less than 20 is 29:</b> “Is 29 smaller than 20? Count back: 20, 19.”</li><li><b>1 more than 49 is 40:</b> “The frame is full now. 5 tens: 50.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, base 10 and a 0 to 50 track on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: ±1 within a ten with a model, then across a ten (49 to 50, 20 to 19). Leave Kim's number until the tens change is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 29 is 30, 1 less than 40 is 39. Shows: ±1 across a ten.</li><li>1 more than 34 is 35, the ones digit changed. Shows: ±1 inside a ten and which digit.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: 1 more or 1 less within a ten with a model, then across a ten (49 to 50, 20 to 19). Leave Kim's number until the tens change is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 less than 40 is 39. Shows: 1 less across a ten.</li><li>1 more than 34 is 35, the ones digit changed. Shows: 1 more inside a ten and which digit.</li></ul>
 <h4>Show call</h4><p>“48 is 1 more than 47, so 47 is 1 less than 48. True or false?” (True: count on one, then back one.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “1 less than ___ is ___.”</p><h4>Support</h4><p>Ten frames, counters, base 10 and a number track on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: say the number word together, then find it; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
@@ -123,7 +121,7 @@ for p, g in zip(L["prereq"], [
         tier2="Give real base 10. Count the sticks: 10, 20, 30. Then the cubes.", watch="Writing 7 (counting sticks and cubes as 7 things). Response: “Each stick is 10.”"),
     _gd(point="Count on one across a ten.", say="“What comes after 29?”", ell="Teach “after” with a right-hand point. Frame: “After 29 comes 30.”",
         tier2="Count along a number track together: 27, 28, 29 ...", watch="Saying 20 or 210. Response: “29, then a new ten: thirty.”",
-        stuck="Gate: if ±1 within 20 is shaky, run the TA pre-teach (ten frames, add or take one) first."),
+        stuck="Gate: if 1 more or 1 less within 20 is shaky, run the TA pre-teach (ten frames, add or take one) first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="1 more is the next number; 1 less is the number before.", ell="Pre-teach 3 words: 1 more, 1 less, before and after. Point right for after, left for before.",
                        student="“1 more than ___ is ___. 1 less than ___ is ___.” Rehearse: choral, partner, on your own.",
@@ -180,9 +178,9 @@ for p, g in zip(L["youdo"], [
         reveals="Reasons at the tens change. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="±1 across a ten: 29 to 30, 40 to 39.", reveals="30 and 39. Students who write 20, 49 or 41 need tomorrow's pre-teach.",
+    _gd(point="1 more or 1 less across a ten: 29 to 30, 40 to 39.", reveals="30 and 39. Students who write 20, 49 or 41 need tomorrow's pre-teach.",
         ell="Read both lines aloud. Point to the track.", tier2="Read aloud; allow the track.", watch="1 less than 40 is 49. Note it; do not correct during the exit ticket."),
-    _gd(point="±1 inside a ten: only the ones digit changes.", reveals="35, the ones digit. Shows which digit changes.",
+    _gd(point="1 more or 1 less inside a ten: only the ones digit changes.", reveals="35, the ones digit. Shows which digit changes.",
         ell="Point to the tens digit and the ones digit before they start.", tier2="Read aloud; allow real base 10.",
         watch="Circling tens. Note it for tomorrow."),
 ]): p["guide"] = g
@@ -202,14 +200,13 @@ H = lambda *sh: {"k": "hundred", "window": [1, 50], "shade": list(sh)}
 upgrade(L, {
     "prereq": [
         dict(intro="In this problem we find 1 more than 12.", steps=["Count: 10, 11, 12.", "1 more: count on 1.", "Write 13."], tools=[TF(12)]),
-        dict(intro="In this problem we count tens and ones in 34.", steps=["Count the tens: 10, 20, 30. 3 tens.", "Count the ones: 4.", "Write 3 and 4."], tools=[BU(3, 4)]),
+        dict(intro="In this problem we count the tens in 34.", steps=["Count the tens: 10, 20, 30.", "3 tens. The 4 cubes are ones.", "Write 3."], tools=[BU(3, 4)]),
         dict(intro="In this problem we say the number after 29.", steps=["Read 27, 28, 29.", "Count on 1: 30.", "Write 30."], tools=[NT(25, 32, 29)]),
     ],
     "ido": [
         dict(intro="In this problem we add 1 counter to 35.", steps=["Count the full frames: 10, 20, 30.", "Count on: 31 to 35.", "Add 1 counter: 36.", "Write 36."],
              tools=[{"k": "tenframe", "count": 36, "frames": 4}, BU(3, 6)], point="1 more is the next number when we count: adding 1 counter changes the ones from 5 to 6; the 3 tens stay."),
         dict(intro="In this problem we take 1 counter from 35.", steps=["Start at 35.", "Cross out 1 counter.", "Count what is left: 34.", "Write 34."], tools=[BU(3, 4), NT(30, 40, 35)]),
-        dict(intro="In this problem we find 1 less and 1 more than 43.", steps=["Make 43: 4 tens, 3 ones.", "Take 1 one: 42.", "Put it back. Add 1 one: 44.", "Write 42 and 44."], tools=[BU(4, 3), NT(40, 46, 43)]),
     ],
     "wedo": [
         dict(intro="In this problem we find 1 more than 46 on a track.", steps=["Find 46.", "1 more: 1 step right.", "Write 47."], tools=[NT(43, 49, 46)]),
@@ -222,14 +219,14 @@ upgrade(L, {
         dict(intro="In this problem we add 1 to 17.", tools=[TF(18)]),
         dict(intro="In this problem we take 1 from 22.", tools=[{"k": "tenframe", "count": 22, "frames": 3}]),
         dict(intro="In this problem we find 1 more and 1 less than 14.", tools=[NT(11, 17, 14)]),
-        dict(intro="In this problem we fill a 1 less, number, 1 more table.", tools=[NT(29, 33, 31), NT(43, 47, 45)]),
+        dict(intro="In this problem we fill a 1 less, number, 1 more table.", tools=[NT(43, 47, 45)]),
         dict(intro="In this problem we find 1 less and 1 more than 38.", tools=[BU(3, 8)]),
-        dict(intro="In this problem we make 4 numbers.", tools=[H(26, 27, 36, 37, 40, 41)]),
-        dict(intro="In this problem we find the start number.", tools=[NT(22, 28), NT(38, 44)]),
+        dict(intro="In this problem we find 1 more than 36 and 1 less than 41.", steps=["1 more than 36: 37.", "1 less than 41: back past the ten, 40."], tools=[H(36, 37, 40, 41)]),
+        dict(intro="In this problem we find the start number.", steps=["1 more than ___ is 24: 1 step left of 24, 23.", "1 less than ___ is 27: 1 step right of 27, 28."], tools=[NT(22, 28)]),
         dict(intro="In this problem we find Kim's number.", tools=[NT(28, 32)]),
     ],
     "exit": [
-        dict(intro="In this problem we find 1 more and 1 less at a ten.", steps=["1 more than 29: a new ten, 30.", "1 less than 40: 39."]),
+        dict(intro="In this problem we find 1 less than 40.", steps=["Find 40 on the track.", "1 less: 1 step left.", "Write 39."], point="1 less than 40 goes back past a ten: 4 tens becomes 3 tens and 9 ones.", reveals="39. Students who write 41 or 30 need tomorrow’s pre-teach.", watch="1 less than 40 is 41 or 30. Note it; do not correct during the exit ticket."),
         dict(intro="In this problem we find 1 more than 34.", steps=["Add 1 cube: 35.", "The ones digit changed: 4 to 5.", "Circle ones."]),
     ],
 }, WARM4, "In this lesson we will find 1 more and 1 less than a number. We count on 1 or count back 1.",

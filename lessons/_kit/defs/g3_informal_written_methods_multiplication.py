@@ -5,7 +5,7 @@ for each group, number lines with one jump for each ten (10 × 3) and one for th
 “× 3 =” under each part (defs/_yb04.py)."""
 import svg
 from lessons import BOX, choices, money_svg
-from defs._yb04 import eq, b10_groups, finish, N, guide, warm_guide, gd, W, vis, fr, big, split_mult, jumpline, T
+from defs._yb04 import eqs, eq, b10_groups, finish, N, guide, warm_guide, gd, W, vis, fr, big, split_mult, jumpline, T
 
 
 def b10_rows(tens, ones, times, s=12):
@@ -53,7 +53,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Work out 24 × 3 with base 10.", svg=b10_rows(2, 4, 3),
-             work=fr(PW(24, 3)), a="24 × 3 = 60 + 12 = 72 (6 tens and 12 ones)",
+             work=eqs("24 × 3 = [] + [] = []"), a="24 × 3 = 60 + 12 = 72 (6 tens and 12 ones)",
              notes="SAY: '24 × 3 is 3 groups of 24.' Show 24 three times. 'Count the tens: 2, 4, 6 tens. That is 60.' "
                    "'Count the ones: 4, 8, 12 ones.' 'Add the parts: 60 + 12 = 72.'"),
         dict(wide=True, prompt="Work out 42 × 3 on the number line.", svg=line_for(42, 3),
@@ -62,7 +62,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Work out 23 × 4 with base 10.", svg=b10_rows(2, 3, 4),
-             work=fr(PW(23, 4)), a="80 and 12. 23 × 4 = 80 + 12 = 92.",
+             work=eqs("23 × 4 = [] + [] = []"), a="80 and 12. 23 × 4 = 80 + 12 = 92.",
              notes="Partners: A counts the tens (2, 4, 6, 8 tens = 80), B counts the ones (3, 6, 9, 12). Both say: '80 + 12 = 92.'"),
         dict(wide=True, prompt="Class 4 works out 34 × 6 on a number line. Complete.", svg=line_for(34, 6),
              work=fr(f"34 × 6 = {BOX}"), a="204 (60 + 60 + 60 + 24)",
@@ -71,27 +71,27 @@ L = dict(
              work=choices(["Yes", "No"]) + fr(f"34 × 7 = {BOX}"), a="No. 34 has 3 tens, so 3 jumps of 70. 70 + 70 + 70 + 28 = 238.",
              notes="ASK: 'How many tens in 34?' (3.) 'How many jumps of 10 × 7 did Tiny make?' (2.) Add the missing jump: 210 + 28 = 238."),
         dict(calc=False, prompt="Sam partitions 43 × 5: 40 × 5 = 200, 3 × 5 = 15, total 215. Use Sam's method for 27 × 6.",
-             work=fr(PW(27, 6)), a="27 × 6 = 120 + 42 = 162",
+             work=eqs("27 × 6 = [] + [] = []"), a="27 × 6 = 120 + 42 = 162",
              notes="SAY: 'Sam partitions 43 into 40 and 3, multiplies each part, then adds.' Do 27 × 6 together: 120 + 42 = 162."),
     ],
     youdo=[
-        dict(stars=1, prompt="Work out 32 × 3 with the part-whole model.", svg=split_mult(32, 3), work=fr(PW(32, 3)), a="90 + 6 = 96"),
+        dict(stars=1, prompt="Work out 32 × 3 with the part-whole model.", svg=split_mult(32, 3), work=eqs("32 × 3 = [] + [] = []"), a="90 + 6 = 96"),
         dict(stars=1, prompt="Work out 13 × 4 with base 10.", svg=b10_rows(1, 3, 4),
-             work=fr(PW(13, 4)), a="40 and 12. 13 × 4 = 40 + 12 = 52."),
-        dict(calc=False, stars=1, prompt="Partition 21. Multiply each part by 4. Add the parts.", work=fr(PW(21, 4)), a="21 × 4 = 80 + 4 = 84"),
+             work=eqs("13 × 4 = [] + [] = []"), a="40 and 12. 13 × 4 = 40 + 12 = 52."),
+        dict(calc=False, stars=1, prompt="Partition 21. Multiply each part by 4. Add the parts.", work=eqs("21 × 4 = [] + [] = []"), a="21 × 4 = 80 + 4 = 84"),
         dict(stars=2, wide=True, prompt="Work out 32 × 5 on the number line. Write the numbers.", svg=line_for(32, 5, write=True),
              work=fr(f"32 × 5 = {BOX}"), a="50, 100, 150, 160. 32 × 5 = 160."),
-        dict(stars=2, prompt="Work out 31 × 7 with the part-whole model.", svg=split_mult(31, 7), work=fr(PW(31, 7)), a="210 + 7 = 217"),
+        dict(stars=2, prompt="Work out 31 × 7 with the part-whole model.", svg=split_mult(31, 7), work=eqs("31 × 7 = [] + [] = []"), a="210 + 7 = 217"),
         dict(calc=False, stars=2, prompt="Partition 36. Multiply each part by 3. Add the parts.",
-             work=fr(PW(36, 3)), a="36 × 3 = 90 + 18 = 108"),
-        dict(stars=3, multistep=True, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=fr(PW(35, 6)) + fr(f"{BOX} seats"),
+             work=eqs("36 × 3 = [] + [] = []"), a="36 × 3 = 90 + 18 = 108"),
+        dict(stars=3, multistep=True, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=eqs("35 × 6 = [] + [] = []") + fr(f"{BOX} seats"),
              a="35 × 6 = 180 + 30 = 210 seats"),
-        dict(stars=3, prompt="Omar says 35 × 4 = 12 + 20 = 32. Is Omar correct?", work=choices(["Yes", "No"]) + fr(f"35 × 4 = {BOX} + {BOX} = {BOX}"),
+        dict(stars=3, prompt="Omar says 35 × 4 = 12 + 20 = 32. Is Omar correct?", work=choices(["Yes", "No"]) + eqs("35 × 4 = [] + [] = []"),
              a="No. 35 is 30 and 5. 30 × 4 = 120, 5 × 4 = 20. 35 × 4 = 140."),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 28 × 3. Partition 28 first.", work=fr(PW(28, 3)), a="60 + 24 = 84"),
-        dict(wide=True, multistep=True, prompt="A box has 46 pens. Find the pens in 3 boxes.", work=fr(PW(46, 3)) + fr(f"{BOX} pens"), a="46 × 3 = 120 + 18 = 138 pens"),
+        dict(wide=True, prompt="Work out 28 × 3. Partition 28 first.", work=eqs("28 × 3 = [] + [] = []"), a="60 + 24 = 84"),
+        dict(wide=True, multistep=True, prompt="A box has 46 pens. Find the pens in 3 boxes.", work=eqs("46 × 3 = [] + [] = []") + fr(f"{BOX} pens"), a="46 × 3 = 120 + 18 = 138 pens"),
     ],
 )
 

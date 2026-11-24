@@ -300,7 +300,7 @@ class Measure:
         tickets half a page so the other half can be practice"), or its own height if that is more."""
         def f(j):
             v = self.h(lv, t, j)
-            return max(v, self.cap / 2) if j == self.exit else v
+            return max(v, self.cap / 2) if j == self.exit and getattr(self, 'half_exit', True) else v
         return f
 
 
@@ -588,30 +588,34 @@ def build_pdf(L, pdf_path, extra_path=None):
         plans = [(0, r) for r in range(n3 + 1)] + [(m, r) for m in range(1, nwm + 1) for r in range(n3, len(order) + 1)]
     else:
         plans = [(m, r) for m in range(nwm + 1) for r in range(len(order) + 1)]
-    for wd, r in plans:
+    # multi-step work areas side by side first; if the sheet cannot keep its cap that way, the compact variant
+    # (problem on top, grid below) is tried with the same moves (teacher: page caps always win)
+    plans = [(False, wd, r) for wd, r in plans] + [(True, wd, r) for wd, r in plans]
+    for mc, wd, r in plans:
         wedo = list(range(nw - wd))
         keep = [i for i in range(n) if i not in order[:r]]
-        M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small), fc, cache)
+        M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small, mstep_compact=mc), fc, cache)
+        M.half_exit = L.get('grade') != 'PK4'            # PK4 (2 pages): the exit ticket keeps its own height
         level, t, pages, over0 = _plan(M, min(4, cap))
         alone = M.exit is not None and len(pages[-1]) < 2
         ok = not over0 and len(pages) <= cap and not alone
-        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, wd, r)
-        if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages)
+        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, mc, wd, r)
+        if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages, mc)
         if ok: break
-    _, keep, wedo, M, level, t, pages = best
+    _, keep, wedo, M, level, t, pages, mcomp = best
     ok = best[0][0] == 0
     rep = _print(M, level, t, pages, fc, pdf_path)
     # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
     moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
              [['exit', i] for i in range(nx) if i not in exits])
-    rep.update(cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
+    rep.update(mstepCompact=mcomp, cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
     dropped = []
     if moved:
         # Teacher rule: the Extra Practice sheet is at most EXTRA_CAP pages. If the moved problems need more, the
         # lowest-priority ones are left out: extra We Do first, then the latest ★★★ (then ★★, ★) You Do, always
         # keeping at least one You Do of each star level that moved.
         while True:
-            E = Measure(*_parts(L, extra=moved), fc)
+            E = Measure(*_parts(L, extra=moved, mstep_compact=mcomp), fc)
             elevel, et, epages, eover = _plan(E, EXTRA_CAP)
             if len(epages) <= EXTRA_CAP and not eover: break
             x = drop_extra(L, moved)

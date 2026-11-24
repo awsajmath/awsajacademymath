@@ -6,7 +6,7 @@ Sources: WRM Y4 Spring Block 1 Step 5 (teaching slides, worksheet Q1 to Q10, ans
 import math
 import svg
 from lessons import BOX, choices, coins_svg
-from defs._yb04 import finish, N, guide, warm_guide, gd, W, vis, fr, big, pv_digits, F, INK
+from defs._yb04 import eqs, finish, N, guide, warm_guide, gd, W, vis, fr, big, pv_digits, F, INK
 
 
 def hexagon(r=62):
@@ -42,7 +42,7 @@ L = dict(
         W(f'Complete.{big(f"1 m = {BOX} cm")}', "100 cm", "1 m = ___ cm", "Measurement", "last term"),
     ],
     prereq=[
-        dict(q=f'Complete.{big(f"100 = {BOX} tens")}', a="10", slide="100 = ___ tens"),
+        dict(q=eqs("100 = [] tens", fs=34, bw=64, bh=48, split=False), a="10", slide="100 = ___ tens"),
         dict(q=big(f"4 × 10 = {BOX}"), a="40", slide="4 × 10 = ___"),
         dict(q=f'Complete.{big(f"40 = {BOX} tens")}', a="4", slide="40 = ___ tens"),
     ],
@@ -89,7 +89,7 @@ L = dict(
         dict(stars=2, prompt="Find the missing number.", work=fr(f"{BOX} ÷ 10 = 52") + fr(f"{BOX} ÷ 10 = 9"), a="520 and 90"),
         dict(stars=3, multistep=True, prompt="Aisha has QR 3.40 in 0.10 coins. Find the coins.", svg=coins_svg([10], grade="Grade 3"),
              work=fr(f"QR 3.40 = {BOX} dirhams") + fr(f"{BOX} ÷ 10 = {BOX} coins"), a="340 dirhams. 340 ÷ 10 = 34 coins."),
-        dict(stars=3, multistep=True, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
+        dict(stars=3, prompt="Divide by 10. Then divide by 3.", work=fr(f"360 ÷ 10 = {BOX}") + fr(f"{BOX} ÷ 3 = {BOX}"), a="36. 36 ÷ 3 = 12."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f"480 ÷ 10 = {BOX}") + fr(f"840 ÷ 10 = {BOX}"), a="48 and 84"),

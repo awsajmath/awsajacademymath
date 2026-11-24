@@ -252,6 +252,7 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
+body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * var(--k)) !important; }
 .warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
@@ -467,7 +468,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     texts = text if isinstance(text, list) else [text]
     cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
-    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
+    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
@@ -583,13 +584,24 @@ def is_multistep(p):
     nums = re.findall(r'(?<![\w./])\d[\d,.]*(?![\w/])', stem)
     story = len(re.findall(r'[.?!](?:\s|$)', stem)) >= 2 and re.search(r'\b(how (?:many|much|far|long)|find|is that|who|what is the)\b', stem, re.I)
     if len(words) < 8 or not story: return False
-    return len(nums) >= 3 or (len(nums) >= 2 and bool(MSTEP_RE.search(stem)))
+    return len(nums) >= 3 and bool(MSTEP_RE.search(stem)) or len(nums) >= 4
+
+
+MSTEP_COMPACT = False      # set by build_html: True = the compact variant (problem on top, grid below) to keep page caps
 
 
 def with_workspace(cell, avail=66):
-    """The problem (stem and answer) on the left (about 40%), grid paper on the right (about 60%) to the cell edges."""
+    """The problem (stem and answer) on the left (about 40%), grid paper on the right (about 60%) to the cell edges.
+    Compact (when the side-by-side layout would push the sheet past its page cap): the problem on top, grid below it
+    filling the cell (the cell keeps its normal width)."""
     m = re.match(r'(<div\b[^>]*class=")([^"]*)("[^>]*>)(.*)</div>$', cell, re.S)
     if not m: return cell
+    if MSTEP_COMPACT:
+        sq = CALC_SQ.get(GRADE, 8)
+        inner = re.sub(r'<div class="gridpad"[^>]*></div>', '', m.group(4)).replace('<div class="gapfill"></div>', '')
+        cls = re.sub(r'\s+', ' ', ('hasgrid ' + m.group(2).replace('hasgrid', '').replace(' full', '')).strip())
+        pad = f'<div class="gridpad" style="--gc:8;--gr:4;--grs:3;--sqx:{sq}mm;--sq:{sq}mm"></div>'
+        return f'{m.group(1)}{cls}{m.group(3)}{inner}{pad}</div>'
     inner = _answers(m.group(4), GRADE, avail)[0]
     cls = re.sub(r'\s+', ' ', m.group(2).replace('hasgrid', '') + ' full mstep').strip()
     inner = inner.replace('<div class="gapfill"></div>', '')
@@ -645,15 +657,15 @@ def _tag(html, key):
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
-def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False):
+def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False, mstep_compact=False):
     """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
     extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
     with the same header, boxes and grid paper. An extra item may also be a pair (kind, index) with kind 'wedo',
     'youdo' or 'exit' (a We Do or exit problem that did not fit on the main sheet).
     wedo / exits: indexes of the We Do / exit problems kept on the main sheet (default all).
     exit_small: the exit ticket a little smaller (Tim, Q6: when it is taller than half a page)."""
-    global GRADE
-    GRADE = L.get('grade', '')
+    global GRADE, MSTEP_COMPACT
+    GRADE = L.get('grade', ''); MSTEP_COMPACT = mstep_compact
     s = STYLE
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
@@ -721,7 +733,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
             continue
         if is_multistep(w):
-            wc.append(with_workspace(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>', 70))
+            wc.append(with_workspace(f'<div data-q="warm-{i}" class="cell wcell{"" if MSTEP_COMPACT else " full"}"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>', 70))
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
@@ -990,7 +1002,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
-        if False and digits and wordyf and f < FD:                      # (retired: digits in a sentence stay the sentence's size)
+        if digits and wordyf and f < FD:                                # a number unit beside a lead sentence keeps its full size
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)
@@ -998,7 +1010,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             for x in parts_:
                 if x.startswith('<span class="u'): mode = 'wd' if 'wd' in x else 'u'
                 if mode == 'u' and x == '<span class="u">': out2.append(f'<span class="u" style="font-size:{FD:.2f}mm">'); continue
-                out2.append(dg(x) if mode == 'wd' and not x.startswith('<span class="u') else x)
+                out2.append(x)                                         # words and numbers in a sentence stay the sentence's size
             html = ''.join(out2)
         fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'

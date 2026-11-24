@@ -229,3 +229,6 @@ L["warm4"], L["warm"] = w4([
 L["warm_domains"] = ["Counting", "Compare groups", "Compare", "Number line"]
 L["student_intro"] = "In this lesson we will write 4 addition facts for 2 parts and a whole."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

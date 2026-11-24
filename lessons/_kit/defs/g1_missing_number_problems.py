@@ -6,7 +6,7 @@ import svg
 from lessons import yes_no, coins_svg, _gd
 from defs._yb02 import say, eq, calc, picks, W, guides, tf, sides, BLUE, GRN
 
-PW = lambda whole, part: svg.part_whole(whole, [part, None], r=38, gap=40)
+PW = lambda whole, part: svg.part_whole(whole, [part, None], r=32, gap=34)
 
 
 def frames(a, b, c):
@@ -54,7 +54,7 @@ L = dict(
              work=eq("34 − 7 = 30 − {B}"), a="3",
              notes="SAY: '34 is 4 more than 30. 30 has 4 fewer, so we take away 4 less: 7 − 4 = 3.' Check: 27 = 27."),
         dict(prompt="Kim finds the missing number. Use Kim's way.",
-             svg=say("Kim", "42 is 1 less than 43,|so the missing number|is 1 more than 5."),
+             svg=say("Kim", "42 is 1 less than 43,|so the missing number|is 1 more than 5.", fs=20),
              work=eq("43 + 5 = 42 + {B}"), a="6",
              notes="Read Kim's words together. ASK: 'Why 1 more?' (The other part is 1 less, so this part must be 1 more.) Check: 48 = 48."),
     ],
@@ -69,7 +69,7 @@ L = dict(
              work=eq("56 − 9 = 50 − {B}"), a="3"),
         dict(stars=2, prompt="Find the missing number.", work=eq("28 − 6 = 25 − {B}"), a="3"),
         dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right?",
-             svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20."),
+             svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
         dict(stars=3, work_grid=True, prompt="An apple and a pineapple cost the same as an orange and a banana. Find the cost of the banana.",
              work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} dirhams."), a="30 dirhams"),
@@ -81,7 +81,7 @@ L = dict(
 )
 for _k in ("ido", "wedo", "youdo"):
     for _p in L[_k]:
-        _p["wide"] = True
+        _p["wide"] = not ("part-whole" in _p["prompt"] or "Partition" in _p["prompt"])   # part-whole problems fit half a row
 
 L["student_intro"] = "In this lesson we will find a missing number. Both sides of = must be equal."
 

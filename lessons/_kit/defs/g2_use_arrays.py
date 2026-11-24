@@ -4,7 +4,9 @@ answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn f
 by rows and by columns (with a line through each row or column), loose counters, number cards and drawing boxes."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._g2_mult import groups, coins, label, draw_box, roomy, vis, frame, BLUE, RED, GRN, YEL, ORG, TEAL
+from defs._g2_mult import groups, label, draw_box, roomy, vis, frame, BLUE, RED, GRN, YEL, ORG, TEAL
+from lessons import coins_svg
+from defs._yb03 import W, eq, calc, picks, upgrade, pv3, shown
 from defs._w10_g2g3 import arr, scatter, card_row, WR
 
 
@@ -31,19 +33,9 @@ L = dict(
     ican="I can read an array in rows and in columns.",
     ccss="2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 2",
-    warm_domains=["Number", "Subtract", "Shapes", "Money"],
-    warm=[
-        dict(low=dict(q=f'<p class="big">1 more than 59 = {SBOX}</p>', a="60", slide="1 more than 59 = ___"),
-             high=dict(q=f'<p class="big">10 more than 295 = {SBOX}</p>', a="305", slide="10 more than 295 = ___")),
-        dict(low=dict(q=f'<p class="big">78 − 35 = {SBOX}</p>', a="43", slide="78 − 35 = ___"),
-             high=dict(q=f'<p class="big">91 − 46 = {SBOX}</p>', a="45", slide="91 − 46 = ___")),
-        dict(low=dict(q=f'A quadrilateral has {SBOX} sides.', a="4", slide="A quadrilateral has ___ sides."),
-             high=dict(q=f'A cuboid has {SBOX} edges.', a="12", slide="A cuboid has ___ edges.")),
-        dict(low=dict(q=f'How much?<div class="vis">{coins([10, 10, 1])}</div><p class="big">{SBOX}¢</p>', a="21¢", slide="2 dimes and a penny. How much?"),
-             high=dict(q=f'How much?<div class="vis">{coins([25, 25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="65¢", slide="2 quarters, a dime and a nickel. How much?")),
-    ],
+    warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
-        dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 lots of 2 = {SBOX}</p>', a="8", slide="4 lots of 2 = ___"),
+        dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 groups of 2 = {SBOX}</p>', a="8", slide="4 groups of 2 = ___"),
         dict(q=f'<p class="big">5 + 5 + 5 = {SBOX}</p>', a="15", slide="5 + 5 + 5 = ___"),
         dict(q=f'Is it a row or a column?<div class="vis">{arr(1, 5, r=11, gap=30, color=BLUE)}</div>{choices(["row", "column"])}', a="row (it goes across)", slide="Is it a row or a column?"),
     ],
@@ -111,9 +103,9 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one array = two multiplications with the same total (3 × 5 = 5 × 3). Rows and columns must be equal and filled.</div>
 <h4>Key model</h4><p>Counters in an array, read by rows, then by columns.</p>
 <h4>Avoid</h4><p>Rushing to the × fact before saying the repeated addition. Saying the two facts give different totals.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, shapes, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Equal groups: 4 lots of 2.</li><li>Repeated addition: 5 + 5 + 5.</li><li>Row or column?</li></ul>
-<div class="dnm"><b>Gate:</b> if “lots of” and repeated addition are not secure, stay here. Run the TA pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, place value, money, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Equal groups: 4 groups of 2.</li><li>Repeated addition: 5 + 5 + 5.</li><li>Row or column?</li></ul>
+<div class="dnm"><b>Gate:</b> if “groups of” and repeated addition are not secure, stay here. Run the TA pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔</li><li><b>column</b> = goes down ↕</li><li><b>array</b> = equal rows and equal columns</li></ul>
 <h4>Teacher words</h4><ul><li>“How many rows? How many in each row?”</li><li>“Now look at the columns: how many, how many in each?”</li><li>“Write it as an addition, then as a multiplication.”</li><li>“What do you notice about 3 × 5 and 5 × 3?”</li></ul>
 <h4>Routine</h4><p>Build it, point and count, say the two facts, write them. Gesture: sweep across for a row, down for a column.</p>""",
@@ -126,17 +118,20 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: read rows, read columns, write both facts, and one non-example. Leave the card match and Mo's 18 until reading one array both ways is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rows of 10: 4 × 10 = 40 and 10 × 4 = 40. Shows: one array as two facts.</li><li>12 counters, 5 equal rows? No: the rows would not be equal. Shows: reasoning about non-examples.</li></ul>
 <h4>Show call</h4><p>Show 2 rows of 7. “Say two multiplications for this array. How do you know they are equal?”</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “I can see ___ × ___ and ___ × ___.” “They are equal because the total is the same.”</p><h4>Support</h4><p>Counters, squared paper and a ruler for drawing straight rows.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, base ten and a box on the table.")
-L["learn_guide"] = _gd(point="One array, two multiplications, same total.",
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have base 10, play dirham coins (1, 5, 10, 25, 50 dh) and a clock on the table.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: row, column, array.", point="One array, two multiplications, same total: the counters do not change when we read them a different way.",
                        ell="Pre-teach 3 words only: row (sweep across), column (sweep down), array. Students copy the gesture as they say the word.",
                        student="“There are ___ rows of ___. There are ___ columns of ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the array with counters first. Keep it visible while writing both facts.")
 for p, g in zip(L["prereq"], [
-    _gd(point="“Lots of” means equal groups.", say="“4 lots of 2. Count in 2s.”",
-        ell="Frame: “4 lots of 2 is ___.” Point to each group as you say it.",
+    _gd(point="“Groups of” means equal groups.", say="“4 groups of 2. Count in 2s.”",
+        ell="Frame: “4 groups of 2 is ___.” Point to each group as you say it.",
         tier2="Count in 2s on fingers: 2, 4, 6, 8.",
         watch="Answering 6 (4 + 2). Response: “4 groups, 2 in each. Count them all.”",
         stuck="Gate: if equal groups are not secure, go back to making equal groups with counters."),
@@ -250,3 +245,45 @@ for p, g in zip(L["exit"], [
         watch="Saying yes with rows of 3, 3, 2, 2, 2. Response: “Are the rows equal?”",
         reveals="Reasons about non-examples."),
 ]): p["guide"] = g
+
+L["warm4"] = [
+    W(calc("14 − 6"), "8", "14 − 6 = ___", "Subtract", "fluency", calc=True),
+    W(f'Write the number.<div class="vis">{shown(pv3(2, 5, 3, r=15))}</div>' + eq("{B}"), "253", "Write the number: 2 hundreds, 5 tens, 3 ones. ___", "Place value", "last week"),
+    W(f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1, 1, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "28 dirhams",
+      "Count the money: 10 dh, 10 dh, 5 dh, 1 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last term"),
+    W(f'Write the time.<div class="vis">{svg.clock(11, 0)}</div>' + eq("{B} o’clock"), "11 o’clock", "Write the time. ___ o’clock", "Time", "last month"),
+]
+L["student_intro"] = "In this lesson we will read an array in rows and in columns. One array shows two multiplications."
+
+# Upgrade (24 Nov): a student-facing Introduce line on every note, a 'why' on the teaching point, tools set up with the numbers.
+upgrade(L, {
+    "prereq": [
+        ("In this problem we count 4 groups of 2.", "Equal groups are the start of an array: each row is one group.", [{"k": "equalgroups", "groups": 4, "each": 2, "total": "?", "answer": 8}]),
+        ("In this problem we add 5 three times.", "Adding the same number again is what a row-by-row count does.", [{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": [0, 5, 10, 15], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}]),
+        ("In this problem we decide: row or column?", "A row goes across, like a line of chairs; a column goes down.", [{"k": "array", "rows": 1, "cols": 5}]),
+    ],
+    "ido": [
+        ("In this problem we read the rows of an array.", "Each row is an equal group, so 3 rows of 5 is 5 + 5 + 5 and 3 × 5.", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}]),
+        ("In this problem we read the columns of the same array.", "The same counters read down give 5 groups of 3, so the total stays 15.", [{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [5, 3]}]),
+    ],
+    "wedo": [
+        ("In this problem we write two multiplications for one array.", "Reading across and down uses the same counters, so 3 × 4 = 4 × 3.", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        ("In this problem we try to make 4 equal rows with 14 counters.", "An array needs every row the same, so some numbers of rows do not work.", [{"k": "counters", "n": 14, "rows": 4}]),
+        ("In this problem we draw an array for 2 × 6.", "The first number is the rows; lining up the dots makes the columns.", [{"k": "array", "rows": 2, "cols": 6, "showTotal": True}]),
+        ("In this problem we find Tiny's mistake.", "If one row is short, it is not equal groups, so it is not 5 × 5.", [{"k": "array", "rows": 5, "cols": 5, "showTotal": True}]),
+    ],
+    "youdo": [
+        ("In this problem we read the rows of an array.", None, [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
+        ("In this problem we read the columns of an array.", None, [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
+        ("In this problem we write both additions and both multiplications.", None, [{"k": "array", "rows": 2, "cols": 4, "showTotal": True}]),
+        ("In this problem we draw an array for 5 × 3.", None, [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}]),
+        ("In this problem we draw an array for 3 × 10.", None, [{"k": "array", "rows": 3, "cols": 10, "showTotal": True}]),
+        ("In this problem we circle every card that matches the array.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
+        ("In this problem we find Tiny's mistake.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
+        ("In this problem we find arrays for 18 counters.", None, [{"k": "counters", "n": 18, "rows": 6}, {"k": "array", "rows": 3, "cols": 6}]),
+    ],
+    "exit": [
+        ("In this problem we write two multiplications for 4 rows of 10.", None, [{"k": "array", "rows": 4, "cols": 10, "showTotal": True}]),
+        ("In this problem we decide if 12 counters make 5 equal rows.", None, [{"k": "counters", "n": 12, "rows": 5}]),
+    ],
+})

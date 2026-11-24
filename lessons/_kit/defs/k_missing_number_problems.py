@@ -41,7 +41,7 @@ L = dict(
     warm_domains=["Counting", "Length", "Count in 10s", "Number line"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find 1 less than 6.{vis(tfn(6, cell=26))}{big("{B}")}', a="5", slide="Find 1 less than 6."),
+        dict(q=f'Find 1 less than 6.{vis(crow(6, r=12, gap=28))}{big("{B}")}', a="5", slide="Find 1 less than 6."),
         dict(q=f'Count them all.{vis(crow(4, 2, r=13, gap=30, split=True))}{big("{B}")}', a="6", slide="4 red and 2 yellow. How many altogether?"),
         dict(q=f'The parts are 3 and 4. Circle the whole.{choices([3, 7, 4])}', a="7", slide="The parts are 3 and 4. Circle the whole: 3, 7 or 4."),
     ],
@@ -245,3 +245,6 @@ for p, g in zip(L["exit"], [
         ell="Read the story aloud.", tier2="Read aloud; allow counters.", watch="Writing 16. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

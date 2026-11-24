@@ -108,7 +108,8 @@
    "title": "Compare objects",
    "path": "lessons/g1-compare-objects/",
    "sheet": "lessons/g1-compare-objects/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-compare-objects/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 12",
    "ccss": "1.NBT.B.3"
   },
@@ -265,7 +266,7 @@
    "path": "lessons/g1-missing-number-problems/",
    "sheet": "lessons/g1-missing-number-problems/sheet.pdf",
    "extra": "lessons/g1-missing-number-problems/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 21",
    "ccss": "1.OA.D.8"
   },
@@ -286,7 +287,7 @@
    "path": "lessons/g1-multiplication-sentences/",
    "sheet": "lessons/g1-multiplication-sentences/sheet.pdf",
    "extra": "lessons/g1-multiplication-sentences/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
    "ccss": "3.OA.A.1"
   },
@@ -358,7 +359,7 @@
    "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
@@ -585,7 +586,8 @@
    "title": "Multiples of 5 and 10",
    "path": "lessons/g2-multiples-of-5-and-10/",
    "sheet": "lessons/g2-multiples-of-5-and-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-multiples-of-5-and-10/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
@@ -769,6 +771,17 @@
    "ccss": "2.NBT.B.7"
   },
   {
+   "id": "G2_Subtract_fractions",
+   "grade": "G2",
+   "title": "Subtract fractions",
+   "path": "lessons/g2-subtract-fractions/",
+   "sheet": "lessons/g2-subtract-fractions/sheet.pdf",
+   "extra": "lessons/g2-subtract-fractions/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Summer Block 1 · Step 2",
+   "ccss": "4.NF.B.3"
+  },
+  {
    "id": "G2_Subtract_two_numbers_across_a_10",
    "grade": "G2",
    "title": "Subtract two numbers (across a 10)",
@@ -814,7 +827,8 @@
    "title": "Use arrays",
    "path": "lessons/g2-use-arrays/",
    "sheet": "lessons/g2-use-arrays/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g2-use-arrays/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 2",
    "ccss": "2.OA.C.4"
   },
@@ -912,6 +926,17 @@
    "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
   },
   {
+   "id": "G3_Divide_by_10",
+   "grade": "G3",
+   "title": "Divide by 10",
+   "path": "lessons/g3-divide-by-10/",
+   "sheet": "lessons/g3-divide-by-10/sheet.pdf",
+   "extra": "lessons/g3-divide-by-10/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 5",
+   "ccss": "4.NBT.A.1, 5.NBT.A.2"
+  },
+  {
    "id": "G3_Efficient_multiplication",
    "grade": "G3",
    "title": "Efficient multiplication",
@@ -989,7 +1014,7 @@
    "path": "lessons/g3-informal-written-methods-for-multiplication/",
    "sheet": "lessons/g3-informal-written-methods-for-multiplication/sheet.pdf",
    "extra": "lessons/g3-informal-written-methods-for-multiplication/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 8",
    "ccss": "3.OA.B.5, 4.NBT.B.5"
   },
@@ -1022,7 +1047,7 @@
    "path": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
    "sheet": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/sheet.pdf",
    "extra": "lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/extra.pdf",
-   "slides": 18,
+   "slides": 21,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 10",
    "ccss": "4.NBT.B.5"
   },
@@ -1440,8 +1465,8 @@
    "title": "Decimal sequences",
    "path": "lessons/g4-decimal-sequences/",
    "sheet": "lessons/g4-decimal-sequences/sheet.pdf",
-   "extra": "lessons/g4-decimal-sequences/extra.pdf",
-   "slides": 18,
+   "extra": null,
+   "slides": 16,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 9",
    "ccss": ""
   },
@@ -1584,7 +1609,7 @@
    "path": "lessons/g4-multi-step-addition-and-subtraction-problems/",
    "sheet": "lessons/g4-multi-step-addition-and-subtraction-problems/sheet.pdf",
    "extra": "lessons/g4-multi-step-addition-and-subtraction-problems/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 2 · Step 6",
    "ccss": "4.NBT.B.4, 4.OA.A.3"
   },
@@ -2140,7 +2165,8 @@
    "title": "1 more, 1 less",
    "path": "lessons/k-1-more-1-less/",
    "sheet": "lessons/k-1-more-1-less/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-1-more-1-less/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 8",
    "ccss": "K.CC.B.4"
   },
@@ -2428,7 +2454,7 @@
    "path": "lessons/k-subtraction-on-a-number-line/",
    "sheet": "lessons/k-subtraction-on-a-number-line/sheet.pdf",
    "extra": "lessons/k-subtraction-on-a-number-line/extra.pdf",
-   "slides": 23,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 16",
    "ccss": "K.OA.A.1"
   },
@@ -2480,7 +2506,7 @@
    "path": "lessons/k-write-number-sentences/",
    "sheet": "lessons/k-write-number-sentences/sheet.pdf",
    "extra": "lessons/k-write-number-sentences/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
   },

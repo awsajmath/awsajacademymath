@@ -3,8 +3,12 @@ Sources: WRM Y2 Autumn Block 1 Step 12 teaching slides, worksheet, answers and i
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: two groups side by side with a name or letter underneath,
 shown as base 10, ten frames or bags of 10 with loose ones, and empty boxes where students draw."""
 import svg
-from lessons import SBOX, lines, yes_no, choices, _gd
+from lessons import SBOX, lines, yes_no, choices
 from defs._w07_g1 import eq, eqs, b10, tfn, bag, row_lab, shape_row, _w
+from defs._yb18 import gd as _gd, upgrade, nc, big, wq, Wm, calc, nl100
+_row_lab, _tfn0 = row_lab, tfn
+row_lab = lambda *a, **k: nc(_row_lab(*a, **k))     # pictures to look at, not write-in cells (yb18)
+tfn = lambda *a, **k: nc(_tfn0(*a, **k))
 
 SYM = "Write &lt;, &gt; or =."
 STEM = "{S} is greater than {S}."
@@ -118,7 +122,7 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: count tens, compare tens, then ones, say the sentence. Leave the tens and ones words (★★★) until symbols are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>53 &gt; 47. Shows: compares the tens first.</li><li>Sara has more: 40 &gt; 36. Shows: compares the value, not how many pieces.</li></ul>
 <h4>Show call</h4><p>Show 58 and 6 tens. “Which is greater? How do you know?” (6 tens, because 6 tens is more than 5 tens.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>Rods and cubes on the tables. A card with &lt; and &gt; and an open mouth drawn on each.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point before they circle.")
@@ -192,3 +196,50 @@ for p, g in zip(L["exit"], [
     _gd(point="More pieces does not mean more: compare the tens.", reveals="Sara: 40 is greater than 36.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Choosing Ali (more pieces). Note it for the warm-up tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb18 (24 Nov): spaced 4-box warm-up (Qatar: no US coins), student line, intro / steps / tools ----------
+WARM4 = [
+    calc("8 + 6 =", "14", "Addition", "fluency"),
+    Wm(wq("Circle the <b>hexagon</b>.", shape_row(["triangle", "square", "hexagon", "circle"], s=46, gap=22)), "the hexagon (3rd shape)", "Circle the hexagon.", "Shape", "last term"),
+    Wm(big("7 + {B} = 15"), "8", "7 + ___ = 15", "Missing number", "last month"),
+    Wm(wq("What number is the arrow on?", nl100(60), "{B}"), "60", "What number is the arrow on?", "Number line", "last week"),
+]
+BU = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we count tens and ones.", steps=["Count the tens: 10, 20, 30.", "Count on the ones: 31, 32, 33, 34.", "Write 34."], tools=[BU(34)]),
+        dict(intro="In this problem we count counters on ten frames.", steps=["Count the full frames: 10, 20.", "Count on: 21 ... 28.", "Write 28."], tools=[{"k": "tenframe", "count": 28, "frames": 3}]),
+        dict(intro="In this problem we find the tens in 50.", steps=["Count in tens to 50: 10, 20, 30, 40, 50.", "That is 5 tens.", "Write 5."], tools=[BU(50)]),
+    ],
+    "ido": [
+        dict(intro="In this problem Mo and Tiny have bags of 10 marbles.", steps=["Count Mo's tens and ones: 23.", "Count Tiny's: 19.", "Compare the tens: 2 tens is more than 1 ten.", "Circle Mo."],
+             tools=[BU(23), BU(19), CMP(23, 19)], point="Tens are worth more than ones, so we compare the tens first: 2 tens is more than 1 ten and 9 ones."),
+        dict(intro="In this problem we compare 17 and 21.", steps=["A has 1 ten. B has 2 tens.", "1 ten is less.", "Say: “17 is less than 21.”", "Write &lt;."], tools=[BU(17), BU(21), CMP(17, 21)]),
+        dict(intro="In this problem two pictures look different.", steps=["Count A: 32.", "Count B: 32.", "Same number: write =."], tools=[BU(32), {"k": "tenframe", "count": 32, "frames": 4}]),
+    ],
+    "wedo": [
+        dict(intro="In this problem Rosie and Mo collect shells.", steps=["Count the tens: 4 and 3.", "3 tens is fewer.", "Mo has fewer: 38 is less than 40."], tools=[BU(40), BU(38), CMP(38, 40)]),
+        dict(intro="In this problem the digits are the same, in different places.", steps=["A: 4 tens 5 ones. B: 5 tens 4 ones.", "Compare the tens: 4 is less than 5.", "Write &lt;."], tools=[BU(45), BU(54), CMP(45, 54)]),
+        dict(intro="In this problem we check Ron's idea.", steps=["Dora: 4 tens 2 ones, 42.", "Ron: 3 tens 9 ones, 39.", "Compare the tens first: Dora has more.", "Circle False."], tools=[BU(42), BU(39)]),
+        dict(intro="In this problem we draw base 10 for 16 and 12.", steps=["Draw 16: 1 ten, 6 ones.", "Draw 12: 1 ten, 2 ones.", "Same tens. 6 ones is more."], tools=[BU(16), BU(12)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we compare 10 and 7.", tools=[BU(10), BU(7), CMP(10, 7)]),
+        dict(intro="In this problem we compare 26 and 31.", tools=[BU(26), BU(31), CMP(26, 31)]),
+        dict(intro="In this problem we compare 15 and 15.", tools=[BU(15), CMP(15, 15)]),
+        dict(intro="In this problem we write how many, then compare.", tools=[BU(41), BU(37), CMP(41, 37)]),
+        dict(intro="In this problem Ron and Jo have bags of 10 cookies.", tools=[BU(24), BU(18)]),
+        dict(intro="In this problem we draw base 10 for 11 and 21.", tools=[BU(11), BU(21)]),
+        dict(intro="In this problem we check Mo's idea.", tools=[BU(29), BU(30), CMP(29, 30)]),
+        dict(intro="In this problem we compare tens and ones words.", tools=[BU(25), BU(52), BU(40)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we compare 53 and 47.", steps=["Compare the tens: 5 and 4.", "5 tens is greater.", "Write &gt;."]),
+        dict(intro="In this problem Ali and Sara have stickers.", steps=["Ali: 36. Sara: 40.", "Compare the tens: 4 tens is more.", "Circle Sara."]),
+    ],
+}, WARM4, "In this lesson we will compare two groups. We count the tens first, then the ones. We say greater than, less than or equal to.",
+   "Count on from 8 with fingers; trace each shape and count the sides; count on from 7 to 15; count in 10s along the line.",
+   learn=dict(intro="In this part we learn 3 words: greater than, less than, equal to.",
+              point="Tens are worth more than ones, so compare the tens first. Only when the tens are the same do we compare the ones."))

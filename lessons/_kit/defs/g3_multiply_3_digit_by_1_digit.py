@@ -5,7 +5,7 @@ each group as place value counters, and the column method printed on squares bes
 Bare column calculations are option A cells (grid paper, the answer written on the grid)."""
 import svg
 from lessons import BOX, choices
-from defs._yb04 import finish, N, guide, warm_guide, gd, W, vis, fr, big, eq, pv_rows, colwork, WR, INK
+from defs._yb04 import eqs, finish, N, guide, warm_guide, gd, W, vis, fr, big, eq, pv_rows, colwork, WR, INK
 
 RECT = svg._svg(200, 124, f'<rect x="6" y="6" width="188" height="112" fill="#dff2d8" stroke="{INK}" stroke-width="3"/>')
 
@@ -30,9 +30,9 @@ L = dict(
           "Shapes", "last term"),
     ],
     prereq=[
-        dict(q=big("34 × 3 ="), a="102", slide="34 × 3 = ___", calc=True),
+        dict(q=eqs("34 × 3 = []", fs=34, bw=70, bh=50, split=False), a="102", slide="34 × 3 = ___"),
         dict(q=vis(eq(["7", "×", "6", "=", None], fs=34, bw=70, bh=50)), a="42", slide="7 × 6 = ___"),
-        dict(q=big(f"10 tens = {BOX} hundred"), a="1", slide="10 tens = ___ hundred"),
+        dict(q=eqs("10 tens = [] hundred", fs=30, bw=60, bh=46), a="1", slide="10 tens = ___ hundred"),
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten, or 10 tens for 1 hundred"), ("column method", "line up ones under ones; start with the ones"),

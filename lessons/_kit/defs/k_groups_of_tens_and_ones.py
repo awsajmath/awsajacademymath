@@ -18,7 +18,7 @@ W4, WARM = w4([
     wpics("ball", 6, "balls"),
     wshape("circle", ("square", "tri", "circle"), "the circle (on the right)"),
     wcmp("bigger", [18, 13], 18),
-    dict(q=f'Find the whole.{big("3 + 2 = {B}")}', a="5", slide="3 + 2 = ___", strand="Part-whole", when="last week", calc=True),
+    dict(q=f'Find the whole.{big("3 + 2 = {B}")}', a="5", slide="3 + 2 = ___", strand="Part-whole", when="last week"),
 ])
 
 L = dict(
@@ -33,7 +33,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count the counters.{vis(tfn(14, cell=22))}{big("{B}")}', a="14", slide="Count the counters."),
-        dict(q=f'Count forwards.{big("37, 38, 39, {B}")}', a="40", slide="Count forwards: 37, 38, 39, ___"),
+        dict(q=f'What comes after 39?{big("{B}")}', a="40", slide="What comes after 39?"),
         dict(q=f'Count in 10s.{vis(rods(5, s=14, gap=6))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
     ],
     intro=dict(
@@ -231,3 +231,6 @@ for p, g in zip(L["exit"], [
         ell="Read aloud: “Draw 32.”", tier2="Read aloud; allow real rods and cubes.", watch="Drawing 32 squares. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

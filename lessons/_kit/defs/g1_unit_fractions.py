@@ -5,7 +5,7 @@ TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redr
 uncluttered for SPED / ELL Grade 1 students. Year build yb18 (24 Nov)."""
 import svg
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, wq, Wm, calc, nc, W, towers, labeled,
-                        rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, nl100, INK, SHADE, F)
+                        rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, unit_slots, nl100, INK, SHADE, F)
 from defs._cc_b1 import obj
 from lessons import yes_no
 
@@ -74,12 +74,12 @@ L = dict(
         dict(prompt="What is the same? What is different?", svg=labeled([rect_parts([1, 1], (0,), w=90, h=150, vertical=False),
                                                                      rect_parts([1, 1, 1], (0,), w=90, h=150, vertical=False),
                                                                      rect_parts([1, 1, 1, 1], (0,), w=90, h=150, vertical=False)]),
-             work=fr("A: 1/{S} · B: 1/{S} · C: 1/{S}"), a="1/2, 1/3, 1/4. All have 1 on top. More parts, so each part is smaller.",
+             work=vis(unit_slots()), a="1/2, 1/3, 1/4. All have 1 on top. More parts, so each part is smaller.",
              notes="All 3 have 1 part shaded: the top number is 1. The bottom numbers are 2, 3, 4. More equal parts means each part is smaller."),
     ],
     wedo=[
         dict(prompt="What fraction is circled?", svg=ring_row("ball", 3, ring=(0,)),
-             work=frs("{S} parts", "1/{S} is circled"), a="3 equal parts. 1/3 is circled.",
+             work=frs("{S} parts", "1/{S}"), a="3 equal parts. 1/3 is circled.",
              notes="3 balls: 3 equal parts. 1 is circled. 1/3 is circled."),
         dict(prompt="2/4 is shaded. Is it a unit fraction?", svg=circle_parts([90, 90, 90, 90], shaded=(0, 1)),
              work=yes_no(), a="No. 2 parts are shaded. A unit fraction has 1 on top.",
@@ -88,28 +88,28 @@ L = dict(
              work=yes_no(), a="Yes. 1 part of 4 equal parts. 1 is on top.",
              notes="4 equal parts, 1 shaded. 1 on top: a unit fraction."),
         dict(prompt="Split the square into 2 equal parts. Shade 1 part. Write the fraction.", svg=blank("square", s=100),
-             work=fr("1/{S} is shaded"), a="1/2 (one line through the middle, 1 part shaded)",
+             work=fr("1/{S}"), a="1/2 (one line through the middle, 1 part shaded)",
              notes="Draw 1 line through the middle: 2 equal parts. Shade 1. Write 1/2."),
     ],
     youdo=[
         dict(stars=1, prompt="What fraction is shaded? How many parts? How many shaded?", svg=kite2(), work=frs(*FRAC3), a="2 equal parts. 1 part shaded. 1/2 is shaded."),
-        dict(stars=1, prompt="What fraction is circled?", svg=ring_row("apple", 4, ring=(0,), s=46, gap=16), work=frs("{S} parts", "1/{S} is circled"),
+        dict(stars=1, prompt="What fraction is circled?", svg=ring_row("apple", 4, ring=(0,), s=46, gap=16), work=frs("{S} parts", "1/{S}"),
              a="4 equal parts. 1/4 is circled."),
-        dict(stars=1, prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0,), w=260, h=80), work=fr("1/{S} is shaded"), a="1/5 (5 equal parts, 1 shaded)"),
+        dict(stars=1, prompt="What fraction is shaded?", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0,), w=260, h=80), work=fr("1/{S}"), a="1/5 (5 equal parts, 1 shaded)"),
         dict(stars=2, prompt="Circle the shapes with 1 equal part shaded.", svg=labeled([rect_parts([1, 1], (0,), w=120, h=80), tri_unequal((0,), s=110),
                                                                                         circle_parts([90, 90, 90, 90], (0,), r=48)]),
              a="A and C. B has 1 part shaded, but the parts are not equal."),
         dict(stars=2, prompt="Circle the unit fractions.", svg=frac_cards([(1, 2), (2, 3), (3, 4), (1, 4), (1, 3)]), a="1/2, 1/4 and 1/3"),
         dict(stars=2, prompt="1 group is circled. What fraction is circled?", svg=plates([2, 2, 2], kind="ball", per=1, s=36),
-             work=frs("{S} groups", "1/{S} is circled"), a="3 equal groups. 1/3 is circled (the first group)."),
+             work=frs("{S} groups", "1/{S}"), a="3 equal groups. 1/3 is circled (the first group)."),
         dict(stars=3, prompt="Split the square into 4 equal parts. Shade 1 part. Write the fraction.", svg=blank("square", s=110),
-             work=fr("1/{S} is shaded"), a="1/4 (4 equal parts, 1 shaded)"),
+             work=fr("1/{S}"), a="1/4 (4 equal parts, 1 shaded)"),
         dict(stars=3, prompt="Tiny says: “2/3 is a unit fraction.” Is Tiny right?", svg=rect_parts([1, 1, 1], shaded=(0, 1), w=240, h=80),
              work=yes_no(), a="No. 2 parts are shaded. A unit fraction has 1 on top."),
     ],
     exit=[
         dict(wide=True, prompt="3 equal parts. 1 part is shaded. Write the fraction.", svg=circle_parts([120, 120, 120], shaded=(0,), r=55),
-             work=fr("1/{S} is shaded"), a="1/3 (3 equal parts, 1 shaded)"),
+             work=fr("1/{S}"), a="1/3 (3 equal parts, 1 shaded)"),
         dict(wide=True, prompt="Circle the unit fractions.", svg=frac_cards([(1, 2), (2, 3), (1, 4), (3, 4)]), a="1/2 and 1/4"),
     ],
 )

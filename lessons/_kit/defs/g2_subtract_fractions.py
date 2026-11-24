@@ -1,0 +1,209 @@
+"""G2 · Subtract fractions (support block).
+Sources: WRM Y3 Summer Block 1 Step 2 teaching slides, worksheet, answers, TA pre-teach and TA worksheet, true or
+false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_g3_fractions.py): bars with parts
+crossed out (take away), two bars compared (difference), part-whole models, and stacked-fraction number sentences with
+write-in boxes. Fractions are always stacked. Within one whole, same denominator."""
+import svg
+from lessons import _gd, coins_svg
+from defs._g3_fractions import cbar as _cbar, pwf, eqm, col, says, diffbar as _diffbar
+
+
+def cbar(d, parts=(), **k):
+    k.setdefault('w', 260); k.setdefault('h', 46)
+    return shown(_cbar(d, parts, **k))
+
+
+def diffbar(d, a, b, **k):
+    k.setdefault('w', 260); k.setdefault('h', 40); k.setdefault('gap', 34)
+    return shown(_diffbar(d, a, b, **k))
+
+from defs._yb03 import eq, calc, W, pv3, shown, picks
+
+E = lambda *items, fs=30: eqm(list(items), fs=fs)
+pic = lambda *s: col(*s, gap=14)
+MINUS = "−"
+
+L = dict(
+    id="G2_Subtract_fractions", warm_h=30, check_h=48,
+    tools=["fractionbar", "numberline", "partwhole", "barmodel"],
+    grade="Grade 2",
+    title="Subtract fractions",
+    ican="I can subtract fractions with the same denominator.",
+    ccss="4.NF.B.3",
+    wrm="WRM Year 3 · Summer Block 1 · Step 2",
+    warm_domains=["Multiply", "Place value", "Money", "Time"],
+    prereq=[
+        dict(q=f'Complete.{E((3, 7), "+", (2, 7), "=", (None, 7), fs=28)}', a="5/7", slide="3/7 + 2/7 = ___"),
+        dict(q="Find the difference between 9 and 3." + eq("{B}"), a="6", slide="What is the difference between 9 and 3? ___"),
+        dict(q=f'Find the fraction shaded.{cbar(6, [4], w=230, h=40)}{E((None, None), fs=28)}', a="4/6", slide="4 of 6 equal parts are shaded. What fraction is shaded?"),
+    ],
+    intro=dict(
+        vocab=[("numerator", "how many parts: subtract these"), ("denominator", "how many equal parts in 1 whole: it stays the same"), ("difference", "how much more one is than the other")],
+        svg=pic(cbar(7, [5], cross=3), E((5, 7), MINUS, (3, 7), "=", (2, 7))),
+        rule="Same denominator: subtract the numerators. The denominator stays the same.",
+        stem="___ sevenths subtract ___ sevenths is ___ sevenths.",
+    ),
+    ido=[
+        dict(prompt="Take away. Use the bar.", svg=pic(cbar(7, [5], cross=3), E((5, 7), MINUS, (3, 7), "=", (None, 7))), work="", a="2/7",
+             notes="DO: Shade 5 sevenths. Cross out 3. SAY: '5 sevenths subtract 3 sevenths is 2 sevenths.' ASK: 'Did the parts change size?' (No. They are still sevenths.)"),
+        dict(prompt="Amir did 9/10 of his homework. Mo did 3/10. Find how much more Amir did.",
+             svg=pic(diffbar(10, 9, 3), E((9, 10), MINUS, (3, 10), "=", (None, 10))), work="", a="6/10",
+             notes="SAY: 'Compare the two bars. Amir has 9 tenths, Mo has 3 tenths. The difference is the gap: 6 tenths.' ASK: 'Is it the same as taking away?' (Yes: 9/10 − 3/10 = 6/10.)"),
+    ],
+    wedo=[
+        dict(prompt="Take away. Use the bar.", svg=pic(cbar(9, [8], cross=5), E((8, 9), MINUS, (5, 9), "=", (None, None))), work="", a="3/9",
+             notes="Partners: A crosses out 5 parts, B says the stem: '8 ninths subtract 5 ninths is 3 ninths.'"),
+        dict(prompt="Kim read 5/6 of a book. Tom read 2/6. Find how much more Kim read.",
+             svg=pic(diffbar(6, 5, 2), E((5, 6), MINUS, (2, 6), "=", (None, None))), work="", a="3/6",
+             notes="ASK: 'How many more sixths does the top bar have?' Count the gap together: 3 sixths."),
+        dict(prompt="Complete the part-whole model.", svg=pic(pwf((7, 11), [(2, 11), None]), E((7, 11), MINUS, (2, 11), "=", (None, None))), work="", a="5/11",
+             notes="ASK: 'The whole is 7 elevenths. One part is 2 elevenths. What is the other part?' SAY: 'A part-whole model shows a subtraction.'"),
+        dict(prompt="Find the missing numerator.", svg=E((None, 10), MINUS, (4, 10), "=", (5, 10)), work="", a="9",
+             notes="THINK ALOUD: 'Something subtract 4 tenths is 5 tenths. I add back: 5 + 4 = 9. So 9 tenths.' Check with a bar."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Take away. Use the bar.", svg=pic(cbar(5, [3], cross=1), E((3, 5), MINUS, (1, 5), "=", (None, 5))), work="", a="2/5"),
+        dict(stars=1, prompt="Take away. Use the bar.", svg=pic(cbar(8, [6], cross=1), E((6, 8), MINUS, (1, 8), "=", (None, None))), work="", a="5/8"),
+        dict(stars=1, prompt="Find the difference. Use the bars.", svg=pic(diffbar(7, 6, 2), E((6, 7), MINUS, (2, 7), "=", (None, None))), work="", a="4/7"),
+        dict(stars=2, prompt="Complete the part-whole model.", svg=pwf((4, 5), [(3, 5), None]), work="", a="1/5"),
+        dict(stars=2, prompt="Complete.", svg=E((8, 11), MINUS, (3, 11), "=", (None, None)), work="", a="5/11"),
+        dict(stars=2, prompt="Jack has 7/8 of a bar. Jack eats 4/8. Find the fraction left.",
+             svg=pic(cbar(8, [7]), E((7, 8), MINUS, (4, 8), "=", (None, None))), work="", a="3/8"),
+        dict(stars=3, prompt="Find the missing numerator.", svg=E((8, 9), MINUS, (None, 9), "=", (3, 9), "+", (2, 9), fs=30), work="", a="3"),
+        dict(stars=3, prompt="Take away from 1 whole.", svg=pic(cbar(8, [8], cross=3), E("1", MINUS, (3, 8), "=", (None, None))), work="", a="5/8"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete.", svg=pic(cbar(8, [6], w=340), E((6, 8), MINUS, (2, 8), "=", (None, None))), work="", a="4/8"),
+        dict(wide=True, prompt="True or false? Circle one.", svg=E("1", MINUS, (1, 5), "=", (4, 5)), work=picks("True", "False"), a="True (5/5 − 1/5 = 4/5)"),
+    ],
+)
+
+L["warm4"] = [
+    W(calc("6 × 5"), "30", "6 × 5 = ___", "Multiply", "fluency", calc=True),
+    W(f'Write the number.<div class="vis">{shown(pv3(3, 2, 0, r=15))}</div>' + eq("{B}"), "320", "Write the number: 3 hundreds, 2 tens, 0 ones. ___", "Place value", "last month"),
+    W(f'Count the money.<div class="vis">{coins_svg([25, 25, 25], grade="Grade 2")}</div>' + eq("{B} dirhams"), "75 dirhams",
+      "Count the money: 25 dh, 25 dh, 25 dh. ___ dirhams", "Money", "last term"),
+    W("Complete." + eq("1 hour = {B} minutes"), "60", "1 hour = ___ minutes", "Time", "last week"),
+]
+L["student_intro"] = "In this lesson we will subtract fractions with the same denominator."
+
+# ---------- Guide D (Y3 Sum B1 Step 2), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 1 · Step 2 · Subtract fractions"
+L["guide_url"] = "https://drive.google.com/file/d/1TBFQ3Op6mpn4tUy1joJosFJv8eYAhS0m/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>When the denominators are the same, subtract the numerators and keep the denominator, because the parts stay the same size: “___ sevenths subtract ___ sevenths is ___ sevenths.”</p>
+<div class="dnm"><b>Do not miss:</b> never subtract the denominators. Take away and difference give the same answer.</div>
+<h4>Key model</h4><p>A bar cut into equal parts: cross out to take away; two bars to find the difference.</p>
+<h4>Avoid</h4><p>Different denominators. Fractions bigger than 1.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, place value, money, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Add fractions with the same denominator.</li><li>Difference between 9 and 3.</li><li>Name a shaded fraction.</li></ul>
+<div class="dnm"><b>Gate:</b> students must name a fraction from a bar (numerator and denominator). If not, run the TA pre-teach first: shade and name parts of a bar.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts: subtract these</li><li><b>denominator</b> = how many equal parts in 1 whole: it stays the same</li><li><b>difference</b> = how much more one is than the other</li></ul>
+<h4>Teacher words</h4><ul><li>“Did the parts change size?”</li><li>“Which number changes? Which stays the same?”</li><li>“Is taking away the same as finding the difference?”</li></ul>
+<h4>Routine</h4><p>Shade, cross out, count what is left, say the stem, write it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Take away: shade, then cross out on one bar.</li><li>Difference: compare two bars, count the gap.</li><li>Link both to the number sentence.</li></ol>
+<h4>Watch for</h4><ul><li><b>Subtracting the denominators (2/0):</b> “Did the parts change size?”</li><li><b>Counting crossed-out parts as the answer:</b> “What is left?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A crosses out, partner B says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Part-whole: adding instead:</b> “The whole is the biggest. Is the part bigger?”</li><li><b>Missing numerator:</b> “Add back what was taken.”</li></ul>
+<h4>If stuck</h4><p>Use a paper strip folded into the parts.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: take away with a bar, the difference, and Jack's bar. Leave the missing numerator and 1 whole until the bar is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 eighths − 2 eighths = 4 eighths. Shows: subtracts the numerators only.</li><li>1 − 1 fifth = 4 fifths: True. Shows: 1 whole is 5 fifths.</li></ul>
+<h4>Show call</h4><p>Show 5 sixths − 5 sixths. “What is left? How do you know?” (0.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ sevenths subtract ___ sevenths is ___ sevenths.” “The denominator stays the same because the parts are the same size.”</p><h4>Support</h4><p>Fraction bars and paper strips on the tables.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have a multiplication chart, base 10, play dirham coins and a clock on the table.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: numerator, denominator, difference.",
+    point="The parts stay the same size when we take some away, so the denominator stays the same and only the numerator changes.",
+    ell="Pre-teach 3 words only. Point to the top number: “numerator”. Bottom: “denominator”. Students point and say.",
+    student="“5 sevenths subtract 3 sevenths is 2 sevenths.” Rehearse: choral, partner, on your own.",
+    tier2="Model first: fold a paper strip into 7 parts, shade 5, cross out 3.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we add 3 sevenths and 2 sevenths.", steps=["Add the numerators: 3 + 2 = 5.", "Keep the denominator: 7.", "Write 5 sevenths."],
+        tools=[{"k": "fractionbar", "den": 7, "shaded": 5}], point="Same denominator: add the numerators.", say="“3 sevenths and 2 sevenths?”",
+        ell="Frame: “3 sevenths and 2 sevenths is ___ sevenths.”", tier2="Shade a 7-part bar.",
+        watch="Writing 5 over 14. Response: “Did the parts change size?”", stuck="Gate: if naming fractions is not secure, run the TA pre-teach."),
+    _gd(intro="In this problem we find the difference between 9 and 3.", steps=["Count on from 3 to 9.", "4, 5, 6, 7, 8, 9: 6 steps.", "Write 6."],
+        tools=[{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[3, 9, "?"]]}], point="Difference: how much more 9 is than 3.",
+        say="“How much more is 9 than 3?”", ell="Frame: “The difference is ___.”", tier2="Two towers of cubes.",
+        watch="Writing 12. Response: “Difference is how much more, not the total.”"),
+    _gd(intro="In this problem we name the shaded fraction.", steps=["Count all the parts: 6.", "Count the shaded parts: 4.", "Write 4 over 6."],
+        tools=[{"k": "fractionbar", "den": 6, "shaded": 4}], point="Numerator: shaded parts. Denominator: all equal parts.", say="“How many parts? How many shaded?”",
+        ell="Frame: “___ out of 6 equal parts are shaded.”", tier2="Touch and count each part.",
+        watch="Writing 6 over 4. Response: “The bottom number is all the parts.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we take away 3 sevenths from 5 sevenths.",
+        steps=["Shade 5 sevenths.", "Cross out 3 sevenths.", "Count what is left: 2 sevenths.", "Write 2 over 7."],
+        tools=[{"k": "fractionbar", "den": 7, "shaded": 5}],
+        point="The parts stay sevenths, so only the count of parts changes: 5 − 3 = 2.", say="“Did the parts change size?”",
+        student="“5 sevenths subtract 3 sevenths is 2 sevenths.”",
+        ell="Point to the numerator and the denominator as you say them.", tier2="Fold a paper strip into 7 and cross out parts.",
+        watch="Writing 2 over 0. Response: “The parts are still sevenths. Keep the 7.”"),
+    _gd(intro="In this problem we find how much more Amir did than Mo.",
+        steps=["Amir: 9 tenths. Mo: 3 tenths.", "Look at the gap between the bars.", "Count the gap: 6 tenths.", "Write 6 over 10."],
+        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Amir", "value": 9}, {"label": "Mo", "value": 3}], "diff": "?", "unit": "tenths", "answer": 6}],
+        point="The difference is the gap between the two amounts; it is the same as 9 tenths take away 3 tenths.", say="“How many more tenths?”",
+        student="“Amir did 6 tenths more.”",
+        ell="Pre-teach “more than”. Frame: “Amir did ___ tenths more.”", tier2="Two strips side by side; count the gap.",
+        watch="Adding (12 tenths). Response: “How much MORE? Look at the gap.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we take away 5 ninths from 8 ninths.", steps=["Shade 8 ninths.", "Cross out 5.", "3 ninths are left.", "Write 3 over 9."],
+        tools=[{"k": "fractionbar", "den": 9, "shaded": 8}], point="Subtract the numerators; ninths stay ninths.", say="“Which number changes?”",
+        student="“8 ninths subtract 5 ninths is 3 ninths.”", ell="Partners say the stem.", tier2="Fold a strip into 9.",
+        watch="Writing 3 over 0. Response: “Did the parts change size?”"),
+    _gd(intro="In this problem we find how much more Kim read than Tom.", steps=["Kim: 5 sixths. Tom: 2 sixths.", "Count the gap: 3 sixths.", "Write 3 over 6."],
+        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Kim", "value": 5}, {"label": "Tom", "value": 2}], "diff": "?", "unit": "sixths", "answer": 3}],
+        point="Difference: compare two bars.", say="“How many more sixths?”", student="“Kim read 3 sixths more.”",
+        ell="Frame: “Kim read ___ sixths more.”", tier2="Two strips side by side.", watch="Writing 7 sixths. Response: “How much MORE?”"),
+    _gd(intro="In this problem we find the missing part.", steps=["The whole is 7 elevenths.", "One part is 2 elevenths.", "7 − 2 = 5.", "Write 5 over 11."],
+        tools=[{"k": "partwhole", "whole": "7/11", "parts": ["2/11", "?"]}], point="A part-whole model shows a subtraction: whole − part = part.", say="“What is the other part?”",
+        student="“7 elevenths subtract 2 elevenths is 5 elevenths.”", ell="Point to “whole” and “part”.", tier2="Shade 7 of 11 parts, cover 2.",
+        watch="Writing 9 elevenths (adding). Response: “Can a part be bigger than the whole?”"),
+    _gd(intro="In this problem we find the missing numerator.", steps=["? − 4 tenths = 5 tenths.", "Add back: 5 + 4 = 9.", "Write 9."],
+        tools=[{"k": "fractionbar", "den": 10, "shaded": 9}], point="Addition undoes subtraction: 5 tenths + 4 tenths = 9 tenths.", say="“What did we start with?”",
+        student="“9 tenths subtract 4 tenths is 5 tenths.”", ell="Frame: “___ tenths subtract 4 tenths is 5 tenths.”", tier2="Shade 5, then add 4 more.",
+        watch="Writing 1. Response: “Check: 1 tenth subtract 4 tenths?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we take away 1 fifth from 3 fifths.", steps=["Shade 3 fifths.", "Cross out 1.", "Count what is left: 2.", "Write 2 over 5."],
+        tools=[{"k": "fractionbar", "den": 5, "shaded": 3}], point="Subtract the numerators.", tell="“Count the parts that are left, not the crossed-out ones.”",
+        ell="Frame: “3 fifths subtract 1 fifth is ___ fifths.”", tier2="Fold a strip.", watch="Writing 1 fifth. Response: “What is left?”"),
+    _gd(intro="In this problem we take away 1 eighth from 6 eighths.", steps=["Cross out 1.", "5 eighths are left.", "Write 5 over 8."],
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 6}], point="The denominator stays 8.", tell="“Write the denominator too.”",
+        ell="Frame: “6 eighths subtract 1 eighth is ___ eighths.”", tier2="Fold a strip.", watch="Writing 5 over 0. Response: “Keep the 8.”"),
+    _gd(intro="In this problem we find the difference between 6 sevenths and 2 sevenths.", steps=["Count the gap between the bars.", "4 sevenths.", "Write 4 over 7."],
+        tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": 6}, {"label": "B", "value": 2}], "diff": "?", "unit": "sevenths", "answer": 4}],
+        point="Difference: compare.", tell="“Look at the gap between the bars.”",
+        ell="Frame: “The difference is ___ sevenths.”", tier2="Two strips side by side.", watch="Writing 8 sevenths. Response: “How much more?”"),
+    _gd(intro="In this problem we find the missing part.", steps=["Whole: 4 fifths.", "Part: 3 fifths.", "4 − 3 = 1.", "Write 1 over 5."],
+        tools=[{"k": "partwhole", "whole": "4/5", "parts": ["3/5", "?"]}], point="★★ Whole − part = part.", tell="“The whole is at the top.”",
+        ell="Frame: “The other part is ___.”", tier2="Shade 4 of 5 parts, cover 3.", watch="Writing 7 fifths. Response: “Is a part bigger than the whole?”"),
+    _gd(intro="In this problem we subtract 3 elevenths from 8 elevenths.", steps=["Subtract the numerators: 8 − 3 = 5.", "Keep the denominator: 11.", "Write 5 over 11."],
+        tools=[{"k": "fractionbar", "den": 11, "shaded": 8}], point="★★ No picture: use the rule and check with a bar.", tell="“Only the numerator changes.”",
+        ell="Frame: “8 elevenths subtract 3 elevenths is ___.”", tier2="Draw a bar first.", watch="Writing 5 over 0. Response: “Keep the 11.”"),
+    _gd(intro="In this problem Jack eats some of his bar.", steps=["Jack has 7 eighths.", "Jack eats 4 eighths: take away.", "7 − 4 = 3.", "Write 3 over 8."],
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 7}], point="★★ “Eats” means take away.", tell="“Cross out the parts Jack eats.”",
+        ell="Pre-teach “eats” and “left”. Frame: “Jack has ___ left.”", tier2="Cross out 4 parts on the bar.", watch="Writing 11 eighths. Response: “Eating makes it less.”"),
+    _gd(intro="In this problem we find the missing numerator.", steps=["The right side: 3 ninths + 2 ninths = 5 ninths.", "8 ninths − ? = 5 ninths.", "8 − 3 = 5. Write 3."],
+        tools=[{"k": "fractionbar", "den": 9, "shaded": 8}], point="★★★ Both sides are equal.", tell="“Work out the right side first.”",
+        ell="Frame: “Both sides are ___.”", tier2="Shade 8, cross out until 5 are left.", watch="Writing 5. Response: “Check: 8 − 5 = 3, not 5.”",
+        reveals="Uses = as balance. Skip if overloaded."),
+    _gd(intro="In this problem we take away from 1 whole.", steps=["1 whole = 8 eighths.", "Cross out 3 eighths.", "5 eighths are left.", "Write 5 over 8."],
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 8}], point="★★★ 1 whole is 8 eighths.", tell="“Write 1 as eighths first.”",
+        ell="Frame: “1 whole is ___ eighths.”", tier2="Use a full bar of 8.", watch="Writing 2 eighths (1 − 3?). Response: “How many eighths in 1 whole?”",
+        reveals="Sees 1 as 8 eighths. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we subtract 2 eighths from 6 eighths.", steps=["6 − 2 = 4.", "Keep 8.", "Write 4 over 8."],
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 6}], point="Subtract the numerators only.", ell="Read the prompt aloud.", tier2="Allow a bar.",
+        watch="Writing 4 over 0. Response: “Keep the denominator.”", reveals="Subtracts the numerators and keeps the denominator."),
+    _gd(intro="In this problem we check 1 − 1 fifth = 4 fifths.", steps=["1 whole = 5 fifths.", "5 fifths − 1 fifth = 4 fifths.", "Circle True."],
+        tools=[{"k": "fractionbar", "den": 5, "shaded": 5}], point="1 whole is 5 fifths.", ell="Pre-teach “true” and “false”.", tier2="Allow a 5-part bar.",
+        watch="Circling False because 1 − 1 = 0. Response: “1 whole is 5 fifths.”", reveals="Sees 1 whole as fifths."),
+]): p["guide"] = g

@@ -422,6 +422,9 @@ def padd(f1, f2, bars=True, split=False, total=True, prompt=None, conv_line=Fals
     if bars:
         d["svg"] = stack(addbars(f1, f2, total=total, split=split, lab_total=None) if bars is True else bars, eqa(f1, f2, mixed_line=x + y > D, conv_line=conv_line), gap=22)
         del d["work"]
+    else:
+        d["svg"] = eqa(f1, f2, mixed_line=x + y > D, conv_line=conv_line)
+        del d["work"]
     d.update(kw)
     return d
 
@@ -495,6 +498,9 @@ def pmix(m1, m2, bars=True, prompt=None, **kw):
     d = dict(prompt=prompt or f"Find {fs_(m1)} + {fs_(m2)}.", work=vis(mwork(m1, m2)))
     if bars:
         d["svg"] = stack((mixbars(m1) if isinstance(m2, int) else mixbars(m1, bt)) if bars is True else bars, mwork(m1, m2), gap=22)
+        del d["work"]
+    else:
+        d["svg"] = mwork(m1, m2)
         del d["work"]
     d.update(kw)
     return d
@@ -671,7 +677,7 @@ def pas(f1, f2, op="+", bars=True, split=False, prompt=None, simp_line=True, **k
     elif bars:
         d["svg"] = stack(bars, work, gap=22)
     else:
-        d["work"] = vis(work)
+        d["svg"] = work
     d.update(kw)
     return d
 

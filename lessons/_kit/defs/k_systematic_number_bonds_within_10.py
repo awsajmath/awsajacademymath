@@ -229,3 +229,6 @@ L["warm4"], L["warm"] = w4([
 L["warm_domains"] = ["Counting", "Shape", "Compare", "1 less"]
 L["student_intro"] = "In this lesson we will find all the bonds to a number. We work in order, so we miss none."
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

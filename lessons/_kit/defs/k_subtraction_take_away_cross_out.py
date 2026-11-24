@@ -242,3 +242,6 @@ for p, g in zip(L["exit"], [
         ell="Read the sentences aloud with the class.", tier2="Read aloud; let them cover the crossed counters.", watch="Writing 5 or 8. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+from defs._yb01 import wide3 as _wide3
+_wide3(L)

@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="Complete. What is the same? What is different?", svg=svg.stack(plates(2, 5, r=12, color=RED), plates(5, 2, r=12, color=GRN), gap=26),
              work=eq("2 × 5 = {B}") + eq("5 × 2 = {B}"), a="10 · 10. Same numbers, the other way round. Same total.",
              notes="ASK: 'Top: how many groups? Bottom: how many groups?' Both make 10. SAY: '2 × 5 and 5 × 2 have the same total.'"),
-        dict(prompt="Complete the sentences.", svg=plates(9, 1, r=14, per_row=9), work=SENT, a="9 groups of 1 = 9 · 9 × 1 = 9",
+        dict(prompt="Write the multiplication.", svg=plates(9, 1, r=14, per_row=3), work=MULT, a="9 × 1 = 9",
              notes="ASK: 'How many in each group? Just 1.' SAY: '9 groups of 1 is 9.'"),
     ],
     youdo=[
@@ -67,7 +67,7 @@ L = dict(
         dict(wide=True, prompt="The answer is 12. Write a multiplication.", work=eq("{B} × {B} = 12"), a="2 × 6, 6 × 2, 3 × 4, 4 × 3, 1 × 12 or 12 × 1"),
     ],
 )
-for _k, _i in (("ido", 0), ("ido", 1), ("wedo", 0), ("wedo", 2), ("wedo", 3), ("youdo", 0), ("youdo", 1), ("youdo", 3), ("youdo", 4), ("youdo", 6), ("youdo", 7)):
+for _k, _i in (("ido", 0), ("ido", 1), ("wedo", 0), ("youdo", 0), ("youdo", 1), ("youdo", 3), ("youdo", 4), ("youdo", 6), ("youdo", 7)):
     L[_k][_i]["wide"] = True
 
 L["student_intro"] = "In this lesson we will write multiplication sentences and find the total."

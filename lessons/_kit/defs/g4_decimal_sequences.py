@@ -28,7 +28,7 @@ L = dict(
     prereq=[
         dict(q=f'Find the next term.<div class="vis">{seq([3, 7, 11, None], "+ 4", fs=34, bw=86, gap=44)}</div>', a="15", slide="3, 7, 11, ___ (add 4)"),
         dict(q='<p class="big">8.9 + 0.4 =</p>', a="9.3", slide="8.9 + 0.4 = ___", calc=True),
-        dict(q=f'Complete.<p class="big">0.7 = {SBOX} hundredths</p>', a="70", slide="0.7 = ___ hundredths"),
+        dict(q=f'Write 0.7 in hundredths.<div class="vis">{xeq(["0.7", "=", (None, 100)], fs=40)}</div>', a="70/100", slide="0.7 = ___ hundredths"),
     ],
     intro=dict(
         vocab=[("sequence", "numbers in order that follow a rule"), ("term", "each number in a sequence"),
@@ -64,8 +64,8 @@ L = dict(
         dict(stars=2, prompt="Find the rule.", svg=seq(["3.25", "3.30", "3.35", "3.40"], "", fs=34, bw=110, gap=46), work=FR("Rule: add {B}"), a="add 0.05"),
         dict(stars=2, prompt="Find the next 2 terms.", svg=seq([7.9, 7.6, 7.3, None, None], "", fs=34, bw=92, gap=40), work=FR("Rule: subtract {B}"),
              a="subtract 0.3; 7.0, 6.7"),
-        dict(stars=2, prompt="Sara saves QR 1.50 each week. Find how much Sara has in week 3 and week 4.",
-             svg=seq(["QR 1.50", "QR 3.00", None, None], "+ QR 1.50", fs=30, bw=130, gap=56, step_fs=20), a="QR 4.50, QR 6.00"),
+        dict(stars=2, prompt="Sara saves QR 1.50 each week. Write the amounts in QR for week 3 and week 4.",
+             svg=seq(["1.50", "3.00", None, None], "+ 1.50", fs=34, bw=96, gap=40, step_fs=22), a="QR 4.50, QR 6.00"),
         dict(stars=3, prompt="Find the missing terms.", svg=seq([1.4, None, 2.0, None, 2.6], "", fs=34, bw=92, gap=40), work=FR("Rule: add {B}"),
              a="add 0.3; 1.7, 2.3"),
         dict(stars=3, prompt="The rule is add 0.9. Find the 5th term.", svg=seq([0.9, 1.8, 2.7, None, None], "+ 0.9", fs=34, bw=92, gap=40),

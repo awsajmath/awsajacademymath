@@ -32,7 +32,7 @@ L = dict(
         dict(q='<p class="big">(12 − 4) × 3 =</p>', a="24", slide="(12 − 4) × 3 = ___", strand="Order of operations", when="last month", calc=True),
         dict(q=f'Write the coordinates of B.<div class="vis">{coord(5, 1, "B")}</div>', a="(5, 1)", slide="Write the coordinates of point B.",
              strand="Coordinates", when="last week"),
-        dict(q=f'Round 4.67 to the nearest tenth.<p class="big">4.67 ≈ {SBOX}</p>', a="4.7", slide="Round 4.67 to the nearest tenth.",
+        dict(q=f'Round 4.67 to the nearest tenth.{choices(["4.6", "4.7", "5.0"])}', a="4.7", slide="Round 4.67 to the nearest tenth.",
              strand="Decimals", when="last term"),
     ],
     prereq=[

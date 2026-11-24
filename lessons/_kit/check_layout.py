@@ -199,7 +199,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
         ink = [x for x in S.pages[pi]['boxes'] if b.element in x[1] and ({'cut', 'selfcheck'} & _cls(x[0].element) or 'cell' in _cls(x[0].element))]
         if hh > PAGE_H / 2 + 0.5:
             add('FAIL', pi, 'Exit ticket', 'exit', f'exit ticket is {hh:.0f} mm tall, more than half a page ({PAGE_H / 2:.1f} mm)')
-        if top < PAGE_H / 2 - 1:
+        if top < PAGE_H / 2 - 1 and G != 'PK4':          # PK4 (2 pages): the exit keeps its own height
             add('FAIL', pi, 'Exit ticket', 'exit', f'exit ticket starts {top:.0f} mm from the top, not in the bottom half (from {PAGE_H / 2:.1f} mm)')
         cut = [x for x in ink if 'cut' in _cls(x[0].element)]
         bar = [x for x in S.pages[pi]['boxes'] if b.element in x[1] and 'sec-exit' in _cls(x[0].element)]
@@ -248,7 +248,8 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             el = b.element
             if 'ans' not in _cls(el) or el.tag != 'p' or type(b).__name__ == 'LineBox': continue
             if S.first(el)[1] is not b: continue
-            leaves = S.leaves(b)
+            # numbers inside a sentence stay the sentence's size (teacher): only bare number sentences are measured
+            leaves = [x for x in S.leaves(b) if not any('wd' in _cls(q) for q in S.byel.get(id(getattr(x, 'element', None)), [(0, 0, ())])[0][2] + ((getattr(x, 'element', None),) if getattr(x, 'element', None) is not None else ()))]
             boxes = [S.h(x) for x in leaves if 'box' in _cls(getattr(x, 'element', None))]
             nums = [x.style['font_size'] / S.mm for x in leaves if type(x).__name__ == 'TextBox'
                     and re.search(r'(?<![A-Za-z\d])\d[\d,.]*(?![A-Za-z\d])', x.text or '')]   # numbers, not "3s" or "5th"
@@ -266,6 +267,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
         for a in reversed(chain):
             c = _cls(a)
             if 'gwrap' in c: return None, None
+            if 'mleft' in c: return a, 'part'                 # a multi-step cell: the problem part on its own
             if 'pwork' in c or ('vis' in c and 'pw' in _cls(PARENT.get(id(a)))): return a, 'part'
             if 'cell' in c: return a, 'cell'
             if 'remember' in c: return None, None
@@ -419,7 +421,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 if CALC_LINE.match(t): add('FAIL', pi, lab, 'calc', f'bare calculation "{t}" is not an option A grid cell')
             # empty share (teacher, 24 Nov): no large empty bands in any cell; pictures scale up to fill the cell.
             # WARN when more than 35% of a cell is empty; FAIL when a picture uses under 50% of the free height.
-            if any(({'gridpad', 'drawbox', 'nline', 'wline', 'cgrid'} & _cls(d)) for d in el.iter()): continue
+            if any(({'gridpad', 'drawbox', 'nline', 'wline', 'cgrid', 'mgrid'} & _cls(d)) for d in el.iter()): continue
             def union(sp):
                 sp = sorted(sp); cov, cur = 0, None
                 for y0, y1 in sp:
@@ -506,7 +508,8 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if worst: add('FAIL', pi, S.label(anc, el), 'overflow', f'part of the problem crosses its cell edge by {worst:.1f} mm')
             for pa, a2 in P['boxes']:
                 if el not in a2 or 'ans' not in _cls(pa.element) or S.first(pa.element)[1] is not pa: continue
-                lv = [x for x in S.leaves(pa) if type(x).__name__ == 'TextBox']
+                lv = [x for x in S.leaves(pa) if type(x).__name__ == 'TextBox'
+                      and not any('wd' in _cls(q) for q in S.byel.get(id(x.element), [(0, 0, ())])[0][2] + (x.element,))]
                 dig = [x.style['font_size'] for x in lv if re.search(r'(?<![A-Za-z])\d', x.text or '')]
                 ops = [x.style['font_size'] for x in lv if re.fullmatch(r'\s*[+\u2212×÷=<>-]\s*', x.text or '')]
                 if dig and ops and min(ops) < .8 * max(dig):

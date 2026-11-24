@@ -22,7 +22,7 @@ L = dict(
     tools=["compare", "counters", "tenframe", "numbertrack"],
     grade="Kindergarten",
     title="Compare numbers",
-    ican="I can compare 2 numbers with &lt;, &gt; and =.",
+    ican="I can compare 2 numbers: greater than, less than or equal to.",
     ccss="K.CC.C.7",
     wrm="WRM Year 1 · Autumn Block 1 · Step 13",
     prereq=[
@@ -33,7 +33,7 @@ L = dict(
     intro=dict(
         vocab=[("greater than", "more"), ("less than", "fewer"), ("equal to", "the same")],
         svg=towers_sym(4, 7, sym="&lt;"),
-        rule="Count each tower. The open side of &lt; or &gt; faces the greater number. 4 is less than 7: 4 &lt; 7.",
+        rule="Count each tower. The open side of the sign faces the greater number. 4 is less than 7: 4 < 7.",
         stem="___ is greater than ___. ___ is less than ___. ___ is equal to ___.",
     ),
     ido=[
