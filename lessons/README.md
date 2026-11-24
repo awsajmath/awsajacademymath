@@ -36,6 +36,6 @@ Grid paper: every multi-digit addition or subtraction the student works out (bot
 gets written working space on square grid paper (6 mm squares), so digits line up in columns. The grid is 5 squares high:
 a row for carried or exchanged digits, the first number, the second number with its sign, the answer, and a spare row for
 crossing out and rewriting in subtraction. It is the digits + 2 squares wide: one column for the + or − sign and one for an
-answer that grows a digit (a 5-digit problem gets 7 by 5). Only when a sheet will not fit its pages does it drop to 4 squares
-high, never fewer. Problems with a picture, bar model or drawing box keep their own work space. `gridify()` in
+answer that grows a digit (a 5-digit problem gets 7 by 5). On page 1 (warm-up and check, which must stay one page) and when a
+sheet will not fit its pages, it is 4 squares high, never fewer; on page 1 it sits beside the calculation when there is room. Problems with a picture, bar model or drawing box keep their own work space. `gridify()` in
 `render_sheet2.py` adds the grid; a check must confirm every such problem has one.

@@ -88,7 +88,9 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { height: 24.6mm; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: 24.6mm; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
@@ -164,6 +166,8 @@ def needs_grid(html):
     if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return False
     t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
     t = re.sub(r'\s+', ' ', t).strip()
+    # a list of 3 or more sums is a set of facts or a pattern to spot, not one sum to work out in columns
+    if len(re.findall(r'\d\s*[+\u2212-]\s*\d[\d,]*\s*=', t)) >= 3: return False
     if any(CALC_RE.search(seg.strip()) for seg in re.split(r'(?<=[=□?])\s(?=\D)|\.\s', t + ' ')): return True
     return bool(WORK_RE.search(t))
 
@@ -177,13 +181,17 @@ def grid_digits(html):
     return max([len(n.replace(',', '')) for n in nums] or [2])
 
 
-def gridify(html):
+def gridify(html, compact=False):
     """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction:
-    5 squares high, digits + 2 squares wide (6 mm squares)."""
+    5 squares high, digits + 2 squares wide (6 mm squares). compact (page 1 warm-up and check):
+    4 squares high, set beside the calculation when the cell is wide enough, so page 1 stays one page."""
     if not needs_grid(html): return html
     w = (grid_digits(html) + 2) * 6 + 0.6
     pad = f'<div class="gridpad" style="width:{w:.1f}mm"></div>'
     html = html.replace('class="cell', 'class="hasgrid cell', 1)
+    if compact:
+        m = re.match(r'(<div[^>]*>(?:<span class="(?:num|dtag)">[^<]*</span>)*)(.*)</div>$', html, re.S)
+        if m: return f'{m.group(1)}<div class="gwrap">{m.group(2).replace('<div class="gapfill"></div>', '')}{pad}</div></div>'
     if '<div class="gapfill"></div>' in html:
         return html.replace('<div class="gapfill"></div>', pad, 1)
     return html[:-len('</div>')] + pad + '</div>'
@@ -236,9 +244,9 @@ def build_html(L):
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow">' + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>')
-                          + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div>') + '</div>')
-    check = ''.join(gridify(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>') for i, p in enumerate(L['prereq']))
+        warm_cells.append(f'<div class="row warmrow">' + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>', True)
+                          + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div>', True) + '</div>')
+    check = ''.join(gridify(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>', True) for i, p in enumerate(L['prereq']))
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
