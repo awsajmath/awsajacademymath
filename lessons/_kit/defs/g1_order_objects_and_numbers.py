@@ -1,0 +1,188 @@
+"""G1 · Order objects and numbers.
+Sources: WRM Y2 Autumn Block 1 Step 14 teaching slides, worksheet, answers and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: groups side by side with a name or letter underneath
+(base 10, ten frames, bags of 10), a number line with big dots, and number cards."""
+import svg
+from lessons import SBOX, lines, choices, _gd
+from defs._w07_g1 import nl, eq, eqs, b10, tfn, bag, row_lab, cards, clock, balance
+
+W = dict(W=640, fs=21)
+ORDER3 = "{S}, {S}, {S}"
+
+
+def slots(n):
+    return eq(", ".join(["{S}"] * n))
+
+
+L = dict(
+    id="G1_Order_objects_and_numbers", warm_h=30, check_h=46,
+    tools=["numberline", "hundred", "rod", "cube"],
+    grade="Grade 1",
+    title="Order objects and numbers",
+    ican="I can put groups of objects and numbers in order, from smallest to greatest and from greatest to smallest.",
+    ccss="1.NBT.B.3",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 14",
+    warm_domains=["Add", "Time", "Money", "Mass"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">7 + 2 = {SBOX}</p>', a="9", slide="7 + 2 = ___"),
+             high=dict(q=f'<p class="big">8 + 4 + 2 = {SBOX}</p>', a="14", slide="8 + 4 + 2 = ___")),
+        dict(low=dict(q=f'What time is it? <div class="vis">{clock(11, r=44)}</div>{choices(["11 o\'clock", "1 o\'clock"])}', a="11 o'clock", slide="What time is it? 11 o'clock or 1 o'clock?"),
+             high=dict(q=f'What time is it? <div class="vis">{clock(4, 30, r=44)}</div>{choices(["half past 4", "half past 5"])}', a="half past 4", slide="What time is it? Half past 4 or half past 5?")),
+        dict(low=dict(q=f'Which coin is worth 1 cent?{choices(["penny", "dime"])}', a="penny", slide="Which coin is worth 1 cent: penny or dime?"),
+             high=dict(q=f'3 pennies and 1 nickel<p class="big">{SBOX} cents</p>', a="8", slide="3 pennies and 1 nickel = ___ cents")),
+        dict(low=dict(q=f'Which is <b>heavier</b>? <div class="vis">{balance(["apple"], ["banana"], 1)}</div>{choices(["apple", "banana"])}', a="apple", slide="Which is heavier: the apple or the banana?"),
+             high=dict(q=f'The apple balances how many cubes? <div class="vis">{balance(["apple"], ["cube"] * 6, 0)}</div> {SBOX} cubes', a="6", slide="The apple balances ___ cubes.")),
+    ],
+    prereq=[
+        dict(q=f'Write &lt;, &gt; or =.<p class="big">45 {SBOX} 54</p>', a="&lt;", slide="45 ___ 54. Write &lt;, &gt; or =."),
+        dict(q=f'Circle the <b>greater</b> number.{choices([38, 83])}', a="83", slide="Which is greater: 38 or 83?"),
+        dict(q=f'How many?<div class="vis">{b10(26, s=11)}</div> {SBOX}', a="26", slide="2 tens and 6 ones. How many?"),
+    ],
+    intro=dict(
+        vocab=[("order", "put in a line by size"), ("smallest", "the least"), ("greatest", "the most")],
+        svg=row_lab([(b10(12), "12"), (b10(25), "25"), (b10(31), "31")], gap=60),
+        rule="Compare the tens to find the smallest and the greatest. If the tens are the same, compare the ones. Then write them in order.",
+        stem="___ is the smallest. ___ is the greatest. In order: ___, ___, ___.",
+    ),
+    ido=[
+        dict(prompt="Dora, Mo and Jo have bags of 10 balloons. Who has the most? Who has the fewest?",
+             svg=row_lab([(bag(3, 5), "Dora"), (bag(3, 2), "Mo"), (bag(4, 0), "Jo")], gap=46),
+             work=eqs("{S} has the most.", "{S} has the fewest."), a="Jo has the most (40). Mo has the fewest (32).",
+             notes="THINK ALOUD: 'Count the bags first. Jo has 4 tens, the others have 3 tens. Jo has the most.' SAY: 'Dora and Mo have the same tens, so I compare the ones: 2 is less than 5. Mo has the fewest.'"),
+        dict(prompt="Find 64, 58 and 68 on the number line. Write them from smallest to greatest.", svg=nl(55, 70, 15, labels="all", dots=[64, 58, 68], **W),
+             work=eq(ORDER3), a="58, 64, 68",
+             notes="SAY: 'Smallest is furthest left.' Point left to right: 58, 64, 68. ASK: 'Is the order the same as the tens and ones say?' (Yes: 5 tens first.)"),
+        dict(prompt="Write 49, 45 and 47 in order.", work=eqs("{S} &lt; {S} &lt; {S}", "{S} &gt; {S} &gt; {S}"), a="45 &lt; 47 &lt; 49 · 49 &gt; 47 &gt; 45",
+             notes="SAY: 'Same tens, so compare the ones: 5, 7, 9.' Model reading: '45 is less than 47, which is less than 49.' Then greatest first."),
+    ],
+    wedo=[
+        dict(prompt="Which is the greatest? Which is the smallest?", svg=row_lab([(b10(54, s=11), "A"), (tfn(19, cell=17, per=1), "B"), (bag(5, 6), "C")], gap=40),
+             work=eqs("A = {S} &nbsp; B = {S} &nbsp; C = {S}", "Greatest: {S} &nbsp; Smallest: {S}"), a="A = 54, B = 19, C = 56. Greatest: 56. Smallest: 19.",
+             notes="SAY: 'Write how many first.' Partners count each picture. ASK: 'A and C both have 5 tens. What next?' (the ones)."),
+        dict(prompt="Write from smallest to greatest.", work=f'<div class="vis">{cards([87, 78, 83])}</div>' + eq(ORDER3), a="78, 83, 87",
+             notes="ASK: 'Which has the fewest tens?' (78). 'The other two both have 8 tens. Compare the ones.' Choral read the order."),
+        dict(prompt="Write as numbers, then from smallest to greatest.", work=f'<p class="frame">forty-eight &nbsp; fourteen &nbsp; eighty-four</p>' + eq(ORDER3), a="14, 48, 84",
+             notes="Write the digits under each word first. ASK: 'How many tens in fourteen?' (1). Partners order, then share."),
+        dict(prompt="Write from smallest to greatest.", work=f'<div class="vis">{cards([57, 12, 49, 75, 59])}</div>' + slots(5), a="12, 49, 57, 59, 75",
+             notes="SAY: 'Find the smallest first, cross it out, then find the next.' ASK: '57 and 59 have the same tens. Which comes first?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write how many. Then write from smallest to greatest.", svg=row_lab([(bag(2, 2), "A"), (bag(1, 7), "B"), (bag(2, 6), "C")], gap=40),
+             work=eqs("A = {S} &nbsp; B = {S} &nbsp; C = {S}", ORDER3), a="A = 22, B = 17, C = 26. 17, 22, 26"),
+        dict(stars=1, prompt="Find 27, 22 and 30 on the number line. Write them from smallest to greatest.", svg=nl(20, 30, 10, labels="all", dots=[27, 22, 30], **W),
+             work=eq(ORDER3), a="22, 27, 30"),
+        dict(stars=1, prompt="Write in order.", work=f'<div class="vis">{cards([50, 15, 35])}</div>' + eqs("Greatest first: " + ORDER3, "Smallest first: " + ORDER3),
+             a="50, 35, 15 · 15, 35, 50"),
+        dict(stars=2, prompt="Write from greatest to smallest.", work=f'<div class="vis">{cards([68, 61, 64])}</div>' + eq(ORDER3), a="68, 64, 61"),
+        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=row_lab([(b10(23, s=9), "A"), (b10(45, s=9), "B"), (b10(55, s=9), "C"), (b10(18, s=9), "D")], gap=30),
+             work=eqs("Smallest: {S} &nbsp; Greatest: {S}"), a="23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C)."),
+        dict(stars=2, prompt="Write from smallest to greatest.", work=f'<div class="vis">{cards([31, 42, 29, 36, 9])}</div>' + slots(5), a="9, 29, 31, 36, 42"),
+        dict(stars=3, prompt="Tiny says: “The number with more ones is always the greatest.” Always, sometimes or never?",
+             work='<p class="frame"><span class="pick">Always</span> <span class="pick">Sometimes</span> <span class="pick">Never</span></p>' + lines(1),
+             a="Sometimes. 24 &gt; 21 (more ones, same tens), but 19 &lt; 31 (more ones, fewer tens)."),
+        dict(stars=3, prompt="Use two cards to make a number. Make 3 different numbers. Write them from smallest to greatest.", svg=cards([4, 9, 2]),
+             work=eq(ORDER3), a="For example 24, 49, 92 (any 3 two-digit numbers from the cards, in order)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write from greatest to smallest: 73, 37, 70", work=eq(ORDER3), a="73, 70, 37"),
+        dict(wide=True, prompt="Write from smallest to greatest: 58, 85, 8", work=eq(ORDER3), a="8, 58, 85"),
+    ],
+)
+
+# ---------- Guide D (Y2 Aut B1 Step 14), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 14 · Order objects and numbers"
+L["guide_url"] = "https://drive.google.com/file/d/1sEkuzP6obu4rF-VVhlZ91GF-UIhb3Jak/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To order numbers, compare the tens to find the smallest and the greatest, use the ones when the tens are the same, then write them in a line: “___ is the smallest. ___ is the greatest.”</p>
+<div class="dnm"><b>Do not miss:</b> read the instruction. “Smallest to greatest” and “greatest to smallest” give opposite orders.</div>
+<h4>Key model</h4><p>Groups side by side as base 10 and bags of 10; a number line where the order is left to right.</p>
+<h4>Avoid</h4><p>Ordering by the ones digit. Starting before reading which way to order.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, time, money, mass.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>45 &lt; 54.</li><li>83 is greater than 38.</li><li>Read base 10: 26.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot compare two numbers, compare pairs with rods before ordering three.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>order</b> = put in a line by size</li><li><b>smallest</b> = the least</li><li><b>greatest</b> = the most</li></ul>
+<h4>Teacher words</h4><ul><li>“Which has the fewest tens? That is the smallest.”</li><li>“These have the same tens. What do we compare now?”</li><li>“Read the order aloud. Does it go up or down?”</li></ul>
+<h4>Routine</h4><p>Read which way, find the smallest (or greatest), cross it out, find the next. Choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Balloons: most and fewest by counting bags of 10.</li><li>A number line: smallest is furthest left.</li><li>49, 45, 47: same tens, order by the ones, both ways.</li></ol>
+<h4>Watch for</h4><ul><li><b>Orders by the ones:</b> “Tens first.”</li><li><b>Writes the wrong way:</b> “Read the instruction again. Smallest first?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A finds the smallest, partner B finds the next. Swap. Read the whole order aloud together.</p>
+<h4>Watch for</h4><ul><li><b>Misses a number in a list of 5:</b> “Cross out each number as you write it.”</li><li><b>Writes 4 for fourteen:</b> “Say it: four-teen. 1 ten and 4 ones.”</li></ul>
+<h4>If stuck</h4><p>Put each number on a card and slide the cards into order.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep number cards, a 0 to 100 line and rods on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: tens first, smallest first, cross out as you go. Leave the lists of 4 or 5 (★★) and the reasoning (★★★) until ordering 3 is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>73, 70, 37. Shows: orders greatest first; same tens.</li><li>8, 58, 85. Shows: a 1-digit number is the smallest.</li></ul>
+<h4>Show call</h4><p>Show 26, 62, 6 and 60. “Write them from smallest to greatest.” (6, 26, 60, 62.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ is the smallest. ___ is the greatest.” “In order: ___, ___, ___.”</p><h4>Support</h4><p>Number cards to slide, rods and cubes, and a 0 to 100 line on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point before they circle.")
+L["learn_guide"] = _gd(point="Compare the tens to find the smallest and the greatest; use the ones when the tens are the same.",
+                       ell="Pre-teach 3 words only: order, smallest, greatest. Line up 3 cube towers from smallest to greatest.",
+                       student="“12 is the smallest. 31 is the greatest.” Rehearse: choral, partner, on your own.",
+                       tier2="Give number cards to slide into order.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Compare two numbers with a symbol.", say="“Which has more tens?”", ell="Frame: “45 is less than 54.”",
+        tier2="Build both with rods.", watch="Writing =. Response: “Same digits, different tens.”",
+        stuck="Gate: if students cannot compare two numbers, compare pairs with rods first."),
+    _gd(point="Find the greater number.", say="“Tens first.”", ell="Frame: “___ is greater.”",
+        tier2="Build both with rods.", watch="Choosing 38 because 8 &gt; 3. Response: “How many tens in 83?”"),
+    _gd(point="Read base 10.", say="“Count the rods in 10s, then the ones.”", ell="Frame: “___ tens and ___ ones.”",
+        tier2="Touch and count each rod.", watch="Writing 8. Response: “Each rod is 10.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Most and fewest in a story.", say="“Count the bags first.”", student="“Jo has the most. Mo has the fewest.”",
+        ell="Teach “most” and “fewest” with cube towers.", tier2="Write the number under each picture first.",
+        watch="Choosing Dora for the most because 5 ones. Response: “Who has more bags of 10?”"),
+    _gd(point="Order on a number line.", say="“Smallest is furthest left.”", student="“58, 64, 68.”",
+        ell="Point and say “left” and “right”.", tier2="Touch each dot from left to right.",
+        watch="Writing 64 first. Response: “Which dot is furthest left?”"),
+    _gd(point="Same tens: order by the ones, both ways.", say="“Same tens. Compare 5, 7 and 9.”", student="“45 is less than 47, which is less than 49.”",
+        ell="Read each symbol aloud as words.", tier2="Write each number on a card.",
+        watch="Using &lt; in the greatest first row. Response: “Greatest first means &gt;.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Order different pictures.", say="“Write how many first.”", student="“56 is the greatest. 19 is the smallest.”",
+        ell="Frame: “___ is the greatest.”", tier2="Count each picture with a partner.",
+        watch="Choosing A as greatest because it looks bigger. Response: “Count. Compare the ones.”"),
+    _gd(point="Order three numbers with near digits.", say="“Fewest tens first. Same tens? Ones.”", student="“78, 83, 87.”",
+        ell="Read the order aloud together.", tier2="Slide number cards.",
+        watch="Writing 87, 83, 78. Response: “Smallest first.”"),
+    _gd(point="Order numbers written as words.", say="“Write the digits first.”", student="“14, 48, 84.”",
+        ell="Say each word slowly: four-teen, forty-eight.", tier2="Build each with rods.",
+        watch="Writing 4 for fourteen. Response: “Fourteen is 1 ten and 4 ones.”"),
+    _gd(point="Order five numbers.", say="“Find the smallest. Cross it out. Find the next.”", student="“12, 49, 57, 59, 75.”",
+        ell="Frame: “The next is ___.”", tier2="Slide number cards.",
+        watch="Missing a number. Response: “Cross out each one you write.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Count, then order.", steps="1. Count A: 22. 2. Count B: 17. 3. Count C: 26. 4. Write 17, 22, 26.",
+        tell="“Each bag is 10.”", ell="Frame: “___ is the smallest.”", tier2="Write each number under its picture first.",
+        watch="Ordering A, B, C as shown. Response: “Which is the smallest?”"),
+    _gd(point="Order on a number line.", steps="1. Find each dot. 2. The left dot is smallest. 3. Read left to right. 4. Write 22, 27, 30.",
+        tell="“Smallest is furthest left.”", ell="Frame: “In order: ___, ___, ___.”", tier2="Touch each dot.",
+        watch="Writing 27 first. Response: “Which dot is furthest left?”"),
+    _gd(point="Order both ways.", steps="1. Find the greatest: 50. 2. Then 35, then 15. 3. Smallest first is the reverse. 4. Write 15, 35, 50.",
+        tell="“Read which way first.”", ell="Point to “greatest first” and “smallest first”.", tier2="Slide number cards.",
+        watch="Writing the same order twice. Response: “Smallest first or greatest first?”"),
+    _gd(point="★★ Greatest first, same tens.", steps="1. All have 6 tens. 2. Compare the ones: 8, 4, 1. 3. Greatest first. 4. Write 68, 64, 61.",
+        tell="“Same tens: look at the ones.”", ell="Frame: “___ is the greatest.”", tier2="Cover the tens.",
+        watch="Writing 61 first. Response: “Greatest first.”"),
+    _gd(point="★★ Find the smallest and greatest of four.", steps="1. Count each: 23, 45, 55, 18. 2. Fewest tens: 18. 3. Most tens: 55. 4. Write them.",
+        tell="“Count the rods first.”", ell="Frame: “The smallest is ___.”", tier2="Write each number under its picture.",
+        watch="Choosing B as greatest. Response: “B and C: compare the rods.”"),
+    _gd(point="★★ Order five numbers.", steps="1. Smallest: 9. 2. Then 29. 3. Then 31, 36. 4. Greatest: 42.",
+        tell="“A number with no tens is the smallest.”", ell="Frame: “The next is ___.”", tier2="Slide number cards.",
+        watch="Putting 9 last because 9 is a big digit. Response: “How many tens in 9?”"),
+    _gd(point="★★★ Always, sometimes or never.", steps="1. Try 24 and 21: more ones is greater. 2. Try 19 and 31: more ones is smaller. 3. So it is sometimes. 4. Write your examples.",
+        tell="“Test it with numbers.”", ell="Frame: “Sometimes, because ___.”", tier2="Give two pairs to test.",
+        watch="Saying always. Response: “Try 19 and 31.”", reveals="Knows the tens decide first. Skip if overloaded."),
+    _gd(point="★★★ Make numbers, then order them.", steps="1. Make a number from 2 cards. 2. Make 2 more. 3. Compare the tens. 4. Write them smallest first.",
+        tell="“The first card is the tens.”", ell="Frame: “I made ___.”", tier2="Give real cards to move.",
+        watch="Using a card twice in one number. Response: “Each number uses 2 different cards.”", reveals="Builds and orders numbers. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Order greatest first.", reveals="73, 70, 37.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Writing 37 first. Note it; do not correct during the exit ticket."),
+    _gd(point="Order smallest first with a 1-digit number.", reveals="8, 58, 85.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Putting 8 last. Note it for the warm-up tomorrow."),
+]): p["guide"] = g
