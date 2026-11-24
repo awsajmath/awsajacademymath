@@ -232,5 +232,15 @@ attach(L,
             watch="Says “moved it” only. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "manipulate")
-# the 12-counter ten frame a little smaller, so warm-up box 3 fits half the row and the check stays on page 1
-L["warm4"][2] = W4("Count the counters.", tenframe(10, 40, extra=2), "12", "Count the counters.", "Number", "last month")
+
+
+def _tf12(s=54):
+    """a full ten frame and 2 more counters stacked beside it (narrower than 2 in a row, so warm-up box 3 fits half the
+    row and the check stays on page 1)."""
+    body = tenframe(10, s).split(">", 1)[1].rsplit("</svg>", 1)[0]
+    for j in range(2):
+        body += f'<circle cx="{4+5*s+24+s/2}" cy="{4+s/2+j*s}" r="{s*0.38}" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
+    return svg._svg(8 + 6 * s + 24, 8 + 2 * s, body)
+
+
+L["warm4"][2] = W4("Count the counters.", _tf12(), "12", "Count the counters.", "Number", "last month")
