@@ -211,3 +211,6 @@ attach(L, {
           "Read the question aloud.", "Read aloud.", "Writing 28. Note it.", reveals="10 and 4."),
     ],
 })
+
+from defs._yb24 import finish as _finish  # teacher wording: fractions in words, never a slash
+_finish(L)

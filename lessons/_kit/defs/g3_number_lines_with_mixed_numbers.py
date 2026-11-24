@@ -3,7 +3,9 @@ Sources: WRM Y4 Spring Block 3 (Fractions) Step 4 teaching slides, worksheet, an
 (Curriculum Hub). Pictures are redrawn: number lines between two or three whole numbers, every whole number labeled
 in large type, exact equal steps, boxes under the marks, arrows to read, blank lines to draw arrows on, and a dashed
 midpoint between whole numbers. No improper fractions, no comparing beyond left or right of the midpoint (W09)."""
-from lessons import SBOX, BOX, choices, lines, _gd
+from lessons import SBOX, BOX, choices, lines
+from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish
+from lessons import coins_svg
 from defs._w07_g3 import mline, wline, iline, track, xeq, row, col, lab, M
 
 MX = lambda fs=30: xeq([("m", None, None, None)], fs=fs, write=True)
@@ -74,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=mline(8, 2, 3, w=600, fs=22, arrows={3: None, 6: None}), a="2 3/8 and 2 6/8"),
         dict(stars=2, prompt="Draw arrows to 3 1/3, 4 2/3 and 5 1/3.", svg=mline(3, 3, 6, w=600, fs=24, write=True),
              a="Arrows at the 1st mark after 3, the 2nd mark after 4 and the 1st mark after 5."),
-        dict(stars=2, prompt="What number is the arrow pointing to?", svg=mline(4, 6, 9, w=600, fs=22, arrows={9: None}), work=MX(), a="8 1/4"),
+        dict(stars=2, prompt="Which letter shows 7 2/4? Circle it.", svg=mline(4, 6, 9, w=600, fs=22, arrows={2: "A", 6: "B", 9: "C"}), work=choices(["A", "B", "C"]), a="B (A is 6 2/4, C is 8 1/4)"),
         dict(stars=3, prompt="Is each number to the left or right of the midpoint between 4 and 5?", svg=mline(1, 4, 5, w=480, fs=26, mid=True),
              work="".join(f'<p class="frame">{t}</p>' + choices(["left", "right"]) for t in ("4 1/4", "4 9/10", "4 2/8", "4 3/5")),
              a="4 1/4 left, 4 9/10 right, 4 2/8 left, 4 3/5 right"),
@@ -84,7 +86,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?", svg=mline(6, 2, 3, w=480, fs=24, arrows={4: None}),
              work="", a="2 4/6"),
-        dict(wide=True, prompt="Is 3 1/3 to the left or right of the midpoint between 3 and 4?", svg="", work="", a="Left"),
+        dict(wide=True, prompt="Is 3 1/3 to the left or right of the midpoint between 3 and 4? Circle one.", svg="", work=choices(["left", "right"]), a="Left"),
     ],
 )
 
@@ -195,3 +197,59 @@ for p, g in zip(L["exit"], [
     _gd(point="Position within a whole.", ell="Read the task aloud once.", tier2="No adult prompting.",
         watch="Saying right. Note it for tomorrow.", reveals="1/3 of the way is before halfway."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb24 (24 Nov): spaced 4-box warm-up (Qatari money), student line, intro / steps / tools,
+# the test's "which letter shows ...?" format, teacher wording with fractions in words ----------
+NL = lambda lo, hi, d, **k: dict({"k": "numberline", "from": lo, "to": hi, "den": d}, **k)
+WARM4 = [
+    wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
+    Wm(wq("Count the money.", coins_svg([100, 100, 50, 25], grade="Grade 3"), "QR {B}"), "QR 2.75",
+       "Count the money: QR 1, QR 1, 0.50, 0.25. QR ___", "Money", "last term"),
+    Wm(wq("What fraction is each interval?", iline(6, w=300, fs=20), None) + xeq([(None, None)], fs=26, write=True), "1/6",
+       "A line from 0 to 1 has 6 equal intervals. What fraction is each interval?", "Fractions", "last week"),
+    wcalc("8 × 30 =", "240", "Multiplication", "last month"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we read a number line in tens.", steps=["Each mark is 10.", "Count 0, 10, 20, 30.", "Write 30."], tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "ends", "marks": [30]}]),
+        dict(intro="In this problem we count on in fifths past 1.", steps=["Say 1, 1 and 1 fifth.", "Count 1 more fifth.", "Write 1 and 2 fifths."], tools=[NL(1, 2, 5)]),
+        dict(intro="In this problem we name each interval.", steps=["Count the spaces from 0 to 1: 4.", "Each interval is 1 quarter.", "Write 1 over 4."], tools=[NL(0, 1, 4)]),
+    ],
+    "ido": [
+        dict(intro="In this problem the line goes from 3 to 4.", steps=["Find the whole numbers: 3 and 4.", "Hop the intervals: 5.", "Each interval is 1 fifth."], tools=[NL(3, 4, 5)],
+             point="3 to 4 is 1 whole, the same size as 0 to 1, so 5 equal intervals make fifths here too."),
+        dict(intro="In this problem we read an arrow between 3 and 4.", steps=["Each interval is 1 quarter.", "Find the whole number before: 3.", "Hop 1: 3 and 1 quarter."], tools=[NL(2, 4, 4, marks=["3 1/4"])],
+             point="A mixed number is the wholes we passed plus the part of the next whole, so start at 3, not at 0."),
+        dict(intro="In this problem we use the midpoint.", steps=["The midpoint is 4 of 8 intervals.", "5 and 3 eighths is 3 hops after 5.", "3 is less than 4: left."], tools=[NL(5, 6, 8, marks=["5 3/8", "5 1/2"])]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we fill in thirds from 1 to 3.", steps=["Each interval is 1 third.", "Count from 1: 1 and 1 third, 1 and 2 thirds, 2.", "Keep going: 2 and 1 third, 2 and 2 thirds."], tools=[NL(1, 3, 3)]),
+        dict(intro="In this problem we read two arrows in sixths.", steps=["Each interval is 1 sixth.", "First arrow: 4 hops after 6.", "Second arrow: 1 hop after 7."], tools=[NL(6, 8, 6, marks=["6 4/6", "7 1/6"])]),
+        dict(intro="In this problem we draw two arrows.", steps=["Each interval is 1 quarter.", "5 and 3 quarters: start at 5, hop 3.", "6 and 1 quarter: start at 6, hop 1."], tools=[NL(5, 7, 4)]),
+        dict(intro="In this problem we check Dexter's idea.", steps=["Count the marks between 4 and 5: 3.", "Hop the intervals: 4.", "4 intervals make quarters. Circle No."], tools=[NL(4, 5, 4)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we fill in fifths after 5.", tools=[NL(5, 6, 5)]),
+        dict(intro="In this problem we count on in quarters from 3 to 5.", tools=[NL(3, 5, 4)]),
+        dict(intro="In this problem we read two arrows in thirds.", tools=[NL(7, 9, 3)]),
+        dict(intro="In this problem we read two arrows in eighths.", tools=[NL(2, 3, 8)]),
+        dict(intro="In this problem we draw three arrows in thirds.", tools=[NL(3, 6, 3)]),
+        dict(intro="In this problem we find which letter shows 7 and 2 quarters.", tools=[NL(6, 9, 4, marks=["6 2/4", "7 2/4", "8 1/4"])],
+             point="Find the whole number first, then hop: 7 and 2 quarters is 2 hops after 7.",
+             steps="1. Each interval is 1 quarter. 2. Find 7. 3. Hop 2 intervals after 7. 4. Which letter is there? B. 5. Circle B.",
+             tell="“Find the whole number 7 first. Then hop.”",
+             ell="Frame: “Letter ___ is ___ intervals after ___.”", tier2="Cover the line before 7 and after 8.",
+             watch="Circling A (2 hops after 6). Response: “Which whole number does 7 and 2 quarters start at?”"),
+        dict(intro="In this problem we compare each number with the midpoint.", tools=[NL(4, 5, 8, marks=["4 1/2"])]),
+        dict(intro="In this problem we estimate where 4 and 7 eighths is.", tools=[NL(4, 5, 8, marks=["4 7/8"])]),
+    ],
+    "exit": [
+        dict(intro="In this problem we read an arrow in sixths.", steps=["Find the whole number before: 2.", "Hop 4 intervals.", "Write 2 and 4 sixths."]),
+        dict(intro="In this problem we place 3 and 1 third.", steps=["Half of 1 whole is the midpoint.", "1 third is less than half.", "Circle left."]),
+    ],
+}, WARM4, "In this lesson we will find mixed numbers on a number line. We find the whole numbers, count the equal intervals, then count on.",
+   "Multiplication chart for 7 × 6; play coins; a 0 to 1 strip folded in 6; 8 × 3 tens with ten rods.",
+   learn=dict(intro="In this part we learn 3 words: mixed number, interval, midpoint.",
+              point="Every whole on the line is split the same way as 0 to 1, so a mixed number is the wholes we pass plus the intervals into the next whole."))
+finish(L)

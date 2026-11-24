@@ -364,8 +364,7 @@ def tower(cols, s=64, write=False):
     for i, c in enumerate(cols):
         y = 4 + i * s
         b += f'<rect x="30" y="{y}" width="{s}" height="{s}" fill="{c or "white"}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
-    b += f'<rect x="{30+s*0.3}" y="{4-10}" width="{s*0.4}" height="10" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>'
-    out = svg._svg(60 + s, 8 + len(cols) * s, b.replace('y="-6"', 'y="0"'))
+    out = svg._svg(60 + s, 8 + len(cols) * s, b)
     return W(out) if write else nc(out)
 
 
@@ -428,3 +427,69 @@ def digital(txt, w=250, h=110, fs=36):
 
 def boxes_on_balance(tip="left"):
     return balance(["book"], ["can"], tip)
+
+
+def dial2(value, maxv=1000, major=100, minor=50, unit="g", r=120, label_every=None, fs=22):
+    """a kitchen scale with a round dial: 0 at the top, clockwise; a red pointer at value; numbers inside the marks."""
+    cx, cy = r + 24, r + 44
+    b = (f'<rect x="{cx-r*.8:.1f}" y="4" width="{r*1.6:.1f}" height="16" rx="8" fill="#c9d3de" stroke="{INK}" stroke-width="2.5" data-cell="0"/>'
+         f'<rect x="{cx-12}" y="20" width="24" height="{cy-r-30}" fill="#c9d3de" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+         f'<circle cx="{cx}" cy="{cy}" r="{r+16}" fill="#dfe6ee" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>')
+    le = label_every or major
+    n = int(round(maxv / minor))
+    for i in range(n):
+        v = i * minor
+        a = math.radians(360 * v / maxv - 90)
+        bigm = abs(v / major - round(v / major)) < 1e-9
+        r1 = r - (18 if bigm else 10)
+        b += (f'<line x1="{cx+r*math.cos(a):.1f}" y1="{cy+r*math.sin(a):.1f}" x2="{cx+r1*math.cos(a):.1f}" '
+              f'y2="{cy+r1*math.sin(a):.1f}" stroke="{INK}" stroke-width="{3 if bigm else 1.6}"/>')
+        if abs(v / le - round(v / le)) < 1e-9:
+            b += T(cx + (r - 38) * math.cos(a), cy + (r - 38) * math.sin(a) + fs * 0.36, f"{v:,g}".replace(",", ","), fs)
+    b += T(cx, cy + r * 0.45, unit, 26, fill="#555")
+    if value is not None:
+        a = math.radians(360 * value / maxv - 90)
+        b += (f'<line x1="{cx}" y1="{cy}" x2="{cx+(r-14)*math.cos(a):.1f}" y2="{cy+(r-14)*math.sin(a):.1f}" '
+              f'stroke="{RED}" stroke-width="5" stroke-linecap="round"/>')
+    b += f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}" data-cell="0"/>'
+    return nc(svg._svg(2 * cx, cy + r + 22, b))
+
+
+def plates4(counts, kind="counter", r=62, s=34, gap=18, empty=False, ghost=None):
+    """4 big round plates in a row, counts[i] pictures on each. empty=True: plates to draw on.
+    ghost = index of a plate drawn dashed with '?' (the rest of the whole, not shown)."""
+    b = ""
+    for i in range(4):
+        cx, cy = 6 + r + i * (2 * r + gap), 6 + r
+        dash = ' stroke-dasharray="8 6"' if ghost is not None and i != ghost else ""
+        b += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="#888" stroke-width="3"{dash} data-cell="0"/>'
+        if empty:
+            continue
+        if ghost is not None and i != ghost:
+            b += T(cx, cy + 14, "?", 40, fill="#888")
+            continue
+        n = counts[i]
+        per = 2 if n <= 4 else 3
+        rows = (n + per - 1) // per
+        for j in range(n):
+            rr, cc = j // per, j % per
+            inrow = min(per, n - rr * per)
+            x = cx + (cc - (inrow - 1) / 2) * (s + 4)
+            y = cy + (rr - (rows - 1) / 2) * (s + 4)
+            b += draw(kind, x, y, s) if kind in SHAPE_COL else (
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s*0.45:.1f}" fill="{RED}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+                if kind == "counter" else thing(kind, x, y + s * 0.48, s))
+    out = svg._svg(12 + 4 * 2 * r + 3 * gap, 12 + 2 * r, b)
+    return W(out) if empty else nc(out)
+
+
+def loose(n, kind="counter", s=40, per=6, gap=10):
+    """n pictures in rows (the whole, before sharing)."""
+    b = ""
+    for j in range(n):
+        x, y = 6 + s / 2 + (j % per) * (s + gap), 6 + s / 2 + (j // per) * (s + gap)
+        b += (f'<circle cx="{x}" cy="{y}" r="{s*0.45}" fill="{RED}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+              if kind == "counter" else thing(kind, x, y + s * 0.48, s))
+    rows = (n + per - 1) // per
+    return nc(svg._svg(12 + min(n, per) * (s + gap) - gap, 12 + rows * (s + gap) - gap, b))
