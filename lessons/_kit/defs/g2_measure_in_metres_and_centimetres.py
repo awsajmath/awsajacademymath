@@ -1,0 +1,210 @@
+"""G2 · Measure in metres and centimetres.
+Sources: WRM Y3 Spring Block 2 (Length and perimeter) Step 1 teaching slides, worksheet, TA pre-teach, answers and its
+Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_yb16.py): lines and classroom objects above a
+centimeter ruler with red dashed lines from their ends, a ruler with a start dot to draw on, and a tall meter stick
+(a mark every 10 cm) beside a bookcase, plant or door. Lengths are written as ___ cm or ___ m and ___ cm (no converting)."""
+import svg
+from lessons import BOX, SBOX, choices, coins_svg, _gd
+from defs._cc_b2 import frame, finish, sheet_guide, warm_guide
+from defs._yb16 import on_ruler, draw_on, tall, icon, beside_ruler
+
+RU = lambda s, e, obj="pencil", n=15: {"k": "ruler", "unit": "cm", "length": n, "start": s, "end": e, "object": obj}
+CM = lambda: frame(f'{BOX} cm')
+MCM = lambda: frame(f'{BOX} m and {BOX} cm')
+pic = lambda s: f'<div class="vis">{s}</div>'
+
+L = dict(
+    id="G2_Measure_in_metres_and_centimetres", warm_h=30, check_h=46,
+    tools=["ruler", "numberline", "convert", "grid"],
+    grade="Grade 2",
+    title="Measure in metres and centimetres",
+    ican="I can measure lengths in centimeters, and in meters and centimeters.",
+    ccss="2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
+    wrm="WRM Year 3 · Spring Block 2 · Step 1",
+    student_intro="In this lesson we will measure lengths in centimeters. We will measure tall things in meters and centimeters.",
+    warm4=[
+        dict(q='<p class="big">8 + 7 =</p>', a="15", slide="8 + 7 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Count the dirhams.{pic(coins_svg([10, 10, 5, 1]))}{frame(f"{BOX} dirhams")}', a="26 dirhams",
+             slide="Count the dirhams: 10 dh, 10 dh, 5 dh, 1 dh.", strand="Money", when="last term"),
+        dict(q=f'Write the multiplication.{pic(svg.dot_array(3, 5, r=12, gap=34))}{frame(f"3 × 5 = {BOX}")}', a="15",
+             slide="3 rows of 5. 3 × 5 = ___", strand="Multiply", when="last month"),
+        dict(q='<p class="big">54 − 27 =</p>', a="27", slide="54 − 27 = ___", strand="Add and subtract", when="last term", calc=True),
+    ],
+    prereq=[
+        dict(q=f'Find the length.{pic(on_ruler(6, kind="pencil", n=8, mm=False))}{CM()}', a="6 cm", slide="How long is the pencil? ___ cm"),
+        dict(q=f'Circle the longer length.{choices(["1 m", "1 cm"])}', a="1 m", slide="Which is longer: 1 m or 1 cm?"),
+        dict(q=f'Write how many centimeters are in 1 meter.{frame(f"{BOX} cm")}', a="100 cm", slide="1 m = ___ cm"),
+    ],
+    intro=dict(
+        vocab=[("centimeter", "a small unit of length (cm)"), ("meter", "a long unit of length (m): 1 m = 100 cm"),
+               ("length", "how long something is")],
+        svg=on_ruler(7, color="green", n=10),
+        rule="Line up the start with 0. Read the number at the end. For long things, use a meter stick.",
+        stem="The ___ is ___ cm long.",
+    ),
+    ido=[
+        dict(prompt="Find the length of the green line.", svg=on_ruler(7, color="green", n=10), work=CM(), a="7 cm"),
+        dict(prompt="Find the length of the blue line.", wide=True, svg=on_ruler(13, color="blue", n=15), work=CM(), a="13 cm"),
+        dict(prompt="Find the height of the bookcase.", svg=tall(160, "bookcase"), work=MCM(), a="1 m and 60 cm"),
+    ],
+    wedo=[
+        dict(prompt="Find the length of the paintbrush.", wide=True, svg=on_ruler(12, kind="brush", n=15), work=CM(), a="12 cm"),
+        dict(wide=True, prompt="Draw a line 9 cm long. Start at the dot.", svg=draw_on(10), work="", a="a line from 0 to 9 cm"),
+        dict(wide=True, prompt="Tiny says, “The eraser is 6 cm long.” Is Tiny right? Circle.", svg=on_ruler(5, kind="eraser", start=1, n=8),
+             work=choices(["Yes", "No"]) + frame(f'The eraser is {BOX} cm long.'), a="No. It starts at 1, not 0. It is 5 cm long."),
+        dict(prompt="Find the height of the plant.", svg=tall(130, "plant"), work=MCM(), a="1 m and 30 cm"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find the length of the red line.", svg=on_ruler(5, color="red", n=8), work=CM(), a="5 cm"),
+        dict(stars=1, prompt="Find the length of the crayon.", svg=on_ruler(8, kind="crayon", n=10), work=CM(), a="8 cm"),
+        dict(stars=1, prompt="Circle the tool to measure the door.", svg=icon("door"), work=choices(["ruler", "meter stick"]), a="meter stick"),
+        dict(stars=2, prompt="Find the length of the marker.", wide=True, svg=on_ruler(11, kind="marker", n=14), work=CM(), a="11 cm"),
+        dict(stars=2, prompt="Find the height of the door.", svg=tall(190, "door"), work=MCM(), a="1 m and 90 cm"),
+        dict(stars=2, prompt="Draw a line 12 cm long. Start at the dot.", wide=True, svg=draw_on(14), work="", a="a line from 0 to 12 cm"),
+        dict(stars=3, prompt="Circle the best estimate for the height of a classroom door.", svg=icon("door"),
+             work=choices(["20 cm", "2 m", "20 m"]), a="2 m"),
+        dict(stars=3, prompt="The straw starts at 4. Find its length.", wide=True, svg=on_ruler(9, kind="straw", start=4, n=15), work=CM(),
+             a="9 cm (from 4 to 13)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the length of the purple line.", svg=on_ruler(9, color="purple", n=12), work=CM(), a="9 cm"),
+        dict(wide=True, prompt="Circle the tool to measure the bookcase.", svg=beside_ruler("bookcase"),
+             work=choices(["ruler", "meter stick"]), a="meter stick (the ruler is too short)"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 1 · Measure in metres and centimetres"
+L["guide_url"] = "https://drive.google.com/file/d/1QSPdzx44XTmJ9PK6lBMsO63wL30SuQwT/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Line the object up with 0 and read the end to the nearest centimeter; for long things use a meter stick and write ___ m and ___ cm: “The ___ is ___ cm long.”</p>
+<div class="dnm"><b>Do not miss:</b> start at 0, not at the end of the ruler. The small lines are millimeters: we do not need them today. 1 m = 100 cm.</div>
+<h4>Key model</h4><p>A real ruler and a meter stick (or tape) beside a 1 m = 100 cm strip.</p>
+<h4>Avoid</h4><p>Converting meters to centimeters, and decimals (1.2 m). Say “1 m and 20 cm”.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: add facts, money, multiply, subtract 2-digit numbers.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Measure from 0 with a ruler (Grade 1 and 2).</li><li>1 m is longer than 1 cm.</li><li>1 m = 100 cm.</li></ul>
+<div class="dnm"><b>Gate:</b> if students start at the end of the ruler, not 0, fix this first with a real ruler and a pencil.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>centimeter</b> = a small unit of length (cm)</li><li><b>meter</b> = a long unit (m): 1 m = 100 cm</li><li><b>length</b> = how long something is</li></ul>
+<h4>Teacher words</h4><ul><li>“Where do you start on the ruler?”</li><li>“What is the length to the nearest centimeter?”</li><li>“Would you measure the classroom in cm or m? Why?”</li></ul>
+<h4>Routine</h4><p>Point to 0, line up, read the end, say the stem, write ___ cm. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>A short line from 0: 7 cm.</li><li>A longer line: 13 cm. Name the small lines as millimeters and ignore them.</li><li>A bookcase is too tall for a ruler: use a meter stick. 1 m and 60 cm.</li></ol>
+<h4>Watch for</h4><ul><li><b>Starting at the end of the ruler:</b> “Line the start up with 0.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to 0 and the end, B says “The ___ is ___ cm long.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>Reading the end number when the object starts at 1:</b> “Where does it start? Count the centimeters.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers and a meter stick on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: line up with 0, read to the nearest cm, write ___ cm. Leave the meter stick heights and the ★★★ problems for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Purple line: 9 cm. Shows: measures from 0.</li><li>Bookcase: meter stick. Shows: chooses a longer tool for a long length.</li></ul>
+<h4>Show call</h4><p>Show a line lined up at 2, not 0. “Is this measured correctly? What should we do?”</p>""",
+    "Sheet": sheet_guide("“The ___ is ___ cm long.” “The ___ is ___ m and ___ cm tall.” “It is too long for a ruler, so I use a meter stick.”",
+                         "Rulers, a meter stick or tape, and a 1 m = 100 cm strip."),
+}
+L["warm_guide"] = warm_guide(["add facts", "money", "multiply", "subtract 2-digit numbers"],
+                             "Give counters for box 1, real coins for box 2 and base ten for box 4.")
+L["learn_guide"] = _gd(
+    intro="In this lesson we will measure lengths in centimeters. We will measure tall things in meters and centimeters.",
+    point="We measure from 0 because 0 is where the length starts. A meter is 100 centimeters, so long things need a meter stick.",
+    ell="Pre-teach centimeter, meter, length with a real ruler and meter stick. Frame: “The ___ is ___ cm long.”",
+    student="“I start at 0. The ___ is ___ cm long.” Choral, partner, alone.",
+    tier2="Real ruler in hand. Point to 0, then slide the object to 0, then read the end.",
+    watch="Students who start at the end of the ruler. Response: “Where is 0? Line the start up with 0.”")
+
+finish(L, {
+    "prereq": [
+        dict(intro="In this problem we find the length of the pencil.", point="Start at 0 and read the end: 6 cm.",
+             steps=["Find 0.", "Follow the red line at the tip.", "Read 6."],
+             ell="Frame: “The pencil is ___ cm long.”", tier2="Count the centimeter spaces with a finger: 1, 2 ... 6.",
+             watch="Reading 8 (the last number on the ruler). Response: “Read the number at the red line.”", tools=[RU(0, 6)],
+             stuck="Gate: practice “start at 0” with a real ruler and pencil."),
+        dict(intro="In this problem we compare 1 meter and 1 centimeter.", point="A meter is much longer: 100 centimeters fit in it.",
+             ell="Show a meter stick and a 1 cm cube. Frame: “___ is longer.”", tier2="Hold the cube beside the meter stick.",
+             watch="Circling 1 cm because the numbers are the same. Response: “Same number, different unit. Which unit is bigger?”",
+             tools=[{"k": "convert", "pair": "m-cm", "rows": [1]}]),
+        dict(intro="In this problem we write how many centimeters are in 1 meter.", point="1 m = 100 cm.",
+             ell="Choral: “1 meter is 100 centimeters.”", tier2="Count along the meter stick in 10s to 100.",
+             watch="Writing 10. Response: “Count the 10s on the meter stick: 10, 20 ... 100.”",
+             tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+    ],
+    "ido": [
+        dict(intro="In this problem we measure the green line.", point="The line starts at 0 and ends at 7: 7 cm. Each space is 1 cm.",
+             steps=["Check the start is at 0.", "Follow the red line at the end.", "Read 7.", "Say “The line is 7 cm long.”"],
+             say="“Where does it start? Where does it end?”", student="“The line is 7 cm long.”",
+             ell="Point to 0 and the end mark. Frame: “The line is ___ cm long.”", tier2="Count the 7 spaces with a finger.",
+             watch="Counting the marks, not the spaces (writing 8). Response: “Count the jumps from 0.”", tools=[RU(0, 7)]),
+        dict(intro="In this problem we measure a longer line.", point="Read the big numbers only: 13 cm. The small lines are millimeters.",
+             steps=["Start at 0.", "Follow the red line to the end.", "Read the big number: 13.", "Ignore the small lines."],
+             say="“Those small lines are millimeters. We do not need them today.”", student="“The line is 13 cm long.”",
+             ell="Point to a big number and a small line. Frame: “The big numbers are centimeters.”",
+             tier2="Cover the small lines with a strip of paper.", watch="Counting small lines as centimeters. Response: “Read the big numbers.”",
+             tools=[RU(0, 13, "ribbon")]),
+        dict(intro="In this problem we measure a tall bookcase.", point="The bookcase is too tall for a ruler. 1 m, then 6 tens of cm more: 1 m and 60 cm.",
+             steps=["Find 1 m on the stick.", "Count on in 10s: 10, 20 ... 60.", "Write 1 m and 60 cm."],
+             say="“A ruler is too short. We use a meter stick.”", student="“The bookcase is 1 m and 60 cm tall.”",
+             ell="Frame: “The ___ is ___ m and ___ cm tall.”", tier2="Count each 10 cm mark above 1 m with a finger.",
+             watch="Writing 160 m or 1 m and 6 cm. Response: “Each mark is 10 cm. Count in 10s.”",
+             tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we measure the paintbrush.", point="It starts at 0 and ends at 12: 12 cm.",
+             steps=["Check the start is at 0.", "Follow the red line.", "Read 12."],
+             ell="Partners: A points to 0 and the end, B says the length.", tier2="Real brush on a real ruler.",
+             watch="Reading where the brush is thickest. Response: “Read the very end, at the red line.”", tools=[RU(0, 12, "stick")]),
+        dict(intro="In this problem we draw a line 9 cm long.", point="Start at 0, put a dot at 9, join the dots with a ruler.",
+             steps=["Put the pencil on the dot at 0.", "Find 9 and make a mark.", "Join the dot and the mark."],
+             ell="Frame: “I start at 0. I stop at 9.”", tier2="Put a sticker on the 9 cm mark first.",
+             watch="Starting at the end of the ruler. Response: “The line starts at the dot, at 0.”", tools=[RU(0, 9, "ribbon")]),
+        dict(intro="In this problem we check Tiny's answer.", point="The eraser starts at 1, so 6 is not its length. From 1 to 6 is 5 cm.",
+             steps=["Find the start: 1.", "Find the end: 6.", "Count the spaces: 5.", "Circle No."],
+             say="“Tiny says 6 cm. Where does the eraser start?”", student="“No. It starts at 1, so it is 5 cm long.”",
+             ell="Frame: “Tiny is not right because it starts at ___.”", tier2="Hop a finger from 1 to 6 and count the hops.",
+             watch="Agreeing with Tiny. Response: “Is the start at 0? Count the centimeters.”", tools=[RU(1, 6, "stick")]),
+        dict(intro="In this problem we measure the plant.", point="Past 1 m by 3 tens of cm: 1 m and 30 cm.",
+             steps=["Follow the red line to the stick.", "Find 1 m.", "Count on in 10s: 10, 20, 30."],
+             ell="Frame: “The plant is ___ m and ___ cm tall.”", tier2="Forced choice: “1 m and 30 cm, or 1 m and 3 cm?”",
+             watch="Writing 1 m and 3 cm. Response: “Each mark is 10 cm. Count 10, 20, 30.”",
+             tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+    ],
+    "youdo": [
+        dict(intro="Find the length of the red line.", point="0 to 5: 5 cm.",
+             steps=["1. Check the start is at 0.", "2. Follow the red line at the end.", "3. Write the number."],
+             tell="“Start at 0. Read the number at the end.”", ell="Frame: “The line is ___ cm long.”",
+             tier2="Count the spaces with a finger.", watch="Writing 8 (the last number). Response: “Read the end of the line.”", tools=[RU(0, 5, "ribbon")]),
+        dict(intro="Find the length of the crayon.", point="0 to 8: 8 cm.",
+             steps=["1. Check the start is at 0.", "2. Follow the red line at the tip.", "3. Write the number."],
+             tell="“Look at the tip, not the middle.”", ell="Frame: “The crayon is ___ cm long.”",
+             tier2="Real crayon on a ruler.", watch="Reading at the paper band. Response: “Read the very end.”", tools=[RU(0, 8, "crayon")]),
+        dict(intro="Circle the tool to measure the door.", point="A door is about 2 m tall. A ruler is too short.",
+             steps=["1. Think: is the door short or tall?", "2. Tall things need a long tool.", "3. Circle meter stick."],
+             tell="“Is the ruler long enough?”", ell="Frame: “It is too long for a ruler, so I use a meter stick.”",
+             tier2="Hold a ruler and a meter stick by the real door.", watch="Circling ruler. Response: “How many rulers would you need?”"),
+        dict(intro="Find the length of the marker.", point="0 to 11: 11 cm.",
+             steps=["1. Check the start is at 0.", "2. Follow the red line.", "3. Read the big number."],
+             tell="“Read the big numbers. Ignore the small lines.”", ell="Frame: “The marker is ___ cm long.”",
+             tier2="Cover the small lines.", watch="Reading 12 at the cap. Response: “Follow the red line down.”", tools=[RU(0, 11, "stick")]),
+        dict(intro="Find the height of the door.", point="1 m, then 9 tens of cm: 1 m and 90 cm.",
+             steps=["1. Follow the red line to the stick.", "2. Find 1 m.", "3. Count on in 10s.", "4. Write m and cm."],
+             tell="“Each mark is 10 cm. Start counting at 1 m.”", ell="Frame: “The door is ___ m and ___ cm tall.”",
+             tier2="Count the marks with a finger: 10, 20 ... 90.", watch="Writing 2 m. Response: “Is the red line at 2 m, or just below?”",
+             tools=[{"k": "convert", "pair": "m-cm", "rows": [1, 2]}]),
+        dict(intro="Draw a line 12 cm long.", point="Start at the dot at 0. Stop at 12.",
+             steps=["1. Put the pencil on the dot.", "2. Mark 12.", "3. Join the dot and the mark."],
+             tell="“Hold the ruler still with one hand.”", ell="Frame: “I start at 0. I stop at 12.”",
+             tier2="Put a sticker on 12 first.", watch="Stopping at 11 or 13. Response: “Read the number under your mark.”", tools=[RU(0, 12, "ribbon")]),
+        dict(intro="Circle the best estimate for the height of a classroom door.", point="A door is taller than a child: about 2 m.",
+             steps=["1. Think of a real door.", "2. 20 cm is like a pencil, 20 m is like a big building.", "3. Circle 2 m."],
+             tell="“Picture each length. Which one fits a door?”", ell="Frame: “A door is about ___.”",
+             tier2="Show 20 cm on a ruler and 2 m with two meter sticks.", watch="Circling 20 m (the bigger number). Response: “20 m is longer than our classroom.”",
+             reveals="Has a sense of 1 m and 1 cm."),
+        dict(intro="The straw starts at 4. Find its length.", point="From 4 to 13 is 9 cm.",
+             steps=["1. Find the start: 4.", "2. Find the end: 13.", "3. Count the spaces: 9."],
+             tell="“It does not start at 0. Count the centimeters.”", ell="Frame: “It starts at ___. It ends at ___. It is ___ cm long.”",
+             tier2="Hop a finger from 4 and count the hops.", watch="Writing 13 (the end number). Response: “Start at 4. Count the jumps.”",
+             tools=[RU(4, 13, "stick")], reveals="Measures when the object does not start at 0."),
+    ],
+    "exit": [
+        dict(intro="Find the length of the purple line.", point="0 to 9: 9 cm.",
+             ell="Read aloud. Frame: “The line is ___ cm long.”", tier2="Allow a real ruler.",
+             watch="Writing 10 or 12. Note who reads the last number.", reveals="Measures from 0 to the nearest cm.", tools=[RU(0, 9, "ribbon")]),
+        dict(intro="Circle the tool to measure the bookcase.", point="A bookcase is too tall for a ruler: use a meter stick.",
+             ell="Frame: “I use a ___ because ___.”", tier2="Forced choice by pointing.",
+             watch="Circling ruler. Note it.", reveals="Chooses a longer tool for a long length."),
+    ],
+})
