@@ -86,7 +86,7 @@ L = dict(
         dict(wide=True, prompt="A jug has 1 L of juice. Sara pours 3 cups. Each cup is 200 mL. Find the juice left.",
              svg=bm("1,000 mL", [200, 200, 200, "?"], widths=[200, 200, 200, 400]), work=frame(f'{BOX} mL'), a="400 mL (3 × 200 = 600, 1,000 − 600 = 400)"),
         dict(wide=True, prompt="School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
-             svg=vstack(svg_clock(7, 15, r=95), open_line([("?", 0), ("7:15", 20)], [None], W=360)), work=frame(f'{BOX} a.m.'), a="6:55 a.m."),
+             svg=vstack(svg_clock(7, 15, r=95), open_line([("?", 0), ("7:15", 20)], ["20 min"], W=360)), work=frame(f'{BOX} a.m.'), a="6:55 a.m."),
     ],
 )
 

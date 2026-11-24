@@ -565,11 +565,11 @@ def _cell(p, n, cls='', stars=None):
         head = f'<div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
         F = ANS_H.get(GRADE, 15) / 1.35
         side, ok = _answers(rest, GRADE, 70) if 'class="box' in rest else (rest, True)
-        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:max\()?calc\(([0-9.]+)mm', side)]
+        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
         if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side:
             return f'<div class="cell {cls} full">{head}<div class="pw">{pic}<div class="pwork">{side}</div></div></div>'
         side, ok = _answers(rest, GRADE, 96) if 'class="box' in rest else (rest, True)
-        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:max\()?calc\(([0-9.]+)mm', side)]
+        fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
         if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side and 'ex' in cls.split():
             return f'<div class="cell {cls} full">{head}<div class="pw pwr">{pic}<div class="pwork">{side}</div></div></div>'
         below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
@@ -900,8 +900,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
-            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:max({em:.2f}em, {FD:.2f}mm)">{m.group(2)}</span>', html)
-        fsz = f'max(calc({f:.2f}mm * var(--k)), {min(f, lo):.2f}mm)' if digits else f'calc({f:.2f}mm * var(--k))'
+            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', html)
+        fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
 
