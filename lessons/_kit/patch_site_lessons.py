@@ -253,6 +253,16 @@ else:
     app = drop_fn(drop_fn(app, 'CustomLessonBox'), 'ReadyBadge')
     k = app.index('/*READY_CHIP*/') if '/*READY_CHIP*/' in app else app.index('function ResBadge(')
     app = app[:k] + READY_MENU + app[k:]
+# CCSS build rows whose lesson is built (READY): no "still to be made" text; unbuilt ones keep it
+_H = 'items[0].build?"CCSS BUILD · LESSON STILL TO BE MADE"'
+if _H in app:
+    app = app.replace(_H, 'items[0].build?(custom?"CCSS BUILD · READY":"CCSS BUILD · LESSON STILL TO BE MADE")', 1)
+insert('React.createElement(ResLessonBlock,{data:d,', 'ready:!!custom,')
+if 'function ResLessonBlock({data,title,showHeader,unitName})' in app:
+    app = app.replace('function ResLessonBlock({data,title,showHeader,unitName})', 'function ResLessonBlock({data,title,showHeader,unitName,ready})', 1)
+_B = 'data.build?"This CCSS lesson is not in White Rose and still needs to be made.'
+if _B in app and 'data.build&&ready?' not in app:
+    app = app.replace(_B, 'data.build&&ready?"This CCSS lesson is built: open it from the ▶ READY box above (Presentation, Student sheet, Extra Practice). The Twinkl search and the MW4K sheets below are extra practice.":' + _B, 1)
 # support-lesson paperclips also show the READY box first
 insert('function SupportPillBase({p}){const pop=useResPopover();', 'const clR=customLesson(p.lookupTag||p.tag,p.name);')
 insert('React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:p.name,', 'custom:clR,')
