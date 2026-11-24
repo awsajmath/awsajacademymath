@@ -598,3 +598,22 @@ def pfrac(a_, b, op="+", bars_=False, lists=False, prompt=None, **kw):
     d["a"] = frac_ans(a, b, op)
     d.update(kw)
     return d
+
+
+# ---------------------------------------------------------------- K and G1 pictures
+KRED, KYEL, KBLU = "#d62828", "#f2c300", "#2f6fd1"
+
+
+def nd_rows(a, b, r=22, gap=56, ring=True):
+    """near double: a red counters on top, b yellow below, lined up from the left; the 1 extra counter ringed
+    (dashed blue) so the double and the 1 more (or 1 less) show."""
+    body = ""
+    for row, (n, c) in enumerate(((a, KRED), (b, KYEL))):
+        for i in range(n):
+            cx, cy = 8 + r + i * gap, 8 + r + row * (2 * r + 22)
+            body += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="2.2"/>'
+    if ring and a != b:
+        row, i = (0, a - 1) if a > b else (1, b - 1)
+        cx, cy = 8 + r + i * gap, 8 + r + row * (2 * r + 22)
+        body += f'<circle cx="{cx}" cy="{cy}" r="{r + 9}" fill="none" stroke="{KBLU}" stroke-width="3.4" stroke-dasharray="7 5"/>'
+    return svg._svg(16 + 2 * r + (max(a, b) - 1) * gap + 10, 16 + 4 * r + 22 + 10, body)
