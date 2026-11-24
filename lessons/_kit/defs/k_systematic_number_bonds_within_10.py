@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Ten frame or a row of double-sided counters: turn one over each time.</p>
 <h4>Avoid</h4><p>Accepting a list in random order as “all of them”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), 1 less (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Read a bar model: 6 + 3 = 9 (fact family flashback).</li><li>Count dots: 7.</li><li>Read a bond from a ten frame: 5 and 2 make 7.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find the whole: 6 and 3 make 9.</li><li>Count dots: 7.</li><li>Read a bond from a ten frame: 5 and 2 make 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to a number are not known at all, this step is too soon. Secure number bonds within 10 first. Here we only put them in order.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond</b> = 2 parts that make a number</li><li><b>in order</b> (systematic) = one step at a time</li><li><b>all</b> = none missing</li></ul>
 <h4>Teacher words</h4><ul><li>“Start with all red. What bond do you see?”</li><li>“Turn over 1 counter. What bond now?”</li><li>“What comes next? How do you know?”</li><li>“Have we found them all? How do you know?”</li></ul>
@@ -131,9 +131,9 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     ell="Point to each picture as you read. Frames: “There are ___.” “___ is smaller.”",
     tier2="Touch each counter once; trace each shape with a finger; find both numbers on a number track; count backwards from 61 on the hundred square.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we read a bar model: 6 and 3.", steps=['Point to the parts: 6 and 3.', 'Count on from 6: 7, 8, 9.', 'Write 9.'], tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}],
-        point="Read a bar model: whole on top, parts below.", say="“6 plus 3 is equal to?”", tier2="Count on from 6.",
-        ell="Run your finger along the long bar: “whole.” Tap each short bar: “part, part.” Frame: “6 plus 3 is equal to ___.”", watch="Writing 3 (the difference). Response: “Plus means put together. Count on from 6: 7, 8, 9.”"),
+    _gd(intro="In this problem the parts are 6 and 3. We find the whole.", steps=['Point to the parts: 6 and 3.', 'Count on from 6: 7, 8, 9.', 'Write 9 in the whole.'], tools=[{"k": "partwhole", "whole": "?", "parts": [6, 3], "answer": 9}],
+        point="The 2 parts together make the whole.", say="“6 plus 3 is equal to?”", tier2="Count on from 6.",
+        ell="Big circle gesture for “whole”, cupped hands for “part”. Frame: “6 plus 3 is equal to ___.”", watch="Writing 3 (the difference). Response: “Plus means put together. Count on from 6: 7, 8, 9.”"),
     _gd(intro="In this problem we count the dots.", steps=['Touch each dot once.', 'Say the last number: 7.', 'Write 7.'], tools=[{"k": "dotcards", "n": 7}],
         point="Count a dot pattern.", say="“How many dots? Can you see 2 parts?”", watch="Counting a dot twice. Response: “Touch each dot once as you count.”",
         ell="Teach “touch and count”: touch each dot once. Frame: “There are ___ dots.”", tier2="Put a counter on each dot as they count, or cross each dot off."),
