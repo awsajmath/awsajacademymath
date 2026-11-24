@@ -263,10 +263,11 @@ def build_html(L):
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
+    skip = set(L.get('sheet_skip', ()))                                    # PK4: class-activity parts stay on the slides only
     # ---- Learn (stays with the support strip)
     I = L['intro']
     chips = ''.join(f'<span class="chip"><b>{w}</b> = {m}</span>' for w, m in I['vocab'])
-    blk(f'<div class="remember keep" data-q="learn"><div class="words">{chips}<div class="rule">Rule: {I["rule"]}</div>'
+    if 'learn' not in skip: blk(f'<div class="remember keep" data-q="learn"><div class="words">{chips}<div class="rule">Rule: {I["rule"]}</div>'
         f'<div class="stem">Say it: “{I["stem"]}”</div></div></div>' + L.get('support_p2', ''), newpage=True)
     # ---- I Do / We Do / You Do: the bar travels with the first row of its section
     def section(bar, cells, per=2):
@@ -277,9 +278,9 @@ def build_html(L):
         cls = 'cell full' if p.get('wide') else 'cell'
         work = p.get('work') or (f'<div class="bigline">{H.escape(p["big"])}</div>' if p.get('big') else '')
         return f'<div class="{cls}"><div class="qh"><span class="num">{n}</span><span class="prompt">{p["prompt"]}</span></div><div class="gapfill"></div>{work}<div class="gapfill"></div></div>'
-    section('<div class="bar sec-ido">I Do<span class="hint">Watch. Then write it with me.</span></div>',
+    if 'ido' not in skip: section('<div class="bar sec-ido">I Do<span class="hint">Watch. Then write it with me.</span></div>',
             [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'ido-{i}') for i, p in enumerate(L['ido'])])
-    section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
+    if 'wedo' not in skip: section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
             [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'wedo-{i}') for i, p in enumerate(L['wedo'])])
     ys = L['youdo']
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),

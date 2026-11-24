@@ -17,7 +17,7 @@ import render_html as R
 from lessons import LESSONS, FRESH
 
 SITE = os.path.abspath(os.path.join(B, '..'))          # the repo's lessons/ folder
-GRADE_ID = {'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
+GRADE_ID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 REDRAW_KEYS = set()                                   # image keys (file name without .png) to always redraw
 
 
