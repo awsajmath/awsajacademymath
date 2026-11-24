@@ -8,8 +8,8 @@ from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b2 import (cmpb as cmp, bm, measure_set, frame, vis, pick, finish, sheet_guide, warm_guide)
 
 PM = pick("+", "−")
-OP = lambda a, b, u: frame(f'{a} {PM} {b} = ?') + frame(f'? = {BOX} {"in" if u == "inches" else u}')   # circle + or −
-EQ = lambda e, u: frame(e) + frame(f'? = {BOX} {"in" if u == "inches" else u}')
+OP = lambda a, b, u: f'<p class="big">{a} {PM} {b} = ?</p>' + frame(f'? = {BOX} {"in" if u == "inches" else u}')   # circle + or −
+EQ = lambda e, u: f'<p class="big">{e}</p>' + frame(f'? = {BOX} {"in" if u == "inches" else u}')
 BAR = lambda a, b, d=None, u="": {"k": "barmodel", "mode": "compare", "bars": [{"label": a[0], "value": a[1]}, {"label": b[0], "value": b[1]}], "diff": "?", "unit": u, "answer": d}
 NL = lambda a, b, j: {"k": "numberline", "from": a, "to": b, "step": 1, "labels": [a, b], "jumps": j}
 

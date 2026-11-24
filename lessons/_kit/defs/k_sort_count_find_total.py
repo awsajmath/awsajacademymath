@@ -63,7 +63,7 @@ L = dict(
         dict(q=f'Count. How many?{vis(row("bear", 6, s=34))}{big("{B}")}', a="6", slide="Count the bears. How many?"),
         dict(q=f'Circle the one that is <b>not</b> an apple.{vis(svg.side_by_side(row("apple", 2, s=40), row("car", 1, s=40, col=BLU), row("apple", 1, s=40), gap=6))}',
              a="the car", slide="Circle the one that is not an apple."),
-        dict(q=f'Count all.{vis(row("ball", 3, s=34, col=YEL, add=2))}{big("3 + 2 = {B}")}', a="5", slide="3 balls and 2 balls. How many in all?"),
+        dict(q=f'Count all.{vis(row("ball", 3, s=34, col=YEL, add=2))}{big("{B}")}', a="5", slide="3 balls and 2 balls. How many in all?"),
     ],
     intro=dict(
         vocab=[("sort", "put the same things together"), ("group", "things that are the same"), ("total", "how many in all")],

@@ -5,7 +5,7 @@ match pattern blocks into a colored, then an outline-only, flower template), the
 number-shape outlines, visualize a 3-D model) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack, balance
-from defs._pk_b8 import (V, P, C, draw, shp, opts, grid2, pic, house, rocket, boat, rect, tri_up, tri_dn, trap, trap_dn, hexa, H3,
+from defs._pk_b8 import (set_warm, V, P, C, draw, shp, opts, grid2, pic, house, rocket, boat, rect, tri_up, tri_dn, trap, trap_dn, hexa, H3,
                          W4, attach, guide, WARM_GUIDE, crossed, turn_arrow, arrow, C_TRI, C_SQ, C_TRAP, C_HEX, RED, YEL, BLU, ORG)
 
 S = lambda **k: [{"k": "shapes2d", **k}]
@@ -63,7 +63,6 @@ L = dict(
     ican="I can turn a shape to make it fit.",
     ccss="K.G.A.2",
     wrm="WRM Reception · Summer Block 3 · Step 2",
-    warm_domains=["Subtraction", "Mass"],
     prereq=[
         dict(q=f'Circle the square.{V(opts(shp("circle", 90), shp("tri", 96), shp("square", 86)))}', a="the square (on the right)", slide="Circle the square."),
         dict(q=f'Circle the same shape.{V(stack(frame(shp("hex", 100), pad=10, fill="#fff7d6"), opts(shp("square", 80), shp("hex", 90), shp("circle", 84)), gap=24))}',
@@ -120,11 +119,6 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["student_intro"] = "In this lesson we will turn shapes to make them fit."
-L["warm4"] = [
-    W4("5 balloons. 1 pops. Count the balloons left.", crossed("balloon", 5, 1, s=80, gap=20, per=3), "4 balloons", "5 balloons. 1 pops. Count the balloons left.", "Subtraction", "last week"),
-    W4("Circle the <b>heavier</b> one.", balance("sweet", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last term"),
-]
-L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 3 · Step 2 · Rotate shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1Wz325YAwwIyye9E5KxN6VNSBJcEV4lDw/view"
@@ -149,7 +143,6 @@ L["guide"] = guide(
     show_call="Hold up one shape and turn it: “Find the shape that matches mine. Is it still the same shape?”",
     stems="“I need to turn the shape to make it fit.” “It is a ___. It is turned.”",
     support="A real block in the hand for every item. Place the piece almost right and let the child do the last turn.")
-L["warm_guide"] = _gd(**WARM_GUIDE, tier2="Read every box aloud. Act out 5 balloons with 5 children; 1 sits down. Hold a sweet and a brick in your hands.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: turn, fit, match.",
                        point="A turned shape is still the same shape.",
                        ell="Pre-teach with actions: turn (spin a block), fit (push it into the space), match (hold 2 the same side by side).",
@@ -228,3 +221,4 @@ attach(L,
             ell="Frame: “I need to turn the shape to make it fit.”", tier2="Let the child turn a real block.",
             watch="Choosing by color only. Note it; do not correct during the exit ticket."),
     ])
+set_warm(L, "rotate")

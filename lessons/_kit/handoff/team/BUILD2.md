@@ -31,3 +31,4 @@ Rules for every lesson you build:
 - Answer boxes (Tim, 24 Nov, replaces "tall" in Q4): landscape like a picture frame. Height = the grade box height; width = the bigger of the fitted answer width and 1.5 x height (G2: 17 mm tall, at least 26 mm wide).
 - Fill the cell (Tim, 24 Nov): pictures (ten frames, counters, models) scale UP to fill the free space in their cell; choice and answer boxes grow with them. No big empty bands under a small picture.
 - PK warm-up (Tim, 24 Nov): PK uses the same 4 boxes in a 2x2 grid as other grades (not 2).
+- Picture + sentence in one cell (Tim, 24 Nov): stack them, picture big on top (full width), the number sentence below in large type with landscape boxes. Never a small picture beside small text. Digits at least half the box height.

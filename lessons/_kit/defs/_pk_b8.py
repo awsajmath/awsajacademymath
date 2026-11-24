@@ -432,6 +432,7 @@ def tenframe(n, s=54, col=RED, extra=0):
         if i < n: body += f'<circle cx="{x+s/2}" cy="{y+s/2}" r="{s*0.38}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>'
     for j in range(extra):
         body += f'<circle cx="{4+5*s+30+s/2+j*(s*0.95)}" cy="{4+s}" r="{s*0.38}" fill="{col}" stroke="{INK}" stroke-width="1.6"/>'
+    body += '<g data-cell="0"></g>'      # not a write-in grid: the sheet must not size it as number cells
     return svg._svg(8 + 5 * s + (30 + extra * s * 0.95 if extra else 0), 8 + 2 * s, body)
 
 
@@ -497,3 +498,136 @@ def guide(one_line, dnm, model, avoid, warm, check, gate, words, tw, resources, 
 WARM_GUIDE = dict(intro="In this warm-up we practice 2 skills from before.",
                   steps=["Read box 1 aloud.", "Children point, then circle.", "Read box 2 aloud.", "Check the answers together."],
                   point="Warm-up is review, not new learning. Box 1 is easier. Box 2 is harder.")
+
+
+# ---------- 4-box spaced warm-ups (Tim, 24 Nov: PK has 4 boxes in a 2x2 grid; boxes 1-2 easier, 3-4 harder) ----------
+def track_gap(nums, gap, s=74):
+    """a number track with one box empty (a ?)."""
+    body = ""
+    for i, n in enumerate(nums):
+        x = 4 + i * s
+        body += f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        t = "?" if n == gap else n
+        body += f'<text x="{x+s/2}" y="{4+s*0.7}" {_F} font-size="{s*0.55}" font-weight="700" fill="{BLU if n == gap else INK}" text-anchor="middle">{t}</text>'
+    return svg._svg(8 + len(nums) * s, s + 8, body)
+
+
+def socks(n_pairs, odd=True, s=70):
+    """socks in pairs (same color side by side) and one odd sock on its own."""
+    cols = [RED, BLU, GRN, PUR]
+    body, x = "", 4
+    items = [(cols[i], cols[i]) for i in range(n_pairs)]
+    order = []
+    for a, b in items: order += [a, b]
+    if odd: order.insert(2, ORG)
+    for i, c in enumerate(order):
+        cx = 4 + s / 2 + i * (s * 0.8)
+        body += (f'<path d="M{cx-s*0.15},{8} L{cx+s*0.15},{8} L{cx+s*0.15},{s*0.7} L{cx+s*0.32},{s*0.82} Q{cx+s*0.36},{s} {cx+s*0.12},{s*0.98} '
+                 f'L{cx-s*0.15},{s*0.85} Z" fill="{c}" stroke="{INK}" stroke-width="2"/>')
+    return svg._svg(8 + len(order) * s * 0.8 + s * 0.3, s + 8, body)
+
+
+def _warms():
+    from defs._pk_a import dice, hand, balance, container, line_of
+    from defs._pk_b3 import skycard
+    car3 = side(crossed("car", 2, 0, s=70, per=1), arrow(), frame(crossed("car", 3, 0, s=70, per=2), pad=12), gap=26)
+    pat = stack(side(*[shp("circle", 56, c) for c in (RED, BLU, RED, BLU, RED)], gap=12), opts(shp("circle", 60, RED), shp("circle", 60, BLU), gap=40), gap=30)
+    two = lambda a, b, g=50: side(a, b, gap=g)
+    w = {
+        "dice4": (W4("Count the dots.", dice(4, 130), "4", "Count the dots.", "Number", "fluency"), "Touch each dot."),
+        "dice5": (W4("Count the dots.", dice(5, 130), "5", "Count the dots.", "Number", "fluency"), "Touch each dot."),
+        "dice6": (W4("Count the dots.", dice(6, 130), "6", "Count the dots.", "Number", "fluency"), "Touch each dot."),
+        "dice3": (W4("Count the dots.", dice(3, 130), "3", "Count the dots.", "Number", "fluency"), "Touch each dot."),
+        "hand3": (W4("How many fingers?", hand(3, 170), "3", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
+        "hand4": (W4("How many fingers?", hand(4, 170), "4", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
+        "hand5": (W4("How many fingers?", hand(5, 170), "5", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
+        "tf9": (W4("Count the counters.", tenframe(9, 56), "9", "Count the counters.", "Number", "fluency"), "Touch each counter."),
+        "tf6": (W4("Count the counters.", tenframe(6, 56), "6", "Count the counters.", "Number", "fluency"), "Touch each counter."),
+        "stars6": (W4("Count the stars.", line_of("star", 6, s=64, gap=14), "6", "Count the stars.", "Number", "fluency"), "Touch each star."),
+        "cars": (W4("3 cars are parked. 2 more come. Count the cars.", car3, "5 cars (3 and 2 more)", "3 cars are parked. 2 more come. Count the cars.", "Addition", "last week"),
+                 "Count with real toy cars: 3, then 2 more."),
+        "apples": (W4("4 apples. 1 more comes. Count the apples.", side(crossed("apple", 4, 0, s=70, per=2), arrow(), crossed("apple", 1, 0, s=70), gap=26), "5 apples",
+                      "4 apples. 1 more comes. Count the apples.", "Addition", "last week"), "Count on with real fruit."),
+        "ducks": (W4("4 ducks. 1 more comes. Count the ducks.", side(crossed("duck", 4, 0, s=66, per=2), arrow(), crossed("duck", 1, 0, s=66), gap=26), "5 ducks",
+                     "4 ducks. 1 more comes. Count the ducks.", "Addition", "last month"), "Count with 5 children: 4, then 1 more."),
+        "frogs": (W4("4 frogs. 2 more come. Count the frogs.", side(crossed("frog", 4, 0, s=66, per=2), arrow(), crossed("frog", 2, 0, s=66), gap=26), "6 frogs",
+                     "4 frogs. 2 more come. Count the frogs.", "Addition", "last month"), "Count on with counters."),
+        "balloons": (W4("5 balloons. 1 pops. Count the balloons left.", crossed("balloon", 5, 1, s=80, gap=20, per=3), "4 balloons",
+                        "5 balloons. 1 pops. Count the balloons left.", "Subtraction", "last week"), "Act it out: 5 children, 1 sits down."),
+        "cookies": (W4("6 cookies. 2 are eaten. Count the cookies left.", crossed("cookie", 6, 2, s=70, gap=18, per=3), "4 cookies",
+                       "6 cookies. 2 are eaten. Count the cookies left.", "Subtraction", "last week"), "Cover the crossed cookies with your hand."),
+        "apples7": (W4("7 apples. 3 are eaten. Count the apples left.", crossed("apple", 7, 3, s=66, gap=16, per=4), "4 apples",
+                       "7 apples. 3 are eaten. Count the apples left.", "Subtraction", "last month"), "Cover the crossed apples with your hand."),
+        "carsgo": (W4("5 cars. 2 drive away. Count the cars left.", crossed("car", 5, 2, s=70, gap=18, per=3), "3 cars",
+                      "5 cars. 2 drive away. Count the cars left.", "Subtraction", "last month"), "Act it out with toy cars."),
+        "tf12": (W4("Count the counters.", tenframe(10, 56, extra=2), "12", "Count the counters.", "Number", "last month"), "Say 10 for the full frame, then count on: 11, 12."),
+        "tf13": (W4("Count the counters.", tenframe(10, 56, extra=3), "13", "Count the counters.", "Number", "last month"), "Say 10 for the full frame, then count on."),
+        "tr13": (W4("Which number is missing?", track_gap([11, 12, 13, 14, 15], 13), "13", "11, 12, ?, 14, 15. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
+        "tr17": (W4("Which number is missing?", track_gap([15, 16, 17, 18, 19], 17), "17", "15, 16, ?, 18, 19. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
+        "tr20": (W4("Which number is missing?", track_gap([18, 19, 20, 21, 22], 20), "20", "18, 19, ?, 21, 22. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
+        "tr22": (W4("Which number is missing?", track_gap([20, 21, 22, 23, 24], 22), "22", "20, 21, ?, 23, 24. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
+        "pattern": (W4("What comes next? Circle it.", pat, "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"), "Say the pattern aloud together."),
+        "double": (W4("Count all the dots.", domino(3, 3, 110), "6 (3 and 3: a double)", "Count all the dots.", "Number", "last term"), "Touch each dot as you count."),
+        "dbl_pick": (W4("Circle the double.", opts(domino(3, 1, 80), domino(2, 2, 80), domino(4, 1, 80), gap=16), "the middle domino (2 and 2)",
+                        "Circle the double.", "Number", "last term"), "A double has the same on both sides."),
+        "bonds": (W4("How many empty boxes?", tenframe(7, 56), "3", "How many empty boxes?", "Number", "last term"), "Touch each empty box."),
+        "longer": (W4("Circle the <b>longer</b> ribbon.", stack(ribbon(150, BLU), ribbon(260, RED), gap=40), "the red ribbon (at the bottom)", "Circle the longer ribbon.", "Length", "last term"),
+                   "Lay 2 real ribbons side by side, ends together."),
+        "shorter": (W4("Circle the <b>shorter</b> ribbon.", stack(ribbon(270, GRN), ribbon(140, PUR), gap=40), "the purple ribbon (at the bottom)", "Circle the shorter ribbon.", "Length", "last term"),
+                    "Lay 2 real ribbons side by side, ends together."),
+        "taller": (W4("Circle the <b>taller</b> tower.", side(tower(3, 44, BLU), tower(6, 44, RED), tower(4, 44, GRN), gap=60), "the red tower (in the middle)", "Circle the taller tower.", "Height", "last term"),
+                   "Build the towers with real cubes."),
+        "shorter_t": (W4("Circle the <b>shorter</b> tower.", side(tower(5, 44, ORG), tower(2, 44, PUR), tower(6, 44, BLU), gap=60), "the purple tower (in the middle)", "Circle the shorter tower.", "Height", "last term"),
+                      "Build the towers with real cubes."),
+        "heavier": (W4("Circle the <b>heavier</b> one.", balance("sweet", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last term"),
+                    "Hold a sweet and a brick in your hands."),
+        "lighter": (W4("Circle the <b>lighter</b> one.", balance("teddy", "feather", heavy="left"), "the feather (its side is up)", "Circle the lighter one.", "Mass", "last term"),
+                    "Hold a teddy and a feather in your hands."),
+        "full": (W4("Circle the <b>full</b> cup.", side(container("cup", 0.3, s=130), container("cup", 1.0, s=130), container("cup", 0.0, s=130), gap=40), "the cup in the middle",
+                    "Circle the full cup.", "Capacity", "last term"), "Fill a real cup with water."),
+        "empty": (W4("Circle the <b>empty</b> cup.", side(container("cup", 0.7, s=130), container("cup", 1.0, s=130), container("cup", 0.0, s=130), gap=40), "the cup on the right",
+                     "Circle the empty cup.", "Capacity", "last term"), "Show a real empty cup."),
+        "night": (W4("Circle the <b>night</b> picture.", opts(skycard(False, 150), skycard(True, 150), gap=40), "the dark picture (moon and stars)", "Circle the night picture.", "Time", "last term"),
+                  "Talk about day and night: sun, moon."),
+        "socks": (W4("Circle the sock with no partner.", socks(3), "the orange sock", "Circle the sock with no partner.", "Number", "last term"), "Match the socks in pairs with your finger."),
+        "sq2": (W4("Circle the 2 squares.", opts(shp("square", 70, ORG), shp("circle", 70), shp("square", 66, BLU, rot=45), shp("tri", 76), gap=16), "the 2 squares (one is turned)",
+                   "Circle the 2 squares.", "Shape", "last week"), "Turn a real square tile."),
+        "cut2": (W4("Cut on the line. Circle the 2 shapes you get.", stack(cut("sq_diag", 120), opts(pieces("2tri_sq", 60, 14), pieces("2rect", 60, 14), gap=30), gap=20),
+                    "the 2 triangles", "Cut on the line. Which 2 shapes do you get?", "Shape", "last week"), "Cut a real paper square."),
+        "copy": (W4("Circle the copy that is the same.", stack(frame(pic(house(), u=50), pad=8, fill="#fff7d6"), opts(pic(house(window=False), u=40), pic(house(), u=40), gap=30), gap=20),
+                    "the house on the right (with the window)", "Circle the copy that is the same.", "Shape", "last week"), "Point to each shape in turn."),
+        "cube": (W4("Circle the cube.", opts(solid("cylinder", 80), solid("cube", 80), solid("cone", 80), gap=16), "the cube (in the middle)", "Circle the cube.", "Shape", "last month"),
+                 "Hold a real cube and a tin."),
+    }
+    return w
+
+
+SETS = {
+    "select": ["dice4", "cars", "longer", "pattern"],
+    "rotate": ["hand3", "balloons", "tr13", "heavier"],
+    "manipulate": ["dice5", "cookies", "tf12", "pattern"],
+    "compose": ["dice6", "apples", "tf13", "full"],
+    "explain": ["hand4", "carsgo", "double", "taller"],
+    "decompose": ["dice3", "tr17", "bonds", "night"],
+    "copy": ["stars6", "ducks", "tr20", "lighter"],
+    "find2d": ["tf9", "apples7", "socks", "shorter"],
+    "explore_sharing": ["hand5", "sq2", "tf13", "empty"],
+    "sharing": ["tf6", "cut2", "frogs", "shorter_t"],
+    "grouping": ["dice4", "copy", "tr22", "dbl_pick"],
+}
+
+
+def set_warm(L, key):
+    """4 warm-up boxes (2x2): the old 2-row `warm`, warm_domains, the guide's Warm-up section and the warm-up note."""
+    W = _warms()
+    items = [W[k] for k in SETS[key]]
+    L["warm4"] = [w for w, _ in items]
+    L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+    L["warm_domains"] = list(dict.fromkeys(w["strand"] for w in L["warm4"]))
+    rot = ", ".join(f'{w["slide"].rstrip(".?")} ({w["when"]})' for w in L["warm4"])
+    L.setdefault("guide", {})["Warm-up"] = (f'<h4>Warm-up</h4><p>4 boxes, 4 minutes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. '
+                                            f'Read every box aloud; children point first, then circle or say. Rotate: {rot}.</p>')
+    L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+                          steps=["Read box 1 and box 2 aloud.", "Children point, then circle.", "Then box 3 and box 4.", "Check the answers together."],
+                          point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+                          tier2="Read every box aloud. Help: " + " ".join(h for _, h in items))

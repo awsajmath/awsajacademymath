@@ -5,7 +5,7 @@ red square, a blue square, a blue turned square and a blue rectangle), the step 
 picture, sandwich shapes, a car outside) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack
-from defs._pk_b8 import (V, P, C, draw, shp, opts, grid2, thumbs, pic, house, car, boat, rect, tri_up, H3, W4, attach, guide,
+from defs._pk_b8 import (set_warm, V, P, C, draw, shp, opts, grid2, thumbs, pic, house, car, boat, rect, tri_up, H3, W4, attach, guide,
                          WARM_GUIDE, crossed, arrow, ribbon, numcards, C_SQ, C_TRI, C_RHO, C_CIR, RED, BLU, GRN, ORG, YEL)
 
 SQ_B, SQ_O = "#8fb8e8", "#f4b183"
@@ -45,7 +45,6 @@ L = dict(
     ican="I can choose a shape and say why.",
     ccss="K.G.B.4",
     wrm="WRM Reception · Summer Block 3 · Step 1",
-    warm_domains=["Addition", "Length"],
     prereq=[
         dict(q=f'Circle the triangle.{V(opts(shp("square", 90), shp("circle", 90), shp("tri", 96)))}', a="the triangle (on the right)", slide="Circle the triangle."),
         dict(q=f'Circle the <b>big</b> circle.{V(opts(shp("circle", 60, BLU), shp("circle", 110, BLU), shp("circle", 60, BLU)))}', a="the big circle (in the middle)", slide="Circle the big circle."),
@@ -102,13 +101,6 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["student_intro"] = "In this lesson we will find the shape that does not belong. We will choose shapes for a job."
-L["warm4"] = [
-    W4("3 cars are parked. 2 more come. Count the cars.", side(crossed("car", 2, 0, s=70), arrow(), frame(crossed("car", 3, 0, s=70), pad=12), gap=26),
-       "5 cars (3 and 2 more)", "3 cars are parked. 2 more come. Count the cars.", "Addition", "last week"),
-    W4("Circle the <b>longer</b> ribbon.", stack(ribbon(150, BLU), ribbon(260, RED), gap=40), "the red ribbon (at the bottom)",
-       "Circle the longer ribbon.", "Length", "last term"),
-]
-L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 3 · Step 1 · Select shapes for a purpose"
 L["guide_url"] = "https://drive.google.com/file/d/1LITzGGFTZHFPoxHhl1CGlSPoRCL_8fi2/view"
@@ -133,7 +125,6 @@ L["guide"] = guide(
     show_call="Put out the 4 tiles (red square, blue square, blue turned square, blue rectangle): “Which one does not belong? Why? Is there another?”",
     stems="“This one does not belong because ___.” “I chose a ___ because ___.”",
     support="Real tiles to hold. Compare by one thing at a time: color, then size, then sides. Forced choice: “Is it different by color or by size?”")
-L["warm_guide"] = _gd(**WARM_GUIDE, tier2="Read every box aloud. Count with real toy cars: 3, then 2 more. Lay 2 real ribbons side by side, ends together.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: belong, different, because.",
                        point="We choose a shape because of its color, size or sides.",
                        ell="Pre-teach with actions: belong (hug the group), different (point away), because (open hands: the reason).",
@@ -213,3 +204,4 @@ attach(L,
             ell="Frame: “It is a square. It is turned.”", tier2="Let the child turn a real tile.",
             watch="Saying no (a diamond). Note it; do not correct during the exit ticket."),
     ])
+set_warm(L, "select")

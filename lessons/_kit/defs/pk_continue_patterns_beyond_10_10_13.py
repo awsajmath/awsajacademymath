@@ -7,7 +7,7 @@ and its Guide D teaching guide. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, numcard
 from defs._g1_shapes import solid
 from defs._pk_b4 import vessel
-from defs._pk_b7 import (V, W4, finish, attach, warm_guide, gdict, _gd, tf, frames, cards, ntrack, kids_count, opts, darrow,
+from defs._pk_b7 import (wb, V, W4, finish, attach, warm_guide, gdict, _gd, tf, frames, cards, ntrack, kids_count, opts, darrow,
                          RED, BLU, EXTRA)
 
 NT = lambda a=1, b=13, **k: {"k": "numbertrack", "from": a, "to": b, **k}
@@ -91,10 +91,10 @@ L = dict(
 )
 
 finish(L, [
-    W4("Circle the cube.", opts(solid("sphere", 110, "orange"), solid("cube", 110, "blue"), solid("cylinder", 110, "green"), gap=30),
-       "the cube (in the middle)", "Circle the cube.", "3-D shapes", "last month"),
-    W4("Circle the full glass.", opts(vessel("glass", 0.2, 1.1), vessel("glass", 1.0, 1.1), gap=60),
-       "the full glass (on the right)", "Circle the full glass.", "Capacity", "last term"),
+    wb("cube", "last month"),
+    wb("full", "last term"),
+    wb("pattern", "last week"),
+    wb("double", "fluency"),
 ], "In this lesson we will count past 10. We will say what comes after.")
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 1 · Step 2 · Continue patterns beyond 10 (10-13)"
@@ -104,7 +104,7 @@ L["guide"] = gdict(
     dnm="say the numbers in order and count on from the given number. Do not start again at 1.",
     model="A number track 1 to 13 (and a bead string): point and count on.",
     avoid="Counting past 13. Writing numerals: the focus is saying the order.",
-    warm="2 boxes, 3 minutes. Read each box aloud. Review: the cube (3-D shapes); the full glass (capacity).",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: the cube (3-D shapes), the full glass (capacity), the pattern (patterns), the double (doubles).",
     check=["Count on: 6, 7, 8, 9, what comes next?", "Show 12 as 10 and 2."],
     gate="if a child cannot count 0 to 10 in order, count on and back to 10 on a number track before asking what comes after 10.",
     words=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it repeats: 10 and 1, 10 and 2, 10 and 3")],

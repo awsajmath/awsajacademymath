@@ -30,7 +30,7 @@ def CMPT(l1, v1, l2, v2, diff="?"):
 W4, WARM = w4([
     dict(q=big("6 + 4 = {B}"), a="10", slide="6 + 4 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Count. How many?{vis(svg.frames(1, 4, cell=20))}{big("{B}")}', a="14", slide="1 full ten frame and 4 more. How many?", strand="Place value", when="last term"),
-    dict(q=f'A triangle has {{B}} sides.'.replace("{B}", '<span class="box sm"></span>') + vis(svg.triangle()), a="3", slide="A triangle has ___ sides.", strand="Shape", when="last term"),
+    dict(q=f'Count the sides.{vis(svg.triangle())}{big("{B}")}', a="3", slide="How many sides does a triangle have?", strand="Shape", when="last term"),
     dict(q=big("2 + 3 + 5 = {B}"), a="10", slide="2 + 3 + 5 = ___", strand="Add three numbers", when="last week", calc=True),
 ])
 
@@ -45,7 +45,7 @@ L = dict(
     warm_domains=["Add", "Place value", "Shape", "Add three numbers"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find the missing part.{vis(bm(9, [5, "?"], W=200, h=40))}{big("? = {B}")}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
+        dict(q=f'Find the missing part.{big("9 = 5 + {B}")}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
         dict(q=big("8 + 5 = {B}"), a="13", slide="8 + 5 = ___", calc=True),
         dict(q=big("12 − 4 = {B}"), a="8", slide="12 − 4 = ___", calc=True),
     ],

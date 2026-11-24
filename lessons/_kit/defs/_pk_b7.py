@@ -79,7 +79,7 @@ def band(seq, n, s=80, gap=10, blanks=0, ring=False, bg="#fff7e0", q=False, writ
             k, c = seq[i % len(seq)]
             b += mot(k, cx, cy, s * 0.86, c)
         else:
-            b += mot("blank", cx, cy, s, None).replace('fill="white"', f'fill="{PAPER}"' if q else 'fill="white"')
+            b += mot("blank", cx, cy, s, None).replace('fill="white"', f'fill="{PAPER}"' if q else 'fill="white" data-cell="1"')
             if q:
                 b += f'<text x="{cx}" y="{cy+s*0.22}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
     if ring:
@@ -223,7 +223,7 @@ def stairs(lo, hi, missing=(), s=20, gap=14, labels=True, fs=None, write=False):
     """a staircase of cube towers lo..hi (each one more), ten yellow and the rest blue, with number labels under;
     towers in `missing` are a dashed gap with a ? label."""
     nums = list(range(lo, hi + 1))
-    tw = max(s + 12, 34)
+    tw = max(s + 12, 56)
     H = hi * s
     fs = fs or tw * 0.62
     b = ""
@@ -236,7 +236,7 @@ def stairs(lo, hi, missing=(), s=20, gap=14, labels=True, fs=None, write=False):
         else:
             for j in range(v):
                 c = TEN if j < 10 else EXTRA
-                b += f'<rect x="{x+(tw-s)/2}" y="{4+H-(j+1)*s}" width="{s}" height="{s}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
+                b += f'<rect x="{x+4}" y="{4+H-(j+1)*s}" width="{tw-8}" height="{s}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
         if labels:
             lab = "?" if v in missing else str(v)
             col = BLU if v in missing else INK
@@ -406,7 +406,7 @@ def tf(red=0, yel=0, out=0, s=66, c1=RED, c2=YEL, write=False, paper=None):
     b = ""
     for i in range(10):
         x, y = 4 + (i % 5) * s, 4 + (i // 5) * s
-        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{paper or ("white" if write else PAPER)}" stroke="{INK}" stroke-width="2.6"/>'
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{paper or ("white" if write else PAPER)}" stroke="{INK}" stroke-width="2.6"{' data-cell="1"' if (paper == "white" or write) else ''}/>'
         cx, cy = x + s / 2, y + s / 2
         if i < red:
             b += f'<circle cx="{cx}" cy="{cy}" r="{s*0.36}" fill="{c1}" stroke="{INK}" stroke-width="2"/>'
@@ -497,7 +497,7 @@ def tiles2(cols, per=4, rows=2, s=70, blanks=0, write=False):
             b += (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{cols[i % len(cols)]}" stroke="{INK}" stroke-width="2.6"/>'
                   f'<polygon points="{x+s/2},{y+s*0.2} {x+s*0.8},{y+s/2} {x+s/2},{y+s*0.8} {x+s*0.2},{y+s/2}" fill="white" opacity="0.6"/>')
         else:
-            b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+            b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6" data-cell="1"/>'
     out = svg._svg(per * s + 8, rows * s + 8, b)
     return _w(out) if write else out
 
@@ -509,8 +509,9 @@ def W4(q, pic, a, slide, strand, when):
 
 
 def finish(L, warm4, student_intro):
+    assert len(warm4) == 4, L["id"]          # PK4 warm-up: 4 boxes, 2 x 2, easy to hard (teacher, 24 Nov)
     L["warm4"] = warm4
-    L["warm"] = [dict(low=warm4[0], high=warm4[1])]
+    L["warm"] = [dict(low=warm4[0], high=warm4[2]), dict(low=warm4[1], high=warm4[3])]
     L["sheet_skip"] = ["learn", "ido", "wedo"]
     L["student_intro"] = student_intro
 
@@ -523,9 +524,9 @@ def attach(L, **parts):
 
 
 def warm_guide(tier2):
-    return _gd(intro="In this warm-up we practice 2 skills from before.",
-               steps=["Read each box aloud.", "Children point first, then circle.", "Check the answers together."],
-               point="Warm-up is review, not new learning. Box 1 is easier. Box 2 is harder.", tier2=tier2)
+    return _gd(intro="In this warm-up we practice 4 skills from before.",
+               steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+               point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2=tier2)
 
 
 def _li(xs):
@@ -612,7 +613,7 @@ def color_tower(n, s=24, ten_rows=True):
     b = ""
     for j in range(n):
         x, y = 4 + (j % 10) * s, 4 + (j // 10) * (s + 14)
-        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2"/>'
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2" data-cell="1"/>'
     rows = (n + 9) // 10
     return svg._svg(10 * s + 8, rows * (s + 14) - 6, b)
 
@@ -632,12 +633,60 @@ def stairs_color(lo, hi, gapv, s=20, gap=14):
     """a staircase lo..hi where tower gapv is drawn as white cubes to color (labels under, ? under the gap)."""
     out = stairs(lo, hi, s=s, gap=gap)
     nums = list(range(lo, hi + 1))
-    tw = max(s + 12, 34)
+    tw = max(s + 12, 56)
     i = nums.index(gapv)
     x = 4 + i * (tw + gap)
     H = hi * s
     cover = f'<rect x="{x-2}" y="0" width="{tw+4}" height="{H+8}" fill="white"/>'
-    cubes = "".join(f'<rect x="{x+(tw-s)/2}" y="{4+H-(j+1)*s}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="1.6"/>' for j in range(gapv))
+    cubes = "".join(f'<rect x="{x+4}" y="{4+H-(j+1)*s}" width="{tw-8}" height="{s}" fill="white" stroke="{INK}" stroke-width="1.6" data-cell="1"/>' for j in range(gapv))
     lab = (f'<rect x="{x}" y="{H+12}" width="{tw}" height="{tw*0.9}" rx="6" fill="#fdf3e3" stroke="{INK}" stroke-width="2"/>'
            f'<text x="{x+tw/2}" y="{H+12+tw*0.66}" {_F} font-size="{tw*0.62}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
     return out.replace("</svg>", cover + cubes + lab + "</svg>")
+
+
+# ---------- spaced warm-up boxes (earlier PK4 weeks; picture-led) ----------
+def _wk():
+    from defs import _pk_a as A, _pk_b4 as B4, _pk_b3 as B3, _pk_b1 as B1
+    from defs._g1_shapes import solid
+    return A, B4, B3, B1, solid
+
+
+def wb(key, when):
+    """one ready warm-up box by key (each names its strand)."""
+    A, B4, B3, B1, solid = _wk()
+    c = lambda col, s=96: svg._svg(s + 8, s + 8, mot("circle", 4 + s / 2, 4 + s / 2, s, col))
+    T = {
+        "count7": ("Count the counters.", tf(7, s=70), "7", "Number"),
+        "count9": ("Count the counters.", tf(9, s=70), "9", "Number"),
+        "count6": ("Count the counters.", tf(6, s=70), "6", "Number"),
+        "rolls": ("Circle the shape that rolls.", opts(solid("cube", 120, "blue"), solid("sphere", 120, "orange"), gap=50), "the sphere (the ball shape, on the right)", "3-D shapes"),
+        "cube": ("Circle the cube.", opts(solid("sphere", 110, "orange"), solid("cube", 110, "blue"), solid("cylinder", 110, "green"), gap=30), "the cube (in the middle)", "3-D shapes"),
+        "cylinder": ("Circle the cylinder.", opts(solid("cylinder", 110, "green"), solid("cone", 110, "orange"), solid("cube", 110, "blue"), gap=30), "the cylinder (on the left)", "3-D shapes"),
+        "lighter": ("Circle the <b>lighter</b> one.", A.balance("dog", "cat", heavy="left", s=96), "the cat (its side is up)", "Mass"),
+        "heavier": ("Circle the <b>heavier</b> one.", A.balance("feather", "brick", heavy="right", s=96), "the brick (its side is down)", "Mass"),
+        "double": ("Circle the double.", opts(B4.ladybug(3, 2, s=150), B4.ladybug(3, 3, s=150), gap=40), "the ladybug with 3 and 3 (on the right)", "Doubles"),
+        "full": ("Circle the full glass.", opts(B4.vessel("glass", 0.2, 1.1), B4.vessel("glass", 1.0, 1.1), gap=60), "the full glass (on the right)", "Capacity"),
+        "empty": ("Circle the <b>empty</b> jug.", opts(B4.vessel("jug", 0.6, 1.0), B4.vessel("jug", 0.0, 1.0), B4.vessel("jug", 1.0, 1.0), gap=24), "the empty jug (in the middle)", "Capacity"),
+        "taller": ("Circle the taller tower.", A.side(B1.tower(4, s=48), B1.tower(7, s=48, col=GRN), gap=90, valign="bottom"), "the green tower (on the right)", "Height"),
+        "shorter": ("Circle the <b>shorter</b> tower.", A.side(B1.tower(8, s=40, col=GRN), B1.tower(5, s=40), B1.tower(9, s=40, col=ORG), gap=60, valign="bottom"), "the blue tower (in the middle)", "Height"),
+        "longer": ("Circle the longer ribbon.", A.stack(A.frame(B4.thing("ribbon", 200), pad=10), A.frame(B4.thing("ribbon", 340, col=RED), pad=10), gap=30), "the red ribbon (at the bottom)", "Length"),
+        "square4": ("Circle the shape with 4 sides.", opts(B3.shape("circle", 90), B3.shape("tri", 90), B3.shape("square", 90), gap=24), "the square (on the right)", "Shapes"),
+        "night": ("Circle the night sky.", opts(B3.skycard(False, 140), B3.skycard(True, 140), gap=50), "the dark sky with the moon (on the right)", "Time"),
+        "on": ("Circle the ball <b>on</b> the table.", opts(A.pos("ball", "under", "table", W=170, H=140), A.pos("ball", "on", "table", W=170, H=140), gap=30), "the second picture (the ball is on the table)", "Position"),
+        "next_rb": ("Circle what comes next.", stack(band([("circle", RED), ("circle", BLU)], 5, s=70, blanks=1, q=True), opts(c(BLU), c(RED), gap=70), gap=40), "the blue circle (on the left)", "Patterns"),
+        "next_shh": ("Circle what comes next.", stack(band([("star", YEL), ("heart", RED), ("heart", RED)], 5, s=66, blanks=1, q=True),
+                                                       opts(svg._svg(98, 98, mot("star", 49, 49, 86, YEL)), svg._svg(98, 98, mot("heart", 49, 49, 86, RED)), gap=60), gap=34),
+                     "the heart (on the right): star, heart, heart, star, heart, heart", "Patterns"),
+        "pattern": ("Circle the pattern.", vopts(band([("circle", GRN), ("tri", ORG)], 4, s=80), messy(6, W=356, H=104, seed=13), gap=40), "the top strip (circle, triangle, circle, triangle)", "Patterns"),
+        "teen13": ("Count the counters. Circle the number.", stack(frames(13, s=34, gap=12, vertical=True), cards([13, 3], w=84, h=96, fs=56, gap=60), gap=30), "13 (10 and 3)", "Numbers to 20"),
+        "teen16": ("Count the cubes. Circle the number.", stack(tower(16, s=28, flat=True), cards([16, 6, 10], w=80, h=92, fs=52, gap=30), gap=40), "16 (10 and 6)", "Numbers to 20"),
+        "after20": ("Circle what comes after 20.", stack(ntrack(18, 21, s=70, hide=(21,)), cards([21, 12], w=90, h=104, fs=60, gap=60), gap=36), "21", "Counting to 30"),
+        "after29": ("Circle what comes after 29.", stack(ntrack(27, 30, s=70, hide=(30,)), cards([30, 20], w=90, h=104, fs=60, gap=60), gap=36), "30", "Counting to 30"),
+        "more1": ("Circle 1 more than 4.", stack(tf(4, s=60), cards([5, 3], w=90, h=104, fs=60, gap=60), gap=30), "5", "Number"),
+        "less1": ("Circle 1 less than 6.", stack(tf(6, s=60), cards([7, 5], w=90, h=104, fs=60, gap=60), gap=30), "5 (on the right)", "Number"),
+        "make10": ("Count the empty boxes. Circle how many.", stack(tf(7, s=60), cards([3, 7], w=90, h=104, fs=60, gap=60), gap=30), "3 (7 and 3 make 10)", "Bonds to 10"),
+    }
+    q, pic, a, strand = T[key]
+    import re as _re
+    slide = _re.sub(r'</?b>', '', q)
+    return W4(q, pic, a, slide, strand, when)

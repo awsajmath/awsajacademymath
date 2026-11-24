@@ -6,7 +6,7 @@ fabrics from different cultures, natural objects outside, a pattern round a hoop
 teaching guide. Qatar context: floor tiles at school and an Al Sadu woven band. All pictures are redrawn."""
 from defs._pk_a import frame, side, stack, caption, one
 from defs._g1_shapes import solid
-from defs._pk_b7 import (V, W4, finish, attach, warm_guide, gdict, _gd, band, messy, scarf, tiles2, sadu, ringplate, beads,
+from defs._pk_b7 import (wb, V, W4, finish, attach, warm_guide, gdict, _gd, band, messy, scarf, tiles2, sadu, ringplate, beads,
                          swatch, stripe, opts, vopts, darrow, tf, mot, RED, YEL, GRN, BLU, ORG, PNK, NAVY, INK)
 import svg
 
@@ -78,9 +78,10 @@ L = dict(
 )
 
 finish(L, [
-    W4("Count the counters.", tf(7, s=70), "7", "Count the counters.", "Number", "fluency"),
-    W4("Circle the shape that rolls.", opts(solid("cube", 120, "blue"), solid("sphere", 120, "orange"), gap=50), "the sphere (the ball shape, on the right)",
-       "Circle the shape that rolls.", "3-D shapes", "last week"),
+    wb("count7", "fluency"),
+    wb("rolls", "last week"),
+    wb("lighter", "last term"),
+    wb("double", "last month"),
 ], "In this lesson we will find patterns around us. We will say what comes next.")
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 6 · Step 7 · Patterns in the environment"
@@ -90,7 +91,7 @@ L["guide"] = gdict(
     dnm="a pattern repeats. Busy is not always a pattern: ask “Does it repeat?”",
     model="Real fabric, floor tiles and wrapping paper: point to the part that repeats, then make it again with objects.",
     avoid="Staying on the slides only. Children must make a real pattern. Do not accept “it's a pattern” without finding the part that repeats.",
-    warm="2 boxes, 3 minutes. Read each box aloud. Review: count 7 counters on a ten frame (fluency); the shape that rolls (3-D shapes).",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 7 counters (fluency), the shape that rolls (3-D shapes), the lighter one (mass), the double (doubles).",
     check=["Circle what comes next: red, blue, red, blue, red.", "Copy a bead pattern: yellow, green, green."],
     gate="children must copy and continue a repeating pattern (Step 6). If not, copy short bead patterns with loose parts first.",
     words=[("pattern", "a part that repeats again and again"), ("repeat", "it happens again"), ("notice", "look and see")],

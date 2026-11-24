@@ -6,7 +6,7 @@ build a star, make and describe your own picture, guess a partner's picture) and
 import svg
 from lessons import _gd
 from defs._pk_a import frame, side, stack, caption, INK
-from defs._pk_b8 import (V, P, C, draw, shp, opts, grid2, pic, rect, W4, attach, guide, WARM_GUIDE, turn_arrow, arrow, tenframe,
+from defs._pk_b8 import (set_warm, V, P, C, draw, shp, opts, grid2, pic, rect, W4, attach, guide, WARM_GUIDE, turn_arrow, arrow, tenframe,
                          C_TRI, C_SQ, C_TEAL, C_PINK, RED, YEL, BLU, ORG, PUR, GRN)
 
 S = lambda **k: [{"k": "shapes2d", **k}]
@@ -74,7 +74,6 @@ L = dict(
     ican="I can slide, turn and flip a shape to make it fit.",
     ccss="K.G.B.6",
     wrm="WRM Reception · Summer Block 3 · Step 3",
-    warm_domains=["Number", "Patterns"],
     prereq=[
         dict(q=f'Circle the triangle.{V(opts(shp("circle", 86), shp("square", 80), shp("tri", 92)))}', a="the triangle (on the right)", slide="Circle the triangle."),
         dict(q=f'Circle the 2 triangles.{V(grid2([shp("tri", 80, rot=180), shp("square", 70), shp("circle", 70), shp("tri", 80)]))}',
@@ -130,12 +129,6 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["student_intro"] = "In this lesson we will slide, turn and flip shapes to make them fit."
-L["warm4"] = [
-    W4("Count the counters.", tenframe(10, s=56, extra=2), "12", "Count the counters.", "Number", "last month"),
-    W4("What comes next? Circle it.", stack(side(*[shp("circle", 56, c) for c in (RED, BLU, RED, BLU, RED)], gap=12), opts(shp("circle", 60, RED), shp("circle", 60, BLU), gap=40), gap=30),
-       "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"),
-]
-L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 3 · Step 3 · Manipulate shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1gZjaRZUHgjtJ-wyzB_jj9R7ELQlF-gfx/view"
@@ -160,7 +153,6 @@ L["guide"] = guide(
     show_call="A child makes a picture behind a screen and describes it. The partner makes it. Lift the screen: “Is it the same?”",
     stems="“I need to ___ my shape to make it fit.” “It is still a triangle. I just turned it.”",
     support="Start with a 2-piece outline. Forced choice: “Turn it or flip it?” Then let the child try.")
-L["warm_guide"] = _gd(**WARM_GUIDE, tier2="Read every box aloud. Touch and count the counters: 10, then 11, 12. Say the pattern aloud with the class.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: slide, turn, flip.",
                        point="Slide, turn or flip: the shape stays the same.",
                        ell="Pre-teach 3 action words: slide (push along the table), turn (spin it), flip (turn over like a pancake). My turn, your turn.",
@@ -239,3 +231,4 @@ attach(L,
             ell="Frame: “I ___ it.”", tier2="Allow a real piece.",
             watch="Says “moved it” only. Note it; do not correct during the exit ticket."),
     ])
+set_warm(L, "manipulate")

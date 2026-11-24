@@ -414,6 +414,17 @@
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
   {
+   "id": "G2_Measure_estimate_inches_feet",
+   "grade": "G2",
+   "title": "Measure and estimate in inches and feet",
+   "path": "lessons/g2-measure-and-estimate-in-inches-and-feet/",
+   "sheet": "lessons/g2-measure-and-estimate-in-inches-and-feet/sheet.pdf",
+   "extra": "lessons/g2-measure-and-estimate-in-inches-and-feet/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #36",
+   "ccss": "2.MD.A.3"
+  },
+  {
    "id": "G2_Measure_set_of_objects_nearest_unit",
    "grade": "G2",
    "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -556,6 +567,17 @@
    "extra": "lessons/g2-solve-longer-by-problems-using-bar-models/extra.pdf",
    "slides": 20,
    "wrm": "Custom CCSS lesson · #19",
+   "ccss": "2.MD.B.5"
+  },
+  {
+   "id": "G2_Solve_shorter_by_problems_bar_models",
+   "grade": "G2",
+   "title": "Solve 'shorter by' problems using bar models",
+   "path": "lessons/g2-solve-shorter-by-problems-using-bar-models/",
+   "sheet": "lessons/g2-solve-shorter-by-problems-using-bar-models/sheet.pdf",
+   "extra": "lessons/g2-solve-shorter-by-problems-using-bar-models/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #20",
    "ccss": "2.MD.B.5"
   },
   {
@@ -1231,6 +1253,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 7",
    "ccss": "4.NF.A.2"
+  },
+  {
+   "id": "G4_Points_lines_line_segments_and_rays",
+   "grade": "G4",
+   "title": "Points, lines, line segments and rays",
+   "path": "lessons/g4-points-lines-line-segments-and-rays/",
+   "sheet": "lessons/g4-points-lines-line-segments-and-rays/sheet.pdf",
+   "extra": "lessons/g4-points-lines-line-segments-and-rays/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #29",
+   "ccss": "4.G.A.1"
   },
   {
    "id": "G4_Prime_numbers",
@@ -1990,6 +2023,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 1 · Step 8",
    "ccss": "K.CC.B.5, K.OA.A.3"
+  },
+  {
+   "id": "PK_Continue_patterns_beyond_10_14_20",
+   "grade": "PK",
+   "title": "Continue patterns beyond 10 (14-20)",
+   "path": "lessons/pk-continue-patterns-beyond-10-14-20/",
+   "sheet": "lessons/pk-continue-patterns-beyond-10-14-20/sheet.pdf",
+   "extra": "lessons/pk-continue-patterns-beyond-10-14-20/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 4",
+   "ccss": "K.CC.A.2, K.CC.B.4"
   },
   {
    "id": "PK_Copy_and_continue_simple_patterns",

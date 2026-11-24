@@ -6,7 +6,7 @@ move around, under, over) and its Guide D teaching guide. All pictures are redra
 import svg
 from lessons import _gd
 from defs._pk_a import frame, side, stack, pos, INK
-from defs._pk_b8 import (V, shp, opts, grid2, W4, attach, guide, WARM_GUIDE, domino, tower, _place, _size,
+from defs._pk_b8 import (set_warm, V, shp, opts, grid2, W4, attach, guide, WARM_GUIDE, domino, tower, _place, _size,
                          C_SQ, C_TRI, C_CIR, C_RECT, RED, BLU, YEL, PUR, ORG, GRN)
 
 S = lambda **k: [{"k": "shapes2d", **k}]
@@ -50,7 +50,6 @@ L = dict(
     ican="I can say where a shape is.",
     ccss="K.G.B.6",
     wrm="WRM Reception · Summer Block 3 · Step 4",
-    warm_domains=["Number", "Height"],
     prereq=[
         dict(q=f'Circle the rectangle.{V(opts(shp("circle", 84), shp("rect", 90), shp("tri", 90)))}', a="the rectangle (in the middle)", slide="Circle the rectangle."),
         dict(q=f'Circle the ball <b>on</b> the box.{V(side(frame(pos("ball", "front", "box", W=170, H=140), pad=8), frame(pos("ball", "on", "box", W=170, H=140), pad=8), gap=24))}',
@@ -107,11 +106,6 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["student_intro"] = "In this lesson we will say where a shape is. We will use the words next to, above and between."
-L["warm4"] = [
-    W4("Count all the dots.", domino(3, 3, s=110), "6 (3 and 3: a double)", "Count all the dots.", "Number", "last term"),
-    W4("Circle the <b>taller</b> tower.", side(tower(3, 44, BLU), tower(6, 44, RED), tower(4, 44, GRN), gap=60), "the red tower (in the middle)", "Circle the taller tower.", "Height", "last term"),
-]
-L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 3 · Step 4 · Explain shape arrangements"
 L["guide_url"] = "https://drive.google.com/file/d/14FlUete-DC2SajzbXq15RzzgYlbk60ZA/view"
@@ -136,7 +130,6 @@ L["guide"] = guide(
     show_call="Barrier game: one child describes their 3 shapes; the partner builds them. Lift the barrier and compare.",
     stems="“The ___ is next to the ___.” “The ___ is above / below the ___.” “The ___ is between the ___ and the ___.”",
     support="Word cards with a picture for each position word. A real mat of shapes to touch.")
-L["warm_guide"] = _gd(**WARM_GUIDE, tier2="Read every box aloud. Touch each dot as you count. Build the 3 towers with real cubes.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: next to, above, between.",
                        point="We say where a shape is by naming another shape.",
                        ell="Pre-teach with actions: next to (stand beside a friend), above (hand over your head), between (stand in the middle of 2 friends).",
@@ -215,3 +208,4 @@ attach(L,
             ell="Frame: “The square is ___ the ___.”", tier2="Allow pointing to word cards.",
             watch="Says “there”. Note it; do not correct during the exit ticket."),
     ])
+set_warm(L, "explain")

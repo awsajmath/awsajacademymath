@@ -5,7 +5,7 @@ guidance, key questions, sentence stems; adult-led learning: One Moose, Twenty M
 shapes, picture and numeral cards to 20, number story books) and its Guide D teaching guide. Towers show the ten in
 yellow and the extra cubes in blue, as on the slides. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, numcard, match, balance
-from defs._pk_b7 import (V, W4, finish, attach, warm_guide, gdict, _gd, tower, color_tower, frames, empty_frames, cards, band,
+from defs._pk_b7 import (wb, V, W4, finish, attach, warm_guide, gdict, _gd, tower, color_tower, frames, empty_frames, cards, band,
                          mot, opts, RED, BLU, YEL, GRN, PUR)
 import svg
 
@@ -81,10 +81,10 @@ L = dict(
 )
 
 finish(L, [
-    W4("Circle the heavier one.", balance("feather", "brick", heavy="right", s=96), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last term"),
-    W4("Circle what comes next.", stack(band([("star", YEL), ("heart", RED), ("heart", RED)], 5, s=66, blanks=1, q=True),
-                                        opts(svg._svg(98, 98, mot("star", 49, 49, 86, YEL)), svg._svg(98, 98, mot("heart", 49, 49, 86, RED)), gap=60), gap=34),
-       "the heart (on the right): star, heart, heart, star, heart, heart", "Star, heart, heart, star, heart ... Circle what comes next.", "Patterns", "last month"),
+    wb("count9", "fluency"),
+    wb("heavier", "last term"),
+    wb("next_shh", "last month"),
+    wb("longer", "last term"),
 ], "In this lesson we will build numbers to 20. We will say 10 and some more.")
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 1 · Step 3 · Build numbers beyond 10 (14-20)"
@@ -94,7 +94,7 @@ L["guide"] = gdict(
     dnm="build the full ten first, then add the extra ones and count on.",
     model="A cube tower: 10 yellow cubes (a ten) and blue cubes for the extra ones; also ten frames and number shapes.",
     avoid="Tens and ones columns, “tens digit” and written addition (10 + 4). Just build and say.",
-    warm="2 boxes, 3 minutes. Read each box aloud. Review: the heavier one (mass); star, heart, heart (patterns).",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: count 9 counters (fluency), the heavier one (mass), star, heart, heart (patterns), the longer ribbon (length).",
     check=["Count a tower of 12: 10 and 2.", "Point to 17 among 14, 17, 20."],
     gate="if “10 and ___” for 11 to 13 is not secure, build 11, 12 and 13 first. Teen numbers only make sense when a full ten is one group.",
     words=[("ten", "a tower of 10 cubes"), ("and", "put with it"), ("more", "the extra ones")],

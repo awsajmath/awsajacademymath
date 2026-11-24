@@ -6,7 +6,7 @@ number shapes and cubes, 1 to 13 staircases, the egg-box game) and its Guide D t
 import svg
 from defs._pk_a import side, stack, caption, numcard, match
 from defs._pk_b1 import tower as ctower
-from defs._pk_b7 import (V, W4, finish, attach, warm_guide, gdict, _gd, eggs, eggbox, tf, frames, empty_frames, cards, ntrack,
+from defs._pk_b7 import (wb, V, W4, finish, attach, warm_guide, gdict, _gd, eggs, eggbox, tf, frames, empty_frames, cards, ntrack,
                          stairs, band, mot, opts, darrow, rows5, RED, BLU, YEL, GRN, EXTRA)
 
 TF = lambda n: {"k": "tenframe", "count": 10, "count2": n - 10, "frames": 2}
@@ -79,10 +79,10 @@ L = dict(
 )
 
 finish(L, [
-    W4("Circle what comes next.", stack(band([("circle", RED), ("circle", BLU)], 5, s=70, blanks=1, q=True), opts(dot(BLU), dot(RED), gap=70), gap=40),
-       "the blue bead (on the left)", "Red, blue, red, blue, red ... Circle what comes next.", "Patterns", "last week"),
-    W4("Circle the taller tower.", side(ctower(4, s=48), ctower(7, s=48, col="#3fae5a"), gap=90, valign="bottom"),
-       "the green tower (on the right)", "Circle the taller tower.", "Height", "last term"),
+    wb("next_rb", "last week"),
+    wb("taller", "last term"),
+    wb("cube", "last month"),
+    wb("make10", "fluency"),
 ], "In this lesson we will build 11, 12 and 13. We will say 10 and some more.")
 
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 1 · Step 1 · Build numbers beyond 10 (10 -13)"
@@ -92,7 +92,7 @@ L["guide"] = gdict(
     dnm="see the full ten without counting it again, then count on: “ten ... 11, 12, 13.”",
     model="A full 10-hole egg box (a ten) and loose pom-poms; also two ten frames and cube towers.",
     avoid="Numbers past 13. Writing “10 + 3”. Tens and ones words.",
-    warm="2 boxes, 3 minutes. Read each box aloud. Review: continue a red, blue pattern (patterns); the taller tower (height).",
+    warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: red, blue pattern (patterns), the taller tower (height), the cube (3-D shapes), the empty boxes to 10 (bonds to 10).",
     check=["Count a full ten frame: 10.", "Count 9 apples, touching each one."],
     gate="if a child cannot say 11, 12, 13 in order, count on and back to 13 together before building.",
     words=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("altogether", "the whole number")],

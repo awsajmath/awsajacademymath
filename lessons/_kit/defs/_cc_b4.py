@@ -27,12 +27,15 @@ def T(x, y, t, fs=22, w="700", fill=INK, anchor="middle", extra=""):
 
 
 # ---------------------------------------------------------------- fractions as tokens
-def tok(v):
-    """a Fraction (or int) -> a token for _tok: 3, (1, 2) or ('m', 2, 1, 4). Reduced."""
+def tok(v, den=None):
+    """a Fraction (or int) -> a token for _tok: 3, (1, 2) or ('m', 2, 1, 4). Reduced, or in den-ths when den is set."""
     v = Fr(v)
     w, r = divmod(v.numerator, v.denominator)
     if r == 0:
         return str(w)
+    if den:
+        n = int(Fr(r, v.denominator) * den)
+        return (n, den) if w == 0 else ("m", w, n, den)
     f = Fr(r, v.denominator)
     return (f.numerator, f.denominator) if w == 0 else ("m", w, f.numerator, f.denominator)
 
@@ -47,9 +50,9 @@ def ftxt(v):
     return f"{f.numerator}/{f.denominator}" if w == 0 else f"{w} {f.numerator}/{f.denominator}"
 
 
-def tok_at(cx, cy, v, fs):
+def tok_at(cx, cy, v, fs, den=None):
     """draw a number (int or Fraction) centered at cx."""
-    t = tok(v)
+    t = tok(v, den)
     if isinstance(t, str):
         return T(cx, cy + fs * 0.45, t, fs * 1.25)
     return _tok(cx - _tok_w(t, fs) / 2, cy, t, fs)
@@ -108,7 +111,7 @@ def measure_set_f(items, div=2, n=None, ppu=80, h=26, gap=14):
 
 # ---------------------------------------------------------------- line plots with fractions
 def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, caption="Length (inches)", fs=26, W=520,
-          label=None, xh=30):
+          label=None, xh=30, fixed=False):
     """a line plot from lo to hi (whole numbers) with a tick every 1/d; every tick labeled (reduced: 1 1/2, not 1 2/4),
     or only the ticks in `label` (a set of Fractions; the others get a write-in box). data: Fractions, one X each.
     rows: the height in X marks (default: the tallest column). blank=True: students draw the X marks (data-write).
@@ -131,7 +134,7 @@ def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, capti
         big = v.denominator == 1
         b += f'<line x1="{x:.1f}" y1="{base-(11 if big else 8)}" x2="{x:.1f}" y2="{base+(11 if big else 8)}" stroke="{INK}" stroke-width="{2.6 if big else 2}"/>'
         if label is None or v in label:
-            b += tok_at(x, lab_y, v, fs)
+            b += tok_at(x, lab_y, v, fs, d if fixed else None)
         else:
             bw, bh = min(ppu - 8, 64), fs * 2.2
             b += f'<rect x="{x-bw/2:.1f}" y="{lab_y-bh/2:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="white" stroke="{INK}" stroke-width="2"/>'
@@ -154,19 +157,19 @@ def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, capti
     return WR(out) if (blank or label is not None) else out
 
 
-def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3):
+def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3, fixed=False):
     """'Show the data': the data list (in rows of `per`) at the left, a blank line plot at the right (students draw X)."""
     cnt = {}
     for v in vals:
         cnt[Fr(v)] = cnt.get(Fr(v), 0) + 1
     rows = rows or max(cnt.values()) + 1
-    lst = hgrid(vals, title=title, per=per)
-    return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label), gap=30))
+    lst = hgrid(vals, title=title, per=per, den=d if fixed else None)
+    return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label, fixed=fixed), gap=30))
 
 
-def hgrid(vals, fs=28, per=3, title=None, cw=None):
+def hgrid(vals, fs=28, per=3, title=None, cw=None, den=None):
     """a data list in a yellow box, `per` values to a row (Fractions as mixed numbers)."""
-    cw = cw or max(_tok_w(tok(v), fs) for v in vals) + 24
+    cw = cw or max(_tok_w(tok(v, den), fs) for v in vals) + 24
     nr = math.ceil(len(vals) / per)
     rh = fs * 2.5
     top = 36 if title else 6
@@ -178,7 +181,7 @@ def hgrid(vals, fs=28, per=3, title=None, cw=None):
         b += T(W / 2, 24, title, 19)
     for i, v in enumerate(vals):
         r, c = divmod(i, per)
-        b += tok_at(xo + 10 + c * cw + cw / 2, top + 4 + r * rh + rh / 2, v, fs)
+        b += tok_at(xo + 10 + c * cw + cw / 2, top + 4 + r * rh + rh / 2, v, fs, den)
     return svg._svg(round(W), round(top + nr * rh + 10), b)
 
 
@@ -380,24 +383,33 @@ def figure(kind, a=(40, 70), b=(260, 70), labs=("A", "B"), W=300, H=120, col=INK
     return svg._svg(W, H, s)
 
 
-def lettered(*figs, gap=34, fs=30):
-    """figures side by side with a big letter A, B, C under each (for 'Circle the ...')."""
-    return side(*figs, gap=gap, words=[chr(65 + i) for i in range(len(figs))])
+def lettered(*figs, gap=10, fs=34):
+    """figures one under the other, a big letter A, B, C at the left of each (for 'Circle the ...')."""
+    y, b, W = 0, "", 0
+    for i, f in enumerate(figs):
+        w = float(re.search(r'width="([\d.]+)"', f).group(1)); h = float(re.search(r'height="([\d.]+)"', f).group(1))
+        vb = re.search(r'viewBox="([^"]+)"', f).group(1)
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', f)
+        b += T(20, y + h / 2 + fs * 0.36, chr(65 + i), fs)
+        b += f'<svg x="50" y="{y:.1f}" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        y += h + gap
+        W = max(W, 50 + w)
+    return svg._svg(round(W), round(y - gap), b)
 
 
-def dotpaper(points, cols=9, rows=4, cell=44, fs=28, draw=()):
+def dotpaper(points, cols=8, rows=4, cell=48, fs=34, draw=()):
     """dot paper with some labeled points (bigger dots): points = {(c, r): 'A'}; draw = [(kind, (c, r), (c, r))]
     figures already drawn. Students draw on it (data-write)."""
     b = ""
     for c in range(cols):
         for r in range(rows):
-            b += f'<circle cx="{20+c*cell}" cy="{30+r*cell}" r="3" fill="#9aa"/>'
+            b += f'<circle cx="{20+c*cell}" cy="{30+r*cell}" r="4" fill="#8a9a9a"/>'
     P = lambda p: (20 + p[0] * cell, 30 + p[1] * cell)
     for kind, p, q in draw:
         b += re.sub(r'^<svg[^>]*>|</svg>$', '', figure(kind, P(p), P(q), labs=(None, None), ext=cell * 0.8))
     for (c, r), lab in points.items():
         x, y = P((c, r))
-        b += f'<circle cx="{x}" cy="{y}" r="7" fill="{INK}"/>' + T(x + 14, y - 10, lab, fs, anchor="start")
+        b += f'<circle cx="{x}" cy="{y}" r="9" fill="{INK}"/>' + T(x + 14, y - 12, lab, fs, anchor="start")
     return WR(svg._svg(40 + (cols - 1) * cell, 50 + (rows - 1) * cell, b))
 
 
