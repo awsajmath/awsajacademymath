@@ -4,9 +4,24 @@ measurements in a larger unit in terms of a smaller unit; record measurement equ
 1 ft = 12 in, so 4 ft = 48 in) and its EE M.EE.4.MD.1 (identify the smaller unit that makes up a larger unit: inches in
 a foot) for the Tier 2 notes. We say "mass" in steps (Fixed math words); the title keeps the pacing's word "weight".
 Pictures: two-column tables, a yard bar, a pound bar of 16 ounces and a plain kitchen scale, our own."""
+import svg
 from lessons import BOX, choices, _gd
 from defs._cc_b5 import (conv_table, yard_bar, unit_bars, scale_pic, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
 from defs._cc_b2 import measure
+
+def straight_split(a, r=170, fs=30):
+    """a straight line (180°) split by a ray: a° on the left, ? on the right."""
+    import math
+    ox, oy = r + 14, r * 0.62 + 14
+    rad = math.radians(180 - a)
+    b = (f'<line x1="14" y1="{oy}" x2="{ox + r}" y2="{oy}" stroke="#222" stroke-width="3.4"/>'
+         f'<line x1="{ox}" y1="{oy}" x2="{ox + r * 0.6 * math.cos(rad):.1f}" y2="{oy - r * 0.6 * math.sin(rad):.1f}" stroke="#1f4e8c" stroke-width="3.4"/>')
+    m1, m2 = math.radians(180 - a / 2), math.radians((180 - a) / 2)
+    rr = r * 0.5
+    b += f'<text x="{ox + rr * math.cos(m1):.1f}" y="{oy - rr * math.sin(m1) + fs * .36:.1f}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" text-anchor="middle">{a}°</text>'
+    b += f'<text x="{ox + rr * 1.15 * math.cos(m2):.1f}" y="{oy - rr * 1.15 * math.sin(m2) + fs * .36:.1f}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="#c4560c" text-anchor="middle">?</text>'
+    return svg._svg(2 * r + 28, oy + 10, b)
+
 
 CV = lambda n, each, unit: {"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": "?", "unit": unit, "answer": n * each}
 MC = lambda c: {"k": "multchart", "col": c}
@@ -17,15 +32,15 @@ L = dict(
     tools=["ruler", "scale", "barmodel", "multchart"],
     grade="Grade 4",
     title="Customary length and weight - inches, feet, yards, ounces and pounds",
-    ican="I can change feet to inches, yards to feet and pounds to ounces, and record them in a table.",
+    ican="I can convert feet to inches, yards to feet and pounds to ounces. I can record them in a table.",
     ccss="4.MD.A.1",
     wrm="Custom CCSS lesson · batch 5 · #7",
     student_intro="In this lesson we will convert big units to small units. We will use inches, feet, yards, ounces and pounds.",
     warm4=[
         dict(q='<p class="big">9 × 4 =</p>', a="36", slide="9 × 4 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Angles on a straight line make 180°.<p class="big">130° + {BOX}° = 180°</p>', a="50°",
+        dict(q=f'Find the missing angle.<div class="vis">{straight_split(130)}</div>{frame(f"130° + {BOX}° = 180°")}', a="50°",
              slide="130° + ___° = 180°", strand="Angles", when="last month", calc=False),
-        dict(q=f'Find the perimeter.<div class="vis">{rect_sides("6 cm", "3 cm", W=210, H=110)}</div>{frame(f"{BOX} cm")}', a="18 cm",
+        dict(q=f'Find the perimeter.<div class="vis">{rect_sides("6 cm", "3 cm", W=150, H=76)}</div>{frame(f"{BOX} cm")}', a="18 cm",
              slide="Find the perimeter of a rectangle 6 cm by 3 cm.", strand="Perimeter", when="last month", calc=False),
         dict(q=f'<p class="big">3/5 + 4/5 = {BOX}</p>', a="7/5 (or 1 2/5)", slide="3/5 + 4/5 = ___", strand="Fractions", when="last term", calc=False),
     ],
