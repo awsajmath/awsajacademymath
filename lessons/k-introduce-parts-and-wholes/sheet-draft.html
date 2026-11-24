@@ -153,11 +153,12 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
 /* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
    5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
    digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
-.gridpad { flex: 0 0 auto; align-self: center; height: 30.6mm; margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(5 * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
-  background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: 24.6mm; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
+body[data-level="2"] .gwrap .gridpad { --sq: 5mm; } body[data-level="2"] .warmrow .big { font-size: 16pt; }
 .gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
 .gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
@@ -221,11 +222,11 @@ function paginate(){
   function go() {
     if (!window.__done) return setTimeout(go, 200);
     const pages = [...document.querySelectorAll('.page')];
-    const over = pages.map((p, i) => { const b = p.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2 ? i + 1 : 0; }).filter(Boolean);
-    pages.forEach((p, i) => { if (over.includes(i + 1)) p.style.outline = '6px solid red'; });
+    const over = pages.map((p, i) => { const b = p.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2 ? (i + 1) + ' by ' + ((b.scrollHeight - b.clientHeight) * 25.4 / 96).toFixed(0) + 'mm' : 0; }).filter(Boolean);
+    pages.forEach((p, i) => { if (over.some(o => parseInt(o) === i + 1)) p.style.outline = '6px solid red'; });
     const d = document.createElement('div'); d.id = 'draftReport';
     d.style.cssText = 'position:sticky;top:0;z-index:9;background:#222;color:#fff;font:16px sans-serif;padding:8px 12px';
-    d.textContent = 'DRAFT SHEET CHECK: ' + pages.length + ' pages; overflow: ' + (over.length ? 'page ' + over.join(', ') : 'none');
+    d.textContent = 'DRAFT SHEET CHECK: ' + pages.length + ' pages; overflow: ' + (over.length ? 'page ' + over.join(', ') : 'none') + '; level ' + document.body.dataset.level;
     document.body.prepend(d);
   }
   go();
