@@ -180,14 +180,16 @@ WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subt
 # drawing boxes and pictures students write on. The page-fit levels shrink from the grade's own size, not below it.
 GRADE_SCALE = {'Grade 5': 'g5', 'Grade 4': 'g4', 'Grade 3': 'g3', 'Grade 2': 'g2', 'Grade 1': 'g1', 'Kindergarten': 'gk', 'PK4': 'gpk'}
 GRADE_CSS = """
-body { --bw: 19mm; --bh: 15mm; --fl: 16.25mm; --wl: 15mm; --sqg: 7.5mm; --db: 50mm; --wsc: 1.25; --k: 1; }
-body.g3 { --bw: 21mm; --bh: 17mm; --fl: 18mm; --wl: 17mm; --sqg: 8.75mm; --db: 56mm; --wsc: 1.4; }
-body.g2 { --bw: 22.5mm; --bh: 18mm; --fl: 19.5mm; --wl: 18mm; --sqg: 9.5mm; --db: 60mm; --wsc: 1.5; }
-body.g1 { --bw: 24.5mm; --bh: 19.5mm; --fl: 21mm; --wl: 19.5mm; --sqg: 10mm; --db: 65mm; --wsc: 1.63; }
-body.gk { --bw: 26mm; --bh: 21mm; --fl: 22.5mm; --wl: 21mm; --sqg: 10.5mm; --db: 70mm; --wsc: 1.75; }
-body.gpk { --bw: 29mm; --bh: 24mm; --fl: 25mm; --wl: 24mm; --sqg: 11.25mm; --db: 78mm; --wsc: 1.88; }
+body { --bw: 16mm; --bh: 12.5mm; --fl: 13.5mm; --wl: 12.5mm; --sqg: 6.5mm; --db: 42mm; --fs: 1; --pic: 26mm; --wpic: 14mm; --k: 1; }
+body.g3 { --bw: 26mm; --bh: 12.5mm; --fl: 16mm; --wl: 15mm; --sqg: 9mm; --db: 50mm; --fs: 1.12; --pic: 32mm; --wpic: 18mm; }
+body.g2 { --bw: 26mm; --bh: 13.5mm; --fl: 17mm; --wl: 16mm; --sqg: 9.5mm; --db: 55mm; --fs: 1.2; --pic: 36mm; --wpic: 20mm; }
+body.g1 { --bw: 26mm; --bh: 15mm; --fl: 19mm; --wl: 18mm; --sqg: 10mm; --db: 60mm; --fs: 1.3; --pic: 40mm; --wpic: 22mm; }
+body.gk { --bw: 24mm; --bh: 17mm; --fl: 21mm; --wl: 20mm; --sqg: 10.5mm; --db: 68mm; --fs: 1.4; --pic: 44mm; --wpic: 24mm; }
+body.gpk { --bw: 24mm; --bh: 19mm; --fl: 23mm; --wl: 22mm; --sqg: 11mm; --db: 75mm; --fs: 1.5; --pic: 48mm; --wpic: 26mm; }
+body.g4[data-level="1"], body.g5[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body.g4[data-level="2"], body.g5[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+body.g3[data-level] { --pic: 32mm; --wpic: 18mm; } body.g2[data-level] { --pic: 36mm; --wpic: 20mm; } body.g1[data-level] { --pic: 40mm; --wpic: 22mm; }
+body.gk[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk[data-level] { --pic: 48mm; --wpic: 26mm; }
 .p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; }
-.p1.t2 .choices .ch { font-size: 17pt; padding: 0.2mm 3mm; } .p1.t3 .choices .ch { font-size: 15pt; padding: 0 2.5mm; margin: 0.3mm 1mm; } .p1.t3 .choices { margin: 1mm 0; } .p1.t3 .checkrow .big { font-size: 15pt; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
 .frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
@@ -196,16 +198,28 @@ body.gpk { --bw: 29mm; --bh: 24mm; --fl: 25mm; --wl: 24mm; --sqg: 11.25mm; --db:
 .cell .drawbox { min-height: calc(var(--db) * var(--k)); }
 .gridpad { --sq: calc(var(--sqg) * var(--k)); }
 .p1.t1 .gwrap .gridpad { --sq: calc(var(--sqg) * var(--k) - 1mm); }
-.cell .vis > svg[data-write] { max-height: calc(var(--pic) * var(--wsc) * var(--k)) !important; }
-.cell .vis:has(svg[data-write]) { min-height: calc(36mm * var(--wsc) * var(--k)) !important; }
-body[data-level="1"] .wline { height: calc(var(--wl) - 1mm); } body[data-level="1"] .frame { line-height: calc(var(--fl) - 1mm); }
-body[data-level="2"] .wline { height: calc(var(--wl) - 2mm); } body[data-level="2"] .frame { line-height: calc(var(--fl) - 2mm); }
-body[data-level="1"] .cell .drawbox { min-height: calc(var(--db) - 8mm); } body[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
-body[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: calc(30mm * var(--wsc)) !important; }
+.cell { font-size: calc(12.5pt * var(--fs) * var(--k)); }
+.cell .big, .cell.third .big { font-size: calc(18pt * var(--fs) * var(--k)); }
+.warmrow .big, .p1.t1 .warmrow .big, .p1.t2 .warmrow .big { font-size: calc(21pt * var(--fs) * var(--k)); }
+.cell .bigline { font-size: calc(17pt * var(--fs) * var(--k)); }
+.ch, .choices .ch, .p1.t2 .choices .ch, .p1.t3 .choices .ch { font-size: calc(20pt * var(--fs) * var(--k)); }
+.p1.t3 .checkrow .big { font-size: calc(15pt * var(--fs)); }
+.cell .vis > svg[data-write] { max-height: calc(var(--pic) * 1.25 * var(--k)) !important; }
+.cell .vis:has(svg[data-write]) { min-height: calc(var(--pic) * 1.4 * var(--k)) !important; }
+.cell .vis { min-height: calc(var(--pic) * var(--k)); }
+body.g4[data-level="1"] .wline, body.g5[data-level="1"] .wline { height: calc(var(--wl) - 1mm); }
+body.g4[data-level="2"] .wline, body.g5[data-level="2"] .wline { height: calc(var(--wl) - 2mm); }
+body.g4[data-level="1"] .frame, body.g5[data-level="1"] .frame { line-height: calc(var(--fl) - 1mm); }
+body.g4[data-level="2"] .frame, body.g5[data-level="2"] .frame { line-height: calc(var(--fl) - 2mm); }
+body.g4[data-level="1"] .cell .drawbox, body.g5[data-level="1"] .cell .drawbox { min-height: calc(var(--db) - 8mm); }
+body.g4[data-level="2"] .cell .drawbox, body.g5[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
+body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level] .frame { line-height: calc(var(--fl) * var(--k)); }
+body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 """
 
+
 # PK4: warm-up and check pictures are the whole task for 4-year-olds, so they get far more height
-PK_CSS = ('body.pk { --wpic: 26mm; } body.pk[data-level="1"] { --wpic: 22mm; } body.pk[data-level="2"] { --wpic: 18mm; }'
+PK_CSS = (''
           ' body.pk .p1.t2 { --wpic: 18mm; } body.pk .p1.t3 { --wpic: 16mm; }')
 
 def needs_grid(html):
@@ -339,10 +353,14 @@ def build_html(L):
     foot = f'<span>{L["grade"]} · {L["wrm"]} · {L["ccss"]} · Awsaj Academy</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
+        inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
+            c2 = _num_space(c, L.get('grade'))
+            if _needs_full(c2) and not re.match(r'<div (?:data-q="[^"]*" )?class="cell[^"]*\bfull\b', c):
+                c = re.sub(r'class="cell\b', 'class="cell full', c, count=1)
             if re.match(r'<div (?:data-q="[^"]*" )?class="cell[^"]*\bfull\b', c):
                 if pend: out.append(pend); pend = []
                 out.append([c])
@@ -386,7 +404,9 @@ def build_html(L):
             [_tag(_cell(p, i + 1, 'youdo', p['stars']), f'youdo-{i}') for i, p in enumerate(ys)],
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
-    blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div><div class="row">{ex}</div>'
+    exc = [_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit'])]
+    ex = ''.join(rows(exc)) if any(_needs_full(_num_space(c, L.get('grade'))) for c in exc) else f'<div class="row">{ex}</div>'
+    blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
     pk_cls = f' class="{"pk " if pk else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
@@ -394,6 +414,46 @@ def build_html(L):
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
+
+# Number space by grade (Teacher: PK to G2 "1/2 inch to 3/4 inch big for numbers", G3 big too): the smallest write-in
+# cell drawn inside a picture (a white box with an outline: number tracks, part-whole circles, tables) must print at
+# least this tall, so the picture is given a minimum height to match.
+NUM_SPACE = {'PK4': 19, 'Kindergarten': 17, 'Grade 1': 15, 'Grade 2': 13.5, 'Grade 3': 12.5, 'Grade 4': 9, 'Grade 5': 9}
+_RECT = re.compile(r'<rect\b[^>]*>')
+_NUM = lambda a, t: (lambda m: float(m.group(1)) if m else None)(re.search(r'\b' + a + r'="([0-9.]+)"', t))
+
+
+def _num_space(html, grade, f=1, maxw=180):
+    D = NUM_SPACE.get(grade)
+    if not D: return html
+    D *= f
+    def fix(m):
+        svg = m.group(0)
+        head = svg[:svg.index('>') + 1]
+        vb = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', head)
+        if not vb or 'min-height' in head: return svg
+        W, Hh = float(vb.group(1)), float(vb.group(2))
+        hs = []
+        for r in _RECT.findall(svg):
+            if not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r: continue
+            w, h = _NUM('width', r), _NUM('height', r)
+            if w and h and 22 <= h <= 140 and 22 <= w <= 160 and 0.45 <= w / h <= 2.4: hs.append(h)
+        for c in re.findall(r'<circle\b[^>]*>', svg):              # part-whole circles students write in
+            if not re.search(r'fill="(white|#fff|#ffffff)"', c) or 'stroke=' not in c: continue
+            rr = _NUM('r', c)
+            if rr and 14 <= rr <= 80: hs.append(rr * 1.4)
+        if not hs: return svg
+        mh = min(D * Hh / min(hs), 120)                              # mm; never taller than 120 mm
+        if mh * W / Hh > maxw: mh = maxw * Hh / W                    # never wider than its space
+        return svg.replace(head, head[:-1] + f' style="min-height:{mh:.1f}mm"' + '>', 1)
+    return re.sub(r'<svg\b.*?</svg>', fix, html, flags=re.S)
+
+
+def _needs_full(cell):
+    """A problem whose picture, at its number-space height, is wider than half the page gets the whole width."""
+    for m in re.finditer(r'<svg\b[^>]*viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"[^>]*style="min-height:([0-9.]+)mm"', cell):
+        if float(m.group(3)) * float(m.group(1)) / float(m.group(2)) > 84: return True
+    return False
 
 def _vis(q):
     """Warm-up / check content: wrap a bare <svg> in a .vis box so it can grow."""
