@@ -25,7 +25,7 @@ Marks and pieces are saved in that browser only. Link to a slide with `#slide=8`
 
 ## Add or rebuild a lesson
     cd lessons/_kit
-    pip install weasyprint            # once (the drawings); the sheets are printed by Chrome through Playwright
+    pip install weasyprint            # once: draws the pictures and prints the student sheets (render_sheet_weasy.py, no Chrome)
     python3 render_site.py            # all lessons, or: python3 render_site.py G4_Multiples
     python3 patch_site_lessons.py ../../index.html ../index.json
 Then check every slide, sheet page and answer before publishing.
