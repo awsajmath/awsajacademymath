@@ -1,0 +1,149 @@
+"""Shared helpers for year batch yb53 (G2 W23: solve problems with time, horizontal and vertical; G3 W23: convert,
+estimate, calculate and solve problems with money (riyals with decimals), triangles; G4 W23: 3D shapes, regular and
+irregular polygons, area of compound shapes). Not a lesson (the leading underscore keeps it from auto-loading).
+Re-exports the yb19 / yb38 / yb44 / yb48 note, sheet and picture helpers and adds big, plain pictures: a time number
+line with jumps, a duration bar, horizontal / vertical line sets, labeled triangles, 3D solids with labels, and
+compound rectilinear shapes split into rectangles. Every picture uses svg._svg."""
+import math
+import svg
+from lessons import BOX, SBOX, lines, money_svg  # noqa: F401
+from defs._yb19 import (gd, N, attach, finish_warm, guide, big, fr, frs, pick, wq, Wm, calc, TF, choices,  # noqa: F401
+                        keep_amounts, W, nc, col_sum, col, F, INK, shop, bar2, vis, cards)
+from defs._yb38 import mc, tf_rows, T  # noqa: F401
+from defs._yb44 import clk, blank, digital, clocks, tool, show_time  # noqa: F401
+
+RED, BLUE, GRN = "#c0392b", "#1f4e8c", "#2e7d32"
+FILL = "#dcebfa"
+
+
+def jline(points, jumps, w=560, fs=22):
+    """a number line for time (or money). points: [(x 0..1, "label")]; "?" = an empty box to write in.
+    jumps: [(i, j, "label")] arcs from point i to point j (blue, forwards)."""
+    y0, L = 110, w - 60
+    X = lambda t: 30 + t * L
+    b = f'<line x1="10" y1="{y0}" x2="{w-10}" y2="{y0}" stroke="{INK}" stroke-width="3"/>'
+    write = False
+    for t, lab in points:
+        x = X(t)
+        b += f'<line x1="{x}" y1="{y0-12}" x2="{x}" y2="{y0+12}" stroke="{INK}" stroke-width="2.6"/>'
+        if lab == "?":
+            write = True
+            b += f'<rect x="{x-46}" y="{y0+18}" width="92" height="52" fill="white" stroke="{INK}" stroke-width="2"/>'
+        else:
+            b += f'<text x="{x}" y="{y0+40}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{lab}</text>'
+    for i, j, lab in jumps:
+        x1, x2 = X(points[i][0]), X(points[j][0])
+        hgt = min(70, 24 + abs(x2 - x1) * 0.22)
+        b += (f'<path d="M{x1},{y0-6} Q{(x1+x2)/2},{y0-6-2*hgt} {x2},{y0-6}" fill="none" stroke="{BLUE}" stroke-width="2.6"/>'
+              f'<polygon points="{x2},{y0-4} {x2-7},{y0-16} {x2+3},{y0-17}" fill="{BLUE}"/>')
+        if lab == "?":
+            write = True
+            b += f'<rect x="{(x1+x2)/2-34}" y="{y0-hgt-46}" width="68" height="40" fill="white" stroke="{BLUE}" stroke-width="2"/>'
+        else:
+            b += f'<text x="{(x1+x2)/2}" y="{y0-hgt-12}" {F} font-size="{fs}" font-weight="700" fill="{BLUE}" text-anchor="middle">{lab}</text>'
+    out = svg._svg(w, y0 + 78, b)
+    return W(out) if write else out
+
+
+def tbar(parts, whole, w=520, h=70, fs=28, colors=("#d6ecd0", "#fdeebd", "#cfe3f6")):
+    """a duration bar model: parts = [(width weight, "label")], whole label above with a brace line. "?" = empty."""
+    tot = sum(p for p, _ in parts)
+    b = (f'<line x1="6" y1="20" x2="{w+4}" y2="20" stroke="{INK}" stroke-width="2"/>'
+         f'<line x1="6" y1="12" x2="6" y2="28" stroke="{INK}" stroke-width="2"/><line x1="{w+4}" y1="12" x2="{w+4}" y2="28" stroke="{INK}" stroke-width="2"/>'
+         f'<rect x="{w/2-90}" y="2" width="180" height="34" fill="white"/>'
+         f'<text x="{4+w/2}" y="27" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{whole}</text>')
+    x, write = 4, False
+    for i, (p, lab) in enumerate(parts):
+        pw = w * p / tot
+        b += f'<rect x="{x:.1f}" y="40" width="{pw:.1f}" height="{h}" fill="{colors[i % 3]}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+        if lab == "?":
+            write = True
+            b += f'<text x="{x+pw/2:.1f}" y="{40+h/2+fs*0.36}" {F} font-size="{fs+6}" font-weight="700" text-anchor="middle">?</text>'
+        else:
+            ls = lab.split("|")
+            for k, t in enumerate(ls):
+                b += f'<text x="{x+pw/2:.1f}" y="{40+h/2+fs*0.36+(k-(len(ls)-1)/2)*(fs+2):.1f}" {F} font-size="{fs}" text-anchor="middle">{t}</text>'
+        x += pw
+    return svg._svg(w + 8, h + 48, b)
+
+
+def ccards(items, fs=24, h=64, gap=16, fill="#efe6fa", maxw=170):
+    """word cards in a row (each sized to its text; 2 lines if it has a '|')."""
+    b, x = "", 4
+    for t in items:
+        ls = t.split("|")
+        cw = min(maxw, max(len(s) for s in ls) * fs * 0.56 + 24)
+        b += f'<rect x="{x}" y="4" width="{cw:.0f}" height="{h}" rx="6" fill="{fill}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+        for k, s in enumerate(ls):
+            y = 4 + h / 2 + fs * 0.36 + (k - (len(ls) - 1) / 2) * (fs + 2)
+            b += f'<text x="{x+cw/2:.0f}" y="{y:.0f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{s}</text>'
+        x += cw + gap
+    return nc(svg._svg(x - gap + 4, h + 8, b))
+
+
+def gm(notes=(), coins=()):
+    """Grade 3 money picture: plain QR notes and coins labeled as riyal decimals (0.25)."""
+    return money_svg(notes=list(notes), coins=list(coins), grade="Grade 3")
+
+
+def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None):
+    """a triangle (or any polygon) from unit points (y down). labels per side (None = none); ticks = equal-side
+    marks per side; right = index of a right-angle vertex; angles: list of (vertex index, color) arcs."""
+    n = len(pts)
+    P = [(x * s, y * s) for x, y in pts]
+    pad = fs * 1.8
+    minx, miny = min(p[0] for p in P) - pad, min(p[1] for p in P) - pad
+    P = [(x - minx, y - miny) for x, y in P]
+    Wd = max(p[0] for p in P) + pad
+    Hd = max(p[1] for p in P) + pad
+    cx, cy = sum(p[0] for p in P) / n, sum(p[1] for p in P) / n
+    b = (f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" '
+         f'stroke-width="4" stroke-linejoin="round" data-cell="0"/>')
+    for i in range(n):
+        (x1, y1), (x2, y2) = P[i], P[(i + 1) % n]
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        if ticks and ticks[i]:
+            dx, dy = x2 - x1, y2 - y1
+            d = math.hypot(dx, dy)
+            nx, ny = -dy / d, dx / d
+            for k in range(ticks[i]):
+                o = (k - (ticks[i] - 1) / 2) * 8
+                tx, ty = mx + dx / d * o, my + dy / d * o
+                b += f'<line x1="{tx-nx*9:.1f}" y1="{ty-ny*9:.1f}" x2="{tx+nx*9:.1f}" y2="{ty+ny*9:.1f}" stroke="{INK}" stroke-width="3"/>'
+        if labels and labels[i]:
+            vx, vy = mx - cx, my - cy
+            d = math.hypot(vx, vy) or 1
+            lx, ly = mx + vx / d * fs * 1.0, my + vy / d * fs * 1.0
+            b += f'<text x="{lx:.1f}" y="{ly+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{labels[i]}</text>'
+    if right is not None:
+        c, a, d_ = P[right], P[right - 1], P[(right + 1) % n]
+        q = 16
+        u = ((a[0] - c[0]), (a[1] - c[1])); v = ((d_[0] - c[0]), (d_[1] - c[1]))
+        lu, lv = math.hypot(*u), math.hypot(*v)
+        u = (u[0] / lu * q, u[1] / lu * q); v = (v[0] / lv * q, v[1] / lv * q)
+        b += (f'<path d="M{c[0]+u[0]:.1f},{c[1]+u[1]:.1f} L{c[0]+u[0]+v[0]:.1f},{c[1]+u[1]+v[1]:.1f} L{c[0]+v[0]:.1f},{c[1]+v[1]:.1f}" '
+              f'fill="none" stroke="{INK}" stroke-width="2.4"/>')
+    out = svg._svg(round(Wd), round(Hd), b)
+    return W(out) if write else out
+
+
+def row(pics, gap=40, letters=True, fs=28):
+    """pictures side by side, bottoms lined up, a letter (A, B, C) under each."""
+    import re
+    dims = lambda s: [float(v) for v in re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', s).groups()]
+    inner = lambda s: re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    H = max(dims(p)[1] for p in pics)
+    b, x = "", 4
+    for i, p in enumerate(pics):
+        w, h = dims(p)
+        b += f'<g transform="translate({x:.1f},{H-h:.1f})">{inner(p)}</g>'
+        if letters:
+            b += f'<text x="{x+w/2:.1f}" y="{H+fs+6:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{chr(65+i)}</text>'
+        x += w + gap
+    return nc(svg._svg(x - gap + 4, H + (fs + 14 if letters else 4), b))
+
+
+def dotgrid(cols=8, rows=5, cell=44, r=4):
+    """dotty paper to draw shapes on (write-in)."""
+    b = "".join(f'<circle cx="{14+i*cell}" cy="{14+j*cell}" r="{r}" fill="#555"/>' for i in range(cols) for j in range(rows))
+    return W(svg._svg(28 + (cols - 1) * cell, 28 + (rows - 1) * cell, b))
