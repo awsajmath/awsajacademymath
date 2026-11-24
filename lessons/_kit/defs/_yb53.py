@@ -86,7 +86,7 @@ def gm(notes=(), coins=()):
     return money_svg(notes=list(notes), coins=list(coins), grade="Grade 3")
 
 
-def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None):
+def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None, dash=()):
     """a triangle (or any polygon) from unit points (y down). labels per side (None = none); ticks = equal-side
     marks per side; right = index of a right-angle vertex; angles: list of (vertex index, color) arcs."""
     n = len(pts)
@@ -123,6 +123,9 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
         u = (u[0] / lu * q, u[1] / lu * q); v = (v[0] / lv * q, v[1] / lv * q)
         b += (f'<path d="M{c[0]+u[0]:.1f},{c[1]+u[1]:.1f} L{c[0]+u[0]+v[0]:.1f},{c[1]+u[1]+v[1]:.1f} L{c[0]+v[0]:.1f},{c[1]+v[1]:.1f}" '
               f'fill="none" stroke="{INK}" stroke-width="2.4"/>')
+    for (x1, y1), (x2, y2) in dash:
+        b += (f'<line x1="{x1*s-minx:.1f}" y1="{y1*s-miny:.1f}" x2="{x2*s-minx:.1f}" y2="{y2*s-miny:.1f}" stroke="{RED}" '
+              f'stroke-width="3.4" stroke-dasharray="10 7"/>')
     out = svg._svg(round(Wd), round(Hd), b)
     return W(out) if write else out
 
@@ -147,3 +150,40 @@ def dotgrid(cols=8, rows=5, cell=44, r=4):
     """dotty paper to draw shapes on (write-in)."""
     b = "".join(f'<circle cx="{14+i*cell}" cy="{14+j*cell}" r="{r}" fill="#555"/>' for i in range(cols) for j in range(rows))
     return W(svg._svg(28 + (cols - 1) * cell, 28 + (rows - 1) * cell, b))
+
+
+def lineset(kinds, box=120, fs=30, gap=26, col=INK, per=None, letters=True):
+    """lines in rows, each in its own space with a letter under it. kinds: 'h' horizontal, 'v' vertical,
+    'hs' short horizontal, 'vs' short vertical, 's' slanted up, 'd' slanted down, 'c' curved. per = lines per row."""
+    per = per or len(kinds)
+    lh = fs + 14 if letters else 0
+    b = ""
+    for i, k in enumerate(kinds):
+        x0 = 4 + (i % per) * (box + gap)
+        y0 = 4 + (i // per) * (box + lh + gap / 2)
+        cx, cy, r = x0 + box / 2, y0 + box / 2, box * 0.42
+        seg = dict(h=(cx - r, cy, cx + r, cy), v=(cx, cy - r, cx, cy + r), hs=(cx - r * 0.45, cy, cx + r * 0.45, cy),
+                   vs=(cx, cy - r * 0.45, cx, cy + r * 0.45), s=(cx - r * 0.8, cy + r * 0.6, cx + r * 0.8, cy - r * 0.6),
+                   d=(cx - r * 0.5, cy - r * 0.85, cx + r * 0.5, cy + r * 0.85)).get(k)
+        if seg:
+            b += f'<line x1="{seg[0]:.1f}" y1="{seg[1]:.1f}" x2="{seg[2]:.1f}" y2="{seg[3]:.1f}" stroke="{col}" stroke-width="8" stroke-linecap="round"/>'
+        else:
+            b += f'<path d="M{cx-r:.1f},{cy+r*0.3:.1f} Q{cx:.1f},{cy-r*1.2:.1f} {cx+r:.1f},{cy+r*0.3:.1f}" fill="none" stroke="{col}" stroke-width="8" stroke-linecap="round"/>'
+        if letters:
+            b += f'<text x="{cx:.1f}" y="{y0+box+fs+4:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{chr(65+i)}</text>'
+    rows = (len(kinds) + per - 1) // per
+    return nc(svg._svg(8 + min(per, len(kinds)) * (box + gap) - gap, 8 + rows * (box + lh) + (rows - 1) * gap / 2, b))
+
+
+def grid(cols=10, rows=5, cell=36):
+    """square grid paper to draw on (write-in)."""
+    b = "".join(f'<line x1="{6+i*cell}" y1="6" x2="{6+i*cell}" y2="{6+rows*cell}" stroke="#9aa8b6" stroke-width="1.4"/>' for i in range(cols + 1))
+    b += "".join(f'<line x1="6" y1="{6+j*cell}" x2="{6+cols*cell}" y2="{6+j*cell}" stroke="#9aa8b6" stroke-width="1.4"/>' for j in range(rows + 1))
+    return W(svg._svg(12 + cols * cell, 12 + rows * cell, b))
+
+
+def letters(txt, fs=72, gap=46):
+    """big capital letters in a row (to find straight lines in them)."""
+    b = "".join(f'<text x="{10+i*(fs*0.7+gap)+fs*0.35:.0f}" y="{fs+4}" font-family="Arial, sans-serif" font-size="{fs}" font-weight="700" '
+                f'text-anchor="middle">{c}</text>' for i, c in enumerate(txt))
+    return nc(svg._svg(20 + len(txt) * (fs * 0.7 + gap) - gap, fs + 20, b))
