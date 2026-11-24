@@ -1,0 +1,172 @@
+"""PK4 · Explore sharing (WRM Reception Summer Block 4 Step 1).
+Sources: the teaching slides (we need to share the strawberries between 2 children: it is not fair because you have
+more than me; let's share them one at a time; pinecones in 2 hoops and dinosaurs on 2 mats: it is fair because we both
+have the same number; Your turn: a bowl of strawberries and 2 plates, a handful on each plate: is it fair? how can you
+make it fair? what if there are 3 plates?), the step page and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import frame, side, stack, line_of
+from defs._pk_b8 import (set_warm, V, plate, share_row, to_share, hoop, pile, thumbs, opts, arrow, attach, guide, RED, BLU)
+
+EG = lambda groups, each, item: [{"k": "equalgroups", "groups": groups, "each": each, "total": groups * each, "item": item},
+                                 {"k": "counters", "n": groups * each, "color": "red"}]
+PAIR = lambda a, b, kind="cookie", s=50: frame(side(plate(a, kind, s, w=170), plate(b, kind, s, w=170), gap=20), pad=10)
+
+L = dict(
+    id="PK_Explore_sharing", warm_h=30, check_h=46,
+    tools=["equalgroups", "counters", "tenframe"],
+    grade="PK4",
+    title="Explore sharing",
+    ican="I can share so it is fair.",
+    ccss="K.CC.B.5 (readiness)",
+    wrm="WRM Reception · Summer Block 4 · Step 1",
+    prereq=[
+        dict(q=f'Count the strawberries.{V(line_of("strawberry", 5, s=64, gap=16))}', a="5", slide="Count the strawberries."),
+        dict(q=f'Circle the plate with <b>more</b>.{V(opts(plate(2, "apple", 54, w=160), plate(4, "apple", 54, w=160), gap=24))}', a="the plate with 4 apples (on the right)", slide="Circle the plate with more."),
+    ],
+    intro=dict(
+        vocab=[("share", "give out to each one"), ("fair", "each one has the same"), ("not fair", "one has more")],
+        svg=share_row([3, 3], "child", "strawberry", s=46, ws=110, w=180),
+        rule="It is fair when each one has the same.",
+        stem="It is fair because we have the same.",
+    ),
+    ido=[
+        dict(prompt="Is it fair?", svg=share_row([4, 2], "child", "strawberry", s=48, ws=120, w=200),
+             a="not fair. “It is not fair because you have more than me.”",
+             notes="SAY: 'We need to share 6 strawberries between 2 children.' Point to the plates. Count each: 4 and 2. "
+                   "ASK: 'Is it fair? How do you know?' Model: 'It is not fair because she has more than me.'"),
+        dict(prompt="Share them one at a time. One for you, one for me.", svg=to_share(6, 2, "strawberry", who="child", s=50, ws=110, w=190),
+             a="3 each. “It is fair because we have the same.”",
+             notes="Put the 6 strawberries back in the bowl. SAY: 'One for you, one for me.' Deal one at a time onto the 2 plates. "
+                   "Keep going until the bowl is empty. Count each plate: 3 and 3. All say: 'It is fair because we have the same.'"),
+    ],
+    wedo=[
+        dict(prompt="Is it fair? How do you know?", svg=side(hoop(4, "shell", 52, w=200), hoop(4, "shell", 52, w=200, col="#2f6fd1"), gap=40),
+             a="fair: 4 shells and 4 shells",
+             notes="Two children share 8 shells into 2 hoops, one at a time. ASK: 'Is it fair?' Count each hoop together: 4 and 4. "
+                   "All say: 'It is fair because we have the same number.'"),
+        dict(prompt="Is it fair? How do you know?", svg=side(hoop(3, "car", 56, w=200, col="#3f9b3a"), hoop(3, "car", 56, w=200, col="#3f9b3a"), gap=40),
+             a="fair: 3 cars and 3 cars",
+             notes="Share 6 toy cars onto 2 mats. ASK: 'Is it fair?' Children check by counting or by lining the cars up side by side. "
+                   "Frame: 'It is fair because ___.'"),
+        dict(prompt="It is not fair. How can we make it fair?", svg=share_row([5, 3], "teddy", "cookie", s=46, ws=110, w=200),
+             a="move 1 cookie: 4 and 4",
+             notes="Put a handful on each plate without counting: 5 and 3. ASK: 'Is it fair?' (no) 'How can we make it fair?' "
+                   "A child moves 1 cookie. Count: 4 and 4. All say: 'Now it is fair. We both have the same.'"),
+        dict(prompt="What if there are 3 plates? Share the dates.", svg=to_share(6, 3, "date", s=50, ws=96, w=150),
+             a="2 dates on each plate",
+             notes="Put out 3 plates. Deal the dates one at a time: 'One for you, one for you, one for you.' Keep going until none are left. "
+                   "Count each plate: 2, 2, 2. ASK: 'Is it fair?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the plates that are fair.", svg=stack(PAIR(3, 3), PAIR(4, 2), gap=24, write=True),
+             a="the top plates (3 and 3)"),
+        dict(stars=1, prompt="Is it fair? Circle yes or no.", svg=stack(PAIR(3, 1, "apple"), thumbs(80), gap=24),
+             a="no (3 and 1: one plate has more)"),
+        dict(stars=2, prompt="Share the 4 cookies. Draw them on the plates.", svg=to_share(4, 2, "cookie", s=56, ws=100, w=190),
+             a="2 cookies on each plate"),
+        dict(stars=3, prompt="Share the 6 apples. Draw them on the 3 plates.", svg=to_share(6, 3, "apple", s=52, ws=90, w=150),
+             a="2 apples on each plate"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Is it fair? Circle yes or no.", svg=side(PAIR(5, 2, "strawberry", 46), thumbs(90), gap=50, write=True), work="",
+             a="no (5 and 2); then the child shares 4 objects between 2 friends: 2 and 2"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+L["student_intro"] = "In this lesson we will share things so it is fair."
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 4 · Step 1 · Explore sharing"
+L["guide_url"] = "https://drive.google.com/file/d/1dyralmnCjqNryjXHTHueZF6xTYH4fxKi/view"
+L["guide"] = guide(
+    one_line="Sharing is fair when each group has the same amount: “It is fair because we have the same.” “It is not fair because you have more than me.”",
+    dnm="judge fair by counting or matching, not by how big the pile looks.",
+    model="Real objects dealt “one for you, one for me” onto 2 plates or into 2 hoops.",
+    avoid="The ÷ sign and the word “divide”. Grouping (Step 3).",
+    warm="",
+    check=["Count 5 strawberries.", "Point to the plate with more (compare amounts)."],
+    gate="if a child cannot count 5 objects or say which has more, count and compare 2 small sets first.",
+    words=["<b>share</b> = give out to each one", "<b>fair</b> = each one has the same", "<b>not fair</b> = one has more"],
+    tw=["“Do all the plates have the same amount?”", "“How can you make it fair?”", "“One for you, one for me.”"],
+    resources="Plates and hoops, real fruit or play food, shells, toy cars, teddies, a bowl.",
+    ido_route=["4 and 2: not fair. Say why.", "Share one at a time: 3 and 3, fair.", "Count each plate to check."],
+    ido_watch=["<b>Says fair because the piles look the same size:</b> “Count each plate. Same number?”"],
+    wedo="Shells in hoops, cars on mats, make 5 and 3 fair, then share between 3 plates.",
+    wedo_watch=["<b>Puts a handful on each plate:</b> model “one for you, one for me” slowly."],
+    youdo="Read each prompt aloud. Counters and 2 paper plates on the tables: children share real counters, then draw.",
+    skip="Protect: fair or not fair, and why; share 4 between 2. Leave 3 plates (★★★) for later.",
+    exit_items=["“Share 4 objects between 2 friends fairly. How many each?” (2 and 2)", "“One plate has 5, one has 2. Fair or not?” (not fair: one has more)"],
+    show_call="Hold up 2 plates, one with more: “Is this fair? Show me how to make it fair.”",
+    stems="“It is fair because we have the same.” “It is not fair because ___ has more.” “Now it is fair.”",
+    support="Start with 2 for you, 2 for me. Line the 2 sets up side by side to compare.")
+attach(L,
+    prereq=[
+        _gd(intro="We count the strawberries.", steps=["Touch each strawberry.", "Say one number for each.", "Say the last number: 5."], tools=[{"k": "counters", "n": 5, "color": "red"}],
+            point="Counts 5 objects.", say="“How many strawberries?”", ell="Frame: “There are 5 strawberries.”", tier2="Put a counter on each one.",
+            watch="Skipping one. Response: “Touch each one.”"),
+        _gd(intro="We find the plate with more.", steps=["Count each plate.", "Find the bigger number.", "Circle that plate."], tools=[{"k": "counters", "n": 6, "color": "red"}],
+            point="Compares 2 amounts.", say="“Which plate has more?”", ell="Frame: “This plate has more.”", tier2="Line the apples up side by side.",
+            watch="Circling the plate with fewer. Response: “Which has more? Count.”",
+            stuck="Gate: compare 2 small sets with real objects first."),
+    ],
+    ido=[
+        _gd(intro="We look at 2 plates. Is it fair?", steps=["Count each plate: 4 and 2.", "Compare.", "Say: “It is not fair.”", "Say why."],
+            tools=EG(2, 3, "strawberries"),
+            point="Not fair: one has more.", say="“Is it fair? How do you know?”", student="“It is not fair because she has more than me.”",
+            ell="Thumbs up for fair, thumbs down for not fair.", tier2="Line the 2 sets up side by side.",
+            watch="Judging by the plate size. Response: “Count the strawberries.”"),
+        _gd(intro="We share one at a time.", steps=["Say: one for you, one for me.", "Put 1 on each plate.", "Keep going until none are left.", "Count: 3 and 3."],
+            tools=EG(2, 3, "strawberries"),
+            point="Deal one at a time to make it fair.", say="“One for you, one for me.”", student="“It is fair because we have the same.”",
+            ell="Chant “one for you, one for me” together.", tier2="Hand-over-hand dealing.",
+            watch="Putting 2 on one plate. Response: “One each. Then again.”"),
+    ],
+    wedo=[
+        _gd(intro="We check the shells in 2 hoops.", steps=["Count the shells in each hoop.", "Same number?", "Say: fair."],
+            tools=EG(2, 4, "shells"),
+            point="Fair: the same number in each.", say="“Is it fair?”", student="“It is fair because we have the same number.”",
+            ell="Frame: “It is fair because ___.”", tier2="Match the shells one to one.",
+            watch="Counting one hoop only. Response: “Now count the other hoop.”"),
+        _gd(intro="We check the cars on 2 mats.", steps=["Count each mat.", "Or line the cars up.", "Say if it is fair."],
+            tools=EG(2, 3, "cars"),
+            point="Check by counting or matching.", say="“How do you know?”", student="“We both have 3.”",
+            ell="Frame: “We both have ___.”", tier2="Line up the cars in 2 rows.",
+            watch="Saying not fair (cars point different ways). Response: “Count them. Same number?”"),
+        _gd(intro="It is not fair. We make it fair.", steps=["Count: 5 and 3.", "Move 1 cookie.", "Count: 4 and 4.", "Say: now it is fair."],
+            tools=EG(2, 4, "cookies"),
+            point="Move one to make it fair.", say="“How can we make it fair?”", student="“Now it is fair. We both have 4.”",
+            ell="Frame: “Now it is fair.”", tier2="Use real cookies or counters.",
+            watch="Adding a new cookie. Response: “Use only these cookies. Move one.”"),
+        _gd(intro="We share between 3 plates.", steps=["Put 1 on each plate.", "Again.", "Stop when none are left.", "Count: 2, 2, 2."],
+            tools=EG(3, 2, "dates"),
+            point="Share between more than 2.", say="“What if there are 3 plates?”", student="“Each plate has 2.”",
+            ell="Frame: “Each plate has ___.”", tier2="Point to each plate as you deal.",
+            watch="Missing a plate. Response: “One for each plate. Point to each one.”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we find the fair plates.", steps=["Count the top plates.", "Count the bottom plates.", "Circle the fair plates."],
+            tools=EG(2, 3, "cookies"),
+            point="Fair: the same on each plate.", ell="Frame: “It is fair because they have the same.”", tier2="Put a counter on each cookie.",
+            tell="“Count both plates.”", watch="Circling 4 and 2. Response: “Same number? Count.”"),
+        _gd(intro="In this problem we say if it is fair.", steps=["Count each plate: 3 and 1.", "Same number?", "Circle no."],
+            tools=EG(2, 2, "apples"),
+            point="Not fair: one has more.", ell="Frame: “It is not fair because this plate has more.”", tier2="Match the apples one to one.",
+            tell="“Fair means the same.”", watch="Circling yes. Response: “Is 3 the same as 1?”"),
+        _gd(intro="In this problem we share 4 cookies.", steps=["Draw 1 cookie on each plate.", "Draw 1 more on each plate.", "Count: 2 and 2."],
+            tools=EG(2, 2, "cookies"),
+            point="★★ Share 4 between 2: 2 each.", ell="Frame: “Each plate has 2.”", tier2="Share 4 real counters first.",
+            tell="“One for this plate, one for that plate.”", watch="Drawing 3 and 1. Response: “Is it fair? Count.”"),
+        _gd(intro="In this problem we share 6 apples on 3 plates.", steps=["Draw 1 apple on each plate.", "Draw 1 more on each plate.", "Count: 2, 2, 2."],
+            tools=EG(3, 2, "apples"),
+            point="★★★ Share between 3.", ell="Frame: “Each plate has 2.”", tier2="Cross out each apple as you draw it.",
+            tell="“Cross out each apple you share.”", watch="Filling the first plate. Response: “One for each plate, then again.”",
+            reveals="Can deal one at a time to more than 2 groups."),
+    ],
+    exit=[
+        _gd(intro="Look at the 2 plates. Is it fair?",
+            steps=["Count each plate: 5 and 2.", "Circle yes or no.", "Say why.", "Then share 4 objects between 2."],
+            tools=EG(2, 2, "objects"),
+            point="Judge fair or not fair and make a fair share.", reveals="Says not fair, one has more; shares 4 as 2 and 2.",
+            ell="Frame: “It is not fair because ___.”", tier2="Allow real objects.",
+            watch="Says fair because both plates have some. Note it; do not correct during the exit ticket."),
+    ])
+set_warm(L, "explore_sharing")

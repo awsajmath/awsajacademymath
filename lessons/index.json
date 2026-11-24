@@ -1075,6 +1075,17 @@
    "ccss": "4.NF.B.3"
   },
   {
+   "id": "G4_Customary_capacity",
+   "grade": "G4",
+   "title": "Customary capacity: cups, pints, quarts and gallons",
+   "path": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+   "sheet": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #32",
+   "ccss": "4.MD.A.1"
+  },
+  {
    "id": "G4_Decompose_a_fraction",
    "grade": "G4",
    "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
@@ -2222,6 +2233,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 2 · Step 2",
    "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_How_many_did_I_add",
+   "grade": "PK",
+   "title": "How many did I add",
+   "path": "lessons/pk-how-many-did-i-add/",
+   "sheet": "lessons/pk-how-many-did-i-add/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Reception · Summer Block 2 · Step 2",
+   "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
    "id": "PK_Identify_a_set",
