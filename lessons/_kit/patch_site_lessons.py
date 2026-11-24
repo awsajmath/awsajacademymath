@@ -271,6 +271,14 @@ if _S in app:
 # support-lesson paperclips also show the READY box first
 insert('function SupportPillBase({p}){const pop=useResPopover();', 'const clR=customLesson(p.lookupTag||p.tag,p.name);')
 insert('React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:p.name,', 'custom:clR,')
+# Esc closes a 📎 paperclip popup or a standard-code popup WITHOUT also leaving the grade page (QA crawl, 24 Nov):
+# the App's own Esc (window, bubble) sent the teacher back to the home page whenever they closed a popup with Esc.
+_E1 = 'const onKey=e=>{if(e.key==="Escape")close();};'
+if _E1 in app:
+    app = app.replace(_E1, 'const onKey=e=>{if(e.key==="Escape"){e.stopPropagation();close();}};', 1)
+_E2 = 'const k=e=>{if(e.key==="Escape")onClose();};window.addEventListener("keydown",k);return()=>window.removeEventListener("keydown",k);'
+if _E2 in app:
+    app = app.replace(_E2, 'const k=e=>{if(e.key==="Escape"){e.stopPropagation();onClose();}};window.addEventListener("keydown",k,true);return()=>window.removeEventListener("keydown",k,true);', 1)
 
 s = s[:a0] + app + s[a1:]
 open(site, 'w', encoding='utf-8').write(s)
