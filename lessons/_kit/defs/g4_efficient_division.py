@@ -206,3 +206,53 @@ for p, g in zip(L["exit"], [
         tier2="Allow a place value chart.", watch="Writing 3,000. Response: “12 hundreds ÷ 4 is 3 hundreds.”",
         reveals="Scales a fact by 100: 300."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# fitted landscape boxes, CCSS test formats (multiple choice).
+from lessons import coins_svg
+from defs._yb21 import intros, fit_boxes, warm_guide, FR
+L["warm4"] = [
+    dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q='<p class="big">5,862 ÷ 5 =</p>', a="1,172 r 2", slide="5,862 ÷ 5 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Write &lt;, &gt; or =.<p class="big">4,508 {SBOX} 4,580</p>', a="&lt;", slide="Write <, > or =: 4,508 ○ 4,580",
+         strand="Place value", when="last month"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 25, 10, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.20",
+         slide="Find the total: 0.50, 0.25, 0.25, 0.10 and 0.10.", strand="Money", when="last term"),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["student_intro"] = "In this lesson we will divide in an efficient way. We split the divisor and divide in 2 steps."
+warm_guide(L, ["multiply facts", "division with remainders", "compare numbers", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.10).")
+# You Do 2: multiple choice (test format)
+L["youdo"][1] = dict(stars=1, prompt="Circle the way that is the same as ÷ 8.",
+                     work=choices(["÷ 4, then ÷ 4", "÷ 2, then ÷ 4", "÷ 6, then ÷ 2"]),
+                     a="÷ 2, then ÷ 4 (2 × 4 = 8)")
+L["youdo"][1]["guide"] = _gd(point="Split the divisor with ×: 8 = 2 × 4. ÷ 4 then ÷ 4 is ÷ 16; ÷ 6 then ÷ 2 is ÷ 12.",
+    steps="1. Multiply the two divisors in each card. 2. Which makes 8? 3. 2 × 4 = 8: circle it.",
+    tell="“Multiply the two numbers. Do not add them.”", ell="Frame: “2 times 4 is 8, so ÷ 2 then ÷ 4 is ÷ 8.”",
+    tier2="Test with 16: 16 ÷ 2 = 8, 8 ÷ 4 = 2, and 16 ÷ 8 = 2.",
+    watch="Circling ÷ 4, then ÷ 4 or ÷ 6, then ÷ 2 (adding: 4 + 4, 6 + 2). Response: “Split with ×, never with +.”")
+intros(L,
+    learn="In this part we learn 3 words: split the divisor, one step at a time and efficient.",
+    prereq=["In this problem we find a missing factor.", "In this problem we divide with short division.",
+            "In this problem we use a fact we know."],
+    ido=["In this problem we split 8 into 2 × 4 with an array.", "In this problem we divide by 2, then by 3.",
+         "In this problem we check how Tiny splits 6."],
+    wedo=["In this problem we divide by 3, then by 3.", "In this problem we check Mo and Rosie.",
+          "In this problem we use a fact we know.", "In this problem we halve, then halve again."],
+    youdo=["In this problem we split the array.", "In this problem we circle the way that is the same as ÷ 8.",
+           "In this problem we divide 96 by 6.", "In this problem we choose how to split 8.",
+           "In this problem we divide 342 by 6.", "In this problem we use a fact we know.",
+           "In this problem we choose an efficient way.", "In this problem we find the digits that divide 2,436."],
+    exit=["In this problem we divide 396 by 6 in 2 steps.", "In this problem we use 12 ÷ 4 = 3."])
+fit_boxes(L)
+L["warm4"][2] = dict(q=f'Circle the greater number.{choices(["4,508", "4,580"])}', a="4,580", slide="Circle the greater number: 4,508 or 4,580",
+                     strand="Place value", when="last month")
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+for _i, _k, _n in ((2, "wedo", ("150 ÷ 5", "1,500 ÷ 5", "1,515 ÷ 5")), (5, "youdo", ("180 ÷ 3", "1,800 ÷ 3", "1,818 ÷ 3"))):
+    _p = L[_k][_i if _k == "youdo" else 2]
+    _p["work"] = "".join(FR(f'{t} = {BOX}') for t in _n)
+L["youdo"][6] = dict(L["youdo"][6], work="", multistep=True,
+                     prompt="Choose an efficient way. Show your steps. Work out 3,224 ÷ 4 and 567 ÷ 9.")
+L["wedo"][2]["calc"] = False          # a "use it" chain of facts: sentence frames, not 3 grid calculations
+L["youdo"][5]["calc"] = False

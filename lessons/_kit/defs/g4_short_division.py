@@ -106,8 +106,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Tiny's 210:</b> “Check: 210 × 4 = 840.”</li><li><b>Writes 15 in the answer:</b> “One digit in each place.”</li><li><b>296 ÷ 4, stuck on 2 ÷ 4:</b> “No 4s in 2 hundreds: write 0, then bring the 2 to the tens.”</li></ul>
 <h4>If stuck</h4><p>Back to counters: ring groups of the divisor, exchange one counter for 10 of the next place.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, place value charts and multiplication charts on the tables (read the chart down the column).</p>
-<h4>Skip if overloaded</h4><p>Protect: short division with one exchange. Leave the ★★★ digit cards until two problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>615 ÷ 5 = 123. Shows: exchanges down one place and records the small digit.</li><li>552 ÷ 6 = 92, with 0 in the hundreds place. Shows: the placeholder 0 when the first digit is smaller than the divisor.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: short division with one exchange. Leave the ★★★ problems until two problems are correct.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Ali's 236 marbles shared by himself and his 3 friends: 236 ÷ 4 = 59. Shows: finds the hidden divisor (4 people) and exchanges.</li><li>Extra Practice: 552 ÷ 6 = 92, with 0 in the hundreds place. Shows: the placeholder 0 when the first digit is smaller than the divisor.</li></ul>
 <h4>Show call</h4><p>“Is 856 ÷ 4 = 214? How do you know?” (Check: 214 × 4 = 856.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I divide the ___.” “I exchange the ___ left over for ___.” “Then I divide the ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
@@ -205,3 +205,60 @@ for p, g in zip(L["exit"], [
         tier2="Allow counters.", watch="Writing 1 in the hundreds (6 ÷ 5). Response: “We divide 5 by 6, not 6 by 5.”",
         reveals="Writes the placeholder 0 and divides 55 tens: 92."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# fitted landscape boxes, CCSS test formats (circle all that apply; hidden divisor "himself and his 3 friends").
+from lessons import coins_svg
+from defs._yb21 import intros, fit_boxes, warm_guide, FR, BIG
+L["warm4"] = [
+    dict(q='<p class="big">7 × 8 =</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Write the value of the 6 in 4,682.{FR(BOX)}', a="600", slide="Write the value of the 6 in 4,682.",
+         strand="Place value", when="last month"),
+    dict(q='<p class="big">213 × 3 =</p>', a="639", slide="213 × 3 = ___", strand="Multiply", when="last week", calc=True),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 25, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.10",
+         slide="Find the total: 0.50, 0.25, 0.25 and 0.10.", strand="Money", when="last term"),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["student_intro"] = "In this lesson we will divide with short division. We divide one place at a time, from the greatest place."
+warm_guide(L, ["multiply facts", "place value", "multiply", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.10).")
+
+# You Do 6: circle all that apply (test format)
+L["youdo"][5] = dict(stars=2, prompt="Circle all the divisions that equal 104.",
+                     work=choices(["525 ÷ 5", "312 ÷ 3", "624 ÷ 6", "832 ÷ 8"]),
+                     a="312 ÷ 3, 624 ÷ 6 and 832 ÷ 8 (525 ÷ 5 = 105)")
+L["youdo"][5]["guide"] = _gd(point="★★ Circle all that apply: work out each one, there can be more than one answer.",
+    steps="1. Divide each one with short division. 2. Is the answer 104? 3. Circle every one that is.",
+    tell="“More than one can be right. Check all 4.”", ell="Frame: “___ ÷ ___ = 104, so I circle it.”",
+    tier2="Do them on squared paper, one at a time. Tick or cross each card.",
+    watch="Stopping after the first one. Response: “Circle ALL. Check every card.”")
+# You Do 8: hidden divisor (Noor and 4 friends = 5 people)
+L["youdo"][7] = dict(stars=3, prompt="Noor and 4 friends share 145 stickers equally. How many stickers does each person get?",
+                     work="", multistep=True, a="5 people. 145 ÷ 5 = 29 stickers each")
+L["youdo"][7]["guide"] = _gd(point="★★★ Count the people first: Noor and 4 friends is 5 people, so divide by 5.",
+    steps="1. Count the people: Noor + 4 friends = 5. 2. Divide: 145 ÷ 5. 3. 14 ÷ 5 = 2 r 4. 4. 45 ÷ 5 = 9. 5. 29 stickers each.",
+    tell="“Look out: Noor gets stickers too. Count Noor.”", ell="Frame: “There are ___ people, so I divide by ___.”",
+    tier2="Draw 5 faces: Noor and 4 friends. Then divide.",
+    watch="Dividing by 4. Response: “Does Noor get stickers? Count Noor too.”", reveals="Finds a hidden divisor.")
+# Exit 1: the NBT test item (hidden divisor)
+L["exit"][0] = dict(wide=True, prompt="Ali has 236 marbles. He shares them equally with himself and his 3 friends. How many marbles does each person get?",
+                    work="", multistep=True, a="Ali and 3 friends = 4 people. 236 ÷ 4 = 59 marbles each")
+L["exit"][0]["guide"] = _gd(point="Hidden divisor: “himself and his 3 friends” is 4 people. 236 ÷ 4 = 59.",
+    reveals="Reads the story for the divisor, then divides with exchanges: 23 ÷ 4 = 5 r 3, 36 ÷ 4 = 9.",
+    ell="Read the question aloud once. Point to “himself and his 3 friends”.",
+    tier2="Allow a multiplication chart. No other help: this is the check.",
+    watch="Dividing by 3 (answer 78 r 2). Note it: re-teach “count everyone who shares”.")
+intros(L,
+    learn="In this part we learn 3 words: short division, greatest place and exchange.",
+    prereq=["In this problem we recall a division fact.", "In this problem we exchange 1 hundred for tens.",
+            "In this problem we divide each place."],
+    ido=["In this problem we divide 69 by 3 with counters.", "In this problem we exchange a hundred for tens.",
+         "In this problem we write a 0 in the answer."],
+    wedo=["In this problem we ring groups of 3 in each column.", "In this problem we exchange twice.",
+          "In this problem we start with no groups in the hundreds.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we divide one place at a time.", "In this problem we divide 78 by 3 with counters.",
+           "In this problem we divide with no exchange.", "In this problem we exchange twice.",
+           "In this problem we write a 0 in the tens.", "In this problem we circle all the divisions that equal 104.",
+           "In this problem we find Tiny's mistake.", "In this problem we find how many stickers each person gets."],
+    exit=["In this problem we find how many marbles each person gets.", "In this problem we divide 552 by 6."])
+fit_boxes(L)
