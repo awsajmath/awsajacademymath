@@ -447,6 +447,7 @@ def padd(a_, b, bars_=False, prompt=None, **kw):
     d = dict(prompt=prompt or f"Find {ft(a)} + {ft(b)}.")
     if bars_ is True:
         d["svg"] = col(two_bars(a, b), work, gap=22)
+        d["wide"] = True
     elif bars_:
         d["svg"] = col(bars_, work, gap=22)
     else:
