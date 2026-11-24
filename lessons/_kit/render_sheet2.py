@@ -753,11 +753,12 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         if wordy and total * 1.08 * f > avail: f = max(min(f, 2 * avail / (total * 1.08)), .5 * F)   # at most 2 lines
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f): return max([1.08 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
-        if need(f) > avail:
-            if wordy: f = avail / (widest * 1.08)
+        av = avail * .94                                               # room for rounding in the estimate
+        if need(f) > av:
+            if wordy: f = av / (widest * 1.08)
             else:
-                while need(f) > avail and f > .3 * F: f *= .97
-            if f < .75 * F * (.75 if wordy else 1) or need(f) > avail * 1.02: fits[0] = False
+                while need(f) > av and f > .3 * F: f *= .97
+            if f < .75 * F * (.75 if wordy else 1) or need(f) > av * 1.02: fits[0] = False
         html = "".join(out)
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)

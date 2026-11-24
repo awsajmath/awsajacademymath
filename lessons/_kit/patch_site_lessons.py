@@ -6,12 +6,29 @@ Adds, for every lesson listed in lessons/index.json (matched by grade + lesson t
   - a green "▶ READY" badge next to the lesson's paperclip (Units, Weekly Pacing, My Teaching, support pills);
     a click opens a menu: Presentation view (slides) or Student page view (sheet)
   - a "Customized lesson" box at the top of the paperclip popup: ▶ Play slides, 📄 Student sheet, ↓ PDF
+  - a small green "▶" chip (a link to the lesson's slides) next to the lesson name everywhere else the
+    site names a lesson without a paperclip: the support-block chips (Weekly Pacing, Units), the CCSS build
+    list (Standards tab, Overview, Common Core page) and the Overview's CCSS summary
+
+Matching: grade + title, ignoring case and punctuation ("2-D" = "2D", "&" = "and"); a "#27 " or "S3 " in
+front, a trailing step number and "(review)" / "(pre-teach)" are dropped when the exact title has no lesson.
+A support chip's tag gives the grade ("Y3/Gr.2" = G2, "Y1/KG" = K, "Rec/PK4" = PK). A lesson built from
+another grade's White Rose year (e.g. a G3 lesson from WRM Year 3) is also found under that grade (G2).
 """
 import json, re, sys
 site, idx = sys.argv[1], sys.argv[2]
 L = json.load(open(idx, encoding='utf-8'))['lessons']
-norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
-reg = {f"{x['grade']}|{norm(x['title'])}": {'path': x['path'], 'sheet': x['sheet'], 'title': x['title']} for x in L}
+# must match clNorm in LOOKUP below
+norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', re.sub(r'(\d)\s*-\s*d\b', r'\1d', t.lower()).replace('&', ' and ')).strip()
+WR_GRADE = {'Reception': 'PK', 'Year 1': 'K', 'Year 2': 'G1', 'Year 3': 'G2', 'Year 4': 'G3', 'Year 5': 'G4', 'Year 6': 'G5'}
+reg = {}
+for x in L:
+    reg[f"{x['grade']}|{norm(x['title'])}"] = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
+for x in L:  # second key: the grade whose White Rose year the lesson was built from (own-grade keys win)
+    m = re.search(r'WRM (Reception|Year \d)', x.get('wrm') or '')
+    g = m and WR_GRADE.get(m.group(1))
+    if g and g != x['grade']:
+        reg.setdefault(f"{g}|{norm(x['title'])}", {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']})
 
 s = open(site, encoding='utf-8').read()
 TAG = '<script id="__app" type="text/plain">'
@@ -73,6 +90,59 @@ else:
     B = 'React.createElement("div",{style:{padding:"4px 13px 12px"}},items.map('
     k = app.index(B, app.index('function ResPanel(')) + len(B) - len('items.map(')
     app = app[:k] + 'custom&&React.createElement(CustomLessonBox,{cl:custom}),' + app[k:]
+
+# ---- lookup with looser matching + the small "▶" chip in every other place that names a lesson ----
+LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();'
+          'const clTail=x=>x.replace(/ (?:review|pre teach|preteach)$/,"").replace(/ (?:step|part|day|lesson|s) ?\\d+$/,"").replace(/ \\d$/,"");'
+          'const clHead=x=>x.replace(/^(?:(?:no|step|lesson|s|b|w|wk) ?)?\\d+ (?:s ?\\d+ )?/,"");'
+          'function customLesson(gid,title){if(!title)return null;let t=String(title);const i=t.indexOf(" · ");'
+          'if(i>0&&RES_TAG_GRADE[t.slice(0,i)]){gid=RES_TAG_GRADE[t.slice(0,i)];t=t.slice(i+3);}'
+          'if(gid&&RES_TAG_GRADE[gid])gid=RES_TAG_GRADE[gid];if(!gid)return null;'
+          'const k=clNorm(t),hit=x=>(x&&CUSTOM_LESSONS[gid+"|"+x])||null;'
+          'return hit(k)||hit(clTail(k))||hit(clHead(k))||hit(clTail(clHead(k)))||null;}/*END_CL_LOOKUP*/')
+OLD_LOOKUP = ('const clNorm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();'
+              'function customLesson(gid,title){return CUSTOM_LESSONS[gid+"|"+clNorm(title)]||null;}')
+CHIP = ('/*READY_CHIP*/function ReadyChip({cl,g,t,style}){cl=cl||customLesson(g,t);if(!cl)return null;'
+        'return React.createElement("a",{href:cl.path+"#slides",target:"_blank",rel:"noreferrer","data-ready":"1",className:"mono",'
+        '"aria-label":"Open the customized lesson: "+cl.title,'
+        'title:"Customized lesson ready: "+cl.title+(cl.grade?" ("+cl.grade+")":"")+" · opens the slides (the student sheet is in the same page)",'
+        'onClick:e=>e.stopPropagation(),onMouseDown:e=>e.stopPropagation(),'
+        'style:{display:"inline-flex",alignItems:"center",justifyContent:"center",flex:"none",fontSize:8.5,fontWeight:700,lineHeight:1,'
+        'padding:"3px 5px",borderRadius:4,color:"#fff",background:"#2E7D32",border:"1px solid #1B5E20",textDecoration:"none",'
+        'whiteSpace:"nowrap",verticalAlign:"middle",marginLeft:4,cursor:"pointer",...(style||{})}},"▶");}/*END_READY_CHIP*/')
+if '/*CL_LOOKUP*/' in app:
+    app = re.sub(r'/\*CL_LOOKUP\*/.*?/\*END_CL_LOOKUP\*/', lambda m: LOOKUP, app, flags=re.S)
+else:
+    assert OLD_LOOKUP in app, 'customLesson lookup not found'
+    app = app.replace(OLD_LOOKUP, LOOKUP, 1)
+if '/*READY_CHIP*/' in app:
+    app = re.sub(r'/\*READY_CHIP\*/.*?/\*END_READY_CHIP\*/', lambda m: CHIP, app, flags=re.S)
+else:
+    k = app.index('function ResBadge(')
+    app = app[:k] + CHIP + app[k:]
+
+def insert(anchor, add, where='after', count=1):
+    """put `add` right after (or before) `anchor`; skipped when already there"""
+    global app
+    new = anchor + add if where == 'after' else add + anchor
+    if new in app:
+        return
+    n = app.count(anchor)
+    if n != count:
+        print(f'  ! skipped (anchor found {n}x, expected {count}): {anchor[:70]}')
+        return
+    app = app.replace(anchor, new)
+
+# 1. support-block chips (Weekly Pacing support block, Units support blocks): wrap SupportPill
+if 'function SupportPillBase({p})' not in app:
+    app = app.replace('function SupportPill({p}){', 'function SupportPill({p}){const cl=customLesson(p.lookupTag||p.tag,p.name);const el=React.createElement(SupportPillBase,{p:p});'
+                      'return cl?React.createElement("span",{style:{display:"inline-flex",alignItems:"flex-start"}},el,React.createElement(ReadyChip,{cl:cl,style:{marginLeft:-1,marginRight:4}})):el;}'
+                      'function SupportPillBase({p}){', 1)
+# 2. CCSS build list rows ("#27 Odd and even numbers"): Standards tab, Overview, Common Core page
+insert('React.createElement("span",{style:{fontWeight:600}},r.t),', 'React.createElement(ReadyChip,{g:r.g,t:r.t}),')
+# 3. Overview "CCSS SUMMARY": the Awsaj supplement lessons named inline
+insert('agg.sups.map((s,i)=>React.createElement("span",{key:i},i>0?" · ":"",s.title," ",', 'React.createElement(ReadyChip,{g:grade.id,t:s.title,style:{marginLeft:0,marginRight:4}}),')
+
 s = s[:a0] + app + s[a1:]
 open(site, 'w', encoding='utf-8').write(s)
 print('linked', len(reg), 'customized lessons into', site)

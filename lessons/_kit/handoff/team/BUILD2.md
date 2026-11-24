@@ -29,3 +29,4 @@ Rules for every lesson you build:
 - Read your text aloud once: if a 2nd-language 7-year-old could not follow it, simplify.
 - Coin labels (Tim, 24 Nov): from G3 the generic coin circles show riyal decimals (0.01, 0.05, 0.10, 0.25, 0.50) and amounts read QR 1.25; K to G2 coins show whole dirhams (25 dh). Still plain circles, no real designs.
 - Answer boxes (Tim, 24 Nov, replaces "tall" in Q4): landscape like a picture frame. Height = the grade box height; width = the bigger of the fitted answer width and 1.5 x height (G2: 17 mm tall, at least 26 mm wide).
+- Fill the cell (Tim, 24 Nov): pictures (ten frames, counters, models) scale UP to fill the free space in their cell; choice and answer boxes grow with them. No big empty bands under a small picture.

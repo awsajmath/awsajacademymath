@@ -376,3 +376,27 @@ def numcards(nums, gap=30, **k):
 
 def ff(n, s=70, kind="counter", col=None):
     return A.fiveframe(n, kind=kind, s=s, col=col)
+
+
+def match(lefts, rights, write=True, **k):
+    return flat(A.match(lefts, rights, write=write, **k))
+
+
+def hmatch(tops, nums, size=120, gap=40, vgap=90, write=True):
+    """match with a line, across: picture cards in a top row, numeral cards (or pictures) in a bottom row, a dot under
+    each top card and above each bottom card."""
+    T = [pcard(t, size=size) for t in tops]
+    B = [numcard(n, w=80, h=90, fs=62) if not isinstance(n, str) else pcard(n, size=size) for n in nums]
+    cw = size + 6
+    W = max(len(T), len(B)) * (cw + gap) - gap
+    bh = max(_size(b)[1] for b in B)
+    body = ""
+    for i, t in enumerate(T):
+        x = (W - (len(T) * (cw + gap) - gap)) / 2 + i * (cw + gap)
+        body += _place(t, x, 0) + f'<circle cx="{x+cw/2}" cy="{cw+16}" r="8" fill="{INK}"/>'
+    for i, b in enumerate(B):
+        bw = _size(b)[0]
+        x = (W - (len(B) * (cw + gap) - gap)) / 2 + i * (cw + gap) + (cw - bw) / 2
+        body += _place(b, x, cw + vgap) + f'<circle cx="{x+bw/2}" cy="{cw+vgap-16}" r="8" fill="{INK}"/>'
+    out = flat(svg._svg(W, cw + vgap + bh, body))
+    return _w(out) if write else out

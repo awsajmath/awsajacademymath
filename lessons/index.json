@@ -392,6 +392,17 @@
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
   {
+   "id": "G2_Measure_set_of_objects_nearest_unit",
+   "grade": "G2",
+   "title": "Measure lengths of a set of objects to the nearest whole unit",
+   "path": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+   "sheet": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/sheet.pdf",
+   "extra": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #16",
+   "ccss": "2.MD.D.9"
+  },
+  {
    "id": "G2_Multiples_of_10",
    "grade": "G2",
    "title": "Multiples of 10",
@@ -1614,6 +1625,17 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "K_Sort_count_find_total",
+   "grade": "K",
+   "title": "Sort into categories, count each group and find the total",
+   "path": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+   "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
+   "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #48",
+   "ccss": "K.MD.B.3, K.CC.B.5"
+  },
+  {
    "id": "K_Systematic_number_bonds_within_10",
    "grade": "K",
    "title": "Systematic number bonds within 10",
@@ -1684,6 +1706,17 @@
    "ccss": "K.CC.B.4"
   },
   {
+   "id": "PK_Compare_capacity_spring",
+   "grade": "PK",
+   "title": "Compare capacity",
+   "path": "lessons/pk-compare-capacity-spring/",
+   "sheet": "lessons/pk-compare-capacity-spring/sheet.pdf",
+   "extra": "lessons/pk-compare-capacity-spring/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 2 · Step 4",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "PK_Copy_and_continue_simple_patterns",
    "grade": "PK",
    "title": "Copy and continue simple patterns",
@@ -1725,6 +1758,28 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 2 · Step 3",
    "ccss": "K.MD.A.1"
+  },
+  {
+   "id": "PK_Explore_sorting_techniques",
+   "grade": "PK",
+   "title": "Explore sorting techniques",
+   "path": "lessons/pk-explore-sorting-techniques/",
+   "sheet": "lessons/pk-explore-sorting-techniques/sheet.pdf",
+   "extra": "lessons/pk-explore-sorting-techniques/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 5",
+   "ccss": "K.MD.B.3"
+  },
+  {
+   "id": "PK_Find_1_2_and_3",
+   "grade": "PK",
+   "title": "Find 1, 2 and 3",
+   "path": "lessons/pk-find-1-2-and-3/",
+   "sheet": "lessons/pk-find-1-2-and-3/sheet.pdf",
+   "extra": null,
+   "slides": 14,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
    "id": "PK_Find_4_and_5",

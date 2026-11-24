@@ -1,0 +1,218 @@
+"""G2 · Measure lengths of a set of objects to the nearest whole unit. Custom CCSS lesson #16 (2.MD.D.9).
+No White Rose step. Sources: the CCSS standard (generate measurement data by measuring several objects to the nearest
+whole unit), its EE M.EE.2.MD.9 ("Create physical bar graphs from sorted objects (e.g., line up different colored toy
+cars)."), MW4K "Length · 02 Measuring Objects with a Ruler Customary Units", "Length · 01 Measuring Objects with a Ruler
+Metric Units" and "Length · 04 Measuring the Length of Bars in Customary Units" (ideas only, all redrawn).
+Pictures: objects whose end falls between two marks, red dashed lines to the ruler; sets of objects A, B, C over one
+ruler."""
+from lessons import BOX, SBOX, choices, _gd
+from defs._cc_b2 import (measure, measure_set, objects_row, nl_arrow, poly, frame, finish, sheet_guide, warm_guide)
+
+NL = lambda a, b, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(marks)}
+SET3 = lambda u: frame(f'A: {SBOX} {u}&nbsp;&nbsp; B: {SBOX} {u}&nbsp;&nbsp; C: {SBOX} {u}')
+
+L = dict(
+    id="G2_Measure_set_of_objects_nearest_unit", warm_h=30, check_h=46,
+    tools=["numberline", "cube", "grid", "counters"],
+    grade="Grade 2",
+    title="Measure lengths of a set of objects to the nearest whole unit",
+    ican="I can measure objects to the nearest inch or centimeter.",
+    ccss="2.MD.D.9",
+    wrm="Custom CCSS lesson · #16",
+    student_intro="In this lesson we will measure objects to the nearest inch or centimeter.",
+    warm4=[
+        dict(q=f'<p class="big">13 − 5 = {SBOX}</p>', a="8", slide="13 − 5 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Count the sides.<div class="vis">{poly(5)}</div><p class="big">{SBOX} sides</p>', a="5", slide="How many sides does a pentagon have?", strand="Shapes", when="last term"),
+        dict(q=f'<p class="big">3 × 6 = {SBOX}</p>', a="18", slide="3 × 6 = ___", strand="Multiply", when="last month", calc=True),
+        dict(q=f'<p class="big">52 − 28 = {SBOX}</p>', a="24", slide="52 − 28 = ___", strand="Add and subtract", when="last term", calc=True),
+    ],
+    prereq=[
+        dict(q=f'Find the length.<div class="vis">{measure("pencil", 4, "in", n=5, word=False)}</div><p class="big">{SBOX} inches</p>', a="4 inches", slide="How long is the pencil? ___ inches"),
+        dict(q=f'Circle the closer number.<div class="vis">{nl_arrow(3, 5, 1, 3.2, unit=80)}</div>{choices(["3", "4"])}', a="3", slide="The arrow is between 3 and 4. Which is closer?"),
+        dict(q=f'Circle the longest.<div class="vis">{objects_row([("A", "pencil", 5), ("B", "crayon", 3), ("C", "straw", 7)], ppu=26)}</div>{choices(["A", "B", "C"])}', a="C", slide="Which is the longest: A, B or C?"),
+    ],
+    intro=dict(
+        vocab=[("nearest", "the closest whole number"), ("about", "close to the number, not exact"), ("length", "how long something is")],
+        svg=measure("pencil", 5.2, "in", n=7),
+        rule="Start at 0. Look at the end. Find the closest whole number. It is about that many units.",
+        stem="The end is between ___ and ___. It is closer to ___. It is about ___ inches.",
+    ),
+    ido=[
+        dict(prompt="Find the length of the pencil to the nearest inch.", svg=measure("pencil", 5.2, "in", n=7),
+             work=frame(f'about {BOX} inches'), a="about 5 inches"),
+        dict(prompt="Find the length of the crayon to the nearest centimeter.", svg=measure("crayon", 7.8, "cm", n=10),
+             work=frame(f'about {BOX} cm'), a="about 8 cm"),
+        dict(prompt="Find the length of each object to the nearest inch.", wide=True,
+             svg=measure_set([("A", "pencil", 3.1), ("B", "straw", 5.8), ("C", "crayon", 2.2)], "in", n=7),
+             work=SET3("in"), a="A: 3 in · B: 6 in · C: 2 in"),
+    ],
+    wedo=[
+        dict(prompt="Find the length of the marker to the nearest inch.", svg=measure("marker", 4.8, "in", n=6),
+             work=frame(f'about {BOX} inches'), a="about 5 inches"),
+        dict(prompt="Find the length of the ribbon to the nearest centimeter.", svg=measure("ribbon", 9.2, "cm", n=11),
+             work=frame(f'about {BOX} cm'), a="about 9 cm"),
+        dict(prompt="Find the length of each object to the nearest centimeter.",
+             svg=measure_set([("A", "eraser", 4.1), ("B", "glue", 6.9), ("C", "stick", 8.2)], "cm", n=10),
+             work=SET3("cm"), a="A: 4 cm · B: 7 cm · C: 8 cm"),
+        dict(prompt="Yusuf says the pencil is about 6 inches. Is Yusuf right? Circle.", svg=measure("pencil", 5.3, "in", n=7),
+             work=choices(["Yes", "No"]), a="No: the end is closer to 5, so it is about 5 inches."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find the length of the crayon to the nearest inch.", svg=measure("crayon", 3.1, "in", n=5),
+             work=frame(f'about {BOX} inches'), a="about 3 inches"),
+        dict(stars=1, prompt="Find the length of the stick to the nearest centimeter.", svg=measure("stick", 6.2, "cm", n=8),
+             work=frame(f'about {BOX} cm'), a="about 6 cm"),
+        dict(stars=1, prompt="Find the length of the straw to the nearest inch.", svg=measure("straw", 4.9, "in", n=6),
+             work=frame(f'about {BOX} inches'), a="about 5 inches"),
+        dict(stars=2, prompt="Find the length of each object to the nearest inch.",
+             svg=measure_set([("A", "crayon", 2.8), ("B", "pencil", 5.1), ("C", "ribbon", 4.2)], "in", n=6),
+             work=SET3("in"), a="A: 3 in · B: 5 in · C: 4 in"),
+        dict(stars=2, prompt="Find the length of the glue stick to the nearest centimeter.", svg=measure("glue", 7.2, "cm", n=9),
+             work=frame(f'about {BOX} cm'), a="about 7 cm"),
+        dict(stars=2, prompt="Find the length of each object to the nearest centimeter.",
+             svg=measure_set([("A", "eraser", 3.2), ("B", "marker", 9.1), ("C", "straw", 6.8)], "cm", n=10),
+             work=SET3("cm"), a="A: 3 cm · B: 9 cm · C: 7 cm"),
+        dict(stars=3, prompt="The pencil starts at 2. Find its length to the nearest inch.", svg=measure("pencil", 4.1, "in", n=7, start=2),
+             work=frame(f'about {BOX} inches'), a="about 4 inches (from 2 to about 6)"),
+        dict(stars=3, prompt="1. Find each length to the nearest inch. 2. Circle the longest.",
+             svg=measure_set([("A", "straw", 4.2), ("B", "crayon", 3.9), ("C", "pencil", 4.8)], "in", n=6),
+             work=SET3("in") + choices(["A", "B", "C"]), a="A: 4 in · B: 4 in · C: 5 in · C is the longest"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the length of the ribbon to the nearest inch.", svg=measure("ribbon", 6.2, "in", n=8),
+             work=frame(f'about {BOX} inches'), a="about 6 inches"),
+        dict(wide=True, prompt="Find the length of the crayon to the nearest centimeter.", svg=measure("crayon", 8.8, "cm", n=11),
+             work=frame(f'about {BOX} cm'), a="about 9 cm"),
+    ],
+)
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.D.9"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Measure each object from 0 and write the closest whole number: “It is closer to ___. It is about ___ inches.”</p>
+<div class="dnm"><b>Do not miss:</b> start at 0; the end is often between two marks; choose the closer mark and say “about”. Measure every object in a set the same way.</div>
+<h4>Key model</h4><p>One object over a ruler with red dashed lines from its ends; a set of objects A, B, C lined up at 0 over one ruler.</p>
+<h4>Avoid</h4><p>Halves and fractions of an inch (Grade 3). Ends exactly halfway.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: subtract facts, shapes, multiply, subtract 2-digit numbers.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read an inch ruler from 0.</li><li>Which whole number is closer?</li><li>Compare lengths by eye.</li></ul>
+<div class="dnm"><b>Gate:</b> if “closer” is not secure, practice on a number line with an arrow first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>nearest</b> = the closest whole number</li><li><b>about</b> = close to the number, not exact</li><li><b>length</b> = how long something is</li></ul>
+<h4>Teacher words</h4><ul><li>“Where does it start? Where does it end?”</li><li>“The end is between ___ and ___. Which is closer?”</li></ul>
+<h4>Routine</h4><p>Start at 0, follow the red line, say the two marks, pick the closer one, say “about”. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>One pencil in inches: about 5.</li><li>One crayon in centimeters: about 8.</li><li>A set of 3 objects over one ruler.</li></ol>
+<h4>Watch for</h4><ul><li><b>Always rounds down</b> (writes the mark before the end): “Which mark is closer, not which mark is before?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A follows the red line, B says “between ___ and ___, closer to ___”.</p>
+<h4>Watch for</h4><ul><li><b>Mixing up the objects in a set</b>: “Use the letter. Follow that object's red line.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers and objects on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: one object to the nearest unit and one set. Leave the ★★★ start-at-2 problem for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Ribbon: about 6 inches. Shows: rounds to the closer mark.</li><li>Crayon: about 9 cm. Shows: rounds up when the end is past halfway.</li></ul>
+<h4>Show call</h4><p>Show a crayon ending just before 7 cm. “About 6 or about 7? How do you know?”</p>""",
+    "Sheet": sheet_guide("“The end is between ___ and ___.” “It is closer to ___.” “It is about ___ inches.”", "Inch and centimeter rulers, real pencils, crayons and straws."),
+}
+L["warm_guide"] = warm_guide(["subtract facts", "shapes", "multiply", "subtract 2-digit numbers"], "Give counters for box 1, a shape card for box 2 and base ten for box 4.")
+L["learn_guide"] = _gd(
+    intro="In this lesson we will measure objects to the nearest inch or centimeter.",
+    point="The end is between two marks: write the closer whole number and say “about”.",
+    ell="Pre-teach nearest, about, length. Gesture “close” with hands. Frame: “It is about ___ inches.”",
+    student="“It is closer to ___. It is about ___ inches.” Choral, partner, alone.",
+    tier2="EE access (M.EE.2.MD.9): line up real objects from one start line and sort them shortest to longest before measuring.",
+    watch="Students who read the mark before the end every time. Response: “Which mark is closer?”")
+
+finish(L, {
+    "prereq": [
+        dict(intro="We find the length of the pencil.", point="Start at 0, read the end.",
+             steps=["Find 0.", "Follow the red line at the tip.", "Read 4."],
+             ell="Frame: “It is ___ inches.”", tier2="Count the inch spaces: 1, 2, 3, 4.",
+             watch="Reading 5 (the last number). Response: “Read the number at the red line.”", tools=[NL(0, 5, [4])],
+             stuck="Gate: practice “start at 0” with a real ruler."),
+        dict(intro="We find the closer number.", point="Pick the closer whole number.",
+             steps=["Find the two numbers: 3 and 4.", "Look where the arrow is.", "It is very close to 3."],
+             ell="Gesture “close” and “far”. Frame: “The arrow is closer to ___.”", tier2="Forced choice: point to 3, then 4. “Which is near the arrow?”",
+             watch="Circling 4 because it is the next number. Response: “Is the arrow near 3 or near 4?”", tools=[NL(3, 4)]),
+        dict(intro="We find the longest object.", point="Line up the ends to compare.",
+             steps=["All start at the same place.", "Look at the ends.", "C goes the farthest."],
+             ell="Frame: “___ is the longest.”", tier2="Line up 3 real objects on a table edge.",
+             watch="Circling the thickest object. Response: “Long means from end to end.”"),
+    ],
+    "ido": [
+        dict(intro="We find the length of the pencil to the nearest inch.", point="The end is between 5 and 6, closer to 5: about 5 inches.",
+             steps=["Start at 0.", "Follow the red line: between 5 and 6.", "Closer to 5.", "Write about 5 inches."],
+             say="“Between which two marks? Which is closer?”", student="“It is closer to 5. It is about 5 inches.”",
+             ell="Point to “about”. Frame: “It is about ___ inches.”", tier2="Put two fingers on 5 and 6. Which finger is near the line?",
+             watch="Writing 6 (the mark after the end). Response: “Which mark is closer to the red line?”", tools=[NL(0, 7, [5])]),
+        dict(intro="We find the length of the crayon to the nearest centimeter.", point="Between 7 and 8, closer to 8: about 8 cm.",
+             steps=["Start at 0.", "Find the red line: between 7 and 8.", "Closer to 8.", "Write about 8 cm."],
+             say="“Is it nearer 7 or 8?”", student="“It is closer to 8. It is about 8 centimeters.”",
+             ell="Frame: “It is about ___ centimeters.”", tier2="Forced choice: “7 or 8?”",
+             watch="Writing 7 (always the mark before). Response: “Closer, not before.”", tools=[NL(0, 10, [8])]),
+        dict(intro="We measure a set of 3 objects on one ruler.", point="Each object starts at 0; follow its own red line.",
+             steps=["Find object A.", "Follow its red line down.", "Write the closer number.", "Do B, then C."],
+             say="“A ends between 3 and 4. Closer to 3.”", student="“A is about 3 inches.”",
+             ell="Point to each letter. Frame: “___ is about ___ inches.”", tier2="Cover B and C. Do one object at a time.",
+             watch="Reading another object's line. Response: “Put your finger on A. Follow that line down.”", tools=[NL(0, 7, [3, 6, 2])]),
+    ],
+    "wedo": [
+        dict(intro="We find the length of the marker to the nearest inch.", point="Between 4 and 5, closer to 5.",
+             steps=["Start at 0.", "Follow the red line.", "Pick the closer mark: 5."],
+             ell="Partners: A points, B says “closer to ___”.", tier2="Real marker on a real ruler.",
+             watch="Writing 4. Response: “Is the line nearer 4 or 5?”", tools=[NL(0, 6, [5])]),
+        dict(intro="We find the length of the ribbon to the nearest centimeter.", point="Between 9 and 10, closer to 9.",
+             steps=["Start at 0.", "Follow the red line.", "Pick the closer mark: 9."],
+             ell="Frame: “It is about ___ centimeters.”", tier2="Forced choice: “9 or 10?”",
+             watch="Writing 10. Response: “Look closely: just past 9.”", tools=[NL(0, 11, [9])]),
+        dict(intro="We measure a set of 3 objects in centimeters.", point="One ruler, one red line for each object.",
+             steps=["A: closer to 4.", "B: closer to 7.", "C: closer to 8."],
+             ell="Partners take turns: “___ is about ___ centimeters.”", tier2="Cover two rows with paper.",
+             watch="Writing 6 for B (the mark before). Response: “Closer, not before.”", tools=[NL(0, 10, [4, 7, 8])]),
+        dict(intro="We check Yusuf's answer.", point="The end is closer to 5, so Yusuf is not right.",
+             steps=["Follow the red line: between 5 and 6.", "Closer to 5.", "Circle No."],
+             say="“Yusuf says 6. Do you agree?”", student="“No. It is closer to 5.”",
+             ell="Frame: “I agree / I do not agree because ___.”", tier2="Forced choice: point to 5 and 6.",
+             watch="Agreeing because the end is past 5. Response: “Past 5, but is it closer to 5 or 6?”"),
+    ],
+    "youdo": [
+        dict(intro="Find the length of the crayon to the nearest inch.", point="Closer to 3.",
+             steps=["1. Start at 0.", "2. Follow the red line.", "3. Write the closer number."],
+             tell="“Is the end nearer 3 or 4?”", ell="Frame: “It is about ___ inches.”",
+             tier2="Real ruler beside the picture.", watch="Writing 4. Response: “Closer, not after.”", tools=[NL(0, 5, [3])]),
+        dict(intro="Find the length of the stick to the nearest centimeter.", point="Closer to 6.",
+             steps=["1. Start at 0.", "2. Follow the red line.", "3. Write the closer number."],
+             tell="“Look at the end, not the middle.”", ell="Frame: “It is about ___ centimeters.”",
+             tier2="Forced choice: “6 or 7?”", watch="Writing 7. Response: “Is it nearer 6 or 7?”", tools=[NL(0, 8, [6])]),
+        dict(intro="Find the length of the straw to the nearest inch.", point="Almost 5: closer to 5.",
+             steps=["1. Start at 0.", "2. Follow the red line.", "3. Write the closer number."],
+             tell="“Just before a mark still counts. Which is closer?”", ell="Frame: “It is about ___ inches.”",
+             tier2="Put fingers on 4 and 5.", watch="Writing 4 (the mark before). Response: “Closer, not before.”", tools=[NL(0, 6, [5])]),
+        dict(intro="Find the length of each object to the nearest inch.", point="A 3, B 5, C 4.",
+             steps=["1. Find A.", "2. Follow its red line.", "3. Write the closer number.", "4. Do B, then C."],
+             tell="“Use one red line at a time.”", ell="Frame: “___ is about ___ inches.”",
+             tier2="Cover two rows. Do one row at a time.", watch="Writing 2 for A. Response: “A is almost at 3. Which is closer?”", tools=[NL(0, 6, [3, 5, 4])]),
+        dict(intro="Find the length of the glue stick to the nearest centimeter.", point="Closer to 7.",
+             steps=["1. Start at 0.", "2. Follow the red line.", "3. Write the closer number."],
+             tell="“Look at the end of the cap.”", ell="Frame: “It is about ___ centimeters.”",
+             tier2="Forced choice: “7 or 8?”", watch="Writing 8. Response: “Is it nearer 7 or 8?”", tools=[NL(0, 9, [7])]),
+        dict(intro="Find the length of each object to the nearest centimeter.", point="A 3, B 9, C 7.",
+             steps=["1. Find A.", "2. Follow its red line.", "3. Write the closer number.", "4. Do B, then C."],
+             tell="“Each object has its own red line.”", ell="Frame: “___ is about ___ centimeters.”",
+             tier2="Cover two rows.", watch="Writing 6 for C. Response: “C is almost at 7. Which is closer?”", tools=[NL(0, 10, [3, 9, 7])]),
+        dict(intro="The pencil starts at 2. Find its length.", point="From 2 to about 6 is 4 inches.",
+             steps=["1. Find the start: 2.", "2. Find the end: about 6.", "3. Count the inch spaces: 4."],
+             tell="“It does not start at 0. Count the spaces.”", ell="Frame: “It starts at ___. It ends at about ___. It is about ___ inches.”",
+             tier2="Hop a finger from 2: 1, 2, 3, 4.", watch="Writing 6 (the end number). Response: “Start at 2. Count the jumps.”",
+             tools=[{"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}],
+             reveals="Measures when the object does not start at 0."),
+        dict(intro="Find each length. Then circle the longest.", point="A 4, B 4, C 5: C is the longest.",
+             steps=["1. Find each length.", "2. Compare the numbers.", "3. Circle the longest."],
+             tell="“B is almost 4. A is just past 4.”", ell="Frame: “___ is the longest. It is about ___ inches.”",
+             tier2="Cover two rows. Do one row at a time.", watch="Writing B as 3. Response: “B is almost 4. Which is closer?”",
+             tools=[NL(0, 6, [4, 5])], reveals="Measures a set and compares the data."),
+    ],
+    "exit": [
+        dict(intro="Find the length of the ribbon to the nearest inch.", point="Closer to 6.",
+             ell="Read aloud. Frame: “It is about ___ inches.”", tier2="Allow a real ruler.",
+             watch="Writing 7. Response: “Is the red line nearer 6 or 7?”", reveals="Rounds to the closer mark.", tools=[NL(0, 8, [6])]),
+        dict(intro="Find the length of the crayon to the nearest centimeter.", point="Closer to 9.",
+             ell="Frame: “It is about ___ centimeters.”", tier2="Forced choice: “8 or 9?”",
+             watch="Writing 8. Response: “Closer, not before.”", reveals="Rounds up when the end is past halfway.", tools=[NL(0, 11, [9])]),
+    ],
+})

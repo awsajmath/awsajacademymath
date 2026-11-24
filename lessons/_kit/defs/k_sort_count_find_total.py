@@ -1,0 +1,201 @@
+"""Kindergarten · Sort into categories, count each group and find the total.
+Custom CCSS lesson #48 (K.MD.B.3 classify objects into categories, count the number in each and sort by count;
+K.CC.B.5 count to answer "how many?" up to 20). No White Rose step exists.
+Sources: the CCSS standards and their Essential Elements from the site data: EE.K.MD.3 (classify objects by attributes,
+e.g. big / small) and EE.K.CC.6 (count out up to 3 objects from a larger set, one number name for each object), used
+for the Tier 2 access notes. Pictures are our own: a mixed mat of objects, sorting hoops and a count table."""
+import svg
+from lessons import _gd
+from defs._cc_b1 import cstack, w4, jumble, ctable, hoops, row, fr, frs, choices, vis, big, RED, YEL, BLU, GRN
+
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+A, B_, C = ("apple", None), ("ball", YEL), ("car", RED)
+
+
+def mix(*groups, cols=5, seed=3, s=46, cell=60):
+    """a mixed mat from (item, count) pairs, shuffled the same way every build."""
+    import random
+    items = [(it if isinstance(it, tuple) else (it, None)) for it, n in groups for _ in range(n)]
+    random.Random(seed).shuffle(items)
+    return jumble(items, cols_=cols, seed=seed, s=s, cell=cell)
+
+
+def TOT(rows):
+    """answer lines: one per group, then the total."""
+    return frs(*[f"{{S}} {lab}" for _, _, lab in rows], "Total: {B}")
+
+
+def HT(groups, labels=None, **kw):
+    """sorted hoops; the counts and the total are written under them."""
+    return hoops(groups, labels=labels, **kw)
+
+
+W4, WARM = w4([
+    dict(q=big("3 + 2 = {B}"), a="5", slide="3 + 2 = ___", strand="Add", when="fluency", calc=True),
+    dict(q=f'Circle the <b>bigger</b> number.{choices([12, 18])}', a="18", slide="Circle the bigger number: 12 or 18.", strand="Compare", when="last term"),
+    dict(q=f'Count backwards.{big("15, 14, 13, {B}")}', a="12", slide="Count backwards: 15, 14, 13, ___", strand="Counting", when="last month"),
+    dict(q=f'Count. How many?{vis(svg.frames(1, 6, cell=20))}{big("{B}")}', a="16", slide="1 full ten frame and 6 more. How many?", strand="Place value", when="last week"),
+])
+
+L = dict(
+    id="K_Sort_count_find_total", warm_h=30, check_h=46,
+    tools=["counters", "tenframe", "hundred", "numberline"],
+    grade="Kindergarten",
+    title="Sort into categories, count each group and find the total",
+    ican="I can sort things into groups, count each group and find the total.",
+    ccss="K.MD.B.3, K.CC.B.5",
+    wrm="Custom CCSS lesson · #48",
+    warm_domains=["Add", "Compare", "Counting", "Place value"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Count. How many?{vis(row("bear", 6, s=34))}{big("{B}")}', a="6", slide="Count the bears. How many?"),
+        dict(q=f'Circle the one that is <b>not</b> an apple.{vis(svg.side_by_side(row("apple", 2, s=40), row("car", 1, s=40, col=BLU), row("apple", 1, s=40), gap=6))}',
+             a="the car", slide="Circle the one that is not an apple."),
+        dict(q=f'Count all.{vis(row("ball", 3, s=34, col=YEL, add=2))}{big("3 + 2 = {B}")}', a="5", slide="3 balls and 2 balls. How many in all?"),
+    ],
+    intro=dict(
+        vocab=[("sort", "put the same things together"), ("group", "things that are the same"), ("total", "how many in all")],
+        svg=hoops([[A] * 3, [C] * 2], labels=["apples", "cars"], w=210, h=150, s=44),
+        rule="Sort the things. Count each group. Add the groups to find the total.",
+        stem="There are ___ apples. There are ___ cars. The total is ___.",
+    ),
+    ido=[
+        dict(prompt="Sort. Count each group. Find the total.", svg=mix((A, 3), (C, 2), cols=5), work=TOT([("apple", None, "apples"), ("car", RED, "cars")]),
+             a="apples 3, cars 2, total 5",
+             notes="DO: Touch each apple and tick it: 1, 2, 3. Then the cars: 1, 2. SAY: “There are 3 apples. There are 2 cars. The total is 5.”"),
+        dict(prompt="Count each group. Find the total.", svg=HT([[("ball", RED)] * 4, [("ball", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["red", "blue"]]), a="red 4, blue 3, total 7",
+             notes="SAY: “These are sorted by color.” Count each hoop. Count on for the total: 4, then 5, 6, 7."),
+        dict(prompt="Sort. Count each group. Find the total.", svg=mix(("dog", 4), ("cat", 2), ("bird", 3), cols=3, s=44, cell=58), work=TOT([("dog", None, "dogs"), ("cat", None, "cats"), ("bird", None, "birds")]),
+             a="dogs 4, cats 2, birds 3, total 9",
+             notes="THINK ALOUD: “3 kinds: dogs, cats, birds. I count one kind at a time and tick it.” Total: count all the ticks, 9."),
+    ],
+    wedo=[
+        dict(prompt="Sort by color. Count each group. Find the total.", svg=mix((("star", YEL), 5), (("star", RED), 3), cols=4, s=44, cell=58), work=TOT([("star", YEL, "yellow"), ("star", RED, "red")]), a="yellow 5, red 3, total 8",
+             notes="Partners: A counts the yellow stars, B counts the red stars. Together: count all for the total."),
+        dict(prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 6, [("ball", GRN)] * 4], labels=["cookies", "balls"], w=210, h=160, s=40), work=TOT([(0, 0, x) for x in ["cookies", "balls"]]), a="cookies 6, balls 4, total 10",
+             notes="ASK: “Which group has more?” (cookies). Count on from 6 for the total: 7, 8, 9, 10."),
+        dict(prompt="Count each group. Circle the group with fewer.", svg=hoops([[("car", BLU)] * 4, [("bear", None)] * 6], labels=["cars", "bears"], w=210, h=160, s=40),
+             work=choices(["cars", "bears"]), a="cars (4 is fewer than 6)",
+             notes="Count each group. ASK: “4 or 6: which is fewer?” Line up the cars and bears to check."),
+        dict(prompt="Tiny sorts. Circle the one in the wrong group.", svg=hoops([[A, A, ("ball", YEL), A], [C, C, C]], labels=["apples", "cars"], w=210, h=150, s=42),
+             a="the ball in the apples hoop",
+             notes="ASK: “Is every thing in this hoop an apple?” Point to each one and say its name."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Sort. Count each group. Find the total.", svg=mix((A, 3), (("ball", YEL), 2), cols=5), work=TOT([("apple", None, "apples"), ("ball", YEL, "balls")]), a="apples 3, balls 2, total 5"),
+        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 4, [("bird", None)] * 2], labels=["frogs", "birds"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["frogs", "birds"]]), a="frogs 4, birds 2, total 6"),
+        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("car", RED)] * 3, [("car", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["red", "blue"]]), a="red 3, blue 3, total 6"),
+        dict(stars=2, prompt="Sort. Count each group. Find the total.", svg=mix(("bear", 3), (("ball", YEL), 4), (C, 2), cols=3, s=44, cell=58), work=TOT([("bear", None, "bears"), ("ball", YEL, "balls"), ("car", RED, "cars")]), a="bears 3, balls 4, cars 2, total 9"),
+        dict(stars=2, prompt="Count each group. Circle the group with more.", svg=hoops([[("balloon", None)] * 5, [("banana", None)] * 7], labels=["balloons", "bananas"], w=220, h=170, s=40, per=4),
+             work=choices(["balloons", "bananas"]), a="bananas (7 is more than 5)"),
+        dict(stars=2, prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 7, [("star", None)] * 5], labels=["cookies", "stars"], w=220, h=170, s=40, per=4), work=TOT([(0, 0, x) for x in ["cookies", "stars"]]), a="cookies 7, stars 5, total 12"),
+        dict(stars=3, prompt="Circle the one in the wrong group.", svg=hoops([[("dog", None)] * 3, [("cat", None), ("cat", None), ("dog", None), ("cat", None)]], labels=["dogs", "cats"], w=210, h=150, s=42),
+             a="the dog in the cats hoop"),
+        dict(stars=3, prompt="Sort. Count each group. Find the total.", svg=mix((A, 5), (("pear", None), 4), (("orange", None), 3), cols=4, s=42, cell=56), work=TOT([("apple", None, "apples"), ("pear", None, "pears"), ("orange", None, "oranges")]),
+             a="apples 5, pears 4, oranges 3, total 12"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Sort. Count each group. Find the total.", svg=cstack(mix((("ball", RED), 4), (("bear", None), 3), cols=4, seed=5),
+             ctable([("ball", RED, "balls"), ("bear", None, "bears")]), a="balls 4, bears 3, total 7"),
+        dict(wide=True, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 5, [("cat", None)] * 3], labels=["frogs", "cats"], w=210, h=150, s=42), work=TOT([(0, 0, x) for x in ["frogs", "cats"]]), a="frogs 5, cats 3, total 8"),
+    ],
+)
+L["student_intro"] = "In this lesson we will sort things into groups, count each group and find the total."
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · K.MD.B.3, K.CC.B.5"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We sort things into groups that are the same, count each group, and add the groups to find the total: “There are ___ apples. There are ___ cars. The total is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> count one group at a time and tick each object as you count it, so nothing is counted twice or missed.</div>
+<h4>Key model</h4><p>A mixed mat of objects, sorting hoops and a count table with a total row.</p>
+<h4>Avoid</h4><p>Picture graphs and tally marks (later grades). Totals over 20.</p>
+<h4>Standards and EE</h4><p>K.MD.B.3, K.CC.B.5. EE.K.MD.3: classify objects by attributes (big / small, heavy / light). EE.K.CC.6: count out up to 3 objects from a larger set, one number name for each object.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, compare, counting, place value.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count a set of 6.</li><li>See which one is different.</li><li>Count all of two sets: 3 and 2.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot count a set of 6 one by one, practice touch-and-count first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put the same things together</li><li><b>group</b> = things that are the same</li><li><b>total</b> = how many in all</li></ul>
+<h4>Teacher words</h4><ul><li>“Is it the same? Put it with its group.”</li><li>“Count one group. Tick each one.”</li><li>“Add the groups. What is the total?”</li></ul>
+<h4>Routine</h4><p>Sort real objects first (hoops on the carpet), then the picture. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Sort a mat of 2 kinds; tick and count each kind; write the total.</li><li>Count sorted hoops (by color).</li><li>Sort a mat of 3 kinds.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts an object twice:</b> “Tick it when you count it.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A sorts a handful of real objects into hoops. B counts each hoop and says the total. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Writes the last group as the total:</b> “The total is all the groups together.”</li><li><b>Puts a thing in the wrong hoop:</b> “Say its name. Is it the same?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a hundred square on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: two-group mats and hoops with a total. Leave the 3-group mats and the wrong-group problem until counting is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Balls 4, bears 3, total 7. Shows: sorts, counts each group, finds the total.</li><li>Frogs 5, cats 3, total 8. Shows: counts sorted groups and adds them.</li></ul>
+<h4>Show call</h4><p>Show a table with 3 apples, 2 cars, total 3. “Is the total right? How do you know?” (No: 3 and 2 is 5.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“There are ___ ___. There are ___ ___. The total is ___.”</p><h4>Support</h4><p>Real objects and hoops; a counter to put on each object. EE access: sort big and small objects; count out 3 from a larger set.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: fingers for 3 + 2; find 12 and 18 on a hundred square; count back on a number track; count the full ten frame as 10.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count 6 bears.", steps=["Touch each bear.", "Say one number for each bear.", "Write 6."],
+        tools=[{"k": "counters", "n": 6}], point="Count a set of 6.", say="“Touch and count.”", ell="Frame: “There are 6 bears.”", tier2="EE access: count out 3 bears first, then all 6.",
+        watch="Counting a bear twice. Response: “Touch each bear once.”", stuck="Gate: practice touch-and-count with real objects first."),
+    _gd(intro="In this problem we find the one that is not an apple.", steps=["Say the name of each one.", "Find the car.", "Circle the car."],
+        point="See what is different.", say="“Which one is not the same?”", ell="Teach “same” and “not the same” with gestures.", tier2="Use 3 real apples and a toy car.",
+        watch="Circling an apple. Response: “Say its name. Apple, apple, car.”"),
+    _gd(intro="In this problem we count 3 balls and 2 balls.", steps=["Count 3 balls.", "Count on 2 more: 4, 5.", "Write 5."], tools=[{"k": "counters", "n": 5}],
+        point="Count all of two sets.", say="“How many in all?”", ell="Frame: “3 and 2 is 5.”", tier2="Use 5 cubes in two colors.", watch="Writing 2 or 3. Response: “Count all the balls.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: sort, group and total.", point="Sort first, then count each group, then add the groups.",
+                       ell="Pre-teach 3 words: sort, group, total. Act them out with real objects and hoops.",
+                       student="“There are ___ apples. There are ___ cars. The total is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access: sort real objects by one attribute (big / small) before the pictures.")
+TALLY = [{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}]
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we sort apples and cars.", steps=["Tick each apple as you count: 3.", "Tick each car as you count: 2.", "Write 3 and 2 in the table.", "Count all: the total is 5."],
+        tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}], point="Sort, count each group, find the total.", say="“One group at a time. Tick each one.”",
+        student="“There are 3 apples. There are 2 cars. The total is 5.”", ell="Point to each word in the table as you read it.", tier2="Sort real apples and cars on a mat first.",
+        watch="Counting the whole mat for each row. Response: “Count only the apples.”"),
+    _gd(intro="In this problem the balls are sorted by color.", steps=["Count the red balls: 4.", "Count the blue balls: 3.", "Count on from 4: 5, 6, 7.", "Write the total: 7."],
+        tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}], point="Sort by color; count on for the total.", say="“Start at 4. Count on 3.”",
+        student="“There are 4 red. There are 3 blue. The total is 7.”", ell="Name the colors together: red, blue.", tier2="Use red and blue counters on a ten frame.",
+        watch="Writing 3 for the total. Response: “The total is both hoops.”"),
+    _gd(intro="In this problem we sort 3 kinds: dogs, cats and birds.", steps=["Find the dogs. Tick and count: 4.", "Find the cats: 2.", "Find the birds: 3.", "Count all ticks: 9."],
+        tools=[{"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}], point="Sort 3 groups.", say="“One kind at a time.”", student="“The total is 9.”",
+        ell="Say each animal name; students echo.", tier2="Cover the mat and show one kind at a time.", watch="Missing a bird. Response: “Check: is every one ticked?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we sort stars by color.", steps=["Count the yellow stars: 5.", "Count the red stars: 3.", "Count on from 5: 6, 7, 8.", "Write the total: 8."],
+        tools=[{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}], point="Sort by color.", say="“Same color, same group.”", student="“There are 5 yellow. There are 3 red. The total is 8.”",
+        ell="Partners say the stem together.", tier2="Give yellow and red counters to sort.", watch="Writing the colors the wrong way round. Response: “Read the row: yellow.”"),
+    _gd(intro="In this problem we count cookies and balls.", steps=["Count the cookies: 6.", "Count the balls: 4.", "Count on from 6: 7, 8, 9, 10.", "Write the total: 10."],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10}], point="Count each hoop; find the total.", say="“Start at 6. Count on 4.”", student="“The total is 10.”",
+        ell="Frame: “There are 6 cookies.”", tier2="Fill a ten frame: 6 one color, 4 another.", watch="Starting again from 1. Response: “Start at 6. Count on.”"),
+    _gd(intro="In this problem we find the group with fewer.", steps=["Count the cars: 4.", "Count the bears: 6.", "4 is fewer than 6.", "Circle cars."],
+        tools=[{"k": "counters", "n": 6}], point="Compare the groups.", say="“Which group has fewer?”", student="“There are fewer cars.”", ell="Gesture: small hands for fewer.",
+        tier2="Line up cars and bears one to one.", watch="Circling bears (more). Response: “Fewer means not as many.”"),
+    _gd(intro="In this problem we check how Tiny sorted.", steps=["Say the name of each thing in the apples hoop.", "Find the ball.", "Circle the ball."],
+        point="Check a sort.", say="“Is every one an apple?”", student="“The ball is in the wrong group.”", ell="Frame: “The ___ is in the wrong group.”",
+        tier2="Forced choice: point to the ball or an apple.", watch="Circling an apple. Response: “Say its name. Is it an apple?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we sort apples and balls.", steps=["Tick and count the apples: 3.", "Tick and count the balls: 2.", "Count all: 5."], tools=[{"k": "counters", "n": 5}],
+        point="★ Sort 2 groups.", tell="“Tick each one when you count it.”", ell="Frame: “There are 3 apples.”", tier2="Put a counter on each apple.", watch="Counting all for apples. Response: “Count only the apples.”"),
+    _gd(intro="In this problem we count frogs and birds.", steps=["Count the frogs: 4.", "Count the birds: 2.", "Count on from 4: 5, 6."], tools=[{"k": "counters", "n": 6}],
+        point="★ Count each hoop; find the total.", tell="“Start at 4. Count on.”", ell="Frame: “The total is 6.”", tier2="Use 6 cubes.", watch="Writing 2 for the total. Response: “The total is both hoops.”"),
+    _gd(intro="In this problem we count red cars and blue cars.", steps=["Count the red cars: 3.", "Count the blue cars: 3.", "Count all: 6."], tools=[{"k": "counters", "n": 6}],
+        point="★ Sorted by color.", tell="“Count each color.”", ell="Name the colors first.", tier2="Use red and blue cubes.", watch="Writing 3 for the total. Response: “Count both colors.”"),
+    _gd(intro="In this problem we sort 3 kinds.", steps=["Tick and count the bears: 3.", "The balls: 4.", "The cars: 2.", "Count all: 9."], tools=[{"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}],
+        point="★★ Sort 3 groups.", tell="“One kind at a time.”", ell="Say each name first.", tier2="Cover the mat; show one kind at a time.", watch="Missing one. Response: “Is every one ticked?”"),
+    _gd(intro="In this problem we find the group with more.", steps=["Count the balloons: 5.", "Count the bananas: 7.", "7 is more than 5.", "Circle bananas."], tools=[{"k": "counters", "n": 7}],
+        point="★★ Compare groups.", tell="“Count first. Then compare.”", ell="Frame: “There are more bananas.”", tier2="Line them up one to one.", watch="Circling balloons. Response: “Which number is bigger: 5 or 7?”"),
+    _gd(intro="In this problem we count cookies and stars.", steps=["Count the cookies: 7.", "Count the stars: 5.", "Count on from 7: 8, 9, 10, 11, 12."], tools=[{"k": "hundred", "end": 20}, {"k": "counters", "n": 12}],
+        point="★★ Total to 20.", tell="“Start at 7. Count on 5.”", ell="Frame: “The total is 12.”", tier2="Use 2 ten frames.", watch="Writing 11. Response: “Count on again, one finger each.”"),
+    _gd(intro="In this problem we find the one in the wrong group.", steps=["Say the name of each one in each hoop.", "Find the dog in the cats hoop.", "Circle it."],
+        point="★★★ Check a sort.", tell="“Is every one the same?”", ell="Frame: “The dog is in the wrong group.”", tier2="Forced choice: dog or cat.",
+        watch="Circling a dog in the dogs hoop. Response: “Look at the cats hoop.”", reveals="Checks a sort by attribute. Skip if overloaded."),
+    _gd(intro="In this problem we sort apples, pears and oranges.", steps=["Tick and count the apples: 5.", "The pears: 4.", "The oranges: 3.", "Count all: 12."],
+        tools=[{"k": "counters", "n": 12}, {"k": "hundred", "end": 20}], point="★★★ Sort 3 groups; total to 20.", tell="“Tick each fruit when you count it.”",
+        ell="Teach pear and orange with the picture.", tier2="Give 12 counters, one for each fruit.", watch="Mixing pears and apples. Response: “Look at the shape and color.”", reveals="Sorts 3 groups and counts to 12. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we sort balls and bears.", steps=["Count the balls: 4.", "Count the bears: 3.", "Count all: 7."], tools=[{"k": "counters", "n": 7}],
+        point="Sort, count each group, find the total.", reveals="4, 3, total 7.", ell="Read the prompt aloud.", tier2="Allow a counter on each object.", watch="Total 4 or 3. Note it for tomorrow."),
+    _gd(intro="In this problem we count frogs and cats.", steps=["Count the frogs: 5.", "Count the cats: 3.", "Count all: 8."], tools=[{"k": "counters", "n": 8}],
+        point="Count sorted groups; find the total.", reveals="5, 3, total 8.", ell="Read the prompt aloud.", tier2="Allow fingers.", watch="Recounting from 1. Note it; teach count on tomorrow."),
+]): p["guide"] = g

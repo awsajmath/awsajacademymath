@@ -262,10 +262,10 @@ def lunchbox(items, W=300, H=170, s=64, gap=None, col="#8cc63f", blank=0):
 
 def hoop(items=(), w=260, h=150, s=56, label=None, col="#2e8b3a"):
     """a hoop on the floor (seen from above) with pictures inside; label = a picture kind on a card above it."""
-    top = 92 if label else 0
+    top = 116 if label else 0
     body = f'<ellipse cx="{w/2+4}" cy="{top+h/2+4}" rx="{w/2}" ry="{h/2}" fill="white" stroke="{col}" stroke-width="8"/>'
     if label:
-        body += (f'<rect x="{w/2+4-40}" y="4" width="80" height="80" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>' + pkpic(label, w / 2 + 4, 44, 60))
+        body += (f'<rect x="{w/2+4-52}" y="4" width="104" height="104" rx="12" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>' + pkpic(label, w / 2 + 4, 56, 80))
     n = len(items)
     if n:
         per = min(n, 3 if n > 4 else n)

@@ -31,11 +31,11 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Show me: the same or different?{V(side(one("leaf", 100), one("stone", 100), gap=60))}', a="different", slide="Show me: the same or different?"),
-        dict(q=f'What color is it?{V(side(one("leaf", 110, GRN), one("maple", 110), gap=60))}', a="green; red", slide="What color is it?"),
+        dict(q=f'What color is it?{V(side(one("leaf", 110, GRN), one("leaf", 110, "#d9412b"), gap=60))}', a="green; red", slide="What color is it?"),
     ],
     intro=dict(
         vocab=[("sort", "put things that are the same together"), ("group", "things that are together"), ("not", "it is not this")],
-        svg=two_hoops(["leaf", "leaf", ("maple", None)], ["acorn", "stone", "stick"], la="leaf", s=50, w=220, h=130),
+        svg=two_hoops(["leaf", "leaf", ("leaf", "#d9412b")], ["acorn", "stone", "stick"], la="leaf", s=50, w=220, h=130),
         rule="We sort things that are the same into a group.",
         stem="These are ___. These are not ___.",
     ),
@@ -49,7 +49,7 @@ L = dict(
              notes="Point to each hoop. All say: 'These are leaves. These are not leaves.' SAY: 'Now I sort them another way: brown and not brown.'"),
     ],
     wedo=[
-        dict(prompt="Sort: brown and not brown.", svg=mixed([("leaf", BRN), "acorn", "stick", ("leaf", GRN), "stone", ("maple", None)], w=520, h=240, s=76, seed=7),
+        dict(prompt="Sort: brown and not brown.", svg=mixed([("leaf", BRN), "acorn", "stick", ("leaf", GRN), "stone", ("leaf", "#d9412b")], w=520, h=240, s=76, seed=7),
              a="brown: brown leaf, acorn, stick. Not brown: green leaf, stone, red leaf.",
              notes="A child picks up one object: 'Is it brown?' Put it in the brown hoop or the not brown hoop. All say: 'These are brown. These are not brown.'"),
         dict(prompt="Sort: red and not red.", svg=mixed([("btn_round4", RED), ("btn_round2", BLU), ("btn_round4", RED), ("btn_round2", YEL), ("btn_round4", GRN), ("btn_round2", RED)], w=500, h=230, s=76, seed=2),
@@ -63,17 +63,17 @@ L = dict(
              notes="ASK: 'How else can we sort?' Take children's ideas: stones and not stones, smooth and not smooth. SAY: 'We can sort the same things in a new way.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle all the leaves.", svg=_w(mixed(["leaf", "stone", ("leaf", BRN), "acorn", "stick", ("leaf", GRN)], w=460, h=220, s=74, seed=3)),
+        dict(stars=1, prompt="Circle all the leaves.", svg=_w(mixed(["leaf", "stone", ("leaf", BRN), "acorn", "stick", ("leaf", GRN)], w=400, h=230, s=86, seed=3)),
              a="the 3 leaves"),
-        dict(stars=1, prompt="Color all the red buttons.", svg=_w(mixed([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL), ("btn_round4", RED)], w=460, h=200, s=74, seed=6)),
+        dict(stars=1, prompt="Color all the red buttons.", svg=_w(mixed([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL), ("btn_round4", RED)], w=400, h=220, s=86, seed=6)),
              a="the 3 red buttons are colored (circled)"),
-        dict(stars=2, prompt="Match each one to its hoop. Draw a line.", svg=_w(stack(two_hoops([], [], la="leaf", lb="stone", w=220, h=110), row(["stone", "leaf", "stone", "leaf"], s=70, gap=40), gap=30)),
+        dict(stars=2, prompt="Match each one to its hoop. Draw a line.", svg=_w(stack(row(["stone", "leaf", "stone"], s=86, gap=70), two_hoops([], [], la="leaf", lb="stone", w=190, h=100), gap=50)),
              a="leaves to the leaf hoop, stones to the stone hoop"),
-        dict(stars=3, prompt="Draw 1 more that belongs.", svg=_w(hoop(["apple", "pear", "orange", "banana"], w=360, h=200, s=70)),
+        dict(stars=3, prompt="Draw 1 more that belongs.", svg=_w(hoop(["apple", "pear", "banana"], w=380, h=210, s=74)),
              a="any fruit drawn in the hoop"),
     ],
     exit=[
-        dict(wide=True, prompt="Sort. Say: “These are ___. These are not ___.”", svg=mixed(["car", "duck", "car", "ball", "car", "teddy"], w=560, h=240, s=84, seed=5), work="",
+        dict(wide=True, prompt="Sort. Say: “These are ___. These are not ___.”", svg=mixed(["car", "duck", "car", "ball", "car", "teddy"], w=480, h=240, s=92, seed=5), work="",
              a="cars and not cars (or any one clear rule)"),
     ],
 )

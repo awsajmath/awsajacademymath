@@ -68,7 +68,7 @@ L = dict(
              a="the teddy shadow (middle)",
              notes="SAY: 'A shadow is a dark picture. It has the same shape.' Hold a real teddy next to each shadow: 'Same shape?' A child points to the teddy shadow. "
                    "All say: 'The teddy matches the shadow.'"),
-        dict(prompt="Snap! Do the cards match?", svg=side(one("child", 90), card(one("maple", 80)), card(one("maple", 80)), one("child", 90, "#2f6fd1"), gap=20),
+        dict(prompt="Snap! Do the cards match?", svg=side(one("child", 90), card(one("leaf", 80)), card(one("leaf", 80)), one("child", 90, "#2f6fd1"), gap=20),
              a="yes, both cards show a leaf. Shout “match!”",
              notes="Play snap with two children at the front. Each turns over a card. ASK: 'Are they the same?' If yes, the first to shout 'match!' and put a hand on the cards wins them. "
                    "Turn over a leaf and a sheep: 'Match? No. They are different.'"),

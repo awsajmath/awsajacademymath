@@ -13,7 +13,7 @@ Rules checked (rule name in the report):
   exit        exit ticket on the last page, in the bottom half, at most half a page, cut line above it,
               practice on the rest of that page
   box-size    answer boxes at least 0.75 x the grade's ANS_H (WARN under 0.9)
-  box-shape   answer boxes wider than 2.2 x their height (WARN)
+  box-shape   answer boxes at least 1.5 x as wide as tall (landscape, FAIL); over 4.5 x (WARN)
   num-size    digits beside boxes: cap height vs box height (WARN under 0.5 or over 1.15)
   center      answer lines and pictures centered in their cell (left and right gaps within 3 mm)
   split       a problem across pages; a sequence (one answer unit) on two lines; an answer line wider than its cell
@@ -233,10 +233,15 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 add('FAIL', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, needs at least {.9 * H_:.1f} (0.9 x {H_} mm); {len(hw)} box(es)')
             elif hmin < .98 * H_:
                 add('WARN', pi, lab, 'box-size', f'answer box {hmin:.1f} mm tall, under the grade box height {H_} mm')
-        wide = [(h, w) for h, w in hw if w > 2.2 * h]
+        # Tim (Q4 change): landscape boxes like a picture frame, width at least 1.5 x height (PASS at 1.5 or more)
+        narrow = [(h, w) for h, w in hw if w < 1.5 * h - .3]
+        if narrow:
+            h, w = min(narrow, key=lambda t: t[1] / t[0])
+            add('FAIL', pi, lab, 'box-shape', f'answer box {w:.0f} x {h:.0f} mm is only {w / h:.2f} x as wide as tall (want 1.5 or more)')
+        wide = [(h, w) for h, w in hw if w > 4.5 * h]
         if wide:
             h, w = max(wide, key=lambda t: t[1] / t[0])
-            add('WARN', pi, lab, 'box-shape', f'answer box {w:.0f} x {h:.0f} mm is {w / h:.1f} x wider than tall (limit 2.2)')
+            add('WARN', pi, lab, 'box-shape', f'answer box {w:.0f} x {h:.0f} mm is {w / h:.1f} x wider than tall (over 4.5)')
     for pi, P in enumerate(S.pages):
         for b, anc in P['boxes']:
             el = b.element

@@ -308,3 +308,37 @@ def scale(left, right, tip="left", s=90, W=None):
                  f'<path d="M{x-s*0.75},{y+16} L{x+s*0.75},{y+16} Q{x},{y+42} {x-s*0.75},{y+16} Z" fill="#c9ccd1" {K}/>')
         body += _items(kk, x, y + 16, s)
     return svg._svg(W, cy + s * 0.8 + 6, body)
+
+
+def hoops_txt(labels=("0", "not 0"), inside=((), ()), w=250, h=160, write=False):
+    """two big sorting hoops with a word or numeral card above each; inside = two lists of small svgs."""
+    body = ""
+    for i, lab in enumerate(labels):
+        x = 4 + i * (w + 40)
+        lw = max(80, len(str(lab)) * 30 + 24)
+        body += (f'<rect x="{x+w/2-lw/2}" y="4" width="{lw}" height="70" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.4"/>'
+                 f'<text x="{x+w/2}" y="{4+52}" {_F} font-size="48" font-weight="700" text-anchor="middle">{lab}</text>'
+                 f'<ellipse cx="{x+w/2}" cy="{90+h/2}" rx="{w/2}" ry="{h/2}" fill="white" stroke="#e8524a" stroke-width="7"/>')
+        items = inside[i] if i < len(inside) else ()
+        if items:
+            sz = [_size(s) for s in items]
+            tw = sum(a for a, _ in sz) + 12 * (len(items) - 1)
+            xx = x + w / 2 - tw / 2
+            for s, (a, b) in zip(items, sz):
+                body += _place(s, xx, 90 + h / 2 - b / 2); xx += a + 12
+    out = svg._svg(2 * w + 48, h + 96, body)
+    return _w(out) if write else out
+
+
+def bucket_in(n_in, n_out, s=60):
+    """a big bucket with n_in bean bags inside (seen above the rim) and n_out bean bags on the floor beside it."""
+    W = 220 + n_out * (s + 10)
+    H = 210
+    body = ""
+    for i in range(n_in):
+        body += pkpic("beanbag", 50 + (i % 3) * 50, 70 - (i // 3) * 26, s * 0.8, [RED, BLU, GRN, YEL, PUR][i % 5])
+    body += (f'<path d="M20,80 L200,80 L180,200 L40,200 Z" fill="#7a4bb7" {K}/>'
+             f'<ellipse cx="110" cy="80" rx="90" ry="12" fill="#9b72cf" {K}/>')
+    for j in range(n_out):
+        body += pkpic("beanbag", 230 + s / 2 + j * (s + 10), 175, s, [ORG, RED, BLU, GRN, YEL][j % 5])
+    return svg._svg(W, H, body)

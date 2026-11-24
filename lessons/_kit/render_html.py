@@ -175,7 +175,14 @@ def key_words(L):
     return out
 
 
+SBOX = ('<span class="sbox" style="display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;'
+        'vertical-align:middle;margin:0 .12em;background:#fff"></span>')
+
+
 def slide(sec, inner, notes="", answer=""):
+    # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
+    inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
+        r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 

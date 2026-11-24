@@ -15,6 +15,20 @@ COL = {"pencil": "#f2c300", "crayon": "#e04a3a", "ribbon": "#4f8fd6", "straw": "
        "eraser": "#f4a6b8", "glue": "#f7f7f7", "stick": "#c8955a", "brush": "#5fb3a8", "spoon": "#bfc7cf"}
 
 
+def fit(pic, ar=2.25):
+    """keep a picture at most `ar` times wider than tall (blank room above and below), so the sheet keeps it in a half-width
+    cell (render_sheet2 gives a picture the whole row when it is wider than about 2.3 x its height)."""
+    import re
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', pic)
+    if not m: return pic
+    W, H = float(m.group(1)), float(m.group(2))
+    if W / H <= ar: return pic
+    H2 = W / ar
+    pad = (H2 - H) / 2
+    pic = pic.replace(m.group(0), f'viewBox="0 {-pad:.1f} {W:g} {H2:.1f}"', 1)
+    return re.sub(r'height="[\d.]+"', f'height="{H2:.1f}"', pic, count=1)
+
+
 # ---------------------------------------------------------------- objects
 def thing(kind, x0, x1, y, h=26, color=None):
     """an object lying from x0 to x1 (its two ends), y = top. Plain shapes, no clutter."""
@@ -95,7 +109,7 @@ def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, col
     if word:
         body += f'<text x="{x0+n*ppu+16:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
         W += 62
-    return svg._svg(W, ry + 52, body)
+    return fit(svg._svg(W, ry + 52, body))
 
 
 def measure_two(kind, inches, color=None, n_in=None):
@@ -118,7 +132,7 @@ def measure_two(kind, inches, color=None, n_in=None):
     body += ruler_body(x0, r2, n_cm, ppc, "cm", fs=15)
     body += f'<text x="{x0+n_cm*ppc+16:.0f}" y="{r2+30}" {F} font-size="20" fill="#555">cm</text>'
     W = x0 + max(n_in * ppi, n_cm * ppc) + 84
-    return svg._svg(W, r2 + 50, body)
+    return fit(svg._svg(W, r2 + 50, body))
 
 
 def cubes_vs(kind, small, big, s_small=34, s_big=68, color=None):
@@ -132,7 +146,7 @@ def cubes_vs(kind, small, big, s_small=34, s_big=68, color=None):
     y2 = y1 + s_small + 10
     for i in range(big):
         body += f'<rect x="{x0+i*s_big}" y="{y2}" width="{s_big}" height="{s_big}" fill="#4f8fd6" stroke="{INK}" stroke-width="1.6"/>'
-    return svg._svg(x0 + L + 16, y2 + s_big + 6, body)
+    return fit(svg._svg(x0 + L + 16, y2 + s_big + 6, body))
 
 
 def objects_row(items, ppu=30, h=24, gap=22, label_w=96):
@@ -374,4 +388,4 @@ def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
     body += ruler_body(x0, ry, n, ppu, unit)
     W = x0 + n * ppu + 16
     body += f'<text x="{W:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
-    return svg._svg(W + 62, ry + 52, body)
+    return fit(svg._svg(W + 62, ry + 52, body))
