@@ -17,6 +17,11 @@ def _two(a, b, s=50):
 
 TEN_RING = ring_of(10, "pompom", s=46, cols=list("GBYGBYGBYG"))
 
+def _pic(s):
+    """a ten frame as a picture: its squares are not write-in boxes (keeps the check cell from being sized as a number track)."""
+    return s.replace('<rect ', '<rect data-cell="0" ')
+
+
 L = dict(
     id="PK_Make_arrangements_of_10", warm_h=30, check_h=46,
     tools=["tenframe", "counters", "partwhole", "numbertrack"],
@@ -28,7 +33,7 @@ L = dict(
     warm_domains=["Height", "Number"],
     prereq=[
         dict(q=f'Count the stars.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="Count the stars."),
-        dict(q=f'Circle the ten frame with <b>10</b>.{V(stack(tenframe(9, s=48), tenframe(10, s=48), gap=20))}', a="the full frame", slide="Circle the ten frame with 10."),
+        dict(q=f'Circle the ten frame with <b>10</b>.{V(stack(_pic(tenframe(9, s=48)), _pic(tenframe(10, s=48)), gap=20))}', a="the full frame", slide="Circle the ten frame with 10."),
     ],
     intro=dict(
         vocab=[("altogether", "all of them"), ("arrangement", "the way we lay them out"), ("the same", "not changed")],

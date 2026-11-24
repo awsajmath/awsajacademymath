@@ -5,6 +5,7 @@ tens, a 51 to 100 hundred-square window, and number cards to put in order."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, _gd
+from defs._pk_a import stack, _w
 from defs._k_w09 import tfn, trk, hwin, fr, frs, TF
 
 T = dict(cell=62, h=56, fs=27)
@@ -38,8 +39,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count forwards.<div class="vis">{trk([43, 44, 45, None], cell=50, h=48, fs=24)}</div>', a="46", slide="Count forwards from 43: 43, 44, 45, ___"),
-        dict(q=f'What comes <b>before</b> 40?<p class="big">{SBOX}</p>', a="39", slide="What comes before 40?"),
-        dict(q=f'Circle <b>sixty</b>.{choices([16, 60])}', a="60", slide="Which number is sixty: 16 or 60?"),
+        dict(q=f'Write the number <b>before</b> 40.<div class="vis">{trk([None, 40], **T)}</div>', a="39", slide="What comes before 40?"),
+        dict(q=f'Circle <b>sixty</b>.<div class="vis">{ncards([16, 60], w=96, h=80)}</div>', a="60", slide="Which number is sixty: 16 or 60?"),
     ],
     intro=dict(
         vocab=[("after", "the number just after: 1 more"), ("before", "the number just before: 1 less"), ("forwards · backwards", "1 more each time · 1 less each time")],
@@ -48,13 +49,13 @@ L = dict(
         stem="The number after ___ is ___. The number before ___ is ___.",
     ),
     ido=[
-        dict(prompt="Complete the number track.", svg=trk([48, 49, None, None, None, None, None], **T), work=fr("The number after 49 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number after 49 is ___.”", svg=trk([48, 49, None, None, None, None, None], **T),
              a="50, 51, 52, 53, 54. The number after 49 is 50.",
              notes="DO: Finger on each space. SAY: '48, 49, fifty, fifty-one ...' Say the space as you touch it. 'The number after 49 is 50.'"),
-        dict(prompt="Complete the number track.", svg=trk([94, 95, None, None, None, None, None], **T), work=fr("The number after 99 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number after 99 is ___.”", svg=trk([94, 95, None, None, None, None, None], **T),
              a="96, 97, 98, 99, 100. The number after 99 is 100.",
              notes="SAY slowly at the end: '... 98, 99, ONE HUN-DRED.' Point to 100 on the hundred square: it is the last box."),
-        dict(prompt="Complete the number track.", svg=trk([None, None, 70, 71, None, None, None], **T), work=fr("The number before 70 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number before 70 is ___.”", svg=trk([None, None, 70, 71, None, None, None], **T),
              a="68, 69, 70, 71, 72, 73, 74. The number before 70 is 69.",
              notes="THINK ALOUD: 'Before 70 means 1 less: 69. Before that: 68.' Then count forwards: 72, 73, 74. Point down for backwards, up for forwards."),
     ],
@@ -78,8 +79,7 @@ L = dict(
         dict(stars=2, prompt="Tiny counts forwards from 57. Circle the numbers Tiny will say.", work=choices([50, 59, 16, 84, 48, 60, 56, 100]), a="59, 84, 60, 100"),
         dict(stars=3, prompt="Fill in the missing numbers.", svg=hwin(66, rows=3, cols=5, blanks=(67, 70, 76, 79, 88), cell=58, fs=25),
              a="67, 70 · 76, 79 · 88"),
-        dict(stars=3, prompt="Put the numbers in order. Start at 78.", svg=ncards([81, 79, 83, 78, 82, 80]),
-             work=frs("78, {S}, {S},", "{S}, {S}, {S}"), a="78, 79, 80, 81, 82, 83"),
+        dict(stars=3, prompt="Put the numbers in order. Start at 78.", svg=_w(stack(ncards([81, 79, 83, 78, 82, 80]), trk([78, None, None, None, None, None], write=False, **T), gap=24)), a="78, 79, 80, 81, 82, 83"),
     ],
     exit=[
         dict(wide=True, prompt="Fill in the track.", svg=trk([57, 58, None, None, None, None, None], **T),

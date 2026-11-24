@@ -88,7 +88,7 @@ L = dict(
         dict(stars=3, prompt="Draw a line from the school to the pitch.", svg=M(), a="a line out of the school door, along the path, down to the pitch (at the bottom)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find 1 thing on the map. 2. Find the car park.", svg=M(), work="",
+        dict(wide=True, multistep=False, prompt="1. Find 1 thing on the map. 2. Find the car park.", svg=M(), work="",
              a="names a place (school, playground, car park, road, pitch, garden); “The car park is above the road.”"),
     ],
 )

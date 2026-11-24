@@ -47,6 +47,11 @@ def _ducks(a, b, W=520, H=230):
     return svg._svg(W, H, body)
 
 
+def _pic(s):
+    """a ten frame to color: its squares are not write-in number boxes (keeps the check cell from being sized as a number track)."""
+    return s.replace('<rect ', '<rect data-cell="0" ')
+
+
 L = dict(
     id="PK_Deepen_understanding", warm_h=30, check_h=46,
     tools=["tenframe", "counters", "numbertrack"],
@@ -59,7 +64,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the plate with more.{V(stack(F(_plate(3, 200)), F(_plate(5, 200)), gap=18))}',
              a="the bottom plate (5 marbles)", slide="Circle the plate with more marbles."),
-        dict(q=f'Show 4. Color 4 boxes.{V(stack(numcards([4], w=70, h=84, fs=56, write=False), tenframe(0, s=62, write=True), gap=20))}',
+        dict(q=f'Show 4. Color 4 boxes.{V(stack(numcards([4], w=70, h=84, fs=56, write=False), _pic(tenframe(0, s=62)), gap=20))}',
              a="4 boxes colored", slide="Show 4 on the ten frame. Color 4 boxes."),
     ],
     intro=dict(
@@ -106,7 +111,7 @@ L = dict(
              a="5"),
         dict(stars=1, prompt="Circle the boat with the most marbles.", svg=stack(F(boat(3, W=280, H=150)), F(boat(7, W=280, H=150)), F(boat(5, W=280, H=150)), gap=14, write=True),
              a="the middle boat (7 marbles)"),
-        dict(stars=2, prompt="Count the legs. Color a box for each leg.", svg=stack(side(animal("hen", 2, 120), animal("hen", 2, 120), gap=30), tenframe(0, s=56, write=True), gap=18),
+        dict(stars=2, prompt="Count the legs. Color a box for each leg.", svg=stack(side(animal("hen", 2, 120), animal("hen", 2, 120), gap=30), _pic(tenframe(0, s=56)), gap=18),
              a="4 boxes colored (2 legs and 2 legs)"),
         dict(stars=3, prompt="Count all the fish. Circle the number.", svg=stack(side(_bowl(4, 160), _bowl(3, 160), gap=30), numcards([6, 7, 8], w=64, h=76, fs=50, gap=22, write=False), gap=16, write=True),
              a="7 (4 here and 3 there)"),

@@ -226,3 +226,5 @@ attach(L,
             watch="Gaps or overlaps. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "compose")
+# the ten frame in warm-up 3 is a picture, not write-in boxes: mark its squares so the sheet keeps it in a half-width cell
+L["warm4"][2]["q"] = L["warm4"][2]["q"].replace('<rect ', '<rect data-cell="0" ')
