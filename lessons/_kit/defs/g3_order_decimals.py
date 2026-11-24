@@ -79,7 +79,7 @@ L["student_intro"] = "In this lesson we will order decimals. We find the smalles
 finish_warm(L, WARM4, "Multiplication chart for box 1; a decimal grid for box 2; a ruler and squared paper for box 3; base 10 blocks for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 1 · Step 6 · Order decimals"
-L["guide_url"] = ""
+L["guide_url"] = "https://drive.google.com/file/d/1GIKKF1DfsE9xnJSdqBBXAnEThRLlpHjr/view"
 L["guide"] = guide(
     one="To order decimals we compare again and again from the greatest column: “Find the greatest (or smallest), write it, cross it out, then do it again.”",
     dnm="say the direction first: ascending = smallest first, descending = greatest first. Cross out each number once it is placed.",

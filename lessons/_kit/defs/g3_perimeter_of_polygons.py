@@ -167,7 +167,7 @@ L["student_intro"] = "In this lesson we will find the perimeter of polygons. We 
 finish_warm(L, WARM4, "Use arrays for 6 × 8; trace the rectangle and say each side; use a square corner of paper to test the angles; use base 10 blocks for 356 + 248.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 9 · Perimeter of polygons"
-L["guide_url"] = ""
+L["guide_url"] = "https://drive.google.com/file/d/1SdWAySCqdzGjrBJ9uYtPj2h_NI55k-ul/view"
 L["guide"] = guide(
     one="The perimeter of any polygon is the distance all the way around: “I add every side once.” Regular means all sides AND all angles are equal. A known perimeter gives a missing side.",
     dnm="add every side once, from a start dot, going around. Regular needs equal sides AND equal angles (a rhombus is not regular).",

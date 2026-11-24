@@ -79,7 +79,7 @@ L["student_intro"] = "In this lesson we will add and subtract masses. We work wi
 finish_warm(L, WARM4, "Use hundreds flats for 400 + 300; trace the dial from 0; use a clock with gears; count in 3s.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 6 · Add and subtract mass"
-L["guide_url"] = ""
+L["guide_url"] = "https://drive.google.com/file/d/1EhrwXnqp2dKr9z8LL2E6i50qvZWsoAP0/view"
 L["guide"] = guide(
     one="We add or subtract mass by working with the kilograms and the grams apart, then putting them together: “___ g add ___ g is equal to ___ g.” “The difference between ___ and ___ is ___.”",
     dnm="kilograms with kilograms, grams with grams. 1,000 g = 1 kg: swap it. Total = add; difference = count on or subtract.",

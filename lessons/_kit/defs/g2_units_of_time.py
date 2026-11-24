@@ -84,7 +84,7 @@ L["student_intro"] = "In this lesson we will choose a unit of time. We will comp
 finish_warm(L, WARM4, "Use rods for 60 + 60; use a clock with gears for box 2; count in 4s on a number line for 6 × 4.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 3 · Step 11 · Units of time"
-L["guide_url"] = ""
+L["guide_url"] = "https://drive.google.com/file/d/1QeeXodblzoX4Cd0Yu9PKPtaHInFeX3eT/view"
 L["guide"] = guide(
     one="Different units of time fit different lengths of time, so we choose a sensible unit, and to compare we convert to the same unit first: “To measure ___, I would use ___.”",
     dnm="always say the unit with the number (45 seconds, not 45). A bigger number can be a shorter time: 24 minutes is shorter than 1 hour.",

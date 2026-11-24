@@ -81,7 +81,7 @@ L["student_intro"] = "In this lesson we will compare decimals. We start at the g
 finish_warm(L, WARM4, "Multiplication chart for box 1; a hundred square for box 2; a place value chart for box 3; base 10 blocks for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 1 · Step 5 · Compare decimals"
-L["guide_url"] = ""
+L["guide_url"] = "https://drive.google.com/file/d/1TPiSAbxu1QvPJlXJwNGECdEUhvj2iA6Q/view"
 L["guide"] = guide(
     one="To compare 2 decimals, compare the digits from the greatest column, and move right only when a column is equal: “Start in the greatest column. If it is equal, look at the next column.”",
     dnm="the column on the left decides first. More digits does not mean greater (0.16 &lt; 0.3). 0.4 = 0.40.",
