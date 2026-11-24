@@ -149,7 +149,7 @@ def cmpbars(a, b_, la, lb, name_a="", name_b="", diff="?", w=440, h=56, fs=26, n
     yb = y0 + 2 * h + 16
     k = 1 if b_ < a else 0
     yd = y0 + k * (h + 16)
-    s += _box(xs, yd, xe - xs, h, "white", 2.5, dash=True)
+    s += _box(xs, yd, xe - xs, h, "none", 2.5, dash=True)
     s += _brace(xs, xe, yb + 6, up=False) + T((xs + xe) / 2, yb + 44, diff, fs)
     return svg._svg(x0 + w + 12, yb + 54, s)
 
