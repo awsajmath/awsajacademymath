@@ -83,7 +83,7 @@ L = dict(
     ],
 )
 L["warm4"] = [
-    dict(q=f'Circle the <b>square</b>.{V(choose(["triangle", "cube", "circle"], s=70, write=False))}', a="the square",
+    dict(q=f'Circle the <b>square</b> shape.{V(choose(["triangle", "cube", "circle"], s=70, write=False))}', a="the square",
          slide="Circle the square.", strand="Shape", when="last term", calc=False),
     dict(q=f'Double 4 is? Circle it.{V(side(hands(4, 4, s=100, gap=12), numcards([5, 8, 9], w=58, h=70, fs=44), gap=30))}', a="8",
          slide="Double 4 is ___.", strand="Number: doubles", when="last week", calc=False),

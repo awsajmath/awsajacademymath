@@ -387,8 +387,26 @@ def _fit(s, x, y, cw, ch):
             f'viewBox="0 0 {w} {h}">{inner}</svg>')
 
 
-def match_cols(lefts, rights, cw=130, ch=110, gap=150, vgap=22):
-    """match with a line: pictures down the left, pictures down the right, a big dot beside each to join."""
+def match_cols(lefts, rights, cw=130, ch=110, gap=150, vgap=22, rw=None):
+    """match with a line: pictures down the left, pictures down the right, a big dot beside each to join.
+    When there are fewer pictures on the right, they share the full height (bigger boxes)."""
+    n = max(len(lefts), len(rights))
+    rw = rw or cw
+    W = cw + rw + gap + 8
+    Ht = n * (ch + vgap) - vgap
+    body = ""
+    for col, items in ((0, lefts), (1, rights)):
+        hh = (Ht - (len(items) - 1) * vgap) / len(items)
+        for j, s in enumerate(items):
+            x = 4 + col * (cw + gap); y = 4 + j * (hh + vgap)
+            cw_ = cw if col == 0 else rw
+            body += _fit(s, x, y, cw_, hh)
+            dx = x + cw + 22 if col == 0 else x - 22
+            body += f'<circle cx="{dx}" cy="{y+hh/2}" r="9" fill="{INK}"/>'
+    return _w(svg._svg(W, Ht + 8, body))
+
+
+def _match_cols_old(lefts, rights, cw=130, ch=110, gap=150, vgap=22):
     n = max(len(lefts), len(rights))
     W = 2 * cw + gap + 8
     body = ""
@@ -406,3 +424,62 @@ def row_fit(items, cw=120, ch=120, gap=30, write=False):
     body = "".join(_fit(s, 4 + i * (cw + gap), 4, cw, ch) for i, s in enumerate(items))
     out = svg._svg(len(items) * (cw + gap) - gap + 8, ch + 8, body)
     return _w(out) if write else out
+
+
+def ramp(items, W=420, H=230):
+    """a wooden ramp with 3-D shapes (svgs) sitting at the top of the slope."""
+    body = (f'<polygon points="6,{H-8} {W*0.78},{H-8} 6,{H*0.32}" fill="#e0b47a" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
+            f'<line x1="4" y1="{H-6}" x2="{W-4}" y2="{H-6}" stroke="{INK}" stroke-width="3"/>')
+    x = 14
+    for s in items:
+        w, h = _dims(s)
+        k = min(1, (H * 0.36) / h)
+        y = H * 0.32 + (x + w * k / 2 - 6) * (H * 0.68 - 8) / (W * 0.78 - 6) - h * k + 4
+        body += _fit(s, x, y, w * k, h * k)
+        x += w * k + 14
+    return svg._svg(W, H, body)
+
+
+def tower(items, sink=0.36):
+    """3-D shapes (svgs) stacked into a tower, first item at the bottom; each one sits a little into the top of the one
+    below (sink = share of its own height), and is drawn after it so it shows in front."""
+    dims = [_dims(x) for x in items]
+    W = max(w for w, _ in dims)
+    H = sum(h for _, h in dims) - sum(h * sink for _, h in dims[:-1]) + 8
+    body, y = "", H - 4
+    for x, (w, h) in zip(items, dims):
+        body += _fit(x, (W - w) / 2, y - h, w, h)
+        y -= h * (1 - sink)
+    return svg._svg(W, H, body)
+
+
+def shelf(items, W=640, ch=120, gap=24):
+    """a classroom shelf: two boards with everyday objects standing on them; items = [[svg, ...], [svg, ...]]."""
+    body, y = "", 6
+    for row in items:
+        x = 30
+        for s in row:
+            w, h = _dims(s)
+            k = min(1, ch / h, 130 / w)
+            body += _fit(s, x, y + ch - h * k, w * k, h * k)
+            x += w * k + gap
+        body += f'<rect x="6" y="{y+ch+2}" width="{W-12}" height="14" fill="#a0652e" stroke="{INK}" stroke-width="2.5"/>'
+        y += ch + 30
+    body += (f'<rect x="6" y="4" width="12" height="{y-14}" fill="#c48a4a" stroke="{INK}" stroke-width="2.5"/>'
+             f'<rect x="{W-18}" y="4" width="12" height="{y-14}" fill="#c48a4a" stroke="{INK}" stroke-width="2.5"/>')
+    return svg._svg(W, y - 10, body)
+
+
+def castle(s=240):
+    """a castle tower: almost a cylinder (bumps on top and a window)."""
+    w, h = s * 0.42, s * 0.7
+    x0, y0 = 4, s * 0.22
+    ry = w * 0.15
+    bumps = "".join(f'<rect x="{x0+i*w/5}" y="{y0-s*0.08}" width="{w/5*0.62}" height="{s*0.1}" fill="#b9b2a6" stroke="{INK}" stroke-width="2.5"/>' for i in range(5))
+    body = (f'<path d="M{x0},{y0} L{x0},{y0+h} A{w/2},{ry} 0 0 0 {x0+w},{y0+h} L{x0+w},{y0} Z" fill="#cfc8bb" stroke="{INK}" stroke-width="3"/>'
+            + bumps +
+            f'<rect x="{x0}" y="{y0-2}" width="{w}" height="6" fill="#cfc8bb"/>'
+            f'<path d="M{x0+w*0.38},{y0+h*0.45} L{x0+w*0.38},{y0+h*0.28} A{w*0.12},{w*0.12} 0 0 1 {x0+w*0.62},{y0+h*0.28} L{x0+w*0.62},{y0+h*0.45} Z" fill="#3a3a3a"/>'
+            f'<line x1="{x0+w*0.5}" y1="{y0-s*0.08}" x2="{x0+w*0.5}" y2="{4}" stroke="{INK}" stroke-width="2.5"/>'
+            f'<polygon points="{x0+w*0.5},{4} {x0+w*0.5+s*0.12},{4+s*0.04} {x0+w*0.5},{4+s*0.08}" fill="{RED}" stroke="{INK}" stroke-width="1.5"/>')
+    return svg._svg(w + 8, y0 + h + ry + 6, body)
