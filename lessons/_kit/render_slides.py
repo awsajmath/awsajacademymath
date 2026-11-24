@@ -238,7 +238,7 @@ def build(L, key):
             picture(s, vp, x + 0.1, 2.6, 3.9, 4.3)
         else:
             text(s, x + 0.1, 2.0, 3.9, 4.2, p["slide"], 40, True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
-    notes(s, "DO: Students answer the 3 checks on page 1. Walk and look. If a student misses a check, sit with them for the I Do and use the support strip.\nANSWERS: " +
+    notes(s, f"DO: Students answer the {len(L['prereq'])} checks on page 1. Walk and look. If a student misses a check, sit with them for the I Do and use the support strip.\nANSWERS: " +
           " | ".join(f'{chr(65+i)}: {p["a"]}' for i, p in enumerate(L["prereq"])))
     check_answer_slide(prs, S, L)
     # 4 Learn

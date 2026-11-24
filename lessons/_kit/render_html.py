@@ -97,7 +97,7 @@ def build(L):
                     f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
         return out
     S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
-                   "Students answer the 3 checks on page 1. Note anyone who misses one."))
+                   f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one."))
     S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', "Students tick their answers."))
     # learn
     I = L["intro"]
