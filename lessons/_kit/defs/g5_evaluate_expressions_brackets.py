@@ -239,3 +239,28 @@ for p, g in zip(L["exit"], [
         watch="24 ÷ 2 = 12 first (left to right inside the braces). Note who does this.",
         reveals="Handles three layers. Students who stop at 4 forgot the + 5 outside."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">12 × 6 =</p>', a="72", slide="12 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Circle a common multiple of 4 and 6.{choices([16, 18, 24])}', a="24", slide="Circle a common multiple of 4 and 6: 16, 18, 24.",
+         strand="Multiples", when="last week", calc=False),
+    dict(q='<p class="big">0.4 × 3 =</p>', a="1.2", slide="0.4 × 3 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q=f'Round 248,615 to the nearest 10,000.<p class="frame">{BOX}</p>', a="250,000", slide="Round 248,615 to the nearest 10,000.",
+         strand="Rounding", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will work out expressions with ( ), [ ] and { }. We work from the inside out."
+warm_guide(L, ["multiply", "common multiples", "decimals", "rounding"])
+intros(L,
+    learn="In this part we learn 3 words: parentheses, brackets and braces.",
+    prereq=["In this problem we multiply before we add.", "In this problem we work out the parentheses first.",
+            "In this problem we divide before we subtract."],
+    ido=["In this problem we work from the inside out with 2 layers.", "In this problem we work from the inside out with 3 layers."],
+    wedo=["In this problem we write the value of each layer.", "In this problem we write the value of each layer.",
+          "In this problem we compare two expressions.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we work out one layer.", "In this problem we work from the inside out.", "In this problem we work from the inside out.",
+           "In this problem we work from the inside out.", "In this problem we work out 3 layers.", "In this problem we compare two expressions.",
+           "In this problem we work out 3 layers.", "In this problem we draw ( ) and [ ] to make it true."],
+    exit=["In this problem we work from the inside out.", "In this problem we work out 3 layers."])
+fit_boxes(L)
