@@ -422,7 +422,11 @@
   function updateSheetCount() { if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
   let followT;
   $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT);
-    followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect(); focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
+    followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect();
+      // keep the picked problem while any of it is still in view (an arrow key scrolls to it); re-pick only once it has left
+      const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
+      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) return;
+      focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
   $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
   async function loadSheet() {
     if (sheetLoaded) return; sheetLoaded = true;

@@ -9,12 +9,12 @@ from defs._g2_numberline import nl
 from defs._k_w09 import tfn, trk, fr, frs, TF
 
 
-def ones(a, b, miss, W=420, fs=28):
+def ones(a, b, miss, W=600, fs=28):
     """a 1s number line a..b; numbers in `miss` get an empty box."""
     return nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v not in miss], boxes=miss, W=W, fs=fs)
 
 
-def tens(miss=(), W=440, fs=25, show=None):
+def tens(miss=(), W=600, fs=25, show=None):
     """0 to 100 in 10s; numbers in `miss` get an empty box."""
     lab = [v for v in range(0, 101, 10) if v not in miss] if show is None else show
     return nl(0, 100, 10, labels=lab, boxes=miss, W=W, fs=fs)
@@ -36,7 +36,7 @@ L = dict(
              high=dict(q=f'How many?<div class="vis">{tfn(13, cell=24)}</div>', a="13", slide="How many counters?")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([10, 16])}', a="16", slide="Which is bigger: 10 or 16?"),
              high=dict(q=f'Circle the <b>smallest</b> number.{choices([29, 19, 21])}', a="19", slide="Which is smallest: 29, 19 or 21?")),
-        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+        dict(low=dict(q=f'Circle the <b>small</b> circle.<div class="vis">{wshapes("circle", "square_s", "circle_s")}</div>', a="the small circle (3rd shape)", slide="Circle the small circle."),
              high=dict(q=f'Circle the shape that is <b>not</b> a square.<div class="vis">{wshapes("square_s", "circle", "square")}</div>', a="the circle (2nd shape)", slide="Circle the shape that is not a square.")),
         dict(low=dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{wpencils(110, 200)}</div>', a="the bottom pencil", slide="Circle the longer pencil."),
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(170, 100, 170)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
@@ -62,7 +62,7 @@ L = dict(
              notes="ASK: 'First number? Last number? 5 jumps to get from 0 to 50.' Count in 10s: 10, 20, 30, 40, 50. It goes up in 10s."),
     ],
     wedo=[
-        dict(prompt="Write the number at each arrow.", svg=nl(72, 82, 10, labels=[72, 82], arrows=[(73, None), (79, None), (81, None)], W=440, fs=24),
+        dict(prompt="Write the number at each arrow.", svg=nl(72, 82, 10, labels=[72, 82], arrows=[(73, None), (79, None), (81, None)], W=600, fs=24),
              a="73, 79, 81",
              notes="Partners: A puts a finger on 72 and counts on along the marks; B writes. ASK: 'Is it quicker to count back from 82 for 79 and 81?'"),
         dict(prompt="Complete the number line in 10s.", svg=tens(miss=(20, 40, 60, 80)), a="20, 40, 60, 80",
@@ -75,19 +75,19 @@ L = dict(
              notes="ASK: 'Is 94 more or less than 50? Close to 50 or close to 100?' Then point: C."),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the number line.", svg=ones(0, 10, (2, 5, 9), W=440), a="2, 5, 9"),
-        dict(stars=1, prompt="Complete the number line.", svg=ones(50, 60, (52, 55, 59), W=440), a="52, 55, 59"),
-        dict(stars=1, prompt="Complete the number line.", svg=ones(90, 100, (92, 93, 95, 99), W=440), a="92, 93, 95, 99"),
-        dict(stars=2, prompt="Complete the number line.", svg=nl(63, 73, 10, labels=[63, 64, 65, 73], boxes=(67, 70, 72), W=440, fs=24), a="67, 70, 72"),
-        dict(stars=2, prompt="Complete the number line in 10s.", svg=tens(miss=(30, 50, 70, 90), W=440), a="30, 50, 70, 90"),
-        dict(stars=2, prompt="What number is at the arrow?", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(75, None)], W=440, fs=24), a="75"),
-        dict(stars=3, prompt="Match each number to an arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(39, "A"), (65, "B"), (92, "C")], W=440, fs=22),
-             work=frs("39 is at {S}", "65 is at {S}", "92 is at {S}"), a="39 at A, 65 at B, 92 at C"),
+        dict(stars=1, prompt="Complete the number line.", svg=ones(0, 10, (2, 5, 9)), a="2, 5, 9"),
+        dict(stars=1, prompt="Complete the number line.", svg=ones(50, 60, (52, 55, 59)), a="52, 55, 59"),
+        dict(stars=1, prompt="Complete the number line.", svg=ones(90, 100, (92, 93, 95, 99)), a="92, 93, 95, 99"),
+        dict(stars=2, prompt="Complete the number line.", svg=nl(63, 73, 10, labels=[63, 64, 65, 73], boxes=(67, 70, 72), W=600, fs=26), a="67, 70, 72"),
+        dict(stars=2, prompt="Complete the number line in 10s.", svg=tens(miss=(30, 50, 70, 90)), a="30, 50, 70, 90"),
+        dict(stars=2, prompt="Write the number at each arrow.", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(72, None), (77, None)], W=600, fs=24), a="72, 77"),
+        dict(stars=3, prompt="Match each number to an arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(28, "C"), (65, "A"), (92, "B")], W=600, fs=22),
+             work=frs("28 is at {S}", "65 is at {S}", "92 is at {S}"), a="28 at C, 65 at A, 92 at B"),
         dict(stars=3, prompt="Tiny says: “59 is to the left of 50.” Is Tiny right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], W=440, fs=22),
              work=PICK("Yes", "No") + fr("59 is to the <b>left · right</b> of 50."), a="No. 59 is more than 50, so it is to the right."),
     ],
     exit=[
-        dict(wide=True, prompt="What number is at the arrow?", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(75, None)], W=600, fs=26), work=fr("The arrow is at {B}."), a="75"),
+        dict(wide=True, prompt="What number is at the arrow?", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(75, "")], W=600, fs=26), work=fr("The arrow is at {B}."), a="75"),
         dict(wide=True, prompt="On a 0 to 100 line, is 39 before or after the middle?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], W=600, fs=24),
              work=PICK("before", "after"), a="Before. 39 is less than 50 (left of the midpoint)."),
     ],
@@ -114,7 +114,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a bead string on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: complete 1s lines, including one across a ten. Leave the estimating (★★★) until counting on is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The middle of 70 to 80 is 75. Shows: reads a mark.</li><li>39 is before the middle (left of 50). Shows: estimates with the midpoint.</li></ul>
-<h4>Show call</h4><p>“Where does 94 go on 0 to 100? How do you know?” (Close to 100.)</p>""",
+<h4>Show call</h4><p>“Where does 47 go on 0 to 100? How do you know?” (Just left of 50: it is a little less than 50.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The first number is ___. The last number is ___. It goes up in ___.” “___ is left / right of 50.”</p><h4>Support</h4><p>A 0 to 100 line, a bead string and a hundred square on the tables.</p>""",
 }
@@ -159,10 +159,10 @@ for p, g in zip(L["youdo"], [
         tell="“Count on from the last number you know.”", watch="Writing 71 at 70. Response: “Count again from 65.”"),
     _gd(point="★★ A line in 10s.", ell="Choral count in 10s.", tier2="Lay ten rods along it.", steps="1. It goes up in 10s. 2. Count: 10, 20, 30. 3. Write 30, 50, 70, 90.",
         tell="“Each mark is 10 more.”", watch="Writing 31. Response: “Count in 10s, not 1s.”"),
-    _gd(point="★★ The middle of 70 to 80.", ell="Teach “middle”.", tier2="Count on from 70 along each mark.", steps="1. Ends: 70 and 80. 2. Count on to the arrow: 71 ... 75.",
-        tell="“Count the marks to the arrow.”", watch="Writing 74 or 76. Response: “Touch each mark from 70.”"),
-    _gd(point="★★★ Estimate with the middle.", ell="Frame: “___ is at ___.”", tier2="First mark 50. Then sort: less than 50, more than 50.", steps="1. 39 is less than 50: left. 2. 65 is a bit more than 50. 3. 92 is close to 100.",
-        tell="“Find 50 first. Left or right?”", watch="Matching 39 to B. Response: “Is 39 more or less than 50?”", reveals="Estimates with the midpoint. Skip if overloaded."),
+    _gd(point="★★ Read 2 arrows on 70 to 80.", ell="Frame: “The arrow is at ___.”", tier2="Count on from 70 along each mark.", steps="1. Ends: 70 and 80. 2. Count on to the first arrow: 71, 72. 3. Keep counting to the next arrow: 73 ... 77.",
+        tell="“Touch every mark. Count on from 70.”", watch="Writing 71 or 76. Response: “Start at 70. Touch the next mark: 71.”"),
+    _gd(point="★★★ Estimate with the middle.", ell="Frame: “___ is at ___.”", tier2="First mark 50. Then sort: less than 50, more than 50.", steps="1. 28 is less than 50: left. 2. 65 is a bit more than 50. 3. 92 is close to 100.",
+        tell="“Find 50 first. Left or right?”", watch="Matching 28 to A (the first letter). Response: “Is 28 more or less than 50?”", reveals="Estimates with the midpoint. Skip if overloaded."),
     _gd(point="★★★ More than 50 is right of the middle.", ell="Frame: “59 is to the right of 50.”", tier2="Forced choice: left or right half.", steps="1. Find 50. 2. 59 is more than 50. 3. More goes right. 4. Circle No and right.",
         tell="“More than 50 goes on the right.”", watch="Agreeing with Tiny. Response: “Is 59 bigger than 50?”", reveals="Uses the midpoint to reason. Skip if overloaded."),
 ]): p["guide"] = g

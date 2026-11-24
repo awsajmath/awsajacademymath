@@ -51,21 +51,21 @@ L = dict(
         dict(prompt="Complete the number track.", svg=trk([48, 49, None, None, None, None, None], **T), work=fr("The number after 49 is {B}."),
              a="50, 51, 52, 53, 54. The number after 49 is 50.",
              notes="DO: Finger on each space. SAY: '48, 49, fifty, fifty-one ...' Say the space as you touch it. 'The number after 49 is 50.'"),
-        dict(prompt="Complete the number track.", svg=trk([57, 58, None, None, None, None, None], **T), work=fr("The number after 59 is {B}."),
-             a="59, 60, 61, 62, 63. The number after 59 is 60.",
-             notes="SAY slowly at the ten: '... 58, 59, SIX-TY, sixty-one.' Point to 60 on the hundred square: a new row starts after it."),
+        dict(prompt="Complete the number track.", svg=trk([94, 95, None, None, None, None, None], **T), work=fr("The number after 99 is {B}."),
+             a="96, 97, 98, 99, 100. The number after 99 is 100.",
+             notes="SAY slowly at the end: '... 98, 99, ONE HUN-DRED.' Point to 100 on the hundred square: it is the last box."),
         dict(prompt="Complete the number track.", svg=trk([None, None, 70, 71, None, None, None], **T), work=fr("The number before 70 is {B}."),
              a="68, 69, 70, 71, 72, 73, 74. The number before 70 is 69.",
              notes="THINK ALOUD: 'Before 70 means 1 less: 69. Before that: 68.' Then count on: 72, 73, 74. Point down for backwards, up for forwards."),
     ],
     wedo=[
-        dict(prompt="Kim counts forwards from 71. Circle the numbers she will say.", work=choices([58, 99, 17, 80, 70, 85, 76, 64]), a="99, 80, 85, 76",
+        dict(prompt="Kim counts forwards from 71. Circle the numbers Kim will say.", work=choices([58, 99, 17, 80, 70, 85, 76, 64]), a="99, 80, 85, 76",
              notes="ASK: 'Forwards from 71: are the numbers bigger or smaller than 71?' Partners test each card: 'Is it after 71?'"),
-        dict(prompt="Tiny counts to 63 from 58: “58, 59, 61, 62, 63.” What number did Tiny miss?", svg=trk([58, 59, None, 61, 62, 63], **T),
-             work=fr("Tiny missed {B}."), a="60",
-             notes="ASK: 'What comes after 59?' Stop at 59 and say 'sixty' together. Tiny skipped the new ten."),
-        dict(prompt="Tiny says: “fifty-eight, fifty-nine, sixteen.” What should Tiny say? Circle it.", work=choices([16, 60]), a="60, sixty",
-             notes="Stretch the ending: 'six-TEEN is 16. six-TY is 60.' Partners say both and point to the right card."),
+        dict(prompt="Tiny counts to 92 from 87: “87, 88, 89, 91, 92.” What number did Tiny miss?", svg=trk([87, 88, 89, None, 91, 92], **T),
+             work=fr("Tiny missed {B}."), a="90",
+             notes="ASK: 'What comes after 89?' Stop at 89 and say 'ninety' together. Tiny skipped the new ten."),
+        dict(prompt="Tiny says: “sixty-eight, sixty-nine, seventeen.” What should Tiny say? Circle it.", work=choices([17, 70]), a="70, seventy",
+             notes="Stretch the ending: 'seven-TEEN is 17. seven-TY is 70.' Partners say both and point to the right card."),
         dict(prompt="Count back from 75.", svg=trk([75, 74, 73, None, None, None], **T), a="72, 71, 70",
              notes="ASK: 'Forwards or backwards?' Point down. Say together: '75, 74, 73, 72, 71, 70.' The numbers get smaller."),
     ],
@@ -82,9 +82,9 @@ L = dict(
              work=frs("78, {S}, {S},", "{S}, {S}, {S}"), a="78, 79, 80, 81, 82, 83"),
     ],
     exit=[
-        dict(wide=True, prompt="Fill in the track.", svg=trk([57, 58, None, None, None, None, None], **T), work=fr("The number after 59 is {B}."),
-             a="59, 60, 61, 62, 63. After 59 is 60."),
-        dict(wide=True, prompt="Jo says: “After 79 comes 90.” True or false?", svg=trk([77, 78, 79, None], **T), work=TF + fr("After 79 comes {B}."),
+        dict(wide=True, prompt="Fill in the track.", svg=trk([57, 58, None, None, None, None, None], **T),
+             a="59, 60, 61, 62, 63"),
+        dict(wide=True, prompt="Jo says: “After 79 comes 90.” True or false?", svg=trk([77, 78, 79], **T), work=TF + fr("After 79 comes {B}."),
              a="False. After 79 comes 80."),
     ],
 )
@@ -103,14 +103,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>after</b> = the next number</li><li><b>before</b> = the number just past</li><li><b>forwards · backwards</b> = count up · count down (point up, point down)</li></ul>
 <h4>Teacher words</h4><ul><li>“What number comes after ___? What comes before ___?”</li><li>“We are at 59. What comes next? Say it slowly.”</li><li>“Am I pointing up or down?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral count 50 to 60, then partner, then alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count 50 to 100 together on the hundred square.</li><li>Fill a track: say each space.</li><li>Say the number after, then the number before.</li><li>Cross a ten slowly: 59, 60.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count 50 to 100 together on the hundred square.</li><li>Fill a track: say each space.</li><li>Say the number after, then the number before.</li><li>Cross a ten slowly (49, 50; 69, 70) and count on to 100.</li></ol>
 <h4>Watch for</h4><ul><li><b>Skips the ten (59, 61):</b> “Stop at 59. What ten comes next? Sixty.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A chooses a start and points up or down. B counts on or back. Swap.</p>
-<h4>Watch for</h4><ul><li><b>“Sixteen” for sixty:</b> stretch the ending and show 60 on the grid.</li><li><b>Counts back when asked forwards:</b> “Forwards means bigger.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“Seventeen” for seventy:</b> stretch the ending and show 70 on the grid.</li><li><b>Counts back when asked forwards:</b> “Forwards means bigger.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 1 to 100 hundred square on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: tracks forwards and back, with a ten crossing. Leave the hundred-square gaps and the ordering until the count is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>57 to 63: counts on and crosses 60.</li><li>After 79 comes 80, not 90: number after at a ten.</li></ul>
-<h4>Show call</h4><p>“Tiny said 58, 59, 61. What did Tiny miss?” (60)</p>""",
+<h4>Show call</h4><p>“Ron counts back: 67, 66, 65, 63. What number did Ron miss? How do you know?” (64: counting back, each number is 1 less.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.”</p><h4>Support</h4><p>A hundred square and a counter to move on the tables.</p>""",
 }
@@ -129,18 +129,18 @@ L["learn_guide"] = _gd(point="The count from 50 to 100 has the same pattern as 0
 for p, g in zip(L["ido"], [
     _gd(point="Count on past 50.", say="“Say the space as you touch it.”", student="“The number after 49 is 50.”", ell="Touch and say together.",
         tier2="Students move a counter along a printed track.", watch="Skipping a box. Response: “Touch each space.”"),
-    _gd(point="Cross the ten: 59, 60.", say="“58, 59, SIX-TY.”", student="“After 59 comes 60.”", ell="Stretch “six-TY”; students echo.",
-        tier2="Show the hundred square: 60 ends the row, 61 starts the next.", watch="Writing 50 or 510 after 59. Response: “59, then a new ten: sixty.”"),
+    _gd(point="Count on to 100.", say="“98, 99, ONE HUNDRED.”", student="“The number after 99 is 100.”", ell="Say “one hundred” slowly; students echo.",
+        tier2="Show the hundred square: 100 is the last box.", watch="Writing 910 or 200 after 99. Response: “99, then one hundred.”"),
     _gd(point="Count back for “before”.", say="“Before 70 means 1 less.”", student="“The number before 70 is 69.”", ell="Point down for backwards.",
         tier2="Cover the boxes after 71 while working backwards.", watch="Writing 60 or 71. Response: “1 less than 70: 69.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Forwards from 71: only bigger numbers.", say="“Is it after 71?”", student="“Kim will say 76, 80, 85 and 99.”",
         ell="Teach “circle” with a finger loop.", tier2="Test each card on the hundred square.", watch="Circling 70 or 64. Response: “Is 64 before or after 71?”"),
-    _gd(point="Do not skip the ten.", say="“What comes after 59?”", student="“Tiny missed 60.”", ell="Frame: “Tiny missed ___.”",
-        tier2="Count along the track together, touching each box.", watch="Saying 61. Response: “Count again slowly: 58, 59 ...”"),
-    _gd(point="Sixty, not sixteen.", say="“six-TEEN is 16. six-TY is 60.”", student="“Tiny should say sixty.”", ell="Over-stress the endings; choral then partner.",
-        tier2="Forced choice: point to 16 or 60.", watch="Choosing 16. Response: “Sixty comes after fifty-nine.”"),
+    _gd(point="Do not skip the ten.", say="“What comes after 89?”", student="“Tiny missed 90.”", ell="Frame: “Tiny missed ___.”",
+        tier2="Count along the track together, touching each box.", watch="Saying 91. Response: “Count again slowly: 88, 89 ...”"),
+    _gd(point="Seventy, not seventeen.", say="“seven-TEEN is 17. seven-TY is 70.”", student="“Tiny should say seventy.”", ell="Over-stress the endings; choral then partner.",
+        tier2="Forced choice: point to 17 or 70.", watch="Choosing 17. Response: “Seventy comes after sixty-nine.”"),
     _gd(point="Count back from 75.", say="“Forwards or backwards?”", student="“75, 74, 73, 72, 71, 70.”", ell="Point down while counting back.",
         tier2="Move a counter left on the track.", watch="Writing 76, 77. Response: “Backwards: smaller numbers.”"),
 ]): p["guide"] = g

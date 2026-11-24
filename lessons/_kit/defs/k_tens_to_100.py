@@ -26,6 +26,16 @@ def dartboard(hits=9, r=80):
     return svg._svg(2 * c, 2 * c, body)
 
 
+def rod_over_ones(s=26):
+    """1 ten rod on top, 10 loose cubes underneath (a small gap between cubes), for '1 ten = 10 ones' true or false."""
+    g = 4
+    w = 10 * s + 9 * g
+    body = f'<rect x="4" y="4" width="{w}" height="{s}" fill="#f2c300" stroke="#222" stroke-width="1.6"/>'
+    body += "".join(f'<line x1="{4+i*(s+g)-g/2}" y1="4" x2="{4+i*(s+g)-g/2}" y2="{4+s}" stroke="#8a6d00" stroke-width="0.8"/>' for i in range(1, 10))
+    body += "".join(f'<rect x="{4+i*(s+g)}" y="{4+s+18}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.4"/>' for i in range(10))
+    return svg._svg(w + 8, 2 * s + 26, body)
+
+
 L = dict(
     id="K_Tens_to_100", warm_h=30, check_h=46,
     tools=["tenframe", "rod", "cube", "hundred"],
@@ -67,9 +77,9 @@ L = dict(
              notes="THINK ALOUD: '10, 20, ... 70. Then 3 loose straws: 71, 72, 73.' SAY: 'A multiple of 10 is only whole tens. 73 has 3 extra ones, so no.'"),
     ],
     wedo=[
-        dict(prompt="Complete the table.", svg=tens_tab([(6, False, True), (7, True, False), (8, False, True)], s=8, cw=(170, 96, 140)),
-             a="60 · 7 tens · 80",
-             notes="Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 70?' (7)."),
+        dict(prompt="Complete the table.", svg=tens_tab([(6, False, True), (8, False, True), (9, True, False)], s=8, cw=(190, 110, 190)),
+             a="60 · 80 · 9 tens",
+             notes="Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 90?' (9)."),
         dict(prompt="How many?", svg=tfn(55, cell=24, per=3), work=fr("{B} tens and 5 more is {B}."), a="5 tens and 5 more is 55.",
              notes="ASK: 'How many full frames? 5. That is 50.' Count on the extra: 51, 52, 53, 54, 55."),
         dict(prompt="Tiny says: “6 + 3 = 9.” What mistake has Tiny made?", svg=tfn(63, cell=22, per=4), work=fr("6 tens and 3 ones is {B}."),
@@ -79,20 +89,20 @@ L = dict(
              notes="Choral: touch each rod, '10, 20, 30 ... 90, 100.' SAY: '10 tens is equal to 100.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many apples?", svg=trays(4, "apple", s=26, per=2), work=fr("There are {B} apples."), a="40 apples"),
+        dict(stars=1, prompt="How many apples?", svg=trays(3, "apple", s=26, per=3), work=fr("There are {B} apples."), a="30 apples"),
         dict(stars=1, prompt="How many tens? What number?", svg=rods(5, s=18, gap=6), work=fr(STEM), a="5 tens. 50."),
-        dict(stars=1, prompt="How many tens? What number?", svg=tfn(70, cell=22, per=4), work=fr(STEM), a="7 tens. 70."),
+        dict(stars=1, prompt="How many tens? What number?", svg=tfn(40, cell=24, per=2), work=fr(STEM), a="4 tens. 40."),
         dict(stars=2, prompt="Fill in the missing numbers.", work=frs("6 tens = {B}", "{B} tens = 80", "9 tens = {B}", "{B} tens = 100"), a="60 · 8 · 90 · 10"),
         dict(stars=2, prompt="Each bag has 10 sweets. How many sweets?", svg=packs10(8, s=40), work=fr("There are {B} sweets."), a="80 sweets"),
         dict(stars=2, prompt="Circle the multiples of 10.", work=choices([40, 73, 90, 55, 100, 19]), a="40, 90, 100"),
-        dict(stars=3, prompt="Tiny says there are 9 straws. Is Tiny right?", svg=bundles(6, loose=3, s=0.9, per=6), work=yes_no() + fr("There are {B} straws."),
-             a="No. 6 tens and 3 ones: 63 straws."),
-        dict(stars=3, prompt="Ron throws 9 darts. They all land in the middle. Each scores 10. What is his score?", svg=dartboard(9, r=74),
+        dict(stars=3, prompt="Tiny says there are 9 straws. Is Tiny right?", svg=bundles(8, loose=1, s=0.9, per=8), work=yes_no() + fr("There are {B} straws."),
+             a="No. 8 tens and 1 one: 81 straws."),
+        dict(stars=3, prompt="Ron throws 9 darts. They all land in the middle. Each scores 10. What is Ron's score?", svg=dartboard(9, r=74),
              work=fr("Ron scores {B}."), a="90"),
     ],
     exit=[
         dict(wide=True, prompt="7 full ten frames. How many tens? What number?", svg=tfn(70, cell=26, per=4), work=fr(STEM), a="7 tens. 70."),
-        dict(wide=True, prompt="1 ten is equal to 10 ones. True or false?", svg=rod_ones(s=20), work=TF, a="True"),
+        dict(wide=True, prompt="1 ten is equal to 10 ones. True or false?", svg=rod_over_ones(), work=TF, a="True"),
     ],
 )
 
@@ -117,7 +127,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Tiny and the darts until counting in tens is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li><li>1 ten = 10 ones: True. Shows: sees 10 ones as 1 ten.</li></ul>
-<h4>Show call</h4><p>“Is 73 a multiple of 10? How do you know?” (No: it has 3 extra ones.)</p>""",
+<h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many altogether?” (True: 50 and 1 more is 51.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
 }
@@ -142,9 +152,9 @@ for p, g in zip(L["ido"], [
         tier2="Cover the loose straws: “70 is a multiple. Now uncover.”", watch="Saying yes. Response: “Are there any loose straws?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Tens and the number match: 7 tens = 70.", say="“How many tens in 70?”", student="“There are 7 tens. This is equal to 70.”",
+    _gd(point="Tens and the number match: 9 tens = 90.", say="“How many tens in 90?”", student="“There are 9 tens. This is equal to 90.”",
         ell="Read the headings aloud: “base 10, number, how many tens.”", tier2="Students build each row with real rods.",
-        watch="Writing 60 for 6 tens as 6. Response: “Count the rods in tens.”"),
+        watch="Writing 6 for the number in the first row. Response: “Count the rods in tens: 10, 20 ... 60.”"),
     _gd(point="Tens and some more.", say="“5 full frames is 50. Count on the rest.”", student="“5 tens and 5 more is 55.”", ell="Teach “more”: add a finger.",
         tier2="Cover the last frame first.", watch="Writing 10 (5 + 5). Response: “Full frames are tens: 50.”"),
     _gd(point="Spot Tiny's mistake: frames are tens.", say="“What is each full frame worth?”", student="“Tiny is wrong. 60 and 3 is 63.”",
@@ -153,12 +163,12 @@ for p, g in zip(L["wedo"], [
         tier2="Count real rods with a partner.", watch="Saying 10. Response: “10 rods. Each is 10.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Groups of 10 apples.", ell="Frame: “There are 40 apples.”", tier2="Touch each tray.", steps="1. Each tray is 10. 2. Count trays in tens: 10, 20, 30, 40.",
-        tell="“Count the trays, not every apple.”", watch="Writing 4. Response: “4 trays. How many apples?”"),
+    _gd(point="Groups of 10 apples.", ell="Frame: “There are 30 apples.”", tier2="Touch each tray.", steps="1. Each tray is 10. 2. Count trays in tens: 10, 20, 30.",
+        tell="“Count the trays, not every apple.”", watch="Writing 3. Response: “3 trays. How many apples?”"),
     _gd(point="Tens rods.", ell="Point to a rod: “1 ten.”", tier2="Lay real rods on the picture.", steps="1. Count the rods: 5. 2. Count in tens: 10 ... 50. 3. Write 5 and 50.",
         tell="“First box: tens. Second box: the number.”", watch="Writing 5 in both. Response: “5 tens is equal to?”"),
-    _gd(point="Full ten frames.", ell="Frame: “There are 7 tens. This is equal to 70.”", tier2="Put a counter on each frame as you count.",
-        steps="1. Count the frames: 7. 2. Count in tens to 70. 3. Write 7 and 70.", tell="“Each full frame is 1 ten.”", watch="Writing 17. Response: “Seven-TY.”"),
+    _gd(point="Full ten frames.", ell="Frame: “There are 4 tens. This is equal to 40.”", tier2="Put a counter on each frame as you count.",
+        steps="1. Count the frames: 4. 2. Count in tens to 40. 3. Write 4 and 40.", tell="“Each full frame is 1 ten.”", watch="Writing 14. Response: “For-TY: 4 tens.”"),
     _gd(point="★★ Tens and numbers, both ways.", ell="Read each line aloud: “6 tens is equal to ___.”", tier2="Give rods to build each one.",
         steps="1. ___ tens: count in tens to the number. 2. Tens given: say the ty number.", tell="“Look: is the box the tens or the number?”",
         watch="10 tens = 10. Response: “10 tens is 100.”"),
@@ -166,8 +176,8 @@ for p, g in zip(L["youdo"], [
         tell="“Each bag is 10. Count in tens.”", watch="Writing 8. Response: “8 bags. How many sweets?”"),
     _gd(point="★★ Multiples of 10 end in 0.", ell="Teach “multiple of 10”: only whole tens.", tier2="Build each with rods: are there loose cubes?",
         steps="1. Read a number. 2. Only tens, no ones? 3. Circle it.", tell="“Look at the last digit.”", watch="Circling 73 or 55. Response: “Are there extra ones?”"),
-    _gd(point="★★★ Tens and ones: 63, not 9.", ell="Frame: “Tiny is wrong. There are 63.”", tier2="Count bundles in tens, then loose in ones.",
-        steps="1. Count bundles: 10 ... 60. 2. Count on loose: 61, 62, 63. 3. Circle No.", tell="“Bundles are tens. Loose straws are ones.”",
+    _gd(point="★★★ Tens and ones: 81, not 9.", ell="Frame: “Tiny is wrong. There are 81.”", tier2="Count bundles in tens, then loose in ones.",
+        steps="1. Count bundles: 10 ... 80. 2. Count on the loose straw: 81. 3. Circle No.", tell="“Bundles are tens. Loose straws are ones.”",
         watch="Agreeing 9. Response: “Is a bundle 1 straw?”", reveals="Unitises tens with extra ones. Skip if overloaded."),
     _gd(point="★★★ 9 tens = 90.", ell="Teach “score”.", tier2="Give 9 rods to count.", steps="1. Each dart is 10. 2. Count 9 darts in tens. 3. 90.",
         tell="“Count in tens for each dart.”", watch="Writing 9 or 19. Response: “Each dart is 10.”", reveals="Counts groups of 10. Skip if overloaded."),
