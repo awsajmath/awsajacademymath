@@ -4,7 +4,8 @@ its Essential Element EE.2.NBT.6 (compose and decompose numbers up to 10 with co
 lesson: tens first, then ones, look for a 10 in the ones, then put them together. Base 10 pictures, a tens and ones
 chart, Qatari dirham coins."""
 import svg
-from lessons import BOX, SBOX, _gd, coins_svg
+from lessons import BOX, SBOX, coins_svg, lines
+from defs._yb24 import nc, gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, choices as mc, TF
 from defs._g2_w09 import plus, digit_chart, coins, frame, eqn, vis
 
 b10 = lambda n, s=11: svg.base10(n // 10, n % 10, s=s)
@@ -31,9 +32,9 @@ L = dict(
              high=dict(q=f'A bus is 12 {SBOX} long. cm or m?', a="m", slide="A bus is 12 ___ long. cm or m?")),
     ],
     prereq=[
-        dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-        dict(q=f'<p class="big">40 + 30 + 20 = {SBOX}</p>', a="90", slide="40 + 30 + 20 = ___"),
-        dict(q=f'<div class="vis">{b10(23, 10)}</div><p class="big">{SBOX} tens {SBOX} ones</p>', a="2 tens 3 ones", slide="How many tens and ones in 23?"),
+        dict(q=f'Find the missing number.<p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
+        dict(q=f'Add the tens.<div class="vis">{plus(b10(40, 7), b10(30, 7), b10(20, 7), fs=24)}</div><p class="big">{SBOX}</p>', a="90", slide="40 + 30 + 20 = ___ (rods)"),
+        dict(q=f'<div class="vis">{b10(23, 10)}</div><p class="big">{SBOX} tens</p><p class="big">{SBOX} ones</p>', a="2 tens 3 ones", slide="How many tens and ones in 23?"),
     ],
     intro=dict(
         vocab=[("tens", "rods: groups of 10"), ("ones", "single cubes"), ("make 10", "two ones that add to 10")],
@@ -43,46 +44,47 @@ L = dict(
     ),
     ido=[
         dict(prompt="23 + 14 + 31", svg=plus(b10(23), b10(14), b10(31)),
-             work=eqn("Tens: 20 + 10 + 30 = {B}") + eqn("Ones: 3 + 4 + 1 = {B}") + eqn("{B} + {B} = {B}"),
+             work=TO() + TOT(),
              a="60 · 8 · 60 + 8 = 68",
              notes="DO: Point to the rods only. SAY: '2 tens, 1 ten, 3 tens: 6 tens. 60.' Then the cubes: 3 + 4 + 1 = 8. SAY: '60 and 8 make 68.' ASK: 'Did we use every number?' Touch each one."),
         dict(prompt="16 + 24 + 35 + 12. Find a 10 in the ones.", svg=plus(b10(16, 9), b10(24, 9), b10(35, 9), b10(12, 9)),
-             work=eqn("Tens: 10 + 20 + 30 + 10 = {B}") + eqn("Ones: 6 + 4 = 10, 10 + 5 + 2 = {B}") + eqn("{B} + {B} = {B}"),
+             work=TO() + TOT(),
              a="70 · 17 · 70 + 17 = 87",
              notes="SAY: 'Four numbers. Tens first: 1, 2, 3, 1 tens: 7 tens, 70.' Ones: 'I look for a 10: 6 and 4 make 10.' Circle them. '10, then 5 and 2 more: 17.' '70 + 17 = 87.' ASK: 'Why does the order not matter?'"),
     ],
     wedo=[
         dict(prompt="32 + 15 + 21", svg=plus(b10(32), b10(15), b10(21)),
-             work=TO() + TOT(), a="Tens 60, ones 8. 60 + 8 = 68",
+             work=TOT(), a="Tens 60, ones 8. 60 + 8 = 68",
              notes="Partners: A counts the rods in tens, B counts the cubes. Together: '60 and 8 make 68.'"),
         dict(prompt="14 + 26 + 33. Find a 10 in the ones.", svg=plus(b10(14), b10(26), b10(33)),
-             work=TO() + TOT(), a="Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73",
+             work=TOT(), a="Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73",
              notes="ASK: 'Which ones make 10?' (4 and 6.) Circle them. 10 + 3 = 13 ones. 60 + 13 = 73."),
         dict(prompt="25 + 13 + 32 + 18 in the chart.", svg=digit_chart([(2, 5), (1, 3), (3, 2), (1, 8), (None, None)], sign=["+", "+", "+", "="]),
-             work=eqn("Ones: 5 + 3 + 2 + 8 = {B}") + eqn("Tens: 2 + 1 + 3 + 1 = {B} tens"),
+             work="",
              a="Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88",
              notes="MODEL then share: 'Line up tens under tens, ones under ones.' Ones: 8 + 2 = 10, + 5 + 3 = 18. Write 8 ones and move 1 ten to the tens. Tens: 2 + 1 + 3 + 1 + 1 = 8 tens. Answer 88. Check with base 10."),
-        dict(prompt="How much money? 25 dh + 10 dh + 25 dh + 25 dh", svg=coins_svg([25, 10, 25, 25], grade="Grade 2"),
-             work=TO() + TOT(), a="Tens 20 + 10 + 20 + 20 = 70. Ones 5 + 5 + 5 = 15. 85 dirhams",
-             notes="SAY: 'Ones first this time: 5 + 5 = 10, + 5 = 15.' Tens: 70. '70 + 15 = 85 dirhams.' Show it with coins: 25 dh, 10 dh, 25 dh, 25 dh."),
+        dict(prompt="Count the money. Add the dirhams.", svg=coins_svg([25, 10, 25, 25], grade="Grade 2"),
+             work=frame(f'{BOX} dirhams'), a="Tens 20 + 10 + 20 + 20 = 70. Ones 5 + 5 + 5 = 15. 85 dirhams",
+             notes="SAY: 'Ones first this time: 5 + 5 = 10, + 5 = 15.' Tens: 70. '70 + 15 = 85 dirhams.' Show it with play dirham coins."),
     ],
     youdo=[
         dict(stars=1, prompt="12 + 23 + 31", svg=plus(b10(12), b10(23), b10(31)),
-             work=TO() + TOT(), a="Tens 60, ones 6. 66"),
-        dict(stars=1, prompt="20 + 30 + 10 + 20", svg=plus(b10(20, 9), b10(30, 9), b10(10, 9), b10(20, 9)),
-             work=eqn("{B} tens = {B}"), a="8 tens = 80"),
-        dict(stars=1, prompt="41 + 15 + 22", svg="",
-             work=TO() + TOT(), a="Tens 70, ones 8. 78"),
+             work=TOT(), a="Tens 60, ones 6. 66"),
+        dict(stars=1, prompt="True or false? 20 + 30 + 10 + 20 = 80", svg=plus(b10(20, 9), b10(30, 9), b10(10, 9), b10(20, 9)),
+             work=TF, a="True: 8 tens = 80"),
+        dict(stars=1, prompt="Add in columns.", svg=nc(digit_chart([(4, 1), (1, 5), (2, 2), (None, None)], sign=["+", "+", "="])),
+             work="", a="Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78"),
         dict(stars=2, prompt="17 + 13 + 25. Find a 10 in the ones.", svg=plus(b10(17), b10(13), b10(25)),
-             work=TO() + TOT(), a="Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55"),
-        dict(stars=2, prompt="13 + 24 + 16 + 21 in the chart.", svg=digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)], sign=["+", "+", "+", "="]),
-             work="", a="Ones 3 + 4 + 6 + 1 = 14: write 4, carry 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7. 74"),
-        dict(stars=2, prompt="Toys cost 15 dh, 22 dh, 18 dh and 25 dh. How much altogether?", svg="",
-             work=TO() + TOT() + frame(f'{BOX} dirhams'), a="Tens 60. Ones 5 + 2 + 8 + 5 = 20. 80 dirhams"),
-        dict(stars=3, prompt="28 + 19 + 12 + 31", svg="",
-             work=TO() + TOT(), a="Tens 20 + 10 + 10 + 30 = 70. Ones 8 + 9 + 2 + 1 = 20. 90"),
-        dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is Ray right? Find the mistake.", svg="",
-             work=TO() + frame(f'The answer is {BOX}. Ray forgot {BOX}'), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones"),
+             work=TOT(), a="Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55"),
+        dict(stars=2, prompt="Circle the answer to 13 + 24 + 16 + 21.", svg=nc(digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)], sign=["+", "+", "+", "="])),
+             work=mc(["64", "74", "614", "84"]), a="74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)"),
+        dict(stars=2, prompt="Noor plants 25 roses, 32 tulips and 19 lilies. How many flowers does Noor plant?", work=True, multistep=True,
+             a="Tens 20 + 30 + 10 = 60. Ones 5 + 2 + 9 = 16. 60 + 16 = 76 flowers"),
+        dict(stars=3, prompt="Circle all the sums that are equal to 60.", svg="",
+             work=mc(["20 + 25 + 15", "30 + 14 + 16", "25 + 25 + 5", "11 + 19 + 30"]),
+             a="20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)"),
+        dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is Ray right? Explain why.", svg="",
+             work=eqn("26 + 14 + 35 = {B}") + frame("Ray is not right because") + lines(2), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones"),
     ],
     exit=[
         dict(wide=True, prompt="34 + 12 + 21 + 23",
@@ -122,10 +124,10 @@ L["learn_guide"] = _gd(point="Tens first, then ones; look for a 10.",
                        student="“Tens: ___. Ones: ___. ___ + ___ = ___.” Choral, partner, alone.",
                        tier2="EE.2.NBT.6 access: make 10 with real cubes (7 and 3, 6 and 4) before using numbers.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Bond to 10.", say="“7 and 3 make?”",
-        ell="Frame: “7 and 3 make ___.”",
+    _gd(point="Bond to 10.", say="“7 and how many make 10?”",
+        ell="Frame: “7 and ___ make 10.”",
         tier2="Ten frame: 7 red, 3 yellow.",
-        watch="Counting on and getting 11. Response: “Fill the ten frame and count.”",
+        watch="Writing 10 in the box. Response: “7 and what make 10? Count the empty squares.”",
         stuck="Gate: if bonds to 10 are not secure, practice with cubes first (EE.2.NBT.6)."),
     _gd(point="Add tens.", say="“4 tens, 3 tens, 2 tens.”",
         ell="Frame: “___ tens is ___.”",
@@ -234,3 +236,86 @@ for p, g in zip(L["exit"], [
         watch="Writing 56. Response: “16 ones: 1 ten and 6 ones.”",
         reveals="Uses make 10 to add."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb27 (24 Nov): spaced 4-box warm-up, student line, intro / steps / tools on every note,
+# Qatari dirhams, test formats (column, true or false, 4-option choice, circle all that apply, explain why),
+# a 3-number word problem with its own grid (OA test Q3), the why behind the new ten ----------
+L["intro"]["vocab"] = [("tens", "rods: groups of 10"), ("ones", "single cubes"), ("make 10", "two ones that add to 10")]
+BUN = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+COL3 = lambda a, b: {"k": "column", "op": "+", "a": a, "b": b, "mode": "steps"}
+HUN = lambda *ns: {"k": "hundred", "shade": list(ns)}
+WARM4 = [
+    wcalc("5 × 2 =", "10", "Multiply", "fluency"),
+    Wm('<p class="frame">1 hour = ' + BOX + ' minutes</p>', "60", "1 hour = ___ minutes", "Time", "last month"),
+    Wm(wq("Circle the greater fraction.", None, None) + '<p class="frame"><span class="pick">1/3</span> <span class="pick">1/5</span></p>',
+       "1/3", "Circle the greater fraction: 1/3 or 1/5", "Fractions", "last week"),
+    Wm(wq("A bus is 12 ___ long.", None, None) + '<p class="frame"><span class="pick">cm</span> <span class="pick">m</span></p>',
+       "m", "A bus is 12 ___ long. cm or m?", "Length", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we find a bond to 10.", steps=["Show 7 on a ten frame.", "Count the empty squares: 3.", "Write 3."],
+             tools=[{"k": "tenframe", "n": 7}], point="7 and 3 make 10 because 3 more fills the ten frame. We use bonds to 10 to find a new ten in the ones."),
+        dict(intro="In this problem we add the tens.", steps=["Count the rods: 4 tens, 3 tens, 2 tens.", "4 + 3 + 2 = 9 tens.", "9 tens is 90. Write 90."],
+             tools=[BUN(40), BUN(30), BUN(20)], point="We add tens like ones: 4 tens + 3 tens + 2 tens = 9 tens, and 9 tens is 90."),
+        dict(intro="In this problem we find the tens and ones in 23.", steps=["Count the rods: 2 tens.", "Count the cubes: 3 ones.", "Write 2 tens 3 ones."],
+             tools=[BUN(23)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we add 3 numbers: tens first, then ones.", steps=["Add the tens: 20 + 10 + 30 = 60.", "Add the ones: 3 + 4 + 1 = 8.", "Put them together: 68."],
+             tools=[BUN(23), BUN(14), BUN(31)], point="We can add in any order. Tens join tens and ones join ones, so 60 and 8 make 68."),
+        dict(intro="In this problem we add 4 numbers and find a 10 in the ones.", steps=["Add the tens: 70.", "Circle 6 and 4: they make 10.", "10 + 5 + 2 = 17 ones.", "70 + 17 = 87."],
+             tools=[BUN(16), BUN(24), BUN(35), BUN(12)], point="17 ones is 1 ten and 7 ones, so the ones give a new ten: 70 + 17 = 87."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we add 32 + 15 + 21.", steps=["Tens: 30 + 10 + 20 = 60.", "Ones: 2 + 5 + 1 = 8.", "Write 68."], tools=[BUN(32), BUN(15), BUN(21)]),
+        dict(intro="In this problem we find a 10 in the ones.", steps=["Tens: 60.", "4 and 6 make 10.", "10 + 3 = 13 ones.", "60 + 13 = 73."], tools=[BUN(14), BUN(26), BUN(33)],
+             point="13 ones is 1 ten and 3 ones. The new ten joins the 6 tens: 7 tens and 3 ones."),
+        dict(intro="In this problem we add 4 numbers in columns.", steps=["Add the ones column: 18.", "Write 8. Move 1 ten to the tens.", "Tens: 2 + 1 + 3 + 1 + 1 = 8.", "Write 88."],
+             tools=[COL3(38, 50), BUN(88)]),
+        dict(intro="In this problem we count dirham coins.", steps=["Ones first: 5 + 5 + 5 = 15.", "Tens: 20 + 10 + 20 + 20 = 70.", "70 + 15 = 85 dirhams."],
+             tools=[{"k": "coins", "coins": [25, 10, 25, 25], "price": "85 dh"}],
+             ell="Pre-teach “dirham” and “coin”. Point to the number on each coin: “25 dh”.", tier2="Play dirham coins: swap two 25 dh coins for 50 dh.",
+             watch="Counting coins (4), not dirhams. Response: “Add the numbers on the coins.”",
+             point="Each coin shows its value. We add the values with tens and ones, the same way."),
+    ],
+    "youdo": [
+        dict(intro="In this problem we add 12 + 23 + 31.", tools=[BUN(12), BUN(23), BUN(31)]),
+        dict(intro="In this problem we check if a number sentence is true.", point="Only tens: 2 + 3 + 1 + 2 = 8 tens, and 8 tens is 80, so it is true.",
+             steps="1. Count the rods: 8 tens. 2. 8 tens is 80. 3. Compare with 80. 4. Circle True.",
+             tell="“Work it out first. Then look at the other side of =.”", ell="Pre-teach “true” (right) and “false” (wrong): thumbs up, thumbs down.",
+             tier2="Count the rods in tens: 10, 20, 30 …", watch="Circling False because there are 4 numbers. Response: “Count the tens. Is it 80?”",
+             tools=[BUN(80)]),
+        dict(intro="In this problem we add 3 numbers in columns.", point="Ones under ones, tens under tens: ones 8, tens 7, so 78.",
+             steps="1. Add the ones column: 1 + 5 + 2 = 8. 2. Add the tens column: 4 + 1 + 2 = 7. 3. Write 78.",
+             tell="“Start with the ones column.”", ell="Frame: “The ones make ___. The tens make ___.”",
+             tier2="Cover the tens column with a card while you add the ones.", watch="Adding across a row (4 + 1). Response: “Add down the column.”",
+             tools=[COL3(41, 15), BUN(78)]),
+        dict(intro="In this problem we find a 10 in the ones.", tools=[BUN(17), BUN(13), BUN(25)]),
+        dict(intro="In this problem we choose the answer to a 4-number sum.", point="Work it out first: ones 14 is 1 ten 4 ones, so the tens are 7: 74.",
+             steps="1. Add the ones column: 14. 2. Write 4. Move 1 ten. 3. Add the tens: 7. 4. Circle 74.",
+             tell="“Work it out first. Then find your answer.”", ell="Frame: “The answer is ___, so I circle ___.”",
+             tier2="Base 10 beside the chart; swap 10 cubes for a rod.", watch="Circling 614 (writing 14 ones and 6 tens). Response: “14 ones is 1 ten and 4 ones.”",
+             tools=[COL3(37, 37), BUN(74)]),
+        dict(intro="In this problem Noor plants 3 kinds of flowers.", point="How many flowers means add all 3 numbers: tens 60, ones 16, so 76.",
+             steps="1. Write 25 + 32 + 19 on the grid. 2. Add the tens: 60. 3. Add the ones: 5 + 2 + 9 = 16. 4. 60 + 16 = 76 flowers.",
+             tell="“Use all 3 numbers. Write each step on the grid.”", ell="Pre-teach “plants”, “roses”, “tulips”, “lilies”. Frame: “Noor plants ___ flowers.”",
+             tier2="Draw a bar with 3 parts: 25, 32, 19.", watch="Writing 616 (6 tens and 16 ones side by side). Response: “16 ones is 1 ten and 6 ones.”",
+             tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [25, 32, 19], "unit": "flowers"}, BUN(76)]),
+        dict(intro="In this problem we circle every sum equal to 60.", point="Find each sum. Three of them make 60; 25 + 25 + 5 is 55.",
+             steps="1. Work out each sum. 2. Look for a 10 in the ones. 3. Circle every sum that is 60.",
+             tell="“There can be more than 1 answer. Check them all.”", ell="Teach “all”: more than 1. Frame: “___ is equal to 60.”",
+             tier2="Base 10 for each sum, one at a time.", watch="Circling only the first one. Response: “Check every sum.”",
+             tools=[BUN(60)], reveals="Adds three numbers flexibly and checks each one."),
+        dict(intro="In this problem we explain Ray's mistake.", tools=[BUN(26), BUN(14), BUN(35)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we add 4 numbers.", steps=["Tens: 80.", "Ones: 4 + 2 + 1 + 3 = 10.", "80 + 10 = 90."], tools=[BUN(90)]),
+        dict(intro="In this problem we find a 10 in the ones.", steps=["Circle 9 and 1.", "Tens: 50.", "Ones: 10 + 6 = 16.", "50 + 16 = 66."], tools=[BUN(19), BUN(11), BUN(36)]),
+    ],
+}, WARM4, "In this lesson we will add up to four 2-digit numbers. We add the tens, then the ones, and look for a 10.",
+   "Read every box aloud. Have a multiplication chart, a clock, fraction strips and a ruler ready.",
+   learn=dict(intro="In this part we learn 3 words: tens, ones, make 10.",
+              point="Tens join tens and ones join ones. 10 ones make 1 new ten, so when the ones make 10 or more, the tens grow by 1."))
+finish(L)

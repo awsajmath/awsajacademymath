@@ -51,7 +51,7 @@ L = dict(
         dict(q=f'Cross out 2. Count how many are left.{vis(group("counter", 7, s=36, per=4))}{big("{B}")}', a="5", slide="7 counters. Cross out 2. How many are left?"),
     ],
     intro=dict(
-        vocab=[("number line", "numbers in order on a line"), ("count back", "jump back 1 each time"), ("take away", "− : some go away")],
+        vocab=[("number line", "numbers in order on a line"), ("count back", "jump back 1 each time"), ("take away −", "some go away")],
         svg=nl10(start=7, back=3, rings=(7,), unit=62, fs=32, write=False),
         rule="Circle the first number. Jump back 1 at a time. The number you land on is the answer.",
         stem="I start on ___. I jump back ___. I land on ___.",
@@ -87,7 +87,7 @@ L = dict(
         dict(stars=1, prompt="Use the number line. Complete the subtraction.", svg=nl10(start=9, back=2, rings=(9,)),
              work=sub(9, 2), a="9 − 2 = 7"),
         dict(stars=1, prompt="Write the subtraction for the jumps.", svg=nl10(start=8, back=7, rings=(8,)),
-             work=sub(), a="8 − 7 = 1"),
+             work=big(f"{{B}} {M} {{B}} = {{B}}"), a="8 − 7 = 1"),
         dict(stars=2, prompt="Circle 6. Draw 3 jumps back.", svg=nl10(),
              work=sub(6, 3), a="6 − 3 = 3"),
         dict(stars=2, prompt="Circle 10. Draw 8 jumps back.", svg=nl10(),
@@ -102,8 +102,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Circle 9. Draw 3 jumps back. Complete the subtraction.", svg=nl10(),
              work=sub(9, 3), a="9 − 3 = 6"),
-        dict(wide=True, prompt="The jumps show 7 − 3. Circle the answer.", svg=nl10(start=7, back=3, rings=(7,)),
-             work=choices([3, 4]), a="4"),
+        dict(wide=True, prompt="The jumps show 8 − 3. Circle the answer.", svg=nl10(start=8, back=3, rings=(8,)),
+             work=choices([3, 5]), a="5"),
     ],
 )
 L["student_intro"] = "In this lesson we will subtract on a number line. We start on a number and jump back."
@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Jumps forwards (Kim):</b> “Take away means go back.”</li><li><b>Mixes up the numbers:</b> “The first number is where we start. The second is how many jumps.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a number track and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: circle the start, jump back, read the landing number. Leave the ★★★ problems until jumping back is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li><li>The jumps show 7 − 3: the answer is 4. Shows: the landing number is the answer.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Circle 9, 3 jumps back: 9 − 3 = 6. Shows: circles, jumps back and writes the sentence.</li><li>The jumps show 8 − 3: the answer is 5. Shows: the landing number is the answer.</li></ul>
 <h4>Show call</h4><p>Show 8 − 3 with Mo landing on 6: “Do you agree? How do you know?” (No: Mo counted the start. 8 − 3 = 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I start on ___. I jump back ___. I land on ___.”</p><h4>Support</h4><p>A floor number line, a number track and counters.</p>""",
@@ -241,11 +241,16 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we circle 9 and jump back 3.", steps=["Circle 9.", "Draw 3 jumps back.", "Land on 6. Write 6."], tools=[NL(9, 3)],
         point="Circle, jump back, write the sentence.", reveals="6. Students who write 7 counted the start.", ell="Read the question aloud.",
         tier2="Read aloud; allow a number track.", watch="Landing on 7. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem the jumps show 7 − 3.", steps=["Find where the last jump lands.", "It lands on 4.", "Circle 4."], tools=[NL(7, 3)],
-        point="The landing number is the answer.", reveals="4. Students who circle 3 read the jumps, not the landing number.", ell="Read aloud: “Circle the answer.”",
+    _gd(intro="In this problem the jumps show 8 − 3.", steps=["Find where the last jump lands.", "It lands on 5.", "Circle 5."], tools=[NL(8, 3)],
+        point="The landing number is the answer: after 3 are taken away from 8, 5 are left.", reveals="5. Students who circle 3 read the jumps, not the landing number.", ell="Read aloud: “Circle the answer.”",
         tier2="Read aloud; let them trace the jumps with a finger.", watch="Circling 3. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+# QA (g6): a command verb for the shared warm-up helper's question (warrow)
+import json as _json
+L["warm4"] = _json.loads(_json.dumps(L["warm4"]).replace("What number is the arrow on?", "Write the number the arrow is on."))
+L["warm"] = _json.loads(_json.dumps(L["warm"]).replace("What number is the arrow on?", "Write the number the arrow is on."))
 
 from defs._yb01 import wide3 as _wide3
 _wide3(L)

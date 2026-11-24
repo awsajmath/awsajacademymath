@@ -80,7 +80,7 @@ L = dict(
              svg=_w(stack(side(F(hands(10, s=80)), F(tens_of("star", 9, s=30, gap=6)), gap=24), side(F(tenframe(10, s=34)), F(domino(4, 4, s=50)), gap=24), gap=20)),
              a="the hands and the ten frame"),
         dict(stars=3, prompt="Color 9 circles.", svg=_w(grid_of("ring", 10, per=5, s=62, gap=14)),
-             a="9 rings colored, 1 left white"),
+             a="9 circles colored, 1 left white"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the strawberries. 2. Find the picture with 10.",

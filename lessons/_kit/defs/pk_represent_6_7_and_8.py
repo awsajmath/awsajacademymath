@@ -64,7 +64,7 @@ L = dict(
         dict(stars=3, prompt="Make 8. Draw more counters.", svg=_w(tenframe(6, s=64)), a="2 counters drawn in the bottom row (5 and 3 more = 8)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. Find how many in the top row.", svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
+        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. Find how many in the top row.", multistep=False, svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
              work="", a="7: top row 5 and 2 below; the full top row is 5"),
     ],
 )

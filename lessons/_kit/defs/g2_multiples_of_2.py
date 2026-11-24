@@ -256,3 +256,98 @@ for p, g in zip(L["exit"], [
 ]): p["guide"] = g
 # sheet order: the two full rows (tracks, 1 to 30 square) first, then next/before beside the sort
 L["wedo"] = [L["wedo"][i] for i in (0, 2, 1, 3)]
+
+
+# ---------- 24 Nov design upgrade (year batch yb29): spaced warm-up, student lines, tools, test formats, the WHY in the notes ----------
+from defs._yb02 import upall, W, calc, picks as _picks
+from lessons import coins_svg
+
+L["student_intro"] = "In this lesson we will find multiples of 2. We count in 2s and look at the ones digit."
+L["warm4"] = [
+    W(calc("8 + 7"), "15", "8 + 7 = ___", "Add", "fluency", calc=True),
+    W(f'Circle the multiples of 10.{_picks(30, 45, 70)}', "30 and 70", "Circle the multiples of 10: 30, 45, 70.", "Multiply", "last week"),
+    W(f'<p class="big">60 + {BOX} = 100</p>', "40", "60 + ___ = 100", "Add and subtract", "last month"),
+    W(f'How much money?{coins_svg([25, 25, 10], grade="Grade 2")}<p class="frame">{BOX} dirhams</p>', "60 dirhams",
+      "25 dh + 25 dh + 10 dh = ___ dirhams", "Money", "last term"),
+]
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Have base ten and dirham coins on the table.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: multiple of 2, even, ones digit.", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all", "jumps": [[i, i + 2, "+2"] for i in range(0, 20, 2)]}]) + L["learn_guide"]
+
+# CCSS test formats (true / false equations, Explain why): the ★★★ sum problem becomes a true / false item with a reason.
+L["youdo"][7] = dict(stars=3, prompt="True or false? Circle. Explain why.",
+                     work=(f'<p class="frame">2 × 8 = 16 <span class="pick">True</span> <span class="pick">False</span></p>'
+                           f'<p class="frame">2 × 9 = 19 <span class="pick">True</span> <span class="pick">False</span></p>'
+                           f'<p class="frame">19 is {BOX}, so it is not a multiple of 2.</p>'),
+                     a="True · False (2 × 9 = 18) · 19 is odd, so it is not a multiple of 2",
+                     guide=_gd(point="★★★ A multiple of 2 is always even: 19 ends in 9, so it cannot be 2 × 9. 9 groups of 2 is 18.",
+                               steps="1. Count in 2s: 8 jumps of 2 is 16. 2. 9 jumps of 2 is 18, not 19. 3. Look at the ones digit of 19: 9 is odd. 4. Write “odd”.",
+                               tell="“A multiple of 2 is even. Check the ones digit of each answer.”",
+                               ell="Pre-teach “true” and “false” with thumbs up and down. Frame: “19 is odd, so it is not a multiple of 2.”",
+                               tier2="Build 9 pairs of counters and count them: 18. Compare with 19.",
+                               watch="Circling True for 2 × 9 = 19. Response: “Is 19 even? Can 2s ever land on 19?”",
+                               reveals="Uses even / odd to check a fact. Skip if overloaded."))
+
+NL = lambda a, b, **k: dict({"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all"}, **k)
+J2 = lambda a, b: [[i, i + 2, "+2"] for i in range(a, b, 2)]
+upall(L, {
+    "prereq": [
+        dict(intro="In this problem we add three 2s.", tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6}], steps=["Count in 2s: 2, 4, 6.", "Write 6."]),
+        dict(intro="In this problem we count on in 2s from 24.", tools=[{"k": "numbertrack", "from": 24, "to": 30, "hide": [30]}], steps=["Say 24, 26, 28.", "Add 2 more: 30."]),
+        dict(intro="In this problem we count the groups of 2.", tools=[{"k": "equalgroups", "groups": 4, "each": 2, "total": 8}], steps=["Touch each plate.", "Count the plates: 4."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we count in 2s on a number line.", tools=[NL(0, 20, jumps=J2(0, 20))],
+             steps=["Start at 0.", "Jump 2 each time.", "Say the number you land on.", "Write 12, 14, 16, 18, 20."],
+             say="“Every number we land on is a multiple of 2. The ones digits go 0, 2, 4, 6, 8 again and again, because each jump adds 2 ones.”"),
+        dict(intro="In this problem we put 16 counters in groups of 2.", tools=[{"k": "equalgroups", "groups": 8, "each": 2, "total": 16}, {"k": "counters", "n": 16}],
+             steps=["Make pairs.", "Count the pairs: 8.", "None are left over.", "8 × 2 = 16."],
+             point="16 splits into groups of 2 with none left over, so 16 is even and a multiple of 2."),
+        dict(intro="In this problem we check 194.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 194}],
+             steps=["Cover the hundreds and tens.", "The ones digit is 4.", "4 is even.", "194 is a multiple of 2."],
+             point="Hundreds and tens always split into 2s with none left (10 is 5 twos), so only the ones digit can leave 1 over."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we count on and back in 2s.", tools=[{"k": "numbertrack", "from": 68, "to": 82, "hide": [74, 76, 78, 80]}, {"k": "numbertrack", "from": 108, "to": 98, "hide": [104, 102, 100]}],
+             steps=["Track 1: add 2 each time.", "Track 2: take 2 each time.", "Check with the last number."]),
+        dict(intro="In this problem we shade the multiples of 2.", tools=[{"k": "hundred", "end": 100, "window": [1, 30], "multiples": 2}],
+             steps=["Count in 2s and shade.", "Look at the columns.", "Write the ones digits: 0, 2, 4, 6, 8."],
+             point="The shaded numbers make columns because every 10 has five 2s, so the pattern repeats each row."),
+        dict(intro="In this problem we find the multiples of 2 next to 198.", tools=[NL(194, 202, jumps=[[198, 200, "+2"], [198, 196, "−2"]])],
+             steps=["Count on 2: 200.", "Count back 2: 196."]),
+        dict(intro="In this problem we sort even and odd numbers.", tools=[{"k": "counters", "n": 9}],
+             steps=["Read the ones digit.", "0, 2, 4, 6 or 8: even.", "1, 3, 5, 7 or 9: odd.", "Write it in the row."],
+             point="Odd numbers always have 1 left over when we make pairs; the ones digit shows it."),
+    ],
+    "youdo": [
+        dict(intro="In this problem we count on in 2s.", tools=[{"k": "numbertrack", "from": 2, "to": 16, "hide": [8, 10, 14, 16]}]),
+        dict(intro="In this problem we count back in 2s.", tools=[{"k": "numbertrack", "from": 18, "to": 4, "hide": [14, 10, 8, 4]}]),
+        dict(intro="In this problem we count groups of 2.", tools=[{"k": "equalgroups", "groups": 6, "each": 2, "total": 12}]),
+        dict(intro="In this problem we circle all the multiples of 2.", tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 636}]),
+        dict(intro="In this problem we find multiples of 2 between 80 and 100.", tools=[NL(80, 100, step=2)]),
+        dict(intro="In this problem we use 2s facts we know.", tools=[{"k": "multchart"}, {"k": "equalgroups", "groups": 6, "each": 2, "total": 12}]),
+        dict(intro="In this problem we add two odd numbers.", tools=[{"k": "counters", "n": 8}]),
+        dict(intro="In this problem we decide true or false.", tools=[NL(0, 20, jumps=J2(0, 18))]),
+    ],
+    "exit": [
+        dict(intro="In this problem we find the multiples of 2 next to 30.", steps=["Count on 2: 32.", "Count back 2: 28."]),
+        dict(intro="In this problem we explain if 354 is a multiple of 2.", steps=["Look at the ones digit: 4.", "4 is even.", "Yes: 354 is a multiple of 2."]),
+    ],
+})
+
+# yb29 layout fixes: check A as a calculation cell; bigger next / before pictures; wide rows for the 2-line frames.
+L["prereq"][0].update(q=calc("2 + 2 + 2"), calc=True)
+L["exit"][0]["work"] = vis(track4(["", "30", ""], w=80, h=70)) + frame(f'Next: {BOX}') + frame(f'Before: {BOX}')
+for p in L["wedo"]:
+    if p["prompt"].startswith("What is the next multiple"):
+        p["svg"] = ones_card(198)
+L["youdo"][5]["wide"] = True
+L["youdo"][7]["wide"] = True
+L["prereq"][0].update(q=f'Add the 2s.<p class="frame">2 + 2 + 2 = {SBOX}</p>', calc=False)
+L["exit"][0]["work"] = frame(f'Next: {BOX}') + frame(f'Before: {BOX}')
+L["exit"][0]["a"] = "32 · 28"
+_TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+L["youdo"][7]["work"] = (f'<p class="big">2 × 8 = 16</p>{_TF}<p class="big">2 × 9 = 19</p>{_TF}'
+                         f'<p class="frame">19 is {BOX}, so it is not a multiple of 2.</p>')

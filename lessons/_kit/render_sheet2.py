@@ -289,7 +289,8 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
-.cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
+.cell.calcA .cband .stars { position: static; margin: 0 1mm 0 0; }
+.cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
 .cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
 .cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
@@ -480,7 +481,11 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
         band += f * 1.2; rows += 2
-    pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
+    stars = re.match(r'(<span class="stars">.*?</span>)', tag or '')
+    if stars: tag = tag.replace(stars.group(1), '')
+    if prompt or stars:                                               # stars sit before the command, after the number
+        pr = f'<div class="cpr">{stars.group(1) + " " if stars else ""}{prompt}</div>'; band += 0 if prompt else 6; rows += 0 if prompt else 1
+    else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
         body = (f'<div class="cband">{head}<p class="cq" style="font-size:{f:.2f}mm">{texts[0]}</p></div><div class="cgrid"></div>')
@@ -542,6 +547,51 @@ def _children(inner):
         kind = 'keep' if _KEEP.match(piece) else ('inline' if name in _INLINE and 'display:block' not in m.group(0) else 'block')
         out.append((kind, piece)); i = j
     return out
+
+
+def _tighten(svg):
+    """A picture made of nested <svg x y width height> parts with empty margins (a dot array centred in a wide box):
+    its viewBox is cut to the parts, so the picture grows to fill its cell instead of the empty margins."""
+    head_end = svg.index('>') + 1
+    vb = re.search(r'viewBox="([-0-9. ]+)"', svg[:head_end])
+    if not vb: return svg
+    try: X, Y, W, Hh = [float(v) for v in vb.group(1).split()]
+    except ValueError: return svg
+    body = svg[head_end:svg.rindex('</svg>')]
+    kids, depth, i = [], 0, 0
+    for m in re.finditer(r'<(/?)(\w+)\b([^>]*?)(/?)>', body):
+        closing, name, attrs, selfc = m.groups()
+        if depth == 0 and not closing:
+            kids.append((name, attrs))
+        if not closing and not selfc: depth += 1
+        elif closing: depth -= 1
+    if not kids or any(n != 'svg' for n, _ in kids): return svg
+    boxes = []
+    for _, a in kids:
+        g = {k: re.search(r'\b' + k + r'="([-0-9.]+)"', a) for k in ('x', 'y', 'width', 'height')}
+        if not g['width'] or not g['height']: return svg
+        x0 = float(g['x'].group(1)) if g['x'] else 0; y0 = float(g['y'].group(1)) if g['y'] else 0
+        boxes.append((x0, y0, x0 + float(g['width'].group(1)), y0 + float(g['height'].group(1))))
+    x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
+    x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
+    if (x1 - x0) > .85 * W and (y1 - y0) > .85 * Hh: return svg
+    pad = 4
+    nb = f'{x0 - pad:.1f} {y0 - pad:.1f} {x1 - x0 + 2 * pad:.1f} {y1 - y0 + 2 * pad:.1f}'
+    head = svg[:head_end].replace(vb.group(0), f'viewBox="{nb}"', 1)
+    head = re.sub(r'\swidth="[0-9.]+"', f' width="{x1 - x0 + 2 * pad:.1f}"', head, count=1)
+    head = re.sub(r'\sheight="[0-9.]+"', f' height="{y1 - y0 + 2 * pad:.1f}"', head, count=1)
+    return head + svg[head_end:]
+
+
+def tighten_svgs(html):
+    out, i = [], 0
+    while True:
+        j = html.find('<svg', i)
+        if j < 0: out.append(html[i:]); break
+        o = RH.outer_svg(html[j:])
+        if not o: out.append(html[i:]); break
+        out.append(html[i:j]); out.append(_tighten(o)); i = j + len(o)
+    return ''.join(out)
 
 
 def flexcells(html):
@@ -684,25 +734,25 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{L["title"]}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
     foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
-        inner = RH.stack_fracs(flexcells(inner))                # teacher: fractions are always stacked, never "4/6"
+        inner = RH.stack_fracs(tighten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
-            half, fits = _answers(c, G_, 76)
+            half, fits = _answers(c, G_, 84)
             if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
                 out.append([_num_space(_answers(c, G_, 164)[0], G_, avail=172, hmax=64)])
             else:
-                pend.append(_num_space(half, G_, avail=82, hmax=60))
+                pend.append(_num_space(half, G_, avail=84, hmax=60))
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
@@ -886,7 +936,11 @@ def _is_track(svg):
     _, sz = _cells(svg)
     if len(sz) < 4: return False
     w0, h0 = sz[0]
-    return sum(1 for w, h in sz if abs(w - w0) <= .15 * w0 and abs(h - h0) <= .15 * h0) >= 4
+    same = sum(1 for w, h in sz if abs(w - w0) <= .15 * w0 and abs(h - h0) <= .15 * h0)
+    if same < 4: return False
+    vb = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', head)
+    wide = vb and float(vb.group(1)) / max(float(vb.group(2)), 1) >= 3.2
+    return bool(wide) or same >= 20                    # a one-row track, or a 100 / 120 chart (not a ten frame)
 
 
 def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
@@ -906,9 +960,8 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
         hs, _ = _cells(svg)
         if not hs: return svg
         lo = D * Hh / min(hs)                                        # mm tall at the number space
-        if fill:
-            mh = min(avail * Hh / W, 1.6 * lo, hmax or 120)
-            mh = max(mh, min(lo, avail * Hh / W))
+        if fill:                     # plan at the number space only; the picture grows into the room left afterwards
+            mh = min(lo, hmax or 120, avail * Hh / W)
         else:
             mh = min(lo, 120)                                        # mm; never taller than 120 mm
             if mh * W / Hh > maxw: mh = maxw * Hh / W                # never wider than its space
@@ -1007,8 +1060,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.2 * t * g + 1.06 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
-        av = avail * .9                                                # room for rounding in the estimate
+            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+        av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
             if need(f) > av * 1.02: fits[0] = False

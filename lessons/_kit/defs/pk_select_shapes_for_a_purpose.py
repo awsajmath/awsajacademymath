@@ -95,7 +95,7 @@ L = dict(
              a="the blue circle (the only blue one)"),
         dict(stars=1, prompt="Circle the shape that does not belong.", svg=grid2([shp("tri", 90), shp("tri", 90), shp("tri", 90), shp("tri", 46)]),
              a="the small triangle (the only small one)"),
-        dict(stars=2, prompt="Circle the shape for the door.", svg=stack(gap_door(), opts(shp("tri", 84), shp("circle", 80), draw([P(rect(0, 0, 0.6, 1.1), "#7a4a24")], u=76)), gap=26),
+        dict(stars=2, prompt="Circle the shape for the door.", svg=side(gap_door(), opts(shp("tri", 84), shp("circle", 80), draw([P(rect(0, 0, 0.6, 1.1), "#7a4a24")], u=76)), gap=50),
              a="the tall rectangle (on the right)"),
         dict(stars=3, prompt="Draw a shape for the tent.", svg=gap_tent(), a="a triangle drawn in the space"),
     ],

@@ -83,9 +83,9 @@ L = dict(
              a="a circle"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find the face of the cube. 2. Find the circle print shape.",
-             svg=side(solid3("cube", 140, "red"), F(flat("circle", 110, PAINT)), gap=90), work="",
-             a="a square; the cylinder or the cone"),
+        dict(wide=True, prompt="1. Show a face of the cube. 2. Circle the shape that made the circle print.", multistep=False,
+             svg=side(solid3("cube", 140, "red"), F(flat("circle", 110, PAINT)), row_fit([solid3("cuboid", 120, "orange"), solid3("cone", 120, "blue")], cw=120, ch=120, gap=40), gap=60), work="",
+             a="a square face; the cone (its flat face is a circle)"),
     ],
 )
 L["warm4"] = [
@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Thinks only one shape makes a circle:</b> “Could another shape have made it? Try the cone.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real shapes and paint or dough on the tables to check. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: cube gives a square, cylinder gives a circle. Leave the matching (★★) and drawing (★★★) until those are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, show me or point)</h4><ul><li>“Point to a face on your cube. This shape has a ___ face.” (square)</li><li>“Which 3-D shape made this circle footprint?” (cylinder or cone)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, show me or point)</h4><ul><li>“Point to a face on your cube. This shape has a ___ face.” (square)</li><li>“Which 3-D shape made this circle footprint?” (the cone; a cylinder could too)</li></ul>
 <h4>Show call</h4><p>Show a rectangle print. “Which shape made this? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“This shape is a ___.” “This shape has a ___ face.” “I can see a ___ on the ___.”</p>
@@ -214,10 +214,10 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we name a face. We find a circle print.",
-        steps=["Point to a face on the cube.", "Say: “This shape has a square face.”", "Look at the circle print.", "Say: “The cylinder or the cone.”"],
+        steps=["Point to a face on the cube.", "Say: “This shape has a square face.”", "Look at the circle print.", "Circle the cone: its face is a circle."],
         tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
         point="Name the 2-D face of a solid; match a print to a solid and say why.",
-        reveals="Says “square” (not “cube”) and names the cylinder or cone. Note who names the solid for the face.",
+        reveals="Says “square” (not “cube”) and circles the cone. Note who names the solid for the face.",
         ell="Frame: “This shape has a ___ face.”", tier2="Allow real shapes and a print to check.",
         watch="Saying “cube” for the face. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g

@@ -12,7 +12,7 @@ import svg
 B = "btn_"
 
 
-def hoops_btns(a, b, s=64, w=250, h=150):
+def hoops_btns(a, b, s=58, w=340, h=150):
     return side(hoop([(B + k, c) for k, c in a], w=w, h=h, s=s), hoop([(B + k, c) for k, c in b], w=w, h=h, s=s), gap=36)
 
 
@@ -35,7 +35,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Find all the red buttons.{V(btns([("round4", RED, 1), ("round4", BLU, 1), ("round2", RED, 1), ("round2", YEL, 1)], s=80))}', a="the 2 red buttons", slide="Find all the red buttons."),
-        dict(q=f'Show me: the same or different?{V(btns([("round4", BLU, 1), ("square4", BLU, 1)], s=100, gap=60))}', a="different shape, same color", slide="Show me: the same or different?"),
+        dict(q=f'Compare the buttons. Same or different?{V(btns([("round4", BLU, 1), ("square4", BLU, 1)], s=100, gap=60))}', a="different shape, same color", slide="Compare the buttons. Same or different?"),
     ],
     intro=dict(
         vocab=[("sort", "put things that are the same together"), ("way", "how we sort: color, size, shape"), ("another", "one more, a new one")],
@@ -47,8 +47,8 @@ L = dict(
         dict(prompt="How have the buttons been sorted?", svg=hoops_btns([("round4", RED), ("heart2", RED), ("square4", RED)], [("square2", GRN), ("round2", PUR), ("star2", YEL), ("round4", BLU)]),
              a="by color: red and not red",
              notes="Show the mix of buttons, then the two hoops. ASK: 'How have I sorted them?' Point to the red hoop. SAY: 'I sorted by color. These are red. These are not red.'"),
-        dict(prompt="The same buttons. Sorted another way.", svg=side(hoop([(B + "round4", RED), (B + "square4", RED), (B + "round4", BLU)], w=250, h=150, s=78),
-                                                                       hoop([(B + "round2", PUR), (B + "star2", YEL), (B + "heart2", RED), (B + "square2", GRN)], w=250, h=150, s=50), gap=36),
+        dict(prompt="The same buttons. Sorted another way.", svg=side(hoop([(B + "round4", RED), (B + "square4", RED), (B + "round4", BLU)], w=320, h=150, s=74),
+                                                                       hoop([(B + "round2", PUR), (B + "star2", YEL), (B + "heart2", RED), (B + "square2", GRN)], w=320, h=150, s=50), gap=36),
              a="by size: big and small",
              notes="Tip the buttons out and sort again. SAY: 'Now I sort by size. These are big. These are small.' SAY: 'The same buttons. Another way.'"),
     ],

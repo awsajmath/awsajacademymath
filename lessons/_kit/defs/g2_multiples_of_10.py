@@ -1,9 +1,10 @@
 """G2 · Multiples of 10.
 Sources: WRM Y3 Spring Block 1 Step 1 teaching slides, worksheet, TA pre-teach, answers, true or false and its
 Guide D teaching guide (Curriculum Hub). Pictures redrawn for SPED/ELL: boxes of 10, tens counters on ten frames,
-big number tracks and lines, US dimes."""
+big number tracks and lines, 10 dh coins (Qatari money)."""
 import svg
-from lessons import BOX, SBOX, choices, _gd
+from lessons import BOX, SBOX, choices, coins_svg
+from defs._yb18 import gd as _gd
 from defs._g2_w09 import tf10, track, nl, coins, cards, sort_box, groups, frame, eqn, vis, story, roomy, WR
 
 L = dict(
@@ -14,20 +15,9 @@ L = dict(
     ican="I can find multiples of 10 and multiply by 10.",
     ccss="2.NBT.A.2, 3.NBT.A.3",
     wrm="WRM Year 3 · Spring Block 1 · Step 1",
-    warm_domains=["Time", "Shapes", "Mass", "Money"],
-    warm=[
-        dict(low=dict(q=f'Half past 7 is 7:{SBOX}', a="30", slide="Half past 7 is 7:___"),
-             high=dict(q=f'Quarter to 3 is 2:{SBOX}', a="45", slide="Quarter to 3 is 2:___")),
-        dict(low=dict(q=f'An octagon has {SBOX} vertices.', a="8", slide="An octagon has ___ vertices."),
-             high=dict(q=f'A cylinder has {SBOX} flat faces.', a="2", slide="A cylinder has ___ flat faces.")),
-        dict(low=dict(q=f'A bag of rice is 2 {SBOX}. g or kg?', a="kg", slide="A bag of rice is 2 ___. g or kg?"),
-             high=dict(q=f'An apple is 100 {SBOX}. g or kg?', a="g", slide="An apple is 100 ___. g or kg?")),
-        dict(low=dict(q=f'How much?<div class="vis">{coins([10, 1, 1])}</div><p class="big">{SBOX}¢</p>', a="12¢", slide="A dime and 2 pennies. How much?"),
-             high=dict(q=f'How much?<div class="vis">{coins([25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="40¢", slide="A quarter, a dime and a nickel. How much?")),
-    ],
     prereq=[
         dict(q=f'Count in 10s.<div class="vis">{track(["10", "20", "", "40", ""], w=58, h=44)}</div>', a="30, 50", slide="Count in 10s: 10, 20, ___, 40, ___"),
-        dict(q=f'<div class="vis">{svg.rod(10, 13)}</div><p class="big">1 ten = {SBOX} ones</p>', a="10", slide="1 ten = ___ ones"),
+        dict(q=f'<div class="vis">{svg.rod(10, 13)}</div><p class="big">1 ten =</p><p class="big">{SBOX} ones</p>', a="10", slide="1 ten = ___ ones"),
         dict(q=f'<div class="vis">{tf10(7, cell=26)}</div><p class="big">7 tens = {SBOX}</p>', a="70", slide="7 tens = ___"),
     ],
     intro=dict(
@@ -69,8 +59,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count in 10s. Fill the track.", svg=track(["200", "210", "", "230", "", "", "260"]),
              work="", a="220, 240, 250"),
-        dict(stars=1, prompt="How much money?", svg=coins([10, 10, 10, 10, 10, 10]),
-             work=eqn("6 × 10 = {B}¢"), a="60¢"),
+        dict(stars=1, prompt="How much money?", svg=coins_svg([10, 10, 10, 10, 10, 10]),
+             work=eqn("6 × 10 = {B} dh"), a="60 dh"),
         dict(stars=1, prompt="Circle the multiples of 10.", svg=cards([50, 65, 700, 120, 243, 510, 91, 302], w=70, per_row=4),
              work=frame(f'I know {BOX} is a multiple of 10 because {BOX}'), a="50, 700, 120, 510"),
         dict(stars=2, prompt="27 × 10. Use the ten frames.", svg=tf10(27, cell=30),
@@ -82,7 +72,7 @@ L = dict(
              work=eqn("42 × 10 = {B}") + eqn("10 × 35 = {B}") + eqn("{B} = 28 × 10"), a="420 · 350 · 280"),
         dict(stars=3, prompt="Fill in the missing numbers.", svg="",
              work=eqn("{B} × 10 = 230") + eqn("10 × {B} = 580"), a="23 · 58"),
-        dict(stars=3, prompt="Teddy saves $10 each week. How many weeks to save $120?", svg="",
+        dict(stars=3, prompt="Omar saves QR 10 each week. How many weeks to save QR 120?", svg="",
              work=eqn("10 × {B} = 120") + frame(f'{BOX} weeks'), a="10 × 12 = 120. 12 weeks"),
     ],
     exit=[
@@ -113,11 +103,11 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the tens, partner B says “___ × 10 = ___”; swap.</p>
 <h4>Watch for</h4><ul><li><b>Miscounts past 100:</b> “Finger on each mark: 90, 100, 110.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens counters and ten frames out.</p>
-<h4>Skip if overloaded</h4><p>Protect: spot multiples of 10 and × 10 with the model. Leave the ★★★ missing numbers and Teddy until × 10 is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: spot multiples of 10 and × 10 with the model. Leave the ★★★ missing numbers and the savings problem until × 10 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 × 10 = 240 (24 tens). Shows: × 10 with meaning.</li><li>Circle 70 and 300; they end in 0. Shows: spots and justifies.</li></ul>
 <h4>Show call</h4><p>Show 110 and 101. “Which is a multiple of 10? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“I know ___ is a multiple of 10 because it ends in 0.” “___ × 10 = ___.” “___ tens is ___.”</p><h4>Support</h4><p>Tens counters, ten frames, dimes and a hundred square.</p>""",
+<h4>Sentence stems</h4><p>“I know ___ is a multiple of 10 because it ends in 0.” “___ × 10 = ___.” “___ tens is ___.”</p><h4>Support</h4><p>Tens counters, ten frames, 10 dh coins and a hundred square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a can (cylinder) and real coins on the table.")
 L["learn_guide"] = _gd(point="A multiple of 10 is made of only tens. It ends in 0.",
@@ -184,12 +174,12 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “After 210 comes ___.”",
         tier2="Point to each box and count aloud with a partner.",
         watch="Writing 2100 for 210 or 300 for 220. Response: “Say it: two hundred and twenty.”"),
-    _gd(point="Dimes: each is 10¢, so count in tens.",
-        steps="1. Touch each dime. 2. Count “10, 20, 30 …”. 3. Write the ¢.",
-        tell="“Each dime is 10 cents. Count in tens.”",
-        ell="Pre-teach “dime” = 10¢. Frame: “6 dimes is ___ cents.”",
-        tier2="Give 6 real dimes to move as you count.",
-        watch="Writing 6¢. Response: “Each dime is 10¢. Count in tens.”"),
+    _gd(point="Each coin is 10 dh, so count in tens.",
+        steps="1. Touch each coin. 2. Count “10, 20, 30 …”. 3. Write dh.",
+        tell="“Each coin is 10 dirhams. Count in tens.”",
+        ell="Pre-teach “dirham”. Frame: “6 coins of 10 dh is ___ dirhams.”",
+        tier2="Give 6 plain 10 dh coins to move as you count.",
+        watch="Writing 6 dh. Response: “Each coin is 10 dh. Count in tens.”"),
     _gd(point="A multiple of 10 ends in 0.",
         steps="1. Look at the last digit. 2. Is it 0? Circle it. 3. Write the stem for one.",
         tell="“Look only at the LAST digit. 302 has a 0, but it ends in 2.”",
@@ -221,12 +211,12 @@ for p, g in zip(L["youdo"], [
         tier2="Build 230 with tens counters on ten frames and count them.",
         watch="Writing 230 or 2300. Response: “What times 10 is 230? How many tens?”",
         reveals="Whether × 10 can be reversed."),
-    _gd(point="$120 is 12 tens: 12 weeks.",
-        steps="1. Each week is $10. 2. Count in tens to 120. 3. Count the weeks.",
+    _gd(point="QR 120 is 12 tens: 12 weeks.",
+        steps="1. Each week is QR 10. 2. Count in tens to 120. 3. Count the weeks.",
         tell="“Each 10 is one week. 120 is 12 tens.”",
         ell="Pre-teach “saves” and “week”. Frame: “It takes ___ weeks.”",
         tier2="Put one tens counter down for each week while counting 10, 20 … 120.",
-        watch="Answering $120. Response: “The question asks how many weeks.”",
+        watch="Answering QR 120. Response: “The question asks how many weeks.”",
         reveals="Uses × 10 in a money story."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -241,3 +231,33 @@ for p, g in zip(L["exit"], [
         watch="Circling 806. Response: “What is the last digit?”",
         reveals="Identifies and justifies multiples of 10."),
 ]): p["guide"] = g
+
+# ---------- yb19 upgrade (24 Nov): 4-box spaced warm-up, student line, intro and tools on every problem ----------
+from defs._yb19 import upgrade, E, calc, Wm, wq, big  # noqa: E402
+
+WARM4 = [
+    calc("63 + 20 =", "83", "Addition", "fluency"),
+    Wm(big("3 × 4 = {B}"), "12", "3 × 4 = ___", "Multiplication", "last week"),
+    Wm(big("An octagon has {B} vertices."), "8", "An octagon has ___ vertices.", "Shape", "last month"),
+    Wm(big("Half past 7 is 7:{B}"), "30", "Half past 7 is 7:___", "Time", "last term"),
+]
+TF = lambda n: {"k": "tenframe", "count": 10, "frames": 2}
+HS = {"k": "hundred", "multiples": 10}
+MC = {"k": "multchart", "col": 10}
+NL = lambda a, b: {"k": "numberline", "from": a, "to": b, "step": 10, "labels": "all"}
+upgrade(L, {
+    "prereq": [E("In this problem we count in 10s.", NL(0, 60)), E("In this problem we count the ones in 1 ten.", {"k": "bundles", "tens": 1, "ones": 0}),
+               E("In this problem we change tens into a number.", {"k": "bundles", "tens": 7, "ones": 0})],
+    "ido": [E("In this problem we count eggs in boxes of 10.", {"k": "equalgroups", "groups": 3, "each": 10, "item": "eggs"}, MC),
+            E("In this problem we multiply 16 by 10.", {"k": "bundles", "tens": 16, "ones": 0}, MC),
+            E("In this problem we sort multiples of 10.", HS)],
+    "wedo": [E("In this problem we count in 10s on a track.", NL(50, 120)), E("In this problem we fill a number line.", NL(90, 150)),
+             E("In this problem we multiply 18 by 10.", {"k": "bundles", "tens": 18, "ones": 0}),
+             E("In this problem we find how many packs.", {"k": "equalgroups", "groups": 4, "each": 10, "item": "pencils"})],
+    "youdo": [E("In this problem we count in 10s past 200.", NL(200, 260)), E("In this problem we count 10 dh coins.", {"k": "coins", "coins": [10, 10, 10, 10, 10, 10]}),
+              E("In this problem we circle the multiples of 10.", HS), E("In this problem we multiply 27 by 10.", {"k": "bundles", "tens": 27, "ones": 0}),
+              E("In this problem we fill a number line.", NL(300, 400)), E("In this problem we complete × 10 facts.", MC),
+              E("In this problem we find the missing number.", MC), E("In this problem Omar saves money each week.", NL(0, 120), MC)],
+    "exit": [E("In this problem we use ten frames.", {"k": "bundles", "tens": 24, "ones": 0}), E("In this problem we circle multiples of 10.", HS)],
+}, WARM4, "In this lesson we will find multiples of 10. A multiple of 10 is made of only tens, so it ends in 0.",
+   "Use rods for 63 + 20; draw 3 groups of 4; trace an octagon and count; show half past 7 on a clock.")

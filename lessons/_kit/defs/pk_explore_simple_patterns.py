@@ -46,8 +46,8 @@ L = dict(
              high=dict(q=f'Circle all the red buttons.{V(_w(row([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL)], s=64, gap=20)))}', a="the 2 red buttons", slide="Circle all the red buttons.")),
     ],
     prereq=[
-        dict(q=f'What shape is it?{V(side(one("star", 110, YEL), one("circle", 110, BLU), gap=60))}', a="a star; a circle", slide="What shape is it?"),
-        dict(q=f'Show me: copy me. Clap, jump.{V(actions(["clap", "jump"], s=100))}', a="the child claps, then jumps", slide="Show me: copy me. Clap, jump."),
+        dict(q=f'Circle the star.{V(side(one("circle", 110, BLU), one("star", 110, YEL), gap=60))}', a="the star (on the right)", slide="Circle the star. Then name the other shape."),
+        dict(q=f'Copy me: clap, jump.{V(actions(["clap", "jump"], s=100))}', a="the child claps, then jumps", slide="Copy me: clap, jump."),
     ],
     intro=dict(
         vocab=[("pattern", "the same thing again and again"), ("spotty", "lots of spots"), ("stripy", "lots of stripes")],
@@ -125,7 +125,7 @@ L["warm_guide"] = _gd(intro="We start with capacity and sorting.", point="Warm-u
                       ell="Say “holds more” and “red”, children repeat.", tier2="Show a real bucket and cup.",
                       watch="Circling the mug (it is nearer). Response: “Which can more go into?”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Look. What shape is it?", steps=["Point to the star: “a star”.", "Point to the circle: “a circle”."],
+    _gd(intro="In this problem we find the star.", steps=["Point to each shape.", "Find the star: circle it.", "Name the other shape: “a circle”."],
         point="Name shapes first, so we can see them repeat in patterns.", say="“What shape is it? How do you know?”", ell="Frame: “It is a ___.”",
         tier2="Give shape cards to hold.", watch="Naming the color only. Response: “Yes, yellow. What shape? Look at its points.”"),
     _gd(intro="Copy me: clap, jump.", steps=["Watch me: clap, jump.", "Your turn: clap, jump."],
