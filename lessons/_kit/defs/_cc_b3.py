@@ -156,7 +156,7 @@ def cmpbars(a, b_, la, lb, name_a="", name_b="", diff="?", w=440, h=56, fs=26, n
 
 # ---------------------------------------------------------------- area
 def area(rows, cols, s=40, grid=True, top=None, left=None, split=None, fills=(C1, C2), fill="white", write=False,
-         ptop=None, unit_sq=False, hsplit=None):
+         ptop=None, unit_sq=False, hsplit=None, inner=None, plabels=None):
     """A rows × cols rectangle. grid=True draws the unit squares. top / left: side length labels ("6 cm").
     split=k: a thick line after column k, the two parts colored with fills; ptop=(label1, label2) labels each part's
     top side. hsplit=k: a thick line after row k (left labels via left=(label1, label2)).
@@ -189,6 +189,10 @@ def area(rows, cols, s=40, grid=True, top=None, left=None, split=None, fills=(C1
         b += T(lx - 10, ty + hsplit * s + (rows - hsplit) * s / 2 + 9, left[1], fs, anchor="end")
     elif left is not None:
         b += T(lx - 10, ty + H / 2 + 9, left, fs, anchor="end")
+    if inner:
+        b += T(lx + W / 2, ty + H / 2 + 10, inner, 26)
+    if plabels and split is not None:
+        b += T(lx + split * s / 2, ty + H / 2 + 10, plabels[0], 26) + T(lx + split * s + (cols - split) * s / 2, ty + H / 2 + 10, plabels[1], 26)
     WW = lx + W + 10
     if unit_sq:
         b += f'<rect x="{WW + 20}" y="{ty + H - s}" width="{s}" height="{s}" fill="#fff6c9" stroke="{INK}" stroke-width="2"/>'
