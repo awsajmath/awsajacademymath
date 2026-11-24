@@ -1,6 +1,16 @@
 {
  "lessons": [
   {
+   "id": "G1_10_more_10_less",
+   "grade": "G1",
+   "title": "10 more, 10 less",
+   "path": "lessons/g1-10-more-10-less/",
+   "sheet": "lessons/g1-10-more-10-less/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
+   "ccss": "1.NBT.C.5"
+  },
+  {
    "id": "G1_Add_and_subtract_10s",
    "grade": "G1",
    "title": "Add and subtract 10s",
@@ -109,6 +119,26 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 7",
    "ccss": "1.G.A.1, K.G.B.4"
+  },
+  {
+   "id": "G1_Subtract_1digit_from_2digit_across_10",
+   "grade": "G1",
+   "title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+   "path": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/",
+   "sheet": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 12",
+   "ccss": "1.OA.C.6, 2.NBT.B.5"
+  },
+  {
+   "id": "G1_Subtract_from_a_10",
+   "grade": "G1",
+   "title": "Subtract from a 10",
+   "path": "lessons/g1-subtract-from-a-10/",
+   "sheet": "lessons/g1-subtract-from-a-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
+   "ccss": "1.OA.C.6, 2.NBT.B.5"
   },
   {
    "id": "G1_Subtract_two_2digit_across_10",
