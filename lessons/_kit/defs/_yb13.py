@@ -203,7 +203,8 @@ def sketch_rect(pts, fill="#cfe3f5", poly=None, labs=(), w=430, h=300, fs=24):
     xmax = max(p[0] for p in pts) * 1.25 + 1
     ymax = max(p[1] for p in pts) * 1.25 + 1
     L, Tp, B = 34, 26, 34
-    X = lambda v: L + v / xmax * (w - L - 24)
+    x0 = 70                                   # room for labels left of the shape
+    X = lambda v: L + x0 + v / xmax * (w - L - x0 - 24)
     Y = lambda v: Tp + (h - Tp - B) - v / ymax * (h - Tp - B)
     b = ""
     if poly:
@@ -267,3 +268,29 @@ def pboxes(labels, bh=84, fs=40, gap=14, cols=None):
     cols = cols or (2 if len(labels) > 3 else 1)
     cs = [vstack(*[pbox(l, bh, fs) for l in labels[i::cols]], gap=gap, center=False) for i in range(cols)]
     return cs[0] if cols == 1 else hstack(*cs, gap=30, top=True)
+
+
+def sized(s, k=4.0):
+    """mark a picture so the sheet prints it about k grade-box-heights tall: an invisible explicit write-in cell
+    (data-cell) of height H / k. Used on grids students plot on (they have no boxes of their own)."""
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', s)
+    W, H = float(m.group(1)), float(m.group(2))
+    h = H / k
+    cell = f'<rect data-cell="1" x="0" y="0" width="{min(W, h * 1.5):.1f}" height="{h:.1f}" fill="white" stroke="none" opacity="0"/>'
+    i = s.index('>') + 1
+    return WR(s[:i] + cell + s[i:])
+
+
+def plotgrid(xmax=8, ymax=8, cell=34, k=4.0, **kw):
+    """a grid students plot on, sized about k box heights tall on the sheet."""
+    return sized(grid_plus(xmax, ymax, cell=cell, write=True, **kw), k)
+
+
+def given(items, fs=40, gap=18):
+    """points to plot as text rows: items = [(label, x, y)]; x in blue, y in red."""
+    rows = []
+    for lab, x, y in items:
+        b = (f'<text x="4" y="{fs}" {F} font-size="{fs}" font-weight="700" fill="{INK}">{lab}{" " if lab else ""}('
+             f'<tspan fill="{XC}">{x}</tspan>, <tspan fill="{YC}">{y}</tspan>)</text>')
+        rows.append(svg._svg(round((len(str(lab)) + len(str(x)) + len(str(y)) + 6) * fs * 0.56), round(fs * 1.3), b))
+    return vstack(*rows, gap=gap, center=False)
