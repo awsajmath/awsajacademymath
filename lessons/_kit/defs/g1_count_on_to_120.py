@@ -24,8 +24,8 @@ L = dict(
     wrm="Custom CCSS lesson · #13",
     warm_domains=["Money", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60)}', a="10 dh", slide="Which coin is worth more: 1 dh or 10 dh?"),
-             high=dict(q=f'Circle the group with more money.{coins_svg([[1, 1, 1, 1], [5]], sep=60)}', a="5 dh (more than 4 dh)", slide="Which is more money: four 1 dh coins or one 5 dh coin?")),
+        dict(low=dict(q=f'Circle the coin worth more.{coins_svg([[1], [10]], sep=60, grade="Grade 1")}', a="10 dh", slide="Which coin is worth more: 1 dh or 10 dh?"),
+             high=dict(q=f'Circle the group with more money.{coins_svg([[1, 1, 1, 1], [5]], sep=60, grade="Grade 1")}', a="5 dh (more than 4 dh)", slide="Which is more money: four 1 dh coins or one 5 dh coin?")),
         dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
              high=dict(q=f'<p class="big">9 + 5 = {SBOX}</p>', a="14", slide="9 + 5 = ___")),
         dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a door", "a chair"])}', a="a door", slide="Which is taller: a door or a chair?"),

@@ -261,9 +261,10 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .warmrow.w4 .cell.hasgrid { display: flex; }
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
-.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 9mm 1mm; text-align: center; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 3mm; top: 2mm; float: none; }
@@ -429,8 +430,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     prompt: an optional short instruction printed small above the problem."""
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
-    w = max(_em(_text(text)), 2) * 1.18
-    f = min(.62 * H_, (avail - 20) / w)                                # type: big, but the line fits the band
+    w = max(_em(_text(text)), 2) * 1.12
+    f = min(.62 * H_, (avail - 13) / w)                                # type: big, but the line fits the band
     rows = calc_rows(_text(text))
     band = f * 1.3 + 4 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
@@ -466,8 +467,9 @@ def _cell(p, n, cls='', stars=None):
         if o and wk.startswith(f'<div class="vis">{o}</div>'):
             rest = wk[len(f'<div class="vis">{o}</div>'):]
             st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+            rest = _answers(rest, GRADE, 94)[0]
             return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
-                    f'<div class="pw"><div class="vis">{o}</div><div class="pwork">{rest}</div></div></div>')
+                    f'<div class="pw pwr"><div class="vis">{o}</div><div class="pwork">{rest}</div></div></div>')
     if p.get('wide') and p.get('img'):        # full-width picture problem: picture left, writing right, both grow
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
@@ -561,7 +563,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
-        if _needs_full(_num_space(c, G_), G_):            # Tim, Q2: a whole row only when the picture needs it
+        if _half_too_small(c, G_):                         # Tim, Q2: a whole row only when the picture needs it
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             c = _answers(gridify(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'), G_, 176, .72, True)[0]
             wc.append(_num_space(c, G_, avail=176, hmax=48))
@@ -578,7 +580,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
         if RH.is_calc(p):
-            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=38 if WIDE_CHK >= 0 else 60)
+            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=45 if WIDE_CHK >= 0 else 60)
         q = _vis(_pull(p['q']))
         wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
         narrow = WIDE_CHK >= 0 and not wide
@@ -732,6 +734,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             if re.search(r'[+×]', txt): nd += 1
             bw = _box_em(nd)
             nb = len(_BOXT.findall(u))
+            bwf = max(bw, .75 * H_ / F) if nb else bw               # boxes never print under 3/4 of the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1):
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
@@ -739,7 +742,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bw + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
                 out.append(f'<span class="u wd">{u}</span>')
             else:
-                w = _em(txt) + nb * (bw + .3)
+                w = _em(txt) + nb * (bwf + .3)
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd' in o for o in out)
@@ -789,6 +792,21 @@ def _split_top(inner):
         cur += inner[i]; i += 1
     flush()
     return out
+
+
+def _half_too_small(cell, grade, half=84):
+    """Warm-up (Tim, Q2): a box takes the whole row only when its picture needs it: a picture whose write-in cells would
+    print under the grade's number space at half the width, or one far wider than tall."""
+    D = NUM_SPACE.get(grade, 9)
+    for m in re.finditer(r'<svg\b.*?</svg>', cell, re.S):
+        svg = m.group(0)
+        vb = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', svg[:svg.index('>') + 1])
+        if not vb: continue
+        W, Hh = float(vb.group(1)), float(vb.group(2))
+        hs, _ = _cells(svg)
+        if hs and min(hs) * half / W < D: return True
+        if W / Hh > 5: return True
+    return False
 
 
 def _needs_full(cell, grade=None):

@@ -23,7 +23,8 @@ def choices(nums):
 
 # Qatari money (Tim, 24 Nov, Q7 and Q8): generic riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh; 100 dh = QR 1),
 # plain circles and notes, no real designs. No $, ¢, cents, dollars or US coin names anywhere.
-# Amounts: up to Grade 2 write the small unit ("120 dirhams"); from Grade 3 write riyals with dirhams ("QR 1.20").
+# Amounts: up to Grade 2 write the small unit ("120 dirhams"; coins "25 dh"); from Grade 3 write riyals ("QR 1.20", "QR 0.75";
+# coins show the riyal decimal "0.25") (Tim, 24 Nov).
 # One neutral color scheme on purpose (Tim): plain light-gray circles and plain light-gray rectangles with only the value,
 # never the real Qatari coin or note colors, portraits, emblems or patterns. Bigger coins for bigger values, nothing else.
 _COIN = {1: 25, 5: 27, 10: 28, 25: 30, 50: 32}
@@ -43,18 +44,25 @@ def _gnum(grade):
 def money(amount_dirhams, grade, short=False):
     """The written form of an amount in dirhams for a grade.
     money(25, 'Grade 1') -> '25 dirhams'; money(120, 'Grade 2') -> '120 dirhams'; money(120, 'Grade 3') -> 'QR 1.20';
-    money(2000, 'Grade 5') -> 'QR 20'; money(1, 'K') -> '1 dirham'; short=True writes 'dh' ('25 dh')."""
+    money(2000, 'Grade 5') -> 'QR 20'; money(75, 'Grade 3') -> 'QR 0.75'; money(1, 'K') -> '1 dirham';
+    short=True writes 'dh' ('25 dh') up to Grade 2."""
     n = int(round(amount_dirhams))
-    if _gnum(grade) >= 3 and n >= 100:
+    if _gnum(grade) >= 3:                       # from Grade 3 coins read as riyal decimals, so amounts are in QR (QR 0.75)
         r, d = divmod(n, 100)
         return f'QR {r:,}' if d == 0 else f'QR {r:,}.{d:02d}'
     if short: return f'{n:,} dh'
     return f'{n:,} dirham' + ('' if n == 1 else 's')
 
 
-def coins_svg(groups, gap=14, sep=34):
+def coin_label(v, grade=None):
+    """The text on a coin: K to G2 whole dirhams ("25 dh"); from Grade 3 riyal decimals ("0.25") (Tim, 24 Nov)."""
+    return f'{v / 100:.2f}' if grade is not None and _gnum(grade) >= 3 else f'{v} dh'
+
+
+def coins_svg(groups, gap=14, sep=34, grade=None):
     """Plain dirham coins: one neutral gray, only the value ("25 dh"), no real designs or colors. groups: a list of dirham values, or a list
-    of such lists (groups drawn apart, e.g. to circle one). A value of 100 or more is drawn as a plain QR note."""
+    of such lists (groups drawn apart, e.g. to circle one). A value of 100 or more is drawn as a plain QR note.
+    grade: K to G2 (or None) label "25 dh"; Grade 3 and up label the riyal decimal "0.25"."""
     if groups and not isinstance(groups[0], (list, tuple)): groups = [groups]
     x, parts, H = 6, [], 70
     for gi, g in enumerate(groups):
@@ -64,7 +72,7 @@ def coins_svg(groups, gap=14, sep=34):
                 parts.append(_note(x, (H - h) / 2, v // 100, w, h)); x += w + gap; continue
             r = _COIN.get(v, 30)
             parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{COIN_FILL}" stroke="#333" stroke-width="2"/>'
-                         f'<text x="{x + r}" y="{H / 2 + 5.5}" font-size="15" font-family="Andika" font-weight="700" text-anchor="middle">{v} dh</text>')
+                         f'<text x="{x + r}" y="{H / 2 + 5.5}" font-size="15" font-family="Andika" font-weight="700" text-anchor="middle">{coin_label(v, grade)}</text>')
             x += 2 * r + gap
         x += sep - gap if gi < len(groups) - 1 else -gap
     W = x + 6
@@ -89,9 +97,9 @@ def notes_svg(groups, gap=14, sep=34, w=110, h=58):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:14mm">{"".join(parts)}</svg>'
 
 
-def money_svg(notes=(), coins=(), gap=14):
+def money_svg(notes=(), coins=(), gap=14, grade=None):
     """Notes then coins in one row: money_svg([1], [25, 10]) draws a QR 1 note, a 25 dh coin and a 10 dh coin."""
-    return coins_svg([*(v * 100 for v in notes), *coins], gap=gap)
+    return coins_svg([*(v * 100 for v in notes), *coins], gap=gap, grade=grade)
 
 
 def track_html(cells):

@@ -107,8 +107,22 @@ def col(a, op, b, c=None, fs=56, pic=None, blank=None):
         H = ly + fs + 18
     s = svg._svg(round(xr + 18), round(H), body)
     if pic:
-        s = svg.side_by_side(pic, s, gap=34)
+        s = cstack(pic, s, gap=14)
     return W(s) if (c is None or blank) else s
+
+
+def cstack(*svgs, gap=10):
+    """pictures one above the other, each centered."""
+    import re
+    dims = [(float(re.search(r'width="([\d.]+)"', x).group(1)), float(re.search(r'height="([\d.]+)"', x).group(1))) for x in svgs]
+    Wd = max(d[0] for d in dims)
+    parts, y = "", 0
+    for x, (w, h) in zip(svgs, dims):
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', x)
+        vb = re.search(r'viewBox="([^"]+)"', x).group(1)
+        parts += f'<svg x="{(Wd-w)/2:.1f}" y="{y}" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        y += h + gap
+    return svg._svg(round(Wd), round(y - gap), parts)
 
 
 def cols(*sums, gap=60, fs=58):

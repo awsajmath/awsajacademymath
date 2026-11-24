@@ -23,9 +23,9 @@ W4, WARM = w4([
          strand="Shape", when="last term"),
     dict(q=f'Circle the <b>bigger</b> number.{choices([4, 7])}', a="7", slide="Circle the bigger number: 4 or 7.",
          strand="Compare", when="last term"),
-    dict(q=f'Count. How many?{vis(svg.ten_frame(8, cell=24))}{big("{B}")}', a="8", slide="Count the counters. How many?",
+    dict(q=f'Count the dots.{vis(svg.dots(8, per_row=4, r=10, gap=28))}{big("{B}")}', a="8", slide="Count the dots. How many?",
          strand="Counting", when="fluency"),
-    dict(q=f'Count forwards.{vis(svg.track([47, 48, 49, ""], w=44, h=38))}', a="50", slide="Count forwards: 47, 48, 49, ___",
+    dict(q=f'Count forwards.{big("47, 48, 49, {B}")}', a="50", slide="Count forwards: 47, 48, 49, ___",
          strand="Number order", when="last month"),
 ])
 

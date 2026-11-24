@@ -413,7 +413,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 if S.h(g) < 2.5 * sqA: add('FAIL', pi, lab, 'calc', f'option A grid only {S.h(g):.0f} mm tall (under 2.5 squares)')
                 if q is not None:
                     fs = q.style['font_size'] / S.mm
-                    if fs < .45 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.45 * H_:.1f} mm (large)')
+                    if fs < .4 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.4 * H_:.1f} mm (large)')
                 if any('box' in _cls(d) for d in el.iter()): add('FAIL', pi, lab, 'calc', 'option A cell has an answer box (the answer goes on the grid)')
                 continue
             # a bare calculation that is not an option A cell

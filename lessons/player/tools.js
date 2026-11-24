@@ -565,21 +565,22 @@
 
   /* ========== 7. Money: Qatari riyals and dirhams, plain circles and notes (no real designs) ========== */
   // coins are circles with the amount written in (1, 5, 10, 25, 50 dh); notes are plain rectangles (QR 1, 5, 10, 50, 100,
-  // 200, 500); 100 dh = QR 1. Amounts are written for the grade (Tim, 24 Nov): up to Grade 2 in dirhams ("120 dirhams");
-  // from Grade 3 riyals with dirhams ("QR 1.20"), and under 100 dh in dirhams ("75 dirhams").
+  // 200, 500); 100 dh = QR 1. Amounts are written for the grade (Tim, 24 Nov): up to Grade 2 in dirhams ("120 dirhams",
+  // coins read "25 dh"); from Grade 3 in riyals ("QR 1.25", "QR 0.75"), coins read the riyal decimal ("0.25").
+  // One neutral color for every coin and note: generic, never the real Qatari colors or designs.
   const COIN_SIZE = { 1: 60, 5: 68, 10: 76, 25: 86, 50: 96 };
-  const COIN_BG = { 1: '#e3a77e', 5: '#c9cdd2', 10: '#e8d27a', 25: '#b9c6d6', 50: '#a9d0b5' };
-  const NOTE_BG = { 1: '#cfe8c9', 5: '#d6e4f7', 10: '#f7e3c6', 50: '#f6d0d0', 100: '#d4efe9', 200: '#e8d5f2', 500: '#f2e6b8' };
+  const COIN_FILL = '#e9e9e9', NOTE_FILL = '#f2f2f2';
   const DH_COINS = [1, 5, 10, 25, 50], QR_NOTES = [1, 5, 10, 50, 100, 200, 500];
   const OLD_COIN = { p: 1, n: 5, d: 10, q: 25, h: 50 };  // old letter codes still work (as dirham coins)
   const gradeNum = g => { const m = String(g == null ? '' : g).match(/(\d)/); return m ? +m[1] : 0; };   // PK4, K -> 0
   // one item from 25, "25 dh", "25 dirhams", "q", or a note "QR 5" (old "$5" / "25¢" are read as QR 5 / 25 dh)
   function coinOf(c) {
+    if (typeof c === 'number' && c > 0 && c < 1) c = Math.round(c * 100);   // a riyal decimal coin: 0.25 -> 25 dh
     if (typeof c === 'number') return c > 0 ? (c >= 100 && c % 100 === 0 ? { v: c, note: true } : { v: Math.round(c) }) : null;
     const s = String(c).trim().toLowerCase();
     if (OLD_COIN[s]) return { v: OLD_COIN[s] };
     if (/\$|qr|riyal/.test(s)) { const n = num(s.replace(/qr|riyals?/g, '')); return n > 0 ? { v: Math.round(n * 100), note: Number.isInteger(n) } : null; }
-    const n = num(s.replace(/dirhams?|dh|¢|c$/g, '')); return n > 0 ? coinOf(n) : null;
+    const n = num(s.replace(/dirhams?|dh|¢|c$/g, '')); return n > 0 ? coinOf(/dh|dirham|¢/.test(s) ? Math.round(n) : n) : null;
   }
   function coins(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({}, cfg, { rev: {} });
@@ -589,10 +590,11 @@
     let items = [];
     const mat = document.createElement('div'); mat.className = 'tk-mat'; f.view.appendChild(mat);
     const qr = r => 'QR ' + r.toLocaleString('en-US');
+    const coinTxt = v => G() >= 3 ? (v / 100).toFixed(2) : v + ' dh';     // the text on a coin for the grade
     // an amount in dirhams, written for the grade
     const money = dh => {
       dh = Math.round(dh);
-      if (G() >= 3 && dh >= 100) { const r = Math.floor(dh / 100), d = dh % 100; return 'QR ' + r.toLocaleString('en-US') + (d ? '.' + String(d).padStart(2, '0') : ''); }
+      if (G() >= 3) { const r = Math.floor(dh / 100), d = dh % 100; return 'QR ' + r.toLocaleString('en-US') + (d ? '.' + String(d).padStart(2, '0') : ''); }
       return dh.toLocaleString('en-US') + (dh === 1 ? ' dirham' : ' dirhams');
     };
     const setup = () => {
@@ -625,8 +627,8 @@
       mat.innerHTML = '';
       items.forEach((it, i) => {
         const d = document.createElement('div');
-        if (it.note) { d.className = 'tk-bill'; d.style.background = NOTE_BG[it.v / 100] || '#e4e4d4'; d.innerHTML = `<b>${esc(qr(it.v / 100))}</b>`; }
-        else { const s = COIN_SIZE[it.v] || 80; d.className = 'tk-coin'; d.style.cssText = `width:${s}px;height:${s}px;background:${COIN_BG[it.v] || '#d0d4d9'}`; d.innerHTML = `<b>${it.v}</b><small>dh</small>`; }
+        if (it.note) { d.className = 'tk-bill'; d.style.background = NOTE_FILL; d.innerHTML = `<b>${esc(qr(it.v / 100))}</b>`; }
+        else { const s = COIN_SIZE[it.v] || 80; d.className = 'tk-coin'; d.style.cssText = `width:${s}px;height:${s}px;background:${COIN_FILL}`; d.innerHTML = G() >= 3 ? `<b>${coinTxt(it.v)}</b>` : `<b>${it.v}</b><small>dh</small>`; }
         d.style.left = it.x + 'px'; d.style.top = it.y + 'px'; d.title = 'Drag to move. Double-click to take away.';
         let s = null;
         d.addEventListener('pointerdown', e => {
@@ -648,7 +650,7 @@
     const add = it => { const n = items.length; it.x = 20 + (n * 37) % 700; it.y = 230 + (n * 23) % 120; items.push(it); draw(); };
     function bank() {
       f.btns.innerHTML = '';
-      DH_COINS.forEach(v => btn(f.btns, '+ ' + v + ' dh', () => add({ v })));
+      DH_COINS.forEach(v => btn(f.btns, '+ ' + coinTxt(v), () => add({ v })));
       (G() >= 3 ? QR_NOTES : QR_NOTES.slice(0, 4)).forEach(v => btn(f.btns, '+ ' + qr(v), () => add({ v: v * 100, note: true })));
       btn(f.btns, 'Clear', () => { items = []; draw(); });
     }

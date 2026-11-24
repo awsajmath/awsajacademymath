@@ -321,6 +321,17 @@
    "ccss": "2.OA.B.2"
   },
   {
+   "id": "G2_Compare_units_inches_feet_yards_cm",
+   "grade": "G2",
+   "title": "Compare units: inches, feet, yards and centimetres",
+   "path": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+   "sheet": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/sheet.pdf",
+   "extra": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #15",
+   "ccss": "2.MD.A.2, 2.MD.A.3"
+  },
+  {
    "id": "G2_Complements_to_100",
    "grade": "G2",
    "title": "Complements to 100",
@@ -1678,9 +1689,20 @@
    "title": "Copy and continue simple patterns",
    "path": "lessons/pk-copy-and-continue-simple-patterns/",
    "sheet": "lessons/pk-copy-and-continue-simple-patterns/sheet.pdf",
-   "extra": "lessons/pk-copy-and-continue-simple-patterns/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Autumn Block 2 · Step 5",
+   "ccss": ""
+  },
+  {
+   "id": "PK_Create_simple_patterns",
+   "grade": "PK",
+   "title": "Create simple patterns",
+   "path": "lessons/pk-create-simple-patterns/",
+   "sheet": "lessons/pk-create-simple-patterns/sheet.pdf",
+   "extra": "lessons/pk-create-simple-patterns/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 6",
    "ccss": ""
   },
   {
@@ -1712,6 +1734,17 @@
    "extra": "lessons/pk-match-objects/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 1 · Step 1",
+   "ccss": "K.MD.B.3 (readiness)"
+  },
+  {
+   "id": "PK_Match_pictures_and_objects",
+   "grade": "PK",
+   "title": "Match pictures and objects",
+   "path": "lessons/pk-match-pictures-and-objects/",
+   "sheet": "lessons/pk-match-pictures-and-objects/sheet.pdf",
+   "extra": "lessons/pk-match-pictures-and-objects/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 2",
    "ccss": "K.MD.B.3 (readiness)"
   },
   {

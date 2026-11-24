@@ -323,3 +323,23 @@ def attach(L, notes):
     for k, gs in notes.items():
         assert len(gs) == len(L[k]), (k, len(gs), len(L[k]))
         for p, g in zip(L[k], gs): p["guide"] = g
+
+
+def beads(n=6, s=70, cols=None, write=True):
+    """a string of n big beads (white to color, or colored)."""
+    W = n * (s + 10) + 40
+    body = f'<path d="M6,{s/2+6} L{W-6},{s/2+6}" stroke="{INK}" stroke-width="3"/><circle cx="8" cy="{s/2+6}" r="6" fill="{INK}"/>'
+    for i in range(n):
+        c = (cols[i] if cols and i < len(cols) else "white")
+        body += f'<circle cx="{26+s/2+i*(s+10)}" cy="{s/2+6}" r="{s/2}" fill="{c}" stroke="{INK}" stroke-width="2.6"/>'
+    out = svg._svg(W, s + 12, body)
+    return _w(out) if write else out
+
+
+def kebab(kinds, s=80):
+    """a fruit kebab: a stick with fruit pieces on it."""
+    W = len(kinds) * (s + 6) + 60
+    body = (f'<line x1="6" y1="{s/2+6}" x2="{W-4}" y2="{s/2+6}" stroke="#b07a3a" stroke-width="7" stroke-linecap="round"/>'
+            f'<polygon points="{W-4},{s/2+6} {W-22},{s/2} {W-22},{s/2+12}" fill="#b07a3a"/>')
+    body += "".join(pkpic(k, 30 + s / 2 + i * (s + 6), s / 2 + 6, s) for i, k in enumerate(kinds))
+    return svg._svg(W, s + 12, body)

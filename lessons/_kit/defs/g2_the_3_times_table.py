@@ -27,8 +27,8 @@ L = dict(
              high=dict(q=f'<p class="big">706 = 700 + {SBOX}</p>', a="6", slide="706 = 700 + ___")),
         dict(low=dict(q=f'<p class="big">9 + 4 = {SBOX}</p>', a="13", slide="9 + 4 = ___"),
              high=dict(q=f'<p class="big">38 + 5 = {SBOX}</p>', a="43", slide="38 + 5 = ___")),
-        dict(low=dict(q=f'How much money?{coins_svg([10, 10, 1, 1, 1])}<p class="big">{SBOX} dirhams</p>', a="23 dirhams", slide="10 dh + 10 dh + 1 dh + 1 dh + 1 dh = ___ dirhams"),
-             high=dict(q=f'How much money?{coins_svg([25, 10, 10])}<p class="big">{SBOX} dirhams</p>', a="45 dirhams", slide="25 dh + 10 dh + 10 dh = ___ dirhams")),
+        dict(low=dict(q=f'How much money?{coins_svg([10, 10, 1, 1, 1], grade="Grade 2")}<p class="big">{SBOX} dirhams</p>', a="23 dirhams", slide="10 dh + 10 dh + 1 dh + 1 dh + 1 dh = ___ dirhams"),
+             high=dict(q=f'How much money?{coins_svg([25, 10, 10], grade="Grade 2")}<p class="big">{SBOX} dirhams</p>', a="45 dirhams", slide="25 dh + 10 dh + 10 dh = ___ dirhams")),
         dict(low=dict(q=f'Which is <b>longer</b>?{choices(["50 minutes", "1 hour"])}', a="1 hour (60 minutes)", slide="Which is longer: 50 minutes or 1 hour?"),
              high=dict(q=f'<p class="big">half an hour = {SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
     ],
@@ -294,7 +294,7 @@ L["wedo"] = [L["wedo"][i] for i in (0, 1, 3, 2)]
 # when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
 L["warm4"] = [
     dict(q='<p class="big">9 + 6 =</p>', a="15", slide="9 + 6 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1])}</div><p class="frame">{BOX} dirhams</p>', a="47 dirhams",
+    dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="47 dirhams",
          slide="Count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),
     dict(q=f'Complete.<div class="vis">{svg.bar_model([65, (35, "?")], whole=100, unit=3.4)}</div><p class="frame">65 + {BOX} = 100</p>', a="35",
          slide="65 + ___ = 100", strand="Add and subtract", when="last month", calc=False),

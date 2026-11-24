@@ -27,7 +27,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the banana.{V(choose(["apple", "banana"], s=110, write=False))}', a="the banana (on the right)",
              slide="Circle the banana."),
-        dict(q=f'Color the cubes the same.{V(stack(train([RED, BLU], s=80), train([], s=80, blanks=2), gap=26))}', a="red, then blue",
+        dict(q=f'Color the cubes the same.{V(side(train([RED, BLU], s=80), train([], s=80, blanks=2), gap=60))}', a="red, then blue",
              slide="Color the cubes the same: red, blue."),
     ],
     intro=dict(

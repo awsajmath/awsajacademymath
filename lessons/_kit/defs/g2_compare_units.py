@@ -5,7 +5,7 @@ relate to the size of the unit; estimate in inches, feet, centimeters, meters), 
 Measuring Objects with a Ruler Customary Units" and "Length · 01 Measuring Objects with a Ruler Metric Units" (ideas
 only, every picture redrawn). Pictures: an object over an inch ruler and a centimeter ruler, objects under small and
 big cubes."""
-from lessons import BOX, SBOX, choices
+from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b2 import (measure, measure_two, cubes_vs, bm, frame, vis, finish, sheet_guide, warm_guide, poly)
 
 NL = lambda a, b, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(marks)}
@@ -22,7 +22,7 @@ L = dict(
     warm4=[
         dict(q=f'<p class="big">8 + 7 = {SBOX}</p>', a="15", slide="8 + 7 = ___", strand="Add and subtract", when="fluency", calc=True),
         dict(q=f'<p class="big">5 × 4 = {SBOX}</p>', a="20", slide="5 × 4 = ___", strand="Multiply", when="last month", calc=True),
-        dict(q=f'Write the number.<p class="big">3 hundreds 4 tens 6 ones = {SBOX}</p>', a="346", slide="3 hundreds 4 tens 6 ones = ___", strand="Place value", when="last term"),
+        dict(q=f'<p class="big">300 + 40 + 6 = {SBOX}</p>', a="346", slide="300 + 40 + 6 = ___", calc=True, strand="Place value", when="last term"),
         dict(q=f'<p class="big">46 + 27 = {SBOX}</p>', a="73", slide="46 + 27 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
@@ -65,7 +65,7 @@ L = dict(
              work=f'<p class="big">2 feet = {BOX} inches</p>', a="24"),
         dict(stars=2, prompt="The door is 2 yards tall. Circle: in feet, is the number bigger or smaller?",
              work=choices(["bigger", "smaller"]), a="bigger (2 yards = 6 feet)"),
-        dict(stars=3, prompt="Mariam's ribbon is 12 inches long. Write the length in feet.", svg=measure("ribbon", 12, "in", n=12, ppu=26),
+        dict(stars=3, prompt="Mariam's ribbon is 12 inches long. Write the length in feet.", svg=measure("ribbon", 12, "in", n=12, ppu=32),
              work=frame(f'{BOX} foot'), a="1 foot"),
         dict(stars=3, prompt="Circle the longer length.", work=choices(["3 feet", "1 yard", "the same"]), a="the same (3 feet = 1 yard)"),
     ],
@@ -101,7 +101,7 @@ L["guide"] = {
     "Sheet": sheet_guide("“It is ___ inches. It is about ___ centimeters.” “A small unit gives a big number.”", "Inch rulers, centimeter rulers, small and big cubes, a foot ruler and a yardstick."),
 }
 L["warm_guide"] = warm_guide(["add facts", "multiply", "place value", "add 2-digit numbers"], "Give counters for box 1 and base ten for boxes 3 and 4.")
-L["learn_guide"] = finish.__globals__["_gd"](
+L["learn_guide"] = _gd(
     intro="In this lesson we will measure one object in two units.",
     point="Same object, two units: a small unit gives a big number.",
     ell="Pre-teach inch, foot, centimeter. Hold up a foot ruler and a centimeter ruler. Frame: “It is ___ inches.”",

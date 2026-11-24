@@ -63,9 +63,10 @@ def thing(kind, x0, x1, y, h=26, color=None):
 UNIT_WORD = {"in": "inches", "cm": "centimeters", "ft": "feet"}
 
 
-def ruler_body(x0, y, n, ppu, unit="in", h=40, halves=False, fs=17):
+def ruler_body(x0, y, n, ppu, unit="in", h=48, halves=False, fs=22):
     """a ruler from 0 to n at x0 (the 0 mark), top at y. ppu = pixels per unit. Every whole unit labeled."""
     pad = 12
+    fs = min(fs, ppu * 0.66)
     b = (f'<rect x="{x0-pad}" y="{y}" width="{n*ppu+2*pad:.1f}" height="{h}" rx="3" fill="#fdf3c4" stroke="{INK}" stroke-width="1.8"/>')
     for i in range(n + 1):
         x = x0 + i * ppu
@@ -77,11 +78,11 @@ def ruler_body(x0, y, n, ppu, unit="in", h=40, halves=False, fs=17):
     return b
 
 
-def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, color=None, word=True, h=26):
+def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, color=None, word=True, h=30):
     """one object lying above a ruler. length and start in units (may be decimals: the end between two marks).
     Dashed guide lines drop from the object's ends to the ruler."""
     n = n or int(start + length + 1.5)
-    ppu = ppu or (44 if unit == "in" else 22)
+    ppu = ppu or (56 if unit == "in" else 32)
     x0 = 22
     oy, ry = 12, 12 + h + 22
     a, b = x0 + start * ppu, x0 + (start + length) * ppu
@@ -92,36 +93,36 @@ def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, col
     body += ruler_body(x0, ry, n, ppu, unit)
     W = x0 + n * ppu + 22
     if word:
-        body += f'<text x="{x0-10}" y="{ry+40+22}" {F} font-size="16" fill="#555">{UNIT_WORD.get(unit, unit)}</text>'
-    return svg._svg(W, ry + 40 + (30 if word else 6), body)
+        body += f'<text x="{x0-10}" y="{ry+48+26}" {F} font-size="20" fill="#555">{UNIT_WORD.get(unit, unit)}</text>'
+    return svg._svg(W, ry + 48 + (34 if word else 6), body)
 
 
 def measure_two(kind, inches, color=None, n_in=None):
     """one object above an inch ruler (top) and a centimeter ruler (bottom), both starting at 0 under its left end."""
-    ppi = 40
+    ppi = 56
     ppc = ppi / 2.54
     n_in = n_in or int(inches + 1)
     n_cm = int(n_in * 2.54)
     x0 = 22
-    h = 24
+    h = 30
     oy = 10
     r1 = oy + h + 18
-    r2 = r1 + 40 + 34
+    r2 = r1 + 48 + 30
     a, b = x0, x0 + inches * ppi
     body = thing(kind, a, b, oy, h=h, color=color)
     body += f'<line x1="{b:.1f}" y1="{oy+h/2:.1f}" x2="{b:.1f}" y2="{r2}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
     body += f'<line x1="{a:.1f}" y1="{oy+h/2:.1f}" x2="{a:.1f}" y2="{r2}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
     body += ruler_body(x0, r1, n_in, ppi, "in")
-    body += f'<text x="{x0+n_in*ppi+16:.0f}" y="{r1+26}" {F} font-size="16" fill="#555">inches</text>'
-    body += ruler_body(x0, r2, n_cm, ppc, "cm", fs=12)
-    body += f'<text x="{x0+n_cm*ppc+16:.0f}" y="{r2+26}" {F} font-size="16" fill="#555">cm</text>'
-    W = x0 + max(n_in * ppi, n_cm * ppc) + 76
-    return svg._svg(W, r2 + 48, body)
+    body += f'<text x="{x0+n_in*ppi+16:.0f}" y="{r1+30}" {F} font-size="20" fill="#555">inches</text>'
+    body += ruler_body(x0, r2, n_cm, ppc, "cm", fs=15)
+    body += f'<text x="{x0+n_cm*ppc+16:.0f}" y="{r2+30}" {F} font-size="20" fill="#555">cm</text>'
+    W = x0 + max(n_in * ppi, n_cm * ppc) + 84
+    return svg._svg(W, r2 + 52, body)
 
 
-def cubes_vs(kind, small, big, s_small=22, s_big=44, color=None):
+def cubes_vs(kind, small, big, s_small=34, s_big=68, color=None):
     """an object measured twice: a row of small cubes under it, then a row of big cubes (unit size matters)."""
-    x0, h, oy = 14, 24, 8
+    x0, h, oy = 14, 30, 8
     L = small * s_small
     body = thing(kind, x0, x0 + L, oy, h=h, color=color)
     y1 = oy + h + 14
