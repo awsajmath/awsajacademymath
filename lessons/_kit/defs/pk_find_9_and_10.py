@@ -170,7 +170,7 @@ for p, g in zip(L["wedo"], [
         steps=["Count the red beads: 5.", "Count on the blue beads: 6, 7, 8, 9.", "Say: “9 beads.”", "One more makes 10."],
         tools=[RK(9)],
         point="9 is 5 and 4; 1 more makes 10.", say="“How many more to make 10? How do you know?”", student="“There are 9 beads.”",
-        ell="Count together.", tier2="A real bead string in the child's hands.", watch="Counting the grey bead too. Response: “Count only the beads on the left. 5 red and 4 blue.”"),
+        ell="Count together.", tier2="A real bead string in the child's hands.", watch="Counting the gray bead too. Response: “Count only the beads on the left. 5 red and 4 blue.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Three ten frames. Which shows 9?",

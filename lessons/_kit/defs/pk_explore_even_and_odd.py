@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rules like “even numbers end in 0, 2, 4”; writing digits; number sentences.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the square), box 2 is harder (double 4). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 8 cars.</li><li>Find 2 equal groups (3 and 3).</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot match 2 groups one to one, practise matching objects 2 by 2 before odd and even.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot match 2 groups one to one, practice matching objects 2 by 2 before odd and even.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>even</b> = everyone has a partner, none left over</li><li><b>odd</b> = one is left over</li><li><b>partner</b> = a pair of 2 (2 children hold hands)</li></ul>
 <h4>Teacher words</h4><ul><li>“Let's pair them up, 2 by 2.”</li><li>“Is anyone left over? Does everyone have a partner?”</li><li>“Is the number odd or even? How do you know?”</li></ul>
 <h4>Resources</h4><p>Ten frames (stood up), counters, cubes, number shapes 1 to 10 in a feely bag, the book One Odd Day, paper for odd and even pictures.</p>""",
@@ -132,7 +132,7 @@ for p, g in zip(L["prereq"], [
         point="Groups are the same when we can match them up with none left over.", say="“Are these 2 groups the same? How do you know?”", ell="Forced choice: “Same or different?”",
         tier2="Match the apples 2 by 2 with a finger.",
         watch="Circling the box with more. Response: “Match them up. Is one left over? Then they are not the same.”",
-        stuck="Gate: if a child cannot match 2 groups, practise matching objects 2 by 2 first."),
+        stuck="Gate: if a child cannot match 2 groups, practice matching objects 2 by 2 first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: even, odd, partner.", point="Even: everyone has a partner. Odd: one is left over.",
                        ell="Pre-teach 3 words: even (2 children hold hands), odd (one child alone), partner (a pair of 2).",

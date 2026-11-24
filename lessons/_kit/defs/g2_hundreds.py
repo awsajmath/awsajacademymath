@@ -4,6 +4,7 @@ false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for
 ten rods, labeled boxes and bags of 100, and big number tracks in 100s. Multiples of 100 only (no 253: that is Step 8)."""
 import svg
 from lessons import yes_no, _gd, coins_svg
+from defs._cc_b2 import poly
 from defs._yb03 import eq, eqs, calc, picks, W, boxes, flats, rods, ntrack, shown, _w
 
 BAG = dict(label="100", w=78, h=60)
@@ -21,7 +22,7 @@ L = dict(
     ican="I can count in 100s and say how many tens are in a hundred.",
     ccss="2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 4",
-    warm_domains=["Subtract", "Money", "Time", "Word problems"],
+    warm_domains=["Shapes", "Money", "Time", "Word problems"],
     prereq=[
         dict(q=f'How many? Count in 10s.<div class="vis">{rods(4, s=8)}</div>' + eq("{B}"), a="40", slide="4 tens. How many? ___"),
         dict(q="Find 10 more than 90." + eq("{B}"), a="100", slide="Find 10 more than 90. ___"),
@@ -66,11 +67,12 @@ L = dict(
              work="", a="400, 500, 700"),
         dict(stars=2, wide=True, prompt="Count back in 100s. Complete the track.", svg=ntrack(["900", "", "700", "", "500"]),
              work="", a="800, 600"),
-        dict(stars=2, prompt="Complete.", svg=flats(3, s=9), work=eq("300 = {B} tens"), a="30"),
+        dict(stars=2, prompt="Count the tens. How many groups of 100 can you make?", svg=rods(15, s=8, gap=4),
+             work=eqs("{B} tens", "{B} group of 100"), a="15 tens · 1 group of 100 (5 tens left)"),
         dict(stars=2, prompt="Rosie counts in 100s from 0. Circle the numbers Rosie says.",
              work=picks("500", "50", "900") + picks("99", "1,000", "10"), a="500, 900, 1,000"),
         dict(stars=3, prompt="Amir needs 700 counters. Amir has 400. There are 100 in each bag. Find how many more bags Amir needs.",
-             svg=bags(4, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
+             svg=bags(4, per_row=2, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
         dict(stars=3, wide=True, prompt="Tiny says, “I made ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
              work=eq("10 hundreds = {B}"), a="1,000"),
     ],
@@ -82,11 +84,11 @@ L = dict(
 )
 
 L["warm4"] = [
-    W(calc("13 − 5"), "8", "13 − 5 = ___", "Subtract", "fluency", calc=True),
+    W(f'Count the sides.<div class="vis">{poly(5)}</div>' + eq("{B} sides"), "5 sides", "Count the sides of the pentagon. ___ sides", "Shapes", "earlier grade"),
     W(f'Count the money.<div class="vis">{coins_svg([25, 10, 5, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "41 dirhams",
       "Count the money: 25 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", "Money", "last term"),
-    W(f'Write the time.<div class="vis">{svg.clock(7, 30)}</div>' + picks("7 o’clock", "half past 7"), "half past 7",
-      "Write the time. 7 o’clock or half past 7?", "Time", "last month"),
+    W(f'Circle the time.<div class="vis">{svg.clock(7, 30)}</div>' + picks("7 o’clock", "half past 7"), "half past 7",
+      "Circle the time. 7 o’clock or half past 7?", "Time", "last month"),
     W(f'Noor has 26 stickers. Noor gives away 9. Find how many are left.<div class="vis">{svg.bar_model([(17, "?"), 9], whole=26, unit=9)}</div>' + eq("{B} stickers"),
       "17 stickers (26 − 9 = 17)", "Noor has 26 stickers. Noor gives away 9. How many are left?", "Word problems", "last week"),
 ]
@@ -100,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one flat is one hundred (not “1”), and 10 hundreds = 1 thousand.</div>
 <h4>Key model</h4><p>Base 10 hundred flat (10 tens inside it) and boxes or bags of 100.</p>
 <h4>Avoid</h4><p>Numbers with tens and ones (253): that is Step 8. Dropping zeros (6 for 600).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, money, time, word problems.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shapes, money, time, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Tens as a unit: 4 tens = 40.</li><li>10 more than 90.</li><li>Count flats in 100s.</li></ul>
 <div class="dnm"><b>Gate:</b> students must count in 10s to 100 first. If not, run the TA pre-teach: count forward and back in 10s on a number track, then chant 100s with flats.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundred</b> = 10 tens, a flat (100)</li><li><b>ten</b> = 10 ones, a rod (10)</li><li><b>thousand</b> = 10 hundreds (1,000)</li></ul>
@@ -212,11 +214,11 @@ for p, g in zip(L["youdo"], [
         point="★★ Count back in 100s.", tell="“The numbers get smaller. Take away 100 each time.”",
         ell="Frame: “100 less than 900 is ___.”", tier2="Take away one flat at a time.",
         watch="Writing 1,000 after 900. Response: “We count back. 100 less.”"),
-    _gd(intro="In this problem we find the tens in 300.", steps=["1 hundred is 10 tens.", "3 hundreds is 10 + 10 + 10 tens.", "Write 30."],
-        tools=[{"k": "bundles", "tens": 30, "ones": 0}],
-        point="★★ Each hundred is 10 tens, so 3 hundreds is 30 tens.", tell="“Count the tens in each flat: 10.”",
-        ell="Frame: “There are ___ tens in 300.”", tier2="Count the ten-columns on each flat: 10, 20, 30.",
-        watch="Writing 3. Response: “3 hundreds. How many tens in each?”"),
+    _gd(intro="In this problem we count tens and make groups of 100.", steps=["Count the tens: 15.", "Circle 10 tens: that is 1 group of 100.", "Count the tens left: 5.", "Write 15 and 1."],
+        tools=[{"k": "bundles", "tens": 15, "ones": 0}],
+        point="★★ 10 tens make 1 hundred, so 15 tens make 1 group of 100 with 5 tens left.", tell="“Circle 10 tens. That is 1 hundred.”",
+        ell="Frame: “There are ___ tens. I can make ___ group of 100.”", tier2="Lay real rods on the picture. Move 10 rods onto a flat.",
+        watch="Writing 15 groups or 2 groups. Response: “A group of 100 needs 10 tens. How many tens do you have?”"),
     _gd(intro="In this problem we circle the numbers we say when we count in 100s.",
         steps=["Count in 100s from 0: 100, 200 … 1,000.", "Circle each number you say.", "50, 99 and 10 are not in the count."],
         tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],

@@ -33,7 +33,7 @@ L = dict(
              a="3 cubes. “The mass of the apple is 3 cubes.”",
              notes="Put an apple on the scale. Add cubes one at a time to the other side. Stop when the line is level. "
                    "Gesture a flat straight line: 'Balanced.' Count the cubes: '1, 2, 3.' All say: 'The mass of the apple is 3 cubes.'"),
-        dict(prompt="Is the scale balanced?", svg=side(scale("apple", "cube", "left", s=90), scale("apple", ["cube"] * 3, "level", s=90), gap=40),
+        dict(prompt="Find the scale that is balanced.", svg=side(scale("apple", "cube", "left", s=90), scale("apple", ["cube"] * 3, "level", s=90), gap=40),
              a="The first scale is not balanced (it tips). The second is balanced.",
              notes="SHOW the first scale. ASK: 'Is it balanced?' SAY: 'No. It tips. The apple side is down. We need more cubes.' "
                    "Add cubes until it is level: 'Now it is balanced.'"),

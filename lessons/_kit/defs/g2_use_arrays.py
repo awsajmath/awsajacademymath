@@ -36,7 +36,7 @@ L = dict(
     warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
         dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 groups of 2 = {SBOX}</p>', a="8", slide="4 groups of 2 = ___"),
-        dict(q=eq("5 + 5 + 5 = {B}"), a="15", slide="5 + 5 + 5 = ___"),
+        dict(q="Find the total." + eq("5 + 5 + 5 = {B}"), a="15", slide="Find the total. 5 + 5 + 5 = ___", calc=False),
         dict(q=f'Is it a row or a column?<div class="vis">{arr(1, 5, r=11, gap=30, color=BLUE)}</div>{choices(["row", "column"])}', a="row (it goes across)", slide="Is it a row or a column?"),
     ],
     intro=dict(

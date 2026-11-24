@@ -8,6 +8,8 @@ from defs._pk_a import side, stack, frame, caption, towers, line_of, one
 from defs._pk_b6 import pombox, tenframe, ring_of, rows_of, numcards, arrow, drawbox
 
 V = lambda s: f'<div class="vis">{s}</div>'
+# QA: tenframe's <g data-cell="0"> marker does not stop the sheet sizing its squares as write-in cells; mark each rect
+_pic = lambda s: s.replace('<rect ', '<rect data-cell="0" ')
 
 
 def _two(a, b, s=50):
@@ -33,7 +35,7 @@ L = dict(
     warm_domains=["Height", "Number"],
     prereq=[
         dict(q=f'Count the stars.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="Count the stars."),
-        dict(q=f'Circle the ten frame with <b>10</b>.{V(stack(_pic(tenframe(9, s=48)), _pic(tenframe(10, s=48)), gap=20))}', a="the full frame", slide="Circle the ten frame with 10."),
+        dict(q=f'Circle the ten frame with <b>10</b>.{V(_pic(stack(frame(tenframe(9, s=44), pad=8), frame(tenframe(10, s=44), pad=8), gap=12)))}', a="the full frame", slide="Circle the ten frame with 10."),
     ],
     intro=dict(
         vocab=[("altogether", "all of them"), ("arrangement", "the way we lay them out"), ("the same", "not changed")],
@@ -74,7 +76,7 @@ L = dict(
         dict(stars=1, prompt="Count 5 and 5. Circle how many.",
              svg=stack(_two(["GB", "BG", "Y"], ["BY", "GB", "G"], s=52), numcards([5, 10]), gap=26),
              a="10"),
-        dict(stars=1, prompt="Count the moved counters. Circle the number.",
+        dict(stars=1, prompt="Count the pom-poms in the circle. Circle the number.",
              svg=stack(side(tenframe(10, "pompom", s=46, cols=list("BBBBBYYYYY")), arrow(), ring_of(10, "pompom", s=40, cols=list("BBBBBYYYYY")), gap=20),
                        numcards([8, 9, 10]), gap=22),
              a="10 (still 10)"),
@@ -110,7 +112,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The + and = signs. Only ever showing 5 and 5.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (taller tower), box 2 is harder (1 more than 7). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Find the full ten frame: 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practise touch and count with 10 cubes in a line before arranging.</div>""",
+<div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practice touch and count with 10 cubes in a line before arranging.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them (sweep a big circle round the set)</li><li><b>arrangement</b> = the way we lay them out</li><li><b>the same</b> = not changed</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“I moved them. Is it still 10?”</li><li>“Show me a different way to make 10.”</li></ul>
 <h4>Resources</h4><p>10 pom-poms or counters per pair, two trays, ten frames, loose parts (shells, buttons, conkers), the book Ten Black Dots.</p>""",
@@ -141,7 +143,7 @@ for p, g in zip(L["prereq"], [
         point="A ten frame has 10 boxes. Full, no empty box, means 10.", say="“Is it full? Then it is 10.”", ell="Pat each box: “full”.",
         tier2="Count the counters with a finger. Point to the empty box: that is why this one is not 10.",
         watch="Circling the 9 frame. Response: “Look: one box is empty. Is it full?”",
-        stuck="Gate: if a child cannot count 10 the same way twice, practise touch and count with 10 cubes before the lesson."),
+        stuck="Gate: if a child cannot count 10 the same way twice, practice touch and count with 10 cubes before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, arrangement, the same.",
                        point="10 is still 10, however we lay it out.",

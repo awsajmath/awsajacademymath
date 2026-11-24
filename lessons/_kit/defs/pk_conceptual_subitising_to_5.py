@@ -46,7 +46,7 @@ L = dict(
     ido=[
         dict(prompt="Show what you see. How many altogether?", svg=counters2([R, R, Y, Y, Y], s=84),
              a="“I see 2 red and 3 yellow. There are 5 altogether.”",
-             notes="Close your hand round 5 counters, then open it for 2 seconds. SAY: 'I see 2 red. I see 3 yellow. I did not count.' "
+             notes="Close your hand around 5 counters, then open it for 2 seconds. SAY: 'I see 2 red. I see 3 yellow. I did not count.' "
                    "'2 and 3. There are 5 altogether.' All say the stem."),
         dict(prompt="Show what you see. How many altogether?", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (-0.6, 0.6), (0.6, 0.6)], cols=[R, Y, Y, Y], s=200),
              a="“I see 1 red and 3 yellow. There are 4 altogether.”",
@@ -77,8 +77,8 @@ L = dict(
         dict(stars=3, prompt="Draw 2 red dots and 2 blue dots.", svg=_w(frame(dplate(0, s=210), pad=6)), a="2 red and 2 blue dots; 4 altogether"),
     ],
     exit=[
-        dict(wide=True, prompt="Show what you see.", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (-0.6, 0.6), (0, 0.6), (0.6, 0.6)], cols=[R, R, Y, Y, Y], s=200), work="",
-             a="“I see 2 and 3. There are 5 altogether.” Moved: still 5."),
+        dict(wide=True, prompt="Show what you see.", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
+             a="“I see 1 and 4. There are 5 altogether.” Moved: still 5."),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Cannot see groups in one color:</b> circle each small group with a finger: “See 4 here, 1 here.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Two-color counters on the tables. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: how many altogether. Leave the drawing (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, on the carpet)</h4><ul><li>Flash a 2 and 3 plate: “What do you see?” “I see 2 and 3. 5 altogether.”</li><li>Move the counters: “Is it still 5?” Yes.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, on the carpet)</h4><ul><li>Flash a plate of 1 red and 4 yellow: “What do you see?” “I see 1 and 4. 5 altogether.”</li><li>Move the counters: “Is it still 5?” Yes.</li></ul>
 <h4>Show call</h4><p>Pairs find 2 dot plates with the same parts in a new arrangement. “How do you know they are the same?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I see ___ and ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Red and yellow counters to copy the picture.</p>""",
@@ -128,7 +128,8 @@ for p, g in zip(L["prereq"], [
         point="4 and 1 make the whole, 5. The whole is all of them together.", say="“What is the whole? How do you know?”", ell="Frame: “The whole is 5.”",
         tier2="Use real apples or counters.", watch="Circling 4. Response: “4 is a part. The whole is all of them. Count all of them.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="See small groups, put them together.",
+L["learn_guide"] = _gd(intro="In this lesson we will see small groups and say how many altogether.",
+                       point="See small groups, put them together. The colors show the parts, so we see them without counting.",
                        ell="Pre-teach 3 words: part (one hand), altogether (clap hands together), see (point to your eyes).",
                        student="“I see ___ and ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",
                        tier2="Use 2 colors of counters for every example.")
@@ -191,9 +192,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Show what you see.",
-        steps=["Flash the plate.", "Child says: “I see 2 and 3.”", "Child says: “5 altogether.”", "Move the counters. Ask: “Still 5?”"],
+        steps=["Flash the plate.", "Child says: “I see 1 and 4.”", "Child says: “5 altogether.”", "Move the counters. Ask: “Still 5?”"],
         tools=[{"k": "dots", "n": 5}],
-        point="See 2 groups and combine them; moving the dots does not change the whole.", reveals="Sees 2 and 3 without counting; knows it is still 5 when moved.",
+        point="See 2 groups and combine them; moving the dots does not change the whole.", reveals="Sees 1 and 4 without counting; knows it is still 5 when moved.",
         ell="Frame: “I see ___ and ___. There are ___ altogether.”", tier2="Let the child use counters.",
         watch="Counting one by one. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g

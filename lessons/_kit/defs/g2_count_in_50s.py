@@ -127,7 +127,7 @@ WARM4 = [
          slide="Circle the time: 4 o’clock or half past 4?", strand="Time", when="last term", calc=False),
     dict(q=f'Write the number.{vis(svg.base10_hto(3, 0, 7, s=8))}{frame(BOX)}', a="307",
          slide="3 hundreds, 0 tens, 7 ones. Write the number.", strand="Place value", when="last month", calc=False),
-    dict(q=f'Find 10 more.{frame(f"10 more than 295 is {BOX}")}', a="305",
+    dict(q=f'Complete.{f'<p class="big">10 more than 295</p>' + frame(f"is {BOX}")}', a="305",
          slide="10 more than 295 is ___", strand="10 more, 100 more", when="last week", calc=False),
 ]
 
@@ -182,7 +182,7 @@ L = dict(
         dict(stars=1, prompt="Count in 50s. Fill in the track.", wide=True, svg=t50([200, 250, 300, None, None, None, None, 550]),
              work="", a="350, 400, 450, 500"),
         dict(stars=1, prompt="Complete.", wide=True,
-             work=frame(f'50 more than 150 is {BOX}') + frame(f'50 more than 350 is {BOX}') + frame(f'50 less than 600 is {BOX}'),
+             work=f'<p class="big">50 more than 150</p>' + frame(f'is {BOX}') + f'<p class="big">50 more than 350</p>' + frame(f'is {BOX}') + f'<p class="big">50 less than 600</p>' + frame(f'is {BOX}'),
              a="200 · 400 · 550"),
         dict(stars=2, prompt="Count back in 50s. Fill in the track.", wide=True, svg=t50([None, 600, 550, None, 450, None, None, 300]),
              work="", a="650, 500, 400, 350"),
@@ -199,7 +199,7 @@ L = dict(
         dict(wide=True, prompt="Count in 50s. Fill in the track.", work=vis(t50([50, None, 150, 200, None, None, 350, None, 450], cell=70)),
              a="100, 250, 300, 400"),
         dict(wide=True, prompt="Complete.",
-             work=frame(f'50 less than 200 is {BOX}') + frame(f'50 more than 950 is {BOX}'), a="150 · 1,000"),
+             work=f'<p class="big">50 less than 200</p>' + frame(f'is {BOX}') + f'<p class="big">50 more than 950</p>' + frame(f'is {BOX}'), a="150 · 1,000"),
     ],
 )
 

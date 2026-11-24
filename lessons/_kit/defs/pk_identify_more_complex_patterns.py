@@ -52,7 +52,7 @@ L = dict(
              a="clap, clap, jump, jump",
              notes="Children copy: 'clap, clap, jump, jump ...' ASK: 'Is the part that repeats clap, jump?' (no: clap, clap, jump, jump) "
                    "Say it slowly and count: 4 in the part that repeats."),
-        dict(prompt="Find the sound pattern: stomp, dinosaur, dinosaur.", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
+        dict(prompt="Find the sound pattern: stomp, dinosaur, dinosaur, stomp.", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
              a="stamp, clap, clap, stamp: it starts and ends the same",
              notes="Sing: 'Stomp, dinosaur, dinosaur, stomp.' Children stamp for 'stomp' and clap for 'dinosaur'. "
                    "SAY: 'Stamp, clap, clap, stamp: it starts and ends with a stamp. Then it starts again.'"),

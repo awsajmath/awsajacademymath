@@ -117,7 +117,7 @@ L = dict(
              a="7 (4 here and 3 there)"),
     ],
     exit=[
-        dict(wide=True, prompt="Count all the marbles.", svg=side(boat(6, W=340, H=190), tenframe(0, s=56, write=True), gap=40), work="",
+        dict(wide=True, prompt="Count the marbles. Color 1 box for each marble.", svg=side(boat(6, W=340, H=190), tenframe(0, s=56, write=True), gap=40), work="", multistep=False,
              a="6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”"),
     ],
 )

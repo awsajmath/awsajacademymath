@@ -30,8 +30,8 @@ L = dict(
              high=dict(q=f'Circle the match.{V(find_side("frog", ["cat", "frog"], s=66, ts=76))}', a="the frog", slide="Circle the match.")),
     ],
     prereq=[
-        dict(q=f'Show me: the same or different?{V(side(one("leaf", 100), one("stone", 100), gap=60))}', a="different", slide="Show me: the same or different?"),
-        dict(q=f'What color is it?{V(side(one("leaf", 110, GRN), one("leaf", 110, "#d9412b"), gap=60))}', a="green; red", slide="What color is it?"),
+        dict(q=f'Compare the leaf and the stone. Show same or different.{V(side(one("leaf", 100), one("stone", 100), gap=60))}', a="different", slide="Compare the leaf and the stone. Show same or different."),
+        dict(q=f'Find the color of each leaf.{V(side(one("leaf", 110, GRN), one("leaf", 110, "#d9412b"), gap=60))}', a="green; red", slide="Find the color of each leaf."),
     ],
     intro=dict(
         vocab=[("sort", "put things that are the same together"), ("group", "things that are together"), ("not", "it is not this")],
@@ -40,7 +40,7 @@ L = dict(
         stem="These are ___. These are not ___.",
     ),
     ido=[
-        dict(prompt="How can we sort these?", svg=mixed(NAT, w=520, h=260, s=72, seed=4),
+        dict(prompt="Find a way to sort these.", svg=mixed(NAT, w=520, h=260, s=72, seed=4),
              a="leaves and not leaves (or any one rule)",
              notes="Tip out natural objects. SAY: 'Let's sort. I will find all the leaves.' Put each leaf in one hoop. Put the rest in the other hoop. "
                    "Point: 'These are leaves. These are not leaves.'"),
@@ -63,10 +63,10 @@ L = dict(
              notes="ASK: 'How else can we sort?' Take children's ideas: stones and not stones, smooth and not smooth. SAY: 'We can sort the same things in a new way.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle all the leaves.", svg=_w(mixed(["leaf", "stone", ("leaf", BRN), "acorn", "stick", ("leaf", GRN)], w=400, h=230, s=86, seed=3)),
-             a="the 3 leaves"),
-        dict(stars=1, prompt="Color all the red buttons.", svg=_w(mixed([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL), ("btn_round4", RED)], w=400, h=220, s=86, seed=6)),
-             a="the 3 red buttons are colored (circled)"),
+        dict(stars=1, prompt="Circle all the acorns.", svg=_w(mixed(["acorn", "stone", ("leaf", BRN), "acorn", "stick", "acorn"], w=400, h=230, s=86, seed=3)),
+             a="the 3 acorns"),
+        dict(stars=1, prompt="Circle all the star buttons.", svg=_w(mixed([("btn_star4", BLU), ("btn_round4", BLU), ("btn_star2", BLU), ("btn_heart4", BLU), ("btn_star4", BLU)], w=400, h=220, s=86, seed=6)),
+             a="the 3 star buttons"),
         dict(stars=2, prompt="Match each one to its hoop. Draw a line.", svg=_w(stack(row(["stone", "leaf", "stone"], s=86, gap=70), two_hoops([], [], la="leaf", lb="stone", w=190, h=100), gap=50)),
              a="leaves to the leaf hoop, stones to the stone hoop"),
         dict(stars=3, prompt="Draw 1 more that belongs.", svg=_w(hoop(["apple", "pear", "banana"], w=380, h=210, s=74)),
@@ -146,12 +146,12 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “I have sorted by ___.”", tier2="Offer 2 rules to choose from.", watch="Using the old rule again. Response: “That was leaves. What else?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="Find all the leaves.", steps=["Look at each thing.", "Ask: “Is it a leaf?”", "Circle every leaf."],
-        tools=[{"k": "objects"}], point="★ The rule is leaves. A brown leaf is still a leaf, so it is in.", ell="Frame: “These are leaves.”", tier2="Give real leaves to compare.",
-        tell="“Find every leaf. Green and brown leaves too.”", watch="Circling only the green leaves. Response: “Is the brown one a leaf?”"),
-    _gd(intro="Find all the red buttons.", steps=["Look at each button.", "Ask: “Is it red?”", "Color every red button."],
-        tools=[{"k": "counters", "n": 5}], point="★ The rule is red. Color only the red ones.", ell="Frame: “These are red.”", tier2="Hold a red crayon next to each button.",
-        tell="“Only the red ones.”", watch="Coloring every button. Response: “Is this one red?”"),
+    _gd(intro="In this problem we find all the acorns.", steps=["Look at each thing.", "Ask: “Is it an acorn?”", "Circle every acorn."],
+        tools=[{"k": "objects"}], point="★ The rule is acorns. Each thing is an acorn or not an acorn, so we check every one.", ell="Frame: “These are acorns. These are not acorns.”", tier2="Give real acorns to compare.",
+        tell="“Find every acorn.”", watch="Circling the stone (also round and brown). Response: “Is it an acorn? Look at its hat.”"),
+    _gd(intro="In this problem we find all the star buttons.", steps=["Look at each button.", "Ask: “Is it a star?”", "Circle every star button."],
+        tools=[{"k": "counters", "n": 5}], point="★ The buttons are all blue, so color cannot sort them. The rule is shape: stars and not stars.", ell="Frame: “These are stars. These are not stars.”", tier2="Trace each button shape with a finger.",
+        tell="“Only the star buttons.”", watch="Circling every button. Response: “Is this one a star?”"),
     _gd(intro="Put each one in its hoop.", steps=["Touch one thing.", "Is it a leaf or a stone?", "Draw a line to that hoop.", "Do the next one."],
         tools=[{"k": "objects"}], point="★★ The picture on each hoop shows its rule. Leaf or stone?", ell="Frame: “It is a stone. It goes here.”", tier2="Do the first line together.",
         tell="“Look at the picture on each hoop.”", watch="Lines to the nearest hoop. Response: “Leaf or stone? Look at the hoop picture.”"),

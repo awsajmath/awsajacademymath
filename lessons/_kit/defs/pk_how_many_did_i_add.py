@@ -206,3 +206,8 @@ attach(L,
             watch="Saying 7. Note it; do not correct during the exit ticket."),
     ],
 )
+
+# QA: the long strand tag "Numbers to 20" overlapped the 2-line prompt on the warm-up slide
+for _w4 in L["warm4"]:
+    if _w4.get("strand") == "Numbers to 20":
+        _w4["strand"] = "Number"

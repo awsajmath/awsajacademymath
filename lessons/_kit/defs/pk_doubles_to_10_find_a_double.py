@@ -69,17 +69,17 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the double.", svg=side(ladybird(3, 3, s=170), ladybird(3, 4, s=170), gap=50),
-             a="the ladybird with 3 and 3 (on the left)"),
-        dict(stars=1, prompt="Find double 3. Circle the number.", svg=stack(hands(3, 3, s=120), numcards([4, 6, 7], w=60, h=72, fs=46), gap=14),
+             a="the ladybug with 3 and 3 (on the left)"),
+        dict(stars=1, prompt="Find double 3. Circle the number.", svg=stack(F(rows_of([3], "apple", s=56, gap=10)), F(rows_of([3], "apple", s=56, gap=10)), numcards([4, 6, 7], w=60, h=72, fs=46), gap=20),
              a="6"),
-        dict(stars=2, prompt="Circle every double.", svg=stack(side(domino(1, 1, s=70), domino(2, 3, s=70), gap=26), side(domino(5, 5, s=70), domino(4, 2, s=70), gap=26), gap=22),
+        dict(stars=2, prompt="Circle every double.", svg=stack(side(domino(1, 1, s=90), domino(2, 3, s=90), gap=40), side(domino(5, 5, s=90), domino(4, 2, s=90), gap=40), gap=24),
              a="1 and 1, and 5 and 5"),
         dict(stars=3, prompt="Circle 2 cards that make a double.", svg=stack(side(card(2, 110), card(5, 110), gap=40), side(card(3, 110), card(5, 110), gap=40), gap=30),
              a="the two 5 cards: double 5 is 10"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show double 4 on your fingers. 2. Find the double card.", svg=side(F(domino(3, 3, s=110)), F(domino(3, 4, s=110)), gap=70), work="",
-             a="4 and 4: “Double 4 is 8.” 3 and 3 is a double; 3 and 4 is not."),
+        dict(wide=True, prompt="1. Show double 4 on your fingers. 2. Find the double card.", svg=side(F(domino(1, 2, s=130)), F(domino(2, 2, s=130)), gap=70), work="", multistep=False,
+             a="4 and 4: “Double 4 is 8.” 2 and 2 is a double (on the right); 1 and 2 is not."),
     ],
 )
 L["warm4"] = [
@@ -104,14 +104,14 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if “double = the same amount twice” is not secure, stay on finger doubles: say and show double 1, 2 and 3 before sorting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount twice (hold up both hands)</li><li><b>the same</b> = matching, equal</li><li><b>not a double</b> = the sides are different</li></ul>
 <h4>Teacher words</h4><ul><li>“Show me the same on each hand: that is a double.”</li><li>“Where can you see a double?”</li><li>“Double or not a double? How do you know?”</li></ul>
-<h4>Resources</h4><p>The doubling rhyme, double and not double picture cards (dominoes, ladybirds), number shapes or dice cards 1 to 5 (one per child), 2 hoops for sorting.</p>""",
+<h4>Resources</h4><p>The doubling rhyme, double and not double picture cards (dominoes, ladybugs), number shapes or dice cards 1 to 5 (one per child), 2 hoops for sorting.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Sing the doubling rhyme with fingers.</li><li>Double 5 is 10; double 4 is 8: the same on each hand.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says only the total (8):</b> chant the stem: “Double 4 is 8.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Double 3, 2 and 1 on fingers; a ladybird double; double or not double cards; find a partner with the same number shape.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Double 3, 2 and 1 on fingers; a ladybug double; double or not double cards; find a partner with the same number shape.</p>
 <h4>Watch for</h4><ul><li><b>Calls 3 and 4 a double:</b> “The same on each side? No. So it is not a double.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Children may hold up fingers or use counters. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: double or not a double, and the stem. Leave ★★ and ★★★ until finger doubles are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, fingers or show me)</h4><ul><li>“Show me double 4 on your fingers. What is double 4?” (4 and 4, 8)</li><li>“Is 3 and 3 a double? Is 3 and 4 a double?” (yes, no)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, fingers or show me)</h4><ul><li>“Show me double 4 on your fingers. What is double 4?” (4 and 4, 8)</li><li>“Point to the double card.” (2 and 2; 1 and 2 is not)</li></ul>
 <h4>Show call</h4><p>Show a double and a not double card. “Which one is a double? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I have found double ___.” “There are ___ here and ___ there.” “Double ___ is ___.”</p>
@@ -132,7 +132,7 @@ for p, g in zip(L["prereq"], [
         point="Double 2 is 4: 2 and the same 2 again.", say="“What is double 2? How do you know?”", ell="Frame: “Double 2 is 4.”",
         tier2="Show 2 fingers on each hand and count them all.",
         watch="Circling 3 (2 and 1 more). Response: “3 is 1 more. Double means the same again: 2 and 2.”",
-        stuck="Gate: if a child cannot show double 2 on fingers, practise finger doubles 1, 2, 3 before sorting."),
+        stuck="Gate: if a child cannot show double 2 on fingers, practice finger doubles 1, 2, 3 before sorting."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: double, the same, not a double.", point="A double has the same number on each side.",
                        ell="Pre-teach 3 words: double (hold up both hands), the same (match 2 cubes), not a double (hold up 3 and 4 fingers, shake your head).",
@@ -161,7 +161,7 @@ for p, g in zip(L["wedo"], [
         student="“I have found double 3. Double 3 is 6.”",
         ell="Choral, then partner: sing the line.", tier2="Count each hand with a partner's finger.",
         watch="Saying 4 (3 and 1 more). Response: “Double 3 is 3 and 3, not 3 and 1. Show it on your hands.”"),
-    _gd(intro="In this problem we find a double on a ladybird.",
+    _gd(intro="In this problem we find a double on a ladybug.",
         steps=["Count the spots on this wing: 2.", "Count the spots on that wing: 2.", "The same: a double.", "Count all: 4."],
         tools=[{"k": "partwhole", "whole": 4, "parts": [2, 2]}, {"k": "counters", "n": 4, "color": "red"}],
         point="Doubles are in pictures too: 2 spots on each wing is the same twice.", say="“Where can you see a double? How do you know?”",
@@ -184,17 +184,17 @@ for p, g in zip(L["wedo"], [
         watch="Pairing 4 with 5. Response: “Count both. The same? A double needs the same number.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we find the ladybird with a double.",
+    _gd(intro="In this problem we find the ladybug with a double.",
         steps=["Count the spots on each wing.", "3 and 3: the same.", "3 and 4: different.", "Circle 3 and 3."],
         tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}, {"k": "counters", "n": 6, "color": "red"}],
         point="A double has the same on each side: 3 and 3.", ell="Frame: “This is a double. 3 and 3.”", tier2="Put a counter on each spot and pair them.",
         tell="“Count both wings. Are they the same?”",
         watch="Circling the one with more spots. Response: “More is not a double. Count each wing. Same or different?”"),
     _gd(intro="In this problem we say double 3.",
-        steps=["Count this hand: 3.", "Count that hand: 3.", "Count all: 6.", "Circle 6."],
+        steps=["Count this group: 3.", "Count that group: 3.", "Count all: 6.", "Circle 6."],
         tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
         point="Double 3 is 6: 3 and the same 3 again.", ell="Frame: “Double 3 is 6.”", tier2="Show 3 fingers on each hand and count all.",
-        tell="“Count both hands.”",
+        tell="“Count both groups.”",
         watch="Circling 4. Response: “Double 3 is 3 and 3. Show it on your hands. Count again.”"),
     _gd(intro="In this problem we find every double.",
         steps=["Count each side of a card.", "Same: circle it.", "Different: leave it.", "Do all 4 cards."],
@@ -211,10 +211,10 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we show double 4 and find a double card.",
-        steps=["Show 4 on each hand.", "Say: “Double 4 is 8.”", "Count each side of the cards.", "Point to the double: 3 and 3."],
+        steps=["Show 4 on each hand.", "Say: “Double 4 is 8.”", "Count each side of the cards.", "Point to the double: 2 and 2."],
         tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}, {"k": "tenframe", "count": 8}],
         point="Show and name a double; say why it is or is not a double.",
-        reveals="Shows 2 equal parts and names the double; says why 3 and 4 is not a double. Note who shows 4 and 5.",
+        reveals="Shows 2 equal parts and names the double; says why 1 and 2 is not a double. Note who shows 4 and 5.",
         ell="Frame: “Double ___ is ___.”", tier2="Allow counters on each side of the cards.",
         watch="Showing 4 and 1 more. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g

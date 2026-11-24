@@ -33,8 +33,8 @@ L = dict(
              a="the middle cup", slide="Circle the empty cup.", strand="Capacity", when="last week"),
     ],
     prereq=[
-        dict(q=f'Count the stars. Show me on your fingers.{V(line_of("star", 3, s=80, gap=30))}', a="3 (shows 3 fingers)",
-             slide="Count the stars. Show me on your fingers."),
+        dict(q=f'Count the stars. Show how many on your fingers.{V(line_of("star", 3, s=80, gap=30))}', a="3 (shows 3 fingers)",
+             slide="Count the stars. Show how many on your fingers."),
         dict(q=f'Circle 2.{V(numcards([1, 2, 3], w=80, h=96, fs=64, gap=30))}', a="the 2 (middle card)", slide="Circle 2."),
     ],
     intro=dict(
@@ -44,21 +44,21 @@ L = dict(
         stem="There are ___ dots.",
     ),
     ido=[
-        dict(prompt="How many dots? Show me on your fingers.", svg=side(P(2, 200), hand(2, s=170), gap=80),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P(2, 200), hand(2, s=170), gap=80),
              a="2. “There are 2 dots.”",
              notes="Flash the plate for 2 seconds, then hide it. ASK: 'How many dots?' Children show fingers. Show the plate again: "
                    "'2 dots. I can see 2. I did not count.' Show 2 fingers. All say: 'There are 2 dots.'"),
-        dict(prompt="How many dots? Show me on your fingers.", svg=side(P(3, 200), hand(3, s=170), gap=80),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P(3, 200), hand(3, s=170), gap=80),
              a="3. “There are 3 dots.”",
              notes="Flash a plate of 3 (a triangle). Hide it. ASK: 'How many?' Children show 3 fingers. Reveal: 'Yes, 3. I can see 3 without counting.' "
                    "Then flash 1 dot: 'There is 1 dot.'"),
     ],
     wedo=[
-        dict(prompt="How many dots? Show me on your fingers.", svg=side(P("3line", 200), P("3diag", 200), gap=60),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("3line", 200), P("3diag", 200), gap=60),
              a="3 and 3. Both plates show 3.",
              notes="Flash the first plate (3 in a line), then the second (3 on a slant). ASK: 'How many dots?' for each. "
                    "SAY: '3 can look different. It is still 3.' Children show 3 fingers each time."),
-        dict(prompt="How many dots? Show me on your fingers.", svg=side(P("2up", 200), P(1, 200), gap=60),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("2up", 200), P(1, 200), gap=60),
              a="2, then 1",
              notes="Flash each plate quickly. Children show fingers. If a child counts each dot, flash faster: 'Just look.' "
                    "SAY: 'There are 2 dots.' 'There is 1 dot.'"),
@@ -74,7 +74,7 @@ L = dict(
     youdo=[
         dict(stars=1, wide=True, prompt="Circle the plates with 2 dots.", svg=side(P(2, 120), P(3, 120), P("2up", 120), P(1, 120), gap=26),
              a="the first and third plates (2 dots)"),
-        dict(stars=1, prompt="How many dots? Circle the number.", svg=stack(P("3diag", 140), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
+        dict(stars=1, prompt="Look at the dots. Circle the number.", svg=stack(P("3diag", 140), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
              a="3"),
         dict(stars=2, wide=True, prompt="Circle the plates with 3 dots.", svg=side(P("3line", 120), P(2, 120), P("3L", 120), P("2slant", 120), gap=26),
              a="the first and third plates (3 dots)"),
@@ -82,7 +82,7 @@ L = dict(
              a="3 dots drawn on the empty plate"),
     ],
     exit=[
-        dict(wide=True, prompt="How many dots? Show me on your fingers.", svg=P(3, 220), work="",
+        dict(wide=True, prompt="Look at the dots. Show how many on your fingers.", svg=P("3up", 220), work="",
              a="3, shows 3 fingers without counting each dot"),
     ],
 )

@@ -81,7 +81,7 @@ L = dict(
              notes="Join the 2 short straight sides. ASK: “How many sides does the new shape have?” (3: a triangle.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the shape the 2 squares make.", svg=join(P(sq(0, 0), "pink"), P(sq(0, 0), "pink")), work=choices(["rectangle", "circle"]), a="rectangle"),
+        dict(stars=1, prompt="Circle the shape the 2 rectangles make.", svg=join(P(rect(0, 0, 2, 1), "pink"), P(rect(0, 0, 2, 1), "pink")), work=choices(["square", "circle"]), a="square (one rectangle on top of the other)"),
         dict(stars=1, prompt="Count the triangles in the square.", svg=tiles([(T1, "yellow"), (T2, "yellow")], cell=90, mode="dash", out=SQ), work=fr("{S}"), a="2"),
         dict(stars=1, prompt="Count the squares in the big square.", svg=tiles([(sq(i, j), "blue") for i in range(2) for j in range(2)], cell=C, mode="dash", out=rect(0, 0, 2, 2)), work=fr("{S}"), a="4"),
         dict(stars=2, prompt="Count the triangles in the big triangle.", svg=tiles(BIGTRI4, cell=C, mode="dash", out=BIGTRI), work=fr("{S}"), a="4"),
@@ -94,7 +94,7 @@ L = dict(
              cell=C, mode="dash", out=rect(0, 0, 2, 1)), work=fr("{S}"), a="4"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the shape the 2 triangles make.", svg=join(P(T1, "pink"), P(T2, "pink")), work=choices(["square", "circle"]), a="square"),
+        dict(wide=True, prompt="Circle the shape the 2 triangles make.", svg=join(P([(0, 0), (2, 0), (0, 1)], "pink"), P([(2, 0), (2, 1), (0, 1)], "pink")), work=choices(["rectangle", "circle"]), a="rectangle"),
         dict(wide=True, prompt="Count the squares in the rectangle.", svg=tiles([(sq(i, 0), "green") for i in range(4)], cell=C, mode="dash", out=rect(0, 0, 4, 1)), work=fr("{S}"), a="4"),
     ],
 )
@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Calls the rectangle a square:</b> “Are all the sides the same?”</li><li><b>Counts a piece twice:</b> “Touch each piece once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper triangles and squares on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave Tiny and the 4-triangle rectangle until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a shape.</li><li>4 squares in a rectangle. Shows: sees the pieces in a larger shape.</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a rectangle. Shows: composes a shape.</li><li>4 squares in a rectangle. Shows: sees the pieces in a larger shape.</li></ul>
 <h4>Show call</h4><p>Show 2 triangles joined at a corner only. “Did they make a square? How do you know?” (No: the long sides must touch.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ and ___ make a ___.” “I see ___ pieces.”</p><h4>Support</h4><p>Paper shapes or pattern blocks to join on the picture.</p>""",
@@ -146,29 +146,29 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: join, piece and lar
                        tier2="Give each student 2 paper triangles and 2 paper squares to join before any picture.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem 2 triangles make a larger shape.", steps=["Turn one triangle.", "Join the long sides.", "Count the sides: 4, all the same.", "Circle square."],
-        tools=[SH("right triangle", "right triangle", "square")], point="Compose a square.", say="“Join the long sides. No gaps.”", student="“A triangle and a triangle make a square.”",
+        tools=[SH("right triangle", "right triangle", "square")], point="Compose a square: when the long sides touch with no gap, the 2 triangles fill 4 equal sides and 4 corners.", say="“Join the long sides. No gaps.”", student="“A triangle and a triangle make a square.”",
         ell="Gesture: two hands come together for “join”.", tier2="Join 2 real paper triangles on the picture.", watch="Circling circle. Response: “Does it have straight sides?”"),
     _gd(intro="In this problem we count the pieces in a hexagon.", steps=["Find the dashed lines.", "Touch each piece.", "Count: 1 to 6.", "Write 6."],
-        tools=[SH("hexagon", "equilateral triangle")], point="A larger shape is made of pieces.", say="“Each piece is a triangle.”", student="“I see 6 triangles.”",
+        tools=[SH("hexagon", "equilateral triangle")], point="A larger shape is made of pieces: the dashed lines show where the pieces join, so we can count them inside the hexagon.", say="“Each piece is a triangle.”", student="“I see 6 triangles.”",
         ell="Teach “piece”: point to one triangle.", tier2="Put a counter on each piece.", watch="Writing 5. Response: “Start at the top. Go around once.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 2 squares make a larger shape.", steps=["Join 2 squares side to side.", "Count the sides: 4.", "2 sides are long.", "Circle rectangle."],
-        tools=[SH("square", "square", "rectangle")], point="Compose a rectangle.", say="“Are all the sides the same?”", student="“A square and a square make a rectangle.”",
+        tools=[SH("square", "square", "rectangle")], point="Compose a rectangle: 2 squares side by side make 2 long sides and 2 short sides, so the new shape is not a square.", say="“Are all the sides the same?”", student="“A square and a square make a rectangle.”",
         ell="Partners say the stem together.", tier2="Join 2 real squares.", watch="Saying square. Response: “2 sides are long, 2 are short.”"),
     _gd(intro="In this problem we count the squares in a rectangle.", steps=["Find the dashed lines.", "Touch each square.", "Count: 1, 2, 3."],
-        tools=[{"k": "grid", "cols": 3, "rows": 1}], point="See the pieces.", say="“Touch each piece once.”", student="“I see 3 squares.”",
+        tools=[{"k": "grid", "cols": 3, "rows": 1}], point="See the pieces: each dashed line splits the rectangle, so 2 lines make 3 squares.", say="“Touch each piece once.”", student="“I see 3 squares.”",
         ell="Choral count.", tier2="Lay 3 real squares on the picture.", watch="Writing 4 (counts lines). Response: “Count the pieces, not the lines.”"),
     _gd(intro="In this problem we split a square into 2 triangles.", steps=["Find 2 corners across from each other.", "Draw 1 straight line between them.", "Count the pieces: 2 triangles."],
-        tools=[SH("square", "right triangle")], point="Decompose a square.", say="“Corner to corner.”", student="“I made 2 triangles.”",
+        tools=[SH("square", "right triangle")], point="Decompose a square: a line from corner to corner cuts it into 2 pieces with 3 sides each.", say="“Corner to corner.”", student="“I made 2 triangles.”",
         ell="Gesture: draw the line in the air.", tier2="Fold a paper square corner to corner first.", watch="A line across the middle (2 rectangles). Response: “Go corner to corner.”"),
     _gd(intro="In this problem 2 triangles make a larger triangle.", steps=["Join the 2 short straight sides.", "Count the sides of the new shape: 3.", "Circle triangle."],
-        tools=[SH("right triangle", "right triangle", "triangle")], point="Compose a larger triangle.", say="“How many sides now?”", student="“2 triangles make a larger triangle.”",
+        tools=[SH("right triangle", "right triangle", "triangle")], point="Compose a larger triangle: the joined sides go inside, so the new shape has only 3 outside sides.", say="“How many sides now?”", student="“2 triangles make a larger triangle.”",
         ell="Frame: “It has 3 sides.”", tier2="Join 2 real triangles.", watch="Saying square. Response: “Count the sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem 2 squares make a larger shape.", steps=["Join the 2 squares.", "Count the sides: 4.", "Circle rectangle."], tools=[SH("square", "rectangle")],
-        point="★ Compose a rectangle.", tell="“Look at the sides: long and short.”", ell="Frame: “2 squares make a rectangle.”", tier2="Join 2 real squares.", watch="Circling circle. Response: “Are the sides straight?”"),
+    _gd(intro="In this problem 2 rectangles make a larger shape.", steps=["Put one rectangle on top of the other.", "Join the long sides.", "Count the sides: 4, all the same.", "Circle square."], tools=[SH("rectangle", "square")],
+        point="★ Compose a square: 2 long thin rectangles joined on their long sides make 4 sides the same length.", tell="“Join the long sides. Look at the 4 sides.”", ell="Frame: “2 rectangles make a square.”", tier2="Join 2 real paper rectangles.", watch="Circling circle. Response: “Are the sides straight?”"),
     _gd(intro="In this problem we count the triangles in a square.", steps=["Find the dashed line.", "Touch each piece.", "Write 2."], tools=[SH("square", "right triangle")],
         point="★ See 2 pieces.", tell="“Count the pieces.”", ell="Frame: “I see 2 triangles.”", tier2="Lay 2 real triangles on it.", watch="Writing 1. Response: “Find the dashed line.”"),
     _gd(intro="In this problem we count the squares in a big square.", steps=["Find the dashed lines.", "Touch each small square.", "Write 4."], tools=[{"k": "grid", "cols": 2, "rows": 2}],
@@ -188,8 +188,10 @@ for p, g in zip(L["youdo"], [
         watch="Writing 2. Response: “Each square has 2 triangles.”", reveals="Sees pieces inside pieces. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem 2 triangles make a larger shape.", steps=["Join the long sides.", "Circle square."], tools=[SH("right triangle", "square")],
-        point="Compose a square.", reveals="Square.", ell="Read the prompt aloud.", tier2="Allow 2 paper triangles.", watch="Circling circle. Note it for tomorrow."),
+    _gd(intro="In this problem 2 triangles make a larger shape.", steps=["Join the long sides.", "Count the sides: 2 long, 2 short.", "Circle rectangle."], tools=[SH("right triangle", "rectangle")],
+        point="Compose a rectangle: the 2 long sides join, and the new shape has 2 long and 2 short sides.", reveals="Rectangle.", ell="Read the prompt aloud.", tier2="Allow 2 paper triangles.", watch="Circling circle. Note it for tomorrow."),
     _gd(intro="In this problem we count the squares in a rectangle.", steps=["Touch each square.", "Write 4."], tools=[{"k": "grid", "cols": 4, "rows": 1}],
         point="See the pieces.", reveals="4.", ell="Read the prompt aloud.", tier2="Allow a counter in each square.", watch="Writing 5 (counts lines). Note it for tomorrow."),
 ]): p["guide"] = g
+# QA (g6): compose before decompose; the last We Do can move off the sheet, so keep the larger-triangle join on it
+L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]

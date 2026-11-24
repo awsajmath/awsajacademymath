@@ -77,9 +77,9 @@ L = dict(
              a="5 and 5 are a bond to 10",
              notes="A child shares the strawberries so both children have the same. ASK: 'How many each?' (5) "
                    "All say: '5 and 5 are a bond to 10.' Hold up two hands of 5."),
-        dict(prompt="Find another way: 3 and ___.", svg=plates2(3, 7, "strawberry", s=200, ps=44),
+        dict(prompt="Find another way: 3 and ___.", svg=plates2(3, 0, "strawberry", s=200, ps=44),
              a="3 and 7 are a bond to 10",
-             notes="Put 3 on one plate. ASK: 'If 3 is a part, then the other part must be ...?' Count on from 3 to 10: 7. "
+             notes="10 strawberries to share. Put 3 on one plate. ASK: 'If 3 is a part, then the other part must be ...?' Count on from 3 to 10: 7. "
                    "All say: '3 and 7 are a bond to 10.'"),
         dict(prompt="Count the gaps. Find how many more make 10.", svg=eggbox(6, total=10, per=5, s=66),
              a="4 more: 6 and 4 are a bond to 10",
@@ -101,7 +101,7 @@ L = dict(
              a="any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”"),
     ],
     exit=[
-        dict(wide=True, multistep=False, prompt="1. Show 2 parts of 10. Explain: “___ and ___ make 10.” 2. Find the part with 8.",
+        dict(wide=True, multistep=False, prompt="1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
              svg=side(tenframe(0, s=60), tenframe(8, s=60), qbox(80), gap=40), work="",
              a="any two parts that make 10 (for example 6 and 4); the other part of 8 is 2"),
     ],

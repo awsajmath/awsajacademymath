@@ -46,7 +46,7 @@ L = dict(
              a="7", slide="Count the dots on both plates. Circle the number."),
     ],
     intro=dict(
-        vocab=[("whole", "all of it"), ("part", "one piece of the whole"), ("make", "two parts make the whole")],
+        vocab=[("whole", "all of it"), ("part", "some of the whole"), ("make", "two parts make the whole")],
         svg=side(plates(4, 3, r=18, step=40), whole_parts(7, 4, 3, r=44, fs=40), gap=50),
         rule="Two parts make the whole.",
         stem="The whole is ___. ___ and ___ make ___.",
@@ -90,7 +90,7 @@ L = dict(
              a="any two parts that make 8, for example 4 and 4, 5 and 3, 6 and 2"),
     ],
     exit=[
-        dict(wide=True, multistep=False, prompt="Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”", svg=side(NC(8), plates(3, 4, 5, 2, r=14, step=32), gap=40), work="",
+        dict(wide=True, prompt="Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”", svg=side(NC(8, 1.3), plates(3, 4, 5, 2, r=22, step=50), gap=40), work="", multistep=False,
              a="3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)"),
     ],
 )
@@ -108,7 +108,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: time, compare numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>How many dots? (5 on a dice face)</li><li>Count the dots on both plates (4 and 3).</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot read a dot plate to 6, flash dot plates 1 to 6 and count to confirm before this lesson.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = one piece of the whole</li><li><b>make</b> = two parts make the whole</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of the whole</li><li><b>make</b> = two parts make the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“If ___ is a part, then the other part must be ___.”</li></ul>
 <h4>Routine</h4><p>Say the whole, find one part, find the part that is missing, count all to check.</p>
 <h4>Resources</h4><p>Dot plates 0 to 10, a spinner 5 to 10, ten frames, dice, picture cards 0 to 10 for the magic number game, play dough and sprinkles.</p>""",
@@ -141,7 +141,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts of a number.",
                        point="Two parts make the whole.",
-                       ell="Pre-teach 3 words: whole (arms round it all), part (one hand on a piece), make (bring two hands together).",
+                       ell="Pre-teach 3 words: whole (arms around it all), part (one hand on a piece), make (bring two hands together).",
                        student="“The whole is ___. ___ and ___ make ___.” Rehearse: choral, partner, on your own.",
                        tier2="A part-whole mat with two plates on it.")
 for p, g in zip(L["ido"], [

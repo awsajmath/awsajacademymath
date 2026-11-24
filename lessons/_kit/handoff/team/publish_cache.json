@@ -1289,12 +1289,12 @@
   "checked": "2026-11-24 21:24"
  },
  "K_Doubles": {
-  "hash": "2d9742c76e8441e1c8015c73d311fccaff80fa3a511c9a94b5f86331b4200562",
+  "hash": "5158f88726549780c4e3c30faa62c162a3df44e88e513f0dd6dcc78d93f438bf",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+   "layout: 1 FAIL (check_layout error: no such lesson)"
   ],
-  "checked": "2026-11-24 21:25"
+  "checked": "2026-11-24 21:50"
  },
  "K_Recognise_a_half_of_an_object_or_a_shape": {
   "hash": "2c416ca9200618d8d59fb9becf1c3eb3ad959c8dd68387bd5d8ec5360e7ed303",
@@ -1781,5 +1781,29 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:47"
+ },
+ "K_Count_from_20_to_50": {
+  "hash": "b055b2380079c020fa5f84ecdf565eb8b3837849d17340bf74e805693bfacb2e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:49"
+ },
+ "K_Order_numbers_to_20": {
+  "hash": "d30791695976b2d6e1faeeee9bc68c2f48e2a43923a605170c9a8c8f2d374aa8",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:49"
+ },
+ "PK_Manipulate_shapes": {
+  "hash": "52caa993e438eb109fe2d2ce1e930d5bebe79af7bc6f08bd76c8ece3804d9938",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:49"
+ },
+ "G1_Compare_objects": {
+  "hash": "12f3947d2768a1ec0cc69fb646cc13bbcc3ab5b671f180f02cdc054a3f79dd22",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:50"
  }
 }

@@ -79,7 +79,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Compare the ends. Circle the longer one.", svg=lengths([("pencil", 230, ORG, 0), ("ribbon", 330, PUR, 0)]), work="",
-             a="the purple ribbon. “The ribbon is longer than the pencil.” Then: two equal ribbons are “the same length”."),
+             a="the purple ribbon. “The ribbon is longer than the pencil.”"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]

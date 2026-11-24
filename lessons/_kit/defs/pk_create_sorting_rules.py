@@ -105,7 +105,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Buttons and a hoop on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the odd one out and say why. Leave the ★★★ drawing until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes, buttons or picture)</h4><ul><li>Child finds the odd one out (the round button) and says: “My rule is: all the buttons are stars.”</li><li>If time: “Make a set. Say your rule.”</li></ul>
-<h4>Show call</h4><p>Put out 3 buttons with 4 holes. “What is my rule? How do you know?”</p>""",
+<h4>Show call</h4><p>Put out 3 heart buttons in different colors. “What is my rule? How do you know?” (all the buttons are hearts)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“My rule is: all the ___.” “This does not belong because ___.”</p><h4>Support</h4><p>Real buttons; a rule card (a color spot, a shape) to point to.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 1 Step 6 slides and adult-led ideas (Guess my rule, picture cards, pens and pencils, odd one out). Materials: a big pile of buttons, a hoop, picture cards, pens, pencils and crayons.</p>""",
@@ -174,4 +174,5 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.color("car", "blue", ["red", "green"], 0), w.dots(2), _E[0], _E[1]])
+# odd one out and sorting by size are today's skill and what it builds on: matching and counting instead (QA)
+w.w4(L, [w.color("car", "blue", ["red", "green"], 0), w.dots(2), w.same("teddy", ["ball", "car", "teddy"], when="last week"), w.fingers(4)])

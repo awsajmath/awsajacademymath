@@ -42,9 +42,9 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 12",
     warm_domains=["Mass", "Number"],
     prereq=[
-        dict(q=f'Count the top row. Circle the number.{V(stack(dframe(3, 0, s=50), numcards([2, 3, 4], w=60, h=72, fs=46), gap=18))}', a="3",
+        dict(q=f'Count the top row. Circle the number.{V(stack(dframe(3, 0, s=40), numcards([2, 3, 4], w=56, h=66, fs=44), gap=12))}', a="3",
              slide="Count the top row. Circle the number."),
-        dict(q=f'Circle the double.{V(side(F(dframe(2, 2, s=44, cols=3)), F(dframe(2, 3, s=44, cols=3)), gap=30))}', a="the left frame (2 and 2)",
+        dict(q=f'Circle the double.{V(side(F(dframe(2, 2, s=48, cols=3)), F(dframe(2, 3, s=48, cols=3)), gap=30))}', a="the left frame (2 and 2)",
              slide="Circle the double: the same in each row."),
     ],
     intro=dict(
@@ -64,15 +64,15 @@ L = dict(
                    "SAY: 'The same again. Double 1 is 2.'"),
     ],
     wedo=[
-        dict(prompt="Show double 3.", svg=roll(3, 3, 3),
+        dict(prompt="Show double 3.", svg=roll(3, 3, 0),
              a="“I have made double 3. Double 3 is 6.”",
              notes="A child puts 3 red in the top row. Another child makes the same in the bottom row: 3 blue. "
                    "ASK: 'Are the rows the same?' Count all: 6. All say the stem."),
-        dict(prompt="Show double 2.", svg=roll(2, 2, 2),
+        dict(prompt="Show double 2.", svg=roll(2, 2, 0),
              a="“I have made double 2. Double 2 is 4.”",
              notes="Children build double 2 on their own ten frames with double-sided counters: 2 red on top, 2 blue below. "
                    "Partners check: 'Same in each row?' All say: 'Double 2 is 4.'"),
-        dict(prompt="Show double 5.", svg=roll(5, 5, 5),
+        dict(prompt="Show double 5.", svg=roll(5, 5, 0),
              a="“I have made double 5. Double 5 is 10.” The ten frame is full.",
              notes="Children put 5 red in the top row, then 5 blue. ASK: 'What do you notice?' (it is full) "
                    "SAY: 'Double 5 is 10.' Then the barrier game: one child shows some toy ducks, the partner builds the same."),
@@ -233,4 +233,4 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.fingers(4), w.shape_pick("triangle", ["triangle", "circle", "square"], "triangle", when="last term"), _E[0], _E[1]])
+w.w4(L, [w.fingers(4), w.shape_pick("triangle", ["triangle", "circle", "square"], "triangle", when="last term"), _E[0], w.one_more("apple", 6, [6, 7, 8], when="last month")])

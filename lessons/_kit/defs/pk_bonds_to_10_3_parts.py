@@ -56,10 +56,10 @@ L = dict(
              a="“There are 0 here, 8 there and 2 there. There are 10 altogether.”",
              notes="ASK: 'How many on the log?' (none, 0) 'In the pond?' 8. 'On the grass?' 2. "
                    "SAY: 'None on the log. That part is 0. Still 10 altogether.'"),
-        dict(prompt="Count red and yellow. Find how many blue make 10.", svg=tenframe(7, s=72, cols=RYB(4, 3, 0)),
-             a="3 blue. “4 red, 3 yellow and 3 blue. 10 altogether.”",
-             notes="Children shake 10 beans or counters in 3 colors and drop them. On the class ten frame: 4 red, 3 yellow. "
-                   "ASK: 'How many gaps?' (3) A child fills them with blue. Count all: 10."),
+        dict(prompt="Count red and yellow. Find how many blue make 10.", svg=tenframe(8, s=72, cols=RYB(5, 3, 0)),
+             a="2 blue. “5 red, 3 yellow and 2 blue. 10 altogether.”",
+             notes="Children shake 10 beans or counters in 3 colors and drop them. On the class ten frame: 5 red, 3 yellow. "
+                   "ASK: 'How many gaps?' (2) A child fills them with blue. Count all: 10."),
         dict(prompt="Find the dots for the last carriage. Make 10.", svg=train([4, 3, None], s=110),
              a="3 dots. “4, 3 and 3 make 10.”",
              notes="Count the dots on carriage 1 (4) and carriage 2 (3): 7 so far. Count on with fingers to 10: 8, 9, 10. "
@@ -67,20 +67,20 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Count the ducks in each place. Circle how many altogether.",
-             svg=stack(scene(3, 4, 3, W=440, H=220, s=32), numcards([3, 4, 10], w=60, h=72, fs=46), gap=16),
+             svg=stack(scene(3, 4, 3, W=380, H=250, s=32), numcards([3, 4, 10], w=60, h=72, fs=46), gap=16),
              a="10"),
-        dict(stars=1, prompt="Color 3 red, 3 yellow, 4 blue.", svg=tenframe(10, "ring", s=40),
-             a="3 red, 3 yellow and 4 blue: 10 altogether"),
-        dict(stars=2, prompt="Count 4 red and 3 yellow. Draw blue beans to 10.",
-             svg=side(pombox(["RR", "RR"], s=40, kind="counter"), pombox(["YY", "Y"], s=40, kind="counter"), pombox(["   ", "   "], s=40, kind="counter"), gap=16),
-             a="3 blue beans drawn"),
+        dict(stars=1, prompt="Color 6 red, 2 yellow, 2 blue.", svg=tenframe(10, "ring", s=40),
+             a="6 red, 2 yellow and 2 blue: 10 altogether"),
+        dict(stars=2, prompt="Count the red and the yellow. Draw blue counters to make 10.",
+             svg=stack(side(pombox(["R"], s=40, kind="counter"), pombox(["YYY", "YY"], s=40, kind="counter"), gap=16), pombox(["   ", "   "], s=40, kind="counter"), gap=16),
+             a="4 blue counters drawn"),
         dict(stars=3, prompt="Draw 10 ducks. Draw some on the log, pond and grass.", svg=scene(0, 0, 0, W=600, H=260).replace('<svg ', '<svg data-write="1" ', 1),
              a="any 3 parts that make 10, for example 3, 5 and 2"),
     ],
     exit=[
         dict(wide=True, prompt="Explain: “___ here, ___ there and ___ there. ___ altogether.”",
-             svg=side(pombox(["RR", "RR"], s=56, kind="counter"), pombox(["YYY", "YY"], s=56, kind="counter"), pombox(["B"], s=56, kind="counter"), gap=40), work="",
-             a="“4 here, 5 there and 1 there. 10 altogether.”"),
+             svg=side(pombox(["RRR", "RRR"], s=56, kind="counter"), pombox(["YYY"], s=56, kind="counter"), pombox(["B"], s=56, kind="counter"), gap=40), work="",
+             a="“6 here, 3 there and 1 there. 10 altogether.”"),
     ],
 )
 L["warm4"] = [
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Will not accept a part of 0:</b> “None on the log. That part is 0. Still 10.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Red, yellow and blue crayons and counters on the tables. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: count 3 parts, say altogether 10. Start with 2 parts filled and ask how many more make 10. Leave the ★★★ drawing until 3 parts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>3 groups: 4, 5 and 1. “4 here, 5 there and 1 there. 10 altogether.”</li><li>If time: empty one group and move them: “Still 10? A part can be 0.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>3 groups: 6, 3 and 1. “6 here, 3 there and 1 there. 10 altogether.”</li><li>If time: empty one group and move them: “Still 10? A part can be 0.”</li></ul>
 <h4>Show call</h4><p>Show 10 in 3 parts (3, 3 and 4), then move some to a new split. “Is it still 10? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___ here, ___ there and ___ there.” “There are ___ altogether.” “10 is made of ___, ___ and ___.”</p>
@@ -171,10 +171,10 @@ for p, g in zip(L["wedo"], [
         ell="Show an empty hand: “none, 0”.", tier2="Use 3 hoops; leave one hoop empty.",
         watch="Saying there are only 2 parts. Response: “The log is a part too. It has 0 ducks.”"),
     _gd(intro="In this problem we find how many blue make 10.",
-        steps=["Count the red: 4.", "Count the yellow: 3.", "Count the empty boxes: 3.", "Fill them with blue: 10."],
-        tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [4, 3, "?"], "answer": 3}],
-        point="The empty boxes show the third part. 4 red and 3 yellow fill 7 boxes, so 3 boxes are left for blue.", say="“How many gaps? So how many blue do we need? Why?”",
-        student="“4 red, 3 yellow and 3 blue. 10 altogether.”",
+        steps=["Count the red: 5.", "Count the yellow: 3.", "Count the empty boxes: 2.", "Fill them with blue: 10."],
+        tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 10, "parts": [5, 3, "?"], "answer": 2}],
+        point="The empty boxes show the third part. 5 red and 3 yellow fill 8 boxes, so 2 boxes are left for blue.", say="“How many gaps? So how many blue do we need? Why?”",
+        student="“5 red, 3 yellow and 2 blue. 10 altogether.”",
         ell="Name the colors: red, yellow, blue.", tier2="Fill the gaps with real blue counters.",
         watch="Counting all the boxes again (10). Response: “10 is the whole. The blue part is only the empty boxes.”"),
     _gd(intro="In this problem we find the dots for the last carriage.",
@@ -193,17 +193,17 @@ for p, g in zip(L["youdo"], [
         tell="“Count all 3 places.”",
         watch="Circling 3 or 4 (one part). Response: “That is one part. Altogether means all the ducks. Count them all.”"),
     _gd(intro="In this problem we color 3 parts.",
-        steps=["Color 3 red.", "Color 3 yellow.", "Color 4 blue.", "Count all: 10."],
-        tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [3, 3, 4]}],
-        point="3, 3 and 4 make 10. Each color is a part; all the colors fill the whole frame.", ell="Point to each crayon: red, yellow, blue.", tier2="Put real counters in each color first.",
-        tell="“Count as you color. Stop at 3.”",
-        watch="Coloring 4 red. Response: “Count the red: 1, 2, 3. Stop. Red is a part of 3.”"),
-    _gd(intro="In this problem we draw blue beans to make 10.",
-        steps=["Count the red: 4.", "Count on the yellow: 5, 6, 7.", "Count on to 10 as you draw: 8, 9, 10.", "3 blue beans in the empty tray."],
-        tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 10, "parts": [4, 3, "?"], "answer": 3}],
-        point="★★ 4 red and 3 yellow are 7. The third part is how many more make 10: 3.", ell="Frame: “4, 3 and ___ make 10.”", tier2="Put 7 counters on a ten frame; fill the gaps with blue first.",
-        tell="“Count on from 7. Stop at 10.”",
-        watch="Drawing 10 blue beans. Response: “We have 7 already. They count. Count on: 8, 9, 10. Just 3.”"),
+        steps=["Color 6 red.", "Color 2 yellow.", "Color 2 blue.", "Count all: 10."],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 2, 2]}],
+        point="6, 2 and 2 make 10. Each color is a part; all the colors fill the whole frame.", ell="Point to each crayon: red, yellow, blue.", tier2="Put real counters in each color first.",
+        tell="“Count as you color. Stop at 6.”",
+        watch="Coloring 7 red. Response: “Count the red: 1, 2, 3, 4, 5, 6. Stop. Red is a part of 6.”"),
+    _gd(intro="In this problem we draw blue counters to make 10.",
+        steps=["Count the red: 1.", "Count on the yellow: 2, 3, 4, 5, 6.", "Count on to 10 as you draw: 7, 8, 9, 10.", "4 blue counters in the empty tray."],
+        tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 10, "parts": [1, 5, "?"], "answer": 4}],
+        point="★★ 1 red and 5 yellow are 6. The third part is how many more make 10: 4.", ell="Frame: “1, 5 and ___ make 10.”", tier2="Put 6 counters on a ten frame; fill the gaps with blue first.",
+        tell="“Count on from 6. Stop at 10.”",
+        watch="Drawing 10 blue counters. Response: “We have 6 already. They count. Count on: 7, 8, 9, 10. Just 4.”"),
     _gd(intro="In this problem we put 10 ducks in 3 places.",
         steps=["Draw some ducks on the log.", "Draw some in the pond.", "Draw some on the grass.", "Count all: stop at 10."],
         tools=[{"k": "partwhole", "whole": 10, "parts": ["?", "?", "?"]}, {"k": "counters", "n": 10, "color": "yellow"}],
@@ -214,8 +214,8 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we say 3 parts and altogether.",
-        steps=["Count the red: 4.", "Count the yellow: 5.", "Count the blue: 1.", "Say: “4 here, 5 there and 1 there. 10 altogether.”"],
-        tools=[{"k": "partwhole", "whole": 10, "parts": [4, 5, 1]}, {"k": "tenframe", "count": 10}],
+        steps=["Count the red: 6.", "Count the yellow: 3.", "Count the blue: 1.", "Say: “6 here, 3 there and 1 there. 10 altogether.”"],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [6, 3, 1]}, {"k": "tenframe", "count": 10}],
         point="Read 3 parts and the whole; the parts together make the whole.",
         reveals="Says all 3 parts and 10 altogether. Note who counts only 2 parts or loses count.",
         ell="Frame: “___ here, ___ there and ___ there. ___ altogether.”", tier2="Allow the child to touch and move real counters.",

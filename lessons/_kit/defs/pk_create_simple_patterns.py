@@ -69,7 +69,7 @@ L = dict(
              a="any AB pattern, e.g. circle, line, circle, line, circle, line"),
     ],
     exit=[
-        dict(wide=True, prompt="Make a pattern with these 2 things.", svg=stack(tray(["counter", "counter"], s=80, col=[RED, YEL]), train([], s=80, blanks=6), gap=30),
+        dict(wide=True, multistep=False, prompt="Color a pattern. Use these 2 colors.", svg=stack(tray(["counter", "counter"], s=80, col=[RED, YEL]), train([], s=80, blanks=6), gap=30),
              work="", a="any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.”"),
     ],
 )

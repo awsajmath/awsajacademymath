@@ -21,7 +21,11 @@ def two_bars(r1, r2, n1, n2, unit=None):
 
 def cross_rows(a, b, n1, n2):
     """two rows of counters to cross out (students write on them)."""
-    return _w(svg.stack(svg.dots(a, a, r=20, gap=52), svg.dots(b, b, r=20, gap=52), gap=30))
+    def row(n):
+        b = "".join(f'<circle cx="{26 + i*52}" cy="26" r="20" fill="#ffd966" stroke="#222" stroke-width="2.6"/>' for i in range(n))
+        return svg._svg(52 * n + 4, 52, b)
+    # light counters with a dark edge, so a pencil cross shows (black dots hid the crosses)
+    return _w(svg.stack(row(a), row(b), gap=30))
 
 
 L = dict(
@@ -60,11 +64,11 @@ L = dict(
         dict(prompt="1. Cross out 3 on the top row. 2. Cross out 4 on the bottom row. 3. Compare.", svg=cross_rows(9, 9, "9 − 3", "9 − 4"),
              work=cmp("9 − 3", "9 − 4"), a="9 − 3 > 9 − 4 (6 > 5)",
              notes="DO: Cross out together. ASK: 'Which row has more left?' SAY: 'We took away more on the bottom, so less is left.'"),
-        dict(prompt="Tiny compares 45 − 11 and 45 − 24. Is Tiny right?",
+        dict(prompt="Tiny compares 45 − 11 and 45 − 24. Is Tiny right? Circle Yes or No.",
              svg=say("Tiny", "45 − 24 is greater.|24 is greater than 11."),
              work=yes_no() + cmp("45 − 11", "45 − 24"), a="No. 45 − 11 > 45 − 24",
              notes="ASK: 'Which side takes away more?' (45 − 24.) 'Take away more, less is left.' So 45 − 11 is greater. Check: 34 and 21."),
-        dict(prompt="Tommy says 14 − 5 = 14 + 5. Is Tommy right?",
+        dict(prompt="Tommy says 14 − 5 = 14 + 5. Is Tommy right? Circle Yes or No.",
              work=yes_no() + cmp("14 − 5", "14 + 5"), a="No. 14 − 5 < 14 + 5 (9 < 19)",
              notes="ASK: 'Is each side add or subtract?' One adds, one subtracts. SAY: 'Same numbers, but not the same total.' 9 < 19."),
     ],
@@ -76,15 +80,15 @@ L = dict(
         dict(stars=2, prompt="1. Cross out 5 on the top row. 2. Cross out 4 on the bottom row. 3. Compare.", svg=cross_rows(10, 9, "10 − 5", "9 − 4"),
              work=cmp("10 − 5", "9 − 4"), a="10 − 5 = 9 − 4 (5 = 5)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("20 − 5", "20 − 6"), a="20 − 5 > 20 − 6"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("17 − 4", "13 − 4"), a="17 − 4 > 13 − 4"),
+        dict(stars=2, prompt="Circle True or False.", work='<p class="big">16 = 10 + 5</p>' + picks("True", "False"), a="False. 10 + 5 = 15, not 16."),
         dict(stars=3, work_grid=True, prompt="Complete. Then compare.", work=eqs("38 + 12 = {B}", "38 − 12 = {B}") + cmp("38 + 12", "38 − 12"),
              a="50 · 26 · 38 + 12 > 38 − 12"),
-        dict(stars=3, prompt="Sam has 65 stickers. Mo has 65 stickers. Sam gets 17 more. Mo gets 16 more. Who has more stickers?",
+        dict(stars=3, prompt="Sam has 65 stickers. Mo has 65 stickers. Sam gets 17 more. Mo gets 16 more. Circle who has more stickers.",
              work=picks("Sam", "Mo") + cmp("65 + 17", "65 + 16"), a="Sam. 65 + 17 > 65 + 16"),
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", work=cmp("13 + 5", "13 + 9"), a="13 + 5 < 13 + 9"),
-        dict(wide=True, prompt="Write &lt;, &gt; or =. Do not work it out.", work=cmp("45 + 16", "45 − 16"), a="45 + 16 > 45 − 16"),
+        dict(wide=True, prompt="Circle True or False.", work='<p class="big">20 − 7 = 8 + 5</p>' + picks("True", "False"), a="True. 20 − 7 = 13 and 8 + 5 = 13."),
     ],
 )
 
@@ -96,9 +100,9 @@ L["student_intro"] = "In this lesson we will compare two number sentences. We wi
 
 L["warm4"] = [
     W(calc("8 + 7"), "15", "8 + 7 = ___", "Add", "fluency", calc=True),
-    W(f'Count the tens and ones.<div class="vis">{svg.base10(3, 6)}</div>' + eq("{B} tens {B} ones"), "3 tens 6 ones (36)",
+    W(f'Count the tens and ones.<div class="vis">{svg.base10(3, 6)}</div>' + eqs("{B} tens", "{B} ones"), "3 tens 6 ones (36)",
       "Count the tens and ones. ___ tens ___ ones", "Place value", "last month"),
-    W('Find 10 more than 47.' + eq("10 more than 47 is {B}."), "57", "10 more than 47 is ___.", "Place value", "last week"),
+    W('Find 10 more.' + eq("47 + 10 = {B}"), "57", "Find 10 more: 47 + 10 = ___", "Place value", "last week"),
     W(f'Circle the shape with 4 sides.<div class="vis">{svg.shapes_row()}</div>', "the square", "Circle the shape with 4 sides.", "Shapes", "last term"),
 ]
 
@@ -122,7 +126,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“24 > 11, so 45 − 24 is greater” (Tiny):</b> “You took away more. Is what is left more or less?”</li><li><b>Same numbers means = (Tommy):</b> “One adds, one subtracts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and bar strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: build both sides, choose < > =, say the stem. Leave the ★★★ problems until the symbol is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>13 + 5 < 13 + 9. Shows: compares by the part that is different.</li><li>45 + 16 > 45 − 16. Shows: add makes more than subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>13 + 5 < 13 + 9. Shows: compares by the part that is different.</li><li>20 − 7 = 8 + 5: True. Shows: reads = as “the same value as”.</li></ul>
 <h4>Show call</h4><p>Show 50 − 12 and 50 − 20. “Which is greater, without working out? How do you know?” (50 − 12: it takes away less.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than / less than / equal to ___.”</p><h4>Support</h4><p>Counters, ten frames and bar strips.</p>""",
@@ -213,10 +217,11 @@ guides(L, "youdo", [
         tools=[{"k": "compare", "a": 15, "b": 14}],
         point="★★ Take away less, more is left.", tell="“Who takes away more?”", ell="Frame: “I take away more, so ___ is less.”",
         tier2="Check: 15 and 14.", watch="Writing < because 6 > 5. Response: “6 is taken away. Less is left.”"),
-    _gd(intro="In this problem we compare 17 − 4 and 13 − 4.", steps=["1. Both take away 4.", "2. Compare 17 and 13.", "3. 17 is more: write >."],
-        tools=[{"k": "compare", "a": 13, "b": 9}],
-        point="★★ Same amount taken away, so the greater start is greater.", tell="“What is the same? What is different?”", ell="Frame: “The parts are the same, but ___.”",
-        tier2="Check: 13 and 9.", watch="Writing =. Response: “The starts are different.”"),
+    _gd(intro="In this problem we check if 16 = 10 + 5 is true.", steps=["1. Read the = sign: both sides must have the same value.", "2. Work out 10 + 5 = 15.", "3. 16 and 15 are not the same.", "4. Circle False."],
+        tools=[{"k": "compare", "a": 16, "b": 15}],
+        point="★★ = means both sides have the same value. The total can be on the left: 16 is not 10 + 5, because 10 + 5 is 15.", tell="“Work out the side with + first. Then compare.”",
+        ell="Frame: “16 is not equal to 15, so it is false.”", tier2="Build 16 cubes and 10 + 5 cubes; stand the towers side by side.",
+        watch="Circling True because the answer is usually on the right. Response: “= means the same value. Is 15 the same as 16?”"),
     _gd(intro="In this problem we add and subtract the same numbers.", steps=["1. 38 + 12 = 50.", "2. 38 − 12 = 26.", "3. Compare: 50 > 26."],
         tools=[{"k": "compare", "a": 50, "b": 26}],
         point="★★★ The sum is greater than the difference.", tell="“Read the sign before you work it out.”", ell="Frame: “Add makes more. Subtract makes less.”",
@@ -231,7 +236,8 @@ guides(L, "exit", [
     _gd(intro="In this problem we compare 13 + 5 and 13 + 9.", steps=["Same 13.", "5 or 9: 9 is more.", "Write <."],
         point="Compare by the part that is different.", reveals="<. Students who work out both sides can compare, but not yet reason.", ell="Read aloud.",
         tier2="Read aloud; allow bars.", watch="Writing >. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we compare add and subtract.", steps=["Same numbers.", "Add makes more.", "Write >."],
-        point="Sum is greater than difference.", reveals=">. Shows: reads the operation.", ell="Read aloud; point to + and −.",
-        tier2="Read aloud.", watch="Writing =. Note it for tomorrow's warm-up."),
+    _gd(intro="In this problem we check if 20 − 7 = 8 + 5 is true.", steps=["Work out 20 − 7 = 13.", "Work out 8 + 5 = 13.", "Same value: circle True."],
+        tools=[{"k": "compare", "a": 13, "b": 13}],
+        point="= means both sides have the same value, even when both sides have a calculation.", reveals="True. Shows: reads = as “the same value as”.", ell="Read aloud; point to the = sign.",
+        tier2="Read aloud.", watch="Circling False because the numbers are different. Note it for tomorrow's warm-up."),
 ])

@@ -5,12 +5,14 @@ part into every box), bar models with a number in one part, and a brace for the 
 SPED / ELL Grade 1 students. Year build yb18 (24 Nov)."""
 from defs._yb18 import (gd, N, attach, finish_warm, guide, big, fr, frs, wq, Wm, calc, cbar, towers, nl100)
 from lessons import yes_no
+import svg
+from defs._g2_numberline import nl as NL
 
 WARM4 = [
     calc("15 − 6 =", "9", "Subtraction", "fluency"),
     Wm(wq("Circle the <b>taller</b> tower.", towers(5, 8, cols=("#2f6fd1", "#3f9b3a"))), "the 2nd tower (8 cubes)", "Circle the taller tower.", "Height", "last term"),
-    Wm(big("56 = 50 + {B}"), "6", "56 = 50 + ___", "Place value", "last month"),
-    Wm(wq("What number is the arrow on?", nl100(70), "{B}"), "70", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Count the tens and ones. Write the number.", svg.base10(5, 6), "{B}"), "56", "Count the tens and ones. Write the number.", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=440, fs=30, arrows=[(70, None)])), "70", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(
@@ -22,7 +24,7 @@ L = dict(
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 9",
     prereq=[
-        dict(q=wq("Find 1/2 of 8.", cbar(2, fill=[4, 4]), "1/2 of 8 = {B}"), a="4", slide="Find 1/2 of 8."),
+        dict(q=wq("Find 1/2 of 8.", cbar(2, fill=[4, 4]), "{B}"), a="4", slide="Find 1/2 of 8."),
         dict(q=wq("How many equal parts?", cbar(3), "{B}"), a="3", slide="How many equal parts in the bar?"),
         dict(q=wq("Is 6 the part or the whole? Circle.", cbar(2, fill=[3, 3], whole=6)) + '<p class="frame"><span class="pick">part</span> <span class="pick">whole</span></p>',
              a="the whole", slide="Is 6 the part or the whole?"),
@@ -34,10 +36,10 @@ L = dict(
         stem="The whole is split into ___ equal parts. One part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(prompt="The whole is 8. It is split into 4 equal parts.", svg=cbar(4, fill=[2, 2, 2, 2], whole=8),
-             work=frs("Each part is {S}.", "1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
+        dict(prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=cbar(4, fill=[2, 2, 2, 2], whole=8),
+             work=fr("1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
              notes="Point to the whole: 8. Count the boxes: 4 equal parts. Each box has 2. So 1/4 of 8 is 2."),
-        dict(prompt="Ron eats 1/3 of the sweets. He eats 4. How many sweets were there?", svg=cbar(3, fill=[4, None, None], whole="?"),
+        dict(prompt="Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", svg=cbar(3, fill=[4, None, None], whole="?"),
              work=fr("1/3 of {S} = 4"), a="12 sweets. 1/3 of 12 = 4.",
              notes="We know a PART: 4. 1/3 means 3 equal parts. Copy 4 into each box: 4, 8, 12. The whole is 12."),
         dict(prompt="Find the whole.", svg=cbar(4, num=[5, None, None, None], whole="?"),
@@ -49,10 +51,10 @@ L = dict(
              notes="1/2: 2 equal parts. Copy 3 counters into the other box. Count them all: 6."),
         dict(prompt="Find the whole.", svg=cbar(4, fill=[2, None, None, None], whole="?"), work=fr("1/4 of {S} = 2"), a="8",
              notes="4 equal parts, 2 in each. Draw 2 in every box. 2, 4, 6, 8. The whole is 8."),
-        dict(prompt="Tiny says: “1/2 of ___ = 8, so the whole is 4.” Is Tiny right?", svg=cbar(2, num=[8, None], whole="?"),
+        dict(prompt="Tiny says: “1/2 of ___ = 8, so the whole is 4.” Is Tiny right? Circle Yes or No.", svg=cbar(2, num=[8, None], whole="?"),
              work=yes_no() + fr("The whole is {S}."), a="No. 1/2 of 16 = 8. The whole is 16.",
              notes="Tiny halved 8. But 8 is a PART. 2 equal parts of 8: 8 + 8 = 16."),
-        dict(prompt="Draw the bar. Find the whole.", work=fr("1/3 of {S} = 2"), svg=cbar(3, whole="?", write=True), a="6",
+        dict(prompt="1/3 of the whole is 2. Write 2 in each part. Find the whole.", work=fr("1/3 of {S} = 2"), svg=cbar(3, whole="?", write=True), a="6",
              notes="1/3: 3 equal boxes. Write 2 in each box. 2, 4, 6. The whole is 6."),
     ],
     youdo=[
@@ -62,13 +64,13 @@ L = dict(
         dict(stars=2, prompt="Find the whole.", svg=cbar(2, num=[5, None], whole="?"), work=fr("1/2 of {S} = 5"), a="10"),
         dict(stars=2, prompt="Find the whole.", svg=cbar(3, num=[6, None, None], whole="?"), work=fr("1/3 of {S} = 6"), a="18"),
         dict(stars=2, prompt="Find the whole.", svg=cbar(4, num=[3, None, None, None], whole="?"), work=fr("1/4 of {S} = 3"), a="12"),
-        dict(stars=3, prompt="Max has a ribbon. 1/3 of the ribbon is 3 cm. How long is the ribbon?", svg=cbar(3, num=["3 cm", None, None], whole="?", bw=96),
+        dict(stars=3, prompt="Max has a ribbon. 1/3 of the ribbon is 3 cm. Find the length of the ribbon.", svg=cbar(3, num=["3 cm", None, None], whole="?", bw=96),
              work=fr("The ribbon is {S} cm."), a="9 cm"),
-        dict(stars=3, prompt="Which whole is greater? Circle it.", work=frs("1/2 of {S} = 7", "1/4 of {S} = 3"), a="14 and 12. 14 is greater (1/2 of 14 = 7)."),
+        dict(stars=3, multistep=True, prompt="1. Find each whole. 2. Circle the greater whole.", work=frs("1/2 of {S} = 7", "1/4 of {S} = 3"), a="14 and 12. 14 is greater (1/2 of 14 = 7)."),
     ],
     exit=[
         dict(wide=True, prompt="Find the whole.", svg=cbar(3, num=[5, None, None], whole="?"), work=fr("1/3 of {S} = 5"), a="15"),
-        dict(wide=True, prompt="Kay runs 10 m. That is 1/2 of the race. How long is the race?", svg=cbar(2, num=["10 m", None], whole="?", bw=96),
+        dict(wide=True, prompt="Kay runs 10 m. That is 1/2 of the race. Find the length of the race.", svg=cbar(2, num=["10 m", None], whole="?", bw=96),
              work=fr("The race is {S} m."), a="20 m"),
     ],
 )

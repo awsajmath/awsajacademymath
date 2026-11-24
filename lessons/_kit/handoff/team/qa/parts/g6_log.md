@@ -1,0 +1,35 @@
+# g6 QA log (Kindergarten)
+
+## K_Add_subtract_within_5_column
+- [layout-overflow] Warm-up 4: "47, 48, 49, [box]" digits 5.4 mm beside 20 mm box (num-size FAIL) -> number track picture (trk) with an empty write-in cell
+- [layout-overflow] Extra You Do 8: "4 take away 1 is [box]" digits ratio 0.39 (num-size FAIL) -> big type (40pt) frame
+- [picture-mismatch] I Do 3: "Write 1 + 3 in a column" but the column is already written -> "1 + 3 goes down in a column. Write the answer."
+- [teacher-notes] I Do 1-3, We Do 1-4: Point was a label only, no WHY -> conceptual Point lines (what the column/picture shows and why)
+
+## K_Build_and_draw_shapes
+- [layout-overflow] Warm-up 3: "20, 19, 18, [box]" num-size FAIL -> number track picture
+- [repeat] Exit 2 "Draw a triangle. Use the dots." repeats You Do 6 -> exit 2 is now "Draw a rectangle. Use the dots." (notes + guide updated)
+- [omission] You Do 8 (draw 4 sides, not a square) was dropped from the sheet and slides by the Extra Practice 2-page cap -> smaller dot grid, fits now
+- [layout-fill] You Do 7 Tiny frame "A square needs [] sticks." wrapped on 3 lines in a half cell -> "[] sticks", tell step says it
+- [omission] We Do 4 (count the hexagon sides) is still dropped by the renderer's Extra cap rule (drop_extra) -> not fixed: K cap 4 + Extra cap 2 cannot hold all 15 problems with full-size pictures
+- [teacher-notes] I Do 1-2, We Do 1-3: Point was a label only -> conceptual Point (why sticks = sides, closed shape, side lengths)
+
+## K_Compare_numbers
+- [wording-sped-ell] Warm-up 3 and 4: questions without a command verb ("How many now?", "What number is the arrow on?") -> "Write how many now." / "Write the number the arrow is on."
+- [wording-sped-ell] I Do 2 prompt "five or two? Count the cubes..." -> "Compare five and two. Count the cubes. Write <, > or =."
+- [wording-sped-ell] We Do 4 prompt started with "4 > ___." -> "Write a number. Make 4 > ___ true."
+- [layout-fill] You Do 7: 0 to 10 track tiny in a half cell -> wide row, bigger track cells
+
+## K_Compose_shapes
+- [repeat] You Do 1 "Circle the shape the 2 squares make" repeated We Do 1 -> 2 rectangles make a square (notes updated)
+- [repeat] Exit 1 (2 triangles make a square, square/circle) repeated I Do 1 -> 2 triangles make a rectangle (the K.G.B.6 example), notes + guide updated
+- [omission] We Do 4 is dropped by the Extra Practice 2-page cap -> swapped We Do 3 and 4 so the composing item (2 triangles make a larger triangle) stays; the "Draw 1 line" We Do is the one dropped (You Do 5 still practices it) -> partly fixed
+- [teacher-notes] I Do 1-2, We Do 1-4: Point was a label only -> conceptual Point lines
+
+## K_Count_from_50_to_100
+- [layout-pages] sheet was 5 pages (cap 4) -> I Do 1-3 frames ("The number after 49 is [box].") removed: each track already holds that number, the stem stays in the teacher notes; now 4 pages
+- [layout-overflow] I Do 1-3 frames and Check B "What comes before 40? [box]" num-size FAILs -> frames removed; Check B is a track ___, 40, 41 "Write the number before 40."
+- [layout-overflow] You Do 8 "78, [], [], ..." ran past the side of the page -> number track 78 then 5 empty boxes under the cards
+- [wording-sped-ell] questions without a command verb (We Do 2 "What number did Tiny miss?", We Do 3 "What should Tiny say? Circle it.", exit 2 "True or false?", "Fill in ...") -> "Write the number Tiny missed.", "Circle what Tiny should say.", "Circle True or False. Jo says ...", "Complete the number track / hundred square."
+- [teacher-notes] I Do 1-3, We Do 2, 4: Point was a label only -> conceptual Point (tens, 1 more / 1 less)
+- [omission] the last 2 We Do are dropped by the Extra cap (every number track takes a full row by renderer rule) -> swapped so the seventeen/seventy item stays; "Tiny missed 90" and "count backwards from 75" are dropped -> not fixed: K cap 4 + Extra 2 cannot hold 17 track rows

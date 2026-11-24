@@ -33,7 +33,7 @@ L = dict(
         dict(prompt="Is it fair?", svg=share_row([4, 2], "child", "strawberry", s=48, ws=120, w=200),
              a="not fair. “It is not fair because you have more than me.”",
              notes="SAY: 'We need to share 6 strawberries between 2 children.' Point to the plates. Count each: 4 and 2. "
-                   "ASK: 'Is it fair? How do you know?' Model: 'It is not fair because she has more than me.'"),
+                   "ASK: 'Is it fair? How do you know?' Model: 'It is not fair because you have more than me.'"),
         dict(prompt="Share them one at a time. One for you, one for me.", svg=to_share(6, 2, "strawberry", who="child", s=50, ws=110, w=190),
              a="3 each. “It is fair because we have the same.”",
              notes="Put the 6 strawberries back in the bowl. SAY: 'One for you, one for me.' Deal one at a time onto the 2 plates. "
@@ -111,7 +111,7 @@ attach(L,
     ido=[
         _gd(intro="We look at 2 plates. Is it fair?", steps=["Count each plate: 4 and 2.", "Compare.", "Say: “It is not fair.”", "Say why."],
             tools=EG(2, 3, "strawberries"),
-            point="Not fair: one has more. Line them up and some strawberries have no partner.", say="“Is it fair? How do you know?”", student="“It is not fair because she has more than me.”",
+            point="Not fair: one has more. Line them up and some strawberries have no partner.", say="“Is it fair? How do you know?”", student="“It is not fair because you have more than me.”",
             ell="Thumbs up for fair, thumbs down for not fair.", tier2="Line the 2 sets up side by side.",
             watch="Judging by the plate size. Response: “The plate does not matter. Count the strawberries.”"),
         _gd(intro="We share one at a time.", steps=["Say: one for you, one for me.", "Put 1 on each plate.", "Keep going until none are left.", "Count: 3 and 3."],

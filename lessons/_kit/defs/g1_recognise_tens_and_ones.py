@@ -13,7 +13,7 @@ from defs._g1_add_sub import digit_chart
 if _ls.G1 in _ls.LESSONS:                      # one lesson only: this file replaces lessons.G1
     _ls.LESSONS.remove(_ls.G1)
 
-TO = ('<div class="vis">' + digit_chart([(None, None)], w=90, h=60, sign="") + '</div>' + eq("The number is {S}."))
+TO = eq("The number is {S}.")      # tens and ones are counted on the picture and said with the stem
 B10 = lambda t, o: svg.base10(t, o, s=16)
 
 L = dict(
@@ -39,13 +39,13 @@ L = dict(
         stem="There are ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(prompt="What number is shown?", svg=tfn(32, cell=30, per=2), work=TO, a="3 tens 2 ones · 32",
+        dict(prompt="What number is shown?", svg=tfn(32, cell=30, per=4), work=TO, a="3 tens 2 ones · 32",
              notes="DO: Point to each full ten frame. SAY: 'A full ten frame is one ten. 10, 20, 30.' Then count on the ones: 31, 32. SAY: 'There are 3 tens and 2 ones. The number is 32.'"),
         dict(prompt="What number is shown?", svg=B10(4, 7), work=TO, a="4 tens 7 ones · 47",
              notes="DO: Touch each rod: 10, 20, 30, 40. Then the cubes: 41 ... 47. SAY: 'Tens first, then ones.' Write 47, tens digit first. Watch for 74."),
     ],
     wedo=[
-        dict(prompt="What number is shown?", svg=tfn(37, cell=30, per=2), work=TO, a="3 tens 7 ones · 37",
+        dict(prompt="What number is shown?", svg=tfn(37, cell=30, per=4), work=TO, a="3 tens 7 ones · 37",
              notes="ASK: 'How many full ten frames?' Choral: 10, 20, 30. Then count on the ones. Partners say the stem together."),
         dict(prompt="What number is shown?", svg=B10(4, 8), work=TO, a="4 tens 8 ones · 48",
              notes="ASK: 'Where can you see a ten?' Students point to a rod. Count rods in tens, then cubes in ones."),

@@ -5,6 +5,7 @@ Kindergarten support-block lesson. One counter can be worth more than 1: big rou
 1p, 2p, 5p, 10p coins become plain gray dirham coins "1 dh", "5 dh", "10 dh" (there is no 2 dh coin, so the
 2-counters stay counters). One kind of coin at a time; no mixed totals or change. Year build yb23 (24 Nov)."""
 import svg
+from defs._k_w09 import trk
 from lessons import coins_svg
 from defs._yb23 import (N, attach, finish_warm, guide, gd, vis, big, fr, choices, TF, wq, Wm, nc, counters, labeled,
                         group, towers, notes, F, INK)
@@ -14,13 +15,13 @@ def coins(vals, s=1.0):
     return nc(coins_svg(vals, gap=18, grade="Kindergarten"))
 
 
-VAL = "The counter has a value of {B}."
-TOT = "The total value is {B}."
+VAL = "The value is {B}."
+TOT = "The total is {B}."
 
 WARM4 = [
     Wm(wq("Count the apples.", group("apple", 7, s=50, per=4), "{B}"), "7", "Count the apples.", "Counting", "fluency"),
     Wm(wq("Count the dots.", svg.dots(9, per_row=5, r=13, gap=36), "{B}"), "9", "Count the dots.", "Counting", "last term"),
-    Wm(wq("What comes next?", None, "17, 18, 19, {B}"), "20", "17, 18, 19, ___", "Count to 50", "last month"),
+    Wm(wq("What comes next?", trk([17, 18, 19, None], cell=64, h=60, fs=30)), "20", "17, 18, 19, ___", "Count to 50", "last month"),
     Wm(wq("Circle the note worth more.", notes([10, 5], w=120, h=64)), "QR 10", "Which note is worth more: QR 10 or QR 5?", "Money", "last week"),
 ]
 
@@ -34,14 +35,14 @@ L = dict(
     wrm="WRM Year 1 · Summer Block 5 · Step 1",
     prereq=[
         dict(q=wq("Count the dots.", counters([4], r=60), "{B}"), a="4", slide="Count the dots."),
-        dict(q=wq("Count in 2s.", None, "2, 4, 6, {B}"), a="8", slide="Count in 2s: 2, 4, 6, ___"),
-        dict(q=wq("Count in 10s.", None, "10, 20, 30, {B}"), a="40", slide="Count in 10s: 10, 20, 30, ___"),
+        dict(q=wq("Count in 2s.", trk([2, 4, 6, None], cell=64, h=60, fs=30)), a="8", slide="Count in 2s: 2, 4, 6, ___"),
+        dict(q=wq("Count in 10s.", trk([10, 20, 30, None], cell=64, h=60, fs=30)), a="40", slide="Count in 10s: 10, 20, 30, ___"),
     ],
     intro=dict(
         vocab=[("value", "how much it is worth"), ("counter", "a round piece we count with"), ("coin", "metal money")],
         svg=counters([1, 2, 5, 10], r=48),
         rule="Count the dots on a counter. That is its value. To find the total, count in the value.",
-        stem="The counter has a value of ___.",
+        stem="The value is ___. The total is ___.",
     ),
     ido=[
         dict(prompt="What is the value of the counter?", svg=counters([5], r=80), work=fr(VAL), a="5",
@@ -59,7 +60,7 @@ L = dict(
              notes="Each counter has a value of 2. Count in 2s: 2, 4, 6."),
         dict(prompt="What is the total value? Count in 10s.", svg=counters([10, 10, 10], r=50), work=fr(TOT), a="30",
              notes="Each counter is worth 10. Count in 10s: 10, 20, 30."),
-        dict(prompt="Tiny says: “The total value is 4.” Circle True or False.", svg=counters([2, 2, 2, 2], r=42),
+        dict(prompt="Tiny says: “The total is 4.” Circle True or False.", svg=counters([2, 2, 2, 2], r=42),
              work=TF + fr(TOT), a="False. The total value is 8.",
              notes="Tiny counted the counters. Each has a value of 2. Count in 2s: 2, 4, 6, 8."),
     ],
@@ -89,7 +90,7 @@ finish_warm(L, WARM4, "Touch each apple once; count the full row of 5, then on; 
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 1 · Unitising (dirham coins)"
 L["guide_url"] = "https://drive.google.com/file/d/1kEzBC-yw5gM4UWII1hKpwQuv9q060rYX/view"
 L["guide"] = guide(
-    one="One counter can be worth more than 1: its dots show its value, so we find the total by counting in that value: “The counter has a value of ___.”",
+    one="One counter can be worth more than 1: its dots show its value, so we find the total by counting in that value: “The value is ___.”",
     dnm="count in the value (2s, 5s, 10s), not the counters. Four 5-counters are worth 20, not 4.",
     model="Big dot counters (1, 2, 5, 10) next to dirham coins (1 dh, 5 dh, 10 dh): read the value, then count in it.",
     avoid="Counting every counter as 1. Mixing different coins in one total (later).",
@@ -100,7 +101,7 @@ L["guide"] = guide(
     words=["“How many dots? What is the value of this counter?”", "“One counter can be worth more than 1.”",
            "“Count in fives to find the total: 5, 10, 15.”"],
     routine="See the dots, say the value, count in the value.",
-    route=["Look at one counter: how many dots?", "Say its value: “The counter has a value of ___.”", "Match it to a coin with the same value.",
+    route=["Look at one counter: how many dots?", "Say its value: “The value is ___.”", "Match it to a coin with the same value.",
            "A set of counters: count in the value (1s, 2s, 5s, 10s).", "Say the total value."],
     ido_watch=["<b>Says 4 for four 5-counters:</b> “What is each counter worth? Count in 5s.”",
                "<b>Counts every dot one by one:</b> fine at first; then “Say 5, then count on in 5s.”"],
@@ -112,13 +113,13 @@ L["guide"] = guide(
     skip="Protect: read a counter's value, total a set of the same counters. Leave the ★★★ problems and 10s until 2s and 5s are secure.",
     exits=["30: counts in 10s, not the 3 counters.", "5 dh coin: links a counter to a coin of the same value."],
     show="Show four 5-counters. “What is the total value? How do you know?” (5, 10, 15, 20.)",
-    stems="“The counter has a value of ___.” “It is the same as a ___ dirham coin.” “The total value is ___.”",
+    stems="“The value is ___.” “It is the same as a ___ dirham coin.” “The total is ___.”",
     support="Dot counters, play dirham coins, a hundred square and a number track on the tables.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: value, counter, coin.",
                       point="One counter can stand for more than 1. Its value is the number of dots. A coin works the same way: 1 coin, value 5.",
                       ell="Hold up a 5-counter: “1 counter, value 5.” Point to the dots, then to a 5 dh coin. Students echo.",
-                      student="“The counter has a value of 5.” Rehearse: choral, partner, on your own.",
+                      student="“The value is 5.” Rehearse: choral, partner, on your own.",
                       tier2="Put 5 cubes on the 5-counter, then take them off: 1 counter stands for 5 cubes.")
 
 DC = lambda v: {"k": "dotcards", "n": v, "layout": "dice"} if v <= 6 else {"k": "dotcards", "n": v, "layout": "frame"}
@@ -136,14 +137,14 @@ attach(L, {
     ],
     "ido": [
         N("In this problem 1 counter has 5 dots.", "It is 1 counter, but its value is 5, because it has 5 dots.",
-          ["Count the dots: 5.", "Say “The counter has a value of 5.”", "Write 5."], "Frame: “The counter has a value of 5.”",
+          ["Count the dots: 5.", "Say “The value is 5.”", "Write 5."], "Frame: “The value is 5.”",
           "Put 5 cubes on the counter.", "Writing 1. Response: “1 counter. What is it worth?”",
-          say="“How many dots? What is the value of this counter?”", student="“The counter has a value of 5.”", tools=[DC(5)]),
+          say="“How many dots? What is the value of this counter?”", student="“The value is 5.”", tools=[DC(5)]),
         N("In this problem each counter has 1 dot.", "Each counter has a value of 1, so we count in 1s.",
-          ["Each counter: value 1.", "Count 1, 2, 3, 4, 5.", "Write 5."], "Frame: “The total value is 5.”",
+          ["Each counter: value 1.", "Count 1, 2, 3, 4, 5.", "Write 5."], "Frame: “The total is 5.”",
           "Touch each counter once.", "Skipping a counter. Response: “Touch and count.”", tools=[{"k": "counters", "n": 5}]),
         N("In this problem 4 counters have 5 dots each.", "4 counters, but each is worth 5, so we count in 5s: 20.",
-          ["Each counter: value 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."], "Frame: “The total value is 20.”",
+          ["Each counter: value 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."], "Frame: “The total is 20.”",
           "Put up 1 hand (5 fingers) for each counter.", "Writing 4. Response: “What is each one worth?”",
           say="“One counter can be worth more than 1.”", tools=[HS(5), CO(5, 5, 5, 5)]),
     ],
@@ -161,24 +162,24 @@ attach(L, {
           "Put 2 cubes on each counter.", "Circling True. Response: “What is each counter worth?”", tools=[HS(2)]),
     ],
     "youdo": [
-        N("In this problem 1 counter has 2 dots.", "Its value is 2.", ["Count the dots: 2.", "Write 2."], "Frame: “The counter has a value of 2.”",
+        N("In this problem 1 counter has 2 dots.", "Its value is 2.", ["Count the dots: 2.", "Write 2."], "Frame: “The value is 2.”",
           "Touch each dot.", "Writing 1. Response: “Count the dots.”", tell="“Count the dots, not the counter.”", tools=[DC(2)]),
         N("In this problem 1 counter has 10 dots.", "Its value is 10.", ["Count the top row: 5.", "Count on: 6 to 10.", "Write 10."],
-          "Frame: “The counter has a value of 10.”", "Count the dots with a finger.", "Writing 5 (one row). Response: “Count both rows.”",
+          "Frame: “The value is 10.”", "Count the dots with a finger.", "Writing 5 (one row). Response: “Count both rows.”",
           tell="“Count both rows of dots.”", tools=[DC(10)]),
         N("In this problem each counter is worth 1.", "Count in 1s: 3.", ["Each counter: value 1.", "Count 1, 2, 3.", "Write 3."],
-          "Frame: “The total value is 3.”", "Touch each counter.", "Writing 1. Response: “Count all 3.”", tell="“Touch each one.”", tools=[{"k": "counters", "n": 3}]),
+          "Frame: “The total is 3.”", "Touch each counter.", "Writing 1. Response: “Count all 3.”", tell="“Touch each one.”", tools=[{"k": "counters", "n": 3}]),
         N("In this problem each counter is worth 2.", "Count in 2s: 2, 4, 6, 8.", ["Each counter: value 2.", "Count 2, 4, 6, 8.", "Write 8."],
-          "Frame: “The total value is 8.”", "Put 2 cubes on each counter.", "Writing 4. Response: “Count in 2s.”",
+          "Frame: “The total is 8.”", "Put 2 cubes on each counter.", "Writing 4. Response: “Count in 2s.”",
           tell="“Count in 2s, not 1s.”", tools=[HS(2)]),
         N("In this problem each counter is worth 5.", "Count in 5s: 5, 10, 15.", ["Each counter: value 5.", "Count 5, 10, 15.", "Write 15."],
-          "Frame: “The total value is 15.”", "Hold up a hand of 5 for each counter.", "Writing 3. Response: “Count in 5s.”",
+          "Frame: “The total is 15.”", "Hold up a hand of 5 for each counter.", "Writing 3. Response: “Count in 5s.”",
           tell="“Count in 5s.”", tools=[HS(5)]),
         N("In this problem we match a counter to a coin.", "The counter is worth 5, so it matches the 5 dh coin.",
           ["Count the dots: 5.", "Read the coins.", "Circle the 5 dh coin."], "Frame: “It is the same as a 5 dirham coin.”",
           "Hold the play coins.", "Circling 1 dh. Response: “What is the counter worth?”", tell="“Read the number on each coin.”", tools=[DC(5), CO(10, 1, 5)]),
         N("In this problem 4 coins are worth 10 dirhams each.", "Each coin is worth 10, so count in 10s: 40 dirhams.",
-          ["Each coin: 10 dirhams.", "Count 10, 20, 30, 40.", "Write 40."], "Frame: “The total value is 40 dirhams.”",
+          ["Each coin: 10 dirhams.", "Count 10, 20, 30, 40.", "Write 40."], "Frame: “The total is 40 dirhams.”",
           "Use play 10 dh coins.", "Writing 4. Response: “What is each coin worth?”", tell="“Count in 10s.”",
           reveals="Unitises with coins. Skip if overloaded.", tools=[CO(10, 10, 10, 10)]),
         N("In this problem we find a total of 10.", "A: 5, 10. B: 2, 4, 6. Only A makes 10.",

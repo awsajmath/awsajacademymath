@@ -54,11 +54,11 @@ L = dict(
              notes="Children take turns to point to a shape on the shelf and name it: 'I can see a cylinder: the drum.' "
                    "Then go on a shape hunt round the classroom for cylinders and cubes, holding a real solid to compare."),
         dict(prompt="Find the sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
-             a="Yes. “I know it is a sphere because it is round all over: a curved surface.”",
+             a="The ball is a sphere. “I know it is a sphere because it is round all over: a curved surface.”",
              notes="Pass round a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
                    "All say: 'I know it is a sphere because it has a curved surface.'"),
         dict(prompt="Find the cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
-             a="Yes. “It is a cone because it has a point, a curved surface and a circle face.”",
+             a="The party hat is a cone. “It is a cone because it has a point, a curved surface and a circle face.”",
              notes="Show a party hat beside a cone. Children point to the tip, the curved side and the round bottom. "
                    "ASK: 'Is the ice cream a cone too?' (the bottom part is, the scoop on top is a sphere)"),
         dict(prompt="Find the cylinder in the castle.", svg=side(castle(260), caption(solid3("cylinder", 190, "purple"), "cylinder", fs=28), gap=80),
@@ -80,7 +80,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="1. Find the cylinder. 2. Find a cube in our room.",
              svg=side(obj("can", 200), solid3("cylinder", 170, "purple"), solid3("cube", 150, "yellow"), gap=70), work="",
-             a="Yes: a curved surface and circle faces. A cube: a dice or a cube-shaped box (all square faces)."),
+             a="1. The tin (and the purple cylinder): a curved surface and circle faces. 2. A cube in the room: a dice or a cube-shaped box (all square faces)."),
     ],
 )
 L["warm4"] = [
@@ -223,4 +223,5 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.nextnum([5, 6, 7]), _E[0], w.heavy("brick", "feather", "left", when="last term"), _E[1]])
+w.w4(L, [w.nextnum([5, 6, 7]), _E[0], w.heavy("brick", "feather", "left", when="last term"),
+          w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last month")])

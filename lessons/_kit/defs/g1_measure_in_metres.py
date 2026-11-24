@@ -402,7 +402,7 @@ L = dict(
         dict(stars=2, prompt="Find the height of the date palm.", svg=height_pic("palm", 4, 5, P=60), work=M, a="4 m"),
         dict(stars=2, prompt="Find the length of the whiteboard to the nearest meter.", svg=tape_pic("whiteboard", 2.2, 3), work=M, a="about 2 m"),
         dict(stars=2, wide=True, prompt="Circle 2 things that are longer than 1 m.", svg=things_row(["pencil", "bus", "spoon", "classroom"]), a="a bus, a classroom"),
-        dict(stars=3, prompt="Tiny has only 1 meter stick. Tiny moves it along the wall. How long is the wall?", svg=iterate_pic(3), work=M, a="3 m"),
+        dict(stars=3, prompt="Tiny has only 1 meter stick. Tiny moves it along the wall. Find the length of the wall.", svg=iterate_pic(3), work=M, a="3 m"),
         dict(stars=3, wide=True, prompt="1. Is Omar correct? Circle Yes or No. 2. Circle the right length.", svg=speech("Omar", "My foot is 18 m long.", w=300),
              work=choices(["Yes", "No"]) + choices(["18 cm", "18 m"]), a="No. A foot is small: 18 cm."),
     ],

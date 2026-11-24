@@ -76,14 +76,14 @@ L = dict(
         dict(stars=2, prompt="Circle the 2 plates that show 8.",
              svg=_w(stack(side(dotgroups([4, 4], r=12, step=28, gap=36, plate=True), dotgroups([6, 1], r=12, step=28, gap=36, plate=True), gap=24),
                           dotgroups([5, 3], r=12, step=28, gap=36, plate=True), gap=14)),
-             a="4 and 4 (left) and 5 and 3 (right); 6 and 1 is 7"),
+             a="4 and 4 (top left) and 5 and 3 (bottom); 6 and 1 is 7"),
         dict(stars=3, prompt="Draw 10 dots in 2 groups. Say your 2 parts.", svg=drawspace(420, 220, "10"),
              a="10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Explain: “I see ___ and ___. There are ___.” 2. Show 10 another way.",
-             svg=side(dotgroups([5, 2], r=20, step=42, gap=60, plate=True), tenframe(0, s=60), gap=60), work="",
-             a="“I see 5 and 2. There are 7 altogether.” Then 10 shown in two parts, for example 9 and 1 or 5 and 5."),
+        dict(wide=True, prompt="1. Explain: “I see ___ and ___. There are ___.” 2. Show 10 in 2 parts.",
+             svg=side(dotgroups([6, 2], r=20, step=42, gap=60, plate=True), tenframe(0, s=60), gap=60), work="", multistep=False,
+             a="“I see 6 and 2. There are 8 altogether.” Then 10 shown in two parts, for example 9 and 1 or 5 and 5."),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -110,8 +110,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says only the parts:</b> “And how many altogether?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Dot plates, ten frames and counters on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: see two parts and say the whole. Leave finding plates of 8 (★★) and drawing 10 in parts (★★★) until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Flash a plate of 5 and 2: “I see 5 and 2. There are 7 altogether.”</li><li>“Show 10 a different way and say the parts.” (for example 9 and 1)</li></ul>
-<h4>Show call</h4><p>Show 3 and 3 on a plate. “Did anyone see it a different way?” (2, 2 and 2)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Flash a plate of 6 and 2: “I see 6 and 2. There are 8 altogether.”</li><li>“Show 10 a different way and say the parts.” (for example 9 and 1)</li></ul>
+<h4>Show call</h4><p>Show 4 and 3 on a plate. “Did anyone see it a different way?” (5 and 2: still 7)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I see ___ and ___.” “There are ___ altogether.” “The whole is ___. ___ is a part and ___ is a part.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 5 Step 4 slides and adult-led ideas (dot plates, flash and build, swat the numeral, bingo dabber plates), redrawn.</p>""",
@@ -133,7 +133,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will see small groups of dots.",
                        point="See the parts, then say the whole.",
-                       ell="Pre-teach 3 words: part (cup one hand round a group), whole (arms round all of it), altogether (bring hands together).",
+                       ell="Pre-teach 3 words: part (cup one hand around a group), whole (arms around all of it), altogether (bring hands together).",
                        student="“I see ___ and ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",
                        tier2="Use two colors of counters so the parts stand out.")
 for p, g in zip(L["ido"], [
@@ -195,8 +195,8 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Say the parts and the whole. Then show 10.",
-        steps=["See the parts: 5 and 2.", "Say: “There are 7 altogether.”", "Show 10 on the ten frame in two parts.", "Say the parts."],
-        tools=[PW(7, 5, 2), TF(10)],
+        steps=["See the parts: 6 and 2.", "Say: “There are 8 altogether.”", "Show 10 on the ten frame in two parts.", "Say the parts."],
+        tools=[PW(8, 6, 2), TF(10)],
         point="See parts to name the whole; show 10 a different way, still 10.", reveals="Names the parts and the whole without counting all. Note who counts each dot.",
         ell="Frame: “I see ___ and ___. There are ___ altogether.”", tier2="Allow counters in two colors.",
         watch="Counting every dot. Note it; do not correct during the exit ticket."),

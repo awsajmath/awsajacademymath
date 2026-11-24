@@ -2515,6 +2515,17 @@
    "ccss": "K.CC.A.2, 1.NBT.A.1"
   },
   {
+   "id": "K_Unitising",
+   "grade": "K",
+   "title": "Unitising",
+   "path": "lessons/k-unitising/",
+   "sheet": "lessons/k-unitising/sheet.pdf",
+   "extra": "lessons/k-unitising/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 1",
+   "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)"
+  },
+  {
    "id": "K_Write_number_sentences",
    "grade": "K",
    "title": "Write number sentences",

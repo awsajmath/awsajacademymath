@@ -199,7 +199,7 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
         point="The first place Sara passes is the one after the house: the palm trees.", ell="Frame: “First, Sara passes the trees.”", tier2="Move a counter along the road.",
         tell="“Start at the house.”",
-        watch="Circling the house or the school. Response: “Sara starts at the house. She does not pass it. What is next?”"),
+        watch="Circling the house or the school. Response: “Sara starts at the house. Sara does not pass it. What is next?”"),
     _gd(intro="In this problem we draw the park next to the trees.",
         steps=["Find the trees.", "Find the dashed box next to them.", "Draw the park in the box."],
         tools=[{"k": "grid", "cols": 8, "rows": 4}],

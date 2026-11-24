@@ -8,14 +8,15 @@ from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pi
                         pencils, nl100, obj_rows)
 from lessons import yes_no
 import svg
+from defs._g2_numberline import nl as NL
 
 YN = pick("equal", "unequal")
 
 WARM4 = [
     calc("9 + 4 =", "13", "Addition", "fluency"),
     Wm(wq("Circle the <b>longer</b> pencil.", pencils(150, 230)), "the bottom pencil", "Circle the longer pencil.", "Length", "last term"),
-    Wm(big("4 tens and 3 ones = {B}"), "43", "4 tens and 3 ones = ___", "Place value", "last month"),
-    Wm(wq("What number is the arrow on?", nl100(40), "{B}"), "40", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Count the tens and ones. Write the number.", svg.base10(4, 3), "{B}"), "43", "Count the tens and ones. Write the number.", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=440, fs=30, arrows=[(40, None)])), "40", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(
@@ -28,7 +29,7 @@ L = dict(
     wrm="WRM Year 2 · Summer Block 1 · Step 2",
     prereq=[
         dict(q=wq("Are the groups equal? Circle yes or no.", plates([3, 3, 3], per=2, s=34), None) + yes_no(), a="yes (3 on each plate)", slide="Are the groups equal?"),
-        dict(q=wq("How many on each plate?", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="How many sweets on each plate?"),
+        dict(q=wq("Count the sweets on each plate.", plates([4, 4], per=2, s=34), "{B}"), a="4", slide="How many sweets on each plate?"),
         dict(q=wq("Circle the 2 towers that are equal.", towers(3, 5, 3)), a="the 1st and 3rd towers (3 cubes each)", slide="Which 2 towers are equal?"),
     ],
     intro=dict(
@@ -38,24 +39,24 @@ L = dict(
         stem="There are ___ equal parts. The parts are unequal because they are not the same size.",
     ),
     ido=[
-        dict(prompt="Are the groups equal? How many groups? How many in each?", svg=plates([3, 3, 3, 3], kind="sweet", per=2, s=40),
+        dict(prompt="1. Count the groups. 2. Count the sweets in each group.", svg=plates([3, 3, 3, 3], kind="sweet", per=2, s=40),
              work=frs("{S} groups", "{S} in each"), a="Yes. 4 equal groups. 3 in each group.",
              notes="Count each plate: 3, 3, 3, 3. Every group has 3, so the groups are equal. Say: “There are 4 equal groups.”"),
-        dict(prompt="Is the square split into equal parts? Circle. How many parts?", svg=square_grid(2, 2, shaded=(0,)),
+        dict(prompt="1. Circle equal or unequal. 2. Count the parts.", svg=square_grid(2, 2, shaded=(0,)),
              work=fr(YN) + fr("{S} parts"), a="Yes, equal. 4 equal parts.",
              notes="Lay the shaded part on each other part: it fits every time. The parts are equal. There are 4 equal parts."),
-        dict(prompt="Is the rectangle split into equal parts? Circle.", svg=rect_parts([1, 1, 2]),
+        dict(prompt="Circle equal or unequal.", svg=rect_parts([1, 1, 2]),
              work=fr(YN), a="No. The parts are unequal: the last part is bigger.",
              notes="Lay the first part on the last part: it does not fit. The parts are not the same size. They are unequal."),
     ],
     wedo=[
-        dict(prompt="Draw 12 counters in 2 equal groups. How many in each?", svg=W(plates([0, 0], per=3, s=40)),
+        dict(multistep=False, prompt="1. Draw 12 counters in 2 equal groups. 2. Write how many in each.", svg=W(svg._svg(440, 190, "".join(f'<circle cx="{110 + 220*i}" cy="95" r="88" fill="#f4f4f4" stroke="#222" stroke-width="3"/>' for i in range(2)))),
              work=fr("{S} in each"), a="6 in each group (6 and 6).",
              notes="Share the 12 counters one at a time: one for this plate, one for that plate. Each plate gets 6."),
-        dict(prompt="Is the square split into equal parts? Circle.", svg=square_x(shaded=(0,)),
+        dict(prompt="Circle equal or unequal.", svg=square_x(shaded=(0,)),
              work=fr(YN), a="Equal. 4 equal parts.",
              notes="The parts are triangles, not squares. Fold on the lines: every triangle fits on the others. Equal."),
-        dict(prompt="How many equal parts?", svg=circle_parts([120, 120, 120]),
+        dict(prompt="Count the equal parts.", svg=circle_parts([120, 120, 120]),
              work=fr("{S} parts"), a="3 equal parts.",
              notes="Check the parts are equal first: they are the same size. Count them: 1, 2, 3. There are 3 equal parts."),
         dict(prompt="Draw 1 line. Split the rectangle into 2 equal parts.", svg=blank("rect", s=90),
@@ -65,21 +66,21 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the shapes with equal parts.", svg=labeled([rect_parts([1, 1], w=140, h=90), rect_parts([1, 2], w=140, h=90), circle_parts([90, 90, 90, 90], r=48)]),
              a="A and C"),
-        dict(stars=1, prompt="How many equal parts?", svg=rect_parts([1, 1], shaded=(0,), w=200, h=100), work=fr("{S} parts"), a="2"),
-        dict(stars=1, prompt="How many equal parts?", svg=poly_parts(5), work=fr("{S} parts"), a="5"),
-        dict(stars=2, prompt="How many groups? How many in each?", svg=plates([2, 2, 2], kind="sweet", per=1, s=40), work=frs("{S} groups", "{S} in each"), a="3 equal groups. Each group has 2."),
+        dict(stars=1, prompt="Count the equal parts.", svg=rect_parts([1, 1], shaded=(0,), w=200, h=100), work=fr("{S} parts"), a="2"),
+        dict(stars=1, prompt="Count the equal parts.", svg=poly_parts(5), work=fr("{S} parts"), a="5"),
+        dict(stars=2, prompt="1. Count the groups. 2. Count the sweets in each group.", svg=plates([2, 2, 2], kind="sweet", per=1, s=40), work=frs("{S} groups", "{S} in each"), a="3 equal groups. Each group has 2."),
         dict(stars=2, prompt="Circle the shape with equal parts.", svg=labeled([circle_parts([150, 90, 120], r=50), circle_parts([90, 90, 90, 90], r=50), circle_parts([200, 160], r=50)]),
              a="B"),
-        dict(stars=2, prompt="Are the parts of the bread equal? Circle.", svg=rect_parts([3, 1, 2], w=260, h=70), work=fr(YN),
+        dict(stars=2, prompt="The bread is cut into 3 parts. Circle equal or unequal.", svg=rect_parts([3, 1, 2], w=260, h=70), work=fr(YN),
              a="Unequal. The parts are not the same size."),
         dict(stars=3, prompt="Draw lines. Split the square into 2 parts that are <b>not</b> equal.", svg=blank("square", s=110),
              a="Any line that makes 2 parts of different sizes (not through the middle)."),
-        dict(stars=3, prompt="Tiny says: “The groups look different, so they are unequal.” Is Tiny right?", svg=svg.side_by_side(plates([4], kind="sweet", per=2, s=40), plates([4], kind="sweet", per=4, s=40), gap=30),
+        dict(stars=3, prompt="Tiny says: “The groups look different, so they are unequal.” Is Tiny right? Circle Yes or No.", svg=svg.side_by_side(plates([4], kind="sweet", per=2, s=40), plates([4], kind="sweet", per=4, s=40), gap=30),
              work=yes_no() + fr("{S} in each"), a="No. Each group has 4. The groups are equal."),
     ],
     exit=[
         dict(wide=True, prompt="Draw 1 line. Split the square into 2 equal parts.", svg=blank("square", s=100), a="A line down the middle, across the middle or corner to corner."),
-        dict(wide=True, prompt="Are the parts equal or unequal? Circle.", svg=rect_parts([1, 3, 2], w=240, h=80), work=fr(YN), a="Unequal. The parts are different sizes."),
+        dict(wide=True, prompt="Circle equal or unequal.", svg=rect_parts([1, 3, 2], w=240, h=80), work=fr(YN), a="Unequal. The parts are different sizes."),
     ],
 )
 L["student_intro"] = "In this lesson we will find equal parts. Equal parts are the same size. We check by folding or laying one part on another."
@@ -164,7 +165,7 @@ attach(L, {
           ["Fold a paper square on both diagonals.", "Lay one triangle on another: it fits.", "Circle equal."],
           "Frame: “They are equal even though they are triangles.”", "Fold a real paper square corner to corner, twice.",
           "Circling unequal because the parts are triangles. Response: “Fold it. Do they fit?”", tools=[T_SQ]),
-        N("In this problem we count the equal parts of a circle.", "Check the parts are equal first, then count them.",
+        N("In this problem we count the equal parts of a circle.", "The 3 parts are the same size, so the circle has 3 equal parts: check the size first, then count.",
           ["Are the parts the same size? Yes.", "Count the parts: 1, 2, 3.", "Write 3."], "Frame: “There are 3 equal parts.”",
           "Give a paper circle cut into 3 equal parts to lay on each other.", "Writing 4 (counting a line). Response: “Count the parts, not the lines.”",
           tools=[T_CI]),

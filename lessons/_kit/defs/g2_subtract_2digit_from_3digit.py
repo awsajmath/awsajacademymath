@@ -35,7 +35,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
         dict(q=f'Count back in tens. 150, 140, 130, {SBOX}', a="120", slide="Count back in tens: 150, 140, 130, ___"),
-        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___"),
+        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___", calc=False),
     ],
     intro=dict(
         vocab=[("line up", "ones under ones, tens under tens"), ("exchange", "swap 1 ten for 10 ones"), ("no tens", "a 0 in the tens column")],

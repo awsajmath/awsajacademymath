@@ -223,9 +223,9 @@ for p, g in zip(L["exit"], [
 
 L["warm4"] = [
     dict(q=f'Count the dots.{V(dice(5, s=130))}', a="5", slide="Count the dots.", strand="Number", when="fluency", calc=False),
-    dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=70))}', a="the tower of 5 (on the right)", slide="Circle the taller tower.", strand="Height", when="last term", calc=False),
-    dict(q=f'Circle the plates shared equally.{V(stack(F(side(dish(2, "apple", s=50, W=150, H=96), dish(2, "apple", s=50, W=150, H=96), gap=8)), F(side(dish(3, "apple", s=50, W=150, H=96), dish(1, "apple", s=50, W=150, H=96), gap=8)), gap=12))}',
-         a="the top 2 plates (2 apples on each)", slide="Circle the plates shared equally.", strand="Sharing", when="last month", calc=False),
+    dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=62, gap=90))}', a="the tower of 5 (on the right)", slide="Circle the taller tower.", strand="Height", when="last term", calc=False),
+    dict(q=f'Circle the plates shared equally.{V(side(F(side(dish(2, "apple", s=56, W=170, H=110), dish(2, "apple", s=56, W=170, H=110), gap=10)), F(side(dish(3, "apple", s=56, W=170, H=110), dish(1, "apple", s=56, W=170, H=110), gap=10)), gap=30))}',
+         a="the left 2 plates (2 apples on each)", slide="Circle the plates shared equally.", strand="Sharing", when="last month", calc=False),
     dict(q=f'Draw what comes next.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=54))}', a="a banana", slide="Apple, banana, apple, banana, apple. Draw what comes next.",
          strand="Pattern", when="last term", calc=False),
 ]

@@ -13,6 +13,9 @@ FARM = [("tree", .14, .28, 74), ("cow", .4, .26, 84), ("ducks", .27, .76, 120), 
 SWAP = [("tree", .14, .28, 74), ("sheep", .4, .26, 76), ("ducks", .27, .76, 120), ("cow", .76, .74, 84)]
 PARK = [("park", .25, .3, 110), ("tree", .75, .3, 80), ("pond", .5, .76, 120)]
 HOME = [("house", .22, .32, 96), ("tree", .55, .32, 80), ("pond", .72, .78, 110)]
+LANE = [("tree", .2, .3, 80), ("sheep", .48, .3, 76), ("house", .78, .32, 90), ("pond", .45, .78, 110)]
+LANE_SWAP = [("tree", .2, .3, 80), ("house", .48, .32, 90), ("sheep", .78, .3, 76), ("pond", .45, .78, 110)]
+SCHOOL = [("tree", .2, .3, 80), ("house", .48, .3, 96), ("ducks", .74, .74, 120)]
 
 
 def _map(items, W=420, H=280, **k):
@@ -82,16 +85,16 @@ L = dict(
              svg=stack(caption(_map([("house", .22, .32, 90), ("ducks", .62, .7, 130)], W=260, H=160), "map", fs=22), caption(_model([("house", .22, .32, 86), ("pond", .62, .7, 130)], W=260, H=160), "model", fs=22), gap=14, write=True),
              a="ducks drawn in the pond on the model"),
         dict(stars=2, prompt="Circle the model that matches the map.",
-             svg=stack(caption(_map(FARM, W=260, H=160, fence=.5), "map", fs=22), side(F(_model(SWAP, W=200, H=130, fence=.5)), F(_model(FARM, W=200, H=130, fence=.5)), gap=20), gap=14, write=True),
-             a="the model on the right (the cow is next to the tree)"),
+             svg=stack(caption(_map(LANE, W=260, H=160), "map", fs=22), F(_model(LANE_SWAP, W=260, H=160)), F(_model(LANE, W=260, H=160)), gap=14, write=True),
+             a="the bottom model (the sheep is next to the tree, as on the map)"),
         dict(stars=3, prompt="Draw the tree on the model.",
              svg=stack(caption(_map(HOME, W=260, H=160), "map", fs=22), caption(_model([("house", .22, .32, 86), ("pond", .72, .78, 100)], W=260, H=160), "model", fs=22), gap=14, write=True),
              a="a tree drawn next to the house, at the top (as on the map)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find the cow on the map. 2. Find it on the model.",
-             svg=side(caption(_map(FARM, W=260, H=160, fence=.5), "map", fs=22), caption(_model(FARM, W=260, H=160, fence=.5), "model", fs=22), gap=40), work="",
-             a="points to the cow on both; “The cow is next to the tree.”"),
+        dict(wide=True, prompt="1. Find the house on the map. 2. Find it on the model.",
+             svg=side(caption(_map(SCHOOL, W=260, H=160), "map", fs=22), caption(_model(SCHOOL, W=260, H=160), "model", fs=22), gap=40), work="",
+             a="points to the house on both; “The house is next to the tree.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -125,7 +128,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Wants an exact copy:</b> “It only needs the same place. A block can be the tree.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the map and the model. Keep real toys and a tray on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find it on the map, put it in the same place on the model. Leave the ★★★ drawing until matching is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child points to the cow on the map, then on the model.</li><li>Child says: “The cow is next to the tree.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child points to the house on the map, then on the model.</li><li>Child says: “The house is next to the tree.”</li></ul>
 <h4>Show call</h4><p>Hold the map beside a child's model. “Point to the sheep on the map. Now on your model. Are they in the same place?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I have made a ___.” “The ___ is next to the ___.”</p><h4>Support</h4><p>A map drawn on big paper so children can put real toys on it before they draw.</p>
@@ -208,10 +211,10 @@ for p, g in zip(L["youdo"], [
         tell="“Draw them in the pond.”",
         watch="Drawing the ducks next to the house. Response: “Look at the map. Where are the ducks?”"),
     _gd(intro="In this problem we find the model that matches the map.",
-        steps=["Find the cow on the map: next to the tree.", "Look at each model.", "Find the cow next to the tree.", "Circle that model."],
+        steps=["Find the sheep on the map: next to the tree.", "Look at each model.", "Find the sheep next to the tree.", "Circle that model."],
         tools=[{"k": "grid", "cols": 8, "rows": 5}],
-        point="★★ A good model has the same things in the same places. Check where the cow is.", ell="Frame: “This model matches. The cow is next to the tree.”", tier2="Check one animal at a time; cover the rest.",
-        tell="“Look at where the cow is.”",
+        point="★★ A good model has the same things in the same places. Check where the sheep is.", ell="Frame: “This model matches. The sheep is next to the tree.”", tier2="Check one thing at a time; cover the rest.",
+        tell="“Look at where the sheep is.”",
         watch="Circling the first model because it has the same animals. Response: “Same animals. Same places?”"),
     _gd(intro="In this problem we draw the tree on the model.",
         steps=["Find the tree on the map.", "Say where it is: next to the house.", "Draw the tree next to the house on the model."],
@@ -221,12 +224,12 @@ for p, g in zip(L["youdo"], [
         watch="Drawing the tree by the pond. Response: “Is the tree next to the pond on the map?”", reveals="Reads a position on the map and uses it on the model."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find the cow on the map and on the model.",
-        steps=["Point to the cow on the map.", "Point to the cow on the model.", "Say: “The cow is next to the tree.”"],
+    _gd(intro="In this problem we find the house on the map and on the model.",
+        steps=["Point to the house on the map.", "Point to the house on the model.", "Say: “The house is next to the tree.”"],
         tools=[{"k": "grid", "cols": 8, "rows": 5}],
-        point="Match a thing on a map to the model and say where it is.", reveals="Matches the cow on both and uses “next to”. Note who names it but cannot say where.",
+        point="Match a thing on a map to the model and say where it is.", reveals="Matches the house on both and uses “next to”. Note who names it but cannot say where.",
         ell="Frame: “The ___ is next to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
-        watch="Pointing to the sheep on the model. Note it; do not correct during the exit ticket."),
+        watch="Pointing to the tree on the model. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
