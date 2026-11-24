@@ -420,7 +420,7 @@
     square: { fill: '#f28c28', pts: cent([[0, 0], [S60, 0], [S60, -S60], [0, -S60]]) },
     thin: { fill: '#e8d3a8', pts: cent([[0, 0], [S60, 0], [S60 + S60 * Math.cos(Math.PI / 6), -S60 / 2], [S60 * Math.cos(Math.PI / 6), -S60 / 2]]) },
   };
-  const TG = 300;  // tangram square side
+  const TG = 260;  // tangram square side
   const TANGRAM = {
     'big triangle': { fill: '#e5484d', pts: cent([[0, 0], [TG, 0], [TG / 2, -TG / 2]]) },
     'big triangle 2': { fill: '#3b7dd8', pts: cent([[0, 0], [TG, 0], [TG / 2, -TG / 2]]) },
@@ -449,7 +449,7 @@
     function setup() {
       pieces = []; sel = -1;
       (Array.isArray(st.pieces) ? st.pieces : set === 'tangram' ? Object.keys(TANGRAM) : []).forEach((p, i) => { const k = typeof p === 'string' ? p : p.k; if (!lib()[k]) return; const tg = set === 'tangram';
-        const TP = [[170, 110], [500, 110], [680, 170], [110, 420], [270, 420], [430, 420], [610, 430]][i] || [200, 300];
+        const TP = [[130, 120], [400, 120], [590, 150], [90, 420], [240, 420], [390, 420], [590, 430]][i] || [200, 300];
         pieces.push({ k, x: tg ? PAL + TP[0] : PAL + 120 + (i % 5) * 140, y: tg ? TP[1] : 140 + Math.floor(i / 5) * 150, rot: (p && p.rot) || 0, flip: false }); });
       draw();
     }
