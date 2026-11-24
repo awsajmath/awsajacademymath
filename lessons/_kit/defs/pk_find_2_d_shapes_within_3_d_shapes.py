@@ -1,0 +1,223 @@
+"""PK4 · Find 2-D shapes within 3-D shapes (Spring Block 6, Step 2).
+Sources: WRM Reception Spring Block 6 (Explore 3-D shape) Step 2: the teaching slides (the faces of a cube are squares,
+of a cylinder circles, of a cuboid rectangles, of a cone a circle; which 3-D shape could have made this footprint: a
+square, a circle, could another shape have made it?), the step page (notes and guidance, key questions, sentence stems,
+adult-led activities: printing with 3-D shapes and paint, predicting footprints, making 3-D shapes with dough, Changes,
+Changes and Naughty Bus) and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import side, stack, frame, caption, container
+from defs._pk_b6 import solid3, flat, arrow, row_fit, match_cols, drawbox, domino
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=10)
+PAINT = "#36b3e0"
+
+
+def face(kind, col, print_, label=None):
+    """a solid, an arrow, and the 2-D shape its flat face prints."""
+    p = flat(print_, 130, PAINT)
+    return side(solid3(kind, 210, col), arrow(90, 44), caption(p, label, fs=28) if label else p, gap=36)
+
+
+def which(print_, kinds=(("cube", "red"), ("cylinder", "yellow"), ("cone", "blue"), ("cuboid", "orange"))):
+    """a footprint in the middle and 4 solids to choose from."""
+    return stack(F(flat(print_, 110, PAINT)), row_fit([solid3(k, 120, c) for k, c in kinds], cw=120, ch=120, gap=40), gap=24)
+
+
+L = dict(
+    id="PK_Find_2_D_shapes_within_3_D_shapes", warm_h=30, check_h=46,
+    tools=["shapes3d", "shapes2d", "counters"],
+    grade="PK4",
+    title="Find 2-D shapes within 3-D shapes",
+    ican="I can find 2-D shapes on 3-D shapes.",
+    ccss="K.G.A.3, K.G.B.4",
+    wrm="WRM Reception · Spring Block 6 · Step 2",
+    warm_domains=["Capacity", "Number"],
+    prereq=[
+        dict(q=f'Circle the cube.{V(row_fit([solid3("sphere", 120, "red"), solid3("cube", 120, "yellow")], cw=110, ch=110, gap=60))}', a="the cube (on the right)", slide="Circle the cube."),
+        dict(q=f'Circle the square.{V(side(flat("circle", 80, "#f2c418"), flat("triangle", 80, "#f2c418"), flat("square", 80, "#f2c418"), gap=30))}', a="the square (on the right)", slide="Circle the square."),
+    ],
+    intro=dict(
+        vocab=[("face", "a flat part of a 3-D shape"), ("print", "press it in paint to make a mark"), ("2-D shape", "a flat shape")],
+        svg=face("cube", "red", "square"),
+        rule="A flat face of a 3-D shape is a 2-D shape.",
+        stem="This shape has a ___ face.",
+    ),
+    ido=[
+        dict(prompt="Which 2-D shapes can you see on the cube?", svg=face("cube", "red", "square", "square"),
+             a="“The faces on this shape are squares.”",
+             notes="Hold a real cube. SAY: 'Rub the flat part. That is a face.' Press a face into paint and print it: 'What shape is it?' (a square) "
+                   "Turn it and print another face: a square again. All say: 'This shape has a square face.'"),
+        dict(prompt="Which 2-D shapes can you see on the cylinder?", svg=face("cylinder", "yellow", "circle", "circle"),
+             a="“The faces on this shape are circles.”",
+             notes="Hold a cylinder. Rub the flat end: 'a face'. Print it: a circle. Rub the side: 'This part is curved. It is not a face.' "
+                   "All say: 'This shape has a circle face.'"),
+    ],
+    wedo=[
+        dict(prompt="Which 2-D shapes can you see on the cuboid?", svg=face("cuboid", "orange", "rect", "rectangle"),
+             a="“The faces on this shape are rectangles.”",
+             notes="A child prints with a cuboid (a small box): a rectangle. ASK: 'Is it a square?' (no, it is longer) "
+                   "All say: 'This shape has a rectangle face.'"),
+        dict(prompt="Which 2-D shape can you see on the cone?", svg=face("cone", "blue", "circle", "circle"),
+             a="“The face on this shape is a circle.”",
+             notes="A child rubs the bottom of a cone: 1 flat face. Print it: a circle. ASK: 'Can we print the pointy part?' (no, it is curved) "
+                   "All say: 'This shape has a circle face.'"),
+        dict(prompt="Which 3-D shape could have made this footprint? How do you know?", svg=which("square"),
+             a="the cube: its faces are squares",
+             notes="Show the square footprint. Children look at the 4 shapes. ASK: 'Which shape has a square face?' A child checks by pressing the real cube "
+                   "on top of the print. 'It fits: the cube.'"),
+        dict(prompt="Which 3-D shape could have made this footprint? Could another shape?", svg=which("circle"),
+             a="the cylinder or the cone: both have a circle face",
+             notes="Show the circle footprint. A child chooses the cylinder and checks. ASK: 'Could another shape have made it?' (the cone) "
+                   "SAY: 'Both have a circle face.' Children predict, then print to check."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the shape that made this print.", svg=stack(F(flat("circle", 90, PAINT)), row_fit([solid3("cube", 120, "red"), solid3("cylinder", 120, "yellow")], cw=110, ch=110, gap=60), gap=20),
+             a="the cylinder"),
+        dict(stars=1, prompt="What shape is the face of the cube? Circle it.", svg=stack(solid3("cube", 120, "red"), side(flat("circle", 70, PAINT), flat("square", 70, PAINT), flat("triangle", 70, PAINT), gap=26), gap=20),
+             a="the square"),
+        dict(stars=2, prompt="Match each shape to its print.", svg=match_cols([solid3("cube", 120, "red"), solid3("cylinder", 120, "yellow"), solid3("cuboid", 120, "orange")],
+                                                                              [flat("rect", 80, PAINT), flat("square", 80, PAINT), flat("circle", 80, PAINT)], cw=120, ch=96, gap=110),
+             a="cube to square, cylinder to circle, cuboid to rectangle"),
+        dict(stars=3, prompt="Draw the print the cone makes.", svg=stack(solid3("cone", 150, "blue"), drawbox(320, 240), gap=24),
+             a="a circle"),
+    ],
+    exit=[
+        dict(wide=True, prompt="What shape is a face on the cube? Which 3-D shape made this circle print?",
+             svg=side(solid3("cube", 140, "red"), F(flat("circle", 110, PAINT)), gap=90), work="",
+             a="a square; the cylinder or the cone"),
+    ],
+)
+L["warm4"] = [
+    dict(q=f'Circle the <b>empty</b> cup.{V(side(container("cup", 0.9, s=110), container("cup", 0.0, s=110), gap=40))}', a="the empty cup",
+         slide="Circle the empty cup.", strand="Measures: capacity", when="last term", calc=False),
+    dict(q=f'Circle the double.{V(side(domino(4, 4, s=70), domino(4, 3, s=70), gap=30))}', a="4 and 4",
+         slide="Circle the double.", strand="Number: doubles", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will find the 2-D shapes on the flat faces of 3-D shapes."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Spr B6 Step 2), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 6 · Step 2 · Find 2-D shapes within 3-D shapes"
+L["guide_url"] = "https://drive.google.com/file/d/1TLHqWEK2tCYfMSBB8gf1HEfH4ISsp1Ls/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>The flat faces of a 3-D shape are 2-D shapes. Children say: “This shape has a ___ face.” “I can see a ___ on the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> name the face (square), not the solid (cube).</div>
+<h4>Key model</h4><p>Real 3-D solids to hold, and printing a face in paint or pressing it in dough.</p>
+<h4>Avoid</h4><p>Teaching from pictures only: hold and print real shapes. Naming edges and vertices.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the empty cup), box 2 is harder (find the double). Read each one aloud; children point first, then circle.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3-D shape: the cube.</li><li>Name a 2-D shape: the square.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot name the cube, go back to holding and naming 3-D shapes first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>face</b> = a flat part of a 3-D shape (rub it)</li><li><b>print</b> = press it in paint to make a mark</li><li><b>2-D shape</b> = a flat shape</li></ul>
+<h4>Teacher words</h4><ul><li>“Rub the flat part. That is a face.”</li><li>“What 2-D shape can you see on this shape?”</li><li>“Which 3-D shape could have made this footprint? How do you know?”</li></ul>
+<h4>Resources</h4><p>Real 3-D shapes (cube, cuboid, cylinder, cone), trays of paint and paper, dough, a feely bag; books Changes, Changes and Naughty Bus.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Rub a face of a cube; print it: a square.</li><li>Print the end of a cylinder: a circle; the curved side is not a face.</li></ol>
+<h4>Watch for</h4><ul><li><b>Says “cube” for the print:</b> “The print is flat. What 2-D shape is it?”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Print a cuboid (rectangle) and a cone (circle); then which shape made the square footprint, and the circle footprint (2 answers).</p>
+<h4>Watch for</h4><ul><li><b>Thinks only one shape makes a circle:</b> “Could another shape have made it? Try the cone.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real shapes and paint or dough on the tables to check. Check every child's first ★ within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: cube gives a square, cylinder gives a circle. Leave the matching (★★) and drawing (★★★) until those are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, show me or point)</h4><ul><li>“Point to a face on your cube. This shape has a ___ face.” (square)</li><li>“Which 3-D shape made this circle footprint?” (cylinder or cone)</li></ul>
+<h4>Show call</h4><p>Show a rectangle print. “Which shape made this? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“This shape is a ___.” “This shape has a ___ face.” “I can see a ___ on the ___.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 6 Step 2 slides and adult-led ideas (printing with 3-D shapes, predicting footprints, dough shapes), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.", point="Warm-up is review, not new learning: capacity (last term) and doubles (last week).",
+                      tier2="Read each box aloud. Let children point before they circle. Help: show a real empty cup; count the dots on each side of the domino.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the cube.",
+        steps=["Look at the 2 shapes.", "Find the one with flat faces.", "Circle the cube."],
+        tools=[{"k": "shapes3d", "shapes": ["sphere", "cube"]}],
+        point="Name a 3-D shape: cube.", say="“What is this shape called?”", ell="Frame: “This shape is a cube.”",
+        tier2="Hold a real cube and a ball.",
+        watch="Circling the sphere. Response: “Does a cube roll?”",
+        stuck="Gate: if a child cannot name the cube, hold and name 3-D shapes again first."),
+    _gd(intro="In this problem we find the square.",
+        steps=["Look at the flat shapes.", "Find 4 sides the same.", "Circle the square."],
+        tools=[{"k": "shapes2d", "shapes": ["circle", "triangle", "square"]}],
+        point="Name a 2-D shape: square.", say="“Point to the square.”", ell="Trace 4 sides in the air.",
+        tier2="Match a square card to the picture.",
+        watch="Circling the triangle. Response: “Count the sides: 3 or 4?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: face, print, 2-D shape.", point="A flat face of a 3-D shape is a 2-D shape.",
+                       ell="Pre-teach 3 words: face (rub the flat part), print (press it in paint), 2-D shape (a flat shape on paper).",
+                       student="“This shape has a ___ face.” Rehearse: choral, partner, on your own, holding the shape.",
+                       tier2="Every child holds a real shape and prints it.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we find the faces of a cube.",
+        steps=["Rub a flat part: a face.", "Print it in paint.", "Look at the print: a square.", "Say: “This shape has a square face.”"],
+        tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "shapes2d", "shapes": ["square"]}],
+        point="The faces of a cube are squares.", say="“What 2-D shape can you see?”", student="“This shape has a square face.”",
+        ell="Frame: “The faces are ___.”", tier2="Print with a real cube.",
+        watch="Saying “cube” for the print. Response: “The print is flat. What 2-D shape is it?”"),
+    _gd(intro="In this problem we find the faces of a cylinder.",
+        steps=["Rub the flat end: a face.", "Print it: a circle.", "Rub the side: curved, not a face.", "Say: “This shape has a circle face.”"],
+        tools=[{"k": "shapes3d", "shape": "cylinder", "show": ["faces"]}, {"k": "shapes2d", "shapes": ["circle"]}],
+        point="The flat faces of a cylinder are circles.", say="“Is this part flat or curved?”", student="“This shape has a circle face.”",
+        ell="Forced choice: “Flat or curved?”", tier2="Print the end of a real tube.",
+        watch="Calling the curved side a face. Response: “Can you print it flat? It is curved.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the faces of a cuboid.",
+        steps=["Rub a face of the cuboid.", "Print it: a rectangle.", "Is it a square? No, it is longer.", "Say: “This shape has a rectangle face.”"],
+        tools=[{"k": "shapes3d", "shape": "cuboid", "show": ["faces"]}, {"k": "shapes2d", "shapes": ["rectangle", "square"]}],
+        point="The faces of a cuboid are rectangles.", say="“Is it a square?”", student="“This shape has a rectangle face.”",
+        ell="Frame: “I can see a ___ on the cuboid.”", tier2="Print with a small box.",
+        watch="Calling it a square. Response: “Are the sides the same? It is longer: a rectangle.”"),
+    _gd(intro="In this problem we find the face of a cone.",
+        steps=["Rub the bottom: 1 flat face.", "Print it: a circle.", "The point is curved.", "Say: “This shape has a circle face.”"],
+        tools=[{"k": "shapes3d", "shape": "cone"}, {"k": "shapes2d", "shapes": ["circle"]}],
+        point="A cone has 1 flat face: a circle.", say="“Can we print the pointy part?”", student="“This shape has a circle face.”",
+        ell="Point and say: “face” (bottom), “curved” (side).", tier2="Press a real cone into dough.",
+        watch="Saying a triangle. Response: “Print the flat part. What shape is it?”"),
+    _gd(intro="In this problem we find the shape that made a square print.",
+        steps=["Look at the print: a square.", "Which shape has a square face?", "Check: press the cube on the print.", "Say: “The cube made it.”"],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone", "cuboid"]}, {"k": "shapes2d", "shapes": ["square"]}],
+        point="Match a footprint back to a solid.", say="“Which 3-D shape could have made this footprint? How do you know?”",
+        student="“The cube. It has a square face.”",
+        ell="Frame: “The ___ made it. It has a ___ face.”", tier2="Hold each real shape over the print.",
+        watch="Choosing the cuboid. Response: “Is its face a square or a rectangle?”"),
+    _gd(intro="In this problem we find the shapes that made a circle print.",
+        steps=["Look at the print: a circle.", "Find a circle face: the cylinder.", "Could another shape? The cone.", "Say: “The cylinder or the cone.”"],
+        tools=[{"k": "shapes3d", "shapes": ["cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["circle"]}],
+        point="More than one solid can make the same footprint.", say="“Could another shape have made it?”",
+        student="“The cylinder or the cone. Both have a circle face.”",
+        ell="Forced choice: “Cylinder or cube?”", tier2="Print with both and compare.",
+        watch="Stopping at one answer. Response: “Try the cone too.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the shape that made a circle print.",
+        steps=["Look at the print: a circle.", "Which shape has a circle face?", "Circle the cylinder."],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder"]}, {"k": "shapes2d", "shapes": ["circle"]}],
+        point="Match a print to a solid.", ell="Frame: “The cylinder made it.”", tier2="Hold a real cylinder over the print.",
+        tell="“Look for a circle face.”",
+        watch="Circling the cube. Response: “Is a cube's face a circle?”"),
+    _gd(intro="In this problem we name the face of a cube.",
+        steps=["Look at the cube.", "Find a flat face.", "It is a square.", "Circle the square."],
+        tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}, {"k": "shapes2d", "shapes": ["circle", "square", "triangle"]}],
+        point="The face of a cube is a square.", ell="Frame: “This shape has a square face.”", tier2="Print a real cube first.",
+        tell="“Name the flat face, not the shape.”",
+        watch="Circling the triangle. Response: “Count the sides of the face.”"),
+    _gd(intro="In this problem we match shapes to prints.",
+        steps=["Cube: square face. Join them.", "Cylinder: circle face. Join them.", "Cuboid: rectangle face. Join them."],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cuboid"]}, {"k": "shapes2d", "shapes": ["rectangle", "square", "circle"]}],
+        point="★★ Each solid's face is a 2-D shape.", ell="Frame: “The ___ makes a ___.”", tier2="Print each real shape first.",
+        tell="“Join each shape to the print it makes.”",
+        watch="Joining the cuboid to the square. Response: “Is it longer? Rectangle.”"),
+    _gd(intro="In this problem we draw the print of a cone.",
+        steps=["Look at the cone.", "Find the flat face: the bottom.", "It is a circle.", "Draw a circle."],
+        tools=[{"k": "shapes3d", "shape": "cone"}, {"k": "shapes2d", "shapes": ["circle"]}],
+        point="★★★ Predict a footprint.", ell="Frame: “The cone makes a circle.”", tier2="Press a real cone in dough first.",
+        tell="“Think: which part is flat?”",
+        watch="Drawing a triangle. Response: “Can the pointy side print? Only the flat face.”", reveals="Predicts the 2-D face of a solid. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we name a face and find the shape that made a circle print.",
+        steps=["Point to a face on the cube.", "Say: “This shape has a square face.”", "Look at the circle print.", "Say: “The cylinder or the cone.”"],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
+        point="Name the 2-D face of a solid; match a footprint to a solid.",
+        reveals="Says “square” (not “cube”) and names the cylinder or cone. Note who names the solid for the face.",
+        ell="Frame: “This shape has a ___ face.”", tier2="Allow real shapes and a print to check.",
+        watch="Saying “cube” for the face. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g

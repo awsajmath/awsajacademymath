@@ -1,0 +1,227 @@
+"""PK4 · Make arrangements of 10 (Spring Block 5, Step 9).
+Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 9: the teaching slides (pom-poms in two trays: 5 and 5,
+7 and 3, 6 and 4, 9 and 1, "I can see ___ here and ___ here. There are ___ altogether."; loose parts in different
+arrangements), the step page (notes and guidance, key questions, sentence stems, adult-led activities: arrangements of
+10 objects, ten frames, loose parts, Ten Black Dots, a barrier game) and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import side, stack, frame, caption, towers, line_of, one
+from defs._pk_b6 import pombox, tenframe, ring_of, rows_of, numcards, arrow, drawbox
+
+V = lambda s: f'<div class="vis">{s}</div>'
+
+
+def _two(a, b, s=50):
+    """two trays side by side: a and b = rows of color letters."""
+    return side(pombox(a, s=s), pombox(b, s=s), gap=40)
+
+
+TEN_RING = ring_of(10, "pompom", s=46, cols=list("GBYGBYGBYG"))
+
+L = dict(
+    id="PK_Make_arrangements_of_10", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "partwhole", "numbertrack"],
+    grade="PK4",
+    title="Make arrangements of 10",
+    ican="I can make 10 in different ways.",
+    ccss="K.CC.B.5, K.OA.A.3",
+    wrm="WRM Reception · Spring Block 5 · Step 9",
+    warm_domains=["Height", "Number"],
+    prereq=[
+        dict(q=f'How many stars? Touch and count.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="How many stars? Touch and count."),
+        dict(q=f'Circle the ten frame with <b>10</b>.{V(side(tenframe(9, s=48), tenframe(10, s=48), gap=40))}', a="the full frame", slide="Circle the ten frame with 10."),
+    ],
+    intro=dict(
+        vocab=[("altogether", "all of them"), ("arrangement", "the way we lay them out"), ("the same", "not changed")],
+        svg=side(pombox(["GBG", "BG"], s=40), pombox(["YBG", "BG"], s=40), arrow(), TEN_RING, gap=18),
+        rule="10 is still 10, however we lay it out.",
+        stem="I can see ___ here and ___ here. There are ___ altogether.",
+    ),
+    ido=[
+        dict(prompt="What does this tell us about 10?", svg=_two(["GB", "BG", "Y"], ["B", "YB", "GG"], s=62),
+             a="“I can see 5 here and 5 here. There are 10 altogether.”",
+             notes="SAY: 'What do you see?' Point to the first tray and count: 1 to 5. Then the second tray: 1 to 5. "
+                   "Sweep both trays with your hand: 'altogether 10.' All say: 'I can see 5 here and 5 here. There are 10 altogether.'"),
+        dict(prompt="I move the 10. Is it still 10?", svg=side(tenframe(10, "pompom", s=56, cols=list("GBYGBYGBYG")), arrow(), TEN_RING, gap=26),
+             a="Yes. Still 10: we only moved them.",
+             notes="Fill a ten frame with 10 pom-poms and count them together. DO: Move them into a circle while children watch. "
+                   "ASK: 'Is it still 10?' Count again, starting at a new pom-pom. SAY: 'I moved them, but there are still 10 altogether.'"),
+    ],
+    wedo=[
+        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["YBG", "GG", "BY"], ["G", "G", "Y"], s=58),
+             a="“7 here and 3 here. 10 altogether.”",
+             notes="ASK: 'How many in this tray?' A child touches and counts: 7. 'And here?' 3. Sweep both: 'How many altogether?' "
+                   "Count all from 1: 10. All say the stem. 'A different way, still 10.'"),
+        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["GB", "BG", "GY"], ["GB", "YG"], s=58),
+             a="“6 here and 4 here. 10 altogether.”",
+             notes="Children count each tray with you: 6, then 4. A child counts all 10, starting from any pom-pom. "
+                   "ASK: 'Did it change when we started in a new place?' (No, still 10.) All say the stem."),
+        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["YYY", "YYY", "BBB"], ["G"], s=58),
+             a="“9 here and 1 here. 10 altogether.”",
+             notes="ASK: 'What do you see?' 9 in a big tray and 1 on its own. Count: 9 and 1. Sweep: 10 altogether. "
+                   "ASK: 'Is 10 always 5 and 5?' (No: 7 and 3, 6 and 4, 9 and 1 are 10 too.)"),
+        dict(prompt="Ten Black Dots: are both 10? What is different?", svg=side(frame(rows_of([4, 3, 2, 1], "dot", s=40, gap=12), pad=14),
+                                                                                   frame(rows_of([5, 5], "dot", s=40, gap=12), pad=14), gap=50),
+             a="Both are 10. They look different: one is a triangle, one is 2 rows of 5.",
+             notes="Read Ten Black Dots (or show the two pictures). Children count each set of dots with you: 10 and 10. "
+                   "ASK: 'What is the same? What is different?' Then partners play the barrier game: one makes 10 their way, the other copies it."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="5 here and 5 here. How many altogether? Circle it.",
+             svg=stack(_two(["GB", "BG", "Y"], ["BY", "GB", "G"], s=52), numcards([5, 10]), gap=26),
+             a="10"),
+        dict(stars=1, prompt="These are 10. I moved them. Circle how many now.",
+             svg=stack(side(tenframe(10, "pompom", s=46, cols=list("BBBBBYYYYY")), arrow(), ring_of(10, "pompom", s=40, cols=list("BBBBBYYYYY")), gap=20),
+                       numcards([8, 9, 10]), gap=22),
+             a="10 (still 10)"),
+        dict(stars=2, prompt="Circle every group of 10.",
+             svg=stack(side(frame(rows_of([5, 5], "button", s=52, gap=12), pad=12), frame(rows_of([4, 4], "button", s=52, gap=12), pad=12), gap=30),
+                      frame(ring_of(10, "button", s=46), pad=8), gap=22),
+             a="2 groups: the 2 rows of 5 and the circle (not the 8)"),
+        dict(stars=3, prompt="Draw 10 dots your way.", svg=drawbox(420, 210),
+             a="any arrangement of 10 dots"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Say: “___ here and ___ here. ___ altogether.” I move them. How many now?",
+             svg=side(_two(["GB", "BG", "GY"], ["GB", "YG"], s=50), arrow(), ring_of(10, "pompom", s=40, cols=list("GBBGGYGBYG")), gap=24), work="",
+             a="“6 here and 4 here. 10 altogether.” Still 10 when moved."),
+    ],
+)
+L["warm4"] = [
+    dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=60))}', a="the blue tower",
+         slide="Circle the taller tower.", strand="Measures: height", when="last month", calc=False),
+    dict(q=f'7 balls, 1 more. Circle how many.{V(stack(side(rows_of([4, 3], "ball", s=60, gap=12), one("ball", 64, "#3f9b3a"), gap=30), numcards([7, 8, 9], w=64, h=76, fs=48), gap=18))}',
+         a="8", slide="7 balls, 1 more. Circle how many.", strand="Number: 1 more", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will make 10 in different ways and see that it is still 10."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Spr B5 Step 9), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 9 · Make arrangements of 10"
+L["guide_url"] = "https://drive.google.com/file/d/1ltWE84qRtDkllyP5T11HaqZ9c5OoM7vk/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>10 can be laid out in many ways and it is still 10. Children say: “I can see ___ here and ___ here. There are ___ altogether.”</p>
+<div class="dnm"><b>Do not miss:</b> moving the objects does not change how many.</div>
+<h4>Key model</h4><p>10 pom-poms in two trays (5 and 5, 7 and 3, 6 and 4, 9 and 1) and a ten frame.</p>
+<h4>Avoid</h4><p>The + and = signs. Only ever showing 5 and 5.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (taller tower), box 2 is harder (1 more than 7). Read each one aloud; children point first, then circle.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Find the full ten frame: 10.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practise touch and count with 10 cubes in a line before arranging.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them (sweep a big circle round the set)</li><li><b>arrangement</b> = the way we lay them out</li><li><b>the same</b> = not changed</li></ul>
+<h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“I moved them. Is it still 10?”</li><li>“Show me a different way to make 10.”</li></ul>
+<h4>Resources</h4><p>10 pom-poms or counters per pair, two trays, ten frames, loose parts (shells, buttons, conkers), the book Ten Black Dots.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>5 here and 5 here: 10 altogether.</li><li>Move the same 10 into a circle and recount: still 10.</li></ol>
+<h4>Watch for</h4><ul><li><b>Thinks moving changes how many:</b> “Watch, I only moved them. Count again.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>7 and 3, 6 and 4, 9 and 1 in two trays; Ten Black Dots and the barrier game.</p>
+<h4>Watch for</h4><ul><li><b>Counts one tray only:</b> “And these? Count them all: altogether.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Loose parts and a ten frame on the tables. Check every child's first ★ within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: count 10, see it stays 10 when moved, say the stem. Leave the ★★★ drawing until one arrangement is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, objects or point and say)</h4><ul><li>6 and 4 in two trays: “6 here and 4 here. 10 altogether.”</li><li>Move them into a circle: “How many now?” Still 10: “I just moved them.”</li></ul>
+<h4>Show call</h4><p>Make one arrangement of 10, then move some pieces in front of the class. “Is it still 10? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“I can see ___ here and ___ here.” “There are ___ altogether.” “It is still 10. I just moved them.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 5 Step 9 slides and adult-led ideas (arrangements of 10 objects, ten frames, loose parts, Ten Black Dots, the barrier game), redrawn. Materials: pom-poms or counters, trays, ten frames, loose parts.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.", point="Warm-up is review, not new learning: height (last month) and 1 more (last week).",
+                      tier2="Read each box aloud. Let children point before they circle. Help: build the 2 towers with cubes; show 7 fingers, then 1 more.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count the stars. How many?",
+        steps=["Touch each star once.", "Say one number for each star.", "Say the last number: 10."],
+        tools=[{"k": "counters", "n": 10, "color": "yellow", "rows": 5}, {"k": "tenframe", "count": 10}],
+        point="Count 10 objects, touching each once.", say="“How many stars?”", ell="Frame: “There are 10 stars.”",
+        tier2="Put a counter on each star as you count.",
+        watch="Touching one star twice. Response: “One number for each star.”"),
+    _gd(intro="In this problem we find the ten frame with 10.",
+        steps=["Look for an empty box.", "A full frame is 10.", "Circle the full frame."],
+        tools=[{"k": "tenframe", "count": 10}],
+        point="A full ten frame is 10.", say="“Is it full? Then it is 10.”", ell="Pat each box: “full”.",
+        tier2="Count the counters in each frame with a finger.",
+        watch="Circling the 9 frame. Response: “Look: one box is empty. Is it full?”",
+        stuck="Gate: if a child cannot count 10 the same way twice, practise touch and count with 10 cubes before the lesson."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, arrangement, the same.",
+                       point="10 is still 10, however we lay it out.",
+                       ell="Pre-teach 3 words: altogether (sweep a big circle), arrangement (lay them out), the same (not changed).",
+                       student="“I can see ___ here and ___ here. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       tier2="Give 10 real pom-poms in two groups before showing the picture. Keep them on the table all lesson.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we see 10 pom-poms in 2 trays.",
+        steps=["Count this tray: 5.", "Count that tray: 5.", "Sweep both and count all: 10.", "Say: “5 here and 5 here. 10 altogether.”"],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}],
+        point="Read two parts and the whole: 5 here and 5 here, 10 altogether.", say="“What do you see? How do you see it?”",
+        student="“I can see 5 here and 5 here. There are 10 altogether.”",
+        ell="Point to each tray for “here”; sweep both for “altogether”.", tier2="Give 10 real pom-poms in 2 trays to touch.",
+        watch="Saying 5 for the total. Response: “That is one part. Count them all: altogether.”"),
+    _gd(intro="In this problem we move the same 10. Is it still 10?",
+        steps=["Count the full ten frame: 10.", "Move them into a circle.", "Count again from a new place: 10.", "Say: “Still 10. I just moved them.”"],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "color": "red"}],
+        point="Moving the objects does not change how many.", say="“I moved them. Is it still 10? How do you know?”",
+        student="“It is still 10. I just moved them.”",
+        ell="Forced choice first: “Still 10: yes or no?”", tier2="Child moves the real pom-poms and counts again.",
+        watch="Thinking a circle is more. Response: “Did we add any? Did we take any away? Count again.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we see 10 pom-poms in 2 trays: 7 and 3.",
+        steps=["Count this tray: 7.", "Count that tray: 3.", "Count all: 10.", "Say: “7 here and 3 here. 10 altogether.”"],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [7, 3]}, {"k": "tenframe", "count": 10}],
+        point="7 and 3 is another way to make 10.", say="“How many here? How many here? How many altogether?”",
+        student="“I can see 7 here and 3 here. There are 10 altogether.”",
+        ell="Frame: “I can see ___ here and ___ here.”", tier2="Move counted pom-poms to one side.",
+        watch="Counting only the big tray. Response: “And these? Count them all.”"),
+    _gd(intro="In this problem we see 10 pom-poms in 2 trays: 6 and 4.",
+        steps=["Count this tray: 6.", "Count that tray: 4.", "Count all from a new place: 10.", "Say: “6 here and 4 here. 10 altogether.”"],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "tenframe", "count": 10}],
+        point="Start counting anywhere: the total is the same.", say="“Did it change when we started in a new place?”",
+        student="“I can see 6 here and 4 here. There are 10 altogether.”",
+        ell="Choral, then partner: say the stem.", tier2="Touch each pom-pom once; put a counter on each.",
+        watch="Counting one twice and getting 11. Response: “Touch each one once. Move it as you count.”"),
+    _gd(intro="In this problem we see 10 pom-poms: 9 and 1.",
+        steps=["Count the big tray: 9.", "Count the small tray: 1.", "Count all: 10.", "Say: “9 here and 1 here. 10 altogether.”"],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [9, 1]}, {"k": "tenframe", "count": 10}],
+        point="10 is not always 5 and 5: 9 and 1 is 10 too.", say="“Is 10 always 5 and 5?”",
+        student="“I can see 9 here and 1 here. There are 10 altogether.”",
+        ell="Frame: “There are ___ altogether.”", tier2="Build it on a ten frame: 9, then 1 more fills it.",
+        watch="Thinking 10 must be 5 and 5. Response: “Count it. 9 and 1. Still 10.”"),
+    _gd(intro="In this problem we look at 2 sets of dots. Are both 10?",
+        steps=["Count the first set: 10.", "Count the second set: 10.", "Say what is the same: both 10.", "Say what is different: the way they look."],
+        tools=[{"k": "counters", "n": 10, "color": "red"}, {"k": "tenframe", "count": 10}],
+        point="Different arrangements, the same number.", say="“What is the same? What is different?”",
+        student="“Both are 10. They look different.”",
+        ell="Point and say: “same” (both 10), “different” (the shape).", tier2="Copy each picture with 10 counters.",
+        watch="Thinking the bigger-looking set has more. Response: “Count both. 10 and 10.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we count 5 and 5. How many altogether?",
+        steps=["Count this tray: 5.", "Count that tray: 5.", "Count all: 10.", "Circle 10."],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [5, 5]}, {"k": "tenframe", "count": 10}],
+        point="5 and 5 is 10 altogether.", ell="Frame: “There are 10 altogether.”", tier2="Count real pom-poms in 2 trays first.",
+        tell="“Count them all, not just one tray.”",
+        watch="Circling 5. Response: “That is one tray. Count both.”"),
+    _gd(intro="In this problem we see 10 that moved. How many now?",
+        steps=["Count the ten frame: 10.", "Look: I only moved them.", "Count the circle: 10.", "Circle 10."],
+        tools=[{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "color": "yellow"}],
+        point="Moving them does not change how many.", ell="Frame: “It is still 10.”", tier2="Move 10 real counters from a ten frame into a circle.",
+        tell="“Did we add any? Did we take any away?”",
+        watch="Circling 9 or 8 after a miscount. Response: “Put a finger on one. Count round to it.”"),
+    _gd(intro="In this problem we find every group of 10 buttons.",
+        steps=["Count each group.", "Say the number: 10, 8, 10.", "Circle every group of 10."],
+        tools=[{"k": "counters", "n": 10, "color": "red"}, {"k": "tenframe", "count": 10}],
+        point="★★ 10 can look different: rows or a circle.", ell="Frame: “This group has ___.”", tier2="Put a counter on each button as you count.",
+        tell="“There may be more than one group of 10.”",
+        watch="Circling only the rows of 5. Response: “Count the circle too. Is it 10?”"),
+    _gd(intro="In this problem we draw 10 dots in our own way.",
+        steps=["Draw 1 dot at a time.", "Count as you draw: 1, 2, 3 ... 10.", "Stop at 10.", "Say: “I can see ___ here and ___ here.”"],
+        tools=[{"k": "counters", "n": 10, "color": "red"}, {"k": "tenframe", "count": 0}],
+        point="★★★ Make your own arrangement of 10.", ell="Frame: “I drew 10 dots. I can see ___ here and ___ here.”",
+        tier2="Lay out 10 counters first, then draw one dot for each.",
+        tell="“Count as you draw. Stop at 10.”",
+        watch="Drawing 9 or 11. Response: “Count again. Touch each dot.”", reveals="Can make and describe an arrangement of 10. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we say 6 here and 4 here, then see them moved.",
+        steps=["Count each tray: 6 and 4.", "Say: “6 here and 4 here. 10 altogether.”", "Watch the teacher move them.", "Say how many now: still 10."],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "counters", "n": 10, "color": "red"}],
+        point="Read a part and part arrangement of 10; it stays 10 when moved.",
+        reveals="Says the stem and knows it is still 10 without recounting. Note who recounts or gets a new total.",
+        ell="Frame: “___ here and ___ here. ___ altogether.”", tier2="Allow the child to touch and count real pom-poms.",
+        watch="Recounting to a different total. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
