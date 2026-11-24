@@ -204,3 +204,6 @@ finish(L, {
 })
 # the CCSS test item (true or false: same amount?) stays on the main sheet; the crayon story goes last (Extra Practice)
 L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)

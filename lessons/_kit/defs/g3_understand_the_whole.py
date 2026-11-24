@@ -203,3 +203,6 @@ finish(L, {
              watch="Writing 4/6 or 4. Note it for tomorrow.", reveals="Finds the missing part of 1 whole."),
     ],
 })
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)

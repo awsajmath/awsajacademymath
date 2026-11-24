@@ -199,3 +199,6 @@ finish(L, {
              watch="Writing 5. Note it for tomorrow.", reveals="Links parts to inner lines."),
     ],
 })
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)

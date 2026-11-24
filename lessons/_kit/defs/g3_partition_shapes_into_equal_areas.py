@@ -56,7 +56,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("area", "the space inside a shape"), ("equal area", "the same amount of space"), ("unit fraction", "1 of the equal parts: 1/4")],
-        svg=row(lab(G(ROWS4, s=38, shade={0}), "1/4 of the area"), lab(G(IOJL, s=38, shade={1}), "1/4 of the area"), gap=40),
+        svg=row(lab(G(ROWS4, s=38, shade={0}), "4 squares"), lab(G(IOJL, s=38, shade={1}), "4 squares"), gap=40),
         rule="Equal parts have the same area. They do not have to be the same shape. If a shape is cut into 4 equal parts, each part is 1/4 of the area.",
         stem="The shape is split into ___ equal parts. Each part is 1/___ of the area.",
     ),
@@ -252,3 +252,6 @@ for sec, lst in INTROS.items():
         p["guide"] = _gd(intro=t, tools=tl) + p["guide"]
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
 L["warm_domains"] = [w["strand"] for w in L["warm4"]]
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L, four="fourth")

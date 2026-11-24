@@ -201,3 +201,6 @@ finish(L, {
              watch="Writing 1 7/7. Note it for tomorrow.", reveals="Counts in a non-unit step past a whole."),
     ],
 })
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)

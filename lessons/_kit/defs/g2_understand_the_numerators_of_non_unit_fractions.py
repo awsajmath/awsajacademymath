@@ -199,3 +199,6 @@ finish(L, {
              ell="Read the task aloud once.", tier2="Bar on the sheet; no prompting.", watch="Writing 6. Note it for tomorrow.", reveals="Links the numerator to unit fractions."),
     ],
 })
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)
