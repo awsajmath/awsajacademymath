@@ -1,0 +1,193 @@
+"""G3 · Number lines with mixed numbers.
+Sources: WRM Y4 Spring Block 3 (Fractions) Step 4 teaching slides, worksheet, answers and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn: number lines between two or three whole numbers, every whole number labelled
+in large type, exact equal steps, boxes under the marks, arrows to read, blank lines to draw arrows on, and a dashed
+midpoint between whole numbers. No improper fractions, no comparing beyond left or right of the midpoint (W09)."""
+from lessons import SBOX, BOX, choices, lines, _gd
+from defs._w07_g3 import mline, wline, iline, track, xeq, row, col, lab, M
+
+MX = lambda fs=30: xeq([("m", None, None, None)], fs=fs, write=True)
+
+L = dict(
+    id="G3_Number_lines_with_mixed_numbers", warm_h=30, check_h=48,
+    tools=["numberline", "rod", "counters", "grid"],
+    grade="Grade 3",
+    title="Number lines with mixed numbers",
+    ican="I can find and place mixed numbers on a number line.",
+    ccss="3.NF.A.2",
+    wrm="WRM Year 4 · Spring Block 3 · Step 4",
+    warm_domains=["Place value", "Add and subtract", "Times", "Time"],
+    warm=[
+        dict(low=dict(q=f'What is the value of the 5 in 507?<p class="big">{SBOX}</p>', a="500", slide="What is the value of the 5 in 507?"),
+             high=dict(q=f'Count in 5s: 485, 490, 495, ___<p class="big">{SBOX}</p>', a="500", slide="Count in 5s: 485, 490, 495, ___")),
+        dict(low=dict(q=f'<p class="big">66 + 27 = {SBOX}</p>', a="93", slide="66 + 27 = ___"),
+             high=dict(q=f'<p class="big">504 − 178 = {SBOX}</p>', a="326", slide="504 − 178 = ___")),
+        dict(low=dict(q=f'<p class="big">9 × 2 = {SBOX}</p>', a="18", slide="9 × 2 = ___"),
+             high=dict(q=f'<p class="big">48 ÷ 8 = {SBOX}</p>', a="6", slide="48 ÷ 8 = ___")),
+        dict(low=dict(q=f'The hour hand is just before 8. The minute hand points to 9. It is<p class="big">7:{SBOX}</p>', a="45",
+                      slide="The hour hand is just before 8. The minute hand points to 9. It is 7:___"),
+             high=dict(q=f'What time is 20 minutes after 3:30?<p class="big">{SBOX}</p>', a="3:50", slide="What time is 20 minutes after 3:30?")),
+    ],
+    prereq=[
+        dict(q=f'What number is the arrow pointing to? {wline(0, 100, 10, 5, arrow=30, w=420, fs=20)}', a="30", slide="What number is the arrow pointing to?"),
+        dict(q=f'Count on in fifths. {track(["1", M(1, 1, 5), None], fs=24, ch=76, minw=84)}', a="1 2/5", slide="Count on in fifths: 1, 1 1/5, ___"),
+        dict(q=f'What fraction is each interval? {iline(4, w=300, fs=20)}{xeq([(None, None)], fs=26, write=True)}', a="1/4", slide="What fraction is each interval?"),
+    ],
+    intro=dict(
+        vocab=[("mixed number", "a whole number and a fraction, like 4 1/2"), ("interval", "the space between two marks"),
+               ("midpoint", "the point halfway between two whole numbers")],
+        svg=mline(2, 4, 6, w=600, fs=26, show={1, 3}),
+        rule="Find the whole numbers first. Count the equal intervals from one whole number to the next to find the fraction. Then count on from the whole number before.",
+        stem="It is between ___ and ___. It is ___ intervals after ___, so it is ___.",
+    ),
+    ido=[
+        dict(prompt="The line goes from 3 to 4. How many equal intervals? What is each interval worth?", svg=mline(5, 3, 4, w=520, fs=26),
+             work=f'<p class="frame">There are {BOX} equal intervals from 3 to 4.</p>' + xeq(["Each interval is", (None, None)], fs=26, write=True),
+             a="5 intervals. Each interval is 1/5.",
+             notes="SAY: 'The whole numbers are 3 and 4.' Hop from 3 to 4: 1, 2, 3, 4, 5. 'From one whole number to the next is 1 whole. It is split into 5: each interval is 1/5.' Same as 0 to 1."),
+        dict(prompt="What number is the arrow pointing to?", svg=mline(4, 2, 4, w=600, fs=26, arrows={5: None}), work=MX(), a="3 1/4",
+             notes="THINK ALOUD: 'The arrow is between 3 and 4. Each interval is 1/4.' Start at 3, hop 1: '3 1/4.' Stress: start at the whole number before the arrow, not at 0."),
+        dict(prompt="The red line is the midpoint. Find 5 3/8. Is it to the left or right of the midpoint?", svg=mline(8, 5, 6, w=560, fs=24, mid=True),
+             work=choices(["left", "right"]), a="Left. 5 3/8 is 3 intervals after 5; the midpoint is 4 intervals after 5.",
+             notes="SAY: 'The midpoint is halfway: 4 of the 8 intervals.' Hop 3 from 5: '5 3/8 is before the midpoint, so it is to the left.' Show 5 5/8: 5 hops, to the right."),
+    ],
+    wedo=[
+        dict(prompt="Complete the number line.", svg=mline(3, 1, 3, w=600, fs=24, boxes={1, 2, 4, 5}), a="1 1/3, 1 2/3, 2 1/3, 2 2/3",
+             notes="ASK: 'How many intervals from 1 to 2?' (3: thirds.) Partners count on together from 1, touching each mark: 1 1/3, 1 2/3, 2, 2 1/3, 2 2/3, 3. Partner A writes, partner B checks."),
+        dict(prompt="What numbers are the arrows pointing to?", svg=mline(6, 6, 8, w=640, fs=22, arrows={4: None, 7: None}), a="6 4/6 and 7 1/6",
+             notes="ASK: 'Each interval?' (1/6.) 'First arrow: which whole number is before it?' (6.) Hop 4: 6 4/6. 'Second arrow?' (After 7.) Hop 1: 7 1/6."),
+        dict(prompt="Draw arrows to 5 3/4 and 6 1/4.", svg=mline(4, 5, 7, w=600, fs=24, write=True), a="Arrows at the 3rd mark after 5 and the 1st mark after 6.",
+             notes="ASK: 'What is each interval worth?' (1/4.) 'Where do we start for 5 3/4?' (At 5: hop 3.) 'For 6 1/4?' (At 6: hop 1.) Partners check each other's arrows."),
+        dict(prompt="Dexter says the line is split into thirds because there are 3 marks between 4 and 5. Is Dexter right?", svg=mline(4, 4, 5, w=480, fs=26),
+             work=choices(["Yes", "No"]) + f'<p class="frame">There are {BOX} intervals, so it shows {BOX}.</p>', a="No. 4 intervals: quarters.",
+             notes="ASK: 'Count the marks or the intervals?' (Intervals.) Hop: 4. SAY: '3 marks make 4 intervals: quarters.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the number line.", svg=mline(5, 5, 6, w=600, fs=24, show={2, 4}, boxes={1, 3}), a="5 1/5 and 5 3/5"),
+        dict(stars=1, wide=True, prompt="Complete the number line.", svg=mline(4, 3, 5, w=680, fs=22, boxes={1, 2, 3, 5, 6, 7}),
+             a="3 1/4, 3 2/4, 3 3/4, 4 1/4, 4 2/4, 4 3/4"),
+        dict(stars=1, prompt="What numbers are the arrows pointing to?", svg=mline(3, 7, 9, w=600, fs=24, arrows={2: None, 4: None}), a="7 2/3 and 8 1/3"),
+        dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=mline(8, 2, 3, w=600, fs=22, arrows={3: None, 6: None}), a="2 3/8 and 2 6/8"),
+        dict(stars=2, prompt="Draw arrows to 3 1/3, 4 2/3 and 5 1/3.", svg=mline(3, 3, 6, w=600, fs=24, write=True),
+             a="Arrows at the 1st mark after 3, the 2nd mark after 4 and the 1st mark after 5."),
+        dict(stars=2, prompt="What number is the arrow pointing to?", svg=mline(4, 6, 9, w=600, fs=22, arrows={9: None}), work=MX(), a="8 1/4"),
+        dict(stars=3, prompt="Is each number to the left or right of the midpoint between 4 and 5?", svg=mline(1, 4, 5, w=480, fs=26, mid=True),
+             work="".join(f'<p class="frame">{t}</p>' + choices(["left", "right"]) for t in ("4 1/4", "4 9/10", "4 2/8", "4 3/5")),
+             a="4 1/4 left, 4 9/10 right, 4 2/8 left, 4 3/5 right"),
+        dict(stars=3, prompt="Draw an arrow to show about where 4 7/8 is on each line.", svg=col(mline(1, 4, 5, w=480, fs=26, write=True), mline(1, 3, 5, w=480, fs=26, write=True), gap=10),
+             a="Very close to 5, just before it, on both lines (1 interval of 8 before 5)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="A line from 2 to 3 has 6 equal intervals. The arrow is 4 intervals after 2. What number is it?", svg=mline(6, 2, 3, w=480, fs=24, arrows={4: None}),
+             work="", a="2 4/6"),
+        dict(wide=True, prompt="Is 3 1/3 to the left or right of the midpoint between 3 and 4?", svg="", work="", a="Left"),
+    ],
+)
+
+# ---------- Guide D (WRM Y4 Spring Block 3 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 4 · Number lines with mixed numbers"
+L["guide_url"] = "https://drive.google.com/file/d/1X3ldDAXrsyvcwAKyaf-AR1cZHyTiR8nQ/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To find a mixed number on a number line, find the whole numbers, count the equal intervals between them, and count on from the whole number before: “It is ___ intervals after ___, so it is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> count the intervals between two whole numbers (not the marks) to find the fraction. Start counting at the whole number before the point, not at 0.</div>
+<h4>Key model</h4><p>Number lines between whole numbers, every whole number labelled, with arrows and boxes.</p>
+<h4>Avoid</h4><p>Improper fractions and comparing (W09). Do not start every count at 0.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read a whole-number line: 30.</li><li>Count on past 1: 1 2/5.</li><li>Name an interval: 1/4.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot read 30 on the line, practise counting in 10s along a line before the lesson.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>interval</b> = the space between two marks</li><li><b>midpoint</b> = halfway between two whole numbers</li></ul>
+<h4>Teacher words</h4><ul><li>“Which whole numbers is it between?”</li><li>“How many intervals from one whole number to the next?”</li><li>“Start at the whole number before. Hop.”</li></ul>
+<h4>Routine</h4><p>Find the whole numbers, count the intervals in one whole, name each interval, hop from the whole number before, write the mixed number.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>3 to 4 in 5 intervals: each is 1/5.</li><li>Read an arrow at 3 1/4.</li><li>Left or right of the midpoint: 5 3/8.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counting from 0 every time:</b> “Start at the whole number before.”</li><li><b>Counting marks:</b> “Hop the intervals.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A finds the whole number before, partner B hops and counts; both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Using the wrong whole number (6 1/6 for 7 1/6):</b> “Which whole number is just before the arrow?”</li><li><b>Thirds for 3 marks:</b> “Count the spaces.”</li></ul>
+<h4>If stuck</h4><p>Cover all of the line except the whole that holds the arrow.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and strips on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: read and write mixed numbers on a line. Leave the midpoint and estimating (★★★) until that is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 4/6. Shows: counts intervals from the whole number.</li><li>3 1/3 is to the left of the midpoint. Shows: position within a whole.</li></ul>
+<h4>Show call</h4><p>A line from 2 to 4 in quarters, arrow on the 2nd mark after 3. Sam says it is 3 3/4. “True or false?” (False. It is 3 2/4.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“It is between ___ and ___.” “It is ___ intervals after ___, so it is ___.”</p><h4>Support</h4><p>Number lines, fraction strips, a ruler.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face with hands.")
+L["learn_guide"] = _gd(point="Find the whole numbers, count the intervals in one whole, hop from the whole number before.",
+                       ell="Pre-teach 3 words: mixed number, interval (finger and thumb between marks), midpoint (point halfway).",
+                       student="“It is ___ intervals after ___, so it is ___.” Rehearse: choral, partner, alone.",
+                       tier2="Walk a floor number line from 4 to 6 in halves.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Read a whole-number line.", say="“Count in 10s.”", ell="Frame: “The arrow points to ___.”",
+        tier2="Count each mark aloud.", watch="Saying 3. Response: “Each mark is 10.”"),
+    _gd(point="Count on past 1.", say="“1, 1 1/5, 1 2/5.”", ell="Chorus the count.",
+        tier2="Point along a strip.", watch="Writing 2/5. Response: “Keep the 1.”"),
+    _gd(point="Name an interval.", say="“Count the spaces.”", ell="Frame: “Each interval is 1/___.”",
+        tier2="Hop with a finger.", watch="Writing 1/3. Response: “Count the spaces, not the marks.”",
+        stuck="Gate: if intervals are not secure, revisit yesterday's 0 to 1 lines."),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Each whole is split the same way as 0 to 1.", say="“3 to 4 is 1 whole.”", student="“Each interval is 1/5.”",
+        ell="Frame: “There are ___ intervals from 3 to 4.”", tier2="Hop with a finger.",
+        watch="Writing 1/4 (counts marks). Response: “Hop the spaces.”"),
+    _gd(point="Count on from the whole number before.", say="“Start at 3. Hop 1.”", student="“The arrow points to 3 1/4.”",
+        ell="Frame: “It is ___ intervals after ___.”", tier2="Cover the line before 3.",
+        watch="Writing 5/4 or 1 1/4 (counts from 0 or 2). Response: “Which whole number is just before?”"),
+    _gd(point="Left or right of the midpoint.", say="“The midpoint is 4 of 8 intervals.”", student="“5 3/8 is to the left of the midpoint.”",
+        ell="Forced choice: “left or right?”", tier2="Point left and right with hands.",
+        watch="Saying right. Response: “Hop 3 from 5. Is that before or after the midpoint?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Label thirds past each whole number.", say="“Start at 1. 1 1/3, 1 2/3, 2 ...”", student="“2 1/3, 2 2/3.”",
+        ell="Partners chorus the count.", tier2="Touch each mark.",
+        watch="Writing 1 1/3 after 2. Response: “What whole number did you just pass?”"),
+    _gd(point="Read two arrows in sixths.", say="“Whole number before? Then hop.”", student="“6 4/6 and 7 1/6.”",
+        ell="Frame: “It is ___ intervals after ___.”", tier2="Cover all but one whole.",
+        watch="Writing 6 7/6. Response: “Did you pass 7?”"),
+    _gd(point="Place mixed numbers with arrows.", say="“Start at 5: hop 3.”", student="“5 3/4 is 3 hops after 5.”",
+        ell="Frame: “Start at ___, hop ___.”", tier2="Put a counter at each hop.",
+        watch="Arrow 3 hops after 6. Response: “5 3/4 starts at 5.”"),
+    _gd(point="Count intervals, not marks.", say="“3 marks make how many spaces?”", student="“4 intervals: quarters.”",
+        ell="Thumbs up or down, then the stem.", tier2="Hop and count.",
+        watch="Agreeing with Dexter. Response: “Hop the spaces.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Fill missing fifths from 5.",
+        steps="1. Each interval: 1/5. 2. Start at 5. 3. 1 hop: 5 1/5; 3 hops: 5 3/5.",
+        tell="“Use the labels to check.”", ell="Frame: “___ hops after 5 is ___.”",
+        tier2="Touch each mark.", watch="Writing 1/5 (no whole). Response: “The line starts at 5.”"),
+    _gd(point="Count on in quarters across a whole.",
+        steps="1. Each interval: 1/4. 2. 3 1/4, 3 2/4, 3 3/4. 3. After 4: 4 1/4, 4 2/4, 4 3/4.",
+        tell="“Change the whole number after you pass it.”", ell="Chorus the count.",
+        tier2="Count with a finger on each mark.", watch="Writing 3 4/4 or 3 5/4. Response: “You passed 4.”"),
+    _gd(point="Read arrows in thirds.",
+        steps="1. Each interval: 1/3. 2. First: 2 hops after 7. 3. Second: 1 hop after 8.",
+        tell="“Find the whole number before.”", ell="Frame: “It is ___ intervals after ___.”",
+        tier2="Cover the line after the arrow.", watch="Writing 7 4/3. Response: “Did you pass 8?”"),
+    _gd(point="★★ Read arrows in eighths.",
+        steps="1. 8 intervals: eighths. 2. 3 hops: 2 3/8. 3. 6 hops: 2 6/8.",
+        tell="“Count carefully: small intervals.”", ell="Frame: “The arrow points to ___.”",
+        tier2="Put a dot on each mark as you count.", watch="Writing 2 3/7. Response: “Count the intervals from 2 to 3.”"),
+    _gd(point="★★ Draw arrows to mixed numbers.",
+        steps="1. Thirds. 2. 3 1/3: 1 hop after 3. 3. 4 2/3: 2 hops after 4. 4. 5 1/3: 1 hop after 5.",
+        tell="“Find the whole number first.”", ell="Frame: “Start at ___, hop ___.”",
+        tier2="Put counters on the marks first.", watch="Arrows counted from 3 every time. Response: “4 2/3 starts at 4.”"),
+    _gd(point="★★ Read an arrow on a longer line.",
+        steps="1. Quarters. 2. The arrow is after 8. 3. 1 hop: 8 1/4.",
+        tell="“Which whole number is just before?”", ell="Frame: “It is ___ intervals after ___.”",
+        tier2="Cover 6 to 8.", watch="Writing 6 9/4 or 2 1/4. Response: “Start at the whole number before.”"),
+    _gd(point="★★★ Left or right of the midpoint.", student="“4 1/4 is left; 4 9/10 is right.”",
+        steps="1. The midpoint is halfway: 2/4, 5/10, 4/8. 2. Fewer parts than halfway: left. 3. More: right.",
+        tell="“Is it more or less than half of the whole?”", ell="Forced choice for each: “left or right?”",
+        tier2="Draw a quick line in quarters, tenths or eighths for each.", watch="4 3/5: saying left. Response: “Half of 5 parts is 2 1/2 parts. Is 3 more?”",
+        reveals="Uses halfway to place mixed numbers. Skip if overloaded."),
+    _gd(point="★★★ Estimate on lines with different scales.", student="“4 7/8 is just before 5 on both lines.”",
+        steps="1. 4 7/8 is 1/8 before 5. 2. Find 5 on each line. 3. Draw the arrow just before 5.",
+        tell="“How far from 5?”", ell="Frame: “It is just before ___.”",
+        tier2="Split 4 to 5 in half, then in half again.", watch="Arrow near 4. Response: “7 of 8 parts: nearly the whole way.”",
+        reveals="Estimates position without marks."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Read a mixed number on a line.", ell="Read the task aloud once.", tier2="Line on the sheet; no prompting.",
+        watch="Writing 4/6 or 6 4/6. Note it for tomorrow.", reveals="Counts from the whole number before."),
+    _gd(point="Position within a whole.", ell="Read the task aloud once.", tier2="No adult prompting.",
+        watch="Saying right. Note it for tomorrow.", reveals="1/3 of the way is before halfway."),
+]): p["guide"] = g
