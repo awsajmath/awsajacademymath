@@ -161,14 +161,14 @@ L = dict(
     ican="I can tell if a number is odd or even. I can write an even number as a double.",
     ccss="2.OA.C.3",
     wrm="Custom CCSS lesson · #27",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Shapes", "Length"],
     warm=[
         dict(low=dict(q=f'What is <b>1 more</b>?<p class="big">39 → {SBOX}</p>', a="40", slide="1 more than 39 is ___"),
              high=dict(q=f'What is <b>10 more</b>?<p class="big">57 → {SBOX}</p>', a="67", slide="10 more than 57 is ___")),
-        dict(low=dict(q=f'<p class="big">6 + 3 = {SBOX}</p>', a="9", slide="6 + 3 = ___"),
-             high=dict(q=f'<p class="big">25 + 20 = {SBOX}</p>', a="45", slide="25 + 20 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
-             high=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___")),
+        dict(low=dict(q=f'<p class="big">34 + 25 = {SBOX}</p>', a="59", slide="34 + 25 = ___"),
+             high=dict(q=f'<p class="big">47 + 38 = {SBOX}</p>', a="85", slide="47 + 38 = ___")),
+        dict(low=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides."),
+             high=dict(q=f'A square-based pyramid has {SBOX} vertices.', a="5", slide="A square-based pyramid has ___ vertices.")),
         dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
              high=dict(q=f'A door is about…{choices(["2 cm", "2 m"])}', a="2 m", slide="A door is about 2 cm or 2 m tall?")),
     ],
@@ -250,7 +250,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> even means 2 equal groups with nothing left over (8 = 4 + 4). 13 = 6 + 7 is not a double, so it does not make 13 even.</div>
 <h4>Key model</h4><p>Counters ringed in pairs, then cubes in 2 rows (flat end = even), then 2 equal groups and the doubles fact.</p>
 <h4>Avoid</h4><p>Teaching the last-digit rule before students have paired real objects. Numbers past 20 (CCSS 2.OA.C.3 is up to 20). Odd + even rules are a later lesson.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 2s: 2, 4, 6, 8.</li><li>A double: 5 + 5 = 10.</li><li>Equal groups: are 3 and 3 the same?</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot count in 2s or see that two groups are equal, start with sharing: deal 6 or 8 cubes into 2 cups, “one for you, one for me”, and check the cups match (EE.2.OA.3).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pair</b> = 2 together</li><li><b>even</b> = every one has a partner</li><li><b>odd</b> = 1 is left over</li></ul>
@@ -268,7 +268,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is even. Every one has a partner.” “___ is odd. 1 is left over.” “___ = ___ + ___.”</p><h4>Support</h4><p>Keep cubes, counters and 2 paper cups (for sharing) on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a 100 square for 1 more and 10 more.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a 100 square for 1 more and 10 more. Have base ten and a pyramid shape on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 2s from 2.", say="“2, 4, 6… what comes next?”",
         ell="Point to each number as the class says it. Frame: “After 6 comes ___.”",

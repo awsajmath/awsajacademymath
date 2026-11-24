@@ -35,16 +35,16 @@ L = dict(
     ican="I can make ordered pairs from two patterns and plot them on a coordinate grid.",
     ccss="5.OA.B.3",
     wrm="Custom CCSS lesson · #30",
-    warm_domains=["Number", "Add", "Times", "Patterns"],
+    warm_domains=["Number", "Add", "Fractions", "Measurement"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 1,000.<p class="big">6,498 → {BOX}</p>', a="6,000", slide="Round 6,498 to the nearest 1,000."),
              high=dict(q=f'Round to the nearest tenth.<p class="big">3.96 → {BOX}</p>', a="4.0", slide="Round 3.96 to the nearest tenth.")),
-        dict(low=dict(q=f'<p class="big">560 + 380 = {BOX}</p>', a="940", slide="560 + 380 = ___"),
+        dict(low=dict(q=f'<p class="big">5,600 + 3,850 = {BOX}</p>', a="9,450", slide="5,600 + 3,850 = ___"),
              high=dict(q=f'<p class="big">6,000 − 3,548 = {BOX}</p>', a="2,452", slide="6,000 − 3,548 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 3 = {BOX}</p>', a="27", slide="9 × 3 = ___"),
-             high=dict(q=f'<p class="big">84 ÷ 7 = {BOX}</p>', a="12", slide="84 ÷ 7 = ___")),
-        dict(low=dict(q=f'Add 4 from 0.<p class="big">0, 4, 8, {SBOX}</p>', a="12", slide="Add 4 from 0: 0, 4, 8, ___"),
-             high=dict(q=f'Add 3 and Add 9 from 0. Each B term is {SBOX} times the A term.', a="3", slide="Add 3 and Add 9 from 0. Each B term is ___ times the A term.")),
+        dict(low=dict(q=f'<p class="big">¼ of 36 = {BOX}</p>', a="9", slide="¼ of 36 = ___"),
+             high=dict(q=f'<p class="big">⅚ of 42 = {BOX}</p>', a="35", slide="⅚ of 42 = ___")),
+        dict(low=dict(q=f'<p class="big">5 L = {BOX} mL</p>', a="5,000", slide="5 L = ___ mL"),
+             high=dict(q=f'<p class="big">2 L 400 mL = {BOX} mL</p>', a="2,400", slide="2 L 400 mL = ___ mL")),
     ],
     prereq=[
         dict(q=f'Write the point.<p class="big">across 2, up 6</p><p class="big">( {SBOX} , {SBOX} )</p>', a="(2, 6)", slide="Write the point: across 2, up 6."),
@@ -128,7 +128,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> keep the order: x term first, y term second, from the SAME column. (1, 2) and (2, 1) are different points.</div>
 <h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colours. A big grid; one grid counts in 2s on the y-axis.</p>
 <h4>Avoid</h4><p>Mixing terms from different columns. Start every pattern at 0 so the × relationship shows. No negative numbers.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, patterns (yesterday).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, measurement.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Write a point from across and up: (2, 6).</li><li>Extend a pattern: add 3 from 0 gives 9 next.</li><li>Name y in (4, 8): 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read or plot a point across-then-up, re-teach The first quadrant routine (finger on the origin, across, up) before forming pairs.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>corresponding terms</b> = in the same column</li><li><b>ordered pair</b> = (x, y), x first</li><li><b>plot</b> = mark the point: across x, up y</li></ul>
@@ -146,7 +146,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ordered pair is (___, ___).” · “I go across ___ and up ___.” · “Each y is ___ times x.”</p><h4>Support</h4><p>Large grid and a ruler on every table. x is blue, y is red in the table, the pair boxes and the axes.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and a times chart.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and fraction strips.")
 for p, g in zip(L["prereq"], [
     _gd(point="Across, then up, gives (x, y).", say="“Across 2 is x. Up 6 is y.”", ell="Gesture across, then up; students say “across 2, up 6”.",
         tier2="Trace it on a small grid with a finger.", watch="Writing (6, 2). Response: “Across comes first.”",

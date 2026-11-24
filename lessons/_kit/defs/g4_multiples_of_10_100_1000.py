@@ -2,7 +2,7 @@
 Sources: WRM Y5 Autumn Block 3 (Multiplication and division A) Step 10 teaching slides, worksheet, TA pre-teach,
 answers, true or false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-step arrow chains
 (× 2 then × 10; ÷ 10 then ÷ 7) with write-in boxes, two workings side by side and a matching activity."""
-from lessons import BOX, SBOX, choices, yes_no, _gd
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._w09_g3g4 import chain, caption, row, col
 from defs._w10_g2g3 import match
@@ -18,16 +18,16 @@ L = dict(
     ican="I can multiply and divide by multiples of 10, 100 and 1,000 in two steps.",
     ccss="4.OA.B.4",
     wrm="WRM Year 5 · Autumn Block 3 · Step 10",
-    warm_domains=["Times", "Factors", "Place value", "Money"],
+    warm_domains=["Fractions", "Time", "Shapes", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 100 = {SBOX}</p>', a="600", slide="6 × 100 = ___"),
-             high=dict(q=f'<p class="big">51 × 100 = {SBOX}</p>', a="5,100", slide="51 × 100 = ___")),
-        dict(low=dict(q=f'Is 100 a factor of 500?{yes_no()}', a="Yes: 100 × 5 = 500", slide="Is 100 a factor of 500?"),
-             high=dict(q=f'List the factors of 20.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4, 5, 10, 20", slide="List the factors of 20.")),
-        dict(low=dict(q=f'<p class="big">45 × 10 = {SBOX}</p>', a="450", slide="45 × 10 = ___"),
-             high=dict(q=f'7,000 is {SBOX} times the size of 70.', a="100", slide="7,000 is ___ times the size of 70")),
-        dict(low=dict(q=f'3 ten-dollar bills.<p class="big">$ {SBOX}</p>', a="$30", slide="3 ten-dollar bills = $___"),
-             high=dict(q=f'4 twenty-dollar bills.<p class="big">$ {SBOX}</p>', a="$80", slide="4 twenty-dollar bills = $___")),
+        dict(low=dict(q=f'How many fifths make 1 whole?<p class="big">{SBOX}</p>', a="5", slide="How many fifths make 1 whole? ___"),
+             high=dict(q=f'How many thirds make 2 wholes?<p class="big">{SBOX}</p>', a="6", slide="How many thirds make 2 wholes? ___")),
+        dict(low=dict(q=f'The bus leaves at 7:25. The trip is 30 minutes. It arrives at<p class="big">{SBOX}</p>', a="7:55", slide="The bus leaves at 7:25. The trip is 30 minutes. It arrives at ___"),
+             high=dict(q=f'The bus leaves at 2:45 p.m. The trip is 40 minutes. It arrives at<p class="big">{SBOX}</p>', a="3:25 p.m.", slide="The bus leaves at 2:45 p.m. The trip is 40 minutes. It arrives at ___")),
+        dict(low=dict(q=f'Which shape has 6 sides?{lines(1)}', a="hexagon", slide="Which shape has 6 sides?"),
+             high=dict(q=f'Is every square a rectangle?{yes_no()}', a="Yes: a square has 4 square corners", slide="Is every square a rectangle?")),
+        dict(low=dict(q=f'3 quarters + 3 pennies =<p class="big">{SBOX}¢</p>', a="78¢", slide="3 quarters + 3 pennies = ___¢"),
+             high=dict(q=f'Make 60¢ with exactly 3 coins. Which coins?{lines(1)}', a="2 quarters and 1 dime", slide="Make 60¢ with exactly 3 coins. Which coins?")),
     ],
     prereq=[
         dict(q=f'<p class="big">24 × 10 = {SBOX}</p>', a="240", slide="24 × 10 = ___"),
@@ -88,7 +88,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> dividing by 70 means ÷ 10 AND ÷ 7: both steps divide.</div>
 <h4>Key model</h4><p>A two-step arrow chain with the split written on the arrows.</p>
 <h4>Avoid</h4><p>Long multiplication or long division (later). “Add a zero” as a rule.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, place value, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 10: 24 × 10 = 240.</li><li>÷ 10: 3,600 ÷ 10 = 360.</li><li>Times-table fact: 6 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if × and ÷ 10 are not secure, stay here. Use a place value chart: digits move one place.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = ends in 0, like 20 or 300</li><li><b>split</b> = 20 is 2 × 10</li><li><b>two steps</b> = a fact, then × or ÷ 10, 100, 1,000</li></ul>
@@ -106,7 +106,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“To multiply by ___, I multiply by ___ and then by ___.” “To divide by ___, I divide by ___ and then by ___.”</p><h4>Support</h4><p>Place value chart and multiplication chart.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have play bills for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have play coins and a clock ready.")
 L["learn_guide"] = _gd(point="Split the multiple of 10: a fact and × or ÷ 10, 100, 1,000.",
                        ell="Pre-teach 3 words: multiple of 10, split, two steps. Gesture split with two hands apart.",
                        student="“To multiply by ___, I multiply by ___ and then by ___.” Rehearse: choral, partner, alone.",

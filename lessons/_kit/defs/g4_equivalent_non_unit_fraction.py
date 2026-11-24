@@ -15,16 +15,16 @@ L = dict(
     ican="I can find fractions that are equivalent to a non-unit fraction.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 2",
-    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm_domains=["Place value", "Time", "Money", "Add"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(4, 3, w=200, h=40, label="box")}', a="3/4", slide="What fraction is shaded?"),
-             high=dict(q=f'Complete. {eqm([(1, 3), "=", (None, 12)], fs=28)}', a="4", slide="1/3 = ___/12")),
-        dict(low=dict(q=f'<p class="big">7 × 4 = {SBOX}</p>', a="28", slide="7 × 4 = ___"),
-             high=dict(q=f'<p class="big">9 × 7 = {SBOX}</p>', a="63", slide="9 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">40 ÷ 5 = {SBOX}</p>', a="8", slide="40 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="big">58 + 27 = {SBOX}</p>', a="85", slide="58 + 27 = ___"),
-             high=dict(q=f'<p class="big">486 + 237 = {SBOX}</p>', a="723", slide="486 + 237 = ___")),
+        dict(low=dict(q=f'<p class="frame">4,630 = 4,000 + {SBOX} + 30</p>', a="600", slide="4,630 = 4,000 + ___ + 30"),
+             high=dict(q=f'<p class="frame">507,040 = 500,000 + {SBOX} + 40</p>', a="7,000", slide="507,040 = 500,000 + ___ + 40")),
+        dict(low=dict(q=f'Science starts at 9:15 and ends at 9:55. How many minutes?<p class="big">{SBOX} minutes</p>', a="40", slide="Science starts at 9:15 and ends at 9:55. How many minutes? ___ minutes"),
+             high=dict(q=f'Science lasts 45 minutes. It ends at 10:10. It started at<p class="big">{SBOX}</p>', a="9:25", slide="Science lasts 45 minutes. It ends at 10:10. It started at ___")),
+        dict(low=dict(q=f'<p class="frame">248¢ = ${SBOX} and {SBOX}¢</p>', a="$2 and 48¢", slide="248¢ = $___ and ___¢"),
+             high=dict(q=f'<p class="big">$3 and 5¢ = {SBOX}¢</p>', a="305¢", slide="$3 and 5¢ = ___¢")),
+        dict(low=dict(q=f'<p class="big">456 + 378 = {SBOX}</p>', a="834", slide="456 + 378 = ___"),
+             high=dict(q=f'<p class="big">4,567 + 3,688 = {SBOX}</p>', a="8,255", slide="4,567 + 3,688 = ___")),
     ],
     prereq=[
         dict(q=f'A non-unit fraction has more than 1 on top. Circle them.{choices(["3/5", "1/8", "5/6", "1/3"])}', a="3/5 and 5/6",
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> same amount, more (or fewer) equal parts. Never add: 8/12 → 10/14 is not equivalent (8/12 = 2/3, 10/14 = 5/7).</div>
 <h4>Key model</h4><p>Two aligned bars or a fraction wall: same shading, split finer. Then the × / ÷ arrows.</p>
 <h4>Avoid</h4><p>Simplest form as the goal: that is the next step. Find equivalents, both directions.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, time, money, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Unit vs non-unit: 3/5 and 5/6 are non-unit.</li><li>Equivalent to a unit fraction: 1/2 = 2/4.</li><li>Times table × and ÷ facts.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1/2 = ?/4 fails, return to yesterday's strips (fold a strip in half, then again). Give a times table grid for the facts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>non-unit fraction</b> = more than 1 on top</li><li><b>equivalent</b> = the same amount, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li></ul>
@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The numerator × ___, so the denominator × ___. They are equivalent.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and play coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Non-unit = more than 1 on top.", say="“Is 3/5 unit or non-unit? Why?”",
         ell="Sort cards into two piles: unit, non-unit. Frame: “3/5 is non-unit because the top is more than 1.”",

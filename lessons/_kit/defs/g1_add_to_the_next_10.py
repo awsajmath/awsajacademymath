@@ -3,7 +3,7 @@ Sources: WRM Y2 Autumn Block 2 Step 8 teaching slides, worksheet, TA pre-teach, 
 Guide D teaching guide (Curriculum Hub). Pictures are redrawn: ten frames filled to the next 10 with the new
 counters in yellow, base 10 with yellow ones added, and a ones number line that lands on the multiple of 10."""
 import svg
-from lessons import SBOX, lines, yes_no, _gd
+from lessons import SBOX, lines, yes_no, _gd, choices
 from defs._g1_w10 import bridge_line, eq, eqs
 from defs._k_w09 import tfn, b10
 
@@ -17,12 +17,12 @@ L = dict(
     ican="I can use a bond to 10 to add to the next 10.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 8",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Money", "Time", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(4, 2)}</div> {SBOX}', a="42", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 more than 56 is {SBOX}</p>', a="66", slide="10 more than 56 is ___")),
-        dict(low=dict(q=f'<p class="big">30 + 70 = {SBOX}</p>', a="100", slide="30 + 70 = ___"),
-             high=dict(q=f'<p class="big">60 + {SBOX} = 100</p>', a="40", slide="60 + ___ = 100")),
+        dict(low=dict(q=f'A nickel is worth<p class="big">{SBOX} cents</p>', a="5", slide="A nickel is worth ___ cents."),
+             high=dict(q=f'Which is more money?{choices(["1 dime", "3 nickels"])}', a="3 nickels (15 cents)", slide="Which is more money: 1 dime or 3 nickels?")),
+        dict(low=dict(q=f'What month comes after <b>January</b>?{choices(["February", "December"])}', a="February", slide="What month comes after January? February or December?"),
+             high=dict(q=f'What month is 2 months after <b>March</b>?{choices(["April", "May"])}', a="May", slide="What month is 2 months after March? April or May?")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(5)}</div> {SBOX} cubes', a="5 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides."),
@@ -85,7 +85,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the ones digit decides how much to add (57 has 7 ones, add 3, make 60). The missing number can be in any position: ___ + 53 = 60.</div>
 <h4>Key model</h4><p>Ten frames and base 10 filling to a ten, then a number line landing on the multiple of 10.</p>
 <h4>Avoid</h4><p>Counting on in ones. Adding past the ten (next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, time, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 7 + 3.</li><li>Ones in a 2-digit number: 57 has 7 ones.</li><li>The next 10 after 43 is 50.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 4 + ___ = 10 on a ten frame, then 14 + ___ = 20.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>next 10</b> = the multiple of 10 just after the number</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li></ul>
@@ -102,7 +102,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. I need to add ___ to get to the next 10.”</p><h4>Support</h4><p>Ten frames, base 10, a 0 to 100 line and a bonds to 10 strip.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow base 10 and cubes.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds to 10 on a ten frame.", say="“Count the empty squares.”", ell="Frame: “7 and 3 make 10.”", tier2="Put counters in the empty squares.",
         watch="Writing 17. Response: “7 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),

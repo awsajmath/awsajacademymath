@@ -34,16 +34,16 @@ L = dict(
     ican="I can add and subtract fractions with the same denominator.",
     ccss="4.NF.B.3",
     wrm="WRM Year 5 · Autumn Block 4 · Step 9",
-    warm_domains=["Units", "Mixed numbers", "Compare", "Subtract"],
+    warm_domains=["Place value", "Multiply and divide", "Time", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">5 apples + 2 apples = {SBOX} apples</p>', a="7 apples", slide="5 apples + 2 apples = ___ apples"),
-             high=dict(q=f'<p class="big">5 thirds + 2 thirds = {SBOX} thirds</p>', a="7 thirds", slide="5 thirds + 2 thirds = ___ thirds")),
-        dict(low=dict(q=f'{xeq([(7, 5), "=", ("m", None, None, 5)], fs=26)}', a="1 2/5", slide="7/5 as a mixed number"),
-             high=dict(q=f'{xeq([(13, 8), "=", ("m", None, None, 8)], fs=26)}', a="1 5/8", slide="13/8 as a mixed number")),
-        dict(low=dict(q=f'{xeq([(7, 4), O, (5, 4)], fs=26)}', a="7/4 > 5/4", slide="Write <, > or =: 7/4 ○ 5/4"),
-             high=dict(q=f'{xeq([("m", 2, 1, 3), O, ("m", 2, 2, 9)], fs=26)}', a="2 1/3 > 2 2/9 (3/9 > 2/9)", slide="Write <, > or =: 2 1/3 ○ 2 2/9")),
-        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
-             high=dict(q=f'<p class="big">1,000 − 365 = {SBOX}</p>', a="635", slide="1,000 − 365 = ___")),
+        dict(low=dict(q=f'Which number is halfway between 4,000 and 5,000?<p class="big">{SBOX}</p>', a="4,500", slide="Which number is halfway between 4,000 and 5,000? ___"),
+             high=dict(q=f'Which number is halfway between 60,000 and 70,000?<p class="big">{SBOX}</p>', a="65,000", slide="Which number is halfway between 60,000 and 70,000? ___")),
+        dict(low=dict(q=f'<p class="big">23 × 4 = {SBOX}</p>', a="92", slide="23 × 4 = ___"),
+             high=dict(q=f'<p class="big">1,206 × 7 = {SBOX}</p>', a="8,442", slide="1,206 × 7 = ___")),
+        dict(low=dict(q=f'A game starts at 3:20 and ends at 3:55. How many minutes?<p class="big">{SBOX} minutes</p>', a="35", slide="A game starts at 3:20 and ends at 3:55. How many minutes? ___ minutes"),
+             high=dict(q=f'A game starts at 3:35 and ends at 4:20. How many minutes?<p class="big">{SBOX} minutes</p>', a="45", slide="A game starts at 3:35 and ends at 4:20. How many minutes? ___ minutes")),
+        dict(low=dict(q=f'1 quarter + 1 dime + 1 nickel + 1 penny =<p class="big">{SBOX}¢</p>', a="41¢", slide="1 quarter + 1 dime + 1 nickel + 1 penny = ___¢"),
+             high=dict(q=f'Water is 35¢. Buy 2. Pay with $1. How much change?<p class="big">{SBOX}¢</p>', a="30¢", slide="Water is 35¢. Buy 2. Pay with $1. How much change? ___¢")),
     ],
     prereq=[
         dict(q=f'How many fifths are shaded?{bar(5, 3, w=200, h=30)}', a="3 fifths (3/5)", slide="How many fifths are shaded?"),
@@ -124,7 +124,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> never add the denominators. 2/7 + 4/7 = 6/7, not 6/14. 3/4 + 3/4 is 6/4 = 1 1/2, not 6/8.</div>
 <h4>Key model</h4><p>Bars cut into that denominator: shade to add (one colour per fraction), cross out to subtract.</p>
 <h4>Avoid</h4><p>Different denominators (later steps).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: units, mixed numbers, compare, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, multiply and divide, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A fraction as counted parts: 3 fifths.</li><li>Improper to mixed: 6/5 = 1 1/5.</li><li>1 whole = 7/7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot show a fraction as counted equal parts on a bar, run the TA pre-teach: draw 6/10 on a bar, then 6/10 + 2/10: “2 more equal parts need to be shaded in.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts</li><li><b>denominator</b> = the size of the part, it stays</li><li><b>mixed number</b> = wholes and a fraction</li></ul>
@@ -143,7 +143,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“When the denominators are the same, I just add (subtract) the numerators.”</p><h4>Support</h4><p>Fraction strips and bar models.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. “5 thirds + 2 thirds” is like “5 apples + 2 apples”.")
+                      tier2="Read the ★ questions aloud. Have a clock and play coins ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="A fraction as counted equal parts: 3 fifths.", say="“How many fifths are shaded?”", ell="Count aloud: “1 fifth, 2 fifths, 3 fifths.”",
         tier2="Touch each shaded part.", watch="Writing 3/2 (shaded over unshaded). “The bottom counts ALL the parts.”",

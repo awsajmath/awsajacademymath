@@ -37,16 +37,16 @@ L = dict(
     ican="I can work out expressions with ( ), [ ] and { }, from the inside out.",
     ccss="5.OA.A.1",
     wrm="Custom CCSS lesson · #25",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Geometry", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 6?<p class="big">36,250 → {BOX}</p>', a="6,000", slide="What is the value of the 6 in 36,250?"),
              high=dict(q=f'Round to 1 decimal place.<p class="big">5.73 → {BOX}</p>', a="5.7", slide="Round 5.73 to 1 decimal place.")),
-        dict(low=dict(q=f'<p class="big">640 + 260 = {BOX}</p>', a="900", slide="640 + 260 = ___"),
+        dict(low=dict(q=f'<p class="big">3,640 + 2,260 = {BOX}</p>', a="5,900", slide="3,640 + 2,260 = ___"),
              high=dict(q=f'<p class="big">9,100 − 4,350 = {BOX}</p>', a="4,750", slide="9,100 − 4,350 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 7 = {BOX}</p>', a="56", slide="8 × 7 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
-        dict(low=dict(q=f'<p class="big">½ of 50 = {BOX}</p>', a="25", slide="½ of 50 = ___"),
-             high=dict(q=f'<p class="big">⅗ of 35 = {BOX}</p>', a="21", slide="⅗ of 35 = ___")),
+        dict(low=dict(q=f'How many lines of symmetry does a square have?<p class="big">{BOX}</p>', a="4", slide="How many lines of symmetry does a square have?"),
+             high=dict(q=f'How many lines of symmetry does a regular octagon have?<p class="big">{BOX}</p>', a="8", slide="How many lines of symmetry does a regular octagon have?")),
+        dict(low=dict(q=f'<p class="big">⅙ of 42 = {BOX}</p>', a="7", slide="⅙ of 42 = ___"),
+             high=dict(q=f'<p class="big">⅜ of 32 = {BOX}</p>', a="12", slide="⅜ of 32 = ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">3 + 4 × 2 = {SBOX}</p>', a="11", slide="3 + 4 × 2 = ___"),
@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the innermost group is always first, whatever symbol it uses. After each step, rewrite the whole expression: copy everything you did not use.</div>
 <h4>Key model</h4><p>Colour layers: ( ) blue inside, [ ] green middle, { } purple outside, with a tinted band behind each layer. The working ladder: one shorter expression per line.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.1: use parentheses, brackets, or braces in numerical expressions, and evaluate expressions with these symbols. Builds on Order of operations (WRM Y6 Aut B2 Step 15).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× before +: 3 + 4 × 2 = 11.</li><li>Parentheses first: (3 + 4) × 2 = 14.</li><li>÷ before −: 12 − 6 ÷ 2 = 9.</li></ul>
 <div class="dnm"><b>Gate:</b> if one layer of parentheses is not secure (B), stay with one layer today: the ★ problems and the ( ) lines of each ladder. Use counters to show (3 + 4) × 2 as 2 rows of 7.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>parentheses</b> = ( ), the inside layer</li><li><b>brackets</b> = [ ], the middle layer</li><li><b>braces</b> = { }, the outside layer</li></ul>

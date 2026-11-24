@@ -25,16 +25,16 @@ L = dict(
     ican="I can add and subtract on a number line with jumps of tens and ones.",
     ccss="2.MD.B.6, 2.NBT.B.5",
     wrm="Custom CCSS lesson · #28",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Time", "Multiply", "Mass"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 more than 46 = {SBOX}</p>', a="56", slide="10 more than 46 = ___"),
-             high=dict(q=f'<p class="big">10 less than 83 = {SBOX}</p>', a="73", slide="10 less than 83 = ___")),
-        dict(low=dict(q=f'<p class="big">7 + 2 = {SBOX}</p>', a="9", slide="7 + 2 = ___"),
-             high=dict(q=f'<p class="big">25 + 4 = {SBOX}</p>', a="29", slide="25 + 4 = ___")),
+        dict(low=dict(q=f'4 quarters = {SBOX} whole', a="1", slide="4 quarters = ___ whole"),
+             high=dict(q=f'1 whole = {SBOX} thirds', a="3", slide="1 whole = ___ thirds")),
+        dict(low=dict(q=f'Half past 10 is 10:{SBOX}', a="30", slide="Half past 10 is 10:___"),
+             high=dict(q=f'Quarter to 12 is 11:{SBOX}', a="45", slide="Quarter to 12 is 11:___")),
         dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["10 cm", "1 m"])}', a="1 m", slide="Which is longer: 10 cm or 1 m?"),
-             high=dict(q=f'Halfway between 300 and 400.<p class="big">{SBOX}</p>', a="350", slide="Halfway between 300 and 400 = ___")),
+             high=dict(q=f'<p class="big">4 × 7 = {SBOX}</p>', a="28", slide="4 × 7 = ___")),
+        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
+             high=dict(q=f'A school bag is about…{choices(["3 g", "3 kg"])}', a="3 kg", slide="A school bag is about 3 g or 3 kg?")),
     ],
     prereq=[
         dict(q=f'Count on in 10s.<p class="big">24, 34, 44, {SBOX}</p>', a="54", slide="Count on in 10s: 24, 34, 44, ___"),
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A number line with a mark for every 1 and labelled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
 <h4>Standards</h4><p>2.MD.B.6: represent sums and differences within 100 on a number line diagram. 2.NBT.B.5: add and subtract within 100 using place value.</p>
 <h4>Avoid</h4><p>Counting every 1 from the start (34, 35, 36 …). Regrouping algorithms; this lesson is about jumps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, multiply, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 10s from any number: 24, 34, 44, 54.</li><li>Split a 2-digit number into tens and ones: 23 = 2 tens and 3 ones.</li><li>One jump of +1 on a number line.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practise on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>jump</b> = a move along the number line</li><li><b>forwards</b> = + (to bigger numbers)</li><li><b>backwards</b> = − (to smaller numbers)</li></ul>
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p><h4>Support</h4><p>Rods and cubes on the tables; a hundred square to check each jump of 10.</p>
 <h4>SPED access (EE.2.MD.6: use a number line to add one more unit)</h4><p>Access version: jumps of +1 and +10 only, on a floor number line or a number path. Students step one more each time and say where they land.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use the hundred square for 10 more and 10 less.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper strip cut into thirds and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s from a number that is not a ten.", say="“24, 34, 44… what comes next? What stays the same?”", ell="Choral count with a hand jump for each ten.",
         tier2="Finger on 24 on the hundred square; move down one row each time.", watch="Saying 45 (adding 1). Response: “The ones digit stays 4. Only the tens change.”",

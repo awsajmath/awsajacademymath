@@ -16,16 +16,16 @@ L = dict(
     ican="I can show and read a 4-digit number in a place value chart.",
     ccss="4.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 1 · Step 5",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Money", "Times", "Length"],
     warm=[
-        dict(low=dict(q=f'What is the <b>5</b> worth in 352?{choices([5, 50])}', a="50", slide="What is the 5 worth in 352?  5 or 50?"),
-             high=dict(q=f'Count back in 1,000s.<p class="big">6,000, 5,000, {SBOX}</p>', a="4,000", slide="Count back in 1,000s: 6,000, 5,000, ___")),
-        dict(low=dict(q=f'<p class="big">600 + 300 = {SBOX}</p>', a="900", slide="600 + 300 = ___"),
-             high=dict(q=f'<p class="big">2,000 + 3,000 = {SBOX}</p>', a="5,000", slide="2,000 + 3,000 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 10 = {SBOX}</p>', a="60", slide="6 × 10 = ___"),
-             high=dict(q=f'<p class="big">8 × 100 = {SBOX}</p>', a="800", slide="8 × 100 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["5/9", "7/9"])}', a="7/9", slide="Which is bigger: 5/9 or 7/9?"),
+             high=dict(q=f'<p class="big">1 − 4/9 = {SBOX}</p>', a="5/9", slide="1 − 4/9 = ___")),
+        dict(low=dict(q=f'6 dimes and 1 nickel.<p class="big">{SBOX} ¢</p>', a="65¢", slide="6 dimes and 1 nickel = ___ cents"),
+             high=dict(q=f'A pen costs 45¢. An eraser costs 30¢. Total?<p class="big">{SBOX} ¢</p>', a="75¢", slide="A pen costs 45¢. An eraser costs 30¢. Total = ___ cents")),
+        dict(low=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___"),
+             high=dict(q=f'<p class="big">54 ÷ 9 = {SBOX}</p>', a="6", slide="54 ÷ 9 = ___")),
+        dict(low=dict(q=f'A book is 24 cm. A box is 30 cm. How much longer is the box?<p class="big">{SBOX} cm</p>', a="6 cm", slide="A book is 24 cm. A box is 30 cm. How much longer is the box? ___ cm"),
+             high=dict(q=f'Two sticks are 38 cm and 45 cm. How long are they together?<p class="big">{SBOX} cm</p>', a="83 cm", slide="Two sticks are 38 cm and 45 cm. How long are they together? ___ cm")),
     ],
     prereq=[
         dict(q=f'How many hundreds make 1,000?<p class="big">{SBOX}</p>', a="10", slide="How many hundreds make 1,000?"),
@@ -86,7 +86,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a digit's value depends on its column (Th H T O). An empty column needs a 0: 3,042, not 342.</div>
 <h4>Key model</h4><p>The Thousands | Hundreds | Tens | Ones chart with base-10 or place value counters.</p>
 <h4>Avoid</h4><p>Partitioning, comparing or rounding. They are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, money, times, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thousands: 10 hundreds make 1,000.</li><li>Read a 3-digit chart: 413.</li><li>Zero as a place holder: the tens digit of 807 is 0.</li></ul>
 <div class="dnm"><b>Gate:</b> if the Th H T O columns are not secure, stay here. Run the TA pre-teach: on a counting stick, count in thousands to 10,000 and in hundreds through 2,000, cover a number and ask “What number is missing? How do you know?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>digit</b> = one figure, 0 to 9</li><li><b>value</b> = what a digit is worth</li><li><b>place holder</b> = a 0 that holds an empty column</li></ul>
@@ -104,7 +104,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ thousands, ___ hundreds, ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Keep a Th | H | T | O chart, base-10 and place value counters on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Build 352 with counters for the first question.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and real coins.")
 L["learn_guide"] = _gd(point="A digit's value comes from its column: thousands, hundreds, tens, ones.", ell="Pre-teach 3 words only: digit, value, place holder. Point to the chart columns left to right and chorus the four names.",
                        student="“There are ___ thousands, ___ hundreds, ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: place counters into a labelled Th | H | T | O chart, never loose counters. Keep the chart visible.")

@@ -16,16 +16,16 @@ L = dict(
     ican="I can multiply decimals using a hundredths grid and a whole-number fact: tenths × tenths = hundredths.",
     ccss="5.NBT.B.7",
     wrm="Custom CCSS lesson · #15",
-    warm_domains=["Times", "× decimals", "÷ 10, ÷ 100", "Fractions"],
+    warm_domains=["Fractions", "Measurement", "Geometry", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {BOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 4 = {BOX}</p>', a="48", slide="12 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">0.3 × 4 = {BOX}</p>', a="1.2", slide="0.3 × 4 = ___"),
-             high=dict(q=f'<p class="big">0.06 × 7 = {BOX}</p>', a="0.42", slide="0.06 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">36 ÷ 10 = {BOX}</p>', a="3.6", slide="36 ÷ 10 = ___"),
-             high=dict(q=f'<p class="big">12 ÷ 100 = {BOX}</p>', a="0.12", slide="12 ÷ 100 = ___")),
-        dict(low=dict(q=f'<p class="frame">3 tenths = {SBOX}</p>', a="0.3", slide="3 tenths = ___ (as a decimal)"),
-             high=dict(q=f'<p class="frame">12 hundredths = {SBOX}</p>', a="0.12", slide="12 hundredths = ___ (as a decimal)")),
+        dict(low=dict(q=f'<p class="big">¾ = {BOX} eighths</p>', a="6", slide="¾ = ___ eighths"),
+             high=dict(q=f'<p class="big">⅔ = {BOX} twelfths</p>', a="8", slide="⅔ = ___ twelfths")),
+        dict(low=dict(q=f'<p class="big">4 m = {BOX} cm</p>', a="400", slide="4 m = ___ cm"),
+             high=dict(q=f'<p class="big">3 km 250 m = {BOX} m</p>', a="3,250", slide="3 km 250 m = ___ m")),
+        dict(low=dict(q=f'Is a 120° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="obtuse (more than 90°)", slide="Is a 120° angle acute, right or obtuse?"),
+             high=dict(q=f'Angles on a straight line add to 180°.<p class="big">65° + {BOX}° = 180°</p>', a="115°", slide="Angles on a straight line add to 180°. 65° + ___° = 180°")),
+        dict(low=dict(q=f'<p class="big">3 hours = {BOX} minutes</p>', a="180", slide="3 hours = ___ minutes"),
+             high=dict(q=f'<p class="frame">150 minutes = {SBOX} hours {SBOX} minutes</p>', a="2 hours 30 minutes", slide="150 minutes = ___ hours ___ minutes")),
     ],
     prereq=[
         dict(q=f'<p class="big">3 × 4 = {BOX}</p>', a="12", slide="3 × 4 = ___"),
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> tenths × tenths gives HUNDREDTHS (0.3 × 0.2 = 0.06, not 0.6). Multiplying two numbers less than 1 gives a smaller answer.</div>
 <h4>Key model</h4><p>The 10 × 10 grid = 1 whole; columns = tenths; the green overlap = the product. Then the whole-number fact and ÷ 100.</p>
 <h4>Avoid</h4><p>“Count the decimal places” as a trick before the grid makes sense. Estimating is the check.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, decimal × whole number, ÷ 10 and ÷ 100, tenths and hundredths.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 × 4 = 12.</li><li>12 hundredths = 0.12.</li><li>0.3 × 4 = 1.2.</li></ul>
 <div class="dnm"><b>Gate:</b> students must write hundredths as a decimal. If not, shade 12 squares of a grid and say “12 hundredths, 0.12” first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1, one column</li><li><b>hundredth</b> = 0.01, one small square</li><li><b>product</b> = the answer to ×, the overlap</li></ul>
@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, coloured pencils, a place value chart.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall the whole-number fact.", say="“3 × 4?”",
         ell="Frame: “3 times 4 is 12.”", tier2="Draw a 3 by 4 array.",

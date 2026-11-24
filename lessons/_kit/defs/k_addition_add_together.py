@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 8 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-colour ten frames, picture ten frames,
 cube towers and part-whole models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import (tf2, pw, square, icon_frame, tower, triangle_big, add_sent, parts_stem, TF,
                               RED, YEL, GRN, BLU, BRN)
@@ -22,16 +23,16 @@ L = dict(
     ican="I can put 2 parts together to find the whole.",
     ccss="K.OA.A.1",
     wrm="WRM Year 1 · Autumn Block 2 · Step 8",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(6, per_row=3, r=12, gap=32)}</div>', a="6", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(9, per_row=5, r=12, gap=32)}</div>', a="9", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">4, 5, 6, {SBOX}</p>', a="7", slide="4, 5, 6, ___"),
              high=dict(q=f'Fill the gap.<p class="big">7, {SBOX}, 9, 10</p>', a="8", slide="7, ___, 9, 10")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([2, 6])}', a="2", slide="Which is smaller: 2 or 6?"),
-             high=dict(q=f'<b>1 less</b> than 8 is<p class="big">{SBOX}</p>', a="7", slide="1 less than 8 is ___")),
-        dict(low=dict(q=f'How many corners?<div class="vis">{triangle_big()}</div>', a="3", slide="How many corners does a triangle have?"),
-             high=dict(q=f'How many sides?<div class="vis">{square()}</div>', a="4", slide="How many sides does a square have?")),
+        dict(low=dict(q=f'Circle the number <b>three</b>.{choices([8, 3, 5])}', a="3", slide="Which number is three: 8, 3 or 5?"),
+             high=dict(q=f'Circle the number <b>nineteen</b>.{choices([19, 90, 9])}', a="19", slide="Which number is nineteen: 19, 90 or 9?")),
+        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
+             high=dict(q=f'Circle the shape that is <b>not</b> a square.<div class="vis">{wshapes("square", "square_s", "rect")}</div>', a="the long rectangle (3rd shape)", slide="Circle the shape that is not a square.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(5, 2)}</div>', a="the 2nd tower", slide="Circle the shorter tower."),
+             high=dict(q=f'Circle the <b>tallest</b> tower.<div class="vis">{wtowers(4, 3, 5)}</div>', a="the 3rd tower", slide="Circle the tallest tower.")),
     ],
     prereq=[
         dict(q=f'How many?<div class="vis">{tf2(5)}</div>', a="5", slide="A full row. How many?"),
@@ -102,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read “=” as “is equal to”, never “makes”. Count the parts, not the whole as well. Full row = 5, one space = 9.</div>
 <h4>Key model</h4><p>Ten frame with two-colour counters (one colour per part), then the part-whole model.</p>
 <h4>Avoid</h4><p>Saying “makes”. “Adding more” to one group is the next step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a ten frame: a full row is 5.</li><li>One space empty is 9: count once, then trust it.</li><li>Number bonds within 10: whole 7, part 5, the other part is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if number bonds within 10 are not secure, stay there. Run the TA pre-teach first: fill a ten frame with 4 yellow and 6 red, find bonds to 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = one group</li><li><b>whole</b> = all of it together</li><li><b>altogether</b> = how many in all</li></ul>
@@ -120,7 +121,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“One part is ___. The other part is ___. The whole is ___.” “___ plus ___ is equal to ___.”</p><h4>Support</h4><p>Ten frames, two-colour counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="A full row of a ten frame is 5.", say="“How many? How do you know?”", student="“5. The top row is full.”", tier2="Count once, then say: “A full row is always 5.”",
         ell="Teach “full row”: run your hand along the row. Frame: “The row is full. It is 5.”", watch="Counting each counter every time. Response: “The row is full. A full row is 5. Say it with me.”"),

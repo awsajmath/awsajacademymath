@@ -2,7 +2,7 @@
 (custom CCSS lesson #22, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
 Essential Element. Key model: comparison bar models; the unknown is ringed in orange. Additive comparison (how many
 more?) is drawn as the extra part of the long bar, so students can tell the two apart. Money is in dollars."""
-from lessons import SBOX, lines, yes_no, _gd
+from lessons import SBOX, lines, yes_no, choices, _gd
 from defs._g4_problems import S, BLUE, LORANGE
 from defs._w10_g4g5 import cmp_bars, PINK
 
@@ -39,16 +39,16 @@ L = dict(
     ican="I can divide to find how many times as many, and tell it apart from how many more.",
     ccss="4.OA.A.2",
     wrm="Custom CCSS lesson · #22",
-    warm_domains=["Times", "Divide", "Compare", "Subtract"],
+    warm_domains=["Place value", "Fractions", "Time", "Subtract"],
     warm=[
-        dict(low=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___"),
-             high=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">20 ÷ 4 = {SBOX}</p>', a="5", slide="20 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">54 ÷ 9 = {SBOX}</p>', a="6", slide="54 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="frame">10 is {SBOX} times as many as 5.</p>', a="2", slide="10 is ___ times as many as 5."),
-             high=dict(q=f'<p class="frame">{SBOX} is 6 times as many as 7.</p>', a="42", slide="___ is 6 times as many as 7.")),
-        dict(low=dict(q=f'<p class="big">50 − 18 = {SBOX}</p>', a="32", slide="50 − 18 = ___"),
-             high=dict(q=f'<p class="big">700 − 245 = {SBOX}</p>', a="455", slide="700 − 245 = ___")),
+        dict(low=dict(q=f'<p class="big">5,000 + 300 + 8 = {SBOX}</p>', a="5,308", slide="5,000 + 300 + 8 = ___"),
+             high=dict(q=f'<p class="frame">60,000 + 4,000 + 70 + 2 = {SBOX}</p>', a="64,072", slide="60,000 + 4,000 + 70 + 2 = ___")),
+        dict(low=dict(q=f'Which fraction is equal to 1 whole?{choices(["3/4", "4/4", "1/4"])}', a="4/4", slide="Which fraction is equal to 1 whole: 3/4, 4/4 or 1/4?"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">5/8 ◯ 5/6</p>', a="5/8 < 5/6", slide="Write <, > or =: 5/8 ○ 5/6")),
+        dict(low=dict(q=f'What time is 15 minutes before 9:00?<p class="big">{SBOX}</p>', a="8:45", slide="What time is 15 minutes before 9:00? ___"),
+             high=dict(q=f'What time is 35 minutes before 1:10?<p class="big">{SBOX}</p>', a="12:35", slide="What time is 35 minutes before 1:10? ___")),
+        dict(low=dict(q=f'<p class="big">524 − 186 = {SBOX}</p>', a="338", slide="524 − 186 = ___"),
+             high=dict(q=f'<p class="big">6,003 − 2,457 = {SBOX}</p>', a="3,546", slide="6,003 − 2,457 = ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">24 ÷ 6 = {SBOX}</p>', a="4", slide="24 ÷ 6 = ___"),
@@ -132,7 +132,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Comparison bars: the small bar is 1 cell; the long bar is copies of it. “Times” = count the copies. “More” = the extra (pink) part.</p>
 <h4>Avoid</h4><p>Do not teach “times means multiply”. When the times is the unknown, we divide.</p>
 <h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then count how many copies make the big amount; numbers within 30.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, compare, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, time, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Divide: 24 ÷ 6 = 4.</li><li>Missing factor: □ × 5 = 30.</li><li>Read a comparison: 15 is 3 times as many as 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if □ × 5 = 30 is not secure, practise missing factors with a times table square first. That is the whole lesson in small.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many times as many?</b> = divide: big ÷ small</li><li><b>how many more?</b> = subtract: big − small</li><li><b>unknown</b> = the number we find (n or ?)</li></ul>
@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, a “Times? ÷ · More? −” card.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Divide: how many 6s in 24?", say="“How many 6s make 24?”",
         ell="Read aloud: “24 divided by 6 is 4.” Students echo.", tier2="Skip count 6s on fingers: 6, 12, 18, 24.",

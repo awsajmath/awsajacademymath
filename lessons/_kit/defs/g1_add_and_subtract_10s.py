@@ -32,16 +32,16 @@ L = dict(
     ican="I can add and subtract 10s. The ones stay the same.",
     ccss="1.NBT.C.4, 1.NBT.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 14",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Data", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
-             high=dict(q=f'What number? <div class="vis">{svg.base10(5, 3)}</div> {SBOX}', a="53", slide="What number is shown?")),
-        dict(low=dict(q=f'<p class="big">5 + 3 = {SBOX}</p>', a="8", slide="5 + 3 = ___"),
-             high=dict(q=f'<p class="big">12 + 5 = {SBOX}</p>', a="17", slide="12 + 5 = ___")),
+        dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✓ ✗ ✓ ✗ ✓ ✓ ✗</p>', a="4", slide="Class vote. How many ✗? ✗ ✓ ✗ ✓ ✗ ✓ ✓ ✗"),
+             high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗ ✗</p>', a="✗ (4 ✗, 5 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗ ✗")),
+        dict(low=dict(q=f'<p class="big">9 + 2 = {SBOX}</p>', a="11", slide="9 + 2 = ___"),
+             high=dict(q=f'<p class="big">7 + 8 = {SBOX}</p>', a="15", slide="7 + 8 = ___")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(3)}</div> {SBOX} cubes', a="3 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
-             high=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides.")),
+             high=dict(q=f'A hexagon has {SBOX} corners.', a="6", slide="A hexagon has ___ corners.")),
     ],
     prereq=[
         dict(q=f'<p class="big">6 − 3 = {SBOX}</p>', a="3", slide="6 − 3 = ___"),
@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> +20 = add 2 tens, not 2 ones. The ones never change in this step.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart (add or remove whole rods), then a number line or hundred square in jumps of 10.</p>
 <h4>Avoid</h4><p>Crossing a 10 or exchanging. The ones never change here.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Known fact: 6 − 3 = 3.</li><li>Count packs of 10: 50.</li><li>10 more than 66 is 76.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 more / 10 less is not secure, teach that first. This step repeats that move several times: start by adding one rod, then two.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add 20</b> = add 2 tens</li><li><b>subtract 30</b> = take away 3 tens</li><li><b>stays the same</b> = does not change</li></ul>

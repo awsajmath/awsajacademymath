@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 6 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counter "ladders" (one more counter turned
 over on each row), two-colour ten frames and bar models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import rect_big, triangle_big
 from defs._k_w11 import crow, ladder, bar, tf2, add_sent, two_sents, sums_grid
@@ -25,16 +26,16 @@ L = dict(
     ican="I can find all the bonds to a number, in order.",
     ccss="K.OA.A.3",
     wrm="WRM Year 1 · Autumn Block 2 · Step 6",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(10, per_row=5, r=12, gap=32)}</div>', a="10", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">1, 2, 3, {SBOX}</p>', a="4", slide="1, 2, 3, ___"),
              high=dict(q=f'Count back.<p class="big">9, 8, 7, {SBOX}</p>', a="6", slide="9, 8, 7, ___")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([7, 2])}', a="2", slide="Which is smaller: 7 or 2?"),
-             high=dict(q=f'<b>1 less</b> than 6 is<p class="big">{SBOX}</p>', a="5", slide="1 less than 6 is ___")),
-        dict(low=dict(q=f'How many corners?<div class="vis">{rect_big()}</div>', a="4", slide="How many corners does a rectangle have?"),
-             high=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?")),
+        dict(low=dict(q=f'Circle the number <b>four</b>.{choices([4, 7, 1])}', a="4", slide="Which number is four: 4, 7 or 1?"),
+             high=dict(q=f'Circle the number <b>sixteen</b>.{choices([6, 60, 16])}', a="16", slide="Which number is sixteen: 6, 60 or 16?")),
+        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
+             high=dict(q=f'Circle the <b>square</b>.<div class="vis">{wshapes("tri_down", "rect", "square")}</div>', a="the square (3rd shape)", slide="Circle the square.")),
+        dict(low=dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(3, 5)}</div>', a="the 2nd tower", slide="Circle the taller tower."),
+             high=dict(q=f'Circle the <b>2</b> towers that are the same height.<div class="vis">{wtowers(4, 4, 2)}</div>', a="the 1st and 2nd towers", slide="Circle the 2 towers that are the same height.")),
     ],
     prereq=[
         dict(q=f'Complete.<div class="vis">{bar(9, 6, 3, w=200, h=40)}</div><p class="big">6 + 3 = {SBOX}</p>', a="9", slide="Bar model: 6 + 3 = ___"),
@@ -106,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> work in order (5 + 0, 4 + 1, 3 + 2...). Include the 0 bonds at both ends. Swapped pairs (2 + 3 and 3 + 2) are 2 sentences.</div>
 <h4>Key model</h4><p>Ten frame or a row of double-sided counters: turn one over each time.</p>
 <h4>Avoid</h4><p>Accepting a list in random order as “all of them”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a bar model: 6 + 3 = 9 (fact family flashback).</li><li>Count dots: 7.</li><li>Read a bond from a ten frame: 5 and 2 make 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to a number are not known at all, this step is too soon. Secure number bonds within 10 first. Here we only put them in order.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond</b> = 2 parts that make a number</li><li><b>in order</b> (systematic) = one step at a time</li><li><b>all</b> = none missing</li></ul>
@@ -124,7 +125,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ red and ___ yellow. ___ and ___ are a bond to ___.”</p><h4>Support</h4><p>Double-sided counters and ten frames on the tables. Keep red as the first number and yellow as the second.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a bar model: whole on top, parts below.", say="“6 plus 3 is equal to?”", tier2="Count on from 6.",
         ell="Run your finger along the long bar: “whole.” Tap each short bar: “part, part.” Frame: “6 plus 3 is equal to ___.”", watch="Writing 3 (the difference). Response: “Plus means put together. Count on from 6: 7, 8, 9.”"),

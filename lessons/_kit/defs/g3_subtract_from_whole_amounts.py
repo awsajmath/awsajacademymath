@@ -30,16 +30,16 @@ L = dict(
     ican="I can subtract a fraction from a whole number.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 14",
-    warm_domains=["Fractions", "Subtract", "Times", "Time"],
+    warm_domains=["Shapes", "Subtract", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'{E((4, 6), MINUS, (1, 6), "=", (None, 6), fs=26)}', a="3/6", slide="4/6 − 1/6 = ___"),
-             high=dict(q=f'{E((9, 10), MINUS, (4, 10), "=", (None, 10), fs=26)}', a="5/10", slide="9/10 − 4/10 = ___")),
-        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
-             high=dict(q=f'<p class="big">100 − 35 = {SBOX}</p>', a="65", slide="100 − 35 = ___")),
+        dict(low=dict(q=f'How many sides does a quadrilateral have?<p class="big">{SBOX}</p>', a="4", slide="How many sides does a quadrilateral have?"),
+             high=dict(q=f'How many corners in all: 3 triangles and 1 square?<p class="big">{SBOX}</p>', a="13", slide="How many corners in all: 3 triangles and 1 square?")),
+        dict(low=dict(q=f'<p class="big">81 − 46 = {SBOX}</p>', a="35", slide="81 − 46 = ___"),
+             high=dict(q=f'<p class="big">700 − 365 = {SBOX}</p>', a="335", slide="700 − 365 = ___")),
         dict(low=dict(q=f'<p class="big">2 × 6 = {SBOX}</p>', a="12", slide="2 × 6 = ___"),
              high=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'Half an hour.<p class="big">{SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
+        dict(low=dict(q=f'3 dimes and 4 nickels.<p class="big">{SBOX} ¢</p>', a="50¢", slide="3 dimes and 4 nickels = ___ cents"),
+             high=dict(q=f'A pencil costs 35¢. You pay with 2 quarters. Change?<p class="big">{SBOX} ¢</p>', a="15¢", slide="A pencil costs 35¢. You pay with 2 quarters. Change = ___ cents")),
     ],
     prereq=[
         dict(q=f'1 whole = how many fifths? {E("1", "=", (None, 5), fs=30)}', a="5/5", slide="1 whole = ___ fifths"),
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> in 4 − 3/4 the 4 means 4 wholes (16/4), not 4 quarters. Answer 3 1/4, not 1/4.</div>
 <h4>Key model</h4><p>Bar model split into equal parts: one bar per whole.</p>
 <h4>Avoid</h4><p>Subtracting the numerator from the whole number; leaving an improper answer.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 whole = 5/5.</li><li>8/8 − 2/8 = 6/8.</li><li>8/4 = 2 wholes.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say “1 = 8/8”, stay here. Run the TA pre-teach: shade 6/6 = 1 whole, then 8/4 = 2 wholes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = one complete amount</li><li><b>improper fraction</b> = numerator bigger than denominator</li><li><b>remaining</b> = what is left</li></ul>
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ eighths in 1 whole, so there are ___ eighths in ___ wholes.”</p><h4>Support</h4><p>Fraction strips: one strip per whole.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade and cross out on a strip for the fraction questions.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards and real coins.")
 L["learn_guide"] = _gd(point="Turn each whole into equal parts first, then take the fraction away.", ell="Pre-teach: whole, improper fraction, remaining. Stem: “First there was ___. Then ___ was subtracted. Now there is ___ remaining.”",
                        student="“There are 8 eighths in 1 whole, so there are 16 eighths in 2 wholes.”", tier2="Model before procedure: fold or cross a whole strip into parts before writing.")
 for p, g in zip(L["prereq"], [

@@ -16,14 +16,14 @@ L = dict(
     ican="I can draw a bar model to solve a word problem.",
     ccss="2.OA.A.1",
     wrm="Custom CCSS lesson · #17",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Number", "Shapes", "Mass", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">40 + 7 = {SBOX}</p>', a="47", slide="40 + 7 = ___"),
              high=dict(q=f'<p class="big">300 + 60 + 9 = {SBOX}</p>', a="369", slide="300 + 60 + 9 = ___")),
-        dict(low=dict(q=f'<p class="big">23 + 10 = {SBOX}</p>', a="33", slide="23 + 10 = ___"),
-             high=dict(q=f'<p class="big">36 + 27 = {SBOX}</p>', a="63", slide="36 + 27 = ___")),
-        dict(low=dict(q=f'<p class="big">48 − 10 = {SBOX}</p>', a="38", slide="48 − 10 = ___"),
-             high=dict(q=f'<p class="big">62 − 25 = {SBOX}</p>', a="37", slide="62 − 25 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
+             high=dict(q=f'A triangle-based pyramid has {SBOX} faces.', a="4", slide="A triangle-based pyramid has ___ faces.")),
+        dict(low=dict(q=f'A watermelon is 3 {SBOX}. g or kg?', a="kg", slide="A watermelon is 3 ___. g or kg?"),
+             high=dict(q=f'A banana is 120 {SBOX}. g or kg?', a="g", slide="A banana is 120 ___. g or kg?")),
         dict(low=dict(q=f'<p class="big">5 dimes = {SBOX}¢</p>', a="50¢", slide="5 dimes = ___¢"),
              high=dict(q=f'<p class="big">3 quarters = {SBOX}¢</p>', a="75¢", slide="3 quarters = ___¢")),
     ],
@@ -96,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> decide from the BAR, not from one word. “More” can mean subtract (How many more?).</div>
 <h4>Key model</h4><p>Part-whole bar (whole on top, parts below) and comparison bars (two bars, the gap is the difference).</p>
 <h4>Avoid</h4><p>Key-word tricks on their own. Large numbers before the bar is secure.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, shapes, mass, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A missing part in a bar.</li><li>“Altogether” means add.</li><li>Add a multiple of 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find a missing part to 10 with a bar, stay with objects and numbers within 20 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bar model</b> = a picture of the story</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
@@ -113,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “The ? is the whole, so I add.” “The ? is a part, so I subtract.”</p><h4>Support</h4><p>Counters, cubes, blank bar strips and coins.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10, a pyramid shape and coins on the table.")
 L["learn_guide"] = _gd(point="A bar shows the story: whole on top, parts below.",
                        ell="Pre-teach 3 words: bar model, whole, part. Act out a story with cubes, then draw it.",
                        student="“The whole is ___. The parts are ___ and ___.” Choral, partner, alone.",

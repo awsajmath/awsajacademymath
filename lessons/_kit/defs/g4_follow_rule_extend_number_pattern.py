@@ -19,16 +19,16 @@ L = dict(
     ican="I can follow a rule to find the next numbers in a pattern.",
     ccss="4.OA.C.5",
     wrm="Custom CCSS lesson · #21",
-    warm_domains=["Times", "Add and subtract", "Multiples", "Money"],
+    warm_domains=["Place value", "Fractions", "Measure", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___"),
-             high=dict(q=f'<p class="big">7 × 9 = {SBOX}</p>', a="63", slide="7 × 9 = ___")),
-        dict(low=dict(q=f'<p class="big">56 + 27 = {SBOX}</p>', a="83", slide="56 + 27 = ___"),
-             high=dict(q=f'<p class="big">1,000 − 365 = {SBOX}</p>', a="635", slide="1,000 − 365 = ___")),
-        dict(low=dict(q=f'The next multiple of 4 after 24.<p class="big">{SBOX}</p>', a="28", slide="The next multiple of 4 after 24 is ___"),
-             high=dict(q=f'Is 72 a multiple of 8?{yes_no()}', a="Yes: 8 × 9 = 72", slide="Is 72 a multiple of 8?")),
-        dict(low=dict(q=f'<p class="big">$1.75 + 25¢ = {SBOX}</p>', a="$2.00", slide="$1.75 + 25¢ = ___"),
-             high=dict(q=f'5 quarters.<p class="big">$ {SBOX}</p>', a="$1.25", slide="5 quarters = $___")),
+        dict(low=dict(q=f'The value of the 7 in 5,742 is<p class="big">{SBOX}</p>', a="700", slide="The value of the 7 in 5,742 is ___"),
+             high=dict(q=f'The value of the 4 in 346,018 is<p class="big">{SBOX}</p>', a="40,000", slide="The value of the 4 in 346,018 is ___")),
+        dict(low=dict(q=f'<p class="big">1/2 = {SBOX}/4</p>', a="2 (2/4)", slide="1/2 = ___/4"),
+             high=dict(q=f'<p class="big">2/3 = {SBOX}/6</p>', a="4 (4/6)", slide="2/3 = ___/6")),
+        dict(low=dict(q=f'A rectangle is 6 cm by 4 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="20 cm", slide="A rectangle is 6 cm by 4 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 15 m by 9 m. Perimeter =<p class="big">{SBOX} m</p>', a="48 m", slide="A rectangle is 15 m by 9 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'Write quarter past 7 in digits.<p class="big">{SBOX}</p>', a="7:15", slide="Write quarter past 7 in digits. ___"),
+             high=dict(q=f'Write quarter to 9 in digits.<p class="big">{SBOX}</p>', a="8:45", slide="Write quarter to 9 in digits. ___")),
     ],
     prereq=[
         dict(q=f'Count in 5s. {T(["15", "20", None, None], cw=60, ch=54, fs=26)}', a="25, 30", slide="Count in 5s: 15, 20, ___, ___"),
@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Hops on a number line, then a pattern track with the rule on every arc.</p>
 <h4>Avoid</h4><p>Two-step rules and finding features (next lesson). Big numbers before the routine is secure.</p>
 <h4>SPED access (M.EE.4.OA.5)</h4><p>Predict the next number on a number line with “add 2”; copy and continue a pattern before predicting.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, multiples, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, measure, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Skip count in 5s.</li><li>Add a 1-digit number across 10.</li><li>Subtract a 1-digit number across 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if adding or subtracting across 10 is not secure, use a number line for every step today.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = numbers that follow a rule</li><li><b>rule</b> = what you do each time</li><li><b>term</b> = one number in the pattern</li></ul>
@@ -107,7 +107,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The rule is ___. The next number is ___ because ___ + ___ = ___.”</p><h4>Support</h4><p>Number lines, a hundred square and a multiplication chart.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have a place value chart and a clock ready.")
 L["learn_guide"] = _gd(point="Same rule, every time, from the last term.",
                        ell="Pre-teach 3 words: pattern, rule, term. Point to the arc: “the rule”; to a box: “a term”.",
                        student="“The rule is ___. The next number is ___ because ___.” Rehearse: choral, partner, alone.",

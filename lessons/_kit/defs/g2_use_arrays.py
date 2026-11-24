@@ -31,16 +31,16 @@ L = dict(
     ican="I can read an array in rows and in columns.",
     ccss="2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 2",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Number", "Subtract", "Shapes", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">1 more than 59 = {SBOX}</p>', a="60", slide="1 more than 59 = ___"),
              high=dict(q=f'<p class="big">10 more than 295 = {SBOX}</p>', a="305", slide="10 more than 295 = ___")),
-        dict(low=dict(q=f'<p class="big">4 + 4 + 4 = {SBOX}</p>', a="12", slide="4 + 4 + 4 = ___"),
-             high=dict(q=f'<p class="big">48 + 6 = {SBOX}</p>', a="54", slide="48 + 6 = ___")),
-        dict(low=dict(q=f'<p class="big">15 − 5 = {SBOX}</p>', a="10", slide="15 − 5 = ___"),
-             high=dict(q=f'<p class="big">72 − 8 = {SBOX}</p>', a="64", slide="72 − 8 = ___")),
+        dict(low=dict(q=f'<p class="big">78 − 35 = {SBOX}</p>', a="43", slide="78 − 35 = ___"),
+             high=dict(q=f'<p class="big">91 − 46 = {SBOX}</p>', a="45", slide="91 − 46 = ___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+             high=dict(q=f'A cuboid has {SBOX} edges.', a="12", slide="A cuboid has ___ edges.")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([10, 10, 1])}</div><p class="big">{SBOX}¢</p>', a="21¢", slide="2 dimes and a penny. How much?"),
-             high=dict(q=f'How much?<div class="vis">{coins([25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="40¢", slide="A quarter, a dime and a nickel. How much?")),
+             high=dict(q=f'How much?<div class="vis">{coins([25, 25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="65¢", slide="2 quarters, a dime and a nickel. How much?")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 lots of 2 = {SBOX}</p>', a="8", slide="4 lots of 2 = ___"),
@@ -111,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one array = two multiplications with the same total (3 × 5 = 5 × 3). Rows and columns must be equal and filled.</div>
 <h4>Key model</h4><p>Counters in an array, read by rows, then by columns.</p>
 <h4>Avoid</h4><p>Rushing to the × fact before saying the repeated addition. Saying the two facts give different totals.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equal groups: 4 lots of 2.</li><li>Repeated addition: 5 + 5 + 5.</li><li>Row or column?</li></ul>
 <div class="dnm"><b>Gate:</b> if “lots of” and repeated addition are not secure, stay here. Run the TA pre-teach: 2 rows of 3 beside 6 loose counters. “Which is easier to count? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔</li><li><b>column</b> = goes down ↕</li><li><b>array</b> = equal rows and equal columns</li></ul>
@@ -129,7 +129,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “I can see ___ × ___ and ___ × ___.” “They are equal because the total is the same.”</p><h4>Support</h4><p>Counters, squared paper and a ruler for drawing straight rows.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and a hundred square on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, base ten and a box on the table.")
 L["learn_guide"] = _gd(point="One array, two multiplications, same total.",
                        ell="Pre-teach 3 words only: row (sweep across), column (sweep down), array. Students copy the gesture as they say the word.",
                        student="“There are ___ rows of ___. There are ___ columns of ___.” Rehearse: choral, partner, on your own.",

@@ -26,16 +26,16 @@ L = dict(
     ican="I can multiply by 4 using equal groups of 4 and doubling.",
     ccss="2.OA.C.4, 3.OA.A.1, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 9",
-    warm_domains=["Number", "Add", "Times", "Money"],
+    warm_domains=["Number", "Subtract", "Shapes", "Length"],
     warm=[
-        dict(low=dict(q=f'Count in 2s.<p class="big">14, 16, 18, {SBOX}</p>', a="20", slide="Count in 2s: 14, 16, 18, ___"),
-             high=dict(q=f'Count in 3s.<p class="big">15, 18, 21, {SBOX}</p>', a="24", slide="Count in 3s: 15, 18, 21, ___")),
-        dict(low=dict(q=f'<p class="big">7 + 7 = {SBOX}</p>', a="14", slide="7 + 7 = ___"),
-             high=dict(q=f'<p class="big">34 + 20 = {SBOX}</p>', a="54", slide="34 + 20 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 3 = {SBOX}</p>', a="9", slide="3 × 3 = ___"),
-             high=dict(q=f'<p class="big">6 × 3 = {SBOX}</p>', a="18", slide="6 × 3 = ___")),
-        dict(low=dict(q=f'<p class="big">10¢ + 5¢ = {SBOX}¢</p>', a="15¢", slide="10¢ + 5¢ = ___¢"),
-             high=dict(q=f'<p class="big">25¢ + 25¢ = {SBOX}¢</p>', a="50¢", slide="25¢ + 25¢ = ___¢")),
+        dict(low=dict(q=f'<p class="big">10 more than 87 = {SBOX}</p>', a="97", slide="10 more than 87 = ___"),
+             high=dict(q=f'<p class="big">100 less than 532 = {SBOX}</p>', a="432", slide="100 less than 532 = ___")),
+        dict(low=dict(q=f'<p class="big">69 − 24 = {SBOX}</p>', a="45", slide="69 − 24 = ___"),
+             high=dict(q=f'<p class="big">80 − 26 = {SBOX}</p>', a="54", slide="80 − 26 = ___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} vertices.', a="6", slide="A hexagon has ___ vertices."),
+             high=dict(q=f'A cuboid has {SBOX} vertices.', a="8", slide="A cuboid has ___ vertices.")),
+        dict(low=dict(q=f'A pen is 14 {SBOX} long. cm or m?', a="cm", slide="A pen is 14 ___ long. cm or m?"),
+             high=dict(q=f'A tree is 6 {SBOX} tall. cm or m?', a="m", slide="A tree is 6 ___ tall. cm or m?")),
     ],
     prereq=[
         dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the answer is the total, not the number of groups. × 4 = double, double (7 → 14 → 28).</div>
 <h4>Key model</h4><p>Equal groups of 4, an array, a number line with jumps of 4, a bar model of 4s.</p>
 <h4>Avoid</h4><p>Drilling the whole 4 times-table for recall (that is a later step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, shapes, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Double 6.</li><li>Count groups of 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 4s is not reliable, run the TA pre-teach first (count in 4s; 5 rows of 4; 3 rows of 4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>double</b> = 2 times as many</li></ul>
@@ -120,7 +120,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___ × 4 = ___.” “Double ___ is ___. Double again is ___.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 40 number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 2s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, base ten, a box and a ruler on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 4s.", say="“4, 8, 12… keep going.”",
         ell="Point to each number as students say it together. Frame: “After 12 comes ___.”",

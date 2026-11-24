@@ -3,6 +3,7 @@ Sources: WRM Y1 Summer Block 4 (Place value within 100) Step 2 teaching slides, 
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: bundles of 10 straws,
 full ten frames, base 10 tens, trays and bags of 10, and a Base 10 | Number | How many tens? table."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, yes_no, _gd
 from defs._k_w09 import tfn, trk, trays, rods, bundles, tens_tab, rod_ones, fr, frs, TF, RED
 from defs._g1_w10 import packs10
@@ -33,16 +34,16 @@ L = dict(
     ican="I can count in tens to 100 and say how many tens.",
     ccss="K.CC.A.1, 1.NBT.B.2",
     wrm="WRM Year 1 · Summer Block 4 · Step 2",
-    warm_domains=["Count", "Bonds", "Compare", "Shape"],
+    warm_domains=["More/less", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">57, 58, 59, {SBOX}</p>', a="60", slide="57, 58, 59, ___"),
-             high=dict(q=f'What comes <b>after</b> 79?<p class="big">{SBOX}</p>', a="80", slide="What comes after 79?")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">{SBOX} + 2 = 10</p>', a="8", slide="___ + 2 = 10")),
         dict(low=dict(q=f'<b>1 more</b> than 45 is<p class="big">{SBOX}</p>', a="46", slide="1 more than 45 is ___"),
              high=dict(q=f'<b>1 less</b> than 60 is<p class="big">{SBOX}</p>', a="59", slide="1 less than 60 is ___")),
+        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([14, 41])}', a="14", slide="Which is smaller: 14 or 41?"),
+             high=dict(q=f'Circle the <b>biggest</b> number.{choices([24, 42, 22])}', a="42", slide="Which is biggest: 24, 42 or 22?")),
         dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
-             high=dict(q=f'A circle has {SBOX} corners.', a="0", slide="A circle has ___ corners.")),
+             high=dict(q=f'Circle the <b>2</b> circles.<div class="vis">{wshapes("circle", "square", "circle_s")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 circles.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(5, 3)}</div>', a="the 2nd tower", slide="Circle the shorter tower."),
+             high=dict(q=f'Circle the <b>2</b> towers that are the same height.<div class="vis">{wtowers(3, 5, 3)}</div>', a="the 1st and 3rd towers", slide="Circle the 2 towers that are the same height.")),
     ],
     prereq=[
         dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, 40, None], cell=46, h=46, fs=22)}</div>', a="50", slide="10, 20, 30, 40, ___"),
@@ -103,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1 ten = 10 ones. Count bundles “10, 20, 30”, not “1, 2, 3”. 6 tens and 3 more is 63, not 9.</div>
 <h4>Key model</h4><p>Bundles of 10 straws, full ten frames and base 10 tens.</p>
 <h4>Avoid</h4><p>Tens and ones columns: that is the next step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, bonds, 1 more and 1 less, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s to 50.</li><li>A full ten frame is 10.</li><li>1 ten is equal to 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if students do not see 1 ten = 10 ones, stay here. Run the TA pre-teach: 1 ten rod next to 10 cubes, then build to 5 tens = 50.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = a group of 10 ones</li><li><b>equal to</b> = the same amount</li><li><b>multiple of 10</b> = only whole tens, no ones left</li></ul>
@@ -120,7 +121,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count in 10s to 50.", say="“10, 20, 30, 40 ...”", ell="Choral chant; stretch “fif-TY”.", tier2="Put a ten frame on each box.",
         watch="Writing 41. Response: “1 more ten, not 1 more.”"),

@@ -24,16 +24,16 @@ L = dict(
     ican="I can divide by a decimal by asking “how many groups?” and by making the divisor a whole number.",
     ccss="5.NBT.B.7",
     wrm="Custom CCSS lesson · #14",
-    warm_domains=["Divide", "× 10", "Decimals", "÷ decimals"],
+    warm_domains=["Fractions", "Measurement", "Time", "Geometry"],
     warm=[
-        dict(low=dict(q=f'<p class="big">36 ÷ 4 = {BOX}</p>', a="9", slide="36 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">56 ÷ 7 = {BOX}</p>', a="8", slide="56 ÷ 7 = ___")),
-        dict(low=dict(q=f'<p class="big">0.4 × 10 = {BOX}</p>', a="4", slide="0.4 × 10 = ___"),
-             high=dict(q=f'<p class="big">3.6 × 10 = {BOX}</p>', a="36", slide="3.6 × 10 = ___")),
-        dict(low=dict(q=f'<p class="frame">1 whole = {SBOX} tenths</p>', a="10", slide="1 whole = ___ tenths"),
-             high=dict(q=f'<p class="frame">1.2 = {SBOX} tenths</p>', a="12", slide="1.2 = ___ tenths")),
-        dict(low=dict(q=f'<p class="big">0.8 ÷ 2 = {BOX}</p>', a="0.4", slide="0.8 ÷ 2 = ___"),
-             high=dict(q=f'<p class="big">4.2 ÷ 6 = {BOX}</p>', a="0.7", slide="4.2 ÷ 6 = ___")),
+        dict(low=dict(q=f'<p class="big">⅖ + ⅕ = {BOX}</p>', a="⅗", slide="⅖ + ⅕ = ___"),
+             high=dict(q=f'<p class="big">2 − ⅗ = {BOX}</p>', a="1⅖", slide="2 − ⅗ = ___")),
+        dict(low=dict(q=f'<p class="big">5 feet = {BOX} inches</p>', a="60", slide="5 feet = ___ inches"),
+             high=dict(q=f'<p class="big">2 yards 1 foot = {BOX} feet</p>', a="7", slide="2 yards 1 foot = ___ feet")),
+        dict(low=dict(q=f'Break starts at 10:15. It lasts 20 minutes.<p class="big">It ends at {BOX}</p>', a="10:35", slide="Break starts at 10:15. It lasts 20 minutes. It ends at ___"),
+             high=dict(q=f'A bus leaves at 8:40. The trip takes 1 hour 35 minutes.<p class="big">It arrives at {BOX}</p>', a="10:15", slide="A bus leaves at 8:40. The trip takes 1 hour 35 minutes. It arrives at ___")),
+        dict(low=dict(q=f'How many right angles make a full turn?<p class="big">{BOX}</p>', a="4", slide="How many right angles make a full turn?"),
+             high=dict(q=f'<p class="big">A ¾ turn = {BOX}°</p>', a="270°", slide="A ¾ turn = ___°")),
     ],
     prereq=[
         dict(q=f'<p class="frame">How many 2s in 10? {SBOX}</p>', a="5", slide="How many 2s are in 10?"),
@@ -111,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> dividing by a number less than 1 gives a BIGGER answer (3 ÷ 0.5 = 6). Multiply BOTH numbers by 10, never just one.</div>
 <h4>Key model</h4><p>Tenths strip in groups → hundredths grid in colour groups → place value chart: both numbers × 10.</p>
 <h4>Avoid</h4><p>“Move the point” as a trick before students see why. Moving only the divisor's point.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: divide, × 10, tenths, decimal ÷ whole number.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, time, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>5 twos in 10.</li><li>0.6 × 10 = 6.</li><li>2.4 = 24 tenths.</li></ul>
 <div class="dnm"><b>Gate:</b> students must see division as “how many groups” and multiply a decimal by 10. If not, practise with counters: “How many 2s in 10?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisor</b> = the number you divide by</li><li><b>quotient</b> = the answer</li><li><b>how many groups</b> = how many of the divisor fit</li></ul>
@@ -129,7 +129,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“There are ___ groups of ___ in ___.” “I multiply both by 10: ___ ÷ ___.”</p><h4>Support</h4><p>Tenths strips, hundredths grids, a place value chart, play coins.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Division as “how many groups”.", say="“How many 2s fit in 10?”",
         ell="Frame: “There are 5 twos in 10.”", tier2="10 counters: make groups of 2.",

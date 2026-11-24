@@ -21,16 +21,16 @@ L = dict(
     ican="I can subtract a 1-digit number by jumping back to the ten first.",
     ccss="1.OA.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 12",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Data", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(4, 2)}</div> {SBOX}', a="42", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 less than 67 is {SBOX}</p>', a="57", slide="10 less than 67 is ___")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___")),
+        dict(low=dict(q=f'What day comes after <b>Friday</b>?{choices(["Saturday", "Thursday"])}', a="Saturday", slide="What day comes after Friday? Saturday or Thursday?"),
+             high=dict(q=f'Lunch is at 11 o’clock. Play is 1 hour later. What time is play?<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="Lunch is at 11 o’clock. Play is 1 hour later. What time is play? ___ o’clock")),
+        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✓ ✗ ✓ ✗ ✓ ✓ ✓</p>', a="6", slide="Class vote. How many ✓? ✓ ✓ ✗ ✓ ✗ ✓ ✓ ✓"),
+             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓</p>', a="✗ (5 ✗, 4 ✓)", slide="Which has more votes, ✓ or ✗? ✓ ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(9)}</div> {SBOX} cubes', a="9 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>circle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
-             high=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides.")),
+             high=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides.")),
     ],
     prereq=[
         dict(q=f'<p class="big">40 − 6 = {SBOX}</p>', a="34", slide="40 − 6 = ___"),
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 36 − 8: split 8 into 6 and 2, 36 − 6 = 30, 30 − 2 = 28. Stop on the ten.</div>
 <h4>Key model</h4><p>Part-whole (split the number taken away) and a 2-jump number line; base 10 for the exchange.</p>
 <h4>Avoid</h4><p>Column subtraction and borrowing notation. One big uncontrolled jump.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract from a multiple of 10: 40 − 6 = 34.</li><li>Partition: 8 is 6 and 2.</li><li>Reach the ten: 15 − 5 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> bridging fails if students cannot reach the ten. Secure “how many to get to the ten?” first (32 to 30 is 2). Use the TA pre-teach number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>cross a ten</b> = stop on the ten on the way</li><li><b>exchange</b> = swap a ten for ten ones</li></ul>

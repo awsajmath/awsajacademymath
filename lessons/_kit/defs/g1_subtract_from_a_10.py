@@ -14,12 +14,12 @@ L = dict(
     ican="I can use a bond to 10 to subtract from 10, 20, 30 and more.",
     ccss="1.OA.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 11",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Money", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(3, 5)}</div> {SBOX}', a="35", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">72 = {SBOX} tens and {SBOX} ones</p>', a="7 tens and 2 ones", slide="72 = ___ tens and ___ ones")),
-        dict(low=dict(q=f'<p class="big">6 + 3 = {SBOX}</p>', a="9", slide="6 + 3 = ___"),
-             high=dict(q=f'<p class="big">8 + 5 = {SBOX}</p>', a="13", slide="8 + 5 = ___")),
+        dict(low=dict(q=f'What day comes before <b>Thursday</b>?{choices(["Wednesday", "Friday"])}', a="Wednesday", slide="What day comes before Thursday? Wednesday or Friday?"),
+             high=dict(q=f'1 hour after 4 o’clock is<p class="big">{SBOX} o’clock</p>', a="5 o’clock", slide="1 hour after 4 o’clock is ___ o’clock")),
+        dict(low=dict(q=f'Which coin is worth 5 cents?{choices(["a nickel", "a dime"])}', a="a nickel", slide="Which coin is worth 5 cents: a nickel or a dime?"),
+             high=dict(q=f'2 nickels =<p class="big">{SBOX} cents</p>', a="10", slide="2 nickels = ___ cents")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>triangle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
@@ -92,7 +92,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> there is one ten fewer (50 − 6 = 44, not 56). Taking away makes the number smaller.</div>
 <h4>Key model</h4><p>Full ten frames with the part crossed out, then a number line for bigger numbers.</p>
 <h4>Avoid</h4><p>Counting back in ones for big numbers. Base 10 (a rod cannot be broken here). Column subtraction.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10: 4 + 6 = 10.</li><li>Subtract within 10: 10 − 5 = 5.</li><li>Tens in a multiple of 10: 50 = 5 tens.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not instant, stay here. Run the TA pre-teach: ten frame 10 − 3, then two ten frames 20 − 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li><li><b>ten fewer</b> = 1 ten less</li></ul>

@@ -17,16 +17,16 @@ L = dict(
     ican="I can use a number bond I know to add and subtract tens and hundreds.",
     ccss="2.OA.B.2",
     wrm="WRM Year 3 · Autumn Block 2 · Step 1",
-    warm_domains=["Number", "Count", "Shapes", "Money"],
+    warm_domains=["Fractions", "Length", "Shapes", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">5 tens and 2 ones = {SBOX}</p>', a="52", slide="5 tens and 2 ones = ___"),
-             high=dict(q=f'<p class="big">400 + 30 + 6 = {SBOX}</p>', a="436", slide="400 + 30 + 6 = ___")),
-        dict(low=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___"),
-             high=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___")),
-        dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
-             high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),
-        dict(low=dict(q=f'<p class="big">3 dimes = {SBOX}¢</p>', a="30¢", slide="3 dimes = ___¢"),
-             high=dict(q=f'<p class="big">2 quarters = {SBOX}¢</p>', a="50¢", slide="2 quarters = ___¢")),
+        dict(low=dict(q=f'1 whole = {SBOX} halves', a="2", slide="1 whole = ___ halves"),
+             high=dict(q=f'1 whole = {SBOX} thirds', a="3", slide="1 whole = ___ thirds")),
+        dict(low=dict(q=f'A pencil is 15 {SBOX} long. cm or m?', a="cm", slide="A pencil is 15 ___ long. cm or m?"),
+             high=dict(q=f'A door is 2 {SBOX} tall. cm or m?', a="m", slide="A door is 2 ___ tall. cm or m?")),
+        dict(low=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} edges.', a="12", slide="A cube has ___ edges.")),
+        dict(low=dict(q=f'A dime, a nickel and 2 pennies = {SBOX}¢', a="17¢", slide="A dime, a nickel and 2 pennies = ___¢"),
+             high=dict(q=f'2 quarters and a nickel = {SBOX}¢', a="55¢", slide="2 quarters and a nickel = ___¢")),
     ],
     prereq=[
         dict(q=f'<p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> scale EVERY number. 30 + 5 = 80 is wrong: 30 + 50 = 80.</div>
 <h4>Key model</h4><p>Place value counters (same shape, bigger unit), part-whole and bar models.</p>
 <h4>Avoid</h4><p>Column methods and exchanging. This is mental, related facts only.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, count, shapes, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10.</li><li>Missing part in a part-whole model.</li><li>4 tens = 40.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not recalled, stay here. Run the TA pre-teach (ten frame, all bonds to 10) before scaling.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number bond</b> = 2 parts that make a whole</li><li><b>tens</b> = groups of 10</li><li><b>hundreds</b> = groups of 100</li></ul>
@@ -119,7 +119,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10, shapes and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a ruler, a cube and real coins on the table.")
 L["learn_guide"] = _gd(point="Same digits, bigger unit: ones, tens, hundreds.",
                        ell="Pre-teach 3 words: number bond, tens, hundreds. Say the unit every time: “6 tens + 2 tens = 8 tens.”",
                        student="“I know ___ + ___ = ___, so ___ + ___ = ___.” Choral, partner, alone.",

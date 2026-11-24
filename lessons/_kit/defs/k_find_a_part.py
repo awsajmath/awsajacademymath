@@ -4,6 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: part-whol
 upside down), counters in a part-whole model, things hidden under a cup and a thought cloud, big and uncluttered for
 SPED/ELL Kindergarten students. No subtraction sign in this step."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, choices, _gd
 from defs._k_addition import group, rect_big, circle_big
 from defs._k_w13 import who_has, many, pw, pwc, pw_side, pw_up, cup, think, crow, miss, TF, RED, GRN
@@ -23,16 +24,16 @@ L = dict(
     ican="I can find the other part when I know the whole and one part.",
     ccss="K.OA.A.3",
     wrm="WRM Year 1 · Autumn Block 2 · Step 11",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{group("frog", 5, s=34)}</div>', a="5", slide="How many frogs?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(8, per_row=4, r=12, gap=32)}</div>', a="8", slide="How many dots?")),
-        dict(low=dict(q=f'What comes next?<p class="big">4, 5, 6, {SBOX}</p>', a="7", slide="4, 5, 6, ___"),
-             high=dict(q=f'Fill the gap.<p class="big">7, {SBOX}, 9, 10</p>', a="8", slide="7, ___, 9, 10")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([8, 2])}', a="2", slide="Which is smaller: 8 or 2?"),
-             high=dict(q=f'<b>1 less</b> than 7 is<p class="big">{SBOX}</p>', a="6", slide="1 less than 7 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{rect_big()}</div>', a="4", slide="How many sides does a rectangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{circle_big()}</div>', a="0", slide="How many corners does a circle have?")),
+        dict(low=dict(q=f'What comes next?<p class="big">7, 8, 9, {SBOX}</p>', a="10", slide="7, 8, 9, ___"),
+             high=dict(q=f'Fill the gap.<p class="big">13, {SBOX}, 15, 16</p>', a="14", slide="13, ___, 15, 16")),
+        dict(low=dict(q=f'Circle the number <b>two</b>.{choices([2, 5, 7])}', a="2", slide="Which number is two: 2, 5 or 7?"),
+             high=dict(q=f'Circle the number <b>eighteen</b>.{choices([8, 18, 80])}', a="18", slide="Which number is eighteen: 8, 18 or 80?")),
+        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
+             high=dict(q=f'Circle the shape that is <b>not</b> a circle.<div class="vis">{wshapes("circle", "circle_s", "tri_down")}</div>', a="the upside-down triangle (3rd shape)", slide="Circle the shape that is not a circle.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(200, 140)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(110, 190, 110)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
         dict(q=f'Complete the bond.<div class="vis">{crow(4, 0, 2, r=14, gap=34)}</div><p class="big">4 + {SBOX} = 6</p>', a="2", slide="What goes with 4 to make 6?"),
@@ -110,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the box in 3 + ___ = 5 is the missing part, not the total. Never add the two numbers you can see (3 + 5 = 8 is bigger than the whole). Use bonds, not counting.</div>
 <h4>Key model</h4><p>Part-whole model with counters: the whole on top, one part shown, the other part hidden (a closed hand or a cup).</p>
 <h4>Avoid</h4><p>The − sign and the 5 − 3 = ___ form. That is the next step. Do not say “take away” or “minus” yet.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: what goes with 4 to make 6?</li><li>Part-whole model: which circle is the whole?</li><li>Find the whole from 2 parts: 5 and 4 make 9.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not fluent, finding a part becomes counting. Secure bonds to 5 and 10 with counters first, and run the TA pre-teach (3 red + 1 yellow counters on a part-whole mat) before 3 + ___ = 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>the other part</b> = the missing part</li></ul>
@@ -128,7 +129,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If the whole is ___ and ___ is a part, then the other part is ___.” “The bond to ___ for ___ is ___.”</p><h4>Support</h4><p>Part-whole mats, counters, a cup and ten frames on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds within 10: what goes with 4 to make 6?", say="“4 plus what is equal to 6?”",
         ell="Students say “4 and 2 make 6.”", tier2="Count the empty circles. Give 6 real counters to cover the circles.",

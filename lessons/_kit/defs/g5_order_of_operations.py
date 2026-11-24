@@ -27,14 +27,14 @@ L = dict(
     ican="I can use the order of operations: brackets first, then × and ÷, then + and −.",
     ccss="5.OA.A.1",
     wrm="WRM Year 6 · Autumn Block 2 · Step 15",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Measurement", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is 10 more?<p class="big">4,995 → {BOX}</p>', a="5,005", slide="What is 10 more than 4,995?"),
              high=dict(q=f'Round to the nearest whole number.<p class="big">7.48 → {BOX}</p>', a="7", slide="Round 7.48 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">528 + 300 = {BOX}</p>', a="828", slide="528 + 300 = ___"),
+        dict(low=dict(q=f'<p class="big">5,280 + 1,340 = {BOX}</p>', a="6,620", slide="5,280 + 1,340 = ___"),
              high=dict(q=f'<p class="big">3,000 − 1,275 = {BOX}</p>', a="1,725", slide="3,000 − 1,275 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 9 = {BOX}</p>', a="54", slide="6 × 9 = ___"),
-             high=dict(q=f'<p class="big">84 ÷ 4 = {BOX}</p>', a="21", slide="84 ÷ 4 = ___")),
+        dict(low=dict(q=f'<p class="big">6 m = {BOX} cm</p>', a="600", slide="6 m = ___ cm"),
+             high=dict(q=f'<p class="big">2 km 80 m = {BOX} m</p>', a="2,080", slide="2 km 80 m = ___ m")),
         dict(low=dict(q=f'<p class="big">⅕ of 20 = {BOX}</p>', a="4", slide="⅕ of 20 = ___"),
              high=dict(q=f'<p class="big">⅔ of 18 = {BOX}</p>', a="12", slide="⅔ of 18 = ___")),
     ],
@@ -108,7 +108,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> operations have a priority order, and brackets change what you do first. × and ÷ share a level; + and − share a level: on one level, work left to right.</div>
 <h4>Key model</h4><p>WRM's priority pyramid (brackets, powers, × ÷, + −) with counter arrays. Orange step badges under the signs show the order: 1 first.</p>
 <h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practised (not in CCSS 5.OA.A.1).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the TA pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = a way to work something out (+ − × ÷)</li><li><b>priority</b> = do it first</li><li><b>brackets</b> = do this part first</li></ul>

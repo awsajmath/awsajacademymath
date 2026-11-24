@@ -28,16 +28,16 @@ L = dict(
     ican="I can spot features of a pattern that the rule does not say.",
     ccss="4.OA.C.5",
     wrm="Custom CCSS lesson · #20",
-    warm_domains=["Times", "Add and subtract", "Odd and even", "Money"],
+    warm_domains=["Fractions", "Money", "Shapes", "Measure"],
     warm=[
-        dict(low=dict(q=f'<p class="big">9 × 4 = {SBOX}</p>', a="36", slide="9 × 4 = ___"),
-             high=dict(q=f'<p class="big">12 × 6 = {SBOX}</p>', a="72", slide="12 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">38 + 45 = {SBOX}</p>', a="83", slide="38 + 45 = ___"),
-             high=dict(q=f'<p class="big">703 − 258 = {SBOX}</p>', a="445", slide="703 − 258 = ___")),
-        dict(low=dict(q=f'Is 47 odd or even?{choices(["Odd", "Even"])}', a="Odd (ends in 7)", slide="Is 47 odd or even?"),
-             high=dict(q=f'odd + odd = ?{choices(["Odd", "Even"])}', a="Even (for example 3 + 5 = 8)", slide="Odd + odd = odd or even?")),
-        dict(low=dict(q=f'<p class="big">$3.40 + $2.35 = {SBOX}</p>', a="$5.75", slide="$3.40 + $2.35 = ___"),
-             high=dict(q=f'<p class="big">$5.00 − $1.85 = {SBOX}</p>', a="$3.15", slide="$5.00 − $1.85 = ___")),
+        dict(low=dict(q=f'8 equal slices. 3 are eaten. What fraction is eaten?<p class="big">{SBOX}</p>', a="3/8", slide="8 equal slices. 3 are eaten. What fraction is eaten? ___"),
+             high=dict(q=f'10 equal slices. 4 are eaten. What fraction is left?<p class="big">{SBOX}</p>', a="6/10", slide="10 equal slices. 4 are eaten. What fraction is left? ___")),
+        dict(low=dict(q=f'2 quarters + 3 dimes =<p class="big">{SBOX}¢</p>', a="80¢", slide="2 quarters + 3 dimes = ___¢"),
+             high=dict(q=f'Pay $1 for a 65¢ pen. How much change?<p class="big">{SBOX}¢</p>', a="35¢", slide="Pay $1 for a 65¢ pen. How much change? ___¢")),
+        dict(low=dict(q=f'Sides in all: 1 triangle and 1 square.<p class="big">{SBOX}</p>', a="7", slide="Sides in all: 1 triangle and 1 square. ___"),
+             high=dict(q=f'Vertices in all: 2 pentagons and 1 hexagon.<p class="big">{SBOX}</p>', a="16 (5 + 5 + 6)", slide="Vertices in all: 2 pentagons and 1 hexagon. ___")),
+        dict(low=dict(q=f'A rectangle is 7 cm by 5 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="24 cm", slide="A rectangle is 7 cm by 5 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A triangle has sides of 13 cm, 9 cm and 9 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="31 cm", slide="A triangle has sides of 13 cm, 9 cm and 9 cm. Perimeter = ___ cm")),
     ],
     prereq=[
         dict(q=f'Is 36 odd or even?{choices(["Odd", "Even"])}', a="Even (ends in 6)", slide="Is 36 odd or even?"),
@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A pattern track with the units digit in orange, and a row underneath to write O / E or the units digit.</p>
 <h4>Avoid</h4><p>Explaining with algebra. Long patterns before the routine is secure.</p>
 <h4>SPED access (M.EE.4.OA.5)</h4><p>Use repeating patterns to predict: say the ABAB pattern (odd, even, odd, even) and what comes next.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, odd and even, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, money, shapes, measure.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Odd or even from the units digit.</li><li>Name the units digit.</li><li>Extend “add 3”.</li></ul>
 <div class="dnm"><b>Gate:</b> if odd and even are not secure, stay here. Sort 0 to 9 into odd and even with counters in pairs.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>feature</b> = something you notice that the rule does not say</li><li><b>units digit</b> = the ones digit</li><li><b>alternate</b> = take turns</li></ul>
@@ -124,7 +124,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I notice the numbers ___. The rule does not say this.”</p><h4>Support</h4><p>Hundred square and counters to pair up.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow counters to pair for odd and even.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have play coins for the money row.")
 L["learn_guide"] = _gd(point="Extend, then look at the units digit for what repeats.",
                        ell="Pre-teach 3 words: feature, units digit, alternate. Clap “odd, even” to show taking turns.",
                        student="“I notice the numbers ___. The rule does not say this.” Rehearse: choral, partner, alone.",

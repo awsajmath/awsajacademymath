@@ -17,16 +17,16 @@ L = dict(
     ican="I can read and write Roman numerals to 100.",
     ccss="Enrichment (UK curriculum, no CCSS)",
     wrm="WRM Year 4 · Autumn Block 1 · Step 13",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Money", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">72 = 70 + {SBOX}</p>', a="2", slide="72 = 70 + ___"),
-             high=dict(q=f'<p class="big">100 − 10 = {SBOX}</p>', a="90", slide="100 − 10 = ___")),
-        dict(low=dict(q=f'<p class="big">50 + 10 + 10 = {SBOX}</p>', a="70", slide="50 + 10 + 10 = ___"),
-             high=dict(q=f'<p class="big">50 + 10 + 10 + 5 + 1 = {SBOX}</p>', a="76", slide="50 + 10 + 10 + 5 + 1 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
-             high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} min</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'<p class="big">½ hour = {SBOX} min</p>', a="30", slide="Half an hour = ___ minutes")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["2/9", "6/9"])}', a="6/9", slide="Which is bigger: 2/9 or 6/9?"),
+             high=dict(q=f'<p class="big">3/10 + 4/10 + 2/10 = {SBOX}</p>', a="9/10", slide="3/10 + 4/10 + 2/10 = ___")),
+        dict(low=dict(q=f'3 quarters.<p class="big">{SBOX} ¢</p>', a="75¢", slide="3 quarters = ___ cents"),
+             high=dict(q=f'1 quarter, 3 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="65¢", slide="1 quarter, 3 dimes and 2 nickels = ___ cents")),
+        dict(low=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___"),
+             high=dict(q=f'<p class="big">48 ÷ 6 = {SBOX}</p>', a="8", slide="48 ÷ 6 = ___")),
+        dict(low=dict(q=f'How many sides does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many sides does a hexagon have?"),
+             high=dict(q=f'How many corners in all: 2 squares and 1 pentagon?<p class="big">{SBOX}</p>', a="13", slide="How many corners in all: 2 squares and 1 pentagon?")),
     ],
     prereq=[
         dict(q=f'What number is {ROM("IV")}?{choices([4, 6])}', a="4", slide="What number is IV?  4 or 6?"),
@@ -92,7 +92,7 @@ L["guide"] = {
 <h4>Key model</h4><p>The I V X L C reference card, and a hundred square: the tens change, the ones part repeats.</p>
 <h4>Avoid</h4><p>Numbers over 100, D and M. Reading IX as “one, ten”.</p>
 <h4>CCSS note</h4><p>Not in CCSS K-5. Teach as enrichment, or use the day for extra place value practice.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, money, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Roman numerals to XII on a clock.</li><li>4 is IV, not IIII (one before five).</li><li>Partition into tens and ones: 72 = 70 + 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if IV and IX (subtract) are not secure, stop and rebuild them before L and C. XL and XC are the same idea one place up.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symbol</b> = the letter</li><li><b>value</b> = what it is worth</li><li><b>represents</b> = stands for</li></ul>
@@ -110,7 +110,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The letter ___ represents ___.”</p><h4>Support</h4><p>The I V X L C card on every table and a hundred square.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use tens and ones for 50 + 10 + 10.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and shape cards.")
 for p, g in zip(L["prereq"], [
     _gd(point="4 is IV: one before five, so 5 − 1.", say="“Why is 4 written IV?”", ell="Teach “before” and “after” with two cards and a gesture.", tier2="Show a Roman numeral clock: find IV.",
         watch="Choosing 6. Response: “The I is before the V. One before five is 4.”",

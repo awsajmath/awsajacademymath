@@ -18,16 +18,16 @@ L = dict(
     ican="I can find halfway and estimate where numbers go on a number line to 1,000.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 11",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Money", "Shapes", "Multiply", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___"),
-             high=dict(q=f'6 hundreds, 4 tens, 2 ones.<p class="big">{SBOX}</p>', a="642", slide="6 hundreds, 4 tens, 2 ones = ___")),
-        dict(low=dict(q=f'<p class="big">50 + 50 = {SBOX}</p>', a="100", slide="50 + 50 = ___"),
-             high=dict(q=f'<p class="big">350 + 100 = {SBOX}</p>', a="450", slide="350 + 100 = ___")),
+        dict(low=dict(q=f'<p class="big">4 nickels = {SBOX}¢</p>', a="20¢", slide="4 nickels = ___¢"),
+             high=dict(q=f'<p class="big">$1 = {SBOX} quarters</p>', a="4", slide="$1 = ___ quarters")),
+        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+             high=dict(q=f'A cylinder has {SBOX} flat faces.', a="2", slide="A cylinder has ___ flat faces.")),
         dict(low=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___"),
              high=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___")),
         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+             high=dict(q=f'A chair is about…{choices(["5 g", "5 kg"])}', a="5 kg", slide="A chair is about 5 g or 5 kg?")),
     ],
     prereq=[
         dict(q=f'<p class="big">Half of 10 = {SBOX}</p>', a="5", slide="Half of 10 = ___"),
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> numbers between marks are estimated. Find the midpoint first, then decide which end is nearer.</div>
 <h4>Key model</h4><p>A number line split at halfway (red mark), then into quarters for a closer estimate.</p>
 <h4>Avoid</h4><p>Treating an estimate as one exact answer: partners may differ and both be sensible. Do not put every between-number at halfway.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, multiply, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Half of 10 = 5.</li><li>100 ÷ 2 = 50.</li><li>1,000 ÷ 2 = 500.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find the midpoint of a range, estimating is not accessible. Secure “halfway between 0 and 1,000 is 500” before the Learn slide. Run the TA pre-teach (read exact values on a 0 to 1,000 line first).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>estimate</b> = a close, sensible guess</li><li><b>halfway</b> (midpoint) = the middle</li><li><b>closer to</b> = nearer to</li></ul>
@@ -120,7 +120,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway between ___ and ___ is ___.” “___ is more / less than halfway, so it is closer to ___.”</p><h4>Support</h4><p>Keep a big 0 to 1,000 line with 500 in red, and 100 flats, on display.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use 100 flats to count in 100s.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, a can (cylinder) and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halve a small number.", say="“Half of 10? Share 10 into 2 equal groups.”", ell="Frame: “Half of 10 is ___.”", tier2="Split 10 cubes into two equal towers.",
         watch="Answering 2 or 20. Response: “Half means 2 equal parts. How many in each?”"),

@@ -20,14 +20,14 @@ L = dict(
     ican="I can write words as an expression with ( ), and say what an expression means without working it out.",
     ccss="5.OA.A.2",
     wrm="Custom CCSS lesson · #26",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Time", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 4?<p class="big">54,321 → {BOX}</p>', a="4,000", slide="What is the value of the 4 in 54,321?"),
              high=dict(q=f'Round to the nearest 1,000.<p class="big">63,749 → {BOX}</p>', a="64,000", slide="Round 63,749 to the nearest 1,000.")),
-        dict(low=dict(q=f'<p class="big">725 + 175 = {BOX}</p>', a="900", slide="725 + 175 = ___"),
+        dict(low=dict(q=f'<p class="big">4,725 + 1,150 = {BOX}</p>', a="5,875", slide="4,725 + 1,150 = ___"),
              high=dict(q=f'<p class="big">12,000 − 4,560 = {BOX}</p>', a="7,440", slide="12,000 − 4,560 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
-             high=dict(q=f'<p class="big">125 × 8 = {BOX}</p>', a="1,000", slide="125 × 8 = ___")),
+        dict(low=dict(q=f'<p class="frame">2 hours 15 minutes = {SBOX} minutes</p>', a="135", slide="2 hours 15 minutes = ___ minutes"),
+             high=dict(q=f'<p class="frame">400 seconds = {SBOX} minutes {SBOX} seconds</p>', a="6 minutes 40 seconds", slide="400 seconds = ___ minutes ___ seconds")),
         dict(low=dict(q=f'<p class="big">¼ of 28 = {BOX}</p>', a="7", slide="¼ of 28 = ___"),
              high=dict(q=f'<p class="big">⅜ of 40 = {BOX}</p>', a="15", slide="⅜ of 40 = ___")),
     ],
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the first step goes in parentheses; “then …” goes outside. A number × ( ) tells how many times as large: no calculating needed.</div>
 <h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a grey card (outside). Bar models: one bar, and the same bar 3 times.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.2: write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, time, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (8 + 7) × 2 = 30.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if the operation words (sum, difference, product, double, share) are not secure, pre-teach a word-to-sign card before the lesson: add / sum / plus → +; subtract / difference / from → −; multiply / times / product / double → ×; divide / share / half → ÷.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>expression</b> = numbers and signs, no =</li><li><b>sum / product</b> = add / multiply</li><li><b>times as large</b> = that many of them</li></ul>

@@ -35,16 +35,16 @@ L = dict(
     ican="I can change a mixed number into an improper fraction.",
     ccss="4.NF.B.3",
     wrm="WRM Year 5 · Autumn Block 4 · Step 5",
-    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm_domains=["Place value", "Time", "Measure", "Add"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {pies(8, 3, r=30)}<p class="frame">{SBOX} / {SBOX}</p>', a="3/8", slide="What fraction is shaded?"),
-             high=dict(q=f'Write as a mixed number. {eqm([(11, 4), "=", M(None, None, 4)], fs=28)}', a="2 3/4", slide="11/4 = ___ ___/4")),
-        dict(low=dict(q=f'<p class="big">3 × 8 = {SBOX}</p>', a="24", slide="3 × 8 = ___"),
-             high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">42 ÷ 6 = {SBOX}</p>', a="7", slide="42 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">45 ÷ 4 = {SBOX} r {SBOX}</p>', a="11 r 1", slide="45 ÷ 4 = ___ r ___")),
-        dict(low=dict(q=f'<p class="big">57 + 28 = {SBOX}</p>', a="85", slide="57 + 28 = ___"),
-             high=dict(q=f'<p class="big">236 + 185 = {SBOX}</p>', a="421", slide="236 + 185 = ___")),
+        dict(low=dict(q=f'Round 3,749 to the nearest ten.<p class="big">{SBOX}</p>', a="3,750", slide="Round 3,749 to the nearest ten. ___"),
+             high=dict(q=f'Round 45,962 to the nearest hundred.<p class="big">{SBOX}</p>', a="46,000", slide="Round 45,962 to the nearest hundred. ___")),
+        dict(low=dict(q=f'Swim class is from 4:25 to 4:58. How many minutes?<p class="big">{SBOX} minutes</p>', a="33", slide="Swim class is from 4:25 to 4:58. How many minutes? ___ minutes"),
+             high=dict(q=f'Swim class is from 4:48 to 5:25. How many minutes?<p class="big">{SBOX} minutes</p>', a="37", slide="Swim class is from 4:48 to 5:25. How many minutes? ___ minutes")),
+        dict(low=dict(q=f'A pencil is 17 cm. A crayon is 9 cm. How much longer is the pencil?<p class="big">{SBOX} cm</p>', a="8 cm", slide="A pencil is 17 cm. A crayon is 9 cm. How much longer is the pencil? ___ cm"),
+             high=dict(q=f'A ribbon is 1 m long. Cut off 35 cm. How much is left?<p class="big">{SBOX} cm</p>', a="65 cm", slide="A ribbon is 1 m long. Cut off 35 cm. How much is left? ___ cm")),
+        dict(low=dict(q=f'<p class="big">645 + 289 = {SBOX}</p>', a="934", slide="645 + 289 = ___"),
+             high=dict(q=f'<p class="big">3,764 + 4,587 = {SBOX}</p>', a="8,351", slide="3,764 + 4,587 = ___")),
     ],
     prereq=[
         dict(q=f'How many sixths make one whole?{pies(6, 6, r=36)}<p class="frame">{SBOX} sixths</p>', a="6",
@@ -127,7 +127,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> exchange each whole for its parts, then ADD the extra parts. The denominator does not change.</div>
 <h4>Key model</h4><p>Circles or bars, each whole exchanged for its parts, then 5 1/6 = 5 × 6/6 + 1/6 = 31/6.</p>
 <h4>Avoid</h4><p>Do not teach “× then +” before the exchanged-wholes picture is understood. Whitney's error: 4 1/7 is not 28/7.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, time, measure, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>One whole = denominator parts: 6 sixths make 1 whole.</li><li>Multiply whole × denominator: 5 × 6 = 30.</li><li>Improper fraction or mixed number: 9/4 is the improper fraction.</li></ul>
 <div class="dnm"><b>Gate:</b> if “one whole = denominator parts” is not secure, stay here. Run the TA pre-teach: build 3 3/4 from cubes and count that each whole is 4 quarters. If 5 × 6 fails, skip count the denominator that many times.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>improper fraction</b> = numerator bigger than (or equal to) the denominator</li><li><b>exchange</b> = swap one whole for its equal parts</li></ul>
@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“Each whole is worth ___. All the wholes are worth ___. Adding the fraction, there are ___ altogether.”</p><h4>Support</h4><p>Fraction strips, cubes and a times table square on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+                      tier2="Read the ★ questions aloud. Have a clock and a ruler ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="One whole = denominator parts: 6 sixths make 1 whole.", say="“How many sixths make one whole?”",
         ell="Point to “sixths” and “whole”. Frame: “6 sixths make 1 whole.” Chorus, then partners.",

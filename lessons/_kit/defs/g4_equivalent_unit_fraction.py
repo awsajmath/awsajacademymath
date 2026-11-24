@@ -15,16 +15,16 @@ L = dict(
     ican="I can find fractions that are equivalent to a unit fraction.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 1",
-    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm_domains=["Place value", "Measure", "Shapes", "Subtract"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(3, 1, w=200, h=40, label="box")}', a="1/3", slide="What fraction is shaded?"),
-             high=dict(q=f'What fraction is shaded? {bar(8, 3, w=220, h=40, label="box")}', a="3/8", slide="What fraction is shaded?")),
-        dict(low=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___"),
-             high=dict(q=f'<p class="big">6 × 8 = {SBOX}</p>', a="48", slide="6 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">12 ÷ 3 = {SBOX}</p>', a="4", slide="12 ÷ 3 = ___"),
-             high=dict(q=f'<p class="big">56 ÷ 7 = {SBOX}</p>', a="8", slide="56 ÷ 7 = ___")),
-        dict(low=dict(q=f'<p class="big">47 + 36 = {SBOX}</p>', a="83", slide="47 + 36 = ___"),
-             high=dict(q=f'<p class="big">365 + 478 = {SBOX}</p>', a="843", slide="365 + 478 = ___")),
+        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">3,409 ◯ 3,490</p>', a="3,409 < 3,490", slide="Write <, > or =: 3,409 ○ 3,490"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">207,815 ◯ 270,158</p>', a="207,815 < 270,158", slide="Write <, > or =: 207,815 ○ 270,158")),
+        dict(low=dict(q=f'A triangle has sides of 9 cm, 6 cm and 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="21 cm", slide="A triangle has sides of 9 cm, 6 cm and 6 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 25 m by 12 m. Perimeter =<p class="big">{SBOX} m</p>', a="74 m", slide="A rectangle is 25 m by 12 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'I have 5 sides. What am I?{lines(1)}', a="a pentagon", slide="I have 5 sides. What am I?"),
+             high=dict(q=f'I have 4 square corners. My sides are not all equal. What am I?{lines(1)}', a="a rectangle", slide="I have 4 square corners. My sides are not all equal. What am I?")),
+        dict(low=dict(q=f'<p class="big">732 − 458 = {SBOX}</p>', a="274", slide="732 − 458 = ___"),
+             high=dict(q=f'<p class="big">9,000 − 6,725 = {SBOX}</p>', a="2,275", slide="9,000 − 6,725 = ___")),
     ],
     prereq=[
         dict(q=f'A unit fraction has 1 on top. Circle the unit fractions.{choices(["1/4", "3/4", "1/7", "2/5"])}', a="1/4 and 1/7",
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> multiply, never add. Tiny's 1/6 = 3/8 adds 2 to both; the real answer is 3/18.</div>
 <h4>Key model</h4><p>A fraction strip or bar split again, then a number line, then the × arrows.</p>
 <h4>Avoid</h4><p>Do not jump to the × rule before the strip shows the split. Do not use a different multiplier top and bottom.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A unit fraction has 1 as its numerator.</li><li>Read a fraction from a bar: 1/6.</li><li>1/2 and 2/4 are the same amount.</li></ul>
 <div class="dnm"><b>Gate:</b> if “equal parts” and “unit fraction” are not secure, stay concrete. Run the TA pre-teach: shade 1/2, fold again, count the parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit fraction</b> = 1 on top</li><li><b>equivalent</b> = the same amount, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li></ul>
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“It is the same amount, just more equal parts. ___ is equivalent to ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart.")
 for p, g in zip(L["prereq"], [
     _gd(point="A unit fraction has 1 as its numerator.", say="“A unit fraction has 1 as its ___.”",
         ell="Point to the top number of each card and say “one” or “not one”. Frame: “1/4 is a unit fraction. It has 1 on top.”",

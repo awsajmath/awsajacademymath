@@ -14,16 +14,16 @@ L = dict(
     ican="I can find the common factors of two numbers: the factors that are in both lists.",
     ccss="4.OA.B.4, 6.NS.B.4",
     wrm="WRM Year 6 · Autumn Block 2 · Step 2",
-    warm_domains=["Times", "Divide", "Factors", "Place value"],
+    warm_domains=["Place value", "Decimals", "Fractions", "Geometry"],
     warm=[
-        dict(low=dict(q=f'<p class="big">{BOX} × 7 = 56</p>', a="8", slide="___ × 7 = 56"),
-             high=dict(q=f'<p class="big">9 × {BOX} = 108</p>', a="12", slide="9 × ___ = 108")),
-        dict(low=dict(q=f'<p class="big">48 ÷ 6 = {BOX}</p>', a="8", slide="48 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 15?{choices(["Yes", "No"])}', a="Yes: 3 × 5 = 15", slide="Is 3 a factor of 15?"),
-             high=dict(q=f'Is 6 a factor of 40?{choices(["Yes", "No"])}', a="No: 40 ÷ 6 = 6 r 4", slide="Is 6 a factor of 40?")),
         dict(low=dict(q=f'<p class="frame">The value of the 7 in 4,725 is {SBOX}</p>', a="700", slide="The value of the 7 in 4,725 is ___"),
              high=dict(q=f'<p class="frame">The value of the 7 in 37,081 is {SBOX}</p>', a="7,000", slide="The value of the 7 in 37,081 is ___")),
+        dict(low=dict(q=f'<p class="big">2.4 + 1.5 = {BOX}</p>', a="3.9", slide="2.4 + 1.5 = ___"),
+             high=dict(q=f'<p class="big">6 − 2.35 = {BOX}</p>', a="3.65", slide="6 − 2.35 = ___")),
+        dict(low=dict(q=f'Circle the bigger fraction.{choices(["⅖", "⅘"])}', a="⅘", slide="Which is bigger: ⅖ or ⅘?"),
+             high=dict(q=f'Circle the bigger fraction.{choices(["⅚", "⅘"])}', a="⅚ (it is ⅙ from 1; ⅘ is ⅕ from 1)", slide="Which is bigger: ⅚ or ⅘?")),
+        dict(low=dict(q=f'Is a 35° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="acute (less than 90°)", slide="Is a 35° angle acute, right or obtuse?"),
+             high=dict(q=f'Angles around a point add to 360°.<p class="big">90° + 90° + 110° + {BOX}° = 360°</p>', a="70°", slide="Angles around a point add to 360°. 90° + 90° + 110° + ___° = 360°")),
     ],
     prereq=[
         dict(q=f'List all the factors of 24.{LIST("", 18)}', a="1, 2, 3, 4, 6, 8, 12, 24", slide="List all the factors of 24."),
@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a full, ordered factor list first. A missed factor means a missed common factor. 1 is always a common factor.</div>
 <h4>Key model</h4><p>Two factor lists, one above the other, common factors ringed → Venn diagram, overlap = common.</p>
 <h4>Avoid</h4><p>Listing multiples instead of factors. Guessing without a full list.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: missing factor, divide, is it a factor, place value.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, decimals, fractions, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.</li><li>7 is a factor of 21.</li><li>Factors of 11: 1, 11.</li></ul>
 <div class="dnm"><b>Gate:</b> students must list all factors in order. If not, re-teach the factor rainbow (Factors lesson) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides exactly</li><li><b>common factor</b> = a factor of both numbers</li><li><b>overlap</b> = the middle of the Venn: in both</li></ul>
@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“The factors of ___ are ___.” “___ is a common factor of ___ and ___ because ___.”</p><h4>Support</h4><p>Times table square, counters, Venn mat.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and fraction strips.")
 for p, g in zip(L["prereq"], [
     _gd(point="List all factors in order.", say="“Start with 1 × 24. What comes next?”",
         ell="Frame: “The factors of 24 are ___.”", tier2="Give the rainbow with 1 and 24 written.",

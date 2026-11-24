@@ -21,16 +21,16 @@ L = dict(
     ican="I can split every part equally to find a family of equivalent fractions.",
     ccss="3.NF.A.3.B, 4.NF.A.1",
     wrm="WRM Year 4 · Spring Block 3 · Step 10",
-    warm_domains=["Fractions", "Add", "Times", "Measure"],
+    warm_domains=["Place value", "Add", "Divide", "Time"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {barsm(5, 2, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="2/5 (2 out of 5)", slide="What fraction is shaded?"),
-             high=dict(q=f'How many sevenths make 1 whole?<p class="big">{SBOX} sevenths</p>', a="7", slide="How many sevenths make 1 whole?")),
-        dict(low=dict(q=f'<p class="big">6 + 6 = {SBOX}</p>', a="12", slide="6 + 6 = ___"),
-             high=dict(q=f'<p class="big">460 + 300 = {SBOX}</p>', a="760", slide="460 + 300 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 2 = {SBOX}</p>', a="8", slide="4 × 2 = ___"),
-             high=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___")),
+        dict(low=dict(q=f'Count in 100s.<p class="big">250, 350, 450, {SBOX}</p>', a="550", slide="Count in 100s: 250, 350, 450, ___"),
+             high=dict(q=f'What number is 3 hundreds, 9 tens and 14 ones?<p class="big">{SBOX}</p>', a="404", slide="What number is 3 hundreds, 9 tens and 14 ones?")),
+        dict(low=dict(q=f'<p class="big">39 + 54 = {SBOX}</p>', a="93", slide="39 + 54 = ___"),
+             high=dict(q=f'<p class="big">467 + 285 = {SBOX}</p>', a="752", slide="467 + 285 = ___")),
+        dict(low=dict(q=f'<p class="big">15 ÷ 3 = {SBOX}</p>', a="5", slide="15 ÷ 3 = ___"),
+             high=dict(q=f'<p class="big">42 ÷ 6 = {SBOX}</p>', a="7", slide="42 ÷ 6 = ___")),
         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
-             high=dict(q=f'Half an hour.<p class="big">{SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
+             high=dict(q=f'Quarter to 3.<p class="big">2:{SBOX}</p>', a="45", slide="Quarter to 3 = 2:___")),
     ],
     prereq=[
         dict(q=f'Same amount shaded?{pic(barsm(2, 1, w=200, h=32), barsm(4, 2, w=200, h=32))}{choices(["Yes", "No"])}', a="Yes: 1/2 = 2/4", slide="1/2 and 2/4: same amount shaded?"),
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> split EVERY part, split it equally, and not only in 2. The shaded amount stays the same; the fraction looks different.</div>
 <h4>Key model</h4><p>A bar split into smaller parts, then the fraction wall read straight down.</p>
 <h4>Avoid</h4><p>A bare × or ÷ rule with no picture. Implying parts can only be split in two. Going beyond 1 before within 1 is secure.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add, divide, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent: 1/2 and 2/4 are the same amount.</li><li>Read a bar: parts and shaded parts.</li><li>Numerator and denominator.</li></ul>
 <div class="dnm"><b>Gate:</b> if equivalent is not secure, stay here. Run the TA pre-teach: shade 1/2 on a strip, split each part into 2 (2/4), then into 3 (3/6). Same shaded amount, more parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>split equally</b> = into same-size parts</li><li><b>fraction family</b> = all the fractions equal to one amount</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/4 = 6/8 = 9/12: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and coloured pencils.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Fold a strip to show fifths.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have place value counters and a clock face.")
 L["learn_guide"] = _gd(point="Split every part equally: same amount, more parts.",
                        ell="Pre-teach 3 words only: equivalent, split equally, fraction family. Point down a wall column: “all the same amount”.",
                        student="“If I divide each part into ___ equal parts, ___ is equivalent to ___.” Rehearse: choral, partner, on your own.",

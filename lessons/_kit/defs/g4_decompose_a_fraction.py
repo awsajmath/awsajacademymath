@@ -48,16 +48,16 @@ L = dict(
     ican="I can break a fraction into parts and write it as an addition.",
     ccss="4.NF.B.3.b",
     wrm="Custom CCSS lesson · #29",
-    warm_domains=["Fractions", "Add", "Wholes", "Bonds"],
+    warm_domains=["Place value", "Multiply and divide", "Measure", "Money"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(8, 3, w=200, h=40, label="box")}', a="3/8", slide="What fraction is shaded?"),
-             high=dict(q=f'What fraction is shaded? {bar(6, 5, w=200, h=40, label="box")}', a="5/6", slide="What fraction is shaded?")),
-        dict(low=dict(q=f'<p class="big">3 + 2 + 1 = {SBOX}</p>', a="6", slide="3 + 2 + 1 = ___"),
-             high=dict(q=f'<p class="big">245 + 128 = {SBOX}</p>', a="373", slide="245 + 128 = ___")),
-        dict(low=dict(q=f'1 whole = how many eighths? {xeq(["1", "=", (None, 8)], fs=26)}', a="8/8", slide="1 whole = ___/8"),
-             high=dict(q=f'Write as a mixed number. {xeq([(11, 4), "=", ("m", None, None, 4)], fs=26)}', a="2 3/4", slide="11/4 as a mixed number")),
-        dict(low=dict(q=f'<p class="big">7 = 3 + {SBOX}</p>', a="4", slide="7 = 3 + ___"),
-             high=dict(q=f'<p class="big">12 = 5 + {SBOX} + 4</p>', a="3", slide="12 = 5 + ___ + 4")),
+        dict(low=dict(q=f'6 thousands, 4 hundreds and 9 ones =<p class="big">{SBOX}</p>', a="6,409", slide="6 thousands, 4 hundreds and 9 ones = ___"),
+             high=dict(q=f'3 ten thousands, 5 thousands and 2 tens =<p class="big">{SBOX}</p>', a="35,020", slide="3 ten thousands, 5 thousands and 2 tens = ___")),
+        dict(low=dict(q=f'<p class="big">96 ÷ 4 = {SBOX}</p>', a="24", slide="96 ÷ 4 = ___"),
+             high=dict(q=f'<p class="big">2,436 ÷ 6 = {SBOX}</p>', a="406", slide="2,436 ÷ 6 = ___")),
+        dict(low=dict(q=f'A triangle has 3 equal sides of 7 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="21 cm", slide="A triangle has 3 equal sides of 7 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 18 cm by 12 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="60 cm", slide="A rectangle is 18 cm by 12 cm. Perimeter = ___ cm")),
+        dict(low=dict(q=f'5 dimes + 6 nickels =<p class="big">{SBOX}¢</p>', a="80¢", slide="5 dimes + 6 nickels = ___¢"),
+             high=dict(q=f'Pay $1 for a 38¢ pencil. How much change?<p class="big">{SBOX}¢</p>', a="62¢", slide="Pay $1 for a 38¢ pencil. How much change? ___¢")),
     ],
     prereq=[
         dict(q=f'How many eighths are shaded?{bar(8, 3, w=200, h=30)}', a="3 eighths (3/8)", slide="How many eighths are shaded?"),
@@ -137,7 +137,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A fraction bar coloured by part, each colour matching one addend. Then a number line with coloured hops.</p>
 <h4>Avoid</h4><p>Different denominators in one sum. Adding fractions as a new skill (next lesson): today we split, then check by adding the numerators.</p>
 <h4>Standard</h4><p>4.NF.B.3.b. The site lists no Essential Element for this standard. SPED access starts from halves and fourths, and from telling a whole from a part.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, wholes, number bonds.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, multiply and divide, measure, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count unit fractions: 3 eighths.</li><li>1 whole = 5/5.</li><li>Number bonds: 5 = 2 + 3 = 1 + 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count a shaded bar as unit fractions (“1 eighth, 2 eighths, 3 eighths”), stay concrete: fold a paper strip into 8 and count the parts aloud before any equation.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>decompose</b> = break into parts</li><li><b>unit fraction</b> = 1 on top, like 1/8</li><li><b>sum</b> = the total when you add</li></ul>
@@ -156,7 +156,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is the same as ___ + ___.”</p><h4>Support</h4><p>Coloured pencils, fraction strips and number lines.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow counters for the number bonds.")
+                      tier2="Read the ★ questions aloud. Have a place value chart and play coins ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count unit fractions: 1 eighth, 2 eighths, 3 eighths.", say="“Count the shaded parts with me.”", ell="Say “eighths” together; point to each part.",
         tier2="Fold a paper strip into 8 and shade 3.", watch="Saying 3/5 (counting the unshaded parts as the bottom). “Count ALL the parts for the bottom.”",

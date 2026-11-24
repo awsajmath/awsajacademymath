@@ -3,6 +3,7 @@ Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 2 teaching sli
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a bead string in tens,
 full ten frames, trays of 10, rows of 10 bread rolls, bags of 10 and big 10s number tracks."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, yes_no, _gd
 from defs._k_w09 import tfn, trk, trays, beads, hwin, fr, frs, TF
 from defs._g1_w10 import rows10, packs10
@@ -18,16 +19,16 @@ L = dict(
     ican="I can count in 10s to 50 and back.",
     ccss="K.CC.A.1, 2.NBT.A.2",
     wrm="WRM Year 1 · Summer Block 1 · Step 2",
-    warm_domains=["Count", "Bonds", "Compare", "Shape"],
+    warm_domains=["More/less", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">2, 4, 6, {SBOX}</p>', a="8", slide="Count in 2s: 2, 4, 6, ___"),
-             high=dict(q=f'What comes next?<p class="big">12, 10, 8, {SBOX}</p>', a="6", slide="Count back in 2s: 12, 10, 8, ___")),
-        dict(low=dict(q=f'<p class="big">5 + 5 = {SBOX}</p>', a="10", slide="5 + 5 = ___"),
-             high=dict(q=f'<p class="big">6 + {SBOX} = 10</p>', a="4", slide="6 + ___ = 10")),
+        dict(low=dict(q=f'<b>1 more</b> than 8 is<p class="big">{SBOX}</p>', a="9", slide="1 more than 8 is ___"),
+             high=dict(q=f'<b>1 less</b> than 16 is<p class="big">{SBOX}</p>', a="15", slide="1 less than 16 is ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([12, 21])}', a="21", slide="Which is bigger: 12 or 21?"),
              high=dict(q=f'Circle the <b>smallest</b> number.{choices([30, 13, 31])}', a="13", slide="Which is smallest: 30, 13 or 31?")),
         dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
-             high=dict(q=f'A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners.")),
+             high=dict(q=f'Circle the <b>rectangle</b>.<div class="vis">{wshapes("square", "circle", "rect")}</div>', a="the long rectangle (3rd shape)", slide="Circle the rectangle.")),
+        dict(low=dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(2, 5)}</div>', a="the 2nd tower", slide="Circle the taller tower."),
+             high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(4, 5, 2)}</div>', a="the 3rd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[
         dict(q=f'How many?<div class="vis">{tfn(10, cell=30)}</div><p class="big">{SBOX}</p>', a="10", slide="A full ten frame. How many?"),
@@ -88,7 +89,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one full ten frame (or group) is 10. Each step on the track is a whole ten, forwards or back. Count the tens, not the frames: 4 frames is 40, not 4.</div>
 <h4>Key model</h4><p>Full ten frames and groups of 10, then a 0 to 50 tens track.</p>
 <h4>Avoid</h4><p>The × sign (later). Counting the objects in 1s.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count in 2s, bonds, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is 10.</li><li>Count in 2s (last step).</li><li>Say 10, 20, 30, 40.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say 10, 20, 30, 40, 50 unaided, stop. Run the TA pre-teach: fill 5 ten frames from bags of 10 counters.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten frame</b> = holds 10</li><li><b>groups of 10</b> = 10 in each group</li><li><b>altogether</b> = the whole amount</li></ul>
@@ -105,7 +106,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of 10. There are ___ altogether.” “I have ___ full ten frames. I have ___ in total.”</p><h4>Support</h4><p>Ten frames, bags of 10 counters and a 0 to 50 track on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="A full ten frame is 10.", say="“Is it full? How many?”", ell="Teach “full”: hands show a full box. Frame: “It is full. It is 10.”",
         tier2="Touch each counter once.", watch="Counting a counter twice. Response: “Touch each one and slide your finger.”"),

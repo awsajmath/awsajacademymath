@@ -155,15 +155,15 @@ L = dict(
     ican="I can use a letter for a number I do not know, and write an expression.",
     ccss="6.EE.A.2.A",
     wrm="WRM Year 6 · Spring Block 2 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Geometry", "Fractions"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 100.<p class="big">4,678 → {BOX}</p>', a="4,700", slide="Round 4,678 to the nearest 100."),
              high=dict(q=f'Round to the nearest 1,000.<p class="big">345,621 → {BOX}</p>', a="346,000", slide="Round 345,621 to the nearest 1,000.")),
-        dict(low=dict(q=f'<p class="big">345 + 120 = {BOX}</p>', a="465", slide="345 + 120 = ___"),
+        dict(low=dict(q=f'<p class="big">3,450 + 1,280 = {BOX}</p>', a="4,730", slide="3,450 + 1,280 = ___"),
              high=dict(q=f'<p class="big">4,005 − 1,998 = {BOX}</p>', a="2,007", slide="4,005 − 1,998 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 7 = {BOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">24 × 5 = {BOX}</p>', a="120", slide="24 × 5 = ___")),
-        dict(low=dict(q=f'<p class="big">½ of 18 = {BOX}</p>', a="9", slide="½ of 18 = ___"),
+        dict(low=dict(q=f'A triangle has 3 equal sides. What type is it?{choices(["equilateral", "isosceles", "scalene"])}', a="equilateral", slide="A triangle has 3 equal sides. Is it equilateral, isosceles or scalene?"),
+             high=dict(q=f'A triangle has a 110° angle. What type is it?{choices(["acute", "right", "obtuse"])}', a="obtuse (110° is more than 90°)", slide="A triangle has a 110° angle. Is it an acute, right or obtuse triangle?")),
+        dict(low=dict(q=f'<p class="big">⅛ of 56 = {BOX}</p>', a="7", slide="⅛ of 56 = ___"),
              high=dict(q=f'<p class="big">¾ of 20 = {BOX}</p>', a="15", slide="¾ of 20 = ___")),
     ],
     prereq=[
@@ -229,7 +229,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a letter is a number we do not know yet. An expression shows what happens to it. n + 3 adds 3 ones; 3n is three n's.</div>
 <h4>Key model</h4><p>Cube = the letter, red square (counter) = 1. Build 2x + 3 with tiles. Bar model for “more than”. Function machines with a letter going in.</p>
 <h4>Avoid</h4><p>Putting a number in for the letter (substitution is Step 4). Keep it symbolic. The ÷ to fraction case (x/2) is left out for this group.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Function machine with numbers: 5 → × 3 → + 2 = 17.</li><li>“More than” with a number: 3 more than 10 is 13.</li><li>Repeated addition is multiplication: 4 + 4 + 4 = 3 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if x + x + x = 3x (three of the same thing) is not secure, coefficients (2x, 3x) and simplifying will fail. Build it with cubes before any writing. Run the TA pre-teach: cubes and counters through + and × machines.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unknown</b> = a number we do not know yet</li><li><b>expression</b> = numbers and letters with + − × ÷ (no = sign)</li><li><b>simplify</b> = put the same things together</li></ul>

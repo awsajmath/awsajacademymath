@@ -86,16 +86,16 @@ L = dict(
     ican="I can compare multiplications and divisions with <, > or =.",
     ccss="2.OA.C.4, 3.OA.B.5",
     wrm="WRM Year 3 · Spring Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Time", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 3s.<p class="big">3, 6, 9, {SBOX}</p>', a="12", slide="Count in 3s: 3, 6, 9, ___"),
-             high=dict(q=f'Count in 4s.<p class="big">12, 16, 20, {SBOX}</p>', a="24", slide="Count in 4s: 12, 16, 20, ___")),
+        dict(low=dict(q=f'<p class="big">5 tens and 7 ones = {SBOX}</p>', a="57", slide="5 tens and 7 ones = ___"),
+             high=dict(q=f'<p class="big">900 + 4 = {SBOX}</p>', a="904", slide="900 + 4 = ___")),
         dict(low=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___"),
              high=dict(q=f'<p class="big">37 + 20 = {SBOX}</p>', a="57", slide="37 + 20 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 4 = {SBOX}</p>', a="8", slide="2 × 4 = ___"),
-             high=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___")),
+        dict(low=dict(q=f'Half past 6 is 6:{SBOX}', a="30", slide="Half past 6 is 6:___"),
+             high=dict(q=f'Quarter past 7 is 7:{SBOX}', a="15", slide="Quarter past 7 is 7:___")),
         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1000", slide="1 kg = ___ g")),
+             high=dict(q=f'A bag of rice is about…{choices(["2 g", "2 kg"])}', a="2 kg", slide="A bag of rice is about 2 g or 2 kg?")),
     ],
     prereq=[
         dict(q=f'What does <b>5 × 4</b> mean?{choices(["5 lots of 4", "5 + 4"])}', a="5 lots of 4", slide="What does 5 × 4 mean?  5 lots of 4, or 5 + 4?"),
@@ -176,7 +176,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> reason, do not always calculate. Use commutativity (4 × 5 = 5 × 4) and the same factor (compare the other number). Same whole shared into more parts gives smaller parts.</div>
 <h4>Key model</h4><p>Arrays turned round to show a × b = b × a; bar models for division shares.</p>
 <h4>Avoid</h4><p>Formal column multiplication (a later step). Accepting “it looks bigger”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read × as “lots of”: 5 × 4 is 5 lots of 4.</li><li>Match an array to a multiplication: 2 rows of 5 is 2 × 5.</li><li>Recall a fact: 4 × 5 = 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say what 5 × 4 means as “5 lots of 4”, reasoning will not work. Run the TA pre-teach first: arrange 15 cubes into 5 groups of 3, then 3 groups of 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>lots of</b> = groups of</li><li><b>factor</b> = a number we multiply</li><li><b>commutative</b> = swap the order, same answer</li></ul>
@@ -194,7 +194,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ lots of ___.” “The factors are the same the other way round, so they are equal.” “7 lots of 2 is more than 6 lots of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 3s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read × as “lots of”.", say="“What does 5 × 4 mean?”",
         ell="Chorus: “5 lots of 4.” Point to 5 groups of 4 cubes.",

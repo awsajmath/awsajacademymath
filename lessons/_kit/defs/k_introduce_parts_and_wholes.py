@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 1 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: things sorted into 2 hoops, cube rows split
 into 2 parts, story bands. No part-whole diagram and no + or = yet (that is Step 2 and Step 3)."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_w13 import who_has, pics_row
 from defs._k_w11 import crow
@@ -16,16 +17,16 @@ L = dict(
     ican="I can find the parts and the whole.",
     ccss="K.OA.A.1",
     wrm="WRM Year 1 · Autumn Block 2 · Step 1",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(4, r=12, gap=32)}</div>', a="4", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(9, per_row=5, r=12, gap=32)}</div>', a="9", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">2, 3, 4, {SBOX}</p>', a="5", slide="2, 3, 4, ___"),
              high=dict(q=f'What comes before?<p class="big">{SBOX}, 8, 9, 10</p>', a="7", slide="___, 8, 9, 10")),
         dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([6, 2])}', a="2", slide="Which is smaller: 6 or 2?"),
-             high=dict(q=f'<b>1 less</b> than 8 is<p class="big">{SBOX}</p>', a="7", slide="1 less than 8 is ___")),
+             high=dict(q=f'Circle the <b>smaller</b> number.{choices([12, 17])}', a="12", slide="Which is smaller: 12 or 17?")),
         dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
-             high=dict(q=f'How many sides?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many sides does a triangle have?")),
+             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("tri_down", "circle", "square")}</div>', a="the upside-down triangle (1st shape)", slide="Circle the triangle.")),
+        dict(low=dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(4, 2)}</div>', a="the 1st tower", slide="Circle the taller tower."),
+             high=dict(q=f'Circle the <b>tallest</b> tower.<div class="vis">{wtowers(3, 5, 4)}</div>', a="the 2nd tower", slide="Circle the tallest tower.")),
     ],
     prereq=[
         dict(q=f'How many counters?<div class="vis">{crow(7)}</div><p class="big">{SBOX}</p>', a="7", slide="How many counters are there?"),
@@ -94,7 +95,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the whole is all of it; a part is some of it. Swapping the parts does not change the whole. Zero can be a part.</div>
 <h4>Key model</h4><p>Real objects, counters or cubes split into 2 groups (2 hoops).</p>
 <h4>Avoid</h4><p>The part-whole model diagram (Step 2) and any + or = sentence (Step 3).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one colour in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the TA pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>altogether</b> = all of them together</li></ul>
@@ -112,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.”</p><h4>Support</h4><p>Counters, cubes and 2 paper hoops on the tables. Students can put real counters on the hoops before they write.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count a group to 10 one by one.", say="“Touch and count. How many counters?”", ell="Frame: “There are ___ counters.” Choral, then partner.",
         tier2="Give 7 real counters; slide each one across as you count.", watch="Counting one counter twice. Response: “Touch each one once. Push it away when you count it.”"),

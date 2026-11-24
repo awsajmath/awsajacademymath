@@ -37,10 +37,10 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Round to the nearest 10.<p class="big">3,462 → {BOX}</p>', a="3,460", slide="Round 3,462 to the nearest 10."),
              high=dict(q=f'Round to the nearest tenth.<p class="big">6.73 → {BOX}</p>', a="6.7", slide="Round 6.73 to the nearest tenth.")),
-        dict(low=dict(q=f'<p class="big">640 + 250 = {BOX}</p>', a="890", slide="640 + 250 = ___"),
+        dict(low=dict(q=f'<p class="big">6,400 + 2,550 = {BOX}</p>', a="8,950", slide="6,400 + 2,550 = ___"),
              high=dict(q=f'<p class="big">7,000 − 2,465 = {BOX}</p>', a="4,535", slide="7,000 − 2,465 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 6 = {BOX}</p>', a="48", slide="8 × 6 = ___"),
-             high=dict(q=f'<p class="big">72 ÷ 6 = {BOX}</p>', a="12", slide="72 ÷ 6 = ___")),
+        dict(low=dict(q=f'<p class="big">7 × 12 = {BOX}</p>', a="84", slide="7 × 12 = ___"),
+             high=dict(q=f'<p class="big">3 × 245 = {BOX}</p>', a="735", slide="3 × 245 = ___")),
         dict(low=dict(q=f'<p class="big">¼ of 24 = {BOX}</p>', a="6", slide="¼ of 24 = ___"),
              high=dict(q=f'<p class="big">⅗ of 35 = {BOX}</p>', a="21", slide="⅗ of 35 = ___")),
     ],

@@ -19,16 +19,16 @@ L = dict(
     ican="I can find the value of each interval and read numbers on a number line to 10,000.",
     ccss="3.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 9",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Length", "Times", "Data"],
     warm=[
-        dict(low=dict(q=f'Count in 1,000s.<p class="big">3,000, 4,000, {SBOX}</p>', a="5,000", slide="Count in 1,000s: 3,000, 4,000, ___"),
-             high=dict(q=f'<p class="big">1,000 more than 2,450 = {SBOX}</p>', a="3,450", slide="1,000 more than 2,450 = ___")),
-        dict(low=dict(q=f'<p class="big">500 + 500 = {SBOX}</p>', a="1,000", slide="500 + 500 = ___"),
-             high=dict(q=f'<p class="big">2,000 + 3,000 = {SBOX}</p>', a="5,000", slide="2,000 + 3,000 = ___")),
-        dict(low=dict(q=f'<p class="big">10 × 10 = {SBOX}</p>', a="100", slide="10 × 10 = ___"),
-             high=dict(q=f'<p class="big">1,000 ÷ 10 = {SBOX}</p>', a="100", slide="1,000 ÷ 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
-             high=dict(q=f'<p class="big">3 m = {SBOX} cm</p>', a="300", slide="3 m = ___ cm")),
+        dict(low=dict(q=f'<p class="big">4/10 + 3/10 = {SBOX}</p>', a="7/10", slide="4/10 + 3/10 = ___"),
+             high=dict(q=f'<p class="big">3 − 1/4 = {SBOX}</p>', a="2 3/4", slide="3 − 1/4 = ___")),
+        dict(low=dict(q=f'A pencil is 18 cm. A pen is 13 cm. How much longer is the pencil?<p class="big">{SBOX} cm</p>', a="5 cm", slide="A pencil is 18 cm. A pen is 13 cm. How much longer is the pencil? ___ cm"),
+             high=dict(q=f'A rope is 90 cm. Ali cuts off 36 cm. How long is it now?<p class="big">{SBOX} cm</p>', a="54 cm", slide="A rope is 90 cm. Ali cuts off 36 cm. How long is it now? ___ cm")),
+        dict(low=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___"),
+             high=dict(q=f'<p class="big">56 ÷ 7 = {SBOX}</p>', a="8", slide="56 ÷ 7 = ___")),
+        dict(low=dict(q=f'Chart: red 9, blue 15. How many more chose blue?<p class="big">{SBOX}</p>', a="6", slide="Chart: red 9, blue 15. How many more chose blue?"),
+             high=dict(q=f'Chart: red 9, blue 15, yellow 7. How many in all?<p class="big">{SBOX}</p>', a="31", slide="Chart: red 9, blue 15, yellow 7. How many in all?")),
     ],
     prereq=[
         dict(q=f'What is halfway between 0 and 1,000?<p class="big">{SBOX}</p>', a="500", slide="What is halfway between 0 and 1,000?"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the divisions (marks). 6 marks make only 5 gaps.</div>
 <h4>Key model</h4><p>A number line with both ends labelled and the midpoint marked; count the intervals with jumps.</p>
 <h4>Avoid</h4><p>Reading only the start number, assuming steps of 1 or 1,000, or placing a number before finding one interval's value.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, times, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number lines to 1,000: halfway between 0 and 1,000 is 500.</li><li>Divide: 1,000 ÷ 5 = 200.</li><li>Intervals, not marks: 0 to 1,000 with 5 gaps.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot divide mentally (1,000 ÷ 10, 10,000 ÷ 10, then 1,000 ÷ 5 and 1,000 ÷ 2), stay here: every interval value is one of those divisions. Run the flashback and the WR TA Pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
@@ -118,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The difference is ___. There are ___ intervals. Each interval is worth ___.”</p><h4>Support</h4><p>A large 0 to 10,000 number line on the board; a ruler or measuring jug scale makes it real.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use thousand cubes or 1,000 counters for counting in 1,000s.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and a ruler.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halfway on a line to 1,000 is 500.", say="“What is halfway between 0 and 1,000?”", ell="Teach “halfway = in the middle”. Point to the middle of a ruler.",
         tier2="Fold a paper strip labelled 0 and 1,000 in half.", watch="Saying 50. Response: “Half of 1,000. 500 + 500 = 1,000.”"),

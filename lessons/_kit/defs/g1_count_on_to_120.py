@@ -20,16 +20,16 @@ L = dict(
     ican="I can count on to 120 from any number, and read and write the numbers.",
     ccss="1.NBT.A.1",
     wrm="Custom CCSS lesson · #13",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Money", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">45, 46, 47, {SBOX}</p>', a="48", slide="45, 46, 47, ___"),
-             high=dict(q=f'What comes next?<p class="big">78, 79, {SBOX}</p>', a="80", slide="78, 79, ___")),
+        dict(low=dict(q=f'Which coin is worth more?{choices(["a penny", "a dime"])}', a="a dime", slide="Which coin is worth more: a penny or a dime?"),
+             high=dict(q=f'Which is more money?{choices(["4 pennies", "1 nickel"])}', a="1 nickel (5 cents)", slide="Which is more money: 4 pennies or 1 nickel?")),
         dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
-             high=dict(q=f'<p class="big">36 + 4 = {SBOX}</p>', a="40", slide="36 + 4 = ___")),
+             high=dict(q=f'<p class="big">9 + 5 = {SBOX}</p>', a="14", slide="9 + 5 = ___")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
-             high=dict(q=f'A cube has {SBOX} faces.', a="6", slide="A cube has ___ faces.")),
+             high=dict(q=f'A pentagon has {SBOX} corners.', a="5", slide="A pentagon has ___ corners.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> after 99 comes 100, after 109 comes 110 (not 200). One hundred seven is written 107, not 1007 or 170.</div>
 <h4>Key model</h4><p>Number tracks, the 120 chart (rows of 10), and bundles of 10 straws for “how many”.</p>
 <h4>Avoid</h4><p>Starting from 1 every time. Hundreds place value (later).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 100.</li><li>Cross a ten: after 59 is 60.</li><li>10 tens = 100.</li></ul>
 <div class="dnm"><b>Gate:</b> if the count to 100 is not secure, stay there: count 50 to 100 on the hundred square first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count on</b> = start at a number and keep going</li><li><b>one hundred ___</b> = 101 is one hundred one</li><li><b>120 chart</b> = numbers 1 to 120 in rows of 10</li></ul>
@@ -104,7 +104,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I start at ___. I count on: ___, ___, ___.” “___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes and a hundred square.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes and a ten frame.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on to 100.", say="“97, 98, 99 ...”", ell="Stretch “one hun-dred”.", tier2="Point on a hundred square.",
         watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practise 50 to 100 first."),

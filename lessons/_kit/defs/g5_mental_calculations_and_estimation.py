@@ -17,16 +17,16 @@ L = dict(
     ican="I can choose a quick mental strategy for a calculation, and round to estimate and check.",
     ccss="5.OA.A.2, 4.NBT.A.3",
     wrm="WRM Year 6 · Autumn Block 2 · Step 16",
-    warm_domains=["Times", "Divide", "Add", "Rounding"],
+    warm_domains=["Fractions", "Measurement", "Geometry", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">8 × 9 = {BOX}</p>', a="72", slide="8 × 9 = ___"),
-             high=dict(q=f'<p class="big">7 × 12 = {BOX}</p>', a="84", slide="7 × 12 = ___")),
-        dict(low=dict(q=f'<p class="big">54 ÷ 6 = {BOX}</p>', a="9", slide="54 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">121 ÷ 11 = {BOX}</p>', a="11", slide="121 ÷ 11 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 40 = {BOX}</p>', a="76", slide="36 + 40 = ___"),
-             high=dict(q=f'<p class="big">470 + 300 = {BOX}</p>', a="770", slide="470 + 300 = ___")),
-        dict(low=dict(q=f'<p class="frame">47 rounded to the nearest 10 is {SBOX}</p>', a="50", slide="Round 47 to the nearest 10."),
-             high=dict(q=f'<p class="frame">3,481 rounded to the nearest 1,000 is {SBOX}</p>', a="3,000", slide="Round 3,481 to the nearest 1,000.")),
+        dict(low=dict(q=f'<p class="big">2½ = {BOX} halves</p>', a="5", slide="2½ = ___ halves"),
+             high=dict(q=f'<p class="big">3⅜ = {BOX} eighths</p>', a="27", slide="3⅜ = ___ eighths")),
+        dict(low=dict(q=f'<p class="big">2 m 45 cm = {BOX} cm</p>', a="245", slide="2 m 45 cm = ___ cm"),
+             high=dict(q=f'<p class="frame">1,250 m = {SBOX} km {SBOX} m</p>', a="1 km 250 m", slide="1,250 m = ___ km ___ m")),
+        dict(low=dict(q=f'Are lines that meet at a right angle parallel or perpendicular?{choices(["parallel", "perpendicular"])}', a="perpendicular", slide="Are lines that meet at a right angle parallel or perpendicular?"),
+             high=dict(q=f'How many pairs of parallel sides does a rectangle have?<p class="big">{BOX}</p>', a="2", slide="How many pairs of parallel sides does a rectangle have?")),
+        dict(low=dict(q=f'<p class="big">5 minutes = {BOX} seconds</p>', a="300", slide="5 minutes = ___ seconds"),
+             high=dict(q=f'<p class="big">2 days 6 hours = {BOX} hours</p>', a="54", slide="2 days 6 hours = ___ hours")),
     ],
     prereq=[
         dict(q=f'<p class="frame">39 rounded to the nearest 10 is {SBOX}</p>', a="40", slide="Round 39 to the nearest 10."),
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> after rounding, adjust back (39 + 13: 40 + 13 = 53, then − 1). Round to the right place for the size of the number.</div>
 <h4>Key model</h4><p>The strategy card and a rounding number line.</p>
 <h4>Avoid</h4><p>A column method for everything. Forcing one strategy on every question.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, add tens, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>39 rounds to 40.</li><li>Double 18 = 36.</li><li>40 + 13 = 53.</li></ul>
 <div class="dnm"><b>Gate:</b> students must round to the nearest 10 and add a multiple of 10 mentally. If not, run the TA Pre-teach with a number line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mental</b> = in your head</li><li><b>estimate</b> = a close answer (≈)</li><li><b>round</b> = change to a near, easy number</li></ul>
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“I used ___ because ___.” “___ is close to ___, so ___.”</p><h4>Support</h4><p>Strategy card, number line, hundred square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a number line.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Round to the nearest 10.", say="“Is 39 closer to 30 or 40?”",
         ell="Frame: “39 rounds to 40.”", tier2="Number line 30 to 40: point to 39.",

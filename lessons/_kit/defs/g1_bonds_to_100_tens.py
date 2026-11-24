@@ -18,12 +18,12 @@ L = dict(
     ican="I can use bonds to 10 to find bonds to 100 in tens.",
     ccss="1.NBT.B.2, 1.NBT.C.4, K.OA.A.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 4",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Data", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 tens = {SBOX}</p>', a="60", slide="6 tens = ___"),
-             high=dict(q=f'<p class="big">47 = {SBOX} tens {SBOX} ones</p>', a="4 tens 7 ones", slide="47 = ___ tens ___ ones")),
-        dict(low=dict(q=f'<p class="big">5 + 4 = {SBOX}</p>', a="9", slide="5 + 4 = ___"),
-             high=dict(q=f'<p class="big">9 + 6 = {SBOX}</p>', a="15", slide="9 + 6 = ___")),
+        dict(low=dict(q=f'How many days are in a week?<p class="big">{SBOX} days</p>', a="7", slide="How many days are in a week? ___ days"),
+             high=dict(q=f'Tomorrow is <b>Friday</b>. What day is today?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Tomorrow is Friday. What day is today? Thursday or Saturday?")),
+        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓"),
+             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗</p>', a="✗ (5 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> same digits, now counting tens. BOTH numbers become tens: 30 + 7 is not 100. Tiny's 2 + 80 = 100 is wrong.</div>
 <h4>Key model</h4><p>Tens rods to 100, then the 100-bead rekenrek (100 stays whole and visible).</p>
 <h4>Avoid</h4><p>Bonds to 100 that are not tens (45 + 55): later.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 3 + 7.</li><li>1 ten = 10 ones.</li><li>Count in tens to 100.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach (recall all bonds to 10) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones</li><li><b>hundred</b> = 10 tens</li><li><b>bond to 100</b> = 2 numbers that make 100</li></ul>
@@ -104,7 +104,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = 10, then ___ + ___ = 100.”</p><h4>Support</h4><p>Tens rods, a rekenrek or hundred square, a bonds to 10 strip.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow base 10 and cubes.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds to 10.", say="“What goes with 3 to make 10?”", ell="Frame: “3 and 7 make 10.”", tier2="Fill a ten frame: 3 red, count the empty squares.",
         watch="Writing 13. Response: “3 and what make 10?”", stuck="Gate: if bonds to 10 are slow, run the TA pre-teach first."),

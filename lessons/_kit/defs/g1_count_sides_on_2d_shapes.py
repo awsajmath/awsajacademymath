@@ -164,14 +164,14 @@ L = dict(
     ican="I can count the sides of a 2D shape and use them to name the shape.",
     ccss="1.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 2",
-    warm_domains=["Number", "Add", "Subtract", "Measure"],
+    warm_domains=["Number", "Add", "Time", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">6, 7, 8, {SBOX}</p>', a="9", slide="What comes next? 6, 7, 8, ___"),
-             high=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___")),
+        dict(low=dict(q=f'<p class="big">4 tens 6 ones = {SBOX}</p>', a="46", slide="4 tens 6 ones = ___"),
+             high=dict(q=f'What comes next?<p class="big">108, 109, {SBOX}</p>', a="110", slide="What comes next? 108, 109, ___")),
         dict(low=dict(q=f'<p class="big">4 + 3 = {SBOX}</p>', a="7", slide="4 + 3 = ___"),
              high=dict(q=f'<p class="big">23 + 10 = {SBOX}</p>', a="33", slide="23 + 10 = ___")),
-        dict(low=dict(q=f'<p class="big">9 − 2 = {SBOX}</p>', a="7", slide="9 − 2 = ___"),
-             high=dict(q=f'<p class="big">50 − 20 = {SBOX}</p>', a="30", slide="50 − 20 = ___")),
+        dict(low=dict(q=f'What day comes after <b>Wednesday</b>?{choices(["Thursday", "Tuesday"])}', a="Thursday", slide="What day comes after Wednesday? Thursday or Tuesday?"),
+             high=dict(q=f'3 hours after 9 o’clock is<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="3 hours after 9 o’clock is ___ o’clock")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(4)}</div> {SBOX} cubes', a="4 cubes", slide="How many cubes long is the pencil?")),
     ],
@@ -244,7 +244,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> pick a start, mark each side once as you count, stop at the start. Name the shape by its number of sides, never by how it looks.</div>
 <h4>Key model</h4><p>A real shape tile: trace each side with a finger and mark it once while counting.</p>
 <h4>Avoid</h4><p>Counting vertices (corners). That is the next step. Keep the words side and corner apart. A curved edge is not a side.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a common 2D shape: circle.</li><li>Straight or curved: A is curved.</li><li>Count reliably to about 12: 9 sticks.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot tell straight from curved, or does not know a 2D shape is flat, stay here. The WR TA pre-teach is essential: give each child a tile, trace and count each side together.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = a straight line on the edge</li><li><b>straight</b> = not curved, not bent</li><li><b>2D shape</b> = a flat shape</li></ul>

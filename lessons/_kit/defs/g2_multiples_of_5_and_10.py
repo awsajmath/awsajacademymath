@@ -33,16 +33,16 @@ L = dict(
     ican="I can find multiples of 5 and 10 and explain how I know.",
     ccss="2.NBT.A.2, 2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 4",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Shapes", "Length", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'Count in 2s.<p class="big">8, 10, 12, {SBOX}</p>', a="14", slide="Count in 2s: 8, 10, 12, ___"),
-             high=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___")),
-        dict(low=dict(q=f'<p class="big">6 + 7 = {SBOX}</p>', a="13", slide="6 + 7 = ___"),
-             high=dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 6 = {SBOX}</p>', a="12", slide="2 × 6 = ___"),
-             high=dict(q=f'<p class="big">Double 7 = {SBOX}</p>', a="14", slide="Double 7 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+        dict(low=dict(q=f'An octagon has {SBOX} vertices.', a="8", slide="An octagon has ___ vertices."),
+             high=dict(q=f'A triangle-based pyramid has {SBOX} vertices.', a="4", slide="A triangle-based pyramid has ___ vertices.")),
+        dict(low=dict(q=f'A desk is 70 {SBOX} tall. cm or m?', a="cm", slide="A desk is 70 ___ tall. cm or m?"),
+             high=dict(q=f'A wall is 3 {SBOX} tall. cm or m?', a="m", slide="A wall is 3 ___ tall. cm or m?")),
+        dict(low=dict(q=f'1 whole = {SBOX} quarters', a="4", slide="1 whole = ___ quarters"),
+             high=dict(q=f'2 thirds + {SBOX} third = 1 whole', a="1", slide="2 thirds + ___ third = 1 whole")),
+        dict(low=dict(q=f"1 hour after 3 o'clock is {SBOX} o'clock.", a="4", slide="1 hour after 3 o'clock is ___ o'clock."),
+             high=dict(q=f'1 hour after half past 8 is half past {SBOX}.', a="9", slide="1 hour after half past 8 is half past ___.")),
     ],
     prereq=[
         dict(q=f'Count in 5s.<p class="big">30, 35, 40, {SBOX}</p>', a="45", slide="Count in 5s: 30, 35, 40, ___"),
@@ -120,7 +120,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way round.</div>
 <h4>Key model</h4><p>Number lines counting in 5s and in 10s, lined up; then the 1 to 50 square.</p>
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, length, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 30.</li><li>Count on in 10s from 30.</li><li>Find the ones digit: 45.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 5s and 10s is not fluent, stay here. Run the TA pre-teach: complete a number line in 5s, then in 10s, and notice which numbers are on both.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in that times-table</li><li><b>ones digit</b> = the last digit</li><li><b>both</b> = in the 5s and the 10s</li></ul>
@@ -138,7 +138,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A multiple of 5 has a 5 or a 0 in the ones column.” “A multiple of 10 has a 0 in the ones column.” “I know ___ is a multiple of ___ because…”</p><h4>Support</h4><p>Hundred square and 5¢ / 10¢ coins on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 2s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a pyramid shape, a ruler and a clock on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 5s.", say="“30, 35, 40… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 40 comes ___.”",

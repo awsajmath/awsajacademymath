@@ -24,14 +24,14 @@ L = dict(
     ican="I can make two number patterns from two rules and compare the terms in the same place.",
     ccss="5.OA.B.3",
     wrm="Custom CCSS lesson · #31",
-    warm_domains=["Number", "Add", "Times", "Coordinates"],
+    warm_domains=["Number", "Add", "Fractions", "Coordinates"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 100.<p class="big">2,851 → {BOX}</p>', a="2,900", slide="Round 2,851 to the nearest 100."),
              high=dict(q=f'Round to the nearest whole number.<p class="big">14.5 → {BOX}</p>', a="15", slide="Round 14.5 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">475 + 300 = {BOX}</p>', a="775", slide="475 + 300 = ___"),
+        dict(low=dict(q=f'<p class="big">4,750 + 3,080 = {BOX}</p>', a="7,830", slide="4,750 + 3,080 = ___"),
              high=dict(q=f'<p class="big">5,002 − 1,996 = {BOX}</p>', a="3,006", slide="5,002 − 1,996 = ___")),
-        dict(low=dict(q=f'<p class="big">7 × 4 = {BOX}</p>', a="28", slide="7 × 4 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
+        dict(low=dict(q=f'<p class="big">⅓ of 27 = {BOX}</p>', a="9", slide="⅓ of 27 = ___"),
+             high=dict(q=f'<p class="big">⅝ of 40 = {BOX}</p>', a="25", slide="⅝ of 40 = ___")),
         dict(low=dict(q=f'Write the point: across 4, up 1.<p class="big">( {SBOX} , {SBOX} )</p>', a="(4, 1)", slide="Write the point: across 4, up 1."),
              high=dict(q=f'A point is on the x-axis at 7. Write it.<p class="big">( {SBOX} , {SBOX} )</p>', a="(7, 0)", slide="A point is on the x-axis at 7. Write its coordinates.")),
     ],
@@ -121,7 +121,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> compare DOWN the columns, not along the row. Add 6 from 0 gives terms 2 times the Add 3 terms because one jump of 6 is two jumps of 3.</div>
 <h4>Key model</h4><p>A two-row table: pattern A blue on top, pattern B red below, rule in the row label, “+ n” jump arcs, and an orange “× n” arrow down a column.</p>
 <h4>Avoid</h4><p>Starting at a number other than 0 for the main work (the × relationship only holds cleanly from 0). Ordered pairs and graphs are the next lesson.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, coordinates (yesterday).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, coordinates (yesterday).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Continue a pattern: 4, 8, 12, 16.</li><li>Name the rule: 5, 10, 15, 20 is add 5.</li><li>Missing factor: 4 × 3 = 12.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot extend a counting pattern (EE M.EE.5.OA.3), stay here: count by 2s and 10s on the hundred square and say the rule aloud before making two patterns.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>rule</b> = what we do each time</li><li><b>term</b> = one number in a pattern</li><li><b>corresponding</b> = in the same place in both patterns</li></ul>

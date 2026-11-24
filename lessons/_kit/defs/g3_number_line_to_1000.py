@@ -19,16 +19,16 @@ L = dict(
     ican="I can find the value of each interval and read numbers on a number line to 1,000.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Data", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">352 = 300 + {SBOX} + 2</p>', a="50", slide="352 = 300 + ___ + 2"),
-             high=dict(q=f'6 hundreds, 0 tens, 8 ones.<p class="big">{SBOX}</p>', a="608", slide="6 hundreds, 0 tens, 8 ones = ___")),
-        dict(low=dict(q=f'<p class="big">40 + 30 = {SBOX}</p>', a="70", slide="40 + 30 = ___"),
-             high=dict(q=f'<p class="big">250 + 100 = {SBOX}</p>', a="350", slide="250 + 100 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
-             high=dict(q=f'<p class="big">60 ÷ 10 = {SBOX}</p>', a="6", slide="60 ÷ 10 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["4/7", "2/7"])}', a="4/7", slide="Which is bigger: 4/7 or 2/7?"),
+             high=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["3/4", "3/8"])}', a="3/4", slide="Which is bigger: 3/4 or 3/8?")),
+        dict(low=dict(q=f'Chart: swim 7, run 12. How many more chose run?<p class="big">{SBOX}</p>', a="5", slide="Chart: swim 7, run 12. How many more chose run?"),
+             high=dict(q=f'Chart: swim 7, run 12, jump 9. How many children in all?<p class="big">{SBOX}</p>', a="28", slide="Chart: swim 7, run 12, jump 9. How many children in all?")),
+        dict(low=dict(q=f'<p class="big">6 × 3 = {SBOX}</p>', a="18", slide="6 × 3 = ___"),
+             high=dict(q=f'<p class="big">36 ÷ 4 = {SBOX}</p>', a="9", slide="36 ÷ 4 = ___")),
+        dict(low=dict(q=f'2 quarters and 1 dime.<p class="big">{SBOX} ¢</p>', a="60¢", slide="2 quarters and 1 dime = ___ cents"),
+             high=dict(q=f'A juice costs 85¢. You pay $1. Change?<p class="big">{SBOX} ¢</p>', a="15¢", slide="A juice costs 85¢. You pay $1. Change = ___ cents")),
     ],
     prereq=[
         dict(q=f'Count back in 100s.<p class="big">900, 800, 700, {SBOX}</p>', a="600", slide="Count back in 100s: 900, 800, 700, ___"),
@@ -101,7 +101,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the marks. 0 to 1,000 has 11 marks but 10 intervals. A midpoint is half of one interval.</div>
 <h4>Key model</h4><p>A big number line: find the whole, count the gaps, divide, then count on or halve.</p>
 <h4>Avoid</h4><p>Rounding and comparing numbers. They are later steps. Never read an arrow before finding the interval value.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 100s: 900, 800, 700, 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Count intervals, not marks: 0 to 100 with 5 gaps.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot divide the whole by the number of intervals, every later step stalls: the whole method is a division. Secure 1,000 ÷ 10 = 100 and a bar model 100 ÷ 5 = 20 first, then return to the number line. Run the TA pre-teach (0 to 100 line, count gaps, halve for midpoints).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
@@ -119,7 +119,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.”</p><h4>Support</h4><p>Keep a large 0 to 1,000 number line visible, and 100 flats to show each interval is 100.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 352 and 250 + 100.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and real coins.")
 L["learn_guide"] = _gd(point="Each interval is worth the whole divided by the number of intervals.", ell="Pre-teach 3 words only: interval, difference, midpoint. Point to the gap, the ends and the middle as you say each word.",
                        student="“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labelled line up all lesson.")

@@ -18,16 +18,16 @@ L = dict(
     ican="I can add fractions with the same denominator.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 11",
-    warm_domains=["Fractions", "Add", "Times", "Measure"],
+    warm_domains=["Shapes", "Add", "Times", "Data"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {barsm(4, 1, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="1/4 (1 out of 4)", slide="What fraction is shaded?"),
-             high=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["1/2", "1/4"])}', a="1/2", slide="Which is bigger: 1/2 or 1/4?")),
-        dict(low=dict(q=f'<p class="big">3 + 4 = {SBOX}</p>', a="7", slide="3 + 4 = ___"),
-             high=dict(q=f'<p class="big">230 + 40 = {SBOX}</p>', a="270", slide="230 + 40 = ___")),
+        dict(low=dict(q=f'How many sides does a pentagon have?<p class="big">{SBOX}</p>', a="5", slide="How many sides does a pentagon have?"),
+             high=dict(q=f'How many corners in all: 1 hexagon and 2 squares?<p class="big">{SBOX}</p>', a="14", slide="How many corners in all: 1 hexagon and 2 squares?")),
+        dict(low=dict(q=f'<p class="big">58 + 34 = {SBOX}</p>', a="92", slide="58 + 34 = ___"),
+             high=dict(q=f'<p class="big">376 + 248 = {SBOX}</p>', a="624", slide="376 + 248 = ___")),
         dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
              high=dict(q=f'<p class="big">6 × 5 = {SBOX}</p>', a="30", slide="6 × 5 = ___")),
-        dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
-             high=dict(q=f'Half of 1 m.<p class="big">{SBOX} cm</p>', a="50", slide="Half of 1 m = ___ cm")),
+        dict(low=dict(q=f'Chart: cats 12, birds 7. How many more cats?<p class="big">{SBOX}</p>', a="5", slide="Chart: cats 12, birds 7. How many more cats?"),
+             high=dict(q=f'Class vote: blue 14, red 9, green 6. How many votes in all?<p class="big">{SBOX}</p>', a="29", slide="Class vote: blue 14, red 9, green 6. How many votes in all?")),
     ],
     prereq=[
         dict(q=f'Count in fifths. {E((1, 5), ",", (2, 5), ",", (None, 5), ",", (None, 5), fs=24)}', a="3/5, 4/5", slide="Count in fifths: 1/5, 2/5, ___, ___"),
@@ -90,7 +90,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the denominator names the size of the parts. It does not get added (1/3 + 1/3 = 2/3, not 2/6). Shade both amounts on ONE bar, not two wholes.</div>
 <h4>Key model</h4><p>One bar (or number line) and a part-whole model: one whole split into equal parts.</p>
 <h4>Avoid</h4><p>Different denominators; insisting on simplifying.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, add, times, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions: 1/5, 2/5, 3/5, 4/5.</li><li>Denominator = number of equal parts: 7 parts, 2 shaded.</li><li>Improper fractions: 6/5 is more than 1.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student thinks the parts change size when you add, stay here. Fold two identical strips into quarters; shade 1/4 on each; combine to show 1/4 + 1/4 = 2/4 of one whole (TA pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts (add these)</li><li><b>denominator</b> = parts in one whole (stays the same)</li><li><b>mixed number</b> = wholes and a fraction</li></ul>
@@ -108,7 +108,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“When the denominators are the same, I add the numerators.”</p><h4>Support</h4><p>Fraction strips and coloured pencils for shading.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Fold a strip to show 1/2 and 1/4.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards for the shapes row.")
 L["learn_guide"] = _gd(point="Same-size parts: add how many, keep the part size.", ell="Pre-teach 3 words only: numerator, denominator, mixed number. Say the unit: “2 sevenths”.",
                        student="“When the denominators are the same, I add the numerators.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: shade on one bar before writing anything. Keep the bar visible.")

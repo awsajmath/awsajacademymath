@@ -19,16 +19,16 @@ L = dict(
     ican="I can subtract fractions with the same denominator.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 13",
-    warm_domains=["Fractions", "Subtract", "Times", "Measure"],
+    warm_domains=["Data", "Subtract", "Times", "Time"],
     warm=[
-        dict(low=dict(q=f'{E((1, 5), "+", (2, 5), "=", (None, 5), fs=26)}', a="3/5", slide="1/5 + 2/5 = ___"),
-             high=dict(q=f'{E((5, 8), "+", (2, 8), "=", (None, 8), fs=26)}', a="7/8", slide="5/8 + 2/8 = ___")),
-        dict(low=dict(q=f'<p class="big">9 − 3 = {SBOX}</p>', a="6", slide="9 − 3 = ___"),
-             high=dict(q=f'<p class="big">75 − 20 = {SBOX}</p>', a="55", slide="75 − 20 = ___")),
+        dict(low=dict(q=f'Chart: sunny 12 days, rainy 3 days. How many more sunny days?<p class="big">{SBOX}</p>', a="9", slide="Chart: sunny 12 days, rainy 3 days. How many more sunny days?"),
+             high=dict(q=f'Chart: sunny 18, cloudy 7, windy 5. How many days in all?<p class="big">{SBOX}</p>', a="30", slide="Chart: sunny 18, cloudy 7, windy 5. How many days in all?")),
+        dict(low=dict(q=f'<p class="big">72 − 35 = {SBOX}</p>', a="37", slide="72 − 35 = ___"),
+             high=dict(q=f'<p class="big">603 − 278 = {SBOX}</p>', a="325", slide="603 − 278 = ___")),
         dict(low=dict(q=f'<p class="big">5 × 3 = {SBOX}</p>', a="15", slide="5 × 3 = ___"),
              high=dict(q=f'<p class="big">7 × 4 = {SBOX}</p>', a="28", slide="7 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">1 l = {SBOX} ml</p>', a="1,000", slide="1 litre = ___ ml"),
-             high=dict(q=f'Half of 1 litre.<p class="big">{SBOX} ml</p>', a="500", slide="Half of 1 litre = ___ ml")),
+        dict(low=dict(q=f'Quarter past 4.<p class="big">4:{SBOX}</p>', a="15", slide="Quarter past 4 = 4:___"),
+             high=dict(q=f'The minute hand points to 7. It is<p class="big">8:{SBOX}</p>', a="35", slide="The minute hand points to 7. It is 8:___")),
     ],
     prereq=[
         dict(q=f'{E((3, 7), "+", (2, 7), "=", (None, 7), fs=28)}', a="5/7", slide="3/7 + 2/7 = ___"),
@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the denominator names the part size and never changes (5/8 − 3/8 = 2/8, not 2/0). Show it as take away (cross out), difference (compare) and part-whole.</div>
 <h4>Key model</h4><p>Bar model or folded paper strip; number line for counting back.</p>
 <h4>Avoid</h4><p>Subtracting from whole or mixed numbers, or different denominators. They come later.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, subtract, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add same-denominator fractions: 3/7 + 2/7 = 5/7.</li><li>Take away: cross out 3 of 4 parts, 1 left.</li><li>The numerator tells how many parts.</li></ul>
 <div class="dnm"><b>Gate:</b> if students subtract the denominators too (2/0), stop and run the TA pre-teach: cross out parts on a bar and complete the “sixths subtract sixths” stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts (subtract these)</li><li><b>denominator</b> = the size of the parts (stays the same)</li><li><b>difference</b> = how much more one is than the other</li></ul>
@@ -105,7 +105,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ sixths subtract ___ sixths is ___ sixths.”</p><h4>Support</h4><p>Paper strips to fold, fraction strips and a number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade a strip for the fraction questions.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face for the time row.")
 L["learn_guide"] = _gd(point="Subtract the numerators; the denominator stays the same.", ell="Pre-teach: numerator, denominator, difference. Stem: “___ eighths subtract ___ eighths is ___ eighths.”",
                        student="“The denominators are the same, so I subtract the numerators.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fold a paper strip into eighths and physically cross out parts.")

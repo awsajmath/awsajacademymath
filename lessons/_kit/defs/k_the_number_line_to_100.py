@@ -3,9 +3,10 @@ Sources: WRM Y1 Summer Block 4 (Place value within 100) Step 4 teaching slides, 
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: big number lines in 1s and 10s
 with write-in boxes under missing marks, arrows to read, and a 0 to 100 line with the midpoint 50."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, _gd
 from defs._g2_numberline import nl
-from defs._k_w09 import trk, fr, frs, TF
+from defs._k_w09 import tfn, trk, fr, frs, TF
 
 
 def ones(a, b, miss, W=420, fs=28):
@@ -29,16 +30,16 @@ L = dict(
     ican="I can find numbers on a number line to 100.",
     ccss="K.CC.A.2, 1.NBT.A.1",
     wrm="WRM Year 1 · Summer Block 4 · Step 4",
-    warm_domains=["Count", "Bonds", "Tens", "Shape"],
+    warm_domains=["Count", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">66, 67, 68, {SBOX}</p>', a="69", slide="66, 67, 68, ___"),
-             high=dict(q=f'What comes <b>before</b> 90?<p class="big">{SBOX}</p>', a="89", slide="What comes before 90?")),
-        dict(low=dict(q=f'<p class="big">2 + 8 = {SBOX}</p>', a="10", slide="2 + 8 = ___"),
-             high=dict(q=f'<p class="big">10 − 6 = {SBOX}</p>', a="4", slide="10 − 6 = ___")),
-        dict(low=dict(q=f'<p class="big">3 tens = {SBOX}</p>', a="30", slide="3 tens = ___"),
-             high=dict(q=f'<p class="big">{SBOX} tens = 80</p>', a="8", slide="___ tens = 80")),
-        dict(low=dict(q=f'How many corners?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many corners does a triangle have?"),
-             high=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides.")),
+        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="How many dots?"),
+             high=dict(q=f'How many?<div class="vis">{tfn(13, cell=24)}</div>', a="13", slide="How many counters?")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([10, 16])}', a="16", slide="Which is bigger: 10 or 16?"),
+             high=dict(q=f'Circle the <b>smallest</b> number.{choices([29, 19, 21])}', a="19", slide="Which is smallest: 29, 19 or 21?")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+             high=dict(q=f'Circle the <b>square</b>.<div class="vis">{wshapes("rect", "square", "tri")}</div>', a="the square (2nd shape)", slide="Circle the square.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(110, 200)}</div>', a="the bottom line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(170, 100, 170)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([68, 69, None, None], cell=50, h=48, fs=24)}</div>', a="70, 71", slide="68, 69, ___, ___"),
@@ -100,7 +101,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count on in 1s from a number you know; slow down at a ten (79, 80, 81). On 0 to 100, find 50 first, then decide left or right.</div>
 <h4>Key model</h4><p>A labelled number line (and a bead string), then a 0 to 100 line with the midpoint.</p>
 <h4>Avoid</h4><p>Guessing without counting on. Treating estimates as exact.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, bonds, tens, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 68, 69, 70, 71.</li><li>Cross a ten: after 79 is 80.</li><li>Read a short number line: the missing mark is 28.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting breaks at a ten (79, 70, 71), stay here. Run the TA pre-teach: chalk line 25 to 35, jump in 1s across 29, 30, 31.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>mark</b> = a small line for one number</li><li><b>midpoint</b> = the middle (50 on 0 to 100)</li></ul>
@@ -117,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The first number is ___. The last number is ___. It goes up in ___.” “___ is left / right of 50.”</p><h4>Support</h4><p>A 0 to 100 line, a bead string and a hundred square on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count the dots and counters; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 1s across 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
         watch="Writing 610. Response: “After 69 comes seventy.”"),

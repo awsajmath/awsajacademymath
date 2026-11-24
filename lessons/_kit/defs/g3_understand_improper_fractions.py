@@ -18,10 +18,10 @@ L = dict(
     ican="I can count equal parts past 1 whole and name an improper fraction.",
     ccss="3.NF.A.1, 3.NF.A.3.C",
     wrm="WRM Year 4 · Spring Block 3 · Step 6",
-    warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+    warm_domains=["Data", "Add and subtract", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'{xeq([(3, 3), "=", "box", "whole"], fs=28, write=True)}', a="1", slide="3/3 = ___ whole"),
-             high=dict(q=f'Write &lt; or &gt;. {xeq([M(2, 3, 5), "o", M(2, 1, 5)], fs=28, write=True)}', a="2 3/5 > 2 1/5", slide="Write < or >: 2 3/5 ○ 2 1/5")),
+        dict(low=dict(q=f'Class vote: dates 9, figs 6. How many more chose dates?<p class="big">{SBOX}</p>', a="3", slide="Class vote: dates 9, figs 6. How many more chose dates?"),
+             high=dict(q=f'Class vote: red 7, blue 5, green 8. How many votes in all?<p class="big">{SBOX}</p>', a="20", slide="Class vote: red 7, blue 5, green 8. How many votes in all?")),
         dict(low=dict(q=f'<p class="big">57 + 26 = {SBOX}</p>', a="83", slide="57 + 26 = ___"),
              high=dict(q=f'<p class="big">506 − 248 = {SBOX}</p>', a="258", slide="506 − 248 = ___")),
         dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> “greater than OR equal to”: 5/5 is improper too. The denominator is the parts in ONE whole, not the number of wholes.</div>
 <h4>Key model</h4><p>Equal parts across whole bars, then a double number line (mixed on top, improper below).</p>
 <h4>Avoid</h4><p>A formal conversion rule (next steps). Build it from the picture.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thirds in 1 whole: 3.</li><li>n/n = 1 whole: 4/4 = 1.</li><li>Count in unit fractions: 1/4, 2/4, 3/4, 4/4.</li></ul>
 <div class="dnm"><b>Gate:</b> if n/n = 1 whole is not secure, stay here. Run the TA pre-teach: count in thirds and fifths on a line to 3/3 and 5/5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = top the same as or greater than the bottom</li><li><b>numerator</b> = top, how many parts</li><li><b>denominator</b> = bottom, parts in 1 whole</li></ul>

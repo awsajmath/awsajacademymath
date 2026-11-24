@@ -36,16 +36,16 @@ L = dict(
     ican="I can put fractions in order from smallest to greatest.",
     ccss="4.NF.A.2",
     wrm="WRM Year 5 · Autumn Block 4 · Step 7",
-    warm_domains=["Compare", "Times", "Equivalent", "Subtract"],
+    warm_domains=["Place value", "Money", "Shapes", "Subtract"],
     warm=[
-        dict(low=dict(q=f'Write &lt;, &gt; or =. {xeq([(3, 8), O, (5, 8)], fs=26)}', a="3/8 < 5/8", slide="Write <, > or =: 3/8 ○ 5/8"),
-             high=dict(q=f'Write &lt;, &gt; or =. {xeq([(3, 5), O, (7, 10)], fs=26)}', a="3/5 < 7/10 (6/10 < 7/10)", slide="Write <, > or =: 3/5 ○ 7/10")),
-        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">12 × 5 = {SBOX}</p>', a="60", slide="12 × 5 = ___")),
-        dict(low=dict(q=f'Complete. {xeq([(1, 2), "=", (None, 8)], fs=26)}', a="4/8", slide="1/2 = ___/8"),
-             high=dict(q=f'Complete. {xeq([(3, 4), "=", (None, 20)], fs=26)}', a="15/20", slide="3/4 = ___/20")),
-        dict(low=dict(q=f'<p class="big">63 − 28 = {SBOX}</p>', a="35", slide="63 − 28 = ___"),
-             high=dict(q=f'<p class="big">504 − 267 = {SBOX}</p>', a="237", slide="504 − 267 = ___")),
+        dict(low=dict(q=f'How many hundreds are in 2,400?<p class="big">{SBOX}</p>', a="24", slide="How many hundreds are in 2,400? ___"),
+             high=dict(q=f'How many thousands are in 53,000?<p class="big">{SBOX}</p>', a="53", slide="How many thousands are in 53,000? ___")),
+        dict(low=dict(q=f'A $5 bill, a $1 bill and 3 dimes.<p class="big">${SBOX} and {SBOX}¢</p>', a="$6 and 30¢", slide="A $5 bill, a $1 bill and 3 dimes = $___ and ___¢"),
+             high=dict(q=f'A book is $6 and 40¢. Pay with $10. How much change?<p class="big">${SBOX} and {SBOX}¢</p>', a="$3 and 60¢", slide="A book is $6 and 40¢. Pay with $10. How much change? $___ and ___¢")),
+        dict(low=dict(q=f'How many vertices does an octagon have?<p class="big">{SBOX}</p>', a="8", slide="How many vertices does an octagon have? ___"),
+             high=dict(q=f'Sides in all: 4 squares and 2 triangles.<p class="big">{SBOX}</p>', a="22 (16 + 6)", slide="Sides in all: 4 squares and 2 triangles. ___")),
+        dict(low=dict(q=f'<p class="big">621 − 354 = {SBOX}</p>', a="267", slide="621 − 354 = ___"),
+             high=dict(q=f'<p class="big">9,040 − 5,186 = {SBOX}</p>', a="3,854", slide="9,040 − 5,186 = ___")),
     ],
     prereq=[
         dict(q=f'Which is greater?{choices(["3/12", "9/12"])}', a="9/12", slide="Which is greater: 3/12 or 9/12?"),
@@ -130,7 +130,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> convert first, then order. Dexter orders by the raw denominators (1/10 &gt; 2/5 &gt; 1/2), which is exactly backwards.</div>
 <h4>Key model</h4><p>A 0 to 1 number line and aligned bars to place each fraction.</p>
 <h4>Avoid</h4><p>Ordering before converting. Fractions greater than 1 (next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: compare, times, equivalent fractions, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, money, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare two fractions: 9/12 &gt; 3/12.</li><li>Equivalent fractions: 1/5 = 4/20.</li><li>Ascending = smallest first.</li></ul>
 <div class="dnm"><b>Gate:</b> ordering unit fractions and same-denominator fractions must be secure. Run the TA pre-teach: 3/8, 1/8, 5/8, 7/8, 2/8 ascending, then 1/5, 1/7, 1/8, 1/4, 1/3 descending with bars.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>order</b> = put in a line by size</li><li><b>ascending</b> = smallest to greatest</li><li><b>descending</b> = greatest to smallest</li></ul>
@@ -149,7 +149,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“In ascending order: ___, ___, ___. The smallest is ___.”</p><h4>Support</h4><p>Number lines, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have play money for the money row.")
 for p, g in zip(L["prereq"], [
     _gd(point="Same denominator: compare the numerators.", say="“Same size parts. Which has more?”", ell="Frame: “9/12 is greater than 3/12.”",
         tier2="Draw two twelfths bars.", watch="Choosing 3/12. “Count the parts: 9 is more than 3.”",

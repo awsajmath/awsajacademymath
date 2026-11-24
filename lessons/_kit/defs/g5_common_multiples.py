@@ -15,16 +15,16 @@ L = dict(
     ican="I can find common multiples of two numbers: the numbers that are in both times tables.",
     ccss="4.OA.B.4, 6.NS.B.4",
     wrm="WRM Year 6 · Autumn Block 2 · Step 3",
-    warm_domains=["Times", "Divide", "Factors", "Place value"],
+    warm_domains=["Place value", "Add", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {BOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 6 = {BOX}</p>', a="72", slide="12 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">63 ÷ 7 = {BOX}</p>', a="9", slide="63 ÷ 7 = ___"),
-             high=dict(q=f'<p class="big">144 ÷ 12 = {BOX}</p>', a="12", slide="144 ÷ 12 = ___")),
-        dict(low=dict(q=f'Is 5 a factor of 35?{choices(["Yes", "No"])}', a="Yes: 5 × 7 = 35", slide="Is 5 a factor of 35?"),
-             high=dict(q=f'<p class="frame">A common factor of 12 and 18 is {SBOX}</p>', a="1, 2, 3 or 6", slide="Name a common factor of 12 and 18.")),
-        dict(low=dict(q=f'<p class="frame">4,690 rounded to the nearest 10 is {SBOX}</p>', a="4,690", slide="Round 4,690 to the nearest 10."),
+        dict(low=dict(q=f'<p class="frame">4,683 rounded to the nearest 10 is {SBOX}</p>', a="4,680", slide="Round 4,683 to the nearest 10."),
              high=dict(q=f'<p class="frame">6,941 rounded to the nearest 1,000 is {SBOX}</p>', a="7,000", slide="Round 6,941 to the nearest 1,000.")),
+        dict(low=dict(q=f'<p class="big">6,850 − 2,400 = {BOX}</p>', a="4,450", slide="6,850 − 2,400 = ___"),
+             high=dict(q=f'<p class="big">24,350 + 18,775 = {BOX}</p>', a="43,125", slide="24,350 + 18,775 = ___")),
+        dict(low=dict(q=f'<p class="big">⅗ − ⅖ = {BOX}</p>', a="⅕", slide="⅗ − ⅖ = ___"),
+             high=dict(q=f'<p class="big">1⅗ + ⅘ = {BOX}</p>', a="2⅖", slide="1⅗ + ⅘ = ___")),
+        dict(low=dict(q=f'<p class="frame">90 minutes = {SBOX} hour {SBOX} minutes</p>', a="1 hour 30 minutes", slide="90 minutes = ___ hour ___ minutes"),
+             high=dict(q=f'Lunch is at 11:45. It is now 10:58. How many minutes until lunch?<p class="big">{BOX} minutes</p>', a="47", slide="Lunch is at 11:45. It is now 10:58. How many minutes until lunch?")),
     ],
     prereq=[
         dict(q=f'<p class="frame">7, 14, {SBOX}, 28, 35</p>', a="21", slide="7, 14, ___, 28, 35"),
@@ -106,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the product is a common multiple but not always the first (4 and 6: 12 comes before 24). Common multiples never run out.</div>
 <h4>Key model</h4><p>Hundred square (shade one, ring the other) → two rows of multiples → Venn overlap.</p>
 <h4>Avoid</h4><p>Just multiplying the two numbers. Mixing up factor and multiple.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, factors, rounding.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>7, 14, 21, 28, 35.</li><li>24 is a multiple of 6.</li><li>12 is a multiple of 3 (not a factor).</li></ul>
 <div class="dnm"><b>Gate:</b> students must count on in steps fluently. If not, use the times table square for every list.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = in the times table</li><li><b>common multiple</b> = in both times tables</li><li><b>least common multiple</b> = the first one</li></ul>
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“The multiples of ___ are ___.” “___ is a common multiple of ___ and ___ because ___.”</p><h4>Support</h4><p>Times table square, hundred square, cubes.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a number line and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 7s.", say="“What comes after 14 in the 7s?”",
         ell="Choral count in 7s with fingers.", tier2="Times table square: the 7 row.",

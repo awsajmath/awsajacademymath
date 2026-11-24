@@ -22,16 +22,16 @@ L = dict(
     ican="I can choose × or ÷ to solve a word problem and explain my answer.",
     ccss="4.OA.A.2, 4.OA.A.3",
     wrm="WRM Year 5 · Spring Block 1 · Step 11",
-    warm_domains=["Times", "Divide", "Multiply", "Subtract"],
+    warm_domains=["Fractions", "Time", "Shapes", "Subtract"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
-             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">35 ÷ 5 = {SBOX}</p>', a="7", slide="35 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
-        dict(low=dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___"),
-             high=dict(q=f'<p class="big">214 × 4 = {SBOX}</p>', a="856", slide="214 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">90 − 37 = {SBOX}</p>', a="53", slide="90 − 37 = ___"),
-             high=dict(q=f'<p class="big">500 − 263 = {SBOX}</p>', a="237", slide="500 − 263 = ___")),
+        dict(low=dict(q=f'5 equal parts. 3 are shaded. What fraction is not shaded?<p class="big">{SBOX}</p>', a="2/5", slide="5 equal parts. 3 are shaded. What fraction is not shaded? ___"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">3/3 ◯ 6/6</p>', a="3/3 = 6/6 (both are 1 whole)", slide="Write <, > or =: 3/3 ○ 6/6")),
+        dict(low=dict(q=f'It is 11:50. Prayer is at 12:05. How many minutes to wait?<p class="big">{SBOX} minutes</p>', a="15", slide="It is 11:50. Prayer is at 12:05. How many minutes to wait? ___ minutes"),
+             high=dict(q=f'It is 11:38. Prayer is at 12:05. How many minutes to wait?<p class="big">{SBOX} minutes</p>', a="27", slide="It is 11:38. Prayer is at 12:05. How many minutes to wait? ___ minutes")),
+        dict(low=dict(q=f'Is a triangle a quadrilateral?{choices(["Yes", "No"])}', a="No: a triangle has 3 sides", slide="Is a triangle a quadrilateral?"),
+             high=dict(q=f'A shape has 4 sides. Is it always a rectangle?{choices(["Yes", "No"])}', a="No: for example a rhombus or a trapezoid", slide="A shape has 4 sides. Is it always a rectangle?")),
+        dict(low=dict(q=f'<p class="big">913 − 467 = {SBOX}</p>', a="446", slide="913 − 467 = ___"),
+             high=dict(q=f'<p class="big">7,005 − 2,368 = {SBOX}</p>', a="4,637", slide="7,005 − 2,368 = ___")),
     ],
     prereq=[
         dict(q=f'4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷.{OP}', a="× (4 × 6 = 24 sweets)",
@@ -123,7 +123,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> choose × or ÷ from the structure, then answer the real question. 153 r 3 is not an answer: say what it means (153 bags, 3 sweets left).</div>
 <h4>Key model</h4><p>The bar model: whole known and parts unknown, divide; one part repeated, multiply. A Know → Operation → Answer plan for 2-step problems.</p>
 <h4>Avoid</h4><p>Do not re-teach column × or short ÷ from scratch. Teach the choice.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, multiply, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Choose × from a story (4 bags of 6).</li><li>Short division: 84 ÷ 4 = 21.</li><li>Division with a remainder: 26 ÷ 4 = 6 r 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot yet choose × or ÷ from a story, run the TA pre-teach first: “What do you know? What operation is needed?” before any calculating. Use small numbers (60 ÷ 4) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = the sign you choose: ×, ÷, + or −</li><li><b>remainder</b> = the amount left over</li><li><b>altogether</b> = the total</li></ul>
@@ -142,7 +142,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“I know ___ and ___, so I will ___ (× or ÷).”</p><h4>Support</h4><p>Times table square, place value counters, × and ÷ operation cards.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have a clock ready for the time row.")
 for p, g in zip(L["prereq"], [
     _gd(point="Equal groups, find the total: multiply.", say="“Are we finding a total or sharing?”",
         ell="Point to the × card or the ÷ card before speaking. Frame: “I will multiply because there are 4 equal bags.”",

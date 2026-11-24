@@ -14,12 +14,12 @@ L = dict(
     ican="I can add two 2-digit numbers: ones with ones, tens with tens.",
     ccss="1.NBT.C.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 15",
-    warm_domains=["Number", "Bonds", "Measure", "Shapes"],
+    warm_domains=["Time", "Data", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(3, 4)}</div> {SBOX}', a="34", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 more than 46 is {SBOX}</p>', a="56", slide="10 more than 46 is ___")),
-        dict(low=dict(q=f'<p class="big">6 + {SBOX} = 10</p>', a="4", slide="6 + ___ = 10"),
-             high=dict(q=f'<p class="big">30 + {SBOX} = 100</p>', a="70", slide="30 + ___ = 100")),
+        dict(low=dict(q=f'What day comes before <b>Monday</b>?{choices(["Sunday", "Tuesday"])}', a="Sunday", slide="What day comes before Monday? Sunday or Tuesday?"),
+             high=dict(q=f'2 hours after 8 o’clock is<p class="big">{SBOX} o’clock</p>', a="10 o’clock", slide="2 hours after 8 o’clock is ___ o’clock")),
+        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✗ ✓ ✓ ✗ ✓ ✓ ✗ ✓ ✓</p>', a="6", slide="Class vote. How many ✓? ✗ ✓ ✓ ✗ ✓ ✓ ✗ ✓ ✓"),
+             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✗ ✓ ✓ ✗ ✓</p>', a="✓ (5 ✓, 4 ✗)", slide="Which has more votes, ✓ or ✗? ✓ ✗ ✓ ✗ ✗ ✓ ✓ ✗ ✓")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
@@ -88,7 +88,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> like with like. Ones with ones, tens with tens, then recombine. In this step the ones stay under 10, so there is no exchange.</div>
 <h4>Key model</h4><p>Base 10 set out in a Tens / Ones chart.</p>
 <h4>Avoid</h4><p>The column method with carrying, and any example where the ones make 10 or more. That is the next step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, bonds, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 42 is 4 tens and 2 ones.</li><li>Add tens: 3 tens + 4 tens = 7 tens.</li><li>Add a multiple of 10: 42 + 30 = 72.</li></ul>
 <div class="dnm"><b>Gate:</b> if adding tens to tens (3 tens + 4 tens, 30 + 40) is shaky, stop and run the TA pre-teach first: make 42, then add 3 tens to get 72.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = a rod worth ten</li><li><b>ones</b> = single cubes</li><li><b>altogether</b> = the total</li></ul>

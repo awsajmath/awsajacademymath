@@ -20,16 +20,16 @@ L = dict(
     ican="I can find 1, 10, 100 or 1,000 more or less than a number.",
     ccss="2.NBT.B.8, 4.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 8",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Data", "Times", "Time"],
     warm=[
-        dict(low=dict(q=f'Count in 1,000s.<p class="big">2,000, 3,000, {SBOX}</p>', a="4,000", slide="Count in 1,000s: 2,000, 3,000, ___"),
-             high=dict(q=f'What is the <b>7</b> worth in 3,724?{choices([7, 70, 700])}', a="700", slide="What is the 7 worth in 3,724?  7, 70 or 700?")),
-        dict(low=dict(q=f'<p class="big">70 + 20 = {SBOX}</p>', a="90", slide="70 + 20 = ___"),
-             high=dict(q=f'<p class="big">340 + 200 = {SBOX}</p>', a="540", slide="340 + 200 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">4 × 100 = {SBOX}</p>', a="400", slide="4 × 100 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 m", "1 km"])}', a="1 km", slide="Which is longer: 1 m or 1 km?"),
-             high=dict(q=f'<p class="big">1 km = {SBOX} m</p>', a="1,000", slide="1 km = ___ m")),
+        dict(low=dict(q=f'<p class="big">5/7 − 2/7 = {SBOX}</p>', a="3/7", slide="5/7 − 2/7 = ___"),
+             high=dict(q=f'<p class="big">1 − 5/8 = {SBOX}</p>', a="3/8", slide="1 − 5/8 = ___")),
+        dict(low=dict(q=f'Class vote: lions 13, camels 8. How many more chose lions?<p class="big">{SBOX}</p>', a="5", slide="Class vote: lions 13, camels 8. How many more chose lions?"),
+             high=dict(q=f'Class vote: lions 13, camels 8, falcons 11. How many votes in all?<p class="big">{SBOX}</p>', a="32", slide="Class vote: lions 13, camels 8, falcons 11. How many votes in all?")),
+        dict(low=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___"),
+             high=dict(q=f'<p class="big">8 × 8 = {SBOX}</p>', a="64", slide="8 × 8 = ___")),
+        dict(low=dict(q=f'Quarter past 2.<p class="big">2:{SBOX}</p>', a="15", slide="Quarter past 2 = 2:___"),
+             high=dict(q=f'The minute hand points to 11. It is<p class="big">9:{SBOX}</p>', a="55", slide="The minute hand points to 11. It is 9:___")),
     ],
     prereq=[
         dict(q=f'How many <b>hundreds</b> are in 3,615?<p class="big">{SBOX}</p>', a="6", slide="How many hundreds are in 3,615?"),
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> change only the matching column, and watch for an exchange when the column is 9 (or 0 for less).</div>
 <h4>Key model</h4><p>The Th | H | T | O place value chart with counters: add or take away one counter in the matching column.</p>
 <h4>Avoid</h4><p>Teaching it as written column addition or subtraction. Never give the rule “only one digit ever changes”: it fails on 100 more than 4,907 = 5,007.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a 4-digit number in a chart: 3,615 has 6 hundreds.</li><li>10 more or less to 1,000: 10 more than 132 is 142.</li><li>Exchange: ten tens make one hundred.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say how many hundreds or tens are in a 4-digit number, stay here. Run the WR TA Pre-teach and build the number in the chart before finding more or less.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column</b> = a place: thousands, hundreds, tens or ones</li><li><b>more / less</b> = add / take away one counter</li><li><b>exchange</b> = swap 10 for 1 in the next column</li></ul>
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ more than ___ is ___. The ___ column changed.”</p><h4>Support</h4><p>A Th | H | T | O chart and place value counters on every table.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 3,724 and 340 + 200.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and a clock face.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a 4-digit number: 3,615 has 6 hundreds.", say="“How many thousands, hundreds, tens and ones in 3,615?”",
         ell="Point to each digit and say its column name: “thousands, hundreds, tens, ones”.", tier2="Build 3,615 with counters on a chart, column by column.",

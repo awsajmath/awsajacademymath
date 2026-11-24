@@ -15,12 +15,12 @@ L = dict(
     ican="I can subtract a 2-digit number: ones from ones, tens from tens.",
     ccss="1.NBT.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 17",
-    warm_domains=["Number", "Subtract", "Measure", "Shapes"],
+    warm_domains=["Data", "Money", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count back in 10s.<p class="big">80, 70, 60, {SBOX}</p>', a="50", slide="Count back in 10s: 80, 70, 60, ___"),
-             high=dict(q=f'<p class="big">10 less than 56 is {SBOX}</p>', a="46", slide="10 less than 56 is ___")),
-        dict(low=dict(q=f'<p class="big">9 − 4 = {SBOX}</p>', a="5", slide="9 − 4 = ___"),
-             high=dict(q=f'<p class="big">15 − 3 = {SBOX}</p>', a="12", slide="15 − 3 = ___")),
+        dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓</p>', a="5", slide="Class vote. How many ✗? ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓"),
+             high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗</p>', a="✗ (3 ✗, 5 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗")),
+        dict(low=dict(q=f'Which coin is worth 1 cent?{choices(["a penny", "a nickel"])}', a="a penny", slide="Which coin is worth 1 cent: a penny or a nickel?"),
+             high=dict(q=f'Which is more money?{choices(["1 dime", "12 pennies"])}', a="12 pennies (12 cents)", slide="Which is more money: 1 dime or 12 pennies?")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(5)}</div> {SBOX} cubes', a="5 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>circle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the circle (left)", slide="Circle the circle."),
@@ -89,7 +89,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> make only the first number (the whole). Ones first. Say the value: 3 tens is 30.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart; cross out what is taken away.</p>
 <h4>Avoid</h4><p>Any example where the ones cannot be taken away. That needs an exchange (the next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, money, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract ones: 8 − 7 = 1.</li><li>Subtract ones from a 2-digit number: 48 − 7 = 41.</li><li>Subtract a multiple of 10: 58 − 20 = 38.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot subtract a multiple of 10 (58 − 20), stay here. Run the TA pre-teach first: build 58, remove 2 tens, say “5 tens − 2 tens = 3 tens.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subtract</b> = take away</li><li><b>tens</b> = groups of ten</li><li><b>ones</b> = single cubes</li></ul>

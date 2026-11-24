@@ -22,16 +22,16 @@ L = dict(
     ican="I can multiply by 3 using equal groups of 3.",
     ccss="2.OA.C.4, 3.OA.A.1, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 6",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Shapes", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 5s.<p class="big">10, 15, 20, {SBOX}</p>', a="25", slide="Count in 5s: 10, 15, 20, ___"),
-             high=dict(q=f'Count back in 10s.<p class="big">90, 80, 70, {SBOX}</p>', a="60", slide="Count back in 10s: 90, 80, 70, ___")),
+        dict(low=dict(q=f'<p class="big">8 tens and 1 one = {SBOX}</p>', a="81", slide="8 tens and 1 one = ___"),
+             high=dict(q=f'<p class="big">400 + 9 = {SBOX}</p>', a="409", slide="400 + 9 = ___")),
         dict(low=dict(q=f'<p class="big">8 + 5 = {SBOX}</p>', a="13", slide="8 + 5 = ___"),
              high=dict(q=f'<p class="big">26 + 7 = {SBOX}</p>', a="33", slide="26 + 7 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 4 = {SBOX}</p>', a="20", slide="5 × 4 = ___"),
-             high=dict(q=f'<p class="big">10 × 7 = {SBOX}</p>', a="70", slide="10 × 7 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} faces.', a="6", slide="A cube has ___ faces.")),
         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes")),
+             high=dict(q=f'An apple is about…{choices(["100 g", "100 kg"])}', a="100 g", slide="An apple is about 100 g or 100 kg?")),
     ],
     prereq=[
         dict(q=f'Count in 3s.<p class="big">3, 6, 9, {SBOX}</p>', a="12", slide="Count in 3s: 3, 6, 9, ___"),
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> “lots of 3” = repeated addition of 3 = ___ × 3. The answer is the total, not the number of groups.</div>
 <h4>Key model</h4><p>Equal groups of 3, an array of 3s, a number line with jumps of 3, a bar model of 3s.</p>
 <h4>Avoid</h4><p>Drilling the whole 3 times-table for recall (that is a later step). Treating 6 × 3 and 3 × 6 as different amounts.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s: 3, 6, 9, 12.</li><li>Equal groups: how many groups of 3?</li><li>Repeated addition: 3 + 3 + 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child counts the starting number (says 3, 4, 5…) they are counting in 1s, not 3s. Fix this on the number line before the worksheet (TA pre-teach: count on and back in 3s).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>lots of / groups of</b> = the same amount again and again</li><li><b>multiply by 3</b> = make lots of 3</li><li><b>altogether</b> = the total</li></ul>
@@ -121,7 +121,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ equal groups of 3.” “3 + 3 + 3 … = ___, so ___ × 3 = ___.” “Each jump is 3. ___ jumps is ___ × 3.”</p><h4>Support</h4><p>Counters, cubes and a 0 to 30 number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 5s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a cube and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 3s.", say="“3, 6, 9… keep going.”",
         ell="Point to each number as the class says it together. Frame: “After 9 comes ___.”",

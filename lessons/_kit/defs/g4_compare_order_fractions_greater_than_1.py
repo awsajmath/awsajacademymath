@@ -31,16 +31,16 @@ L = dict(
     ican="I can compare and order fractions greater than 1.",
     ccss="4.NF.A.2",
     wrm="WRM Year 5 · Autumn Block 4 · Step 8",
-    warm_domains=["Times", "Add", "Mixed numbers", "Compare"],
+    warm_domains=["Time", "Add", "Measure", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 3 = {SBOX}</p>', a="18", slide="6 × 3 = ___"),
-             high=dict(q=f'<p class="big">16 × 2 = {SBOX}</p>', a="32", slide="16 × 2 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 47 = {SBOX}</p>', a="83", slide="36 + 47 = ___"),
-             high=dict(q=f'<p class="big">458 + 276 = {SBOX}</p>', a="734", slide="458 + 276 = ___")),
-        dict(low=dict(q=f'{xeq([("m", 1, 2, 5), "=", (None, 5)], fs=26)}', a="7/5", slide="1 2/5 = ___/5"),
-             high=dict(q=f'{xeq([("m", 3, 1, 4), "=", (None, 4)], fs=26)}', a="13/4", slide="3 1/4 = ___/4")),
-        dict(low=dict(q=f'Write &lt;, &gt; or =. {xeq([(2, 7), O, (5, 7)], fs=26)}', a="2/7 < 5/7", slide="Write <, > or =: 2/7 ○ 5/7"),
-             high=dict(q=f'Write &lt;, &gt; or =. {xeq([(2, 3), O, (3, 5)], fs=26)}', a="2/3 > 3/5 (10/15 > 9/15)", slide="Write <, > or =: 2/3 ○ 3/5")),
+        dict(low=dict(q=f'Football practice is 1 hour. It starts at 3:30. It ends at<p class="big">{SBOX}</p>', a="4:30", slide="Football practice is 1 hour. It starts at 3:30. It ends at ___"),
+             high=dict(q=f'Football practice is 1 hour 15 minutes. It starts at 3:50. It ends at<p class="big">{SBOX}</p>', a="5:05", slide="Football practice is 1 hour 15 minutes. It starts at 3:50. It ends at ___")),
+        dict(low=dict(q=f'<p class="big">278 + 564 = {SBOX}</p>', a="842", slide="278 + 564 = ___"),
+             high=dict(q=f'<p class="big">5,876 + 2,349 = {SBOX}</p>', a="8,225", slide="5,876 + 2,349 = ___")),
+        dict(low=dict(q=f'A square has sides of 8 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="32 cm", slide="A square has sides of 8 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 23 m by 17 m. Perimeter =<p class="big">{SBOX} m</p>', a="80 m", slide="A rectangle is 23 m by 17 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'How many vertices does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many vertices does a hexagon have? ___"),
+             high=dict(q=f'Sides in all: 3 triangles and 2 pentagons.<p class="big">{SBOX}</p>', a="19 (9 + 10)", slide="Sides in all: 3 triangles and 2 pentagons. ___")),
     ],
     prereq=[
         dict(q=f'Complete. {xeq([(7, 5), "=", (None, 10)], fs=26)}', a="14/10", slide="7/5 = ___/10"),
@@ -119,7 +119,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> only compare numerators once the denominators match. A bar shows the true size: 12/8 &lt; 12/5 although 12 = 12.</div>
 <h4>Key model</h4><p>Rows of whole bars of the same length, each cut by its own denominator.</p>
 <h4>Avoid</h4><p>Adding or subtracting the fractions (next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, mixed numbers, compare.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, measure, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent fractions by scaling: 7/5 = 14/10.</li><li>Wholes in an improper fraction: 9/4 = 2 1/4.</li><li>Same denominator: 9/7 &lt; 11/7.</li></ul>
 <div class="dnm"><b>Gate:</b> if equivalent fractions by scaling are not secure, the lesson stalls. Re-run the get-ready (3/8 = 9/24) and rehearse “× 2 on top and bottom keeps the same value.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = more than 1 whole, top greater than bottom</li><li><b>mixed number</b> = wholes and a fraction</li><li><b>compare the wholes</b> = more wholes is greater</li></ul>
@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is greater than ___ because ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have a clock ready for the time row.")
 for p, g in zip(L["prereq"], [
     _gd(point="Scale to an equivalent fraction: 7/5 = 14/10.", say="“Multiply top and bottom by the same number.”", ell="Say “times 2, times 2” pointing top and bottom.",
         tier2="Give the × 2 arrows.", watch="Writing 12/10 (adding 5). “We multiply, we never add.”",

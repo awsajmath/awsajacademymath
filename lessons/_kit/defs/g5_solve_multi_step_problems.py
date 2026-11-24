@@ -40,15 +40,15 @@ L = dict(
     ican="I can plan the steps to solve a word problem, and check that I answered the question.",
     ccss="4.OA.A.3",
     wrm="WRM Year 6 · Autumn Block 2 · Step 14",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Geometry", "Fractions"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 100.<p class="big">3,482 → {BOX}</p>', a="3,500", slide="Round 3,482 to the nearest 100."),
              high=dict(q=f'Round to the nearest 10,000.<p class="big">248,615 → {BOX}</p>', a="250,000", slide="Round 248,615 to the nearest 10,000.")),
-        dict(low=dict(q=f'<p class="big">356 + 245 = {BOX}</p>', a="601", slide="356 + 245 = ___"),
+        dict(low=dict(q=f'<p class="big">4,356 + 2,245 = {BOX}</p>', a="6,601", slide="4,356 + 2,245 = ___"),
              high=dict(q=f'<p class="big">7,003 − 2,648 = {BOX}</p>', a="4,355", slide="7,003 − 2,648 = ___")),
-        dict(low=dict(q=f'<p class="big">7 × 8 = {BOX}</p>', a="56", slide="7 × 8 = ___"),
-             high=dict(q=f'<p class="big">36 × 4 = {BOX}</p>', a="144", slide="36 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">½ of 30 = {BOX}</p>', a="15", slide="½ of 30 = ___"),
+        dict(low=dict(q=f'Is an 89° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="acute (less than 90°)", slide="Is an 89° angle acute, right or obtuse?"),
+             high=dict(q=f'Two angles make a right angle.<p class="big">34° + {BOX}° = 90°</p>', a="56°", slide="Two angles make a right angle. 34° + ___° = 90°")),
+        dict(low=dict(q=f'<p class="big">⅕ of 45 = {BOX}</p>', a="9", slide="⅕ of 45 = ___"),
              high=dict(q=f'<p class="big">¾ of 40 = {BOX}</p>', a="30", slide="¾ of 40 = ___")),
     ],
     prereq=[
@@ -120,7 +120,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> break the problem into ordered steps; each step's answer feeds the next. Stop only when you have answered the question that was asked.</div>
 <h4>Key model</h4><p>The step planner: a numbered box for each step, arrows to the next step, then a red Answer box with the unit.</p>
 <h4>Avoid</h4><p>Rushing to one calculation; stopping at a middle step (466 seats, not 35 spare); mixing units (m and cm).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× and ÷ methods: 55 × 6 = 330.</li><li>Choose the operation: “each box holds 6”, 4 boxes, so ×.</li><li>Convert units: 4 m = 400 cm.</li></ul>
 <div class="dnm"><b>Gate:</b> if × and ÷ methods are not secure, the calculating will swamp the planning. Run the TA pre-teach (846 ÷ 2 with place value counters), or allow a calculator so the focus stays on choosing the operation.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one part of the working</li><li><b>altogether</b> = add, the total</li><li><b>left / spare</b> = take away what is used</li></ul>

@@ -19,14 +19,14 @@ L = dict(
     ican="I can count in 3s and use the 3 times-table to multiply and divide.",
     ccss="2.OA.C.4, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 8",
-    warm_domains=["Number", "Add", "Times", "Time"],
+    warm_domains=["Number", "Add", "Money", "Time"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___"),
-             high=dict(q=f'Count in 5s.<p class="big">55, 60, 65, {SBOX}</p>', a="70", slide="Count in 5s: 55, 60, 65, ___")),
+        dict(low=dict(q=f'<p class="big">59 = {SBOX} tens {SBOX} ones</p>', a="5 tens 9 ones", slide="59 = ___ tens ___ ones"),
+             high=dict(q=f'<p class="big">706 = 700 + {SBOX}</p>', a="6", slide="706 = 700 + ___")),
         dict(low=dict(q=f'<p class="big">9 + 4 = {SBOX}</p>', a="13", slide="9 + 4 = ___"),
              high=dict(q=f'<p class="big">38 + 5 = {SBOX}</p>', a="43", slide="38 + 5 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 2 = {SBOX}</p>', a="8", slide="4 × 2 = ___"),
-             high=dict(q=f'<p class="big">7 × 5 = {SBOX}</p>', a="35", slide="7 × 5 = ___")),
+        dict(low=dict(q=f'2 dimes and 3 pennies = {SBOX}¢', a="23¢", slide="2 dimes and 3 pennies = ___¢"),
+             high=dict(q=f'A quarter and 2 dimes = {SBOX}¢', a="45¢", slide="A quarter and 2 dimes = ___¢")),
         dict(low=dict(q=f'Circle the <b>shorter</b> time.{choices(["1 minute", "1 hour"])}', a="1 minute", slide="Which is shorter: 1 minute or 1 hour?"),
              high=dict(q=f'<p class="big">half an hour = {SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
     ],
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count in 3s from a group, read the array both ways, and use × to find ÷ (6 × 3 = 18, so 18 ÷ 3 = 6). Use 10 × 3 to find bigger facts.</div>
 <h4>Key model</h4><p>Equal groups of 3, arrays of 3s, the 3s track and the 1 to 30 square.</p>
 <h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way round (3 ÷ 18).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, time.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s from 12.</li><li>Recall 5 × 3.</li><li>Count groups of 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the TA pre-teach first: count in 3s on a track and build towers of 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = 3 in each group</li><li><b>multiple of 3</b> = a number in the 3 times-table</li><li><b>divide</b> = share into equal groups</li></ul>
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, real coins and a clock on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 3s from 12.", say="“12, 15, 18… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 18 comes ___.”",

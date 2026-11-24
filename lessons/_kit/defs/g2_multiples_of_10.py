@@ -14,14 +14,14 @@ L = dict(
     ican="I can find multiples of 10 and multiply by 10.",
     ccss="2.NBT.A.2, 3.NBT.A.3",
     wrm="WRM Year 3 · Spring Block 1 · Step 1",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Time", "Shapes", "Mass", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">3 tens and 4 ones = {SBOX}</p>', a="34", slide="3 tens and 4 ones = ___"),
-             high=dict(q=f'<p class="big">600 + 70 + 2 = {SBOX}</p>', a="672", slide="600 + 70 + 2 = ___")),
-        dict(low=dict(q=f'<p class="big">6 + 4 = {SBOX}</p>', a="10", slide="6 + 4 = ___"),
-             high=dict(q=f'<p class="big">46 + 30 = {SBOX}</p>', a="76", slide="46 + 30 = ___")),
-        dict(low=dict(q=f'<p class="big">9 − 5 = {SBOX}</p>', a="4", slide="9 − 5 = ___"),
-             high=dict(q=f'<p class="big">85 − 40 = {SBOX}</p>', a="45", slide="85 − 40 = ___")),
+        dict(low=dict(q=f'Half past 7 is 7:{SBOX}', a="30", slide="Half past 7 is 7:___"),
+             high=dict(q=f'Quarter to 3 is 2:{SBOX}', a="45", slide="Quarter to 3 is 2:___")),
+        dict(low=dict(q=f'An octagon has {SBOX} vertices.', a="8", slide="An octagon has ___ vertices."),
+             high=dict(q=f'A cylinder has {SBOX} flat faces.', a="2", slide="A cylinder has ___ flat faces.")),
+        dict(low=dict(q=f'A bag of rice is 2 {SBOX}. g or kg?', a="kg", slide="A bag of rice is 2 ___. g or kg?"),
+             high=dict(q=f'An apple is 100 {SBOX}. g or kg?', a="g", slide="An apple is 100 ___. g or kg?")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([10, 1, 1])}</div><p class="big">{SBOX}¢</p>', a="12¢", slide="A dime and 2 pennies. How much?"),
              high=dict(q=f'How much?<div class="vis">{coins([25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="40¢", slide="A quarter, a dime and a nickel. How much?")),
     ],
@@ -102,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 16 × 10 is ALL 16 tens: 100 + 60 = 160. Do not multiply only the ones.</div>
 <h4>Key model</h4><p>Tens counters on ten frames, then a count-in-10s track and number line.</p>
 <h4>Avoid</h4><p>Teaching “just add a zero” with no meaning.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, mass, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s.</li><li>1 ten = 10 ones.</li><li>7 tens = 70.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 10s past 100 is not secure, stay on the track and number line. The whole lesson rests on “a multiple of 10 is a whole number of tens”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = made of only tens, ends in 0</li><li><b>tens</b> = groups of 10</li><li><b>10 times</b> = 10 of them</li></ul>
@@ -119,7 +119,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ is a multiple of 10 because it ends in 0.” “___ × 10 = ___.” “___ tens is ___.”</p><h4>Support</h4><p>Tens counters, ten frames, dimes and a hundred square.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and real coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a can (cylinder) and real coins on the table.")
 L["learn_guide"] = _gd(point="A multiple of 10 is made of only tens. It ends in 0.",
                        ell="Pre-teach 3 words: multiple of 10, tens, 10 times. Hold up 3 tens counters: “3 tens is 30.”",
                        student="“I know ___ is a multiple of 10 because it ends in 0.” Choral, partner, alone.",

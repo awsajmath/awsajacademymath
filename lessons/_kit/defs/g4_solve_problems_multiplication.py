@@ -18,14 +18,14 @@ L = dict(
     ican="I can choose a quick way to multiply and solve a word problem.",
     ccss="4.OA.A.3",
     wrm="WRM Year 5 · Spring Block 1 · Step 6",
-    warm_domains=["Times", "Factors", "× 10 and 100", "Add"],
+    warm_domains=["Fractions", "Time", "Money", "Add"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 4 = {SBOX}</p>', a="48", slide="12 × 4 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
-             high=dict(q=f'Write the factor pairs of 18.{lines(1)}', a="1 × 18, 2 × 9, 3 × 6", slide="Write the factor pairs of 18.")),
-        dict(low=dict(q=f'<p class="big">35 × 10 = {SBOX}</p>', a="350", slide="35 × 10 = ___"),
-             high=dict(q=f'<p class="big">51 × 100 = {SBOX}</p>', a="5,100", slide="51 × 100 = ___")),
+        dict(low=dict(q=f'Circle the smaller fraction.{choices(["1/3", "1/10"])}', a="1/10", slide="Which is smaller: 1/3 or 1/10?"),
+             high=dict(q=f'<p class="big">4/6 = {SBOX}/3</p>', a="2 (2/3)", slide="4/6 = ___/3")),
+        dict(low=dict(q=f'Ali reads from 5:05 for 40 minutes. Ali stops at<p class="big">{SBOX}</p>', a="5:45", slide="Ali reads from 5:05 for 40 minutes. Ali stops at ___"),
+             high=dict(q=f'Ali reads from 5:50 to 6:25. How many minutes?<p class="big">{SBOX} minutes</p>', a="35", slide="Ali reads from 5:50 to 6:25. How many minutes? ___ minutes")),
+        dict(low=dict(q=f'Is 3 quarters more than 8 dimes?{choices(["Yes", "No"])}', a="No: 75¢ is less than 80¢", slide="Is 3 quarters more than 8 dimes?"),
+             high=dict(q=f'Is 7 dimes more than 13 nickels?{choices(["Yes", "No"])}', a="Yes: 70¢ is more than 65¢", slide="Is 7 dimes more than 13 nickels?")),
         dict(low=dict(q=f'<p class="big">456 + 237 = {SBOX}</p>', a="693", slide="456 + 237 = ___"),
              high=dict(q=f'<p class="big">1,470 + 299 = {SBOX}</p>', a="1,769", slide="1,470 + 299 = ___")),
     ],
@@ -109,7 +109,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> × 99 is × 100 subtract ONE LOT of the number, not 1. 37 × 99 = 3,700 − 37 = 3,663.</div>
 <h4>Key model</h4><p>Bar model for the word problem; area bar to adjust from a near fact (× 100 then subtract); factor pairs to split the multiplier (× 12 = × 3 × 4).</p>
 <h4>Avoid</h4><p>Insisting on long multiplication every time. “Efficient” is not “the only correct way”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, × 10 and 100, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, money, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 100: 100 × 35 = 3,500.</li><li>Factors of 12: 1, 2, 3, 4, 6, 12.</li><li>Choose × from a story (12 flights of 1,497 miles).</li></ul>
 <div class="dnm"><b>Gate:</b> if × 10 / × 100 is shaky, practise on a place value chart first. If factor pairs are shaky, list them systematically: 1 × 12, 2 × 6, 3 × 4.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = quick, fewer steps</li><li><b>factor pair</b> = two numbers that multiply to make a number</li><li><b>adjust</b> = change a little (× 100, then take away 1 lot)</li></ul>
@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The strategy I chose is ___ because ___. First I ___, then I ___.”</p><h4>Support</h4><p>Times table square, place value chart, mini-whiteboards.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Have play coins and a clock ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="× 100 moves each digit 2 places.", say="“What is 35 × 100?”",
         ell="Read it aloud: “100 times 35”. Frame: “100 × 35 = 3,500.” Students echo.",

@@ -32,12 +32,12 @@ G1 = dict(
     ican="I can count tens and ones and write the number.",
     ccss="1.NBT.B.2",
     wrm="WRM Year 2 · Autumn Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Add", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count the dots. <div class="vis">{svg.dots(6, 6)}</div>', a="6", slide="Count the dots: ● ● ● ● ● ●"),
-             high=dict(q=f'What comes next?<p class="big">15, 16, 17, {SBOX}</p>', a="18", slide="15, 16, 17, ___")),
-        dict(low=dict(q=f'<p class="big">2 + 1 = {SBOX}</p>', a="3", slide="2 + 1 = ___"),
-             high=dict(q=f'<p class="big">5 + 3 = {SBOX}</p>', a="8", slide="5 + 3 = ___")),
+        dict(low=dict(q=f'What day comes after <b>Sunday</b>?{choices(["Monday", "Saturday"])}', a="Monday", slide="What day comes after Sunday? Monday or Saturday?"),
+             high=dict(q=f'Yesterday was <b>Tuesday</b>. What day is today?{choices(["Monday", "Wednesday"])}', a="Wednesday", slide="Yesterday was Tuesday. What day is today? Monday or Wednesday?")),
+        dict(low=dict(q=f'<p class="big">6 + 3 = {SBOX}</p>', a="9", slide="6 + 3 = ___"),
+             high=dict(q=f'<p class="big">8 + 5 = {SBOX}</p>', a="13", slide="8 + 5 = ___")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(4)}</div> {SBOX} cubes', a="4 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>circle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the first shape", slide="Circle the circle."),
@@ -100,16 +100,16 @@ G4 = dict(
     ican="I can find multiples of a number.",
     ccss="4.OA.B.4",
     wrm="WRM Year 5 · Autumn Block 3 · Step 1",
-    warm_domains=["Number", "Operations", "Fractions", "Measure"],
+    warm_domains=["Add and subtract", "Place value", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">40 + 10 = {SBOX}</p>', a="50", slide="40 + 10 = ___"),
-             high=dict(q=f'Round 67 to the nearest ten.<p class="big">{SBOX}</p>', a="70", slide="Round 67 to the nearest ten.")),
-        dict(low=dict(q=f'<p class="big">5 + 5 + 5 = {SBOX}</p>', a="15", slide="5 + 5 + 5 = ___"),
-             high=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___")),
-        dict(low=dict(q=f'Shade <b>half</b>. <div class="vis">{svg.halves_rect()}</div>', a="one part shaded", slide="Shade half of the rectangle."),
-             high=dict(q=f'Circle the bigger fraction.<p class="choices"><span class="ch">½</span><span class="ch">¼</span></p>', a="½", slide="Which is bigger: ½ or ¼?")),
-        dict(low=dict(q=f'1 dime and 3 pennies =<p class="big">{SBOX} ¢</p>', a="13¢", slide="1 dime + 3 pennies = ___¢"),
-             high=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes")),
+        dict(low=dict(q=f'<p class="big">367 + 245 = {SBOX}</p>', a="612", slide="367 + 245 = ___"),
+             high=dict(q=f'<p class="big">6,358 + 2,794 = {SBOX}</p>', a="9,152", slide="6,358 + 2,794 = ___")),
+        dict(low=dict(q=f'Round 4,372 to the nearest hundred.<p class="big">{SBOX}</p>', a="4,400", slide="Round 4,372 to the nearest hundred. ___"),
+             high=dict(q=f'Round 386,519 to the nearest 10,000.<p class="big">{SBOX}</p>', a="390,000", slide="Round 386,519 to the nearest 10,000. ___")),
+        dict(low=dict(q=f'Circle the greater fraction.{choices(["1/4", "1/6"])}', a="1/4", slide="Which is greater: 1/4 or 1/6?"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">3/4 ◯ 3/8</p>', a="3/4 > 3/8", slide="Write <, > or =: 3/4 ○ 3/8")),
+        dict(low=dict(q=f'How long is it from 8:10 to 8:45?<p class="big">{SBOX} minutes</p>', a="35", slide="How long is it from 8:10 to 8:45? ___ minutes"),
+             high=dict(q=f'How long is it from 9:50 to 10:35?<p class="big">{SBOX} minutes</p>', a="45", slide="How long is it from 9:50 to 10:35? ___ minutes")),
     ],
     prereq=[
         dict(q=f'Count in 5s.<p class="big">0, 5, 10, {SBOX}, {SBOX}, {SBOX}</p>', a="15, 20, 25", slide="0, 5, 10, ___, ___, ___"),
@@ -201,7 +201,7 @@ G1["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a box, pack or rod labelled “10” is worth 10. Do not count it as one.</div>
 <h4>Key model</h4><p>Base-10 rods and cubes; boxes or packs labelled 10 with loose ones.</p>
 <h4>Avoid</h4><p>Place value counters and the T | O chart. They come in Step 4.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is one ten: “How many? How do you know it is ten?”</li><li>Count in tens: “Count the tens with me.” Touch each rod.</li><li>Match a rod to 10 and a cube to 1: “Point to a ten. Point to a one.”</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot see a full ten frame or a rod as one ten, stop. Compare a ten frame (counters lift out) with a rod (cannot be split) so “ten” becomes one unit.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = ten ones together</li><li><b>ones</b> = single loose objects</li><li><b>represent</b> = stands for, is worth</li></ul>
@@ -226,7 +226,7 @@ G4["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the first multiple of a number is the number itself (3 × 1 = 3).</div>
 <h4>Key model</h4><p>Counter arrays beside the fact list n, 2n, 3n…, then a number line of multiples.</p>
 <h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, operations, fractions, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, place value, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 6, 12… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the TA pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>digit sum</b> = add the digits</li></ul>
@@ -350,7 +350,7 @@ for p, g in zip(G1["exit"], [
 ]): p["guide"] = g
 
 G4["guide_url"] = "https://drive.google.com/file/d/13XCDNSQ2-8hbDvCvnoXB3C3zMIYL6c5z/view"
-G4["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud; allow a times table square for 4 × 6.")
+G4["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a place value chart and a clock ready.")
 for p, g in zip(G4["prereq"], [
     _gd(point="Skip count from 0 in equal steps.", say="“0, 5, 10… keep going.”",
         ell="Choral count in 5s with a clap on each step. Frame: “After 10 comes ___.”",

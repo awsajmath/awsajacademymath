@@ -26,16 +26,16 @@ L = dict(
     ican="I can use rules to tell if a number is divisible by 2, 3, 4, 5, 6, 9 or 10 without dividing.",
     ccss="4.OA.B.4",
     wrm="WRM Year 6 · Autumn Block 2 · Step 4",
-    warm_domains=["Times", "Divide", "Add", "Place value"],
+    warm_domains=["Decimals", "Fractions", "Measurement", "Geometry"],
     warm=[
-        dict(low=dict(q=f'<p class="big">7 × 4 = {BOX}</p>', a="28", slide="7 × 4 = ___"),
-             high=dict(q=f'<p class="big">12 × 8 = {BOX}</p>', a="96", slide="12 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">36 ÷ 4 = {BOX}</p>', a="9", slide="36 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">132 ÷ 12 = {BOX}</p>', a="11", slide="132 ÷ 12 = ___")),
-        dict(low=dict(q=f'<p class="big">4 + 7 + 5 = {BOX}</p>', a="16", slide="4 + 7 + 5 = ___"),
-             high=dict(q=f'<p class="big">2 + 9 + 8 + 6 = {BOX}</p>', a="25", slide="2 + 9 + 8 + 6 = ___")),
-        dict(low=dict(q=f'<p class="frame">The ones digit of 362 is {SBOX}</p>', a="2", slide="The ones digit of 362 is ___"),
-             high=dict(q=f'<p class="frame">The tens digit of 45,817 is {SBOX}</p>', a="1", slide="The tens digit of 45,817 is ___")),
+        dict(low=dict(q=f'<p class="frame">4.68 rounded to the nearest tenth is {SBOX}</p>', a="4.7", slide="Round 4.68 to the nearest tenth."),
+             high=dict(q=f'<p class="frame">12.349 rounded to the nearest hundredth is {SBOX}</p>', a="12.35", slide="Round 12.349 to the nearest hundredth.")),
+        dict(low=dict(q=f'<p class="big">1 − ⅖ = {BOX}</p>', a="⅗", slide="1 − ⅖ = ___"),
+             high=dict(q=f'<p class="big">4 − 2⅜ = {BOX}</p>', a="1⅝", slide="4 − 2⅜ = ___")),
+        dict(low=dict(q=f'A rectangle is 8 cm long and 3 cm wide.<p class="big">Perimeter = {BOX} cm</p>', a="22", slide="A rectangle is 8 cm long and 3 cm wide. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle has a perimeter of 30 cm. It is 9 cm long.<p class="big">Width = {BOX} cm</p>', a="6", slide="A rectangle has a perimeter of 30 cm. It is 9 cm long. Width = ___ cm")),
+        dict(low=dict(q=f'Is a 150° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="obtuse (more than 90°)", slide="Is a 150° angle acute, right or obtuse?"),
+             high=dict(q=f'Angles on a straight line add to 180°.<p class="big">48° + {BOX}° = 180°</p>', a="132°", slide="Angles on a straight line add to 180°. 48° + ___° = 180°")),
     ],
     prereq=[
         dict(q=f'Is 96 a multiple of 4?{choices(["Yes", "No"])}', a="Yes: 4 × 24 = 96", slide="Is 96 a multiple of 4?"),
@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> rules go one way only. ÷4 means ÷2, but ÷2 does not mean ÷4. ÷10 means ÷5, but not the other way.</div>
 <h4>Key model</h4><p>The divisibility rules card: one row per divisor. Keep it visible on every task.</p>
 <h4>Avoid</h4><p>Digit sum for any divisor (it works only for 3 and 9). Teaching a rule for 7.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, add digits, place value.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: decimals, fractions, measurement, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiples: is 96 a multiple of 4?</li><li>The ones digit of 5,462 is 2.</li><li>Add the digits of 801: 9.</li></ul>
 <div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the TA Pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisible by</b> = divides with no remainder</li><li><b>ones digit</b> = the last digit</li><li><b>digit sum</b> = add all the digits</li></ul>
@@ -130,7 +130,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“A number is divisible by ___ if ___.” “If a number is divisible by ___ and ___, it is divisible by ___.”</p><h4>Support</h4><p>Rules card, hundred square, times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square and a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and fraction strips.")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall multiples.", say="“Is 96 in the 4 times table?”",
         ell="Frame: “96 is a multiple of 4 because 4 × 24 = 96.”", tier2="Count in 4s from 80: 84, 88, 92, 96.",

@@ -33,16 +33,16 @@ L = dict(
     ican="I can count all the equal parts to change a mixed number into an improper fraction.",
     ccss="3.NF.A.1, 4.NF.B.3.B",
     wrm="WRM Year 4 · Spring Block 3 · Step 7",
-    warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+    warm_domains=["Place value", "Add and subtract", "Time", "Money"],
     warm=[
-        dict(low=dict(q=f'{xeq([(6, 6), "=", "box", "whole"], fs=28, write=True)}', a="1", slide="6/6 = ___ whole"),
-             high=dict(q=f'{xeq([(10, 5), "=", "box", "wholes"], fs=28, write=True)}', a="2", slide="10/5 = ___ wholes")),
+        dict(low=dict(q=f'<p class="big">463 = 400 + {SBOX} + 3</p>', a="60", slide="463 = 400 + ___ + 3"),
+             high=dict(q=f'What number is 7 hundreds and 15 ones?<p class="big">{SBOX}</p>', a="715", slide="What number is 7 hundreds and 15 ones?")),
         dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
              high=dict(q=f'<p class="big">412 − 175 = {SBOX}</p>', a="237", slide="412 − 175 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
+        dict(low=dict(q=f'Quarter past 9.<p class="big">9:{SBOX}</p>', a="15", slide="Quarter past 9 = 9:___"),
+             high=dict(q=f'The minute hand points to 8. It is<p class="big">2:{SBOX}</p>', a="40", slide="The minute hand points to 8. It is 2:___")),
         dict(low=dict(q=f'3 quarters (25¢ each).<p class="big">{SBOX} ¢</p>', a="75¢", slide="3 quarters = ___ cents"),
-             high=dict(q=f'How many quarters make $2?<p class="big">{SBOX} quarters</p>', a="8 quarters", slide="$2 = ___ quarters")),
+             high=dict(q=f'2 quarters and 4 dimes.<p class="big">{SBOX} ¢</p>', a="90¢", slide="2 quarters and 4 dimes = ___ cents")),
     ],
     prereq=[
         dict(q=f'How many fifths in 1 whole? {B([R(5, 5, lab=None)], unit=200, h=40)}<p class="frame">{SBOX} fifths</p>', a="5",
@@ -133,7 +133,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> wholes → parts (whole × denominator), then ADD the fractional part: 2 3/5 = 10/5 + 3/5 = 13/5.</div>
 <h4>Key model</h4><p>Bar model and number line; times tables for the wholes.</p>
 <h4>Avoid</h4><p>A bare “× then add” rule with no picture. Students only memorise it.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Parts in 1 whole: 5 fifths.</li><li>Count in the denominator: 3, 6, 9, 12, 15.</li><li>Mixed number or improper fraction: 1 3/4 is mixed.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say how many parts are in 2 or 3 wholes, stay here. Run the TA pre-teach: bar models, 3 4/5 → 19/5 and 2 1/4 → 9/4, touch counting every part.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>improper fraction</b> = top the same as or greater than the bottom</li><li><b>convert</b> = write the same amount a different way (the amount does not change)</li></ul>
@@ -152,7 +152,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The whole number is ___. That is ___ fifths. There are ___ more fifths. ___ + ___ = ___. So the improper fraction is ___.”</p><h4>Support</h4><p>Fraction strips, cubes, a number line and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Have real quarters (coins) and a times table square on the table.")
+                      tier2="Read the ★ questions aloud. Have real quarters and dimes and a clock face on the table.")
 L["learn_guide"] = _gd(point="Count the parts in all the wholes, then add the extra parts. The denominator stays the same.",
                        ell="Pre-teach 3 words: mixed number, improper fraction, convert. Gesture “convert”: turn a card over, same card.",
                        student="“Each whole is worth ___ quarters. All the wholes are worth ___. Adding the extra parts, altogether there are ___.” Rehearse: choral, partner, alone.",

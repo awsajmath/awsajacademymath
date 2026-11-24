@@ -27,16 +27,16 @@ L = dict(
     ican="I can round a number to the nearest 10.",
     ccss="3.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 14",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Shapes", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
-             high=dict(q=f'The next multiple of 10 after 370:<p class="big">{SBOX}</p>', a="380", slide="What is the next multiple of 10 after 370?")),
-        dict(low=dict(q=f'<p class="big">4 + {SBOX} = 10</p>', a="6", slide="4 + ___ = 10"),
-             high=dict(q=f'<p class="big">204 + {SBOX} = 210</p>', a="6", slide="204 + ___ = 210")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
-        dict(low=dict(q=f'<p class="big">1 cm = {SBOX} mm</p>', a="10", slide="1 cm = ___ mm"),
-             high=dict(q=f'<p class="big">5 cm = {SBOX} mm</p>', a="50", slide="5 cm = ___ mm")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["3/7", "6/7"])}', a="6/7", slide="Which is bigger: 3/7 or 6/7?"),
+             high=dict(q=f'<p class="big">2 − 3/4 = {SBOX}</p>', a="1 1/4", slide="2 − 3/4 = ___")),
+        dict(low=dict(q=f'How many sides does a pentagon have?<p class="big">{SBOX}</p>', a="5", slide="How many sides does a pentagon have?"),
+             high=dict(q=f'How many corners in all: 2 triangles and 2 squares?<p class="big">{SBOX}</p>', a="14", slide="How many corners in all: 2 triangles and 2 squares?")),
+        dict(low=dict(q=f'<p class="big">4 × 9 = {SBOX}</p>', a="36", slide="4 × 9 = ___"),
+             high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
+        dict(low=dict(q=f'4 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="50¢", slide="4 dimes and 2 nickels = ___ cents"),
+             high=dict(q=f'An apple costs 45¢. A banana costs 38¢. Total?<p class="big">{SBOX} ¢</p>', a="83¢", slide="An apple costs 45¢. A banana costs 38¢. Total = ___ cents")),
     ],
     prereq=[
         dict(q=f'What is the <b>ones</b> digit in 73?<p class="big">{SBOX}</p>', a="3", slide="What is the ones digit in 73?"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> find the two multiples of 10 either side and choose the closer one. A ones digit of 5 goes to the next ten.</div>
 <h4>Key model</h4><p>A number line with both multiples of 10 and the halfway mark (…5) shown in red.</p>
 <h4>Avoid</h4><p>Saying “round up” or “round down” (children add or subtract). Rounding to 100 or 1,000 (later steps).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Identify the ones digit.</li><li>Name the multiples of 10 either side: 73 is between 70 and 80.</li><li>Know a multiple of 10 ends in 0 (300 is one).</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot name the multiple of 10 before and after a number, stop and build that first: the whole method rests on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = ends in 0</li><li><b>nearest</b> = closest</li><li><b>round</b> = say which ten it is closest to</li></ul>
@@ -118,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 10 is ___.”</p><h4>Support</h4><p>A 0 to 100 number line and a hundred square.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a ruler for cm and mm.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards and real coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find the ones digit.", say="“Which digit is in the ones?”", ell="Point and say: “tens, ones”.", tier2="Write 73 in a tens | ones chart.",
         watch="Saying 7. Response: “The ones is the last digit.”"),

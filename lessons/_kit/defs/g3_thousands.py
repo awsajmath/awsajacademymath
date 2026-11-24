@@ -16,16 +16,16 @@ L = dict(
     ican="I can count in 1,000s and say how many hundreds make a thousand.",
     ccss="4.NBT.A.1, 4.NBT.A.2",
     wrm="WRM Year 4 · Autumn Block 1 · Step 4",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Time", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___"),
-             high=dict(q=f'What is 100 more than 800?<p class="big">{SBOX}</p>', a="900", slide="What is 100 more than 800?")),
-        dict(low=dict(q=f'<p class="big">50 + 50 = {SBOX}</p>', a="100", slide="50 + 50 = ___"),
-             high=dict(q=f'<p class="big">300 + 400 = {SBOX}</p>', a="700", slide="300 + 400 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 10 = {SBOX}</p>', a="40", slide="4 × 10 = ___"),
-             high=dict(q=f'<p class="big">10 × 10 = {SBOX}</p>', a="100", slide="10 × 10 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+        dict(low=dict(q=f'<p class="big">1/4 + 2/4 = {SBOX}</p>', a="3/4", slide="1/4 + 2/4 = ___"),
+             high=dict(q=f'<p class="big">2 − 1/3 = {SBOX}</p>', a="1 2/3", slide="2 − 1/3 = ___")),
+        dict(low=dict(q=f'Half past 11.<p class="big">11:{SBOX}</p>', a="30", slide="Half past 11 = 11:___"),
+             high=dict(q=f'The minute hand points to 4. It is<p class="big">6:{SBOX}</p>', a="20", slide="The minute hand points to 4. It is 6:___")),
+        dict(low=dict(q=f'<p class="big">5 × 6 = {SBOX}</p>', a="30", slide="5 × 6 = ___"),
+             high=dict(q=f'<p class="big">9 × 7 = {SBOX}</p>', a="63", slide="9 × 7 = ___")),
+        dict(low=dict(q=f'How many sides does a quadrilateral have?<p class="big">{SBOX}</p>', a="4", slide="How many sides does a quadrilateral have?"),
+             high=dict(q=f'How many sides in all: 1 triangle and 2 hexagons?<p class="big">{SBOX}</p>', a="15", slide="How many sides in all: 1 triangle and 2 hexagons?")),
     ],
     prereq=[
         dict(q=f'How many tens make 100? {counters_row("t", 10, r=13, gap=4)} {SBOX} tens', a="10", slide="How many tens make 100?"),
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1,000 = 10 hundreds. Count in 1,000s, not 100s (from 8,000 the next is 7,000, not 7,900). Thousands need three zeros and a comma: 3,000.</div>
 <h4>Key model</h4><p>The base-10 thousand cube, and a ten frame of 100-counters beside it.</p>
 <h4>Avoid</h4><p>Partitioning 4-digit or 5-digit numbers. They are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 tens = 1 hundred.</li><li>Count in 100s: 700, 800, 900.</li><li>Hundreds in 400: 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 tens = 1 hundred is not secure, stay here: hundreds cannot be bundled into thousands first. Run the TA pre-teach: “Make 400 using hundreds. How many hundreds are in 400?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousand</b> = 10 hundreds</li><li><b>multiple of 1,000</b> = 1,000, 2,000, 3,000 …</li><li><b>comma</b> = it sits after the thousands: 1,000</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”</p><h4>Support</h4><p>Keep 100 place value counters, ten frames and a thousand cube on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 100s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face and shape cards.")
 L["learn_guide"] = _gd(point="1,000 is 10 hundreds. A thousand cube is 10 times bigger than a hundred flat.", ell="Pre-teach 3 words only: thousand, multiple of 1,000, comma. Say each word, students repeat, point to the cube.",
                        student="“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill a ten frame with ten 100-counters and put a thousand cube beside it. Keep both visible all lesson.")

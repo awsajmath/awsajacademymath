@@ -198,16 +198,16 @@ L = dict(
     ican="I can tell if two fractions are equivalent.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 3",
-    warm_domains=["Fractions", "Times", "Factors", "Divide"],
+    warm_domains=["Time", "Measure", "Shapes", "Money"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {bar(4, 1, w=200, h=40, label="box")}', a="1/4", slide="What fraction is shaded?"),
-             high=dict(q=f'What fraction is shaded? {bar(5, 3, w=200, h=40, label="box")}', a="3/5", slide="What fraction is shaded?")),
-        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
-             high=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 12?{choices(["Yes", "No"])}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
-             high=dict(q=f'List all the factors of 12.{lines(1)}', a="1, 2, 3, 4, 6, 12", slide="List all the factors of 12.")),
-        dict(low=dict(q=f'<p class="big">20 ÷ 5 = {SBOX}</p>', a="4", slide="20 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">36 ÷ 9 = {SBOX}</p>', a="4", slide="36 ÷ 9 = ___")),
+        dict(low=dict(q=f'It is 8:40. What time will it be in 20 minutes?<p class="big">{SBOX}</p>', a="9:00", slide="It is 8:40. What time will it be in 20 minutes? ___"),
+             high=dict(q=f'It is 8:47. What time will it be in 25 minutes?<p class="big">{SBOX}</p>', a="9:12", slide="It is 8:47. What time will it be in 25 minutes? ___")),
+        dict(low=dict(q=f'A rectangle is 8 cm by 3 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="22 cm", slide="A rectangle is 8 cm by 3 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A square has sides of 11 m. Perimeter =<p class="big">{SBOX} m</p>', a="44 m", slide="A square has sides of 11 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'How many faces does a cube have?<p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have? ___"),
+             high=dict(q=f'How many faces does a square pyramid have?<p class="big">{SBOX}</p>', a="5", slide="How many faces does a square pyramid have? ___")),
+        dict(low=dict(q=f'Ali has 3 dimes. Sara has 5 nickels. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (30¢ is more than 25¢)", slide="Ali has 3 dimes. Sara has 5 nickels. Who has more money?"),
+             high=dict(q=f'Ali has 6 dimes. Sara has 2 quarters and 3 nickels. Who has more money?{choices(["Ali", "Sara"])}', a="Sara (65¢ is more than 60¢)", slide="Ali has 6 dimes. Sara has 2 quarters and 3 nickels. Who has more money?")),
     ],
     prereq=[
         dict(q=f'Complete. {eq([(1, 2), "=", (None, 6)], fs=30, write=True)}', a="3", slide="1/2 = ___/6"),
@@ -286,7 +286,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> check BOTH parts. 2/5 and 10/30: the top is × 5 but the bottom is × 6, so they are NOT equivalent.</div>
 <h4>Key model</h4><p>The fraction wall: line up the rows to see the same amount. Then the × / ÷ arrows.</p>
 <h4>Avoid</h4><p>Do not ask for simplest form. This step is recognise, not simplify.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, factors, divide.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, measure, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find an equivalent fraction by ×: 1/2 = 3/6.</li><li>Common factors of 20 and 24: 1, 2, 4.</li><li>Read bars or a fraction wall: 1/2 and 2/4 are the same size.</li></ul>
 <div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognise equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li><li><b>common factor</b> = a number that divides both</li></ul>
@@ -305,7 +305,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is equivalent to ___ because both are × ___.”</p><h4>Support</h4><p>Fraction wall, fraction strips and a times table square on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+                      tier2="Read the ★ questions aloud. Have a clock, a cube and play coins ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find an equivalent fraction by multiplying both parts.", say="“2 × 3 = 6. So 1 × 3 = ?”",
         ell="Point up for numerator, down for denominator. Frame: “1/2 is equivalent to 3/6.”",

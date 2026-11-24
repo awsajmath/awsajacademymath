@@ -31,14 +31,14 @@ L = dict(
     ican="I can make and describe equal groups.",
     ccss="2.OA.C.4, 3.OA.A.1",
     wrm="WRM Year 3 · Autumn Block 3 · Step 1",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Number", "Add", "Time", "Money"],
     warm=[
         dict(low=dict(q=f'<p class="big">4 tens and 6 ones = {SBOX}</p>', a="46", slide="4 tens and 6 ones = ___"),
              high=dict(q=f'<p class="big">300 + 50 + 2 = {SBOX}</p>', a="352", slide="300 + 50 + 2 = ___")),
-        dict(low=dict(q=f'<p class="big">5 + 5 + 5 = {SBOX}</p>', a="15", slide="5 + 5 + 5 = ___"),
-             high=dict(q=f'<p class="big">34 + 20 = {SBOX}</p>', a="54", slide="34 + 20 = ___")),
-        dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
-             high=dict(q=f'<p class="big">65 − 30 = {SBOX}</p>', a="35", slide="65 − 30 = ___")),
+        dict(low=dict(q=f'<p class="big">43 + 25 = {SBOX}</p>', a="68", slide="43 + 25 = ___"),
+             high=dict(q=f'<p class="big">57 + 36 = {SBOX}</p>', a="93", slide="57 + 36 = ___")),
+        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+             high=dict(q=f'Quarter past 10 is 10:{SBOX}', a="15", slide="Quarter past 10 is 10:___")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([5, 1, 1])}</div><p class="big">{SBOX}¢</p>', a="7¢", slide="A nickel and 2 pennies. How much?"),
              high=dict(q=f'How much?<div class="vis">{coins([10, 10, 5, 1])}</div><p class="big">{SBOX}¢</p>', a="26¢", slide="2 dimes, a nickel and a penny. How much?")),
     ],
@@ -121,7 +121,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count EACH group to decide equal or not equal. Groups can look different (colour, spacing) and still be equal.</div>
 <h4>Key model</h4><p>Counters on plates, dice, bags, then an array.</p>
 <h4>Avoid</h4><p>Leading with the × symbol or the word “times” before the stem is secure. Only counting the total.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group reliably, one by one.</li><li>Equal or not equal? How do you know?</li><li>Equal means the same.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot count a group one by one, stay here: every number in the stem rests on it. Run the TA pre-teach first (8 counters into 2 equal groups, then 4 unequal).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>not equal</b> = not the same</li><li><b>altogether</b> = the total</li></ul>
@@ -139,7 +139,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ equal groups of ___.” “There are ___ altogether.” “They are equal because each group has the same number.”</p><h4>Support</h4><p>Counters, cubes, paper plates and pennies on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and base ten on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and real coins on the table.")
 L["learn_guide"] = _gd(point="Equal groups have the same number in each group.",
                        ell="Pre-teach 3 words only: equal groups, not equal, altogether. Hold up 3 cups of 4 cubes and chorus the stem.",
                        student="“There are ___ equal groups of ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",

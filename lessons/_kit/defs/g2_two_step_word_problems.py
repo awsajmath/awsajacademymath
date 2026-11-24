@@ -16,16 +16,16 @@ L = dict(
     ican="I can solve a word problem in two steps and name each operation.",
     ccss="2.OA.A.1",
     wrm="Custom CCSS lesson · #18",
-    warm_domains=["Number", "Add", "Subtract", "Money"],
+    warm_domains=["Number", "Fractions", "Length", "Time"],
     warm=[
         dict(low=dict(q=f'<p class="big">10 more than 46 = {SBOX}</p>', a="56", slide="10 more than 46 = ___"),
              high=dict(q=f'<p class="big">10 less than 403 = {SBOX}</p>', a="393", slide="10 less than 403 = ___")),
-        dict(low=dict(q=f'<p class="big">32 + 25 = {SBOX}</p>', a="57", slide="32 + 25 = ___"),
-             high=dict(q=f'<p class="big">48 + 36 = {SBOX}</p>', a="84", slide="48 + 36 = ___")),
-        dict(low=dict(q=f'<p class="big">67 − 24 = {SBOX}</p>', a="43", slide="67 − 24 = ___"),
-             high=dict(q=f'<p class="big">80 − 47 = {SBOX}</p>', a="33", slide="80 − 47 = ___")),
-        dict(low=dict(q=f'<p class="big">25¢ + 10¢ = {SBOX}¢</p>', a="35¢", slide="25¢ + 10¢ = ___¢"),
-             high=dict(q=f'<p class="big">$1 − 35¢ = {SBOX}¢</p>', a="65¢", slide="$1 − 35¢ = ___¢")),
+        dict(low=dict(q=f'2 halves = {SBOX} whole', a="1", slide="2 halves = ___ whole"),
+             high=dict(q=f'1 whole − 1 quarter = {SBOX} quarters', a="3", slide="1 whole − 1 quarter = ___ quarters")),
+        dict(low=dict(q=f'A spoon is 18 {SBOX} long. cm or m?', a="cm", slide="A spoon is 18 ___ long. cm or m?"),
+             high=dict(q=f'A car is 4 {SBOX} long. cm or m?', a="m", slide="A car is 4 ___ long. cm or m?")),
+        dict(low=dict(q=f'<p class="big">1 day = {SBOX} hours</p>', a="24", slide="1 day = ___ hours"),
+             high=dict(q=f'Quarter to 9 is 8:{SBOX}', a="45", slide="Quarter to 9 is 8:___")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{bm("?", [40, 25], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="65", slide="The parts are 40 and 25. What is the whole?"),
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the Step 1 answer is not the final answer. Re-read the question after Step 1.</div>
 <h4>Key model</h4><p>Two bar models, one under the other, labelled Step 1 and Step 2.</p>
 <h4>Avoid</h4><p>Adding every number in the story. Big numbers before the two-step routine is secure.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, fractions, length, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from a bar.</li><li>“Left” means subtract.</li><li>Subtract tens.</li></ul>
 <div class="dnm"><b>Gate:</b> if one-step problems with a bar are not secure, stay on one step (lesson #17) before two steps.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>two-step</b> = two jobs, two calculations</li><li><b>first</b> = step 1</li><li><b>then</b> = step 2, use the first answer</li></ul>
@@ -115,7 +115,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___ because ___. Then I ___ because ___.” “The step 1 answer is ___.”</p><h4>Support</h4><p>Base 10, counters, coins and blank bar strips.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, a ruler and a clock on the table.")
 L["learn_guide"] = _gd(point="Two steps: do step 1, then use its answer in step 2.",
                        ell="Pre-teach first, then, two-step. Hold up 1 finger for step 1, 2 for step 2.",
                        student="“First I ___ because ___. Then I ___ because ___.” Choral, partner, alone.",

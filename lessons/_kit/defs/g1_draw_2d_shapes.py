@@ -2,7 +2,8 @@
 Sources: WRM Y2 Autumn Block 3 Step 4 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
 and its Guide D teaching guide (Curriculum Hub). Students draw on big squared and dotty grids (data-write so the sheet
 gives them room); a green dot marks a start point in the modelled problems."""
-from lessons import BOX, SBOX, yes_no, _gd
+import svg
+from lessons import BOX, SBOX, yes_no, _gd, choices
 from defs._g1_shapes import pic, paper, turn, frame, GAP, GAPS, SQUARE, TRI, PENT, HEX, SAM4
 
 
@@ -26,16 +27,16 @@ L = dict(
     ican="I can draw 2D shapes with straight sides.",
     ccss="1.G.A.1, 2.G.A.1, K.G.B.5",
     wrm="WRM Year 2 · Autumn Block 3 · Step 4",
-    warm_domains=["Number", "Add", "Subtract", "Shape"],
+    warm_domains=["Number", "Time", "Subtract", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">17, 18, 19, {SBOX}</p>', a="20", slide="What comes next? 17, 18, 19, ___"),
-             high=dict(q=f'Count in 5s.<p class="big">15, 20, 25, {SBOX}</p>', a="30", slide="Count in 5s: 15, 20, 25, ___")),
-        dict(low=dict(q=f'<p class="big">6 + 3 = {SBOX}</p>', a="9", slide="6 + 3 = ___"),
-             high=dict(q=f'<p class="big">45 + 20 = {SBOX}</p>', a="65", slide="45 + 20 = ___")),
+        dict(low=dict(q=f'What comes next?<p class="big">98, 99, {SBOX}</p>', a="100", slide="What comes next? 98, 99, ___"),
+             high=dict(q=f'Count in 5s.<p class="big">55, 60, 65, {SBOX}</p>', a="70", slide="Count in 5s: 55, 60, 65, ___")),
+        dict(low=dict(q=f'1 hour after 5 o’clock is<p class="big">{SBOX} o’clock</p>', a="6 o’clock", slide="1 hour after 5 o’clock is ___ o’clock"),
+             high=dict(q=f'Yesterday was <b>Thursday</b>. What day is tomorrow?{choices(["Saturday", "Friday"])}', a="Saturday", slide="Yesterday was Thursday. What day is tomorrow? Saturday or Friday?")),
         dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
              high=dict(q=f'<p class="big">58 − 6 = {SBOX}</p>', a="52", slide="58 − 6 = ___")),
-        dict(low=dict(q=f'How many vertices? <div class="vis">{pic(SQUARE, 76, "green", write=False)}</div> {SBOX} vertices', a="4 vertices", slide="How many vertices does a square have?"),
-             high=dict(q=f'How many vertices? <div class="vis">{pic(PENT, 80, "orange", write=False)}</div> {SBOX} vertices', a="5 vertices", slide="How many vertices does a pentagon have?")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
+             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(5)}</div> {SBOX} cubes', a="5 cubes", slide="How many cubes long is the pencil?")),
     ],
     prereq=[
         dict(q=f'Is it a square? <div class="vis">{pic(turn(SQUARE, 30), 90, "blue", write=False)}</div>{yes_no()}', a="Yes (a turned square is still a square)", slide="Is it a square?"),
@@ -93,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> start on a dot or corner, draw straight along the grid, count each side as you draw, stop at the right number and join back to the start.</div>
 <h4>Key model</h4><p>Squared or dotty paper and a ruler: count each side as you draw it.</p>
 <h4>Avoid</h4><p>Accepting a shape by its name only. Always count the sides and check they are straight. Tilted shapes are fine.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, shape (count vertices, the last lesson).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, time, subtract, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: a turned square is still a square.</li><li>Count sides: a hexagon has 6.</li><li>Count vertices: a triangle has 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting sides and vertices is not secure, stay there. Run the WR TA pre-teach: hold up a hexagon, “6 vertices and 6 sides”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>side</b> = one straight edge</li><li><b>vertex</b> = where two sides meet</li><li><b>straight</b> = no bends</li></ul>

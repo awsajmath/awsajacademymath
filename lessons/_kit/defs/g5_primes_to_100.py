@@ -17,16 +17,16 @@ L = dict(
     ican="I can tell if a number is prime: it has exactly two factors, 1 and itself.",
     ccss="4.OA.B.4",
     wrm="WRM Year 6 · Autumn Block 2 · Step 5",
-    warm_domains=["Times", "Divide", "Divisibility", "Add"],
+    warm_domains=["Add", "Decimals", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 8 = {BOX}</p>', a="48", slide="6 × 8 = ___"),
-             high=dict(q=f'<p class="big">11 × 7 = {BOX}</p>', a="77", slide="11 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">42 ÷ 6 = {BOX}</p>', a="7", slide="42 ÷ 6 = ___"),
-             high=dict(q=f'<p class="big">96 ÷ 8 = {BOX}</p>', a="12", slide="96 ÷ 8 = ___")),
-        dict(low=dict(q=f'Is 135 divisible by 5?{choices(["Yes", "No"])}', a="Yes: it ends in 5", slide="Is 135 divisible by 5?"),
-             high=dict(q=f'Is 471 divisible by 3?{choices(["Yes", "No"])}', a="Yes: 4 + 7 + 1 = 12", slide="Is 471 divisible by 3?")),
-        dict(low=dict(q=f'<p class="big">48 + 37 = {BOX}</p>', a="85", slide="48 + 37 = ___"),
+        dict(low=dict(q=f'<p class="big">3,240 + 1,350 = {BOX}</p>', a="4,590", slide="3,240 + 1,350 = ___"),
              high=dict(q=f'<p class="big">2,675 + 4,836 = {BOX}</p>', a="7,511", slide="2,675 + 4,836 = ___")),
+        dict(low=dict(q=f'Circle the bigger number.{choices(["0.7", "0.65"])}', a="0.7 (0.70 > 0.65)", slide="Which is bigger: 0.7 or 0.65?"),
+             high=dict(q=f'Circle the smallest number.{choices(["0.5", "0.45", "0.405"])}', a="0.405", slide="Which is smallest: 0.5, 0.45 or 0.405?")),
+        dict(low=dict(q=f'<p class="big">3 × ⅕ = {BOX}</p>', a="⅗", slide="3 × ⅕ = ___"),
+             high=dict(q=f'<p class="big">5 × ⅔ = {BOX}</p>', a="3⅓ (10 thirds)", slide="5 × ⅔ = ___")),
+        dict(low=dict(q=f'Break starts at 9:50. It lasts 25 minutes.<p class="big">It ends at {BOX}</p>', a="10:15", slide="Break starts at 9:50. It lasts 25 minutes. It ends at ___"),
+             high=dict(q=f'A trip leaves at 7:35 and takes 2 hours 50 minutes.<p class="big">It arrives at {BOX}</p>', a="10:25", slide="A trip leaves at 7:35 and takes 2 hours 50 minutes. It arrives at ___")),
     ],
     prereq=[
         dict(q=f'List all the factors of 8.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4, 8", slide="List all the factors of 8."),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1 is not prime (one factor). 2 is prime (the only even prime).</div>
 <h4>Key model</h4><p>The one-rectangle array: a prime makes only one rectangle (1 × n). Then the sieve and factor trees.</p>
 <h4>Avoid</h4><p>Calling numbers outside the times tables prime without testing (51 = 3 × 17, 87 = 3 × 29).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, divisibility, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, decimals, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>All the factors of 8: 1, 2, 4, 8.</li><li>A factor divides with no remainder: 3 is a factor of 12.</li><li>Divisibility: 51 is ÷3 (digit sum 6).</li></ul>
 <div class="dnm"><b>Gate:</b> students must list all the factors of a number. If not, build arrays with counters first (TA Pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = divides with no remainder</li><li><b>prime</b> = exactly 2 factors: 1 and itself</li><li><b>composite</b> = more than 2 factors</li></ul>
@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“___ is prime because it has exactly two factors.” “___ is composite because ___ = ___ × ___.”</p><h4>Support</h4><p>Counters, a hundred square, a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square and the divisibility rules card.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="List all the factors.", say="“Start at 1. Work up in pairs.”",
         ell="Frame: “The factors of 8 are 1, 2, 4 and 8.”", tier2="Build 8 counters in rectangles: 1 × 8, 2 × 4.",

@@ -18,16 +18,16 @@ L = dict(
     ican="I can find what is added each step and extend a growing shape pattern.",
     ccss="4.OA.C.5",
     wrm="Custom CCSS lesson · #19",
-    warm_domains=["Times", "Add and subtract", "Patterns", "Money"],
+    warm_domains=["Place value", "Fractions", "Time", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">11 × 8 = {SBOX}</p>', a="88", slide="11 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">64 + 29 = {SBOX}</p>', a="93", slide="64 + 29 = ___"),
-             high=dict(q=f'<p class="big">2,005 − 1,998 = {SBOX}</p>', a="7", slide="2,005 − 1,998 = ___")),
-        dict(low=dict(q=f'Start at 4. Add 3. {strack(["4", "7", "10", None], rule="+ 3", cw=54, ch=50, fs=24, gap=10)}', a="13", slide="Start at 4. Add 3: 4, 7, 10, ___"),
-             high=dict(q=f'Start at 3. Multiply by 2. {strack(["3", "6", "12", None], rule="× 2", cw=54, ch=50, fs=24, gap=10)}', a="24", slide="Start at 3. × 2: 3, 6, 12, ___")),
-        dict(low=dict(q=f'<p class="big">75¢ + 75¢ = $ {SBOX}</p>', a="$1.50", slide="75¢ + 75¢ = $___"),
-             high=dict(q=f'<p class="big">3 × $1.25 = {SBOX}</p>', a="$3.75", slide="3 × $1.25 = ___")),
+        dict(low=dict(q=f'Write in digits: three thousand, two hundred six.<p class="big">{SBOX}</p>', a="3,206", slide="Write in digits: three thousand, two hundred six. ___"),
+             high=dict(q=f'Write in digits: forty thousand, seventy-five.<p class="big">{SBOX}</p>', a="40,075", slide="Write in digits: forty thousand, seventy-five. ___")),
+        dict(low=dict(q=f'Circle the smallest fraction.{choices(["1/2", "1/8", "1/4"])}', a="1/8", slide="Which is the smallest: 1/2, 1/8 or 1/4?"),
+             high=dict(q=f'Circle the smallest fraction.{choices(["2/3", "2/9", "2/5"])}', a="2/9", slide="Which is the smallest: 2/3, 2/9 or 2/5?")),
+        dict(low=dict(q=f'What time is 25 minutes after 6:30?<p class="big">{SBOX}</p>', a="6:55", slide="What time is 25 minutes after 6:30? ___"),
+             high=dict(q=f'What time is 45 minutes after 6:30?<p class="big">{SBOX}</p>', a="7:15", slide="What time is 45 minutes after 6:30? ___")),
+        dict(low=dict(q=f'Make 50¢ with the fewest coins. How many coins?<p class="big">{SBOX}</p>', a="2 (2 quarters)", slide="Make 50¢ with the fewest coins. How many coins? ___"),
+             high=dict(q=f'Make 85¢ with the fewest coins. How many coins?<p class="big">{SBOX}</p>', a="4 (3 quarters and 1 dime)", slide="Make 85¢ with the fewest coins. How many coins? ___")),
     ],
     prereq=[
         dict(q=f'How many squares? {fig(SHAPES["L"](2), s=24)}<p class="big">{SBOX}</p>', a="5", slide="How many squares?"),
@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Steps 1, 2, 3 side by side with new squares in orange, then a step table.</p>
 <h4>Avoid</h4><p>Writing a formula. Big step numbers before the table is secure.</p>
 <h4>SPED access (M.EE.4.OA.5)</h4><p>Predict what comes next in a shape pattern; copy a step with tiles before drawing.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add and subtract, patterns, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count squares in a figure.</li><li>Extend an add rule.</li><li>Continue a repeating pattern.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting squares is not accurate, tick each square as it is counted, or build with tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>step</b> = one picture in the pattern</li><li><b>growing pattern</b> = each step gets bigger by the same rule</li><li><b>added</b> = the new squares</li></ul>
@@ -109,7 +109,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Each step adds ___ squares. Step ___ has ___ squares.”</p><h4>Support</h4><p>Square tiles, grid paper and coloured pencils.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have real coins for the money row.")
 L["learn_guide"] = _gd(point="Find what is added each step, then add it again.",
                        ell="Pre-teach 3 words: step, growing pattern, added. Point to the orange squares: “new”.",
                        student="“Each step adds ___ squares. Step ___ has ___ squares.” Rehearse: choral, partner, alone.",

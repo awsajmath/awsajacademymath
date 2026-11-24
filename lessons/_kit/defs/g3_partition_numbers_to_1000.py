@@ -21,16 +21,16 @@ L = dict(
     ican="I can partition a 3-digit number into hundreds, tens and ones.",
     ccss="2.NBT.A.1, 2.NBT.A.3",
     wrm="WRM Year 4 · Autumn Block 1 · Step 2",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Length", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
-             high=dict(q=f'Count in 100s.<p class="big">200, 300, 400, {SBOX}</p>', a="500", slide="Count in 100s: 200, 300, 400, ___")),
-        dict(low=dict(q=f'<p class="big">6 + 4 = {SBOX}</p>', a="10", slide="6 + 4 = ___"),
-             high=dict(q=f'<p class="big">35 + 10 = {SBOX}</p>', a="45", slide="35 + 10 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+        dict(low=dict(q=f'<p class="big">2/6 + 3/6 = {SBOX}</p>', a="5/6", slide="2/6 + 3/6 = ___"),
+             high=dict(q=f'<p class="big">1 − 3/7 = {SBOX}</p>', a="4/7", slide="1 − 3/7 = ___")),
+        dict(low=dict(q=f'A pencil is 16 cm. A crayon is 9 cm. How much longer is the pencil?<p class="big">{SBOX} cm</p>', a="7 cm", slide="A pencil is 16 cm. A crayon is 9 cm. How much longer is the pencil? ___ cm"),
+             high=dict(q=f'A ribbon is 64 cm. Mona cuts off 27 cm. How long is it now?<p class="big">{SBOX} cm</p>', a="37 cm", slide="A ribbon is 64 cm. Mona cuts off 27 cm. How long is it now? ___ cm")),
+        dict(low=dict(q=f'<p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 × 5 = ___"),
+             high=dict(q=f'<p class="big">8 × 6 = {SBOX}</p>', a="48", slide="8 × 6 = ___")),
+        dict(low=dict(q=f'How many corners does a pentagon have?<p class="big">{SBOX}</p>', a="5", slide="How many corners does a pentagon have?"),
+             high=dict(q=f'How many sides in all: 2 pentagons and 1 square?<p class="big">{SBOX}</p>', a="14", slide="How many sides in all: 2 pentagons and 1 square?")),
     ],
     prereq=[
         dict(q=f'<p class="big">47 = {SBOX} + 40</p>', a="7", slide="47 = ___ + 40"),
@@ -93,7 +93,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> each digit's value depends on its place (300, not 3). A zero holds an empty place: 304 = 300 + 4.</div>
 <h4>Key model</h4><p>Base-10 blocks, then the part-whole model, then the number sentence.</p>
 <h4>Avoid</h4><p>Comparing and ordering numbers. They are later steps. Do not skip the concrete base-10 stage.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 47 = ___ + 40.</li><li>Part-whole with 2 parts: 93 = 90 + 3.</li><li>Value of a digit: the 3 in 38 is worth 30.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot do 47 = ___ + 40 or the 93 part-whole, 2-digit partitioning is not secure and 3-digit partitioning will not land. Run the TA pre-teach first: build 542 and 301 in base-10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>hundreds, tens, ones</b> = the three places</li><li><b>place holder</b> = a 0 that keeps a place</li></ul>
@@ -111,7 +111,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ hundreds, ___ tens, ___ ones. ___ = ___ + ___ + ___”</p><h4>Support</h4><p>Keep base-10, place value counters and a place value chart on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s and 100s together on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a ruler and shape cards.")
 L["learn_guide"] = _gd(point="Partition means split into parts: hundreds, tens and ones.", ell="Pre-teach 3 words only: partition, hundreds / tens / ones, place holder. Say each word, students repeat, point to the blocks.",
                        student="“___ hundreds, ___ tens, ___ ones. ___ = ___ + ___ + ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the number in base-10 before writing anything. Keep the blocks on the desk.")

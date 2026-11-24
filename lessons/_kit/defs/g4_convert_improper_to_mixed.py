@@ -30,16 +30,16 @@ L = dict(
     ican="I can change an improper fraction into a mixed number.",
     ccss="4.NF.B.3",
     wrm="WRM Year 5 · Autumn Block 4 · Step 4",
-    warm_domains=["Fractions", "Times", "Divide", "Add"],
+    warm_domains=["Place value", "Money", "Shapes", "Add"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {barsm(5, 3, w=200, h=36)}<p class="frame">{SBOX} / {SBOX}</p>', a="3/5", slide="What fraction is shaded?"),
-             high=dict(q=f'Complete. {eqm([(2, 3), "=", (None, 12)], fs=28)}', a="8", slide="2/3 = ___/12")),
-        dict(low=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___"),
-             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">30 ÷ 5 = {SBOX}</p>', a="6", slide="30 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
-             high=dict(q=f'<p class="big">148 + 76 = {SBOX}</p>', a="224", slide="148 + 76 = ___")),
+        dict(low=dict(q=f'How many tens are in 450?<p class="big">{SBOX}</p>', a="45", slide="How many tens are in 450? ___"),
+             high=dict(q=f'How many hundreds are in 36,200?<p class="big">{SBOX}</p>', a="362", slide="How many hundreds are in 36,200? ___")),
+        dict(low=dict(q=f'2 quarters + 2 dimes + 2 pennies =<p class="big">{SBOX}¢</p>', a="72¢", slide="2 quarters + 2 dimes + 2 pennies = ___¢"),
+             high=dict(q=f'You have 90¢. You buy a 35¢ pencil and a 40¢ eraser. How much is left?<p class="big">{SBOX}¢</p>', a="15¢", slide="You have 90¢. You buy a 35¢ pencil and a 40¢ eraser. How much is left? ___¢")),
+        dict(low=dict(q=f'Sides in all: 1 square and 1 pentagon.<p class="big">{SBOX}</p>', a="9 (4 + 5)", slide="Sides in all: 1 square and 1 pentagon. ___"),
+             high=dict(q=f'Sides in all: 3 triangles and 1 octagon.<p class="big">{SBOX}</p>', a="17 (3 + 3 + 3 + 8)", slide="Sides in all: 3 triangles and 1 octagon. ___")),
+        dict(low=dict(q=f'<p class="big">589 + 236 = {SBOX}</p>', a="825", slide="589 + 236 = ___"),
+             high=dict(q=f'<p class="big">3,749 + 4,659 = {SBOX}</p>', a="8,408", slide="3,749 + 4,659 = ___")),
     ],
     prereq=[
         dict(q=f'How many quarters make one whole?{pies(4, 4, r=36)}<p class="frame">{SBOX} quarters</p>', a="4",
@@ -119,7 +119,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count how many whole groups of the denominator fit; what is left is the fraction. The denominator does not change.</div>
 <h4>Key model</h4><p>Circles or bars grouped into wholes, then the division: 32 ÷ 7 = 4 r 4, so 32/7 = 4 4/7.</p>
 <h4>Avoid</h4><p>Do not teach the ÷ shortcut before the grouped picture is understood. Do not let students move the first digit across (32/3 is not 3 2/3).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, divide, add.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, money, shapes, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>What one whole is: 4 quarters make 1 whole.</li><li>Improper fraction or mixed number: 2 1/3 is the mixed number.</li><li>Divide with a remainder: 17 ÷ 5 = 3 r 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if “one whole = denominator parts” is not secure, stay here. Run the TA pre-teach: 9 halves, circle groups of 2, 4 wholes and 1 half (9/2 = 4 1/2). If remainders are shaky, skip count in the denominator up to the numerator.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = numerator bigger than (or equal to) the denominator</li><li><b>mixed number</b> = a whole number and a fraction</li><li><b>remaining</b> = the parts left over</li></ul>
@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“There are ___ parts in one whole, so there are ___ groups of ___ and ___ remaining.”</p><h4>Support</h4><p>Fraction strips, a number line in the unit fraction and a times table square on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square for the facts and the division.")
+                      tier2="Read the ★ questions aloud. Have play coins for the money row.")
 for p, g in zip(L["prereq"], [
     _gd(point="One whole = denominator parts: 4 quarters make 1 whole.", say="“How many quarters make one whole?”",
         ell="Point to “quarters” and “whole”. Frame: “4 quarters make 1 whole.” Chorus it, then partners.",

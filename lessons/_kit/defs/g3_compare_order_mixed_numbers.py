@@ -16,10 +16,10 @@ L = dict(
     ican="I can compare the wholes first, then the fractions, to compare and order mixed numbers.",
     ccss="3.NF.A.3, 4.NF.A.2",
     wrm="WRM Year 4 · Spring Block 3 · Step 5",
-    warm_domains=["Fractions", "Add", "Times", "Money"],
+    warm_domains=["Time", "Add", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'What fraction is shaded? {barsm(5, 3, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="3/5", slide="What fraction is shaded?"),
-             high=dict(q=f'How many fifths make 1 whole?<p class="big">{SBOX} fifths</p>', a="5", slide="How many fifths make 1 whole?")),
+        dict(low=dict(q=f'Half past 7.<p class="big">7:{SBOX}</p>', a="30", slide="Half past 7 = 7:___"),
+             high=dict(q=f'Quarter to 5.<p class="big">4:{SBOX}</p>', a="45", slide="Quarter to 5 = 4:___")),
         dict(low=dict(q=f'<p class="big">46 + 38 = {SBOX}</p>', a="84", slide="46 + 38 = ___"),
              high=dict(q=f'<p class="big">345 + 278 = {SBOX}</p>', a="623", slide="345 + 278 = ___")),
         dict(low=dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
@@ -99,7 +99,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the greater whole wins. Equal wholes: the greater fraction wins (same denominator).</div>
 <h4>Key model</h4><p>Rows of whole bars of the same length, or a number line: the longer row is greater.</p>
 <h4>Avoid</h4><p>Different denominators. Converting to improper fractions.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare proper fractions, same denominator: 3/8 &lt; 5/8.</li><li>Read &lt; and &gt;.</li><li>Read a mixed number: wholes and a part.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot compare 3/8 and 5/8, stay here. Run the TA pre-teach: bars of 3/8 and 5/8, the greater numerator is greater.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole number</b> = the number before the fraction</li><li><b>mixed number</b> = wholes and a fraction</li><li><b>compare</b> = decide which is greater</li></ul>
@@ -117,7 +117,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I compare the wholes.” “If they are the same, I compare the fractions.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face and real coins.")
 L["learn_guide"] = _gd(point="Wholes first. Only if the wholes are equal, compare the fractions.",
                        ell="Pre-teach 3 words: whole number, mixed number, compare. Point to the whole number on each card.",
                        student="“First I compare the wholes. If they are the same, I compare the fractions.” Rehearse: choral, partner, alone.",

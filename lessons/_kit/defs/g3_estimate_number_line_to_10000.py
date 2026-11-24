@@ -20,16 +20,16 @@ L = dict(
     ican="I can use the midpoint to estimate numbers on a number line to 10,000.",
     ccss="3.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 10",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Time", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">7,700, 7,800, {SBOX}</p>', a="7,900", slide="Count in 100s: 7,700, 7,800, ___"),
-             high=dict(q=f'<p class="big">10 less than 4,302 = {SBOX}</p>', a="4,292", slide="10 less than 4,302 = ___")),
-        dict(low=dict(q=f'<p class="big">250 + 250 = {SBOX}</p>', a="500", slide="250 + 250 = ___"),
-             high=dict(q=f'<p class="big">2,500 + 2,500 = {SBOX}</p>', a="5,000", slide="2,500 + 2,500 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 100 = {SBOX}</p>', a="600", slide="6 × 100 = ___"),
-             high=dict(q=f'<p class="big">30 × 10 = {SBOX}</p>', a="300", slide="30 × 10 = ___")),
-        dict(low=dict(q=f'1 m = 100 cm.<p class="big">Half of 1 m = {SBOX} cm</p>', a="50", slide="Half of 1 m = ___ cm"),
-             high=dict(q=f'1 kg = 1,000 g.<p class="big">Half of 1 kg = {SBOX} g</p>', a="500", slide="Half of 1 kg = ___ g")),
+        dict(low=dict(q=f'<p class="big">2/8 + 5/8 = {SBOX}</p>', a="7/8", slide="2/8 + 5/8 = ___"),
+             high=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["3/5", "3/10"])}', a="3/5", slide="Which is bigger: 3/5 or 3/10?")),
+        dict(low=dict(q=f'Half past 2.<p class="big">2:{SBOX}</p>', a="30", slide="Half past 2 = 2:___"),
+             high=dict(q=f'Quarter to 10.<p class="big">9:{SBOX}</p>', a="45", slide="Quarter to 10 = 9:___")),
+        dict(low=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___"),
+             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+        dict(low=dict(q=f'7 nickels.<p class="big">{SBOX} ¢</p>', a="35¢", slide="7 nickels = ___ cents"),
+             high=dict(q=f'3 quarters and 2 nickels.<p class="big">{SBOX} ¢</p>', a="85¢", slide="3 quarters and 2 nickels = ___ cents")),
     ],
     prereq=[
         dict(q=f'<p class="big">1,000 ÷ 2 = {SBOX}</p>', a="500", slide="1,000 ÷ 2 = ___"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> find the midpoint first (end ÷ 2), then the quarter points, to estimate. An estimate, not an exact value.</div>
 <h4>Key model</h4><p>A 0 to 10,000 line folded: midpoint 5,000, then quarters 2,500 and 7,500.</p>
 <h4>Avoid</h4><p>Demanding a precise answer, or treating this as rounding (that comes later).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Halve: 1,000 ÷ 2 = 500.</li><li>Halve: 10,000 ÷ 2 = 5,000.</li><li>A quarter: ¼ of 100 = 25.</li></ul>
 <div class="dnm"><b>Gate:</b> if halving multiples of 1,000 is shaky, stop. Secure 10,000 ÷ 2 = 5,000 and 5,000 ÷ 2 = 2,500 before estimating: every midpoint depends on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>midpoint</b> = the halfway mark</li><li><b>estimate</b> = a sensible “about” answer</li><li><b>closer</b> = nearer to</li></ul>
@@ -118,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The midpoint is ___. ___ is closer to ___ than ___.”</p><h4>Support</h4><p>A paper strip 0 to 10,000 to fold for the midpoint and quarters.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a metre stick for half of 1 m.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face and real coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halve 1,000: 500.", say="“Half of 1,000?”", ell="Teach “half = 2 equal parts”. Gesture: cut the air in two.", tier2="Share 10 hundred flats into 2 groups.",
         watch="Answering 50. Response: “500 + 500 = 1,000.”"),

@@ -22,14 +22,14 @@ L = dict(
     ican="I can use a 2-step function machine, and work backwards to find the input.",
     ccss="5.OA.A.2",
     wrm="WRM Year 6 · Spring Block 2 · Step 2",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Time", "Fractions"],
     warm=[
         dict(low=dict(q=f'Round to the nearest 10.<p class="big">6,482 → {BOX}</p>', a="6,480", slide="Round 6,482 to the nearest 10."),
              high=dict(q=f'Round to the nearest whole number.<p class="big">2.68 → {BOX}</p>', a="3", slide="Round 2.68 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">470 + 230 = {BOX}</p>', a="700", slide="470 + 230 = ___"),
+        dict(low=dict(q=f'<p class="big">4,470 + 2,230 = {BOX}</p>', a="6,700", slide="4,470 + 2,230 = ___"),
              high=dict(q=f'<p class="big">10,000 − 3,725 = {BOX}</p>', a="6,275", slide="10,000 − 3,725 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 7 = {BOX}</p>', a="63", slide="9 × 7 = ___"),
-             high=dict(q=f'<p class="big">15 × 6 = {BOX}</p>', a="90", slide="15 × 6 = ___")),
+        dict(low=dict(q=f'Practice starts at 3:20. It lasts 45 minutes.<p class="big">It ends at {BOX}</p>', a="4:05", slide="Practice starts at 3:20. It lasts 45 minutes. It ends at ___"),
+             high=dict(q=f'A bus leaves at 6:45. The trip takes 2 hours 30 minutes.<p class="big">It arrives at {BOX}</p>', a="9:15", slide="A bus leaves at 6:45. The trip takes 2 hours 30 minutes. It arrives at ___")),
         dict(low=dict(q=f'<p class="big">⅓ of 15 = {BOX}</p>', a="5", slide="⅓ of 15 = ___"),
              high=dict(q=f'<p class="big">⅖ of 25 = {BOX}</p>', a="10", slide="⅖ of 25 = ___")),
     ],
@@ -111,7 +111,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> two functions run left to right. A different order can give a different output. Backwards: start at the output and undo the last box first.</div>
 <h4>Key model</h4><p>Two linked boxes: input → [op] → [op] → output, with a small box for the number carried between the steps and red curved arrows for the inverse.</p>
 <h4>Avoid</h4><p>Writing the machine as algebra (2n + 1): that is Step 3. Keep it as machines and arithmetic.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, time, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1-step machine (Step 1): 5 → × 3 → 15.</li><li>Inverse operations: × 5 is undone by ÷ 5.</li><li>Run a 1-step machine backwards: ? → − 8 → 2, the input is 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse operations are not secure, backward work will fail. Rehearse “What undoes this?” for ×, ÷, +, − before the lesson. TA pre-teach: 1-step machines with a missing function, then feed one output into the next machine.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>function</b> = a rule</li><li><b>inverse</b> = the operation that undoes it</li><li><b>in order</b> = one box, then the next</li></ul>

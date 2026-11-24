@@ -21,10 +21,10 @@ L = dict(
     ican="I can compare and order fractions with the same denominator or the same numerator.",
     ccss="3.NF.A.1, 3.NF.A.3.D",
     wrm="WRM Year 3 · Spring Block 3 · Step 5",
-    warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+    warm_domains=["Place value", "Add and subtract", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'Write &lt; or &gt;. {cmp((1, 2), (1, 3), fs=28)}', a="1/2 > 1/3", slide="Write < or >: 1/2 ○ 1/3"),
-             high=dict(q=f'Write &lt; or &gt;. {cmp((1, 8), (1, 5), fs=28)}', a="1/8 < 1/5", slide="Write < or >: 1/8 ○ 1/5")),
+        dict(low=dict(q=f'What is the <b>4</b> worth in 247?{choices([4, 40, 400])}', a="40", slide="What is the 4 worth in 247?  4, 40 or 400?"),
+             high=dict(q=f'5 hundreds, 0 tens, 9 ones.<p class="big">{SBOX}</p>', a="509", slide="5 hundreds, 0 tens, 9 ones = ___")),
         dict(low=dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___"),
              high=dict(q=f'<p class="big">83 − 47 = {SBOX}</p>', a="36", slide="83 − 47 = ___")),
         dict(low=dict(q=f'<p class="big">5 × 4 = {SBOX}</p>', a="20", slide="5 × 4 = ___"),
@@ -88,7 +88,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> same denominator: compare numerators. Same numerator: the greater denominator is the SMALLER fraction.</div>
 <h4>Key model</h4><p>Two bars of the same length, stacked, split into equal parts; shade and line up.</p>
 <h4>Avoid</h4><p>Comparing bars of different sizes. Equivalent fractions.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shaded fraction: 2/7.</li><li>Name the unshaded part: 5/7.</li><li>Numerator and denominator.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot name 2/7 from a bar, stay here. Run the TA pre-teach: count equal parts, then shaded parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = top, how many parts we have</li><li><b>denominator</b> = bottom, how many equal parts</li><li><b>compare</b> = decide which is greater</li></ul>

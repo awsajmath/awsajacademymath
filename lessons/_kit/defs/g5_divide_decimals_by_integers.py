@@ -16,16 +16,16 @@ L = dict(
     ican="I can divide a decimal by a whole number by sharing each place value column, exchanging when I need to.",
     ccss="5.NBT.B.7",
     wrm="WRM Year 6 · Spring Block 3 · Step 8",
-    warm_domains=["Times", "Divide", "Decimals", "× 10, × 100"],
+    warm_domains=["Fractions", "Measurement", "Geometry", "Patterns"],
     warm=[
-        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
-             high=dict(q=f'<p class="big">8 × 12 = {BOX}</p>', a="96", slide="8 × 12 = ___")),
-        dict(low=dict(q=f'<p class="big">84 ÷ 4 = {BOX}</p>', a="21", slide="84 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">645 ÷ 5 = {BOX}</p>', a="129", slide="645 ÷ 5 = ___")),
-        dict(low=dict(q=f'<p class="frame">The value of the 3 in 4.37 is {SBOX}</p>', a="0.3 (3 tenths)", slide="The value of the 3 in 4.37 is ___"),
-             high=dict(q=f'<p class="frame">The value of the 7 in 12.07 is {SBOX}</p>', a="0.07 (7 hundredths)", slide="The value of the 7 in 12.07 is ___")),
-        dict(low=dict(q=f'<p class="big">3.6 × 10 = {BOX}</p>', a="36", slide="3.6 × 10 = ___"),
-             high=dict(q=f'<p class="big">0.45 × 100 = {BOX}</p>', a="45", slide="0.45 × 100 = ___")),
+        dict(low=dict(q=f'Circle the bigger fraction.{choices(["⅜", "⅝"])}', a="⅝", slide="Which is bigger: ⅜ or ⅝?"),
+             high=dict(q=f'Circle the bigger fraction.{choices(["⅔", "¾"])}', a="¾ (it is ¼ from 1; ⅔ is ⅓ from 1)", slide="Which is bigger: ⅔ or ¾?")),
+        dict(low=dict(q=f'<p class="big">6 kg = {BOX} g</p>', a="6,000", slide="6 kg = ___ g"),
+             high=dict(q=f'<p class="frame">4,500 g = {SBOX} kg {SBOX} g</p>', a="4 kg 500 g", slide="4,500 g = ___ kg ___ g")),
+        dict(low=dict(q=f'How many lines of symmetry does a rectangle have?<p class="big">{BOX}</p>', a="2", slide="How many lines of symmetry does a rectangle have?"),
+             high=dict(q=f'How many lines of symmetry does a regular hexagon have?<p class="big">{BOX}</p>', a="6", slide="How many lines of symmetry does a regular hexagon have?")),
+        dict(low=dict(q=f'Rule: add 25.<p class="big">40, 65, 90, {BOX}</p>', a="115", slide="Rule: add 25. 40, 65, 90, ___"),
+             high=dict(q=f'Rule: subtract 15.<p class="big">200, 185, 170, {SBOX}, {SBOX}</p>', a="155, 140", slide="Rule: subtract 15. 200, 185, 170, ___, ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">24 ÷ 2 = {BOX}</p>', a="12", slide="24 ÷ 2 = ___"),
@@ -106,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an empty column needs a 0 to hold the place (4.08 ÷ 4 = 1.02, not 1.2). The point goes straight up.</div>
 <h4>Key model</h4><p>Place value counters shared into rows → short division on squared paper.</p>
 <h4>Avoid</h4><p>Short division before the counters make sense. Moving the point.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, decimal place value, × 10 and × 100.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, number patterns.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>24 ÷ 2 = 12.</li><li>1 one = 10 tenths.</li><li>96 ÷ 3 = 32 by short division.</li></ul>
 <div class="dnm"><b>Gate:</b> students must know 1 one = 10 tenths and use short division with whole numbers. If not, run the TA Pre-teach with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1</li><li><b>hundredth</b> = 0.01</li><li><b>exchange</b> = swap 1 one for 10 tenths (or 1 tenth for 10 hundredths)</li></ul>
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“___ shared into ___ equal groups is ___ each.” “I exchange 1 ___ for 10 ___.”</p><h4>Support</h4><p>Place value counters, a place value chart, squared paper.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a number line.")
 for p, g in zip(L["prereq"], [
     _gd(point="Divide a 2-digit number.", say="“Share 2 tens and 4 ones into 2 groups.”",
         ell="Frame: “24 shared into 2 groups is 12.”", tier2="Base 10 blocks into 2 rows.",

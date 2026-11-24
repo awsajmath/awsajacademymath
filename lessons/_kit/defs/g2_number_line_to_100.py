@@ -18,16 +18,16 @@ L = dict(
     ican="I can find what each interval is worth and read numbers on a number line to 100.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 3",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Shapes", "Multiply", "Time"],
     warm=[
-        dict(low=dict(q=f'<p class="big">4 tens and 6 ones = {SBOX}</p>', a="46", slide="4 tens and 6 ones = ___"),
-             high=dict(q=f'<p class="big">63 = 50 + {SBOX}</p>', a="13", slide="63 = 50 + ___")),
-        dict(low=dict(q=f'<p class="big">30 + 20 = {SBOX}</p>', a="50", slide="30 + 20 = ___"),
-             high=dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___")),
+        dict(low=dict(q=f'1 whole = {SBOX} halves', a="2", slide="1 whole = ___ halves"),
+             high=dict(q=f'1 half = {SBOX} quarters', a="2", slide="1 half = ___ quarters")),
+        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
+             high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
         dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
              high=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+        dict(low=dict(q=f'<p class="big">1 day = {SBOX} hours</p>', a="24", slide="1 day = ___ hours"),
+             high=dict(q=f'Quarter to 4 is 3:{SBOX}', a="45", slide="Quarter to 4 is 3:___")),
     ],
     prereq=[
         dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> work out what each interval is worth first, then everything else follows. Count the intervals (spaces), not the marks.</div>
 <h4>Key model</h4><p>A big number line with the marks labelled in colour; count the spaces, not the marks.</p>
 <h4>Avoid</h4><p>Only showing 0 to 100 lines in 10s. Accepting a placed number without asking “Is it on a mark or between marks?”</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, multiply, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 40, 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count in 10s or 5s, or cannot answer 100 ÷ 10 and 50 ÷ 5, they cannot find the interval value. Stop and run the TA pre-teach: counting stick, count forwards and back in 10s, then divide the line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the space between two marks</li><li><b>mark</b> (WRM: division) = a line on the number line</li><li><b>estimate</b> = a close, sensible guess</li></ul>
@@ -118,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p><h4>Support</h4><p>Keep a large 0 to 100 number line visible, and 10 rods to show each interval is 10.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Give rods and cubes for 4 tens and 6 ones.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper square cut into quarters, a box and a clock on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s.", say="“40, 50, 60… what comes next?”", ell="Choral count in 10s with a hand jump for each ten.",
         tier2="Count along 10 rods, touching each one.", watch="Saying 61 (counting in 1s). Response: “Jump a whole ten: 60, 70.”",

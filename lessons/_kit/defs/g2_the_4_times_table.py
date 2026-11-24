@@ -97,16 +97,16 @@ L = dict(
     ican="I can count in 4s and use the 4 times-table.",
     ccss="2.OA.C.4, 3.OA.C.7",
     wrm="WRM Year 3 · Autumn Block 3 · Step 11",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Number", "Add", "Shapes", "Mass"],
     warm=[
-        dict(low=dict(q=f'Count in 2s.<p class="big">6, 8, 10, {SBOX}</p>', a="12", slide="Count in 2s: 6, 8, 10, ___"),
-             high=dict(q=f'Count in 50s.<p class="big">50, 100, 150, {SBOX}</p>', a="200", slide="Count in 50s: 50, 100, 150, ___")),
+        dict(low=dict(q=f'<p class="big">7 tens and 4 ones = {SBOX}</p>', a="74", slide="7 tens and 4 ones = ___"),
+             high=dict(q=f'<p class="big">1 more than 399 = {SBOX}</p>', a="400", slide="1 more than 399 = ___")),
         dict(low=dict(q=f'<p class="big">8 + 4 = {SBOX}</p>', a="12", slide="8 + 4 = ___"),
              high=dict(q=f'<p class="big">46 + 30 = {SBOX}</p>', a="76", slide="46 + 30 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 × 5 = ___"),
-             high=dict(q=f'<p class="big">3 × 7 = {SBOX}</p>', a="21", slide="3 × 7 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
+             high=dict(q=f'A cube has {SBOX} edges.', a="12", slide="A cube has ___ edges.")),
         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'<p class="big">100 cm = {SBOX} m</p>', a="1", slide="100 cm = ___ m")),
+             high=dict(q=f'A pencil is about…{choices(["5 g", "5 kg"])}', a="5 g", slide="A pencil is about 5 g or 5 kg?")),
     ],
     prereq=[
         dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
@@ -180,7 +180,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one array shows four facts (× 4, its turnaround, and two ÷ facts). × 4 is double, then double again.</div>
 <h4>Key model</h4><p>Equal groups of 4, an array of 4 rows, and the 2s track above the 4s track.</p>
 <h4>Avoid</h4><p>Rote chanting only. Counting in 4s from 0 as the only method. The 8 times-table and written methods are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Recall the 2 times-table: 6 × 2 = 12.</li><li>Read an array: 3 rows of 4 = 12.</li></ul>
 <div class="dnm"><b>Gate:</b> the doubling strategy fails without the 2 times-table. If the 2s are not secure, run the TA pre-teach first: build towers of 4 cubes and count on in 4s.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = groups with the same number in each</li><li><b>array</b> = rows and columns</li><li><b>double</b> = 2 times as many</li></ul>
@@ -198,7 +198,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 2s together on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a cube and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 4s from 4.", say="“4, 8, 12… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 12 comes ___.”",

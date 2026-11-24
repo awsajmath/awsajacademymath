@@ -5,6 +5,7 @@ two-colour counters and digit cards, big and uncluttered for SPED/ELL Kindergart
 Note: on this site the step comes before "Subtraction - find a part", so the minus sign is introduced here gently,
 always read off the part-whole model (whole first)."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
@@ -30,16 +31,16 @@ L = dict(
     ican="I can write the 8 facts for 2 parts and a whole.",
     ccss="K.OA.A.1, 1.OA.B.3, 1.OA.B.4",
     wrm="WRM Year 1 · Autumn Block 2 · Step 13",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{group("bird", 3, s=34)}</div>', a="3", slide="How many birds?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(6, per_row=3, r=12, gap=32)}</div>', a="6", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">5, 6, 7, {SBOX}</p>', a="8", slide="5, 6, 7, ___"),
-             high=dict(q=f'Count back.<p class="big">9, 8, 7, {SBOX}</p>', a="6", slide="9, 8, 7, ___")),
+             high=dict(q=f'Count back.<p class="big">14, 13, 12, {SBOX}</p>', a="11", slide="14, 13, 12, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([6, 10])}', a="10", slide="Which is bigger: 6 or 10?"),
-             high=dict(q=f'<b>1 less</b> than 5 is<p class="big">{SBOX}</p>', a="4", slide="1 less than 5 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{square()}</div>', a="4", slide="How many corners does a square have?")),
+             high=dict(q=f'Circle the <b>smaller</b> number.{choices([18, 13])}', a="13", slide="Which is smaller: 18 or 13?")),
+        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
+             high=dict(q=f'Circle the <b>rectangle</b>.<div class="vis">{wshapes("circle", "rect", "square")}</div>', a="the long rectangle (2nd shape)", slide="Circle the rectangle.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(210, 120)}</div>', a="the bottom line", slide="Circle the shorter line."),
+             high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(160, 110, 210)}</div>', a="the bottom line", slide="Circle the longest line.")),
     ],
     prereq=[
         dict(q=f'Write 2 additions.<div class="vis">{svg.part_whole(8, [5, 3], r=24)}</div><p class="big">5 + 3 = {SBOX}</p><p class="big">3 + 5 = {SBOX}</p>',
@@ -130,7 +131,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model (whole on top, two parts below), with counters or cubes on the mat.</p>
 <h4>Avoid</h4><p>Flipping a subtraction (5 {M} 2 = 3 so 2 {M} 5 = 3). Missing-number problems: first read all 8 facts from a model.</p>
 <h4>Site order</h4><p>On this site this lesson comes before “Subtraction - find a part”, so the {M} sign is new: read every subtract fact off the model as “whole take away a part leaves the other part”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Addition fact families: from 5, 3 and 8, write 2 additions.</li><li>The whole first: 8 = 5 + 3.</li><li>Take away: 5 counters, take away 2, 3 are left.</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure (which number is the whole, which are the parts), stay there. Run the WR TA pre-teach (counters on a part-whole model, then the 4 addition facts) first.</div>""",
     "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>fact family</b> = all 8 facts from the same 3 numbers</li></ul>
@@ -148,7 +149,7 @@ L["guide"] = {
     "Sheet": f"""<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-colour counters, cubes and + / {M} / = cards on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Addition fact family: the parts swap, the whole stays.", say="“From 5, 3 and 8, write 2 additions.”",
         ell="Stem: “5 plus 3 is equal to 8.”", tier2="Counters on the model: move the 2 parts.",

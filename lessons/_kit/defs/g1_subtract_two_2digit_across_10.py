@@ -15,12 +15,12 @@ L = dict(
     ican="I can subtract a 2-digit number and exchange 1 ten for 10 ones.",
     ccss="1.NBT.C.6, 2.NBT.B.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 18",
-    warm_domains=["Number", "Add", "Measure", "Shapes"],
+    warm_domains=["Time", "Money", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'What number? <div class="vis">{svg.base10(2, 7)}</div> {SBOX}', a="27", slide="What number is shown?"),
-             high=dict(q=f'<p class="big">10 more than 89 is {SBOX}</p>', a="99", slide="10 more than 89 is ___")),
-        dict(low=dict(q=f'<p class="big">3 + 4 = {SBOX}</p>', a="7", slide="3 + 4 = ___"),
-             high=dict(q=f'<p class="big">36 + 23 = {SBOX}</p>', a="59", slide="36 + 23 = ___")),
+        dict(low=dict(q=f'1 hour after 2 o’clock is<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="1 hour after 2 o’clock is ___ o’clock"),
+             high=dict(q=f'Tomorrow is <b>Sunday</b>. What day was yesterday?{choices(["Friday", "Monday"])}', a="Friday", slide="Tomorrow is Sunday. What day was yesterday? Friday or Monday?")),
+        dict(low=dict(q=f'Which coin is worth more?{choices(["a nickel", "a penny"])}', a="a nickel", slide="Which coin is worth more: a nickel or a penny?"),
+             high=dict(q=f'1 dime and 1 nickel =<p class="big">{SBOX} cents</p>', a="15", slide="1 dime and 1 nickel = ___ cents")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the top line", slide="Circle the shorter line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(8)}</div> {SBOX} cubes', a="8 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the square (middle)", slide="Circle the square."),
@@ -92,7 +92,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the exchange is the whole lesson. After it, there is one ten fewer. Always take the second ones digit from the first (3 − 5, not 5 − 3).</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart: swap a rod for 10 cubes, then cross out.</p>
 <h4>Avoid</h4><p>Subtracting the smaller ones digit from the larger to avoid the exchange.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>13 − 3 = 10.</li><li>1 ten = 10 ones.</li><li>15 − 6 = 9 (subtract across 10).</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say 1 ten = 10 ones, stay here. Physically swap one rod for ten cubes and count. The exchange is the whole lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap a ten for ten ones</li><li><b>not enough</b> = too few</li><li><b>ones, tens</b> = the columns</li></ul>

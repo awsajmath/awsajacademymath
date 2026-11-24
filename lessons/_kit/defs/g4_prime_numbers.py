@@ -32,16 +32,16 @@ L = dict(
     ican="I can tell if a number is prime by finding its factors.",
     ccss="4.OA.B.4",
     wrm="WRM Year 5 · Autumn Block 3 · Step 5",
-    warm_domains=["Times", "Factors", "Add", "Money"],
+    warm_domains=["Place value", "Measure", "Add", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">7 × 6 = {SBOX}</p>', a="42", slide="7 × 6 = ___"),
-             high=dict(q=f'<p class="big">12 × 4 = {SBOX}</p>', a="48", slide="12 × 4 = ___")),
-        dict(low=dict(q=f'Is 3 a factor of 12?{yes_no()}', a="Yes (3 × 4 = 12)", slide="Is 3 a factor of 12?"),
-             high=dict(q=f'List the factors of 18.<p class="frame">{SBOX} {SBOX} {SBOX} {SBOX} {SBOX} {SBOX}</p>', a="1, 2, 3, 6, 9, 18", slide="List the factors of 18.")),
+        dict(low=dict(q=f'Round 6,850 to the nearest thousand.<p class="big">{SBOX}</p>', a="7,000", slide="Round 6,850 to the nearest thousand. ___"),
+             high=dict(q=f'Round 749,600 to the nearest 100,000.<p class="big">{SBOX}</p>', a="700,000", slide="Round 749,600 to the nearest 100,000. ___")),
+        dict(low=dict(q=f'A rectangle is 4 cm by 5 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="18 cm", slide="A rectangle is 4 cm by 5 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A fence goes around a garden 12 m by 8 m. How long is the fence?<p class="big">{SBOX} m</p>', a="40 m", slide="A fence goes around a garden 12 m by 8 m. How long is the fence? ___ m")),
         dict(low=dict(q=f'<p class="big">345 + 128 = {SBOX}</p>', a="473", slide="345 + 128 = ___"),
              high=dict(q=f'<p class="big">4,672 + 2,859 = {SBOX}</p>', a="7,531", slide="4,672 + 2,859 = ___")),
-        dict(low=dict(q=f'<p class="big">$2.50 + $1.25 = {SBOX}</p>', a="$3.75", slide="$2.50 + $1.25 = ___"),
-             high=dict(q=f'<p class="big">$10.00 − $3.65 = {SBOX}</p>', a="$6.35", slide="$10.00 − $3.65 = ___")),
+        dict(low=dict(q=f'3 quarters + 2 nickels =<p class="big">{SBOX}¢</p>', a="85¢", slide="3 quarters + 2 nickels = ___¢"),
+             high=dict(q=f'Pay $1 for a 45¢ juice. How much change?<p class="big">{SBOX}¢</p>', a="55¢", slide="Pay $1 for a 45¢ juice. How much change? ___¢")),
     ],
     prereq=[
         dict(q=f'How many factors does 1 have?{choices(["0", "1", "2"])}', a="1 (just 1)", slide="How many factors does 1 have?"),
@@ -104,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> EXACTLY two factors. 1 is not prime (one factor). 2 is prime and even.</div>
 <h4>Key model</h4><p>Dot arrays: a prime makes only one rectangle (1 row).</p>
 <h4>Avoid</h4><p>Prime factors and factor trees (later). Guessing by “odd”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, factors, add, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, add, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 has one factor.</li><li>List the factors of 9 and 17.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot list factors in pairs, stay here. Build arrays with counters for 6, 9 and 12 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>prime number</b> = exactly 2 factors</li><li><b>composite number</b> = more than 2 factors</li><li><b>factor</b> = divides with no remainder</li></ul>
@@ -122,7 +122,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The only factors of ___ are 1 and ___, so ___ is a prime number.” “___ has more than two factors, so it is composite.”</p><h4>Support</h4><p>Counters, a hundred square and a multiplication chart.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a multiplication chart.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have play coins for the money row.")
 L["learn_guide"] = _gd(point="Prime = exactly 2 factors. Composite = more than 2.",
                        ell="Pre-teach 3 words: prime, composite, factor. Hold up 2 fingers for “exactly two”.",
                        student="“The only factors of ___ are 1 and ___, so ___ is a prime number.” Rehearse: choral, partner, alone.",

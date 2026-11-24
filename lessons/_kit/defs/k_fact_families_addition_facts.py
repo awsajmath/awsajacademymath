@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 4 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-colour ten frames, part-whole models,
 bar models and digit cards, big and uncluttered for SPED/ELL Kindergarten students. Addition facts only."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import rect_big, triangle_big
 from defs._k_w11 import crow, pwc, pw, bar, cards, tf2, add_sent, whole_sent, fam4, TF
@@ -20,16 +21,16 @@ L = dict(
     ican="I can write 4 addition facts for 2 parts and a whole.",
     ccss="K.OA.A.1, K.OA.A.3, 1.OA.B.3",
     wrm="WRM Year 1 · Autumn Block 2 · Step 4",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(5, per_row=5, r=12, gap=32)}</div>', a="5", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(10, per_row=5, r=12, gap=32)}</div>', a="10", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">3, 4, 5, {SBOX}</p>', a="6", slide="3, 4, 5, ___"),
              high=dict(q=f'Fill the gap.<p class="big">6, {SBOX}, 8, 9</p>', a="7", slide="6, ___, 8, 9")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([5, 1])}', a="1", slide="Which is smaller: 5 or 1?"),
-             high=dict(q=f'<b>1 less</b> than 10 is<p class="big">{SBOX}</p>', a="9", slide="1 less than 10 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{triangle_big()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{rect_big()}</div>', a="4", slide="How many corners does a rectangle have?")),
+        dict(low=dict(q=f'Circle the number <b>nine</b>.{choices([6, 9, 2])}', a="9", slide="Which number is nine: 6, 9 or 2?"),
+             high=dict(q=f'Circle the number <b>fourteen</b>.{choices([40, 14, 4])}', a="14", slide="Which number is fourteen: 40, 14 or 4?")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+             high=dict(q=f'Circle the shape that is <b>not</b> a triangle.<div class="vis">{wshapes("tri", "square", "tri_down")}</div>', a="the square (2nd shape)", slide="Circle the shape that is not a triangle.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(2, 4)}</div>', a="the 1st tower", slide="Circle the shorter tower."),
+             high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(5, 3, 4)}</div>', a="the 2nd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[
         dict(q=f'Circle the <b>whole</b>.<div class="vis">{svg.part_whole(6, [4, 2], r=24)}</div>{choices([6, 4, 2])}', a="6", slide="The whole is 6, the parts are 4 and 2. Which number is the whole?"),
@@ -101,7 +102,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> only the parts swap. The whole stays the whole (5 = 3 + 2, never 3 = 5 + 2). Doubles give only 2 facts.</div>
 <h4>Key model</h4><p>Part-whole model and a two-colour ten frame, then 4 sentences. Then the bar model and digit cards.</p>
 <h4>Avoid</h4><p>Subtraction facts, the − sign and the word “times”. Addition only in this step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name the whole in a part-whole model.</li><li>Complete a number sentence for a picture (last lesson): 3 + 1 = 4.</li><li>Read = as “is equal to”: 5 = 3 + 2 is true.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot point to the parts and the whole, stop. Run the TA pre-teach (bus story 3 + 2 = 5 on a part-whole model) before fact families.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>fact family</b> = all the facts with the same parts and whole</li></ul>
@@ -119,7 +120,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.” “The parts can swap. The whole stays the same.”</p><h4>Support</h4><p>Part-whole mat, two-colour counters, ten frames, digit cards and + / = cards on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="The whole is all of it: the biggest number.", say="“Which are the parts? Which is the whole?”", tier2="Point to the top circle: the whole.",
         ell="Teach “whole” with a gesture: hands make a big circle. “Part”: one hand cupped. Frame: “The whole is ___.”", watch="Circling 4 (the first part). Response: “The whole is all of it. Which is the biggest?”",

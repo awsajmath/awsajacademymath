@@ -21,16 +21,16 @@ L = dict(
     ican="I can divide and decide what the remainder means in a word problem.",
     ccss="4.OA.A.3",
     wrm="Custom CCSS lesson · #24",
-    warm_domains=["Times", "Divide", "Remainders", "Subtract"],
+    warm_domains=["Place value", "Measure", "Money", "Subtract"],
     warm=[
-        dict(low=dict(q=f'<p class="big">7 × 6 = {SBOX}</p>', a="42", slide="7 × 6 = ___"),
-             high=dict(q=f'<p class="big">9 × 8 = {SBOX}</p>', a="72", slide="9 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">45 ÷ 5 = {SBOX}</p>', a="9", slide="45 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">84 ÷ 7 = {SBOX}</p>', a="12", slide="84 ÷ 7 = ___")),
-        dict(low=dict(q=f'<p class="frame">17 ÷ 5 = {SBOX} r {SBOX}</p>', a="3 r 2", slide="17 ÷ 5 = ___ r ___"),
-             high=dict(q=f'<p class="frame">50 ÷ 6 = {SBOX} r {SBOX}</p>', a="8 r 2", slide="50 ÷ 6 = ___ r ___")),
-        dict(low=dict(q=f'<p class="big">100 − 36 = {SBOX}</p>', a="64", slide="100 − 36 = ___"),
-             high=dict(q=f'<p class="big">403 − 158 = {SBOX}</p>', a="245", slide="403 − 158 = ___")),
+        dict(low=dict(q=f'<p class="frame">100 less than 3,025 = {SBOX}</p>', a="2,925", slide="100 less than 3,025 = ___"),
+             high=dict(q=f'<p class="frame">100,000 less than 1,000,000 = {SBOX}</p>', a="900,000", slide="100,000 less than 1,000,000 = ___")),
+        dict(low=dict(q=f'A rectangle is 8 cm by 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="28 cm", slide="A rectangle is 8 cm by 6 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A field is 45 m by 30 m. Perimeter =<p class="big">{SBOX} m</p>', a="150 m", slide="A field is 45 m by 30 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'3 quarters + 4 nickels =<p class="big">{SBOX}¢</p>', a="95¢", slide="3 quarters + 4 nickels = ___¢"),
+             high=dict(q=f'Is 11 dimes more than 4 quarters?{yes_no()}', a="Yes: 110¢ is more than 100¢", slide="Is 11 dimes more than 4 quarters?")),
+        dict(low=dict(q=f'<p class="big">800 − 345 = {SBOX}</p>', a="455", slide="800 − 345 = ___"),
+             high=dict(q=f'<p class="big">7,200 − 3,456 = {SBOX}</p>', a="3,744", slide="7,200 − 3,456 = ___")),
     ],
     prereq=[
         dict(q=f'Look at the groups.{groups(14, 4, r=9)}<p class="frame">14 ÷ 4 = {SBOX} r {SBOX}</p>', a="3 r 2",
@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Dots in equal groups (remainder in orange), then the four decision cards. Bar models for bigger numbers and for step 1 of 2-step problems (a letter stands for the unknown).</p>
 <h4>Avoid</h4><p>Do not accept “6 r 2” as an answer to a story. Do not teach key words alone: read the whole question.</p>
 <h4>EE access (M.EE.4.OA.3)</h4><p>Solve one-step real-world problems with manipulatives. Tier 2: act out with counters, one-step problems only, numbers within 50.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, remainders, subtract.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, money, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a remainder from groups: 14 ÷ 4 = 3 r 2.</li><li>Divide with a remainder: 29 ÷ 6 = 4 r 5.</li><li>A share as a fraction: 1 pizza by 4 = 1/4 each.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot find a remainder, stay concrete: counters into cups of 4, count the cups, count what is left. Only then add stories.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>remainder</b> = the amount left over</li><li><b>interpret</b> = decide what it means</li><li><b>needed</b> = everyone or everything must fit</li></ul>
@@ -139,7 +139,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The remainder is ___, so the answer is ___ because ___.”</p><h4>Support</h4><p>Counters and cups, a times table square, the four decision cards on the table.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow counters and a times table square.")
+                      tier2="Read the ★ questions aloud. Have play coins and a place value chart ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a remainder from equal groups.", say="“How many full groups? How many left?”",
         ell="Point to “groups” and “left”. Frame: “There are 3 groups of 4 and 2 left.”",

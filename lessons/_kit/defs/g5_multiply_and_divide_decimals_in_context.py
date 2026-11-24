@@ -15,16 +15,16 @@ L = dict(
     ican="I can draw a bar model to decide whether to multiply or divide, then solve a decimal word problem.",
     ccss="5.NBT.B.7",
     wrm="WRM Year 6 · Spring Block 3 · Step 9",
-    warm_domains=["Times", "Divide", "× decimals", "÷ decimals"],
+    warm_domains=["Fractions", "Geometry", "Time", "Patterns"],
     warm=[
-        dict(low=dict(q=f'<p class="big">12 × 7 = {BOX}</p>', a="84", slide="12 × 7 = ___"),
-             high=dict(q=f'<p class="big">1.2 × 7 = {BOX}</p>', a="8.4", slide="1.2 × 7 = ___")),
-        dict(low=dict(q=f'<p class="big">45 ÷ 9 = {BOX}</p>', a="5", slide="45 ÷ 9 = ___"),
-             high=dict(q=f'<p class="big">4.5 ÷ 9 = {BOX}</p>', a="0.5", slide="4.5 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 6 = {BOX}</p>', a="48", slide="8 × 6 = ___"),
-             high=dict(q=f'<p class="big">8 × 0.6 = {BOX}</p>', a="4.8", slide="8 × 0.6 = ___")),
-        dict(low=dict(q=f'<p class="big">72 ÷ 8 = {BOX}</p>', a="9", slide="72 ÷ 8 = ___"),
-             high=dict(q=f'<p class="big">0.72 ÷ 8 = {BOX}</p>', a="0.09", slide="0.72 ÷ 8 = ___")),
+        dict(low=dict(q=f'<p class="big">1¾ = {BOX} quarters</p>', a="7", slide="1¾ = ___ quarters"),
+             high=dict(q=f'<p class="big">2⅗ = {BOX} fifths</p>', a="13", slide="2⅗ = ___ fifths")),
+        dict(low=dict(q=f'What is a shape with 8 sides called?{choices(["hexagon", "octagon", "pentagon"])}', a="octagon", slide="What is a shape with 8 sides called: hexagon, octagon or pentagon?"),
+             high=dict(q=f'Which shape has 4 equal sides but no right angles?{choices(["square", "rhombus", "rectangle"])}', a="rhombus", slide="Which shape has 4 equal sides but no right angles: square, rhombus or rectangle?")),
+        dict(low=dict(q=f'School starts at 7:30 and ends at 2:30. How many hours?<p class="big">{BOX} hours</p>', a="7", slide="School starts at 7:30 and ends at 2:30. How many hours?"),
+             high=dict(q=f'A film starts at 4:50 and ends at 6:25. How long is it?<p class="frame">{SBOX} hour {SBOX} minutes</p>', a="1 hour 35 minutes", slide="A film starts at 4:50 and ends at 6:25. How long is it?")),
+        dict(low=dict(q=f'Rule: add 9.<p class="big">7, 16, 25, {BOX}</p>', a="34", slide="Rule: add 9. 7, 16, 25, ___"),
+             high=dict(q=f'What comes next?<p class="big">5, 12, 19, 26, {BOX}</p>', a="33 (add 7)", slide="What comes next? 5, 12, 19, 26, ___")),
     ],
     prereq=[
         dict(q=f'<p class="big">0.3 × 6 = {BOX}</p>', a="1.8", slide="0.3 × 6 = ___"),
@@ -109,7 +109,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> money and measures keep their decimal places ($4.20, not $4.2). Two-step problems need both steps.</div>
 <h4>Key model</h4><p>Bar model (equal parts and a total) and comparison bars.</p>
 <h4>Avoid</h4><p>Guessing the operation from key words. Stopping after one step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ the whole-number fact or ★★ the decimal fact. 4 minutes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, geometry, time, number patterns.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>0.3 × 6 = 1.8.</li><li>8.4 ÷ 4 = 2.1.</li><li>5 bags of 0.3 kg: the whole is unknown, so ×.</li></ul>
 <div class="dnm"><b>Gate:</b> students must multiply and divide a decimal by a whole number. If not, go back to the counters from Divide decimals by integers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>total</b> = the whole amount</li><li><b>each</b> = one equal part</li><li><b>bar model</b> = a drawing of the whole and its parts</li></ul>
@@ -126,8 +126,8 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___, so I ___.” “The whole is ___. One part is ___.”</p><h4>Support</h4><p>Bar model mat, squared paper, place value counters.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review: the ★★ side is the ★ fact made 10 or 100 times smaller.",
-                      tier2="Do the ★ side, then try one ★★ with a place value chart.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
 for p, g in zip(L["prereq"], [
     _gd(point="Multiply tenths by a whole number.", say="“3 tenths × 6 = 18 tenths.”",
         ell="Frame: “6 lots of 0.3 is 1.8.”", tier2="Six 0.1 counters, three times.",

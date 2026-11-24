@@ -18,16 +18,16 @@ L = dict(
     ican="I can say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
     ccss="4.OA.A.1",
     wrm="Custom CCSS lesson · #23",
-    warm_domains=["Times", "Add", "Place value", "Divide"],
+    warm_domains=["Fractions", "Add", "Place value", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
+        dict(low=dict(q=f'A ribbon is cut into 6 equal parts. What fraction is 1 part?<p class="big">{SBOX}</p>', a="1/6", slide="A ribbon is cut into 6 equal parts. What fraction is 1 part? ___"),
+             high=dict(q=f'Which is equal to 2 wholes?{choices(["2/4", "8/4", "4/8"])}', a="8/4", slide="Which is equal to 2 wholes: 2/4, 8/4 or 4/8?")),
+        dict(low=dict(q=f'<p class="big">428 + 315 = {SBOX}</p>', a="743", slide="428 + 315 = ___"),
              high=dict(q=f'<p class="big">2,458 + 1,375 = {SBOX}</p>', a="3,833", slide="2,458 + 1,375 = ___")),
         dict(low=dict(q=f'<p class="frame">470 = {SBOX} hundreds {SBOX} tens</p>', a="4 hundreds 7 tens", slide="470 = ___ hundreds ___ tens"),
              high=dict(q=f'<p class="frame">6,305 = 6,000 + {SBOX} + 5</p>', a="300", slide="6,305 = 6,000 + ___ + 5")),
-        dict(low=dict(q=f'<p class="big">18 ÷ 3 = {SBOX}</p>', a="6", slide="18 ÷ 3 = ___"),
-             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+        dict(low=dict(q=f'4 dimes + 3 nickels =<p class="big">{SBOX}¢</p>', a="55¢", slide="4 dimes + 3 nickels = ___¢"),
+             high=dict(q=f'A snack is 80¢. You have 2 quarters. How much more do you need?<p class="big">{SBOX}¢</p>', a="30¢", slide="A snack is 80¢. You have 2 quarters. How much more do you need? ___¢")),
     ],
     prereq=[
         dict(q=f'Look at the groups.{groups(15, 5, r=10)}<p class="frame">5 + 5 + 5 = {SBOX} × 5 = {SBOX}</p>', a="3 × 5 = 15",
@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Comparison bars: a small bar of 1 cell, and a big bar made of copies of that cell. Count the copies: that is the “times”.</p>
 <h4>Avoid</h4><p>Do not teach “times as many” as a key word alone. Always show the copies on the bar.</p>
 <h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then make 2, 3 or 4 copies; numbers within 30.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, place value, divide.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, place value, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition as multiplication: 5 + 5 + 5 = 3 × 5.</li><li>A times fact: 6 × 4 = 24.</li><li>Double as 2 times: 2 × 8 = 16.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot link 5 + 5 + 5 to 3 × 5, build it with cube towers first: one tower of 5, then 3 towers of 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at two amounts</li><li><b>times as many</b> = the small amount again and again</li><li><b>equation</b> = a number sentence with =</li></ul>
@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, comparison bar strips.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square and base 10 blocks.")
+                      tier2="Read the ★ questions aloud. Allow base 10 blocks and play coins.")
 for p, g in zip(L["prereq"], [
     _gd(point="Repeated addition is multiplication: 3 groups of 5 = 3 × 5.", say="“How many groups? How many in each?”",
         ell="Point to “groups”. Frame: “There are 3 groups of 5.”", tier2="Build 3 cube towers of 5.",

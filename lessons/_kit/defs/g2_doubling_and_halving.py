@@ -182,16 +182,16 @@ L = dict(
     ican="I can double a number (× 2) and halve a number (÷ 2).",
     ccss="2.OA.C.3, 3.OA.A.1, 3.OA.A.2",
     wrm="WRM Year 2 · Spring Block 2 · Step 11",
-    warm_domains=["Number", "Add", "Times", "Money"],
+    warm_domains=["Number", "Subtract", "Time", "Money"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">30, 40, 50, {SBOX}</p>', a="60", slide="Count in 10s: 30, 40, 50, ___"),
-             high=dict(q=f'Count in 5s.<p class="big">35, 40, 45, {SBOX}</p>', a="50", slide="Count in 5s: 35, 40, 45, ___")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">13 + 5 = {SBOX}</p>', a="18", slide="13 + 5 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___")),
-        dict(low=dict(q=f'<p class="big">10¢ + 5¢ = {SBOX}¢</p>', a="15¢", slide="10¢ + 5¢ = ___¢"),
-             high=dict(q=f'<p class="big">20¢ + 50¢ = {SBOX}¢</p>', a="70¢", slide="20¢ + 50¢ = ___¢")),
+        dict(low=dict(q=f'<p class="big">10 less than 64 = {SBOX}</p>', a="54", slide="10 less than 64 = ___"),
+             high=dict(q=f'<p class="big">100 more than 860 = {SBOX}</p>', a="960", slide="100 more than 860 = ___")),
+        dict(low=dict(q=f'<p class="big">57 − 23 = {SBOX}</p>', a="34", slide="57 − 23 = ___"),
+             high=dict(q=f'<p class="big">70 − 34 = {SBOX}</p>', a="36", slide="70 − 34 = ___")),
+        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+             high=dict(q=f'Quarter past 4 is 4:{SBOX}', a="15", slide="Quarter past 4 is 4:___")),
+        dict(low=dict(q=f'A dime and 4 pennies = {SBOX}¢', a="14¢", slide="A dime and 4 pennies = ___¢"),
+             high=dict(q=f'A quarter, a dime and 3 pennies = {SBOX}¢', a="38¢", slide="A quarter, a dime and 3 pennies = ___¢")),
     ],
     prereq=[
         dict(q=f'<p class="big">8 ÷ 2 = {SBOX}</p>', a="4", slide="8 ÷ 2 = ___"),
@@ -271,7 +271,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> double = × 2, the same amount again (not + 2). Half = ÷ 2, 2 equal parts (not - 2). They undo each other.</div>
 <h4>Key model</h4><p>Ten frames: fill the same amount again to double; deal the counters into 2 equal boxes to halve.</p>
 <h4>Avoid</h4><p>Halving odd numbers (no equal whole parts yet). Teaching “half” as a fraction of a shape here.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A ÷ 2 fact: 8 ÷ 2.</li><li>Add a number to itself: 6 + 6.</li><li>Equal parts: “Are the two parts equal?”</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot recall × 2 / ÷ 2 facts or add a number to itself, doubling and halving have no anchor. Secure these first: rehearse on a 2s track and run the TA pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>inverse</b> = it undoes</li></ul>
@@ -289,7 +289,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.” “Halving undoes doubling.”</p><h4>Support</h4><p>Keep ten frames, counters and cubes on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers or the hundred square.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, a clock and real coins on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall a ÷ 2 fact.", say="“8 ÷ 2? How do you know?”",
         ell="Read “÷ 2” as “shared into 2”. Frame: “8 shared into 2 is ___.”",

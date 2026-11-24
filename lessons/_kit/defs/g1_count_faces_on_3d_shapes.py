@@ -36,16 +36,16 @@ L = dict(
     ican="I can count the faces on a 3D shape.",
     ccss="1.G.A.1, 2.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 8",
-    warm_domains=["Number", "Add", "Subtract", "Shape"],
+    warm_domains=["Number", "Add", "Time", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">45, 46, 47, {SBOX}</p>', a="48", slide="What comes next? 45, 46, 47, ___"),
-             high=dict(q=f'Count in 5s.<p class="big">35, 40, 45, {SBOX}</p>', a="50", slide="Count in 5s: 35, 40, 45, ___")),
+        dict(low=dict(q=f'<p class="big">7 tens 4 ones = {SBOX}</p>', a="74", slide="7 tens 4 ones = ___"),
+             high=dict(q=f'Count in 5s.<p class="big">80, 85, 90, {SBOX}</p>', a="95", slide="Count in 5s: 80, 85, 90, ___")),
         dict(low=dict(q=f'<p class="big">5 + 5 = {SBOX}</p>', a="10", slide="5 + 5 = ___"),
              high=dict(q=f'<p class="big">48 + 21 = {SBOX}</p>', a="69", slide="48 + 21 = ___")),
-        dict(low=dict(q=f'<p class="big">10 − 3 = {SBOX}</p>', a="7", slide="10 − 3 = ___"),
-             high=dict(q=f'<p class="big">64 − 30 = {SBOX}</p>', a="34", slide="64 − 30 = ___")),
-        dict(low=dict(q=f'How many sides? <div class="vis">{pic(TRI, 76, "yellow", write=False)}</div> {SBOX} sides', a="3 sides", slide="How many sides does a triangle have?"),
-             high=dict(q=f'How many vertices? <div class="vis">{pic(PENT, 80, "pink", write=False)}</div> {SBOX} vertices', a="5 vertices", slide="How many vertices does a pentagon have?")),
+        dict(low=dict(q=f'What day comes before <b>Sunday</b>?{choices(["Saturday", "Monday"])}', a="Saturday", slide="What day comes before Sunday? Saturday or Monday?"),
+             high=dict(q=f'Play starts at 10 o’clock. It ends 2 hours later. When does it end?<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="Play starts at 10 o’clock. It ends 2 hours later. When does it end? ___ o’clock")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
     ],
     prereq=[
         dict(q=f'Which is a cube? <div class="vis">{solids(["cube", "cuboid"], 80, ["orange", "blue"])}</div>{choices(["A", "B"])}', a="A", slide="Which is a cube: A or B?"),
@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a face is flat; count each one once (touch, mark or turn the solid). A curved surface is not a face. A picture hides the faces at the back.</div>
 <h4>Key model</h4><p>Hold the real solid; touch and count each face; a net shows all the faces flat.</p>
 <h4>Avoid</h4><p>Counting hidden faces from a picture with no solid or net to check. Edges and vertices of 3D shapes come in later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, shape (sides and vertices).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a 3D shape: cube.</li><li>Name a 2D shape: hexagon.</li><li>Count sides: a pentagon has 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if naming 3D or 2D shapes is not secure, run the whole TA pre-teach first: “Hold up a cube. What 3D shape is this?” then name the 2D faces on each solid.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>face</b> = a flat surface on a 3D shape</li><li><b>flat</b> = not curved</li><li><b>curved surface</b> = a round surface, not a face</li></ul>

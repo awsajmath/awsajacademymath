@@ -25,14 +25,14 @@ L = dict(
     ican="I can use the inverse to check addition and subtraction.",
     ccss="2.NBT.B.7, 3.NBT.A.2",
     wrm="WRM Year 3 · Autumn Block 2 · Step 21",
-    warm_domains=["Number", "Add", "Multiply", "Money"],
+    warm_domains=["Time", "Shapes", "Multiply", "Money"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 more than 34 = {SBOX}</p>', a="44", slide="10 more than 34 = ___"),
-             high=dict(q=f'<p class="big">100 more than 456 = {SBOX}</p>', a="556", slide="100 more than 456 = ___")),
-        dict(low=dict(q=f'<p class="big">30 + 40 = {SBOX}</p>', a="70", slide="30 + 40 = ___"),
-             high=dict(q=f'<p class="big">35 + 65 = {SBOX}</p>', a="100", slide="35 + 65 = ___")),
-        dict(low=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___"),
-             high=dict(q=f'<p class="big">16 × 10 = {SBOX}</p>', a="160", slide="16 × 10 = ___")),
+        dict(low=dict(q=f'Half past 4 is 4:{SBOX}', a="30", slide="Half past 4 is 4:___"),
+             high=dict(q=f'Quarter to 6 is 5:{SBOX}', a="45", slide="Quarter to 6 is 5:___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} vertices.', a="8", slide="A cube has ___ vertices.")),
+        dict(low=dict(q=f'<p class="big">2 × 7 = {SBOX}</p>', a="14", slide="2 × 7 = ___"),
+             high=dict(q=f'<p class="big">{SBOX} × 5 = 35</p>', a="7", slide="___ × 5 = 35")),
         dict(low=dict(q=f'<p class="big">4 dimes = {SBOX}¢</p>', a="40¢", slide="4 dimes = ___¢"),
              high=dict(q=f'<p class="big">$1 = {SBOX}¢</p>', a="100¢", slide="$1 = ___¢")),
     ],
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a check uses the INVERSE, not the same sum again. Always take a part from the whole.</div>
 <h4>Key model</h4><p>Part-whole and bar models: whole on top, parts below; the fact family.</p>
 <h4>Avoid</h4><p>Subtracting a part from a part. Redoing the same calculation as a “check”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, multiply, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, multiply, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from parts.</li><li>A related fact (5 + 8 = 13, so 13 − 8).</li><li>+10 then −10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find a missing part or whole, run the TA pre-teach (50 and 3, then missing parts) before fact families.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite, it undoes</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
@@ -122,7 +122,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of add is subtract.”</p><h4>Support</h4><p>Bar model strips, part-whole mats and base 10.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and dimes on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a cube and dimes on the table.")
 L["learn_guide"] = _gd(point="Add and subtract undo each other.",
                        ell="Pre-teach: inverse, whole, part. Gesture: walk forward (add), walk back (subtract).",
                        student="“The inverse of add is subtract.” Choral, partner, alone.",

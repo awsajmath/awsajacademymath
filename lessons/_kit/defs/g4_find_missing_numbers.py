@@ -18,14 +18,14 @@ L = dict(
     ican="I can find a missing number by seeing how two calculations are related.",
     ccss="4.OA.A.3",
     wrm="WRM Year 5 · Autumn Block 2 · Step 8",
-    warm_domains=["Add", "Subtract", "Times", "Place value"],
+    warm_domains=["Fractions", "Shapes", "Measure", "Place value"],
     warm=[
-        dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
-             high=dict(q=f'<p class="big">3,465 + 2,748 = {SBOX}</p>', a="6,213", slide="3,465 + 2,748 = ___")),
-        dict(low=dict(q=f'<p class="big">92 − 45 = {SBOX}</p>', a="47", slide="92 − 45 = ___"),
-             high=dict(q=f'<p class="big">5,204 − 1,638 = {SBOX}</p>', a="3,566", slide="5,204 − 1,638 = ___")),
-        dict(low=dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___"),
-             high=dict(q=f'<p class="big">12 × 9 = {SBOX}</p>', a="108", slide="12 × 9 = ___")),
+        dict(low=dict(q=f'Write &lt;, &gt; or =.<p class="big">1/3 ◯ 1/5</p>', a="1/3 > 1/5", slide="Write <, > or =: 1/3 ○ 1/5"),
+             high=dict(q=f'Write &lt;, &gt; or =.<p class="big">2/4 ◯ 1/2</p>', a="2/4 = 1/2", slide="Write <, > or =: 2/4 ○ 1/2")),
+        dict(low=dict(q=f'A shape has 5 sides. Is it a quadrilateral?{yes_no()}', a="No: a quadrilateral has 4 sides", slide="A shape has 5 sides. Is it a quadrilateral?"),
+             high=dict(q=f'Is a square a rhombus?{yes_no()}', a="Yes: it has 4 equal sides", slide="Is a square a rhombus?")),
+        dict(low=dict(q=f'A triangle has sides of 5 cm, 7 cm and 8 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="20 cm", slide="A triangle has sides of 5 cm, 7 cm and 8 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 13 cm by 6 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="38 cm", slide="A rectangle is 13 cm by 6 cm. Perimeter = ___ cm")),
         dict(low=dict(q=f'<p class="frame">10 more than 1,995 = {SBOX}</p>', a="2,005", slide="10 more than 1,995 = ___"),
              high=dict(q=f'<p class="frame">1,000 less than 12,640 = {SBOX}</p>', a="11,640", slide="1,000 less than 12,640 = ___")),
     ],
@@ -97,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> totals and differences behave in opposite ways. Same total: move the numbers opposite ways. Same difference: move both the same way.</div>
 <h4>Key model</h4><p>Bar model for a total (two bars, same length). Number line for a difference (the red gap keeps its length).</p>
 <h4>Avoid</h4><p>Working out both full calculations. Moving both numbers in an addition.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add, subtract, times, place value.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, measure, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Inverse: 80 + 40 = 120, so 120 − 80 = 40.</li><li>Part-whole: whole 50, part 30, other part 20.</li><li>Subtract across zeros: 1,000 − 473 = 527.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse is not secure, students cannot use a fact family. Run the TA Pre-teach first: 40 + 80 = 120, check by subtracting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite operation</li><li><b>total</b> = the answer to an addition</li><li><b>difference</b> = the gap between two numbers</li></ul>
@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ was subtracted from the first number, so ___ must be added to the second number.”</p><h4>Support</h4><p>Bar strips, a number line, a “Total: opposite ways · Difference: same way” card.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a number line or place value chart.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart.")
 for p, g in zip(L["prereq"], [
     _gd(point="Inverse: subtraction undoes addition.", say="“80 + 40 = 120. What subtraction checks it?”",
         ell="Teach “inverse” = opposite. Frame: “120 − 80 = 40.”", tier2="Bar: 120 on top, 80 and 40 below.",

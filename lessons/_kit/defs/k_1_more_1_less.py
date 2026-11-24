@@ -3,9 +3,12 @@ Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 8 teaching slides, w
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: ten frames with the new counter
 in yellow or the taken counter crossed out, base 10, big number tracks and a 1 less | Number | 1 more table."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, choices, _gd
 from defs._k_w09 import tfn, b10, trk, lmt, ml3, fr, frs, TF
 from defs._k_w13 import pw
+
+
 
 MORE = "1 more than {S} is {B}."
 LESS = "1 less than {S} is {B}."
@@ -18,16 +21,16 @@ L = dict(
     ican="I can find 1 more and 1 less than a number to 50.",
     ccss="K.CC.B.4",
     wrm="WRM Year 1 · Spring Block 3 · Step 8",
-    warm_domains=["Count", "Bonds", "Compare", "Shape"],
+    warm_domains=["Words", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(6, r=12, gap=32)}</div>', a="6", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{tfn(14, cell=24)}</div>', a="14", slide="How many counters?")),
-        dict(low=dict(q=f'<p class="big">3 + 2 = {SBOX}</p>', a="5", slide="3 + 2 = ___"),
-             high=dict(q=f'<p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10")),
+        dict(low=dict(q=f'Circle the number <b>seven</b>.{choices([1, 7, 4])}', a="7", slide="Which number is seven: 1, 7 or 4?"),
+             high=dict(q=f'Circle the number <b>fifteen</b>.{choices([50, 15, 5])}', a="15", slide="Which number is fifteen: 50, 15 or 5?")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([4, 9])}', a="9", slide="Which is bigger: 4 or 9?"),
              high=dict(q=f'Circle the <b>smaller</b> number.{choices([18, 15])}', a="15", slide="Which is smaller: 18 or 15?")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'A square has {SBOX} corners.', a="4", slide="A square has ___ corners.")),
+        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
+             high=dict(q=f'Circle the <b>2</b> triangles.<div class="vis">{wshapes("tri", "square", "tri_thin")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 triangles.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(200, 110)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the <b>shortest</b> line.<div class="vis">{wlines(150, 200, 90)}</div>', a="the bottom line", slide="Circle the shortest line.")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{tfn(12, cell=24, frames=2)}</div><p class="big">1 more than 12 is {SBOX}</p>', a="13", slide="1 more than 12 is ___"),
@@ -91,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> add or take a ONE, not a ten. Usually only the ones digit changes, but at a ten the tens digit changes too: 1 more than 29 is 30, 1 less than 40 is 39.</div>
 <h4>Key model</h4><p>Ten frames and base 10 (add or take one), then the number track (one step right or left).</p>
 <h4>Avoid</h4><p>Mixing 1 more with 10 more. Do not say “just change the ones digit”: it fails at 29 and 40.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, bonds, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number words, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 more within 20: 1 more than 12 is 13.</li><li>Tens and ones to 50: 34 is 3 tens 4 ones.</li><li>Count on one: after 29 comes 30.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 more and 1 less within 20 is shaky, stay there. Run the TA pre-teach: make 12 on ten frames, add one (13); make 17, take one (16).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>1 more</b> = count on 1 (after)</li><li><b>1 less</b> = count back 1 (before)</li><li><b>before · after</b>: point left for before, right for after</li></ul>
@@ -108,7 +111,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “1 less than ___ is ___.”</p><h4>Support</h4><p>Ten frames, counters, base 10 and a number track on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: say the number word together, then find it; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="1 more within 20: add one counter.", say="“12 and 1 more?”", ell="Gesture “more”: add one finger. Frame: “1 more than 12 is 13.”",
         tier2="Put 12 real counters on 2 ten frames, add 1, count on from 12.", watch="Counting all from 1 again. Response: “Start at 12. Say 12, then 13.”"),

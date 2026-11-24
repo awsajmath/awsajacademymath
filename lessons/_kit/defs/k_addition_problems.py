@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 10 teaching slides, worksheet, TA pre-teach 
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: story bands with simple pictures,
 two-colour ten frames, a bead string and a 0 to 10 number line, big and uncluttered for SPED/ELL Kindergarten."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, choices, _gd
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
@@ -27,16 +28,16 @@ L = dict(
     ican="I can solve a story by adding the parts.",
     ccss="K.OA.A.2",
     wrm="WRM Year 1 · Autumn Block 2 · Step 10",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Compare", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{group("ball", 4, s=34)}</div>', a="4", slide="How many balls?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(9, per_row=5, r=12, gap=32)}</div>', a="9", slide="How many dots?")),
-        dict(low=dict(q=f'Fill the gap.<p class="big">2, {SBOX}, 4</p>', a="3", slide="2, ___, 4"),
-             high=dict(q=f'Count back.<p class="big">10, 9, 8, {SBOX}</p>', a="7", slide="10, 9, 8, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([4, 9])}', a="9", slide="Which is bigger: 4 or 9?"),
-             high=dict(q=f'<b>1 more</b> than 8 is<p class="big">{SBOX}</p>', a="9", slide="1 more than 8 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{square()}</div>', a="4", slide="How many sides does a square have?"),
-             high=dict(q=f'How many corners?<div class="vis">{triangle_big()}</div>', a="3", slide="How many corners does a triangle have?")),
+             high=dict(q=f'Circle the <b>smallest</b> number.{choices([12, 20, 15])}', a="12", slide="Which is smallest: 12, 20 or 15?")),
+        dict(low=dict(q=f'Circle the number <b>ten</b>.{choices([1, 10, 7])}', a="10", slide="Which number is ten: 1, 10 or 7?"),
+             high=dict(q=f'Circle the number <b>eleven</b>.{choices([7, 17, 11])}', a="11", slide="Which number is eleven: 7, 17 or 11?")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+             high=dict(q=f'Circle the <b>2</b> squares.<div class="vis">{wshapes("square", "tri", "square_s")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 squares.")),
+        dict(low=dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(2, 4)}</div>', a="the 2nd tower", slide="Circle the taller tower."),
+             high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(3, 5, 2)}</div>', a="the 3rd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[
         dict(q=f'Complete the bond.<div class="vis">{crow(3, 0, 2, r=14, gap=34)}</div><p class="big">3 + {SBOX} = 5</p>', a="2", slide="3 plus what is equal to 5?"),
@@ -128,7 +129,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the story, find the parts, add, write ___ + ___ = ___. Always finish with the number sentence. Use a number bond where you can, not counting from 1.</div>
 <h4>Key model</h4><p>Ten frame with two-colour counters (first part red, added part yellow). Also the bead string and the 0 to 10 number line.</p>
 <h4>Avoid</h4><p>Only reading the numbers and grabbing them. Skipping “What is the addition sentence?” Keep all sums within 10.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: compare, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: 3 + ___ = 5.</li><li>Add two parts: 4 and 3 more is 7.</li><li>Add on a number line: 7 + 2 = 9.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are shaky, run the TA pre-teach first (make the bond inside 3 + ___ = 5), so students add by using bonds, not only counting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them put together</li><li><b>in total</b> = altogether</li><li><b>now</b> = after more come</li></ul>
@@ -146,7 +147,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Ten frames, two-colour counters, cubes and a 0 to 10 number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: find both numbers on the number track to compare; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find the bond inside a number sentence: 3 and 2 make 5.", say="“3 plus what is equal to 5?”",
         ell="Point to the box: “This is the part we need.” Students say “3 and 2 make 5.”", tier2="Count the empty circles. Give 5 real counters to cover the circles.",

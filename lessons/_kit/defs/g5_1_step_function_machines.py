@@ -17,15 +17,15 @@ L = dict(
     ican="I can use a function machine to find the output, and work backwards to find the input.",
     ccss="5.OA.A.2",
     wrm="WRM Year 6 · Spring Block 2 · Step 1",
-    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm_domains=["Number", "Add", "Measurement", "Fractions"],
     warm=[
         dict(low=dict(q=f'What is the value of the 7?<p class="big">4,723 → {BOX}</p>', a="700", slide="What is the value of the 7 in 4,723?"),
              high=dict(q=f'Round to 1 decimal place.<p class="big">3.46 → {BOX}</p>', a="3.5", slide="Round 3.46 to 1 decimal place.")),
-        dict(low=dict(q=f'<p class="big">250 + 130 = {BOX}</p>', a="380", slide="250 + 130 = ___"),
+        dict(low=dict(q=f'<p class="big">2,500 + 1,370 = {BOX}</p>', a="3,870", slide="2,500 + 1,370 = ___"),
              high=dict(q=f'<p class="big">6,000 − 2,450 = {BOX}</p>', a="3,550", slide="6,000 − 2,450 = ___")),
-        dict(low=dict(q=f'<p class="big">8 × 6 = {BOX}</p>', a="48", slide="8 × 6 = ___"),
-             high=dict(q=f'<p class="big">125 × 4 = {BOX}</p>', a="500", slide="125 × 4 = ___")),
-        dict(low=dict(q=f'<p class="big">¼ of 12 = {BOX}</p>', a="3", slide="¼ of 12 = ___"),
+        dict(low=dict(q=f'<p class="big">3 feet = {BOX} inches</p>', a="36", slide="3 feet = ___ inches"),
+             high=dict(q=f'<p class="big">4 pounds = {BOX} ounces</p>', a="64", slide="4 pounds = ___ ounces")),
+        dict(low=dict(q=f'<p class="big">⅙ of 54 = {BOX}</p>', a="9", slide="⅙ of 54 = ___"),
              high=dict(q=f'<p class="big">⅔ of 30 = {BOX}</p>', a="20", slide="⅔ of 30 = ___")),
     ],
     prereq=[
@@ -103,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> input → [ rule ] → output. The machine does the same rule to every input. Forwards: do the rule. Backwards: do the inverse.</div>
 <h4>Key model</h4><p>A labelled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
 <h4>Avoid</h4><p>Letters and expressions (Step 3), 2-step machines (Step 2), and negative numbers from subtraction this step.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 5 × 6 = 30, 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>
 <div class="dnm"><b>Gate:</b> if inverse operations are not secure, finding the input will fail. Run the TA pre-teach: choose a function (for example “+ 5”), a student passes an input on a whiteboard, you hand back the output.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>input</b> = the number that goes in</li><li><b>function</b> = the rule</li><li><b>output</b> = the number that comes out</li></ul>

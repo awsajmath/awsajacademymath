@@ -17,10 +17,10 @@ L = dict(
     ican="I can find equivalent fractions at the same point on two number lines.",
     ccss="3.NF.A.2, 3.NF.A.3.A",
     wrm="WRM Year 4 · Spring Block 3 · Step 9",
-    warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+    warm_domains=["Shapes", "Add and subtract", "Times", "Money"],
     warm=[
-        dict(low=dict(q=f'{xeq([(1, 2), "=", (None, 4)], fs=28)}', a="2/4", slide="1/2 = ___/4"),
-             high=dict(q=f'{xeq([(5, 4), "=", "1", (None, 4)], fs=28)}', a="1 1/4", slide="5/4 = 1 ___/4")),
+        dict(low=dict(q=f'How many sides does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many sides does a hexagon have?"),
+             high=dict(q=f'How many sides in all: 2 triangles and 1 pentagon?<p class="big">{SBOX}</p>', a="11", slide="How many sides in all: 2 triangles and 1 pentagon?")),
         dict(low=dict(q=f'<p class="big">68 + 25 = {SBOX}</p>', a="93", slide="68 + 25 = ___"),
              high=dict(q=f'<p class="big">632 − 457 = {SBOX}</p>', a="175", slide="632 − 457 = ___")),
         dict(low=dict(q=f'<p class="big">7 × 3 = {SBOX}</p>', a="21", slide="7 × 3 = ___"),
@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the lines must be the same length with the whole numbers lined up. Match by position, not by counting ticks.</div>
 <h4>Key model</h4><p>A double number line (0 to 1, then 1 to 3) with a ruler straight down.</p>
 <h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths, except as Tiny's mistake to spot.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions on a line.</li><li>Equivalent = the same value.</li><li>Mixed numbers on a line between 1 and 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if students count ticks instead of jumps, stay here. Count the jumps from 0 to 1 aloud on a printed line first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value</li><li><b>equal divisions</b> = equal parts between whole numbers</li><li><b>line up</b> = same point, straight down</li></ul>
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ and ___ are at the same point, so ___ is equivalent to ___.” “There are ___ equal divisions, so it counts in ___.”</p><h4>Support</h4><p>A ruler and printed lines of the same length.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real dimes and quarters.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards, dimes and quarters.")
 L["learn_guide"] = _gd(point="Same point on lines of the same length = equivalent.",
                        ell="Pre-teach 3 words: equivalent, equal divisions, line up. Gesture “straight down” with a flat hand.",
                        student="“___ and ___ are at the same point, so ___ is equivalent to ___.” Rehearse: choral, partner, alone.",

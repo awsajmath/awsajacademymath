@@ -4,6 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: First / T
 two-colour ten frames (first group red, the more added in yellow), a bead string and a big 0 to 10 number line
 with jumps, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import (tf2, pw, ftn, ftn_rows, nline, beads, group, rect_big, circle_big, add_sent, ftn_stem, TF,
                               RED, YEL, BLU)
@@ -16,16 +17,16 @@ L = dict(
     ican="I can start with a group, add more and find how many now.",
     ccss="K.OA.A.2",
     wrm="WRM Year 1 · Autumn Block 2 · Step 9",
-    warm_domains=["Count", "Order", "Bonds", "Shape"],
+    warm_domains=["Compare", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(4, per_row=4, r=12, gap=32)}</div>', a="4", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(7, per_row=5, r=12, gap=32)}</div>', a="7", slide="How many dots?")),
-        dict(low=dict(q=f'What comes next?<p class="big">2, 3, 4, {SBOX}</p>', a="5", slide="2, 3, 4, ___"),
-             high=dict(q=f'<b>1 more</b> than 9 is<p class="big">{SBOX}</p>', a="10", slide="1 more than 9 is ___")),
-        dict(low=dict(q=f'Find the part.<div class="vis">{svg.part_whole(5, [3, None], r=24)}</div>', a="2", slide="The whole is 5. One part is 3. What is the other part?"),
-             high=dict(q=f'Find the missing number.<p class="big">4 + {SBOX} = 10</p>', a="6", slide="4 + ___ = 10")),
-        dict(low=dict(q=f'How many corners?<div class="vis">{rect_big()}</div>', a="4", slide="How many corners does a rectangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{circle_big()}</div>', a="0", slide="How many corners does a circle have?")),
+        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([9, 4])}', a="4", slide="Which is smaller: 9 or 4?"),
+             high=dict(q=f'Circle the <b>biggest</b> number.{choices([14, 11, 19])}', a="19", slide="Which is biggest: 14, 11 or 19?")),
+        dict(low=dict(q=f'Circle the number <b>six</b>.{choices([9, 6, 2])}', a="6", slide="Which number is six: 9, 6 or 2?"),
+             high=dict(q=f'Circle the number <b>thirteen</b>.{choices([30, 13, 3])}', a="13", slide="Which number is thirteen: 30, 13 or 3?")),
+        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
+             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("circle", "tri_thin", "rect")}</div>', a="the thin triangle (2nd shape)", slide="Circle the triangle.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(130, 200)}</div>', a="the bottom line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the <b>shortest</b> line.<div class="vis">{wlines(170, 200, 80)}</div>', a="the bottom line", slide="Circle the shortest line.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{svg.track(["6", "7", ""], w=56, h=50)}</div>', a="8", slide="Start at 6. Count on: 6, 7, ___"),
@@ -97,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count on from the first number, do not start again at 1. On the number line, start on the first number, not on 0.</div>
 <h4>Key model</h4><p>Ten frame: the first group in red, the more in yellow. Then the number line: jumps from the start number.</p>
 <h4>Avoid</h4><p>Clearing the frame and recounting from 1. Jumps that start at 0. “Add together” (2 groups) was yesterday: today one group grows.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, bonds, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: compare, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on from a number: 6, 7, 8.</li><li>Add 2 groups together (yesterday): 4 + 3 = 7.</li><li>Read a 0 to 10 number line.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child must recount a set from 1 to say how many, or cannot find a number on the 0 to 10 line, secure that first. Run the TA pre-teach: 3 red counters, then add 3 yellow.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount</li><li><b>add</b> = put more with it</li><li><b>now</b> = how many at the end (altogether)</li></ul>
@@ -115,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“First there were ___. Then ___ more. Now there are ___.” “___ + ___ = ___.”</p><h4>Support</h4><p>Ten frames, two-colour counters and a 0 to 10 number line on the tables. Students can draw in the empty Now boxes and on the number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: find both numbers on the number track to compare; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on from a number, not from 1.", say="“Start at 6. Count on: 7, 8.”", ell="Teach “count on”: tap your head for 6, then hold up a finger for each new number. Students echo: “6, 7, 8.”",
         tier2="Use a number track and point to each number. Cover 1 to 5 with a card so they start at 6.", watch="Starting again at 1. Response: “6 is already said. Put your finger on 6. What comes next?”"),

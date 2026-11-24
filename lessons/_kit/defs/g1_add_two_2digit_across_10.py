@@ -16,12 +16,12 @@ L = dict(
     ican="I can add two 2-digit numbers and exchange 10 ones for 1 ten.",
     ccss="1.NBT.C.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 16",
-    warm_domains=["Number", "Bonds", "Measure", "Shapes"],
+    warm_domains=["Money", "Time", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">23, 33, 43, {SBOX}</p>', a="53", slide="Count in 10s: 23, 33, 43, ___"),
-             high=dict(q=f'<p class="big">10 less than 71 is {SBOX}</p>', a="61", slide="10 less than 71 is ___")),
-        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
-             high=dict(q=f'<p class="big">8 + 7 = {SBOX}</p>', a="15", slide="8 + 7 = ___")),
+        dict(low=dict(q=f'Which coin is worth 10 cents?{choices(["a dime", "a penny"])}', a="a dime", slide="Which coin is worth 10 cents: a dime or a penny?"),
+             high=dict(q=f'3 nickels =<p class="big">{SBOX} cents</p>', a="15", slide="3 nickels = ___ cents")),
+        dict(low=dict(q=f'What month comes after <b>March</b>?{choices(["April", "February"])}', a="April", slide="What month comes after March? April or February?"),
+             high=dict(q=f'Today is <b>Wednesday</b>. What day was yesterday?{choices(["Tuesday", "Thursday"])}', a="Tuesday", slide="Today is Wednesday. What day was yesterday? Tuesday or Thursday?")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'Circle the <b>triangle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the triangle (right)", slide="Circle the triangle."),
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the exchange is a real swap: 10 cubes for 1 rod. Then count the new ten with the tens.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart; ring 10 ones and swap them for a rod.</p>
 <h4>Avoid</h4><p>Saying “carry the 1”. Keep it as a swap of objects, not a written trick.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, bonds, measure, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, time, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add ones across 10: 5 + 6 = 11.</li><li>14 = 1 ten and 4 ones.</li><li>Add without an exchange: 35 + 21 = 56.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 ones = 1 ten is not secure, stop and rehearse the exchange physically (count 10 cubes, swap for a rod) before any addition. The whole step depends on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 ones for 1 ten</li><li><b>ones</b> = single cubes</li><li><b>tens</b> = rods worth 10</li></ul>

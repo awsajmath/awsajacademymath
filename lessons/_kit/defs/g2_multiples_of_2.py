@@ -34,16 +34,16 @@ L = dict(
     ican="I can find multiples of 2 and tell if a number is even.",
     ccss="2.OA.C.3, 2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 3",
-    warm_domains=["Number", "Add", "Double", "Measure"],
+    warm_domains=["Number", "Add", "Time", "Length"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">50, 60, 70, {SBOX}</p>', a="80", slide="Count in 10s: 50, 60, 70, ___"),
-             high=dict(q=f'Count back in 10s.<p class="big">100, 90, 80, {SBOX}</p>', a="70", slide="Count back in 10s: 100, 90, 80, ___")),
-        dict(low=dict(q=f'<p class="big">5 + 5 = {SBOX}</p>', a="10", slide="5 + 5 = ___"),
-             high=dict(q=f'<p class="big">16 + 4 = {SBOX}</p>', a="20", slide="16 + 4 = ___")),
-        dict(low=dict(q=f'<p class="big">Double 4 = {SBOX}</p>', a="8", slide="Double 4 = ___"),
-             high=dict(q=f'<p class="big">Double 9 = {SBOX}</p>', a="18", slide="Double 9 = ___")),
+        dict(low=dict(q=f'<p class="big">6 tens and 8 ones = {SBOX}</p>', a="68", slide="6 tens and 8 ones = ___"),
+             high=dict(q=f'<p class="big">700 + 5 = {SBOX}</p>', a="705", slide="700 + 5 = ___")),
+        dict(low=dict(q=f'<p class="big">52 + 34 = {SBOX}</p>', a="86", slide="52 + 34 = ___"),
+             high=dict(q=f'<p class="big">68 + 27 = {SBOX}</p>', a="95", slide="68 + 27 = ___")),
+        dict(low=dict(q=f'Half past 9 is 9:{SBOX}', a="30", slide="Half past 9 is 9:___"),
+             high=dict(q=f'Quarter to 5 is 4:{SBOX}', a="45", slide="Quarter to 5 is 4:___")),
         dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'<p class="big">2 m = {SBOX} cm</p>', a="200", slide="2 m = ___ cm")),
+             high=dict(q=f'Circle the best guess. A bed is about…{choices(["2 cm", "2 m", "20 m"])}', a="2 m", slide="A bed is about 2 cm, 2 m or 20 m long?")),
     ],
     prereq=[
         dict(q=f'<p class="big">2 + 2 + 2 = {SBOX}</p>', a="6", slide="2 + 2 + 2 = ___"),
@@ -115,7 +115,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> multiples of 2 = counting in 2s = even numbers. Look at the ones digit: 0, 2, 4, 6 or 8.</div>
 <h4>Key model</h4><p>A number line in 2s, then the 1 to 30 square (every other column), then the ones digit.</p>
 <h4>Avoid</h4><p>Reciting the 2 times-table without linking multiple, even and the ones digit.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, double, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition of 2.</li><li>Count on in 2s from 24.</li><li>Groups of 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot count in 2s, use the TA pre-teach first (counting stick in 2s; link to the 2 times-table).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 2</b> = a number we land on counting in 2s</li><li><b>even</b> = splits into 2 equal groups</li><li><b>ones digit</b> = the last digit</li></ul>
@@ -133,7 +133,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I count in 2s.” “The ones digit is ___, so ___ is / is not a multiple of 2.” “The next multiple of 2 is ___.”</p><h4>Support</h4><p>Number line in 2s, hundred square and counters on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a metre stick on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Repeated addition of 2.", say="“2 + 2 + 2? Count in 2s.”",
         ell="Read the sum aloud together: “2 plus 2 plus 2.” Frame: “Three 2s is ___.”",

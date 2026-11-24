@@ -28,16 +28,16 @@ L = dict(
     ican="I can round a number to the nearest 100.",
     ccss="3.NBT.A.1",
     wrm="WRM Year 4 · Autumn Block 1 · Step 15",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Data", "Times", "Length"],
     warm=[
-        dict(low=dict(q=f'Count in 100s.<p class="big">100, 200, {SBOX}, 400</p>', a="300", slide="Count in 100s: 100, 200, ___, 400"),
-             high=dict(q=f'Round 47 to the nearest 10.<p class="big">{SBOX}</p>', a="50", slide="Round 47 to the nearest 10.")),
-        dict(low=dict(q=f'<p class="big">30 + 70 = {SBOX}</p>', a="100", slide="30 + 70 = ___"),
-             high=dict(q=f'<p class="big">45 + {SBOX} = 100</p>', a="55", slide="45 + ___ = 100")),
-        dict(low=dict(q=f'<p class="big">4 × 100 = {SBOX}</p>', a="400", slide="4 × 100 = ___"),
-             high=dict(q=f'<p class="big">800 ÷ 100 = {SBOX}</p>', a="8", slide="800 ÷ 100 = ___")),
-        dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
-             high=dict(q=f'<p class="big">250 cm = 2 m {SBOX} cm</p>', a="50", slide="250 cm = 2 m ___ cm")),
+        dict(low=dict(q=f'<p class="big">3/9 + 4/9 = {SBOX}</p>', a="7/9", slide="3/9 + 4/9 = ___"),
+             high=dict(q=f'<p class="big">1 − 7/10 = {SBOX}</p>', a="3/10", slide="1 − 7/10 = ___")),
+        dict(low=dict(q=f'Chart: juice 14, water 9. How many more chose juice?<p class="big">{SBOX}</p>', a="5", slide="Chart: juice 14, water 9. How many more chose juice?"),
+             high=dict(q=f'Chart: juice 14, water 9, milk 12. How many in all?<p class="big">{SBOX}</p>', a="35", slide="Chart: juice 14, water 9, milk 12. How many in all?")),
+        dict(low=dict(q=f'<p class="big">5 × 7 = {SBOX}</p>', a="35", slide="5 × 7 = ___"),
+             high=dict(q=f'<p class="big">49 ÷ 7 = {SBOX}</p>', a="7", slide="49 ÷ 7 = ___")),
+        dict(low=dict(q=f'A pencil is 17 cm. A crayon is 9 cm. How much longer is the pencil?<p class="big">{SBOX} cm</p>', a="8 cm", slide="A pencil is 17 cm. A crayon is 9 cm. How much longer is the pencil? ___ cm"),
+             high=dict(q=f'A desk is 76 cm. A mat is 48 cm. How much longer is the desk?<p class="big">{SBOX} cm</p>', a="28 cm", slide="A desk is 76 cm. A mat is 48 cm. How much longer is the desk? ___ cm")),
     ],
     prereq=[
         dict(q=f'<p class="big">270 is between 200 and {SBOX}</p>', a="300", slide="270 is between 200 and ___"),
@@ -101,7 +101,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the answer always ends in 00 (including 0). Mark halfway (…50) and round to the nearer hundred.</div>
 <h4>Key model</h4><p>A number line with the two hundreds and the halfway mark (…50) in red.</p>
 <h4>Avoid</h4><p>Rounding to the nearest 10 by mistake (Tiny: 341 → 340); looking at the ones digit; “round up / round down”.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The two hundreds either side: 270 is between 200 and 300.</li><li>Find the tens digit.</li><li>A multiple of 100 ends in 00.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot name the two hundreds a number lies between, stay here. Run the WR TA Pre-teach (counting stick, before and after 125) before the main task.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 100</b> = ends in 00</li><li><b>between</b> = the two either side</li><li><b>closer</b> = fewer jumps away</li></ul>
@@ -119,7 +119,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 100 is ___.”</p><h4>Support</h4><p>A 0 to 1,000 counting stick or number line marked in 100s.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use hundred flats for 4 × 100.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and a ruler.")
 for p, g in zip(L["prereq"], [
     _gd(point="The two hundreds either side: 200 and 300.", say="“Count in 100s. Which hundred comes after 270?”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Count along a counting stick in 100s.", watch="Saying 280. Response: “A hundred ends in 00.”",

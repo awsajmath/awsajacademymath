@@ -15,16 +15,16 @@ L = dict(
     ican="I can choose to add or subtract and pick a quick way.",
     ccss="2.NBT.B.5, 2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 22",
-    warm_domains=["Number", "Bonds", "Multiply", "Money"],
+    warm_domains=["Fractions", "Length", "Multiply", "Shapes"],
     warm=[
-        dict(low=dict(q=f'<p class="big">10 less than 57 = {SBOX}</p>', a="47", slide="10 less than 57 = ___"),
-             high=dict(q=f'<p class="big">100 less than 742 = {SBOX}</p>', a="642", slide="100 less than 742 = ___")),
-        dict(low=dict(q=f'<p class="big">40 + {SBOX} = 100</p>', a="60", slide="40 + ___ = 100"),
-             high=dict(q=f'<p class="big">65 + {SBOX} = 100</p>', a="35", slide="65 + ___ = 100")),
-        dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
-             high=dict(q=f'<p class="big">{SBOX} × 10 = 250</p>', a="25", slide="___ × 10 = 250")),
-        dict(low=dict(q=f'<p class="big">50¢ + 25¢ = {SBOX}¢</p>', a="75¢", slide="50¢ + 25¢ = ___¢"),
-             high=dict(q=f'<p class="big">$1 − 40¢ = {SBOX}¢</p>', a="60¢", slide="$1 − 40¢ = ___¢")),
+        dict(low=dict(q=f'4 quarters = {SBOX} whole', a="1", slide="4 quarters = ___ whole"),
+             high=dict(q=f'1 half = {SBOX} quarters', a="2", slide="1 half = ___ quarters")),
+        dict(low=dict(q=f'A crayon is 9 {SBOX} long. cm or m?', a="cm", slide="A crayon is 9 ___ long. cm or m?"),
+             high=dict(q=f'A classroom is 8 {SBOX} long. cm or m?', a="m", slide="A classroom is 8 ___ long. cm or m?")),
+        dict(low=dict(q=f'<p class="big">10 × 4 = {SBOX}</p>', a="40", slide="10 × 4 = ___"),
+             high=dict(q=f'<p class="big">5 × 9 = {SBOX}</p>', a="45", slide="5 × 9 = ___")),
+        dict(low=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides."),
+             high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
     ],
     prereq=[
         dict(q=f'“How many altogether?”<p class="frame">{pick("add", "subtract")}</p>', a="add", slide="How many altogether? Add or subtract?"),
@@ -95,7 +95,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> draw the bar before deciding. Know the whole? Subtract. Know the parts? Add.</div>
 <h4>Key model</h4><p>Bar model, then a number line for quick methods (−20 then +1).</p>
 <h4>Avoid</h4><p>Teaching a new method. This step chooses between methods already known.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, bonds, multiply, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, multiply, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>“Altogether” means add.</li><li>“Difference” means subtract.</li><li>A missing part: 52 + ___ = 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot add and subtract 2-digit numbers accurately, stop. Run the TA pre-teach ($25 + $17; difference of 72 and 43) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = the whole: add</li><li><b>left / difference</b> = a part: subtract</li><li><b>efficient</b> = quick, few steps</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is a part and ___ is a part, so I need to add.” “___ is the whole and ___ is a part, so I need to subtract.”</p><h4>Support</h4><p>Bar model strips, base 10 and number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper circle cut into quarters, a ruler and a box on the table.")
 L["learn_guide"] = _gd(point="The bar shows the operation: whole known, subtract; parts known, add.",
                        ell="Pre-teach: altogether, left, difference, efficient. Point to the whole and parts while saying them.",
                        student="“___ is a part and ___ is a part, so I need to add.” Choral, partner, alone.",

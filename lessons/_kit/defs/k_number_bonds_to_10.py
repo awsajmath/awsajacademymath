@@ -5,6 +5,58 @@ part-whole and bar models, big and uncluttered for SPED/ELL Kindergarten student
 import svg
 from lessons import BOX, SBOX, yes_no, choices, _gd
 
+
+# ---------- warm-up pictures for Kindergarten shape and length review (other K lessons import these) ----------
+_ST = 'fill="none" stroke="#222" stroke-width="4"'
+
+
+def _wshape(kind, x):
+    if kind == "circle":
+        return f'<circle cx="{x+30}" cy="40" r="28" {_ST}/>', 60
+    if kind == "circle_s":
+        return f'<circle cx="{x+18}" cy="40" r="17" {_ST}/>', 36
+    if kind == "square":
+        return f'<rect x="{x}" y="12" width="56" height="56" {_ST}/>', 56
+    if kind == "square_s":
+        return f'<rect x="{x}" y="23" width="34" height="34" {_ST}/>', 34
+    if kind == "rect":
+        return f'<rect x="{x}" y="20" width="100" height="40" {_ST}/>', 100
+    if kind == "tri":
+        return f'<polygon points="{x+32},12 {x+64},68 {x},68" {_ST}/>', 64
+    if kind == "tri_down":
+        return f'<polygon points="{x},12 {x+64},12 {x+32},68" {_ST}/>', 64
+    if kind == "tri_thin":
+        return f'<polygon points="{x+6},8 {x+44},72 {x},72" {_ST}/>', 44
+    raise ValueError(kind)
+
+
+def wshapes(*kinds, gap=34):
+    """A row of plain 2D shapes, left to right, for 'Circle the ...' warm-ups."""
+    body, x = "", 8
+    for k in kinds:
+        s, w = _wshape(k, x)
+        body += s
+        x += w + gap
+    return svg._svg(x - gap + 8, 80, body)
+
+
+def wlines(*lens):
+    """Lines stacked top to bottom, all starting at the same place, to compare length."""
+    body = "".join(f'<line x1="10" y1="{14+i*26}" x2="{10+n}" y2="{14+i*26}" stroke="#222" stroke-width="7" '
+                   f'stroke-linecap="round"/>' for i, n in enumerate(lens))
+    return svg._svg(max(lens) + 20, 28 + (len(lens) - 1) * 26, body)
+
+
+def wtowers(*hs, s=15, gap=30):
+    """Cube towers on one base line, left to right, to compare height."""
+    H, body = max(hs) * s, ""
+    for i, h in enumerate(hs):
+        x = 8 + i * (s + gap)
+        for j in range(h):
+            body += (f'<rect x="{x}" y="{4 + H - (j+1)*s}" width="{s}" height="{s}" fill="#9ecbe8" '
+                     f'stroke="#222" stroke-width="1.5"/>')
+    return svg._svg(16 + len(hs) * s + (len(hs) - 1) * gap, H + 8, body)
+
 RED, YEL, GRN = "#d62828", "#f2c300", "#3f9b3a"
 _F = 'font-family="Andika, sans-serif"'
 
@@ -93,16 +145,16 @@ L = dict(
     ican="I can find two parts that make 10.",
     ccss="K.OA.A.4",
     wrm="WRM Year 1 · Autumn Block 2 · Step 7",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(5, r=12, gap=32)}</div>', a="5", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(8, per_row=4, r=12, gap=32)}</div>', a="8", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">1, 2, 3, {SBOX}</p>', a="4", slide="1, 2, 3, ___"),
-             high=dict(q=f'What comes next?<p class="big">6, 7, 8, {SBOX}</p>', a="9", slide="6, 7, 8, ___")),
+             high=dict(q=f'Count back.<p class="big">12, 11, 10, {SBOX}</p>', a="9", slide="12, 11, 10, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([3, 7])}', a="7", slide="Which is bigger: 3 or 7?"),
-             high=dict(q=f'<b>1 more</b> than 6 is<p class="big">{SBOX}</p>', a="7", slide="1 more than 6 is ___"),),
-        dict(low=dict(q=f'How many sides?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{square()}</div>', a="4", slide="How many corners does a square have?")),
+             high=dict(q=f'Circle the <b>smallest</b> number.{choices([9, 4, 6])}', a="4", slide="Which is smallest: 9, 4 or 6?")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+             high=dict(q=f'Circle the <b>2</b> triangles.<div class="vis">{wshapes("tri_down", "circle", "tri")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 triangles.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(100, 190)}</div>', a="the top line", slide="Circle the shorter line."),
+             high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(150, 150, 210)}</div>', a="the top and middle lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
         dict(q=f'How many?<div class="vis">{tf2(10)}</div>', a="10", slide="Fill the ten frame. How many?"),
@@ -167,7 +219,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the whole is always 10. The parts can swap (8 + 2 and 2 + 8 are the same bond). Zero is a part too: 10 + 0 = 10.</div>
 <h4>Key model</h4><p>Ten frame filled to 10 with two colours, then the part-whole model (whole 10), then the bar model.</p>
 <h4>Avoid</h4><p>Chanting the bonds without the ten frame. Bonds within 20 and subtraction facts are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count to 10: a full ten frame is 10.</li><li>Altogether: 3 red and 2 yellow is 5.</li><li>Bonds within 10: the whole is 8, one part is 6, the other part is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not secure, stay there. Run the TA pre-teach first: shake 6 two-colour counters, name the 2 parts, fill a part-whole model.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond to 10</b> = 2 parts that make 10</li></ul>
@@ -185,7 +237,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ and ___ are a number bond to 10.” “___ + ___ = 10.”</p><h4>Support</h4><p>Ten frames, two-colour counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count the dots, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="A full ten frame is 10.", say="“Touch and count. Is it full? How many?”", tier2="Touch each square as you count.", watch="Recounting from 1 every time, or counting a square twice.",
         ell="Teach “full”: hands show a full box. Frame: “It is full. It is 10.” Choral, then partner."),

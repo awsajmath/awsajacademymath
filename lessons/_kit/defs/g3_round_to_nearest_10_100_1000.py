@@ -28,16 +28,16 @@ L = dict(
     ican="I can round a 4-digit number to the nearest 10, 100 or 1,000.",
     ccss="3.NBT.A.1, 4.NBT.A.3",
     wrm="WRM Year 4 · Autumn Block 1 · Step 17",
-    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm_domains=["Fractions", "Time", "Times", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Round 46 to the nearest 10.<p class="big">{SBOX}</p>', a="50", slide="Round 46 to the nearest 10."),
-             high=dict(q=f'Round 380 to the nearest 100.<p class="big">{SBOX}</p>', a="400", slide="Round 380 to the nearest 100.")),
-        dict(low=dict(q=f'<p class="big">600 + 400 = {SBOX}</p>', a="1,000", slide="600 + 400 = ___"),
-             high=dict(q=f'<p class="big">2,500 + 500 = {SBOX}</p>', a="3,000", slide="2,500 + 500 = ___")),
-        dict(low=dict(q=f'<p class="big">9 × 10 = {SBOX}</p>', a="90", slide="9 × 10 = ___"),
-             high=dict(q=f'<p class="big">3 × 1,000 = {SBOX}</p>', a="3,000", slide="3 × 1,000 = ___")),
-        dict(low=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g"),
-             high=dict(q=f'<p class="big">2,500 g = 2 kg {SBOX} g</p>', a="500", slide="2,500 g = 2 kg ___ g")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["4/9", "7/9"])}', a="7/9", slide="Which is bigger: 4/9 or 7/9?"),
+             high=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["5/6", "5/8"])}', a="5/6", slide="Which is bigger: 5/6 or 5/8?")),
+        dict(low=dict(q=f'Quarter past 7.<p class="big">7:{SBOX}</p>', a="15", slide="Quarter past 7 = 7:___"),
+             high=dict(q=f'The minute hand points to 5. It is<p class="big">3:{SBOX}</p>', a="25", slide="The minute hand points to 5. It is 3:___")),
+        dict(low=dict(q=f'<p class="big">3 × 8 = {SBOX}</p>', a="24", slide="3 × 8 = ___"),
+             high=dict(q=f'<p class="big">8 × 9 = {SBOX}</p>', a="72", slide="8 × 9 = ___")),
+        dict(low=dict(q=f'How many faces does a cube have?<p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have?"),
+             high=dict(q=f'How many sides in all: 2 quadrilaterals and 1 pentagon?<p class="big">{SBOX}</p>', a="13", slide="How many sides in all: 2 quadrilaterals and 1 pentagon?")),
     ],
     prereq=[
         dict(q=f'<p class="big">2,478 is between 2,000 and {SBOX}</p>', a="3,000", slide="2,478 is between 2,000 and ___"),
@@ -99,7 +99,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the same number rounds differently to the nearest 10, 100 and 1,000. Check the column below the one you round to.</div>
 <h4>Key model</h4><p>A number line with the halfway mark, then the place value column rule.</p>
 <h4>Avoid</h4><p>“Round up / round down”. A digit trick with no number line. Rounding an already rounded number.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The two thousands either side: 2,478 is between 2,000 and 3,000.</li><li>Round to the nearest 10: 628 → 630.</li><li>Name the columns: the hundreds digit of 3,851 is 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find the two multiples a number lies between, stay here. Run the WR TA Pre-teach: 18 on a 10 to 20 line, then 230 on a 200 to 300 line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the count (10, 20 … or 1,000, 2,000 …)</li><li><b>nearest</b> = closest</li><li><b>round</b> = swap for the nearest multiple</li></ul>
@@ -117,7 +117,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest ___ is ___.”</p><h4>Support</h4><p>A place value chart to underline the column to check.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Draw a quick line for rounding 46.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face and shape cards.")
 for p, g in zip(L["prereq"], [
     _gd(point="The two thousands either side of 2,478.", say="“Count in 1,000s: which thousand comes after 2,478?”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Use thousand cubes: 2 cubes, then 3 cubes.", watch="Saying 2,500. Response: “A thousand ends in 000.”",

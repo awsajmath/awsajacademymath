@@ -16,16 +16,16 @@ L = dict(
     ican="I can find all the factors of a number by working through the factor pairs in order.",
     ccss="4.OA.B.4",
     wrm="WRM Year 5 · Autumn Block 3 · Step 3",
-    warm_domains=["Times", "Divide", "Multiples", "Place value"],
+    warm_domains=["Place value", "Add", "Fractions", "Measurement"],
     warm=[
-        dict(low=dict(q=f'<p class="big">4 × 6 = {BOX}</p>', a="24", slide="4 × 6 = ___"),
-             high=dict(q=f'<p class="big">7 × 8 = {BOX}</p>', a="56", slide="7 × 8 = ___")),
-        dict(low=dict(q=f'<p class="big">35 ÷ 5 = {BOX}</p>', a="7", slide="35 ÷ 5 = ___"),
-             high=dict(q=f'<p class="big">72 ÷ 9 = {BOX}</p>', a="8", slide="72 ÷ 9 = ___")),
-        dict(low=dict(q=f'<p class="frame">3, 6, 9, {SBOX}, {SBOX}</p>', a="12, 15", slide="3, 6, 9, ___, ___"),
-             high=dict(q=f'Is 54 a multiple of 6?{choices(["Yes", "No"])}', a="Yes: 6 × 9 = 54", slide="Is 54 a multiple of 6?")),
         dict(low=dict(q=f'<p class="big">4,000 + 300 + 6 = {BOX}</p>', a="4,306", slide="4,000 + 300 + 6 = ___"),
-             high=dict(q=f'<p class="frame">3,482 rounded to the nearest 100 is {SBOX}</p>', a="3,500", slide="Round 3,482 to the nearest 100.")),
+             high=dict(q=f'<p class="frame">5,649 rounded to the nearest 100 is {SBOX}</p>', a="5,600", slide="Round 5,649 to the nearest 100.")),
+        dict(low=dict(q=f'<p class="big">5,316 + 2,450 = {BOX}</p>', a="7,766", slide="5,316 + 2,450 = ___"),
+             high=dict(q=f'<p class="big">8,003 − 2,465 = {BOX}</p>', a="5,538", slide="8,003 − 2,465 = ___")),
+        dict(low=dict(q=f'<p class="big">⅝ + {BOX} = 1</p>', a="⅜", slide="⅝ + ___ = 1"),
+             high=dict(q=f'<p class="big">3 − 1⅛ = {BOX}</p>', a="1⅞", slide="3 − 1⅛ = ___")),
+        dict(low=dict(q=f'<p class="big">3 L = {BOX} mL</p>', a="3,000", slide="3 L = ___ mL"),
+             high=dict(q=f'<p class="big">1 L − 350 mL = {BOX} mL</p>', a="650", slide="1 L − 350 mL = ___ mL")),
     ],
     prereq=[
         dict(q=f'<p class="big">3 × 8 = {BOX}</p>', a="24", slide="3 × 8 = ___"),
@@ -107,7 +107,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> every list starts with 1 and ends with the number itself. Factors are whole numbers only.</div>
 <h4>Key model</h4><p>Array → factor-pair bug → factor rainbow. The sides of the rectangle are the factor pair.</p>
 <h4>Avoid</h4><p>Listing at random (factors get missed). Mixing up factor and multiple. Decimals as factors.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, multiples, place value.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, fractions, measurement.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 × 8 = 24.</li><li>A factor pair of 12: 3 × 4.</li><li>5 goes into 20 with none left.</li></ul>
 <div class="dnm"><b>Gate:</b> if times tables for 2, 3, 4, 5, 6 and 10 are shaky, run the TA Pre-teach (10 counters → 1 × 10, 2 × 5) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = a whole number that divides exactly</li><li><b>factor pair</b> = two factors that make the number</li><li><b>product</b> = a multiplication answer</li></ul>
@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“___ is a factor of ___ because ___ × ___ = ___.” “The factors of ___ are ___.”</p><h4>Support</h4><p>Counters, squared paper, times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a times table square.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and fraction strips.")
 for p, g in zip(L["prereq"], [
     _gd(point="Recall a times table fact.", say="“What is 3 × 8?”",
         ell="Frame: “3 times 8 is 24.” Choral, then partner.", tier2="Build 3 rows of 8 on squared paper and count.",

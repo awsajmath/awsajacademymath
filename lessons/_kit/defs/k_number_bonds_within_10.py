@@ -3,6 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 5 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: grouped dot patterns, cube towers,
 two-colour ten frames, counter rows and part-whole models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import circle_big, triangle_big
 from defs._k_w11 import crow, dots_split, pw, bar, tf2, tower, sums_grid, add_sent, two_sents, YEL
@@ -24,16 +25,16 @@ L = dict(
     ican="I can split a whole into 2 parts in different ways.",
     ccss="K.OA.A.3",
     wrm="WRM Year 1 · Autumn Block 2 · Step 5",
-    warm_domains=["Count", "Order", "Compare", "Shape"],
+    warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'How many?<div class="vis">{svg.dots(6, per_row=3, r=12, gap=32)}</div>', a="6", slide="How many dots?"),
-             high=dict(q=f'How many?<div class="vis">{svg.dots(9, per_row=3, r=12, gap=32)}</div>', a="9", slide="How many dots?")),
         dict(low=dict(q=f'What comes next?<p class="big">6, 7, 8, {SBOX}</p>', a="9", slide="6, 7, 8, ___"),
              high=dict(q=f'Count back.<p class="big">5, 4, 3, {SBOX}</p>', a="2", slide="5, 4, 3, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([8, 3])}', a="8", slide="Which is bigger: 8 or 3?"),
-             high=dict(q=f'<b>1 more</b> than 7 is<p class="big">{SBOX}</p>', a="8", slide="1 more than 7 is ___")),
-        dict(low=dict(q=f'How many corners?<div class="vis">{triangle_big()}</div>', a="3", slide="How many corners does a triangle have?"),
-             high=dict(q=f'How many corners?<div class="vis">{circle_big()}</div>', a="0", slide="How many corners does a circle have?")),
+             high=dict(q=f'Circle the <b>bigger</b> number.{choices([16, 19])}', a="19", slide="Which is bigger: 16 or 19?")),
+        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
+             high=dict(q=f'Circle the <b>2</b> circles.<div class="vis">{wshapes("circle_s", "tri", "circle")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 circles.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(210, 130)}</div>', a="the top line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(120, 210, 170)}</div>', a="the middle line", slide="Circle the longest line.")),
     ],
     prereq=[
         dict(q=f'How many cubes?<div class="vis">{tower(4, 0, s=34)}</div>', a="4", slide="How many cubes?"),
@@ -105,7 +106,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one whole has many bonds. 0 can be a part (0 + 8 = 8). The swap counts (1 + 3 and 3 + 1).</div>
 <h4>Key model</h4><p>Part-whole model with double-sided counters, ten frame and cube towers.</p>
 <h4>Avoid</h4><p>Rushing to recall drills. Changing the whole. Keep it about splitting a whole.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, order, compare, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Read a bar model: 3 + 7 = 10 (the fact family flashback).</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the TA pre-teach: 7 counters, all one colour, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond</b> = 2 parts that make the whole</li></ul>
@@ -123,7 +124,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ and ___ are a number bond to ___.”</p><h4>Support</h4><p>Double-sided counters, ten frames and cubes on the tables. Students can put counters on the printed circles.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students touch and count, or point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count a set once; the last number is how many.", say="“Touch and count. How many cubes?”", watch="Counting a cube twice.",
         ell="Teach “touch and count”: touch each cube as you say a number. Frame: “There are ___ cubes.”", tier2="Give a real tower of 4 cubes; move each cube aside as they count it."),

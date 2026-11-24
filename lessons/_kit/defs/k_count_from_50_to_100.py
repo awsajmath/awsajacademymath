@@ -3,6 +3,7 @@ Sources: WRM Y1 Summer Block 4 (Place value within 100) Step 1 teaching slides, 
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: big number tracks across the
 tens, a 51 to 100 hundred-square window, and number cards to put in order."""
 import svg
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, _gd
 from defs._k_w09 import tfn, trk, hwin, fr, frs, TF
 
@@ -24,16 +25,16 @@ L = dict(
     ican="I can count from 50 to 100, forwards and backwards.",
     ccss="K.CC.A.1, 1.NBT.A.1",
     wrm="WRM Year 1 · Summer Block 4 · Step 1",
-    warm_domains=["Count", "Bonds", "Compare", "Shape"],
+    warm_domains=["More/less", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="10, 20, 30, ___"),
-             high=dict(q=f'Count back in 10s.<p class="big">50, 40, 30, {SBOX}</p>', a="20", slide="50, 40, 30, ___")),
-        dict(low=dict(q=f'<p class="big">4 + 6 = {SBOX}</p>', a="10", slide="4 + 6 = ___"),
-             high=dict(q=f'<p class="big">10 − 3 = {SBOX}</p>', a="7", slide="10 − 3 = ___")),
         dict(low=dict(q=f'<b>1 more</b> than 24 is<p class="big">{SBOX}</p>', a="25", slide="1 more than 24 is ___"),
              high=dict(q=f'<b>1 less</b> than 40 is<p class="big">{SBOX}</p>', a="39", slide="1 less than 40 is ___")),
-        dict(low=dict(q=f'How many sides?<div class="vis">{svg.triangle()}</div>', a="3", slide="How many sides does a triangle have?"),
-             high=dict(q=f'A rectangle has {SBOX} sides.', a="4", slide="A rectangle has ___ sides.")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([13, 8])}', a="13", slide="Which is bigger: 13 or 8?"),
+             high=dict(q=f'Circle the <b>biggest</b> number.{choices([19, 9, 16])}', a="19", slide="Which is biggest: 19, 9 or 16?")),
+        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
+             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "tri_down", "circle")}</div>', a="the upside-down triangle (2nd shape)", slide="Circle the triangle.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(120, 210)}</div>', a="the top line", slide="Circle the shorter line."),
+             high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(140, 90, 200)}</div>', a="the bottom line", slide="Circle the longest line.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([43, 44, 45, None], cell=50, h=48, fs=24)}</div>', a="46", slide="Count on from 43: 43, 44, 45, ___"),
@@ -96,7 +97,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> slow down at every ten (59, 60; 69, 70). Stretch the ending: six-TY (60) is not six-TEEN (16).</div>
 <h4>Key model</h4><p>A number track and the 51 to 100 hundred square. Finger on each space as you say it.</p>
 <h4>Avoid</h4><p>Tens and ones partitioning and the number line: those are later steps.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count in 10s, bonds, 1 more and 1 less, shape.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 50: 43, 44, 45, 46.</li><li>Number before a ten: before 40 is 39.</li><li>“ty” and “teen”: sixty is 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if crossing a ten (39 to 40) is shaky, stay here. Run the TA pre-teach fifty-grid game first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>after</b> = the next number</li><li><b>before</b> = the number just past</li><li><b>forwards · backwards</b> = count up · count down (point up, point down)</li></ul>
@@ -113,7 +114,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.”</p><h4>Support</h4><p>A hundred square and a counter to move on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on to 50.", say="“Count on from 43.”", ell="Choral count with a finger on each box.", tier2="Use a 1 to 50 grid; point to each number.",
         watch="Starting again from 1. Response: “Start at 43. Say the next one.”"),

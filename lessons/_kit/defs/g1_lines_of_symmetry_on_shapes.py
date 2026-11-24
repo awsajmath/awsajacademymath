@@ -39,16 +39,16 @@ L = dict(
     ican="I can find and draw a vertical line of symmetry on a shape.",
     ccss="1.G.A.1, 4.G.A.3",
     wrm="WRM Year 2 · Autumn Block 3 · Step 5",
-    warm_domains=["Number", "Add", "Subtract", "Shape"],
+    warm_domains=["Number", "Add", "Time", "Money"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">27, 28, 29, {SBOX}</p>', a="30", slide="What comes next? 27, 28, 29, ___"),
+        dict(low=dict(q=f'<p class="big">5 tens 3 ones = {SBOX}</p>', a="53", slide="5 tens 3 ones = ___"),
              high=dict(q=f'Count in 10s.<p class="big">46, 56, 66, {SBOX}</p>', a="76", slide="Count in 10s: 46, 56, 66, ___")),
         dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
              high=dict(q=f'<p class="big">53 + 24 = {SBOX}</p>', a="77", slide="53 + 24 = ___")),
-        dict(low=dict(q=f'<p class="big">9 − 5 = {SBOX}</p>', a="4", slide="9 − 5 = ___"),
-             high=dict(q=f'<p class="big">86 − 33 = {SBOX}</p>', a="53", slide="86 − 33 = ___")),
-        dict(low=dict(q=f'How many vertices? <div class="vis">{pic(TRI, 76, "yellow", write=False)}</div> {SBOX} vertices', a="3 vertices", slide="How many vertices does a triangle have?"),
-             high=dict(q=f'How many vertices? <div class="vis">{pic(HEX, 80, "purple", write=False)}</div> {SBOX} vertices', a="6 vertices", slide="How many vertices does a hexagon have?")),
+        dict(low=dict(q=f'How many months are in a year?<p class="big">{SBOX} months</p>', a="12", slide="How many months are in a year? ___ months"),
+             high=dict(q=f'What month is 2 months after <b>October</b>?{choices(["December", "November"])}', a="December", slide="What month is 2 months after October? December or November?")),
+        dict(low=dict(q=f'A quarter is worth<p class="big">{SBOX} cents</p>', a="25", slide="A quarter is worth ___ cents."),
+             high=dict(q=f'2 dimes and 3 pennies =<p class="big">{SBOX} cents</p>', a="23", slide="2 dimes and 3 pennies = ___ cents")),
     ],
     prereq=[
         dict(q=f'Is this line vertical or horizontal? <div class="vis">{vertical_line()}</div>{choices(["vertical", "horizontal"])}', a="vertical", slide="Is this line vertical or horizontal?"),
@@ -120,7 +120,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> only vertical lines today. The line must be exactly in the middle. Fold (or use a mirror) to check: never “it looks the same”.</div>
 <h4>Key model</h4><p>Fold a cut-out shape on the line, or stand a mirror on the line.</p>
 <h4>Avoid</h4><p>Horizontal or diagonal lines of symmetry (not this step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, shape (count vertices).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Vertical versus horizontal.</li><li>Matching halves.</li><li>Name a shape: rectangle.</li></ul>
 <div class="dnm"><b>Gate:</b> if children can not tell a vertical line from a horizontal one, the rest fails. Do the building, horizon and lift warm-up (WR slides) until “vertical = up and down” is secure.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symmetrical</b> = the same on both sides</li><li><b>vertical</b> = straight up and down</li><li><b>line of symmetry</b> = the fold line where the halves match</li></ul>

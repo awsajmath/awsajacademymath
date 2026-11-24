@@ -46,16 +46,16 @@ L = dict(
     ican="I can sort 2D shapes into groups and say the rule.",
     ccss="1.G.A.1, K.G.B.4",
     wrm="WRM Year 2 · Autumn Block 3 · Step 7",
-    warm_domains=["Number", "Add", "Subtract", "Shape"],
+    warm_domains=["Number", "Add", "Money", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">36, 37, 38, {SBOX}</p>', a="39", slide="What comes next? 36, 37, 38, ___"),
-             high=dict(q=f'Count back in 10s.<p class="big">90, 80, 70, {SBOX}</p>', a="60", slide="Count back in 10s: 90, 80, 70, ___")),
+        dict(low=dict(q=f'Which is greater?{choices(["41", "14"])}', a="41", slide="Which is greater: 41 or 14?"),
+             high=dict(q=f'Count back in 10s.<p class="big">95, 85, 75, {SBOX}</p>', a="65", slide="Count back in 10s: 95, 85, 75, ___")),
         dict(low=dict(q=f'<p class="big">4 + 4 = {SBOX}</p>', a="8", slide="4 + 4 = ___"),
              high=dict(q=f'<p class="big">36 + 30 = {SBOX}</p>', a="66", slide="36 + 30 = ___")),
-        dict(low=dict(q=f'<p class="big">7 − 2 = {SBOX}</p>', a="5", slide="7 − 2 = ___"),
-             high=dict(q=f'<p class="big">75 − 41 = {SBOX}</p>', a="34", slide="75 − 41 = ___")),
-        dict(low=dict(q=f'How many sides? <div class="vis">{pic(PENT, 76, "green", write=False)}</div> {SBOX} sides', a="5 sides", slide="How many sides does a pentagon have?"),
-             high=dict(q=f'How many vertices? <div class="vis">{pic(HEX, 80, "orange", write=False)}</div> {SBOX} vertices', a="6 vertices", slide="How many vertices does a hexagon have?")),
+        dict(low=dict(q=f'Which coin is worth 5 cents?{choices(["a nickel", "a penny"])}', a="a nickel", slide="Which coin is worth 5 cents: a nickel or a penny?"),
+             high=dict(q=f'Which is more money?{choices(["2 dimes", "1 quarter"])}', a="1 quarter (25 cents)", slide="Which is more money: 2 dimes or 1 quarter?")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the top line", slide="Circle the shorter line."),
+             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(9)}</div> {SBOX} cubes', a="9 cubes", slide="How many cubes long is the pencil?")),
     ],
     prereq=[
         dict(q=f'What is this shape called? <div class="vis">{pic(PENT, 90, "purple", write=False)}</div>{choices(["pentagon", "hexagon"])}', a="pentagon", slide="What is this shape called? pentagon or hexagon?"),
@@ -131,7 +131,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> pick a rule first, then every shape either fits it or does not. Count sides and vertices to prove the group: never “it looks like…”.</div>
 <h4>Key model</h4><p>Real flat shape tiles in labelled sorting hoops; the rule stays visible.</p>
 <h4>Avoid</h4><p>Accepting colour or size as the maths goal. Naming a shape by look.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, subtract, shape (sides, symmetry).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, money, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: pentagon.</li><li>Count sides: 4.</li><li>Count vertices: 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR TA pre-teach first with real tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups</li><li><b>group</b> = shapes that are the same in one way</li><li><b>rule</b> (property) = what is the same in a group</li></ul>

@@ -19,16 +19,16 @@ L = dict(
     ican="I can add up to four 2-digit numbers: tens, then ones.",
     ccss="2.NBT.B.6",
     wrm="Custom CCSS lesson · #16",
-    warm_domains=["Number", "Bonds", "Multiply", "Money"],
+    warm_domains=["Time", "Fractions", "Multiply", "Length"],
     warm=[
-        dict(low=dict(q=f'<p class="big">36 = {SBOX} tens {SBOX} ones</p>', a="3 tens 6 ones", slide="36 = ___ tens ___ ones"),
-             high=dict(q=f'<p class="big">58 = 50 + {SBOX}</p>', a="8", slide="58 = 50 + ___")),
-        dict(low=dict(q=f'<p class="big">6 + {SBOX} = 10</p>', a="4", slide="6 + ___ = 10"),
-             high=dict(q=f'<p class="big">3 + 5 + 7 = {SBOX}</p>', a="15", slide="3 + 5 + 7 = ___")),
-        dict(low=dict(q=f'<p class="big">2 × 10 = {SBOX}</p>', a="20", slide="2 × 10 = ___"),
-             high=dict(q=f'<p class="big">14 × 10 = {SBOX}</p>', a="140", slide="14 × 10 = ___")),
-        dict(low=dict(q=f'How much?<div class="vis">{coins([10, 5, 1])}</div><p class="big">{SBOX}¢</p>', a="16¢", slide="A dime, a nickel and a penny. How much?"),
-             high=dict(q=f'How much?<div class="vis">{coins([25, 25, 10])}</div><p class="big">{SBOX}¢</p>', a="60¢", slide="2 quarters and a dime. How much?")),
+        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+             high=dict(q=f'Quarter past 8 is 8:{SBOX}', a="15", slide="Quarter past 8 is 8:___")),
+        dict(low=dict(q=f'1 whole = {SBOX} quarters', a="4", slide="1 whole = ___ quarters"),
+             high=dict(q=f'3 quarters + {SBOX} quarter = 1 whole', a="1", slide="3 quarters + ___ quarter = 1 whole")),
+        dict(low=dict(q=f'<p class="big">2 × 8 = {SBOX}</p>', a="16", slide="2 × 8 = ___"),
+             high=dict(q=f'<p class="big">{SBOX} × 2 = 18</p>', a="9", slide="___ × 2 = 18")),
+        dict(low=dict(q=f'A book is 25 {SBOX} long. cm or m?', a="cm", slide="A book is 25 ___ long. cm or m?"),
+             high=dict(q=f'A bus is 12 {SBOX} long. cm or m?', a="m", slide="A bus is 12 ___ long. cm or m?")),
     ],
     prereq=[
         dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
@@ -99,7 +99,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> when the ones make 10 or more, that 10 is a new ten. Add it to the tens.</div>
 <h4>Key model</h4><p>Base 10 (rods and cubes), then a tens and ones chart.</p>
 <h4>Avoid</h4><p>Adding digits without saying their value (2 + 1 + 3 instead of 20 + 10 + 30).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, bonds, multiply, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, fractions, multiply, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10.</li><li>Add tens.</li><li>Tens and ones in a 2-digit number.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not secure, practise them first with ten frames and cubes (EE.2.NBT.6: compose and decompose numbers up to 10 with concrete models).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = rods, groups of 10</li><li><b>ones</b> = single cubes</li><li><b>make 10</b> = two ones that add to 10</li></ul>
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Tens: ___. Ones: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10 and coins on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper square cut into quarters and a ruler on the table.")
 L["learn_guide"] = _gd(point="Tens first, then ones; look for a 10.",
                        ell="Pre-teach tens, ones, make 10. Hold up a rod (“ten”) and a cube (“one”).",
                        student="“Tens: ___. Ones: ___. ___ + ___ = ___.” Choral, partner, alone.",
