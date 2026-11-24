@@ -19,7 +19,13 @@ Marks and pieces are saved in that browser only. Link to a slide with `#slide=8`
 
 ## Add or rebuild a lesson
     cd lessons/_kit
-    pip install weasyprint            # once
+    pip install weasyprint            # once (the drawings); the sheets are printed by Chrome through Playwright
     python3 render_site.py            # all lessons, or: python3 render_site.py G4_Multiples
     python3 patch_site_lessons.py ../../index.html ../index.json
 Then check every slide, sheet page and answer before publishing.
+
+## Student sheet layout (render_sheet2.py)
+Page 1 is always I can + Warm-up + Check. Everything after is packed onto as few A4 pages as possible without any
+problem going below its minimum size, then every page is stretched so it is full: the extra room goes to the problems
+(bigger pictures and work space), never to empty margins. Target 4 pages; 5 only when the work needs the room.
+A section bar stays with its first problem and the exit ticket stays whole.

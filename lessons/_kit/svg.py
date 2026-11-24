@@ -106,7 +106,7 @@ def hundred_square(cell=19, upto=100):
         body += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="white" stroke="#555" stroke-width="1"/>'
         body += f'<text x="{x+cell/2}" y="{y+cell/2+4}" font-family="Andika, sans-serif" font-size="10" text-anchor="middle">{i+1}</text>'
     rows = (upto + 9) // 10
-    return _svg(4 + 10 * cell, 4 + rows * cell, body)
+    return _svg(4 + 10 * cell, 4 + rows * cell, body).replace('<svg ', '<svg data-hs="1" ', 1)
 
 # ---------- fully redrawn replacements for WRM pictures ----------
 def frames(full, extra, cell=24):

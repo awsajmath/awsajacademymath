@@ -78,10 +78,13 @@ def render(L):
 </html>
 '''
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
-    # student sheet (Style B, A4)
-    import render_sheet as RS
-    from weasyprint import HTML
-    HTML(string=RS.build(L, RS.STYLES['B_Accent']), base_url=B).write_pdf(os.path.join(out, 'sheet.pdf'))
+    # student sheet: planned A4 pages, always full, 4 pages (5 only when needed), printed by Chrome
+    import render_sheet2
+    rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
+    print('  sheet:', rep['pages'], 'pages', '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
+    if rep.get('youdoPage'):                     # the You Do slide names the sheet page where You Do starts
+        ip = os.path.join(out, 'index.html'); t = open(ip, encoding='utf-8').read()
+        open(ip, 'w', encoding='utf-8').write(t.replace('Turn to page 3.', f'Turn to page {rep["youdoPage"]}.'))
     return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
             'sheet': 'lessons/' + slug(L) + '/sheet.pdf', 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
 

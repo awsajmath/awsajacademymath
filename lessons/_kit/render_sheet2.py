@@ -1,0 +1,239 @@
+"""Student sheet v2: planned A4 pages that are always full (printed by Chrome).
+
+    python3 render_sheet2.py OUT_DIR [LESSON_ID ...]      # writes <id> - Student.pdf
+    (render_site.py calls build_pdf(L, path) directly)
+
+Rules (customized-lesson spec + SPED layout):
+  * Page 1 = I can + Warm-up (★ / ★★) + Check, filling the page.
+  * Then Learn, I Do, We Do, You Do and the Exit ticket, packed in order onto as few pages as possible without any
+    problem going below its minimum size (picture at least 26 mm tall, writing boxes 12 mm, work space kept).
+    Aim: 4 pages. 5 only when the work really needs the room.
+  * Every page is then stretched to full: extra height goes to the problems (bigger pictures and work space),
+    never to empty margins. A section bar always stays with its first problem; the exit ticket stays whole.
+"""
+import json, os, re, subprocess, sys, tempfile, html as H
+B = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, B)
+import render_sheet as RS
+from lessons import LESSONS
+
+PRINT_JS = os.path.join(B, 'print_sheet.js')
+STYLE = RS.STYLES['B_Accent']
+
+LAYOUT_CSS = """
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; background: #fff; }
+#pool { position: absolute; left: -9999px; top: 0; width: 188mm; }
+.page { width: 210mm; height: 296.5mm; padding: 9mm 11mm 7mm; box-sizing: border-box; display: flex; flex-direction: column;
+  page-break-after: always; break-after: page; overflow: hidden; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.phead { flex: none; }
+.phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.phead .hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+.pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.blk { flex: none; }
+.fill .blk.grow { flex: 1 1 auto; }
+.blk.grow { display: flex; flex-direction: column; min-height: 0; }
+.row { display: flex; gap: 3mm; flex: 1 1 auto; min-height: 0; margin-top: 2.2mm; }
+.row > .cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; height: auto; }
+.cell .vis { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 26mm; margin: 1mm 0; }
+:root { --pic: 26mm; --wpic: 14mm; }
+body[data-level="1"] { --pic: 21mm; --wpic: 12mm; } body[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+.cell .vis img, .cell .vis svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
+.warmrow .cell .vis img, .warmrow .cell .vis svg, .checkrow .cell .vis svg, .checkrow .cell .vis img { max-height: var(--wpic) !important; }
+
+.cell.full .wide { flex: 1 1 auto; }
+.cell .frame, .cell .wline, .cell .choices, .cell .drawbox { flex: none; }
+.cell .drawbox { flex: 1 1 auto; min-height: 40mm; }
+.cell .gapfill { flex: 1 1 auto; min-height: 6mm; }
+.warmrow .cell { min-height: 19mm; display: block; } .checkrow .cell { display: block; }
+.qh { flex: none; line-height: 1.35; }
+.pw { flex: 1 1 auto; display: flex; gap: 4mm; align-items: stretch; min-height: 0; }
+.pw > .vis { flex: 1.3 1 0; margin: 0; } .pw > .pwork { flex: 1 1 0; display: flex; flex-direction: column; justify-content: center; }
+.support .hsq svg, .support > svg { max-height: none; }
+.support svg[data-hs] { height: 52mm; width: auto; max-width: 70%; }
+body[data-level="2"] .support svg[data-hs] { height: 46mm; }
+.support svg:not([data-hs]) { max-width: 100%; height: auto; }
+.row > .cell.youdo { min-height: 34mm; } body[data-level="1"] .row > .cell.youdo { min-height: 26mm; } body[data-level="2"] .row > .cell.youdo { min-height: 0; }
+.row > .cell.ex { min-height: 0; }
+.warmrow .cell .vis { min-height: var(--wpic); } .checkrow .cell .vis { min-height: var(--wpic) !important; }
+.warmrow .big { font-size: 21pt; }
+.whead { display: flex; gap: 3mm; margin-top: 1mm; } .whead div { flex: 1; font: 700 10.5pt Lexend, sans-serif; color: #1f4e8c; padding: 0 1mm; }
+.checkrow .cell { min-height: 32mm; }
+
+.exitblk .row .cell { min-height: 50mm; }
+body[data-level="1"] .cell .vis { min-height: 21mm; }
+body[data-level="1"] .exitblk .row .cell { min-height: 42mm; } body[data-level="1"] .cell .drawbox { min-height: 32mm; }
+body[data-level="1"] .support { margin: 0.5mm 0 1mm; }
+body[data-level="2"] .cell .vis { min-height: 17mm; }
+body[data-level="2"] .exitblk .row .cell { min-height: 36mm; } body[data-level="2"] .cell .drawbox { min-height: 26mm; }
+body[data-level="2"] .row { margin-top: 1.6mm; } body[data-level="2"] .bar { margin-top: 2mm; }
+
+body[data-level="1"] .cut, body[data-level="2"] .cut { margin: 2mm 0; }
+body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line-height: 12mm; } body[data-level="1"] .gapfill { min-height: 3mm; }
+body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
+body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
+.remember { margin-top: 1mm; }
+.bar { margin: 3mm 0 0; }
+.p1 .bar:first-of-type { margin-top: 2mm; }
+"""
+
+PAGINATE_JS = r"""
+window.addEventListener('load', () => document.fonts.ready.then(paginate));
+function paginate(){
+  const mm = v => v * 96 / 25.4;
+  const pool = document.getElementById('pool'), pages = document.getElementById('pages');
+  const HEAD = document.getElementById('headTpl').innerHTML, FOOT = document.getElementById('footTpl').innerHTML;
+  function newPage(){ const p = document.createElement('div'); p.className = 'page';
+    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
+    pages.appendChild(p); return p.querySelector('.pbody'); }
+  const blocks = [...pool.children];
+  // Pack with the roomiest minimum sizes first; if that needs more than 4 pages, try tighter minimums
+  // (level 1, then 2). Writing boxes never shrink. Keep the level that gives the fewest pages.
+  function pack(level) {
+    document.body.dataset.level = level;
+    blocks.forEach(b => pool.appendChild(b)); pages.innerHTML = '';
+    let body = newPage();
+    const fits = () => body.scrollHeight <= body.clientHeight + 1;
+    for (const b of blocks) {
+      if (b.dataset.newpage === '1' && body.children.length) body = newPage();
+      body.appendChild(b);
+      if (!fits() && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
+    }
+    return document.querySelectorAll('.page').length;
+  }
+  window.__pack = pack;
+  let best = 0, bestN = pack(0);
+  for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
+  if (+document.body.dataset.level !== best) pack(best);
+  // fill: every page grows its problems to the full height, then pictures grow into the room
+  document.querySelectorAll('.pbody').forEach(pb => pb.classList.add('fill'));
+  // grow each picture to fill its box, keeping its shape (pictures in a box share the room)
+  document.querySelectorAll('.cell .vis, .remember .vis').forEach(v => {
+    const els = [...v.querySelectorAll(':scope > img, :scope > svg')]; if (!els.length) return;
+    const room = v.clientHeight - 6, w = v.clientWidth - 6;
+    els.forEach(el => {
+      let ar;
+      if (el.tagName.toLowerCase() === 'img') ar = (el.naturalWidth || 1) / (el.naturalHeight || 1);
+      else { const vb = (el.getAttribute('viewBox') || '').split(/[ ,]+/).map(Number); ar = vb.length === 4 && vb[3] ? vb[2] / vb[3] : (el.clientWidth || 1) / (el.clientHeight || 1); }
+      const h = Math.max(20, Math.min(room, w / ar));
+      el.style.setProperty('max-height', 'none', 'important'); el.style.setProperty('max-width', 'none', 'important');
+      el.style.height = h + 'px'; el.style.width = (h * ar) + 'px';
+    });
+  });
+  const all = document.querySelectorAll('.page');
+  all.forEach((p, i) => p.querySelector('.pn').textContent = 'Page ' + (i + 1) + ' of ' + all.length);
+  // report: how full each page was before stretching (for the build log)
+  window.__report = { pages: all.length, level: best };
+  window.__done = true;
+}
+"""
+
+
+HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
+
+
+def _head(html):
+    """Keep the number badge, stars and question on one line (cells are flex columns)."""
+    return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
+
+
+def _cell(p, n, cls='', stars=None):
+    if p.get('wide') and p.get('img'):        # full-width picture problem: picture left, writing right, both grow
+        st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+        return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
+                f'<div class="pw">{RS.visual(p)}<div class="pwork">{p.get("work", "")}</div></div></div>')
+    html = _head(RS.cell(p, n, cls, stars))
+    if 'class="vis"' not in html and 'drawbox' not in html:   # text-only problems get a growing work space
+        html = html[:-len('</div>')] + '<div class="gapfill"></div></div>'
+    return html
+
+
+def build_html(L):
+    s = STYLE
+    css = RS.css(s)
+    css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
+    head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
+            f'<div class="title">{L["title"]}<small>{L["grade"]} · Awsaj Academy</small></div>')
+    foot = f'<span>{L["grade"]} · {L["wrm"]} · {L["ccss"]} · Awsaj Academy</span>'
+    B_ = []                                                                 # blocks, in order
+    def blk(inner, cls='', grow=False, newpage=False):
+        B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
+    def rows(cells, per=2, cls=''):
+        out, pend = [], []
+        for c in cells:
+            if re.match(r'<div class="cell[^"]*\bfull\b', c):
+                if pend: out.append(pend); pend = []
+                out.append([c])
+            else:
+                pend.append(c)
+                if len(pend) == per: out.append(pend); pend = []
+        if pend: out.append(pend)
+        return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
+    # ---- page 1: I can, warm-up, check (always one page)
+    ican = L['ican'][6:] if L['ican'].startswith('I can ') else L['ican']
+    warm_cells = []
+    for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
+        tag = f'<span class="dtag">{dom}</span>'
+        warm_cells.append(f'<div class="row warmrow"><div class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>'
+                          f'<div class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div></div>')
+    check = ''.join(f'<div class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>' for i, p in enumerate(L['prereq']))
+    blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
+        f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
+        f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
+    # ---- Learn (stays with the support strip)
+    I = L['intro']
+    chips = ''.join(f'<span class="chip"><b>{w}</b> = {m}</span>' for w, m in I['vocab'])
+    blk(f'<div class="remember keep"><div class="words">{chips}<div class="rule">Rule: {I["rule"]}</div>'
+        f'<div class="stem">Say it: “{I["stem"]}”</div></div></div>' + L.get('support_p2', ''), newpage=True)
+    # ---- I Do / We Do / You Do: the bar travels with the first row of its section
+    def section(bar, cells, per=2):
+        rs = rows(cells, per)
+        blk(bar + rs[0], grow=True)
+        for r in rs[1:]: blk(r, grow=True)
+    def plain(p, n):
+        cls = 'cell full' if p.get('wide') else 'cell'
+        work = p.get('work') or (f'<div class="bigline">{H.escape(p["big"])}</div>' if p.get('big') else '')
+        return f'<div class="{cls}"><div class="qh"><span class="num">{n}</span><span class="prompt">{p["prompt"]}</span></div><div class="gapfill"></div>{work}<div class="gapfill"></div></div>'
+    section('<div class="bar sec-ido">I Do<span class="hint">Watch. Then write it with me.</span></div>',
+            [(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1)) for i, p in enumerate(L['ido'])])
+    section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
+            [(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1)) for i, p in enumerate(L['wedo'])])
+    ys = L['youdo']
+    section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
+            [_cell(p, i + 1, 'youdo', p['stars']) for i, p in enumerate(ys)])
+    ex = ''.join(_cell(p, i + 1, 'ex') for i, p in enumerate(L['exit']))
+    blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div><div class="row">{ex}</div>'
+        f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}</style></head><body>'
+            f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
+            f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
+
+
+def _vis(q):
+    """Warm-up / check content: wrap a bare <svg> in a .vis box so it can grow."""
+    if '<svg' in q and 'class="vis"' not in q:
+        q = re.sub(r'(<svg.*?</svg>)', r'<div class="vis">\1</div>', q, count=1, flags=re.S)
+    return q
+
+
+def build_pdf(L, pdf_path):
+    with tempfile.NamedTemporaryFile('w', suffix='.html', dir=B, delete=False, encoding='utf-8') as f:
+        f.write(build_html(L)); tmp = f.name
+    try:
+        r = subprocess.run(['node', PRINT_JS, tmp, pdf_path], capture_output=True, text=True, timeout=180)
+        if r.returncode: raise RuntimeError(r.stderr or r.stdout)
+        return json.loads(r.stdout.strip().splitlines()[-1])
+    finally:
+        os.remove(tmp)
+
+
+if __name__ == '__main__':
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(B, 'out')
+    os.makedirs(out, exist_ok=True)
+    want = set(sys.argv[2:])
+    for L in LESSONS:
+        if want and L['id'] not in want: continue
+        rep = build_pdf(L, os.path.join(out, f'{L["id"]} - Student.pdf'))
+        print(L['id'], rep)
