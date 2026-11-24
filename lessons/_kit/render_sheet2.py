@@ -274,7 +274,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
 .cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
-.cell.mstep > .mgrid { flex: none; width: calc(60% + 3mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
   background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
@@ -471,6 +471,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
+    if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
+        band += f * 1.2; rows += 2
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:

@@ -1,0 +1,183 @@
+"""G1 · Recognize tens and ones (upgraded 24 Nov design, year batch yb02).
+The first version of this lesson lives in lessons.py (dict G1, a lead-owned file). This file replaces it in place:
+it takes G1 out of LESSONS and defines L with the same id, slug and title, so there is one lesson and the live URL stays.
+Sources: WRM Y2 Autumn Block 1 Step 3 worksheet, answers, TA pre-teach and its Guide D teaching guide (Curriculum Hub).
+Pictures are redrawn for SPED/ELL (no WRM crops): ten frames, base 10 rods and cubes, and bundles of 10 straws."""
+import svg
+import lessons as _ls
+from lessons import BOX, yes_no, _gd
+from defs._yb02 import eq, calc, picks, W, guides, DRAW
+from defs._k_w09 import tfn, bundles
+from defs._g1_add_sub import digit_chart
+
+if _ls.G1 in _ls.LESSONS:                      # one lesson only: this file replaces lessons.G1
+    _ls.LESSONS.remove(_ls.G1)
+
+TO = ('<div class="vis">' + digit_chart([(None, None)], w=90, h=60, sign="") + '</div>' + eq("The number is {S}."))
+B10 = lambda t, o: svg.base10(t, o, s=16)
+
+L = dict(
+    id="G1_Recognise_tens_and_ones", warm_h=30, check_h=46,
+    tools=["bundles", "rod", "cube", "tenframe", "hundred"],
+    grade="Grade 1",
+    title=_ls.G1["title"],
+    slug=_ls.G1["slug"],
+    ican="I can count tens and ones and write the number.",
+    ccss="1.NBT.B.2",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 3",
+    warm_domains=["Add", "Length", "Place value", "Add"],
+    warm=[],
+    prereq=[
+        dict(q=f'How many?<div class="vis">{svg.ten_frame(10)}</div>' + eq("{S}"), a="10 (one ten)", slide="How many? Is it one ten?"),
+        dict(q='Count in tens.' + eq("10, 20, 30, {S}, {S}"), a="40, 50", slide="10, 20, 30, ___, ___"),
+        dict(q=f'Circle the ten.<div class="vis">{svg.side_by_side(svg.cube(s=26), svg.rod(10, 14), gap=40)}</div>', a="the rod", slide="Circle the ten: the rod or the cube?"),
+    ],
+    intro=dict(
+        vocab=[("ten", "10 ones together"), ("ones", "single ones"), ("digit", "0 to 9, one symbol in a number")],
+        svg=B10(3, 2),
+        rule="Count the tens first: 10, 20, 30. Then count on the ones: 31, 32. Write the tens digit, then the ones digit.",
+        stem="There are ___ tens and ___ ones. The number is ___.",
+    ),
+    ido=[
+        dict(prompt="What number is shown?", svg=tfn(32, cell=30, per=4), work=TO, a="3 tens 2 ones · 32",
+             notes="DO: Point to each full ten frame. SAY: 'A full ten frame is one ten. 10, 20, 30.' Then count on the ones: 31, 32. SAY: 'There are 3 tens and 2 ones. The number is 32.'"),
+        dict(prompt="What number is shown?", svg=B10(4, 7), work=TO, a="4 tens 7 ones · 47",
+             notes="DO: Touch each rod: 10, 20, 30, 40. Then the cubes: 41 ... 47. SAY: 'Tens first, then ones.' Write 47, tens digit first. Watch for 74."),
+    ],
+    wedo=[
+        dict(prompt="What number is shown?", svg=tfn(37, cell=30, per=4), work=TO, a="3 tens 7 ones · 37",
+             notes="ASK: 'How many full ten frames?' Choral: 10, 20, 30. Then count on the ones. Partners say the stem together."),
+        dict(prompt="What number is shown?", svg=B10(4, 8), work=TO, a="4 tens 8 ones · 48",
+             notes="ASK: 'Where can you see a ten?' Students point to a rod. Count rods in tens, then cubes in ones."),
+        dict(prompt="How many straws?", svg=bundles(3, loose=6, s=0.85), work=TO, a="3 tens 6 ones · 36",
+             notes="SAY: 'Each bundle has 10 straws. We do not untie it.' Count 10, 20, 30, then 31 ... 36. Watch for counting each bundle as 1."),
+        dict(prompt="How many straws?", svg=bundles(5, loose=2, s=0.8), work=TO, a="5 tens 2 ones · 52",
+             notes="ASK: 'Do we count each straw? Or count in tens?' Cold call one student to say the stem."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many straws?", svg=bundles(6, loose=0, s=0.8, per=6), work=TO, a="6 tens 0 ones · 60"),
+        dict(stars=1, prompt="What number is shown?", svg=B10(7, 2), work=TO, a="7 tens 2 ones · 72"),
+        dict(stars=1, prompt="What number is shown?", svg=B10(3, 4), work=TO, a="3 tens 4 ones · 34"),
+        dict(stars=2, prompt="What number is shown?", svg=B10(8, 3), work=TO, a="8 tens 3 ones · 83"),
+        dict(stars=2, prompt="How many straws?", svg=bundles(9, loose=4, s=0.7, per=5), work=TO, a="9 tens 4 ones · 94"),
+        dict(stars=2, prompt="Draw tens and ones to show 42.", work=DRAW, a="4 rods and 2 cubes"),
+        dict(stars=3, prompt="Tiny says there are 70 straws. Is Tiny right?", svg=bundles(2, loose=5, s=0.85), work=yes_no() + eq("The number is {B}."),
+             a="No. 2 tens and 5 ones = 25 straws"),
+        dict(stars=3, wide=True, work_grid=True, prompt="Jo needs 68 candles. Jo has 4 boxes of 10 candles. How many more candles does Jo need?",
+             svg=bundles(4, loose=0, s=0.8), work=eq("Jo needs {B} more candles."),
+             a="2 more tens and 8 more ones = 28 candles"),
+    ],
+    exit=[
+        dict(wide=True, prompt="What number is shown?", svg=B10(4, 5), work=TO, a="4 tens 5 ones · 45"),
+        dict(wide=True, prompt="Tiny says the number is 14. Find the number.", svg=B10(8, 6), work=eq("The number is {B}."), a="86 (8 tens and 6 ones)"),
+    ],
+)
+
+L["student_intro"] = "In this lesson we will count tens and ones. We will write the number."
+
+L["warm4"] = [
+    W(calc("7 + 3"), "10", "7 + 3 = ___", "Add", "fluency", calc=True),
+    W(f'Circle the <b>longer</b> line.<div class="vis">{svg.two_lines(True)}</div>', "the top line", "Circle the longer line.", "Length", "last term"),
+    W(f'Count on. What comes after 49?{picks(410, 50, 40)}', "50", "47, 48, 49 ... What comes after 49?", "Place value", "last month"),
+    W(calc("36 + 10"), "46", "36 + 10 = ___", "Add", "last week", calc=True),
+]
+
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+L["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
+L["guide"] = dict(_ls.G1["guide"])
+L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), length, count on, add 10.</p>"""
+L["guide"]["Check"] = """<h4>Prerequisite check</h4><ul><li>A full ten frame is one ten: “How many? How do you know it is ten?”</li><li>Count in tens.</li><li>Find a ten: the rod, not the cube.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot see a full ten frame or a rod as one ten, stop. Compare a ten frame (counters lift out) with a rod (cannot be split) so “ten” becomes one unit.</div>"""
+L["guide"]["Learn"] = """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones together</li><li><b>ones</b> = single ones</li><li><b>digit</b> = 0 to 9, one symbol in a number</li></ul>
+<h4>Teacher words</h4><ul><li>“Where can you see the ten?”</li><li>“Do you need to count each one? Or count in tens?”</li><li>“Which digit shows the tens?”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, write it: count the tens, then count on the ones. Choral, partner, on your own.</p>"""
+L["guide"]["We Do"] = """<h4>Bundles of 10</h4><p>“Each bundle has 10 straws. We do not untie it.” Count 10, 20, 30, then the loose ones.</p>
+<h4>Watch for</h4><ul><li><b>Counts each bundle as 1:</b> “A bundle is ten. Count in tens.”</li><li><b>Counts every straw one by one:</b> “Each bundle is a ten. 10, 20, 30, then the ones.”</li></ul>"""
+L["guide"]["You Do"] = """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and straw bundles on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: read a base 10 or bundle picture and say “___ tens ___ ones, the number is ___”. Leave Tiny and Jo's candles (★★★) until the tens are secure.</p>"""
+L["guide"]["Exit"] = """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 5 cubes: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: it is 86. Shows: value, not object count.</li></ul>
+<h4>Show call</h4><p>5 bundles of 10 and 3 loose straws: “How many? Did you count in tens or in ones?” (53)</p>"""
+L["guide"]["Sheet"] = """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, ten frames and straw bundles on the tables.</p>"""
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point before they write.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, ones, digit.",
+    point="A ten is one unit worth 10 ones, so we count the tens in 10s and then count on the ones.",
+    ell="Pre-teach 3 words. Hold up a rod: “one ten”. Hold up a cube: “one one”.",
+    student="“There are ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
+    tier2="Give rods and cubes and group the tens physically before any picture. Keep them on the table all lesson.")
+
+BU = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+HS = lambda n: {"k": "hundred", "end": 100, "hide": [n]}
+guides(L, "prereq", [
+    _gd(intro="In this problem we count a full ten frame.", steps=["Count the counters.", "The frame is full: 10.", "Write 10."],
+        tools=[{"k": "tenframe", "count": 10}], point="A full ten frame is one ten.", say="“How do you know it is ten without counting?”",
+        ell="Frame: “It is full. It is 10.”", tier2="Fill a real ten frame.", watch="Counting 9. Response: “Touch each one: 1 ... 10.”",
+        stuck="Gate: if a full frame is not seen as one ten, compare a ten frame with a rod first."),
+    _gd(intro="In this problem we count in tens.", steps=["Say 10, 20, 30.", "Add 10 more: 40, 50."], tools=[{"k": "hundred", "end": 100, "multiples": 10}],
+        point="Count in tens.", say="“Add 10 each time.”", ell="Choral count with claps.", tier2="Touch one rod for each ten.",
+        watch="Writing 31, 32. Response: “Count in tens, not ones.”"),
+    _gd(intro="In this problem we find the ten.", steps=["The cube is 1.", "The rod is 10.", "Circle the rod."], tools=[{"k": "rod"}, {"k": "cube"}],
+        point="A rod is one ten: 10 cubes joined.", say="“How many cubes make the rod?”", ell="Point and say “ten” and “one”.",
+        tier2="Lay 10 cubes beside a rod.", watch="Circling the cube. Response: “Which is worth 10?”"),
+])
+guides(L, "ido", [
+    _gd(intro="In this problem we count ten frames and ones.",
+        steps=["Point to each full frame: 10, 20, 30.", "Count on the ones: 31, 32.", "Say: “3 tens and 2 ones.”", "Write 32."],
+        tools=[{"k": "tenframe", "count": 32}, BU(3, 2)], point="Each full frame is a ten, so we count the frames in tens; the 3 in 32 means 3 tens.",
+        say="“A full ten frame is one ten.”", student="“There are 3 tens and 2 ones. The number is 32.”", ell="Point as you say “ten” and “ones”.",
+        tier2="Build 32 with real ten frames.", watch="Writing 23. Response: “Tens digit first. How many tens?”"),
+    _gd(intro="In this problem we count rods and cubes.",
+        steps=["Touch each rod: 10, 20, 30, 40.", "Count on the cubes: 41 ... 47.", "Write 47."],
+        tools=[BU(4, 7), HS(47)], point="4 rods are 4 tens; the 4 is written first because it shows the tens.",
+        say="“Tens first, then ones.”", student="“4 tens and 7 ones. The number is 47.”", ell="Frame: “There are ___ tens and ___ ones.”",
+        tier2="Build 47 with rods and cubes.", watch="Writing 74. Response: “How many tens? Write that digit first.”"),
+])
+guides(L, "wedo", [
+    _gd(intro="In this problem we count ten frames and ones.", steps=["Count the full frames: 10, 20, 30.", "Count on: 31 ... 37.", "Write 37."],
+        tools=[{"k": "tenframe", "count": 37}], point="Full frames are tens.", say="“How many full ten frames?”", student="“3 tens and 7 ones. 37.”",
+        ell="Choral count in tens.", tier2="Cover the ones first.", watch="Counting every counter. Response: “Count the full frames in tens.”"),
+    _gd(intro="In this problem we count rods and cubes.", steps=["Count the rods in tens: 40.", "Count on the cubes: 41 ... 48.", "Write 48."],
+        tools=[BU(4, 8)], point="Rods are tens, cubes are ones.", say="“Where can you see a ten?”", student="“4 tens and 8 ones. 48.”",
+        ell="Point to a rod: “ten”.", tier2="Build it with base 10.", watch="Writing 12 (4 + 8). Response: “A rod is worth 10, not 1.”"),
+    _gd(intro="In this problem we count bundles of straws.", steps=["Each bundle is 10.", "Count 10, 20, 30.", "Count on: 31 ... 36.", "Write 36."],
+        tools=[BU(3, 6)], point="A bundle is a ten we do not untie.", say="“Do we untie the bundle?”", student="“3 tens and 6 ones. 36.”",
+        ell="Teach “bundle” with real straws.", tier2="Use real bundles.", watch="Writing 9 (3 + 6). Response: “Each bundle is 10.”"),
+    _gd(intro="In this problem we count bundles of straws.", steps=["Count the bundles in tens: 50.", "Count on: 51, 52.", "Write 52."],
+        tools=[BU(5, 2)], point="Count in tens, then ones.", say="“Count in tens or ones?”", student="“5 tens and 2 ones. 52.”",
+        ell="Frame: “There are ___ tens and ___ ones.”", tier2="Use real bundles.", watch="Writing 25. Response: “Tens digit first.”"),
+])
+guides(L, "youdo", [
+    _gd(intro="In this problem we count bundles with no ones.", steps="1. Count the bundles in tens. 2. There are no ones: 0. 3. Write 60.",
+        tools=[BU(6, 0)], point="0 ones: the 0 holds the ones place.", tell="“No loose straws means 0 ones.”", ell="Frame: “6 tens and 0 ones.”",
+        tier2="Use real bundles.", watch="Writing 6. Response: “6 tens is 60. Write 0 ones.”"),
+    _gd(intro="In this problem we count rods and cubes.", steps="1. Count the rods in tens. 2. Count on the cubes. 3. Write the number.",
+        tools=[BU(7, 2)], point="Tens, then ones.", tell="“Tens digit first.”", ell="Frame: “___ tens and ___ ones.”", tier2="Build it with base 10.",
+        watch="Writing 27. Response: “How many tens?”"),
+    _gd(intro="In this problem we count rods and cubes.", steps="1. Count the rods: 30. 2. Count on: 31 ... 34. 3. Write 34.",
+        tools=[BU(3, 4)], point="Tens, then ones.", tell="“Count in tens, then count on.”", ell="Choral count.", tier2="Build it with base 10.",
+        watch="Writing 7. Response: “A rod is worth 10.”"),
+    _gd(intro="In this problem we count 8 rods and 3 cubes.", steps="1. Count the rods: 10 ... 80. 2. Count on: 81, 82, 83. 3. Write 83.",
+        tools=[BU(8, 3)], point="★★ Many tens: keep counting in tens.", tell="“Touch each rod as you count.”", ell="Frame: “8 tens and 3 ones.”",
+        tier2="Count with a hundred square.", watch="Writing 38. Response: “Tens digit first.”"),
+    _gd(intro="In this problem we count 9 bundles and 4 straws.", steps="1. Count the bundles: 10 ... 90. 2. Count on: 91 ... 94. 3. Write 94.",
+        tools=[BU(9, 4)], point="★★ Many tens.", tell="“Count every bundle in tens.”", ell="Choral count in tens.", tier2="Use real bundles.",
+        watch="Writing 13. Response: “Each bundle is 10.”"),
+    _gd(intro="In this problem we draw 42.", steps="1. 42 is 4 tens and 2 ones. 2. Draw 4 rods. 3. Draw 2 cubes.",
+        tools=[BU(4, 2)], point="★★ Show a number with tens and ones.", tell="“Draw a long stick for each ten.”", ell="Frame: “I drew 4 tens and 2 ones.”",
+        tier2="Build it first, then draw.", watch="Drawing 42 cubes. Response: “Draw tens: 4 rods.”"),
+    _gd(intro="In this problem we check what Tiny says.", steps="1. Count the bundles: 10, 20. 2. Count on: 21 ... 25. 3. 25, not 70: No.",
+        tools=[BU(2, 5)], point="★★★ Count the value, not the number of things.", tell="“Is each bundle worth 10?”", ell="Frame: “Tiny is wrong because ___.”",
+        tier2="Use real bundles.", watch="Agreeing with Tiny. Response: “Count in tens: 10, 20, then the ones.”", reveals="Values tens and ones. Skip if overloaded."),
+    _gd(intro="In this problem Jo needs more candles.", steps="1. 68 is 6 tens and 8 ones. 2. Jo has 4 tens. 3. Jo needs 2 tens and 8 ones: 28.",
+        tools=[BU(4, 0), HS(68)], point="★★★ Find the missing tens and ones.", tell="“How many tens is 68?”", ell="Frame: “Jo needs ___ more.”",
+        tier2="Build 68, then cover 4 tens.", watch="Writing 64. Response: “The boxes are tens, not ones.”", reveals="Uses place value in a story. Skip if overloaded."),
+])
+guides(L, "exit", [
+    _gd(intro="In this problem we count rods and cubes.", steps=["Count the rods: 40.", "Count on: 45."], point="Read tens and ones.",
+        reveals="45. Students who write 54 reverse the digits.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 54. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we check Tiny's number.", steps=["Count the rods: 80.", "Count on: 86."], point="Value, not the number of pieces.",
+        reveals="86. Students who write 14 count pieces.", ell="Read aloud.", tier2="Read aloud.", watch="Writing 14. Note it for tomorrow."),
+])

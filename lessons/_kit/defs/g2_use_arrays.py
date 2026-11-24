@@ -36,7 +36,7 @@ L = dict(
     warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
         dict(q=f'<div class="vis">{groups(4, 2, r=8)}</div><p class="big">4 groups of 2 = {SBOX}</p>', a="8", slide="4 groups of 2 = ___"),
-        dict(q=f'<p class="big">5 + 5 + 5 = {SBOX}</p>', a="15", slide="5 + 5 + 5 = ___"),
+        dict(q=eq("5 + 5 + 5 = {B}"), a="15", slide="5 + 5 + 5 = ___"),
         dict(q=f'Is it a row or a column?<div class="vis">{arr(1, 5, r=11, gap=30, color=BLUE)}</div>{choices(["row", "column"])}', a="row (it goes across)", slide="Is it a row or a column?"),
     ],
     intro=dict(
@@ -46,11 +46,11 @@ L = dict(
         stem="There are ___ rows of ___. There are ___ columns of ___. ___ × ___ = ___ and ___ × ___ = ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Tiny makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
-             work=rows_of("rows") + add(3) + mult(), a="3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15",
+        dict(prompt="Tiny makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
+             work=rows_of("rows") + frame(f'5 + 5 + 5 = {BOX}') + mult(), a="3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15",
              notes="DO: Sweep a hand across each row. SAY: 'A row goes across.' ASK: 'How many rows?' (3). 'How many in each row?' (5). Write 5 + 5 + 5 = 15. SAY: '3 rows of 5. 3 × 5 = 15.'"),
-        dict(wide=True, prompt="Now read the columns.", svg=arr(3, 5, r=13, gap=38, lines="cols"),
-             work=rows_of("columns") + add(5) + mult(), a="5 columns of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15",
+        dict(prompt="Now read the columns.", svg=arr(3, 5, r=13, gap=38, lines="cols"),
+             work=rows_of("columns") + frame(f'3 + 3 + 3 + 3 + 3 = {BOX}') + mult(), a="5 columns of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15",
              notes="DO: Sweep a hand down each column. SAY: 'A column goes down.' ASK: 'How many columns? How many in each?' Write 3 + 3 + 3 + 3 + 3 = 15. SAY: '5 columns of 3. 5 × 3 = 15.' ASK: 'Same counters. Same total?' (Yes: 3 × 5 = 5 × 3.)"),
     ],
     wedo=[

@@ -194,7 +194,7 @@ def eq(items, fs=40, bw=None, bh=None, gap=16):
     cw = fs * 0.6
     for it in items:
         if it is None:
-            b += f'<rect x="{x}" y="4" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="{INK}" stroke-width="2.5"/>'
+            b += f'<rect data-cell="0" x="{x}" y="4" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="{INK}" stroke-width="2.5"/>'
             x += bw + gap
         else:
             s = str(it)
@@ -249,10 +249,10 @@ def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, bl
             b += T(lw - 10, y + rh / 2 + 9, labels[ri], 24, "700", INK, "end")
         for i, k in enumerate(cols):
             x = lw + 2 + i * cw
-            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>'
+            b += f'<rect data-cell="0" x="{x}" y="{y}" width="{cw}" height="{rh}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>'
             v = row.get(k, "")
             if v is None:
-                b += f'<rect x="{x + cw / 2 - rh * .38}" y="{y + rh * .12}" width="{rh * .76}" height="{rh * .76}" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
+                b += f'<rect data-cell="1" x="{x + cw / 2 - rh * .38}" y="{y + rh * .12}" width="{rh * .76}" height="{rh * .76}" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             elif v != "":
                 b += T(x + cw / 2, y + rh / 2 + fs * .36, v, fs)
     if arrows and len(rows) >= 2:

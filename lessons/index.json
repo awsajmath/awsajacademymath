@@ -304,10 +304,11 @@
   {
    "id": "G1_Recognise_tens_and_ones",
    "grade": "G1",
-   "title": "Recognise tens and ones",
+   "title": "Recognize tens and ones",
    "path": "lessons/g1-recognise-tens-and-ones/",
    "sheet": "lessons/g1-recognise-tens-and-ones/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-recognise-tens-and-ones/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
    "ccss": "1.NBT.B.2"
   },
@@ -463,7 +464,8 @@
    "title": "Complements to 100",
    "path": "lessons/g2-complements-to-100/",
    "sheet": "lessons/g2-complements-to-100/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-complements-to-100/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 19",
    "ccss": "2.NBT.B.5"
   },
@@ -767,7 +769,8 @@
    "title": "Subtract a 2-digit number from a 3-digit number",
    "path": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/",
    "sheet": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 18",
    "ccss": "2.NBT.B.7"
   },
@@ -1111,7 +1114,7 @@
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
-   "slides": 22,
+   "slides": 18,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -1153,8 +1156,8 @@
    "title": "Represent numbers to 1,000",
    "path": "lessons/g3-represent-numbers-to-1000/",
    "sheet": "lessons/g3-represent-numbers-to-1000/sheet.pdf",
-   "extra": "lessons/g3-represent-numbers-to-1000/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 16,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -2425,6 +2428,17 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 2",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Recognise_notes",
+   "grade": "K",
+   "title": "Recognise notes (US: dollars & cents)",
+   "path": "lessons/k-recognise-notes-us-dollars-cents/",
+   "sheet": "lessons/k-recognise-notes-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/k-recognise-notes-us-dollars-cents/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 3",
+   "ccss": "2.MD.C.8 (readiness)"
   },
   {
    "id": "K_Sort_count_find_total",

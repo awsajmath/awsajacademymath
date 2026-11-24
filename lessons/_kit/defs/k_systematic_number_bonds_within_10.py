@@ -94,7 +94,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Write all the bonds to 5 in order.", svg=ladder(5, given=1),
              work='', a="5 + 0, 4 + 1, 3 + 2, 2 + 3, 1 + 4, 0 + 5"),
-        dict(wide=True, prompt="Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.", svg=ladder(4, start=1, rows=3),
+        dict(wide=True, prompt="Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.",
              work=yes_no() + add_sent(None, None, 4) + add_sent(None, None, 4), a="No. Missing 4 + 0 and 0 + 4"),
     ],
 )

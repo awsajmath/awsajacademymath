@@ -47,8 +47,8 @@ L = dict(
     ],
     prereq=[
         dict(q=eqs("7,114 − 2,009 = []", fs=34, bw=90, bh=50), a="5,105", slide="7,114 − 2,009 = ___"),
-        dict(q=f'Dora has 45. Teddy has 30. Find how many more Dora has.{big(BOX)}', a="15", slide="Dora has 45. Teddy has 30. How many more does Dora have?"),
-        dict(q=f'The parts are 150 and 130. Find the whole.{big(BOX)}', a="280", slide="The parts are 150 and 130. Find the whole."),
+        dict(q=f'Find the difference between 45 and 30.{big(BOX)}', a="15", slide="Dora has 45. Teddy has 30. How many more does Dora have?"),
+        dict(q=f'Find the whole.{eqs("150 + 130 = []", fs=34, bw=70, bh=50, split=False)}', a="280", slide="The parts are 150 and 130. Find the whole."),
     ],
     intro=dict(
         vocab=[("total", "all the parts added together"), ("difference", "how many more or fewer"), ("bar model", "bars that show the parts and the whole")],

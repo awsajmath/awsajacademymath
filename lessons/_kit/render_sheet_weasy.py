@@ -373,6 +373,9 @@ def _fill(M, pages, level, t):
         if M.exit in pg:                          # the exit ticket keeps its half page; the You Do above it grows
             out[M.exit] = h(M.exit)                # never more: it must not grow to fill a page
         for j in grow: out[j] = h(j) + max(0, free) / len(grow)
+        # a lone problem on a page (often the last Extra Practice page) takes at most half a page
+        if len(grow) == 1 and sum(M.nprob[j] for j in pg) == 1 and M.exit not in pg:
+            j = grow[0]; out[j] = max(h(j), min(out[j], M.cap / 2))
     return out
 
 
@@ -410,7 +413,7 @@ def _picture_sizes(doc):
             if not any({'cell', 'remember'} & set(_classes(a)) for a in anc): continue
             kids = [c for c in el if isinstance(c.tag, str) and (c.tag == 'img' or c.tag.endswith('svg'))]
             if not kids: continue
-            room, w = b.padding_height() - 6, b.padding_width() - 6
+            room, w = b.padding_height() - 6, b.padding_width() - 14
             boxes = {id(x.element): x for x, _ in _walk(b) if getattr(x, 'element', None) is not None}
             for c in kids:
                 k = c.get('data-wp')

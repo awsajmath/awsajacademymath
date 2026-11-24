@@ -24,7 +24,7 @@ def chart(num, write=True, label=None):
     s = f"{num:03d}"
     top = {"H": s[0], "T": s[1], "O": s[2]}
     bot = {"H": "", "T": None, "O": None} if write else {"H": "", "T": s[0], "O": s[1]}
-    return pv_digits([top, bot], arrows=True, labels=label, cw=96, rh=64, fs=40)
+    return pv_digits([top, bot], arrows=True, labels=label, cw=76, rh=60, fs=38)
 
 
 L = dict(
@@ -43,7 +43,7 @@ L = dict(
     ],
     prereq=[
         dict(q=eqs("100 = [] tens", fs=34, bw=64, bh=48, split=False), a="10", slide="100 = ___ tens"),
-        dict(q=big(f"4 × 10 = {BOX}"), a="40", slide="4 × 10 = ___"),
+        dict(q=eqs("4 × 10 = []", fs=34, bw=64, bh=48, split=False), a="40", slide="4 × 10 = ___"),
         dict(q=f'Complete.{big(f"40 = {BOX} tens")}', a="4", slide="40 = ___ tens"),
     ],
     intro=dict(

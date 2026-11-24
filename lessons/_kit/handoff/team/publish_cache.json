@@ -165,12 +165,12 @@
   "checked": "2026-11-24 20:58"
  },
  "G1_Count_in_3s": {
-  "hash": "7d7c6d3a8296755fa43821d61ccc86e9640fbf5ae6aaea8d692b4ae6ff8aab3e",
+  "hash": "3a6604839cc762955485e3241f11911d0be6ceaa4e882215aa233a4ebd62a41a",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p5 You Do 7 center: answer line off center: 0.0 mm left, 18.6 mm right; p5 youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+   "layout: 2 FAIL (p5 You Do 7 center: answer line off center: 0.0 mm left, -92.4 mm right; p5 youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 21:43"
  },
  "PK_Compare_capacity_spring": {
   "hash": "f2ea06c8d627ca28f958645633bd7ef0a9e0bed31d9b4d5f19772971594294be",
@@ -884,12 +884,12 @@
   "checked": "2026-11-24 20:58"
  },
  "K_Number_bonds_within_10": {
-  "hash": "7b1ec7ff9a166de2d8450b22894724d0e832cdf06f3e1a968937bba6dc8a1b60",
+  "hash": "1a4cd47c5c3fed3cef57e754fa7ee72c2790b8fd391bbf5226f01b239b4607f0",
   "pass": false,
   "reasons": [
-   "layout: 10 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 10.8 mm below the page body; p1 Check A overflow: problem ends 10.8 mm below the page body ...)"
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 21:39"
  },
  "PK_Explore_even_and_odd": {
   "hash": "d86bac2030a2212567864dbb7b89614a0bb32650ea3c2d112e005984bb1ff9ca",
@@ -960,29 +960,29 @@
   "checked": "2026-11-24 21:01"
  },
  "K_Write_number_sentences": {
-  "hash": "1c973886a17e6c4c5d47c4ea63d8a9f95ade3c4b229c9245f57c0ed788ab8b0d",
+  "hash": "a926121171ddd3a3091e6fb52a146a0d5936b45295effeabb9b415150387c092",
   "pass": false,
   "reasons": [
-   "layout: 9 FAIL (p3 I Do 2 overflow: problem runs past the side of the page; p5 We Do 2 overflow: problem runs past the side of the page; p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice) ...)"
+   "layout: 2 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 21:42"
  },
  "K_Systematic_number_bonds_within_10": {
-  "hash": "9cc28b74b68c9b0c3fb21f0559f3267541d5262c1c08491c1d9f54bd4652f087",
+  "hash": "e3a079d1875e55299867c46ec12f5b5aa8090463a785ede7b3cc9b0af4be64ad",
   "pass": false,
   "reasons": [
-   "layout: 5 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p6 Exit ticket exit: exit ticket is 164 mm tall, more than half a page (148.5 mm); p6 Exit ticket exit: exit ticket starts 119 mm from the top, not in the bottom half (from 148.5 mm) ...)"
+   "layout: 4 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p6 Exit ticket exit: exit ticket is 164 mm tall, more than half a page (148.5 mm); p6 Exit ticket exit: exit ticket starts 119 mm from the top, not in the bottom half (from 148.5 mm) ...)"
   ],
-  "checked": "2026-11-24 21:07"
+  "checked": "2026-11-24 21:41"
  },
  "G3_Number_line_to_1000": {
-  "hash": "eba2c5ee47ca8b8886340756760bf10e5649610e4f8615f2b46da81163eb17e0",
+  "hash": "2aa4b98ce03080f2b07b71b98397c86e5cc1720975f2859b72f2c37123b56a50",
   "pass": false,
   "reasons": [
    "fraction: 3 slash fraction(s) (slides: \"3/9\" in \"3/9 + 4/9 = ___\"; slides: \"4/9\" in \"3/9 + 4/9 = ___\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:07"
+  "checked": "2026-11-24 21:44"
  },
  "G4_Equivalent_to_a_non_unit_fraction": {
   "hash": "bfb4896df4ad807e674bc7758ee3054d085cad8a7fcf49e4be7c45c46bc0cce4",
@@ -994,12 +994,12 @@
   "checked": "2026-11-24 21:07"
  },
  "K_Find_a_part": {
-  "hash": "4c8db445c45dc898d0659a68e250cce59fa3945cd943a0aae6a8abd853182b9d",
+  "hash": "f7f061f3c5d994802a9b9e6a4e204c46928e4b03a3f0efa82f92f228c554f296",
   "pass": false,
   "reasons": [
-   "layout: 10 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 30.2 mm below the page body; p1 Check A overflow: problem ends 27.4 mm below the page body ...)"
+   "layout: 4 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p5 Exit ticket exit: exit ticket is 151 mm tall, more than half a page (148.5 mm); p5 Exit ticket exit: exit ticket starts 133 mm from the top, not in the bottom half (from 148.5 mm) ...)"
   ],
-  "checked": "2026-11-24 21:08"
+  "checked": "2026-11-24 21:40"
  },
  "PK_Add_more": {
   "hash": "9da4ab15e2a42a6b4ffb4e37ac5bbfe40b05c861fd010b5b1232f4f6c7aae37d",
@@ -1014,12 +1014,12 @@
   "checked": "2026-11-24 21:10"
  },
  "K_Fact_families_addition_facts": {
-  "hash": "8930ab097447e13646aa396a8458d342f581fe111661858e4a5a71de7031a9a4",
+  "hash": "7844cfe3cea5bfb5a0268f9459b63862ecb20df3bd045cd3764e8193ea4fe9a2",
   "pass": false,
   "reasons": [
-   "layout: 13 FAIL (p5 We Do 2 overflow: problem runs past the side of the page; p0  pages: 8 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p8 Exit ticket exit: exit ticket is 199 mm tall, more than half a page (148.5 mm) ...)"
+   "layout: 9 FAIL (p5 We Do 2 overflow: problem runs past the side of the page; p0  pages: 8 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p8 Exit ticket exit: exit ticket is 199 mm tall, more than half a page (148.5 mm) ...)"
   ],
-  "checked": "2026-11-24 21:10"
+  "checked": "2026-11-24 21:40"
  },
  "PK_Composition_of_6_7_and_8": {
   "hash": "ec6843ae1049cda3d5844644cefb749b208be37e87d3e74c77f652d46452ce6b",
@@ -1046,12 +1046,12 @@
   "checked": "2026-11-24 21:12"
  },
  "PK_Make_arrangements_of_10": {
-  "hash": "348f7d53e79cf384332a318bfb7341bc68b40e43b4f226f3917466525e9e834d",
+  "hash": "cda839dd3493ac9ed317e2c3f39a3945920b4a5dbe1b8629446227133f80802b",
   "pass": false,
   "reasons": [
    "layout: 5 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 7.2 mm below the page body; p1 Check A overflow: problem ends 7.2 mm below the page body ...)"
   ],
-  "checked": "2026-11-24 21:12"
+  "checked": "2026-11-24 21:45"
  },
  "PK_Recognise_and_name_3_D_shapes": {
   "hash": "67208de43435685eca8eb70e63776738d9c98484ae192c5fe9ab26628971f6b3",
@@ -1710,5 +1710,60 @@
    "layout: 2 FAIL (p1 Check A calc: problem type 5.2 mm, want at least 5.6 mm (large); p1 Check B calc: problem type 5.2 mm, want at least 5.6 mm (large))"
   ],
   "checked": "2026-11-24 21:37"
+ },
+ "G1_Add_two_2digit_across_10": {
+  "hash": "29d374d277eb7a785ff13c025c9a1215b7b6bc828ad5d7bf6f904c2c2deed8b0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:42"
+ },
+ "G1_Subtract_two_2digit_across_10": {
+  "hash": "acab83403f60815d8daf11ea1e82cb4b4e2043bd15f85a5de0b77c6f66a8b26b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:44"
+ },
+ "G1_Subtract_two_2digit_not_across_10": {
+  "hash": "8b402c9be8d17787d7d56d384d33b3d1a0d6fff4bbe0c8d196eea3a03114893b",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Extra youdo-5 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:44"
+ },
+ "G3_Partition_numbers_to_1000": {
+  "hash": "d157a302888807bf8c7f1476c49ae98b0a4c6e1ce8fffb8086579016c8c2ba70",
+  "pass": false,
+  "reasons": [
+   "error: FileNotFoundError: [Errno 2] No such file or directory: '/home/user/awsajacademymath/lessons/g3-partition-numbers-to-1000/index.html' (re-run once the folder is rebuilt)"
+  ],
+  "checked": "2026-11-24 21:44"
+ },
+ "G3_Represent_numbers_to_1000": {
+  "hash": "7dc72d87462845d368bdf095d0203cd0b20d00f88893f56f790917e5ff97193d",
+  "pass": false,
+  "reasons": [
+   "fraction: 2 slash fraction(s) (slides: \"2/5\" in \"2/5 + 2/5 = ___\"; slides: \"4/5\" in \"4/5\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:44"
+ },
+ "G3_Subtract_from_mixed_numbers": {
+  "hash": "a4ac866736fc6d86a8217e571c6663715de216e04743af7f753e713916e55344",
+  "pass": false,
+  "reasons": [
+   "fraction: 66 slash fraction(s) (slides: \"3/4\" in \"oblem we take 2 wholes from 3 3/4. SAY: “Whole or fraction? Who\"; slides: \"3/4\" in \"e bars. 3. The fraction stays 3/4. 4. Write 1 3/4. WATCH FOR: W\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:44"
+ },
+ "G3_Subtract_from_whole_amounts": {
+  "hash": "3a3227be424eb52191cde69ac588d17a6388b43207c09af8b7f3ab30767f31de",
+  "pass": false,
+  "reasons": [
+   "fraction: 76 slash fraction(s) (slides: \"3/10\" in \": In this problem we find 1 − 3/10. SAY: “1 whole is 10 tenths.”\"; slides: \"10/10\" in \"10 tenths.” DO: 1. 1 whole = 10/10. 2. Cross out 3 tenths. 3. Co\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:44"
  }
 }

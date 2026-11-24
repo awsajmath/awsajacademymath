@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Swap the parts. Complete the facts.", svg=pw(9, [5, 4]),
              work=add_sent(5, 4) + add_sent(4, 5), a="5 + 4 = 9 and 4 + 5 = 9",
              notes="ASK: 'Which are the parts? Which is the whole?' Partners say: '5 plus 4 is equal to 9. 4 plus 5 is equal to 9.' Like Tiny: 'You can just swap the numbers.' Only the parts swap."),
-        dict(prompt="Tiny writes 4 = 9 + 5. Is Tiny right? Circle yes or no.", svg=pw(9, [5, 4]),
+        dict(wide=True, prompt="Tiny writes 4 = 9 + 5. Is Tiny right? Circle yes or no.", svg=pw(9, [5, 4]),
              work=yes_no() + whole_sent(9), a="No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)",
              notes="ASK: 'Point to the whole. Can the whole move into a part?' No. 'Only the parts swap. 9 is the whole.' Write 9 = 5 + 4."),
         dict(prompt="Write 2 facts. Put the whole first.", svg=bar(10, 6, 4),
@@ -87,9 +87,9 @@ L = dict(
              work=whole_sent(8) + whole_sent(8), a="8 = 7 + 1 and 8 = 1 + 7"),
     ],
     exit=[
-        dict(wide=True, prompt="Parts 6 and 1. Whole 7. Write all the facts.", svg=pw(7, [6, 1]),
+        dict(wide=True, prompt="Parts 6 and 1. Whole 7. Write all the facts.",
              work=fam4(), a="6 + 1 = 7, 1 + 6 = 7, 7 = 6 + 1, 7 = 1 + 6"),
-        dict(wide=True, prompt="Is 3 = 5 + 2 right? Circle yes or no.", svg=pw(5, [3, 2]),
+        dict(wide=True, prompt="The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.",
              work=yes_no() + whole_sent(5), a="No. 5 is the whole. 5 = 3 + 2"),
     ],
 )

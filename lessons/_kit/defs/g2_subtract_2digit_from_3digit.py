@@ -4,7 +4,10 @@ Sources: WRM Y3 Autumn Block 2 Step 18 teaching slides, worksheet, TA pre-teach 
 dashed, crossed-out ghosts and the 10 new pieces sit in a dashed ring. The column method lines the 2-digit number up
 under the tens and ones (defs/_w07_g2.py). Tiny's mistake shows the 2-digit number in the wrong columns."""
 import svg
-from lessons import BOX, SBOX, choices, lines, _gd
+from lessons import BOX, SBOX, choices, lines
+from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, COLT, PVT
+from defs._yb24 import choices as mc
+from lessons import coins_svg
 from defs._w07_g2 import pvc, colm, side, cmp, frame, eqn, pick
 
 L = dict(
@@ -32,7 +35,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
         dict(q=f'Count back in tens. 150, 140, 130, {SBOX}', a="120", slide="Count back in tens: 150, 140, 130, ___"),
-        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___"),
+        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___", calc=True),
     ],
     intro=dict(
         vocab=[("line up", "ones under ones, tens under tens"), ("exchange", "swap 1 ten for 10 ones"), ("no tens", "a 0 in the tens column")],
@@ -63,20 +66,20 @@ L = dict(
         dict(prompt="Use place value counters. Work out 400 − 26.", svg=side(pvc([(4, 0, 0)], write=True), colm("400", "26", "−")),
              work=eqn("400 − 26 = {B}"), a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones · 10 − 6 = 4 · 9 − 2 = 7 · 3 · 374",
              notes="Choral: 'Ones: 0 − 6? No ones. Tens? No tens. Exchange a hundred first.' '3 hundreds, 10 tens. Exchange a ten: 9 tens, 10 ones.' 10 − 6 = 4, 9 − 2 = 7, 3: 374."),
-        dict(prompt="Work out 531 − 42. How many exchanges?", svg=colm("531", "42", "−"),
-             work=eqn("531 − 42 = {B}"), a="1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)",
-             notes="ASK: 'Ones: enough?' (no: exchange, 11 − 2 = 9). 'Tens: now 2 tens − 4 tens. Enough?' (no: exchange a hundred, 12 − 4 = 8). '4 hundreds.' 489."),
+        dict(prompt="True or false? Circle one. Check in the columns.", svg=colm("531", "42", "−"),
+             work=eqn("531 − 42 = 489") + frame(pick("True", "False")), a="True. 1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)",
+             notes="ASK: 'Ones: enough?' (no: exchange, 11 − 2 = 9). 'Tens: now 2 tens − 4 tens. Enough?' (no: exchange a hundred, 12 − 4 = 8). '4 hundreds.' 489, so the sentence is true."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("426", "82", "−"), work="", a="6 − 2 = 4 · 12 − 8 = 4 · 3 · 344"),
         dict(stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=side(pvc([(2, 6, 5)], write=True), colm("265", "38", "−")),
              work=eqn("265 − 38 = {B}"), a="5 tens 15 ones · 227"),
-        dict(stars=1, prompt="Work out.", work=eqn("538 − 75 = {B}"), a="463"),
+        dict(stars=1, prompt="Work out. Use the column method.", work=eqn("538 − 75 = {B}"), a="463", calc=True),
         dict(stars=2, prompt="A rope is 212 cm long. 42 cm is cut off. How long is the rope now?",
              work=eqn("212 − 42 = {B} cm"), a="170 cm"),
         dict(stars=2, prompt="A school has 300 chairs. 47 chairs are in the hall. How many chairs are not in the hall?",
              work=eqn("300 − 47 = {B} chairs"), a="253 chairs"),
-        dict(stars=2, prompt="Work out. How many exchanges?", work=eqn("462 − 78 = {B}"), a="384 (2 exchanges)"),
+        dict(stars=2, prompt="Circle the answer to 605 − 48.", work=mc(["643", "557", "567", "553"]), a="557 (5 − 8: exchange a ten, 15 − 8 = 7 · 0 − 4: exchange a hundred, 9 − 4 = 5 · 5)"),
         dict(stars=3, prompt="Fatima works out 357 − 29 = 332. What mistake did Fatima make?",
              work=lines(1) + eqn("357 − 29 = {B}"), a="Fatima did 9 − 7 in the ones, not an exchange. 357 − 29 = 328"),
         dict(stars=3, prompt="What are the missing digits?", svg=colm("4?5", "7?", "−", ans="376"), work="", a="455 − 79 = 376 (5 and 9)"),
@@ -237,3 +240,69 @@ for p, g in zip(L["exit"], [
         watch="343 (5 − 2 and 4 − 0). Note who does not exchange through the 0.",
         reveals="Exchanges a hundred, then a ten."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb24 (24 Nov): spaced 4-box warm-up (Qatari money), student line, intro / steps / tools,
+# test formats (column, true or false, 4-option choice), the why behind each exchange ----------
+C = lambda a, b: COLT(a, b, "-")
+P3 = lambda v: PVT(v, ("H", "T", "O"))
+WARM4 = [
+    wcalc("14 − 6 =", "8", "Subtraction facts", "fluency"),
+    Wm(wq("Count the money.", coins_svg([50, 25, 10], grade="Grade 2"), "{B} dirhams"), "85 dirhams",
+       "Count the money: 50 dh, 25 dh, 10 dh. ___ dirhams", "Money", "last term"),
+    Wm(wq("Write the number.<br>4 hundreds, 0 tens, 7 ones.", None, "{B}"), "407", "4 hundreds, 0 tens, 7 ones = ___", "Place value", "last month"),
+    wcalc("245 + 32 =", "277", "Addition", "last week"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we take 4 tens from 12 tens.", steps=["Show 12 ten rods.", "Take away 4 rods.", "Count the rods left: 8 tens."], tools=[{"k": "bundles", "tens": 12, "ones": 0}],
+             point="Tens are counted like ones: 12 tens take away 4 tens is 8 tens, because 12 − 4 = 8."),
+        dict(intro="In this problem we count back in tens past 100.", steps=["Say 150, 140, 130.", "Take 1 more ten away.", "Write 120."],
+             tools=[{"k": "numberline", "from": 100, "to": 160, "step": 10, "labels": "all", "jumps": [[150, 140, "−10"], [140, 130, "−10"], [130, 120, "−10"]]}]),
+        dict(intro="In this problem we subtract with one exchange.", steps=["Ones: 2 − 5? Not enough.", "Exchange 1 ten for 10 ones: 12 − 5 = 7.", "Tens: 6 − 4 = 2. Hundreds: 3 − 1 = 2.", "Write 227."],
+             tools=[C(372, 145), P3(372)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we work out 351 − 26.", steps=["Write 26 under the tens and ones.", "Ones: 1 − 6? Exchange 1 ten for 10 ones.", "11 − 6 = 5. Tens: 4 − 2 = 2.", "Hundreds: 3. Write 325."],
+             tools=[C(351, 26), P3(351)], point="An exchange does not change the number: 351 is still 3 hundreds, 4 tens and 11 ones, so we can now take 6 ones."),
+        dict(intro="In this problem 201 has no tens.", steps=["Ones: 1 − 7? No tens to exchange.", "Exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 1 hundred, 9 tens, 11 ones.", "11 − 7 = 4. 9 − 3 = 6. 1. Write 164."],
+             tools=[C(201, 37), P3(201)], point="We must go through the tens: 1 hundred is 10 tens, then 1 ten is 10 ones. That is why the 0 becomes a 9."),
+        dict(intro="In this problem we check Tiny's answer.", steps=["Look where Tiny wrote 31.", "The 3 is in the hundreds: wrong.", "Write 31 under the tens and ones.", "Work out 526 − 31 = 495."],
+             tools=[C(526, 31)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we use base 10 for 253 − 27.", steps=["Make 253.", "Ones: 3 − 7? Swap a rod for 10 cubes.", "13 − 7 = 6. Tens: 4 − 2 = 2.", "Hundreds: 2. Write 226."],
+             tools=[C(253, 27), {"k": "bundles", "tens": 25, "ones": 3}]),
+        dict(intro="In this problem Layla and Saad have stickers.", steps=["How many more: find the difference.", "Write 180 − 72.", "0 − 2? Exchange: 10 − 2 = 8.", "7 − 7 = 0. 1 hundred. Write 108."],
+             tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Layla", "value": 180}, {"label": "Saad", "value": 72}], "diff": "?"}, C(180, 72)]),
+        dict(intro="In this problem 400 has no tens and no ones.", steps=["Ones: 0 − 6? No tens either.", "Exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones.", "10 − 6 = 4. 9 − 2 = 7. 3. Write 374."],
+             tools=[C(400, 26), P3(400)]),
+        dict(intro="In this problem we check if 531 − 42 = 489 is true.", steps=["Ones: 1 − 2? Exchange: 11 − 2 = 9.", "Tens: 2 − 4? Exchange: 12 − 4 = 8.", "Hundreds: 4. The answer is 489.", "Circle True."],
+             tools=[C(531, 42)], point="True or false: work it out, then compare with the sentence. Two exchanges: the ones, then the tens.",
+             student="“531 − 42 is 489, so it is true.”", ell="Pre-teach “true” (it is right) and “false” (it is wrong) with a thumbs up and down.",
+             watch="Circling False because 1 − 2 looks impossible. Response: “Can we exchange? Then work it out.”"),
+    ],
+    "youdo": [
+        dict(intro="In this problem we subtract 82 from 426.", tools=[C(426, 82)]),
+        dict(intro="In this problem we use the chart for 265 − 38.", tools=[C(265, 38), P3(265)]),
+        dict(intro="In this problem we work out 538 − 75 on grid paper.", tools=[C(538, 75)]),
+        dict(intro="In this problem a rope is cut.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 212, "parts": [42, "?"]}, C(212, 42)]),
+        dict(intro="In this problem we find the chairs not in the hall.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": 300, "parts": [47, "?"]}, C(300, 47)]),
+        dict(intro="In this problem we choose the answer to 605 − 48.", tools=[C(605, 48)],
+             point="Work it out first, then circle. 605 has no tens, so exchange a hundred, then a ten.",
+             steps="1. Write 48 under the tens and ones. 2. Ones: 5 − 8? No tens: exchange 1 hundred for 10 tens. 3. Exchange 1 ten: 9 tens, 15 ones. 4. 15 − 8 = 7. 9 − 4 = 5. 5. 5 hundreds: 557. 6. Circle 557.",
+             tell="“Work it out first. Then find your answer in the list.”",
+             ell="Frame: “605 − 48 = ___, so I circle ___.”", tier2="Place value counters for 605 on a chart.",
+             watch="Circling 643 (8 − 5 and 4 − 0). Response: “Bottom from top. 5 − 8: exchange.”"),
+        dict(intro="In this problem we find Fatima's mistake.", tools=[C(357, 29)]),
+        dict(intro="In this problem we find missing digits.", tools=[C(455, 79)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we work out 463 − 38.", steps=["Line up 38 under the tens and ones.", "Ones: 3 − 8? Exchange: 13 − 8 = 5.", "Tens: 5 − 3 = 2. Hundreds: 4.", "Write 425."]),
+        dict(intro="In this problem 302 has no tens.", steps=["Ones: 2 − 5? No tens.", "Exchange 1 hundred, then 1 ten.", "12 − 5 = 7. 9 − 4 = 5. 2.", "Write 257."]),
+    ],
+}, WARM4, "In this lesson we will subtract a 2-digit number from a 3-digit number. We line up the digits and exchange when there are not enough.",
+   "Count back from 14 on a number line; play dirham coins; base 10 for 407; column grid for 245 + 32.",
+   learn=dict(intro="In this part we learn 3 words: line up, exchange, no tens.",
+              point="An exchange keeps the value the same: 1 ten is 10 ones. A 0 means there is nothing to exchange there, so we go to the next place first."))
+finish(L)

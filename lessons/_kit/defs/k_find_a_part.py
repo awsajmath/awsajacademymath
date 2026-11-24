@@ -99,8 +99,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="The whole is 5. One part is 2. Find the other part.", svg=pw(5, [2, None]),
              work=frame(f"If the whole is 5 and 2 is a part, then the other part is {BOX}."), a="3. 2 + 3 = 5"),
-        dict(wide=True, prompt="Complete 3 + ___ = 7. Explain how you know.", svg=pw(7, [3, None]),
-             work=miss(3, None, 7) + frame(f"I know because 3 and {SBOX} make 7."), a="4. 3 + 4 = 7, the bond to 7 for 3 is 4"),
+        dict(wide=True, prompt="Complete the sentence.", svg=pw(7, [3, None]),
+             work=miss(3, None, 7), a="4. 3 + 4 = 7, the bond to 7 for 3 is 4"),
     ],
 )
 
@@ -231,7 +231,7 @@ for p, g in zip(L["exit"], [
         point="Find a part with the stem.", ell="Read the stem aloud.", tier2="Counters allowed on the model.",
         watch="Writing 7 (adding 5 and 2). Say: “5 is the whole. Find the other part.”",
         reveals="Finds the other part (3). Students who write 7 need counters on a part-whole mat tomorrow."),
-    _gd(intro="In this problem we complete 3 + ___ = 7.", steps=['The whole is 7.', 'One part is 3.', '3 and ___ make 7: 4.', 'Write 4. Say why.'], tools=[{"k": "partwhole", "whole": 7, "parts": [3, "?"], "answer": 4}],
+    _gd(intro="In this problem we complete 3 + ___ = 7.", steps=['The whole is 7.', 'One part is 3.', '3 and ___ make 7: 4.', 'Write 4.'], tools=[{"k": "partwhole", "whole": 7, "parts": [3, "?"], "answer": 4}],
         point="Use a bond, not adding: 3 + ___ = 7.", ell="Stem: “I know because 3 and 4 make 7.”", tier2="A ten frame is allowed.",
         watch="Writing 10 (adding 3 and 7). Say: “7 is the whole. What goes with 3?”", reveals="Uses the bond (4) and can explain it."),
 ]): p["guide"] = g
