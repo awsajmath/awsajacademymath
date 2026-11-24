@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read a number. 2. Only tens, no ones? 3. Circle it.", tell="“Look at the last digit.”", watch="Circling 73 or 55. Response: “Are there extra ones?”"),
     _gd(point="★★★ Tens and ones: 81, not 9.", ell="Frame: “Tiny is wrong. There are 81.”", tier2="Count bundles in tens, then loose in ones.",
         steps="1. Count bundles: 10 ... 80. 2. Count on the loose straw: 81. 3. Circle No.", tell="“Bundles are tens. Loose straws are ones.”",
-        watch="Agreeing 9. Response: “Is a bundle 1 straw?”", reveals="Unitises tens with extra ones. Skip if overloaded."),
+        watch="Agreeing 9. Response: “Is a bundle 1 straw?”", reveals="Unitizes tens with extra ones. Skip if overloaded."),
     _gd(point="★★★ 9 tens = 90.", ell="Teach “score”.", tier2="Give 9 rods to count.", steps="1. Each dart is 10. 2. Count 9 darts in tens. 3. 90.",
         tell="“Count in tens for each dart.”", watch="Writing 9 or 19. Response: “Each dart is 10.”", reveals="Counts groups of 10. Skip if overloaded."),
 ]): p["guide"] = g

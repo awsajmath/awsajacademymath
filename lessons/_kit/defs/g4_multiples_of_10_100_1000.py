@@ -116,7 +116,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="× 10 moves digits one place left.", say="“Each digit is 10 times bigger.”",
         ell="Frame: “24 times 10 is ___.”", tier2="Use a place value chart.",
         watch="Writing 2,400. Response: “× 10 is one place, not two.”",
-        stuck="Gate: if × and ÷ 10 are not secure, practise on a place value chart first."),
+        stuck="Gate: if × and ÷ 10 are not secure, practice on a place value chart first."),
     _gd(point="÷ 10 moves digits one place right.", say="“Each digit is 10 times smaller.”",
         ell="Frame: “3,600 divided by 10 is ___.”", tier2="Use a place value chart.",
         watch="Writing 36. Response: “÷ 10 is one place.”"),

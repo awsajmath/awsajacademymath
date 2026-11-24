@@ -47,7 +47,7 @@ L = dict(
              notes="SAY: 'The start is 0. The end is 1,000. The difference is 1,000.' Point to each GAP and count: 1, 2 … 10. SAY: 'There are 10 intervals. 1,000 ÷ 10 = 100. Each interval is worth 100.' Count on and write 100, 200 … 900."),
         dict(prompt="What numbers are the arrows pointing to?", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(300, None), (700, None)], jumps=300, W=420),
              work=f'<p class="frame">Each interval is {BOX}</p>', a="300 and 700 (each interval is 100)",
-             notes="ASK: 'What is each interval worth?' (100). Jump with your finger from 0: 100, 200, 300. Write 300. For 700: start at 500 (it is labelled) and count on 600, 700. SAY: 'Find the step first. Then count on.'"),
+             notes="ASK: 'What is each interval worth?' (100). Jump with your finger from 0: 100, 200, 300. Write 300. For 700: start at 500 (it is labeled) and count on 600, 700. SAY: 'Find the step first. Then count on.'"),
         dict(wide=True, prompt="Find the midpoints. What numbers are the arrows pointing to?", svg=nline(0, 1000, 10, labels=[0, 500, 1000], arrows=[(350, None), (550, None)], W=600),
              work=f'<p class="frame">1st arrow: between {BOX} and {BOX}, so {BOX}</p><p class="frame">2nd arrow: between {BOX} and {BOX}, so {BOX}</p>',
              a="350 (between 300 and 400) and 550 (between 500 and 600)",
@@ -112,7 +112,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A points to each gap and counts; partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>“Lines always go up in 10s, 20s or 100s”:</b> “Count the gaps and divide. Here it is 50s.”</li><li><b>Assuming each step is 100:</b> always do end − start, then ÷ intervals first.</li></ul>
 <h4>If stuck</h4><p>Start on a 0 to 100 line with 10 gaps (each is 10), then scale up to 1,000.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labelled 0 to 1,000 line on the board.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labeled 0 to 1,000 line on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the whole, count intervals, divide, count on. Leave the ★★★ estimating and the measuring scale until reading a marked line is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 1,000 line, 10 intervals: 100 each, the arrow is at 200. Shows: interval value and count on.</li><li>Midpoint of 800 and 900: 850. Shows: midpoint by halving an interval.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 600 line with 4 intervals. “Do you agree with Tiny that number lines always go up in 10s, 20s or 100s? How do you know?” (No: count the gaps, 600 ÷ 4 = 150 each.)</p>""",
@@ -122,7 +122,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and real coins.")
 L["learn_guide"] = _gd(point="Each interval is worth the whole divided by the number of intervals.", ell="Pre-teach 3 words only: interval, difference, midpoint. Point to the gap, the ends and the middle as you say each word.",
                        student="“The difference is ___. There are ___ intervals. ___ ÷ ___ = ___ each.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labelled line up all lesson.")
+                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labeled line up all lesson.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count back in 100s.", say="“900, 800, 700… what comes next?”",
         ell="Choral count back with a hand stepping down. Frame: “After 700 comes ___.”",
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read the clue: each interval is 250. 2. Start at 0. 3. Jump one interval: 0 + 250. 4. B = 250.",
         tell="“The step is given to you. Do not use 100.”",
         ell="Frame: “Each interval is 250, so B is ___.”",
-        tier2="“500 is labelled. Halfway to 500 is…?”",
+        tier2="“500 is labeled. Halfway to 500 is…?”",
         watch="Answering 100 (assuming steps of 100). Response: “Read the clue again. What is each interval?”"),
     _gd(point="★★ Tiny's mistake: each interval is 20, not 10.", student="“Tiny is wrong. 200 ÷ 10 = 20.”",
         steps="1. Difference: 200. 2. Count the gaps: 10. 3. 200 ÷ 10 = 20. 4. Compare with Tiny: 10 is wrong.",

@@ -163,7 +163,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Missing whole or fraction in a sentence.",
         steps="1. Read the mixed number. 2. Is the whole or the fraction missing? 3. Write it.",
         tell="“7 1/5 is 7 and 1/5.”", ell="Frame: “___ = ___ + ___.”",
-        tier2="Underline the whole number part in one colour.", watch="Writing 2 for the second. Response: “The fraction is 2/9.”"),
+        tier2="Underline the whole number part in one color.", watch="Writing 2 for the second. Response: “The fraction is 2/9.”"),
     _gd(point="★★ Take some wholes.",
         steps="1. 5 wholes. 2. Take 3: 2 wholes left. 3. Keep the 7/9: 2 7/9.",
         tell="“The fraction goes with the wholes that are left.”", ell="Frame: “5 7/9 = 3 + ___.”",

@@ -1,6 +1,6 @@
 """Kindergarten · Addition - add together.
 Sources: WRM Y1 Autumn Block 2 Step 8 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
-and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-colour ten frames, picture ten frames,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-color ten frames, picture ten frames,
 cube towers and part-whole models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
@@ -46,7 +46,7 @@ L = dict(
         stem="One part is ___. The other part is ___. The whole is ___.",
     ),
     ido=[
-        dict(prompt="Make a tower with 2 colours.", svg=tower(5, 2, s=40),
+        dict(prompt="Make a tower with 2 colors.", svg=tower(5, 2, s=40),
              work=add_sent(), a="One part is 5. The other part is 2. The whole is 7. 5 + 2 = 7",
              notes="DO: Build a tower: 5 red cubes, 2 green cubes. Touch and count the red: 5. Touch and count the green: 2. Count the whole tower: 7. SAY: 'One part is 5. The other part is 2. The whole is 7. 5 plus 2 is equal to 7.' Write 5 + 2 = 7. Say 'is equal to', not 'makes'."),
         dict(prompt="How many animals altogether?", svg=two("dog", 5, "cat", 1),
@@ -63,7 +63,7 @@ L = dict(
              notes="ASK: 'How many spaces are empty?' One space. 'A full frame is 10, so one space means 9.' Write 3 + 6 = 9. Count once to check, then trust it."),
         dict(prompt="6 yellow sweets. 1 green sweet. Draw counters.", svg=tf2(0, write=True),
              work=add_sent(), a="7 sweets. 6 + 1 = 7",
-             notes="DO: Draw 6 yellow counters first, then 1 green. Use real two-colour counters on the frame first if needed. ASK: 'How many sweets altogether?' 6 + 1 = 7."),
+             notes="DO: Draw 6 yellow counters first, then 1 green. Use real two-color counters on the frame first if needed. ASK: 'How many sweets altogether?' 6 + 1 = 7."),
         dict(prompt="Tiny says there are 10 altogether. Is Tiny right?", svg=pw(5, [2, 3]),
              work=yes_no() + f'<p class="frame">2 + 3 = {BOX}</p>', a="No. The parts are 2 and 3. The whole is 5. 2 + 3 = 5",
              notes="ASK: 'Which are the parts? Which is the whole?' Tiny counted 2, 3 AND 5. SAY: 'The whole is made from the parts. Do not count it twice.' 2 + 3 = 5."),
@@ -84,7 +84,7 @@ L = dict(
              work=add_sent(), a="5 pets. 1 + 4 = 5"),
         dict(stars=3, prompt="Tiny says 2 + 7 = 8. Is Tiny right?", svg=tf2(2, 7, write=True),
              work=yes_no() + add_sent(2, 7), a="No. 2 + 7 = 9"),
-        dict(stars=3, prompt="Colour 2 parts. Make a whole of 6.", svg=tf2(0, write=True),
+        dict(stars=3, prompt="Color 2 parts. Make a whole of 6.", svg=tf2(0, write=True),
              work=add_sent(None, None, 6), a="Any 2 parts, e.g. 2 + 4 = 6, 1 + 5 = 6, 3 + 3 = 6"),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1a__l89rRhem0KKasU1qE_GI4gNEJX
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Addition brings 2 parts together to make the whole: “One part is ___. The other part is ___. The whole is ___. ___ plus ___ is equal to ___.”</p>
 <div class="dnm"><b>Do not miss:</b> read “=” as “is equal to”, never “makes”. Count the parts, not the whole as well. Full row = 5, one space = 9.</div>
-<h4>Key model</h4><p>Ten frame with two-colour counters (one colour per part), then the part-whole model.</p>
+<h4>Key model</h4><p>Ten frame with two-color counters (one color per part), then the part-whole model.</p>
 <h4>Avoid</h4><p>Saying “makes”. “Adding more” to one group is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a ten frame: a full row is 5.</li><li>One space empty is 9: count once, then trust it.</li><li>Number bonds within 10: whole 7, part 5, the other part is 2.</li></ul>
@@ -109,17 +109,17 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = one group</li><li><b>whole</b> = all of it together</li><li><b>altogether</b> = how many in all</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“How many are there altogether?”</li><li>“What is the addition sentence?”</li><li>“Read it: 5 plus 2 is equal to 7.”</li></ul>
 <h4>Routine</h4><p>See it, touch each part, say the stem, write the sentence. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Name the 2 parts: count each colour.</li><li>Bring them together: find the whole.</li><li>Say “One part is ___, the other part is ___, the whole is ___.”</li><li>Write ___ + ___ = ___ and read “is equal to”.</li><li>Show it on the ten frame: spot a full row or one space.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Name the 2 parts: count each color.</li><li>Bring them together: find the whole.</li><li>Say “One part is ___, the other part is ___, the whole is ___.”</li><li>Write ___ + ___ = ___ and read “is equal to”.</li><li>Show it on the ten frame: spot a full row or one space.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reads = as “makes”:</b> “= means is equal to. Both sides are the same.”</li><li><b>Counts all every time:</b> “A full row is 5. No need to count.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to one part, then the other. Partner B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Counts the parts and the whole (2 + 3 + 5 = 10):</b> “The whole is made from the parts. Do not count it twice.”</li><li><b>Swaps a part and the whole:</b> “Which is biggest? The whole is the total of the parts.”</li></ul>
 <h4>If stuck</h4><p>Use 2 + 3 on the ten frame first, then come back to the bigger numbers.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and two-colour counters on the tables. Read each question aloud.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and two-color counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name the parts, find the whole, say the stem, write ___ + ___ = ___. Leave the ★★★ questions until the stem is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 red, 3 yellow: one part is 5, the other part is 3, the whole is 8. 5 + 3 = 8. Shows: combines 2 parts and writes the sentence.</li><li>“4 is a part, 9 is a part, the whole is 5”: False. 4 and 5 are the parts, 9 is the whole. Shows: knows the whole is the biggest.</li></ul>
-<h4>Show call</h4><p>Show a two-colour ten frame: “What are the parts? What is the whole? Say the addition sentence.”</p>""",
+<h4>Show call</h4><p>Show a two-color ten frame: “What are the parts? What is the whole? Say the addition sentence.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“One part is ___. The other part is ___. The whole is ___.” “___ plus ___ is equal to ___.”</p><h4>Support</h4><p>Ten frames, two-colour counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
+<h4>Sentence stem</h4><p>“One part is ___. The other part is ___. The whole is ___.” “___ plus ___ is equal to ___.”</p><h4>Support</h4><p>Ten frames, two-color counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
@@ -133,9 +133,9 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Addition brings 2 parts together to make the whole.", ell="Pre-teach 3 words only: part, whole, altogether. Hold up 2 groups: “part, part.” Push them together: “whole.”",
                        student="“One part is ___. The other part is ___. The whole is ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: build 2 groups with two-colour counters on a real ten frame before any writing.")
+                       tier2="Model before procedure: build 2 groups with two-color counters on a real ten frame before any writing.")
 for p, g in zip(L["ido"], [
-    _gd(point="A tower in 2 colours shows 2 parts and a whole.", say="“5 red. 2 green. The whole tower is 7.”", student="“One part is 5. The other part is 2. The whole is 7.”",
+    _gd(point="A tower in 2 colors shows 2 parts and a whole.", say="“5 red. 2 green. The whole tower is 7.”", student="“One part is 5. The other part is 2. The whole is 7.”",
         ell="Point to each part before you say the number; students echo.", watch="Reading 5 + 2 = 7 as “5 and 2 makes 7”: “Say: is equal to.”",
         tier2="Give each student 5 red and 2 green cubes to build the same tower and touch-count."),
     _gd(point="Combine 2 groups of animals: the whole is all of them.", say="“How many dogs? How many cats? How many altogether?”", student="“There are 6 animals altogether. 5 + 1 = 6.”",
@@ -143,21 +143,21 @@ for p, g in zip(L["ido"], [
         watch="Answering 5 or 3 (one group only). Response: “That is the dogs. Altogether means dogs and cats.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Name the 2 parts by colour, then the whole.", say="“How many pink? How many green? How many altogether?”", ell="Partners say the stem together, then one alone.", watch="Saying only one part (4). Response: “That is the green part. Count the pink part too.”",
-        tier2="Put a pink counter and a green counter on matching sweets, then count each colour."),
+    _gd(point="Name the 2 parts by color, then the whole.", say="“How many pink? How many green? How many altogether?”", ell="Partners say the stem together, then one alone.", watch="Saying only one part (4). Response: “That is the green part. Count the pink part too.”",
+        tier2="Put a pink counter and a green counter on matching sweets, then count each color."),
     _gd(point="One space empty means 9: use the ten frame, not counting all.", say="“How many spaces are empty? So how many cars?”", student="“There is one space, so there are 9 cars.”",
         tier2="Cover the frame and uncover it: “Full or one space?”", ell="Name “red cars” and “yellow cars”; point and students echo. Frame: “There are ___ cars altogether.”",
         watch="Answering 10 (seeing a nearly full frame as full). Response: “Find the empty space. Full is 10, so this is?”"),
     _gd(point="Draw counters to show a story, then add.", say="“Draw 6 yellow first. Now draw 1 green. How many altogether?”", tier2="Place real counters first, then draw them.",
-        watch="Mixing the colours. Response: “Draw all the yellow first. Then draw the green.”", stuck="Read one sentence at a time and draw after each one.",
-        ell="Hold up a yellow and a green crayon as you read each colour. Students repeat the colour words."),
+        watch="Mixing the colors. Response: “Draw all the yellow first. Then draw the green.”", stuck="Read one sentence at a time and draw after each one.",
+        ell="Hold up a yellow and a green crayon as you read each color. Students repeat the color words."),
     _gd(point="Do not count the whole as a part.", say="“Which are the parts? Which is the whole?”", student="“Tiny is wrong. The parts are 2 and 3. The whole is 5.”",
         watch="Adding 2 + 3 + 5 = 10: “The whole is made from the parts. Do not count it twice.”", reveals="Knows the whole is the total of the parts.",
         ell="Teach “right” (thumbs up) and “wrong” (thumbs down). Frame: “Tiny is wrong. The whole is ___.”", tier2="Build 2 and 3 with cubes, push them together and count: 5, not 10."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Count each part, then altogether.", tier2="Put real counters on the bears.", steps="1. Count the white bears: 4. 2. Count the brown bears: 3. 3. Count on from 4: “5, 6, 7.” 4. Write 4 + 3 = 7.",
-        tell="“Count one colour, then the other. Altogether means all the bears.”", ell="Point and say “white bears”, “brown bears”, “altogether”. Frame: “There are ___ bears altogether.”",
+        tell="“Count one color, then the other. Altogether means all the bears.”", ell="Point and say “white bears”, “brown bears”, “altogether”. Frame: “There are ___ bears altogether.”",
         watch="Answering 4 (one part). Response: “That is the white part. Now the brown part. How many altogether?”"),
     _gd(point="Full row is 5: 2 full rows are 10.", watch="Counting all from 1. Response: “The yellow row is full: 5. The blue row is full too.”", steps="1. The yellow row is full: 5. 2. The blue row is full: 5. 3. Count on the blue: “6, 7, 8, 9, 10.” 4. Write 5 + 5 = 10.",
         tell="“Look for the full rows first. A full row is 5.”", ell="Run your hand along the full row: “full row, 5.” Students echo.", tier2="Cover the yellow row with a card that says 5, then count on the blue."),
@@ -171,7 +171,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Draw 2 parts from a story: 3 and 7.", watch="Drawing 7 apples. Response: “Read it again. How many apples? How many pears?”", reveals="Can turn words into a picture.",
         steps="1. Draw 3 counters for apples. 2. Draw 7 counters for pears. 3. Is the frame full? Yes: 10. 4. Write 3 + 7 = 10.",
         tell="“A full frame is 10. Look to see if your frame is full.”", ell="Show a picture of an apple and a pear; students say “apple”, “pear”. Frame: “Tom has ___ fruit.”",
-        tier2="Use 2 colours of real counters: one colour for apples, one for pears."),
+        tier2="Use 2 colors of real counters: one color for apples, one for pears."),
     _gd(point="★★ Story with no ten frame: use the part-whole model.", ell="Act it out: 1 cube for the dog, 4 cubes for the cats.", stuck="Draw 1 dot and 4 dots, then count all.",
         steps="1. The dog is one part: 1. 2. The cats are the other part: 4. 3. Put them together: 5 pets. 4. Write 5 in the whole and 1 + 4 = 5.",
         tell="“Pets means the dog and the cats together. That is the whole.”", tier2="Put 1 cube and 4 cubes in the part circles and slide them up into the whole.",
@@ -180,10 +180,10 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the red: 2. 2. Count the yellow: 7. 3. One space is empty, so there are 9. 4. 9 is not 8, so circle no.",
         tell="“Count the picture yourself. Does it match what Tiny says?”", ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. 2 + 7 = ___.”",
         tier2="Build 2 + 7 with real counters and count them before deciding.", watch="Agreeing with Tiny without counting. Response: “Do not trust Tiny. Count and check.”"),
-    _gd(point="★★★ Make your own 2 parts of 6.", tier2="Use two-colour counters on the frame first, then colour.", reveals="Knows many pairs of parts make the same whole. Skip if overloaded.",
-        steps="1. Colour some counters red. 2. Colour more counters yellow. 3. Stop when there are 6 in all. 4. Write your 2 parts: ___ + ___ = 6.",
+    _gd(point="★★★ Make your own 2 parts of 6.", tier2="Use two-color counters on the frame first, then color.", reveals="Knows many pairs of parts make the same whole. Skip if overloaded.",
+        steps="1. Color some counters red. 2. Color more counters yellow. 3. Stop when there are 6 in all. 4. Write your 2 parts: ___ + ___ = 6.",
         tell="“There are lots of right answers. The whole must be 6.”", ell="Frame: “One part is ___. The other part is ___. The whole is 6.” Partners compare their answers.",
-        watch="Colouring 6 in one colour and 6 in the other (12). Response: “Count them all. The whole is only 6.”"),
+        watch="Coloring 6 in one color and 6 in the other (12). Response: “Count them all. The whole is only 6.”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Combine 2 parts and write the sentence with “is equal to”.", reveals="Says and writes 5 + 3 = 8. Students who write 3 or 5 as the whole need tomorrow's pre-teach.",

@@ -61,7 +61,7 @@ L = dict(
              notes="ASK: 'Which are the parts? Which is the whole?' Read together: '2 plus 6 is equal to 8.' Write 8 in the box."),
         dict(prompt="Find 2 ways to make 4.", svg=crow(0, 0, 4, write=True),
              work=two_sents(4), a="Any 2, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4",
-             notes="DO: Colour some counters red and the rest yellow. ASK: 'How many red? How many yellow?' Write the sentence. Then find another way. 4 + 0 = 4 works too: zero is a part."),
+             notes="DO: Color some counters red and the rest yellow. ASK: 'How many red? How many yellow?' Write the sentence. Then find another way. 4 + 0 = 4 works too: zero is a part."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the whole. Write the sentence.", svg=pwc(None, 2, 4),
@@ -120,8 +120,8 @@ for p, g in zip(L["prereq"], [
     _gd(point="Name the parts and the whole.", say="“Which is the whole? Which are the parts?”", tier2="Build 5 with counters, cover 2.",
         ell="Big circle gesture for “whole”, cupped hand for “part”. Frame: “The other part is ___.”", watch="Writing 7 (adding 5 and 2). Response: “5 is all of it. 2 is one part. What is left?”",
         stuck="Gate: if the parts and the whole are not secure, run the TA pre-teach before any symbols."),
-    _gd(point="Count 2 groups altogether.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one colour. Response: “Count the red, then keep counting the yellow.”",
-        ell="Sweep both hands round both colours for “altogether”. Frame: “There are ___ altogether.”", tier2="Touch each counter once; give real counters to copy the row."),
+    _gd(point="Count 2 groups altogether.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
+        ell="Sweep both hands round both colors for “altogether”. Frame: “There are ___ altogether.”", tier2="Touch each counter once; give real counters to copy the row."),
     _gd(point="= means is equal to: the same as.", say="“4 counters is equal to the number 4.”", ell="Hold up 4 counters and the card 4: “the same.”",
         tier2="Match each counter to a finger: 4 fingers, 4 counters, the number 4.", watch="Writing 5 (counting on). Response: “Count the counters. Is it the same as 4?”"),
 ]): p["guide"] = g
@@ -149,7 +149,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Read the model, complete the sentence.", say="“2 plus 6 is equal to?”", tier2="Count on from 6: 7, 8.",
         ell="Students read the sentence aloud with you: “2 plus 6 is equal to 8.”", watch="Writing 4 (the difference). Response: “Plus means put together. Point to the whole: 8.”"),
     _gd(point="One whole, many pairs of parts.", say="“How many red? How many yellow? Find another way.”", stuck="Use real counters: turn some over.", reveals="Finds more than one way to make 4.",
-        ell="Teach “another way”. Frame: “Another way is ___ plus ___ is equal to 4.”", tier2="Give 4 double-sided counters to turn over before colouring.",
+        ell="Teach “another way”. Frame: “Another way is ___ plus ___ is equal to 4.”", tier2="Give 4 double-sided counters to turn over before coloring.",
         watch="Writing the same sentence twice. Response: “Turn over one more counter. What is it now?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -161,7 +161,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Find the parts: 4 and 1. 2. Count on from 4: 5. 3. Write 5 in the top circle and in the box.", tell="“The whole is in the top circle. It goes after =.”",
         ell="Touch + and say “plus”, touch = and say “is equal to”. Students read the sentence aloud.", tier2="Point to each number on the model and then to its place in the sentence."),
     _gd(point="Count the counters in each part.", watch="Counting all 6 as one part. Response: “Count the red. Then count the yellow. That is 2 parts.”", steps="1. Count the red: 3. 2. Count the yellow: 3. 3. The whole is 6. 4. Write 3 + 3 = 6.",
-        tell="“Both parts are the same. Count each colour.”", ell="Frame: “3 plus 3 is equal to 6.” Choral, then partner.", tier2="Cover the yellow with a card while they count the red."),
+        tell="“Both parts are the same. Count each color.”", ell="Frame: “3 plus 3 is equal to 6.” Choral, then partner.", tier2="Cover the yellow with a card while they count the red."),
     _gd(point="★★ Whole first: find the whole.", watch="Writing 6 or 3 first: “The whole goes first.”", ell="Read: “___ is equal to 6 plus 3.”",
         steps="1. The parts are 6 and 3. 2. Count on from 6: “7, 8, 9.” The whole is 9. 3. Write 9 first. 4. 9 = 6 + 3.", tell="“This time the whole goes first, before the =.”",
         tier2="Give 7 and 2 cubes; join them and count on from 7."),
@@ -173,7 +173,7 @@ for p, g in zip(L["youdo"], [
         ell="Cross your arms for “swap”. Students read both sentences aloud.", tier2="Give 5 red cubes and 1 yellow cube; swap the groups and read again.",
         watch="Writing 5 = 6 + 1. Response: “Which is the whole? Put it first.”"),
     _gd(point="★★★ Find different ways to make 8.", tier2="Use 8 double-sided counters: shake and drop.", reveals="Knows many pairs make 8. Skip if overloaded.",
-        steps="1. Colour some counters red. 2. Colour the rest yellow. 3. Write ___ + ___ = 8. 4. Do it a different way.", tell="“There are 8 counters every time. Your 2 sentences must be different.”",
+        steps="1. Color some counters red. 2. Color the rest yellow. 3. Write ___ + ___ = 8. 4. Do it a different way.", tell="“There are 8 counters every time. Your 2 sentences must be different.”",
         ell="Frame: “___ plus ___ is equal to 8.” Partners share their ways.", watch="Changing the whole or repeating a sentence. Response: “Count all of them. Is it still 8? Is this one new?”"),
     _gd(point="★★★ True or false: check parts and whole.", student="“False. 2 and 5 are the parts. The whole is 7.”", reveals="Checks a sentence against the parts and the whole. Skip if overloaded.",
         steps="1. Count the red: 2. 2. Count the yellow: 5. 3. Count them all: 7. 4. 2 + 5 is 7, not 8, so circle False.", tell="“Count the picture. Does it match the sentence?”",

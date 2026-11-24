@@ -115,19 +115,19 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writing 2/1 (shaded over unshaded):</b> “The bottom counts ALL the parts.”</li><li><b>Fraction upside down:</b> “All the parts go on the bottom.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts all the parts (denominator), partner B counts the shaded parts (numerator); both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Shading 8 parts for 3/8:</b> “The 8 is the parts in the whole. Shade 3.”</li><li><b>Choosing the larger denominator as non-unit:</b> “Look at the TOP number.”</li></ul>
-<h4>If stuck</h4><p>Use a paper strip folded into 4; colour one part at a time and count: 1 quarter, 2 quarters, 3 quarters.</p>""",
+<h4>If stuck</h4><p>Use a paper strip folded into 4; color one part at a time and count: 1 quarter, 2 quarters, 3 quarters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count all parts, count shaded parts, write the fraction. Leave the ★★★ problems until the routine is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 equal parts, 5 shaded: 5/7. Shows: reads both numbers.</li><li>5/6 is 5 lots of 1/6. Shows: the numerator counts unit parts.</li></ul>
 <h4>Show call</h4><p>A bar of 7 equal parts with 2 shaded. Sam writes 2/5. Lina writes 2/7. “Who is right?” (Lina. Sam used only the parts not shaded for the bottom.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The whole is split into ___ equal parts. ___ of the parts are shaded.” “___/___ is ___ lots of 1/___.”</p><h4>Support</h4><p>Fraction strips, paper circles, coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“The whole is split into ___ equal parts. ___ of the parts are shaded.” “___/___ is ___ lots of 1/___.”</p><h4>Support</h4><p>Fraction strips, paper circles, colored pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use base 10 blocks for the place value row.")
 L["learn_guide"] = _gd(point="Denominator: all the equal parts. Numerator: the parts we count.",
                        ell="Pre-teach 3 words with gestures: denominator (point down, sweep the whole shape), numerator (point up, tap the shaded parts), non-unit.",
                        student="“The whole is split into ___ equal parts. ___ of the parts are shaded.” Rehearse: choral, partner, alone.",
-                       tier2="Fold and colour paper strips; label the top and bottom numbers in two colours.")
+                       tier2="Fold and color paper strips; label the top and bottom numbers in two colors.")
 for p, g in zip(L["prereq"], [
     _gd(point="Name a unit fraction.", say="“1 of 4 equal parts.”", ell="Frame: “1/___ is shaded.”",
         tier2="Fold a paper circle into 4.", watch="Writing 1/3 (counts the white parts). Response: “Count ALL the parts.”"),
@@ -139,7 +139,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Denominator = all the parts; numerator = shaded parts.", say="“3 equal parts. 2 are shaded.”", student="“2/3 is shaded.”",
-        ell="Point to each part as you count; students echo.", tier2="Colour a paper circle in 3.",
+        ell="Point to each part as you count; students echo.", tier2="Color a paper circle in 3.",
         watch="Writing 2/1 (shaded over unshaded). Response: “The bottom counts ALL the parts.”"),
     _gd(point="2/5 is 2 lots of 1/5.", say="“Count all the parts first.”", student="“2 out of 5 equal parts are shaded.”",
         ell="Frame: “___ out of ___ equal parts.”", tier2="Use a 5-part fraction strip.",

@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Insisting on long multiplication every time. “Efficient” is not “the only correct way”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, money, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>× 100: 100 × 35 = 3,500.</li><li>Factors of 12: 1, 2, 3, 4, 6, 12.</li><li>Choose × from a story (12 flights of 1,497 miles).</li></ul>
-<div class="dnm"><b>Gate:</b> if × 10 / × 100 is shaky, practise on a place value chart first. If factor pairs are shaky, list them systematically: 1 × 12, 2 × 6, 3 × 4.</div>""",
+<div class="dnm"><b>Gate:</b> if × 10 / × 100 is shaky, practice on a place value chart first. If factor pairs are shaky, list them systematically: 1 × 12, 2 × 6, 3 × 4.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>efficient</b> = quick, fewer steps</li><li><b>factor pair</b> = two numbers that multiply to make a number</li><li><b>adjust</b> = change a little (× 100, then take away 1 lot)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the problem asking: which operation?”</li><li>“Is there a more efficient method than long multiplication?”</li><li>“× 99 means × 100 then subtract how much?”</li><li>“What do you need to do first? Then what?”</li></ul>
 <h4>Routine</h4><p>Read the problem, decide the operation, choose a method, say “I chose ___ because ___”, solve, check against an estimate.</p>""",
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
         ell="Read it aloud: “100 times 35”. Frame: “100 × 35 = 3,500.” Students echo.",
         tier2="Place value chart: slide the digits 2 places left.",
         watch="Writing 350 (only × 10) or 35,00. “× 100 moves 2 places. Fill the empty places with 0.”",
-        stuck="Gate: practise × 10 and × 100 on the chart first."),
+        stuck="Gate: practice × 10 and × 100 on the chart first."),
     _gd(point="List factors in pairs.", say="“1 × 12, 2 × ?, 3 × ?”",
         ell="Teach “factor” = a number that times to make 12. Frame: “1 and 12 are a factor pair.”",
         watch="Missing 1 and 12. “Start with 1 times what?”", tier2="Arrays of 12 counters."),

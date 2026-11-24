@@ -97,9 +97,9 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 4 · Step 4 · The number line to 100"
 L["guide_url"] = "https://drive.google.com/file/d/1TF_G0wNAXyUsQJBpXR4_d-wggpigGIcB/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>A number line has equal marks in order; count on from a labelled mark to find a missing one: “The first number is ___. The last number is ___. It goes up in ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>A number line has equal marks in order; count on from a labeled mark to find a missing one: “The first number is ___. The last number is ___. It goes up in ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count on in 1s from a number you know; slow down at a ten (79, 80, 81). On 0 to 100, find 50 first, then decide left or right.</div>
-<h4>Key model</h4><p>A labelled number line (and a bead string), then a 0 to 100 line with the midpoint.</p>
+<h4>Key model</h4><p>A labeled number line (and a bead string), then a 0 to 100 line with the midpoint.</p>
 <h4>Avoid</h4><p>Guessing without counting on. Treating estimates as exact.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 68, 69, 70, 71.</li><li>Cross a ten: after 79 is 80.</li><li>Read a short number line: the missing mark is 28.</li></ul>
@@ -107,7 +107,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>mark</b> = a small line for one number</li><li><b>midpoint</b> = the middle (50 on 0 to 100)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the first number? The last number? What is it going up in?”</li><li>“Count on from a number you know.”</li><li>“Is it left or right of 50?”</li></ul>
 <h4>Routine</h4><p>Read the ends, point to each mark, say the number, write it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Read the ends.</li><li>Check it goes up in 1s (or 10s).</li><li>Count on from a labelled mark to the gap.</li><li>Slow down at a ten.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Read the ends.</li><li>Check it goes up in 1s (or 10s).</li><li>Count on from a labeled mark to the gap.</li><li>Slow down at a ten.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the gaps wrong:</b> “Touch each mark, say each number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to the marks, B counts on and writes. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Places 21 near 50:</b> “Is 21 more or less than 50? Which half?”</li></ul>""",
@@ -131,7 +131,7 @@ L["learn_guide"] = _gd(point="Equal marks, in order; count on from a mark you kn
                        student="“The first number is ___. The last number is ___. It goes up in ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: walk a floor number line, one step per mark.")
 for p, g in zip(L["ido"], [
-    _gd(point="Count on from a labelled mark.", say="“Count on from 83: 84.”", student="“The number after 85 is 86.”", ell="Touch each mark and say it together.",
+    _gd(point="Count on from a labeled mark.", say="“Count on from 83: 84.”", student="“The number after 85 is 86.”", ell="Touch each mark and say it together.",
         tier2="Put a counter on 83 and slide it along.", watch="Writing 85 at 84. Response: “Start at 83. Next mark: 84.”"),
     _gd(point="Fill gaps at both ends, across 60.", say="“59, 60, 61, 62, 63.”", student="“After 59 comes 60.”", ell="Stretch “six-TY”.",
         tier2="Cover the right half while you do 54 and 55.", watch="Writing 610 or 52. Response: “Count on slowly from 61.”"),

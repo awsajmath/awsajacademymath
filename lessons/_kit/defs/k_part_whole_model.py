@@ -12,7 +12,7 @@ C = lambda n, col=RED: ("c", n, col)
 
 
 def three(*models, gap=26):
-    """2 or 3 small models: 2 side by side, a third one centred underneath."""
+    """2 or 3 small models: 2 side by side, a third one centered underneath."""
     row = svg.side_by_side(*models[:2], gap=gap)
     if len(models) > 2:
         import re

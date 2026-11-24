@@ -104,7 +104,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value</li><li><b>equal divisions</b> = equal parts between whole numbers</li><li><b>line up</b> = same point, straight down</li></ul>
 <h4>Teacher words</h4><ul><li>“Are both lines the same length? Are the whole numbers lined up?”</li><li>“Which mark lines up with this one?”</li><li>“Same point, so what can you say?”</li><li>“How many equal divisions between the whole numbers?”</li></ul>
 <h4>Routine</h4><p>Check the lines, find the mark, go straight down, read it, say it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>0 to 1: thirds over twelfths.</li><li>1 to 3: quarters over eighths with mixed numbers.</li><li>An unlabelled line: count the divisions first.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>0 to 1: thirds over twelfths.</li><li>1 to 3: quarters over eighths with mixed numbers.</li><li>An unlabeled line: count the divisions first.</li></ol>
 <h4>Watch for</h4><ul><li><b>Matches by counting ticks:</b> “Use the ruler. Same point?”</li><li><b>Misreads the unit:</b> “How many equal divisions between 1 and 2?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A runs a finger or ruler down; partner B reads the bottom line; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Tiny (lines of different lengths):</b> “Line up 0 and 1 first.”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count in unit fractions on a line.", say="“1 fifth, 2 fifths…”",
         ell="Choral count with a finger on each jump.", tier2="Count jumps, not ticks, with a finger.",
         watch="Writing 2/4. Response: “The bottom stays 5. Count on the top.”",
-        stuck="Gate: if students count ticks not jumps, practise on a 0 to 1 line first."),
+        stuck="Gate: if students count ticks not jumps, practice on a 0 to 1 line first."),
     _gd(point="Equivalent means the same value.", say="“3 + 3 is equivalent to 5 + 1. Same value.”",
         ell="Pre-teach “value”: how much. Gesture equal with flat hands.", tier2="Forced choice: two options read aloud.",
         watch="Choosing “same numbers”. Response: “1/2 and 2/4: different numbers, same value.”"),
@@ -181,7 +181,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Find 1 4/6. 2. Straight down. 3. Count thirds after 1. 4. Write it.",
         tell="“Keep the whole number 1.”", ell="Frame: “1 4/6 is equivalent to ___.”",
         tier2="Count thirds after 1 with a finger.", watch="Writing 1 4/3. Response: “Count the thirds on the bottom line.”"),
-    _gd(point="★★ Count the divisions on an unlabelled line.",
+    _gd(point="★★ Count the divisions on an unlabeled line.",
         steps="1. Count jumps from 0 to 1 on the bottom: 4. 2. Quarters. 3. Find each point. 4. Write.",
         tell="“Count the jumps between two whole numbers first.”", ell="Frame: “There are ___ equal divisions, so it counts in ___.”",
         tier2="Number the jumps 1 to 4 lightly.", watch="Calling them halves. Response: “Count the bottom jumps from 1 to 2.”"),

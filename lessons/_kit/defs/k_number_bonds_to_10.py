@@ -1,6 +1,6 @@
 """Kindergarten · Number bonds to 10.
 Sources: WRM Y1 Autumn Block 2 Step 7 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
-and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-colour ten frames, cube towers,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two-color ten frames, cube towers,
 part-whole and bar models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
 from lessons import BOX, SBOX, yes_no, choices, _gd
@@ -76,7 +76,7 @@ _F = 'font-family="Andika, sans-serif"'
 
 
 def tf2(a, b=0, cell=40, write=False):
-    """two-colour ten frame: a red counters, then b yellow counters, the rest empty."""
+    """two-color ten frame: a red counters, then b yellow counters, the rest empty."""
     body = ""
     for i in range(10):
         c, r = i % 5, i // 5
@@ -178,7 +178,7 @@ L = dict(
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond to 10", "2 parts that make 10")],
         svg=svg.side_by_side(tf2(6, 4, cell=72), pw(10, [6, 4]), gap=40),
-        rule="Fill the ten frame. The 2 colours are the 2 parts. The 2 parts make 10.",
+        rule="Fill the ten frame. The 2 colors are the 2 parts. The 2 parts make 10.",
         stem="___ and ___ are a number bond to 10.",
     ),
     ido=[
@@ -214,7 +214,7 @@ L = dict(
              work=f'<p class="frame">Mo has {BOX} sweets.</p>', a="6 sweets. 4 + 6 = 10"),
         dict(stars=3, prompt="Tiny says 5 + 4 = 10. Is Tiny right?", svg=tf2(5, 4, write=True),
              work=yes_no() + bond(5), a="No. The frame is not full. 5 + 5 = 10"),
-        dict(stars=3, prompt="Colour 2 ways to make 10.", svg=svg.stack(tf2(0), tf2(0), gap=16).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=3, prompt="Color 2 ways to make 10.", svg=svg.stack(tf2(0), tf2(0), gap=16).replace('<svg ', '<svg data-write="1" ', 1),
              work=bond() + bond(), a="Any 2 bonds, e.g. 3 + 7 = 10 and 5 + 5 = 10"),
     ],
     exit=[
@@ -231,44 +231,44 @@ L["guide_url"] = "https://drive.google.com/file/d/1h9XIKmQslrVqxCARgSexEf0fL1mQP
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Two parts that fill a ten frame make 10: “___ and ___ are a number bond to 10” and “___ + ___ = 10.”</p>
 <div class="dnm"><b>Do not miss:</b> the whole is always 10. The parts can swap (8 + 2 and 2 + 8 are the same bond). Zero is a part too: 10 + 0 = 10.</div>
-<h4>Key model</h4><p>Ten frame filled to 10 with two colours, then the part-whole model (whole 10), then the bar model.</p>
+<h4>Key model</h4><p>Ten frame filled to 10 with two colors, then the part-whole model (whole 10), then the bar model.</p>
 <h4>Avoid</h4><p>Chanting the bonds without the ten frame. Bonds within 20 and subtraction facts are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count to 10: a full ten frame is 10.</li><li>Altogether: 3 red and 2 yellow is 5.</li><li>Bonds within 10: the whole is 8, one part is 6, the other part is 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds within 10 are not secure, stay there. Run the TA pre-teach first: shake 6 two-colour counters, name the 2 parts, fill a part-whole model.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds within 10 are not secure, stay there. Run the TA pre-teach first: shake 6 two-color counters, name the 2 parts, fill a part-whole model.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond to 10</b> = 2 parts that make 10</li></ul>
 <h4>Teacher words</h4><ul><li>“What bond to 10 can you see?”</li><li>“How many red? How many yellow? How many altogether?”</li><li>“The whole is 10. What is the missing part?”</li><li>“If 8 and 2 make 10, what else do we know?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Fill the ten frame (or a tower) to 10 with two colours.</li><li>Count each colour.</li><li>Say “___ and ___ are a number bond to 10.”</li><li>Write ___ + ___ = 10, then swap the parts.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Fill the ten frame (or a tower) to 10 with two colors.</li><li>Count each color.</li><li>Say “___ and ___ are a number bond to 10.”</li><li>Write ___ + ___ = 10, then swap the parts.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writes 2 + 8 with no “= 10”:</b> “Say the whole. 2 + 8 = 10.”</li><li><b>“8 + 2 and 2 + 8 are different”:</b> turn the frame round. “Same 2 parts. Same bond.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the red, then the yellow. Partner B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Cannot find the missing part:</b> “10 in the frame. 2 are red. Count the empty squares.”</li><li><b>Misses 10 + 0:</b> “Is the frame full? Then it is a bond to 10.”</li></ul>
 <h4>If stuck</h4><p>Use 5 and 5 first, then come back to the other bonds.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and two-colour counters on the tables. Read each question aloud.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and two-color counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill the frame, name the 2 parts, say the stem. Leave the story problem and the ★★★ questions until one bond is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The whole is 10, one part is 3: 3 and 7, 3 + 7 = 10. Shows: finds the missing part to 10.</li><li>6 and 4 are a bond to 10: True, the frame is full. Shows: recognises a bond.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The whole is 10, one part is 3: 3 and 7, 3 + 7 = 10. Shows: finds the missing part to 10.</li><li>6 and 4 are a bond to 10: True, the frame is full. Shows: recognizes a bond.</li></ul>
 <h4>Show call</h4><p>Show a ten frame with 2 red and 8 yellow: “What bond to 10 can you see? What else do we know?” (2 + 8 = 10 and 8 + 2 = 10)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“___ and ___ are a number bond to 10.” “___ + ___ = 10.”</p><h4>Support</h4><p>Ten frames, two-colour counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
+<h4>Sentence stem</h4><p>“___ and ___ are a number bond to 10.” “___ + ___ = 10.”</p><h4>Support</h4><p>Ten frames, two-color counters and cubes on the tables. Students can put counters on the printed ten frames.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
     _gd(point="A full ten frame is 10.", say="“Touch and count. Is it full? How many?”", tier2="Touch each square as you count.", watch="Counting a square twice. Response: “Touch each square once. Is it full?”",
         ell="Teach “full”: hands show a full box. Frame: “It is full. It is 10.” Choral, then partner."),
-    _gd(point="Altogether means both parts counted together.", say="“How many red? How many yellow? How many altogether?”", ell="Gesture “altogether”: sweep both hands round both colours.", watch="Saying only one colour (3). Response: “Count the red, then keep counting the yellow.”",
+    _gd(point="Altogether means both parts counted together.", say="“How many red? How many yellow? How many altogether?”", ell="Gesture “altogether”: sweep both hands round both colors.", watch="Saying only one color (3). Response: “Count the red, then keep counting the yellow.”",
         tier2="Give real red and yellow counters to copy the frame and count all of them."),
     _gd(point="Find a missing part within 10.", say="“The whole is 8. One part is 6. What is the other part?”", tier2="Build 8 with counters, cover 6.",
         ell="Point: top circle “whole”, bottom circles “parts”. Frame: “The other part is ___.”", watch="Writing 14 (adding 8 and 6). Response: “8 is all of it. 6 is one part. How many are left?”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (shake 6 two-colour counters, name the 2 parts) before the main lesson."),
+        stuck="Gate: if this is not secure, run the TA pre-teach (shake 6 two-color counters, name the 2 parts) before the main lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Two parts that make a whole of 10 are a number bond to 10.", ell="Pre-teach 3 words only: part, whole, number bond to 10. Say each word, students repeat, point to the picture.",
                        student="“___ and ___ are a number bond to 10.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: fill a real ten frame with two-colour counters before any number sentence. Keep it on the desk.")
+                       tier2="Model before procedure: fill a real ten frame with two-color counters before any number sentence. Keep it on the desk.")
 for p, g in zip(L["ido"], [
-    _gd(point="A tower of 10 cubes in 2 colours shows 2 parts of 10.", say="“4 red. 6 green. 10 altogether.”", student="“There are 4 red and 6 green. 4 and 6 are a number bond to 10.”",
-        ell="Point to each colour before you say the number; students echo.", tier2="Students build the same tower with real cubes.",
+    _gd(point="A tower of 10 cubes in 2 colors shows 2 parts of 10.", say="“4 red. 6 green. 10 altogether.”", student="“There are 4 red and 6 green. 4 and 6 are a number bond to 10.”",
+        ell="Point to each color before you say the number; students echo.", tier2="Students build the same tower with real cubes.",
         watch="Counting the whole tower and saying only 10. Response: “Yes, 10 is the whole. Now tell me the 2 parts.”"),
-    _gd(point="Read the bond off the ten frame: count each colour.", say="“What bond to 10 can you see?”", student="“8 + 2 = 10.”",
+    _gd(point="Read the bond off the ten frame: count each color.", say="“What bond to 10 can you see?”", student="“8 + 2 = 10.”",
         watch="Writing 8 + 2 with no “= 10”: “Say the whole. 8 + 2 = 10.”", ell="Point to = and say “is equal to”. Students read “8 plus 2 is equal to 10” chorally.",
         tier2="Cover the 2 yellow with your hand: “How many red?” Uncover: “How many yellow?”"),
     _gd(point="The parts can swap. It is the same bond.", say="“If 7 + 3 = 10, what else do we know?”", student="“7 + 3 = 10, and 3 + 7 = 10.”",
@@ -287,7 +287,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Read the bond off the ten frame.", tier2="Put real counters on the printed frame.", steps="1. Count the red: 9. 2. Count the yellow: 1. 3. The frame is full: 10. 4. Write 9 + 1 = 10.",
-        tell="“Count each colour. The frame is full, so the whole is 10.”", ell="Point to red, then yellow. Frame: “9 and 1 are a number bond to 10.”",
+        tell="“Count each color. The frame is full, so the whole is 10.”", ell="Point to red, then yellow. Frame: “9 and 1 are a number bond to 10.”",
         watch="Writing 9 + 1 = 9. Response: “Is the frame full? The whole is always 10 today.”"),
     _gd(point="Zero is a part: 0 red and 10 yellow.", watch="Writing 10 + 10, or “no bond”. Response: “How many red? 0. How many yellow? 10.”", steps="1. Count the red: 0. 2. Count the yellow: 10. 3. Write 0 + 10 = 10.",
         tell="“No red is 0. Write 0 first.”", ell="Show an empty hand: “zero, none.” Frame: “0 and 10 make 10.”", tier2="Point to the red counters: “How many? None. That is 0.”"),
@@ -306,8 +306,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the red: 5. 2. Count the yellow: 4. 3. Is the frame full? No, 1 is empty. 4. Circle no. 5 + 5 = 10.", tell="“Look for empty squares. A bond to 10 fills the frame.”",
         ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. The frame is not full.”", tier2="Put real counters on: is there a gap?",
         watch="Agreeing with Tiny without checking the gap. Response: “Point to the empty square. Is it 10?”"),
-    _gd(point="★★★ Make your own bonds to 10.", tier2="Use two-colour counters on the frames, then colour.", reveals="Can make more than one bond. Skip if overloaded.",
-        steps="1. Colour some squares red. 2. Colour the rest yellow, so the frame is full. 3. Write your bond. 4. Do it a different way on frame 2.",
+    _gd(point="★★★ Make your own bonds to 10.", tier2="Use two-color counters on the frames, then color.", reveals="Can make more than one bond. Skip if overloaded.",
+        steps="1. Color some squares red. 2. Color the rest yellow, so the frame is full. 3. Write your bond. 4. Do it a different way on frame 2.",
         tell="“Fill every square. Make your 2 frames different.”", ell="Partners say their bonds: “___ and ___ make 10.”",
         watch="Leaving an empty square, or making the same bond twice. Response: “Is it full? Can you make a different one?”"),
 ]): p["guide"] = g
@@ -315,7 +315,7 @@ for p, g in zip(L["exit"], [
     _gd(point="The whole is 10, one part is 3: find the other part.", reveals="Finds the missing part to 10 (7). Students who write 13 or 10 need tomorrow's pre-teach.",
         ell="Read the question aloud and point to the whole and the part.", tier2="Read aloud; allow a ten frame and counters.",
         watch="Writing 13 (adding) or 10. Note it; do not correct during the exit ticket."),
-    _gd(point="Recognise a bond to 10: the frame is full.", reveals="Recognises and justifies a bond: True, 6 + 4 = 10.",
+    _gd(point="Recognize a bond to 10: the frame is full.", reveals="Recognizes and justifies a bond: True, 6 + 4 = 10.",
         ell="Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the question aloud.", tier2="Read aloud; let them touch-count the frame.",
         watch="Circling False because 6 and 4 are different. Note it for tomorrow."),
 ]): p["guide"] = g

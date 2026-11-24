@@ -132,7 +132,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A mixed number and an improper fraction can name the same amount. Count the parts in all the wholes, then add the extra parts: “Each whole is worth ___. All the wholes are worth ___. Adding the extra parts, altogether there are ___.”</p>
 <div class="dnm"><b>Do not miss:</b> wholes → parts (whole × denominator), then ADD the fractional part: 2 3/5 = 10/5 + 3/5 = 13/5.</div>
 <h4>Key model</h4><p>Bar model and number line; times tables for the wholes.</p>
-<h4>Avoid</h4><p>A bare “× then add” rule with no picture. Students only memorise it.</p>""",
+<h4>Avoid</h4><p>A bare “× then add” rule with no picture. Students only memorize it.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Parts in 1 whole: 5 fifths.</li><li>Count in the denominator: 3, 6, 9, 12, 15.</li><li>Mixed number or improper fraction: 1 3/4 is mixed.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say how many parts are in 2 or 3 wholes, stay here. Run the TA pre-teach: bar models, 3 4/5 → 19/5 and 2 1/4 → 9/4, touch counting every part.</div>""",

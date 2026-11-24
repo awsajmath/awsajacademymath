@@ -100,7 +100,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1ruLwE4nQFjU3JWZkKq5zmBSz1n9Dy
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To estimate where a number goes, read both ends, find halfway first, then decide which end it is closer to: “Halfway is ___. ___ is closer to ___, so it goes here.”</p>
 <div class="dnm"><b>Do not miss:</b> an estimate is a good guess, not exact. Two answers that are close can both be right. Read both end numbers before placing.</div>
-<h4>Key model</h4><p>A number line with the ends labelled and halfway marked (25, 35, 45), and a 0 to 10 line to compare with.</p>
+<h4>Key model</h4><p>A number line with the ends labeled and halfway marked (25, 35, 45), and a 0 to 10 line to compare with.</p>
 <h4>Avoid</h4><p>Insisting on one exact answer. Snapping every number onto a ten.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare groups, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a number line to 50: 44.</li><li>Halfway between 0 and 10 is 5.</li><li>7 is to the right of 5.</li></ul>

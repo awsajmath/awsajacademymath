@@ -1,6 +1,6 @@
 """G3 · Number lines with mixed numbers.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 4 teaching slides, worksheet, answers and its Guide D teaching guide
-(Curriculum Hub). Pictures are redrawn: number lines between two or three whole numbers, every whole number labelled
+(Curriculum Hub). Pictures are redrawn: number lines between two or three whole numbers, every whole number labeled
 in large type, exact equal steps, boxes under the marks, arrows to read, blank lines to draw arrows on, and a dashed
 midpoint between whole numbers. No improper fractions, no comparing beyond left or right of the midpoint (W09)."""
 from lessons import SBOX, BOX, choices, lines, _gd
@@ -94,11 +94,11 @@ L["guide_url"] = "https://drive.google.com/file/d/1X3ldDAXrsyvcwAKyaf-AR1cZHyTiR
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To find a mixed number on a number line, find the whole numbers, count the equal intervals between them, and count on from the whole number before: “It is ___ intervals after ___, so it is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count the intervals between two whole numbers (not the marks) to find the fraction. Start counting at the whole number before the point, not at 0.</div>
-<h4>Key model</h4><p>Number lines between whole numbers, every whole number labelled, with arrows and boxes.</p>
+<h4>Key model</h4><p>Number lines between whole numbers, every whole number labeled, with arrows and boxes.</p>
 <h4>Avoid</h4><p>Improper fractions and comparing (W09). Do not start every count at 0.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a whole-number line: 30.</li><li>Count on past 1: 1 2/5.</li><li>Name an interval: 1/4.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot read 30 on the line, practise counting in 10s along a line before the lesson.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot read 30 on the line, practice counting in 10s along a line before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>interval</b> = the space between two marks</li><li><b>midpoint</b> = halfway between two whole numbers</li></ul>
 <h4>Teacher words</h4><ul><li>“Which whole numbers is it between?”</li><li>“How many intervals from one whole number to the next?”</li><li>“Start at the whole number before. Hop.”</li></ul>
 <h4>Routine</h4><p>Find the whole numbers, count the intervals in one whole, name each interval, hop from the whole number before, write the mixed number.</p>""",

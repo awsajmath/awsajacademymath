@@ -118,13 +118,13 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counting lines, not parts:</b> “Count the spaces.”</li><li><b>Writing 3/2 (shaded over white):</b> “The bottom is ALL the parts in the whole.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in the whole, partner B counts the shaded parts; both say how many more make 1 whole.</p>
 <h4>Watch for</h4><ul><li><b>Shading 7 more for 3/7:</b> “The whole is 7 parts. 3 are done. How many more?”</li><li><b>Calling unequal parts quarters:</b> “Quarters are 4 EQUAL parts.”</li></ul>
-<h4>If stuck</h4><p>Use a paper strip folded into equal parts. Colour, then count the white parts left.</p>""",
+<h4>If stuck</h4><p>Use a paper strip folded into equal parts. Color, then count the white parts left.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the parts in 1 whole, name the unit fraction, find what makes 1. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 equal parts: each is 1/5. Shows: the unit fraction of a whole.</li><li>6/10 shaded, 4 more parts make 1. Shows: parts that make the whole.</li></ul>
 <h4>Show call</h4><p>Kim shades 11 parts of a bar of 12 equal parts. Ben says, “Kim needs 1/11 more to make 1 whole.” “Is Ben right?” (No. 1/12 more: 11/12 and 1/12 make 1.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“There are ___ equal parts in 1 whole. Each part is 1/___.” “___ and ___ make 1 whole.”</p><h4>Support</h4><p>Fraction strips, paper circles, coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ equal parts in 1 whole. Each part is 1/___.” “___ and ___ make 1 whole.”</p><h4>Support</h4><p>Fraction strips, paper circles, colored pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins and a clock face with hands.")
 L["learn_guide"] = _gd(point="The denominator is the number of equal parts in 1 whole. All the parts make 1.",
@@ -148,7 +148,7 @@ for p, g in zip(L["ido"], [
         ell="Frame: “Each part is 1/___.”", tier2="Put a counter in each part.",
         watch="Counting a part twice. Response: “Dot each part once.”"),
     _gd(point="Shaded and unshaded parts make 1 whole.", say="“3/5 and 2/5 make 1 whole.”", student="“3/5 is shaded. 2/5 is not shaded.”",
-        ell="Frame: “___ is shaded. ___ is not shaded.”", tier2="Colour 3 parts of a 5-part strip.",
+        ell="Frame: “___ is shaded. ___ is not shaded.”", tier2="Color 3 parts of a 5-part strip.",
         watch="Writing 3/2. Response: “The bottom is all the parts.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -198,7 +198,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ n/n is 1 whole.", student="“I disagree. 4/4 is all 4 parts, so it is 1 whole.”",
         steps="1. Count the parts: 4. 2. Count the shaded: 4. 3. All the parts: 1 whole.",
         tell="“Are any parts missing?”", ell="Frame: “I disagree because ___.”",
-        tier2="Colour all 4 parts of a strip.", watch="Agreeing (4/4 is a fraction, so less than 1). Response: “Is any of the bar white?”",
+        tier2="Color all 4 parts of a strip.", watch="Agreeing (4/4 is a fraction, so less than 1). Response: “Is any of the bar white?”",
         reveals="Knows that all the equal parts make 1 whole."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

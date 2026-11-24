@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to the columns as you say “hundredths, tenths”.", tier2="Swap 10 hundredths counters for 1 tenth counter.",
         watch="Choosing “one”. “10 hundredths is 0.10: 1 tenth.”"),
     _gd(point="Whole-number column addition with exchange.", say="“Ones first. 8 + 6 = 14: exchange.”",
-        ell="Frame: “8 ones and 6 ones make 14 ones.”", tier2="Grid paper with the columns labelled H, T, O.",
+        ell="Frame: “8 ones and 6 ones make 14 ones.”", tier2="Grid paper with the columns labeled H, T, O.",
         watch="Writing 6,124 or 624. “14 ones: write 4, exchange 1 ten.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Line up the decimal points. Add or subtract one column at a time, smallest first. Exchange 10 for 1.",

@@ -148,7 +148,7 @@ for p, g in zip(L["ido"], [
     _gd(point="The sieve finds primes: cross out 1 and the multiples of 2, 3, 5.", say="“Cross out the multiples. What is left?”",
         steps="1. Cross out 1. 2. Ring 2, cross its multiples. 3. Ring 3, cross its multiples. 4. Ring 5, cross its multiples.",
         ell="Teach “multiples” and “cross out”. Chorus the primes to 19.",
-        tier2="Hundred square and a coloured pencil per step.",
+        tier2="Hundred square and a colored pencil per step.",
         watch="Crossing out 2, 3 or 5. “Is 2 a multiple of 2? Its only factors are 1 and 2: keep it.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [

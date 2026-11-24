@@ -68,7 +68,7 @@ L = dict(
              notes="SAY: “Dividing by 0.4 is tricky. Multiply BOTH numbers by 10: the groups stay the same.” Show the digits of 3.6 moving one place left: 36. “0.4 becomes 4. 36 ÷ 4 = 9.” Check: 9 × 0.4 = 3.6."),
     ],
     wedo=[
-        dict(prompt="Each colour group is 0.12. How many groups? 0.48 ÷ 0.12 = ?",
+        dict(prompt="Each color group is 0.12. How many groups? 0.48 ÷ 0.12 = ?",
              svg=groups_grid(48, 12, write=True),
              work=S("0.48 ÷ 0.12 = □"), a="4",
              notes="ASK: “How many hundredths are shaded?” 48. “Each group is 12 hundredths. Count the groups.” 4. “48 hundredths ÷ 12 hundredths = 48 ÷ 12 = 4.”"),
@@ -88,7 +88,7 @@ L = dict(
              svg=strip_q(10, 5), work=S("1 ÷ 0.5 = □"), a="2"),
         dict(stars=1, prompt="How many 0.2s are in 0.8? 0.8 ÷ 0.2 = ?",
              svg=strip_q(8, 2), work=S("0.8 ÷ 0.2 = □"), a="4"),
-        dict(stars=1, prompt="Each colour group is 0.12. 0.36 ÷ 0.12 = ?",
+        dict(stars=1, prompt="Each color group is 0.12. 0.36 ÷ 0.12 = ?",
              svg=groups_grid(36, 12), work=S("0.36 ÷ 0.12 = □"), a="3"),
         dict(stars=2, prompt="Make the divisor a whole number: 2.7 ÷ 0.9",
              work=S("□ ÷ □ = □"), a="27 ÷ 9 = 3"),
@@ -115,11 +115,11 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Dividing by a decimal asks “how many groups of the divisor fit?”; model it with tenths strips and hundredths grids, then make the divisor a whole number by multiplying both numbers by 10. “There are ___ groups of ___ in ___.”</p>
 <div class="dnm"><b>Do not miss:</b> dividing by a number less than 1 gives a BIGGER answer (3 ÷ 0.5 = 6). Multiply BOTH numbers by 10, never just one.</div>
-<h4>Key model</h4><p>Tenths strip in groups → hundredths grid in colour groups → place value chart: both numbers × 10.</p>
+<h4>Key model</h4><p>Tenths strip in groups → hundredths grid in color groups → place value chart: both numbers × 10.</p>
 <h4>Avoid</h4><p>Saying “move the point”: the point stays and the digits move. Multiplying only the divisor by 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, time, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>5 twos in 10.</li><li>0.6 × 10 = 6.</li><li>2.4 = 24 tenths.</li></ul>
-<div class="dnm"><b>Gate:</b> students must see division as “how many groups” and multiply a decimal by 10. If not, practise with counters: “How many 2s in 10?”</div>""",
+<div class="dnm"><b>Gate:</b> students must see division as “how many groups” and multiply a decimal by 10. If not, practice with counters: “How many 2s in 10?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisor</b> = the number you divide by</li><li><b>quotient</b> = the answer</li><li><b>how many groups</b> = how many of the divisor fit</li></ul>
 <h4>Routine</h4><p>Read it as “how many ___ in ___?” → model or × 10 both → divide → check by multiplying.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>1 ÷ 0.2: group a tenths strip in 2s: 5.</li><li>1.2 ÷ 0.3: 12 tenths ÷ 3 tenths = 4.</li><li>3.6 ÷ 0.4: × 10 both: 36 ÷ 4 = 9.</li></ol>
@@ -140,7 +140,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Division as “how many groups”.", say="“How many 2s fit in 10?”",
         ell="Frame: “There are 5 twos in 10.”", tier2="10 counters: make groups of 2.",
         watch="Writing 20 (multiplying). “How many groups of 2?”",
-        stuck="Gate: if this is weak, practise grouping with counters first."),
+        stuck="Gate: if this is weak, practice grouping with counters first."),
     _gd(point="× 10 moves digits one place.", say="“6 tenths × 10?”",
         ell="Frame: “0.6 times 10 is 6.”", tier2="Place value chart: slide 6 one place left.",
         watch="Writing 0.60. “× 10 makes it 10 times bigger.”"),
@@ -156,7 +156,7 @@ for p, g in zip(L["ido"], [
     _gd(point="1 ÷ 0.2 = 5 groups.", say="“Each group is 0.2. How many groups?”",
         student="“There are 5 groups of 0.2 in 1.”",
         steps="1. The strip is 1: 10 tenths. 2. Ring 2 tenths at a time. 3. Count the groups: 5.",
-        ell="Point to one group: “0.2”. Count groups aloud.", tier2="Real tenths strip; colour each group.",
+        ell="Point to one group: “0.2”. Count groups aloud.", tier2="Real tenths strip; color each group.",
         watch="Answering 0.5 or 0.2. “We count groups: whole numbers.”"),
     _gd(point="12 tenths ÷ 3 tenths = 12 ÷ 3.", say="“1.2 is 12 tenths.”",
         student="“There are 4 groups of 0.3 in 1.2.”",
@@ -170,7 +170,7 @@ for p, g in zip(L["ido"], [
         watch="Only × 10 the divisor (3.6 ÷ 4 = 0.9). “Both numbers, or the answer changes.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="48 hundredths in groups of 12: 4.", say="“How many colour groups?”",
+    _gd(point="48 hundredths in groups of 12: 4.", say="“How many color groups?”",
         ell="Frame: “There are 4 groups of 0.12 in 0.48.”", tier2="Count squares in one group first: 12.",
         watch="Writing 0.04. “Count the groups: 4.”"),
     _gd(point="2 halves in 1, so 4 in 2.", say="“How many halves in 1 whole?”",
@@ -188,15 +188,15 @@ for p, g in zip(L["youdo"], [
         steps="1. Look at the groups on the strip. 2. Count them. 3. Write 2.",
         tell="“Count the groups, not the small boxes.”",
         ell="Frame: “There are 2 groups of 0.5 in 1.”", tier2="Point to each group and count.",
-        watch="Writing 5 or 0.5. “How many coloured groups?”"),
+        watch="Writing 5 or 0.5. “How many colored groups?”"),
     _gd(point="0.8 ÷ 0.2 = 4 groups.",
         steps="1. 0.8 = 8 tenths. 2. Groups of 2 tenths. 3. Count: 4.",
         tell="“Each group is 0.2. Count the groups.”",
         ell="Frame: “There are 4 groups of 0.2 in 0.8.”", tier2="Ring the groups with a pencil.",
         watch="Writing 0.4. “Count groups: whole numbers.”"),
     _gd(point="0.36 ÷ 0.12 = 3 groups.",
-        steps="1. Each colour is 12 hundredths. 2. Count the colour groups. 3. Write 3.",
-        tell="“Look at the colours. Count each group once.”",
+        steps="1. Each color is 12 hundredths. 2. Count the color groups. 3. Write 3.",
+        tell="“Look at the colors. Count each group once.”",
         ell="Frame: “There are 3 groups of 0.12.”", tier2="Count squares in one group first.",
         watch="Writing 36. “Count the groups, not the squares.”"),
     _gd(point="★★ × 10 both: 27 ÷ 9 = 3.",

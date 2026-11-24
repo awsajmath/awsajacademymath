@@ -117,7 +117,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 L["learn_guide"] = _gd(point="The remainder is what is left over, and it is less than the divisor.",
                        ell="Pre-teach 3 words: remainder, divisor, r. Gesture: hands around a group, one finger for a leftover.",
                        student="“23 divided by 4 is 5 remainder 3.” Rehearse: choral, partner, alone.",
-                       tier2="Counters in rings. Colour the remainder orange.")
+                       tier2="Counters in rings. Color the remainder orange.")
 for p, g in zip(L["prereq"], [
     _gd(point="Short division, no remainder.", say="“One place at a time.”",
         ell="Frame: “848 divided by 4 is ___.”", tier2="DMSB card.",

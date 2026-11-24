@@ -1,7 +1,7 @@
 """Shared drawings for the G2 W13 number line lessons (WRM Y3 Autumn Block 1 Steps 3 and 11, and the custom CCSS
 lesson Add and subtract within 100 on a number line). One big, clean number line drawer: equally spaced marks
 (taller marks every `major`), labels, write-in boxes under marks, arrows with boxes above, red halfway marks,
-blue span brackets, start dots and labelled jump arcs (+10, +1, -10, -1). Not a lesson (leading underscore)."""
+blue span brackets, start dots and labeled jump arcs (+10, +1, -10, -1). Not a lesson (leading underscore)."""
 import svg
 from svg import _svg
 from lessons import BOX, SBOX

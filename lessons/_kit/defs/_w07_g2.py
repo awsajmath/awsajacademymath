@@ -6,7 +6,7 @@ auto-loading).
   round those 10. A piece that was exchanged away stays as a dashed, crossed-out ghost.
 - colm(): the written column method on an H T O grid: crossed digits and small new digits for an exchange in
   subtraction, small carried digits under the answer in addition, empty boxes to write in.
-- enl(): an empty number line with only the numbers that matter, and labelled jumps (complements, estimates).
+- enl(): an empty number line with only the numbers that matter, and labeled jumps (complements, estimates).
 - tally(), frac_pic(): small warm-up pictures."""
 import svg
 from lessons import BOX, SBOX
@@ -206,7 +206,7 @@ def side(*pics, gap=34):
 
 # ------------------------------------------------------------------ empty number line
 def enl(points, jumps=(), Wd=620, dots=(), lab=None, boxes=(), arrows=()):
-    """an empty number line: marks only at `points` (spaced by value), each labelled (lab = {value: text};
+    """an empty number line: marks only at `points` (spaced by value), each labeled (lab = {value: text};
     a value in `boxes` gets an empty box instead). jumps = (a, b, text): arcs above, text None = a box."""
     lo, hi = min(points), max(points)
     L, R = 40, Wd - 40

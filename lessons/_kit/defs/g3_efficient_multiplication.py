@@ -2,7 +2,7 @@
 Sources: WRM Y4 Spring Block 1 Step 15 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Numbers are made smaller for Grade 3 (teens × 1-digit and facts to 10 × 10): the same methods
 (partition, adjust from a known fact, double, double and halve, ×10 then halve). Pictures are redrawn: counter arrays
-split into coloured parts or with columns crossed out, speech bubbles and a double-and-halve diagram."""
+split into colored parts or with columns crossed out, speech bubbles and a double-and-halve diagram."""
 from lessons import SBOX, BOX, choices, lines, _gd
 from defs._w07_g3 import arr, talk, dh, chain, row
 

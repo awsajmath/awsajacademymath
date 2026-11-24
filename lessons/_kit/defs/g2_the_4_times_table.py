@@ -209,7 +209,7 @@ for p, g in zip(L["prereq"], [
         ell="Read “6 times 2” as “6 groups of 2”. Frame: “6 groups of 2 is ___.”",
         tier2="Count in 2s on fingers: 2, 4, 6, 8, 10, 12.",
         watch="Writing 8 (6 + 2). Response: “Times means groups. 6 groups of 2. Count in 2s.”",
-        stuck="Gate: the 4s build on the 2s. If the 2s are not secure, practise the 2s first."),
+        stuck="Gate: the 4s build on the 2s. If the 2s are not secure, practice the 2s first."),
     _gd(point="Read an array: rows times the number in each row.", say="“How many rows? How many in each row?”",
         ell="Point: “row” (across), then count. Students point and repeat.",
         tier2="Cover all but one row with paper; reveal one row at a time and count on in 4s.",

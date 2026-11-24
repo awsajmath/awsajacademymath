@@ -119,7 +119,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 L["learn_guide"] = _gd(point="Two partial products: ones row, then tens row with a placeholder 0, then add.",
                        ell="Pre-teach 3 words: partial product, placeholder, exchange. Point to each row as you say it.",
                        student="“First I multiply 23 by 1 one. Then I multiply 23 by 3 tens. I add 23 and 690.” Rehearse: choral, partner, alone.",
-                       tier2="Area model beside every column problem. Colour the ones row and the tens row.")
+                       tier2="Area model beside every column problem. Color the ones row and the tens row.")
 for p, g in zip(L["prereq"], [
     _gd(point="Multiply by a multiple of 10.", say="“7 × 3 = 21, so 7 × 3 tens = 21 tens.”",
         ell="Frame: “7 times 30 is ___.”", tier2="Place value chart: 21 tens.",
@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="2-digit × 1-digit with an exchange.", say="“7 × 3 = 21. Write 1, exchange 2 tens.”",
         ell="Frame: “47 times 3 is ___.”", tier2="Squared paper, one digit per square.",
         watch="Writing 121. Response: “Add the 2 tens you exchanged.”",
-        stuck="Gate: if this is not secure, practise 2-digit × 1-digit on squared paper first."),
+        stuck="Gate: if this is not secure, practice 2-digit × 1-digit on squared paper first."),
     _gd(point="Add the partial products.", say="“Line up ones with ones.”",
         ell="Frame: “84 plus 560 is ___.”", tier2="Squared paper.",
         watch="Lining up 84 under 56. Response: “Ones under ones.”"),
@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Area model rows = column method rows.", say="“What is the value of the 2 in 21?”",
         student="“First I multiply 32 by 1 one. Then I multiply 32 by 2 tens.”",
-        ell="Point to each area box as you say its product.", tier2="Colour the ones row blue and the tens row orange.",
+        ell="Point to each area box as you say its product.", tier2="Color the ones row blue and the tens row orange.",
         steps="1. 32 × 1 = 32. 2. Placeholder 0. 3. 32 × 2 tens = 640. 4. 32 + 640 = 672.",
         watch="Writing 64 in the tens row. Response: “2 tens: placeholder 0 first, so 640.”"),
     _gd(point="Exchange in the ones row.", say="“3 × 6 = 18. Write 8, exchange 1 ten.”",

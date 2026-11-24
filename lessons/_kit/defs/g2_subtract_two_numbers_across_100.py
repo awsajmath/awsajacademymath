@@ -22,7 +22,7 @@ L = dict(
         dict(low=dict(q=f'How many corners does a circle have? {SBOX}', a="0", slide="How many corners does a circle have?"),
              high=dict(q=f'How many faces does a triangular prism have? {SBOX}', a="5 (2 triangles and 3 rectangles)",
                        slide="How many faces does a triangular prism have?")),
-        dict(low=dict(q=f'We measure juice in:{choices(["litres", "metres"])}', a="litres", slide="We measure juice in litres or metres?"),
+        dict(low=dict(q=f'We measure juice in:{choices(["liters", "meters"])}', a="liters", slide="We measure juice in liters or meters?"),
              high=dict(q=f'A cup of water holds about:{choices(["200 ml", "200 l"])}', a="200 ml", slide="A cup of water holds about 200 ml or 200 l?")),
         dict(low=dict(q=f'10 × 6 = {SBOX}', a="60", slide="10 × 6 = ___"),
              high=dict(q=f'4 bags. 5 dates in each bag. How many dates? {SBOX}', a="20", slide="4 bags. 5 dates in each bag. How many dates?")),

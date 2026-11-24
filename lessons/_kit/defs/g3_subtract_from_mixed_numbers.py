@@ -194,7 +194,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Across a whole in a story: 3 3/5 m.",
         steps="1. Write 4 2/5 − 4/5. 2. Take 2/5 to reach 4. 3. Take 2/5 more: 3 3/5. 4. Write “The plank is 3 3/5 m long.”",
         tell="“Cuts off means take away. Check if there are enough fifths.”",
-        ell="Pre-teach “plank”, “cuts off” and “m (metres)” with a picture and a chopping gesture.",
+        ell="Pre-teach “plank”, “cuts off” and “m (meters)” with a picture and a chopping gesture.",
         tier2="Use the bars: cross out 2 fifths, then 2 fifths from a full bar.",
         watch="Writing 4 2/5 − 4/5 = 4 2/5 (impossible). Response: “Break a whole into fifths.”"),
     _gd(point="★★★ Partition the fraction to reach a whole.",

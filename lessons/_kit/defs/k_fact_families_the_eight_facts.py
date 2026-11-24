@@ -1,7 +1,7 @@
 """Kindergarten · Fact families - the eight facts.
 Sources: WRM Y1 Autumn Block 2 Step 13 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: part-whole models, rows of pictures,
-two-colour counters and digit cards, big and uncluttered for SPED/ELL Kindergarten students.
+two-color counters and digit cards, big and uncluttered for SPED/ELL Kindergarten students.
 Note: on this site the step comes before "Subtraction - find a part", so the minus sign is introduced here gently,
 always read off the part-whole model (whole first)."""
 import svg
@@ -146,7 +146,7 @@ L["guide"] = {
     "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 7: all 8 facts. 2 + 5 = 7, 5 + 2 = 7, 7 = 2 + 5, 7 = 5 + 2, 7 {M} 2 = 5, 7 {M} 5 = 2, 5 = 7 {M} 2, 2 = 7 {M} 5. Shows: writes all 8 with the whole placed correctly.</li><li>8 {M} 3 = 5 so 3 {M} 8 = 5: False. Shows: knows subtraction does not swap.</li></ul>
 <h4>Show call</h4><p>Bag and cup: 5 counters split between a bag and a cup. “Write 8 number sentences for your split. How do you know you have them all?”</p>""",
     "Sheet": f"""<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-colour counters, cubes and + / {M} / = cards on the tables.</p>""",
+<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-color counters, cubes and + / {M} / = cards on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: point along a 0 to 20 number track for order; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
@@ -164,7 +164,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="One part-whole model gives 8 facts: 4 add, 4 subtract.",
                        ell="Pre-teach 3 words only: whole, part, fact family. Point to the model as you say each; students repeat.",
                        student="“___ is a part, ___ is a part and ___ is the whole.” Rehearse: choral, partner, on your own.",
-                       tier2="Keep a part-whole mat with counters on the desk; read every fact off the model. Colour the whole one colour, the parts another.",
+                       tier2="Keep a part-whole mat with counters on the desk; read every fact off the model. Color the whole one color, the parts another.",
                        watch=f"Flipping subtraction like addition. Say: “Add facts can swap. Subtract facts can not: the whole comes first, before the {M}.”")
 for p, g in zip(L["ido"], [
     _gd(point=f"2 add facts and 2 subtract facts from one picture. The {M} means take away.",
@@ -193,7 +193,7 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing with Tiny because the numbers match. Say: “Check: is the whole in the right place?”"),
     _gd(point="Read subtract facts off a picture: cover a part.", say="“What is the whole? Take away the red. How many are left?”",
         student=f"“7 {M} 4 = 3.”", ell="Gesture: cover the red counters with your hand, say “take away 4”.",
-        tier2="Real counters: 4 red, 3 yellow. Remove one colour at a time.",
+        tier2="Real counters: 4 red, 3 yellow. Remove one color at a time.",
         watch=f"Writing 4 {M} 7. Say: “7 is all of them. Start with 7.”"),
     _gd(point="A fact family has 8. Find the 4 whole-first facts.", say="“How many facts are there? How many more do we need?”",
         student="“There are 4 more: 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8.”", ell="Count the facts aloud together: 1, 2, 3, 4.",

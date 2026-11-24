@@ -98,7 +98,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A crosses out or points; partner B says “___ fifths subtract ___ fifths is ___ fifths”; swap.</p>
 <h4>Watch for</h4><ul><li><b>Seeing only take away:</b> show the cross-out bar and the compare bars side by side.</li><li><b>Dropping the denominator:</b> forced choice “Does the denominator change: yes or no?”</li></ul>
 <h4>If stuck</h4><p>Simpler numbers (7/8 − 1/8); cover all but the current calculation.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and coloured pencils on the tables.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: subtract numerators, keep the denominator, shown on a bar. Leave the number line and ★★★ reasoning until proper-fraction subtraction is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7/9 − 5/9 = 2/9. Shows: subtract numerators, keep the denominator.</li><li>11/6 − 5/6 = 6/6 = 1. Shows: counting back from an improper fraction.</li></ul>
 <h4>Show call</h4><p>Tiny's 7/10 − 4/10 = 3. “Do you agree? Explain.” (No: 3/10.)</p>""",
@@ -173,7 +173,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Shade, then cross out.",
         steps="1. Shade 7 parts. 2. Cross out 4 of the shaded parts. 3. Count shaded parts with no cross: 3. 4. Write 3/9.",
         tell="“Shade first. Then cross out from the parts you shaded.”",
-        ell="Teach “shade” (colour in) and “cross out” (X). Students do the gestures.",
+        ell="Teach “shade” (color in) and “cross out” (X). Students do the gestures.",
         tier2="Shade 7 parts first, then cross out 4 of them.",
         watch="Shading 4 and crossing out 7. Response: “Shade the first fraction, 7/9. Then cross out 4 of those.”"),
     _gd(point="★★ Difference with two bars.",

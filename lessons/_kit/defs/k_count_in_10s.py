@@ -43,7 +43,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Use the bead string. Count in 10s.", svg=beads(5, s=22, per=2), work=fr("10, 20, {B}, {B}, {B}"), a="10, 20, 30, 40, 50",
-             notes="DO: Touch each colour block. SAY: 'Each colour is 10 beads. I count the tens: 10, 20, 30, 40, 50.' Do not count the beads in 1s."),
+             notes="DO: Touch each color block. SAY: 'Each color is 10 beads. I count the tens: 10, 20, 30, 40, 50.' Do not count the beads in 1s."),
         dict(prompt="How many counters?", svg=tfn(40, cell=30, per=2), work=frs("I have {B} full ten frames.", "I have {B} in total."), a="4 full ten frames. 40 in total.",
              notes="DO: Touch each full frame. SAY: '10, 20, 30, 40. I have 4 full ten frames. I have 40 in total.' ASK: 'Is it 4 or 40?' (4 frames, 40 counters)."),
         dict(prompt="How many bread rolls?", svg=rows10(3, s=30), work=fr(GRP), a="3 groups of 10. 30 altogether.",
@@ -118,9 +118,9 @@ L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups i
                        student="“There are ___ groups of 10. There are ___ altogether.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill real ten frames from bags of 10, touch each frame as you say the ten.")
 for p, g in zip(L["ido"], [
-    _gd(point="A bead string shows tens in colour blocks.", say="“Each colour is 10 beads.”", student="“10, 20, 30, 40, 50.”",
+    _gd(point="A bead string shows tens in color blocks.", say="“Each color is 10 beads.”", student="“10, 20, 30, 40, 50.”",
         ell="Touch each block as students chant.", tier2="Students use a real bead string or 5 tens rods.",
-        watch="Counting every bead. Response: “Count the colour blocks. Each one is 10.”"),
+        watch="Counting every bead. Response: “Count the color blocks. Each one is 10.”"),
     _gd(point="4 full ten frames is 40, not 4.", say="“I have 4 full ten frames. I have 40 in total.”", student="“I have 4 full ten frames. I have 40 in total.”",
         ell="Point and say “frames” for 4, “counters” for 40.", tier2="Forced choice: “Is it 4 or 40?”",
         watch="Writing 4 in both boxes. Response: “4 frames. Each is 10. 10, 20, 30, 40.”"),
@@ -161,7 +161,7 @@ for p, g in zip(L["youdo"], [
         watch="Saying no (5 bags is less than 40). Response: “Each bag is 10. Count in 10s.”", reveals="Uses counting in 10s to compare. Skip if overloaded."),
     _gd(point="★★★ Spot the mistake: frames are tens.", ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. There are 30.”",
         tier2="Count one frame in 1s to show it is 10.", steps="1. Count the frames: 3. 2. Each frame is 10. 3. 10, 20, 30. 4. Circle No, write 30.",
-        tell="“Tiny counted the frames, not the counters.”", watch="Agreeing with Tiny. Response: “How many counters in one frame?”", reveals="Unitises a ten. Skip if overloaded."),
+        tell="“Tiny counted the frames, not the counters.”", watch="Agreeing with Tiny. Response: “How many counters in one frame?”", reveals="Unitizes a ten. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Count back in 10s on a track.", reveals="30, 20. Students who write 49, 48 need tomorrow's pre-teach.", ell="Read the question aloud.",

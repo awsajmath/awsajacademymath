@@ -71,7 +71,7 @@ L = dict(
         dict(prompt="Draw the arrows. Work out 380 ÷ 10².",
              svg=pv_shift("380", -2, op="÷ 10²", show=False, arrows=False),
              work=S("380 ÷ 10² = □"), a="3.8",
-             notes="ASK: “10² is?” 100. “Which way, and how many places?” Right, 2. Partners draw arrows from the 3 and the 8. “The grey 0 only held a place.” 3.8."),
+             notes="ASK: “10² is?” 100. “Which way, and how many places?” Right, 2. Partners draw arrows from the 3 and the 8. “The gray 0 only held a place.” 3.8."),
         dict(prompt="Complete. Explain the pattern.",
              svg=ex_lines(["450 ÷ 10", P("1"), "=", None], ["450 ÷ 10", P("2"), "=", None], ["450 ÷ 10", P("3"), "=", None]),
              work=lines(1), a="45, 4.5, 0.45. Each time the exponent goes up by 1, the digits move 1 more place right.",

@@ -1,6 +1,6 @@
 """Shared drawings and frames for the Kindergarten W09 lessons (WRM Y1: Spring B3 Step 8 1 more, 1 less;
 Summer B1 Step 2 Count in 10s; Summer B4 Steps 1, 2, 4 Count from 50 to 100, Tens to 100, The number line to 100).
-Not a lesson (name starts with _). Big, simple, organised pictures for SPED/ELL Kindergarten:
+Not a lesson (name starts with _). Big, simple, organized pictures for SPED/ELL Kindergarten:
 ten frames in rows, base 10 (vertical tens, ones in pairs), big number tracks, a 1 less | Number | 1 more table,
 trays of 10 and hundred-square windows."""
 import svg
@@ -145,7 +145,7 @@ def trays(n, kind="muffin", s=30, per=3):
 
 
 def beads(tens, s=16, per=None):
-    """a bead string of `tens` tens, colours swap every 10 (red, white). per = tens on each string (rows)."""
+    """a bead string of `tens` tens, colors swap every 10 (red, white). per = tens on each string (rows)."""
     per = per or tens
     rows = (tens + per - 1) // per
     W = per * 10 * s + 16

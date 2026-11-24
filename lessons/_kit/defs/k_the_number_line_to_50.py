@@ -111,7 +111,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A reads the first number, last number and step. B counts on to the arrow or box. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Circles 23 as less than 23:</b> “Is 23 less than itself?”</li><li><b>Says the arrows differ:</b> “Read each line. Which number is each arrow on?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 50 number line on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: label lines in 1s and in 10s on the marks. Leave Max's number and Tiny (★★★) until labelling is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: label lines in 1s and in 10s on the marks. Leave Max's number and Tiny (★★★) until labeling is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>32, 33, 34: labels a 1s line on the marks.</li><li>20, 30 and 10s: reads a 10s step.</li></ul>
 <h4>Show call</h4><p>Show a 20 to 30 line with an arrow on the middle mark. “What number is it? How do you know?” (25: count on from 20.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>

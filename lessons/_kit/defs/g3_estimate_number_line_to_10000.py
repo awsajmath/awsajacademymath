@@ -1,7 +1,7 @@
 """G3 · Estimate on a number line to 10,000.
 Sources: WRM Y4 Autumn Block 1 Step 10 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn large: the midpoint is a tall red mark
-labelled 'halfway' (rline, defs/_g3_rounding.py); marked lines use nline (defs/_g3_place_value.py)."""
+labeled 'halfway' (rline, defs/_g3_rounding.py); marked lines use nline (defs/_g3_place_value.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_place_value import nline, write
@@ -45,7 +45,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="What is the midpoint of the number line?", svg=rline(0, 100, 2, labels=[0, 100], half_box=True),
              work=f'<p class="frame">100 ÷ 2 = {BOX}</p>', a="50 (100 ÷ 2)",
-             notes="DO: Fold a paper strip labelled 0 and 100 in half. SAY: 'The fold is the midpoint. It is halfway. 100 ÷ 2 = 50.' Students say: 'The midpoint of the number line is 50.' SAY: 'Bigger lines work the same way: end ÷ 2.'"),
+             notes="DO: Fold a paper strip labeled 0 and 100 in half. SAY: 'The fold is the midpoint. It is halfway. 100 ÷ 2 = 50.' Students say: 'The midpoint of the number line is 50.' SAY: 'Bigger lines work the same way: end ÷ 2.'"),
         dict(wide=True, prompt="Estimate the number the arrow is pointing to.", svg=nline(0, 10000, 10, labels=[0, 5000, 10000], arrows=[(1500, None)], W=W),
              work=ABOUT, a="about 1,500 (halfway between 1,000 and 2,000)",
              notes="ASK: 'What is each interval?' (1,000). Count the jumps: 1,000. 'The arrow is past 1,000 but not at 2,000. It is about halfway.' Half of 1,000 is 500, so about 1,500. SAY: 'We need about, not exactly.'"),
@@ -133,7 +133,7 @@ L["learn_guide"] = _gd(point="Find the midpoint first, then the quarter points, 
                        tier2="Model with a paper strip: fold it to show the midpoint, fold again for the quarters. Keep the folded strip visible.")
 for p, g in zip(L["ido"], [
     _gd(point="Midpoint = end ÷ 2, on a small line first: 100 ÷ 2 = 50.", say="“The fold is the midpoint. 100 ÷ 2 = 50.”", student="“The midpoint of the number line is 50.”",
-        ell="Point to the red halfway mark; students echo “midpoint, halfway”.", tier2="Fold a real strip labelled 0 and 100.", watch="Writing 5 or 10. Response: “Half of 100. 50 + 50 = 100.”"),
+        ell="Point to the red halfway mark; students echo “midpoint, halfway”.", tier2="Fold a real strip labeled 0 and 100.", watch="Writing 5 or 10. Response: “Half of 100. 50 + 50 = 100.”"),
     _gd(point="Estimate between marks: about halfway between 1,000 and 2,000, so about 1,500.", say="“Past 1,000, not yet 2,000. About halfway.”",
         student="“It is about 1,500.”", ell="Teach “about” with a gesture (wobbling hand).", tier2="Cover all but 1,000 to 2,000.",
         watch="Wanting the exact number. Response: “We only need about. 1,400 or 1,600 is fine too.”"),
@@ -153,7 +153,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Midpoint of 0 to 1,000 is 500.", steps="1. Read the end: 1,000. 2. Halve it: 1,000 ÷ 2. 3. Write it in the red box.", tell="“The red mark is halfway.”",
-        ell="Say: “The midpoint is ___.”", tier2="Fold a strip labelled 0 and 1,000.", watch="Writing 50. Response: “500 + 500 = 1,000.”"),
+        ell="Say: “The midpoint is ___.”", tier2="Fold a strip labeled 0 and 1,000.", watch="Writing 50. Response: “500 + 500 = 1,000.”"),
     _gd(point="Count the jumps of 1,000 to estimate.", steps="1. Each interval: 10,000 ÷ 10 = 1,000. 2. Count the jumps to the arrow. 3. Say an “about” number.",
         tell="“Count the gaps from 0.”", ell="Frame: “It is about ___.”", tier2="Touch each mark and count in 1,000s.", watch="Writing 3. Response: “Each jump is 1,000.”"),
     _gd(point="Less than the midpoint is left; more is right.", steps="1. The midpoint is 5,000. 2. Is the number less or more? 3. Less: left. More: right.",
@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
         tell="“Think: is the arrow near 0 or near 10,000?”", student="“Huan is realistic. The arrow is nearly at 10,000.”", ell="Frame: “___ is realistic because ___.”",
         tier2="Forced choice first: “Is the arrow nearer 0 or nearer 10,000?”", watch="Choosing Sam because 900 and 9,000 look alike. Response: “Is 900 more or less than the midpoint 5,000?”", reveals="Sense of size on the line."),
     _gd(point="★★★ The midpoint tells you the end: 3,000 + 3,000 = 6,000.", steps="1. 3,000 is the midpoint. 2. The end is double: 3,000 + 3,000.",
-        tell="“The end is not always 10,000.”", ell="Frame: “The midpoint is ___, so the end is ___.”", tier2="Fold a strip with the fold labelled 3,000.",
+        tell="“The end is not always 10,000.”", ell="Frame: “The midpoint is ___, so the end is ___.”", tier2="Fold a strip with the fold labeled 3,000.",
         watch="Writing 10,000 or 4,000. Response: “The middle is 3,000. Same again to the end.”", reveals="Reasoning from the midpoint. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

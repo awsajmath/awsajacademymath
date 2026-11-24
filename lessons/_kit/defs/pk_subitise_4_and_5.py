@@ -1,4 +1,4 @@
-"""PK4 · Subitise 4 and 5.
+"""PK4 · Subitize 4 and 5.
 Sources: WRM Reception Autumn Block 5 (1, 2, 3, 4, 5) Step 2: the teaching slides (dot plates: How many dots? Show the
 number on your fingers; match the numerals 4 and 5 to the plates; find a partner with the same plate), the step page
 (notes and guidance, key questions, sentence stems, adult-led activities: buttons on a five frame, dot plates and
@@ -21,17 +21,18 @@ L = dict(
     id="PK_Subitise_4_and_5", warm_h=30, check_h=46,
     tools=["dots", "tenframe", "counters", "timer"],
     grade="PK4",
-    title="Subitise 4 and 5",
+    title="Subitize 4 and 5",
+    slug="pk-subitise-4-and-5",  # keep live URL after US spelling title change
     ican="I can see 4 and 5 without counting.",
     ccss="K.CC.B.5",
     wrm="WRM Reception · Autumn Block 5 · Step 2",
     warm_domains=["Shapes", "Sorting"],
     warm=[
-        dict(low=dict(q=f'Colour the <b>triangles</b>.{V(choose(["triangle", "circle", "triangle"], s=70, col="white", write=False))}', a="the first and the last shape", slide="Colour the triangles."),
+        dict(low=dict(q=f'Color the <b>triangles</b>.{V(choose(["triangle", "circle", "triangle"], s=70, col="white", write=False))}', a="the first and the last shape", slide="Color the triangles."),
              high=dict(q=f'Circle <b>all</b> the triangles.{V(choose(["tri_thin", "circle", "tile_down", "treeslice"], s=60, gap=16, col="white", write=False))}',
                        a="the thin triangle and the upside-down triangle", slide="Circle all the triangles.")),
-        dict(low=dict(q=f'Circle the ball that is a <b>different</b> colour.{V(choose(["ball", "ball", "ball", "ball"], s=60, gap=16, col=["#d33", "#d33", "#2f6fd1", "#d33"], write=False))}',
-                      a="the blue ball (third)", slide="Circle the ball that is a different colour."),
+        dict(low=dict(q=f'Circle the ball that is a <b>different</b> color.{V(choose(["ball", "ball", "ball", "ball"], s=60, gap=16, col=["#d33", "#d33", "#2f6fd1", "#d33"], write=False))}',
+                      a="the blue ball (third)", slide="Circle the ball that is a different color."),
              high=dict(q=f'Circle <b>all</b> the red things.{V(choose(["apple", "banana", "car", "pear"], s=60, gap=16, write=False))}',
                        a="the apple and the car", slide="Circle all the red things.")),
     ],
@@ -40,16 +41,16 @@ L = dict(
         dict(q=f'How many cars? Touch and count.{V(line_of("car", 4, s=70, gap=24))}', a="4", slide="How many cars? Touch and count."),
     ],
     intro=dict(
-        vocab=[("subitise", "see how many in a flash"), ("without counting", "no touching, no saying 1, 2, 3"), ("arrangement", "how the dots are placed")],
+        vocab=[("subitize", "see how many in a flash"), ("without counting", "no touching, no saying 1, 2, 3"), ("arrangement", "how the dots are placed")],
         svg=side(caption(P("4sq", 150), "4"), caption(P("4line", 150), "4"), caption(P("4T", 150), "4"), gap=50),
         rule="I can see how many without counting. 4 can look different and still be 4.",
-        stem="I can see ___ without counting. I can subitise ___.",
+        stem="I can see ___ without counting. I can subitize ___.",
     ),
     ido=[
         dict(prompt="How many dots? Show me on your fingers.", svg=side(P("4sq", 240), hand(4, 200), gap=80),
              a="4. “I can see 4 without counting.”",
              notes="DO: Show a real paper plate with 4 dots like a dice for 2 seconds, then hide it. SAY: 'How many dots? Don't count. Show me on your fingers.' "
-                   "Show the slide. SAY: 'I saw 2 at the top and 2 at the bottom. That is 4. I did not count. I can subitise 4.' Children show 4 fingers. All say: 'I can see 4 without counting.'"),
+                   "Show the slide. SAY: 'I saw 2 at the top and 2 at the bottom. That is 4. I did not count. I can subitize 4.' Children show 4 fingers. All say: 'I can see 4 without counting.'"),
         dict(prompt="How many dots now?", svg=side(P("5line", 260), hand(5, 200), gap=70),
              a="5. A line of 5 dots.",
              notes="Flash a plate with 5 dots in a line, then hide it. SAY: 'A line is harder. I saw 3 and 2 more. That is 5.' Show the slide. "
@@ -72,7 +73,7 @@ L = dict(
                    "The class checks: 'Is it 4? Show me on your fingers.' Use plates of 1 to 5 in new arrangements; repeat with 4 or 5 children."),
     ],
     youdo=[
-        dict(stars=1, prompt="Colour the plate with 4 dots.", svg=_w(side(P("4diam", 160), P("5dice", 160), gap=40)),
+        dict(stars=1, prompt="Color the plate with 4 dots.", svg=_w(side(P("4diam", 160), P("5dice", 160), gap=40)),
              a="the first plate (4 dots)"),
         dict(stars=1, prompt="Match each plate to the hand.", svg=match([P("5cross", 160), P("3line", 160)], [hand(3, 140), hand(5, 140)], gap=40),
              a="the cross of 5 to 5 fingers, the line of 3 to 3 fingers"),
@@ -97,10 +98,10 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 4 is not always the dice square. 4 in a line, an L or a T is still 4; 5 in a line or a pyramid is still 5.</div>
 <h4>Key model</h4><p>Paper dot plates flashed for 2 seconds, then hidden. Fingers show the number.</p>
 <h4>Avoid</h4><p>Leaving the plate up so children count one by one. Numbers past 5. Writing numerals.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle or colour. Rotate: shapes, sorting.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle or color. Rotate: shapes, sorting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>See 3 dots in a flash and show 3 fingers.</li><li>Touch and count 4 cars.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise 3, pause. Flash plates of 1, 2 and 3 only, then build to 4 with the dice pattern.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subitise</b> = see how many in a flash</li><li><b>without counting</b> = no touching, no 1, 2, 3</li><li><b>arrangement</b> = how the dots are placed</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot subitize 3, pause. Flash plates of 1, 2 and 3 only, then build to 4 with the dice pattern.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subitize</b> = see how many in a flash</li><li><b>without counting</b> = no touching, no 1, 2, 3</li><li><b>arrangement</b> = how the dots are placed</li></ul>
 <h4>Teacher words</h4><ul><li>“How many? Show me on your fingers.”</li><li>“How did you see it?”</li><li>“Where are the 2? Where are the 3?”</li></ul>
 <h4>Routine</h4><p>Flash, hide, fingers up, say how you saw it, then count once to check.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Flash 4 like a dice: 2 and 2.</li><li>Flash 5 in a line: 3 and 2.</li><li>Show the hand with the same number.</li></ol>
@@ -112,11 +113,11 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Cover both plates. Show the 4 plate for 2 seconds: child shows 4 fingers. Then the 5 plate: 5 fingers.</li><li>If time: “How did you see it?”</li></ul>
 <h4>Show call</h4><p>Show 2 plates of 5 in different arrangements. “Are they the same number? How do you know?” A child says the groups they see.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“I can see ___ without counting.” “I can subitise ___.” “I saw ___ and ___.”</p><h4>Support</h4><p>Counters on a five frame to copy the plate, then count once to check.</p>
+<h4>Sentence stems</h4><p>“I can see ___ without counting.” “I can subitize ___.” “I saw ___ and ___.”</p><h4>Support</h4><p>Counters on a five frame to copy the plate, then count once to check.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 2 slides and adult-led ideas (dot plates and fingers, buttons on a five frame, bean-bag swat on numeral cards, the missing picture card game); sheet ideas from the MW4K Counting and Cardinality and Counting on a Ten Frame sheets, redrawn. Materials: paper plates with 1 to 5 dots in different arrangements, numeral cards 1 to 5, bean bags, a five frame, buttons or counters.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
-                      tier2="Read every question aloud. Let children point before they colour. Help: trace each shape with a finger and count the corners; put real red and blue balls on the table and sort them.")
+                      tier2="Read every question aloud. Let children point before they color. Help: trace each shape with a finger and count the corners; put real red and blue balls on the table and sort them.")
 for p, g in zip(L["prereq"], [
     _gd(point="See 3 in a flash.", say="“Quick! How many? Show me.”", ell="Show 3 fingers and say “three” together.",
         tier2="Flash a real dice on 3 several times.",
@@ -124,10 +125,10 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count 4 objects, touching each once.", say="“How many cars?”", ell="Frame: “There are 4 cars.”",
         tier2="Move 4 toy cars into a line as you count.",
         watch="Touching a car twice. Response: “One number for each car.”",
-        stuck="Gate: if a child cannot subitise 3, flash plates of 1, 2 and 3 before the lesson."),
+        stuck="Gate: if a child cannot subitize 3, flash plates of 1, 2 and 3 before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="We can see small numbers without counting. 4 can look different and still be 4.",
-                       ell="Pre-teach 3 words: subitise (flash hands open and shut), without counting (finger on lips), arrangement (move counters around).",
+                       ell="Pre-teach 3 words: subitize (flash hands open and shut), without counting (finger on lips), arrangement (move counters around).",
                        student="“I can see ___ without counting.” Rehearse: choral, partner, on your own.",
                        tier2="Copy a plate with counters on a five frame, then say the number.")
 for p, g in zip(L["ido"], [
@@ -148,14 +149,14 @@ for p, g in zip(L["wedo"], [
     _gd(point="Match a numeral to a plate.", say="“Which number shows how many?”", student="“This plate shows 5.”",
         ell="Say the number word as you point to the card.", tier2="Forced choice: “4 or 5?”",
         watch="Joining straight across. Response: “How many dots? Find that number.”"),
-    _gd(point="Recognise a numeral to match a flash of dots.", say="“Throw to the number you see.”", student="“It is 4.”",
+    _gd(point="Recognize a numeral to match a flash of dots.", say="“Throw to the number you see.”", student="“It is 4.”",
         ell="Say the numbers 1 to 5 as you point to the floor cards.", tier2="Use only cards 3, 4 and 5 at first.",
         watch="Throwing to 5 for 4 dots. Response: “Show me on your fingers. Now find that number.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find the plate with 4.", ell="Frame: “This plate has 4 dots.”", tier2="Cover one plate, look at the other, then swap.",
-        steps="1. Look at a plate. 2. How many? 3. Is it 4? 4. Colour that plate.", tell="“Look, don't count. How many?”",
-        watch="Colouring the dice 5. Response: “Show me on your fingers. Is it 4 or 5?”"),
+        steps="1. Look at a plate. 2. How many? 3. Is it 4? 4. Color that plate.", tell="“Look, don't count. How many?”",
+        watch="Coloring the dice 5. Response: “Show me on your fingers. Is it 4 or 5?”"),
     _gd(point="Match dots to the same number of fingers.", ell="Frame: “3 dots, 3 fingers.”", tier2="Hold up your fingers next to each picture.",
         steps="1. Look at the plate. 2. How many dots? 3. Find the hand with that many fingers. 4. Draw a line.", tell="“Same number of dots and fingers.”",
         watch="Joining straight across. Response: “How many fingers on this hand?”"),

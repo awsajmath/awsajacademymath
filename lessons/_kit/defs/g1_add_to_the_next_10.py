@@ -154,7 +154,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Missing number in any place.", ell="Teach “=” as “is the same as”.", tier2="Cover all but one line.", steps="1. Find the 2-digit number. 2. Bond for its ones. 3. Write it.",
         tell="“Look out: the box can be first, and the ten can be on the left.”", watch="___ + 39 = 40: writing 11. Response: “Bond for 9 is 1.”"),
     _gd(point="★★★ The same bond each ten.", ell="Frame: “34 + 6 = 40.”", tier2="Use the hundred square: down one row each time.", steps="1. Max's ones are 4. 2. Keep 4 ones, next ten up: 34, 44, 54. 3. Add 6 each time.",
-        tell="“The ones stay 4. The tens go up.”", watch="Writing 35 + 6. Response: “Keep 4 ones.”", reveals="Generalises the bond. Skip if overloaded."),
+        tell="“The ones stay 4. The tens go up.”", watch="Writing 35 + 6. Response: “Keep 4 ones.”", reveals="Generalizes the bond. Skip if overloaded."),
     _gd(point="★★★ Check with the bond.", ell="Frame: “Sam is wrong. 56 + 4 = 60.”", tier2="Jump on the line.", steps="1. Ones: 6. 2. Bond for 6 is 4. 3. Circle No. 4. Write 4.",
         tell="“Check the ones digit.”", watch="Agreeing with Sam. Response: “56 + 5: jump it. Where do you land?”", reveals="Justifies with the bond. Skip if overloaded."),
 ]): p["guide"] = g

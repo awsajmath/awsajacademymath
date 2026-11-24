@@ -1,7 +1,7 @@
 """G3 · Round to the nearest 100.
 Sources: WRM Y4 Autumn Block 1 Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Rounding number lines are redrawn big and full width, with the
-halfway mark (…50) a tall red line labelled 'halfway' (rline, defs/_g3_rounding.py)."""
+halfway mark (…50) a tall red line labeled 'halfway' (rline, defs/_g3_rounding.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_rounding import rline

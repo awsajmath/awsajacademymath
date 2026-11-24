@@ -1,6 +1,6 @@
 """Shared drawings and frames for the G1 W10 lessons (WRM Y2 Autumn Block 2 Steps 11 to 13):
 subtract from a 10, subtract a 1-digit number from a 2-digit number (across a 10), 10 more, 10 less.
-Not auto-loaded (leading underscore). Big, organised pictures for SPED/ELL: ten frames, a ones number line that
+Not auto-loaded (leading underscore). Big, organized pictures for SPED/ELL: ten frames, a ones number line that
 stops on the ten, a 10 less | Number | 10 more chart and big hundred-square windows."""
 import svg
 from lessons import BOX, SBOX
@@ -36,8 +36,8 @@ def tf_take(full, take=0, cell=30, per=2, col=YEL):
 
 
 def bridge_line(lo, hi, hops=(), unit=40, ring=None, write=False, blank_labels=False):
-    """ones number line lo..hi, every number labelled. hops = [(from, to), ...] drawn as big blue arcs (backwards)
-    labelled with the size (−6). ring = a number circled (the ten). blank_labels: arcs without the size (to write)."""
+    """ones number line lo..hi, every number labeled. hops = [(from, to), ...] drawn as big blue arcs (backwards)
+    labeled with the size (−6). ring = a number circled (the ten). blank_labels: arcs without the size (to write)."""
     n = hi - lo
     y = 92
     W = n * unit + 36
@@ -123,7 +123,7 @@ def ml_table(rows, cw=118, h=50):
 
 def hwin(top_left, rows=3, cols=5, blanks=(), hi=None, cell=56, only=None):
     """a big window of the hundred square starting at `top_left` (a number in column 1..10).
-    blanks = numbers shown as empty cells; hi = {number: colour}; only = show just these numbers (others blank grey)."""
+    blanks = numbers shown as empty cells; hi = {number: color}; only = show just these numbers (others blank gray)."""
     hi = hi or {}
     body = ""
     for r in range(rows):

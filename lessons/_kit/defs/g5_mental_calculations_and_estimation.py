@@ -216,7 +216,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="57 + 35 = 92 with a strategy named.", reveals="Chooses and names a mental strategy.",
         ell="Read it aloud. Point to the strategy card.", tier2="Strategy card allowed. No other help.",
-        watch="A column method or no strategy named. Note it: practise naming strategies."),
+        watch="A column method or no strategy named. Note it: practice naming strategies."),
     _gd(point="790 − 210 ≈ 800 − 200 = 600.", reveals="Rounds to estimate.",
         ell="Read it aloud. Point to “≈”.", tier2="Allow a number line.",
         watch="Exact answer only (580). Note it: re-teach “estimate means round first”."),

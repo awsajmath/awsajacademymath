@@ -1,7 +1,7 @@
 """G2 · Reasoning about multiplication.
 Sources: WRM Y3 Spring Block 1 Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two arrays side by side,
-each labelled with its multiplication, so students compare by structure (same factors swapped, or the same
+each labeled with its multiplication, so students compare by structure (same factors swapped, or the same
 factor with more lots), and bar models for sharing the same whole into more or fewer parts."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
@@ -13,7 +13,7 @@ RED, BLUE, YEL, GRN = "#e04a3a", "#2f86d6", "#f2c300", "#3a9a4a"
 
 
 def label(s, text, size=26):
-    """a picture with its calculation written underneath, centred."""
+    """a picture with its calculation written underneath, centered."""
     W = max(_w(s), 14 * len(text) + 10)
     t = svg._svg(W, size + 12, f'<text x="{W/2}" y="{size+4}" {_F} font-size="{size}" font-weight="700" text-anchor="middle">{text}</text>')
     return svg.stack(_ctr(s, W), t, gap=8)
@@ -29,7 +29,7 @@ def _bottom(s, H):
 
 
 def compare(a, la, b, lb, gap=46):
-    """two pictures side by side, each labelled underneath, bottoms lined up."""
+    """two pictures side by side, each labeled underneath, bottoms lined up."""
     A, B = label(a, la), label(b, lb)
     H = max(_h(A), _h(B))
     return svg.side_by_side(_bottom(A, H), _bottom(B, H), gap=gap)
@@ -52,7 +52,7 @@ def bar(whole, n, w=300, h=46, show=True, color="#fdeebd"):
 
 
 def bars(whole, n1, n2, show=True, w=200):
-    """two bar models of the same whole, side by side, each labelled with its division."""
+    """two bar models of the same whole, side by side, each labeled with its division."""
     a = label(bar(whole, n1, w, show=show), f'{whole} ÷ {n1}', 24)
     b = label(bar(whole, n2, w, show=show), f'{whole} ÷ {n2}', 24)
     return svg.side_by_side(a, b, gap=40)
@@ -271,7 +271,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Are the factors swapped? Write =. 2. Is one factor the same? Compare the other. 3. Write the sign.",
         tell="“Look before you work it out. Check for swapped or same numbers.”",
         ell="Pre-teach “swapped” by swapping two cards. Students say “swapped” or “same” for each one.",
-        tier2="Highlight the matching factor on each line with a colour.",
+        tier2="Highlight the matching factor on each line with a color.",
         watch="Working out every fact in full. Response: “Which number is the same? Do you need to calculate?”"),
     _gd(point="★★ No shared factor: work out both or use a known fact (4 × 3 = 12 = 2 × 6).",
         steps="1. Check for swapped or same factors. 2. If none, work out each side. 3. Compare the totals.",

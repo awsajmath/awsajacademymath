@@ -124,7 +124,7 @@ for p, g in zip(L["prereq"], [
         tier2="Write the missing 10s under the marks first.", watch="Writing 7. Response: “Each interval here is 10. Count in 10s.”",
         stuck="Gate: if the 10s line is not secure, label a 0 to 100 line in 10s together before the lesson."),
     _gd(point="Count the intervals, not the marks.", say="“How many gaps from 30 to 40?”", ell="Teach “interval”: a gap. Frame: “There are ___ intervals.”",
-        tier2="Colour each gap as you count it.", watch="Writing 11 (counted the marks). Response: “Count the gaps between the marks.”"),
+        tier2="Color each gap as you count it.", watch="Writing 11 (counted the marks). Response: “Count the gaps between the marks.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Fill a 1s line from one 10 to the next.", say="“From 20 to 30 there are ten 1s.”", student="“After 22 comes 23.”",

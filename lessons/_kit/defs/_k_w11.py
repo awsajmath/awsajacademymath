@@ -14,7 +14,7 @@ def _w(s):
 
 
 def crow(a, b=0, empty=0, r=20, gap=48, write=False, split=False):
-    """a row of big counters: a red, then b yellow, then `empty` white circles (to colour).
+    """a row of big counters: a red, then b yellow, then `empty` white circles (to color).
     split=True leaves a gap between the red and the yellow part."""
     body, x = "", 4 + r
     for i in range(a + b + empty):
@@ -81,7 +81,7 @@ def bar(whole, a, b, w=320, h=60):
 def ladder(n, given=None, colour=False, r=17, gap=42, rows=None, cols=1, start=0):
     """all the bonds to n in order (n+0, n-1+1, ... 0+n): one row of n counters per bond,
     red then yellow (one more counter turned over each row), and its number sentence.
-    The first `given` rows show the sentence, the rest show boxes. colour=True: empty circles to colour."""
+    The first `given` rows show the sentence, the rest show boxes. color=True: empty circles to color."""
     rows = n + 1 if rows is None else rows
     given = rows if given is None else given
     rh, bw = 2 * r + 16, 40
@@ -116,7 +116,7 @@ def ladder(n, given=None, colour=False, r=17, gap=42, rows=None, cols=1, start=0
 
 
 def sums_grid(items, cols=3, w=118, h=62):
-    """a grid of number sentences (like the WRM 'colour the bonds' grid)."""
+    """a grid of number sentences (like the WRM 'color the bonds' grid)."""
     body = ""
     for i, t in enumerate(items):
         x, y = 4 + (i % cols) * w, 4 + (i // cols) * h

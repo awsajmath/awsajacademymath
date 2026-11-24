@@ -34,7 +34,7 @@ def _arrow(x1, y1, x2, y2, col="#222", sw=2.5):
 
 
 def _pair(cx, cy, a, b, fs):
-    """'a × b' centred at cx; None = an empty write-in box."""
+    """'a × b' centered at cx; None = an empty write-in box."""
     out = ""
     for x, v in ((cx - 40, a), (cx + 40, b)):
         if v is None:
@@ -196,7 +196,7 @@ def hgrid(cols=0, rows=0, n=None, cell=24, top_lab=None, side_lab=None, fill_c="
           over="#2E7D32", shade=None, write=False):
     """a 10 × 10 grid = 1 whole. cols = columns shaded blue (tenths), rows = rows shaded yellow,
     overlap drawn dark green with white dots. n = shade the first n squares (counted down columns).
-    shade = list of (count, colour) runs for n-style shading in groups."""
+    shade = list of (count, color) runs for n-style shading in groups."""
     ox, oy = 8 + (60 if side_lab else 0), 8 + (34 if top_lab else 0)
     body = ""
     runs = shade or ([(n, fill_c)] if n else [])
@@ -235,7 +235,7 @@ def _brace_top(x1, x2, y):
 # ---------------------------------------------------------------- tenths strip grouped
 def strip(total, group, unit_lab="0.1", cell=40, h=50, fs=18, cols=("#9ecbe8", "#fde3c0"), show_groups=True,
           whole_every=10):
-    """a strip of `total` small parts (tenths or hundredths), coloured in alternating groups of `group`;
+    """a strip of `total` small parts (tenths or hundredths), colored in alternating groups of `group`;
     a thick line after every whole (whole_every parts)."""
     body = ""
     ng = total // group
@@ -382,7 +382,7 @@ def price_tag(lines_, w=300, fs=24, title=None):
 
 
 def num_rows(rows, ring=(), cell=56, fs=26, lw=64, gapx=6):
-    """labelled rows of numbers in boxes: rows = [(label, [values; None = blank])]. ring = values ringed green."""
+    """labeled rows of numbers in boxes: rows = [(label, [values; None = blank])]. ring = values ringed green."""
     body = ""
     rh = cell + 14
     n = max(len(v) for _, v in rows)
@@ -404,5 +404,5 @@ def num_rows(rows, ring=(), cell=56, fs=26, lw=64, gapx=6):
 
 
 def LIST(label="", n=20):
-    """a labelled write-on line for a list of numbers."""
+    """a labeled write-on line for a list of numbers."""
     return f'<p class="frame" style="line-height:11mm">{label} {"_" * n}</p>'

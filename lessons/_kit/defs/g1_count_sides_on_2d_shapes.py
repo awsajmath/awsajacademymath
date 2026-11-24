@@ -289,7 +289,7 @@ for p, g in zip(L["ido"], [
         ell="Point and trace before explaining; students echo each count.", tier2="Hold a real tile of each shape while counting.", watch="Counting corners instead of sides: trace the line, not the point. Losing the start point: put a dot at the start corner."),
     _gd(point="Mark each side as you count it (Eva's strategy).", say="“Mark it so you do not count it twice.”", student="“I mark each side so I only count it once.”",
         ell="Pre-teach “mark” and “tricky”. Students make a small dash in the air as you mark each side.",
-        tier2="Give a paper copy of the shape to mark with a coloured pencil.",
+        tier2="Give a paper copy of the shape to mark with a colored pencil.",
         watch="Double-counting or skipping on a wonky shape. Response: “Mark each side once. Stop at your first mark.”", stuck="Place a counter on each side, then count the counters."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -299,7 +299,7 @@ for p, g in zip(L["wedo"], [
         watch="Counting each notched end as one side (it is 2). Response: “Trace it. Does the line turn? Then it is a new side.”"),
     _gd(point="With many sides, marking stops you missing one.", say="“How do you know you have counted all the sides?”", student="“Every side has a mark.”",
         ell="Count aloud slowly together, one number per mark. Frame: “This shape has ___ sides.”",
-        tier2="Mark with a coloured pencil; count the marks.",
+        tier2="Mark with a colored pencil; count the marks.",
         watch="Losing the start and counting round twice. Response: “Put a dot at the start. Stop when you get back to it.”",
         stuck="Go back to a 6-sided shape first, then return."),
     _gd(point="Check that every side has a mark.", say="“Look at Tiny's marks. Is every side marked?”", student="“Tiny is wrong. Tiny missed a side. It has 6 sides.”",

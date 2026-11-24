@@ -1,7 +1,7 @@
 """G3 · Fractions on a number line.
 Sources: WRM Y3 Spring Block 3 (Fractions) Step 7 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn: number lines from 0 to 1 with 0 and 1 marked clearly and exact equal
-intervals, boxes over the intervals, blank lines with grey guide dots to draw equal parts, a line with unequal
+intervals, boxes over the intervals, blank lines with gray guide dots to draw equal parts, a line with unequal
 intervals (non-example), and lines to match. Students count the intervals (spaces), not the marks. 0 to 1 only."""
 from lessons import SBOX, BOX, choices, lines, _gd
 from defs._w07_g3 import iline, rparts, xeq, row, col, lab, says_t
@@ -141,7 +141,7 @@ for p, g in zip(L["ido"], [
         ell="Hop and count together.", tier2="Hop a finger along a paper line.",
         watch="Saying 3 (counts inner marks). Response: “Hop the spaces.”"),
     _gd(point="Marks between 0 and 1 are 1 fewer than intervals.", say="“4 marks, 5 intervals.”", student="“Each interval is 1/5.”",
-        ell="Frame: “There are ___ intervals.”", tier2="Colour each interval a different colour.",
+        ell="Frame: “There are ___ intervals.”", tier2="Color each interval a different color.",
         watch="Writing 1/4. Response: “Count the spaces, not the marks.”"),
     _gd(point="To make n intervals, draw n − 1 marks.", say="“Tiny made 5 spaces.”", student="“For quarters, draw 3 marks.”",
         ell="Frame: “For quarters, draw ___ marks.”", tier2="Fold a strip into 4 and count the folds: 3.",
@@ -149,7 +149,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Label intervals 1/3.", say="“3 intervals: each is 1/3.”", student="“Each interval is 1/3.”",
-        ell="Partners say the stem.", tier2="Colour each interval.",
+        ell="Partners say the stem.", tier2="Color each interval.",
         watch="Writing 1/3, 2/3, 3/3 in the boxes. Response: “Each SPACE is 1/3.”"),
     _gd(point="Draw equal intervals.", say="“12 dots: 3 in each interval.”", student="“I drew 3 marks.”",
         ell="Frame: “I drew ___ marks.”", tier2="Fold a paper strip into 4 and copy the folds.",

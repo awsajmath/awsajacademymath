@@ -224,7 +224,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="Altogether: parts known, add.",
         ell="Read aloud. Point to “altogether”.",
-        tier2="Give the bar with the parts already labelled.",
+        tier2="Give the bar with the parts already labeled.",
         watch="Subtracting. Response: “Altogether: is the ? the whole?”",
         reveals="Chooses the operation from the words and the bar."),
     _gd(point="An efficient method.",

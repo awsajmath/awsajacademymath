@@ -1,7 +1,7 @@
 """G1 · Count in 2s, 5s and 10s.
 Sources: WRM Y2 Autumn Block 1 Step 15 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: cube towers that grow by 2, plates of 2 or 5 counters, rods
-of 10, a jump line with the +2 jumps drawn, big number tracks with empty boxes and a hundred square to colour."""
+of 10, a jump line with the +2 jumps drawn, big number tracks with empty boxes and a hundred square to color."""
 from lessons import SBOX, lines, yes_no, choices, _gd
 from defs._w07_g1 import eq, eqs, b10, trk, groups, hsq, cube_towers, kids, dot_mix, RED, YEL
 from defs._g2_mult import jumps
@@ -58,8 +58,8 @@ L = dict(
              notes="Partners take turns saying the next number. ASK: 'What do you notice about the ones digits?' (5, 0, 5, 0)."),
         dict(prompt="Count back in 2s.", work=f'<div class="vis">{trk([18, 16, None, None, None, None, None, None, 2], cell=54, h=52, fs=23)}</div>', a="14, 12, 10, 8, 6, 4",
              notes="SAY: 'Counting back, the numbers get smaller. Take away 2 each time.' Choral count back. Watch for 15: 'Is 15 in the 2s pattern?'"),
-        dict(prompt="Colour the numbers you say when you count in 5s.", svg=hsq(50, write=True), a="5, 10, 15, 20, 25, 30, 35, 40, 45, 50",
-             notes="Count in 5s together and colour each one. ASK: 'What pattern do you see?' (two columns: the 5s and the 10s)."),
+        dict(prompt="Color the numbers you say when you count in 5s.", svg=hsq(50, write=True), a="5, 10, 15, 20, 25, 30, 35, 40, 45, 50",
+             notes="Count in 5s together and color each one. ASK: 'What pattern do you see?' (two columns: the 5s and the 10s)."),
     ],
     youdo=[
         dict(stars=1, prompt="Count the counters in 2s.", svg=groups(7, 2), work=f'<div class="vis">{trk([2, 4, None, None, None, None, None], **T)}</div>', a="6, 8, 10, 12, 14"),
@@ -89,14 +89,14 @@ L["guide"] = {
 <h4>Avoid</h4><p>Chanting with no objects. Counting in 1s between the jumps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: subtract, height, data, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 88, 89.</li><li>Count in 5s: 20.</li><li>Equal groups: 2 on each plate.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count on in 1s past a ten, practise on a 100 square first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count on in 1s past a ten, practice on a 100 square first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 2s</b> = add 2 each time</li><li><b>count in 5s</b> = add 5 each time</li><li><b>count back</b> = take away each time</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we add each time?”</li><li>“What do you notice about the ones digits?”</li><li>“Counting back: do the numbers get greater or smaller?”</li></ul>
 <h4>Routine</h4><p>Touch the groups, say the count, find the pattern, then fill the track. Choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Cube towers: 2 more each time.</li><li>Plates of 5: count in 5s to 30.</li><li>Rods: count in 10s to 50.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts every cube in 1s:</b> “Each tower grows by 2. Say only the totals.”</li><li><b>Loses the count:</b> “Touch each group as you say it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partners take turns: A says one number, B says the next. Swap for the next track.</p>
-<h4>Watch for</h4><ul><li><b>Says 15 when counting back in 2s from 18:</b> “Take away 2 from 16.”</li><li><b>Colours 15 then 25 but misses 20:</b> “Count in 5s aloud as you colour.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Says 15 when counting back in 2s from 18:</b> “Take away 2 from 16.”</li><li><b>Colors 15 then 25 but misses 20:</b> “Count in 5s aloud as you color.”</li></ul>
 <h4>If stuck</h4><p>Use the hundred square and hop with a finger.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square, counters and rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forward in 2s, 5s and 10s from 0. Leave counting back (★★) and the reasoning (★★★) until forward counts are secure.</p>""",
@@ -113,7 +113,7 @@ L["learn_guide"] = _gd(point="Counting in 2s, 5s or 10s adds the same amount eac
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 1s.", say="“What comes after 87?”", ell="Choral count: 86, 87, 88.",
         tier2="Point on a hundred square.", watch="Writing 98. Response: “Add 1. 87, then 88.”",
-        stuck="Gate: if students cannot count on past a ten, practise on a 100 square first."),
+        stuck="Gate: if students cannot count on past a ten, practice on a 100 square first."),
     _gd(point="Count in 5s from 5.", say="“Add 5 each time.”", ell="Hold up a hand for each 5.",
         tier2="Use 5-counter plates.", watch="Writing 16. Response: “Count in 5s, not 1s.”"),
     _gd(point="Equal groups.", say="“Count the counters on one plate.”", ell="Frame: “Each plate has ___.”",
@@ -140,9 +140,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Count back in 2s.", say="“Take away 2 each time.”", student="“14, 12, 10, 8, 6, 4.”",
         ell="Point down for “back”.", tier2="Hop back on a number line.",
         watch="Writing 15. Response: “Is 15 in the 2s pattern?”"),
-    _gd(point="See the 5s pattern on a hundred square.", say="“Colour as we count in 5s.”", student="“The 5s make two columns.”",
-        ell="Frame: “I see ___.”", tier2="Count aloud with the teacher as you colour.",
-        watch="Colouring every number to 5. Response: “Only the numbers we say in 5s.”"),
+    _gd(point="See the 5s pattern on a hundred square.", say="“Color as we count in 5s.”", student="“The 5s make two columns.”",
+        ell="Frame: “I see ___.”", tier2="Count aloud with the teacher as you color.",
+        watch="Coloring every number to 5. Response: “Only the numbers we say in 5s.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Count pairs in 2s.", steps="1. Each plate has 2. 2. Touch each plate. 3. Say 2, 4, 6. 4. Keep going to 14.",
@@ -167,8 +167,8 @@ for p, g in zip(L["youdo"], [
         tell="“The ones digit stays 7.”", ell="Frame: “10 more than ___ is ___.”", tier2="Use a hundred square: down for 10 more, up for 10 less.",
         watch="Writing 38, 39. Response: “Add 10, not 1.”", reveals="Counts in 10s off the decade. Skip if overloaded."),
     _gd(point="★★★ Reason about the 5s pattern.", steps="1. Count in 5s: 25, 30, 35. 2. 32 is not said. 3. The 5s end in 5 or 0. 4. No.",
-        tell="“Look at the ones digit.”", ell="Frame: “No, because ___.”", tier2="Colour the 5s on a hundred square.",
-        watch="Saying yes because 32 is near 30. Response: “Is 32 coloured?”", reveals="Uses the ones pattern. Skip if overloaded."),
+        tell="“Look at the ones digit.”", ell="Frame: “No, because ___.”", tier2="Color the 5s on a hundred square.",
+        watch="Saying yes because 32 is near 30. Response: “Is 32 colored?”", reveals="Uses the ones pattern. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Count in 5s from a multiple of 5.", reveals="75, 80.", ell="Read the task aloud once.",

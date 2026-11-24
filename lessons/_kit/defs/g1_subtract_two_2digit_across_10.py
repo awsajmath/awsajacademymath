@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to taking ones only (34 − 5), then a 2-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a Tens / Ones chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: spot the exchange, exchange, take away. Leave the ★★★ difference and fact family problems until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognises and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
 <h4>Show call</h4><p>Show 41 − 6 in base 10: “Are there enough ones? What do we do? One ten becomes…?” (10 ones: 3 tens and 11 ones, 35)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are not enough ones, so I exchange 1 ten for 10 ones.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
         reveals="Sees addition and subtraction as inverses. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Recognise and do the exchange.",
+    _gd(point="Recognize and do the exchange.",
         ell="Frame: “Yes, there are not enough ones, so I exchange.”",
         tier2="Base 10 on the table.",
         watch="Writing 22 (did 5 − 3). Response: “3 ones on top. Can 3 take away 5?”",

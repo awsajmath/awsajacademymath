@@ -1,7 +1,7 @@
 """G1 · Count in 3s.
 Sources: WRM Y2 Autumn Block 1 Step 16 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: cube towers that grow by 3, plates of 3 counters, a jump
-line with the +3 jumps drawn, big number tracks with empty boxes and a hundred square with the 3s coloured."""
+line with the +3 jumps drawn, big number tracks with empty boxes and a hundred square with the 3s colored."""
 from lessons import SBOX, lines, choices, _gd
 from defs._w07_g1 import nl, eq, eqs, trk, groups, hsq, cube_towers, shape_mix
 from defs._g2_mult import jumps
@@ -55,9 +55,9 @@ L = dict(
              notes="Choral count with claps. Partners check the last box is 27. ASK: 'How do you know 24 comes before 27?'"),
         dict(prompt="Count back in 3s.", work=f'<div class="vis">{trk([39, 36, None, None, None, None, None, None, 15], cell=54, h=52, fs=23)}</div>', a="33, 30, 27, 24, 21, 18",
              notes="SAY: 'Back means take away 3.' Partners take turns. Watch for 34: 'Take away 3 from 36, not 2.'"),
-        dict(prompt="Tiny coloured the numbers you say when you count in 3s. Which number did Tiny miss?", svg=hsq(30, shade=[3, 6, 9, 12, 15, 21, 24, 27, 30]),
+        dict(prompt="Tiny colored the numbers you say when you count in 3s. Which number did Tiny miss?", svg=hsq(30, shade=[3, 6, 9, 12, 15, 21, 24, 27, 30]),
              work=eq("Tiny missed {S}."), a="18",
-             notes="Count in 3s together and point to each coloured number. ASK: 'After 15, what comes next?' (18). 'Is it coloured?'"),
+             notes="Count in 3s together and point to each colored number. ASK: 'After 15, what comes next?' (18). 'Is it colored?'"),
         dict(prompt="Ron counts in 3s. Which number is wrong?", work=f'{choices([22, 25, 28, 30, 34, 37])}' + eq("It should be {S}."), a="30 is wrong. It should be 31.",
              notes="Partners count on from 22 in 3s. ASK: 'What is 28 add 3?' (31). 'Check: 31 add 3 is 34.'"),
     ],
@@ -88,7 +88,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Chanting with no check. Adding 2 or 4 by mistake and not noticing.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, time, data, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 2s: 8.</li><li>6 + 3 = 9.</li><li>Equal groups: 4 plates of 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot add 3 to a number, practise counting on 3 with fingers first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot add 3 to a number, practice counting on 3 with fingers first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 3s</b> = add 3 each time</li><li><b>pattern</b> = the same jump again and again</li><li><b>count back</b> = take away each time</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we add each time?”</li><li>“Check it: count on 3 with your fingers.”</li><li>“Is this number in the 3s pattern?”</li></ul>
 <h4>Routine</h4><p>Touch the groups, say the count, check with 3 fingers, then fill the track. Choral, partner, on your own.</p>""",
@@ -112,7 +112,7 @@ L["learn_guide"] = _gd(point="Counting in 3s adds 3 each time; counting back tak
 for p, g in zip(L["prereq"], [
     _gd(point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.",
         tier2="Hop on a hundred square.", watch="Writing 7. Response: “Add 2, not 1.”",
-        stuck="Gate: if students cannot count in 2s, practise with pairs of cubes first."),
+        stuck="Gate: if students cannot count in 2s, practice with pairs of cubes first."),
     _gd(point="Add 3 to a number.", say="“Start at 6, count on 3.”", ell="Count on with 3 fingers.",
         tier2="Use a number line.", watch="Writing 8. Response: “Count on 3: 7, 8, 9.”"),
     _gd(point="Equal groups of 3.", say="“Count the plates. Count the counters on one plate.”", ell="Frame: “___ plates of ___.”",
@@ -166,7 +166,7 @@ for p, g in zip(L["youdo"], [
         tell="“Count one jump for each day.”", ell="Frame: “Kim has ___ stickers.”", tier2="Draw 4 jumps on a line.",
         watch="Writing 16 (adds 4). Response: “3 more each day.”", reveals="Applies a count to a story. Skip if overloaded."),
     _gd(point="★★★ Numbers in both the 2s and the 3s.", steps="1. Count in 2s to 20. 2. Count in 3s to 18. 3. Find the same numbers. 4. 6, 12, 18.",
-        tell="“Circle the 2s, then the 3s. Which have both?”", ell="Frame: “I say ___ in both.”", tier2="Colour 2s and 3s on a hundred square.",
+        tell="“Circle the 2s, then the 3s. Which have both?”", ell="Frame: “I say ___ in both.”", tier2="Color 2s and 3s on a hundred square.",
         watch="Writing 3 or 4. Response: “Is 3 in the 2s count?”", reveals="Compares two counts. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

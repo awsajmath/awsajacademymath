@@ -121,8 +121,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Cross out 1 balloon.", svg=_w(line_of("balloon", 3, s=120, gap=30)),
              a="1 balloon crossed out; 2 balloons left"),
-        dict(stars=1, prompt="Count the cars that stay. Colour that number.", svg=_w(stack(_drive_away(4, s=78), track(1, 5, s=72), gap=24)),
-             a="3 coloured on the track"),
+        dict(stars=1, prompt="Count the cars that stay. Color that number.", svg=_w(stack(_drive_away(4, s=78), track(1, 5, s=72), gap=24)),
+             a="3 colored on the track"),
         dict(stars=2, prompt="Match each group to 1 less.", svg=match([grid_of("frog", 5, per=3, s=62, gap=10), grid_of("frog", 3, per=3, s=62, gap=10)],
                                                                      [grid_of("frog", 2, per=2, s=62, gap=10), grid_of("frog", 4, per=2, s=62, gap=10)], gap=30),
              a="5 frogs to 4 frogs; 3 frogs to 2 frogs"),
@@ -159,7 +159,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child shows 5 fingers, folds 1 down: “1 less than 5 is 4.”</li><li>“What number is before 3?” Child points to 2 on the track: “1 less than 3 is 2.”</li></ul>
 <h4>Show call</h4><p>Show a tower of 4 cubes and a tower of 3. “Which is 1 less? How do you know?” A child stands them side by side.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“1 less than ___ is ___.” “Now there are ___.” “___ comes before ___.”</p><h4>Support</h4><p>A five frame and counters: take a real counter away before drawing or colouring.</p>
+<h4>Sentence stems</h4><p>“1 less than ___ is ___.” “Now there are ___.” “___ comes before ___.”</p><h4>Support</h4><p>A five frame and counters: take a real counter away before drawing or coloring.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 5 slides and adult-led ideas (Five Currant Buns with coins, the rocket count back, a bag of 4 things, Five Little Men in a Flying Saucer, towers and five frames); sheet ideas from the MW4K Counting Pictures Up to 5 and one more, one less sheets, redrawn. Materials: five frames, counters, play coins, a cloth bag, multilink cubes, a floor number track 1 to 5.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
@@ -204,8 +204,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Count the balloons: 3. 2. Cross out 1. 3. Count the rest: 2.", tell="“Cross out just one.”",
         watch="Crossing out 2. Response: “1 less is one. Which one did you cross out first?”"),
     _gd(point="1 less than 4 is 3.", ell="Frame: “There are 3 cars left.”", tier2="Move 4 toy cars and drive 1 away.",
-        steps="1. There were 4 cars. 2. The blue car drives away. 3. Count the cars left: 3. 4. Colour 3 on the track.", tell="“Count the cars that stay.”",
-        watch="Colouring 4. Response: “Did the blue car stay? Count the cars that stay.”"),
+        steps="1. There were 4 cars. 2. The blue car drives away. 3. Count the cars left: 3. 4. Color 3 on the track.", tell="“Count the cars that stay.”",
+        watch="Coloring 4. Response: “Did the blue car stay? Count the cars that stay.”"),
     _gd(point="★★ Match a group to the group with 1 less.", ell="Frame: “5 and 4. 4 is 1 less.”", tier2="Make each group with counters and take 1 away.",
         steps="1. Count the first group: 5. 2. 1 less is 4. 3. Find the 4 and draw a line. 4. Do the 3.", tell="“1 less is the number before.”",
         watch="Matching 3 to 4. Response: “Is 4 less than 3? Count back from 3.”"),

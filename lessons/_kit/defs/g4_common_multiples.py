@@ -111,19 +111,19 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 and 6: 6, 12, 18. Shows: finds common multiples.</li><li>Yusuf's 80 for 8 and 10 is wrong: 40. Shows: finds the first common multiple.</li></ul>
 <h4>Show call</h4><p>“Tiny says every common multiple of 4 and 6 is a multiple of 12. True or false?” (True: 12, 24, 36 ...)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“___ is a common multiple of ___ and ___ because it is in both lists.”</p><h4>Support</h4><p>Hundred square, multiplication chart, coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“___ is a common multiple of ___ and ___ because it is in both lists.”</p><h4>Support</h4><p>Hundred square, multiplication chart, colored pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
                       tier2="Read the ★ questions aloud. Have play coins, a cube and a place value chart ready.")
 L["learn_guide"] = _gd(point="A common multiple is in both times tables.",
                        ell="Pre-teach 3 words: multiple, common, common multiple. Gesture “common” by linking two fingers.",
                        student="“10 is a common multiple of 2 and 5 because it is in both lists.” Rehearse: choral, partner, alone.",
-                       tier2="Two colours: one for each list. Multiplication chart for counting on.")
+                       tier2="Two colors: one for each list. Multiplication chart for counting on.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count in 9s.", say="“Add 9 each time.”",
         ell="Choral count in 9s.", tier2="Multiplication chart: read down the 9s column.",
         watch="Writing 26. Response: “18 + 9 is 27.”"),
-    _gd(point="Recognise multiples of 6.", say="“Is it in the 6 times table?”",
+    _gd(point="Recognize multiples of 6.", say="“Is it in the 6 times table?”",
         ell="Frame: “___ is a multiple of 6.”", tier2="Multiplication chart: 6s column.",
         watch="Circling 16. Response: “6 × 2 = 12, 6 × 3 = 18. 16 is not there.”",
         stuck="Gate: if multiples are not secure, count in steps on a number line first."),
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Shaded AND ringed.", say="“Which numbers are in both?”",
         student="“20 is a common multiple of 4 and 10.”",
-        ell="Point to a shaded, ringed number. Frame: “___ is shaded and ringed.”", tier2="Colour each set on a hundred square.",
+        ell="Point to a shaded, ringed number. Frame: “___ is shaded and ringed.”", tier2="Color each set on a hundred square.",
         steps="1. Find the shaded numbers. 2. Find the ringed numbers. 3. Write the numbers that are both.",
         watch="Writing 30. Response: “Is 30 shaded?”"),
     _gd(point="Two lists, ring the common ones.", say="“Count in 3s. Count in 5s.”",
@@ -182,7 +182,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Hundred square to 60.",
         steps="1. Shade 6, 12, 18 ... 2. Ring 9, 18, 27 ... 3. Write shaded and ringed: 18, 36, 54.",
         tell="“Shaded AND ringed.”", ell="Frame: “___ is a common multiple of 6 and 9.”",
-        tier2="Two colours.", watch="Writing 54 only. Response: “Look for every one up to 60.”"),
+        tier2="Two colors.", watch="Writing 54 only. Response: “Look for every one up to 60.”"),
     _gd(point="★★ First common multiple.",
         steps="1. List the greater number. 2. Check each in the other table. 3. Stop at the first.",
         tell="“Start with the greater number.”", ell="Frame: “The first common multiple of ___ and ___ is ___.”",

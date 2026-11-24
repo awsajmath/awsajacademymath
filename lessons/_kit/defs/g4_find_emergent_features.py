@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Looks at the whole number, not the units digit:</b> “Only the ones digit tells odd or even.”</li><li><b>Repeats the rule as the feature:</b> “The rule says add 3. What else do you notice?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A extends; partner B writes O / E or units digits; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>“All odd because it started odd”:</b> test with add 3.</li><li><b>Ann's 8th number:</b> use the alternating pattern, then check.</li></ul>
-<h4>If stuck</h4><p>A hundred square: colour the pattern and look down the columns.</p>""",
+<h4>If stuck</h4><p>A hundred square: color the pattern and look down the columns.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd / even features. Leave units digit cycles and the ★★★ predictions until O / E is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 3 from 2: alternates. Shows: spots odd and even.</li><li>Add 4 from 4: 4, 8, 2, 6, 0. Shows: spots a units digit cycle.</li></ul>
@@ -155,7 +155,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 10 as the units digit. Response: “Only the last digit: 0.”"),
     _gd(point="Add 5: units 5, 0, 5, 0.", say="“Two jumps of 5 make 10.”",
         student="“The units digit is always 5 or 0.”",
-        ell="Frame: “The units digit is always ___.”", tier2="Hundred square: colour the 5s.",
+        ell="Frame: “The units digit is always ___.”", tier2="Hundred square: color the 5s.",
         steps="1. Extend. 2. Write the units digits. 3. Spot 5, 0, 5, 0.",
         watch="Thinking 47 could be in it. Response: “Does 47 end in 5 or 0?”"),
 ]): p["guide"] = g

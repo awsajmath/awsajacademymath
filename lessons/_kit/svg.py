@@ -178,7 +178,7 @@ def stack(*svgs, gap=10):
     return _svg(W, y - gap, parts)
 
 def dot_rows(rows_list, per=3, r=10, gap=28):
-    """groups of `per` dots: one block per entry (n rows), labelled '= ?' left blank."""
+    """groups of `per` dots: one block per entry (n rows), labeled '= ?' left blank."""
     blocks = []
     for n in rows_list:
         body = ""
@@ -223,7 +223,7 @@ def _rod(x, y, s):
     return b
 
 def base10_hto(h, t, o, s=7):
-    """organised base-10: hundreds (flats), then tens (rods), then ones (cubes in pairs), left to right."""
+    """organized base-10: hundreds (flats), then tens (rods), then ones (cubes in pairs), left to right."""
     body, x = "", 4
     for _ in range(h):
         body += _flat(x, 4, s); x += 10 * s + 8
@@ -269,7 +269,7 @@ def pv_counters(h, t, o, r=17, per_col=3, jumble=False):
     return _svg(x - 12, 8 + per_col * (2 * r + 6) - 6, body)
 
 def pv_chart(h, t, o, mode="counters", cw=120, r=11):
-    """place value chart Hundreds | Tens | Ones. mode: counters (grey dots), digits, values, blank."""
+    """place value chart Hundreds | Tens | Ones. mode: counters (gray dots), digits, values, blank."""
     hh, rows = 30, 3
     body_h = 96 if mode == "counters" else 58
     body = ""

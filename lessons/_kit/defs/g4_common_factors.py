@@ -118,12 +118,12 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 L["learn_guide"] = _gd(point="A common factor is a factor of both numbers.",
                        ell="Pre-teach 3 words: common, common factor, greatest common factor. Point to the middle of the Venn diagram.",
                        student="“4 is a common factor of 12 and 16 because it is a factor of both.” Rehearse: choral, partner, alone.",
-                       tier2="Two lists in two colours. Multiplication chart.")
+                       tier2="Two lists in two colors. Multiplication chart.")
 for p, g in zip(L["prereq"], [
     _gd(point="List factors.", say="“What times what makes 15?”",
         ell="Frame: “The factors of 15 are ___.”", tier2="Factor bug template.",
         watch="Missing 1 and 15. Response: “1 × 15 is a pair.”",
-        stuck="Gate: if listing factors is not secure, practise with factor bugs first."),
+        stuck="Gate: if listing factors is not secure, practice with factor bugs first."),
     _gd(point="Check a factor.", say="“Is 30 in the 4 times table?”",
         ell="Frame: “4 is not a factor of 30 because ___.”", tier2="Multiplication chart: 4s column.",
         watch="Saying yes. Response: “4 × 7 = 28, 4 × 8 = 32.”"),
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Two lists, ring the common factors.", say="“Which numbers are in both lists?”",
         student="“7 is a common factor of 14 and 21.”",
-        ell="Point to each ringed number. Frame: “___ is in both lists.”", tier2="Two colours.",
+        ell="Point to each ringed number. Frame: “___ is in both lists.”", tier2="Two colors.",
         steps="1. Factors of 14. 2. Factors of 21. 3. Ring 1 and 7.",
         watch="Ringing 2 or 3. Response: “Is 2 a factor of 21?”"),
     _gd(point="Sort into a Venn diagram.", say="“Factor of 9? Factor of 15?”",
@@ -190,13 +190,13 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Greatest common factor in a story.", student="“8 bags, each with 4 dates and 5 apricots.”",
         steps="1. Bags must divide 32 and 40. 2. Common factors: 1, 2, 4, 8. 3. Greatest: 8. 4. 32 ÷ 8 and 40 ÷ 8.",
         tell="“The number of bags is a common factor.”", ell="Key words: greatest, same, none left over.",
-        tier2="Counters in two colours.", watch="Writing 4 bags. Response: “Is there a greater common factor?”",
+        tier2="Counters in two colors.", watch="Writing 4 bags. Response: “Is there a greater common factor?”",
         reveals="Applies the greatest common factor."),
     _gd(point="★★★ Reason about factors.", student="“I agree because 15 is a factor of 45.”",
         steps="1. Factors of 15: 1, 3, 5, 15. 2. Is each a factor of 45? 3. Yes, because 45 = 15 × 3.",
         tell="“Check each factor of 15 with 45.”", ell="Frame: “I agree because ___.”",
         tier2="List factors of 45 too.", watch="Disagreeing. Response: “Is 5 a factor of 45? Is 15?”",
-        reveals="Generalises about factors."),
+        reveals="Generalizes about factors."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Find common factors.", ell="Read the prompt aloud. Frame: “The common factors are ___.”",

@@ -85,7 +85,7 @@ L = dict(
              high=dict(q=f'Circle the <b>lighter</b> one.{V(balance("apple", "balloon", heavy="left", col=(None, "#2f6fd1")))}', a="the balloon (its side is up)", slide="Circle the lighter one.")),
     ],
     prereq=[
-        dict(q=f'Colour the circle.{V(choose(["triangle", "circle"], s=90, col="white", write=False))}', a="the circle (on the right)", slide="Colour the circle."),
+        dict(q=f'Color the circle.{V(choose(["triangle", "circle"], s=90, col="white", write=False))}', a="the circle (on the right)", slide="Color the circle."),
         dict(q=f'Circle the triangle.{V(choose(["circle", "circle", "triangle"], s=80, col="white", write=False))}', a="the triangle (on the right)", slide="Circle the triangle."),
     ],
     intro=dict(
@@ -155,7 +155,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Trace the edge with a finger: round all the way, or straight side, corner, 3 times.</p>
 <h4>Avoid</h4><p>Teaching new shape names (square, rectangle). Calling a shape a triangle only because it is pointy.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then draw or circle. Rotate: patterns, mass.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Find a circle and colour it.</li><li>Find a triangle and circle it.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find a circle and color it.</li><li>Find a triangle and circle it.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot yet name a circle and a triangle, pause. Hold, feel and name real shapes (a hoop, a triangle block) before finding them in pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>round</b> = curved all the way</li><li><b>straight side</b> = a side that does not bend</li><li><b>corner</b> = where 2 straight sides meet</li></ul>
 <h4>Teacher words</h4><ul><li>“What shapes can you see?”</li><li>“How do you know it is a triangle?”</li><li>“Is it a circle all the way round?”</li></ul>
@@ -177,7 +177,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choos
 for p, g in zip(L["prereq"], [
     _gd(point="Find and name a circle.", say="“Which one is round all the way?”", ell="Show a real hoop and say “circle” together.",
         tier2="Feel a real circle and a real triangle in a bag first; name each one.",
-        watch="Colouring the triangle. Response: trace both shapes with a finger: “Which has corners?”"),
+        watch="Coloring the triangle. Response: trace both shapes with a finger: “Which has corners?”"),
     _gd(point="Find and name a triangle.", say="“Which one has 3 corners?”", ell="Frame: “This is a triangle.”",
         tier2="Count the corners of a real triangle block, touching each one.",
         watch="Circling a circle because it is first. Response: “Look at all of them. Which has corners?”",
@@ -207,7 +207,7 @@ for p, g in zip(L["wedo"], [
         watch="Putting the sandwich in the circle hoop because it is food. Response: “Trace it. Count the corners.”"),
     _gd(point="A round object makes a circle print; a triangle block makes a triangle print.", say="“Which one made this print? How do you know?”",
         student="“The lid made a circle.”", ell="Frame: “The ___ made a ___.”", tier2="Let the child press the objects into dough first.",
-        watch="Matching by colour. Response: “Look at the shape of the print. Round or 3 corners?”"),
+        watch="Matching by color. Response: “Look at the shape of the print. Round or 3 corners?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Find the circles among everyday things.", ell="Frame: “The wheel is a circle.”", tier2="Trace each picture with a finger first.",

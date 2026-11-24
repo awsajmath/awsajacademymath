@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
         tell="“Each jump is 10, not 100.”", ell="Frame: “It is about ___.”", tier2="Write 310, 320 … lightly under the marks.",
         watch="Writing 3, 5, 8 or 500. Response: “Start at 300. Count in 10s.”"),
     _gd(point="★★ Quarters: 4 parts of 1,000 are 250 each.", steps="1. 1,000 ÷ 4 = 250. 2. Label 250, 500, 750. 3. Place each number near its closest mark.",
-        tell="“Label the marks first: 250, 500, 750.”", ell="Frame: “200 is just before 250.”", tier2="Give the marks labelled.",
+        tell="“Label the marks first: 250, 500, 750.”", ell="Frame: “200 is just before 250.”", tier2="Give the marks labeled.",
         watch="Thinking the marks are 100, 200, 300. Response: “4 parts for 1,000. 1,000 ÷ 4.”"),
     _gd(point="★★ No marks inside: use halfway (550) to estimate.", steps="1. Find halfway: 550. 2. More or less than halfway? 3. How close to an end?",
         tell="“506 is very close to 500. 599 is very close to 600.”", ell="Frame: “___ is close to ___.”", tier2="Forced choice: “Near 500, near 550, or near 600?”",

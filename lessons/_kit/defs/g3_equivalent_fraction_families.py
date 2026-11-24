@@ -110,7 +110,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2/3 split into 3: 6/9. Shows: splits each part equally and recounts.</li><li>3/4 = 6/8 = 9/12. Shows: builds a family, not just one step.</li></ul>
 <h4>Show call</h4><p>Sam splits each quarter of 1/4 into 4 equal parts and writes 1/16. “Do you agree?” (No: 16 parts, 4 of them shaded, so 1/4 = 4/16. Count the new shaded parts.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/5 = 6/10 = 9/15: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/5 = 6/10 = 9/15: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and colored pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have place value counters and a clock face.")
 L["learn_guide"] = _gd(point="Split every part equally: same amount, more parts.",

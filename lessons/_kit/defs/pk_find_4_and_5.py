@@ -96,8 +96,8 @@ L = dict(
         dict(stars=1, prompt="How many ducks? Circle the number.",
              svg=stack(grid_of("duck", 5, per=3, s=86, gap=24), numcards([4, 5], w=80, h=92, fs=62, gap=70), gap=34, write=True),
              a="5"),
-        dict(stars=1, prompt="Colour 4 balls.", svg=_w(grid_of("ball", 5, per=3, s=92, gap=26, col="white")),
-             a="4 balls coloured, 1 ball left white"),
+        dict(stars=1, prompt="Color 4 balls.", svg=_w(grid_of("ball", 5, per=3, s=92, gap=26, col="white")),
+             a="4 balls colored, 1 ball left white"),
         dict(stars=2, prompt="Circle the box with 5 stars.",
              svg=stack(frame(svg._svg(300, 210, "".join(pkpic("star", x, y, 82) for x, y in ((55, 52), (245, 60), (70, 160), (232, 158)))), pad=10),
                       frame(svg._svg(300, 210, "".join(pkpic("star", 150 + dx, 105 + dy, 44) for dx, dy in ((-56, -28), (0, -28), (56, -28), (-28, 22), (28, 22)))), pad=10),
@@ -132,7 +132,7 @@ L["guide"] = {
     "We Do": """<h4>Whole-class activities</h4><p>Match a picture to the number 4 or 5, sort picture cards into 2 hoops (stand up for 5, sit for 4), say the sentence, then the feely bag.</p>
 <h4>Watch for</h4><ul><li><b>Counts again when asked how many:</b> “You said 5, so there are 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the picture. Check every child's first ★ problem within 2 minutes. Counters on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count, recognise, find 4 and 5. Do 4 before 5. Leave the spread-out stars (★★) and the dice drawing (★★★) until counting 4 and 5 is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count, recognize, find 4 and 5. Do 4 before 5. Leave the spread-out stars (★★) and the dice drawing (★★★) until counting 4 and 5 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -180,9 +180,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Count 5 ducks and find the number 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck as you count.",
         steps="1. Touch each duck. 2. Say 1, 2, 3, 4, 5. 3. The last number is 5. 4. Circle 5.", tell="“Touch each one. The last number tells how many.”",
         watch="Circling 4 (missed a duck). Response: “Touch each duck again, slowly.”"),
-    _gd(point="Count out 4 from a group of 5.", ell="Say “colour 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
-        steps="1. Touch a ball, say 1, colour it. 2. Then 2, 3, 4. 3. Stop at 4. 4. One ball stays white.", tell="“Stop when you say 4.”",
-        watch="Colouring all 5. Response: “How many did you colour? We need 4. Stop at 4.”"),
+    _gd(point="Count out 4 from a group of 5.", ell="Say “color 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
+        steps="1. Touch a ball, say 1, color it. 2. Then 2, 3, 4. 3. Stop at 4. 4. One ball stays white.", tell="“Stop when you say 4.”",
+        watch="Coloring all 5. Response: “How many did you color? We need 4. Stop at 4.”"),
     _gd(point="★★ A spread-out 4 is not more than a close-together 5.", ell="Frame: “There are 5 stars.”", tier2="Put a counter on each star, then line the counters up.",
         steps="1. Count the big stars: 4. 2. Count the small stars: 5. 3. Circle the box with 5.", tell="“Big stars are not more stars. Count them.”",
         watch="Circling the big stars. Response: “Count them. Is it 4 or 5?”"),

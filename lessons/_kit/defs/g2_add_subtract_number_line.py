@@ -1,7 +1,7 @@
 """G2 · Add and subtract within 100 on a number line (jumps of tens and ones).
 Custom CCSS lesson (#28), no White Rose step: 2.MD.B.6 and 2.NBT.B.5. Numbers adapted from MW4K Two-Digit Addition
 (No Regrouping) and 2-Digit No Regrouping Subtraction Drills, redrawn as number lines. Lines have a mark for every 1
-and taller labelled marks on the tens; jumps of 10 are big arcs, jumps of 1 small arcs (+ green / blue, − red /
+and taller labeled marks on the tens; jumps of 10 are big arcs, jumps of 1 small arcs (+ green / blue, − red /
 purple). Students draw their own jumps on full-width lines with room above (defs/_g2_numberline.py)."""
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._g2_numberline import nl, ones_line, hops, frame
@@ -102,19 +102,19 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To add or subtract on a number line, start at the first number, split the other number into tens and ones, and jump the tens first, then the ones: “Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p>
 <div class="dnm"><b>Do not miss:</b> + jumps forwards (to bigger numbers), − jumps backwards. A jump of 10 lands on the same ones digit: 34, 44, 54.</div>
-<h4>Key model</h4><p>A number line with a mark for every 1 and labelled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
+<h4>Key model</h4><p>A number line with a mark for every 1 and labeled tens. Big arcs for 10, small arcs for 1. A dot shows the start.</p>
 <h4>Standards</h4><p>2.MD.B.6: represent sums and differences within 100 on a number line diagram. 2.NBT.B.5: add and subtract within 100 using place value.</p>
 <h4>Avoid</h4><p>Counting every 1 from the start (34, 35, 36 …). Regrouping algorithms; this lesson is about jumps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, multiply, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 10s from any number: 24, 34, 44, 54.</li><li>Split a 2-digit number into tens and ones: 23 = 2 tens and 3 ones.</li><li>One jump of +1 on a number line.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practise on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count on in 10s from a number that is not a ten (24, 34, 44), the tens jumps fail. Practice on the hundred square first: put a finger on 24 and move down one row each time.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>jump</b> = a move along the number line</li><li><b>forwards</b> = + (to bigger numbers)</li><li><b>backwards</b> = − (to smaller numbers)</li></ul>
 <h4>Teacher words</h4><ul><li>“Where do we start? Put a dot.”</li><li>“How many tens? How many ones?”</li><li>“Forwards or backwards?”</li><li>“Where did you land?”</li></ul>
 <h4>Routine</h4><p>Dot the start, split the number, jump tens, jump ones, write the landing. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Put a dot on the start number.</li><li>Split the other number into tens and ones.</li><li>Draw the big jumps of 10, saying each landing.</li><li>Draw the small jumps of 1.</li><li>Say and write the answer.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the start as a jump:</b> “The dot is where we stand. The first jump lands on the next number.”</li><li><b>Jumps forwards for −:</b> “Minus goes back, to the smaller numbers.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws the tens jumps and says each landing; partner B draws the ones jumps; both say the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Jumps of 10 drawn as 10 small jumps:</b> “One big jump is 10. Use the labelled tens to check.”</li><li><b>Mixes tens and ones:</b> “Tens first, all of them. Then ones.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Jumps of 10 drawn as 10 small jumps:</b> “One big jump is 10. Use the labeled tens to check.”</li><li><b>Mixes tens and ones:</b> “Tens first, all of them. Then ones.”</li></ul>
 <h4>If stuck</h4><p>Build the second number with rods and cubes. Move one rod for each big jump and one cube for each small jump.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the hundred square and the Learn line on display.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens jumps forwards and back, then tens and ones. Leave the ★★★ crossing a ten and Sam's error until jumps without crossing are secure.</p>""",
@@ -128,7 +128,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s from a number that is not a ten.", say="“24, 34, 44… what comes next? What stays the same?”", ell="Choral count with a hand jump for each ten.",
         tier2="Finger on 24 on the hundred square; move down one row each time.", watch="Saying 45 (adding 1). Response: “The ones digit stays 4. Only the tens change.”",
-        stuck="Gate: if this is not secure, practise on the hundred square before any number line work."),
+        stuck="Gate: if this is not secure, practice on the hundred square before any number line work."),
     _gd(point="Split a 2-digit number into tens and ones.", say="“23: how many tens? How many ones?”", ell="Frame: “23 is ___ tens and ___ ones.”",
         tier2="Build 23 with 2 rods and 3 cubes.", watch="Writing 20 tens and 3 ones. Response: “Count the rods: just 2 tens.”"),
     _gd(point="One jump of +1 lands on the next number.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand hop.",
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(point="Add with jumps: 34 + 23 is 2 jumps of 10, then 3 jumps of 1.", steps="1. Dot on 34. 2. Split 23: 2 tens, 3 ones. 3. Jump +10, +10. 4. Jump +1, +1, +1. 5. Say where you land.",
         say="“Start at 34. Jump 2 tens: 44, 54. Jump 3 ones: 55, 56, 57.”", student="“Start at 34. Jump 2 tens and 3 ones. I land on 57.”",
         ell="Point to each arc and chorus the landing number.", tier2="Build 23 with 2 rods and 3 cubes and move one piece per jump.",
-        watch="Counting 23 single jumps of 1. Response: “Tens are big jumps. Use the labelled tens.”"),
+        watch="Counting 23 single jumps of 1. Response: “Tens are big jumps. Use the labeled tens.”"),
     _gd(point="Subtract with jumps back: 68 − 25.", steps="1. Dot on 68. 2. Split 25: 2 tens, 5 ones. 3. Jump −10, −10. 4. Jump −1 five times.",
         say="“Minus means jump back. 58, 48. Then 47, 46, 45, 44, 43.”", student="“Start at 68. Jump 2 tens and 5 ones back. I land on 43.”",
         ell="Gesture: hand moves left for “back”. Students copy.", tier2="Cover the numbers above 68 with paper so only “back” is possible.",

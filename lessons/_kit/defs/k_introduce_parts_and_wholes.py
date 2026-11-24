@@ -45,7 +45,7 @@ L = dict(
              notes="DO: Show 2 red and 3 green. SAY: '2 is a part. 3 is a part. The whole is 5.' Swap them round. ASK: 'Is the whole the same?' Count again: 5. 'It does not matter which part we say first.'"),
         dict(prompt="Shake and drop 8 counters.", svg=crow(5, 3, split=True, r=24, gap=56),
              work=pps(), a="5 is a part. 3 is a part. The whole is 8.",
-             notes="DO: Shake 8 two-colour counters in a cup and drop them. Sort red and yellow. SAY: '5 red: 5 is a part. 3 yellow: 3 is a part. 8 altogether: the whole is 8.' ASK: 'Is the whole bigger than each part?'"),
+             notes="DO: Shake 8 two-color counters in a cup and drop them. Sort red and yellow. SAY: '5 red: 5 is a part. 3 yellow: 3 is a part. 8 altogether: the whole is 8.' ASK: 'Is the whole bigger than each part?'"),
     ],
     wedo=[
         dict(prompt="Throw 7 bean bags. How many in the hoop?", svg=hoop_throw(3, 4),
@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Real objects, counters or cubes split into 2 groups (2 hoops).</p>
 <h4>Avoid</h4><p>The part-whole model diagram (Step 2) and any + or = sentence (Step 3).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, compare, shape, length.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one colour in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one color in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the TA pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>altogether</b> = all of them together</li></ul>
 <h4>Teacher words</h4><ul><li>“Where is the whole? Where are the parts?”</li><li>“How many in this part? How many altogether?”</li><li>“If I swap the parts, is the whole the same?”</li><li>“Can zero be a part? Show me.”</li></ul>
@@ -117,7 +117,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="Count a group to 10 one by one.", say="“Touch and count. How many counters?”", ell="Frame: “There are ___ counters.” Choral, then partner.",
         tier2="Give 7 real counters; slide each one across as you count.", watch="Counting one counter twice. Response: “Touch each one once. Push it away when you count it.”"),
-    _gd(point="Count only one colour in a group.", say="“How many are red?”", ell="Point to red, say “red”, students repeat. Frame: “___ are red.”",
+    _gd(point="Count only one color in a group.", say="“How many are red?”", ell="Point to red, say “red”, students repeat. Frame: “___ are red.”",
         tier2="Cover the yellow counters with a card.", watch="Saying 6 (counting all). Response: “Only the red ones. Touch the red.”"),
     _gd(point="A number is made of 2 smaller numbers.", say="“5 is made of 2 and what?”", ell="Gesture: two hands apart for the 2 groups. Frame: “5 is made of 2 and ___.”",
         tier2="Break a tower of 5 cubes into 2 and 3, then join it back.", watch="Writing 5 or 7. Response: “2 are here. How many are in the other group?”",

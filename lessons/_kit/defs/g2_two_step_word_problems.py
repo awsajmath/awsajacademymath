@@ -96,7 +96,7 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Split a two-step story into Step 1 and Step 2, name the operation for each, and use the Step 1 answer in Step 2: “First I ___ because ___. Then I ___ because ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the Step 1 answer is not the final answer. Re-read the question after Step 1.</div>
-<h4>Key model</h4><p>Two bar models, one under the other, labelled Step 1 and Step 2.</p>
+<h4>Key model</h4><p>Two bar models, one under the other, labeled Step 1 and Step 2.</p>
 <h4>Avoid</h4><p>Adding every number in the story. Big numbers before the two-step routine is secure.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, fractions, length, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from a bar.</li><li>“Left” means subtract.</li><li>Subtract tens.</li></ul>

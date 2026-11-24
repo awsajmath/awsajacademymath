@@ -1,7 +1,7 @@
 """Kindergarten · Systematic number bonds within 10.
 Sources: WRM Y1 Autumn Block 2 Step 6 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counter "ladders" (one more counter turned
-over on each row), two-colour ten frames and bar models, big and uncluttered for SPED/ELL Kindergarten students."""
+over on each row), two-color ten frames and bar models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, yes_no, choices, _gd
@@ -71,7 +71,7 @@ L = dict(
              notes="ASK: 'Start with all red. What bond?' 3 + 0. 'All yellow?' 0 + 3. Tiny forgot the 0 bonds. In order: 3 + 0, 2 + 1, 1 + 2, 0 + 3."),
         dict(prompt="All red. Then all yellow.", wide=True, svg=svg.side_by_side(tf2(5, 0, cell=56), tf2(0, 5, cell=56), gap=50).replace('<svg ', '<svg data-write="1" ', 1),
              work=add_sent() + add_sent(), a="5 + 0 = 5 and 0 + 5 = 5",
-             notes="Use a two-colour ten frame: all red first. SAY: '5 red and 0 yellow. 5 and 0 are a bond to 5.' Turn them all: '0 red and 5 yellow.' Both 0 bonds are in the list."),
+             notes="Use a two-color ten frame: all red first. SAY: '5 red and 0 yellow. 5 and 0 are a bond to 5.' Turn them all: '0 red and 5 yellow.' Both 0 bonds are in the list."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the bonds to 2.", svg=ladder(2, given=1),
@@ -82,7 +82,7 @@ L = dict(
              work=add_sent(None, None, 7), a="0 + 7 = 7"),
         dict(stars=2, prompt="Which bond to 9 is missing?", svg=listing(["9 + 0", "8 + 1", "7 + 2", "6 + 3", "5 + 4", "", "3 + 6", "2 + 7", "1 + 8", "0 + 9"]),
              work=add_sent(None, None, 9), a="4 + 5 = 9"),
-        dict(stars=2, prompt="Colour the counters. Find all the bonds to 6.", svg=ladder(6, colour=True, cols=2, r=15, gap=35), wide=True,
+        dict(stars=2, prompt="Color the counters. Find all the bonds to 6.", svg=ladder(6, colour=True, cols=2, r=15, gap=35), wide=True,
              work='', a="6 + 0, 5 + 1, 4 + 2, 3 + 3, 2 + 4, 1 + 5, 0 + 6"),
         dict(stars=2, prompt="Same numbers, swapped.", svg=crow(2, 7, split=True),
              work=add_sent(2, 7) + add_sent(), a="2 + 7 = 9 and 7 + 2 = 9"),
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Do not forget the 0 bonds.", say="“Start with all red. What bond?”", student="“Tiny is wrong. 3 + 0 and 0 + 3 are missing.”", watch="Thinking 0 is not a bond. Response: “0 is a part too. All red and 0 yellow is a bond.”",
         ell="Thumbs down for “not all”. Show an empty hand for zero. Frame: “Tiny forgot ___.”", tier2="Lay 3 counters all red, then all yellow, and name each."),
     _gd(point="The 0 bonds are at both ends of the list.", say="“All red: 5 and 0. All yellow: 0 and 5.”", tier2="Turn all 5 counters over at once.",
-        ell="Frame: “5 red and 0 yellow. 5 and 0 are a bond to 5.” Choral, then partner.", watch="Writing 5 + 5 = 5 or 0 + 0. Response: “How many red? How many yellow? Count each colour.”"),
+        ell="Frame: “5 red and 0 yellow. 5 and 0 are a bond to 5.” Choral, then partner.", watch="Writing 5 + 5 = 5 or 0 + 0. Response: “How many red? How many yellow? Count each color.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Complete the bonds to 2 in order.", tier2="Use 2 real counters, turn one each time.",
@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Spot the missing bond to 9.", watch="Writing 5 + 4 again. Response: “That one is there. What comes after 5 + 4?”",
         steps="1. Read the list in order. 2. Stop at the gap. 3. After 5 + 4 comes 4 + 5. 4. Write 4 + 5 = 9.", tell="“The gap is in the middle. Read the row before it.”",
         ell="Point to the gap: “missing.” Read the list chorally.", tier2="Build the row before the gap with counters, turn one over."),
-    _gd(point="★★ Colour each row, one more yellow each time.", tier2="Put counters on the circles first, then colour.", watch="Colouring the same row twice. Response: “Check your rows. Each row must be different.”",
+    _gd(point="★★ Color each row, one more yellow each time.", tier2="Put counters on the circles first, then color.", watch="Coloring the same row twice. Response: “Check your rows. Each row must be different.”",
         steps="1. Row 1: all red. 2. Each new row: one more yellow. 3. Last row: all yellow. 4. Write the bond next to each row.", tell="“Each row has 1 more yellow than the row before.”",
         ell="Frame for each row: “___ red and ___ yellow.” Partners check each other's rows."),
     _gd(point="★★ Same numbers, swapped.", student="“2 + 7 = 9 and 7 + 2 = 9.”", steps="1. Count red: 2. Count yellow: 7. 2. Write 2 + 7 = 9. 3. Swap the parts. 4. Write 7 + 2 = 9.",

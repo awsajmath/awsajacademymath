@@ -113,12 +113,12 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A shades or says the whole-number fact. Partner B says “___ tenths × ___ tenths = ___ hundredths.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>0.2 × 0.9 = 1.8:</b> “Tenths × tenths = hundredths.”</li><li><b>Money:</b> write 2 places: $3.00.</li></ul>
 <h4>If stuck</h4><p>Back to the grid. Forced choice: “Is the answer more or less than 0.9?”</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundredths grids and coloured pencils on every desk.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundredths grids and colored pencils on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the grid problems and tenths × tenths facts. Leave ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.6 × 0.3 = 0.18. Shows: tenths × tenths = hundredths.</li><li>1.4 × 0.2 = 0.28. Shows: uses a whole-number fact and place value.</li></ul>
 <h4>Show call</h4><p>A student writes 0.4 × 0.2 = 0.8. “Shade it. How many squares? Is 0.8 smaller than 0.2?” (0.08)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, coloured pencils, a place value chart.</p>""",
+<h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, colored pencils, a place value chart.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
                       tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(point="0.3 × 0.4: the overlap is 12 hundredths.", say="“0.3 of 0.4. Count the green squares.”",
         student="“3 tenths × 4 tenths = 12 hundredths, so 0.3 × 0.4 = 0.12.”",
         steps="1. Shade 3 columns. 2. Shade 4 rows. 3. Count the overlap: 12. 4. Write 0.12.",
-        ell="Point and say “columns”, “rows”, “overlap”.", tier2="Real grid and two colours.",
+        ell="Point and say “columns”, “rows”, “overlap”.", tier2="Real grid and two colors.",
         watch="Writing 1.2 or 0.7. “Count the green squares: each is one hundredth.”"),
     _gd(point="Link the grid to 5 × 7 = 35.", say="“The overlap is 5 by 7.”",
         student="“5 tenths × 7 tenths = 35 hundredths.”",
@@ -156,7 +156,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 3.6. “Check the estimate: about 0.3.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Shade and count: 0.24.", say="“How many squares are in both colours?”",
+    _gd(point="Shade and count: 0.24.", say="“How many squares are in both colors?”",
         ell="Frame: “The overlap is 24 hundredths.”", tier2="Give the grid with columns shaded.",
         watch="Shading 6 rows instead of 6 columns. “Columns go up and down.”"),
     _gd(point="2 tenths × 9 tenths = 18 hundredths.", say="“Is the answer more or less than 0.9?”",

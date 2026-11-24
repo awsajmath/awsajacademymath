@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Making the tens add to 10 as well as the ones. Counting on in ones all the way to 100.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, mass, data, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds to 10: 4 + 6 = 10.</li><li>Multiples of 10 to 100: 40 + 60 = 100.</li><li>Count on in tens: 70 + 20 = 90.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not quick, practise them with a ten frame first. Every complement to 100 uses one. TA pre-teach: 23 + 77 on a hundred square.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not quick, practice them with a ten frame first. Every complement to 100 uses one. TA pre-teach: 23 + 77 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>complement</b> = the number that makes 100</li><li><b>next ten</b> = the next number that ends in 0</li><li><b>count on</b> = jump forward to 100</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next ten?”</li><li>“How many tens to 100?”</li><li>“Do the ones make 10? Do the tens make 9?”</li></ul>
 <h4>Routine</h4><p>Start at the number, jump to the next ten, jump in tens to 100, add the two jumps, check with ones and tens.</p>""",
@@ -131,7 +131,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “4 and ___ make 10.”",
         tier2="A ten frame with 4 counters.",
         watch="Writing 14 (adding). Response: “What makes 10 with 4?”",
-        stuck="Gate: if bonds to 10 are not quick, practise them before the lesson."),
+        stuck="Gate: if bonds to 10 are not quick, practice them before the lesson."),
     _gd(point="Tens that make 100.", say="“4 tens and how many tens make 10 tens?”",
         ell="Frame: “40 and ___ make 100.”",
         tier2="10 ten rods: take 4, count the rest.",
@@ -185,7 +185,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Next ten: 41 to 50 is 9. 2. 50 to 100 is 5 tens, 50. 3. 9 + 50 = 59.",
         tell="“Count to the end of the row first.”",
         ell="Say the stem after: “41 and ___ are complements to 100.”",
-        tier2="Colour the rest of the row in a different colour.",
+        tier2="Color the rest of the row in a different color.",
         watch="69 (counts 6 rows). Response: “Count the empty rows again.”"),
     _gd(point="Find the missing part of 100.",
         steps="1. 28 to 30 is 2. 2. 30 to 100 is 70. 3. 2 + 70 = 72.",

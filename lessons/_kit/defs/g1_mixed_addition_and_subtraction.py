@@ -1,7 +1,7 @@
 """G1 · Mixed addition and subtraction.
 Sources: WRM Y2 Autumn Block 2 Step 19 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: one big number line,
-organised base 10 and simple bar models. Every problem starts with the same move: read the symbol, then act."""
+organized base 10 and simple bar models. Every problem starts with the same move: read the symbol, then act."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 
@@ -11,7 +11,7 @@ RED, BLUE = "#d62828", "#1f5fbf"
 
 # ---------- small drawings for this lesson ----------
 def jline(start, end, jumps=(), unit=34):
-    """number line, every number labelled. jumps: (from, to) drawn as 1-steps above the line: + red, - blue."""
+    """number line, every number labeled. jumps: (from, to) drawn as 1-steps above the line: + red, - blue."""
     n = end - start
     W, y = n * unit + 28, 50
     body = f'<line x1="10" y1="{y}" x2="{14+n*unit}" y2="{y}" stroke="#222" stroke-width="2.5"/>'

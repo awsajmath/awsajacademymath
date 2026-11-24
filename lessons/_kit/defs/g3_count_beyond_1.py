@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Improper fractions (W09) and comparing. Do not write 1 4/4: it is 2.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, add and subtract, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in fifths: 3/5, 4/5.</li><li>4/4 = 1.</li><li>Name 2/3.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count 1/5, 2/5, 3/5, practise counting in fractions up to 1 on a fraction strip before the lesson.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count 1/5, 2/5, 3/5, practice counting in fractions up to 1 on a fraction strip before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction, like 1 1/4</li><li><b>count on</b> = say the next number each time</li><li><b>whole number</b> = 0, 1, 2, 3</li></ul>
 <h4>Teacher words</h4><ul><li>“Say the whole number, then the parts.”</li><li>“After 1 comes 1 and 1/4.”</li><li>“How many parts make the next whole?”</li></ul>
 <h4>Routine</h4><p>Find the step size, count on with a finger on each tick, say each whole number out loud, write the mixed number.</p>""",
@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
         tier2="Shade all 4 parts of a strip.", watch="Writing 4 or 0. Response: “All the parts make 1 whole.”"),
     _gd(point="Read a fraction.", say="“All the parts on the bottom.”", ell="Frame: “___/___ is shaded.”",
         tier2="Touch and count the parts.", watch="Writing 2/1. Response: “Count ALL the parts.”",
-        stuck="Gate: if counting to 1 in fractions is not secure, practise it first."),
+        stuck="Gate: if counting to 1 in fractions is not secure, practice it first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Read a line: count the jumps.", say="“1/5, 2/5, 3/5.”", student="“The arrow points to 3/5.”",

@@ -52,7 +52,7 @@
   <button id="clear" title="Clear ink on this slide or page">🗑</button>
   <span class="sep"></span>
   <span id="lessonTools" hidden></span>
-  <button id="moreBtn" class="toolsbtn" title="Maths tools for this lesson and the tool library">🧰 Tools ▾</button>
+  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">🧰 Tools ▾</button>
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>

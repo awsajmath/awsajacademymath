@@ -145,7 +145,7 @@ for p, g in zip(L["prereq"], [
         tier2="Jump along the number line tool in 4s.", watch="Writing 13 (adding 1). Response: “How far is 8 to 12? Do that again.”"),
     _gd(point="Name the rule of a pattern.", say="“What is the rule? Add how many?”", ell="Frame: “The rule is add ___.”",
         tier2="Circle 5 and 10 and count the gap on a number line.", watch="Writing 25 (the next term) instead of the rule. Response: “The rule is what we do, not the next number.”",
-        stuck="Gate (EE M.EE.5.OA.3): if students cannot extend a counting pattern, practise counting by 2s and 10s on the hundred square first."),
+        stuck="Gate (EE M.EE.5.OA.3): if students cannot extend a counting pattern, practice counting by 2s and 10s on the hundred square first."),
     _gd(point="Missing factor: how many times 4 is 12?", say="“4 times what is 12?”", ell="Read it as “4 times something is 12”.",
         tier2="Make 3 groups of 4 counters.", watch="Writing 8 (12 − 4). Response: “It says times, not take away. Count in 4s to 12.”"),
 ]): p["guide"] = g

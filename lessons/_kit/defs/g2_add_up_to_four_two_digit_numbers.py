@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Adding digits without saying their value (2 + 1 + 3 instead of 20 + 10 + 30).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, fractions, multiply, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10.</li><li>Add tens.</li><li>Tens and ones in a 2-digit number.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not secure, practise them first with ten frames and cubes (EE.2.NBT.6: compose and decompose numbers up to 10 with concrete models).</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not secure, practice them first with ten frames and cubes (EE.2.NBT.6: compose and decompose numbers up to 10 with concrete models).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = rods, groups of 10</li><li><b>ones</b> = single cubes</li><li><b>make 10</b> = two ones that add to 10</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens altogether?”</li><li>“Can you find two ones that make 10?”</li><li>“Do the ones make a new ten?”</li></ul>
 <h4>Routine</h4><p>Build it, tens, ones (find a 10), put together, check.</p>""",
@@ -126,7 +126,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “7 and 3 make ___.”",
         tier2="Ten frame: 7 red, 3 yellow.",
         watch="Counting on and getting 11. Response: “Fill the ten frame and count.”",
-        stuck="Gate: if bonds to 10 are not secure, practise with cubes first (EE.2.NBT.6)."),
+        stuck="Gate: if bonds to 10 are not secure, practice with cubes first (EE.2.NBT.6)."),
     _gd(point="Add tens.", say="“4 tens, 3 tens, 2 tens.”",
         ell="Frame: “___ tens is ___.”",
         tier2="Rods: 4, 3 and 2.",

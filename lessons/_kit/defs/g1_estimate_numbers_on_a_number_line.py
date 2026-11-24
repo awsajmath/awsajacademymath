@@ -1,6 +1,6 @@
 """G1 · Estimate numbers on a number line.
 Sources: WRM Y2 Autumn Block 1 Step 11 teaching slides, worksheet, answers and its Guide D teaching guide
-(Curriculum Hub). Pictures are redrawn for SPED/ELL: one big 0 to 100 number line marked in 10s (all 10s labelled
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: one big 0 to 100 number line marked in 10s (all 10s labeled
 at first, then only 0, 50 and 100), red halfway marks, orange arrows and a paint splash."""
 import svg
 from lessons import SBOX, lines, yes_no, choices, _gd

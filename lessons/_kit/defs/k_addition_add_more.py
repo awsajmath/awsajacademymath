@@ -1,7 +1,7 @@
 """Kindergarten · Addition - add more.
 Sources: WRM Y1 Autumn Block 2 Step 9 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: First / Then / Now story boxes,
-two-colour ten frames (first group red, the more added in yellow), a bead string and a big 0 to 10 number line
+two-color ten frames (first group red, the more added in yellow), a bead string and a big 0 to 10 number line
 with jumps, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
@@ -104,17 +104,17 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount</li><li><b>add</b> = put more with it</li><li><b>now</b> = how many at the end (altogether)</li></ul>
 <h4>Teacher words</h4><ul><li>“How many were there first?”</li><li>“How many more are added?”</li><li>“Count on. Do not start again at 1.”</li><li>“How many are there now?”</li><li>“What is the addition sentence?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it (first, then, now), write it. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show the first group. Say how many.</li><li>Add more in a second colour.</li><li>Count on the new ones: do not restart at 1.</li><li>Say the first, then, now story.</li><li>Write first + more = now.</li><li>Then the number line: start on the first number and jump.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show the first group. Say how many.</li><li>Add more in a second color.</li><li>Count on the new ones: do not restart at 1.</li><li>Say the first, then, now story.</li><li>Write first + more = now.</li><li>Then the number line: start on the first number and jump.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the start as one of the more (3 then “3, 4”):</b> “You already have 3. The next one is 4.”</li><li><b>Recounts from 1:</b> cover the first group. “That is 5. Count on: 6, 7.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “First there were ___.” Partner B says “Then ___ more. Now there are ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Number line jumps start at 0:</b> “Find and point to the first number. Now jump.”</li><li><b>Missing part guessed (Mo):</b> “How many first? How many now? Count the jumps between.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers (3 + 1) on a ten frame first, then come back.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-colour counters and a 0 to 10 number line on the tables. Read each question aloud.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-color counters and a 0 to 10 number line on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: add more on a ten frame, count on, complete ___ + ___ = ___. Leave the number line and the ★★★ questions until adding more on the frame is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First 6, then 2 more: 6 + 2 = 8. Shows: adds more and writes the sentence.</li><li>Start on 5, jump 3: land on 8. Shows: jumps from the start number, not from 0.</li></ul>
 <h4>Show call</h4><p>Show 4 red counters on a ten frame, then add 3 yellow: “Tell me the first, then, now story. What is the addition sentence?” (4 + 3 = 7)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“First there were ___. Then ___ more. Now there are ___.” “___ + ___ = ___.”</p><h4>Support</h4><p>Ten frames, two-colour counters and a 0 to 10 number line on the tables. Students can draw in the empty Now boxes and on the number lines.</p>""",
+<h4>Sentence stem</h4><p>“First there were ___. Then ___ more. Now there are ___.” “___ + ___ = ___.”</p><h4>Support</h4><p>Ten frames, two-color counters and a 0 to 10 number line on the tables. Students can draw in the empty Now boxes and on the number lines.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: find both numbers on the number track to compare; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [

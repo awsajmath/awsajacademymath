@@ -11,14 +11,14 @@ TA = lambda a, b: ANS(f"{a} is □ times as many as {b}.")
 
 
 def U(sn, small, bn, big, k, plain=False, unit=None, sl=None, bl=None):
-    """unknown multiplier: small bar of 1 cell, long bar of k cells (dashed) labelled '? times'."""
+    """unknown multiplier: small bar of 1 cell, long bar of k cells (dashed) labeled '? times'."""
     unit = unit or (60 if k <= 6 else 50)
     return cmp_bars([dict(name=sn, n=1, cell=sl or str(small), right=sl or str(small), fill=LORANGE),
                      dict(name=bn, n=k, dashed=True, plain=plain, mid="? times", right=bl or str(big))], unit=unit, lw=86, h=44)
 
 
 def P(sn, small, bn, big, k, unit=None, cell=None, right_b="?"):
-    """unknown product or unknown small amount: small bar of 1 cell, long bar of k labelled cells."""
+    """unknown product or unknown small amount: small bar of 1 cell, long bar of k labeled cells."""
     unit = unit or (60 if k <= 6 else 50)
     return cmp_bars([dict(name=sn, n=1, cell=str(small), right=str(small), fill=LORANGE),
                      dict(name=bn, n=k, cell=cell or str(small), right=right_b)], unit=unit, lw=86, h=44)
@@ -134,7 +134,7 @@ L["guide"] = {
 <h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then count how many copies make the big amount; numbers within 30.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, time, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Divide: 24 ÷ 6 = 4.</li><li>Missing factor: □ × 5 = 30.</li><li>Read a comparison: 15 is 3 times as many as 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if □ × 5 = 30 is not secure, practise missing factors with a times table square first. That is the whole lesson in small.</div>""",
+<div class="dnm"><b>Gate:</b> if □ × 5 = 30 is not secure, practice missing factors with a times table square first. That is the whole lesson in small.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many times as many?</b> = divide: big ÷ small</li><li><b>how many more?</b> = subtract: big − small</li><li><b>unknown</b> = the number we find (n or ?)</li></ul>
 <h4>Three kinds</h4><ul><li>Times unknown: 18 = n × 6, n = 18 ÷ 6.</li><li>Big amount unknown: d = 4 × 12.</li><li>Small amount unknown: 72 = 8 × b, b = 72 ÷ 8.</li></ul>
 <h4>Routine</h4><p>Read it, draw the bars, ask “times or more?”, write the equation with a letter, solve, check.</p>""",
@@ -159,7 +159,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Missing factor: the times is unknown.", say="“What times 5 makes 30?”",
         ell="Point to the box: “the unknown”. Frame: “6 times 5 is 30.”", tier2="Times table square: find 30 in the 5 column.",
         watch="Writing 25 (30 − 5) or 150. “What times 5?”",
-        stuck="Gate: practise missing factors on the times table square before the lesson."),
+        stuck="Gate: practice missing factors on the times table square before the lesson."),
     _gd(point="Read a comparison from bars: 3 copies of 5.", say="“How many copies of 5?”",
         ell="Frame: “15 is 3 times as many as 5.”", tier2="Count the cells with a finger.",
         watch="Writing 10 (15 − 5). “Count the copies, not the extra.”"),

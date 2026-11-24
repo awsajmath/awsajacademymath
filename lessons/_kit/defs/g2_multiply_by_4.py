@@ -83,7 +83,7 @@ L = dict(
              work=frame(f'6 × 4 = {BOX}'), a="8, 16, 20, 24. 6 × 4 = 24"),
         dict(stars=3, prompt="Ron says: to multiply by 4, double the number, then double again. Is Ron correct? Try it with 5 × 4.",
              work=yes_no() + frame(f'5 → {BOX} → {BOX}') + frame(f'5 × 4 = {BOX}'), a="Yes. 5 → 10 → 20, and 5 × 4 = 20"),
-        dict(stars=3, prompt="A bottle holds 4 litres of juice. Mrs Wilson needs 30 litres. Mrs Wilson has 7 bottles. Is that enough?",
+        dict(stars=3, prompt="A bottle holds 4 liters of juice. Mrs Wilson needs 30 liters. Mrs Wilson has 7 bottles. Is that enough?",
              work=frame(f'7 × 4 = {BOX}') + yes_no(), a="7 × 4 = 28. No, 28 is less than 30"),
     ],
     exit=[
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Use × 4, then compare with 30.", student="“7 × 4 = 28. 28 is less than 30, so no.”",
         steps="1. Find the total: 7 × 4. 2. Compare with 30. 3. Answer yes or no.",
         tell="“Two steps: find how much juice, then check if it is enough.”",
-        ell="Pre-teach “enough” and “litres”. Frame: “28 is less than 30, so ___.”",
+        ell="Pre-teach “enough” and “liters”. Frame: “28 is less than 30, so ___.”",
         tier2="Double, double with 7 (14, 28). Use a number line to compare 28 and 30.",
         watch="Saying yes because 28 is close to 30. Response: “Is 28 more or less than 30?”",
         reveals="Problem solving with × 4. Skip if overloaded."),

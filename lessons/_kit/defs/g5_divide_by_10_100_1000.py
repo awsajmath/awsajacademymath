@@ -2,7 +2,7 @@
 Sources: WRM Y6 Spring Block 3 (Decimals) Step 6 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). Pictures are redrawn: a Gattegno chart (÷ 10 goes down a row) and place value charts
 where each digit moves 1, 2 or 3 places to the right with an arrow. The decimal point stays on its line;
-placeholder zeros are orange, and zeros that only held a place are grey."""
+placeholder zeros are orange, and zeros that only held a place are gray."""
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._w09_g3g4 import chain
@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="× 100 with a decimal (Step 5).", say="“× 100: the digits move 2 places left.”",
         ell="Frame: “3.2 times 100 is ___.”", tier2="Place value chart with counters.",
         watch="Writing 3.200 or 32. “Move both digits 2 places left. Fill the ones with 0.”",
-        stuck="Gate: if × 10 / × 100 is not secure, practise it on the chart before ÷."),
+        stuck="Gate: if × 10 / × 100 is not secure, practice it on the chart before ÷."),
     _gd(point="Value of a hundredths digit.", say="“The 6 is in the hundredths column.”",
         ell="Point and name: ones, tenths, hundredths.", tier2="Put 5.06 on a place value chart.",
         watch="Choosing 0.6. “The 0 is in the tenths. The 6 is one more place right.”"),

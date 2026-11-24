@@ -1,7 +1,7 @@
 """Kindergarten · 20, 30, 40 and 50.
 Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 2 teaching slides, worksheet, answers, true or false,
 TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a loose pile of counters
-then full ten frames, bundles of 10 straws, base 10 tens, a Base 10 | Number | How many tens? table, labelled
+then full ten frames, bundles of 10 straws, base 10 tens, a Base 10 | Number | How many tens? table, labeled
 picture choices, a bean-bag hoop and bags of 10 dates."""
 import svg
 from lessons import SBOX, choices, yes_no, _gd

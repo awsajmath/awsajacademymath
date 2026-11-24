@@ -98,7 +98,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1x2flj2MMypwUUigxeARcNBJ8NR0LZ
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A number line is split into equal intervals, and each interval is worth the whole ÷ the number of intervals: “The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p>
 <div class="dnm"><b>Do not miss:</b> work out what each interval is worth first, then everything else follows. Count the intervals (spaces), not the marks.</div>
-<h4>Key model</h4><p>A big number line with the marks labelled in colour; count the spaces, not the marks.</p>
+<h4>Key model</h4><p>A big number line with the marks labeled in color; count the spaces, not the marks.</p>
 <h4>Avoid</h4><p>Only showing 0 to 100 lines in 10s. Accepting a placed number without asking “Is it on a mark or between marks?”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, multiply, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 40, 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
@@ -111,7 +111,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A points to each space and counts; partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Treats an estimate as exact:</b> “Is it on a mark? No, so we estimate.”</li><li><b>Miscounts intervals, so wrong labels:</b> re-count, re-divide, label each mark.</li></ul>
 <h4>If stuck</h4><p>Forced choice first: “Before or after halfway? Closer to which end?” then the number.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labelled 0 to 100 line on the board.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labeled 0 to 100 line on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the line, find the interval value, place exact numbers. Leave the ★★★ estimating until reading marks is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 50, 5 intervals: each is worth 10, counting up in 10s. Shows: interval value = range ÷ intervals.</li><li>Estimate 75 on a 0 to 100 line in 10s: halfway between 70 and 80. Shows: estimating within an interval.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 100 line in 10s with an arrow at 55. “What number? On a mark or between? How do you know?”</p>""",
@@ -126,11 +126,11 @@ for p, g in zip(L["prereq"], [
     _gd(point="Divide 100 into 10 equal parts.", say="“10 groups of 10 make 100. So 100 ÷ 10 is…?”", ell="Frame: “100 shared into 10 is ___.”",
         tier2="Show 10 rods making 100; share them into 10 piles.", watch="Answering 90 (subtracting). Response: “÷ means share into equal groups.”"),
     _gd(point="Count intervals (spaces), not marks.", say="“Point to each space. How many spaces?”", ell="Teach: “interval = space”. Students point and say “space” for each one.",
-        tier2="Shade each space in a different colour, then count the colours.", watch="Counting 5 marks instead of 4 spaces. Response: “Count the spaces, not the lines.”"),
+        tier2="Shade each space in a different color, then count the colors.", watch="Counting 5 marks instead of 4 spaces. Response: “Count the spaces, not the lines.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Each interval is worth the whole ÷ the number of intervals.", ell="Pre-teach 3 words only: interval, mark, estimate. Point to a space, a mark and a between-point as you say each word.",
                        student="“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: label every mark in colour on a big line before any reading. Keep the labelled line up all lesson.")
+                       tier2="Model before procedure: label every mark in color on a big line before any reading. Keep the labeled line up all lesson.")
 for p, g in zip(L["ido"], [
     _gd(point="Read the ends, count 10 intervals, divide: 20 ÷ 10 = 2.", steps="1. Read the start and end. 2. Count the spaces. 3. Divide. 4. Count up and write.",
         say="“The start is 0. The end is 20. There are 10 intervals. Each interval is worth 2.”", student="Students echo the full stem.",

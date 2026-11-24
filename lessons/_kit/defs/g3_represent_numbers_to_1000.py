@@ -182,7 +182,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Sort the counters: 100s, 10s, 1s. 2. Count the 100s: 5. 3. 10s: none, write 0. 4. 1s: 8. Write 508.",
         tell="“The counters are mixed up. Sort them first, then check for an empty column.”",
         ell="Frame: “There are 5 hundreds, no tens and 8 ones. The number is ___.”",
-        tier2="Tick each counter in a colour for its column: hundreds one colour, ones another.",
+        tier2="Tick each counter in a color for its column: hundreds one color, ones another.",
         watch="Writing 58 or 85. Response: “Are there any tens? What holds the tens place?”", reveals="Sorts by value and uses the place holder."),
     _gd(point="★★ Draw 606: the tens column stays empty.",
         steps="1. Read 606: 6 hundreds, 0 tens, 6 ones. 2. Draw 6 hundred counters. 3. Leave the tens column empty. 4. Draw 6 one counters.",

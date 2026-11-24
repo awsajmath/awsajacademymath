@@ -1,7 +1,7 @@
 """G3 · Round to the nearest 10.
 Sources: WRM Y4 Autumn Block 1 Step 14 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Rounding number lines are redrawn big and full width, with the
-halfway mark a tall red line labelled 'halfway' (rline, defs/_g3_rounding.py)."""
+halfway mark a tall red line labeled 'halfway' (rline, defs/_g3_rounding.py)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_rounding import rline
@@ -123,7 +123,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Find the ones digit.", say="“Which digit is in the ones?”", ell="Point and say: “tens, ones”.", tier2="Write 73 in a tens | ones chart.",
         watch="Saying 7. Response: “The ones is the last digit.”"),
     _gd(point="The multiple of 10 after 73 is 80.", say="“Count on in 10s from 70.”", ell="Frame: “___ is between ___ and ___.”", tier2="Use the hundred square: find 73, look along the row.",
-        watch="Saying 74. Response: “A multiple of 10 ends in 0.”", stuck="Gate: if this is not secure, practise the ten before and after on a 0 to 100 line first."),
+        watch="Saying 74. Response: “A multiple of 10 ends in 0.”", stuck="Gate: if this is not secure, practice the ten before and after on a 0 to 100 line first."),
     _gd(point="Multiples of 10 end in 0, including 300.", say="“Does it end in 0?”", ell="Teach “multiple of 10 = ends in 0”.", tier2="Count in 10s to check 40.",
         watch="Leaving out 300. Response: “300 ends in 0, so it is a multiple of 10.”"),
 ]): p["guide"] = g
@@ -136,7 +136,7 @@ for p, g in zip(L["ido"], [
         student="“73 rounded to the nearest 10 is 70.”", ell="Point to 70, then 80, then the arrow; choral echo.", tier2="Hop a finger along the jumps.",
         watch="Saying “round down to 60”. Response: “Never down: it is closer to 70.”"),
     _gd(point="Exactly halfway: a 5 goes to the next ten, so 75 → 80.", say="“5 jumps back, 5 jumps on. A 5 goes to the next multiple of 10.”", student="“A 5 rounds to the next multiple of 10.”",
-        ell="Point to the red halfway mark and say “halfway”.", tier2="Colour the halfway mark red on a personal line.", watch="Answering 70 or “both”. Response: “It is the rule: 5 goes to the next ten.”"),
+        ell="Point to the red halfway mark and say “halfway”.", tier2="Color the halfway mark red on a personal line.", watch="Answering 70 or “both”. Response: “It is the rule: 5 goes to the next ten.”"),
     _gd(point="3-digit numbers: same method. 144 → 140.", say="“Which multiples of 10 are before and after 144?”", ell="Frame: “The multiples of 10 are ___ and ___.”",
         tier2="Cover the hundreds digit: think 44.", watch="Writing 100 or 200 (rounding to the hundred). Response: “Nearest 10: the answer ends in 0, close to 144.”"),
 ]): p["guide"] = g

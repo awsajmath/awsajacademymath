@@ -1,7 +1,7 @@
 """G1 · Draw 2D shapes.
 Sources: WRM Y2 Autumn Block 3 Step 4 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
 and its Guide D teaching guide (Curriculum Hub). Students draw on big squared and dotty grids (data-write so the sheet
-gives them room); a green dot marks a start point in the modelled problems."""
+gives them room); a green dot marks a start point in the modeled problems."""
 import svg
 from lessons import BOX, SBOX, yes_no, _gd, choices
 from defs._g1_shapes import pic, paper, turn, frame, GAP, GAPS, SQUARE, TRI, PENT, HEX, SAM4

@@ -127,7 +127,7 @@ L["guide_url"] = "https://drive.google.com/file/d/11tLeu_xIDqJjLFUAiCwzIubSI8uh5
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A point in the first quadrant is named by an ordered pair (x, y): read across the x-axis first, then up the y-axis. “Along the corridor, then up the stairs.”</p>
 <div class="dnm"><b>Do not miss:</b> coordinates are ordered: x (across) first, then y (up). (2, 4) and (4, 2) are different points.</div>
-<h4>Key model</h4><p>A big labelled grid. Trace from the origin: orange arrow across, green arrow up. x is blue, y is red, on the grid and in the pair boxes.</p>
+<h4>Key model</h4><p>A big labeled grid. Trace from the origin: orange arrow across, green arrow up. x is blue, y is red, on the grid and in the pair boxes.</p>
 <h4>Avoid</h4><p>Letting students say y first; skipping the across-then-up trace. No negative coordinates or other quadrants this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count across from 0 on a number line (4).</li><li>Count up from 0 (5).</li><li>Order of a pair: in (5, 7) the first number is 5.</li></ul>
@@ -145,7 +145,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 across and 5 up = (3, 5). Shows: order x then y.</li><li>On the y-axis, 6 up = (0, 6). Shows: 0 on an axis.</li></ul>
 <h4>Show call</h4><p>“Joining (2, 2), (2, 6), (6, 6), (6, 2) makes a square. True or false? Plot and check.” (True: every side is 4 long.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The x-coordinate is ___, the y-coordinate is ___, so the point is (___, ___).” · “I go across first, then up.”</p><h4>Support</h4><p>Keep a large labelled grid and a counter on every table. x is blue, y is red everywhere.</p>""",
+<h4>Sentence stems</h4><p>“The x-coordinate is ___, the y-coordinate is ___, so the point is (___, ___).” · “I go across first, then up.”</p><h4>Support</h4><p>Keep a large labeled grid and a counter on every table. x is blue, y is red everywhere.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line for rounding and a times table square.")
 for p, g in zip(L["prereq"], [
@@ -184,7 +184,7 @@ for p, g in zip(L["wedo"], [
         ell="Partners use the words “across” and “up” for every pair.", tier2="Plot with counters first; when correct, replace each counter with a dot.",
         watch="H (5, 0) plotted at (0, 5). Response: “Across 5, up 0: it stays on the x-axis.”"),
     _gd(point="Find a missing corner from shared x and y values.", say="“The missing corner is below (9, 5): same x. It is across from (3, 1): same y.”", student="“The fourth corner is (9, 1).”",
-        ell="Teach “corner” (point to one) and “below” and “across from” with gestures.", tier2="Lay two rulers along the grey sides to see where the last corner must be.",
+        ell="Teach “corner” (point to one) and “below” and “across from” with gestures.", tier2="Lay two rulers along the gray sides to see where the last corner must be.",
         watch="Guessing (9, 5) again or (1, 9). Response: “Which x is the same as the corner above it? Which y is the same as the corner beside it?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

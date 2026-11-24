@@ -1,7 +1,7 @@
 """G1 · Sort 2D shapes.
 Sources: WRM Y2 Autumn Block 3 Step 7 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
 and its Guide D teaching guide (Curriculum Hub). Shapes are redrawn as clean svg with letters; students sort by writing
-the letters in labelled sorting hoops (bigger and calmer than drawing lines across the page)."""
+the letters in labeled sorting hoops (bigger and calmer than drawing lines across the page)."""
 import svg
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._g1_shapes import (pic, pics, hoops, paper, turn, frame, GAP, GAPS,
@@ -17,7 +17,7 @@ def mh(s, mm):
 
 
 def sortpic(items, labels, wide=False, mm=None):
-    """lettered shapes and two labelled hoops; students write the letters in the hoops.
+    """lettered shapes and two labeled hoops; students write the letters in the hoops.
     wide: shapes on the left (3 per row), hoops on the right; otherwise shapes above the hoops."""
     n = len(items)
     if wide:
@@ -75,7 +75,7 @@ L = dict(
         dict(prompt="How have the shapes been sorted?",
              svg=hp([None, None], [[(TRI, "orange"), (TRI_R, "blue"), (SCALENE, "green")], [(SQUARE, "pink"), (RECT, "yellow"), (KITE, "purple")]]),
              work=frame(f'{BOX} sides and {BOX} sides'), a="Group 1: 3 sides (triangles). Group 2: 4 sides.",
-             notes="ASK: 'What is the same about every shape in this group?' Count the sides of each: 3, 3, 3. Then 4, 4, 4. SAY: 'These shapes are grouped together because they have 3 sides.' Write the labels in the blank boxes. ASK: 'Did colour help? No: the colours are mixed.'"),
+             notes="ASK: 'What is the same about every shape in this group?' Count the sides of each: 3, 3, 3. Then 4, 4, 4. SAY: 'These shapes are grouped together because they have 3 sides.' Write the labels in the blank boxes. ASK: 'Did color help? No: the colors are mixed.'"),
     ],
     wedo=[
         dict(prompt="Tiny sorted these. Circle 2 mistakes.",
@@ -129,21 +129,21 @@ L["guide_url"] = "https://drive.google.com/file/d/1p4_4RNQroZoy1gv8brlkTyfpID51u
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>2D shapes can be sorted into groups by a rule, most usefully the number of sides or vertices (or straight versus curved), and the rule is said with: “These shapes are grouped together because ___.”</p>
 <div class="dnm"><b>Do not miss:</b> pick a rule first, then every shape either fits it or does not. Count sides and vertices to prove the group: never “it looks like…”.</div>
-<h4>Key model</h4><p>Real flat shape tiles in labelled sorting hoops; the rule stays visible.</p>
-<h4>Avoid</h4><p>Accepting colour or size as the maths goal. Naming a shape by look.</p>""",
+<h4>Key model</h4><p>Real flat shape tiles in labeled sorting hoops; the rule stays visible.</p>
+<h4>Avoid</h4><p>Accepting color or size as the math goal. Naming a shape by look.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, money, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: pentagon.</li><li>Count sides: 4.</li><li>Count vertices: 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR TA pre-teach first with real tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups</li><li><b>group</b> = shapes that are the same in one way</li><li><b>rule</b> (property) = what is the same in a group</li></ul>
 <h4>Teacher words</h4><ul><li>“How could we sort these shapes into groups?”</li><li>“What is the same about every shape in this group?”</li><li>“How many sides? Which group does it belong in?”</li><li>“How have these shapes been sorted?”</li></ul>
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Name the shapes and count sides and vertices.</li><li>Sort into given labelled groups first (triangles, squares).</li><li>Read a finished sort: “What is the rule?”</li><li>Choose your own rule and sort.</li><li>Order shapes from fewest to most sides.</li><li>Draw shapes that fit a rule.</li></ol>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Name the shapes and count sides and vertices.</li><li>Sort into given labeled groups first (triangles, squares).</li><li>Read a finished sort: “What is the rule?”</li><li>Choose your own rule and sort.</li><li>Order shapes from fewest to most sides.</li><li>Draw shapes that fit a rule.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A places a shape, partner B says the rule; swap.</p>
 <h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Tiny):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ sort within 2 minutes. Shape tiles and hoops on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: sort by number of sides into two labelled hoops and say the rule. Leave ordering, drawing and “make your own rule” until sorting by one rule is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: sort by number of sides into two labeled hoops and say the rule. Leave ordering, drawing and “make your own rule” until sorting by one rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Kay's triangles and hexagons: correct. Shows: reads a sort by counting sides, not by look.</li><li>Two of these shapes have 5 sides: true (6, 5, 5). Shows: counts sides to justify a claim.</li></ul>
-<h4>Show call</h4><p>Two new hoops with blank labels: a square, a kite and a long rectangle in one; two different octagons in the other. “How have these shapes been sorted? Which rule is more useful: colour or number of sides? Why?” (4 sides and 8 sides.)</p>""",
+<h4>Show call</h4><p>Two new hoops with blank labels: a square, a kite and a long rectangle in one; two different octagons in the other. “How have these shapes been sorted? Which rule is more useful: color or number of sides? Why?” (4 sides and 8 sides.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“These shapes are grouped together because ___.” “I put the ___ in this group because ___.”</p><h4>Support</h4><p>Flat shape tiles, two hoops or circles of string, a feely bag.</p>""",
 }
@@ -160,7 +160,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="Pick a rule (property), then every shape either fits it or does not.",
                        ell="Pre-teach 3 words only: sort, group, rule. Put a tile in a hoop, then say the rule.",
                        student="“These shapes are grouped together because ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Real tiles and two labelled hoops; keep the rule card on view.")
+                       tier2="Real tiles and two labeled hoops; keep the rule card on view.")
 for p, g in zip(L["ido"], [
     _gd(point="Sort into given groups: count the sides, then place the shape.", steps="1. Read the labels. 2. Count the sides of A. 3. Write A in its hoop. 4. Do B, C, D.",
         say="“How many sides? Which group does it belong in?”", student="“I put A in this group because it has 3 sides.”",
@@ -168,7 +168,7 @@ for p, g in zip(L["ido"], [
         watch="Leaving the turned square out. Response: “Count: 4 equal sides. It is still a square.”"),
     _gd(point="Read a finished sort: find what is the same in each group.", say="“What is the same about every shape in this group?”", student="“These shapes are grouped together because they have 3 sides.”",
         ell="Frame: “They all have ___ sides.”", tier2="Count the sides of each shape and write the number next to it.",
-        watch="Saying “colour” when colours are mixed. Response: “Look again: count the sides.”"),
+        watch="Saying “color” when colors are mixed. Response: “Look again: count the sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Check a sort by counting every shape.", say="“What mistakes has Tiny made?”", student="“The rectangle is not a square because its sides are not equal.”",
@@ -192,9 +192,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Sort by 4 sides or not 4 sides.", steps=_sort, tell="“Shapes in the 4 sides hoop can look different. Count!”",
         ell="Forced choice: “4 sides or not 4 sides?”", tier2="Do one shape at a time; cover the others.",
         watch="Putting the circle in the 4 sides hoop. Response: “A circle has no straight sides.”"),
-    _gd(point="Read a finished sort: squares and circles.", steps="1. Look at hoop 1. 2. What is the same? 3. Look at hoop 2. 4. Write both rules.", tell="“Look at the shape, not the colour.”",
+    _gd(point="Read a finished sort: squares and circles.", steps="1. Look at hoop 1. 2. What is the same? 3. Look at hoop 2. 4. Write both rules.", tell="“Look at the shape, not the color.”",
         ell="Word bank: squares, circles, triangles.", tier2="Forced choice: “squares or triangles?”",
-        watch="Writing a colour. Response: “Is there a rule about the shape?”"),
+        watch="Writing a color. Response: “Is there a rule about the shape?”"),
     _gd(point="★★ Check Kay's sort: one shape is in the wrong group.", steps="1. Count the sides of every shape. 2. Check it matches the label. 3. Find the one that does not.", tell="“Check every shape, even the ones that look right.”",
         ell="Frame: “The ___ has ___ sides.”", tier2="Write the count next to each shape.",
         watch="Saying yes without counting. Response: “Count the kite's sides.”"),
@@ -207,9 +207,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Draw 3 different pentagons for one group.", steps="1. 5 straight sides each. 2. Count as you draw. 3. Make each one different.", tell="“Every shape in the hoop must have 5 sides.”",
         ell="Word bank: pentagon = 5.", tier2="Put 5 dots first, then join them.",
         watch="A shape with 4 or 6 sides. Response: “Count the sides out loud.”", reveals="Skip if overloaded."),
-    _gd(point="★★★ Choose a rule, label the hoops and sort.", steps="1. Look at all the shapes. 2. Pick a rule (sides). 3. Write the labels. 4. Sort the letters.", tell="“Pick a rule about the shape, not the colour.”",
+    _gd(point="★★★ Choose a rule, label the hoops and sort.", steps="1. Look at all the shapes. 2. Pick a rule (sides). 3. Write the labels. 4. Sort the letters.", tell="“Pick a rule about the shape, not the color.”",
         ell="Frame: “These shapes are grouped together because ___.”", tier2="Offer two rule cards to choose from: 3 sides, 4 sides.",
-        watch="Sorting by colour. Response: “Colour is one way. Now sort by number of sides.”", reveals="Skip if overloaded."),
+        watch="Sorting by color. Response: “Color is one way. Now sort by number of sides.”", reveals="Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Check a sort: triangles have 3 sides, hexagons have 6.", ell="Read the labels aloud.", tier2="Allow counting marks on the shapes.",

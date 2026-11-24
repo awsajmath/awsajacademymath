@@ -110,7 +110,7 @@ for p, g in zip(L["prereq"], [
         steps=["Touch 97, 98, 99.", "Say the number after 99.", "Write 100."],
         tools=[{"k": "numbertrack", "from": 97, "to": 100, "hide": [100], "marker": 97}, {"k": "hundred", "end": 100, "window": [91, 100], "hide": [100]}],
         point="Count on to 100.", say="“97, 98, 99 ...”", ell="Stretch “one hun-dred”.", tier2="Point on a hundred square.",
-        watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practise 50 to 100 first."),
+        watch="Saying 910. Response: “After 99 comes one hundred.”", stuck="Gate: if the count to 100 is shaky, practice 50 to 100 first."),
     _gd(intro="We find the number after 59.",
         steps=["Find 59.", "Count on 1: a new ten.", "Say: “After 59 comes 60.”"],
         tools=[{"k": "numbertrack", "from": 57, "to": 60, "hide": [60], "marker": 57}, {"k": "hundred", "end": 100, "window": [51, 60], "hide": [60]}],

@@ -162,7 +162,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="Make fractions comparable, then order them. Same denominator: order the numerators.",
                        ell="Pre-teach 3 words only: order, ascending, descending. Say each, students repeat with the hand gesture.",
                        student="“In ascending order: ___, ___, ___. The smallest is ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: place fractions on a 0 to 1 number line first. Give an arrow strip labelled “smallest → greatest”.",
+                       tier2="Model before procedure: place fractions on a 0 to 1 number line first. Give an arrow strip labeled “smallest → greatest”.",
                        watch="Ordering by the denominators. “Are the parts the same size? Convert first.”")
 for p, g in zip(L["ido"], [
     _gd(point="Same denominator: order the numerators on a number line.", say="“Are we ordering ascending or descending?”",

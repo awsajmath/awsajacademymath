@@ -133,7 +133,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers, mirrors and cut-out shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fold to test, identify, draw a vertical line. Leave the ★★★ complete-the-shape and the 6-sided drawing until the vertical line is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li><li>A right-angled triangle: no vertical line of symmetry. Shows: identifies and justifies by folding.</li></ul>
-<h4>Show call</h4><p>A square (correct line) and an off-centre line on a triangle: “Which has a correct vertical line of symmetry? How do you know?”</p>""",
+<h4>Show call</h4><p>A square (correct line) and an off-center line on a triangle: “Which has a correct vertical line of symmetry? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“This shape is symmetrical because both sides are the same.” “I know this is a line of symmetry because it folds onto itself.”</p><h4>Support</h4><p>Cut-out shapes to fold, small mirrors, rulers.</p>""",
 }
@@ -170,7 +170,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “Both sides have ___ squares.”", tier2="Count the squares to the left and right of the line.",
         watch="Thinking the diamond is wrong because it is tilted. Response: “Count each side. Equal?”"),
     _gd(point="The outline can be symmetrical but the picture not: the dots must match too.", say="“Fold on the line. Does red land on red?”", student="“It is not symmetrical because the dots do not match.”",
-        ell="Teach “match”: the same colour in the same place.", tier2="Use a mirror on the line and look at the dots.",
+        ell="Teach “match”: the same color in the same place.", tier2="Use a mirror on the line and look at the dots.",
         watch="“It is a pentagon so it is symmetrical” (Ron). Response: “Check everything, not only the outline.”", reveals="Checks the whole image, not only the outline."),
 ]): p["guide"] = g
 _fold = "1. Find the middle at the top. 2. Draw straight down with a ruler. 3. Fold or use a mirror. 4. Do both halves match?"
@@ -203,7 +203,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Draw an accurate vertical line on a rectangle and a triangle.", ell="Read the prompt aloud and gesture “vertical”.", tier2="Allow a ruler and a mirror.",
-        watch="Off-centre lines. Response tomorrow: dot the top and bottom middle, then join.", reveals="Can draw an accurate vertical line."),
+        watch="Off-center lines. Response tomorrow: dot the top and bottom middle, then join.", reveals="Can draw an accurate vertical line."),
     _gd(point="A right-angled triangle has no vertical line of symmetry.", ell="Frame given on the sheet.", tier2="Allow a cut-out to fold.",
         watch="Saying yes because it is a triangle. Response: fold it in front of the student.", reveals="Identifies and justifies by folding."),
 ]): p["guide"] = g

@@ -1,8 +1,8 @@
 """G5 · Order of operations.
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: WRM's priority pyramid,
-counter arrays, and expressions with colour-coded brackets and numbered step badges (1 = do this first).
-Powers are on the pyramid (as in WRM) but not practised: CCSS 5.OA.A.1 has no exponents. Money is in dollars."""
+counter arrays, and expressions with color-coded brackets and numbered step badges (1 = do this first).
+Powers are on the pyramid (as in WRM) but not practiced: CCSS 5.OA.A.1 has no exponents. Money is in dollars."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import expr, pyramid, counters, RED_C, BLUE_C, YEL_C, tokens
 from defs._g5_algebra import vstack, hstack
@@ -112,7 +112,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A calculation with more than one operation is not always done left to right: brackets first, then × and ÷, then + and −. “Which operation has greater priority? Do that part first.”</p>
 <div class="dnm"><b>Do not miss:</b> operations have a priority order, and brackets change what you do first. × and ÷ share a level; + and − share a level: on one level, work left to right.</div>
 <h4>Key model</h4><p>WRM's priority pyramid (brackets, powers, × ÷, + −) with counter arrays. Orange step badges under the signs show the order: 1 first.</p>
-<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practised (not in CCSS 5.OA.A.1).</p>""",
+<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the TA pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
@@ -212,7 +212,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Number ÷ and × first (same level, left to right): 24 ÷ 4 = 6, then 2 × 3 = 6. 2. Then + last: 6 + 6 = 12.",
         tell="“There are two top-level operations. Do both before the +.”",
         ell="Frame: “The ÷ and × have greater priority, so I do them first.”",
-        tier2="Ring 24 ÷ 4 and 2 × 3 in two colours. Write each answer under it.",
+        tier2="Ring 24 ÷ 4 and 2 × 3 in two colors. Write each answer under it.",
         watch="Working left to right: 24 ÷ 4 = 6, 6 + 2 = 8, 8 × 3 = 24."),
     _gd(point="★★ Insert brackets to make the calculation correct.",
         steps="1. Work it out with no brackets. 2. Try brackets round two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",

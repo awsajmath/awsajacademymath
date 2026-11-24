@@ -22,7 +22,7 @@ def _t(x, y, t, fs=22, w="700", fill="#222", anchor="middle"):
 # ---------------------------------------------------------------- mixed numbers
 def mbars(rows, d, nb, unit=120, h=40, fs=28, write=False, labels=True):
     """Rows of mixed numbers as whole bars side by side (same length bars, so the amounts line up).
-    rows = list of (wholes, numerator); each row gets its own colour. labels: False = a box to write the number."""
+    rows = list of (wholes, numerator); each row gets its own color. labels: False = a box to write the number."""
     rs = []
     for i, (w, n) in enumerate(rows):
         lab = M(w, n, d) if n else (w * d, d)
@@ -132,7 +132,7 @@ def dnl(d1, d2, lo=0, hi=1, top="mixed", bot="mixed", ring=(), w=600, fs=24, gap
     the bottom into d2. top / bot: 'mixed' (whole numbers and mixed numbers), 'improper' (every tick as n/d),
     'wholes' (whole numbers only) or 'none'. box_top / box_bot: steps with a write-in box instead of a label.
     ring = top steps to frame in red, straight down through both lines (the matching points).
-    only_top / only_bot: label only these steps (whole numbers are always labelled)."""
+    only_top / only_bot: label only these steps (whole numbers are always labeled)."""
     x0 = 36
     lab_h = fs * 2.6 + 6
     y1 = lab_h + 22
@@ -189,7 +189,7 @@ def table(head, rows, widths, rh=52, fs=24, hfill="#e9eef4"):
 
 
 def chain(items, ops, fs=30, bh=64, gap=96, minw=96):
-    """Steps in a row: boxes holding items (None = empty box to write in) with an arrow labelled by each op
+    """Steps in a row: boxes holding items (None = empty box to write in) with an arrow labeled by each op
     between them, e.g. chain(["342", None, None], ["× 2", "× 10"])."""
     ws = [max(minw, len(str(t or "")) * fs * 0.6 + 30) for t in items]
     body, x = "", 4
@@ -250,7 +250,7 @@ def strack(cells, rule=None, cw=78, ch=64, fs=30, gap=14, rules=None, units=Fals
 
 
 def hopline(lo, hi, step=1, start=None, jump=0, hops=0, label_every=1, w=620, fs=20, write=True):
-    """A number line from lo to hi with a tick every `step`, labelled every `label_every` ticks.
+    """A number line from lo to hi with a tick every `step`, labeled every `label_every` ticks.
     Draws `hops` jumps of size `jump` from `start` (negative jump = back) for students to continue."""
     n = (hi - lo) // step
     x0 = 20

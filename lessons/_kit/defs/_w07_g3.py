@@ -2,7 +2,7 @@
 non-unit fractions, the whole, counting past 1, partitioning mixed numbers and fraction number lines).
 Not a lesson file (leading underscore). Builds on defs/_w09_g3g4.py, defs/_g4_fractions_b.py, defs/_g4_fractions.py
 and defs/g4_recognise_equivalent_fractions.py (imported, never edited):
-  arr      an array of counters, split into coloured parts (partition), with crossed-out columns or rows (adjust)
+  arr      an array of counters, split into colored parts (partition), with crossed-out columns or rows (adjust)
   talk     a named speech bubble with lines of plain text
   dh       a double-and-halve diagram (12 × 5 → 6 × 10)
   gshape   a shape made of grid squares, cut into parts with thick lines (equal area, different shapes)
@@ -11,7 +11,7 @@ and defs/g4_recognise_equivalent_fractions.py (imported, never edited):
   mline    a number line between whole numbers in fraction steps, with mixed-number labels, boxes and arrows
   wline    a whole-number line with an arrow
   track    a number track (cells with fractions or mixed numbers, empty cells to write in)
-  clock    an analogue clock
+  clock    an analog clock
 """
 import math
 import svg
@@ -114,8 +114,8 @@ def dh(a, b, c, d, fs=40):
 # ---------------------------------------------------------------- shapes cut into parts
 def gshape(parts, s=44, shade=(), grid=True, write=False, fills=None):
     """A shape made of grid squares. parts = list of cell lists [(row, col), ...], one list per part.
-    Thick lines go round each part; thin grey lines show the grid squares inside a part (grid=True).
-    shade = indices of the parts to colour (fills = one colour per part, default one blue for all)."""
+    Thick lines go round each part; thin gray lines show the grid squares inside a part (grid=True).
+    shade = indices of the parts to color (fills = one color per part, default one blue for all)."""
     owner = {}
     for i, cells in enumerate(parts):
         for rc in cells:
@@ -181,7 +181,7 @@ def cparts(fracs, r=70, shade=(), fill=C1, write=False):
 
 
 def hexparts(r=72, shade=(), fill=C1, n=6):
-    """A regular hexagon (flat top) cut from the centre into 6 equal triangles (n=6) or 3 equal rhombuses (n=3)."""
+    """A regular hexagon (flat top) cut from the center into 6 equal triangles (n=6) or 3 equal rhombuses (n=3)."""
     cx, cy = r + 6, r * 0.866 + 6
     pts = [(cx + r * math.cos(math.pi / 3 * k), cy + r * math.sin(math.pi / 3 * k)) for k in range(6)]
     body = ""
@@ -255,7 +255,7 @@ def iline(n, w=520, fs=24, over=None, boxes=False, blank=False, guides=0, uneven
     """A 0 to 1 number line. n equal intervals (inner markers at k/n); uneven = list of inner marker positions
     (fractions of the line) instead; blank = only 0 and 1 (students draw the markers).
     over = token written over every interval (e.g. (1, 4)); boxes = a write-in box over every interval.
-    guides = k grey guide dots under the line at k equal steps (help to draw equal parts).
+    guides = k gray guide dots under the line at k equal steps (help to draw equal parts).
     above = {marker index: token} labels over markers; mark = marker index with an orange dot."""
     x0 = 30
     y = 30 + (fs * 2.4 + 14 if (over or boxes or above) else 0)
@@ -299,8 +299,8 @@ def _auto(v, d):
 
 
 def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=False, write=None, dot=None):
-    """A number line from lo to hi (whole numbers, always labelled) in steps of 1/d.
-    show = steps (counted from lo) labelled with their fraction or mixed number; boxes = steps with a write-in box
+    """A number line from lo to hi (whole numbers, always labeled) in steps of 1/d.
+    show = steps (counted from lo) labeled with their fraction or mixed number; boxes = steps with a write-in box
     under them; arrows = {step: token or None} an arrow down onto that tick from a label (None = a box) above;
     mid = a dashed 'midpoint' marker halfway between each pair of whole numbers; dot = steps with an orange dot."""
     n = (hi - lo) * d
@@ -343,7 +343,7 @@ def mline(d, lo, hi, w=600, fs=22, show=(), boxes=(), arrows=None, bw=None, mid=
 
 
 def wline(lo, hi, step, label_every, arrow=None, w=560, fs=22):
-    """A whole-number line from lo to hi with a tick every `step`, labelled every `label_every` ticks, and an arrow
+    """A whole-number line from lo to hi with a tick every `step`, labeled every `label_every` ticks, and an arrow
     with an empty box above the value `arrow`."""
     n = (hi - lo) // step
     x0 = 30
@@ -390,7 +390,7 @@ def track(items, fs=26, ch=86, minw=96, gap=10, jump=None):
 
 # ---------------------------------------------------------------- time
 def clock(h, m, r=84):
-    """An analogue clock showing h:m (numbers 1 to 12, minute ticks)."""
+    """An analog clock showing h:m (numbers 1 to 12, minute ticks)."""
     cx = cy = r + 8
     body = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="#222" stroke-width="4"/>'
     for k in range(60):

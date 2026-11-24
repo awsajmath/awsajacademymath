@@ -210,7 +210,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Total. 2. 23 → 25 is +2. 3. 48 − 2 = 46.",
         tell="“△ is just a missing number. Total: opposite ways.”",
         ell="Teach “symbol”: △ stands for a number.", tier2="Draw the two bars.",
-        watch="Writing 50. “23 went up, so 48 goes down.”", reveals="Generalises the rule. Skip if overloaded."),
+        watch="Writing 50. “23 went up, so 48 goes down.”", reveals="Generalizes the rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Same total: +4, −4. 271.", reveals="Keeps the total the same.",

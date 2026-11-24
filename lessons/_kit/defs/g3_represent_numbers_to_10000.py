@@ -1,7 +1,7 @@
 """G3 · Represent numbers to 10,000.
 Sources: WRM Y4 Autumn Block 1 Step 5 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_g3_place_value.py): the
-Thousands | Hundreds | Tens | Ones chart with base-10, place value counters or grey counters, and a Gattegno chart."""
+Thousands | Hundreds | Tens | Ones chart with base-10, place value counters or gray counters, and a Gattegno chart."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g3_place_value import pv4, gattegno, write
@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Draw counters to show 1,025.", svg=pv4(0, 0, 0, 0, "blank", body=128),
              work=f'<p class="frame">one thousand and twenty-five</p>', a="1 counter in thousands, 0 in hundreds, 2 in tens, 5 in ones",
              notes="SAY: 'One thousand and twenty-five.' ASK: 'How many thousands? Hundreds? Tens? Ones?' Partners build it with counters on a chart first, then draw. Check the empty hundreds column."),
-        dict(prompt="The counters are all grey. What number is shown?", svg=pv4(5, 7, 4, 0, "grey"), work=NUM, a="5,740",
+        dict(prompt="The counters are all gray. What number is shown?", svg=pv4(5, 7, 4, 0, "grey"), work=NUM, a="5,740",
              notes="ASK: 'Are these counters worth 1?' (No.) 'The column tells us. Thousands column: 5 thousands.' Count each column, then read: 5,740. The ones column is empty, so 0."),
         dict(prompt="What number is shown?", svg=pv4(2, 3, 0, 4, "grey"), work=NUM, a="2,304",
              notes="Cold call: 'What is in the tens column?' (nothing). 'So we write…?' (0). Students write, then show. Watch for 234."),
@@ -95,9 +95,9 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Name the Th H T O columns and each column's value.</li><li>Read a number from base-10 in the chart (3,235).</li><li>Make the zero place holder explicit (2,064).</li><li>Swap to counters: count each column, then read the number.</li></ol>
 <h4>Watch for</h4><ul><li><b>2,342 written as 2000300402:</b> “One digit per column. Th H T O: 2,342.”</li><li><b>Forgetting the 0 (3,42):</b> “Hundreds is empty: write 0. 3,042.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points column by column, left to right; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Reading a grey counter as 1:</b> “Which column is it in? That is its value.”</li><li><b>Counters in the wrong column (Mo: 3,205):</b> “5 tens or 5 ones? Move it to the tens column.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Reading a gray counter as 1:</b> “Which column is it in? That is its value.”</li><li><b>Counters in the wrong column (Mo: 3,205):</b> “5 tens or 5 ones? Move it to the tens column.”</li></ul>
 <h4>If stuck</h4><p>Use a 3-digit number first, then add the thousands column. Fill one column at a time.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a labelled Th | H | T | O chart and counters on the tables.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a labeled Th | H | T | O chart and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and represent a 4-digit number in the chart, with the zero place holder. Leave the ★★★ Gattegno chart and digit cards until the chart model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 thousands, 0 hundreds, 4 tens, 2 ones = 3,042. Shows: representing with a zero place holder.</li><li>The 6 in 4,672 is worth 600. Shows: value depends on the column.</li></ul>
 <h4>Show call</h4><p>Show counters in a chart with an empty hundreds column (7,083). “What number is this? Why do we need the zero?”</p>""",
@@ -107,7 +107,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and real coins.")
 L["learn_guide"] = _gd(point="A digit's value comes from its column: thousands, hundreds, tens, ones.", ell="Pre-teach 3 words only: digit, value, place holder. Point to the chart columns left to right and chorus the four names.",
                        student="“There are ___ thousands, ___ hundreds, ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: place counters into a labelled Th | H | T | O chart, never loose counters. Keep the chart visible.")
+                       tier2="Model before procedure: place counters into a labeled Th | H | T | O chart, never loose counters. Keep the chart visible.")
 for p, g in zip(L["prereq"], [
     _gd(point="10 hundreds make 1,000 (yesterday's lesson).", say="“How many hundreds make one thousand?”",
         ell="Choral count in 100s to 1,000 with a finger for each hundred. Frame: “___ hundreds make 1,000.”",
@@ -126,7 +126,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Read base-10 in the chart: one digit per column.", say="“3 thousands, 2 hundreds, 3 tens, 5 ones. The number is 3,235.”", student="Students echo the full stem.",
         ell="Point to each column before you say its name.",
-        tier2="Build 3,235 with real base-10 (thousand cubes or pictures) in a labelled chart.",
+        tier2="Build 3,235 with real base-10 (thousand cubes or pictures) in a labeled chart.",
         watch="Writing 3000200305. Response: “One digit per column.”"),
     _gd(point="Empty column = 0 place holder: 2,064.", say="“The hundreds column is empty. What do we write?”", student="“The empty column has zero, so I write 0.”",
         ell="Pre-teach “empty” with an open-hands gesture over the column. Students say “empty, write 0”.",
@@ -142,10 +142,10 @@ for p, g in zip(L["wedo"], [
         ell="Partners say the number together, then build it.",
         tier2="Build with real counters on a chart, then draw.",
         watch="Putting 2 counters in hundreds (writing 1,205). Response: “Twenty-five is tens and ones. Hundreds: none.”"),
-    _gd(point="A grey counter's value comes from its column.", say="“Which column is it in? That is its value.”", student="“This counter is worth 1,000 because it is in the thousands column.”",
+    _gd(point="A gray counter's value comes from its column.", say="“Which column is it in? That is its value.”", student="“This counter is worth 1,000 because it is in the thousands column.”",
         ell="Point to each column heading and say its value as you touch a counter.",
         tier2="Write the column value on a sticky note beside each column.",
-        watch="Reading all grey counters as 1 (writing 16). Response: “The column tells you the value.”"),
+        watch="Reading all gray counters as 1 (writing 16). Response: “The column tells you the value.”"),
     _gd(point="Empty tens column: 2,304.", say="“The tens column is empty. So we write…?”",
         ell="Cold call the stem: “There are ___ thousands, ___ hundreds, no tens and ___ ones.”",
         tier2="Cover all but one column; read one column at a time.",
@@ -163,7 +163,7 @@ for p, g in zip(L["youdo"], [
         ell="Say the stem first: “There are 1 thousand, 6 hundreds, 5 tens and 2 ones.”",
         tier2="Count each column with a finger, left to right.",
         watch="Writing 14 (counting all the pieces). Response: “Count one column at a time.”"),
-    _gd(point="Read labelled counters in the chart.",
+    _gd(point="Read labeled counters in the chart.",
         steps="1. Thousands column: 2. 2. Hundreds: 3. 3. Tens: 6. 4. Ones: 5. Write 2,365.",
         tell="“Count the counters in each column separately. Do not add them all up.”",
         ell="Point to each column and say its name before counting.",

@@ -166,7 +166,7 @@ for p, g in zip(L["ido"], [
         ell="Sentence frames on the board for both. Choral read each one.",
         tier2="Build 5 towers of 7 cubes; then regroup as 7 towers of 5.",
         watch="Thinking 35 = 5 × 7 has only one meaning. “Look at the bottom bars: 7 fives.”"),
-    _gd(point="Words to an equation: “is” means =, “6 times as many as 4” means 6 × 4.", say="“What does ‘is’ mean in maths?”",
+    _gd(point="Words to an equation: “is” means =, “6 times as many as 4” means 6 × 4.", say="“What does ‘is’ mean in math?”",
         ell="Write the sentence and the equation one under the other; draw arrows from each word to its symbol.",
         tier2="Give the frame □ = □ × □ and point to each box as you read.",
         watch="Writing 24 × 6 = 4. “The big amount goes first, then =.”"),

@@ -1,8 +1,8 @@
 """G3 · Partition shapes into equal areas. Custom CCSS lesson #32 · 3.G.A.2.
 No White Rose step exists. Sources: the CCSS standard 3.G.A.2 (partition shapes into parts with equal areas; express
 the area of each part as a unit fraction of the whole: a shape cut into 4 parts of equal area, each part is 1/4 of
-the area); its Essential Element EE.3.G.2 (recognise that shapes can be cut into equal parts) for the SPED access
-notes; the MW4K sheets the site lists (halves, thirds and fourths sets; fractions divide and colour), reworded and
+the area); its Essential Element EE.3.G.2 (recognize that shapes can be cut into equal parts) for the SPED access
+notes; the MW4K sheets the site lists (halves, thirds and fourths sets; fractions divide and color), reworded and
 redrawn. Pictures: shapes made of grid squares cut into parts with thick lines, so students COUNT the squares to test
 equal area (equal parts do not need the same shape), plus rectangles, circles, hexagons, squares and triangles cut
 into equal and unequal parts (non-examples)."""
@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Count the squares in each part. Are the 4 parts equal?", svg=G(IOJL),
              work=f'<p class="frame">Each part has {BOX} squares.</p>' + choices(["equal", "not equal"]) + f'<p class="frame">Each part is {BOX} of the area.</p>',
              a="Each part has 4 squares. Equal. Each part is 1/4 of the area.",
-             notes="THINK ALOUD: 'The parts look different. Are they equal?' Count the squares in each colour: 4, 4, 4, 4. SAY: 'Same number of squares, so the same area. Equal parts can be different shapes.' Each part is 1/4."),
+             notes="THINK ALOUD: 'The parts look different. Are they equal?' Count the squares in each color: 4, 4, 4, 4. SAY: 'Same number of squares, so the same area. Equal parts can be different shapes.' Each part is 1/4."),
         dict(prompt="Is each part 1/4 of the area?", svg=G(UNEQ4),
              work=choices(["Yes", "No"]) + f'<p class="frame">The parts have {BOX}, {BOX}, {BOX} and {BOX} squares.</p>',
              a="No. The parts have 1, 2, 2 and 3 squares. They are not equal.",
@@ -131,12 +131,12 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts, partner B checks they are equal; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Lines that make unequal parts:</b> “Count the squares in each part. Same?”</li><li><b>Naming a fraction for unequal parts:</b> “Only equal parts have a fraction name.”</li></ul>
 <h4>If stuck</h4><p>Halves and fourths of a 2 by 4 rectangle first. Cut paper grids and lay parts on top of each other.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and coloured pencils on the tables.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and colored pencils on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts, check equal, name 1/n. Leave the ★★★ problems (same area, different shapes) until equal parts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A strip of 3 squares and two L shapes of 3 squares: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
 <h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Ben says, “Not halves: halves must be rectangles.” “Is Ben right?” (No. 4 squares each: same area, so halves.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The shape is split into ___ equal parts. Each part is 1/___ of the area.” “The parts are not equal because ___.”</p><h4>Support</h4><p>Squared paper, paper shapes to fold, coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“The shape is split into ___ equal parts. Each part is 1/___ of the area.” “The parts are not equal because ___.”</p><h4>Support</h4><p>Squared paper, paper shapes to fold, colored pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins for the money row and a ruler for the length row.")
 L["learn_guide"] = _gd(point="Equal parts have equal area. They do not need the same shape. Each part is 1/n of the whole.",
@@ -148,7 +148,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “There are ___ squares.”", tier2="Touch and count each square; mark it with a dot.",
         watch="Counting the lines (5 or 10). Response: “Count the boxes, not the lines.”"),
     _gd(point="Halves are 2 EQUAL parts.", say="“Are the 2 parts the same size?”",
-        ell="Forced choice: “equal or not equal?”", tier2="Fold paper strips: one in half, one off-centre.",
+        ell="Forced choice: “equal or not equal?”", tier2="Fold paper strips: one in half, one off-center.",
         watch="Choosing B. Response: “B has 2 parts, but are they equal?”",
         stuck="Gate: if equal parts are not secure, fold and compare paper shapes before the lesson."),
     _gd(point="One of 4 equal parts is one fourth.", say="“4 equal parts: each is a fourth.”",
@@ -163,7 +163,7 @@ for p, g in zip(L["ido"], [
         ell="Frame: “Each part has ___ squares.”", tier2="Cut the 4 pieces out of squared paper and count the squares.",
         watch="Saying not equal because the shapes differ. Response: “Count. 4, 4, 4, 4: same area.”"),
     _gd(point="4 parts is not enough: they must be equal.", say="“Count the squares in each part.”", student="“No. The parts are not equal.”",
-        ell="Frame: “The parts have ___, ___, ___ and ___ squares.”", tier2="Colour each part and count its squares.",
+        ell="Frame: “The parts have ___, ___, ___ and ___ squares.”", tier2="Color each part and count its squares.",
         watch="Saying yes because there are 4 parts. Response: “Are they equal? Count.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -196,7 +196,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Equal area, different shapes: thirds.",
         steps="1. Count the squares in each part: 4, 4, 4. 2. Equal. 3. 3 parts: each is 1/3.",
         tell="“Write the number of squares in each part.”", ell="Frame: “Each part has ___ squares.”",
-        tier2="Colour each part a different colour as you count.", watch="Saying not equal (different shapes). Response: “Count the squares.”"),
+        tier2="Color each part a different color as you count.", watch="Saying not equal (different shapes). Response: “Count the squares.”"),
     _gd(point="★★ Make 4 equal parts of 16 squares.",
         steps="1. 16 squares in all. 2. 4 parts: 4 squares each. 3. Draw the lines. 4. Count to check. 5. Shade 1 part.",
         tell="“Every part needs 4 squares.”", ell="Frame: “Each part has ___ squares.”",
@@ -204,7 +204,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ 3 parts but not thirds.", student="“Tiny is wrong. The parts have 2, 2 and 4 squares.”",
         steps="1. Count the squares in each part. 2. Are they all the same? 3. If not, they are not thirds.",
         tell="“Thirds need 3 EQUAL parts.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Colour each part; count.", watch="Agreeing with Tiny. Response: “Count each part. Same?”",
+        tier2="Color each part; count.", watch="Agreeing with Tiny. Response: “Count each part. Same?”",
         reveals="Whether the student checks equal area, not just the number of parts."),
     _gd(point="★★★ 1/4 of the same whole is the same area, whatever the shape.", student="“The same. Both are 1/4 of the same square.”",
         steps="1. Each square is cut into 4 equal parts. 2. Each shaded part is 1/4. 3. Same square, so the same area.",

@@ -102,7 +102,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Build the number in base-10.</li><li>Say: “___ hundreds, ___ tens, ___ ones.”</li><li>Write the values: 200 + 50 + 9.</li><li>Draw the part-whole model.</li><li>Then the tricky case: the place-holder zero (609).</li></ol>
 <h4>Watch for</h4><ul><li><b>423 = 4 + 2 + 3:</b> build it. “Is that 4, or 4 hundreds?”</li><li><b>304 = 300 + 0 + 4:</b> “0 tens adds nothing. Write 300 + 4.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A builds or points, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Parts matched by position, not value:</b> colour-match block, part and value.</li><li><b>“423 has 20 tens”:</b> point to the tens column. “2 tens = 20.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Parts matched by position, not value:</b> color-match block, part and value.</li><li><b>“423 has 20 tens”:</b> point to the tens column. “2 tens = 20.”</li></ul>
 <h4>If stuck</h4><p>Drop to a simpler number (231) or only hundreds and ones (208), then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 and the place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: build, say H/T/O, write the number sentence. Leave the ★★★ digit cards until the standard form is secure.</p>""",
@@ -137,7 +137,7 @@ for p, g in zip(L["ido"], [
         watch="Writing 2 + 5 + 9: “Is that 2, or 2 hundreds?”"),
     _gd(point="Show it as a part-whole model: whole on top, three parts below.", say="“The whole is 182. The parts are 100, 80 and 2.”",
         ell="Frame: “The whole is ___. The parts are ___, ___ and ___.” Choral, then partner.",
-        tier2="Colour-match: hundreds part green, tens yellow, ones red.",
+        tier2="Color-match: hundreds part green, tens yellow, ones red.",
         watch="Matching parts by position, not value. Response: “Which part is the hundreds? Put the biggest first.”"),
     _gd(point="Place-holder zero: 0 tens, so the tens part is missing.", say="“There are no tens. What holds the tens place?” (the zero)", student="“The zero is a place holder. There are no tens.”",
         ell="Pre-teach “place holder” with a hand holding an empty seat. Students repeat “no tens”.",

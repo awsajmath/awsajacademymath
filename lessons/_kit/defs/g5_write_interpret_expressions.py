@@ -2,7 +2,7 @@
 Custom CCSS lesson #26 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
 ("add 8 and 7, then multiply by 2" is 2 × (8 + 7); 3 × (18932 + 921) is three times as large as 18932 + 921),
 and problems made for this class. Pictures: word cards (the first step is blue and goes in blue parentheses,
-"then" the second step goes outside), colour-coded expressions, and bar models showing "times as large"
+"then" the second step goes outside), color-coded expressions, and bar models showing "times as large"
 without working anything out."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import expr, chunks, chunks_v, bar_stack
@@ -95,7 +95,7 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We turn words into expressions (“add 8 and 7, then multiply by 2” is 2 × (8 + 7)) and read what an expression means without working it out (3 × (18,932 + 921) is 3 times as large as 18,932 + 921).</p>
 <div class="dnm"><b>Do not miss:</b> the first step goes in parentheses; “then …” goes outside. A number × ( ) tells how many times as large: no calculating needed.</div>
-<h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a grey card (outside). Bar models: one bar, and the same bar 3 times.</p>
+<h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a gray card (outside). Bar models: one bar, and the same bar 3 times.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.2: write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, time, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (5 + 7) × 2 = 24.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
@@ -103,7 +103,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>expression</b> = numbers and signs, no =</li><li><b>sum / product</b> = add / multiply</li><li><b>times as large</b> = that many of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What happens first? Put it in parentheses.”</li><li>“What happens then? It goes outside.”</li><li>“Do we need to work it out to compare?”</li><li>“How many of them are there?”</li></ul>
 <h4>Routine</h4><p>Words to expression: read it, find “then”, write the first step in ( ), add the second step outside. Expression to words: say the inside first, then the outside.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Words card: add 8 and 7 (blue), then multiply by 2 (grey).</li><li>Write (8 + 7), then 2 × (8 + 7). Show the bar: two of the same bar.</li><li>Interpret 3 × (18,932 + 921) with bars: 3 times as large, no calculating.</li><li>We Do: −, ÷, expression to words, and “half as large”.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Words card: add 8 and 7 (blue), then multiply by 2 (gray).</li><li>Write (8 + 7), then 2 × (8 + 7). Show the bar: two of the same bar.</li><li>Interpret 3 × (18,932 + 921) with bars: 3 times as large, no calculating.</li><li>We Do: −, ÷, expression to words, and “half as large”.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 2 × 8 + 7:</b> “Which part is first? It needs parentheses.”</li><li><b>Calculating huge numbers:</b> “Do we need to? How many of them?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A writes the first step in parentheses, partner B adds the second step; swap. Stem: “First ___, then ___. I write ___.”</p>
 <h4>Watch for</h4><ul><li><b>“Subtract 3 from 10” written 3 − 10:</b> “from 10” means start at 10.</li><li><b>3 ÷ (6 + 9):</b> for ÷ the order matters; the group is divided by 3.</li></ul>
@@ -113,7 +113,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 × (9 + 6). Shows: writes the first step in parentheses and the second outside.</li><li>2 × (3,456 + 128) is 2 times as large. Shows: interprets without evaluating.</li></ul>
 <h4>Show call</h4><p>Show 4 × 7 + 2 beside 4 × (7 + 2). “Which one matches ‘add 7 and 2, then multiply by 4’? How do you know?” (4 × (7 + 2): the first step goes in parentheses.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, grey second step.</p>""",
+<h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, gray second step.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
 for p, g in zip(L["prereq"], [

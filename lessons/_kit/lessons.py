@@ -51,7 +51,8 @@ def track_html(cells):
 G1 = dict(
     id="G1_Recognise_tens_and_ones", warm_h=26, check_h=44, tools=["rod", "cube", "tenframe", "counters", "hundred"],
     grade="Grade 1",
-    title="Recognise tens and ones",
+    title="Recognize tens and ones",
+    slug="g1-recognise-tens-and-ones",  # keep live URL after US spelling title change
     ican="I can count tens and ones and write the number.",
     ccss="1.NBT.B.2",
     wrm="WRM Year 2 · Autumn Block 1 · Step 3",
@@ -248,9 +249,9 @@ FRESH = {
 # Written from each step's Guide D teaching guide (Curriculum Hub). Plain HTML: <h4>, <ul>, <p>, <div class="dnm">.
 G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
 G1["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labelled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
-<div class="dnm"><b>Do not miss:</b> a box, pack or rod labelled “10” is worth 10. Do not count it as one.</div>
-<h4>Key model</h4><p>Base-10 rods and cubes; boxes or packs labelled 10 with loose ones.</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labeled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a box, pack or rod labeled “10” is worth 10. Do not count it as one.</div>
+<h4>Key model</h4><p>Base-10 rods and cubes; boxes or packs labeled 10 with loose ones.</p>
 <h4>Avoid</h4><p>Place value counters and the T | O chart. They come in Step 4.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, add, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is one ten: “How many? How do you know it is ten?”</li><li>Count in tens: “Count the tens with me.” Touch each rod.</li><li>Match a rod to 10 and a cube to 1: “Point to a ten. Point to a one.”</li></ul>
@@ -260,11 +261,11 @@ G1["guide"] = {
 <h4>Routine</h4><p>See it, touch it, say it, write it: group the tens, then count the ones. Rehearse: choral, partner, then on your own.</p>""",
     "I Do": """<h4>Teaching points</h4><ul><li>Count tens first (10, 20, 30…), then count on the ones.</li><li>4 rods and 7 cubes: “4 tens 7 ones = 47.”</li><li>Write the tens digit first, then the ones digit: 47, not 74.</li></ul>
 <h4>Watch for</h4><ul><li>Writing the digits reversed (74 for 47): “Tens digit first. How many tens? Write that.”</li><li>Saying 20 for two tens: “How many tens? Just 2.”</li></ul>""",
-    "We Do": """<h4>Boxes and packs labelled 10</h4><p>“The box says 10. Ten in here, we do not open it.” Count 10, 20, 30, then the loose ones.</p>
+    "We Do": """<h4>Boxes and packs labeled 10</h4><p>“The box says 10. Ten in here, we do not open it.” Count 10, 20, 30, then the loose ones.</p>
 <h4>Watch for</h4><ul><li><b>Counts each box as 1:</b> “The label says 10. That is ten inside. Count in tens.”</li><li><b>Counts every object one by one:</b> “Each box is a ten. 10, 20, 30… then the ones.”</li></ul>
-<h4>If stuck</h4><p>Open a real box labelled 10 once to prove it holds ten, close it, then count in tens. Cover the ones and count the tens first.</p>""",
+<h4>If stuck</h4><p>Open a real box labeled 10 once to prove it holds ten, close it, then count in tens. Cover the ones and count the tens first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods and cubes on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels, the Tiny question and Jo's candles (★★★) until unitising is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels, the Tiny question and Jo's candles (★★★) until unitizing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 packs of 10 and 5 loose ones: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: wrong, it is 86. Shows: value, not object count.</li></ul>
 <h4>Show call</h4><p>5 boxes of 10 and 3 loose ones: “How many? Did you count in tens or in ones?” (53)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -289,7 +290,7 @@ G4["guide"] = {
 <h4>Watch for</h4><ul><li><b>Uneven steps in a track:</b> find the step size first, then count on in equal jumps.</li><li><b>Circles 13 or 23 because they have a 3:</b> “Is it in the 3 times table? 3 × what?”</li></ul>
 <h4>If stuck</h4><p>Use a smaller table (2s or 5s) first. Forced choice: “Is 20 in the 5 times table, yes or no?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and hundred square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: list and recognise multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
+<h4>Skip if overloaded</h4><p>Protect: list and recognize multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
 <h4>Avoid</h4><p>Do not accept “it ends in 5” as a test for multiples of 5 without checking: 20 and 110 are multiples of 5 with no digit 5.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First five multiples of 6: 6, 12, 18, 24, 30. Shows: skip counts and lists.</li><li>Is 57 a multiple of 6? No: multiples of 6 are even, 57 is odd. Shows: tests with a reason.</li></ul>
 <h4>Show call</h4><p>7, 17, 37, 77: “Which are multiples of 7? How do you know?” (7 and 77: a 7 in the number is not a test.)</p>""",
@@ -346,9 +347,9 @@ for p, g in zip(G1["wedo"], [
     _gd(point="Find the tens (rods) before the ones (cubes).", say="“Where can you see a ten?” Students point to a rod.", student="“There are 4 tens and 8 ones. The number is 48.”",
         ell="Students point and say “ten” for each rod and “one” for each cube.",
         tier2="Students lay real rods and cubes on top of the picture.", watch="Saying 40 for four tens in the sentence: “How many tens? Just 4.”"),
-    _gd(point="Unitise: a box labelled 10 is worth 10. We do not open it.", say="“The box says 10. Ten pencils inside. We count 10, 20, 30, then 31… 36.”", ell="Teach “represent”: “The box represents ten, it stands for ten.”",
+    _gd(point="Unitize: a box labeled 10 is worth 10. We do not open it.", say="“The box says 10. Ten pencils inside. We count 10, 20, 30, then 31… 36.”", ell="Teach “represent”: “The box represents ten, it stands for ten.”",
         tier2="Replace each box with a rod on the table, then count rods and cubes.",
-        watch="Counting each box as 1 (the big error in this lesson). Response: “The label says 10. That is ten inside.”", stuck="Open a real box labelled 10 once to prove it holds ten, close it, then count in tens."),
+        watch="Counting each box as 1 (the big error in this lesson). Response: “The label says 10. That is ten inside.”", stuck="Open a real box labeled 10 once to prove it holds ten, close it, then count in tens."),
     _gd(point="Count in tens, not in ones.", say="“Do we count each candle? Or count in tens?” Cold call one student for the stem.",
         ell="Frame: “There are ___ boxes of ten and ___ more candles.” Partners rehearse, then one student says it.",
         tier2="Forced choice first: “Is it 5 or 52?” then “How do you know?”", watch="Losing count of the boxes: touch each box as you say the ten."),

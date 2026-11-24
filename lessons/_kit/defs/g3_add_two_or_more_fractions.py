@@ -1,7 +1,7 @@
 """G3 · Add two or more fractions.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 11 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_g3_fractions.py):
-one bar per sum with each addend in its own colour, fraction part-whole models, a fraction number line and
+one bar per sum with each addend in its own color, fraction part-whole models, a fraction number line and
 stacked-fraction equations with write-in boxes, large and uncluttered for SPED/ELL."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
@@ -44,7 +44,7 @@ L = dict(
         dict(prompt="Add 2/7 + 4/7. Shade both on one bar.", svg=pic(cbar(7, [2, 4]), E((2, 7), "+", (4, 7), "=", (None, 7))), work="", a="6/7",
              notes="SAY: '2 sevenths plus 4 sevenths.' Shade 2 parts yellow, then 4 more parts blue ON THE SAME BAR. Count: 6 sevenths. SAY: 'The parts are still sevenths. I add the numerators: 2 + 4 = 6. The denominator stays 7.'"),
         dict(prompt="Add three fractions: 4/8 + 1/8 + 2/8.", svg=pic(cbar(8, [4, 1, 2]), E((4, 8), "+", (1, 8), "+", (2, 8), "=", (None, None))), work="", a="7/8",
-             notes="SAY: 'Three fractions, all eighths. Add all the numerators: 4 + 1 + 2 = 7. 7 eighths.' Point to the three colours on one bar. ASK: 'Did the denominator change?' (No.)"),
+             notes="SAY: 'Three fractions, all eighths. Add all the numerators: 4 + 1 + 2 = 7. 7 eighths.' Point to the three colors on one bar. ASK: 'Did the denominator change?' (No.)"),
         dict(wide=True, prompt="Add 3/5 + 3/5 + 2/5. Is the answer more than 1?", svg=row(cbar(5, [3, 3, 2], w=300, h=46), E((3, 5), "+", (3, 5), "+", (2, 5), "=", (None, 5), "=", M(None, None, None)), gap=40),
              work="", a="8/5 = 1 3/5",
              notes="THINK ALOUD: '3 + 3 + 2 = 8. 8 fifths.' The first bar fills: 'That is 5 fifths, 1 whole.' 3 fifths spill onto the next bar. SAY: '8/5 is the same as 1 and 3/5.' Write both."),
@@ -106,7 +106,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/8 + 1/8 = 4/8. Shows: adds numerators, keeps the denominator.</li><li>3/5 + 4/5 = 7/5 = 1 2/5. Shows: adding past 1 and converting to a mixed number.</li></ul>
 <h4>Show call</h4><p>Tiny: “3/9 + 2/9 = 5/18.” “Is Tiny correct? How do you know?” (No: the parts are still ninths, so 5/9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“When the denominators are the same, I add the numerators.”</p><h4>Support</h4><p>Fraction strips and coloured pencils for shading.</p>""",
+<h4>Sentence stem</h4><p>“When the denominators are the same, I add the numerators.”</p><h4>Support</h4><p>Fraction strips and colored pencils for shading.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have shape cards for the shapes row.")
 L["learn_guide"] = _gd(point="Same-size parts: add how many, keep the part size.", ell="Pre-teach 3 words only: numerator, denominator, mixed number. Say the unit: “2 sevenths”.",
@@ -130,11 +130,11 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(point="Add on one bar: 2/7 + 4/7 = 6/7.", say="“2 sevenths + 4 sevenths = 6 sevenths.”", student="“The denominators are the same, so I add the numerators.”",
         ell="Chorus the unit words with the bar.",
-        tier2="Shade on a real sevenths strip in two colours before writing the numbers.",
+        tier2="Shade on a real sevenths strip in two colors before writing the numbers.",
         watch="Writing 6/14 (adding denominators). Response: “Count the parts on the bar. Are there 14?”"),
     _gd(point="Three fractions: add all the numerators.", say="“4 + 1 + 2 = 7. 7 eighths.”",
         ell="Point to each “+” and say “plus”. Frame: “4 eighths plus 1 eighth plus 2 eighths is ___ eighths.”",
-        tier2="One colour per fraction on the same bar.",
+        tier2="One color per fraction on the same bar.",
         watch="Adding only the first two. Response: “Touch each fraction as you add it.”"),
     _gd(point="Totals past 1: 8/5 = 1 3/5.", say="“5 fifths make 1 whole. 3 fifths more.”", student="“8/5 is the same as 1 and 3/5.”",
         ell="Teach “the same as” with a two-hand balance gesture; students repeat the stem.",
@@ -203,7 +203,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Add three distances: 15/8 km = 1 7/8 km.",
         steps="1. Write the three fractions: 5/8 + 7/8 + 3/8. 2. Add the numerators: 15. 3. 15/8 km. 4. 8/8 is 1 km, so 1 7/8 km.",
         tell="“Altogether means add all three. Check if your answer is more than 1 km.”",
-        ell="Pre-teach “altogether” (add them all) and “km” (kilometre). Frame: “They walk ___ km.”",
+        ell="Pre-teach “altogether” (add them all) and “km” (kilometer). Frame: “They walk ___ km.”",
         tier2="Draw two bars of eighths.",
         watch="Adding only two walks, or writing 15/24. Response: “Who walks? Add all three. The parts stay eighths.”",
         reveals="Applies the rule in context. Skip if overloaded."),

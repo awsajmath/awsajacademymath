@@ -1,7 +1,7 @@
 """Shared drawings and frames for the G1 W07 and W08 lessons (WRM Y2 Autumn Block 1 Steps 10 to 16):
 10s and 1s on the number line to 100, Estimate numbers on a number line, Compare objects, Compare numbers,
 Order objects and numbers, Count in 2s, 5s and 10s, Count in 3s.
-Not a lesson (name starts with _). Big, organised pictures for SPED/ELL: one clean number line (from
+Not a lesson (name starts with _). Big, organized pictures for SPED/ELL: one clean number line (from
 defs/_g2_numberline.py), base 10, ten frames and bags of 10 side by side with labels, cube towers for counting in
 steps, and small warm-up pictures (a clock, towers, children, a ruler, a balance, shapes and sorting sets)."""
 import math
@@ -44,7 +44,7 @@ TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</
 
 # ---------------------------------------------------------------- side-by-side pictures
 def row_lab(items, gap=46, size=26):
-    """pictures side by side, each labelled underneath (a name or a letter), bottoms lined up."""
+    """pictures side by side, each labeled underneath (a name or a letter), bottoms lined up."""
     labs = [label(s, t, size) for s, t in items]
     H = max(_h(x) for x in labs)
     return svg.side_by_side(*[_bottom(x, H) for x in labs], gap=gap)
@@ -56,7 +56,7 @@ def bag(tens, ones, loose="circle"):
 
 
 def paint_line(lo=41, hi=59):
-    """a 0 to 100 number line marked in 10s (only 0 and 100 labelled) with a paint splash over lo..hi."""
+    """a 0 to 100 number line marked in 10s (only 0 and 100 labeled) with a paint splash over lo..hi."""
     s = nl(0, 100, 10, labels="ends", W=700)
     X = lambda v: 34 + v / 100 * 632
     y = 22
@@ -99,7 +99,7 @@ def cube_towers(step, k, s=18, nums=True, col=BLUE):
 
 # ---------------------------------------------------------------- warm-up pictures
 def clock(h, m=0, r=54):
-    """an analogue clock showing h:m (m = 0 or 30)."""
+    """an analog clock showing h:m (m = 0 or 30)."""
     c = r + 6
     body = (f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="#222" stroke-width="3"/>')
     for k in range(1, 13):
@@ -115,7 +115,7 @@ def clock(h, m=0, r=54):
 
 
 def towers(heights, labels=("A", "B", "C"), unit=12, w=40, gap=34):
-    """towers of bricks standing on one ground line, each labelled under it."""
+    """towers of bricks standing on one ground line, each labeled under it."""
     H = max(heights) * unit
     body = ""
     for i, n in enumerate(heights):
@@ -213,7 +213,7 @@ def shape_row(kinds, s=58, gap=30):
 
 
 def shape_mix(kinds, s=40, gap=14, per=5):
-    """a jumble of small coloured shapes to sort and count (kinds in the given order, wrapped)."""
+    """a jumble of small colored shapes to sort and count (kinds in the given order, wrapped)."""
     cols = {"circle": "#9ecbe8", "triangle": "#f7c873", "square": "#b5e0a8"}
     body = ""
     for i, k in enumerate(kinds):
@@ -225,7 +225,7 @@ def shape_mix(kinds, s=40, gap=14, per=5):
 
 
 def dot_mix(colours, r=17, gap=12, per=5):
-    """a jumble of counters (a list of colours) to sort and count."""
+    """a jumble of counters (a list of colors) to sort and count."""
     body = ""
     for i, c in enumerate(colours):
         cx = 6 + r + (i % per) * (2 * r + gap)

@@ -1,8 +1,8 @@
 """Shared drawings for the PK4 (WRM Reception) lessons of weeks 7 and 8: Autumn Block 4 Steps 3 and 4
-(Shapes in the environment, Describe position) and Autumn Block 5 Steps 1 to 5 (Find 4 and 5, Subitise 4 and 5,
+(Shapes in the environment, Describe position) and Autumn Block 5 Steps 1 to 5 (Find 4 and 5, Subitize 4 and 5,
 Represent 4 and 5, 1 more, 1 less).
 Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL): rows of
-objects, dice faces, labelled picture panels, numeral cards, hoops, match-with-a-line layouts, a feely bag,
+objects, dice faces, labeled picture panels, numeral cards, hoops, match-with-a-line layouts, a feely bag,
 cube shapes and empty boxes to draw in."""
 import math
 import random
@@ -20,7 +20,7 @@ HEAD = "#dcebfa"
 
 # ---------- pictures ----------
 def pkpic(kind, cx, cy, s=50, col=None):
-    """one picture centred at (cx, cy), about s wide: every kpic kind plus chick, strawberry, pencil, duck,
+    """one picture centered at (cx, cy), about s wide: every kpic kind plus chick, strawberry, pencil, duck,
     fish, flower, button, dot."""
     h = s / 2
     if kind == "chick":
@@ -178,7 +178,7 @@ def frame(inner, pad=14, rx=14, stroke="#777", fill="white", label=None, write=F
 
 
 def side(*svgs, gap=36, write=False, valign="middle"):
-    """svgs side by side, centred on one middle line."""
+    """svgs side by side, centered on one middle line."""
     sz = [_size(s) for s in svgs]
     H = max(h for _, h in sz)
     body, x = "", 0
@@ -191,7 +191,7 @@ def side(*svgs, gap=36, write=False, valign="middle"):
 
 
 def stack(*svgs, gap=24, write=False):
-    """svgs one under another, centred."""
+    """svgs one under another, centered."""
     sz = [_size(s) for s in svgs]
     W = max(w for w, _ in sz)
     body, y = "", 0
@@ -304,7 +304,7 @@ def loop_around(inner, pad=16, col=BLU):
 
 
 def touch_count(kind, n, s=64, gap=22, col=None):
-    """pictures in a line with the counting numbers 1, 2, 3 ... under them (modelling touch and count)."""
+    """pictures in a line with the counting numbers 1, 2, 3 ... under them (modeling touch and count)."""
     body = _pics(kind, [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)], s, col)
     body += "".join(f'<text x="{6+s/2+i*(s+gap)}" y="{s+46}" {_F} font-size="30" font-weight="700" fill="{BLU}" text-anchor="middle">{i+1}</text>'
                     for i in range(n))
@@ -525,7 +525,7 @@ def one(kind, s=100, col=None):
 
 
 def choose(kinds, s=90, gap=26, col=None, write=True):
-    """pictures side by side, each in its own box (to circle or colour one)."""
+    """pictures side by side, each in its own box (to circle or color one)."""
     cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)
     out = side(*[frame(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
     return _w(out) if write else out
@@ -649,7 +649,7 @@ def container(kind, level, s=120, col=None):
 
 
 def balance(left, right, heavy="left", s=110, W=None, col=(None, None)):
-    """a balance: two pans; the heavier side is down. Big objects (s) so it reads on a PK4 sheet; col = colours of the 2 objects."""
+    """a balance: two pans; the heavier side is down. Big objects (s) so it reads on a PK4 sheet; col = colors of the 2 objects."""
     W = W or s * 3.3
     tilt = s * 0.2 if heavy == "left" else -s * 0.2
     cy = s + abs(tilt) - 14                                  # room above the raised pan for its object
@@ -669,7 +669,7 @@ def balance(left, right, heavy="left", s=110, W=None, col=(None, None)):
 
 # ---------- numbers ----------
 def plate(pts, s=170, dot=None):
-    """a paper dot plate: pts are dot centres in units -1..1."""
+    """a paper dot plate: pts are dot centers in units -1..1."""
     r = s / 2
     body = (f'<circle cx="{r+4}" cy="{r+4}" r="{r}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
             f'<circle cx="{r+4}" cy="{r+4}" r="{r*0.8}" fill="none" stroke="#c9ccd1" stroke-width="2"/>')
@@ -716,7 +716,7 @@ def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):
 
 
 def track(lo=1, hi=5, s=70, ring=(), fill=None, write=False):
-    """a big number track; numbers in ring are circled in blue; fill = {number: colour}."""
+    """a big number track; numbers in ring are circled in blue; fill = {number: color}."""
     body = ""
     for i, v in enumerate(range(lo, hi + 1)):
         x = 4 + i * s

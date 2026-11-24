@@ -65,8 +65,8 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Equal or not equal? Circle.", svg=ab(plates([2, 2], r=11, colors=[BLUE, YEL]), plates([3, 3, 2], r=11, colors=[GRN]), gap=24),
-             work=eq_pick("A:") + eq_pick("B:"), a="A equal (2 and 2, colour does not matter). B not equal (3, 3, 2)",
-             notes="ASK: 'Do the A groups look different?' (Yes, colours.) 'Count each one.' (2, 2.) SAY: 'Same number, so they are equal. Colour does not matter.' Then B: 3, 3, 2, not equal. ASK: 'How can we make B equal?' (Add 1 to the last plate.)"),
+             work=eq_pick("A:") + eq_pick("B:"), a="A equal (2 and 2, color does not matter). B not equal (3, 3, 2)",
+             notes="ASK: 'Do the A groups look different?' (Yes, colors.) 'Count each one.' (2, 2.) SAY: 'Same number, so they are equal. Color does not matter.' Then B: 3, 3, 2, not equal. ASK: 'How can we make B equal?' (Add 1 to the last plate.)"),
         dict(prompt="Match the words to the pictures.",
              svg=match(["4 equal|groups of 5", "4 equal|groups of 4", "5 equal|groups of 4"],
                        [groups(5, 4, r=8, shape="box", color=GRN, per_row=3), groups(4, 5, r=8, shape="box", color=GRN, per_row=3), groups(4, 4, r=8, shape="box", color=GRN, per_row=3)]),
@@ -118,7 +118,7 @@ L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 1 · Multiplica
 L["guide_url"] = "https://drive.google.com/file/d/15Z2bb9wZVqOppCuNmFlG3Xxm9tcXlx91/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equal groups have the same number in each group, and we describe them with: “There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p>
-<div class="dnm"><b>Do not miss:</b> count EACH group to decide equal or not equal. Groups can look different (colour, spacing) and still be equal.</div>
+<div class="dnm"><b>Do not miss:</b> count EACH group to decide equal or not equal. Groups can look different (color, spacing) and still be equal.</div>
 <h4>Key model</h4><p>Counters on plates, dice, bags, then an array.</p>
 <h4>Avoid</h4><p>Leading with the × symbol or the word “times” before the stem is secure. Only counting the total.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, money.</p>""",
@@ -133,8 +133,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“Looks different, so not equal”:</b> “Count each group. Same number? Then equal.”</li><li><b>Makes unequal groups when sharing:</b> “Deal them one by one.”</li></ul>
 <h4>If stuck</h4><p>Use 2 groups of 2 first, then return to the question.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: recognise, make and describe equal groups. Leave the ★★★ zero and Filip problems until the stem is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Make 4 equal groups of 3: 4 · 3 · 12. Shows: makes and describes with the stem.</li><li>Equal or not equal, and why. Shows: recognises and justifies.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: recognize, make and describe equal groups. Leave the ★★★ zero and Filip problems until the stem is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Make 4 equal groups of 3: 4 · 3 · 12. Shows: makes and describes with the stem.</li><li>Equal or not equal, and why. Shows: recognizes and justifies.</li></ul>
 <h4>Show call</h4><p>Show one equal and one unequal set. “Which is equal? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ equal groups of ___.” “There are ___ altogether.” “They are equal because each group has the same number.”</p><h4>Support</h4><p>Counters, cubes, paper plates and pennies on the tables.</p>""",
@@ -177,7 +177,7 @@ for p, g in zip(L["wedo"], [
         student="“A is equal because each group has 2. B is not equal.”",
         ell="Frame: “They are equal because ___.” Partners say it, then one alone.",
         tier2="Forced choice first: “Equal or not equal?” Then count each plate aloud.",
-        watch="“Different colours, so not equal.” Response: “Colour does not matter. Count: 2 and 2. Equal.”"),
+        watch="“Different colors, so not equal.” Response: “Color does not matter. Count: 2 and 2. Equal.”"),
     _gd(point="The first number is how many groups; the second is how many in each.", say="“How many groups? How many in each?”",
         student="“This is 4 equal groups of 5.”",
         ell="Read each card chorally. Point to “groups” then “of 5” while touching the picture.",
@@ -253,9 +253,9 @@ for p, g in zip(L["exit"], [
         tier2="Allow 12 counters and 4 paper plates.",
         watch="Writing 4, 3, 4 (no total). Response: “Altogether means count them all.”",
         reveals="Makes and describes with the stem: 4 · 3 · 12."),
-    _gd(point="Recognise equal groups and give a reason.",
+    _gd(point="Recognize equal groups and give a reason.",
         ell="Frame: “A is equal because each group has ___.”",
         tier2="Allow students to write the count under each plate.",
         watch="Calling B equal because it has 3 plates. Response: “Count on each plate.”",
-        reveals="Recognises and justifies equal or not equal."),
+        reveals="Recognizes and justifies equal or not equal."),
 ]): p["guide"] = g

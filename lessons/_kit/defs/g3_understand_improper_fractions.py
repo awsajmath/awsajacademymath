@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Thirds only. Forced choice: “improper or not?” before “how do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognises improper, including n/n.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognizes improper, including n/n.</li></ul>
 <h4>Show call</h4><p>“1 &lt; ___ &lt; 2: which of 4/3, 7/3, 5/3 fit?” (4/3 and 5/3.) “How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” “It is improper because the top is the same as or greater than the bottom.”</p><h4>Support</h4><p>Fraction strips and a 0 to 3 number line.</p>""",
@@ -252,7 +252,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="We find the improper fractions.",
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Circle each improper fraction."],
         tools=[{"k": "fractionbar", "den": 5, "shaded": 5, "bars": 1, "label": "5/5"}, {"k": "fractionbar", "den": 4, "shaded": 7, "bars": 2, "label": "7/4"}],
-        point="Recognise improper, including n/n.", ell="Frame: “It is improper because ___.”",
+        point="Recognize improper, including n/n.", ell="Frame: “It is improper because ___.”",
         tier2="Forced choice per card.", watch="Missing 5/5. Response: “Same as counts.”",
         reveals="Knows the full rule: same as or greater than."),
 ]): p["guide"] = g

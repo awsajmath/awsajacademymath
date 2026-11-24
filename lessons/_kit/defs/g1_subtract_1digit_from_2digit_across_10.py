@@ -132,16 +132,16 @@ for p, g in zip(L["prereq"], [
         tier2="Break a stick of 8 cubes into 6 and the rest.", watch="Writing 14 (added). Response: “8 is the whole. The parts are smaller.”"),
     _gd(point="Take away the ones to land on the ten.", say="“15 take away 5 lands on?”", ell="Frame: “15 take away 5 is 10.”",
         tier2="Show 15 on a ten frame plus 5; remove the 5.", watch="Writing 20 or 11. Response: “Take away all 5 ones. What is left?”",
-        stuck="Gate: if reaching the ten is not secure, practise “32 to 30 is 2” on the TA pre-teach number line."),
+        stuck="Gate: if reaching the ten is not secure, practice “32 to 30 is 2” on the TA pre-teach number line."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Split the number you take away so the first jump lands on the ten.",
                        ell="Pre-teach 3 words only: partition, cross a ten, exchange. Point to the ringed ten on the line.",
                        student="“I subtract 5 to reach the ten, then subtract another 2.” Rehearse: choral, partner, on your own.",
-                       tier2="Model with a real number line and 2 coloured jumps. Keep the part-whole beside it.")
+                       tier2="Model with a real number line and 2 colored jumps. Keep the part-whole beside it.")
 for p, g in zip(L["ido"], [
     _gd(point="Split to reach the ten, then subtract the rest.", say="“How many to get back to 40?”", student="“I subtract 5 to reach the ten, then subtract another 3.”",
         steps="1. How many to reach 40? 5. 2. Split 8: 5 and 3. 3. 45 − 5 = 40. 4. 40 − 3 = 37.",
-        ell="Point to the ringed 40: “the ten”. Students repeat the stem.", tier2="Use 2 colours for the 2 jumps.",
+        ell="Point to the ringed 40: “the ten”. Students repeat the stem.", tier2="Use 2 colors for the 2 jumps.",
         watch="Splitting 45 instead of 8. Response: “Split the number we take away.”"),
     _gd(point="Base 10: exchange a ten when there are not enough ones.", say="“3 ones. Can we take 7?”", student="“I exchange 1 ten for 10 ones. 13 − 7 = 6.”",
         ell="Act out “not enough”: try to take 7 cubes from 3.", tier2="Swap a real rod for 10 cubes.",

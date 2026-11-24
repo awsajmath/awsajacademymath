@@ -1,7 +1,7 @@
 """Kindergarten · Addition problems.
 Sources: WRM Y1 Autumn Block 2 Step 10 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: story bands with simple pictures,
-two-colour ten frames, a bead string and a 0 to 10 number line, big and uncluttered for SPED/ELL Kindergarten."""
+two-color ten frames, a bead string and a 0 to 10 number line, big and uncluttered for SPED/ELL Kindergarten."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, choices, _gd
@@ -127,7 +127,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1oruwkMrZT80MQSrzxFAMQMrwteiIZ
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A story problem becomes an addition: find the parts and put them together. “First there are ___, then ___ more, so there are ___ altogether.”</p>
 <div class="dnm"><b>Do not miss:</b> read the story, find the parts, add, write ___ + ___ = ___. Always finish with the number sentence. Use a number bond where you can, not counting from 1.</div>
-<h4>Key model</h4><p>Ten frame with two-colour counters (first part red, added part yellow). Also the bead string and the 0 to 10 number line.</p>
+<h4>Key model</h4><p>Ten frame with two-color counters (first part red, added part yellow). Also the bead string and the 0 to 10 number line.</p>
 <h4>Avoid</h4><p>Only reading the numbers and grabbing them. Skipping “What is the addition sentence?” Keep all sums within 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: compare, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: 3 + ___ = 5.</li><li>Add two parts: 4 and 3 more is 7.</li><li>Add on a number line: 7 + 2 = 9.</li></ul>
@@ -140,12 +140,12 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the first part, partner B finds the part that is added. Together: “___ plus ___ is equal to ___.”</p>
 <h4>Watch for</h4><ul><li><b>Two steps, stops at the first sum:</b> “That was one part. Now add the next part.”</li><li><b>Always counts from 1:</b> “Which bond helps? 7 and 3, you know that.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers on the ten frame first, then come back to the story.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-colour counters and number lines on the tables. Read each story aloud, in short parts.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-color counters and number lines on the tables. Read each story aloud, in short parts.</p>
 <h4>Skip if overloaded</h4><p>Protect: read, model and write one-step additions with the stem. Leave the two-step, “how many more” and ★★★ questions until one-step is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dan has 5 stickers, Fay has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li><li>6 on a bus, 2 more get on: 6 + 2 = 8. Shows: adds “now” and can use a bond.</li></ul>
 <h4>Show call</h4><p>Show 8 + 1 = 9: “Tell me a story that matches this addition.” (Many stories are correct.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Ten frames, two-colour counters, cubes and a 0 to 10 number line on the tables.</p>""",
+<h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Ten frames, two-color counters, cubes and a 0 to 10 number line on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: find both numbers on the number track to compare; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
@@ -153,9 +153,9 @@ for p, g in zip(L["prereq"], [
         ell="Point to the box: “This is the part we need.” Students say “3 and 2 make 5.”", tier2="Count the empty circles. Give 5 real counters to cover the circles.",
         watch="Writing 8 (adding 3 and 5). Say: “5 is the total. What goes with 3 to make 5?”",
         stuck="Gate: if bonds within 10 are shaky, run the TA pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
-    _gd(point="Altogether: count both colours.", say="“How many red? How many yellow? How many altogether?”",
-        ell="Gesture “altogether”: sweep both hands round both colours.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
-        watch="Counting only one colour (4). Say: “Altogether means red and yellow.”"),
+    _gd(point="Altogether: count both colors.", say="“How many red? How many yellow? How many altogether?”",
+        ell="Gesture “altogether”: sweep both hands round both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
+        watch="Counting only one color (4). Say: “Altogether means red and yellow.”"),
     _gd(point="Add on a number line: start at 7, jump 2.", say="“Put your finger on 7. Jump 1, jump 2.”",
         ell="Say the stem: “Start at 7. Jump 2. I land on 9.”", tier2="Use a floor number line or a finger on the printed line; count the jumps, not the marks.",
         watch="Counting 7 as the first jump (lands on 8). Say: “7 is where we start. Jump to 8: that is 1.”"),
@@ -163,7 +163,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="A story can mean add: find the parts and put them together.",
                        ell="Pre-teach 3 words only: altogether, in total, now. Say it, students repeat, sweep both hands together for “altogether”.",
                        student="“First there are ___, then ___ more, so there are ___ altogether.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: build the story on a ten frame with two-colour counters (first part red, added part yellow) before writing.",
+                       tier2="Model before procedure: build the story on a ten frame with two-color counters (first part red, added part yellow) before writing.",
                        watch="Only reading the numbers. Say: “Tell me the story first. What is happening?”")
 for p, g in zip(L["ido"], [
     _gd(point="Two people, two parts: put them together.", steps="1. Read the story. 2. Find the 2 parts. 3. Show them on the ten frame. 4. Write ___ + ___ = ___.",
@@ -181,11 +181,11 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Model the story on a ten frame, then write it.", say="“Ann's cats red. Ben's cats yellow. How many in total?”",
         student="“3 plus 2 is equal to 5. There are 5 cats in total.”",
-        ell="Partners say the stem together, then one alone.", tier2="Give a ten frame and two-colour counters: red for Ann, yellow for Ben.",
-        watch="Colouring 3 and 2 in the same colour, then losing the parts. Say: “One colour for each child.”"),
+        ell="Partners say the stem together, then one alone.", tier2="Give a ten frame and two-color counters: red for Ann, yellow for Ben.",
+        watch="Coloring 3 and 2 in the same color, then losing the parts. Say: “One color for each child.”"),
     _gd(point="Two steps: add 2 parts, then add the next part.", steps="1. Mo's sweets: 2 + 3 = 5. 2. Add Ron's: 5 + 4 = 9.",
         say="“How many does Mo have? Now add Ron's sweets.”", student="“Mo has 5. 5 plus 4 is equal to 9.”",
-        ell="Point and name each colour: red, yellow, blue. Students repeat.", tier2="Cover Ron's row with a card for step 1, then uncover it.",
+        ell="Point and name each color: red, yellow, blue. Students repeat.", tier2="Cover Ron's row with a card for step 1, then uncover it.",
         watch="Stops at the first sum (5). Say: “That was one part. Now add the next part.”", stuck="Do the first step on its own first, then come back."),
     _gd(point="Use a number bond, do not count from 1.", say="“How can you use a number bond to help you?”",
         student="“The bond to 10 for 7 is 3, so I did not count.”", ell="Pre-teach “bond”: 2 numbers that make a number. Show it with linked fingers.",
@@ -209,7 +209,7 @@ for p, g in zip(L["youdo"], [
         tier2="Count on from 3: say 3, then touch the red stars 4, 5, 6, 7.", watch="Writing 4 as the answer (only the new stickers). Say: “How many now, all of them?”"),
     _gd(point="★★ Find each child's total first, then add.", steps="1. Ann: count all the pets: 4. 2. Ben: count all the pets: 4. 3. Add the 2 totals: 4 + 4 = 8.",
         tell="“Pets means cats and dogs. Count both.”", ell="Pre-teach “pets”: point to the cats and the dogs.",
-        tier2="Circle Ann's pets in one colour, Ben's in another.", watch="Adding only the cats or only the dogs. Say: “Pets means cats and dogs.”"),
+        tier2="Circle Ann's pets in one color, Ben's in another.", watch="Adding only the cats or only the dogs. Say: “Pets means cats and dogs.”"),
     _gd(point="★★ “3 more than Dan”: Kay has the same as Dan and 3 more.", steps="1. Dan has 2. 2. Kay has 2 and 3 more: 5. 3. Total: 2 + 5.",
         tell="“Kay has more than Dan. Find Kay's pens first.”", ell="Act it out: Dan holds 2 pens, Kay holds 2 pens and gets 3 more.",
         tier2="Build Dan's pens with cubes, then build Kay's: the same as Dan and 3 more.",
@@ -223,7 +223,7 @@ for p, g in zip(L["youdo"], [
         reveals="Can find how many more. Skip if overloaded."),
     _gd(point="★★★ Different parts can make the same whole.", steps="1. Alex: 2 + 6. 2. Mo: 7 + 1. 3. Are both 8?",
         tell="“Count each child's sweets. Then check: are they the same?”", ell="Forced choice: “True or false?” then “because 2 + 6 = 8 and 7 + 1 = 8”.",
-        tier2="Put each child's sweets on a ten frame.", watch="Saying false because the colours are different. Say: “Count them all. Both are 8.”",
+        tier2="Put each child's sweets on a ten frame.", watch="Saying false because the colors are different. Say: “Count them all. Both are 8.”",
         reveals="Checks both totals. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

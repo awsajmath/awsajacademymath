@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 2 frames first (20 hundreds = 2 thousands), then 4.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a thousand cube and a ten frame of 100-counters on show.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 1,000s, 10 hundreds = 1 thousand, hundreds in a multiple. Leave the ★★★ “even thousands” reasoning until the ten frame model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Count back from 8,000: 7,000, 6,000, 5,000. Shows: counting back in 1,000s (not 100s).</li><li>There are 70 hundreds in 7,000. Shows: unitising hundreds into thousands.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Count back from 8,000: 7,000, 6,000, 5,000. Shows: counting back in 1,000s (not 100s).</li><li>There are 70 hundreds in 7,000. Shows: unitizing hundreds into thousands.</li></ul>
 <h4>Show call</h4><p>Show two ten frames of 100-counters beside two thousand cubes. “Why are these equal? How many hundreds in 2,000?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”</p><h4>Support</h4><p>Keep 100 place value counters, ten frames and a thousand cube on the tables.</p>""",
@@ -154,7 +154,7 @@ for p, g in zip(L["wedo"], [
         ell="Teach “count back” with a hand stepping down. Choral: “7,000, 6,000, 5,000.”",
         tier2="Use a 0 to 10,000 number line and jump back.",
         watch="Tiny's error: 6,000, 5,900 (counting back in 100s). Response: “Is each jump 1,000 or 100?”"),
-    _gd(point="Unitise: 40 hundreds = 4 thousands.", say="“How many hundreds in one frame? So in 4 frames?”", student="“40 hundreds are equal to 4 thousands.”",
+    _gd(point="Unitize: 40 hundreds = 4 thousands.", say="“How many hundreds in one frame? So in 4 frames?”", student="“40 hundreds are equal to 4 thousands.”",
         ell="Frame: “1 frame is 10 hundreds. 4 frames are ___ hundreds.”",
         tier2="Cover all but one frame and count it, then uncover one frame at a time: 10, 20, 30, 40.",
         stuck="Use 2 frames first: 20 hundreds = 2 thousands.", watch="“4,000 has 4 hundreds.” Response: “Each thousand is 10 hundreds.”"),
@@ -199,7 +199,7 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: the last one goes the other way. Hundreds back to thousands.”",
         ell="Frame: “1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”",
         tier2="Give ten frames of 100-counters; build 6,000 with 6 frames and count the hundreds.",
-        watch="6 hundreds in 6,000. Response: “Each thousand is 10 hundreds. 6 thousands is how many hundreds?”", reveals="Unitising both ways (6,000 → 60 hundreds, 50 hundreds → 5,000)."),
+        watch="6 hundreds in 6,000. Response: “Each thousand is 10 hundreds. 6 thousands is how many hundreds?”", reveals="Unitizing both ways (6,000 → 60 hundreds, 50 hundreds → 5,000)."),
     _gd(point="★★★ Every multiple of 1,000 is even.", student="“Rosie is correct. They all end in 0.”",
         steps="1. Count in thousands: 1,000, 2,000, 3,000. 2. Look at the ones digit of each. 3. They all end in 0. 4. A number ending in 0 is even.",
         tell="“Look at the last digit of each number you say.”",
@@ -224,6 +224,6 @@ for p, g in zip(L["exit"], [
     _gd(point="There are 70 hundreds in 7,000.",
         ell="Read the sentence aloud once; point to “hundreds”.",
         tier2="No ten frames; no adult prompting.",
-        watch="Writing 7 or 700. Note who does not unitise.",
-        reveals="Unitising. Students who write 7 need the ten frame model again tomorrow."),
+        watch="Writing 7 or 700. Note who does not unitize.",
+        reveals="Unitizing. Students who write 7 need the ten frame model again tomorrow."),
 ]): p["guide"] = g

@@ -101,7 +101,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1mxYGAJmF-SqKIIoVrTaueQ7KM53YN
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A function machine does one operation to an input to give an output: “If the input is ___, then the output is ___. To find the input, I do the inverse.”</p>
 <div class="dnm"><b>Do not miss:</b> input → [ rule ] → output. The machine does the same rule to every input. Forwards: do the rule. Backwards: do the inverse.</div>
-<h4>Key model</h4><p>A labelled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
+<h4>Key model</h4><p>A labeled machine: blue input box, yellow function box, red output box. Red curved arrows underneath for going backwards with the inverse.</p>
 <h4>Avoid</h4><p>Letters and expressions (Step 3), 2-step machines (Step 2), and negative numbers from subtraction this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number facts: 5 × 6 = 30, 45 − 9 = 36.</li><li>Inverse operations: + 9 is undone by − 9.</li><li>Missing-number calculations: 12 × 7 = 84.</li></ul>

@@ -133,7 +133,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I count in 2s.” “The ones digit is ___, so ___ is / is not a multiple of 2.” “The next multiple of 2 is ___.”</p><h4>Support</h4><p>Number line in 2s, hundred square and counters on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a metre stick on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a meter stick on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Repeated addition of 2.", say="“2 + 2 + 2? Count in 2s.”",
         ell="Read the sum aloud together: “2 plus 2 plus 2.” Frame: “Three 2s is ___.”",

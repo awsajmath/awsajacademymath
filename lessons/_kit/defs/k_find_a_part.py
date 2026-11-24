@@ -168,7 +168,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Map a story onto the part-whole model.", say="“What is the whole? What is one part?”",
         student="“If the whole is 7 and 2 is a part, then the other part is 5.”", ell="Act it out: 7 students, 2 with “glasses” fingers. Pre-teach “glasses”.",
         tier2="Forced choice first: “Is 7 the whole or a part?”", watch="Writing 9 (adding 7 and 2). Say: “There are 7 children. Can a part be 9?”"),
-    _gd(point="Colours make the parts: red apples and green apples make the whole.", say="“How many apples in total? How many are red?”",
+    _gd(point="Colors make the parts: red apples and green apples make the whole.", say="“How many apples in total? How many are red?”",
         student="“The bond to 9 for 5 is 4.”", ell="Point to the red apples, then the empty green box. Students say “red”, “green”.",
         tier2="Take 9 counters: put 5 on the red apples, the rest are green.", watch="Writing 5 (copying the red part). Say: “5 are red. How many are not red?”"),
     _gd(point="Find the number: the whole is 6, 4 is a part.", say="“What is the whole? Tiny's number is the other part.”",

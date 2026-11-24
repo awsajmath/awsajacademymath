@@ -98,7 +98,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1Pk1-eHEAB9sZdhZTD4JDqMM41O4zv
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To read a number line to 10,000, first find the value of one interval: the difference ÷ the number of intervals, then count on: “The difference is ___. There are ___ intervals. Each interval is worth ___.”</p>
 <div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the divisions (marks). 6 marks make only 5 gaps.</div>
-<h4>Key model</h4><p>A number line with both ends labelled and the midpoint marked; count the intervals with jumps.</p>
+<h4>Key model</h4><p>A number line with both ends labeled and the midpoint marked; count the intervals with jumps.</p>
 <h4>Avoid</h4><p>Reading only the start number, assuming steps of 1 or 1,000, or placing a number before finding one interval's value.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, times, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number lines to 1,000: halfway between 0 and 1,000 is 500.</li><li>Divide: 1,000 ÷ 5 = 200.</li><li>Intervals, not marks: 0 to 1,000 with 5 gaps.</li></ul>
@@ -121,17 +121,17 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and a ruler.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halfway on a line to 1,000 is 500.", say="“What is halfway between 0 and 1,000?”", ell="Teach “halfway = in the middle”. Point to the middle of a ruler.",
-        tier2="Fold a paper strip labelled 0 and 1,000 in half.", watch="Saying 50. Response: “Half of 1,000. 500 + 500 = 1,000.”"),
+        tier2="Fold a paper strip labeled 0 and 1,000 in half.", watch="Saying 50. Response: “Half of 1,000. 500 + 500 = 1,000.”"),
     _gd(point="Divide to share equally: 1,000 ÷ 5.", say="“Share 1,000 into 5 equal parts.”", ell="Frame: “1,000 shared into 5 is ___.”",
         tier2="Use 10 hundred flats shared into 5 groups.", watch="Answering 500 or 5. Response: “5 groups of what make 1,000?”",
-        stuck="Gate: if this is not secure, practise 1,000 ÷ 10, 10,000 ÷ 10, 1,000 ÷ 2 first."),
+        stuck="Gate: if this is not secure, practice 1,000 ÷ 10, 10,000 ÷ 10, 1,000 ÷ 2 first."),
     _gd(point="Count intervals (gaps), not marks.", say="“Point to each gap. How many gaps?”", ell="Teach “interval = gap”. Students point and say “gap” for each one.",
         tier2="Draw a jump arc over each gap, then count the arcs.", watch="Counting 6 marks. Response: “Count the jumps, not the ticks.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="One interval = the difference ÷ the number of intervals. Find it first, then every point is easy.",
                        ell="Pre-teach 3 words only: interval, difference, midpoint. Point to the gap, the ends and the middle as you say each word.",
                        student="“The difference is ___. There are ___ intervals. Each interval is worth ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labelled line up all lesson.")
+                       tier2="Model before procedure: sweep a finger across one interval on a big line before any calculation. Keep the labeled line up all lesson.")
 for p, g in zip(L["ido"], [
     _gd(point="0 to 10,000 in 10 intervals: 10,000 ÷ 10 = 1,000 each.", say="“The difference is 10,000. There are 10 intervals. Each interval is worth 1,000.”",
         steps="1. Read both ends. 2. Difference: end − start. 3. Count the gaps. 4. Divide. 5. Count on and write.", student="Students echo the full stem.",
@@ -150,7 +150,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Place numbers: count the intervals from 0.", say="“Each interval is 1,000. Count the jumps: 1,000, 2,000, 3,000.”", ell="Students say each number as they touch each mark.",
         tier2="Label each mark lightly in pencil first.", watch="Putting 3,000 on the 4th mark (counting 0 as one). Response: “Start at 0. Jump.”"),
     _gd(point="Midpoint of 3,000 and 4,000: half of the difference, 3,500.", say="“Difference 1,000. Half is 500. 3,000 + 500.”", ell="Frame: “Halfway between ___ and ___ is ___.”",
-        tier2="Fold a strip labelled 3,000 and 4,000.", watch="Answering 3,000 + 1,000 = 4,000 or 350. Response: “Half of one interval.”"),
+        tier2="Fold a strip labeled 3,000 and 4,000.", watch="Answering 3,000 + 1,000 = 4,000 or 350. Response: “Half of one interval.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="0 to 10,000 in 10 intervals: 1,000 each.", steps="1. Read both ends. 2. Count the gaps: 10. 3. 10,000 ÷ 10 = 1,000. 4. Count on to each arrow.",

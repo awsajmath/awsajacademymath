@@ -1,4 +1,4 @@
-"""G4 · Recognise equivalent fractions.
+"""G4 · Recognize equivalent fractions.
 Sources: WRM Y5 Autumn Block 4 (Fractions A) Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg:
 fraction bars, fraction wall rows, stacked fractions and the ×/÷ arrow pairs, large and uncluttered for SPED/ELL."""
@@ -16,7 +16,7 @@ def _box(x, y, w, h):
 
 
 def _frac(cx, cy, n, d, fs=30):
-    """Stacked fraction centred at (cx, cy) = the fraction line. n or d None = an empty box to write in."""
+    """Stacked fraction centered at (cx, cy) = the fraction line. n or d None = an empty box to write in."""
     out = ""
     w = max(len(str(n if n is not None else "00")), len(str(d if d is not None else "00"))) * fs * 0.6 + 10
     out += f'<line x1="{cx - w/2}" y1="{cy}" x2="{cx + w/2}" y2="{cy}" stroke="#222" stroke-width="2.5"/>'
@@ -117,8 +117,8 @@ def _op(cx, cy, op, fs=30):
 
 
 def arrows(a, b, top, bot, mark=None, fs=44, ask=True):
-    """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labelled top and an arrow
-    under the denominators labelled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
+    """Two fractions a = (n, d), b = (n, d) with '=' between, an arrow over the numerators labeled top and an arrow
+    under the denominators labeled bot. top / bot = ('×', 4), ('÷', None) ... mark = 'yes' / 'no' adds a tick or cross."""
     x1, x2, cy = 80, 250, 118
     body = ""
     ty, by = cy - fs - 12, cy + fs + 16
@@ -173,7 +173,7 @@ def tiny(words, w=330):
 
 
 def row(*svgs, gap=24):
-    """Pictures side by side, centred vertically. Keeps data-write if any part has it."""
+    """Pictures side by side, centered vertically. Keeps data-write if any part has it."""
     import re
     dims = [(float(re.search(r'width="([\d.]+)"', x).group(1)), float(re.search(r'height="([\d.]+)"', x).group(1))) for x in svgs]
     H = max(h for _, h in dims)
@@ -194,7 +194,8 @@ L = dict(
     id="G4_Recognise_equivalent_fractions", warm_h=30, check_h=50,
     tools=["grid", "numberline", "multchart", "counters"],
     grade="Grade 4",
-    title="Recognise equivalent fractions",
+    title="Recognize equivalent fractions",
+    slug="g4-recognise-equivalent-fractions",  # keep live URL after US spelling title change
     ican="I can tell if two fractions are equivalent.",
     ccss="4.NF.A.1",
     wrm="WRM Year 5 · Autumn Block 4 · Step 3",
@@ -285,10 +286,10 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Two fractions are equivalent when the numerator AND the denominator are multiplied (or divided) by the same number: “They are equivalent because both are × ___.”</p>
 <div class="dnm"><b>Do not miss:</b> check BOTH parts. 2/5 and 10/30: the top is × 5 but the bottom is × 6, so they are NOT equivalent.</div>
 <h4>Key model</h4><p>The fraction wall: line up the rows to see the same amount. Then the × / ÷ arrows.</p>
-<h4>Avoid</h4><p>Do not ask for simplest form. This step is recognise, not simplify.</p>""",
+<h4>Avoid</h4><p>Do not ask for simplest form. This step is recognize, not simplify.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, measure, shapes, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find an equivalent fraction by ×: 1/2 = 3/6.</li><li>Common factors of 20 and 24: 1, 2, 4.</li><li>Read bars or a fraction wall: 1/2 and 2/4 are the same size.</li></ul>
-<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognise equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
+<div class="dnm"><b>Gate:</b> if common factors are shaky, students cannot recognize equivalence by dividing. Recap first: factors of 12, common factors of 20 and 24. If 1/2 = ?/6 fails, run the TA pre-teach: draw 1/3 and 2/6 bars of the same length.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same value, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li><li><b>common factor</b> = a number that divides both</li></ul>
 <h4>Teacher words</h4><ul><li>“Line up the rows. Do they take up the same amount?”</li><li>“What is the numerator × by? Is the denominator × by the same?”</li><li>“Are they equivalent? How do you know?”</li><li>“What common factor can you divide both by?”</li></ul>
 <h4>Routine</h4><p>Read it, line up the wall, say the structure (“both × 4”), decide yes or no, justify. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -298,8 +299,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Only knows the × direction:</b> “What common factor divides both?” 8/12 ÷ 4 = 2/3.</li><li><b>“Common factor” unclear:</b> list the factors of both numbers, ring the shared ones, chorus.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Are both × by the SAME number, yes or no?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a fraction wall and a times table square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognising is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 and 12/16: yes, both × 4. Shows: checks both multipliers match.</li><li>Circle the fractions equal to 5/7: 10/14 and 50/70. Shows: recognises equivalents and rejects 6/8.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognizing is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 and 12/16: yes, both × 4. Shows: checks both multipliers match.</li><li>Circle the fractions equal to 5/7: 10/14 and 50/70. Shows: recognizes equivalents and rejects 6/8.</li></ul>
 <h4>Show call</h4><p>Show 2/5 = 10/30 with × 5 on top and × 6 below: “Equivalent? How do you know?” (No, the multipliers are different.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is equivalent to ___ because both are × ___.”</p><h4>Support</h4><p>Fraction wall, fraction strips and a times table square on the tables.</p>""",
@@ -348,7 +349,7 @@ for p, g in zip(L["wedo"], [
         ell="Partner A says the top, partner B the bottom, then both say the stem.",
         tier2="Times table square: find 12 in the 3 column.",
         watch="Adding: 1 + 3 = 4 and 3 + 9 = 12. “We × or ÷, never +.”"),
-    _gd(point="Recognise by dividing by a common factor.", say="“What common factor divides 8 and 12?” (4)", student="“I divided the top and bottom by 4.”",
+    _gd(point="Recognize by dividing by a common factor.", say="“What common factor divides 8 and 12?” (4)", student="“I divided the top and bottom by 4.”",
         ell="Chopping gesture for “divide”. Frame: “8 ÷ 4 = 2 and 12 ÷ 4 = 3.”",
         tier2="Give a list of factors of 8 and 12 to ring.",
         watch="Only knows the × direction. “What common factor divides 8 and 12?”", stuck="List the factors of 8 and 12, ring the shared ones."),
@@ -397,7 +398,7 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “Tiny is wrong because both are equivalent to ___.”",
         tier2="Give the hint: “Both are equal to 4/5. Check one.”",
         watch="Agreeing with Tiny because 16 does not go into 20. “Divide each fraction. What do you get?”",
-        reveals="Recognises equivalence through a common fraction. Skip if overloaded."),
+        reveals="Recognizes equivalence through a common fraction. Skip if overloaded."),
     _gd(point="★★★ Equivalent by × (18/24, 81/108) and by ÷ (3/4).",
         steps="1. Simplify 9/12: ÷ 3 is 3/4. 2. Test each card with × or ÷. 3. Check top and bottom use the same number. 4. Circle 18/24, 81/108, 3/4.",
         tell="“Some cards are bigger and some are smaller. Look out for cards that just add.”",
@@ -410,7 +411,7 @@ for p, g in zip(L["exit"], [
         ell="Read the question aloud. Point to “show how” = write the arrows.",
         tier2="Times table square allowed. No other help: this is the check.",
         watch="Writing × 4 on top only, or + 8. Note it for tomorrow; no help during the exit."),
-    _gd(point="10/14 (× 2) and 50/70 (× 10) are equal to 5/7. 6/8 is not (+ 1).", reveals="Recognises equivalents. Students who circle 6/8 add instead of multiply: re-teach tomorrow.",
+    _gd(point="10/14 (× 2) and 50/70 (× 10) are equal to 5/7. 6/8 is not (+ 1).", reveals="Recognizes equivalents. Students who circle 6/8 add instead of multiply: re-teach tomorrow.",
         ell="Read the question aloud. Point to “equal to” = equivalent.",
         tier2="Read each card aloud. Times table square allowed.",
         watch="Circling 6/8 (both + 1). Note it: re-teach with the arrows."),

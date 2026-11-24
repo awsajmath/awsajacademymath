@@ -126,7 +126,7 @@ def machine(inp, ops, out, bw=78, bh=62, gap=46, labels=True):
     return s.replace('<svg ', '<svg data-write="1" ', 1) if None in [inp, out] + list(ops) else s
 
 def rect_sides(a="a", b="b", w=190, h=100):
-    """rectangle with every side labelled (for perimeter)."""
+    """rectangle with every side labeled (for perimeter)."""
     x0, y0 = 30, 26
     body = (f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" fill="#e9f2fb" stroke="#222" stroke-width="2.2"/>'
             f'<text x="{x0+w/2}" y="{y0-8}" {_F} font-style="italic" font-size="22" text-anchor="middle">{a}</text>'

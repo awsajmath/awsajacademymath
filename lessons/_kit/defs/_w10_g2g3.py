@@ -8,7 +8,7 @@ WR = lambda s: s if 'data-write' in s[:120] else s.replace('<svg ', '<svg data-w
 
 
 def plates(counts, r=10, colors=None, S=None, gap=16, shape="plate", per_row=6):
-    """plates (or bags/boxes) holding counts[i] counters each (0..6), dice pattern; colors = one colour per plate."""
+    """plates (or bags/boxes) holding counts[i] counters each (0..6), dice pattern; colors = one color per plate."""
     S = S or 5 * r + 16
     body = ""
     for g, k in enumerate(counts):

@@ -126,7 +126,7 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Corresponding terms of two patterns make ordered pairs (x, y): the x pattern gives the first number, the y pattern the second; plotted, the points make a straight line. “The ordered pair is (___, ___).”</p>
 <div class="dnm"><b>Do not miss:</b> keep the order: x term first, y term second, from the SAME column. (1, 2) and (2, 1) are different points.</div>
-<h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colours. A big grid; one grid counts in 2s on the y-axis.</p>
+<h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colors. A big grid; one grid counts in 2s on the y-axis.</p>
 <h4>Avoid</h4><p>Mixing terms from different columns. Start every pattern at 0 so the × relationship shows. No negative numbers.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, measurement.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Write a point from across and up: (2, 6).</li><li>Extend a pattern: add 3 from 0 gives 9 next.</li><li>Name y in (4, 8): 8.</li></ul>
@@ -154,7 +154,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Extend a pattern from a rule.", say="“Add 3 to the last term.”", ell="Frame: “6 add 3 is ___.”",
         tier2="Jump in 3s on the number line tool.", watch="Writing 7 (adding 1). Response: “The rule is add 3.”"),
     _gd(point="In (x, y) the second number is y.", say="“Which number is second?”", ell="Point and say “x first, y second”; students echo.",
-        tier2="Colour the 4 blue and the 8 red.", watch="Saying 4. Response: “4 is first: that is x. y is second.”"),
+        tier2="Color the 4 blue and the 8 red.", watch="Saying 4. Response: “4 is first: that is x. y is second.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Corresponding terms make ordered pairs: the x term first, the y term second. Plotted, they make a line.",
                        ell="Pre-teach 3 words only: corresponding terms, ordered pair, plot. Point to a column for “corresponding”.",
@@ -162,7 +162,7 @@ L["learn_guide"] = _gd(point="Corresponding terms make ordered pairs: the x term
                        tier2="EE access (M.EE.5.OA.3): extend one pattern first. Cover the table with two cards so only one column shows; read top then bottom.")
 for p, g in zip(L["ido"], [
     _gd(point="Each column makes one pair: (x term, y term).", say="“x is 1, y is 2: the pair is (1, 2).”", student="“The ordered pair is (1, 2).”",
-        ell="Point to the blue x row and the red y row; match the colours to the pair boxes.", tier2="Show one column at a time with two cards.",
+        ell="Point to the blue x row and the red y row; match the colors to the pair boxes.", tier2="Show one column at a time with two cards.",
         watch="Writing (2, 1). Response: “Blue x row first. Which number is in the blue row?”",
         steps="1. Finger on one column. 2. Top (x) first. 3. Bottom (y) second. 4. Write (x, y)."),
     _gd(point="Plot each pair; the points make a straight line.", say="“Across x, up y, dot. What do you notice?”", student="“The points make a straight line.”",

@@ -58,7 +58,7 @@ def shifted(num, k):
 def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, rh=60, band=70):
     """Place value chart: num in the top row, num × 10^k (k < 0: ÷) in the bottom row, with an arrow from every
     digit to its new column. The decimal point is a fixed dot on the Ones | Tenths line in both rows.
-    Zeros that only hold a place are grey on top and orange in the answer. show=False leaves the bottom row
+    Zeros that only hold a place are gray on top and orange in the answer. show=False leaves the bottom row
     empty for students to write in. span = (highest, lowest) exponent of the columns."""
     ds = _digits(num)
     real = _real(ds)

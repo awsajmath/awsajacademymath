@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “The ones digit is 4. Divisible by 5: yes or no?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rules card on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: ones digit rules (2, 5, 10) and digit sum rules (3, 9). Leave the combined rules and ★★★ until those are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>702: ÷3 ✓, ÷9 ✓ (digit sum 9), ÷6 ✓ (even and ÷3). Shows: digit sum and combining rules.</li><li>Every number ending in 4 is ÷4: false (14). Shows: no over-generalising.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>702: ÷3 ✓, ÷9 ✓ (digit sum 9), ÷6 ✓ (even and ÷3). Shows: digit sum and combining rules.</li><li>Every number ending in 4 is ÷4: false (14). Shows: no over-generalizing.</li></ul>
 <h4>Show call</h4><p>Tiny says: “To test for 4, add the digits. 1 + 6 = 7, so 16 is not divisible by 4.” “Do you agree?” (No: 16 = 4 × 4. The digit sum works only for 3 and 9. For 4, halve and check for even.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A number is divisible by ___ if ___.” “If a number is divisible by ___ and ___, it is divisible by ___.”</p><h4>Support</h4><p>Rules card, hundred square, times table square.</p>""",
@@ -152,7 +152,7 @@ for p, g in zip(L["ido"], [
         student="“A number is divisible by 10 if its ones digit is 0.”",
         steps="1. Look at the shaded column. 2. Say the ones digit. 3. Do the same for the rings.",
         ell="Point to the ones digit of each shaded number; students chorus “zero”.",
-        tier2="Hundred square: colour the 10s, ring the 5s.",
+        tier2="Hundred square: color the 10s, ring the 5s.",
         watch="Saying ÷5 numbers end only in 5. “Is 10 a multiple of 5?”"),
     _gd(point="Digit sum: 5 + 1 + 3 = 9, so ÷3 and ÷9.", say="“Don't divide. Add the digits.”",
         student="“If the sum of the digits is divisible by 9, the number is divisible by 9.”",
@@ -231,7 +231,7 @@ for p, g in zip(L["exit"], [
     _gd(point="702: ÷3, ÷9 (digit sum 9), ÷6 (even and ÷3).", reveals="Applies the digit sum and combines rules.",
         ell="Read it aloud. Point to the rules card.", tier2="Rules card allowed. No other help: this is the check.",
         watch="Saying no to ÷6. Note it: re-teach the two-rule check."),
-    _gd(point="False: 14 ends in 4 but is not ÷4.", reveals="Does not over-generalise the ones digit.",
+    _gd(point="False: 14 ends in 4 but is not ÷4.", reveals="Does not over-generalize the ones digit.",
         ell="Read it aloud. Teach “every” = all of them.", tier2="Allow a times table square.",
         watch="Answering true. Note it: ask them to test 14 tomorrow."),
 ]): p["guide"] = g

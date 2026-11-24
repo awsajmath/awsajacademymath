@@ -1,9 +1,9 @@
 """Shared drawings and frames for the Kindergarten W07 and W08 lessons (WRM Y1 Spring Block 1 Steps 11 and 12:
 Compare numbers to 20, Order numbers to 20; Spring Block 3 Steps 1, 2, 6 and 7: Count from 20 to 50, 20, 30, 40
 and 50, The number line to 50, Estimate on a number line to 50).
-Not a lesson (name starts with _). Big, simple, organised pictures for SPED/ELL Kindergarten: named ten-frame
+Not a lesson (name starts with _). Big, simple, organized pictures for SPED/ELL Kindergarten: named ten-frame
 panels to 20, a 0 to 20 number line with ringed numbers, a write-in comparison circle, jars, tile rows,
-scattered counters, labelled option panels, and warm-up pictures (pencils, ribbons, cube trains, groups)."""
+scattered counters, labeled option panels, and warm-up pictures (pencils, ribbons, cube trains, groups)."""
 import re
 import svg
 from lessons import BOX, SBOX
@@ -70,7 +70,7 @@ def named(items, cell=24, gap=26, show=False, write=False):
 
 # ---------- 0 to 20 number line with ringed numbers ----------
 def line20(lo=0, hi=20, ring=(), unit=34, fs=20, write=True, every=1):
-    """a big number line lo..hi, every number labelled; numbers in `ring` are circled in blue."""
+    """a big number line lo..hi, every number labeled; numbers in `ring` are circled in blue."""
     n = hi - lo
     x0, y0 = 20, 18
     body = f'<line x1="{x0-10}" y1="{y0}" x2="{x0+n*unit+10}" y2="{y0}" stroke="{INK}" stroke-width="3"/>'
@@ -167,7 +167,7 @@ def tiles(rows, s=30, labels=("A", "B", "C")):
 
 
 def ctowers(ns, s=22, gap=46, labels=None):
-    """cube towers standing on one base line; every 5 cubes change colour (red, yellow) so they are easy to count.
+    """cube towers standing on one base line; every 5 cubes change color (red, yellow) so they are easy to count.
     labels = text under each tower."""
     H = max(ns) * s
     body = ""
@@ -198,7 +198,7 @@ def scatter(n, w=420, h=150, r=12, seed=7):
 
 
 def options(items, gap=24, write=True):
-    """labelled picture options side by side (or in rows of 2): items = [(letter, svg)]."""
+    """labeled picture options side by side (or in rows of 2): items = [(letter, svg)]."""
     pics = [p for _, p in items]
     pw = max(_size(p)[0] for p in pics) + 20
     ph = max(_size(p)[1] for p in pics) + 20

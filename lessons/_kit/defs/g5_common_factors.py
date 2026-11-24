@@ -146,7 +146,7 @@ for p, g in zip(L["ido"], [
     _gd(point="Two lists, ring what is in both.", say="“Which numbers are in both lists?”",
         student="“The common factors of 10 and 20 are 1, 2, 5 and 10.”",
         steps="1. List 10. 2. List 20. 3. Ring each number in both.",
-        ell="Teach “common” = in both. Point to the top list, then the bottom.", tier2="Use two colours: one per number.",
+        ell="Teach “common” = in both. Point to the top list, then the bottom.", tier2="Use two colors: one per number.",
         watch="Ringing 4 and 20. “Is 4 a factor of 10?”"),
     _gd(point="Venn: one side, other side, or the overlap.", say="“A factor of 12? A factor of 8? Both: middle.”",
         student="“2 goes in the middle because it is a factor of 12 and 8.”",
@@ -220,7 +220,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="Full ordered list of 24.", reveals="Systematic factor listing.",
         ell="Read it aloud. Point to the stem strip.", tier2="Times table square allowed. No other help.",
-        watch="Missing 3 or 8. Note it: practise the rainbow tomorrow."),
+        watch="Missing 3 or 8. Note it: practice the rainbow tomorrow."),
     _gd(point="Common factors of 24 and 30: 1, 2, 3, 6.", reveals="Finds the shared factors.",
         ell="Read it aloud. Point to the word “common”.", tier2="Allow the 24 list from question 1.",
         watch="Listing 5 or 8. Note it: re-teach “in both”."),

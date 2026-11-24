@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Add the ones to the ones. How many ones altogether?”</li><li>“Now add the tens to the tens. How many tens?”</li><li>“So how many tens and how many ones? What is the whole?”</li><li>“Does the order matter? Which number will you start with?”</li></ul>
 <h4>Routine</h4><p>Build it, combine the ones, combine the tens, say it, write it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in base 10 in a Tens / Ones chart.</li><li>Combine the ones: “___ ones altogether.”</li><li>Combine the tens: “___ tens altogether.”</li><li>Recombine: “___ tens and ___ ones is ___.”</li><li>Write the number sentence.</li><li>Only then: word problems, order, missing numbers.</li></ol>
-<h4>Watch for</h4><ul><li><b>Base 10 not organised (Tiny):</b> “Line them up under Tens and Ones, then count.”</li><li><b>Adds a ten to a one:</b> “Ones live with ones, tens with tens.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Base 10 not organized (Tiny):</b> “Line them up under Tens and Ones, then count.”</li><li><b>Adds a ten to a one:</b> “Ones live with ones, tens with tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the ones sentence, partner B the tens sentence; swap.</p>
 <h4>Watch for</h4><ul><li><b>“13 more than” read as the total:</b> “13 more than Rosie: Mo has 12 + 13.”</li><li><b>Counts every cube one by one:</b> “Count the tens in tens: 10, 20, 30.”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers first (13 + 24), then return. Cover the tens column while combining the ones.</p>""",
@@ -147,13 +147,13 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(point="Add like with like: ones with ones, tens with tens, then put them together.",
                        ell="Pre-teach 3 words only: tens, ones, altogether. Hold up a rod (“ten”) and a cube (“one”); students repeat.",
                        student="“___ ones + ___ ones = ___ ones. ___ tens + ___ tens = ___ tens. So ___ + ___ = ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model before procedure: lay base 10 in a labelled Tens / Ones chart before any writing. Keep it visible.")
+                       tier2="Model before procedure: lay base 10 in a labeled Tens / Ones chart before any writing. Keep it visible.")
 for p, g in zip(L["ido"], [
     _gd(point="Ones first, then tens, then recombine.", say="“Add the ones to the ones. How many ones altogether?”", student="“4 ones + 5 ones = 9 ones. 3 tens + 2 tens = 5 tens. 34 + 25 = 59.”",
         ell="Point to the Ones column, then the Tens column, as you say each sentence; students echo.",
         tier2="Cover the tens column while combining the ones, then reveal it.",
         watch="Adding the tens first: fine today, but start with the ones to build the habit for exchanging."),
-    _gd(point="Organise the base 10 to count it correctly.", say="“Is Tiny correct? How do you know?”", student="“Tiny is wrong. 21 + 46 = 67.”",
+    _gd(point="Organize the base 10 to count it correctly.", say="“Is Tiny correct? How do you know?”", student="“Tiny is wrong. 21 + 46 = 67.”",
         ell="Pre-teach “correct” with thumbs up and down. Frame: “Tiny is not correct because…”",
         tier2="Rebuild 21 and 46 in the chart with real base 10, then count tens then ones.",
         watch="Agreeing with Tiny: rebuild it in the chart and count again.", reveals="Whether students check by setting out the base 10."),
@@ -165,7 +165,7 @@ for p, g in zip(L["wedo"], [
         watch="Adding a ten to a one: “Ones live with ones.”"),
     _gd(point="Packs of 10 are tens; single pencils are ones.", say="“How many packs of 10 altogether? How many single pencils?”", student="“6 tens and 9 ones is 69.”",
         ell="Pre-teach “altogether” with a sweeping two-hand gesture. Frame: “Altogether there are ___ pencils.”",
-        tier2="Circle the packs in one colour and the single pencils in another, then count each.",
+        tier2="Circle the packs in one color and the single pencils in another, then count each.",
         watch="Counting each pack as 1. Response: “Each pack is 10. Count the packs in tens.”"),
     _gd(point="Addition can be done in any order.", say="“Does the order matter? Which number will you start with?”", student="“I can start with either number. The total is the same.”",
         ell="Pre-teach “order” by swapping two cards. Frame: “The order does not matter. Both are ___.”",

@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Lining up from the left (341 + 52 = 861):</b> “What is the value of the 5? Which column?”</li><li><b>Exchanged 1 forgotten:</b> “Add the small 1 too.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the value of each digit of the 2-digit number and lines it up, B adds and exchanges; swap.</p>
 <h4>Watch for</h4><ul><li><b>Missing 0 in 820 or 210:</b> “10 ones: write 0, exchange the ten.”</li><li><b>On the number line, jumping 5 not 50:</b> “The 5 in 57 is worth 50.”</li></ul>
-<h4>If stuck</h4><p>Write the 2-digit number on a strip with the H column shaded grey. Slide it under the 3-digit number so the ones match.</p>""",
+<h4>If stuck</h4><p>Write the 2-digit number on a strip with the H column shaded gray. Slide it under the 3-digit number so the ones match.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain additions have grid paper: write the 2-digit number under the tens and ones.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up by value, add in order, exchange. Leave the ★★★ digit cards and missing digits until lining up is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>156 + 63 = 219. Shows: lines up, one exchange.</li><li>307 + 84: the 8 goes in the tens; 391. Shows: knows the value of each digit.</li></ul>
