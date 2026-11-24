@@ -40,8 +40,17 @@ Done and committed (samples only, NOT live):
 - NOT approved: exit ticket taps in the player. Leave out.
 - Earlier standing asks: build and check with agent teams, then update the website; push to main only on Tim's approval of checked work; no errors, gaps or omissions against the spec; grid paper for problems that need ordered working; PK4 one lesson per topic, picture based; teacher notes introduce each problem and go step by step in minimal, consistent math language, list suggested tools per problem; samples first, then all lessons.
 
-## Running when this was last updated (24 Nov ~18:00 Qatar 21:00)
-Builders on: A page caps + Extra Practice + half-page exit (render_sheet2/_weasy, render_html, render_site), B check_layout.py, C word bank + Arabic + transliteration (wordbank.py, 7 sample defs), D spaced warm-ups (spaced.py, lessons.py), F decisions page (make_decisions.py), G column tool (toolscol.js/css), H dock for two tools (dock.js/css). Uncommitted work in the tree belongs to them; if a session ends mid-way, check `git status` and finish from the briefs.
+## Tonight's requests: done or not (24 Nov, 21:15 Qatar)
+- Page caps PK4 2 / K 4 / G1-G5 5 + Extra Practice PDF + Extra Practice slides: DONE (1dac3c9). Tim's "Yes" trims (one exit problem K to G2, last We Do may move, PK4 keeps ★ and ★★) and the layout-check fixes (exit at most half a page, bigger page-1 boxes, 8 mm G4/5 page-1 grids, nested answer units): BEING BUILT in render_sheet2/_weasy/render_html/render_site, uncommitted if this session ended; check `git status`, finish, render the 7 samples, run check_layout.py.
+- Half-page exit ticket with "I can do this." / "I need more practice.": built, height cap fix in progress (above).
+- Automatic layout check: DONE (check_layout.py, ae02d5f).
+- Weekly decisions page: DONE (make_decisions.py, decisions/2026-11-23.md). Not yet sent to Tim. Rerun after the word bank is final (delete decisions/numbers.json first).
+- US spelling: DONE (261d9af) except README colour/practises/neighbouring lines.
+- Column method tool: DONE (toolscol.js/css, ee45faa range). NOT yet loaded by render_site.py: add the toolscol.css link and toolscol.js script after tools3d.
+- Two tools at once + zoom to the problem (problem, tools, teacher wording strip top or bottom; tool beside or as popup) + settings switch to turn zoom off (for teachers who want just the PDF): NOT DONE. lessons/player/dock.js/css is a partial first version (passes node --check, untested, not loaded). Finish per briefs/H_dock.md plus the README Player paragraph.
+- Word bank + sentence frames + Arabic key words with English-letter transliteration: PARTIAL. wordbank.py (ar(), translit()) and WORDBANK.md exist; 6 sample defs got standard wording (G4_Multiples lives in lessons.py, not done). NOT DONE: showing Arabic + transliteration on the sheet vocab box and slides (render_sheet2 vocab box, render_html learn slide; needs an Arabic font for WeasyPrint, check `fc-list :lang=ar`). Key words only, never sentences.
+- Spaced warm-ups (Corbett model with visuals): PARTIAL. spaced.py + schedule.json + hook in lessons.py, OFF by default (SPACED=1 to try). Not yet checked on the samples' page 1.
+- Arabic transliteration rule, Corbett visuals rule, half-page exit rule, zoom rules: in README.
 
 ## Next steps, in order
 Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builders A to F were started and stopped at once, so none of them changed files.
