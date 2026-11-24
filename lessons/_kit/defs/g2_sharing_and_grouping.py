@@ -1,0 +1,225 @@
+"""Grade 2 · Sharing and grouping (support block, WRM Year 3 Autumn Block 3 Step 5).
+Sources: WRM Y3 Autumn Block 3 (Multiplication and division) Step 5 teaching slides, worksheet, answers, true or false,
+TA pre-teach and its Guide D teaching guide (Curriculum Hub). Pictures redrawn, big and plain: loose counters and cubes
+to circle, rings for equal groups (empty rings to draw in), bar models with the whole on top.
+CCSS test types added (3.OA.A.2, OA test Q3 and Q4): "Circle groups of 6. How many groups?" with 30 cubes, and "How many
+groups of 5 can be made from 35?" with no picture; plus 4-option multiple choice and true or false. Year build yb44 (24 Nov)."""
+import svg
+from defs._yb19 import gd, N, attach, finish_warm, guide, big, fr, frs, pick, wq, Wm, calc, TF, choices, F, INK
+from defs._yb18 import cbar, W, nc
+
+RED, YEL = "#d62828", "#f2c300"
+
+
+def counters(n, per_row=10, r=15, gap=10, color=RED):
+    """n loose counters in rows of per_row (to circle groups)."""
+    d = 2 * r + gap
+    b = ""
+    for i in range(n):
+        cx, cy = 6 + r + (i % per_row) * d, 6 + r + (i // per_row) * d
+        b += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+    rows = (n + per_row - 1) // per_row
+    return W(svg._svg(12 + min(n, per_row) * d - gap, 12 + rows * d - gap, b))
+
+
+def cubes(n, per_row=10, s=30, gap=8):
+    """n cubes in rows of per_row (to circle groups)."""
+    b = ""
+    for i in range(n):
+        x, y = 6 + (i % per_row) * (s + gap), 6 + (i // per_row) * (s + gap)
+        b += (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{YEL}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+              f'<rect x="{x+s*0.3}" y="{y+s*0.3}" width="{s*0.4}" height="{s*0.4}" fill="none" stroke="#b08900" stroke-width="1.4" data-cell="0"/>')
+    rows = (n + per_row - 1) // per_row
+    return W(svg._svg(12 + min(n, per_row) * (s + gap) - gap, 12 + rows * (s + gap) - gap, b))
+
+
+def rings(groups, R=56, r=12, gap=22):
+    """equal-group rings side by side; groups = counters in each ring (0 = an empty ring to draw in)."""
+    b = ""
+    for i, k in enumerate(groups):
+        cx, cy = 6 + R + i * (2 * R + gap), 6 + R
+        b += f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="#f6f6f6" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
+        per = 2 if k <= 4 else 3
+        rows = (k + per - 1) // per
+        for j in range(k):
+            m = min(per, k - (j // per) * per)
+            x = cx + ((j % per) - (m - 1) / 2) * (2 * r + 6)
+            y = cy + ((j // per) - (rows - 1) / 2) * (2 * r + 6)
+            b += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{RED}" stroke="{INK}" stroke-width="1.4" data-cell="0"/>'
+    out = svg._svg(12 + len(groups) * (2 * R + gap) - gap, 12 + 2 * R, b)
+    return W(out) if 0 in groups else nc(out)
+
+
+DIV = lambda a="{S}", b="{S}": fr(f"{a} ÷ {b} = {{S}}")
+STEM = frs("There are {S} altogether.", "There are {S} groups.", "There are {S} in each group.") + fr("{S} ÷ {S} = {S}")
+
+WARM4 = [
+    calc("10 × 3 =", "30", "Multiplication", "fluency"),
+    Wm(fr("Count in 5s.") + big("15, {B}, 25"), "20", "Count in 5s: 15, ___, 25", "Counting", "last month"),
+    Wm(wq("Write the equal groups.", rings([3, 3, 3, 3], R=44, r=10, gap=16)) + frs("{S} groups", "{S} in each"), "4 groups, 3 in each",
+       "Write the equal groups: ___ groups, ___ in each", "Multiplication", "last week"),
+    calc("36 + 27 =", "63", "Addition", "last term"),
+]
+
+L = dict(
+    id="G2_Sharing_and_grouping", warm_h=30, check_h=46,
+    tools=["counters", "equalgroups", "barmodel", "array"],
+    grade="Grade 2",
+    title="Sharing and grouping",
+    ican="I can share into equal groups and make groups of a size to divide.",
+    ccss="3.OA.A.2",
+    wrm="WRM Year 3 · Autumn Block 3 · Step 5",
+    prereq=[
+        dict(q=fr("Count in 2s.") + big("4, 6, {B}, {B}"), a="8, 10", slide="Count in 2s: 4, 6, ___, ___"),
+        dict(q=wq("Are the groups equal?", rings([3, 3, 2], R=44, r=10)) + fr(pick("equal", "not equal")), a="not equal",
+             slide="Are the groups equal? 3, 3 and 2"),
+        dict(q=big("5 × 3 = {B}"), a="15", slide="5 × 3 = ___", calc=True),
+    ],
+    intro=dict(
+        vocab=[("share", "split equally into a number of groups"), ("group", "make groups of the same size"), ("divide", "÷: split into equal groups")],
+        svg=rings([5, 5]),
+        rule="10 ÷ 2 = 5. Sharing: 10 shared into 2 groups is 5 in each group. Grouping: 10 in groups of 5 is 2 groups.",
+        stem="There are ___ altogether. There are ___ groups. There are ___ in each group. ___ ÷ ___ = ___.",
+    ),
+    ido=[
+        dict(prompt="Share 15 counters equally into 5 groups.", svg=rings([3, 3, 3, 3, 3], R=48, r=11, gap=16), work=STEM,
+             a="15 altogether, 5 groups, 3 in each group. 15 ÷ 5 = 3.",
+             notes="Sharing: we know the number of groups (5). Deal 1 at a time into each group until all 15 are used. 3 in each group."),
+        dict(prompt="Put 15 counters into groups of 5.", svg=rings([5, 5, 5]), work=STEM,
+             a="15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3.",
+             notes="Grouping: we know the size of each group (5). Make groups of 5 until all 15 are used. 3 groups. Same division: 15 ÷ 5 = 3."),
+    ],
+    wedo=[
+        dict(prompt="Share 12 counters equally into 3 groups. Draw them.", svg=rings([0, 0, 0]), work=DIV(12, 3), a="4",
+             notes="Deal 1 counter to each ring, again and again, until 12 are used. 4 in each group."),
+        dict(prompt="Circle groups of 2. How many groups?", svg=counters(14, per_row=8, r=20, gap=12), work=DIV(14, 2), a="7",
+             notes="Grouping: circle 2, then 2 more. Count the circles: 7 groups."),
+        dict(prompt="Use the bar model. Write the number in each part.", svg=cbar(5, whole=30, bw=70, write=True), work=DIV(30, 5), a="6",
+             notes="The whole 30 is shared into 5 equal parts. 6 × 5 = 30, so 6 in each part."),
+        dict(prompt="20 children make teams of 5. How many teams? Is it sharing or grouping?", work=DIV(20, 5) + fr(pick("sharing", "grouping")),
+             a="4 teams. Grouping.", notes="We know the size of each team (5), so it is grouping. Count in 5s to 20: 4 teams."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Share 10 counters equally into 2 groups. Draw them.", svg=rings([0, 0], R=64), work=DIV(10, 2), a="5"),
+        dict(stars=1, prompt="Circle groups of 6. How many groups?", svg=cubes(30, per_row=6, s=40), work=fr("{S} groups"), a="5 groups"),
+        dict(stars=1, prompt="Use the bar model. Write the number in each part.", svg=cbar(2, whole=18, bw=150, write=True), work=DIV(18, 2), a="9"),
+        dict(stars=2, prompt="How many groups of 5 can be made from 35?", work=fr("{S} groups"), a="7 groups"),
+        dict(stars=2, prompt="40 cakes go in boxes of 10. How many boxes? Circle the answer.", work=choices(["4", "10", "30", "50"]), a="4"),
+        dict(stars=2, prompt="True or false? 12 shared equally into 4 groups is 3 in each group.", work=TF, a="True. 12 ÷ 4 = 3."),
+        dict(stars=3, prompt="Dana has 16 stickers. She shares them equally with 1 friend. How many stickers does each person get?",
+             work=fr("{S} ÷ {S} = {S}"), a="16 ÷ 2 = 8"),
+        dict(stars=3, prompt="Use 12 counters. Find 3 ways to make equal groups. Write a division for each.",
+             work=frs("12 ÷ {S} = {S}", "12 ÷ {S} = {S}", "12 ÷ {S} = {S}"), a="Any 3: 12 ÷ 2 = 6, 12 ÷ 3 = 4, 12 ÷ 4 = 3, 12 ÷ 6 = 2, 12 ÷ 1 = 12, 12 ÷ 12 = 1."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle groups of 4. How many groups?", svg=cubes(20, per_row=10), work=DIV(20, 4), a="5"),
+        dict(wide=True, prompt="Share 15 sweets equally into 3 bags. How many sweets in each bag?", work=DIV(15, 3), a="5"),
+    ],
+)
+L["student_intro"] = "In this lesson we will divide by sharing into equal groups and by making groups of the same size."
+finish_warm(L, WARM4, "Use rods for 10 × 3; count in 5s on fingers; touch and count each group; add the tens, then the ones.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 5 · Sharing and grouping"
+L["guide_url"] = "https://drive.google.com/file/d/1vPZ1yGQ5xMZtFxCRM1a_prflKbkHYBgg/view"
+L["guide"] = guide(
+    one="Division can mean sharing into a number of equal groups or grouping into groups of a size; both are the same division: “There are ___ altogether, ___ groups, ___ in each group. ___ ÷ ___ = ___.”",
+    dnm="sharing: we know how many groups. Grouping: we know how many in each group. The same ÷ sentence; the numbers mean different things.",
+    model="Counters dealt into rings (sharing) or circled in groups (grouping), then a bar model: the whole on top, equal parts below.",
+    avoid="Calling every division “sharing”. Unequal groups. Remainders and short division (not taught yet).",
+    strands=["multiplication (fluency)", "counting (last month)", "multiplication (last week)", "addition (last term)"],
+    checks=["Count in 2s: 8, 10.", "3, 3 and 2: not equal.", "5 × 3 = 15."],
+    gate="if “equal groups” and counting in 2s, 5s and 10s are not secure, run the TA pre-teach: group 15 into 5s with counters, write 15 ÷ 5 = 3.",
+    vocab=[("share", "split equally into a number of groups"), ("group", "make groups of the same size"), ("divide", "÷: split into equal groups")],
+    words=["“How many altogether? How many groups? How many in each?”", "“Are we sharing into groups, or making groups of 5?”",
+           "“The division is the same. What does each number mean here?”", "“Show it on the bar model: whole on top, equal parts below.”"],
+    routine="Count the whole, share or group, count, say the stem, write the division.",
+    route=["Count 15 counters.", "Share into 5 rings, 1 at a time: 3 in each.", "Start again: make groups of 5: 3 groups.",
+           "Write 15 ÷ 5 = 3 both times. Say what 5 and 3 mean each time.", "Show it as a bar model."],
+    ido_watch=["<b>Unequal groups:</b> “Is it fair? Same number in each?”", "<b>Mixes up groups and in each:</b> “Point to the groups. Now 1 group.”"],
+    talk="Partner A shares, partner B makes groups. Say the stem together. Swap.",
+    wedo_watch=["<b>Counts all counters as the answer:</b> “How many groups did you circle?”", "<b>Calls grouping sharing:</b> “Do we know the groups, or the size?”"],
+    stuck="Deal real counters into paper rings, 1 at a time. Count each ring.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep counters and rings on the tables. Read each question aloud.",
+    skip="Protect: share and group with counters. Leave the ★★★ problems until both meanings are secure.",
+    exits=["20 ÷ 4 = 5: makes groups of 4.", "15 ÷ 3 = 5: shares into 3 groups."],
+    show="Show 14 counters in 2 groups of 6 and 8. “Is this shared equally? How do you know?” (No: 7 and 7.)",
+    stems="“There are ___ altogether.” “There are ___ groups.” “There are ___ in each group.” “___ ÷ ___ = ___.”",
+    support="Counters, paper rings, cubes and bar model mats on the tables.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: share, group, divide.",
+                      point="Both pictures show 10 ÷ 2 = 5. Sharing: we know the groups (2), we find how many in each. Grouping: we know the size (5), we find how many groups.",
+                      ell="Deal counters to 2 rings: “share”. Scoop 5 together: “group”. Point to ÷: “divide”. Students echo.",
+                      student="“There are 10 altogether, 2 groups, 5 in each group. 10 ÷ 2 = 5.” Choral, partner, alone.",
+                      tier2="Give 10 real counters and 2 paper rings. Deal 1 at a time. Count each ring.")
+
+CT = lambda n, rows=None: {"k": "counters", "n": n, **({"rows": rows} if rows else {})}
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": t // g}
+GR = lambda t, e: {"k": "barmodel", "mode": "group", "total": t, "each": e, "groups": t // e}
+attach(L, {
+    "prereq": [
+        N("In this problem we count in 2s.", "Counting in 2s counts 2 at a time: 8, 10.", ["Say 4, 6.", "Add 2: 8.", "Add 2: 10."],
+          "Clap on each number. Students echo.", "Use pairs of counters.", "Writing 7. Response: “Count 2 at a time.”", tools=[CT(10, 2)]),
+        N("In this problem we check equal groups.", "Equal groups have the same number in each group. 3, 3 and 2 are not equal.",
+          ["Count each group.", "3, 3, 2.", "Not the same: not equal."], "Frame: “The groups are not equal because ___.”",
+          "Touch and count each group.", "Saying equal (sees 3 groups). Response: “Count each one.”", tools=[EG(3, 3)]),
+        N("In this problem we use the 5 times-table.", "3 groups of 5 is 15.", ["Count in 5s 3 times.", "5, 10, 15.", "15."],
+          "Frame: “5 × 3 = 15.”", "Use 3 hands of 5 fingers.", "Writing 8 (adds). Response: “3 groups of 5.”",
+          stuck="Gate: if equal groups are not secure, run the TA pre-teach first.", tools=[EG(3, 5)]),
+    ],
+    "ido": [
+        N("In this problem we share 15 counters.", "Sharing: we know there are 5 groups. Deal 1 at a time until all 15 are used: 3 in each.",
+          ["Count 15.", "Deal 1 to each ring.", "Again until none left.", "3 in each group.", "15 ÷ 5 = 3."],
+          "Pre-teach “share” with real counters. Frame: “There are 3 in each group.”", "Deal real counters into 5 paper rings.",
+          "Unequal rings. Response: “Is it fair? Same number in each?”", say="“We know the groups. How many in each?”", student="“15 ÷ 5 = 3.”",
+          tools=[SH(15, 5), CT(15)]),
+        N("In this problem we make groups of 5.", "Grouping: we know each group has 5. Make groups until all 15 are used: 3 groups. The same division, 15 ÷ 5 = 3.",
+          ["Count 15.", "Take 5: 1 group.", "Take 5 more, and 5 more.", "3 groups.", "15 ÷ 5 = 3."],
+          "Pre-teach “group”. Frame: “There are 3 groups.”", "Scoop 5 counters at a time.", "Writing 5 groups. Response: “Count the groups, not the counters.”",
+          student="“Now 5 is the size and 3 is the number of groups.”", tools=[GR(15, 5)]),
+    ],
+    "wedo": [
+        N("In this problem we share 12.", "Deal 1 at a time into 3 rings: 4 in each.", ["Draw 1 dot in each ring.", "Again until 12 dots.", "4 in each.", "12 ÷ 3 = 4."],
+          "Partner A deals, B counts.", "Use counters first, then draw.", "Drawing 12 in one ring. Response: “Share: 1 for each ring.”", tools=[SH(12, 3)]),
+        N("In this problem we make groups of 2.", "Grouping: circle 2 at a time. Count the circles: 7.", ["Circle 2.", "Circle 2 more.", "Count circles: 7.", "14 ÷ 2 = 7."],
+          "Frame: “There are 7 groups of 2.”", "Cross out each pair you circle.", "Writing 14. Response: “How many circles?”", tools=[GR(14, 2), CT(14, 2)]),
+        N("In this problem we use a bar model.", "The whole is 30, split into 5 equal parts. 5 × 6 = 30, so 6 in each part.",
+          ["The whole is 30.", "There are 5 parts.", "Think: ___ × 5 = 30. 6 × 5 = 30.", "6 in each part."], "Frame: “30 ÷ 5 = 6.”",
+          "Share 30 counters into 5 parts on the bar.", "Writing 25 (30 − 5). Response: “Equal parts that make 30.”", tools=[SH(30, 5)]),
+        N("In this problem we decide: sharing or grouping.", "We know each team has 5: grouping. Count in 5s to 20: 4 teams.",
+          ["Read: teams of 5.", "We know the size: grouping.", "5, 10, 15, 20: 4 teams."], "Pre-teach “team”. Frame: “It is grouping because ___.”",
+          "Make teams of 5 with counters.", "Writing 5 teams. Response: “5 is the size. Count the teams.”", tools=[GR(20, 5)]),
+    ],
+    "youdo": [
+        N("In this problem we share 10.", "Deal 1 at a time into 2 rings: 5 in each.", ["Draw 1 in each ring.", "Again until 10.", "5 in each."],
+          "Read the question aloud.", "Use counters first.", "Unequal rings. Response: “Same in each?”", tell="“Share 1 at a time. Count each ring.”", tools=[SH(10, 2)]),
+        N("In this problem we circle groups of 6.", "Circle 6 cubes at a time. Count the circles: 5 groups.", ["Circle 6.", "Again.", "Count the circles: 5."],
+          "Frame: “There are 5 groups of 6.”", "Count 6 with a finger, then circle.", "Writing 30. Response: “Count the circles.”",
+          tell="“Count 6. Circle. Count the circles.”", tools=[GR(30, 6)]),
+        N("In this problem we use a bar model.", "18 in 2 equal parts: 9 in each, because 9 + 9 = 18.", ["The whole is 18.", "2 parts.", "Half of 18 is 9."],
+          "Frame: “18 ÷ 2 = 9.”", "Share 18 counters into 2 parts.", "Writing 16. Response: “Equal parts that make 18.”",
+          tell="“The top is the whole. The parts are equal.”", tools=[SH(18, 2)]),
+        N("In this problem there is no picture.", "Groups of 5 from 35: count in 5s to 35, that is 7 groups.", ["Count in 5s.", "5, 10, 15, 20, 25, 30, 35.", "7 groups."],
+          "Frame: “There are 7 groups of 5.”", "Count in 5s on fingers or draw groups.", "Writing 5 or 35. Response: “How many 5s?”",
+          tell="“Count in 5s. Count how many 5s.”", tools=[GR(35, 5)]),
+        N("In this problem we choose the answer.", "Boxes of 10: count in 10s to 40: 4 boxes.", ["10, 20, 30, 40.", "4 boxes.", "Circle 4."],
+          "Read each choice aloud.", "Use 4 tens rods.", "Circling 30 (40 − 10). Response: “How many 10s make 40?”",
+          tell="“Work it out first. Then circle.”", tools=[GR(40, 10)]),
+        N("In this problem we check a sharing.", "12 shared into 4 groups: deal out, 3 in each. True.", ["Deal 12 into 4 groups.", "3 in each.", "True."],
+          "Frame: “It is true because ___.”", "Use 12 counters and 4 rings.", "Circling false. Response: “Share them and see.”",
+          tell="“Try it with counters. Then decide.”", tools=[SH(12, 4)]),
+        N("In this problem Dana shares stickers.", "Dana and 1 friend: 2 people. 16 ÷ 2 = 8.", ["Count the people: Dana and 1 friend = 2.", "Share 16 into 2.", "8 each.", "16 ÷ 2 = 8."],
+          "Pre-teach “each person”.", "Draw 2 rings and deal 16 dots.", "Dividing by 1. Response: “Who gets stickers? Dana too.”",
+          tell="“Count the people first.”", reveals="Finds the hidden number of groups. Skip if overloaded.", tools=[SH(16, 2)]),
+        N("In this problem we find all the ways.", "12 makes equal groups many ways: 2 groups of 6, 3 of 4, 4 of 3, 6 of 2.",
+          ["Try 2 groups: 6 each.", "Try 3 groups: 4 each.", "Try 4 groups: 3 each.", "Write each division."],
+          "Frame: “12 ÷ ___ = ___.”", "Move 12 counters into different rings.", "Unequal groups (5 and 7). Response: “Equal groups only.”",
+          tell="“Try 2 groups, then 3, then 4.”", reveals="Works systematically. Skip if overloaded.", tools=[CT(12), {"k": "array", "rows": 3, "cols": 4}]),
+    ],
+    "exit": [
+        N("In this problem we circle groups of 4.", "5 groups.", ["Circle 4 at a time.", "Count the circles: 5."], "Read the question aloud.", "Read aloud.",
+          "Writing 20. Note it; do not correct now.", reveals="Divides by grouping."),
+        N("In this problem we share sweets.", "5 in each bag.", ["Share 15 into 3.", "5 each."], "Read the question aloud.", "Read aloud.",
+          "Writing 12 (15 − 3). Note it for tomorrow.", reveals="Divides by sharing."),
+    ],
+})
