@@ -251,8 +251,9 @@ G4["guide"] = {
 # Each note draws on the whole guide: teaching point, teacher / student words, ELL language access, Tier 2 learning
 # access, the misconception to watch, and the caution, as fits the problem.
 def _gd(**k):
-    order = [('point', 'Teaching point'), ('say', 'Teacher words'), ('student', 'Students say'), ('ell', 'ELL access'),
-             ('tier2', 'Tier 2 access'), ('watch', 'Watch for'), ('stuck', 'If stuck'), ('reveals', 'This shows')]
+    order = [('point', 'Teaching point'), ('steps', 'How to do it'), ('say', 'Teacher words'), ('student', 'Students say'),
+             ('tell', 'Tell students'), ('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for'),
+             ('stuck', 'If stuck'), ('reveals', 'This shows')]
     return ''.join(f'<h4>{t}</h4><p>{k[x]}</p>' for x, t in order if k.get(x))
 
 G1["guide_url"] = "https://drive.google.com/file/d/1jux8bvrBt2vrl4-GgAJuokyju-T1PfZC/view"
