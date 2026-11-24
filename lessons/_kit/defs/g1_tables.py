@@ -1,0 +1,190 @@
+"""Grade 1 · Tables.
+Sources: WRM Y2 Summer Block 3 (Statistics) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and
+its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: animals to count into a table, a tally chart turned
+into totals, two-column tables to read across the row, big and uncluttered for SPED / ELL Grade 1 students. Test format
+added (CCSS Measurement and Data test Q8, 1.MD.C.4): count a picture set of shapes into a table, then which is more,
+how many in all, how many more. Year build yb36 (24 Nov)."""
+from lessons import yes_no
+from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, wq, Wm, calc, choices, tally, dtable, mixed,
+                        objs, pie, HALF)
+
+SPORT = dtable(["Sport", "Children"], [["football", 16], ["tennis", 8], ["running", 3]], widths=[190, 160])
+FRUIT = dtable(["Fruit", "Children"], [["apple", 7], ["banana", 4], ["orange", 9], ["grapes", 5]], widths=[190, 160])
+WX = dtable(["Weather", "Tally", "Total"], [["sun", ("t", 9), None], ["rain", ("t", 8), None], ["cloud", ("t", 14), None]], widths=[150, 200, 110])
+
+WARM4 = [
+    calc("9 + 5 =", "14", "Addition", "fluency"),
+    Wm(wq("Count the tally marks.", tally(7)) + big("{B}"), "7", "Count the tally marks.", "Data", "last week"),
+    Wm(wq(f"Is {HALF} shaded? Circle.", pie(2, 1, r=48)) + yes_no(), "yes", "Is 1 half shaded?", "Fractions", "last month"),
+    calc("47 − 20 =", "27", "Subtract tens", "last term"),
+]
+
+L = dict(
+    id="G1_Tables", warm_h=30, check_h=46,
+    tools=["counters", "objects", "cube", "barmodel"],
+    grade="Grade 1",
+    title="Tables",
+    ican="I can read a table. I can fill in a table.",
+    ccss="1.MD.C.4",
+    wrm="WRM Year 2 · Summer Block 3 · Step 2",
+    prereq=[
+        dict(q=wq("Count the tally marks.", tally(12)) + fr("{S}"), a="12", slide="Count the tally marks."),
+        dict(q=big("14 − 8 = {B}"), a="6", slide="14 − 8 = ___", calc=True),
+        dict(q=wq("Circle the bigger number.") + choices(["16", "8"]), a="16", slide="Which is bigger: 16 or 8?"),
+    ],
+    intro=dict(
+        vocab=[("table", "rows and columns that show data"), ("row", "goes across"), ("total", "how many altogether")],
+        svg=dtable(["Animal", "Total"], [["cow", 2], ["sheep", 6]], widths=[190, 150]),
+        rule="Put your finger on the word. Slide across the row to its number. Biggest number: most. Smallest number: least.",
+        stem="The table shows ___. There are ___ (cows).",
+    ),
+    ido=[
+        dict(prompt="Count the animals. Complete the table.", wide=True,
+             svg=mixed([("cow", 2), ("sheep", 6), ("bird", 3)], per=6, s=56, seed=5),
+             work=vis(dtable(["Animal", "Total"], [["cow", None], ["sheep", None], ["bird", None]], widths=[190, 150])),
+             a="cow 2, sheep 6, bird 3", notes="Count ONE animal at a time; cross each one off. Write the number in its row."),
+        dict(prompt="Count the tally marks. Write the totals.", svg=WX, a="sun 9, rain 8, cloud 14",
+             notes="SAY: “The gate is 5.” sun: 5, 6, 7, 8, 9. cloud: 5, 10, 11, 12, 13, 14. Write each total."),
+    ],
+    wedo=[
+        dict(prompt="Find how many children chose tennis.", svg=SPORT, work=big("{B} children"), a="8 children",
+             notes="Finger on “tennis”. Slide across the row: 8."),
+        dict(prompt="Which sport is the most popular? Circle.", svg=SPORT, work=choices(["football", "tennis", "running"]), a="football (16 is the biggest)",
+             notes="ASK: “Which number is biggest?” (16.) “So football is most popular.”"),
+        dict(prompt="Find how many more chose football than tennis.", svg=SPORT, work=big("{B} more"), a="16 − 8 = 8 more",
+             notes="SAY: “How many more: find the difference.” 16 − 8 = 8. Not 16 + 8."),
+        dict(prompt="Count the shapes. Complete the table.", wide=True, svg=mixed([("square", 7), ("triangle", 5), ("circle", 6)], per=9, s=42, seed=4),
+             work=vis(dtable(["Shape", "Total"], [["square", None], ["triangle", None], ["circle", None]], widths=[190, 150])),
+             a="square 7, triangle 5, circle 6", notes="Test format: count each shape, cross it off, write the number in its row."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find how many children chose banana.", svg=FRUIT, work=big("{B}"), a="4"),
+        dict(stars=1, prompt="Which fruit is the most popular? Circle.", svg=FRUIT, work=choices(["apple", "banana", "orange", "grapes"]), a="orange (9)"),
+        dict(stars=1, prompt="Count the pictures. Complete the table.", wide=True, svg=mixed([("star", 4), ("circle", 6)], per=10, s=42, seed=9),
+             work=vis(dtable(["Shape", "Total"], [["star", None], ["circle", None]], widths=[190, 150])), a="star 4, circle 6"),
+        dict(stars=2, prompt="Which fruit is the least popular? Circle.", svg=FRUIT, work=choices(["apple", "banana", "orange", "grapes"]), a="banana (4)"),
+        dict(stars=2, prompt="Find how many more chose orange than banana.", svg=FRUIT, work=big("{B} more"), a="9 − 4 = 5 more"),
+        dict(stars=2, prompt="Count the tally marks. Write the totals.",
+             svg=dtable(["Color", "Tally", "Total"], [["red", ("t", 6), None], ["blue", ("t", 11), None], ["green", ("t", 3), None]], widths=[150, 200, 110]),
+             a="red 6, blue 11, green 3"),
+        dict(stars=3, prompt="Find how many children there are in all. Write the number.", svg=FRUIT, work=True, a="7 + 4 + 9 + 5 = 25 children"),
+        dict(stars=3, prompt="Tiny says: “To find how many more, I add.” Is Tiny right? Explain why.", svg=FRUIT,
+             work=yes_no() + fr("9 − 4 = {S}"), a="No. How many more is the difference: subtract. 9 − 4 = 5."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find how many more chose chocolate than vanilla.", svg=dtable(["Flavor", "Children"], [["chocolate", 13], ["vanilla", 7]], widths=[190, 160]),
+             work=big("{B} more"), a="13 − 7 = 6 more"),
+        dict(wide=True, prompt="Which sport is the most popular? Circle.", svg=SPORT, work=choices(["football", "tennis", "running"]), a="football"),
+    ],
+)
+L["student_intro"] = "In this lesson we will read and fill in tables. We read across the row to find the number."
+finish_warm(L, WARM4, "Make 10 first with a ten frame; count the gate in 5s; fold a paper circle; count back in tens on a number line.")
+
+# ---------- Guide D (Y2 Sum B3 Step 2), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 2 · Tables"
+L["guide_url"] = "https://drive.google.com/file/d/1f9ccDtyoQiiMbmMorxc3zapbvg83MCZ9/view"
+L["guide"] = guide(
+    one="A table pairs each thing (left column) with its number (right column), so we read across the row: “The table shows ___. There are ___ (cows).”",
+    dnm="finger on the word, slide straight across the row to its number. Most is the biggest number, least the smallest. How many more is the difference: subtract, never add.",
+    model="The two-column table itself: finger on the word, slide across, read the number.",
+    avoid="Calling a table a tally chart (a table shows numbers). Block diagrams and pictograms (later lessons).",
+    strands=["addition (fluency)", "data (last week)", "fractions (last month)", "subtract tens (last term)"],
+    checks=["2 gates and 2 marks: 12.", "14 − 8 = 6.", "16 is bigger than 8."],
+    gate="the tally to total link needs tallies: if gates are not secure, count gates in 5s first (TA pre-teach).",
+    vocab=[("table", "rows and columns that show data"), ("row", "goes across"), ("total", "how many altogether")],
+    words=["“What does the table show? What does each column mean?”", "“Point to cow. Now slide your finger across: how many?”",
+           "“Which number is biggest? So which is most popular?”", "“How many more: is that add, or find the difference?”"],
+    routine="Point to the word, slide across the row, read the number, say the sentence.",
+    route=["Count animals and write each number in its row (build a table).", "Turn tallies into totals: gates in 5s, then ones.",
+           "Read a row: tennis 8.", "Most and least: biggest and smallest number.", "How many more: subtract (16 − 8)."],
+    ido_watch=["<b>Writes the number in the wrong row:</b> “Finger on the word, slide straight across.”",
+               "<b>Miscounts the tally (cloud 14):</b> “Gates in 5s: 5, 10, then 11, 12, 13, 14.”"],
+    talk="Partner A points to the word. Partner B slides across and says the number in a full sentence. Swap.",
+    wedo_watch=["<b>Adds for how many more (24):</b> “More is the difference. Subtract: 16 − 8.”",
+                "<b>Picks the first row as most:</b> “Which NUMBER is biggest?”"],
+    stuck="Cover the other rows with a card; ask about one row at a time. Use a 2-row table first.",
+    indep="Check every student's first ★ problem within 2 minutes. Cubes and a card to cover rows on the tables. Read each question aloud.",
+    skip="Protect: read a row, most and least. Leave the ★★★ problems (total of all rows, explain Tiny) until reading rows is secure.",
+    exits=["Chocolate 13, vanilla 7: 6 more. Knows more is the difference.", "Football is most popular: compares the numbers."],
+    show="Show the sport table. “Which sport is most popular? How do you know?” (football, 16 is the biggest number.)",
+    stems="“The table shows ___.” “There are ___ (cows).” “___ is most popular. It has the biggest number.” “To find how many more, I subtract.”",
+    support="A card to cover rows, cubes to build towers for each row, mini whiteboards.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: table, row, total.",
+                      point="Each row of a table pairs a thing with its number, so reading straight across the row gives the right number.",
+                      ell="Pre-teach 3 words: table (point to it), row (sweep a hand across), total (the number). Frame: “There are ___ cows.”",
+                      student="“The table shows animals. There are 2 cows.” Rehearse: choral, partner, on your own.",
+                      tier2="Finger on the word, slide across. Cover the other rows with a card.",
+                      watch="Students who read down the wrong column. Response: “Slide ACROSS the row.”")
+
+CMP = lambda a, b, la, lb: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "diff": "?", "answer": a - b}
+CT = lambda n: {"k": "counters", "n": n}
+attach(L, {
+    "prereq": [
+        N("In this problem we count tally marks.", "2 gates are 10; 2 more make 12.", ["Gates: 5, 10.", "Count on: 11, 12."], "Frame: “5, 10, 11, 12.”",
+          "Lay cubes on the marks.", "Counting each mark and losing count. Response: “Gates in 5s.”", tools=[CT(12)],
+          stuck="Gate: if gates are not secure, run the TA pre-teach (count in 5s)."),
+        N("In this problem we subtract 8 from 14.", "14 − 8: take 4 to get to 10, then 4 more: 6.", ["14 − 4 = 10.", "10 − 4 = 6."],
+          "Frame: “14 take away 8 is 6.”", "Use 2 ten frames.", "Writing 22 (adds). Response: “The sign is minus.”", tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 4}]),
+        N("In this problem we find the bigger number.", "16 has 1 ten and 6 ones; 8 has no tens, so 16 is bigger.", ["Look at the tens.", "16 has a ten.", "Circle 16."],
+          "Frame: “16 is bigger than 8.”", "Build both with cubes.", "Circling 8 (8 looks bigger than 6). Response: “Look at the tens first.”", tools=[{"k": "compare", "a": 16, "b": 8}]),
+    ],
+    "ido": [
+        N("In this problem we count animals into a table.", "Each row pairs an animal with how many there are: cow 2, sheep 6, bird 3.",
+          ["Count the cows; cross each off: 2.", "Write 2 in the cow row.", "Do the sheep, then the birds."],
+          "Point to the animal word, then its row.", "Use animal counters; sort them first.", "Writing a number in the wrong row. Response: “Finger on the word, slide across.”",
+          say="“What does the table show us?”", student="“The table shows animals. There are 2 cows.”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 2}, {"kind": "cube", "n": 6}]}]),
+        N("In this problem we turn tally marks into totals.", "Each gate is 5, so we count gates in 5s and then the ones.",
+          ["sun: 5, 6, 7, 8, 9.", "rain: 5, 6, 7, 8.", "cloud: 5, 10, 11, 12, 13, 14.", "Write each total."],
+          "Frame: “The tally shows ___.”", "Lay cubes on the marks.", "Counting the gate as 1. Response: “The gate is 5.”",
+          say="“One gate is 5. Count in 5s, then the extra marks.”", tools=[CT(14)]),
+    ],
+    "wedo": [
+        N("In this problem we read one row.", "Tennis is paired with 8 in its row.", ["Finger on tennis.", "Slide across: 8.", "Write 8."],
+          "Partner A points; partner B reads.", "Cover the other rows.", "Writing 16 (the first row). Response: “Finger on tennis.”", tools=[CT(8)]),
+        N("In this problem we find the most popular sport.", "The biggest number (16) means the most children chose football.",
+          ["Read each number: 16, 8, 3.", "Biggest: 16.", "Circle football."], "Frame: “Football is most popular. It has the biggest number.”",
+          "Build cube towers 16, 8, 3.", "Circling running (last row). Response: “Which number is biggest?”", tools=[{"k": "compare", "a": 16, "b": 8}]),
+        N("In this problem we find how many more chose football than tennis.", "How many more is the difference between the numbers: 16 − 8 = 8.",
+          ["Read football: 16.", "Read tennis: 8.", "Subtract: 16 − 8 = 8."], "Frame: “8 more chose football.”",
+          "Two cube towers side by side; count the extra.", "Adding (24). Response: “More is the difference. Subtract.”", tools=[CMP(16, 8, "football", "tennis")]),
+        N("In this problem we count shapes into a table.", "Count one shape at a time; each total goes in its row.",
+          ["Count the squares: 7.", "Count the triangles: 5.", "Count the circles: 6.", "Write each number."],
+          "Partner A crosses off, partner B writes.", "Sort paper shapes into piles first.", "Missing a shape. Response: “Cross each one off.”",
+          tools=[{"k": "objects", "items": [{"kind": "cube", "n": 7}, {"kind": "ball", "n": 6}]}]),
+    ],
+    "youdo": [
+        N("In this problem we read the banana row.", "Banana is paired with 4.", ["Finger on banana.", "Slide across: 4."], "Frame: “4 children chose banana.”",
+          "Cover the other rows.", "Writing 7 (first row). Response: “Finger on banana.”", tell="“Slide straight across the row.”", tools=[CT(4)]),
+        N("In this problem we find the most popular fruit.", "9 is the biggest number, so orange is most popular.", ["Read 7, 4, 9, 5.", "Biggest: 9.", "Circle orange."],
+          "Frame: “Orange is most popular.”", "Build cube towers.", "Circling apple (first). Response: “Biggest number?”", tell="“Most popular: the biggest number.”",
+          tools=[{"k": "compare", "a": 9, "b": 7}]),
+        N("In this problem we count pictures into a table.", "Count each kind once: 4 stars, 6 circles.", ["Count the stars: 4.", "Count the circles: 6.", "Write each number."],
+          "Frame: “There are ___ stars.”", "Cross off each picture.", "Counting a picture twice. Response: “Cross it off.”", tell="“Cross off each picture as you count.”", tools=[CT(10)]),
+        N("In this problem we find the least popular fruit.", "★★ 4 is the smallest number, so banana is least popular.", ["Read the numbers.", "Smallest: 4.", "Circle banana."],
+          "Frame: “Banana is least popular.”", "Cube towers: the shortest.", "Circling orange (most). Response: “Least: the smallest number.”",
+          tell="“Least: the smallest number.”", tools=[{"k": "compare", "a": 4, "b": 5}]),
+        N("In this problem we find how many more chose orange than banana.", "★★ The difference: 9 − 4 = 5.", ["Orange: 9.", "Banana: 4.", "9 − 4 = 5."],
+          "Frame: “5 more chose orange.”", "Two cube towers; count the extra.", "Adding (13). Response: “How many more: subtract.”",
+          tell="“How many more: subtract.”", tools=[CMP(9, 4, "orange", "banana")]),
+        N("In this problem we turn tally marks into totals.", "★★ Gates in 5s, then the ones: 6, 11, 3.", ["red: 5, 6.", "blue: 5, 10, 11.", "green: 1, 2, 3."],
+          "Frame: “The tally shows ___.”", "Lay cubes on the marks.", "blue as 7 (gates counted as 1). Response: “Each gate is 5.”",
+          tell="“Each gate is 5.”", tools=[CT(11)]),
+        N("In this problem we find the total of all the rows.", "★★★ All the children: 7 + 4 + 9 + 5 = 25.",
+          ["Add 2 rows: 7 + 4 = 11.", "Add the next: 11 + 9 = 20.", "Add the last: 20 + 5 = 25."], "Frame: “There are 25 children in all.”",
+          "Use a number track; jump each number.", "Adding only 2 rows. Response: “In all: every row.”", tell="“Add every row. Find 10 first.”",
+          reveals="Totals a table in steps. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 4, 9, 5], "answer": 25}]),
+        N("In this problem we check Tiny's idea.", "★★★ How many more is the difference, so we subtract, not add.",
+          ["Read orange 9 and banana 4.", "How many more: 9 − 4 = 5.", "Circle no."], "Frame: “Tiny is wrong. To find how many more, I subtract.”",
+          "Two cube towers; point to the extra.", "Agreeing with Tiny. Response: “Is the extra part the whole?”", tell="“How many more is the gap.”",
+          reveals="Explains why we subtract. Skip if overloaded.", tools=[CMP(9, 4, "orange", "banana")]),
+    ],
+    "exit": [
+        N("In this problem we find how many more chose chocolate.", "The difference: 13 − 7 = 6.", ["Chocolate 13.", "Vanilla 7.", "13 − 7 = 6."],
+          "Read the question aloud.", "Read aloud. Allow cubes.", "Writing 20 (adds). Note it; do not correct during the exit ticket.",
+          reveals="More is the difference.", tools=[CMP(13, 7, "chocolate", "vanilla")]),
+        N("In this problem we find the most popular sport.", "16 is the biggest: football.", ["Read 16, 8, 3.", "Circle football."],
+          "Read the question aloud.", "Read aloud.", "Circling the first row without reading. Note it for tomorrow.", reveals="Compares numbers in a table.", tools=[CT(16)]),
+    ],
+})
+finish(L)

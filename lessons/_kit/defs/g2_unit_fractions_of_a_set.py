@@ -1,0 +1,194 @@
+"""Grade 2 · Unit fractions of a set of objects.
+Sources: WRM Y3 Summer Block 1 (Fractions B) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and
+its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counters on plates, bar models split into equal parts
+with counters or numbers, arrays split into rows, base 10 shared into 2 equal parts, big and uncluttered for SPED / ELL
+students. Fractions are always stacked (never a slash). Test formats added: multiple choice, explain why, missing numbers
+and multi-step problems with a working grid. Year build yb36 (24 Nov)."""
+import svg
+from defs.g1_recognise_half_and_two_quarters import stack
+from lessons import yes_no
+from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, wq, Wm, calc, choices, labeled, cbar, array,
+                        plates, numbar, bar_parts, dtable, SF)
+
+U = lambda d: SF(1, d)
+WORD = {2: "half", 3: "third", 4: "quarter", 5: "fifth", 6: "sixth", 8: "eighth", 10: "tenth"}
+
+
+def of(d, n, box="{B}"):
+    """a stacked unit fraction "of n =" line with an answer box."""
+    return big(f"{U(d)} of {n} = {box}")
+
+
+def base10_parts(tens, ones, parts=2):
+    """the same tens and ones drawn in each of `parts` boxes (sharing base 10)."""
+    pics = [svg.base10(tens, ones) for _ in range(parts)]
+    return labeled(pics, gap=40, fs=1)
+
+
+WARM4 = [
+    calc("15 ÷ 5 =", "3", "Division", "fluency"),
+    Wm(wq("What fraction is shaded?", bar_parts(3, 1, w=240, h=70)) + fr("1/{S}"), "1 third", "What fraction is shaded?", "Fractions", "last week"),
+    calc("6 × 3 =", "18", "Multiplication", "last month"),
+    calc("245 + 30 =", "275", "Addition", "last term"),
+]
+
+L = dict(
+    id="G2_Unit_fractions_of_a_set_of_objects", warm_h=30, check_h=46,
+    tools=["counters", "equalgroups", "barmodel", "fractionbar", "pv10"],
+    grade="Grade 2",
+    title="Unit fractions of a set of objects",
+    ican="I can find a unit fraction of a set. I divide by the bottom number.",
+    ccss="3.NF.A.1, 3.OA.A.2",
+    wrm="WRM Year 3 · Summer Block 1 · Step 4",
+    prereq=[
+        dict(q=big("12 ÷ 4 = {B}"), a="3", slide="12 ÷ 4 = ___", calc=True),
+        dict(q=wq("Draw 12 counters on 3 plates. Make the groups equal.", plates([0, 0, 0], empty=True)), a="4 on each plate",
+             slide="Share 12 counters onto 3 plates. Make the groups equal."),
+        dict(q=wq(f"Look at {U(4)}.") + fr("The whole is in {S} equal parts."), a="4", slide="1 quarter: the whole is in how many equal parts?"),
+    ],
+    intro=dict(
+        vocab=[("whole", "all of the set"), ("equal parts", "the same number in each part"), ("divide", "share into equal parts")],
+        svg=cbar(4, fill=[3, 3, 3, 3], whole=12, r=12),
+        rule="The bottom number tells how many equal parts. Divide the whole set by it. 1 part is the answer: 12 ÷ 4 = 3, so 1 quarter of 12 is 3.",
+        stem="The whole is divided into ___ equal parts. There are ___ in each part.",
+    ),
+    ido=[
+        dict(prompt="Eva has 12 cars. Find 1 quarter of the cars.", svg=cbar(4, fill=[3, 3, 3, 3], whole=12, r=12),
+             work=fr("12 ÷ 4 = {S}") + of(4, 12), a="12 ÷ 4 = 3, so 1 quarter of 12 is 3.",
+             notes="SAY: “The bottom number is 4: 4 equal parts.” Share 12 into the 4 parts: 3 in each. “12 ÷ 4 = 3, so 1 quarter of 12 is 3.”"),
+        dict(prompt="Find 1 third of 12.", svg=cbar(3, fill=[4, 4, 4], whole=12, r=12), work=fr("12 ÷ 3 = {S}") + of(3, 12), a="4",
+             notes="SAY: “Thirds: 3 equal parts.” 12 ÷ 3 = 4. Compare: 1 quarter of 12 is 3, 1 third is 4."),
+        dict(prompt="Find 1 half of 84. Use base 10.", svg=base10_parts(4, 2), work=of(2, 84), a="42",
+             notes="Share 8 tens into 2 parts: 4 tens each. Share 4 ones: 2 each. 42 in each part."),
+    ],
+    wedo=[
+        dict(prompt="Find 1 fifth of 15.", svg=array(5, 3, split="rows", ring=(0, 1), r=13, gap=8), work=of(5, 15), a="3",
+             notes="5 equal rows: fifths. Count 1 row: 3. “15 ÷ 5 = 3.”"),
+        dict(prompt="Complete the table.", svg=dtable(["Fraction", "Divide by", "Answer"], [["half of 6", 2, 3], ["quarter of 8", None, None]], widths=[250, 190, 160], rh=72, fs=34, hfs=30),
+             a="1 quarter of 8: divide by 4, answer 2", notes="ASK: “What do we divide by for a quarter?” (4.) 8 ÷ 4 = 2."),
+        dict(prompt="Dexter says: “To find 1 half, I divide by 2.” Do you agree? Circle.", svg=plates([3, 3], r=13), work=yes_no(),
+             a="Yes. Half means 2 equal parts, so divide by 2.", notes="Share 6 onto 2 plates: 3 each. 6 ÷ 2 = 3: the same as half of 6."),
+        dict(prompt="Which is greater? Circle.", svg=stack(cbar(3, fill=[5, 5, 5], r=13, bw=150), cbar(5, fill=[3, 3, 3, 3, 3], r=13, bw=90), gap=22),
+             work=choices([f"{U(3)} of 15", f"{U(5)} of 15"]), a="1 third of 15 (5 is more than 3)",
+             notes="1 third of 15 = 5. 1 fifth of 15 = 3. Fewer parts means bigger parts."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find 1 third of 9.", svg=plates([3, 3, 3], ring=(0,), r=13), work=of(3, 9), a="3"),
+        dict(stars=1, prompt="Find 1 half of 16.", svg=cbar(2, fill=[8, 8], r=10), work=of(2, 16), a="8"),
+        dict(stars=1, prompt="Find 1 quarter of 20. Write the number in each part.", svg=numbar(4, whole=20, w=340), work=of(4, 20), a="5"),
+        dict(stars=2, prompt="Find 1 fifth of 30.", svg=numbar(5, whole=30, w=360), work=fr("30 ÷ 5 = {S}") + of(5, 30), a="6"),
+        dict(stars=2, prompt="Find 1 third of 36. Use base 10.", svg=base10_parts(1, 2, 3), work=of(3, 36), a="12"),
+        dict(stars=2, prompt="Complete.", svg=numbar(2, ["30", None], whole="?", w=300), work=big(f"{U(2)} of {{B}} = 30"), a="60"),
+        dict(stars=3, prompt="Which is greater: 1 third of 24 or 1 quarter of 24? Explain why.", work=True,
+             a="1 third of 24 = 8. 1 quarter of 24 = 6. 1 third is greater."),
+        dict(stars=3, prompt="Rosie has 1 third of 24 counters. Amir has 1 quarter of 24 counters. Find how many they have in total.", work=True,
+             a="24 ÷ 3 = 8. 24 ÷ 4 = 6. 8 + 6 = 14 counters."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find 1 fifth of 20.", svg=numbar(5, whole=20, w=360), work=of(5, 20), a="4"),
+        dict(wide=True, prompt="Complete.", svg=numbar(3, ["6", None, None], whole="?", w=330), work=big(f"{U(3)} of {{B}} = 6"), a="18"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find a unit fraction of a set. We divide the set into equal parts."
+finish_warm(L, WARM4, "Share 12 counters onto 4 plates; fold a paper strip in 3; use a multiplication chart (read down the columns); build 245 with base 10.")
+
+# ---------- Guide D (Y3 Sum B1 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 1 · Step 4 · Unit fractions of a set of objects"
+L["guide_url"] = "https://drive.google.com/file/d/1Uzyy3pDTu_rsai_pHCbr2e-McOuAOynm/view"
+L["guide"] = guide(
+    one="To find a unit fraction of a set, divide the set by the bottom number: 1 part is the answer: “The whole is divided into ___ equal parts. There are ___ in each part.”",
+    dnm="the bottom number is how many equal parts, so we DIVIDE by it. The answer is ONE part, not the whole. The parts must be equal.",
+    model="A bar model split into equal parts with counters (or base 10) dealt into it.",
+    avoid="Non-unit fractions (2 thirds of a set: next lesson). Bottom numbers beyond the known tables.",
+    strands=["division (fluency)", "fractions (last week)", "multiplication (last month)", "addition (last term)"],
+    checks=["12 ÷ 4 = 3.", "12 counters on 3 plates: 4 each.", "1 quarter: the whole is in 4 equal parts."],
+    gate="fraction of a set rests on division: if equal groups or tables are not secure, run the TA pre-teach (12 counters into 2, 3, 4 and 6 equal groups).",
+    vocab=[("whole", "all of the set"), ("equal parts", "the same number in each part"), ("divide", "share into equal parts")],
+    words=["“What is the whole?”", "“How many equal parts is the whole divided into?”", "“12 ÷ 4 = 3, so what is 1 quarter of 12?”"],
+    routine="Read it, deal it into equal parts, say “___ in each part”, write it.",
+    route=["Name the whole (the whole set).", "Read the bottom number: how many equal parts.", "Divide the set into that many parts.",
+           "Count 1 part: the answer.", "Say the link: 12 ÷ 4 = 3, so 1 quarter of 12 is 3. Then bigger numbers with base 10."],
+    ido_watch=["<b>Writes the whole (12):</b> “The answer is ONE part.”", "<b>Divides by the wrong number:</b> “The bottom number tells how many parts.”"],
+    talk="Partner A deals counters into the parts. Partner B says “The whole is divided into ___ equal parts. There are ___ in each part.” Swap.",
+    wedo_watch=["<b>Thinks 1 fifth is bigger than 1 third (5 is bigger):</b> “More parts means smaller parts.”",
+                "<b>Divides 8 by 2 for a quarter:</b> “A quarter: 4 equal parts.”"],
+    stuck="Use small friendly sets (6, 8, 12) with counters, then return to the bigger number.",
+    indep="Check every student's first ★ problem within 2 minutes. Counters, plates and base 10 on the tables. Read each question aloud.",
+    skip="Protect: 1 part of n equal parts = set ÷ n. Leave the base 10 and ★★★ problems until small sets are secure.",
+    exits=["1 fifth of 20 = 4: divides by the bottom number.", "1 third of 18 = 6: works back from 1 part to the whole."],
+    show="Show 15 counters. “Find 1 fifth. How do you know?” (5 equal parts, 3 in each: 15 ÷ 5 = 3.)",
+    stems="“The whole is divided into ___ equal parts.” “There are ___ in each part.” “To find 1 ___ of a set, I divide by ___.”",
+    support="Counters, paper plates, base 10, paper bar strips, a multiplication chart (read down the columns).",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: whole, equal parts, divide.",
+                      point="The bottom number tells how many equal parts, so dividing the set by it gives the size of 1 part: 1 quarter of 12 = 12 ÷ 4 = 3.",
+                      ell="Pre-teach 3 words with counters: whole (sweep the set), equal parts (deal them out), divide. Frame: “There are ___ in each part.”",
+                      student="“The whole is divided into 4 equal parts. There are 3 in each part.” Rehearse: choral, partner, on your own.",
+                      tier2="Deal real counters into a paper bar with the parts drawn before any division fact.",
+                      watch="Students who report the whole. Response: “Point to ONE part.”")
+
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "item": "counters"}
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": t // g}
+attach(L, {
+    "prereq": [
+        N("In this problem we divide 12 by 4.", "12 shared into 4 equal groups is 3 in each.", ["Share 12 into 4 groups.", "3 in each.", "Write 3."], "Frame: “12 divided by 4 is 3.”",
+          "12 counters on 4 plates.", "Writing 8 (12 − 4). Response: “Divide: share into 4 groups.”", tools=[EG(4, 3)],
+          stuck="Gate: if division facts are not secure, run the TA pre-teach (12 counters into equal groups)."),
+        N("In this problem we share 12 onto 3 plates.", "Dealing one at a time makes 3 equal groups of 4.", ["Draw 1 on each plate.", "Go round again.", "Stop at 12: 4 each."],
+          "Frame: “4 on each plate.”", "Real counters.", "Drawing 12 on one plate. Response: “Share them.”", tools=[EG(3, 4)]),
+        N("In this problem we read the bottom number.", "The bottom number 4 means the whole is in 4 equal parts.", ["Look at the bottom number: 4.", "Write 4."],
+          "Frame: “The whole is in 4 equal parts.”", "Fold a paper strip into 4.", "Writing 1 (the top). Response: “The bottom tells the parts.”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}]),
+    ],
+    "ido": [
+        N("In this problem we find 1 quarter of 12 cars.", "4 equal parts of 12: 3 in each, so 12 ÷ 4 = 3.",
+          ["The whole is 12.", "The bottom number is 4: 4 equal parts.", "Deal 12 into 4 parts: 3 each.", "12 ÷ 4 = 3."], "Frame: “The whole is divided into 4 equal parts. There are 3 in each part.”",
+          "Deal 12 real counters into a paper bar.", "Writing 12 or 4. Response: “The answer is ONE part.”", say="“How many equal parts is the whole divided into?”",
+          student="“12 ÷ 4 = 3, so 1 quarter of 12 is 3.”", tools=[SH(12, 4), EG(4, 3)]),
+        N("In this problem we find 1 third of 12.", "3 equal parts of 12: 4 in each.", ["Bottom number 3: 3 parts.", "12 ÷ 3 = 4.", "1 third of 12 is 4."],
+          "Frame: “There are 4 in each part.”", "Deal counters into 3 parts.", "Writing 3 (confusing with quarters). Response: “How many parts?”", say="“12 ÷ 3 = 4, so 1 third of 12 is 4.”",
+          tools=[SH(12, 3)]),
+        N("In this problem we find 1 half of 84 with base 10.", "Share the tens, then the ones: 4 tens and 2 ones in each half: 42.",
+          ["Share 8 tens into 2: 4 tens each.", "Share 4 ones into 2: 2 each.", "Each part: 42."], "Frame: “1 half of 84 is 42.”",
+          "Real base 10: 8 rods and 4 cubes on 2 plates.", "Writing 44 (halving only the tens). Response: “Share the ones too.”", tools=[{"k": "pv10"}, SH(84, 2)]),
+    ],
+    "wedo": [
+        N("In this problem we find 1 fifth of 15.", "5 equal rows of 3: 1 row is 1 fifth.", ["5 rows: fifths.", "Count 1 row: 3.", "15 ÷ 5 = 3."],
+          "Partner A counts the rows, partner B counts 1 row.", "Cover 4 rows with a card.", "Writing 5. Response: “How many in 1 row?”", tools=[SH(15, 5)]),
+        N("In this problem we complete a table.", "A quarter means 4 equal parts, so divide 8 by 4: 2.", ["Half: divide by 2.", "Quarter: divide by 4.", "8 ÷ 4 = 2."],
+          "Frame: “For 1 quarter, I divide by 4.”", "Counters on 4 plates.", "Writing 2 in “divide by”. Response: “How many parts in a quarter?”", tools=[SH(8, 4)]),
+        N("In this problem we check Dexter's idea.", "Half is 2 equal parts, so finding half is dividing by 2.", ["Share 6 onto 2 plates: 3.", "6 ÷ 2 = 3.", "Circle yes."],
+          "Frame: “I agree. Half means 2 equal parts.”", "Real counters.", "Circling no. Response: “Does dividing by 2 give 2 equal parts?”", tools=[SH(6, 2)]),
+        N("In this problem we compare 1 third and 1 fifth of 15.", "1 third of 15 is 5; 1 fifth is 3. Fewer parts means bigger parts.",
+          ["15 ÷ 3 = 5.", "15 ÷ 5 = 3.", "5 is more: circle 1 third."], "Frame: “1 third of 15 is greater.”", "Deal 15 counters both ways.",
+          "Circling 1 fifth (5 is bigger). Response: “Find each one first.”", tools=[SH(15, 3), SH(15, 5)]),
+    ],
+    "youdo": [
+        N("In this problem we find 1 third of 9.", "3 equal plates of 3.", ["3 plates.", "Count 1 plate: 3."], "Frame: “1 third of 9 is 3.”", "Real counters.",
+          "Writing 9. Response: “1 plate.”", tell="“Count 1 plate.”", tools=[SH(9, 3)]),
+        N("In this problem we find 1 half of 16.", "2 equal parts of 8.", ["Count 1 part: 8."], "Frame: “1 half of 16 is 8.”", "Cover 1 part.",
+          "Writing 16. Response: “1 part.”", tell="“1 part only.”", tools=[SH(16, 2)]),
+        N("In this problem we find 1 quarter of 20.", "20 ÷ 4 = 5 in each part.", ["4 equal parts.", "Try 5: 5, 10, 15, 20.", "Write 5 in each part."],
+          "Frame: “1 quarter of 20 is 5.”", "Counters on 4 plates.", "Writing 10 (half). Response: “4 parts.”", tell="“All parts are the same.”", tools=[SH(20, 4)]),
+        N("In this problem we find 1 fifth of 30.", "★★ 30 ÷ 5 = 6.", ["Bottom number 5.", "30 ÷ 5 = 6.", "Write 6."], "Frame: “1 fifth of 30 is 6.”",
+          "Count in 5s or use a multiplication chart.", "Writing 25. Response: “Divide, not subtract.”", tell="“Divide by the bottom number.”", tools=[SH(30, 5)]),
+        N("In this problem we find 1 third of 36 with base 10.", "★★ Each part has 1 ten and 2 ones: 12.", ["Share 3 tens: 1 each.", "Share 6 ones: 2 each.", "12."],
+          "Frame: “1 third of 36 is 12.”", "Real base 10 on 3 plates.", "Writing 3 (only tens). Response: “Share the ones too.”", tell="“Share tens, then ones.”", tools=[SH(36, 3)]),
+        N("In this problem 1 half of a number is 30.", "★★ 2 equal parts of 30 make 60.", ["1 part is 30.", "2 parts: 30 + 30 = 60."], "Frame: “1 half of 60 is 30.”",
+          "Draw the bar: 2 parts of 30.", "Writing 15 (halving). Response: “30 is ONE part. Find the whole.”", tell="“The answer is the whole.”", tools=[SH(60, 2)]),
+        N("In this problem we compare 1 third and 1 quarter of 24.", "★★★ 24 ÷ 3 = 8 and 24 ÷ 4 = 6, so 1 third is greater.",
+          ["24 ÷ 3 = 8.", "24 ÷ 4 = 6.", "8 is more.", "Explain: fewer parts, bigger parts."], "Frame: “1 third of 24 is greater because 8 is more than 6.”",
+          "Deal 24 counters both ways.", "Choosing 1 quarter (4 is bigger). Response: “Find both first.”", tell="“Find both. Then compare.”",
+          reveals="Compares unit fractions of a set. Skip if overloaded.", tools=[SH(24, 3), SH(24, 4)]),
+        N("In this problem we find a total of 2 fractions.", "★★★ Step 1: 24 ÷ 3 = 8. Step 2: 24 ÷ 4 = 6. Step 3: 8 + 6 = 14.",
+          ["Rosie: 24 ÷ 3 = 8.", "Amir: 24 ÷ 4 = 6.", "Total: 8 + 6 = 14."], "Frame: “They have 14 counters in total.”",
+          "Real counters; do Rosie, then Amir.", "Stopping after one child. Response: “In total: add both.”", tell="“Find each child's counters first.”",
+          reveals="Solves a 2-step fraction problem. Skip if overloaded.", tools=[SH(24, 3), SH(24, 4)]),
+    ],
+    "exit": [
+        N("In this problem we find 1 fifth of 20.", "20 ÷ 5 = 4.", ["5 equal parts.", "20 ÷ 5 = 4."], "Read the question aloud.", "Read aloud. Allow counters.",
+          "Writing 15. Note it; do not correct during the exit ticket.", reveals="Divides by the bottom number.", tools=[SH(20, 5)]),
+        N("In this problem 1 third of a number is 6.", "3 equal parts of 6 make 18.", ["1 part is 6.", "3 parts: 18."], "Read the question aloud.", "Read aloud.",
+          "Writing 2. Note it for tomorrow.", reveals="Works back to the whole.", tools=[SH(18, 3)]),
+    ],
+})
+finish(L)
