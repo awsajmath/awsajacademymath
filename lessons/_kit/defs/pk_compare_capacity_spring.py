@@ -70,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="Count the cups. Circle the number.",
              svg=_w(side(holds("bowl", 3, vs=1.0, cs=0.9), numcards([2, 3, 4], w=60, h=72, fs=48, gap=14, write=False), gap=40)),
              a="3"),
-        dict(stars=2, prompt="Circle the one that holds the most.", svg=_w(_row(holds("mug", 1, 1.0), holds("bowl", 4, 0.9), holds("tall", 2, 0.8), gap=50)),
+        dict(stars=2, prompt="Circle the one that holds the most.", svg=_w(_row(holds("mug", 1, 0.8), holds("bowl", 4, 1.1), holds("tall", 2, 0.8), gap=50)),
              a="the bowl (4 cupfuls)"),
         dict(stars=3, prompt="Tall or wide? Circle the one that holds more.", svg=_w(_row(holds("tall", 2, 1.0), holds("tub", 3, 1.0), gap=80)),
              a="the wide tub (3 cupfuls; the tall glass holds 2)"),
@@ -83,10 +83,10 @@ L = dict(
 L["warm4"] = [
     W("How many fingers?", hand(4, s=150), "4", "How many fingers?", "Number", "fluency"),
     W("Circle the <b>lighter</b> one.", balance("feather", "teddy", heavy="right"), "the feather (its side is up)", "Circle the lighter one.", "Mass", "last week"),
-    W("3 counters. 1 more. Circle how many.", stack(side(fiveframe(3, s=56), one("counter", 50, "#3f9b3a"), gap=24), numcards([3, 4, 5], w=56, h=66, fs=44, gap=16, write=False), gap=18),
+    W("3 counters. 1 more. Circle how many.", stack(side(fiveframe(3, s=48), one("counter", 44, "#3f9b3a"), gap=18), numcards([3, 4, 5], w=52, h=62, fs=42, gap=16, write=False), gap=16),
       "4", "3 counters. 1 more. Circle how many.", "Number", "last month"),
-    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple", "banana", "apple"], s=58, gap=10), choose(["apple", "banana"], s=58, write=False), gap=16),
-      "the banana", "Apple, banana, apple, banana, apple ... What comes next?", "Pattern", "last term"),
+    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple", "banana"], s=50, gap=8), choose(["apple", "banana"], s=50, write=False), gap=14),
+      "the apple", "Apple, banana, apple, banana ... What comes next?", "Pattern", "last term"),
 ]
 L["student_intro"] = "In this lesson we will find which container holds more."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -121,7 +121,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: show 4 fingers; hold a feather and a teddy; add a real counter; say the pattern aloud.")
+    tier2="Read every box aloud. Children point first, then circle. Help: show 4 fingers; hold a feather and a teddy; add a real counter; say the pattern aloud: apple, banana, apple, banana.")
 L["learn_guide"] = _gd(intro="In this lesson we will find which container holds more.",
                        point="Fill each container with the same cup and count. More cupfuls: it holds more.",
                        ell="Pre-teach 3 words: more (arms wide), less (hands close), the most (arms wide and up high).",

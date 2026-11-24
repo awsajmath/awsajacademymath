@@ -95,8 +95,8 @@ L = dict(
              a="apples 5, pears 4, oranges 3, total 12"),
     ],
     exit=[
-        dict(wide=True, prompt="Sort. Count each group. Find the total.", svg=cstack(mix((("ball", RED), 4), (("bear", None), 3), cols=4, seed=5),
-             ctable([("ball", RED, "balls"), ("bear", None, "bears")]), a="balls 4, bears 3, total 7"),
+        dict(wide=True, prompt="Sort. Count each group. Find the total.", svg=mix((("ball", RED), 4), (("bear", None), 3), cols=4, seed=5),
+             work=TOT([(0, 0, "balls"), (0, 0, "bears")]), a="balls 4, bears 3, total 7"),
         dict(wide=True, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 5, [("cat", None)] * 3], labels=["frogs", "cats"], w=210, h=150, s=42), work=TOT([(0, 0, x) for x in ["frogs", "cats"]]), a="frogs 5, cats 3, total 8"),
     ],
 )
