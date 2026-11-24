@@ -13,13 +13,10 @@ CV = lambda w, n, d, fs=36: xeq([M(w, n, d), "=", (None, d)], fs=fs, write=True)
 
 
 def stem(plural, single=None):
-    """The WRM stem sentence, written out as frames to fill in. single: 'There is ___ more quarter.'"""
-    more = f'There is {BOX} more {single}.' if single else f'There are {BOX} more {plural}.'
-    return (f'<p class="frame">The whole number is {BOX}</p>'
-            f'<p class="frame">That is {BOX} {plural}.</p>'
-            f'<p class="frame">{more}</p>'
-            f'<p class="frame">{BOX} + {BOX} = {BOX}</p>'
-            f'<p class="frame">So the improper fraction is {BOX}</p>')
+    """The WRM stem sentence, cut to 2 frame lines (the equation under the bars takes the final answer)."""
+    more = single or plural
+    return (f'<p class="frame">The whole number is {BOX} That is {BOX} {plural}.</p>'
+            f'<p class="frame">{BOX} + {BOX} more {more} = {BOX} {plural}</p>')
 
 
 def qline(top=None, boxes=(), arrows=None, w=600, fs=26):
@@ -66,12 +63,12 @@ L = dict(
              svg=col(B([R(3, 5, nb=2, lab=None)], unit=150, h=50), CV(1, 2, 3), gap=8), a="1 2/3 = 5/3",
              notes="SAY: 'This is 1 whole and 2 thirds: 1 2/3.' Point to the first bar: 'Each whole is 3 thirds.' Count every shaded part: 1, 2, 3, 4, 5. 'There are 5 thirds: 5/3. Same bar, two names.'"),
         dict(prompt="Write each whole number as quarters.",
-             svg=B([R(4, 4, nb=1, lab=(4, 4)), R(4, 8, nb=2, fill=C2, lab=(8, 4)), R(4, 12, nb=3, fill=C3, lab=(12, 4))], unit=110, h=44),
-             work=f'<p class="frame">1 = {BOX}    2 = {BOX}    3 = {BOX}</p>', a="1 = 4/4, 2 = 8/4, 3 = 12/4",
+             svg=B([R(4, 4, nb=1, lab="box"), R(4, 8, nb=2, fill=C2, lab="box"), R(4, 12, nb=3, fill=C3, lab="box")], unit=110, h=44, write=True),
+             a="1 = 4/4, 2 = 8/4, 3 = 12/4",
              notes="SAY: 'Each whole is worth 4 quarters.' Count on in 4s: 4, 8, 12. 'So 2 wholes are 8 quarters: 2 × 4 = 8.' Show the pattern: 'I can multiply the whole number by the denominator.'"),
-        dict(prompt="Use the stem to convert 3 4/5.",
+        dict(prompt="Convert 3 4/5. Say the stem.",
              svg=col(B([R(5, 19, nb=4, lab=None)], unit=110, h=48), CV(3, 4, 5), gap=8),
-             work=stem("fifths"), a="3 wholes = 15 fifths. 4 more fifths. 15 + 4 = 19. So 3 4/5 = 19/5.",
+             a="3 wholes = 15 fifths. 4 more fifths. 15 + 4 = 19. So 3 4/5 = 19/5.",
              notes="THINK ALOUD: 'The whole number is 3. Each whole is worth 5 fifths. 3 wholes: 5, 10, 15 fifths (3 × 5 = 15). There are 4 more fifths. 15 + 4 = 19. So the improper fraction is 19/5.' Point to the 4 extra parts: 'Don't forget these.'"),
     ],
     wedo=[
@@ -83,13 +80,13 @@ L = dict(
              a="1 3/4 = 7/4",
              notes="Point to 1 on top and 4/4 below: 'Same point.' Count on 3 quarters from 4/4: 5/4, 6/4, 7/4. 'Land on the mark.' 1 3/4 = 7/4."),
         dict(prompt="Convert 2 1/3. Teddy says 3/3. Alex says 6/3. Who is right?",
-             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=30), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=30), gap=24),
+             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=26), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=26), gap=30),
                      B([R(3, 7, nb=3, lab=None)], unit=100, h=44), gap=10),
-             work=choices(["Teddy", "Alex", "Neither"]) + f'<p class="frame">{xeq([M(2, 1, 3), "=", (None, 3)], fs=30, write=True)}</p>',
+             work=choices(["Teddy", "Alex", "Neither"]) + f'<p class="frame">2 1/3 = {BOX}</p>',
              a="Neither. 2 wholes = 6 thirds, add 1 more third: 7/3.",
              notes="ASK: 'What did Teddy do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Alex do?' (2 × 3 = 6.) 'He found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
         dict(prompt="True or false? The missing numerator is 16 every time.",
-             svg=col(xeq([M(2, 4, 6), "=", (None, 6)], fs=32), xeq([M(5, 1, 3), "=", (None, 3)], fs=32), xeq([M(3, 1, 5), "=", (None, 5)], fs=32), gap=4),
+             svg=row(xeq([M(2, 4, 6), "=", (None, 6)], fs=28), xeq([M(5, 1, 3), "=", (None, 3)], fs=28), xeq([M(3, 1, 5), "=", (None, 5)], fs=28), gap=30),
              work=choices(["True", "False"]), a="True. 16/6, 16/3 and 16/5.",
              notes="Split the class: each table does one. 2 × 6 + 4 = 16. 5 × 3 + 1 = 16. 3 × 5 + 1 = 16. SAY: 'Same numerator, different denominators: they are different amounts.'"),
     ],
@@ -105,17 +102,16 @@ L = dict(
         dict(stars=2, wide=True, prompt="Use the number line to convert.", svg=qline(w=640),
              work=f'{row(CV(2, 2, 4, fs=32), CV(3, 3, 4, fs=32), gap=60)}', a="2 2/4 = 10/4, 3 3/4 = 15/4"),
         dict(stars=2, prompt="Convert 3 1/6. Multiply, then add.",
-             svg=col(xeq(["3 × 6 =", "box"], fs=32), xeq(["box", "+ 1 =", "box"], fs=32), CV(3, 1, 6, fs=34), gap=4),
+             svg=col(row(xeq(["3 × 6 =", "box"], fs=30), xeq(["box", "+ 1 =", "box"], fs=30), gap=40), CV(3, 1, 6, fs=32), gap=4),
              a="3 × 6 = 18, 18 + 1 = 19, so 3 1/6 = 19/6"),
         dict(stars=2, prompt="Complete. What do you notice?",
-             svg=col(xeq([M(4, 2, 3), "=", (14, 3)], fs=32), xeq([M(5, 2, 3), "=", (None, 3)], fs=32), xeq([M(6, 2, 3), "=", (None, 3)], fs=32), gap=4),
+             svg=col(xeq([M(4, 2, 3), "=", (14, 3)], fs=30), row(xeq([M(5, 2, 3), "=", (None, 3)], fs=30), xeq([M(6, 2, 3), "=", (None, 3)], fs=30), gap=40), gap=4),
              work=f'<p class="frame">The numerator goes up by {BOX}</p>', a="17/3, 20/3. 1 more whole adds 3 thirds: up by 3."),
         dict(stars=3, prompt="Tiny knows this fact. Use it to convert.", svg=bubble("Tiny", [M(4, 5, 8), "=", (37, 8)], fs=30),
              work=f'{row(xeq([M(4, 4, 8), "=", (None, 8)], fs=32, write=True), xeq([M(5, 5, 8), "=", (None, 8)], fs=32, write=True), gap=40)}',
              a="4 4/8 = 36/8 (1 less eighth). 5 5/8 = 45/8 (1 more whole = 8 more eighths)."),
-        dict(stars=3, prompt="What could the missing number be? Write an improper fraction.",
-             svg=col(xeq([M(3, 5, 7), "&lt;", (None, 7), "&lt;", M(5, 2, 7)], fs=34, write=True),
-                     row(xeq([M(3, 5, 7), "=", (None, 7)], fs=28), xeq([M(5, 2, 7), "=", (None, 7)], fs=28), gap=40), gap=10),
+        dict(stars=3, prompt="What could the missing number be? Write an improper fraction. Tip: convert both mixed numbers first.",
+             svg=xeq([M(3, 5, 7), "&lt;", (None, 7), "&lt;", M(5, 2, 7)], fs=34, write=True),
              a="3 5/7 = 26/7 and 5 2/7 = 37/7, so any of 27/7 to 36/7, e.g. 30/7"),
     ],
     exit=[
