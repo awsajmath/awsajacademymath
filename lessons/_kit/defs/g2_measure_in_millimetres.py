@@ -17,7 +17,8 @@ L = dict(
     id="G2_Measure_in_millimetres", warm_h=30, check_h=46,
     tools=["ruler", "numberline", "convert", "grid"],
     grade="Grade 2",
-    title="Measure in millimetres",
+    title="Measure in millimeters",
+    slug="g2-measure-in-millimetres",  # site title "Measure in millimetres"; US spelling on the page
     ican="I can measure and draw lines in millimeters.",
     ccss="2.MD.A.1",
     wrm="WRM Year 3 · Spring Block 2 · Step 2",

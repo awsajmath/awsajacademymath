@@ -15,7 +15,8 @@ L = dict(
     id="G2_Metres_centimetres_and_millimetres", warm_h=30, check_h=46,
     tools=["ruler", "convert", "numberline", "grid"],
     grade="Grade 2",
-    title="Metres, centimetres and millimetres",
+    title="Meters, centimeters and millimeters",
+    slug="g2-metres-centimetres-and-millimetres",  # site title "Metres, centimetres and millimetres"; US spelling on the page
     ican="I can choose mm, cm or m, and compare lengths.",
     ccss="2.MD.A.1, 4.MD.A.1",
     wrm="WRM Year 3 · Spring Block 2 · Step 4",

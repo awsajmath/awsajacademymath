@@ -445,7 +445,10 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if pics:
                 ph, free = union(pics), ch - union(other)
                 pw = max((x.border_width() for x, a in P['boxes'] if el in a and 'Replaced' in type(x).__name__), default=0)
-                if free > 0 and ph < .5 * free and S.h(b) > 30 and pw < .85 * b.width:   # not when the width is what limits it
+                lim = b.width                                     # multi-step cell: the picture sits in the problem column
+                ml = [x for x, a in P['boxes'] if el in a and 'mleft' in _cls(x.element) and x.element in el.iter()]
+                if ml: lim = ml[0].width
+                if free > 0 and ph < .5 * free and S.h(b) > 30 and pw < .85 * lim:   # not when the width is what limits it
                     add('FAIL', pi, lab, 'space', f'picture uses {ph / free:.0%} of the free height in its cell ({ph / S.mm:.0f} of {free / S.mm:.0f} mm): scale it up')
 
     # ---- box fit: a lone answer box is wide enough for its answer (Tim, Q4: width fitted to the answer)
