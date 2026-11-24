@@ -865,6 +865,17 @@
    "ccss": "2.MD.A.1, 4.MD.A.1"
   },
   {
+   "id": "G2_Equivalent_lengths_m_and_cm",
+   "grade": "G2",
+   "title": "Equivalent lengths (metres and centimetres)",
+   "path": "lessons/g2-equivalent-lengths-metres-and-centimetres/",
+   "sheet": "lessons/g2-equivalent-lengths-metres-and-centimetres/sheet.pdf",
+   "extra": "lessons/g2-equivalent-lengths-metres-and-centimetres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 5",
+   "ccss": "2.MD.A.1, 4.MD.A.1"
+  },
+  {
    "id": "G2_Equivalent_masses_kilograms_and_grams",
    "grade": "G2",
    "title": "Equivalent masses (kilograms and grams)",
@@ -3354,6 +3365,17 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 1",
    "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "K_Make_equal_groups_grouping",
+   "grade": "K",
+   "title": "Make equal groups - grouping",
+   "path": "lessons/k-make-equal-groups-grouping/",
+   "sheet": "lessons/k-make-equal-groups-grouping/sheet.pdf",
+   "extra": "lessons/k-make-equal-groups-grouping/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 8",
+   "ccss": ""
   },
   {
    "id": "K_Missing_number_problems",
