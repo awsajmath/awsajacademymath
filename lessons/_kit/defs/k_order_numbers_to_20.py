@@ -205,7 +205,7 @@ upgrade(L, {
         dict(intro="In this problem we test an idea about 3, 15 and 10.", steps=["Order smallest first: 3, 10, 15.", "Order greatest first: 15, 10, 3.", "10 is in the middle both times: True."], tools=[NL(3, 10, 15)]),
     ],
     "youdo": [
-        dict(intro="In this problem we find the smallest and greatest.", tools=[NL(7, 12, 15)]),
+        dict(intro="In this problem we find the greatest number.", tools=[NL(7, 12, 15)]),
         dict(intro="In this problem we order 12, 8 and 15.", tools=[NL(8, 12, 15)]),
         dict(intro="In this problem we order 20, 13 and 9.", tools=[NL(9, 13, 20)]),
         dict(intro="In this problem we count tiles and order the numbers.", tools=[NL(9, 14, 17)]),

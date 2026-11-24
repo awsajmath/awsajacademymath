@@ -1115,5 +1115,23 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-24 21:16"
+ },
+ "PK_Subitise_1_2_and_3": {
+  "hash": "15040053b4e50577f3e058274255a083f5213e921f9adf94c7e05db67c1cde9b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:16"
+ },
+ "PK_Compare_capacity": {
+  "hash": "a61ab2e0c38207d48b0a1155baea557b020709bf65e834a28d79aa99db81360f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:17"
+ },
+ "PK_Compare_height": {
+  "hash": "b859604cc5e60896bb5aa80ca3ecec73a2e6e400b4296481cdb9f95ac3a76ada",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:17"
  }
 }
