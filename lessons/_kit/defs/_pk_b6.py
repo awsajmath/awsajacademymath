@@ -1,0 +1,231 @@
+"""Shared drawings for the PK4 (WRM Reception) lessons of batch 6: Spring Block 5 Steps 9 to 13 (arrangements of 10,
+bonds to 10 in 3 parts, doubles, even and odd) and Spring Block 6 Steps 1 to 6 (3-D shapes and patterns).
+Not a lesson (name starts with _). Big, simple, uncluttered pictures for 4-year-olds (SPED / ELL)."""
+import math
+import svg
+from defs._pk_a import pkpic, INK, BLU, side, stack, frame, caption, _F
+from defs._k_addition import RED, YEL, GRN, K
+from defs._w07_k import _w
+from defs._g1_shapes import solid  # noqa: F401  (3-D solids: cube, cuboid, tall, pyramid, tetra, prism, cylinder, cone, sphere)
+
+COL = {"G": "#4caf50", "B": "#2f8fd8", "Y": "#f2d02a", "P": "#e85d9a", "R": "#d62828", "O": "#f08a24", "V": "#7b4bb7"}
+
+
+# ---------- counting pictures ----------
+def pompom(cx, cy, s, col):
+    """a fuzzy pom-pom: a ball with a soft jagged edge."""
+    r = s / 2
+    pts = []
+    for i in range(28):
+        a = i * 2 * math.pi / 28
+        rr = r * (1.0 if i % 2 == 0 else 0.86)
+        pts.append(f"{cx + rr * math.cos(a):.1f},{cy + rr * math.sin(a):.1f}")
+    return (f'<polygon points="{" ".join(pts)}" fill="{col}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
+            f'<circle cx="{cx - r*0.3:.1f}" cy="{cy - r*0.3:.1f}" r="{r*0.18:.1f}" fill="white" opacity="0.45"/>')
+
+
+def _item(kind, cx, cy, s, col):
+    if col == " ": return ""                     # an empty place (to draw in)
+    if kind == "pompom":
+        return pompom(cx, cy, s * 0.92, COL.get(col, col) if col else COL["G"])
+    return pkpic(kind, cx, cy, s, COL.get(col, col) if col else None)
+
+
+def pombox(rows, s=50, gap=10, pad=14, kind="pompom", minw=None):
+    """a rounded box (a tray) with pictures in centered rows; rows = strings of color letters, e.g. ["GB", "BG", "Y"]."""
+    n = max(len(r) for r in rows)
+    W = max(n * s + (n - 1) * gap + 2 * pad, minw or 0)
+    H = len(rows) * s + (len(rows) - 1) * gap + 2 * pad
+    body = f'<rect x="2" y="2" width="{W}" height="{H}" rx="16" fill="white" stroke="#4a6fb0" stroke-width="3"/>'
+    for j, r in enumerate(rows):
+        x0 = 2 + (W - (len(r) * s + (len(r) - 1) * gap)) / 2
+        for i, c in enumerate(r):
+            body += _item(kind, x0 + s / 2 + i * (s + gap), 2 + pad + s / 2 + j * (s + gap), s, c)
+    return svg._svg(W + 4, H + 4, body)
+
+
+def tenframe(n=0, kind="counter", s=60, col=None, cols=None, write=False):
+    """a ten frame (2 rows of 5) with n pictures filled in order; cols = one color per picture."""
+    body = ""
+    for i in range(10):
+        x, y = 4 + (i % 5) * s, 4 + (i // 5) * s
+        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        if i < n:
+            c = cols[i] if cols else col
+            body += _item(kind, x + s / 2, y + s / 2, s * 0.76, c)
+    out = svg._svg(5 * s + 8, 2 * s + 8, body)
+    return _w(out) if write else out
+
+
+def ring_of(n, kind="counter", s=50, col=None, cols=None, R=None):
+    """n pictures in a circle."""
+    R = R or max(s * 0.9, n * (s + 8) / (2 * math.pi))
+    W = 2 * R + s + 8
+    body = ""
+    for i in range(n):
+        a = -math.pi / 2 + i * 2 * math.pi / n
+        c = cols[i] if cols else col
+        body += _item(kind, W / 2 + R * math.cos(a), W / 2 + R * math.sin(a), s, c)
+    return svg._svg(W, W, body)
+
+
+def rows_of(rows, kind="counter", s=50, gap=12, col=None):
+    """pictures in rows (no box); rows = list of counts, or strings of color letters."""
+    rr = [r if isinstance(r, str) else [col] * r for r in rows]
+    n = max(len(r) for r in rr)
+    W = n * s + (n - 1) * gap + 8
+    H = len(rr) * s + (len(rr) - 1) * gap + 8
+    body = ""
+    for j, r in enumerate(rr):
+        x0 = (W - (len(r) * s + (len(r) - 1) * gap)) / 2
+        for i, c in enumerate(r):
+            body += _item(kind, x0 + s / 2 + i * (s + gap), 4 + s / 2 + j * (s + gap), s, c)
+    return svg._svg(W, H, body)
+
+
+def numcards(nums, w=70, h=84, fs=54, gap=26):
+    """numeral cards in a row (to circle one)."""
+    body = ""
+    for i, v in enumerate(nums):
+        x = 4 + i * (w + gap)
+        body += (f'<rect x="{x}" y="4" width="{w}" height="{h}" rx="10" fill="#fde2ef" stroke="{INK}" stroke-width="2.6"/>'
+                 f'<text x="{x+w/2}" y="{4+h*0.72}" {_F} font-size="{fs}" font-weight="700" text-anchor="middle">{v}</text>')
+    return _w(svg._svg(len(nums) * (w + gap) - gap + 8, h + 8, body))
+
+
+def arrow(w=70, h=40):
+    return svg._svg(w, h, f'<line x1="4" y1="{h/2}" x2="{w-16}" y2="{h/2}" stroke="{INK}" stroke-width="5"/>'
+                          f'<polygon points="{w-20},{h/2-12} {w-2},{h/2} {w-20},{h/2+12}" fill="{INK}"/>')
+
+
+def qbox(s=80):
+    """an empty dashed box with a ? in it."""
+    return svg._svg(s + 8, s + 8, f'<rect x="4" y="4" width="{s}" height="{s}" rx="10" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+                                  f'<text x="{4+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+
+
+def drawbox(w=380, h=200):
+    """an empty box to draw in."""
+    return _w(svg._svg(w + 8, h + 8, f'<rect x="4" y="4" width="{w}" height="{h}" rx="14" fill="white" stroke="#9aa3ad" stroke-width="2.6" stroke-dasharray="10 7"/>'))
+
+
+# ---------- 3 parts: a pond scene, a train ----------
+def scene(log=0, pond=0, grass=0, W=640, H=270, s=42, kind="duck"):
+    """a small-world scene in 3 clear areas: a log (left), a pond (middle), grass (right), with ducks in each."""
+    body = (f'<rect x="2" y="2" width="{W-4}" height="{H-4}" rx="14" fill="#dff1fb" stroke="{INK}" stroke-width="2.6"/>'
+            f'<rect x="4" y="{H*0.3}" width="{W-8}" height="{H*0.7-6}" fill="#8fd16a"/>'
+            f'<rect x="2" y="2" width="{W-4}" height="{H-4}" rx="14" fill="none" stroke="{INK}" stroke-width="2.6"/>')
+    # log: left third, a long brown log lying on the grass
+    lx, lw, ly = W * 0.04, W * 0.28, H * 0.62
+    lh = H * 0.16
+    body += (f'<path d="M{lx+lh/2},{ly} L{lx+lw-lh/2},{ly} A{lh/2},{lh/2} 0 0 1 {lx+lw-lh/2},{ly+lh} L{lx+lh/2},{ly+lh} A{lh/2},{lh/2} 0 0 1 {lx+lh/2},{ly} Z" fill="#a0652e" stroke="{INK}" stroke-width="2.6"/>'
+             f'<ellipse cx="{lx+lw-H*0.06}" cy="{ly+H*0.08}" rx="{H*0.05}" ry="{H*0.075}" fill="#d9a85b" stroke="{INK}" stroke-width="2"/>')
+    # pond: the middle third
+    px, pw = W * 0.36, W * 0.32
+    body += f'<ellipse cx="{px+pw/2}" cy="{H*0.7}" rx="{pw/2}" ry="{H*0.25}" fill="#5bb3e6" stroke="{INK}" stroke-width="2.6"/>'
+    # grass: the right third, a few blades
+    gx = W * 0.72
+    for i in range(6):
+        x = gx + 10 + i * (W * 0.26 / 6)
+        body += f'<path d="M{x},{H-10} l-6,-22 M{x},{H-10} l0,-26 M{x},{H-10} l6,-22" stroke="#2f7d22" stroke-width="2.5" fill="none"/>'
+
+    def place(n, x0, w, ytop, per):
+        out = ""
+        rows = [per] * (n // per) + ([n % per] if n % per else [])
+        for j, k in enumerate(rows):
+            x = x0 + (w - k * (s + 6) + 6) / 2
+            for i in range(k):
+                out += pkpic(kind, x + s / 2 + i * (s + 6), ytop + s / 2 + j * (s + 4), s)
+        return out
+    body += place(log, lx, lw, ly - s + 4, 4)
+    body += place(pond, px + pw * 0.1, pw * 0.8, H * 0.52 if pond <= 4 else H * 0.5, 4)
+    body += place(grass, gx, W * 0.26, H * 0.42, 3)
+    return svg._svg(W, H, body)
+
+
+def dicedots(n, cx, cy, step, r, col=INK):
+    P = {0: [], 1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+         5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)], 6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)]}[n]
+    return "".join(f'<circle cx="{cx+x*step}" cy="{cy+y*step}" r="{r}" fill="{col}"/>' for x, y in P)
+
+
+def train(dots, s=120, q=None):
+    """a train: an engine then carriages with dice dots; a None carriage shows a dashed ? (q)."""
+    body, x = "", 4
+    eng = s * 0.9
+    body += (f'<rect x="{x}" y="{s*0.25}" width="{eng}" height="{s*0.75}" rx="10" fill="{RED}" stroke="{INK}" stroke-width="2.6"/>'
+             f'<rect x="{x+eng*0.45}" y="4" width="{eng*0.45}" height="{s*0.4}" rx="6" fill="{RED}" stroke="{INK}" stroke-width="2.6"/>'
+             f'<rect x="{x+eng*0.52}" y="{s*0.1}" width="{eng*0.3}" height="{s*0.22}" fill="white" stroke="{INK}" stroke-width="2"/>'
+             f'<rect x="{x+eng*0.12}" y="{s*0.08}" width="{eng*0.18}" height="{s*0.2}" fill="#555" stroke="{INK}" stroke-width="2"/>')
+    body += f'<circle cx="{x+eng*0.28}" cy="{s+6}" r="{s*0.13}" fill="#333"/><circle cx="{x+eng*0.72}" cy="{s+6}" r="{s*0.13}" fill="#333"/>'
+    x += eng + 14
+    for d in dots:
+        body += f'<line x1="{x-14}" y1="{s*0.8}" x2="{x}" y2="{s*0.8}" stroke="{INK}" stroke-width="5"/>'
+        fill = "white" if d is not None else "#eef5fc"
+        dash = '' if d is not None else ' stroke-dasharray="9 6"'
+        body += f'<rect x="{x}" y="{s*0.15}" width="{s}" height="{s*0.85}" rx="12" fill="{fill}" stroke="{BLU if d is None else INK}" stroke-width="3"{dash}/>'
+        if d is None:
+            body += f'<text x="{x+s/2}" y="{s*0.82}" {_F} font-size="{s*0.5}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
+        else:
+            body += dicedots(d, x + s / 2, s * 0.575, s * 0.24, s * 0.08)
+        body += f'<circle cx="{x+s*0.25}" cy="{s+6}" r="{s*0.11}" fill="#333"/><circle cx="{x+s*0.75}" cy="{s+6}" r="{s*0.11}" fill="#333"/>'
+        x += s + 14
+    return svg._svg(x - 10, s + 6 + s * 0.14, body)
+
+
+# ---------- doubles ----------
+def dframe(top=0, bottom=0, s=60, cols=5, ct="R", cb="B", write=False):
+    """a frame of 2 rows (a ten frame when cols = 5): `top` counters in the top row, `bottom` in the bottom row."""
+    body = ""
+    for r, (n, c) in enumerate(((top, ct), (bottom, cb))):
+        for i in range(cols):
+            x, y = 4 + i * s, 4 + r * s
+            body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+            if i < n:
+                body += _item("counter", x + s / 2, y + s / 2, s * 0.76, c)
+    out = svg._svg(cols * s + 8, 2 * s + 8, body)
+    return _w(out) if write else out
+
+
+def _spots(n, cx, cy, w, h, r):
+    P = {0: [], 1: [(0, 0)], 2: [(0, -0.45), (0, 0.45)], 3: [(-0.3, -0.5), (0.3, 0), (-0.3, 0.5)],
+         4: [(-0.3, -0.45), (0.3, -0.45), (-0.3, 0.45), (0.3, 0.45)], 5: [(-0.3, -0.5), (0.3, -0.5), (0, 0), (-0.3, 0.5), (0.3, 0.5)]}[n]
+    return "".join(f'<circle cx="{cx+x*w:.1f}" cy="{cy+y*h:.1f}" r="{r}" fill="{INK}"/>' for x, y in P)
+
+
+def ladybird(l, r, s=200, write=False):
+    """a ladybird seen from above: l spots on the left wing, r on the right."""
+    W, H = s, s * 1.08
+    cx, cy = W / 2, H * 0.58
+    rx, ry = W * 0.44, H * 0.4
+    body = (f'<circle cx="{cx}" cy="{cy-ry*0.95}" r="{W*0.17}" fill="{INK}"/>'
+            f'<line x1="{cx-W*0.06}" y1="{cy-ry*1.1}" x2="{cx-W*0.16}" y2="{cy-ry*1.38}" stroke="{INK}" stroke-width="3"/>'
+            f'<line x1="{cx+W*0.06}" y1="{cy-ry*1.1}" x2="{cx+W*0.16}" y2="{cy-ry*1.38}" stroke="{INK}" stroke-width="3"/>'
+            f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{RED}" stroke="{INK}" stroke-width="3"/>'
+            f'<line x1="{cx}" y1="{cy-ry}" x2="{cx}" y2="{cy+ry}" stroke="{INK}" stroke-width="3.5"/>')
+    body += _spots(l, cx - rx * 0.5, cy, rx * 0.8, ry * 0.75, s * 0.06) + _spots(r, cx + rx * 0.5, cy, rx * 0.8, ry * 0.75, s * 0.06)
+    out = svg._svg(W + 4, H + 4, body)
+    return _w(out) if write else out
+
+
+def domino(l, r, s=90):
+    """a domino card lying flat: l dots on the left half, r on the right half."""
+    body = (f'<rect x="4" y="4" width="{2*s}" height="{s}" rx="12" fill="#fffdf4" stroke="{INK}" stroke-width="3"/>'
+            f'<line x1="{4+s}" y1="10" x2="{4+s}" y2="{s-2}" stroke="{INK}" stroke-width="3"/>')
+    body += dicedots(l, 4 + s / 2, 4 + s / 2, s * 0.25, s * 0.085) + dicedots(r, 4 + s * 1.5, 4 + s / 2, s * 0.25, s * 0.085)
+    return svg._svg(2 * s + 8, s + 8, body)
+
+
+def hands(a, b, s=130, gap=30):
+    """two hands side by side showing a and b fingers."""
+    from defs._pk_a import hand
+    return side(hand(a, s), hand(b, s), gap=gap)
+
+
+def ribbons(lens, unit=46, h=26, cols=("#e85d9a", "#2f8fd8"), gap=26):
+    """ribbons lying flat, lined up on the left (lens in units)."""
+    body, y = "", 4
+    for L_, c in zip(lens, cols):
+        body += f'<rect x="10" y="{y}" width="{L_*unit}" height="{h}" rx="6" fill="{c}" stroke="{INK}" stroke-width="2.4"/>'
+        y += h + gap
+    return svg._svg(max(lens) * unit + 20, y - gap + 4, body)
