@@ -1,0 +1,201 @@
+"""G4 · Fraction of an amount.
+Sources: WRM Y5 Spring Block 2 (Fractions B) Step 5 teaching slides, worksheet, TA pre-teach and its Guide D teaching
+guide (Curriculum Hub). Pictures are redrawn: one big bar model, the amount over the whole bar, split into
+denominator equal parts, the parts we want shaded and labeled with a stacked fraction (never a slash).
+Built by year batch yb37 in the new design (warm4, intros, tools, calc cells, test formats, work grids)."""
+from defs._yb37 import (_gd, fr, frs, big, calc, Wm, vis, pick, lines, yes_no, mc, tf_rows, choices, bar_model,
+                        warm_guide, big_boxes, finish)
+
+BM = lambda *a, **k: bar_model(*a, **dict(dict(w=520, h=54, fs=28), **k))
+
+L = dict(
+    id="G4_Fraction_of_an_amount", warm_h=30, check_h=46,
+    tools=["barmodel", "fractionbar", "counters", "multchart", "grid"],
+    grade="Grade 4",
+    title="Fraction of an amount",
+    ican="I can find a fraction of an amount: divide by the denominator, then multiply by the numerator.",
+    ccss="4.NF.B.4",
+    wrm="WRM Year 5 · Spring Block 2 · Step 5",
+    student_intro="In this lesson we will find a fraction of an amount with a bar model.",
+    warm4=[
+        calc("8 × 7 =", "56", "Multiply", "fluency"),
+        Wm(big("3 × 2/5 = {F}"), "6/5", "3 × 2/5 = ___", "Fractions", "last week"),
+        calc("4,526 − 1,318 =", "3,208", "Subtract", "last month"),
+        Wm(f'Which number is a multiple of 6? Circle.{choices(["26", "36", "46"])}', "36", "Which number is a multiple of 6: 26, 36 or 46?",
+           "Multiples", "last term"),
+    ],
+    prereq=[
+        dict(q=big("35 ÷ 5 = {B}"), a="7", slide="35 ÷ 5 = ___"),
+        dict(q=big("7 × 3 = {B}"), a="21", slide="7 × 3 = ___"),
+        dict(q=f'3/4: which number is<br>the denominator? Circle.{choices(["3", "4"])}', a="4",
+             slide="3/4: which number is the denominator: 3 or 4?"),
+    ],
+    intro=dict(
+        vocab=[("unit fraction", "1 part of the whole, like 1/5"), ("non-unit fraction", "more than 1 part, like 3/5"),
+               ("bar model", "a bar that shows the whole split into equal parts")],
+        svg=BM(5, total="45", part_lab="9", shade=3, top_frac=(3, 5)),
+        rule="To find 3/5 of 45: divide by the denominator to find 1 part (45 ÷ 5 = 9). Multiply by the numerator (9 × 3 = 27).",
+        stem="To find ___ of ___, I divide by ___ and multiply by ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Find 1/5 of 35. Use the bar model.", svg=BM(5, total="35", ask_part=0, shade=1, top_frac=(1, 5)),
+             work=frs("35 ÷ 5 = {B}", "1/5 of 35 = {B}"), a="7. 7."),
+        dict(wide=True, prompt="Find 3/5 of 35. Use the bar model.", svg=BM(5, total="35", part_lab="7", shade=3, top_frac=(3, 5)),
+             work=frs("7 × 3 = {B}", "3/5 of 35 = {B}"), a="21. 21."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Find 2/3 of 27. Draw the parts on the bar model.", svg=BM(3, total="27", shade=2, top_frac=(2, 3), write=True),
+             work=frs("27 ÷ 3 = {B}", "2/3 of 27 = {B}"), a="9. 18."),
+        dict(prompt="Find 3/4 of 48.", work=frs("48 ÷ 4 = {B}", "3/4 of 48 = {B}"), a="12. 36."),
+        dict(prompt="Huda says: “To find 2/5 of 20, I divide by 2.” Is Huda right? Explain.", work=yes_no() + lines(1),
+             a="No. Divide by the denominator 5: 20 ÷ 5 = 4. Then × 2: 8."),
+        dict(prompt="A class has 24 students. 5/6 of them walk to school. How many walk?", work=fr("{B} students"),
+             a="20 students (24 ÷ 6 = 4, 4 × 5 = 20)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find 1/4 of 28. Use the bar model.", svg=BM(4, total="28", ask_part=0, shade=1), work=fr("1/4 of 28 = {B}"), a="7"),
+        dict(stars=1, prompt="Find 2/3 of 18. Use the bar model.", svg=BM(3, total="18", part_lab="?", shade=2), work=fr("2/3 of 18 = {B}"),
+             a="12 (18 ÷ 3 = 6, 6 × 2 = 12)"),
+        dict(stars=1, prompt="3/8 of 40 =", work="", calc=True, a="15 (40 ÷ 8 = 5, 5 × 3 = 15)"),
+        dict(stars=2, prompt="What is 5/6 of 48? Circle one.", work=mc(["8", "40", "30", "288"]), a="b) 40 (48 ÷ 6 = 8, 8 × 5 = 40)"),
+        dict(stars=2, prompt="Circle True or False for each one.", wide=True,
+             work=tf_rows("1/3 of 33 = 11", "2/5 of 25 = 5", "3/4 of 76 = 57"), a="True. False (10). True."),
+        dict(stars=2, wide=True, work=True, multistep=True,
+             prompt="165 people go on a school trip. 2/3 of the people are students. The rest are adults. How many adults go on the trip?",
+             a="165 ÷ 3 = 55. Students: 55 × 2 = 110. Adults: 165 − 110 = 55."),
+        dict(stars=3, prompt="Which is greater: 2/3 of 30 or 4/5 of 20? Explain.",
+             work=f'<p class="frame">{pick("2/3 of 30", "4/5 of 20", "the same")}</p>' + lines(1),
+             a="2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater."),
+        dict(stars=3, wide=True, work=True, multistep=True,
+             prompt="Omar has QR 240. He spends 3/8 of it on books. How much money does he have left?",
+             a="240 ÷ 8 = 30. Books: 30 × 3 = QR 90. Left: 240 − 90 = QR 150."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find 4/5 of 40.", work=frs("40 ÷ 5 = {B}", "4/5 of 40 = {B}"), a="8. 32."),
+        dict(wide=True, prompt="True or false? 2/3 of 60 = 1/3 of 120. Circle. Explain.",
+             work=f'<p class="frame">{pick("True", "False")}</p>' + lines(1), a="True: both are 40."),
+    ],
+)
+
+# ---------- Guide D (Y5 Spr B2 Step 5), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 2 · Step 5 · Fraction of an amount"
+L["guide_url"] = "https://drive.google.com/file/d/1a2o-fDYyTQxy_jWEQGTmjpshbnM-kIMa/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To find a fraction of an amount, split the amount into denominator equal parts, find 1 part, then take the numerator's number of parts: “To find 3/5 of 45, I divide by 5 and multiply by 3.”</p>
+<div class="dnm"><b>Do not miss:</b> divide by the denominator (the number of equal parts), never by the numerator. A non-unit fraction is 2 steps: 1 part first, then the parts we want.</div>
+<h4>Key model</h4><p>One bar model: the amount over the whole bar, denominator equal parts, the parts we want shaded.</p>
+<h4>Avoid</h4><p>“Divide by the bottom, times by the top” as a rule with no bar. Always say what 1 part is.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts (fluency), fraction × whole number (last week), column subtraction (last month), multiples (last term).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>35 ÷ 5 = 7.</li><li>7 × 3 = 21.</li><li>The denominator of 3/4 is 4.</li></ul>
+<div class="dnm"><b>Gate:</b> if division facts are not secure, give a multiplication chart for the whole lesson; the idea, not the fact, is today's goal.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit fraction</b> = 1 part of the whole</li><li><b>non-unit fraction</b> = more than 1 part</li><li><b>bar model</b> = a bar split into equal parts</li></ul>
+<h4>Teacher words</h4><ul><li>“How many equal parts? That is the denominator.”</li><li>“What is 1 part worth?”</li><li>“How many parts do we want? That is the numerator.”</li></ul>
+<h4>Routine</h4><p>Draw the bar → write the amount on top → split into denominator parts → find 1 part (÷) → take the numerator's parts (×) → check with the bar.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>1/5 of 35: 1 part = 7.</li><li>3/5 of 35: 1 part = 7, 3 parts = 21.</li></ol>
+<h4>Watch for</h4><ul><li><b>Divides by the numerator:</b> “How many equal parts is the bar split into?”</li><li><b>Stops at 1 part:</b> “We want 3 parts, not 1.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A says “1 part is ___”. B says “3 parts are ___”. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Huda's error (÷ 2 for 2/5):</b> “The bar has 5 parts. Divide by 5.”</li></ul>
+<h4>If stuck</h4><p>Share real counters into the parts of a drawn bar.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Multiplication charts on every desk. The word problems have grid paper: draw the bar model and write each step.</p>
+<h4>Skip if overloaded</h4><p>Protect: unit and non-unit fractions with a bar. Leave the compare and the QR 240 problem (★★★) until both steps are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4/5 of 40 = 32: ÷ denominator, then × numerator.</li><li>2/3 of 60 = 1/3 of 120: both 40. Reasons about the amount.</li></ul>
+<h4>Show call</h4><p>Show 2/5 of 20 = 10. “What did they do?” (Divided by 2.) “What is the right answer?” (8.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“To find ___ of ___, I divide by ___ and multiply by ___.” “1 part is ___, so ___ parts are ___.”</p><h4>Support</h4><p>Counters, fraction bars, a multiplication chart, grid paper.</p>""",
+}
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; fraction bars for box 2; grid paper for box 3; a hundred square for box 4.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: unit fraction, non-unit fraction and bar model.",
+                       point="The denominator tells how many equal parts the amount is split into; the numerator tells how many parts we take. So we divide, then multiply.",
+                       ell="Point to the bar: “whole”, “equal parts”, “1 part”. Students echo. Frame: “To find ___ of ___, I divide by ___ and multiply by ___.”",
+                       student="“45 ÷ 5 = 9. 1 part is 9. 3 parts are 27.” Choral, partner, alone.",
+                       tier2="Share 45 counters into 5 drawn parts; count 1 part, then 3 parts.",
+                       watch="Students who divide by 3. Response: “How many parts is the bar split into? 5. Divide by 5.”")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we divide 35 by 5.", point="35 ÷ 5 = 7: 35 shared into 5 equal parts.", say="“5 times what is 35?”",
+        ell="Frame: “35 ÷ 5 = 7.”", tier2="Multiplication chart: find 35 in the 5 column.", watch="Writing 30. Response: “Check: 5 × 7 = 35.”",
+        tools=[{"k": "multchart", "col": 5}]),
+    _gd(intro="In this problem we multiply 7 by 3.", point="7 × 3 = 21: 3 parts of 7.", say="“3 groups of 7.”", ell="Frame: “7 × 3 = 21.”",
+        tier2="Count in 7s: 7, 14, 21.", watch="Writing 10 (adding). Response: “3 groups of 7, not 7 add 3.”", tools=[{"k": "multchart", "hit": [7, 3]}]),
+    _gd(intro="In this problem we find the denominator.", point="The denominator is the bottom number: the number of equal parts.",
+        say="“The denominator tells how many equal parts.”", ell="Gesture: point down for the denominator. Frame: “The denominator is 4.”",
+        tier2="Fraction bar split into 4 parts.", watch="Circling 3. Response: “3 is the numerator: the parts we take.”",
+        stuck="Gate: if division facts are not secure, give a multiplication chart for the whole lesson.",
+        tools=[{"k": "fractionbar", "den": 4, "shaded": 3}]),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we find 1/5 of 35.", point="1/5 is 1 of 5 equal parts. 35 ÷ 5 = 7, so 1 part is 7.",
+        steps="1. Write 35 over the whole bar. 2. The bar has 5 equal parts. 3. 35 ÷ 5 = 7. 4. 1 part is 7.",
+        say="“The whole is 35. It is split into 5 equal parts. What is 1 part worth?”", student="“35 ÷ 5 = 7, so 1/5 of 35 = 7.”",
+        ell="Point and say: “whole”, “equal parts”, “1 part”. Students echo.", tier2="Share 35 counters into the 5 parts.",
+        watch="Writing 30 (35 − 5). Response: “Split means share: divide.”", tools=[{"k": "barmodel", "mode": "share", "total": 35, "groups": 5, "each": "?"}]),
+    _gd(intro="In this problem we find 3/5 of 35.", point="3/5 is 3 of the 5 parts. 1 part is 7, so 3 parts are 7 × 3 = 21.",
+        steps="1. 1 part: 35 ÷ 5 = 7. 2. We want 3 parts. 3. 7 × 3 = 21. 4. Check on the bar: 7, 14, 21.",
+        say="“We know 1 part. How many parts do we want?”", student="“1 part is 7, so 3 parts are 21.”",
+        ell="Frame: “1 part is ___, so 3 parts are ___.”", tier2="Count along the shaded parts: 7, 14, 21.",
+        watch="Writing 7 (stops at 1 part). Response: “We want 3 parts, not 1.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 5, "each": 7, "total": 35}]),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find 2/3 of 27.", point="27 ÷ 3 = 9 in each part; 2 parts are 18.", say="“How many equal parts? What is 1 part?”",
+        ell="Frame: “1 part is ___, so 2 parts are ___.”", tier2="Write 9 in each part of the bar, then add the 2 shaded parts.",
+        watch="Writing 9. Response: “That is 1 part. We want 2.”", tools=[{"k": "barmodel", "mode": "share", "total": 27, "groups": 3, "each": "?"}]),
+    _gd(intro="In this problem we find 3/4 of 48 with no bar.", point="48 ÷ 4 = 12, then 12 × 3 = 36. Picture the bar in your head.",
+        say="“Draw the bar in the air: 4 parts.”", ell="Frame: “To find 3/4 of 48, I divide by 4 and multiply by 3.”",
+        tier2="Draw a quick bar with 4 parts on a whiteboard.", watch="Writing 16 (48 ÷ 3). Response: “Divide by the parts: 4.”",
+        tools=[{"k": "fractionbar", "den": 4, "shaded": 3}]),
+    _gd(intro="In this problem we check Huda's idea.", point="We divide by the denominator (5 parts), not the numerator. 2/5 of 20 = 8.",
+        say="“How many equal parts does 2/5 have?”", student="“Huda is not right because the bar has 5 parts.”",
+        ell="Frame: “Huda is not right because ___.”", tier2="Draw 20 split into 5 parts of 4.",
+        watch="Agreeing with Huda. Response: “20 ÷ 2 = 10. Is 10 two of five parts?”", tools=[{"k": "fractionbar", "den": 5, "shaded": 2}]),
+    _gd(intro="In this problem we find how many students walk.", point="5/6 of 24: 24 ÷ 6 = 4, 4 × 5 = 20 students.",
+        say="“What is the whole? 24 students.”", ell="Pre-teach “walk to school”. Frame: “___ students walk.”",
+        tier2="24 counters shared into 6 groups.", watch="Writing 4. Response: “That is 1 group. 5 groups walk.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 24, "groups": 6, "each": "?"}]),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find 1/4 of 28.", point="★ 28 ÷ 4 = 7. 1 part is 7.",
+        steps="1. 28 is the whole. 2. 4 equal parts. 3. 28 ÷ 4 = 7.", tell="“The denominator tells how many parts.”",
+        ell="Frame: “1/4 of 28 = ___.”", tier2="Share 28 counters into 4 parts.", watch="Writing 24. Response: “Share, do not take away.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?"}]),
+    _gd(intro="In this problem we find 2/3 of 18.", point="★ 18 ÷ 3 = 6 in each part; 2 parts = 12.",
+        steps="1. 18 ÷ 3 = 6. 2. Write 6 in each part. 3. 2 parts: 6 × 2 = 12.", tell="“Find 1 part first.”",
+        ell="Frame: “1 part is 6, so 2 parts are ___.”", tier2="Count the shaded parts: 6, 12.", watch="Writing 6. Response: “We want 2 parts.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 18, "groups": 3, "each": "?"}]),
+    _gd(intro="In this problem we find 3/8 of 40.", point="★ 40 ÷ 8 = 5, 5 × 3 = 15.",
+        steps="1. Divide by the denominator: 40 ÷ 8 = 5. 2. Multiply by the numerator: 5 × 3 = 15.", tell="“2 steps: divide, then multiply.”",
+        ell="Frame: “I divide by 8 and multiply by 3.”", tier2="Draw a bar with 8 parts on the grid.", watch="Writing 5. Response: “That is 1 part.”",
+        tools=[{"k": "fractionbar", "den": 8, "shaded": 3}]),
+    _gd(intro="In this problem we choose the right answer.", point="★★ 48 ÷ 6 = 8, 8 × 5 = 40. 8 is only 1 part; 288 multiplied instead of divided.",
+        steps="1. 48 ÷ 6 = 8. 2. 8 × 5 = 40. 3. Circle b.", tell="“Look out: one answer is only 1 part.”",
+        ell="Read the 4 choices aloud.", tier2="Draw a 6-part bar to check.", watch="Circling 8. Response: “That is 1/6. We want 5/6.”",
+        tools=[{"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": "?"}]),
+    _gd(intro="In this problem we check if each equation is true.", point="★★ 33 ÷ 3 = 11 ✓. 25 ÷ 5 × 2 = 10, not 5. 76 ÷ 4 × 3 = 57 ✓.",
+        steps="1. Find 1 part. 2. Multiply by the numerator. 3. Same: True. Not the same: False.", tell="“Work out each one. Then compare.”",
+        ell="Teach True = right, False = not right.", tier2="Check one line at a time; cover the others.",
+        watch="Calling 2/5 of 25 = 5 true. Response: “5 is 1 part. 2 parts are 10.”", tools=[{"k": "multchart", "col": 4}]),
+    _gd(intro="In this problem we solve a 2-step word problem.", point="★★ 165 ÷ 3 = 55; students 110; adults 165 − 110 = 55. The adults are 1/3.",
+        steps="1. 165 ÷ 3 = 55 (1 part). 2. Students: 55 × 2 = 110. 3. Adults: 165 − 110 = 55.", tell="“Draw the bar first. Which part are the adults?”",
+        ell="Pre-teach “the rest”. Frame: “The adults are ___ part.”", tier2="Bar with 3 parts: label 2 parts students, 1 part adults.",
+        watch="Answering 110 (the students). Response: “Read the question again: adults.”", tools=[{"k": "barmodel", "mode": "share", "total": 165, "groups": 3, "each": "?"}]),
+    _gd(intro="In this problem we compare 2 fractions of amounts.", point="★★★ 2/3 of 30 = 20, 4/5 of 20 = 16. A bigger fraction does not mean a bigger amount.",
+        steps="1. Find 2/3 of 30. 2. Find 4/5 of 20. 3. Compare. 4. Explain with both answers.", tell="“Work out both before you choose.”",
+        ell="Frame: “___ is greater because ___.”", tier2="Draw both bars on whiteboards.",
+        watch="Choosing 4/5 because 4/5 is bigger. Response: “The wholes are different. Find both amounts.”", reveals="Reasons with the amounts, not the fractions."),
+    _gd(intro="In this problem we find how much money is left.", point="★★★ 240 ÷ 8 = 30; books 3 parts = QR 90; left 5 parts = QR 150.",
+        steps="1. 1 part: 240 ÷ 8 = 30. 2. Books: 30 × 3 = 90. 3. Left: 240 − 90 = 150. Or 5 parts: 30 × 5 = 150.",
+        tell="“The question asks what is left.”", ell="Pre-teach “spends” and “left”. Frame: “Omar has QR ___ left.”",
+        tier2="Bar with 8 parts on the grid: shade 3 for books.", watch="Answering QR 90. Response: “That is what he spent. What is left?”",
+        reveals="Uses the bar for a 2-step money problem. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": 240, "groups": 8, "each": "?"}]),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we find 4/5 of 40.", point="40 ÷ 5 = 8, 8 × 4 = 32.", reveals="Divides by the denominator, then multiplies by the numerator.",
+        ell="Read it aloud.", tier2="Allow a fraction bar.", watch="Writing 8. Note it; reteach the second step."),
+    _gd(intro="In this problem we decide true or false.", point="2/3 of 60 = 40 and 1/3 of 120 = 40: true.", reveals="Reasons about the amount, not only the fraction.",
+        ell="Read it aloud. Frame: “It is true because ___.”", tier2="Allow a fraction bar.", watch="Saying false because the fractions are different. Note it."),
+]): p["guide"] = g
+big_boxes(L)
+finish(L)
+
+# warm-up slide text and answers go to the player as raw text: fractions in words, never a slash (Tim, 24 Nov)
+from defs._yb24 import fwords as _fw
+for _w in L["warm4"]:
+    _w["slide"], _w["a"] = _fw(_w["slide"]), _fw(_w["a"])
