@@ -23,7 +23,7 @@ L = dict(
         dict(low=dict(q=f'What month comes after <b>March</b>?{choices(["April", "February"])}', a="April", slide="What month comes after March? April or February?"),
              high=dict(q=f'Today is <b>Wednesday</b>. What day was yesterday?{choices(["Tuesday", "Thursday"])}', a="Tuesday", slide="Today is Wednesday. What day was yesterday? Tuesday or Thursday?")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
+             high=dict(q=f'Put a giraffe, a cat and a horse in order, tallest first. Which is in the <b>middle</b>?{choices(["a giraffe", "a cat", "a horse"])}', a="a horse (giraffe, horse, cat)", slide="Put a giraffe, a cat and a horse in order, tallest first. Which is in the middle?")),
         dict(low=dict(q=f'Circle the <b>triangle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the triangle (right)", slide="Circle the triangle."),
              high=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides.")),
     ],

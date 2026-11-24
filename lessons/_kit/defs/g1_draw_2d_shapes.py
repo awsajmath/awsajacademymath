@@ -35,8 +35,8 @@ L = dict(
              high=dict(q=f'Yesterday was <b>Thursday</b>. What day is tomorrow?{choices(["Saturday", "Friday"])}', a="Saturday", slide="Yesterday was Thursday. What day is tomorrow? Saturday or Friday?")),
         dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
              high=dict(q=f'<p class="big">58 − 6 = {SBOX}</p>', a="52", slide="58 − 6 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(5)}</div> {SBOX} cubes', a="5 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'The red tower has 7 cubes. The blue tower has 9 cubes. Which is <b>taller</b>?{choices(["red", "blue"])}', a="the blue tower", slide="The red tower has 7 cubes. The blue tower has 9 cubes. Which is taller?"),
+             high=dict(q=f'Ali is taller than Omar. Omar is taller than Sara. Who is the <b>shortest</b>?{choices(["Ali", "Omar", "Sara"])}', a="Sara", slide="Ali is taller than Omar. Omar is taller than Sara. Who is the shortest?")),
     ],
     prereq=[
         dict(q=f'Is it a square? <div class="vis">{pic(turn(SQUARE, 30), 90, "blue", write=False)}</div>{yes_no()}', a="Yes (a turned square is still a square)", slide="Is it a square?"),

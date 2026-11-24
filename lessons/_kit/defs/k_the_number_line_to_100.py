@@ -3,7 +3,7 @@ Sources: WRM Y1 Summer Block 4 (Place value within 100) Step 4 teaching slides, 
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: big number lines in 1s and 10s
 with write-in boxes under missing marks, arrows to read, and a 0 to 100 line with the midpoint 50."""
 import svg
-from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import SBOX, choices, _gd
 from defs._g2_numberline import nl
 from defs._k_w09 import tfn, trk, fr, frs, TF
@@ -37,8 +37,8 @@ L = dict(
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([10, 16])}', a="16", slide="Which is bigger: 10 or 16?"),
              high=dict(q=f'Circle the <b>smallest</b> number.{choices([29, 19, 21])}', a="19", slide="Which is smallest: 29, 19 or 21?")),
         dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
-             high=dict(q=f'Circle the <b>square</b>.<div class="vis">{wshapes("rect", "square", "tri")}</div>', a="the square (2nd shape)", slide="Circle the square.")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(110, 200)}</div>', a="the bottom line", slide="Circle the longer line."),
+             high=dict(q=f'Circle the shape that is <b>not</b> a square.<div class="vis">{wshapes("square_s", "circle", "square")}</div>', a="the circle (2nd shape)", slide="Circle the shape that is not a square.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{wpencils(110, 200)}</div>', a="the bottom pencil", slide="Circle the longer pencil."),
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(170, 100, 170)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[

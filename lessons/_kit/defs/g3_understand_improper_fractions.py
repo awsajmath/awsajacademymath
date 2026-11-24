@@ -24,7 +24,7 @@ L = dict(
              high=dict(q=f'Class vote: red 7, blue 5, green 8. How many votes in all?<p class="big">{SBOX}</p>', a="20", slide="Class vote: red 7, blue 5, green 8. How many votes in all?")),
         dict(low=dict(q=f'<p class="big">57 + 26 = {SBOX}</p>', a="83", slide="57 + 26 = ___"),
              high=dict(q=f'<p class="big">506 − 248 = {SBOX}</p>', a="258", slide="506 − 248 = ___")),
-        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+        dict(low=dict(q=f'<p class="big">2 × 9 = {SBOX}</p>', a="18", slide="2 × 9 = ___"),
              high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
         dict(low=dict(q=f'1 dollar.<p class="big">{SBOX} ¢</p>', a="100¢", slide="1 dollar = ___ cents"),
              high=dict(q=f'$1 take away 35¢.<p class="big">{SBOX} ¢</p>', a="65¢", slide="$1 − 35¢ = ___ cents")),

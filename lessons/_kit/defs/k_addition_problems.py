@@ -3,7 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 10 teaching slides, worksheet, TA pre-teach 
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: story bands with simple pictures,
 two-colour ten frames, a bead string and a 0 to 10 number line, big and uncluttered for SPED/ELL Kindergarten."""
 import svg
-from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, choices, _gd
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
@@ -30,13 +30,13 @@ L = dict(
     wrm="WRM Year 1 · Autumn Block 2 · Step 10",
     warm_domains=["Compare", "Words", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([4, 9])}', a="9", slide="Which is bigger: 4 or 9?"),
+        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([8, 5])}', a="8", slide="Which is bigger: 8 or 5?"),
              high=dict(q=f'Circle the <b>smallest</b> number.{choices([12, 20, 15])}', a="12", slide="Which is smallest: 12, 20 or 15?")),
         dict(low=dict(q=f'Circle the number <b>ten</b>.{choices([1, 10, 7])}', a="10", slide="Which number is ten: 1, 10 or 7?"),
              high=dict(q=f'Circle the number <b>eleven</b>.{choices([7, 17, 11])}', a="11", slide="Which number is eleven: 7, 17 or 11?")),
-        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+        dict(low=dict(q=f'Circle the <b>big</b> triangle.<div class="vis">{wshapes("tri", "tri_s", "circle")}</div>', a="the big triangle (1st shape)", slide="Circle the big triangle."),
              high=dict(q=f'Circle the <b>2</b> squares.<div class="vis">{wshapes("square", "tri", "square_s")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 squares.")),
-        dict(low=dict(q=f'Circle the <b>taller</b> tower.<div class="vis">{wtowers(2, 4)}</div>', a="the 2nd tower", slide="Circle the taller tower."),
+        dict(low=dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{wpencils(120, 180)}</div>', a="the bottom pencil", slide="Circle the longer pencil."),
              high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(3, 5, 2)}</div>', a="the 3rd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[

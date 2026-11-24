@@ -3,7 +3,7 @@ Sources: WRM Y1 Autumn Block 2 Step 5 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: grouped dot patterns, cube towers,
 two-colour ten frames, counter rows and part-whole models, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
-from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import circle_big, triangle_big
 from defs._k_w11 import crow, dots_split, pw, bar, tf2, tower, sums_grid, add_sent, two_sents, YEL
@@ -31,9 +31,9 @@ L = dict(
              high=dict(q=f'Count back.<p class="big">5, 4, 3, {SBOX}</p>', a="2", slide="5, 4, 3, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([8, 3])}', a="8", slide="Which is bigger: 8 or 3?"),
              high=dict(q=f'Circle the <b>bigger</b> number.{choices([16, 19])}', a="19", slide="Which is bigger: 16 or 19?")),
-        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
-             high=dict(q=f'Circle the <b>2</b> circles.<div class="vis">{wshapes("circle_s", "tri", "circle")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 circles.")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(210, 130)}</div>', a="the top line", slide="Circle the longer line."),
+        dict(low=dict(q=f'Circle the <b>big</b> circle.<div class="vis">{wshapes("circle_s", "square", "circle")}</div>', a="the big circle (3rd shape)", slide="Circle the big circle."),
+             high=dict(q=f'Circle the <b>2</b> rectangles.<div class="vis">{wshapes("rect", "square", "rect_tall")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 rectangles.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{wpencils(190, 120)}</div>', a="the top pencil", slide="Circle the longer pencil."),
              high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(120, 210, 170)}</div>', a="the middle line", slide="Circle the longest line.")),
     ],
     prereq=[

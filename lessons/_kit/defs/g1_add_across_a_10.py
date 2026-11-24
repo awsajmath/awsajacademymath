@@ -24,14 +24,14 @@ L = dict(
     ican="I can add across a 10 by making the ten first.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 9",
-    warm_domains=["Money", "Data", "Length", "Shapes"],
+    warm_domains=["Money", "Data", "Time", "Shapes"],
     warm=[
         dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
              high=dict(q=f'Which is more money?{choices(["2 nickels", "8 pennies"])}', a="2 nickels (10 cents)", slide="Which is more money: 2 nickels or 8 pennies?")),
         dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗</p>', a="6", slide="Class vote. How many ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗"),
              high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓</p>', a="✗ (3 ✗, 6 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(8)}</div> {SBOX} cubes', a="8 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'The long hand points to 12. The short hand points to 3. What time is it?<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="The long hand points to 12. The short hand points to 3. What time is it? ___ o’clock"),
+             high=dict(q=f'The long hand points to 6. The short hand is between 6 and 7. What time is it?{choices(["half past 6", "half past 7"])}', a="half past 6", slide="The long hand points to 6. The short hand is between 6 and 7. What time is it? half past 6 or half past 7?")),
         dict(low=dict(q=f'A rectangle has {SBOX} sides.', a="4", slide="A rectangle has ___ sides."),
              high=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides.")),
     ],
@@ -96,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> split the number we add using the bond to 10 (6 + 5: 5 is 4 and 1). It works with 2-digit numbers too: 18 + 7 = 18 + 2 + 5 = 25.</div>
 <h4>Key model</h4><p>Ten frame and counters, then the part-whole split, then the number line (jump to the ten, then jump on).</p>
 <h4>Avoid</h4><p>The column method. Counting on in ones without making the ten.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, data, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>make a ten</b> = fill up to 10 first</li><li><b>split</b> = break a number into 2 parts</li><li><b>across a 10</b> = go past a ten</li></ul>
@@ -113,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. Then I need to add ___ more.”</p><h4>Support</h4><p>Ten frames, counters, a bonds to 10 strip and number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Have a clock with hands ready to show the time.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bond to 10 for 8.", say="“8 needs how many to make 10?”", ell="Frame: “8 and 2 make 10.”", tier2="Fill a ten frame with 8 counters.",
         watch="Writing 18. Response: “8 and what make 10?”", stuck="Gate: if bonds are slow, run the TA pre-teach first."),

@@ -5,7 +5,7 @@ two-colour counters and digit cards, big and uncluttered for SPED/ELL Kindergart
 Note: on this site the step comes before "Subtraction - find a part", so the minus sign is introduced here gently,
 always read off the part-whole model (whole first)."""
 import svg
-from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
@@ -33,14 +33,14 @@ L = dict(
     wrm="WRM Year 1 · Autumn Block 2 · Step 13",
     warm_domains=["Order", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'What comes next?<p class="big">5, 6, 7, {SBOX}</p>', a="8", slide="5, 6, 7, ___"),
+        dict(low=dict(q=f'What comes next?<p class="big">8, 9, 10, {SBOX}</p>', a="11", slide="8, 9, 10, ___"),
              high=dict(q=f'Count back.<p class="big">14, 13, 12, {SBOX}</p>', a="11", slide="14, 13, 12, ___")),
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([6, 10])}', a="10", slide="Which is bigger: 6 or 10?"),
              high=dict(q=f'Circle the <b>smaller</b> number.{choices([18, 13])}', a="13", slide="Which is smaller: 18 or 13?")),
-        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
-             high=dict(q=f'Circle the <b>rectangle</b>.<div class="vis">{wshapes("circle", "rect", "square")}</div>', a="the long rectangle (2nd shape)", slide="Circle the rectangle.")),
+        dict(low=dict(q=f'Circle the <b>small</b> circle.<div class="vis">{wshapes("square", "circle_s", "circle")}</div>', a="the small circle (2nd shape)", slide="Circle the small circle."),
+             high=dict(q=f'Circle the <b>2</b> rectangles.<div class="vis">{wshapes("square", "rect_tall", "rect")}</div>', a="the 2nd and 3rd shapes", slide="Circle the 2 rectangles.")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(210, 120)}</div>', a="the bottom line", slide="Circle the shorter line."),
-             high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(160, 110, 210)}</div>', a="the bottom line", slide="Circle the longest line.")),
+             high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{wpencils(180, 120, 180)}</div>', a="the top and bottom pencils", slide="Circle the 2 pencils that are the same length.")),
     ],
     prereq=[
         dict(q=f'Write 2 additions.<div class="vis">{svg.part_whole(8, [5, 3], r=24)}</div><p class="big">5 + 3 = {SBOX}</p><p class="big">3 + 5 = {SBOX}</p>',

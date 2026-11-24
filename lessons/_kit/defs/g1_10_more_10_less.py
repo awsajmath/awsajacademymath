@@ -29,14 +29,14 @@ L = dict(
     ican="I can find 10 more and 10 less than a number.",
     ccss="1.NBT.C.5",
     wrm="WRM Year 2 · Autumn Block 2 · Step 13",
-    warm_domains=["Money", "Subtract", "Length", "Shapes"],
+    warm_domains=["Money", "Subtract", "Data", "Shapes"],
     warm=[
         dict(low=dict(q=f'A quarter is worth<p class="big">{SBOX} cents</p>', a="25", slide="A quarter is worth ___ cents."),
              high=dict(q=f'Which is more money?{choices(["1 quarter", "4 nickels"])}', a="1 quarter (25 cents)", slide="Which is more money: 1 quarter or 4 nickels?")),
         dict(low=dict(q=f'<p class="big">8 − 3 = {SBOX}</p>', a="5", slide="8 − 3 = ___"),
              high=dict(q=f'<p class="big">14 − 6 = {SBOX}</p>', a="8", slide="14 − 6 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Fruit vote: apple 3, date 5, banana 2. Which has the <b>most</b> votes?{choices(["apple", "date", "banana"])}', a="date (5 votes)", slide="Fruit vote: apple 3, date 5, banana 2. Which has the most votes?"),
+             high=dict(q=f'Which kind has the <b>most</b>? {SBOX}<p class="big">● ▲ ● ■ ▲ ● ● ■ ▲ ●</p>', a="● (5 ●, 3 ▲, 2 ■)", slide="Which kind has the most? ● ▲ ● ■ ▲ ● ● ■ ▲ ●")),
         dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
              high=dict(q=f'A circle has {SBOX} corners.', a="0", slide="A circle has ___ corners.")),
     ],
@@ -105,7 +105,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 10 more is one more ten, not one more. On the hundred square, go down a row for 10 more, up a row for 10 less.</div>
 <h4>Key model</h4><p>Base 10 on a 10 less | Number | 10 more chart (add or take 1 rod), then the hundred square.</p>
 <h4>Avoid</h4><p>Other multiples of 10 (20, 30 more is Step 14). Moving left or right on the hundred square.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, subtract, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, subtract, data, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 10, 20, 30, 40, 50.</li><li>Tens and ones: 56 is 5 tens and 6 ones.</li><li>1 less than 17 is 16.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say how many tens are in a 2-digit number, stop. Build 2 or 3 numbers with base 10 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>10 more</b> = one more ten</li><li><b>10 less</b> = one less ten</li><li><b>stays the same</b> = does not change</li></ul>

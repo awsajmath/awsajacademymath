@@ -21,11 +21,11 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["2/9", "6/9"])}', a="6/9", slide="Which is bigger: 2/9 or 6/9?"),
              high=dict(q=f'<p class="big">3/10 + 4/10 + 2/10 = {SBOX}</p>', a="9/10", slide="3/10 + 4/10 + 2/10 = ___")),
-        dict(low=dict(q=f'3 quarters.<p class="big">{SBOX} ¢</p>', a="75¢", slide="3 quarters = ___ cents"),
+        dict(low=dict(q=f'6 nickels.<p class="big">{SBOX} ¢</p>', a="30¢", slide="6 nickels = ___ cents"),
              high=dict(q=f'1 quarter, 3 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="65¢", slide="1 quarter, 3 dimes and 2 nickels = ___ cents")),
         dict(low=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___"),
              high=dict(q=f'<p class="big">48 ÷ 6 = {SBOX}</p>', a="8", slide="48 ÷ 6 = ___")),
-        dict(low=dict(q=f'How many sides does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many sides does a hexagon have?"),
+        dict(low=dict(q=f'How many vertices does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many vertices does a hexagon have?"),
              high=dict(q=f'How many corners in all: 2 squares and 1 pentagon?<p class="big">{SBOX}</p>', a="13", slide="How many corners in all: 2 squares and 1 pentagon?")),
     ],
     prereq=[

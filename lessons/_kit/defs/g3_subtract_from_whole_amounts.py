@@ -37,7 +37,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">81 − 46 = {SBOX}</p>', a="35", slide="81 − 46 = ___"),
              high=dict(q=f'<p class="big">700 − 365 = {SBOX}</p>', a="335", slide="700 − 365 = ___")),
         dict(low=dict(q=f'<p class="big">2 × 6 = {SBOX}</p>', a="12", slide="2 × 6 = ___"),
-             high=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___")),
+             high=dict(q=f'<p class="big">5 × 8 = {SBOX}</p>', a="40", slide="5 × 8 = ___")),
         dict(low=dict(q=f'3 dimes and 4 nickels.<p class="big">{SBOX} ¢</p>', a="50¢", slide="3 dimes and 4 nickels = ___ cents"),
              high=dict(q=f'A pencil costs 35¢. You pay with 2 quarters. Change?<p class="big">{SBOX} ¢</p>', a="15¢", slide="A pencil costs 35¢. You pay with 2 quarters. Change = ___ cents")),
     ],

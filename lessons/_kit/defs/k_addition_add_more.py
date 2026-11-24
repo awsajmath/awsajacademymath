@@ -4,7 +4,7 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: First / T
 two-colour ten frames (first group red, the more added in yellow), a bead string and a big 0 to 10 number line
 with jumps, big and uncluttered for SPED/ELL Kindergarten students."""
 import svg
-from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
+from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, yes_no, choices, _gd
 from defs._k_addition import (tf2, pw, ftn, ftn_rows, nline, beads, group, rect_big, circle_big, add_sent, ftn_stem, TF,
                               RED, YEL, BLU)
@@ -23,10 +23,10 @@ L = dict(
              high=dict(q=f'Circle the <b>biggest</b> number.{choices([14, 11, 19])}', a="19", slide="Which is biggest: 14, 11 or 19?")),
         dict(low=dict(q=f'Circle the number <b>six</b>.{choices([9, 6, 2])}', a="6", slide="Which number is six: 9, 6 or 2?"),
              high=dict(q=f'Circle the number <b>thirteen</b>.{choices([30, 13, 3])}', a="13", slide="Which number is thirteen: 30, 13 or 3?")),
-        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
-             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("circle", "tri_thin", "rect")}</div>', a="the thin triangle (2nd shape)", slide="Circle the triangle.")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line.<div class="vis">{wlines(130, 200)}</div>', a="the bottom line", slide="Circle the longer line."),
-             high=dict(q=f'Circle the <b>shortest</b> line.<div class="vis">{wlines(170, 200, 80)}</div>', a="the bottom line", slide="Circle the shortest line.")),
+        dict(low=dict(q=f'Circle the <b>rectangle</b>.<div class="vis">{wshapes("tri", "rect", "circle")}</div>', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
+             high=dict(q=f'Circle the shape that is <b>not</b> a circle.<div class="vis">{wshapes("circle_s", "tri_thin", "circle")}</div>', a="the thin triangle (2nd shape)", slide="Circle the shape that is not a circle.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> pencil.<div class="vis">{wpencils(130, 200)}</div>', a="the top pencil", slide="Circle the shorter pencil."),
+             high=dict(q=f'Circle the <b>shortest</b> pencil.<div class="vis">{wpencils(150, 90, 200)}</div>', a="the middle pencil", slide="Circle the shortest pencil.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{svg.track(["6", "7", ""], w=56, h=50)}</div>', a="8", slide="Start at 6. Count on: 6, 7, ___"),

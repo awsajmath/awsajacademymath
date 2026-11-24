@@ -27,7 +27,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
              high=dict(q=f'<p class="big">9 + 5 = {SBOX}</p>', a="14", slide="9 + 5 = ___")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
+             high=dict(q=f'Ali is taller than Omar. Sara is taller than Ali. Who is the <b>tallest</b>?{choices(["Ali", "Omar", "Sara"])}', a="Sara", slide="Ali is taller than Omar. Sara is taller than Ali. Who is the tallest?")),
         dict(low=dict(q=f'A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
              high=dict(q=f'A pentagon has {SBOX} corners.', a="5", slide="A pentagon has ___ corners.")),
     ],

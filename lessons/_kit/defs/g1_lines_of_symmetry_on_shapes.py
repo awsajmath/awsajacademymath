@@ -47,7 +47,7 @@ L = dict(
              high=dict(q=f'<p class="big">53 + 24 = {SBOX}</p>', a="77", slide="53 + 24 = ___")),
         dict(low=dict(q=f'How many months are in a year?<p class="big">{SBOX} months</p>', a="12", slide="How many months are in a year? ___ months"),
              high=dict(q=f'What month is 2 months after <b>October</b>?{choices(["December", "November"])}', a="December", slide="What month is 2 months after October? December or November?")),
-        dict(low=dict(q=f'A quarter is worth<p class="big">{SBOX} cents</p>', a="25", slide="A quarter is worth ___ cents."),
+        dict(low=dict(q=f'How many pennies make a nickel?<p class="big">{SBOX} pennies</p>', a="5", slide="How many pennies make a nickel? ___ pennies"),
              high=dict(q=f'2 dimes and 3 pennies =<p class="big">{SBOX} cents</p>', a="23", slide="2 dimes and 3 pennies = ___ cents")),
     ],
     prereq=[

@@ -167,10 +167,10 @@ L = dict(
              high=dict(q=f'What is <b>10 more</b>?<p class="big">57 → {SBOX}</p>', a="67", slide="10 more than 57 is ___")),
         dict(low=dict(q=f'<p class="big">34 + 25 = {SBOX}</p>', a="59", slide="34 + 25 = ___"),
              high=dict(q=f'<p class="big">47 + 38 = {SBOX}</p>', a="85", slide="47 + 38 = ___")),
-        dict(low=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides."),
+        dict(low=dict(q=f'A quadrilateral has {SBOX} vertices.', a="4", slide="A quadrilateral has ___ vertices."),
              high=dict(q=f'A square-based pyramid has {SBOX} vertices.', a="5", slide="A square-based pyramid has ___ vertices.")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
-             high=dict(q=f'A door is about…{choices(["2 cm", "2 m"])}', a="2 m", slide="A door is about 2 cm or 2 m tall?")),
+        dict(low=dict(q=f'Which is <b>longer</b>?{choices(["8 cm", "3 m"])}', a="3 m", slide="Which is longer: 8 cm or 3 m?"),
+             high=dict(q=f'A door is about…{choices(["2 cm", "2 m", "20 m"])}', a="2 m", slide="A door is about 2 cm, 2 m or 20 m tall?")),
     ],
     prereq=[
         dict(q=f'Count in 2s.<p class="big">2, 4, 6, {SBOX}</p>', a="8", slide="Count in 2s: 2, 4, 6, ___"),

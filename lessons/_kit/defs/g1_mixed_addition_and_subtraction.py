@@ -99,14 +99,14 @@ L = dict(
     ican="I can look at the symbol and choose to add or subtract.",
     ccss="1.NBT.C.4, 1.OA.A.1",
     wrm="WRM Year 2 · Autumn Block 2 · Step 19",
-    warm_domains=["Money", "Data", "Length", "Shapes"],
+    warm_domains=["Money", "Data", "Time", "Shapes"],
     warm=[
         dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
              high=dict(q=f'2 dimes and 1 nickel =<p class="big">{SBOX} cents</p>', a="25", slide="2 dimes and 1 nickel = ___ cents")),
         dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✓ ✗ ✓ ✗</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✓ ✓ ✗ ✓ ✗"),
              high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✗</p>', a="✗ (6 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✗")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(5)}</div> {SBOX} cubes', a="5 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Which time is <b>later</b>?{choices(["4 o’clock", "half past 4"])}', a="half past 4", slide="Which time is later: 4 o’clock or half past 4?"),
+             high=dict(q=f'The short hand is between 9 and 10. The long hand points to 6. What time is it?<p class="big">half past {SBOX}</p>', a="half past 9", slide="The short hand is between 9 and 10. The long hand points to 6. What time is it? half past ___")),
         dict(low=dict(q=f'Circle the <b>square</b>. <div class="vis">{svg.shapes_row()}</div>', a="the middle shape", slide="Circle the square."),
              high=dict(q=f'<div class="vis">{svg.triangle()}</div> A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners.")),
     ],
@@ -175,7 +175,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the symbol decides the action. + is join or count on. − is take away or find the difference. Look at the ones first, and exchange 1 ten for 10 ones when the ones cannot take away.</div>
 <h4>Key model</h4><p>Number line (on for +, back for −), base 10 with exchange, and the bar model (whole and parts).</p>
 <h4>Avoid</h4><p>The formal column method. It is not taught yet. Do not let the words “sum” or “difference” decide on their own.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, data, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read + and −: 45 − 23 is a subtraction.</li><li>Add two 2-digit numbers, no exchange: 45 + 23 = 68.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if adding and subtracting two 2-digit numbers without exchange is not secure, stay there. Run the TA pre-teach: build 17 + 21, then 48 − 14 with base 10, before mixing in exchanges.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>add (+)</b> = join, count on</li><li><b>subtract (−)</b> = take away, find the difference</li><li><b>exchange</b> = swap 1 ten for 10 ones</li></ul>

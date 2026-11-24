@@ -94,8 +94,8 @@ L = dict(
              high=dict(q=f'<p class="big">37 + 20 = {SBOX}</p>', a="57", slide="37 + 20 = ___")),
         dict(low=dict(q=f'Half past 6 is 6:{SBOX}', a="30", slide="Half past 6 is 6:___"),
              high=dict(q=f'Quarter past 7 is 7:{SBOX}', a="15", slide="Quarter past 7 is 7:___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'A bag of rice is about…{choices(["2 g", "2 kg"])}', a="2 kg", slide="A bag of rice is about 2 g or 2 kg?")),
+        dict(low=dict(q=f'Write g or kg.<p>A bag of rice is 2 {SBOX}. A pencil is 5 {SBOX}.</p>', a="2 kg, 5 g", slide="Write g or kg: a bag of rice is 2 ___, a pencil is 5 ___"),
+             high=dict(q=f'A cat is about…{choices(["4 g", "4 kg", "40 kg"])}', a="4 kg", slide="A cat is about 4 g, 4 kg or 40 kg?")),
     ],
     prereq=[
         dict(q=f'What does <b>5 × 4</b> mean?{choices(["5 lots of 4", "5 + 4"])}', a="5 lots of 4", slide="What does 5 × 4 mean?  5 lots of 4, or 5 + 4?"),

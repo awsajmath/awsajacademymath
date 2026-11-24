@@ -32,7 +32,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">64 + 29 = {SBOX}</p>', a="93", slide="64 + 29 = ___"),
              high=dict(q=f'<p class="big">538 + 276 = {SBOX}</p>', a="814", slide="538 + 276 = ___")),
         dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___")),
+             high=dict(q=f'<p class="big">7 × 7 = {SBOX}</p>', a="49", slide="7 × 7 = ___")),
         dict(low=dict(q=f'4 dimes and 3 nickels.<p class="big">{SBOX} ¢</p>', a="55¢", slide="4 dimes and 3 nickels = ___ cents"),
              high=dict(q=f'You have $1. You spend 65¢. What is left?<p class="big">{SBOX} ¢</p>', a="35¢", slide="You have $1. You spend 65¢. What is left? ___ cents")),
     ],

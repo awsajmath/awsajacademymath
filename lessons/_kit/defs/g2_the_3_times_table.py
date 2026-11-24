@@ -27,7 +27,7 @@ L = dict(
              high=dict(q=f'<p class="big">38 + 5 = {SBOX}</p>', a="43", slide="38 + 5 = ___")),
         dict(low=dict(q=f'2 dimes and 3 pennies = {SBOX}¢', a="23¢", slide="2 dimes and 3 pennies = ___¢"),
              high=dict(q=f'A quarter and 2 dimes = {SBOX}¢', a="45¢", slide="A quarter and 2 dimes = ___¢")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> time.{choices(["1 minute", "1 hour"])}', a="1 minute", slide="Which is shorter: 1 minute or 1 hour?"),
+        dict(low=dict(q=f'Which is <b>longer</b>?{choices(["50 minutes", "1 hour"])}', a="1 hour (60 minutes)", slide="Which is longer: 50 minutes or 1 hour?"),
              high=dict(q=f'<p class="big">half an hour = {SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
     ],
     prereq=[

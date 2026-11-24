@@ -44,8 +44,8 @@ L = dict(
              high=dict(q=f'<p class="big">48 + 21 = {SBOX}</p>', a="69", slide="48 + 21 = ___")),
         dict(low=dict(q=f'What day comes before <b>Sunday</b>?{choices(["Saturday", "Monday"])}', a="Saturday", slide="What day comes before Sunday? Saturday or Monday?"),
              high=dict(q=f'Play starts at 10 o’clock. It ends 2 hours later. When does it end?<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="Play starts at 10 o’clock. It ends 2 hours later. When does it end? ___ o’clock")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'The book is 9 cubes long. The pen is 6 cubes long. Which is <b>shorter</b>?{choices(["the book", "the pen"])}', a="the pen", slide="The book is 9 cubes long. The pen is 6 cubes long. Which is shorter?"),
+             high=dict(q=f'Three towers are 14, 11 and 17 cubes tall. How tall is the <b>tallest</b>?<p class="big">{SBOX} cubes</p>', a="17 cubes", slide="Three towers are 14, 11 and 17 cubes tall. How tall is the tallest? ___ cubes")),
     ],
     prereq=[
         dict(q=f'Which is a cube? <div class="vis">{solids(["cube", "cuboid"], 80, ["orange", "blue"])}</div>{choices(["A", "B"])}', a="A", slide="Which is a cube: A or B?"),

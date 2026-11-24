@@ -35,11 +35,11 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 3 · Step 4",
     warm_domains=["Shapes", "Length", "Fractions", "Time"],
     warm=[
-        dict(low=dict(q=f'An octagon has {SBOX} vertices.', a="8", slide="An octagon has ___ vertices."),
+        dict(low=dict(q=f'A shape with 8 sides is a…{choices(["hexagon", "octagon"])}', a="octagon", slide="A shape with 8 sides is a hexagon or an octagon?"),
              high=dict(q=f'A triangle-based pyramid has {SBOX} vertices.', a="4", slide="A triangle-based pyramid has ___ vertices.")),
         dict(low=dict(q=f'A desk is 70 {SBOX} tall. cm or m?', a="cm", slide="A desk is 70 ___ tall. cm or m?"),
              high=dict(q=f'A wall is 3 {SBOX} tall. cm or m?', a="m", slide="A wall is 3 ___ tall. cm or m?")),
-        dict(low=dict(q=f'1 whole = {SBOX} quarters', a="4", slide="1 whole = ___ quarters"),
+        dict(low=dict(q=f'Half of 6 = {SBOX}', a="3", slide="Half of 6 = ___"),
              high=dict(q=f'2 thirds + {SBOX} third = 1 whole', a="1", slide="2 thirds + ___ third = 1 whole")),
         dict(low=dict(q=f"1 hour after 3 o'clock is {SBOX} o'clock.", a="4", slide="1 hour after 3 o'clock is ___ o'clock."),
              high=dict(q=f'1 hour after half past 8 is half past {SBOX}.', a="9", slide="1 hour after half past 8 is half past ___.")),

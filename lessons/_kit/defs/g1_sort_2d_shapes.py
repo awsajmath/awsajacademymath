@@ -54,8 +54,8 @@ L = dict(
              high=dict(q=f'<p class="big">36 + 30 = {SBOX}</p>', a="66", slide="36 + 30 = ___")),
         dict(low=dict(q=f'Which coin is worth 5 cents?{choices(["a nickel", "a penny"])}', a="a nickel", slide="Which coin is worth 5 cents: a nickel or a penny?"),
              high=dict(q=f'Which is more money?{choices(["2 dimes", "1 quarter"])}', a="1 quarter (25 cents)", slide="Which is more money: 2 dimes or 1 quarter?")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(False)}</div>', a="the top line", slide="Circle the shorter line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(9)}</div> {SBOX} cubes', a="9 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Which is <b>longer</b>?{choices(["a crayon", "a skipping rope"])}', a="a skipping rope", slide="Which is longer: a crayon or a skipping rope?"),
+             high=dict(q=f'Order the lengths, longest first: 6 cubes, 10 cubes, 8 cubes<p class="big">{SBOX}, {SBOX}, {SBOX}</p>', a="10, 8, 6 cubes", slide="Order the lengths, longest first: 6 cubes, 10 cubes, 8 cubes")),
     ],
     prereq=[
         dict(q=f'What is this shape called? <div class="vis">{pic(PENT, 90, "purple", write=False)}</div>{choices(["pentagon", "hexagon"])}', a="pentagon", slide="What is this shape called? pentagon or hexagon?"),

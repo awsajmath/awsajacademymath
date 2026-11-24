@@ -29,7 +29,7 @@ L = dict(
              high=dict(q=f'<p class="big">467 + 285 = {SBOX}</p>', a="752", slide="467 + 285 = ___")),
         dict(low=dict(q=f'<p class="big">15 ÷ 3 = {SBOX}</p>', a="5", slide="15 ÷ 3 = ___"),
              high=dict(q=f'<p class="big">42 ÷ 6 = {SBOX}</p>', a="7", slide="42 ÷ 6 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+        dict(low=dict(q=f'Quarter past 6.<p class="big">6:{SBOX}</p>', a="15", slide="Quarter past 6 = 6:___"),
              high=dict(q=f'Quarter to 3.<p class="big">2:{SBOX}</p>', a="45", slide="Quarter to 3 = 2:___")),
     ],
     prereq=[

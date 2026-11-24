@@ -32,7 +32,7 @@ L = dict(
         dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([13, 8])}', a="13", slide="Which is bigger: 13 or 8?"),
              high=dict(q=f'Circle the <b>biggest</b> number.{choices([19, 9, 16])}', a="19", slide="Which is biggest: 19, 9 or 16?")),
         dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
-             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "tri_down", "circle")}</div>', a="the upside-down triangle (2nd shape)", slide="Circle the triangle.")),
+             high=dict(q=f'Circle the <b>big</b> triangle.<div class="vis">{wshapes("tri_s", "square", "tri")}</div>', a="the big triangle (3rd shape)", slide="Circle the big triangle.")),
         dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(120, 210)}</div>', a="the top line", slide="Circle the shorter line."),
              high=dict(q=f'Circle the <b>longest</b> line.<div class="vis">{wlines(140, 90, 200)}</div>', a="the bottom line", slide="Circle the longest line.")),
     ],

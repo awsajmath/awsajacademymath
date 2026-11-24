@@ -37,7 +37,7 @@ L = dict(
              high=dict(q=f'<p class="big">300 + 50 + 2 = {SBOX}</p>', a="352", slide="300 + 50 + 2 = ___")),
         dict(low=dict(q=f'<p class="big">43 + 25 = {SBOX}</p>', a="68", slide="43 + 25 = ___"),
              high=dict(q=f'<p class="big">57 + 36 = {SBOX}</p>', a="93", slide="57 + 36 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+        dict(low=dict(q=f'Half past 3 is 3:{SBOX}', a="30", slide="Half past 3 is 3:___"),
              high=dict(q=f'Quarter past 10 is 10:{SBOX}', a="15", slide="Quarter past 10 is 10:___")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([5, 1, 1])}</div><p class="big">{SBOX}¢</p>', a="7¢", slide="A nickel and 2 pennies. How much?"),
              high=dict(q=f'How much?<div class="vis">{coins([10, 10, 5, 1])}</div><p class="big">{SBOX}¢</p>', a="26¢", slide="2 dimes, a nickel and a penny. How much?")),

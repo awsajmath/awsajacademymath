@@ -172,8 +172,8 @@ L = dict(
              high=dict(q=f'<p class="big">23 + 10 = {SBOX}</p>', a="33", slide="23 + 10 = ___")),
         dict(low=dict(q=f'What day comes after <b>Wednesday</b>?{choices(["Thursday", "Tuesday"])}', a="Thursday", slide="What day comes after Wednesday? Thursday or Tuesday?"),
              high=dict(q=f'3 hours after 9 o’clock is<p class="big">{SBOX} o’clock</p>', a="12 o’clock", slide="3 hours after 9 o’clock is ___ o’clock")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(4)}</div> {SBOX} cubes', a="4 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a palm tree", "a chair"])}', a="a palm tree", slide="Which is taller: a palm tree or a chair?"),
+             high=dict(q=f'Ribbon 11 cubes, rope 9 cubes, string 13 cubes. Which is the <b>shortest</b>?{choices(["ribbon", "rope", "string"])}', a="the rope (9 cubes)", slide="Ribbon 11 cubes, rope 9 cubes, string 13 cubes. Which is the shortest?")),
     ],
     prereq=[
         dict(q=f'What is this shape called? <div class="vis">{circle_pic()}</div>{choices(["circle", "square", "triangle"])}', a="circle", slide="What is this shape called? circle, square or triangle?"),

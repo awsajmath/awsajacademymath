@@ -57,16 +57,16 @@ L = dict(
     ican="I can count the vertices of a 2D shape.",
     ccss="1.G.A.1",
     wrm="WRM Year 2 · Autumn Block 3 · Step 3",
-    warm_domains=["Number", "Money", "Subtract", "Length"],
+    warm_domains=["Number", "Money", "Subtract", "Data"],
     warm=[
         dict(low=dict(q=f'What comes next?<p class="big">68, 69, {SBOX}</p>', a="70", slide="What comes next? 68, 69, ___"),
              high=dict(q=f'Count in 2s.<p class="big">14, 16, 18, {SBOX}</p>', a="20", slide="Count in 2s: 14, 16, 18, ___")),
         dict(low=dict(q=f'Which coin is worth more?{choices(["a nickel", "a quarter"])}', a="a quarter", slide="Which coin is worth more: a nickel or a quarter?"),
              high=dict(q=f'1 dime and 3 pennies =<p class="big">{SBOX} cents</p>', a="13", slide="1 dime and 3 pennies = ___ cents")),
-        dict(low=dict(q=f'<p class="big">8 − 3 = {SBOX}</p>', a="5", slide="8 − 3 = ___"),
+        dict(low=dict(q=f'<p class="big">9 − 4 = {SBOX}</p>', a="5", slide="9 − 4 = ___"),
              high=dict(q=f'<p class="big">67 − 20 = {SBOX}</p>', a="47", slide="67 − 20 = ___")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
+        dict(low=dict(q=f'Pet vote: cat 4, fish 6, bird 3. Which has the <b>fewest</b> votes?{choices(["cat", "fish", "bird"])}', a="bird (3 votes)", slide="Pet vote: cat 4, fish 6, bird 3. Which has the fewest votes?"),
+             high=dict(q=f'Colour vote. Which colour has the <b>most</b>? {SBOX}<p>red, blue, red, green, red, blue, red, green, blue</p>', a="red (4 red, 3 blue, 2 green)", slide="Colour vote: red, blue, red, green, red, blue, red, green, blue. Which colour has the most?")),
     ],
     prereq=[
         dict(q=f'Count the sides. <div class="vis">{pic(RECT, 110, "green", write=False)}</div> {SBOX}', a="4", slide="Count the sides of the rectangle."),
@@ -135,7 +135,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> circle or dot each vertex as you count. Look for hidden vertices on stars and arrows. A shape has the same number of sides and vertices.</div>
 <h4>Key model</h4><p>A shape card: circle each vertex (red rings), or put a dot on each one like Mo, then count the marks.</p>
 <h4>Avoid</h4><p>Saying only “corner”. Use vertex (one) and vertices (more than one). Do not name a shape and guess the number: count.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, money, subtract, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, money, subtract, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count sides: a rectangle has 4.</li><li>Name a shape: hexagon.</li><li>Know what a side is: the red line is a side.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting sides is not secure, stay there first. Vertex counting uses the same mark-as-you-count habit: run the WR TA pre-teach on non-standard shapes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex</b> = where two sides meet</li><li><b>vertices</b> = more than one vertex</li><li><b>side</b> = a straight edge</li></ul>

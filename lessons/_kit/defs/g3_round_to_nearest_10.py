@@ -31,7 +31,7 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["3/7", "6/7"])}', a="6/7", slide="Which is bigger: 3/7 or 6/7?"),
              high=dict(q=f'<p class="big">2 − 3/4 = {SBOX}</p>', a="1 1/4", slide="2 − 3/4 = ___")),
-        dict(low=dict(q=f'How many sides does a pentagon have?<p class="big">{SBOX}</p>', a="5", slide="How many sides does a pentagon have?"),
+        dict(low=dict(q=f'How many sides does an octagon have?<p class="big">{SBOX}</p>', a="8", slide="How many sides does an octagon have?"),
              high=dict(q=f'How many corners in all: 2 triangles and 2 squares?<p class="big">{SBOX}</p>', a="14", slide="How many corners in all: 2 triangles and 2 squares?")),
         dict(low=dict(q=f'<p class="big">4 × 9 = {SBOX}</p>', a="36", slide="4 × 9 = ___"),
              high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),

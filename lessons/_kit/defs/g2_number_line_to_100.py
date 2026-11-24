@@ -20,13 +20,13 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 1 · Step 3",
     warm_domains=["Fractions", "Shapes", "Multiply", "Time"],
     warm=[
-        dict(low=dict(q=f'1 whole = {SBOX} halves', a="2", slide="1 whole = ___ halves"),
-             high=dict(q=f'1 half = {SBOX} quarters', a="2", slide="1 half = ___ quarters")),
-        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
-             high=dict(q=f'A cuboid has {SBOX} faces.', a="6", slide="A cuboid has ___ faces.")),
+        dict(low=dict(q=f'2 quarters = {SBOX} half', a="1", slide="2 quarters = ___ half"),
+             high=dict(q=f'Half of 14 = {SBOX}', a="7", slide="Half of 14 = ___")),
+        dict(low=dict(q=f'A shape with 4 sides is a…{choices(["triangle", "quadrilateral"])}', a="quadrilateral", slide="A shape with 4 sides is a triangle or a quadrilateral?"),
+             high=dict(q=f'A sphere has {SBOX} flat faces.', a="0", slide="A sphere has ___ flat faces.")),
         dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
              high=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">1 day = {SBOX} hours</p>', a="24", slide="1 day = ___ hours"),
+        dict(low=dict(q=f'<p class="big">1 week = {SBOX} days</p>', a="7", slide="1 week = ___ days"),
              high=dict(q=f'Quarter to 4 is 3:{SBOX}', a="45", slide="Quarter to 4 is 3:___")),
     ],
     prereq=[
@@ -118,7 +118,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p><h4>Support</h4><p>Keep a large 0 to 100 number line visible, and 10 rods to show each interval is 10.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper square cut into quarters, a box and a clock on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper square cut into quarters, 14 counters, a ball and a clock on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s.", say="“40, 50, 60… what comes next?”", ell="Choral count in 10s with a hand jump for each ten.",
         tier2="Count along 10 rods, touching each one.", watch="Saying 61 (counting in 1s). Response: “Jump a whole ten: 60, 70.”",

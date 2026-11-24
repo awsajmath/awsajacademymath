@@ -28,10 +28,10 @@ L = dict(
              high=dict(q=f'<p class="big">400 + 9 = {SBOX}</p>', a="409", slide="400 + 9 = ___")),
         dict(low=dict(q=f'<p class="big">8 + 5 = {SBOX}</p>', a="13", slide="8 + 5 = ___"),
              high=dict(q=f'<p class="big">26 + 7 = {SBOX}</p>', a="33", slide="26 + 7 = ___")),
-        dict(low=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides."),
+        dict(low=dict(q=f'A shape with 5 sides is a…{choices(["square", "pentagon"])}', a="pentagon", slide="A shape with 5 sides is a square or a pentagon?"),
              high=dict(q=f'A cube has {SBOX} faces.', a="6", slide="A cube has ___ faces.")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'An apple is about…{choices(["100 g", "100 kg"])}', a="100 g", slide="An apple is about 100 g or 100 kg?")),
+        dict(low=dict(q=f'A camel is about 500 {SBOX}. g or kg?', a="kg", slide="A camel is about 500 ___. g or kg?"),
+             high=dict(q=f'An apple is about…{choices(["1 g", "100 g", "100 kg"])}', a="100 g", slide="An apple is about 1 g, 100 g or 100 kg?")),
     ],
     prereq=[
         dict(q=f'Count in 3s.<p class="big">3, 6, 9, {SBOX}</p>', a="12", slide="Count in 3s: 3, 6, 9, ___"),

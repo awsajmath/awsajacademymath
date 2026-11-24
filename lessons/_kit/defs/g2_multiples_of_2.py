@@ -42,7 +42,7 @@ L = dict(
              high=dict(q=f'<p class="big">68 + 27 = {SBOX}</p>', a="95", slide="68 + 27 = ___")),
         dict(low=dict(q=f'Half past 9 is 9:{SBOX}', a="30", slide="Half past 9 is 9:___"),
              high=dict(q=f'Quarter to 5 is 4:{SBOX}', a="45", slide="Quarter to 5 is 4:___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+        dict(low=dict(q=f'A ruler is 30 {SBOX} long. cm or m?', a="cm", slide="A ruler is 30 ___ long. cm or m?"),
              high=dict(q=f'Circle the best guess. A bed is about…{choices(["2 cm", "2 m", "20 m"])}', a="2 m", slide="A bed is about 2 cm, 2 m or 20 m long?")),
     ],
     prereq=[

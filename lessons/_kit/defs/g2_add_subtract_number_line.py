@@ -27,14 +27,14 @@ L = dict(
     wrm="Custom CCSS lesson · #28",
     warm_domains=["Fractions", "Time", "Multiply", "Mass"],
     warm=[
-        dict(low=dict(q=f'4 quarters = {SBOX} whole', a="1", slide="4 quarters = ___ whole"),
-             high=dict(q=f'1 whole = {SBOX} thirds', a="3", slide="1 whole = ___ thirds")),
+        dict(low=dict(q=f'3 thirds = {SBOX} whole', a="1", slide="3 thirds = ___ whole"),
+             high=dict(q=f'A quarter of 12 = {SBOX}', a="3", slide="A quarter of 12 = ___")),
         dict(low=dict(q=f'Half past 10 is 10:{SBOX}', a="30", slide="Half past 10 is 10:___"),
              high=dict(q=f'Quarter to 12 is 11:{SBOX}', a="45", slide="Quarter to 12 is 11:___")),
         dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
              high=dict(q=f'<p class="big">4 × 7 = {SBOX}</p>', a="28", slide="4 × 7 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'A school bag is about…{choices(["3 g", "3 kg"])}', a="3 kg", slide="A school bag is about 3 g or 3 kg?")),
+        dict(low=dict(q=f'Which is <b>heavier</b>?{choices(["5 kg", "50 g"])}', a="5 kg", slide="Which is heavier: 5 kg or 50 g?"),
+             high=dict(q=f'A school bag is about…{choices(["3 g", "3 kg", "300 kg"])}', a="3 kg", slide="A school bag is about 3 g, 3 kg or 300 kg?")),
     ],
     prereq=[
         dict(q=f'Count on in 10s.<p class="big">24, 34, 44, {SBOX}</p>', a="54", slide="Count on in 10s: 24, 34, 44, ___"),
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p><h4>Support</h4><p>Rods and cubes on the tables; a hundred square to check each jump of 10.</p>
 <h4>SPED access (EE.2.MD.6: use a number line to add one more unit)</h4><p>Access version: jumps of +1 and +10 only, on a floor number line or a number path. Students step one more each time and say where they land.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper strip cut into thirds and a 1 kg bag on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper strip cut into thirds, 12 counters and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 10s from a number that is not a ten.", say="“24, 34, 44… what comes next? What stays the same?”", ell="Choral count with a hand jump for each ten.",
         tier2="Finger on 24 on the hundred square; move down one row each time.", watch="Saying 45 (adding 1). Response: “The ones digit stays 4. Only the tens change.”",

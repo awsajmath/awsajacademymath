@@ -25,7 +25,7 @@ L = dict(
              high=dict(q=f'2 quarters, 1 dime and 3 pennies.<p class="big">{SBOX} ¢</p>', a="63¢", slide="2 quarters, 1 dime and 3 pennies = ___ cents")),
         dict(low=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___"),
              high=dict(q=f'<p class="big">7 × 6 = {SBOX}</p>', a="42", slide="7 × 6 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+        dict(low=dict(q=f'Half past 5.<p class="big">5:{SBOX}</p>', a="30", slide="Half past 5 = 5:___"),
              high=dict(q=f'Quarter to 8.<p class="big">7:{SBOX}</p>', a="45", slide="Quarter to 8 = 7:___")),
     ],
     prereq=[
@@ -102,7 +102,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, place value counters and an H | T | O chart on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips and real coins.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have fraction strips, real coins and a clock face.")
 L["learn_guide"] = _gd(point="Each part's value depends on its column: hundreds, tens, ones.", ell="Pre-teach 3 words only: value, place value, place holder. Point to each column and say its value.",
                        student="“There are ___ hundreds, ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: put base 10 into H | T | O columns before reading. Keep the chart visible.")

@@ -25,7 +25,7 @@ L = dict(
              high=dict(q=f'<p class="big">3 − 1/4 = {SBOX}</p>', a="2 3/4", slide="3 − 1/4 = ___")),
         dict(low=dict(q=f'A pencil is 18 cm. A pen is 13 cm. How much longer is the pencil?<p class="big">{SBOX} cm</p>', a="5 cm", slide="A pencil is 18 cm. A pen is 13 cm. How much longer is the pencil? ___ cm"),
              high=dict(q=f'A rope is 90 cm. Ali cuts off 36 cm. How long is it now?<p class="big">{SBOX} cm</p>', a="54 cm", slide="A rope is 90 cm. Ali cuts off 36 cm. How long is it now? ___ cm")),
-        dict(low=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___"),
+        dict(low=dict(q=f'<p class="big">5 × 9 = {SBOX}</p>', a="45", slide="5 × 9 = ___"),
              high=dict(q=f'<p class="big">56 ÷ 7 = {SBOX}</p>', a="8", slide="56 ÷ 7 = ___")),
         dict(low=dict(q=f'Chart: red 9, blue 15. How many more chose blue?<p class="big">{SBOX}</p>', a="6", slide="Chart: red 9, blue 15. How many more chose blue?"),
              high=dict(q=f'Chart: red 9, blue 15, yellow 7. How many in all?<p class="big">{SBOX}</p>', a="31", slide="Chart: red 9, blue 15, yellow 7. How many in all?")),

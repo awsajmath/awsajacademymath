@@ -103,10 +103,10 @@ L = dict(
              high=dict(q=f'<p class="big">1 more than 399 = {SBOX}</p>', a="400", slide="1 more than 399 = ___")),
         dict(low=dict(q=f'<p class="big">8 + 4 = {SBOX}</p>', a="12", slide="8 + 4 = ___"),
              high=dict(q=f'<p class="big">46 + 30 = {SBOX}</p>', a="76", slide="46 + 30 = ___")),
-        dict(low=dict(q=f'A pentagon has {SBOX} vertices.', a="5", slide="A pentagon has ___ vertices."),
-             high=dict(q=f'A cube has {SBOX} edges.', a="12", slide="A cube has ___ edges.")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'A pencil is about…{choices(["5 g", "5 kg"])}', a="5 g", slide="A pencil is about 5 g or 5 kg?")),
+        dict(low=dict(q=f'A rectangle has {SBOX} vertices.', a="4", slide="A rectangle has ___ vertices."),
+             high=dict(q=f'A triangle-based pyramid has {SBOX} edges.', a="6", slide="A triangle-based pyramid has ___ edges.")),
+        dict(low=dict(q=f'A spoon is about 30 {SBOX}. g or kg?', a="g", slide="A spoon is about 30 ___. g or kg?"),
+             high=dict(q=f'Which is the <b>lightest</b>?{choices(["2 kg", "20 g", "200 g"])}', a="20 g", slide="Which is the lightest: 2 kg, 20 g or 200 g?")),
     ],
     prereq=[
         dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
@@ -198,7 +198,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 4 = ___.” “___ × 4 = ___.” “4 is double 2, so ___ × 4 is double ___ × 2.”</p><h4>Support</h4><p>Keep counters and cubes on the tables to build groups of 4 and arrays.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a cube and a 1 kg bag on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a pyramid shape and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on in 4s from 4.", say="“4, 8, 12… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 12 comes ___.”",

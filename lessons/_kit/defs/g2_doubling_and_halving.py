@@ -188,7 +188,7 @@ L = dict(
              high=dict(q=f'<p class="big">100 more than 860 = {SBOX}</p>', a="960", slide="100 more than 860 = ___")),
         dict(low=dict(q=f'<p class="big">57 − 23 = {SBOX}</p>', a="34", slide="57 − 23 = ___"),
              high=dict(q=f'<p class="big">70 − 34 = {SBOX}</p>', a="36", slide="70 − 34 = ___")),
-        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+        dict(low=dict(q=f'<p class="big">1 hour after 11 o’clock is {SBOX} o’clock</p>', a="12", slide="1 hour after 11 o’clock is ___ o’clock"),
              high=dict(q=f'Quarter past 4 is 4:{SBOX}', a="15", slide="Quarter past 4 is 4:___")),
         dict(low=dict(q=f'A dime and 4 pennies = {SBOX}¢', a="14¢", slide="A dime and 4 pennies = ___¢"),
              high=dict(q=f'A quarter, a dime and 3 pennies = {SBOX}¢', a="38¢", slide="A quarter, a dime and 3 pennies = ___¢")),

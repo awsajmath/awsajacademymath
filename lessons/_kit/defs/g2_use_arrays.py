@@ -37,7 +37,7 @@ L = dict(
              high=dict(q=f'<p class="big">10 more than 295 = {SBOX}</p>', a="305", slide="10 more than 295 = ___")),
         dict(low=dict(q=f'<p class="big">78 − 35 = {SBOX}</p>', a="43", slide="78 − 35 = ___"),
              high=dict(q=f'<p class="big">91 − 46 = {SBOX}</p>', a="45", slide="91 − 46 = ___")),
-        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+        dict(low=dict(q=f'A quadrilateral has {SBOX} sides.', a="4", slide="A quadrilateral has ___ sides."),
              high=dict(q=f'A cuboid has {SBOX} edges.', a="12", slide="A cuboid has ___ edges.")),
         dict(low=dict(q=f'How much?<div class="vis">{coins([10, 10, 1])}</div><p class="big">{SBOX}¢</p>', a="21¢", slide="2 dimes and a penny. How much?"),
              high=dict(q=f'How much?<div class="vis">{coins([25, 25, 10, 5])}</div><p class="big">{SBOX}¢</p>', a="65¢", slide="2 quarters, a dime and a nickel. How much?")),

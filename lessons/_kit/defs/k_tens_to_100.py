@@ -40,7 +40,7 @@ L = dict(
              high=dict(q=f'<b>1 less</b> than 60 is<p class="big">{SBOX}</p>', a="59", slide="1 less than 60 is ___")),
         dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([14, 41])}', a="14", slide="Which is smaller: 14 or 41?"),
              high=dict(q=f'Circle the <b>biggest</b> number.{choices([24, 42, 22])}', a="42", slide="Which is biggest: 24, 42 or 22?")),
-        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{svg.shapes_row()}</div>', a="the square", slide="Circle the square."),
+        dict(low=dict(q=f'Circle the <b>big</b> square.<div class="vis">{wshapes("square_s", "tri", "square")}</div>', a="the big square (3rd shape)", slide="Circle the big square."),
              high=dict(q=f'Circle the <b>2</b> circles.<div class="vis">{wshapes("circle", "square", "circle_s")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 circles.")),
         dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(5, 3)}</div>', a="the 2nd tower", slide="Circle the shorter tower."),
              high=dict(q=f'Circle the <b>2</b> towers that are the same height.<div class="vis">{wtowers(3, 5, 3)}</div>', a="the 1st and 3rd towers", slide="Circle the 2 towers that are the same height.")),

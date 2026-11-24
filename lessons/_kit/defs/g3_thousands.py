@@ -24,7 +24,7 @@ L = dict(
              high=dict(q=f'The minute hand points to 4. It is<p class="big">6:{SBOX}</p>', a="20", slide="The minute hand points to 4. It is 6:___")),
         dict(low=dict(q=f'<p class="big">5 × 6 = {SBOX}</p>', a="30", slide="5 × 6 = ___"),
              high=dict(q=f'<p class="big">9 × 7 = {SBOX}</p>', a="63", slide="9 × 7 = ___")),
-        dict(low=dict(q=f'How many sides does a quadrilateral have?<p class="big">{SBOX}</p>', a="4", slide="How many sides does a quadrilateral have?"),
+        dict(low=dict(q=f'How many edges does a cube have?<p class="big">{SBOX}</p>', a="12", slide="How many edges does a cube have?"),
              high=dict(q=f'How many sides in all: 1 triangle and 2 hexagons?<p class="big">{SBOX}</p>', a="15", slide="How many sides in all: 1 triangle and 2 hexagons?")),
     ],
     prereq=[
@@ -112,7 +112,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.”</p><h4>Support</h4><p>Keep 100 place value counters, ten frames and a thousand cube on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face and shape cards.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock face, shape cards and a cube.")
 L["learn_guide"] = _gd(point="1,000 is 10 hundreds. A thousand cube is 10 times bigger than a hundred flat.", ell="Pre-teach 3 words only: thousand, multiple of 1,000, comma. Say each word, students repeat, point to the cube.",
                        student="“1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill a ten frame with ten 100-counters and put a thousand cube beside it. Keep both visible all lesson.")

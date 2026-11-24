@@ -27,6 +27,10 @@ def _wshape(kind, x):
         return f'<polygon points="{x},12 {x+64},12 {x+32},68" {_ST}/>', 64
     if kind == "tri_thin":
         return f'<polygon points="{x+6},8 {x+44},72 {x},72" {_ST}/>', 44
+    if kind == "tri_s":
+        return f'<polygon points="{x+19},36 {x+38},68 {x},68" {_ST}/>', 38
+    if kind == "rect_tall":
+        return f'<rect x="{x}" y="6" width="38" height="68" {_ST}/>', 38
     raise ValueError(kind)
 
 
@@ -45,6 +49,16 @@ def wlines(*lens):
     body = "".join(f'<line x1="10" y1="{14+i*26}" x2="{10+n}" y2="{14+i*26}" stroke="#222" stroke-width="7" '
                    f'stroke-linecap="round"/>' for i, n in enumerate(lens))
     return svg._svg(max(lens) + 20, 28 + (len(lens) - 1) * 26, body)
+
+
+def wpencils(*lens):
+    """Pencils stacked top to bottom, all starting at the same place, to compare length (lens in px, tip included)."""
+    body = ""
+    for i, n in enumerate(lens):
+        y = 5 + i * 24
+        body += (f'<rect x="8" y="{y}" width="{n-18}" height="14" fill="#f2c300" stroke="#222" stroke-width="1.5"/>'
+                 f'<polygon points="{8+n-18},{y} {8+n},{y+7} {8+n-18},{y+14}" fill="#f4d9a6" stroke="#222" stroke-width="1.5"/>')
+    return svg._svg(max(lens) + 16, 24 + (len(lens) - 1) * 24, body)
 
 
 def wtowers(*hs, s=15, gap=30):
@@ -153,7 +167,7 @@ L = dict(
              high=dict(q=f'Circle the <b>smallest</b> number.{choices([9, 4, 6])}', a="4", slide="Which is smallest: 9, 4 or 6?")),
         dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
              high=dict(q=f'Circle the <b>2</b> triangles.<div class="vis">{wshapes("tri_down", "circle", "tri")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 triangles.")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> line.<div class="vis">{wlines(100, 190)}</div>', a="the top line", slide="Circle the shorter line."),
+        dict(low=dict(q=f'Circle the <b>shorter</b> pencil.<div class="vis">{wpencils(190, 110)}</div>', a="the bottom pencil", slide="Circle the shorter pencil."),
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(150, 150, 210)}</div>', a="the top and middle lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[

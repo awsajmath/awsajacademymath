@@ -24,7 +24,7 @@ L = dict(
              high=dict(q=f'Tomorrow is <b>Friday</b>. What day is today?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Tomorrow is Friday. What day is today? Thursday or Saturday?")),
         dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓"),
              high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗</p>', a="✗ (5 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a camel", "a cat"])}', a="a camel", slide="Which is taller: a camel or a cat?"),
              high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
         dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
              high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),

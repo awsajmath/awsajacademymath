@@ -21,7 +21,7 @@ L = dict(
         dict(low=dict(q=f'Which coin is worth 5 cents?{choices(["a nickel", "a dime"])}', a="a nickel", slide="Which coin is worth 5 cents: a nickel or a dime?"),
              high=dict(q=f'2 nickels =<p class="big">{SBOX} cents</p>', a="10", slide="2 nickels = ___ cents")),
         dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(6)}</div> {SBOX} cubes', a="6 cubes", slide="How many cubes long is the pencil?")),
+             high=dict(q=f'Put a bus, a pen and a table in order, shortest first. Which is in the <b>middle</b>?{choices(["a bus", "a pen", "a table"])}', a="a table (pen, table, bus)", slide="Put a bus, a pen and a table in order, shortest first. Which is in the middle?")),
         dict(low=dict(q=f'Circle the <b>triangle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
              high=dict(q=f'A square has {SBOX} corners.', a="4", slide="A square has ___ corners.")),
     ],

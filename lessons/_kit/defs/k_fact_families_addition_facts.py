@@ -27,7 +27,7 @@ L = dict(
              high=dict(q=f'Fill the gap.<p class="big">6, {SBOX}, 8, 9</p>', a="7", slide="6, ___, 8, 9")),
         dict(low=dict(q=f'Circle the number <b>nine</b>.{choices([6, 9, 2])}', a="9", slide="Which number is nine: 6, 9 or 2?"),
              high=dict(q=f'Circle the number <b>fourteen</b>.{choices([40, 14, 4])}', a="14", slide="Which number is fourteen: 40, 14 or 4?")),
-        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{svg.shapes_row()}</div>', a="the circle", slide="Circle the circle."),
+        dict(low=dict(q=f'Circle the <b>small</b> triangle.<div class="vis">{wshapes("tri", "square", "tri_s")}</div>', a="the small triangle (3rd shape)", slide="Circle the small triangle."),
              high=dict(q=f'Circle the shape that is <b>not</b> a triangle.<div class="vis">{wshapes("tri", "square", "tri_down")}</div>', a="the square (2nd shape)", slide="Circle the shape that is not a triangle.")),
         dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(2, 4)}</div>', a="the 1st tower", slide="Circle the shorter tower."),
              high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(5, 3, 4)}</div>', a="the 2nd tower", slide="Circle the shortest tower.")),

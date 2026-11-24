@@ -22,12 +22,12 @@ L = dict(
     warm=[
         dict(low=dict(q=f'<p class="big">4 nickels = {SBOX}¢</p>', a="20¢", slide="4 nickels = ___¢"),
              high=dict(q=f'<p class="big">$1 = {SBOX} quarters</p>', a="4", slide="$1 = ___ quarters")),
-        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
-             high=dict(q=f'A cylinder has {SBOX} flat faces.', a="2", slide="A cylinder has ___ flat faces.")),
+        dict(low=dict(q=f'A shape with 6 sides is a…{choices(["pentagon", "hexagon"])}', a="hexagon", slide="A shape with 6 sides is a pentagon or a hexagon?"),
+             high=dict(q=f'A cone has {SBOX} flat face.', a="1", slide="A cone has ___ flat face.")),
         dict(low=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___"),
              high=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___")),
-        dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
-             high=dict(q=f'A chair is about…{choices(["5 g", "5 kg"])}', a="5 kg", slide="A chair is about 5 g or 5 kg?")),
+        dict(low=dict(q=f'Which is <b>lighter</b>?{choices(["2 kg", "200 g"])}', a="200 g", slide="Which is lighter: 2 kg or 200 g?"),
+             high=dict(q=f'Order from <b>lightest</b>: 4 kg, 40 g, 400 g<p class="big">{SBOX}, {SBOX}, {SBOX}</p>', a="40 g, 400 g, 4 kg", slide="Order from lightest: 4 kg, 40 g, 400 g")),
     ],
     prereq=[
         dict(q=f'<p class="big">Half of 10 = {SBOX}</p>', a="5", slide="Half of 10 = ___"),
@@ -120,7 +120,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway between ___ and ___ is ___.” “___ is more / less than halfway, so it is closer to ___.”</p><h4>Support</h4><p>Keep a big 0 to 1,000 line with 500 in red, and 100 flats, on display.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, a can (cylinder) and a 1 kg bag on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins, a cone shape and a 1 kg bag on the table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Halve a small number.", say="“Half of 10? Share 10 into 2 equal groups.”", ell="Frame: “Half of 10 is ___.”", tier2="Split 10 cubes into two equal towers.",
         watch="Answering 2 or 20. Response: “Half means 2 equal parts. How many in each?”"),
