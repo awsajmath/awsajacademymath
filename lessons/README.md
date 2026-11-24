@@ -258,7 +258,7 @@ Tim's rules for every student sheet (24 Nov). Build to them, and check every she
 10. **Exit ticket:** self-check reads "I can do this." and "I need more practice." The exit ticket takes at most half a page; the other half of that page is practice.
 11. **Page caps:** PK4 2 pages, K 4, G1 to G5 5. Problems that don't fit go on a second PDF called "Extra Practice", and at the end of the presentation as an "Extra Practice" section.
 12. **Spaced warm-ups (Corbett 5-a-day model):** warm-ups mix strands and come from last week, last month and last term (tagged by standard); most carry a clear picture, number line, bar model, shape, clock or model, drawn as our own, never copied; short command-verb questions, lots of blank space, one problem per box.
-13. **Language:** one standard math word bank and sentence frames across grades (simple, ELL and SPED friendly, accurate), US spelling everywhere (PK4 too), Arabic key words under key terms on sheets and slides, and in teacher wording where it helps.
+13. **Language:** one standard math word bank and sentence frames across grades (simple, ELL and SPED friendly, accurate), US spelling everywhere (PK4 too), Arabic key words under key terms on sheets and slides, and in teacher wording where it helps. Arabic is for key words only, never sentences; each Arabic word has an English-letter version (transliteration) beside it, e.g. كسر (kasr), for students who cannot read Arabic script.
 14. **Questions:** when a design point is unclear, ask Tim, and record the question and his answer here.
 
 Answers so far: "twice as tall" read as taller boxes, not yet confirmed.
