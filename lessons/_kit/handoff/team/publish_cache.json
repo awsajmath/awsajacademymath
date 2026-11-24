@@ -1,11 +1,9 @@
 {
  "G4_Multiples": {
-  "hash": "4bbde9eb79526c97d2a8aed27e2b0a297d57df7058b196e39aa9b673826ce212",
-  "pass": false,
-  "reasons": [
-   "fraction: 15 slash fraction(s) (slides: \"1/4\" in \",000. ___ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/\"; slides: \"1/6\" in \"__ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/4 ○ 3/8\" ...)"
-  ],
-  "checked": "2026-11-24 20:51"
+  "hash": "8233d7ef82510ad7ce7e1dab81954956d2e79d18bd46aeb077369399b0724480",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:08"
  },
  "G1_10s_and_1s_on_the_number_line_to_100": {
   "hash": "1630275c49cc674a8c3a0e078d212dae2e39600c4059402c1768ef9bb09e4ee6",
@@ -2161,5 +2159,11 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 23:07"
+ },
+ "G4_Multiply_2digit_by_2digit": {
+  "hash": "a0dc1c52a51ec502026191bda96864aec29094a5eac8b9b91139e1a88b55845d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:08"
  }
 }
