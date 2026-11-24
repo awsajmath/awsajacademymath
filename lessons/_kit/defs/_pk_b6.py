@@ -483,3 +483,78 @@ def castle(s=240):
             f'<line x1="{x0+w*0.5}" y1="{y0-s*0.08}" x2="{x0+w*0.5}" y2="{4}" stroke="{INK}" stroke-width="2.5"/>'
             f'<polygon points="{x0+w*0.5},{4} {x0+w*0.5+s*0.12},{4+s*0.04} {x0+w*0.5},{4+s*0.08}" fill="{RED}" stroke="{INK}" stroke-width="1.5"/>')
     return svg._svg(w + 8, y0 + h + ry + 6, body)
+
+
+# ---------- patterns ----------
+def _stamp(cx, cy, h):
+    """a stamping foot (a boot) with little lines under it."""
+    return (f'<path d="M{cx-h*0.25},{cy-h*0.75} L{cx+h*0.1},{cy-h*0.75} L{cx+h*0.1},{cy+h*0.1} L{cx+h*0.62},{cy+h*0.18} '
+            f'Q{cx+h*0.75},{cy+h*0.42} {cx+h*0.55},{cy+h*0.5} L{cx-h*0.3},{cy+h*0.5} Z" fill="#7b4bb7" stroke="{INK}" stroke-width="2.6" stroke-linejoin="round"/>'
+            + "".join(f'<line x1="{cx-h*0.4+i*h*0.4}" y1="{cy+h*0.68}" x2="{cx-h*0.5+i*h*0.4}" y2="{cy+h*0.9}" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>' for i in range(3)))
+
+
+def _head(cx, cy, h):
+    """a child with both hands on their head."""
+    return (f'<circle cx="{cx}" cy="{cy-h*0.35}" r="{h*0.3}" fill="#f2c9a0" stroke="{INK}" stroke-width="2.4"/>'
+            f'<rect x="{cx-h*0.25}" y="{cy}" width="{h*0.5}" height="{h*0.75}" rx="{h*0.1}" fill="{BLU}" stroke="{INK}" stroke-width="2.4"/>'
+            f'<path d="M{cx-h*0.25},{cy+h*0.1} L{cx-h*0.55},{cy-h*0.3} L{cx-h*0.25},{cy-h*0.62}" fill="none" stroke="{BLU}" stroke-width="{h*0.12}" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M{cx+h*0.25},{cy+h*0.1} L{cx+h*0.55},{cy-h*0.3} L{cx+h*0.25},{cy-h*0.62}" fill="none" stroke="{BLU}" stroke-width="{h*0.12}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def _apic(kind, cx, cy, s, col=None):
+    from defs._pk_b2 import apic
+    if kind == "stamp": return _stamp(cx, cy, s / 2)
+    if kind == "head": return _head(cx, cy, s / 2)
+    return apic(kind, cx, cy, s, COL.get(col, col) if col else None)
+
+
+def acts(kinds, s=80, gap=14, blanks=0, ring=0, cols=None):
+    """picture cards in a row (an action or object pattern), then dashed empty cards with a ?; ring = how many cards
+    at the start to loop round (the part that repeats)."""
+    c = s + 18
+    cols = cols or [None] * len(kinds)
+    body = ""
+    if ring:
+        body += f'<rect x="2" y="2" width="{ring*(c+gap)-gap+8}" height="{c+8}" rx="16" fill="#fff3c4" stroke="#e0a400" stroke-width="3.5"/>'
+    for i, (k, cl) in enumerate(zip(kinds, cols)):
+        x = 6 + i * (c + gap)
+        body += f'<rect x="{x}" y="6" width="{c}" height="{c}" rx="12" fill="#fbfbfb" stroke="#777" stroke-width="2.4"/>' + _apic(k, x + c / 2, 6 + c / 2, s, cl)
+    for j in range(blanks):
+        x = 6 + (len(kinds) + j) * (c + gap)
+        body += (f'<rect x="{x}" y="6" width="{c}" height="{c}" rx="12" fill="#f4f8fd" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+                 f'<text x="{x+c/2}" y="{6+c*0.7}" {_F} font-size="{c*0.55}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+    n = len(kinds) + blanks
+    return svg._svg(12 + n * (c + gap) - gap, c + 12, body)
+
+
+def beads(cols, s=46, gap=10, blanks=0, q=True, amp=None):
+    """beads threaded on a wavy string; blanks = dashed empty beads at the end (to color or draw)."""
+    n = len(cols) + blanks
+    amp = s * 0.45 if amp is None else amp
+    W = 12 + n * (s + gap) + s
+    H = s + 2 * amp + 12
+    pts = [(6 + s / 2 + i * (s + gap), H / 2 + (amp if i % 2 else -amp)) for i in range(n)]
+    d = f"M4,{H/2} " + " ".join(f"L{x:.1f},{y:.1f}" for x, y in pts) + f" L{W-4},{H/2}"
+    body = f'<path d="{d}" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>'
+    for i, (x, y) in enumerate(pts):
+        if i < len(cols):
+            body += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s/2}" fill="{COL.get(cols[i], cols[i])}" stroke="{INK}" stroke-width="2.4"/>'
+                     f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s*0.1}" fill="#fff" stroke="{INK}" stroke-width="1.2"/>')
+        else:
+            body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{s/2}" fill="#f4f8fd" stroke="{BLU}" stroke-width="3" stroke-dasharray="6 5"/>'
+            if q:
+                body += f'<text x="{x:.1f}" y="{y+s*0.2:.1f}" {_F} font-size="{s*0.55}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
+    return svg._svg(W, H, body)
+
+
+def objs(kinds, s=70, gap=14, blanks=0, cols=None, q=True):
+    """objects in a line (a pattern), then dashed empty boxes with a ?."""
+    cols = cols or [None] * len(kinds)
+    body = "".join(_item(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s, c) for i, (k, c) in enumerate(zip(kinds, cols)))
+    for j in range(blanks):
+        x = 4 + (len(kinds) + j) * (s + gap)
+        body += f'<rect x="{x}" y="4" width="{s}" height="{s}" rx="10" fill="#f4f8fd" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+        if q:
+            body += f'<text x="{x+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
+    n = len(kinds) + blanks
+    return svg._svg(8 + n * (s + gap) - gap, s + 8, body)
