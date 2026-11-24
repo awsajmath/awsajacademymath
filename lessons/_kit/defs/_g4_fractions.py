@@ -6,7 +6,7 @@ import math
 import svg
 from defs.g4_recognise_equivalent_fractions import _box, _frac, _fw, row, F, BLUE, ORANGE
 
-__all__ = ["eqm", "pies", "barsm", "says", "bottles", "row", "col", "BLUE", "ORANGE"]
+__all__ = ["eqm", "pies", "barsm", "says", "bottles", "row", "col", "split_bars", "fline", "BLUE", "ORANGE"]
 
 RING = ORANGE
 
@@ -169,3 +169,40 @@ def col(*svgs, gap=10):
         y += h + gap
     out = svg._svg(round(W), round(y - gap), parts)
     return out.replace('<svg ', '<svg data-write="1" ', 1) if any('data-write' in x for x in svgs) else out
+
+
+def split_bars(d, k, s, w=320, h=46, shade_bottom=True, gap=14):
+    """Two bars of the same length: the top one in d parts with k shaded; the bottom one the same with every part
+    split by dashed lines into s smaller parts (shaded the same, or blank for students to shade)."""
+    body, x0 = "", 6
+    cw = w / d
+    for r in range(2):
+        y = 6 + r * (h + gap)
+        for i in range(d):
+            fill = BLUE if i < k and (r == 0 or shade_bottom) else "white"
+            body += f'<rect x="{x0 + i*cw:.1f}" y="{y}" width="{cw:.1f}" height="{h}" fill="{fill}" stroke="#222" stroke-width="2.5"/>'
+            if r == 1:
+                for j in range(1, s):
+                    xx = x0 + i * cw + j * cw / s
+                    body += f'<line x1="{xx:.1f}" y1="{y}" x2="{xx:.1f}" y2="{y + h}" stroke="#222" stroke-width="1.6" stroke-dasharray="5 4"/>'
+    s_ = svg._svg(w + 2 * x0, 2 * h + gap + 12, body)
+    return s_ if shade_bottom else s_.replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def fline(d, split=1, w=460, fs=28, label_split=False):
+    """A 0 to 1 number line in d equal steps, labelled with stacked fractions below; each step is cut by small
+    dashed ticks into `split` smaller steps (blue) for students to count."""
+    x0, x1, y = 24, 24 + w, 40
+    body = f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="#222" stroke-width="3"/>'
+    for i in range(d * split + 1):
+        x = x0 + w * i / (d * split)
+        if i % split == 0:
+            body += f'<line x1="{x:.1f}" y1="{y - 16}" x2="{x:.1f}" y2="{y + 16}" stroke="#222" stroke-width="3"/>'
+            j = i // split
+            if j == 0 or j == d:
+                body += f'<text x="{x:.1f}" y="{y + 22 + fs * 1.15 + fs * 0.4:.1f}" font-family="{F}" font-size="{fs + 4}" font-weight="700" text-anchor="middle">{j // d}</text>'
+            else:
+                body += _frac(x, y + 22 + fs * 1.15, j, d, fs)
+        else:
+            body += f'<line x1="{x:.1f}" y1="{y - 10}" x2="{x:.1f}" y2="{y + 10}" stroke="#1f6fb2" stroke-width="2.5" stroke-dasharray="4 3"/>'
+    return svg._svg(x1 + 24, round(y + 22 + fs * 2.3 + 8), body)

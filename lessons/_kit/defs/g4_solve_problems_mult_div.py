@@ -1,0 +1,184 @@
+"""G4 · Solve problems with multiplication and division.
+Sources: WRM Y5 Spring Block 1 (Multiplication and division B) Step 11 teaching slides, worksheet, TA pre-teach,
+answers, and its Guide D teaching guide (Curriculum Hub). Word problems are shortened for SPED/ELL and every one
+has a bar model (or equal groups) drawn as svg, with the calculation and answer boxes under it."""
+import svg
+from lessons import SBOX, lines, choices, _gd
+from defs._g4_fractions import eqm, says, col, row
+from defs._g4_problems import S, DEC, bar_model, groups, steps, BLUE, LORANGE
+
+ANS = lambda unit: f'<p class="frame" style="line-height:10mm">Answer: {SBOX} {unit}</p>'
+
+
+
+OP = choices(["×", "÷"])
+
+
+L = dict(
+    id="G4_Solve_problems_mult_and_div", warm_h=30, check_h=50,
+    tools=["grid", "multchart", "counters", "pvchart"],
+    grade="Grade 4",
+    title="Solve problems with multiplication and division",
+    ican="I can choose × or ÷ to solve a word problem and explain my answer.",
+    ccss="4.OA.A.2, 4.OA.A.3",
+    wrm="WRM Year 5 · Spring Block 1 · Step 11",
+    warm_domains=["Times", "Divide", "Multiply", "Subtract"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
+             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
+        dict(low=dict(q=f'<p class="big">35 ÷ 5 = {SBOX}</p>', a="7", slide="35 ÷ 5 = ___"),
+             high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
+        dict(low=dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___"),
+             high=dict(q=f'<p class="big">214 × 4 = {SBOX}</p>', a="856", slide="214 × 4 = ___")),
+        dict(low=dict(q=f'<p class="big">90 − 37 = {SBOX}</p>', a="53", slide="90 − 37 = ___"),
+             high=dict(q=f'<p class="big">500 − 263 = {SBOX}</p>', a="237", slide="500 − 263 = ___")),
+    ],
+    prereq=[
+        dict(q=f'4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷.{OP}', a="× (4 × 6 = 24 sweets)",
+             slide="4 bags, 6 sweets in each bag. How many sweets? × or ÷?"),
+        dict(q=f'<p class="big">84 ÷ 4 = {SBOX}</p>', a="21", slide="84 ÷ 4 = ___"),
+        dict(q=f'<p class="frame">26 ÷ 4 = {SBOX} r {SBOX}</p>', a="6 r 2", slide="26 ÷ 4 = ___ r ___"),
+    ],
+    intro=dict(
+        vocab=[("operation", "the sign you choose: ×, ÷, + or −"), ("remainder", "the amount left over"),
+               ("altogether", "the total, all together")],
+        svg=col(row(bar_model(["6", "6", "6", "6"], "?", "4 groups", w=420), eqm(["×  find the total"], fs=30), gap=20),
+                row(bar_model(["?", "?", "?", "?"], "24", "share into 4", w=420), eqm(["÷  share or group"], fs=30), gap=20), gap=20),
+        rule="Equal groups, find the total: multiply. Share or group a total: divide. Then answer the question in a sentence.",
+        stem="I know ___ and ___, so I will ___ (× or ÷).",
+    ),
+    ido=[
+        dict(wide=True, prompt="A rugby team has 15 players. There are 32 teams. How many players are there altogether?",
+             svg=bar_model(["15", "15", "15", "…", "15"], "?", "32 teams"),
+             work=S("15 × 32 = □") + ANS("players"), a="15 × 32 = 480 players",
+             notes="READ it twice. SAY: 'What do I know? 15 players in each team, 32 teams. Equal groups, find the total: multiply.' Draw the bar: one box per team. Work it out: 15 × 30 = 450, 15 × 2 = 30, 450 + 30 = 480. Say the stem: 'I know 15 and 32, so I will multiply.'"),
+        dict(prompt="480 players. 378 players scored a point. How many players scored 0 points?",
+             svg=bar_model(["378", "?"], "480", fills=[BLUE, LORANGE]),
+             work=S("480 − 378 = □") + ANS("players"), a="480 − 378 = 102 players",
+             notes="SAY: 'This is step 2. First I found 480. Now the bar has two parts: 378 scored, the rest did not.' Point to the ?: 'Part unknown, so subtract.' 480 − 378 = 102. 'First I multiplied, then I subtracted.'"),
+        dict(prompt="Ron puts 4 sweets in each party bag. He has 615 sweets. How many bags can he fill?",
+             svg=bar_model(["4", "4", "4", "…", "4", "3"], "615", None, fills=[BLUE] * 5 + [LORANGE]),
+             work=S("615 ÷ 4 = □ r □") + ANS("bags"), a="615 ÷ 4 = 153 r 3, so 153 bags (3 sweets left over)",
+             notes="SAY: 'A total, put into groups of 4: divide.' Short division: 615 ÷ 4 = 153 r 3. THINK ALOUD: 'What does the 3 mean? 3 sweets left over. A bag needs 4, so they cannot fill another bag.' Answer: 153 bags."),
+    ],
+    wedo=[
+        dict(prompt="Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?",
+             svg=bar_model(["6", "6", "6", "…", "6", "?"], "735", None, fills=[BLUE] * 5 + [LORANGE]),
+             work=S("735 ÷ 6 = □ r □", "□ full boxes, □ left over"),
+             a="735 ÷ 6 = 122 r 3: 122 full boxes, 3 pencils left over",
+             notes="ASK: 'Total or groups? We know the total and the group size, so divide.' Partners do the short division. 'Which number is the full boxes? Which is left over?'"),
+        dict(prompt="150 people come to a party. Each table seats 8 people. How many tables are needed?",
+             svg=bar_model(["8", "8", "8", "…", "8", "?"], "150", None, fills=[BLUE] * 5 + [LORANGE]),
+             work=S("150 ÷ 8 = □ r □", "□ tables"),
+             a="150 ÷ 8 = 18 r 6, so 19 tables",
+             notes="ASK: 'Where do the last 6 people sit?' They need another table. 'Needed means everyone has a seat, so round up.' 19 tables."),
+        dict(prompt="A pack has 6 bottles. A box holds 3 packs. A shop orders 24 boxes. How many bottles?",
+             svg=bar_model(["6", "6", "6"], "1 box = ?", None),
+             work=S("6 × 3 = □ bottles in 1 box", "□ × 24 = □"),
+             a="6 × 3 = 18, 18 × 24 = 432 bottles",
+             notes="ASK: 'What must we find first?' The bottles in one box: 6 × 3 = 18. 'Then?' 18 × 24 = 432. Partners say: 'First I ___, then I ___.'"),
+        dict(prompt="Mrs Rose buys 13 packs of 5 crayons. She puts 8 crayons in each pot. How many pots does she need?",
+             svg=bar_model(["5", "5", "5", "…", "5"], "?", "13 packs"),
+             work=S("13 × 5 = □", "□ ÷ 8 = □ r □", "□ pots"),
+             a="13 × 5 = 65, 65 ÷ 8 = 8 r 1, so 9 pots",
+             notes="Cold call: 'Step 1?' 13 × 5 = 65 crayons. 'Step 2?' 65 ÷ 8 = 8 r 1. 'Does the last crayon need a pot?' Yes: 9 pots."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="7 boxes of 24 eggs. How many eggs?",
+             svg=bar_model(["24"] * 7, "?", "7 boxes"),
+             work=S("24 × 7 = □") + ANS("eggs"), a="24 × 7 = 168 eggs"),
+        dict(stars=1, prompt="4 children share 96 stickers. How many each?",
+             svg=bar_model(["?", "?", "?", "?"], "96", "4 children"),
+             work=S("96 ÷ 4 = □") + ANS("stickers"), a="96 ÷ 4 = 24 stickers"),
+        dict(stars=1, prompt="47 apples. A bag holds 5. How many full bags?",
+             svg=groups(47, 5, r=7, max_row=10),
+             work=S("47 ÷ 5 = □ r □") + ANS("full bags"), a="47 ÷ 5 = 9 r 2, so 9 full bags"),
+        dict(stars=2, prompt="30 children. A car takes 4. How many cars are needed?",
+             svg=groups(30, 4, r=8),
+             work=S("30 ÷ 4 = □ r □") + ANS("cars"), a="30 ÷ 4 = 7 r 2, so 8 cars"),
+        dict(stars=2, prompt="8 boxes of 25 pens. 64 are sold. How many are left?",
+             work=S("8 × 25 = □", "□ − 64 = □") + ANS("pens"), a="8 × 25 = 200, 200 − 64 = 136 pens"),
+        dict(stars=2, prompt="243 notebooks. A pack has 5. How many packs are needed?",
+             work=S("243 ÷ 5 = □ r □") + ANS("packs"), a="243 ÷ 5 = 48 r 3, so 49 packs"),
+        dict(stars=3, prompt="Amir and 3 friends share 60 cards. Amir is wrong. Why?",
+             svg=says("Amir", ["60 ÷ 3 = 20 each"], w=300, fs=26),
+             work=lines(2), a="4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20."),
+        dict(stars=3, prompt="A box of 6 cakes costs $4. Sara needs 40 cakes. Cost?",
+             work=S("40 ÷ 6 = □ r □", "□ boxes", "□ × $4 = $□"),
+             a="40 ÷ 6 = 6 r 4, so 7 boxes. 7 × $4 = $28"),
+    ],
+    exit=[
+        dict(wide=True, prompt="259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?",
+             work=S("259 ÷ 8 = □ r □", "□ tables", "□ empty seats") + "", a="259 ÷ 8 = 32 r 3, so 33 tables. 8 − 3 = 5 empty seats."),
+        dict(wide=True, prompt="6 packs of 24 stickers are shared between 3 people. How many stickers does each person get?",
+             work=S("6 × 24 = □", "□ ÷ 3 = □") + ANS("stickers"), a="6 × 24 = 144, 144 ÷ 3 = 48 stickers each"),
+    ],
+)
+
+# ---------- Guide D (Y5 Spr B1 Step 11), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 11 · Solve problems with multiplication and division"
+L["guide_url"] = "https://drive.google.com/file/d/1UzbTDgQ5nGo5ztHNhUBoG8M2qyihDcQc/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A word problem tells us which operation to use: multiply to find a total from equal groups, divide to share or group. Then read the story to explain the answer: “I know ___ and ___, so I need to ___ (× or ÷). The remainder means ___.”</p>
+<div class="dnm"><b>Do not miss:</b> choose × or ÷ from the structure, then answer the real question. 153 r 3 is not an answer: say what it means (153 bags, 3 sweets left).</div>
+<h4>Key model</h4><p>The bar model: whole known and parts unknown, divide; one part repeated, multiply. A Know → Operation → Answer plan for 2-step problems.</p>
+<h4>Avoid</h4><p>Do not re-teach column × or short ÷ from scratch. Teach the choice.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, multiply, subtract.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Choose × from a story (4 bags of 6).</li><li>Short division: 84 ÷ 4 = 21.</li><li>Division with a remainder: 26 ÷ 4 = 6 r 2.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot yet choose × or ÷ from a story, run the TA pre-teach first: “What do you know? What operation is needed?” before any calculating. Use small numbers (60 ÷ 4) first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = the sign you choose: ×, ÷, + or −</li><li><b>remainder</b> = the amount left over</li><li><b>altogether</b> = the total</li></ul>
+<h4>Teacher words</h4><ul><li>“What do you know? What must you find?”</li><li>“Which operation is needed, multiply or divide? Why?”</li><li>“In a two-step problem, what must you find first?”</li><li>“There is a remainder. What does it mean here?”</li></ul>
+<h4>Routine</h4><p>Read it, draw the bar, say the structure, solve it, answer in a sentence. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Underline the numbers and the question.</li><li>“What do I know? What must I find?”</li><li>Draw the bar. Choose × for a total, ÷ to share or group.</li><li>Two steps: what comes first?</li><li>Calculate, then say what the answer (and remainder) means.</li></ol>
+<h4>Watch for</h4><ul><li><b>Chooses the wrong operation:</b> “Are we finding a total, or sharing / grouping?” Draw the bar first.</li><li><b>Stops at 153 r 3:</b> “153 what? What is the 3?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A says what we know, partner B chooses the operation and says why. Swap for step 2.</p>
+<h4>Watch for</h4><ul><li><b>Drops the remainder when everyone must be seated (150 ÷ 8 → 18 tables):</b> “Where do the last 6 people sit?” Round up.</li><li><b>Wrong order in a 2-step problem:</b> “What must you find first?”</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Is this multiply or divide?” Then explain.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a times table square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: choose the operation, calculate, answer the question. Leave the ★★★ problems (Amir, cake prices) until single-step choosing is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>259 people, 8 per table: 33 tables, 5 empty seats. Shows: chooses ÷, rounds up, interprets the remainder.</li><li>6 packs of 24 shared by 3: 144 ÷ 3 = 48. Shows: plans a 2-step problem (× then ÷) in order.</li></ul>
+<h4>Show call</h4><p>Show Amir's method: “60 ÷ 3 = 20.” “Whose method works? What is wrong?” (4 people share, not 3.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“I know ___ and ___, so I will ___ (× or ÷).”</p><h4>Support</h4><p>Times table square, place value counters, × and ÷ operation cards.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Equal groups, find the total: multiply.", say="“Are we finding a total or sharing?”", ell="Point to the × card or the ÷ card before speaking.",
+        stuck="Gate: if students cannot choose, run the TA pre-teach before the main lesson."),
+    _gd(point="Short division is secure.", say="“How many 4s in 8 tens? In 4 ones?”", tier2="Place value counters in a chart: share 84 into 4 rows."),
+    _gd(point="Division with a remainder.", say="“How many 4s in 26? How many are left?”", tier2="Draw 26 dots and ring groups of 4.", watch="Writing 6 r 3 or 7 r 2."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Read the structure: equal groups and a total unknown means ×; a total shared or grouped means ÷. Then answer the question in words.",
+                       ell="Pre-teach 3 words only: operation, remainder, altogether. Say each word, students repeat, point to the bar.",
+                       student="“I know ___ and ___, so I will ___ (× or ÷).” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: draw the bar and show where the ? is before any calculation. Keep it visible.")
+for p, g in zip(L["ido"], [
+    _gd(point="Equal groups, total unknown: multiply. 15 × 32 = 480.", say="“What do you know? What must you find?”", student="“I know 15 and 32, so I will multiply.”",
+        ell="Underline the numbers and the question; point to each part of the bar.", watch="Adding 15 + 32."),
+    _gd(point="Step 2: a part is unknown, so subtract. 480 − 378 = 102.", say="“In a two-step problem, what must you find first?”", student="“First I multiplied, then I subtracted.”",
+        tier2="Keep step 1 on the board beside step 2."),
+    _gd(point="Group a total: divide, then interpret the remainder. 615 ÷ 4 = 153 r 3, so 153 bags.", say="“There is a remainder. What does it mean here?”",
+        student="“There are 3 left over, so Ron can fill 153 bags.”", watch="Writing 153 r 3 as the answer, or 154 bags."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Full boxes and left over: 122 full boxes, 3 left.", say="“Which number is the full boxes? Which is left over?”", ell="Partners point to each box in the answer and read it aloud."),
+    _gd(point="Needed means round up: 19 tables.", say="“Where do the last 6 people sit?”", watch="Answering 18 tables (drops the remainder).", tier2="Draw the last table with 6 people and 2 empty seats."),
+    _gd(point="Two steps: × then ×. 6 × 3 = 18, 18 × 24 = 432.", say="“What must we find first?”", student="“First I found one box, then I multiplied by 24.”", watch="Multiplying 6 × 24 and stopping."),
+    _gd(point="Two steps: × then ÷, then round up: 9 pots.", say="“Does the last crayon need a pot?”", stuck="Forced choice: “8 pots or 9 pots?” then explain."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Equal groups, total unknown: 24 × 7 = 168.", tier2="Times table square; partition 20 × 7 and 4 × 7."),
+    _gd(point="Share equally: 96 ÷ 4 = 24.", watch="Multiplying 96 × 4."),
+    _gd(point="Full bags: 47 ÷ 5 = 9 r 2, answer 9.", tier2="Count the full rings in the picture.", watch="Answering 10 bags."),
+    _gd(point="★★ Needed: round up, 8 cars.", watch="Answering 7 cars (2 children left behind)."),
+    _gd(point="★★ Two steps: × then −. 200 − 64 = 136.", student="“First I multiplied, then I subtracted.”", watch="Stopping at 200."),
+    _gd(point="★★ The school needs every notebook: round up, 49 packs.", watch="Answering 48 packs."),
+    _gd(point="★★★ Amir divided by 3, but 4 people share.", student="“Amir is wrong. Amir and 3 friends is 4 people, so 60 ÷ 4 = 15.”",
+        reveals="Reads who is sharing. Skip if overloaded."),
+    _gd(point="★★★ Three steps: ÷, round up, then × the price: $28.", stuck="Draw 7 boxes of 6 cakes.", reveals="Multi-step planning. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="259 ÷ 8 = 32 r 3: 33 tables, 5 empty seats.", reveals="Chooses ÷, rounds up, interprets the remainder."),
+    _gd(point="6 × 24 = 144, 144 ÷ 3 = 48.", reveals="Plans a 2-step problem (× then ÷) in order. Students who stop at 144 need the planner tomorrow."),
+]): p["guide"] = g
