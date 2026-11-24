@@ -175,6 +175,10 @@ CALC_RE = re.compile(r'(?<![\d,.$])' + NUM_RX + r'\s*[+\u2212-]\s*' + NUM_RX + r
 WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subtraction))\b[^.?=]*?(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d(?!\s*=\s*\d)', re.I)
 
 
+# PK4: warm-up and check pictures are the whole task for 4-year-olds, so they get far more height
+PK_CSS = ('body.pk { --wpic: 26mm; } body.pk[data-level="1"] { --wpic: 22mm; } body.pk[data-level="2"] { --wpic: 18mm; }'
+          ' body.pk .p1.t2 { --wpic: 18mm; } body.pk .p1.t3 { --wpic: 16mm; }')
+
 def needs_grid(html):
     """A plain multi-digit addition or subtraction to work out (both numbers 2+ digits, answer to write): give it a grid."""
     if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return False
@@ -354,7 +358,8 @@ def build_html(L):
     ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div><div class="row">{ex}</div>'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}</style></head><body>'
+    pk = L.get('grade') == 'PK4'; pk_css = PK_CSS if pk else ''; pk_cls = ' class="pk"' if pk else ''
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
