@@ -15,7 +15,7 @@ def mult():
 
 
 def rows_of(word="rows"):
-    return frame(f'There are {BOX} {word} of {BOX}.')
+    return frame(f'{BOX} {word} of {BOX}')
 
 
 def add(k):
@@ -46,23 +46,23 @@ L = dict(
         stem="There are ___ rows of ___. There are ___ columns of ___. ___ × ___ = ___ and ___ × ___ = ___.",
     ),
     ido=[
-        dict(prompt="Tiny makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
+        dict(wide=True, prompt="Tiny makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
              work=rows_of("rows") + add(3) + mult(), a="3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15",
              notes="DO: Sweep a hand across each row. SAY: 'A row goes across.' ASK: 'How many rows?' (3). 'How many in each row?' (5). Write 5 + 5 + 5 = 15. SAY: '3 rows of 5. 3 × 5 = 15.'"),
-        dict(prompt="Now read the columns.", svg=arr(3, 5, r=13, gap=38, lines="cols"),
+        dict(wide=True, prompt="Now read the columns.", svg=arr(3, 5, r=13, gap=38, lines="cols"),
              work=rows_of("columns") + add(5) + mult(), a="5 columns of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15",
              notes="DO: Sweep a hand down each column. SAY: 'A column goes down.' ASK: 'How many columns? How many in each?' Write 3 + 3 + 3 + 3 + 3 = 15. SAY: '5 columns of 3. 5 × 3 = 15.' ASK: 'Same counters. Same total?' (Yes: 3 × 5 = 5 × 3.)"),
     ],
     wedo=[
-        dict(prompt="Write two multiplications for the array.", svg=arr(3, 4, r=13, gap=38, color=GRN),
-             work=frame(f'{BOX} rows of {BOX}: {BOX} × {BOX} = {BOX}') + frame(f'{BOX} columns of {BOX}: {BOX} × {BOX} = {BOX}'),
+        dict(wide=True, prompt="Write two multiplications for the array.", svg=arr(3, 4, r=13, gap=38, color=GRN),
+             work=frame(f'{BOX} rows of {BOX}') + mult() + frame(f'{BOX} columns of {BOX}') + mult(),
              a="3 rows of 4: 3 × 4 = 12. 4 columns of 3: 4 × 3 = 12",
              notes="Partner A sweeps across and says the rows fact. Partner B sweeps down and says the columns fact. ASK: 'Are the totals the same?' (12 and 12.)"),
         dict(prompt="14 counters. Can you make 4 equal rows?", svg=scatter(14, w=320, h=120),
-             work=yes_no() + frame(f'I can make {BOX} rows of {BOX}.'), a="No (4 rows of 3 is 12, 2 left over). Yes: 2 rows of 7 or 7 rows of 2",
+             work=yes_no() + frame(f'{BOX} rows of {BOX}'), a="No (4 rows of 3 is 12, 2 left over). Yes: 2 rows of 7 or 7 rows of 2",
              notes="DO: Deal 14 counters into 4 rows: 4, 4, 3, 3. ASK: 'Are the rows equal?' (No.) SAY: 'Not every number of rows works. Every row must be the same.' Then find one that works together: 2 rows of 7."),
         dict(prompt="Draw an array for 2 × 6.", svg=WR(draw_box(300, 170)),
-             work=frame(f'There are {BOX} rows of {BOX}.') + frame(f'2 × 6 = {BOX}'), a="2 rows of 6. 2 × 6 = 12",
+             work=frame(f'{BOX} rows of {BOX}') + frame(f'2 × 6 = {BOX}'), a="2 rows of 6. 2 × 6 = 12",
              notes="SAY: '2 × 6: 2 rows of 6.' Draw the first row of 6 dots together, then the second row lined up under it. ASK: 'Is every row the same? Are the columns straight?'"),
         dict(prompt="Tiny says 5 × 5 = 24. What mistake has Tiny made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
              work=choices(["The rows are not equal.", "Tiny counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=1, prompt="Complete the number sentences.", svg=arr(2, 4, r=13, gap=38),
              work=add(4) + mult() + add(2) + mult(), a="2 + 2 + 2 + 2 = 8, 4 × 2 = 8. 4 + 4 = 8, 2 × 4 = 8"),
         dict(stars=2, prompt="Draw an array to show 5 × 3.", svg=WR(draw_box(260, 220)),
-             work=frame(f'There are {BOX} rows of {BOX}.') + frame(f'5 × 3 = {BOX}'), a="5 rows of 3. 5 × 3 = 15"),
+             work=frame(f'{BOX} rows of {BOX}') + frame(f'5 × 3 = {BOX}'), a="5 rows of 3. 5 × 3 = 15"),
         dict(stars=2, prompt="Draw an array to show 3 × 10. Write both facts.", svg=WR(draw_box(320, 200)),
              work=mult() + mult(), a="3 rows of 10. 3 × 10 = 30 and 10 × 3 = 30"),
         dict(stars=2, prompt="Circle the cards that match the array.",

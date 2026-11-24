@@ -1507,5 +1507,140 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-24 21:35"
+ },
+ "G3_Distributive_and_additive_area": {
+  "hash": "b9ae9f049a9e185c3d3e625ebd02703c5297fc1a436ed5470e0d26cd1681e726",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:36"
+ },
+ "G3_Patterns_on_the_multiplication_table": {
+  "hash": "098f4b60943305ee9a0e6c9643498f03403280606d5891485519b54e781b3dd2",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"1/4\" in \"1/4\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G3_Measure_and_estimate_mass_and_liquid_volume": {
+  "hash": "de5e34a66aab9ae1542803411e0b43d13a60a5f2503e35856a868885e5040b74",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Add_fractions_with_total_greater_than_1": {
+  "hash": "947bf53162abebca5128a59df7194438234fce03146b434f9c77d57d8a301b84",
+  "pass": false,
+  "reasons": [
+   "fraction: 133 slash fraction(s) (slides: \"2/3\" in \"STUDENTS: We find 2/3 + 5/6. SAY: “The total fills\"; slides: \"5/6\" in \"STUDENTS: We find 2/3 + 5/6. SAY: “The total fills 1 bar.\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Add_fractions_within_1": {
+  "hash": "8a32209a76789a4d9bfd4fe4f835c5632ee5a552dfe9a72a6b9d449cccfc1350",
+  "pass": false,
+  "reasons": [
+   "fraction: 117 slash fraction(s) (slides: \"1/3\" in \"STUDENTS: We find 1/3 + 1/6. SAY: “Cut each third i\"; slides: \"1/6\" in \"STUDENTS: We find 1/3 + 1/6. SAY: “Cut each third into 2.\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Add_tenths_and_hundredths": {
+  "hash": "9e7ae6bb4651e691bb9fc848f122a06bb6d304da0f7d218f850b353035d5b33f",
+  "pass": false,
+  "reasons": [
+   "fraction: 436 slash fraction(s) (slides: \"2/5\" in \"1,236 × 4 = 4 Fractions Find 2/5 of 30. 1 1 1 1 1 1 1 1 1 1 1\"; slides: \"2/5\" in \"3 1,236 × 4 = = 4,944 4 Find 2/5 of 30. 1 1 1 1 1 1 1 1 1 1 1\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Add_to_a_mixed_number": {
+  "hash": "aeb9918b91015396802a321be31d8085c912148d6768de1be0f85a08bc3c6a58",
+  "pass": false,
+  "reasons": [
+   "fraction: 72 slash fraction(s) (slides: \"3/5\" in \"STUDENTS: We find 2 3/5 + 5. SAY: “5 is 5 wholes. Add\"; slides: \"3/5\" in \"wholes.” DO: 1. Partition: 2 3/5 = 2 + 3/5. 2. Add the wholes:\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Add_two_mixed_numbers": {
+  "hash": "06a17b1c0aca8acd64bdf0e1aa1ef990d9c8adc9677926bcff962d1501d5bcc5",
+  "pass": false,
+  "reasons": [
+   "fraction: 82 slash fraction(s) (slides: \"1/5\" in \"STUDENTS: We find 2 1/5 + 3 3/5. SAY: “2 wholes and 3\"; slides: \"3/5\" in \"STUDENTS: We find 2 1/5 + 3 3/5. SAY: “2 wholes and 3 wholes:\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G3_Partition_decimals": {
+  "hash": "c1a8403ac22ad6d634a7666ca2f1e0bdd8b2fb88aa8451299bd7e878f06e1a97",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Customary_length_and_weight": {
+  "hash": "64bc06acc50f715c596071740a057b090e7fdac88d195db58ff327bdfdc51d43",
+  "pass": false,
+  "reasons": [
+   "fraction: 12 slash fraction(s) (slides: \"3/5\" in \"y 3 cm. 6 cm 3 cm 4 Fractions 3/5 + 4/5 = Warm-up answers Cu\"; slides: \"4/5\" in \". 6 cm 3 cm 4 Fractions 3/5 + 4/5 = Warm-up answers Customar\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Decimal_sequences": {
+  "hash": "db6296b0bf493b621e38f0e62c3fc246fb0dfc9e7dcd01b4d3415157ec9f4c90",
+  "pass": false,
+  "reasons": [
+   "fraction: 5 slash fraction(s) (slides: \"3/4\" in \"Write or =: 3/4 ___ 5/8\"; slides: \"5/8\" in \"Write or =: 3/4 ___ 5/8\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Measurement_word_problems": {
+  "hash": "01e7bda5d49778bee18f3d1d46d867b8d47143e9469fb79e98592e83031ba4e9",
+  "pass": false,
+  "reasons": [
+   "fraction: 32 slash fraction(s) (slides: \"2/8\" in \"Multiply 6 × 7 = 2 Fractions 2/8 + 5/8 = 3 Subtract 1,000 − 3\"; slides: \"5/8\" in \"ly 6 × 7 = 2 Fractions 2/8 + 5/8 = 3 Subtract 1,000 − 365 =\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Multi_step_addition_and_subtraction_problems": {
+  "hash": "06c230aef8425ea82f574b45f25318496656faeaf122e5eefcf1288310d16f6e",
+  "pass": false,
+  "reasons": [
+   "fraction: 2 slash fraction(s) (slides: \"2/3\" in \"2/3 = ___ sixths\"; slides: \"4/6\" in \"4 sixths (4/6)\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Problem_solving_with_coordinates": {
+  "hash": "8573cfa7d58b66c1570f2439bd4ee10c7579f33a4c0672e74213b69bf5c8eed5",
+  "pass": false,
+  "reasons": [
+   "fraction: 14 slash fraction(s) (slides: \"7/10\" in \"oordinates. ( , ) 3 Fractions 7/10 − 3/10 = 7/10 − 3/10 = 4 Add\"; slides: \"3/10\" in \"tes. ( , ) 3 Fractions 7/10 − 3/10 = 7/10 − 3/10 = 4 Add and su\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G4_Read_and_plot_coordinates": {
+  "hash": "06c0ef19f9b9a230b3d7557fb3f8677c5df46043ba302a479c7e0f5be509c1ee",
+  "pass": false,
+  "reasons": [
+   "fraction: 14 slash fraction(s) (slides: \"3/8\" in \"Multiply 8 × 7 = 2 Fractions 3/8 + 2/8 = 3/8 + 2/8 = 3 Money\"; slides: \"2/8\" in \"ly 8 × 7 = 2 Fractions 3/8 + 2/8 = 3/8 + 2/8 = 3 Money QR 2.5\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Compare_and_order_denominator": {
+  "hash": "238a061d19bccaaf29ff035dc96bfdc7a40e9205e1a97b9ff41fe31a55d1fbeb",
+  "pass": false,
+  "reasons": [
+   "fraction: 96 slash fraction(s) (slides: \"2/3\" in \"STUDENTS: We compare 2/3 and 11/18. SAY: “Tiny says 11\"; slides: \"11/18\" in \"STUDENTS: We compare 2/3 and 11/18. SAY: “Tiny says 11 > 2. Are\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
  }
 }
