@@ -33,7 +33,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">⅓ of 27 = {BOX}</p>', a="9", slide="⅓ of 27 = ___"),
              high=dict(q=f'<p class="big">⅝ of 40 = {BOX}</p>', a="25", slide="⅝ of 40 = ___")),
         dict(low=dict(q=f'Write the point: across 4, up 1.<p class="big">( {SBOX} , {SBOX} )</p>', a="(4, 1)", slide="Write the point: across 4, up 1."),
-             high=dict(q=f'A point is on the x-axis at 7. Write it.<p class="big">( {SBOX} , {SBOX} )</p>', a="(7, 0)", slide="A point is on the x-axis at 7. Write its coordinates.")),
+             high=dict(q=f'A point is on the x-axis at 7. Write its coordinates.<p class="big">( {SBOX} , {SBOX} )</p>', a="(7, 0)", slide="A point is on the x-axis at 7. Write its coordinates.")),
     ],
     prereq=[
         dict(q=f'Continue the pattern.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Continue the pattern: 4, 8, 12, ___"),
@@ -43,7 +43,7 @@ L = dict(
     intro=dict(
         vocab=[("rule", "what we do each time, like add 3"), ("term", "one number in a pattern"),
                ("corresponding", "in the same place (the same column) in both patterns")],
-        svg=seq_table([("Add 3", [0, 3, 6, 9, 12]), ("Add 6", [0, 6, 12, 18, 24])], link="× 2"),
+        svg=seq_table([("Add 1", [0, 1, 2, 3, 4]), ("Add 2", [0, 2, 4, 6, 8])], link="× 2"),
         rule="Start at the first number. Use the rule again and again. Then compare the terms in the same column.",
         stem="Each B term is ___ times the A term.",
     ),
@@ -84,14 +84,14 @@ L = dict(
         dict(stars=1, prompt="Start at 0. The rule is Add 5. Write the next terms.",
              svg=T([("Add 5", [0, 5, 10, None, None])]), work="", a="15, 20"),
         dict(stars=1, prompt="Both start at 0. Fill in both patterns.",
-             svg=T([("Add 2", [0, None, None, None, None]), ("Add 6", [0, None, None, None, None])], link=""), work=TIMES("Add 2", "Add 6"),
-             a="0, 2, 4, 6, 8 · 0, 6, 12, 18, 24 · 3 times"),
+             svg=T([("Add 4", [0, None, None, None, None]), ("Add 12", [0, None, None, None, None])], link=""), work=TIMES("Add 4", "Add 12"),
+             a="0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times"),
         dict(stars=1, prompt="Compare the columns.",
              svg=T([("Add 5", [0, 5, 10, 15, 20]), ("Add 10", [0, 10, 20, 30, 40])], link=""), work=TIMES("Add 5", "Add 10"),
              a="2 times"),
         dict(stars=2, prompt="Find each rule. Then compare the columns.",
-             svg=T([(None, [0, 4, 8, 12, 16]), (None, [0, 8, 16, 24, 32])], link=""), work="",
-             a="Pattern A: Add 4. Pattern B: Add 8. Each B term is 2 times the A term."),
+             svg=T([(None, [0, 6, 12, 18, 24]), (None, [0, 12, 24, 36, 48])], link=""), work="",
+             a="Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term."),
         dict(stars=2, prompt="Tiny says each Add 9 term is 3 more than the Add 3 term. Is Tiny correct?",
              svg=T([("Add 3", [0, 3, 6, 9, 12]), ("Add 9", [0, 9, 18, 27, 36])]),
              work=f'{choices(["Yes", "No"])}<p class="frame">Each B term is {SBOX} times the A term.</p>',
@@ -100,7 +100,7 @@ L = dict(
              svg=T([("Cars: add 1", [0, 1, 2, None, None]), ("Wheels: add 4", [0, 4, None, None, None])], link="", hw=150),
              work=f'<p class="frame">Wheels = {SBOX} × cars</p>', a="Cars: 0, 1, 2, 3, 4 · Wheels: 0, 4, 8, 12, 16 · 4 times"),
         dict(stars=3, prompt="Pattern A: start at 0, add 7. Pattern B: start at 0, add 14. A term in pattern A is 35. What is the corresponding term in pattern B?",
-             svg=T([("Add 7", [0, 7, 14, "…", 35]), ("Add 14", [0, 14, 28, "…", None])]), work=f'<p class="frame">B term: {SBOX} × 35 = {SBOX}</p>',
+             svg=T([("Add 7", [0, 7, 14, "…", 35]), ("Add 14", [0, 14, 28, "…", None])], term_head=False, jumps=False), work=f'<p class="frame">B term: {SBOX} × 35 = {SBOX}</p>',
              a="70, because each B term is 2 times the A term: 2 × 35 = 70."),
         dict(stars=3, prompt="Pattern A is Add 2 from 0. Write a rule for pattern B so each B term is 4 times the A term.",
              svg=T([("Add 2", [0, 2, 4, 6, 8]), (None, [0, None, None, None, None])], link="× 4"), work="",
@@ -128,14 +128,14 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“What is the rule? Do it again and again.”</li><li>“Look down the column. What do you do to the blue term to get the red term?”</li><li>“Is it the same for every column? Check another one.”</li></ul>
 <h4>Routine</h4><p>Read the rule, start at 0, jump to fill the row, then compare down each column and say the stem. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>One rule, one pattern: add 3 from 0.</li><li>Two rules from 0: add 3 and add 6.</li><li>Compare down the columns: × 2.</li><li>Explain why: one jump of 6 is two jumps of 3.</li></ol>
-<h4>Watch for</h4><ul><li><b>Comparing along the row:</b> “Look down the column: 3 and 6, not 3 and 6 in the same row.”</li><li><b>“It is add 3” for the relationship:</b> check 9 and 18: 9 + 3 is not 18.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Comparing along the row:</b> “Look down the column: 3 with 6, 6 with 12. Not 3 with 6 along the top row.”</li><li><b>“It is add 3” for the relationship:</b> check 9 and 18: 9 + 3 is not 18.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A fills pattern A, partner B fills pattern B; together they compare columns. Stem: “Each term in pattern B is ___ times the term in pattern A.”</p>
 <h4>Watch for</h4><ul><li><b>Pattern A bigger (add 4 and add 2):</b> say both: “2 times” and “half”.</li><li><b>Money:</b> week 0 is the start with $0.</li></ul>
 <h4>If stuck</h4><p>Use the times chart: find the blue term and the red term in one row of the chart.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number line and times chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a pattern from a rule, and compare one column. Reduce or skip the ★★★ problems (no full table; make a rule) until filling and comparing are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 4 and add 8 from 0: 0, 4, 8, 12 and 0, 8, 16, 24. Shows: generates two patterns.</li><li>Each Add 8 term is 2 times the Add 4 term. Shows: compares corresponding terms.</li></ul>
-<h4>Show call</h4><p>Tiny's claim: “Each Add 9 term is 3 more than the Add 3 term.” “Check the column 6 and 18. Is it 3 more?”</p>""",
+<h4>Show call</h4><p>Add 5 and Add 15 from 0. Tiny's claim: “Each Add 15 term is 10 more than the Add 5 term.” “Check the column 10 and 30. Is it 10 more?” (No: 30 is 3 times 10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The rule is add ___.” · “Each term in pattern B is ___ times the term in pattern A.”</p><h4>Support</h4><p>Number line and times chart on the tables. Pattern A is always blue, pattern B always red.</p>""",
 }
@@ -184,9 +184,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Extend one pattern: add 5 from 0.", steps="1. Read the rule. 2. Add 5 to the last term. 3. Write it. 4. Repeat.",
         tell="“Add to the last number in the row. Check: does each jump say + 5?”", ell="Count aloud in 5s.",
         tier2="Hundred square or number line in 5s.", watch="Writing 11 (adding 1). Response: “The rule is add 5. 10 add 5 is 15.”"),
-    _gd(point="Fill two patterns and compare: × 3.", steps="1. Fill the blue row: add 2. 2. Fill the red row: add 6. 3. Look down a column. 4. Write the times number.",
-        tell="“Use the rule in each row's label. Compare down the columns, not along the row.”", ell="Say the stem before writing: “Each Add 6 term is ___ times…”",
-        tier2="Cover the red row until the blue row is done.", watch="Writing 4 (6 − 2). Response: “Is 18 four more than 6? Try times.”"),
+    _gd(point="Fill two patterns and compare: × 3.", steps="1. Fill the blue row: add 4. 2. Fill the red row: add 12. 3. Look down a column. 4. Write the times number.",
+        tell="“Use the rule in each row's label. Compare down the columns, not along the row.”", ell="Say the stem before writing: “Each Add 12 term is ___ times…”",
+        tier2="Cover the red row until the blue row is done. Count in 12s on the times chart.", watch="Writing 8 (12 − 4). Response: “Is 24 eight more than 8? Try times.”"),
     _gd(point="Compare a full table: Add 10 is 2 times Add 5.", steps="1. Pick a column. 2. Blue to red: times what? 3. Check another column. 4. Write it.",
         tell="“Look at 15 and 30. What times 15 is 30?”", ell="Frame: “___ is 2 times ___.”",
         tier2="Use the times chart to find 5 → 10 and 10 → 20.", watch="Writing 5 (10 − 5). Response: “Check 20 and 40: is 40 five more than 20?”"),

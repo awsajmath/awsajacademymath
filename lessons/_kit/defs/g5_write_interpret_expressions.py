@@ -32,7 +32,7 @@ L = dict(
              high=dict(q=f'<p class="big">⅜ of 40 = {BOX}</p>', a="15", slide="⅜ of 40 = ___")),
     ],
     prereq=[
-        dict(q=f'<p class="big">(8 + 7) × 2 = {SBOX}</p>', a="30", slide="(8 + 7) × 2 = ___"),
+        dict(q=f'<p class="big">(5 + 7) × 2 = {SBOX}</p>', a="24", slide="(5 + 7) × 2 = ___"),
         dict(q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
         dict(q=f'Which is “the sum of 4 and 5”?{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Which is “the sum of 4 and 5”?"),
     ],
@@ -77,7 +77,7 @@ L = dict(
         dict(stars=2, prompt="Which is larger? Do not work it out.",
              svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
              work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
-        dict(stars=3, prompt="Sam has 12 stickers. He gets 8 more. Then he shares them equally among 4 friends. Write one expression.",
+        dict(stars=3, prompt="Sam has 12 stickers. Sam gets 8 more. Then Sam shares them equally among 4 friends. Write one expression.",
              work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
         dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Fix the expression.",
              work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a grey card (outside). Bar models: one bar, and the same bar 3 times.</p>
 <h4>Standard</h4><p>CCSS 5.OA.A.2: write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, time, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (8 + 7) × 2 = 30.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (5 + 7) × 2 = 24.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if the operation words (sum, difference, product, double, share) are not secure, pre-teach a word-to-sign card before the lesson: add / sum / plus → +; subtract / difference / from → −; multiply / times / product / double → ×; divide / share / half → ÷.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>expression</b> = numbers and signs, no =</li><li><b>sum / product</b> = add / multiply</li><li><b>times as large</b> = that many of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What happens first? Put it in parentheses.”</li><li>“What happens then? It goes outside.”</li><li>“Do we need to work it out to compare?”</li><li>“How many of them are there?”</li></ul>
@@ -111,16 +111,16 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students may underline “then” in each prompt.</p>
 <h4>Skip if overloaded</h4><p>Protect: words to expression with ( ), and “n × ( ) is n times as large”. Reduce or skip: the sticker story and Tiny's error.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 × (9 + 6). Shows: writes the first step in parentheses and the second outside.</li><li>2 × (3,456 + 128) is 2 times as large. Shows: interprets without evaluating.</li></ul>
-<h4>Show call</h4><p>Show 2 × 8 + 7 beside 2 × (8 + 7). “Which one matches ‘add 8 and 7, then multiply by 2’? How do you know?”</p>""",
+<h4>Show call</h4><p>Show 4 × 7 + 2 beside 4 × (7 + 2). “Which one matches ‘add 7 and 2, then multiply by 4’? How do you know?” (4 × (7 + 2): the first step goes in parentheses.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, grey second step.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
 for p, g in zip(L["prereq"], [
     _gd(point="Parentheses first.", say="“What is inside the parentheses? Do that first.”",
-        ell="Cup two hands round 8 + 7 and say “parentheses first”.",
-        tier2="Two towers of 15 cubes (8 + 7 each).",
-        watch="8 + 14 = 22 (× first). Say: “Parentheses beat ×. What is 8 + 7?”"),
+        ell="Cup two hands round 5 + 7 and say “parentheses first”.",
+        tier2="Two towers of 12 cubes (5 + 7 each).",
+        watch="5 + 14 = 19 (× first). Say: “Parentheses beat ×. What is 5 + 7?”"),
     _gd(point="double = × 2.", ell="Gesture: two hands, the same amount in each.",
         tier2="Counters: 9 in each hand, then count all.",
         watch="Writing 11 (9 + 2). Say: “Double means two of them: 9 and 9.”"),

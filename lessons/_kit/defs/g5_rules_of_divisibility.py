@@ -68,9 +68,9 @@ L = dict(
              svg=row(digit_sum(63, fs=30), digit_sum(57, fs=30), gap=40),
              work=S("63: ÷ 9? □    57: ÷ 9? □"), a="6 + 3 = 9: 63 is divisible by 9. 5 + 7 = 12: 57 is not (57 ÷ 9 = 6 r 3).",
              notes="Partners add the digits. ASK: 'Is the digit sum divisible by 9?' 63 yes. 57: 12, no. 'But 12 is divisible by 3, so 57 is divisible by 3.'"),
-        dict(prompt="÷ 4: halve it. Is the answer even? Test 96 and 74.",
-             work=S("96 → half is □   even? □", "74 → half is □   even? □"), a="96 → 48, even: divisible by 4. 74 → 37, odd: not divisible by 4.",
-             notes="SAY: '4 = 2 × 2, so halve twice. Halve once and check the answer is even.' 96 → 48 even: yes. 74 → 37 odd: no."),
+        dict(prompt="÷ 4: halve it. Is the answer even? Test 92 and 74.",
+             work=S("92 → half is □   even? □", "74 → half is □   even? □"), a="92 → 46, even: divisible by 4. 74 → 37, odd: not divisible by 4.",
+             notes="SAY: '4 = 2 × 2, so halve twice. Halve once and check the answer is even.' 92 → 46 even: yes. 74 → 37 odd: no."),
         dict(prompt="Tiny says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
              work=yes_no() + lines(1), a="No. 6 is divisible by 2 but not by 4.",
              notes="ASK: 'Find an even number that is not divisible by 4.' 6, 10, 14. 'Divisible by 4 means divisible by 2. Not the other way.'"),
@@ -125,7 +125,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rules card on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: ones digit rules (2, 5, 10) and digit sum rules (3, 9). Leave the combined rules and ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>702: ÷3 ✓, ÷9 ✓ (digit sum 9), ÷6 ✓ (even and ÷3). Shows: digit sum and combining rules.</li><li>Every number ending in 4 is ÷4: false (14). Shows: no over-generalising.</li></ul>
-<h4>Show call</h4><p>Dora: “÷5 means ÷10.” “Find a number that shows she is wrong.” (15)</p>""",
+<h4>Show call</h4><p>Tiny says: “To test for 4, add the digits. 1 + 6 = 7, so 16 is not divisible by 4.” “Do you agree?” (No: 16 = 4 × 4. The digit sum works only for 3 and 9. For 4, halve and check for even.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A number is divisible by ___ if ___.” “If a number is divisible by ___ and ___, it is divisible by ___.”</p><h4>Support</h4><p>Rules card, hundred square, times table square.</p>""",
 }
@@ -171,9 +171,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Digit sum for 9: 63 yes, 57 no.", say="“Is the digit sum divisible by 9?”",
         ell="Partners say: “The digit sum is ___, so ___.”", tier2="Times table square: is 12 in the 9 row?",
         watch="Saying 57 is ÷9 because it is ÷3. “Is 12 in the 9 times table?”"),
-    _gd(point="÷4: halve; even means yes. 96 yes, 74 no.", say="“Halve it. Is the answer even?”",
-        ell="Teach “halve” = divide by 2. Frame: “Half of 96 is 48. 48 is even.”",
-        tier2="Base 10: split 96 into two equal groups.",
+    _gd(point="÷4: halve; even means yes. 92 yes, 74 no.", say="“Halve it. Is the answer even?”",
+        ell="Teach “halve” = divide by 2. Frame: “Half of 92 is 46. 46 is even.”",
+        tier2="Base 10: split 92 into two equal groups.",
         watch="Saying 74 is ÷4 because it is even. “Halve it: 37. Even?”"),
     _gd(point="Rules go one way: ÷2 does not mean ÷4.", say="“Find an even number not divisible by 4.”",
         student="“I disagree. 6 is divisible by 2 but not by 4.”",

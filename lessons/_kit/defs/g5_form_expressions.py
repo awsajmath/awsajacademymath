@@ -179,7 +179,7 @@ L = dict(
         stem="___ cubes and ___ ones is ___x + ___.",
     ),
     ido=[
-        dict(prompt="Rosie is h cm tall. She grows 3 cm. Write her new height.", svg=bar([("h", 4, "#d6ecd0"), ("3", 1.4, "#f8cfca")], "", "new height"),
+        dict(prompt="Rosie is h cm tall. Rosie grows 3 cm. Write Rosie's new height.", svg=bar([("h", 4, "#d6ecd0"), ("3", 1.4, "#f8cfca")], "", "new height"),
              work=f'<p class="frame">New height = {WBOX}</p>', a="h + 3",
              notes="SAY: 'We do not know Rosie's height. We call it h. h is a number.' Point to the bar: 'h, then 3 more.' Write h + 3. SAY: '3 more than h is h + 3.'"),
         dict(prompt="Write the expression for the cubes.", svg=svg.stack(key("x"), cubes("xx111", "x"), gap=16), work=CO + EXPR,
@@ -187,7 +187,7 @@ L = dict(
              notes="DO: Point to the key: 'A cube is x. A red square is 1.' Count: 'x, x: 2 cubes is 2x.' Then the ones: '3 ones.' Write 2x + 3. SAY: 'The 2 in front tells how many x.'"),
     ],
     wedo=[
-        dict(prompt="Max has some frogs (f). He catches 2 more. Write an expression.", svg=bar([("f", 4, "#fdeebd"), ("", 1, "#f8cfca"), ("", 1, "#f8cfca")], "", "all the frogs"),
+        dict(prompt="Max has some frogs (f). Max catches 2 more. Write an expression.", svg=bar([("f", 4, "#fdeebd"), ("", 1, "#f8cfca"), ("", 1, "#f8cfca")], "", "all the frogs"),
              work=EXPR, a="f + 2",
              notes="ASK: 'Do we know how many frogs Max has?' (No, so we use f.) 'How many more?' (2). Partners say: '2 more than f is f + 2.'"),
         dict(prompt="Write the expression for the cubes.", svg=svg.stack(key("x"), cubes("xxx111", "x"), gap=16), work=CO + EXPR, a="3 cubes and 3 ones. 3x + 3",
@@ -201,7 +201,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the expression for the cubes.", svg=cubes("xxx11111", "x"), work=CO + EXPR, a="3x + 5"),
         dict(stars=1, prompt="Write the expression for the cubes.", svg=cubes("x111", "x"), work=CO + EXPR, a="x + 3"),
-        dict(stars=1, prompt="Jo has some sweets (s). She buys 5 more. Write an expression.", svg=bar([("s", 4, "#d6ecd0")] + [("", 0.8, "#f8cfca")] * 5, "", "all the sweets"),
+        dict(stars=1, prompt="Jo has some sweets (s). Jo buys 5 more. Write an expression.", svg=bar([("s", 4, "#d6ecd0")] + [("", 0.8, "#f8cfca")] * 5, "", "all the sweets"),
              work=EXPR, a="s + 5"),
         dict(stars=2, prompt="Write each one as an expression.",
              work=f'<p class="frame">4 more than n = {WBOX}</p><p class="frame">double n = {WBOX}</p><p class="frame">n multiplied by 3 = {WBOX}</p>',
@@ -238,12 +238,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Cube = the letter, red square = 1.</li><li>“More than” with a bar model: h + 3.</li><li>Count cubes, then ones: 2x + 3.</li><li>We Do: fix the rule x × 2 = 2x, and compare it with x + 2.</li><li>Then simplify (cubes with cubes) and function machines.</li></ol>
 <h4>Watch for</h4><ul><li><b>n + 3 read as 3n:</b> build both. “n + 3 is one cube and 3 ones. 3n is three cubes.”</li><li><b>Writing x × 2 or 2 × x:</b> “We drop the × sign: 2x.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the cubes or bar, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>3y + 4 + 2y = 9y:</b> “Cubes with cubes, ones with ones. Keep them apart.”</li><li><b>“3 less than n” written 3 − n:</b> say the number case first (3 less than 10 is 10 − 3).</li></ul>
+<h4>Watch for</h4><ul><li><b>3y + 4 + 2y = 9y:</b> “Cubes with cubes, ones with ones. Keep them apart.”</li><li><b>Counting all the tiles as cubes (6x for 3x + 3):</b> “Which tiles are cubes? Cubes with cubes, ones with ones.”</li></ul>
 <h4>If stuck</h4><p>Do the number case first (“3 more than 10”), then swap the number for the letter.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: letter = unknown, “more than” → +, count cubes → the number in front, and n + 3 is not 3n. Leave the ★★★ machine and perimeter until forming and simplifying are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>“5 more than y” = y + 5 and “double y” = 2y. Shows: turns words into an expression; uses the 2n rule.</li><li>3a + 2 + a + a = 5a + 2. Shows: collects like terms (cubes with cubes).</li></ul>
-<h4>Show call</h4><p>Show one cube and 3 ones, and 3 cubes. “Which is n + 3? Which is 3n? Why are they different?”</p>""",
+<h4>Show call</h4><p>Show 2 cubes and 1 one, and 1 cube and 2 ones. “Which is 2n + 1? Which is n + 2? Why are they different?” (The number in front counts the cubes; the + number counts the ones.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ cubes and ___ ones is ___x + ___.” · “___ more than n is n + ___.”</p><h4>Support</h4><p>Keep linking cubes (the letter) and counters (ones) on the tables. Say “two x” for 2x.</p>""",
 }
@@ -266,9 +266,9 @@ L["learn_guide"] = _gd(point="A letter stands for a number we do not know yet. A
                        student="“___ cubes and ___ ones is ___x + ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: a green cube (the letter) and red counters (ones). Build the expression before writing it. Say “the letter” or “the unknown”, not “variable” yet.")
 for p, g in zip(L["ido"], [
-    _gd(point="“More than” means add: h then + 3 gives h + 3.", say="“We do not know Rosie's height. We call it h. 3 more than h is h + 3.”", student="“Her new height is h + 3.”",
-        ell="Point to the h part, then the 3 part, then the whole bar. Students echo.", tier2="Do the number case first: “If Rosie is 140 cm, she is now 143 cm.” Then swap 140 for h.",
-        watch="Writing 3h (multiplying). Say: “Did she grow 3 times as tall, or 3 cm more?”"),
+    _gd(point="“More than” means add: h then + 3 gives h + 3.", say="“We do not know Rosie's height. We call it h. 3 more than h is h + 3.”", student="“Rosie's new height is h + 3.”",
+        ell="Point to the h part, then the 3 part, then the whole bar. Students echo.", tier2="Do the number case first: “If Rosie is 140 cm, Rosie is now 143 cm.” Then swap 140 for h.",
+        watch="Writing 3h (multiplying). Say: “Did Rosie grow 3 times as tall, or 3 cm more?”"),
     _gd(point="Count the cubes (the number in front), then the ones.", say="“x, x: 2 cubes is 2x. 3 ones is 3. So 2x + 3.”", student="“2 cubes and 3 ones is 2x + 3.”",
         ell="Point to cubes, then ones, then write.",
         tier2="Real green cubes and red counters: sort them into two piles before writing.",
@@ -303,11 +303,11 @@ for p, g in zip(L["youdo"], [
         tier2="Real cube and 3 counters on the desk.",
         watch="Writing 1x + 3: fine, but tidy to x + 3. Or 3x (swapping cubes and ones)."),
     _gd(point="Bar model: s and 5 more.",
-        steps="1. The long part is the sweets she has: s. 2. She buys 5 more: + 5. 3. Write s + 5.",
+        steps="1. The long part is the sweets Jo has: s. 2. Jo buys 5 more: + 5. 3. Write s + 5.",
         tell="“Look for the key words “5 more”. More means add.”",
         ell="Pre-teach “sweets” and “buys”. Point to the 5 small parts: “5 more”.",
         tier2="A cup (s) and 5 counters. Say “some and 5 more”.",
-        watch="Writing 5s (multiplying): “Did she buy 5 times as many?”"),
+        watch="Writing 5s (multiplying): “Did Jo buy 5 times as many?”"),
     _gd(point="★★ Words to expressions: more than, double, multiplied by.",
         steps="1. Underline the key word. 2. More than: n + 4. 3. Double: 2n. 4. Multiplied by 3: 3n, number in front.",
         tell="“Find the key word first. Look out: we write 3n, not n × 3.”",

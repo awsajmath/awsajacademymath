@@ -59,7 +59,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("step", "one part of the working"), ("altogether", "add, the total"), ("left / spare", "take away what is used")],
-        svg=planner(["12 × 16 = 192", "192 − 9 = 183"], answer="183", unit="sweets"),
+        svg=planner(["6 × 15 = 90", "90 − 24 = 66"], answer="66", unit="cups"),
         rule="Read it twice. Ask: what can I work out first? Do one step at a time, and use each answer in the next step. Then check: did I answer the question?",
         stem="First I can work out ___. Then I can use that to find ___.",
     ),
@@ -72,25 +72,25 @@ L = dict(
              notes="SAY: 'What can we work out first?' Coach seats: 55 × 6 = 330. Minibus seats: 17 × 8 = 136. All seats: 330 + 136 = 466. ASK: 'Is 466 the answer?' (No: the question asks for SPARE seats.) 466 − 431 = 35. SAY: 'Have we answered the question that was asked?'"),
     ],
     wedo=[
-        dict(prompt="A tile is 40 cm². It is 5 cm wide. How long is a strip of 15 tiles?",
-             svg=vstack(tiles(), P(2, "cm"), gap=14), work="", a="40 ÷ 5 = 8 cm long · 8 × 15 = 120 cm",
-             notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. Partners: 'First I can work out the length of one tile. Then I can use that to find the strip.' 8 × 15 = 120 cm."),
+        dict(prompt="A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?",
+             svg=vstack(tiles(), P(3, "tiles"), gap=14), work="", a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+             notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Make the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
         dict(prompt="Ron saves $3 every week. Mo saves $4 every week. How much do they save altogether in 13 weeks?",
              svg=P(2, "dollars"), work="", a="3 + 4 = $7 a week · 7 × 13 = $91",
              notes="Partner A finds what they save together each week (3 + 4 = 7). Partner B uses it: 7 × 13 = 91. Another way: 3 × 13 + 4 × 13 = 39 + 52 = 91. Same answer."),
         dict(prompt="There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?",
              svg=P(2, "sweets"), work="", a="16 − 9 = 7 bags · 7 × 12 = 84 sweets",
              notes="Watch the word: 9 BAGS, not 9 sweets. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
-        dict(prompt="Pens cost $3. Pencils cost $1. Jack buys 7 pens and 6 pencils. He has $20. Does he have enough money?",
+        dict(prompt="Pens cost $3. Pencils cost $1. Jack buys 7 pens and 6 pencils. Jack has $20. Is that enough money?",
              svg=P(3), work=choices(["Yes", "No"]), a="7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = $27. No, $27 is more than $20.",
              notes="ASK: 'What can we work out first?' The pens: 7 × 3 = 21. The pencils: 6. Total: 27. Compare with 20. SAY: 'Price each item first, then add, then compare.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="There are 8 pencils in a pack. Ms Lee buys 5 packs. She gives out 26 pencils. How many are left?",
+        dict(stars=1, prompt="There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?",
              svg=P(2, "pencils", "5 × 8 ="), work="", a="5 × 8 = 40 · 40 − 26 = 14 pencils"),
         dict(stars=1, prompt="A cinema has 9 rows of 12 seats. 85 people come. How many seats are empty?",
              svg=P(2, "seats"), work="", a="9 × 12 = 108 · 108 − 85 = 23 seats"),
-        dict(stars=1, prompt="Apples cost $2 each. Bananas cost $1 each. Sam buys 6 apples and 5 bananas. How much does he pay?",
+        dict(stars=1, prompt="Apples cost $2 each. Bananas cost $1 each. Sam buys 6 apples and 5 bananas. How much does Sam pay?",
              svg=P(3, "dollars"), work="", a="6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = $17"),
         dict(stars=2, prompt="Nijah plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many each?",
              svg=P(3, "marbles"), work="", a="3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles"),
@@ -134,7 +134,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Step 1 is started for them on ★1. A calculator may be used for the ★★★ problems: the planning is the learning.</p>
 <h4>Skip if overloaded</h4><p>Protect: the “What first?” plan, one step at a time, and check the question. Reduce or skip: the sticker books and water packs until two-step problems are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 × 16 = 192, 192 − 9 = 183 sweets. Shows: plans × then − in order.</li><li>561 − 45 = 516, 516 ÷ 24 = 21 r 12, so 21 full boxes. Shows: multi-step with a remainder rounded down.</li></ul>
-<h4>Show call</h4><p>The coach and minibus problem: “What did you work out first, second, last?” (55 × 6 and 17 × 8, add to 466, then − 431 = 35 spare.)</p>""",
+<h4>Show call</h4><p>“A shop has 4 crates of 36 water bottles. It sells 85 bottles. How many bottles are left?” “What did you work out first? Then?” (4 × 36 = 144, then 144 − 85 = 59 bottles.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I can work out ___. Then I can use that to find ___.” · “My answer is ___, which answers ‘how many ___?’”</p><h4>Support</h4><p>Every problem has a step planner: one box per step, then the answer with its unit.</p>""",
 }
@@ -166,9 +166,9 @@ for p, g in zip(L["ido"], [
         watch="Stopping at 466 (all seats).", reveals="Keeps track of the final question across 4 steps."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Find a hidden fact first: the length of one tile (40 ÷ 5 = 8).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the strip.”",
+    _gd(point="Find a hidden fact first (one tile is 40 ÷ 5 = 8 cm long), and make the units match (4 m = 400 cm).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the number of tiles.”",
         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
-        tier2="Point to the ? cm on the tile picture.", watch="15 × 40 (multiplying the area). Say: “Is 40 a length or an area?”"),
+        tier2="Point to the ? cm on the tile picture. Metre stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Make the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
     _gd(point="Combine the weekly savings, then multiply.", student="“Together they save $7 a week. 7 × 13 = 91.”", ell="“altogether” = add.",
         tier2="Partition 7 × 13 as 7 × 10 + 7 × 3.",
         watch="Doing 3 × 13 only and forgetting Mo. Say: “Who is saving? Both of them.”",
@@ -178,7 +178,7 @@ for p, g in zip(L["wedo"], [
         tier2="Draw 16 bags as boxes and cross out 9.",
         watch="192 − 9 = 183 (that is a different question).", stuck="Bags left first: 16 − 9 = 7."),
     _gd(point="Price each item, total, then compare.", say="“How much are the pens? The pencils? Together?”", student="“Jack does not have enough because $27 is more than $20.”",
-        ell="Pre-teach “enough” and “more than”. Frame: “$27 is more than $20, so he does not have enough.”",
+        ell="Pre-teach “enough” and “more than”. Frame: “$27 is more than $20, so Jack does not have enough.”",
         tier2="Play money or counters: 7 groups of 3 and 6 ones.",
         watch="Adding 3 + 1 and multiplying by 13."),
 ]): p["guide"] = g
@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read it twice. 2. Step 1: pencils in 5 packs: 5 × 8 = 40. 3. Step 2: take away the ones given out: 40 − 26 = 14. 4. Check: “how many left?” 14 pencils.",
         tell="“Step 1 is started for you. Look out for “left”: that means take away.”",
         ell="Pre-teach “pack” and “gives out”. Frame: “First I can work out the pencils. Then I take away 26.”",
-        tier2="Draw 5 packs of 8 if needed.", watch="40 + 26. Say: “She gives them out. More or fewer now?”"),
+        tier2="Draw 5 packs of 8 if needed.", watch="40 + 26. Say: “Ms Lee gives them out. More or fewer now?”"),
     _gd(point="★ × then −: all seats, then empty seats.",
         steps="1. All seats: 9 × 12 = 108. 2. Empty seats: 108 − 85 = 23. 3. Check the question: empty seats.",
         tell="“Find all the seats first. The question asks for empty seats, so keep going.”",

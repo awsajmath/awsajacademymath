@@ -35,7 +35,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("input", "the number that goes in"), ("function", "the rule, like × 6"), ("output", "the number that comes out")],
-        svg=machine(5, ["× 6"], 30),
+        svg=machine(8, ["+ 4"], 12),
         rule="The machine does the same rule to every input. To find the output, do the rule. To find the input, do the inverse.",
         stem="If the input is ___, then the output is ___.",
     ),

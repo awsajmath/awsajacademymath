@@ -93,8 +93,8 @@ L = dict(
         dict(stars=1, prompt="Make an ordered pair from each column.",
              svg=TP([("Add 1", [0, 1, 2, 3]), ("Add 3", [0, 3, 6, 9])], [(None, None)] * 4, per=2), work="", a="(0, 0), (1, 3), (2, 6), (3, 9)"),
         dict(stars=1, prompt="Plot the pairs. Join them.",
-             svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(1, 3)", "(2, 6)", "(3, 9)"], fs=30, gap=18), gap=24), 56),
-             work="", a="(0, 0), (1, 3), (2, 6), (3, 9) make a straight line."),
+             svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(3, 2)", "(6, 4)", "(9, 6)"], fs=30, gap=18), gap=24), 56),
+             work="", a="(0, 0), (3, 2), (6, 4), (9, 6) make a straight line."),
         dict(stars=1, prompt="Fill in the table. Then write the pairs.",
              svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)"),
         dict(stars=2, prompt="Read the points. Write the pairs. What are the two rules?",
@@ -142,7 +142,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students keep a finger in one column while writing a pair.</p>
 <h4>Skip if overloaded</h4><p>Protect: form pairs from columns and plot on the 0 to 10 grid. Reduce or skip the ★★★ scaled grid and the (7, 21) reasoning until pairs are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>(0, 0), (2, 6), (4, 12), (6, 18). Shows: forms pairs from corresponding terms.</li><li>Each y is 3 times x. Shows: sees the relationship in the pairs.</li></ul>
-<h4>Show call</h4><p>Tiny's pair (6, 3) from the column x = 3, y = 6: “Is that the same point? Plot both and see.”</p>""",
+<h4>Show call</h4><p>“Are (5, 10) and (10, 5) the same point? Plot both and see.” (No: across 5, up 10 is a different place from across 10, up 5. Order matters.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ordered pair is (___, ___).” · “I go across ___ and up ___.” · “Each y is ___ times x.”</p><h4>Support</h4><p>Large grid and a ruler on every table. x is blue, y is red in the table, the pair boxes and the axes.</p>""",
 }
@@ -190,7 +190,7 @@ for p, g in zip(L["youdo"], [
         tier2="Cover the other columns with two cards.", watch="Writing (3, 1). Response: “Blue row first: (1, 3).”"),
     _gd(point="Plot the pairs and join them.", steps="1. Read the pair. 2. Across x. 3. Up y. 4. Dot. 5. Join with a ruler.",
         tell="“Across first, then up. The dots should make a straight line. If one is off the line, check it.”", ell="Say “across ___, up ___” for each pair.",
-        tier2="Use a counter first.", watch="Plotting (1, 3) at (3, 1). Response: “Across 1, then up 3.”"),
+        tier2="Use a counter first.", watch="Plotting (3, 2) at (2, 3). Response: “Across 3, then up 2.”"),
     _gd(point="Fill the patterns, then make pairs.", steps="1. Fill x: add 1. 2. Fill y: add 4. 3. Make a pair from each column.",
         tell="“Use each row's rule. Then pair up the columns.”", ell="Frame: “The rule is add ___.”",
         tier2="Number line in 4s for the y row.", watch="Filling y with add 1. Response: “Read the red rule: add 4.”"),
@@ -217,5 +217,5 @@ for p, g in zip(L["exit"], [
     _gd(point="Form pairs from corresponding terms.", ell="Point to the x list and the y list before starting.", tier2="Allow two cards to cover columns.",
         watch="Writing (6, 2). Response: “x first.”", reveals="Forms ordered pairs in the right order."),
     _gd(point="Each y is 3 times x.", ell="Frame: “Each y is ___ times x.”", tier2="Allow the times chart.",
-        watch="Writing 4 (6 − 2). Response: “Check 12 and 4: is it 4 more?”", reveals="Sees the relationship. Students who answer “4 more” need the column check again."),
+        watch="Writing 4 (6 − 2). Response: “Check the pair (4, 12): is 12 four more than 4?”", reveals="Sees the relationship. Students who answer “4 more” need the column check again."),
 ]): p["guide"] = g

@@ -41,7 +41,7 @@ L = dict(
     intro=dict(
         vocab=[("function", "a rule, like × 2"), ("inverse", "the step that undoes it: ÷ 2 undoes × 2"),
                ("in order", "the first box, then the next box")],
-        svg=machine(3, ["× 2", "+ 1"], 7, mids=[6]),
+        svg=machine(4, ["× 3", "− 2"], 10, mids=[12]),
         rule="Do the first box, then carry the number into the next box. To find the input, start at the output and undo the last box first.",
         stem="First I ___, then I ___.",
     ),
@@ -90,9 +90,9 @@ L = dict(
         dict(stars=3, prompt="Write one step that gives the same output. Check with an input.",
              work=(f'<p class="frame">× 5 then × 2 = {W}</p><p class="frame">+ 12 then − 2 = {W}</p>'
                    f'<p class="frame">× 8 then ÷ 2 = {W}</p>'), a="× 10 · + 10 · × 4"),
-        dict(stars=3, prompt="Tickets cost $3 each. Delivery costs $2. Ali buys 4 tickets. How much does he pay?",
+        dict(stars=3, prompt="Tickets cost $3 each. Delivery costs $2. Ali buys 4 tickets. How much does Ali pay?",
              svg=machine(4, ["× 3", "+ 2"], None, mids=[None]),
-             work=f'<p class="frame">Sam pays $20. He buys {SBOX} tickets.</p>',
+             work=f'<p class="frame">Sam pays $20. Sam buys {SBOX} tickets.</p>',
              a="Ali: 4 × 3 = 12, 12 + 2 = $14. Sam: 20 − 2 = 18, 18 ÷ 3 = 6 tickets."),
     ],
     exit=[
@@ -125,7 +125,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write the middle number in the small box every time.</p>
 <h4>Skip if overloaded</h4><p>Protect: run forwards, run backwards (inverse in reverse order), and “order can matter”. Reduce or skip: the one-step and ticket problems until forwards and backwards are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li><li>× 5 then − 4 gives 51: undo − 4 (51 + 4 = 55), then undo × 5 (55 ÷ 5 = 11). Shows: finds a missing input with the inverse in reverse order.</li></ul>
-<h4>Show call</h4><p>Show × 2 → + 1 and + 1 → × 2 with input 1. “Same functions. Why are the outputs different?”</p>""",
+<h4>Show call</h4><p>Show × 3 → − 1 and − 1 → × 3 with input 4 (outputs 11 and 9). “Same functions. Why are the outputs different?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___, that gives ___, then I ___.” · “To undo it I ___ first, then ___.”</p><h4>Support</h4><p>A times table square on the table. The small box between the steps holds the middle number.</p>""",
 }

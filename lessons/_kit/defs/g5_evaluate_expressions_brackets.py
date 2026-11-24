@@ -90,11 +90,11 @@ L = dict(
         dict(stars=2, prompt="Three layers. Work from the inside out.", svg=LAD("{50 − [4 × (2 + 3)]} ÷ 3", fs=32), work="",
              a=A("{50 − [4 × (2 + 3)]} ÷ 3")),
         dict(stars=2, prompt="Work out both. Are they equal? Circle = or ≠.",
-             svg=vstack(expr("(18 − 6) ÷ 3", blank_answer=True, steps=True), expr("2 × (5 − 3)", blank_answer=True, steps=True), gap=14),
+             svg=vstack(expr("(18 − 6) ÷ 3", blank_answer=True, step_nums=steps_blank("(18 − 6) ÷ 3")), expr("2 × (5 − 3)", blank_answer=True, step_nums=steps_blank("2 × (5 − 3)")), gap=14),
              work=f'<p class="frame"><b>=</b> &nbsp; or &nbsp; <b>≠</b></p>', a="4 and 4. = (equal)"),
         dict(stars=3, prompt="Three layers. Work from the inside out.", svg=LAD("{[(3 + 5) × 2] − 6} × 5", fs=32), work="",
              a=A("{[(3 + 5) × 2] − 6} × 5")),
-        dict(stars=3, prompt="Draw ( ) and [ ] to make it true.", svg=expr("2 × 3 + 4 − 1 = 12", fs=40, bands=False),
+        dict(stars=3, prompt="Draw ( ) and [ ] to make it true.", svg=expr("2 × 3 + 4 − 1 = 12", fs=40, bands=False).replace("<svg ", '<svg data-write="1" ', 1),
              work=f'<p class="frame">Check: {WB}</p>', a="2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)"),
     ],
     exit=[
@@ -126,7 +126,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Coloured pencils (blue, green, purple) help students trace each layer.</p>
 <h4>Skip if overloaded</h4><p>Protect: one and two layers, inside out, one step per box. Reduce or skip: the three-layer ★★★ problem and drawing brackets.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>[(8 + 2) × 3] − 4 = 26. Shows: two layers, inside out.</li><li>{24 ÷ [2 × (1 + 2)]} + 5 = 9. Shows: three layers, and ÷ inside a group.</li></ul>
-<h4>Show call</h4><p>Show Tiny's 3 × [2 + (8 − 6)] = 8 beside the correct ladder (12). “Where did Tiny start? Where should he start?”</p>""",
+<h4>Show call</h4><p>Show Tiny's working for 4 × [5 − (3 − 1)]: 4 × 5 = 20, 20 − 3 = 17, 17 − 1 = 16. “Where did Tiny start? Where should Tiny start?” (The blue layer: 3 − 1 = 2, then 5 − 2 = 3, then 4 × 3 = 12.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I work out the ( ): ___. Then the [ ]: ___. Then the { }: ___.”</p><h4>Support</h4><p>Each ladder gives one box per step. The colour key is on the Learn page.</p>""",
 }
@@ -173,7 +173,7 @@ for p, g in zip(L["wedo"], [
         watch="Circling = because the numbers and signs are the same. Say: “Work both out first. Then decide.”",
         reveals="Understands grouping changes the order, so the value."),
     _gd(point="Find the error: Tiny ignored the brackets.", say="“How did Tiny get 8?”", student="“Tiny is wrong. The ( ) is first, so it is 12.”",
-        ell="Frame: “Tiny is wrong because he started ___.” Partners rehearse.",
+        ell="Frame: “Tiny is wrong because Tiny started ___.” Partners rehearse.",
         tier2="Forced choice: “Did Tiny start with the blue layer or with 3 × 2?”",
         watch="Agreeing with Tiny after doing 3 × 2 first themselves. Say: “Find the blue layer. Start there.”",
         reveals="Can explain the inside-out rule."),
@@ -232,7 +232,7 @@ for p, g in zip(L["exit"], [
         ell="Point to the colour key once: “blue, green, outside”.",
         tier2="Allow coloured pencils to trace each layer.",
         watch="Starting with 2 × 3, or forgetting the − 4. Note it for the pre-teach.",
-        reveals="Works inside out. Students who write 38 (8 + 2 × 3 … ) ignored the grouping."),
+        reveals="Works inside out. Students who write 10 did 2 × 3 first (8 + 6 − 4) and ignored the grouping."),
     _gd(point="Three layers with ÷ inside a group: 3, 6, 4, 9.",
         ell="Read the expression aloud once with the layer words.",
         tier2="Cover all but the blue layer to start.",

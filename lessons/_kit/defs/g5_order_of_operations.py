@@ -14,6 +14,11 @@ def ops_blank(s):
     return [(i, None) for i, x in enumerate(t) if x in "+−×÷"]
 
 
+def _w(sv):
+    """mark a picture as write-in (students draw brackets or number steps on it)."""
+    return sv if "data-write" in sv[:80] else sv.replace("<svg ", '<svg data-write="1" ', 1)
+
+
 def Q(s, fs=40):
     """an expression for students: blank step circles under each operation and '= [box]'."""
     return expr(s, fs=fs, step_nums=ops_blank(s), blank_answer=True)
@@ -50,7 +55,7 @@ L = dict(
         stem="The ___ has greater priority, so I do it first.",
     ),
     ido=[
-        dict(prompt="Dexter has 6 bags of 5 apples. He adds 1 more apple to each bag. How many apples?",
+        dict(prompt="Dexter has 6 bags of 5 apples. Dexter adds 1 more apple to each bag. How many apples?",
              svg=hstack(counters(6, [(5, RED_C), (1, BLUE_C)], r=11, gap=27), expr("6 × (5 + 1)", steps=True), gap=24),
              work=f'<p class="frame">6 × (5 + 1) = {SBOX}</p>', a="36. (Not 6 × 5 + 1 = 31: that adds only 1 apple.)",
              notes="Show the counters: 6 rows, each 5 red and 1 blue. SAY: 'Each bag gets 1 more, so each bag has 5 + 1.' Write 6 × (5 + 1). 'Brackets first: 5 + 1 = 6. Then 6 × 6 = 36.' Contrast: 6 × 5 + 1 = 31 adds only ONE apple. 'The brackets change the answer.'"),
@@ -69,7 +74,7 @@ L = dict(
         dict(prompt="Number the steps. Then work it out.", svg=Q("20 − 12 ÷ 4"), work="", a="Step 1: 12 ÷ 4 = 3. Step 2: 20 − 3 = 17.",
              notes="ASK: '÷ or − first?' (÷ has greater priority). 12 ÷ 4 = 3, then 20 − 3 = 17. Watch for 20 − 12 = 8, 8 ÷ 4 = 2."),
         dict(prompt="Tiny says 10 + 6 × 2 = 32. Is Tiny correct? Add brackets to make 32.",
-             svg=expr("10 + 6 × 2", steps=True),
+             svg=_w(expr("10 + 6 × 2", step_nums=ops_blank("10 + 6 × 2"))),
              work=f'{choices(["Yes", "No"])}<p class="frame">10 + 6 × 2 = {SBOX}</p><p class="frame">Brackets: 10 + 6 × 2 = 32</p>',
              a="No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32.",
              notes="ASK: 'Which is higher on the pyramid, + or ×?' Do 6 × 2 first: 12, then 10 + 12 = 22. Tiny worked left to right. 'Where do brackets make 32?' (10 + 6) × 2 = 16 × 2 = 32. Students draw the blue brackets."),
@@ -85,18 +90,18 @@ L = dict(
              work=f'{choices(["A: 4 × 1 + 2", "B: 4 × (1 + 2)"])}<p class="frame">= {SBOX}</p>', a="B: 4 × (1 + 2) = 12"),
         dict(stars=2, prompt="Number the steps. Then work it out.", svg=Q("24 ÷ 4 + 2 × 3", fs=36), work="", a="24 ÷ 4 = 6, 2 × 3 = 6, 6 + 6 = 12"),
         dict(stars=2, prompt="Draw brackets to make each one correct.",
-             svg=vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18),
+             svg=_w(vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
              work="", a="(100 − 100) ÷ 10 = 0 · (3 + 2) × 4 = 20"),
-        dict(stars=3, prompt="Annie has 35 stickers. She gives 3 friends 7 stickers each. Write one calculation. How many are left?",
+        dict(stars=3, prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many are left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Annie has {SBOX} left.</p>',
              a="35 − 3 × 7 = 35 − 21 = 14"),
-        dict(stars=3, prompt="Dora has $100. She is given $25 more. She buys 7 books for $5 each. Write one calculation. How much is left?",
+        dict(stars=3, prompt="Dora has $100. Dora is given $25 more. Then Dora buys 7 books for $5 each. Write one calculation. How much is left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Dora has ${SBOX} left.</p>',
              a="100 + 25 − 7 × 5 = 125 − 35 = $90"),
     ],
     exit=[
         dict(wide=True, prompt="Work it out: 25 + 9 × 13", svg=Q("25 + 9 × 13"), work="", a="9 × 13 = 117, 25 + 117 = 142"),
-        dict(wide=True, prompt="Draw brackets to make it correct: 5 + 5 × 5 = 50", svg=expr("5 + 5 × 5 = 50", fs=40), work="", a="(5 + 5) × 5 = 50"),
+        dict(wide=True, prompt="Draw brackets to make it correct: 5 + 5 × 5 = 50", svg=_w(expr("5 + 5 × 5 = 50", fs=40)), work="", a="(5 + 5) × 5 = 50"),
     ],
 )
 
@@ -122,7 +127,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write 1, 2 (3) in the orange circles before calculating.</p>
 <h4>Skip if overloaded</h4><p>Protect: × ÷ before + −, and brackets first, proven with counters. Reduce or skip: the ★★★ word problems until the core order is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>25 + 9 × 13 = 142 (× first). Shows: applies × before +.</li><li>(5 + 5) × 5 = 50. Shows: uses brackets to control the order.</li></ul>
-<h4>Show call</h4><p>Tiny: 10 + 6 × 2 = 32. “Do you agree? How do you make it correct?” (Add brackets: (10 + 6) × 2 = 32; without them = 22.)</p>""",
+<h4>Show call</h4><p>Tiny: 4 + 6 × 3 = 30. “Do you agree? How do you make it correct?” (Add brackets: (4 + 6) × 3 = 30; without them = 22.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The ___ has greater priority, so I do it first.” · “Brackets come first, so I do ___.”</p><h4>Support</h4><p>Keep a printed priority pyramid on every table. Brackets are always blue.</p>""",
 }
@@ -147,7 +152,7 @@ L["learn_guide"] = _gd(point="Operations have a priority order: brackets, then �
                        student="“The ___ has greater priority, so I do it first.” Rehearse: choral, partner, on your own.",
                        tier2="Keep the pyramid visible beside every calculation. Contrast, don't just tell: 6 × 5 + 1 = 31 beside 6 × (5 + 1) = 36.")
 for p, g in zip(L["ido"], [
-    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did he add?”", student="“Brackets come first, so I do 5 + 1.”",
+    _gd(point="Brackets show what to do first: each bag gets 1 more, so 6 × (5 + 1).", say="“Does 6 × 5 + 1 match the story? How many apples did Dexter add?”", student="“Brackets come first, so I do 5 + 1.”",
         ell="Pre-teach “each bag”. Point to every row as you say “each”.",
         tier2="Count the blue counters: one in every row.",
         watch="Writing 6 × 5 + 1 = 31. Say: “That adds 1 apple. How many blue counters are there?”",
