@@ -1,0 +1,173 @@
+"""G2 · Number line to 1,000.
+Sources: WRM Y3 Autumn Block 1 Step 10 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: one clean number line per
+problem, labelled start and end, write-in boxes under marks or in arrow boxes above the line. Values are exact
+(estimating is the next step)."""
+import svg
+from lessons import BOX, SBOX, _gd
+from defs._yb07 import (w4, fr, big, choices, vis, NLT, warm_guide, guide_url, TF, nl)
+
+H = dict(W=420, fs=26, abw=66)          # half-width lines: bigger text
+EACH = fr(f'Each interval is {BOX}')
+
+W4, WARM = w4([
+    dict(q=big("4 × 5 = {B}"), a="20", slide="4 × 5 = ___", strand="Times tables", when="fluency", calc=True),
+    dict(q=big("Double 7 = {B}"), a="14", slide="Double 7 = ___", strand="Doubling", when="last week"),
+    dict(q=f'Count the dots.{vis(svg.dot_array(3, 4, r=13, gap=36))}<p class="big">3 × 4 = {SBOX}</p>', a="12",
+         slide="3 rows of 4 dots. 3 × 4 = ___", strand="Arrays", when="last month"),
+    dict(q=big("64 + 25 = {B}"), a="89", slide="64 + 25 = ___", strand="Add", when="last term", calc=True),
+])
+
+L = dict(
+    id="G2_Number_line_to_1000", warm_h=30, check_h=46,
+    tools=["numberline", "hundred", "pvchart"],
+    grade="Grade 2",
+    title="Number line to 1,000",
+    ican="I can read and write numbers on a number line to 1,000.",
+    ccss="2.MD.B.6, 2.NBT.A.1",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 10",
+    warm_domains=["Times tables", "Doubling", "Arrays", "Add"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Write the number.{vis(nl(0, 100, 10, labels=[0, 50, 100], arrows=[(70, None)], W=340, fs=24, abw=60))}', a="70",
+             slide="0 to 100 in 10s. The arrow points to ___."),
+        dict(q=f'Count in 100s.<p class="big">200, 300, {SBOX}</p>', a="400", slide="Count in 100s: 200, 300, ___"),
+        dict(q=f'Count in 50s.<p class="big">50, 100, {SBOX}</p>', a="150", slide="Count in 50s: 50, 100, ___"),
+    ],
+    intro=dict(
+        vocab=[("number line", "numbers at points on a line"), ("interval", "the gap between two marks"), ("halfway", "in the middle")],
+        svg=nl(0, 1000, 10, labels="all", red=[500], W=760, fs=20),
+        rule="Read the start and the end. Count the intervals. 0 to 1,000 with 10 intervals: each interval is 100.",
+        stem="The start is ___. The end is ___. There are ___ intervals. Each interval is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="1. Write the missing numbers. 2. Complete.", svg=nl(0, 1000, 10, labels=[0, 100, 200, 1000], boxes=[400, 700], W=760, fs=22),
+             work=EACH, a="400 and 700 · each interval is 100",
+             notes="DO: Touch each gap and count: 10 intervals. SAY: “The start is 0. The end is 1,000. 10 intervals. Each interval is 100.” Count in 100s along the line to fill the boxes."),
+        dict(wide=True, prompt="Write the number halfway.", svg=nl(600, 700, 2, labels="ends", red=[650], boxes=[650], W=520, fs=26), work="", a="650",
+             notes="THINK ALOUD: “600 to 700 is 100. Half of 100 is 50. 600 and 50 more is 650.” SAY: “650 is halfway between 600 and 700.”"),
+        dict(wide=True, prompt="1. Complete. 2. Write the missing numbers.", svg=nl(0, 500, 10, labels=[0, 500], arrows=[(150, None), (350, None)], W=760, fs=22),
+             work=EACH, a="each interval is 50 · 150 and 350",
+             notes="ASK: “Does it count in 100s?” Count the intervals: 10. SAY: “0 to 500 in 10 intervals: each interval is 50.” Count in 50s: 50, 100, 150."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Write the missing numbers.", svg=nl(200, 300, 10, labels=[200, 300], arrows=[(240, None), (270, None)], W=760, fs=22), work="",
+             a="240 and 270", notes="ASK: “Start? End? How many intervals?” (200, 300, 10.) “Each interval is 10.” Count in 10s from 200."),
+        dict(wide=True, prompt="Draw an arrow to 600.", svg=nl(0, 1000, 10, labels=[0, 1000], draw=True, room=40, W=760, fs=22), work="",
+             a="An arrow at the 6th mark", notes="Partners: count in 100s, touching each mark. Stop at 600. Draw the arrow above the mark."),
+        dict(prompt="Write the number halfway.", svg=nl(500, 900, 4, labels="ends", boxes=[700], **H), work="", a="700",
+             notes="ASK: “What is halfway between 500 and 900?” Count the intervals: 4. Each is 100. Halfway is 2 intervals: 700."),
+        dict(prompt="Write the number.", svg=nl(210, 220, 10, labels="ends", arrows=[(214, None)], **H), work="", a="214",
+             notes="ASK: “210 to 220 in 10 intervals. Each interval is?” (1.) Count on in 1s: 211, 212, 213, 214."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Write the missing numbers.", svg=nl(0, 1000, 10, labels=[0, 1000], boxes=[200, 500, 800], W=760, fs=22), work="", a="200, 500, 800"),
+        dict(stars=1, prompt="Write the number halfway.", svg=nl(300, 400, 2, labels="ends", boxes=[350], **H), work="", a="350"),
+        dict(stars=1, prompt="Complete.", svg=nl(400, 500, 10, labels="ends", **H), work=EACH, a="10"),
+        dict(stars=2, wide=True, prompt="Write the missing numbers.", svg=nl(100, 200, 10, labels=[100, 200], arrows=[(130, None), (180, None)], W=760, fs=22), work="", a="130 and 180"),
+        dict(stars=2, wide=True, prompt="Draw an arrow to 480.", svg=nl(400, 500, 10, labels="ends", draw=True, room=40, W=760, fs=22), work="", a="An arrow at the 8th mark"),
+        dict(stars=2, prompt="1. Complete. 2. Write the number.", svg=nl(0, 200, 10, labels="ends", arrows=[(60, None)], **H), work=EACH, a="20 · 60"),
+        dict(stars=3, wide=True, prompt="Tiny says this number line counts in 100s. Circle True or False.", svg=nl(0, 1000, 20, labels=[0, 1000], W=760, fs=22),
+             work=TF + EACH, a="False · each interval is 50"),
+        dict(stars=3, wide=True, prompt="A is 450. B is 100 less. Write B.", svg=nl(0, 1000, 20, labels=[0, 500, 1000], arrows=[(450, "A"), (350, "B")], W=760, fs=22, abw=48),
+             work=fr(f'B = {BOX}'), a="350"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete.", svg=nl(0, 1000, 10, labels="ends", W=640, fs=22), work=EACH, a="100"),
+        dict(wide=True, prompt="Write the number.", svg=nl(200, 400, 2, labels="ends", arrows=[(300, None)], W=520, fs=24), work="", a="300"),
+    ],
+)
+L["student_intro"] = "In this lesson we will read and write numbers on a number line to 1,000."
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 10 · Number line to 1,000"
+L["guide_url"] = guide_url("G2", 1, 10)
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>The value of each interval depends on the start, the end and how many intervals there are: “The start is ___. The end is ___. There are ___ intervals. Each interval is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> count the intervals (gaps), not the marks. Not every line counts in 100s: 50s, 10s, 20s and 1s too. Label the marks first.</div>
+<h4>Key model</h4><p>One number line, start and end labelled; label every mark before placing a number.</p>
+<h4>Avoid</h4><p>Estimating positions (next step): here every value is exact.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, doubling, arrays, add.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read a 0 to 100 line in 10s.</li><li>Count in 100s.</li><li>Count in 50s.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot count on in 100s from 200 or fill a 0 to 100 line in 10s, run the TA pre-teach (0 to 50 in 5 intervals) first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers at points on a line</li><li><b>interval</b> = the gap between two marks</li><li><b>halfway</b> = in the middle</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“How many intervals? What is each interval worth?”</li><li>“What number is halfway? How do you know?”</li></ul>
+<h4>Routine</h4><p>Read the ends, count the gaps, find the interval, label the marks, then read or place.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>0 to 1,000 in 10 intervals: each is 100.</li><li>Halfway between 600 and 700: 650.</li><li>0 to 500 in 10 intervals: each is 50.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts the marks</b> (11) not the gaps (10): “Touch each gap.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A says the start, end and intervals. B says what each interval is worth. Then both label the marks.</p>
+<h4>Watch for</h4><ul><li><b>Assumes 100s on every line:</b> “Read both ends first. How many gaps?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students label marks in pencil before writing answers.</p>
+<h4>Skip if overloaded</h4><p>Protect: read the ends, count the intervals, find the value, label. Leave the ★★★ problems until lines in 100s are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Each interval is 100. Shows: interval value from the ends and the count.</li><li>300. Shows: reads an exact value at the midpoint.</li></ul>
+<h4>Show call</h4><p>Show Tiny's line (0 to 1,000, 20 intervals): “It goes up in 100s.” “Is Tiny correct? How do you know?” (No: 50s.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The start is ___. The end is ___.” “There are ___ intervals.” “Each interval is ___.”</p><h4>Support</h4><p>A blank number line strip and a pencil to label marks.</p>""",
+}
+L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 5s 4 times; double 7 is 7 + 7; count the dots in rows of 4; add tens, then ones.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we read a number line to 100.", steps=["Each interval is 10.", "Count in 10s to the arrow.", "Write 70."], tools=[NLT(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}], answer=70)],
+        point="Read a line in 10s.", say="“Count the jumps in 10s.”", ell="Frame: “The arrow points to ___.”", tier2="Touch each mark and count in 10s.",
+        watch="Writing 7. Response: “Each mark is 10 more.”", stuck="Gate: run the TA pre-teach (0 to 50 in 5 intervals)."),
+    _gd(intro="In this problem we count in 100s.", steps=["200, 300 ...", "Add 100: 400."], tools=[NLT(0, 1000, 100, labels="all")],
+        point="Count in 100s.", say="“What comes after 300?”", ell="Choral count in 100s.", tier2="Use flats: add one each time.", watch="Writing 301. Response: “Count in 100s, not 1s.”"),
+    _gd(intro="In this problem we count in 50s.", steps=["50, 100 ...", "Add 50: 150."], tools=[NLT(0, 300, 50, labels="all")],
+        point="Count in 50s.", say="“50 more than 100?”", ell="Choral count in 50s.", tier2="Count 50 dh coins: 50, 100, 150.", watch="Writing 200. Response: “50 more, not 100 more.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, interval and halfway.",
+                       point="Each interval is the same size. Start to end is shared equally into the intervals, so 1,000 in 10 intervals makes 100 each.",
+                       ell="Point to one gap: “This gap is one interval.” Chorus it. Say “gap” alongside “interval”.",
+                       student="“The start is ___. The end is ___. There are ___ intervals. Each interval is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Give a paper strip line. Students touch and count each gap, then write each mark's number.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we find the missing numbers on 0 to 1,000.", steps=["Start 0. End 1,000.", "Count the intervals: 10.", "Each interval is 100.", "Count in 100s: 400, 700."],
+        tools=[NLT(0, 1000, 100, labels=[0, 100, 200, 1000], marks=[{"at": 400, "show": "?"}, {"at": 700, "show": "?"}])],
+        point="Find the interval, then label.", say="“How many intervals? What is each worth?”", student="“There are 10 intervals. Each interval is 100.”",
+        ell="Point to one gap and say “interval”.", tier2="Label every mark in pencil first.", watch="Counting 11 marks. Response: “Count the gaps, not the marks.”"),
+    _gd(intro="In this problem we find halfway between 600 and 700.", steps=["600 to 700 is 100.", "Half of 100 is 50.", "600 + 50 = 650."], tools=[NLT(600, 700, 10, labels="ends", marks=[{"at": 650, "show": "?"}], answer=650)],
+        point="Halfway is the middle mark.", say="“Half of 100?”", student="“650 is halfway between 600 and 700.”", ell="Frame: “Halfway is ___.”",
+        tier2="Fold a paper strip in half.", watch="Writing 605. Response: “Halfway is 50 more, not 5 more.”"),
+    _gd(intro="In this problem the line is 0 to 500.", steps=["Start 0. End 500.", "10 intervals.", "Each interval is 50.", "Count in 50s: 150, 350."],
+        tools=[NLT(0, 500, 50, labels=[0, 500], marks=[{"at": 150, "show": "?"}, {"at": 350, "show": "?"}])],
+        point="Not every line counts in 100s.", say="“Does it count in 100s? How do you know?”", student="“The number line is counting up in 50s.”",
+        ell="Forced choice: “100s or 50s?”", tier2="Count 50 dh coins along the marks.", watch="Writing 300 and 700 (100s). Response: “The end is 500. Read both ends.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem the line is 200 to 300.", steps=["10 intervals.", "Each interval is 10.", "Count in 10s: 240, 270."], tools=[NLT(200, 300, 10, labels=[200, 300], marks=[{"at": 240, "show": "?"}, {"at": 270, "show": "?"}])],
+        point="Lines in 10s.", say="“Start? End? How many intervals?”", student="“Each interval is 10.”", ell="Partners say the stem.", tier2="Label every mark first.",
+        watch="Writing 600 and 900. Response: “The start is 200, the end is 300.”"),
+    _gd(intro="In this problem we draw an arrow to 600.", steps=["Each interval is 100.", "Count in 100s to 600.", "Draw the arrow."], tools=[NLT(0, 1000, 100, labels=[0, 1000])],
+        point="Place an exact number.", say="“Touch each mark as you count.”", student="“600 is 6 intervals from 0.”", ell="Count aloud together.", tier2="Label the marks in pencil first.",
+        watch="Arrow at the 7th mark (counted 0 as 100). Response: “Start at 0. The first jump is 100.”"),
+    _gd(intro="In this problem we find halfway between 500 and 900.", steps=["4 intervals.", "Each is 100.", "Halfway is 2 intervals: 700."], tools=[NLT(500, 900, 100, labels="ends", marks=[{"at": 700, "show": "?"}], answer=700)],
+        point="Halfway between two hundreds numbers.", say="“How many intervals to the middle?”", student="“700 is halfway between 500 and 900.”", ell="Frame: “Halfway is ___.”",
+        tier2="Count 500, 600, 700, 800, 900 on fingers. The middle finger is 700.", watch="Writing 600. Response: “Count back from 900 too.”"),
+    _gd(intro="In this problem the line is 210 to 220.", steps=["10 intervals.", "Each interval is 1.", "Count on: 211, 212, 213, 214."], tools=[NLT(210, 220, 1, labels="ends", marks=[{"at": 214, "show": "?"}], answer=214)],
+        point="Lines in 1s.", say="“210 to 220 is 10. 10 intervals. Each is?”", student="“Each interval is 1.”", ell="Count on together.", tier2="Label every mark.",
+        watch="Writing 250. Response: “Read the end: 220.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem the line is 0 to 1,000.", steps=["10 intervals: each is 100.", "Count in 100s.", "Write 200, 500, 800."], tools=[NLT(0, 1000, 100, labels=[0, 1000])],
+        point="★ Lines in 100s.", tell="“Count the gaps. Each is 100.”", ell="Frame: “Each interval is 100.”", tier2="Label every mark first.", watch="Writing 2, 5, 8. Response: “Each interval is 100.”"),
+    _gd(intro="In this problem we find halfway between 300 and 400.", steps=["300 to 400 is 100.", "Half of 100 is 50.", "Write 350."], tools=[NLT(300, 400, 10, labels="ends", marks=[{"at": 350, "show": "?"}], answer=350)],
+        point="★ Halfway.", tell="“Halfway is 50 more.”", ell="Frame: “Halfway is ___.”", tier2="Fold a strip in half.", watch="Writing 305. Response: “Half of 100 is 50.”"),
+    _gd(intro="In this problem the line is 400 to 500.", steps=["Count the intervals: 10.", "400 to 500 is 100.", "Each interval is 10."], tools=[NLT(400, 500, 10, labels="ends")],
+        point="★ Find the interval.", tell="“Count the gaps, not the marks.”", ell="Point to one interval.", tier2="Count in 10s from 400 to check.", watch="Writing 100. Response: “Is one gap 100? 400 + 100 is 500, the end.”"),
+    _gd(intro="In this problem the line is 100 to 200.", steps=["Each interval is 10.", "Count in 10s: 130, 180."], tools=[NLT(100, 200, 10, labels=[100, 200], marks=[{"at": 130, "show": "?"}, {"at": 180, "show": "?"}])],
+        point="★★ Lines in 10s.", tell="“Read both ends first.”", ell="Frame: “The start is 100. The end is 200.”", tier2="Label every mark.", watch="Writing 300 and 800. Response: “The end is 200.”"),
+    _gd(intro="In this problem we draw an arrow to 480.", steps=["Each interval is 10.", "Count in 10s: 410 ... 480.", "Draw the arrow."], tools=[NLT(400, 500, 10, labels="ends")],
+        point="★★ Place a number.", tell="“Touch each mark. Count in 10s.”", ell="Count aloud.", tier2="Label marks in pencil first.", watch="Arrow at 470 or 490. Response: “Count again from 400.”"),
+    _gd(intro="In this problem the line is 0 to 200.", steps=["10 intervals.", "Each interval is 20.", "Count in 20s: 20, 40, 60."], tools=[NLT(0, 200, 20, labels="ends", marks=[{"at": 60, "show": "?"}], answer=60)],
+        point="★★ Lines in 20s.", tell="“200 shared into 10 intervals.”", ell="Frame: “Each interval is ___.”", tier2="Count 2 tens for each jump.", watch="Writing 30 (counted in 10s). Response: “The end is 200, not 100.”"),
+    _gd(intro="In this problem Tiny says the line counts in 100s.", steps=["Count the intervals: 20.", "1,000 in 20 intervals: 50 each.", "Circle False. Write 50."], tools=[NLT(0, 1000, 50, labels=[0, 1000])],
+        point="★★★ Check the interval.", tell="“Count the gaps first.”", ell="Frame: “Tiny is wrong. Each interval is 50.”", tier2="Count in 50s along the line.",
+        watch="Circling True. Response: “Count in 100s along the marks. Do you reach 1,000 at the end?”", reveals="Finds the interval from the ends. Skip if overloaded."),
+    _gd(intro="In this problem A is 450 and B is 100 less.", steps=["Each interval is 50.", "100 less is 2 intervals back.", "Write 350."], tools=[NLT(0, 1000, 50, labels=[0, 500, 1000], marks=[{"at": 350, "show": "?"}], answer=350)],
+        point="★★★ Move 100 on a line in 50s.", tell="“100 is 2 intervals here.”", ell="Frame: “100 less than 450 is ___.”", tier2="Count back in 50s: 400, 350.",
+        watch="Writing 440 or 400. Response: “100 less: count back 2 jumps of 50.”", reveals="Reasons with intervals. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we find each interval.", steps=["0 to 1,000.", "10 intervals.", "Each is 100."], tools=[NLT(0, 1000, 100, labels="ends")],
+        point="Interval from the ends and the count.", reveals="100.", ell="Read the prompt aloud.", tier2="Allow a strip to count gaps.", watch="Writing 10. Note it for tomorrow."),
+    _gd(intro="In this problem the arrow is at the middle mark.", steps=["200 to 400.", "The middle is 300."], tools=[NLT(200, 400, 100, labels="ends", marks=[{"at": 300, "show": "?"}], answer=300)],
+        point="Reads an exact value at the midpoint.", reveals="300.", ell="Read the prompt aloud.", tier2="Allow counting in 100s.", watch="Writing 250 or 301. Note it for tomorrow."),
+]): p["guide"] = g

@@ -1,0 +1,190 @@
+"""G3 · Correspondence problems.
+Sources: WRM Y4 Spring Block 1 Step 14 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: two (or three) labelled sets of
+simple objects (shirts and caps, cups, ice cream scoops, bread), and a combination table: one set down the side, the
+other across the top, one cell for each combination."""
+import svg
+from lessons import BOX, SBOX, _gd, money_svg
+from defs._yb07 import (w4, fr, big, choices, vis, warm_guide, guide_url, TF, sets, combo_table, RED, BLUE, GRN, YEL, ORG)
+
+PUR, PNK, BRN, WHT = "#9b6fd0", "#f29cc0", "#a0673a", "#f5f0e6"
+
+
+def AR(r, c):
+    return {"k": "array", "rows": r, "cols": c, "showTotal": True}
+
+
+def MC(r, c):
+    return {"k": "multchart", "col": c, "hit": [r, c]}
+
+
+SHIRTS3 = ("Shirts", [("shirt", RED, "red"), ("shirt", BLUE, "blue"), ("shirt", GRN, "green")])
+CAPS2 = ("Caps", [("cap", YEL, "yellow"), ("cap", ORG, "orange")])
+
+W4, WARM = w4([
+    dict(q=big("6 × 7 = {B}"), a="42", slide="6 × 7 = ___", strand="Times tables", when="last month", calc=True),
+    dict(q=f'Circle the time.{vis(svg.clock(2, 25, r=58))}{choices(["2:25", "5:10"])}', a="2:25",
+         slide="Circle the time: 2:25 or 5:10?", strand="Time", when="last term"),
+    dict(q=f'How much money?{vis(money_svg([1], [50, 25], grade="Grade 3"))}<p class="big">QR {SBOX}</p>', a="QR 1.75",
+         slide="A QR 1 note, a 0.50 coin and a 0.25 coin. How much money?", strand="Money", when="last term"),
+    dict(q=big("2 × 3 × 5 = {B}"), a="30", slide="2 × 3 × 5 = ___", strand="Multiply", when="last week", calc=True),
+])
+
+L = dict(
+    id="G3_Correspondence_problems", warm_h=30, check_h=46,
+    tools=["array", "multchart", "equalgroups"],
+    grade="Grade 3",
+    title="Correspondence problems",
+    ican="I can find all the combinations and multiply to count them.",
+    ccss="3.OA.A.3, 3.OA.D.8",
+    wrm="WRM Year 4 · Spring Block 1 · Step 14",
+    warm_domains=["Times tables", "Time", "Money", "Multiply"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=big("3 × 2 = {B}"), a="6", slide="3 × 2 = ___", calc=True),
+        dict(q=big("5 × 4 = {B}"), a="20", slide="5 × 4 = ___", calc=True),
+        dict(q=f'Circle 3 groups of 2.{choices(["3 + 2", "3 × 2"])}', a="3 × 2", slide="Circle 3 groups of 2: 3 + 2 or 3 × 2?"),
+    ],
+    intro=dict(
+        vocab=[("combination", "one from each set, together"), ("multiply", "equal groups: 3 × 2"), ("table", "rows and columns to sort the combinations")],
+        svg=svg.side_by_side(sets([SHIRTS3, CAPS2], s=48), combo_table(["red", "blue", "green"], ["yellow", "orange"], fill=True, cw=120, rh=40, lw=80, fs=17), gap=30),
+        rule="For each shirt there are 2 caps. 3 shirts and 2 caps: 3 × 2 = 6 combinations.",
+        stem="For each ___, there are ___ choices of ___. There are ___ × ___ = ___ combinations.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Find all the combinations of 1 shirt and 1 cap.", svg=svg.side_by_side(sets([SHIRTS3, CAPS2], s=50), combo_table(["red", "blue", "green"], ["yellow", "orange"], fill=True, cw=124, rh=42, lw=84, fs=17), gap=30),
+             work=fr(f'3 × 2 = {BOX} combinations'), a="6",
+             notes="DO: Hold the red shirt. SAY: “For the red shirt, there are 2 caps: yellow, orange.” Same for blue, then green. Count the table: 6. SAY: “For each shirt, there are 2 choices of cap. 3 × 2 = 6.”"),
+        dict(prompt="Add 1 more cap. How many combinations now?", svg=sets([SHIRTS3, ("Caps", [("cap", YEL, ""), ("cap", ORG, ""), ("cap", PUR, "")])], s=42),
+             work=fr(f'3 × 3 = {BOX}'), a="9",
+             notes="ASK: “Each shirt now has 3 caps. How many for the red shirt?” (3.) “3 shirts, 3 caps each: 3 × 3 = 9.” Check: 6 + 3 more = 9."),
+        dict(prompt="4 ice cream flavors. 2 sauces. How many choices?", svg=combo_table(["vanilla", "mango", "lemon", "date"], ["honey", "berry"], cw=110, rh=40, lw=92, fs=16),
+             work=fr(f'4 × 2 = {BOX}'), a="8",
+             notes="THINK ALOUD: “I put the flavors down the side and the sauces across the top. Each cell is one choice. 4 rows, 2 columns: 4 × 2 = 8.”"),
+    ],
+    wedo=[
+        dict(prompt="2 cups. 4 juices. How many drinks?", svg=sets([("Cups", [("cup", WHT, "small"), ("cup", BLUE, "big")]),
+                                                                  ("Juices", [("circle", ORG, "orange"), ("circle", RED, "apple"), ("circle", YEL, "mango"), ("circle", GRN, "kiwi")])], s=42),
+             work=fr(f'2 × 4 = {BOX}'), a="8",
+             notes="ASK: “For each cup, how many juices?” (4.) Partners say the stem. “2 × 4 = 8.”"),
+        dict(prompt="Complete the table. How many pizzas?", svg=combo_table(["thin", "thick"], ["cheese", "olive", "corn"], fill={(0, 0), (0, 1), (0, 2)}, cw=136, rh=44, lw=86, fs=17),
+             work=fr(f'2 × 3 = {BOX}'), a="thick + cheese, thick + olive, thick + corn · 6",
+             notes="ASK: “The thin row is done. What goes in the thick row?” Students write the 3 combinations, then count: 2 × 3 = 6."),
+        dict(prompt="Mo says 3 rides and 5 games make 8 choices. Circle True or False.", work=TF + fr(f'3 × 5 = {BOX}'), a="False · 15",
+             notes="ASK: “Add or multiply?” SAY: “For each ride, there are 5 games. 3 groups of 5: 3 × 5 = 15. Adding counts the things, not the pairs.”"),
+        dict(prompt="5 shirts. 2 shorts. How many outfits?", work=fr(f'{BOX} × {BOX} = {BOX}'), a="5 × 2 = 10",
+             notes="Cold call: “For each shirt, how many shorts?” (2.) “5 × 2 = 10.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="2 shirts. 2 caps. How many combinations?", svg=sets([("Shirts", [("shirt", RED, ""), ("shirt", GRN, "")]), ("Caps", [("cap", YEL, ""), ("cap", BLUE, "")])], s=46),
+             work=fr(f'2 × 2 = {BOX}'), a="4"),
+        dict(stars=1, prompt="Count the combinations.", svg=combo_table(["water", "milk"], ["apple", "date", "banana", "grape", "orange"], fill=True, cw=94, rh=40, lw=78, fs=14),
+             work=fr(f'2 × 5 = {BOX}'), a="10"),
+        dict(stars=1, prompt="4 shirts. 3 caps. How many combinations?", work=fr(f'4 × 3 = {BOX} combinations'), a="12"),
+        dict(stars=2, prompt="6 sandwiches. 2 drinks. How many meals?", work=fr(f'{BOX} × {BOX} = {BOX}'), a="6 × 2 = 12"),
+        dict(stars=2, prompt="There are 12 combinations. There are 4 shirts. How many caps?", work=fr(f'4 × {BOX} = 12'), a="3"),
+        dict(stars=2, prompt="3 cones. 6 flavors. How many ice creams?", work=choices(["3 + 6", "3 × 6"]) + fr(f'= {BOX}'), a="3 × 6 = 18"),
+        dict(stars=3, wide=True, prompt="2 breads. 3 fillings. 2 drinks. How many meals?", svg=sets([("Bread", [("bread", "#e8c38a", "white"), ("bread", BRN, "brown")]),
+                                                                                         ("Filling", [("circle", YEL, "cheese"), ("circle", WHT, "egg"), ("circle", ORG, "chicken")]),
+                                                                                         ("Drink", [("cup", WHT, "milk"), ("cup", ORG, "juice")])], s=40, sep=26),
+             work=fr(f'2 × 3 × 2 = {BOX}'), a="12"),
+        dict(stars=3, prompt="Are “cheese + white bread” and “white bread + cheese” the same combination?", work=choices(["same", "different"]), a="same"),
+    ],
+    exit=[
+        dict(wide=True, prompt="A menu has 2 breads and 3 fillings. How many sandwiches?", work=fr(f'{BOX} × {BOX} = {BOX} combinations'), a="2 × 3 = 6"),
+        dict(wide=True, prompt="Aisha: 3 headbands, 5 clips. Kim: 2 headbands, 6 clips. Who has more combinations?",
+             work=fr(f'Aisha: 3 × 5 = {BOX}') + fr(f'Kim: 2 × 6 = {BOX}') + choices(["Aisha", "Kim"]), a="15 · 12 · Aisha"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find all the combinations and multiply to count them."
+
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 14 · Correspondence problems"
+L["guide_url"] = guide_url("G3", 5, 14)
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To count combinations from two (or three) sets, list them in order, then multiply the sizes of the sets: “For each ___, there are ___ choices of ___. There are ___ × ___ = ___ combinations.”</p>
+<div class="dnm"><b>Do not miss:</b> for each item in set A there are the same choices in set B, so we multiply (not add). List in order so none is missed. Cheese + white is the same as white + cheese.</div>
+<h4>Key model</h4><p>Two labelled sets, a list in order, then a table (one set down, one across): rows × columns.</p>
+<h4>Avoid</h4><p>Random listing. Jumping to × before a list shows why.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, time, money, multiply.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>3 × 2.</li><li>5 × 4.</li><li>3 groups of 2 is 3 × 2.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot multiply two small numbers, keep listing in order and counting; then show the multiplication matches the count.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>combination</b> = one from each set, together</li><li><b>multiply</b> = equal groups: 3 × 2</li><li><b>table</b> = rows and columns to sort the combinations</li></ul>
+<h4>Teacher words</h4><ul><li>“For each shirt, how many choices of cap?”</li><li>“Let’s list them in order so we don’t miss any.”</li><li>“Add or multiply? How do you know?”</li></ul>
+<h4>Routine</h4><p>List it, count it, say “for each ...”, write a × b, check they match.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>3 shirts, 2 caps: list in order, count 6, 3 × 2 = 6.</li><li>Add a cap: 3 × 3 = 9.</li><li>Ice cream in a table: 4 × 2 = 8.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds the sets</b> (3 + 2 = 5): “List them. For EACH shirt, how many caps?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to one item in the first set. B traces to each item in the second set and counts. Then both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Misses combinations when listing:</b> “Keep one the same. Change the other. Then swap.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes in two colors for pairing.</p>
+<h4>Skip if overloaded</h4><p>Protect: list in order, multiply two set sizes. Leave three sets (★★★) until two sets are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>2 × 3 = 6. Shows: multiplies set sizes with the stem.</li><li>Aisha 15, Kim 12: Aisha. Shows: multiplies, then compares.</li></ul>
+<h4>Show call</h4><p>Show Mo: “8 choices from 3 rides and 5 games.” “Is Mo correct? Add or multiply? Why?” (No: 3 × 5 = 15.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“For each ___, there are ___ choices of ___.” “There are ___ × ___ = ___ combinations.” “I multiply because each choice goes with every other.”</p><h4>Support</h4><p>Cubes in two colors, a blank table and a multiplication chart.</p>""",
+}
+L["warm_guide"] = warm_guide("Read every box aloud. Help: 5 × 7 and 1 more 7; the minute hand on 5 is 25 minutes; count the note, then the coins; 2 × 3 first, then × 5.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find 3 × 2.", steps=["3 groups of 2.", "Count in 2s: 2, 4, 6.", "Write 6."], tools=[AR(3, 2)],
+        point="Multiply small numbers.", say="“3 groups of 2?”", ell="Frame: “3 groups of 2 is ___.”", tier2="Make 3 groups of 2 cubes.",
+        watch="Writing 5 (adds). Response: “Times means groups.”", stuck="Gate: list and count first; then show 3 × 2 matches."),
+    _gd(intro="In this problem we find 5 × 4.", steps=["5 groups of 4.", "Count in 4s or 5s.", "Write 20."], tools=[MC(5, 4)],
+        point="Recall a fact.", say="“5 × 4. Count in 5s 4 times.”", ell="Frame: “5 × 4 = ___.”", tier2="Use the multiplication chart: read down column 4.", watch="Writing 9. Response: “Groups, not add.”"),
+    _gd(intro="In this problem we find 3 groups of 2.", steps=["Groups means multiply.", "Circle 3 × 2."], tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": "?", "answer": 6}],
+        point="Equal groups is multiplication.", say="“Add or multiply?”", ell="Read both choices aloud.", tier2="Build 3 groups of 2.", watch="Circling 3 + 2. Response: “3 + 2 is 5. 3 groups of 2 is 6.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: combination, multiply and table.",
+                       point="Each shirt goes with every cap, so each shirt makes the same number of combinations. That is equal groups, so we multiply: 3 groups of 2 is 3 × 2.",
+                       ell="Hold up 1 shirt and 1 cap together: “one combination”. Chorus the stem: “For each shirt, there are 2 choices of cap.”",
+                       student="“For each ___, there are ___ choices of ___. There are ___ × ___ = ___ combinations.” Rehearse: choral, partner, on your own.",
+                       tier2="Use cubes in two colors. Pair them in order on a table mat before writing any × fact.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we find all the shirt and cap combinations.", steps=["Red shirt: yellow cap, orange cap.", "Blue shirt: yellow, orange.", "Green shirt: yellow, orange.", "Count: 6. 3 × 2 = 6."],
+        tools=[AR(3, 2)], point="List in order, then multiply.", say="“For each shirt, how many caps?”", student="“For each shirt, there are 2 choices of cap. There are 3 × 2 = 6 combinations.”",
+        ell="Point to one shirt, trace to each cap.", tier2="Use 3 cubes and 2 cubes; pair them.", watch="Writing 5 (adds). Response: “Count the table. 6.”"),
+    _gd(intro="In this problem there are 3 caps now.", steps=["Each shirt has 3 caps.", "3 shirts: 3 × 3.", "Write 9."], tools=[AR(3, 3)],
+        point="More choices: more combinations.", say="“How many caps for each shirt now?”", student="“There are 3 × 3 = 9 combinations.”", ell="Frame: “For each shirt, there are 3 caps.”",
+        tier2="Add a column to the table.", watch="Writing 7 (6 + 1). Response: “Each shirt gets the new cap: 3 more.”"),
+    _gd(intro="In this problem we use a table for ice creams.", steps=["Flavors down the side: 4 rows.", "Sauces across the top: 2 columns.", "4 × 2 = 8."], tools=[AR(4, 2)],
+        point="A table shows rows × columns.", say="“How many rows? How many columns?”", student="“There are 4 × 2 = 8 choices.”", ell="Point: rows go across, columns go down.",
+        tier2="Write one choice in each cell, then count.", watch="Writing 6 (4 + 2). Response: “Count the cells: 8.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we pair cups and juices.", steps=["For each cup: 4 juices.", "2 cups: 2 × 4.", "Write 8."], tools=[AR(2, 4)],
+        point="Two sets: multiply.", say="“For each cup, how many juices?”", student="“For each cup, there are 4 choices of juice.”", ell="Partners say the stem.", tier2="Draw lines from each cup to each juice.",
+        watch="Writing 6. Response: “Count the lines from each cup.”"),
+    _gd(intro="In this problem we complete the pizza table.", steps=["Thin row is done.", "Write the thick row: cheese, olive, corn.", "2 × 3 = 6."], tools=[AR(2, 3)],
+        point="Complete a table, then multiply.", say="“What goes in the thick row?”", student="“There are 2 × 3 = 6 pizzas.”", ell="Read the row and column heads aloud.",
+        tier2="Copy the thin row, change thin to thick.", watch="Leaving cells empty. Response: “Every cell is one pizza.”"),
+    _gd(intro="In this problem Mo adds 3 + 5.", steps=["For each ride: 5 games.", "3 × 5 = 15.", "Circle False."], tools=[AR(3, 5)],
+        point="Multiply, not add.", say="“Add or multiply? How do you know?”", student="“I multiply because each ride goes with every game.”", ell="Frame: “Mo is wrong. It is 15.”",
+        tier2="Draw 3 rides and 5 games; join each pair.", watch="Circling True. Response: “List the first ride: 5 choices already.”"),
+    _gd(intro="In this problem we find outfits.", steps=["For each shirt: 2 shorts.", "5 shirts: 5 × 2.", "Write 10."], tools=[AR(5, 2)],
+        point="Write the multiplication.", say="“How many shirts? How many shorts?”", student="“There are 5 × 2 = 10 outfits.”", ell="Read the problem aloud.", tier2="Draw a quick table.",
+        watch="Writing 7. Response: “For each shirt, how many shorts?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we pair 2 shirts and 2 caps.", steps=["Red shirt: 2 caps.", "Green shirt: 2 caps.", "2 × 2 = 4."], tools=[AR(2, 2)],
+        point="★ Small sets.", tell="“For each shirt, count the caps.”", ell="Frame: “For each shirt, there are 2 caps.”", tier2="Draw lines to pair them.", watch="Writing 2. Response: “Each shirt has 2 caps.”"),
+    _gd(intro="In this problem we count a full table.", steps=["2 rows, 5 columns.", "2 × 5 = 10."], tools=[AR(2, 5)],
+        point="★ Rows × columns.", tell="“Count the cells. Check with ×.”", ell="Point to rows and columns.", tier2="Count the cells one by one first.", watch="Writing 7. Response: “Count the cells.”"),
+    _gd(intro="In this problem there are 4 shirts and 3 caps.", steps=["For each shirt: 3 caps.", "4 × 3 = 12."], tools=[AR(4, 3)],
+        point="★ Multiply set sizes.", tell="“For each shirt, how many caps?”", ell="Frame: “4 × 3 = ___.”", tier2="Draw a 4 by 3 table.", watch="Writing 7. Response: “Add or multiply?”"),
+    _gd(intro="In this problem we find meals.", steps=["6 sandwiches.", "For each: 2 drinks.", "6 × 2 = 12."], tools=[AR(6, 2)],
+        point="★★ Write the fact.", tell="“Which numbers go in the boxes?”", ell="Read aloud. Underline the numbers.", tier2="Draw 6 rows of 2.", watch="Writing 8. Response: “For each sandwich: 2 drinks.”"),
+    _gd(intro="In this problem we know the total: 12.", steps=["4 shirts × ___ caps = 12.", "4 × 3 = 12.", "Write 3."], tools=[MC(4, 3)],
+        point="★★ Missing factor.", tell="“Count in 4s to 12.”", ell="Frame: “4 × ___ = 12.”", tier2="Use the chart: column 4.", watch="Writing 8 (12 − 4). Response: “4 times what is 12?”"),
+    _gd(intro="In this problem we choose add or multiply.", steps=["For each cone: 6 flavors.", "Circle 3 × 6.", "Write 18."], tools=[AR(3, 6)],
+        point="★★ Choose the operation.", tell="“Each cone goes with every flavor.”", ell="Read both choices.", tier2="Draw 3 cones, 6 lines each.", watch="Circling 3 + 6. Response: “List the first cone: 6 already.”"),
+    _gd(intro="In this problem there are 3 sets.", steps=["Bread × filling: 2 × 3 = 6.", "Each of those with 2 drinks.", "6 × 2 = 12."], tools=[AR(6, 2)],
+        point="★★★ Three sets.", tell="“Multiply all three.”", ell="Frame: “2 × 3 × 2 = ___.”", tier2="Find the sandwiches first (6), then add drinks.",
+        watch="Writing 7 (adds). Response: “For each sandwich, 2 drinks.”", reveals="Extends to three sets. Skip if overloaded."),
+    _gd(intro="In this problem the order changes.", steps=["Same bread, same filling.", "Only the order is different.", "Circle same."], tools=[AR(2, 3)],
+        point="★★★ Order does not make a new combination.", tell="“Is it the same sandwich?”", ell="Frame: “It is the same combination.”", tier2="Hold the 2 cards; swap them.",
+        watch="Circling different. Response: “Is it a new sandwich?”", reveals="Avoids double counting. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem a menu has 2 breads and 3 fillings.", steps=["For each bread: 3 fillings.", "2 × 3 = 6."], tools=[AR(2, 3)],
+        point="Multiplies set sizes.", reveals="2 × 3 = 6.", ell="Read the prompt aloud.", tier2="Allow a table.", watch="5 (adds). Note it for tomorrow."),
+    _gd(intro="In this problem we compare Aisha and Kim.", steps=["Aisha: 3 × 5 = 15.", "Kim: 2 × 6 = 12.", "15 is more: Aisha."], tools=[AR(3, 5)],
+        point="Multiplies, then compares.", reveals="15 · 12 · Aisha.", ell="Read the prompt aloud.", tier2="Allow the multiplication chart.", watch="Adding (8 and 8). Note it for tomorrow."),
+]): p["guide"] = g

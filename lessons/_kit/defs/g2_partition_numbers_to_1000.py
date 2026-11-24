@@ -1,0 +1,181 @@
+"""G2 · Partition numbers to 1,000.
+Sources: WRM Y3 Autumn Block 1 Step 6 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base-10 blocks in hundreds,
+tens and ones order, a big place value chart with counters, and part-whole models with the whole on top."""
+import svg
+from lessons import BOX, SBOX, _gd, coins_svg
+from defs._yb07 import (w4, fr, big, choices, vis, ns, PV, warm_guide, guide_url, hto_chart, pw, b10, TF)
+
+HTO = fr(f'{SBOX} hundreds, {SBOX} tens and {SBOX} ones')
+
+W4, WARM = w4([
+    dict(q=big("7 + 6 = {B}"), a="13", slide="7 + 6 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'Circle the time.{vis(svg.clock(3, 30, r=58))}{choices(["3 o’clock", "half past 3"])}', a="half past 3",
+         slide="Circle the time: 3 o’clock or half past 3?", strand="Time", when="last term"),
+    dict(q=f'Count the money.{vis(coins_svg([25, 10, 5], grade="Grade 2"))}<p class="big">{SBOX} dirhams</p>', a="40 dirhams",
+         slide="25 dh, 10 dh and 5 dh. How many dirhams?", strand="Money", when="last term"),
+    dict(q=big("46 − 20 = {B}"), a="26", slide="46 − 20 = ___", strand="Subtract tens", when="last term", calc=True),
+])
+
+L = dict(
+    id="G2_Partition_numbers_to_1000", warm_h=30, check_h=46,
+    tools=["pvchart", "flat", "rod", "cube", "partwhole"],
+    grade="Grade 2",
+    title="Partition numbers to 1,000",
+    ican="I can partition a 3-digit number into hundreds, tens and ones.",
+    ccss="2.NBT.A.1, 2.NBT.A.3",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 6",
+    warm_domains=["Add facts", "Time", "Money", "Subtract tens"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=big("24 = 20 + {B}"), a="4", slide="24 = 20 + ___"),
+        dict(q=f'What is the <b>3</b> worth in 38?{choices([3, 30])}', a="30", slide="What is the 3 worth in 38? 3 or 30?"),
+        dict(q=f'Circle the number.<p class="big">1 hundred, 2 tens, 5 ones</p>{choices([125, 152, 521])}', a="125", slide="1 hundred, 2 tens, 5 ones. Circle: 125, 152 or 521?"),
+    ],
+    intro=dict(
+        vocab=[("partition", "split a number into parts"), ("part", "a piece of the whole"), ("whole", "all of it, the number")],
+        svg=svg.side_by_side(svg.base10_hto(3, 4, 3, s=8), pw(343, [300, 40, 3], r=30), gap=36),
+        rule="Find the value of each digit. Write the parts with +. 343 = 300 + 40 + 3.",
+        stem="___ is a part, ___ is a part and ___ is a part. The whole is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Partition 343. Write the parts.", svg=svg.base10_hto(3, 4, 3, s=8), work=ns(343),
+             a="3 hundreds, 4 tens and 3 ones · 343 = 300 + 40 + 3",
+             notes="DO: Point to the flats: “100, 200, 300.” The rods: “10, 20, 30, 40.” The cubes: “1, 2, 3.” SAY: “300 is a part, 40 is a part and 3 is a part. The whole is 343.” Write 343 = 300 + 40 + 3."),
+        dict(prompt="Complete the part-whole model.", svg=pw(257, [None, None, None]), work="",
+             a="200, 50, 7 · 257 = 200 + 50 + 7",
+             notes="THINK ALOUD: “257 is the whole. It goes on top. The 2 is in the hundreds place: it is worth 200. The 5 is worth 50. The 7 is worth 7.” Write the parts, then the number sentence."),
+        dict(wide=True, prompt="Partition 406.", svg=hto_chart(4, 0, 6), work=ns(406, 2),
+             a="406 = 400 + 6",
+             notes="ASK: “How many tens?” (0.) SAY: “There are no tens. The 0 keeps the tens place. The parts are 400 and 6.” Write 406 = 400 + 6."),
+    ],
+    wedo=[
+        dict(prompt="Complete the part-whole model.", svg=pw(425, [400, None, None]), work="",
+             a="20 and 5 · 425 = 400 + 20 + 5",
+             notes="ASK: “What is the 2 worth? What is the 5 worth?” Partners say the stem together."),
+        dict(prompt="What is the number? Complete the part-whole model.", svg=hto_chart(2, 6, 1), work=vis(pw(None, [None, None, None], r=28)),
+             a="261 · 261 = 200 + 60 + 1",
+             notes="Count each column. SAY: “2 hundreds, 6 tens and 1 one. The number is 261.” Then write the values."),
+        dict(prompt="Circle the value of the 6 in 462.", work=big("462") + choices([6, 60, 600]),
+             a="60", notes="ASK: “Which place is the 6 in?” (tens.) “What is it worth?” (60.) Then the 6 in 621: worth 600."),
+        dict(wide=True, prompt="Complete.", work=fr(f'738 = 700 + {BOX} + 8'),
+             a="30", notes="Cold call: “What is the 3 in 738 worth?” (30.) “Check: 700 + 30 + 8 = 738.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the part-whole model.", svg=pw(157, [100, None, None]), work="", a="50 and 7"),
+        dict(stars=1, prompt="What is the number? Complete the part-whole model.", svg=hto_chart(3, 1, 5), work=vis(pw(None, [None, None, None], r=28)),
+             a="315 · 300, 10 and 5"),
+        dict(stars=1, prompt="Partition 234. Complete the part-whole model.", svg=svg.base10_hto(2, 3, 4, s=8), work=vis(pw(234, [None, None, None], r=28)),
+             a="200, 30 and 4"),
+        dict(stars=2, wide=True, prompt="Complete.", work=fr(f'673 = 600 + {BOX} + 3'), a="70"),
+        dict(stars=2, prompt="Partition 206.", svg=pw(206, [None, None]), work="", a="200 and 6"),
+        dict(stars=2, prompt="Write the value of the 3.", work=fr(f'137: {BOX}') + fr(f'390: {BOX}'), a="30 · 300"),
+        dict(stars=3, wide=True, prompt="Circle True or False. 538 = 500 + 3 + 8", work=TF + ns(538), a="False · 538 = 500 + 30 + 8"),
+        dict(stars=3, wide=True, prompt="Find the whole.", work=fr(f'{BOX} = 700 + 5') + fr(f'{BOX} = 60 + 2 + 400'), a="705 · 462"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Partition 518.", svg=svg.base10_hto(5, 1, 8, s=7), work=ns(518), a="518 = 500 + 10 + 8"),
+        dict(wide=True, prompt="Circle the value of the 3 in 390.", work=choices([3, 30, 300]), a="300"),
+    ],
+)
+L["student_intro"] = "In this lesson we will partition a 3-digit number into hundreds, tens and ones."
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 6 · Partition numbers to 1,000"
+L["guide_url"] = guide_url("G2", 1, 6)
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number is partitioned into the value of its hundreds, tens and ones and written as an addition: “___ is a part, ___ is a part and ___ is a part. The whole is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> partition into the value, not the digit: 343 = 300 + 40 + 3. A 0 keeps its place (406 = 400 + 6).</div>
+<h4>Key model</h4><p>Base-10 blocks, a hundreds / tens / ones chart and a part-whole model (whole on top, parts below).</p>
+<h4>Avoid</h4><p>538 = 500 + 3 + 8 (the tens digit, not its value). Other ways to partition come next lesson.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, money, subtract tens.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 24 = 20 + 4.</li><li>Part-whole model to 100.</li><li>Count hundreds, tens and ones.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student writes 24 = 2 + 4, stop. Build 24 with rods and cubes and partition it in a part-whole model (TA pre-teach) before 3-digit numbers.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>part</b> = a piece of the whole</li><li><b>whole</b> = all of it, the number</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the value of this digit? Where is it?”</li><li>“What is the whole? What are the parts?”</li><li>“Write it as an addition: ___ + ___ + ___.”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, write it: place, value, part, addition. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Base-10: name each place, say each value, write the addition.</li><li>Part-whole model: the whole on top, three parts.</li><li>A 0 in the tens: two parts.</li></ol>
+<h4>Watch for</h4><ul><li><b>343 = 3 + 4 + 3:</b> “The 4 is in the tens place. What is it worth?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to a digit. B says “The ___ is worth ___.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>The whole and a part swapped:</b> “The whole goes on top. The parts add up to the whole.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 blocks and a part-whole mat on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: standard partition, part-whole model, addition. Leave the ★★★ problems until standard partitioning is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>518 = 500 + 10 + 8. Shows: partitions into values and writes the addition.</li><li>300. Shows: reads value from the place.</li></ul>
+<h4>Show call</h4><p>Show 538 = 500 + 3 + 8 in a part-whole model. “Is this correct? How do you know?” (False: the 3 is worth 30.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ hundreds, ___ tens and ___ ones.” “The ___ is worth ___.” “___ = ___ + ___ + ___.”</p><h4>Support</h4><p>Base-10 blocks, place value counters and a part-whole mat.</p>""",
+}
+L["warm_guide"] = warm_guide("Read every box aloud. Help: make 10 (7 + 3 + 3); the minute hand on 6 is half past; count the coins from the biggest; take away tens: 46, 36, 26.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we partition 24.", steps=["24 is 2 tens and 4 ones.", "2 tens is 20.", "Write 4."], tools=[PV(24)],
+        point="Partition a 2-digit number by value.", say="“What is the 2 worth?”", ell="Frame: “24 is 20 and ___.”", tier2="Build 24 with 2 rods and 4 cubes.",
+        watch="Writing 2 + 4. Response: “The 2 is in the tens place. It is worth 20.”", stuck="Gate: partition 2-digit numbers with rods and cubes first."),
+    _gd(intro="In this problem we find what the 3 in 38 is worth.", steps=["The 3 is in the tens place.", "3 tens is 30.", "Circle 30."], tools=[PV(38)],
+        point="Value of a tens digit.", say="“Which place is the 3 in?”", ell="Frame: “The 3 is worth ___.”",
+        tier2="Build 38 with 3 rods and 8 cubes. Count the rods: 10, 20, 30.", watch="Circling 3. Response: “Count the rods in 10s.”"),
+    _gd(intro="In this problem we find the number with 1 hundred, 2 tens and 5 ones.", steps=["Hundreds: 1.", "Tens: 2. Ones: 5.", "Circle 125."], tools=[PV(125)],
+        point="Hundreds, tens and ones make a 3-digit number.", say="“Start with the hundreds.”", ell="Frame: “1 hundred, 2 tens and 5 ones is 125.”", tier2="Build it: 1 flat, 2 rods, 5 cubes.",
+        watch="Circling 521. Response: “Hundreds first, then tens, then ones.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: partition, part and whole.",
+                       point="We split a number into the value of each digit. The parts add up to the whole, because 300 and 40 and 3 more make 343.",
+                       ell="Pre-teach 3 words with a gesture: hands together for “whole”, hands apart for “partition”. Point to each part.",
+                       student="“___ is a part, ___ is a part and ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Build the number with blocks, then move each group into a circle of the part-whole mat before writing.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we partition 343 from blocks.", steps=["Count the flats: 300.", "Count the rods: 40.", "Count the cubes: 3.", "Write 343 = 300 + 40 + 3."], tools=[PV(343)],
+        point="Each part is the value of a digit.", say="“The 4 is worth 40 because it is in the tens place.”", student="“300 is a part, 40 is a part and 3 is a part. The whole is 343.”",
+        ell="Point to each block group as you say its value.", tier2="Build 343 with real blocks. Cover two groups, say one value at a time.",
+        watch="Writing 3 + 4 + 3. Response: “Count the rods: 10, 20, 30, 40. The 4 is worth 40.”"),
+    _gd(intro="In this problem we fill the part-whole model for 257.", steps=["Write 257 on top: the whole.", "The 2 is worth 200.", "The 5 is worth 50. The 7 is worth 7.", "Write 257 = 200 + 50 + 7."], tools=[{"k": "partwhole", "whole": 257, "parts": [200, 50, 7]}],
+        point="The whole on top, the parts below.", say="“The parts add up to the whole.”", student="“257 = 200 + 50 + 7.”", ell="Gesture: whole on top, parts below.",
+        tier2="Build 257 with blocks, then move each group onto a part circle.", watch="Writing 257 in a part circle. Response: “257 is all of it. It goes on top.”"),
+    _gd(intro="In this problem there are no tens.", steps=["4 hundreds: 400.", "0 tens: no tens part.", "6 ones: 6.", "Write 406 = 400 + 6."], tools=[PV(406)],
+        point="A 0 keeps the place. There is no tens part.", say="“How many tens? 0.”", student="“406 = 400 + 6.”", ell="Frame: “There are 0 tens.”",
+        tier2="Build it: 4 flats, no rods, 6 cubes.", watch="Reading 406 as 46. Response: “Read the chart: 4 hundreds. It is 406.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem the whole is 425 and one part is 400.", steps=["The 2 is in the tens: 20.", "The 5 is in the ones: 5.", "Write 425 = 400 + 20 + 5."], tools=[{"k": "partwhole", "whole": 425, "parts": [400, "?", "?"]}],
+        point="Find the missing parts by value.", say="“What is the 2 worth?”", student="“20 is a part and 5 is a part.”", ell="Partners say the stem together.", tier2="Build 425 with blocks.",
+        watch="Writing 2 and 5. Response: “The 2 is in the tens place. Count the rods.”"),
+    _gd(intro="In this problem we read the chart and partition the number.", steps=["Count the 100s: 2.", "Count the 10s: 6. Count the 1s: 1.", "Write 261 on top.", "Write 200, 60 and 1 below."], tools=[PV(261)],
+        point="Chart to number to parts.", say="“How many hundreds? Tens? Ones?”", student="“2 hundreds, 6 tens and 1 one. The number is 261.”", ell="Point to each column heading.",
+        tier2="Put real counters on a chart.", watch="Writing 216. Response: “Hundreds first, then tens, then ones.”"),
+    _gd(intro="In this problem we find what the 6 is worth.", steps=["Find the 6 in 462.", "It is in the tens place.", "Circle 60."], tools=[PV(462)],
+        point="Same digit, different place, different value.", say="“The 6 in 621 is worth 600. The 6 in 462?”", student="“The 6 is worth 60 because it is in the tens place.”",
+        ell="Forced choice first: “6 or 60?”", tier2="Put 462 in a place value chart. Point to the 6.", watch="Circling 6. Response: “Which place? Tens. 6 tens is 60.”"),
+    _gd(intro="In this problem we find a missing part.", steps=["738: the 3 is in the tens.", "Write 30.", "Check: 700 + 30 + 8 = 738."], tools=[PV(738)],
+        point="Missing part by value.", say="“What is the 3 worth?”", student="“The 3 is worth 30.”", ell="Read each sentence aloud.", tier2="Use place value arrow cards: 700, 30, 8.",
+        watch="Writing 3 and 5. Response: “Check: does 700 + 3 + 8 make 738?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we fill the part-whole model for 157.", steps=["The 5 is worth 50.", "The 7 is worth 7.", "Write 50 and 7."], tools=[{"k": "partwhole", "whole": 157, "parts": [100, "?", "?"]}],
+        point="★ Part-whole model.", tell="“Each part is a value: hundreds, tens, ones.”", ell="Point: whole on top, parts below.", tier2="Build 157 with blocks.",
+        watch="Writing 5 and 7. Response: “The 5 is in the tens place.”"),
+    _gd(intro="In this problem we read the chart.", steps=["Count each column.", "Write 315 on top.", "Write 300, 10 and 5 below."], tools=[PV(315)],
+        point="★ Chart to number to parts.", tell="“1 ten is worth 10.”", ell="Frame: “3 hundreds, 1 ten and 5 ones.”", tier2="Put counters on a chart.",
+        watch="Writing 300 + 1 + 5. Response: “1 ten is 10.”"),
+    _gd(intro="In this problem we partition 234 from blocks.", steps=["Count the flats: 200.", "Count the rods: 30.", "Count the cubes: 4.", "Write 200, 30 and 4."], tools=[PV(234)],
+        point="★ Blocks to parts.", tell="“Count each kind of block. Write its value.”", ell="Frame: “30 is a part.”", tier2="Build it with real blocks.",
+        watch="Writing 3 + 4. Response: “Count the rods in 10s.”"),
+    _gd(intro="In this problem we find a missing part.", steps=["673: the 7 is in the tens.", "The 7 is worth 70.", "Write 70."], tools=[PV(673)],
+        point="★★ Missing part by value.", tell="“Check: do the parts make the whole?”", ell="Read each sentence aloud.", tier2="Use arrow cards.",
+        watch="Writing 3 and 7. Response: “Which place is it in?”"),
+    _gd(intro="In this problem 206 has no tens.", steps=["The 2 is worth 200.", "0 tens: no part.", "The 6 is worth 6.", "Write 206 = 200 + 6."], tools=[PV(206)],
+        point="★★ A 0 keeps the place.", tell="“There are 0 tens. Only 2 parts.”", ell="Frame: “There are 0 tens.”", tier2="Build it: 2 flats, 6 cubes.",
+        watch="Writing 20 + 6. Response: “The 2 is in the hundreds place.”"),
+    _gd(intro="In this problem we find what the 3 is worth.", steps=["137: the 3 is in the tens. 30.", "390: the 3 is in the hundreds. 300."], tools=[PV(390)],
+        point="★★ Value of a digit.", tell="“Find the place first. Then the value.”", ell="Frame: “The 3 is worth ___.”", tier2="Put each number in a place value chart.",
+        watch="Writing 3 for both. Response: “Which place is the 3 in?”"),
+    _gd(intro="In this problem we check a partition.", steps=["538: the 3 is in the tens.", "The 3 is worth 30, not 3.", "Circle False.", "Write 538 = 500 + 30 + 8."], tools=[PV(538)],
+        point="★★★ Spot the mistake: digit, not value.", tell="“Check the tens. Is it 3 or 30?”", ell="Frame: “It is false. The 3 is worth 30.”", tier2="Build 538 with blocks.",
+        watch="Circling True. Response: “Add 500 + 3 + 8. Is it 538?” (No, 511.)", reveals="Partitions by value. Skip if overloaded."),
+    _gd(intro="In this problem we find the whole from the parts.", steps=["700 + 5: 7 hundreds, 0 tens, 5 ones.", "Write 705.", "60 + 2 + 400: find the hundreds first.", "Write 462."], tools=[PV(462)],
+        point="★★★ Parts to whole, with 0 and in a new order.", tell="“Find the hundreds part first.”", ell="Read each sentence aloud.", tier2="Put arrow cards on top of each other.",
+        watch="Writing 75 or 624. Response: “Which part is hundreds? Put it first.”", reveals="Builds the whole from any order. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we partition 518.", steps=["500, 10 and 8.", "Write 518 = 500 + 10 + 8."], tools=[PV(518)],
+        point="Partitions into values.", reveals="518 = 500 + 10 + 8.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="500 + 1 + 8. Note it for tomorrow."),
+    _gd(intro="In this problem we find what the 3 in 390 is worth.", steps=["The 3 is in the hundreds place.", "Circle 300."], tools=[PV(390)],
+        point="Reads value from the place.", reveals="300.", ell="Read the prompt aloud.", tier2="Allow a place value chart.", watch="Circling 3 or 30. Note it for tomorrow."),
+]): p["guide"] = g
