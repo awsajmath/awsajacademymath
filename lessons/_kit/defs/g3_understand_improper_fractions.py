@@ -1,0 +1,208 @@
+"""G3 · Understand improper fractions.
+Sources: WRM Y4 Spring Block 3 (Fractions) Step 6 teaching slides, worksheet, TA pre-teach, answers, true or false
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of whole bars of the same length (every
+part counted across the wholes), blank bars to shade, and a double number line (mixed numbers above, improper
+fractions below)."""
+from lessons import SBOX, BOX, choices, _gd
+from defs._w09_g3g4 import M, nl, xeq, cards2, bubble, row, col, R, C1, C2, C3
+from defs._g4_fractions_b import fbars
+
+B = lambda rows, unit=110, h=50, write=False: fbars(rows, unit=unit, h=h, gap=12, fs=30, bgap=10, write=write)
+W = lambda n, d: xeq([(n, d), "=", "box", "wholes" if n != d else "whole"], fs=36, write=True)
+
+L = dict(
+    id="G3_Understand_improper_fractions", warm_h=30, check_h=48,
+    tools=["numberline", "grid", "counters", "dots"],
+    grade="Grade 3",
+    title="Understand improper fractions",
+    ican="I can count equal parts past 1 whole and name an improper fraction.",
+    ccss="3.NF.A.1, 3.NF.A.3.C",
+    wrm="WRM Year 4 · Spring Block 3 · Step 6",
+    warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+    warm=[
+        dict(low=dict(q=f'{xeq([(3, 3), "=", "box", "whole"], fs=28, write=True)}', a="1", slide="3/3 = ___ whole"),
+             high=dict(q=f'Write &lt; or &gt;. {xeq([M(2, 3, 5), "o", M(2, 1, 5)], fs=28, write=True)}', a="2 3/5 > 2 1/5", slide="Write < or >: 2 3/5 ○ 2 1/5")),
+        dict(low=dict(q=f'<p class="big">57 + 26 = {SBOX}</p>', a="83", slide="57 + 26 = ___"),
+             high=dict(q=f'<p class="big">506 − 248 = {SBOX}</p>', a="258", slide="506 − 248 = ___")),
+        dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+             high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
+        dict(low=dict(q=f'1 dollar.<p class="big">{SBOX} ¢</p>', a="100¢", slide="1 dollar = ___ cents"),
+             high=dict(q=f'$1 take away 35¢.<p class="big">{SBOX} ¢</p>', a="65¢", slide="$1 − 35¢ = ___ cents")),
+    ],
+    prereq=[
+        dict(q=f'How many thirds in 1 whole? {B([R(3, 3, lab=None)], unit=180, h=40)}<p class="frame">{SBOX} thirds</p>', a="3", slide="How many thirds in 1 whole?"),
+        dict(q=f'{xeq([(4, 4), "=", "box", "whole"], fs=30, write=True)}', a="1 whole", slide="4/4 = ___ whole"),
+        dict(q=f'Count in quarters. {xeq([(1, 4), ",", (2, 4), ",", (None, 4), ",", (None, 4)], fs=26)}', a="3/4, 4/4", slide="Count in quarters: 1/4, 2/4, ___, ___"),
+    ],
+    intro=dict(
+        vocab=[("improper fraction", "the top is the same as or greater than the bottom"), ("numerator", "the top: how many parts"),
+               ("denominator", "the bottom: parts in 1 whole")],
+        svg=col(B([R(3, 9, nb=3)], unit=120), xeq([(9, 3), "=", "3 wholes"], fs=36), gap=8),
+        rule="Count ALL the equal parts. When the numerator is the same as or greater than the denominator, the fraction is 1 whole or more.",
+        stem="There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.",
+    ),
+    ido=[
+        dict(prompt="How many wholes?", svg=col(B([R(4, 4, nb=1), R(4, 8, nb=2), R(4, 12, nb=3)], unit=120, h=50), W(12, 4), gap=8), a="12/4 = 3 wholes",
+             notes="SAY: 'There are 4 quarters in 1 whole.' Count all the parts: 4, 8, 12. 'So there are 12 quarters in 3 wholes.' DEFINE: 'The top is greater than the bottom. This is an improper fraction.'"),
+        dict(prompt="All 3 wholes. What is the same? What is different?", svg=B([R(3, 9, nb=3), R(5, 15, nb=3, fill=C2), R(10, 30, nb=3, fill=C3)], unit=130, h=44),
+             a="All equal 3 wholes. The parts are different sizes: thirds, fifths, tenths.",
+             notes="ASK: 'What is the same?' (3 whole bars.) 'What is different?' (The number of parts.) SAY: '9/3, 15/5 and 30/10 are all 3 wholes. The bottom number is the parts in ONE whole, not the number of wholes.'"),
+        dict(wide=True, prompt="Where is 5/4? Use the double number line.",
+             svg=nl(4, 0, 2, w=560, fs=32, top={i: M(i // 4, i % 4, 4) for i in range(5, 8)}, marks={i: (i, 4) for i in range(1, 9) if i != 4}),
+             a="5/4 = 1 1/4",
+             notes="SAY: 'Mixed numbers on top. Improper fractions below.' Count on in quarters from 0: 1/4, 2/4, 3/4, 4/4 (= 1), 5/4. 'Look up: 5/4 is the same point as 1 1/4.'"),
+    ],
+    wedo=[
+        dict(prompt="Complete the sentence.", svg=B([R(3, 12, nb=4, lab=None)], unit=100, h=50),
+             work=f'<p class="frame">There are 3 thirds in 1 whole, so there are {BOX} thirds in 4 wholes.</p>', a="12 thirds: 12/3",
+             notes="Partners count the parts in each whole: 3, 6, 9, 12. Both say the stem. ASK: 'How do we write 12 thirds?' (12/3.)"),
+        dict(prompt="Write the improper fraction shown.", svg=B([R(2, 5, nb=3, lab="box"), R(4, 9, nb=3, fill=C2, lab="box")], unit=110, h=48, write=True),
+             a="5/2 and 9/4",
+             notes="ASK: 'How many parts in 1 whole?' That is the bottom. 'Count all the shaded parts.' That is the top. Halves: 5/2. Quarters: 9/4."),
+        dict(wide=True, prompt="Jack says, “If 6/6 is 1, then 7/6 is 2.” Do you agree?", svg=nl(6, 0, 2, w=660, fs=24, marks={i: (i, 6) for i in range(1, 13) if i != 6}),
+             work=choices(["Agree", "Disagree"]) + f'<p class="frame">7/6 = 1 and {BOX}</p>', a="Disagree. 7/6 is 1 and 1/6, not 2.",
+             notes="Point to 6/6 (= 1), then 1 more jump: 7/6. ASK: 'Is that 2?' (No.) SAY: 'One more part is not one more whole.' 12/6 = 2."),
+        dict(prompt="Tiny says, “There are 2 improper fractions.” Is Tiny right?", svg=cards2([(8, 13), (7, 4), (1, 7), (26, 9), (5, 5)], fs=34, write=False, ch=100),
+             work=choices(["Yes", "No"]) + f'<p class="frame">There are {BOX} improper fractions.</p>', a="No. There are 3: 7/4, 26/9 and 5/5.",
+             notes="ASK for each card: 'Is the top the same as or greater than the bottom?' Stop at 5/5: 'Same as counts. 5/5 is 1 whole: improper.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete.", svg=col(row(B([R(4, 4, nb=1, lab=None)], unit=110, h=56), W(4, 4), gap=20), row(B([R(4, 8, nb=2, lab=None)], unit=110, h=56), W(8, 4), gap=20), gap=14), a="4/4 = 1 whole, 8/4 = 2 wholes"),
+        dict(stars=1, prompt="How many wholes?", svg=col(row(W(12, 2), W(12, 4), gap=30), W(12, 6), gap=10), a="6, 3, 2"),
+        dict(stars=1, prompt="Write the improper fraction shown.", svg=B([R(3, 8, nb=3, lab="box"), R(5, 12, nb=3, fill=C2, lab="box")], unit=110, h=48, write=True),
+             a="8/3 and 12/5"),
+        dict(stars=2, prompt="Shade the bars to show each fraction.", svg=B([R(3, 0, nb=2, lab=(5, 3)), R(5, 0, nb=2, lab=(8, 5))], unit=140, h=50, write=True),
+             a="5/3: 1 whole and 2 thirds. 8/5: 1 whole and 3 fifths."),
+        dict(stars=2, wide=True, prompt="Complete the number line.", svg=nl(3, 0, 3, w=600, fs=30, top={3: "1", 6: "2", 9: "3"}, marks={1: (1, 3), 2: (2, 3), 5: (5, 3)}, boxes={3, 4, 6, 9}),
+             a="3/3, 4/3, 6/3, 9/3"),
+        dict(stars=2, prompt="How many wholes?", svg=col(row(W(15, 3), W(15, 5), gap=30), W(20, 10), gap=10), a="5, 3, 2"),
+        dict(stars=3, prompt="Dexter says it shows 3 2/3. Kim says it shows 11/3. Who is right?", svg=B([R(3, 11, nb=4)], unit=90, h=50),
+             work=choices(["Dexter", "Kim", "Both"]), a="Both. 11/3 = 3 2/3."),
+        dict(stars=3, prompt="Which fractions make this true?", svg=col(xeq(["1", "&lt;", "box", "&lt;", "3"], fs=40), cards2([(5, 6), (13, 6), (20, 6), (17, 6)], fs=40, write=False, ch=110), gap=12),
+             work=f'<p class="frame">{BOX} and {BOX}</p>', a="13/6 and 17/6 (between 6/6 and 18/6)"),
+    ],
+    exit=[
+        dict(wide=True, work="", prompt="There are 4 quarters in 1 whole, so there are ___ quarters in 3 wholes.", svg=B([R(4, 12, nb=3, lab=None)], unit=130, h=56),
+             a="12 quarters: 12/4"),
+        dict(wide=True, work="", prompt="Circle the improper fractions.", svg=cards2([(3, 5), (5, 5), (7, 4), (2, 9)], fs=36, write=True, ch=104),
+             a="5/5 and 7/4"),
+    ],
+)
+
+# ---------- Guide D (Y4 Spr B3 Step 6), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 6 · Understand improper fractions"
+L["guide_url"] = "https://drive.google.com/file/d/1f_tt9_UznJqSj7LtqWLOulYCwCFN95H4/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>An improper fraction has a numerator the same as or greater than the denominator, so it is 1 whole or more: “There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.”</p>
+<div class="dnm"><b>Do not miss:</b> “greater than OR equal to”: 5/5 is improper too. The denominator is the parts in ONE whole, not the number of wholes.</div>
+<h4>Key model</h4><p>Equal parts across whole bars, then a double number line (mixed on top, improper below).</p>
+<h4>Avoid</h4><p>A formal conversion rule (next steps). Build it from the picture.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Thirds in 1 whole: 3.</li><li>n/n = 1 whole: 4/4 = 1.</li><li>Count in unit fractions: 1/4, 2/4, 3/4, 4/4.</li></ul>
+<div class="dnm"><b>Gate:</b> if n/n = 1 whole is not secure, stay here. Run the TA pre-teach: count in thirds and fifths on a line to 3/3 and 5/5.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = top the same as or greater than the bottom</li><li><b>numerator</b> = top, how many parts</li><li><b>denominator</b> = bottom, parts in 1 whole</li></ul>
+<h4>Teacher words</h4><ul><li>“How many thirds in 1 whole? In 2 wholes?”</li><li>“Count all the equal parts across the wholes.”</li><li>“Is the top the same as or bigger than the bottom? Then it is improper.”</li></ul>
+<h4>Routine</h4><p>Read it, shade or count the parts, say the stem, write it, check.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>4/4 = 1, 8/4 = 2, 12/4 = 3.</li><li>Same wholes, different parts: 9/3, 15/5, 30/10.</li><li>Between wholes: the double number line, 5/4 = 1 1/4.</li></ol>
+<h4>Watch for</h4><ul><li><b>“Fractions can't be bigger than 1”:</b> shade 2 wholes in thirds: “6/3 is more than 1.”</li><li><b>Denominator = number of wholes:</b> “Bottom = parts in ONE whole.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in 1 whole, partner B counts all the shaded parts; both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Jack (7/6 = 2):</b> “One more part is not one more whole. Count on the line.”</li><li><b>Tiny (misses 5/5):</b> “Same as counts too.”</li></ul>
+<h4>If stuck</h4><p>Thirds only. Forced choice: “improper or not?” before “how do you know?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognises improper, including n/n.</li></ul>
+<h4>Show call</h4><p>5/6, 13/6, 20/6, 17/6 with “1 &lt; ___ &lt; 3”. “Which make it true? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” “It is improper because the top is the same as or greater than the bottom.”</p><h4>Support</h4><p>Fraction strips and a 0 to 3 number line.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins and a dollar bill for the money row.")
+L["learn_guide"] = _gd(point="Count every equal part across the wholes. Top the same as or bigger than the bottom: 1 whole or more.",
+                       ell="Pre-teach 3 words: improper fraction, numerator, denominator. Point top and bottom.",
+                       student="“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” Rehearse: choral, partner, alone.",
+                       tier2="Shade past 1 whole on real strips so “more than 1” is seen, not told.")
+for p, g in zip(L["prereq"], [
+    _gd(point="The denominator is the parts in 1 whole.", say="“How many equal parts in this whole?”",
+        ell="Frame: “There are 3 thirds in 1 whole.”", tier2="Touch and count each part.",
+        watch="Saying 1 (one bar). Response: “Count the parts, not the bars.”"),
+    _gd(point="n/n is 1 whole.", say="“4 out of 4 quarters. Is the whole shaded?”",
+        ell="Chorus: “4 quarters is 1 whole.”", tier2="Shade 4/4 of a strip.",
+        watch="Writing 4. Response: “All 4 parts make one whole: 1.”",
+        stuck="Gate: if n/n = 1 is not secure, run the TA pre-teach before the lesson."),
+    _gd(point="Count in unit fractions past 1.", say="“1 quarter, 2 quarters, 3 quarters…”",
+        ell="Choral count with a clap on each quarter.", tier2="Count jumps along a 0 to 1 line with a finger.",
+        watch="Writing 4/5 for the next one. Response: “The bottom stays 4. Only the top counts on.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Count the parts across wholes: 12/4 = 3 wholes.", say="“There are 4 quarters in 1 whole, so…?”",
+        student="“There are 4 quarters in 1 whole, so there are 12 quarters in 3 wholes.”",
+        ell="Point to each whole as you say “1 whole, 2 wholes, 3 wholes”.", tier2="Count on in 4s: 4, 8, 12.",
+        steps="1. Parts in 1 whole: 4. 2. Count all parts: 12. 3. Write 12/4. 4. Count wholes: 3.",
+        watch="Saying 12/4 = 12 wholes. Response: “How many full bars? 3.”"),
+    _gd(point="Same wholes, different parts.", say="“What is the same? What is different?”",
+        student="“9/3, 15/5 and 30/10 are all equal to 3 wholes.”",
+        ell="Frame: “The same is ___. The different is ___.”", tier2="Lay 3 whole strips beside each row.",
+        watch="Reading 30/10 as 30 wholes. Response: “Bottom = parts in ONE whole. Count the bars.”"),
+    _gd(point="Improper fractions between wholes on a double line.", say="“Count on in quarters. Look up.”",
+        student="“5/4 is the same as 1 1/4.”",
+        ell="Point: top = mixed numbers, bottom = improper fractions.", tier2="Count the jumps aloud with a finger from 0.",
+        steps="1. Count in quarters from 0. 2. Stop at 5/4. 3. Look up: 1 1/4.",
+        watch="Counting tick marks from 1. Response: “Count jumps from 0.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Use the stem to count 4 wholes.", say="“3, 6, 9, 12.”", student="“There are 12 thirds in 4 wholes.”",
+        ell="Partners say the stem together.", tier2="Count on in 3s with fingers.",
+        watch="Writing 4/3. Response: “4 is the wholes. Count the parts.”"),
+    _gd(point="Read an improper fraction from bars.", say="“Bottom: parts in 1 whole. Top: all shaded parts.”", student="“5 halves: 5/2.”",
+        ell="Frame: “There are ___ shaded parts. Each whole has ___.”", tier2="Number the shaded parts as you count.",
+        watch="Writing 5/6 (all parts as the bottom). Response: “The bottom is parts in ONE whole.”"),
+    _gd(point="One more part is not one more whole (Jack).", say="“Is 7/6 at 2?”", student="“I disagree. 7/6 is 1 and 1/6.”",
+        ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Hop on the line from 6/6 one jump.",
+        watch="Agreeing with Jack. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
+    _gd(point="Same as counts: 5/5 is improper.", say="“Is the top the same as or greater than the bottom?”", student="“There are 3: 7/4, 26/9 and 5/5.”",
+        ell="Forced choice per card: “improper or not?”", tier2="Tick or cross each card.",
+        watch="Leaving out 5/5. Response: “Greater than OR equal to. 5/5 = 1, still improper.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="n/n = 1 whole, 2n/n = 2 wholes.",
+        steps="1. Count the full bars. 2. Write the wholes.",
+        tell="“Count the bars, not the parts.”", ell="Frame: “8 quarters is ___ wholes.”",
+        tier2="Point to each bar: 1 whole, 2 wholes.", watch="Writing 8. Response: “How many bars?”"),
+    _gd(point="Wholes from a denominator: how many groups?",
+        steps="1. Parts in 1 whole = bottom. 2. Count in that number to the top. 3. Write the wholes.",
+        tell="“12 halves: count in 2s to 12.”", ell="Frame: “There are 2 halves in 1 whole, so ___.”",
+        tier2="Use counters: groups of 2 from 12.", watch="Writing 12 every time. Response: “Count in the bottom number.”"),
+    _gd(point="Write the improper fraction from bars.",
+        steps="1. Parts in 1 whole: bottom. 2. Count all shaded: top. 3. Write it.",
+        tell="“Count the shaded parts in every bar.”", ell="Frame: “There are ___ shaded thirds.”",
+        tier2="Number the shaded parts.", watch="Writing 8/9. Response: “Bottom = parts in ONE bar.”"),
+    _gd(point="★★ Shade past 1 whole.",
+        steps="1. Look at the bottom: parts in 1 bar. 2. Shade one whole bar. 3. Shade the rest in the next bar.",
+        tell="“5/3: fill one bar first, then 2 more.”", ell="Frame: “I shaded 1 whole and ___.”",
+        tier2="Count as you shade: 1, 2, 3, 4, 5.", watch="Shading 5 of 6 parts across both bars evenly. Response: “Fill the first bar.”"),
+    _gd(point="★★ Improper fractions on a number line.",
+        steps="1. Count in thirds from 0. 2. Write each missing fraction. 3. Check 3/3 sits under 1.",
+        tell="“The bottom is always 3. Count on the top.”", ell="Chorus the count: 1 third, 2 thirds…",
+        tier2="Count jumps with a finger.", watch="Writing 1 under 3/3. Response: “Write it as thirds: 3/3.”"),
+    _gd(point="★★ Wholes from bigger improper fractions.",
+        steps="1. Bottom: parts in 1 whole. 2. How many groups make the top? 3. Write it.",
+        tell="“15/3: how many 3s in 15?”", ell="Frame: “There are ___ fifths in 1 whole, so ___.”",
+        tier2="Count in 3s, 5s, 10s on fingers.", watch="Writing 15/5 = 5. Response: “Count in 5s to 15: 3.”"),
+    _gd(point="★★★ Same amount, two names.", student="“Both. 11/3 = 3 2/3.”",
+        steps="1. Count all thirds: 11. 2. Count full bars: 3 and 2 more thirds. 3. Compare.",
+        tell="“Can one picture have two names?”", ell="Frame: “They are both right because ___.”",
+        tier2="Count the parts, then the bars.", watch="Choosing only one. Response: “Count it both ways.”",
+        reveals="Links improper and mixed forms."),
+    _gd(point="★★★ Find fractions between 1 and 3.", student="“13/6 and 17/6, because 1 = 6/6 and 3 = 18/6.”",
+        steps="1. 1 = 6/6. 2. 3 = 18/6. 3. Which tops are between 6 and 18?",
+        tell="“Write 1 and 3 as sixths first.”", ell="Frame: “___ is between 1 and 3.”",
+        tier2="Use a 0 to 4 line in sixths.", watch="Choosing 20/6. Response: “18/6 = 3. Is 20/6 less than 3?”",
+        reveals="Uses n/n to set the range."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Count parts across wholes.", ell="Read the stem aloud. Frame: “There are ___ quarters.”",
+        tier2="Allow counting the parts in the picture.", watch="Writing 3/4. Response: “Count all the quarters.”",
+        reveals="Counts parts across wholes: 12/4."),
+    _gd(point="Recognise improper, including n/n.", ell="Frame: “It is improper because ___.”",
+        tier2="Forced choice per card.", watch="Missing 5/5. Response: “Same as counts.”",
+        reveals="Knows the full rule: same as or greater than."),
+]): p["guide"] = g
