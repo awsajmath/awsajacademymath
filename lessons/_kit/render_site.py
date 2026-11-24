@@ -89,6 +89,7 @@ def render(L):
 <link rel="stylesheet" href="../player/tools.css">
 <link rel="stylesheet" href="../player/tools3d.css">
 <link rel="stylesheet" href="../player/toolscol.css">
+<link rel="stylesheet" href="../player/tools4.css">
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -100,6 +101,7 @@ def render(L):
 <script src="../player/tools.js"></script>
 <script src="../player/tools3d.js"></script>
 <script src="../player/toolscol.js"></script>
+<script src="../player/tools4.js"></script>
 <script src="../player/player.js"></script>
 </body>
 </html>
