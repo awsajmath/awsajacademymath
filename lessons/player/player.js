@@ -421,6 +421,8 @@
       if (mine) html += `<div class="gthis"><div class="gph">This problem</div>${mine}</div>`;
       if (G[sec]) html += `<div class="gpart"><div class="gph">${sec === 'Title' ? 'Lesson snapshot' : 'This part of the lesson: ' + sec}</div>${G[sec]}</div>`;
     }
+    // key teacher wording (anything in curly quotes) stands out in bold
+    html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
