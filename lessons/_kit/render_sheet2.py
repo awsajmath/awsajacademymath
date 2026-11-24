@@ -686,7 +686,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
     else:
         checkrows = f'<div class="row checkrow">{"".join(chk(i, p) for i, p in enumerate(L["prereq"]))}</div>'
-    blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do 1 and 2. Then try 3 and 4.</span></div>'
+    blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">{"Do 1. Then try 2." if len(wc) <= 2 else "Do 1 and 2. Then try 3 and 4."}</span></div>'
         + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div>{checkrows}', 'p1', grow=True)
     skip = set(L.get('sheet_skip', ()))                                    # PK4: class-activity parts stay on the slides only

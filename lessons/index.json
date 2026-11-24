@@ -1935,6 +1935,17 @@
    "ccss": "K.MD.B.3 (readiness)"
   },
   {
+   "id": "PK_Identify_and_name_circles_and_triangles",
+   "grade": "PK",
+   "title": "Identify and name circles and triangles",
+   "path": "lessons/pk-identify-and-name-circles-and-triangles/",
+   "sheet": "lessons/pk-identify-and-name-circles-and-triangles/sheet.pdf",
+   "extra": "lessons/pk-identify-and-name-circles-and-triangles/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 4 · Step 1",
+   "ccss": "K.G.A.2"
+  },
+  {
    "id": "PK_Make_pairs_odd_and_even",
    "grade": "PK",
    "title": "Make pairs-odd and even",

@@ -162,7 +162,7 @@ def objects_row(items, ppu=30, h=24, gap=22, label_w=96):
 
 
 # ---------------------------------------------------------------- tables
-def table(headers, rows, w=(150, 150), rh=48, fs=25, tall=True):
+def table(headers, rows, w=(150, 150), rh=50, fs=25, tall=False):
     """a data table: headers (2 or more), rows of values; None = an empty cell to write in."""
     cols = len(headers)
     ws = list(w) + [w[-1]] * (cols - len(w))
@@ -180,7 +180,7 @@ def table(headers, rows, w=(150, 150), rh=48, fs=25, tall=True):
         y = 2 + (i + 1) * rh
         x = 2
         for j, v in enumerate(r):
-            body += f'<rect x="{x}" y="{y}" width="{ws[j]}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2"/>'
+            body += f'<rect x="{x}" y="{y}" width="{ws[j]}" height="{rh}" fill="#fffef9" stroke="{INK}" stroke-width="2"/>'
             if v is None:
                 blank = True
             else:

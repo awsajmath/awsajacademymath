@@ -210,8 +210,8 @@ def build(L, youdo=None, extra=None, exits=None):
         cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
                   f'<div class="wtxt">{esc(w["slide"])}</div>{v}</div>')
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up", T, "Warm-up") + f'<div class="w4grid">{cells}</div>',
-                   notes_text(intro="In this warm-up we will practice 4 problems from earlier lessons.",
-                              do="Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes.",
+                   notes_text(intro=f"In this warm-up we will practice {len(W4)} problems from earlier lessons.",
+                              do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
                               watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
     acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{esc(w["slide"])}</div>'
                      f'{visual(w, "avis") if "Count the dots" not in w["slide"] else ""}'
