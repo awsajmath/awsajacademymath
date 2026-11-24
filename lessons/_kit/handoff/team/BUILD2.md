@@ -19,3 +19,11 @@ Rules for every lesson you build:
 - Build with `cd lessons/_kit && python3 render_site.py ID` (sheets come from the built-in WeasyPrint builder). Audit: `python3 lessons/_kit/handoff/team/audit.py IDS` must end "problems missing something: 0"; also `python3 check_layout.py IDS` (fix FAILs you can fix in your def). Look at each sheet (pdftoppm PNG) once.
 - The layout code is being upgraded right now by another builder (4-box warm-up, grid calculation cells). If a render fails because of THEIR in-progress change, wait a minute and retry; never edit their files.
 - Short final report: ID, title, slug, pages, anything for Tim.
+
+## SPED / ELL language (teacher rule, applies to every word students or teachers read)
+- Student-facing text: short sentences (about 10 words or fewer), one instruction per sentence, present tense, everyday words.
+- Start prompts with one clear command verb from this set: Count, Circle, Write, Draw, Match, Color, Find, Show, Complete, Compare, Order, Explain.
+- Use only the fixed math words from lessons/README.md "Fixed math words" and the word bank; say the same thing the same way every time; no idioms, no slang, no tricky names or long contexts.
+- Numbers as digits; one question per box; never two steps hidden in one sentence (split them: "1. ... 2. ...").
+- Teacher wording: short and step by step; sentence frames for students ("I see ___. There are ___.").
+- Read your text aloud once: if a 2nd-language 7-year-old could not follow it, simplify.
