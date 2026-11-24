@@ -42,9 +42,9 @@ L = dict(
         stem="___ groups of 3 = ___ × 3 = ___.",
     ),
     ido=[
-        dict(prompt="Here is an array: 6 groups of 3. Write 4 facts.", svg=roomy(label(cols_array(3, 6, r=12, gap=32), "6 columns of 3", 22)), work=facts4(),
-             a="6 × 3 = 18, 3 × 6 = 18, 18 ÷ 3 = 6, 18 ÷ 6 = 3",
-             notes="DO: Point down each column: 'A group of 3.' Count the columns in 3s: 3, 6 … 18. Write 6 × 3 = 18. Then along the rows: '3 rows of 6: 3 × 6 = 18.' SAY: '18 shared into groups of 3 makes 6 groups: 18 ÷ 3 = 6.' Then 18 ÷ 6 = 3."),
+        dict(prompt="Here is an array: 4 groups of 3. Write 4 facts.", svg=roomy(label(cols_array(3, 4, r=12, gap=32), "4 columns of 3", 22)), work=facts4(),
+             a="4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3",
+             notes="DO: Point down each column: 'A group of 3.' Count the columns in 3s: 3, 6, 9, 12. Write 4 × 3 = 12. Then along the rows: '3 rows of 4: 3 × 4 = 12.' SAY: '12 shared into groups of 3 makes 4 groups: 12 ÷ 3 = 4.' Then 12 ÷ 4 = 3."),
         dict(prompt="What is 12 × 3? Use 10 × 3 and 2 × 3.", wide=True,
              svg=roomy(label(cols_array(3, 12, extra=2, r=10, gap=26), "10 groups of 3, then 2 more", 22)),
              work=frame(f'10 × 3 = {BOX}{"&nbsp;" * 6}2 × 3 = {BOX}{"&nbsp;" * 6}12 × 3 = {BOX}'),
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Complete.", work=frame(f'2 × 3 = {BOX}') + frame(f'6 × 3 = {BOX}') + frame(f'10 × 3 = {BOX}'), a="6 · 18 · 30"),
         dict(stars=2, prompt="Write two × and two ÷ facts.", svg=array(3, 5, r=11, gap=30, color=RED), work=facts4(),
              a="3 × 5 = 15, 5 × 3 = 15, 15 ÷ 3 = 5, 15 ÷ 5 = 3"),
-        dict(stars=2, prompt="Complete.", work=frame(f'{BOX} ÷ 3 = 5') + frame(f'3 × {BOX} = 27') + frame(f'{BOX} × 3 = 0'), a="15 · 9 · 0"),
+        dict(stars=2, prompt="Complete.", work=frame(f'{BOX} ÷ 3 = 5') + frame(f'3 × {BOX} = 24') + frame(f'{BOX} × 3 = 0'), a="15 · 8 · 0"),
         dict(stars=2, prompt="Work out the missing value.", svg=bar(3, 6, None, w=300), work=frame(f'6 × 3 = {BOX}'), a="18"),
         dict(stars=3, prompt="Mo has 7 packets of 3 stickers. Eva has 3 packets of 9 stickers. Who has more?",
              work=frame(f'Mo: 7 × 3 = {BOX}') + frame(f'Eva: 3 × 9 = {BOX}') + choices(["Mo", "Eva"]), a="21 · 27 · Eva"),
@@ -104,7 +104,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = 3 in each group</li><li><b>multiple of 3</b> = a number in the 3 times-table</li><li><b>divide</b> = share into equal groups</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 3? Write that as ___ × 3.”</li><li>“If 6 × 3 = 18, what is 18 ÷ 3? How do you know?”</li><li>“You know 10 × 3. How can it help with 12 × 3?”</li></ul>
 <h4>Routine</h4><p>Count it in 3s, read the array, say the × fact, then the ÷ fact. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count on in 3s along the track: each jump is 3 more.</li><li>Read an array both ways (6 × 3 = 3 × 6).</li><li>From one array, write two × and two ÷ facts.</li><li>Build a bigger fact from known ones: 12 × 3 = 30 + 6.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count on in 3s along the track: each jump is 3 more.</li><li>Read an array both ways (4 × 3 = 3 × 4).</li><li>From one array, write two × and two ÷ facts.</li><li>Build a bigger fact from known ones: 12 × 3 = 30 + 6.</li></ol>
 <h4>Watch for</h4><ul><li><b>Divides the wrong way</b> (3 ÷ 18): “Start with the total. Show me the groups of 3.”</li><li><b>Counts all 12 groups one by one:</b> “Use 10 × 3. Then 2 more 3s.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the groups, partner B says the × fact and the ÷ fact; swap.</p>
 <h4>Watch for</h4><ul><li><b>Steps of 2 or 4 on the track:</b> finger on each box, add 3.</li><li><b>Missing number by adding</b> (___ × 3 = 27 answered 24): “How many 3s make 27?”</li></ul>
@@ -112,7 +112,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the 3s track and counters visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 3s, groups of 3 to the × fact, and the linked ÷ fact. Leave the ★★★ stickers and 12 × 3 problems until the core facts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18, 3 × 6 = 18, 18 ÷ 3 = 6, 18 ÷ 6 = 3. Shows: links groups of 3 to × and ÷.</li><li>14 × 3 = 36 + 6 = 42. Shows: derives a fact from a known fact.</li></ul>
-<h4>Show call</h4><p>Show 6 groups of 3. “Give me the × facts. Now the ÷ facts. How do you know?”</p>""",
+<h4>Show call</h4><p>Show 19 × 3. “Use a fact you know to work it out.” Share two ways: 10 × 3 + 9 × 3 = 30 + 27, or 20 × 3 − 3 = 60 − 3. Both give 57.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",
 }
@@ -137,11 +137,11 @@ L["learn_guide"] = _gd(point="The 3 times-table counts groups of 3. One array gi
                        student="“___ groups of 3 = ___ × 3 = ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build groups of 3 with counters. Keep the 3s track on the board all lesson.")
 for p, g in zip(L["ido"], [
-    _gd(point="One array, four facts: two × and two ÷.", say="“If 6 × 3 = 18, what is 18 ÷ 3? How do you know?”",
-        student="“6 × 3 = 18, 3 × 6 = 18, 18 ÷ 3 = 6, 18 ÷ 6 = 3.”",
+    _gd(point="One array, four facts: two × and two ÷.", say="“If 4 × 3 = 12, what is 12 ÷ 3? How do you know?”",
+        student="“4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3.”",
         ell="Point to a column and say “a group of 3”, then the fact. Gesture “divide” as a hand cutting the array into groups.",
-        tier2="Build the array with counters and slide each column apart to show 18 ÷ 3 = 6.",
-        watch="Dividing the wrong way (3 ÷ 18). Response: “Start with the total, 18.”"),
+        tier2="Build the array with counters and slide each column apart to show 12 ÷ 3 = 4.",
+        watch="Dividing the wrong way (3 ÷ 12). Response: “Start with the total, 12.”"),
     _gd(point="Build a new fact from known facts: 12 × 3 = 10 × 3 + 2 × 3.", say="“You know 10 × 3. How can it help with 12 × 3?”",
         student="“10 × 3 = 30 and 2 × 3 = 6, so 12 × 3 = 36.”",
         ell="Point to the blue part (“10 groups”) and the yellow part (“2 more groups”). Frame: “10 × 3 is ___ and 2 × 3 is ___.”",

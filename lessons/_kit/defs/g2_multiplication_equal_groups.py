@@ -44,7 +44,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How many in this group?<div class="vis">{plates([6], r=11)}</div><p class="big">{SBOX}</p>', a="6", slide="How many counters in the group?"),
-        dict(q=f'Are the groups equal?<div class="vis">{plates([3, 3, 2], r=9)}</div>{eq_pick()}', a="not equal (3, 3 and 2)", slide="Are the groups equal or not equal?"),
+        dict(q=f'Are the groups equal?<div class="vis">{plates([4, 4, 3], r=9)}</div>{eq_pick()}', a="not equal (4, 4 and 3)", slide="Are the groups equal or not equal?"),
         dict(q=f'Equal means …{choices(["the same", "different"])}', a="the same", slide="Equal means the same or different?"),
     ],
     intro=dict(
@@ -153,7 +153,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Equal means the same number in every group.", say="“Count each plate. Are they all the same?”",
         ell="Teach “equal” with two hands level, “not equal” with one hand up. Frame: “They are not equal because ___.”",
         tier2="Forced choice: “Equal or not equal?” Then count each plate.",
-        watch="Saying equal because there are 3 plates. Response: “Count what is ON each plate: 3, 3, 2.”"),
+        watch="Saying equal because there are 3 plates. Response: “Count what is ON each plate: 4, 4, 3.”"),
     _gd(point="The word equal means the same.", say="“Equal means the same.”",
         ell="Choral: “Equal means the same.” Point to two equal towers of cubes.",
         tier2="Show 2 towers of 4 cubes, then 4 and 2. “Which pair is equal?”",
@@ -165,7 +165,7 @@ for p, g in zip(L["ido"], [
         ell="Point to each plate: “one group, two groups, three groups.” Gesture “altogether” with a big circle of both arms.",
         tier2="Cover two plates; count one plate, then uncover and check the others.",
         steps="1. Count the plates. 2. Count one plate. 3. Check every plate has the same. 4. Count all for “altogether”.",
-        watch="Saying 3 for the total (counting plates, not strawberries). Response: “3 plates. How many strawberries altogether?”"),
+        watch="Saying 3 for the total (counting plates, not counters). Response: “3 plates. How many counters altogether?”"),
     _gd(point="The same picture as words, as an addition and as ___ × ___.", say="“5 equal groups of 4. 4 + 4 + 4 + 4 + 4. 5 × 4.”",
         student="“There are 5 equal groups of 4. 5 × 4 = 20.”",
         ell="Name the parts: “groups” (sweep over the dice), “in each” (point inside one die).",

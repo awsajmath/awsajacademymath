@@ -98,7 +98,7 @@ def pair(a, b, label=None, write=False, v=False):
 
 def two_way(a, b):
     """a <-> b with 'double' on the top arrow and 'halve' on the bottom one: they undo each other."""
-    H = max(_h(a), _h(b)); w = 90; y1, y2 = H / 2 - 12, H / 2 + 12
+    H = max(_h(a), _h(b)) + 20; w = 90; y1, y2 = H / 2 - 12, H / 2 + 12  # +20 keeps both labels inside the picture
     body = (f'<line x1="6" y1="{y1}" x2="{w-14}" y2="{y1}" stroke="{TEAL}" stroke-width="4"/>'
             f'<polygon points="{w-16},{y1-8} {w-2},{y1} {w-16},{y1+8}" fill="{TEAL}"/>'
             f'<text x="{w/2}" y="{y1-10}" {_F} font-size="15" font-weight="700" fill="{TEAL}" text-anchor="middle">double</text>'
@@ -194,7 +194,7 @@ L = dict(
              high=dict(q=f'A quarter, a dime and 3 pennies = {SBOX}¢', a="38¢", slide="A quarter, a dime and 3 pennies = ___¢")),
     ],
     prereq=[
-        dict(q=f'<p class="big">8 ÷ 2 = {SBOX}</p>', a="4", slide="8 ÷ 2 = ___"),
+        dict(q=f'<p class="big">16 ÷ 2 = {SBOX}</p>', a="8", slide="16 ÷ 2 = ___"),
         dict(q=f'<p class="big">6 + 6 = {SBOX}</p>', a="12", slide="6 + 6 = ___"),
         dict(q=f'Are the 2 parts <b>equal</b>?<div class="vis">{two_groups(4, 3)}</div>{yes_no()}',
              a="No (4 and 3)", slide="Are the 2 parts equal? 4 counters and 3 counters."),
@@ -234,24 +234,24 @@ L = dict(
              notes="SAY: '4 tens. Double it: 8 tens. 8 tens is 80.' Cold call: 'Double 3 is 6, so double 30 is?' (60)."),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw the double. Complete.", svg=pair(cubes_box(4), cubes_box(0, w=310), write=True, v=True),
-             work=frame(f'Double 4 = {BOX}'), a="Draw 8 cubes. Double 4 = 8"),
+        dict(stars=1, prompt="Draw the double. Complete.", svg=pair(cubes_box(5), cubes_box(0, w=310), write=True, v=True),
+             work=frame(f'Double 5 = {BOX}'), a="Draw 5 more cubes (10 in all). Double 5 = 10"),
         dict(stars=1, prompt="Complete.",
-             work=frame('Double 3 = 3 + 3') + frame(f'Double 3 = {BOX} × 2') + frame(f'Double 3 = {BOX}'), a="3 · 6"),
+             work=frame('Double 7 = 7 + 7') + frame(f'Double 7 = {BOX} × 2') + frame(f'Double 7 = {BOX}'), a="7 · 14"),
         dict(stars=1, prompt="Draw counters to show half of 6.", svg=pair(tframes(6), halves(6, show=False), "halve", write=True, v=True),
              work=frame(f'Half of 6 = {BOX}'), a="3 in each box. Half of 6 = 3"),
-        dict(stars=2, prompt="Max says half of 8 is 6. Is Max correct?",
-             svg=svg.stack(svg.speech("Max", "Half of 8 is 6.", 170), pair(tframes(8), tframes(6)), gap=10),
-             work=yes_no() + frame(f'Half of 8 = {BOX}'), a="No. Max took away 2. Half of 8 = 4"),
+        dict(stars=2, prompt="Max says half of 18 is 16. Is Max correct?",
+             svg=svg.stack(svg.speech("Max", "Half of 18 is 16.", 180), pair(tframes(18), tframes(16)), gap=10),
+             work=yes_no() + frame(f'Half of 18 = {BOX}'), a="No. Max took away 2. Half of 18 = 9"),
         dict(stars=2, prompt="Complete.",
-             work=frame(f'Half of 10 = 10 ÷ {BOX}') + frame(f'Half of 10 = {BOX}') + frame(f'Half of 16 = {BOX}'), a="2 · 5 · 8"),
+             work=frame(f'Half of 14 = 14 ÷ {BOX}') + frame(f'Half of 14 = {BOX}') + frame(f'Half of 4 = {BOX}'), a="2 · 7 · 2"),
         dict(stars=2, prompt="Work out.",
              work=frame(f'Double 20 = {BOX}') + frame(f'Half of 60 = {BOX}') + frame(f'Double 50 = {BOX}'), a="40 · 30 · 100"),
         dict(stars=3, prompt="Is Jo correct?",
              svg=svg.stack(svg.speech("Sam", "Half of my number is 4.", 200), svg.speech("Jo", "Sam's number is 2.", 200), gap=8),
              work=yes_no() + frame(f'Sam\'s number is {BOX}'), a="No. Jo halved 4. Double 4 = 8, so Sam's number is 8"),
         dict(stars=3, prompt="Find the missing numbers.",
-             work=frame(f'Double {BOX} = 10') + frame(f'Half of {BOX} = 10') + frame(f'Double {BOX} = 18'), a="5 · 20 · 9"),
+             work=frame(f'Double {BOX} = 10') + frame(f'Half of {BOX} = 10') + frame(f'Double {BOX} = 20'), a="5 · 20 · 10"),
     ],
     exit=[
         dict(wide=True, prompt="Double 8.",
@@ -272,7 +272,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Ten frames: fill the same amount again to double; deal the counters into 2 equal boxes to halve.</p>
 <h4>Avoid</h4><p>Halving odd numbers (no equal whole parts yet). Teaching “half” as a fraction of a shape here.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, subtract, time, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>A ÷ 2 fact: 8 ÷ 2.</li><li>Add a number to itself: 6 + 6.</li><li>Equal parts: “Are the two parts equal?”</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>A ÷ 2 fact: 16 ÷ 2.</li><li>Add a number to itself: 6 + 6.</li><li>Equal parts: “Are the two parts equal?”</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot recall × 2 / ÷ 2 facts or add a number to itself, doubling and halving have no anchor. Secure these first: rehearse on a 2s track and run the TA pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>inverse</b> = it undoes</li></ul>
 <h4>Teacher words</h4><ul><li>“Does this show doubling? How do you know?”</li><li>“Doubling is the same amount again. Is that adding 2?”</li><li>“Are the two parts equal? Then it is halved.”</li><li>“You know double 4 is 8. So what is double 40?”</li></ul>
@@ -285,16 +285,16 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: double = × 2 and half = ÷ 2 with a ten frame, and the inverse link. Leave double 20 / half of 60 and the ★★★ missing numbers until the concrete model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 8 = 16: 8 + 8 and 8 × 2. Shows: doubling as + same and × 2.</li><li>Half of 10 = 5: 10 ÷ 2 = 5. Shows: halving as ÷ 2 into 2 equal parts.</li></ul>
-<h4>Show call</h4><p>Show “Double ? = 12”. “How can halving help you find the missing number?” Draw out double and halve as inverses.</p>""",
+<h4>Show call</h4><p>Show “Double ? = 18”. “How can halving help you find the missing number?” Draw out double and halve as inverses.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.” “Halving undoes doubling.”</p><h4>Support</h4><p>Keep ten frames, counters and cubes on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a hundred square, a clock and real coins on the table.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Recall a ÷ 2 fact.", say="“8 ÷ 2? How do you know?”",
-        ell="Read “÷ 2” as “shared into 2”. Frame: “8 shared into 2 is ___.”",
-        tier2="Count in 2s on fingers or along a 2s number track, or deal 8 counters into 2 cups.",
-        watch="Writing 6 (8 take away 2). Response: “Share 8 into 2 equal groups. How many in one?”",
+    _gd(point="Recall a ÷ 2 fact.", say="“16 ÷ 2? How do you know?”",
+        ell="Read “÷ 2” as “shared into 2”. Frame: “16 shared into 2 is ___.”",
+        tier2="Count in 2s on fingers or along a 2s number track, or deal 16 counters into 2 cups.",
+        watch="Writing 14 (16 take away 2). Response: “Share 16 into 2 equal groups. How many in one?”",
         stuck="Gate: if × 2 and ÷ 2 facts are not secure, rehearse on a 2s track and run the TA pre-teach first."),
     _gd(point="Add a number to itself.", say="“6 + 6? How do you know?”",
         ell="Show 6 fingers and 6 fingers: “6 and 6 more.” Frame: “6 and 6 is ___.”",
@@ -348,16 +348,16 @@ for p, g in zip(L["wedo"], [
 L["wedo"] = [L["wedo"][i] for i in (1, 2, 0, 3)]
 for p, g in zip(L["youdo"], [
     _gd(point="Draw the same amount again.",
-        steps="1. Count the cubes: 4. 2. Draw the same number again. 3. Count all of them.",
-        tell="“Double means the same again. Draw exactly 4 more.”",
-        ell="Frame: “Double 4 is ___.” Say it, then write it.",
-        tier2="Build 4 cubes, copy it with 4 more, then draw.",
-        watch="Drawing 6 cubes (4 + 2). Response: “Count what you drew. Is it the same as 4?”"),
+        steps="1. Count the cubes: 5. 2. Draw the same number again. 3. Count all of them.",
+        tell="“Double means the same again. Draw exactly 5 more.”",
+        ell="Frame: “Double 5 is ___.” Say it, then write it.",
+        tier2="Build 5 cubes, copy it with 5 more, then draw.",
+        watch="Drawing 2 cubes (5 + 2 = 7). Response: “Count what you drew. Is it the same as 5?”"),
     _gd(point="Double as + same and × 2.",
-        steps="1. Read “3 + 3”. 2. Write it as 3 × 2. 3. Work out the answer.",
-        tell="“Double 3 means 3 + 3, and that is 3 × 2.”",
-        ell="Students read each line aloud: “Double 3 is 3 times 2.”",
-        tier2="Show 3 and 3 on two ten frames.",
+        steps="1. Read “7 + 7”. 2. Write it as 7 × 2. 3. Work out the answer.",
+        tell="“Double 7 means 7 + 7, and that is 7 × 2.”",
+        ell="Students read each line aloud: “Double 7 is 7 times 2.”",
+        tier2="Show 7 and 7 on two ten frames.",
         watch="Writing 2 in the first box (2 × 2). Response: “What are we doubling? Put that number first.”"),
     _gd(point="Deal into 2 equal parts.",
         steps="1. Count the counters: 6. 2. Deal one in each box, again and again. 3. Count one box.",
@@ -365,19 +365,19 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “deal”. Frame: “Half of 6 is ___.”",
         tier2="Deal real counters one by one into 2 boxes first.",
         watch="Unequal parts (4 and 2). Response: “Are they equal? Move one across.”"),
-    _gd(point="★★ Half is not take away 2.", student="“Max is wrong. He took away 2. Half of 8 is 4.”",
-        steps="1. Share 8 into 2 equal groups. 2. Count one group. 3. Compare with Max. 4. Is Max correct?",
+    _gd(point="★★ Half is not take away 2.", student="“Max is wrong. Max took away 2. Half of 18 is 9.”",
+        steps="1. Share 18 into 2 equal groups. 2. Count one group. 3. Compare with Max. 4. Is Max correct?",
         tell="“Look at what Max did. Halving is sharing into 2, not taking away.”",
         ell="Pre-teach “correct” = right. Frame: “Max is not correct because ___.”",
-        tier2="Deal 8 counters into 2 boxes.",
-        watch="Agreeing with Max because 6 is smaller. Response: “Is 6 one of 2 equal parts of 8?”",
+        tier2="Deal 18 counters into 2 boxes.",
+        watch="Agreeing with Max because 16 is smaller. Response: “Is 16 one of 2 equal parts of 18?”",
         reveals="Whether the student halves or subtracts 2."),
     _gd(point="★★ Half as ÷ 2.",
         steps="1. Half means ÷ 2. 2. Share the number into 2 equal parts. 3. Check: double your answer.",
         tell="“Check each one: double the answer to get back.”",
-        ell="Read “÷ 2” as “shared into 2”. Frame: “Half of 16 is ___.”",
-        tier2="Build 16 on two ten frames, then deal into 2 boxes.",
-        watch="Half of 16 = 14 (taking 2). Response: “Double 14 is 28, not 16. Share it.”"),
+        ell="Read “÷ 2” as “shared into 2”. Frame: “Half of 14 is ___.”",
+        tier2="Build 14 on two ten frames, then deal into 2 boxes.",
+        watch="Half of 14 = 12 (taking 2). Response: “Double 12 is 24, not 14. Share it.”"),
     _gd(point="★★ Scale with tens: double 2 tens, half of 6 tens.", say="“Double 2 is 4, so double 20 is?”",
         steps="1. Say it in tens: 20 is 2 tens. 2. Double or halve the tens. 3. Write the number.",
         tell="“Use the small fact: double 2, half of 6, double 5. Then make it tens.”",
@@ -385,7 +385,7 @@ for p, g in zip(L["youdo"], [
         tier2="Use tens rods to build each number.",
         watch="Writing 22 for double 20. Response: “2 tens and 2 tens is how many tens?”",
         reveals="Uses a known fact with tens. Skip if overloaded."),
-    _gd(point="★★★ Jo halved when she should double: halving undoes doubling.", say="“Which undoes which? Double makes bigger, half makes smaller.”",
+    _gd(point="★★★ Jo halved when Jo should double: halving undoes doubling.", say="“Which undoes which? Double makes bigger, half makes smaller.”",
         student="“Jo is wrong. Double 4 is 8. Sam's number is 8.”",
         steps="1. Half of Sam's number is 4. 2. To go back, double 4. 3. Compare with Jo's 2.",
         tell="“Sam's number is bigger than 4, because half of it is 4.”",

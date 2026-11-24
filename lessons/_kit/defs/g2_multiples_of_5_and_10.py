@@ -45,8 +45,8 @@ L = dict(
              high=dict(q=f'1 hour after half past 8 is half past {SBOX}.', a="9", slide="1 hour after half past 8 is half past ___.")),
     ],
     prereq=[
-        dict(q=f'Count in 5s.<p class="big">30, 35, 40, {SBOX}</p>', a="45", slide="Count in 5s: 30, 35, 40, ___"),
-        dict(q=f'Count in 10s.<p class="big">30, 40, 50, {SBOX}</p>', a="60", slide="Count in 10s: 30, 40, 50, ___"),
+        dict(q=f'Count in 5s.<p class="big">15, 20, 25, {SBOX}</p>', a="30", slide="Count in 5s: 15, 20, 25, ___"),
+        dict(q=f'Count in 10s.<p class="big">50, 60, 70, {SBOX}</p>', a="80", slide="Count in 10s: 50, 60, 70, ___"),
         dict(q=f'What is the <b>ones</b> digit in 45?{choices([4, 5])}', a="5", slide="What is the ones digit in 45?  4 or 5?"),
     ],
     intro=dict(
@@ -93,7 +93,7 @@ L = dict(
              a="0 · 5 or 0"),
         dict(stars=2, prompt="Circle the multiples of 5.", svg=cards([15, 22, 40, 53, 65, 90], per_row=3),
              work=frame(f'Which are also multiples of 10? {BOX} {BOX}'), a="15, 40, 65, 90 · 40 and 90"),
-        dict(stars=2, prompt="Aisha counts in 5s. Circle her mistake.", svg=cards([455, 460, 465, 469, 475], w=62, gap=10),
+        dict(stars=2, prompt="Aisha counts in 5s. Circle Aisha's mistake.", svg=cards([455, 460, 465, 469, 475], w=62, gap=10),
              work=frame(f'It should be {BOX}'), a="469 should be 470"),
         dict(stars=2, prompt="How much money?", svg=coins([10, 10, 10, 5, 5]), work=frame(f'{BOX} ¢'), a="40¢"),
         dict(stars=3, prompt="Sort the numbers: 35, 60, 82, 100, 45, 17", svg=sort_rows(["5s, not 10s", "5s and 10s", "neither"]),
@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Number lines counting in 5s and in 10s, lined up; then the 1 to 50 square.</p>
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, length, fractions, time.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 30.</li><li>Count on in 10s from 30.</li><li>Find the ones digit: 45.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 15.</li><li>Count on in 10s from 50.</li><li>Find the ones digit: 45.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 5s and 10s is not fluent, stay here. Run the TA pre-teach: complete a number line in 5s, then in 10s, and notice which numbers are on both.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in that times-table</li><li><b>ones digit</b> = the last digit</li><li><b>both</b> = in the 5s and the 10s</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the ones digit? Is it 5, 0, or something else?”</li><li>“Which numbers come when we count in 5s and in 10s?”</li><li>“Is every multiple of 10 also a multiple of 5? Is it true the other way?”</li></ul>
@@ -134,21 +134,21 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the number lines and the 1 to 50 square on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 5s and 10s, the ones-digit rule, and the overlap (all 10s are 5s). Leave the ★★★ sort and the 65 pairs, and 3-digit numbers, until the 2-digit rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>90 is a multiple of 5 and of 10: the ones digit is 0. Shows: uses the ones-digit rule.</li><li>Circle 45 and 70. Shows: applies “ends in 5 or 0”.</li></ul>
-<h4>Show call</h4><p>“All multiples of 10 are also multiples of 5. True or false? How do you know?” (True: every 10 ends in 0.)</p>""",
+<h4>Show call</h4><p>Show 85 and 40. “Is 85 a multiple of 10? Is 40 a multiple of 5? How do you know?” (85: no, the ones digit is 5. 40: yes, it ends in 0, and every multiple of 10 is a multiple of 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“A multiple of 5 has a 5 or a 0 in the ones column.” “A multiple of 10 has a 0 in the ones column.” “I know ___ is a multiple of ___ because…”</p><h4>Support</h4><p>Hundred square and 5¢ / 10¢ coins on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a pyramid shape, a ruler and a clock on the table.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on in 5s.", say="“30, 35, 40… keep going.”",
-        ell="Point to each number as the class says it. Frame: “After 40 comes ___.”",
+    _gd(point="Count on in 5s.", say="“15, 20, 25… keep going.”",
+        ell="Point to each number as the class says it. Frame: “After 25 comes ___.”",
         tier2="Count along a number line in 5s, or hold up one hand per 5.",
-        watch="Adding 1 (41) instead of 5. Response: “Each step is 5. 40 and 5 more is…?”",
+        watch="Adding 1 (26) instead of 5. Response: “Each step is 5. 25 and 5 more is…?”",
         stuck="Gate: if counting in 5s and 10s is not fluent, run the TA pre-teach: number line in 5s, then in 10s."),
-    _gd(point="Count on in 10s.", say="“30, 40, 50… keep going.”",
-        ell="Students say the count together, then a partner says it alone. Frame: “After 50 comes ___.”",
+    _gd(point="Count on in 10s.", say="“50, 60, 70… keep going.”",
+        ell="Students say the count together, then a partner says it alone. Frame: “After 70 comes ___.”",
         tier2="Count on a hundred square, one row down each time.",
-        watch="51 (adding 1). Response: “Count in 10s. Go one row down on the hundred square.”"),
+        watch="71 (adding 1). Response: “Count in 10s. Go one row down on the hundred square.”"),
     _gd(point="The ones digit is the last digit.", say="“Point to the ones digit in 45.”",
         ell="Say “ones” and point to the last digit; students repeat.",
         tier2="Show 45 on a place value chart with tens and ones columns.",
@@ -241,7 +241,7 @@ for p, g in zip(L["youdo"], [
         watch="Putting 60 in “5s, not 10s”. Response: “Ends in 0. Is it a multiple of 10 too?”",
         reveals="The overlap: 60 and 100 go in “both”. Skip if overloaded."),
     _gd(point="★★★ Reason: a 5-ending number plus a multiple of 10 makes 65.",
-        steps="1. Pick a multiple of 10, like 60. 2. Find what is left: 65 - 60. 3. Check it ends in 5. 4. Try a different 10.",
+        steps="1. Pick a multiple of 10, like 60. 2. Find what is left: 65 − 60. 3. Check it ends in 5. 4. Try a different 10.",
         tell="“One number ends in 5, the other ends in 0.”",
         ell="Frame: “___ + ___ = 65.”",
         tier2="Give 10¢ and 5¢ coins to make 65¢ two ways.",

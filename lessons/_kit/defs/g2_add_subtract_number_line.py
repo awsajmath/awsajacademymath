@@ -39,12 +39,12 @@ L = dict(
     prereq=[
         dict(q=f'Count on in 10s.<p class="big">24, 34, 44, {SBOX}</p>', a="54", slide="Count on in 10s: 24, 34, 44, ___"),
         dict(q=f'<p class="big">23 = {SBOX} tens and {SBOX} ones</p>', a="2 tens and 3 ones", slide="23 = ___ tens and ___ ones"),
-        dict(q=f'One jump of +1. {nl(35, 40, 5, labels="all", jumps=[(37, 38, "+1")], dots=[37], W=300, fs=24)}<p class="big">37 + 1 = {SBOX}</p>', a="38",
+        dict(q=f'One jump of +1. {nl(35, 40, 5, labels=[35, 37, 40], jumps=[(37, 38, "+1")], dots=[37], W=300, fs=24)}<p class="big">37 + 1 = {SBOX}</p>', a="38",
              slide="One jump of +1 from 37. 37 + 1 = ___"),
     ],
     intro=dict(
         vocab=[("jump", "a move along the number line"), ("forwards", "+ : jump to bigger numbers"), ("backwards", "− : jump to smaller numbers")],
-        svg=ones_line(30, 60, jumps=hops(34, [10, 10, 1, 1, 1]), dots=[34], draw=True),
+        svg=ones_line(40, 70, jumps=hops(41, [10, 10, 1]), dots=[41], draw=True),
         rule="Start at the first number. Split the other number into tens and ones. Jump the tens first, then the ones. + jumps forwards, − jumps backwards.",
         stem="Start at ___. Jump ___ tens and ___ ones. I land on ___.",
     ),
@@ -66,7 +66,7 @@ L = dict(
         dict(prompt="Write the number sentence for these jumps.", svg=ones_line(30, 60, jumps=hops(57, [-10, -10, -1, -1]), dots=[57], draw=True, W=440, fs=24),
              work=frame(f'{BOX} − {BOX} = {BOX}'), a="57 − 22 = 35",
              notes="ASK: 'Which way are the jumps going?' (Back, so minus.) 'How many tens? Ones?' (2 tens, 2 ones: 22.) 'Where did we land?' (35.) Cold call the sentence: 57 − 22 = 35."),
-        dict(prompt="Ben has 45¢. He gets 30¢ more. How much does he have now? Draw the jumps.", svg=ones_line(40, 80, dots=[45], room=60, draw=True, W=440, fs=24),
+        dict(prompt="Ben has 45¢. Ben gets 30¢ more. How much does Ben have now? Draw the jumps.", svg=ones_line(40, 80, dots=[45], room=60, draw=True, W=440, fs=24),
              work=frame(f'45¢ + 30¢ = {BOX}¢'), a="3 jumps of 10: 55, 65, 75 · 45¢ + 30¢ = 75¢",
              notes="ASK: 'Does Ben get more or less money?' (More, so add, jump forwards.) '30 is 3 tens and 0 ones.' Jump 55, 65, 75. SAY: 'Ben has 75 cents.'"),
     ],
@@ -119,7 +119,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the hundred square and the Learn line on display.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens jumps forwards and back, then tens and ones. Leave the ★★★ crossing a ten and Sam's error until jumps without crossing are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 + 25 = 68. Shows: tens then ones forwards.</li><li>86 − 34 = 52. Shows: tens then ones backwards.</li></ul>
-<h4>Show call</h4><p>Show a student's 65 − 13 drawn forwards. “Which way should the jumps go? How do you know?”</p>""",
+<h4>Show call</h4><p>Show a student's 58 − 14 drawn forwards, landing on 72. “Which way should the jumps go? How do you know?” (Back: 48, 47, 46, 45, 44, so 58 − 14 = 44.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“Start at ___. Jump ___ tens and ___ ones. I land on ___.”</p><h4>Support</h4><p>Rods and cubes on the tables; a hundred square to check each jump of 10.</p>
 <h4>SPED access (EE.2.MD.6: use a number line to add one more unit)</h4><p>Access version: jumps of +1 and +10 only, on a floor number line or a number path. Students step one more each time and say where they land.</p>""",
@@ -186,7 +186,7 @@ for p, g in zip(L["youdo"], [
         tell="“Look out: the ones jumps go past 60. Keep counting.”", ell="Say each landing aloud.", tier2="Use a ten frame to show 58 + 5 crossing 60.",
         watch="Stopping at 60 or writing 513. Response: “Count each small jump: 59, 60, 61, 62, 63.”", reveals="Crossing a ten on the line. Skip if overloaded."),
     _gd(point="★★★ Sam jumped forwards for minus.", steps="1. Is it + or −? 2. Start at 65. 3. Jump back 1 ten, 3 ones. 4. Compare with Sam.",
-        tell="“Check the sign first. Minus goes back.”", ell="Frame: “Sam is wrong because he jumped ___.”", tier2="Forced choice: “Is 65 − 13 more or less than 65?”",
+        tell="“Check the sign first. Minus goes back.”", ell="Frame: “Sam is wrong because Sam jumped ___.”", tier2="Forced choice: “Is 65 − 13 more or less than 65?”",
         watch="Agreeing with Sam. Response: “Taking away makes it smaller. Is 78 smaller than 65?”", reveals="Direction of + and −. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

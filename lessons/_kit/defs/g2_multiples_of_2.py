@@ -103,7 +103,7 @@ L = dict(
         dict(wide=True, prompt="Write the next multiple of 2 after 30, and the one before 30.",
              work=vis(track4(["", "30", ""], w=80, h=60)) + frame(f'Next: {BOX}') + frame(f'Before: {BOX}'), a="32 · 28"),
         dict(wide=True, prompt="Is 354 a multiple of 2? How do you know?",
-             work=vis(ones_card(354)) + frame(f'The ones digit is {BOX}.') + yes_no(), a="Yes. The ones digit is 4, so it is even"),
+             work=vis(cards([354], w=120, h=70)) + frame(f'The ones digit is {BOX}.') + yes_no(), a="Yes. The ones digit is 4, so it is even"),
     ],
 )
 

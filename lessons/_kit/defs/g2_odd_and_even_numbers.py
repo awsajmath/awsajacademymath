@@ -56,6 +56,8 @@ def pairs(n, per_row=8, r=17, gap=50, kind="counter", color=BLUE, rings=False):
         body += _obj(cx, cy, r, kind, color)
     cols = min(n, per_row)
     W = 2 * pad + 2 * r + (cols - 1) * gap + ((cols - 1) // 2) * 8
+    if rings and n % 2 and (n - 1) % per_row == cols - 1:
+        W += 12  # room for the 'left over' label under the last object
     H = 2 * pad + rows * rowh - 22 + (14 if rings and n % 2 else 0)
     out = svg._svg(W, H, body)
     return out if rings else _write(out)
@@ -217,13 +219,13 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the pairs. Is 7 odd or even?", svg=pairs(7, per_row=8, kind="apple"), work=pairs_work(7),
              a="3 pairs. 1 left over. 7 is odd."),
-        dict(stars=1, prompt="Is 10 odd or even? Write the doubles fact.", svg=tower(10),
-             work=f'<p class="frame">10 is {oe()}</p>' + dbl(10), a="Even. 10 = 5 + 5"),
+        dict(stars=1, prompt="Is 8 odd or even? Write the doubles fact.", svg=tower(8),
+             work=f'<p class="frame">8 is {oe()}</p>' + dbl(8), a="Even. 8 = 4 + 4"),
         dict(stars=1, prompt="Circle odd or even.",
              work=f'<p class="frame">4 is {oe()}</p><p class="frame">9 is {oe()}</p><p class="frame">6 is {oe()}</p>',
              a="4 even · 9 odd · 6 even"),
-        dict(stars=2, prompt="Complete the doubles facts.", work=dbl(6) + dbl(14) + dbl(18),
-             a="6 = 3 + 3 · 14 = 7 + 7 · 18 = 9 + 9"),
+        dict(stars=2, prompt="Complete the doubles facts.", work=dbl(4) + dbl(6) + dbl(20),
+             a="4 = 2 + 2 · 6 = 3 + 3 · 20 = 10 + 10"),
         dict(stars=2, prompt="Circle the even numbers.", work=choices([3, 12, 15, 20]) + choices([17, 8, 19, 14]),
              a="12, 20, 8, 14"),
         dict(stars=2, prompt="10 children stand in 2 equal lines. How many in each line?", svg=two_boxes(0, 0, label=("Line 1", "Line 2"), hold=6),
@@ -264,7 +266,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: make pairs to decide odd or even, and the doubles fact. Leave the ★★★ Sam and riddle problems until pairing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15 objects: 7 pairs, 1 left over, odd. Shows: pairing to decide odd or even.</li><li>18 = 9 + 9. Shows: an even number as a sum of two equal addends.</li></ul>
-<h4>Show call</h4><p>Show 13 = 6 + 7: “Is this a doubles fact? Is 13 even?” (no: 6 and 7 are not equal, 1 is left over).</p>""",
+<h4>Show call</h4><p>Show 17 = 8 + 9: “Is this a doubles fact? Is 17 even?” (no: 8 and 9 are not equal, 1 is left over).</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is even. Every one has a partner.” “___ is odd. 1 is left over.” “___ = ___ + ___.”</p><h4>Support</h4><p>Keep cubes, counters and 2 paper cups (for sharing) on the tables.</p>""",
 }
@@ -334,11 +336,11 @@ for p, g in zip(L["youdo"], [
         tier2="Put a cube on each apple, then pair the cubes.",
         watch="Writing 3 (the pairs) as the answer. Response: “3 pairs. Is 7 odd or even?”"),
     _gd(point="Flat end: even. One row gives the doubles fact.",
-        steps="1. Look at the end of the rows. 2. Flat? It is even. 3. Count one row. 4. Write 10 = ___ + ___.",
+        steps="1. Look at the end of the rows. 2. Flat? It is even. 3. Count one row. 4. Write 8 = ___ + ___.",
         tell="“Both numbers in the doubles fact are the same.”",
-        ell="Gesture “flat” with a flat hand. Frame: “10 is even. 10 = ___ + ___.”",
+        ell="Gesture “flat” with a flat hand. Frame: “8 is even. 8 = ___ + ___.”",
         tier2="Build it with real cubes.",
-        watch="10 = 6 + 4 (parts not equal). Response: “Are 6 and 4 the same? Count one row.”"),
+        watch="8 = 5 + 3 (parts not equal). Response: “Are 5 and 3 the same? Count one row.”"),
     _gd(point="Odd or even for numbers to 10.",
         steps="1. Make the number with cubes or dots. 2. Make pairs. 3. One left over? Circle odd. None? Circle even.",
         tell="“Make pairs for each number. Check for one left over.”",
@@ -350,7 +352,7 @@ for p, g in zip(L["youdo"], [
         tell="“The two numbers must be the same. Check: add them back.”",
         ell="Frame: “6 is 3 and 3.” Say each fact before writing.",
         tier2="Halve with cubes in 2 cups, one for you, one for me.",
-        watch="Writing 14 = 10 + 4 (not equal parts). Response: “Are 10 and 4 the same? Share it into 2 cups.”",
+        watch="Writing 20 = 15 + 5 (not equal parts). Response: “Are 15 and 5 the same? Share it into 2 cups.”",
         reveals="Whether the student links even and doubles. Tier 2: halve with cubes in 2 cups."),
     _gd(point="★★ Spot even numbers by the last digit or by pairing.",
         steps="1. Look at the last digit. 2. Is it 0, 2, 4, 6 or 8? 3. Circle it.",
