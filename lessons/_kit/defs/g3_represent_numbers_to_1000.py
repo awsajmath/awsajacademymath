@@ -1,0 +1,139 @@
+"""G3 · Represent numbers to 1,000.
+Sources: WRM Y4 Autumn Block 1 Step 1 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (svg.py and defs/_g3_place_value.py):
+jars of 100 and 10, base 10 in place value order or jumbled, place value counters and an empty H | T | O chart."""
+import svg
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._g3_place_value import objects_hto, base10_jumble, pv3_blank, counters_row
+
+HTO = f'<p class="frame hto">{SBOX} hundreds {SBOX} tens {SBOX} ones</p>'
+NUM = f'<p class="frame">The number is {BOX}</p>'
+
+L = dict(
+    id="G3_Represent_numbers_to_1000", warm_h=30, check_h=48,
+    tools=["pvchart", "pv100", "pv10", "pv1", "flat", "rod", "cube"],
+    grade="Grade 3",
+    title="Represent numbers to 1,000",
+    ican="I can show a 3-digit number with base 10 and counters and write the number.",
+    ccss="2.NBT.A.1, 2.NBT.A.3",
+    wrm="WRM Year 4 · Autumn Block 1 · Step 1",
+    warm_domains=["Number", "Add", "Times", "Time"],
+    warm=[
+        dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
+             high=dict(q=f'Count in 100s.<p class="big">100, 200, 300, {SBOX}</p>', a="400", slide="Count in 100s: 100, 200, 300, ___")),
+        dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
+             high=dict(q=f'<p class="big">40 + 40 = {SBOX}</p>', a="80", slide="40 + 40 = ___")),
+        dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
+             high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
+        dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+             high=dict(q=f'Half past 3<p class="big">3:{SBOX}</p>', a="30", slide="Half past 3 = 3:___")),
+    ],
+    prereq=[
+        dict(q=f'What is a flat worth? {svg.base10_hto(1, 0, 0, s=6)}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
+        dict(q=f'<p class="big">100 + 100 + 100 + 100 = {SBOX}</p>', a="400", slide="100 + 100 + 100 + 100 = ___"),
+        dict(q=f'What number is shown? {svg.pv_counters(0, 3, 5, r=14)} {SBOX}', a="35", slide="What number is shown?"),
+    ],
+    intro=dict(
+        vocab=[("value", "how much it is worth"), ("place value", "the column tells the value"), ("place holder", "a 0 for an empty column")],
+        svg=svg.base10_hto(2, 5, 8, s=9),
+        rule="Count the hundreds, then the tens, then the ones. An empty column gets a 0.",
+        stem="There are ___ hundreds, ___ tens and ___ ones. The number is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="How many sweets are there?", svg=objects_hto(3, 6, 4), work=HTO + NUM, a="3 hundreds, 6 tens, 4 ones. 364 sweets.",
+             notes="DO: Touch each jar of 100: 100, 200, 300. Then the jars of 10: 310, 320 … 360. Then the loose sweets: 361 … 364. SAY the stem: 'There are 3 hundreds, 6 tens and 4 ones. The number is 364.'"),
+        dict(prompt="What number is shown?", svg=svg.base10_hto(2, 5, 8, s=9), work=NUM, a="2 hundreds, 5 tens, 8 ones. 258.",
+             notes="SAY: 'A flat is worth 100, a rod 10, a cube 1.' Count each kind. Write one digit for each: 258. ASK: 'What is the 5 worth?' (50)."),
+        dict(prompt="There are no tens. What number is shown?", svg=svg.base10_hto(2, 0, 4, s=9), work=NUM, a="2 hundreds, 0 tens, 4 ones. 204.",
+             notes="THINK ALOUD: '2 hundreds. Tens? None. 4 ones.' SAY: 'When there are no tens, we write 0 as a place holder.' Write 204. ASK: 'What if I wrote 24?' (a different number)."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="The pieces are mixed up. What number is shown?", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
+             notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and tick): flats first, then rods, then cubes. Then the stem."),
+        dict(prompt="How many sweets are there?", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
+             notes="ASK: 'Are there any loose sweets?' (No.) 'So how many ones?' (0). SAY: 'There are no ones, so we use 0 as a place holder: 650.'"),
+        dict(prompt="What number is shown?", svg=svg.pv_counters(5, 2, 3, r=19), work=NUM, a="5 hundreds, 2 tens, 3 ones. 523.",
+             notes="SAY: 'Read the value on each counter, not how big it is.' Count the 100s, 10s, 1s. Cold call the stem."),
+        dict(prompt="Draw base 10 to show 340.", svg=pv3_blank(), work="", a="3 flats (squares), 4 rods (lines), 0 cubes",
+             notes="Students draw a square for 100, a line for 10, a dot for 1. ASK: 'How many ones in 340?' (0, so the ones column stays empty)."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many sweets are there?", svg=objects_hto(2, 4, 3), work=NUM, a="243"),
+        dict(stars=1, prompt="What number is shown?", svg=svg.base10_hto(2, 3, 6, s=9), work=NUM, a="2 hundreds, 3 tens, 6 ones. 236."),
+        dict(stars=1, prompt="What number is shown?", svg=svg.pv_counters(4, 1, 7, r=19), work=NUM, a="417"),
+        dict(stars=2, prompt="What number is shown?", svg=svg.base10_hto(3, 1, 0, s=9), work=NUM, a="3 hundreds, 1 ten, 0 ones. 310."),
+        dict(stars=2, prompt="The counters are mixed up. What number is shown?", svg=svg.pv_counters(4, 0, 6, r=19, jumble=True), work=NUM, a="406"),
+        dict(stars=2, prompt="Draw counters to show 606.", svg=pv3_blank(), work="", a="6 hundred-counters, 0 ten-counters, 6 one-counters"),
+        dict(stars=3, prompt="Dora says 64. Whitney says 406. Tommy says 460. Who is correct?", svg=svg.pv_counters(4, 0, 6, r=19),
+             work=f'{choices(["Dora", "Whitney", "Tommy"])}', a="Whitney. 4 hundreds, 0 tens, 6 ones = 406."),
+        dict(stars=3, prompt="Kim wants to make 452. Which counters are missing?", svg=svg.pv_counters(2, 5, 1, r=19),
+             work=f'<p class="frame">{SBOX} hundreds {SBOX} tens {SBOX} ones are missing.</p>', a="2 hundreds, 0 tens, 1 one are missing."),
+    ],
+    exit=[
+        dict(wide=True, prompt="3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.", work=NUM, a="306"),
+        dict(wide=True, prompt="Dani wants to make 634. She has 3 hundreds, 1 ten and 3 ones. Which counters are missing?",
+             work=f'<p class="frame">{SBOX} hundreds {SBOX} tens {SBOX} one</p>', a="3 hundreds, 2 tens, 1 one"),
+    ],
+)
+
+# ---------- Guide D (Y4 Aut B1 Step 1), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 1 · Represent numbers to 1,000"
+L["guide_url"] = "https://drive.google.com/file/d/1g1BmrtUXMJK8xUDlxeAJrubMUjXv7_E_/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number to 1,000 is built from hundreds, tens and ones, and each part's value depends on its column: “There are ___ hundreds, ___ tens and ___ ones. The number is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> read the VALUE of each piece or counter, not how many there are. An empty column gets a 0 place holder: 204, 650.</div>
+<h4>Key model</h4><p>Base 10 and place value counters, sorted into hundreds, tens and ones, then the stem sentence.</p>
+<h4>Avoid</h4><p>Comparing, ordering and the number line. They are later steps.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Value of a base 10 piece: a flat is 100.</li><li>Count in 100s: 100 + 100 + 100 + 100 = 400.</li><li>Read counters: 3 tens and 5 ones = 35.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot say what a flat, rod and cube are worth (100, 10, 1) or cannot count on in 10s and 100s, stop: they cannot count the columns. Run the TA pre-teach first (name each piece, then build 427 and 305).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>value</b> = how much it is worth</li><li><b>place value</b> = the column tells the value</li><li><b>place holder</b> = a 0 for an empty column</li></ul>
+<h4>Teacher words</h4><ul><li>“What is each part worth? Count the hundreds first.”</li><li>“How many hundreds? How many tens? How many ones?”</li><li>“There are no tens. What do we write to hold the place?”</li><li>“Is it the value or the number of counters that matters?”</li></ul>
+<h4>Routine</h4><p>Read the value, sort into columns, say the stem, write it, check. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Recap the value of 100, 10 and 1.</li><li>Count hundreds, then tens, then ones; say the stem; write and check.</li><li>Introduce the place holder 0 (no tens).</li></ol>
+<h4>Watch for</h4><ul><li><b>204 written as 24:</b> “No tens: write 0 to hold the tens place.”</li><li><b>421 written as 400201:</b> “One digit in each column: 421.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A sorts or points, partner B says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Miscounting jumbled pieces:</b> move or tick the pieces into columns first, then count.</li><li><b>Counting counters, not values:</b> “Read the value on each counter. 100 or 1?”</li></ul>
+<h4>If stuck</h4><p>Start with ordered pieces before jumbled ones, or a smaller number, then return.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10, counters and an H | T | O chart on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: read, say the stem and write from base 10 and counters, with the place holder 0. Leave the ★★★ reasoning until the first models are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 hundreds, 0 tens, 6 ones = 306. Shows: reading value and the place holder 0.</li><li>Dani's 634: missing 3 hundreds, 2 tens, 1 one. Shows: combining columns into the whole number.</li></ul>
+<h4>Show call</h4><p>Dexter's base 10 and Annie's counters both make 434. “Same number? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, place value counters and an H | T | O chart on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers.")
+for p, g in zip(L["prereq"], [
+    _gd(point="A flat is worth 100.", say="“What is this piece worth?”", ell="Forced choice: “10 or 100?”", stuck="Gate: if students cannot name flat, rod and cube values, run the TA pre-teach first."),
+    _gd(point="Count in 100s.", say="“100, 200, 300, 400.”", tier2="Touch a flat for each hundred.", watch="Writing 4 or 1004."),
+    _gd(point="Read counters by value: 3 tens and 5 ones.", say="“What is a yellow counter worth?”", watch="Writing 8 (counting the counters)."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Each part's value depends on its column: hundreds, tens, ones.", ell="Pre-teach 3 words only: value, place value, place holder. Point to each column and say its value.",
+                       student="“There are ___ hundreds, ___ tens and ___ ones. The number is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: put base 10 into H | T | O columns before reading. Keep the chart visible.")
+for p, g in zip(L["ido"], [
+    _gd(point="Count grouped objects: jars of 100, jars of 10, then loose ones.", say="“100, 200, 300 … 310, 320 … 364.”", student="“There are 3 hundreds, 6 tens and 4 ones. The number is 364.”",
+        ell="Point to each jar as the class counts aloud.", watch="Counting each jar as 1."),
+    _gd(point="Base 10: flat 100, rod 10, cube 1.", say="“How many hundreds? Tens? Ones?”", tier2="Students build 258 with real base 10.", watch="Writing 200508 (each value in full)."),
+    _gd(point="Place holder 0: no tens.", say="“There are no tens. What do we write?”", student="“There are no tens, so we use 0 as a place holder.”", watch="Writing 24."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Jumbled pieces: sort by value first.", say="“Which pieces are hundreds? Tick them.”", tier2="Students sort real base 10 into a chart.", watch="Missing a rod or cube when counting."),
+    _gd(point="No ones: 650.", say="“Any loose sweets? So the ones digit is…?”", student="“There are no ones, so I write 0.”", watch="Writing 65."),
+    _gd(point="Counters: read the value printed on each one.", say="“Is this counter worth 1 or 100?”", ell="Point to each counter and say its value aloud.", watch="Writing 10 (counting counters)."),
+    _gd(point="Make a number: draw the pieces in the right columns.", say="“How many hundreds in 340? Tens? Ones?”", tier2="Build it with real base 10 first, then draw.", watch="Drawing 3 cubes and 4 rods (swapping columns)."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Count grouped objects.", tier2="Count the 100 jars first, then the 10 jars."),
+    _gd(point="Base 10 to number.", tier2="Real base 10 on the table to build it first."),
+    _gd(point="Counters to number.", watch="Writing 12 (the number of counters)."),
+    _gd(point="★★ No ones: 310.", watch="Writing 31.", reveals="Uses the place holder 0 in the ones column."),
+    _gd(point="★★ Jumbled counters with no tens: 406.", watch="Writing 46 or 64.", reveals="Sorts by value and uses the place holder."),
+    _gd(point="★★ Draw 606: the tens column stays empty.", watch="Drawing 6 tens instead of 6 ones."),
+    _gd(point="★★★ Dora counts digits, Tommy puts ones as tens. Whitney is right.", student="“Whitney is correct. It is 406. The value of the counters is what counts.”", reveals="Value versus number of counters."),
+    _gd(point="★★★ Find the missing counters.", tier2="Build 452 next to what Kim has; compare each column.", reveals="Compares column by column. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Read counter values and use the place holder 0.", reveals="Students who write 36 need the place holder routine again tomorrow."),
+    _gd(point="Missing counters: compare column by column.", reveals="Combines columns into the whole number: 3 hundreds, 2 tens, 1 one."),
+]): p["guide"] = g

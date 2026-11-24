@@ -171,6 +171,26 @@
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
   {
+   "id": "G3_Add_fractions_and_mixed_numbers",
+   "grade": "G3",
+   "title": "Add fractions and mixed numbers",
+   "path": "lessons/g3-add-fractions-and-mixed-numbers/",
+   "sheet": "lessons/g3-add-fractions-and-mixed-numbers/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
+   "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Add_two_or_more_fractions",
+   "grade": "G3",
+   "title": "Add two or more fractions",
+   "path": "lessons/g3-add-two-or-more-fractions/",
+   "sheet": "lessons/g3-add-two-or-more-fractions/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
+   "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
    "id": "G3_Number_line_to_1000",
    "grade": "G3",
    "title": "Number line to 1,000",
@@ -191,6 +211,16 @@
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
   {
+   "id": "G3_Represent_numbers_to_1000",
+   "grade": "G3",
+   "title": "Represent numbers to 1,000",
+   "path": "lessons/g3-represent-numbers-to-1000/",
+   "sheet": "lessons/g3-represent-numbers-to-1000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
    "id": "G3_Represent_numbers_to_10000",
    "grade": "G3",
    "title": "Represent numbers to 10,000",
@@ -199,6 +229,36 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
    "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G3_Subtract_from_mixed_numbers",
+   "grade": "G3",
+   "title": "Subtract from mixed numbers",
+   "path": "lessons/g3-subtract-from-mixed-numbers/",
+   "sheet": "lessons/g3-subtract-from-mixed-numbers/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
+   "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Subtract_from_whole_amounts",
+   "grade": "G3",
+   "title": "Subtract from whole amounts",
+   "path": "lessons/g3-subtract-from-whole-amounts/",
+   "sheet": "lessons/g3-subtract-from-whole-amounts/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
+   "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Subtract_two_fractions",
+   "grade": "G3",
+   "title": "Subtract two fractions",
+   "path": "lessons/g3-subtract-two-fractions/",
+   "sheet": "lessons/g3-subtract-two-fractions/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
+   "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
    "id": "G3_Thousands",

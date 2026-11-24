@@ -326,6 +326,9 @@ def _load_defs():
     d = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'defs')
     for f in sorted(_os.listdir(d)):
         if f.endswith('.py') and not f.startswith('_'):
-            m = importlib.import_module('defs.' + f[:-3])
+            try:                                  # a lesson file being edited must not stop every other build
+                m = importlib.import_module('defs.' + f[:-3])
+            except Exception as e:
+                import sys as _s; print(f'  skipped defs/{f}: {type(e).__name__}: {e}', file=_s.stderr); continue
             LESSONS.append(m.L); FRESH.update(getattr(m, 'FRESH', {}))
 _load_defs()

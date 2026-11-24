@@ -11,6 +11,7 @@ Rules (customized-lesson spec + SPED layout):
   * Every page is then stretched to full: extra height goes to the problems (bigger pictures and work space),
     never to empty margins. A section bar always stays with its first problem; the exit ticket stays whole.
 """
+import render_html as RH
 import json, os, re, subprocess, sys, tempfile, html as H
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
@@ -226,7 +227,8 @@ def build_html(L):
 def _vis(q):
     """Warm-up / check content: wrap a bare <svg> in a .vis box so it can grow."""
     if '<svg' in q and 'class="vis"' not in q:
-        q = re.sub(r'(<svg.*?</svg>)', r'<div class="vis">\1</div>', q, count=1, flags=re.S)
+        o = RH.outer_svg(q)
+        if o: q = q.replace(o, f'<div class="vis">{o}</div>', 1)
     return q
 
 

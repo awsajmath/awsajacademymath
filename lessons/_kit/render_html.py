@@ -20,8 +20,25 @@ def font_faces():
         out += f"@font-face{{font-family:{fam};src:url({b64(f'{B}/fonts/{f}', 'font/woff')});font-weight:{w}}}\n"
     return out
 
+
+def outer_svg(s):
+    """the first complete top-level <svg>...</svg> in s (handles svgs nested inside it), or None."""
+    i = s.find("<svg")
+    if i < 0: return None
+    depth, j = 0, i
+    for m in re.finditer(r"<svg\b|</svg>", s[i:]):
+        depth += 1 if m.group() != "</svg>" else -1
+        if depth == 0: return s[i:i + m.end()]
+    return None
+
+def strip_svgs(s):
+    while True:
+        o = outer_svg(s)
+        if not o: return s
+        s = s.replace(o, "", 1)
+
 def plain(s):
-    s = re.sub(r"<svg.*?</svg>", "", s, flags=re.S)
+    s = strip_svgs(s)
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', " ___ ", s)
     s = re.sub(r"</p>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
@@ -37,8 +54,8 @@ def visual(p, cls="vis"):
         return f'<div class="{cls}"><img src="{b64(f"{B}/img/{p["img"]}", "image/png")}"></div>'
     if p.get("svg"):
         return f'<div class="{cls}">{p["svg"]}</div>'
-    m = re.search(r"<svg.*?</svg>", p.get("q", ""), re.S)
-    return f'<div class="{cls}">{m.group()}</div>' if m else ""
+    o = outer_svg(p.get("q", ""))
+    return f'<div class="{cls}">{o}</div>' if o else ""
 
 def esc(t): return H.escape(t)
 def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))

@@ -247,3 +247,58 @@ def labelled(s, label, fs=24):
 
 def options(*pics, gap=40):
     return svg.side_by_side(*[labelled(p, chr(65 + i)) for i, p in enumerate(pics)], gap=gap)
+
+
+# ---------------------------------------------------------------- 3-digit pictures (Represent numbers to 1,000)
+def base10_jumble(h, t, o, s=8, seed=None, maxw=440):
+    """base-10 pieces out of order (WRM 'jumbled' picture): a loose flow of pieces, none overlapping."""
+    import random
+    items = ["h"] * h + ["t"] * t + ["o"] * o
+    rnd = random.Random(seed if seed is not None else h * 100 + t * 10 + o); rnd.shuffle(items)
+    rowh = 10 * s + 14
+    x, y, b, W = 6, 6, "", 0
+    for k in items:
+        w = {"h": 10 * s, "t": s, "o": s * 1.5}[k]
+        if x + w > maxw: x, y = 6, y + rowh
+        dy = rnd.randint(0, 8) if k != "h" else 0
+        if k == "h": b += _flat(x, y, s)
+        elif k == "t": b += _rod(x, y + dy * 0.2, s)
+        else: b += f'<rect x="{x}" y="{y+rnd.randint(0, int(8*s))}" width="{w:.1f}" height="{w:.1f}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
+        x += w + rnd.randint(10, 18); W = max(W, x)
+    return _svg(W + 4, y + rowh, b)
+
+
+def _bag(x, y, w, h, label, col):
+    fs = 20 if len(label) > 2 else 22
+    return (f'<rect x="{x+w*0.2}" y="{y}" width="{w*0.6}" height="10" rx="3" fill="{col}" stroke="#222" stroke-width="1.4"/>'
+            f'<rect x="{x}" y="{y+8}" width="{w}" height="{h-8}" rx="9" fill="#eef6fb" stroke="#222" stroke-width="1.8"/>'
+            f'<text x="{x+w/2}" y="{y+h/2+11}" {F} font-weight="700" font-size="{fs}" text-anchor="middle">{label}</text>')
+
+
+def objects_hto(h, t, o, per_row=6):
+    """sweets: jars of 100, then smaller jars of 10, then loose sweets; one row per kind, in place value order."""
+    b, y, W = "", 4, 0
+    if h:
+        for i in range(h): b += _bag(4 + (i % per_row) * 72, y + (i // per_row) * 76, 62, 68, "100", "#3f9b3a")
+        y += ((h + per_row - 1) // per_row) * 76 + 6; W = max(W, min(h, per_row) * 72)
+    if t:
+        for i in range(t): b += _bag(4 + (i % 8) * 50, y + (i // 8) * 58, 42, 50, "10", "#f2b705")
+        y += ((t + 7) // 8) * 58 + 6; W = max(W, min(t, 8) * 50)
+    if o:
+        for i in range(o):
+            cx = 22 + (i % 10) * 42
+            b += (f'<ellipse cx="{cx}" cy="{y+14}" rx="12" ry="9" fill="#e04a3a" stroke="#222" stroke-width="1.4"/>'
+                  f'<path d="M{cx-12},{y+14} l-7,-6 v12 z M{cx+12},{y+14} l7,-6 v12 z" fill="#e04a3a" stroke="#222" stroke-width="1.2"/>')
+        y += 32; W = max(W, min(o, 10) * 42 + 12)
+    return _svg(W + 6, y + 2, b)
+
+
+def pv3_blank(cw=120, bh=120):
+    """empty Hundreds | Tens | Ones chart for students to draw base 10 or counters in."""
+    b = ""
+    for i, k in enumerate(("h", "t", "o")):
+        x = 2 + i * cw
+        b += (f'<rect x="{x}" y="2" width="{cw}" height="32" fill="{HEAD[k]}" stroke="#222" stroke-width="1.5"/>'
+              f'<text x="{x+cw/2}" y="24" {F} font-size="17" text-anchor="middle">{dict(NAMES)[k]}</text>'
+              f'<rect x="{x}" y="34" width="{cw}" height="{bh}" fill="white" stroke="#222" stroke-width="1.5"/>')
+    return write(_svg(4 + 3 * cw, 36 + bh, b))

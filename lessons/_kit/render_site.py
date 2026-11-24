@@ -40,8 +40,8 @@ def render(L):
             return f'<div class="{cls}"><img src="img/{p["img"]}" alt=""></div>'
         if p.get('svg'):
             return f'<div class="{cls}">{p["svg"]}</div>'
-        m = re.search(r'<svg.*?</svg>', p.get('q', ''), re.S)
-        return f'<div class="{cls}">{m.group()}</div>' if m else ''
+        o = R.outer_svg(p.get('q', ''))
+        return f'<div class="{cls}">{o}</div>' if o else ''
     R.visual = visual
     S = R.build(L)
     gid = GRADE_ID.get(L['grade'], L['grade'])
