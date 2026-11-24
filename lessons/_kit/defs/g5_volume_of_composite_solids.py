@@ -4,6 +4,7 @@ composed of two non-overlapping right rectangular prisms by adding the volumes o
 M.EE.5.MD.5.a ("Determine the volume of a rectangular prism by counting units of measure (unit cubes)") for the Tier 2
 access. Every picture is our own: solids of unit cubes in two colors, and labelled prisms A (blue) and B (yellow);
 the harder problems show the solid in one gray, so students find the split themselves."""
+import svg
 from lessons import BOX, SBOX, _gd  # noqa: F401
 from defs._cc_b6 import (with_sum2 as with_sum, with_sum as with_col, sum_col, cubes, L_solid, stack_solid, box, prisms, right_tri, frame, vis, finish, sheet_guide,
                          warm_guide, CA, CB)
@@ -51,7 +52,8 @@ L = dict(
     student_intro="In this lesson we will find the volume of a solid made of 2 rectangular prisms. We will split it, find each volume, then add.",
     warm4=[
         dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'<p class="big">¾ of 20 = {SBOX}</p>', a="15", slide="¾ of 20 = ___", strand="Fractions", when="last month", calc=True),
+        dict(q=f'Find ¾ of 20.<div class="vis">{svg.bar_model([(5, "?")] * 4, whole="20", unit=14)}</div><p class="frame">¾ of 20 = {BOX}</p>', a="15",
+             slide="Find ¾ of 20. ¾ of 20 = ___", strand="Fractions", when="last month", calc=False),
         dict(q=f'<p class="big">2.5 × 4 = {SBOX}</p>', a="10", slide="2.5 × 4 = ___", strand="Decimals", when="last month", calc=True),
         dict(q=f'<p class="big">2 + 3 × (8 − 4) = {SBOX}</p>', a="14", slide="2 + 3 × (8 − 4) = ___", strand="Order of operations",
              when="last term", calc=True),
@@ -101,7 +103,7 @@ L = dict(
         dict(stars=2, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_sum(S_y5, "m³"), work="",
              a="A: 5 × 4 × 2 = 40 m³ · B: 5 × 2 × 3 = 30 m³ · Total: 70 m³"),
         dict(stars=2, prompt="Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
-             svg=sum_col(), work="", a="A: 4 × 3 × 2 = 24 cm³ · B: 5 × 2 × 2 = 20 cm³ · Total: 44 cm³"),
+             work=frame(f'A = {BOX} cm³') + frame(f'B = {BOX} cm³') + frame(f'Total = {BOX} cm³'), a="A: 4 × 3 × 2 = 24 cm³ · B: 5 × 2 × 2 = 20 cm³ · Total: 44 cm³"),
         dict(stars=3, prompt="The whole solid is 5 cm tall. Find the volume.", svg=with_sum(_missing(), "cm³"), work="",
              a="Bottom prism: 4 × 3 × 2 = 24 cm³ · Top prism: height 5 − 2 = 3 cm, 2 × 3 × 3 = 18 cm³ · Total: 42 cm³"),
         dict(stars=3, prompt="Omar says the volume is 7 × 3 × 5 = 105 cm³. Omar is wrong. Find the correct volume.", svg=with_sum(S_y8), work="",

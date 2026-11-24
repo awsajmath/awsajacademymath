@@ -5,6 +5,7 @@ addition) with 3.MD.C.7.C (use tiling to show that the area of a rectangle a by 
 the site lists no Essential Element of its own for 3.MD.C.7 and refers to EE.4.MD.3 (determine the area of a square or
 rectangle by counting units of measure (unit squares)), used for the SPED access notes; our own problems.
 Pictures: rectangles split into two colored parts and L shapes made of two rectangles, drawn with svg."""
+import svg
 from lessons import SBOX, BOX, choices, _gd
 from defs._cc_b3 import area, lshape
 from defs._w07_g3 import clock
@@ -24,7 +25,7 @@ L = dict(
     student_intro="In this lesson we will split shapes into 2 rectangles, find each area and add the areas.",
     warm4=[
         dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___", strand="Multiplication", when="last week", calc=True),
-        dict(q=f'Round 347 to the nearest 100.<p class="big">{SBOX}</p>', a="300", slide="Round 347 to the nearest 100.", strand="Place value", when="last month"),
+        dict(q=f'Round 347 to the nearest 100.<div class="vis">{svg.round_line(300, 400, 347)}</div><p class="frame">{BOX}</p>', a="300", slide="Round 347 to the nearest 100.", strand="Place value", when="last month"),
         dict(q=f'Write the time.{clock(7, 15, r=60)}<p class="big">{SBOX}</p>', a="7:15 (quarter past 7)", slide="Write the time.", strand="Time", when="last term"),
         dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___", strand="Multiplication", when="fluency", calc=True),
     ],

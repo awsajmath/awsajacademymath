@@ -34,7 +34,7 @@ L = dict(
              a="400", slide="Write the value of the 4 in 3,482."),
         dict(q=f'Find how many tens make 1 hundred.<div class="vis">{counters(1, 10, 10, r=22)}</div><p class="frame">{BOX} tens</p>',
              a="10 tens", slide="How many tens make 1 hundred?"),
-        dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___"),
+        dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___", calc=False),
     ],
     intro=dict(
         vocab=[("value", "what a digit is worth"), ("10 times", "× 10: one place to the left"),
@@ -81,8 +81,8 @@ L = dict(
              work=choices(["Yes", "No"]) + frame(f'800 ÷ 80 = {BOX}'), a="No. 800 ÷ 80 = 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=pvchart([200, 20], hot={(0, 1), (1, 2)}),
-             work=frame(f'The 2 in 200 is {BOX} times the 2 in 20.'), a="10"),
+        dict(wide=True, multistep=False, prompt="The 2 in 200 is how many times the 2 in 20? Complete.", svg=pvchart([200, 20], hot={(0, 1), (1, 2)}),
+             work=frame(f'200 = {BOX} × 20'), a="10"),
         dict(wide=True, prompt="Find one tenth of 5,000.", svg=pvchart([5000, "?"], hot={(0, 0)}),
              work=frame(f'5,000 ÷ 10 = {BOX}'), a="500"),
     ],
@@ -208,7 +208,7 @@ finish(L, {
              tools=[{"k": "numberline", "from": 0, "to": 800, "step": 80, "labels": "all"}], reveals="Explains with place value."),
     ],
     "exit": [
-        dict(intro="Complete: the 2 in 200 is ___ times the 2 in 20.", point="10 times.",
+        dict(intro="The 2 in 200 is how many times the 2 in 20? Complete 200 = ___ × 20.", point="10 times: the 2 moved one place left, so it is worth 10 times as much.",
              ell="Read aloud. Frame: “___ is 10 times ___.”", tier2="Allow counters.",
              watch="Writing 100. Response: “Count the places.”", reveals="One place left = × 10.", tools=[PV(200)]),
         dict(intro="Find one tenth of 5,000.", point="500.",

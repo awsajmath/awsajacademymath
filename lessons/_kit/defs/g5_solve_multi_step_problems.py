@@ -24,12 +24,79 @@ def tiles(n=3, w=96, h=48, label=True):
     return _svg(x0 + n * w + 6, y0 + h + 42, body)
 
 
-def P(n, unit="", first=None):
-    """step planner with n blank steps (first = text for step 1)."""
+def vplanner(steps, unit="", fs=24, bw=230):
+    """The step planner drawn tall and narrow, for a tall multi-step cell (grid paper on the right): one numbered
+    box per step, arrows down from each step to the next, then a red Answer box under the last step with the unit
+    beside it. steps: None (blank box) or text."""
+    rh, bh = fs * 2.9, fs * 2.3
+    r = fs * 0.62
+    x0 = 4 + 2 * r + 10
+    body, y = "", 4
+    for k, st in enumerate(steps):
+        cy = y + bh / 2
+        body += (f'<circle cx="{4 + r}" cy="{cy}" r="{r}" fill="#e07b00"/>'
+                 f'<text x="{4 + r}" y="{cy + r*0.42}" {_F} font-size="{r*1.2:.0f}" font-weight="700" fill="#fff" text-anchor="middle">{k+1}</text>'
+                 f'<rect x="{x0}" y="{y}" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>')
+        if st is not None:
+            body += f'<text x="{x0 + 14}" y="{cy + fs*0.36}" {_F} font-size="{fs}" fill="#222">{st}</text>'
+        if k < len(steps) - 1:
+            ax = x0 + bw / 2
+            body += (f'<line x1="{ax}" y1="{y+bh+2}" x2="{ax}" y2="{y+rh-6}" stroke="#e07b00" stroke-width="2.4"/>'
+                     f'<polygon points="{ax-6},{y+rh-10} {ax},{y+rh-2} {ax+6},{y+rh-10}" fill="#e07b00"/>')
+            y += rh
+    gap = fs * 1.5                         # red arrow down to the Answer box
+    ax = x0 + bw / 2
+    y2 = y + bh + gap
+    body += (f'<line x1="{ax}" y1="{y+bh+2}" x2="{ax}" y2="{y2-6}" stroke="#d62828" stroke-width="3"/>'
+             f'<polygon points="{ax-7},{y2-12} {ax},{y2-2} {ax+7},{y2-12}" fill="#d62828"/>'
+             f'<text x="{ax + 14}" y="{y + bh + gap*0.72}" {_F} font-size="{fs*0.8:.0f}" font-weight="700" fill="#d62828">Answer</text>')
+    aw = bw * 0.6
+    body += f'<rect x="{x0}" y="{y2}" width="{aw}" height="{bh}" rx="6" fill="#fff" stroke="#d62828" stroke-width="2.6"/>'
+    if unit:
+        body += f'<text x="{x0 + aw + 10}" y="{y2 + bh/2 + fs*0.36}" {_F} font-size="{fs*0.85:.0f}" fill="#222">{unit}</text>'
+    svg_ = _svg(round(x0 + bw + 4), round(y2 + bh + 4), body)
+    return svg_.replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def gplanner(steps, unit="", fs=24, bw=150):
+    """The step planner as a 2-column grid, so it stays big in the left part of a multi-step cell (grid paper on
+    the right): numbered step boxes in reading order (1 2 / 3 4), then the red Answer box (with the unit under it)
+    in the next free place. steps: None (blank box to write in) or text."""
+    bh, r = fs * 2.3, fs * 0.62
+    cw = 2 * r + 8 + bw                    # one column: badge + box
+    gx, gy = fs * 1.2, fs * 1.6            # gaps between columns / rows (room for the Answer label)
+    body, blank = "", False
+    def pos(k):
+        return 4 + (k % 2) * (cw + gx), 4 + fs * 0.9 + (k // 2) * (bh + gy)
+    for k, st in enumerate(steps):
+        x, y = pos(k)
+        cy = y + bh / 2
+        body += (f'<circle cx="{x + r}" cy="{cy}" r="{r}" fill="#e07b00"/>'
+                 f'<text x="{x + r}" y="{cy + r*0.42}" {_F} font-size="{r*1.2:.0f}" font-weight="700" fill="#fff" text-anchor="middle">{k+1}</text>'
+                 f'<rect x="{x + 2*r + 8}" y="{y}" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>')
+        if st is None:
+            blank = True
+        else:
+            body += f'<text x="{x + 2*r + 18}" y="{cy + fs*0.36}" {_F} font-size="{fs}" fill="#222">{st}</text>'
+    x, y = pos(len(steps))
+    ax = x + 2 * r + 8
+    body += (f'<text x="{ax}" y="{y - fs*0.3}" {_F} font-size="{fs*0.8:.0f}" font-weight="700" fill="#d62828">Answer</text>'
+             f'<rect x="{ax}" y="{y}" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="#d62828" stroke-width="2.6"/>')
+    H = y + bh + 4
+    if unit:
+        body += f'<text x="{ax + bw/2}" y="{y + bh + fs*0.95}" {_F} font-size="{fs*0.85:.0f}" fill="#222" text-anchor="middle">{unit}</text>'
+        H = y + bh + fs * 1.2
+    svg_ = _svg(round(4 + 2 * cw + gx + 4), round(H), body)
+    return svg_.replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def P(n, unit="", first=None, grid=False):
+    """step planner with n blank steps (first = text for step 1). grid=True: the 2-column planner, for the short
+    I Do and We Do cells; otherwise the tall one."""
     st = [None] * n
     if first:
         st[0] = first
-    return planner(st, unit=unit)
+    return (gplanner if grid else vplanner)(st, unit=unit)
 
 
 import svg
@@ -67,25 +134,19 @@ L = dict(
     ),
     ido=[
         dict(prompt="A box of apples is 25 kg. A box of oranges is 24 kg. A shop orders 300 kg of apples and 600 kg of oranges. How many boxes altogether?",
-             svg=P(3, "boxes"), work="", a="300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
+             svg=P(3, "boxes", grid=True), work="", a="300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
              notes="Read it twice. Underline: 25 kg, 24 kg, 300 kg, 600 kg, 'how many boxes altogether'. ASK: 'What can we work out first?' (boxes of apples). Step 1: 300 ÷ 25 = 12 (25 × 4 = 100, so 25 × 12 = 300). Step 2: 600 ÷ 24 = 25. Step 3: altogether = add: 12 + 25 = 37 boxes."),
         dict(prompt="A coach has 55 seats. A minibus has 17 seats. A school books 6 coaches and 8 minibuses. 431 people go. How many spare seats?",
-             svg=P(4, "seats"), work="", a="55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
+             svg=P(4, "seats", grid=True), work="", a="55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
              notes="SAY: 'What can we work out first?' Coach seats: 55 × 6 = 330. Minibus seats: 17 × 8 = 136. All seats: 330 + 136 = 466. ASK: 'Is 466 the answer?' (No: the question asks for SPARE seats.) 466 − 431 = 35. SAY: 'Have we answered the question that was asked?'"),
     ],
     wedo=[
         dict(prompt="A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?",
-             svg=vstack(tiles(), P(3, "tiles"), gap=14), work="", a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+             svg=vstack(tiles(), P(3, "tiles", grid=True), gap=14), work="", a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
              notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Convert so the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
-        dict(prompt="Ron saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
-             svg=P(2, "riyals"), work="", a="3 + 4 = QR 7 a week · 7 × 13 = QR 91",
-             notes="Partner A finds what they save together each week (3 + 4 = 7). Partner B uses it: 7 × 13 = 91. Another way: 3 × 13 + 4 × 13 = 39 + 52 = 91. Same answer."),
         dict(prompt="There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?",
              svg=P(2, "sweets"), work="", a="16 − 9 = 7 bags · 7 × 12 = 84 sweets",
              notes="Watch the word: 9 BAGS, not 9 sweets. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
-        dict(prompt="Pens cost QR 3. Pencils cost QR 1. Jack buys 7 pens and 6 pencils. Jack has QR 20. Is that enough money?",
-             svg=P(3), work=choices(["Yes", "No"]), a="7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
-             notes="ASK: 'What can we work out first?' The pens: 7 × 3 = 21. The pencils: 6. Total: 27. Compare with 20. SAY: 'Price each item first, then add, then compare.'"),
     ],
     youdo=[
         dict(stars=1, prompt="There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?",
@@ -98,6 +159,12 @@ L = dict(
              svg=P(3, "marbles"), work="", a="3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles"),
         dict(stars=2, prompt="A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
              svg=P(2, "miles"), work="", a="13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles"),
+        dict(stars=2, prompt="Pens cost QR 3. Pencils cost QR 1. Jack buys 7 pens and 6 pencils. Jack has QR 20. Is that enough money?",
+             svg=P(3), work=choices(["Yes", "No"]), a="7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
+             notes="ASK: 'What can we work out first?' The pens: 7 × 3 = 21. The pencils: 6. Total: 27. Compare with 20. SAY: 'Price each item first, then add, then compare.'"),
+        dict(stars=2, prompt="Ron saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
+             svg=P(2, "riyals"), work="", a="3 + 4 = QR 7 a week · 7 × 13 = QR 91",
+             notes="Partner A finds what they save together each week (3 + 4 = 7). Partner B uses it: 7 × 13 = 91. Another way: 3 × 13 + 4 × 13 = 39 + 52 = 91. Same answer."),
         dict(stars=2, prompt="Ron saves QR 3 a week and Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?",
              svg=P(2, "weeks"), work="", a="3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks"),
         dict(stars=3, prompt="Sticker book A: 6 pages of 5 columns and 12 rows. Book B: 8 pages of 9 columns and 16 rows. How many more stickers does B hold?",
@@ -192,13 +259,6 @@ for p, g in zip(L["wedo"], [
         point="Find a hidden fact first (one tile is 40 ÷ 5 = 8 cm long), and make the units match (4 m = 400 cm).", say="“What do we need to know first?”", student="“First I can work out the length of one tile. Then I can find the number of tiles.”",
         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
         tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Convert so the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
-    _gd(intro="In this problem we find how much Ron and Mo save in 13 weeks.",
-        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: 13 weeks: 7 × 13 = QR 91.", "Check the question: how much altogether? QR 91."],
-        tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "unit": "QR", "answer": 91, "label": "Step 2: 13 weeks"}],
-        point="Combine the weekly savings, then multiply.", student="“Together they save QR 7 a week. 7 × 13 = 91.”", ell="“altogether” = add.",
-        tier2="Partition 7 × 13 as 7 × 10 + 7 × 3.",
-        watch="Doing 3 × 13 only and forgetting Mo. Say: “Who is saving? Both of them.”",
-        reveals="Either order works: (3 + 4) × 13 or 3 × 13 + 4 × 13."),
     _gd(intro="In this problem we find how many sweets are left.",
         steps=["Circle the unit: 9 bags, not 9 sweets.", "Step 1: bags left: 16 − 9 = 7.", "Step 2: sweets left: 7 × 12 = 84.", "Check the question: how many sweets? 84."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}, {"k": "barmodel", "mode": "equal", "groups": 7, "each": 12, "total": "?", "unit": "sweets", "answer": 84, "label": "Step 2: sweets left"}],
@@ -206,13 +266,6 @@ for p, g in zip(L["wedo"], [
         ell="Point to the word “bags” in the problem and circle it. Frame: “They eat 9 bags.”",
         tier2="Draw 16 bags as boxes and cross out 9.",
         watch="192 − 9 = 183 (that is a different question).", stuck="Bags left first: 16 − 9 = 7."),
-    _gd(intro="In this problem we check if QR 20 is enough.",
-        steps=["Step 1: pens: 7 × 3 = QR 21.", "Step 2: pencils: 6 × 1 = QR 6.", "Step 3: altogether: 21 + 6 = QR 27.", "Step 4: compare: QR 27 is more than QR 20. Circle No."],
-        tools=[{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "QR", "answer": 21, "label": "Step 1: pens"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [21, 6], "unit": "QR", "answer": 27, "label": "Step 3: altogether"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cost", "value": 27}, {"label": "Jack has", "value": 20}], "diff": "?", "unit": "QR", "answer": 7, "label": "Step 4: compare"}],
-        point="Price each item, total, then compare.", say="“How much are the pens? The pencils? Together?”", student="“Jack does not have enough because QR 27 is more than QR 20.”",
-        ell="Pre-teach “enough” and “more than”. Frame: “QR 27 is more than QR 20, so Jack does not have enough.”",
-        tier2="Play money or counters: 7 groups of 3 and 6 ones.",
-        watch="Adding 3 + 1 and multiplying by 13."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many pencils are left.",
@@ -254,6 +307,20 @@ for p, g in zip(L["youdo"], [
         ell="Draw a clock: shade 15 minutes, four times. Frame: “4 groups of 15 minutes is 1 hour.”",
         tier2="Table: 15 min 13 miles, 30 min 26, 45 min 39, 60 min 52.",
         say="“How many 15 minutes in 1 hour?”", watch="13 × 3 = 39 (using 3 as minutes).", stuck="Step 1: miles in 1 hour. Step 2: × 3."),
+    _gd(intro="In this problem we check if QR 20 is enough.",
+        steps=["Step 1: pens: 7 × 3 = QR 21.", "Step 2: pencils: 6 × 1 = QR 6.", "Step 3: altogether: 21 + 6 = QR 27.", "Step 4: compare: QR 27 is more than QR 20. Circle No."],
+        tools=[{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "QR", "answer": 21, "label": "Step 1: pens"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [21, 6], "unit": "QR", "answer": 27, "label": "Step 3: altogether"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cost", "value": 27}, {"label": "Jack has", "value": 20}], "diff": "?", "unit": "QR", "answer": 7, "label": "Step 4: compare"}],
+        point="★★ Price each item, total, then compare.", tell="“Find the cost of the pens. Then the pencils. Then add and compare with QR 20.”", say="“How much are the pens? The pencils? Together?”", student="“Jack does not have enough because QR 27 is more than QR 20.”",
+        ell="Pre-teach “enough” and “more than”. Frame: “QR 27 is more than QR 20, so Jack does not have enough.”",
+        tier2="Play money or counters: 7 groups of 3 and 6 ones.",
+        watch="Adding 3 + 1 and multiplying by 13."),
+    _gd(intro="In this problem we find how much Ron and Mo save in 13 weeks.",
+        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: 13 weeks: 7 × 13 = QR 91.", "Check the question: how much altogether? QR 91."],
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "unit": "QR", "answer": 91, "label": "Step 2: 13 weeks"}],
+        point="★★ Combine the weekly savings, then multiply.", tell="“Who is saving? Find what they save together in 1 week first.”", student="“Together they save QR 7 a week. 7 × 13 = 91.”", ell="“altogether” = add.",
+        tier2="Partition 7 × 13 as 7 × 10 + 7 × 3.",
+        watch="Doing 3 × 13 only and forgetting Mo. Say: “Who is saving? Both of them.”",
+        reveals="Either order works: (3 + 4) × 13 or 3 × 13 + 4 × 13."),
     _gd(intro="In this problem we find how many weeks Ron and Mo save.",
         steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: weeks: 343 ÷ 7 = 49.", "Check the question: how many weeks? 49."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "group", "total": 343, "each": 7, "groups": "?", "unit": "QR", "answer": 49, "label": "Step 2: weeks"}, {"k": "multchart", "col": 7}],
@@ -302,7 +369,7 @@ L["warm4"] = [
     dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.", strand="Prime numbers", when="last week", calc=False),
     dict(q='<p class="big">0.3 × 4 =</p>', a="1.2", slide="0.3 × 4 = ___", strand="Decimals", when="last month", calc=True),
-    dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">34° + {BOX}° = 90°</p>', a="56°",
+    dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">? = {BOX}°</p>', a="56°",
          slide="Find the missing angle. 34° + ___° = 90°", strand="Angles", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will solve word problems in steps. We will check that we answer the question."
