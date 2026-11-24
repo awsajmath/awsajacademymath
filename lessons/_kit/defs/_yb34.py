@@ -419,7 +419,7 @@ def W_(s):
     return W(s)
 
 
-def share_bar(total, d, n=None, each=None, W=380, h=58, fs=26, counters=False, ask_total=False):
+def share_bar(total, d, n=None, each=None, W=300, h=76, fs=30, counters=False, ask_total=False):
     """a fraction of a quantity: the whole bar (total written above) split into d equal parts; the first n parts
     shaded; each = the value written in every part (None = empty, "?" = red ? in the first part only)."""
     x0, y0 = 8, 44
