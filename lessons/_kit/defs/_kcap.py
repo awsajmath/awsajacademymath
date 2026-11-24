@@ -33,3 +33,13 @@ def remove(L, part, idx):
 def pair(a, b):
     """2 short number sentences on one line (a K problem keeps at most 2 fact lines; 2 short ones share a line)."""
     return f'<p class="frame">{a}&nbsp;&nbsp;&nbsp;&nbsp;{b}</p>'
+
+
+def wide_sents(L, parts=("ido", "wedo", "youdo", "exit")):
+    """a K number sentence never fits half a row at the K box size, so the problem takes the full row (wide): the
+    picture sits on top, the sentence below, and the cell plans shorter than a half cell that is widened later."""
+    for k in parts:
+        for p in L[k]:
+            w = p.get("work", "")
+            if re.search(r'<p class="frame">[^<]*(?:<span class="box[^>]*></span>[^<]*)*[+=−][^<]*', w) and 'class="box' in w:
+                p["wide"] = True

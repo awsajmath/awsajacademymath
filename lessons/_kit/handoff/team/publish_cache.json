@@ -554,12 +554,10 @@
   "checked": "2026-11-24 22:29"
  },
  "K_Addition_add_together": {
-  "hash": "dcb2e3f512be33a83e1df215728eb8cc0a26782eb1cba4c98e2420dfc14a1ce1",
-  "pass": false,
-  "reasons": [
-   "layout: 9 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p4 You Do 4 overflow: problem runs past the side of the page; p3 We Do 2 center: picture off center: 0.8 mm left, 111.8 mm right ...)"
-  ],
-  "checked": "2026-11-24 20:58"
+  "hash": "b81fa3af52883f86f47608033ea0c26ffcd776d778bcb73b17064c6fe077da9c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:32"
  },
  "G1_Count_faces_on_3D_shapes": {
   "hash": "0c423e051040dadcf92157d1795fe6b2f4cd4864c6eec1c5ec7cf9b2d7df40dd",

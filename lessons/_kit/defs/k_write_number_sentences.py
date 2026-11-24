@@ -48,7 +48,7 @@ L = dict(
              notes="The whole is 9. Write 9 = 5 + 4. Read it: 9 is equal to 5 plus 4."),
     ],
     wedo=[
-        dict(prompt="Find the whole. Write the sentence.", svg=pwc(None, 2, 3),
+        dict(prompt="Count all. Write the sentence.", svg=pwc(None, 2, 3),
              work=add_sent(), a="The whole is 5. 2 + 3 = 5",
              notes="Count red, count yellow, count all. Write 5 in the whole. Write 2 + 3 = 5."),
         dict(prompt="Tiny writes 1 = 6 + 7. Is Tiny right? Circle yes or no.", svg=crow(1, 6, split=True),
@@ -64,7 +64,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Find the whole. Write the sentence.", svg=pwc(None, 2, 4),
              work=add_sent(), a="The whole is 6. 2 + 4 = 6"),
-        dict(stars=1, prompt="Find the whole. Complete the sentence.", svg=pw(None, [4, 1]),
+        dict(stars=1, prompt="Find the whole. Complete.", svg=pw(None, [4, 1]),
              work=add_sent(4, 1), a="4 + 1 = 5"),
         dict(stars=1, prompt="Write the sentence.", svg=pwc(6, 3, 3),
              work=add_sent(), a="3 + 3 = 6"),
@@ -258,10 +258,11 @@ from defs._yb01 import wide3 as _wide3
 _wide3(L)
 
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
-from defs._kcap import pics_only as _pics_only, remove as _remove
+from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
 # K page cap: 2 I Do, 3 We Do and 5 You Do keep the sheet at 4 pages and the Extra Practice at 2 pages
 _remove(L, "ido", [1])            # 5 + 2 and 2 + 5: 2 sentences; the swap is said out loud in I Do 1
 _remove(L, "wedo", [2])           # complete 2 + 6 = 8: the same as We Do 1
 _y = L["youdo"]
 L["youdo"] = [_y[1], _y[0], _y[3], _y[4], _y[7]]   # first ★ is the short one; 3 + 3, whole first x2 and "2 ways to make 8" (We Do 3) left out
+_wide_sents(L)

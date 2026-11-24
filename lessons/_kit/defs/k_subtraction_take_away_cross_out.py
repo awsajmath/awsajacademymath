@@ -263,7 +263,7 @@ from defs._yb01 import wide3 as _wide3
 _wide3(L)
 
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
-from defs._kcap import pics_only as _pics_only, remove as _remove
+from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
 _remove(L, "ido", [2])            # 8 counters, cross out 5: the same cross-out model as I Do 2 (apples)
 _remove(L, "youdo", [2, 5, 6])     # bears, 9 counters, cookies: the same cross out and count as the ★ and ★★ kept
