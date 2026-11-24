@@ -6,6 +6,28 @@ import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
 from defs._g1_add_sub import to_chart, digit_chart, draw_box, place, ns, eq, named, pick_pair, fit
 
+def _packs_fit(tens, ones, loose="stick", per_row=5):
+    """Like svg.packs, but all loose ones sit in ONE row beside the last row of packs, so 6 to 9 ones are never cut off."""
+    W, H, g = 40, 46, 10
+    rows = (tens + per_row - 1) // per_row if tens else 1
+    body = ""
+    for t in range(tens):
+        x, y = 4 + (t % per_row) * (W + g), 4 + (t // per_row) * (H + g)
+        body += (f'<rect x="{x}" y="{y}" width="{W}" height="{H}" rx="4" fill="white" stroke="#222" stroke-width="2"/>'
+                 f'<text x="{x+W/2}" y="{y+H/2+8}" font-family="Andika, sans-serif" font-weight="700" font-size="21" text-anchor="middle">10</text>')
+    lx = 4 + min(tens, per_row) * (W + g) + 6 if tens else 4
+    ly = 4 + (rows - 1) * (H + g)
+    step = 16 if loose == "stick" else 18
+    for o in range(ones):
+        x = lx + o * step
+        if loose == "stick":
+            body += f'<rect x="{x}" y="{ly+4}" width="7" height="38" rx="2" fill="white" stroke="#222" stroke-width="1.8"/>'
+        else:
+            body += f'<circle cx="{x+6}" cy="{ly+26}" r="6.5" fill="white" stroke="#222" stroke-width="1.8"/>'
+    w = max(lx + ones * step + 4, 4 + min(tens, per_row) * (W + g))
+    return svg._svg(w, rows * (H + g) + 2, body)
+
+
 L = dict(
     id="G1_Add_two_2digit_not_across_10", warm_h=30, check_h=46,
     tools=["rod", "cube", "pvchart", "numberline", "hundred"],
@@ -47,7 +69,7 @@ L = dict(
         dict(prompt="Use base 10. Work out 41 + 35.", svg=fit(to_chart([(4, 1), (3, 5)]), 300), work=place("+", "ones") + place("+", "tens") + ns("+", 41, 35),
              a="6 ones · 7 tens · 41 + 35 = 76",
              notes="ASK: 'Which do we add first?' (the ones). Partners say the ones sentence, then the tens sentence, then the whole number sentence."),
-        dict(prompt="Sam has 46 pencils. Jack has 23. How many pencils altogether?", svg=named([("Sam", svg.packs(4, 6)), ("Jack", svg.packs(2, 3))]),
+        dict(prompt="Sam has 46 pencils. Jack has 23. How many pencils altogether?", svg=named([("Sam", _packs_fit(4, 6)), ("Jack", _packs_fit(2, 3))]),
              work=ns("+", 46, 23), a="46 + 23 = 69 pencils",
              notes="ASK: 'How many packs of 10 altogether? How many single pencils?' (6 tens, 9 ones). SAY: '6 tens and 9 ones is 69.'"),
         dict(prompt="Work out the whole. Does the order matter?", svg=svg.part_whole(None, [11, 36]),

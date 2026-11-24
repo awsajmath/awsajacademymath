@@ -50,7 +50,7 @@ G1 = dict(
              a="rod → 10, cube → 1", slide="Match: rod → ?   cube → ?"),
     ],
     intro=dict(
-        vocab=[("ten", "10 ones together"), ("ones", "single ones"), ("number", "tens and ones together")],
+        vocab=[("ten", "10 ones together"), ("ones", "single ones"), ("represent", "stands for, is worth")],
         img="g1_s8_frame_rod.png",
         rule="Count the tens first. Then count the ones.",
         stem="There are ___ tens and ___ ones. The number is ___.",
@@ -74,13 +74,17 @@ G1 = dict(
     youdo=[
         dict(stars=1, prompt="How many crayons?", img="g1_q3a_crayons.png", work=tens_sentence(True), a="6 tens 0 ones = 60"),
         dict(stars=1, prompt="How many bricks?", img="g1_q5_bricks.png", work=tens_sentence(True), a="7 tens 2 ones = 72"),
-        dict(stars=1, prompt="How many?", svg=svg.base10(2, 5), work=tens_sentence(True), a="2 tens 5 ones = 25"),
+        dict(stars=1, prompt="How many?", svg=svg.base10(3, 4), work=tens_sentence(True), a="3 tens 4 ones = 34"),
         dict(stars=2, prompt="How many balloons?", img="g1_q6_balloons.png", work=tens_sentence(True), a="8 tens 3 ones = 83"),
         dict(stars=2, prompt="How many sweets?", img="g1_q7_sweets.png", work=tens_sentence(True), a="9 tens 4 ones = 94"),
         dict(stars=2, wide=True, prompt="Draw tens and ones to show 42.", work='<div class="drawbox"></div>', a="4 rods and 2 cubes"),
-        dict(stars=3, wide=True, prompt="Tiny says he has 70 balloons. Is Tiny right?", img="g1_q8_tiny.png", h=34,
+        dict(stars=3, wide=True, prompt="Tiny says they have 70 balloons. Is Tiny right?", img="g1_q8_tiny.png", h=34,
              work=yes_no() + f'<p class="frame">There are {BOX} tens and {BOX} ones. Tiny has {BOX} balloons.</p>',
              a="No. 2 tens and 5 ones = 25 balloons"),
+        dict(stars=3, wide=True, prompt="Jo needs 68 candles. Jo has 4 boxes of 10 candles. How many more candles does Jo need?",
+             svg=svg.packs(4, 0, "stick"), h=26,
+             work=f'<p class="frame">Jo needs {BOX} more tens and {BOX} more ones.</p><p class="frame">Jo needs {BOX} more candles.</p>',
+             a="2 more tens and 8 more ones = 28 candles"),
     ],
     exit=[
         dict(prompt="How many?", img="g1_s13_notes45.png", h=16, work=tens_sentence(True), a="4 tens 5 ones = 45"),
@@ -136,9 +140,9 @@ G4 = dict(
              work=f'<p class="frame">{BOX} {BOX} {BOX} {BOX}</p><p class="frame">These numbers are all multiples of {SBOX}</p>',
              a="5, 10, 15, 20. Multiples of 5",
              notes="ASK: 'How many in each row?' Count in 5s together. Use the word 'multiple' in the stem."),
-        dict(wide=True, prompt="Complete the number track.", svg=svg.track(["0", "6", "", "", "", "30", "", "", "", "54", ""]),
-             work="", a="0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60",
-             notes="ASK: 'What is the step?' (+6). Find the step first, then count on in equal jumps."),
+        dict(wide=True, prompt="Complete the number track.", svg=svg.track(["0", "9", "", "", "", "45", "", "", "", "81", ""]),
+             work="", a="0, 9, 18, 27, 36, 45, 54, 63, 72, 81, 90",
+             notes="ASK: 'What is the step?' (+9). Find the step first, then count on in equal jumps."),
         dict(wide=True, prompt="List the multiples of 2 up to 20.", work=lines(2), a="2, 4, 6, 8, 10, 12, 14, 16, 18, 20",
              notes="Choral skip count. Check that 2 is included as the first multiple."),
         dict(wide=True, prompt="Circle the multiples of 3.", big="23   6   13   18   21   32",
@@ -155,12 +159,15 @@ G4 = dict(
         dict(stars=2, wide=True, prompt="Is 47 a multiple of 4? How do you know?", work=yes_no() + '<p class="frame">I know because ...</p>' + lines(2),
              a="No. Multiples of 4 are even. 47 is odd."),
         dict(stars=2, wide=True, prompt="Which number is <b>not</b> a multiple of 8? Circle it.", work=choices([8, 56, 6, 16]), a="6"),
+        dict(stars=3, wide=True, prompt="Write all the multiples of 15 between 100 and 160.", work=f'<p class="frame">{BOX}, {BOX}, {BOX}, {BOX}</p>',
+             a="105, 120, 135, 150"),
         dict(stars=3, wide=True, prompt="Rosie and Jack are each thinking of a number. Could it be the same number?", img="g4_q8_rosie_jack.png", h=30,
              work=yes_no() + f'<p class="frame">They could both be thinking of {BOX}</p>', a="Yes, 30 (or 60, 90 ...)"),
     ],
     exit=[
         dict(wide=True, prompt="Write the first five multiples of 6.", work=f'<p class="frame">{BOX}, {BOX}, {BOX}, {BOX}, {BOX}</p>', a="6, 12, 18, 24, 30"),
-        dict(wide=True, prompt="Is 42 a multiple of 7?", work=yes_no() + f'<p class="frame">7 × {SBOX} = 42</p>', a="Yes. 7 × 6 = 42"),
+        dict(wide=True, prompt="Is 57 a multiple of 6? How do you know?", work=yes_no() + '<p class="frame">I know because ...</p>' + lines(1),
+             a="No. Multiples of 6 are even. 57 is odd."),
     ],
     support_p2=f'<div class="support"><b>Number line:</b> {svg.number_line(0, 60, 1, 5, 9.6)}</div>',
     support_p3=f'<div class="support"><div style="width:38mm"><b>Hundred square</b><br>Shade the multiples or count on.<br><br><b>Say it:</b><br>“___ is a multiple of ___ because ___ × ___ = ___.”</div>{svg.hundred_square(31)}</div>',
@@ -170,13 +177,34 @@ LESSONS = [G1, G4]
 
 
 # ---------- fully redrawn version: every WRM picture replaced ----------
+def _packs_fit(tens, ones, loose="stick", per_row=5):
+    """Like svg.packs, but all loose ones sit in ONE row beside the last row of packs, so 6 to 9 ones are never cut off."""
+    W, H, g = 40, 46, 10
+    rows = (tens + per_row - 1) // per_row if tens else 1
+    body = ""
+    for t in range(tens):
+        x, y = 4 + (t % per_row) * (W + g), 4 + (t // per_row) * (H + g)
+        body += (f'<rect x="{x}" y="{y}" width="{W}" height="{H}" rx="4" fill="white" stroke="#222" stroke-width="2"/>'
+                 f'<text x="{x+W/2}" y="{y+H/2+8}" font-family="Andika, sans-serif" font-weight="700" font-size="21" text-anchor="middle">10</text>')
+    lx = 4 + min(tens, per_row) * (W + g) + 6 if tens else 4
+    ly = 4 + (rows - 1) * (H + g)
+    step = 16 if loose == "stick" else 18
+    for o in range(ones):
+        x = lx + o * step
+        if loose == "stick":
+            body += f'<rect x="{x}" y="{ly+4}" width="7" height="38" rx="2" fill="white" stroke="#222" stroke-width="1.8"/>'
+        else:
+            body += f'<circle cx="{x+6}" cy="{ly+26}" r="6.5" fill="white" stroke="#222" stroke-width="1.8"/>'
+    w = max(lx + ones * step + 4, 4 + min(tens, per_row) * (W + g))
+    return svg._svg(w, rows * (H + g) + 2, body)
+
 FRESH = {
     "g1_s6_frames32": svg.frames(3, 2),
     "g1_s7_base47": svg.base10(4, 7),
     "g1_s8_frame_rod": svg.side_by_side(svg.frames(1, 0, 30), svg.rod(10, 15), gap=80),
     "g1_q1_counters": svg.frames(3, 7),
     "g1_q2_base10": svg.base10(4, 8),
-    "g1_s11_pencils36": svg.packs(3, 6, "stick"),
+    "g1_s11_pencils36": _packs_fit(3, 6, "stick"),
     "g1_q4_candles": svg.packs(5, 2, "stick"),
     "g1_q3a_crayons": svg.packs(6, 0),
     "g1_q5_bricks": svg.packs(7, 2, "block"),
@@ -184,7 +212,7 @@ FRESH = {
     "g1_q7_sweets": svg.packs(9, 4, "dot"),
     "g1_q8_tiny": svg.side_by_side(svg.packs(2, 5, "dot"), svg.speech("Tiny", "I have 70 balloons.", 190)),
     "g1_s13_notes45": svg.packs(4, 5, "dot"),
-    "g1_s15_tiny86": svg.stack(svg.packs(8, 6, "dot", per_row=4), svg.speech("Tiny", "I think the number is 14.", 220)),
+    "g1_s15_tiny86": svg.stack(_packs_fit(8, 6, "dot", per_row=4), svg.speech("Tiny", "I think the number is 14.", 220)),
     "g4_s6_arrays": svg.dot_rows([1, 2, 3]),
     "g4_s6_dots": svg.dot_rows([1, 2, 3]),
     "g4_q1_counters": svg.stack(svg.frames_h(5), svg.frames_h(10), svg.frames_h(15), svg.frames_h(20)),
@@ -213,9 +241,9 @@ G1["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts each box as 1:</b> “The label says 10. That is ten inside. Count in tens.”</li><li><b>Counts every object one by one:</b> “Each box is a ten. 10, 20, 30… then the ones.”</li></ul>
 <h4>If stuck</h4><p>Open a real box labelled 10 once to prove it holds ten, close it, then count in tens. Cover the ones and count the tens first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods and cubes on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels and the Tiny question until unitising is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 rods and 7 cubes: 4 tens, 7 ones, 47. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: wrong, it is 86. Shows: value, not object count.</li></ul>
-<h4>Show call</h4><p>3 boxes of 10 and 6 loose ones: “How many? Did you count in tens or in ones?” (36)</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read a base-10 or boxes-of-ten picture and say “___ tens ___ ones, the number is ___”. Leave the fully abstract labels, the Tiny question and Jo's candles (★★★) until unitising is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 packs of 10 and 5 loose ones: 4 tens, 5 ones, 45. Shows: counts value, writes in order.</li><li>Tiny says 14 for 8 tens and 6 ones: wrong, it is 86. Shows: value, not object count.</li></ul>
+<h4>Show call</h4><p>5 boxes of 10 and 3 loose ones: “How many? Did you count in tens or in ones?” (53)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>The count-in-tens strip is on the page. Keep base-10 on the tables.</p>""",
 }
@@ -225,23 +253,23 @@ G4["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiple of a number is any number in its times table, the number times a whole number: “___ is a multiple of ___ because ___ × ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the first multiple of a number is the number itself (3 × 1 = 3).</div>
 <h4>Key model</h4><p>Counter arrays beside the fact list n, 2n, 3n…, then a number line of multiples.</p>
-<h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps.</p>""",
+<h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Rosie and Jack (★★★) is reasoning only: do not teach the term.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: add and subtract, place value, fractions, time.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 6, 12… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 5, 10… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the TA pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>digit sum</b> = add the digits</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>skip count</b> = count on by the same number</li></ul>
 <h4>Teacher words</h4><ul><li>“A multiple is any number in the times table.”</li><li>“What is the first multiple? The next? The next?”</li><li>“Can we ever list the last multiple? Why not?”</li></ul>
 <h4>Routine</h4><p>Read it, model it (skip count), say the structure, solve it, justify it.</p>""",
     "I Do": """<h4>Teaching points</h4><ul><li>List multiples in order: n, 2n, 3n… The 1st multiple is n.</li><li>A number has infinitely many multiples: keep counting on.</li><li>Test a number against the times table, with a reason.</li></ul>
 <h4>Watch for</h4><ul><li><b>Leaves out the number itself</b> (lists 8, 12, 16 for the 4s): start every list at n × 1.</li><li><b>Confuses multiple with factor:</b> “A multiple is in the times table.”</li></ul>""",
     "We Do": """<h4>Partner checks</h4><p>“Is it in the 3 times table? 3 × ___ = ___.” Use the stem every time.</p>
-<h4>Watch for</h4><ul><li><b>Uneven steps in a track:</b> find the step size first, then count on in equal jumps.</li><li><b>Says 47 is a multiple of 4:</b> “Multiples of 4 are even. 47 is odd.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Uneven steps in a track:</b> find the step size first, then count on in equal jumps.</li><li><b>Circles 13 or 23 because they have a 3:</b> “Is it in the 3 times table? 3 × what?”</li></ul>
 <h4>If stuck</h4><p>Use a smaller table (2s or 5s) first. Forced choice: “Is 20 in the 5 times table, yes or no?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and hundred square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: list and recognise multiples. Leave the digit-sum test and the range problems until listing is secure.</p>
+<h4>Skip if overloaded</h4><p>Protect: list and recognise multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
 <h4>Avoid</h4><p>Do not accept “it ends in 5” as a test for multiples of 5 without checking: 20 and 110 are multiples of 5 with no digit 5.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First five multiples of 6: 6, 12, 18, 24, 30. Shows: skip counts and lists.</li><li>Is 42 a multiple of 7? Yes, 7 × 6 = 42. Shows: tests with a reason.</li></ul>
-<h4>Show call</h4><p>35, 84, 5, 70: “Which are multiples of 7? How do you know?”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First five multiples of 6: 6, 12, 18, 24, 30. Shows: skip counts and lists.</li><li>Is 57 a multiple of 6? No: multiples of 6 are even, 57 is odd. Shows: tests with a reason.</li></ul>
+<h4>Show call</h4><p>7, 17, 37, 77: “Which are multiples of 7? How do you know?” (7 and 77: a 7 in the number is not a test.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a multiple of ___ because ___ × ___ = ___.”</p><h4>Support</h4><p>The number line and hundred square are on the pages.</p>""",
 }
@@ -306,9 +334,9 @@ for p, g in zip(G1["youdo"], [
         tier2="Cover the loose bricks, count the tens, uncover and count on.",
         watch="Counting every brick from 1. Response: “Each group is ten. Count in tens: 10, 20…”"),
     _gd(point="Base-10 drawing: rods then cubes.",
-        steps="1. Count the rods: 2 tens. 2. Count the cubes: 5 ones. 3. Write 2 tens 5 ones = 25.",
+        steps="1. Count the rods: 10, 20, 30. 2. Count the cubes: 4 ones. 3. Write 3 tens 4 ones = 34.",
         tell="“A rod is 10. A cube is 1.”",
-        ell="Frame: “2 tens and 5 ones is ___.”",
+        ell="Frame: “3 tens and 4 ones is ___.”",
         tier2="Real rods and cubes on the table to build it first.",
         watch="Writing 7 (counting the pieces). Response: “Is a rod worth 1 or 10?”"),
     _gd(point="★★ Bigger numbers: count in tens past 50.",
@@ -316,7 +344,7 @@ for p, g in zip(G1["youdo"], [
         tell="“Keep counting in tens past 50. Touch each ten as you count.”",
         ell="Choral count in tens to 100 first. Frame: “There are ___ tens and ___ ones.”",
         tier2="Tick each ten as you count it; use the count-in-tens strip.",
-        watch="Losing the count past 50: use the count-in-tens strip."),
+        watch="Losing the count past 50. Response: “Touch each ten on the strip: 50, 60, 70, 80.”"),
     _gd(point="★★ 9 tens is 90, then the ones.",
         steps="1. Count the tens: 90. 2. Count on the ones: 91, 92, 93, 94. 3. Tens digit first: 94.",
         tell="“Look out: write the tens digit first.”",
@@ -334,7 +362,14 @@ for p, g in zip(G1["youdo"], [
         tell="“Look out: a box of 10 is worth 10. Count what it is worth.”",
         ell="Pre-teach “right” and “wrong” with thumbs. Frame: “Tiny is wrong. There are ___ balloons.”",
         tier2="Swap each pack for a rod and each balloon for a cube, then count.",
-        watch="Agreeing with Tiny by counting every object.", reveals="Whether the student counts value (25) or objects."),
+        watch="Agreeing with Tiny by counting every object. Response: “What is one pack worth? Count in tens.”", reveals="Whether the student counts value (25) or objects."),
+    _gd(point="★★★ Find the missing tens and ones: 68 is 6 tens 8 ones; Jo has 4 tens.",
+        steps="1. Say 68 as “6 tens and 8 ones”. 2. Jo has 4 tens: 6 tens − 4 tens = 2 more tens. 3. Jo has no ones: 8 more ones. 4. 2 tens 8 ones = 28.",
+        tell="“Look out: Jo has tens but no single candles.”",
+        ell="Pre-teach “needs” and “more”. Frame: “Jo needs ___ more tens and ___ more ones.”",
+        tier2="Build 68 with 6 rods and 8 cubes, cover the 4 rods Jo has, count what is left.",
+        watch="Writing 64 or 72 (adding the numbers). Response: “Jo has 40. Count on from 40 to 68: how many tens? How many ones?”",
+        reveals="Whether the student sees 68 as tens and ones, not just a counting number."),
 ]): p["guide"] = g
 for p, g in zip(G1["exit"], [
     _gd(point="Count tens then ones and write the number.",
@@ -379,10 +414,10 @@ for p, g in zip(G4["wedo"], [
         ell="Point to “multiple” and say it together. Frame: “These numbers are all multiples of ___.”",
         tier2="Point to each row as the class counts.",
         watch="Writing 1, 2, 3, 4 (counting rows). Response: “How many counters altogether so far?”"),
-    _gd(point="Find the step first (+6), then count on in equal jumps.", say="“What is the step?”",
+    _gd(point="Find the step first (+9), then count on in equal jumps.", say="“What is the step?”",
         ell="Pre-teach “step” as “how much it jumps each time”. Frame: “The step is ___.”",
-        tier2="Use the number line tool to jump in 6s.",
-        watch="Miscounting steps in a track (unequal skip counting). Response: “Check: does 30 land in the right box?”"),
+        tier2="Use the multiplication chart: read down the 9s column.",
+        watch="Miscounting steps in a track (unequal skip counting). Response: “Check: does 45 land in the right box?”"),
     _gd(point="List multiples of 2 starting with 2.", say="Choral skip count.",
         ell="Choral count in 2s, then partners take turns saying the next one.",
         tier2="Use a hundred square and shade every second number.",
@@ -416,7 +451,7 @@ for p, g in zip(G4["youdo"], [
         tell="“Look at the ones digit. It must be 5 or 0.”",
         ell="Frame: “___ is a multiple of 5 because it ends in ___.”",
         tier2="Count in 5s on a number line and circle the numbers you land on.",
-        watch="The rule “multiples of 5 have a 5 in them” is false: 20 and 110 have no 5."),
+        watch="Circling 53 because it has a 5. Response: “Look at the ones digit. Is it 5 or 0?” (20 and 110 have no 5 but are multiples.)"),
     _gd(point="★★ Multiples of an even number are even.", student="“47 is not a multiple of 4 because multiples of 4 are even and 47 is odd.”",
         steps="1. Multiples of 4: 4, 8, 12… all even. 2. Is 47 even or odd? 3. Write the reason with “because”.",
         tell="“Think: are the multiples of 4 odd or even?”",
@@ -428,7 +463,14 @@ for p, g in zip(G4["youdo"], [
         tell="“Look out: you circle the one that is not a multiple.”",
         ell="Pre-teach “not”. Frame: “___ is not a multiple of 8.”",
         tier2="Give the 8 times table list to tick against.",
-        watch="Choosing 56 because it is big: check 8 × 7 = 56."),
+        watch="Choosing 56 because it is big. Response: “Check: 8 × 7 = 56. So 56 is a multiple.”"),
+    _gd(point="★★★ Anchor on a fact you know, then step in 15s.",
+        steps="1. Anchor: 15 × 10 = 150 (10 lots of 15). 2. Count back in 15s: 135, 120, 105. 3. Stop: 90 is less than 100.",
+        tell="“Start from a fact you know. Then jump 15 each time.”",
+        ell="Pre-teach “between” with two hands apart: 100 here, 160 here. Frame: “The multiples of 15 between 100 and 160 are ___.”",
+        tier2="Card with 15, 30, 45, 60, 75, 90; count on in 15s from 90 on a number line.",
+        watch="Writing 100 or 160, or missing 105. Response: “Is 100 in the 15 times table? Check each jump is 15.”",
+        reveals="Whether students can step on from a known multiple. Skip if overloaded."),
     _gd(point="★★★ Reason: a number can be a multiple of several numbers.",
         steps="1. List multiples of 10. 2. Test each for 3 and 5 (Rosie). 3. Find one that works for both: 30.",
         tell="“The number must work for Rosie and for Jack.”",
@@ -443,10 +485,10 @@ for p, g in zip(G4["exit"], [
         tier2="Allow the number line on page 2.",
         watch="Starting at 0 or 12. Response: “What is 6 × 1?”",
         reveals="Can skip count and list, starting at 6."),
-    _gd(point="Test 42 with a fact: 7 × 6 = 42.",
-        ell="Frame: “Yes, because 7 × ___ = 42.”",
-        tier2="Count in 7s on fingers to 42.",
-        watch="Saying no because 42 does not end in 7. Response: “Count in 7s. Do you land on 42?”",
+    _gd(point="Multiples of 6 are even. 57 is odd, so it is not a multiple of 6.",
+        ell="Frame: “57 is not a multiple of 6 because multiples of 6 are ___ and 57 is ___.”",
+        tier2="Count in 6s on the number line on page 2: 54, 60. Is 57 there?",
+        watch="Yes or no with no reason. Response: “Finish the sentence: I know because…”",
         reveals="Tests membership with a reason."),
 ]): p["guide"] = g
 

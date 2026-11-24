@@ -84,12 +84,12 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
 /* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
    5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
    digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
-.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(5 * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(var(--gr, 5) * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
 .warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(var(--grs, 4) * var(--sq) + 0.6mm); }
 /* page 1 too tall: t1 then t2 tighten page 1 only */
 .p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
@@ -195,12 +195,76 @@ def grid_digits(html):
     return max([len(n.replace(',', '').replace('.', '')) for n in nums] or [2])
 
 
+# multiplication and division worked out in a written method (column multiplication, short division, DMSB long division):
+# Grade 3 and up only (GRADE is set by build_html). Facts, ×/÷ by 10, 100 and 1,000 or multiples of them, and guided
+# strategy frames (3 or more blanks, "use it", partition, double and halve) are mental or already set out: no grid.
+GRADE = ''
+MD_RE = re.compile(r'(?<![\d,.$×÷/])(\$?\d[\d,]*(?:\.\d+)?)(?![\d¹²³⁴⁵⁶])\s*([×÷])\s*(\$?\d[\d,]*(?:\.\d+)?)(?![\d,.¹²³⁴⁵⁶]|\s*[×÷])')
+MENTAL_RE = re.compile(r'\b(?:use it|use this|use the facts?|partition|double|halve|halving|doubling|mental|estimate|without|do not|'
+                       r'area model|array|counters?|one place at a time|split|factor pair|which|more or less|compare|efficient|how do you know)\b|[<>]|&lt;|&gt;', re.I)
+METHOD_RE = re.compile(r'\b(?:column method|column multiplication|short division|long division|DMSB|written method)\b', re.I)
+
+
+def _sig(n):
+    """digits that need a column: no $, commas or point; a decimal keeps its digits (0.08 -> 8, 1.20 -> 12)."""
+    n = n.replace('$', '').replace(',', '')
+    if '.' in n: n = n.rstrip('0').rstrip('.')
+    return n.replace('.', '').lstrip('0') or '0'
+
+
+def _ten_multiple(n):
+    n = n.replace('$', '').replace(',', '')
+    return '.' not in n and len(n) > 1 and n.endswith('0')
+
+
+def muldiv_grid(t):
+    """(columns, rows) of grid paper for a × or ÷ to work out in columns, or None."""
+    if not re.match(r'Grade [3-9]', GRADE): return None
+    method = bool(METHOD_RE.search(t))
+    if not method and MENTAL_RE.search(t): return None
+    if not method and len(re.findall(r'=', t)) >= 3: return None
+    best = None
+    for m in MD_RE.finditer(t):
+        a, op, b = m.groups()
+        tail = t[m.end():m.end() + 12]
+        bare = t.strip() == m.group(0).strip()
+        if not (method or bare or tail.lstrip().startswith('=')): continue
+        if '=' in tail and re.match(r'\s*=\s*\$?\d', tail): continue        # answer already given ("8 × 3 = 24")
+        if _ten_multiple(a) or _ten_multiple(b): continue                       # place value: digits move
+        sa, sb = _sig(a), _sig(b)
+        if op == '×':
+            top, bot = (sa, sb) if len(sa) >= len(sb) else (sb, sa)
+            if len(top) < 2 or bot in ('0', '1'): continue
+            if int(top) <= 12 and int(bot) <= 12: continue                        # a times-table fact
+            if len(top) == 2 and len(bot) == 1 and all(int(d) * int(bot) < 10 for d in top): continue   # no exchange: mental
+            if len(bot) == 1: g = (len(top) + 2, 5)                               # carry, number, × number, answer, spare
+            else: g = (len(top) + len(bot) + 1, len(bot) + 4)                     # carry, two numbers, a row per digit, answer
+        else:
+            try: q = float(a.replace('$', '').replace(',', '')) / float(b.replace('$', '').replace(',', ''))
+            except (ValueError, ZeroDivisionError): continue
+            if q < 10 and not method: continue                                    # a division fact
+            if len(sa) == 2 and len(sb) == 1 and int(sa[0]) % int(sb) == 0 and not method: continue   # no exchange: mental
+            if len(sb) == 1: g = (len(sa) + 2, 4)                                 # short division: answer, number, exchanges, spare
+            else: g = (len(sa) + len(sb) + 1, min(10, 2 + 2 * len(_sig(str(int(q))))))   # DMSB: answer, number, 2 rows a step
+        if not best or g[0] * g[1] > best[0] * best[1]: best = g
+    return best
+
+
+def _text(html):
+    t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def gridify(html, compact=False):
-    """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction:
-    5 squares high, digits + 2 squares wide (6 mm squares). compact (page 1 warm-up and check):
-    4 squares high, set beside the calculation when the cell is wide enough, so page 1 stays one page."""
-    if not needs_grid(html): return html
-    pad = f'<div class="gridpad" style="--gc:{grid_digits(html) + 2}"></div>'
+    """Add a grid work space to a cell whose problem is worked out in columns (spec: lessons/README.md "Grid paper").
+    Addition and subtraction: 5 squares high, digits + 2 wide. Multiplication and division: sized by muldiv_grid.
+    compact (page 1 warm-up and check): one row less (never under 4), beside the calculation when there is room."""
+    if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return html
+    md = muldiv_grid(_text(html))
+    if md: cols, rows = md
+    elif needs_grid(html): cols, rows = grid_digits(html) + 2, 5
+    else: return html
+    pad = f'<div class="gridpad" style="--gc:{cols};--gr:{rows};--grs:{max(4, rows - 1)}"></div>'
     html = html.replace('class="cell', 'class="hasgrid cell', 1)
     if compact:
         m = re.match(r'(<div[^>]*>(?:<span class="(?:num|dtag)">[^<]*</span>)*)(.*)</div>$', html, re.S)
@@ -232,6 +296,8 @@ def _tag(html, key):
 
 
 def build_html(L):
+    global GRADE
+    GRADE = L.get('grade', '')
     s = STYLE
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
