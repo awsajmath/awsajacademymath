@@ -228,3 +228,30 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 #guide .gtools .gtb{font:600 14px Andika,sans-serif;border:1.5px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:16px;padding:3px 10px;cursor:pointer}
 #guide .gtools .gtb:hover{background:#1F5FA8;color:#fff}
 #guide .gtools .gtb:disabled{opacity:.45;cursor:default;background:#fff;color:#1F5FA8}
+/* ===== tools opened already set up with a problem's numbers (player.js) ===== */
+.nlctl{flex-wrap:wrap;font:16px Andika,sans-serif}.nlctl input{width:72px;font:16px Andika,sans-serif;padding:2px 4px}
+.nlctl button{font:15px Lexend,sans-serif;padding:3px 10px;border:1px solid #888;border-radius:6px;background:#f3f3f3;cursor:pointer}
+.nlctl button:disabled{opacity:.45;cursor:default}.nlctl span[hidden]{display:none}
+.nlsvg svg{display:block}
+.nlhint{font:13px Lexend,sans-serif;color:#5a6b80;margin-top:2px}
+.hs.big td{width:48px;height:40px;font-size:21px}
+.hs td.hid{background:#f4f4f4;border-style:dashed}
+.hpal .shw{margin-left:auto}.hpal .shw+.clr{margin-left:6px}
+.mc td.h.hh{background:#D9731A}
+.tf div{display:flex;align-items:center;justify-content:center}
+.tf i{display:block;width:48px;height:48px;border-radius:50%;border:2px solid #222;background:#e63946}
+.tf i.y{background:#ffd23f}
+.tf2{display:flex;flex-direction:column;gap:14px}
+.pvx{display:grid;grid-template-rows:70px 300px;border:3px solid #222;background:#fff;opacity:.97}
+.pvx .pvh{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px solid #222;line-height:1.05;text-align:center}
+.pvx .pvh b{font:700 30px Lexend,sans-serif}.pvx .pvh small{font:15px Andika,sans-serif;color:#333}
+.pvx .pvb{position:relative;border:1.5px solid #222;display:flex;flex-wrap:wrap;align-content:flex-start;justify-content:center;gap:6px;padding:10px 6px}
+.pvx .pvk{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;border:2px solid #222;font:700 22px Andika,sans-serif;font-style:normal}
+.pvx .pvk.l3{font-size:20px}.pvx .pvk.l4{font-size:16px}.pvx .pvk.l5{font-size:13px}
+.pvx .pvk.sm{width:44px;height:44px;font-size:15px}.pvx .pvk.sm.l4,.pvx .pvk.sm.l5{font-size:11px}
+.pvx .dp::before{content:'';position:absolute;left:-10px;bottom:16px;width:18px;height:18px;border-radius:50%;background:#111;z-index:1}
+.gridp{display:grid;background:#fff;border:2px solid #6b8fbf;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.gridp .gc{border-right:1px solid #b9cde6;border-bottom:1px solid #b9cde6}
+.gridp .gc.on{background:#ffe08a}
+.pcpanel .piece{position:relative;left:auto!important;top:auto!important;transform:none!important;cursor:pointer}
+.pcpanel.ctrs{display:grid;gap:8px}
