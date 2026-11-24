@@ -1019,7 +1019,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
             sumfirst = bool(re.search(r'\s=\s*$', _nobox)) and nb == 1 and u.strip().rstrip('.?! ').endswith('</span>')
-            long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
+            long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 2) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
                 # an amount never breaks ("QR 1.35")
@@ -1052,7 +1052,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
-        digits = bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
+        digits = (bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
+                  and not re.search(r'[A-Za-z]{2,}', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner))))   # a bare number sentence
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
         wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)

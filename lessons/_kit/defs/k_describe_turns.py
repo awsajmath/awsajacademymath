@@ -59,7 +59,7 @@ L = dict(
              notes="It went all the way round. It ends where it started: a full turn."),
         dict(prompt="The arrow turns. What turn is it?", svg=before_after("up", "down"), work=mc(MC3), a="b) half turn",
              notes="Start up, end down: it faces the other way. A half turn."),
-        dict(prompt="The arrow makes a quarter turn clockwise. Draw the end arrow.", svg=before_after("up", "right", write=True),
+        dict(prompt="The arrow makes a quarter turn clockwise. Draw the end arrow.", svg=before_after("up", "right", write=True, vertical=True),
              a="an arrow pointing right", notes="Clockwise is the way a clock's hands go. A quarter turn from up: it points right."),
     ],
     youdo=[
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=2, prompt="What turn is it?", svg=T_("up", 0.75), work=mc(["quarter turn", "half turn", "three-quarter turn"]),
              a="c) three-quarter turn"),
         dict(stars=2, prompt="The arrow turns. What turn is it?", svg=before_after("left", "right"), work=mc(MC3), a="b) half turn"),
-        dict(stars=2, prompt="The arrow makes a half turn. Draw the end arrow.", svg=before_after("up", "down", write=True),
+        dict(stars=2, prompt="The arrow makes a half turn. Draw the end arrow.", svg=before_after("up", "down", write=True, vertical=True),
              a="an arrow pointing down"),
         dict(stars=3, prompt="Mo says: “2 quarter turns make a half turn.” Circle True or False.", svg=T_("up", 0.5), work=TF, a="True"),
         dict(stars=3, prompt="Kim makes a quarter turn. Mo makes a three-quarter turn. Do they end the same way? Circle.",

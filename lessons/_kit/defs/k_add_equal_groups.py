@@ -37,8 +37,8 @@ L = dict(
     prereq=[
         dict(q=wq("Count in 2s.", trk([2, 4, 6, None], cell=64, h=60, fs=30)), a="8", slide="Count in 2s: 2, 4, 6, ___"),
         dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
-        dict(q=wq("Are the groups equal?", P([3, 3, 2], s=30)) + fr(pick("equal", "not equal")), a="not equal",
-             slide="Are the groups equal or not equal?"),
+        dict(q=wq("Are the groups equal?", P([3, 3, 2], s=30)) + fr(pick("Yes", "No")), a="No",
+             slide="Are the groups equal? Yes or no?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("altogether", "all of them"), ("number sentence", "the math we write")],
@@ -131,8 +131,8 @@ attach(L, {
         N("In this problem we count in 5s.", "Counting in 5s helps us add groups of 5.", ["Say 5, 10, 15.", "Say the next number.", "Write 20."],
           "Choral count with a hand of 5 each time.", "Point to the 5s on a hundred square.", "Writing 16. Response: “Jump 5.”", tools=[HS(5)]),
         N("In this problem we check the groups.", "Equal means the same number in each group. One plate has 2, so not equal.",
-          ["Count each plate: 3, 3, 2.", "Not the same.", "Circle not equal."], "Frame: “The groups are not equal.”",
-          "Put real counters on 3 plates.", "Circling equal. Response: “Count each plate.”", tools=[EG(3, 3)]),
+          ["Count each plate: 3, 3, 2.", "Not the same.", "Circle No."], "Frame: “The groups are not equal.”",
+          "Put real counters on 3 plates.", "Circling Yes. Response: “Count each plate.”", tools=[EG(3, 3)]),
     ],
     "ido": [
         N("In this problem we name the groups and add them.", "3 equal groups of 2. One 2 for each plate: 2 + 2 + 2 = 6.",

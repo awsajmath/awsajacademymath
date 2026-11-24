@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'10 hundredths = ? Circle.{choices(["1 tenth", "10 tenths", "1 whole"])}', a="1 tenth", slide="10 hundredths = 1 tenth, 10 tenths or 1 whole?"),
-        dict(q=f'Write the shaded part as a fraction.{vis(NC(hgrid(23, cell=18)))}{big(SFB)}', a="23/100", slide="What fraction of the hundred square is shaded?"),
+        dict(q=f'Which is greater? Circle.{choices(["3/10", "3/100"])}', a="3/10", slide="Which is greater: 3/10 or 3/100?"),
         dict(q=f'Complete.{big(f"1/10 = {FD(100)}")}', a="10/100", slide="1/10 = ___/100"),
     ],
     intro=dict(
@@ -85,7 +85,7 @@ L["guide"] = guide(
     model="The thousandths grid (column = tenth, box = hundredth, thin part = thousandth), then place value counters for tenths, hundredths and thousandths.",
     avoid="Writing decimals (0.006) in this lesson. Comparing numerators with different denominators. Counting every thin part.",
     rotate="multiply facts (fluency), rounding (last term), subtracting fractions (last month), multiples (last term)",
-    checks=["10 hundredths = 1 tenth.", "23/100 on a hundred square.", "1/10 = 10/100."],
+    checks=["10 hundredths = 1 tenth.", "3/10 is greater than 3/100.", "1/10 = 10/100."],
     gate="if 10 hundredths = 1 tenth is not secure, thousandths will not make sense: re-establish the hundred square first (TA pre-teach).",
     vocab=[("thousandths", "1 of 1,000 equal parts"), ("partition", "split into tenths, hundredths and thousandths"), ("equivalent", "worth the same")],
     words=["“The whole is split into 1,000 equal parts. What is one part worth?”", "“How many thousandths make one hundredth?” (10)",
@@ -108,8 +108,8 @@ for p, g in zip(L["prereq"], [
     dict(intro="In this problem we exchange hundredths.", point="10 hundredths make 1 tenth.", ell="Frame: “10 hundredths = 1 ___.”",
          tier2="Hundred square: 1 column = 10 squares.", watch="Circling 10 tenths. Response: “10 squares fill 1 column: 1 tenth.”",
          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[DG_T(10)]),
-    dict(intro="In this problem we write hundredths as a fraction.", point="23 of 100 squares: 23/100.", ell="Frame: “___ hundredths are shaded.”",
-         tier2="Count the column in 10s, then the squares.", watch="Writing 23/10. Response: “How many squares in the whole?”", tools=[DG_T(23)]),
+    dict(intro="In this problem we compare tenths and hundredths.", point="3 tenths = 30 hundredths, so 3/10 is greater than 3/100.", ell="Frame: “___ is greater than ___.”",
+         tier2="Shade 3 columns and 3 squares on a hundred square.", watch="Saying 3/100 (bigger denominator). Response: “Shade both. Which covers more?”", tools=[DG_T(30, 3)]),
     dict(intro="In this problem we write an equivalent fraction.", point="1 tenth is 10 hundredths: 1/10 = 10/100.", ell="Frame: “1/10 = ___/100.”",
          tier2="Hundred square: shade 1 column.", watch="Writing 1/100. Response: “1 column has how many squares?”", tools=[DG_T(10)]),
 ]): p["g"] = g

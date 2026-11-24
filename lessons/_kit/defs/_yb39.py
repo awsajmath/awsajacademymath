@@ -140,24 +140,25 @@ def fbar(d, whole=False, parts=None, shade=(), counters=None, w=None, h=74, fs=3
 
 
 # ---------------------------------------------------------------- thousandths grid
-def kgrid(n, cell=34, fill="#5fa8dc", write=False):
+def kgrid(n, cell=34, fill="#2f7fc1", write=False):
     """A thousandths grid: 10 columns of 10 boxes; each box is cut into 10 thin slivers. n thousandths are shaded:
     full columns first (1 column = 100 thousandths), then boxes down the next column (1 box = 10), then slivers."""
     b = ""
+    d = "".join(f"M{4 + c * cell + cell * k / 10:.1f},4V{4 + 10 * cell}" for c in range(10) for k in range(1, 10))
+    b += f'<path d="{d}" stroke="#e1e5e8" stroke-width="0.35" fill="none"/>'
     cols, rest = divmod(n, 100)
     boxes, sl = divmod(rest, 10)
+    sh = f'fill="{fill}" fill-opacity="0.72" data-cell="0"'
     if cols:
-        b += f'<rect x="4" y="4" width="{cols * cell}" height="{10 * cell}" fill="{fill}" data-cell="0"/>'
+        b += f'<rect x="4" y="4" width="{cols * cell}" height="{10 * cell}" {sh}/>'
     if boxes:
-        b += f'<rect x="{4 + cols * cell}" y="4" width="{cell}" height="{boxes * cell}" fill="{fill}" data-cell="0"/>'
+        b += f'<rect x="{4 + cols * cell}" y="4" width="{cell}" height="{boxes * cell}" {sh}/>'
     if sl:
-        b += f'<rect x="{4 + cols * cell}" y="{4 + boxes * cell}" width="{cell * sl / 10:.1f}" height="{cell}" fill="{fill}" data-cell="0"/>'
-    d = "".join(f"M{4 + c * cell + cell * k / 10:.1f},4V{4 + 10 * cell}" for c in range(10) for k in range(1, 10))
-    b += f'<path d="{d}" stroke="#b3bbc3" stroke-width="0.6" fill="none"/>'
+        b += f'<rect x="{4 + cols * cell}" y="{4 + boxes * cell}" width="{cell * sl / 10:.1f}" height="{cell}" {sh}/>'
     d = "".join(f"M4,{4 + k * cell}H{4 + 10 * cell}" for k in range(1, 10))
-    b += f'<path d="{d}" stroke="{INK}" stroke-width="1.3" fill="none"/>'
+    b += f'<path d="{d}" stroke="{INK}" stroke-width="1.2" fill="none"/>'
     d = "".join(f"M{4 + k * cell},4V{4 + 10 * cell}" for k in range(1, 10))
-    b += f'<path d="{d}" stroke="{INK}" stroke-width="2" fill="none"/>'
+    b += f'<path d="{d}" stroke="{INK}" stroke-width="2.2" fill="none"/>'
     b += f'<rect x="4" y="4" width="{10 * cell}" height="{10 * cell}" fill="none" stroke="{INK}" stroke-width="3"/>'
     return WR(svg._svg(8 + 10 * cell, 8 + 10 * cell, b), write)
 

@@ -253,9 +253,9 @@ for p, g in zip(L["exit"], [
 from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big, rect_parts as _rp
 WARM4 = [
     _calc("9 + 6 =", "15", "Addition", "fluency"),
-    _calc("63 − 27 =", "36", "Subtraction", "last week"),
-    _Wm(_big("3 hundreds, 4 tens and 2 ones = {B}"), "342", "3 hundreds, 4 tens and 2 ones = ___", "Place value", "last month"),
     _Wm(_wq("What fraction is shaded?", _rp([1, 1, 1, 1], shaded=(0, 1, 2), w=220, h=80), "{B}"), "3/4", "What fraction is shaded?", "Fractions", "last term"),
+    _Wm(_big("3 hundreds, 4 tens and 2 ones = {B}"), "342", "3 hundreds, 4 tens and 2 ones = ___", "Place value", "last month"),
+    _calc("63 − 27 =", "36", "Subtraction", "last week"),
 ]
 HS = lambda n: {"k": "hundred", "shade": list(range(1, n + 1))}
 NLJ = lambda a: {"k": "numberline", "from": a, "to": 100, "open": True, "jumps": [[a, (a // 10 + 1) * 10, f"+{(a // 10 + 1) * 10 - a}"], [(a // 10 + 1) * 10, 100, f"+{100 - (a // 10 + 1) * 10}"]]}

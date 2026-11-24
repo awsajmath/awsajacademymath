@@ -6,7 +6,7 @@ whole as "?" above, the known amount under the numerator's parts (a brace), the 
 denominator to build the whole. Money is in riyals (QR)."""
 from defs._yb39 import (BOX, SFB, big, fr, vis, fbar, col, choices, mc, tf_rows, done, guide, C, Wb, BAR_T, FB_T, MC_T)
 
-FW = lambda d, k, known, parts=None, w=460: fbar(d, "?", parts=parts or [""] * d, shade=k, under=(0, k - 1, known), w=w)
+FW = lambda d, k, known, parts=None, w=None: fbar(d, "?", parts=parts or [""] * d, shade=k, under=(0, k - 1, known), w=min(40 * d + 120, 320), h=80)
 
 L = dict(
     id="G5_Fraction_of_an_amount_find_the_whole", warm_h=30, check_h=48,
@@ -36,7 +36,7 @@ L = dict(
         stem="If ___ is ___, then one part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(prompt="Compare. Find the part. Then find the whole.", svg=col(fbar(3, 18, parts=["6", "", ""], shade=1, w=400), FW(3, 1, "18", parts=["18", "", ""], w=400), gap=16),
+        dict(wide=True, prompt="Compare. Find the part. Then find the whole.", svg=col(fbar(3, 18, parts=["6", "", ""], shade=1, w=400), FW(3, 1, "18", parts=["18", "", ""], w=400), gap=16),
              work=fr(f"1/3 of 18 = {BOX}") + fr(f"1/3 of {BOX} = 18"), a="6 and 54",
              notes="SAY: “Top bar: the whole is 18. One part is 18 ÷ 3 = 6.” “Bottom bar: the whole is ?. One part is 18.” “3 parts: 18 × 3 = 54.” ASK: “Which bar has the whole missing?”"),
         dict(prompt="1/6 of a number is 30. Find the number.", svg=FW(6, 1, "30", w=480), work=fr(f"The whole is {BOX}"), a="30 × 6 = 180",

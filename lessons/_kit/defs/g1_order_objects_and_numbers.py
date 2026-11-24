@@ -14,7 +14,8 @@ ORDER3 = "{S}, {S}, {S}"
 
 
 def slots(n):
-    return eq(", ".join(["{S}"] * n))
+    from defs._yb18 import slots as _sl
+    return f'<div class="vis">{_sl(n, w=58, h=50, gap=20)}</div>'
 
 
 L = dict(
@@ -37,9 +38,9 @@ L = dict(
              high=dict(q=f'The apple balances how many cubes? <div class="vis">{balance(["apple"], ["cube"] * 6, 0)}</div> {SBOX} cubes', a="6", slide="The apple balances ___ cubes.")),
     ],
     prereq=[
-        dict(q=f'Write &lt;, &gt; or =.<p class="big">45 {SBOX} 54</p>', a="&lt;", slide="45 ___ 54. Write &lt;, &gt; or =."),
+        dict(q=f'Circle the <b>smaller</b> number.{choices([45, 54])}', a="45", slide="Which is smaller: 45 or 54?"),
         dict(q=f'Circle the <b>greater</b> number.{choices([38, 83])}', a="83", slide="Which is greater: 38 or 83?"),
-        dict(q=f'How many?<div class="vis">{b10(26, s=11)}</div> {SBOX}', a="26", slide="2 tens and 6 ones. How many?"),
+        dict(q=f'How many?<div class="vis">{b10(26, s=11)}</div><p class="big">{SBOX}</p>', a="26", slide="2 tens and 6 ones. How many?"),
     ],
     intro=dict(
         vocab=[("order", "put in a line by size"), ("smallest", "the least"), ("greatest", "the most")],
@@ -77,7 +78,7 @@ L = dict(
         dict(stars=1, prompt="Write in order.", work=f'<div class="vis">{cards([50, 15, 35])}</div>' + eqs("Greatest first: " + ORDER3, "Smallest first: " + ORDER3),
              a="50, 35, 15 · 15, 35, 50"),
         dict(stars=2, prompt="Write from greatest to smallest.", work=f'<div class="vis">{cards([68, 61, 64])}</div>' + eq(ORDER3), a="68, 64, 61"),
-        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=row_lab([(b10(23, s=9), "A"), (b10(45, s=9), "B"), (b10(55, s=9), "C"), (b10(18, s=9), "D")], gap=30),
+        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=row_lab([(b10(23, s=12), "A"), (b10(45, s=12), "B"), (b10(55, s=12), "C"), (b10(18, s=12), "D")], gap=18),
              work=eqs("Smallest: {S} &nbsp; Greatest: {S}"), a="23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C)."),
         dict(stars=2, prompt="Write from smallest to greatest.", work=f'<div class="vis">{cards([31, 42, 29, 36, 9])}</div>' + slots(5), a="9, 29, 31, 36, 42"),
         dict(stars=3, prompt="Tiny says: “The number with more ones is always the greatest.” Always, sometimes or never?",
@@ -101,7 +102,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Groups side by side as base 10 and bags of 10; a number line where the order is left to right.</p>
 <h4>Avoid</h4><p>Ordering by the ones digit. Starting before reading which way to order.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, time, money, mass.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>45 &lt; 54.</li><li>83 is greater than 38.</li><li>Read base 10: 26.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>45 is smaller than 54.</li><li>83 is greater than 38.</li><li>Read base 10: 26.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot compare two numbers, compare pairs with rods before ordering three.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>order</b> = put in a line by size</li><li><b>smallest</b> = the least</li><li><b>greatest</b> = the most</li></ul>
 <h4>Teacher words</h4><ul><li>“Which has the fewest tens? That is the smallest.”</li><li>“These have the same tens. What do we compare now?”</li><li>“Read the order aloud. Does it go up or down?”</li></ul>
@@ -124,8 +125,8 @@ L["learn_guide"] = _gd(point="Compare the tens to find the smallest and the grea
                        student="“12 is the smallest. 31 is the greatest.” Rehearse: choral, partner, on your own.",
                        tier2="Give number cards to slide into order.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Compare two numbers with a symbol.", say="“Which has more tens?”", ell="Frame: “45 is less than 54.”",
-        tier2="Build both with rods.", watch="Writing =. Response: “Same digits, different tens.”",
+    _gd(point="Compare two numbers: 4 tens is less than 5 tens, so 45 is smaller.", say="“Which has more tens?”", ell="Frame: “45 is less than 54.”",
+        tier2="Build both with rods.", watch="Circling 54 (bigger ones digit). Response: “Tens first. 4 tens or 5 tens?”",
         stuck="Gate: if students cannot compare two numbers, compare pairs with rods first."),
     _gd(point="Find the greater number.", say="“Tens first.”", ell="Frame: “___ is greater.”",
         tier2="Build both with rods.", watch="Choosing 38 because 8 &gt; 3. Response: “How many tens in 83?”"),
@@ -209,7 +210,7 @@ WARM4 = [
 BU = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
 NL = lambda lo, hi, *m: {"k": "numberline", "from": lo, "to": hi, "marks": list(m)}
 _up(L, {
-    "prereq": [dict(intro="In this problem we compare 45 and 54.", tools=[BU(45), BU(54)]),
+    "prereq": [dict(intro="In this problem we find the smaller number.", tools=[BU(45), BU(54)]),
                dict(intro="In this problem we find the greater number.", tools=[BU(38), BU(83)]),
                dict(intro="In this problem we count tens and ones.", tools=[BU(26)])],
     "ido": [dict(intro="In this problem 3 children have bags of 10 balloons.", steps=["Count the bags: Jo has 4 tens.", "Dora and Mo have 3 tens.", "Compare the ones: 2 is less than 5.", "Jo has the most. Mo has the fewest."],

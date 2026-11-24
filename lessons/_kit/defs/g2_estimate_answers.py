@@ -242,7 +242,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- Year build yb23 (24 Nov): compact problems (page cap 5), spaced warm-up, money in dirhams ----------
 from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big
-from defs._yb18 import cards as _cards
+from defs._yb18 import cards as _cards, choices as _ch2, slots as _slots
 from defs._k_w09 import trk as _trk
 
 ES = lambda op: eq("Estimate: {S} " + op + " {S} = {S}")
@@ -257,8 +257,11 @@ def _set(sec, i, **kw):
     p.update(kw)
 
 
-L["prereq"][0].update(q='<p class="big">300 + 500 =</p>', calc=True)
-L["prereq"][2].update(q='<p class="big">700 − 200 =</p>', calc=True)
+L["prereq"][0].update(q=f'<p class="big">300 + 500</p><p class="big">= {SBOX}</p>', calc=False, multistep=False)
+L["prereq"][2].update(q=f'<p class="big">700 − 200</p><p class="big">= {SBOX}</p>', calc=False, multistep=False)
+L["youdo"][2].update(work=frame("486 is closer to") + _ch2(["400", "500"]) + frame("219 is closer to") + _ch2(["200", "300"]) + frame("651 is closer to") + _ch2(["600", "700"]))
+L["youdo"][2]["a"] = "500 · 200 · 700"
+L["ido"][1]["svg"] = ""   # the claim is in the question (a small speech box left the cell empty)
 _set("ido", 0, prompt="Estimate 119 + 486.", svg=side(nl100(100, 200, 119, Wd=420), nl100(400, 500, 486, Wd=420)), work=ES("+"),
      a="119 is close to 100, 486 is close to 500 · 100 + 500 = 600 · (exact 605: close to 600, so sensible)")
 _set("ido", 1, work=ES("−") + frame("Is 327 sensible? " + pick("Yes", "No")),
@@ -285,7 +288,7 @@ L["ido"][0]["notes"] = ("SAY: '119. Is it closer to 100 or 200?' Point to the re
 WARM4 = [
     _calc("8 + 7 =", "15", "Addition", "fluency"),
     _Wm(_big("100 − {B} = 64"), "36", "100 − ___ = 64", "Complements to 100", "last week"),
-    _Wm(_wq("Write in order. Smallest first.", _cards([325, 352, 235], w=96, h=60, fs=30), "{B}, {B}, {B}"), "235, 325, 352", "Order 325, 352, 235. Smallest first.", "Place value", "last month"),
+    _Wm(_wq("Write in order. Smallest first.", _cards([325, 352, 235], w=96, h=60, fs=30)) + f'<div class="vis">{_slots(3, w=70)}</div>', "235, 325, 352", "Order 325, 352, 235. Smallest first.", "Place value", "last month"),
     _Wm(_wq("Count in 5s.", _trk([35, 40, 45, None], cell=64, h=56, fs=28)), "50", "35, 40, 45, ___", "Counting", "last term"),
 ]
 NL = lambda lo, hi, v: {"k": "numberline", "from": lo, "to": hi, "step": 10, "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}

@@ -420,10 +420,19 @@ def turn(start="up", amount=0.25, cw=True, s=200, show_end=True, label=True):
     return nc(svgw(s + 8, s + 8, b))
 
 
-def before_after(start, end, s=110, write=False):
+def before_after(start, end, s=110, write=False, vertical=False):
     """two arrows: Start and End (write=True: an empty End square to draw in)."""
     a = arrow(start, s, col="#c9ced4")
     b_ = arrow(end, s) if not write else W(svgw(s + 6, s + 6, f'<rect x="3" y="3" width="{s}" height="{s}" rx="12" fill="white" stroke="{GREY}" stroke-width="2"/>'))
+    if vertical:
+        out = svg.stack(a, b_, gap=40)
+        m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', out)
+        w, h = float(m.group(1)), float(m.group(2))
+        inner = out[out.index('>') + 1:out.rindex('</svg>')]
+        txt = (T(w + 50, (s + 6) / 2 + 10, "Start", 28, anchor="start") + T(w + 50, h - (s + 6) / 2 + 10, "End", 28, anchor="start")
+               + f'<text x="{w/2:.1f}" y="{(s+6)+32:.1f}" {F} font-size="40" text-anchor="middle" fill="{INK}">↓</text>')
+        res = svgw(w + 140, h, inner + txt)
+        return W(res) if write else nc(res)
     return _lab2(a, b_, s)
 
 
@@ -551,7 +560,7 @@ def grid(cols=6, rows=5, items=None, cell=60, write=False, marks=(), path=None):
             b += thing(k, cx, cy + cell * 0.36, cell * 0.74)
     for (c, r) in marks:
         b += f'<circle cx="{4+c*cell+cell/2}" cy="{4+r*cell+cell/2}" r="{cell*0.14}" fill="{INK}" data-cell="0"/>'
-    out = svgw(8 + cols * cell, 8 + rows * cell, b)
+    out = svgw(8 + cols * cell, 8 + rows * cell, b).replace('<svg ', '<svg data-track="0" ', 1)
     return W(out) if write else nc(out)
 
 

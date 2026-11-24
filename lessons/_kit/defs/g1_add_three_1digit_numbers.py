@@ -60,7 +60,7 @@ L = dict(
              notes="Write the 3 numbers. 6 and 4 make 10. 10 + 5 = 15 crayons."),
     ],
     wedo=[
-        dict(prompt="Find 2 numbers that make 10 first. Find the total.", work=frs("7 + 6 + 3 = {S}"), a="16 (7 + 3 = 10, 10 + 6 = 16)",
+        dict(prompt="Make 10 first.", work=frs("7 + 6 + 3 = {S}"), calc=False, a="16 (7 + 3 = 10, 10 + 6 = 16)",
              notes="Which 2 make 10? 7 and 3. Then 10 + 6 = 16."),
         dict(prompt="Find the total.", svg=dots3(4, 8, 2), work=fr(S3), a="4 + 8 + 2 = 14",
              notes="8 red and 2 yellow make 10. 10 + 4 = 14."),
@@ -72,9 +72,9 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find the total.", svg=dots3(2, 5, 8), work=fr("2 + 5 + 8 = {S}"), a="15"),
-        dict(stars=1, prompt="Find the total.", **cq("9 + 2 + 1 =", "12")),
-        dict(stars=1, prompt="Find the total.", **cq("6 + 4 + 7 =", "17")),
-        dict(stars=2, prompt="Add.", **cq("9 + 2 + 3 =", "14")),
+        dict(stars=1, prompt="", **cq("9 + 2 + 1 =", "12")),
+        dict(stars=1, prompt="", **cq("6 + 4 + 7 =", "17")),
+        dict(stars=2, prompt="", **cq("9 + 2 + 3 =", "14")),
         dict(stars=2, prompt="Find the missing number.", svg=tf_row(tf2(9, cell=34), tf2(0, cell=34), gap=24), work=fr("9 + {S} = 14"), a="5"),
         dict(stars=2, prompt="Ali has 6 red crayons, 6 blue crayons and 5 green crayons. How many crayons does Ali have?", multistep=True,
              work=fr("{S} crayons"), a="6 + 6 + 5 = 17 crayons"),
@@ -83,7 +83,7 @@ L = dict(
              work=fr("{S} + {S} + {S} = 15"), a="9 + 1 + 5 = 15 (or 1 + 5 + 9, any order)"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the total.", **cq("8 + 5 + 2 =", "15 (8 + 2 = 10, 10 + 5 = 15)")),
+        dict(wide=True, prompt="", **cq("8 + 5 + 2 =", "15 (8 + 2 = 10, 10 + 5 = 15)")),
         dict(wide=True, prompt="Find the missing number.", work=fr("8 + {S} = 15"), a="7"),
     ],
 )

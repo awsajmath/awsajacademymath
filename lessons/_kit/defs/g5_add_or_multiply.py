@@ -38,9 +38,9 @@ L = dict(
         stem="8 is ___ more than 2. 8 is ___ times the size of 2.",
     ),
     ido=[
-        dict(prompt="Link 2 and 8 by adding.", svg=col(arrows2(2, 8, "+ 6", "− 6"), cbars(2, 8), gap=10), work=fr(f"8 is {BOX} more than 2."), a="6",
+        dict(wide=True, prompt="Link 2 and 8 by adding.", svg=row(arrows2(2, 8, "+ 6", "− 6"), cbars(2, 8), gap=40), work=fr(f"8 is {BOX} more than 2."), a="6",
              notes="SAY: “The B bar is the A bar and 6 more.” “2 + 6 = 8. The inverse: 8 − 6 = 2.” “8 is 6 more than 2. 2 is 6 less than 8.”"),
-        dict(prompt="Link 2 and 8 by multiplying.", svg=col(arrows2(2, 8, "× 4", "÷ 4"), cbars(2, 8, k=4), gap=10), work=fr(f"8 is {BOX} times the size of 2."), a="4",
+        dict(wide=True, prompt="Link 2 and 8 by multiplying.", svg=row(arrows2(2, 8, "× 4", "÷ 4"), cbars(2, 8, k=4), gap=40), work=fr(f"8 is {BOX} times the size of 2."), a="4",
              notes="SAY: “The B bar is 4 copies of the A bar.” “2 × 4 = 8. The inverse: 8 ÷ 4 = 2.” “8 is 4 times the size of 2. 2 is a quarter the size of 8.”"),
         dict(prompt="What comes next? Find 2 answers.", svg=seqrow([3, 6, None]), work=fr(f"Add 3: {BOX}") + fr(f"Multiply by 2: {BOX}"), a="9 (+ 3) or 12 (× 2)",
              notes="ASK: “3 to 6: what is the step?” (+ 3, or × 2.) SAY: “Both are true for 3 and 6. Adding gives 9. Multiplying gives 12.” “2 numbers are not enough to know the rule.”"),

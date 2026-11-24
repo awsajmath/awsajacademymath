@@ -154,7 +154,7 @@ def _counter(cx, cy, r, k, ghost=False):
             f'<text x="{cx}" y="{cy+fs*0.36:.1f}" {F} font-weight="700" font-size="{fs:.1f}" fill="{tc}" text-anchor="middle">{CVAL[k]}</text>')
 
 
-def pvc(rows, n=4, sign="+", ring=(), cross=None, ghost=None, cw=150, r=13, heads=True, labels=None):
+def pvc(rows, n=4, sign="+", ring=(), cross=None, ghost=None, cw=150, r=13, heads=True, labels=None, big=True):
     """Th | H | T | O chart (n=4) with one row per number. rows = [(th, h, t, o), ...].
     ring = [(row, col)]: a dashed ring round the first 10 counters of that cell (an exchange).
     cross = {row: (..)}: cross out the last k counters of each cell (taken away).
@@ -179,7 +179,7 @@ def pvc(rows, n=4, sign="+", ring=(), cross=None, ghost=None, cw=150, r=13, head
         h = nr * px + 14
         for c, k in enumerate(keys):
             x = lx + c * cw
-            body += f'<rect x="{x}" y="{y}" width="{cw}" height="{h}" fill="#fefefe" stroke="{INK}" stroke-width="2"/>'
+            body += f'<rect x="{x}" y="{y}" width="{cw}" height="{h}" fill="#fefefe" stroke="{INK}" stroke-width="2"{' data-cell="1"' if big else ''}/>'
             m = min(per, tot[c])
             gx = x + (cw - (m - 1) * px) / 2 if m else x
             cr = cross.get(ri, (0,) * n)[c]
@@ -196,7 +196,8 @@ def pvc(rows, n=4, sign="+", ring=(), cross=None, ghost=None, cw=150, r=13, head
         if lab:
             body += f'<text x="{lx/2}" y="{y+h/2+11}" {F} font-size="32" font-weight="700" text-anchor="middle">{lab}</text>'
         y += h
-    return nc(svg._svg(lx + n * cw + 3, y + 3, body))
+    out = svg._svg(lx + n * cw + 3, y + 3, body)
+    return W(out) if big else nc(out)          # big: the place cells set the size, so the chart fills its cell
 
 
 def side(*pics, gap=30):

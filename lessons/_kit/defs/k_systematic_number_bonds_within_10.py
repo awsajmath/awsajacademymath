@@ -60,7 +60,7 @@ L = dict(
              notes="SAY: '1 red and 4 yellow: 1 + 4 = 5. 4 red and 1 yellow: 4 + 1 = 5. Same numbers, swapped. They are 2 different sentences, and both are in our list.'"),
     ],
     wedo=[
-        dict(prompt="Complete the last 2 bonds to 8.", svg=ladder(8, given=7, cols=2, r=13, gap=30), wide=True,
+        dict(prompt="Complete the last 2 bonds to 8.", svg=ladder(8, given=1, rows=3, start=6, r=10, gap=24), wide=True,
              work='', a="1 + 7 = 8 and 0 + 8 = 8 (after 8 + 0, 7 + 1, 6 + 2, 5 + 3, 4 + 4, 3 + 5, 2 + 6)",
              notes="ASK: 'What comes after 7 + 1? Turn over one more.' Partners say each row: '6 red and 2 yellow. 6 and 2 are a bond to 8.' Point to the pattern: red goes down 1, yellow goes up 1."),
         dict(prompt="Find the missing bond to 7.", svg=listing(["7 + 0", "6 + 1", "5 + 2", "", "3 + 4", "2 + 5", "1 + 6", "0 + 7"]),
@@ -82,7 +82,7 @@ L = dict(
              work=add_sent(None, None, 7), a="0 + 7 = 7"),
         dict(stars=2, prompt="Find the missing bond to 9.", svg=listing(["9 + 0", "8 + 1", "7 + 2", "6 + 3", "5 + 4", "", "3 + 6", "2 + 7", "1 + 8", "0 + 9"]),
              work=add_sent(None, None, 9), a="4 + 5 = 9"),
-        dict(stars=2, prompt="Complete the last 2 bonds to 6.", svg=ladder(6, given=5, cols=2, r=15, gap=35), wide=True,
+        dict(stars=2, prompt="Complete the last 2 bonds to 6.", svg=ladder(6, given=1, rows=3, start=4, r=12, gap=28), wide=True,
              work='', a="1 + 5 = 6 and 0 + 6 = 6"),
         dict(stars=2, prompt="Complete. Swap the parts.", svg=crow(2, 7, split=True),
              work=add_sent(2, 7) + add_sent(), a="2 + 7 = 9 and 7 + 2 = 9"),
@@ -92,7 +92,7 @@ L = dict(
              work='', a="7 + 0, 6 + 1, 5 + 2, 4 + 3, 3 + 4, 2 + 5, 1 + 6, 0 + 7"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the last 2 bonds to 5.", svg=ladder(5, given=4),
+        dict(wide=True, prompt="Complete the last 2 bonds to 5.", svg=ladder(5, given=1, rows=3, start=3, r=14, gap=32),
              work='', a="1 + 4 = 5 and 0 + 5 = 5"),
         dict(wide=True, prompt="Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.",
              work=yes_no(), a="No. Missing 4 + 0 and 0 + 4"),
@@ -161,7 +161,7 @@ for p, g in zip(L["ido"], [
         ell="Teach “swap”: cross your arms. Students say both sentences chorally.", tier2="Show 1 red 4 yellow, then flip the whole row so it is 4 red 1 yellow."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we finish the bonds to 8. 7 rows are done.", steps=['Read the rows in order: 8 + 0, 7 + 1 … 2 + 6.', 'Turn over 1 more: 1 + 7 = 8.', 'Turn over the last one: 0 + 8 = 8.', 'Stop: all yellow.'], tools=[{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}],
+    _gd(intro="In this problem we finish the bonds to 8. The list ends with 2 + 6, 1 + 7, 0 + 8.", steps=['Say the bonds in order: 8 + 0, 7 + 1 … 2 + 6.', 'Turn over 1 more: 1 + 7 = 8.', 'Turn over the last one: 0 + 8 = 8.', 'Stop: all yellow.'], tools=[{"k": "counters", "n": 8}, {"k": "tenframe", "count": 8}],
         point="Complete an ordered list of bonds.", say="“What comes after 7 + 1?”", ell="Partners say each row together.", watch="Losing the order. Response: point to the red going down 1. “1 less red each time.”",
         tier2="Give 8 real double-sided counters; turn one over for each new row."),
     _gd(intro="In this problem we find the missing bond to 7.", steps=['Read the list in order.', 'After 5 + 2: red goes down 1, yellow goes up 1.', 'Write 4 + 3 = 7.'], tools=[{"k": "counters", "n": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}],
@@ -208,7 +208,7 @@ for p, g in zip(L["youdo"], [
         watch="Missing a middle bond or a 0 bond. Response: “Did you turn over just 1 each time?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we finish the bonds to 5, in order.", steps=['Read the rows: 5 + 0 … 2 + 3.', 'Turn over 1 more: 1 + 4.', 'All yellow: 0 + 5.'], tools=[{"k": "counters", "n": 5}],
+    _gd(intro="In this problem we finish the bonds to 5, in order.", steps=['Say the bonds in order: 5 + 0 … 2 + 3.', 'Turn over 1 more: 1 + 4.', 'All yellow: 0 + 5.'], tools=[{"k": "counters", "n": 5}],
         point="Continue an ordered set to the end, with the 0 bond.", reveals="1 + 4 and 0 + 5. Students who stop at 1 + 4 do not yet see 0 as a part: tomorrow's pre-teach.",
         ell="Read the question aloud; show the staircase gesture for “in order”.", tier2="Read aloud; allow 5 real counters.",
         watch="Leaving out 5 + 0 or 0 + 5. Note it; do not correct during the exit ticket."),

@@ -51,8 +51,8 @@ L = dict(
         dict(prompt="Count the dots. Write the number sentence.", svg=dots_split(2, 3),
              work=add_sent(), a="2 + 3 = 5",
              notes="DO: Point to the first box: '2.' Point to the second box: '3.' SAY: '2 is a part. 3 is a part. The whole is 5. 2 plus 3 is equal to 5.' Then ask: 'Can you see 5 another way?' (4 and 1). The whole stays 5."),
-        dict(prompt="Write the number sentence. Complete the bond.", svg=tower(3, 1, s=60, c2=YEL),
-             work=add_sent() + bond(4), a="3 + 1 = 4. 3 and 1 are a number bond to 4",
+        dict(prompt="Write the number sentence.", svg=tower(3, 1, s=60, c2=YEL),
+             work=add_sent(), a="3 + 1 = 4. Say: 3 and 1 are a number bond to 4",
              notes="DO: Build a tower: 3 red cubes, 1 yellow cube. SAY: '3 plus 1 is equal to 4. 3 and 1 are a number bond to 4.' Number bond means the 2 parts that make the whole."),
         dict(prompt="Write the number sentence.", svg=tf(8, 0),
              work=add_sent(), a="8 + 0 = 8",
@@ -164,9 +164,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find a bond to 9 in a ten frame.", steps=['Count the red: 8.', 'Count the yellow: 1.', 'Count the counters, not the squares: 9.', 'Write 8 + 1 = 9.'], tools=[{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [8, 1]}],
         point="Read a bond from a ten frame.", say="“How many red? How many yellow?”", watch="Thinking every ten frame is 10: count the counters.",
         ell="Point to the empty square: “empty.” Frame: “8 and 1 are a number bond to 9.”", tier2="Forced choice: “Is the whole 9 or 10?” Touch-count to check."),
-    _gd(intro="In this problem we find 3 ways to make 4.", steps=['Color some counters red.', 'Color the rest yellow.', 'Write the sentence.', 'Find 2 more ways.'], tools=[{"k": "counters", "n": 4}, {"k": "partwhole", "whole": 4, "parts": ["?", "?"]}],
+    _gd(intro="In this problem we find 2 ways to make 4.", steps=['Color some counters red.', 'Color the rest yellow.', 'Write the sentence.', 'Find 1 more way.'], tools=[{"k": "counters", "n": 4}, {"k": "partwhole", "whole": 4, "parts": ["?", "?"]}],
         point="Find more than one bond for the same whole: the counters move between the parts, the whole stays 4.", say="“How else could you make 4?”", tier2="Use 4 double-sided counters.", watch="Stopping after one bond. Response: “That is one way. Split it a different way.”",
-        reveals="Finds 3 different bonds to 4.", ell="Teach “another way”: turn over a counter and say it. Frame: “Another way is ___ and ___.”"),
+        reveals="Finds 2 different bonds to 4.", ell="Teach “another way”: turn over a counter and say it. Frame: “Another way is ___ and ___.”"),
     _gd(intro="In this problem we find the bonds to 5.", steps=['Read a sentence.', 'Is the whole 5? Build it to check.', 'Circle it if it makes 5.'], tools=[{"k": "counters", "n": 5}, {"k": "partwhole", "whole": 5, "parts": ["?", "?"]}],
         point="Check the whole: is it 5?", say="“Is the whole 5? Build it.”", watch="Circling 4 + 2 because it starts with 4. Response: “Count on from 4: 5, 6. Is the whole 5?”", reveals="Checks each sentence against the whole.",
         ell="Read each sentence aloud; students thumbs up for 5, thumbs down for not 5.", tier2="Build each sentence with 2 colors of cubes and count the tower."),
@@ -234,3 +234,6 @@ _wide3(L)
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
+# K cap: 2 I Do, 4 We Do, 6 You Do keep the sheet at 4 pages and Extra Practice at 2 pages
+_remove(L, "ido", [0])            # dots 2 + 3: the same model as We Do 1 (dots 4 + 5) and You Do 1 (dots 4 + 3)
+_remove(L, "youdo", [2, 7])       # bond to 9 on a ten frame (as We Do 2) and color a bond to 8

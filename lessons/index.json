@@ -47,7 +47,7 @@
    "path": "lessons/g1-add-three-1-digit-numbers/",
    "sheet": "lessons/g1-add-three-1-digit-numbers/sheet.pdf",
    "extra": "lessons/g1-add-three-1-digit-numbers/extra.pdf",
-   "slides": 21,
+   "slides": 18,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 7",
    "ccss": "1.OA.A.2, 1.OA.B.3"
   },
@@ -195,7 +195,7 @@
    "path": "lessons/g1-count-on-to-120/",
    "sheet": "lessons/g1-count-on-to-120/sheet.pdf",
    "extra": "lessons/g1-count-on-to-120/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #6",
    "ccss": "1.NBT.A.1"
   },
@@ -218,6 +218,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
    "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Describe_movement",
+   "grade": "G1",
+   "title": "Describe movement",
+   "path": "lessons/g1-describe-movement/",
+   "sheet": "lessons/g1-describe-movement/sheet.pdf",
+   "extra": "lessons/g1-describe-movement/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 2",
+   "ccss": "K.G.A.1"
   },
   {
    "id": "G1_Doubling_and_halving",
@@ -501,8 +512,9 @@
    "title": "Add up to four two-digit numbers",
    "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
    "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #16",
+   "extra": "lessons/g2-add-up-to-four-two-digit-numbers/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #9",
    "ccss": "2.NBT.B.6"
   },
   {
@@ -619,7 +631,7 @@
    "path": "lessons/g2-hundreds/",
    "sheet": "lessons/g2-hundreds/sheet.pdf",
    "extra": "lessons/g2-hundreds/extra.pdf",
-   "slides": 18,
+   "slides": 19,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 4",
    "ccss": "2.NBT.A.1"
   },
@@ -662,9 +674,9 @@
    "title": "Measure and estimate in inches and feet",
    "path": "lessons/g2-measure-and-estimate-in-inches-and-feet/",
    "sheet": "lessons/g2-measure-and-estimate-in-inches-and-feet/sheet.pdf",
-   "extra": "lessons/g2-measure-and-estimate-in-inches-and-feet/extra.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #36",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #14",
    "ccss": "2.MD.A.3"
   },
   {
@@ -705,7 +717,7 @@
    "path": "lessons/g2-multiples-of-5-and-10/",
    "sheet": "lessons/g2-multiples-of-5-and-10/sheet.pdf",
    "extra": "lessons/g2-multiples-of-5-and-10/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
@@ -812,8 +824,8 @@
    "path": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
    "sheet": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/sheet.pdf",
    "extra": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/extra.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #1",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #8",
    "ccss": "2.NBT.A.3"
   },
   {
@@ -844,7 +856,7 @@
    "path": "lessons/g2-record-the-measurement-data-in-a-table/",
    "sheet": "lessons/g2-record-the-measurement-data-in-a-table/sheet.pdf",
    "extra": "lessons/g2-record-the-measurement-data-in-a-table/extra.pdf",
-   "slides": 21,
+   "slides": 19,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.MD.D.9"
   },
@@ -888,7 +900,7 @@
    "path": "lessons/g2-solve-shorter-by-problems-using-bar-models/",
    "sheet": "lessons/g2-solve-shorter-by-problems-using-bar-models/sheet.pdf",
    "extra": "lessons/g2-solve-shorter-by-problems-using-bar-models/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #20",
    "ccss": "2.MD.B.5"
   },
@@ -931,7 +943,7 @@
    "path": "lessons/g2-subtract-fractions/",
    "sheet": "lessons/g2-subtract-fractions/sheet.pdf",
    "extra": "lessons/g2-subtract-fractions/extra.pdf",
-   "slides": 21,
+   "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 2",
    "ccss": "4.NF.B.3"
   },
@@ -958,10 +970,11 @@
   {
    "id": "G2_The_3_times_table",
    "grade": "G2",
-   "title": "The 3 times-table",
+   "title": "The 3 times table",
    "path": "lessons/g2-the-3-times-table/",
    "sheet": "lessons/g2-the-3-times-table/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g2-the-3-times-table/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 8",
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
@@ -976,6 +989,17 @@
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
   {
+   "id": "G2_Use_am_and_pm",
+   "grade": "G2",
+   "title": "Use am and pm",
+   "path": "lessons/g2-use-am-and-pm/",
+   "sheet": "lessons/g2-use-am-and-pm/sheet.pdf",
+   "extra": "lessons/g2-use-am-and-pm/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 5",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G2_Use_arrays",
    "grade": "G2",
    "title": "Use arrays",
@@ -987,6 +1011,17 @@
    "ccss": "2.OA.C.4"
   },
   {
+   "id": "G2_Years_months_and_days",
+   "grade": "G2",
+   "title": "Years, months and days",
+   "path": "lessons/g2-years-months-and-days/",
+   "sheet": "lessons/g2-years-months-and-days/sheet.pdf",
+   "extra": "lessons/g2-years-months-and-days/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 6",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G3_Add_fractions_and_mixed_numbers",
    "grade": "G3",
    "title": "Add fractions and mixed numbers",
@@ -995,6 +1030,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+   "grade": "G3",
+   "title": "Add two 4-digit numbers - more than one exchange",
+   "path": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+   "sheet": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/sheet.pdf",
+   "extra": "lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 4",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4"
   },
   {
    "id": "G3_Add_two_4digit_numbers_one_exchange",
@@ -1706,7 +1752,7 @@
    "path": "lessons/g4-equivalent-fractions-and-decimals/",
    "sheet": "lessons/g4-equivalent-fractions-and-decimals/sheet.pdf",
    "extra": "lessons/g4-equivalent-fractions-and-decimals/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 4",
    "ccss": "4.NF.C.6"
   },
@@ -1906,6 +1952,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Place_value_10_times_and_one_tenth",
+   "grade": "G4",
+   "title": "Place value: 10 times and one tenth of a digit's value",
+   "path": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+   "sheet": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/sheet.pdf",
+   "extra": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/extra.pdf",
+   "slides": 24,
+   "wrm": "Custom CCSS lesson · #33",
+   "ccss": "4.NBT.A.1, 5.NBT.A.1"
+  },
+  {
    "id": "G4_Points_lines_line_segments_and_rays",
    "grade": "G4",
    "title": "Points, lines, line segments and rays",
@@ -2017,6 +2074,17 @@
    "slides": 22,
    "wrm": "WRM Year 6 · Autumn Block 3 · Step 5",
    "ccss": "5.NF.A.1"
+  },
+  {
+   "id": "G5_Add_or_multiply",
+   "grade": "G5",
+   "title": "Add or multiply?",
+   "path": "lessons/g5-add-or-multiply/",
+   "sheet": "lessons/g5-add-or-multiply/sheet.pdf",
+   "extra": "lessons/g5-add-or-multiply/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 1",
+   "ccss": "5.NF.B.5, 4.OA.A.2"
   },
   {
    "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
@@ -2219,6 +2287,28 @@
    "ccss": "5.MD.B.2"
   },
   {
+   "id": "G5_Fraction_of_an_amount",
+   "grade": "G5",
+   "title": "Fraction of an amount",
+   "path": "lessons/g5-fraction-of-an-amount/",
+   "sheet": "lessons/g5-fraction-of-an-amount/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 6",
+   "ccss": "5.NF.B.4"
+  },
+  {
+   "id": "G5_Fraction_of_an_amount_find_the_whole",
+   "grade": "G5",
+   "title": "Fraction of an amount - find the whole",
+   "path": "lessons/g5-fraction-of-an-amount-find-the-whole/",
+   "sheet": "lessons/g5-fraction-of-an-amount-find-the-whole/sheet.pdf",
+   "extra": "lessons/g5-fraction-of-an-amount-find-the-whole/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 7",
+   "ccss": "5.NF.B.4"
+  },
+  {
    "id": "G5_Generate_two_sequences",
    "grade": "G5",
    "title": "Generate two sequences using two different rules",
@@ -2346,6 +2436,7 @@
    "title": "Solve multi-step problems",
    "path": "lessons/g5-solve-multi-step-problems/",
    "sheet": "lessons/g5-solve-multi-step-problems/sheet.pdf",
+   "extra": "lessons/g5-solve-multi-step-problems/extra.pdf",
    "slides": 16,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
    "ccss": "4.OA.A.3"
@@ -2593,7 +2684,7 @@
    "path": "lessons/k-doubles/",
    "sheet": "lessons/k-doubles/sheet.pdf",
    "extra": "lessons/k-doubles/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 4",
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
@@ -2710,7 +2801,7 @@
    "path": "lessons/k-number-bonds-within-10/",
    "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
    "extra": "lessons/k-number-bonds-within-10/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
    "ccss": "K.OA.A.3"
   },
@@ -2765,7 +2856,7 @@
    "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
    "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
    "slides": 23,
-   "wrm": "Custom CCSS lesson · #48",
+   "wrm": "Custom CCSS lesson · #2",
    "ccss": "K.MD.B.3, K.CC.B.5"
   },
   {
@@ -2786,7 +2877,7 @@
    "path": "lessons/k-subtraction-on-a-number-line/",
    "sheet": "lessons/k-subtraction-on-a-number-line/sheet.pdf",
    "extra": "lessons/k-subtraction-on-a-number-line/extra.pdf",
-   "slides": 21,
+   "slides": 24,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 16",
    "ccss": "K.OA.A.1"
   },

@@ -43,17 +43,17 @@ L = dict(
         stem="First I ___. Then I ___. The answer is ___.",
     ),
     ido=[
-        dict(prompt="Sara has 3 bags. Each bag has 5 dates. She eats 4 dates. Find how many dates are left.",
-             svg=col(bar([(5, "5"), (5, "5"), (5, "5")], whole="?", w=230, h=60), bar([(11, "n"), (4, "4", G)], whole="15", w=230, h=60), gap=10),
+        dict(prompt="Sara has 3 bags of 5 dates. She eats 4. Find how many dates are left.",
+             svg=bar([(11, "n"), (4, "4", G)], whole="3 × 5", w=230, h=60),
              work=STEP(f'3 × 5 = {BOX}', f'{BOX} − 4 = {BOX}'), a="3 × 5 = 15. 15 − 4 = 11. 11 dates are left.",
              notes="SAY: 'What do we need first?' (all the dates.) Step 1: 3 bags of 5: 3 × 5 = 15. Step 2: she eats 4: 15 − 4 = 11. CHECK: '11 is less than 15. That makes sense.'"),
         dict(prompt="Ali shares 24 pencils equally into 4 cups. Then Ali puts 3 more in one cup. Find the pencils in that cup.",
              svg=col(bar([(6, "?")] * 4, whole="24", w=230, h=60), bar([(6, "6"), (3, "3", C3)], whole="n", w=96, h=60), gap=10),
              work=STEP(f'24 ÷ 4 = {BOX}', f'{BOX} + 3 = {BOX}'), a="24 ÷ 4 = 6. 6 + 3 = 9. 9 pencils.",
              notes="Step 1: share 24 into 4 cups: 24 ÷ 4 = 6. Step 2: 3 more: 6 + 3 = 9. SAY: 'First I divided. Then I added. The answer is 9.'"),
-        dict(prompt="Omar has QR 50. He buys 2 books. Each book costs QR 15. Find how much money is left.",
+        dict(prompt="Omar has QR 50. He buys 2 books at QR 15 each. Find the money left.",
              svg=bar([(15, "15"), (15, "15"), (20, "n", G)], whole="QR 50", w=340, h=62, below=[(0, 1, "QR 30")]),
-             work=STEP(f'2 × 15 = {BOX}', f'50 − {BOX} = n') + f'<p class="frame">n = QR {BOX}</p>', a="2 × 15 = 30. 50 − 30 = n. n = QR 20.",
+             work=STEP(f'2 × 15 = {BOX}', f'n = 50 − {BOX} = QR {BOX}'), a="2 × 15 = 30. n = 50 − 30 = QR 20.",
              notes="SAY: 'n is the money left.' Step 1: 2 books: 2 × 15 = 30. Step 2: 50 − 30 = n, so n = 20. CHECK: 'QR 20 and QR 30 make QR 50.'"),
     ],
     wedo=[
@@ -61,7 +61,7 @@ L = dict(
              svg=bar([(19, "n"), (5, "5", G)], whole="4 × 6", w=230, h=60), work=STEP(f'4 × 6 = {BOX}', f'{BOX} − 5 = {BOX}'),
              a="4 × 6 = 24. 24 − 5 = 19 chairs.",
              notes="Partners: Step 1 (all the chairs) 4 × 6 = 24. Step 2 (take the empty ones) 24 − 5 = 19. Check: 19 + 5 = 24."),
-        dict(prompt="18 students go on a trip. 3 more come. 3 students sit in each car. Find how many cars they need.",
+        dict(prompt="18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars.",
              svg=bar([(3, "3")] * 7, whole="18 + 3", w=230, h=60), work=STEP(f'18 + 3 = {BOX}', f'{BOX} ÷ 3 = {BOX}'),
              a="18 + 3 = 21. 21 ÷ 3 = 7 cars.",
              notes="ASK: 'How many students in all?' (21.) 'How many groups of 3 in 21?' (7.) SAY: 'First I added. Then I divided.'"),
@@ -76,15 +76,15 @@ L = dict(
              notes="ASK: 'How many crayons at the start?' (32.) 'Can 39 be left after 7 break?' (No.) SAY: 'Left must be less than the start.' The answer is 32 − 7 = 25."),
     ],
     youdo=[
-        dict(stars=1, prompt="5 bags have 4 oranges each. 6 oranges are eaten. Find how many are left.",
+        dict(stars=1, prompt="5 bags of 4 oranges. 6 are eaten. Find how many are left.",
              svg=bar([(14, "n"), (6, "6", G)], whole="5 × 4", w=230, h=60), work=STEP(f'5 × 4 = {BOX}', f'{BOX} − 6 = {BOX}'), a="5 × 4 = 20. 20 − 6 = 14 oranges."),
         dict(stars=1, prompt="A box has 10 pens. Ahmed buys 3 boxes. He gives away 8 pens. Find how many pens he has now.",
              svg=bar([(22, "n"), (8, "8", G)], whole="3 × 10", w=230, h=60), work=STEP(f'3 × 10 = {BOX}', f'{BOX} − 8 = {BOX}'), a="3 × 10 = 30. 30 − 8 = 22 pens."),
         dict(stars=1, prompt="16 boys and 12 girls make teams of 4. Find how many teams there are.",
              svg=bar([(4, "4")] * 7, whole="16 + 12", w=230, h=60), work=STEP(f'16 + 12 = {BOX}', f'{BOX} ÷ 4 = {BOX}'), a="16 + 12 = 28. 28 ÷ 4 = 7 teams."),
-        dict(stars=2, prompt="Noor has QR 40. She buys 3 toys. Each toy costs QR 8. Find how much money is left.",
+        dict(stars=2, prompt="Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.",
              svg=bar([(8, "8"), (8, "8"), (8, "8"), (16, "n", G)], whole="QR 40", w=230, h=60),
-             work=STEP(f'3 × 8 = {BOX}', f'40 − {BOX} = n') + f'<p class="frame">n = QR {BOX}</p>', a="3 × 8 = 24. 40 − 24 = 16. n = QR 16."),
+             work=STEP(f'3 × 8 = {BOX}', f'40 − {BOX} = {BOX}'), a="3 × 8 = 24. 40 − 24 = 16. n = QR 16."),
         dict(stars=2, prompt="A bus has 45 seats. 18 adults and 19 children get on. Find how many seats are empty.",
              svg=bar([(18, "18"), (19, "19"), (8, "n", G)], whole="45", w=230, h=60), work=STEP(f'18 + 19 = {BOX}', f'45 − {BOX} = {BOX}'),
              a="18 + 19 = 37. 45 − 37 = 8 seats."),
@@ -121,7 +121,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>two-step problem</b> = we do 2 calculations to find the answer</li><li><b>bar model</b> = bars that show the parts and the whole</li><li><b>unknown</b> = the number we find, shown by a letter: n</li></ul>
 <h4>Teacher words</h4><ul><li>“What do we need to find first?”</li><li>“Point to it on the bar model.”</li><li>“Does the answer make sense?”</li></ul>
 <h4>Routine</h4><p>Read it twice, draw or point to the bar, step 1, step 2, check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>× then −: 3 bags of 5 dates, 4 eaten.</li><li>÷ then +: 24 pencils in 4 cups, 3 more.</li><li>A letter for the unknown: 50 − 30 = n.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>× then −: 3 bags of 5 dates, 4 eaten.</li><li>Say step 1 and step 2, then check the answer makes sense.</li><li>A letter for the unknown (n) comes in We Do 3 (Omar's money).</li></ol>
 <h4>Watch for</h4><ul><li><b>Doing one step only (15, not 11):</b> “Read the question again. What does it ask?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says step 1, partner B says step 2; both check it makes sense.</p>
 <h4>Watch for</h4><ul><li><b>Using all the numbers in one operation (4 + 6 + 5):</b> “What does 4 rows of 6 mean?”</li><li><b>Accepting Ali's 39:</b> “Can left be more than the start?”</li></ul>
@@ -160,7 +160,7 @@ for p, g in zip(L["ido"], [
         tools=[BM(mode="share", total=24, groups=4, each="?", answer=6), {"k": "equalgroups", "groups": 4, "each": 6, "total": 24, "item": "pencils"}],
         point="Sharing 24 into 4 equal cups gives each cup 6; then that cup gets 3 more.", say="“First I divided. Then I added.”", student="“The answer is 9 pencils.”",
         ell="Frame: “First I ___. Then I ___.”", tier2="Share 24 counters into 4 cups.", watch="Adding 3 to every cup (answer 36). Response: “3 more go in ONE cup.”"),
-    _gd(intro="Omar has QR 50. He buys 2 books at QR 15 each.", steps=["n is the money left.", "Step 1: 2 × 15 = 30.", "Step 2: 50 − 30 = n.", "n = 20. Check: 20 + 30 = 50."],
+    _gd(intro="Omar has QR 50. He buys 2 books at QR 15 each.", steps=["n is the money left.", "Step 1: 2 × 15 = 30.", "Step 2: n = 50 − 30 = 20.", "Check: 20 + 30 = 50."],
         tools=[BM(mode="partwhole", whole=50, parts=[15, 15, "?"], answer=20, unit="QR"), {"k": "coins", "currency": "QR", "bills": [10, 10, 10, 10, 10]}],
         point="n stands for the money left: the whole (QR 50) minus the books (2 × 15).", say="“n stands for the money left.”", student="“n = 20. Omar has QR 20 left.”",
         ell="Point to n on the bar: “n is the unknown.”", tier2="Use QR 10 notes: take away 3 notes.", watch="Writing 50 − 15 = 35 (one book). Response: “How many books?”"),
@@ -189,7 +189,7 @@ for p, g in zip(L["youdo"], [
         point="All the pens (3 boxes of 10) first; then take the 8 given away.", tell="“Step 1 is all the pens.”", ell="Frame: “He has ___ pens now.”", tier2="Use 3 ten rods.", watch="Writing 38 (adds 8). Response: “Gives away: fewer.”"),
     _gd(intro="16 boys and 12 girls make teams of 4.", steps=["Step 1: 16 + 12 = 28.", "Step 2: 28 ÷ 4 = 7."], tools=[BM(mode="group", total=28, each=4, groups="?", answer=7), {"k": "multchart", "col": 4}],
         point="All the children (16 + 12) first; then count the teams of 4.", tell="“All the children first.”", ell="Frame: “There are ___ teams.”", tier2="Group 28 counters in 4s.", watch="Writing 4 and 3 teams separately. Response: “Put them together first.”"),
-    _gd(intro="Noor has QR 40. 3 toys cost QR 8 each.", steps=["Step 1: 3 × 8 = 24.", "Step 2: 40 − 24 = n.", "n = 16."], tools=[BM(mode="partwhole", whole=40, parts=[8, 8, 8, "?"], answer=16, unit="QR")],
+    _gd(intro="Noor has QR 40. 3 toys cost QR 8 each.", steps=["Step 1: 3 × 8 = 24.", "Step 2: 40 − 24 = 16.", "n = QR 16."], tools=[BM(mode="partwhole", whole=40, parts=[8, 8, 8, "?"], answer=16, unit="QR")],
         point="★★ The 3 toys are one part of QR 40; n is the other part.", tell="“n is the money left.”", ell="Frame: “n = QR ___.”", tier2="QR 1 notes or a number line.", watch="Writing 40 − 8 = 32 (one toy). Response: “How many toys?”"),
     _gd(intro="A bus has 45 seats. 18 adults and 19 children get on.", steps=["Step 1: 18 + 19 = 37.", "Step 2: 45 − 37 = 8."], tools=[BM(mode="partwhole", whole=45, parts=[18, 19, "?"], answer=8)],
         point="★★ The people (18 + 19) are one part of 45 seats; empty seats are the other.", tell="“Add the people first.”", ell="Frame: “___ seats are empty.”", tier2="Number line: count on from 37 to 45.", watch="Writing 82 (adds all). Response: “45 is the whole bus.”"),
@@ -211,3 +211,12 @@ for p, g in zip(L["exit"], [
     _gd(intro="Huda has QR 30. 2 pens cost QR 7 each.", steps=["Step 1: 2 × 7 = 14.", "Step 2: 30 − 14 = 16."], tools=[BM(mode="partwhole", whole=30, parts=[7, 7, "?"], answer=16, unit="QR")],
         point="The 2 pens are one part of QR 30; the money left is the other part.", ell="Read the problem aloud once.", tier2="Counters allowed.", watch="Writing 23 (one pen). Note it for tomorrow.", reveals="Does both steps with money."),
 ]): p["guide"] = g
+
+# Page cap (G3 5 pages): 1 I Do (× then −) and 2 We Do on the sheet. The ÷ then + I Do is practised in You Do
+# (27 books on 3 shelves); the money I Do with the letter n becomes We Do 3 (in place of Mona's pages, the same + then −
+# type as the bus You Do). You Do keeps one problem of each type: pens (as oranges), the bus and Yusuf (as Ali's We Do)
+# are left out so Extra Practice holds every other problem in 2 pages.
+_omar = L["ido"].pop(1)
+L["wedo"][2] = _omar
+for _i in (7, 4, 1):
+    del L["youdo"][_i]

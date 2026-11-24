@@ -33,7 +33,7 @@ L = dict(
         stem="I have ___ tens, so I do need to make an exchange.",
     ),
     ido=[
-        dict(prompt="Work out 2,151 + 4,352. Use the counters.", svg=pvc([(2, 1, 5, 1), (4, 3, 5, 2)], ring=[(1, 2)], cw=128, r=11), work=fr("2,151 + 4,352 = {B}"), a="6,503",
+        dict(wide=True, prompt="Work out 2,151 + 4,352. Use the counters.", svg=pvc([(2, 1, 5, 1), (4, 3, 5, 2)], ring=[(1, 2)], cw=128, r=11), work=fr("2,151 + 4,352 = {B}"), a="6,503",
              notes="SAY: 'Ones: 1 + 2 = 3. Tens: 5 + 5 = 10 tens. 10 tens is 1 hundred: exchange.' Ring the 10 tens, move 1 hundred counter. 'Hundreds: 1 + 3 + 1 = 5. Thousands: 2 + 4 = 6.' 6,503."),
         dict(prompt="Work out 1,025 + 2,346.", svg=colm("1025", "2346", "+"), work="", a="3,371 (ones 11: write 1, exchange 1 ten)",
              notes="Choral: 'Ones: 5 + 6 = 11. I have 11 ones, so I do need to make an exchange.' Write 1 in the ones, small 1 under the tens. 'Tens: 2 + 4 + 1 = 7. Hundreds: 0 + 3 = 3. Thousands: 1 + 2 = 3.' 3,371."),
@@ -47,7 +47,7 @@ L = dict(
              notes="Partner A says the stem for each column; partner B writes. Tens: 6 + 8 = 14: write 4, small 1 under the hundreds. Hundreds: 5 + 2 + 1 = 8. 6,844."),
         dict(prompt="Ali runs 1,351 m. Sara runs 2,263 m. How far do they run altogether?", svg="", work=fr("1,351 + 2,263 = {B} m"), a="3,614 m", calc=False,
              notes="ASK: 'Altogether: add.' Line up in columns. Tens: 5 + 6 = 11: exchange. Hundreds: 3 + 2 + 1 = 6. 3,614 m."),
-        dict(prompt="Find the missing digit.", svg=colm("2?14", "3256", "+", ans="5470"), work="", a="2 (2,214 + 3,256 = 5,470)",
+        dict(wide=True, prompt="Find the missing digit.", svg=colm("2?14", "3256", "+", ans="5470"), work="", a="2 (2,214 + 3,256 = 5,470)",
              notes="Work from the ones: 4 + 6 = 10, write 0, exchange. Tens: 1 + 5 + 1 = 7. Hundreds: ? + 2 = 4, so ? is 2. Check: 2 + 3 = 5."),
     ],
     youdo=[
