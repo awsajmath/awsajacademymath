@@ -315,7 +315,10 @@
     if (sheetPages[i]) sheetPages[i].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   function updateSheetCount() { if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
-  $('sheet').addEventListener('scroll', () => { updateSheetCount(); renderGuide(); });
+  let followT;
+  $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT);
+    followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect(); focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
+  $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
   async function loadSheet() {
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');
@@ -340,6 +343,7 @@
         redrawSheetPage(i);
       }
       updateSheetCount();
+      const b0 = box.getBoundingClientRect(); focusSheet(sheetSpotAt(b0.top + b0.height * 0.4));
     } catch (e) {
       box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`;
     }
@@ -364,6 +368,36 @@
   const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
   const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
   let guideWhole = false;
+  // sheet view: which problem the guide is showing (follows scrolling, or a click on a problem)
+  const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
+  let sheetQ = null;
+  function sheetSpot(page, y) {               // y = fraction down the page; returns the map entry there (or the nearest)
+    const on = SMAP.filter(m => m.p === page); if (!on.length) return null;
+    const hit = on.filter(m => y >= m.t && y <= m.b);
+    if (hit.length) return hit[0];
+    return on.reduce((a, m) => Math.min(Math.abs(m.t - y), Math.abs(m.b - y)) < Math.min(Math.abs(a.t - y), Math.abs(a.b - y)) ? m : a);
+  }
+  function sheetSpotAt(cy, cx) {               // screen point -> map entry
+    for (let i = 0; i < sheetPages.length; i++) {
+      const r = sheetPages[i].el.getBoundingClientRect();
+      if (cy >= r.top && cy <= r.bottom) {
+        const y = (cy - r.top) / r.height, x = cx === undefined ? null : (cx - r.left) / r.width;
+        if (x !== null) { const exact = SMAP.find(m => m.p === i && y >= m.t && y <= m.b && x >= m.l && x <= m.r); if (exact) return exact; }
+        return sheetSpot(i, y);
+      }
+    }
+    return null;
+  }
+  function focusSheet(m) {
+    if (!m || (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && sheetQ.l === m.l)) return;
+    sheetQ = m;
+    document.querySelectorAll('.sfocus').forEach(x => x.remove());
+    const pg = sheetPages[m.p]; if (!pg) return;
+    const f = document.createElement('div'); f.className = 'sfocus';
+    f.style.top = (m.t * 100) + '%'; f.style.height = ((m.b - m.t) * 100) + '%';
+    f.style.left = (m.l * 100) + '%'; f.style.width = ((m.r - m.l) * 100) + '%';
+    pg.el.appendChild(f); renderGuide();
+  }
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -372,6 +406,12 @@
     if (guideWhole) {
       $('guideTitle').textContent = 'Guide D · whole lesson';
       html = ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
+    } else if (mode === 'sheet' && sheetQ && GP[sheetQ.q]) {
+      const gq = GP[sheetQ.q];
+      $('guideTitle').textContent = 'Guide D · Sheet page ' + (sheetQ.p + 1) + ' · ' + gq.label;
+      if (gq.html) html += `<div class="gthis"><div class="gph">This problem: ${gq.label}</div>${gq.html}</div>`;
+      if (G[gq.sec]) html += `<div class="gpart"><div class="gph">This part of the lesson: ${gq.sec}</div>${G[gq.sec]}</div>`;
+      if (G.Sheet) html += `<div class="gpart"><div class="gph">Student sheet</div>${G.Sheet}</div>`;
     } else if (mode === 'sheet') {
       $('guideTitle').textContent = 'Guide D · Student sheet';
       html = (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
@@ -460,6 +500,6 @@
     const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
   });
   show(/slide=/.test(location.hash) ? start - 1 : start);
-  if (load('guideOpen', false)) toggleGuide(true);
+  if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
   if (/sheet/.test(location.hash) || load('mode', 'slides') === 'sheet') setMode('sheet');
 })();

@@ -82,9 +82,21 @@ def render(L):
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
     print('  sheet:', rep['pages'], 'pages', '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
+    ip = os.path.join(out, 'index.html'); t = open(ip, encoding='utf-8').read()
     if rep.get('youdoPage'):                     # the You Do slide names the sheet page where You Do starts
-        ip = os.path.join(out, 'index.html'); t = open(ip, encoding='utf-8').read()
-        open(ip, 'w', encoding='utf-8').write(t.replace('Turn to page 3.', f'Turn to page {rep["youdoPage"]}.'))
+        t = t.replace('Turn to page 3.', f'Turn to page {rep["youdoPage"]}.')
+    # sheet view: the Guide D panel follows the problem on screen (positions from the printed sheet + each problem's note)
+    gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', '')},
+          'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', '')}}
+    for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
+                            ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
+        for i, p in enumerate(items):
+            lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {i + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', '')}
+    extra = {'sheetMap': rep.get('map', []), 'guideProblems': gp}
+    t = t.replace('<script src="../player/vendor/pdf.min.js">',
+                  f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
+    open(ip, 'w', encoding='utf-8').write(t)
     return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
             'sheet': 'lessons/' + slug(L) + '/sheet.pdf', 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
 

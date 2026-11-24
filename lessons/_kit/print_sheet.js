@@ -18,7 +18,15 @@ if (!pw) { console.error('Playwright not found: npm install playwright'); proces
       const b = p.querySelector('.pbody'); return { over: b.scrollHeight > b.clientHeight + 2 };
     });
     const yd = [...document.querySelectorAll('.page')].findIndex(p => p.querySelector('.sec-youdo'));
-    return { pages: pages.length, youdoPage: yd + 1, level: (window.__report||{}).level, overflow: pages.map((x, i) => x.over ? i + 1 : 0).filter(Boolean) };
+    // where each problem sits: page, top and bottom as a fraction of the page (the lesson player's guide follows this)
+    const map = [];
+    document.querySelectorAll('.page').forEach((pg, pi) => {
+      const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        map.push({ q: el.dataset.q, p: pi, t: +((r.top - pr.top) / pr.height).toFixed(4), b: +((r.bottom - pr.top) / pr.height).toFixed(4),
+                   l: +((r.left - pr.left) / pr.width).toFixed(4), r: +((r.right - pr.left) / pr.width).toFixed(4) }); });
+    });
+    return { map, pages: pages.length, youdoPage: yd + 1, level: (window.__report||{}).level, overflow: pages.map((x, i) => x.over ? i + 1 : 0).filter(Boolean) };
   });
   await pg.pdf({ path: process.argv[3], format: 'A4', printBackground: true, margin: { top: 0, bottom: 0, left: 0, right: 0 }, preferCSSPageSize: true });
   console.log(JSON.stringify(report));

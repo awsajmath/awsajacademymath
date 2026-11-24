@@ -177,3 +177,5 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 .hpal .sw.on{outline:3px solid #1f5fa8;outline-offset:2px}.hpal .sw.er{background:#fff}
 .hpal .clr{margin-left:auto}
 .hs td{user-select:none;touch-action:none}
+/* sheet view: the problem the guide is talking about */
+.sfocus{position:absolute;border:3px solid #1F5FA8;border-radius:10px;background:rgba(31,95,168,.06);pointer-events:none;box-sizing:border-box;margin:-4px;padding:4px;box-shadow:0 0 0 4px rgba(31,95,168,.15)}
