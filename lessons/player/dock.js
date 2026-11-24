@@ -184,7 +184,13 @@
     }
     return { html, title };
   }
-  // the notes as one row per heading ("Teaching point", "Teacher words", ...), so they read in a short strip
+  // the notes as one row per heading, so they read in a short strip: the student-facing line first ("In this problem
+  // we ..."), then Point, Do, Say, Watch for, ELL / Tier 2 (the same order and colors as the guide panel), tools last
+  const KINDS = [['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i], ['pt', /^(teaching points?|this shows|key idea|big idea)/i],
+    ['do', /^(how to do it|steps?|do|model it|if stuck)/i], ['say', /^(teacher words|say|students say|tell students|say it)/i],
+    ['watch', /^(watch for|misconceptions?)/i], ['acc', /^(ell|tier 2|sped)/i]];
+  const KORDER = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
+  const kindOf = t => (KINDS.find(k => k[1].test(String(t).trim())) || ['oth'])[0];
   function stripHtml(w) {
     const tmp = document.createElement('div'); tmp.innerHTML = w.html;
     const root = tmp.querySelector('.gq') || tmp;
@@ -194,13 +200,17 @@
     [...root.childNodes].forEach(n => {
       if (n.nodeType === 1 && n.tagName === 'H4') {
         row = document.createElement('div'); row.className = 'dsr';
-        const t = n.textContent; if (/^Watch for/i.test(t)) row.classList.add('cw'); else if (/^(ELL|Tier 2|SPED)/i.test(t)) row.classList.add('ca');
-        const b = document.createElement('b'); b.className = 'dsl'; b.textContent = t; row.appendChild(b); out.appendChild(row); return;
+        const t = n.textContent, k = kindOf(t); row.dataset.k = k; row.classList.add('k-' + k);
+        if (k === 'watch') row.classList.add('cw'); else if (k === 'acc') row.classList.add('ca');
+        const b = document.createElement('b'); b.className = 'dsl'; b.textContent = k === 'stu' ? 'For the class' : t; row.appendChild(b); out.appendChild(row); return;
       }
-      if (n.nodeType === 1 && n.classList.contains('gtools')) { out.appendChild(n); row = null; return; }
-      if (!row) { row = document.createElement('div'); row.className = 'dsr'; out.appendChild(row); }
+      if (n.nodeType === 1 && n.classList.contains('gtools')) { n.dataset.k = 'tools'; out.appendChild(n); row = null; return; }
+      if (n.nodeType === 3 && !n.textContent.trim()) return;
+      if (!row) { row = document.createElement('div'); row.className = 'dsr'; row.dataset.k = /^\s*(“|")?\s*in this (lesson|problem)\b/i.test(n.textContent || '') ? 'stu' : 'oth'; row.classList.add('k-' + row.dataset.k); out.appendChild(row); }
       row.appendChild(n);
     });
+    const rank = el => el.dataset.k === 'tools' ? 99 : KORDER.indexOf(el.dataset.k || 'oth');
+    [...out.children].map((el, i) => [el, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).forEach(x => out.appendChild(x[0]));
     out.innerHTML = out.innerHTML.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
     return { title, el: out };
   }

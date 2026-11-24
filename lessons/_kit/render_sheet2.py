@@ -250,6 +250,38 @@ body.g4[data-level="1"] .cell .drawbox, body.g5[data-level="1"] .cell .drawbox {
 body.g4[data-level="2"] .cell .drawbox, body.g5[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
 body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level] .frame { line-height: calc(var(--fl) * var(--k)); }
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
+/* ---- Tim's answers, 24 Nov evening ---- */
+/* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
+.warmrow.w4 .cell { min-height: calc(60mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
+.warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
+.warmrow.w4 .cell > p.ans, .warmrow.w4 .cell > .gwrap, .warmrow.w4 .cell > .vis, .warmrow.w4 .cell > p, .warmrow.w4 .cell > .choices { margin-left: 6mm; margin-right: 6mm; }
+.warmrow.w4 .cell .vis { flex: 1 1 auto; min-height: calc(var(--wpic) * 1.2 * var(--k)); }
+.warmrow.w4 .cell .vis > img, .warmrow.w4 .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.warmrow.w4 .cell.hasgrid { display: flex; }
+.warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
+.warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+/* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
+.cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 2mm 9mm 1.5mm; text-align: center; position: relative; }
+.cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
+.cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
+.cell.calcA .cband > .dtag { position: absolute; right: 3mm; top: 2mm; float: none; }
+.cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
+.cell.calcA .cq { margin: 1.5mm 0 0; line-height: 1.25; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
+.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.checkrow .cell.calcA { min-height: 0; }
+/* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
+.box { height: calc(var(--ah) * var(--k)); }
+body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
+/* Q6: an exit ticket taller than half a page is made a little smaller first */
+.exitblk.exsm { --k: .88; }
+/* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
+.chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
+.chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
+.chip .arw i { color: #555; font-size: .85em; }
 """
 
 
@@ -377,6 +409,51 @@ def gridify(html, compact=False):
     return html[:-len('</div>')] + pad + '</div>'
 
 
+# ---------- option A calculation cells (Tim, 24 Nov, Q3): the whole cell is grid paper edge to edge (G4 and G5 8 mm
+# squares, bigger for the lower grades), the problem in large type across the top on a white band, and NO answer box:
+# the answer is written on the grid. Used for every bare calculation ("57 + 26 =", "8 × 7 =") in the warm-up, the check
+# and any problem (calc=True on a problem forces it).
+CALC_SQ = {'Grade 5': 8, 'Grade 4': 8, 'Grade 3': 9, 'Grade 2': 9.5, 'Grade 1': 10, 'Kindergarten': 10.5, 'PK4': 11}
+
+
+def calc_rows(t):
+    """grid rows a calculation needs (README "Grid paper"): column add / subtract 5, × and ÷ by the method, facts 3."""
+    md = muldiv_grid(t)
+    if md: return md[1]
+    if CALC_RE.search(t + ' ='): return 5
+    return 3
+
+
+def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
+    """One option A cell. text: the problem without its box ("57 + 26 ="); avail: the cell width in mm (to size the type).
+    prompt: an optional short instruction printed small above the problem."""
+    H_ = ANS_H.get(GRADE, 15)
+    sq = CALC_SQ.get(GRADE, 8)
+    w = max(_em(_text(text)), 2) * 1.06
+    f = min(.8 * H_, (avail - 20) / w)                                # type: big, but the line fits the band
+    rows = calc_rows(_text(text))
+    band = f * 1.35 + 5 + (6 if prompt else 0)
+    pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
+    return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
+            f'<div class="cband"><span class="num">{num}</span>{tag}{pr}<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{text}</p></div>'
+            f'<div class="cgrid"></div></div>')
+
+
+def calc_parts(p):
+    """(prompt, problem text) when a problem's work is a bare calculation, else None. A short instruction with no
+    numbers ("Work it out.") may come first; the calculation is the only answer box."""
+    if p.get('calc') is False or p.get('img') or p.get('svg') or p.get('big') or p.get('wide'): return None
+    pr, wk = p.get('prompt', ''), p.get('work', '')
+    if '<svg' in pr + wk or '<img' in pr + wk: return None
+    if RH.is_calc({'q': wk, 'calc': p.get('calc')}) and not re.search(r'\d', _text(pr)):
+        return pr, RH.calc_text({'q': wk})
+    if not wk.strip() and RH.is_calc({'q': pr, 'calc': p.get('calc')}):
+        return '', RH.calc_text({'q': pr})
+    if p.get('calc'):
+        return pr, RH.calc_text({'q': wk})
+    return None
+
+
 def _head(html):
     """Keep the number badge, stars and question on one line (cells are flex columns)."""
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
@@ -387,6 +464,10 @@ def _cell(p, n, cls='', stars=None):
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
                 f'<div class="pw">{RS.visual(p)}<div class="pwork">{p.get("work", "")}</div></div></div>')
+    cp = calc_parts(p)
+    if cp:
+        st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+        return calc_cell(cp[1], '', n, st, cls, avail=176 if 'full' in cls else 92.5, prompt=cp[0]).replace('data-q="" ', '')
     html = _head(RS.cell(p, n, cls, stars))
     if 'class="vis"' not in html and 'drawbox' not in html:   # text-only problems get a growing work space
         html = html[:-len('</div>')] + '<div class="gapfill"></div></div>'
@@ -398,12 +479,13 @@ def _tag(html, key):
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
-def build_html(L, youdo=None, extra=None, wedo=None, exits=None):
+def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False):
     """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
     extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
     with the same header, boxes and grid paper. An extra item may also be a pair (kind, index) with kind 'wedo',
     'youdo' or 'exit' (a We Do or exit problem that did not fit on the main sheet).
-    wedo / exits: indexes of the We Do / exit problems kept on the main sheet (default all)."""
+    wedo / exits: indexes of the We Do / exit problems kept on the main sheet (default all).
+    exit_small: the exit ticket a little smaller (Tim, Q6: when it is taller than half a page)."""
     global GRADE
     GRADE = L.get('grade', '')
     s = STYLE
@@ -417,7 +499,6 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
-    FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
@@ -442,12 +523,15 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None):
         if rs:
             blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
             for r in rs[1:]: blk(r, grow=True)
-    else: _main(L, blk, rows, G_, youdo, wedo, exits)
+    else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
+
+
+FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 
 def _plain(p, n):
@@ -456,30 +540,56 @@ def _plain(p, n):
     return f'<div class="{cls}"><div class="qh"><span class="num">{n}</span><span class="prompt">{p["prompt"]}</span></div><div class="gapfill"></div>{work}<div class="gapfill"></div></div>'
 
 
-def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None):
+def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False):
     # ---- page 1: I can, warm-up, check (always one page)
     ican = L['ican'][6:] if L['ican'].startswith('I can ') else L['ican']
-    warm_cells = []
-    for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
-        tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(_answers(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(_pull(row[k]["q"]))}</div>', True), G_, 74, .6, True)[0], G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
+    # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid (about 90 x 65 mm), 1 and 2 easier,
+    # 3 and 4 harder; a box takes the whole row only when its picture needs it. Bare calculations are option A cells.
+    wc = []
+    for i, w in enumerate(RH.warm4(L)):
+        tag = f'<span class="dtag">{w.get("strand", "")}</span>'
+        if w['calc']:
+            wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
+            continue
+        c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'
+        c, fits = _answers(gridify(c), G_, 84, .72, True)
+        if not fits or _needs_full(_num_space(c, G_), G_):
+            c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
+            c = _answers(gridify(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'), G_, 176, .72, True)[0]
+            wc.append(_num_space(c, G_, avail=176, hmax=48))
+        else: wc.append(_num_space(c, G_, avail=86, hmax=48))
+    wrows, pend = [], []
+    for c in wc:
+        if FULL.match(c) or ' wcell full' in c[:120]:
+            if pend: wrows.append(pend); pend = []
+            wrows.append([c])
+        else:
+            pend.append(c)
+            if len(pend) == 2: wrows.append(pend); pend = []
+    if pend: wrows.append(pend)
+    warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
+        if RH.is_calc(p):
+            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=60)
         q = _vis(_pull(p['q']))
         wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
         narrow = WIDE_CHK >= 0 and not wide
         return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
     if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
-        _w = [not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
+        _w = [not RH.is_calc(p) and not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
         WIDE_CHK = _w.index(True) if True in _w else -1
     else: WIDE_CHK = -1
     check = ''.join(chk(i, p) for i, p in enumerate(L['prereq']))
-    blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
-        f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
+    blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do 1 and 2. Then try 3 and 4.</span></div>'
+        + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
     skip = set(L.get('sheet_skip', ()))                                    # PK4: class-activity parts stay on the slides only
     # ---- Learn (stays with the support strip)
     I = L['intro']
-    chips = ''.join(f'<span class="chip"><b>{w}</b> = {m}</span>' for w, m in I['vocab'])
+    # Arabic key words (Tim, Q10): Arabic script and an English-letter transliteration under each word, key words only
+    chips = ''.join(f'<span class="chip"><b>{k["w"]}</b> = {k["m"]}'
+                    + (f'<span class="arw"><span class="ar" lang="ar" dir="rtl">{k["ar"]}</span> <i>({k["tr"]})</i></span>' if k['ar'] else '')
+                    + '</span>' for k in RH.key_words(L))
     if 'learn' not in skip: blk(f'<div class="remember keep" data-q="learn"><div class="words">{chips}<div class="rule">Rule: {I["rule"]}</div>'
         f'<div class="stem">Say it: “{I["stem"]}”</div></div></div>' + L.get('support_p2', ''), newpage=True)
     # ---- I Do / We Do / You Do: the bar travels with the first row of its section
@@ -506,7 +616,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None):
     exc = [_tag(_cell(L['exit'][i], n + 1, 'ex'), f'exit-{i}') for n, i in enumerate(xs)]
     ex = ''.join(rows(exc)) if (G_ in FILL_GRADES or any(_needs_full(_num_space(c, G_), G_) for c in exc)) else f'<div class="row">{ex}</div>'
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
-        f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>', 'exitblk', grow=True)
+        f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>', 'exitblk' + (' exsm' if exit_small else ''), grow=True)
 
 
 # Number space by grade (Teacher: PK to G2 "1/2 inch to 3/4 inch big for numbers", G3 big too): the smallest write-in

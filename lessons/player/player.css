@@ -255,3 +255,26 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 .gridp .gc.on{background:#ffe08a}
 .pcpanel .piece{position:relative;left:auto!important;top:auto!important;transform:none!important;cursor:pointer}
 .pcpanel.ctrs{display:grid;gap:8px}
+/* teacher wording layout: the student-facing line first, then shaded blocks with colored headings (player.js shapeNotes) */
+#guide .gblk{border-radius:8px;padding:6px 10px 6px;margin:6px 0;border-left:5px solid var(--gk,#5a6b80);background:var(--gs,#f3f5f8)}
+#guide .gblk .gbh{font:700 13px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gk,#5a6b80);margin:0 0 2px}
+#guide .gblk .gbl{margin:0 0 3px}#guide .gblk .gbl:last-child{margin-bottom:0}
+#guide .gblk .gbl p{margin:0 0 3px}#guide .gblk ol,#guide .gblk ul{margin:2px 0 2px 20px;padding:0}#guide .gblk li{margin:2px 0}
+#guide .gblk .gsub{font:700 13px Lexend,sans-serif;color:var(--gk,#5a6b80)}
+#guide .gblk.k-stu{--gk:#1F4E8C;--gs:#fff;border:2px solid #1F4E8C;border-left-width:6px;font-size:16px}
+#guide .gblk.k-stu .gbl p{font-weight:700;color:#14325a}
+#guide .gblk.k-pt{--gk:#6A3FA0;--gs:#f3edfb}
+#guide .gblk.k-do{--gk:#2E7D32;--gs:#ebf6ec}
+#guide .gblk.k-say{--gk:#1F5FA8;--gs:#e7f0fb}
+#guide .gblk.k-watch{--gk:#c62828;--gs:#fdeceb}
+#guide .gblk.k-acc{--gk:#b35300;--gs:#fff1e1}
+#guide .gblk.k-kw{--gk:#0f766e;--gs:#e8f6f4}
+#guide .gkwl{list-style:none;margin:2px 0 0!important;padding:0!important;display:flex;flex-direction:column;gap:4px}
+#guide .gkwl li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;background:#fff;border-radius:6px;padding:3px 8px;margin:0!important}
+#guide .gkwl .kwen{font:700 16px Andika,sans-serif;color:#1d2a3a}
+#guide .gkwl .kwar{font:700 19px "Noto Naskh Arabic","Noto Sans Arabic","Geeza Pro","Arial",sans-serif;color:#0f5f58}
+#guide .gkwl .kwtr{font:14px Andika,sans-serif;color:#3d5a57}
+#guide .gkwl .kwm{flex-basis:100%;font-size:13px;color:#5a6b80}
+#guide .glesson{margin-bottom:10px}
+#guide .gq > .gtools,#guide .gthis > .gtools{margin-top:6px}
+#bar #xpBtn{background:#2E7D32;border-color:#4b9b50}

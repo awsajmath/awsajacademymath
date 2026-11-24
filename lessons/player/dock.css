@@ -43,3 +43,12 @@ body.dock-on.sheetmode .spage{width:min(980px,94%)}
 #dockMenu .dmg{font:700 13px Lexend,sans-serif;color:#1F5FA8;margin:10px 0 2px}
 #dockMenu input{width:18px;height:18px;vertical-align:-3px;margin-right:6px}
 @media print{.dk-dim,#dockStrip,#dockMenu{display:none!important}}
+/* the strip uses the guide's colors: the student-facing line first, then Point, Do, Say, Watch for, ELL / Tier 2 */
+#dockStrip .dsr{border-radius:6px;padding:2px 6px}
+#dockStrip .dsr.k-stu{background:#fff;border:2px solid #1F4E8C;font-weight:700}
+#dockStrip .dsr.k-stu .dsl{color:#1F4E8C}
+#dockStrip .dsr.k-pt{background:#f3edfb}#dockStrip .dsr.k-pt .dsl{color:#6A3FA0}
+#dockStrip .dsr.k-do{background:#ebf6ec}#dockStrip .dsr.k-do .dsl{color:#2E7D32}
+#dockStrip .dsr.k-say{background:#e7f0fb}
+#dockStrip .dsr.k-watch{background:#fdeceb}
+#dockStrip .dsr.k-acc{background:#fff1e1}

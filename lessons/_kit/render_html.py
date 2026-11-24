@@ -190,7 +190,8 @@ def build(L, youdo=None, extra=None, exits=None):
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
                    f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
-                   f'SAY: "Today we will learn: {L["ican"]}" Students repeat it (choral, then partner).'))
+                   notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
+                              say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
     # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
     # A box takes a whole row only when its picture needs the width. The slide shows the same 4 as the sheet.
     W4 = warm4(L)
@@ -220,15 +221,20 @@ def build(L, youdo=None, extra=None, exits=None):
                     f'{f"<div class=aval>{esc(p[chr(97)])}</div>" if show else ""}</div>')
         return out
     S.append(slide("Check", bar("Check: what do I already know?", T, "Check") + f'<div class="cgrid">{check_cells(False)}</div>',
-                   f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one."))
-    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', "Students tick their answers."))
+                   notes_text("Let's see what we already know.", do=f"Students answer the {len(L['prereq'])} checks on page 1. Note anyone who misses one.")))
+    S.append(slide("Check", bar("Check answers", T, "Check") + f'<div class="cgrid">{check_cells(True)}</div>', notes_text(do="Students tick their answers.")))
     # learn
     I = L["intro"]
-    chips = "".join(f'<div class="chip"><b>{esc(w)}</b> = {esc(m)}</div>' for w, m in I["vocab"])
+    chips = "".join(f'<div class="chip"><b>{esc(k["w"])}</b> = {esc(k["m"])}'
+                    + (f'<div class="arw"><span lang="ar" dir="rtl">{esc(k["ar"])}</span> <i>({esc(k["tr"])})</i></div>' if k["ar"] else "")
+                    + '</div>' for k in key_words(L))
+    chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
+             '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
                    f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
                    f'<div class="rule">Rule: {esc(I["rule"])}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
-                   "Say each word; students repeat. Point to the picture as you say the rule."))
+                   notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
+                              do="Point to the picture as you say the rule.")))
     # problems
     def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
@@ -242,7 +248,7 @@ def build(L, youdo=None, extra=None, exits=None):
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
         return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{body}',
-                     p.get("notes", ""), p["a"])
+                     teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(ys))
@@ -250,21 +256,22 @@ def build(L, youdo=None, extra=None, exits=None):
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
                    for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
-                   "Check every student's first ★ problem within 2 minutes."))
+                   notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
-    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a colored pen."))
+    S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):
         v = visual(p, "evis") if p.get("img") else ""
         ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or ("<div class=frame>" + lines_html(plain(p["work"])) + "</div>" if p.get("work") else "")}</div>'
-    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need one more day.</div>',
-                   "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs), " | ".join(p["a"] for p in xs)))
+    S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
+                   notes_text("Show me what you learned today.", do="Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs)),
+                   " | ".join(p["a"] for p in xs)))
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
         p = L[kind][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
         S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
-                       p.get("notes", "") or "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day.", p["a"]))
+                       teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 
 TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()

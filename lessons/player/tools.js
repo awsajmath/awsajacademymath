@@ -14,22 +14,23 @@
   const fin = v => typeof v === 'number' && isFinite(v);
   const sum = a => a.reduce((s, x) => s + x, 0);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-  // read a number from 7, "7", "$2.50", "1,200", "3/4", "1 1/2"
+  // read a number from 7, "7", "QR 2.50", "1,200", "3/4", "1 1/2"
   function num(v) {
     if (typeof v === 'number') return v;
     if (typeof v !== 'string') return NaN;
-    const s = v.replace(/[$¢,]/g, '').replace(/\s+/g, ' ').trim();
+    const s = v.replace(/[$¢,]|\bQR\b|\bdh\b/gi, '').replace(/\s+/g, ' ').trim();
     let m = s.match(/^(-?\d+) (\d+)\/(\d+)$/); if (m) return +m[1] + m[2] / m[3];
     m = s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/); if (m) return m[1] / m[2];
     return /^-?\d*\.?\d+$/.test(s) ? parseFloat(s) : NaN;
   }
   function fmt(v, unit) {
     if (typeof v !== 'number') return v == null ? '' : String(v);
-    if (unit === '$') return '$' + (Number.isInteger(v) ? v.toLocaleString('en-US') : v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+    // money units are Qatari only: "QR" (or an old "$") writes QR 4.50; "dh" (or an old "¢") writes 45 dh
+    if (unit === 'QR' || unit === '$') return 'QR ' + (Number.isInteger(v) ? v.toLocaleString('en-US') : v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
     const s = v.toLocaleString('en-US', { maximumFractionDigits: 3 });
-    return unit === '¢' || unit === 'c' ? s + '¢' : s;
+    return unit === 'dh' || unit === '¢' || unit === 'c' ? s + ' dh' : s;
   }
-  const unitWord = u => (u && u !== '$' && u !== '¢' && u !== 'c') ? String(u) : '';
+  const unitWord = u => (u && !['QR', '$', 'dh', '¢', 'c'].includes(u)) ? String(u) : '';
   // the value a "?" reveals: answers[i], then answer (when it is the only unknown), then the worked-out value
   function pick(st, i, computed, nUnknown) {
     if (Array.isArray(st.answers) && st.answers[i] != null) return st.answers[i];
@@ -562,62 +563,70 @@
     setup(); draw(); if (fresh) f.set.open = true;
   }
 
-  /* ========== 7. Money: generic coins and notes ($ or QR), no real currency designs ========== */
-  // coins are circles with the amount written in (25¢, or 25 dh for QR); notes are plain rectangles ($5, QR 5)
-  const COIN_SIZE = { 1: 56, 5: 64, 10: 70, 25: 80, 50: 90, 100: 100 };
-  const COIN_BG = { 1: '#e3a77e', 5: '#c9cdd2', 10: '#e8d27a', 25: '#b9c6d6', 50: '#a9d0b5', 100: '#e6c3d6' };
-  const NOTE_BG = { 1: '#cfe8c9', 5: '#d6e4f7', 10: '#f7e3c6', 20: '#e8d5f2', 50: '#f6d0d0', 100: '#d4efe9' };
-  const OLD_COIN = { p: 1, n: 5, d: 10, q: 25, h: 50 };  // old letter codes still work
-  // one coin from 25, "25¢", "25 dh", "q", or a whole-unit coin "$1" / "QR 1"
+  /* ========== 7. Money: Qatari riyals and dirhams, plain circles and notes (no real designs) ========== */
+  // coins are circles with the amount written in (1, 5, 10, 25, 50 dh); notes are plain rectangles (QR 1, 5, 10, 50, 100,
+  // 200, 500); 100 dh = QR 1. Amounts are written for the grade (Tim, 24 Nov): up to Grade 2 in dirhams ("120 dirhams");
+  // from Grade 3 riyals with dirhams ("QR 1.20"), and under 100 dh in dirhams ("75 dirhams").
+  const COIN_SIZE = { 1: 60, 5: 68, 10: 76, 25: 86, 50: 96 };
+  const COIN_BG = { 1: '#e3a77e', 5: '#c9cdd2', 10: '#e8d27a', 25: '#b9c6d6', 50: '#a9d0b5' };
+  const NOTE_BG = { 1: '#cfe8c9', 5: '#d6e4f7', 10: '#f7e3c6', 50: '#f6d0d0', 100: '#d4efe9', 200: '#e8d5f2', 500: '#f2e6b8' };
+  const DH_COINS = [1, 5, 10, 25, 50], QR_NOTES = [1, 5, 10, 50, 100, 200, 500];
+  const OLD_COIN = { p: 1, n: 5, d: 10, q: 25, h: 50 };  // old letter codes still work (as dirham coins)
+  const gradeNum = g => { const m = String(g == null ? '' : g).match(/(\d)/); return m ? +m[1] : 0; };   // PK4, K -> 0
+  // one item from 25, "25 dh", "25 dirhams", "q", or a note "QR 5" (old "$5" / "25¢" are read as QR 5 / 25 dh)
   function coinOf(c) {
-    if (typeof c === 'number') return c > 0 ? { v: Math.round(c) } : null;
+    if (typeof c === 'number') return c > 0 ? (c >= 100 && c % 100 === 0 ? { v: c, note: true } : { v: Math.round(c) }) : null;
     const s = String(c).trim().toLowerCase();
     if (OLD_COIN[s]) return { v: OLD_COIN[s] };
-    if (/\$|qr/.test(s)) { const n = num(s.replace(/qr/, '')); return n > 0 ? { v: Math.round(n * 100), whole: true } : null; }
-    const n = num(s.replace(/dh|¢|c$/g, '')); return n > 0 ? { v: Math.round(n) } : null;
+    if (/\$|qr|riyal/.test(s)) { const n = num(s.replace(/qr|riyals?/g, '')); return n > 0 ? { v: Math.round(n * 100), note: Number.isInteger(n) } : null; }
+    const n = num(s.replace(/dirhams?|dh|¢|c$/g, '')); return n > 0 ? coinOf(n) : null;
   }
   function coins(b, cfg, fresh) {
     const f = frame(b), st = Object.assign({}, cfg, { rev: {} });
-    if (fresh && !cfg.coins && !cfg.bills) st.coins = [25, 25, 10, 5, 1];
+    const G = () => gradeNum(st.grade != null ? st.grade : (window.LESSON || {}).grade);
+    if (fresh && !cfg.coins && !cfg.bills && !cfg.notes) st.coins = G() >= 3 ? [50, 25, 10, 5, 1] : [10, 10, 5, 1, 1];
+    if (st.notes != null && st.bills == null) st.bills = st.notes;
     let items = [];
     const mat = document.createElement('div'); mat.className = 'tk-mat'; f.view.appendChild(mat);
-    const QR = () => String(st.currency || '$').trim().toUpperCase() === 'QR';
-    const unitTxt = u => QR() ? 'QR ' + u.toLocaleString('en-US') : '$' + u.toLocaleString('en-US');
-    const label = it => it.note || it.whole ? unitTxt(it.v / 100) : (QR() ? it.v + ' dh' : it.v + '¢');
+    const qr = r => 'QR ' + r.toLocaleString('en-US');
+    // an amount in dirhams, written for the grade
+    const money = dh => {
+      dh = Math.round(dh);
+      if (G() >= 3 && dh >= 100) { const r = Math.floor(dh / 100), d = dh % 100; return 'QR ' + r.toLocaleString('en-US') + (d ? '.' + String(d).padStart(2, '0') : ''); }
+      return dh.toLocaleString('en-US') + (dh === 1 ? ' dirham' : ' dirhams');
+    };
     const setup = () => {
       let cs = st.coins;
       if (typeof cs === 'string') cs = /\d/.test(cs) ? cs.split(/[\s,]+/) : cs.replace(/[\s,]/g, '').split('');
       if (!Array.isArray(cs)) cs = cs != null ? [cs] : [];
-      if (QR() && st.coins == null && st.bills == null) st.bills = [1, 5, 10];
       items = [];
-      (Array.isArray(st.bills) ? st.bills : []).forEach(v => { const n = Math.round(num(v)); if (n > 0) items.push({ v: n * 100, note: true }); });
+      (Array.isArray(st.bills) ? st.bills : st.bills != null ? String(st.bills).split(/[\s,]+/) : []).forEach(v => {
+        const n = Math.round(num(String(v).replace(/qr|\$/ig, ''))); if (n > 0) items.push({ v: n * 100, note: true }); });
       cs.forEach(c => { const it = coinOf(c); if (it) items.push(it); });
       let x = 16, y = 16, rowH = 0;
       items.forEach(it => {
-        const w = it.note ? 176 : it.whole ? 96 : (COIN_SIZE[it.v] || 76), h = it.note ? 80 : w;
+        const w = it.note ? 176 : (COIN_SIZE[it.v] || 80), h = it.note ? 80 : w;
         if (x + w > 880) { x = 16; y += rowH + 14; rowH = 0; }
         it.x = x; it.y = y; x += w + 14; rowH = Math.max(rowH, h);
       });
       if (st.total === true) st.rev.tot = true;
     };
-    const cents = () => sum(items.map(it => it.v));
-    // amounts: in cents (75¢, 135¢, 75 dh) when there are only small coins; otherwise $4.50 / QR 15
-    const unitMode = () => items.some(it => it.note || it.whole) || (typeof st.price === 'string' && /\$|qr/i.test(st.price));
-    const money = c => unitMode() ? (QR() ? 'QR ' : '$') + (c % 100 ? (c / 100).toFixed(2) : (c / 100).toLocaleString('en-US')) : (QR() ? c + ' dh' : c + '¢');
-    function priceC() {
+    const total = () => sum(items.map(it => it.v));
+    // the price in dirhams: "45 dh", "45 dirhams", "QR 4.50"; a plain number is dirhams unless only notes are shown
+    function priceDh() {
       const p = st.price; if (p == null || p === '') return null;
-      const n = num(String(p).replace(/qr|dh/ig, '')); if (!fin(n)) return null;
-      if (typeof p === 'string' && /¢|dh/i.test(p)) return Math.round(n);
-      if (typeof p === 'string' && /\$|qr/i.test(p)) return Math.round(n * 100);
-      return (!Number.isInteger(n) || items.some(it => it.note || it.whole)) ? Math.round(n * 100) : n;  // a plain number is cents unless there are notes
+      const t = String(p).toLowerCase(), n = num(t.replace(/qr|riyals?|dirhams?|dh|¢|\$/g, '')); if (!fin(n)) return null;
+      if (/dh|dirham|¢/.test(t)) return Math.round(n);
+      if (/qr|riyal|\$/.test(t)) return Math.round(n * 100);
+      return items.length && items.every(it => it.note) ? Math.round(n * 100) : Math.round(n);
     }
     function draw(reset) {
       if (reset) { st.rev = {}; setup(); }
       mat.innerHTML = '';
       items.forEach((it, i) => {
         const d = document.createElement('div');
-        if (it.note) { d.className = 'tk-bill'; d.style.background = NOTE_BG[it.v / 100] || '#e4e4d4'; d.innerHTML = `<b>${esc(label(it))}</b>`; }
-        else { const s = it.whole ? 96 : (COIN_SIZE[it.v] || 76); d.className = 'tk-coin'; d.style.cssText = `width:${s}px;height:${s}px;background:${it.whole ? '#e8d27a' : (COIN_BG[it.v] || '#d0d4d9')}`; d.innerHTML = `<b>${esc(label(it))}</b>`; }
+        if (it.note) { d.className = 'tk-bill'; d.style.background = NOTE_BG[it.v / 100] || '#e4e4d4'; d.innerHTML = `<b>${esc(qr(it.v / 100))}</b>`; }
+        else { const s = COIN_SIZE[it.v] || 80; d.className = 'tk-coin'; d.style.cssText = `width:${s}px;height:${s}px;background:${COIN_BG[it.v] || '#d0d4d9'}`; d.innerHTML = `<b>${it.v}</b><small>dh</small>`; }
         d.style.left = it.x + 'px'; d.style.top = it.y + 'px'; d.title = 'Drag to move. Double-click to take away.';
         let s = null;
         d.addEventListener('pointerdown', e => {
@@ -629,7 +638,7 @@
         d.addEventListener('dblclick', () => { items.splice(i, 1); draw(); });
         mat.appendChild(d);
       });
-      const c = cents(), pc = priceC();
+      const c = total(), pc = priceDh();
       let o = (pc != null ? '<span>Price: <b>' + esc(money(pc)) + '</b></span>' : '') + '<span>Total: ' + hq(st, 'tot', money(c)) + '</span>';
       if (pc != null && c > pc) o += '<span>Change: ' + hq(st, 'chg', money(c - pc)) + '</span>';
       if (pc != null && c < pc) o += '<span>Still to pay: ' + hq(st, 'need', money(pc - c)) + '</span>';
@@ -639,12 +648,11 @@
     const add = it => { const n = items.length; it.x = 20 + (n * 37) % 700; it.y = 230 + (n * 23) % 120; items.push(it); draw(); };
     function bank() {
       f.btns.innerHTML = '';
-      (QR() ? [25, 50] : [1, 5, 10, 25, 50]).forEach(v => btn(f.btns, '+ ' + (QR() ? v + ' dh' : v + '¢'), () => add({ v })));
-      (QR() ? [1, 5, 10, 50, 100] : [1, 5, 10, 20]).forEach(v => btn(f.btns, '+ ' + unitTxt(v), () => add({ v: v * 100, note: true })));
+      DH_COINS.forEach(v => btn(f.btns, '+ ' + v + ' dh', () => add({ v })));
+      (G() >= 3 ? QR_NOTES : QR_NOTES.slice(0, 4)).forEach(v => btn(f.btns, '+ ' + qr(v), () => add({ v: v * 100, note: true })));
       btn(f.btns, 'Clear', () => { items = []; draw(); });
     }
-    fields(f.row, [fld(st, 'coins', 'Coins (25, 10, 5, 1)', 'list'), fld(st, 'bills', 'Notes', 'list'), fld(st, 'price', 'Price', 'text'),
-      { l: 'Money', t: 'sel', o: [['$', '$ and ¢'], ['QR', 'QR (riyal)']], get: () => QR() ? 'QR' : '$', set: x => { st.currency = x; } }], r => { bank(); draw(r); });
+    fields(f.row, [fld(st, 'coins', 'Coins in dh (50, 25, 10, 5, 1)', 'list'), fld(st, 'bills', 'Notes in QR (1, 5, 10)', 'list'), fld(st, 'price', 'Price (45 dh or QR 4.50)', 'text')], r => { bank(); draw(r); });
     bank(); setup(); draw(); if (fresh) f.set.open = true;
   }
 
@@ -1052,7 +1060,7 @@
     array: ['⠿ Array', c => open('p-array', 'Array', c, array, 120, 70)],
     equalgroups: ['🍽 Equal groups', c => open('p-equalgroups', 'Equal groups', c, equalgroups, 110, 70)],
     clock: ['🕒 Clock', c => open('p-clock', 'Clock: drag the minute hand', c, clock, 120, 60)],
-    coins: ['🪙 Money', c => open('p-coins', 'Money: drag the coins and notes', c, coins, 100, 70)],
+    coins: ['🪙 Money', c => open('p-coins', 'Money (QR notes, dh coins): drag them', c, coins, 100, 70)],
     rekenrek: ['🧮 Rekenrek', c => open('p-rekenrek', 'Rekenrek: tap a bead to slide it', c, rekenrek, 110, 90)],
     numbertrack: ['🔢 Number track', c => open('p-numbertrack', 'Number track', c, numbertrack, 100, 100)],
     bundles: ['🥢 Tens and ones bundles', c => open('p-bundles', 'Tens and ones: tap a bundle to break it', c, bundles, 110, 80)],

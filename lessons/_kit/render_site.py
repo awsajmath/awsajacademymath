@@ -59,13 +59,24 @@ def render(L):
     pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
     yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
     ex = joined([L['exit'][i] for i in ek], lambda i, p: f'Exit {i + 1}')
-    per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
+    per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
     per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L[k][i].get('guide', '') for k, i in xk]
     assert len(per) == len(S), (len(per), len(S))
+    # the student-facing line for each slide's guide (lesson line on the title and Learn slides, the problem's own line on
+    # I Do, We Do and Extra Practice slides), shown first in the guide panel (Tim, Q9)
+    si = L.get('student_intro', '')
+    intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + ['', '', '']
+    intros += [R.student_line(L[k][i]) for k, i in xk]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
               'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
-              'guide': L.get('guide', {}), 'guideSlides': per, 'guideSrc': L.get('guide_src', ''),
-              'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None}
+              'guide': L.get('guide', {}), 'guideSlides': per, 'guideIntros': intros, 'guideSrc': L.get('guide_src', ''),
+              'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None,
+              # teacher wording layout (Tim, Q9) and Arabic key words (Q10) for the guide panel:
+              # studentIntro = the lesson's student-facing line ("In this lesson we will ..."), shown first;
+              # keyWords = the Learn words [{w, m, ar, tr}] (Arabic script + English-letter transliteration, key words only)
+              'studentIntro': L.get('student_intro', ''), 'keyWords': R.key_words(L),
+              'warm4': [{'slide': w['slide'], 'a': w['a'], 'strand': w.get('strand', ''), 'when': w.get('when', ''), 'calc': w['calc']}
+                        for w in R.warm4(L)]}
     page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -103,15 +114,20 @@ def render(L):
     if rep.get('youdoPage'):                     # the You Do slide names the sheet page where You Do starts
         t = t.replace('Turn to page 3.', f'Turn to page {rep["youdoPage"]}.')
     # sheet view: the Guide D panel follows the problem on screen (positions from the printed sheet + each problem's note)
-    gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', '')},
-          'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', '')}}
+    # each entry: label, sec, html (the Guide D note) and intro (its student-facing line, from _gd(intro=...), shown first)
+    gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', ''), 'intro': ''},
+          'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', ''), 'intro': L.get('student_intro', ''),
+                    'keyWords': R.key_words(L)}}
+    for i, w in enumerate(R.warm4(L)):                 # the 4 warm-up boxes (data-q warm-0 .. warm-3 on the sheet)
+        gp[f'warm-{i}'] = {'label': f'Warm-up {i + 1}', 'sec': 'Warm-up', 'html': w.get('guide') or L.get('warm_guide', ''),
+                           'intro': R.student_line(w) if w.get('guide') else '', 'strand': w.get('strand', ''), 'when': w.get('when', '')}
     for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):
             num = yk.index(i) + 1 if key == 'youdo' and i in yk else ek.index(i) + 1 if key == 'exit' and i in ek else i + 1
             lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             if (key, i) in xk: lab = f'Extra Practice {xk.index((key, i)) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
-            gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', '')}
+            gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', ''), 'intro': R.student_line(p)}
     extra = {'sheetMap': rep.get('map', []), 'guideProblems': gp}
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
