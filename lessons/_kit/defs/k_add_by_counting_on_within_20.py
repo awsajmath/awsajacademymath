@@ -1,0 +1,236 @@
+"""Kindergarten · Add by counting on within 20.
+Sources: WRM Y1 Spring Block 2 (Addition and subtraction within 20) Step 1 teaching slides, worksheet, answers, true or
+false, TA pre-teach and TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: ten frames
+with the first amount red and the "more" yellow (First, Then, Now), a bar model (first amount + small boxes for the
+more), and number lines with the start number ringed and one jump for each number counted on. Big and uncluttered for
+SPED / ELL Kindergarten students. Year build yb31 (24 Nov): new design from the start."""
+from lessons import yes_no
+from defs._yb31 import (gd, N, attach, finish_warm, guide, vis, big, fr, pick, choices, wq, Wm, nc, W, kbar, done, NL, pad)
+from defs._yb14_b import nl2
+from defs._k_w09 import tfn
+from defs._yb01 import group
+from defs.k_number_bonds_to_10 import wshapes
+
+
+def line(lo, hi, start=None, jumps=0, unit=50, fs=30, write=None, circles=None):
+    """a number line lo..hi, the start ringed, `jumps` +1 jumps from the start."""
+    c = (start,) if start is not None and circles is None else (circles or ())
+    return nl2(lo=lo, hi=hi, start=start, jumps=jumps, step=1, circles=c, unit=unit, fs=fs, every=1,
+               write=write if write is not None else (jumps == 0))
+
+
+def TFR(n, add=0):
+    return {"k": "tenframe", "count": n + add, "frames": 2}
+
+
+WARM4 = [
+    Wm(wq("Count the balls.", group("ball", 8, s=44), "{B}"), "8", "Count the balls.", "Counting", "fluency"),
+    Wm(wq("5 counters. Cross out 2. How many are left?", nc(tfn(5, take=2, cell=40, frames=1)), "{B}"), "3",
+       "5 counters. Cross out 2. How many are left?", "Take away", "last week"),
+    Wm(big("7 + {B} = 10"), "3", "7 + ___ = 10", "Number bonds", "last month"),
+    Wm(wq("Circle the <b>triangle</b>.", wshapes("square", "tri", "circle")), "the triangle (in the middle)", "Circle the triangle.", "Shape", "last term"),
+]
+
+L = dict(
+    id="K_Add_by_counting_on_within_20", warm_h=30, check_h=46,
+    tools=["numberline", "tenframe", "counters", "numbertrack"],
+    grade="Kindergarten",
+    title="Add by counting on within 20",
+    ican="I can add by counting on from a number.",
+    ccss="K.OA.A.1, 1.OA.C.6",
+    wrm="WRM Year 1 · Spring Block 2 · Step 1",
+    prereq=[
+        dict(q=f'Write the next number.{vis(pad(nl2(lo=13, hi=16, blanks=(16,), unit=80, fs=40, write=True), 40))}', a="16", slide="13, 14, 15, ___. What number comes next?"),
+        dict(q=f'Count on. Write the next number.{vis(pad(nl2(lo=16, hi=19, blanks=(19,), unit=80, fs=40, write=True), 40))}', a="19", slide="Count on: 16, 17, 18, ___"),
+        dict(q=wq("How many?", nc(tfn(17, cell=34)), "{B}"), a="17", slide="1 full ten frame and 7 more. How many?"),
+    ],
+    intro=dict(
+        vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("altogether", "all of them")],
+        svg=line(6, 13, start=7, jumps=5, unit=60, fs=34),
+        rule="Start on the first number. Do not count it again. Say the next number. One jump for each more.",
+        stem="To work out ___ + ___, I will count on from ___.",
+    ),
+    ido=[
+        dict(prompt="First 5 cars. Then 3 more cars. How many now?", svg=nc(tfn(5, add=3, cell=46, frames=1)),
+             work=big("5 + 3 = {B}"), a="8",
+             notes="SAY: “First 5 red. Then 3 more yellow.” Touch the red: “5.” Count on the yellow: “6, 7, 8.” “Now there are 8.” 5 + 3 = 8."),
+        dict(prompt="First Sara has 7 sweets. Then Sara gets 6 more. How many now?", svg=line(6, 14, start=7, jumps=6, unit=60, fs=34),
+             work=fr("I count on from {B}.") + big("7 + 6 = {B}"), a="I count on from 7. 7 + 6 = 13.",
+             notes="Touch 7: “I will count on from 7.” Do not say 7 again. Jump and say: “8, 9, 10, 11, 12, 13.” 6 jumps. “Sara has 13 sweets.”"),
+        dict(prompt="Ali has 13 marbles. Then Ali gets 5 more. How many now?", svg=kbar(13, 5),
+             work=big("13 + 5 = {B}"), a="18",
+             notes="Point to the blue part: “13. Keep it in your head.” Touch each yellow box: “14, 15, 16, 17, 18.” “Ali has 18 marbles.”"),
+    ],
+    wedo=[
+        dict(prompt="Count on from 7. Find 7 + 5.", svg=line(6, 13, start=7, jumps=5, unit=60, fs=34), work=big("7 + 5 = {B}"), a="12",
+             notes="Partners touch 7, then jump together: “8, 9, 10, 11, 12.” 7 + 5 = 12."),
+        dict(prompt="Ring 9. Draw 6 jumps. Find 9 + 6.", svg=line(8, 16, unit=60, fs=34, write=True, circles=(9,)),
+             work=big("9 + 6 = {B}"), a="15",
+             notes="Partner A draws the jumps, partner B counts: “10, 11, 12, 13, 14, 15.” 9 + 6 = 15."),
+        dict(prompt="Jo starts at 5. Kim starts at 9. They find 5 + 9. Who makes fewer jumps?",
+             work=big("5 + 9 = {B}") + fr(pick("Jo", "Kim")), a="14. Kim (5 jumps, not 9).",
+             notes="Both answers are 14. ASK: “Who counts fewer?” Kim starts at 9 and counts 5. “Start at the greater number: fewer jumps.”"),
+        dict(prompt="Mo and Ron find 11 + 7. Who is correct?",
+             svg=nc(line(10, 19, start=11, jumps=7, unit=56, fs=32)),
+             work=fr("Mo: 11, 12, 13 ... 17") + fr("Ron: 12, 13, 14 ... 18") + fr(pick("Mo", "Ron")), a="Ron. 11 + 7 = 18.",
+             notes="ASK: “Mo said 11 first. Is that a jump?” No. “The first jump lands on 12.” Ron is correct: 18."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="First 9 children on the bus. Then 5 more get on. How many now?",
+             svg=nc(tfn(9, add=5, cell=40)), work=big("9 + 5 = {B}"), a="14"),
+        dict(stars=1, prompt="Count on from 12. Find 12 + 3.", svg=line(11, 16, start=12, jumps=3, unit=70, fs=36),
+             work=big("12 + 3 = {B}"), a="15"),
+        dict(stars=1, prompt="Sam has 12 shells. Then Sam gets 3 more. How many now?", svg=kbar(12, 3),
+             work=big("12 + 3 = {B}"), a="15"),
+        dict(stars=2, prompt="Ring 7. Draw 4 jumps. Find 7 + 4.", svg=line(6, 12, unit=66, fs=36, write=True, circles=(7,)),
+             work=big("7 + 4 = {B}"), a="11"),
+        dict(stars=2, prompt="Find 8 + 6. Circle the answer.", work=choices([13, 14, 15]), a="14"),
+        dict(stars=2, prompt="Circle the greater number. Count on from it. Find 4 + 11.",
+             work=fr(pick("4", "11")) + big("4 + 11 = {B}"), a="11. 4 + 11 = 15."),
+        dict(stars=3, prompt="Ali says: “6 + 3 = 8. I count 6, 7, 8.” Is Ali correct?",
+             work=yes_no() + big("6 + 3 = {B}"), a="No. Start on 6, then say 7, 8, 9. 6 + 3 = 9."),
+        dict(stars=3, prompt="Count on to find the missing number.", svg=line(9, 14, unit=70, fs=36, write=True, circles=(10, 13)),
+             work=big("10 + {B} = 13"), a="3"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Count on from 8. Find 8 + 4.", svg=line(7, 13, start=8, jumps=4, unit=66, fs=36), work=big("8 + 4 = {B}"), a="12"),
+        dict(wide=True, prompt="First 6 birds. Then 7 more come. Circle the number you count on from. How many now?",
+             work=fr(pick("6", "7")) + big("6 + 7 = {B}"), a="7. 6 + 7 = 13."),
+    ],
+)
+L["student_intro"] = "In this lesson we will add by counting on. We start on a number and say the next numbers."
+finish_warm(L, WARM4, "Touch each ball as you count; cross out 2 real counters; count on from 7 to 10 with fingers; trace each shape.")
+
+# ---------- Guide D (Y1 Spr B2 Step 1), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 2 · Step 1 · Add by counting on within 20"
+L["guide_url"] = "https://drive.google.com/file/d/1sg6ll2w2CroCpErqbABbv9h8ZZubuHVC/view"
+L["guide"] = guide(
+    one="We add by counting on from one number, not counting all: “To work out ___ + ___, I will count on from ___.”",
+    dnm="keep the first number. Do not say it again: the first jump is the NEXT number (7 + 5: 8, 9, 10, 11, 12).",
+    model="First, Then, Now ten frames, then a bar model, then the 0 to 20 number line with the start ringed and one jump for each more.",
+    avoid="Counting all from 1. Number bonds or column addition. Counting the start number as “one”.",
+    strands=["counting (fluency)", "take away (last week)", "number bonds (last month)", "shape (last term)"],
+    checks=["Say the number after 15: 16.", "Count on: 16, 17, 18, 19.", "1 full ten frame and 7 more: 17."],
+    gate="if a child restarts at 1, stop. “Start at 13. Say the next 4 numbers.” Run the TA pre-teach (First, Then, Now with ten frames) before any adding.",
+    vocab=[("count on", "start at a number, say the next numbers"), ("more", "added on"), ("altogether", "all of them")],
+    words=["“First there were ___. Then ___ more. What is the calculation?”", "“Which number will you count on from?”",
+           "“Touch the start. Now say the NEXT number.”", "“Is it quicker to start at 5 or at 9? Why?”"],
+    routine="See it → touch the start → say the next number → count on, one jump each → write it.",
+    route=["First, Then, Now: 5 cars, then 3 more: count on from 5.", "Number line: ring 7, jump 6 times: 13.",
+           "Bar model: 13 in the bar, count on the 5 yellow boxes: 18.", "Start at the greater number: fewer jumps."],
+    ido_watch=["<b>Counts the start as one (7, 8, 9 ... 12):</b> “Touch 7. Your first jump lands on 8.”",
+               "<b>Counts all from 1:</b> “Keep 7 in your head. Count only the 6 more.”"],
+    talk="Partner A touches the start number and says it. Partner B counts on, one jump each. Swap.",
+    wedo_watch=["<b>Loses track of jumps:</b> hold up one finger for each jump.", "<b>Starts at the smaller number every time:</b> “Which is greater? Start there.”"],
+    stuck="Put the start number on a card in their hand. Count only the more on fingers. Then check on the line.",
+    indep="Check every child's first ★ problem within 2 minutes. Number lines and ten frames on the tables. Read each problem aloud.",
+    skip="Protect: count on from a given number with the line or bar. Leave the ★★★ problems (Ali's error, missing number) for later.",
+    exits=["8 + 4 = 12 on the line: counts on, one jump each.", "Counts on from 7 (the greater number): 13."],
+    show="Show 11 + 7 on the line. Mo says 11, 12 ... 17. Ron says 12, 13 ... 18. “Who counted on correctly?” (Ron: 18.)",
+    stems="“To work out ___ + ___, I will count on from ___.” “I start on ___ and count on: ___, ___, ___.” “Now there are ___ altogether.”",
+    support="0 to 20 number line, ten frames with red and yellow counters, a bead string.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, more, altogether.",
+                      point="The first group is already counted, so we keep that number and only count the more. The last number we say is how many altogether.",
+                      ell="Pre-teach 3 words: count on (finger walks forward), more (hands add), altogether (arms around all).",
+                      student="“To work out 7 + 5, I will count on from 7.” Choral, partner, alone.",
+                      tier2="Number line on the desk. Ring the start number first. One finger up for each jump.")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we say the next number.", "The next number is 1 more.",
+          ["Read: 13, 14, 15.", "Say the next number: 16.", "Write 16."],
+          "Frame: “After 15 comes ___.”", "Point along a number track.",
+          "Writing 15 again. Response: “What comes after 15?”", tools=[{"k": "numbertrack", "from": 10, "to": 20}]),
+        N("In this problem we count on from 16.", "We keep going from 16: each number is 1 more.",
+          ["Touch 16.", "Say 17, 18.", "The next number is 19.", "Write 19."],
+          "Choral count with a clap on each number.", "Point to each tick as you count.",
+          "Starting again at 1. Response: “Start at 18. What comes next?”", tools=[NL(15, 20)],
+          stuck="Gate: if counting on is not secure, run the TA pre-teach first."),
+        N("In this problem we count a full ten frame and more.", "A full ten frame is 10, so we count on from 10.",
+          ["The full frame is 10.", "Count on: 11, 12 ... 17.", "Write 17."],
+          "Frame: “10 and 7 more is ___.”", "Real ten frames and counters.",
+          "Counting every counter from 1. Response: “The full frame is 10. Start there.”", tools=[TFR(17)]),
+    ],
+    "ido": [
+        N("In this problem cars park in a car park.", "First 5, then 3 more: we keep the 5 and count on the 3.",
+          ["Touch the red: 5.", "Count on the yellow: 6, 7, 8.", "Now there are 8.", "5 + 3 = 8."],
+          "Act it out: 5 toy cars, then 3 more.", "Real ten frame with red and yellow counters.",
+          "Counting all 8 from 1. Response: “We know there are 5. Count on.”", say="“First 5. Then 3 more. Now 8.”",
+          student="“To work out 5 + 3, I will count on from 5.”", tools=[TFR(5, 3)]),
+        N("In this problem Sara gets more sweets.", "Each jump is 1 more. 6 jumps from 7 land on 13.",
+          ["Ring 7.", "Jump and say: 8, 9, 10, 11, 12, 13.", "6 jumps.", "7 + 6 = 13."],
+          "Frame: “I will count on from 7.”", "Hold up one finger for each jump.",
+          "Saying 7 as the first jump (gets 12). Response: “Touch 7. The first jump lands on 8.”",
+          student="“To work out 7 + 6, I will count on from 7.”", tools=[NL(0, 20)]),
+        N("In this problem Ali gets more marbles.", "The bar shows the first amount and the more: 13 and 5 more make 18.",
+          ["The blue part is 13.", "Touch each yellow box: 14, 15, 16, 17, 18.", "13 + 5 = 18."],
+          "Point to the blue part: “first”. Point to the yellow: “more”.", "Real cubes: a stick of 13, then 5 loose.",
+          "Counting the blue as 1. Response: “The blue part is 13.”", tools=[NL(10, 20), {"k": "counters", "n": 18}]),
+    ],
+    "wedo": [
+        N("In this problem we count on from 7.", "5 jumps from 7 land on 12.",
+          ["Touch 7.", "Jump: 8, 9, 10, 11, 12.", "7 + 5 = 12."],
+          "Partners say the numbers together.", "Finger on the line.",
+          "Saying 7, 8, 9, 10, 11. Response: “Where does the first jump land?”", tools=[NL(0, 20)]),
+        N("In this problem we draw the jumps.", "We draw one jump for each more: 6 jumps from 9 land on 15.",
+          ["9 is ringed.", "Draw 6 jumps.", "Say: 10, 11, 12, 13, 14, 15.", "9 + 6 = 15."],
+          "Frame: “I will count on from 9.”", "Count the jumps on fingers.",
+          "Drawing 5 or 7 jumps. Response: “Count your jumps. How many?”", tools=[NL(0, 20)]),
+        N("In this problem Jo and Kim start at different numbers.", "5 + 9 and 9 + 5 are both 14. Starting at 9 means fewer jumps.",
+          ["5 + 9 = 14.", "Jo counts 9 jumps.", "Kim counts 5 jumps.", "Kim makes fewer."],
+          "Frame: “It is quicker to start at the greater number.”", "Show both on two number lines.",
+          "Thinking the answers are different. Response: “Count both. Are they the same?”", tools=[NL(0, 20)]),
+        N("In this problem Mo and Ron count on.", "The start number is not a jump: the first jump lands on 12.",
+          ["Touch 11.", "First jump: 12.", "7 jumps land on 18.", "Ron is correct."],
+          "Frame: “___ is correct because ___.”", "Act it out on a floor number line.",
+          "Choosing Mo. Response: “Did Mo jump when Mo said 11?”", tools=[NL(10, 20)]),
+    ],
+    "youdo": [
+        N("In this problem children get on a bus.", "★ First 9, then 5 more: count on from 9.",
+          "1. Touch the red: 9. 2. Count on the yellow: 10, 11, 12, 13, 14. 3. Write 14.",
+          "Frame: “I will count on from 9.”", "Real ten frames and counters.",
+          "Counting all from 1. Response: “We know 9. Count on.”", tell="“Start with the red. Count on the yellow.”", tools=[TFR(9, 5)]),
+        N("In this problem we count on from 12.", "★ 3 jumps from 12 land on 15.",
+          "1. Touch 12. 2. Jump: 13, 14, 15. 3. Write 15.",
+          "Say each number with a finger jump.", "Finger on the line.",
+          "Writing 14 (counted 12). Response: “The first jump lands on 13.”", tell="“The ringed number is your start.”", tools=[NL(10, 20)]),
+        N("In this problem Sam gets more shells.", "★ The bar shows 12 and 3 more: 15.",
+          "1. The blue part is 12. 2. Count the yellow: 13, 14, 15. 3. Write 15.",
+          "Point to “first” (blue) and “more” (yellow).", "Cubes: a stick of 12, then 3 loose.",
+          "Writing 3. Response: “How many altogether?”", tell="“Keep 12 in your head.”", tools=[NL(10, 20)]),
+        N("In this problem we draw 4 jumps from 7.", "★★ One jump for each more: 4 jumps land on 11.",
+          "1. 7 is ringed. 2. Draw 4 jumps. 3. Say 8, 9, 10, 11. 4. Write 11.",
+          "Frame: “I will count on from 7.”", "Count the jumps on fingers.",
+          "Drawing too many jumps. Response: “How many more? Draw that many.”", tell="“Draw one jump for each more.”", tools=[NL(0, 20)]),
+        N("In this problem we choose the answer.", "★★ Count on from 8: 9, 10, 11, 12, 13, 14.",
+          "1. Start at 8. 2. Count on 6. 3. Land on 14. 4. Circle 14.",
+          "Read the choices aloud.", "Number line on the desk.",
+          "Circling 13 (counted 8). Response: “Touch 8. Where is the first jump?”", tell="“Count on first. Then circle.”", tools=[NL(0, 20)]),
+        N("In this problem we start at the greater number.", "★★ 11 is greater, so count on 4 from 11: 15.",
+          "1. Circle 11. 2. Count on 4: 12, 13, 14, 15. 3. Write 15.",
+          "Frame: “11 is greater, so I count on from 11.”", "Two cube towers: 4 and 11.",
+          "Counting on 11 from 4. Response: “Which is quicker?”", tell="“Find the greater number first.”", tools=[NL(0, 20)]),
+        N("In this problem we check Ali's counting.", "★★★ Ali said 6 as a jump. The first jump lands on 7: 6 + 3 = 9.",
+          "1. Touch 6. 2. Jump: 7, 8, 9. 3. Ali is not correct. 4. Write 9.",
+          "Frame: “Ali is not correct because ___.”", "Act it out on a number line.",
+          "Agreeing with Ali. Response: “Did Ali jump when Ali said 6?”", tell="“Check where the first jump lands.”",
+          tools=[NL(0, 10)], reveals="Knows the start is not counted. Skip if overloaded."),
+        N("In this problem we find the missing number.", "★★★ From 10 to 13 is 3 jumps, so 10 + 3 = 13.",
+          "1. Touch 10. 2. Jump to 13: 11, 12, 13. 3. Count the jumps: 3. 4. Write 3.",
+          "Frame: “10 and ___ more is 13.”", "Fingers up for each jump.",
+          "Writing 13. Response: “How many jumps from 10 to 13?”", tell="“Count the jumps, not where you land.”",
+          tools=[NL(10, 15)], reveals="Counts on to find a missing part. Skip if overloaded."),
+    ],
+    "exit": [
+        N("In this problem we count on from 8.", "4 jumps from 8 land on 12.",
+          ["Touch 8.", "Jump: 9, 10, 11, 12.", "Write 12."],
+          "Read it aloud once.", "No prompting.", "Writing 11 (counted 8). Note it for tomorrow's warm-up.",
+          reveals="Counts on, one jump for each more."),
+        N("In this problem birds come to a tree.", "Start at the greater number, 7, and count on 6: 13.",
+          ["Circle 7.", "Count on 6: 8 ... 13.", "Write 13."],
+          "Read it aloud once.", "No prompting.", "Circling 6. Note who does not start at the greater number.",
+          reveals="Chooses the greater start and counts on."),
+    ],
+})
+done(L)

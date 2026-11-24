@@ -1,8 +1,9 @@
 """G4 · Multiplicative comparison word problems: how many times as many? (unknown multiplier)
 (custom CCSS lesson #39, 4.OA.A.2). No White Rose step exists. Written for SPED/ELL from the standard and its
 Essential Element. Key model: comparison bar models; the unknown is ringed in orange. Additive comparison (how many
-more?) is drawn as the extra part of the long bar, so students can tell the two apart. Money is in dollars."""
-from lessons import SBOX, lines, yes_no, choices, _gd
+more?) is drawn as the extra part of the long bar, so students can tell the two apart. Money is Qatari riyals (QR)."""
+from lessons import SBOX, lines, yes_no, choices
+from defs._yb18 import gd as _gd
 from defs._g4_problems import S, BLUE, LORANGE
 from defs._w10_g4g5 import cmp_bars, PINK
 
@@ -72,11 +73,11 @@ L = dict(
              svg=M("Leo", 4, "Ana", 12, 3),
              work=S("More: 12 − 4 = □ &nbsp; Times: 12 ÷ 4 = □"), a="12 − 4 = 8 more. 12 ÷ 4 = 3 times as many.",
              notes="THINK ALOUD: 'Same numbers, two questions.' Point to the pink part: 'More is the extra part: 12 − 4 = 8.' Then mark copies of 4: 'Times as many is how many copies: 12 ÷ 4 = 3.' Write MORE → − and TIMES → ÷ on the board."),
-        dict(wide=True, prompt="A bike costs $72. It costs 8 times as much as a ball. How much does the ball cost?",
+        dict(wide=True, prompt="A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?",
              svg=cmp_bars([dict(name="Ball", n=1, cell="b", right="b = ?", fill=LORANGE),
-                           dict(name="Bike", n=8, cell="b", right="$72")], unit=52, lw=86),
-             work=S("72 = 8 × b,  b = 72 ÷ 8 = $□"), a="72 = 8 × b. b = 72 ÷ 8 = 9. The ball costs $9.",
-             notes="SAY: 'Now we know the times: 8. The unknown is the small amount, b.' Point: 8 cells of b make $72. 'Share $72 into 8 equal cells: 72 ÷ 8 = 9.' Check: 8 × 9 = 72."),
+                           dict(name="Bike", n=8, cell="b", right="QR 72")], unit=52, lw=86),
+             work=S("72 = 8 × b,  b = 72 ÷ 8 = QR □"), a="72 = 8 × b. b = 72 ÷ 8 = 9. The ball costs QR 9.",
+             notes="SAY: 'Now we know the times: 8. The unknown is the small amount, b.' Point: 8 cells of b make QR 72. 'Share QR 72 into 8 equal cells: 72 ÷ 8 = 9.' Check: 8 × 9 = 72."),
     ],
     wedo=[
         dict(prompt="A tree is 35 feet tall. A bush is 5 feet tall. How many times as tall is the tree?",
@@ -91,11 +92,11 @@ L = dict(
              svg=P("Cat", 12, "Dog", 48, 4),
              work=S("d = 4 × 12 = □ pounds"), a="d = 4 × 12 = 48 pounds.",
              notes="ASK: 'What do we know: the times or the big amount?' The times. 'So multiply: 4 × 12 = 48.' Contrast: 'When the times is unknown, we divide.'"),
-        dict(prompt="A game costs $40. That is 5 times as much as a book. How much is the book?",
+        dict(prompt="A game costs QR 40. That is 5 times as much as a book. How much is the book?",
              svg=cmp_bars([dict(name="Book", n=1, cell="b", right="b = ?", fill=LORANGE),
-                           dict(name="Game", n=5, cell="b", right="$40")], unit=60, lw=86),
-             work=S("40 = 5 × b,  b = $□"), a="40 = 5 × b. b = 40 ÷ 5 = 8. The book costs $8.",
-             notes="Cold call: 'Which is bigger, the game or the book?' Game. '5 copies of the book make $40.' 40 ÷ 5 = 8. Check: 5 × 8 = 40."),
+                           dict(name="Game", n=5, cell="b", right="QR 40")], unit=60, lw=86),
+             work=S("40 = 5 × b,  b = QR □"), a="40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
+             notes="Cold call: 'Which is bigger, the game or the book?' Game. '5 copies of the book make QR 40.' 40 ÷ 5 = 8. Check: 5 × 8 = 40."),
     ],
     youdo=[
         dict(stars=1, prompt="How many times as many?",
@@ -104,10 +105,10 @@ L = dict(
              svg=U("Ella", 9, "Sam", 27, 3, plain=True, unit=70), work=S("27 = n × 9,  n = □"), a="n = 27 ÷ 9 = 3. 3 times as many."),
         dict(stars=1, prompt="Ty has 15 cards. Al has 5. How many more cards does Ty have?",
              svg=M("Al", 5, "Ty", 15, 3, unit=56), work=S("15 − 5 = □") + ANS("□ more cards"), a="15 − 5 = 10 more cards."),
-        dict(stars=2, prompt="A shirt costs $8. A jacket costs $56. How many times as much is the jacket?",
+        dict(stars=2, prompt="A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket?",
              work=S("56 = n × 8", "n = □ ÷ □ = □"), a="n = 56 ÷ 8 = 7. 7 times as much."),
-        dict(stars=2, prompt="A bike costs $90. That is 9 times as much as a helmet. How much is the helmet?",
-             work=S("90 = 9 × h", "h = □ ÷ □ = □") + ANS("The helmet costs $□"), a="h = 90 ÷ 9 = 10. The helmet costs $10."),
+        dict(stars=2, prompt="A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
+             work=S("90 = 9 × h", "h = □ ÷ □ = □") + ANS("The helmet costs QR □"), a="h = 90 ÷ 9 = 10. The helmet costs QR 10."),
         dict(stars=2, prompt="Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n.",
              work=S("□ = n × □", "n = □"), a="42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many."),
         dict(stars=3, prompt="Ben has 32 marbles. Ali has 8. Tiny says: “Ben has 24 times as many.” Is Tiny right?",
@@ -118,8 +119,8 @@ L = dict(
     exit=[
         dict(wide=True, prompt="A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?",
              work=S("45 = n × 9,  n = □") + ANS("□ times as long"), a="n = 45 ÷ 9 = 5. 5 times as long."),
-        dict(wide=True, prompt="Lily has $28. That is 4 times as much as Sam has. How much does Sam have?",
-             work=S("28 = 4 × s,  s = □") + ANS("Sam has $□"), a="s = 28 ÷ 4 = 7. Sam has $7."),
+        dict(wide=True, prompt="Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?",
+             work=S("28 = 4 × s,  s = □") + ANS("Sam has QR □"), a="s = 28 ÷ 4 = 7. Sam has QR 7."),
     ],
 )
 
@@ -145,7 +146,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Times or more?” Then build with cubes.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: times as many (divide) vs more (subtract) with bars. Leave the ★★★ problems until that is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Lily $28 is 4 times as much as Sam: 28 ÷ 4 = $7. Shows: finds the small amount.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Lily QR 28 is 4 times as much as Sam: 28 ÷ 4 = QR 7. Shows: finds the small amount.</li></ul>
 <h4>Show call</h4><p>Show a sample answer: “Nora has 30 beads. Sara has 5. Nora has 25 times as many.” Ask: “Is 25 the times or the more? How many 5s make 30?” (6 times as many.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, a “Times? ÷ · More? −” card.</p>""",
@@ -179,8 +180,8 @@ for p, g in zip(L["ido"], [
         ell="Underline “more” in one color and “times” in another. Frame: “More means subtract. Times means divide.”",
         tier2="Cubes: 12 and 4. Show the extra 8, then show 3 towers of 4.",
         watch="Giving 8 for both. “Is 12 eight copies of 4?”"),
-    _gd(point="Small amount unknown: 72 = 8 × b, b = 72 ÷ 8 = 9.", say="“8 equal cells make $72. What is one cell?”",
-        ell="Teach “costs” and “times as much”. Frame: “The ball costs $9.”",
+    _gd(point="Small amount unknown: 72 = 8 × b, b = 72 ÷ 8 = 9.", say="“8 equal cells make QR 72. What is one cell?”",
+        ell="Teach “costs” and “times as much”. Frame: “The ball costs QR 9.”",
         tier2="Times table square: find 72 in the 8 column.",
         watch="Answering 576 (72 × 8). “Is a ball more than a bike?”"),
 ]): p["guide"] = g
@@ -197,9 +198,9 @@ for p, g in zip(L["wedo"], [
         tier2="Base 10: 4 groups of 1 ten and 2 ones.",
         watch="Dividing 12 ÷ 4 = 3. “Is the dog lighter than the cat?”", reveals="Chooses × or ÷ by what is unknown."),
     _gd(point="Small amount unknown: 40 = 5 × b, b = 8.", say="“Which is bigger: the game or the book?”",
-        ell="Point to “that is 5 times as much as”. Frame: “The book costs $8.”",
+        ell="Point to “that is 5 times as much as”. Frame: “The book costs QR 8.”",
         tier2="Share 40 cubes into 5 equal towers.",
-        watch="Answering $200. “Check: does a book cost more than the game?”", stuck="Forced choice: “× or ÷?”"),
+        watch="Answering QR 200. “Check: does a book cost more than the game?”", stuck="Forced choice: “× or ÷?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Times unknown from bars: 20 ÷ 4 = 5.",
@@ -218,15 +219,15 @@ for p, g in zip(L["youdo"], [
         ell="Underline “more”. Frame: “Ty has 10 more cards.”",
         tier2="Cubes: line up 15 and 5; count the extra.", watch="Answering 3 (15 ÷ 5). “Does it say times or more?”"),
     _gd(point="★★ Money, times unknown: 56 ÷ 8 = 7.",
-        steps="1. Shirt $8, jacket $56. 2. 56 = n × 8. 3. n = 56 ÷ 8 = 7.",
+        steps="1. Shirt QR 8, jacket QR 56. 2. 56 = n × 8. 3. n = 56 ÷ 8 = 7.",
         tell="“Times as much is the same as times as many.”",
         ell="Teach “jacket”, “shirt”. Frame: “The jacket costs 7 times as much.”",
-        tier2="Times table square: 8 column, find 56.", watch="Answering $48 (56 − 8). “Times or more?”"),
+        tier2="Times table square: 8 column, find 56.", watch="Answering QR 48 (56 − 8). “Times or more?”"),
     _gd(point="★★ Small amount unknown: 90 = 9 × h, h = 10.",
         steps="1. The bike is 9 helmets. 2. 90 = 9 × h. 3. h = 90 ÷ 9 = 10. 4. Check: 9 × 10 = 90.",
-        tell="“The helmet costs less. Your answer must be smaller than $90.”",
+        tell="“The helmet costs less. Your answer must be smaller than QR 90.”",
         ell="Teach “helmet”. Point to “that is 9 times as much as”.",
-        tier2="Draw 9 cells for the bike; share $90.", watch="Answering $810 (90 × 9). “Does a helmet cost more than a bike?”"),
+        tier2="Draw 9 cells for the bike; share QR 90.", watch="Answering QR 810 (90 × 9). “Does a helmet cost more than a bike?”"),
     _gd(point="★★ Write the equation with n: 42 = n × 6, n = 7.",
         steps="1. Big first: 42 = n × 6. 2. Divide: 42 ÷ 6 = 7. 3. n = 7.",
         tell="“Put the big number before the =. n is the times.”",
@@ -250,8 +251,69 @@ for p, g in zip(L["exit"], [
         ell="Read the question aloud. Point to “times as long”.",
         tier2="Times table square allowed. No other help: this is the check.",
         watch="Answering 36 (45 − 9). Note it for tomorrow: re-teach with bars."),
-    _gd(point="Small amount unknown: 28 ÷ 4 = $7.", reveals="Finds the smaller amount by dividing. Students who write 112 multiply by habit.",
+    _gd(point="Small amount unknown: 28 ÷ 4 = QR 7.", reveals="Finds the smaller amount by dividing. Students who write 112 multiply by habit.",
         ell="Read the question aloud. Point to “that is 4 times as much as”.",
         tier2="Read aloud and allow cubes or a times table square.",
-        watch="Writing $112 (28 × 4). Note it: ask “Who has more?” tomorrow."),
+        watch="Writing QR 112 (28 × 4). Note it: ask “Who has more?” tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# Qatari money, landscape boxes, multi-step with grid paper (work=True), test formats (a) b) c) d), true / false) ----------
+from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, tf_line, TF, BAR, MC, COL
+
+L["youdo"][3].update(prompt="A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket? Circle.",
+                     work=mc(["48 times", "7 times", "64 times", "8 times"]), a="b) 7 times (56 ÷ 8 = 7)")
+L["youdo"][6].update(prompt="Ben has 32 marbles. Ali has 8. Tiny says: “Ben has 24 times as many.” Is it true or false?",
+                     work=TF + lines(1), a="False. Ben has 24 more (32 − 8). Ben has 4 times as many (32 ÷ 8 = 4).")
+L["youdo"][7].update(work=True)
+
+WARM4 = [
+    Wm(big("56 ÷ 7 ="), "8", "56 ÷ 7 = ___", "Divide", "fluency", calc=True),
+    Wm(f'Circle all the factors of 18.{mc(["3", "4", "6", "8"], letters=False)}', "3 and 6", "Circle all the factors of 18: 3, 4, 6, 8.", "Factors", "last week"),
+    Wm(big("6,003 − 2,457 ="), "3,546", "6,003 − 2,457 = ___", "Subtract", "last month", calc=True),
+    Wm(f'What time is 15 minutes before 9:00?{big("{B}")}', "8:45", "What time is 15 minutes before 9:00?", "Time", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we divide 24 by 6.", steps=["How many 6s make 24?", "6, 12, 18, 24: 4."], tools=[MC(6)]),
+        dict(intro="In this problem we find a missing factor.", steps=["What times 5 is 30?", "6 × 5 = 30."], tools=[MC(5)]),
+        dict(intro="In this problem we read a comparison bar.", steps=["Count the copies of 5 in the long bar: 3.", "15 is 3 times as many as 5."], tools=[BAR(("small", 5), ("big", 15))]),
+    ],
+    "ido": [
+        dict(intro="In this problem we compare two ribbons.", steps=["How many 6s fit in 18?", "18 = n × 6.", "n = 18 ÷ 6 = 3."], tools=[BAR(("Red", 6), ("Blue", 18))]),
+        dict(intro="In this problem we ask two questions.", steps=["More: 12 − 4 = 8.", "Times: 12 ÷ 4 = 3."], tools=[BAR(("Leo", 4), ("Ana", 12))]),
+        dict(intro="In this problem the ball costs less.", steps=["8 copies of the ball make QR 72.", "72 = 8 × b.", "b = 72 ÷ 8 = QR 9."], tools=[BAR(("Ball", 9), ("Bike", 72))]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we compare a tree and a bush.", steps=["35 = n × 5.", "Count 5s to 35: 7.", "7 times as tall."], tools=[BAR(("Bush", 5), ("Tree", 35))]),
+        dict(intro="In this problem we compare laps two ways.", steps=["More: 24 − 6 = 18.", "Times: 24 ÷ 6 = 4."], tools=[BAR(("Max", 6), ("Jo", 24))]),
+        dict(intro="In this problem we know the times.", steps=["The dog is 4 times as heavy.", "d = 4 × 12 = 48 pounds."], tools=[BAR(("Cat", 12), ("Dog", 48))]),
+        dict(intro="In this problem the book costs less.", steps=["5 copies of the book make QR 40.", "b = 40 ÷ 5 = QR 8."], tools=[BAR(("Book", 8), ("Game", 40))]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we find how many times as many.", tools=[BAR(("A", 4), ("B", 20))]),
+        dict(intro="In this problem we compare apples.", tools=[BAR(("Ella", 9), ("Sam", 27))]),
+        dict(intro="In this problem we find how many more.", tools=[BAR(("Al", 5), ("Ty", 15))]),
+        dict(intro="In this problem we choose how many times as much.", point="★★ Times unknown: 56 ÷ 8 = 7. The jacket costs 7 times as much.",
+             steps="1. Big ÷ small: 56 ÷ 8. 2. = 7. 3. Circle b).", tell="“Times as much: divide. 48 is how many more.”",
+             ell="Read each choice aloud. Frame: “56 ÷ 8 = ___.”", tier2="Multiplication chart: find 56 in the 8 column.",
+             watch="Circling a) 48 (subtracted). Response: “Times or more? Times: divide.”", tools=[BAR(("Shirt", 8), ("Jacket", 56)), MC(8)]),
+        dict(intro="In this problem the helmet costs less.", tools=[BAR(("Helmet", 10), ("Bike", 90))]),
+        dict(intro="In this problem we use n for the unknown.", tools=[BAR(("Mia", 6), ("Tom", 42))]),
+        dict(intro="In this problem we check Tiny's sentence.", point="★★★ 24 is how many more (32 − 8). Times as many is 32 ÷ 8 = 4, so it is false.",
+             steps="1. Times: 32 ÷ 8 = 4. 2. More: 32 − 8 = 24. 3. Tiny mixed them up: circle False.",
+             tell="“Is 24 the times or the more?”", ell="Frame: “It is false because Ben has ___ times as many.”",
+             tier2="Cubes: build 8, then copies of 8 to 32.", watch="Circling True. Response: “Count the copies of 8 in 32.”", tools=[BAR(("Ali", 8), ("Ben", 32))]),
+        dict(intro="In this problem we compare a dog and a cat two ways.", tools=[BAR(("Cat", 6), ("Dog", 48))]),
+    ],
+    "exit": [
+        dict(intro="In this problem we compare a rope and a string.", steps=["45 = n × 9.", "n = 45 ÷ 9 = 5."]),
+        dict(intro="In this problem Sam has less money.", steps=["28 = 4 × s.", "s = 28 ÷ 4 = QR 7."]),
+    ],
+}, WARM4, "In this lesson we will find how many times as many. We divide: big ÷ small.",
+   "Multiplication chart for boxes 1 and 2; grid paper for box 3; clock for box 4.",
+   learn=dict(intro="In this part we learn 3 words: how many times as many, how many more, unknown.",
+              point="Times as many counts copies of the small amount, so we divide. More is the extra part, so we subtract."))
+big_boxes(L)
+done(L)

@@ -2,7 +2,8 @@
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 5 teaching slides, worksheet, TA pre-teach, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: dot rectangles for each factor pair (a prime
 makes only one rectangle), a hundred square sieve, and factor trees with prime ends ringed in green."""
-from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from lessons import BOX, SBOX, choices, yes_no, lines
+from defs._yb18 import gd as _gd
 from defs._g4_problems import S
 from defs._g4_fractions import row
 from defs._w10_g4g5 import grid100, arrays, factor_tree
@@ -217,3 +218,66 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Point to “prime factors”.", tier2="Times table square allowed.",
         watch="Writing 5 × 6. Note it: “Is 6 prime? Split again.”"),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# landscape answer boxes, CCSS test formats (write 5 primes and 5 composites; circle all; true / false) ----------
+from defs._yb31 import upgrade, finish, done, big_boxes, Wm, big, mc, tf_line, ARR, HUN, MC
+
+L["youdo"][3] = dict(stars=2, prompt="Write 5 prime numbers. Write 5 composite numbers.",
+                     work=S("Prime: □ □ □ □ □", "Composite: □ □ □ □ □"),
+                     a="Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ...")
+L["ido"][2]["work"] = S("□ □ □ □ □", "□ □ □ □ □")
+L["youdo"][1]["prompt"] = "Circle all the prime numbers."
+L["youdo"][0]["prompt"] = "Circle all the prime numbers."
+L["wedo"][1].update(prompt="Is it true or false? Circle.", work=tf_line("All prime numbers are odd."),
+                    a="False. 2 is prime and even: its factors are 1 and 2.")
+
+WARM4 = [
+    Wm(big("8 × 6 ="), "48", "8 × 6 = ___", "Multiply", "fluency", calc=True),
+    Wm(f'Circle all the factors of 20.{mc(["3", "4", "5", "8"], letters=False)}', "4 and 5", "Circle all the factors of 20: 3, 4, 5, 8.", "Factors", "last week"),
+    Wm(f'Circle the smallest number.{mc(["0.5", "0.45", "0.405"])}', "c) 0.405", "Which is smallest: 0.5, 0.45 or 0.405?", "Decimals", "last month"),
+    Wm(big("2,675 + 4,836 ="), "7,511", "2,675 + 4,836 = ___", "Add", "last term", calc=True),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we list all the factors of 8.", steps=["Start at 1: 1 × 8.", "Then 2 × 4.", "3 is not a factor. Stop at 4.", "Write 1, 2, 4, 8."], tools=[ARR(2, 4)]),
+        dict(intro="In this problem we test if 3 is a factor of 12.", steps=["Share 12 into groups of 3.", "4 groups, none left.", "Yes, 3 is a factor."], tools=[ARR(4, 3)]),
+        dict(intro="In this problem we test 51 for 3.", steps=["Add the digits: 5 + 1 = 6.", "6 is in the 3 times table.", "Yes, 51 ÷ 3 works."], tools=[MC(3)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we find all the factors of 7 and 8.", steps=["Build 7: only 1 row of 7.", "Build 8: 1 row of 8, or 2 rows of 4.", "7 has 2 factors: prime.", "8 has 4 factors: composite."], tools=[ARR(1, 7), ARR(2, 4)]),
+        dict(intro="In this problem we look at 1 and 2.", steps=["1 has 1 factor: not prime.", "2 has 2 factors, 1 and 2: prime.", "2 is the only even prime."], tools=[ARR(1, 2)]),
+        dict(intro="In this problem we use a sieve to find primes.", steps=["Cross out 1.", "Ring 2. Cross out its multiples.", "Ring 3, then 5. Cross out their multiples.", "The numbers left are prime."], tools=[HUN(window=[1, 30])]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we test if 9 is prime.", steps=["Rectangles: 1 × 9 and 3 × 3.", "Factors: 1, 3, 9.", "More than 2: composite."], tools=[ARR(3, 3)]),
+        dict(intro="In this problem we check a sentence about primes.", point="2 is prime and even, so the sentence is false.",
+             steps=["Factors of 2: 1 and 2.", "Exactly 2 factors: prime.", "2 is even: circle False."], tools=[ARR(1, 2)]),
+        dict(intro="In this problem we make a factor tree for 24.", steps=["24 = 4 × 6.", "4 = 2 × 2.", "6 = 2 × 3.", "Ring the primes: 2 × 2 × 2 × 3."], tools=[ARR(4, 6)]),
+        dict(intro="In this problem we test 57 with a rule.", steps=["5 + 7 = 12.", "12 is in the 3 times table.", "57 = 3 × 19: not prime."], tools=[MC(3)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we circle the primes up to 7.", tools=[HUN(window=[1, 10])]),
+        dict(intro="In this problem we circle the primes in a list.", tools=[HUN(window=[1, 40])]),
+        dict(intro="In this problem we list the factors of 13.", tools=[ARR(1, 13)]),
+        dict(intro="In this problem we write primes and composites.", point="★★ Prime: exactly 2 factors. Composite: more than 2 factors. Any 5 of each.",
+             steps="1. Prime: 2, 3, 5, 7, 11. 2. Composite: 4, 6, 8, 9, 10. 3. Check each: count the factors.",
+             tell="“Use the sieve. 1 is neither prime nor composite.”", ell="Frame: “___ is prime because it has 2 factors.”",
+             tier2="Hundred square with the primes ringed from the I Do.",
+             watch="Writing 1 as prime, or 9 as prime (odd). Response: “List the factors. How many?”", tools=[HUN(window=[1, 30])]),
+        dict(intro="In this problem we sieve 31 to 50.", tools=[HUN(window=[31, 50])]),
+        dict(intro="In this problem we make a factor tree for 45.", tools=[ARR(5, 9)]),
+        dict(intro="In this problem we check Tiny's idea about 87.", tools=[MC(3)]),
+        dict(intro="In this problem we find 2 primes that add to 30.", tools=[HUN(window=[1, 30])]),
+    ],
+    "exit": [
+        dict(intro="In this problem we explain if 2 is prime.", steps=["Factors of 2: 1 and 2.", "Exactly 2 factors: prime."]),
+        dict(intro="In this problem we find the prime factors of 30.", steps=["30 = 2 × 15.", "15 = 3 × 5.", "30 = 2 × 3 × 5."]),
+    ],
+}, WARM4, "In this lesson we will find prime numbers. A prime number has exactly 2 factors: 1 and itself.",
+   "Multiplication chart for boxes 1 and 2; place value chart for box 3; grid paper for box 4.",
+   learn=dict(intro="In this part we learn 3 words: factor, prime, composite.",
+              point="A prime makes only one rectangle (1 row), because its only factors are 1 and itself."))
+big_boxes(L)
+done(L)
