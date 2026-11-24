@@ -1,0 +1,451 @@
+"""Student sheet PDF without Chrome: WeasyPrint does the layout and the printing.
+
+    python3 render_sheet_weasy.py OUT_DIR [LESSON_ID ...]     # writes <id>.pdf and <id>.json
+    build_pdf(L, pdf_path) -> {map, pages, youdoPage, level, overflow}   (same report as print_sheet.js)
+
+It takes the page from render_sheet2.build_html(L) (blocks, CSS) and does in Python what PAGINATE_JS does in Chrome:
+  1. measure every block 188 mm wide as WeasyPrint lays it out (level 0; page 1 with t1, t2, t3 only while it is
+     too tall; levels 1 and 2 only when level 0 needs more than 4 pages),
+  2. pack the blocks onto A4 pages exactly as pack() does (fewest pages, at most 6 practice problems a page,
+     data-newpage blocks start a page, page 1 tightened with t1 / t2 / t3 when too tall),
+  3. lay out the real pages with .pbody.fill: each .blk.grow gets its height plus an equal share of the room left
+     (Chrome's flex column, worked out here), so the problems stretch to fill each page,
+  4. grow each picture in .cell .vis / .remember .vis to fill its box (keeping its shape), lay out again,
+  5. print the PDF and report where every [data-q] problem sits on its page (for the lesson player's guide).
+Nothing in render_sheet2.py changes: the CSS and blocks are read from build_html each time. Where WeasyPrint lays
+out differently from Chrome, this file adds CSS (EXTRA_CSS, _row_css), rewrites the HTML (_chrome_borders,
+_paint_order) or adjusts WeasyPrint while a sheet is laid out (_patched): see the notes there.
+"""
+import os, re, sys, json, time, contextlib
+from urllib.parse import urlparse, unquote
+B = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, B)
+import render_sheet2 as R2
+from weasyprint import HTML
+from weasyprint.text.fonts import FontConfiguration
+
+PX_PER_MM = 96 / 25.4
+
+
+# WeasyPrint keeps the given height of a flex container even when its min-height is larger (Chrome, like the CSS spec,
+# uses the min-height: e.g. ".checkrow .cell .vis { height: 24mm }" with the part-whole ":has(svg[data-write])" min-height).
+# Clamp it. (Both changes apply only while this file lays out a sheet.)
+from weasyprint.layout import block as _wblock, inline as _winline, flex as _wflex
+from weasyprint.text import line_break as _wlb
+_FLEX_LAYOUT = _wflex.flex_layout
+_FIRST_LINE_METRICS = _wlb.first_line_metrics
+
+
+def _first_line_metrics_chrome(*args, **kw):
+    """line-height: normal as Chrome has it: the font's ascent and descent are each rounded to whole pixels
+    (Andika 10.5pt: 17 + 5 = 22 px, where WeasyPrint keeps 22.56 px). Over a sheet that adds up to millimetres."""
+    layout, length, resume_at, width, height, baseline = _FIRST_LINE_METRICS(*args, **kw)
+    style = args[5] if len(args) > 5 else kw.get('style')
+    if style is not None and style['line_height'] == 'normal' and height:
+        asc = round(baseline); height = asc + round(height - baseline); baseline = asc
+    return layout, length, resume_at, width, height, baseline
+
+
+def _flex_layout_min_height(context, box, *args, **kw):
+    h, mn, mx = box.height, getattr(box, 'min_height', 0), getattr(box, 'max_height', None)
+    if isinstance(h, (int, float)) and isinstance(mn, (int, float)):
+        if isinstance(mx, (int, float)): h = min(h, mx)
+        box.height = max(h, mn)
+    return _FLEX_LAYOUT(context, box, *args, **kw)
+
+
+@contextlib.contextmanager
+def _patched():
+    mods = (_wblock, _winline, _wflex)
+    for m in mods: m.flex_layout = _flex_layout_min_height
+    _wlb.first_line_metrics = _first_line_metrics_chrome
+    try: yield
+    finally:
+        for m in mods: m.flex_layout = _FLEX_LAYOUT
+        _wlb.first_line_metrics = _FIRST_LINE_METRICS
+
+
+def _render(html, fc):
+    with _patched():
+        return HTML(string=html, base_url=B).render(font_config=fc)
+
+# WeasyPrint-only additions (the sheet CSS itself stays in render_sheet2.py)
+EXTRA_CSS = """
+@page { size: A4; margin: 0; }
+@page tall { size: 210mm 6000mm; margin: 0; }
+.mwrap { page: tall; break-after: page; }
+.mwrap > .pbody { width: 188mm; display: block; }
+.pbody > .blk:not(.grow) { display: flow-root; }
+/* the page and its body are plain blocks here: build_pdf works out each block's height itself (as Chrome's flex
+   column would), which keeps WeasyPrint from laying the nested flex boxes out again and again */
+.page { display: block; break-inside: avoid; }
+.page > .pbody { display: block; overflow: visible; position: absolute; left: 11mm; right: 11mm; }
+.page > .pfoot { position: absolute; left: 11mm; right: 11mm; bottom: 7mm; }
+/* (absolute: WeasyPrint then never moves the footer or an overflowing body onto a page of its own; Chrome clips them) */
+.phead { display: flow-root; }
+.gridpad { background-repeat: repeat; }
+/* WeasyPrint works out min-height: auto of an item in a flex column at the item's max-content width; for a flex row
+   of growing items (the ★ / ★★ heads) that makes each head wrap and doubles its height. Chrome uses the real width. */
+.whead { min-height: 0; }
+/* the pages are planned here, so a break rule left in the sheet CSS (".p1 { page-break-after: always }" from the
+   older sheet style) must not split a page: in WeasyPrint it would push the rest of the page onto a new sheet. */
+.blk, .blk * { break-before: auto !important; break-after: auto !important; break-inside: auto !important; }
+"""
+
+
+def _decl(css, sel, prop, default):
+    """Value of prop in the last rule for exactly this selector (render_sheet2's CSS), or default."""
+    vals = re.findall(r'(?:^|[}\s])' + re.escape(sel) + r'\s*\{[^}]*?\b' + re.escape(prop) + r'\s*:\s*([^;}]+)', css)
+    return vals[-1].strip() if vals else default
+
+
+def _row_css(css):
+    """WeasyPrint lays out the inside of a flex column that is itself an item of a flex row at the row's full width
+    (so wrapped text gets the height of one line). Problem cells (.row > .cell, flex 1 1 0) and the picture and
+    work sides of a wide problem (.pw) get the definite width that flex gives them in Chrome, which avoids that."""
+    gap = _decl(css, '.row', 'gap', '3mm').split()[-1]
+    out = '.row > *:only-child { width: 100%; }\n'
+    for n in (2, 3, 4):
+        out += (f'.row > *:first-child:nth-last-child({n}), .row > *:first-child:nth-last-child({n}) ~ * '
+                f'{{ width: calc((100% - {n - 1} * {gap}) / {n}); }}\n')
+    pgap = _decl(css, '.pw', 'gap', '4mm').split()[-1]
+    gv = float(_decl(css, '.pw > .vis', 'flex', '1.3 1 0').split()[0])
+    gw = float(_decl(css, '.pw > .pwork', 'flex', '1 1 0').split()[0])
+    out += (f'.pw > .vis {{ width: calc((100% - {pgap}) * {gv / (gv + gw):.5f}); }} '
+            f'.pw > .pwork {{ width: calc((100% - {pgap}) * {gw / (gv + gw):.5f}); }}\n')
+    return out
+
+
+# ---------------------------------------------------------------- reading build_html
+def _between(s, start, end):
+    i = s.index(start) + len(start)
+    return s[i:s.index(end, i)]
+
+
+def _top_divs(s):
+    """Split a string of sibling <div>...</div> elements (balanced) into a list."""
+    out, depth, start = [], 0, None
+    for m in re.finditer(r'<div\b[^>]*>|</div\s*>', s):
+        if m.group().startswith('<div'):
+            if depth == 0: start = m.start()
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0: out.append(s[start:m.end()])
+    return out
+
+
+BORDER_RE = re.compile(r'(\bborder(?:-(?:top|right|bottom|left))?(?:-width)?\s*:)([^;}"]*)')
+LEN_RE = re.compile(r'(?<![\w.#-])(\d*\.?\d+)(px|mm)\b')
+
+
+def _chrome_borders(s):
+    """Chrome draws border widths in whole pixels (1.5px -> 1px, 2.5px -> 2px, 0.3mm -> 1px); WeasyPrint keeps them as
+    given, which makes every bordered box a little taller. Snap them the same way in CSS and style attributes."""
+    def snap(m):
+        px = float(m.group(1)) * (PX_PER_MM if m.group(2) == 'mm' else 1)
+        return f'{1 if 0 < px < 1 else int(px + 1e-6)}px'
+    return BORDER_RE.sub(lambda m: m.group(1) + LEN_RE.sub(snap, m.group(2)), s)
+
+
+PAINT_ORDER_RE = re.compile(r'<text\b([^>]*?)\s*(?:paint-order="stroke(?: fill)?(?: markers)?"|style="paint-order:\s*stroke[^"]*")([^>]*)>(.*?)</text>', re.S)
+
+
+def _paint_order(s):
+    """WeasyPrint ignores paint-order, so a label drawn with a white outline under it (paint-order="stroke") gets its
+    letters painted over by the outline. Draw it as two texts: the outline first, then the letters without a stroke."""
+    def two(m):
+        attrs = m.group(1) + m.group(2)
+        plain = re.sub(r'\s(?:stroke|stroke-width|stroke-linejoin|stroke-linecap|stroke-opacity)="[^"]*"', '', attrs)
+        return f'<text{attrs}>{m.group(3)}</text><text{plain}>{m.group(3)}</text>'
+    return PAINT_ORDER_RE.sub(two, s)
+
+
+def _parts(L):
+    h = _paint_order(_chrome_borders(R2.build_html(L)))
+    css = _between(h, '<style>', '</style>')
+    # body[data-level] -> div[data-level] (same specificity), so one layout can hold every level
+    css = css.replace('body[data-level=', 'div[data-level=')
+    css += _row_css(css)
+    head = _between(h, '<template id="headTpl">', '</template>')
+    foot = _between(h, '<template id="footTpl">', '</template>')
+    pool = h[h.index('<div id="pool">') + len('<div id="pool">'):h.rindex('</div><script>')]
+    blocks = _top_divs(pool)
+    k = [0]
+    def tag(m):                                     # every picture gets an id, so its size can be set later
+        k[0] += 1; return f'{m.group(1)} data-wp="{k[0]}"'
+    blocks = [re.sub(r'(<(?:svg|img))\b', tag, b) for b in blocks]
+    blocks = [b.replace('<div ', f'<div data-bi="{i}" ', 1) for i, b in enumerate(blocks)]
+    return css, head, foot, blocks
+
+
+def _add_class(block, cls):
+    if not cls: return block
+    return re.sub(r'class="blk ', f'class="blk {cls} ', block, count=1)
+
+
+def _doc(css, body):
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{EXTRA_CSS}</style></head><body>{body}</body></html>'
+
+
+def _page(head, foot, inner, pn='', fill=False):
+    return (f'<div class="page"><div class="phead">{head}</div><div class="pbody{" fill" if fill else ""}">{inner}</div>'
+            f'<div class="pfoot">{foot}<span class="pn">{pn}</span></div></div>')
+
+
+# ---------------------------------------------------------------- box tree helpers
+def _classes(el):
+    return (el.get('class') or '').split() if el is not None else []
+
+
+def _walk(box, anc=()):
+    """Yield (box, ancestor elements) for every box that has its own element."""
+    el = getattr(box, 'element', None)
+    yield box, anc
+    if el is not None and (not anc or anc[-1] is not el): anc = anc + (el,)
+    for c in getattr(box, 'children', None) or []:
+        yield from _walk(c, anc)
+
+
+def _first_boxes(page_box):
+    """First box of each element (by id) in a page, in tree order."""
+    seen, out = set(), []
+    for b, anc in _walk(page_box):
+        el = getattr(b, 'element', None)
+        if el is None or id(el) in seen or not hasattr(b, 'border_height'): continue
+        if type(b).__name__ in ('TextBox', 'LineBox'): continue
+        seen.add(id(el)); out.append((b, el, anc))
+    return out
+
+
+def _bottom(box):
+    """Lowest edge of a box and everything inside it (like scrollHeight)."""
+    y = box.position_y + box.margin_height()
+    for c in getattr(box, 'children', None) or []:
+        if hasattr(c, 'margin_height'): y = max(y, _bottom(c))
+    return y
+
+
+# ---------------------------------------------------------------- 1. measure
+T_STEPS = ['', 't1', 't1 t2', 't1 t2 t3']
+PAGE_CONTENT = (296.5 - 9 - 7) * PX_PER_MM          # .page height less its padding
+
+
+class Measure:
+    """Heights of the blocks (margin box, as flex items of .pbody: 188 mm wide) at each level, page 1 at each tightening."""
+    def __init__(self, css, head, foot, blocks, fc):
+        self.css, self.head, self.foot, self.blocks, self.fc = css, head, foot, blocks, fc
+        self.p1 = next((i for i, b in enumerate(blocks) if re.match(r'<div[^>]*class="blk p1\b', b)), None)
+        self.H, self.nprob, self.cap = {}, {}, None
+
+    def run(self, wants, cap=False):
+        """wants: list of (level, t, block indexes); t is the page-1 tightening (used only for block p1)."""
+        secs = []
+        if cap: secs.append(f'<div data-level="0" data-m="cap">{_page(self.head, self.foot, "", "Page 1 of 1")}</div>')
+        for lv, t, idx in wants:
+            inner = ''.join(_add_class(self.blocks[i], t) if i == self.p1 else self.blocks[i] for i in idx)
+            secs.append(f'<div class="mwrap" data-level="{lv}" data-m="{lv}:{t}"><div class="pbody">{inner}</div></div>')
+        doc = _render(_doc(self.css, ''.join(secs)), self.fc)
+        for pg in doc.pages:
+            cur = None
+            for b, el, anc in _first_boxes(pg._page_box):
+                m = el.get('data-m')
+                if m: cur = m
+                cl = _classes(el)
+                if cur == 'cap':
+                    if 'phead' in cl: self.top = b.position_y + b.margin_height()
+                    if 'phead' in cl or 'pfoot' in cl:
+                        self.cap = (self.cap if self.cap is not None else PAGE_CONTENT) - b.margin_height()
+                    continue
+                bi = el.get('data-bi')
+                if bi is None or cur is None: continue
+                bi = int(bi); lv, t = cur.split(':')
+                self.H[(int(lv), t if bi == self.p1 else None, bi)] = b.margin_height()
+                if bi not in self.nprob:
+                    self.nprob[bi] = sum(1 for r in el.iter() if 'row' in _classes(r) and not {'warmrow', 'checkrow'} & set(_classes(r))
+                                         for c in r if 'cell' in _classes(c))
+
+    def height(self, lv, t):
+        return lambda j: self.H[(lv, t if j == self.p1 else None, j)]
+
+
+# ---------------------------------------------------------------- 2. pack (PAGINATE_JS pack())
+def _pack(blocks, height, nprob, cap):
+    pages = [[]]
+    for i, b in enumerate(blocks):
+        if re.match(r'<div[^>]*data-newpage="1"', b) and pages[-1]: pages.append([])
+        pages[-1].append(i)
+        fits = sum(height(j) for j in pages[-1]) <= cap + 1
+        if (not fits or sum(nprob[j] for j in pages[-1]) > 6) and len(pages[-1]) > 1:
+            pages[-1].pop(); pages.append([i])
+    over = [n + 1 for n, p in enumerate(pages) if sum(height(j) for j in p) > cap + 2]
+    return pages, len(pages) + (100 if over else 0), over
+
+
+def _plan(M):
+    """Same choices as PAGINATE_JS: tighten page 1 (t1, t2, t3) while it is too tall, then pack at level 0,
+    and try levels 1 and 2 only when level 0 needs more than 4 pages. Measures only what it needs."""
+    n = len(M.blocks); allb = list(range(n))
+    M.run([(0, '', allb)], cap=True)
+    t = ''
+    if M.p1 is not None:
+        for nxt in T_STEPS[1:]:
+            if M.H[(0, t, M.p1)] <= M.cap + 2: break
+            t = nxt
+            M.run([(0, t, [M.p1])])
+    best, (pages, bestN, over) = 0, _pack(M.blocks, M.height(0, t), M.nprob, M.cap)
+    for lv in (1, 2):
+        if bestN <= 4: break
+        M.run([(lv, t, allb)])
+        pg, nn, ov = _pack(M.blocks, M.height(lv, t), M.nprob, M.cap)
+        if nn < bestN: best, bestN, pages, over = lv, nn, pg, ov
+    return best, t, pages, over
+
+
+# ---------------------------------------------------------------- 3-5. lay out, grow pictures, print
+_AR = {}
+
+
+def _img_ar(src):
+    if src not in _AR:
+        try:
+            from PIL import Image
+            p = unquote(urlparse(src).path) if src.startswith('file:') else os.path.join(B, src)
+            with Image.open(p) as im: _AR[src] = (im.width or 1) / (im.height or 1)
+        except Exception:
+            _AR[src] = None
+    return _AR[src]
+
+
+def _fill(M, pages, level, t):
+    """Chrome's flex column with .fill: every .blk.grow gets its height plus an equal share of the room left."""
+    h = M.height(level, t); out = {}
+    for pg in pages:
+        grow = [j for j in pg if re.match(r'<div[^>]*class="blk[^"]*\bgrow\b', M.blocks[j])]
+        free = M.cap - sum(h(j) for j in pg)
+        for j in grow: out[j] = h(j) + max(0, free) / len(grow)
+    return out
+
+
+def _final_html(M, pages, level, t, heights, sizes=None):
+    n = len(pages)
+    def blk(j):
+        b = _add_class(M.blocks[j], t) if j == M.p1 else M.blocks[j]
+        if j in heights: b = b.replace('<div ', f'<div style="height:{heights[j]:.3f}px" ', 1)
+        return b
+    body = ''.join(_page(M.head, M.foot, ''.join(blk(j) for j in pg), f'Page {i + 1} of {n}', fill=True)
+                   for i, pg in enumerate(pages))
+    body = body.replace('<div class="pbody fill">', f'<div class="pbody fill" style="height:{M.cap:.3f}px;top:{M.top:.3f}px">')
+    html = _doc(M.css, f'<div id="pages" data-level="{level}">{body}</div>')
+    if sizes:
+        def setsize(m):
+            k = m.group(2)
+            if k not in sizes: return m.group(0)
+            w, h = sizes[k]
+            st = f'max-height:none !important;max-width:none !important;width:{w:.3f}px;height:{h:.3f}px;'
+            tag = m.group(0)
+            if re.search(r'\sstyle="', tag): return re.sub(r'\sstyle="', f' style="{st}', tag, count=1)
+            return tag.replace(f'data-wp="{k}"', f'data-wp="{k}" style="{st}"', 1)
+        html = re.sub(r'<(svg|img)\b[^>]*?data-wp="(\d+)"[^>]*>', setsize, html)
+    return html
+
+
+def _picture_sizes(doc):
+    sizes = {}
+    for pg in doc.pages:
+        for b, el, anc in _first_boxes(pg._page_box):
+            if 'vis' not in _classes(el): continue
+            if not any({'cell', 'remember'} & set(_classes(a)) for a in anc): continue
+            kids = [c for c in el if isinstance(c.tag, str) and (c.tag == 'img' or c.tag.endswith('svg'))]
+            if not kids: continue
+            room, w = b.padding_height() - 6, b.padding_width() - 6
+            boxes = {id(x.element): x for x, _ in _walk(b) if getattr(x, 'element', None) is not None}
+            for c in kids:
+                k = c.get('data-wp')
+                if k is None: continue
+                ar = None
+                if c.tag == 'img': ar = _img_ar(c.get('src') or '')
+                else:
+                    vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
+                    if len(vb) == 4 and vb[3]: ar = vb[2] / vb[3]
+                if not ar:
+                    cb = boxes.get(id(c))
+                    ar = (cb.width or 1) / (cb.height or 1) if cb is not None and cb.height else 1
+                h = max(20, min(room, w / ar))
+                sizes[k] = (h * ar, h)
+    return sizes
+
+
+def _report(doc, level):
+    out_map, over, yd = [], [], 0
+    for pi, pg in enumerate(doc.pages):
+        fb = _first_boxes(pg._page_box)
+        page = next((b for b, el, _ in fb if 'page' in _classes(el)), None)
+        if page is None: continue
+        px, py, pw, ph = page.border_box_x(), page.border_box_y(), page.border_width(), page.border_height()
+        for b, el, _ in fb:
+            cl = _classes(el)
+            if 'pbody' in cl:
+                if _bottom(b) - b.content_box_y() > b.height + 2: over.append(pi + 1)
+            if 'sec-youdo' in cl and not yd: yd = pi + 1
+            q = el.get('data-q')
+            if q is not None:
+                x, y = b.border_box_x(), b.border_box_y()
+                out_map.append({'q': q, 'p': pi, 't': round((y - py) / ph, 4), 'b': round((y + b.border_height() - py) / ph, 4),
+                                'l': round((x - px) / pw, 4), 'r': round((x + b.border_width() - px) / pw, 4)})
+    return {'map': out_map, 'pages': len(doc.pages), 'youdoPage': yd, 'level': level, 'overflow': over}
+
+
+def build_pdf(L, pdf_path):
+    """Print the student sheet for lesson L to pdf_path with WeasyPrint. Returns the print_sheet.js report:
+    {map, pages, youdoPage, level, overflow}."""
+    fc = FontConfiguration()
+    M = Measure(*_parts(L), fc)
+    level, t, pages, over0 = _plan(M)
+    heights = _fill(M, pages, level, t)
+    doc = _render(_final_html(M, pages, level, t, heights), fc)
+    sizes = _picture_sizes(doc)
+    if sizes:
+        doc = _render(_final_html(M, pages, level, t, heights, sizes), fc)
+    rep = _report(doc, level); rep['p1'] = t
+    if len(doc.pages) != len(pages):              # a page broke in two: count it as overflow on the planned page
+        rep['overflow'] = sorted(set(rep['overflow']) | {len(pages)})
+    doc.write_pdf(pdf_path)
+    return rep
+
+
+def _one(args):
+    lid, out = args
+    from lessons import LESSONS
+    L = next(L for L in LESSONS if L['id'] == lid)
+    t0 = time.time()
+    try:
+        rep = build_pdf(L, os.path.join(out, f'{lid}.pdf'))
+    except Exception as e:                        # one broken lesson should not stop the others
+        return lid, L['grade'], None, f'{type(e).__name__}: {e}', time.time() - t0
+    json.dump(rep, open(os.path.join(out, f'{lid}.json'), 'w'))
+    return lid, L['grade'], rep, None, time.time() - t0
+
+
+if __name__ == '__main__':
+    # python3 render_sheet_weasy.py OUT_DIR [-j N] [LESSON_ID ...]
+    args = sys.argv[1:]
+    jobs = 1
+    if '-j' in args:
+        k = args.index('-j'); jobs = int(args[k + 1]); del args[k:k + 2]
+    out = args[0] if args else os.path.join(B, 'out')
+    os.makedirs(out, exist_ok=True)
+    from lessons import LESSONS
+    want = set(args[1:])
+    ids = [L['id'] for L in LESSONS if not want or L['id'] in want]
+    t0 = time.time()
+    if jobs > 1:
+        import multiprocessing as mp
+        pool = mp.Pool(jobs); it = pool.imap_unordered(_one, [(i, out) for i in ids])
+    else:
+        it = map(_one, [(i, out) for i in ids])
+    for lid, grade, rep, err, dt in it:
+        if err: print(lid, grade, 'ERROR', err, flush=True); continue
+        print(lid, grade, 'pages', rep['pages'], 'level', rep['level'], 'youdo p', rep['youdoPage'],
+              'overflow', rep['overflow'], f'{dt:.1f}s', flush=True)
+    print(f'{len(ids)} sheets in {time.time() - t0:.0f}s', flush=True)

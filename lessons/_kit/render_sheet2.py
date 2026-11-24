@@ -175,6 +175,35 @@ CALC_RE = re.compile(r'(?<![\d,.$])' + NUM_RX + r'\s*[+\u2212-]\s*' + NUM_RX + r
 WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subtraction))\b[^.?=]*?(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d(?!\s*=\s*\d)', re.I)
 
 
+# Writing space by grade (spec: lessons/README.md "Writing space by grade"). Younger children write bigger, so every
+# writing area scales up from the Grade 4/5 size: answer boxes, writing lines, sentence-frame lines, grid squares,
+# drawing boxes and pictures students write on. The page-fit levels shrink from the grade's own size, not below it.
+GRADE_SCALE = {'Grade 5': 'g5', 'Grade 4': 'g4', 'Grade 3': 'g3', 'Grade 2': 'g2', 'Grade 1': 'g1', 'Kindergarten': 'gk', 'PK4': 'gpk'}
+GRADE_CSS = """
+body { --bw: 19mm; --bh: 15mm; --fl: 16.25mm; --wl: 15mm; --sqg: 7.5mm; --db: 50mm; --wsc: 1.25; --k: 1; }
+body.g3 { --bw: 21mm; --bh: 17mm; --fl: 18mm; --wl: 17mm; --sqg: 8.75mm; --db: 56mm; --wsc: 1.4; }
+body.g2 { --bw: 22.5mm; --bh: 18mm; --fl: 19.5mm; --wl: 18mm; --sqg: 9.5mm; --db: 60mm; --wsc: 1.5; }
+body.g1 { --bw: 24.5mm; --bh: 19.5mm; --fl: 21mm; --wl: 19.5mm; --sqg: 10mm; --db: 65mm; --wsc: 1.63; }
+body.gk { --bw: 26mm; --bh: 21mm; --fl: 22.5mm; --wl: 21mm; --sqg: 10.5mm; --db: 70mm; --wsc: 1.75; }
+body.gpk { --bw: 29mm; --bh: 24mm; --fl: 25mm; --wl: 24mm; --sqg: 11.25mm; --db: 78mm; --wsc: 1.88; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; }
+.p1.t2 .choices .ch { font-size: 17pt; padding: 0.2mm 3mm; } .p1.t3 .choices .ch { font-size: 15pt; padding: 0 2.5mm; margin: 0.3mm 1mm; } .p1.t3 .choices { margin: 1mm 0; } .p1.t3 .checkrow .big { font-size: 15pt; }
+.box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
+.box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
+.frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
+.frame { line-height: calc(var(--fl) * var(--k)); }
+.wline { height: calc(var(--wl) * var(--k)); }
+.cell .drawbox { min-height: calc(var(--db) * var(--k)); }
+.gridpad { --sq: calc(var(--sqg) * var(--k)); }
+.p1.t1 .gwrap .gridpad { --sq: calc(var(--sqg) * var(--k) - 1mm); }
+.cell .vis > svg[data-write] { max-height: calc(var(--pic) * var(--wsc) * var(--k)) !important; }
+.cell .vis:has(svg[data-write]) { min-height: calc(36mm * var(--wsc) * var(--k)) !important; }
+body[data-level="1"] .wline { height: calc(var(--wl) - 1mm); } body[data-level="1"] .frame { line-height: calc(var(--fl) - 1mm); }
+body[data-level="2"] .wline { height: calc(var(--wl) - 2mm); } body[data-level="2"] .frame { line-height: calc(var(--fl) - 2mm); }
+body[data-level="1"] .cell .drawbox { min-height: calc(var(--db) - 8mm); } body[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
+body[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: calc(30mm * var(--wsc)) !important; }
+"""
+
 # PK4: warm-up and check pictures are the whole task for 4-year-olds, so they get far more height
 PK_CSS = ('body.pk { --wpic: 26mm; } body.pk[data-level="1"] { --wpic: 22mm; } body.pk[data-level="2"] { --wpic: 18mm; }'
           ' body.pk .p1.t2 { --wpic: 18mm; } body.pk .p1.t3 { --wpic: 16mm; }')
@@ -340,9 +369,9 @@ def build_html(L):
     if 'learn' not in skip: blk(f'<div class="remember keep" data-q="learn"><div class="words">{chips}<div class="rule">Rule: {I["rule"]}</div>'
         f'<div class="stem">Say it: “{I["stem"]}”</div></div></div>' + L.get('support_p2', ''), newpage=True)
     # ---- I Do / We Do / You Do: the bar travels with the first row of its section
-    def section(bar, cells, per=2):
+    def section(bar, cells, per=2, newpage=False):
         rs = rows(cells, per)
-        blk(bar + rs[0], grow=True)
+        blk(bar + rs[0], grow=True, newpage=newpage)
         for r in rs[1:]: blk(r, grow=True)
     def plain(p, n):
         cls = 'cell full' if p.get('wide') else 'cell'
@@ -354,11 +383,13 @@ def build_html(L):
             [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'wedo-{i}') for i, p in enumerate(L['wedo'])])
     ys = L['youdo']
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
-            [_tag(_cell(p, i + 1, 'youdo', p['stars']), f'youdo-{i}') for i, p in enumerate(ys)])
+            [_tag(_cell(p, i + 1, 'youdo', p['stars']), f'youdo-{i}') for i, p in enumerate(ys)],
+            newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div><div class="row">{ex}</div>'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
-    pk = L.get('grade') == 'PK4'; pk_css = PK_CSS if pk else ''; pk_cls = ' class="pk"' if pk else ''
+    pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
+    pk_cls = f' class="{"pk " if pk else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
@@ -400,6 +431,9 @@ def build_draft_html(L, html_path):
 def build_pdf(L, pdf_path):
     if os.environ.get('NOCHROME'):
         return build_draft_html(L, os.path.join(os.path.dirname(pdf_path), 'sheet-draft.html'))
+    if not os.environ.get('SHEET_CHROME'):          # the built-in PDF builder (WeasyPrint, no Chrome); SHEET_CHROME=1 for print_sheet.js
+        import render_sheet_weasy
+        return render_sheet_weasy.build_pdf(L, pdf_path)
     with tempfile.NamedTemporaryFile('w', suffix='.html', dir=B, delete=False, encoding='utf-8') as f:
         f.write(build_html(L)); tmp = f.name
     try:

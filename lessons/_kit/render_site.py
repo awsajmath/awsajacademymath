@@ -78,7 +78,7 @@ def render(L):
 </html>
 '''
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
-    # student sheet: planned A4 pages, always full, 4 pages (5 only when needed), printed by Chrome
+    # student sheet: planned A4 pages, always full, 4 pages (5 only when needed), printed by the built-in builder (render_sheet_weasy.py)
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
