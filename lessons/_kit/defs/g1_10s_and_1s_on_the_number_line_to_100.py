@@ -3,8 +3,21 @@ Sources: WRM Y2 Autumn Block 1 Step 10 teaching slides, worksheet, answers and i
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: one big number line from one 10 to the next (or across a 10)
 with every 1 marked, write-in boxes under the marks and orange arrows."""
 import svg
-from lessons import SBOX, lines, yes_no, choices, _gd
-from defs._w07_g1 import nl, eq, eqs, trk, dot_mix, RED, BLUE
+import re
+from lessons import BOX, SBOX, coins_svg, lines, yes_no, choices, _gd as _gd0
+from defs._w07_g1 import nl, eq, eqs, trk, dot_mix, shape_row, RED, BLUE
+
+def _gd(**k):
+    """steps written as one "1. ... 2. ..." string become a list (one step per line in the guide)."""
+    st = k.get("steps")
+    if isinstance(st, str) and st.startswith("1. "):
+        parts, rest, n = [], st[3:], 2
+        while True:
+            m = re.search(rf"\s{n}\.\s+(?!\d\.\s)(?=\S)", rest)
+            if not m: break
+            parts.append(rest[:m.start()].strip()); rest = rest[m.end():]; n += 1
+        k["steps"] = parts + [rest.strip()]
+    return _gd0(**k)
 
 W = dict(W=700, fs=24)
 STEM = "It is between {S} and {S}. It is {B}."
@@ -30,9 +43,9 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([57, 58, 59, None], cell=50, h=48, fs=23)}</div>', a="60", slide="57, 58, 59, ___"),
-        dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(0, 100, 10, labels=[0, 50, 100], arrows=[(70, "")], W=460, fs=20)}</div> {SBOX}', a="70",
+        dict(q=f'What number is the arrow pointing to?<div class="vis">{nl(0, 100, 10, labels=[0, 50, 100], arrows=[(70, "")], W=460, fs=20)}</div><p class="frame">It is {BOX}</p>', a="70",
              slide="0 to 100 in 10s. What number is the arrow pointing to?"),
-        dict(q=f'How many intervals (gaps) from 30 to 40?<div class="vis">{nl(30, 40, 10, W=460, fs=20)}</div> {SBOX}', a="10", slide="How many intervals from 30 to 40?"),
+        dict(q=f'How many intervals (gaps) from 30 to 40?<div class="vis">{nl(30, 40, 10, W=460, fs=20)}</div><p class="frame">{BOX} intervals</p>', a="10", slide="How many intervals from 30 to 40?"),
     ],
     intro=dict(
         vocab=[("interval", "the gap between two marks"), ("start, end", "the first and last numbers"), ("count on", "keep counting in 1s")],
@@ -46,9 +59,6 @@ L = dict(
              notes="SAY: 'This line goes from 20 to 30. There are 10 intervals. Each one is worth 1.' DO: Finger on 22, count on: 23, 24. Then from 25: 26, 27, 28, 29. Check: the next mark is 30."),
         dict(prompt="What number is the arrow pointing to?", svg=nl(40, 50, 10, arrows=[(47, None)], **W), work=eq(STEM), a="Between 40 and 50. It is 47.",
              notes="THINK ALOUD: 'Start 40, end 50. Each interval is 1. The arrow is between 40 and 50. I start at 40 and count on: 41, 42 ... 47.' Touch every mark."),
-        dict(prompt="Complete the sentences.", svg=nl(12, 22, 10, **W),
-             work=eqs("The start is {S}. The end is {S}.", "There are {S} intervals.", "Each interval is worth {S}."), a="12, 22 · 10 intervals · 1",
-             notes="SAY: 'This line does not start at a 10.' ASK: 'What is the start? The end? How many intervals?' Count them: 10. 'From 12 to 22 in 10 jumps: each jump is 1.'"),
     ],
     wedo=[
         dict(prompt="What numbers are the arrows pointing to?", svg=nl(70, 80, 10, arrows=[(72, None), (78, None)], **W), work=eq("The arrows show {B} and {B}."), a="72 and 78",
@@ -94,13 +104,13 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the start and the end first. On a 30 to 40 line each interval is 1, not 10.</div>
 <h4>Key model</h4><p>One number line from one 10 to the next, every 1 marked. Then lines that do not start at a 10 (12 to 22).</p>
 <h4>Avoid</h4><p>Estimating a number with no mark (that is the next lesson). Lines in 10s from 0 to 100 (that was last week).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, time, data, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, count in 10s, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on across a 10: 57, 58, 59, 60.</li><li>Read a 0 to 100 line in 10s: 70.</li><li>Count the intervals from 30 to 40: 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say the start, the end and how many intervals, stop. Label a 0 to 100 line in 10s together first (the TA pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>start, end</b> = the first and last numbers</li><li><b>count on</b> = keep counting in 1s</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“Is each interval worth 10 or 1?”</li><li>“Which two 10s is it between? Count on in 1s from ___.”</li></ul>
 <h4>Routine</h4><p>Read start and end, say “each is 1”, find the two 10s, count on. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show 0 to 100 in 10s; ask what is inside 50 to 60.</li><li>Zoom in: ten 1s between two 10s.</li><li>Fill a line from 20 to 30.</li><li>Read an arrow: count on from the 10.</li><li>A line that starts at 12: say the stems.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show 0 to 100 in 10s; ask what is inside 50 to 60.</li><li>Zoom in: ten 1s between two 10s.</li><li>Fill a line from 20 to 30.</li><li>Read an arrow: count on from the 10.</li><li>Say it: a line can start at any number (We Do: 28 to 38, 45 to 55).</li></ol>
 <h4>Watch for</h4><ul><li><b>Reads each mark as 10:</b> “Start and end are 40 and 50. So each interval is 1.”</li><li><b>Labels the gap, not the mark:</b> “The number lives on the mark. Touch it and say it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the start, the end and the arrow; partner B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Tiny counts in 10s (58):</b> “Check the start and end first. 28 to 38 is 10 jumps of 1.”</li><li><b>Thinks every line starts at 0:</b> “Read the labels. This line starts at 45.”</li></ul>
@@ -109,77 +119,94 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Tiny until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The arrow is on 53. Shows: reads a 1s arrow between two 10s.</li><li>Fifty-nine: 4 marks after 55. Shows: places a number word on a line that does not start at a 10.</li></ul>
 <h4>Show call</h4><p>Show a 60 to 70 line in 1s and a 0 to 100 line in 10s, each with an arrow on the 4th mark: “What is each interval worth? Read the start and end first.” (64 and 40)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. Each interval is worth 1.” “It is between ___ and ___. It is ___.”</p><h4>Support</h4><p>A 100 square and a long number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the counters and touch-count.")
-L["learn_guide"] = _gd(point="Between two 10s there are ten 1s. Read the start and end, then count on in 1s.",
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow a 100 square and a number line.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: interval, start and end, count on.", point="Between two 10s there are ten 1s. Read the start and end, then count on in 1s.",
                        ell="Pre-teach 3 words only: interval, start / end, count on. Point to a gap: “interval”; to each end: “start”, “end”.",
                        student="“The start is 50. The end is 60. Each interval is worth 1.” Rehearse: choral, partner, on your own.",
                        tier2="Finger on each mark while counting. Keep a long 1s line on the desk.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on across a 10.", say="“57, 58, 59 ... what comes next?”", ell="Frame: “After 59 comes ___.”", tier2="Point along a 100 square.",
+    _gd(intro="In this problem we count on from 57.", point="Count on across a 10.", say="“57, 58, 59 ... what comes next?”", ell="Frame: “After 59 comes ___.”", tier2="Point along a 100 square.",
         watch="Writing 50. Response: “59, then a new ten: sixty.”"),
-    _gd(point="Read a 0 to 100 line in 10s (last week).", say="“Count the marks in 10s: 10, 20 ...”", ell="Count in 10s chorally, a finger on each mark.",
+    _gd(intro="In this problem we read a number line that counts in 10s.", point="Read a 0 to 100 line in 10s (last week).", say="“Count the marks in 10s: 10, 20 ...”", ell="Count in 10s chorally, a finger on each mark.",
         tier2="Write the missing 10s under the marks first.", watch="Writing 7. Response: “Each interval here is 10. Count in 10s.”",
         stuck="Gate: if the 10s line is not secure, label a 0 to 100 line in 10s together before the lesson."),
-    _gd(point="Count the intervals, not the marks.", say="“How many gaps from 30 to 40?”", ell="Teach “interval”: a gap. Frame: “There are ___ intervals.”",
+    _gd(intro="In this problem we count the intervals from 30 to 40.", point="Count the intervals, not the marks.", say="“How many gaps from 30 to 40?”", ell="Teach “interval”: a gap. Frame: “There are ___ intervals.”",
         tier2="Color each gap as you count it.", watch="Writing 11 (counted the marks). Response: “Count the gaps between the marks.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Fill a 1s line from one 10 to the next.", say="“From 20 to 30 there are ten 1s.”", student="“After 22 comes 23.”",
+    _gd(intro="In this problem we fill in a number line from 20 to 30.", point="Fill a 1s line from one 10 to the next.", say="“From 20 to 30 there are ten 1s.”", student="“After 22 comes 23.”",
         ell="Read each number aloud; students echo.", tier2="Students write on a printed line with a counter to move.",
         watch="Writing 30, 40 in the boxes (counting in 10s). Response: “Start 20, end 30. Each jump is 1.”"),
-    _gd(point="Read an arrow: find the two 10s, count on in 1s.", say="“Start at 40. Count on: 41, 42 ... 47.”", student="“It is between 40 and 50. It is 47.”",
+    _gd(intro="In this problem we read the number at the arrow.", point="Read an arrow: find the two 10s, count on in 1s.", say="“Start at 40. Count on: 41, 42 ... 47.”", student="“It is between 40 and 50. It is 47.”",
         ell="Point to 40, then to the arrow. Frame: “It is between ___ and ___.”", tier2="Touch each mark with a finger while counting.",
         watch="Saying 46 (counted from the wrong mark). Response: “40 is the start. The first jump lands on 41.”"),
-    _gd(point="A line can start at any number. Read the start and end first.", say="“The start is 12. The end is 22. How many intervals?”",
-        student="“There are 10 intervals. Each interval is worth 1.”", ell="Point to each word in the frame as you read it.",
-        tier2="Count the gaps with a pencil dot in each.", watch="Saying each interval is 10 (22 − 12). Response: “10 intervals share 10. Each is 1.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Read two arrows: count on from 70, or back from 80.", say="“Is 78 nearer to 70 or 80?”", student="“The arrows show 72 and 78.”",
+    _gd(intro="In this problem we read 2 arrows between 70 and 80.", point="Read two arrows: count on from 70, or back from 80.", say="“Is 78 nearer to 70 or 80?”", student="“The arrows show 72 and 78.”",
         ell="Teach “count back” with a hand moving left.", tier2="Cover one arrow while reading the other.",
         watch="Writing 82 for 72. Response: “Count on from 70: 71, 72.”"),
-    _gd(point="Tiny carries the 10s rule to a 1s line.", say="“Is each interval 10 or 1? How do you know?”", student="“Tiny is wrong. The arrow is on 31.”",
+    _gd(intro="In this problem we check Tiny. Tiny says the arrow is on 58.", point="Tiny carries the 10s rule to a 1s line.", say="“Is each interval 10 or 1? How do you know?”", student="“Tiny is wrong. The arrow is on 31.”",
         ell="Frame: “Tiny counted in 10s. Each interval is 1.”", tier2="Count on aloud with the class from 28.",
         watch="Agreeing with Tiny. Response: “The line ends at 38. Can 58 be on it?”"),
-    _gd(point="Fill a line that crosses a 10.", say="“Where is the 10 on this line?”", student="“After 49 comes 50.”",
+    _gd(intro="In this problem we fill in a number line that crosses 50.", point="Fill a line that crosses a 10.", say="“Where is the 10 on this line?”", student="“After 49 comes 50.”",
         ell="Partners: A says, B writes.", tier2="Give a 100 square to copy from.",
         watch="Writing 410 after 49. Response: “49, then a new ten: 50.”"),
-    _gd(point="Place a number word on a 1s line.", say="“Write the numeral first. Then find the two 10s.”", student="“68 is 2 before 70.”",
+    _gd(intro="In this problem we draw arrows for 61 and 68.", point="Place a number word on a 1s line.", say="“Write the numeral first. Then find the two 10s.”", student="“68 is 2 before 70.”",
         ell="Read the words together; match “sixty” to 60.", tier2="Label all the marks first, then draw the arrows.",
         watch="Arrow in a gap. Response: “The number lives on the mark.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Fill a 1s line from 30 to 40.", steps="1. Read start 30, end 40. 2. Each interval is 1. 3. Count on from 32: 33, 34. 4. Count on from 35 to 39.",
+    _gd(intro="In this problem we fill in a number line from 30 to 40.", point="Fill a 1s line from 30 to 40.", steps="1. Read start 30, end 40. 2. Each interval is 1. 3. Count on from 32: 33, 34. 4. Count on from 35 to 39.",
         tell="“Your last box must be 1 less than 40.”", ell="Read the given numbers aloud first.", tier2="Use a 100 square row 31 to 40.",
         watch="Writing 50, 60. Response: “Start 30, end 40. Count in 1s.”"),
-    _gd(point="Read an arrow between 80 and 90.", steps="1. Start 80, end 90. 2. Each interval is 1. 3. Count on from 80 to the arrow: 81, 82, 83.",
+    _gd(intro="In this problem we read the arrow between 80 and 90.", point="Read an arrow between 80 and 90.", steps="1. Start 80, end 90. 2. Each interval is 1. 3. Count on from 80 to the arrow: 81, 82, 83.",
         tell="“Count the jumps, not the marks: the first jump lands on 81.”", ell="Frame: “It is between 80 and 90. It is ___.”",
         tier2="Touch each mark with a pencil.", watch="Writing 84. Response: “Do not count 80. Start counting at 81.”"),
-    _gd(point="Read an arrow between 10 and 20.", steps="1. Start 10, end 20. 2. Is it nearer 10 or 20? 3. Count back from 20: 19, 18, 17, 16.",
+    _gd(intro="In this problem we read the arrow between 10 and 20.", point="Read an arrow between 10 and 20.", steps="1. Start 10, end 20. 2. Is it nearer 10 or 20? 3. Count back from 20: 19, 18, 17, 16.",
         tell="“Near the end? Count back from 20.”", ell="Gesture back for “count back”.", tier2="Label the marks under the line first.",
         watch="Writing 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
-    _gd(point="★★ A line that does not start at a 10.", steps="1. Read the numbers you have. 2. Count on from 35: 36, 37, 38. 3. 39 is there. 4. Count on from 39 to 43.",
+    _gd(intro="In this problem we fill in a number line from 34 to 44.", point="★★ A line that does not start at a 10.", steps="1. Read the numbers you have. 2. Count on from 35: 36, 37, 38. 3. 39 is there. 4. Count on from 39 to 43.",
         tell="“The 10 is inside the line. After 39 comes 40.”", ell="Read the line aloud with a partner.", tier2="Give a 100 square row to copy.",
         watch="Writing 310 after 39. Response: “39, then a new ten: 40.”"),
-    _gd(point="★★ Place numbers: count on from the start.", steps="1. Start 24, end 34. 2. 25 is 1 jump. 3. 29 is 5 jumps. 4. 30 is 6 jumps.",
+    _gd(intro="In this problem we draw arrows for 25, 29 and 30.", point="★★ Place numbers: count on from the start.", steps="1. Start 24, end 34. 2. 25 is 1 jump. 3. 29 is 5 jumps. 4. 30 is 6 jumps.",
         tell="“Write the number above each arrow.”", ell="Frame: “25 is ___ marks after 24.”", tier2="Label every mark lightly first.",
         watch="Putting 30 at the end (thinks lines end on a 10). Response: “The end is 34. Find 30 inside.”"),
-    _gd(point="★★ Read two arrows near 100.", steps="1. Start 90, end 100. 2. First arrow: 1 jump, 91. 3. Second arrow: count back from 100, 99, 98, 97, 96.",
+    _gd(intro="In this problem we read 2 arrows between 90 and 100.", point="★★ Read two arrows near 100.", steps="1. Start 90, end 100. 2. First arrow: 1 jump, 91. 3. Second arrow: count back from 100, 99, 98, 97, 96.",
         tell="“Near 100? Count back.”", ell="Frame: “The arrows show ___ and ___.”", tier2="Cover one arrow at a time.",
         watch="Writing 910. Response: “Ninety-one: 9 tens and 1 one, 91.”"),
-    _gd(point="★★★ Spot the 10s mistake.", steps="1. Start 15, end 25. 2. Each interval is 1. 3. Count on: 16, 17, 18.",
+    _gd(intro="In this problem we check Tiny. Tiny says the arrow is on 45.", point="★★★ Spot the 10s mistake.", steps="1. Start 15, end 25. 2. Each interval is 1. 3. Count on: 16, 17, 18.",
         tell="“Can 45 be on a line that ends at 25?”", ell="Frame: “Tiny is not correct. The arrow is on ___.”", tier2="Count on aloud with a partner.",
         watch="Agreeing with Tiny. Response: “Read the end. Is 45 more than 25?”", reveals="Checks the start and end before reading. Skip if overloaded."),
-    _gd(point="★★★ Place number words.", steps="1. Write the numerals: 80, 83, 87. 2. Start 78: 80 is 2 jumps. 3. 83 is 5 jumps. 4. 87 is 1 before 88.",
+    _gd(intro="In this problem we draw arrows for 80, 83 and 87.", point="★★★ Place number words.", steps="1. Write the numerals: 80, 83, 87. 2. Start 78: 80 is 2 jumps. 3. 83 is 5 jumps. 4. 87 is 1 before 88.",
         tell="“Write the numerals before you draw.”", ell="Read the words together; underline “eighty”.", tier2="Label every mark first.",
         watch="Arrow for 83 on 88 (reads “eighty” as the end). Response: “Eighty-three: 8 tens 3 ones.”", reveals="Reads number words and places them. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Read a 1s arrow between two 10s.", reveals="53. Counts on from 50 in 1s.", ell="Read the task aloud once.",
+    _gd(intro="In this problem we read the arrow between 50 and 60.", point="Read a 1s arrow between two 10s.", reveals="53. Counts on from 50 in 1s.", ell="Read the task aloud once.",
         tier2="No prompting; a finger to touch the marks is fine.", watch="Writing 80 (counted in 10s). Note it; do not correct during the exit ticket."),
-    _gd(point="Place a number word on a line that does not start at a 10.", reveals="59 drawn 4 marks after 55; between 50 and 60.",
+    _gd(intro="In this problem we draw an arrow for 59.", point="Place a number word on a line that does not start at a 10.", reveals="59 drawn 4 marks after 55; between 50 and 60.",
         ell="Read “fifty-nine” aloud once.", tier2="Read aloud; no other help.", watch="Arrow on 65 or 60. Note it for tomorrow's estimating lesson."),
 ]): p["guide"] = g
+
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+# when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.
+L["warm4"] = [
+    dict(q=f'Circle the shape with 3 sides.<div class="vis">{shape_row(["square", "triangle", "circle"], s=70)}</div>', a="the triangle (in the middle)",
+         slide="Circle the shape with 3 sides.", strand="Shape", when="last term", calc=False),
+    dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", strand="Add", when="fluency", calc=True),
+    dict(q=f'Count in 10s.<div class="vis">{trk([30, 40, 50, None], cell=62, h=56, fs=26)}</div>', a="60", slide="Count in 10s: 30, 40, 50, ___",
+         strand="Count in 10s", when="last week", calc=False),
+    dict(q=f'How much money?{coins_svg([10, 5, 1, 1], grade="Grade 1")}<p class="frame">{BOX} dh</p>', a="17 dh", slide="How much money? 10 dh, 5 dh, 1 dh, 1 dh.",
+         strand="Money", when="last month", calc=False),
+]
+for k in ("ido", "wedo", "youdo"):        # every number line here needs the whole width of the page
+    for p in L[k]:
+        p["wide"] = True
+L["student_intro"] = "In this lesson we will read numbers on a number line. Each interval is worth 1."
