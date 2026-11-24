@@ -189,3 +189,6 @@ finish(L, {
              watch="Circling False. Note it for tomorrow.", reveals="Knows an interval is the unit fraction."),
     ],
 })
+
+from defs._yb20 import no_slash  # noqa: E402
+no_slash(L)

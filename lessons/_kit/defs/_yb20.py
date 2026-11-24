@@ -312,3 +312,57 @@ def notes(vals, w=120, h=62):
               + _txt(x + w / 2, 4 + h / 2 + 9, f"QR {v}", 24))
         x += w + 12
     return svg._svg(x - 8, h + 8, b)
+
+
+# ---------------------------------------------------------------- no slash fractions in plain-text teacher notes
+_DEN = {2: ("half", "halves"), 3: ("third", "thirds"), 4: ("quarter", "quarters"), 5: ("fifth", "fifths"), 6: ("sixth", "sixths"),
+        7: ("seventh", "sevenths"), 8: ("eighth", "eighths"), 9: ("ninth", "ninths"), 10: ("tenth", "tenths"),
+        11: ("eleventh", "elevenths"), 12: ("twelfth", "twelfths"), 1: ("whole", "wholes")}
+_FRW = re.compile(r'(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])')
+
+
+def fwords(t, four="quarter"):
+    """'3/5' -> '3 fifths', '1 2/4' -> '1 and 2 quarters' in the TEXT of html (tags and attributes untouched).
+    The slide notes are plain text, so a teacher reads the fraction in words there (the sheet and the guide panel
+    stack written fractions)."""
+    den = {**_DEN, **({4: ("fourth", "fourths")} if four == "fourth" else {})}
+    def one(m):
+        w, n, d = m.group(1), int(m.group(2)), int(m.group(3))
+        nm = den.get(d, (f"{d}th", f"{d}ths"))[0 if n == 1 else 1]
+        return f"{w} and {n} {nm}" if w else f"{n} {nm}"
+    out, i = [], 0
+    for m in re.finditer(r'<[^>]+>', t):
+        out.append(_FRW.sub(one, t[i:m.start()])); out.append(m.group(0)); i = m.end()
+    out.append(_FRW.sub(one, t[i:]))
+    return "".join(out)
+
+
+def fstack(t):
+    """'3/5' in the TEXT of html (not inside <svg>) -> a stacked fraction (the same markup as render_html.frac_html)."""
+    def one(m):
+        w = f'<span class="mixw">{m.group(1)}</span>' if m.group(1) else ""
+        return f'{w}<span class="sfrac"><span class="fn">{m.group(2)}</span><span class="fd">{m.group(3)}</span></span>'
+    out, i = [], 0
+    for m in re.finditer(r'<svg\b.*?</svg>|<[^>]+>', t, re.S):
+        out.append(_FRW.sub(one, t[i:m.start()])); out.append(m.group(0)); i = m.end()
+    out.append(_FRW.sub(one, t[i:]))
+    return "".join(out)
+
+
+def no_slash(L, four="quarter"):
+    """Call last in a lesson def: teacher notes and key-word meanings get fractions in words; warm-up and check
+    HTML gets stacked fractions (those strings reach the slides page unstacked)."""
+    for sec in ("prereq", "ido", "wedo", "youdo", "exit"):
+        for p in L.get(sec, []):
+            for k in ("guide", "notes", "slide"):
+                if isinstance(p.get(k), str): p[k] = fwords(p[k], four)
+            if sec == "prereq" and isinstance(p.get("q"), str): p["q"] = fstack(p["q"])
+            if sec == "exit" and isinstance(p.get("a"), str): p["a"] = fwords(p["a"], four)
+    for w in L.get("warm4", []):
+        w["q"] = fstack(w["q"]); w["slide"] = fwords(w.get("slide", ""), four); w["a"] = fwords(str(w.get("a", "")), four)
+    for k in ("warm_guide", "learn_guide"):
+        if isinstance(L.get(k), str): L[k] = fwords(L[k], four)
+    L["guide"] = {k: fwords(v, four) if isinstance(v, str) else v for k, v in L.get("guide", {}).items()}
+    it = L.get("intro", {})
+    if "vocab" in it: it["vocab"] = [(a, fwords(b, four)) for a, b in it["vocab"]]
+    return L
