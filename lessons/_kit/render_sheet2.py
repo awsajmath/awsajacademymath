@@ -284,7 +284,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
   background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
-.cell.mstep > .mleft { padding-top: 7mm; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+.cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -514,6 +514,11 @@ def calc_parts(p):
         return '', RH.calc_text({'q': pr})
     if p.get('calc'):
         return pr, RH.calc_text({'q': wk})
+    # "Work out 45 + 23." with only an answer box: the calculation goes in the band, over grid paper
+    m = re.search(r'(\d[\d,.]*\s*[+\u2212×÷-]\s*\d[\d,.]*)\s*[.?]?\s*$', _text(pr))
+    if m and len(RH.BOXRE.findall(wk)) == 1 and not re.search(r'\w', _text(RH.BOXRE.sub('', wk))) and len(re.findall(r'\d+', _text(pr))) == 2:
+        cmd = _text(pr)[:m.start()].strip()
+        if len(cmd.split()) <= 4: return cmd, m.group(1) + ' ='
     return None
 
 
@@ -1018,7 +1023,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
-            sumfirst = bool(re.search(r'\s=\s*$', _nobox)) and nb == 1 and u.strip().rstrip('.?! ').endswith('</span>')
+            sumfirst = (bool(re.search(r'\s=\s*$', _nobox)) and u.strip().rstrip('.?! ').endswith('</span>')
+                        and not re.search(r'[A-Za-z]{3,}', _text(_nobox)))           # "□ × □ = □": "= □" may go under
             long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or sumfirst or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 2) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;

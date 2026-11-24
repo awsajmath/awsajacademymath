@@ -2133,5 +2133,21 @@
    "layout: 3 FAIL (p1 Check A num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more); p5 You Do 7 num-size: digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more); p1 Warm-up 3 calc: option A cell: 45% of the cell is not grid paper (over 35%))"
   ],
   "checked": "2026-11-24 22:54"
+ },
+ "G4_Divide_4digit_by_1digit": {
+  "hash": "1c1d35ec29b3d5dcbd1e15d94c00ae44b35dbbcdcfb5143e9db613a45e763f63",
+  "pass": false,
+  "reasons": [
+   "layout: 8 FAIL (p4 You Do 2 overflow: problem runs past the side of the page; p4 You Do 1 num-size: digits 4.0 mm tall beside 15.6 mm boxes (ratio 0.26, want 0.5 or more); p4 You Do 1 num-size: digits 4.2 mm tall beside 15.6 mm boxes (ratio 0.27, want 0.5 or more) ...)"
+  ],
+  "checked": "2026-11-24 23:05"
+ },
+ "G2_Subtract_2digit_from_3digit": {
+  "hash": "76112d84ab9b07daf831b6730a6afd1c175ad8bc08935398f316502871ae5eb2",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Check B num-size: digits 4.2 mm tall beside 17.0 mm boxes (ratio 0.25, want 0.5 or more); p3 We Do 3 center: picture off center: 7.8 mm left, 10.8 mm right)"
+  ],
+  "checked": "2026-11-24 23:05"
  }
 }

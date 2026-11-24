@@ -182,3 +182,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - yb17 (for Tim): WRM Y5 add-fraction steps (related denominators, 5.NF level) carry the site tag 4.NF.B.3; G5 lessons carry 4.NF.A.1/A.2 site codes; Decimal sequences has no CCSS on the site.
 - K page cap (decided as recommended, 24 Nov): K keeps the 4-page cap; at most 2 fact lines / number sentences per K problem; extra goes to later problems / Extra Practice. Boxes stay grade size.
 - yb02 (for Tim): G1 lesson title kept as US 'Recognize tens and ones' (site list says Recognise). Word bank 'tens' = عشرات ('asharat) expected; check (bank had 'ashara).
+- yb40 (for Tim): Ordinal numbers labelled K.CC.B.4 (readiness) (no site code): confirm. K 'groups of tens' uses '___ tens and ___ ones'.
