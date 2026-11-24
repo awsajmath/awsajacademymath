@@ -226,3 +226,9 @@ attach(L,
             watch="Gaps or overlaps. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "compose")
+
+# QA (g1): the 13-counter box and the 3-cup box were too wide, each took a full row and page 1 ran off the page.
+# Keep boxes 1 and 2; boxes 3 and 4 are half-width pictures from earlier blocks.
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [_E[0], _E[1], w.more("button", 7, 9, when="last term"), w.position("ball", "under", "table", "on", when="last term")])

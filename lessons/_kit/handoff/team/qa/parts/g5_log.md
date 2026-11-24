@@ -67,3 +67,17 @@
 ## PK_Subitise_4_and_5
 - [wording-sped-ell] prompts "How many dots? Show me on your fingers." (Check A, I Do 1, We Do 1-2, exit), "How many dots now?" (I Do 2), "How many cars? Touch and count." -> "Look at the dots. Show how many on your fingers." / "Touch and count the cars."
 
+## PK_Take_away
+- [repeat] 7 take away 3 appeared 3 times (We Do 3, You Do 2 ducks, exit) -> We Do 3 is 9 take away 4 (5 left), You Do 2 is 5 ducks, 3 swim away (2 left); exit kept (Guide D)
+- [repeat] You Do 1 (6 apples, X on 2) repeated We Do 4 (6 shells, 2 taken) and You Do 3 (8 buns, X on 3) repeated I Do 2 (8 take away 3) -> You Do 1: 4 apples, X on 1 (3 left); You Do 3: 9 buns, X on 2 (7 left); notes and We Do guide text rewritten
+- [picture-mismatch] exit answer added "I had 5, now I have 3" (not in the picture) -> "4 are left"
+- [wording-sped-ell] I Do / We Do prompts ended "How many are left?" -> "Find how many are left."
+- [layout-fill] warm-up 3 (teen 13 ten frames) picture small -> not fixed: shared warm-up helper (_pk_b7.wb "teen13")
+
+## PK_Talk_about_time
+- [repeat] You Do 1 "Circle the timer that has finished" repeated We Do 3 (find the started and the finished timer); You Do 3 "toast that was in the longest" repeated We Do 4 -> We Do 3 now "Find the timer that is just starting." and We Do 4 "Find the toast that was in for a short time." (answers, notes and WHY rewritten)
+- [picture-mismatch] I Do 1 "Count my jumps" showed 3 stars beside the timer (not jumps) -> timer only
+
+## PK_Use_3_D_shapes_for_tasks
+- [repeat] You Do 2 "Circle the shape that is best for a tower" repeated the exit (find a shape for a tower); You Do 1 (cube or sphere down the ramp) repeated We Do 1 (sphere and cube on the ramp) -> You Do 1: pyramid or cylinder down the ramp (cylinder); You Do 2: "Circle the best shape for a ball game." (cube, pyramid, sphere); notes rewritten
+

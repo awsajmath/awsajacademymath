@@ -18,7 +18,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q='Count in 2s.' + eq("2, 4, 6, {S}"), a="8", slide="Count in 2s: 2, 4, 6, ___"),
-        dict(q=f'How many groups of 2?<div class="vis">{plates(4, 2, r=10)}</div>' + eq("{S} groups of 2"), a="4", slide="How many groups of 2?"),
+        dict(q=f'Count the groups of 2.<div class="vis">{plates(4, 2, r=10)}</div>' + eq("{S} groups of 2"), a="4", slide="How many groups of 2?"),
         dict(q='Write 2 + 2 + 2 with ×.' + eq("{S} × {S}"), a="3 × 2", slide="Write 2 + 2 + 2 with ×: ___ × ___"),
     ],
     intro=dict(
@@ -34,7 +34,7 @@ L = dict(
              notes="THINK ALOUD: 'Each column going down has 2. 4 columns. Count in 2s: 2, 4, 6, 8. 4 × 2 = 8.' Then: 'It is also 2 rows of 4: 2 × 4 = 8. Same total.'"),
     ],
     wedo=[
-        dict(prompt="How many shoes? Write the fact.", svg=pairs_of(7, kind="shoe", s=1.0, per_row=7), work=eq("{B} × 2 = {B}"), a="7 × 2 = 14",
+        dict(prompt="Count the shoes. Write the fact.", svg=pairs_of(7, kind="shoe", s=1.0, per_row=7), work=eq("{B} × 2 = {B}"), a="7 × 2 = 14",
              notes="ASK: 'How many pairs?' Count in 2s together, one finger for each pair: 2, 4 ... 14. Choral: '7 groups of 2 is 14.'"),
         dict(prompt="Count in 2s. Complete the number line.", svg=line2s(16, blanks=(6, 8, 10, 14, 16), unit=36), a="6, 8, 10, 14, 16",
              notes="DO: Jump with a finger: one jump of 2 for each fact. ASK: 'What do you notice?' (All even: they end in 0, 2, 4, 6 or 8.)"),
@@ -50,9 +50,9 @@ L = dict(
         dict(stars=2, prompt="", work=calc("10 × 2"), a="20", calc=True),
         dict(stars=2, prompt="Find the missing number.", work=eq("{B} × 2 = 8"), a="4"),
         dict(stars=2, prompt="Circle the numbers in the 2 times-table.", work=picks(7, 12, 15, 16, 20), a="12, 16, 20"),
-        dict(stars=3, prompt="Omar has 8 stickers. Sara has 2 times as many. How many stickers does Sara have?",
+        dict(stars=3, prompt="Omar has 8 stickers. Sara has 2 times as many. Find how many stickers Sara has.",
              svg=bars([[8], [8, 8]], unit=24, names=["Omar", "Sara"], nw=96, h=56, fs=26), work=eq("Sara has {B} stickers."), a="16"),
-        dict(stars=3, prompt="Is 7 × 2 odd or even? Circle it.", work=picks("odd", "even") + eq("7 × 2 = {B}"), a="even · 14"),
+        dict(stars=3, prompt="Is 11 × 2 odd or even? Circle it.", work=picks("odd", "even") + eq("11 × 2 = {B}"), a="even · 22"),
     ],
     exit=[
         dict(wide=True, prompt="Count in 2s. Complete.", work=eq("6 × 2 = {B}"), a="12"),
@@ -92,7 +92,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Miscounts the array:</b> “Touch each column: 2, 4, 6.”</li><li><b>Odd answer:</b> “Can it make pairs with none left?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a number line in 2s on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal groups, count in 2s, write ___ × 2. Leave “2 times as many” and odd/even (★★★) until the facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 × 2 = 12. Shows: finds a fact by counting in 2s.</li><li>7 × 2 = 14. Shows: counts how many 2s make a number.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 × 2 = 12. Shows: finds a fact by counting in 2s.</li><li>___ × 2 = 14 (7). Shows: counts how many 2s make a number.</li></ul>
 <h4>Show call</h4><p>Show the number line to 24. “Which numbers are in the 2 times-table? What do they all have in common?” (All even.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ groups of 2. ___ × 2 = ___.”</p><h4>Support</h4><p>Counters, plates and a number line in 2s.</p>""",
@@ -170,8 +170,8 @@ guides(L, "youdo", [
         tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Omar", "value": 8}, {"label": "Sara", "value": 16}]}],
         point="★★★ 2 times as many is 2 equal bars.", tell="“Whose bar is longer?”", ell="Frame: “Sara has ___ stickers.”",
         tier2="Build 2 towers of 8.", watch="Writing 10 (8 + 2). Response: “2 times as many: 2 bars of 8.”", reveals="Uses × in a story. Skip if overloaded."),
-    _gd(intro="In this problem we decide odd or even.", steps=["1. 7 × 2 = 14.", "2. 14 makes pairs.", "3. Circle even."],
-        tools=[EG(7)], point="★★★ Groups of 2 always make pairs, so the answer is even.", tell="“Can it make pairs with none left?”",
+    _gd(intro="In this problem we decide odd or even.", steps=["1. 11 × 2 = 22.", "2. 22 makes pairs.", "3. Circle even."],
+        tools=[EG(11)], point="★★★ Groups of 2 always make pairs, so the answer is even.", tell="“Can it make pairs with none left?”",
         ell="Frame: “It is even because ___.”", tier2="Build it with pairs of cubes.", watch="Circling odd because 7 is odd. Response: “Look at the answer, 14.”",
         reveals="Knows why 2× facts are even. Skip if overloaded."),
 ])

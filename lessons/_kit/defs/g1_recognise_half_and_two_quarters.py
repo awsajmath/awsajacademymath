@@ -185,8 +185,8 @@ L = dict(
     ccss="1.G.A.3, 3.NF.A.3.B",
     wrm="WRM Year 2 · Summer Block 1 · Step 12",
     prereq=[
-        dict(q=f'What fraction is shaded? Circle.<div class="vis">{pie(2, 1, r=34)}</div>{choices(["1/2", "1/4"])}', a="1/2", slide="What fraction is shaded: 1/2 or 1/4?"),
-        dict(q=f'What fraction is shaded? Circle.<div class="vis">{bar(4, 1, w=200, h=40)}</div>{choices(["1/2", "1/4"])}', a="1/4", slide="What fraction is shaded: 1/2 or 1/4?"),
+        dict(q=f'Circle the fraction that is shaded.<div class="vis">{pie(2, 1, r=34)}</div>{choices(["1/2", "1/4"])}', a="1/2", slide="Circle the fraction that is shaded: 1/2 or 1/4."),
+        dict(q=f'Circle the fraction that is shaded.<div class="vis">{bar(4, 1, w=200, h=40)}</div>{choices(["1/2", "1/4"])}', a="1/4", slide="Circle the fraction that is shaded: 1/2 or 1/4."),
         dict(q=f'Count the parts.<div class="vis">{bar(4, 2, w=200, h=40)}</div><p class="frame">{SBOX} parts</p><p class="frame">{SBOX} shaded</p>', a="4 equal parts, 2 parts shaded",
              slide="How many equal parts? How many parts are shaded?"),
     ],
@@ -417,7 +417,7 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 boxes, boxes 1-2 easier, 3-4 harder. Never today's skill.
 L["warm4"] = [
     dict(q='<p class="big">8 + 7 =</p>', a="15", slide="8 + 7 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(3, 7)}</div><p class="frame">{BOX} tens {BOX} ones</p>', a="3 tens 7 ones (37)",
+    dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(3, 7)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="3 tens 7 ones (37)",
          slide="Count the tens and ones. ___ tens ___ ones", strand="Place value", when="last month", calc=False),
     dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1], grade="Grade 1")}</div><p class="frame">{BOX} dirhams</p>', a="26 dirhams",
          slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),

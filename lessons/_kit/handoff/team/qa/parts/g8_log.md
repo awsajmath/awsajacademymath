@@ -18,3 +18,18 @@
 - [fraction-slash] all 14 answer frames ("1/2 = [ ]/4") printed the answer as box + slash + denominator; You Do frames rendered a broken box-over-box then "/6" -> every equation is now a stacked-fraction picture (eqm: numerator box over bar over denominator) under its number lines
 - [layout-fill] Exit 1: the 4-term equation came out tiny under 4 lines -> larger equation (fs 58)
 - [teacher-notes] You Do 4, 5: Point gave only the answer -> added why (each fifth is 2 tenths; 2 sixths make 1 third)
+
+## G2_Hundreds
+- [ccss-test-type] NBT test Q3 (how many groups of 100 from loose tens rods) missing -> You Do 5 (300 = [ ] tens, same type as exit 1) replaced by "Count the tens. Make groups of 100. Complete." with 15 rods: [1] hundred, [5] tens left; notes rewritten
+- [other] warm-up: box 1 "13 − 5" and box 4 word problem both subtraction (one strand) -> box 1 now "Count the sides" (pentagon, shapes); guide Rotate line and warm_domains updated
+- [wording-sped-ell] warm-up 3 "Write the time." over two choice chips -> "Circle the time." (sheet and slide)
+- [layout-overflow] We Do 4, You Do 7 (work=True cells): check_layout "center" FAIL and You Do 7 "space" FAIL -> not fixed: check_layout measures against the whole cell, not the .mleft half of a multi-step cell (see Needs shared fix); the sheet looks right
+
+## G2_Hundreds_tens_and_ones
+- [other] warm-up: box 1 "16 − 9" and box 4 (add word problem) one strand; box 3 money answer 62 = box 4 answer 62 -> box 1 now "Find the length" (crayon 6 cm, earlier grade); coins now 25+10+10+1+1 = 47; Rotate line, warm_domains and tier2 updated
+- [layout-overflow] You Do 7 (Tommy, multistep): check_layout "center" FAIL -> not fixed: same check_layout .mleft issue (Needs shared fix)
+
+## G2_Show_measurement_data_on_a_line_plot
+- [layout-overflow] Warm-up 2 "Find 10 more than 356." num-size FAIL -> "Complete." + "10 more than 356" in large type + "is [ ]"
+- [other] warm-up boxes 1 (14 − 6) and 4 (63 + 29) one strand -> box 1 now "Count the money" (25 + 10 + 5 dh = 40 dirhams); Rotate line and warm guide updated
+- [teacher-notes] 17 problem Points gave only the answer or a step ("2 Xs above 5.") -> each now says why (one X is one object, so the stack height is how many; the tallest stack is the most)

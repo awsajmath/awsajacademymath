@@ -5,6 +5,7 @@ false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for
 chart to draw in, and speech bubbles."""
 import svg
 from lessons import yes_no, _gd, coins_svg
+from defs._cc_b2 import measure
 from defs._yb03 import eq, eqs, calc, picks, W, pv3 as _pv3, counters_loose, _w, shown
 
 
@@ -29,7 +30,7 @@ L = dict(
     ican="I can read and make a 3-digit number in a place value chart.",
     ccss="2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 8",
-    warm_domains=["Subtract", "Shapes", "Money", "Word problems"],
+    warm_domains=["Length", "Shapes", "Money", "Word problems"],
     prereq=[
         dict(q=calc("200 + 50"), a="250", slide="200 + 50 = ___", calc=True),
         dict(q="Find the value of the 8 in 384." + eq("{B}"), a="80", slide="What is the 8 in 384 worth? ___"),
@@ -85,10 +86,10 @@ L = dict(
 )
 
 L["warm4"] = [
-    W(calc("16 − 9"), "7", "16 − 9 = ___", "Subtract", "fluency", calc=True),
+    W(f'Find the length.<div class="vis">{measure("crayon", 6, "cm", n=8, word=False)}</div>' + eq("{B} cm"), "6 cm", "How long is the crayon? ___ cm", "Length", "earlier grade"),
     W(f'Count the sides.<div class="vis">{poly(5)}</div>' + eq("{B} sides"), "5 sides", "Count the sides of the shape. ___ sides", "Shapes", "last term"),
-    W(f'Count the money.<div class="vis">{coins_svg([25, 25, 10, 1, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "62 dirhams",
-      "Count the money: 25 dh, 25 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last month"),
+    W(f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "47 dirhams",
+      "Count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last month"),
     W(f'Ali has 38 cards. Ali gets 24 more. Find how many cards now.<div class="vis">{svg.bar_model([38, 24], whole="?", unit=5)}</div>' + eq("{B} cards"),
       "62 cards (38 + 24 = 62)", "Ali has 38 cards. Ali gets 24 more. How many cards now?", "Word problems", "last week"),
 ]
@@ -102,7 +103,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> place value counters are all the same size; the value is on the counter or in the column. The order we say the parts does not change the number.</div>
 <h4>Key model</h4><p>Place value counters in a Hundreds, Tens, Ones chart, linked to base 10.</p>
 <h4>Avoid</h4><p>“A bigger counter is worth more.” Writing the parts in the order they are said (263 for 2 tens, 6 ones, 3 hundreds).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, money, word problems.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: length, shapes, money, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>200 + 50 = 250.</li><li>The 8 in 384 is worth 80.</li><li>500 is 5 hundreds.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot partition a 3-digit number into hundreds, tens and ones with base 10, run the TA pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place value chart</b> = Hundreds, Tens, Ones columns</li><li><b>digit</b> = one symbol: 0 to 9</li><li><b>value</b> = what a digit is worth</li></ul>
@@ -123,7 +124,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read the boxes aloud. Have shape cards, play dirham coins (1, 5, 10, 25, 50 dh) and a bar model card on the table.")
+    tier2="Read the boxes aloud. Have a ruler, shape cards, play dirham coins (1, 5, 10, 25, 50 dh) and a bar model card on the table.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: place value chart, digit, value.",
     point="A counter's value comes from its label or its column, not its size: a 100 counter stands for a flat of 10 tens.",
     ell="Pre-teach 3 words only. Point to each column and say its name. Students repeat.",

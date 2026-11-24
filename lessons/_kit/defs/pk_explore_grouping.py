@@ -30,7 +30,7 @@ L = dict(
         stem="There are ___ groups of ___. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="Put 2 sheep in each field. How many fields do we need?", svg=stack(pile(8, "sheep", 56, per=8), fields([2, 2, 2, 2], "sheep", 60, w=200, per=4, gap=16), gap=20),
+        dict(prompt="Put 2 sheep in each field. How many fields do we need?", svg=stack(pile(8, "sheep", 56, per=8), fields([0, 0, 0, 0, 0], "sheep", 60, w=170, per=5, gap=14), gap=20),
              a="4 fields. “There are 4 groups of 2. There are 8 sheep altogether.”",
              notes="Count the sheep: 8. SAY: '2 sheep go in each field.' Move 2 sheep into a field: 'That is a group of 2.' Fill the next field. "
                    "Keep going until no sheep are left. Count the fields: 4. All say: 'There are 4 groups of 2. There are 8 sheep altogether.'"),
@@ -40,15 +40,15 @@ L = dict(
                    "A child moves 1 sheep. Frame: 'The groups are equal because each has 2.'"),
     ],
     wedo=[
-        dict(prompt="Put the cows in groups of 4. How many fields?", svg=fields([4, 4], "cow", 52, w=240, per=2, gap=30),
+        dict(prompt="Put the cows in groups of 4. How many fields?", svg=stack(pile(8, "cow", 52, per=8), fields([0, 0, 0], "cow", 52, w=220, per=3, gap=24), gap=20),
              a="2 groups of 4; 8 cows altogether",
              notes="Count the cows: 8. Children move 4 into each field. ASK: 'How many fields?' (2) "
                    "Compare with the sheep: 'Groups of 2 made 4 groups. Groups of 4 made 2 groups.'"),
-        dict(prompt="Put the chicks in groups of 3. Any left over?", svg=side(loops([3, 3, 3], "chick", s=56), crossed("chick", 1, 0, s=56), gap=40),
+        dict(prompt="Put the chicks in groups of 3. Any left over?", svg=spread(10, "chick", per=5, s=60, gx=34, gy=30, write=False),
              a="3 groups of 3, 1 chick left over (10 altogether)",
              notes="Children make groups of 3 with 10 chick counters. ASK: 'How many groups?' (3) 'Any left over?' (1) "
                    "All say: 'There are 3 groups of 3. There is 1 left over.'"),
-        dict(prompt="Put 3 cakes on each plate. How many plates?", svg=side(plate(3, "cakeslice", 56, w=200), plate(3, "cakeslice", 56, w=200), gap=40),
+        dict(prompt="Put 3 cakes on each plate. How many plates?", svg=stack(pile(6, "cakeslice", 56, per=6), side(plate(0, "cakeslice", 56, w=200), plate(0, "cakeslice", 56, w=200), plate(0, "cakeslice", 56, w=200), gap=30), gap=20),
              a="2 plates (2 groups of 3; 6 cakes altogether)",
              notes="Put out 6 cakes. SAY: '3 cakes go on each plate.' A child fills a plate, then the next. ASK: 'How many plates?' (2)"),
         dict(prompt="Groups of 2 or groups of 3: which makes more groups?", svg=stack(loops([2, 2, 2], "ball", s=56), loops([3, 3], "ball", s=56), gap=30),

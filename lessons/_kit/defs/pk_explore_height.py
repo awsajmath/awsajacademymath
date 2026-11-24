@@ -22,13 +22,13 @@ L = dict(
     warm4=[
         dict(q=f'<p>Circle the <b>heavier</b> one.</p>{V(balance("feather", "brick", heavy="right"))}',
              a="the brick (its side is down)", slide="Circle the heavier one.", strand="Mass", when="last term"),
-        dict(q=f'<p>Circle the <b>double</b>.</p>{V(side(domino(3, 4, s=40), domino(3, 3, s=40), domino(2, 5, s=40), gap=16))}',
+        dict(q=f'<p>Circle the <b>double</b>.</p>{V(side(domino(3, 4, s=58), domino(3, 3, s=58), domino(2, 5, s=58), gap=16))}',
              a="the middle domino (3 and 3)", slide="Circle the double.", strand="Doubles", when="last month"),
     ],
     prereq=[
         dict(q=f'<p>Circle the <b>short</b> pencil.</p>{V(lengths([("pencil", 340, BLU, 0), ("pencil", 160, RED, 0)], start=False))}',
              a="the red pencil (bottom)", slide="Circle the short pencil."),
-        dict(q=f'<p>Circle the <b>top</b> of the tower.</p>{V(heights([("tower", 3, GRN)], gap=0))}',
+        dict(q=f'<p>Circle the <b>top</b> of the tower.</p>{V(heights([("tower", 5, GRN)], gap=0))}',
              a="the top cube", slide="Circle the top of the tower."),
     ],
     intro=dict(
@@ -77,8 +77,8 @@ L = dict(
              a="a tower drawn that reaches higher than the purple tower"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show the tall tower. 2. Show the short tower.", svg=heights([("tower", 2, BLU), ("tower", 6, RED)], gap=110), work="",
-             a="tall: red tower; short: blue tower. “The red tower is tall.” Then builds a tower taller than the teacher's."),
+        dict(wide=True, prompt="1. Show the tall tower. 2. Show the short tower.", svg=heights([("tower", 5, GRN), ("tower", 1, YEL)], gap=110), work="",
+             a="tall: green tower; short: yellow tower. “The green tower is tall.” Then builds a tower taller than the teacher's."),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Looks at width:</b> “Look up. Which reaches higher?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Cubes on the tables to build each picture. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: tall and short. Leave same height (★★) and drawing a taller tower (★★★) until tall and short are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child points to the tall tower and the short tower: “The red tower is tall.”</li><li>Child builds a tower taller than the teacher's.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child points to the tall tower and the short tower: “The green tower is tall.”</li><li>Child builds a tower taller than the teacher's.</li></ul>
 <h4>Show call</h4><p>Hold up a long ribbon lying down and the same ribbon standing up. “Is it tall now?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ is tall.” “The ___ is short.” “I have a tall ___.”</p>
@@ -197,8 +197,8 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Point to the tall tower and the short tower.",
-        steps=["Look from the bottom to the top.", "Point to the tall tower.", "Point to the short tower.", "Say: “The red tower is tall.”"],
-        tools=[TOWERS(("blue", 2), ("red", 6))],
+        steps=["Look from the bottom to the top.", "Point to the tall tower.", "Point to the short tower.", "Say: “The green tower is tall.”"],
+        tools=[TOWERS(("green", 5), ("yellow", 1))],
         point="Use tall and short; build a taller tower and say why it is taller.", reveals="Says tall and short correctly and builds a taller tower. Note who says big or small.",
         ell="Frame: “The ___ tower is tall.”", tier2="Allow real towers to touch.",
         watch="Saying big or small. Note it; do not correct during the exit ticket."),

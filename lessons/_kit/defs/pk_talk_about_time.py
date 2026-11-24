@@ -38,7 +38,7 @@ L = dict(
         stem="In one minute I can ___. Tomorrow we will ___.",
     ),
     ido=[
-        dict(prompt="Count my jumps. Stop when the sand stops.", svg=side(sandtimer(220, sand=0), line_of("star", 3, s=60, gap=20), gap=60),
+        dict(prompt="Count my jumps. Stop when the sand stops.", svg=sandtimer(240, sand=0),
              a="Count the jumps aloud, for example: “I did 15 jumps.”",
              notes="SAY: 'This is a timer. When I turn it, the sand runs down. I will jump until the sand runs out.' "
                    "Turn the timer; the class counts each jump. When the sand runs out: 'Stop! I did ___ jumps before the sand ran out.'"),
@@ -56,14 +56,14 @@ L = dict(
              a="8 pom poms",
              notes="SAY: 'Ali put pom poms in the egg box until the sand ran out.' Touch and count together: 1 to 8. "
                    "All say: 'Ali collected 8 pom poms.' Children try it: drop pom poms into a box until the sand runs out."),
-        dict(prompt="1. Find the timer that started. 2. Find the timer that finished.", svg=side(sandtimer(170, sand=0.5), sandtimer(170, sand=0), sandtimer(170, sand=1), gap=46),
-             a="just started: the middle timer (all the sand at the top); finished: the right timer (all the sand at the bottom)",
+        dict(prompt="Find the timer that is just starting.", svg=side(sandtimer(170, sand=0.5), sandtimer(170, sand=0), sandtimer(170, sand=1), gap=46),
+             a="the middle timer (all the sand at the top)",
              notes="ASK: 'Where is the sand when we start?' (at the top) 'Where is it when it is finished?' (at the bottom) "
                    "A child points to each. Turn a real timer and watch the sand move from the top to the bottom."),
-        dict(prompt="Find the bread that was in the longest.", svg=cards(["bread", "toast", "toast_burnt"], s=150, gap=30),
-             a="the dark toast (right): it was in the toaster the longest",
+        dict(prompt="Find the toast that was in for a short time.", svg=cards(["bread", "toast", "toast_burnt"], s=150, gap=30),
+             a="the light toast (middle): it was in the toaster for a short time",
              notes="SAY: 'This bread was not in the toaster. This toast was in for a short time. This toast was in for a long time.' "
-                   "ASK: 'Which was in for the longest time? How do you know?' (It is the darkest.)"),
+                   "ASK: 'Which was in for a short time? How do you know?' (It is a little brown.)"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the timer that has finished.", svg=_w(side(sandtimer(170, sand=0), sandtimer(170, sand=1), gap=80)),
@@ -160,15 +160,15 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “Ali collected ___.”", tier2="Move real pom poms into an egg box as you count.",
         watch="Counting the empty cups. Response: “Count only the pom poms.”"),
     _gd(intro="Three timers. Where is the sand?",
-        steps=["Find the timer with sand at the top. It just started.", "Find the timer with sand at the bottom. It is finished."],
+        steps=["Look at the sand in each timer.", "Find the sand all at the top.", "Point to it: it is just starting."],
         tools=[TIMER],
-        point="The sand moves from the top to the bottom as time passes. All at the bottom means finished.", say="“Where is the sand when it is finished?”", student="“This timer has finished.”",
+        point="The sand moves from the top to the bottom as time passes. All at the top means no time has passed yet: just starting.", say="“Where is the sand when we start?”", student="“This timer is just starting.”",
         ell="Words: start, finished. Point up, then down.", tier2="Turn a real timer and watch.",
-        watch="Thinking the timer with sand at the top is finished. Response: “The sand has not run down yet.”"),
+        watch="Choosing the timer with sand at the bottom. Response: “The sand has run down. Is it starting or finished?”"),
     _gd(intro="Bread in the toaster for a short time or a long time.",
-        steps=["Look at the three pieces.", "The plain bread was not toasted.", "The darkest toast was in the longest.", "Point to it."],
+        steps=["Look at the three pieces.", "The plain bread was not toasted.", "The light toast was in for a short time.", "Point to it."],
         tools=[TIMER],
-        point="A longer time makes a bigger change: the darkest toast was in the toaster longest.", say="“Which was in the toaster the longest? How do you know?”", student="“It is the darkest.”",
+        point="A longer time makes a bigger change. The light toast changed a little, so it was in for a short time; the dark toast was in for a long time.", say="“Which was in the toaster for a short time? How do you know?”", student="“It is a little brown.”",
         ell="Words: short time, long time.", tier2="Show real toast (adult uses the toaster).",
         watch="Choosing the plain bread. Response: “Was it in the toaster at all?”"),
 ]): p["guide"] = g

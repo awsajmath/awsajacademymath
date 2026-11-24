@@ -68,10 +68,10 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model. Then find the missing number.", svg=PW(9, 6),
              work=eq("56 − 9 = 50 − {B}"), a="3"),
         dict(stars=2, prompt="Find the missing number.", work=eq("28 − 6 = 25 − {B}"), a="3"),
-        dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right?",
+        dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right? Circle Yes or No.",
              svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20."),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
-        dict(stars=3, work_grid=True, prompt="An apple and a pineapple cost the same as an orange and a banana. Find the cost of the banana.",
+        dict(stars=3, work_grid=True, prompt="An apple (28 dh) and a pineapple (43 dh) cost the same as an orange (41 dh) and a banana. Find the cost of the banana.",
              work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} dirhams."), a="30 dirhams"),
     ],
     exit=[

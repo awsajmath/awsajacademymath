@@ -21,9 +21,9 @@ L = dict(
     warm=[],
     prereq=[
         dict(q='Write 3 + 3 + 3 + 3 with ×.' + eq("{S} × {S}"), a="4 × 3", slide="Write 3 + 3 + 3 + 3 with ×: ___ × ___"),
-        dict(q=f'What does × mean?{picks("groups of", "take away")}', a="groups of", slide="What does × mean: groups of or take away?"),
-        dict(q=f'How many groups? How many in each group?<div class="vis">{plates(3, 4, r=9)}</div>' + eq("{S} groups of {S}"),
-             a="3 groups of 4", slide="How many groups? How many in each group?"),
+        dict(q=f'Circle what × means.{picks("groups of", "take away")}', a="groups of", slide="Circle what × means: groups of or take away."),
+        dict(q=f'Count the groups. Count in each group.<div class="vis">{plates(3, 4, r=9)}</div>' + eq("{S} groups") + eq("{S} in each"),
+             a="3 groups of 4", slide="Count the groups. Count in each group."),
     ],
     intro=dict(
         vocab=[("groups of", "equal groups: the same in each"), ("multiply", "× means groups of"), ("total", "how many in all")],
@@ -34,17 +34,17 @@ L = dict(
     ido=[
         dict(prompt="Complete the sentences.", svg=plates(5, 3, r=15), work=SENT, a="5 groups of 3 = 15 · 5 × 3 = 15",
              notes="DO: Touch each plate: 'One group, two ... five. 3 on each.' Count in 3s for the total: 3, 6, 9, 12, 15. SAY: '5 groups of 3 = 15. We write 5 × 3 = 15.'"),
-        dict(prompt="How many shoes? Complete the sentences.", svg=pairs_of(6, kind="shoe", s=1.15), work=SENT,
+        dict(prompt="Count the shoes. Complete the sentences.", svg=pairs_of(6, kind="shoe", s=1.15), work=SENT,
              a="6 groups of 2 = 12 · 6 × 2 = 12",
              notes="THINK ALOUD: 'A pair is 2 shoes. 6 pairs. Count in 2s: 2, 4, 6, 8, 10, 12. 6 groups of 2 = 12, so 6 × 2 = 12.'"),
     ],
     wedo=[
-        dict(prompt="How many eggs? Complete the sentences.", svg=plates(2, 6, r=14, shape="box", color=YEL), work=SENT,
+        dict(prompt="Count the eggs. Complete the sentences.", svg=plates(2, 6, r=14, shape="box", color=YEL), work=SENT,
              a="2 groups of 6 = 12 · 2 × 6 = 12",
              notes="ASK: 'How many boxes? How many in each box?' Partners count on: 6, 12. Choral: '2 groups of 6 = 12.'"),
         dict(prompt="1. Draw 4 groups of 5. 2. Find the total.", work=DRAW + eq("4 × 5 = {B}"), a="4 circles with 5 dots · 20",
              notes="DO: Draw 4 circles first. Then 5 dots in each. Count in 5s: 5, 10, 15, 20."),
-        dict(prompt="Complete. What is the same? What is different?", svg=svg.stack(plates(2, 5, r=12, color=RED), plates(5, 2, r=12, color=GRN), gap=26),
+        dict(prompt="Complete. Explain what is the same.", svg=svg.stack(plates(2, 5, r=12, color=RED), plates(5, 2, r=12, color=GRN), gap=26),
              work=eq("2 × 5 = {B}") + eq("5 × 2 = {B}"), a="10 · 10. Same numbers, the other way round. Same total.",
              notes="ASK: 'Top: how many groups? Bottom: how many groups?' Both make 10. SAY: '2 × 5 and 5 × 2 have the same total.'"),
         dict(prompt="Complete the sentences.", svg=plates(9, 1, r=14, per_row=9), work=SENT, a="9 groups of 1 = 9 · 9 × 1 = 9",
@@ -54,7 +54,7 @@ L = dict(
         dict(stars=1, prompt="Write the multiplication.", svg=plates(4, 3, r=15, color=GRN), work=MULT, a="4 × 3 = 12"),
         dict(stars=1, prompt="Write the multiplication.", svg=plates(6, 5, r=12, per_row=6, color=RED), work=MULT, a="6 × 5 = 30"),
         dict(stars=1, prompt="1. Draw 2 groups of 4. 2. Find the total.", work=DRAW + eq("2 × 4 = {B}"), a="8"),
-        dict(stars=2, prompt="How many shoes? Write the multiplication.", svg=pairs_of(5, kind="shoe", s=1.15), work=MULT,
+        dict(stars=2, prompt="Count the shoes. Write the multiplication.", svg=pairs_of(5, kind="shoe", s=1.15), work=MULT,
              a="5 × 2 = 10"),
         dict(stars=2, prompt="Complete.", work=eq("3 groups of 5 = {B}") + eq("3 × 5 = {B}"), a="15 · 15"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=eq("2 × 3 {B} 3 × 2"), a="= (both are 6)"),
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=3, prompt="The answer is 15. Write a multiplication.", work=eq("{S} × {S} = 15"), a="3 × 5, 5 × 3, 1 × 15 or 15 × 1"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the sentences.", svg=plates(4, 5, r=11), work=SENT, a="4 groups of 5 = 20 · 4 × 5 = 20"),
+        dict(wide=True, prompt="Complete the sentences.", svg=plates(5, 4, r=11), work=SENT, a="5 groups of 4 = 20 · 5 × 4 = 20"),
         dict(wide=True, prompt="The answer is 12. Write a multiplication.", work=eq("{B} × {B} = 12"), a="2 × 6, 6 × 2, 3 × 4, 4 × 3, 1 × 12 or 12 × 1"),
     ],
 )
@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes + for ×:</b> “× means groups of. Point to the groups.”</li><li><b>Thinks 2 × 5 and 5 × 2 have different totals:</b> count both pictures.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: picture, “groups of”, × sentence, total. Leave the ★★★ “many ways” problems until one sentence and total are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 groups of 5 = 20, 4 × 5 = 20. Shows: picture to × and total.</li><li>A × for 12. Shows: finds a × for a total.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 groups of 4 = 20, 5 × 4 = 20. Shows: picture to × and total.</li><li>A × for 12. Shows: finds a × for a total.</li></ul>
 <h4>Show call</h4><p>Show 2 + 2 + 2, 2 × 3, 3 × 2 and 3 + 3. “True or false: they all make 6?” (True.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ groups of ___ = ___. ___ × ___ = ___.”</p><h4>Support</h4><p>Counters, plates and cups.</p>""",
@@ -144,7 +144,7 @@ guides(L, "wedo", [
         tools=[EG(2, 6)], point="A box is a group.", say="“How many boxes? How many in each box?”", student="“2 groups of 6 = 12.”",
         ell="Frame: “___ groups of ___ = ___.”", tier2="Count each egg to check.", watch="Writing 6 groups. Response: “Count the boxes.”"),
     _gd(intro="In this problem we draw 4 groups of 5.", steps=["Draw 4 circles.", "Draw 5 dots in each.", "Count in 5s: 5, 10, 15, 20."],
-        tools=[EG(4, 5)], point="Draw a picture for a × sentence.", say="“Circles first, then dots.”", student="“4 groups of 5 = 20.”",
+        tools=[EG(4, 5)], point="4 × 5 means 4 groups of 5: drawing the groups shows the total, 20.", say="“Circles first, then dots.”", student="“4 groups of 5 = 20.”",
         ell="Teach “draw” with gestures.", tier2="Draw the circles for them.", watch="Drawing 5 groups of 4. Response: “How many groups? 4.”"),
     _gd(intro="In this problem we compare 2 × 5 and 5 × 2.", steps=["Top: 2 groups of 5 = 10.", "Bottom: 5 groups of 2 = 10.", "Same total."],
         tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Swap the numbers, the total stays the same.",
@@ -183,8 +183,8 @@ guides(L, "youdo", [
         reveals="Tests groups systematically. Skip if overloaded."),
 ])
 guides(L, "exit", [
-    _gd(intro="In this problem we write sentences for 4 groups of 5.", steps=["4 groups of 5 = 20.", "4 × 5 = 20."],
-        point="Picture to × and total.", reveals="Students who stop at 4 × 5 need to find the total.", ell="Read aloud.", tier2="Read aloud.",
+    _gd(intro="In this problem we write sentences for 5 groups of 4.", steps=["Count the plates: 5 groups.", "Count one plate: 4 in each.", "5 groups of 4 = 20.", "5 × 4 = 20."],
+        point="The plates show 5 equal groups of 4, so the × sentence is 5 × 4 and the total is 20.", reveals="Students who stop at 5 × 4 need to find the total.", ell="Read aloud.", tier2="Read aloud.",
         watch="Writing 5 groups of 4. Note it."),
     _gd(intro="In this problem we find a multiplication for 12.", steps=["Make equal groups of 12.", "Write it."],
         point="Find a × for a total.", reveals="Any of 2 × 6, 3 × 4, 4 × 3, 6 × 2, 1 × 12.", ell="Read aloud.", tier2="Allow counters.",

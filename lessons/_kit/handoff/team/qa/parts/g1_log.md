@@ -63,10 +63,6 @@
 - [repeat] You Do 1 (3 and 2 apples), You Do 3 (color 2 and 3) and You Do 4 (3 dates, draw 2) repeated I Do 1 and We Do 1 (2 and 3 / 3 and 2 of 5) -> You Do 1 = 1 and 2 apples (whole 3), You Do 3 = color 1 red, 4 yellow, You Do 4 = 1 date, draw 4; notes updated
 - [math] exit answer added "Moved: still 5", not on the sheet item -> removed (stays in the Guide as the if-time question)
 
-## PK_Compose_shapes
-- [math] exit answer added "then the same triangle a different way", not on the sheet item -> answer ends with "the child counts the pieces"
-- [repeat] You Do 1 (count the pieces of the 3-piece triangle) and You Do 2 (6-piece hexagon) use builds shown in I Do 2 and We Do 4 -> not fixed: every build in this step is modelled first; the You Do asks a new question (count) of a known build
-
 ## PK_Composition_of_1_2_and_3
 - [wording-sped-ell] You Do 2 began with a question ("How many apples altogether?") -> "Count all the apples. Circle the number."
 - [math] exit answer added "Then a new way, still 3 altogether", not on the sheet item -> removed
@@ -85,3 +81,20 @@
 
 ## PK_Compare_capacity_spring
 - [wording-sped-ell] exit ended with a question and no command ("Which holds the most?") -> "Count the cups. Circle the one that holds the most."
+
+## PK_Compare_mass
+- [other] Learn key word "heavy" shows the Arabic for mass (الكتلة al-kutla), from the shared word bank -> not fixed: shared (wordbank.py, see Needs shared fix)
+
+## PK_Compare_mass_spring
+- [other] Learn key words "heavier" and "lighter" both show the Arabic for mass (الكتلة al-kutla) -> not fixed: shared (wordbank.py, see Needs shared fix)
+- [layout-overflow] We Do 3 slide: tower labels "Book A" / "Book B" were cut off at the picture edges -> labels "A" and "B" (the prompt and notes name Book A and Book B)
+- [layout-overflow] Learn slide: the 2-line rule pushed the "Say it" stem off the bottom -> rule shortened to "Match one to one. The group with some left over has more."
+
+## PK_Compare_size
+- [picture-mismatch] We Do 3 "Which tower is taller?": the short tower floated in the middle, not on the same ground -> towers stand on one base line (valign bottom)
+- [picture-mismatch] We Do 4 "Which ribbon is longer?": the note says "ends lined up" but the 2 ribbons were centered -> left ends lined up
+
+## PK_Compose_shapes
+- [layout-overflow] page 1 ran 8.7 mm past the page body (check_layout FAIL): warm-up boxes 3 (13 counters on a ten frame and 3 more) and 4 (3 cups) were so wide each took a full row -> boxes 3 and 4 replaced with half-width boxes (set with more: 7 and 9 buttons; ball under the table), warm-up notes rewritten by w4; page 1 fits
+- [math] exit answer added "then the same triangle a different way", not on the sheet item -> answer ends with "the child counts the pieces"
+- [repeat] You Do 1 (count the pieces of the 3-piece triangle) and You Do 2 (6-piece hexagon) use builds shown in I Do 2 and We Do 4 -> not fixed: every build in this step is modelled first; the You Do asks a new question (count) of a known build
