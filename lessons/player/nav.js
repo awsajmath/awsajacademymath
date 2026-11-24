@@ -33,7 +33,7 @@
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
-    c.querySelectorAll('div, p, li, br, span.lbl, small').forEach(x => x.after(' '));
+    c.querySelectorAll('.wtag').forEach(x => x.after(': ')); c.querySelectorAll('div, p, li, br, small').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim(); };
   const slideText = i => { const s = slides[i]; if (!s) return ''; return cleanText(s.querySelector('.prompt, .frame, .rule')); };
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
