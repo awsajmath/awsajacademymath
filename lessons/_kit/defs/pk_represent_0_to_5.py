@@ -183,4 +183,4 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.nextnum([2, 3, 4]), _E[0], w.heavy("book", "feather", "left", when="last term"), _E[1]])
+w.w4(L, [w.nextnum([2, 3, 4]), _E[0], w.heavy("brick", "feather", "left", when="last term"), _E[1]])

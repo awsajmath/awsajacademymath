@@ -531,3 +531,34 @@ def rect_lab(top, sidel, w=260, h=130, fs=26, fill="#fff1c9"):
 def calc_frames(*lines_):
     """guided working: one short line each, {B} = answer box."""
     return "".join(frame(t.replace("{B}", BOX)) for t in lines_)
+
+
+def eqs(*lines_, fs=36, gap=14):
+    """working lines drawn as one picture (never wraps): '{B}' = a landscape write-in box (1.6 x as wide as tall).
+    Each line is centered."""
+    bh, bw = fs * 1.35, fs * 2.2
+    rows, W = [], 0
+    for t in lines_:
+        parts = t.split("{B}")
+        w = 0
+        items = []
+        for i, p in enumerate(parts):
+            p = p.strip()
+            if p:
+                pw = len(p) * fs * 0.53 + 10
+                items.append(("t", p, pw)); w += pw
+            if i < len(parts) - 1:
+                items.append(("b", None, bw + 12)); w += bw + 12
+        rows.append((items, w)); W = max(W, w)
+    b, y = "", 6
+    for items, w in rows:
+        x = 8 + (W - w) / 2
+        cy = y + bh / 2
+        for k, t, iw in items:
+            if k == "t":
+                b += T(x + iw / 2, cy + fs * 0.36, t, fs, w="400")
+            else:
+                b += f'<rect x="{x+6:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="5" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+            x += iw
+        y += bh + gap
+    return WR(svg._svg(round(W + 16), round(y - gap + 6), b))

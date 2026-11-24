@@ -38,12 +38,12 @@ L = dict(
         stem="There are ___ rows of ___. That is ___ squares.",
     ),
     ido=[
-        dict(prompt="Count the rows, the squares in each row, and all the squares.", svg=rect_grid(2, 4), work=ROWS, a="2 rows of 4 · 8 squares (4 + 4)"),
+        dict(prompt="Count the rows. Count the squares in one row. Count all the squares.", svg=rect_grid(2, 4), work=ROWS, a="2 rows of 4 · 8 squares (4 + 4)"),
         dict(prompt="1. Draw lines to make 3 rows and 3 columns. 2. Count the squares.", svg=rect_grid(3, 3, cell=56, mode="ticks"),
              work=frame(f'{BOX} squares'), a="9 squares (3 + 3 + 3)"),
     ],
     wedo=[
-        dict(prompt="Count the rows, the squares in each row, and all the squares.", svg=rect_grid(3, 5, cell=40), work=ROWS, a="3 rows of 5 · 15 squares"),
+        dict(prompt="Count the rows. Count the squares in one row. Count all the squares.", svg=rect_grid(3, 5, cell=40), work=ROWS, a="3 rows of 5 · 15 squares"),
         dict(prompt="1. Draw lines to make 2 rows and 3 columns. 2. Count the squares.", svg=rect_grid(2, 3, cell=56, mode="ticks"),
              work=frame(f'{BOX} squares'), a="6 squares"),
         dict(prompt="Are these same-size squares? Circle.", svg=rect_grid(2, 4, cell=48, unequal=[0.15, 0.45, 0.8]), work=yes_no(),
@@ -52,10 +52,10 @@ L = dict(
              work=frame(f'{BOX} squares'), a="8 squares (4 rows of 2)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the rows, the squares in each row, and all the squares.", svg=rect_grid(2, 5, cell=44), work=ROWS, a="2 rows of 5 · 10 squares"),
+        dict(stars=1, prompt="Count the rows. Count the squares in one row. Count all the squares.", svg=rect_grid(2, 5, cell=44), work=ROWS, a="2 rows of 5 · 10 squares"),
         dict(stars=1, prompt="1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.", svg=rect_grid(2, 2, cell=64, mode="ticks"),
              work=frame(f'{BOX} squares'), a="4 squares"),
-        dict(stars=1, prompt="Count the rows, the squares in each row, and all the squares.", svg=rect_grid(3, 2, cell=48), work=ROWS, a="3 rows of 2 · 6 squares"),
+        dict(stars=1, prompt="Count the rows. Count the squares in one row. Count all the squares.", svg=rect_grid(3, 2, cell=48), work=ROWS, a="3 rows of 2 · 6 squares"),
         dict(stars=2, prompt="1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.", svg=rect_grid(3, 4, cell=50, mode="ticks"),
              work=frame(f'{BOX} squares'), a="12 squares (4 + 4 + 4)"),
         dict(stars=2, prompt="Are these same-size squares? Circle.", svg=rect_grid(3, 3, cell=44), work=yes_no(), a="Yes"),
@@ -69,7 +69,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
              work=vis(rect_grid(2, 4, cell=50, mode="ticks")) + frame(f'{BOX} squares'), a="8 squares"),
-        dict(wide=True, prompt="Count the rows, the squares in each row, and all the squares.",
+        dict(wide=True, prompt="Count the rows. Count the squares in one row. Count all the squares.",
              work=vis(rect_grid(4, 3, cell=40)) + ROWS, a="4 rows of 3 · 12 squares"),
     ],
 )

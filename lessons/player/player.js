@@ -787,8 +787,11 @@
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');
     if (!L.sheet) { box.innerHTML = '<div class="sheetmsg">This lesson has no student sheet yet.</div>'; return; }
-    if (/\.html?$/i.test(L.sheet)) {
-      try { await loadHtmlSheet(box); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
+    // the sheet's HTML twin (sheet.html, saved beside sheet.pdf) is shown when the lesson has one: same pages, same
+    // problem map (data-q on every problem), so clicks, arrow keys, the guide and each problem's tools work the same
+    const hsrc = L.sheetHtml || (/\.html?$/i.test(L.sheet) ? L.sheet : '');
+    if (hsrc) {
+      try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
@@ -818,18 +821,19 @@
   }
   // A sheet still waiting for its PDF is a web page (sheet.html, laid out by its own script). Each of its A4 pages is shown
   // in its own frame, with an ink canvas on top, so the pens, page count and Print work as they do for a PDF.
-  async function loadHtmlSheet(box) {
+  async function loadHtmlSheet(box, src) {
+    src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     const fr = document.createElement('iframe');
     fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
-    fr.src = L.sheet; document.body.appendChild(fr);
+    fr.src = src; document.body.appendChild(fr);
     await new Promise((ok, no) => { fr.onload = ok; fr.onerror = () => no(new Error('not found')); });
     const w = fr.contentWindow, d = fr.contentDocument;
     for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
     const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
     const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
-    const base = new URL(L.sheet, location.href).href, lvl = d.body.dataset.level || '';
+    const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
     const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();

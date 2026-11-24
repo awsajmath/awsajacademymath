@@ -70,11 +70,11 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the yellow counters. Circle how many were added.", svg=stack(tf(5, 2, s=72), cards([7, 2, 5], w=90, h=104, fs=62, gap=40), gap=36, write=True),
              a="2 (in the middle)"),
-        dict(stars=1, prompt="First 3 cubes. Now 5. Circle how many were added.", svg=stack(story(panel(group("cube", 3, s=48, per=3), "First"), panel(group("cube", 5, s=48, per=3), "Now")), cards([2, 5, 3], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+        dict(stars=1, prompt="First 3 cubes. Now 5. Circle how many were added.", svg=stack(side(panel(group("cube", 3, s=56, per=2), "First"), panel(group("cube", 5, s=56, per=2), "Now"), gap=40), cards([2, 5, 3], w=90, h=104, fs=62, gap=40), gap=30, write=True),
              a="2 (on the left)"),
         dict(stars=2, prompt="First 6. Now 8. Color yellow counters to make 8.", svg=stack(NOW(8), tf(6, s=72), gap=20, write=True),
              a="2 counters colored yellow: 2 were added"),
-        dict(stars=3, prompt="There are 4 ducks. Draw more ducks to make 7.", svg=side(pond(4, s=60, per=4, W=420, H=240), NOW(7), gap=30),
+        dict(stars=3, prompt="There are 4 ducks. Draw more ducks to make 7.", svg=stack(NOW(7), pond(4, s=64, per=2, W=360, H=330), gap=20, write=True),
              a="3 ducks drawn: 3 were added"),
     ],
     exit=[

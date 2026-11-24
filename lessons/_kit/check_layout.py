@@ -22,6 +22,7 @@ Rules checked (rule name in the report):
   grid        grid paper runs to the sides of its cell (2 mm each side); G4 and G5 squares 8 mm
   text        em dash, banned words, US coin names, UK spellings
   selfcheck   "I can do this." and "I need more practice."
+  link        every problem cell has a data-q that matches LESSON.guideProblems (its teacher wording and tools)
   calc        Tim Q3: bare calculations are option A cells (grid edge to edge, at most 35% of the cell not grid,
               squares by grade, large type, no answer box)
   box-fit     a lone answer box is wide enough for its answer (WARN)
@@ -454,6 +455,29 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             need = len(a) * .55 * .7 * S.h(bx[0]) + 2          # handwritten digits about 0.7 of the box tall, 0.55 wide
             if S.w(bx[0]) < .8 * need:
                 add('WARN', pi, S.label(anc, el), 'box-fit', f'answer box {S.w(bx[0]):.0f} mm wide, answer "{ans[q]}" needs about {need:.0f} mm')
+
+    # ---- every problem links to its own teacher wording and tools (player guide: LESSON.guideProblems[data-q])
+    try:
+        import render_html as _RH
+        nw = len(_RH.warm4(L))
+    except Exception: nw = 4
+    keys = {f'warm-{i}' for i in range(nw)} | {'warm', 'learn'}
+    for k, pre in (('prereq', 'pre'), ('ido', 'ido'), ('wedo', 'wedo'), ('youdo', 'youdo'), ('exit', 'exit')):
+        keys |= {f'{pre}-{i}' for i in range(len(L.get(k, [])))}
+    def guide_of(q):
+        kind, _, i = q.partition('-')
+        if kind == 'warm': return L.get('warm_guide', '')
+        src = {'pre': 'prereq'}.get(kind, kind)
+        try: return L[src][int(i)].get('guide', '')
+        except (KeyError, ValueError, IndexError): return ''
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            if 'cell' not in _cls(el) or S.first(el)[1] is not b: continue
+            q = el.get('data-q')
+            if not q: add('FAIL', pi, S.label(anc, el) or 'problem', 'link', 'problem has no data-q (no teacher wording or tools in the player)')
+            elif q not in keys: add('FAIL', pi, S.label(anc, el), 'link', f'data-q "{q}" has no guideProblems entry')
+            elif not guide_of(q) and not q.startswith('warm'): add('WARN', pi, S.label(anc, el), 'link', f'"{q}" has no teacher note (Guide D) yet')
 
     # ---- self-check
     sc = [S.els[k] for k in S.byel if 'selfcheck' in _cls(S.els[k])]

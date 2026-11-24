@@ -262,7 +262,8 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
-.cell.stack > .vis { flex: 1 1 auto; } .cell.stack > .pwork { flex: none; text-align: center; }
+.cell.stack > .vis { flex: 1 1 auto; }
+.exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
@@ -695,8 +696,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     if WIDE_CHK >= 0 and not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1]:
         FULL_CHK, WIDE_CHK = WIDE_CHK, -1
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
-    if WIDE_CHK >= 0 and FULL_CHK < 0: FULL_CHK, WIDE_CHK = WIDE_CHK, -1   # a line that will not fit a third: a row of its own
-    WIDES = {i for i, p in enumerate(L['prereq']) if _track(p) and i != FULL_CHK}
+    WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
     if WIDES and FULL_CHK < 0:              # the other checks must fit a quarter of the row, else the wide one gets a row of its own
         if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
@@ -861,6 +861,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             long_ = nb and ' ' in txt.strip() and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
+                if long_:                                            # a number sentence that must wrap: keep "= 12" together
+                    u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
+                    u = re.sub(r'(\d)\s+([=+\u2212×÷<>])', '\\1&nbsp;\\2', u)
                 u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
                 out.append(f'<span class="u wd{"" if nb else " lead"}">{u}</span>')

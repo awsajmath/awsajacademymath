@@ -5,7 +5,7 @@ Element M.EE.4.MD.1 (identify the smaller unit that makes up a larger unit) for 
 1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups. Pictures: plain drawn containers (gallon jug, quart and pint
 cartons, cup) in rows with an equals sign, and two-column conversion tables to complete."""
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b4 import (containers as C, dtable, calc_frames as CF, figure, xeq, frame, finish, sheet_guide, warm_guide)
+from defs._cc_b4 import (eqs, col, side, containers as C, dtable, calc_frames as CF, figure, xeq, frame, finish, sheet_guide, warm_guide)
 
 MC = lambda c, r: {"k": "multchart", "col": c, "row": r}
 CV = {"k": "convert"}
@@ -43,34 +43,30 @@ L = dict(
         stem="1 ___ = ___ ___, so ___ ___ = ___ ___.",
     ),
     ido=[
-        dict(prompt="Find how many quarts are in 1 gallon.", svg=C(["gallon", "=", "quart", "quart", "quart", "quart"]),
-             work=frame(f'1 gallon = {BOX} quarts'), a="4 quarts"),
+        dict(prompt="Find how many quarts are in 1 gallon.", svg=side(C(["gallon", "=", "quart", "quart", "quart", "quart"]), eqs("1 gallon = {B} quarts"), gap=24), a="4 quarts"),
         dict(prompt="Complete the table.", svg=TAB("gallons", "quarts", [[1, 4], [2, 8], [3, None], [4, None]]), a="3 gallons = 12 quarts; 4 gallons = 16 quarts"),
-        dict(prompt="Convert 3 quarts to pints.", svg=C(["quart", "=", "pint", "pint"]),
-             work=CF("3 × 2 = {B}", "3 quarts = {B} pints"), a="6 pints"),
+        dict(prompt="Convert 3 quarts to pints.", svg=side(C(["quart", "=", "pint", "pint"]), eqs("3 × 2 = {B}", "3 quarts = {B} pints"), gap=24), a="6 pints"),
     ],
     wedo=[
-        dict(prompt="Find how many cups are in 1 pint.", svg=C(["pint", "=", "cup", "cup"], s=1.2), work=frame(f'1 pint = {BOX} cups'), a="2 cups"),
+        dict(prompt="Find how many cups are in 1 pint.", svg=side(C(["pint", "=", "cup", "cup"], s=1.2), eqs("1 pint = {B} cups"), gap=24), a="2 cups"),
         dict(prompt="Complete the table.", svg=TAB("pints", "cups", [[1, 2], [2, 4], [3, None], [5, None]]), a="3 pints = 6 cups; 5 pints = 10 cups"),
-        dict(prompt="Convert 2 gallons to quarts.", work=CF("1 gallon = 4 quarts", "2 × 4 = {B}", "2 gallons = {B} quarts"), a="8 quarts"),
-        dict(prompt="Tiny says 3 quarts = 3 pints. Is Tiny right?", svg=C(["quart", "=", "pint", "pint"]),
-             work=choices(["Yes", "No"]) + frame(f'3 quarts = {BOX} pints'), a="No. 3 quarts = 6 pints."),
+        dict(prompt="Convert 2 gallons to quarts.", svg=eqs("1 gallon = 4 quarts", "2 × 4 = {B}", "2 gallons = {B} quarts"), a="8 quarts"),
+        dict(prompt="Tiny says 3 quarts = 3 pints. Is Tiny right?", svg=side(C(["quart", "=", "pint", "pint"]), eqs("3 quarts = {B} pints"), gap=24),
+             work=choices(["Yes", "No"]), a="No. 3 quarts = 6 pints."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find how many pints are in 1 quart.", svg=C(["quart", "=", "pint", "pint"], s=1.2), work=frame(f'1 quart = {BOX} pints'), a="2 pints"),
-        dict(stars=1, prompt="Convert 4 pints to cups.", work=CF("1 pint = 2 cups", "4 × 2 = {B}", "4 pints = {B} cups"), a="8 cups"),
+        dict(stars=1, prompt="Find how many pints are in 1 quart.", svg=side(C(["quart", "=", "pint", "pint"], s=1.2), eqs("1 quart = {B} pints"), gap=24), a="2 pints"),
+        dict(stars=1, prompt="Convert 4 pints to cups.", svg=eqs("1 pint = 2 cups", "4 × 2 = {B}", "4 pints = {B} cups"), a="8 cups"),
         dict(stars=1, prompt="Complete the table.", svg=TAB("quarts", "pints", [[1, 2], [2, None], [4, None]]), a="2 quarts = 4 pints; 4 quarts = 8 pints"),
-        dict(stars=2, prompt="Convert 5 gallons to quarts.", work=CF("{B} × {B} = {B}", "5 gallons = {B} quarts"), a="5 × 4 = 20; 20 quarts"),
-        dict(stars=2, prompt="Find how many cups are in 1 quart.", svg=C(["quart", "=", "pint", "pint"]),
-             work=CF("1 quart = 2 pints", "2 pints = {B} cups"), a="4 cups"),
-        dict(stars=2, prompt="Circle the greater amount.", work=CF("3 quarts = {B} pints") + choices(["3 quarts", "10 pints"]), a="3 quarts = 6 pints, so 10 pints is greater"),
-        dict(stars=3, prompt="Find how many pints are in 1 gallon.", svg=C(["gallon", "=", "quart", "quart", "quart", "quart"], s=0.9),
-             work=CF("1 gallon = 4 quarts", "4 quarts = {B} pints"), a="8 pints"),
+        dict(stars=2, prompt="Convert 5 gallons to quarts.", svg=eqs("{B} × {B} = {B}", "5 gallons = {B} quarts"), a="5 × 4 = 20; 20 quarts"),
+        dict(stars=2, prompt="Find how many cups are in 1 quart.", svg=side(C(["quart", "=", "pint", "pint"]), eqs("1 quart = 2 pints", "2 pints = {B} cups"), gap=24), a="4 cups"),
+        dict(stars=2, prompt="Circle the greater amount.", svg=eqs("3 quarts = {B} pints"), work=choices(["3 quarts", "10 pints"]), a="3 quarts = 6 pints, so 10 pints is greater"),
+        dict(stars=3, prompt="Find how many pints are in 1 gallon.", svg=side(C(["gallon", "=", "quart", "quart", "quart", "quart"], s=0.9), eqs("1 gallon = 4 quarts", "4 quarts = {B} pints"), gap=24), a="8 pints"),
         dict(stars=3, prompt="Mr. Ali has 3 quarts of milk. Mr. Ali uses 2 pints. Find how many pints are left.",
-             work=CF("1. 3 quarts = {B} pints", "2. {B} − 2 = {B} pints"), a="6 pints; 6 − 2 = 4 pints"),
+             svg=eqs("1. 3 quarts = {B} pints", "2. {B} − 2 = {B} pints"), a="6 pints; 6 − 2 = 4 pints"),
     ],
     exit=[
-        dict(wide=True, prompt="Convert 6 quarts to pints.", work=CF("6 × 2 = {B}", "6 quarts = {B} pints"), a="12 pints"),
+        dict(wide=True, prompt="Convert 6 quarts to pints.", svg=eqs("6 × 2 = {B}", "6 quarts = {B} pints"), a="12 pints"),
         dict(wide=True, prompt="Complete the table.", svg=TAB("gallons", "quarts", [[1, 4], [2, None], [3, None]]), a="2 gallons = 8 quarts; 3 gallons = 12 quarts"),
     ],
 )

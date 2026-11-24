@@ -1,15 +1,35 @@
 """Not a lesson (name starts with _). PK4 warm-up boxes for the 4-box warm-up (Tim, 24 Nov: PK uses the same 4 boxes in a
 2x2 grid as other grades). Each function returns one warm-up box (picture-led, one short command, never a bare
 calculation); w4(L, boxes) puts 4 boxes on a lesson and rewrites its warm-up notes to match."""
+import re
 from lessons import _gd
 from defs._pk_a import (one, choose, side, stack, numcards, line_of, grid_of, hand, balance, container, pattern, pos,
                         fiveframe, pkpic, INK)
-from defs._pk_b1 import bigsmall, find_row
+from defs._pk_b1 import bigsmall, target as _target
 from defs._pk_b4 import W, F, die, sky, plate_of, qbox, shape
 import svg
 
 GRN = "#3f9b3a"
 COLS = {"red": "#d33", "blue": "#2f6fd1", "yellow": "#f2c300", "green": "#3f9b3a"}
+
+
+PAPER = "#fdfdfd"      # near-white: the sheet takes pure white outlined boxes for write-in cells
+
+
+def _opts(kinds, s=80, cols=None, gap=22):
+    """pictures side by side, each on its own near-white card (to circle one)."""
+    cols = cols or [None] * len(kinds)
+    return side(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
+
+
+def _qbox(s=68):
+    return svg._svg(s + 8, s + 8, f'<rect x="4" y="4" width="{s}" height="{s}" rx="10" fill="{PAPER}" stroke="#2f6fd1" stroke-width="3" stroke-dasharray="8 6"/>'
+                                  f'<text x="{4+s/2}" y="{4+s*0.72}" font-family="Andika, Lexend, sans-serif" font-size="{s*0.6}" font-weight="700" fill="#2f6fd1" text-anchor="middle">?</text>')
+
+
+def _pattern(kinds, s=62, gap=10):
+    return side(svg._svg(len(kinds) * (s + gap), s + 8,
+                "".join(pkpic(k, 4 + s / 2 + i * (s + gap), 4 + s / 2, s) for i, k in enumerate(kinds))), _qbox(s), gap=gap)
 
 
 def _pl(kind):
@@ -35,7 +55,7 @@ def fingers(n):
 
 def nextnum(seq):
     nx = seq[-1] + 1
-    return _box("Which number comes next?", side(numcards(seq, w=64, h=76, fs=50, gap=16, write=False), qbox(68), gap=16),
+    return _box("Which number comes next?", side(numcards(seq, w=64, h=76, fs=50, gap=16, write=False), _qbox(68), gap=16),
                 str(nx), f'{", ".join(map(str, seq))}, ... Which number comes next?', "Number", "fluency",
                 "the next number", "count along a floor number track")
 
@@ -46,7 +66,7 @@ def color(kind, colname, others, pos_=1):
     cols = list(others)
     cols.insert(pos_, colname)
     where = ["on the left", "in the middle", "on the right"][pos_]
-    return _box(f'Circle the <b>{colname}</b> {kind}.', choose([kind] * 3, s=80, col=[COLS[c] for c in cols], write=False),
+    return _box(f'Circle the <b>{colname}</b> {kind}.', _opts([kind] * 3, s=80, cols=[COLS[c] for c in cols]),
                 f"the {colname} {kind} ({where})", f"Circle the {colname} {kind}.", "Colors", "earlier grade",
                 "colors", "point to each color and say its name")
 
@@ -55,7 +75,7 @@ def color(kind, colname, others, pos_=1):
 def same(target, kinds, when="last month"):
     i = kinds.index(target)
     where = ["on the left", "in the middle", "on the right"][i] if len(kinds) == 3 else f"number {i + 1}"
-    return _box("Circle the one that is the same.", find_row(target, kinds, s=74, ts=90), f"the {target} ({where})",
+    return _box("Circle the one that is the same.", stack(_target(target, 90), _opts(kinds, s=74), gap=26), f"the {target} ({where})",
                 "Circle the one that is the same.", "Matching", when, "matching", "hold up a real object and find its match")
 
 
@@ -94,7 +114,7 @@ def full(kind="cup", word="full", when="last term"):
 def pattern_next(kinds, choices, ans, when="last month"):
     i = choices.index(ans)
     where = ["on the left", "in the middle", "on the right"][i]
-    return _box("Circle what comes next.", stack(pattern(kinds, s=62, gap=10), choose(choices, s=62, write=False), gap=22),
+    return _box("Circle what comes next.", stack(_pattern(kinds), _opts(choices, s=62), gap=22),
                 f"the {ans} ({where})", f"{', '.join(kinds)}, ... Circle what comes next.", "Patterns", when,
                 "patterns", "say the pattern aloud together")
 
@@ -156,6 +176,9 @@ def w4(L, boxes):
         labels.append(f'{topic} ({b.get("when")})' if b.get("when") else topic)
         if h: helps.append(h)
         b.setdefault("calc", False)
+        # picture cards only (children circle, nothing is written in): near-white rects, so the sheet does not size the
+        # box as a write-in cell and push it to a full row
+        b["q"] = re.sub(r'(<rect\b[^>]*?)fill="(?:white|#fff|#ffffff)"', rf'\1fill="{PAPER}"', b["q"])
         out.append(b)
     L["warm4"] = out
     L.setdefault("guide", {})["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. "

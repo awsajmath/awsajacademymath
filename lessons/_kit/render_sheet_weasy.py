@@ -561,6 +561,7 @@ def _save_html(html, pdf_path):
     screen = ('<style>@media screen { body { background: #888; } .page { background: #fff; margin: 6mm auto; '
               'position: relative; width: 210mm; height: 296.5mm; box-shadow: 0 1px 6px rgba(0,0,0,.4); } }</style>')
     html = html.replace('</head>', screen + '</head>', 1)
+    html = html.replace('</body>', '<script>window.__report = window.__report || {pages: document.querySelectorAll(".page").length}; window.__done = true;</script></body>', 1)
     open(os.path.splitext(pdf_path)[0] + '.html', 'w', encoding='utf-8').write(html)
 
 

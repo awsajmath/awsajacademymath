@@ -1015,6 +1015,17 @@
    "ccss": "4.NF.C.5"
   },
   {
+   "id": "G4_Angles_are_additive",
+   "grade": "G4",
+   "title": "Angles are additive: find an unknown angle in a decomposed angle",
+   "path": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+   "sheet": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/sheet.pdf",
+   "extra": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #31",
+   "ccss": "4.MD.C.7"
+  },
+  {
    "id": "G4_Common_factors",
    "grade": "G4",
    "title": "Common factors",
@@ -1273,7 +1284,7 @@
    "path": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
    "sheet": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/sheet.pdf",
    "extra": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #27",
    "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
   },
@@ -2240,8 +2251,8 @@
    "title": "How many did I add",
    "path": "lessons/pk-how-many-did-i-add/",
    "sheet": "lessons/pk-how-many-did-i-add/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/pk-how-many-did-i-add/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Summer Block 2 · Step 2",
    "ccss": "K.OA.A.1, K.OA.A.2"
   },
@@ -2464,6 +2475,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 2",
    "ccss": "K.CC.B.5"
+  },
+  {
+   "id": "PK_Take_away",
+   "grade": "PK",
+   "title": "Take away",
+   "path": "lessons/pk-take-away/",
+   "sheet": "lessons/pk-take-away/sheet.pdf",
+   "extra": "lessons/pk-take-away/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 2 · Step 3",
+   "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
    "id": "PK_Verbal_counting_beyond_20",

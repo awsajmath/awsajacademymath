@@ -291,6 +291,7 @@ def plate(n=0, kind="cookie", s=52, w=190, h=110, col=None, per=None, dashed=Fal
     """a paper plate (seen from the side, an oval) with n things on it."""
     per = per or (n if n <= 4 else (n + 1) // 2)
     rows = 1 if n <= per else 2
+    w = max(w, per * s * 0.95 + 56)
     W, H = w + 8, h + 8 + (s * 0.6 if rows == 2 else 0)
     cy0 = H / 2
     body = (f'<ellipse cx="{W/2}" cy="{cy0}" rx="{w/2}" ry="{H/2-4}" fill="white" stroke="{INK}" stroke-width="2.6"'
@@ -538,9 +539,9 @@ def _warms():
         "dice5": (W4("Count the dots.", dice(5, 130), "5", "Count the dots.", "Number", "fluency"), "Touch each dot."),
         "dice6": (W4("Count the dots.", dice(6, 130), "6", "Count the dots.", "Number", "fluency"), "Touch each dot."),
         "dice3": (W4("Count the dots.", dice(3, 130), "3", "Count the dots.", "Number", "fluency"), "Touch each dot."),
-        "hand3": (W4("How many fingers?", hand(3, 170), "3", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
-        "hand4": (W4("How many fingers?", hand(4, 170), "4", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
-        "hand5": (W4("How many fingers?", hand(5, 170), "5", "How many fingers?", "Number", "fluency"), "Children show the same fingers."),
+        "hand3": (W4("Count the fingers.", hand(3, 170), "3", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
+        "hand4": (W4("Count the fingers.", hand(4, 170), "4", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
+        "hand5": (W4("Count the fingers.", hand(5, 170), "5", "Count the fingers.", "Number", "fluency"), "Children show the same fingers."),
         "tf9": (W4("Count the counters.", tenframe(9, 56), "9", "Count the counters.", "Number", "fluency"), "Touch each counter."),
         "tf6": (W4("Count the counters.", tenframe(6, 56), "6", "Count the counters.", "Number", "fluency"), "Touch each counter."),
         "stars6": (W4("Count the stars.", crossed("star", 6, 0, s=70, gap=16, per=3), "6", "Count the stars.", "Number", "fluency"), "Touch each star."),
@@ -562,15 +563,15 @@ def _warms():
                       "5 cars. 2 drive away. Count the cars left.", "Subtraction", "last month"), "Act it out with toy cars."),
         "tf12": (W4("Count the counters.", tenframe(10, 56, extra=2), "12", "Count the counters.", "Number", "last month"), "Say 10 for the full frame, then count on: 11, 12."),
         "tf13": (W4("Count the counters.", tenframe(10, 56, extra=3), "13", "Count the counters.", "Number", "last month"), "Say 10 for the full frame, then count on."),
-        "tr13": (W4("Which number is missing?", track_gap([11, 12, 13, 14, 15], 13), "13", "11, 12, ?, 14, 15. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
-        "tr17": (W4("Which number is missing?", track_gap([15, 16, 17, 18, 19], 17), "17", "15, 16, ?, 18, 19. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
-        "tr20": (W4("Which number is missing?", track_gap([18, 19, 20, 21, 22], 20), "20", "18, 19, ?, 21, 22. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
-        "tr22": (W4("Which number is missing?", track_gap([20, 21, 22, 23, 24], 22), "22", "20, 21, ?, 23, 24. Which number is missing?", "Number", "last month"), "Count along the track aloud."),
+        "tr13": (W4("Find the missing number.", track_gap([11, 12, 13, 14, 15], 13), "13", "11, 12, ?, 14, 15. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
+        "tr17": (W4("Find the missing number.", track_gap([15, 16, 17, 18, 19], 17), "17", "15, 16, ?, 18, 19. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
+        "tr20": (W4("Find the missing number.", track_gap([18, 19, 20, 21, 22], 20), "20", "18, 19, ?, 21, 22. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
+        "tr22": (W4("Find the missing number.", track_gap([20, 21, 22, 23, 24], 22), "22", "20, 21, ?, 23, 24. Find the missing number.", "Number", "last month"), "Count along the track aloud."),
         "pattern": (W4("What comes next? Circle it.", pat, "the blue circle", "Red, blue, red, blue, red. What comes next?", "Patterns", "last term"), "Say the pattern aloud together."),
         "double": (W4("Count all the dots.", domino(3, 3, 110), "6 (3 and 3: a double)", "Count all the dots.", "Number", "last term"), "Touch each dot as you count."),
         "dbl_pick": (W4("Circle the double.", grid2([domino(3, 1, 80), domino(2, 2, 80), domino(4, 1, 80)], gap=16), "the middle domino (2 and 2)",
                         "Circle the double.", "Number", "last term"), "A double has the same on both sides."),
-        "bonds": (W4("How many empty boxes?", tenframe(7, 56), "3", "How many empty boxes?", "Number", "last term"), "Touch each empty box."),
+        "bonds": (W4("Count the empty boxes.", tenframe(7, 56), "3", "Count the empty boxes.", "Number", "last term"), "Touch each empty box."),
         "longer": (W4("Circle the <b>longer</b> ribbon.", stack(ribbon(150, BLU), ribbon(260, RED), gap=40), "the red ribbon (at the bottom)", "Circle the longer ribbon.", "Length", "last term"),
                    "Lay 2 real ribbons side by side, ends together."),
         "shorter": (W4("Circle the <b>shorter</b> ribbon.", stack(ribbon(270, GRN), ribbon(140, PUR), gap=40), "the purple ribbon (at the bottom)", "Circle the shorter ribbon.", "Length", "last term"),

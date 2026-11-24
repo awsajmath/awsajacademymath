@@ -74,6 +74,8 @@ def render(L):
               # teacher wording layout (Tim, Q9) and Arabic key words (Q10) for the guide panel:
               # studentIntro = the lesson's student-facing line ("In this lesson we will ..."), shown first;
               # keyWords = the Learn words [{w, m, ar, tr}] (Arabic script + English-letter transliteration, key words only)
+              'sheetHtml': 'sheet.html' if os.path.exists(os.path.join(out, 'sheet.html')) else None,
+              'extraHtml': 'extra.html' if has_extra and os.path.exists(os.path.join(out, 'extra.html')) else None,
               'studentIntro': L.get('student_intro', ''), 'keyWords': R.key_words(L),
               'warm4': [{'slide': w['slide'], 'a': w['a'], 'strand': w.get('strand', ''), 'when': w.get('when', ''), 'calc': w['calc']}
                         for w in R.warm4(L)]}

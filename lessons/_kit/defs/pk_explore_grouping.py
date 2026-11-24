@@ -1,0 +1,171 @@
+"""PK4 · Explore grouping (WRM Reception Summer Block 4 Step 3).
+Sources: the teaching slides (we need to put the sheep in equal groups in each field: the groups are not equal
+because ...; how many fields will we need? groups of 2: there are 4 groups of 2, there are 8 sheep altogether; horses
+in groups of 4: 2 groups; hens in groups of 3: 3 groups, 1 hen left over; Your turn: 6 sheep, 2 in each field: how
+many fields? what about groups of 3?), the step page and its Guide D teaching guide. All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import frame, side, stack
+from defs._pk_b8 import (set_warm, V, plate, share_row, fields, field, loops, spread, pile, thumbs, numcards, crossed, attach, guide)
+
+EG = lambda groups, each, item, rem=0: [{"k": "equalgroups", "groups": groups, "each": each, "total": groups * each + rem, "remainder": rem, "item": item},
+                                        {"k": "counters", "n": groups * each + rem, "color": "red", "rows": each}]
+
+L = dict(
+    id="PK_Explore_grouping", warm_h=30, check_h=46,
+    tools=["equalgroups", "counters", "tenframe"],
+    grade="PK4",
+    title="Explore grouping",
+    ican="I can make equal groups.",
+    ccss="K.CC.B.5 (readiness)",
+    wrm="WRM Reception · Summer Block 4 · Step 3",
+    prereq=[
+        dict(q=f'Is it shared equally? Circle yes or no.{V(stack(share_row([3, 3], "teddy", "cookie", s=44, ws=80, w=170), thumbs(70), gap=14))}', a="yes (3 and 3)",
+             slide="Is it shared equally? Circle yes or no."),
+        dict(q=f'Count the sheep.{V(crossed("sheep", 8, 0, s=66, gap=18, per=4))}', a="8", slide="Count the sheep."),
+    ],
+    intro=dict(
+        vocab=[("group", "things put together"), ("groups of 2", "2 in each group"), ("altogether", "all of them")],
+        svg=loops([2, 2, 2], "sheep", s=64),
+        rule="Groups of 2 means 2 in each group. We count the groups.",
+        stem="There are ___ groups of ___. There are ___ altogether.",
+    ),
+    ido=[
+        dict(prompt="Put 2 sheep in each field. How many fields do we need?", svg=stack(pile(8, "sheep", 56, per=8), fields([2, 2, 2, 2], "sheep", 60, w=200, per=4, gap=16), gap=20),
+             a="4 fields. “There are 4 groups of 2. There are 8 sheep altogether.”",
+             notes="Count the sheep: 8. SAY: '2 sheep go in each field.' Move 2 sheep into a field: 'That is a group of 2.' Fill the next field. "
+                   "Keep going until no sheep are left. Count the fields: 4. All say: 'There are 4 groups of 2. There are 8 sheep altogether.'"),
+        dict(prompt="Are the groups equal? Why not?", svg=fields([3, 1, 2, 2], "sheep", 58, w=200, per=4, gap=16),
+             a="not equal: one field has 3 and one has 1",
+             notes="Point to each field and count: 3, 1, 2, 2. ASK: 'Are the groups equal?' (no) 'How can we make them equal?' "
+                   "A child moves 1 sheep. Frame: 'The groups are equal because each has 2.'"),
+    ],
+    wedo=[
+        dict(prompt="Put the cows in groups of 4. How many fields?", svg=fields([4, 4], "cow", 52, w=240, per=2, gap=30),
+             a="2 groups of 4; 8 cows altogether",
+             notes="Count the cows: 8. Children move 4 into each field. ASK: 'How many fields?' (2) "
+                   "Compare with the sheep: 'Groups of 2 made 4 groups. Groups of 4 made 2 groups.'"),
+        dict(prompt="Put the chicks in groups of 3. Any left over?", svg=side(loops([3, 3, 3], "chick", s=56), crossed("chick", 1, 0, s=56), gap=40),
+             a="3 groups of 3, 1 chick left over (10 altogether)",
+             notes="Children make groups of 3 with 10 chick counters. ASK: 'How many groups?' (3) 'Any left over?' (1) "
+                   "All say: 'There are 3 groups of 3. There is 1 left over.'"),
+        dict(prompt="Put 3 cakes on each plate. How many plates?", svg=side(plate(3, "cakeslice", 56, w=200), plate(3, "cakeslice", 56, w=200), gap=40),
+             a="2 plates (2 groups of 3; 6 cakes altogether)",
+             notes="Put out 6 cakes. SAY: '3 cakes go on each plate.' A child fills a plate, then the next. ASK: 'How many plates?' (2)"),
+        dict(prompt="Groups of 2 or groups of 3: which makes more groups?", svg=stack(loops([2, 2, 2], "ball", s=56), loops([3, 3], "ball", s=56), gap=30),
+             a="groups of 2 make more groups (3 groups); groups of 3 make 2 groups",
+             notes="Use 6 balls. Make groups of 2: 3 groups. Make groups of 3: 2 groups. ASK: 'Which makes more groups?' "
+                   "SAY: 'Smaller groups: more groups.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the groups of 2. Circle the number.", svg=stack(loops([2, 2, 2], "duck", s=60, gap=24), numcards([2, 3, 4]), gap=24),
+             a="3"),
+        dict(stars=1, prompt="Draw loops. Make groups of 2.", svg=spread(6, "ball", per=3, s=70, gx=40, gy=40),
+             a="3 loops with 2 balls in each"),
+        dict(stars=2, prompt="Circle the equal groups.", svg=stack(frame(fields([2, 2, 2], "sheep", 50, w=150, per=3, gap=10), pad=10), frame(fields([3, 1, 2], "sheep", 50, w=150, per=3, gap=10), pad=10), gap=20, write=True),
+             a="the top fields (2, 2, 2)"),
+        dict(stars=3, prompt="Draw loops. Make groups of 3. Circle the one left over.", svg=spread(7, "apple", per=4, s=66, gx=36, gy=40),
+             a="2 groups of 3; 1 apple left over"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Draw 2 sheep in each field. Count the fields you use.", svg=stack(pile(6, "sheep", 54, per=6), fields([0, 0, 0, 0], "sheep", 54, w=180, per=4, gap=14), gap=16, write=True), work="",
+             a="3 fields (3 groups of 2; 6 sheep altogether); then 7 pencils, 3 in each pot: 2 pots, 1 left over"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+L["student_intro"] = "In this lesson we will make equal groups. We will count the groups."
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 4 · Step 3 · Explore grouping"
+L["guide_url"] = "https://drive.google.com/file/d/1V_sf_ApkNMcutlb_xjSfHVkjsMbS-Lt3/view"
+L["guide"] = guide(
+    one_line="Grouping means putting the same number in each group and counting how many groups: “There are ___ groups of ___. There are ___ altogether.”",
+    dnm="count the groups, not how many in each (that is sharing).",
+    model="Small-world animals placed into fields (or pencils into pots), a set number in each.",
+    avoid="The ÷ sign, “divide”, number sentences or written recording.",
+    warm="",
+    check=["Say if 2 plates are shared equally (Step 2).", "Count 8 sheep."],
+    gate="if a child cannot count 8 objects one to one, count small sets first; grouping needs counting.",
+    words=["<b>group</b> = things put together", "<b>groups of 2</b> = 2 in each group", "<b>altogether</b> = all of them"],
+    tw=["“Put ___ in each group. How many groups can you make?”", "“Are the groups equal? How do you know?”", "“Is there anything left over?”"],
+    resources="Small-world animals (sheep, cows, chicks), green paper fields, plates, pencil pots and pencils, balls.",
+    ido_route=["8 sheep, 2 in each field: 4 fields.", "Unequal fields: why not equal?", "Say the stem: groups of, altogether."],
+    ido_watch=["<b>Counts the sheep in a field, not the fields:</b> “How many groups? Count the fields.”"],
+    wedo="Cows in groups of 4, chicks in groups of 3 with 1 left over, cakes on plates, groups of 2 or 3: which makes more groups?",
+    wedo_watch=["<b>Makes unequal groups:</b> “Count each group. Same number?”", "<b>Ignores the left over one:</b> “Is there 1 left over?”"],
+    youdo="Read each prompt aloud. Counters on the tables: make the groups first, then draw loops or circle.",
+    skip="Protect: make groups of 2 and count the groups. Leave groups of 3 with a left over (★★★) for later.",
+    exit_items=["“Here are 6 sheep. Put 2 in each field. How many fields?” (3)", "“Here are 7 pencils, 3 in each pot. What happens?” (2 pots, 1 pencil left over)"],
+    show_call="Show 8 objects: “Put them in groups of 2. How many groups? Now groups of 4. How many now?” Bigger groups, fewer groups.",
+    stems="“There are ___ groups of ___.” “There are ___ altogether.” “The groups are equal because each has the same.” “There is 1 left over.”",
+    support="Put out exactly the right number of fields. Count “1, 2: a group” as each group is made.")
+attach(L,
+    prereq=[
+        _gd(intro="We check if it is shared equally.", steps=["Count each plate: 3 and 3.", "Same?", "Circle yes."], tools=EG(2, 3, "cookies"),
+            point="Equal means the same in each (Step 2).", say="“Is it shared equally?”", ell="Frame: “There are 3 in each.”", tier2="Match the cookies one to one.",
+            watch="Circling no. Response: “Count both plates.”"),
+        _gd(intro="We count the sheep.", steps=["Touch each sheep.", "Say one number for each.", "Say the last number: 8."], tools=[{"k": "counters", "n": 8, "color": "red"}],
+            point="Counts 8 objects.", say="“How many sheep?”", ell="Frame: “There are 8 sheep.”", tier2="Put a counter on each sheep.",
+            watch="Missing a sheep. Response: “Touch each one.”",
+            stuck="Gate: count small sets one to one first."),
+    ],
+    ido=[
+        _gd(intro="We put 2 sheep in each field.", steps=["Count all: 8.", "Put 2 in a field.", "Fill the next field.", "Count the fields: 4."],
+            tools=EG(4, 2, "sheep"),
+            point="Grouping: a set number in each, count the groups.", say="“How many fields do we need?”", student="“There are 4 groups of 2. There are 8 sheep altogether.”",
+            ell="Frame: “There are ___ groups of ___.”", tier2="Move real animals.",
+            watch="Putting 3 in a field. Response: “2 in each field.”"),
+        _gd(intro="We check if the groups are equal.", steps=["Count each field.", "Same number?", "Move 1 sheep to make them equal."],
+            tools=EG(4, 2, "sheep"),
+            point="Equal groups have the same number.", say="“Are the groups equal?”", student="“The groups are not equal because one has 3.”",
+            ell="Frame: “The groups are not equal because ___.”", tier2="Line the groups up side by side.",
+            watch="Saying equal because there are 4 fields. Response: “Count each field.”"),
+    ],
+    wedo=[
+        _gd(intro="We put the cows in groups of 4.", steps=["Count all: 8.", "Put 4 in each field.", "Count the fields: 2."],
+            tools=EG(2, 4, "cows"),
+            point="Bigger groups: fewer groups.", say="“How many fields?”", student="“There are 2 groups of 4.”",
+            ell="Frame: “There are ___ groups of ___.”", tier2="Count 1, 2, 3, 4 into each field.",
+            watch="Saying 4 (the group size). Response: “How many groups? Count the fields.”"),
+        _gd(intro="We put the chicks in groups of 3.", steps=["Make a group of 3.", "Make another.", "And another.", "1 is left over."],
+            tools=EG(3, 3, "chicks", 1),
+            point="Sometimes one is left over.", say="“Any left over?”", student="“There are 3 groups of 3. There is 1 left over.”",
+            ell="Frame: “There is 1 left over.”", tier2="Use 10 counters on a mat.",
+            watch="Putting 4 in a group to use it up. Response: “3 in each group. It is left over.”"),
+        _gd(intro="We put 3 cakes on each plate.", steps=["Count all: 6.", "Put 3 on a plate.", "Put 3 on the next plate.", "Count the plates: 2."],
+            tools=EG(2, 3, "cakes"),
+            point="Count how many groups.", say="“How many plates?”", student="“There are 2 groups of 3.”",
+            ell="Frame: “There are ___ plates.”", tier2="Use real plates.",
+            watch="Sharing 1 at a time. Response: “Put 3 on one plate first.”"),
+        _gd(intro="We make groups of 2, then groups of 3.", steps=["Make groups of 2: 3 groups.", "Make groups of 3: 2 groups.", "Compare."],
+            tools=EG(3, 2, "balls"),
+            point="Smaller groups: more groups.", say="“Which makes more groups?”", student="“Groups of 2 make more groups.”",
+            ell="Frame: “Groups of ___ make more groups.”", tier2="Use the same 6 real balls for both.",
+            watch="Thinking groups of 3 make more. Response: “Count the groups.”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we count the groups of 2.", steps=["Touch each loop.", "Count the loops: 3.", "Circle 3."],
+            tools=EG(3, 2, "ducks"),
+            point="Count the groups.", ell="Frame: “There are 3 groups of 2.”", tier2="Put a counter on each loop.",
+            tell="“Count the loops, not the ducks.”", watch="Circling 6. Response: “How many groups?”"),
+        _gd(intro="In this problem we draw loops round groups of 2.", steps=["Draw a loop round 2 balls.", "Draw a loop round 2 more.", "Count the loops: 3."],
+            tools=EG(3, 2, "balls"),
+            point="Make groups of 2.", ell="Frame: “There are 3 groups of 2.”", tier2="Make groups with real counters first.",
+            tell="“2 in each loop.”", watch="Loops of 3. Response: “Count the balls in the loop.”"),
+        _gd(intro="In this problem we find the equal groups.", steps=["Count each field in the top row.", "Count each field in the bottom row.", "Circle the equal groups."],
+            tools=EG(3, 2, "sheep"),
+            point="★★ Equal: the same in each group.", ell="Frame: “The groups are equal because each has 2.”", tier2="Count with a finger on each sheep.",
+            tell="“Every field must match.”", watch="Circling the bottom row (6 sheep too). Response: “Count each field.”"),
+        _gd(intro="In this problem we make groups of 3.", steps=["Draw a loop round 3 apples.", "Draw a loop round 3 more.", "Circle the apple left over."],
+            tools=EG(2, 3, "apples", 1),
+            point="★★★ Groups of 3 and a left over.", ell="Frame: “There are 2 groups of 3. There is 1 left over.”", tier2="Make groups with 7 counters.",
+            tell="“3 in each loop.”", watch="Putting 4 in a loop. Response: “3 in each. Is 1 left over?”",
+            reveals="Makes equal groups and names a left over."),
+    ],
+    exit=[
+        _gd(intro="Put 2 sheep in each field. How many fields?",
+            steps=["Cross out 2 sheep.", "Draw them in a field.", "Do it again until none are left.", "Count the fields: 3."],
+            tools=EG(3, 2, "sheep"),
+            point="Make equal groups and count the groups; name a left over.", reveals="Uses 3 fields; says 2 pots and 1 left over for 7 pencils.",
+            ell="Frame: “There are ___ groups of ___.”", tier2="Allow real animals.",
+            watch="Puts 1 in each field (sharing). Note it; do not correct during the exit ticket."),
+    ])
+set_warm(L, "grouping")
