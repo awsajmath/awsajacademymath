@@ -72,7 +72,7 @@ L = dict(
              svg=bar_model(["40", "40", "40", "10"], "130", None, fills=[BLUE, BLUE, BLUE, LORANGE]),
              work=S("130 ÷ 40 = □ r □") + f'{DEC}' + ANS("buses"), a="130 ÷ 40 = 3 r 10. Round up: 4 buses.",
              notes="ASK: 'Who sits in the orange part?' 10 people. 'Can they stay behind?' Partners choose a card, then say the stem. 4 buses."),
-        dict(prompt="Sam has 3 packs of 15 cards. He puts 6 cards on each page. How many pages can he fill?",
+        dict(prompt="Sam has 3 packs of 15 cards. Sam puts 6 cards on each page. How many pages can Sam fill?",
              svg=bar_model(["15", "15", "15"], "c = ?", "3 packs"),
              work=S("3 × 15 = c,  c = □", "□ ÷ 6 = □ r □") + DEC + ANS("full pages"), a="c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
              notes="SAY: 'Two steps. First the cards: 3 × 15 = c. c is the unknown.' c = 45. 'Then the pages: 45 ÷ 6 = 7 r 3.' ASK: 'Fill means full pages. Drop it or round up?' Drop it: 7."),
@@ -104,8 +104,8 @@ L = dict(
              work=S("3 × 25 = □", "□ ÷ 30 = □ r □", "□ buses,  □ empty seats"), a="75 ÷ 30 = 2 r 15. Round up: 3 buses. 90 − 75 = 15 empty seats."),
     ],
     exit=[
-        dict(wide=True, prompt="45 people come to a party. A table seats 6. How many tables are needed?",
-             work=S("45 ÷ 6 = □ r □") + ANS("tables"), a="45 ÷ 6 = 7 r 3. Round up: 8 tables."),
+        dict(wide=True, prompt="51 people come to a party. A table seats 6. How many tables are needed?",
+             work=S("51 ÷ 6 = □ r □") + ANS("tables"), a="51 ÷ 6 = 8 r 3. Round up: 9 tables."),
         dict(wide=True, prompt="There are 4 packs of 12 cookies. 5 cookies go on each plate. How many full plates?",
              work=S("4 × 12 = □", "□ ÷ 5 = □ r □") + ANS("full plates"), a="48 ÷ 5 = 9 r 3. Drop it: 9 full plates."),
     ],
@@ -133,8 +133,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Round up or drop it?” Then act it out with counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and cups on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: divide, pick a card, answer in a sentence. Leave the 2-step and ★★★ problems until single-step choosing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 people, 6 per table: 7 r 3, round up to 8 tables. Shows: rounds up when everyone must fit.</li><li>4 packs of 12 cookies, 5 per plate: 48 ÷ 5 = 9 r 3, 9 full plates. Shows: 2 steps, and drops the remainder for full groups.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “38 ÷ 5 = 7 r 3, so 7 vans.” “Where do the last 3 people go?” (8 vans.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>51 people, 6 per table: 8 r 3, round up to 9 tables. Shows: rounds up when everyone must fit.</li><li>4 packs of 12 cookies, 5 per plate: 48 ÷ 5 = 9 r 3, 9 full plates. Shows: 2 steps, and drops the remainder for full groups.</li></ul>
+<h4>Show call</h4><p>Show a sample answer: “52 people, 8 in each boat: 52 ÷ 8 = 6 r 4, so 6 boats.” Ask: “Where do the last 4 people go?” (7 boats.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The remainder is ___, so the answer is ___ because ___.”</p><h4>Support</h4><p>Counters and cups, a times table square, the four decision cards on the table.</p>""",
 }
@@ -217,7 +217,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Divide: 60 ÷ 8 = 7 r 4. 2. Read again: “needed”. 3. Round up. 4. Answer: 8 trips.",
         tell="“Everyone must ride. Look at the orange part of the bar.”",
         ell="Teach “trip” = one ride on the boat. Frame: “The remainder is 4, so the answer is 8 trips.”",
-        tier2="Times table square: find 56 in the 8 row, then 4 more.",
+        tier2="Times table square: find 56 in the 8 column, then 4 more.",
         watch="Answering 7 trips (4 people never ride). “Do the 4 people get a ride?”"),
     _gd(point="★★ 2 steps: b = 50, then 50 ÷ 8: drop it, 6 bracelets.",
         steps="1. Find b: 5 × 10 = 50. 2. Divide: 50 ÷ 8 = 6 r 2. 3. Can 2 beads make a bracelet? No: drop it. 4. Answer: 6 bracelets.",
@@ -241,10 +241,10 @@ for p, g in zip(L["youdo"], [
         stuck="Draw 3 buses of 30.", reveals="Uses the answer again. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="45 ÷ 6 = 7 r 3: round up, 8 tables.", reveals="Rounds up when everyone must fit.",
+    _gd(point="51 ÷ 6 = 8 r 3: round up, 9 tables.", reveals="Rounds up when everyone must fit.",
         ell="Read the question aloud. Point to “needed”.",
         tier2="Counters and a times table square allowed. No other help: this is the check.",
-        watch="Answering 7 or 7 r 3 tables. Note it for tomorrow; no help during the exit."),
+        watch="Answering 8 or 8 r 3 tables. Note it for tomorrow; no help during the exit."),
     _gd(point="4 × 12 = 48, 48 ÷ 5 = 9 r 3: drop it, 9 full plates.", reveals="Plans 2 steps and drops the remainder for full groups. Students who write 10 need the cards again tomorrow.",
         ell="Read the question aloud. Point to “full”.",
         tier2="Read aloud and allow the times table square. Accept the steps written on the frame.",

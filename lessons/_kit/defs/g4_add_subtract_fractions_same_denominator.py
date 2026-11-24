@@ -1,6 +1,6 @@
 """G4 · Add and subtract fractions with the same denominator.
 Sources: WRM Y5 Autumn Block 4 (Fractions A) Step 9 teaching slides, worksheet, TA pre-teach, answers, true or false,
-and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg: whole fraction bars shaded in one colour
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg: whole fraction bars shaded in one color
 per addend (to add), shaded parts crossed out in red (to subtract), and equation rows with write-in boxes."""
 import svg
 from lessons import SBOX, lines, choices, _gd
@@ -12,7 +12,7 @@ M = ("m", None, None, None)
 
 
 def addbar(d, parts, nb=None, unit=200, h=48, write=False):
-    """Whole bars in d parts, shaded part by part: one colour per addend."""
+    """Whole bars in d parts, shaded part by part: one color per addend."""
     cols = [C1, C2, C3]
     return fbars([R(d, sum(parts), segs=[(n, cols[i]) for i, n in enumerate(parts)], nb=nb)], unit=unit, h=h, label=False, bgap=16, write=write)
 
@@ -82,9 +82,9 @@ L = dict(
         dict(prompt="Subtract from 1 whole.", svg=col(subbar(5, 5, 3, unit=320, h=52), xeq(["1", "−", (3, 5), "=", (None, None)], fs=40), gap=10),
              a="1 − 3/5 = 2/5",
              notes="ASK: '1 whole is how many fifths?' (5/5.) 'So 5/5 − 3/5 = 2/5.' Choral: '1 is 5 fifths.'"),
-        dict(prompt="Tiny says this. True or false?", svg=col(bubble("Tiny", [(2, 7), "+", (4, 7), "=", (6, 14)], fs=38), addbar(7, [2, 4], unit=300, h=44), gap=8),
-             work=f'<p class="choices"><span class="ch">True</span><span class="ch">False</span></p>', a="False. 2/7 + 4/7 = 6/7. The denominator stays 7.",
-             notes="Cold call: 'Prove it on the bar.' 'The parts are still sevenths. The size of the part did not change, so the bottom stays 7.' 6/14 is less than half a bar, but 6 sevenths are shaded."),
+        dict(prompt="Tiny says this. True or false?", svg=col(bubble("Tiny", [(3, 4), "+", (3, 4), "=", (6, 8)], fs=38), addbar(4, [3, 3], unit=220, h=44), gap=8),
+             work=f'<p class="choices"><span class="ch">True</span><span class="ch">False</span></p>', a="False. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",
+             notes="Cold call: 'Prove it on the bars.' 'The parts are still quarters. The size of the part did not change, so the bottom stays 4.' 6/8 is less than 1 whole bar, but more than 1 whole bar is shaded."),
     ],
     youdo=[
         dict(stars=1, prompt="Use the bars. Add.", svg=col(addbar(5, [3, 4], unit=220, h=46), xeq([c(3, 5, 0), "+", c(4, 5, 1), "=", (None, 5), "=", M], fs=36), gap=10),
@@ -101,9 +101,9 @@ L = dict(
         dict(stars=2, prompt="Calculate. Write the answers as mixed numbers.",
              svg=col(xeq([(7, 9), "+", (2, 9), "+", (8, 9), "=", (None, 9)], fs=38), xeq(["=", M], fs=38), xeq([(21, 5), "−", (2, 5), "−", (3, 5), "=", (None, 5)], fs=38), xeq(["=", M], fs=38), gap=4),
              a="17/9 = 1 8/9 and 16/5 = 3 1/5"),
-        dict(stars=3, prompt="Dora has 2 3/8 litres of juice. She pours out 9/8 litres. How much juice is left?",
-             svg=col(xeq([("m", 2, 3, 8), "=", (None, 8)], fs=36), xeq([(None, 8), "−", (9, 8), "=", (None, 8), "=", M, "litres"], fs=34), gap=14),
-             a="2 3/8 = 19/8. 19/8 − 9/8 = 10/8 = 1 2/8 litres"),
+        dict(stars=3, prompt="Dora has 2 3/8 liters of juice. Dora pours out 9/8 liters. How much juice is left?",
+             svg=col(xeq([("m", 2, 3, 8), "=", (None, 8)], fs=36), xeq([(None, 8), "−", (9, 8), "=", (None, 8), "=", M, "liters"], fs=34), gap=14),
+             a="2 3/8 = 19/8. 19/8 − 9/8 = 10/8 = 1 2/8 liters"),
         dict(stars=3, prompt="Use the cards. Find two pairs with a total of 2.",
              svg=col(cards2([(9, 8), (13, 8), (7, 8), (3, 8)], fs=38, write=False, ch=100), xeq([(None, 8), "+", (None, 8), "=", "2"], fs=36), xeq([(None, 8), "+", (None, 8), "=", "2"], fs=36), gap=8),
              a="9/8 + 7/8 = 16/8 = 2 and 13/8 + 3/8 = 16/8 = 2"),
@@ -122,7 +122,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1wx6mz4GI0s0YwsdlhhVMiLyqHsQxx
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To add or subtract fractions with the same denominator, add or subtract only the numerators; the denominator stays the same, and answers greater than 1 are written as mixed numbers: “When the denominators are the same, I just add / subtract the numerators.”</p>
 <div class="dnm"><b>Do not miss:</b> never add the denominators. 2/7 + 4/7 = 6/7, not 6/14. 3/4 + 3/4 is 6/4 = 1 1/2, not 6/8.</div>
-<h4>Key model</h4><p>Bars cut into that denominator: shade to add (one colour per fraction), cross out to subtract.</p>
+<h4>Key model</h4><p>Bars cut into that denominator: shade to add (one color per fraction), cross out to subtract.</p>
 <h4>Avoid</h4><p>Different denominators (later steps).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, multiply and divide, time, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A fraction as counted parts: 3 fifths.</li><li>Improper to mixed: 6/5 = 1 1/5.</li><li>1 whole = 7/7.</li></ul>
@@ -160,7 +160,7 @@ L["learn_guide"] = _gd(point="Same denominator: add or subtract the numerators; 
                        watch="Adding the denominators (6/14). “The size of the part did not change.”")
 for p, g in zip(L["ido"], [
     _gd(point="Add on bars: 2/5 + 4/5 = 6/5 = 1 1/5.", say="“The denominators are the same. What do we do to the numerators?”",
-        student="“When the denominators are the same, I just add the numerators.”", ell="Point to each colour, then to its fraction.",
+        student="“When the denominators are the same, I just add the numerators.”", ell="Point to each color, then to its fraction.",
         tier2="Shade real fifths strips: 2 blue, 4 orange.", watch="Writing 6/10. “Are the parts still fifths? Bottom stays 5.”"),
     _gd(point="Three fractions: 13/8 = 1 5/8.", say="“Does the bottom number change? Why not?”", student="“8/8 makes one whole, so 13/8 = 1 and 5/8.”",
         ell="Frame: “13 eighths is ___ whole and ___ eighths.”", tier2="Add two fractions first, then the third.",
@@ -176,9 +176,9 @@ for p, g in zip(L["wedo"], [
         tier2="Cross out on real quarter strips.", watch="Adding: 8/4. “Finger on the sign: add or subtract?”"),
     _gd(point="Whole minus a fraction: 1 = 5/5, so 1 − 3/5 = 2/5.", say="“1 whole is how many fifths?”", ell="Choral: “1 is 5 fifths.”",
         tier2="Shade a whole bar, then cross out 3.", watch="Writing 1 − 3/5 = 3/5 or 2. “Write 1 as 5/5 first.”"),
-    _gd(point="Reject adding denominators: 2/7 + 4/7 = 6/7.", say="“True or false? Prove it on the bar.”", student="“False. The denominator stays 7.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Count the shaded sevenths on the bar.",
-        watch="Saying true because 7 + 7 = 14. “Are the parts fourteenths? Count them.”", reveals="Whether students see the denominator as the part size."),
+    _gd(point="Reject adding denominators: 3/4 + 3/4 = 6/4 = 1 2/4.", say="“True or false? Prove it on the bars.”", student="“False. The denominator stays 4.”",
+        ell="Frame: “Tiny is wrong because ___.”", tier2="Count the shaded quarters on the bars.",
+        watch="Saying true because 4 + 4 = 8. “Are the parts eighths? Count them.”", reveals="Whether students see the denominator as the part size."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Add on bars: 3/5 + 4/5 = 7/5 = 1 2/5.", steps="1. Count the blue and the orange fifths. 2. Add the numerators: 3 + 4. 3. Keep the 5. 4. 5 fifths = 1 whole, so write the mixed number.",
@@ -199,7 +199,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Three fractions: 17/9 = 1 8/9 and 16/5 = 3 1/5.", steps="1. Work left to right. 2. Add or subtract the numerators. 3. Keep the denominator. 4. Change to a mixed number.",
         tell="“Look at every sign. Some are + and some are −.”", ell="Read the calculation aloud before you start.",
         tier2="Cover all but the first two fractions.", watch="Adding all of 21, 2 and 3. “The signs are minus.”"),
-    _gd(point="★★★ Change the mixed number first: 19/8 − 9/8 = 10/8 = 1 2/8.", steps="1. Change 2 3/8 to eighths: 19/8. 2. Subtract 9/8. 3. Change 10/8 to a mixed number. 4. Write litres.",
+    _gd(point="★★★ Change the mixed number first: 19/8 − 9/8 = 10/8 = 1 2/8.", steps="1. Change 2 3/8 to eighths: 19/8. 2. Subtract 9/8. 3. Change 10/8 to a mixed number. 4. Write liters.",
         tell="“Change the mixed number into eighths first.”", ell="Underline “has” and “pours out” (take away).",
         tier2="Draw 3 bars in eighths and shade 19.", watch="Writing 2 3/8 = 23/8. “2 wholes is 16 eighths, plus 3.”", reveals="Uses improper fractions to subtract. Skip if overloaded."),
     _gd(point="★★★ Pairs that make 2: 2 = 16/8.", steps="1. 2 wholes = 16 eighths. 2. Find two cards whose numerators make 16. 3. Write each pair.",

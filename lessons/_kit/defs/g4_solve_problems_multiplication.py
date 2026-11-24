@@ -89,13 +89,13 @@ L = dict(
              work=S("390 + □ = □"), a="26 × 16 = 390 + 26 = 416"),
         dict(stars=3, prompt="Tiny: “45 × 99 = 4,500 − 1 = 4,499.” Is Tiny right?",
              work=yes_no() + lines(2), a="No. × 99 is × 100 subtract 1 lot of 45: 4,500 − 45 = 4,455."),
-        dict(stars=3, prompt="Lorry: 123 km × 43 days. Train: 132 km × 34 days. Which goes further?",
+        dict(stars=3, prompt="Truck: 123 km × 43 days. Train: 132 km × 34 days. Which goes further?",
              work=S("123 × 43 = □", "132 × 34 = □") + f'<p class="frame" style="line-height:10mm">The {SBOX} goes {SBOX} km further.</p>',
-             a="Lorry 5,289 km, train 4,488 km. The lorry travels 801 km further."),
+             a="Truck 5,289 km, train 4,488 km. The truck travels 801 km further."),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 51 × 99 in a quick way.", svg=adjust_bar(51, 99),
-             work=S("51 × 100 = □", "□ − 51 = □"), a="5,100 − 51 = 5,049"),
+        dict(wide=True, prompt="Work out 51 × 99 in a quick way.",
+             work=S("51 × 100 = □", "51 × 99 = □ − □ = □"), a="5,100 − 51 = 5,049"),
         dict(wide=True, prompt="1,462 × 27 = 39,474. Use it to work out 1,462 × 28.",
              work=S("39,474 + □ = □"), a="39,474 + 1,462 = 40,936"),
     ],
@@ -121,9 +121,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>× 101: takes away instead of adding.</b> “Is 101 more or less than 100?”</li><li><b>Stops after one part (12 × 85 only):</b> “You found one group. What about the 8 children?”</li></ul>
 <h4>If stuck</h4><p>Offer two methods: “Which is quicker, and why?” before they explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and place value chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tiny, lorry and train) until the adjust method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read, choose ×, × 100 and adjust. Leave the ★★★ problems (Tiny, truck and train) until the adjust method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>51 × 99 = 5,100 − 51 = 5,049. Shows: adjusts from a near fact and subtracts the whole number.</li><li>1,462 × 28 = 39,474 + 1,462 = 40,936. Shows: adjusts from a known product.</li></ul>
-<h4>Show call</h4><p>Show 37 × 99: “Which is more efficient: long multiplication or × 100 then subtract? Prove it.”</p>""",
+<h4>Show call</h4><p>Show 64 × 99: “Which is more efficient: long multiplication or × 100 then subtract? Prove it.” (6,400 − 64 = 6,336.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The strategy I chose is ___ because ___. First I ___, then I ___.”</p><h4>Support</h4><p>Times table square, place value chart, mini-whiteboards.</p>""",
 }
@@ -172,7 +172,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Factor pair: × 12 = × 3 × 4. 1,452.", say="“Which factor pair of 12 can we use?”",
         ell="Partner A says “121 × 3 = 363”, partner B says “363 × 4 = 1,452”.",
         tier2="Give the factor pairs of 12 on a card. × 4 as double, double.",
-        stuck="List the factor pairs of 12 first.", watch="Using × 3 then × 9."),
+        stuck="List the factor pairs of 12 first.", watch="Using × 3 then × 9 (3 + 9 = 12). “Multiply the factors: does 3 × 9 make 12?”"),
     _gd(point="Two products, then add: $1,340.", say="“You found one group. What about the 8 children?”",
         ell="Teach “raise” = collect money and “altogether” = all together. Frame: “First I ___, then I ___, then I added.”",
         tier2="One bar for each group of children.", watch="Stopping at 1,020. “Did you find the 8 children too?”"),
@@ -220,11 +220,11 @@ for p, g in zip(L["youdo"], [
         tier2="Draw the area bar for 45 × 99 and point to the strip.",
         watch="Agreeing with Tiny. “How wide is the strip we take away?”",
         reveals="Understands the adjust. Skip if overloaded."),
-    _gd(point="★★★ Two products, compare, then subtract: lorry, 801 km.",
-        steps="1. Lorry: 123 × 43 = 5,289. 2. Train: 132 × 34 = 4,488. 3. Bigger is the lorry. 4. 5,289 − 4,488 = 801 km.",
+    _gd(point="★★★ Two products, compare, then subtract: truck, 801 km.",
+        steps="1. Truck: 123 × 43 = 5,289. 2. Train: 132 × 34 = 4,488. 3. Bigger is the truck. 4. 5,289 − 4,488 = 801 km.",
         tell="“Find both distances first. Then find the difference.”",
-        ell="Teach “further” = a longer way. Frame: “The lorry goes 801 km further.”",
-        tier2="Do the lorry only, with a grid method frame.",
+        ell="Teach “further” = a longer way. Frame: “The truck goes 801 km further.”",
+        tier2="Do the truck only, with a grid method frame.",
         watch="Guessing from the digits (same digits, so the same). “Work out both.”",
         stuck="“First find each distance, then compare.”", reveals="Multi-step planning. Skip if overloaded."),
 ]): p["guide"] = g

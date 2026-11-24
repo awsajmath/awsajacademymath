@@ -146,7 +146,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: times as many (divide) vs more (subtract) with bars. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Lily $28 is 4 times as much as Sam: 28 ÷ 4 = $7. Shows: finds the small amount.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “Ben has 24 times as many.” “Is 24 the times or the more?”</p>""",
+<h4>Show call</h4><p>Show a sample answer: “Nora has 30 beads. Sara has 5. Nora has 25 times as many.” Ask: “Is 25 the times or the more? How many 5s make 30?” (6 times as many.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, a “Times? ÷ · More? −” card.</p>""",
 }
@@ -176,12 +176,12 @@ for p, g in zip(L["ido"], [
         tier2="Paper strips: lay the 6-inch strip along the 18-inch strip 3 times.",
         watch="Answering 12 (18 − 6). “That is how much longer. How many copies?”"),
     _gd(point="Same numbers, two questions: more → 12 − 4 = 8; times → 12 ÷ 4 = 3.", say="“More or times?”",
-        ell="Underline “more” in one colour and “times” in another. Frame: “More means subtract. Times means divide.”",
+        ell="Underline “more” in one color and “times” in another. Frame: “More means subtract. Times means divide.”",
         tier2="Cubes: 12 and 4. Show the extra 8, then show 3 towers of 4.",
         watch="Giving 8 for both. “Is 12 eight copies of 4?”"),
     _gd(point="Small amount unknown: 72 = 8 × b, b = 72 ÷ 8 = 9.", say="“8 equal cells make $72. What is one cell?”",
         ell="Teach “costs” and “times as much”. Frame: “The ball costs $9.”",
-        tier2="Times table square: find 72 in the 8 row.",
+        tier2="Times table square: find 72 in the 8 column.",
         watch="Answering 576 (72 × 8). “Is a ball more than a bike?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -221,12 +221,12 @@ for p, g in zip(L["youdo"], [
         steps="1. Shirt $8, jacket $56. 2. 56 = n × 8. 3. n = 56 ÷ 8 = 7.",
         tell="“Times as much is the same as times as many.”",
         ell="Teach “jacket”, “shirt”. Frame: “The jacket costs 7 times as much.”",
-        tier2="Times table square: 8 row, find 56.", watch="Answering $48 (56 − 8). “Times or more?”"),
+        tier2="Times table square: 8 column, find 56.", watch="Answering $48 (56 − 8). “Times or more?”"),
     _gd(point="★★ Small amount unknown: 90 = 9 × h, h = 10.",
         steps="1. The bike is 9 helmets. 2. 90 = 9 × h. 3. h = 90 ÷ 9 = 10. 4. Check: 9 × 10 = 90.",
         tell="“The helmet costs less. Your answer must be smaller than $90.”",
         ell="Teach “helmet”. Point to “that is 9 times as much as”.",
-        tier2="Draw 9 cells for the bike; share $90.", watch="Answering $810 (90 × 9). “Is a helmet dearer than a bike?”"),
+        tier2="Draw 9 cells for the bike; share $90.", watch="Answering $810 (90 × 9). “Does a helmet cost more than a bike?”"),
     _gd(point="★★ Write the equation with n: 42 = n × 6, n = 7.",
         steps="1. Big first: 42 = n × 6. 2. Divide: 42 ÷ 6 = 7. 3. n = 7.",
         tell="“Put the big number before the =. n is the times.”",

@@ -78,9 +78,9 @@ L = dict(
              a="2/5 = 6/15, so 2/5 < 7/15",
              notes="ASK: '5 × what = 15?' (× 3.) 'So 2 × 3 = 6.' 2/5 = 6/15. 'Now compare 6/15 and 7/15.' Partner A finds the equivalent fraction, partner B writes the sign."),
         dict(prompt="Tiny is comparing. Is Tiny right?",
-             svg=col(bubble("Tiny", [(2, 3), "&lt;", (2, 9)], fs=40), pair((2, 3), (2, 9)), gap=8),
-             work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 2/3 > 2/9 (thirds are bigger than ninths).",
-             notes="Cold call: 'Tiny says 2/3 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
+             svg=col(bubble("Tiny", [(4, 5), "&lt;", (4, 9)], fs=40), pair((4, 5), (4, 9)), gap=8),
+             work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 4/5 > 4/9 (fifths are bigger than ninths).",
+             notes="Cold call: 'Tiny says 4/5 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Shade the bars. Then write &lt;, &gt; or =.", svg=col(pair((1, 4), (3, 4), write=True), cmp((1, 4), (3, 4), fs=44), gap=12),
@@ -173,10 +173,10 @@ for p, g in zip(L["wedo"], [
     _gd(point="Same numerator: 3/10 &lt; 3/4.", say="“Which bar has the bigger parts?”", ell="Choral: “Same numerator, the greater denominator is smaller.”",
         tier2="Lay a quarters strip over a tenths strip.", watch="Choosing 3/10 because 10 is bigger. “More parts, smaller parts.”"),
     _gd(point="Make a common denominator: 2/5 = 6/15, then 6/15 &lt; 7/15.", say="“5 × what = 15?”", ell="Partner A says the multiplier, partner B the new numerator.",
-        tier2="Times table square: find 15 in the 5 row.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
+        tier2="Times table square: find 15 in the 5 column.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
         stuck="Forced choice: “× 3 or + 10?”"),
-    _gd(point="Reject Tiny's rule: 2/3 &gt; 2/9.", say="“Tiny says 2/3 is less. Is Tiny right? How do you know?”",
-        student="“Tiny is wrong. Thirds are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
+    _gd(point="Reject Tiny's rule: 4/5 &gt; 4/9.", say="“Tiny says 4/5 is less. Is Tiny right? How do you know?”",
+        student="“Tiny is wrong. Fifths are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
         tier2="Point to the two shaded lengths first, then decide.", watch="Agreeing with Tiny. “Which shaded part is longer?”",
         reveals="Whether students reject “bigger denominator = bigger”."),
 ]): p["guide"] = g
@@ -220,5 +220,5 @@ for p, g in zip(L["exit"], [
     _gd(point="3/4 = 6/8, so 3/4 &gt; 5/8.", ell="Read the answer aloud with “greater than”.", tier2="Allow a fraction wall.",
         watch="Writing &lt; because 5 &gt; 3. “Make the denominators the same first.”", reveals="Common denominator by equivalence."),
     _gd(point="3/10 &gt; 3/23: same numerator.", ell="Frame: “Same numerator, the greater denominator is smaller.”", tier2="Draw two quick bars.",
-        watch="Writing &lt; because 23 is bigger.", reveals="Same numerator rule. Students who say 3/23 is greater need the bar pre-teach tomorrow."),
+        watch="Writing &lt; because 23 is bigger. Note it: re-teach with two bars tomorrow.", reveals="Same numerator rule. Students who say 3/23 is greater need the bar pre-teach tomorrow."),
 ]): p["guide"] = g
