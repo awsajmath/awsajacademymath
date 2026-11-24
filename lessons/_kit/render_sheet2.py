@@ -81,13 +81,14 @@ body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line
 body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
 body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
 .remember { margin-top: 1mm; }
-/* multi-digit adding and subtracting: a square grid to write on, so digits line up in columns */
-.gridpad { flex: 1 1 auto; min-height: 24.6mm; margin: 1.5mm 0 0.5mm; border: 1px solid #9fb6cf; border-radius: 1.5mm;
+/* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
+   5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
+   digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
+.gridpad { flex: 0 0 auto; align-self: center; height: 30.6mm; margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: flex; flex-direction: column; }
-/* 4 rows of squares (carry, two numbers, answer); never fewer than 3 */
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { min-height: 18.6mm; }
+.cell.hasgrid { display: flex; flex-direction: column; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { height: 24.6mm; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
 """
@@ -164,13 +165,25 @@ def needs_grid(html):
     return bool(WORK_RE.search(t))
 
 
+def grid_digits(html):
+    """Most digits in any number of the cell's addition or subtraction (commas ignored)."""
+    t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
+    nums = []
+    for rx in (CALC_RE, WORK_RE):
+        for m in rx.finditer(t): nums += re.findall(r'\d[\d,]*\d|\d', m.group(0))
+    return max([len(n.replace(',', '')) for n in nums] or [2])
+
+
 def gridify(html):
-    """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction."""
+    """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction:
+    5 squares high, digits + 2 squares wide (6 mm squares)."""
     if not needs_grid(html): return html
+    w = (grid_digits(html) + 2) * 6 + 0.6
+    pad = f'<div class="gridpad" style="width:{w:.1f}mm"></div>'
     html = html.replace('class="cell', 'class="hasgrid cell', 1)
     if '<div class="gapfill"></div>' in html:
-        return html.replace('<div class="gapfill"></div>', '<div class="gridpad"></div>', 1)
-    return html[:-len('</div>')] + '<div class="gridpad"></div></div>'
+        return html.replace('<div class="gapfill"></div>', pad, 1)
+    return html[:-len('</div>')] + pad + '</div>'
 
 
 def _head(html):

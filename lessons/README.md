@@ -31,3 +31,11 @@ Page 1 is always I can + Warm-up + Check. Everything after is packed onto as few
 problem going below its minimum size, then every page is stretched so it is full: the extra room goes to the problems
 (bigger pictures and work space), never to empty margins. Target 4 pages; 5 only when the work needs the room.
 A section bar stays with its first problem and the exit ticket stays whole.
+
+Grid paper: every multi-digit addition or subtraction the student works out (both numbers 2 digits or more, answer to write)
+gets written working space on square grid paper (6 mm squares), so digits line up in columns. The grid is 5 squares high:
+a row for carried or exchanged digits, the first number, the second number with its sign, the answer, and a spare row for
+crossing out and rewriting in subtraction. It is the digits + 2 squares wide: one column for the + or − sign and one for an
+answer that grows a digit (a 5-digit problem gets 7 by 5). Only when a sheet will not fit its pages does it drop to 4 squares
+high, never fewer. Problems with a picture, bar model or drawing box keep their own work space. `gridify()` in
+`render_sheet2.py` adds the grid; a check must confirm every such problem has one.
