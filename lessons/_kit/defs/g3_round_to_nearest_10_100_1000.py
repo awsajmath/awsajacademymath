@@ -37,7 +37,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">3 × 8 = {SBOX}</p>', a="24", slide="3 × 8 = ___"),
              high=dict(q=f'<p class="big">8 × 9 = {SBOX}</p>', a="72", slide="8 × 9 = ___")),
         dict(low=dict(q=f'How many faces does a cube have?<p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have?"),
-             high=dict(q=f'How many sides in all: 2 quadrilaterals and 1 pentagon?<p class="big">{SBOX}</p>', a="13", slide="How many sides in all: 2 quadrilaterals and 1 pentagon?")),
+             high=dict(q=f'How many sides in all: 2 pentagons and 1 octagon?<p class="big">{SBOX}</p>', a="18", slide="How many sides in all: 2 pentagons and 1 octagon?")),
     ],
     prereq=[
         dict(q=f'<p class="big">2,478 is between 2,000 and {SBOX}</p>', a="3,000", slide="2,478 is between 2,000 and ___"),
@@ -74,7 +74,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Round 3,452 to the nearest 10.", svg=half(3450, 3460, 3452), work=RS(3452), a="3,450"),
-        dict(stars=1, prompt="Round 4,549 to the nearest 100.", svg=half(4500, 4600, 4549), work=RS(4549), a="4,500"),
+        dict(stars=1, prompt="Round 7,329 to the nearest 100.", svg=half(7300, 7400, 7329), work=RS(7329), a="7,300"),
         dict(stars=1, prompt="Round 6,700 to the nearest 1,000.", svg=half(6000, 7000, 6700), work=RS(6700), a="7,000"),
         dict(stars=2, prompt="Sam rounds 2,004 to the nearest 10, 100 and 1,000.", work=RS(2004, 10) + RS(2004, 100) + RS(2004, 1000), a="2,000 · 2,000 · 2,000"),
         dict(stars=2, prompt="Round each number.", work=RS(8962, 100) + RS(1705, 1000) + RS(7511, 1000), a="9,000 · 2,000 · 8,000"),
@@ -113,7 +113,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the line model visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: round to the nearest 10, 100 and 1,000 with the line and the stem. Leave the ★★★ “what could it be?” problem until rounding is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7,126 to the nearest 10 is 7,130. Shows: checks the ones.</li><li>4,996 to the nearest 100 is 5,000; 2,006 to the nearest 1,000 is 2,000. Shows: picks the right column.</li></ul>
-<h4>Show call</h4><p>Show 9,515 on the 9,500 to 9,600 line. “Nearest 100: closer to 9,500 or 9,600? How do you know?”</p>""",
+<h4>Show call</h4><p>Show 8,615 on the 8,600 to 8,700 line. “Nearest 100: closer to 8,600 or 8,700? How do you know?” (8,600: the tens digit is 1)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest ___ is ___.”</p><h4>Support</h4><p>A place value chart to underline the column to check.</p>""",
 }
@@ -154,8 +154,8 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="3,452 to the nearest 10 is 3,450.", steps="1. The two tens: 3,450 and 3,460. 2. Before or after the red halfway? 3. Before: 3,450.", tell="“Only the tens and ones change.”",
         ell="Frame: “3,452 rounds to ___.”", tier2="Count the jumps each way.", watch="Writing 3,500. Response: “Nearest 10, not 100.”"),
-    _gd(point="4,549 to the nearest 100 is 4,500.", steps="1. The two hundreds: 4,500 and 4,600. 2. Halfway is 4,550. 3. 4,549 is just before: 4,500.", tell="“Check the tens digit: 4.”",
-        ell="Point to the closer end and say it.", tier2="Underline the tens digit.", watch="Writing 4,600 (from 4,550). Response: “Start from 4,549.”"),
+    _gd(point="7,329 to the nearest 100 is 7,300.", steps="1. The two hundreds: 7,300 and 7,400. 2. Halfway is 7,350. 3. 7,329 is before halfway: 7,300.", tell="“Check the tens digit: 2.”",
+        ell="Point to the closer end and say it.", tier2="Underline the tens digit.", watch="Writing 7,330 (nearest 10). Response: “Nearest 100: does your answer end in 00?”"),
     _gd(point="6,700 to the nearest 1,000 is 7,000.", steps="1. The two thousands: 6,000 and 7,000. 2. Halfway is 6,500. 3. After: 7,000.", tell="“Check the hundreds digit: 7.”",
         ell="Frame: “6,700 is closer to ___.”", tier2="Forced choice: 6,000 or 7,000.", watch="Writing 6,000. Response: “6,700 is past 6,500.”"),
     _gd(point="★★ The same answer at every place is fine: 2,004 → 2,000.", steps="1. Nearest 10: check the ones (4). 2. Nearest 100: the tens (0). 3. Nearest 1,000: the hundreds (0).",

@@ -74,11 +74,11 @@ L = dict(
              notes="ASK: 'Which numbers are between 235 and 244?' Test each with a partner: '234 is closer to 230. 235 goes to 240.' 245 goes to 250."),
     ],
     youdo=[
-        dict(stars=1, prompt="Round 27 to the nearest 10.", svg=rline(20, 30, 10, value=27, **HALF), work=RS(27), a="30"),
-        dict(stars=1, prompt="Round 23 to the nearest 10.", svg=rline(20, 30, 10, value=23, **HALF), work=RS(23), a="20"),
-        dict(stars=1, prompt="Round 45 to the nearest 10.", svg=rline(40, 50, 10, value=45, **HALF), work=RS(45), a="50 (a 5 goes to the next ten)"),
+        dict(stars=1, prompt="Round 27 to the nearest 10.", svg=rline(20, 30, 10, value=27, labels=[20, 25, 30], **HALF), work=RS(27), a="30"),
+        dict(stars=1, prompt="Round 23 to the nearest 10.", svg=rline(20, 30, 10, value=23, labels=[20, 25, 30], **HALF), work=RS(23), a="20"),
+        dict(stars=1, prompt="Round 45 to the nearest 10.", svg=rline(40, 50, 10, value=45, labels=[40, 45, 50], **HALF), work=RS(45), a="50 (a 5 goes to the next ten)"),
         dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(41) + RS(79) + RS(99), a="40 · 80 · 100"),
-        dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(712) + RS(125) + RS(898), a="710 · 130 · 900"),
+        dict(stars=2, prompt="Round each number to the nearest 10.", work=RS(712) + RS(125) + RS(697), a="710 · 130 · 700"),
         dict(stars=2, prompt="Circle the numbers that round to 380.", work=choices([389, 379, 371, 381, 375, 385]), a="379, 381, 375"),
         dict(stars=3, prompt="Annie says 562 rounded to the nearest 10 is 570. Is Annie correct?", work=yes_no() + RS(562),
              a="No. The ones digit is 2, so 562 is closer to 560."),
@@ -114,7 +114,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: two multiples, closer, the ones digit and the 5 rule on 2-digit numbers. Leave 3-digit numbers and the ★★★ reasoning until 2-digit rounding is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Round 34, 145, 898: 30, 150, 900. Shows: the ones digit and the 5 rule.</li><li>761 and 763 round to 760 (765 and 767 go to 770). Shows: the 5 or more rule.</li></ul>
-<h4>Show call</h4><p>Show 75 on the line. “It is exactly halfway: which ten do we round to, and what is the rule?”</p>""",
+<h4>Show call</h4><p>Show 85 on an 80 to 90 line. “It is exactly halfway: which ten do we round to, and what is the rule?” (90)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 10 is ___.”</p><h4>Support</h4><p>A 0 to 100 number line and a hundred square.</p>""",
 }
@@ -154,13 +154,13 @@ for p, g in zip(L["youdo"], [
     _gd(point="27 is after halfway: 30.", steps="1. The two tens: 20 and 30. 2. Is 27 before or after the red halfway mark? 3. After: 30.", tell="“Look at the red halfway mark.”",
         ell="Frame: “27 rounds to ___.”", tier2="Count the jumps each way.", watch="Writing 20. Response: “Count the jumps to 30: 3.”"),
     _gd(point="23 is before halfway: 20.", steps="1. The two tens: 20 and 30. 2. Before or after halfway? 3. Before: 20.", tell="“Fewer jumps means closer.”",
-        ell="Point to 20, say “closer”.", tier2="Hop a finger back to 20.", watch="Writing 30 (round up habit). Response: “Which end is closer?”"),
+        ell="Point to 20, say “closer”.", tier2="Hop a finger back to 20.", watch="Writing 30 (always going to the next ten). Response: “Which end is closer?”"),
     _gd(point="45 is exactly halfway: 50.", steps="1. The two tens: 40 and 50. 2. 45 is on the red halfway mark. 3. A 5 goes to the next ten.", tell="“On halfway? Go to the next ten.”",
         ell="Say the rule: “A 5 rounds to the next ten.”", tier2="Point to the red mark.", watch="Writing 40. Response: “Halfway goes to the next ten.”"),
     _gd(point="★★ Use the ones digit: 0 to 4 back, 5 to 9 on.", steps="1. Find the two tens. 2. Check the ones digit. 3. Less than 5: the ten before. 5 or more: the next ten.",
         tell="“99 is between 90 and 100.”", ell="Say each number aloud before rounding.", tier2="Draw a quick line for 99.", watch="99 → 90 or 910. Response: “The next ten after 90 is 100.”"),
-    _gd(point="★★ 3-digit numbers: 712, 125, 898.", steps="1. Find the two tens (710 and 720). 2. Check the ones. 3. Write the closer ten.", tell="“Only the tens and ones change.”",
-        ell="Frame: “___ is between ___ and ___.”", tier2="Cover the hundreds digit.", watch="898 → 800 or 890. Response: “898 is between 890 and 900. 8 is 5 or more.”"),
+    _gd(point="★★ 3-digit numbers: 712, 125, 697.", steps="1. Find the two tens (710 and 720). 2. Check the ones. 3. Write the closer ten.", tell="“Only the tens and ones change.”",
+        ell="Frame: “___ is between ___ and ___.”", tier2="Cover the hundreds digit.", watch="697 → 600 or 690. Response: “697 is between 690 and 700. 7 is 5 or more.”"),
     _gd(point="★★ Which numbers round to 380? 375 to 384.", steps="1. Test each number. 2. Find its two tens. 3. Circle it if it is closer to 380.", tell="“375 goes to 380. 385 goes to 390.”",
         ell="Say: “___ rounds to ___.”", tier2="Draw a 370 to 390 line.", watch="Circling 385. Response: “385 is halfway between 380 and 390: next ten.”"),
     _gd(point="★★★ Annie used the tens digit: 562 → 560.", steps="1. 562 is between 560 and 570. 2. Ones digit 2: before halfway. 3. 560.", tell="“Check the ones, not the tens.”",

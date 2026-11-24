@@ -68,11 +68,11 @@ L = dict(
         dict(wide=True, prompt="Round 650 to the nearest 100.", svg=rline(600, 700, 10, value=650, end_boxes=True), work=RF(650),
              a="650 is exactly halfway. It goes to the next hundred: 700.",
              notes="ASK: 'Where is 650?' (on the red halfway mark). SAY: 'Halfway goes to the next hundred, like 75 went to 80.' Students say: '650 rounded to the nearest 100 is 700.'"),
-        dict(prompt="Round 44 to the nearest 100.", svg=half(0, 100, 44), work=RS(44), a="0 (44 is closer to 0 than 100)",
-             notes="ASK: 'Which two hundreds is 44 between?' (0 and 100). 'Is 0 a multiple of 100?' (yes). '44 is before 50, so it rounds to 0.'"),
-        dict(prompt="Tiny says 341 rounded to the nearest 100 is 340. Is Tiny correct?", work=yes_no() + RS(341),
-             a="No. 340 is the nearest 10. To the nearest 100 it is 300.",
-             notes="ASK: 'Does 340 end in 00?' (no). 'So it is not a multiple of 100.' 341 is between 300 and 400, before 350: 300. Partners say: 'Tiny rounded to the nearest 10.'"),
+        dict(prompt="Round 31 to the nearest 100.", svg=half(0, 100, 31), work=RS(31), a="0 (31 is closer to 0 than 100)",
+             notes="ASK: 'Which two hundreds is 31 between?' (0 and 100). 'Is 0 a multiple of 100?' (yes). '31 is before 50, so it rounds to 0.'"),
+        dict(prompt="Tiny says 523 rounded to the nearest 100 is 520. Is Tiny correct?", work=yes_no() + RS(523),
+             a="No. 520 is the nearest 10. To the nearest 100 it is 500.",
+             notes="ASK: 'Does 520 end in 00?' (no). 'So it is not a multiple of 100.' 523 is between 500 and 600, before 550: 500. Partners say: 'Tiny rounded to the nearest 10.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Round 230 to the nearest 100.", svg=half(200, 300, 230), work=RS(230), a="200"),
@@ -110,7 +110,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Name the two hundreds the number lies between.</li><li>Mark the halfway point (…50).</li><li>Count the jumps of 10 each way: fewer jumps is closer.</li><li>Confirm with the tens digit (0 to 4 back, 5 to 9 on).</li><li>Numbers under 50 round to 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rounds to the nearest 10:</b> “Nearest 100: which hundreds?”</li><li><b>432 → 402 or 332:</b> “The answer must end in 00. 432 is between 400 and 500.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A names the two hundreds and points to the closer one; partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>40 cannot round to 0:</b> “40 is between 0 and 100, closer to 0.”</li><li><b>Tiny's 340:</b> “Does it end in 00?”</li></ul>
+<h4>Watch for</h4><ul><li><b>40 cannot round to 0:</b> “40 is between 0 and 100, closer to 0.”</li><li><b>Tiny's 520:</b> “Does it end in 00?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “300 or 400?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Insist every answer ends in 00.</p>
 <h4>Skip if overloaded</h4><p>Protect: find two hundreds, place on the line, round to the nearer one. Leave the ★★★ limits (350 to 449) until the method is secure.</p>""",
@@ -147,10 +147,10 @@ for p, g in zip(L["wedo"], [
         watch="Answering 380. Response: “That is the nearest 10. Which hundred?”"),
     _gd(point="Halfway (650) goes to the next hundred: 700.", say="“It is on the red mark. Halfway goes to the next hundred.”", ell="Choral: “Halfway goes to the next hundred.”",
         tier2="Link to 75 → 80 from yesterday.", watch="Answering 600 or “both”. Response: “The rule: halfway goes to the next one.”"),
-    _gd(point="Numbers under 50 round to 0.", say="“Is 0 a multiple of 100?”", ell="Frame: “44 is between 0 and 100.”", tier2="Point to 0 on the line.",
-        watch="Saying it cannot be rounded, or 100. Response: “44 is before halfway, so 0.”"),
-    _gd(point="Tiny rounded to the nearest 10, not 100.", say="“Does 340 end in 00?”", student="“Tiny is wrong. 341 rounded to the nearest 100 is 300.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Draw a 300 to 400 line and mark 341.", watch="Agreeing with Tiny. Response: “Which hundreds is it between?”"),
+    _gd(point="Numbers under 50 round to 0.", say="“Is 0 a multiple of 100?”", ell="Frame: “31 is between 0 and 100.”", tier2="Point to 0 on the line.",
+        watch="Saying it cannot be rounded, or 100. Response: “31 is before halfway, so 0.”"),
+    _gd(point="Tiny rounded to the nearest 10, not 100.", say="“Does 520 end in 00?”", student="“Tiny is wrong. 523 rounded to the nearest 100 is 500.”",
+        ell="Frame: “Tiny is wrong because ___.”", tier2="Draw a 500 to 600 line and mark 523.", watch="Agreeing with Tiny. Response: “Which hundreds is it between?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="230 is before halfway: 200.", steps="1. The two hundreds: 200 and 300. 2. Before or after the red 250? 3. Before: 200.", tell="“Your answer must end in 00.”",

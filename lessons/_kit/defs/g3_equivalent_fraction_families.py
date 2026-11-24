@@ -39,17 +39,17 @@ L = dict(
     ],
     intro=dict(
         vocab=[("equivalent", "the same amount"), ("split equally", "into same-size parts"), ("fraction family", "all fractions equal to one amount")],
-        svg=pic(wall([(4, 3), (8, 6), (12, 9)], w=420, h=40, whole=False), E((3, 4), "=", (6, 8), "=", (9, 12), fs=30)),
+        svg=pic(wall([(5, 3), (10, 6), (15, 9)], w=420, h=40, whole=False), E((3, 5), "=", (6, 10), "=", (9, 15), fs=30)),
         rule="Split EVERY part into the same number of equal parts. The shaded amount stays the same, so the fractions are equivalent.",
         stem="If I divide each part into ___ equal parts, ___ is equivalent to ___.",
     ),
     ido=[
-        dict(prompt="Split each quarter into 2 equal parts.", svg=pic(split_bars(4, 3, 2, w=360), E((3, 4), "=", (None, 8))), work="", a="6/8",
-             notes="SAY: '3 quarters are shaded.' Draw a dashed line through EVERY quarter. ASK: 'How many parts now?' (8). 'How many shaded?' (6). SAY: 'If I divide each part into 2 equal parts, 3/4 is equivalent to 6/8.' ASK: 'Is the shaded amount still the same?' (Yes.)"),
-        dict(prompt="Now split each quarter into 3 equal parts.", svg=pic(family_bars(4, 3, [2, 3], w=360), E((3, 4), "=", (6, 8), "=", (None, 12), fs=30)), work="", a="9/12. Family: 3/4 = 6/8 = 9/12",
-             notes="SAY: 'We do not only split in 2. Split each quarter into 3.' Count: 12 parts, 9 shaded. SAY: '3/4 = 6/8 = 9/12. This is a fraction family: all the same amount.'"),
-        dict(prompt="Split each third into 2 equal parts.", svg=pic(split_bars(3, 1, 2, w=360), E((1, 3), "=", (None, 6))), work="", a="2/6",
-             notes="THINK ALOUD: 'Every third gets one dashed line, not just the shaded one.' Count: 6 parts, 2 shaded. SAY: 'If I divide each part into 2 equal parts, 1/3 is equivalent to 2/6.'"),
+        dict(prompt="Split each fifth into 2 equal parts.", svg=pic(split_bars(5, 3, 2, w=360), E((3, 5), "=", (None, 10))), work="", a="6/10",
+             notes="SAY: '3 fifths are shaded.' Draw a dashed line through EVERY fifth. ASK: 'How many parts now?' (10). 'How many shaded?' (6). SAY: 'If I divide each part into 2 equal parts, 3/5 is equivalent to 6/10.' ASK: 'Is the shaded amount still the same?' (Yes.)"),
+        dict(prompt="Now split each fifth into 3 equal parts.", svg=pic(family_bars(5, 3, [2, 3], w=360), E((3, 5), "=", (6, 10), "=", (None, 15), fs=30)), work="", a="9/15. Family: 3/5 = 6/10 = 9/15",
+             notes="SAY: 'We do not only split in 2. Split each fifth into 3.' Count: 15 parts, 9 shaded. SAY: '3/5 = 6/10 = 9/15. This is a fraction family: all the same amount.'"),
+        dict(prompt="Split each quarter into 3 equal parts.", svg=pic(split_bars(4, 1, 3, w=360), E((1, 4), "=", (None, 12))), work="", a="3/12",
+             notes="THINK ALOUD: 'Every quarter gets two dashed lines, not just the shaded one.' Count: 12 parts, 3 shaded. SAY: 'If I divide each part into 3 equal parts, 1/4 is equivalent to 3/12.'"),
     ],
     wedo=[
         dict(prompt="Split each part. Complete the family.", svg=pic(family_bars(4, 2, [2, 3], w=340), E((2, 4), "=", (None, 8), "=", (None, 12), fs=30)),
@@ -73,10 +73,10 @@ L = dict(
              work="", a="1/2 = 2/4 = 4/8"),
         dict(stars=2, prompt="Use the fraction wall to complete the family.", svg=pic(wall([(5, 1), (10, 2), (15, 3)], w=390, h=44, whole=False, labels=False), E((1, 5), "=", (None, 10), "=", (None, 15), fs=30)),
              work="", a="1/5 = 2/10 = 3/15"),
-        dict(stars=2, prompt="Complete the family.", svg=pic(family_bars(3, 2, [2, 3], w=330), E((2, 3), "=", (None, 6), "=", (None, 9), fs=30)),
-             work="", a="2/3 = 4/6 = 6/9"),
+        dict(stars=2, prompt="Complete the family.", svg=pic(family_bars(5, 2, [2, 3], w=330), E((2, 5), "=", (None, 10), "=", (None, 15), fs=30)),
+             work="", a="2/5 = 4/10 = 6/15"),
         dict(stars=3, prompt="Kim says 1/3 = 2/4. What mistake has Kim made?", svg=pic(part_split(3, 1, [0], 2, w=330), E((1, 3), "=", (None, 6), fs=30)),
-             work=choices(["She split only one part.", "She shaded too much."]), a="She split only one part. Split every third: 1/3 = 2/6"),
+             work=choices(["Kim split only one part.", "Kim shaded too much."]), a="Kim split only one part. Split every third: 1/3 = 2/6"),
         dict(stars=3, prompt="Amir says, “I can find all the equivalent fractions by splitting each part in half.” Do you agree?", svg=pic(split_bars(3, 1, 3, w=330), E((1, 3), "=", (None, 9), fs=30)),
              work=yes_no(), a="No. 1/3 = 3/9 comes from splitting each part into 3, not halves"),
     ],
@@ -100,7 +100,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>split equally</b> = into same-size parts</li><li><b>fraction family</b> = all the fractions equal to one amount</li></ul>
 <h4>Teacher words</h4><ul><li>“Split each part into the same number of equal smaller parts.”</li><li>“How many other ways could you split each part?”</li><li>“Why must you split ALL the parts, and split them equally?”</li><li>“Is the shaded amount still the same?”</li></ul>
 <h4>Routine</h4><p>Shade it, split each part, count the new parts, say it, write it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Start with a shaded bar (3/4).</li><li>Split every part into the same number of equal parts.</li><li>Count the new shaded parts and the new total.</li><li>Say the stem: “3/4 is equivalent to 6/8.”</li><li>Try a different split (into 3) to grow the family.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Start with a shaded bar (3/5).</li><li>Split every part into the same number of equal parts.</li><li>Count the new shaded parts and the new total.</li><li>Say the stem: “3/5 is equivalent to 6/10.”</li><li>Try a different split (into 3) to grow the family.</li></ol>
 <h4>Watch for</h4><ul><li><b>Splits only some parts:</b> “Split ALL the parts the same way, then recount.”</li><li><b>Counts lines, not parts:</b> “Count the equal parts shaded, then all the parts.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts all the parts, partner B counts the shaded parts; both say the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Same numerator = equal (Dexter):</b> “Does the shading end in the same place?”</li><li><b>“Family” unclear:</b> point down a wall column: “all equal to 1/3”.</li></ul>
@@ -108,9 +108,9 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a fraction wall on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: split each part equally and build one family with the wall. Leave the ★★★ Kim and Amir problems until splitting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2/3 split into 3: 6/9. Shows: splits each part equally and recounts.</li><li>3/4 = 6/8 = 9/12. Shows: builds a family, not just one step.</li></ul>
-<h4>Show call</h4><p>Amir: “If I just keep splitting each section in half, I can find all the equivalent fractions.” “Do you agree?” (No: you can split into 3, 4 … too.)</p>""",
+<h4>Show call</h4><p>Sam splits each quarter of 1/4 into 4 equal parts and writes 1/16. “Do you agree?” (No: 16 parts, 4 of them shaded, so 1/4 = 4/16. Count the new shaded parts.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/4 = 6/8 = 9/12: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and coloured pencils.</p>""",
+<h4>Sentence stems</h4><p>“If I divide each part into ___ equal parts, ___ is equivalent to ___.” “3/5 = 6/10 = 9/15: they are the same amount.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and coloured pencils.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have place value counters and a clock face.")
 L["learn_guide"] = _gd(point="Split every part equally: same amount, more parts.",
@@ -133,22 +133,22 @@ for p, g in zip(L["prereq"], [
         watch="Choosing 3. Response: “The denominator is the bottom number. It tells all the parts.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Split every part into 2: 3/4 = 6/8.", say="“Split each part into the same number of equal smaller parts.”",
-        student="“If I divide each part into 2 equal parts, 3/4 is equivalent to 6/8.”",
+    _gd(point="Split every part into 2: 3/5 = 6/10.", say="“Split each part into the same number of equal smaller parts.”",
+        student="“If I divide each part into 2 equal parts, 3/5 is equivalent to 6/10.”",
         ell="Gesture “split” with a chopping hand. Frame: “If I divide each part into ___ …”",
-        tier2="Fold a quarters strip in half; count the new parts.",
-        steps="1. Split every quarter. 2. Count all the parts: 8. 3. Count the shaded parts: 6. 4. Write 6/8.",
-        watch="Writing 3/8 (counting old shaded parts). Response: “Count the new small parts that are shaded.”"),
-    _gd(point="Not only halves: split each part into 3 for 9/12.", say="“How else could you split each part?”",
-        student="“3/4 = 6/8 = 9/12. They are the same amount.”",
-        ell="Pre-teach “family”: “all the fractions equal to 3/4.”",
+        tier2="Fold a fifths strip in half; count the new parts.",
+        steps="1. Split every fifth. 2. Count all the parts: 10. 3. Count the shaded parts: 6. 4. Write 6/10.",
+        watch="Writing 3/10 (counting old shaded parts). Response: “Count the new small parts that are shaded.”"),
+    _gd(point="Not only halves: split each part into 3 for 9/15.", say="“How else could you split each part?”",
+        student="“3/5 = 6/10 = 9/15. They are the same amount.”",
+        ell="Pre-teach “family”: “all the fractions equal to 3/5.”",
         tier2="Keep the first split bar beside the new one.",
         watch="“You can only split in half.” Response: “Split each into 3. Is the shading the same? Yes.”"),
-    _gd(point="Split EVERY part, not only the shaded one.", say="“Every third gets a line.”",
-        student="“If I divide each part into 2 equal parts, 1/3 is equivalent to 2/6.”",
-        ell="Frame: “1/3 is equivalent to ___.”",
-        tier2="Tick each third once it has its dashed line.",
-        watch="Splitting only the shaded third (writing 2/4). Response: “Split ALL the parts the same way, then recount.”"),
+    _gd(point="Split EVERY part, not only the shaded one.", say="“Every quarter gets two lines.”",
+        student="“If I divide each part into 3 equal parts, 1/4 is equivalent to 3/12.”",
+        ell="Frame: “1/4 is equivalent to ___.”",
+        tier2="Tick each quarter once it has its dashed lines.",
+        watch="Splitting only the shaded quarter (writing 3/6). Response: “Split ALL the parts the same way, then recount.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Two splits give two members of one family.", say="“Split into 2, then into 3.”",
@@ -204,11 +204,11 @@ for p, g in zip(L["youdo"], [
         tier2="Use a ruler down the edge; count tenths first.",
         watch="Writing 2/15. Response: “Count the shaded parts in the bottom row: 3.”"),
     _gd(point="★★ Split the same fraction two ways.",
-        steps="1. Top: each third into 2. Count. 2. Bottom: each third into 3. Count. 3. Write the family.",
-        tell="“Both bars show 2/3. Only the number of small parts changes.”",
-        ell="Frame: “If I divide each part into ___ equal parts, 2/3 is ___.”",
+        steps="1. Middle bar: each fifth into 2. Count. 2. Bottom bar: each fifth into 3. Count. 3. Write the family.",
+        tell="“All the bars show 2/5. Only the number of small parts changes.”",
+        ell="Frame: “If I divide each part into ___ equal parts, 2/5 is ___.”",
         tier2="Do one bar at a time; cover the other.",
-        watch="Writing 3/6 (counting unshaded). Response: “Count the shaded small parts.”"),
+        watch="Writing 6/10 (counting unshaded). Response: “Count the shaded small parts.”"),
     _gd(point="★★★ Kim split only one part.", student="“Kim split only one part. Split every part: 1/3 = 2/6.”",
         steps="1. Look at each third. 2. Is every third split? 3. Say Kim's mistake. 4. Split all of them: 2/6.",
         tell="“Check every part. Is every part split the same way?”",

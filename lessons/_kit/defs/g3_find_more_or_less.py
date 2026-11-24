@@ -79,7 +79,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete the table.", svg=ml_table(2906), work="", a="2,806 · 2,896 · 2,906 · 2,916 · 3,006"),
         dict(stars=3, prompt="Rosie says 100 more than 8,950 is 8,1050. Is Rosie correct?", work=yes_no() + f'<p class="frame">100 more than 8,950 is {BOX}</p>',
              a="No. 10 hundreds make 1 thousand: 9,050."),
-        dict(stars=3, prompt="Dora adds one more counter to 1,314. Circle the numbers she could make.",
+        dict(stars=3, prompt="Dora adds one more counter to 1,314. Circle the numbers Dora could make.",
              work=choices(["2,314", "1,404", "1,324", "1,315", "1,415"]), a="2,314 · 1,324 · 1,315 (not 1,404 or 1,415)"),
     ],
     exit=[
@@ -112,7 +112,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a place value chart and counters on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: more and less with no exchange, saying which column changed, and the more or less table. Leave the ★★★ reasoning (Rosie, Dora) until the chart method is secure. Keep the inverse: the exit ticket checks it.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>100 more than 3,904 = 4,004: hundreds and thousands changed. Shows: crossing a boundary and the 0 placeholder.</li><li>1,000 more than Ron's number is 3,942: Ron's number is 2,942. Shows: the inverse.</li></ul>
-<h4>Show call</h4><p>Display 4,907. “Find 100 more. Which columns change, and why do we write a 0?”</p>""",
+<h4>Show call</h4><p>Display 7,960. “Find 100 more. Which columns change, and why do we write a 0?” (8,060)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ more than ___ is ___. The ___ column changed.”</p><h4>Support</h4><p>A Th | H | T | O chart and place value counters on every table.</p>""",
 }
@@ -172,13 +172,13 @@ for p, g in zip(L["youdo"], [
         watch="Writing 9,1 or 911. Response: “The hundreds are empty. Write 0 to hold the column.”"),
     _gd(steps="1. Read the heading. 2. Find the column (10 or 100). 3. Add or take away 1 there. 4. Write the number in the box.", tell="“Blue boxes are less. Green boxes are more. Watch for 9s and 0s.”",
         point="★★ The more or less table for 2,906.", ell="Read each heading aloud, then write.", tier2="Do the two easy boxes (10 more, 100 less) first.",
-        watch="10 less than 2,906: no tens, so exchange (2,896). Response: “No tens? Exchange 1 hundred.”", reveals="Whether the student can handle both exchanges."),
+        watch="For 10 less, writing 2,996 or saying “impossible” (no tens). Response: “No tens? Exchange 1 hundred for 10 tens first: 2,896.”", reveals="Whether the student can handle both exchanges."),
     _gd(steps="1. Build 8,950. 2. Add 1 hundred: 10 hundreds. 3. Exchange for 1 thousand. 4. Write the number with 4 digits.", tell="“A 4-digit number has only 4 digits. Is 8,1050 a real number?”",
         point="★★★ Spot the error: 8,1050 is not a number; 10 hundreds make 1 thousand.", student="“Rosie is wrong. Ten hundreds is one thousand, so it is 9,050.”",
         ell="Frame: “Rosie is wrong because ___.”", tier2="Build 8,950 with counters and add one hundred.", watch="Agreeing with Rosie. Response: “Can one column hold 10?”",
         reveals="Understands exchange, not just a rule."),
     _gd(steps="1. Add a 1,000 counter: write the number. 2. Do the same for 100, 10 and 1. 3. Circle the numbers you made.", tell="“One counter changes one column only.”",
-        point="★★★ One more counter in any column: 1,000, 100, 10 or 1 more.", ell="Frame: “If she adds a ___ counter, she makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
+        point="★★★ One more counter in any column: 1,000, 100, 10 or 1 more.", ell="Frame: “If Dora adds a ___ counter, Dora makes ___.”", tier2="Give 1,314 in counters and one spare counter to place.",
         watch="Circling 1,404 (two columns changed). Response: “One counter changes one column.”", reveals="Can reason about all four columns. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
