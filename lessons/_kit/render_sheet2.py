@@ -175,7 +175,7 @@ def build_html(L):
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
-            if re.match(r'<div class="cell[^"]*\bfull\b', c):
+            if re.match(r'<div (?:data-q="[^"]*" )?class="cell[^"]*\bfull\b', c):
                 if pend: out.append(pend); pend = []
                 out.append([c])
             else:
