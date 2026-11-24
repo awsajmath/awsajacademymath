@@ -448,7 +448,8 @@
     }
     function setup() {
       pieces = []; sel = -1;
-      (Array.isArray(st.pieces) ? st.pieces : []).forEach((p, i) => { const k = typeof p === 'string' ? p : p.k; if (lib()[k]) pieces.push({ k, x: PAL + 120 + (i % 5) * 140, y: 140 + Math.floor(i / 5) * 150, rot: (p && p.rot) || 0, flip: false }); });
+      (Array.isArray(st.pieces) ? st.pieces : set === 'tangram' ? Object.keys(TANGRAM) : []).forEach((p, i) => { const k = typeof p === 'string' ? p : p.k; if (!lib()[k]) return; const tg = set === 'tangram';
+        pieces.push({ k, x: tg ? PAL + 130 + (i % 4) * 170 : PAL + 120 + (i % 5) * 140, y: tg ? 130 + Math.floor(i / 4) * 300 : 140 + Math.floor(i / 5) * 150, rot: (p && p.rot) || 0, flip: false }); });
       draw();
     }
     function draw() {
@@ -501,7 +502,7 @@
     btn(f.btns, 'Copy', () => { if (pieces[sel]) { const q = Object.assign({}, pieces[sel], { x: pieces[sel].x + 30, y: pieces[sel].y + 30 }); pieces.push(q); sel = pieces.length - 1; draw(); } });
     btn(f.btns, 'Remove', () => { if (pieces[sel]) { pieces.splice(sel, 1); sel = -1; draw(); } });
     btn(f.btns, 'Clear', () => { pieces = []; sel = -1; draw(); });
-    const sb = btn(f.btns, set === 'tangram' ? 'Pattern blocks' : 'Tangram', () => { set = set === 'tangram' ? 'blocks' : 'tangram'; sb.textContent = set === 'tangram' ? 'Pattern blocks' : 'Tangram'; pieces = []; sel = -1; draw(); });
+    const sb = btn(f.btns, set === 'tangram' ? 'Pattern blocks' : 'Tangram', () => { set = set === 'tangram' ? 'blocks' : 'tangram'; sb.textContent = set === 'tangram' ? 'Pattern blocks' : 'Tangram'; setup(); });
     fields(f.row, [{ l: 'Outline to fill', t: 'sel', o: [['', 'none'], ['hexagon', 'hexagon'], ['triangle', 'big triangle'], ['square', 'square'], ['rectangle', 'rectangle']], get: () => outline || '', set: v => { outline = v || null; } }], () => draw());
     setup();
   }
