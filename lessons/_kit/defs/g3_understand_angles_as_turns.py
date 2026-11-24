@@ -12,6 +12,9 @@ TU = lambda start="up": {"k": "turns", "start": start}
 SIZE = pick("quarter", "half", "three-quarter", "full")
 DIRN = pick("clockwise", "counterclockwise")
 SIZES = ["quarter", "half", "three-quarter"]
+SIZE3 = fr(pick("quarter", "half", "three-quarter"))
+DIR3 = fr(pick("clockwise", "counterclockwise"))
+WR = fr("a {B} turn") + fr("{B}")
 
 
 def TM(size, cw):
@@ -55,21 +58,21 @@ L = dict(
         stem="The arrow makes a ___ turn ___.",
     ),
     ido=[
-        dict(prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.25, True), work=TM("quarter", True)[0], a=TM("quarter", True)[1], notes="The arrow starts up and ends right: a quarter of a full turn, the way a clock turns."),
-        dict(prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.5, False), work=TM("half", False)[0], a=TM("half", False)[1], notes="Up to down is 2 quarter turns: a half turn. The arc goes against the clock."),
+        dict(prompt="Write the size and the direction of the turn.", svg=turn("up", 0.25, True), work=WR, a="a quarter turn clockwise", notes="The arrow starts up and ends right: a quarter of a full turn, the way a clock turns."),
+        dict(prompt="Write the size and the direction of the turn.", svg=turn("up", 0.5, False), work=WR, a="a half turn counterclockwise", notes="Up to down is 2 quarter turns: a half turn. The arc goes against the clock."),
         dict(prompt="Mo faces north. Mo makes a quarter turn clockwise. Which way does Mo face now?", svg=compass4(face="N"),
              work=fr("Mo faces {B}."), a="east", notes="Turn the way the clock turns: north to east is a quarter turn."),
     ],
     wedo=[
-        dict(prompt="Describe the turn. Circle the answer.", svg=turn("right", 0.75, True), work=TM("three-quarter", True)[0], a=TM("three-quarter", True)[1]),
-        dict(prompt="Describe the turn. Circle the answer.", svg=turn("left", 0.25, False), work=TM("quarter", False)[0], a=TM("quarter", False)[1]),
+        dict(prompt="Circle the size of the turn.", svg=turn("right", 0.75, True), work=SIZE3, a="three-quarter turn (clockwise)"),
+        dict(prompt="Circle the direction of the turn.", svg=turn("left", 0.25, False), work=DIR3, a="counterclockwise (a quarter turn)"),
         dict(prompt="The minute hand turns from 12 to 6. Circle the turn.", svg=clock_turn(0, 6), work=mc(TURNS), a="b) half turn"),
         dict(prompt="Tiny says: “A half turn clockwise and a half turn counterclockwise end in the same place.” Circle True or False.",
              svg=turns_row([0.5], R=80), work=TF, a="True. Both end facing the opposite way."),
     ],
     youdo=[
-        dict(stars=1, prompt="Describe the turn. Circle the answer.", svg=turn("up", 0.5, True), work=TM("half", True)[0], a=TM("half", True)[1]),
-        dict(stars=1, prompt="Describe the turn. Circle the answer.", svg=turn("down", 0.25, True), work=TM("quarter", True)[0], a=TM("quarter", True)[1]),
+        dict(stars=1, prompt="Circle the size of the turn.", svg=turn("up", 0.5, True), work=SIZE3, a="half turn"),
+        dict(stars=1, prompt="Circle the direction of the turn.", svg=turn("down", 0.25, True), work=DIR3, a="clockwise (a quarter turn)"),
         dict(stars=1, prompt="Draw the arrow after a quarter turn clockwise.", svg=W(turn("up", 0.25, True, show_end=False)), work="",
              a="An arrow pointing right"),
         dict(stars=2, prompt="Sara faces east. Sara makes a half turn. Which way does Sara face now?", svg=compass4(face="E"),
@@ -84,8 +87,8 @@ L = dict(
              work=TF + fr("Both turns end pointing {B}."), a="True. Both end pointing left.", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="The arrow starts pointing up. It ends pointing right. Describe the turn.", svg=turn("up", 0.25, True, s=170),
-             work=TM("quarter", True)[0], a=TM("quarter", True)[1]),
+        dict(wide=True, prompt="The arrow starts pointing up. It ends pointing right. Write the size and the direction of the turn.", svg=turn("up", 0.25, True, s=170),
+             work=WR, a="a quarter turn clockwise"),
         dict(wide=True, prompt="I face north. I make a half turn. Which way do I face now?", svg=compass4(face="N", R=90),
              work=fr("I face {B}."), a="south"),
     ],
@@ -162,7 +165,7 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we describe a half turn.", "Up to down is a half turn; the arc goes clockwise.", ["Count: 2 quarters.", "Follow the arc."],
-          "Frame: “A half turn clockwise.”", "Use an arrow card.", "Circling quarter. Response: “Count the quarters.”", tell="“Check the size and the direction.”", tools=[TU("up")]),
+          "Frame: “A half turn clockwise.”", "Use an arrow card.", "Circling quarter. Response: “Count the quarters.”", tell="“Count the quarter turns.”", tools=[TU("up")]),
         N("In this problem the arrow starts down.", "Down to left, clockwise: a quarter turn clockwise.", ["Start: down.", "End: left.", "Circle quarter and clockwise."],
           "Frame: “A quarter turn clockwise.”", "Turn the paper so the start points up.", "Circling counterclockwise. Response: “Follow the arc.”",
           tell="“Find the start first.”", tools=[TU("down")]),

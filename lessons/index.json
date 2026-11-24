@@ -1470,6 +1470,17 @@
    "ccss": "3.NF.A.2, 3.NF.A.3.A"
   },
   {
+   "id": "G3_Equivalent_lengths_kilometres_and_metres",
+   "grade": "G3",
+   "title": "Equivalent lengths (kilometres and metres)",
+   "path": "lessons/g3-equivalent-lengths-kilometres-and-metres/",
+   "sheet": "lessons/g3-equivalent-lengths-kilometres-and-metres/sheet.pdf",
+   "extra": "lessons/g3-equivalent-lengths-kilometres-and-metres/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 2",
+   "ccss": "4.MD.A.1"
+  },
+  {
    "id": "G3_Estimate_on_a_number_line_to_10000",
    "grade": "G3",
    "title": "Estimate on a number line to 10,000",
