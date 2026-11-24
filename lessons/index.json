@@ -41,6 +41,26 @@
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
   {
+   "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+   "grade": "G4",
+   "title": "Convert improper fractions to mixed numbers",
+   "path": "lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+   "sheet": "lessons/g4-convert-improper-fractions-to-mixed-numbers/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 4",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Convert_mixed_numbers_to_improper_fractions",
+   "grade": "G4",
+   "title": "Convert mixed numbers to improper fractions",
+   "path": "lessons/g4-convert-mixed-numbers-to-improper-fractions/",
+   "sheet": "lessons/g4-convert-mixed-numbers-to-improper-fractions/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 5",
+   "ccss": "4.NF.B.3"
+  },
+  {
    "id": "G4_Multiples",
    "grade": "G4",
    "title": "Multiples",
@@ -69,6 +89,26 @@
    "slides": 16,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
    "ccss": "6.EE.A.2.A"
+  },
+  {
+   "id": "K_Addition_add_more",
+   "grade": "K",
+   "title": "Addition - add more",
+   "path": "lessons/k-addition-add-more/",
+   "sheet": "lessons/k-addition-add-more/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 9",
+   "ccss": "K.OA.A.2"
+  },
+  {
+   "id": "K_Addition_add_together",
+   "grade": "K",
+   "title": "Addition - add together",
+   "path": "lessons/k-addition-add-together/",
+   "sheet": "lessons/k-addition-add-together/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 8",
+   "ccss": "K.OA.A.1"
   },
   {
    "id": "K_Number_bonds_to_10",
