@@ -137,7 +137,8 @@
    "title": "Count in 3s",
    "path": "lessons/g1-count-in-3s/",
    "sheet": "lessons/g1-count-in-3s/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-count-in-3s/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 16",
    "ccss": "1.NBT.A.1"
   },
