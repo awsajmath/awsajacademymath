@@ -1,0 +1,246 @@
+"""G2 · Subtract two numbers (across a 10).
+Sources: WRM Y3 Autumn Block 2 Step 15 teaching slides, worksheet, TA pre-teach and its Guide D teaching guide
+(Curriculum Hub). Pictures are redrawn for SPED/ELL: only the first number is made with place value counters; the
+ten that is exchanged stays as a dashed, crossed-out counter and its 10 ones sit in a dashed ring. The column method
+shows the crossed-out tens digit, the new digit above it and the small 1 by the ones (defs/_w07_g2.py)."""
+import svg
+from lessons import BOX, SBOX, yes_no, choices, lines, _gd
+from defs._w07_g2 import pvc, colm, side, cmp, frac_pic, tally, frame, eqn, eq, vis, pick, yn_line
+
+L = dict(
+    id="G2_Subtract_two_numbers_across_a_10", warm_h=30, check_h=48,
+    tools=["pvchart", "pv100", "pv10", "pv1", "rod"],
+    grade="Grade 2",
+    title="Subtract two numbers (across a 10)",
+    ican="I can subtract 3-digit numbers and exchange 1 ten for 10 ones.",
+    ccss="2.NBT.B.7",
+    wrm="WRM Year 3 · Autumn Block 2 · Step 15",
+    warm_domains=["Fractions", "Length", "Data", "Time"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("rect", 2, 1, s=56)}</div>{choices(["1/2", "1/4"])}', a="1/2 (one half)",
+                      slide="What fraction is shaded: 1/2 or 1/4?"),
+             high=dict(q=f'What fraction is shaded?<div class="vis">{frac_pic("sq", 4, 3, s=62)}</div>{choices(["1/4", "3/4"])}', a="3/4 (three quarters)",
+                       slide="What fraction is shaded: 1/4 or 3/4?")),
+        dict(low=dict(q=f'Which is longer?{choices(["50 cm", "1 m"])}', a="1 m", slide="Which is longer: 50 cm or 1 m?"),
+             high=dict(q=f'Order from shortest to longest: 1 m, 15 cm, 60 cm.<br>{SBOX} {SBOX} {SBOX}', a="15 cm, 60 cm, 1 m",
+                       slide="Order from shortest to longest: 1 m, 15 cm, 60 cm.")),
+        dict(low=dict(q=f'How many? <div class="vis">{tally(8)}</div>{SBOX}', a="8", slide="How many tally marks?"),
+             high=dict(q=f'How many? <div class="vis">{tally(14)}</div>{SBOX}', a="14", slide="How many tally marks?")),
+        dict(low=dict(q=f'The short hand points to 4. The long hand points to 12. It is {SBOX} o’clock.', a="4 o’clock",
+                      slide="The short hand points to 4. The long hand points to 12. What time is it?"),
+             high=dict(q=f'Half an hour after 2:30 is {SBOX}', a="3:00", slide="Half an hour after 2:30 is ___")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">11 ones − 5 ones = {SBOX} ones</p>', a="6 ones", slide="11 ones − 5 ones = ___ ones"),
+        dict(q=f'Complete.<div class="vis">{svg.part_whole(562, [500, 50, None], r=28)}</div>', a="12", slide="562 = 500 + 50 + ___"),
+        dict(q=f'<p class="big">234 − 123 = {SBOX}</p>', a="111", slide="234 − 123 = ___"),
+    ],
+    intro=dict(
+        vocab=[("exchange", "swap 1 ten for 10 ones"), ("not enough", "too few to take away"), ("ones first", "start in the ones column")],
+        svg=pvc([(4, 4, 11)], ghost={0: (0, 1, 0)}, ring=[(0, 2)]),
+        rule="Start with the ones. Not enough ones? Exchange 1 ten for 10 ones. Then subtract the ones, the tens, the hundreds.",
+        stem="I can’t take ___ ones from ___ ones, so I exchange 1 ten for 10 ones.",
+    ),
+    ido=[
+        dict(prompt="Work out 451 − 325. Make only 451.", svg=side(pvc([(4, 4, 11)], ghost={0: (0, 1, 0)}, ring=[(0, 2)]), colm("451", "325", "−", exch={1: "4"}, gets={2})),
+             work=eq("Ones: 11 − 5 = {S}") + eqn("451 − 325 = {B}"),
+             a="Exchange: 4 tens 11 ones · 11 − 5 = 6 · 4 − 2 = 2 · 4 − 3 = 1 · 451 − 325 = 126",
+             notes="SAY: 'Ones first. Can I take 5 ones from 1 one? No. Not enough.' DO: Take 1 ten counter, swap it for 10 ones. 'Now 4 tens and 11 ones. It is still 451.' Cross out 5 in the column, write 4 above, a small 1 by the ones. '11 − 5 = 6. 4 tens − 2 tens = 2. 4 hundreds − 3 = 1. 126.' ASK: 'Why did I not do 5 − 1?'"),
+        dict(prompt="Which one needs an exchange?", svg=side(colm("234", "123", "−"), colm("234", "125", "−"), gap=60),
+             work=frame("234 − 123: " + pick("exchange", "no exchange")) + frame("234 − 125: " + pick("exchange", "no exchange")) + eqn("234 − 125 = {B}"),
+             a="234 − 123: no exchange (111) · 234 − 125: exchange (4 < 5) · 109",
+             notes="SAY: 'Look at the ones. 4 − 3: enough ones. No exchange.' 'Now 4 − 5: not enough. Exchange 1 ten for 10 ones.' 14 − 5 = 9. 'Tens: 2 − 2 = 0. Write the 0.' 1 hundred. 109. ASK: 'What changed?' (only the ones digit)."),
+        dict(prompt="Ahmed has 243 marbles. Ahmed has 135 more than Khalid. How many marbles does Khalid have?",
+             svg=side(cmp("Khalid", "?", "Ahmed", 243, diff=135, wa=108, wb=243, W=300, lw=86), colm("243", "135", "−")),
+             work=eqn("243 − 135 = {B}"), a="Khalid has 108 marbles (13 − 5 = 8, 3 − 3 = 0, 2 − 1 = 1)",
+             notes="Draw the bars. ASK: 'Who has more?' (Ahmed). SAY: 'Khalid has 135 fewer, so subtract.' Ones: 3 − 5, not enough: exchange. 13 − 5 = 8. Tens: 3 − 3 = 0. Hundreds: 1. 'Khalid has 108.' Watch: 'more' does not always mean add."),
+    ],
+    wedo=[
+        dict(prompt="Use place value counters. Work out 362 − 147.", svg=side(pvc([(3, 6, 2)], write=True), colm("362", "147", "−")),
+             work=eq("Exchange: {S} tens {S} ones") + eqn("362 − 147 = {B}"), a="5 tens 12 ones · 362 − 147 = 215",
+             notes="ASK: 'Can I take 7 ones from 2 ones?' (no). Partners: A exchanges a ten counter on the picture, B records it in the column. 12 − 7 = 5, 5 − 4 = 1, 3 − 1 = 2: 215. Both say the stem."),
+        dict(prompt="Exchange or no exchange? Look at the ones.", work=yn_line("572 − 341") + yn_line("463 − 218") + yn_line("891 − 456") + yn_line("735 − 422"),
+             a="No (2 − 1) · Yes (3 − 8) · Yes (1 − 6) · No (5 − 2)",
+             notes="SAY: 'Only look at the ones. Is the top ones digit big enough?' Thumbs up for an exchange, thumbs down for none. Cold call: 'How do you know?' Circle Yes for an exchange."),
+        dict(prompt="Work out 380 − 164. There are 0 ones!", svg=colm("380", "164", "−"),
+             work=eqn("380 − 164 = {B}"), a="Exchange: 7 tens 10 ones · 10 − 4 = 6 · 7 − 6 = 1 · 3 − 1 = 2 · 216",
+             notes="SAY: '0 ones. Not enough to take 4. Exchange 1 ten: 7 tens and 10 ones.' 10 − 4 = 6. 7 − 6 = 1. 3 − 1 = 2. 216. ASK: 'Why is the 8 crossed out?'"),
+        dict(prompt="What are the missing digits?", svg=colm("54?", "2?5", "−", ans="317"),
+             work=eq("{S} ones − 5 ones = 7 ones") + eq("3 tens − {S} tens = 1 ten"),
+             a="12 ones − 5 = 7, so the ones digit is 2 · 3 − 2 = 1, so 2 · 542 − 225 = 317",
+             notes="ASK: 'What take away 5 gives 7?' (12). SAY: '12 ones means we exchanged. The top ones digit is 2.' 'After the exchange there are 3 tens. 3 − what = 1?' (2). Check: 542 − 225 = 317."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the column subtraction.", svg=colm("254", "125", "−"), work="", a="14 − 5 = 9 · 4 − 2 = 2 · 2 − 1 = 1 · 129"),
+        dict(stars=1, prompt="Use the place value chart. Work out 482 − 136.", svg=side(pvc([(4, 8, 2)], write=True), colm("482", "136", "−")),
+             work=eqn("482 − 136 = {B}"), a="7 tens 12 ones · 346"),
+        dict(stars=1, prompt="Work out.", work=eqn("735 − 218 = {B}"), a="517"),
+        dict(stars=2, prompt="Which need an exchange? Circle Yes or No.", work=yn_line("658 − 144") + yn_line("323 − 117") + yn_line("447 − 129") + yn_line("963 − 531"),
+             a="No · Yes · Yes · No"),
+        dict(stars=2, prompt="Yousef works out 453 − 218 = 245. What mistake did Yousef make?",
+             work=lines(1) + eqn("453 − 218 = {B}"), a="Yousef did 8 − 3, not 3 − 8 (no exchange). 453 − 218 = 235"),
+        dict(stars=2, prompt="Ribbon A is 262 cm long. Ribbon B is 129 cm long. What is the difference in length?",
+             work=eqn("262 − 129 = {B} cm"), a="133 cm"),
+        dict(stars=3, prompt="What are the missing digits?", svg=colm("6?2", "147", "−", ans="?45"), work="",
+             a="692 − 147 = 545 (9 and 5)"),
+        dict(stars=3, prompt="Class 3A raises $426. Class 3B raises $118 less. How much do the two classes raise altogether?",
+             work=eqn("3B: $426 − $118 = ${B}") + eqn("Both: $426 + ${B} = ${B}"), a="3B raises $308 · $426 + $308 = $734"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Work out 62 − 18. Show the exchange.", work=eqn("62 − 18 = {B}"), a="5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44"),
+        dict(wide=True, prompt="Does 325 − 119 need an exchange? Work it out.",
+             work=frame("Exchange? " + pick("Yes", "No")) + eqn("325 − 119 = {B}"), a="Yes (5 − 9) · 206"),
+    ],
+)
+
+# ---------- Guide D (Y3 Aut B2 Step 15), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 15 · Subtract two numbers (across a 10)"
+L["guide_url"] = "https://drive.google.com/file/d/1ZVivtmnAI2fJn8Bkzju4ybUyQV7-rAai/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>When the top ones digit is too small, exchange 1 ten for 10 ones before you subtract: “I can’t take ___ ones from ___ ones, so I exchange 1 ten for 10 ones.”</p>
+<div class="dnm"><b>Do not miss:</b> always take the bottom digit from the top digit. Not enough? Exchange. The number keeps its value.</div>
+<h4>Key model</h4><p>Place value counters or base 10 beside the column method. Make only the top number.</p>
+<h4>Avoid</h4><p>Exchanging across a 100 (that is the next lesson). “Borrow”: say “exchange”. Making both numbers with counters.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, data, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>11 ones − 5 ones = 6 ones.</li><li>Regroup: 562 = 500 + 50 + 12.</li><li>Column subtraction with no exchange: 234 − 123 = 111.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot see 562 as 500 + 50 + 12, rebuild it on part-whole models first. Until 1 ten can be read as 10 ones, “exchange” has nothing to mean. TA pre-teach: 62 − 18 with base 10.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>not enough</b> = too few to take away</li><li><b>ones first</b> = start in the ones column</li></ul>
+<h4>Teacher words</h4><ul><li>“Can you subtract ___ ones from ___ ones?”</li><li>“Do you need to make an exchange? How do you know?”</li><li>“Show the exchange with counters and in the column.”</li></ul>
+<h4>Routine</h4><p>Read it, make the top number, check the ones, exchange, subtract ones then tens then hundreds, read the answer back.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Write the numbers in columns, H T O lined up.</li><li>Ones: enough to subtract?</li><li>If not, exchange 1 ten for 10 ones (counters and column together).</li><li>Subtract ones, then tens, then hundreds.</li><li>Then the no-exchange twin (234 − 123) beside the exchange twin (234 − 125), and a bar model problem.</li></ol>
+<h4>Watch for</h4><ul><li><b>1 − 5 done as 5 − 1:</b> “Take the bottom from the top. Not enough? Exchange.”</li><li><b>Blank in the tens when they are used up:</b> “No tens left is 0 tens. Write 0.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to the ones and says “enough” or “not enough”, B makes the exchange and writes it; swap.</p>
+<h4>Watch for</h4><ul><li><b>Skips the exchange (215 − 106 → 111):</b> “Can you take 6 from 5? Exchange first.”</li><li><b>Builds both numbers:</b> “Make only the top number, then take the other away.”</li></ul>
+<h4>If stuck</h4><p>Cover all but the ones column. Start with a 2-digit example (62 − 18), then go back.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a chart on the tables. Plain subtractions have grid paper: use the top row for exchanges.</p>
+<h4>Skip if overloaded</h4><p>Protect: decide if an exchange is needed, exchange 1 ten, subtract in order. Leave the ★★★ missing digits and two-step problem until one clean exchange is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>62 − 18 = 44. Shows: one exchange, subtract in order.</li><li>325 − 119: yes, 206. Shows: decides the exchange and writes the 0 tens.</li></ul>
+<h4>Show call</h4><p>Show 451 − 325 and 234 − 123. “Which one needs an exchange? How do you know?” (Only the first.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I can’t take ___ ones from ___ ones, so I exchange 1 ten for 10 ones.” “Now I have ___ hundreds, ___ tens and ___ ones.”</p><h4>Support</h4><p>Place value counters, base 10 and a place value chart.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock and a ruler on the table.")
+L["learn_guide"] = _gd(point="Not enough ones? Exchange 1 ten for 10 ones. The number is the same.",
+                       ell="Pre-teach 3 words only: exchange, not enough, ones first. Act out “exchange”: give 1 ten counter, get 10 ones back.",
+                       student="“I can’t take ___ ones from ___ ones, so I exchange 1 ten for 10 ones.” Choral, partner, alone.",
+                       tier2="Model before procedure: make only the top number with counters and do the exchange before writing.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Subtract ones from a teen number of ones.", say="“11 ones. Take away 5 ones.”",
+        ell="Frame: “11 ones minus 5 ones is ___ ones.”",
+        tier2="11 cubes; take 5 away and count.",
+        watch="Writing 16 (adding). Response: “Minus means take away. Start at 11.”"),
+    _gd(point="Regroup: 1 ten can be 10 ones.", say="“500 and 50. What is left of 562?”",
+        ell="Frame: “562 is 500, 50 and ___.”",
+        tier2="Make 562 with counters; swap 1 ten for 10 ones.",
+        watch="Writing 2. Response: “500 + 50 is 550. How many more to 562?”",
+        stuck="Gate: if regrouping is not secure, rebuild it with counters before the lesson."),
+    _gd(point="Column subtraction with no exchange.", say="“Ones first. 4 − 3. Then tens, then hundreds.”",
+        ell="Frame: “4 ones minus 3 ones is ___ ones.”",
+        tier2="Make 234 with counters; take 123 away.",
+        watch="Starting with the hundreds. Response: “Ones first, always.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="1 − 5: not enough ones. Exchange 1 ten for 10 ones.", say="“Can I take 5 ones from 1 one? No. I exchange.”",
+        student="“I can’t take 5 ones from 1 one, so I exchange 1 ten for 10 ones.”",
+        ell="Act out the swap with real counters. Students echo “exchange”.",
+        tier2="Students make 451 with counters and do the swap with you.",
+        watch="Doing 5 − 1 = 4 (answer 134). Response: “Take the bottom from the top. Not enough? Exchange.”"),
+    _gd(point="Decide: exchange or no exchange.", say="“4 − 3: enough. 4 − 5: not enough.”",
+        student="“There are not enough ones, so I need an exchange.”",
+        ell="Point to the ones digits first. Frame: “There are enough / not enough ones.”",
+        tier2="Cover the tens and hundreds with a card.",
+        watch="A blank in the tens of 109. Response: “2 − 2 is 0 tens. Write 0.”"),
+    _gd(point="A comparison bar model: “more than” can mean subtract.", say="“Ahmed has more. Khalid has 135 fewer.”",
+        student="“243 − 135 = 108. Khalid has 108 marbles.”",
+        ell="Pre-teach “more than” and “fewer” with two towers of cubes.",
+        tier2="Draw the two bars; point to the gap.",
+        watch="Adding 243 + 135. Response: “Who has fewer? Find Khalid's bar.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Exchange with counters, record in the column.", say="“Not enough ones. Swap 1 ten for 10 ones.”",
+        student="“Now I have 3 hundreds, 5 tens and 12 ones.”",
+        ell="Partners say the stem together, then one alone.",
+        tier2="Partner A moves the counters while partner B writes.",
+        watch="Crossing out but not writing the new tens digit. Response: “How many tens now? Write 5.”"),
+    _gd(point="Spot an exchange from the ones only.", say="“Is the top ones digit big enough?”",
+        student="“3 − 8: not enough, so yes.”",
+        ell="Thumbs up / down first, then the frame: “I need an exchange because ___.”",
+        tier2="Give a ones-only card for each: 3 and 8.",
+        watch="Comparing the hundreds. Response: “Only the ones decide.”"),
+    _gd(point="0 ones: exchange to make 10 ones.", say="“0 ones. Not enough. Exchange 1 ten.”",
+        student="“I exchange 1 ten, so I have 10 ones.”",
+        ell="Frame: “0 ones is not enough, so I ___.”",
+        tier2="Make 380 with counters: there are no ones to start.",
+        watch="Writing 4 (doing 4 − 0). Response: “Take 4 from 0? Exchange first.”"),
+    _gd(point="Work back to find missing digits.", say="“What take away 5 gives 7?”",
+        student="“12 − 5 = 7, so there was an exchange.”",
+        ell="Frame: “___ − 5 = 7.”",
+        tier2="A number line from 0 to 15 to count back.",
+        watch="Writing 12 in one box. Response: “The box holds one digit. The ones digit is 2.”",
+        stuck="Do the hundreds first: 5 − 2 = 3."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="One exchange: 4 − 5.",
+        steps="1. Ones: 4 − 5? Not enough. 2. Exchange: 4 tens, 14 ones. 3. 14 − 5 = 9. 4. Tens: 4 − 2 = 2. 5. Hundreds: 1.",
+        tell="“Cross out the 5, write 4 above. Put a small 1 by the ones.”",
+        ell="Say the stem before writing.",
+        tier2="Counters and a chart on the desk.",
+        watch="Writing 131 (5 − 4). Response: “Take the bottom from the top.”"),
+    _gd(point="Use the chart: make 482, exchange, take away 136.",
+        steps="1. Ones: 2 − 6? Exchange. 2. 7 tens and 12 ones. 3. 12 − 6 = 6. 4. 7 − 3 = 4. 5. 4 − 1 = 3.",
+        tell="“Cross out a ten counter. Draw 10 ones.”",
+        ell="Frame: “I can’t take 6 ones from 2 ones, so I exchange.”",
+        tier2="Real counters on a chart.",
+        watch="356 (tens not reduced). Response: “You used a ten. How many tens now?”"),
+    _gd(point="Column subtraction on grid paper.",
+        steps="1. Write 735 above 218. 2. Ones: 5 − 8? Exchange. 3. 15 − 8 = 7. 4. 2 − 1 = 1. 5. 7 − 2 = 5.",
+        tell="“Use the top row of the grid for the exchange.”",
+        ell="Frame: “15 ones minus 8 ones is ___.”",
+        tier2="Counters beside the grid.",
+        watch="Writing 523 (8 − 5). Response: “Not enough ones? Exchange.”"),
+    _gd(point="Decide the exchange from the ones.",
+        steps="1. Look at the top ones digit. 2. Look at the bottom ones digit. 3. Top smaller? Yes. Otherwise No.",
+        tell="“Only look at the ones.”",
+        ell="Frame: “3 is less than 7, so yes.”",
+        tier2="Cover all but the ones.",
+        watch="Circling Yes for 658 − 144. Response: “8 − 4: enough ones.”"),
+    _gd(point="Find the mistake: smaller from bigger.",
+        steps="1. Ones: 3 − 8? Not enough. 2. Exchange: 4 tens, 13 ones. 3. 13 − 8 = 5. 4. 4 − 1 = 3. 5. 4 − 2 = 2.",
+        tell="“Yousef did 8 − 3. Can you take 8 from 3?”",
+        ell="Frame: “Yousef did ___. Yousef needed to exchange.”",
+        tier2="Counters for 453.",
+        watch="Agreeing with 245. Response: “Which digit is on top in the ones?”",
+        reveals="Whether the student knows the column order matters."),
+    _gd(point="Difference in length: subtract.",
+        steps="1. Difference: subtract. 2. 262 − 129. 3. Ones: 2 − 9? Exchange: 12 − 9 = 3. 4. 5 − 2 = 3. 5. 2 − 1 = 1.",
+        tell="“Write cm after the answer.”",
+        ell="Pre-teach “difference” with two strips of paper.",
+        tier2="Draw two bars: 262 and 129.",
+        watch="Adding the lengths (391). Response: “Difference: how much longer?”"),
+    _gd(point="Missing digits: think about the exchange.",
+        steps="1. Ones: 12 − 7 = 5, so there was an exchange. 2. Tens: ? − 1 − 4 = 4, so 9. 3. Hundreds: 6 − 1 = 5.",
+        tell="“The ones digit 2 is smaller than 7. So a ten was exchanged.”",
+        ell="Frame: “The missing digit is ___ because ___.”",
+        tier2="Try each digit with counters.",
+        watch="Writing 8 in the tens (forgets the exchange). Response: “1 ten went to the ones.”",
+        reveals="Reasons about the exchange. Skip if overloaded."),
+    _gd(point="Two steps: subtract, then add.",
+        steps="1. Class 3B: $426 − $118 = $308. 2. Both: $426 + $308 = $734.",
+        tell="“Less means subtract first. Altogether means add next.”",
+        ell="Pre-teach “less” and “altogether”. Frame: “3B raises $___.”",
+        tier2="Draw two bars: 3A, and a shorter bar for 3B.",
+        watch="Stopping at $308. Response: “That is 3B. How much altogether?”",
+        reveals="Plans two steps. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="One exchange in a 2-digit subtraction.",
+        ell="Read the task aloud once.",
+        tier2="Place value chart on the desk; no adult prompting.",
+        watch="Writing 56 (8 − 2). Note it for tomorrow.",
+        reveals="Exchanges 1 ten and subtracts in order."),
+    _gd(point="Decide, then subtract.",
+        ell="Read the question aloud once.",
+        tier2="No adult prompting.",
+        watch="A blank tens digit (2 6). Note who does not write the 0.",
+        reveals="Decides the exchange and writes 0 tens."),
+]): p["guide"] = g
