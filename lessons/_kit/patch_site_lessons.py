@@ -4,9 +4,9 @@
 
 Adds, for every lesson listed in lessons/index.json (matched by grade + lesson title):
   - a green "▶ READY" badge next to the lesson's paperclip (Units, Weekly Pacing, My Teaching, support pills);
-    a click opens a menu: Presentation view (slides) or Student page view (sheet)
-  - a "Customized lesson" box at the top of the paperclip popup: ▶ Play slides, 📄 Student sheet, ↓ PDF
-  - a small green "▶" chip (a link to the lesson's slides) next to the lesson name everywhere else the
+    a click opens a popup with 3 big choices: Presentation (slides), Student sheet (PDF), Extra Practice (PDF, if any)
+  - a "▶ READY" box FIRST in the paperclip popup (also for support lessons): the same 3 big buttons
+  - a small green "▶" chip (opens the same popup) next to the lesson name everywhere else the
     site names a lesson without a paperclip: the support-block chips (Weekly Pacing, Units), the CCSS build
     list (Standards tab, Overview, Common Core page) and the Overview's CCSS summary
   - same title, 2+ lessons in a grade (autumn vs spring "Compare mass"): each pacing row links the lesson whose
@@ -26,6 +26,8 @@ WR_GRADE = {'Reception': 'PK', 'Year 1': 'K', 'Year 2': 'G1', 'Year 3': 'G2', 'Y
 TERMS = ['Autumn', 'Spring', 'Summer']
 def entry(x):
     e = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
+    if x.get('extra'):
+        e['extra'] = x['extra']            # Extra Practice PDF: a 3rd choice in the READY popup
     m = re.search(r'WRM (Reception|Year \d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)', x.get('wrm') or '')
     if m:  # White Rose position: lets the site tell apart same-title lessons (autumn vs spring "Compare mass")
         e['wg'] = WR_GRADE[m.group(1)]
@@ -119,9 +121,10 @@ LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*
           'function clOcc(gid,k){const c="o|"+gid+"|"+k;if(clCache[c])return clCache[c];const o={};const P=((window.PACING||{}).grades||{})[gid];'
           'for(const w of(P&&P.weeks)||[]){const W=parseInt(String(w.wk).replace(/\\D/g,""),10);for(const tr of["standard","priority","intervention"])for(const st of((w.t||{})[tr]||{}).st||[]){'
           'if(st.b==null||st.s==null||st.s==="SUP"||clNorm(st.n)!==k)continue;const p=st.b+"|"+st.s;if(!(p in o)||W<o[p])o[p]=W;}}return clCache[c]=o;}'
-          # 2+ places teach this title: link the lesson for this row (block/step), or for this week (support chips)
-          'function clPick(gid,k,r,b,s,wk){const occ=clOcc(gid,k),ps=Object.keys(occ);if(ps.length<2)return r;const C=r.alts||[r];'
-          'if(!C.some(e=>clPos(gid,e)))return r;let want=null;if(b!=null&&s!=null)want=b+"|"+s;'
+          # 2+ built lessons share this title and 2+ places teach it: link the lesson for this row (block/step),
+          # or for this week (support chips); a row at a place no built lesson sits gets no link
+          'function clPick(gid,k,r,b,s,wk){if(!r.alts)return r;const occ=clOcc(gid,k),ps=Object.keys(occ);if(ps.length<2)return r;const C=r.alts||[r];'
+          'if(!C.some(e=>{const p=clPos(gid,e);return p&&(p in occ);}))return r;let want=null;if(b!=null&&s!=null)want=b+"|"+s;'
           'else if(wk!=null){const W=parseInt(String(wk).replace(/\\D/g,""),10);let bw=-1,lo=1e9,first=null;'
           'for(const p of ps){if(occ[p]<=W&&occ[p]>bw){bw=occ[p];want=p;}if(occ[p]<lo){lo=occ[p];first=p;}}if(!want)want=first;}'
           'if(!want||!(want in occ))return r;return C.find(e=>clPos(gid,e)===want)||null;}'
@@ -132,14 +135,15 @@ LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*
           'for(const x of[k,clTail(k),clHead(k),clTail(clHead(k))]){const r=hit(x);if(r)return clPick(gid,x,r,b,s,wk);}return null;}/*END_CL_LOOKUP*/')
 OLD_LOOKUP = ('const clNorm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();'
               'function customLesson(gid,title){return CUSTOM_LESSONS[gid+"|"+clNorm(title)]||null;}')
-CHIP = ('/*READY_CHIP*/function ReadyChip({cl,g,t,style}){cl=cl||customLesson(g,t);if(!cl)return null;'
-        'return React.createElement("a",{href:cl.path+"#slides",target:"_blank",rel:"noreferrer","data-ready":"1",className:"mono",'
+CHIP = ('/*READY_CHIP*/function ReadyChip({cl,g,t,style}){cl=cl||customLesson(g,t);const[o,setO]=React.useState(false);const r=React.useRef(null);'
+        'const close=React.useCallback(()=>setO(false),[]);if(!cl)return null;'
+        'return React.createElement(React.Fragment,null,React.createElement("button",{ref:r,type:"button","data-ready":"1",className:"mono","aria-haspopup":"dialog","aria-expanded":o,'
         '"aria-label":"Open the customized lesson: "+cl.title,'
-        'title:"Customized lesson ready: "+cl.title+(cl.grade?" ("+cl.grade+")":"")+" · opens the slides (the student sheet is in the same page)",'
-        'onClick:e=>e.stopPropagation(),onMouseDown:e=>e.stopPropagation(),'
-        'style:{display:"inline-flex",alignItems:"center",justifyContent:"center",flex:"none",fontSize:8.5,fontWeight:700,lineHeight:1,'
+        'title:"Customized lesson ready: "+cl.title+(cl.grade?" ("+cl.grade+")":"")+" · Presentation, Student sheet"+(cl.extra?", Extra Practice":""),'
+        'onClick:e=>{e.preventDefault();e.stopPropagation();setO(!o);},onMouseDown:e=>e.stopPropagation(),'
+        'style:{display:"inline-flex",alignItems:"center",justifyContent:"center",flex:"none",fontSize:8.5,fontWeight:700,lineHeight:1,fontFamily:"inherit",'
         'padding:"3px 5px",borderRadius:4,color:"#fff",background:"#2E7D32",border:"1px solid #1B5E20",textDecoration:"none",'
-        'whiteSpace:"nowrap",verticalAlign:"middle",marginLeft:4,cursor:"pointer",...(style||{})}},"▶");}/*END_READY_CHIP*/')
+        'whiteSpace:"nowrap",verticalAlign:"middle",marginLeft:4,cursor:"pointer",...(style||{})}},"▶"),o&&React.createElement(ReadyMenu,{cl:cl,anchor:r.current,onClose:close}));}/*END_READY_CHIP*/')
 if '/*CL_LOOKUP*/' in app:
     app = re.sub(r'/\*CL_LOOKUP\*/.*?/\*END_CL_LOOKUP\*/', lambda m: LOOKUP, app, flags=re.S)
 else:
@@ -181,6 +185,77 @@ if 'function SupportPillBase({p})' not in app:
 insert('React.createElement("span",{style:{fontWeight:600}},r.t),', 'React.createElement(ReadyChip,{g:r.g,t:r.t}),')
 # 3. Overview "CCSS SUMMARY": the Awsaj supplement lessons named inline
 insert('agg.sups.map((s,i)=>React.createElement("span",{key:i},i>0?" · ":"",s.title," ",', 'React.createElement(ReadyChip,{g:grade.id,t:s.title,style:{marginLeft:0,marginRight:4}}),')
+
+# ---- READY popup (Tim, 24 Nov): every ▶ READY badge and ▶ chip opens 3 big choices: Presentation (slides),
+#      Student sheet (PDF), Extra Practice (PDF, when the lesson has one). Closes on a tap outside or Esc.
+#      The paperclip's READY box (first in the list) shows the same 3 buttons.
+READY_MENU = (r'''/*READY_MENU*/function readyOpts(cl){const o=[{k:"slides",href:cl.path+"#slides",icon:"🖥",t:"Presentation",s:"The lesson slides, with pens, tools and teacher notes",bg:"#2E7D32",fg:"#fff",bd:"#1B5E20"},'''
+              r'''{k:"sheet",href:cl.sheet,icon:"📄",t:"Student sheet",s:"PDF, ready to print",bg:"#fff",fg:"#1B5E20",bd:"#2E7D32"}];'''
+              r'''if(cl.extra)o.push({k:"extra",href:cl.extra,icon:"➕",t:"Extra Practice",s:"PDF, more problems for early finishers",bg:"#fff",fg:"#5B2A86",bd:"#8E5BB5"});return o;}'''
+              r'''function ReadyBtn({o,onPick}){return React.createElement("a",{href:o.href,target:"_blank",rel:"noreferrer","data-ready-opt":o.k,onClick:e=>{e.stopPropagation();if(onPick)onPick();},onMouseDown:e=>e.stopPropagation(),'''
+              r'''style:{display:"flex",alignItems:"center",gap:12,padding:"10px 13px",minHeight:58,borderRadius:10,textDecoration:"none",background:o.bg,color:o.fg,border:"2px solid "+o.bd,boxShadow:"0 1px 2px rgba(0,0,0,.08)",textAlign:"left"}},'''
+              r'''React.createElement("span",{style:{fontSize:25,lineHeight:1,flex:"none",width:30,textAlign:"center"}},o.icon),'''
+              r'''React.createElement("span",{style:{display:"flex",flexDirection:"column",minWidth:0}},React.createElement("span",{style:{fontSize:17,fontWeight:700,lineHeight:1.2}},o.t),'''
+              r'''React.createElement("span",{style:{fontSize:12,fontWeight:400,opacity:.85,lineHeight:1.3,marginTop:2}},o.s)));}'''
+              r'''function ReadyMenu({cl,anchor,onClose}){const ref=React.useRef(null);const[pos,setPos]=React.useState({left:-9999,top:0});'''
+              r'''const place=React.useCallback(()=>{if(!anchor||!ref.current)return;const r=anchor.getBoundingClientRect(),W=ref.current.offsetWidth,H=ref.current.offsetHeight,vw=window.innerWidth,vh=window.innerHeight;'''
+              r'''let left=Math.min(Math.max(8,r.left),vw-W-8),top=r.bottom+6;if(top+H>vh-8)top=Math.max(8,r.top-H-6);setPos(p=>p.left===left&&p.top===top?p:{left:left,top:top});},[anchor]);'''
+              r'''React.useLayoutEffect(()=>{place();},[place]);'''
+              r'''React.useEffect(()=>{const d=e=>{const t=e.target;if(ref.current&&ref.current.contains(t))return;if(anchor&&anchor.contains(t))return;onClose();};'''
+              r'''const k=e=>{if(e.key==="Escape"){e.stopPropagation();onClose();}};document.addEventListener("pointerdown",d,true);document.addEventListener("keydown",k,true);'''
+              r'''window.addEventListener("resize",place);window.addEventListener("scroll",place,true);return()=>{document.removeEventListener("pointerdown",d,true);document.removeEventListener("keydown",k,true);'''
+              r'''window.removeEventListener("resize",place);window.removeEventListener("scroll",place,true);};},[anchor,onClose,place]);'''
+              r'''return ReactDOM.createPortal(React.createElement("div",{ref:ref,role:"dialog","aria-label":"Open the customized lesson","data-respanel":"1","data-ready-menu":"1",onClick:e=>e.stopPropagation(),onMouseDown:e=>e.stopPropagation(),'''
+              r'''style:{position:"fixed",left:pos.left,top:pos.top,zIndex:10000,width:Math.min(330,window.innerWidth-16),background:"#fff",border:"2px solid #2E7D32",borderRadius:14,boxShadow:"0 10px 32px rgba(0,0,0,.25)",'''
+              r'''padding:10,display:"flex",flexDirection:"column",gap:8,textAlign:"left",whiteSpace:"normal",fontWeight:400,letterSpacing:0,textTransform:"none",color:"#1A1614"}},'''
+              r'''React.createElement("div",{style:{display:"flex",alignItems:"flex-start",gap:8}},React.createElement("div",{style:{flex:1,minWidth:0}},'''
+              r'''React.createElement("div",{className:"mono",style:{fontSize:9.5,letterSpacing:"0.12em",fontWeight:700,color:"#1B5E20"}},"▶ READY"+(cl.grade?" · "+cl.grade:"")),'''
+              r'''React.createElement("div",{style:{fontSize:14,fontWeight:700,lineHeight:1.25,marginTop:2}},cl.title)),'''
+              r'''React.createElement("button",{type:"button",onClick:e=>{e.stopPropagation();onClose();},"aria-label":"Close",style:{border:"1px solid #ccc",background:"#f3f3f3",borderRadius:8,width:36,height:36,fontSize:16,cursor:"pointer",flex:"none",color:"#333"}},"✕")),'''
+              r'''readyOpts(cl).map(o=>React.createElement(ReadyBtn,{key:o.k,o:o,onPick:onClose})),'''
+              r'''React.createElement("a",{href:cl.path+"#sheet",target:"_blank",rel:"noreferrer",onClick:e=>{e.stopPropagation();onClose();},style:{fontSize:12,color:"#1B5E20",textAlign:"center",padding:"2px 0"}},"✏️ Write on the student sheet in the player")),document.body);}'''
+              r'''function ReadyBadge({cl}){const[o,setO]=React.useState(false);const r=React.useRef(null);const close=React.useCallback(()=>setO(false),[]);'''
+              r'''return React.createElement("span",{style:{position:"relative",display:"inline-flex"},onClick:e=>e.stopPropagation()},'''
+              r'''React.createElement("button",{ref:r,type:"button",className:"mono","data-ready":"1","aria-haspopup":"dialog","aria-expanded":o,title:"Customized lesson ready: Presentation, Student sheet"+(cl.extra?", Extra Practice":""),'''
+              r'''onClick:e=>{e.preventDefault();e.stopPropagation();setO(!o);},style:{display:"inline-flex",alignItems:"center",fontSize:8.5,fontWeight:700,letterSpacing:"0.06em",lineHeight:1,padding:"3px 6px",borderRadius:4,'''
+              r'''color:"#fff",background:"#2E7D32",border:"1px solid #1B5E20",cursor:"pointer",whiteSpace:"nowrap",fontFamily:"inherit"}},"▶ READY"),o&&React.createElement(ReadyMenu,{cl:cl,anchor:r.current,onClose:close}));}'''
+              r'''function CustomLessonBox({cl}){return React.createElement("div",{"data-ready-box":"1",style:{margin:"8px 0 6px",padding:10,borderRadius:10,background:"#E8F5E9",border:"2px solid #2E7D32"}},'''
+              r'''React.createElement("div",{className:"mono",style:{fontSize:9.5,letterSpacing:"0.12em",color:"#1B5E20",fontWeight:700,marginBottom:8}},"▶ READY · CUSTOMIZED LESSON (SPED / ELL)"),'''
+              r'''React.createElement("div",{style:{display:"flex",flexDirection:"column",gap:6}},readyOpts(cl).map(o=>React.createElement(ReadyBtn,{key:o.k,o:o}))),'''
+              r'''React.createElement("a",{href:cl.path+"#sheet",target:"_blank",rel:"noreferrer",style:{display:"block",fontSize:12,color:"#1B5E20",textAlign:"center",marginTop:7}},"✏️ Write on the student sheet in the player (pens, Guide D notes)"));}/*END_READY_MENU*/''')
+
+
+def drop_fn(src, name):
+    """remove the top-level `function name(...){...}` (braces matched, strings skipped)"""
+    i = src.find('function ' + name + '(')
+    if i < 0:
+        return src
+    j = src.index('{', src.index(')', i))
+    depth, k, q = 0, j, None
+    while k < len(src):
+        c = src[k]
+        if q:
+            if c == '\\': k += 1
+            elif c == q: q = None
+        elif c in '"\'`': q = c
+        elif c == '{': depth += 1
+        elif c == '}':
+            depth -= 1
+            if depth == 0:
+                return src[:i] + src[k + 1:]
+        k += 1
+    raise ValueError('unbalanced ' + name)
+
+
+if '/*READY_MENU*/' in app:
+    app = re.sub(r'/\*READY_MENU\*/.*?/\*END_READY_MENU\*/', lambda m: READY_MENU, app, flags=re.S)
+else:
+    app = drop_fn(drop_fn(app, 'CustomLessonBox'), 'ReadyBadge')
+    k = app.index('/*READY_CHIP*/') if '/*READY_CHIP*/' in app else app.index('function ResBadge(')
+    app = app[:k] + READY_MENU + app[k:]
+# support-lesson paperclips also show the READY box first
+insert('function SupportPillBase({p}){const pop=useResPopover();', 'const clR=customLesson(p.lookupTag||p.tag,p.name);')
+insert('React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:p.name,', 'custom:clR,')
 
 s = s[:a0] + app + s[a1:]
 open(site, 'w', encoding='utf-8').write(s)

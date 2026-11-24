@@ -449,7 +449,8 @@
     function setup() {
       pieces = []; sel = -1;
       (Array.isArray(st.pieces) ? st.pieces : set === 'tangram' ? Object.keys(TANGRAM) : []).forEach((p, i) => { const k = typeof p === 'string' ? p : p.k; if (!lib()[k]) return; const tg = set === 'tangram';
-        pieces.push({ k, x: tg ? PAL + 130 + (i % 4) * 170 : PAL + 120 + (i % 5) * 140, y: tg ? 130 + Math.floor(i / 4) * 300 : 140 + Math.floor(i / 5) * 150, rot: (p && p.rot) || 0, flip: false }); });
+        const TP = [[170, 110], [500, 110], [680, 170], [110, 420], [270, 420], [430, 420], [610, 430]][i] || [200, 300];
+        pieces.push({ k, x: tg ? PAL + TP[0] : PAL + 120 + (i % 5) * 140, y: tg ? TP[1] : 140 + Math.floor(i / 5) * 150, rot: (p && p.rot) || 0, flip: false }); });
       draw();
     }
     function draw() {
