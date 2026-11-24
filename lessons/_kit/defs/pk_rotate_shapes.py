@@ -75,7 +75,7 @@ L = dict(
         stem="I need to turn the shape to make it fit.",
     ),
     ido=[
-        dict(prompt="Which shape fits the space? Turn it to make it fit.", svg=side(pic(big_tri(), u=120), loose(shp("tri", 100)), gap=50),
+        dict(prompt="Find the shape that fits. Turn it to make it fit.", svg=side(pic(big_tri(), u=120), loose(shp("tri", 100)), gap=50),
              a="the triangle, turned so its point is down. “I need to turn the shape to make it fit.”",
              notes="SAY: 'Look at the space. Which shape will fit?' Hold up a real triangle: 'It is a triangle. Does it fit?' Try it: it does not. "
                    "SAY: 'I turn it.' Turn it slowly until the point is down. 'Now it fits. It is still a triangle.' All say: 'I need to turn the shape to make it fit.'"),
@@ -89,7 +89,7 @@ L = dict(
              a="turn the triangle so its point is up",
              notes="A child holds a real triangle with the point down. ASK: 'Will it fit? Try it.' The class says: 'Turn it!' The child turns it. "
                    "All say: 'I need to turn the shape to make it fit.'"),
-        dict(prompt="Which way must the sail go? Turn it to make it fit.", svg=side(pic(boat_gap(), u=80), loose(draw([P([(1.6, 0.1), (1.6, 1.8), (2.7, 1.8)], YEL, 180)], u=80)), gap=50),
+        dict(prompt="Turn the sail to make it fit.", svg=side(pic(boat_gap(), u=80), loose(draw([P([(1.6, 0.1), (1.6, 1.8), (2.7, 1.8)], YEL, 180)], u=80)), gap=50),
              a="turn the triangle until its long side faces the mast; it fits the sail space",
              notes="Children each hold a paper triangle. ASK: 'Will it fit like this?' Children turn it a little at a time and check. "
                    "ASK: 'How did you make it fit?' Frame: 'I turned it.'"),
@@ -114,7 +114,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Circle the shape that fits the door.", svg=side(pic(door_gap(), u=80), opts(draw([P(rect(0, 0, 1.35, 0.6), "#7a4a24")], u=80), shp("circle", 80), shp("tri", 86), write=False), gap=40, write=True), work="",
-             a="the rectangle (turn it so it stands up); then the child names a turned triangle: “It is a triangle. It is turned.”"),
+             a="the rectangle (turn it so it stands up)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]

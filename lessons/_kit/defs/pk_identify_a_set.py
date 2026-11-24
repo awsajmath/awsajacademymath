@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'What is this? Say: “I can see a ___.”{V(one("sandwich", 150))}', a="“I can see a sandwich.”", slide="What is this? Say: “I can see a ___.”"),
-        dict(q=f'Find one the same as this.{V(find_side("juice", ["apple", "juice", "mug"]))}', a="the drink (middle)", slide="Find one the same as this."),
+        dict(q=f'Circle the one that is the same.{V(find_side("juice", ["apple", "juice", "mug"]))}', a="the drink (middle)", slide="Circle the one that is the same."),
     ],
     intro=dict(
         vocab=[("set", "things that go together"), ("same", "alike, looks the same"), ("missing", "not there")],
@@ -117,7 +117,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="Look. What is this?", steps=["Look at the picture.", "Say: “I can see a sandwich.”"],
         point="Name the lunch things first, so we can say which go together.", say="“What is this? How do you know?”", ell="Frame: “I can see a ___.”", tier2="Show a real sandwich or a toy one.",
         watch="Calling it “bread”. Response: “Yes, bread. It is a sandwich.”", stuck="Gate: name real snack items together first."),
-    _gd(intro="Here is a drink. Find one the same.", steps=["Look at the drink on top.", "Touch the one that is the same."],
+    _gd(intro="Here is a drink. Find one the same.", steps=["Look at the drink in the yellow box.", "Circle the one that is the same."],
         point="Match same to same: the same thing, the same shape.", say="“Find one the same as mine. How do you know it is the same?”", ell="Frame: “The drink matches the drink.”",
         tier2="Use a real juice box.", watch="Touching the mug (also a drink). Response: “Both are drinks, but are they the same thing? Look again.”"),
 ]): p["guide"] = g

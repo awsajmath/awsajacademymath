@@ -42,9 +42,9 @@ L = dict(
         dict(q=f'Show me: put these into 2 groups.{V(row([("sock", RED), ("sock", YEL), ("sock", RED), ("sock", YEL)], s=86, gap=26))}', a="red socks and yellow socks", slide="Show me: put these into 2 groups."),
     ],
     intro=dict(
-        vocab=[("more", "the set with a lot"), ("fewer", "the set with not as many"), ("the same", "no more, no fewer")],
+        vocab=[("more", "the set with some left over"), ("fewer", "the set with not as many"), ("the same", "no more, no fewer")],
         svg=sets(("sock", 5, RED), ("sock", 2, YEL), s=56),
-        rule="Line up the 2 sets. The longer line has more.",
+        rule="Match the 2 sets, one to one. The set with some left over has more.",
         stem="This set has ___.",
     ),
     ido=[
@@ -74,8 +74,8 @@ L = dict(
              notes="Line the mugs up, a spoon under each. ASK: 'Does every mug have a spoon?' (no) 'How do we make them the same?' A child adds 1 spoon."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2(("apple", 5), ("apple", 2))),
-             a="the set of 5 apples (top)"),
+        dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2(("apple", 3), ("apple", 6))),
+             a="the set of 6 apples (bottom)"),
         dict(stars=1, prompt="Circle the set with fewer.", svg=_w(rows2(("fish", 1), ("fish", 4))),
              a="the set with 1 fish (top)"),
         dict(stars=2, prompt="Match each mug to a spoon. Circle the set with more.", svg=_w(lined(("mug", 4, RED), ("spoon", 2), s=80, gap=34)),
@@ -102,7 +102,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes from last week: odd one out, sort leaves. Read each prompt aloud.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 3 balls.</li><li>Put socks into 2 groups.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count to 5 reliably, compare 5 and 1 by looking, then lining up.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = the set with a lot</li><li><b>fewer</b> = the set with not as many</li><li><b>the same</b> = no more, no fewer</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = the set with some left over</li><li><b>fewer</b> = the set with not as many</li><li><b>the same</b> = no more, no fewer</li></ul>
 <h4>Teacher words</h4><ul><li>“Which set has more?”</li><li>“Which set has fewer?”</li><li>“How do you know?”</li></ul>
 <h4>Routine</h4><p>Look at both sets, line them up, say the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>6 red socks and 2 yellow socks: more and fewer.</li><li>Line up balls and beanbags, one under one.</li><li>Say: “There are more beanbags.”</li></ol>
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         point="Sort into two sets: things that are the same go together.", say="“Put these into two groups. Why do these go together?”", ell="Frame: “These are red. These are yellow.”",
         tier2="Use real socks.", watch="Making pairs instead. Response: “What is the same about the red ones? Put all the red ones together.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will find the set with more and the set with fewer.", point="Line up the 2 sets. The longer line has more.",
+L["learn_guide"] = _gd(intro="In this lesson we will find the set with more and the set with fewer.", point="Match the 2 sets, one to one. The set with some left over has more, because some have no partner.",
                        ell="Pre-teach 3 words: more (arms wide), fewer (hands close), the same (hands level).",
                        student="“This set has more.” “This set has fewer.” Rehearse: choral, partner, on your own.",
                        tier2="Line up real objects one under the other.",
@@ -157,9 +157,9 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “This mug has no spoon.”", tier2="Use real mugs and spoons.", watch="Taking a mug away. Response: “Yes, that works too. Now every mug has a spoon, so they are the same.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="Look at the 2 sets of apples.", steps=["Look at both sets.", "Find the set with a lot.", "Circle it."],
-        tools=[{"k": "counters", "n": 5, "color": "red"}], point="★ The set with more has some left over when we match them.", ell="Frame: “This set has more.”", tier2="Build both sets with counters.",
-        tell="“More: it has some left over when we match.”", watch="Circling the set of 2. Response: “Match them, one with one. Which set has some left over?”"),
+    _gd(intro="Look at the 2 sets of apples.", steps=["Look at both sets.", "Match them, one with one.", "Circle it."],
+        tools=[{"k": "counters", "n": 6, "color": "red"}], point="★ The set with more has some left over when we match them.", ell="Frame: “This set has more.”", tier2="Build both sets with counters.",
+        tell="“More: it has some left over when we match.”", watch="Circling the set of 3. Response: “Match them, one with one. Which set has some left over?”"),
     _gd(intro="Look at the 2 sets of fish.", steps=["Look at both sets.", "Find the set with not many.", "Circle it."],
         tools=[{"k": "counters", "n": 4}], point="★ Fewer means not as many. The set with fewer runs out first when we match.", ell="Frame: “This set has fewer.”", tier2="Build both sets with counters.",
         tell="“Fewer means not as many.”", watch="Circling the set with more. Response: “Match them. Which set runs out first? That set has fewer.”"),

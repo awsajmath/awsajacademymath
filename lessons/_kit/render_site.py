@@ -49,6 +49,9 @@ def render(L):
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
     yk = rep.get('youdo') or list(range(len(L['youdo']))); xk = [tuple(x) for x in rep.get('extra') or []]
+    # problems that did not fit the 2-page Extra Practice PDF stay on the Extra Practice slides (never lost)
+    xk += [tuple(x) for x in rep.get('dropped') or []]
+    if rep.get('dropped'): print('  slides only (Extra Practice PDF full):', [f'{k} {i + 1}' for k, i in rep['dropped']])
     ek = rep.get('exits') or list(range(len(L['exit'])))
     has_extra = bool(xk) and os.path.exists(os.path.join(out, 'extra.pdf'))
     S = R.build(L, yk, xk, ek)

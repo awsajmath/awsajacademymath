@@ -79,7 +79,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find the taller one. Explain: “The ___ is taller.”",
              svg=heights([("kid", 170, RED, {"style": "short", "skin": "#c68b5e"}), ("kid", 240, GRN, {"skirt": True, "style": "scarf", "hair": PNK})], gap=100), work="",
-             a="the child in green. “The girl is taller than the boy.” Then: “The boy is shorter.”"),
+             a="the child in green. “The girl is taller than the boy.”"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]

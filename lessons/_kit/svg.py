@@ -403,3 +403,17 @@ def dot_array(rows, cols, r=11, gap=30, color="#2f6fd1"):
     b = "".join(f'<circle cx="{8 + r + c * gap}" cy="{8 + r + rr * gap}" r="{r}" fill="{color}" stroke="#222" stroke-width="1.5"/>'
                 for rr in range(rows) for c in range(cols))
     return _svg(16 + 2 * r + (cols - 1) * gap, 16 + 2 * r + (rows - 1) * gap, b)
+
+
+def arc_head(cx, cy, x2, y2, col, L=13, W=7):
+    """Arrowhead for a quadratic jump arc 'M x1 y1 Q cx cy x2 y2': the tip sits exactly on the end point (x2, y2) and
+    the head points along the curve's own direction there (from the control point to the end), so it lines up with
+    the arc and lands on the tick. Returns an SVG polygon."""
+    import math
+    dx, dy = x2 - cx, y2 - cy
+    d = math.hypot(dx, dy) or 1
+    ux, uy = dx / d, dy / d
+    bx, by = x2 - ux * L, y2 - uy * L
+    px, py = -uy * W, ux * W
+    return (f'<polygon points="{x2:.1f},{y2:.1f} {bx + px:.1f},{by + py:.1f} {bx - px:.1f},{by - py:.1f}" '
+            f'fill="{col}" stroke="{col}" stroke-width="1" stroke-linejoin="round"/>')

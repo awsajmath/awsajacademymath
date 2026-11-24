@@ -34,8 +34,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Look at the groups.{groups(14, 4, r=9)}<p class="frame">14 ÷ 4 =</p><p class="frame">{SBOX}</p>', a="3 r 2",
-             slide="14 ÷ 4 = ___ r ___"),
-        dict(q=f'<p class="frame">29 ÷ 6 = {SBOX}</p>', a="4 r 5", slide="29 ÷ 6 = ___ r ___"),
+             slide="14 ÷ 4 = ___"),
+        dict(q=f'<p class="frame">29 ÷ 6 = {SBOX}</p>', a="4 r 5", slide="29 ÷ 6 = ___"),
         dict(q=f'1 pizza is shared by 4 people. What does each get?<p class="frame">{SBOX}</p>', a="1/4",
              slide="1 pizza shared equally by 4 people. Each person gets ___"),
     ],

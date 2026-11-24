@@ -15,7 +15,7 @@ L = dict(
     tools=["numberline", "hundred", "rod", "cube"],
     grade="Grade 2",
     title="Number line to 100",
-    ican="I can find what each interval is worth and read numbers on a number line to 100.",
+    ican="I can read numbers on a number line to 100.",
     ccss="2.MD.B.6, 2.NBT.A.1",
     wrm="WRM Year 3 · Autumn Block 1 · Step 3",
     warm_domains=["Fractions", "Shapes", "Multiply", "Time"],
@@ -30,9 +30,9 @@ L = dict(
              high=dict(q=f'Quarter to 4 is 3:{SBOX}', a="45", slide="Quarter to 4 is 3:___")),
     ],
     prereq=[
-        dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
-        dict(q=f'<p class="big">100 ÷ 10 = {SBOX}</p>', a="10", slide="100 ÷ 10 = ___"),
-        dict(q=f'How many <b>intervals</b> (spaces)? {nl(0, 20, 4, W=300, fs=24)} {SBOX}', a="4", slide="How many intervals (spaces) from 0 to 20?"),
+        dict(q=f'<p class="big">50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 50, 60, ___"),
+        dict(q=f'<p class="big">100 ÷ 10 = {SBOX}</p>', a="10", slide="100 ÷ 10 = ___", calc=False),
+        dict(q=f'Count the <b>intervals</b> (spaces).<div class="vis">{nl(0, 20, 4, W=200, fs=22)}</div><p class="frame">{BOX} intervals</p>', a="4", slide="How many intervals (spaces) from 0 to 20?"),
     ],
     intro=dict(
         vocab=[("interval", "the space between two marks"), ("mark", "a line on the number line"), ("estimate", "a close, sensible guess")],
@@ -42,10 +42,10 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="What are the missing numbers?", svg=nl(0, 20, 10, labels=[0, 20], boxes=[2 * i for i in range(1, 10)]),
-             work=STEPS, a="Start 0, end 20 · 10 intervals · 20 ÷ 10 = 2 each: 2, 4, 6, 8, 10, 12, 14, 16, 18",
+             work=EACH, a="Start 0, end 20 · 10 intervals · 20 ÷ 10 = 2 each: 2, 4, 6, 8, 10, 12, 14, 16, 18",
              notes="SAY: 'The start is 0. The end is 20.' Point to each SPACE and count: 1, 2 … 10. SAY: 'There are 10 intervals. 20 ÷ 10 = 2. Each interval is worth 2. The line counts up in 2s.' Count up and write 2, 4 … 18."),
         dict(wide=True, prompt="What are the missing numbers?", svg=nl(20, 40, 4, labels=[20, 40], boxes=[25, 30, 35]),
-             work=STEPS, a="Start 20, end 40 · 4 intervals · 20 ÷ 4 = 5 each: 25, 30, 35",
+             work=EACH, a="Start 20, end 40 · 4 intervals · 20 ÷ 4 = 5 each: 25, 30, 35",
              notes="THINK ALOUD: 'This line does not start at 0. Start 20, end 40. The difference is 20.' Count the 4 spaces. SAY: '20 ÷ 4 = 5. Each interval is worth 5.' Count up from 20: 25, 30, 35."),
         dict(wide=True, prompt="What number is the arrow pointing to?", svg=nl(0, 100, 10, labels="all", arrows=[(65, None)]),
              work=frame(f'It is halfway between {BOX} and {BOX}') + frame(f'Half of 10 is {BOX}. The number is {BOX}'),
@@ -54,7 +54,7 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, prompt="What are the missing numbers?", svg=nl(0, 60, 6, labels=[0, 60], boxes=[10, 20, 30, 40, 50]),
-             work=STEPS, a="Start 0, end 60 · 6 intervals · 60 ÷ 6 = 10 each: 10, 20, 30, 40, 50",
+             work=EACH, a="Start 0, end 60 · 6 intervals · 60 ÷ 6 = 10 each: 10, 20, 30, 40, 50",
              notes="ASK: 'What is the start? The end?' Partners point to each space and count: 6 intervals. 'So each interval is worth…?' (10). Count up together and fill the boxes."),
         dict(wide=True, prompt="Ron says this number line counts up in 5s. Show Ron is correct.", svg=nl(0, 50, 10, labels=[0, 50], boxes=[5, 10, 15, 20, 25, 30, 35, 40, 45]),
              work=frame(f'50 ÷ 10 = {BOX}. It counts up in {BOX}s.'), a="50 ÷ 10 = 5. It counts up in 5s: 5, 10, 15 … 45",
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A big number line with the marks labeled in color; count the spaces, not the marks.</p>
 <h4>Avoid</h4><p>Only showing 0 to 100 lines in 10s. Accepting a placed number without asking “Is it on a mark or between marks?”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, shapes, multiply, time.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 40, 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count in 10s or 5s, or cannot answer 100 ÷ 10 and 50 ÷ 5, they cannot find the interval value. Stop and run the TA pre-teach: counting stick, count forwards and back in 10s, then divide the line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the space between two marks</li><li><b>mark</b> (WRM: division) = a line on the number line</li><li><b>estimate</b> = a close, sensible guess</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start point? What is the end point?”</li><li>“How many intervals? What is each interval worth?”</li><li>“What is the line counting up in? How do you know?”</li><li>“Why can you only estimate this one? Is it on a mark?”</li></ul>
@@ -120,7 +120,7 @@ L["guide"] = {
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a paper square cut into quarters, 14 counters, a ball and a clock on the table.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on in 10s.", say="“40, 50, 60… what comes next?”", ell="Choral count in 10s with a hand jump for each ten.",
+    _gd(point="Count on in 10s.", say="“50, 60… what comes next?”", ell="Choral count in 10s with a hand jump for each ten.",
         tier2="Count along 10 rods, touching each one.", watch="Saying 61 (counting in 1s). Response: “Jump a whole ten: 60, 70.”",
         stuck="Gate: if counting in 10s is not secure, run the TA pre-teach with the counting stick."),
     _gd(point="Divide 100 into 10 equal parts.", say="“10 groups of 10 make 100. So 100 ÷ 10 is…?”", ell="Frame: “100 shared into 10 is ___.”",
@@ -188,3 +188,68 @@ for p, g in zip(L["exit"], [
     _gd(point="Estimate 75 within an interval: halfway between 70 and 80.", ell="Frame: “75 is between 70 and 80.”", tier2="Forced choice: “Is it on 70, on 80, or between?”",
         watch="Arrow on 70 or 80. Response: “Is 75 on a mark? No, so it goes between.”", reveals="Estimating within an interval and why it is an estimate."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note. The notes above stay; upgrade() adds the new parts in the _gd format.
+import svg
+from lessons import coins_svg
+from defs._yb12 import upgrade_all, polygon
+
+
+def _nl(lo, hi, step, marks=(), labels=None):
+    d = {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": labels or "all"}
+    if marks: d["marks"] = list(marks)
+    return [d]
+
+
+L["warm_domains"] = ["Add and subtract", "Shapes", "Money", "Time"]
+L["warm4"] = [
+    dict(q='<p class="big">48 + 30 =</p>', a="78", slide="48 + 30 = ___", strand="Add and subtract", when="fluency", calc=True),
+    dict(q=f'Circle the shape with 4 sides.{choices(["triangle", "square", "pentagon"])}', a="square",
+         slide="Which shape has 4 sides: triangle, square or pentagon?", strand="Geometry", when="last term", calc=False),
+    dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 5, 5], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="45 dirhams",
+         slide="Count the money: 25 dh, 10 dh, 5 dh, 5 dh. ___ dirhams", strand="Money", when="last month", calc=False),
+    dict(q=f'Write the time.<div class="vis">{svg.clock(3, 45, r=48)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:45 (quarter to 4)",
+         slide="Write the time.", strand="Time", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will find what each interval is worth. We will read and place numbers on a number line to 100."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, shapes, money, time.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have shape cards, play dirham coins and a clock ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to find what each interval is worth.</p><h4>Teaching point</h4>", 1)
+SI = ["Read the start and the end.", "Count the intervals (spaces, not marks).", "Divide to find what each interval is worth.", "Count up and write the numbers."]
+SA = ["Find what each interval is worth.", "Count the jumps from the start to the arrow.", "Write the number."]
+SE = ["Find the 2 marks it is between.", "Is it before or after halfway?", "Write about ___."]
+upgrade_all(L, "prereq", [
+    ("In this problem we count in 10s.", ["Read 50, 60.", "Add 1 ten.", "Write 70."], [{"k": "hundred", "multiples": 10}]),
+    ("In this problem we divide 100 into 10 equal parts.", ["10 groups of 10 make 100.", "So 100 ÷ 10 = 10.", "Write 10."], [{"k": "bundles", "tens": 10, "ones": 0}]),
+    ("In this problem we count the intervals.", ["Point to each space.", "Count the spaces: 4.", "Write 4."], _nl(0, 20, 5)),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we find what each interval is worth on a 0 to 20 line.", None, _nl(0, 20, 2, labels=[0, 20])),
+    ("In this problem the line starts at 20, not 0.", SI, _nl(20, 40, 5, labels=[20, 40])),
+    ("In this problem we read an arrow between 2 marks.", ["Find the 2 marks: 60 and 70.", "The arrow is halfway.", "Half of 10 is 5: 60 + 5 = 65."], _nl(0, 100, 10, [65])),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we find the missing numbers on a 0 to 60 line.", SI, _nl(0, 60, 10, labels=[0, 60])),
+    ("In this problem we check Ron. Ron says the line counts in 5s.", ["Count the intervals: 10.", "50 ÷ 10 = 5.", "Count up in 5s and fill the boxes."], _nl(0, 50, 5, labels=[0, 50])),
+    ("In this problem we draw arrows to 30 and 80.", ["Each interval is worth 10.", "Count the jumps: 10, 20, 30.", "Draw the arrows on the marks."], _nl(0, 100, 10, [30, 80], labels=[0, 100])),
+    ("In this problem we estimate where the arrow points.", SE, _nl(0, 50, 10, [28])),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we fill the missing tens.", None, _nl(0, 100, 10)),
+    ("In this problem the line counts in 1s from 20 to 30.", None, _nl(20, 30, 1)),
+    ("In this problem we read 3 arrows on a line in 10s.", None, _nl(0, 100, 10, [20, 60, 90], labels=[0, 100])),
+    ("In this problem we read arrows on a 60 to 70 line.", None, _nl(60, 70, 1, [63, 66, 69], labels=[60, 70])),
+    ("In this problem we draw arrows to 10, 35 and 45.", None, _nl(0, 50, 5, [10, 35, 45], labels=[0, 25, 50])),
+    ("In this problem 5 intervals make 100.", None, _nl(0, 100, 20, labels=[0, 100])),
+    ("In this problem we estimate 3 arrows between marks.", None, _nl(0, 100, 10, [15, 45, 85], labels=[0, 50, 100])),
+    ("In this problem we estimate where 27, 48 and 79 belong.", None, _nl(0, 100, 10, [27, 48, 79], labels=[0, 20, 40, 60, 80, 100])),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we find what each interval is worth.", ["Count the intervals: 5.", "50 ÷ 5 = 10.", "Write 10. The line counts in 10s."], _nl(0, 50, 10, labels=[0, 50])),
+    ("In this problem we estimate where 75 belongs.", SE, _nl(0, 100, 10, [75], labels=[0, 20, 40, 60, 80, 100])),
+])

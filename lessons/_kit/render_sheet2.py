@@ -194,6 +194,11 @@ body.gpk { --bw: 24mm; --bh: 19mm; --fl: 23mm; --wl: 22mm; --sqg: 11mm; --db: 75
 body.g4[data-level="1"], body.g5[data-level="1"] { --pic: 30mm; --wpic: 16mm; } body.g4[data-level="2"], body.g5[data-level="2"] { --pic: 26mm; --wpic: 14mm; }
 body.g3[data-level] { --pic: 32mm; --wpic: 18mm; } body.g2[data-level] { --pic: 36mm; --wpic: 20mm; } body.g1[data-level] { --pic: 40mm; --wpic: 22mm; }
 body.gk[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk[data-level] { --pic: 48mm; --wpic: 26mm; }
+/* plan pages with pictures at a small natural size; they grow into the room left on each page afterwards (never adding pages) */
+body.gk div[data-level="1"], body.gk[data-level="1"] { --pic: 34mm; } body.gk div[data-level="2"], body.gk[data-level="2"] { --pic: 26mm; --wpic: 18mm; }
+body.g1 div[data-level="1"], body.g1[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
+body.g2 div[data-level="1"], body.g2[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
+body.g3 div[data-level="1"], body.g3[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
 .p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; }
 .box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
 .box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
@@ -274,7 +279,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
 .cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
-.cell.mstep > .mgrid { flex: none; width: calc(60% + 3mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
   background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
@@ -471,6 +476,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
+    if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
+        band += f * 1.2; rows += 2
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
@@ -626,7 +633,9 @@ def _cell(p, n, cls='', stars=None):
     if p.get('wide') and p.get('img'): pic, rest = RS.visual(p), wk
     elif p.get('wide') and wk.startswith('<div class="vis">') and 'class="box' in wk:
         o = RH.outer_svg(wk)
-        if o and wk.startswith(f'<div class="vis">{o}</div>'): pic, rest = f'<div class="vis">{o}</div>', wk[len(f'<div class="vis">{o}</div>'):]
+        if o and wk.startswith(f'<div class="vis">{o}</div>'):
+            pic, rest = f'<div class="vis">{o}</div>', wk[len(f'<div class="vis">{o}</div>'):]
+            if p.get('svg') or p.get('img'): pic = RS.visual(p) + pic        # keep the problem's own picture too
     if pic is not None:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         head = f'<div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
@@ -861,7 +870,12 @@ def _cells(svg):
 
 
 def _is_track(svg):
-    """a number track or number chart: 4 or more write-in boxes of the same size."""
+    """a number track or number chart: 4 or more write-in boxes of the same size. Explicit markers win: data-track="1"
+    on the svg, or data-cell="1" cells; an unmarked picture counts only if students write on it (data-write)."""
+    head = svg[:svg.index('>') + 1] if '>' in svg else svg
+    if 'data-track="1"' in head: return True
+    if 'data-track="0"' in head: return False
+    if 'data-cell="1"' not in svg and 'data-write' not in head: return False
     _, sz = _cells(svg)
     if len(sz) < 4: return False
     w0, h0 = sz[0]
@@ -943,7 +957,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
-            long_ = nb and ' ' in txt.strip() and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
+            long_ = nb and ' ' in txt.strip() and (floor or avail >= 150 or len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3) and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
                 # an amount never breaks ("QR 1.35")

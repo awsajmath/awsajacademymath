@@ -35,8 +35,8 @@ L = dict(
              a="the banana", slide="Circle what comes next.", strand="Patterns", when="last month"),
     ],
     prereq=[
-        dict(q=f'How many dots? Show me on your fingers.{V(P("3tri", 150))}', a="3 (shows 3 fingers)", slide="How many dots? Show me on your fingers."),
-        dict(q=f'How many cars? Touch and count.{V(line_of("car", 4, s=70, gap=24))}', a="4", slide="How many cars? Touch and count."),
+        dict(q=f'Look at the dots. Show how many on your fingers.{V(P("3tri", 150))}', a="3 (shows 3 fingers)", slide="Look at the dots. Show how many on your fingers."),
+        dict(q=f'Touch and count the cars.{V(line_of("car", 4, s=70, gap=24))}', a="4", slide="Touch and count the cars."),
     ],
     intro=dict(
         vocab=[("subitize", "see how many in a flash"), ("without counting", "no touching, no 1, 2, 3"), ("same", "the same number")],
@@ -45,20 +45,20 @@ L = dict(
         stem="I can see ___ without counting. I can subitize ___.",
     ),
     ido=[
-        dict(prompt="How many dots? Show me on your fingers.", svg=side(P("4sq", 240), hand(4, 200), gap=80),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("4sq", 240), hand(4, 200), gap=80),
              a="4. “I can see 4 without counting.”",
              notes="DO: Show a real paper plate with 4 dots like a dice for 2 seconds, then hide it. SAY: 'How many dots? Don't count. Show me on your fingers.' "
                    "Show the slide. SAY: 'I saw 2 at the top and 2 at the bottom. That is 4. I did not count. I can subitize 4.' Children show 4 fingers. All say: 'I can see 4 without counting.'"),
-        dict(prompt="How many dots now?", svg=side(P("5line", 260), hand(5, 200), gap=70),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(P("5line", 260), hand(5, 200), gap=70),
              a="5. A line of 5 dots.",
              notes="Flash a plate with 5 dots in a line, then hide it. SAY: 'A line is harder. I saw 3 and 2 more. That is 5.' Show the slide. "
                    "Point to 3 dots, then 2 dots: '3 and 2. 5.' Count once to check: 1, 2, 3, 4, 5. Children show 5 fingers (a whole hand)."),
     ],
     wedo=[
-        dict(prompt="How many dots? Show me on your fingers.", svg=P("4T", 280),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=P("4T", 280),
              a="4", notes="Flash the slide for 2 seconds (cover it with paper, then lift and drop). ASK: 'How many? Show me on your fingers.' "
                           "Children hold up fingers. ASK: 'How did you see it?' A child says: '3 on top and 1 below.' Count once together to check: 4."),
-        dict(prompt="How many dots? Show me on your fingers.", svg=P("5pyr", 280),
+        dict(prompt="Look at the dots. Show how many on your fingers.", svg=P("5pyr", 280),
              a="5", notes="Flash, then hide. Children show fingers. ASK: 'What did you see?' Take 2 ways: '1, 2 and 2' or '3 at the bottom and 2 on top.' "
                           "SAY: 'Different ways of seeing, same number: 5.' All say: 'I can see 5 without counting.'"),
         dict(prompt="Match the number to the plate.", svg=match([P("5W", 200), P("4zig", 200)], [4, 5], gap=70),
@@ -82,7 +82,7 @@ L = dict(
              a="5 dots in any arrangement; a partner sees 5 without counting"),
     ],
     exit=[
-        dict(wide=True, prompt="How many dots? Show me on your fingers.", svg=side(P(P4_SLANT, 190), P("5scat", 190), gap=80), work="",
+        dict(wide=True, prompt="Look at the dots. Show how many on your fingers.", svg=side(P(P4_SLANT, 190), P("5scat", 190), gap=80), work="",
              a="4 (the slant), then 5 (the scattered plate), shown on fingers without counting"),
     ],
 )

@@ -54,7 +54,7 @@ L = dict(
                    "Watch for 'circle': 'A circle is flat. This is solid: a sphere.' All say the stem."),
         dict(prompt="Find the shape name. Explain how you know.", svg=named("cylinder", "purple", "cylinder"),
              a="“This shape is a cylinder. It has flat faces and a curved surface.”",
-             notes="Hold up a cylinder and a crisp tube. Children rub the flat ends: 'flat face'. Then the side: 'curved surface'. "
+             notes="Hold up a cylinder and a chip tube. Children rub the flat ends: 'flat face'. Then the side: 'curved surface'. "
                    "ASK: 'Does it roll? Does it stack?' (both) All say the stem."),
         dict(prompt="Find the shape name. Explain how you know.", svg=named("cone", "green", "cone"),
              a="“This shape is a cone. It has a flat face and a curved surface.”",
@@ -66,8 +66,8 @@ L = dict(
                    "Then sort real shapes into 2 hoops: spheres and cubes. ASK: 'How do you know?'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the sphere.", svg=row_fit([solid3("cube", 120, "yellow"), solid3("sphere", 120, "red"), solid3("cone", 120, "green")], cw=110, ch=110, gap=36),
-             a="the sphere (in the middle)"),
+        dict(stars=1, prompt="Circle the cylinder.", svg=row_fit([solid3("cube", 120, "yellow"), solid3("cylinder", 120, "purple"), solid3("cone", 120, "green")], cw=110, ch=110, gap=36),
+             a="the cylinder (in the middle)"),
         dict(stars=1, prompt="Circle the cube.", svg=row_fit([solid3("cylinder", 120, "purple"), solid3("pyramid", 120, "pink"), solid3("cube", 120, "yellow")], cw=110, ch=110, gap=36),
              a="the cube (on the right)"),
         dict(stars=2, prompt="Circle the shapes that roll.", svg=row_fit([solid3("sphere", 120, "red"), solid3("cube", 120, "blue"), solid3("cuboid", 120, "orange"), solid3("cylinder", 120, "purple")], cw=110, ch=110, gap=40),
@@ -86,7 +86,7 @@ L["warm4"] = [
     dict(q=f'Circle what comes next.{V(stack(pattern(["apple", "banana", "apple", "banana"], s=56, gap=10), choose(["apple", "banana"], s=60, write=False), gap=16))}',
          a="the apple", slide="Apple, banana, apple, banana ... Circle what comes next.", strand="Pattern", when="last term", calc=False),
     dict(q=f'Circle the double.{V(side(ladybird(3, 3, s=120), ladybird(2, 3, s=120), gap=30))}', a="3 and 3",
-         slide="Circle the ladybird that is a double.", strand="Number: doubles", when="last week", calc=False),
+         slide="Circle the ladybug that is a double.", strand="Number: doubles", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will name 3-D shapes."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -104,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot tell flat from round, run their finger over a flat face, then a curved surface, before naming shapes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>solid</b> = you can hold it</li><li><b>flat face</b> = a flat side (rub it)</li><li><b>curved surface</b> = a round part (it rolls)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is this shape? How do you know?”</li><li>“Does it have flat faces or a curved surface?”</li><li>“Does it roll? Does it stack?”</li></ul>
-<h4>Resources</h4><p>A set of real 3-D shapes (cube, cuboid, cylinder, cone, sphere, pyramid), everyday objects (ball, cereal box, crisp tube, party hat), 2 hoops, a feely bag; books Circle! Sphere! and Changes, Changes.</p>""",
+<h4>Resources</h4><p>A set of real 3-D shapes (cube, cuboid, cylinder, cone, sphere, pyramid), everyday objects (ball, cereal box, chip tube, party hat), 2 hoops, a feely bag; books Circle! Sphere! and Changes, Changes.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Hold a cube: name it, rub the flat faces.</li><li>Hold a cuboid and a box: flat faces, longer.</li></ol>
 <h4>Watch for</h4><ul><li><b>Calls a cube a “square”:</b> “A square is flat. This is solid: a cube.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Sphere, cylinder, cone and pyramid: hold, rub, roll or stack, name; then sort into spheres and cubes.</p>
@@ -182,12 +182,12 @@ for p, g in zip(L["wedo"], [
         watch="Mixing up pyramid and cone. Response: “Rub it. All flat? Pyramid.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we find the sphere.",
-        steps=["Look at each shape.", "Find the one that is round all over.", "Circle the sphere."],
-        tools=[{"k": "shapes3d", "shapes": ["cube", "sphere", "cone"]}],
-        point="A sphere is round all over: no flat face and no point.", ell="Frame: “This shape is a sphere.”", tier2="Hold a real ball.",
-        tell="“A sphere is round all over.”",
-        watch="Circling the cone. Response: “Is it round all over? Does it have a point?”"),
+    _gd(intro="In this problem we find the cylinder.",
+        steps=["Look at each shape.", "Find 2 flat faces and a curved surface.", "Circle the cylinder."],
+        tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone"]}],
+        point="A cylinder has 2 flat faces and a curved surface, like a tube. A cone has a point.", ell="Frame: “This shape is a cylinder.”", tier2="Hold a real tube.",
+        tell="“A cylinder is like a tube.”",
+        watch="Circling the cone. Response: “Does a cylinder have a point? Rub the top.”"),
     _gd(intro="In this problem we find the cube.",
         steps=["Look at each shape.", "Find the one with flat faces, like a box.", "Circle the cube."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "square pyramid", "cube"]}],

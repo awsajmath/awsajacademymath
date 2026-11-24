@@ -65,7 +65,7 @@ L = dict(
     youdo=[
         dict(stars=1, wide=True, prompt="Draw 3 sheep in the 2 fields.", svg=fields(0, 0, w=300, h=125),
              a="any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3"),
-        dict(stars=1, prompt="How many apples altogether? Circle the number.", svg=stack(two_plates(1, 2, kind="apple", s=56, pw=160), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
+        dict(stars=1, prompt="Count all the apples. Circle the number.", svg=stack(two_plates(1, 2, kind="apple", s=56, pw=160), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
              a="3"),
         dict(stars=2, wide=True, prompt="Color the counters red and yellow.", svg=row(["ring"] * 3, s=70, gap=40),
              a="any split of 3 into red and yellow, e.g. 2 red and 1 yellow"),
@@ -74,7 +74,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Put 3 cubes in the 2 hoops.", svg=side(train([RED, RED, RED], s=60), hoop(0, w=230, h=130), hoop(0, w=230, h=130), gap=40), work="",
-             a="any split, e.g. “3 is made up of 1 and 2.” Then a new way, still 3 altogether."),
+             a="any split, e.g. “3 is made up of 1 and 2.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]

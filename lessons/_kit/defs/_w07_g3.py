@@ -383,7 +383,7 @@ def track(items, fs=26, ch=86, minw=96, gap=10, jump=None):
     if jump:
         a, b = centers[0], centers[1]
         body += (f'<path d="M{a:.0f},{top - 2} Q{(a + b) / 2:.0f},{top - 34} {b:.0f},{top - 2}" fill="none" stroke="{ORANGE}" stroke-width="2.8"/>'
-                 f'<polygon points="{b - 8:.0f},{top - 11} {b + 3:.0f},{top - 10} {b:.0f},{top}" fill="{ORANGE}"/>'
+                 + svg.arc_head((a + b) / 2, top - 34, b, top - 2, ORANGE)
                  + _t((a + b) / 2 + 40, top - 20, jump, 20, fill=ORANGE, anchor="start"))
     return _wr(svg._svg(round(x - gap + 4), top + ch + 6, body), None in items)
 

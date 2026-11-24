@@ -18,8 +18,8 @@ L = dict(
     warm=[],
     prereq=[
         dict(q='Count in 5s.' + eq("5, 10, 15, {S}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
-        dict(q=f'How many groups? How many in each group?<div class="vis">{plates(3, 2, r=10)}</div>' + eq("{S} groups of {S}"),
-             a="3 groups of 2", slide="How many groups? How many in each group?"),
+        dict(q=f'Count the groups. Count in each group.<div class="vis">{plates(3, 2, r=10)}</div>' + eq("{S} groups of {S}"),
+             a="3 groups of 2", slide="Count the groups. Count in each group."),
         dict(q=calc("2 + 2 + 2"), a="6", slide="2 + 2 + 2 = ___", calc=True),
     ],
     intro=dict(

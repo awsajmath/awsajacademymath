@@ -36,21 +36,21 @@ L = dict(
         stem="There are ___ groups of ___.",
     ),
     ido=[
-        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(6, s=44, gap=18), biscuits(2, 3, s=150, gap=40), gap=30),
+        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(6, s=44, gap=18), biscuits(0, 0, s=150, gap=40, empty=2), gap=30),
              a="2. “There are 2 groups of 3.”",
              notes="SAY: 'Each biscuit needs 3 raisins.' DO: Count 3 raisins onto the first biscuit: 1, 2, 3. Then 3 on the next. "
                    "ASK: 'Any raisins left?' (no) Point to each biscuit: 1, 2. All say: 'There are 2 groups of 3.'"),
-        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=40, gap=14), biscuits(3, 3, s=140, gap=30), gap=30),
+        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=40, gap=14), biscuits(0, 0, s=140, gap=30, empty=3), gap=30),
              a="3. “There are 3 groups of 3.”",
              notes="SAY: 'More raisins. Still 3 on each.' Put 3 on each biscuit, counting each group. "
                    "Point to the biscuits: 1, 2, 3. All say: 'There are 3 groups of 3.'"),
     ],
     wedo=[
-        dict(prompt="Show 2 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(8, s=40, gap=14), biscuits(4, 2, s=120, gap=24), gap=30),
+        dict(prompt="Show 2 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(8, s=40, gap=14), biscuits(0, 0, s=120, gap=24, empty=4), gap=30),
              a="4. “There are 4 groups of 2.”",
              notes="SAY: 'Now each biscuit needs 2 raisins.' A child puts 2 on each paper biscuit; the class counts 1, 2 each time. "
                    "ASK: 'How many biscuits?' Point and count: 4. All say: 'There are 4 groups of 2.'"),
-        dict(prompt="Show towers of 3 cubes. Count the towers.", svg=stack(cubes(12, s=40, gap=10), towers_row([3, 3, 3, 3], s=44, gap=34), gap=30),
+        dict(prompt="Show towers of 3 cubes. Count the towers.", svg=cubes(12, s=60, gap=16, per=6),
              a="4 towers of 3 (towers of 2 make 6 towers)",
              notes="Give a child 12 cubes. SAY: 'Make towers of 3.' Children check each tower: 3 cubes. Count the towers: 4. "
                    "ASK: 'Now towers of 2. More towers or fewer?' Build them: 6 towers. SAY: 'Same cubes. Smaller groups, more towers.'"),

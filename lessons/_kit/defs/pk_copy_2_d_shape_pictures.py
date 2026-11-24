@@ -1,6 +1,6 @@
 """PK4 · Copy 2-D shape pictures (WRM Reception Summer Block 3 Step 7).
 Sources: the teaching slides (a dog made of a rectangle, a circle, triangles and legs: what shapes can you see? how are
-the shapes arranged? I can see ...; now it is your turn to copy this shape picture; a flower of triangles round a
+the shapes arranged? I can see ...; now it is your turn to copy this shape picture; a flower of triangles around a
 circle; a castle; Your turn: copy complex shape pictures with your own shapes and talk about the positions), the step
 page and its Guide D teaching guide (the same shape, in the same place, turned the same way). All pictures are redrawn."""
 from lessons import _gd
@@ -40,7 +40,7 @@ L = dict(
              a="the red triangle (at the top)", slide="Circle the shape above the square."),
     ],
     intro=dict(
-        vocab=[("copy", "make it the same"), ("place", "where it goes"), ("turn", "spin it round")],
+        vocab=[("copy", "make it the same"), ("place", "where it goes"), ("turn", "spin it around")],
         svg=side(MODEL(pic(house(), u=55)), arrow(), pic(house(), u=55), gap=30),
         rule="To copy a picture, use the same shapes in the same places, turned the same way.",
         stem="I can see a ___. I made a ___ using ___.",
@@ -57,9 +57,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="What shapes can you see in the flower?", svg=pic(flower(), u=80),
-             a="a circle in the middle, 6 triangles round it, a long thin rectangle (the stem)",
-             notes="ASK: 'What shapes can you see?' Count the triangles together: 6. ASK: 'Where are the triangles?' (round the circle) "
-                   "Frame: 'I can see ___ triangles round the circle.'"),
+             a="a circle in the middle, 6 triangles around it, a long thin rectangle (the stem)",
+             notes="ASK: 'What shapes can you see?' Count the triangles together: 6. ASK: 'Where are the triangles?' (around the circle) "
+                   "Frame: 'I can see ___ triangles around the circle.'"),
         dict(prompt="Copy the flower on top of the outline.", svg=side(MODEL(pic(flower(), u=55)), pic(flower("line"), u=55), gap=40),
              a="each shape placed on its outline: the circle first, then the triangles, then the stem",
              notes="Give each pair the outline and real shapes. SAY: 'Put each shape on its outline.' ASK: 'Do you need to turn it?' "
@@ -101,7 +101,7 @@ L["guide"] = guide(
     warm="",
     check=["Point to the circle.", "Find the shape above the square (Step 4)."],
     gate="if a child cannot say above, below or next to, practice with 2 tiles first (Step 4).",
-    words=["<b>copy</b> = make it the same", "<b>place</b> = where it goes", "<b>turn</b> = spin it round"],
+    words=["<b>copy</b> = make it the same", "<b>place</b> = where it goes", "<b>turn</b> = spin it around"],
     tw=["“What shapes can you see?”", "“How are the shapes arranged? Where does it go?”", "“How have you turned the shape to match?”"],
     resources="Gummed paper shapes or pattern blocks, printed models (dog, flower, boat, rocket, house) and outline copies, a tray per pair.",
     ido_route=["Dog: name each shape and say where it is.", "Copy the dog: body first, then head, legs, ears, tail.", "Check: same shape, same place, same turn."],
@@ -117,8 +117,8 @@ L["guide"] = guide(
 attach(L,
     prereq=[
         _gd(intro="We find the circle.", steps=["Look at each shape.", "Find the round shape.", "Circle it."], tools=S(shapes=["square", "triangle", "circle"]),
-            point="A circle is round all the way round, with no corners.", say="“Point to the circle. How do you know?”", ell="Frame: “This is a circle.”", tier2="Run a finger round a real circle.",
-            watch="Circling the square. Response: “Run your finger round it. Is it round, or does it have corners?”"),
+            point="A circle is round all the way around, with no corners.", say="“Point to the circle. How do you know?”", ell="Frame: “This is a circle.”", tier2="Run a finger around a real circle.",
+            watch="Circling the square. Response: “Run your finger around it. Is it round, or does it have corners?”"),
         _gd(intro="We find the shape above the square.", steps=["Find the square.", "Look up.", "Circle the shape above it."], tools=S(shapes=["triangle", "square", "circle"]),
             point="Above means higher up. The triangle is higher than the square.", say="“Which shape is above the square? How do you know?”", ell="Hand above your head: above.", tier2="Stack 2 real tiles.",
             watch="Circling the circle (below). Response: “Above is up, higher than the square. Which shape is higher?”",
@@ -139,7 +139,7 @@ attach(L,
     wedo=[
         _gd(intro="We find the shapes in the flower.", steps=["Find the circle.", "Count the triangles: 6.", "Find the stem: a long rectangle."],
             tools=S(shapes=["circle", "triangle", "rectangle"]),
-            point="Name and count the shapes in a picture, so we know which pieces we need to copy it.", say="“What shapes can you see? How many triangles?”", student="“I can see 6 triangles round the circle.”",
+            point="Name and count the shapes in a picture, so we know which pieces we need to copy it.", say="“What shapes can you see? How many triangles?”", student="“I can see 6 triangles around the circle.”",
             ell="Frame: “I can see ___ ___.”", tier2="Put a counter on each triangle.",
             watch="Missing the stem. Response: “Look down. The stem is a part too. What shape is it?”"),
         _gd(intro="We copy the flower on its outline.", steps=["Put the circle on its outline.", "Put each triangle on its outline.", "Turn each one to fit.", "Put the stem."],
@@ -185,4 +185,9 @@ attach(L,
             ell="Frame: “I can see a ___ on top of the ___.”", tier2="Allow real tiles instead of drawing.",
             watch="Shapes in the wrong place. Note it; do not correct during the exit ticket."),
     ])
+L["learn_guide"] = _gd(intro="In this lesson we will copy shape pictures. We will use the same shapes in the same places.",
+                       point="A picture is made of separate shapes. A copy is the same when each shape is the same, in the same place, turned the same way.",
+                       ell="Pre-teach 3 words: copy (make 2 pictures the same), place (point to where it goes), turn (spin a real shape).",
+                       student="“I can see a ___. I made a ___ using ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Copy on top of the picture first, then next to it.")
 set_warm(L, "copy")

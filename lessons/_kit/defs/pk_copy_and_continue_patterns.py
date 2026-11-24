@@ -2,7 +2,7 @@
 Sources: WRM Reception Spring Block 6 (Explore 3-D shape) Step 6: the teaching slides (beads on a wavy string in
 different patterns: "What pattern can you see? What will come next?"; loose parts along wavy lines, spirals and
 zigzags), the step page (notes and guidance: copy and continue ABC, ABCD, AABB, AAB, ABB and ABBA patterns, show 3 full
-repeats, key questions, sentence stems, adult-led activities: big outdoor patterns with crates, tyres and sticks,
+repeats, key questions, sentence stems, adult-led activities: big outdoor patterns with crates, tires and sticks,
 Pattern Bugs, loose parts) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import side, stack, frame
@@ -63,7 +63,7 @@ L = dict(
                    "Children copy the pattern with their own loose parts and keep it going."),
         dict(prompt="Find what comes next outside.", svg=objs(["ball", "ball", "cube", "cube"] * 2 + ["ball"], s=64, gap=10, blanks=1, cols=["Y", "Y", "R", "R"] * 2 + ["Y"]),
              a="ball. “The pattern is ball, ball, block, block. The ball comes next.”",
-             notes="Outside, make a big pattern with balls and blocks (or tyres and crates): ball, ball, block, block. "
+             notes="Outside, make a big pattern with balls and blocks (or tires and crates): ball, ball, block, block. "
                    "Children walk along it saying it aloud. ASK: 'One ball is there. What comes next?' (another ball)"),
     ],
     youdo=[
@@ -78,8 +78,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="1. Show the same pattern. 2. Show the next 2.",
-             svg=beads(list("RBB") * 3, s=54, blanks=2), work="",
-             a="red, blue. “The pattern is red, blue, blue.”"),
+             svg=stack(beads(list("RBB") * 3, s=54, blanks=2), beads([], s=54, blanks=9, q=False), gap=24, write=True), work="", multistep=False,
+             a="copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”"),
     ],
 )
 L["warm4"] = [
@@ -104,7 +104,7 @@ L["guide"] = {
 <div class="dnm"><b>Gate:</b> if a child cannot continue an AB pattern, lay a short AB line with real beads and continue it together first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>copy</b> = make the same</li><li><b>continue</b> = keep it going (roll your hands forward)</li><li><b>comes next</b> = the one after</li></ul>
 <h4>Teacher words</h4><ul><li>“Copy my pattern: what do you see?”</li><li>“Which bit repeats? Say it with me.”</li><li>“What comes next? How do you know?”</li></ul>
-<h4>Resources</h4><p>Beads and laces, cubes, loose parts (buttons, shells, pebbles, seeds), outdoor crates, tyres and sticks, the book Pattern Bugs.</p>""",
+<h4>Resources</h4><p>Beads and laces, cubes, loose parts (buttons, shells, pebbles, seeds), outdoor crates, tires and sticks, the book Pattern Bugs.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Blue, pink, pink: loop the part that repeats, say what comes next.</li><li>Blue, blue, yellow: thread the next bead; copy the string.</li></ol>
 <h4>Watch for</h4><ul><li><b>Continues by color feel, not the pattern:</b> “Say it from the start. What comes next?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Blue, pink, yellow beads; copy a red, blue, blue, red cube train; loose parts on a wavy line; a big outdoor pattern.</p>

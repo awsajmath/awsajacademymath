@@ -48,7 +48,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle the cat <b>under</b> the table.{V(side(F(pos("cat", "on", "table", W=210, H=170)), F(pos("cat", "under", "table", W=210, H=170)), gap=24))}',
              a="the second picture (the cat is under the table)", slide="Circle the cat under the table."),
-        dict(q=f'Circle the tower that is the <b>same</b>.{V(side(frame(ctower([BLU, RED, YEL], s=46), pad=10, fill="#fff7d6"), F(ctower([RED, BLU, YEL], s=46)), F(ctower([BLU, RED, YEL], s=46)), gap=26))}',
+        dict(q=f'Look at the yellow card. Circle the tower that is the <b>same</b>.{V(side(frame(ctower([BLU, RED, YEL], s=46), pad=10, fill="#fff7d6"), F(ctower([RED, BLU, YEL], s=46)), F(ctower([BLU, RED, YEL], s=46)), gap=26))}',
              a="the tower on the right (blue, red, yellow)", slide="Look at the yellow card. Circle the tower that is the same."),
     ],
     intro=dict(
@@ -176,7 +176,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem a child tells us where the sheep is.",
         steps=["A child is the leader.", "Leader puts the sheep inside the fence.", "Leader says the stem.", "Class places it. Lift the screen."],
         tools=[{"k": "position"}, {"k": "objects"}],
-        point="Inside the fence means in the pen, with the fence all round.", say="“Say the position word. Why must you say it?”", student="“Next, you need to put the sheep inside the fence.”",
+        point="Inside the fence means in the pen, with the fence all around.", say="“Say the position word. Why must you say it?”", student="“Next, you need to put the sheep inside the fence.”",
         ell="Frame: “Next, you need to put the ___ inside the ___.”", tier2="Forced choice: “Inside or next to the fence?”",
         watch="Leader points over the screen. Response: “I can't see your finger. The word tells me. Say it.”"),
     _gd(intro="In this problem we put the hen on top of the hay.",

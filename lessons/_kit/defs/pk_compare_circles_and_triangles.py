@@ -81,7 +81,7 @@ L = dict(
              a="a small triangle: 3 straight sides, 3 corners"),
     ],
     exit=[
-        dict(wide=True, prompt="Is this a triangle? Say how you know.", svg=shp("triangle", 220, "#8e5cc0", 180), work="",
+        dict(wide=True, prompt="Is this a triangle? Say how you know.", svg=shp("tri_right", 220, "#8e5cc0", 90), work="",
              a="yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)"),
     ],
 )
@@ -106,7 +106,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Sorts by color:</b> “Are the sides straight? Is it round? Sort by shape.”"],
     youdo="Read each prompt aloud. Shape tiles on the tables. Check every child's first ★ problem.",
     skip="Protect: circle the shape that is different. Leave the drawing (★★★) until comparing is secure.",
-    exit_items=["Child finds a shape the same as yours, then one different.", "Show an upside-down triangle: “Is this a triangle?” (yes: 3 sides, 3 corners)"],
+    exit_items=["Child finds a shape the same as yours, then one different.", "Show a triangle turned on its side: “Is this a triangle?” (yes: 3 sides, 3 corners)"],
     showcall="Show a big red triangle and a small blue triangle. “Same or different? How?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“This shape is the same / different because ___.” “I know this is a ___ because ___.” “These shapes have been sorted by ___.”",
@@ -175,7 +175,7 @@ attach(L, {
     ],
     "exit": [
         _gd(intro="Look at this shape. Is it a triangle?", steps=["Count the corners: 3.", "Say: “Yes. It has 3 straight sides and 3 corners.”"],
-            tools=[{"k": "shapes2d", "shape": {"name": "triangle", "rotate": 180}, "show": ["sides", "vertices"]}],
+            tools=[{"k": "shapes2d", "shape": {"name": "triangle", "rotate": 90}, "show": ["sides", "vertices"]}],
             point="Say why it is a triangle: 3 straight sides and 3 corners. Turning does not change the shape.", reveals="Says yes and names a property. Note who says no because it is turned.",
             ell="Frame: “I know because ___.”", tier2="Allow a real tile to turn.",
             watch="Saying no. Note it; do not correct during the exit ticket."),
@@ -185,4 +185,4 @@ attach(L, {
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.fingers(3), _E[1], _E[0], w.one_more("ball", 2, [2, 3, 4])])
+w.w4(L, [w.fingers(3), _E[1], _E[0], w.count("chick", 3, [1, 2, 3], when="last week")])

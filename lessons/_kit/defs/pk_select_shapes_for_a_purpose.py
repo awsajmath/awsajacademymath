@@ -32,6 +32,11 @@ def gap_bike(u=70):
                 C(0.5, 2.05, 0.38, kind="gap"), C(2.65, 2.05, 0.38, kind="gap")], u=u)
 
 
+def gap_door():
+    """a house with a dashed space where the door goes."""
+    return pic(house() + [P(rect(1.25, 2.0, 0.6, 1.1), "#7a4a24", 0, "gap")], u=80)
+
+
 def gap_tent():
     """a tent: a dashed space where the triangle goes, a flag on top."""
     return pic([P(tri_up(0, H3 * 1.0), kind="gap"), P(rect(0.48, -0.5, 0.05, 0.5), "#777"), P([(0.53, -0.5), (0.85, -0.38), (0.53, -0.26)], RED)], u=150)
@@ -56,31 +61,31 @@ L = dict(
         stem="This one does not belong because ___.",
     ),
     ido=[
-        dict(prompt="Which shape does not belong?", svg=wodb(shp("square", 70, SQ_B), shp("square", 140, SQ_O), shp("square", 120, SQ_B, rot=45)),
+        dict(prompt="Find the shape that does not belong.", svg=wodb(shp("square", 70, SQ_B), shp("square", 140, SQ_O), shp("square", 120, SQ_B, rot=45)),
              a="Any one, with a reason: the small square (the only small one), the orange square (the only orange one), the turned square (the only turned one).",
              notes="SAY: 'Look at the 3 shapes. Which one does not belong?' Point to each one. Take an answer. ASK: 'Why?' "
                    "Model: 'This one does not belong because it is the only small square.' ASK: 'Is there another?' Take 2 more answers. "
                    "Turn a real square tile: 'It is still a square. I only turned it.'"),
-        dict(prompt="Which shape does not belong? Is there another?", svg=wodb(shp("circle", 70, "#8fb8e8"), shp("circle", 150, "#9bd17c"), shp("tri", 90, "#9bd17c")),
+        dict(prompt="Find the shape that does not belong. Find another.", svg=wodb(shp("circle", 70, "#8fb8e8"), shp("circle", 150, "#9bd17c"), shp("tri", 90, "#9bd17c")),
              a="the blue circle (the only blue one), the big circle (the only big one), the triangle (the only one with 3 sides)",
              notes="ASK: 'Which one does not belong?' Children point. Model each reason: color first, then size, then sides. "
                    "All say: 'This one does not belong because it is the only ___.' Accept every answer with a reason."),
     ],
     wedo=[
-        dict(prompt="Which one does not belong? Tell your partner why.",
+        dict(prompt="Find the one that does not belong. Explain why.",
              svg=wodb(shp("square", 90, RED), shp("square", 90, "#29a8e0"), shp("square", 90, "#29a8e0", rot=45), shp("long", 80, "#29a8e0")),
              a="the red square (the only red one), the turned square (the only turned one), the rectangle (the only long one)",
              notes="Put out the 4 real tiles. Partners point and say: 'This one does not belong because ___.' Take 3 reasons. "
                    "If a child only says color, ASK: 'Can you find one that is different in another way?'"),
-        dict(prompt="The car needs wheels. Which shape will we choose?", svg=side(gap_car(), opts(shp("square", 70), shp("circle", 70, "#555"), shp("tri", 74), write=False), gap=40),
+        dict(prompt="The car needs wheels. Find the shape.", svg=side(gap_car(), opts(shp("square", 70), shp("circle", 70, "#555"), shp("tri", 74), write=False), gap=40),
              a="the circle. “I chose a circle because it can roll.”",
              notes="Point to the dashed spaces. ASK: 'Which shape will fit? Which shape will roll?' Try each real tile in the space. "
                    "SAY: 'A square cannot roll. A circle can roll.' All say: 'I chose a circle because it can roll.'"),
-        dict(prompt="The house needs a roof. Which shape will we choose?", svg=side(gap_house(), opts(shp("circle", 70), shp("tri", 80, RED), shp("square", 70), write=False), gap=40),
+        dict(prompt="The house needs a roof. Find the shape.", svg=side(gap_house(), opts(shp("circle", 70), shp("tri", 80, RED), shp("square", 70), write=False), gap=40),
              a="the triangle. “I chose a triangle because it fits the roof.”",
              notes="ASK: 'Which shape fits the roof?' A child holds each tile up to the space. ASK: 'Does it fit?' "
                    "All say: 'I chose a triangle because it fits.'"),
-        dict(prompt="Build a boat. Which shapes do we need?", svg=side(pic(boat(), u=70), opts(shp("trap", 120), shp("tri", 80, YEL), shp("circle", 70), write=False), gap=40),
+        dict(prompt="Find the shapes to build the boat.", svg=side(pic(boat(), u=70), opts(shp("trap", 120), shp("tri", 80, YEL), shp("circle", 70), write=False), gap=40),
              a="the red shape for the bottom and the triangle for the sail (not the circle)",
              notes="Show the boat. ASK: 'Which shape makes the bottom? Which shape makes the sail?' Children choose from a tray of pattern blocks. "
                    "ASK: 'Why did you choose it?' Then children build their own picture with pattern blocks."),
@@ -90,13 +95,13 @@ L = dict(
              a="the blue circle (the only blue one)"),
         dict(stars=1, prompt="Circle the shape that does not belong.", svg=grid2([shp("tri", 90), shp("tri", 90), shp("tri", 90), shp("tri", 46)]),
              a="the small triangle (the only small one)"),
-        dict(stars=2, prompt="Circle the shape for the wheels.", svg=stack(gap_bike(110), opts(shp("tri", 84), shp("circle", 80, "#555"), shp("square", 76)), gap=26),
-             a="the circle"),
+        dict(stars=2, prompt="Circle the shape for the door.", svg=stack(gap_door(), opts(shp("tri", 84), shp("circle", 80), draw([P(rect(0, 0, 0.6, 1.1), "#7a4a24")], u=76)), gap=26),
+             a="the tall rectangle (on the right)"),
         dict(stars=3, prompt="Draw a shape for the tent.", svg=gap_tent(), a="a triangle drawn in the space"),
     ],
     exit=[
         dict(wide=True, prompt="Compare the 2 shapes. Circle yes if they are the same shape.", svg=side(shp("square", 110, SQ_O), shp("square", 110, SQ_O, rot=45), thumbs(), gap=50), work="",
-             a="yes: both are squares; one is turned. Then the child chooses a circle for a wheel and says why."),
+             a="yes: both are squares; one is turned"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -186,10 +191,10 @@ attach(L,
             tools=S(shapes=["triangle", "triangle", "triangle", "triangle"]),
             point="They are all triangles, but one is a different size. That is why it is the odd one out.", ell="Frame: “It does not belong because it is small.”", tier2="Put the triangles on top of each other.",
             tell="“Look at the size.”", watch="Saying they are all the same. Response: “They are all triangles. Look at the size.”"),
-        _gd(intro="In this problem we choose a shape for the wheels.", steps=["Look at the spaces.", "Think: which shape can roll?", "Circle the circle."],
-            tools=S(shapes=["triangle", "circle", "square"]),
-            point="★★ Wheels go round, so they must roll. A circle rolls; a square does not.", ell="Frame: “I chose a circle because it can roll.”", tier2="Roll a real circle and push a square.",
-            tell="“Wheels go round.”", watch="Circling the square. Response: “Can it roll?”"),
+        _gd(intro="In this problem we choose a shape for the door.", steps=["Look at the space: tall, with 4 sides.", "Look at each shape.", "Circle the tall rectangle."],
+            tools=S(shapes=["triangle", "circle", "rectangle"]),
+            point="★★ A door is tall with 4 straight sides and square corners, so a tall rectangle fits. A circle has no corners.", ell="Frame: “I chose a rectangle because it fits the door.”", tier2="Hold real tiles on the space.",
+            tell="“Look at the sides of the space.”", watch="Circling the triangle. Response: “Does a door have a point? Count the sides.”"),
         _gd(intro="In this problem we draw a shape for the tent.", steps=["Look at the space.", "Choose the shape: a triangle.", "Draw it in the space."],
             tools=S(shape="triangle"),
             point="★★★ The space has 3 sides and 3 corners, so draw a triangle.", ell="Frame: “I drew a triangle because it fits.”", tier2="Trace a real triangle tile in the space.",

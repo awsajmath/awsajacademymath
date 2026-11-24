@@ -107,7 +107,8 @@
    "title": "Compare objects",
    "path": "lessons/g1-compare-objects/",
    "sheet": "lessons/g1-compare-objects/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-compare-objects/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 12",
    "ccss": "1.NBT.B.3"
   },
@@ -221,6 +222,17 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
    "ccss": "1.NBT.C.4, 1.OA.A.1"
+  },
+  {
+   "id": "G1_Multiplication_sentences",
+   "grade": "G1",
+   "title": "Multiplication sentences",
+   "path": "lessons/g1-multiplication-sentences/",
+   "sheet": "lessons/g1-multiplication-sentences/sheet.pdf",
+   "extra": "lessons/g1-multiplication-sentences/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
+   "ccss": "3.OA.A.1"
   },
   {
    "id": "G1_Order_objects_and_numbers",
@@ -461,7 +473,8 @@
    "title": "Multiples of 5 and 10",
    "path": "lessons/g2-multiples-of-5-and-10/",
    "sheet": "lessons/g2-multiples-of-5-and-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-multiples-of-5-and-10/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
@@ -524,6 +537,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
    "ccss": "2.OA.C.4, 3.OA.B.5"
+  },
+  {
+   "id": "G2_Represent_numbers_to_1000",
+   "grade": "G2",
+   "title": "Represent numbers to 1,000",
+   "path": "lessons/g2-represent-numbers-to-1000/",
+   "sheet": "lessons/g2-represent-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-represent-numbers-to-1000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 5",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
   {
    "id": "G2_Show_measurement_data_on_a_line_plot",
@@ -1609,7 +1633,8 @@
    "title": "Compare numbers to 20",
    "path": "lessons/k-compare-numbers-to-20/",
    "sheet": "lessons/k-compare-numbers-to-20/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-compare-numbers-to-20/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 11",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },
@@ -1630,7 +1655,8 @@
    "title": "Count from 20 to 50",
    "path": "lessons/k-count-from-20-to-50/",
    "sheet": "lessons/k-count-from-20-to-50/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-count-from-20-to-50/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },
@@ -1752,7 +1778,8 @@
    "title": "Order numbers to 20",
    "path": "lessons/k-order-numbers-to-20/",
    "sheet": "lessons/k-order-numbers-to-20/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-order-numbers-to-20/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 12",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },
@@ -1776,6 +1803,17 @@
    "slides": 22,
    "wrm": "WRM Year 1 · Summer Block 2 · Step 1",
    "ccss": "1.G.A.3"
+  },
+  {
+   "id": "K_Subtraction_on_a_number_line",
+   "grade": "K",
+   "title": "Subtraction on a number line",
+   "path": "lessons/k-subtraction-on-a-number-line/",
+   "sheet": "lessons/k-subtraction-on-a-number-line/sheet.pdf",
+   "extra": "lessons/k-subtraction-on-a-number-line/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 16",
+   "ccss": "K.OA.A.1"
   },
   {
    "id": "K_Systematic_number_bonds_within_10",

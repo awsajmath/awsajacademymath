@@ -76,15 +76,15 @@ L = dict(
              a="the balls (top row): 9 is more than 6"),
         dict(stars=1, prompt="Circle the ten frame with fewer.", svg=_w(stack(tenframe(10, s=54), tenframe(7, s=54), gap=24)),
              a="the bottom ten frame (7)"),
-        dict(stars=2, prompt="Circle the 2 dominoes with the same number of spots.", svg=_w(stack(side(domino(6, 3, s=58), domino(5, 5, s=58), gap=24), domino(4, 5, s=58), gap=22)),
-             a="6 and 3, and 4 and 5 (both 9)"),
+        dict(stars=2, prompt="Circle the 2 dominoes with the same number of spots.", svg=_w(stack(side(domino(2, 5, s=58), domino(4, 4, s=58), gap=24), domino(3, 4, s=58), gap=22)),
+             a="2 and 5, and 3 and 4 (both 7)"),
         dict(stars=3, prompt="Draw a group with more dots than this group.", svg=_w(stack(F(tens_of("dot", 8, s=30, gap=12)), drawspace(300, 170), gap=20)),
              a="9 or 10 dots drawn (more than 8)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Circle the group with more. 2. Compare: same or different?",
-             svg=side(rows_match(10, 9, "strawberry", "cookie", s=40, gap=10), F(rows_match(5, 5, "star", "star", s=34, gap=8)), gap=50), work="",
-             a="10 strawberries is more than 9 cookies; the two rows of stars are the same (5 and 5, none left over)"),
+        dict(wide=True, prompt="1. Circle the group with more. 2. Compare the stars: same or different?",
+             svg=side(rows_match(6, 8, "strawberry", "cookie", s=40, gap=10), F(rows_match(5, 5, "star", "star", s=34, gap=8)), gap=50), work="",
+             a="8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says “less” for fewer:</b> “We say fewer for things we count.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: more and fewer of two groups. Leave same (★★) and drawing more (★★★) until more and fewer are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>“Here are 10 and 9. Which has more?” (the 10)</li><li>“Two matched rows, none left over: same or different?” (the same)</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>“Here are 6 strawberries and 8 cookies. Which has more?” (the cookies: 8)</li><li>“Two matched rows, none left over: same or different?” (the same)</li></ul>
 <h4>Show call</h4><p>Spread 6 counters out in a long line and 8 bunched up. “Which has more? Let us match them.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“___ has more than ___.” “___ has fewer than ___.” “There are the same number of ___.”</p>
@@ -183,9 +183,9 @@ for p, g in zip(L["youdo"], [
         point="7 is fewer than 10: the frame of 7 has 3 empty boxes.", ell="Frame: “7 is fewer than 10.”", tier2="Forced choice: point to one frame.",
         tell="“Fewer has more empty boxes, because fewer counters fill it.”", watch="Circling the full frame. Response: “Full is 10. Which one has empty boxes? It has fewer.”"),
     _gd(intro="Three dominoes. Two have the same number of spots.",
-        steps=["Count each domino.", "Find two with the same number: 9 and 9.", "Circle those two."],
-        tools=[TF(6, 3), TF(4, 5)],
-        point="★★ The same number can look different: 6 and 3 make 9; 4 and 5 make 9.", ell="Frame: “These have the same number.”", tier2="Put counters on each domino and count.",
+        steps=["Count each domino.", "Find two with the same number: 7 and 7.", "Circle those two."],
+        tools=[TF(2, 5), TF(3, 4)],
+        point="★★ The same number can look different: 2 and 5 make 7; 3 and 4 make 7.", ell="Frame: “These have the same number.”", tier2="Put counters on each domino and count.",
         tell="“Count all the spots on each one.”", watch="Choosing the two that look alike. Response: “Looking alike is not the same number. Count them.”"),
     _gd(intro="Draw a group with more dots than 8.",
         steps=["Count the dots: 8.", "Draw dots in the box.", "Count yours: more than 8."],
@@ -196,9 +196,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Which has more? Are the stars the same?",
-        steps=["Match the strawberries and cookies.", "One strawberry is left over: 10 is more.", "Match the stars: none left over.", "Say: “They are the same.”"],
-        tools=[TF(10, 9)],
-        point="Compare 10 and 9 by matching or counting; equal sets have none left over.", reveals="Says 10 has more and matched sets are the same. Note who judges by length.",
+        steps=["Match the strawberries and cookies.", "2 cookies are left over: 8 is more.", "Match the stars: none left over.", "Say: “They are the same.”"],
+        tools=[CT(8)],
+        point="Compare 6 and 8 by matching or counting: the group with some left over has more; equal sets have none left over.", reveals="Says 8 has more and matched sets are the same. Note who judges by length.",
         ell="Frames: “___ has more.” “They are the same.”", tier2="Allow counters to match.",
         watch="Judging by length. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g

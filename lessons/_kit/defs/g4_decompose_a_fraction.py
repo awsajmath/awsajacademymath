@@ -8,6 +8,7 @@ equations), reworded and redrawn. Pictures: fraction bars colored by part so eac
 equation, and number lines with colored hops."""
 import svg
 from lessons import BOX, SBOX, lines, choices, _gd
+from defs._cc_b2 import warm_guide
 from defs.g4_recognise_equivalent_fractions import bar
 from defs._g4_fractions_b import xeq, fbars, R, nline, bubble, row, col, C1, C2, C3, C4, C5
 
@@ -48,21 +49,19 @@ L = dict(
     ican="I can break a fraction into parts and write it as an addition.",
     ccss="4.NF.B.3.b",
     wrm="Custom CCSS lesson · #41",
-    warm_domains=["Place value", "Multiply and divide", "Measure", "Money"],
-    warm=[
-        dict(low=dict(q=f'6 thousands, 4 hundreds and 9 ones =<p class="big">{SBOX}</p>', a="6,409", slide="6 thousands, 4 hundreds and 9 ones = ___"),
-             high=dict(q=f'3 ten thousands, 5 thousands and 2 tens =<p class="big">{SBOX}</p>', a="35,020", slide="3 ten thousands, 5 thousands and 2 tens = ___")),
-        dict(low=dict(q=f'<p class="big">96 ÷ 4 = {SBOX}</p>', a="24", slide="96 ÷ 4 = ___"),
-             high=dict(q=f'<p class="big">2,436 ÷ 6 = {SBOX}</p>', a="406", slide="2,436 ÷ 6 = ___")),
-        dict(low=dict(q=f'A triangle has 3 equal sides of 7 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="21 cm", slide="A triangle has 3 equal sides of 7 cm. Perimeter = ___ cm"),
-             high=dict(q=f'A rectangle is 18 cm by 12 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="60 cm", slide="A rectangle is 18 cm by 12 cm. Perimeter = ___ cm")),
-        dict(low=dict(q=f'5 dimes + 6 nickels =<p class="big">{SBOX}¢</p>', a="80¢", slide="5 dimes + 6 nickels = ___¢"),
-             high=dict(q=f'Pay $1 for a 38¢ pencil. How much change?<p class="big">{SBOX}¢</p>', a="62¢", slide="Pay $1 for a 38¢ pencil. How much change? ___¢")),
+    student_intro="In this lesson we will break a fraction into parts and write it as an addition.",
+    warm4=[
+        dict(q='<p class="big">96 ÷ 4 =</p>', a="24", slide="96 ÷ 4 = ___", strand="Divide", when="fluency", calc=True),
+        dict(q=f'Complete.<div class="vis">{xeq([(3, 4), "=", (None, 8)], fs=40)}</div>', a="6/8", slide="3/4 = ___/8", strand="Fractions", when="last week"),
+        dict(q='Find the perimeter. A rectangle is 18 cm by 12 cm.<p class="big"><span class="box"></span> cm</p>', a="60 cm",
+             slide="A rectangle is 18 cm by 12 cm. Find the perimeter.", strand="Measure", when="last month"),
+        dict(q='Find the change. Pay QR 1 for a pencil that costs QR 0.38.<p class="big">QR <span class="box"></span></p>', a="QR 0.62",
+             slide="Pay QR 1 for a pencil that costs QR 0.38. Find the change.", strand="Money", when="last term"),
     ],
     prereq=[
-        dict(q=f'How many eighths are shaded?{bar(8, 3, w=200, h=30)}', a="3 eighths (3/8)", slide="How many eighths are shaded?"),
+        dict(q=f'How many eighths are shaded?{bar(8, 3, w=200, h=30)}<p class="big">{SBOX} eighths</p>', a="3 eighths (3/8)", slide="How many eighths are shaded?"),
         dict(q=f'Complete. {xeq(["1", "=", (None, 5)], fs=26)}', a="5/5", slide="1 whole = ___/5"),
-        dict(q=f'<p class="big">5 = 2 + {SBOX}</p><p class="big">5 = 1 + {SBOX}</p>', a="3 and 4", slide="5 = 2 + ___ and 5 = 1 + ___"),
+        dict(q=f'Complete.<p class="big">5 = 2 + {SBOX}</p>', a="3", slide="5 = 2 + ___"),
     ],
     intro=dict(
         vocab=[("decompose", "break into parts"), ("unit fraction", "1 on top, like 1/8"), ("sum", "the total when you add")],
@@ -123,7 +122,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Write 4/6 as a sum in two different ways.", svg=col(blank_eq((4, 6), 2, fs=40), blank_eq((4, 6), 3, fs=40), gap=14),
              work="", a="For example 1/6 + 3/6, 2/6 + 2/6, 1/6 + 1/6 + 2/6"),
-        dict(wide=True, prompt="Complete: 1 2/5 = ?/5 + 2/5.", svg=col(cbar(5, [5, 2], nb=2, unit=200, h=46), xeq([("m", 1, 2, 5), "=", (None, 5), "+", (2, 5)], fs=40), gap=10),
+        dict(wide=True, prompt="Complete the sum.", svg=col(cbar(5, [5, 2], nb=2, unit=200, h=46), xeq([("m", 1, 2, 5), "=", (None, 5), "+", (2, 5)], fs=40), gap=10),
              work="", a="1 2/5 = 5/5 + 2/5"),
     ],
 )
@@ -137,7 +136,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A fraction bar colored by part, each color matching one addend. Then a number line with colored hops.</p>
 <h4>Avoid</h4><p>Different denominators in one sum. Adding fractions as a new skill (next lesson): today we split, then check by adding the numerators.</p>
 <h4>Standard</h4><p>4.NF.B.3.b. The site lists no Essential Element for this standard. SPED access starts from halves and fourths, and from telling a whole from a part.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, multiply and divide, measure, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: divide, fractions, measure, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count unit fractions: 3 eighths.</li><li>1 whole = 5/5.</li><li>Number bonds: 5 = 2 + 3 = 1 + 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot count a shaded bar as unit fractions (“1 eighth, 2 eighths, 3 eighths”), stay concrete: fold a paper strip into 8 and count the parts aloud before any equation.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>decompose</b> = break into parts</li><li><b>unit fraction</b> = 1 on top, like 1/8</li><li><b>sum</b> = the total when you add</li></ul>
@@ -152,77 +151,76 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: read a colored bar as a sum, and write one decomposition. Leave mixed numbers and Tiny (★★★) until splitting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4/6 two ways. Shows: more than one decomposition, same denominator.</li><li>1 2/5 = 5/5 + 2/5. Shows: a whole is d/d.</li></ul>
 <h4>Show call</h4><p>Show 5/12 = 2/6 + 3/6: “What mistake was made?” (The denominator was split too: 6 + 6 = 12. 2/6 + 3/6 = 5/6. It should be 5/12 = 2/12 + 3/12.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is the same as ___ + ___.”</p><h4>Support</h4><p>Colored pencils, fraction strips and number lines.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Have a place value chart and play coins ready.")
+L["warm_guide"] = warm_guide(['divide', 'fractions', 'measure', 'money'], "Give a multiplication chart for box 1 and play money for box 4.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count unit fractions: 1 eighth, 2 eighths, 3 eighths.", say="“Count the shaded parts with me.”", ell="Say “eighths” together; point to each part.",
+    _gd(intro="We count the shaded eighths.", point="Count unit fractions: 1 eighth, 2 eighths, 3 eighths.", say="“Count the shaded parts with me.”", ell="Say “eighths” together; point to each part.",
         tier2="Fold a paper strip into 8 and shade 3.", watch="Saying 3/5 (counting the unshaded parts as the bottom). “Count ALL the parts for the bottom.”",
         stuck="Gate: if this fails, count parts on paper strips before the lesson."),
-    _gd(point="1 whole = 5/5.", say="“How many fifths make the whole bar?”", ell="Frame: “1 whole is ___ fifths.”",
+    _gd(intro="We write 1 whole as fifths.", point="1 whole = 5/5.", say="“How many fifths make the whole bar?”", ell="Frame: “1 whole is ___ fifths.”",
         tier2="Draw a bar in 5 parts and shade all of them.", watch="Writing 1/5. “1 fifth is one part. The whole is all 5 parts.”"),
-    _gd(point="Number bonds: 5 splits in more than one way.", say="“5 is 2 and what? 5 is 1 and what?”", ell="Frame: “5 is ___ and ___.”",
+    _gd(intro="We split 5 into 2 parts.", point="Number bonds: 5 splits in more than one way.", say="“5 is 2 and what?”", ell="Frame: “5 is ___ and ___.”",
         tier2="Use 5 counters in two colors.", watch="Adding instead: 5 + 2 = 7. “5 is the whole. Break it into 2 parts.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Decompose: split the numerator into parts, keep the denominator. More than one way is right.",
+L["learn_guide"] = _gd(intro="In this lesson we will break a fraction into parts and write it as an addition.", point="Decompose: split the numerator into parts, keep the denominator. More than one way is right.",
                        ell="Pre-teach 3 words only: decompose, unit fraction, sum. Gesture “decompose” by pulling hands apart.",
                        student="“___ is the same as ___ + ___.” Rehearse: choral, partner, on your own.",
                        tier2="SPED access: start with halves and quarters: 2/4 = 1/4 + 1/4 on a paper strip. Color each part a different color.",
                        watch="Splitting the denominator too. “The parts are still the same size. The bottom number stays.”")
 for p, g in zip(L["ido"], [
-    _gd(point="3/8 in two ways: 1/8 + 1/8 + 1/8 and 1/8 + 2/8.", say="“How many eighths in each color?”", student="“3/8 is the same as 1/8 + 2/8.”",
+    _gd(intro="We decompose 3/8 in 2 ways.", point="3/8 in two ways: 1/8 + 1/8 + 1/8 and 1/8 + 2/8.", say="“How many eighths in each color?”", student="“3/8 is the same as 1/8 + 2/8.”",
         ell="Point to each color, then to its fraction in the equation.", tier2="Color real fraction strips the same way.",
         watch="Writing 1/8 + 2/8 = 3/16. “Are the parts still eighths? The bottom stays 8.”"),
-    _gd(point="Hops on a number line: 5/6 = 2/6 + 3/6.", say="“How many sixths is the blue hop? The orange hop?”", student="“2 sixths and 3 sixths make 5 sixths.”",
+    _gd(intro="We use the hops to write 5/6 as a sum.", point="Hops on a number line: 5/6 = 2/6 + 3/6.", say="“How many sixths is the blue hop? The orange hop?”", student="“2 sixths and 3 sixths make 5 sixths.”",
         ell="Trace each hop with a finger and count the steps aloud.", tier2="Jump a counter along the line.",
         watch="Counting the tick marks instead of the steps (writing 3/6 for a 2-step hop). “Count the jumps, not the lines.”"),
-    _gd(point="Mixed number: 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8.", say="“How many eighths make 1 whole?”", student="“1 whole is 8 eighths.”",
+    _gd(intro="We decompose 2 1/8.", point="Mixed number: 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8.", say="“How many eighths make 1 whole?”", student="“1 whole is 8 eighths.”",
         ell="Frame: “2 and 1 eighth is 1 + 1 + 1 eighth.”", tier2="SPED access: “Is this a whole or a part?” Point to each bar first.",
         watch="Writing 2 1/8 = 2/8 + 1/8. “Each whole bar is 8 eighths, not 1 eighth.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Color 5/6 in two colors; many answers are right.", say="“Can you find another way?”", ell="Partners say: “I colored ___ and ___.”",
+    _gd(intro="We color 5/6 in 2 colors.", point="Color 5/6 in two colors; many answers are right.", say="“Can you find another way?”", ell="Partners say: “I colored ___ and ___.”",
         tier2="Count 5 parts first, mark them, then choose colors.", watch="Coloring 6 parts. “Color only 5 of the 6 parts.”"),
-    _gd(point="Read a colored bar as a sum: 1/5 + 3/5.", say="“How many blue fifths? How many orange?”", ell="Point to the color, say the fraction.",
+    _gd(intro="We read the colors as a sum.", point="Read a colored bar as a sum: 1/5 + 3/5.", say="“How many blue fifths? How many orange?”", ell="Point to the color, say the fraction.",
         tier2="Cover one color with a hand, count the other.", watch="Writing 1/5 + 4/5. “Count only the orange parts.”"),
-    _gd(point="Missing hop: 7/10 = 3/10 + 2/10 + 2/10.", say="“How long is the orange hop?”", ell="Count the steps aloud together.",
+    _gd(intro="We find the missing hop.", point="Missing hop: 7/10 = 3/10 + 2/10 + 2/10.", say="“How long is the orange hop?”", ell="Count the steps aloud together.",
         tier2="Forced choice: “2/10 or 3/10?”", watch="Writing 4/10 (counting to where the hop lands). “How many steps in this hop only?”"),
-    _gd(point="1 whole = 4/4: 1 1/4 = 4/4 + 1/4.", say="“How many quarters make 1 whole?”", ell="Choral: “1 is 4 quarters.”",
+    _gd(intro="We write 1 1/4 as a sum.", point="1 whole = 4/4: 1 1/4 = 4/4 + 1/4.", say="“How many quarters make 1 whole?”", ell="Choral: “1 is 4 quarters.”",
         tier2="SPED access: fold a strip into quarters.", watch="Writing 1/4 + 1/4. “The whole bar is 4 quarters.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Read the colors: 5/8 = 2/8 + 3/8.", steps="1. Count the blue parts. 2. Count the orange parts. 3. Write each over 8. 4. Check: 2 + 3 = 5.",
+    _gd(intro="Look at the colors. Complete the sum.", point="Read the colors: 5/8 = 2/8 + 3/8.", steps="1. Count the blue parts. 2. Count the orange parts. 3. Write each over 8. 4. Check: 2 + 3 = 5.",
         tell="“Each color is one fraction. The bottom number stays 8.”", ell="Say the color and the fraction: “blue, 2 eighths”.",
         tier2="Touch and count each part.", watch="Writing 2/5 + 3/5. “Count all the parts in the bar for the bottom number.”"),
-    _gd(point="Three parts: 6/7 = 1/7 + 2/7 + 3/7.", steps="1. Count each color. 2. Write each over 7. 3. Check: 1 + 2 + 3 = 6.",
+    _gd(intro="Look at the colors. Complete the sum.", point="Three parts: 6/7 = 1/7 + 2/7 + 3/7.", steps="1. Count each color. 2. Write each over 7. 3. Check: 1 + 2 + 3 = 6.",
         tell="“Three colors, three fractions.”", ell="Frame: “6/7 is the same as ___ + ___ + ___.”",
         tier2="Cover two colors, count the third.", watch="Writing 3/7 for the first two colors together. “One color at a time.”"),
-    _gd(point="Hops: 6/10 = 4/10 + 2/10.", steps="1. Count the steps in the blue hop. 2. Count the steps in the orange hop. 3. Write each over 10.",
+    _gd(intro="Use the hops. Write 6/10 as a sum.", point="Hops: 6/10 = 4/10 + 2/10.", steps="1. Count the steps in the blue hop. 2. Count the steps in the orange hop. 3. Write each over 10.",
         tell="“Count the jumps, not the lines.”", ell="Count aloud: “1 tenth, 2 tenths …”",
         tier2="Move a counter along each hop.", watch="Writing 5/10 for the first hop (counting tick marks). “Start at 0, count the jumps.”"),
-    _gd(point="★★ Unit fractions: 4/5 = 1/5 + 1/5 + 1/5 + 1/5.", steps="1. Color 4 fifths, each a new color. 2. Write 1/5 for each color. 3. Count: 4 parts.",
+    _gd(intro="Write 4/5 as a sum of unit fractions.", point="★★ Unit fractions: 4/5 = 1/5 + 1/5 + 1/5 + 1/5.", steps="1. Color 4 fifths, each a new color. 2. Write 1/5 for each color. 3. Count: 4 parts.",
         tell="“A unit fraction has 1 on top. Use four of them.”", ell="Frame: “4 fifths is 1 fifth + 1 fifth + 1 fifth + 1 fifth.”",
         tier2="Use 4 counters in 4 colors.", watch="Writing 1/5 + 3/5. “Unit fractions: 1 on top every time.”"),
-    _gd(point="★★ Two different ways for 5/7.", steps="1. Color the bar: 2 colors, 5 parts. 2. Write the sum. 3. Split 5 a new way, like 2 and 3. Write it. 4. Check both make 5.",
+    _gd(intro="Write 5/7 in 2 different ways.", point="★★ Two different ways for 5/7.", steps="1. Color the bar: 2 colors, 5 parts. 2. Write the sum. 3. Split 5 a new way, like 2 and 3. Write it. 4. Check both make 5.",
         tell="“Two different ways. Check: do the top numbers make 5?”", ell="Partners compare: “I did ___ + ___. You did ___ + ___.”",
         tier2="Give the first part (1/7); students find the second.", watch="Writing the same split twice (1/7 + 4/7 and 4/7 + 1/7). “Try a new split, like 2 and 3.”"),
-    _gd(point="★★ Missing numerators: number bonds inside fractions.", steps="1. Look at the whole numerator. 2. Add the numerators you know. 3. Find what is missing. 4. Write it over the same denominator.",
+    _gd(intro="Find the missing numerators.", point="★★ Missing numerators: number bonds inside fractions.", steps="1. Look at the whole numerator. 2. Add the numerators you know. 3. Find what is missing. 4. Write it over the same denominator.",
         tell="“The top numbers must add up to the whole. The bottom stays the same.”", ell="Frame: “2 + ___ + 3 = 7.”",
         tier2="Counters: 7 in all, take away 2 and 3.", watch="Writing 9 for 7/9 = 2/9 + ?/9 + 3/9. “The missing number is a numerator, not the denominator.”"),
-    _gd(point="★★★ Mixed number: 2 3/5 = 5/5 + 5/5 + 3/5.", steps="1. Each whole bar is 5 fifths. 2. Write 5/5 for each whole. 3. Add the 3/5. 4. Check the colors.",
+    _gd(intro="Decompose 2 3/5.", point="★★★ Mixed number: 2 3/5 = 5/5 + 5/5 + 3/5.", steps="1. Each whole bar is 5 fifths. 2. Write 5/5 for each whole. 3. Add the 3/5. 4. Check the colors.",
         tell="“A whole bar is 5 fifths.”", ell="Frame: “1 whole is ___ fifths.”",
         tier2="SPED access: “Is this bar a whole or a part?”", watch="Writing 1/5 + 1/5 + 3/5. “Each whole is all 5 parts.”",
         reveals="Links wholes to fractions. Skip if overloaded."),
-    _gd(point="★★★ Tiny split the denominator: 4/10 = 1/10 + 3/10.", steps="1. Check the denominators: are they 10? 2. Add Tiny's sum: 1/5 + 3/5 = 4/5. 3. Is that 4/10? 4. Write it right.",
+    _gd(intro="Find Tiny's mistake.", point="★★★ Tiny split the denominator: 4/10 = 1/10 + 3/10.", steps="1. Check the denominators: are they 10? 2. Add Tiny's sum: 1/5 + 3/5 = 4/5. 3. Is that 4/10? 4. Write it right.",
         tell="“Look out: the bottom number stays the same when you split.”", ell="Frame: “Tiny is wrong because ___.”",
         tier2="Draw 1/5 + 3/5 on a bar and compare with 4/10.", watch="Agreeing with Tiny. “Are fifths the same size as tenths?”",
         reveals="Understands the denominator names the part size. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="4/6 in two ways, same denominator.", ell="Read each sum aloud with “is the same as”.", tier2="Allow a blank bar to color.",
+    _gd(intro="Write 4/6 as a sum in 2 ways.", point="4/6 in two ways, same denominator.", ell="Read each sum aloud with “is the same as”.", tier2="Allow a blank bar to color.",
         watch="Changing the denominator: 4/6 = 2/3 + 2/3. “The bottom stays 6.”", reveals="More than one decomposition."),
-    _gd(point="1 2/5 = 5/5 + 2/5.", ell="Frame: “1 whole is ___ fifths.”", tier2="Point to the whole bar first.",
+    _gd(intro="Complete the sum for 1 2/5.", point="1 2/5 = 5/5 + 2/5.", ell="Frame: “1 whole is ___ fifths.”", tier2="Point to the whole bar first.",
         watch="Writing 1/5 + 2/5. “The whole bar is 5 fifths.”", reveals="Knows a whole is d/d. Students who write 1/5 need the whole-and-part pre-teach tomorrow."),
 ]): p["guide"] = g

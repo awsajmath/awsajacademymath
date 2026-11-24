@@ -40,7 +40,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'Double or not double? Circle.{V(side(die(2, s=80), die(2, s=80), thumbs(True, 70), thumbs(False, 70), gap=22))}', a="double (thumb up): 2 and 2", slide="Double or not double? Circle."),
-        dict(q=f'Circle 3 cubes.{V(side(F(_cubes(2, s=40)), F(_cubes(3, s=40)), F(_cubes(4, s=40)), gap=20))}', a="the middle group (3 cubes)", slide="Circle 3 cubes."),
+        dict(q=f'Circle 3 cubes.{V(stack(F(_cubes(2, s=40)), F(_cubes(3, s=40)), F(_cubes(4, s=40)), gap=8))}', a="the middle group (3 cubes)", slide="Circle 3 cubes."),
     ],
     intro=dict(
         vocab=[("double", "the same and the same again"), ("same", "an equal amount"), ("ten frame", "2 rows of 5 boxes")],
@@ -69,7 +69,7 @@ L = dict(
                    "Count all: 6. All say: 'I have made double 3. Double 3 is 6.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw the same again. Make double 2.", svg=_w(side(F(grid_of("apple", 2, per=2, s=60, gap=20)), _empty(170, 100), gap=30)),
+        dict(stars=1, prompt="Draw the same again. Make double 2.", svg=_w(stack(F(grid_of("apple", 2, per=2, s=80, gap=24)), _empty(240, 130), gap=24)),
              a="2 apples drawn: double 2 is 4"),
         dict(stars=1, prompt="Make double 3. Draw 3 more.", svg=_w(tenframe(3, s=64)), a="3 counters drawn in the bottom row: 6"),
         dict(stars=2, prompt="Put 4 in the pot. Circle what comes out.", svg=_w(stack(side(die(4, s=70), arrow(50, 30), magic_pot(130), gap=10),
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>+ and = signs. Doubles past 8.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), pairs (last week), capacity (last month), patterns (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Say if 2 and 2 is a double.</li><li>Find a group of 3.</li></ul>
-<div class="dnm"><b>Gate:</b> this step needs Step 7. If children cannot yet recognise a double, go back and sort “double or not double?” first.</div>""",
+<div class="dnm"><b>Gate:</b> this step needs Step 7. If children cannot yet recognize a double, go back and sort “double or not double?” first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same and the same again</li><li><b>same</b> = an equal amount</li><li><b>ten frame</b> = 2 rows of 5 boxes</li></ul>
 <h4>Teacher words</h4><ul><li>“What will come out of the pot?”</li><li>“Make the same again.”</li><li>“What have you made?”</li></ul>
 <h4>Routine</h4><p>Say the amount, predict the double, make the same again, count all, say the stem.</p>
@@ -134,7 +134,7 @@ attach(L,
             point="A double is the same number twice: 2 and 2.", say="“Is this a double? How do you know?”", ell="Frame: “It is a double.”",
             tier2="Sort real dice pairs: double or not.",
             watch="Circling thumbs down. Response: “Count each group: 2 and 2. The same, so a double.”",
-            stuck="Gate: if doubles are not recognised, sort “double or not double?” dice pairs first."),
+            stuck="Gate: if doubles are not recognized, sort “double or not double?” dice pairs first."),
         _gd(intro="In this problem we find 3 cubes.", steps=["Count each group.", "Find 3.", "Circle it."],
             tools=[{"k": "counters", "n": 3, "color": "red"}],
             point="Find an amount by counting: stop when you say 3. The last number is how many.", say="“Show me 3 cubes. How do you know it is 3?”", ell="Frame: “There are 3 cubes.”",

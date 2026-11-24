@@ -57,7 +57,7 @@ def bridge_line(lo, hi, hops=(), unit=40, ring=None, write=False, blank_labels=F
         c = BLUE if b < a else RED
         tip = (f'{x2},{y-4} {x2+8},{y-14} {x2-1},{y-15}' if b < a else f'{x2},{y-4} {x2-8},{y-14} {x2+1},{y-15}')
         body += (f'<path d="M{x1},{y-5} Q{(x1+x2)/2},{y-hgt*1.9} {x2},{y-5}" fill="none" stroke="{c}" stroke-width="3"/>'
-                 f'<polygon points="{tip}" fill="{c}"/>')
+                 + svg.arc_head((x1+x2)/2, y-hgt*1.9, x2, y-5, c))
         mx, my = (x1 + x2) / 2, y - hgt - 6
         if blank_labels:
             body += f'<rect x="{mx-22}" y="{my-22}" width="44" height="30" rx="4" fill="white" stroke="#222" stroke-width="1.8"/>'

@@ -220,6 +220,12 @@ SBOX = ('<span class="sbox" style="display:inline-block;width:1.5em;height:1em;b
         'vertical-align:middle;margin:0 .12em;background:#fff"></span>')
 
 
+def _wk(p):
+    """a problem's work HTML ("" when work=True, the multi-step flag)."""
+    w = p.get("work", "")
+    return w if isinstance(w, str) else ""
+
+
 def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
@@ -288,7 +294,8 @@ def build(L, youdo=None, extra=None, exits=None):
     # problems
     def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
-        work = plain(p.get("work", ""))
+        if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
+        work = plain(_wk(p))
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'
         if v:
@@ -311,9 +318,9 @@ def build(L, youdo=None, extra=None, exits=None):
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
-        o = outer_svg(p.get("work", "")) if not v else None
+        o = outer_svg(_wk(p)) if not v else None
         if o: v = f'<div class="evis">{o}</div>'
-        work = plain(p.get("work", ""))
+        work = plain(_wk(p))
         return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):

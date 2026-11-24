@@ -5,6 +5,7 @@ tens, a 51 to 100 hundred-square window, and number cards to put in order."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, _gd
+from defs._pk_a import stack, _w
 from defs._k_w09 import tfn, trk, hwin, fr, frs, TF
 
 T = dict(cell=62, h=56, fs=27)
@@ -38,8 +39,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count forwards.<div class="vis">{trk([43, 44, 45, None], cell=50, h=48, fs=24)}</div>', a="46", slide="Count forwards from 43: 43, 44, 45, ___"),
-        dict(q=f'What comes <b>before</b> 40?<p class="big">{SBOX}</p>', a="39", slide="What comes before 40?"),
-        dict(q=f'Circle <b>sixty</b>.{choices([16, 60])}', a="60", slide="Which number is sixty: 16 or 60?"),
+        dict(q=f'Write the number <b>before</b> 40.<div class="vis">{trk([None, 40, 41], **T)}</div>', a="39", slide="Write the number before 40: ___, 40, 41"),
+        dict(q=f'Circle <b>sixty</b>.<div class="vis">{ncards([16, 60], w=96, h=80)}</div>', a="60", slide="Which number is sixty: 16 or 60?"),
     ],
     intro=dict(
         vocab=[("after", "the number just after: 1 more"), ("before", "the number just before: 1 less"), ("forwards · backwards", "1 more each time · 1 less each time")],
@@ -48,23 +49,23 @@ L = dict(
         stem="The number after ___ is ___. The number before ___ is ___.",
     ),
     ido=[
-        dict(prompt="Complete the number track.", svg=trk([48, 49, None, None, None, None, None], **T), work=fr("The number after 49 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number after 49 is ___.”", svg=trk([48, 49, None, None, None, None, None], **T),
              a="50, 51, 52, 53, 54. The number after 49 is 50.",
              notes="DO: Finger on each space. SAY: '48, 49, fifty, fifty-one ...' Say the space as you touch it. 'The number after 49 is 50.'"),
-        dict(prompt="Complete the number track.", svg=trk([94, 95, None, None, None, None, None], **T), work=fr("The number after 99 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number after 99 is ___.”", svg=trk([94, 95, None, None, None, None, None], **T),
              a="96, 97, 98, 99, 100. The number after 99 is 100.",
              notes="SAY slowly at the end: '... 98, 99, ONE HUN-DRED.' Point to 100 on the hundred square: it is the last box."),
-        dict(prompt="Complete the number track.", svg=trk([None, None, 70, 71, None, None, None], **T), work=fr("The number before 70 is {B}."),
+        dict(prompt="1. Complete the number track. 2. Say: “The number before 70 is ___.”", svg=trk([None, None, 70, 71, None, None, None], **T),
              a="68, 69, 70, 71, 72, 73, 74. The number before 70 is 69.",
              notes="THINK ALOUD: 'Before 70 means 1 less: 69. Before that: 68.' Then count forwards: 72, 73, 74. Point down for backwards, up for forwards."),
     ],
     wedo=[
         dict(prompt="Kim counts forwards from 71. Circle the numbers Kim will say.", work=choices([58, 99, 17, 80, 70, 85, 76, 64]), a="99, 80, 85, 76",
              notes="ASK: 'Forwards from 71: are the numbers bigger or smaller than 71?' Partners test each card: 'Is it after 71?'"),
-        dict(prompt="Tiny counts to 92 from 87: “87, 88, 89, 91, 92.” What number did Tiny miss?", svg=trk([87, 88, 89, None, 91, 92], **T),
+        dict(prompt="Tiny counts to 92 from 87: “87, 88, 89, 91, 92.” Write the number Tiny missed.", svg=trk([87, 88, 89, None, 91, 92], **T),
              work=fr("Tiny missed {B}."), a="90",
              notes="ASK: 'What comes after 89?' Stop at 89 and say 'ninety' together. Tiny skipped the new ten."),
-        dict(prompt="Tiny says: “sixty-eight, sixty-nine, seventeen.” What should Tiny say? Circle it.", work=choices([17, 70]), a="70, seventy",
+        dict(prompt="Tiny says: “sixty-eight, sixty-nine, seventeen.” Circle what Tiny should say.", work=choices([17, 70]), a="70, seventy",
              notes="Stretch the ending: 'seven-TEEN is 17. seven-TY is 70.' Partners say both and point to the right card."),
         dict(prompt="Count backwards from 75.", svg=trk([75, 74, 73, None, None, None], **T), a="72, 71, 70",
              notes="ASK: 'Forwards or backwards?' Point down. Say together: '75, 74, 73, 72, 71, 70.' The numbers get smaller."),
@@ -76,15 +77,14 @@ L = dict(
         dict(stars=2, prompt="Complete the number track.", svg=trk([80, None, None, None, 84, None, 86], **T), a="81, 82, 83, 85"),
         dict(stars=2, prompt="Count backwards. Complete the track.", svg=trk([95, 94, 93, None, None, None], **T), a="92, 91, 90"),
         dict(stars=2, prompt="Tiny counts forwards from 57. Circle the numbers Tiny will say.", work=choices([50, 59, 16, 84, 48, 60, 56, 100]), a="59, 84, 60, 100"),
-        dict(stars=3, prompt="Fill in the missing numbers.", svg=hwin(66, rows=3, cols=5, blanks=(67, 70, 76, 79, 88), cell=58, fs=25),
+        dict(stars=3, prompt="Complete the hundred square.", svg=hwin(66, rows=3, cols=5, blanks=(67, 70, 76, 79, 88), cell=58, fs=25),
              a="67, 70 · 76, 79 · 88"),
-        dict(stars=3, prompt="Put the numbers in order. Start at 78.", svg=ncards([81, 79, 83, 78, 82, 80]),
-             work=frs("78, {S}, {S},", "{S}, {S}, {S}"), a="78, 79, 80, 81, 82, 83"),
+        dict(stars=3, prompt="Put the numbers in order. Start at 78.", svg=_w(stack(ncards([81, 79, 83, 78, 82, 80]), trk([78, None, None, None, None, None], write=False, **T), gap=24)), a="78, 79, 80, 81, 82, 83"),
     ],
     exit=[
-        dict(wide=True, prompt="Fill in the track.", svg=trk([57, 58, None, None, None, None, None], **T),
+        dict(wide=True, prompt="Complete the number track.", svg=trk([57, 58, None, None, None, None, None], **T),
              a="59, 60, 61, 62, 63"),
-        dict(wide=True, prompt="Jo says: “After 79 comes 90.” True or false?", svg=trk([77, 78, 79], **T), work=TF + fr("After 79 comes {B}."),
+        dict(wide=True, prompt="Circle True or False. Jo says: “After 79 comes 90.”", svg=trk([77, 78, 79], **T), work=TF + fr("After 79 comes {B}."),
              a="False. After 79 comes 80."),
     ],
 )
@@ -142,17 +142,17 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count forwards from 48, past 50.",
         steps=["Touch 48, then 49.", "Say: “The number after 49 is 50.”", "Count forwards: 51, 52, 53, 54.", "Write each number in its box."],
         tools=[{"k": "numbertrack", "from": 48, "to": 54, "hide": [50, 51, 52, 53, 54], "marker": 48}, {"k": "hundred", "end": 100, "window": [41, 60], "hide": [50, 51, 52, 53, 54]}],
-        point="Count forwards past 50.", say="“Say the space as you touch it.”", student="“The number after 49 is 50.”", ell="Touch and say together.",
+        point="Count forwards past 50: each space is 1 more, and after 49 the tens digit changes to 5 because we have 5 tens.", say="“Say the space as you touch it.”", student="“The number after 49 is 50.”", ell="Touch and say together.",
         tier2="Students move a counter along a printed track.", watch="Skipping a box. Response: “Touch each space.”"),
     _gd(intro="In this problem we count forwards from 94 to 100.",
         steps=["Touch 94, then 95.", "Count forwards: 96, 97, 98, 99.", "Say slowly: “The number after 99 is 100.”", "Write each number in its box."],
         tools=[{"k": "numbertrack", "from": 94, "to": 100, "hide": [96, 97, 98, 99, 100], "marker": 94}, {"k": "hundred", "end": 100, "window": [91, 100], "hide": [96, 97, 98, 99, 100]}],
-        point="Count forwards to 100.", say="“98, 99, ONE HUNDRED.”", student="“The number after 99 is 100.”", ell="Say “one hundred” slowly; students echo.",
+        point="Count forwards to 100: 1 more than 99 makes 10 tens, and 10 tens is 100, the last box of the hundred square.", say="“98, 99, ONE HUNDRED.”", student="“The number after 99 is 100.”", ell="Say “one hundred” slowly; students echo.",
         tier2="Show the hundred square: 100 is the last box.", watch="Writing 910 or 200 after 99. Response: “99, then one hundred.”"),
     _gd(intro="In this problem we know 70 and 71. We count backwards and forwards.",
         steps=["Start at 70. Count backwards: 69, 68.", "Say: “The number before 70 is 69.”", "Start at 71. Count forwards: 72, 73, 74.", "Write each number in its box."],
         tools=[{"k": "numbertrack", "from": 68, "to": 74, "hide": [68, 69, 72, 73, 74]}, {"k": "hundred", "end": 100, "window": [61, 80], "hide": [68, 69, 72, 73, 74]}],
-        point="Count backwards for “before”.", say="“Before 70 means 1 less.”", student="“The number before 70 is 69.”", ell="Point down for backwards.",
+        point="Count backwards for “before”: before is 1 less, so we go back 1 space on the track.", say="“Before 70 means 1 less.”", student="“The number before 70 is 69.”", ell="Point down for backwards.",
         tier2="Cover the boxes after 71 while working backwards.", watch="Writing 60 or 71. Response: “1 less than 70: 69.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the number Tiny missed. Tiny counts forwards from 87.",
         steps=["Touch 87, 88, 89.", "Say: “The number after 89 is 90.”", "Find the gap on the number track.", "Write 90."],
         tools=[{"k": "numbertrack", "from": 87, "to": 92, "hide": [90], "marker": 87}, {"k": "hundred", "end": 100, "window": [81, 100], "hide": [90]}],
-        point="Do not skip the ten.", say="“What comes after 89?”", student="“Tiny missed 90.”", ell="Frame: “Tiny missed ___.”",
+        point="Do not skip the ten: 1 more than 89 is 9 tens, 90, before 91.", say="“What comes after 89?”", student="“Tiny missed 90.”", ell="Frame: “Tiny missed ___.”",
         tier2="Count along the track together, touching each box.", watch="Saying 91. Response: “Count again slowly: 88, 89 ...”"),
     _gd(intro="In this problem we find the number after 69.",
         steps=["Count forwards: 68, 69.", "Say: “The number after 69 is 70.”", "Stretch the end: seven-TY.", "Circle 70."],
@@ -174,7 +174,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count backwards from 75.",
         steps=["Put your finger on 75.", "Count backwards: 74, 73.", "Keep going: 72, 71, 70.", "Write each number in its box."],
         tools=[{"k": "numbertrack", "from": 70, "to": 75, "hide": [70, 71, 72], "marker": 75}, {"k": "hundred", "end": 100, "window": [61, 80], "hide": [70, 71, 72]}],
-        point="Count backwards from 75.", say="“Forwards or backwards?”", student="“75, 74, 73, 72, 71, 70.”", ell="Point down while counting backwards.",
+        point="Count backwards from 75: each step back is 1 less, so the numbers get smaller and reach the ten, 70.", say="“Forwards or backwards?”", student="“75, 74, 73, 72, 71, 70.”", ell="Point down while counting backwards.",
         tier2="Move a counter left on the track.", watch="Writing 76, 77. Response: “Backwards: smaller numbers.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -245,3 +245,6 @@ L["warm4"] = [
     dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, None], cell=62, h=58, fs=27)}</div>', a="40", slide="Count in 10s: 10, 20, 30, ___", strand="Count in 10s", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count from 50 to 100. We will count forwards and backwards."
+# QA (g6): the last 2 We Do leave the sheet (K cap 4 + Extra cap 2, every number track takes a full row);
+# keep the teen/ty item (seventeen or seventy) on the sheet: it moves up to We Do 2.
+L["wedo"][1], L["wedo"][2] = L["wedo"][2], L["wedo"][1]

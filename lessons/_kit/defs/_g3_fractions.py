@@ -106,7 +106,7 @@ def fnl(d, wholes=1, start=None, jump=0, w=560, labels="wholes", fs=20, write_en
             a, b = X(start + sgn * k), X(start + sgn * (k + 1))
             body += f'<path d="M{a:.1f},{y-4} Q{(a+b)/2:.1f},{y-44} {b:.1f},{y-4}" fill="none" stroke="#E08A1E" stroke-width="2.6"/>'
         e = X(start + jump)
-        body += f'<polygon points="{e-6:.1f},{y-14} {e+6:.1f},{y-14} {e:.1f},{y-4}" fill="#E08A1E"/>'
+        body += svg.arc_head((a+b)/2, y-44, e, y-4, "#E08A1E")
         if mark_start:
             body += f'<circle cx="{X(start):.1f}" cy="{y}" r="7" fill="#1f6fb2"/>'
         if write_end:

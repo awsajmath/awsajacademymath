@@ -12,9 +12,9 @@ from defs._w07_k import cmpc
 WARM4 = [
     Wm(wq("Count the balls.", group("ball", 7, s=44), "{B}"), "7", "Count the balls.", "Counting", "fluency"),
     Wm(wq("Circle the <b>circle</b>.", wshapes("square", "circle", "tri")), "the circle (in the middle)", "Circle the circle.", "Shape", "last term"),
-    Wm(wq("4 frogs. <b>1 more</b> frog comes. How many now?", group("frog", 4, s=44), "{B}"), "5",
+    Wm(wq("4 frogs. <b>1 more</b> frog comes. Write how many now.", group("frog", 4, s=44), "{B}"), "5",
        "4 frogs. 1 more frog comes. How many now?", "1 more", "last month"),
-    Wm(wq("What number is the arrow on?", nl20(arrow=13, lo=10, hi=20, unit=42, fs=26), "{B}"), "13", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Write the number the arrow is on.", nl20(arrow=13, lo=10, hi=20, unit=42, fs=26), "{B}"), "13", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(
@@ -40,7 +40,7 @@ L = dict(
         dict(prompt="Count the cubes. Write &lt;, &gt; or =.", svg=towers_sym(4, 7),
              work=big("4 {B} 7"), a="4 is less than 7. 4 &lt; 7",
              notes="Count each tower: 4, then 7. Say: “4 is less than 7.” Draw &lt;: the open side faces 7."),
-        dict(prompt="five or two? Count the cubes. Write &lt;, &gt; or =.", svg=towers_sym(5, 2),
+        dict(prompt="Compare five and two. Count the cubes. Write &lt;, &gt; or =.", svg=towers_sym(5, 2),
              work=big("5 {B} 2"), a="five is greater than two. 5 &gt; 2",
              notes="Read the words as numbers: five is 5, two is 2. Say: “5 is greater than 2.” The open side faces 5."),
         dict(prompt="Count the cubes. Write &lt;, &gt; or =.", svg=towers_sym(3, 3),
@@ -55,7 +55,7 @@ L = dict(
              notes="Build each card with cubes. 3 and 6: the 6 tower is taller, so 3 is less than 6. Circle 3 &gt; 6."),
         dict(prompt="Count the cars. Write &lt;, &gt; or =.", svg=obj_rows("car", 3, 5), work=big("3 {B} 5"), a="3 &lt; 5",
              notes="Count the top row: 3. Count the bottom row: 5. Match them: the bottom row has more, so 3 is less than 5. 3 &lt; 5."),
-        dict(prompt="4 &gt; ___. Write a number that makes it true.", svg=towers(4), work=big("4 &gt; {B}"),
+        dict(prompt="Write a number. Make 4 &gt; ___ true.", svg=towers(4), work=big("4 &gt; {B}"),
              a="3, 2, 1 or 0 (any one)",
              notes="4 is greater than ...? Any number less than 4: 3, 2, 1 or 0. Ask for a second answer."),
     ],
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=2, prompt="Count. Write &lt;, &gt; or =.", svg=frames2(6, 0), work=big("6 {B} 0"), a="6 &gt; 0"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("1 {B} 2") + big("9 {B} 4"), a="1 &lt; 2 · 9 &gt; 4"),
         dict(stars=2, prompt="Circle the words that fit.", work=fr("7 is " + pick("equal to", "greater than") + " seven."), a="7 is equal to seven."),
-        dict(stars=3, prompt="Tiny says: “5 is greater than my number.” Color all the numbers Tiny could have.", svg=track(0, 10),
+        dict(stars=3, wide=True, prompt="Tiny says: “5 is greater than my number.” Color all the numbers Tiny could have.", svg=track(0, 10, cell=56, fs=30),
              a="0, 1, 2, 3 and 4"),
         dict(stars=3, prompt="Write a number that makes each one true.", work=frs("{S} &lt; 2", "9 = {S}"), a="0 or 1 · 9"),
     ],

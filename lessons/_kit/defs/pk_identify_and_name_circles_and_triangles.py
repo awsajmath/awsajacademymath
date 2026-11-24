@@ -37,7 +37,7 @@ L = dict(
     ido=[
         dict(prompt="This shape is a circle.", svg=shp("circle", 240, "#7cc45a"),
              a="“This shape is a circle. I know because it is round.”",
-             notes="Hold up a real circle. Run your finger round the edge: 'It is round. It has no corners.' Children draw a circle in the air. "
+             notes="Hold up a real circle. Run your finger around the edge: 'It is round. It has no corners.' Children draw a circle in the air. "
                    "All say: 'This shape is a circle. I know because it is round.'"),
         dict(prompt="This shape is a triangle.", svg=corners(240, "#8e5cc0"),
              a="“This shape is a triangle. I know because it has 3 straight sides and 3 corners.”",
@@ -101,7 +101,7 @@ L["guide"] = guide(
     showcall="Show a triangle with the point down. “Is this a triangle? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“This shape is a ___.” “I know this shape is a ___ because ___.”",
-    support="Hold a real tile and run a finger round its edge before naming it.",
+    support="Hold a real tile and run a finger around its edge before naming it.",
     resources="WRM Reception Autumn Block 4 Step 1 slides and adult-led ideas (sorting, Kandinsky-style art, a feely bag, shape pictures). "
               "Get ready: circle and triangle tiles in different sizes and colors, a feely bag, paper shapes for a class picture.",
 )
@@ -154,9 +154,9 @@ attach(L, {
         _gd(intro="Look at the shapes. Which ones are triangles?", steps=["Look at each shape.", "Count the corners.", "Circle the shapes with 3 corners."],
             tools=S("triangle", "circle"), point="A triangle has 3 corners, whatever its color or turn.", ell="Frame: “This shape is a triangle.”", tier2="Match real tiles to the pictures.",
             tell="“A triangle can point up or down.”", watch="Missing the upside-down triangle. Response: “Count its corners: 3. It is a triangle, turned.”"),
-        _gd(intro="Trace the circle.", steps=["Start at the green dot.", "Go round and round.", "Stop at the dot."],
+        _gd(intro="Trace the circle.", steps=["Start at the green dot.", "Go around and around.", "Stop at the dot."],
             tools=S("circle"), point="A circle is round all the way: trace it with no corners.", ell="Say “round” as you trace.", tier2="Trace in the air first.",
-            tell="“Stay on the dots.”", watch="Making corners. Response: “A circle has no corners. Go slowly round.”"),
+            tell="“Stay on the dots.”", watch="Making corners. Response: “A circle has no corners. Go slowly around.”"),
         _gd(intro="Look at the shapes. Which ones are circles?", steps=["Look at each shape.", "Is it round?", "Color the circles."],
             tools=S("circle", "triangle"), point="★★ A circle can be any size: big or small, round is a circle.", ell="Frame: “This shape is a circle.”", tier2="Match real circles first.",
             tell="“Big or small, round is a circle.”", watch="Coloring only the big circle. Response: “Is the small one round too? Then it is a circle.”"),
@@ -176,3 +176,8 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2]), _E[1], _E[0], w.heavy("dog", "feather", "left", when="last month")])
+
+# QA: the long strand tag overlapped the 2-line prompt on the warm-up slide
+for _w4 in L["warm4"]:
+    if _w4.get("strand") == "Numbers to 3":
+        _w4["strand"] = "Number"

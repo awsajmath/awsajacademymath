@@ -42,7 +42,7 @@ L = dict(
              a="0 monkeys left. “There are zero monkeys.”",
              notes="Sing Five Little Monkeys from 3. Children act the monkeys. Take 1 counter off the five frame each verse. "
                    "Hold up the numeral each time. At the end ASK: 'How many monkeys now?' All say: 'Zero. There are zero monkeys.'"),
-        dict(prompt="Find the dates. Is it zero?", svg=side(dish(3, W=260, H=150), dish(0, W=260, H=150), gap=40),
+        dict(prompt="Count the dates on each plate. Find zero.", svg=side(dish(3, W=260, H=150), dish(0, W=260, H=150), gap=40),
              a="The empty plate is zero dates. The other plate has 3.",
              notes="Put 3 real dates (or counters) on a plate. Eat or take them one by one: '2, 1, 0. All gone.' "
                    "ASK: 'How many dates?' All say: 'There are zero dates.'"),
