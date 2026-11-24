@@ -1,0 +1,230 @@
+"""G5 · Multiply by 10, 100 and 1,000 (decimals).
+Sources: WRM Y6 Spring Block 3 (Decimals) Step 5 teaching slides, worksheet, answers and its Guide D teaching
+guide (Curriculum Hub). Pictures are redrawn: a Gattegno chart (× 10 jumps up a row) and place value charts
+where each digit moves 1, 2 or 3 places to the left with an arrow. The decimal point stays on its line;
+placeholder zeros are orange. The Grade 4 lesson of the same name is about whole numbers: this one is decimals."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._w09_g3g4 import chain
+from defs._w07_g5 import pv_shift, gattegno
+import svg
+
+L = dict(
+    id="G5_Multiply_by_10_100_and_1000", warm_h=30, check_h=44,
+    tools=["pvchart", "counters", "grid"],
+    grade="Grade 5",
+    title="Multiply by 10, 100 and 1,000",
+    ican="I can multiply a decimal by 10, 100 or 1,000: the digits move 1, 2 or 3 places to the left.",
+    ccss="5.NBT.A.2",
+    wrm="WRM Year 6 · Spring Block 3 · Step 5",
+    warm_domains=["Fractions", "Time", "Geometry", "Data"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">⅗ + ⅕ = {BOX}</p>', a="⅘", slide="⅗ + ⅕ = ___"),
+             high=dict(q=f'<p class="big">2⅓ − ⅔ = {BOX}</p>', a="1⅔", slide="2⅓ − ⅔ = ___")),
+        dict(low=dict(q=f'Lunch starts at 11:40. It lasts 35 minutes. It ends at<p class="big">{BOX}</p>', a="12:15", slide="Lunch starts at 11:40. It lasts 35 minutes. It ends at ___"),
+             high=dict(q=f'A trip starts at 9:25 a.m. and ends at 1:10 p.m. How long is it?<p class="frame">{SBOX} hours {SBOX} minutes</p>', a="3 hours 45 minutes", slide="A trip starts at 9:25 a.m. and ends at 1:10 p.m. How long is it?")),
+        dict(low=dict(q=f'How many lines of symmetry does an equilateral triangle have?<p class="big">{BOX}</p>', a="3", slide="How many lines of symmetry does an equilateral triangle have?"),
+             high=dict(q=f'How many lines of symmetry does a regular pentagon have?<p class="big">{BOX}</p>', a="5", slide="How many lines of symmetry does a regular pentagon have?")),
+        dict(low=dict(q=f'Pictograph key: ■ = 4 books. Ali has ■■■■■. How many books?<p class="big">{BOX}</p>', a="20", slide="Key: ■ = 4 books. Ali has ■■■■■. How many books?"),
+             high=dict(q=f'Pictograph key: ■ = 4 books. Sara has 3½ squares. How many books?<p class="big">{BOX}</p>', a="14", slide="Key: ■ = 4 books. Sara has 3½ squares. How many books?")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">32 × 100 = {BOX}</p>', a="3,200", slide="32 × 100 = ___"),
+        dict(q=f'What is the <b>4</b> worth in 2.41?{choices(["4", "0.4", "0.04"])}', a="0.4 (4 tenths)", slide="What is the 4 worth in 2.41? 4, 0.4 or 0.04?"),
+        dict(q=f'<p class="frame">3 is {SBOX} times the size of 0.3</p>', a="10", slide="3 is ___ times the size of 0.3"),
+    ],
+    intro=dict(
+        vocab=[("10 times the size", "10 of them fit in it"), ("place", "a column on the chart"),
+               ("placeholder zero", "a 0 that holds an empty column")],
+        svg=pv_shift("3.12", 1, op="× 10"),
+        rule="× 10: the digits move 1 place to the left. × 100: 2 places. × 1,000: 3 places. The digits stay the same. The decimal point stays still.",
+        stem="When I multiply by ___, the digits move ___ places to the left.",
+    ),
+    ido=[
+        dict(prompt="Use the Gattegno chart. What is 0.3 × 10? What is 0.5 × 100?",
+             svg=gattegno(ring=["0.3", "3", "0.5", "50"], arrows=[("0.3", "3", "× 10"), ("0.5", "50", "× 100")]),
+             work=S("0.3 × 10 = □", "0.5 × 100 = □"), a="3 and 50",
+             notes="DO: Point to 0.3. SAY: “× 10 jumps up 1 row: 3.” “3 is 10 times the size of 0.3.” Then 0.5: “× 100 is × 10, then × 10 again: up 2 rows. 50.” ASK: “Bigger or smaller?” Bigger."),
+        dict(prompt="Work out 3.12 × 100. Watch the digits move.",
+             svg=pv_shift("3.12", 2, op="× 100", show=False),
+             work=S("3.12 × 100 = □"), a="312",
+             notes="DO: Write 3, 1, 2 in the top row. SAY: “× 100: every digit moves 2 places to the left.” Trace each arrow. “3 ones become 3 hundreds. 1 tenth becomes 1 ten. 2 hundredths become 2 ones.” 312. “Same digits. Bigger places. The point does not move.”"),
+        dict(prompt="Work out 3.12 × 1,000. Which column is empty?",
+             svg=pv_shift("3.12", 3, op="× 1,000", show=False),
+             work=S("3.12 × 1,000 = □"), a="3,120",
+             notes="THINK ALOUD: “× 1,000: 3 places to the left. 3 thousands, 1 hundred, 2 tens.” ASK: “What is in the ones?” Nothing. SAY: “The ones column is empty, so a 0 holds its place: 3,120, not 312.”"),
+    ],
+    wedo=[
+        dict(prompt="Draw the arrows. Work out 2.3 × 100.",
+             svg=pv_shift("2.3", 2, op="× 100", show=False, arrows=False),
+             work=S("2.3 × 100 = □"), a="230",
+             notes="Partners draw an arrow from each digit, 2 places left. ASK: “Which column is empty?” The ones. “Write 0 to hold it.” 230. Stem: “When I multiply by 100, the digits move 2 places to the left.”"),
+        dict(prompt="Complete. What do you notice?",
+             work=S("4.4 × 1 = □", "4.4 × 10 = □", "4.4 × 100 = □", "4.4 × 1,000 = □"), a="4.4, 44, 440, 4,400",
+             notes="ASK: “What stays the same?” The digits 4 and 4. “What changes?” They move 1 more place left each time. Cold call: “Why is 4,400 not 4.4000?”"),
+        dict(prompt="Work out 4.2 × 200. Multiply by 2, then by 100.",
+             svg=chain(["4.2", None, None], ["× 2", "× 100"]),
+             work=S("4.2 × 200 = □"), a="8.4, then 840",
+             notes="SAY: “200 is 2 × 100.” 4.2 × 2 = 8.4. “× 100: 2 places left: 840.” Estimate: “4 × 200 = 800, so 840 makes sense.” ASK: “Is 4.2 × 100 × 100 the same?” No: that is × 10,000."),
+        dict(prompt="Write &lt;, &gt; or =.",
+             work=f'<p class="frame">7.2 × 10 × 10 {SBOX} 7.2 × 1,000</p>', a="< (720 is less than 7,200)",
+             notes="ASK: “× 10 × 10 is the same as?” × 100. “× 100 or × 1,000: which is bigger?” 720 < 7,200. Partners explain without working it out first."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Follow the arrows. 5.7 × 10 = ?",
+             svg=pv_shift("5.7", 1, op="× 10", show=False),
+             work=S("5.7 × 10 = □"), a="57"),
+        dict(stars=1, prompt="Complete the sentences.",
+             work=('<p class="frame">× 10: the digits move ' + BOX + ' place to the left.</p>'
+                   '<p class="frame">× 100: the digits move ' + BOX + ' places to the left.</p>'
+                   '<p class="frame">× 1,000: the digits move ' + BOX + ' places to the left.</p>'), a="1, 2, 3"),
+        dict(stars=1, prompt="Draw the arrows. 0.86 × 100 = ?",
+             svg=pv_shift("0.86", 2, op="× 100", show=False, arrows=False),
+             work=S("0.86 × 100 = □"), a="86"),
+        dict(stars=2, prompt="Complete.",
+             work=S("26.53 × 10 = □", "6.07 × 100 = □", "0.382 × 1,000 = □"), a="265.3, 607, 382"),
+        dict(stars=2, prompt="Find the missing numbers.",
+             work=S("5.5 × □ = 5,500", "1.03 × 100 = □", "□ × 10 = 30.44"), a="1,000. 103. 3.044."),
+        dict(stars=2, prompt="Complete the chain. Then work out 6.058 × 1,000.",
+             svg=chain(["6.058", None, None, None], ["× 10", "× 10", "× 10"], fs=26, gap=80, minw=88),
+             work=S("6.058 × 1,000 = □"), a="60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000)."),
+        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Is Kim correct? Explain the mistake.",
+             svg=svg.speech("Kim", "14.3 × 200 = 28.600", 230),
+             work=yes_no() + f'<p class="frame">14.3 × 200 = {SBOX}</p>' + lines(1),
+             a="Kim is not correct. 14.3 × 2 = 28.6. Then × 100 moves the digits 2 places left: 2,860. Zeros after the point do not change 28.6."),
+        dict(stars=3, prompt="Use 3 cards: × 1, × 10, × 100 or × 1,000. You can use a card more than once. Find 2 ways.",
+             work=S("0.002 × □ × □ × □ = 2,000", "0.002 × □ × □ × □ = 2,000"),
+             a="Any 2 of: × 10 × 100 × 1,000; × 100 × 100 × 100; × 1 × 1,000 × 1,000 (in any order)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Work out 4.7 × 100. How many places do the digits move?",
+             work=S("4.7 × 100 = □", "The digits move □ places to the left."), a="470. 2 places."),
+        dict(wide=True, prompt="Work out 0.629 × 1,000. Do the digits change?",
+             work=S("0.629 × 1,000 = □") + choices(["Yes", "No"]), a="629. No: the same digits move 3 places to the left."),
+    ],
+)
+
+# ---------- Guide D (Y6 Spr B3 Step 5), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 3 · Step 5 · Multiply by 10, 100 and 1,000"
+L["guide_url"] = "https://drive.google.com/file/d/1hCJPgNvNqYAYZFKsSMu5D62h7YWkifiW/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Multiplying a decimal by 10, 100 or 1,000 makes each digit 10, 100 or 1,000 times the size, so on a place value chart the digits move 1, 2 or 3 places to the left: “When I multiply by ___, the digits move ___ places to the left.”</p>
+<div class="dnm"><b>Do not miss:</b> the digits stay the same and move; the decimal point stays still. An empty column up to the ones gets a placeholder 0 (3.12 × 1,000 = 3,120).</div>
+<h4>Key model</h4><p>Gattegno chart (up a row) → place value chart with arrows (digits move left).</p>
+<h4>Avoid</h4><p>“Add a zero” and “move the decimal point”. Both break with decimals (2.8 × 10 is not 2.80).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, geometry, data.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>32 × 100 = 3,200.</li><li>The 4 in 2.41 is worth 0.4.</li><li>3 is 10 times the size of 0.3.</li></ul>
+<div class="dnm"><b>Gate:</b> if students say “× 10 just adds a zero”, stop. Show 0.3 × 10 = 3 on the Gattegno chart: no zero is added.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>10 times the size</b> = 10 of the small one fit in the big one</li><li><b>place</b> = a column on the chart</li><li><b>placeholder zero</b> = a 0 that holds an empty column</li></ul>
+<h4>Routine</h4><p>Write the digits → say × 10, × 100 or × 1,000 → move each digit 1, 2 or 3 places left → fill empty columns up to the ones with 0 → read the number.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Gattegno: 0.3 × 10 = 3, 0.5 × 100 = 50.</li><li>3.12 × 100 = 312: every digit 2 places left.</li><li>3.12 × 1,000 = 3,120: the placeholder 0.</li></ol>
+<h4>Watch for</h4><ul><li><b>Digits moved right:</b> “Multiplying makes it bigger. Bigger places are to the left.”</li><li><b>312 for 3.12 × 1,000:</b> “The ones are empty. Hold the place with 0.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A draws the arrows. Partner B says the stem: “When I multiply by ___, the digits move ___ places to the left.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>4.4 × 100 = 4.400:</b> “Did the digits move? Show it on the chart.”</li><li><b>× 200 done as × 100 × 100:</b> “200 is 2 × 100.”</li></ul>
+<h4>If stuck</h4><p>Back to a whole number: 32 × 10 on the chart, then 3.2 × 10.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on every desk.</p>
+<h4>Skip if overloaded</h4><p>Protect: × 10, × 100, × 1,000 on the chart and the placeholder 0. Leave the ★★★ (Kim, cards) until the shift is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4.7 × 100 = 470, 2 places. Shows: the shift and the stem.</li><li>0.629 × 1,000 = 629. Shows: same digits, 3 places left.</li></ul>
+<h4>Show call</h4><p>Ali writes 3.5 × 10 = 3.50. “Did the digits move? Prove it on the chart.” (35)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“When I multiply by ___, the digits move ___ places to the left.” “___ is 10 times the size of ___.”</p><h4>Support</h4><p>Place value chart (thousands to thousandths), counters, Gattegno chart.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
+for p, g in zip(L["prereq"], [
+    _gd(point="× 100 with a whole number.", say="“32 × 100: the digits move 2 places left.”",
+        ell="Frame: “32 times 100 is ___.”", tier2="Place value chart with counters.",
+        watch="Writing 320. “× 100 is 2 places, not 1.”",
+        stuck="Gate: if whole-number × 10 and × 100 are not secure, practise them on the chart first."),
+    _gd(point="Value of a tenths digit.", say="“The 4 is in the tenths column.”",
+        ell="Point to each column and name it: ones, tenths, hundredths.", tier2="Put 2.41 on a place value chart.",
+        watch="Choosing 4. “Which column is the 4 in?”"),
+    _gd(point="10 times the size.", say="“How many 0.3s make 3?”",
+        ell="Frame: “3 is 10 times the size of 0.3.”", tier2="Gattegno chart: point to 0.3, then 3.",
+        watch="Writing 3 or 100. “Count up one row: × 10.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Multiplying by 10, 100 or 1,000 moves every digit 1, 2 or 3 places left. The point stays.",
+                       ell="Pre-teach 3 words: 10 times the size, place, placeholder zero. Gesture a slide to the left.",
+                       student="“When I multiply by ___, the digits move ___ places to the left.” Choral, partner, alone.",
+                       tier2="Counters on a place value chart: slide each counter left. × 10 first, then × 100, then × 1,000.")
+for p, g in zip(L["ido"], [
+    _gd(point="× 10 jumps up 1 row; × 100 up 2 rows.", say="“3 is 10 times the size of 0.3.”",
+        student="“50 is 100 times the size of 0.5.”",
+        steps="1. Find 0.3. 2. × 10: up 1 row: 3. 3. Find 0.5. 4. × 100: up 2 rows: 50.",
+        ell="Gesture up with a hand for each row.", tier2="Finger on the chart; move up row by row.",
+        watch="Moving along the row to 0.4 or 4. “× 10 goes up, not across.”"),
+    _gd(point="× 100: each digit 2 places left: 312.", say="“Same digits. Bigger places.”",
+        student="“When I multiply by 100, the digits move 2 places to the left.”",
+        steps="1. Write 3.12. 2. Move each digit 2 places left. 3. Read: 312.",
+        ell="Point to the old column, then the new column. Count “1, 2”.", tier2="Counters: slide each one 2 columns.",
+        watch="Writing 3.1200. “Did the digits move? Look at the arrows.”"),
+    _gd(point="Placeholder 0 in the ones: 3,120.", say="“The ones column is empty. What holds it?”",
+        student="“I put a 0 in the ones to hold the place.”",
+        steps="1. Move each digit 3 places left. 2. Ones empty: write 0. 3. Read: 3,120.",
+        ell="Teach “empty” with an open hand.", tier2="Put a 0 card in the empty column.",
+        watch="Writing 312. “Is 312 a thousand times bigger than 3.12? Fill the ones.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Draw the arrows yourself: 230.", say="“2 places left. Which column is empty?”",
+        ell="Frame: “The 2 moves to the ___. The 3 moves to the ___.”", tier2="Counters on a blank chart.",
+        watch="Writing 23. “× 100 is 2 places. Fill the ones with 0.”"),
+    _gd(point="Same digits, one more place each time.", say="“What stays the same? What changes?”",
+        ell="Frame: “I notice the digits ___.”", tier2="One chart; move the counters again for each line.",
+        watch="Writing 4.40 for × 10. “Move the digits, do not write a 0 on the end.”"),
+    _gd(point="× 200 is × 2, then × 100: 840.", say="“200 is 2 × 100.”",
+        ell="Frame: “To multiply by 200, I multiply by 2 and then by 100.”", tier2="Write 200 = 2 × 100 above the chain.",
+        watch="Doing × 100 × 100 (42,000). “Estimate: 4 × 200 is about 800.”"),
+    _gd(point="Compare without working out: × 100 < × 1,000.", say="“× 10 × 10 is the same as?”",
+        ell="Teach the signs: “< is less than”. Hand gesture for the open side.", tier2="Work both out on charts, then compare.",
+        watch="Writing = because both have 10s. “× 10 × 10 = × 100. Is that × 1,000?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Follow the arrows, 1 place left: 57.",
+        steps="1. The 5 moves to the tens. 2. The 7 moves to the ones. 3. Read: 57.",
+        tell="“Follow each arrow. Write the digit where it lands.”",
+        ell="Frame: “5.7 × 10 = ___.”", tier2="Counters: slide each one 1 column.",
+        watch="Writing 5.70. “Did the 5 move? Follow its arrow.”"),
+    _gd(point="Name the rule: 1, 2, 3 places.",
+        steps="1. Count the zeros in 10, 100, 1,000. 2. That is how many places. 3. Write left.",
+        tell="“Look at the zeros in what you multiply by.”",
+        ell="Choral: “10: 1 place. 100: 2 places. 1,000: 3 places.”", tier2="Look back at the Learn chart.",
+        watch="Writing 10, 100, 1,000 in the boxes. “How many places? A small number.”"),
+    _gd(point="Draw the arrows, 2 places left: 86.",
+        steps="1. Arrow from 8: 2 places left, to the tens. 2. Arrow from 6: to the ones. 3. Read: 86.",
+        tell="“The grey 0 only holds a place. Move the 8 and the 6.”",
+        ell="Frame: “The 8 moves to the ___.”", tier2="Counters: 8 tenths and 6 hundredths.",
+        watch="Writing 8.6 (1 place) or 860 (3 places). “× 100: count 2 places.”"),
+    _gd(point="★★ × 10, × 100, × 1,000 without a picture.",
+        steps="1. How many places? 2. Move each digit left. 3. Fill empty columns with 0. 4. Read it.",
+        tell="“Say how many places before you write.”",
+        ell="Say the stem for each line.", tier2="Place value chart for each line.",
+        watch="Writing 2,653 for 26.53 × 10. “× 10 is 1 place: 265.3.”"),
+    _gd(point="★★ Missing numbers: work backwards.",
+        steps="1. Compare the digits. 2. Count how many places they moved. 3. 1 place: × 10. 2: × 100. 3: × 1,000.",
+        tell="“The digits are the same. How many places did they move?”",
+        ell="Frame: “The digits moved ___ places, so it is × ___.”", tier2="Write both numbers on one chart.",
+        watch="Writing 304.4 for □ × 10 = 30.44. “What number × 10 is 30.44? Move right to undo.”"),
+    _gd(point="★★ × 10 three times = × 1,000.",
+        steps="1. × 10: 60.58. 2. × 10: 605.8. 3. × 10: 6,058. 4. × 1,000 gives the same.",
+        tell="“Each arrow moves the digits 1 more place left.”",
+        ell="Frame: “× 10 × 10 × 10 is the same as × ___.”", tier2="One chart; move the counters 3 times.",
+        watch="Writing 6.0580. “Move the digits, not a 0 on the end.”"),
+    _gd(point="★★★ Kim wrote zeros after the point: 2,860.",
+        steps="1. 14.3 × 2 = 28.6. 2. × 100: 2 places left. 3. 2,860.",
+        tell="“Does 28.600 have a different value from 28.6?”",
+        ell="Frame: “Kim is not correct because ___.”", tier2="Put 28.6 on a chart and move it 2 places.",
+        watch="Agreeing with Kim. “Estimate: 14 × 200 is about 2,800.”", reveals="Understands the digits move. Skip if overloaded."),
+    _gd(point="★★★ 3 cards that make × 1,000,000.",
+        steps="1. 0.002 to 2,000: the 2 moves 6 places left. 2. Choose 3 cards that make 6 places. 3. Check.",
+        tell="“Count the places each card moves. They must add to 6.”",
+        ell="Frame: “× 10 is 1 place, × 100 is 2 places.”", tier2="Give real cards and a chart.",
+        watch="Using × 1,000 × 1,000 × 1,000 (9 places). “Count: 6 places only.”", reveals="Reasons about combined shifts. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="4.7 × 100 = 470, 2 places left.", reveals="Moves the digits and fills the placeholder 0.",
+        ell="Read it aloud. Point to “places”.", tier2="Place value chart allowed. No other help.",
+        watch="47 or 4.700. Note it: re-teach with counters on the chart."),
+    _gd(point="0.629 × 1,000 = 629; the digits do not change.", reveals="Knows the digits stay the same and move 3 places.",
+        ell="Read it aloud. Teach “change” = become different.", tier2="Allow a place value chart.",
+        watch="6,290 or 0.629000. Note it: re-teach 3 places with the chart."),
+]): p["guide"] = g
