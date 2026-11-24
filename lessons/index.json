@@ -221,6 +221,26 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Estimate_on_a_number_line_to_10000",
+   "grade": "G3",
+   "title": "Estimate on a number line to 10,000",
+   "path": "lessons/g3-estimate-on-a-number-line-to-10000/",
+   "sheet": "lessons/g3-estimate-on-a-number-line-to-10000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 10",
+   "ccss": "3.NBT.A.1"
+  },
+  {
+   "id": "G3_Find_1_10_100_1000_more_or_less",
+   "grade": "G3",
+   "title": "Find 1, 10, 100, 1,000 more or less",
+   "path": "lessons/g3-find-1-10-100-1000-more-or-less/",
+   "sheet": "lessons/g3-find-1-10-100-1000-more-or-less/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 8",
+   "ccss": "2.NBT.B.8, 4.NBT.A.1"
+  },
+  {
    "id": "G3_Number_line_to_1000",
    "grade": "G3",
    "title": "Number line to 1,000",
@@ -229,6 +249,16 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
+   "id": "G3_Number_line_to_10000",
+   "grade": "G3",
+   "title": "Number line to 10,000",
+   "path": "lessons/g3-number-line-to-10000/",
+   "sheet": "lessons/g3-number-line-to-10000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 9",
+   "ccss": "3.NBT.A.1"
   },
   {
    "id": "G3_Partition_numbers_to_1000",
@@ -259,6 +289,46 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
    "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G3_Roman_numerals",
+   "grade": "G3",
+   "title": "Roman numerals",
+   "path": "lessons/g3-roman-numerals/",
+   "sheet": "lessons/g3-roman-numerals/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 13",
+   "ccss": "Enrichment (UK curriculum, no CCSS)"
+  },
+  {
+   "id": "G3_Round_to_the_nearest_10",
+   "grade": "G3",
+   "title": "Round to the nearest 10",
+   "path": "lessons/g3-round-to-the-nearest-10/",
+   "sheet": "lessons/g3-round-to-the-nearest-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 14",
+   "ccss": "3.NBT.A.1"
+  },
+  {
+   "id": "G3_Round_to_nearest_10_100_or_1000",
+   "grade": "G3",
+   "title": "Round to the nearest 10, 100 or 1,000",
+   "path": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
+   "sheet": "lessons/g3-round-to-the-nearest-10-100-or-1000/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 17",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3"
+  },
+  {
+   "id": "G3_Round_to_the_nearest_100",
+   "grade": "G3",
+   "title": "Round to the nearest 100",
+   "path": "lessons/g3-round-to-the-nearest-100/",
+   "sheet": "lessons/g3-round-to-the-nearest-100/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
+   "ccss": "3.NBT.A.1"
   },
   {
    "id": "G3_Subtract_from_mixed_numbers",
