@@ -419,3 +419,90 @@ def jug(ml, cap=1000, w=120, h=170, lab=None):
         s += T(x0 + 26, yy + 6, f'{cap*k//4}', 15, "700", INK, "start")
     s += T(x0 + w / 2, y0 + h + 26, lab or f'{cap} mL', 18, "700", BLUE)
     return svg._svg(x0 + w + 20, y0 + h + 34, s)
+
+
+# ---------------------------------------------------------------- teacher wording (Tim, 24 Nov), checked
+# Arabic key words with an English-letter transliteration (key words only, never sentences). From wordbank.py where it has
+# them; the customary units, "word form", "expanded form", "unit square" and "side length" are not in the word bank yet
+# (flagged for Tim to check).
+AR = {
+    "place": "منزلة (manzila)", "value": "قيمة (qima)", "digit": "رقم (raqm)", "decimal": "عدد عشري ('adad 'ushri)",
+    "tenths": "جزء من عشرة (juz' min 'ashara)", "hundredths": "جزء من مئة (juz' min mi'a)",
+    "thousandths": "جزء من ألف (juz' min alf)", "multiply": "ضرب (darb)", "divide": "قسمة (qisma)",
+    "fraction": "كسر (kasr)", "unit fraction": "كسر الوحدة (kasr al-wahda)", "product": "ناتج الضرب (natij ad-darb)",
+    "factor": "عامل ('amil)", "area": "المساحة (al-misaha)", "length": "الطول (at-tul)", "width": "العرض (al-'ard)",
+    "convert": "تحويل (tahwil)", "table": "جدول (jadwal)", "distance": "المسافة (al-masafa)", "mass": "الكتلة (al-kutla)",
+    "capacity": "السعة (as-si'a)", "minutes": "دقيقة (daqiqa)", "hour": "ساعة (sa'a)", "total": "المجموع (al-majmu')",
+    "change": "الباقي (al-baqi)", "numerator": "البسط (al-bast)", "denominator": "المقام (al-maqam)",
+    "less than": "أصغر من (asghar min)", "greater than": "أكبر من (akbar min)", "equal": "يساوي (yusawi)",
+    "compare": "مقارنة (muqarana)", "whole": "الكل (al-kull)", "equal parts": "أجزاء متساوية (ajza' mutasawiya)",
+    "number line": "خط الأعداد (khatt al-a'dad)", "bar model": "نموذج الأشرطة (namudhaj al-ashrita)",
+    "rectangle": "مستطيل (mustatil)", "square": "مربع (murabba')", "unit": "وحدة (wahda)", "cost": "التكلفة (at-taklifa)",
+    "riyal": "ريال (riyal)", "dirham": "درهم (dirham)", "kilogram": "كيلوغرام (kilughram)", "liter": "لتر (litr)",
+    "meter": "متر (mitr)", "add": "جمع (jam')", "subtract": "طرح (tarh)", "left": "الباقي (al-baqi)",
+    "perimeter": "المحيط (al-muhit)", "angle": "زاوية (zawiya)", "check": "تحقق (tahaqquq)",
+    # not in the word bank yet (flag for Tim)
+    "inch": "بوصة (bawsa)", "foot": "قدم (qadam)", "yard": "ياردة (yarda)", "mile": "ميل (mil)", "pound": "رطل (ratl)",
+    "ounce": "أونصة (unsa)", "word form": "الصيغة اللفظية (as-sigha al-lafziyya)",
+    "expanded form": "الصيغة الموسعة (as-sigha al-muwassa'a)", "unit square": "مربع الوحدة (murabba' al-wahda)",
+    "side length": "طول الضلع (tul ad-dil')",
+}
+
+
+def P(intro, point, steps, say, student, ell, tier2, watch, tools, ar=(), tell=None, **kw):
+    """one problem's teacher wording, in the order the guide shows it: For the class (intro), Point, Do (steps), Say
+    (say, student, tell), Watch for (error + Response line), ELL / Tier 2 (with Arabic key words), Tools."""
+    if ar:
+        ell = ell.rstrip(".") + ". Arabic: " + ", ".join(f"{w} {AR[w]}" for w in ar) + "."
+    d = dict(intro=intro, point=point, steps=steps, say=say, student=student, ell=ell, tier2=tier2, watch=watch, tools=tools)
+    if tell: d["tell"] = tell
+    d.update(kw)
+    return d
+
+
+def check_notes(L, notes):
+    """Tim's teacher wording rules, checked on every problem (raises on a miss)."""
+    bad = []
+    for sec, lst in notes.items():
+        for i, d in enumerate(lst):
+            w = f"{L['id']} {sec}[{i}]"
+            if not d["intro"].startswith("In this problem we "): bad.append(f"{w}: intro must start 'In this problem we'")
+            st = d["steps"]
+            if not 2 <= len(st) <= 5: bad.append(f"{w}: {len(st)} steps (want 2 to 5)")
+            for s in st:
+                if len(s.split()) > 12: bad.append(f"{w}: step over 12 words: {s}")
+            if "“" not in d["say"]: bad.append(f"{w}: say needs teacher words in curly quotes")
+            if "“" not in d["student"]: bad.append(f"{w}: student needs a sentence frame in curly quotes")
+            if "Response:" not in d["watch"]: bad.append(f"{w}: watch needs a Response line")
+            if "Arabic:" not in d["ell"]: bad.append(f"{w}: ell needs an Arabic key word")
+            if not 1 <= len(d["tools"]) <= 3: bad.append(f"{w}: {len(d['tools'])} tools (want 1 to 3)")
+            if sec == "youdo" and not d.get("tell"): bad.append(f"{w}: You Do needs tell")
+            if sec == "youdo" and "“" not in d.get("tell", ""): bad.append(f"{w}: tell needs curly quotes")
+            for f, v in d.items():
+                if isinstance(v, str) and "—" in v: bad.append(f"{w}: em dash in {f}")
+    if bad:
+        raise ValueError("teacher wording:\n" + "\n".join(bad))
+
+
+def finish5(L, notes):
+    check_notes(L, notes)
+    return finish(L, notes)
+
+
+def warm_note(strands, tier2):
+    return _gd(intro="In this warm-up we practice 4 skills from before.",
+               point="Review, not today's lesson. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder. Rotate: " + ", ".join(strands) + ".",
+               steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+               say="“Start with box 1. Then try box 3.”", student="“My answer is ___.”",
+               ell="Read each box aloud once. Point to the key word.", tier2=tier2,
+               watch="Students who stop after box 1. Response: “Do box 2 next. Then try box 3.”")
+
+
+def learn_note(words, point, say, student, tier2, watch, ar=()):
+    ell = "Say each word. Students repeat. Point to the picture."
+    if ar:
+        ell += " Arabic: " + ", ".join(f"{w} {AR[w]}" for w in ar) + "."
+    return _gd(intro=f"In this part we learn 3 words: {', '.join(words)}.", point=point,
+               steps=["Say each word. Students repeat it.", "Point to the picture for each word.", "Read the rule together.",
+                      "Say the stem: choral, partner, alone."],
+               say=say, student=student, ell=ell, tier2=tier2, watch=watch)
