@@ -5,7 +5,14 @@ counters in yellow, base 10 with yellow ones added, and a ones number line that 
 import svg
 from lessons import SBOX, lines, yes_no, _gd, choices
 from defs._g1_w10 import bridge_line, eq, eqs
-from defs._k_w09 import tfn, b10
+from defs._k_w09 import tfn, b10, _w
+import re
+
+
+def tall(s, pad=18):
+    """room above a number line so a big jump label (+7, +8) is not cut off."""
+    return re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"',
+                  lambda m: f'viewBox="0 -{pad} {m[1]} {float(m[2]) + pad:g}" width="{m[3]}" height="{float(m[4]) + pad:g}"', s, count=1)
 
 STEM = "The bond to 10 for {S} is {S}. I add {S} to get to {S}."
 
@@ -23,10 +30,10 @@ L = dict(
              high=dict(q=f'Which is more money?{choices(["1 dime", "3 nickels"])}', a="3 nickels (15 cents)", slide="Which is more money: 1 dime or 3 nickels?")),
         dict(low=dict(q=f'What month comes after <b>January</b>?{choices(["February", "December"])}', a="February", slide="What month comes after January? February or December?"),
              high=dict(q=f'What month is 2 months after <b>March</b>?{choices(["April", "May"])}', a="May", slide="What month is 2 months after March? April or May?")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the bottom line", slide="Circle the shorter line."),
+        dict(low=dict(q=f'Which is <b>shorter</b>?{choices(["a key", "a broom"])}', a="a key", slide="Which is shorter: a key or a broom?"),
              high=dict(q=f'Ribbons: red 9 cubes, blue 6 cubes, green 8 cubes. Which is the <b>longest</b>?{choices(["red", "blue", "green"])}', a="red (9 cubes)", slide="Ribbons: red 9 cubes, blue 6 cubes, green 8 cubes. Which is the longest?")),
         dict(low=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides."),
-             high=dict(q=f'A pentagon has {SBOX} sides.', a="5", slide="A pentagon has ___ sides.")),
+             high=dict(q=f'Which shape has <b>5</b> sides?{choices(["a hexagon", "a pentagon"])}', a="a pentagon", slide="Which shape has 5 sides: a hexagon or a pentagon?")),
     ],
     prereq=[
         dict(q=f'<div class="vis">{tfn(7, cell=26)}</div><p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
@@ -35,14 +42,14 @@ L = dict(
     ],
     intro=dict(
         vocab=[("bond to 10", "2 numbers that make 10"), ("next 10", "the multiple of 10 just after"), ("multiple of 10", "10, 20, 30 ...")],
-        svg=bridge_line(40, 50, hops=[(43, 50)], unit=56),
+        svg=tall(bridge_line(40, 50, hops=[(43, 50)], unit=56)),
         rule="Look at the ones. 43 has 3 ones. The bond to 10 for 3 is 7. 43 + 7 = 50.",
         stem="The bond to 10 for ___ is ___. I need to add ___ to get to the next 10.",
     ),
     ido=[
         dict(prompt="Use the ten frames.", svg=tfn(16, cell=28, add=4, per=2), work=eqs("6 + 4 = {B}", "16 + 4 = {B}"), a="10 · 20",
              notes="SAY: '6 and 4 make 10. 16 has 6 ones, so 16 + 4 fills the frame: 20.' ASK: 'What would 26 + 4 be?' (30)."),
-        dict(prompt="Use the number line. Work out 43 + ___ = 50.", svg=bridge_line(40, 50, hops=[(43, 50)], unit=46), work=eq(STEM) + eq("43 + {B} = 50"),
+        dict(prompt="Use the number line. Work out 43 + ___ = 50.", svg=tall(bridge_line(40, 50, hops=[(43, 50)], unit=46)), work=eq(STEM) + eq("43 + {B} = 50"),
              a="The bond to 10 for 3 is 7. 43 + 7 = 50.",
              notes="THINK ALOUD: '43 has 3 ones. The bond to 10 for 3 is 7. I add 7 to get to 50.' Jump from 43 to 50 and label it +7."),
         dict(prompt="Add ones to make the next 10.", svg=b10(57, s=13, add=3), work=eq("57 + {B} = 60"), a="3",
@@ -53,19 +60,19 @@ L = dict(
              notes="Partners: A says 'The bond to 10 for 4 is 6.' B says '84 + 6 = 90.' ASK: 'Why 90, not 100?'"),
         dict(prompt="Find the next 10.", work=eqs("The next 10 after 37 is {B}.", "37 + {B} = {B}"), a="40 · 37 + 3 = 40",
              notes="ASK: 'How many tens in 37? 3. The next ten is 4 tens: 40.' 'The bond to 10 for 7 is 3.'"),
-        dict(prompt="Rosie says: “2 + 8 = 10, so 72 + 8 = 80.” Is Rosie right?", svg=bridge_line(70, 80, hops=[(72, 80)], unit=40), work=yes_no(),
+        dict(prompt="Rosie says: “2 + 8 = 10, so 72 + 8 = 80.” Is Rosie right?", svg=tall(bridge_line(70, 80, hops=[(72, 80)], unit=40)), work=yes_no(),
              a="Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.",
              notes="ASK: 'Which ones digit? 2. Bond to 10 for 2? 8.' Jump on the line from 72 to 80 to check."),
         dict(prompt="Find the missing number.", svg=bridge_line(20, 30, unit=40, write=True), work=eq("{B} + 26 = 30"), a="4",
              notes="SAY: 'The box is first now. It still asks: what goes with 26 to make 30?' Draw the jump 26 to 30. 'Bond for 6 is 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Add 2 counters to the ten frames.", svg=tfn(28, cell=24, add=2, per=3), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
-        dict(stars=1, prompt="Add ones to make the next 10.", svg=b10(64, s=12, add=6), work=eq("64 + {B} = 70"), a="6"),
-        dict(stars=1, prompt="Write the next 10.", work=eqs("27 → {B}", "16 → {B}", "64 → {B}", "81 → {B}"), a="30 · 20 · 70 · 90"),
+        dict(stars=1, prompt="Draw 2 counters in the ten frames.", svg=tfn(28, cell=24, per=3, write=True), work=eqs("8 + 2 = {B}", "28 + 2 = {B}"), a="10 · 30"),
+        dict(stars=1, prompt="Draw ones to make the next 10.", svg=_w(b10(64, s=12)), work=eq("64 + {B} = 70"), a="6"),
+        dict(stars=1, prompt="Write the next 10.", work=eqs("27 → {B}", "16 → {B}", "45 → {B}", "81 → {B}"), a="30 · 20 · 50 · 90"),
         dict(stars=2, prompt="Use the number line.", svg=bridge_line(30, 40, unit=40, write=True), work=eq("32 + {B} = 40"), a="8"),
         dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("47 + {S} = 50", "75 + {S} = 80", "18 + {S} = 20", "91 + {S} = 100"), a="3 · 5 · 2 · 9"),
-        dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{S} + 53 = 60", "{S} + 39 = 40", "70 = 64 + {S}", "100 = {S} + 93"), a="7 · 1 · 6 · 7"),
+        dict(stars=2, prompt="Fill in the missing numbers.", work=eqs("{S} + 62 = 70", "{S} + 39 = 40", "80 = 74 + {S}", "100 = {S} + 93"), a="8 · 1 · 6 · 7"),
         dict(stars=3, prompt="Max says: “4 + 6 = 10, so 14 + 6 = 20 and 24 + 6 = 30.” Write 3 more facts like Max.", work=eqs("{B} + 6 = {B}", "{B} + 6 = {B}", "{B} + 6 = {B}"),
              a="e.g. 34 + 6 = 40, 44 + 6 = 50, 54 + 6 = 60"),
         dict(stars=3, prompt="Sam says: “56 + 5 = 60.” Is Sam right?", svg=bridge_line(50, 60, unit=36, write=True), work=yes_no() + eq("56 + {B} = 60"),
@@ -98,7 +105,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, base 10 and bond strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: ten frames, base 10 and ___ + ___ = next 10. Leave the reasoning (★★★) until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>67 + 3 = 70. Shows: ones, bond, next ten.</li><li>7 + 53 = 60, bond for 3 is 7. Shows: missing number in a different place.</li></ul>
-<h4>Show call</h4><p>“Why did we add 7 to 43, 53 and 63?” (They all have 3 ones.)</p>""",
+<h4>Show call</h4><p>Show 22 + ___ = 30, 23 + ___ = 30, 24 + ___ = 30, 25 + ___ = 30. “What do you notice? Why does the missing number go down by 1?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. I need to add ___ to get to the next 10.”</p><h4>Support</h4><p>Ten frames, base 10, a 0 to 100 line and a bonds to 10 strip.</p>""",
 }
@@ -135,7 +142,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="8 + 2 = 10, so 28 + 2 = 30.", ell="Frame: “8 and 2 make 10.”", tier2="Put real counters on the frames.", steps="1. 8 + 2 = 10. 2. 28 has 8 ones. 3. 28 + 2 = 30.",
-        tell="“The yellow counters fill the last frame.”", watch="Writing 210. Response: “2 full frames and 1 more full frame: 30.”"),
+        tell="“Your 2 counters fill the last frame.”", watch="Writing 210. Response: “2 full frames and 1 more full frame: 30.”"),
     _gd(point="Base 10 to 70.", ell="Frame: “The bond to 10 for 4 is 6.”", tier2="Add cubes one at a time to check.", steps="1. Ones: 4. 2. Bond for 4: 6. 3. 64 + 6 = 70.",
         tell="“Look at the ones only.”", watch="Writing 4. Response: “4 is the ones you have. How many more?”"),
     _gd(point="Name the next ten.", ell="Read the arrow as “next ten”.", tier2="Use a hundred square: go to the end of the row.", steps="1. Read the tens. 2. Add 1 ten. 3. Write it: 27 → 30.",
@@ -145,7 +152,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Use the bond, no picture.", ell="Choral: “bond for 7 is 3.”", tier2="Give a bonds to 10 strip.", steps="1. Read the ones. 2. Say its bond to 10. 3. Write it.",
         tell="“The answer is always the bond for the ones.”", watch="91 + 19. Response: “The next ten after 91 is 100.”"),
     _gd(point="★★ Missing number in any place.", ell="Teach “=” as “is the same as”.", tier2="Cover all but one line.", steps="1. Find the 2-digit number. 2. Bond for its ones. 3. Write it.",
-        tell="“Look out: the box can be first, and 70 can be on the left.”", watch="___ + 39 = 40: writing 11. Response: “Bond for 9 is 1.”"),
+        tell="“Look out: the box can be first, and the ten can be on the left.”", watch="___ + 39 = 40: writing 11. Response: “Bond for 9 is 1.”"),
     _gd(point="★★★ The same bond each ten.", ell="Frame: “34 + 6 = 40.”", tier2="Use the hundred square: down one row each time.", steps="1. Max's ones are 4. 2. Keep 4 ones, next ten up: 34, 44, 54. 3. Add 6 each time.",
         tell="“The ones stay 4. The tens go up.”", watch="Writing 35 + 6. Response: “Keep 4 ones.”", reveals="Generalises the bond. Skip if overloaded."),
     _gd(point="★★★ Check with the bond.", ell="Frame: “Sam is wrong. 56 + 4 = 60.”", tier2="Jump on the line.", steps="1. Ones: 6. 2. Bond for 6 is 4. 3. Circle No. 4. Write 4.",

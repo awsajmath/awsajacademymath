@@ -26,9 +26,9 @@ L = dict(
              high=dict(q=f'Which is more money?{choices(["4 pennies", "1 nickel"])}', a="1 nickel (5 cents)", slide="Which is more money: 4 pennies or 1 nickel?")),
         dict(low=dict(q=f'<p class="big">8 + 2 = {SBOX}</p>', a="10", slide="8 + 2 = ___"),
              high=dict(q=f'<p class="big">9 + 5 = {SBOX}</p>', a="14", slide="9 + 5 = ___")),
-        dict(low=dict(q=f'Circle the <b>longer</b> line. <div class="vis">{svg.two_lines(True)}</div>', a="the top line", slide="Circle the longer line."),
+        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a door", "a chair"])}', a="a door", slide="Which is taller: a door or a chair?"),
              high=dict(q=f'Ali is taller than Omar. Sara is taller than Ali. Who is the <b>tallest</b>?{choices(["Ali", "Omar", "Sara"])}', a="Sara", slide="Ali is taller than Omar. Sara is taller than Ali. Who is the tallest?")),
-        dict(low=dict(q=f'A triangle has {SBOX} corners.', a="3", slide="A triangle has ___ corners."),
+        dict(low=dict(q=f'Which shape has <b>4</b> corners?{choices(["a triangle", "a square"])}', a="a square", slide="Which shape has 4 corners: a triangle or a square?"),
              high=dict(q=f'A pentagon has {SBOX} corners.', a="5", slide="A pentagon has ___ corners.")),
     ],
     prereq=[
@@ -74,7 +74,7 @@ L = dict(
         dict(stars=3, prompt="Start at 100. Count on 10. Where do you land?", work=choices([120, 109, 110, 111]), a="110"),
     ],
     exit=[
-        dict(wide=True, prompt="Count on from 98.", svg=trk([98, 99, None, None, None], cell=72, h=60, fs=30), work=eq("98, 99, {B}, {B}, {B}"), a="100, 101, 102"),
+        dict(wide=True, prompt="Count on from 96.", svg=trk([96, 97, None, None, None, None], cell=72, h=60, fs=30), work=eq("96, 97, {B}, {B}, {B}, {B}"), a="98, 99, 100, 101"),
         dict(wide=True, prompt="How many straws? Write the number.", svg=bundles(11, loose=3, s=0.8, per=6), work=eq("The number is {B}."), a="113"),
     ],
 )
@@ -99,8 +99,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 120 chart and bundles on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Tiny and “count on 10” until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>98, 99, 100, 101, 102. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: represents objects with a numeral.</li></ul>
-<h4>Show call</h4><p>“Tiny said 108, 109, 200. What should Tiny say?” (110)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>96, 97, 98, 99, 100, 101. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: represents objects with a numeral.</li></ul>
+<h4>Show call</h4><p>Show 101, 110 and 111. “Which one is one hundred ten? How do you know?” (110: it comes after 109 on the 120 chart.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I start at ___. I count on: ___, ___, ___.” “___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>A 120 chart, bundles of straws and number tracks. EE access: count on in 1s with a track; match a set of up to 10 objects to its numeral.</p>""",
 }
@@ -155,7 +155,7 @@ for p, g in zip(L["youdo"], [
         tell="“Do not count 100. Start counting at 101.”", watch="Circling 109 or 111. Response: “Count again, one finger each.”", reveals="Counts on a set number. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Count on across 100.", reveals="100, 101, 102. Students who write 910 or 1001 need tomorrow's practice.", ell="Read aloud.",
+    _gd(point="Count on across 100.", reveals="98, 99, 100, 101. Students who write 910 or 1001 need tomorrow's practice.", ell="Read aloud.",
         tier2="Read aloud; allow the track only.", watch="Writing 910. Note it; do not correct during the exit ticket."),
     _gd(point="Represent objects with a numeral.", reveals="113. Counts tens past 100 and writes the numeral.", ell="Read aloud; point to bundles and straws.",
         tier2="EE access: count the 3 loose straws and match the numeral.", watch="Writing 1103 or 23. Note it for tomorrow."),
