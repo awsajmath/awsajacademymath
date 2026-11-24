@@ -15,7 +15,7 @@ FACE = "#4f97dd"
 
 def clue(lines):
     """the feely bag with a speech bubble clue."""
-    return side(feely(170), speech("", w=300, fs=26, lines=lines), gap=10, valign="bottom")
+    return side(feely(170), speech("", w=max(280, 15 * max(len(t) for t in lines)), fs=26, lines=lines), gap=10, valign="bottom")
 
 
 def printed(kind, face, col="blue"):

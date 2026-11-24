@@ -524,11 +524,44 @@ def _print(M, level, t, pages, fc, pdf_path):
     sizes = _picture_sizes(doc)
     if sizes:
         doc = _render(_final_html(M, pages, level, t, heights, sizes), fc)
+    try: _save_html(_final_html(M, pages, level, t, heights, sizes or None), pdf_path)
+    except Exception as e: print('  sheet html not saved:', type(e).__name__, e, file=sys.stderr)
     rep = _report(doc, level); rep['p1'] = t
     if len(doc.pages) != len(pages):              # a page broke in two: count it as overflow on the planned page
         rep['overflow'] = sorted(set(rep['overflow']) | {len(pages)})
     doc.write_pdf(pdf_path)
     return rep
+
+
+_FONT_URI = {}
+
+
+def _save_html(html, pdf_path):
+    """Teacher: every PDF is also kept as HTML beside it (sheet.pdf -> sheet.html, extra.pdf -> extra.html), so it is
+    easy to update later. It opens in a normal browser: pictures are copied to img/ beside it, fonts are embedded,
+    and the A4 @page rules stay, so Print -> Save as PDF gives the same pages."""
+    import base64, shutil
+    d = os.path.dirname(os.path.abspath(pdf_path))
+    def font(m):
+        path = unquote(urlparse(m.group(1)).path) if m.group(1).startswith('file:') else m.group(1)
+        if path not in _FONT_URI:
+            try: _FONT_URI[path] = 'data:font/woff;base64,' + base64.b64encode(open(path, 'rb').read()).decode()
+            except OSError: _FONT_URI[path] = m.group(1)
+        return f"url('{_FONT_URI[path]}')"
+    html = re.sub(r"url\('?(file://[^')]+\.woff2?)'?\)", font, html)
+    def img(m):
+        src = m.group(1)
+        path = unquote(urlparse(src).path) if src.startswith('file:') else os.path.join(B, src)
+        if not os.path.exists(path): return m.group(0)
+        os.makedirs(os.path.join(d, 'img'), exist_ok=True)
+        dst = os.path.join(d, 'img', os.path.basename(path))
+        if not os.path.exists(dst): shutil.copy(path, dst)
+        return f'src="img/{os.path.basename(path)}"'
+    html = re.sub(r'src="((?:file://)?[^"]+\.(?:png|jpe?g|gif|svg))"', img, html)
+    screen = ('<style>@media screen { body { background: #888; } .page { background: #fff; margin: 6mm auto; '
+              'position: relative; width: 210mm; height: 296.5mm; box-shadow: 0 1px 6px rgba(0,0,0,.4); } }</style>')
+    html = html.replace('</head>', screen + '</head>', 1)
+    open(os.path.splitext(pdf_path)[0] + '.html', 'w', encoding='utf-8').write(html)
 
 
 def build_pdf(L, pdf_path, extra_path=None):
