@@ -110,7 +110,7 @@ L = dict(
         dict(stars=3, prompt="Tiny knows this fact. Use it to convert.", svg=bubble("Tiny", [M(4, 5, 8), "=", (37, 8)], fs=30),
              work=f'{row(xeq([M(4, 4, 8), "=", (None, 8)], fs=32, write=True), xeq([M(5, 5, 8), "=", (None, 8)], fs=32, write=True), gap=40)}',
              a="4 4/8 = 36/8 (1 less eighth). 5 5/8 = 45/8 (1 more whole = 8 more eighths)."),
-        dict(stars=3, prompt="What could the missing number be? Write an improper fraction. Tip: convert both mixed numbers first.",
+        dict(stars=3, prompt="Find a missing improper fraction. Convert both mixed numbers first.",
              svg=xeq([M(3, 5, 7), "&lt;", (None, 7), "&lt;", M(5, 2, 7)], fs=34, write=True),
              a="3 5/7 = 26/7 and 5 2/7 = 37/7, so any of 27/7 to 36/7, e.g. 30/7"),
     ],
