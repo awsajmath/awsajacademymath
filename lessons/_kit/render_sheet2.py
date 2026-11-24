@@ -280,6 +280,16 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
 .exitblk.exsm { --k: .88; }
+
+/* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
+.qtxt { flex: none; }
+.checkrow .cell:not(.calcA) { display: flex; flex-direction: column; }
+.checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
+.checkrow .cell .vis > img, .checkrow .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.cell > p.choices { flex: none; }
+/* choice boxes: at least the grade's box height, landscape (1.5 x as wide as tall) */
+.choices .ch, .pick { display: inline-block; min-height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); box-sizing: border-box;
+  line-height: calc(var(--ah) * var(--k) - 1mm); text-align: center; vertical-align: middle; }
 /* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
 .chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
 .chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
@@ -456,6 +466,64 @@ def calc_parts(p):
     return None
 
 
+# ---------- every cell is a flex column (teacher, 24 Nov): stem at the top, then the picture area grows to fill the cell.
+# Loose words and inline tags at the top level of a cell become one block (.qtxt), so a flex column never breaks a
+# sentence into one line per word or per <b>.
+_INLINE = {'b', 'i', 'em', 'strong', 'sup', 'sub', 'small', 'br', 'u', 'a', 'span'}
+_KEEP = re.compile(r'<span class="(?:num|dtag|stars|prompt)\b')
+_TAG = re.compile(r'<(/?)([a-zA-Z][\w-]*)\b[^>]*?(/?)>')
+
+
+def _children(inner):
+    """split html into top-level pieces: (kind, html) with kind 'inline' or 'block'."""
+    out, i, n = [], 0, len(inner)
+    while i < n:
+        if inner[i] != '<':
+            j = inner.find('<', i); j = n if j < 0 else j
+            out.append(('inline', inner[i:j])); i = j; continue
+        m = _TAG.match(inner, i)
+        if not m: out.append(('inline', inner[i])); i += 1; continue
+        name = m.group(2).lower()
+        if m.group(1) or m.group(3) or name in ('br', 'img', 'input'):
+            out.append(('inline' if name in _INLINE else 'block', m.group(0))); i = m.end(); continue
+        depth, j = 0, i                                   # find the matching close tag
+        for t in _TAG.finditer(inner, i):
+            if t.group(2).lower() != name or t.group(3): continue
+            depth += -1 if t.group(1) else 1
+            if depth == 0: j = t.end(); break
+        else: j = n
+        piece = inner[i:j]
+        kind = 'keep' if _KEEP.match(piece) else ('inline' if name in _INLINE and 'display:block' not in m.group(0) else 'block')
+        out.append((kind, piece)); i = j
+    return out
+
+
+def flexcells(html):
+    """wrap the loose inline content at the top level of every problem cell in <div class="qtxt">."""
+    out, pos = [], 0
+    for m in re.finditer(r'<div\b[^>]*class="[^"]*\bcell\b[^"]*"[^>]*>', html):
+        if m.start() < pos: continue
+        depth, end = 0, None
+        for t in re.finditer(r'<div\b[^>]*>|</div>', html[m.start():]):
+            depth += -1 if t.group() == '</div>' else 1
+            if depth == 0: end = m.start() + t.start(); break
+        if end is None: continue
+        inner = html[m.end():end]
+        parts, buf, new = _children(inner), [], []
+        def flush():
+            t = ''.join(buf)
+            if t.strip(): new.append(f'<div class="qtxt">{t.strip()}</div>')
+            elif t: new.append(t)
+            buf.clear()
+        for kind, piece in parts:
+            if kind == 'inline': buf.append(piece)
+            else: flush(); new.append(piece)
+        flush()
+        out.append(html[pos:m.end()] + ''.join(new)); pos = end
+    out.append(html[pos:])
+    return ''.join(out)
+
+
 def _head(html):
     """Keep the number badge, stars and question on one line (cells are flex columns)."""
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
@@ -508,6 +576,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
+        inner = flexcells(inner)
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):

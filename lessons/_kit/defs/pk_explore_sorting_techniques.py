@@ -5,28 +5,11 @@ small; explore a tray of buttons), the step page (key questions, sentence stems,
 buttons more than one way, pasta shapes, children sort themselves, small-world animals sorted many ways) and its Guide D
 teaching guide. All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_b1 import (one, choose, frame, side, stack, row, hoop, mixed, _w, V, RED, BLU, YEL, GRN, PUR, BRN)
+from defs._pk_b1 import (btns, btngrid, one, choose, frame, side, stack, row, hoop, mixed, _w, V, RED, BLU, YEL, GRN, PUR, BRN)
 from defs._pk_a import pkpic
 import svg
 
 B = "btn_"
-
-
-def btns(spec, s=70, gap=18):
-    """a row of buttons; spec = [(shape+holes, color, size factor)]."""
-    body, x = "", 4
-    H = s * max(f for _, _, f in spec)
-    for k, c, f in spec:
-        w = s * f
-        body += pkpic(B + k, x + w / 2, 4 + H - w / 2, w, c)
-        x += w + gap
-    return svg._svg(x - gap + 4, H + 8, body)
-
-
-def btngrid(spec, per=3, s=92, gap=30):
-    """buttons in rows of `per` (bigger and squarer than one long row)."""
-    rows = [spec[i:i + per] for i in range(0, len(spec), per)]
-    return stack(*[btns(r, s=s, gap=gap) for r in rows], gap=gap)
 
 
 def hoops_btns(a, b, s=64, w=250, h=150):

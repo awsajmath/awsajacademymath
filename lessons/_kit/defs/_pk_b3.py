@@ -164,7 +164,7 @@ def act(what, night=False, s=180, sky=True):
     if sky:
         body += (_moon(W * 0.82, H * 0.2, s * 0.08) + _star(W * 0.16, H * 0.16, s * 0.04) + _star(W * 0.3, H * 0.3, s * 0.03)) if night else _sun(W * 0.84, H * 0.18, s * 0.07)
     body += f'<rect x="{W*0.07}" y="{H*0.3}" width="{W*0.72}" height="{H*0.64}" rx="12" fill="white" opacity="0.94"/>' if sky else ""
-    body += ACTS[what](W * 0.43, H * 0.64, s * 0.6)
+    body += ACTS[what](W * 0.43, H * 0.64, s * 0.6) if sky else ACTS[what](W * 0.5, H * 0.56, s * 0.78)
     return svg._svg(W, H, body)
 
 

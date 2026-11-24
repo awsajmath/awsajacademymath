@@ -29,7 +29,7 @@ L = dict(
     warm_domains=["Number", "Mass", "Number", "Pattern"],
     warm=[],
     prereq=[
-        dict(q=f'How many stones fill the jug? Circle the number.{V(side(jug(4, "stone", per=1, us=90, w=150, h=230), numcards([3, 4, 5], w=60, h=72, fs=48, gap=14, write=False), gap=30))}',
+        dict(q=f'How many stones fill the jug? Circle the number.{V(side(jug(4, "stone", per=2, us=64, w=150, h=130), numcards([3, 4, 5], w=60, h=72, fs=48, gap=14, write=False), gap=30))}',
              a="4", slide="How many stones fill the jug? Circle the number."),
         dict(q=f'Count the cups. How many?{V(cups(3, s=1.5, gap=24))}', a="3", slide="Count the cups. How many?"),
     ],

@@ -403,3 +403,20 @@ def bigsmall(kind, big=130, small=60, gap=40, order="bs", col=None):
 
 def lines_note():
     return "Children draw a line from each dot to the matching dot."
+
+
+def btns(spec, s=70, gap=18):
+    """a row of buttons; spec = [(shape+holes, color, size factor)]."""
+    body, x = "", 4
+    H = s * max(f for _, _, f in spec)
+    for k, c, f in spec:
+        w = s * f
+        body += pkpic("btn_" + k, x + w / 2, 4 + H - w / 2, w, c)
+        x += w + gap
+    return svg._svg(x - gap + 4, H + 8, body)
+
+
+def btngrid(spec, per=3, s=92, gap=30):
+    """buttons in rows of `per` (bigger and squarer than one long row)."""
+    rows = [spec[i:i + per] for i in range(0, len(spec), per)]
+    return stack(*[btns(r, s=s, gap=gap) for r in rows], gap=gap)
