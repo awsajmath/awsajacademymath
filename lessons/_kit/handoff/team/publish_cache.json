@@ -2281,5 +2281,13 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-24 23:44"
+ },
+ "G1_Count_edges_on_3D_shapes": {
+  "hash": "be58234acec8541b0371c29b295b6051a00d583e9156c4673c0b4f67fec93e29",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:47"
  }
 }

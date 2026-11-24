@@ -2615,6 +2615,17 @@
    "ccss": "4.NF.C.6, 5.NBT.A.3"
   },
   {
+   "id": "G4_Translation",
+   "grade": "G4",
+   "title": "Translation",
+   "path": "lessons/g4-translation/",
+   "sheet": "lessons/g4-translation/sheet.pdf",
+   "extra": "lessons/g4-translation/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 3",
+   "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
    "id": "G4_Understand_and_use_degrees",
    "grade": "G4",
    "title": "Understand and use degrees",
