@@ -81,8 +81,13 @@ def render(L):
     # student sheet: planned A4 pages, always full, 4 pages (5 only when needed), printed by Chrome
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
+    if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
+        t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../_kit/fonts/')
+        open(os.path.join(out, 'sheet.html'), 'w', encoding='utf-8').write(t)
+        lesson['sheet'] = 'sheet.html'
     print('  sheet:', rep['pages'], 'pages', '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
     ip = os.path.join(out, 'index.html'); t = open(ip, encoding='utf-8').read()
+    if rep.get('draft'): t = t.replace('"sheet": "sheet.pdf"', '"sheet": "sheet.html"', 1)
     if rep.get('youdoPage'):                     # the You Do slide names the sheet page where You Do starts
         t = t.replace('Turn to page 3.', f'Turn to page {rep["youdoPage"]}.')
     # sheet view: the Guide D panel follows the problem on screen (positions from the printed sheet + each problem's note)
@@ -98,7 +103,7 @@ def render(L):
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
     open(ip, 'w', encoding='utf-8').write(t)
     return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
-            'sheet': 'lessons/' + slug(L) + '/sheet.pdf', 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+            'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'), 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
 
 
 if __name__ == '__main__':

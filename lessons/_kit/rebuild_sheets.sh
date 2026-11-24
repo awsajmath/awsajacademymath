@@ -9,5 +9,5 @@ cd "$(dirname "$0")"
 python3 render_site.py "$@"
 python3 patch_site_lessons.py ../../index.html ../index.json
 cd ../..
-rm -f lessons/*/sheet-draft.html lessons/draft-check.html
+rm -f lessons/*/sheet-draft.html lessons/*/sheet.html lessons/draft-check.html
 echo "Done. Changed files:"; git status --short | head -40

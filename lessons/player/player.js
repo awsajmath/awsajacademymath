@@ -420,6 +420,10 @@
     if (sheetLoaded) return; sheetLoaded = true;
     const box = $('sheet');
     if (!L.sheet) { box.innerHTML = '<div class="sheetmsg">This lesson has no student sheet yet.</div>'; return; }
+    if (/\.html?$/i.test(L.sheet)) {
+      try { await loadHtmlSheet(box); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
+      return;
+    }
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     try {
@@ -445,6 +449,44 @@
       box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`;
     }
   }
+  // A sheet still waiting for its PDF is a web page (sheet.html, laid out by its own script). Each of its A4 pages is shown
+  // in its own frame, with an ink canvas on top, so the pens, page count and Print work as they do for a PDF.
+  async function loadHtmlSheet(box) {
+    box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    const fr = document.createElement('iframe');
+    fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
+    fr.src = L.sheet; document.body.appendChild(fr);
+    await new Promise((ok, no) => { fr.onload = ok; fr.onerror = () => no(new Error('not found')); });
+    const w = fr.contentWindow, d = fr.contentDocument;
+    for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
+    const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
+    if (!pages.length) { fr.remove(); throw new Error('no pages'); }
+    const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
+    const base = new URL(L.sheet, location.href).href, lvl = d.body.dataset.level || '';
+    const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
+    box.innerHTML = '';
+    pages.forEach((pg, i) => {
+      const el = document.createElement('div'); el.className = 'spage hpage';
+      el.innerHTML = `<span class="plabel">Page ${i + 1} of ${pages.length}</span>`;
+      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
+      f.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body data-level="${lvl}">${pg.outerHTML}</body></html>`;
+      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
+      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
+      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') };
+      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
+      redrawSheetPage(i);
+    });
+    fr.remove(); fitHtmlPages(); updateSheetCount();
+  }
+  function fitHtmlPages() {
+    document.querySelectorAll('.hpage').forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; });
+  }
+  window.addEventListener('resize', fitHtmlPages);
+  window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
+  window.addEventListener('afterprint', fitHtmlPages);
+  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').textContent = '↗ Open sheet'; }
   function setMode(m) {
     closePop(true); mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
