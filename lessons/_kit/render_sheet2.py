@@ -734,7 +734,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{L["title"]}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
     foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):

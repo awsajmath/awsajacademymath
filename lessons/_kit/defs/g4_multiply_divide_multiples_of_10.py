@@ -8,6 +8,7 @@ from defs._cc_b4 import (counters, calc_frames as CF, xeq, frame, finish, sheet_
 from defs._g4_fractions_b import fbars, R
 
 MC = lambda c, r: {"k": "multchart", "col": c, "row": r}
+TT = lambda a, b: f'<p class="big">{a} tens × {b} tens</p>' + CF("= {B} hundreds")   # the place line, large type
 CT = lambda n, cols=("Th", "H", "T", "O"): {"k": "pvchart", "cols": list(cols), "digits": n}
 
 L = dict(
@@ -22,7 +23,7 @@ L = dict(
     warm4=[
         dict(q='<p class="big">56 ÷ 8 =</p>', a="7", slide="56 ÷ 8 = ___", strand="Divide", when="fluency", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["45,099", "o", "45,909"], fs=36)}</div>', a="45,099 &lt; 45,909",
-             slide="Write <, > or =: 45,099 ___ 45,909", strand="Place value", when="last month"),
+             slide="Write <, > or =.", strand="Place value", when="last month"),
         dict(q='<p class="big">60,000 − 23,450 =</p>', a="36,550", slide="60,000 − 23,450 = ___", strand="Add and subtract", when="last week", calc=True),
         dict(q=f'Find 3/8 + 4/8.<div class="vis">{fbars([R(8, 3), R(8, 4, fill="#f6b26b")], unit=240, h=36, fs=26)}</div><p class="frame">{BOX}</p>',
              a="7/8", slide="Find 3/8 + 4/8.", strand="Fractions", when="last term"),
@@ -40,34 +41,34 @@ L = dict(
         stem="___ × ___ = ___, so ___ × ___ tens = ___ tens.",
     ),
     ido=[
-        dict(prompt="Find 3 × 40.", svg=counters(3, 4, 10, r=24),
+        dict(prompt="Find 3 × 40.", svg=counters(3, 4, 10, r=24, cols=2),
              work=CF("3 × 4 = {B}", "3 × 4 tens = {B} tens", "3 × 40 = {B}"), a="12; 12 tens; 120"),
-        dict(prompt="Find 90 × 50.", work=CF("9 × 5 = {B}", "9 tens × 5 tens = {B} hundreds", "90 × 50 = {B}"), a="45; 45 hundreds; 4,500"),
+        dict(prompt="Find 90 × 50.", work=CF("9 × 5 = {B}") + TT(9, 5) + CF("90 × 50 = {B}"), a="45; 45 hundreds; 4,500"),
         dict(prompt="Find 300 ÷ 30.", work=CF("300 = 30 tens", "30 = 3 tens", "30 tens ÷ 3 tens = {B}", "300 ÷ 30 = {B}"), a="10; 10"),
     ],
     wedo=[
-        dict(prompt="Find 4 × 60.", svg=counters(4, 6, 10, r=22, cols=3),
+        dict(prompt="Find 4 × 60.", svg=counters(4, 6, 10, r=22, cols=2),
              work=CF("4 × 6 = {B}", "4 × 6 tens = {B} tens", "4 × 60 = {B}"), a="24; 24 tens; 240"),
-        dict(prompt="Find 70 × 80.", work=CF("7 × 8 = {B}", "7 tens × 8 tens = {B} hundreds", "70 × 80 = {B}"), a="56; 56 hundreds; 5,600"),
+        dict(prompt="Find 70 × 80.", work=CF("7 × 8 = {B}") + TT(7, 8) + CF("70 × 80 = {B}"), a="56; 56 hundreds; 5,600"),
         dict(prompt="Find 2,400 ÷ 6.", work=CF("24 ÷ 6 = {B}", "24 hundreds ÷ 6 = {B} hundreds", "2,400 ÷ 6 = {B}"), a="4; 4 hundreds; 400"),
-        dict(prompt="Tiny says 50 × 40 = 200. Is Tiny right?",
-             work=choices(["Yes", "No"]) + CF("5 tens × 4 tens = {B} hundreds", "50 × 40 = {B}"), a="No. 20 hundreds = 2,000."),
+        dict(prompt="Tiny says 50 × 40 = 200. Is Tiny right? Circle Yes or No.",
+             work=choices(["Yes", "No"]) + TT(5, 4) + CF("50 × 40 = {B}"), a="No. 20 hundreds = 2,000."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 3 × 20.", svg=counters(3, 2, 10, r=26),
              work=CF("3 × 2 tens = {B} tens", "3 × 20 = {B}"), a="6 tens; 60"),
         dict(stars=1, prompt="Find 60 × 4.", work=CF("6 × 4 = {B}", "6 tens × 4 = {B} tens", "60 × 4 = {B}"), a="24; 24 tens; 240"),
         dict(stars=1, prompt="Find 80 ÷ 4.", work=CF("8 ÷ 4 = {B}", "8 tens ÷ 4 = {B} tens", "80 ÷ 4 = {B}"), a="2; 2 tens; 20"),
-        dict(stars=2, prompt="Find 40 × 30.", work=CF("4 × 3 = {B}", "4 tens × 3 tens = {B} hundreds", "40 × 30 = {B}"), a="12; 12 hundreds; 1,200"),
+        dict(stars=2, prompt="Find 40 × 30.", work=CF("4 × 3 = {B}") + TT(4, 3) + CF("40 × 30 = {B}"), a="12; 12 hundreds; 1,200"),
         dict(stars=2, prompt="Find 3,500 ÷ 7.", work=CF("35 ÷ 7 = {B}", "35 hundreds ÷ 7 = {B} hundreds", "3,500 ÷ 7 = {B}"), a="5; 5 hundreds; 500"),
-        dict(stars=2, prompt="Find 50 × 60.", work=CF("5 × 6 = {B}", "5 tens × 6 tens = {B} hundreds", "50 × 60 = {B}"), a="30; 30 hundreds; 3,000"),
+        dict(stars=2, prompt="Find 50 × 60.", work=CF("5 × 6 = {B}") + TT(5, 6) + CF("50 × 60 = {B}"), a="30; 30 hundreds; 3,000"),
         dict(stars=3, prompt="Find 4,800 ÷ 80.", work=CF("48 ÷ 8 = {B}", "480 tens ÷ 8 tens = {B}", "4,800 ÷ 80 = {B}"), a="6; 60; 60"),
-        dict(stars=3, prompt="There are 30 boxes. Each box has 40 pens. Find how many pens.",
+        dict(stars=3, multistep=False, prompt="There are 30 boxes. Each box has 40 pens. Find how many pens.",
              work=CF("3 × 4 = {B}", "30 × 40 = {B} pens"), a="12; 1,200 pens"),
     ],
     exit=[
-        dict(wide=True, prompt="Find 70 × 60.", work=CF("7 × 6 = {B}", "7 tens × 6 tens = {B} hundreds", "70 × 60 = {B}"), a="42; 42 hundreds; 4,200"),
-        dict(wide=True, prompt="Find 5,400 ÷ 90.", work=CF("54 ÷ 9 = {B}", "540 tens ÷ 9 tens = {B}", "5,400 ÷ 90 = {B}"), a="6; 60; 60"),
+        dict(prompt="Find 70 × 60.", work=CF("7 × 6 = {B}") + TT(7, 6) + CF("70 × 60 = {B}"), a="42; 42 hundreds; 4,200"),
+        dict(prompt="Find 5,400 ÷ 90.", work=CF("54 ÷ 9 = {B}", "540 tens ÷ 9 tens = {B}", "5,400 ÷ 90 = {B}"), a="6; 60; 60"),
     ],
 )
 
@@ -105,13 +106,13 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We find 6 × 7.", point="A basic fact: 42.", steps=["Find column 6.", "Go down to row 7.", "Read 42."],
+        dict(intro="We find 6 × 7.", point="6 × 7 is 6 groups of 7. The chart shows the total: 42. We use this fact again for 60 × 70.", steps=["Find column 6.", "Go down to row 7.", "Read 42."],
              ell="Frame: “6 × 7 = ___.”", tier2="Multiplication chart: read down the column.",
              watch="Writing 48. Response: “Count in 6s: 6, 12 ... 42.”", tools=[MC(6, 7)]),
         dict(intro="We find 10 × 45.", point="Each digit moves one place to the left: 450.", steps=["4 tens become 4 hundreds.", "5 ones become 5 tens.", "Write 450."],
              ell="Frame: “10 × 45 = ___.”", tier2="Place value chart with counters.",
              watch="Writing 4,500. Response: “× 10 is one place.”", tools=[CT(450, ("H", "T", "O"))]),
-        dict(intro="We find 36 ÷ 4.", point="The inverse fact: 4 × 9 = 36.", steps=["Think: 4 × ___ = 36.", "4 × 9 = 36.", "Write 9."],
+        dict(intro="We find 36 ÷ 4.", point="Divide is the inverse of multiply: 36 shared into 4 equal groups is 9 each, because 4 × 9 = 36.", steps=["Think: 4 × ___ = 36.", "4 × 9 = 36.", "Write 9."],
              ell="Frame: “36 ÷ 4 = ___ because 4 × ___ = 36.”", tier2="Count in 4s to 36 on the chart.",
              watch="Writing 8. Response: “Check: 4 × 8 = 32.”", tools=[MC(4, 9)],
              stuck="Gate: if facts are slow, keep the chart out all lesson."),
@@ -127,7 +128,7 @@ finish(L, {
              say="“Tens times tens is hundreds.”", student="“9 tens × 5 tens = 45 hundreds = 4,500.”",
              ell="Frame: “___ tens × ___ tens = ___ hundreds.”", tier2="Show 10 × 10 = 100 first: 1 ten × 1 ten = 1 hundred.",
              watch="Writing 450. Response: “Tens times tens. What place?”", tools=[MC(9, 5), CT(4500)]),
-        dict(intro="We find 300 ÷ 30.", point="30 tens ÷ 3 tens = 10.",
+        dict(intro="We find 300 ÷ 30.", point="300 is 30 tens and 30 is 3 tens. 10 groups of 3 tens make 30 tens, so 300 ÷ 30 = 10, the same as 30 ÷ 3.",
              steps=["300 is 30 tens.", "30 is 3 tens.", "30 tens ÷ 3 tens = 10."],
              say="“How many groups of 3 tens in 30 tens?”", student="“300 ÷ 30 = 10.”",
              ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Count in 30s: 30, 60 ... 300. 10 jumps.",
@@ -168,7 +169,7 @@ finish(L, {
         dict(intro="Find 50 × 60.", point="5 × 6 = 30; 30 hundreds = 3,000.", steps=["1. Basic fact: 5 × 6 = 30.", "2. 30 hundreds.", "3. Write 3,000."],
              tell="“The fact ends in 0. Keep it.”", ell="Frame: “5 tens × 6 tens = ___ hundreds.”", tier2="Place value chart: 30 hundreds.",
              watch="Writing 300. Response: “30 hundreds is 3,000.”", tools=[MC(5, 6), CT(3000)]),
-        dict(intro="Find 4,800 ÷ 80.", point="480 tens ÷ 8 tens = 60.", steps=["1. Basic fact: 48 ÷ 8 = 6.", "2. 480 tens ÷ 8 tens = 60.", "3. Write 60."],
+        dict(intro="Find 4,800 ÷ 80.", point="4,800 is 480 tens and 80 is 8 tens. 480 ÷ 8 = 60, so 60 groups of 80 make 4,800.", steps=["1. Basic fact: 48 ÷ 8 = 6.", "2. 480 tens ÷ 8 tens = 60.", "3. Write 60."],
              tell="“Make both numbers tens.”", ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Count in 80s: 80, 160 ... check 60 × 80.",
              watch="Writing 6 or 600. Response: “Check: 60 × 80 = 4,800.”", tools=[MC(8, 6)], reveals="Divides tens by tens."),
         dict(intro="Find how many pens in 30 boxes of 40.", point="30 × 40 = 1,200 pens.", steps=["1. Multiply: 30 × 40.", "2. Basic fact: 3 × 4 = 12.", "3. 12 hundreds = 1,200."],
@@ -177,9 +178,9 @@ finish(L, {
              reveals="Uses the method in a word problem."),
     ],
     "exit": [
-        dict(intro="Find 70 × 60.", point="42 hundreds = 4,200.", ell="Read aloud. Frame: “___ tens × ___ tens = ___ hundreds.”", tier2="Allow a multiplication chart.",
+        dict(intro="Find 70 × 60.", point="7 tens × 6 tens = 42 hundreds, because 1 ten × 1 ten = 1 hundred. 42 hundreds = 4,200.", ell="Read aloud. Frame: “___ tens × ___ tens = ___ hundreds.”", tier2="Allow a multiplication chart.",
              watch="Writing 420. Response: “Tens × tens.”", reveals="Tens × tens = hundreds.", tools=[MC(7, 6)]),
-        dict(intro="Find 5,400 ÷ 90.", point="540 tens ÷ 9 tens = 60.", ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Allow a multiplication chart.",
+        dict(intro="Find 5,400 ÷ 90.", point="5,400 is 540 tens and 90 is 9 tens. 60 groups of 9 tens make 540 tens, so 5,400 ÷ 90 = 60.", ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Allow a multiplication chart.",
              watch="Writing 6 or 600. Response: “Check: 60 × 90.”", reveals="Divides with basic facts.", tools=[MC(9, 6)]),
     ],
 })

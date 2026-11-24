@@ -262,7 +262,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
 
     # ---- centering: answer lines and pictures
     def ref_box(anc, el):
-        """the box an answer line or picture should be centered in: .pwork / .vis of a wide problem, else the cell."""
+        """the box an answer line or picture should be centered in: .pwork / .mleft (multi-step problem beside its work grid) / .vis of a wide problem, else the cell."""
         chain = list(anc)
         for a in reversed(chain):
             c = _cls(a)

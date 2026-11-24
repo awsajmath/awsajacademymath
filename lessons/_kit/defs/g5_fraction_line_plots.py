@@ -70,7 +70,7 @@ L = dict(
     warm4=[
         dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Count the cubes.<div class="vis">{cubes([(0, 0, 0, 4, 2, 2, "A")], s=30)}</div><p class="frame">{BOX} cubes</p>',
-             a="16 cubes", slide="Count the cubes. The prism is 4 cubes long, 2 wide, 2 tall.", strand="Volume", when="last week", calc=False),
+             a="16 cubes", slide="Count the cubes.", strand="Volume", when="last week", calc=False),
         dict(q=f'<p class="big">3 ÷ 1/4 = {SBOX}</p>', a="12", slide="3 ÷ 1/4 = ___", strand="Fractions", when="last month", calc=True),
         dict(q=f'<p class="big">1,248 ÷ 4 = {SBOX}</p>', a="312", slide="1,248 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
     ],
@@ -118,10 +118,10 @@ L = dict(
              work=frame(f'{BOX} kg'), a="4 × ½ = 2 kg"),
         dict(stars=2, prompt="Find how many more ribbons are ⅜ inch than ⅛ inch.",
              svg=fplot(0, 1, 8, D_y6, what="Ribbon length", unit="inches", fixed=True), work=frame(f'{BOX} more'), a="4 − 2 = 2 more"),
-        dict(stars=3, prompt="Find the total water in all 6 cups.", svg=fplot(0, 1, 4, D_y7, what="Water in cups", unit="liters"),
+        dict(stars=3, multistep=True, prompt="Find the total water in all 6 cups.", svg=fplot(0, 1, 4, D_y7, ppu=56, rows=6, what="Water in cups", unit="liters"),
              work=frame(f'{BOX} liters'), a="¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters"),
-        dict(stars=3, prompt="1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.",
-             svg=fplot(0, 1, 4, D_y8, what="Water in beakers", unit="liters"), work=frame(f'{BOX} liter'),
+        dict(stars=3, multistep=True, prompt="1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.",
+             svg=fplot(0, 1, 4, D_y8, ppu=56, rows=6, what="Water in beakers", unit="liters"), work=frame(f'{BOX} liter'),
              a="Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½ liter in each beaker."),
     ],
     exit=[
@@ -157,7 +157,7 @@ L["guide"] = {
                          "Fraction bars (halves, quarters, eighths), a sticky note to cover the other columns, colored pencils."),
 }
 L["warm_guide"] = warm_guide(["multiply", "volume", "fractions", "divide"],
-                             "Allow a times table square for boxes 1 and 4. Box 2: “1 layer, then the layers”. Box 3: “How many 1/4s in 3? 4 in each whole.”")
+                             "Allow a times table square for boxes 1 and 4. Box 2: “1 layer, then the layers”. Box 3: “How many quarters in 3? 4 in each whole.”")
 L["learn_guide"] = _gd(
     intro="In this lesson we will make line plots with fractions and use them to answer questions.",
     point="Each X is one piece of data; the fraction under it is its measure.",
@@ -224,7 +224,7 @@ finish(L, {
              steps=["1. Find 1 on the line.", "2. Count the X's above 1."],
              tell="“One X is one strip. Count the X's above 1.”", ell="Frame: “There are ___ X's above 1.”",
              tier2="Cover the other columns.", watch="Writing 1. Response: “That is the length. How many X's?”", tools=[NL(0, 2, 2, [1])]),
-        dict(intro="Count all the X's.", point="★ each X is one day: 7.",
+        dict(intro="Count all the X's.", point="★ Each X is one day of data, so the number of X's is the number of days: 7.",
              steps=["1. Touch each X once.", "2. Count all the X's."],
              tell="“Count every X on the plot. Touch each one once.”", ell="Frame: “There are ___ X's, so ___ days.”",
              tier2="Cross off each X as you count it.", watch="Counting the ticks (5). Response: “Count the X's, not the marks on the line.”",
@@ -233,12 +233,12 @@ finish(L, {
              steps=["1. Read a card.", "2. Find it on the line.", "3. Draw an X. Cross off the card.", "4. Check: 6 cards, 6 X's."],
              tell="“Stack the X's in a column. Do not put them between the marks.”", ell="Frame: “I draw an X above ___.”",
              tier2="X stickers.", watch="Putting 1½ at 1. Response: “Find 1, then half a step more.”", tools=[NL(0, 2, 2, D_y3)]),
-        dict(intro="Find the difference between the longest and shortest shells.", point="★★ 1¾ − ¾ = 1 inch.",
+        dict(intro="Find the difference between the longest and shortest shells.", point="★★ The longest shell is the X furthest right (1¾), the shortest is furthest left (¾); the difference is 1¾ − ¾ = 1 inch.",
              steps=["1. Longest: the X furthest right.", "2. Shortest: the X furthest left.", "3. Subtract."],
              tell="“Look at the ends of the data. Subtract the fractions.”", ell="Frame: “The difference is ___ − ___ = ___.”",
-             tier2="Count quarter steps from ¾ to 1¾: 4 quarters.", watch="Writing 2 (1¾ + ¼?). Response: “Count the steps between them.”",
+             tier2="Count quarter steps from ¾ to 1¾: 4 quarters.", watch="Writing 2½ (adding 1¾ + ¾). Response: “Difference means subtract. Count the quarter steps from ¾ to 1¾.”",
              tools=[NL(0, 2, 4, [TQ, "1 3/4"])]),
-        dict(intro="Find the total flour in the ½-kg bags.", point="★★ 4 × ½ = 2 kg.",
+        dict(intro="Find the total flour in the ½-kg bags.", point="★★ Each X is one bag of ½ kg, so 4 bags are 4 × ½ = 4 halves = 2 kg.",
              steps=["1. Count the X's above ½: 4.", "2. Multiply: 4 × ½.", "3. 4/2 = 2 kg."],
              tell="“Each X is one bag of ½ kg.”", ell="Frame: “The total is ___ × ½ = ___ kg.”",
              tier2="Shade 4 halves on fraction bars.", watch="Writing 4 kg. Response: “Each bag is ½ kg, not 1 kg.”", tools=[FB(2, 4, "4 halves")]),
