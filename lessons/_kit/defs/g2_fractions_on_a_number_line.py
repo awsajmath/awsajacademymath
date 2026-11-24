@@ -1,0 +1,201 @@
+"""G2 · Fractions on a number line (support block lesson).
+Sources: WRM Year 3 Spring Block 3 (Fractions A) Step 7 teaching slides, worksheet, TA pre-teach, answers and its
+Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: big 0 to 1 number lines with thick end
+marks, stacked fractions over each interval, stacked write-in boxes, lettered points, a line with UNEQUAL gaps, and
+blank lines with guide dots to draw the marks. Route (Guide D): mark 0 and 1, count the intervals (gaps, not marks),
+say "split into ___ equal parts", label each interval 1/n; n parts need n − 1 lines inside. Counting up 1/5, 2/5 ...
+is the next step; the CCSS test items "Which letter shows 1/6?" and "mark 5/6 as point A" (NF test Q5, Q6) are
+practised here with a short count of intervals from 0."""
+from defs._yb20 import (BOX, choices, finish, sheet_guide, warm_guide, _gd, big, fr, xeq, barsm, fnl, pw, NC, SFB)
+from defs._w07_g3 import clock
+from lessons import coins_svg
+
+FR = lambda fs=40: xeq([(None, None)], fs=fs, write=True)
+NL = lambda d, w=320, **k: fnl(d, w=w, labels="ends", **k)
+SPLIT = lambda: fr(f'Split into {BOX} equal parts.')
+EACH = lambda: FR()
+TL = lambda d, marks=(): [{"k": "numberline", "from": 0, "to": 1, "den": d, "labels": "ends", "marks": [round(k / d, 4) for k in marks]}]
+
+L = dict(
+    id="G2_Fractions_on_a_number_line", warm_h=30, check_h=48,
+    tools=["numberline", "fractionbar", "fractionlines", "ruler"],
+    grade="Grade 2",
+    title="Fractions on a number line",
+    ican="I can count the equal parts on a number line and name each interval.",
+    ccss="3.NF.A.2",
+    wrm="WRM Year 3 · Spring Block 3 · Step 7",
+    student_intro="In this lesson we will split a number line from 0 to 1 into equal parts. We count the gaps, not the marks.",
+    warm4=[
+        dict(q=big("2 × 8 ="), a="16", slide="2 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=big("64 + 29 ="), a="93", slide="64 + 29 = ___", strand="Add and subtract", when="last term", calc=True),
+        dict(q=f'Write the time.<div class="vis">{clock(7, 45, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="7:45",
+             slide="What time does the clock show?", strand="Time", when="last month"),
+        dict(q=f'Count the money.<div class="vis">{coins_svg([25, 25, 10, 5])}</div>{big(f"{BOX} dirhams")}', a="65 dirhams",
+             slide="Count the money: 25 dh, 25 dh, 10 dh, 5 dh.", strand="Money", when="last month"),
+    ],
+    prereq=[
+        dict(q=f'Count the equal parts.<div class="vis">{NC(barsm(5, 0, n=1, w=230, h=56))}</div>{big(BOX)}', a="5", slide="How many equal parts are in the bar?"),
+        dict(q=big("Half of 70 ="), a="35", slide="What is half of 70?", calc=True),
+        dict(q=f'Complete the part-whole model.<div class="vis">{pw("1", [(3, 8), None], r=54, fs=36)}</div>', a="5/8", slide="1 whole = 3/8 + ___"),
+    ],
+    intro=dict(
+        vocab=[("interval", "the gap between two marks"), ("number line", "numbers at points on a line"), ("equal parts", "parts that are the same size")],
+        svg=fnl(4, w=480, labels="ends", over=(1, 4), fs=30),
+        rule="Count the gaps, not the marks. 4 equal gaps: each interval is 1/4.",
+        stem="The number line is split into ___ equal parts. Each interval is 1/___.",
+    ),
+    ido=[
+        dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
+        dict(prompt="What is each interval?", svg=NL(5), work=EACH(), a="1/5 (5 equal parts)"),
+        dict(prompt="Tiny wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
+             work=choices(["3 lines", "4 lines", "5 lines"]), a="3 lines"),
+    ],
+    wedo=[
+        dict(prompt="Write the fraction over each interval.", svg=NL(3, over="box"), work="", a="1/3 over each interval"),
+        dict(prompt="What is each interval?", svg=NL(8), work=EACH(), a="1/8 (8 equal parts)"),
+        dict(prompt="The line is split into sixths. Which letter shows 1/6?", svg=NL(6, letters={1: "A", 3: "B", 5: "C"}),
+             work=choices(["A", "B", "C"]), a="A"),
+        dict(prompt="Is each interval 1/4?", svg=NL(4, uneven=[0.18, 0.45, 0.8]), work=choices(["Yes", "No"]), a="No. The parts are not equal."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="What is each interval?", svg=NL(6), work=EACH(), a="1/6 (6 equal parts)"),
+        dict(stars=1, prompt="Write the fraction over each interval.", svg=NL(2, over="box"), work="", a="1/2 over each interval"),
+        dict(stars=1, prompt="What is each interval?", svg=NL(10, w=400), work=EACH(), a="1/10"),
+        dict(stars=2, prompt="To make 6 equal parts, how many lines go inside 0 and 1?", svg="", work=choices(["5 lines", "6 lines", "7 lines"]), a="5 lines"),
+        dict(stars=2, prompt="Draw lines to split the line into 4 equal parts.", svg=NL(4, blank=True, guides=4), work="", a="3 lines at the dots"),
+        dict(stars=2, prompt="The line is split into fifths. Which letter shows 1/5?", svg=NL(5, letters={3: "A", 1: "B", 4: "C"}),
+             work=choices(["A", "B", "C"]), a="B"),
+        dict(stars=3, prompt="1. Split the line into 6 equal parts. 2. Mark 5/6 as point A.", svg=NL(6, blank=True, guides=6), work="",
+             a="5 lines at the dots. A on the 5th line from 0."),
+        dict(stars=3, prompt="Tom says each interval is 1/6. Is Tom right?", svg=NL(5),
+             work=choices(["Yes", "No"]) + choices(["Tom counted the marks.", "Tom counted the gaps."]), a="No. 5 equal gaps, so 1/5. Tom counted the 6 marks."),
+    ],
+    exit=[
+        dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
+        dict(prompt="To make 5 equal parts, how many lines go inside 0 and 1?", svg="", work=big(f'{BOX} lines'), a="4 lines"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 3 · Step 7 · Fractions on a number line"
+L["guide_url"] = "https://drive.google.com/file/d/17rKe6oOClBbEXJvHvwmr4wFXbo0fDbiL/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number line from 0 to 1 is split into equal intervals, and each interval is a unit fraction: “The number line is split into ___ equal parts. Each interval is 1/___.”</p>
+<div class="dnm"><b>Do not miss:</b> count the intervals (the gaps), not the marks. To make n equal parts you draw n − 1 lines inside 0 and 1.</div>
+<h4>Key model</h4><p>A big 0 to 1 number line; hop each gap with a finger.</p>
+<h4>Avoid</h4><p>Counting up 1/5, 2/5 ... (next step). Naming unequal parts as fifths.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, add 2-digit numbers, time, money in dirhams.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count equal parts: 5.</li><li>Half of 70 = 35.</li><li>1 = 3/8 + 5/8.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot count equal parts or say “5 equal parts, so each is 1/5”, fold a strip into 5 first (TA pre-teach).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>number line</b> = numbers at points on a line</li><li><b>equal parts</b> = the same size</li></ul>
+<h4>Teacher words</h4><ul><li>“What is an interval? Are all the intervals equal?”</li><li>“Why can we not just count the marks?”</li><li>“To make 5 parts, how many lines do we draw?”</li></ul>
+<h4>Routine</h4><p>Mark 0 and 1, hop the gaps, say “___ equal parts”, write 1/n over each interval.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Quarters: 4 gaps, each 1/4.</li><li>Fifths: 5 gaps, each 1/5.</li><li>Tiny: 4 parts need 3 lines inside.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts the marks:</b> “Hop each gap. Count the hops.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A hops the gaps with a finger, B says “Split into ___ equal parts. Each interval is 1/___.”</p>
+<h4>Watch for</h4><ul><li><b>Writes the fraction on a mark:</b> “The fraction goes over the gap.”</li><li><b>Names unequal parts:</b> “Only equal parts can be quarters.”</li></ul>
+<h4>If stuck</h4><p>Lay a paper strip folded into equal parts along the line.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and paper strips on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: count the gaps, name each interval. Leave the ★★★ problems until this is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 equal parts, each 1/4. Shows: counts intervals.</li><li>5 parts need 4 lines. Shows: parts vs inner lines.</li></ul>
+<h4>Show call</h4><p>A line with 5 gaps. “Tom says each gap is 1/6. Is he right?” (No: 6 marks but 5 gaps, so 1/5.)</p>""",
+    "Sheet": sheet_guide("“The number line is split into ___ equal parts. Each interval is 1/___.” “To make ___ parts I draw ___ lines inside.”",
+                         "A big 0 to 1 number line on the floor or board, paper strips to fold, rulers, counters to hop."),
+}
+L["warm_guide"] = warm_guide(["multiply facts", "add 2-digit numbers", "time", "money in dirhams"],
+                             "Read the boxes aloud. Have a hundred square, a real clock and plain dirham coins.")
+L["learn_guide"] = _gd(intro="In this lesson we will split a number line from 0 to 1 into equal parts. We count the gaps, not the marks.",
+    point="The whole from 0 to 1 is cut into equal gaps, like a bar laid on its side. 4 equal gaps make the whole, so each gap is 1/4 of it.",
+    ell="Pre-teach “interval”: trace a gap with a finger. “This gap is one interval.” Choral, partner, alone.",
+    student="“The number line is split into ___ equal parts. Each interval is 1/___.”",
+    tier2="Lay a strip folded in 4 along a 0 to 1 line. Hop a counter along each gap: 1, 2, 3, 4 hops.",
+    watch="Students who count 5 marks for 4 gaps. Response: “Hop the gaps. How many hops from 0 to 1?”")
+
+finish(L, {
+    "prereq": [
+        dict(intro="In this problem we count equal parts.", point="The bar has 5 equal parts.",
+             ell="Frame: “There are ___ equal parts.”", tier2="Touch each part once.", watch="Writing 6 (counts lines). Response: “Count the spaces.”",
+             stuck="Gate: fold a strip into 5 first."),
+        dict(intro="In this problem we find half of 70.", point="Half of 70 is 35: 7 tens split in 2 is 3 tens and 5.",
+             ell="Frame: “Half of 70 is ___.”", tier2="7 ten rods: share into 2 groups (swap one rod for 10 ones).",
+             watch="Writing 30 or 40. Response: “Double 35. Is it 70?”", calc=True),
+        dict(intro="In this problem we find the missing part of 1 whole.", point="8 eighths make 1. 3 and 5 make 8, so 5/8.",
+             ell="Frame: “3/8 and ___ make 1 whole.”", tier2="Draw a bar of 8, shade 3.", watch="Writing 5/5. Response: “The parts are eighths.”"),
+    ],
+    "ido": [
+        dict(intro="In this problem we count the intervals.", point="4 equal gaps from 0 to 1, so each interval is 1/4 of the whole line.",
+             steps=["Find 0 and 1.", "Hop each gap: 1, 2, 3, 4.", "Say: “Split into 4 equal parts.”", "Each interval is 1/4."],
+             say="“Count the hops, not the marks.”", student="“The number line is split into 4 equal parts. Each interval is 1/4.”",
+             ell="Gesture a hop with a finger on each gap.", tier2="Lay a strip folded in 4 on the line.",
+             watch="Saying 5 (counts the marks). Response: “Hop the gaps. How many hops?”", tools=TL(4)),
+        dict(intro="In this problem we count fifths.", point="5 equal gaps: each interval is 1/5. More parts means each part is smaller.",
+             steps=["Find 0 and 1.", "Hop each gap: 5 hops.", "Each interval is 1/5."],
+             say="“How many equal intervals? What is each one worth?”", student="“Each interval is 1/5.”",
+             ell="Frame: “Each interval is 1/___.”", tier2="Put a counter in each gap, then count the counters.",
+             watch="Writing 1/6. Response: “6 marks, but how many gaps?”", tools=TL(5)),
+        dict(intro="In this problem we check Tiny's plan.", point="4 equal parts need only 3 lines inside: the 0 and the 1 already make the ends.",
+             steps=["Look at the dots: they show where the lines go.", "Count the dots: 3.", "3 lines make 4 parts."],
+             say="“To make 4 parts, how many lines do we draw?”", student="“To make 4 parts I draw 3 lines inside.”",
+             ell="Frame: “I draw ___ lines.”", tier2="Draw 3 lines on a strip; count the parts: 4.",
+             watch="Circling 4 lines. Response: “Draw 4 lines inside. Count the parts: 5!”", tools=TL(4)),
+    ],
+    "wedo": [
+        dict(intro="In this problem we label each interval.", point="3 equal gaps: each interval is 1/3. The fraction goes over the gap, not on a mark.",
+             steps=["Hop the gaps: 3.", "Each gap is 1/3.", "Write 1/3 in each box."],
+             ell="Partners: A hops, B writes.", tier2="Shade one gap first: “This is 1/3.”",
+             watch="Writing 1/3, 2/3, 3/3 (counting up). Response: “Each gap is the same size: 1/3.”", tools=TL(3)),
+        dict(intro="In this problem we count eighths.", point="8 equal gaps: each interval is 1/8.",
+             steps=["Hop each gap.", "Count 8.", "Each interval is 1/8."],
+             ell="Frame: “Split into ___ equal parts.”", tier2="Count the gaps in 2 groups of 4.",
+             watch="Writing 9. Response: “Count the gaps, not the marks.”", tools=TL(8)),
+        dict(intro="In this problem we find the letter at 1/6.", point="1/6 is 1 interval from 0, so it is the first mark after 0.",
+             steps=["Start at 0.", "Hop 1 gap.", "Read the letter: A."],
+             ell="Frame: “1/6 is 1 jump from 0.”", tier2="Hop a counter 1 gap from 0.",
+             watch="Choosing C (the 6th mark is 1). Response: “1/6 is 1 gap from 0.”", tools=TL(6, [1])),
+        dict(intro="In this problem we check for equal parts.", point="The gaps are different sizes, so they are not quarters.",
+             steps=["Look at each gap.", "Same size? No.", "Circle No."],
+             ell="Forced choice: “equal or not equal?”", tier2="Lay a strip of paper on one gap and slide it.",
+             watch="Circling Yes (4 gaps). Response: “Are the gaps the same size?”"),
+    ],
+    "youdo": [
+        dict(intro="Count the intervals.", point="6 equal gaps: each interval is 1/6.",
+             steps=["1. Find 0 and 1.", "2. Hop the gaps.", "3. Write the number of parts.", "4. Write 1/6."],
+             tell="“Count the gaps, not the marks.”", ell="Frame: “Each interval is 1/___.”",
+             tier2="Put a counter in each gap.", watch="Writing 7. Response: “Hop the gaps.”", tools=TL(6)),
+        dict(intro="Label each interval.", point="2 equal gaps: each is 1/2.",
+             steps=["1. Count the gaps: 2.", "2. Write 1/2 in each box."],
+             tell="“Each gap gets the same fraction.”", ell="Frame: “Each interval is ___.”",
+             tier2="Fold a strip in half on the line.", watch="Writing 1/2 and 2/2. Response: “Same size gaps, same fraction.”", tools=TL(2)),
+        dict(intro="Name each interval.", point="10 equal gaps: each is 1/10.",
+             steps=["1. Hop the gaps.", "2. Count 10.", "3. Write 1/10."],
+             tell="“Count slowly. Touch each gap.”", ell="Frame: “Each interval is 1/___.”",
+             tier2="Count in 2 groups of 5.", watch="Writing 1/11. Response: “11 marks, 10 gaps.”", tools=TL(10)),
+        dict(intro="Find how many lines make 6 parts.", point="6 parts need 5 lines inside 0 and 1.",
+             steps=["1. Think: the ends are 0 and 1.", "2. Lines inside = parts − 1.", "3. Circle 5 lines."],
+             tell="“Draw it if you are not sure.”", ell="Frame: “6 parts need ___ lines.”",
+             tier2="Draw a line and try.", watch="Circling 6 lines. Response: “Draw 6 lines. Count the parts.”"),
+        dict(intro="Draw lines to make 4 equal parts.", point="3 lines inside, one at each dot, make 4 equal gaps.",
+             steps=["1. Find the dots.", "2. Draw a line at each dot.", "3. Count the parts: 4."],
+             tell="“Use a ruler. Draw at the dots.”", ell="Frame: “I drew ___ lines.”",
+             tier2="Fold a strip in 4 and copy the folds.", watch="Drawing 4 lines. Response: “Count the parts you made.”", tools=TL(4)),
+        dict(intro="Find the letter at 1/5.", point="1/5 is 1 interval from 0.",
+             steps=["1. Start at 0.", "2. Hop 1 gap.", "3. Read the letter."],
+             tell="“Start at 0, not at the letters.”", ell="Frame: “1/5 is at ___.”",
+             tier2="Hop a counter.", watch="Choosing A (first letter read). Response: “Count from 0.”", tools=TL(5, [1])),
+        dict(intro="Split the line and mark 5/6.", point="6 equal parts need 5 lines. 5/6 is 5 intervals from 0.",
+             steps=["1. Draw a line at each dot: 5 lines.", "2. Start at 0.", "3. Hop 5 gaps.", "4. Write A on that line."],
+             tell="“5/6 is 5 jumps from 0, 1 jump before 1.”", ell="Frame: “A is ___ jumps from 0.”",
+             tier2="Hop a counter and count aloud.", watch="Marking A on the 6th mark (1). Response: “6 jumps is the whole. Go back 1.”",
+             reveals="Places a non-unit fraction on a line.", tools=TL(6, [5])),
+        dict(intro="Decide if Tom is right.", point="The line has 6 marks but 5 equal gaps, so each interval is 1/5.",
+             steps=["1. Count the gaps: 5.", "2. Each interval is 1/5.", "3. Circle No.", "4. Circle what Tom counted."],
+             tell="“Gaps or marks?”", ell="Frame: “Tom counted the ___.”",
+             tier2="Hop the gaps with a counter.", watch="Agreeing with Tom. Response: “Hop the gaps. 6 or 5?”",
+             reveals="Explains why we count intervals.", tools=TL(5)),
+    ],
+    "exit": [
+        dict(intro="Count the intervals.", point="4 equal parts, each 1/4.", ell="Read the task aloud once.", tier2="No prompting.",
+             watch="Writing 5 and 1/5. Note it for tomorrow.", reveals="Counts intervals, not marks."),
+        dict(intro="Find the lines for 5 parts.", point="5 parts need 4 lines inside.", ell="Read the task aloud once.", tier2="Allow a quick sketch.",
+             watch="Writing 5. Note it for tomorrow.", reveals="Links parts to inner lines."),
+    ],
+})
