@@ -28,8 +28,8 @@ L = dict(
              high=dict(q=f'Quarter to 10.<p class="big">9:{SBOX}</p>', a="45", slide="Quarter to 10 = 9:___")),
         dict(low=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___"),
              high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
-        dict(low=dict(q=f'7 nickels.<p class="big">{SBOX} ¢</p>', a="35¢", slide="7 nickels = ___ cents"),
-             high=dict(q=f'3 quarters and 2 nickels.<p class="big">{SBOX} ¢</p>', a="85¢", slide="3 quarters and 2 nickels = ___ cents")),
+        dict(low=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams"),
+             high=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams")),
     ],
     prereq=[
         dict(q=f'<p class="big">1,000 ÷ 2 = {SBOX}</p>', a="500", slide="1,000 ÷ 2 = ___"),
@@ -63,7 +63,7 @@ L = dict(
         dict(wide=True, prompt="Match the numbers to the arrows A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1200, "A"), (2900, "B"), (9900, "C")], W=W),
              work=choices(["9,900", "2,900", "1,200"]) + f'<p class="frame">A = {SBOX} B = {SBOX} C = {SBOX}</p>', a="A = 1,200 · B = 2,900 · C = 9,900",
              notes="ASK: 'Which number is very close to 10,000?' (9,900: C). 'A and B are both before the midpoint. Which is smaller?' (1,200: A). Partners agree, then write."),
-        dict(prompt="What is the end point of the number line?", svg=nline(0, 8000, 2, labels=[0, 4000], boxes=[8000], **H),
+        dict(prompt="What is the end point of the number line?", svg=nline(0, 8000, 2, labels=[0, 4000], **H),
              work=f'<p class="frame">4,000 + 4,000 = {BOX}</p>', a="8,000 (4,000 is the midpoint)",
              notes="ASK: 'Where is 4,000?' (in the middle). 'So 4,000 is the midpoint. Halfway to the end is 4,000. The end is 4,000 + 4,000.' SAY: 'Not every line ends at 10,000.'"),
     ],
@@ -79,10 +79,10 @@ L = dict(
              work="", a="3,450: just left of 3,500 · 3,900: very close to 4,000"),
         dict(stars=2, prompt="Estimate the values of A, B and C.", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(1000, "A"), (7000, "B"), (9900, "C")], **H),
              work=f'<p class="frame">A ≈ {SBOX} B ≈ {SBOX} C ≈ {SBOX}</p>', a="about A = 1,000 · B = 7,000 · C = 9,900 (accept close estimates)"),
-        dict(stars=3, prompt="Sam says the arrow points to about 900. Huan says about 9,000. Who is more realistic?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
+        dict(stars=3, prompt="Sam says the arrow points to about 900. Huan says about 9,000. Who has the better estimate?", svg=nline(0, 10000, 1, labels=[0, 5000, 10000], extra_marks=[5000], arrows=[(9000, "")], **H),
              work=f'<p class="frame"><span class="pick">Sam</span> <span class="pick">Huan</span></p>', a="Huan. The arrow is past the midpoint 5,000 and nearly at 10,000, so it is about 9,000. 900 would be near 0."),
-        dict(stars=3, prompt="3,000 is the midpoint. What is the end point?", svg=nline(0, 6000, 2, labels=[0, 3000], boxes=[6000], **H),
-             work="", a="6,000 (3,000 + 3,000)"),
+        dict(stars=3, prompt="3,000 is the midpoint. What is the end point?", svg=nline(0, 6000, 2, labels=[0, 3000], **H),
+             work=f'<p class="frame">The end point is {BOX}</p>', a="6,000 (3,000 + 3,000)"),
     ],
     exit=[
         dict(wide=True, prompt="What is the midpoint? Draw an arrow to about 7,500.", svg=rline(0, 10000, 2, labels=[0, 10000], half_box=True, W=440),
@@ -114,7 +114,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept any sensible estimate.</p>
 <h4>Skip if overloaded</h4><p>Protect: mark the midpoint, left or right of it, estimate an arrow. Leave the ★★★ Sam and Huan and the end point problems until midpoint estimating is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Midpoint of 0 to 10,000 is 5,000; 7,500 is halfway between 5,000 and 10,000. Shows: midpoint and quarter point.</li><li>An arrow just past the middle is closer to 5,000: about 6,000. Shows: “closer” reasoning and an estimate.</li></ul>
-<h4>Show call</h4><p>Mo says an arrow is about 10, Teddy says about 1,000. “Who is realistic? Why?”</p>""",
+<h4>Show call</h4><p>Mo says an arrow is about 10, Teddy says about 1,000. “Who is sensible? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The midpoint is ___. ___ is closer to ___ than ___.”</p><h4>Support</h4><p>A paper strip 0 to 10,000 to fold for the midpoint and quarters.</p>""",
 }
@@ -166,8 +166,8 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Estimate with only the midpoint marked.", steps="1. Find 5,000. 2. Halfway to each end is 2,500 and 7,500. 3. Estimate each arrow.",
         tell="“Any close answer is good.”", ell="Frame: “A is about ___.”", tier2="Draw the quarter marks lightly first.", watch="Exact-answer anxiety. Response: “About is fine.”",
         reveals="Uses the midpoint and quarters to estimate."),
-    _gd(point="★★★ Is the estimate realistic? 900 would be near 0, not near 10,000.", steps="1. Find the midpoint 5,000. 2. Is the arrow left or right of it? 3. Where would 900 be? Where would 9,000 be? 4. Choose and explain.",
-        tell="“Think: is the arrow near 0 or near 10,000?”", student="“Huan is realistic. The arrow is nearly at 10,000.”", ell="Frame: “___ is realistic because ___.”",
+    _gd(point="★★★ Is the estimate sensible? 900 would be near 0, not near 10,000.", steps="1. Find the midpoint 5,000. 2. Is the arrow left or right of it? 3. Where would 900 be? Where would 9,000 be? 4. Choose and explain.",
+        tell="“Think: is the arrow near 0 or near 10,000?”", student="“Huan is sensible. The arrow is nearly at 10,000.”", ell="Frame: “___ is sensible because ___.”",
         tier2="Forced choice first: “Is the arrow nearer 0 or nearer 10,000?”", watch="Choosing Sam because 900 and 9,000 look alike. Response: “Is 900 more or less than the midpoint 5,000?”", reveals="Sense of size on the line."),
     _gd(point="★★★ The midpoint tells you the end: 3,000 + 3,000 = 6,000.", steps="1. 3,000 is the midpoint. 2. The end is double: 3,000 + 3,000.",
         tell="“The end is not always 10,000.”", ell="Frame: “The midpoint is ___, so the end is ___.”", tier2="Fold a strip with the fold labeled 3,000.",
@@ -179,3 +179,68 @@ for p, g in zip(L["exit"], [
     _gd(point="Just past the middle: closer to 5,000, about 6,000.", ell="Frame: “It is closer to ___. It is about ___.”", tier2="Forced choice first: 5,000 or 10,000.",
         watch="Writing 10,000 because it is past the middle. Response: “Just past the middle is nearer the middle.”", reveals="“Closer” reasoning and an estimate."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note, Qatari money. The notes above stay; upgrade() adds the new parts in the _gd format.
+from lessons import coins_svg, notes_svg
+from defs._yb12 import upgrade_all, bar10
+
+
+def _nl(lo, hi, step, marks=(), labels=None):
+    d = {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": labels or [lo, (lo + hi) // 2, hi]}
+    if marks: d["marks"] = list(marks)
+    return [d]
+
+
+L["warm"][3] = dict(low=dict(q=f'Find the total.{notes_svg([5, 1, 1])}', a="QR 7", slide="Find the total."),
+                    high=dict(q=f'Find the total.{notes_svg([5, 1, 1])}', a="QR 7", slide="Find the total."))
+L["warm_domains"] = ["Multiply", "Time", "Fractions", "Money"]
+L["warm4"] = [
+    dict(q='<p class="big">9 × 3 =</p>', a="27", slide="9 × 3 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Write the time.<div class="vis">{svg.clock(9, 45, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="9:45 (quarter to 10)",
+         slide="Write the time.", strand="Time", when="last term", calc=False),
+    dict(q=f'Write the fraction that is <b>not</b> shaded.<div class="vis">{bar10(6, w=260, h=50)}</div><p class="frame">{BOX}</p>', a="4/10",
+         slide="Write the fraction that is not shaded. (6 of 10 equal parts are shaded)", strand="Fractions", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 100, 25, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 2.35",
+         slide="Find the total: QR 1, QR 1, 0.25 and 0.10. QR ___", strand="Money", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will find the midpoint of a number line. We will use it to estimate numbers to 10,000."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, fractions, money.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have a clock, fraction strips and play money (QR notes, coins) ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to use the midpoint to estimate.</p><h4>Teaching point</h4>", 1)
+SE = ["Read the start and the end.", "Find the midpoint: end ÷ 2.", "Is it left or right of the midpoint?", "Say an “about” number."]
+SD = ["Find the midpoint and the quarter marks.", "Left or right of the midpoint?", "Which mark is it closest to?", "Draw the arrow there."]
+upgrade_all(L, "prereq", [
+    ("In this problem we halve 1,000.", ["Half of 10 is 5.", "Half of 10 hundreds is 5 hundreds.", "Write 500."], _nl(0, 1000, 100, [500])),
+    ("In this problem we halve 10,000.", ["Half of 10 is 5.", "Half of 10 thousands is 5 thousands.", "Write 5,000."], _nl(0, 10000, 1000, [5000])),
+    ("In this problem we find 1 quarter of 100.", ["Half of 100 is 50.", "Half of 50 is 25.", "Write 25."], _nl(0, 100, 25, [25], labels="all")),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we find the midpoint of a 0 to 100 line.", ["Fold the line in half.", "The fold is the midpoint.", "100 ÷ 2 = 50."], _nl(0, 100, 10, [50])),
+    ("In this problem we estimate where the arrow points.", ["Each interval is 1,000.", "The arrow is between 1,000 and 2,000.", "It is about halfway: about 1,500."], _nl(0, 10000, 1000, [1500])),
+    ("In this problem we check Teddy. Teddy says 6,500.", ["Count the intervals: 5.", "10,000 ÷ 5 = 2,000 each.", "The arrow is halfway between 6,000 and 8,000: 7,000."], _nl(0, 10000, 2000, [7000], labels="all")),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we draw an arrow to about 4,500.", SD, _nl(0, 10000, 2500, [4500], labels="all")),
+    ("In this problem we draw an arrow to about 7,300.", SD, _nl(0, 10000, 2500, [7300], labels="all")),
+    ("In this problem we match 3 numbers to 3 arrows.", ["Find the midpoint: 5,000.", "Which number is near 10,000? C.", "Which is smallest? A.", "Write each number."], _nl(0, 10000, 1000, [1200, 2900, 9900])),
+    ("In this problem we find the end of the line.", ["4,000 is the midpoint.", "The end is 2 × 4,000.", "4,000 + 4,000 = 8,000."], _nl(0, 8000, 1000, [4000])),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we find the midpoint of a 0 to 1,000 line.", None, _nl(0, 1000, 100, [500])),
+    ("In this problem we estimate where the arrow points.", None, _nl(0, 10000, 1000, [3000])),
+    ("In this problem we decide left or right of the midpoint.", None, _nl(0, 10000, 1000, [3000, 9000])),
+    ("In this problem we estimate on a 6,000 to 7,000 line.", None, _nl(6000, 7000, 100, [6250, 6800])),
+    ("In this problem we draw arrows to about 3,450 and 3,900.", None, _nl(3000, 4000, 100, [3450, 3900])),
+    ("In this problem we estimate A, B and C.", None, _nl(0, 10000, 1000, [1000, 7000, 9900])),
+    ("In this problem we check Sam and Huan.", None, _nl(0, 10000, 1000, [9000])),
+    ("In this problem we find the end point from the midpoint.", None, _nl(0, 6000, 1000, [3000])),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we find the midpoint and draw an arrow to about 7,500.", SD, _nl(0, 10000, 2500, [5000, 7500], labels="all")),
+    ("In this problem we estimate the arrow.", SE, _nl(0, 10000, 1000, [6000])),
+])

@@ -22,8 +22,8 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["2/9", "6/9"])}', a="6/9", slide="Which is bigger: 2/9 or 6/9?"),
              high=dict(q=f'<p class="big">3/10 + 4/10 + 2/10 = {SBOX}</p>', a="9/10", slide="3/10 + 4/10 + 2/10 = ___")),
-        dict(low=dict(q=f'6 nickels.<p class="big">{SBOX} ¢</p>', a="30¢", slide="6 nickels = ___ cents"),
-             high=dict(q=f'1 quarter, 3 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="65¢", slide="1 quarter, 3 dimes and 2 nickels = ___ cents")),
+        dict(low=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams"),
+             high=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams")),
         dict(low=dict(q=f'<p class="big">4 × 8 = {SBOX}</p>', a="32", slide="4 × 8 = ___"),
              high=dict(q=f'<p class="big">48 ÷ 6 = {SBOX}</p>', a="8", slide="48 ÷ 6 = ___")),
         dict(low=dict(q=f'How many vertices does a hexagon have?<p class="big">{SBOX}</p>', a="6", slide="How many vertices does a hexagon have?"),
@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q=f'What number is {ROM("IV")}?{choices([4, 6])}', a="4", slide="What number is IV?  4 or 6?"),
         dict(q=f'What number is {ROM("IX")}?{choices([9, 11])}', a="9", slide="What number is IX?  9 or 11?"),
-        dict(q=f'<p class="big">72 = 70 + {SBOX}</p>', a="2", slide="72 = 70 + ___"),
+        dict(q=f'Complete.<p class="frame">72 =</p><p class="frame">70 + {BOX}</p>', a="2", slide="72 = 70 + ___"),
     ],
     intro=dict(
         vocab=[("symbol", "a letter: I, V, X, L, C"), ("value", "what it is worth"), ("represents", "stands for")],
@@ -170,3 +170,68 @@ for p, g in zip(L["exit"], [
     _gd(point="Read by position: XC = 90, VII = 7, so XCVII = 97.", ell="Frame: “XC is ___ because the X is before the C.”", tier2="Allow the key card and letter cards.", watch="Writing 117 (adding XC as 110). Response: “Is the X before or after the C?”",
         reveals="Students who write 117 need the TA pre-teach tomorrow."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note, Qatari money. The notes above stay; upgrade() adds the new parts in the _gd format.
+# (There is no Roman numeral tool yet: the notes use the place value chart to partition the number first.)
+from lessons import coins_svg
+from defs._yb12 import upgrade_all, polygon
+from defs._g4_fractions_b import fbars, R as FR_
+
+
+def _pv(n):
+    return [{"k": "pvchart", "cols": ["H", "T", "O"] if n >= 100 else ["T", "O"], "digits": n}]
+
+
+L["warm"][1] = dict(low=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 10, 5], grade="Grade 3")}', a="QR 0.65", slide="Find the total."))
+L["warm4"] = [
+    dict(q='<p class="big">48 ÷ 6 =</p>', a="8", slide="48 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=f'Count the vertices.<div class="vis">{polygon(6, r=56)}</div><p class="frame">{BOX} vertices</p>', a="6 vertices (a hexagon)",
+         slide="Count the vertices of the shape. ___ vertices", strand="Geometry", when="last term", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 10, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.65",
+         slide="Find the total: 0.50, 0.10 and 0.05. QR ___", strand="Money", when="last month", calc=False),
+    dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(9, 2, lab=(2, 9)), FR_(9, 6, lab=(6, 9))], unit=220, h=40)}', a="6/9",
+         slide="Circle the greater fraction: 2/9 or 6/9.", strand="Fractions", when="last week", calc=False),
+]
+L["warm_domains"] = ["Divide", "Shapes", "Money", "Fractions"]
+L["student_intro"] = "In this lesson we will read and write Roman numerals to 100. We add the values, and sometimes we subtract."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: divide, shapes, money, fractions.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have counters, shape cards, play coins and fraction strips ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn the value of each Roman numeral letter.</p><h4>Teaching point</h4>", 1)
+SR = ["Write the value under each letter.", "Smaller before bigger? Subtract that pair.", "Add the values from left to right."]
+SW = ["Partition the number: tens and ones.", "Write the tens in Roman numerals.", "Write the ones in Roman numerals.", "Put them together."]
+upgrade_all(L, "prereq", [
+    ("In this problem we read IV.", ["I is 1. V is 5.", "I comes before V: subtract.", "5 − 1 = 4."], _pv(4)),
+    ("In this problem we read IX.", ["I is 1. X is 10.", "I comes before X: subtract.", "10 − 1 = 9."], _pv(9)),
+    ("In this problem we partition 72.", ["72 is 7 tens and 2 ones.", "7 tens is 70.", "Write 2."], _pv(72)),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we read LXXVI.", SR, _pv(76)),
+    ("In this problem we read XLVI. One pair subtracts.", SR, _pv(46)),
+    ("In this problem we write 94 in Roman numerals.", SW, _pv(94)),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we write the value of each letter.", ["Say each letter.", "Say its value: I 1, V 5, X 10, L 50, C 100.", "Write the values."], [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 1, 5, 10, 50, 100]}]),
+    ("In this problem we complete the table.", SW, _pv(59) + _pv(95)),
+    ("In this problem we use a function machine.", ["Read XLI: 41.", "Add 2: 43.", "Write 43 in Roman numerals: XLIII."], _pv(43)),
+    ("In this problem we check Tiny. Tiny says VI + IV = X.", ["VI is 6. IV is 4.", "6 + 4 = 10.", "X is 10. Tiny is correct."], [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 6, 10]}]),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we write 7, 12 and 23 in Roman numerals.", None, _pv(23)),
+    ("In this problem we read a door number in Roman numerals.", None, _pv(24)),
+    ("In this problem we read LXXI and XVIII.", None, _pv(71)),
+    ("In this problem we write 55, 72 and 41 in Roman numerals.", None, _pv(41)),
+    ("In this problem we complete 2 function machines.", None, _pv(71) + _pv(74)),
+    ("In this problem we complete the table.", None, _pv(26)),
+    ("In this problem we check if XXXXVIIII is 49.", None, _pv(49)),
+    ("In this problem we find 2 numerals with a total of 7.", None, [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [7]}]),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we write 64 and 99 in Roman numerals.", SW, _pv(64) + _pv(99)),
+    ("In this problem we read XCVII.", SR, _pv(97)),
+])
