@@ -309,6 +309,6 @@ L["warm4"] = [
     dict(q=f'Circle the <b>greater</b> fraction.{B([R(6, 2, nb=1, lab=(2, 6)), R(6, 5, nb=1, fill=C2, lab=(5, 6))], unit=120, h=40)}', a="5/6",
          slide="Circle the greater fraction.", strand="Fractions", when="last week", calc=False),
     dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(3, 4, r=13, gap=36)}</div><p class="frame">{BOX} × {BOX} = 12</p>', a="3 × 4 = 12 (or 4 × 3 = 12)",
-         slide="Write the multiplication for the array: ___ × ___ = 12", strand="Multiply", when="last month", calc=False),
+         slide="Write the multiplication: ___ × ___ = 12", strand="Multiply", when="last month", calc=False),
 ]
 L["student_intro"] = "In this lesson we will count equal parts past 1 whole. We will name improper fractions."
