@@ -23,8 +23,8 @@ L = dict(
     warm=[
         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
              high=dict(q=f'Quarter past 8 is 8:{SBOX}', a="15", slide="Quarter past 8 is 8:___")),
-        dict(low=dict(q=f'1 whole = {SBOX} quarters', a="4", slide="1 whole = ___ quarters"),
-             high=dict(q=f'3 quarters + {SBOX} quarter = 1 whole', a="1", slide="3 quarters + ___ quarter = 1 whole")),
+        dict(low=dict(q=f'Half of 12 = {SBOX}', a="6", slide="Half of 12 = ___"),
+             high=dict(q=f'A quarter of 16 = {SBOX}', a="4", slide="A quarter of 16 = ___")),
         dict(low=dict(q=f'<p class="big">2 × 8 = {SBOX}</p>', a="16", slide="2 × 8 = ___"),
              high=dict(q=f'<p class="big">{SBOX} × 2 = 18</p>', a="9", slide="___ × 2 = 18")),
         dict(low=dict(q=f'A book is 25 {SBOX} long. cm or m?', a="cm", slide="A book is 25 ___ long. cm or m?"),
@@ -58,12 +58,12 @@ L = dict(
         dict(prompt="14 + 26 + 33. Find a 10 in the ones.", svg=plus(b10(14), b10(26), b10(33)),
              work=TO() + TOT(), a="Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73",
              notes="ASK: 'Which ones make 10?' (4 and 6.) Circle them. 10 + 3 = 13 ones. 60 + 13 = 73."),
-        dict(prompt="25 + 13 + 32 + 18 in the chart.", svg=digit_chart([(2, 5), (1, 3), (3, 2), (1, 8), (None, None)]),
+        dict(prompt="25 + 13 + 32 + 18 in the chart.", svg=digit_chart([(2, 5), (1, 3), (3, 2), (1, 8), (None, None)], sign=["+", "+", "+", "="]),
              work=eqn("Ones: 5 + 3 + 2 + 8 = {B}") + eqn("Tens: 2 + 1 + 3 + 1 = {B} tens"),
              a="Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88",
              notes="MODEL then share: 'Line up tens under tens, ones under ones.' Ones: 8 + 2 = 10, + 5 + 3 = 18. Write 8 ones and move 1 ten to the tens. Tens: 2 + 1 + 3 + 1 + 1 = 8 tens. Answer 88. Check with base 10."),
-        dict(prompt="How much money? 25¢ + 10¢ + 35¢ + 15¢", svg=coins([25, 10, 25, 10, 10, 5], per_row=6),
-             work=TO() + TOT(), a="Tens 20 + 10 + 30 + 10 = 70. Ones 5 + 5 + 5 = 15. 85¢",
+        dict(prompt="How much money? 25¢ + 10¢ + 25¢ + 25¢", svg=coins([25, 10, 25, 25], per_row=4),
+             work=TO() + TOT(), a="Tens 20 + 10 + 20 + 20 = 70. Ones 5 + 5 + 5 = 15. 85¢",
              notes="SAY: 'Ones first this time: 5 + 5 = 10, + 5 = 15.' Tens: 70. '70¢ + 15¢ = 85¢.' Show it with real coins."),
     ],
     youdo=[
@@ -75,20 +75,20 @@ L = dict(
              work=TO() + TOT(), a="Tens 70, ones 8. 78"),
         dict(stars=2, prompt="17 + 13 + 25. Find a 10 in the ones.", svg=plus(b10(17), b10(13), b10(25)),
              work=TO() + TOT(), a="Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55"),
-        dict(stars=2, prompt="13 + 24 + 16 + 21 in the chart.", svg=digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)]),
+        dict(stars=2, prompt="13 + 24 + 16 + 21 in the chart.", svg=digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)], sign=["+", "+", "+", "="]),
              work="", a="Ones 3 + 4 + 6 + 1 = 14: write 4, carry 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7. 74"),
         dict(stars=2, prompt="Toys cost 15¢, 22¢, 18¢ and 25¢. How much altogether?", svg="",
              work=TO() + TOT() + frame(f'{BOX}¢'), a="Tens 60. Ones 5 + 2 + 8 + 5 = 20. 80¢"),
         dict(stars=3, prompt="28 + 19 + 12 + 31", svg="",
              work=TO() + TOT(), a="Tens 20 + 10 + 10 + 30 = 70. Ones 8 + 9 + 2 + 1 = 20. 90"),
-        dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is he right? Find the mistake.", svg="",
+        dict(stars=3, prompt="Ray says 26 + 14 + 35 = 65. Is Ray right? Find the mistake.", svg="",
              work=TO() + frame(f'The answer is {BOX}. Ray forgot {BOX}'), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Ray forgot the ten made by the ones"),
     ],
     exit=[
         dict(wide=True, prompt="34 + 12 + 21 + 23",
              work=TO() + TOT(), a="Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90"),
-        dict(wide=True, prompt="18 + 12 + 25. Circle the two ones that make 10.",
-             work=vis(plus(b10(18), b10(12), b10(25))) + TO() + TOT(), a="8 + 2 = 10. Tens 40, ones 15. 55"),
+        dict(wide=True, prompt="19 + 11 + 36. Circle the two ones that make 10.",
+             work=vis(plus(b10(19), b10(11), b10(36))) + TO() + TOT(), a="9 + 1 = 10. Tens 50, ones 16. 66"),
     ],
 )
 
@@ -111,12 +111,12 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Skips a number:</b> “Touch each number as you add it.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 out.</p>
 <h4>Skip if overloaded</h4><p>Protect: three numbers with no new ten. Leave the ★★★ problems until the new ten is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>34 + 12 + 21 + 23 = 90. Shows: four numbers, ones make exactly 10.</li><li>18 + 12 + 25 = 55. Shows: finds a 10 in the ones.</li></ul>
-<h4>Show call</h4><p>Show a student's 65 for 26 + 14 + 35. “What happened to the ones?”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>34 + 12 + 21 + 23 = 90. Shows: four numbers, ones make exactly 10.</li><li>19 + 11 + 36 = 66. Shows: finds a 10 in the ones.</li></ul>
+<h4>Show call</h4><p>Show a student's 72 for 27 + 13 + 42. “What happened to the ones?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Tens: ___. Ones: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a paper square cut into quarters and a ruler on the table.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, 16 counters to share into equal groups and a ruler on the table.")
 L["learn_guide"] = _gd(point="Tens first, then ones; look for a 10.",
                        ell="Pre-teach tens, ones, make 10. Hold up a rod (“ten”) and a cube (“one”).",
                        student="“Tens: ___. Ones: ___. ___ + ___ = ___.” Choral, partner, alone.",
@@ -168,7 +168,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Add money: tens and ones.", say="“Ones first: 5 + 5 + 5.”",
         ell="Pre-teach quarter 25¢, dime 10¢, nickel 5¢.",
         tier2="Real coins.",
-        watch="Counting coins (8) not cents. Response: “Add the cents.”"),
+        watch="Counting coins (4) not cents. Response: “Add the cents.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Three numbers: tens, ones, together.",
@@ -229,8 +229,8 @@ for p, g in zip(L["exit"], [
         watch="Writing 810. Response: “10 ones is 1 ten.”",
         reveals="Adds four 2-digit numbers with a new ten."),
     _gd(point="Find a 10 in the ones.",
-        ell="Frame: “8 and 2 make 10.”",
+        ell="Frame: “9 and 1 make 10.”",
         tier2="Allow cubes.",
-        watch="Writing 45. Response: “15 ones: 1 ten and 5 ones.”",
+        watch="Writing 56. Response: “16 ones: 1 ten and 6 ones.”",
         reveals="Uses make 10 to add."),
 ]): p["guide"] = g
