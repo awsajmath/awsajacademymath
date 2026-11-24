@@ -167,7 +167,9 @@ function paginate(){
 HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
 
 
-CALC_RE = re.compile(r'(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d\s*=\s*(?:\u25a1|_+|\?|$)')
+# a number with 2+ digits, or money and decimals such as $2.50 or 0.75
+NUM_RX = r'\$?(?:\d[\d,]*\d(?:\.\d+)?|\d\.\d+)'
+CALC_RE = re.compile(r'(?<![\d,.$])' + NUM_RX + r'\s*[+\u2212-]\s*' + NUM_RX + r'\s*=\s*(?:\u25a1|_+|\?|$)')
 
 
 WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subtraction))\b[^.?=]*?(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d(?!\s*=\s*\d)', re.I)
@@ -189,8 +191,8 @@ def grid_digits(html):
     t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
     nums = []
     for rx in (CALC_RE, WORK_RE):
-        for m in rx.finditer(t): nums += re.findall(r'\d[\d,]*\d|\d', m.group(0))
-    return max([len(n.replace(',', '')) for n in nums] or [2])
+        for m in rx.finditer(t): nums += re.findall(r'\d[\d,.]*\d|\d', m.group(0))
+    return max([len(n.replace(',', '').replace('.', '')) for n in nums] or [2])
 
 
 def gridify(html, compact=False):
