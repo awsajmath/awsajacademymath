@@ -306,3 +306,27 @@ def polygon(n, r=60, fill="#cfe3f7"):
     import math
     pts = " ".join(f"{r + 6 + r * math.cos(-math.pi / 2 + 2 * math.pi * i / n):.1f},{r + 6 + r * math.sin(-math.pi / 2 + 2 * math.pi * i / n):.1f}" for i in range(n))
     return svg._svg(2 * r + 12, 2 * r + 12, f'<polygon points="{pts}" fill="{fill}" stroke="#222" stroke-width="3"/>')
+
+
+# ---------------------------------------------------------------- upgrade an older lesson's notes in place
+def upgrade(p, intro, steps=None, tools=None):
+    """Add the new note parts to a problem whose p['guide'] was made by lessons._gd: a Tools row first, then
+    Introduce (the student-facing line), then How to do it after the Teaching point (only if the note has none).
+    The result has the same order and HTML as _gd(intro=..., tools=..., steps=..., point=..., ...)."""
+    import json as _j, html as _h, re as _re
+    g = p.get('guide', '')
+    g = _re.sub(r'^<div class="gtools"[^>]*></div>', '', g)
+    g = _re.sub(r'^<h4>Introduce</h4><p>.*?</p>', '', g)
+    if steps and '<h4>How to do it</h4>' not in g:
+        body = ('<ol>' + ''.join(f'<li>{s}</li>' for s in steps) + '</ol>') if isinstance(steps, (list, tuple)) else f'<p>{steps}</p>'
+        m = _re.match(r'(<h4>Teaching point</h4><p>.*?</p>)', g)
+        g = (m.group(1) + '<h4>How to do it</h4>' + body + g[m.end():]) if m else ('<h4>How to do it</h4>' + body + g)
+    top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
+    p['guide'] = top + f'<h4>Introduce</h4><p>{intro}</p>' + g
+
+
+def upgrade_all(L, part, rows):
+    """rows: one (intro, steps, tools) per problem in L[part], in order."""
+    assert len(rows) == len(L[part]), (part, len(rows), len(L[part]))
+    for p, r in zip(L[part], rows):
+        upgrade(p, *r)

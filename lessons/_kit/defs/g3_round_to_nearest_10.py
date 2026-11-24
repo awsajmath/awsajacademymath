@@ -50,13 +50,13 @@ L = dict(
         stem="___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 10 is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Round 73 to the nearest 10.", svg=write(rline(70, 80, 10, value=73)), work=RF(73),
+        dict(wide=True, prompt="Round 73 to the nearest 10.", svg=rline(70, 80, 10, value=73), work=RS(73),
              a="73 is between 70 and 80. It is closer to 70. 73 rounded to the nearest 10 is 70.",
              notes="SAY: '73 is between 70 and 80.' Count the jumps back to 70 (3) and on to 80 (7). 'It is closer to 70. 73 rounded to the nearest 10 is 70.' Point to the red halfway mark: '73 is before halfway.'"),
-        dict(wide=True, prompt="Round 75 to the nearest 10.", svg=write(rline(70, 80, 10, value=75)), work=RF(75),
+        dict(wide=True, prompt="Round 75 to the nearest 10.", svg=rline(70, 80, 10, value=75), work=RS(75),
              a="75 is between 70 and 80. It is exactly halfway. A 5 goes to the next ten: 80.",
              notes="ASK: 'Count the jumps back. Count the jumps on.' (5 and 5). SAY: '75 is exactly halfway. When the ones digit is 5, we go to the next multiple of 10. 75 rounded to the nearest 10 is 80.'"),
-        dict(wide=True, prompt="Round 144 to the nearest 10. Write the two multiples of 10 in the boxes.", svg=rline(140, 150, 10, value=144, end_boxes=True), work=RF(144),
+        dict(wide=True, prompt="Round 144 to the nearest 10.", svg=rline(140, 150, 10, value=144, labels=[140, 145, 150]), work=RS(144),
              a="144 is between 140 and 150. It is closer to 140. 144 rounds to 140.",
              notes="SAY: 'Same method for a bigger number. Which multiples of 10 are before and after 144?' Write 140 and 150 in the boxes. 'The ones digit is 4: before halfway. 144 rounded to the nearest 10 is 140.'"),
     ],
@@ -176,3 +176,67 @@ for p, g in zip(L["exit"], [
     _gd(point="761 and 763 round to 760.", ell="Frame: “___ rounds to ___.”", tier2="Allow a 750 to 770 line.", watch="Circling 765. Response: “5 or more goes to 770.”",
         reveals="Students who circle all four need the TA pre-teach tomorrow."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note, Qatari money. The notes above stay; upgrade() adds the new parts in the _gd format.
+from lessons import coins_svg
+from defs._yb12 import upgrade_all, polygon
+from defs._g4_fractions_b import fbars, R as FR_
+
+
+def _nl(v, lo, hi):
+    return [{"k": "numberline", "from": lo, "to": hi, "step": 1 if hi - lo <= 20 else 10 if hi - lo <= 200 else 100,
+             "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
+
+
+L["warm"][3] = dict(low=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."),
+                    high=dict(q=f'Find the total.{coins_svg([50, 25, 10, 10], grade="Grade 3")}', a="QR 0.95", slide="Find the total."))
+L["warm_domains"] = ["Multiply", "Fractions", "Shapes", "Money"]
+L["warm4"] = [
+    dict(q='<p class="big">7 × 4 =</p>', a="28", slide="7 × 4 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Count the sides.<div class="vis">{polygon(8, r=56)}</div><p class="frame">{BOX} sides</p>', a="8 sides (an octagon)",
+         slide="Count the sides of the shape. ___ sides", strand="Geometry", when="last term", calc=False),
+    dict(q=f'Circle the <b>greater</b> fraction.{fbars([FR_(7, 3, lab=(3, 7)), FR_(7, 6, lab=(6, 7))], unit=200, h=40)}', a="6/7",
+         slide="Circle the greater fraction: 3/7 or 6/7.", strand="Fractions", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.95",
+         slide="Find the total: 0.50, 0.25, 0.10 and 0.10. QR ___", strand="Money", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will round a number to the nearest 10. We find the 2 tens it is between and pick the closer one."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, shapes, fractions, money.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have shape cards, fraction strips and play coins (0.50, 0.25, 0.10) ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to round to the nearest 10.</p><h4>Teaching point</h4>", 1)
+S3 = ["Find the 2 tens: before and after.", "Is it before or after the red halfway mark?", "Pick the closer ten.", "Say: “___ rounded to the nearest 10 is ___.”"]
+upgrade_all(L, "prereq", [
+    ("In this problem we find the ones digit.", ["Say the number: 73.", "The last digit is the ones.", "Write 3."], [{"k": "pvchart", "cols": ["T", "O"], "digits": 73}]),
+    ("In this problem we find the ten after 73.", ["Find 73 on the hundred square.", "Look along the row to the end: 80.", "Write 80."], [{"k": "hundred", "shade": [70, 73, 80]}] + _nl(73, 70, 80)),
+    ("In this problem we find the multiples of 10.", ["Look at the last digit.", "Ends in 0: a multiple of 10.", "Circle 40 and 300."], [{"k": "hundred", "multiples": 10}]),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we round 73 to the nearest 10.", None, _nl(73, 70, 80)),
+    ("In this problem we round 75. It is exactly halfway.", ["Find the 2 tens: 70 and 80.", "Count the jumps: 5 back, 5 on.", "Halfway goes to the next ten: 80."], _nl(75, 70, 80)),
+    ("In this problem we round a 3-digit number: 144.", S3, _nl(144, 140, 150) + [{"k": "pvchart", "digits": 144}]),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we round 78 to the nearest 10.", S3, _nl(78, 70, 80)),
+    ("In this problem we round 304 to the nearest 10.", S3, _nl(304, 300, 310) + [{"k": "pvchart", "digits": 304}]),
+    ("In this problem we round 153 to the nearest 10.", S3, _nl(153, 150, 160)),
+    ("In this problem we find the numbers that round to 240.", ["Find the 2 tens for each number.", "Is it closer to 240?", "Circle 235, 239 and 244."], [{"k": "numberline", "from": 230, "to": 250, "step": 1, "labels": [230, 235, 240, 245, 250], "marks": [234, 235, 239, 244, 245, 248]}]),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we round 27 to the nearest 10.", None, _nl(27, 20, 30)),
+    ("In this problem we round 23 to the nearest 10.", None, _nl(23, 20, 30)),
+    ("In this problem we round 45. It is on the halfway mark.", None, _nl(45, 40, 50)),
+    ("In this problem we round 41, 79 and 99.", None, _nl(99, 90, 100) + [{"k": "hundred", "shade": [41, 79, 99]}]),
+    ("In this problem we round 712, 125 and 697.", None, _nl(697, 690, 700) + [{"k": "pvchart", "digits": 712}]),
+    ("In this problem we find the numbers that round to 380.", None, [{"k": "numberline", "from": 370, "to": 390, "step": 1, "labels": [370, 375, 380, 385, 390], "marks": [371, 375, 379, 381, 385, 389]}]),
+    ("In this problem we check Annie. Annie says 562 rounds to 570.", None, _nl(562, 560, 570)),
+    ("In this problem we find the greatest number that rounds to 50.", None, [{"k": "numberline", "from": 40, "to": 60, "step": 1, "labels": [40, 45, 50, 55, 60]}]),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we round 34, 145 and 898.", S3, _nl(145, 140, 150)),
+    ("In this problem we find the numbers that round to 760.", ["Find the 2 tens for each number.", "Is it closer to 760?", "Circle 761 and 763."], [{"k": "numberline", "from": 750, "to": 770, "step": 1, "labels": [750, 755, 760, 765, 770], "marks": [761, 763, 765, 767]}]),
+])

@@ -16,6 +16,10 @@ def RS(n, u=None):
     return f'<p class="frame">{fmt(n)}{f" to the nearest {fmt(u)}" if u else ""} → {BOX}</p>'
 
 
+def R3(n):
+    return f'<p class="frame">nearest 10: {BOX} &nbsp; nearest 100: {BOX} &nbsp; nearest 1,000: {BOX}</p>'
+
+
 def half(lo, hi, v, **k):
     return rline(lo, hi, 10, value=v, labels=[lo, (lo + hi) // 2, hi], W=440, fs=22, **k)
 
@@ -51,13 +55,13 @@ L = dict(
         stem="___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest ___ is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Round 2,478 to the nearest 10.", svg=write(rline(2470, 2480, 10, value=2478, labels=[2470, 2475, 2480])), work=RF(2478),
+        dict(wide=True, prompt="Round 2,478 to the nearest 10.", svg=rline(2470, 2480, 10, value=2478, labels=[2470, 2475, 2480]), work=RS(2478),
              a="2,478 is between 2,470 and 2,480. It is closer to 2,480.",
              notes="SAY: 'Nearest 10: the multiples of 10 either side are 2,470 and 2,480.' Point to the red halfway mark, 2,475. '2,478 is after halfway, so it is closer to 2,480. I check the ones digit: 8.'"),
-        dict(wide=True, prompt="Round 2,478 to the nearest 100.", svg=write(rline(2400, 2500, 10, value=2478, labels=[2400, 2450, 2500])), work=RF(2478),
+        dict(wide=True, prompt="Round 2,478 to the nearest 100.", svg=rline(2400, 2500, 10, value=2478, labels=[2400, 2450, 2500]), work=RS(2478),
              a="2,478 is between 2,400 and 2,500. It is closer to 2,500.",
              notes="SAY: 'Same number. Now nearest 100: 2,400 and 2,500.' Halfway is 2,450. '2,478 is after halfway: 2,500. I check the tens digit: 7.'"),
-        dict(wide=True, prompt="Round 2,478 to the nearest 1,000.", svg=write(rline(2000, 3000, 10, value=2478, labels=[2000, 2500, 3000])), work=RF(2478),
+        dict(wide=True, prompt="Round 2,478 to the nearest 1,000.", svg=rline(2000, 3000, 10, value=2478, labels=[2000, 2500, 3000]), work=RS(2478),
              a="2,478 is between 2,000 and 3,000. It is closer to 2,000.",
              notes="SAY: 'Nearest 1,000: 2,000 and 3,000. Halfway is 2,500. 2,478 is just before halfway: 2,000. I check the hundreds digit: 4.' ASK: 'What changed each time?' (the line and the column we check)."),
     ],
@@ -69,15 +73,15 @@ L = dict(
              notes="ASK: 'Where is 9,515?' (on halfway). 'Halfway goes to the next multiple: 9,520.'"),
         dict(prompt="Round 9,515 to the nearest 1,000.", svg=half(9000, 10000, 9515), work=RS(9515), a="10,000",
              notes="ASK: 'Which thousands?' (9,000 and 10,000). 'Before or after 9,500?' (after). '9,515 rounded to the nearest 1,000 is 10,000.'"),
-        dict(prompt="Round 3,851 to the nearest 10, 100 and 1,000.", work=RS(3851, 10) + RS(3851, 100) + RS(3851, 1000), a="3,850 · 3,900 · 4,000",
+        dict(wide=True, prompt="Round 3,851 to the nearest 10, 100 and 1,000.", work=R3(3851), a="3,850 · 3,900 · 4,000",
              notes="ASK each time: 'Which column do we check?' (ones, tens, hundreds). Partners say: 'I look at the tens column because I am rounding to the nearest 100.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Round 3,452 to the nearest 10.", svg=half(3450, 3460, 3452), work=RS(3452), a="3,450"),
         dict(stars=1, prompt="Round 7,329 to the nearest 100.", svg=half(7300, 7400, 7329), work=RS(7329), a="7,300"),
         dict(stars=1, prompt="Round 6,700 to the nearest 1,000.", svg=half(6000, 7000, 6700), work=RS(6700), a="7,000"),
-        dict(stars=2, prompt="Sam rounds 2,004 to the nearest 10, 100 and 1,000.", work=RS(2004, 10) + RS(2004, 100) + RS(2004, 1000), a="2,000 · 2,000 · 2,000"),
-        dict(stars=2, prompt="Round each number.", work=RS(8962, 100) + RS(1705, 1000) + RS(7511, 1000), a="9,000 · 2,000 · 8,000"),
+        dict(stars=2, wide=True, prompt="Round 2,004 to the nearest 10, 100 and 1,000.", work=R3(2004), a="2,000 · 2,000 · 2,000"),
+        dict(stars=2, wide=True, prompt="Round 8,962 to the nearest 100. Round 1,705 and 7,511 to the nearest 1,000.", work=f'<p class="frame">8,962 → {BOX} &nbsp; 1,705 → {BOX} &nbsp; 7,511 → {BOX}</p>', a="9,000 · 2,000 · 8,000"),
         dict(stars=2, prompt="Circle the numbers that round to 5,000 to the nearest 1,000.", work=choices(["4,499", "4,500", "4,950", "5,050", "5,499", "5,500"]),
              a="4,500 · 4,950 · 5,050 · 5,499"),
         dict(stars=3, prompt="Eva rounds 4,549 to 4,550, then to 4,600. Is 4,549 to the nearest 100 really 4,600?",
@@ -87,7 +91,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Round 7,126 to the nearest 10.", work=RS(7126), a="7,130"),
-        dict(wide=True, prompt="Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000.", work=RS(4996, 100) + RS(2006, 1000), a="5,000 · 2,000"),
+        dict(wide=True, prompt="Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000.", work=f'<p class="frame">4,996 → {BOX} &nbsp;&nbsp; 2,006 → {BOX}</p>', a="5,000 · 2,000"),
     ],
 )
 
@@ -178,3 +182,66 @@ for p, g in zip(L["exit"], [
     _gd(point="4,996 → 5,000; 2,006 → 2,000.", ell="Frame: “I look at the ___ column.”", tier2="Allow a place value chart.", watch="4,996 → 4,900. Response: “The tens digit is 9.”",
         reveals="Picks the right column. Students who miss it need the TA pre-teach."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note. The notes above stay; upgrade() adds the new parts in the _gd format.
+from lessons import coins_svg
+from defs._yb12 import upgrade_all, polygon
+
+
+def _nl(v, lo, hi):
+    return [{"k": "numberline", "from": lo, "to": hi, "step": (hi - lo) // 10, "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
+
+
+L["warm_domains"] = ["Multiply", "Time", "Shapes", "Money"]
+L["warm4"] = [
+    dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Write the time.<div class="vis">{svg.clock(7, 15, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="7:15 (quarter past 7)",
+         slide="Write the time. (The clock shows quarter past 7.)", strand="Time", when="last term", calc=False),
+    dict(q=f'Count the sides in all.<div class="vis">{polygon(5, r=44)}{polygon(8, r=44)}</div><p class="frame">{BOX} sides</p>', a="13 sides (5 + 8)",
+         slide="A pentagon and an octagon. How many sides in all? ___ sides", strand="Geometry", when="last month", calc=False),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.80",
+         slide="Find the total: QR 1, 0.50, 0.25 and 0.05. QR ___", strand="Money", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will round 4-digit numbers to the nearest 10, 100 or 1,000. We check a different digit each time."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, time, shapes, money.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have a clock, shape cards and play money (QR 1 note, coins) ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn which digit to check for each kind of rounding.</p><h4>Teaching point</h4>", 1)
+S10 = ["Find the 2 multiples of 10.", "Check the ones digit: 0 to 4 back, 5 to 9 on.", "Write the closer multiple."]
+S100 = ["Find the 2 multiples of 100.", "Check the tens digit: 0 to 4 back, 5 to 9 on.", "Write the closer multiple."]
+S1000 = ["Find the 2 multiples of 1,000.", "Check the hundreds digit: 0 to 4 back, 5 to 9 on.", "Write the closer multiple."]
+SALL = ["Nearest 10: check the ones.", "Nearest 100: check the tens.", "Nearest 1,000: check the hundreds.", "Write each answer."]
+upgrade_all(L, "prereq", [
+    ("In this problem we find the thousand after 2,478.", ["2,478 has 2 thousands.", "The next thousand is 3,000.", "Write 3,000."], _nl(2478, 2000, 3000)),
+    ("In this problem we round 628 to the nearest 10.", S10, _nl(628, 620, 630)),
+    ("In this problem we find the hundreds digit.", ["Say the number: 3,851.", "Thousands, hundreds, tens, ones.", "The hundreds digit is 8."], [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}]),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we round 2,478 to the nearest 10.", S10, _nl(2478, 2470, 2480) + [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2478}]),
+    ("In this problem we round the same number to the nearest 100.", S100, _nl(2478, 2400, 2500)),
+    ("In this problem we round the same number to the nearest 1,000.", S1000, _nl(2478, 2000, 3000)),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we round 9,515 to the nearest 100.", S100, _nl(9515, 9500, 9600)),
+    ("In this problem we round 9,515 to the nearest 10.", S10, _nl(9515, 9510, 9520)),
+    ("In this problem we round 9,515 to the nearest 1,000.", S1000, _nl(9515, 9000, 10000)),
+    ("In this problem we round 3,851 three ways.", SALL, [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 3851}] + _nl(3851, 3000, 4000)),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we round 3,452 to the nearest 10.", None, _nl(3452, 3450, 3460)),
+    ("In this problem we round 7,329 to the nearest 100.", None, _nl(7329, 7300, 7400)),
+    ("In this problem we round 6,700 to the nearest 1,000.", None, _nl(6700, 6000, 7000)),
+    ("In this problem we round 2,004 three ways.", None, [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}]),
+    ("In this problem we round 3 numbers.", None, _nl(8962, 8900, 9000) + _nl(7511, 7000, 8000)),
+    ("In this problem we find the numbers that round to 5,000.", None, [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}]),
+    ("In this problem we check Eva. Eva rounds twice.", None, _nl(4549, 4500, 4600)),
+    ("In this problem we find a number that rounds to 2,600 and to 3,000.", None, [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all"}]),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we round 7,126 to the nearest 10.", S10, _nl(7126, 7120, 7130)),
+    ("In this problem we round 4,996 and 2,006.", ["4,996 to the nearest 100: check the tens: 9.", "It rounds to 5,000.", "2,006 to the nearest 1,000: check the hundreds: 0.", "It rounds to 2,000."], _nl(4996, 4900, 5000)),
+])

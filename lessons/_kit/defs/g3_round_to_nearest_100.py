@@ -51,13 +51,13 @@ L = dict(
         stem="___ is between ___ and ___. It is closer to ___. ___ rounded to the nearest 100 is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Round 130 to the nearest 100.", svg=write(rline(100, 200, 10, value=130)), work=RF(130),
+        dict(wide=True, prompt="Round 130 to the nearest 100.", svg=rline(100, 200, 10, value=130), work=RS(130),
              a="130 is between 100 and 200. It is closer to 100. 130 rounds to 100.",
              notes="SAY: '130 is between 100 and 200.' Count the jumps of 10 back to 100 (3) and on to 200 (7). 'It is closer to 100. 130 rounded to the nearest 100 is 100.' Point: '130 is before the red halfway mark, 150.'"),
-        dict(wide=True, prompt="Round 270 to the nearest 100.", svg=write(rline(200, 300, 10, value=270)), work=RF(270),
+        dict(wide=True, prompt="Round 270 to the nearest 100.", svg=rline(200, 300, 10, value=270), work=RS(270),
              a="270 is between 200 and 300. It is closer to 300. 270 rounds to 300.",
              notes="ASK: 'Which two hundreds?' (200 and 300). 'Before or after halfway, 250?' (after). SAY: '270 is closer to 300. The tens digit is 7.'"),
-        dict(wide=True, prompt="Round 138 to the nearest 100. Write the two hundreds in the boxes.", svg=rline(100, 200, 10, value=138, end_boxes=True), work=RF(138),
+        dict(wide=True, prompt="Round 138 to the nearest 100.", svg=rline(100, 200, 10, value=138, labels=[100, 150, 200]), work=RS(138),
              a="138 is between 100 and 200. It is closer to 100. 138 rounds to 100.",
              notes="THINK ALOUD: '138 is between 100 and 200. Halfway is 150. 138 is before 150, so it is closer to 100.' SAY: 'Check the tens digit: 3. Not the ones.' Watch for 140 (rounding to the nearest 10)."),
     ],
@@ -78,8 +78,8 @@ L = dict(
         dict(stars=1, prompt="Round 230 to the nearest 100.", svg=half(200, 300, 230), work=RS(230), a="200"),
         dict(stars=1, prompt="Round 580 to the nearest 100.", svg=half(500, 600, 580), work=RS(580), a="600"),
         dict(stars=1, prompt="Round 750 to the nearest 100.", svg=half(700, 800, 750), work=RS(750), a="800 (halfway goes to the next hundred)"),
-        dict(stars=2, prompt="Round each number to the nearest 100.", work=RS(432) + RS(167) + RS(819), a="400 · 200 · 800"),
-        dict(stars=2, prompt="Round each number to the nearest 100.", work=RS(95) + RS(450) + RS(909), a="100 · 500 · 900"),
+        dict(stars=2, wide=True, prompt="Round each number to the nearest 100.", work=f'<p class="frame">432 → {BOX} &nbsp; 167 → {BOX} &nbsp; 819 → {BOX}</p>', a="400 · 200 · 800"),
+        dict(stars=2, wide=True, prompt="Round each number to the nearest 100.", work=f'<p class="frame">95 → {BOX} &nbsp; 450 → {BOX} &nbsp; 909 → {BOX}</p>', a="100 · 500 · 900"),
         dict(stars=2, prompt="Read the Roman numeral LXIII. Round it to the nearest 100.", work=f'<p class="frame">LXIII = {BOX}</p>' + f'<p class="frame">It rounds to {BOX}</p>',
              a="LXIII = 63. 63 rounds to 100."),
         dict(stars=3, prompt="What is the smallest and the greatest whole number that rounds to 400?",
@@ -176,3 +176,63 @@ for p, g in zip(L["exit"], [
     _gd(point="44 → 0, 250 → 300.", ell="Frame: “___ rounds to ___.”", tier2="Allow a 0 to 1,000 line.", watch="44 → 100 or 250 → 200. Response: “Before halfway, back; on halfway, next.”",
         reveals="Rounding to 0 and the halfway rule. Students who miss these need the TA pre-teach."),
 ]): p["guide"] = g
+
+# ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
+# Tools on every note. The notes above stay; upgrade() adds the new parts in the _gd format.
+from lessons import coins_svg, notes_svg
+from defs._yb12 import upgrade_all, polygon, bar10
+
+
+def _nl(v, lo, hi):
+    return [{"k": "numberline", "from": lo, "to": hi, "step": 10 if hi - lo <= 200 else 100, "labels": [lo, (lo + hi) // 2, hi], "marks": [v]}]
+
+
+L["warm_domains"] = ["Divide", "Data", "Fractions", "Length"]
+L["warm4"] = [
+    dict(q='<p class="big">36 ÷ 4 =</p>', a="9", slide="36 ÷ 4 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=f'Picture graph: juice 14, water 9. Find how many more chose juice.<p class="frame">{BOX} more</p>', a="5 more",
+         slide="Juice 14, water 9. How many more chose juice?", strand="Data", when="last term", calc=False),
+    dict(q=f'Write the fraction that is shaded.<div class="vis">{bar10(7, w=260, h=50)}</div><p class="frame">{BOX}</p>', a="7/10",
+         slide="Write the fraction that is shaded. (7 of 10 equal parts)", strand="Fractions", when="last month", calc=False),
+    dict(q=f'A desk is 76 cm long. A mat is 48 cm long. Find how much longer the desk is.<p class="frame">{BOX} cm</p>', a="28 cm",
+         slide="A desk is 76 cm. A mat is 48 cm. How much longer is the desk? ___ cm", strand="Length", when="last week", calc=False),
+]
+L["student_intro"] = "In this lesson we will round a number to the nearest 100. We find the 2 hundreds it is between and pick the closer one."
+L["guide"]["Warm-up"] = "<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: divide, data, fractions, length.</p>"
+L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have counters, fraction strips and a ruler ready.")
+L["learn_guide"] = L["learn_guide"].replace("<h4>Teaching point</h4>", "<h4>Introduce</h4><p>In this part we learn to round to the nearest 100.</p><h4>Teaching point</h4>", 1)
+S3 = ["Find the 2 hundreds: before and after.", "Is it before or after the red halfway mark (…50)?", "Pick the closer hundred.", "Say: “___ rounded to the nearest 100 is ___.”"]
+upgrade_all(L, "prereq", [
+    ("In this problem we find the hundred after 270.", ["270 has 2 hundreds.", "The next hundred is 300.", "Write 300."], _nl(270, 200, 300)),
+    ("In this problem we find the tens digit.", ["Say the number: 384.", "Hundreds, tens, ones: the middle digit is the tens.", "Write 8."], [{"k": "pvchart", "digits": 384}]),
+    ("In this problem we find how a multiple of 100 ends.", ["Say some multiples of 100: 100, 200, 300.", "Look at the last 2 digits.", "Circle 00."], [{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}]),
+])
+upgrade_all(L, "ido", [
+    ("In this problem we round 130 to the nearest 100.", S3, _nl(130, 100, 200)),
+    ("In this problem we round 270 to the nearest 100.", S3, _nl(270, 200, 300)),
+    ("In this problem we round 138. We look at the tens digit.", S3, _nl(138, 100, 200) + [{"k": "pvchart", "digits": 138}]),
+])
+upgrade_all(L, "wedo", [
+    ("In this problem we round 384 to the nearest 100.", S3, _nl(384, 300, 400)),
+    ("In this problem we round 650. It is exactly halfway.", ["Find the 2 hundreds: 600 and 700.", "650 is on the halfway mark.", "Halfway goes to the next hundred: 700."], _nl(650, 600, 700)),
+    ("In this problem we round 31 to the nearest 100.", ["Find the 2 hundreds: 0 and 100.", "31 is before 50.", "It rounds to 0."], _nl(31, 0, 100)),
+    ("In this problem we check Tiny. Tiny says 523 rounds to 520.", ["Does 520 end in 00? No.", "523 is between 500 and 600.", "Before 550: it rounds to 500."], _nl(523, 500, 600)),
+])
+upgrade_all(L, "youdo", [
+    ("In this problem we round 230 to the nearest 100.", None, _nl(230, 200, 300)),
+    ("In this problem we round 580 to the nearest 100.", None, _nl(580, 500, 600)),
+    ("In this problem we round 750. It is on the halfway mark.", None, _nl(750, 700, 800)),
+    ("In this problem we round 432, 167 and 819.", None, _nl(167, 100, 200) + [{"k": "pvchart", "digits": 432}]),
+    ("In this problem we round 95, 450 and 909.", None, _nl(95, 0, 100) + [{"k": "pvchart", "digits": 909}]),
+    ("In this problem we read a Roman numeral, then round it.", None, _nl(63, 0, 100)),
+    ("In this problem we find the smallest and greatest numbers that round to 400.", None, [{"k": "numberline", "from": 300, "to": 500, "step": 50, "labels": "all", "marks": [350, 449]}]),
+    ("In this problem we check Alex. Alex says 40 cannot be rounded.", None, _nl(40, 0, 100)),
+])
+upgrade_all(L, "exit", [
+    ("In this problem we round 713 to the nearest 100.", S3, _nl(713, 700, 800)),
+    ("In this problem we round 44 and 250.", S3, _nl(250, 200, 300)),
+])
