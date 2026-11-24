@@ -305,4 +305,5 @@ upgrade(L, {
    "Count back from 14 on a number line; play dirham coins; base 10 for 407; column grid for 245 + 32.",
    learn=dict(intro="In this part we learn 3 words: line up, exchange, no tens.",
               point="An exchange keeps the value the same: 1 ten is 10 ones. A 0 means there is nothing to exchange there, so we go to the next place first."))
+L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]     # the true or false test item before the long 400 − 26
 finish(L)
