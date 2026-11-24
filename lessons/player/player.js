@@ -175,7 +175,14 @@
       if (pc.k === 'p100' || pc.k === 'p10' || pc.k === 'p1') d.textContent = pc.k.slice(1);
       if (pc.k === 'pvchart') d.innerHTML = '<div>Hundreds</div><div>Tens</div><div>Ones</div><i></i><i></i><i></i>';
       d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
-      d.title = 'Drag to move. Double-click to remove. Counters: click to flip colour.';
+      d.style.transform = 'scale(' + (pc.s || 1) + ')';
+      d.title = 'Drag to move. Drag the corner to resize. Double-click to remove. Counters: click to flip colour.';
+      const rz = document.createElement('b'); rz.className = 'rz'; rz.title = 'Drag to make bigger or smaller'; d.appendChild(rz);
+      let rs;
+      rz.addEventListener('pointerdown', e => { e.stopPropagation(); rz.setPointerCapture(e.pointerId); const r = d.getBoundingClientRect(); rs = { x: e.clientX, w: r.width, s: pc.s || 1 }; });
+      rz.addEventListener('pointermove', e => { if (!rs) return; e.stopPropagation();
+        pc.s = Math.max(0.3, Math.min(5, rs.s * (rs.w + e.clientX - rs.x) / rs.w)); d.style.transform = 'scale(' + pc.s + ')'; });
+      rz.addEventListener('pointerup', e => { e.stopPropagation(); rs = null; store('pieces', pieces); });
       let sx, sy, ox, oy, moved;
       d.addEventListener('pointerdown', e => { d.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = pc.x; oy = pc.y; moved = false; e.stopPropagation(); });
       d.addEventListener('pointermove', e => {
@@ -200,9 +207,19 @@
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
     p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 40 + (++pz);
-    p.innerHTML = `<div class="ph"><span>${title}</span><span><button class="sm">−</button><button class="x">✕</button></span></div><div class="pb2"></div>`;
+    p.innerHTML = `<div class="ph"><span>${title}</span><span><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to resize"></b>`;
     document.body.appendChild(p);
-    bodyFn(p.querySelector('.pb2'));
+    const body = p.querySelector('.pb2');
+    bodyFn(body);
+    let z = PANEL_ZOOM[id] || 1;
+    const setZ = v => { z = Math.max(0.5, Math.min(3, v)); body.style.zoom = z; PANEL_ZOOM[id] = z; };
+    setZ(z);
+    p.querySelector('.zm').onclick = () => setZ(z / 1.2);
+    p.querySelector('.zp').onclick = () => setZ(z * 1.2);
+    const prz = p.querySelector('.rz'); let pr;
+    prz.addEventListener('pointerdown', e => { prz.setPointerCapture(e.pointerId); pr = { x: e.clientX, w: p.offsetWidth, z }; e.preventDefault(); });
+    prz.addEventListener('pointermove', e => { if (pr) setZ(pr.z * (pr.w + e.clientX - pr.x) / pr.w); });
+    prz.addEventListener('pointerup', () => pr = null);
     p.querySelector('.x').onclick = () => p.remove();
     p.querySelector('.sm').onclick = () => { const b = p.querySelector('.pb2'); b.style.display = b.style.display === 'none' ? '' : 'none'; };
     const h = p.querySelector('.ph'); let sx, sy, ox, oy;
@@ -210,14 +227,24 @@
     h.addEventListener('pointermove', e => { if (sx === undefined) return; p.style.left = ox + e.clientX - sx + 'px'; p.style.top = oy + e.clientY - sy + 'px'; });
     h.addEventListener('pointerup', () => sx = undefined);
   }
-  const SHADES = ['', '#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6'];
+  const PANEL_ZOOM = {};
   const TOOLS = {
-    hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: click to shade (click again to change colour)', b => {
-      let t = '<table class="hs">';
-      for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td data-s="0">${r * 10 + c}</td>`; t += '</tr>'; }
-      b.innerHTML = t + '</table><div style="margin-top:6px"><button class="clr">Clear shading</button></div>';
-      b.querySelectorAll('td').forEach(td => td.onclick = () => { const s = (+td.dataset.s + 1) % SHADES.length; td.dataset.s = s; td.style.background = SHADES[s]; });
-      b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.dataset.s = 0; td.style.background = ''; });
+    hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: pick a colour, then click or drag over squares', b => {
+      const COLS = ['#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6', '#ffbf80', '#d4b3f0'];
+      let pick = COLS[0], down = false, mode = null;
+      let t = '<div class="hpal">' + COLS.map((c, k) => `<button class="sw${k ? '' : ' on'}" data-c="${c}" style="background:${c}"></button>`).join('') +
+        '<button class="sw er" data-c="" title="Eraser">⌫</button><button class="clr">Clear all</button></div><table class="hs">';
+      for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td>${r * 10 + c}</td>`; t += '</tr>'; }
+      b.innerHTML = t + '</table>';
+      b.querySelectorAll('.sw').forEach(sw => sw.onclick = () => { pick = sw.dataset.c; b.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === sw)); });
+      const paint = td => { td.style.background = mode; td.dataset.c = mode; };
+      b.querySelectorAll('td').forEach(td => {
+        td.addEventListener('pointerdown', e => { e.preventDefault(); down = true; mode = (td.dataset.c === pick && pick) ? '' : pick; paint(td); });
+        td.addEventListener('pointerenter', () => { if (down) paint(td); });
+      });
+      document.addEventListener('pointerup', () => down = false);
+      b.querySelector('.hs').addEventListener('pointerdown', e => { if (e.target.tagName === 'TD') e.target.releasePointerCapture && e.target.releasePointerCapture(e.pointerId); });
+      b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.style.background = ''; td.dataset.c = ''; });
     }, 60, 60)],
     multchart: ['✖️ Times chart', () => panel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
       let t = '<table class="mc"><tr><td class="h">×</td>';
