@@ -1,0 +1,205 @@
+"""G4 · Short division.
+Sources: WRM Y5 Spring Block 1 (Multiplication and division B) Step 7 teaching slides, worksheet, answers, true or
+false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: place value counters in groups of the
+divisor, the DMSB steps card (Divide, Multiply, Subtract, Bring down) and short division on squared paper with
+place value headings and small red exchanged digits."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._w09_g3g4 import says_t
+from defs.g4_recognise_equivalent_fractions import row
+from defs._g4_fractions import col
+from defs._w07_g4 import bus, dmsb, pvc
+
+TINY = lambda t: says_t("Tiny", t, w=330, fs=24)
+
+L = dict(
+    id="G4_Short_division", warm_h=30, check_h=46,
+    tools=["pvchart", "counters", "multchart", "grid"],
+    grade="Grade 4",
+    title="Short division",
+    ican="I can divide a 2-digit or 3-digit number by a 1-digit number using short division.",
+    ccss="4.NBT.B.6",
+    wrm="WRM Year 5 · Spring Block 1 · Step 7",
+    warm_domains=["Measure", "Fractions", "Time", "Money"],
+    warm=[
+        dict(low=dict(q=f'A rectangle is 10 cm long and 3 cm wide. What is its perimeter?<p class="big">{SBOX} cm</p>', a="26 cm", slide="A rectangle is 10 cm long and 3 cm wide. What is its perimeter?"),
+             high=dict(q=f'A rectangle has a perimeter of 24 cm. It is 8 cm long. How wide is it?<p class="big">{SBOX} cm</p>', a="4 cm", slide="A rectangle has a perimeter of 24 cm. It is 8 cm long. How wide is it?")),
+        dict(low=dict(q=f'How many eighths make 1 whole?<p class="big">{SBOX}</p>', a="8", slide="How many eighths make 1 whole? ___"),
+             high=dict(q=f'How many quarters make 3 wholes?<p class="big">{SBOX}</p>', a="12", slide="How many quarters make 3 wholes? ___")),
+        dict(low=dict(q=f'It is 9:35. What time will it be in 20 minutes?<p class="big">{SBOX}</p>', a="9:55", slide="It is 9:35. What time will it be in 20 minutes?"),
+             high=dict(q=f'Art class ends at 9:35. It started 50 minutes earlier. When did it start?<p class="big">{SBOX}</p>', a="8:45", slide="Art class ends at 9:35. It started 50 minutes earlier. When did it start?")),
+        dict(low=dict(q=f'4 nickels + 3 dimes =<p class="big">{SBOX}¢</p>', a="50¢", slide="4 nickels + 3 dimes = ___¢"),
+             high=dict(q=f'Make 70¢ with exactly 4 coins. Which coins?{lines(1)}', a="2 quarters and 2 dimes", slide="Make 70¢ with exactly 4 coins. Which coins?")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">24 ÷ 3 = {SBOX}</p>', a="8", slide="24 ÷ 3 = ___"),
+        dict(q=f'<p class="big">1 hundred = {SBOX} tens</p>', a="10", slide="1 hundred = ___ tens"),
+        dict(q=f'<p class="big">93 ÷ 3 = {SBOX}</p>', a="31 (90 ÷ 3 = 30 and 3 ÷ 3 = 1)", slide="93 ÷ 3 = ___"),
+    ],
+    intro=dict(
+        vocab=[("short division", "a written way to divide, one place at a time"),
+               ("greatest place", "the column on the left: start there"),
+               ("exchange", "1 ten left over makes 10 ones in the next column")],
+        svg=col(dmsb(), bus("51", 3, "17", {1: 2}), gap=18),
+        rule="Start with the greatest place. Divide, multiply, subtract, then exchange what is left into the next place.",
+        stem="First I divide the ___. I exchange the ___ left over for ___. Then I divide the ___.",
+    ),
+    ido=[
+        dict(prompt="69 ÷ 3", svg=row(pvc([6, 9], divisor=3), bus("69", 3), gap=40), a="2 groups of 3 tens, 3 groups of 3 ones: 69 ÷ 3 = 23",
+             notes="SAY: 'How many groups of 3 tens? Count the rings: 2.' Write 2 in the tens column. 'How many groups of 3 ones? 3.' Write 3. SAY: 'D: 6 tens ÷ 3 = 2 tens. M: 2 × 3 = 6. S: 6 − 6 = 0, nothing to exchange.' Answer 23."),
+        dict(prompt="742 ÷ 2", svg=bus("742", 2), a="7 ÷ 2 = 3 r 1, exchange: 14 ÷ 2 = 7, 2 ÷ 2 = 1. 742 ÷ 2 = 371",
+             notes="THINK ALOUD with DMSB: 'D: 7 hundreds ÷ 2 = 3. M: 3 × 2 = 6. S: 7 − 6 = 1 hundred left. B: exchange it, write a small 1 before the 4: 14 tens.' 14 ÷ 2 = 7. 2 ÷ 2 = 1. Answer 371. CHECK: 371 × 2 = 742."),
+        dict(prompt="624 ÷ 6", svg=bus("624", 6), a="6 ÷ 6 = 1, 2 ÷ 6 = 0 r 2, exchange: 24 ÷ 6 = 4. 624 ÷ 6 = 104",
+             notes="SAY: '6 ÷ 6 = 1.' ASK: 'How many 6s in 2 tens?' (0.) SAY: 'Write 0 as a placeholder. Exchange 2 tens for 20 ones: 24.' 24 ÷ 6 = 4. Answer 104. Point: never skip the 0."),
+    ],
+    wedo=[
+        dict(prompt="963 ÷ 3. Ring groups of 3 in each column.", svg=row(pvc([9, 6, 3], per_row=3), bus("963", 3), gap=30), a="3 groups of 3 hundreds, 2 groups of 3 tens, 1 group of 3 ones: 321",
+             notes="Partners ring groups of 3 counters in each column, then count the rings: 3, 2, 1. Write each digit in its column: 321."),
+        dict(prompt="756 ÷ 6", svg=bus("756", 6), a="7 ÷ 6 = 1 r 1, 15 ÷ 6 = 2 r 3, 36 ÷ 6 = 6. 756 ÷ 6 = 126",
+             notes="Say DMSB together for each column. ASK: 'What is left after 7 ÷ 6?' (1 hundred.) 'Where does it go?' (Small 1 before the 5.) 15 ÷ 6 = 2 r 3. 36 ÷ 6 = 6."),
+        dict(prompt="816 ÷ 8", svg=bus("816", 8), a="8 ÷ 8 = 1, 1 ÷ 8 = 0 r 1, 16 ÷ 8 = 2. 816 ÷ 8 = 102",
+             notes="ASK: 'How many 8s in 1 ten?' (0.) 'What do we write?' (0, then exchange the 1 ten.) 16 ÷ 8 = 2. Answer 102."),
+        dict(prompt="Tiny says 952 ÷ 4 = 210. Is Tiny right?", svg=row(bus("952", 4, "210", write=False), TINY("952 ÷ 4 = 210"), gap=30),
+             work=yes_no() + f'<p class="frame">952 ÷ 4 = {BOX}</p>', a="No. Tiny did not exchange the remainders. 9 ÷ 4 = 2 r 1, 15 ÷ 4 = 3 r 3, 32 ÷ 4 = 8. 952 ÷ 4 = 238",
+             notes="ASK: 'Check: 210 × 4 = 840. Is that 952?' SAY: '9 ÷ 4 = 2 with 1 hundred left. Tiny lost it.' Redo with exchanges: 238."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Work out 648 ÷ 2, one place at a time.",
+             work=S("6 hundreds ÷ 2 = □ hundreds", "4 tens ÷ 2 = □ tens", "8 ones ÷ 2 = □ ones", "648 ÷ 2 = □"), a="3 · 2 · 4 · 324"),
+        dict(stars=1, prompt="78 ÷ 3. Use the counters to help.", svg=row(pvc([7, 8], per_row=3), bus("78", 3), gap=30), a="7 ÷ 3 = 2 r 1, 18 ÷ 3 = 6. 78 ÷ 3 = 26"),
+        dict(stars=1, prompt="484 ÷ 4", svg=bus("484", 4), a="121"),
+        dict(stars=2, prompt="672 ÷ 4", svg=bus("672", 4), a="6 ÷ 4 = 1 r 2, 27 ÷ 4 = 6 r 3, 32 ÷ 4 = 8. 672 ÷ 4 = 168"),
+        dict(stars=2, prompt="927 ÷ 9", svg=bus("927", 9), a="9 ÷ 9 = 1, 2 ÷ 9 = 0 r 2, 27 ÷ 9 = 3. 927 ÷ 9 = 103"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=f'<p class="big">525 ÷ 5 {SBOX} 312 ÷ 3</p>', svg=row(bus("525", 5), bus("312", 3), gap=40),
+             a="525 ÷ 5 = 105 and 312 ÷ 3 = 104, so 525 ÷ 5 &gt; 312 ÷ 3"),
+        dict(stars=3, prompt="Tiny says 615 ÷ 3 = 25. Find the mistake.", svg=row(TINY("615 ÷ 3 = 25"), bus("615", 3), gap=30),
+             work=f'<p class="frame">The mistake is {BOX}</p><p class="frame">615 ÷ 3 = {BOX}</p>', a="Tiny missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 615 ÷ 3 = 205"),
+        dict(stars=3, prompt="Use each digit card once: 2, 4, 6, 8. Make a division with no remainder.",
+             work=f'<p class="big">{SBOX}{SBOX}{SBOX} ÷ {SBOX} = {BOX}</p>' + lines(2),
+             a="Many answers, for example 864 ÷ 2 = 432, 468 ÷ 2 = 234, 624 ÷ 8 = 78, 264 ÷ 8 = 33"),
+    ],
+    exit=[
+        dict(wide=True, work="", prompt="738 ÷ 6. Use short division.", svg=bus("738", 6), a="7 ÷ 6 = 1 r 1, 13 ÷ 6 = 2 r 1, 18 ÷ 6 = 3. 738 ÷ 6 = 123"),
+        dict(wide=True, work="", prompt="412 ÷ 4. Use short division.", svg=bus("412", 4), a="4 ÷ 4 = 1, 1 ÷ 4 = 0 r 1, 12 ÷ 4 = 3. 412 ÷ 4 = 103"),
+    ],
+)
+
+# ---------- Guide D (Y5 Spr B1 Step 7), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 7 · Short division"
+L["guide_url"] = "https://drive.google.com/file/d/13113q8k41Auzj2skZkXe-6o3tnque4gf/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Short division works one place at a time from the greatest place, using Divide, Multiply, Subtract, Bring down, and exchanging what is left into the next place: “I exchange the ___ left over for ___.”</p>
+<div class="dnm"><b>Do not miss:</b> when a place cannot be divided, write 0 in the answer, then exchange. 624 ÷ 6 = 104, not 14.</div>
+<h4>Key model</h4><p>Place value counters in groups of the divisor next to short division on squared paper. The DMSB card stays on the board.</p>
+<h4>Avoid</h4><p>Starting from the ones. Writing the exchanged digit as a full-size digit.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: measure, fractions, time, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>A division fact: 24 ÷ 3 = 8.</li><li>Exchange: 1 hundred = 10 tens.</li><li>Divide by partitioning: 93 ÷ 3 = 31.</li></ul>
+<div class="dnm"><b>Gate:</b> if division facts are not secure, give a multiplication chart (read down the column).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>short division</b> = divide one place at a time</li><li><b>greatest place</b> = start on the left</li><li><b>exchange</b> = what is left moves to the next place</li></ul>
+<h4>Teacher words</h4><ul><li>“How many groups of 3 tens?”</li><li>“What is left? Where does it go?”</li><li>“D, M, S, B. Say it with me.”</li></ul>
+<h4>Routine</h4><p>Divide, Multiply, Subtract, Bring down (exchange), then the next place. Check with multiplication.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>69 ÷ 3: counters, no exchange.</li><li>742 ÷ 2: exchange 1 hundred into tens.</li><li>624 ÷ 6: a 0 in the answer.</li></ol>
+<h4>Watch for</h4><ul><li><b>Lost remainder:</b> “What is left? Write it small in front of the next digit.”</li><li><b>Missing 0:</b> “No 6s in 2 tens: write 0.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A says D and M, partner B says S and B. Swap each column.</p>
+<h4>Watch for</h4><ul><li><b>Tiny's 210:</b> “Check: 210 × 4 = 840.”</li><li><b>Writes 15 in the answer:</b> “One digit in each place.”</li></ul>
+<h4>If stuck</h4><p>Back to counters: ring groups of the divisor, exchange one counter for 10 of the next place.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, place value charts and multiplication charts on the tables (read the chart down the column).</p>
+<h4>Skip if overloaded</h4><p>Protect: short division with one exchange. Leave the ★★★ digit cards until two problems are correct.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>738 ÷ 6 = 123. Shows: exchanges twice.</li><li>412 ÷ 4 = 103. Shows: writes the 0 in the tens.</li></ul>
+<h4>Show call</h4><p>“Is 856 ÷ 4 = 214? How do you know?” (Check: 214 × 4 = 856.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“First I divide the ___.” “I exchange the ___ left over for ___.” “Then I divide the ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have play coins, a clock and a ruler ready.")
+L["learn_guide"] = _gd(point="Divide one place at a time from the greatest place. Exchange what is left.",
+                       ell="Pre-teach 3 words: short division, greatest place, exchange. Gesture DMSB with four fingers.",
+                       student="“First I divide the tens. I exchange the 2 tens left over for 20 ones. Then I divide the ones.” Rehearse: choral, partner, alone.",
+                       tier2="DMSB card on every desk. Counters for the first problems.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Recall a division fact.", say="“How many 3s make 24?”",
+        ell="Frame: “24 divided by 3 is ___.”", tier2="Multiplication chart: find 24 in the 3s column.",
+        watch="Writing 21 (subtracting). Response: “How many groups of 3?”"),
+    _gd(point="Exchange between places.", say="“1 hundred is how many tens?”",
+        ell="Frame: “1 hundred equals ___ tens.”", tier2="Swap a hundred flat for ten rods.",
+        watch="Writing 100. Response: “How many tens, not how many ones.”",
+        stuck="Gate: if exchange is not secure, model it with base 10 first."),
+    _gd(point="Divide each place.", say="“9 tens ÷ 3 and 3 ones ÷ 3.”",
+        ell="Frame: “90 divided by 3 is ___.”", tier2="Counters on a place value chart.",
+        watch="Writing 13. Response: “9 tens ÷ 3 is 3 tens.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Count the rings in each column.", say="“How many groups of 3 tens?”",
+        student="“First I divide the tens. Then I divide the ones.”",
+        ell="Point to each ring while counting.", tier2="Real counters on a place value chart.",
+        steps="1. 6 tens ÷ 3 = 2 tens. 2. 9 ones ÷ 3 = 3 ones. 3. Answer 23.",
+        watch="Writing 32. Response: “Tens answer goes in the tens column.”"),
+    _gd(point="Exchange a hundred into tens.", say="“What is left? Write it small.”",
+        student="“I exchange the 1 hundred left over for 10 tens.”",
+        ell="Gesture sliding the 1 to the next column.", tier2="Swap one hundred counter for 10 tens.",
+        steps="1. 7 ÷ 2 = 3 r 1. 2. Small 1 before 4: 14. 3. 14 ÷ 2 = 7. 4. 2 ÷ 2 = 1.",
+        watch="Writing 321 (lost the 1). Response: “Where did the 1 hundred go?”"),
+    _gd(point="A 0 in the answer.", say="“How many 6s in 2 tens?”",
+        student="“There are no 6s in 2, so I write 0 and exchange.”",
+        ell="Frame: “There are ___ sixes in ___.”", tier2="Counters: 2 tens cannot make a group of 6.",
+        steps="1. 6 ÷ 6 = 1. 2. 2 ÷ 6 = 0 r 2. 3. 24 ÷ 6 = 4. 4. Answer 104.",
+        watch="Writing 14. Response: “Check: 14 × 6 = 84.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Ring groups of 3 in each place.", say="“Ring, count, write.”", student="“963 divided by 3 is 321.”",
+        ell="Partner A rings, partner B counts aloud.", tier2="Real counters.",
+        watch="Ringing groups of 2. Response: “We divide by 3: groups of 3.”"),
+    _gd(point="Exchange twice.", say="“D, M, S, B for each column.”", student="“756 divided by 6 is 126.”",
+        ell="Partner A says D and M, B says S and B.", tier2="DMSB card: tick each step.",
+        watch="Forgetting the 3 left after 15 ÷ 6. Response: “What is left? Write it small.”"),
+    _gd(point="0 in the tens.", say="“How many 8s in 1 ten?”", student="“There are no 8s in 1, so I write 0.”",
+        ell="Frame: “There are ___ eights in ___.”", tier2="Counters: 1 ten cannot make 8.",
+        watch="Writing 12. Response: “Check: 12 × 8 = 96.”"),
+    _gd(point="Check with multiplication (Tiny).", say="“Multiply Tiny's answer by 4.”", student="“Tiny is wrong. 952 divided by 4 is 238.”",
+        ell="Frame: “Tiny forgot to ___.”", tier2="Counters for the first column.",
+        watch="Agreeing with Tiny. Response: “What is left after 9 ÷ 4?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Divide each place.",
+        steps="1. 6 hundreds ÷ 2. 2. 4 tens ÷ 2. 3. 8 ones ÷ 2. 4. Put them together.",
+        tell="“One place at a time, from the left.”", ell="Frame: “6 hundreds divided by 2 is ___ hundreds.”",
+        tier2="Counters on a place value chart.", watch="Writing 300 in the first box. Response: “How many hundreds?”"),
+    _gd(point="One exchange, with counters.",
+        steps="1. Ring groups of 3 tens: 2. 2. 1 ten left: exchange for 10 ones. 3. 18 ones ÷ 3 = 6.",
+        tell="“What is left? Exchange it.”", ell="Frame: “I exchange the 1 ten left over for 10 ones.”",
+        tier2="Real counters.", watch="Writing 2 r 1 and stopping. Response: “Exchange the ten and keep going.”"),
+    _gd(point="No exchange.",
+        steps="1. 4 ÷ 4 = 1. 2. 8 ÷ 4 = 2. 3. 4 ÷ 4 = 1.",
+        tell="“Divide each digit from the left.”", ell="Frame: “4 hundreds divided by 4 is ___.”",
+        tier2="Counters.", watch="Writing 12. Response: “One digit for each place.”"),
+    _gd(point="★★ Two exchanges.",
+        steps="1. 6 ÷ 4 = 1 r 2. 2. 27 ÷ 4 = 6 r 3. 3. 32 ÷ 4 = 8.",
+        tell="“Write each remainder small in front of the next digit.”", ell="Frame: “There are ___ fours in ___.”",
+        tier2="Multiplication chart: 4s column.", watch="Using 7 instead of 27. Response: “Read the small digit too.”"),
+    _gd(point="★★ A 0 in the tens.",
+        steps="1. 9 ÷ 9 = 1. 2. 2 ÷ 9 = 0 r 2. 3. 27 ÷ 9 = 3.",
+        tell="“No 9s? Write 0.”", ell="Frame: “There are no nines in 2, so I write 0.”",
+        tier2="Check: 13 × 9 = 117.", watch="Writing 13. Response: “Check with multiplication.”"),
+    _gd(point="★★ Compare two divisions.",
+        steps="1. 525 ÷ 5 = 105. 2. 312 ÷ 3 = 104. 3. Compare.",
+        tell="“Work out both, then compare.”", ell="Frame: “___ is greater than ___.”",
+        tier2="Forced choice: &gt; or &lt;.", watch="Comparing 525 and 312 only. Response: “Compare the answers.”"),
+    _gd(point="★★★ Find the missing 0.", student="“Tiny forgot the 0 in the tens.”",
+        steps="1. Check: 25 × 3 = 75. 2. 6 ÷ 3 = 2. 3. 1 ÷ 3 = 0 r 1. 4. 15 ÷ 3 = 5.",
+        tell="“Check Tiny with multiplication.”", ell="Frame: “The mistake is ___.”",
+        tier2="Counters for 1 ten.", watch="Saying 25 is right. Response: “Is 25 × 3 = 615?”",
+        reveals="Understands the placeholder 0."),
+    _gd(point="★★★ Make a division.", student="“864 ÷ 2 = 432 has no remainder.”",
+        steps="1. Choose a divisor. 2. Make a 3-digit number. 3. Divide. 4. Check there is no remainder.",
+        tell="“Try dividing by 2 first.”", ell="Frame: “I made ___ ÷ ___ = ___.”",
+        tier2="Start with ÷ 2 and an even ones digit.", watch="Using a digit twice. Response: “Each card once.”",
+        reveals="Reasons about divisibility."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Exchange twice.", ell="Read the prompt aloud. Frame: “There are ___ sixes in ___.”",
+        tier2="Allow a multiplication chart.", watch="Writing the remainders in the answer. Response: “Each remainder moves to the next place.”",
+        reveals="Short division with exchanges: 123."),
+    _gd(point="0 in the tens.", ell="Frame: “There are no fours in 1, so I write ___.”",
+        tier2="Allow counters.", watch="Writing 13. Response: “Check: 13 × 4.”",
+        reveals="Writes the placeholder 0: 103."),
+]): p["guide"] = g

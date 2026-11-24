@@ -1,0 +1,205 @@
+"""G4 · Divide a 4-digit number by a 1-digit number.
+Sources: WRM Y5 Spring Block 1 (Multiplication and division B) Step 8 teaching slides, worksheet, answers, true or
+false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: thousands, hundreds, tens and ones
+counters in groups of the divisor, the DMSB steps card, short division on squared paper and a bar model."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S, bar_model
+from defs._w09_g3g4 import says_t
+from defs.g4_recognise_equivalent_fractions import row
+from defs._g4_fractions import col
+from defs._w07_g4 import bus, dmsb, pvc
+from defs._g5_w09 import colmul
+
+L = dict(
+    id="G4_Divide_4digit_by_1digit", warm_h=30, check_h=46,
+    tools=["pvchart", "counters", "multchart", "grid"],
+    grade="Grade 4",
+    title="Divide a 4-digit number by a 1-digit number",
+    ican="I can divide a 4-digit number by a 1-digit number using short division.",
+    ccss="4.NBT.B.6",
+    wrm="WRM Year 5 · Spring Block 1 · Step 8",
+    warm_domains=["Shapes", "Measure", "Fractions", "Time"],
+    warm=[
+        dict(low=dict(q=f'Which shape has 8 sides?{lines(1)}', a="an octagon", slide="Which shape has 8 sides?"),
+             high=dict(q=f'A shape has 4 right angles and 4 equal sides. What is it?{lines(1)}', a="a square", slide="A shape has 4 right angles and 4 equal sides. What is it?")),
+        dict(low=dict(q=f'A rope is 60 cm long. 24 cm is cut off. How much is left?<p class="big">{SBOX} cm</p>', a="36 cm", slide="A rope is 60 cm long. 24 cm is cut off. How much is left?"),
+             high=dict(q=f'A ribbon is 125 cm long. Noor cuts off 48 cm. How much is left?<p class="big">{SBOX} cm</p>', a="77 cm", slide="A ribbon is 125 cm long. Noor cuts off 48 cm. How much is left?")),
+        dict(low=dict(q=f'A number line from 0 to 1 has 4 equal parts. What fraction is at the first mark?<p class="big">{SBOX}</p>', a="1/4", slide="A number line from 0 to 1 has 4 equal parts. What fraction is at the first mark?"),
+             high=dict(q=f'A number line from 0 to 1 has 6 equal parts. What fraction is halfway?<p class="big">{SBOX}</p>', a="3/6", slide="A number line from 0 to 1 has 6 equal parts. What fraction is halfway?")),
+        dict(low=dict(q=f'Write half past 4 in digits.<p class="big">{SBOX}</p>', a="4:30", slide="Write half past 4 in digits."),
+             high=dict(q=f'Write 20 minutes to 6 in digits.<p class="big">{SBOX}</p>', a="5:40", slide="Write 20 minutes to 6 in digits.")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">48 ÷ 4 = 12, so 480 ÷ 4 = {SBOX}</p>', a="120", slide="48 ÷ 4 = 12, so 480 ÷ 4 = ___"),
+        dict(q=f'<p class="big">846 ÷ 3 = {SBOX}</p>', a="282", slide="846 ÷ 3 = ___"),
+        dict(q=f'<p class="big">1 thousand = {SBOX} hundreds</p>', a="10", slide="1 thousand = ___ hundreds"),
+    ],
+    intro=dict(
+        vocab=[("thousands", "the column on the left in a 4-digit number"),
+               ("exchange", "1 thousand left over makes 10 hundreds"),
+               ("placeholder", "a 0 in the answer when a place has no groups")],
+        svg=col(dmsb(), bus("2468", 2, "1234"), gap=18),
+        rule="Start with the thousands. Divide, multiply, subtract, then exchange what is left. Do the same in every place.",
+        stem="There are ___ groups of ___ in ___. I exchange ___ for ___.",
+    ),
+    ido=[
+        dict(prompt="6,396 pencils are packed equally into 3 boxes. How many in each box?",
+             svg=row(pvc([6, 3, 9, 6], divisor=3), bus("6396", 3), gap=30), a="2 thousands, 1 hundred, 3 tens, 2 ones: 6,396 ÷ 3 = 2,132 pencils",
+             notes="SAY: 'How many groups of 3 thousands? Count the rings: 2.' Repeat for each column: 1 hundred, 3 tens, 2 ones. Write each digit in its column: 2,132. No exchanges. CHECK: 2,132 × 3 = 6,396."),
+        dict(prompt="8,416 ÷ 4", svg=bus("8416", 4), a="8 ÷ 4 = 2, 4 ÷ 4 = 1, 1 ÷ 4 = 0 r 1, 16 ÷ 4 = 4. 8,416 ÷ 4 = 2,104",
+             notes="THINK ALOUD with DMSB: '8 ÷ 4 = 2. 4 ÷ 4 = 1.' ASK: 'How many 4s in 1 ten?' (0.) SAY: 'Write 0, exchange 1 ten for 10 ones: 16.' 16 ÷ 4 = 4. Answer 2,104."),
+        dict(prompt="5,372 ÷ 4", svg=bus("5372", 4), a="5 ÷ 4 = 1 r 1, 13 ÷ 4 = 3 r 1, 17 ÷ 4 = 4 r 1, 12 ÷ 4 = 3. 5,372 ÷ 4 = 1,343",
+             notes="Exchange in every column. SAY each time: 'D, M, S: 1 left. B: write the small 1 in front of the next digit.' Answer 1,343. CHECK: 1,343 × 4 = 5,372."),
+    ],
+    wedo=[
+        dict(prompt="4,862 ÷ 2", svg=bus("4862", 2), a="2,431",
+             notes="Partner A divides the thousands and hundreds, partner B the tens and ones. No exchanges. Say the stem for each column."),
+        dict(prompt="6,318 ÷ 3", svg=bus("6318", 3), a="6 ÷ 3 = 2, 3 ÷ 3 = 1, 1 ÷ 3 = 0 r 1, 18 ÷ 3 = 6. 6,318 ÷ 3 = 2,106",
+             notes="ASK: 'How many 3s in 1 ten?' (0.) 'What do we write?' (0, then exchange.) 18 ÷ 3 = 6. Answer 2,106."),
+        dict(prompt="7,254 ÷ 6", svg=bus("7254", 6), a="7 ÷ 6 = 1 r 1, 12 ÷ 6 = 2, 5 ÷ 6 = 0 r 5, 54 ÷ 6 = 9. 7,254 ÷ 6 = 1,209",
+             notes="Say DMSB together. ASK: 'After 12 ÷ 6, is anything left?' (No.) '5 ÷ 6?' (0 r 5.) 54 ÷ 6 = 9. Answer 1,209."),
+        dict(prompt="Tiny says you cannot work out 3,150 ÷ 7 because 3 is less than 7. Is Tiny right?",
+             svg=row(says_t("Tiny", "3 is less than 7, so I can't do it.", w=420, fs=22), bus("3150", 7), gap=30),
+             work=yes_no() + f'<p class="frame">3,150 ÷ 7 = {BOX}</p>', a="No. 3 ÷ 7 = 0 r 3, exchange: 31 ÷ 7 = 4 r 3, 35 ÷ 7 = 5, 0 ÷ 7 = 0. 3,150 ÷ 7 = 450",
+             notes="SAY: 'No groups of 7 in 3 thousands. Exchange all 3 thousands for 30 hundreds: 31 hundreds.' 31 ÷ 7 = 4 r 3. 35 ÷ 7 = 5. 0 ÷ 7 = 0. Answer 450: no digit in the thousands."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Work out 4,628 ÷ 2, one place at a time.",
+             work=S("4 thousands ÷ 2 = □ thousands", "6 hundreds ÷ 2 = □ hundreds", "2 tens ÷ 2 = □ ten", "8 ones ÷ 2 = □ ones", "4,628 ÷ 2 = □"), a="2 · 3 · 1 · 4 · 2,314"),
+        dict(stars=1, prompt="3,696 ÷ 3", svg=bus("3696", 3), a="1,232"),
+        dict(stars=1, prompt="8,048 ÷ 4", svg=bus("8048", 4), a="8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2. 8,048 ÷ 4 = 2,012"),
+        dict(stars=2, prompt="9,345 ÷ 5", svg=bus("9345", 5), a="9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45 ÷ 5 = 9. 9,345 ÷ 5 = 1,869"),
+        dict(stars=2, prompt="4,914 ÷ 7", svg=bus("4914", 7), a="4 ÷ 7 = 0 r 4, 49 ÷ 7 = 7, 1 ÷ 7 = 0 r 1, 14 ÷ 7 = 2. 4,914 ÷ 7 = 702"),
+        dict(stars=2, prompt="The bar shows 7,365 in 5 equal parts. Find one part.", svg=col(bar_model(["?"] * 5, total="7,365", w=480), bus("7365", 5), gap=14),
+             a="7,365 ÷ 5 = 1,473"),
+        dict(stars=3, prompt="A farm packs 8,532 dates into boxes of 9. Then 4 trucks take the same number of boxes each. How many boxes go on each truck?",
+             svg=row(bus("8532", 9), bus("948", 4, write=True), gap=30), work=f'<p class="frame">{BOX} boxes of dates</p><p class="frame">{BOX} boxes on each truck</p>',
+             a="8,532 ÷ 9 = 948 boxes. 948 ÷ 4 = 237 boxes on each truck"),
+        dict(stars=3, prompt="Amir thinks of a number. Amir divides it by 6. The answer is 1,045. What was the number?",
+             svg=colmul("1045", "6", cell=52), work=f'<p class="big">{BOX} ÷ 6 = 1,045</p>', a="1,045 × 6 = 6,270"),
+    ],
+    exit=[
+        dict(wide=True, work="", prompt="6,375 ÷ 5. Use short division.", svg=bus("6375", 5), a="6 ÷ 5 = 1 r 1, 13 ÷ 5 = 2 r 3, 37 ÷ 5 = 7 r 2, 25 ÷ 5 = 5. 6,375 ÷ 5 = 1,275"),
+        dict(wide=True, work="", prompt="9,624 ÷ 3. Use short division.", svg=bus("9624", 3), a="9 ÷ 3 = 3, 6 ÷ 3 = 2, 2 ÷ 3 = 0 r 2, 24 ÷ 3 = 8. 9,624 ÷ 3 = 3,208"),
+    ],
+)
+
+# ---------- Guide D (Y5 Spr B1 Step 8), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 1 · Step 8 · Divide a 4-digit number by a 1-digit number"
+L["guide_url"] = "https://drive.google.com/file/d/10pGpG4jSeiDuNIGzAZPEcF7iqzZS28PI/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Short division of a 4-digit number works the same way as a 3-digit number: start with the thousands and use Divide, Multiply, Subtract, Bring down in every place: “There are ___ groups of ___ in ___.”</p>
+<div class="dnm"><b>Do not miss:</b> when the thousands digit is smaller than the divisor, exchange all of it. 3,150 ÷ 7 = 450 has no thousands digit.</div>
+<h4>Key model</h4><p>Counters in groups of the divisor on a 4-column place value chart, then short division on squared paper with headings Th H T O.</p>
+<h4>Avoid</h4><p>Saying “it can't be done” when a digit is smaller than the divisor. Leaving out a 0 in the middle of the answer.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, measure, fractions, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Scale a fact: 480 ÷ 4 = 120.</li><li>Short division of a 3-digit number: 846 ÷ 3 = 282.</li><li>Exchange: 1 thousand = 10 hundreds.</li></ul>
+<div class="dnm"><b>Gate:</b> if 846 ÷ 3 is not secure, repeat 3-digit short division with counters first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousands</b> = the left column in a 4-digit number</li><li><b>exchange</b> = 1 thousand makes 10 hundreds</li><li><b>placeholder</b> = 0 when a place has no groups</li></ul>
+<h4>Teacher words</h4><ul><li>“How many groups of 4 in 8 thousands?”</li><li>“What is left? Exchange it.”</li><li>“Check with multiplication.”</li></ul>
+<h4>Routine</h4><p>DMSB in each place from the thousands to the ones, then check: answer × divisor.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>6,396 ÷ 3: counters, no exchange.</li><li>8,416 ÷ 4: a 0 in the tens.</li><li>5,372 ÷ 4: an exchange in every place.</li></ol>
+<h4>Watch for</h4><ul><li><b>Missing 0:</b> “No 4s in 1 ten: write 0, then exchange.”</li><li><b>Lost remainder:</b> “Write the small digit in front of the next one.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A does the thousands and hundreds, partner B the tens and ones. Both check with multiplication.</p>
+<h4>Watch for</h4><ul><li><b>Tiny's “can't do it”:</b> “Exchange 3 thousands for 30 hundreds.”</li><li><b>Writes 0 r 5 in the answer:</b> “Only the 0 goes in the answer. The 5 is exchanged.”</li></ul>
+<h4>If stuck</h4><p>Counters: exchange one thousand counter for 10 hundreds.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
+<h4>Skip if overloaded</h4><p>Protect: 4-digit short division with exchanges. Leave the ★★★ two-step problem until two ★★ problems are correct.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6,375 ÷ 5 = 1,275. Shows: exchanges in three places.</li><li>9,624 ÷ 3 = 3,208. Shows: writes the 0 in the tens.</li></ul>
+<h4>Show call</h4><p>“4,215 ÷ 5 = 843. Why is there no thousands digit?” (4 thousands cannot make a group of 5.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“There are ___ groups of ___ in ___.” “I exchange ___ for ___.”</p><h4>Support</h4><p>DMSB card, counters, multiplication chart, squared paper.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have a clock, a ruler and fraction strips ready.")
+L["learn_guide"] = _gd(point="Same steps as 3-digit short division, starting with the thousands.",
+                       ell="Pre-teach 3 words: thousands, exchange, placeholder. Point to each column heading.",
+                       student="“There are 2 groups of 2 in 4 hundreds. I write 2 in the hundreds.” Rehearse: choral, partner, alone.",
+                       tier2="DMSB card on every desk. Counters for the first problem.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Scale a known fact.", say="“48 tens ÷ 4 is 12 tens.”",
+        ell="Frame: “480 divided by 4 is ___.”", tier2="Place value chart: 48 tens.",
+        watch="Writing 12. Response: “480 is 10 times 48.”"),
+    _gd(point="3-digit short division.", say="“8 ÷ 3 = 2 r 2. Exchange.”",
+        ell="Frame: “There are ___ threes in ___.”", tier2="DMSB card.",
+        watch="Writing 222 (lost the remainder). Response: “Exchange the 2 hundreds.”",
+        stuck="Gate: if this is not secure, repeat 3-digit short division with counters."),
+    _gd(point="Exchange a thousand.", say="“1 thousand is how many hundreds?”",
+        ell="Frame: “1 thousand equals ___ hundreds.”", tier2="Base 10: a thousand cube is 10 flats.",
+        watch="Writing 1,000. Response: “How many hundreds?”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Count the groups in each place.", say="“How many groups of 3 thousands?”",
+        student="“There are 2 groups of 3 in 6 thousands.”",
+        ell="Point to each ring as you count.", tier2="Real counters on a 4-column chart.",
+        steps="1. 6 ÷ 3 = 2. 2. 3 ÷ 3 = 1. 3. 9 ÷ 3 = 3. 4. 6 ÷ 3 = 2. 5. Answer 2,132.",
+        watch="Writing 2,132 thousands. Response: “Each digit goes in its own column.”"),
+    _gd(point="A 0 in the tens.", say="“How many 4s in 1 ten?”",
+        student="“There are no 4s in 1, so I write 0 and exchange.”",
+        ell="Frame: “There are ___ fours in ___.”", tier2="Counters: 1 ten cannot make 4.",
+        steps="1. 8 ÷ 4 = 2. 2. 4 ÷ 4 = 1. 3. 1 ÷ 4 = 0 r 1. 4. 16 ÷ 4 = 4.",
+        watch="Writing 214. Response: “Check: 214 × 4.”"),
+    _gd(point="Exchange in every place.", say="“D, M, S, B. Again.”",
+        student="“I exchange 1 thousand for 10 hundreds.”",
+        ell="Gesture moving each remainder to the right.", tier2="Tick DMSB on the card for each column.",
+        steps="1. 5 ÷ 4 = 1 r 1. 2. 13 ÷ 4 = 3 r 1. 3. 17 ÷ 4 = 4 r 1. 4. 12 ÷ 4 = 3.",
+        watch="Using 3 instead of 13. Response: “Read the small digit too.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="No exchange.", say="“Each place in turn.”", student="“4,862 divided by 2 is 2,431.”",
+        ell="Partner A says the thousands and hundreds, B the tens and ones.", tier2="Counters.",
+        watch="Writing 2,413. Response: “Keep the order of the places.”"),
+    _gd(point="0 in the tens.", say="“How many 3s in 1 ten?”", student="“There are no 3s in 1, so I write 0.”",
+        ell="Frame: “There are ___ threes in ___.”", tier2="Check: 216 × 3 is far too small.",
+        watch="Writing 216. Response: “Check with multiplication.”"),
+    _gd(point="0 in the tens, then exchange 5.", say="“5 ÷ 6: 0 groups, 5 left.”", student="“7,254 divided by 6 is 1,209.”",
+        ell="Frame: “I exchange ___ tens for ___ ones.”", tier2="Multiplication chart: 6s column.",
+        watch="Writing 129. Response: “What goes in the tens?”"),
+    _gd(point="Exchange when the first digit is small (Tiny).", say="“Can we exchange 3 thousands?”", student="“Tiny is wrong. 3,150 divided by 7 is 450.”",
+        ell="Frame: “I exchange 3 thousands for 30 hundreds.”", tier2="Counters: swap 3 thousands for 30 hundreds.",
+        watch="Writing 0,450. Response: “No digit in the thousands: start with 4.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Divide each place.",
+        steps="1. Thousands. 2. Hundreds. 3. Tens. 4. Ones. 5. Put them together.",
+        tell="“One place at a time, from the left.”", ell="Frame: “4 thousands divided by 2 is ___ thousands.”",
+        tier2="Counters on a place value chart.", watch="Writing 2,000 in the first box. Response: “How many thousands?”"),
+    _gd(point="No exchange.",
+        steps="1. 3 ÷ 3. 2. 6 ÷ 3. 3. 9 ÷ 3. 4. 6 ÷ 3.",
+        tell="“Divide each digit from the left.”", ell="Frame: “There are ___ threes in ___.”",
+        tier2="Counters.", watch="Writing 1,322. Response: “Keep each digit in its column.”"),
+    _gd(point="0 in the hundreds.",
+        steps="1. 8 ÷ 4 = 2. 2. 0 ÷ 4 = 0. 3. 4 ÷ 4 = 1. 4. 8 ÷ 4 = 2.",
+        tell="“0 divided by 4 is 0. Write it.”", ell="Frame: “0 divided by 4 is ___.”",
+        tier2="Counters: an empty hundreds column.", watch="Writing 212. Response: “What goes in the hundreds?”"),
+    _gd(point="★★ Exchange in three places.",
+        steps="1. 9 ÷ 5 = 1 r 4. 2. 43 ÷ 5 = 8 r 3. 3. 34 ÷ 5 = 6 r 4. 4. 45 ÷ 5 = 9.",
+        tell="“Write each remainder small.”", ell="Frame: “There are ___ fives in ___.”",
+        tier2="Multiplication chart: 5s column.", watch="Using 3 instead of 43. Response: “Read the small digit too.”"),
+    _gd(point="★★ Two zeros to think about.",
+        steps="1. 4 ÷ 7 = 0 r 4. 2. 49 ÷ 7 = 7. 3. 1 ÷ 7 = 0 r 1. 4. 14 ÷ 7 = 2.",
+        tell="“No digit in the thousands. A 0 in the tens.”", ell="Frame: “There are no sevens in ___.”",
+        tier2="Check: 702 × 7 = 4,914.", watch="Writing 72. Response: “What goes in the tens?”"),
+    _gd(point="★★ Bar model: find one part.",
+        steps="1. 5 equal parts: divide by 5. 2. Short division. 3. Check: 1,473 × 5.",
+        tell="“Equal parts means divide.”", ell="Frame: “One part is ___.”",
+        tier2="Counters for the thousands.", watch="Multiplying by 5. Response: “The whole is 7,365. Find one part.”"),
+    _gd(point="★★★ Two-step problem.", student="“948 boxes, then 237 on each truck.”",
+        steps="1. 8,532 ÷ 9 = 948 boxes. 2. 948 ÷ 4 = 237 boxes.",
+        tell="“What do you find first?”", ell="Key words: boxes of, each truck. Frame: “First I find ___.”",
+        tier2="Do step 1, check it, then step 2.", watch="Dividing 8,532 by 4. Response: “First find the boxes.”",
+        reveals="Plans a two-step problem."),
+    _gd(point="★★★ Use the inverse.", student="“1,045 × 6 = 6,270.”",
+        steps="1. Number ÷ 6 = 1,045. 2. So number = 1,045 × 6. 3. Multiply.",
+        tell="“Undo the division.”", ell="Frame: “The number is ___ because ___.”",
+        tier2="Bar model: 6 parts of 1,045.", watch="Dividing 1,045 by 6. Response: “Undo ÷ with ×.”",
+        reveals="Uses the inverse."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Exchange in three places.", ell="Read the prompt aloud. Frame: “There are ___ fives in ___.”",
+        tier2="Allow a multiplication chart.", watch="Writing 1,275 r 0 or losing a remainder. Response: “Exchange each remainder.”",
+        reveals="Short division with exchanges: 1,275."),
+    _gd(point="0 in the tens.", ell="Frame: “There are no threes in 2, so I write ___.”",
+        tier2="Allow counters.", watch="Writing 328. Response: “Check: 328 × 3.”",
+        reveals="Writes the placeholder 0: 3,208."),
+]): p["guide"] = g
