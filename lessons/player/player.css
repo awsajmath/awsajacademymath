@@ -182,3 +182,8 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 .sfocus{position:absolute;border:3px solid #1F5FA8;border-radius:10px;background:rgba(31,95,168,.06);pointer-events:none;box-sizing:border-box;margin:-4px;padding:4px;box-shadow:0 0 0 4px rgba(31,95,168,.15)}
 #guide .gb b.kw{color:#0d3b78;font-weight:700}
 #guide .gb h4.cw{color:#c62828}#guide .gb h4.ca{color:#c45a00}
+/* big, clear switch between the slides and the student sheet */
+#bar .modeseg{display:inline-flex;border:2px solid #fff;border-radius:12px;overflow:hidden;margin:0 6px;box-shadow:0 0 0 3px rgba(255,210,63,.35)}
+#bar .modeseg button{border:0;border-radius:0;margin:0;padding:8px 16px;font:700 17px Lexend,sans-serif;background:#3a3f48;color:#e8e8e8}
+#bar .modeseg button.on{background:#ffd23f;color:#1b1b1b}
+#bar .modeseg button:not(.on):hover{background:#555c68}

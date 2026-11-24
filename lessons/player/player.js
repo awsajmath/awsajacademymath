@@ -34,7 +34,7 @@
 <div id="bar">
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
   <span class="sep"></span>
-  <button id="modeBtn" class="mode" title="Switch between slides and the student sheet (S)">📄 Sheet</button>
+  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
   <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
   <button data-tool="pen" title="Pen (P)">✏️</button>
@@ -350,7 +350,7 @@
   }
   function setMode(m) {
     mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
-    $('modeBtn').textContent = m === 'sheet' ? '🖥 Slides' : '📄 Sheet';
+    $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
     $('sheetBtns').style.display = m === 'sheet' ? '' : 'none';
     if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { updateSheetCount(); renderGuide(); }); }
@@ -358,6 +358,7 @@
     renderGuide(); store('mode', m);
   }
   $('modeBtn').onclick = () => setMode(mode === 'sheet' ? 'slides' : 'sheet');
+  $('modeSlides').onclick = () => setMode('slides'); $('modeSheet').onclick = () => setMode('sheet');
   if (L.sheet) $('pdfLink').href = L.sheet; else $('pdfLink').style.display = 'none';
   $('printBtn').onclick = () => { if (!sheetPages.length) return toast('The sheet is still loading.'); window.print(); };
 
