@@ -156,7 +156,7 @@ for p, g in zip(L["ido"], [
         tools=[{"k": "shapes2d", "shape": "square"}],
         point="A square has 4 straight sides, all the same length.", say="“Touch and count the sides. How do you know it is a square?”", student="“It has 4 sides.”",
         ell="Point to each side and say “side”.", tier2="Trace a real square tile.",
-        watch="Missing a side. Response: “Start here. Go all the way round, back to the start.”"),
+        watch="Missing a side. Response: “Start here. Go all the way around, back to the start.”"),
     _gd(intro="Here is a rectangle. We count its sides.",
         steps=["Trace each side: 1, 2, 3, 4.", "Point to the 2 long sides and the 2 short sides.", "Say: “This shape is a rectangle. It has 4 sides.”"],
         tools=[{"k": "shapes2d", "shape": "rectangle"}],
@@ -209,7 +209,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw a shape with 4 sides.",
         steps=["Draw 1 straight side.", "Draw 3 more sides.", "Count the sides: 4."],
         tools=[{"k": "grid"}],
-        point="★★★ Draw 4 straight sides that join at 4 corners.", ell="Frame: “I drew a ___.”", tier2="Trace round a tile first.",
+        point="★★★ Draw 4 straight sides that join at 4 corners.", ell="Frame: “I drew a ___.”", tier2="Trace around a tile first.",
         tell="“Use straight lines.”", watch="Drawing a circle. Response: “A circle has no sides. Make 4 straight sides.”", reveals="Draws a closed 4-sided shape."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

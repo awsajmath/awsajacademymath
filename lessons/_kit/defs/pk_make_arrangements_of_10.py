@@ -8,6 +8,8 @@ from defs._pk_a import side, stack, frame, caption, towers, line_of, one
 from defs._pk_b6 import pombox, tenframe, ring_of, rows_of, numcards, arrow, drawbox
 
 V = lambda s: f'<div class="vis">{s}</div>'
+# QA: tenframe's <g data-cell="0"> marker does not stop the sheet sizing its squares as write-in cells; mark each rect
+_pic = lambda s: s.replace('<rect ', '<rect data-cell="0" ')
 
 
 def _two(a, b, s=50):
@@ -28,7 +30,7 @@ L = dict(
     warm_domains=["Height", "Number"],
     prereq=[
         dict(q=f'Count the stars.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="Count the stars."),
-        dict(q=f'Circle the ten frame with <b>10</b>.{V(side(tenframe(9, s=48), tenframe(10, s=48), gap=30))}', a="the full frame", slide="Circle the ten frame with 10."),
+        dict(q=f'Circle the ten frame with <b>10</b>.{V(_pic(stack(frame(tenframe(9, s=44), pad=8), frame(tenframe(10, s=44), pad=8), gap=12)))}', a="the full frame", slide="Circle the ten frame with 10."),
     ],
     intro=dict(
         vocab=[("altogether", "all of them"), ("arrangement", "the way we lay them out"), ("the same", "not changed")],
@@ -69,7 +71,7 @@ L = dict(
         dict(stars=1, prompt="Count 5 and 5. Circle how many.",
              svg=stack(_two(["GB", "BG", "Y"], ["BY", "GB", "G"], s=52), numcards([5, 10]), gap=26),
              a="10"),
-        dict(stars=1, prompt="Count the moved counters. Circle the number.",
+        dict(stars=1, prompt="Count the pom-poms in the circle. Circle the number.",
              svg=stack(side(tenframe(10, "pompom", s=46, cols=list("BBBBBYYYYY")), arrow(), ring_of(10, "pompom", s=40, cols=list("BBBBBYYYYY")), gap=20),
                        numcards([8, 9, 10]), gap=22),
              a="10 (still 10)"),

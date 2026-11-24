@@ -75,7 +75,7 @@ L = dict(
              a="the wide tub (3 cupfuls; the tall glass holds 2)"),
     ],
     exit=[
-        dict(wide=True, prompt="Count the cups. Which holds the most?", svg=_row(holds("glass", 2, 1.1), holds("jug", 4, 1.0), holds("bottle", 3, 0.8), gap=70),
+        dict(wide=True, prompt="Count the cups. Circle the one that holds the most.", svg=_row(holds("glass", 2, 1.1), holds("jug", 4, 1.0), holds("bottle", 3, 0.8), gap=70),
              work="", a="The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3."),
     ],
 )

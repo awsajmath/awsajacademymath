@@ -109,9 +109,9 @@ L = dict(
                                                                                  E((1, 2), "=", (None, 4), "=", (None, 6), "=", (None, 8), fs=34)), a="2/4, 3/6, 4/8"),
     ],
     exit=[
-        dict(wide=True, prompt="Split each third into 3 equal parts. Complete.", svg=pic(SB(3, 1, 3, w=250, h=56), E((1, 3), "=", (None, 9))), a="3/9"),
-        dict(wide=True, prompt="Is 1/4 equivalent to 2/10? Circle.", svg=B([R(4, 1), R(10, 2, fill=C2)], unit=250, h=46), work=choices(["Yes", "No"]),
-             a="No. Different amounts are shaded."),
+        dict(wide=True, prompt="Split each quarter into 2 equal parts. Complete.", svg=pic(SB(4, 1, 2, w=250, h=56), E((1, 4), "=", (None, 8))), a="2/8"),
+        dict(wide=True, prompt="Is 1/3 equivalent to 2/6? Circle.", svg=B([R(3, 1), R(6, 2, fill=C2)], unit=250, h=46), work=choices(["Yes", "No"]),
+             a="Yes. The same amount is shaded."),
     ],
 )
 
@@ -135,8 +135,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give the second strip already folded, so students only compare the shaded amount.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper strips and a fraction wall on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal-length bars, same amount shaded, name the pair. Leave the ★★★ problems until the two-bar comparison is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/3 = 3/9. Shows: splits each part equally.</li><li>1/4 and 2/10: No. Shows: judges the shaded amount, not the digits.</li></ul>
-<h4>Show call</h4><p>Show a 1/2 bar above an equal-length bar in quarters. “Which fraction of the second bar is equivalent to 1/2? How do you know?” (2/4.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 2/8. Shows: splits each part equally.</li><li>1/3 and 2/6: Yes. Shows: judges the shaded amount, not the digits.</li></ul>
+<h4>Show call</h4><p>Show a 1/5 bar above an equal-length bar in tenths. “Which fraction of the second bar is equivalent to 1/5? How do you know?” (2/10.)</p>""",
     "Sheet": sheet_guide("“The bar is split into ___ equal parts.” “I know ___ is equivalent to ___ because the same amount is shaded.”",
                          "Paper strips of one length, a fraction wall, colored pencils and a ruler to check the end of the shading."),
 }
@@ -242,11 +242,11 @@ finish(L, {
              reveals="Sees a family of fractions equal to 1/2."),
     ],
     "exit": [
-        dict(intro="Split each third into 3 equal parts. Complete.", point="Split every third the same way: 1/3 = 3/9.",
-             ell="Read aloud once. Frame: “1/3 is equivalent to ___.”", tier2="Allow a paper strip.",
-             watch="Writing 1/9. Response: note it; reteach “count the shaded small parts”.", reveals="Splits each part equally: 3/9."),
-        dict(intro="Compare 1/4 and 2/10.", point="The shaded amounts are different, so No.",
-             ell="Frame: “No, because ___.”", tier2="Allow a ruler.",
-             watch="Yes because 2 is double 1. Response: note it; reteach with the bars.", reveals="Judges the amount, not the digits."),
+        dict(intro="Split each quarter into 2 equal parts. Complete.", point="Split every quarter the same way: 8 parts, 2 shaded. The shaded amount stays the same, so 1/4 = 2/8.",
+             ell="Read aloud once. Frame: “1/4 is equivalent to ___.”", tier2="Allow a paper strip.",
+             watch="Writing 1/8. Response: note it; reteach “count the shaded small parts”.", reveals="Splits each part equally: 2/8.", tools=[FB(8)]),
+        dict(intro="Compare 1/3 and 2/6.", point="The shading ends in the same place, so the same amount is shaded: Yes.",
+             ell="Frame: “Yes, because ___.”", tier2="Allow a ruler.",
+             watch="No because the numbers are different. Response: note it; reteach with the bars: look where the shading ends.", reveals="Judges the amount, not the digits."),
     ],
 })

@@ -81,7 +81,7 @@ L = dict(
              notes="ASK: 'Where is the orange square?' Take one answer. ASK: 'How else could we say it?' "
                    "Partners find a second way. All say both: 'It is next to the purple circle. It is below the yellow circle.'"),
         dict(prompt="The shapes fell on the floor. Can you find a square? Where is it?", svg=floor_shapes(),
-             a="for example: “The orange square is next to the green rectangle.”",
+             a="for example: “The orange square is next to the purple triangle.” or “The blue square is next to the red triangle.”",
              notes="Drop real shapes on the carpet. ASK: 'Can you find a square? Where is it?' Children answer with a shape to help: "
                    "'next to the ___', 'between the ___ and the ___'. Do not accept 'over there': ASK: 'Next to what?'"),
         dict(prompt="Build what I say. Put the circle above the square.", svg=side(shp("square", 100, SQB), shp("circle", 90, C_CIR), shp("tri", 96, RED), gap=40),

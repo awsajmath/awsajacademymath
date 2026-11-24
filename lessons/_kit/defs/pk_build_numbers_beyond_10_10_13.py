@@ -74,7 +74,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Build 13. Say: “13 has 10 and ___.”", svg=stack(numcard(13, w=100, h=116, fs=74), empty_frames(s=76, gap=40), gap=24, write=True), work="",
-             a="10 and 3: “13 has 10 and 3.” Then: a full ten and 1 more is 11"),
+             a="10 and 3: “13 has 10 and 3.”"),
     ],
 )
 

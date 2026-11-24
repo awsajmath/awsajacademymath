@@ -50,7 +50,7 @@ L = dict(
              a="“The rule is green, blue, red.”",
              notes="Use the class puppet. SAY (puppet): 'I made a pattern. Can you find my rule?' Point and chant: green, blue, red, green ... "
                    "Loop the first green, blue, red. SAY: 'Green, blue, red. Then it goes again. The puppet's rule is green, blue, red.'"),
-        dict(prompt="Compare: the rule is stick, stone, stone.", svg=stack(says("My rule is stick, stone, stone.", s=110, fs=24), pline(["stick", "stone", "stone"] * 3, s=70), gap=20),
+        dict(prompt="Show my pattern. My rule is stick, stone, stone.", svg=stack(says("My rule is stick, stone, stone.", s=110, fs=24), pline(["stick", "stone", "stone"] * 3, s=70), gap=20),
              a="Yes: stick, stone, stone, again and again.",
              notes="SAY: 'I will make my own rule. I choose a stick and 2 stones.' Build it with real sticks and stones, saying each one: "
                    "'stick, stone, stone.' DO: Make it 3 times. SAY: 'My rule is stick, stone, stone. I have made a stick, stone, stone pattern.'"),
@@ -78,7 +78,7 @@ L = dict(
              a="blue, yellow, blue, yellow, blue, yellow around the plate"),
         dict(stars=1, wide=True, prompt="Circle the pattern with the rule: star, flower.",
              svg=side(F(unit_card(["star", "flower"], s=80)), stack(F(pline(["star", "flower"] * 2, s=70)), F(pline(["star", "star", "flower", "flower"], s=70)), gap=22), gap=50),
-             a="the middle line (star, flower, star, flower)"),
+             a="the top line (star, flower, star, flower)"),
         dict(stars=2, prompt="1. Find 2 colors. 2. Color your rule 3 times.",
              svg=fit(stack(ubox(2, 2, s=74, circles=True, write=False), ubox(1, 2, s=74, circles=True, write=False), gap=16), 290),
              a="the same 2-color rule in all 3 boxes (e.g. green, yellow)"),

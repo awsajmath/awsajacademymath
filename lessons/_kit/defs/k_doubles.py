@@ -18,13 +18,14 @@ def AS(n="{B}", r="{B}"):
     return fr(f"{n} + {n} = {r}")
 
 
+
 EMPTY = tfn(0, cell=60, write=True)
 
 W4, WARM = w4([
     dict(q=f'Count the cubes.{vis(tower(6, 0, s=40))}{big("{B}")}', a="6", slide="Count the cubes.", strand="Counting", when="fluency"),
     wshape("square", ("circle", "square", "tri"), "the square (in the middle)"),
     wcmp("smaller", [16, 11], 11),
-    wtrack("What comes after 79?", [77, 78, 79, None], 80, strand="Count to 100", when="last week"),
+    wtrack("Write the number after 79.", [77, 78, 79, None], 80, strand="Count to 100", when="last week"),
 ])
 
 L = dict(
@@ -64,7 +65,7 @@ L = dict(
              work=DS(2) + AS(2), a="Double 2 is 4. 2 + 2 = 4.",
              notes="2 fingers and 2 fingers: the same. Count all: 4."),
         dict(prompt="Is it a double? Circle yes or no.", svg=domino(3, 4),
-             work=choices(["yes", "no"]) + fr("{B} and {B} are not the same."), a="No. 3 and 4 are not the same.",
+             work=choices(["yes", "no"]), a="No. 3 and 4 are not the same.",
              notes="3 dots and 4 dots: not the same. Not a double."),
         dict(prompt="Tiny says double 4 is 44. Circle True or False.", svg=dbl_frame(4),
              work=TF + DS(4), a="False. Double 4 is 8.",
@@ -160,7 +161,7 @@ for p, g in zip(L["ido"], [
         ell="Two hands side by side for “the same”.", tier2="Put counters on each dot; match them in pairs.",
         watch="Writing 22. Response: “Double means 2 and 2 more. Count all.”"),
     _gd(intro="In this problem we double 5 on a ten frame.",
-        steps=["Count the top row: 5.", "Count the bottom row: 5.", "The same: a double.", "A full ten frame: 10. Write 10 twice."],
+        steps=["Count the top row: 5.", "Count the bottom row: 5.", "The same: a double.", "A full ten frame: 10. Write 10."],
         tools=[TFK(10)],
         point="Double 5 fills the ten frame: 5 on top and 5 below make 10.", say="“5 and 5. The same. Double 5 is 10.”", student="“Double 5 is 10. 5 + 5 = 10.”",
         ell="Students show 5 and 5 on fingers.", tier2="Build 5 + 5 on a real ten frame.",
@@ -241,3 +242,5 @@ for p, g in zip(L["exit"], [
         tier2="Read aloud; allow 8 counters to share.", watch="Writing 16. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+# QA (g6): the domino 2 and 2 I Do repeated We Do 1 (double 2 on hands) and kept the sheet at 5 pages (K cap 4).
+del L["ido"][0]

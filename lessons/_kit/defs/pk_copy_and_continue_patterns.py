@@ -78,8 +78,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="1. Show the same pattern. 2. Show the next 2.",
-             svg=beads(list("RBB") * 3, s=54, blanks=2), work="",
-             a="red, blue. “The pattern is red, blue, blue.”"),
+             svg=stack(beads(list("RBB") * 3, s=54, blanks=2), beads([], s=54, blanks=9, q=False), gap=24, write=True), work="", multistep=False,
+             a="copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”"),
     ],
 )
 L["warm4"] = [

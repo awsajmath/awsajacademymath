@@ -30,3 +30,40 @@
 - [repeat] We Do 3 "Show 9 on the ten frame" (take 1 off a full frame) and You Do 3 "Find 10 counters. Cross out 1 to show 9" repeated the exit (10 on the ten frame, then make it 9) -> We Do 3 now counts 9 cubes in rows of 5 and finds the card; You Do 3 "Circle the bead string that shows 9" (10 vs 9); notes rewritten
 - [layout-fill] Extra 1 match pictures tiny (ten frame s=40, hands s=78) -> s=60 / 120; Extra 2 draw box 190 -> 300 high
 
+## PK_Represent_maps_with_models
+- [repeat] exit "find the cow on the map and the model" repeated I Do 2 (put the cow on the model, "next to the tree") -> exit uses a new map (tree, house, ducks): "1. Find the house on the map. 2. Find it on the model.", note and guide Exit text updated
+- [repeat] You Do 2 "Circle the model that matches the map" used the same farm map and swapped model as We Do 3 -> new lane scene (tree, sheep, house, pond) with sheep/house swapped; note rewritten
+- [layout-fill] You Do 2 models tiny side by side (200x130) -> map and both models stacked at 260x160; answer now "the bottom model"
+
+## PK_Rotate_shapes
+- [wording-sped-ell] I Do 1 "Which shape fits the space? ..." and We Do 2 "Which way must the sail go? ..." started with questions -> "Find the shape that fits. Turn it to make it fit." / "Turn the sail to make it fit."
+- [picture-mismatch] exit answer added a turned-triangle question that is not in the picture -> "the rectangle (turn it so it stands up)" (follow-up stays in the guide Exit notes)
+
+## PK_Select_shapes_for_a_purpose
+- [repeat] You Do 3 "Circle the shape for the wheels" (scooter) repeated We Do 2 (wheels for the car) -> "Circle the shape for the door." (house with a dashed door; triangle, circle, tall rectangle), note rewritten; the old scooter picture was also tiny
+- [wording-sped-ell] I Do / We Do prompts were questions ("Which shape does not belong?", "Which shape will we choose?", "Which shapes do we need?") -> "Find the shape that does not belong." / "... Find the shape." / "Find the shapes to build the boat." / "Find the one that does not belong. Explain why."
+- [picture-mismatch] exit answer included a wheel question not in the picture -> "yes: both are squares; one is turned" (wheel follow-up stays in the guide)
+
+## PK_Sharing
+- [repeat] You Do 1 "Share 6 cookies between 2 plates" repeated I Do 1 (6 shells between 2) -> 4 cookies between 2 (2 each); You Do 2 (old 4 apples between 2) -> "Share 3 apples between 3 teddies. Circle how many each." (1); notes rewritten
+- [work-area] You Do 2 (Extra) got a grid-paper work area from the multi-step detector (PK, one step) -> multistep=False
+- [picture-mismatch] exit answer included "then 7 between 2" (not in the picture) -> "4 on each plate (8 altogether)"
+- [wording-sped-ell] I Do / We Do prompts ended in questions ("How many each?", "Any left over?") -> "Find how many each." / "Find the left over."
+
+## PK_Sort_objects_to_a_type
+- [repeat] You Do 1 "Circle all the leaves" repeated I Do (leaves and not leaves); You Do 2 "Color all the red buttons" repeated We Do 2 (red and not red buttons) and asked to color buttons that were already red -> "Circle all the acorns." (3) and "Circle all the star buttons." (all blue, so the rule is shape); notes rewritten
+- [wording-sped-ell] Check A "Show me: the same or different?", Check B "What color is it?", I Do 1 "How can we sort these?" -> "Compare the leaf and the stone. Show same or different." / "Find the color of each leaf." / "Find a way to sort these."
+- [other] warm-up 1 answer "= the green crayon (on the right)" spills over the answer slide box (shared helper _pk_w4.color answer text) -> not fixed: shared helper
+
+## PK_Subitise_0_to_5
+- [repeat] You Do 3 "Match the plates to the numbers" (5 and 0) repeated the exit (plates of 5 and 0) -> plates of 4 and 1 to 1 and 4; note rewritten (says WHY: 4 dots make a square like the dice)
+- [unanswerable] We Do 1 showed a hand with 5 fingers next to the 5-candle cake (gives the answer) -> cake only
+- [wording-sped-ell] I Do 2 "Show how many candles. Zero?" -> "Show how many candles."
+
+## PK_Subitise_1_2_and_3
+- [repeat] exit plate of 3 (triangle) was the same picture as I Do 2 -> exit uses an unused arrangement (3 in a column, "3up")
+- [wording-sped-ell] prompts "How many dots? Show me on your fingers." (I Do, We Do 1-2, exit), "How many dots? Circle the number." (You Do 2), "Count the stars. Show me on your fingers." -> "Look at the dots. Show how many on your fingers." / "Look at the dots. Circle the number." / "Count the stars. Show how many on your fingers."
+
+## PK_Subitise_4_and_5
+- [wording-sped-ell] prompts "How many dots? Show me on your fingers." (Check A, I Do 1, We Do 1-2, exit), "How many dots now?" (I Do 2), "How many cars? Touch and count." -> "Look at the dots. Show how many on your fingers." / "Touch and count the cars."
+

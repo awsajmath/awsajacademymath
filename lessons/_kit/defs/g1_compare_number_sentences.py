@@ -80,7 +80,7 @@ L = dict(
         dict(stars=2, prompt="1. Cross out 5 on the top row. 2. Cross out 4 on the bottom row. 3. Compare.", svg=cross_rows(10, 9, "10 − 5", "9 − 4"),
              work=cmp("10 − 5", "9 − 4"), a="10 − 5 = 9 − 4 (5 = 5)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("20 − 5", "20 − 6"), a="20 − 5 > 20 − 6"),
-        dict(stars=2, prompt="Circle True or False.", work=eq("16 = 10 + 5") + picks("True", "False"), a="False. 10 + 5 = 15, not 16."),
+        dict(stars=2, prompt="Circle True or False.", work='<p class="big">16 = 10 + 5</p>' + picks("True", "False"), a="False. 10 + 5 = 15, not 16."),
         dict(stars=3, work_grid=True, prompt="Complete. Then compare.", work=eqs("38 + 12 = {B}", "38 − 12 = {B}") + cmp("38 + 12", "38 − 12"),
              a="50 · 26 · 38 + 12 > 38 − 12"),
         dict(stars=3, prompt="Sam has 65 stickers. Mo has 65 stickers. Sam gets 17 more. Mo gets 16 more. Circle who has more stickers.",
@@ -88,7 +88,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", work=cmp("13 + 5", "13 + 9"), a="13 + 5 < 13 + 9"),
-        dict(wide=True, prompt="Circle True or False.", work=eq("20 − 7 = 8 + 5") + picks("True", "False"), a="True. 20 − 7 = 13 and 8 + 5 = 13."),
+        dict(wide=True, prompt="Circle True or False.", work='<p class="big">20 − 7 = 8 + 5</p>' + picks("True", "False"), a="True. 20 − 7 = 13 and 8 + 5 = 13."),
     ],
 )
 
@@ -102,7 +102,7 @@ L["warm4"] = [
     W(calc("8 + 7"), "15", "8 + 7 = ___", "Add", "fluency", calc=True),
     W(f'Count the tens and ones.<div class="vis">{svg.base10(3, 6)}</div>' + eqs("{B} tens", "{B} ones"), "3 tens 6 ones (36)",
       "Count the tens and ones. ___ tens ___ ones", "Place value", "last month"),
-    W('Find 10 more.' + eq("10 more than 47 is {B}."), "57", "10 more than 47 is ___.", "Place value", "last week"),
+    W('Find 10 more.' + eq("47 + 10 = {B}"), "57", "Find 10 more: 47 + 10 = ___", "Place value", "last week"),
     W(f'Circle the shape with 4 sides.<div class="vis">{svg.shapes_row()}</div>', "the square", "Circle the shape with 4 sides.", "Shapes", "last term"),
 ]
 

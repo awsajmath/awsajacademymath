@@ -5,7 +5,7 @@ loose parts), the step page (notes and guidance, adult-led ideas: water, sand, s
 and its Guide D teaching guide. All pictures are redrawn; pebbles are called stones for our students."""
 import svg
 from lessons import _gd
-from defs._pk_a import side, frame, numcards, balance, dice
+from defs._pk_a import side, stack, frame, numcards, balance, dice
 from defs._w07_k import _w
 from defs._pk_b4 import V, W, F, die, pick, rings, attach, jug, vessel, plate_of, shape, unit, arrow
 
@@ -59,17 +59,17 @@ L = dict(
         dict(stars=1, prompt="Color the water. Fill the glass to the top.", svg=_w(F(vessel("glass", 0, s=1.6))),
              a="the glass colored blue right to the top"),
         dict(stars=1, prompt="Count the shells in the jug. Circle the number.",
-             svg=_w(side(jug(4, "shell", per=2, us=64, w=170, h=200), numcards([3, 4, 5], w=64, h=76, fs=50, gap=18, write=False), gap=40)),
+             svg=_w(stack(jug(4, "shell", per=2, us=80, w=210, h=240), numcards([3, 4, 5], w=64, h=76, fs=50, gap=18, write=False), gap=30)),
              a="4"),
         dict(stars=2, prompt="Draw stones. Fill the jug to the top.", svg=_w(jug(1, "stone", per=1, us=110, w=190, h=250)),
              a="stones drawn up to the top of the jug (about 2 more)"),
         dict(stars=3, prompt="Which jug holds more? Circle it.",
-             svg=_w(side(F(jug(2, "stone", per=1, us=70, w=110, h=140)), F(jug(6, "stone", per=2, us=70, w=180, h=230)), gap=50)),
+             svg=_w(stack(F(jug(2, "stone", per=1, us=70, w=110, h=140)), F(jug(6, "stone", per=2, us=70, w=180, h=230)), gap=30)),
              a="the big jug (it holds 6 stones; the small jug holds 2)"),
     ],
     exit=[
-        dict(wide=True, prompt="Fill the cup with stones. Count. Which holds more?", svg=side(F(vessel("mug", 0, s=1.4)), _stones(3, s=50), F(vessel("bucket", 0, s=1.3)), gap=40),
-             work="", a="The cup holds about 3 or 4 stones (counts to the top). The bucket holds more."),
+        dict(wide=True, multistep=False, prompt="1. Fill the cup with stones. Count. 2. Circle the one that holds more.", svg=side(F(vessel("mug", 0, s=1.4)), _stones(3, s=50), F(vessel("bowl", 0, s=1.3)), gap=40),
+             work="", a="The cup holds about 3 or 4 stones (counts to the top). The bowl holds more."),
     ],
 )
 L["warm4"] = [
@@ -97,14 +97,14 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>full</b> = right to the top</li><li><b>capacity</b> = how much a container holds</li><li><b>more</b> = a bigger amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many stones fill the jug?”</li><li>“Is it full? Fill it right to the top.”</li><li>“Which holds more?”</li></ul>
 <h4>Routine</h4><p>Fill it, count it, say it, compare it.</p>
-<h4>Resources</h4><p>A clear jug, stones, pine cones, toy bricks, a cup, a bucket, water or rice, a tray.</p>""",
+<h4>Resources</h4><p>A clear jug, stones, pine cones, toy bricks, a cup, a bucket, a big bowl, water or rice, a tray.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Fill the jug with stones: 3.</li><li>Tip out. Fill the same jug with pine cones: 5.</li><li>Say the stem each time.</li></ol>
 <h4>Watch for</h4><ul><li><b>Stops before it is full:</b> “Is there room for more? Fill it to the top, then count.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Bricks in the same jug (3), a jug that is not full yet, then cup or bucket: pour to check.</p>
 <h4>Watch for</h4><ul><li><b>Big things means a big number:</b> “Big bricks: only 3 fit. Small pine cones: 5 fit.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real stones and a cup on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill to the top, count. Leave the ★★★ compare until filling and counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>The child fills a cup with stones and says: “The cup holds ___ stones.”</li><li>The child points to the one that holds more: the pot.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>The child fills a cup with stones and says: “The cup holds ___ stones.”</li><li>The child points to the one that holds more: the bowl.</li></ul>
 <h4>Show call</h4><p>Hold up an egg cup and a big jug. “Which holds more? How could we check?” Fill both with the same stones and count.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The jug holds ___ stones.” “It is full.” “The ___ holds more.”</p>
@@ -182,7 +182,7 @@ attach(L,
     exit=[
         _gd(intro="In this problem we fill a cup with stones and count.", steps=["Fill the cup to the top.", "Count the stones.", "Say: “The cup holds ___ stones.”", "Point to the one that holds more."],
             tools=[{"k": "counters", "n": 4, "color": "red"}],
-            point="Fill fully, count the stones, compare: more stones means it holds more.", reveals="Fills to the top and counts; says the bucket holds more. Note who stops before full.",
+            point="Fill fully, count the stones, compare: more stones means it holds more.", reveals="Fills to the top and counts; says the bowl holds more. Note who stops before full.",
             ell="Frame: “The cup holds ___ stones.”", tier2="Allow pointing instead of saying.",
             watch="Stopping before the cup is full. Note it; do not correct during the exit ticket."),
     ],

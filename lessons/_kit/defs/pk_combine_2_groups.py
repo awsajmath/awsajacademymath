@@ -61,7 +61,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count each group. Circle how many altogether.", svg=_w(side(two_mats(1, 3, s=48, w=140, h=120), _nums(3, 4, 5), gap=30)), a="4"),
         dict(stars=1, prompt="4 here and 1 here. Circle how many altogether.", svg=_w(side(tank(4, "fish", 1, "fish", W=320, H=210, sa=54, sb=54, cb=PUR), _nums(4, 5, 6), gap=30)), a="5"),
-        dict(stars=2, prompt="5 fish here. Draw 1 fish here. How many altogether?", svg=_w(tank(5, "fish", W=420, H=250, sa=62)), a="1 fish drawn on the right: 6 altogether"),
+        dict(stars=2, multistep=False, prompt="5 fish here. Draw 1 fish here. How many altogether?", svg=_w(tank(5, "fish", W=420, H=250, sa=62)), a="1 fish drawn on the right: 6 altogether"),
         dict(stars=3, prompt="Count the flowers. Circle how many altogether.", svg=_w(stack(flowerbox(3, 5, s=58), numcards([6, 7, 8], w=56, h=62, fs=44, gap=24, write=False), gap=18)), a="8 (3 and 5)"),
     ],
     exit=[

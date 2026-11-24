@@ -25,3 +25,16 @@
 ## PK_Identify_and_name_circles_and_triangles
 - [spelling-style] notes and steps: "round the edge", "round its edge", "Go round and round", "Go slowly round" -> "around"
 - [layout-overflow] Warm-up slide box 3: strand tag "Numbers to 3" printed over the 2-line prompt -> strand "Number"
+
+## PK_Identify_and_name_shapes_with_4_sides
+- [spelling-style] notes: "all the way round", "Trace round a tile" -> "around"
+
+## PK_Identify_more_complex_patterns
+- [picture-mismatch] We Do 3: prompt "stomp, dinosaur, dinosaur." but the cards (and the answer) show stamp, clap, clap, stamp (ABBA) -> "Find the sound pattern: stomp, dinosaur, dinosaur, stomp."
+
+## PK_Identify_units_of_repeating_patterns
+- [other] We Do 1 "Find the repeat. Show it.": picture already showed the 3 repeats pulled out into boxes (gives the answer away) -> plain pattern line (pline); the class pulls out the repeat
+- [spelling-style] ★ Extra prompt/answer/steps "Draw a loop round 1 repeat", "Trace round" -> "around"
+
+## PK_Introduce_zero
+- [wording-sped-ell] We Do 2: "Find the dates. Is it zero?" (unclear over 2 plates) -> "Count the dates on each plate. Find zero."

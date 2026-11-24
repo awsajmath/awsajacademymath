@@ -41,10 +41,11 @@
 
 ## PK_Copy_and_continue_patterns
 - [spelling-style] "tyres" -> "tires" (We Do 4 note, guide resources)
+- [layout-fill] Exit "1. Show the same pattern. 2. Show the next 2." had no row to copy onto and the beads used a third of the cell (62% empty) -> an empty 9-bead string added under the pattern; answer lists the copy row and the next 2; multistep=False
 
 ## PK_Copy_and_continue_simple_patterns
 - [repeat] Exit red, blue cube train repeated You Do ★ (red, blue train) -> exit now blue, yellow (answer, steps, reveals, ELL frame, watch, guide exit lines)
-- [picture-mismatch] You Do ★★ "color the cube under it" but the copy train was drawn beside the model -> copy train stacked under the model
+- [picture-mismatch] You Do ★★ steps/tell said "color the cube under it, look up" but the copy train is beside the model -> steps, point, tell, watch reworded ("the first empty cube", "point to the same cube in the model"); stacking the trains instead pushed the sheet to 3 pages
 
 ## PK_Create_own_maps_and_plans_from_story_situations
 - [wording-sped-ell] guide notes guessed a pronoun for Red Riding Hood ("she", "She passes the wolf") -> the name every time (4 notes)
@@ -55,6 +56,8 @@
 ## PK_Create_own_pattern_rules
 - [repeat] You Do ★ (color the plate red, yellow) repeated We Do 3 (red, yellow plate) -> You Do ★ now blue, yellow (answer, steps, point, tell, watch, tool color)
 - [spelling-style] "round a paper plate", "go round", "trace round" -> "around" (notes, guide, steps)
+- [wording-sped-ell] I Do 2 prompt "Compare: the rule is stick, stone, stone." (nothing to compare) -> "Show my pattern. My rule is stick, stone, stone."
+- [picture-mismatch] You Do ★ (2nd) answer "the middle line" but the 2 lines are stacked right of the rule card -> "the top line"
 
 ## PK_Create_sorting_rules
 - [other] warm-up practised today's skill: box "Circle the one that does not belong" (odd one out = We Do 2, You Do ★, exit) and "Circle all the small buttons" (sorting, what the lesson builds on) -> replaced with matching ("Circle the one that is the same", last week) and counting fingers (fluency); guide and warm-up note rewritten by w4
@@ -72,3 +75,6 @@
 - [repeat] You Do ★★★ "Draw a bird above the bus" repeated We Do 3 (bird above the bus) -> "Draw a sun above the bus", note updated
 - [repeat] guide exit follow-up (children in front of the school) repeated I Do 1; show call (plums and apples on the shelf) repeated I Do 2 -> follow-up "Where is the slide from the trees?"; show call teddy on / under a chair
 - [teacher-notes] guide_url is empty (no Guide D PDF link) -> not fixed: no link found in the def or sources
+
+## PK_Create_simple_patterns
+- [picture-mismatch] Exit "Make a pattern with these 2 things." but the cell is a row of empty cubes to color (the 2 things are colored counters) -> "Color a pattern. Use these 2 colors."; multistep=False
