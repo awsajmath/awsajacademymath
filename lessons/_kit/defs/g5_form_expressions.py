@@ -5,9 +5,10 @@ small red square = 1, bar models with a letter part, and function machine boxes.
 import svg
 from svg import _svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb09 import add_intros, add_tools
 
 _F = 'font-family="Andika, sans-serif"'
-WBOX = '<span class="box" style="width:36mm"></span>'          # wide box: room to write a whole expression
+WBOX = '<span class="box" style="width:27mm"></span>'          # wide box: room to write a whole expression
 GREEN, GTOP, GSIDE, RED = "#7cc242", "#a6dd74", "#4f8f22", "#e04a3a"
 
 def _it(v):
@@ -152,7 +153,7 @@ L = dict(
     tools=["cube", "counters", "grid", "numberline"],
     grade="Grade 5",
     title="Form expressions",
-    ican="I can use a letter for a number I do not know, and write an expression.",
+    ican="I can use a letter for a number I do not know. I can write an expression.",
     ccss="6.EE.A.2.A",
     wrm="WRM Year 6 · Spring Block 2 · Step 3",
     warm_domains=["Number", "Add", "Geometry", "Fractions"],
@@ -169,7 +170,7 @@ L = dict(
     prereq=[
         dict(q=f'What comes out? <div class="vis">{machine(5, ["× 3", "+ 2"], None, bw=56, bh=56, gap=30, labels=False)}</div>', a="17", slide="5 → × 3 → + 2 → ?"),
         dict(q=f'What is 3 more than 10?<p class="big">{BOX}</p>', a="13", slide="3 more than 10 is ___"),
-        dict(q=f'Complete.<p class="big">4 + 4 + 4</p><p class="big">= 3 × {SBOX}</p>', a="4", slide="4 + 4 + 4 = 3 × ___"),
+        dict(q=f'<p class="big">4 + 4 + 4 = 3 × {SBOX}</p>', a="4", slide="4 + 4 + 4 = 3 × ___", calc=False),
     ],
     intro=dict(
         vocab=[("unknown", "a number we do not know yet"), ("expression", "numbers and letters with + − × ÷, like n + 3"),
@@ -180,7 +181,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Rosie is h cm tall. Rosie grows 3 cm. Write Rosie's new height.", svg=bar([("h", 4, "#d6ecd0"), ("3", 1.4, "#f8cfca")], "", "new height"),
-             work=f'<p class="frame">New height = {WBOX}</p>', a="h + 3",
+             work=EXPR, a="h + 3",
              notes="SAY: 'We do not know Rosie's height. We call it h. h is a number.' Point to the bar: 'h, then 3 more.' Write h + 3. SAY: '3 more than h is h + 3.'"),
         dict(prompt="Write the expression for the cubes.", svg=svg.stack(key("x"), cubes("xx111", "x"), gap=16), work=CO + EXPR,
              a="2 cubes and 3 ones. 2x + 3",
@@ -229,7 +230,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> a letter is a number we do not know yet. An expression shows what happens to it. n + 3 adds 3 ones; 3n is three n's.</div>
 <h4>Key model</h4><p>Cube = the letter, red square (counter) = 1. Build 2x + 3 with tiles. Bar model for “more than”. Function machines with a letter going in.</p>
 <h4>Avoid</h4><p>Putting a number in for the letter (substitution is Step 4). Keep it symbolic. The ÷ to fraction case (x/2) is left out for this group.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, geometry, fractions.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), coordinates (last week), multiply decimals (last month), long division (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Function machine with numbers: 5 → × 3 → + 2 = 17.</li><li>“More than” with a number: 3 more than 10 is 13.</li><li>Repeated addition is multiplication: 4 + 4 + 4 = 3 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if x + x + x = 3x (three of the same thing) is not secure, coefficients (2x, 3x) and simplifying will fail. Build it with cubes before any writing. Run the TA pre-teach: cubes and counters through + and × machines.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unknown</b> = a number we do not know yet</li><li><b>expression</b> = numbers and letters with + − × ÷ (no = sign)</li><li><b>simplify</b> = put the same things together</li></ul>
@@ -244,10 +245,13 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: letter = unknown, “more than” → +, count cubes → the number in front, and n + 3 is not 3n. Leave the ★★★ machine and perimeter until forming and simplifying are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>“5 more than y” = y + 5 and “double y” = 2y. Shows: turns words into an expression; uses the 2n rule.</li><li>3a + 2 + a + a = 5a + 2. Shows: collects like terms (cubes with cubes).</li></ul>
 <h4>Show call</h4><p>Show 2 cubes and 1 one, and 1 cube and 2 ones. “Which is 2n + 1? Which is n + 2? Why are they different?” (The number in front counts the cubes; the + number counts the ones.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ cubes and ___ ones is ___x + ___.” · “___ more than n is n + ___.”</p><h4>Support</h4><p>Keep linking cubes (the letter) and counters (ones) on the tables. Say “two x” for 2x.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line for rounding and a times table square.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Allow a multiplication chart. Box 2: trace across, then up, with a finger.")
 for p, g in zip(L["prereq"], [
     _gd(point="A function machine does the steps in order.", say="“5 goes in. Times 3 first: 15. Then add 2.”",
         ell="Point box 1, then box 2. Frame: “First I ___, then I ___.”",
@@ -261,7 +265,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 12 in the box (the total, not the group size). Say: “3 times what? How many in each group?”",
         stuck="Gate: if this is not secure, x + x + x = 3x will not land. Build it with cubes first (TA pre-teach)."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="A letter stands for a number we do not know yet. An expression shows what happens to it.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: unknown, expression and simplify.", point="A letter stands for a number we do not know yet. An expression shows what happens to it.",
                        ell="Pre-teach 3 words only: unknown, expression, simplify. Say each, students repeat, point to the cubes. Read 2x as “two x”.",
                        student="“___ cubes and ___ ones is ___x + ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: a green cube (the letter) and red counters (ones). Build the expression before writing it. Say “the letter” or “the unknown”, not “variable” yet.")
@@ -351,3 +355,38 @@ for p, g in zip(L["exit"], [
         watch="3a + a + a written as 4a (counting a + a as one a). Note it.",
         reveals="Collects like terms. Students who write 7a or 7 need tomorrow's pre-teach with cubes."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+from defs._g5_coordinates import grid as _grid
+FM = lambda inp, rules, out, **k: dict(k="functionmachine", input=inp, rules=rules, output=out, **k)
+add_intros(L,
+    prereq=["In this problem we run a 2-step machine.", "In this problem we find 3 more than 10.", "In this problem we write adding as multiplying."],
+    ido=["In this problem we use a letter for Rosie's height.", "In this problem we write the cubes as an expression."],
+    wedo=["In this problem we use a letter for Max's frogs.", "In this problem we write the cubes as an expression.",
+          "In this problem we compare × 2 and + 2.", "In this problem we simplify. Cubes go with cubes."],
+    youdo=["In this problem we write 3 cubes and 5 ones.", "In this problem we write 1 cube and 3 ones.",
+           "In this problem we use a letter for Jo's sweets.", "In this problem we turn words into expressions.",
+           "In this problem we simplify with cubes.", "In this problem we check Tiny: is n + 3 the same as 3n?",
+           "In this problem a letter goes into a 2-step machine.", "In this problem we write the perimeter. Then we simplify."],
+    exit=["In this problem we turn words into expressions.", "In this problem we simplify."])
+add_tools(L, "prereq", [[FM(5, ["× 3", "+ 2"], "?", answer=17)], [{"k": "numberline", "from": 8, "to": 15, "jumps": [[10, 13, "+ 3"]]}],
+                        [{"k": "equalgroups", "groups": 3, "each": 4}]])
+add_tools(L, "ido", [[{"k": "barmodel", "mode": "partwhole", "parts": ["h", 3], "whole": "?", "unit": "cm"}], [{"k": "cube"}, {"k": "counters", "n": 3}]])
+add_tools(L, "wedo", [[{"k": "barmodel", "mode": "partwhole", "parts": ["f", 2], "whole": "?"}], [{"k": "cube"}, {"k": "counters", "n": 3}],
+                      [FM("x", ["× 2"], "?", answer="2x"), FM("x", ["+ 2"], "?", answer="x + 2")], [{"k": "cube"}, {"k": "counters", "n": 4}]])
+add_tools(L, "youdo", [[{"k": "cube"}, {"k": "counters", "n": 5}], [{"k": "cube"}, {"k": "counters", "n": 3}],
+                       [{"k": "barmodel", "mode": "partwhole", "parts": ["s", 5], "whole": "?"}], [{"k": "cube"}],
+                       [{"k": "cube"}, {"k": "counters", "n": 1}], [{"k": "cube"}, {"k": "counters", "n": 3}],
+                       [FM("x", ["× 3", "+ 2"], "?", answer="3x + 2")], [{"k": "shapes2d", "shapes": ["rectangle"]}]])
+add_tools(L, "exit", [[{"k": "cube"}], [{"k": "cube"}, {"k": "counters", "n": 2}]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'<p class="big">6 × 12 = {BOX}</p>', a="72", slide="6 × 12 = ___", strand="Times facts", when="fluency", calc=True),
+    dict(q=f'Write the coordinates of P.<div class="vis">{_grid(xmax=5, ymax=5, pts=[(4, 3, "P")], cell=46)}</div><p class="frame">( {SBOX} , {SBOX} )</p>',
+         a="(4, 3)", slide="Write the coordinates of P.", strand="Coordinates", when="last week", calc=False),
+    dict(q=f'<p class="big">3.6 × 5 = {BOX}</p>', a="18", slide="3.6 × 5 = ___", strand="Multiply decimals", when="last month", calc=True),
+    dict(q=f'<p class="big">936 ÷ 12 = {BOX}</p>', a="78", slide="936 ÷ 12 = ___", strand="Long division", when="last term", calc=True),
+]
+L["student_intro"] = "In this lesson we will use a letter for a number we do not know. We will write expressions."
