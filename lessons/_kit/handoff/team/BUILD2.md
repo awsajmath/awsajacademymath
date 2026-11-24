@@ -1,0 +1,21 @@
+# Build brief: new lessons (PK and CCSS) in the NEW design (24 Nov)
+
+Repo /home/user/awsajacademymath, branch drafts-w09 (checked out; never touch main). Do NOT git commit/push/stash/reset/checkout; the lead commits.
+Other builders edit other files at the same time: only create/edit YOUR lesson defs (lessons/_kit/defs/<yourfile>.py) and your own helper file (defs/_<yourname>.py). Never edit shared files (render_*.py, lessons.py, svg.py, wordbank.py, player/*); if you need a shared change, say so in your report.
+
+Read, in this order:
+1. lessons/HANDOFF.md section "Tim's answers, 24 Nov evening (Q1 to Q15)" (binding).
+2. lessons/_kit/handoff/team/STEP1.md section "Shared data format" (warm4, calc=True, intro=, student_intro, Qatari money).
+3. lessons/_kit/handoff/team/BRIEF.md (how a lesson def is built, fetch_step.py, CCSS custom lessons, required guide note fields, audit). Its old paths/examples still apply; where it conflicts with 1 or 2, 1 and 2 win (e.g. money is Qatari riyal/dirham, NOT US; warm-up is warm4).
+4. lessons/README.md: "PK4 lessons (White Rose Reception)" (for PK), "Lesson content rules", "Teacher notes and tools", "Fixed math words".
+Models: PK: lessons/_kit/defs/pk_1_more.py. Other grades: the samples named in STEP1.md and recent defs of the same grade.
+
+Rules for every lesson you build:
+- `L["warm4"]`: 4 spaced warm-up boxes (PK: 2 boxes), easy to hard, rotating last week / last month / last term or earlier grade / fluency and strands, picture-led where it helps; never today's skill. Set calc=True on bare calculations.
+- `L["student_intro"]` ("In this lesson we will ..."), and `intro=` (student-facing line) first in every problem's _gd note, plus point, ell, tier2, watch on every problem; steps and tell on every You Do. Step by step but SHORT. Key wording in curly quotes.
+- Money: Qatari riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh); up to G2 in dirhams, G3 up "QR 1.20". Never $, ¢, cents, dollars or US coins. If lessons.money / coins helpers exist, use them; otherwise write the text and draw plain circles labelled "25 dh".
+- Wording matches the picture. Pictures big, clear, uncluttered; answers correct; no em dashes; US spelling; no pig-related words; Tiny is "they"; contexts fit a school in Qatar.
+- Titles exactly as the site's PACING/CURRICULUM spells them (the site links by title).
+- Build with `cd lessons/_kit && python3 render_site.py ID` (sheets come from the built-in WeasyPrint builder). Audit: `python3 lessons/_kit/handoff/team/audit.py IDS` must end "problems missing something: 0"; also `python3 check_layout.py IDS` (fix FAILs you can fix in your def). Look at each sheet (pdftoppm PNG) once.
+- The layout code is being upgraded right now by another builder (4-box warm-up, grid calculation cells). If a render fails because of THEIR in-progress change, wait a minute and retry; never edit their files.
+- Short final report: ID, title, slug, pages, anything for Tim.
