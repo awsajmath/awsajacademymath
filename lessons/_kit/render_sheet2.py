@@ -971,7 +971,14 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
             mh = min(lo, 120)                                        # mm; never taller than 120 mm
             if mh * W / Hh > maxw: mh = maxw * Hh / W                # never wider than its space
         return svg.replace(head, head[:-1] + f' style="min-height:{mh:.1f}mm"' + '>', 1)
-    return re.sub(r'<svg\b.*?</svg>', fix, html, flags=re.S)
+    out, i = [], 0                                   # each whole picture (nested <svg> inside it are kept together)
+    while True:
+        j = html.find('<svg', i)
+        if j < 0: out.append(html[i:]); break
+        o = RH.outer_svg(html[j:])
+        if not o: out.append(html[i:]); break
+        out.append(html[i:j]); out.append(fix(re.match(r'.*', o, re.S))); i = j + len(o)
+    return ''.join(out)
 
 
 

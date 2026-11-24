@@ -398,7 +398,8 @@ def _final_html(M, pages, level, t, heights, sizes=None):
             if k not in sizes: return m.group(0)
             w, h, alone = sizes[k]
             st = f'max-height:none !important;max-width:none !important;width:{w:.3f}px;height:{h:.3f}px;'
-            if alone: st += 'margin-left:auto !important;margin-right:auto !important;'   # one picture: centred in its box
+            if alone is not None:                     # one picture: centred in its box (explicit margin; flex auto margins are not reliable here)
+                st += f'margin-left:{max(0, alone):.2f}px !important;margin-right:0 !important;align-self:flex-start;'
             tag = m.group(0)
             if re.search(r'\sstyle="', tag): return re.sub(r'\sstyle="', f' style="{st}', tag, count=1)
             return tag.replace(f'data-wp="{k}"', f'data-wp="{k}" style="{st}"', 1)
@@ -445,14 +446,15 @@ def _picture_sizes(doc):
                         vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
                         nat = vb[3] if len(vb) == 4 else None
                 if nat: h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
-                sizes[k] = (h * ar, h, len(kids) == 1)
+                sizes[k] = (h * ar, h, (b.padding_width() - h * ar) / 2 if len(kids) == 1 else None)
                 vbk = (c.get('viewBox') or c.get('viewbox') or c.get('src') or '').strip()
                 if vbk: kinds.setdefault((pi, vbk), []).append(k)
     for ks in kinds.values():                     # the same picture on one page prints at one size (the smallest)
         if len(ks) < 2: continue
         hmin = min(sizes[k][1] for k in ks)
         for k in ks:
-            w, h, al = sizes[k]; sizes[k] = (w * hmin / h, hmin, al)
+            w, h, al = sizes[k]; nw = w * hmin / h
+            sizes[k] = (nw, hmin, al + (w - nw) / 2 if al is not None else None)
     return sizes
 
 
