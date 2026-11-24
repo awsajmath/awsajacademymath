@@ -1,0 +1,264 @@
+"""Kindergarten · Sort objects.
+Sources: WRM Y1 Autumn Block 1 Step 1 teaching slides (color and shape recap, same and different; cubes sorted by color;
+fruit sorted by type of fruit, then by color; shapes sorted by shape, then by color; buttons sorted by number of holes,
+"Find the sorting rule"), the worksheet (circle each group; draw each group in 2 and 3 groups; sort classroom objects
+2 ways), the TA pre-teach (sort animals: grey and not grey), the true or false (shapes sorted by color) and its Guide D
+teaching guide (Curriculum Hub). Pictures are redrawn: sorting hoops (the defs/_cc_b1.py hoops in our own helper, so flat
+shapes and buttons can go in them), mixed mats, clusters and rule cards, big and uncluttered for SPED/ELL Kindergarten.
+Counting is light (one problem): this step is about sorting by one rule."""
+from lessons import _gd
+from defs._cc_b1 import w4, big, vis, RED, YEL, GRN, BLU
+from defs._pk_b1 import two_sets
+from defs.k_number_bonds_to_10 import wshapes
+from defs._yb14_a import prow, pgrid, mat, clusters, hoops, hoops_count, boxes, rules, arrow, side, stack, W, SKY
+
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+STEM = "I sorted by ___."
+R_, Y_, B_, G_ = ("cube", RED), ("cube", YEL), ("cube", BLU), ("cube", GRN)
+
+
+def OB(*items):
+    """the objects tool loaded with these groups: (kind, n, color)."""
+    return {"k": "objects", "items": [{"kind": k, "n": n, "color": c} for k, n, c in items]}
+
+
+def SH(*names):
+    return {"k": "shapes2d", "shapes": list(names)}
+
+
+W4, WARM = w4([
+    dict(q=f'Count. How many?{vis(prow([("star", YEL)] * 4, s=46))}{big("{B}")}', a="4", slide="Count the stars. How many?",
+         strand="Counting", when="fluency"),
+    dict(q=f'Circle the <b>circle</b>.{vis(wshapes("tri", "square", "circle"))}', a="the circle (3rd shape)", slide="Circle the circle.",
+         strand="Shape", when="last term"),
+    dict(q=f'Circle the group with <b>more</b>.{vis(two_sets(("apple", 2), ("apple", 5), s=40, per=3))}', a="the group of 5 apples",
+         slide="Circle the group with more apples.", strand="Compare", when="last term"),
+    dict(q=f'Count forwards.{big("6, 7, {B}")}', a="8", slide="Count forwards: 6, 7, ___", strand="Number order", when="last month"),
+])
+
+L = dict(
+    id="K_Sort_objects", warm_h=30, check_h=46,
+    tools=["objects", "shapes2d", "counters"],
+    grade="Kindergarten",
+    title="Sort objects",
+    ican="I can sort things by one rule and say my rule.",
+    ccss="",
+    wrm="WRM Year 1 · Autumn Block 1 · Step 1",
+    warm_domains=["Counting", "Shape", "Compare", "Number order"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Circle the <b>blue</b> ball.{vis(prow([("ball", RED), ("ball", BLU), ("ball", YEL)], s=58, gap=22))}', a="the blue ball (middle)",
+             slide="Circle the blue ball."),
+        dict(q=f'Circle the 2 that are the <b>same</b>.{vis(prow(["apple", ("star", YEL), "apple"], s=58, gap=22))}', a="the 2 apples",
+             slide="Circle the 2 that are the same."),
+        dict(q=f'Circle the one that is a <b>different</b> color.{vis(prow([("car", BLU), ("car", BLU), ("car", RED), ("car", BLU)], s=52, gap=14))}',
+             a="the red car (3rd)", slide="Circle the car that is a different color."),
+    ],
+    intro=dict(
+        vocab=[("sort", "put the same things together"), ("group", "things that are the same"), ("rule", "how we sort: color, shape, size or kind")],
+        svg=side(mat([R_, Y_, R_, Y_, R_, Y_, R_], cols_=4, s=46), arrow(), hoops([[R_] * 4, [Y_] * 3], labels=["red", "yellow"], w=200, h=150, s=42), gap=16),
+        rule="Pick 1 rule: color, shape, size or kind. Put the things that are the same together.",
+        stem=STEM,
+    ),
+    ido=[
+        dict(prompt="Circle the rule.", svg=stack(side(mat([Y_, R_, R_, Y_, R_, Y_], cols_=3, s=46), arrow(),
+                                                         hoops([[R_] * 3, [Y_] * 3], w=180, h=140, s=40), gap=14),
+                                                    rules(["color", "shape"]), gap=24),
+             a="color (red cubes and yellow cubes)",
+             notes="DO: Sort real cubes into 2 hoops, one cube at a time. SAY: “Red here. Yellow here.” ASK: “What is the same in this hoop?” "
+                   "SAY: “I sorted by color.” Circle color. ASK: “Can we sort by shape? No: they are all cubes.”"),
+        dict(prompt="Circle another way to sort.", svg=side(hoops([[("apple", RED), ("apple", GRN), ("apple", RED), ("apple", GRN)], [("pear", None)] * 2],
+                                                                   labels=["apples", "pears"], w=210, h=160, s=50, per=2),
+                                                             rules(["color", "size"], vertical=True), gap=40),
+             a="color (red: 2 red apples; green: 2 green apples and 2 pears)",
+             notes="SAY: “These are sorted by kind: apples and pears.” ASK: “How else can we sort them?” Move the fruit: red here, green here. "
+                   "SAY: “I could also sort by color.” Size does not work: they are all the same size."),
+    ],
+    wedo=[
+        dict(prompt="Circle each group.", svg=clusters([[("car", BLU)] * 3, [("ball", YEL)] * 4], s=58, per=2), a="a ring round the 3 cars, a ring round the 4 balls",
+             notes="Partners: A says “cars”, B says “balls”. Draw 1 ring round each group. ASK: “Is every one in this ring the same?”"),
+        dict(prompt="Circle the rule.", svg=side(hoops([[("square", YEL), ("square", BLU), ("square", RED)], [("tri", BLU), ("tri", RED), ("tri", YEL)],
+                                                         [("rect", RED), ("rect", YEL), ("rect", BLU)]], w=150, h=170, s=44, gap=16, per=2),
+                                                   rules(["color", "shape"], vertical=True), gap=36),
+             a="shape (squares, triangles, rectangles)",
+             notes="ASK: “What is the same in this hoop? The color or the shape?” Point: red, yellow, blue: not the same. Square, square, square: the same."),
+        dict(prompt="Draw each shape in its group.",
+             svg=stack(prow([("circle", BLU), ("tri", BLU), ("circle", RED), ("circle", BLU), ("tri", BLU), ("circle", BLU), ("circle", RED), ("tri", BLU)], s=46, gap=10),
+                       boxes([("circle", BLU), ("tri", BLU), ("circle", RED)], w=170, h=120, gap=18, s=40), gap=20),
+             a="3 blue circles, 3 blue triangles, 2 red circles",
+             notes="Touch each shape and say its name and color. Partners draw it in the box with the same picture on top. "
+                   "ASK: “Why are the red circles not with the blue circles?”"),
+        dict(prompt="Circle the rule.", svg=side(hoops([[("btn_round2", RED), ("btn_heart2", BLU), ("btn_square2", GRN)],
+                                                          [("btn_round4", BLU), ("btn_heart4", GRN), ("btn_square4", RED)]], w=200, h=200, s=56, per=2),
+                                                    rules(["color", "shape", "holes"], cw=160, ch=110, vertical=True), gap=36),
+             a="holes (2 holes and 4 holes)",
+             notes="Find the sorting rule. ASK: “Is it color? Look: red and blue in one hoop.” “Is it shape?” Then: “Count the holes in each button.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle each group.", svg=clusters([[("apple", RED)] * 3, [("pear", None)] * 4], s=60, per=2),
+             a="a ring round the 3 apples, a ring round the 4 pears"),
+        dict(stars=1, prompt="Circle the one in the wrong group.", svg=hoops([[("ball", RED), ("ball", RED), ("ball", BLU), ("ball", RED)], [("ball", BLU)] * 3],
+                                                                            labels=["red", "blue"], w=200, h=140, s=44, write=True),
+             a="the blue ball in the red hoop"),
+        dict(stars=1, prompt="Circle the rule.", svg=stack(hoops([[("ball", RED, 1.0), ("ball", BLU, 1.0), ("ball", YEL, 1.0)],
+                                                                   [("ball", YEL, 0.5), ("ball", RED, 0.5), ("ball", BLU, 0.5)]], w=220, h=150, s=50),
+                                                             rules(["color", "size"]), gap=22),
+             a="size (big balls and small balls)"),
+        dict(stars=2, prompt="Draw each shape in its group.",
+             svg=stack(prow([("tri", SKY), ("circle", SKY), ("tri", SKY), ("circle", SKY), ("circle", SKY)], s=44, gap=12),
+                       boxes([("tri", SKY), ("circle", SKY)], w=160, h=110, gap=18, s=38), gap=16),
+             a="2 triangles, 3 circles"),
+        dict(stars=2, prompt="Circle the rule.", svg=stack(hoops([[("dog", None)] * 3, [("cat", None)] * 3], w=200, h=140, s=46),
+                                                             rules(["color", "kind"]), gap=22),
+             a="kind (dogs and cats)"),
+        dict(stars=2, prompt="Circle another way to sort.", svg=stack(hoops([[("circle", RED), ("circle", BLU), ("circle", RED)], [("square", BLU), ("square", RED), ("square", BLU)]],
+                                                                             labels=["circles", "squares"], w=200, h=140, s=44),
+                                                                       rules(["color", "size"]), gap=22),
+             a="color (red shapes and blue shapes)"),
+        dict(stars=3, prompt="Circle True or False. The shapes are sorted by color.",
+             svg=hoops([[("tri", RED), ("square", RED), ("tri", RED)], [("square", BLU), ("tri", BLU), ("square", BLU)]], w=180, h=130, s=42),
+             work=TF, a="True (red shapes, blue shapes)"),
+        dict(stars=3, prompt="Count each group.", svg=hoops_count([[("leaf", GRN)] * 4, [("leaf", "#f28c28")] * 3], labels=["green", "orange"], w=180, h=150, s=50, per=2),
+             a="green 4, orange 3"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle the rule.", svg=stack(hoops([[("star", YEL), ("star", RED), ("star", BLU)], [("circle", RED), ("circle", YEL), ("circle", BLU)]],
+                                                                    w=220, h=140, s=48), rules(["color", "shape"]), gap=22),
+             a="shape (stars and circles)"),
+        dict(wide=True, prompt="Circle another way to sort.", svg=stack(hoops([[("apple", RED, 1.0), ("apple", RED, 0.55)], [("apple", GRN, 1.0), ("apple", GRN, 0.55)]],
+                                                                               labels=["red", "green"], w=220, h=140, s=56, per=2),
+                                                                         rules(["size", "kind"]), gap=22),
+             a="size (big apples and small apples)"),
+    ],
+)
+# students circle or draw on every picture: mark them as pictures to write into, so they print big
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _p["svg"] = W(_p["svg"])
+L["student_intro"] = "In this lesson we will sort things into groups by one rule, and say how we sorted them."
+
+# ---------- Guide D (Y1 Aut B1 Step 1), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 1 · Sort objects"
+L["guide_url"] = "https://drive.google.com/file/d/1ED7KHi2PGzpDmxrj_ZyEgCYy7eITzYEI/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We sort things by one rule (color, shape, size or kind), say the rule, and find another way to sort the same things: “I sorted by ___.”</p>
+<div class="dnm"><b>Do not miss:</b> one rule at a time. A group that is part color and part shape is a mixed sort. There is more than one right way to sort the same things.</div>
+<h4>Key model</h4><p>Real objects sorted into hoops (or trays) on the table, then the same picture on the sheet; rule cards to choose from.</p>
+<h4>Avoid</h4><p>Counting and writing how many: that is the next step. Only 1 light count, at the end.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, shape, compare, number order.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a color: the blue ball.</li><li>Find 2 that are the same.</li><li>Find the one that is different.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot say what is the same about 2 things, sorting will not make sense. Run the TA pre-teach first: sort small animals by one rule (grey and not grey).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put the same things together</li><li><b>group</b> = things that are the same</li><li><b>rule</b> = how we sort: color, shape, size or kind</li></ul>
+<h4>Teacher words</h4><ul><li>“How can we sort these things?”</li><li>“What is the same about this group?”</li><li>“How have these been sorted?”</li><li>“How else could we sort them?”</li></ul>
+<h4>Routine</h4><p>See it, touch it, sort it, say the rule. Real objects first, then the picture. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Sort cubes by color into 2 hoops; name the rule.</li><li>Fruit sorted by kind; move it to sort by color: “How else?”</li></ol>
+<h4>Watch for</h4><ul><li><b>Thinks there is only 1 way:</b> re-sort the same fruit: “Sort again, a different way.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Find the sorting rule: A sorts a handful of buttons or cubes by a secret rule. B says “You sorted by ___.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>Mixes 2 rules:</b> “Pick 1 rule. Sort by color only.” Point to the hoop.</li><li><b>Cannot name the rule:</b> forced choice: “By color or by shape?” then chorus the stem.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real objects and 2 hoops on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and name the rule. Leave “another way”, true or false and the count until a single sort is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Stars and circles: shape. Shows: names the rule.</li><li>Apples sorted by color, another way: size. Shows: the same things sort more than one way.</li></ul>
+<h4>Show call</h4><p>Show classroom objects sorted 1 way. “How have I sorted these? Now sort them a different way.”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I sorted by ___.” “These belong together because they are the same ___.” “Another way to sort is by ___.”</p><h4>Support</h4><p>Real objects (cubes, buttons, fruit, toy animals), 2 or 3 hoops or trays, rule cards with pictures.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: touch and count each star; trace each shape with a finger; line up the apples one to one; count forwards on a number track.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the blue ball.", steps=["Say each color: red, blue, yellow.", "Find blue.", "Circle the blue ball."],
+        tools=[OB(("ball", 1, "red"), ("ball", 1, "blue"), ("ball", 1, "yellow"))],
+        point="Name colors: color is a rule we sort by.", say="“What color is it?”", ell="Point and chorus the 3 colors.",
+        tier2="Hold up real red, blue and yellow balls or cubes.", watch="Circling a ball of another color. Response: “Say its color. Is it blue?”",
+        stuck="Gate: run the point-and-name color game before the lesson."),
+    _gd(intro="In this problem we find 2 that are the same.", steps=["Say each name: apple, star, apple.", "Find the 2 apples.", "Circle them."],
+        point="Same means it matches in one way.", say="“Which 2 are the same? How do you know?”", ell="Frame: “The apples are the same.”",
+        tier2="Give 2 real apples and a star: put the same ones together.", watch="Circling the star and an apple. Response: “Say the names. Are they the same?”"),
+    _gd(intro="In this problem we find the car that is a different color.", steps=["Look at each car.", "3 are blue.", "1 is red: it is different.", "Circle the red car."],
+        tools=[OB(("car", 3, "blue"), ("car", 1, "red"))],
+        point="Different means not the same: here the color is different, the kind is the same.", say="“What is different about this car?”",
+        ell="Teach “same” and “different” with 2 gestures.", tier2="Line up 3 blue cubes and 1 red cube.", watch="Saying “they are all cars, so none”. Response: “Look at the color.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: sort, group and rule.",
+                       point="We sort by 1 rule. Things in a group are the same in that 1 way.",
+                       ell="Pre-teach 3 words: sort, group, rule. Act them out with real cubes and 2 hoops.",
+                       student="“I sorted by ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Real objects first: start with a 2-way sort (red and not red), then the picture.",
+                       watch="Mixing 2 rules. Response: “Pick 1 rule. Is every one in this hoop the same color?”")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we sort cubes by color.", steps=["Look at the mixed cubes.", "Put red with red, yellow with yellow.", "Say: I sorted by color.", "Circle color."],
+        tools=[OB(("cube", 4, "red"), ("cube", 3, "yellow"))],
+        point="One rule: color. Every cube in a hoop is the same color.", say="“What is the same in this hoop?”", student="“I sorted by color.”",
+        ell="Name the colors first: red, yellow.", tier2="Sort real cubes into 2 hoops, one at a time.", watch="Circling shape. Response: “Are the shapes different? They are all cubes.”"),
+    _gd(intro="In this problem we find another way to sort the fruit.", steps=["Say the rule now: apples and pears.", "Look at the colors.", "Red here, green here.", "Circle color."],
+        tools=[OB(("apple", 2, "red"), ("apple", 2, "green"))],
+        point="The same things can be sorted more than one way: by kind, then by color.", say="“How else can we sort them?”",
+        student="“I could also sort by color.”", ell="Frame: “Another way to sort is by ___.”", tier2="Re-sort real fruit or fruit pictures in front of them.",
+        watch="Circling size. Response: “Are some big and some small? No. Look at the colors.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we circle each group.", steps=["Say each name: car or ball.", "Draw a ring round the cars.", "Draw a ring round the balls."],
+        tools=[OB(("car", 3, "blue"), ("ball", 4, "yellow"))],
+        point="A group is things that are the same. One ring, one group.", say="“Is every one in this ring the same?”", student="“These are cars. These are balls.”",
+        ell="Name the 2 kinds first: car, ball.", tier2="Put a counter on each car first, then ring them.", watch="One big ring round all. Response: “Make 2 groups: cars and balls.”"),
+    _gd(intro="In this problem we find the rule for the shapes.", steps=["Look at 1 hoop.", "Are the colors the same? No.", "Are the shapes the same? Yes.", "Circle shape."],
+        tools=[SH("square", "triangle", "rectangle")],
+        point="Find what is the same in every hoop.", say="“What is the same in this hoop: the color or the shape?”", student="“They are sorted by shape.”",
+        ell="Name the shapes: square, triangle, rectangle.", tier2="Forced choice: “Color or shape?”", watch="Circling color. Response: “Red, yellow, blue: are they the same color?”"),
+    _gd(intro="In this problem we draw each shape in its group.", steps=["Touch a shape. Say its color and shape.", "Find the box with the same picture.", "Draw it there.", "Do the next shape."],
+        tools=[SH("circle", "triangle")],
+        point="3 groups: blue circles, blue triangles, red circles. Color and shape both match the box.", say="“Why is the red circle not with the blue circles?”",
+        student="“This is a blue circle. It goes here.”", ell="Frame: “It is a ___ ___.” (color, shape)", tier2="Give cut-out shapes to place before drawing.",
+        watch="Putting red circles with blue circles. Response: “Look at the box picture. Same color?”"),
+    _gd(intro="In this problem we find a secret rule.", steps=["Is it color? No: 2 colors in 1 hoop.", "Is it shape? No.", "Look at the holes: 2 and 4.", "Circle holes."],
+        tools=[{"k": "objects"}],
+        point="A rule can be hidden: check each rule, one at a time.", say="“Is it color? Is it shape? What is the same?”", student="“They are sorted by holes.”",
+        ell="Pre-teach “holes”: point to the holes in a real button.", tier2="Give real buttons with 2 and 4 holes to sort.", watch="Guessing color. Response: “Is every button in this hoop the same color?”",
+        reveals="Finds a rule they were not told."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we circle each group of fruit.", steps=["Say each name: apple or pear.", "Ring the apples.", "Ring the pears."],
+        tools=[OB(("apple", 3, "red"))],
+        point="★ One ring for each group.", tell="“Same kind in 1 ring.”", ell="Name apple and pear with the picture.", tier2="Cover the pears; ring the apples first.",
+        watch="Ringing 1 apple with the pears. Response: “Is it a pear?”"),
+    _gd(intro="In this problem we find the ball in the wrong hoop.", steps=["Read the hoop: red.", "Look at each ball.", "Find the blue ball.", "Circle it."],
+        tools=[OB(("ball", 3, "red"), ("ball", 4, "blue"))],
+        point="★ Check a sort: every ball in the red hoop is red.", tell="“Is every ball the same color as the hoop name?”", ell="Frame: “The blue ball is in the wrong group.”",
+        tier2="Say the color of each ball aloud.", watch="Circling a ball in the blue hoop. Response: “Look at the red hoop.”"),
+    _gd(intro="In this problem we find the rule for the balls.", steps=["Is it color? No: 3 colors.", "Big here, small here.", "Circle size."],
+        tools=[OB(("ball", 3, "red"))],
+        point="★ Size is a rule: big and small.", tell="“Look at the colors. Then look at the size.”", ell="Gesture: big arms for big, small fingers for small.",
+        tier2="Give 3 big and 3 small real balls or cubes.", watch="Circling color. Response: “Is this hoop all 1 color?”"),
+    _gd(intro="In this problem we draw each shape in its group.", steps=["Touch a shape. Say its name.", "Find the box with the same shape.", "Draw it there.", "Do the next shape."],
+        tools=[SH("triangle", "circle")],
+        point="★★ Sort by shape: triangles and circles.", tell="“Draw each shape in the box with the same shape.”", ell="Frame: “It is a triangle. It goes here.”",
+        tier2="Cross off each shape when it is drawn.", watch="Drawing every shape in 1 box. Response: “Is a circle the same as a triangle?”"),
+    _gd(intro="In this problem we find the rule for the animals.", steps=["Say the names: dogs, cats.", "Each hoop has 1 kind.", "Circle kind."],
+        tools=[{"k": "objects"}],
+        point="★★ Kind is a rule: dogs and cats.", tell="“What is the same in this hoop?”", ell="Frame: “They are sorted by kind.”",
+        tier2="Forced choice: “Color or kind?”", watch="Circling color. Response: “What animal is in this hoop?”"),
+    _gd(intro="In this problem we find another way to sort the shapes.", steps=["Now: circles and squares.", "Look at the colors: red and blue.", "Circle color."],
+        tools=[SH("circle", "square")],
+        point="★★ The same shapes can be sorted by shape or by color.", tell="“How else could we sort them?”", ell="Frame: “Another way to sort is by color.”",
+        tier2="Re-sort cut-out shapes by color in front of them.", watch="Circling size. Response: “Are some big and some small?”",
+        reveals="Sees more than 1 way to sort. Skip if overloaded."),
+    _gd(intro="In this problem we check a sort.", steps=["Look at the first hoop: all red.", "Look at the second hoop: all blue.", "Circle True."],
+        tools=[SH("triangle", "square")],
+        point="★★★ Check the rule in every hoop.", tell="“Is every shape in each hoop the same color?”", ell="Frame: “True: they are sorted by color.”",
+        tier2="Say the color of each shape.", watch="Circling False because the shapes are mixed. Response: “The rule is color. Look at the colors.”",
+        reveals="Checks a rule against the groups. Skip if overloaded."),
+    _gd(intro="In this problem we count each group.", steps=["Count the green leaves: 4.", "Count the orange leaves: 3.", "Write 4 and 3."],
+        tools=[{"k": "counters", "n": 7}],
+        point="★★★ After sorting, we can count each group (next step).", tell="“Touch each leaf once.”", ell="Frame: “There are 4 green leaves.”",
+        tier2="Put a counter on each leaf.", watch="Counting all 7 for 1 group. Response: “Count only the green leaves.”",
+        reveals="Ready for the next step: count objects. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we name the rule.", steps=["Is it color? No: 3 colors.", "Stars here, circles here.", "Circle shape."],
+        tools=[SH("circle")], point="Sorts by 1 rule and names it.", reveals="Circles shape: names the rule.", ell="Read the prompt aloud.",
+        tier2="Allow pointing first.", watch="Circling color. Note it: more color or shape sorts tomorrow."),
+    _gd(intro="In this problem we find another way to sort the apples.", steps=["Now: red and green.", "Look at the size: big and small.", "Circle size."],
+        tools=[OB(("apple", 2, "red"), ("apple", 2, "green"))], point="The same things sort more than 1 way.", reveals="Circles size: sees another rule.",
+        ell="Read the prompt aloud.", tier2="Give big and small real apples or balls.", watch="Circling kind (all apples). Note it; re-sort real objects tomorrow."),
+]): p["guide"] = g
