@@ -218,7 +218,7 @@ for _s in ("round", "square", "heart", "star"):
         NEW[f"btn_{_s}{_n}"] = (lambda s, n: lambda cx, cy, h, c: _btn(s, n, cx, cy, h, c))(_s, _n)
 for _k in list(NEW):
     MORE.setdefault(_k, NEW[_k])
-for _k in ("cup", "teddy", "ball", "apple", "pear", "duck", "fish", "cat", "car", "pencil", "frog", "sheep", "cow", "camel", "bird", "dog"):
+for _k in ("mug", "teddy", "ball", "apple", "pear", "duck", "fish", "cat", "car", "pencil", "frog", "sheep", "cow", "camel", "bird", "dog"):
     MORE.setdefault("shadow_" + _k, _shadow(_k))
 
 

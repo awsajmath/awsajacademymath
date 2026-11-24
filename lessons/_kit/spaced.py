@@ -506,7 +506,7 @@ def apply(LESSONS, verbose=False):
             where = picked[r].get('where', '')
             w4.append(dict(q=q.get('q', ''), a=q.get('a', ''), slide=q.get('slide', ''), strand=doms[r] if r < len(doms) else '',
                            when=WHEN.get(where, 'last term' if where in ('last term', 'the grade below') else ('fluency' if r == 3 else where)),
-                           calc=is_calc(q.get('slide', '') or text(q.get('q', '')))))
+                           calc='<svg' not in q.get('q', '') and bool(CALC.match(q.get('slide', '') or text(q.get('q', ''))))))
         if len(w4) == 4: L['warm4'] = w4
         lst = ''.join(f'<li>{_h.escape(n)}</li>' for n in notes)
         L['warm_guide'] = f'<h4>Spaced review</h4><p>Each row reviews earlier work: last week, last month, last term, then a quick calculation.</p><ol>{lst}</ol>' + L.get('warm_guide', '')

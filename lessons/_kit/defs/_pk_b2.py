@@ -43,7 +43,7 @@ def train(cols, s=60, blanks=0, vertical=False, q=False, write=False):
             body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.4" stroke-dasharray="7 5"/>'
             if q:
                 body += f'<text x="{x+s/2}" y="{y+s*0.72}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
-    out = svg._svg(s + 8, n * s + 8) if False else (svg._svg(s + 8, n * s + 8, body) if vertical else svg._svg(n * s + 8, s + 8, body))
+    out = svg._svg(s + 8, n * s + 8, body) if vertical else svg._svg(n * s + 8, s + 8, body)
     return _w(out) if write else out
 
 
@@ -223,7 +223,6 @@ def corners(s=200, col="#f6b8d0"):
     body = f'<polygon points="{" ".join(f"{x},{y}" for x, y in pts)}" fill="{col}" stroke="{INK}" stroke-width="3.5" stroke-linejoin="round"/>'
     for i, (x, y) in enumerate(pts):
         body += f'<circle cx="{x}" cy="{y}" r="11" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
-        ox, oy = [(0, -2), (16, 22), (-16, 22)][i]
     return svg._svg(W, s * 0.9 + 34, body)
 
 

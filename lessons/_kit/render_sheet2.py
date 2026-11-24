@@ -252,11 +252,10 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
-.warmrow.w4 .cell { min-height: calc(60mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell { min-height: calc(54mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
 .warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
-.warmrow.w4 .cell > p.ans, .warmrow.w4 .cell > .gwrap, .warmrow.w4 .cell > .vis, .warmrow.w4 .cell > p, .warmrow.w4 .cell > .choices { margin-left: 6mm; margin-right: 6mm; }
 .warmrow.w4 .cell .vis { flex: 1 1 auto; min-height: calc(var(--wpic) * 1.2 * var(--k)); }
 .warmrow.w4 .cell .vis > img, .warmrow.w4 .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
 .warmrow.w4 .cell.hasgrid { display: flex; }
@@ -264,12 +263,12 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
-.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 2mm 9mm 1.5mm; text-align: center; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 9mm 1mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
 .cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 3mm; top: 2mm; float: none; }
 .cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
-.cell.calcA .cq { margin: 1.5mm 0 0; line-height: 1.25; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
+.cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
 .cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
   background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -431,9 +430,9 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     H_ = ANS_H.get(GRADE, 15)
     sq = CALC_SQ.get(GRADE, 8)
     w = max(_em(_text(text)), 2) * 1.18
-    f = min(.72 * H_, (avail - 30) / w)                                # type: big, but the line fits the band
+    f = min(.62 * H_, (avail - 20) / w)                                # type: big, but the line fits the band
     rows = calc_rows(_text(text))
-    band = f * 1.35 + 5 + (6 if prompt else 0)
+    band = f * 1.3 + 4 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     return (f'<div data-q="{q}" class="cell calcA {cls}" style="--csq:{sq}mm;min-height:calc({band:.1f}mm + {rows} * {sq}mm * var(--k))">'
             f'<div class="cband"><span class="num">{num}</span>{tag}{pr}<p class="cq" style="font-size:calc({f:.2f}mm * var(--k))">{text}</p></div>'
@@ -751,7 +750,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             w, h = float(b.group(1)), float(b.group(2)) if b.group(2) else 1.3
             if kind != 'big' and not b.group(2):
                 hh = f'max(calc(var(--bh) * 1.25 * var(--k)), {hmin:.1f}mm)'   # frames: no box under the grade's height
-                return f'style="width:min(max({w:.2f}em, {hmin:.1f}mm), calc(2.1 * {hh}));height:{hh}"'
+                return f'style="width:min(max({w:.2f}em, {.75 * hmin:.1f}mm), calc(2.1 * {hh}));height:{hh}"'
             hh = f'max({h:.2f}em, {hmin:.1f}mm)'
             return f'style="width:min({w:.2f}em, calc(2.1 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)

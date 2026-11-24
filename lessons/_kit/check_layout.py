@@ -348,7 +348,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
         free = S.bot(pi, pb) - end
         if free > .25 * S.h(pb):
             add('WARN', pi, '', 'space', f'page content ends {free:.0f} mm above the bottom ({free / S.h(pb):.0%} of the page body empty)')
-    WORK = {'gridpad', 'drawbox', 'nline', 'wline'}
+    WORK = {'gridpad', 'drawbox', 'nline', 'wline', 'cgrid'}
     for pi, P in enumerate(S.pages):
         for b, anc in P['boxes']:
             el = b.element
