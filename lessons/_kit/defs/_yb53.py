@@ -91,7 +91,7 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
     marks per side; right = index of a right-angle vertex; angles: list of (vertex index, color) arcs."""
     n = len(pts)
     P = [(x * s, y * s) for x, y in pts]
-    pad = fs * 1.8
+    pad = fs * (3.2 if labels else 1.2)
     minx, miny = min(p[0] for p in P) - pad, min(p[1] for p in P) - pad
     P = [(x - minx, y - miny) for x, y in P]
     Wd = max(p[0] for p in P) + pad
@@ -113,7 +113,8 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
         if labels and labels[i]:
             vx, vy = mx - cx, my - cy
             d = math.hypot(vx, vy) or 1
-            lx, ly = mx + vx / d * fs * 1.0, my + vy / d * fs * 1.0
+            off = fs * 0.8 + abs(vx / d) * len(str(labels[i])) * fs * 0.3
+            lx, ly = mx + vx / d * off, my + vy / d * off
             b += f'<text x="{lx:.1f}" y="{ly+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{labels[i]}</text>'
     if right is not None:
         c, a, d_ = P[right], P[right - 1], P[(right + 1) % n]
