@@ -4,7 +4,25 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/E
 taken-away counters crossed out, and a big ones number line from the multiple of 10."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._g1_w10 import tf_take, bridge_line, packs10, eq, eqs, if_then
+from defs._g1_w10 import tf_take, bridge_line as _bridge_line, packs10, eq, eqs
+
+
+def if_then(a=None, b=None, c=None, d=None, e=None):
+    """the bond fact, then the fact it helps with, one short line each (fits a half-width cell): 10 − a = b, c − d = e."""
+    v = lambda x: SBOX if x is None else str(x)
+    return f'<p class="frame">10 − {v(a)} = {v(b)}</p><p class="frame">{v(c)} − {v(d)} = {v(e)}</p>'
+
+
+def bridge_line(*a, **k):
+    """the W10 ones number line; with no jumps drawn, the empty band above the line is cropped so the picture grows."""
+    s = _bridge_line(*a, **k)
+    if not k.get("hops"):
+        import re
+        m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"', s)
+        if m:
+            h = float(m.group(2)) - 56
+            s = s.replace(m.group(0), f'viewBox="0 56 {m.group(1)} {h:g}" width="{m.group(3)}" height="{h:g}"', 1)
+    return s
 
 L = dict(
     id="G1_Subtract_from_a_10", warm_h=30, check_h=46,
@@ -18,8 +36,8 @@ L = dict(
     warm=[
         dict(low=dict(q=f'What day comes before <b>Thursday</b>?{choices(["Wednesday", "Friday"])}', a="Wednesday", slide="What day comes before Thursday? Wednesday or Friday?"),
              high=dict(q=f'1 hour after 4 o’clock is<p class="big">{SBOX} o’clock</p>', a="5 o’clock", slide="1 hour after 4 o’clock is ___ o’clock")),
-        dict(low=dict(q=f'Which coin is worth 5 cents?{choices(["a nickel", "a dime"])}', a="a nickel", slide="Which coin is worth 5 cents: a nickel or a dime?"),
-             high=dict(q=f'2 nickels =<p class="big">{SBOX} cents</p>', a="10", slide="2 nickels = ___ cents")),
+        dict(low=dict(q=f'Which coin is worth more?{choices(["5 dh", "1 dh"])}', a="5 dh", slide="Which coin is worth more: 5 dh or 1 dh?"),
+             high=dict(q=f'2 coins of 5 dh =<p class="big">{SBOX} dirhams</p>', a="10", slide="2 coins of 5 dh = ___ dirhams")),
         dict(low=dict(q=f'Which is <b>longer</b>?{choices(["a spoon", "a bus"])}', a="a bus", slide="Which is longer: a spoon or a bus?"),
              high=dict(q=f'Put a bus, a pen and a table in order, shortest first. Which is in the <b>middle</b>?{choices(["a bus", "a pen", "a table"])}', a="a table (pen, table, bus)", slide="Put a bus, a pen and a table in order, shortest first. Which is in the middle?")),
         dict(low=dict(q=f'Circle the <b>triangle</b>. <div class="vis">{svg.shapes_row()}</div>', a="the triangle", slide="Circle the triangle."),
@@ -40,43 +58,43 @@ L = dict(
         dict(prompt="Use the ten frames. Work out 20 − 1.", svg=tf_take(2, 1, cell=34, per=1),
              work=if_then(1, None, 20, 1, None), a="If 10 − 1 = 9, then 20 − 1 = 19.",
              notes="SAY: 'The ten frames show 20. Cross out 1.' ASK: 'How many are left in this frame? 9. And a full ten.' Mo says: 'I used my bonds to 10.' 10 − 1 = 9, so 20 − 1 = 19."),
-        dict(prompt="Use the ten frames. Work out 20 − 4.", svg=tf_take(2, 4, cell=34, per=1),
+        dict(prompt="Use the ten frames. Use 10 − 4 to work out 20 − 4.", svg=tf_take(2, 4, cell=34, per=1),
              work=if_then(4, None, 20, 4, None), a="If 10 − 4 = 6, then 20 − 4 = 16.",
              notes="THINK ALOUD: '4 and 6 make 10. So 10 − 4 = 6.' Point to the full frame: 'one ten stays.' '20 − 4 = 16. The ones come from the bond. There is one ten fewer.'"),
         dict(prompt="What pattern do you spot?", work=eqs("10 − 4 = {B}", "20 − 4 = {B}", "30 − 4 = {B}"), a="6 · 16 · 26",
              notes="SAY: '10 − 4 = 6.' Add a full ten frame each time. ASK: 'What stays the same? The ones: 6. What changes? The tens go up by 1.' Next: 40 − 4 = 36."),
     ],
     wedo=[
-        dict(prompt="Rosie works out 80 − 4. Use the number line.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
+        dict(prompt="Rosie works out 80 − 4. Use 10 − 4 to help.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
              work=if_then(4, None, 80, 4, None), a="If 10 − 4 = 6, then 80 − 4 = 76.",
              notes="ASK: 'Could Rosie use ten frames? Rosie would need 8 frames. Too many!' Jump back 4 from 80. 'The bond 6 gives the ones. One ten fewer: 70s.' 76."),
         dict(prompt="Use the number line. Work out 80 − 6.", svg=bridge_line(70, 80, unit=40, write=True),
              work=eq("80 − 6 = {B}"), a="80 − 6 = 74",
              notes="Partners: A draws the jump back 6, B says 'If 10 − 6 = 4, then 80 − 6 = 74.' Swap roles for 80 − 3 = 77."),
-        dict(prompt="Tiny says: “I know the answers!” What mistake has Tiny made?",
-             work=eqs("20 − 7 = 23 ✗ &nbsp; 20 − 7 = {B}", "30 − 7 = 33 ✗ &nbsp; 30 − 7 = {B}"), a="Tiny forgot the tens. Take away makes it smaller: 13 and 23.",
+        dict(prompt="Tiny says: “20 − 7 = 23 and 30 − 7 = 33.” What mistake has Tiny made? Write the answers.",
+             work=eqs("20 − 7 = {B}", "30 − 7 = {B}"), a="Tiny forgot the tens. Take away makes it smaller: 13 and 23.",
              notes="ASK: '20 take away 7. Can the answer be more than 20?' (no). 'Tiny has not thought about the tens.' 10 − 7 = 3, so 20 − 7 = 13 and 30 − 7 = 23."),
-        dict(prompt="Dora has 6 packs of 10 sweets. Dora gives 3 to Jack and 4 to Kim. How many are left?", svg=svg.stack(packs10(6), bridge_line(50, 60, unit=36, write=True), gap=14),
-             work=eq("60 − 7 = {B}"), a="3 + 4 = 7 given away. 60 − 7 = 53.",
+        dict(prompt="Dora has 6 packs of 10 sweets. Dora gives 3 to Jack and 4 to Kim. 1. Find how many Dora gives. 2. Find how many are left.", svg=packs10(6),
+             work=True, a="3 + 4 = 7 given away. 60 − 7 = 53.",
              notes="ASK: 'How many sweets? 60. How many given away? 3 and 4 is 7.' 'If 10 − 7 = 3, then 60 − 7 = 53.' ASK: 'Did everyone use the same method?'"),
     ],
     youdo=[
         dict(stars=1, prompt="Use the ten frame.", svg=tf_take(1, 0, cell=34),
              work=eqs("10 − 2 = {S} &nbsp; 10 − 5 = {S}", "10 − 8 = {S} &nbsp; 10 − 3 = {S}"), a="8 · 5 · 2 · 7"),
         dict(stars=1, prompt="Use the ten frames.", svg=tf_take(2, 0, cell=30, per=1),
-             work=eqs("20 − 2 = {S} &nbsp; 20 − 5 = {S}", "20 − 8 = {S} &nbsp; 20 − 3 = {S}"), a="18 · 15 · 12 · 17"),
+             work=eqs("20 − 2 = {S}", "20 − 8 = {S}"), a="18 · 12"),
         dict(stars=1, prompt="Use the number line.", svg=bridge_line(35, 40, unit=48),
-             work=eqs("40 − 1 = {S} &nbsp; 40 − 2 = {S}", "40 − 4 = {S} &nbsp; 40 − 5 = {S}"), a="39 · 38 · 36 · 35"),
-        dict(stars=2, prompt="Use the bond to 10.", work=if_then(3, 7, 50, 3, None) + if_then(6, None, 70, 6, None), a="50 − 3 = 47 · 10 − 6 = 4, 70 − 6 = 64"),
+             work=eqs("40 − 1 = {S}", "40 − 4 = {S}"), a="39 · 36"),
+        dict(stars=2, prompt="Use the bond to 10. Work out 70 − 6.", work=if_then(6, None, 70, 6, None), a="10 − 6 = 4, so 70 − 6 = 64"),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("10 − 3 = {B}", "20 − 3 = {B}", "30 − 3 = {B}", "40 − 3 = {B}"), a="7 · 17 · 27 · 37: the ones stay 7, the tens go up by 1."),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("60 − 9 = {B}", "60 − 8 = {B}", "60 − 7 = {B}", "60 − 6 = {B}"), a="51 · 52 · 53 · 54: take 1 less, the answer is 1 more."),
         dict(stars=3, prompt="Tiny says: “4 and 6 are a bond to 10, so 50 − 4 = 56.” What mistake has Tiny made?",
              work=lines(1) + eq("50 − 4 = {B}"), a="Tiny did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46."),
-        dict(stars=3, prompt="Pens come in boxes of 10. Ron buys 5 boxes. Ron gives 6 pens to Jo. How many pens does Ron have left?", svg=packs10(5),
-             work=eq("{B} − {B} = {B}") + eq("Ron has {B} pens left."), a="50 − 6 = 44 pens"),
+        dict(stars=3, prompt="Pens come in boxes of 10. Ron buys 5 boxes. Ron gives 6 pens to Jo. 1. Find how many pens Ron buys. 2. Find how many are left.", svg=packs10(5),
+             work=True, a="5 boxes = 50 pens · 50 − 6 = 44 pens left"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 50 − 6. Use the bond to 10.", svg=tf_take(5, 6, cell=26, per=3),
+        dict(wide=True, prompt="Work out 50 − 6. Use 10 − 6 to help.", svg=tf_take(5, 6, cell=26, per=3),
              work=if_then(6, None, 50, 6, None), a="If 10 − 6 = 4, then 50 − 6 = 44."),
         dict(wide=True, prompt="Tiny writes 40 − 9 = 31 and 30 − 9 = 39. Which one is wrong? Why?",
              work='<p class="frame"><span class="pick">40 − 9 = 31</span> <span class="pick">30 − 9 = 39</span></p>' + eq("30 − 9 = {B}"),
@@ -92,25 +110,25 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> there is one ten fewer (50 − 6 = 44, not 56). Taking away makes the number smaller.</div>
 <h4>Key model</h4><p>Full ten frames with the part crossed out, then a number line for bigger numbers.</p>
 <h4>Avoid</h4><p>Counting back in ones for big numbers. Base 10 (a rod cannot be broken here). Column subtraction.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Each box reviews an earlier skill (last week, last month, last term, fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10: 4 + 6 = 10.</li><li>Subtract within 10: 10 − 5 = 5.</li><li>Tens in a multiple of 10: 50 = 5 tens.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not instant, stay here. Run the TA pre-teach: ten frame 10 − 3, then two ten frames 20 − 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li><li><b>ten fewer</b> = 1 ten less</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the bond to 10 for this number?”</li><li>“The ones come from the bond. There is one ten fewer.”</li><li>“Do we need to count in ones? Is there a quicker way?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say the bond, write the fact. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Recap the bond: 6 + 4 = 10, so 10 − 4 = 6.</li><li>Model 20 − 1, 20 − 4 on ten frames.</li><li>Name the rule: ones from the bond, one ten fewer.</li><li>Show the pattern 10 − 4, 20 − 4, 30 − 4.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Recap the bond: 6 + 4 = 10, so 10 − 4 = 6.</li><li>Model 20 − 4 on ten frames.</li><li>Name the rule: ones from the bond, one ten fewer.</li><li>Say the pattern aloud: 10 − 4 = 6, 20 − 4 = 16, 30 − 4 = 26.</li></ol>
 <h4>Watch for</h4><ul><li><b>Wrong bond:</b> back to the ten frame: fill 10, cross out the part, count what is left.</li><li><b>20 − 4 = 24:</b> “Take away. Bigger or smaller?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the bond, partner B says the “If ..., then ...” sentence. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Counts back in ones for 80 − 4:</b> “Use the bond: 10 − 4 = 6, so 80 − 4 = 76.”</li><li><b>Tiny's 20 − 7 = 23:</b> “Numbers get smaller when we take away. Think about the tens.”</li></ul>
 <h4>If stuck</h4><p>Give the bond as a forced choice: “Is 6's partner 3 or 4?” Then finish 50 − 6.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a 0 to 100 number line on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: bond for the ones, one ten fewer, for 10 − and 20 −. Leave the 60 − pattern and the word problems until the bond strategy is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: bond for the ones, one ten fewer, for 10 − and 20 −. Leave the ★★★ mistake and the pens story until the bond strategy is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50 − 6: if 10 − 6 = 4, then 50 − 6 = 44. Shows: bond for the ones, tens down by 1.</li><li>Tiny: 30 − 9 = 39 is wrong; it is 21. Shows: reasons about the tens.</li></ul>
 <h4>Show call</h4><p>Show Tiny's 90 − 3 = 93: “What mistake has Tiny made? Fix it.” (87: one ten fewer)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If 10 − ___ = ___, then ___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and a number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Let students point before they write.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.", steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."], point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.", tier2="Read every box aloud. Let students point before they write.")
 for p, g in zip(L["prereq"], [
     _gd(point="Know the bond to 10.", say="“4 and what make 10?”", ell="Frame: “4 and ___ make 10.” Choral, then partners.",
         tier2="Fill a ten frame with 4 counters and count the empty squares.", watch="Answering 14 (added). Response: “The whole is 10. What is the missing part?”"),
@@ -185,3 +203,53 @@ for p, g in zip(L["exit"], [
     _gd(point="Reason about the tens.", reveals="Spots 30 − 9 = 39 is too big and fixes it: 21.", ell="Teach “wrong” and “why” before they start.",
         tier2="Read aloud; allow a number line.", watch="Circling 40 − 9 = 31. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design upgrade (year batch yb29): spaced warm-up, student lines, tools, the WHY in the notes ----------
+from defs._yb02 import upall, W, calc as _calc, picks as _picks
+from defs._yb01 import w4 as _w4
+from lessons import coins_svg
+L["student_intro"] = "In this lesson we will subtract from 10, 20, 30 and more. We use a bond to 10. There is 1 ten fewer."
+L["warm4"], L["warm"] = _w4([
+    W(f'<p class="big">4 + 4 = {BOX}</p>', "8", "4 + 4 = ___", "Add", "fluency"),
+    W(f'What day comes after <b>Monday</b>?{_picks("Tuesday", "Sunday")}', "Tuesday", "What day comes after Monday? Tuesday or Sunday?", "Time", "last term"),
+    W(f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "25 dirhams", "10 dh + 10 dh + 5 dh = ___ dirhams", "Money", "last month"),
+    W(_calc("47 + 6"), "53", "47 + 6 = ___", "Add", "last week", calc=True),
+])
+# yb29: fewer problems so the sheet keeps 5 pages and Extra Practice 2. Left out: I Do 20 − 1 and the 10 − 4 pattern, We Do 80 − 6,
+# You Do 10 − ... and the two pattern sets (the same skills are in the problems kept).
+L["ido"] = L["ido"][1:2]
+L["wedo"] = [L["wedo"][0], L["wedo"][2], L["wedo"][3]]
+_y = L["youdo"]
+L["youdo"] = [_y[1], _y[2], _y[3], _y[6], _y[7]]
+TF = lambda a, b=0: {"k": "tenframe", "count": a, "count2": b}
+def NL(a, b, jumps=()):
+    return {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "jumps": [[f, t, f"−{f - t}"] for f, t in jumps]}
+upall(L, {
+    "prereq": [
+        dict(intro="In this problem we find the bond to 10 for 4.", tools=[TF(4)], steps=["Show 4 on the ten frame.", "Count the empty squares: 6.", "Write 6."]),
+        dict(intro="In this problem we take 5 from 10.", tools=[TF(10)], steps=["10 counters.", "Cross out 5.", "5 are left."]),
+        dict(intro="In this problem we count the tens in 50.", tools=[{"k": "bundles", "tens": 5, "ones": 0}], steps=["Count the rods: 10, 20, 30, 40, 50.", "5 rods: 5 tens."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we work out 20 − 4.", tools=[TF(10, 10)], steps=["4 and 6 make 10.", "10 − 4 = 6.", "1 full ten stays.", "16."],
+             say="“Only one frame changes. The other ten is still full, so 1 ten and 6 ones: 16.”"),
+    ],
+    "wedo": [
+        dict(intro="In this problem Rosie works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
+        dict(intro="In this problem we find Tiny's mistake.", tools=[TF(10, 10)], steps=["20 − 7: smaller than 20.", "10 − 7 = 3.", "One ten stays: 13."]),
+        dict(intro="In this problem Dora gives sweets away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
+             steps=["Gives 3 + 4 = 7.", "60 − 7.", "10 − 7 = 3, so 53.", "Write both steps on the grid."]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we take away from 20.", tools=[TF(10, 10)]),
+        dict(intro="In this problem we count back from 40.", tools=[NL(30, 40)]),
+        dict(intro="In this problem we use a bond to 10.", tools=[NL(40, 70)]),
+        dict(intro="In this problem we find Tiny's mistake.", tools=[NL(40, 50, [(50, 46)])]),
+        dict(intro="In this problem Ron buys pens, then gives some away.", tools=[{"k": "bundles", "tens": 5, "ones": 0}, NL(40, 50, [(50, 44)])]),
+    ],
+    "exit": [
+        dict(intro="In this problem we work out 50 − 6.", steps=["10 − 6 = 4.", "One ten fewer: the 40s.", "44."]),
+        dict(intro="In this problem we find the wrong answer.", steps=["Take away makes it smaller.", "39 is more than 30: wrong.", "30 − 9 = 21."]),
+    ],
+})
