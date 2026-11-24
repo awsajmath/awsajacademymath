@@ -96,11 +96,11 @@ Status: EXISTS = already in player.js TOOLS (key named). NEW = to build. Support
 | calendar | Calendar | Month view; days of the week, months, count days and weeks. | NEW | 0 | PK4-G3 |  |
 | timer | Timer | Countdown timer for pacing (not mapped to lessons); upgrade: stopwatch and custom seconds. | EXISTS (timer) | 0 | PK4-G5 |  |
 
-## Money (US)
+## Money (generic)
 
 | Key | Name | What the interactive does | Status | Lessons | Scope | Example lessons |
 |---|---|---|---|---|---|---|
-| coins | Coins and bills | Drag penny, nickel, dime, quarter, $1, $5, $10; show or hide the total; make change mode. | NEW | 21 | PK4-G5 | Bonds to 100 (tens) (G1); Add and subtract within 100 on a number line (jumps of tens and ones) (G2); Multiplicative comparison: times as many (G4); 1-step function machines (G5); Count in 2s, 5s and 10s (G1); Complements to 100 (G2) |
+| coins | Money | Generic ¢ coin circles and $ or QR notes (amounts only), price, total and change; opens with the problem's coins. | BUILT | 21 | PK4-G5 | Bonds to 100 (tens) (G1); Add and subtract within 100 on a number line (jumps of tens and ones) (G2); Multiplicative comparison: times as many (G4); 1-step function machines (G5); Count in 2s, 5s and 10s (G1); Complements to 100 (G2) |
 
 ## Geometry
 

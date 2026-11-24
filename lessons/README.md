@@ -48,14 +48,14 @@ interactive tool because it already has it".
 - Fractions, decimals and percentages: `fractionbar` Fraction bar, `fractionstrips` Fraction wall / strips, `fractioncircles` Fraction circles, `partition` Partition shapes, `patternblocks` Pattern blocks, `decimalgrid` Decimal grid, `percentgrid` Percent grid.
 - Measurement: `ruler` Ruler, `unitmeasure` Non-standard units, `scale` Weighing scale, `jug` Measuring jug, `thermometer` Thermometer, `areatiles` Area and perimeter tiles, `volumecubes` Volume cubes (3D), `convert` Conversion ladder.
 - Time: `clock` Interactive clock, `timeline` Time number line, `calendar` Calendar, `timer` Timer.
-- Money (US): `coins` Coins and bills.
+- Money (generic): `coins` Money: ¢ coin circles and $ or QR notes, amounts only, no real designs.
 - Geometry: `shapes2d` 2D shapes, `shapes3d` 3D shapes, `nets` Nets, `geoboard` Geoboard, `grid` Grid paper, `dots` Dot paper, `symmetry` Mirror and symmetry, `angle` Angle maker, `protractor` Protractor.
 - Statistics: `tally` Tally chart, `pictogram` Pictogram (picture graph), `barchart` Bar chart (bar graph), `linegraph` Line graph, `lineplot` Line plot (dot plot), `datatable` Data table.
 - Position and direction: `position` Position scene, `turns` Turns and directions, `gridmap` Grid map moves, `coordgrid` Coordinate grid.
 - Algebra and patterns: `patternmaker` Pattern maker, `functionmachine` Function machine, `ruletable` Rule / input-output table, `expression` Order of operations stepper.
 
 ### Fixed math words (every lesson and grade)
-One word for one idea, every lesson, every grade. Students are ELL and SPED (Arabic L1), so say the same word every time and teach it with a picture or gesture. US English and US money. A lesson's own vocab chips, rule and "Say it" stem come first; this list fixes everything else.
+One word for one idea, every lesson, every grade. Students are ELL and SPED (Arabic L1), so say the same word every time and teach it with a picture or gesture. US English and generic money (¢ coins, $ or QR notes). A lesson's own vocab chips, rule and "Say it" stem come first; this list fixes everything else.
 Format: **word**: short meaning. Avoid: words we do not use for it.
 
 #### Counting (PK4 to G1)
@@ -136,8 +136,8 @@ Format: **word**: short meaning. Avoid: words we do not use for it.
 - **elapsed time / how long**: the time from start to end, shown on a time number line. Avoid: "time taken".
 - **hour, minute, second**: 1 hour = 60 minutes, 1 minute = 60 seconds.
 
-#### Money (US)
-- **penny 1¢, nickel 5¢, dime 10¢, quarter 25¢, dollar $1**. Avoid: "pence", "p", "coin" for a bill.
+#### Money (generic, Qatar)
+- **coin, note, cents (¢), dollars ($), riyals (QR), dirhams (dh), total, change**. Coins are plain circles marked with an amount (1¢, 5¢, 10¢, 25¢); notes are plain rectangles ($1, $5, QR 5, QR 10). Avoid: US coin names (penny, nickel, dime, quarter), real coin or note designs, "pence", "coin" for a note.
 - **cents (¢), dollars ($)**: write $3.45, or 45¢. Avoid: "$0.45¢".
 - **cost / price / total / change**: what you pay / what it costs / all together / money back. Avoid: "how much money left over" for change.
 
@@ -242,6 +242,27 @@ need calculation need working space", "take the graph paper out to the sides mor
 `_num_space()`, `_is_track()`, `_needs_full()`, `workspace()` and `gridify()` in `render_sheet2.py` do this; a check must look at
 every page for problems that still sit small in a big box.
 
+## Design rules (make and check)
+
+Tim's rules for every student sheet (24 Nov). Build to them, and check every sheet against them before anyone sees it (a layout check script is planned: see lessons/_kit/handoff/briefs/B_check.md).
+
+1. **Center:** answer lines, boxes and pictures are centered in their problem box.
+2. **Columns:** a problem goes in half the width when it fits there, otherwise it takes the full width (two columns only if one won't fit).
+3. **Numbers about box size:** printed numbers beside a box are about as tall as the box.
+4. **Warm-up boxes:** no small boxes when there is room; make them bigger.
+5. **Money:** generic only, as in Fixed math words (¢ circles, $ or QR notes). We are in Qatar: no US coins.
+6. **Box shape:** answer boxes are tall (Tim: "twice as tall as wide"; for now taller than before with width fitted to the answer; see Open questions in handoff).
+7. **No splitting:** a problem's words, numbers and answer boxes stay on one line or together; never split a problem across lines or pages.
+8. **Grades 4 and 5:** bigger graphics and much larger answer boxes (big numbers need room).
+9. **Grid paper:** runs to the sides of its box; G4 and G5 squares are 8 mm.
+10. **Exit ticket:** self-check reads "I can do this." and "I need more practice." The exit ticket takes at most half a page; the other half of that page is practice.
+11. **Page caps:** PK4 2 pages, K 4, G1 to G5 5. Problems that don't fit go on a second PDF called "Extra Practice", and at the end of the presentation as an "Extra Practice" section.
+12. **Spaced warm-ups (Corbett 5-a-day model):** warm-ups mix strands and come from last week, last month and last term (tagged by standard); most carry a clear picture, number line, bar model, shape, clock or model, drawn as our own, never copied; short command-verb questions, lots of blank space, one problem per box.
+13. **Language:** one standard math word bank and sentence frames across grades (simple, ELL and SPED friendly, accurate), US spelling everywhere (PK4 too), Arabic key words under key terms on sheets and slides, and in teacher wording where it helps.
+14. **Questions:** when a design point is unclear, ask Tim, and record the question and his answer here.
+
+Answers so far: "twice as tall" read as taller boxes, not yet confirmed.
+
 ## Lesson content rules (every grade)
 - Fidelity: each lesson follows its White Rose small step (Teaching Guide, slides, worksheet, answers) or, for a custom lesson,
   its CCSS standard and Essential Element. Simplify for SPED and ELL students (2 to 3 years below grade level, Arabic L1), keep the objective.
@@ -249,7 +270,7 @@ every page for problems that still sit small in a big box.
   No item repeats between I Do, We Do, You Do and exit, and the guide's show-call examples repeat none of them.
 - Guide D: every problem has a note with its point, ELL access, Tier 2 access and Watch for (the error and the teacher's response line);
   You Do notes also have How to do it and Tell students. Key wording in curly quotes, short, specific to that problem.
-- Language: short plain sentences and sentence stems; contexts that fit a school in Qatar; US money ($ and cents); no em dashes;
+- Language: short plain sentences and sentence stems; contexts that fit a school in Qatar; generic money (¢ coins, $ or QR notes); no em dashes;
   no pig-related words (pig, hog, ham, pork, lard, sow, bacon) anywhere in classroom materials; named characters get no guessed
   pronouns (use the name; Tiny is "they").
 - Teacher conventions: DMSB long division (Divide, Multiply, Subtract, Bring down); the multiplication chart is read down the

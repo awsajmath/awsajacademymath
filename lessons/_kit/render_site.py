@@ -66,6 +66,7 @@ def render(L):
 <title>{H.escape(L["title"])} · {H.escape(L["grade"])}</title>
 <link rel="stylesheet" href="../player/player.css">
 <link rel="stylesheet" href="../player/tools.css">
+<link rel="stylesheet" href="../player/tools3d.css">
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -75,6 +76,7 @@ def render(L):
 <script>window.LESSON = {json.dumps(lesson, ensure_ascii=False)};</script>
 <script src="../player/vendor/pdf.min.js"></script>
 <script src="../player/tools.js"></script>
+<script src="../player/tools3d.js"></script>
 <script src="../player/player.js"></script>
 </body>
 </html>

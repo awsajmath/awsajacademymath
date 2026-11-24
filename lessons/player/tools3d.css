@@ -1,0 +1,24 @@
+/* Awsaj lesson player: 2D shapes, 3D shapes and volume tools (tools3d.js). Big and clear for a projector or touch board. */
+.t3{font-family:Andika,sans-serif;color:#1d2a3a;max-width:920px}
+.t3-view{touch-action:none;text-align:center}
+.t3-svg{display:block;margin:0 auto;max-width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.t3-svg [data-q],.t3-svg [data-f],.t3-svg [data-e],.t3-svg [data-v],.t3-svg [data-side]{cursor:pointer}
+.t3-svg [data-s],.t3-svg [data-sol]{cursor:grab}
+.t3-out{display:flex;flex-direction:column;align-items:center;gap:6px;font:700 21px Andika,sans-serif;padding:4px 0}
+.t3-out:empty{display:none}
+.t3-line{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;justify-content:center}
+.t3-line small{font-weight:400;font-size:16px;color:#666}
+.t3-hq{display:inline-block;min-width:44px;padding:1px 10px;margin:0 2px;border:3px dashed #E07B00;border-radius:8px;color:#E07B00;text-align:center;cursor:pointer;background:#fff}
+.t3-hq.on{border:3px solid #1E7B34;color:#1E7B34}
+.t3-btns{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:6px 0}
+.t3-btns:empty{display:none}
+.t3-btns button{font:700 16px Andika,sans-serif;padding:7px 12px;border:2px solid #333;border-radius:8px;background:#f4f4f4;cursor:pointer}
+.t3-btns button.on{background:#ffe08a;border-color:#E07B00}
+.t3-btns button:active{background:#ffe08a}
+.t3-set{font:15px Andika,sans-serif;color:#444;border-top:1px solid #ddd;margin-top:4px;padding-top:4px}
+.t3-set summary{cursor:pointer;font-weight:700;color:#666}
+.t3-row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 2px}
+.t3-row label{display:flex;align-items:center;gap:4px}
+.t3-row input[type=text]{font:16px Andika,sans-serif;padding:3px 6px;border:1.5px solid #bbb;border-radius:6px}
+.t3-row select{font:16px Andika,sans-serif;padding:3px}
+.t3-row input[type=checkbox]{width:20px;height:20px}
