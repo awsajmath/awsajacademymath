@@ -183,6 +183,17 @@
    "ccss": "1.G.A.1"
   },
   {
+   "id": "G1_Doubling_and_halving",
+   "grade": "G1",
+   "title": "Doubling and halving",
+   "path": "lessons/g1-doubling-and-halving/",
+   "sheet": "lessons/g1-doubling-and-halving/sheet.pdf",
+   "extra": "lessons/g1-doubling-and-halving/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
+   "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
+  },
+  {
    "id": "G1_Draw_2D_shapes",
    "grade": "G1",
    "title": "Draw 2D shapes",
@@ -211,6 +222,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
    "ccss": "1.G.A.1, 4.G.A.3"
+  },
+  {
+   "id": "G1_Missing_number_problems",
+   "grade": "G1",
+   "title": "Missing number problems",
+   "path": "lessons/g1-missing-number-problems/",
+   "sheet": "lessons/g1-missing-number-problems/sheet.pdf",
+   "extra": "lessons/g1-missing-number-problems/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 21",
+   "ccss": "1.OA.D.8"
   },
   {
    "id": "G1_Mixed_addition_and_subtraction",
@@ -755,17 +777,6 @@
    "ccss": "3.NF.A.1"
   },
   {
-   "id": "G3_Divide_by_10",
-   "grade": "G3",
-   "title": "Divide by 10",
-   "path": "lessons/g3-divide-by-10/",
-   "sheet": "lessons/g3-divide-by-10/sheet.pdf",
-   "extra": "lessons/g3-divide-by-10/extra.pdf",
-   "slides": 23,
-   "wrm": "WRM Year 4 · Spring Block 1 · Step 5",
-   "ccss": "4.NBT.A.1, 5.NBT.A.2"
-  },
-  {
    "id": "G3_Efficient_multiplication",
    "grade": "G3",
    "title": "Efficient multiplication",
@@ -824,6 +835,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
    "ccss": "3.NF.A.2"
+  },
+  {
+   "id": "G3_Multiply_three_numbers",
+   "grade": "G3",
+   "title": "Multiply three numbers",
+   "path": "lessons/g3-multiply-three-numbers/",
+   "sheet": "lessons/g3-multiply-three-numbers/sheet.pdf",
+   "extra": "lessons/g3-multiply-three-numbers/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 13",
+   "ccss": "3.OA.B.5"
   },
   {
    "id": "G3_Number_line_to_1000",
@@ -1034,17 +1056,6 @@
    "sheet": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 9",
-   "ccss": "4.NF.B.3"
-  },
-  {
-   "id": "G4_Add_fractions_within_1",
-   "grade": "G4",
-   "title": "Add fractions within 1",
-   "path": "lessons/g4-add-fractions-within-1/",
-   "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
-   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
-   "slides": 20,
-   "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
    "ccss": "4.NF.B.3"
   },
   {
@@ -1914,8 +1925,7 @@
    "title": "Fact families - addition facts",
    "path": "lessons/k-fact-families-addition-facts/",
    "sheet": "lessons/k-fact-families-addition-facts/sheet.pdf",
-   "extra": "lessons/k-fact-families-addition-facts/extra.pdf",
-   "slides": 20,
+   "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
   },
@@ -1935,8 +1945,7 @@
    "title": "Find a part",
    "path": "lessons/k-find-a-part/",
    "sheet": "lessons/k-find-a-part/sheet.pdf",
-   "extra": "lessons/k-find-a-part/extra.pdf",
-   "slides": 19,
+   "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
    "ccss": "K.OA.A.3"
   },
@@ -1966,8 +1975,7 @@
    "title": "Number bonds within 10",
    "path": "lessons/k-number-bonds-within-10/",
    "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
-   "extra": "lessons/k-number-bonds-within-10/extra.pdf",
-   "slides": 20,
+   "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
    "ccss": "K.OA.A.3"
   },
@@ -2019,8 +2027,7 @@
    "title": "Systematic number bonds within 10",
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
-   "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
-   "slides": 20,
+   "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },
