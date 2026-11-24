@@ -472,6 +472,10 @@
     const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
     const base = new URL(L.sheet, location.href).href, lvl = d.body.dataset.level || '';
     const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
+    if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
     pages.forEach((pg, i) => {
