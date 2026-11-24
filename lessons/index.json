@@ -5,7 +5,7 @@
    "grade": "G1",
    "title": "10 more, 10 less",
    "path": "lessons/g1-10-more-10-less/",
-   "sheet": "lessons/g1-10-more-10-less/sheet.pdf",
+   "sheet": "lessons/g1-10-more-10-less/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
    "ccss": "1.NBT.C.5"
@@ -15,7 +15,7 @@
    "grade": "G1",
    "title": "Add across a 10",
    "path": "lessons/g1-add-across-a-10/",
-   "sheet": "lessons/g1-add-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-add-across-a-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 9",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
@@ -25,7 +25,7 @@
    "grade": "G1",
    "title": "Add and subtract 10s",
    "path": "lessons/g1-add-and-subtract-10s/",
-   "sheet": "lessons/g1-add-and-subtract-10s/sheet.pdf",
+   "sheet": "lessons/g1-add-and-subtract-10s/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
    "ccss": "1.NBT.C.4, 1.NBT.C.6"
@@ -35,7 +35,7 @@
    "grade": "G1",
    "title": "Add to the next 10",
    "path": "lessons/g1-add-to-the-next-10/",
-   "sheet": "lessons/g1-add-to-the-next-10/sheet.pdf",
+   "sheet": "lessons/g1-add-to-the-next-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 8",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
@@ -45,7 +45,7 @@
    "grade": "G1",
    "title": "Add two 2-digit numbers (across a 10)",
    "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
-   "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
    "ccss": "1.NBT.C.4"
@@ -55,7 +55,7 @@
    "grade": "G1",
    "title": "Add two 2-digit numbers (not across a 10)",
    "path": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/",
-   "sheet": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 15",
    "ccss": "1.NBT.C.4"
@@ -65,7 +65,7 @@
    "grade": "G1",
    "title": "Bonds to 100 (tens)",
    "path": "lessons/g1-bonds-to-100-tens/",
-   "sheet": "lessons/g1-bonds-to-100-tens/sheet.pdf",
+   "sheet": "lessons/g1-bonds-to-100-tens/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
@@ -75,7 +75,7 @@
    "grade": "G1",
    "title": "Count faces on 3D shapes",
    "path": "lessons/g1-count-faces-on-3d-shapes/",
-   "sheet": "lessons/g1-count-faces-on-3d-shapes/sheet.pdf",
+   "sheet": "lessons/g1-count-faces-on-3d-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
    "ccss": "1.G.A.1, 2.G.A.1"
@@ -85,7 +85,7 @@
    "grade": "G1",
    "title": "Count on to 120",
    "path": "lessons/g1-count-on-to-120/",
-   "sheet": "lessons/g1-count-on-to-120/sheet.pdf",
+   "sheet": "lessons/g1-count-on-to-120/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #13",
    "ccss": "1.NBT.A.1"
@@ -95,7 +95,7 @@
    "grade": "G1",
    "title": "Count sides on 2D shapes",
    "path": "lessons/g1-count-sides-on-2d-shapes/",
-   "sheet": "lessons/g1-count-sides-on-2d-shapes/sheet.pdf",
+   "sheet": "lessons/g1-count-sides-on-2d-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 2",
    "ccss": "1.G.A.1"
@@ -105,7 +105,7 @@
    "grade": "G1",
    "title": "Count vertices on 2D shapes",
    "path": "lessons/g1-count-vertices-on-2d-shapes/",
-   "sheet": "lessons/g1-count-vertices-on-2d-shapes/sheet.pdf",
+   "sheet": "lessons/g1-count-vertices-on-2d-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
    "ccss": "1.G.A.1"
@@ -115,7 +115,7 @@
    "grade": "G1",
    "title": "Draw 2D shapes",
    "path": "lessons/g1-draw-2d-shapes/",
-   "sheet": "lessons/g1-draw-2d-shapes/sheet.pdf",
+   "sheet": "lessons/g1-draw-2d-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 4",
    "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5"
@@ -125,7 +125,7 @@
    "grade": "G1",
    "title": "Lines of symmetry on shapes",
    "path": "lessons/g1-lines-of-symmetry-on-shapes/",
-   "sheet": "lessons/g1-lines-of-symmetry-on-shapes/sheet.pdf",
+   "sheet": "lessons/g1-lines-of-symmetry-on-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
    "ccss": "1.G.A.1, 4.G.A.3"
@@ -135,7 +135,7 @@
    "grade": "G1",
    "title": "Mixed addition and subtraction",
    "path": "lessons/g1-mixed-addition-and-subtraction/",
-   "sheet": "lessons/g1-mixed-addition-and-subtraction/sheet.pdf",
+   "sheet": "lessons/g1-mixed-addition-and-subtraction/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
    "ccss": "1.NBT.C.4, 1.OA.A.1"
@@ -145,7 +145,7 @@
    "grade": "G1",
    "title": "Recognise tens and ones",
    "path": "lessons/g1-recognise-tens-and-ones/",
-   "sheet": "lessons/g1-recognise-tens-and-ones/sheet.pdf",
+   "sheet": "lessons/g1-recognise-tens-and-ones/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
    "ccss": "1.NBT.B.2"
@@ -155,7 +155,7 @@
    "grade": "G1",
    "title": "Sort 2D shapes",
    "path": "lessons/g1-sort-2d-shapes/",
-   "sheet": "lessons/g1-sort-2d-shapes/sheet.pdf",
+   "sheet": "lessons/g1-sort-2d-shapes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 7",
    "ccss": "1.G.A.1, K.G.B.4"
@@ -165,7 +165,7 @@
    "grade": "G1",
    "title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
    "path": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/",
-   "sheet": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 12",
    "ccss": "1.OA.C.6, 2.NBT.B.5"
@@ -175,7 +175,7 @@
    "grade": "G1",
    "title": "Subtract from a 10",
    "path": "lessons/g1-subtract-from-a-10/",
-   "sheet": "lessons/g1-subtract-from-a-10/sheet.pdf",
+   "sheet": "lessons/g1-subtract-from-a-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
    "ccss": "1.OA.C.6, 2.NBT.B.5"
@@ -185,7 +185,7 @@
    "grade": "G1",
    "title": "Subtract two 2-digit numbers (across a 10)",
    "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
-   "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
@@ -195,7 +195,7 @@
    "grade": "G1",
    "title": "Subtract two 2-digit numbers (not across a 10)",
    "path": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/",
-   "sheet": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/sheet.pdf",
+   "sheet": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
@@ -205,7 +205,7 @@
    "grade": "G2",
    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
    "path": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-   "sheet": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/sheet.pdf",
+   "sheet": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #28",
    "ccss": "2.MD.B.6, 2.NBT.B.5"
@@ -215,7 +215,7 @@
    "grade": "G2",
    "title": "Add up to four two-digit numbers",
    "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
-   "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
+   "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #16",
    "ccss": "2.NBT.B.6"
@@ -225,7 +225,7 @@
    "grade": "G2",
    "title": "Apply number bonds within 10",
    "path": "lessons/g2-apply-number-bonds-within-10/",
-   "sheet": "lessons/g2-apply-number-bonds-within-10/sheet.pdf",
+   "sheet": "lessons/g2-apply-number-bonds-within-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 1",
    "ccss": "2.OA.B.2"
@@ -235,7 +235,7 @@
    "grade": "G2",
    "title": "Doubling and halving",
    "path": "lessons/g2-doubling-and-halving/",
-   "sheet": "lessons/g2-doubling-and-halving/sheet.pdf",
+   "sheet": "lessons/g2-doubling-and-halving/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
    "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
@@ -245,7 +245,7 @@
    "grade": "G2",
    "title": "Estimate on a number line to 1,000",
    "path": "lessons/g2-estimate-on-a-number-line-to-1000/",
-   "sheet": "lessons/g2-estimate-on-a-number-line-to-1000/sheet.pdf",
+   "sheet": "lessons/g2-estimate-on-a-number-line-to-1000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
@@ -255,7 +255,7 @@
    "grade": "G2",
    "title": "Inverse operations",
    "path": "lessons/g2-inverse-operations/",
-   "sheet": "lessons/g2-inverse-operations/sheet.pdf",
+   "sheet": "lessons/g2-inverse-operations/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 21",
    "ccss": "2.NBT.B.7, 3.NBT.A.2"
@@ -265,7 +265,7 @@
    "grade": "G2",
    "title": "Make decisions",
    "path": "lessons/g2-make-decisions/",
-   "sheet": "lessons/g2-make-decisions/sheet.pdf",
+   "sheet": "lessons/g2-make-decisions/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
@@ -275,7 +275,7 @@
    "grade": "G2",
    "title": "Multiples of 10",
    "path": "lessons/g2-multiples-of-10/",
-   "sheet": "lessons/g2-multiples-of-10/sheet.pdf",
+   "sheet": "lessons/g2-multiples-of-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
    "ccss": "2.NBT.A.2, 3.NBT.A.3"
@@ -285,7 +285,7 @@
    "grade": "G2",
    "title": "Multiples of 2",
    "path": "lessons/g2-multiples-of-2/",
-   "sheet": "lessons/g2-multiples-of-2/sheet.pdf",
+   "sheet": "lessons/g2-multiples-of-2/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 3",
    "ccss": "2.OA.C.3, 2.OA.C.4"
@@ -295,7 +295,7 @@
    "grade": "G2",
    "title": "Multiples of 5 and 10",
    "path": "lessons/g2-multiples-of-5-and-10/",
-   "sheet": "lessons/g2-multiples-of-5-and-10/sheet.pdf",
+   "sheet": "lessons/g2-multiples-of-5-and-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
    "ccss": "2.NBT.A.2, 2.OA.C.4"
@@ -305,7 +305,7 @@
    "grade": "G2",
    "title": "Multiplication - equal groups",
    "path": "lessons/g2-multiplication-equal-groups/",
-   "sheet": "lessons/g2-multiplication-equal-groups/sheet.pdf",
+   "sheet": "lessons/g2-multiplication-equal-groups/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 1",
    "ccss": "2.OA.C.4, 3.OA.A.1"
@@ -315,7 +315,7 @@
    "grade": "G2",
    "title": "Multiply by 3",
    "path": "lessons/g2-multiply-by-3/",
-   "sheet": "lessons/g2-multiply-by-3/sheet.pdf",
+   "sheet": "lessons/g2-multiply-by-3/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 6",
    "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
@@ -325,7 +325,7 @@
    "grade": "G2",
    "title": "Multiply by 4",
    "path": "lessons/g2-multiply-by-4/",
-   "sheet": "lessons/g2-multiply-by-4/sheet.pdf",
+   "sheet": "lessons/g2-multiply-by-4/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 9",
    "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
@@ -335,7 +335,7 @@
    "grade": "G2",
    "title": "Number line to 100",
    "path": "lessons/g2-number-line-to-100/",
-   "sheet": "lessons/g2-number-line-to-100/sheet.pdf",
+   "sheet": "lessons/g2-number-line-to-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
@@ -345,7 +345,7 @@
    "grade": "G2",
    "title": "Odd and even numbers",
    "path": "lessons/g2-odd-and-even-numbers/",
-   "sheet": "lessons/g2-odd-and-even-numbers/sheet.pdf",
+   "sheet": "lessons/g2-odd-and-even-numbers/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #27",
    "ccss": "2.OA.C.3"
@@ -355,7 +355,7 @@
    "grade": "G2",
    "title": "Reasoning about multiplication",
    "path": "lessons/g2-reasoning-about-multiplication/",
-   "sheet": "lessons/g2-reasoning-about-multiplication/sheet.pdf",
+   "sheet": "lessons/g2-reasoning-about-multiplication/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
    "ccss": "2.OA.C.4, 3.OA.B.5"
@@ -365,7 +365,7 @@
    "grade": "G2",
    "title": "Solve one-step word problems using bar models",
    "path": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
-   "sheet": "lessons/g2-solve-one-step-word-problems-using-bar-models/sheet.pdf",
+   "sheet": "lessons/g2-solve-one-step-word-problems-using-bar-models/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.OA.A.1"
@@ -375,7 +375,7 @@
    "grade": "G2",
    "title": "Solve two-step word problems identifying both operations",
    "path": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-   "sheet": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/sheet.pdf",
+   "sheet": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #18",
    "ccss": "2.OA.A.1"
@@ -385,7 +385,7 @@
    "grade": "G2",
    "title": "The 3 times-table",
    "path": "lessons/g2-the-3-times-table/",
-   "sheet": "lessons/g2-the-3-times-table/sheet.pdf",
+   "sheet": "lessons/g2-the-3-times-table/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 8",
    "ccss": "2.OA.C.4, 3.OA.C.7"
@@ -395,7 +395,7 @@
    "grade": "G2",
    "title": "The 4 times-table",
    "path": "lessons/g2-the-4-times-table/",
-   "sheet": "lessons/g2-the-4-times-table/sheet.pdf",
+   "sheet": "lessons/g2-the-4-times-table/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 11",
    "ccss": "2.OA.C.4, 3.OA.C.7"
@@ -405,7 +405,7 @@
    "grade": "G2",
    "title": "Use arrays",
    "path": "lessons/g2-use-arrays/",
-   "sheet": "lessons/g2-use-arrays/sheet.pdf",
+   "sheet": "lessons/g2-use-arrays/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 2",
    "ccss": "2.OA.C.4"
@@ -415,7 +415,7 @@
    "grade": "G3",
    "title": "Add fractions and mixed numbers",
    "path": "lessons/g3-add-fractions-and-mixed-numbers/",
-   "sheet": "lessons/g3-add-fractions-and-mixed-numbers/sheet.pdf",
+   "sheet": "lessons/g3-add-fractions-and-mixed-numbers/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 12",
    "ccss": "3.NF.A.1, 4.NF.B.3"
@@ -425,7 +425,7 @@
    "grade": "G3",
    "title": "Add two or more fractions",
    "path": "lessons/g3-add-two-or-more-fractions/",
-   "sheet": "lessons/g3-add-two-or-more-fractions/sheet.pdf",
+   "sheet": "lessons/g3-add-two-or-more-fractions/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
    "ccss": "3.NF.A.1, 4.NF.B.3"
@@ -435,7 +435,7 @@
    "grade": "G3",
    "title": "Equivalent fraction families",
    "path": "lessons/g3-equivalent-fraction-families/",
-   "sheet": "lessons/g3-equivalent-fraction-families/sheet.pdf",
+   "sheet": "lessons/g3-equivalent-fraction-families/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 10",
    "ccss": "3.NF.A.3.B, 4.NF.A.1"
@@ -445,7 +445,7 @@
    "grade": "G3",
    "title": "Estimate on a number line to 10,000",
    "path": "lessons/g3-estimate-on-a-number-line-to-10000/",
-   "sheet": "lessons/g3-estimate-on-a-number-line-to-10000/sheet.pdf",
+   "sheet": "lessons/g3-estimate-on-a-number-line-to-10000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 10",
    "ccss": "3.NBT.A.1"
@@ -455,7 +455,7 @@
    "grade": "G3",
    "title": "Find 1, 10, 100, 1,000 more or less",
    "path": "lessons/g3-find-1-10-100-1000-more-or-less/",
-   "sheet": "lessons/g3-find-1-10-100-1000-more-or-less/sheet.pdf",
+   "sheet": "lessons/g3-find-1-10-100-1000-more-or-less/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 8",
    "ccss": "2.NBT.B.8, 4.NBT.A.1"
@@ -465,7 +465,7 @@
    "grade": "G3",
    "title": "Number line to 1,000",
    "path": "lessons/g3-number-line-to-1000/",
-   "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
+   "sheet": "lessons/g3-number-line-to-1000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
@@ -475,7 +475,7 @@
    "grade": "G3",
    "title": "Number line to 10,000",
    "path": "lessons/g3-number-line-to-10000/",
-   "sheet": "lessons/g3-number-line-to-10000/sheet.pdf",
+   "sheet": "lessons/g3-number-line-to-10000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 9",
    "ccss": "3.NBT.A.1"
@@ -485,7 +485,7 @@
    "grade": "G3",
    "title": "Partition numbers to 1,000",
    "path": "lessons/g3-partition-numbers-to-1000/",
-   "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
+   "sheet": "lessons/g3-partition-numbers-to-1000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
@@ -495,7 +495,7 @@
    "grade": "G3",
    "title": "Represent numbers to 1,000",
    "path": "lessons/g3-represent-numbers-to-1000/",
-   "sheet": "lessons/g3-represent-numbers-to-1000/sheet.pdf",
+   "sheet": "lessons/g3-represent-numbers-to-1000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
@@ -505,7 +505,7 @@
    "grade": "G3",
    "title": "Represent numbers to 10,000",
    "path": "lessons/g3-represent-numbers-to-10000/",
-   "sheet": "lessons/g3-represent-numbers-to-10000/sheet.pdf",
+   "sheet": "lessons/g3-represent-numbers-to-10000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 5",
    "ccss": "4.NBT.A.2"
@@ -515,7 +515,7 @@
    "grade": "G3",
    "title": "Roman numerals",
    "path": "lessons/g3-roman-numerals/",
-   "sheet": "lessons/g3-roman-numerals/sheet.pdf",
+   "sheet": "lessons/g3-roman-numerals/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 13",
    "ccss": "Enrichment (UK curriculum, no CCSS)"
@@ -525,7 +525,7 @@
    "grade": "G3",
    "title": "Round to the nearest 10",
    "path": "lessons/g3-round-to-the-nearest-10/",
-   "sheet": "lessons/g3-round-to-the-nearest-10/sheet.pdf",
+   "sheet": "lessons/g3-round-to-the-nearest-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 14",
    "ccss": "3.NBT.A.1"
@@ -535,7 +535,7 @@
    "grade": "G3",
    "title": "Round to the nearest 10, 100 or 1,000",
    "path": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
-   "sheet": "lessons/g3-round-to-the-nearest-10-100-or-1000/sheet.pdf",
+   "sheet": "lessons/g3-round-to-the-nearest-10-100-or-1000/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 17",
    "ccss": "3.NBT.A.1, 4.NBT.A.3"
@@ -545,7 +545,7 @@
    "grade": "G3",
    "title": "Round to the nearest 100",
    "path": "lessons/g3-round-to-the-nearest-100/",
-   "sheet": "lessons/g3-round-to-the-nearest-100/sheet.pdf",
+   "sheet": "lessons/g3-round-to-the-nearest-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
    "ccss": "3.NBT.A.1"
@@ -555,7 +555,7 @@
    "grade": "G3",
    "title": "Subtract from mixed numbers",
    "path": "lessons/g3-subtract-from-mixed-numbers/",
-   "sheet": "lessons/g3-subtract-from-mixed-numbers/sheet.pdf",
+   "sheet": "lessons/g3-subtract-from-mixed-numbers/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 15",
    "ccss": "3.NF.A.1, 4.NF.B.3"
@@ -565,7 +565,7 @@
    "grade": "G3",
    "title": "Subtract from whole amounts",
    "path": "lessons/g3-subtract-from-whole-amounts/",
-   "sheet": "lessons/g3-subtract-from-whole-amounts/sheet.pdf",
+   "sheet": "lessons/g3-subtract-from-whole-amounts/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 14",
    "ccss": "3.NF.A.1, 4.NF.B.3"
@@ -575,7 +575,7 @@
    "grade": "G3",
    "title": "Subtract two fractions",
    "path": "lessons/g3-subtract-two-fractions/",
-   "sheet": "lessons/g3-subtract-two-fractions/sheet.pdf",
+   "sheet": "lessons/g3-subtract-two-fractions/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 13",
    "ccss": "3.NF.A.1, 4.NF.B.3"
@@ -585,7 +585,7 @@
    "grade": "G3",
    "title": "Thousands",
    "path": "lessons/g3-thousands/",
-   "sheet": "lessons/g3-thousands/sheet.pdf",
+   "sheet": "lessons/g3-thousands/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 4",
    "ccss": "4.NBT.A.1, 4.NBT.A.2"
@@ -595,7 +595,7 @@
    "grade": "G4",
    "title": "Add and subtract fractions with the same denominator",
    "path": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-   "sheet": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/sheet.pdf",
+   "sheet": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 9",
    "ccss": "4.NF.B.3"
@@ -605,7 +605,7 @@
    "grade": "G4",
    "title": "Compare and order fractions greater than 1",
    "path": "lessons/g4-compare-and-order-fractions-greater-than-1/",
-   "sheet": "lessons/g4-compare-and-order-fractions-greater-than-1/sheet.pdf",
+   "sheet": "lessons/g4-compare-and-order-fractions-greater-than-1/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 8",
    "ccss": "4.NF.A.2"
@@ -615,7 +615,7 @@
    "grade": "G4",
    "title": "Compare fractions less than 1",
    "path": "lessons/g4-compare-fractions-less-than-1/",
-   "sheet": "lessons/g4-compare-fractions-less-than-1/sheet.pdf",
+   "sheet": "lessons/g4-compare-fractions-less-than-1/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 6",
    "ccss": "4.NF.A.2"
@@ -625,7 +625,7 @@
    "grade": "G4",
    "title": "Convert improper fractions to mixed numbers",
    "path": "lessons/g4-convert-improper-fractions-to-mixed-numbers/",
-   "sheet": "lessons/g4-convert-improper-fractions-to-mixed-numbers/sheet.pdf",
+   "sheet": "lessons/g4-convert-improper-fractions-to-mixed-numbers/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 4",
    "ccss": "4.NF.B.3"
@@ -635,7 +635,7 @@
    "grade": "G4",
    "title": "Convert mixed numbers to improper fractions",
    "path": "lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-   "sheet": "lessons/g4-convert-mixed-numbers-to-improper-fractions/sheet.pdf",
+   "sheet": "lessons/g4-convert-mixed-numbers-to-improper-fractions/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 5",
    "ccss": "4.NF.B.3"
@@ -645,7 +645,7 @@
    "grade": "G4",
    "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
    "path": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/",
-   "sheet": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/sheet.pdf",
+   "sheet": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #29",
    "ccss": "4.NF.B.3.b"
@@ -655,7 +655,7 @@
    "grade": "G4",
    "title": "Find fractions equivalent to a non-unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-   "sheet": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/sheet.pdf",
+   "sheet": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 2",
    "ccss": "4.NF.A.1"
@@ -665,7 +665,7 @@
    "grade": "G4",
    "title": "Find fractions equivalent to a unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
-   "sheet": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/sheet.pdf",
+   "sheet": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 1",
    "ccss": "4.NF.A.1"
@@ -675,7 +675,7 @@
    "grade": "G4",
    "title": "Find missing numbers",
    "path": "lessons/g4-find-missing-numbers/",
-   "sheet": "lessons/g4-find-missing-numbers/sheet.pdf",
+   "sheet": "lessons/g4-find-missing-numbers/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 2 · Step 8",
    "ccss": "4.OA.A.3"
@@ -685,7 +685,7 @@
    "grade": "G4",
    "title": "Multi-step word problems: divide and interpret the remainder",
    "path": "lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-   "sheet": "lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/sheet.pdf",
+   "sheet": "lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #24",
    "ccss": "4.OA.A.3"
@@ -695,7 +695,7 @@
    "grade": "G4",
    "title": "Multiples",
    "path": "lessons/g4-multiples/",
-   "sheet": "lessons/g4-multiples/sheet.pdf",
+   "sheet": "lessons/g4-multiples/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 1",
    "ccss": "4.OA.B.4"
@@ -705,7 +705,7 @@
    "grade": "G4",
    "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
    "path": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-   "sheet": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/sheet.pdf",
+   "sheet": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #22",
    "ccss": "4.OA.A.2"
@@ -715,7 +715,7 @@
    "grade": "G4",
    "title": "Multiplicative comparison: times as many",
    "path": "lessons/g4-multiplicative-comparison-times-as-many/",
-   "sheet": "lessons/g4-multiplicative-comparison-times-as-many/sheet.pdf",
+   "sheet": "lessons/g4-multiplicative-comparison-times-as-many/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #23",
    "ccss": "4.OA.A.1"
@@ -725,7 +725,7 @@
    "grade": "G4",
    "title": "Order fractions less than 1",
    "path": "lessons/g4-order-fractions-less-than-1/",
-   "sheet": "lessons/g4-order-fractions-less-than-1/sheet.pdf",
+   "sheet": "lessons/g4-order-fractions-less-than-1/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 7",
    "ccss": "4.NF.A.2"
@@ -735,7 +735,7 @@
    "grade": "G4",
    "title": "Recognise equivalent fractions",
    "path": "lessons/g4-recognise-equivalent-fractions/",
-   "sheet": "lessons/g4-recognise-equivalent-fractions/sheet.pdf",
+   "sheet": "lessons/g4-recognise-equivalent-fractions/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 3",
    "ccss": "4.NF.A.1"
@@ -745,7 +745,7 @@
    "grade": "G4",
    "title": "Solve problems with multiplication",
    "path": "lessons/g4-solve-problems-with-multiplication/",
-   "sheet": "lessons/g4-solve-problems-with-multiplication/sheet.pdf",
+   "sheet": "lessons/g4-solve-problems-with-multiplication/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 6",
    "ccss": "4.OA.A.3"
@@ -755,7 +755,7 @@
    "grade": "G4",
    "title": "Solve problems with multiplication and division",
    "path": "lessons/g4-solve-problems-with-multiplication-and-division/",
-   "sheet": "lessons/g4-solve-problems-with-multiplication-and-division/sheet.pdf",
+   "sheet": "lessons/g4-solve-problems-with-multiplication-and-division/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 11",
    "ccss": "4.OA.A.2, 4.OA.A.3"
@@ -765,7 +765,7 @@
    "grade": "G5",
    "title": "1-step function machines",
    "path": "lessons/g5-1-step-function-machines/",
-   "sheet": "lessons/g5-1-step-function-machines/sheet.pdf",
+   "sheet": "lessons/g5-1-step-function-machines/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 1",
    "ccss": "5.OA.A.2"
@@ -775,7 +775,7 @@
    "grade": "G5",
    "title": "2-step function machines",
    "path": "lessons/g5-2-step-function-machines/",
-   "sheet": "lessons/g5-2-step-function-machines/sheet.pdf",
+   "sheet": "lessons/g5-2-step-function-machines/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 2",
    "ccss": "5.OA.A.2"
@@ -785,7 +785,7 @@
    "grade": "G5",
    "title": "Common factors",
    "path": "lessons/g5-common-factors/",
-   "sheet": "lessons/g5-common-factors/sheet.pdf",
+   "sheet": "lessons/g5-common-factors/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 2",
    "ccss": "4.OA.B.4, 6.NS.B.4"
@@ -795,7 +795,7 @@
    "grade": "G5",
    "title": "Common multiples",
    "path": "lessons/g5-common-multiples/",
-   "sheet": "lessons/g5-common-multiples/sheet.pdf",
+   "sheet": "lessons/g5-common-multiples/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 3",
    "ccss": "4.OA.B.4, 6.NS.B.4"
@@ -805,7 +805,7 @@
    "grade": "G5",
    "title": "Divide by a decimal",
    "path": "lessons/g5-divide-by-a-decimal/",
-   "sheet": "lessons/g5-divide-by-a-decimal/sheet.pdf",
+   "sheet": "lessons/g5-divide-by-a-decimal/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #14",
    "ccss": "5.NBT.B.7"
@@ -815,7 +815,7 @@
    "grade": "G5",
    "title": "Divide decimals by integers",
    "path": "lessons/g5-divide-decimals-by-integers/",
-   "sheet": "lessons/g5-divide-decimals-by-integers/sheet.pdf",
+   "sheet": "lessons/g5-divide-decimals-by-integers/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 8",
    "ccss": "5.NBT.B.7"
@@ -825,7 +825,7 @@
    "grade": "G5",
    "title": "Evaluate expressions with parentheses, brackets and braces",
    "path": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-   "sheet": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/sheet.pdf",
+   "sheet": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #25",
    "ccss": "5.OA.A.1"
@@ -835,7 +835,7 @@
    "grade": "G5",
    "title": "Factors",
    "path": "lessons/g5-factors/",
-   "sheet": "lessons/g5-factors/sheet.pdf",
+   "sheet": "lessons/g5-factors/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 3",
    "ccss": "4.OA.B.4"
@@ -845,7 +845,7 @@
    "grade": "G5",
    "title": "Form expressions",
    "path": "lessons/g5-form-expressions/",
-   "sheet": "lessons/g5-form-expressions/sheet.pdf",
+   "sheet": "lessons/g5-form-expressions/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
    "ccss": "6.EE.A.2.A"
@@ -855,7 +855,7 @@
    "grade": "G5",
    "title": "Form ordered pairs from corresponding terms",
    "path": "lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-   "sheet": "lessons/g5-form-ordered-pairs-from-corresponding-terms/sheet.pdf",
+   "sheet": "lessons/g5-form-ordered-pairs-from-corresponding-terms/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #30",
    "ccss": "5.OA.B.3"
@@ -865,7 +865,7 @@
    "grade": "G5",
    "title": "Generate two sequences using two different rules",
    "path": "lessons/g5-generate-two-sequences-using-two-different-rules/",
-   "sheet": "lessons/g5-generate-two-sequences-using-two-different-rules/sheet.pdf",
+   "sheet": "lessons/g5-generate-two-sequences-using-two-different-rules/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #31",
    "ccss": "5.OA.B.3"
@@ -875,7 +875,7 @@
    "grade": "G5",
    "title": "Mental calculations and estimation",
    "path": "lessons/g5-mental-calculations-and-estimation/",
-   "sheet": "lessons/g5-mental-calculations-and-estimation/sheet.pdf",
+   "sheet": "lessons/g5-mental-calculations-and-estimation/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 16",
    "ccss": "5.OA.A.2, 4.NBT.A.3"
@@ -885,7 +885,7 @@
    "grade": "G5",
    "title": "Multiply and divide decimals in context",
    "path": "lessons/g5-multiply-and-divide-decimals-in-context/",
-   "sheet": "lessons/g5-multiply-and-divide-decimals-in-context/sheet.pdf",
+   "sheet": "lessons/g5-multiply-and-divide-decimals-in-context/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 9",
    "ccss": "5.NBT.B.7"
@@ -895,7 +895,7 @@
    "grade": "G5",
    "title": "Multiply decimals by decimals",
    "path": "lessons/g5-multiply-decimals-by-decimals/",
-   "sheet": "lessons/g5-multiply-decimals-by-decimals/sheet.pdf",
+   "sheet": "lessons/g5-multiply-decimals-by-decimals/sheet.html",
    "slides": 17,
    "wrm": "Custom CCSS lesson · #15",
    "ccss": "5.NBT.B.7"
@@ -905,7 +905,7 @@
    "grade": "G5",
    "title": "Order of operations",
    "path": "lessons/g5-order-of-operations/",
-   "sheet": "lessons/g5-order-of-operations/sheet.pdf",
+   "sheet": "lessons/g5-order-of-operations/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
    "ccss": "5.OA.A.1"
@@ -915,7 +915,7 @@
    "grade": "G5",
    "title": "Primes to 100",
    "path": "lessons/g5-primes-to-100/",
-   "sheet": "lessons/g5-primes-to-100/sheet.pdf",
+   "sheet": "lessons/g5-primes-to-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 5",
    "ccss": "4.OA.B.4"
@@ -925,7 +925,7 @@
    "grade": "G5",
    "title": "Rules of divisibility",
    "path": "lessons/g5-rules-of-divisibility/",
-   "sheet": "lessons/g5-rules-of-divisibility/sheet.pdf",
+   "sheet": "lessons/g5-rules-of-divisibility/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 4",
    "ccss": "4.OA.B.4"
@@ -935,7 +935,7 @@
    "grade": "G5",
    "title": "Solve multi-step problems",
    "path": "lessons/g5-solve-multi-step-problems/",
-   "sheet": "lessons/g5-solve-multi-step-problems/sheet.pdf",
+   "sheet": "lessons/g5-solve-multi-step-problems/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
    "ccss": "4.OA.A.3"
@@ -945,7 +945,7 @@
    "grade": "G5",
    "title": "The first quadrant",
    "path": "lessons/g5-the-first-quadrant/",
-   "sheet": "lessons/g5-the-first-quadrant/sheet.pdf",
+   "sheet": "lessons/g5-the-first-quadrant/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
@@ -955,7 +955,7 @@
    "grade": "G5",
    "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
    "path": "lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
-   "sheet": "lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/sheet.pdf",
+   "sheet": "lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/sheet.html",
    "slides": 16,
    "wrm": "Custom CCSS lesson · #26",
    "ccss": "5.OA.A.2"
@@ -965,7 +965,7 @@
    "grade": "K",
    "title": "1 more, 1 less",
    "path": "lessons/k-1-more-1-less/",
-   "sheet": "lessons/k-1-more-1-less/sheet.pdf",
+   "sheet": "lessons/k-1-more-1-less/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 8",
    "ccss": "K.CC.B.4"
@@ -975,7 +975,7 @@
    "grade": "K",
    "title": "Addition - add more",
    "path": "lessons/k-addition-add-more/",
-   "sheet": "lessons/k-addition-add-more/sheet.pdf",
+   "sheet": "lessons/k-addition-add-more/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 9",
    "ccss": "K.OA.A.2"
@@ -985,7 +985,7 @@
    "grade": "K",
    "title": "Addition - add together",
    "path": "lessons/k-addition-add-together/",
-   "sheet": "lessons/k-addition-add-together/sheet.pdf",
+   "sheet": "lessons/k-addition-add-together/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 8",
    "ccss": "K.OA.A.1"
@@ -995,7 +995,7 @@
    "grade": "K",
    "title": "Addition problems",
    "path": "lessons/k-addition-problems/",
-   "sheet": "lessons/k-addition-problems/sheet.pdf",
+   "sheet": "lessons/k-addition-problems/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 10",
    "ccss": "K.OA.A.2"
@@ -1005,7 +1005,7 @@
    "grade": "K",
    "title": "Count from 50 to 100",
    "path": "lessons/k-count-from-50-to-100/",
-   "sheet": "lessons/k-count-from-50-to-100/sheet.pdf",
+   "sheet": "lessons/k-count-from-50-to-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
@@ -1015,7 +1015,7 @@
    "grade": "K",
    "title": "Count in 10s",
    "path": "lessons/k-count-in-10s/",
-   "sheet": "lessons/k-count-in-10s/sheet.pdf",
+   "sheet": "lessons/k-count-in-10s/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
@@ -1025,7 +1025,7 @@
    "grade": "K",
    "title": "Fact families - addition facts",
    "path": "lessons/k-fact-families-addition-facts/",
-   "sheet": "lessons/k-fact-families-addition-facts/sheet.pdf",
+   "sheet": "lessons/k-fact-families-addition-facts/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
@@ -1035,7 +1035,7 @@
    "grade": "K",
    "title": "Fact families - the eight facts",
    "path": "lessons/k-fact-families-the-eight-facts/",
-   "sheet": "lessons/k-fact-families-the-eight-facts/sheet.pdf",
+   "sheet": "lessons/k-fact-families-the-eight-facts/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 13",
    "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4"
@@ -1045,7 +1045,7 @@
    "grade": "K",
    "title": "Find a part",
    "path": "lessons/k-find-a-part/",
-   "sheet": "lessons/k-find-a-part/sheet.pdf",
+   "sheet": "lessons/k-find-a-part/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
    "ccss": "K.OA.A.3"
@@ -1055,7 +1055,7 @@
    "grade": "K",
    "title": "Introduce parts and wholes",
    "path": "lessons/k-introduce-parts-and-wholes/",
-   "sheet": "lessons/k-introduce-parts-and-wholes/sheet.pdf",
+   "sheet": "lessons/k-introduce-parts-and-wholes/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 1",
    "ccss": "K.OA.A.1"
@@ -1065,7 +1065,7 @@
    "grade": "K",
    "title": "Number bonds to 10",
    "path": "lessons/k-number-bonds-to-10/",
-   "sheet": "lessons/k-number-bonds-to-10/sheet.pdf",
+   "sheet": "lessons/k-number-bonds-to-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 7",
    "ccss": "K.OA.A.4"
@@ -1075,7 +1075,7 @@
    "grade": "K",
    "title": "Number bonds within 10",
    "path": "lessons/k-number-bonds-within-10/",
-   "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
+   "sheet": "lessons/k-number-bonds-within-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
    "ccss": "K.OA.A.3"
@@ -1085,7 +1085,7 @@
    "grade": "K",
    "title": "Part-whole model",
    "path": "lessons/k-part-whole-model/",
-   "sheet": "lessons/k-part-whole-model/sheet.pdf",
+   "sheet": "lessons/k-part-whole-model/sheet.html",
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 2",
    "ccss": "K.OA.A.3"
@@ -1095,7 +1095,7 @@
    "grade": "K",
    "title": "Systematic number bonds within 10",
    "path": "lessons/k-systematic-number-bonds-within-10/",
-   "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
+   "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
@@ -1105,7 +1105,7 @@
    "grade": "K",
    "title": "Tens to 100",
    "path": "lessons/k-tens-to-100/",
-   "sheet": "lessons/k-tens-to-100/sheet.pdf",
+   "sheet": "lessons/k-tens-to-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
@@ -1115,7 +1115,7 @@
    "grade": "K",
    "title": "The number line to 100",
    "path": "lessons/k-the-number-line-to-100/",
-   "sheet": "lessons/k-the-number-line-to-100/sheet.pdf",
+   "sheet": "lessons/k-the-number-line-to-100/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 4",
    "ccss": "K.CC.A.2, 1.NBT.A.1"
@@ -1125,7 +1125,7 @@
    "grade": "K",
    "title": "Write number sentences",
    "path": "lessons/k-write-number-sentences/",
-   "sheet": "lessons/k-write-number-sentences/sheet.pdf",
+   "sheet": "lessons/k-write-number-sentences/sheet.html",
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 3",
    "ccss": "K.OA.A.1"
