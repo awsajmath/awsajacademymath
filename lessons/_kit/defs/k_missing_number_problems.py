@@ -243,4 +243,4 @@ for p, g in zip(L["exit"], [
         point="A First, Then, Now story to a missing part.", reveals="2. Students who write 16 added; who write 7 copied the part.",
         ell="Read the story aloud.", tier2="Read aloud; allow counters.", watch="Writing 16. Note it for tomorrow."),
 ]): p["guide"] = g
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

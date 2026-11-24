@@ -34,7 +34,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___"),
         dict(q=f'Count the squares.{area(2, 3, s=34)}<p class="big">{SBOX}</p>', a="6", slide="Count the squares."),
-        dict(q=f'3 rows of 5 dots.{arr(3, 5, r=9, gap=24)}<p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 rows of 5 dots. 3 × 5 = ___"),
+        dict(q=f'Count the dots. 3 rows of 5.{arr(3, 5, r=9, gap=24)}<p class="big">{SBOX}</p>', a="15", slide="3 rows of 5 dots. 3 × 5 = ___"),
     ],
     intro=dict(
         vocab=[("area", "the space inside a shape, in squares"), ("square unit", "a square 1 unit long on each side"),

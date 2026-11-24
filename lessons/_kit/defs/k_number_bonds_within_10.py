@@ -226,4 +226,4 @@ L["warm4"], L["warm"] = w4([
 ])
 L["warm_domains"] = ["Counting", "Length", "Count backwards", "Place value"]
 L["student_intro"] = "In this lesson we will split a whole into 2 parts in different ways. The 2 parts are a number bond."
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

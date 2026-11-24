@@ -30,10 +30,10 @@ L = dict(
              high=dict(q=f'Which is <b>shortest</b>?{choices(["a door", "a book", "a desk"])}', a="a book", slide="Which is shortest: a door, a book or a desk?")),
     ],
     prereq=[
-        dict(q=f'Count in 2s.<div class="vis">{trk([2, 4, 6, None], cell=52, h=50, fs=23)}</div>', a="8", slide="2, 4, 6, ___"),
+        dict(q='Count in 2s.' + eq("2, 4, 6, {S}"), a="8", slide="2, 4, 6, ___"),
         dict(q='<p class="big">6 + 3 =</p>', a="9", slide="6 + 3 = ___", calc=True),
-        dict(q=f'How many plates? How many counters on each plate?<div class="vis">{groups(4, 3)}</div><p class="big">{SBOX} plates of {SBOX}</p>', a="4 plates of 3",
-             slide="How many plates? How many counters on each plate?"),
+        dict(q=f'How many on each plate?<div class="vis">{groups(4, 3)}</div>{choices([2, 3, 4])}', a="3",
+             slide="4 plates. How many counters on each plate?"),
     ],
     intro=dict(
         vocab=[("count in 3s", "add 3 each time"), ("pattern", "the same jump again and again"), ("count back", "take away 3 each time")],
@@ -64,7 +64,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the counters in 3s.", svg=groups(5, 3), work=f'<div class="vis">{trk([3, None, None, None, None], **T)}</div>', a="6, 9, 12, 15"),
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([0, 3, None, None, 12, None, None, 21], **T)}</div>', a="6, 9, 15, 18"),
-        dict(stars=1, prompt="Circle the numbers you say when you count in 3s from 0.", svg=nl(0, 16, 16, labels="all", draw=True, W=660, fs=21), a="3, 6, 9, 12, 15"),
+        dict(stars=1, wide=True, prompt="Circle the numbers you say when you count in 3s from 0.", svg=nl(0, 16, 16, labels="all", draw=True, W=660, fs=21), a="3, 6, 9, 12, 15"),
         dict(stars=2, prompt="Count back in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([60, 57, None, None, None, 45], **T)}</div>', a="54, 51, 48"),
         dict(stars=2, prompt="Count in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([18, 21, None, None, None, None], **T)}</div>', a="24, 27, 30, 33"),
         dict(stars=2, prompt="Count in 3s from 0. Do you say these numbers?", work=f'<p class="frame">9: {YN}</p><p class="frame">11: {YN}</p>', a="9: Yes · 11: No"),
@@ -120,7 +120,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Add 3 to a number.", say="“Start at 6, count on 3.”", ell="Count on with 3 fingers.",
         tier2="Use a number line.", watch="Writing 8. Response: “Count on 3: 7, 8, 9.”"),
     _gd(point="Equal groups of 3.", say="“Count the plates. Count the counters on one plate.”", ell="Frame: “___ plates of ___.”",
-        tier2="Touch each plate.", watch="Writing 12 for the plates. Response: “How many plates, not counters.”"),
+        tier2="Touch each plate.", watch="Writing 12. Response: “Count one plate only.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Count in 3s with cube towers.", say="“Each tower has 3 more.”", student="“3, 6, 9, 12, 15, 18, 21.”",
@@ -187,8 +187,7 @@ from defs._yb02 import upall, W, calc as _calc, eq as _eq, picks as _picks
 L["student_intro"] = "In this lesson we will count on in 3s and count back in 3s."
 L["warm4"] = [
     W(_calc("9 − 4"), "5", "9 − 4 = ___", "Subtract", "fluency", calc=True),
-    W(f'Count the tens and ones.<div class="vis">{_svg.base10(2, 7)}</div>' + _eq("{B} tens {B} ones"), "2 tens 7 ones (27)",
-      "Count the tens and ones. ___ tens ___ ones", "Place value", "last month"),
+    W(f'Circle 2 tens and 7 ones.{_picks(72, 27, 207)}', "27", "Circle 2 tens and 7 ones: 72, 27, 207.", "Place value", "last month"),
     W(f'Circle the shape with 3 sides.<div class="vis">{_svg.shapes_row()}</div>', "the triangle", "Circle the shape with 3 sides.", "Shapes", "last term"),
     W(_calc("46 + 30"), "76", "46 + 30 = ___", "Add", "last week", calc=True),
 ]
@@ -200,7 +199,7 @@ upall(L, {
     "prereq": [
         dict(intro="In this problem we count in 2s.", tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"]]}]),
         dict(intro="In this problem we add 3 to 6.", tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[6, 9, "+3"]]}], steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."]),
-        dict(intro="In this problem we count plates and counters.", tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}], steps=["Count the plates: 4.", "Count one plate: 3."]),
+        dict(intro="In this problem we count the counters on one plate.", tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12}], steps=["There are 4 plates.", "Count one plate: 3.", "Circle 3."]),
     ],
     "ido": [
         dict(intro="In this problem we count cube towers in 3s.", tools=[{"k": "cube"}, H3(30, (18, 21))],

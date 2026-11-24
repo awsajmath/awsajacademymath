@@ -230,4 +230,4 @@ for p, g in zip(L["exit"], [
         point="Build tens and ones from a number.", reveals="3 rods and 2 cubes. Students who draw 2 rods and 3 cubes swap the places.",
         ell="Read aloud: “Draw 32.”", tier2="Read aloud; allow real rods and cubes.", watch="Drawing 32 squares. Note it for tomorrow."),
 ]): p["guide"] = g
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

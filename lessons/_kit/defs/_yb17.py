@@ -74,7 +74,8 @@ def seq(terms, steps=None, fs=40, bw=None, bh=74, gap=64, step_fs=24):
     for i, t in enumerate(terms):
         x = 6 + i * (bw + gap)
         fill = "#ffffff" if t is None else "#eef5fc"
-        body += f'<rect x="{x:.1f}" y="{top}" width="{bw:.1f}" height="{bh}" rx="10" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+        cell = ' data-cell="1"' if t is None else ''
+        body += f'<rect x="{x:.1f}" y="{top}" width="{bw:.1f}" height="{bh}" rx="10" fill="{fill}" stroke="{INK}" stroke-width="3"{cell}/>'
         if t is None:
             write = True
         else:
@@ -325,7 +326,7 @@ def wcompare(a, b, unit=240, h=40, fs=28):
 
 
 # ---------------------------------------------------------------- write-in cells for the sheet layout
-_BOXRX = re.compile(r'(<rect\b[^>]*rx="3")(\s*/>)')
+_BOXRX = re.compile(r'(<rect\b[^>]*rx="[34]"[^>]*?)(\s*/>)')
 _WHITE = re.compile(r'(<rect\b[^>]*fill="(?:white|#fff|#ffffff)"[^>]*?)(\s*/>)')
 
 
@@ -334,7 +335,7 @@ def mark(s):
     fraction bars; a picture with no write-in box gets data-cell="0" on its white parts."""
     if '<svg' not in s:
         return s
-    if 'rx="3"' in s:
+    if 'rx="3"' in s or 'rx="4"' in s or 'data-cell="1"' in s:
         s = _BOXRX.sub(lambda m: m.group(1) + ('' if 'data-cell' in m.group(1) else ' data-cell="1"') + m.group(2), s)
         return s
     return _WHITE.sub(lambda m: m.group(1) + ('' if 'data-cell' in m.group(1) else ' data-cell="0"') + m.group(2), s)
@@ -480,9 +481,7 @@ def mwork(a, b, fs=38):
         _, w2, n2, d2 = b
         lines.append(xeq([str(w1), "+", str(w2), "=", "box"], fs=fs))
         lines.append(xeq([(n1, D) if d1 == D else (None, D), "+", (n2, D) if d2 == D else (None, D), "=", (None, D)], fs=fs))
-        lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
-        if r["cross"]:
-            lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
+        lines.append(xeq(["=", ("m", None, None, D)] + (["=", ("m", None, None, D)] if r["cross"] else []), fs=fs))
     else:
         n2, d2 = b
         lines.append(xeq([("m", w1, n1 if d1 == D else None, D), "+", (n2, D) if d2 == D else (None, D), "=", ("m", None, None, D)], fs=fs))
@@ -495,7 +494,7 @@ def pmix(m1, m2, bars=True, prompt=None, **kw):
     bt = ("w", m2, m1[3]) if isinstance(m2, int) else m2
     d = dict(prompt=prompt or f"Find {fs_(m1)} + {fs_(m2)}.", work=vis(mwork(m1, m2)))
     if bars:
-        d["svg"] = stack(mixbars(m1, bt) if bars is True else bars, mwork(m1, m2), gap=22)
+        d["svg"] = stack((mixbars(m1) if isinstance(m2, int) else mixbars(m1, bt)) if bars is True else bars, mwork(m1, m2), gap=22)
         del d["work"]
     d.update(kw)
     return d
@@ -629,3 +628,189 @@ def n_seq(terms, step, ans, places=1, you=True, intro=None, watch=None, tell=Non
         d["tell"] = tell
     d.update(kw)
     return d
+
+
+# ---------------------------------------------------------------- G5: add / subtract with simplify, compare, number lines
+from math import gcd
+
+
+def simp(n, d):
+    g = gcd(n, d)
+    return n // g, d // g
+
+
+def eqs2(a, b, op="+", fs=40, simp_line=True):
+    """working for a op b: '□/D op b = □/D' then '= □/□' (the simplest form) when the answer simplifies."""
+    D, x, y, f, which = conv(a, b)
+    A = (None, D) if which == 0 else (a[-2], a[-1])
+    B = (None, D) if which == 1 else (b[-2], b[-1])
+    r = x + y if op == "+" else x - y
+    lines = [xeq([A, op, B, "=", (None, D)], fs=fs)]
+    if simp_line and simp(r, D) != (r, D):
+        lines.append(xeq(["=", (None, None)], fs=fs))
+    return W(col(*lines, gap=4))
+
+
+def subbars(a, b, unit=300, h=46, fs=30, split=False):
+    """a (blue), b (orange), then a bar in the common denominator with a shaded and b's parts crossed out."""
+    D, x, y, f, which = conv(a, b)
+    rows = [R(D, x, fill=C1, lab=(a[-2], a[-1])) if split and a[-1] != D else R(a[-1], a[-2], fill=C1, lab=(a[-2], a[-1])),
+            R(D, y, fill=C2, lab=(b[-2], b[-1])) if split and b[-1] != D else R(b[-1], b[-2], fill=C2, lab=(b[-2], b[-1])),
+            R(D, x, fill=C1, cross=y, lab=None)]
+    return fbars(rows, unit=unit, h=h, fs=fs)
+
+
+def pas(f1, f2, op="+", bars=True, split=False, prompt=None, simp_line=True, **kw):
+    """add or subtract problem (G5 step 5): picture on top, working below, all in one picture."""
+    D, x, y, f, which = conv(f1, f2)
+    work = eqs2(f1, f2, op, simp_line=simp_line)
+    d = dict(prompt=prompt or f"Find {fs_(f1)} {op} {fs_(f2)}.")
+    if bars is True:
+        top = addbars(f1, f2, total=False, split=split, lab_total=None) if op == "+" else subbars(f1, f2, split=split)
+        d["svg"] = stack(top, work, gap=22)
+    elif bars:
+        d["svg"] = stack(bars, work, gap=22)
+    else:
+        d["work"] = vis(work)
+    d.update(kw)
+    return d
+
+
+def ans_as(a, b, op="+"):
+    D, x, y, f, which = conv(a, b)
+    r = x + y if op == "+" else x - y
+    s = f"{x}/{D} {op} {y}/{D} = {r}/{D}"
+    sn, sd = simp(r, D)
+    if (sn, sd) != (r, D):
+        s += f" = {sn}/{sd}"
+    return s
+
+
+def n_as(a, b, op="+", you=True, tools=None, **kw):
+    """note for a op b (one denominator a multiple of the other), with the simplest form."""
+    D, x, y, f, which = conv(a, b)
+    r = x + y if op == "+" else x - y
+    ch = [a, b][which] if which is not None else None
+    sn, sd = simp(r, D)
+    word = "Add" if op == "+" else "Subtract"
+    pt = (f"{D} is a multiple of {ch[-1]}, so change {fs_(ch)} to {ch[-2] * f}/{D}. " if ch else "") + \
+         f"The parts are the same size, so {word.lower()} the numerators: {x}/{D} {op} {y}/{D} = {r}/{D}." + \
+         (f" {r} and {D} can both be divided by {r // sn}: {r}/{D} = {sn}/{sd}." if (sn, sd) != (r, D) else "")
+    st = []
+    if ch:
+        st.append(f"Change {fs_(ch)} to {ch[-2] * f}/{D}: × {f} top and bottom.")
+    st.append(f"{word} the numerators: {x} {op} {y} = {r}. Keep {D}.")
+    if (sn, sd) != (r, D):
+        st.append(f"Simplify: ÷ {r // sn} top and bottom: {sn}/{sd}.")
+    else:
+        st.append(f"Check: {r}/{D} is in its simplest form.")
+    if you:
+        st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
+    wrong = f"{a[-2] + b[-2]}/{a[-1] + b[-1]}" if op == "+" else f"{abs(a[-2] - b[-2])}/{abs(a[-1] - b[-1]) or a[-1]}"
+    d = dict(intro=f"We find {fs_(a)} {op} {fs_(b)}.", point=pt, steps=st,
+             ell=(f"Frame: “I change {fs_(ch)} to {ch[-2] * f}/{D}. {x}/{D} {op} {y}/{D} = ___.”" if ch else "Frame: “The denominators are the same.”"),
+             tier2=f"Bars in {D} parts: shade {x}, then {'add' if op == '+' else 'cross out'} {y}.",
+             watch=f"{'Adding' if op == '+' else 'Subtracting'} the denominators too ({wrong}). Response: “The denominator names the size of the parts. It stays {D}.”",
+             tools=tools or [tools_fb(D, r if op == "+" else x), tools_fl(sorted({a[-1], b[-1]}))])
+    if you:
+        d["tell"] = kw.pop("tell", "“Make the denominators the same first. Then simplify.”")
+    d.update(kw)
+    return d
+
+
+def cmp_work(a, b, D=None, fs=36, conv_line=True):
+    """compare a and b: '2/3 = □/12   3/4 = □/12' then '2/3 ◯ 3/4' (D None: only the circle line)."""
+    lines = []
+    if D and conv_line:
+        items = []
+        for t in (a, b):
+            if t[-1] != D:
+                items += ([t, "=", (None, D)] if not items else ["   ", t, "=", (None, D)])
+        if items:
+            lines.append(xeq(items, fs=fs * 0.9))
+    lines.append(xeq([a, "o", b], fs=fs + 6))
+    return W(col(*lines, gap=8))
+
+
+def cmp_bars(a, b, D=None, unit=300, h=44, fs=30):
+    """two bars of the same length (cut into D parts when D is given, so the parts line up)."""
+    r1 = R(D, a[0] * D // a[1], fill=C1, lab=a) if D else R(a[1], a[0], fill=C1, lab=a)
+    r2 = R(D, b[0] * D // b[1], fill=C2, lab=b) if D else R(b[1], b[0], fill=C2, lab=b)
+    return fbars([r1, r2], unit=unit, h=h, fs=fs)
+
+
+def pcmp(a, b, D=None, bars=True, prompt="Write &lt;, &gt; or =.", split=True, **kw):
+    work = cmp_work(a, b, D)
+    d = dict(prompt=prompt)
+    if bars is True:
+        d["svg"] = stack(cmp_bars(a, b, D if split else None), work, gap=20)
+    elif bars:
+        d["svg"] = stack(bars, work, gap=20)
+    else:
+        d["svg"] = work
+    d.update(kw)
+    return d
+
+
+def sym(a, b):
+    va, vb = Fr(a[-2], a[-1]) if a[0] != "m" else val(a), Fr(b[-2], b[-1]) if b[0] != "m" else val(b)
+    return "&lt;" if va < vb else ("&gt;" if va > vb else "=")
+
+
+def symw(a, b):
+    va, vb = val(a), val(b)
+    return "less than" if va < vb else ("greater than" if va > vb else "equal to")
+
+
+def dbl(d1, d2, hi=1, w=520, fs=26, lab1="all", lab2="all", marks1=(), marks2=(), boxes1=False, boxes2=False):
+    """two number lines of the same length, one over the other, so equal points line up."""
+    return col(nline(d1, hi=hi, w=w, fs=fs, labels=lab1, marks=marks1, tick_boxes=boxes1),
+               nline(d2, hi=hi, w=w, fs=fs, labels=lab2, marks=marks2, tick_boxes=boxes2), gap=6)
+
+
+def coord(x, y, label, xmax=6, ymax=5, cell=34):
+    """warm-up: a point on a first-quadrant grid and '(□, □)' to write its coordinates."""
+    from defs._g5_coordinates import grid, pair
+    return col(grid(xmax, ymax, cell=cell, pts=[(x, y, label)]), pair(label, None, None, fs=30, bw=46), gap=8)
+
+
+def fl(d, hi=1, w=520, fs=28, k=None, box=True, lab=(), name=None, mixed=False, given=None):
+    """a fraction number line 0..hi in steps of 1/d: whole numbers labeled, fraction labels at the steps in lab,
+    tick k marked (orange dot and arrow) with a write-in fraction under it (box=True), or a given label (given=(n, d)).
+    name: a letter on the left (A, B) for a pair of lines. mixed=True writes labels past 1 as mixed numbers."""
+    n = d * hi
+    x0 = 30 + (40 if name else 0)
+    x1 = x0 + w
+    y = 34
+    body = f'<line x1="{x0 - 12}" y1="{y}" x2="{x1 + 12}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+    if name:
+        body += T(16, y + 10, name, fs + 2, "700", BLUE, "start")
+    st = w / n
+    for i in range(n + 1):
+        x = x0 + i * st
+        whole = i % d == 0
+        body += f'<line x1="{x:.1f}" y1="{y - (16 if whole else 11)}" x2="{x:.1f}" y2="{y + (16 if whole else 11)}" stroke="{INK}" stroke-width="{3 if whole else 2.2}"/>'
+        if i == k:
+            continue
+        if whole:
+            body += T(x, y + 28 + fs, str(i // d), fs + 4)
+        elif i in lab:
+            if mixed and i > d:
+                body += T(x - fs * 0.45, y + 22 + fs * 1.2, str(i // d), fs + 2) + _frac(x + fs * 0.35, y + 22 + fs * 1.1, i % d, d, fs * 0.85)
+            else:
+                body += _frac(x, y + 22 + fs * 1.1, i, d, fs)
+    if k is not None:
+        x = x0 + k * st
+        body += f'<circle cx="{x:.1f}" cy="{y}" r="9" fill="#f39c34" stroke="{INK}" stroke-width="1.5"/>'
+        if given:
+            body += _frac(x, y + 22 + fs * 1.1, given[0], given[1], fs)
+        elif box:
+            body += _frac(x, y + 26 + fs * 1.1, None, None, fs)
+    H = y + 26 + fs * 2.4 + 14
+    s = svg._svg(round(x1 + 30), round(H), body)
+    return W(s) if (k is not None and box and not given) else s
+
+
+def fl2(d1, d2, k1, k2, hi=1, w=520, fs=28, lab1=(), lab2=(), box1=True, box2=True, given1=None, given2=None):
+    """two lines of the same length (A over B): the same point marked on both."""
+    return col(fl(d1, hi, w, fs, k1, box1, lab1, "A", given=given1), fl(d2, hi, w, fs, k2, box2, lab2, "B", given=given2), gap=4)

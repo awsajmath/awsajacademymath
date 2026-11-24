@@ -245,4 +245,4 @@ for p, g in zip(L["exit"], [
         point="The landing number is the answer.", reveals="4. Students who circle 3 read the jumps, not the landing number.", ell="Read aloud: “Circle the answer.”",
         tier2="Read aloud; let them trace the jumps with a finger.", watch="Circling 3. Note it for tomorrow."),
 ]): p["guide"] = g
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

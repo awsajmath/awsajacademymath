@@ -42,6 +42,12 @@ def upgrade(L, extra, warm4, student_intro, warm_tier2, learn=None):
     L["warm_domains"] = [w["strand"] for w in warm4]
     L["student_intro"] = student_intro
     L["warm_guide"] = warm_guide([w["strand"] for w in warm4], warm_tier2)
+    g = L.get("guide")
+    if isinstance(g, dict):
+        g["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Read every box aloud. Rotate: "
+                        + ", ".join(w["strand"].lower() for w in warm4) + ".</p>")
+        if "Sheet" in g:
+            g["Sheet"] = g["Sheet"].replace("warm-up (one side)", "the 4 warm-up boxes")
     if learn:
         kw = dict(getattr(L.get("learn_guide"), "kw", {}) or {})
         kw.update(learn)

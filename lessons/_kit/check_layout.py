@@ -489,6 +489,29 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                     add('WARN', pi, S.label(anc, el), 'box-shape', f'write-in box in the picture {w:.0f} x {h:.0f} mm (want width 1.5 x height)')
             except Exception: pass
 
+    # ---- nothing crosses its cell's edge; operators as big as the digits (teacher, 24 Nov)
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            if 'cell' not in _cls(el) or S.first(el)[1] is not b: continue
+            x0, x1 = S.x(b), S.x(b) + S.w(b)
+            y1 = (b.border_box_y() + b.border_height()) / S.mm
+            worst = None
+            for x in S.leaves(b):
+                if any(str(a.tag).endswith('svg') for a in [getattr(x, 'element', None)] if a is not None) and 'Replaced' not in type(x).__name__: continue
+                lx0, lx1 = S.x(x), S.x(x) + S.w(x)
+                ly1 = (x.border_box_y() + x.border_height()) / S.mm
+                d = max(x0 - lx0, lx1 - x1, ly1 - y1)
+                if d > .5 and (worst is None or d > worst): worst = d
+            if worst: add('FAIL', pi, S.label(anc, el), 'overflow', f'part of the problem crosses its cell edge by {worst:.1f} mm')
+            for pa, a2 in P['boxes']:
+                if el not in a2 or 'ans' not in _cls(pa.element) or S.first(pa.element)[1] is not pa: continue
+                lv = [x for x in S.leaves(pa) if type(x).__name__ == 'TextBox']
+                dig = [x.style['font_size'] for x in lv if re.search(r'(?<![A-Za-z])\d', x.text or '')]
+                ops = [x.style['font_size'] for x in lv if re.fullmatch(r'\s*[+\u2212×÷=<>-]\s*', x.text or '')]
+                if dig and ops and min(ops) < .8 * max(dig):
+                    add('FAIL', pi, S.label(anc, el), 'num-size', f'operator {min(ops) / S.mm:.1f} mm beside {max(dig) / S.mm:.1f} mm digits (want at least 0.8 x)')
+
     # ---- every problem links to its own teacher wording and tools (player guide: LESSON.guideProblems[data-q])
     try:
         import render_html as _RH

@@ -1,0 +1,252 @@
+"""G2 · Hundreds (support block).
+Sources: WRM Y3 Autumn Block 1 Step 4 teaching slides, worksheet, answers, TA pre-teach and TA worksheet, true or
+false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 hundred flats and
+ten rods, labeled boxes and bags of 100, and big number tracks in 100s. Multiples of 100 only (no 253: that is Step 8)."""
+import svg
+from lessons import yes_no, _gd, coins_svg
+from defs._yb03 import eq, eqs, calc, picks, W, boxes, flats, rods, ntrack, shown, _w
+
+BAG = dict(label="100", w=78, h=60)
+
+
+def bags(n, per_row=5, color="#fde2a7"):
+    return boxes(n, "100", w=78, h=60, per_row=per_row, color=color)
+
+
+L = dict(
+    id="G2_Hundreds", warm_h=30, check_h=48,
+    tools=["flat", "rod", "pvchart", "numberline", "bundles"],
+    grade="Grade 2",
+    title="Hundreds",
+    ican="I can count in 100s and say how many tens are in a hundred.",
+    ccss="2.NBT.A.1",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 4",
+    warm_domains=["Subtract", "Money", "Time", "Word problems"],
+    prereq=[
+        dict(q=f'How many? Count in 10s.<div class="vis">{rods(4, s=8)}</div>' + eq("{B}"), a="40", slide="4 tens. How many? ___"),
+        dict(q="Find 10 more than 90." + eq("{B}"), a="100", slide="Find 10 more than 90. ___"),
+        dict(q=f'Count in 100s.<div class="vis">{flats(3, s=8)}</div>' + eq("{B}"), a="300", slide="Count the hundreds. ___"),
+    ],
+    intro=dict(
+        vocab=[("hundred", "10 tens, a flat (100)"), ("ten", "10 ones, a rod (10)"), ("thousand", "10 hundreds (1,000)")],
+        svg=svg.side_by_side(flats(1, s=11), rods(10, s=11, gap=4), gap=40),
+        rule="10 tens = 1 hundred. Count in 100s: 100, 200, 300 … 900, 1,000.",
+        stem="There are ___ tens in 100. There are ___ tens in ___.",
+    ),
+    ido=[
+        dict(prompt="What number is shown? Count in 100s.", svg=flats(5, s=9, per_row=3),
+             work=eq("{B}"), a="500 (5 hundreds)",
+             notes="DO: Touch each flat: '100, 200, 300, 400, 500.' SAY: 'Each flat is one hundred. 5 hundreds is 500.' Write 500 with 2 zeros: no tens, no ones."),
+        dict(prompt="How many tens are in 200?", svg=svg.side_by_side(flats(2, s=10), gap=10),
+             work=eqs("100 = {B} tens", "200 = {B} tens"), a="100 = 10 tens, 200 = 20 tens",
+             notes="DO: Count the ten-columns in one flat: 10. SAY: '10 tens make 1 hundred.' Second flat: 10 more tens. SAY: '10 tens and 10 tens is 20 tens. There are 20 tens in 200.'"),
+    ],
+    wedo=[
+        dict(prompt="Which shows 100? Circle A or B.",
+             svg=svg.stack(svg.side_by_side(svg._svg(34, 80, '<text x="4" y="52" font-family="Andika, sans-serif" font-size="30" font-weight="700">A</text>'), rods(10, s=8, gap=4), gap=6),
+                           svg.side_by_side(svg._svg(34, 80, '<text x="4" y="52" font-family="Andika, sans-serif" font-size="30" font-weight="700">B</text>'), rods(9, s=8, gap=4), gap=6), gap=14),
+             work=picks("A", "B"), a="A (10 tens = 100). B is 9 tens = 90.",
+             notes="ASK: 'Count the tens in A: 10, 20 … 100. In B?' (90.) SAY: '10 tens make 100. B needs 1 more ten.'"),
+        dict(wide=True, prompt="Count in 100s. Complete the track.", svg=ntrack(["100", "200", "", "400", "", "", "700"]),
+             work="", a="300, 500, 600",
+             notes="Choral count in 100s, finger on each box. ASK: 'What comes after 400? How do you know?' (100 more.)"),
+        dict(prompt="There are 100 pencils in each box. How many pencils?", svg=bags(4),
+             work=eq("{B} pencils"), a="400 pencils",
+             notes="Touch each box: '100, 200, 300, 400.' Partners say: 'There are 400 pencils. 4 hundreds.'"),
+        dict(prompt="Eva has 5 bags of 100 counters. Eva gets 2 more bags. How many counters now?",
+             svg=svg.stack(bags(5, color="#cfe6f7"), bags(2), gap=14),
+             work=eq("{B} counters"), a="700 counters (5 hundreds + 2 hundreds = 7 hundreds)",
+             notes="SAY: '5 hundreds and 2 more hundreds.' ASK: 'How many hundreds now?' (7.) 'So how many counters?' (700.)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="There are 100 balloons in each bag. How many balloons?", svg=bags(6, per_row=3),
+             work=eq("{B} balloons"), a="600 balloons"),
+        dict(stars=1, prompt="What number is shown?", svg=flats(3, s=9), work=eq("{B}"), a="300"),
+        dict(stars=1, wide=True, prompt="Count in 100s. Complete the track.", svg=ntrack(["200", "300", "", "", "600", ""]),
+             work="", a="400, 500, 700"),
+        dict(stars=2, wide=True, prompt="Count back in 100s. Complete the track.", svg=ntrack(["900", "", "700", "", "500"]),
+             work="", a="800, 600"),
+        dict(stars=2, prompt="Complete.", svg=flats(3, s=9), work=eq("300 = {B} tens"), a="30"),
+        dict(stars=2, prompt="Rosie counts in 100s from 0. Circle the numbers Rosie says.",
+             work=picks("500", "50", "900") + picks("99", "1,000", "10"), a="500, 900, 1,000"),
+        dict(stars=3, prompt="Amir needs 700 counters. Amir has 400. There are 100 in each bag. Find how many more bags Amir needs.",
+             svg=bags(4, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
+        dict(stars=3, wide=True, prompt="Tiny says, “I made ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
+             work=eq("10 hundreds = {B}"), a="1,000"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Complete.", work=eqs("100 = {B} tens", "600 = {B} tens"), a="10 · 60"),
+        dict(wide=True, prompt="Mo counts: 8 hundred, 9 hundred, 10 hundred. What should Mo say last?",
+             svg=svg.speech("Mo", "8 hundred, 9 hundred, 10 hundred.", 330), work=eq("Mo should say {B}."), a="1,000"),
+    ],
+)
+
+L["warm4"] = [
+    W(calc("13 − 5"), "8", "13 − 5 = ___", "Subtract", "fluency", calc=True),
+    W(f'Count the money.<div class="vis">{coins_svg([25, 10, 5, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "41 dirhams",
+      "Count the money: 25 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", "Money", "last term"),
+    W(f'Write the time.<div class="vis">{svg.clock(7, 30)}</div>' + picks("7 o’clock", "half past 7"), "half past 7",
+      "Write the time. 7 o’clock or half past 7?", "Time", "last month"),
+    W(f'Noor has 26 stickers. Noor gives away 9. Find how many are left.<div class="vis">{svg.bar_model([(17, "?"), 9], whole=26, unit=9)}</div>' + eq("{B} stickers"),
+      "17 stickers (26 − 9 = 17)", "Noor has 26 stickers. Noor gives away 9. How many are left?", "Word problems", "last week"),
+]
+L["student_intro"] = "In this lesson we will count in 100s. We will find how many tens are in a hundred."
+
+# ---------- Guide D (Y3 Aut B1 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 4 · Hundreds"
+L["guide_url"] = "https://drive.google.com/file/d/1rjL2d3uQ4cQeLmg6HSlqVEzY6DWBKJmd/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>10 tens make 1 hundred, so we can count hundreds as single units: “There are ___ tens in 100 and ___ hundreds in ___. So there are ___ tens in ___.”</p>
+<div class="dnm"><b>Do not miss:</b> one flat is one hundred (not “1”), and 10 hundreds = 1 thousand.</div>
+<h4>Key model</h4><p>Base 10 hundred flat (10 tens inside it) and boxes or bags of 100.</p>
+<h4>Avoid</h4><p>Numbers with tens and ones (253): that is Step 8. Dropping zeros (6 for 600).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, money, time, word problems.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Tens as a unit: 4 tens = 40.</li><li>10 more than 90.</li><li>Count flats in 100s.</li></ul>
+<div class="dnm"><b>Gate:</b> students must count in 10s to 100 first. If not, run the TA pre-teach: count forward and back in 10s on a number track, then chant 100s with flats.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundred</b> = 10 tens, a flat (100)</li><li><b>ten</b> = 10 ones, a rod (10)</li><li><b>thousand</b> = 10 hundreds (1,000)</li></ul>
+<h4>Teacher words</h4><ul><li>“This is one hundred flat. How much is it worth?”</li><li>“How many tens are in 100? In 200?”</li><li>“What comes after 500? After 900?”</li></ul>
+<h4>Routine</h4><p>See it (flat), count the tens, say “10 tens = 1 hundred”, write the number. Choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Put 10 rods beside 1 flat: same amount.</li><li>Count flats in 100s.</li><li>Count the tens in 100, then in 200.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counting a flat as 1:</b> “Is this a ten or a hundred? Count the tens.”</li><li><b>Writing 5 for 500:</b> “5 hundreds, 0 tens, 0 ones.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A touches each flat or box, partner B counts in 100s; swap.</p>
+<h4>Watch for</h4><ul><li><b>9 rods called 100:</b> count the tens.</li><li><b>Track: 400, 410:</b> “We add 100 each time.”</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Flats and rods on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: count in 100s, tens in a hundred, ten hundreds is 1,000. Leave Amir's bags until counting in 100s is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 tens in 100, 60 tens in 600. Shows: tens in a hundred.</li><li>Mo should say 1,000. Shows: 10 hundreds is renamed 1 thousand.</li></ul>
+<h4>Show call</h4><p>Show 1 flat beside 10 rods. “Are these equal? How do you know? How many tens in the flat?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“There are ___ tens in 100.” “There are ___ hundreds in ___.” “10 hundreds is equal to 1 thousand.”</p><h4>Support</h4><p>Base 10 flats and rods; a place value chart with a Hundreds column.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have play dirham coins (1, 5, 10, 25, 50 dh), a clock and a bar model card on the table.")
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: hundred, ten, thousand.",
+    point="A flat is 10 rods joined, so 10 tens = 1 hundred. We count the flat as one unit: one hundred.",
+    ell="Pre-teach 3 words only. Hold up a rod: “ten”. Hold up a flat: “hundred”. Students point and say.",
+    student="“There are 10 tens in 100.” Rehearse: choral, partner, on your own.",
+    tier2="Model first: lay 10 real rods on top of a flat so students see they match.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count 4 tens.", steps=["Touch each rod.", "Count in 10s: 10, 20, 30, 40.", "Write 40."],
+        tools=[{"k": "bundles", "tens": 4, "ones": 0}],
+        point="A ten is one unit worth 10.", say="“4 tens. Count in 10s.”",
+        ell="Frame: “4 tens is ___.”", tier2="Count real rods in 10s.",
+        watch="Writing 4. Response: “4 tens, not 4 ones. Count in 10s.”",
+        stuck="Gate: if counting in 10s is not secure, run the TA pre-teach first."),
+    _gd(intro="In this problem we find 10 more than 90.", steps=["Show 9 rods.", "Add 1 more rod.", "Count: 10 tens is 100."],
+        tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[90, 100, "+10"]]}],
+        point="10 more than 90 is 100: 10 tens.", say="“After 90 comes?”",
+        ell="Frame: “10 more than 90 is ___.”", tier2="Count in 10s on a number track.",
+        watch="Writing 91. Response: “10 more, not 1 more.”"),
+    _gd(intro="In this problem we count hundreds.", steps=["Touch each flat.", "Say 100, 200, 300.", "Write 300."],
+        tools=[{"k": "pvchart", "digits": 300}],
+        point="Count flats in 100s.", say="“Each flat is one hundred.”",
+        ell="Frame: “There are ___ hundreds.”", tier2="Touch and count each flat.",
+        watch="Writing 3. Response: “3 hundreds. What is the number?”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we count hundred flats.",
+        steps=["Touch each flat.", "Count in 100s: 100, 200, 300, 400, 500.", "Write 500. Say “5 hundreds is 500.”"],
+        tools=[{"k": "pvchart", "digits": 500}, {"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "ends", "jumps": [[0, 100, "+100"], [100, 200, "+100"], [200, 300, "+100"], [300, 400, "+100"], [400, 500, "+100"]]}],
+        point="Each flat is one hundred, so we count flats in 100s.", say="“This is one hundred. How much are 5 of them?”",
+        student="“There are 5 hundreds. The number is 500.”",
+        ell="Point to each flat: “one hundred, two hundred …” Students echo.",
+        tier2="Give real flats to touch and count.",
+        watch="Writing 5. Response: “5 hundreds, 0 tens, 0 ones. Write 500.”"),
+    _gd(intro="In this problem we find the tens in 100 and in 200.",
+        steps=["Count the tens in one flat: 10.", "Say: 10 tens = 1 hundred.", "Count the tens in 2 flats: 20.", "Write 100 = 10 tens and 200 = 20 tens."],
+        tools=[{"k": "bundles", "tens": 20, "ones": 0}, {"k": "pvchart", "digits": 200}],
+        point="A flat is 10 tens, so 2 flats are 20 tens.", say="“How many tens in 100? In 200?”",
+        student="“There are 20 tens in 200.”",
+        ell="Frame: “There are ___ tens in ___.”", tier2="Lay 10 rods on each flat. Count the rods.",
+        watch="Saying 2 tens in 200. Response: “2 hundreds. Each hundred is 10 tens.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the picture that shows 100.",
+        steps=["Count the rods in A in 10s.", "Count the rods in B in 10s.", "10 tens is 100. Circle A."],
+        tools=[{"k": "bundles", "tens": 10, "ones": 0}],
+        point="100 is exactly 10 tens.", say="“Count the tens. Is it 10 tens?”",
+        student="“A shows 100. 10 tens make 100.”",
+        ell="Frame: “A has ___ tens.”", tier2="Lay real rods on the picture.",
+        watch="Circling B. Response: “Count B in 10s: 90. Is that 100?”"),
+    _gd(intro="In this problem we count in 100s along a track.",
+        steps=["Put your finger on 100.", "Add 100 for each box.", "Write 300, 500, 600."],
+        tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [100, 200, 400, 700]}],
+        point="Each step is 1 more hundred.", say="“What comes after 400?”",
+        ell="Count aloud together, pointing to each box.", tier2="Put a flat on each box as you count.",
+        watch="Writing 410 after 400. Response: “We add 100, not 10.”"),
+    _gd(intro="In this problem we count boxes of 100 pencils.",
+        steps=["Touch each box.", "Count in 100s: 100, 200, 300, 400.", "Write 400."],
+        tools=[{"k": "pvchart", "digits": 400}],
+        point="A box of 100 is one hundred, like a flat.", say="“How many hundreds?”",
+        student="“There are 400 pencils.”",
+        ell="Pre-teach “box” and “pencil”. Frame: “There are ___ pencils.”", tier2="Count on fingers in 100s.",
+        watch="Writing 4. Response: “4 boxes of 100. How many pencils?”"),
+    _gd(intro="In this problem Eva gets 2 more bags of 100.",
+        steps=["Eva has 5 hundreds.", "2 more hundreds.", "5 hundreds + 2 hundreds = 7 hundreds.", "Write 700."],
+        tools=[{"k": "pvchart", "digits": 500}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [500, 200], "answer": 700}],
+        point="Add hundreds like ones: 5 + 2 = 7, so 5 hundreds + 2 hundreds = 7 hundreds.", say="“How many hundreds now?”",
+        student="“Eva has 700 counters.”",
+        ell="Frame: “5 hundreds and 2 hundreds is ___ hundreds.”", tier2="Use flats for the bags.",
+        watch="Writing 7. Response: “7 bags of 100. How many counters?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we count bags of 100 balloons.", steps=["Touch each bag.", "Count in 100s.", "Write 600."],
+        tools=[{"k": "pvchart", "digits": 600}],
+        point="Count bags of 100 in 100s.", tell="“Each bag is 100, not 1.”",
+        ell="Frame: “There are ___ balloons.”", tier2="Touch each bag and say the count.",
+        watch="Writing 6. Response: “6 bags of 100. Count in 100s.”"),
+    _gd(intro="In this problem we count hundred flats.", steps=["Touch each flat.", "Count 100, 200, 300.", "Write 300."],
+        tools=[{"k": "pvchart", "digits": 300}],
+        point="Each flat is 100.", tell="“Write 2 zeros: 0 tens, 0 ones.”",
+        ell="Frame: “The number is ___.”", tier2="Use real flats.",
+        watch="Writing 3. Response: “3 hundreds is 300.”"),
+    _gd(intro="In this problem we count on in 100s.", steps=["Read 200, 300.", "Add 100: 400, 500.", "Check: 500 and 100 more is 600.", "Write 700."],
+        tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [200, 300, 600]}],
+        point="Count on in 100s.", tell="“Use the 600 to check.”",
+        ell="Count aloud, pointing to each box.", tier2="Give a 100s number line to copy from.",
+        watch="Writing 310. Response: “Add 100, not 10.”"),
+    _gd(intro="In this problem we count back in 100s.", steps=["Read 900.", "Take away 100: 800.", "Check: 700.", "Take away 100: 600."],
+        tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": [500, 700, 900]}],
+        point="★★ Count back in 100s.", tell="“The numbers get smaller. Take away 100 each time.”",
+        ell="Frame: “100 less than 900 is ___.”", tier2="Take away one flat at a time.",
+        watch="Writing 1,000 after 900. Response: “We count back. 100 less.”"),
+    _gd(intro="In this problem we find the tens in 300.", steps=["1 hundred is 10 tens.", "3 hundreds is 10 + 10 + 10 tens.", "Write 30."],
+        tools=[{"k": "bundles", "tens": 30, "ones": 0}],
+        point="★★ Each hundred is 10 tens, so 3 hundreds is 30 tens.", tell="“Count the tens in each flat: 10.”",
+        ell="Frame: “There are ___ tens in 300.”", tier2="Count the ten-columns on each flat: 10, 20, 30.",
+        watch="Writing 3. Response: “3 hundreds. How many tens in each?”"),
+    _gd(intro="In this problem we circle the numbers we say when we count in 100s.",
+        steps=["Count in 100s from 0: 100, 200 … 1,000.", "Circle each number you say.", "50, 99 and 10 are not in the count."],
+        tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
+        point="★★ Multiples of 100 end in 00.", tell="“Say the count. Circle only the numbers you say.”",
+        ell="Pre-teach “circle”. Frame: “Rosie says ___.”", tier2="Count on a 100s number line and match.",
+        watch="Circling 50 or 10. Response: “Do we say 50 when we count in 100s?”"),
+    _gd(intro="In this problem Amir needs 700 counters. Amir has 400.",
+        steps=["Amir has 4 hundreds.", "Amir needs 7 hundreds.", "Count on: 500, 600, 700.", "That is 3 more bags."],
+        tools=[{"k": "barmodel", "mode": "partwhole", "whole": 700, "parts": [400, "?"], "answer": 300}],
+        point="★★★ 4 hundreds and 3 hundreds make 7 hundreds.", tell="“Count on in 100s from 400 to 700.”",
+        ell="Pre-teach “need” and “more”. Frame: “Amir needs ___ more bags.”", tier2="Use flats: 4 out, add flats to 7.",
+        watch="Writing 300 bags. Response: “Each bag is 100. How many bags?”",
+        reveals="Uses hundreds as units. Skip if overloaded."),
+    _gd(intro="In this problem we write ten hundreds another way.",
+        steps=["Count the flats in 100s: 100 … 1,000.", "10 hundreds is 1 thousand.", "Write 1,000."],
+        tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}],
+        point="★★★ 10 hundreds = 1 thousand.", tell="“After 900 comes 1,000.”",
+        ell="Frame: “10 hundreds is equal to 1 thousand.”", tier2="Count the flats together.",
+        watch="Writing 10,000 or 100. Response: “Count in 100s: 900, then?”",
+        reveals="Renames 10 hundreds. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we find the tens in 100 and in 600.", steps=["100 is 10 tens.", "600 is 6 hundreds: 60 tens."],
+        tools=[{"k": "bundles", "tens": 60, "ones": 0}],
+        point="Tens in a multiple of 100.", ell="Read both sentences aloud.", tier2="Allow flats.",
+        watch="Writing 6 tens in 600. Response: “Each hundred is 10 tens.”",
+        reveals="Unitizes a hundred as 10 tens."),
+    _gd(intro="In this problem we fix Mo's last number.", steps=["After 900 comes 1,000.", "Write 1,000."],
+        tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
+        point="10 hundreds is 1 thousand.", ell="Frame: “Mo should say ___.”", tier2="Count on a 100s line.",
+        watch="Writing 10 hundred. Response: “10 hundreds has a new name.”",
+        reveals="Renames 10 hundreds as 1 thousand."),
+]): p["guide"] = g

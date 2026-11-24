@@ -871,9 +871,24 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
-            long_ = nb and ' ' in txt.strip() and (',' not in txt or avail >= 150) and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
+            long_ = nb and ' ' in txt.strip() and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
+                if long_ and len(re.findall(r'[A-Za-z]{2,}', txt)) < 3 and re.search(r'\s=\s', u):
+                    # a number sentence that will not fit: the sum on one line, "= [ ]" centered on the line under it
+                    k = u.rindex(' = ') if ' = ' in u else u.rindex('= ')
+                    left, right = u[:k].strip(), u[k:].strip()
+                    if 1.12 * _em(_text(_BOXT.sub(' ', left))) * FD > avail * .9:   # even the sum is too wide: break it at its signs
+                        lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)
+                        u = f'<span>{lw}</span> <span class="nw">{right}</span>'
+                        w = max([_em(x) for x in _text(lw).replace('&nbsp;', '~').split()] + [_em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right))])
+                    else:
+                        u = f'<span class="nw">{left}</span> <span class="nw">{right}</span>'
+                        w = max(_em(_text(_BOXT.sub(' ', left))), _em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right)))
+                    out.append(f'<span class="u wd ns">{u}</span>'); widest = max(widest, w); total += w + .8
+                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw))
+                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw))
+                    continue
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
                     u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
                     u = re.sub(r'(\d)\s+([=+\u2212×÷<>])', '\\1&nbsp;\\2', u)
@@ -895,7 +910,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.12 * (t * g + n * (max(b * g, floor_w) + .3 * g)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+            return max([1.2 * t * g + 1.06 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .9                                                # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
@@ -915,7 +930,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
-            dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*)(?![\dA-Za-z])', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
+            dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)
             out2, mode = [], None
             for x in parts_:

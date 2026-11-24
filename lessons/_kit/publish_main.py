@@ -12,6 +12,8 @@ since the last run is checked again.
    and its folder, so a re-run only re-checks lessons that changed):
      audit       every problem's guide has ELL access / Tier 2 access / Watch for; You Do also How to do it / Tell students
      layout      check_layout.py on the lesson: 0 FAIL
+     contain     every box inside a problem cell stays within the cell's right and bottom border (our own measure on
+                 the same WeasyPrint render check_layout makes; until the renderer fix lands)
      fraction    no slash fraction ("4/6") in visible text: slides page (index.html text + LESSON strings),
                  sheet.pdf and extra.pdf text (URLs and file paths ignored). Fractions are always stacked.
 3. Publish PASS lessons to the main worktree (/home/user/main-wt, branch main): lessons/<slug>/ (mirrored),
@@ -30,7 +32,7 @@ DRAFT = os.path.abspath(os.path.join(KIT, '..', '..'))       # drafts working tr
 MAIN = '/home/user/main-wt'
 CACHE = os.path.join(KIT, 'handoff', 'team', 'publish_cache.json')
 PW = '/opt/node-tools/node_modules/playwright'
-GATE_VERSION = 2                                             # bump when the gate changes: every lesson is re-checked
+GATE_VERSION = 3                                             # bump when the gate changes: every lesson is re-checked
 TRAILER = ('Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n'
            'Claude-Session: https://claude.ai/code/session_0155K6GKFMbwnHerygqq1bUz')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
@@ -92,10 +94,59 @@ def audit(L):
     return miss
 
 
+TOL_MM = 0.6                                                  # rounding slack before an edge counts as sticking out
+
+
+def contain(RW, doc):
+    """Our own gate (until the renderer fix): every box inside a problem cell (.cell) keeps its right and bottom
+    border edge within the cell's border box. One finding per cell: the worst overshoot."""
+    mm = RW.PX_PER_MM; out = []
+    def inner(b):
+        for c in getattr(b, 'children', None) or []:
+            yield c; yield from inner(c)
+    for pi, pg in enumerate(doc.pages):
+        for b, anc in RW._walk(pg._page_box):
+            el = getattr(b, 'element', None)
+            if el is None or 'cell' not in (el.get('class') or '').split() or not hasattr(b, 'border_height'): continue
+            if anc and anc[-1] is el: continue                   # a child box of the same element (not the cell box)
+            cr, cb = b.border_box_x() + b.border_width(), b.border_box_y() + b.border_height()
+            worst = None
+            for c in inner(b):
+                if not hasattr(c, 'border_width') or type(c).__name__ in ('LineBox',): continue
+                if type(c).__name__ == 'TextBox':
+                    t = getattr(c, 'text', '') or ''
+                    if not t.strip(): continue
+                w = c.border_width(); h = c.border_height()
+                if w <= 0 or h <= 0: continue
+                dr = (c.border_box_x() + w - cr) / mm; db = (c.border_box_y() + h - cb) / mm
+                d = max(dr, db)
+                if d > TOL_MM and (worst is None or d > worst[0]):
+                    ce = getattr(c, 'element', None)
+                    worst = (d, 'right' if dr >= db else 'bottom', (ce.get('class') if ce is not None else '') or ce.tag if ce is not None else type(c).__name__)
+            if worst:
+                q = el.get('data-q') or ''
+                out.append({'level': 'FAIL', 'page': pi + 1, 'label': q, 'rule': 'contain',
+                            'msg': f'{worst[2]} sticks out {worst[0]:.1f} mm past the {worst[1]} edge of its cell'})
+    return out
+
+
+def layout_worker(lid, jp):
+    """check_layout's run_one for one lesson, with contain() added to every sheet it checks (same render, no second pass)."""
+    import warnings, logging
+    warnings.filterwarnings('ignore'); logging.getLogger('weasyprint').setLevel(logging.ERROR)
+    import check_layout as CL
+    orig = CL.check_sheet
+    def wrapped(L, RW, R2, doc, rep, html, extra=False):
+        F = orig(L, RW, R2, doc, rep, html, extra=extra)
+        return F + contain(RW, doc)
+    CL.check_sheet = wrapped
+    json.dump([CL.run_one((lid, None))], open(jp, 'w'), ensure_ascii=False, default=str)
+
+
 def layout(lid):
     fd, jp = tempfile.mkstemp(suffix='.json'); os.close(fd)
     try:
-        r = sh([sys.executable, 'check_layout.py', lid, '-j', '1', '--json', jp], cwd=KIT, check=False, timeout=900)
+        r = sh([sys.executable, os.path.abspath(__file__), '--layout-worker', lid, jp], cwd=KIT, check=False, timeout=900)
         try:
             res = json.load(open(jp))[0]
         except Exception:
@@ -347,4 +398,6 @@ def main(argv):
 
 
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['--layout-worker']:
+        layout_worker(sys.argv[2], sys.argv[3]); sys.exit(0)
     sys.exit(main(sys.argv[1:]))

@@ -4,7 +4,10 @@ TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redr
 a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of sweets."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wtowers
-from lessons import SBOX, choices, yes_no, _gd
+from lessons import SBOX, choices, yes_no
+from defs._yb18 import gd as _gd, upgrade, nc, big, wq, Wm, nl20, pattern
+from defs._yb01 import take_row
+from defs._k_w09 import tfn
 from defs._k_w09 import trk
 from defs._w07_k import frames20, named, line20, cmpc, jars, pencils, objs, fr, frs, pick, PHRASES
 
@@ -30,7 +33,7 @@ L = dict(
              high=dict(q=f'Circle the <b>shortest</b> pencil.<div class="vis">{pencils(170, 230, 110)}</div>', a="the bottom pencil", slide="Circle the shortest pencil.")),
     ],
     prereq=[
-        dict(q=f'What number?<div class="vis">{frames20(16, cell=20)}</div><p class="big">{SBOX}</p>', a="16", slide="What number is on the ten frames?"),
+        dict(q=f'What number?<div class="vis">{nc(frames20(16, cell=20))}</div><p class="big">{SBOX}</p>', a="16", slide="What number is on the ten frames?"),
         dict(q=f'Circle the tower with <b>more</b> cubes.<div class="vis">{wtowers(3, 8)}</div>', a="the 2nd tower (8 cubes)", slide="Which tower has more cubes?"),
         dict(q=f'Circle the <b>bigger</b> number.{choices([6, 9])}', a="9", slide="Which is bigger: 6 or 9?"),
     ],
@@ -41,46 +44,46 @@ L = dict(
         stem="___ is greater than ___. ___ is less than ___.",
     ),
     ido=[
-        dict(prompt="Sam and Max made numbers. Who made the greater number?", svg=named([("Sam", 17), ("Max", 13)], cell=28),
+        dict(prompt="Sam and Max made numbers. Who made the greater number?", svg=nc(named([("Sam", 17), ("Max", 13)], cell=28)),
              work=frs("Sam has {S}. Max has {S}.", "{S} is greater than {S}."), a="Sam 17, Max 13. 17 is greater than 13. Sam.",
              notes="SAY: 'One full ten and 7 more: 17. One full ten and 3 more: 13.' Both have a ten, so look at the ones: 7 is more than 3. '17 is greater than 13.'"),
         dict(prompt="Circle 13 and 19 on the number line.", svg=line20(ring=()),
              work=frs(f"13 is {LR('less', 'greater')} than 19.", f"19 is {LR('less', 'greater')} than 13."),
              a="13 is less than 19. 19 is greater than 13.",
              notes="DO: Circle 13, then 19. ASK: 'Which is further along?' (19). SAY: 'Further along is greater. 19 is greater than 13. 13 is less than 19.'"),
-        dict(prompt="Write &lt;, &gt; or =.", svg=cmpc((15, 11), (20, 20)), a="15 > 11 · 20 = 20",
+        dict(prompt="Write &lt;, &gt; or =.", work=big("15 {B} 11") + big("20 {B} 20"), a="15 > 11 · 20 = 20",
              notes="SAY the words first: '15 is greater than 11.' Then the symbol: 'The open side faces the greater number.' Write >. '20 is equal to 20': write =."),
     ],
     wedo=[
-        dict(prompt="Circle the words that fit.", svg=named([("18", 18), ("10", 10)], cell=24),
+        dict(prompt="Circle the words that fit.", svg=nc(named([("18", 18), ("10", 10)], cell=24)),
              work=fr("18 is " + PHRASES + " 10."), a="18 is greater than 10.",
              notes="ASK: 'How many tens in 18? In 10?' Both have 1 ten. 18 has 8 more ones. Partners say: '18 is greater than 10.'"),
         dict(prompt="Circle the words that fit.", work=fr("Twenty is " + PHRASES + " 20."), a="Twenty is equal to 20.",
              notes="ASK: 'What number is twenty?' Write 20 under the word. SAY: 'They are the same number. Twenty is equal to 20.'"),
-        dict(prompt="Write &lt; or &gt;.", svg=cmpc((14, 9), (19, 20)), a="14 > 9 · 19 < 20",
+        dict(prompt="Write &lt; or &gt;.", work=big("14 {B} 9") + big("19 {B} 20"), a="14 > 9 · 19 < 20",
              notes="Partners: A says the sentence ('14 is greater than 9'), B writes the symbol. Swap for 19 and 20. Use the number line: 20 is further along."),
         dict(prompt="Jar B has more sweets than jar A. Jar B has fewer sweets than jar C. How many sweets could be in jar B?",
              svg=jars([12, "?", 17]), work=fr("Jar B could have {B} sweets."), a="13, 14, 15 or 16 (any one)",
              notes="ASK: 'More than 12 and fewer than 17: what numbers are between?' Find 12 and 17 on the line. Point to 13, 14, 15, 16. Any one is right."),
     ],
     youdo=[
-        dict(stars=1, prompt="What numbers did Ali and Noor make? Who made the greater number?", svg=named([("Ali", 11), ("Noor", 18)], cell=24),
+        dict(stars=1, prompt="What numbers did Ali and Noor make? Who made the greater number?", svg=nc(named([("Ali", 11), ("Noor", 18)], cell=24)),
              work=fr("Ali {S} Noor {S}") + fr(pick("Ali", "Noor")), a="Ali 11, Noor 18. Noor made the greater number."),
         dict(stars=1, prompt="Circle the <b>greater</b> number. Use the number line.", svg=line20(write=False, unit=30, fs=19),
              work=choices([12, 19]), a="19"),
-        dict(stars=1, prompt="Circle the <b>smaller</b> number.", svg=named([("16", 16), ("8", 8)], cell=22),
+        dict(stars=1, prompt="Circle the <b>smaller</b> number.", svg=nc(named([("16", 16), ("8", 8)], cell=22)),
              work=choices([16, 8]), a="8"),
-        dict(stars=2, prompt="Circle the words that fit.", svg=frames20(13, cell=24),
+        dict(stars=2, prompt="Circle the words that fit.", svg=nc(frames20(13, cell=24)),
              work=fr("1 ten and 3 ones is " + PHRASES + " 14."), a="1 ten and 3 ones (13) is less than 14."),
-        dict(stars=2, prompt="Write &lt; or &gt;.", svg=cmpc((9, 11), (12, 5)), a="9 < 11 · 12 > 5"),
+        dict(stars=2, prompt="Write &lt; or &gt;.", work=big("9 {B} 11") + big("12 {B} 5"), a="9 < 11 · 12 > 5"),
         dict(stars=2, prompt="Circle the <b>greatest</b> number.", work=choices(["fifteen", "9", "twenty", "10"]), a="twenty (20)"),
         dict(stars=3, prompt="Write a number that makes each one true.", work=frs("17 is greater than {B}.", "{B} is less than 13."),
              a="Any number less than 17, e.g. 15. Any number less than 13, e.g. 10."),
-        dict(stars=3, prompt="Tiny says: “8 is greater than 14, because 8 is greater than 4.” Is Tiny right?", svg=named([("8", 8), ("14", 14)], cell=22),
+        dict(stars=3, prompt="Tiny says: “8 is greater than 14, because 8 is greater than 4.” Is Tiny right?", svg=nc(named([("8", 8), ("14", 14)], cell=22)),
              work=yes_no() + fr(f"14 is {LR('greater', 'less')} than 8."), a="No. 14 has a ten and 8 has no ten. 14 is greater than 8."),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt; or &gt;: 15 ○ 13.", svg=cmpc((15, 13)), work="", a="15 > 13"),
+        dict(wide=True, prompt="Write &lt; or &gt;.", work=big("15 {B} 13"), a="15 > 13"),
         dict(wide=True, prompt="Circle the words that fit: 12 is ___ 15.", work=fr("12 is " + PHRASES + " 15."), a="12 is less than 15."),
     ],
 )
@@ -174,3 +177,59 @@ for p, g in zip(L["exit"], [
     _gd(point="Use the comparison words.", reveals="Less than.", ell="Read the three phrases aloud.",
         tier2="Read aloud; point to 12 and 15 on the line.", watch="Circling greater than. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb18 (24 Nov): spaced 4-box warm-up, student line, intro / steps / tools on every note ----------
+WARM4 = [
+    Wm(wq("How many counters?", nc(tfn(8, cell=40)), "{B}"), "8", "How many counters?", "Counting", "fluency"),
+    Wm(wq("What comes next? Draw it.", pattern(["circle", "square", "circle", "square", "circle"])), "a square",
+       "What comes next in the pattern? Draw it.", "Pattern", "last term"),
+    Wm(wq("9 counters. Take 1 away. How many now?", take_row(9, 1, s=34, gap=8, per=5), "{B}"), "8",
+       "9 counters. Take 1 away. How many now?", "1 less", "last month"),
+    Wm(wq("Write the missing number.", nl20(blank=16, lo=10, hi=20, unit=42, fs=26)), "16", "Write the missing number on the number line.",
+       "Number line", "last week"),
+]
+TF20 = lambda a, b=None: {"k": "tenframe", "count": a, "frames": 2} if b is None else {"k": "tenframe", "count": a, "frames": 2, "count2": b}
+NL = lambda *m: {"k": "numberline", "from": 0, "to": 20, "marks": list(m)}
+CMP = lambda a, b: {"k": "compare", "a": a, "b": b}
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we read a number on 2 ten frames.", steps=["The full frame is 10.", "Count on: 11, 12 ... 16.", "Write 16."], tools=[TF20(16)]),
+        dict(intro="In this problem we find the tower with more cubes.", steps=["Count each tower: 3 and 8.", "8 is more.", "Circle the 8 tower."], tools=[CMP(3, 8)]),
+        dict(intro="In this problem we find the bigger number.", steps=["Find 6 and 9 on a number track.", "9 comes later.", "Circle 9."],
+             tools=[{"k": "numbertrack", "from": 0, "to": 10}]),
+    ],
+    "ido": [
+        dict(intro="In this problem Sam and Max make numbers on ten frames.", steps=["Count Sam's frames: 10 and 7 more is 17.", "Count Max's frames: 13.",
+             "Same ten. Compare the ones: 7 is more than 3.", "Say: “17 is greater than 13.”"], tools=[TF20(17), TF20(13)],
+             point="Both numbers have 1 ten, so we compare the ones: 7 ones is more than 3 ones, so 17 is greater."),
+        dict(intro="In this problem we find 13 and 19 on the number line.", steps=["Circle 13.", "Circle 19.", "19 is further along.", "Circle less, then greater."],
+             tools=[NL(13, 19)], point="On a number line the numbers get greater as we go along, so the number further along is greater."),
+        dict(intro="In this problem we write the sign.", steps=["Say: “15 is greater than 11.”", "Write &gt;: the open side faces 15.", "Say: “20 is equal to 20.”", "Write =."],
+             tools=[CMP(15, 11), CMP(20, 20)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we compare 18 and 10.", steps=["Count each: 18 and 10.", "Both have 1 ten. 18 has 8 more ones.", "Circle greater than."], tools=[TF20(18), CMP(18, 10)]),
+        dict(intro="In this problem we compare a word and a number.", steps=["Read twenty: 20.", "20 and 20 are the same.", "Circle equal to."], tools=[{"k": "numcards", "from": 10, "to": 20}]),
+        dict(intro="In this problem we write &lt; or &gt; for 2 pairs.", steps=["Say: “14 is greater than 9.” Write &gt;.", "Say: “19 is less than 20.” Write &lt;."], tools=[CMP(14, 9), CMP(19, 20)]),
+        dict(intro="In this problem we find a number between 12 and 17.", steps=["Find 12 and 17 on the line.", "Read the numbers between: 13, 14, 15, 16.", "Write one of them."],
+             tools=[NL(12, 17)], point="Jar B has more than 12 and fewer than 17, so its number is between 12 and 17 on the line."),
+    ],
+    "youdo": [
+        dict(intro="In this problem Ali and Noor make numbers.", tools=[TF20(11), TF20(18)]),
+        dict(intro="In this problem we find the greater number on the line.", tools=[NL(12, 19)]),
+        dict(intro="In this problem we find the smaller number.", tools=[TF20(16), TF20(8)]),
+        dict(intro="In this problem we compare 1 ten and 3 ones with 14.", tools=[TF20(13), CMP(13, 14)]),
+        dict(intro="In this problem we write &lt; or &gt; for 2 pairs.", tools=[CMP(9, 11), CMP(12, 5)]),
+        dict(intro="In this problem we find the greatest number.", tools=[{"k": "numberline", "from": 0, "to": 20, "marks": [15, 9, 20, 10]}]),
+        dict(intro="In this problem we write numbers that make it true.", tools=[NL(17, 13)]),
+        dict(intro="In this problem we check Tiny's idea about 8 and 14.", tools=[TF20(8), TF20(14)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we compare 15 and 13.", steps=["Say: “15 is greater than 13.”", "Write &gt;."]),
+        dict(intro="In this problem we compare 12 and 15.", steps=["Find 12 and 15.", "12 comes first.", "Circle less than."]),
+    ],
+}, WARM4, "In this lesson we will compare numbers to 20. We will say greater than, less than or equal to, then write &lt;, &gt; or =.",
+   "Touch each counter as you count; say the pattern aloud, “circle, square”; cover 1 counter and count again; count on from 10 along the line.",
+   learn=dict(intro="In this part we learn 3 words: greater than, less than, equal to.",
+              point="Further along the line is greater. Compare the tens first, then the ones: a number with more tens is greater."))

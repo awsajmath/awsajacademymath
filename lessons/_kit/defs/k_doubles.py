@@ -240,4 +240,4 @@ for p, g in zip(L["exit"], [
         point="Work back from a double.", reveals="4. Students who write 16 doubled 8.", ell="Read aloud: “Double ___ is 8.”",
         tier2="Read aloud; allow 8 counters to share.", watch="Writing 16. Note it for tomorrow."),
 ]): p["guide"] = g
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

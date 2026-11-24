@@ -252,4 +252,4 @@ for p, g in zip(L["exit"], [
         watch="Writing 11 (adding 9 and 2). Note it for tomorrow."),
 ]): p["guide"] = g
 from defs._yb01 import beside
-beside(L)
+# yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides

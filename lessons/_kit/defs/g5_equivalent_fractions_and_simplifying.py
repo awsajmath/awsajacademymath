@@ -1,0 +1,197 @@
+"""G5 · Equivalent fractions and simplifying. WRM Y6 Autumn Block 3 (Fractions A) Step 1.
+Sources: the step's Guide D teaching guide, teaching slides (two bars with the same shaded amount; list and ring the
+common factors of 6 and 9; fraction wall 5/10 = 1/2; Tiny's error 35/40 = 7/10; one step with the greatest common factor)
+and worksheet (simplify, explain which do not simplify, build fractions to a target). Pictures are our own: fraction bars
+of the same length, factor lists with the common factors ringed, and ÷ arrows top and bottom."""
+from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
+                        scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, flist, coord, W)
+
+E = lambda *it, fs=40: xeq(list(it), fs=fs)
+
+
+def bars2(a, b, unit=300):
+    """two fraction bars of the same length: the same amount shaded."""
+    return fbars([R(a[1], a[0], fill=C1, lab=a), R(b[1], b[0], fill=C2, lab=b)], unit=unit, h=44, fs=30)
+
+
+def simp_pic(n, d, g, top=None):
+    """optional picture on top, then n/d = □/□ with ÷ g arrows (g shown)."""
+    s = scale(n, d, g, n2=None, d2=None, op="÷")
+    return stack(top, s, gap=10) if top else s
+
+
+def FL(dens, marks=None):
+    return tools_fl(dens, 1, marks)
+
+
+L = dict(
+    id="G5_Equivalent_fractions_and_simplifying", warm_h=30, check_h=48,
+    tools=["fractionlines", "fractionbar", "multchart", "grid"],
+    grade="Grade 5",
+    title="Equivalent fractions and simplifying",
+    ican="I can simplify a fraction by dividing by a common factor.",
+    ccss="4.NF.A.1",
+    wrm="WRM Year 6 · Autumn Block 3 · Step 1",
+    student_intro="In this lesson we will simplify fractions with common factors.",
+    warm4=[
+        dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'Write the coordinates of A.<div class="vis">{coord(3, 2, "A")}</div>', a="(3, 2)", slide="Write the coordinates of point A.",
+             strand="Coordinates", when="last week"),
+        dict(q=f'Circle the prime number.{choices(["21", "27", "29", "33"])}', a="29", slide="Circle the prime number: 21, 27, 29, 33",
+             strand="Primes", when="last month"),
+        dict(q='<p class="big">3.45 + 2.8 =</p>', a="6.25", slide="3.45 + 2.8 = ___", strand="Decimals", when="last term", calc=True),
+    ],
+    prereq=[
+        dict(q=f'Complete.<div class="vis">{scale(3, 4, 3, n2=None)}</div>', a="9/12", slide="3/4 = ___/12"),
+        dict(q=f'Circle a factor of 12.{choices(["5", "6", "7", "8"])}', a="6", slide="Which is a factor of 12: 5, 6, 7 or 8?"),
+        dict(q=f'Circle a common factor of 6 and 9.{choices(["2", "3", "4", "5"])}', a="3", slide="Which is a common factor of 6 and 9: 2, 3, 4 or 5?"),
+    ],
+    intro=dict(
+        vocab=[("simplify", "divide the numerator and the denominator by the same number"),
+               ("common factor", "a factor of both numbers: 3 is a factor of 6 and 9"),
+               ("equivalent fractions", "fractions with the same value: 6/9 = 2/3")],
+        svg=stack(bars2((6, 9), (2, 3), unit=270), E((6, 9), "=", (2, 3), fs=36), gap=10),
+        rule="Divide the numerator and the denominator by the same common factor. Stop when the only common factor is 1: that is the simplest form.",
+        stem="Both ___ and ___ can be divided by ___. The simplest form is ___.",
+    ),
+    ido=[
+        dict(prompt="Simplify 6/9.", svg=simp_pic(6, 9, 3, col(flist(6, [1, 2, 3, 6], fs=30, ring=(3,)), flist(9, [1, 3, 9], fs=30, ring=(3,)), gap=4)),
+             a="÷ 3: 6/9 = 2/3"),
+        dict(prompt="Simplify 12/16.", svg=col(E((12, 16), "=", (None, None), "=", (None, None), fs=40), gap=4),
+             a="÷ 2: 6/8, ÷ 2 again: 3/4 (or ÷ 4 in one step)"),
+        dict(prompt="Use the bars. Simplify 5/10.", svg=stack(bars2((5, 10), (1, 2)), E((5, 10), "=", (None, None), fs=40)), a="5/10 = 1/2"),
+    ],
+    wedo=[
+        dict(prompt="Simplify 4/8.", svg=stack(bars2((4, 8), (1, 2)), E((4, 8), "=", (None, None), fs=40)), a="4/8 = 1/2 (÷ 4)"),
+        dict(prompt="Simplify 6/10.", svg=simp_pic(6, 10, 2), a="÷ 2: 6/10 = 3/5"),
+        dict(prompt="Simplify 30/42 in one step.", svg=simp_pic(30, 42, 6), a="÷ 6: 30/42 = 5/7"),
+        dict(prompt="Tiny says 35/40 = 7/10. Is Tiny right?", svg=E((35, 40), "=", (None, None), fs=44), work=choices(["Yes", "No"]),
+             a="No. ÷ 5 top and bottom: 35/40 = 7/8. Tiny divided 40 by 4."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Simplify 2/4.", svg=stack(bars2((2, 4), (1, 2)), E((2, 4), "=", (None, None), fs=40)), a="2/4 = 1/2"),
+        dict(stars=1, prompt="Simplify 3/9.", svg=simp_pic(3, 9, 3), a="÷ 3: 3/9 = 1/3"),
+        dict(stars=1, prompt="Simplify 4/10.", svg=simp_pic(4, 10, 2), a="÷ 2: 4/10 = 2/5"),
+        dict(stars=2, prompt="Simplify 10/15.", svg=col(flist(10, [1, 2, 5, 10], fs=30), flist(15, [1, 3, 5, 15], fs=30),
+                                                          E((10, 15), "=", (None, None), fs=40), gap=6), a="÷ 5: 10/15 = 2/3"),
+        dict(stars=2, prompt="Simplify 18/24.", work='<p class="big">18/24 =</p>', calc=True, a="÷ 6: 18/24 = 3/4"),
+        dict(stars=2, prompt="Simplify 4 12/16.", svg=E(("m", 4, 12, 16), "=", ("m", None, None, None), fs=44), a="4 3/4 (keep the 4; 12/16 ÷ 4 = 3/4)"),
+        dict(stars=3, prompt="Circle the fraction in its simplest form.", work=choices(["6/8", "5/9", "4/6", "10/12"]), a="5/9 (5 and 9 have no common factor but 1)"),
+        dict(stars=3, prompt="Write 2 fractions that simplify to 2/5.", svg=E((None, None), "and", (None, None), "=", (2, 5), fs=44), a="for example 4/10 and 6/15"),
+    ],
+    exit=[
+        dict(prompt="Simplify 9/12.", svg=E((9, 12), "=", (None, None), fs=44), a="÷ 3: 9/12 = 3/4"),
+        dict(prompt="Can 7/10 be simplified? Explain.", svg=col(flist(7, [1, 7], fs=30), flist(10, [1, 2, 5, 10], fs=30), gap=4),
+             work=choices(["Yes", "No"]), a="No. 7 and 10 have no common factor but 1."),
+    ],
+)
+markall(L)
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 1 · Equivalent fractions and simplifying"
+L["guide_url"] = "https://drive.google.com/file/d/15dOf3Mu98FMfVgol_MFNOAV6Apc0l2sL/view"
+L["guide"] = guide(
+    one="Simplify a fraction by dividing the numerator and the denominator by the same common factor: “Both 6 and 9 can be divided by 3. The simplest form is 2/3.”",
+    dnm="divide top and bottom by the SAME number. Keep going until the only common factor is 1. Some fractions are already in their simplest form (7/10).",
+    model="Two fraction bars of the same length with the same amount shaded; factor lists with the common factors ringed; ÷ arrows top and bottom.",
+    avoid="“Odd and even” rules or only halving. Dividing top and bottom by different numbers. Saying “cancel”.",
+    strands=["multiply facts", "coordinates", "prime numbers", "add decimals"],
+    checks=["Equivalent fractions: 3/4 = 9/12.", "Factors of 12.", "A common factor of 6 and 9."],
+    gate="if students cannot find a common factor, list the factors of both numbers and ring the shared ones (TA pre-teach) before simplifying.",
+    vocab=[("simplify", "divide the numerator and the denominator by the same number"), ("common factor", "a factor of both numbers"),
+           ("equivalent fractions", "same value: 6/9 = 2/3")],
+    words=["“What is a common factor of the numerator and the denominator?”", "“Divide both numbers by the same factor.”",
+           "“Is there still a common factor? Then simplify again.”", "“How do you know it is in its simplest form?”"],
+    routine="List the factors, ring the common ones, divide top and bottom, check again. Choral, partner, alone.",
+    route=["6/9: ring 3 in both lists; ÷ 3 = 2/3. Bars show the same amount.", "12/16: ÷ 2 twice, or ÷ 4 in one step.", "5/10 on the bars: 5/10 = 1/2."],
+    ido_watch=["<b>Different numbers top and bottom</b>: “Same factor, top and bottom.”", "<b>Stopping too soon</b> (6/8): “Any common factor left?”"],
+    talk="Partner A finds a common factor, partner B divides; then check together for another common factor. Stem: “Both ___ and ___ can be divided by ___.”",
+    wedo_watch=["<b>Agreeing with Tiny</b> (35/40 = 7/10): “35 ÷ 5 = 7. 40 ÷ 5 = 8.”", "<b>Only halving</b>: “2 is not a factor of 35. Try 5.”"],
+    stuck="Forced choice: “Divide by 2 or by 3?” Then ask them to check both numbers.",
+    indep="Check every student's first ★ problem within 2 minutes. Multiplication charts on the tables for finding factors.",
+    skip="Protect: divide by a common factor and check again. Leave the mixed number and the build-to-2/5 problem for later.",
+    exits=["9/12 = 3/4 (÷ 3). Shows: divides by a common factor.", "7/10: no common factor but 1, so it is already in its simplest form. Shows: knows when to stop."],
+    show="True or false: “15/25 = 3/4.” (False: 15 and 25 ÷ 5 = 3/5. “Which common factor did you use?”)",
+    stems="“Both ___ and ___ can be divided by ___.” · “It is in its simplest form because the only common factor is 1.”",
+    support="Fraction strips or a fraction wall, multiplication chart, factor lists.",
+)
+L["warm_guide"] = warm_guide(["multiply facts", "coordinates", "prime numbers", "add decimals"],
+                             "Give a multiplication chart for boxes 1 and 3. For box 2: “Across first, then up.”")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will simplify fractions with common factors.",
+    point="6/9 and 2/3 cover the same length of bar: they are equivalent. Dividing 6 and 9 by 3 makes bigger parts, fewer of them, the same amount.",
+    ell="Pre-teach simplify, common factor, equivalent fractions. Point to the two bars: “same amount”. Frame: “Both ___ and ___ can be divided by ___.”",
+    student="“Both 6 and 9 can be divided by 3. 6/9 = 2/3.” Choral, partner, alone.",
+    tier2="Real fraction strips: lay 6 ninths under 2 thirds and see they match.",
+    watch="Students who divide only the numerator. Response: “Same number, top and bottom.”")
+
+
+def sn(intro, n, d, g, extra_pt="", you=True, **kw):
+    """a simplify note: n/d ÷ g."""
+    st = [f"Find a common factor of {n} and {d}: {g}.", f"{n} ÷ {g} = {n // g}. {d} ÷ {g} = {d // g}.", f"Check: any common factor left? Write {n // g}/{d // g}."]
+    return n_gen(intro, f"{g} is a common factor of {n} and {d}. ÷ {g} top and bottom: {n}/{d} = {n // g}/{d // g}. The bar shows the same amount. {extra_pt}".strip(),
+                 st, kw.pop("ell", f"Frame: “Both {n} and {d} can be divided by {g}.”"),
+                 kw.pop("tier2", f"Multiplication chart: find {n} and {d} in the {g} column."),
+                 kw.pop("watch", f"Dividing top and bottom by different numbers. Response: “Same factor, top and bottom: ÷ {g}.”"),
+                 kw.pop("tools", [FL([d // g, d], [f"{n}/{d}"]), MC(g)]), you=you,
+                 **({"tell": kw.pop("tell", "“Find a common factor. Divide top and bottom.”")} if you else {}), **kw)
+
+
+finish(L, {
+    "prereq": [
+        n_gen("We write 3/4 with denominator 12.", "4 × 3 = 12, so × 3 top and bottom: 3/4 = 9/12.", ["4 × 3 = 12.", "3 × 3 = 9.", "Write 9/12."],
+              "Frame: “3/4 = ___/12.”", "Fraction lines in quarters and twelfths: find the same point.", "Writing 3/12. Response: “Same number, top and bottom.”",
+              [FL([4, 12], ["3/4"])], you=False),
+        n_gen("We find a factor of 12.", "6 is a factor of 12 because 2 × 6 = 12. 5, 7 and 8 do not divide 12 exactly.", ["Count in 5s, 6s, 7s, 8s.", "Which one lands on 12? 6.", "Circle 6."],
+              "Frame: “___ × ___ = 12.”", "Build 12 counters as an array: 2 rows of 6.", "Circling 8. Response: “Is 12 in the 8 times table?”",
+              [{"k": "factorpairs", "n": 12}, MC(3, 4)], you=False, stuck="Gate: if factors are not secure, practice factor pairs first."),
+        n_gen("We find a common factor of 6 and 9.", "Factors of 6: 1, 2, 3, 6. Factors of 9: 1, 3, 9. 3 is in both lists.", ["List the factors of 6.", "List the factors of 9.", "Circle 3."],
+              "Frame: “___ is a factor of 6 and of 9.”", "Multiplication chart: is 6 in the 3 column? Is 9?", "Circling 2. Response: “Is 9 in the 2 times table?”",
+              [MC(3)], you=False),
+    ],
+    "ido": [
+        sn("We simplify 6/9.", 6, 9, 3, you=False, say="“Ring the factors that are in both lists. 3.”", student="“Both 6 and 9 can be divided by 3. 6/9 = 2/3.”"),
+        n_gen("We simplify 12/16.", "÷ 2: 12/16 = 6/8. 6 and 8 still have a common factor 2: 6/8 = 3/4. ÷ 4 does it in one step.",
+              ["÷ 2 top and bottom: 6/8.", "Any common factor left? 2.", "÷ 2 again: 3/4.", "Or ÷ 4 in one step."], "Frame: “Is there still a common factor?”",
+              "Halve on the bar of 16 twice.", "Stopping at 6/8. Response: “6 and 8 are both even. Simplify again.”", [FL([4, 8, 16], ["12/16"])], you=False,
+              say="“Is there still a common factor? Then simplify again.”"),
+        n_gen("We use the bars to simplify 5/10.", "5/10 and 1/2 cover the same length: 5/10 = 1/2. 5 is a common factor of 5 and 10.",
+              ["Look at the bars: the same length is shaded.", "5 ÷ 5 = 1, 10 ÷ 5 = 2.", "Write 1/2."], "Frame: “5/10 and ___ show the same amount.”",
+              "Fraction wall: lay 5 tenths under 1 half.", "Writing 1/5. Response: “Divide the 10 by 5 too.”", [FL([2, 10], ["5/10"])], you=False),
+    ],
+    "wedo": [
+        sn("We simplify 4/8.", 4, 8, 4, you=False, extra_pt="(÷ 2 gives 2/4; simplify again.)"),
+        sn("We simplify 6/10.", 6, 10, 2, you=False),
+        sn("We simplify 30/42 in one step.", 30, 42, 6, you=False, extra_pt="6 is the greatest common factor.",
+           watch="Stopping at 15/21. Response: “15 and 21 are both in the 3 times table. Divide again, or use 6.”"),
+        n_gen("We check what Tiny says.", "Tiny divided 35 by 5 but 40 by 4. ÷ 5 both: 35/40 = 7/8.", ["35 ÷ 5 = 7.", "40 ÷ 5 = 8.", "7/8, not 7/10.", "Circle No."],
+              "Frame: “Tiny is not right because ___.”", "Multiplication chart: column 5, find 35 and 40.", "Agreeing because 7/10 looks simple. Response: “Same factor top and bottom?”",
+              [MC(5), FL([8, 40], ["35/40"])], you=False),
+    ],
+    "youdo": [
+        sn("We simplify 2/4.", 2, 4, 2, tell="“Look at the bars. They match.”"),
+        sn("We simplify 3/9.", 3, 9, 3),
+        sn("We simplify 4/10.", 4, 10, 2),
+        sn("We simplify 10/15.", 10, 15, 5, tell="“Ring the factor that is in both lists.”"),
+        sn("We simplify 18/24.", 18, 24, 6, tell="“Divide again until no common factor is left. Use the grid.”",
+           watch="Stopping at 9/12. Response: “9 and 12 are both in the 3 times table.”"),
+        n_gen("We simplify 4 12/16.", "Keep the whole number 4. Simplify 12/16: ÷ 4 = 3/4. So 4 12/16 = 4 3/4.",
+              ["Keep the 4.", "12 ÷ 4 = 3, 16 ÷ 4 = 4.", "Write 4 3/4."], "Frame: “The whole stays ___. The fraction is ___.”",
+              "Cover the 4 with a finger; simplify 12/16 alone.", "Dividing the 4 too (1 3/4). Response: “Keep the whole number. Simplify only the fraction.”",
+              [{"k": "mixedfrac", "whole": 4, "num": 3, "den": 4}], tell="“The whole number stays the same.”"),
+        n_gen("We find the fraction in its simplest form.", "5 and 9 have no common factor but 1, so 5/9 is in its simplest form. 6/8, 4/6 and 10/12 can all ÷ 2.",
+              ["Check each fraction for a common factor.", "6/8, 4/6, 10/12: both even, ÷ 2.", "5/9: only 1.", "Circle 5/9."],
+              "Frame: “___ is in its simplest form because ___.”", "Forced choice between 6/8 and 5/9 first.", "Saying every fraction simplifies. Response: “Find a common factor of 5 and 9.”",
+              [MC(2)], tell="“Look for a common factor in each one.”", reveals="Knows simplest form means no common factor but 1."),
+        n_gen("We write 2 fractions equal to 2/5.", "Multiply top and bottom of 2/5 by the same number: × 2 = 4/10, × 3 = 6/15. They simplify back to 2/5.",
+              ["Pick a number: × 2.", "2 × 2 = 4, 5 × 2 = 10: 4/10.", "Pick × 3: 6/15."], "Frame: “2/5 × ___ = ___.”",
+              "Fraction lines in fifths and tenths: 2/5 lines up with 4/10.", "Writing 4/7 (adding 2). Response: “Multiply top and bottom by the same number.”",
+              [FL([5, 10, 15], ["2/5"])], tell="“Multiply top and bottom by the same number.”", reveals="Builds equivalent fractions back from the simplest form."),
+    ],
+    "exit": [
+        sn("We simplify 9/12.", 9, 12, 3, you=False, reveals="Divides by a common factor to the simplest form."),
+        n_gen("We decide if 7/10 can be simplified.", "Factors of 7: 1, 7. Factors of 10: 1, 2, 5, 10. Only 1 is common, so 7/10 is in its simplest form.",
+              ["List the factors of 7 and 10.", "Find a common factor: only 1.", "Circle No."], "Frame: “No, because the only common factor is ___.”",
+              "Read the two factor lists aloud.", "Saying Yes (7/10 → 3/5). Response: “Is 7 a factor of 10?”", [FL([10], ["7/10"])], you=False,
+              reveals="Recognizes the simplest form and explains it."),
+    ],
+})

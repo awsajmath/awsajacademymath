@@ -1,80 +1,16 @@
 {
  "G4_Multiples": {
-  "hash": "22034c12ac533c8233d040d41aeb2fcc18ad52f33e40e138aba733cffdf3b42e",
+  "hash": "618667664ffc9d98dd7e6a2b1f8aa2d878aabdcf825ba564d2279b743d56731f",
   "pass": false,
   "reasons": [
    "fraction: 15 slash fraction(s) (slides: \"1/4\" in \",000. ___ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/\"; slides: \"1/6\" in \"__ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/4 ○ 3/8\" ...)"
   ],
-  "checked": "2026-11-24 20:36"
+  "checked": "2026-11-24 20:51"
  },
- "G1_Compare_number_sentences": {
-  "hash": "cbf0c5d0536881209fe8448b2bfd3115839ab66f5ef92948c1b9fd6f791b5452",
+ "G1_10s_and_1s_on_the_number_line_to_100": {
+  "hash": "848ae39955a88a442051e7136fb321b3eab6eda8d2d0228cd1fb49d36546f552",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:36"
- },
- "G1_Compose_and_recompose_shapes": {
-  "hash": "35e57763b707c76db9fc4cb0007a1ea0fc33f97a85dc1963f141eb576931f490",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 2 center: answer line off center: 26.6 mm left, 20.8 mm right)"
-  ],
-  "checked": "2026-11-24 20:37"
- },
- "G1_Count_on_to_120": {
-  "hash": "3429e6cf7b4e01b316b51d4d6f087d722f5406aeb89b440c4f512f1e00f20559",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:38"
- },
- "G1_Doubling_and_halving": {
-  "hash": "4ad586893917fa6304ef278e3de062b30739be7439c95f5792e47b31891d3aba",
-  "pass": false,
-  "reasons": [
-   "layout: 4 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p0 Extra Practice pages: Extra Practice sheet is 3 pages, cap is 2 ...)"
-  ],
-  "checked": "2026-11-24 20:39"
- },
- "G1_Introduce_the_multiplication_symbol": {
-  "hash": "cbe58f483cbaa3e21f2f6f7df8c8a11d820a640bd391becbecf5d7fe4f0200e0",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:40"
- },
- "G1_Missing_number_problems": {
-  "hash": "0a7964b842f0ff2d617bcab685c7ec08c5b29ad295028646abe4afce3260b22c",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
-  ],
-  "checked": "2026-11-24 20:40"
- },
- "G1_Multiplication_sentences": {
-  "hash": "fd42fb8db6597796178b117a9e516f648a7ec616bb51ef495dcba746f4690a98",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:42"
- },
- "G1_Word_problems_within_20_bar_models": {
-  "hash": "aa10a3ff197704550fef648f282cd9876abd16b1d4b1dababdb4f19537946ab2",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p1 Check B calc: problem type 6.1 mm, want at least 6.3 mm (large); p1 Check C calc: problem type 5.2 mm, want at least 6.3 mm (large))"
-  ],
-  "checked": "2026-11-24 20:42"
- },
- "G2_Compare_units_inches_feet_yards_cm": {
-  "hash": "192bc18a829a10307da1b492eae6b7f4e07c79ab70f3cf848279ff6d1a065e0b",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p2 I Do 1 space: picture uses 44% of the free height in its cell (34 of 78 mm): scale it up; p4 You Do 2 space: picture uses 50% of the free height in its cell (44 of 87 mm): scale it up)"
-  ],
-  "checked": "2026-11-24 20:44"
- },
- "G2_Show_measurement_data_on_a_line_plot": {
-  "hash": "dab61e2df3c4237fcb826ce827344ac8220ae11a223eb01633719d4aadbbff75",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:44"
+  "checked": "2026-11-24 20:52"
  }
 }

@@ -232,7 +232,7 @@
    "path": "lessons/g1-find-the-whole/",
    "sheet": "lessons/g1-find-the-whole/sheet.pdf",
    "extra": "lessons/g1-find-the-whole/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 9",
    "ccss": "1.G.A.3"
   },
@@ -382,6 +382,17 @@
    "ccss": "2.OA.C.3, 3.OA.C.7"
   },
   {
+   "id": "G1_Unit_fractions",
+   "grade": "G1",
+   "title": "Unit fractions",
+   "path": "lessons/g1-unit-fractions/",
+   "sheet": "lessons/g1-unit-fractions/sheet.pdf",
+   "extra": "lessons/g1-unit-fractions/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 10",
+   "ccss": "1.G.A.3"
+  },
+  {
    "id": "G2_Add_2digit_and_3digit_numbers",
    "grade": "G2",
    "title": "Add 2-digit and 3-digit numbers",
@@ -481,6 +492,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
+   "id": "G2_Hundreds",
+   "grade": "G2",
+   "title": "Hundreds",
+   "path": "lessons/g2-hundreds/",
+   "sheet": "lessons/g2-hundreds/sheet.pdf",
+   "extra": "lessons/g2-hundreds/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 4",
+   "ccss": "2.NBT.A.1"
   },
   {
    "id": "G2_Inverse_operations",
@@ -1264,7 +1286,7 @@
    "path": "lessons/g4-add-to-a-mixed-number/",
    "sheet": "lessons/g4-add-to-a-mixed-number/sheet.pdf",
    "extra": "lessons/g4-add-to-a-mixed-number/extra.pdf",
-   "slides": 22,
+   "slides": 23,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 12",
    "ccss": "4.NF.B.3"
   },
@@ -1514,6 +1536,17 @@
    "slides": 17,
    "wrm": "Custom CCSS lesson · #48",
    "ccss": "4.MD.A.2"
+  },
+  {
+   "id": "G4_Multi_step_addition_and_subtraction_problems",
+   "grade": "G4",
+   "title": "Multi-step addition and subtraction problems",
+   "path": "lessons/g4-multi-step-addition-and-subtraction-problems/",
+   "sheet": "lessons/g4-multi-step-addition-and-subtraction-problems/sheet.pdf",
+   "extra": "lessons/g4-multi-step-addition-and-subtraction-problems/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Autumn Block 2 · Step 6",
+   "ccss": "4.NBT.B.4, 4.OA.A.3"
   },
   {
    "id": "G4_Divide_and_interpret_the_remainder",
@@ -1780,6 +1813,17 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 8",
    "ccss": "5.NBT.B.7"
+  },
+  {
+   "id": "G5_Equivalent_fractions_and_simplifying",
+   "grade": "G5",
+   "title": "Equivalent fractions and simplifying",
+   "path": "lessons/g5-equivalent-fractions-and-simplifying/",
+   "sheet": "lessons/g5-equivalent-fractions-and-simplifying/sheet.pdf",
+   "extra": "lessons/g5-equivalent-fractions-and-simplifying/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 1",
+   "ccss": "4.NF.A.1"
   },
   {
    "id": "G5_Evaluate_expressions_with_brackets",
@@ -2185,6 +2229,17 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "K_Groups_of_tens_and_ones",
+   "grade": "K",
+   "title": "Groups of tens and ones",
+   "path": "lessons/k-groups-of-tens-and-ones/",
+   "sheet": "lessons/k-groups-of-tens-and-ones/sheet.pdf",
+   "extra": "lessons/k-groups-of-tens-and-ones/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 3 · Step 4",
+   "ccss": "K.NBT.A.1, 1.NBT.B.2"
+  },
+  {
    "id": "K_Introduce_parts_and_wholes",
    "grade": "K",
    "title": "Introduce parts and wholes",
@@ -2326,7 +2381,8 @@
    "title": "1 more",
    "path": "lessons/pk-1-more/",
    "sheet": "lessons/pk-1-more/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/pk-1-more/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 5 · Step 4",
    "ccss": "K.CC.B.4"
   },
@@ -2584,6 +2640,17 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "PK_Composition_of_6_7_and_8",
+   "grade": "PK",
+   "title": "Composition of 6, 7 and 8",
+   "path": "lessons/pk-composition-of-6-7-and-8/",
+   "sheet": "lessons/pk-composition-of-6-7-and-8/sheet.pdf",
+   "extra": "lessons/pk-composition-of-6-7-and-8/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 5",
+   "ccss": "K.OA.A.3"
+  },
+  {
    "id": "PK_Composition_to_10",
    "grade": "PK",
    "title": "Composition to 10",
@@ -2593,6 +2660,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 5 · Step 7",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "PK_Conceptual_subitising",
+   "grade": "PK",
+   "title": "Conceptual subitising",
+   "path": "lessons/pk-conceptual-subitising/",
+   "sheet": "lessons/pk-conceptual-subitising/sheet.pdf",
+   "extra": "lessons/pk-conceptual-subitising/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 10",
+   "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
    "id": "PK_Conceptual_subitising_to_10",
@@ -2743,8 +2821,8 @@
    "title": "Deepen understanding",
    "path": "lessons/pk-deepen-understanding/",
    "sheet": "lessons/pk-deepen-understanding/sheet.pdf",
-   "extra": "lessons/pk-deepen-understanding/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Summer Block 6 · Step 1",
    "ccss": ""
   },
@@ -2769,6 +2847,28 @@
    "slides": 16,
    "wrm": "WRM Reception · Summer Block 5 · Step 6",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Double_to_8_find_a_double",
+   "grade": "PK",
+   "title": "Double to 8 (find a double)",
+   "path": "lessons/pk-double-to-8-find-a-double/",
+   "sheet": "lessons/pk-double-to-8-find-a-double/sheet.pdf",
+   "extra": "lessons/pk-double-to-8-find-a-double/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 3 · Step 7",
+   "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "PK_Double_to_8_make_a_double",
+   "grade": "PK",
+   "title": "Double to 8 (make a double)",
+   "path": "lessons/pk-double-to-8-make-a-double/",
+   "sheet": "lessons/pk-double-to-8-make-a-double/sheet.pdf",
+   "extra": "lessons/pk-double-to-8-make-a-double/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 3 · Step 8",
+   "ccss": "K.OA.A.1"
   },
   {
    "id": "PK_Doubles_to_10_find_a_double",
@@ -2856,6 +2956,17 @@
    "extra": "lessons/pk-explore-height/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 4 · Step 3",
+   "ccss": "K.MD.A.1"
+  },
+  {
+   "id": "PK_Explore_length",
+   "grade": "PK",
+   "title": "Explore length",
+   "path": "lessons/pk-explore-length/",
+   "sheet": "lessons/pk-explore-length/sheet.pdf",
+   "extra": "lessons/pk-explore-length/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 4 · Step 1",
    "ccss": "K.MD.A.1"
   },
   {

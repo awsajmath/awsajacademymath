@@ -5,6 +5,7 @@ one bar per whole with whole bars or parts crossed out, a number line counting b
 models and stacked-fraction equations with write-in boxes."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_fractions import mixbar, pwf, fnl, eqm, col, row, says, M
 
 E = lambda *items, fs=34: eqm(list(items), fs=fs)
@@ -19,17 +20,6 @@ L = dict(
     ican="I can subtract a whole number or a fraction from a mixed number.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 15",
-    warm_domains=["Place value", "Subtract", "Times", "Data"],
-    warm=[
-        dict(low=dict(q=f'What is the <b>8</b> worth in 583?{choices([8, 80, 800])}', a="80", slide="What is the 8 worth in 583?  8, 80 or 800?"),
-             high=dict(q=f'What number is 4 hundreds, 12 tens and 3 ones?<p class="big">{SBOX}</p>', a="523", slide="What number is 4 hundreds, 12 tens and 3 ones?")),
-        dict(low=dict(q=f'<p class="big">92 − 47 = {SBOX}</p>', a="45", slide="92 − 47 = ___"),
-             high=dict(q=f'<p class="big">512 − 236 = {SBOX}</p>', a="276", slide="512 − 236 = ___")),
-        dict(low=dict(q=f'<p class="big">10 × 4 = {SBOX}</p>', a="40", slide="10 × 4 = ___"),
-             high=dict(q=f'<p class="big">6 × 6 = {SBOX}</p>', a="36", slide="6 × 6 = ___")),
-        dict(low=dict(q=f'Chart: walk 8, car 13. How many more come by car?<p class="big">{SBOX}</p>', a="5", slide="Chart: walk 8, car 13. How many more come by car?"),
-             high=dict(q=f'Chart: walk 8, car 13, bus 9. How many children in all?<p class="big">{SBOX}</p>', a="30", slide="Chart: walk 8, car 13, bus 9. How many children in all?")),
-    ],
     prereq=[
         dict(q=f'Split it into a whole and a fraction. {pwf(M(3, 2, 6), [None, None], r=40, fs=22)}', a="3 and 2/6", slide="Split 3 2/6 into a whole and a fraction."),
         dict(q=f'Write as an improper fraction. {E(M(2, 2, 3), "=", (None, 3), fs=28)}', a="8/3", slide="2 2/3 = ___ thirds"),
@@ -89,7 +79,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> 1 2/5 − 4/5 is NOT impossible: break 1 whole into fifths (7/5), answer 3/5. Do not change the wrong part.</div>
 <h4>Key model</h4><p>Bar model (one bar per whole); number line with a part-whole model to bridge a whole.</p>
 <h4>Avoid</h4><p>Changing the fraction when a whole is taken, or the whole when a fraction is taken.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, subtract, times, data.</p>""",
+    "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a mixed number: 3 2/6 = 3 and 2/6.</li><li>Mixed to improper: 2 2/3 = 8/3.</li><li>Subtract fractions: 5/6 − 4/6 = 1/6.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot convert 2 2/3 = 8/3 or read a mixed number, stay here. Run the TA pre-teach (circle full bars; 13/4 = 3 1/4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = wholes and a fraction</li><li><b>partition</b> = split into parts</li><li><b>exchange</b> = break one whole into parts</li></ul>
@@ -107,7 +97,6 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I subtract the whole number; the fraction stays the same.” · “There aren't enough parts, so I break one whole.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for the number row.")
 L["learn_guide"] = _gd(point="First decide: am I taking a whole or a fraction? Break a whole only if there aren't enough parts.", ell="Pre-teach: mixed number, partition, exchange. Stem: “There are ___ fully shaded bars and ___ sixths remaining.”",
                        student="“I subtract the whole number; the fraction stays the same.” · “I subtract the fraction; the whole number stays the same.”",
                        tier2="Model before procedure: fraction strips, one per whole; cross out a whole strip or break one into parts.")
