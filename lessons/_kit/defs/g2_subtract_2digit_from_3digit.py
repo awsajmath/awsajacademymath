@@ -95,7 +95,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Line up the 2-digit number under the tens and ones, then subtract column by column, exchanging when there are not enough: “There are no tens, so I exchange 1 hundred for 10 tens, then 1 ten for 10 ones.”</p>
 <div class="dnm"><b>Do not miss:</b> the hundreds digit still goes in the answer. A 0 in the top number means exchange from the next column along.</div>
 <h4>Key model</h4><p>Base 10 or place value counters for the 3-digit number only, beside the column method.</p>
-<h4>Avoid</h4><p>“Borrow”: say “exchange”. Writing the 2-digit number from the left. Taking the smaller digit from the bigger one.</p>""",
+<h4>Avoid</h4><p>“Borrow”: say “exchange”. Exchanging 1 hundred straight for 10 ones: go through the tens (1 hundred for 10 tens, then 1 ten for 10 ones). Writing the 2-digit number from the left. Taking the smaller digit from the bigger one.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, data, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>12 tens − 4 tens = 8 tens.</li><li>Count back in tens: 150, 140, 130, 120.</li><li>Column subtraction with an exchange: 372 − 145 = 227.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot exchange a ten, reteach the across a 10 lesson with counters first. TA pre-teach: 351 − 26 with base 10.</div>""",

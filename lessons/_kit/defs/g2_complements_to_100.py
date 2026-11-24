@@ -20,8 +20,8 @@ L = dict(
         dict(low=dict(q=f'Half of 16 = {SBOX}', a="8", slide="Half of 16 = ___"),
              high=dict(q=f'Three quarters of 8 = {SBOX}', a="6 (a quarter of 8 is 2; 3 quarters is 6)", slide="Three quarters of 8 = ___")),
         dict(low=dict(q=f'On a balance, the heavier side goes:{choices(["up", "down"])}', a="down", slide="On a balance, does the heavier side go up or down?"),
-             high=dict(q=f'3 bags of sugar. Each bag is 1 kg. How heavy are they altogether? {SBOX} kg', a="3 kg",
-                       slide="3 bags of sugar. Each bag is 1 kg. How heavy are they altogether?")),
+             high=dict(q=f'A bag of rice is 5 kg. A bag of flour is 2 kg. How much heavier is the rice? {SBOX} kg', a="3 kg",
+                       slide="A bag of rice is 5 kg. A bag of flour is 2 kg. How much heavier is the rice?")),
         dict(low=dict(q=f'Draw tally marks for 7.{lines(1)}', a="5 marks with a line across, then 2 more", slide="Draw tally marks for 7."),
              high=dict(q=f'How many tally marks are there in all? <div class="vis">{tally(17)}</div>{SBOX}', a="17", slide="How many tally marks are there in all?")),
         dict(low=dict(q=f'5 × 3 = {SBOX}', a="15", slide="5 × 3 = ___"),
@@ -117,7 +117,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square and ten frames on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: jump to the next ten, then in tens. Leave the ★★★ sorting and card pairs until the two jumps are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>46 + 54 = 100. Shows: two jumps.</li><li>18 and 92: no (110); 82. Shows: tens make 9, not 10.</li></ul>
-<h4>Show call</h4><p>Shade 36 on a hundred square. “What is the complement? Show the two jumps.” (4 to make 40, then 60: 64.)</p>""",
+<h4>Show call</h4><p>Show 45 + 55 = 100. “How do the ones and the tens make 100? Prove it on the hundred square.” (5 + 5 = 10 ones, a new ten; 4 + 5 + 1 = 10 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ and ___ are complements to 100.” “I jump ___ to the next ten, then ___ to 100.”</p><h4>Support</h4><p>A hundred square, ten frames, base 10 rods and cubes, and a number line.</p>""",
 }

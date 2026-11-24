@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="Omar scores 371 points. Mariam scores 263 points. How many points altogether?", svg=side(pvc([(3, 7, 1), (2, 6, 3)]), colm("371", "263")),
              work=eq("Tens: 7 + 6 = {S} tens") + eqn("371 + 263 = {B}"),
              a="Ones 4 · Tens 13 tens = 1 hundred 3 tens · Hundreds 3 + 2 + 1 = 6 · 634 points",
-             notes="THINK ALOUD: 'Ones first: 1 + 3 = 4.' 'Tens: 7 tens + 6 tens = 13 tens. Exchange 10 tens for 1 hundred.' Move 10 counters out, put one 100 counter in the hundreds. Write 3 in the tens, carry 1 under the hundreds. 'Hundreds: 3 + 2 + 1 = 6. 634 points.' Stress: add the carried hundred."),
+             notes="THINK ALOUD: 'Ones first: 1 + 3 = 4.' 'Tens: 7 tens + 6 tens = 13 tens. Exchange 10 tens for 1 hundred.' Move 10 counters out, put one 100 counter in the hundreds. Write 3 in the tens, a small 1 under the hundreds. 'Hundreds: 3 + 2 + 1 = 6. 634 points.' Stress: add the new hundred."),
         dict(prompt="Tiny says 257 + 161 = 318. Is Tiny correct?", svg=side(speech("Tiny", "257 + 161 = 318", 210), colm("257", "161")),
              work=yes_no() + eqn("257 + 161 = {B}"),
              a="No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418",
@@ -97,26 +97,26 @@ L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 14 · Add two n
 L["guide_url"] = "https://drive.google.com/file/d/1rJW4vK1V66j4jjVJRvF6o4hgyDiqa-aq/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>When the tens make 10 or more, exchange 10 tens for 1 hundred and add it with the hundreds: “___ tens + ___ tens = ___ tens. 10 tens = 1 hundred, so I exchange.”</p>
-<div class="dnm"><b>Do not miss:</b> add from the ones to the left, and check every column for an exchange. The carried 1 is worth 1 hundred: add it.</div>
+<div class="dnm"><b>Do not miss:</b> add from the ones to the left, and check every column for an exchange. The small 1 under the hundreds is worth 1 hundred: add it.</div>
 <h4>Key model</h4><p>Base 10 or place value counters in a Hundreds / Tens / Ones chart, beside the written column method.</p>
-<h4>Avoid</h4><p>Adding the hundreds first. Forgetting an exchange in the ones while you focus on the tens.</p>""",
+<h4>Avoid</h4><p>“Carry the 1”: say “exchange 10 tens for 1 hundred”. Adding the hundreds first. Forgetting an exchange in the ones while you focus on the tens.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, shapes, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add tens: 7 tens + 6 tens = 13 tens.</li><li>13 tens = 1 hundred 3 tens.</li><li>Column addition with an exchange in the ones: 156 + 128 = 284.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot do 156 + 128 (10 ones for 1 ten), stay there first. Run the TA pre-teach: make 217 + 124 on a place value chart with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 tens for 1 hundred</li><li><b>hundred</b> = 10 tens</li><li><b>column</b> = the ones, tens or hundreds place</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first? Why the ones?”</li><li>“Do you have 10 or more tens? Then exchange.”</li><li>“Where does the new hundred go? Did you add it?”</li></ul>
-<h4>Routine</h4><p>Read it, build it, add a column, exchange, write the carried 1, say it. Rehearse the stem: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in the chart.</li><li>Add the ones: 10 or more? (Not today in 243 + 172.)</li><li>Add the tens: 11 tens. Ring 10 rods, swap for 1 flat.</li><li>Write 1 ten; carry 1 hundred under the hundreds.</li><li>Add the hundreds with the new one.</li><li>Then counters (371 + 263) and Tiny's mistake.</li></ol>
-<h4>Watch for</h4><ul><li><b>Forgets the carried hundred:</b> “You made a new hundred. Add it.”</li><li><b>Writes the 1 in the wrong column:</b> “10 tens make 1 hundred. The 1 goes under the hundreds.”</li></ul>""",
+<h4>Routine</h4><p>Read it, build it, add a column, exchange, write the small 1, say it. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Make both numbers in the chart.</li><li>Add the ones: 10 or more? (Not today in 243 + 172.)</li><li>Add the tens: 11 tens. Ring 10 rods, swap for 1 flat.</li><li>Write 1 ten; write a small 1 under the hundreds.</li><li>Add the hundreds with the new one.</li><li>Then counters (371 + 263) and Tiny's mistake.</li></ol>
+<h4>Watch for</h4><ul><li><b>Forgets the new hundred:</b> “You made a new hundred. Add it.”</li><li><b>Writes the 1 in the wrong column:</b> “10 tens make 1 hundred. The 1 goes under the hundreds.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A moves the counters and says “10 or more?”, partner B writes the column; swap.</p>
-<h4>Watch for</h4><ul><li><b>Two carried 1s (637 + 295):</b> name each one: “this 1 is 1 ten, this 1 is 1 hundred.”</li><li><b>Checks only the ones:</b> “Ask at every column.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Two small 1s (637 + 295):</b> name each one: “this 1 is 1 ten, this 1 is 1 hundred.”</li><li><b>Checks only the ones:</b> “Ask at every column.”</li></ul>
 <h4>If stuck</h4><p>Use tens only (70 + 60) to see 13 tens become 1 hundred 3 tens, then go back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a place value chart on the tables. Plain additions have grid paper: one digit in each square.</p>
 <h4>Skip if overloaded</h4><p>Protect: one addition with a tens exchange, built then written. Leave the ★★★ missing digits and the two-step problem until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>284 + 135 = 419. Shows: 13 tens exchanged, the carried hundred added.</li><li>245 + 356: false. Shows: an exchange from the ones can make the tens reach 10.</li></ul>
-<h4>Show call</h4><p>Show 371 + 263 with counters. “Where did the exchange happen? What did we carry?” (10 tens for 1 hundred; 634.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>284 + 135 = 419. Shows: 13 tens exchanged, the new hundred added.</li><li>245 + 356: false. Shows: an exchange from the ones can make the tens reach 10.</li></ul>
+<h4>Show call</h4><p>Show 371 + 263 with counters. “Where did the exchange happen? What did we exchange?” (10 tens for 1 hundred; 634.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“___ tens + ___ tens = ___ tens.” “10 tens = 1 hundred, so I exchange.” “I add the carried hundred too.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart on the tables.</p>""",
+<h4>Sentence stems</h4><p>“___ tens + ___ tens = ___ tens.” “10 tens = 1 hundred, so I exchange.” “I add the new hundred too.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, coins and shape cards on the table.")
 L["learn_guide"] = _gd(point="10 tens make 1 hundred. When the tens make 10 or more, exchange.",
@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Column addition with 10 ones for 1 ten.", say="“Ones first: 6 + 8 = 14. Exchange?”",
         ell="Frame: “14 ones = 1 ten and ___ ones.”",
         tier2="Build 156 and 128 with base 10 in a chart.",
-        watch="Writing 274 (no carried ten). Response: “You made a new ten. Add it.”",
+        watch="Writing 274 (new ten not added). Response: “You made a new ten. Add it.”",
         stuck="Gate: if this is not secure, run the TA pre-teach (217 + 124 on a chart) before the lesson."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
@@ -145,10 +145,10 @@ for p, g in zip(L["ido"], [
         tier2="Students build it with real base 10 beside the picture.",
         watch="Writing 3115 (11 in the tens). Response: “Only one digit in a column. 11 tens is 1 hundred 1 ten.”"),
     _gd(point="Counters show the same exchange: 13 tens.", say="“7 tens + 6 tens = 13 tens. Exchange 10 tens for a 100 counter.”",
-        student="“I carry the hundred into the hundreds column.”",
+        student="“I put the new hundred in the hundreds column.”",
         ell="Point to the 10 counters, then the hundreds column, then speak.",
         tier2="Move 10 counters out and put one 100 counter in.",
-        watch="Forgetting the carried hundred (534). Response: “3 + 2 + 1. Add the new hundred.”"),
+        watch="Forgetting the new hundred (534). Response: “3 + 2 + 1. Add the new hundred.”"),
     _gd(point="Find Tiny's mistake: the exchange was not added.", say="“How many tens? Did Tiny add the new hundred?”",
         student="“Tiny is wrong. 11 tens is 1 hundred 1 ten, so the answer is 418.”",
         ell="Frame: “Tiny is not correct because ___.”",
@@ -170,7 +170,7 @@ for p, g in zip(L["wedo"], [
         student="“This 1 is 1 ten. This 1 is 1 hundred.”",
         ell="Frame: “The first exchange is in the ___. The second is in the ___.”",
         tier2="Use counters and make each exchange in turn.",
-        watch="Forgetting the ten from the ones (922). Response: “3 + 9 + 1. Add the carried ten.”"),
+        watch="Forgetting the ten from the ones (922). Response: “3 + 9 + 1. Add the new ten.”"),
     _gd(point="Work back from the answer to find missing digits.", say="“8 tens and what make 12 tens?”",
         student="“4 tens + 8 tens = 12 tens. The missing digit is 4.”",
         ell="Frame: “___ + 8 = 12, so the digit is ___.”",
@@ -180,8 +180,8 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Column addition with one tens exchange.",
-        steps="1. Ones: 1 + 6 = 7. 2. Tens: 8 + 3 = 11. 3. Write 1 ten, carry 1 hundred. 4. Hundreds: 2 + 4 + 1 = 7.",
-        tell="“Write one digit in each box. The carried 1 goes under the hundreds.”",
+        steps="1. Ones: 1 + 6 = 7. 2. Tens: 8 + 3 = 11. 3. Write 1 ten, a small 1 under the hundreds. 4. Hundreds: 2 + 4 + 1 = 7.",
+        tell="“Write one digit in each box. The small 1 goes under the hundreds.”",
         ell="Say each column before writing: “ones, tens, hundreds”.",
         tier2="Counters and a chart on the desk.",
         watch="Writing 11 in the tens box (6117). Response: “11 tens: exchange.”"),
@@ -190,7 +190,7 @@ for p, g in zip(L["youdo"], [
         tell="“Count the 10 counters in both rows. 10 or more? Exchange.”",
         ell="Frame: “8 tens + 7 tens = ___ tens.”",
         tier2="Make it with real counters on a chart.",
-        watch="558 (carried hundred not added). Response: “1 + 4 + 1.”"),
+        watch="558 (new hundred not added). Response: “1 + 4 + 1.”"),
     _gd(point="Column addition on grid paper.",
         steps="1. Write 392 and 144 in columns. 2. Ones: 6. 3. Tens: 9 + 4 = 13. Exchange. 4. Hundreds: 3 + 1 + 1 = 5.",
         tell="“Write one digit in each square. Line up the ones.”",
@@ -208,7 +208,7 @@ for p, g in zip(L["youdo"], [
         tell="“The tens are 4 + 5 + 1. Look again at the tens.”",
         ell="Frame: “Tiny is not correct because the tens make ___.”",
         tier2="Make it with counters, one column at a time.",
-        watch="Agreeing with Tiny (forgets the carried ten). Response: “4 + 5 + 1. Is that 10?”",
+        watch="Agreeing with Tiny (forgets the new ten). Response: “4 + 5 + 1. Is that 10?”",
         reveals="Whether the student checks the tens after the ones exchange."),
     _gd(point="Sort by where the exchange is.",
         steps="1. Look at the ones: 10 or more? Across a 10. 2. Look at the tens: 10 or more? Across a 100.",
@@ -221,12 +221,12 @@ for p, g in zip(L["youdo"], [
         tell="“The answer has 1 ten. The tens made 11, so there was an exchange.”",
         ell="Frame: “6 + ___ = 11, so the digit is ___.”",
         tier2="Give counters to test each digit.",
-        watch="Writing 6 for the hundreds (no carried hundred). Response: “The tens made 11. Add the new hundred.”",
+        watch="Writing 6 for the hundreds (new hundred not added). Response: “The tens made 11. Add the new hundred.”",
         reveals="Reasons about the exchange, not just the procedure. Skip if overloaded."),
     _gd(point="Two steps: find the second score, then the total.",
         steps="1. Second turn: 277 + 114 = 391. 2. Total: 277 + 391. 3. Tens: 7 + 9 = 16: exchange. 4. Total 668.",
         tell="“114 more than 277 is the turn 2 score. Then add both scores.”",
-        ell="Pre-teach “more than”. Frame: “Her second score is ___. Her total is ___.”",
+        ell="Pre-teach “more than”. Frame: “Noora's turn 2 score is ___. The total is ___.”",
         tier2="Draw two bars: 277, then 277 and 114.",
         watch="Stopping at 391. Response: “That is turn 2. What is the total?”",
         reveals="Plans two steps. Skip if overloaded."),
@@ -235,11 +235,11 @@ for p, g in zip(L["exit"], [
     _gd(point="Add with a tens exchange.",
         ell="Read the task aloud once.",
         tier2="Place value chart on the desk; no adult prompting.",
-        watch="Writing 319 (carried hundred not added). Note it for tomorrow.",
-        reveals="Exchanges 13 tens and adds the carried hundred."),
+        watch="Writing 319 (new hundred not added). Note it for tomorrow.",
+        reveals="Exchanges 13 tens and adds the new hundred."),
     _gd(point="Reason about an exchange that comes from the ones.",
         ell="Read the statement aloud. Students circle True or False.",
         tier2="No adult prompting.",
-        watch="Circling True (4 + 5 = 9 only). Note who forgets the carried ten.",
+        watch="Circling True (4 + 5 = 9 only). Note who forgets the new ten.",
         reveals="Checks the tens after the ones exchange."),
 ]): p["guide"] = g

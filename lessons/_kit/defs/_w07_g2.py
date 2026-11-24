@@ -96,6 +96,8 @@ def pvc(rows, kind="c", sign="+", ring=(), cross=None, ghost=None, write=False, 
         h = max(nr[c] * L_["py"][c] - (L_["py"][c] - L_["ih"][c]) for c in range(3)) + 16
         if row is None:
             h = max(h, 70)
+        if write:                                   # room to draw the exchange (10 new tens or ones)
+            h = max(h, 104)
         for c in range(3):
             body += f'<rect x="{X0[c]}" y="{y}" width="{cw[c]}" height="{h}" fill="white" stroke="{INK}" stroke-width="2"/>'
             per, px, py = L_["per"][c], L_["px"][c], L_["py"][c]
@@ -129,14 +131,18 @@ def colm(top, bot, op="+", ans=None, carry=None, exch=None, gets=(), cw=54, rh=5
     '?' (an empty box to write a missing digit). ans None = three empty boxes.
     carry = {col: '1'}: small carried digit under the answer (addition; col 0 = hundreds).
     exch = {col: 'new digit'}: cross out the top digit and write the new one small above it (subtraction).
-    gets = cols whose top digit gets a small 1 in front (it now has 10 more)."""
+    gets = cols whose top digit gets a small 1 in front (it now has 10 more).
+    A calculation to work out (ans None) leaves room for the student's own exchange marks: a strip above the
+    top digits in subtraction, an empty row under the answer in addition."""
+    room = ans is None
     pad = lambda s: (" " * 3 + s)[-3:]
     top, bot = pad(top), pad(bot)
     ans = "???" if ans is None else pad(ans)
     carry, exch = carry or {}, exch or {}
     lx = 40
     body, y = "", 3
-    ex_h = 26 if (exch or gets) else 0
+    ex_h = 26 if (exch or gets) else (30 if room and op != "+" else 0)
+    crow = 22 if carry else (30 if room and op == "+" else 0)
     if heads:
         for c in range(3):
             body += (f'<rect x="{lx+c*cw}" y="{y}" width="{cw}" height="30" fill="{HEAD[c]}" stroke="{INK}" stroke-width="2"/>'
@@ -157,7 +163,7 @@ def colm(top, bot, op="+", ans=None, carry=None, exch=None, gets=(), cw=54, rh=5
         return b
 
     # grid boxes
-    rows_h = [hgt, rh, rh * ans_rows + (22 if carry else 0)]
+    rows_h = [hgt, rh, rh * ans_rows + crow]
     for k, h in enumerate(rows_h):
         for c in range(3):
             body += f'<rect x="{lx+c*cw}" y="{y}" width="{cw}" height="{h}" fill="white" stroke="#9aa3ad" stroke-width="1.2"/>'
@@ -180,10 +186,10 @@ def colm(top, bot, op="+", ans=None, carry=None, exch=None, gets=(), cw=54, rh=5
     for c in range(3):
         body += cell(lx + c * cw, y, rh, ans[c])
     y += rh * ans_rows
-    if carry:
+    if crow:
         for c, d in carry.items():
             body += f'<text x="{lx+c*cw+cw/2}" y="{y+17}" {F} font-size="19" fill="{BLUE}" font-weight="700" text-anchor="middle">{d}</text>'
-        y += 22
+        y += crow
         body += f'<line x1="{lx-6}" y1="{y}" x2="{lx+3*cw+4}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
     else:
         body += f'<line x1="{lx-6}" y1="{y}" x2="{lx+3*cw+4}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
@@ -192,7 +198,10 @@ def colm(top, bot, op="+", ans=None, carry=None, exch=None, gets=(), cw=54, rh=5
 
 
 def side(*pics, gap=34):
-    return svg.side_by_side(*pics, gap=gap)
+    """pictures side by side; a write-in part makes the whole picture a write-in one (side_by_side drops the
+    parts' own root tags, so the mark must go on the new root)."""
+    out = svg.side_by_side(*pics, gap=gap)
+    return W(out) if any('data-write' in p[:200] for p in pics) else out
 
 
 # ------------------------------------------------------------------ empty number line

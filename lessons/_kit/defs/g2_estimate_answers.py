@@ -17,14 +17,14 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 2 · Step 20",
     warm_domains=["Time", "Money", "Shapes", "Data"],
     warm=[
-        dict(low=dict(q=f'1 hour after 11 o’clock is {SBOX} o’clock.', a="12 o’clock", slide="1 hour after 11 o’clock is ___ o’clock."),
+        dict(low=dict(q=f'How many minutes are in 1 hour? {SBOX}', a="60 minutes", slide="How many minutes are in 1 hour?"),
              high=dict(q=f'A quarter of an hour = {SBOX} minutes', a="15 minutes", slide="A quarter of an hour = ___ minutes")),
         dict(low=dict(q=f'1 quarter and 1 nickel = {SBOX}¢', a="30¢", slide="1 quarter and 1 nickel = ___¢"),
              high=dict(q=f'2 quarters, 2 dimes and 1 penny = {SBOX}¢', a="71¢", slide="2 quarters, 2 dimes and 1 penny = ___¢")),
         dict(low=dict(q=f'Which shape can roll?{choices(["cube", "sphere"])}', a="sphere", slide="Which shape can roll: a cube or a sphere?"),
              high=dict(q=f'How many flat faces does a cone have? {SBOX}', a="1", slide="How many flat faces does a cone have?")),
-        dict(low=dict(q=f'Red: 8 votes. Blue: 5 votes. Which color got fewer votes?{choices(["red", "blue"])}', a="blue",
-                      slide="Red: 8 votes. Blue: 5 votes. Which color got fewer votes?"),
+        dict(low=dict(q=f'Juice: 7 children. Milk: 4 children. Water: 9 children. How many children in all? {SBOX}', a="20",
+                      slide="Juice: 7 children. Milk: 4 children. Water: 9 children. How many children in all?"),
              high=dict(q=f'In a pictogram, each circle stands for 2 children. Football has 4 circles. How many children chose football? {SBOX}', a="8",
                        slide="Each circle stands for 2 children. Football has 4 circles. How many children chose football?")),
     ],
@@ -87,8 +87,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Estimate 806 − 291.", work=eq("806 is close to {B}. 291 is close to {B}.") + eq("Estimate: {B} − {B} = {B}"), a="800 − 300 = 500"),
-        dict(wide=True, prompt="Estimate 492 + 39. Then work it out exactly.",
-             work=eq("Estimate: {B} + {B} = {B}") + eqn("Exact: 492 + 39 = {B}"), a="490 + 40 = 530 (or 500 + 40 = 540) · Exact: 531"),
+        dict(wide=True, prompt="Estimate 492 + 39. Change 492 to a close hundred. Change 39 to a close ten. Then work it out exactly.",
+             work=eq("Estimate: {B} + {B} = {B}") + eqn("Exact: 492 + 39 = {B}"), a="500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate"),
     ],
 )
 
@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Draw a number line for each number with the hundreds at the ends and the halfway mark in red.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep number lines on the tables. Exact calculations have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the close hundred, estimate, compare. Leave the ★★★ juice and money problems until estimates are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li><li>492 + 39: about 530 (or 540); exact 531. Shows: estimates, then checks.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>806 − 291: about 500. Shows: finds the close hundreds.</li><li>492 + 39: 500 + 40 = 540 (accept 490 + 40 = 530); exact 531. Shows: keeps the 2-digit number (39 is close to 40, not 0), then checks.</li></ul>
 <h4>Show call</h4><p>Show a student's 286 + 315 = 501. “Estimate: 300 + 300 = 600. Is 501 sensible?” (No; exact 601: the last exchange was lost.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is close to ___, so the answer is about ___.” “My answer is / is not close to my estimate, so it is / is not sensible.”</p><h4>Support</h4><p>Number lines with hundreds marked, a hundred square and place value charts.</p>""",
@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
         watch="681 (forgets the exchanged ten). Response: “Add the small 1.”"),
     _gd(point="Which hundred is closer?",
         steps="1. Find the two hundreds each side. 2. Find the halfway mark (450, 250, 650). 3. Past halfway: the bigger hundred.",
-        tell="“Look at the tens digit: is it 5 or more?”",
+        tell="“Find the halfway mark. Is the number past it?”",
         ell="Frame: “___ is closer to ___.”",
         tier2="Three printed number lines.",
         watch="651 to 600 (first digit). Response: “650 is halfway. 651 is past it.”"),
