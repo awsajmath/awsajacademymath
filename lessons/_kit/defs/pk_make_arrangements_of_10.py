@@ -27,7 +27,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 9",
     warm_domains=["Height", "Number"],
     prereq=[
-        dict(q=f'How many stars? Touch and count.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="How many stars? Touch and count."),
+        dict(q=f'Count the stars.{V(rows_of([5, 5], "star", s=58, gap=16))}', a="10", slide="Count the stars."),
         dict(q=f'Circle the ten frame with <b>10</b>.{V(side(tenframe(9, s=48), tenframe(10, s=48), gap=40))}', a="the full frame", slide="Circle the ten frame with 10."),
     ],
     intro=dict(
@@ -37,39 +37,39 @@ L = dict(
         stem="I can see ___ here and ___ here. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="What does this tell us about 10?", svg=_two(["GB", "BG", "Y"], ["B", "YB", "GG"], s=62),
+        dict(prompt="Count the 10. Explain what you see.", svg=_two(["GB", "BG", "Y"], ["B", "YB", "GG"], s=62),
              a="“I can see 5 here and 5 here. There are 10 altogether.”",
              notes="SAY: 'What do you see?' Point to the first tray and count: 1 to 5. Then the second tray: 1 to 5. "
                    "Sweep both trays with your hand: 'altogether 10.' All say: 'I can see 5 here and 5 here. There are 10 altogether.'"),
-        dict(prompt="I move the 10. Is it still 10?", svg=side(tenframe(10, "pompom", s=56, cols=list("GBYGBYGBYG")), arrow(), TEN_RING, gap=26),
+        dict(prompt="Count again. Explain: is it still 10?", svg=side(tenframe(10, "pompom", s=56, cols=list("GBYGBYGBYG")), arrow(), TEN_RING, gap=26),
              a="Yes. Still 10: we only moved them.",
              notes="Fill a ten frame with 10 pom-poms and count them together. DO: Move them into a circle while children watch. "
                    "ASK: 'Is it still 10?' Count again, starting at a new pom-pom. SAY: 'I moved them, but there are still 10 altogether.'"),
     ],
     wedo=[
-        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["YBG", "GG", "BY"], ["G", "G", "Y"], s=58),
+        dict(prompt="Count each part. Count all of them.", svg=_two(["YBG", "GG", "BY"], ["G", "G", "Y"], s=58),
              a="“7 here and 3 here. 10 altogether.”",
              notes="ASK: 'How many in this tray?' A child touches and counts: 7. 'And here?' 3. Sweep both: 'How many altogether?' "
                    "Count all from 1: 10. All say the stem. 'A different way, still 10.'"),
-        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["GB", "BG", "GY"], ["GB", "YG"], s=58),
+        dict(prompt="Count each part. Count all of them.", svg=_two(["GB", "BG", "GY"], ["GB", "YG"], s=58),
              a="“6 here and 4 here. 10 altogether.”",
              notes="Children count each tray with you: 6, then 4. A child counts all 10, starting from any pom-pom. "
                    "ASK: 'Did it change when we started in a new place?' (No, still 10.) All say the stem."),
-        dict(prompt="How many here? How many here? How many altogether?", svg=_two(["YYY", "YYY", "BBB"], ["G"], s=58),
+        dict(prompt="Count each part. Count all of them.", svg=_two(["YYY", "YYY", "BBB"], ["G"], s=58),
              a="“9 here and 1 here. 10 altogether.”",
              notes="ASK: 'What do you see?' 9 in a big tray and 1 on its own. Count: 9 and 1. Sweep: 10 altogether. "
                    "ASK: 'Is 10 always 5 and 5?' (No: 7 and 3, 6 and 4, 9 and 1 are 10 too.)"),
-        dict(prompt="Ten Black Dots: are both 10? What is different?", svg=side(frame(rows_of([4, 3, 2, 1], "dot", s=40, gap=12), pad=14),
+        dict(prompt="Compare the 2 pictures. Count each one.", svg=side(frame(rows_of([4, 3, 2, 1], "dot", s=40, gap=12), pad=14),
                                                                                    frame(rows_of([5, 5], "dot", s=40, gap=12), pad=14), gap=50),
              a="Both are 10. They look different: one is a triangle, one is 2 rows of 5.",
              notes="Read Ten Black Dots (or show the two pictures). Children count each set of dots with you: 10 and 10. "
                    "ASK: 'What is the same? What is different?' Then partners play the barrier game: one makes 10 their way, the other copies it."),
     ],
     youdo=[
-        dict(stars=1, prompt="5 here and 5 here. How many altogether? Circle it.",
+        dict(stars=1, prompt="Count 5 and 5. Circle how many.",
              svg=stack(_two(["GB", "BG", "Y"], ["BY", "GB", "G"], s=52), numcards([5, 10]), gap=26),
              a="10"),
-        dict(stars=1, prompt="These are 10. I moved them. Circle how many now.",
+        dict(stars=1, prompt="Count the moved counters. Circle the number.",
              svg=stack(side(tenframe(10, "pompom", s=46, cols=list("BBBBBYYYYY")), arrow(), ring_of(10, "pompom", s=40, cols=list("BBBBBYYYYY")), gap=20),
                        numcards([8, 9, 10]), gap=22),
              a="10 (still 10)"),
@@ -81,7 +81,7 @@ L = dict(
              a="any arrangement of 10 dots"),
     ],
     exit=[
-        dict(wide=True, prompt="Say: “___ here and ___ here. ___ altogether.” I move them. How many now?",
+        dict(wide=True, prompt="1. Explain: “___ and ___. ___ altogether.” 2. Count again.",
              svg=side(_two(["GB", "BG", "GY"], ["GB", "YG"], s=50), arrow(), ring_of(10, "pompom", s=40, cols=list("GBBGGYGBYG")), gap=24), work="",
              a="“6 here and 4 here. 10 altogether.” Still 10 when moved."),
     ],
@@ -89,10 +89,10 @@ L = dict(
 L["warm4"] = [
     dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=60))}', a="the blue tower",
          slide="Circle the taller tower.", strand="Measures: height", when="last month", calc=False),
-    dict(q=f'7 balls, 1 more. Circle how many.{V(stack(side(rows_of([4, 3], "ball", s=60, gap=12), one("ball", 64, "#3f9b3a"), gap=30), numcards([7, 8, 9], w=64, h=76, fs=48), gap=18))}',
-         a="8", slide="7 balls, 1 more. Circle how many.", strand="Number: 1 more", when="last week", calc=False),
+    dict(q=f'Count 7 balls and 1 more. Circle the number.{V(stack(side(rows_of([4, 3], "ball", s=60, gap=12), one("ball", 64, "#3f9b3a"), gap=30), numcards([7, 8, 9], w=64, h=76, fs=48), gap=18))}',
+         a="8", slide="Count 7 balls and 1 more. Circle the number.", strand="Number: 1 more", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will make 10 in different ways and see that it is still 10."
+L["student_intro"] = "In this lesson we will show 10 in different ways."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B5 Step 9), keyed to problem types ----------
@@ -217,7 +217,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing 9 or 11. Response: “Count again. Touch each dot.”", reveals="Can make and describe an arrangement of 10. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we say 6 here and 4 here, then see them moved.",
+    _gd(intro="In this problem we count 6 and 4. Then we move them.",
         steps=["Count each tray: 6 and 4.", "Say: “6 here and 4 here. 10 altogether.”", "Watch the teacher move them.", "Say how many now: still 10."],
         tools=[{"k": "partwhole", "whole": 10, "parts": [6, 4]}, {"k": "counters", "n": 10, "color": "red"}],
         point="Read a part and part arrangement of 10; it stays 10 when moved.",

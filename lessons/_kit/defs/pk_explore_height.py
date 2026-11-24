@@ -17,7 +17,7 @@ L = dict(
     ican="I can find what is tall and what is short.",
     ccss="K.MD.A.1",
     wrm="WRM Reception · Spring Block 4 · Step 3",
-    student_intro="In this lesson we will look at how tall things are and say “tall” or “short”.",
+    student_intro="In this lesson we will find tall and short.",
     warm_domains=["Mass", "Doubles"],
     warm4=[
         dict(q=f'<p>Circle the <b>heavier</b> one.</p>{V(balance("feather", "brick", heavy="right"))}',
@@ -38,30 +38,30 @@ L = dict(
         stem="The ___ is tall. The ___ is short.",
     ),
     ido=[
-        dict(prompt="Which flower is tall?", svg=heights([("sunflower", 260, YEL), ("sunflower", 110, PNK)], gap=90),
+        dict(prompt="Find the tall flower.", svg=heights([("sunflower", 260, YEL), ("sunflower", 110, PNK)], gap=90),
              a="the yellow flower. “The yellow flower is tall.”",
              notes="SAY: 'Both flowers stand on the ground.' Run a finger from the bottom to the top of each. "
                    "'This flower reaches up high. The yellow flower is tall.' Children stretch up tall. All say it."),
-        dict(prompt="Which tower is short?", svg=heights([("tower", 6, ORG), ("tower", 2, PUR)], gap=90),
+        dict(prompt="Find the short tower.", svg=heights([("tower", 6, ORG), ("tower", 2, PUR)], gap=90),
              a="the purple tower. “The purple tower is short.”",
              notes="Build two real towers. SAY: 'Look from the bottom to the top.' Point to the top of each. "
                    "'This tower does not reach up high. The purple tower is short.' Children crouch down small: 'short'."),
     ],
     wedo=[
-        dict(prompt="Which tower is tall?", svg=heights([("tower", 3, GRN), ("tower", 7, YEL)], gap=90),
+        dict(prompt="Find the tall tower.", svg=heights([("tower", 3, GRN), ("tower", 7, YEL)], gap=90),
              a="the yellow tower. “The yellow tower is tall.”",
              notes="ASK: 'Which tower reaches up high?' A child points to the top of the yellow tower. All say: 'The yellow tower is tall.' "
                    "ASK: 'And the green tower?' (short)"),
-        dict(prompt="Ali and Mariam build towers. Whose tower is taller?",
+        dict(prompt="Find the taller tower.",
              svg=heights([("kid", 190, BLU, {"style": "short"}), ("tower", 6, LBLU), ("tower", 3, RED), ("kid", 180, PNK, {"skirt": True, "style": "scarf", "hair": PUR})], gap=26),
              a="Ali's tower. “Ali's tower is taller than Mariam's tower.”",
              notes="SAY: 'Ali built this tower. Mariam built this tower.' ASK: 'Whose tower reaches up higher?' "
                    "A child points. All say: 'Ali's tower is taller.' ASK: 'So Mariam's tower is ...?' (shorter)"),
-        dict(prompt="What do you notice about the two towers?", svg=heights([("tower", 4, ORG), ("tower", 4, BLU)], gap=90),
+        dict(prompt="Compare the 2 towers.", svg=heights([("tower", 4, ORG), ("tower", 4, BLU)], gap=90),
              a="Both towers are the same height.",
              notes="Hold a ruler or book flat across the tops of two real towers. ASK: 'What do you notice?' "
                    "SAY: 'The tops are level. Both towers are the same height.' Children hold two hands level."),
-        dict(prompt="Build a tower taller than my tower.", svg=heights([("tower", 3, GRN), ("gap", 220, None)], gap=60),
+        dict(prompt="Show a tower taller than my tower.", svg=heights([("tower", 3, GRN), ("gap", 220, None)], gap=60),
              a="any tower of 4 or more cubes",
              notes="Build a tower of 3. ASK: 'Who can build a tower taller than mine?' A child builds next to it. "
                    "Check: 'Does it reach up higher?' Then: 'Who can build one the same height? A shorter one?'"),
@@ -77,7 +77,7 @@ L = dict(
              a="a tower drawn that reaches higher than the purple tower"),
     ],
     exit=[
-        dict(wide=True, prompt="Point to the tall tower. Point to the short tower.", svg=heights([("tower", 2, BLU), ("tower", 6, RED)], gap=110), work="",
+        dict(wide=True, prompt="1. Show the tall tower. 2. Show the short tower.", svg=heights([("tower", 2, BLU), ("tower", 6, RED)], gap=110), work="",
              a="tall: red tower; short: blue tower. “The red tower is tall.” Then builds a tower taller than the teacher's."),
     ],
 )
@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
         watch="Circling the bottom. Response: “The top is the highest cube.”",
         stuck="Gate: if a child mixes up top and bottom, stand and touch feet (bottom) and head (top)."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will look at how tall things are and say “tall” or “short”.",
+L["learn_guide"] = _gd(intro="In this lesson we will find tall and short.",
                        point="Look from the bottom to the top: tall reaches up high, short does not.",
                        ell="Pre-teach 3 words: tall (stretch up), short (crouch down), height (hand moves up from the floor).",
                        student="“The ___ is tall.” “The ___ is short.” Rehearse: choral, partner, on your own.",

@@ -38,29 +38,29 @@ L = dict(
         stem="This shape is a ___. It has flat faces / a curved surface.",
     ),
     ido=[
-        dict(prompt="What is this shape? How do you know?", svg=named("cube", "yellow", "cube"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("cube", "yellow", "cube"),
              a="“This shape is a cube. It has flat faces.”",
              notes="Hold up a real cube. SAY: 'This is a cube. I can hold it: it is solid.' Rub each face: 'Flat face, flat face.' "
                    "Put it down: 'It stacks. It does not roll.' All say: 'This shape is a cube. It has flat faces.'"),
-        dict(prompt="What is this shape? How do you know?", svg=named("cuboid", "blue", "cuboid"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("cuboid", "blue", "cuboid"),
              a="“This shape is a cuboid. It has flat faces.”",
              notes="Hold up a real cuboid and a cereal box. SAY: 'This is a cuboid. It is like a box.' Rub the faces: 'flat faces'. "
                    "ASK: 'Is it the same as the cube?' (it is longer) All say the stem."),
     ],
     wedo=[
-        dict(prompt="What is this shape? How do you know?", svg=named("sphere", "red", "sphere"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("sphere", "red", "sphere"),
              a="“This shape is a sphere. It has a curved surface.”",
              notes="Pass round a ball. ASK: 'Is it flat anywhere?' (no) SAY: 'It has a curved surface. It rolls.' "
                    "Watch for 'circle': 'A circle is flat. This is solid: a sphere.' All say the stem."),
-        dict(prompt="What is this shape? How do you know?", svg=named("cylinder", "purple", "cylinder"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("cylinder", "purple", "cylinder"),
              a="“This shape is a cylinder. It has flat faces and a curved surface.”",
              notes="Hold up a cylinder and a crisp tube. Children rub the flat ends: 'flat face'. Then the side: 'curved surface'. "
                    "ASK: 'Does it roll? Does it stack?' (both) All say the stem."),
-        dict(prompt="What is this shape? How do you know?", svg=named("cone", "green", "cone"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("cone", "green", "cone"),
              a="“This shape is a cone. It has a flat face and a curved surface.”",
              notes="Hold up a cone (or a party hat). Rub the bottom: '1 flat face.' Rub the side: 'a curved surface.' "
                    "Point to the tip. All say: 'This shape is a cone.'"),
-        dict(prompt="What is this shape? How do you know?", svg=named("pyramid", "pink", "pyramid"),
+        dict(prompt="Find the shape name. Explain how you know.", svg=named("pyramid", "pink", "pyramid"),
              a="“This shape is a pyramid. It has flat faces.”",
              notes="Hold up a pyramid. Point to the top: 'It comes to a point.' Rub the faces: 'flat faces'. "
                    "Then sort real shapes into 2 hoops: spheres and cubes. ASK: 'How do you know?'"),
@@ -77,18 +77,18 @@ L = dict(
              a="can to cylinder, ball to sphere, box to cuboid"),
     ],
     exit=[
-        dict(wide=True, prompt="Point to the sphere. Does it roll or stack?",
+        dict(wide=True, prompt="1. Find the sphere. 2. Explain: roll or stack?",
              svg=row_fit([solid3("cube", 120, "blue"), solid3("cylinder", 120, "purple"), solid3("sphere", 120, "red"), solid3("cone", 120, "green")], cw=110, ch=110, gap=40), work="",
              a="the sphere: it rolls (a curved surface)"),
     ],
 )
 L["warm4"] = [
-    dict(q=f'What comes next? Circle it.{V(stack(pattern(["apple", "banana", "apple", "banana"], s=56, gap=10), choose(["apple", "banana"], s=60, write=False), gap=16))}',
-         a="the apple", slide="Apple, banana, apple, banana ... What comes next?", strand="Pattern", when="last term", calc=False),
+    dict(q=f'Circle what comes next.{V(stack(pattern(["apple", "banana", "apple", "banana"], s=56, gap=10), choose(["apple", "banana"], s=60, write=False), gap=16))}',
+         a="the apple", slide="Apple, banana, apple, banana ... Circle what comes next.", strand="Pattern", when="last term", calc=False),
     dict(q=f'Circle the double.{V(side(ladybird(3, 3, s=120), ladybird(2, 3, s=120), gap=30))}', a="3 and 3",
          slide="Circle the ladybird that is a double.", strand="Number: doubles", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will name 3-D shapes: cube, cuboid, sphere, cylinder, cone and pyramid."
+L["student_intro"] = "In this lesson we will name 3-D shapes."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 1), keyed to problem types ----------

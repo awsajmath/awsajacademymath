@@ -1026,6 +1026,17 @@
    "ccss": "4.NF.C.5"
   },
   {
+   "id": "G4_Angles_are_additive",
+   "grade": "G4",
+   "title": "Angles are additive: find an unknown angle in a decomposed angle",
+   "path": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+   "sheet": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/sheet.pdf",
+   "extra": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #31",
+   "ccss": "4.MD.C.7"
+  },
+  {
    "id": "G4_Common_factors",
    "grade": "G4",
    "title": "Common factors",
@@ -1284,7 +1295,7 @@
    "path": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
    "sheet": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/sheet.pdf",
    "extra": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/extra.pdf",
-   "slides": 21,
+   "slides": 18,
    "wrm": "Custom CCSS lesson · #27",
    "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
   },

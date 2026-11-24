@@ -454,7 +454,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
-    rows = max(calc_rows(_text(t)) for t in texts)
+    rows = max(calc_rows(_text(t)) for t in texts) + (2 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
@@ -858,7 +858,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
-            long_ = nb and ' ' in txt.strip() and ',' not in txt and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
+            long_ = nb and ' ' in txt.strip() and (',' not in txt or avail >= 150) and 1.08 * (_em(txt) * FD + nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .94
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
                 # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
@@ -880,7 +880,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)
         f = max(F * (wr if wordyf else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
-        def need(f): return max([1.08 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+        def need(f): return max([1.12 * (t * f + n * (max(b * f, floor_w) + .3 * f)) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)

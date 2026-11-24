@@ -6,7 +6,7 @@ EE M.EE.5.MD.1.a (tell time to the half or quarter hour) has no length access po
 the yard bar and real rulers. Pictures: conversion tables and a yard bar (3 feet, 36 inches), our own."""
 import svg
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (conv_table, yard_bar, frame, vis, finish, warm_guide, N, guide, learn_guide)
+from defs._cc_b5 import (conv_table, yard_bar, yard_row, frame, vis, finish, warm_guide, N, guide, learn_guide)
 
 CV = lambda n, each, unit: {"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": "?", "unit": unit, "answer": n * each}
 GP = lambda total, each, unit: {"k": "barmodel", "mode": "group", "total": total, "each": each, "groups": "?", "unit": unit, "answer": total // each}
@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [5, None]]), work=frame(f'5 feet = {BOX} inches'), a="60"),
         dict(prompt="Convert yards to feet.", work=frame(f'4 yards = {BOX} feet'), a="12"),
         dict(prompt="1 mile = 5,280 feet. Convert miles to feet.", work=frame(f'2 miles = 2 × 5,280 = {BOX} feet'), a="10,560"),
-        dict(prompt="Convert feet to yards.", svg=yard_bar(3), work=frame(f'9 feet = {BOX} yards'), a="3"),
+        dict(prompt="Convert feet to yards.", svg=yard_row(3), work=frame(f'9 feet = {BOX} yards'), a="3"),
     ],
     youdo=[
         dict(stars=1, prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),

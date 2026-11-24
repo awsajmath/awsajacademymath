@@ -54,29 +54,29 @@ L = dict(
         stem="I can see a ___.",
     ),
     ido=[
-        dict(prompt="What can you see on the map?", svg=M(rings=["playground"]),
+        dict(prompt="Find things on the map.", svg=M(rings=["playground"]),
              a="“I can see a playground.”",
              notes="SAY: 'This is a map of a school. A bird looks down from the sky.' Point to the playground. SAY: 'I can see a playground.' "
                    "Touch the slide and the round climbing frame. Children say it with you."),
-        dict(prompt="The playground is next to the school.", svg=M(hand="school"),
+        dict(prompt="Find the playground next to the school.", svg=M(hand="school"),
              a="“The playground is next to the school.”",
              notes="Point to the school, then the playground. SAY: 'The playground is next to the school. They are side by side.' "
                    "Children put 2 hands side by side: next to. All say the sentence."),
     ],
     wedo=[
-        dict(prompt="What else can you see? Find the car park.", svg=M(hand="car park"),
+        dict(prompt="Find the car park.", svg=M(hand="car park"),
              a="“I can see a car park.” It has cars in it.",
              notes="ASK: 'What else can you see?' Take answers: road, cars, trees, pitch. A child comes and points to the car park. "
                    "Count the cars together. All say: 'I can see a car park.'"),
-        dict(prompt="Where is the car park?", svg=M(rings=["car park", "road"]),
+        dict(prompt="Explain where the car park is.", svg=M(rings=["car park", "road"]),
              a="“The car park is above the road.”",
              notes="Trace from the road up to the car park with a finger. SAY: 'On the map, above means higher on the page.' "
                    "ASK: 'Where is the car park?' Children answer: 'The car park is above the road.'"),
-        dict(prompt="Where are the palm trees?", svg=M(hand="garden"),
+        dict(prompt="Find the palm trees.", svg=M(hand="garden"),
              a="“The garden is next to the car park.” It is above the road.",
              notes="ASK: 'What can you see here?' (palm trees, a garden) 'Where is the garden?' Forced choice: 'Next to the car park or below the school?' "
                    "All say: 'The garden is next to the car park.'"),
-        dict(prompt="Follow my map. Go from the school to the garden.", svg=M(route=ROUTE_GARDEN),
+        dict(prompt="Show the way from the school to the garden.", svg=M(route=ROUTE_GARDEN),
              a="out of the school door, along the path, over the crossing, to the garden",
              notes="Start at the dot by the school door. Trace the dashed line with a finger: 'Out of the door, along the path, over the crossing, to the garden.' "
                    "Children trace in the air. ASK: 'Can you follow my map to the garden?'"),
@@ -88,7 +88,7 @@ L = dict(
         dict(stars=3, prompt="Draw a line from the school to the pitch.", svg=M(), a="a line out of the school door, along the path, down to the pitch (at the bottom)"),
     ],
     exit=[
-        dict(wide=True, prompt="Tell me 1 thing you can see on the map. Where is the car park?", svg=M(), work="",
+        dict(wide=True, prompt="1. Find 1 thing on the map. 2. Find the car park.", svg=M(), work="",
              a="names a place (school, playground, car park, road, pitch, garden); “The car park is above the road.”"),
     ],
 )

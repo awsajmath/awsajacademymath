@@ -29,7 +29,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 6 · Step 6",
     warm_domains=["Shape", "Shape"],
     prereq=[
-        dict(q=f'What comes next? Circle it.{V(stack(train([RED, BLUE, RED, BLUE], s=56, blanks=1, q=True), side(train([RED], s=56), train([BLUE], s=56), gap=60), gap=16))}', a="red", slide="Red, blue, red, blue ... What comes next?"),
+        dict(q=f'Circle what comes next.{V(stack(train([RED, BLUE, RED, BLUE], s=56, blanks=1, q=True), side(train([RED], s=56), train([BLUE], s=56), gap=60), gap=16))}', a="red", slide="Red, blue, red, blue ... Circle what comes next."),
         dict(q=f'Circle the mistake.{V(train([RED, BLUE, RED, BLUE, BLUE, BLUE], s=52))}', a="the 5th cube (it should be red)", slide="Red, blue, red, blue ... Circle the mistake."),
     ],
     intro=dict(
@@ -39,45 +39,45 @@ L = dict(
         stem="The ___ comes next. The pattern is ___, ___, ___.",
     ),
     ido=[
-        dict(prompt="What pattern can you see? What will come next?", svg=beads(list("BPP") * 3, s=56, blanks=1),
+        dict(prompt="Find the pattern. Show what comes next.", svg=beads(list("BPP") * 3, s=56, blanks=1),
              a="blue. “The pattern is blue, pink, pink. Blue comes next.”",
              notes="Point and say each bead: 'blue, pink, pink; blue, pink, pink ...' Loop the part that repeats. "
                    "ASK: 'What will come next?' SAY: 'After pink, pink comes blue.' Thread a blue bead."),
-        dict(prompt="What pattern can you see? What will come next?", svg=beads(list("BBY") * 3, s=56, blanks=1),
+        dict(prompt="Find the pattern. Show what comes next.", svg=beads(list("BBY") * 3, s=56, blanks=1),
              a="blue. “The pattern is blue, blue, yellow. Blue comes next.”",
              notes="All say the beads together. ASK: 'Which bit repeats?' (blue, blue, yellow) 'What comes next?' (blue) "
                    "A child threads it. Then copy the string: children thread the same beads on their own laces."),
     ],
     wedo=[
-        dict(prompt="What pattern can you see? What will come next?", svg=beads(list("BPY") * 2 + ["B"], s=56, blanks=1),
+        dict(prompt="Find the pattern. Show what comes next.", svg=beads(list("BPY") * 2 + ["B"], s=56, blanks=1),
              a="pink. “The pattern is blue, pink, yellow. Pink comes next.”",
              notes="Children say it with you: 'blue, pink, yellow ...' ASK: 'Blue was last. What comes after blue?' (pink) "
                    "A child adds a pink bead. All say the stem."),
-        dict(prompt="Copy my tower pattern under it.", svg=stack(train([RED, BLUE, BLUE, RED] * 2, s=56), train([], s=56, blanks=8), gap=20),
+        dict(prompt="Show the same tower pattern under it.", svg=stack(train([RED, BLUE, BLUE, RED] * 2, s=56), train([], s=56, blanks=8), gap=20),
              a="red, blue, blue, red, red, blue, blue, red",
              notes="Show a cube train: red, blue, blue, red, red, blue, blue, red. Children build the same train underneath, cube by cube, "
                    "checking each one: 'Same as mine?' SAY: 'It starts and ends with red, then starts again.'"),
-        dict(prompt="Loose parts: what comes next?", svg=objs(["shell", "button", "flower", "star"] * 2 + ["shell"], s=64, gap=10, blanks=1),
+        dict(prompt="Find what comes next.", svg=objs(["shell", "button", "flower", "star"] * 2 + ["shell"], s=64, gap=10, blanks=1),
              a="button. “The pattern is shell, button, flower, star. The button comes next.”",
              notes="Lay shells, buttons, flowers and stars on a wavy line. Say it together. ASK: 'What comes after the shell?' (button) "
                    "Children copy the pattern with their own loose parts and keep it going."),
-        dict(prompt="Outside: what comes next?", svg=objs(["ball", "ball", "cube", "cube"] * 2 + ["ball"], s=64, gap=10, blanks=1, cols=["Y", "Y", "R", "R"] * 2 + ["Y"]),
+        dict(prompt="Find what comes next outside.", svg=objs(["ball", "ball", "cube", "cube"] * 2 + ["ball"], s=64, gap=10, blanks=1, cols=["Y", "Y", "R", "R"] * 2 + ["Y"]),
              a="ball. “The pattern is ball, ball, block, block. The ball comes next.”",
              notes="Outside, make a big pattern with balls and blocks (or tyres and crates): ball, ball, block, block. "
                    "Children walk along it saying it aloud. ASK: 'One ball is there. What comes next?' (another ball)"),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="What comes next? Color the bead.", svg=beads(list("RBRBRB") + ["R"], s=56, blanks=1, q=False).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=1, wide=True, prompt="Color the next bead.", svg=beads(list("RBRBRB") + ["R"], s=56, blanks=1, q=False).replace('<svg ', '<svg data-write="1" ', 1),
              a="blue"),
-        dict(stars=1, wide=True, prompt="Copy the pattern: color the cubes under it.", svg=stack(train([RED, YEL, YEL] * 2, s=60), train([], s=60, blanks=6), gap=20).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=1, wide=True, prompt="Color the cubes under it. Show the same pattern.", svg=stack(train([RED, YEL, YEL] * 2, s=60), train([], s=60, blanks=6), gap=20).replace('<svg ', '<svg data-write="1" ', 1),
              a="red, yellow, yellow, red, yellow, yellow"),
         dict(stars=2, wide=True, prompt="Draw the next 2.", svg=objs(["apple", "banana", "banana"] * 2 + ["apple"], s=70, gap=12, blanks=2, q=False).replace('<svg ', '<svg data-write="1" ', 1),
              a="banana, banana"),
-        dict(stars=3, wide=True, prompt="Keep the pattern going. Color the next 3 beads.", svg=beads(list("RBBR") * 2, s=50, blanks=3, q=False).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=3, wide=True, prompt="Color the next 3 beads.", svg=beads(list("RBBR") * 2, s=50, blanks=3, q=False).replace('<svg ', '<svg data-write="1" ', 1),
              a="red, blue, blue"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy this pattern, then add the next 2. Say: “The pattern is ___, ___, ___.”",
+        dict(wide=True, prompt="1. Show the same pattern. 2. Show the next 2.",
              svg=beads(list("RBB") * 3, s=54, blanks=2), work="",
              a="red, blue. “The pattern is red, blue, blue.”"),
     ],
@@ -85,10 +85,10 @@ L = dict(
 L["warm4"] = [
     dict(q=f'Circle the <b>triangle</b> shape.{V(side(flat("square", 80, "#f2c418"), flat("circle", 80, "#f2c418"), flat("triangle", 80, "#f2c418"), gap=30))}', a="the triangle",
          slide="Circle the triangle.", strand="Shape: 2-D", when="last term", calc=False),
-    dict(q=f'Which shape is best for the bottom of a tower? Circle it.{V(row_fit([solid3("cone", 110, "green"), solid3("cuboid", 110, "orange")], cw=110, ch=100, gap=50))}', a="the cuboid",
-         slide="Which shape is best for the bottom of a tower?", strand="Shape: 3-D", when="last week", calc=False),
+    dict(q=f'Circle the best shape for the bottom.{V(row_fit([solid3("cone", 110, "green"), solid3("cuboid", 110, "orange")], cw=110, ch=100, gap=50))}', a="the cuboid",
+         slide="Circle the best shape for the bottom.", strand="Shape: 3-D", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will copy patterns and keep them going."
+L["student_intro"] = "In this lesson we will copy and continue patterns."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 6), keyed to problem types ----------
@@ -212,7 +212,7 @@ for p, g in zip(L["youdo"], [
         watch="Coloring blue first. Response: “The last part ended. How does it start?”", reveals="Continues a harder pattern. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we copy red, blue, blue and add the next 2.",
+    _gd(intro="In this problem we copy red, blue, blue. We add 2 more.",
         steps=["Say it: red, blue, blue ...", "Copy it with beads.", "Add the next 2: red, blue.", "Say: “The pattern is red, blue, blue.”"],
         tools=[{"k": "cube"}],
         point="Copy and continue an ABB pattern; name the part that repeats.",

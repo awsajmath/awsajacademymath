@@ -23,7 +23,7 @@ L = dict(
     ican="I can make a pattern with my own rule.",
     ccss="",
     wrm="WRM Reception · Summer Block 5 · Step 2",
-    student_intro="In this lesson we will choose a rule and make our own pattern.",
+    student_intro="In this lesson we will make our own pattern.",
     warm4=[
         dict(q=f'Count the stars.{V(grid_of("star", 6, per=3, s=70, gap=18))}', a="6", slide="Count the stars.", strand="Number", when="fluency", calc=False),
         dict(q=f'Circle the double.{V(side(F(ladybug(3, 3, s=130)), F(ladybug(3, 2, s=130)), gap=24))}',
@@ -46,43 +46,43 @@ L = dict(
         stem="My rule is ___. I have made a ___ pattern.",
     ),
     ido=[
-        dict(prompt="The puppet made a pattern. What is the rule?", svg=stack(says("What is my rule?", s=120), pline([DG, DB, DR] * 3, s=74, u=3, loops=1), gap=20),
+        dict(prompt="Find the rule of the pattern.", svg=stack(says("What is my rule?", s=120), pline([DG, DB, DR] * 3, s=74, u=3, loops=1), gap=20),
              a="“The rule is green, blue, red.”",
              notes="Use the class puppet. SAY (puppet): 'I made a pattern. Can you find my rule?' Point and chant: green, blue, red, green ... "
                    "Loop the first green, blue, red. SAY: 'Green, blue, red. Then it goes again. The puppet's rule is green, blue, red.'"),
-        dict(prompt="The puppet's rule is stick, stone, stone. Is it right?", svg=stack(says("My rule is stick, stone, stone.", s=110, fs=24), pline(["stick", "stone", "stone"] * 3, s=70), gap=20),
+        dict(prompt="Compare: the rule is stick, stone, stone.", svg=stack(says("My rule is stick, stone, stone.", s=110, fs=24), pline(["stick", "stone", "stone"] * 3, s=70), gap=20),
              a="Yes: stick, stone, stone, again and again.",
              notes="SAY: 'I will make my own rule. I choose a stick and 2 stones.' Build it with real sticks and stones, saying each one: "
                    "'stick, stone, stone.' DO: Make it 3 times. SAY: 'My rule is stick, stone, stone. I have made a stick, stone, stone pattern.'"),
     ],
     wedo=[
-        dict(prompt="Make a bracelet. The rule is red, red, blue.", svg=beads(9, s=60, cols=[RED, RED, BLUE] * 2, write=False),
+        dict(prompt="Show a bracelet: red, red, blue.", svg=beads(9, s=60, cols=[RED, RED, BLUE] * 2, write=False),
              a="red, red, blue (the last 3 beads)",
              notes="Jewelry workshop: thread beads on a string. SAY each bead as it goes on: 'red, red, blue.' ASK: 'What do we need to finish my bracelet?' "
                    "Children say: 'I need red, red, blue to finish my pattern.'"),
-        dict(prompt="The puppet stopped. Is it a pattern?", svg=stack(says("My rule is cup, cup, spoon.", s=110, fs=24), pline(["cup9", "cup9", "spoon"], s=80, blanks=3, q=True), gap=20),
+        dict(prompt="Explain: is it a pattern?", svg=stack(says("My rule is cup, cup, spoon.", s=110, fs=24), pline(["cup9", "cup9", "spoon"], s=80, blanks=3, q=True), gap=20),
              a="Not yet. Do the rule again: cup, cup, spoon.",
              notes="The puppet makes the rule only once and stops. ASK: 'Is it a pattern?' SAY: 'A pattern goes again and again. Do the rule again.' "
                    "A child puts cup, cup, spoon. Then again. All say: 'The rule is cup, cup, spoon.'"),
-        dict(prompt="A pattern round a plate. What is the rule?", svg=plate_ring([CR, CY] * 4, R=110, s=56),
+        dict(prompt="Find the rule on the plate.", svg=plate_ring([CR, CY] * 4, R=110, s=56),
              a="red, yellow (or yellow, red: start anywhere)",
              notes="Put red and yellow counters round a paper plate. ASK: 'What is the rule?' Start at the top: red, yellow. "
                    "SAY: 'A circle has no end. We can start at yellow too: yellow, red.' Children make their own plate pattern with cubes."),
-        dict(prompt="Guess my rule.", svg=pline(["palm", "palm", ("camel", None)] * 3, s=78),
+        dict(prompt="Find my rule.", svg=pline(["palm", "palm", ("camel", None)] * 3, s=78),
              a="palm, palm, camel",
              notes="Partner game: one child makes a pattern with picture cards, the partner guesses the rule. Model it first: palm, palm, camel. "
                    "ASK: 'What is my rule? How do you know?' Then partners swap."),
     ],
     youdo=[
-        dict(stars=1, prompt="Finish the plate. The rule is red, yellow.", svg=fit(plate_ring([CR, CY], n=8, R=110, s=56), 280),
+        dict(stars=1, prompt="Color the plate: red, yellow.", svg=fit(plate_ring([CR, CY], n=8, R=110, s=56), 280),
              a="red, yellow, red, yellow, red, yellow round the plate"),
         dict(stars=1, wide=True, prompt="Circle the pattern with the rule: star, flower.",
              svg=side(F(unit_card(["star", "flower"], s=80)), stack(F(pline(["star", "flower"] * 2, s=70)), F(pline(["star", "star", "flower", "flower"], s=70)), gap=22), gap=50),
              a="the middle line (star, flower, star, flower)"),
-        dict(stars=2, prompt="Choose 2 colors. Make your rule. Color it 3 times.",
+        dict(stars=2, prompt="1. Find 2 colors. 2. Color your rule 3 times.",
              svg=fit(stack(ubox(2, 2, s=74, circles=True, write=False), ubox(1, 2, s=74, circles=True, write=False), gap=16), 290),
              a="the same 2-color rule in all 3 boxes (e.g. green, yellow)"),
-        dict(stars=3, wide=True, prompt="Choose 3 colors. Make your rule. Color it 2 times.",
+        dict(stars=3, wide=True, prompt="1. Find 3 colors. 2. Color your rule 2 times.",
              svg=stack(ubox(1, 3, s=84, cube=True, write=False), ubox(1, 3, s=84, cube=True, write=False), gap=24),
              a="the same 3-color rule in both boxes (e.g. red, blue, yellow)"),
     ],
@@ -128,7 +128,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each star; count the spots on each wing; put a real ball under a table; hold a real apple and melon.")
-L["learn_guide"] = _gd(intro="In this lesson we will choose a rule and make our own pattern.", point="I choose a rule. I make it again and again.",
+L["learn_guide"] = _gd(intro="In this lesson we will make our own pattern.", point="I choose a rule. I make it again and again.",
                        ell="Pre-teach 3 words: rule (loop one repeat with your hands), choose (point and pick), finish (sweep to the end of the line).",
                        student="“My rule is ___. I have made a ___ pattern.” Rehearse: choral, partner, on your own.",
                        tier2="Give 2 colors of beads only. Say the rule as each bead goes on.")

@@ -21,7 +21,7 @@ L = dict(
     ican="I can find 9 and 10.",
     ccss="K.CC.B.4, K.CC.B.5",
     wrm="WRM Reception · Spring Block 5 · Step 1",
-    student_intro="In this lesson we will count to find groups of 9 and 10.",
+    student_intro="In this lesson we will find 9 and 10.",
     warm_domains=["Day and night", "Height"],
     warm4=[
         dict(q=f'<p>Circle the <b>day</b> picture.</p>{V(cards(["night", "noon"], s=110, gap=30))}',
@@ -30,8 +30,8 @@ L = dict(
              a="the red tower (right)", slide="Circle the shortest tower.", strand="Height", when="last week"),
     ],
     prereq=[
-        dict(q=f'<p>Touch and count the stars. Circle the number.</p>{V(stack(line_of("star", 8, s=40, gap=8), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
-             a="8", slide="Touch and count the stars. Circle the number."),
+        dict(q=f'<p>Count the stars. Circle the number.</p>{V(stack(line_of("star", 8, s=40, gap=8), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
+             a="8", slide="Count the stars. Circle the number."),
         dict(q=f'<p>Count the counters. Circle the number.</p>{V(stack(tenframe(7, s=48), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
              a="7", slide="Count the counters on the ten frame. Circle the number."),
     ],
@@ -42,31 +42,31 @@ L = dict(
         stem="I counted ___. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="How many counters?", svg=tenframe(9, s=86),
+        dict(prompt="Count the counters.", svg=tenframe(9, s=86),
              a="9. “There are 9 altogether.”",
              notes="SAY: 'I touch each counter once.' Touch and count slowly: 1 to 9. 'The last number I say is 9. There are 9 altogether.' "
                    "Point to the empty box: 'One box is empty. 9 is one less than a full ten frame.'"),
-        dict(prompt="Match the picture to the number: 9 or 10?", svg=side(F(tenframe(10, s=62)), numcards([9, 10], w=90, h=110, fs=72, gap=40, write=False), gap=70),
+        dict(prompt="Match the picture to 9 or 10.", svg=side(F(tenframe(10, s=62)), numcards([9, 10], w=90, h=110, fs=72, gap=40, write=False), gap=70),
              a="10: the ten frame is full",
              notes="SAY: 'Is it 9 or 10?' Touch and count together: 1 to 10. 'The frame is full. A full ten frame is 10.' "
                    "Point to the card 10. All say: 'There are 10 altogether.'"),
     ],
     wedo=[
-        dict(prompt="Which cards show 9? Which do not show 9?",
+        dict(prompt="Find the cards that show 9.",
              svg=side(F(tenframe(9, s=40)), F(tens_of("apple", 9, s=36, gap=8)), F(hands(8, s=90)), F(domino(4, 5, s=56)), gap=20),
              a="9: the ten frame, the apples and the domino; not 9: the hands (8)",
              notes="Show the cards one at a time. Children touch and count each. ASK: 'Is it 9?' Sort into two hoops: '9' and 'not 9'. "
                    "For the hands: 'Count the fingers: 8. Not 9.'"),
-        dict(prompt="Which cards show 10? Which do not show 10?",
+        dict(prompt="Find the cards that show 10.",
              svg=side(F(hands(10, s=90)), F(tenframe(9, s=40)), F(tens_of("car", 10, s=38, gap=8)), F(domino(5, 5, s=56)), gap=20),
              a="10: the hands, the cars and the domino; not 10: the ten frame (9)",
              notes="Repeat with 10. Hold up ten fingers: 'Ten fingers, 10.' Count the cars together. "
                    "For the ten frame: 'One box is empty. It is 9, not 10.' Sort into '10' and 'not 10'."),
-        dict(prompt="Number hunt: how many ducks altogether?", svg=scat("duck", 10, w=520, h=260, s=70, seed=5),
+        dict(prompt="Count all the ducks.", svg=scat("duck", 10, w=520, h=260, s=70, seed=5),
              a="10 ducks",
              notes="SAY: 'The ducks are all mixed up. How can we count them?' Model touching each duck and crossing it off (or putting a counter on it). "
                    "Count together: 1 to 10. All say: 'There are 10 ducks altogether.'"),
-        dict(prompt="How many beads are on the left?", svg=beads(9, r=24),
+        dict(prompt="Count the beads on the left.", svg=beads(9, r=24),
              a="9 beads (5 red and 4 blue)",
              notes="Push beads across a real bead string one at a time while children count. Stop at 9. "
                    "SAY: '5 red and 4 more. 9 beads.' ASK: 'How many more to make 10?' (1) Push it: '10.'"),
@@ -83,7 +83,7 @@ L = dict(
              a="9 rings colored, 1 left white"),
     ],
     exit=[
-        dict(wide=True, prompt="Count the strawberries. How many altogether? Then point to the picture that shows 10.",
+        dict(wide=True, prompt="1. Count the strawberries. 2. Find the picture with 10.",
              svg=side(tens_of("strawberry", 9, s=56, gap=12), F(tenframe(10, s=46)), F(hands(8, s=96)), gap=46), work="",
              a="9 strawberries (“nine”); the full ten frame shows 10"),
     ],
@@ -133,7 +133,7 @@ for p, g in zip(L["prereq"], [
         tier2="Touch each counter.", watch="Counting the empty boxes. Response: “Count only the counters.”",
         stuck="Gate: if a child cannot say the numbers to 10, chant 1 to 10 on the fingers first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will count to find groups of 9 and 10.",
+L["learn_guide"] = _gd(intro="In this lesson we will find 9 and 10.",
                        point="Touch each object once; the last number we say is how many.",
                        ell="Pre-teach 3 words: nine (9 fingers), ten (10 fingers), altogether (arms round the whole group).",
                        student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",

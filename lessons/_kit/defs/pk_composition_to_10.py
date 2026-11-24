@@ -31,7 +31,7 @@ L = dict(
     ican="I can find 2 parts that make a whole to 10.",
     ccss="K.OA.A.3",
     wrm="WRM Reception · Spring Block 5 · Step 7",
-    student_intro="In this lesson we will find two parts that make a whole number to 10.",
+    student_intro="In this lesson we will find 2 parts of a number.",
     warm_domains=["Time", "Compare numbers"],
     warm4=[
         dict(q=f'<p>Circle the timer that has <b>finished</b>.</p>{V(side(sandtimer(110, sand=0), sandtimer(110, sand=1), sandtimer(110, sand=0.5), gap=36))}',
@@ -40,8 +40,8 @@ L = dict(
              a="the bottom ten frame (8)", slide="Circle the ten frame with more.", strand="Compare numbers", when="last week"),
     ],
     prereq=[
-        dict(q=f'<p>How many dots? Circle the number.</p>{V(stack(dice(5, s=90), NUMS([4, 5, 6]), gap=16))}',
-             a="5", slide="How many dots? Circle the number."),
+        dict(q=f'<p>Count the dots. Circle the number.</p>{V(stack(dice(5, s=90), NUMS([4, 5, 6]), gap=16))}',
+             a="5", slide="Count the dots. Circle the number."),
         dict(q=f'<p>Count the dots on <b>both</b> plates. Circle the number.</p>{V(stack(plates(4, 3, r=12, step=28), NUMS([6, 7, 8]), gap=16))}',
              a="7", slide="Count the dots on both plates. Circle the number."),
     ],
@@ -52,29 +52,29 @@ L = dict(
         stem="The whole is ___. ___ and ___ make ___.",
     ),
     ido=[
-        dict(prompt="The whole is 7. Which two plates make 7?", svg=side(NC(7), plates(4, 1, 3, r=18, step=40), gap=50),
+        dict(prompt="Find 2 plates that make 7.", svg=side(NC(7), plates(4, 1, 3, r=18, step=40), gap=50),
              a="4 and 3: “The whole is 7. 4 and 3 make 7.”",
              notes="Spin a number: 7. SAY: 'I need two plates that make 7.' Pick up the 4 plate: 'I have 4. I need 3 more.' "
                    "Pick up the 3 plate. Count all the dots: 7. All say: 'The whole is 7. 4 and 3 make 7.'"),
-        dict(prompt="The whole is 10. Which two plates make 10?", svg=side(NC(10), plates(6, 2, 4, r=18, step=40), gap=50),
+        dict(prompt="Find 2 plates that make 10.", svg=side(NC(10), plates(6, 2, 4, r=18, step=40), gap=50),
              a="6 and 4: “The whole is 10. 6 and 4 make 10.”",
              notes="SAY: 'Now the whole is 10.' Pick up the 6 plate: 'I have 6. Count on to 10: 7, 8, 9, 10. I need 4.' "
                    "Pick up the 4 plate. Check on a ten frame: 6 and 4 fill it. All say: '6 and 4 make 10.'"),
     ],
     wedo=[
-        dict(prompt="The whole is 6. Which two plates make 6?", svg=side(NC(6), plates(4, 5, 2, r=18, step=40), gap=50),
+        dict(prompt="Find 2 plates that make 6.", svg=side(NC(6), plates(4, 5, 2, r=18, step=40), gap=50),
              a="4 and 2",
              notes="A child collects two plates. ASK: 'What is the whole? What are the parts?' Count all the dots to check: 6. "
                    "All say: 'The whole is 6. 4 and 2 make 6.'"),
-        dict(prompt="The whole is 9. Which two plates make 9?", svg=side(NC(9), plates(3, 5, 4, r=18, step=40), gap=50),
+        dict(prompt="Find 2 plates that make 9.", svg=side(NC(9), plates(3, 5, 4, r=18, step=40), gap=50),
              a="5 and 4",
              notes="ASK: 'If 5 is a part, what must the other part be?' Count on from 5: 6, 7, 8, 9: 4 more. "
                    "A child finds the 4 plate. All say: '5 and 4 make 9.'"),
-        dict(prompt="The whole is 8. Which two plates make 8?", svg=side(NC(8), plates(2, 5, 6, r=18, step=40), gap=50),
+        dict(prompt="Find 2 plates that make 8.", svg=side(NC(8), plates(2, 5, 6, r=18, step=40), gap=50),
              a="2 and 6",
              notes="Children work with a partner: one finds a part, the other finds the part that makes 8. "
                    "Check by counting all. Ask: 'Is there another way to make 8?' (4 and 4, 5 and 3)"),
-        dict(prompt="Magic dice: the top shows 4. What is on the bottom?", svg=side(dice(4, s=150), stack(NC(7, .8), qbox(80), gap=20), gap=60),
+        dict(prompt="Find the dots on the bottom. The top shows 4.", svg=side(dice(4, s=150), stack(NC(7, .8), qbox(80), gap=20), gap=60),
              a="3: the top and the bottom of a dice always make 7",
              notes="SAY: 'I have a secret: the top and the bottom of a dice always make 7.' Roll: 4 on top. "
                    "ASK: '4 and what make 7?' Count on: 5, 6, 7: 3. Turn the dice over: 3! Try more rolls."),
@@ -82,11 +82,11 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle 2 plates that make 5.", svg=_w(stack(NC(5, .7), plates(3, 2, 4, r=13, step=30), gap=18)),
              a="3 and 2"),
-        dict(stars=1, prompt="The whole is 6. Draw the other part on the domino.", svg=_w(stack(NC(6, .7), domino(4, 0, s=110), gap=18)),
+        dict(stars=1, prompt="Draw the other part. The whole is 6.", svg=_w(stack(NC(6, .7), domino(4, 0, s=110), gap=18)),
              a="2 dots drawn on the empty side"),
         dict(stars=2, prompt="Circle 2 plates that make 10.", svg=_w(stack(NC(10, .7), plates(7, 5, 3, r=13, step=30), gap=18)),
              a="7 and 3"),
-        dict(stars=3, prompt="The whole is 8. Draw dots on both sides. Make 8.", svg=_w(stack(NC(8, .7), domino(0, 0, s=130), gap=18)),
+        dict(stars=3, prompt="Draw dots on both sides. Show 8.", svg=_w(stack(NC(8, .7), domino(0, 0, s=130), gap=18)),
              a="any two parts that make 8, for example 4 and 4, 5 and 3, 6 and 2"),
     ],
     exit=[
@@ -139,7 +139,7 @@ for p, g in zip(L["prereq"], [
         tier2="Put a counter on each dot.", watch="Counting one plate only. Response: “Both plates.”",
         stuck="Gate: if a child cannot read a dot plate to 6, flash and count plates 1 to 6 first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will find two parts that make a whole number to 10.",
+L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts of a number.",
                        point="Two parts make the whole.",
                        ell="Pre-teach 3 words: whole (arms round it all), part (one hand on a piece), make (bring two hands together).",
                        student="“The whole is ___. ___ and ___ make ___.” Rehearse: choral, partner, on your own.",

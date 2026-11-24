@@ -23,19 +23,19 @@ L = dict(
     ican="I can show 9 and 10 in different ways.",
     ccss="K.CC.A.3, K.CC.B.5",
     wrm="WRM Reception · Spring Block 5 · Step 3",
-    student_intro="In this lesson we will show 9 and 10 on our fingers, a bead string and a ten frame.",
+    student_intro="In this lesson we will show 9 and 10.",
     warm_domains=["Order and sequence", "1 more"],
     warm4=[
-        dict(q=f'<p>What happens <b>first</b>? Circle it.</p>{V(cards(["chick", "egg"], s=110, gap=30))}',
-             a="the egg (right)", slide="Egg or chick: what happens first?", strand="Order and sequence", when="last week"),
-        dict(q=f'<p>6 apples and 1 more. How many now? Circle it.</p>{V(stack(side(line_of("apple", 6, s=34, gap=6), line_of("apple", 1, s=34, col="#3f9b3a"), gap=24), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
-             a="7", slide="6 apples and 1 more. How many now?", strand="1 more", when="last month"),
+        dict(q=f'<p>Circle what happens first.</p>{V(cards(["chick", "egg"], s=110, gap=30))}',
+             a="the egg (right)", slide="Circle what happens first: egg or chick.", strand="Order and sequence", when="last week"),
+        dict(q=f'<p>Count 6 apples and 1 more. Circle the number.</p>{V(stack(side(line_of("apple", 6, s=34, gap=6), line_of("apple", 1, s=34, col="#3f9b3a"), gap=24), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=16))}',
+             a="7", slide="Count 6 apples and 1 more. Circle the number.", strand="1 more", when="last month"),
     ],
     prereq=[
-        dict(q=f'<p>Touch and count the stars. Circle the number.</p>{V(stack(tens_of("star", 10, s=34, gap=8), numcards([8, 9, 10], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
-             a="10", slide="Touch and count the stars. Circle the number."),
-        dict(q=f'<p>How many fingers altogether? Circle the number.</p>{V(stack(hands(8, s=80), numcards([7, 8, 9], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
-             a="8", slide="How many fingers altogether? Circle the number."),
+        dict(q=f'<p>Count the stars. Circle the number.</p>{V(stack(tens_of("star", 10, s=34, gap=8), numcards([8, 9, 10], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
+             a="10", slide="Count the stars. Circle the number."),
+        dict(q=f'<p>Count all the fingers. Circle the number.</p>{V(stack(hands(8, s=80), numcards([7, 8, 9], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
+             a="8", slide="Count all the fingers. Circle the number."),
     ],
     intro=dict(
         vocab=[("show", "make the number with things"), ("ten frame", "10 boxes: 2 rows of 5"), ("full", "no gaps")],
@@ -44,7 +44,7 @@ L = dict(
         stem="There are 9 altogether. There are 10 altogether.",
     ),
     ido=[
-        dict(prompt="How many dots? Show the number on your fingers.",
+        dict(prompt="Count the dots. Show the number on your fingers.",
              svg=side(stack(side(dotgroups([5], plate=True), dotgroups([4], plate=True), gap=20), hands(9, s=120), gap=20), gap=0),
              a="9: 5 and 4. Show 5 fingers and 4 fingers.",
              notes="SAY: 'I see 5 here and 4 here.' Count all the dots: 1 to 9. Hold up 5 fingers, then 4 more: 'This is 9. "
@@ -67,7 +67,7 @@ L = dict(
              a="9 counters: one box is empty",
              notes="Start from the full ten frame of 10. ASK: 'How can we make 9?' A child takes one counter off. "
                    "SAY: 'One box is empty. 9 is one less than 10.' All say: 'There are 9 counters.'"),
-        dict(prompt="Which number card is missing?", svg=side(*[NC(n, .55) for n in range(1, 9)], qbox(52), NC(10, .55), gap=8),
+        dict(prompt="Find the missing number card.", svg=side(*[NC(n, .55) for n in range(1, 9)], qbox(52), NC(10, .55), gap=8),
              a="9",
              notes="Children order cards 1 to 10 together. Hide one card. ASK: 'Which number is missing?' "
                    "Count along: '... 7, 8, ?, 10.' A child finds 9. Then: 'Do 9 jumps!' and '10 claps!'"),
@@ -75,9 +75,9 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw 9 counters on the ten frame.", svg=_w(tenframe(0, s=70)),
              a="9 counters drawn, one box empty"),
-        dict(stars=1, prompt="Join each picture to its number.", svg=match([tenframe(10, s=40), hands(9, s=78)], [9, 10]),
+        dict(stars=1, prompt="Match each picture to its number.", svg=match([tenframe(10, s=40), hands(9, s=78)], [9, 10]),
              a="ten frame to 10; fingers to 9"),
-        dict(stars=2, prompt="There are 10. Cross out 1 counter to make 9.", svg=_w(stack(NC(9, .7), tenframe(10, s=66), gap=18)),
+        dict(stars=2, prompt="Find 10 counters. Cross out 1 to show 9.", svg=_w(stack(NC(9, .7), tenframe(10, s=66), gap=18)),
              a="1 counter crossed out; 9 left"),
         dict(stars=3, prompt="Draw 10 things.", svg=_w(stack(NC(10, .7), drawspace(400, 190), gap=16)),
              a="10 things drawn (for example 2 rows of 5)"),
@@ -132,7 +132,7 @@ for p, g in zip(L["prereq"], [
         tier2="Show the same fingers on your own hands.", watch="Recounting from 1 when asked how many. Response: “What was the last number you said?”",
         stuck="Gate: if a child recounts, re-teach that the last number is how many before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will show 9 and 10 on our fingers, a bead string and a ten frame.",
+L["learn_guide"] = _gd(intro="In this lesson we will show 9 and 10.",
                        point="We can show 9 and 10 in many ways; count to check.",
                        ell="Pre-teach 3 words: show (hold it up), ten frame (trace the 2 rows), full (no gaps: pat every box).",
                        student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",

@@ -9,6 +9,8 @@ Adds, for every lesson listed in lessons/index.json (matched by grade + lesson t
   - a small green "▶" chip (a link to the lesson's slides) next to the lesson name everywhere else the
     site names a lesson without a paperclip: the support-block chips (Weekly Pacing, Units), the CCSS build
     list (Standards tab, Overview, Common Core page) and the Overview's CCSS summary
+  - same title, 2+ lessons in a grade (autumn vs spring "Compare mass"): each pacing row links the lesson whose
+    White Rose block/step (from its "wrm") is that row's; a support chip links the one taught last by its week
 
 Matching: grade + title, ignoring case and punctuation ("2-D" = "2D", "&" = "and"); a "#27 " or "S3 " in
 front, a trailing step number and "(review)" / "(pre-teach)" are dropped when the exact title has no lesson.
@@ -78,7 +80,37 @@ if '/*CUSTOM_LESSONS*/' in app:
 else:
     HELPERS = ('const CUSTOM_LESSONS=' + DATA + ';'
                'const clNorm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();'
-               'const clCache={};'
+               'function customLesson(gid,title){return CUSTOM_LESSONS[gid+"|"+clNorm(title)]||null;}'
+               'function CustomLessonBox({cl}){const b={display:"inline-flex",alignItems:"center",gap:5,fontSize:11.5,fontWeight:700,'
+               'padding:"6px 10px",borderRadius:6,textDecoration:"none",border:"1px solid #1B5E20"};'
+               'return React.createElement("div",{style:{margin:"8px 0 4px",padding:"9px 10px",borderRadius:8,background:"#E8F5E9",border:"1px solid #81C784"}},'
+               'React.createElement("div",{className:"mono",style:{fontSize:9,letterSpacing:"0.12em",color:"#1B5E20",fontWeight:700,marginBottom:6}},"CUSTOMIZED LESSON · SPED / ELL"),'
+               'React.createElement("div",{style:{display:"flex",gap:6,flexWrap:"wrap"}},'
+               'React.createElement("a",{href:cl.path+"#slides",target:"_blank",rel:"noreferrer",style:{...b,background:"#2E7D32",color:"#fff"}},"▶ Play slides"),'
+               'React.createElement("a",{href:cl.path+"#sheet",target:"_blank",rel:"noreferrer",style:{...b,background:"#fff",color:"#1B5E20"}},"📄 Student sheet"),'
+               'React.createElement("a",{href:cl.sheet,target:"_blank",rel:"noreferrer",style:{...b,background:"#fff",color:"#1B5E20"}},"↓ PDF")),'
+               'React.createElement("div",{style:{fontSize:11,color:"#2E5E30",marginTop:6,lineHeight:1.35}},"Slides with pens and maths tools, the student sheet to mark up, Guide D notes on every problem, and a 💬 button to send feedback on any slide or page."));}')
+    k = app.index('function ResBadge(')
+    app = app[:k] + HELPERS + READY_FN + app[k:]
+    # READY badge inside the paperclip wrapper
+    W = 'React.createElement("span",{style:{display:"inline-flex",alignItems:"center",gap:4,verticalAlign:"middle"},onMouseEnter:pop.enter,onMouseLeave:pop.leave},'
+    k = app.index(W, app.index('function ResBadge(')) + len(W)
+    BADGE = NEW_BADGE
+    app = app[:k] + BADGE + app[k:]
+    # pass the lesson to the popup, and show the box at its top
+    P = 'React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:title,'
+    k = app.index(P, app.index('function ResBadge(')) + len(P)
+    app = app[:k] + 'custom:customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title),' + app[k:]
+    app = app.replace('function ResPanel({anchor,items,title,subtitle,', 'function ResPanel({custom,anchor,items,title,subtitle,', 1)
+    B = 'React.createElement("div",{style:{padding:"4px 13px 12px"}},items.map('
+    k = app.index(B, app.index('function ResPanel(')) + len(B) - len('items.map(')
+    app = app[:k] + 'custom&&React.createElement(CustomLessonBox,{cl:custom}),' + app[k:]
+
+# ---- lookup with looser matching + the small "▶" chip in every other place that names a lesson ----
+LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();'
+          'const clTail=x=>x.replace(/ (?:review|pre teach|preteach)$/,"").replace(/ (?:step|part|day|lesson|s) ?\\d+$/,"").replace(/ \\d$/,"");'
+          'const clHead=x=>x.replace(/^(?:(?:no|step|lesson|s|b|w|wk) ?)?\\d+ (?:s ?\\d+ )?/,"");'
+          'const clCache={};'
           # global block number of each "Term Block n" in a grade, from the White Rose folder names in RES
           'function clBlocks(gid){const c="b|"+gid;if(clCache[c])return clCache[c];const o={};const B=(RES[gid]||{}).b||{};'
           'for(const[n,v]of Object.entries(B)){const m=/(Autumn|Spring|Summer)\\s*-\\s*Block\\s*(\\d+)/i.exec((v&&v.n)||"");if(m)o[m[1][0].toUpperCase()+m[1].slice(1).toLowerCase()+"|"+parseInt(m[2],10)]=String(n);}return clCache[c]=o;}'
@@ -92,7 +124,7 @@ else:
           'if(!C.some(e=>clPos(gid,e)))return r;let want=null;if(b!=null&&s!=null)want=b+"|"+s;'
           'else if(wk!=null){const W=parseInt(String(wk).replace(/\\D/g,""),10);let bw=-1,lo=1e9,first=null;'
           'for(const p of ps){if(occ[p]<=W&&occ[p]>bw){bw=occ[p];want=p;}if(occ[p]<lo){lo=occ[p];first=p;}}if(!want)want=first;}'
-          'if(!want)return r;if(!(want in occ))return r;return C.find(e=>clPos(gid,e)===want)||null;}'
+          'if(!want||!(want in occ))return r;return C.find(e=>clPos(gid,e)===want)||null;}'
           'function customLesson(gid,title,b,s,wk){if(!title)return null;let t=String(title);const i=t.indexOf(" · ");'
           'if(i>0&&RES_TAG_GRADE[t.slice(0,i)]){gid=RES_TAG_GRADE[t.slice(0,i)];t=t.slice(i+3);}'
           'if(gid&&RES_TAG_GRADE[gid])gid=RES_TAG_GRADE[gid];if(!gid)return null;'
@@ -132,17 +164,15 @@ def insert(anchor, add, where='after', count=1):
     app = app.replace(anchor, new)
 
 # 0. same-title lessons: ResBadge passes its block/step (and week, for support rows) to the lookup
-OLD_RB_CALL = 'customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title)'
-NEW_RB_CALL = 'customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title,pillTag?null:block,pillTag?null:step,wk)'
-app = app.replace(OLD_RB_CALL, NEW_RB_CALL)
+app = app.replace('customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title)', 'customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title,pillTag?null:block,pillTag?null:step,wk)')
 app = app.replace('function ResBadge({gradeId,block,step,unitName,pillTag,title,compact,flag,tk})', 'function ResBadge({gradeId,block,step,unitName,pillTag,title,compact,flag,tk,wk})', 1)
 app = app.replace('function WeekCell({k,t,TR,grade,setCc})', 'function WeekCell({k,t,TR,grade,setCc,wk})', 1)
 insert('React.createElement(WeekCell,{key:k,k:k,t:w.t[k],TR:TR,grade:grade,setCc:setCc', ',wk:w.wk')
 insert('React.createElement(ResBadge,{pillTag:sm.tag,title:sm.title,compact:true', ',wk:wk')
 insert('pills.map((p,x)=>React.createElement(SupportPill,{key:x,p:p', ',wk:w.wk')
 insert('.map((p,i)=>React.createElement(SupportPill,{key:i,p:p', ',wk:u.z')
-# 1. support-block chips (Weekly Pacing support block, Units support blocks): wrap SupportPill
 app = app.replace('function SupportPill({p}){const cl=customLesson(p.lookupTag||p.tag,p.name);', 'function SupportPill({p,wk}){const cl=customLesson(p.lookupTag||p.tag,p.name,null,null,wk);')
+# 1. support-block chips (Weekly Pacing support block, Units support blocks): wrap SupportPill
 if 'function SupportPillBase({p})' not in app:
     app = app.replace('function SupportPill({p}){', 'function SupportPill({p,wk}){const cl=customLesson(p.lookupTag||p.tag,p.name,null,null,wk);const el=React.createElement(SupportPillBase,{p:p});'
                       'return cl?React.createElement("span",{style:{display:"inline-flex",alignItems:"flex-start"}},el,React.createElement(ReadyChip,{cl:cl,style:{marginLeft:-1,marginRight:4}})):el;}'

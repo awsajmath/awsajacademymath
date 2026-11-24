@@ -28,10 +28,10 @@ L = dict(
     wrm="WRM Reception · Summer Block 5 · Step 10",
     warm_domains=["Number", "Shape"],
     prereq=[
-        dict(q=f'Look at the map. Circle the model that matches.{V(stack(caption(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=260, H=160), "map", fs=22), side(F(scene([("pond", .25, .6, 110), ("tree", .72, .4, 80)], W=200, H=130, style="model")), F(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=200, H=130, style="model")), gap=20), gap=14))}',
-             a="the model on the right (the tree is on the left, the pond on the right)", slide="Look at the map. Circle the model that matches."),
-        dict(q=f'What comes <b>first</b>? Circle it.{V(stack(F(land("house", 120)), F(land("school", 120)), gap=18))}',
-             a="the house, at the top (you leave the house first, then go to school)", slide="I leave my house. I go to school. What comes first? Circle it."),
+        dict(q=f'Circle the model that matches the map.{V(stack(caption(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=260, H=160), "map", fs=22), side(F(scene([("pond", .25, .6, 110), ("tree", .72, .4, 80)], W=200, H=130, style="model")), F(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=200, H=130, style="model")), gap=20), gap=14))}',
+             a="the model on the right (the tree is on the left, the pond on the right)", slide="Circle the model that matches the map."),
+        dict(q=f'Circle what comes first.{V(stack(F(land("house", 120)), F(land("school", 120)), gap=18))}',
+             a="the house, at the top (you leave the house first, then go to school)", slide="Circle what comes first: house or school."),
     ],
     intro=dict(
         vocab=[("map", "a picture that shows where places are"), ("route", "the way you go"), ("first, next", "the order we pass things")],
@@ -40,39 +40,39 @@ L = dict(
         stem="First, I pass the ___. Next, I pass the ___.",
     ),
     ido=[
-        dict(prompt="Sara draws a map of the way to school. First, Sara leaves the house.",
+        dict(prompt="Find the house. Sara starts here.",
              svg=_road([("house", "up"), (None, "down"), (None, "down"), (None, "up")], W=640, H=260),
              a="the house goes at the start of the road",
              notes="SAY: 'Sara walks to school. Sara draws a map of the way to school.' Point to the road: 'This is the road.' "
                    "Draw a house at the start. SAY: 'First, Sara leaves the house.' Children trace the road with a finger from the house."),
-        dict(prompt="Next, the trees. Then, the park. Finally, the school.", svg=_road(WAY, W=640, H=260),
+        dict(prompt="Show the trees, the park, then the school.", svg=_road(WAY, W=640, H=260),
              a="house, palm trees, park, school, in that order",
              notes="Add each place in order as you say it: 'Next, Sara passes the trees. Then, Sara passes the park. Finally, Sara gets to school.' "
                    "Point along the road each time. All say: 'First the house, next the trees, then the park, finally the school.'"),
     ],
     wedo=[
-        dict(prompt="What does Sara pass first? What is next?", svg=_road(WAY, W=640, H=260),
+        dict(prompt="1. Find what Sara passes first. 2. Find what is next.", svg=_road(WAY, W=640, H=260),
              a="first the palm trees, next the park",
              notes="A child walks a finger along the road from the house. ASK: 'What does Sara pass first?' (the trees) 'Next?' (the park) 'Where does the road end?' (school). "
                    "All say: 'First, I pass the trees. Next, I pass the park.'"),
-        dict(prompt="Where does the carpet go on our classroom map?",
+        dict(prompt="Find the carpet on our class map.",
              svg=room([("table", .25, .3, 80), ("shelf", .78, .2, 80), (None, .72, .62, 90)], W=460, H=320, write=True),
              a="in the dashed space, next to the door (as in our classroom)",
              notes="Show big paper shaped like the classroom with the door and windows drawn. Show a photo of the carpet. ASK: 'Where is our carpet? Is it next to the door?' "
                    "A child puts the photo on the map. Do the same for the tables and the book shelf. SAY: 'The carpet is next to the door.'"),
-        dict(prompt="X marks the spot. Where is the treasure?",
+        dict(prompt="Find the treasure. Look for the X.",
              svg=scene([("palm", .18, .35, 90), ("x", .45, .35, 50), ("bush", .78, .35, 80), ("park", .3, .78, 100), ("house", .78, .76, 80)], W=520, H=320),
              a="next to the palm tree. “The treasure is next to the tree.”",
              notes="Hide 'treasure' (a box of shells) in the outdoor area, next to a tree. Show the treasure map. ASK: 'What does X show?' (where the treasure is) "
                    "'What is next to the X?' (the tree). Follow the map outside and find it. All say: 'X marks the spot. The treasure is next to the tree.'"),
-        dict(prompt="Where does the shop go? It is next to the park.",
+        dict(prompt="Draw the shop next to the park.",
              svg=_road([("house", "up"), ("palms", "down"), ("park", "down"), ("shop", "up"), ("school", "up")], W=640, H=260, gap_at=(3,)),
              a="in the dashed box, next to the park",
              notes="SAY: 'Today Sara also passes a shop. The shop is next to the park.' A child points to the dashed box. Draw the shop there together. "
                    "ASK: 'What does Sara pass now? First?' Children say the whole route: house, trees, park, shop, school."),
     ],
     youdo=[
-        dict(stars=1, prompt="Trace the way from the house to the school.", svg=_road([("house", "up"), ("palms", "down"), ("school", "up")], W=380, H=280, trace=True),
+        dict(stars=1, prompt="Draw the way from the house to the school.", svg=_road([("house", "up"), ("palms", "down"), ("school", "up")], W=380, H=280, trace=True),
              a="a line traced along the road from the house to the school"),
         dict(stars=1, prompt="Circle what Sara passes first.", svg=_road([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], W=380, H=280, write=True),
              a="the palm trees (first after the house)"),
@@ -82,7 +82,7 @@ L = dict(
              a="the child's house at the start and the school at the end; any place they pass in the middle"),
     ],
     exit=[
-        dict(wide=True, prompt="Walk your finger on the map. What do you pass first? Next?",
+        dict(wide=True, prompt="1. Show the way on the map. 2. Explain what is first.",
              svg=_road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=520, H=240), work="",
              a="first the shop, next the palm trees, last the school. “First, I pass the shop. Next, I pass the trees.”"),
     ],
@@ -95,7 +95,7 @@ L["warm4"] = [
          a="the square (at the bottom)", slide="Circle the square.", strand="Shape", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
-L["student_intro"] = "In this lesson we will draw a map of a place we know."
+L["student_intro"] = "In this lesson we will draw a map of a place."
 
 # ---------- Guide D (Reception Sum B5 Step 10), keyed to problem types ----------
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 10 · Create own maps from familiar places"

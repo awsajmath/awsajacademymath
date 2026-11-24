@@ -157,6 +157,21 @@ def yard_bar(yards=1, ft_w=130, h=50, inches=False):
     return WR(svg._svg(W, 6 + yards * (2 * h + 16) - 4, b))
 
 
+def yard_row(yards=3, ft_w=92, h=56, fs=24):
+    """yards side by side in ONE row (wide pictures fill a full-width cell): each yard bar over its 3 foot parts."""
+    W = 3 * ft_w * yards + 12
+    b = ""
+    for r in range(yards):
+        x0 = 6 + r * 3 * ft_w
+        b += f'<rect x="{x0}" y="6" width="{3*ft_w}" height="{h}" fill="{FILL["blue"]}" stroke="{INK}" stroke-width="2.6"/>'
+        b += T(x0 + 3 * ft_w / 2, 6 + h / 2 + fs * 0.4, "1 yard", fs + 4, "700")
+        for i in range(3):
+            x = x0 + i * ft_w
+            b += f'<rect x="{x}" y="{6+h}" width="{ft_w}" height="{h}" fill="{FILL["yellow"]}" stroke="{INK}" stroke-width="2"/>'
+            b += T(x + ft_w / 2, 6 + h + h / 2 + fs * 0.36, "1 foot", fs)
+    return WR(svg._svg(W, 2 * h + 12, b))
+
+
 def unit_bars(big, small, n, unit_w=None, h=44, W=520, big_n=1, label_small=None):
     """big unit on top (e.g. 1 pound), n small units below (16 ounces): shows how many small units make one big unit."""
     unit_w = (W - 12) / n
@@ -201,10 +216,10 @@ def area_rect(a, b, shade=True, cell=None, W=240, H=240, label=True, units=1, sh
     a, b = Fr(a), Fr(b)
     dc, dr = a.denominator, b.denominator
     if units == 2:
-        W, H = W * 1.5, H * 1.5
+        W, H, fs = W * 1.5, H * 1.5, fs * 1.4
     ux = W / units
     uy = H / units
-    x0, y0 = 56, 6
+    x0, y0 = max(56, fs * 1.75), 6
     s = ""
     # unit squares outline
     for i in range(units):
@@ -242,13 +257,15 @@ def _flab(x, y, v, fill=INK, fs=22):
     return fr_txt(x, y, v.numerator, v.denominator, fs * 0.85, fill)
 
 
-def rect_sides(a_txt, b_txt, W=300, H=170, fill=None, unit=""):
-    """a plain rectangle with its two side lengths written (text, e.g. '3/4 m'). For You Do word problems."""
-    x0, y0 = 116, 10
+def rect_sides(a_txt, b_txt, W=300, H=170, fill=None, unit="", fs=40, name=None):
+    """a plain rectangle with its two side lengths written (text, e.g. '3/4 m'). For You Do word problems.
+    name: a big letter (A, B) inside the rectangle."""
+    x0, y0 = 30 + fs * 2.6, 10
     s = (f'<rect x="{x0}" y="{y0}" width="{W}" height="{H}" fill="{fill or FILL["green"]}" stroke="{INK}" stroke-width="2.6"/>')
-    s += _ftxt(x0 + W / 2, y0 + H + 40, a_txt, 30)
-    s += _ftxt(x0 - 66, y0 + H / 2 + 8, b_txt, 30)
-    return svg._svg(x0 + W + 14, y0 + H + 66, s)
+    if name: s += T(x0 + W / 2, y0 + H / 2 + fs * 0.4, name, fs * 1.1, "700")
+    s += _ftxt(x0 + W / 2, y0 + H + fs * 1.4, a_txt, fs)
+    s += _ftxt(x0 - fs * 1.7, y0 + H / 2 + 8, b_txt, fs)
+    return svg._svg(x0 + W + 14, y0 + H + fs * 2.3, s)
 
 
 def _ftxt(x, y, t, fs=24):

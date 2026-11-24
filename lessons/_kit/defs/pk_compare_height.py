@@ -16,13 +16,13 @@ L = dict(
     ican="I can say which is taller and which is shorter.",
     ccss="K.MD.A.2",
     wrm="WRM Reception · Spring Block 4 · Step 4",
-    student_intro="In this lesson we will compare heights and say “taller”, “shorter”, “tallest” and “shortest”.",
+    student_intro="In this lesson we will compare heights.",
     warm_domains=["Shapes", "Combine 2 groups"],
     warm4=[
         dict(q=f'<p>Circle the shape with <b>4 sides</b>.</p>{V(shapes(["circle", "square", "triangle"], s=62, gap=14))}',
              a="the square (middle)", slide="Circle the shape with 4 sides.", strand="Shapes", when="last term"),
-        dict(q=f'<p>How many altogether? Circle the number.</p>{V(stack(side(line_of("apple", 4, s=34, gap=6), line_of("pear", 3, s=34, gap=6), gap=28), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=18))}',
-             a="7", slide="4 apples and 3 pears. How many altogether?", strand="Add 2 groups", when="last week"),
+        dict(q=f'<p>Count all the fruit. Circle the number.</p>{V(stack(side(line_of("apple", 4, s=34, gap=6), line_of("pear", 3, s=34, gap=6), gap=28), numcards([6, 7, 8], w=56, h=66, fs=44, gap=20, write=False), gap=18))}',
+             a="7", slide="Count 4 apples and 3 pears. Circle the number.", strand="Add 2 groups", when="last week"),
     ],
     prereq=[
         dict(q=f'<p>Circle the <b>tall</b> tower.</p>{V(heights([("tower", 1, RED), ("tower", 3, BLU)], gap=60))}',
@@ -37,31 +37,31 @@ L = dict(
         stem="The ___ is taller than the ___.",
     ),
     ido=[
-        dict(prompt="Who is taller: the giraffe or the cat?", svg=heights([("giraffe", 280, None), ("cat", 80, None)], gap=70),
+        dict(prompt="Find the taller animal.", svg=heights([("giraffe", 280, None), ("cat", 80, None)], gap=70),
              a="the giraffe. “The giraffe is taller than the cat.”",
              notes="SAY: 'They both stand on the ground.' Run a finger up each one to the top. "
                    "'The giraffe reaches up higher. The giraffe is taller than the cat.' Then: 'The cat is shorter than the giraffe.'"),
-        dict(prompt="Which tower is the tallest?", svg=heights([("tower", 3, PUR), ("tower", 7, GRN), ("tower", 5, ORG)], gap=60),
+        dict(prompt="Find the tallest tower.", svg=heights([("tower", 3, PUR), ("tower", 7, GRN), ("tower", 5, ORG)], gap=60),
              a="the green tower. “The green tower is the tallest.”",
              notes="Build three real towers. Lay a book on each top. SAY: 'The green tower reaches up highest. It is the tallest.' "
                    "Point to the purple one: 'This is the shortest.'"),
     ],
     wedo=[
-        dict(prompt="Who is taller: Ms Noor or Omar?",
+        dict(prompt="Find who is taller.",
              svg=heights([("kid", 290, PUR, {"skirt": True, "style": "scarf", "hair": BLU, "skin": "#c68b5e"}), ("kid", 150, ORG, {"style": "curly", "skin": "#8d5a3b"})], gap=80),
              a="Ms Noor. “Ms Noor is taller than Omar.”",
              notes="Choose two children to stand side by side, back to back. ASK the class: 'Who is taller? How do you know?' "
                    "Lay a book flat on the taller head. All say: 'Ms Noor is taller than Omar.' ASK: 'Who is shorter?'"),
-        dict(prompt="Which is shorter: the palm tree or the building?", svg=heights([("palm", 280, GRN), ("building", 170, None)], gap=70),
+        dict(prompt="Find the shorter one.", svg=heights([("palm", 280, GRN), ("building", 170, None)], gap=70),
              a="the building. “The building is shorter than the palm tree.”",
              notes="ASK: 'Which one does not reach up as high?' A child points to the top of the building. "
                    "All say: 'The building is shorter than the palm tree.' Then say it the other way."),
-        dict(prompt="Who is the tallest? Who is the shortest?",
+        dict(prompt="1. Find the tallest. 2. Find the shortest.",
              svg=heights([("kid", 210, BLU, {"style": "short"}), ("kid", 160, PNK, {"skirt": True, "style": "long", "hair": "#222"}), ("kid", 250, GRN, {"style": "curly", "skin": "#8d5a3b"})], gap=50),
              a="tallest: the child in green; shortest: the child in pink",
              notes="Three children stand in a line. ASK: 'Who is the tallest?' Then: 'Who is the shortest?' "
                    "Move them into order, shortest to tallest. Point along: 'shortest ... taller ... tallest.'"),
-        dict(prompt="The bottle is as tall as a tower of cubes. How many cubes tall?", svg=heights([("bottle", 160, LBLU), ("tower", 4, RED)], gap=30),
+        dict(prompt="Count the cubes in the tower.", svg=heights([("bottle", 160, LBLU), ("tower", 4, RED)], gap=30),
              a="4 cubes tall",
              notes="Stand a real bottle next to a cube tower. Build until the tops are level. ASK: 'How many cubes tall is the bottle?' "
                    "Count together: 1, 2, 3, 4. SAY: 'The bottle is 4 cubes tall.'"),
@@ -77,7 +77,7 @@ L = dict(
              a="a tower drawn that does not reach as high as the orange tower"),
     ],
     exit=[
-        dict(wide=True, prompt="Who is taller? Say: “The ___ is taller than the ___.”",
+        dict(wide=True, prompt="Find the taller one. Explain: “The ___ is taller.”",
              svg=heights([("kid", 170, RED, {"style": "short", "skin": "#c68b5e"}), ("kid", 240, GRN, {"skirt": True, "style": "scarf", "hair": PNK})], gap=100), work="",
              a="the child in green. “The girl is taller than the boy.” Then: “The boy is shorter.”"),
     ],
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Sentence stems</h4><p>“The ___ is taller than the ___.” “The ___ is shorter than the ___.” “The ___ is the tallest.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 4 Step 4 slides and adult-led ideas (partners taller or shorter, towers as tall as animals, crates outside), redrawn.</p>""",
 }
-L["warm_guide"] = _gd(intro="We look back at shapes with 4 sides and putting 2 groups together.", point="Warm-up is review, not new learning.",
+L["warm_guide"] = _gd(intro="We look back at shapes and adding 2 groups.", point="Warm-up is review, not new learning.",
                       tier2="Read each box aloud. Trace the sides of each shape with a finger. Count the fruit with counters.")
 for p, g in zip(L["prereq"], [
     _gd(intro="Which tower is tall?",
@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
         watch="Circling the tall flower. Response: “Short does not reach up high.”",
         stuck="Gate: if a child cannot name tall and short, build two towers before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will compare heights and say “taller”, “shorter”, “tallest” and “shortest”.",
+L["learn_guide"] = _gd(intro="In this lesson we will compare heights.",
                        point="Stand them on the same ground and look at the tops.",
                        ell="Pre-teach 3 words: taller (hand up higher), shorter (hand lower), tallest (hand as high as it goes).",
                        student="“The ___ is taller than the ___.” Rehearse: choral, partner, on your own.",

@@ -23,7 +23,7 @@ L = dict(
     ican="I can copy a pattern and say its rule.",
     ccss="",
     wrm="WRM Reception · Summer Block 5 · Step 3",
-    student_intro="In this lesson we will copy patterns and say the rule.",
+    student_intro="In this lesson we will find a pattern rule.",
     warm4=[
         dict(q=f'Count the fingers.{V(hand(4, s=150))}', a="4", slide="Count the fingers.", strand="Number", when="fluency", calc=False),
         dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0.2, s=100), container("cup", 0.95, s=100), container("cup", 0.5, s=100), gap=26))}',
@@ -46,47 +46,47 @@ L = dict(
         stem="My pattern is a ___ pattern. The rule is ___.",
     ),
     ido=[
-        dict(prompt="A pattern from the sand. What pattern can you see?", svg=stack(sand([ST, SH, ST, SH, ST], s=60), pline([ST, SH] * 3, s=76, u=2, loops=1), gap=20),
+        dict(prompt="Find the pattern in the sand.", svg=stack(sand([ST, SH, ST, SH, ST], s=60), pline([ST, SH] * 3, s=76, u=2, loops=1), gap=20),
              a="“This is a stone, shell pattern. The rule is stone, shell.”",
              notes="Tell the story: 'At the beach, a child finds stones and shells in the sand and makes a pattern.' Point and say: stone, shell, stone, shell. "
                    "Loop the first stone, shell. SAY: 'The rule is stone, shell. It goes again and again.'"),
-        dict(prompt="Copy the pattern. Next we need a ___.", svg=stack(pline([ST, SH] * 3, s=72), pline([ST, SH, ST], s=72, blanks=3, q=True), gap=24),
+        dict(prompt="Show the same pattern. Find what is next.", svg=stack(pline([ST, SH] * 3, s=72), pline([ST, SH, ST], s=72, blanks=3, q=True), gap=24),
              a="a shell (then stone, shell)",
              notes="SAY: 'Let's copy it. First we need a stone. Next we need a shell. Next we need a stone.' Point to the gap: 'Next we need a ___?' (shell). "
                    "Finish the copy with real stones and shells. Check: 'Is it the same? Yes, the rule is stone, shell.'"),
     ],
     wedo=[
-        dict(prompt="Copy each repeat: purple, red, green.", svg=stack(pline([JP, JR, JG] * 3, s=60), pline([JP, JR, JG], s=60, blanks=6), gap=24),
+        dict(prompt="Show each repeat: purple, red, green.", svg=stack(pline([JP, JR, JG] * 3, s=60), pline([JP, JR, JG], s=60, blanks=6), gap=24),
              a="purple, red, green; purple, red, green",
              notes="Show the jewel pattern. ASK: 'What is the rule?' (purple, red, green). A child copies one repeat at a time: 'First purple, next red, next green.' "
                    "SAY: 'One repeat, then copy it again.' All say: 'The rule is purple, red, green.'"),
-        dict(prompt="Same rule, new things. Show it with cubes.", svg=stack(pline([SH, SH, ST] * 2, s=66), train([RED, RED, BLUE], s=60, blanks=3), gap=24),
+        dict(prompt="Show the same rule with cubes.", svg=stack(pline([SH, SH, ST] * 2, s=66), train([RED, RED, BLUE], s=60, blanks=3), gap=24),
              a="red, red, blue (any 2 colors: same, same, different)",
              notes="Show shell, shell, stone. ASK: 'Can we show the same rule with cubes?' SAY: 'Shell, shell, stone ... red, red, blue.' "
                    "A child finishes the train. SAY: 'New things, same rule.'"),
-        dict(prompt="Copy the pattern round the outside of the plate.", svg=plate_ring([("counter", RED), ("counter", YEL)], n=8, R=120, s=50,
+        dict(prompt="Show the same pattern round the plate.", svg=plate_ring([("counter", RED), ("counter", YEL)], n=8, R=120, s=50,
                                                                                          inner=[("counter", RED), ("counter", YEL)] * 2, inner_R=48),
              a="red, yellow, red, yellow, red, yellow, red, yellow (6 more counters)",
              notes="A child makes red, yellow inside the plate. A second child copies it round the outside. ASK: 'The outside is bigger. Is the pattern finished?' "
                    "SAY: 'We need more repeats: red, yellow, red, yellow.' Count the counters on the outside: 8."),
-        dict(prompt="Is it a pattern? How do you know?", svg=stack(F(pline([SH, ST] * 3, s=64)), F(pline([SH, SH, ST, SH, ST, ST], s=64)), gap=24),
+        dict(prompt="Explain: is it a pattern?", svg=stack(F(pline([SH, ST] * 3, s=64)), F(pline([SH, SH, ST, SH, ST, ST], s=64)), gap=24),
              a="the top line is a pattern (shell, stone again and again); the bottom line is not",
              notes="Show two children's lines (as photos). ASK: 'Which one is a pattern? How do you know?' "
                    "Children answer: 'My pattern is a shell, stone pattern. I know this because it goes again and again.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Copy the pattern. Draw it.", svg=fit(stack(pline([SH, ST] * 2, s=70), ubox(1, 2, s=84, write=False), ubox(1, 2, s=84, write=False), gap=18), 300),
+        dict(stars=1, prompt="Draw the same pattern.", svg=fit(stack(pline([SH, ST] * 2, s=70), ubox(1, 2, s=84, write=False), ubox(1, 2, s=84, write=False), gap=18), 300),
              a="shell, stone, shell, stone"),
         dict(stars=1, wide=True, prompt="Circle the pattern.",
              svg=stack(F(pline(["cup9", "spoon"] * 3, s=70)), F(pline(["cup9", "cup9", "spoon", "cup9", "spoon", "spoon"], s=70)), gap=26),
              a="the top line (cup, spoon, again and again)"),
-        dict(stars=2, prompt="Finish the copy. Color the jewels.", svg=fit(stack(pline([JP, JR, JG] * 2, s=50, gap=8), ubox(1, 3, s=74, circles=True, fill=[JP, JR, JG], write=False), ubox(1, 3, s=74, circles=True, write=False), gap=18), 300),
+        dict(stars=2, prompt="Color the jewels. Show the same pattern.", svg=fit(stack(pline([JP, JR, JG] * 2, s=50, gap=8), ubox(1, 3, s=74, circles=True, fill=[JP, JR, JG], write=False), ubox(1, 3, s=74, circles=True, write=False), gap=18), 300),
              a="purple, red, green"),
-        dict(stars=3, wide=True, prompt="Same rule. Color the cubes.", svg=stack(pline([SH, SH, ST] * 2, s=70), ubox(2, 3, s=70, cube=True, write=False), gap=30),
+        dict(stars=3, wide=True, prompt="Color the cubes. Use the same rule.", svg=stack(pline([SH, SH, ST] * 2, s=70), ubox(2, 3, s=70, cube=True, write=False), gap=30),
              a="2 colors: same, same, different (e.g. red, red, blue; red, red, blue)"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy the pattern. Say: “The rule is ___.”",
+        dict(wide=True, prompt="Show the same pattern. Explain: “The rule is ___.”",
              svg=stack(pline([ST, SH, SH] * 2, s=78), ubox(2, 3, s=78, write=False), gap=30), work="",
              a="stone, shell, shell; stone, shell, shell (“The rule is stone, shell, shell.”)"),
     ],
@@ -126,7 +126,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each finger; fill a real cup with water; put real apples in groups of 2; talk about what we see at night.")
-L["learn_guide"] = _gd(intro="In this lesson we will copy patterns and say the rule.", point="To copy a pattern, copy the rule again and again.",
+L["learn_guide"] = _gd(intro="In this lesson we will find a pattern rule.", point="To copy a pattern, copy the rule again and again.",
                        ell="Pre-teach 3 words: rule (loop the repeat with your hands), copy (my turn, your turn), same (put 2 things together: they match).",
                        student="“My pattern is a ___ pattern. The rule is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real stones and shells; copy one repeat under the model.")

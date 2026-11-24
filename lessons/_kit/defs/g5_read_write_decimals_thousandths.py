@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Write 0.384 in word form.", svg=pv(C4, ["0", "3", "8", "4"]), work=frame(f'{BOX} thousandths'), a="384 thousandths"),
         dict(prompt="Write 4.62 in expanded form.", svg=pv(["O", "t", "h"], ["4", "6", "2"]), work=frame(f'4.62 = 4 + {BOX} + {BOX}'), a="4 + 0.6 + 0.02"),
-        dict(prompt="Write the number. two and fifteen hundredths", svg=pv(["O", "t", "h"], [None, None, None]), work=frame(BOX), a="2.15"),
+        dict(prompt="Write the number: two and fifteen hundredths.", svg=pv(["O", "t", "h"], [None, None, None]), work=frame(BOX), a="2.15"),
         dict(prompt="Write the number.", svg=pv(C4, [None, None, None, None]), work=f'<p class="big">6 + 0.04 + 0.009 = {BOX}</p>',
              a="6.049 (0 in the tenths place)"),
     ],
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="Write 8.502 in expanded form.", svg=pv(C4, ["8", "5", "0", "2"]), work=frame(f'8.502 = 8 + {BOX} + {BOX}'), a="8 + 0.5 + 0.002"),
         dict(stars=2, prompt="Write the number: nine and forty-two thousandths.", svg=pv(C4, [None, None, None, None]), work=frame(BOX), a="9.042"),
         dict(stars=3, prompt="Complete the expanded form of 1.408.",
-             work=frame('1.408 = 1 × 1 + 4 × (1/10)') + frame(f'+ {BOX} × (1/100) + {BOX} × (1/1000)'), a="0 and 8"),
+             work=frame('1.408 = 1 × 1 + 4 × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000'), a="0 and 8"),
         dict(stars=3, prompt="Ali writes five and six hundredths as 5.6. 1. Circle. 2. Write the number.", svg=pv(["O", "t", "h"], [None, None, None]),
              work=choices(["Ali is right.", "Ali is wrong."]) + frame(BOX), a="Ali is wrong. 5.06 (5.6 is five and six tenths)."),
     ],

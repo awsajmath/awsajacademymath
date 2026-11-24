@@ -6,7 +6,7 @@ a foot) for the Tier 2 notes. We say "mass" in steps (Fixed math words); the tit
 Pictures: two-column tables, a yard bar, a pound bar of 16 ounces and a plain kitchen scale, our own."""
 import svg
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (conv_table, yard_bar, unit_bars, scale_pic, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
+from defs._cc_b5 import (conv_table, yard_bar, yard_row, unit_bars, scale_pic, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
 from defs._cc_b2 import measure
 
 def straight_split(a, r=170, fs=30):
@@ -72,7 +72,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),
-        dict(stars=1, prompt="Convert yards to feet.", svg=yard_bar(2), work=frame(f'2 yards = {BOX} feet'), a="6"),
+        dict(stars=1, prompt="Convert yards to feet.", svg=yard_row(2), work=frame(f'2 yards = {BOX} feet'), a="6"),
         dict(stars=1, prompt="Convert pounds to ounces.", svg=conv_table(["pounds", "ounces"], [[1, 16], [2, None]]), work=frame(f'2 pounds = {BOX} ounces'), a="32"),
         dict(stars=2, prompt="Complete the table.", svg=conv_table(["feet", "inches"], [[5, None], [6, None], [7, None]]), work="", a="60, 72, 84"),
         dict(stars=2, prompt="Complete the table.", svg=conv_table(["pounds", "ounces"], [[4, None], [5, None]]), work="", a="64, 80"),

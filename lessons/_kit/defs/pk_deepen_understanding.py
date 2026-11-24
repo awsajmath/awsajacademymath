@@ -57,8 +57,8 @@ L = dict(
     wrm="WRM Reception · Summer Block 6 · Step 1",
     warm_domains=["Position", "Shape"],
     prereq=[
-        dict(q=f'Which plate has <b>more</b>? Circle it.{V(stack(F(_plate(3, 200)), F(_plate(5, 200)), gap=18))}',
-             a="the bottom plate (5 marbles)", slide="Which plate has more marbles? Circle it."),
+        dict(q=f'Circle the plate with more.{V(stack(F(_plate(3, 200)), F(_plate(5, 200)), gap=18))}',
+             a="the bottom plate (5 marbles)", slide="Circle the plate with more marbles."),
         dict(q=f'Show 4. Color 4 boxes.{V(stack(numcards([4], w=70, h=84, fs=56, write=False), tenframe(0, s=62, write=True), gap=20))}',
              a="4 boxes colored", slide="Show 4 on the ten frame. Color 4 boxes."),
     ],
@@ -69,33 +69,33 @@ L = dict(
         stem="There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="How many marbles can the boat hold before it sinks?",
+        dict(prompt="Count the marbles in the boat.",
              svg=side(caption(boat(4, W=300, H=170), "4 marbles"), arrow(), caption(boat(5, W=300, H=170, sink=True), "5 marbles"), gap=24),
              a="4. “The boat held 4 marbles before it sank.”",
              notes="Make a small foil boat and float it in a water tray. SAY: 'I think it will hold 3 marbles.' Add marbles one at a time and count together: 1, 2, 3, 4. "
                    "Add the 5th: it sinks. SAY: 'The boat held 4 marbles before it sank.' Show 4 on a ten frame."),
-        dict(prompt="How can we change the boat to hold more marbles?",
+        dict(prompt="Show a boat that holds more.",
              svg=side(caption(boat(4, W=240, H=160), "small boat"), arrow(), caption(boat(8, W=340, H=180, size=1.25), "big boat"), gap=24),
              a="make the boat bigger or wider, with higher sides; then count again",
              notes="ASK: 'Why did it sink? How can we change it?' Take ideas. Make a bigger, wider boat. Try again: add marbles and count. "
                    "SAY: 'The big boat worked because it is wider.' Children say: 'The ___ worked because ...'"),
     ],
     wedo=[
-        dict(prompt="How many legs altogether? Color a box for each leg.",
+        dict(prompt="Color a box for each leg. Count them.",
              svg=stack(side(animal("hen", 2, 130), animal("goat", 4, 130), gap=40), tenframe(0, s=58, write=True), gap=20),
              a="6 legs (2 and 4). “There are 6 legs altogether.”",
              notes="Children close their eyes and pick an animal from a bag (a hen, then a goat). ASK: 'How many legs?' Count the hen's legs: 2. Color 2 boxes. "
                    "Count the goat's legs: 4. Color 4 more. Count all: 6. All say: 'There are 6 legs altogether.'"),
-        dict(prompt="How many ducks altogether?", svg=_ducks(3, 2),
+        dict(prompt="Count all the ducks.", svg=_ducks(3, 2),
              a="5. “I can see 3 here and 2 there. There are 5 altogether.”",
              notes="Show a small-world pond. ASK: 'What can you see?' A child points: 3 ducks here, 2 ducks there. Count all: 5. "
                    "All say: 'I can see 3 here and 2 there. There are 5 altogether.' Ask: 'What other number story can you make?'"),
-        dict(prompt="Whose boat held the most marbles?",
+        dict(prompt="Find the boat with the most marbles.",
              svg=side(caption(boat(3, W=220, H=150), "Ali"), caption(boat(6, W=220, H=150), "Mona"), caption(boat(4, W=220, H=150), "Sara"), gap=20),
              a="Mona's boat (6 marbles). 6 is the most.",
              notes="Count the marbles in each boat together: 3, 6, 4. ASK: 'Whose boat held the most?' (Mona's) 'How do you know?' Line up the marbles in 3 rows to compare. "
                    "ASK: 'Why do you think it held more?'"),
-        dict(prompt="A fish has no legs. How many legs altogether?",
+        dict(prompt="Count all the legs. A fish has 0.",
              svg=stack(side(animal("fish", 0, 120), animal("hen", 2, 130), gap=40), tenframe(0, s=58, write=True), gap=20),
              a="2. The fish has 0 legs, the hen has 2. “There are 2 legs altogether.”",
              notes="Read How Many Legs? ASK: 'How many legs does a fish have?' (0, none) Color 0 boxes. 'The hen?' (2) Color 2 boxes. "
@@ -112,7 +112,7 @@ L = dict(
              a="7 (4 here and 3 there)"),
     ],
     exit=[
-        dict(wide=True, prompt="Count the marbles. How many altogether?", svg=side(boat(6, W=340, H=190), tenframe(0, s=56, write=True), gap=40), work="",
+        dict(wide=True, prompt="Count all the marbles.", svg=side(boat(6, W=340, H=190), tenframe(0, s=56, write=True), gap=40), work="",
              a="6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”"),
     ],
 )

@@ -58,50 +58,50 @@ L = dict(
         stem="I have put the ___ next to the ___.",
     ),
     ido=[
-        dict(prompt="The hay is next to the fence.", svg=_pair([HAY], [HAY]),
+        dict(prompt="Show the hay next to the fence.", svg=_pair([HAY], [HAY]),
              a="The builder puts the hay next to the fence. “I have put the hay next to the fence.”",
              notes="Put a screen between two matching farm sets. SAY: 'I can't see your farm. I say where.' Place the hay. SAY: 'I have put the hay next to the fence.' "
                    "The builder places theirs. Lift the screen: 'Same!' All say the stem."),
-        dict(prompt="The cow is under the tree.", svg=_pair([HAY, ("cow", "under_tree")], [HAY]),
+        dict(prompt="Show the cow under the tree.", svg=_pair([HAY, ("cow", "under_tree")], [HAY]),
              a="The builder puts the cow under the tree.",
              notes="SAY: 'Next, you need to put the cow under the tree.' Wait. The builder places the cow. Do not point over the screen. "
                    "Lift the screen and check: 'Is the cow under the tree? Same or different?'"),
     ],
     wedo=[
-        dict(prompt="The sheep is inside the fence.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen")], [HAY, ("cow", "under_tree")]),
+        dict(prompt="Show the sheep inside the fence.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen")], [HAY, ("cow", "under_tree")]),
              a="The sheep goes inside the fence. “Next, you need to put the sheep inside the fence.”",
              notes="A child is the leader. They place the sheep and say the stem. The class is the builder. "
                    "ASK: 'Where is the sheep?' Children answer with the position word. Lift the screen and compare."),
-        dict(prompt="The hen is on top of the hay.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "on_hay")], [HAY, ("cow", "under_tree"), ("sheep", "in_pen")]),
+        dict(prompt="Show the hen on top of the hay.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "on_hay")], [HAY, ("cow", "under_tree"), ("sheep", "in_pen")]),
              a="The hen goes on top of the hay.",
              notes="A new leader places the hen. Prompt: 'Say the position word: on top of.' The builder places it. "
                    "Lift the screen: 'Same or different?'"),
-        dict(prompt="Same or different? Which instruction was not clear?",
+        dict(prompt="Compare the farms. Explain: same or different?",
              svg=side(F(farm([HAY, ("cow", "under_tree")], W=440, H=250, s=72)), F(farm([HAY, ("cow", "next_tree")], W=440, H=250, s=72)), gap=24),
              a="Different: the cow is next to the tree, not under the tree. Say it clearly: “The cow is under the tree.”",
              notes="Lift the screen on two finished farms. ASK: 'Are they the same?' Children point to the cow. "
                    "SAY: 'The leader said by the tree. That was not clear. Say it a clearer way.' Chorus: 'The cow is under the tree.'"),
-        dict(prompt="Build my tower. Listen to each instruction.", svg=side(ctower([BLU, RED, YEL], s=70), ctower([BLU, None, None], s=70), gap=80),
+        dict(prompt="Show my tower. Listen to each step.", svg=side(ctower([BLU, RED, YEL], s=70), ctower([BLU, None, None], s=70), gap=80),
              a="blue at the bottom, red on top of the blue, yellow on top of the red",
              notes="Hide your tower. SAY one step at a time: 'Put the blue cube down. Next, you need to put the red cube on top of the blue cube.' Wait. "
                    "'Next, put the yellow cube on top of the red cube.' Show your tower: 'Same?' Then a child gives the instructions."),
     ],
     youdo=[
-        dict(stars=1, prompt="The cow is under the tree. Circle the picture.",
+        dict(stars=1, prompt="Circle the cow under the tree.",
              svg=stack(F(farm([HAY, ("cow", "under_tree")], W=440, H=240, s=74)), F(farm([HAY, ("cow", "next_tree")], W=440, H=240, s=74)), gap=18),
              a="the top picture (the cow is under the tree)"),
         dict(stars=1, prompt="Draw a hen on top of the hay.", svg=_w(hay_mini("sheep", "next", W=330, H=600, s=124)),
              a="a hen drawn on top of the hay"),
-        dict(stars=2, prompt="The dog is in front of the hay. Circle the picture.",
+        dict(stars=2, prompt="Circle the dog in front of the hay.",
              svg=stack(F(hay_mini("dog", "behind", W=240, H=210, s=96)), F(hay_mini("dog", "front", W=240, H=210, s=96)), gap=18),
              a="the bottom picture (the dog is in front of the hay)"),
-        dict(stars=3, prompt="Look at the 2 farms. Circle what is different.",
+        dict(stars=3, prompt="Compare the 2 farms. Circle what is different.",
              svg=stack(F(farm([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "on_hay")], W=380, H=300, s=66)),
                        F(farm([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "front_hay")], W=380, H=300, s=66)), gap=18),
              a="the hen: it is on top of the hay on top, in front of the hay on the bottom"),
     ],
     exit=[
-        dict(wide=True, prompt="Tell me where to put the sheep. Then put the hen on top of the hay.",
+        dict(wide=True, prompt="1. Explain where the sheep goes. 2. Show the hen on the hay.",
              svg=side(farm([HAY], W=520, H=270, s=84), stack(one("sheep", 96), one("hen", 96), gap=16), gap=40), work="",
              a="a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay"),
     ],
@@ -241,4 +241,4 @@ L["warm4"] = [
     dict(q=f'Circle the plates that are <b>fair</b>.{V(stack(F(two_plates(3, 3, "apple", s=50, pw=170)), F(two_plates(4, 2, "apple", s=50, pw=170)), gap=16))}',
          a="3 and 3 (on top)", slide="Circle the plates that are fair.", strand="Sharing", when="last month", calc=False),
 ]
-L["student_intro"] = "In this lesson we will tell a friend where to put things."
+L["student_intro"] = "In this lesson we will explain where things go."

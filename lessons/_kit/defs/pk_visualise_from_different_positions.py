@@ -56,8 +56,8 @@ L = dict(
     prereq=[
         dict(q=f'Circle the ball <b>next to</b> the box.{V(side(view([("box", 100, 180, 120), ("ball", 100, 76, 60)], W=200, H=190), view([("box", 80, 180, 120), ("ball", 165, 180, 56)], W=200, H=190), gap=30))}',
              a="the second picture (the ball is next to the box)", slide="Circle the ball next to the box."),
-        dict(q=f'Point to the giraffe. Point to the tree.{V(view([("tree", 70, 165, 140), ("giraffe", 190, 180, 150), ("bird", 70, 50, 40)], W=280, H=200))}',
-             a="points to the giraffe, then to the tree", slide="Point to the giraffe. Point to the tree."),
+        dict(q=f'Show the giraffe. Show the tree.{V(view([("tree", 70, 165, 140), ("giraffe", 190, 180, 150), ("bird", 70, 50, 40)], W=280, H=200))}',
+             a="points to the giraffe, then to the tree", slide="Show the giraffe. Show the tree."),
     ],
     intro=dict(
         vocab=[("see", "look with your eyes"), ("from here", "the place I look from"), ("move", "go to a new place")],
@@ -66,29 +66,29 @@ L = dict(
         stem="I can see ___. If I move, now I can see ___.",
     ),
     ido=[
-        dict(prompt="Ali and Sara look at the giraffe. Where is the giraffe?", svg=side(view(gir_front(), "Ali sees"), view(gir_behind(), "Sara sees"), gap=40),
+        dict(prompt="Find the giraffe. Explain where it is.", svg=side(view(gir_front(), "Ali sees"), view(gir_behind(), "Sara sees"), gap=40),
              a="Ali: “The giraffe is in front of the log.” Sara: “The giraffe is behind the log.” Both are right.",
              notes="Set up a small-world scene: a log and a toy giraffe. Sit Ali's side and Sara's side opposite each other. "
                    "SAY: 'From here, the giraffe is in front of the log.' Walk to the other side: 'Now I can see the log first. The giraffe is behind the log.' "
                    "ASK: 'Who is right?' (both) 'They look from different places.'"),
-        dict(prompt="Where is the bird? Can Sara see it?",
+        dict(prompt="Find the bird. Explain: can Sara see it?",
              svg=side(view([("tree", 130, 185, 180), ("bird", 210, 170, 54)], "Ali sees"), view([("bird", 120, 150, 50), ("tree", 130, 185, 180)], "Sara sees"), gap=40),
              a="Ali: “The bird is next to the tree.” Sara: “I can't see the bird.” (The tree is in the way.)",
              notes="Put a toy bird on the ground next to the tree, on Ali's side. SAY (Ali): 'I can see the bird. It is next to the tree.' "
                    "Move to Sara's side: 'I can't see the bird. The tree is in the way.' Children move round and check."),
     ],
     wedo=[
-        dict(prompt="Where is the camel? Look from Ali's side. Look from Sara's side.",
+        dict(prompt="Find the camel from each side.",
              svg=side(view(two("camel", True, s=0.62), "Ali sees"), view(two("camel", False, s=0.62), "Sara sees"), gap=40),
              a="Ali: “The camel is in front of the log.” Sara: “The camel is behind the log.”",
              notes="Put a toy camel next to a log. Half the class sits on each side. ASK each side: 'Where is the camel?' "
                    "Each side says its sentence. SAY: 'You are both right. You look from different places.'"),
-        dict(prompt="Where is the cat? Can you see it from the front?",
+        dict(prompt="Find the cat. Explain: can you see it?",
              svg=side(view([("cat", 120, 170, 56), ("box", 130, 190, 150)], "front"), view([("box", 130, 170, 140), ("cat", 120, 195, 70)], "back"), gap=40),
              a="From the front: “I can't see the cat.” From the back: “I can see the cat. It is in front of the box.”",
              notes="Hide a toy cat behind a box. ASK the front group: 'Can you see the cat?' (no) Children walk round to the back: "
                    "'I can see the cat now.' All say: 'If I move, now I can see the cat.'"),
-        dict(prompt="Look from the top. Match each thing to its shape.", svg=match2([side_view("cup", 120), side_view("box", 120)], [top_view("box", 120), top_view("cup", 120)], gap=80),
+        dict(prompt="Match each thing to its top view.", svg=match2([side_view("cup", 120), side_view("box", 120)], [top_view("box", 120), top_view("cup", 120)], gap=80),
              a="the cup goes to the circle; the box goes to the square",
              notes="Hold a real cup up at eye level, then hold it low so children look down from the top. ASK: 'What shape can you see from the top?' (a circle) "
                    "Do the same with a box (a square). A child draws the lines to match."),
@@ -99,14 +99,14 @@ L = dict(
         dict(stars=1, prompt="Circle the picture where you can see the cat.",
              svg=_w(side(view([("cat", 120, 170, 56), ("box", 130, 190, 150)], W=240, H=210), view([("box", 130, 170, 140), ("cat", 120, 195, 70)], W=240, H=210), gap=24)),
              a="the picture on the right (the back of the box)"),
-        dict(stars=2, prompt="Look from the top. Match each thing to its shape.", svg=match2([side_view("box", 120), side_view("ball", 120)], [top_view("ball", 120), top_view("box", 120)], gap=80),
+        dict(stars=2, prompt="Match each thing to its top view.", svg=match2([side_view("box", 120), side_view("ball", 120)], [top_view("ball", 120), top_view("box", 120)], gap=80),
              a="the box goes to the square; the ball goes to the circle"),
-        dict(stars=3, prompt="Ali sees this. Circle what Sara sees from the other side.",
+        dict(stars=3, prompt="Circle what Sara sees from the other side.",
              svg=_w(stack(YF(scene(two("duck", True, s=0.5), 240, 170)), side(view(two("duck", True, s=0.5), W=220, H=170), view(two("duck", False, s=0.5), W=220, H=170), gap=20), gap=18)),
              a="the picture on the right (the duck is behind the log)"),
     ],
     exit=[
-        dict(wide=True, prompt="Sit here. Where is the camel? Say: The camel is ___ the log.",
+        dict(wide=True, prompt="Find the camel. Explain: “The camel is ___ the log.”",
              svg=side(view(two("camel", False, s=0.62), "seat 1"), view(two("camel", True, s=0.62), "seat 2"), gap=60), work="",
              a="seat 1: “The camel is behind the log.” seat 2: “The camel is in front of the log.”"),
     ],
@@ -231,4 +231,4 @@ L["warm4"] = [
     dict(q=f'Draw 3 dates on each plate.{V(_w(side(dish(0, W=170, H=110), dish(0, W=170, H=110), gap=20)))}', a="3 dates on each plate",
          slide="Draw 3 dates on each plate.", strand="Sharing", when="last month", calc=False),
 ]
-L["student_intro"] = "In this lesson we will say what we see from different places."
+L["student_intro"] = "In this lesson we will see from different places."
