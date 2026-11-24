@@ -36,3 +36,9 @@ def pairf(label=""):
     """an ordered pair to write in: ( box , box ), with a label in front."""
     lab = f"<b>{label}</b> " if label else ""
     return f'<p class="frame">{lab}( {SBOX} , {SBOX} )</p>'
+
+
+def labels_only(s):
+    """A picture whose white boxes are labels (arrow names, given numbers), not write-in cells: mark it so the sheet
+    does not size it up as if students wrote in those boxes (render_sheet2._cells reads data-cell)."""
+    return s.replace('<svg ', '<svg data-cell="0" ', 1)
