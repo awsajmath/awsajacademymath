@@ -33,3 +33,9 @@
 - [layout-overflow] Warm-up 2 "Find 10 more than 356." num-size FAIL -> "Complete." + "10 more than 356" in large type + "is [ ]"
 - [other] warm-up boxes 1 (14 − 6) and 4 (63 + 29) one strand -> box 1 now "Count the money" (25 + 10 + 5 dh = 40 dirhams); Rotate line and warm guide updated
 - [teacher-notes] 17 problem Points gave only the answer or a step ("2 Xs above 5.") -> each now says why (one X is one object, so the stack height is how many; the tallest stack is the most)
+
+## G2_Solve_longer_by_problems_bar_models
+- [ccss-test-type] MD test Q6 (start-change-end on a field, unknown change) missing -> You Do 6 (bench/rug "write the lengths in the bars", same type as We Do 4) replaced by "Ali starts at the 17 m line. Ali runs to the 54 m line. Find how far Ali runs." (17 + ? = 54, 37 m) with bars, number line tool and full notes
+- [layout-overflow] Warm-up 4 "Write < or >" num-size FAIL -> "Circle < or >." with "467 ___ 476" and two choice chips
+- [layout-fill] Exit 2 in Extra Practice: picture 22% of its full-page cell (FAIL) -> problem no longer wide (svg + work), picture now fills
+- [teacher-notes] 15 Points were bare equations ("52 − 36 = 16.") -> each says why (same start, so the dashed gap is how much longer; the longer bar is the shorter bar plus the gap, so add)

@@ -81,3 +81,17 @@
 ## PK_Use_3_D_shapes_for_tasks
 - [repeat] You Do 2 "Circle the shape that is best for a tower" repeated the exit (find a shape for a tower); You Do 1 (cube or sphere down the ramp) repeated We Do 1 (sphere and cube on the ramp) -> You Do 1: pyramid or cylinder down the ramp (cylinder); You Do 2: "Circle the best shape for a ball game." (cube, pyramid, sphere); notes rewritten
 
+## PK_Verbal_counting_beyond_20
+- [repeat] We Do 3 "Start at 18. Keep counting." (track 18 to 25) repeated the exit (start at 18, count on); You Do 2 "Circle what comes after 20" repeated We Do 1 ("21 comes after 20") -> We Do 3 starts at 23 and counts to 30 (crosses 29 to 30); You Do 2 "Circle what comes after 26." (27 or 72); notes and We Do guide text rewritten
+- [picture-mismatch] exit answer added "(and 29 comes before 30)" (not in the picture) -> removed
+- [wording-sped-ell] I Do / We Do prompts were questions ("How many fish did we catch?", "I say 22. You say?") -> "Count the fish we caught." / "... You say the next number."
+
+## PK_Verbal_counting_patterns
+- [repeat] You Do 1 "after 19" and You Do 2 "after 29" repeated the exit (say what comes after 19 and after 29) and I Do 2 -> You Do 1 "Circle the number that comes after 39." (40 or 30), You Do 2 "Circle the number that comes before 20." (21 or 19); notes and skip text rewritten
+- [picture-mismatch] exit answer added "Start at 27 and count on" (not in the picture) -> "20 and 30"
+- [wording-sped-ell] I Do / We Do prompts "I say 10. You say?" -> "... You say the next number."
+
+## PK_Visualise_from_different_positions
+- [repeat] We Do 1 (camel and log from 2 sides) was the same pictures as the exit; You Do 2 (cat hidden behind the box) was the same pictures as We Do 2 -> We Do 1 uses a cow (prompt, answer, notes, guide text); You Do 2 "Circle the picture where you can see the ball."; notes rewritten
+- [spelling-style] check_layout FAIL: UK spelling "visualise" in the sheet header -> not fixed: it is the lesson title (brief: keep titles exactly; the site links by title). See Needs shared fix.
+

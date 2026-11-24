@@ -82,14 +82,17 @@ L = dict(
 for _k in ("ido", "wedo", "youdo"):
     for _p in L[_k]:
         _p["wide"] = True
+# part-whole items sit 2 to a row (they fit half width); keeps the sheet within the 5-page cap
+for _p in L["wedo"][:3] + [L["youdo"][1], L["youdo"][4]]:
+    _p["wide"] = False
 
 L["student_intro"] = "In this lesson we will find a missing number. Both sides of = must be equal."
 
 L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>smaller</b> number.{picks(53, 35)}', "35", "Circle the smaller number: 53 or 35.", "Place value", "last month"),
-    W('Find 10 less than 62.' + eq("10 less than 62 is {B}."), "52", "10 less than 62 is ___.", "Place value", "last week"),
-    W(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
+    W('Find 10 less.' + eq("62 − 10 = {B}"), "52", "Find 10 less: 62 − 10 = ___", "Place value", "last week"),
+    W(f'Count the money.{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
       "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
 ]
 

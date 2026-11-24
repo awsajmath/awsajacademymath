@@ -71,9 +71,9 @@ L = dict(
              notes="A child sorts the key. All say: 'The key is short.' Then children sort real classroom objects into the hoops."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the long one.", svg=_w(_left(thing("worm", 120), thing("snake", 400), gap=40)), a="the snake (the bottom one)"),
+        dict(stars=1, prompt="Circle the long one.", svg=_w(_left(thing("worm", 120), thing("snake", 400), gap=60)), a="the snake (the bottom one)"),
         dict(stars=1, prompt="Circle the short one.", svg=_w(_left(thing("pencil", 380), thing("crayon", 120), gap=40)), a="the crayon"),
-        dict(stars=2, prompt="Draw a line: long or short?", svg=_w(stack(side(thing("train", 300), thing("key", 100), gap=60), sort_boxes(w=220, h=110, write=False), gap=30)),
+        dict(stars=2, prompt="Match each one to long or short.", svg=_w(stack(side(thing("train", 300), thing("key", 100), gap=60), sort_boxes(w=220, h=110, write=False), gap=30)),
              a="the train to long; the key to short"),
         dict(stars=3, prompt="Draw a long worm and a short worm.", svg=drawbox(380, 200), a="one long worm and one short worm drawn"),
     ],
@@ -85,7 +85,7 @@ L = dict(
 L["warm4"] = [
     W("How many dots?", dotplate(P7["flower"], s=140), "7", "How many dots?", "Number", "fluency"),
     W("Circle the pair of shoes.", stack(_shoepair(RED, BLU), _shoepair(RED, RED), gap=14), "the bottom pair (2 red shoes)", "Circle the pair of shoes.", "Number", "last week"),
-    W("Count the pencils. Circle the number.", side(pot(7, s=40), stack(*[numcard(n, w=50, h=56, fs=40) for n in (6, 7, 8)], gap=8), gap=24),
+    W("Count the pencils. Circle the number.", side(pot(7, s=64), stack(*[numcard(n, w=50, h=56, fs=40) for n in (6, 7, 8)], gap=8), gap=24),
       "7", "Count the pencils. Circle the number.", "Number", "last month"),
     W("Circle the cat <b>next to</b> the box.", side(F(pos("cat", "in", "box", W=170, H=140)), F(pos("cat", "next", "box", W=170, H=140)), gap=24),
       "the picture on the right (the cat is next to the box)", "Circle the cat next to the box.", "Position", "last term"),

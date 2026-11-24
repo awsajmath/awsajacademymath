@@ -70,6 +70,7 @@
 ## PK_Composition_of_1_5
 - [repeat] You Do 2 (2 in, 2 out: 4) = We Do 1; You Do 4 (4 in, draw 1 out) = I Do 2 (4 and 1); exit (3 in, 2 out) = I Do 1 (3 and 2) -> You Do 2 = 1 in, 2 out (whole 3); You Do 4 = 2 in, draw 3 out; exit = 1 in, 4 out; notes and Guide exit line updated
 - [wording-sped-ell] You Do 1 began with a question -> "Count the beanbags outside. Circle the number."
+- [wording-sped-ell] Check A began with a question ("How many red counters?") -> "Count the red counters."
 
 ## PK_Composition_of_4_and_5
 - [repeat] You Do 1 (3 on the log, 2 in the pool) and You Do 2 (3 on the log, draw 2) = I Do 2 (3 and 2); exit (2 on the log, 3 in the pool) = We Do 1 (2 and 3) -> You Do 1 = 1 and 3 (whole 4), You Do 2 = whole 4, 2 on the log, draw 2; We Do 1 = all jump in (0 and 5); notes and Guide We Do line updated; exit kept (Guide D exit)
@@ -98,3 +99,9 @@
 - [layout-overflow] page 1 ran 8.7 mm past the page body (check_layout FAIL): warm-up boxes 3 (13 counters on a ten frame and 3 more) and 4 (3 cups) were so wide each took a full row -> boxes 3 and 4 replaced with half-width boxes (set with more: 7 and 9 buttons; ball under the table), warm-up notes rewritten by w4; page 1 fits
 - [math] exit answer added "then the same triangle a different way", not on the sheet item -> answer ends with "the child counts the pieces"
 - [repeat] You Do 1 (count the pieces of the 3-piece triangle) and You Do 2 (6-piece hexagon) use builds shown in I Do 2 and We Do 4 -> not fixed: every build in this step is modelled first; the You Do asks a new question (count) of a known build
+
+## Needs shared fix
+- wordbank.py (entry "mass", line ~237: syn=["heavy", "heavier", "lighter"]): WB.ar()/translit() map "heavy", "heavier" and "lighter" to الكتلة al-kutla (mass), so PK_Compare_mass and PK_Compare_mass_spring show the Arabic for "mass" beside heavy / heavier / lighter on the Learn slide and guide. Proposed: give them their own entries (heavy ثقيل thaqil, heavier أثقل athqal, light خفيف khafif, lighter أخف akhaff) and drop them from the "mass" synonyms. ("light" already shows khafif.)
+- defs/_pk_b7.py wb(): the "taller" and "teen13" warm-up boxes (used by PK_Add_more) draw small pictures (towers s=48, ten frames s=34) that leave a lot of empty cell; proposed: bigger s, or let the sheet scale them up like other PK warm-up pictures.
+
+COUNTS reviewed=24 found=52 fixed=48 by type: math=13, repeat=15, wording-sped-ell=8, picture-mismatch=5, layout-overflow=4, layout-pages=2, omission=2, other=2, layout-fill=1, count-mismatch=0, unanswerable=0, teacher-notes=0, fraction-slash=0, money=0, work-area=0, ccss-test-type=0, spelling-style=0

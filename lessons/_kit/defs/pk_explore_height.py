@@ -98,7 +98,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tall</b> = reaches up high</li><li><b>short</b> = does not reach up high</li><li><b>height</b> = how tall something is</li></ul>
 <h4>Teacher words</h4><ul><li>“Which is tall? Which is short?”</li><li>“Look from the bottom to the top.”</li><li>“Who can build a taller tower?”</li></ul>
 <h4>Routine</h4><p>Stand both on the ground, run a finger bottom to top, say “tall” or “short”.</p>
-<h4>Resources</h4><p>Multilink cubes or bricks, boxes or crates, tubes and junk modeling for beanstalks, large paper to draw round each other.</p>""",
+<h4>Resources</h4><p>Multilink cubes or bricks, boxes or crates, tubes and junk modeling for beanstalks, large paper to draw around each other.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Two flowers: the yellow one reaches up high, so it is tall.</li><li>Two towers: the purple one does not reach up high, so it is short.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says “big”:</b> “It reaches up high. It is tall.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Tall tower, Ali and Mariam's towers (taller, shorter), two towers the same height, then build a tower taller than mine.</p>
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Hold up a long ribbon lying down and the same ribbon standing up. “Is it tall now?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ is tall.” “The ___ is short.” “I have a tall ___.”</p>
-<h4>Resources</h4><p>WRM Reception Spring Block 4 Step 3 slides and adult-led ideas (beanstalks, draw round each other, partner towers), redrawn.</p>""",
+<h4>Resources</h4><p>WRM Reception Spring Block 4 Step 3 slides and adult-led ideas (beanstalks, draw around each other, partner towers), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="We look back at heavy and light, and doubles.", point="Warm-up is review, not new learning.",
                       tier2="Read each box aloud. Hold a real brick and a feather. Count both sides of each domino.")

@@ -74,7 +74,7 @@ L["student_intro"] = "In this lesson we will write multiplication sentences and 
 
 L["warm4"] = [
     W(calc("7 + 7"), "14", "7 + 7 = ___", "Add", "fluency", calc=True),
-    W('How many tens?' + eq("60 = {B} tens"), "6", "60 = ___ tens", "Place value", "last month"),
+    W('Write the number of tens.' + eq("60 = {B} tens"), "6", "60 = ___ tens", "Place value", "last month"),
     W(f'Circle the coin worth the <b>most</b>.{coins_svg([[5], [25], [10]], sep=50, grade="Grade 1")}', "25 dh",
       "Circle the coin worth the most: 5 dh, 25 dh, 10 dh.", "Money", "last term"),
     W(calc("85 − 10"), "75", "85 − 10 = ___", "Subtract", "last week", calc=True),

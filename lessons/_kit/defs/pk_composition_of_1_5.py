@@ -26,7 +26,7 @@ L = dict(
              a="4", slide="Count the balls. Circle the number.", strand="Numbers to 5", when="last week"),
     ],
     prereq=[
-        dict(q=f'How many red counters?{V(ff2(3, 2, s=80).replace('fill="white"', 'fill="#fffdf7"'))}', a="3", slide="How many red counters?"),
+        dict(q=f'Count the red counters.{V(ff2(3, 2, s=80).replace('fill="white"', 'fill="#fffdf7"'))}', a="3", slide="Count the red counters."),
         dict(q=f'Touch and count the beanbags.{V(row(["beanbag"] * 4, s=70, gap=24))}', a="4", slide="Touch and count the beanbags."),
     ],
     intro=dict(

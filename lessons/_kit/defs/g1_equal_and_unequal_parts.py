@@ -15,8 +15,8 @@ YN = pick("equal", "unequal")
 WARM4 = [
     calc("9 + 4 =", "13", "Addition", "fluency"),
     Wm(wq("Circle the <b>longer</b> pencil.", pencils(150, 230)), "the bottom pencil", "Circle the longer pencil.", "Length", "last term"),
-    Wm(wq("Count the tens and ones. Write the number.", svg.base10(4, 3), "{B}"), "43", "Count the tens and ones. Write the number.", "Place value", "last month"),
-    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=440, fs=30, arrows=[(40, None)])), "40", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Count the tens and ones. Write the number.", svg.base10(4, 3)) + fr("{B}"), "43", "Count the tens and ones. Write the number.", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=330, fs=26, arrows=[(40, None)])), "40", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(

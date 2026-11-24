@@ -245,5 +245,3 @@ for p, g in zip(L["exit"], [
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
 # QA (g6): the domino 2 and 2 I Do repeated We Do 1 (double 2 on hands) and kept the sheet at 5 pages (K cap 4).
 del L["ido"][0]
-# QA (g6): the last 2 We Do leave the sheet (K cap 4, Extra cap 2); keep the "double 4 is 44" misconception on it.
-L["wedo"][1], L["wedo"][2] = L["wedo"][2], L["wedo"][1]
