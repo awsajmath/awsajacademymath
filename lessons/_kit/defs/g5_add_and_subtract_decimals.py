@@ -217,3 +217,77 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “where” = which column.", tier2="Allow a place value chart.",
         watch="11.24 (smaller from bigger) or 9.26 (exchange not taken off). Note it: re-teach exchange with counters."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, calc cells, test formats) ----------
+from defs._yb22 import add_intros, add_tools, tf_rows, mc, calc, PV, COL, big_boxes, warm_text, warm_guide, fix_prompts
+
+fix_prompts(L)
+def _calc(p, expr, prompt="Find the answer. Line up the decimal points."):
+    p.update(prompt=prompt, work=calc(expr + " ="), calc=True)
+for p, e in [(L["wedo"][1], "15.027 + 9.58"), (L["wedo"][2], "0.468 − 0.28"), (L["youdo"][4], "23.42 − 1.06"),
+             (L["youdo"][5], "1.825 + 4.67"), (L["exit"][0], "12.25 + 3.09")]:
+    _calc(p, e)
+L["prereq"][2] = dict(q=calc("458 + 276 ="), a="734", slide="458 + 276 = ___", calc=True, guide=L["prereq"][2]["guide"])
+L["youdo"][7]["work"] = True            # multi-step: grid paper beside it
+L["youdo"][7]["a"] = "Plank C = 1.12 − 0.145 = 0.975 m. Total = 0.56 + 1.12 + 0.975 = 2.655 m."
+# test formats: multiple choice (line up the points) and true / false equations
+L["youdo"][3] = dict(stars=2, prompt="Find 4.5 + 2.35. Circle the answer.", work=mc(["6.85", "2.80", "6.4", "68.5"]),
+                     a="a) 6.85 (4.50 + 2.35)",
+                     guide=_gd(point="★★ Line up the points: 4.5 is 4.50, so 4.50 + 2.35 = 6.85.",
+                               steps="1. Write 4.5 as 4.50. 2. Line up the points. 3. Add the hundredths, tenths, ones. 4. Circle the match.",
+                               tell="“Estimate first: 4 + 2 is about 6. Which choices are near 6?”",
+                               ell="Read the choices aloud. Frame: “4.50 + 2.35 = ___.”",
+                               tier2="Place value chart with counters; put a 0 card in the empty hundredths.",
+                               watch="Circling 2.80 (lined up the last digits: 0.45 + 2.35). Response: “Where are the points? Line them up.”"))
+L["exit"][1].update(work=f'<p class="frame">12.25 − 3.09 = {BOX}</p>' + lines(1))
+L["student_intro"] = "In this lesson we will add and subtract decimals. We line up the decimal points."
+L["warm4"] = [
+    dict(q=calc("8 × 7 ="), a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=calc("0.7 + 0.2 ="), a="0.9", slide="0.7 + 0.2 = ___", strand="Decimals", when="last week", calc=True),
+    dict(q=calc("3,406 + 2,875 ="), a="6,281", slide="3,406 + 2,875 = ___", strand="Add", when="last month", calc=True),
+    dict(q=f'A rectangle is 9 m long and 7 m wide. Find the area.<p class="frame">{BOX} m²</p>', a="63 m²",
+         slide="A rectangle is 9 m long and 7 m wide. Find the area.", strand="Measurement", when="last term", calc=False),
+]
+warm_text(L, "multiply facts (fluency), tenths (last week), column addition (last month), area (last term)")
+L["warm_guide"] = warm_guide("Multiplication chart for box 1; tenths counters for box 2; grid paper for box 3; draw the rectangle for box 4.")
+add_intros(L,
+    prereq=["In this problem we write a decimal in tenths.", "In this problem we exchange 10 hundredths.", "In this problem we add 3-digit numbers."],
+    ido=["In this problem we add 2.5 and 3.16 on the chart.", "In this problem we add with an exchange.", "In this problem we subtract with an exchange."],
+    wedo=["In this problem we subtract 1.3 from 6.73.", "In this problem we add 15.027 and 9.58 on grid paper.",
+          "In this problem we subtract 0.28 from 0.468.", "In this problem we find how much water is left."],
+    youdo=["In this problem we add on the chart.", "In this problem we subtract on the chart.", "In this problem we add with an exchange.",
+           "In this problem we choose the right sum.", "In this problem we subtract on grid paper.", "In this problem we add on grid paper.",
+           "In this problem we check Tiny's answer and explain.", "In this problem we find the length of 3 planks."],
+    exit=["In this problem we add 12.25 and 3.09.", "In this problem we subtract 3.09 from 12.25."])
+add_tools(L, "prereq", [[PV("3.1", ["O", "t"])], [PV("0.10", ["O", "t", "h"])], [COL("+", "458", "276")]])
+add_tools(L, "ido", [[COL("+", "2.5", "3.16")], [COL("+", "3.108", "2.154")], [COL("-", "3.18", "1.6")]])
+add_tools(L, "wedo", [[COL("-", "6.73", "1.3")], [COL("+", "15.027", "9.58")], [COL("-", "0.468", "0.28")], [COL("-", "1.5", "0.65")]])
+add_tools(L, "youdo", [[COL("+", "12.35", "4.12", "manual")], [COL("-", "18.62", "4.31", "manual")], [COL("+", "6.48", "2.35", "manual")],
+                       [COL("+", "4.5", "2.35")], [COL("-", "23.42", "1.06", "manual")], [COL("+", "1.825", "4.67", "manual")],
+                       [COL("-", "11.84", "5.3")], [COL("-", "1.12", "0.145"), COL("+", "1.68", "0.975")]])
+add_tools(L, "exit", [[COL("+", "12.25", "3.09", "manual")], [COL("-", "12.25", "3.09", "manual")]])
+big_boxes(L)
+L["youdo"][7]["work"] = S("Plank C = □ m", "Total = □ m").replace(SBOX, BOX)
+L["youdo"][7]["multistep"] = True       # multi-step: grid paper beside it (work=True once render_html accepts it)
+L["prereq"][2] = dict(q=f'458 + 276 = ? Circle.{choices(["634", "734", "7,314"])}', a="734",
+                      slide="458 + 276 = ? 634, 734 or 7,314?", guide=L["prereq"][2]["guide"])
+for p in (L["wedo"][1], L["wedo"][2], L["youdo"][4], L["youdo"][5], L["exit"][0]):
+    p["prompt"] = "Line up the points."
+L["prereq"][2]["q"] = f'458 + 276 = ? Circle.{choices(["634", "734"])}'
+L["prereq"][2]["slide"] = "458 + 276 = ? 634 or 734?"
+for p in (L["wedo"][1], L["wedo"][2], L["youdo"][4], L["youdo"][5], L["exit"][0]):
+    p["prompt"] = ""
+L["prereq"][2] = dict(q=f'Circle the greater number.{choices(["0.5", "0.45"])}', a="0.5 (5 tenths is more than 4 tenths)",
+                      slide="Which is greater: 0.5 or 0.45?",
+                      guide=_gd(intro="In this problem we compare two decimals.", point="Compare the tenths first: 5 tenths is more than 4 tenths.",
+                                say="“Line up the points. Which has more tenths?”", ell="Frame: “___ is greater than ___.”",
+                                tier2="Place value chart: 0.50 and 0.45, one under the other.",
+                                watch="Circling 0.45 because it has more digits. Response: “More digits is not more value. Compare tenths.”",
+                                tools=[{"k": "decimalgrid", "shaded": 50, "shaded2": 0}]))
+# 3 We Do: the bare 0.468 − 0.28 moves out (the grid cells were too short beside it); the word problem sits beside 15.027 + 9.58
+L["wedo"].pop(2)
+L["wedo"][1].update(calc=False, prompt="Line up the points. Find the sum.", work=f'<p class="big">15.027 + 9.58 = {BOX}</p>')  # fits the space left on the page
+L["wedo"][2]["multistep"] = False
+L["youdo"].pop(5)  # 7 You Do: keeps the sheet at 5 pages and Extra Practice at 2
+L["ido"].pop(1)  # the thousandths exchange stays in the We Do (15.027 + 9.58); keeps the sheet at 5 pages
