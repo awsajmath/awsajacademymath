@@ -25,14 +25,14 @@ L = dict(
         dict(q='<p class="big">7 × 7 =</p>', a="49", slide="7 × 7 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Circle the name.<div class="vis">{figure("ray", labs=("A", "B"))}</div>{choices(["line", "line segment", "ray"])}', a="ray",
              slide="Is it a line, a line segment or a ray?", strand="Geometry", when="last term"),
-        dict(q='<p class="big">3,648 ÷ 4 =</p>', a="912", slide="3,648 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
+        dict(q='<p class="big">6,405 − 2,738 =</p>', a="3,667", slide="6,405 − 2,738 = ___", strand="Subtract", when="last term", calc=True),
         dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq(["0.6", "o", "0.45"], fs=44)}</div>', a="0.6 &gt; 0.45",
-             slide="Write <, > or =: 0.6 ___ 0.45", strand="Decimals", when="last month"),
+             slide="Write <, > or =.", strand="Decimals", when="last month"),
     ],
     prereq=[
         dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
         dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60 minutes", slide="1 hour = ___ minutes"),
-        dict(q=f'Circle the one that holds more.<div class="vis">{C(["gallon"], s=0.7)}{C(["cup"], s=0.7)}</div>{choices(["gallon", "cup"])}',
+        dict(q=f'Circle the one that holds more.<div class="vis">{C(["gallon", "cup"], s=0.9)}</div>{choices(["gallon", "cup"])}',
              a="gallon", slide="Which holds more: a gallon or a cup?"),
     ],
     intro=dict(
@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, prompt="Circle the greater amount.", svg=eqs("3 quarts = {B} pints"), work=choices(["3 quarts", "10 pints"]), a="3 quarts = 6 pints, so 10 pints is greater"),
         dict(stars=3, prompt="Find how many pints are in 1 gallon.", svg=col(C(["gallon", "=", "quart", "quart", "quart", "quart"], s=0.9), eqs("1 gallon = 4 quarts", "4 quarts = {B} pints"), gap=10), a="8 pints"),
         dict(stars=3, prompt="Mr. Ali has 3 quarts of milk. Mr. Ali uses 2 pints. Find how many pints are left.",
-             svg=eqs("1. 3 quarts = {B} pints", "2. {B} − 2 = {B} pints"), a="6 pints; 6 − 2 = 4 pints"),
+             work=frame(f'1. 3 quarts = {BOX} pints') + frame(f'2. {BOX} − 2 = {BOX} pints'), a="6 pints; 6 − 2 = 4 pints", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Convert 6 quarts to pints.", svg=eqs("6 × 2 = {B}", "6 quarts = {B} pints"), a="12 pints"),
@@ -78,7 +78,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the three facts (1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups); big to small means the number gets bigger.</div>
 <h4>Key model</h4><p>Drawn containers in a row (1 gallon = 4 quarts), then a two-column table that grows by the same number each row.</p>
 <h4>Avoid</h4><p>Small to big conversions with remainders; fluid ounces (Grade 5).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, geometry, divide, decimals.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, geometry, subtract, decimals.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Multiply by 4.</li><li>A unit fact we know: 1 hour = 60 minutes.</li><li>Which holds more.</li></ul>
 <div class="dnm"><b>Gate:</b> if “holds more” is not secure, pour water from a gallon jug into quart cartons first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>capacity</b> = how much a container holds</li><li><b>convert</b> = change to a different unit</li><li><b>gallon</b> = the biggest unit here: 1 gallon = 4 quarts</li></ul>
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show “2 gallons = 2 quarts”. “Is it right? How do you know?”</p>""",
     "Sheet": sheet_guide("“1 ___ = ___ ___.” “___ × ___ = ___.” “___ gallons = ___ quarts.”", "A fact card (1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups), real cups and cartons, water if possible."),
 }
-L["warm_guide"] = warm_guide(["multiply", "geometry", "divide", "decimals"], "Give a multiplication chart for box 1 and a place value chart for box 4.")
+L["warm_guide"] = warm_guide(["multiply", "geometry", "subtract", "decimals"], "Give a multiplication chart for box 1 and a place value chart for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will change gallons, quarts and pints into smaller units.",
     point="Big unit to small unit: multiply by the fact (1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups).",
@@ -105,7 +105,7 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We find 4 × 5.", point="20.", steps=["Count in 4s: 4, 8, 12, 16, 20.", "Write 20."],
+        dict(intro="We find 4 × 5.", point="20: 4 groups of 5. We will multiply like this to convert units.", steps=["Count in 4s: 4, 8, 12, 16, 20.", "Write 20."],
              ell="Frame: “4 × 5 = ___.”", tier2="Multiplication chart.", watch="Writing 9. Response: “Times, not plus.”", tools=[MC(4, 5)]),
         dict(intro="We recall a unit fact.", point="1 hour = 60 minutes.", steps=["Think of the clock.", "1 hour = 60 minutes."],
              ell="Frame: “1 hour = ___ minutes.”", tier2="Show a clock.", watch="Writing 100. Response: “Count the minutes around the clock.”", tools=[{"k": "clock", "time": "1:00", "to": "2:00"}]),
@@ -139,7 +139,7 @@ finish(L, {
              ell="Frame: “I do not agree because ___.”", tier2="Show 1 quart = 2 pint cartons.", watch="Agreeing. Response: “1 quart is 2 pints.”", tools=[CV]),
     ],
     "youdo": [
-        dict(intro="Find how many pints are in 1 quart.", point="2 pints.", steps=["1. Count the pint cartons.", "2. Write 2."],
+        dict(intro="Find how many pints are in 1 quart.", point="2 pints: 2 pint cartons fill 1 quart carton.", steps=["1. Count the pint cartons.", "2. Write 2."],
              tell="“Count the small cartons.”", ell="Frame: “1 quart = ___ pints.”", tier2="Real cartons.", watch="Writing 4. Response: “Count again.”", tools=[CV]),
         dict(intro="Convert 4 pints to cups.", point="4 × 2 = 8 cups.", steps=["1. Fact: 1 pint = 2 cups.", "2. Multiply: 4 × 2.", "3. Write 8 cups."],
              tell="“Big to small: multiply.”", ell="Frame: “4 pints = ___ cups.”", tier2="Draw 4 pints, 2 cups each.", watch="Writing 2 (dividing). Response: “More cups or fewer?”", tools=[CV]),
@@ -160,9 +160,9 @@ finish(L, {
              tools=[CV], reveals="Converts, then solves a word problem."),
     ],
     "exit": [
-        dict(intro="Convert 6 quarts to pints.", point="12 pints.", ell="Read aloud. Frame: “6 quarts = ___ pints.”", tier2="Fact card.",
+        dict(intro="Convert 6 quarts to pints.", point="6 × 2 = 12 pints: each quart is 2 pints, so 6 quarts is 6 groups of 2.", ell="Read aloud. Frame: “6 quarts = ___ pints.”", tier2="Fact card.",
              watch="Writing 3 (dividing). Response: “Big to small: multiply.”", reveals="Multiplies by the fact.", tools=[CV]),
-        dict(intro="Complete the gallons and quarts table.", point="8 and 12.", ell="Frame: “___ gallons = ___ quarts.”", tier2="Count in 4s.",
+        dict(intro="Complete the gallons and quarts table.", point="8 and 12: each gallon is 4 quarts, so each row is 4 more.", ell="Frame: “___ gallons = ___ quarts.”", tier2="Count in 4s.",
              watch="Writing 5 and 6. Response: “Add 4 each row.”", reveals="Records equivalents in a table.", tools=[MC(4, 3)]),
     ],
 })

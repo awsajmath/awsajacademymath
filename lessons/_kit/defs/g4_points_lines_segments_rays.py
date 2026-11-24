@@ -7,7 +7,7 @@ with 2 arrows; dot paper with labeled points to draw on; shapes made of line seg
 import math
 import svg
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b4 import (figure, lettered, dotpaper, side, frame, finish, sheet_guide, warm_guide, grid100, counters, xeq, T, _arrowhead, INK)
+from defs._cc_b4 import (eqs, figure, lettered, dotpaper, side, frame, finish, sheet_guide, warm_guide, grid100, counters, xeq, T, _arrowhead, INK)
 from defs._cc_b2 import poly
 
 GR = {"k": "grid"}
@@ -57,15 +57,15 @@ L = dict(
     student_intro="In this lesson we will draw and name points, lines, line segments and rays.",
     warm4=[
         dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Find the percent shaded.<div class="vis">{grid100(3, 0, cell=14)}</div><p class="frame">{BOX} %</p>', a="30%",
+        dict(q=f'Find the percent shaded.<div class="vis">{grid100(3, 0, cell=20)}</div><p class="frame">{BOX} %</p>', a="30%",
              slide="What percent of the grid is shaded?", strand="Percents", when="last week"),
-        dict(q='<p class="big">2,465 × 3 =</p>', a="7,395", slide="2,465 × 3 = ___", strand="Multiply", when="last term", calc=True),
-        dict(q=f'Find 3/4 of 20.<div class="vis">{counters(4, 5, 1, r=15, cols=2, ggap=16)}</div><p class="frame">{BOX}</p>', a="15",
+        dict(q='<p class="big">5,002 − 1,348 =</p>', a="3,654", slide="5,002 − 1,348 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q=f'Find 3/4 of 20.<div class="vis">{counters(4, 5, 1, r=19, cols=2, ggap=18)}</div><p class="frame">{BOX}</p>', a="15",
              slide="Find 3/4 of 20.", strand="Fractions", when="last month"),
     ],
     prereq=[
-        dict(q=f'Count the sides.<div class="vis">{poly(5)}</div><p class="frame">{BOX} sides</p>', a="5 sides", slide="How many sides does a pentagon have?"),
         dict(q=f'Count the vertices.<div class="vis">{poly(6, fill="#fde2c8")}</div><p class="frame">{BOX} vertices</p>', a="6 vertices", slide="How many vertices does a hexagon have?"),
+        dict(q=f'Count the sides.<div class="vis">{poly(5)}</div><p class="frame">{BOX} sides</p>', a="5 sides", slide="How many sides does a pentagon have?"),
         dict(q=f'Circle the straight one.<div class="vis">{lettered(U("curve"), U("segment"))}</div>{choices(["A", "B"])}',
              a="B", slide="Which one is straight: A or B?"),
     ],
@@ -86,7 +86,7 @@ L = dict(
         dict(prompt="Circle the ray.", svg=lettered(U("segment"), U("ray", x2=200), U("line", 60, 200)),
              work=choices(["A", "B", "C"]), a="B"),
         dict(prompt="Draw a ray from C through D.", svg=dotpaper({(1, 1): "C", (5, 2): "D"}), a="A ray that starts at C, goes through D, with an arrow past D"),
-        dict(prompt="Count the line segments.", svg=RECT_DIAG, work=frame(f'{BOX} line segments'), a="5 line segments"),
+        dict(prompt="Count the line segments.", svg=RECT_DIAG, work=frame(f'{BOX}'), a="5 line segments"),
         dict(prompt="Tiny says this is a line segment. Is Tiny right?", svg=figure("ray", labs=("G", "H")),
              work=choices(["Yes", "No"]), a="No. It has 1 endpoint and 1 arrow: it is a ray."),
     ],
@@ -98,15 +98,15 @@ L = dict(
         dict(stars=2, prompt="Name the line segment.", svg=figure("segment", a=(40, 100), b=(260, 40), labs=("G", "H"), H=140, dy=26), work=frame(f'line segment {BOX}'),
              a="line segment GH (or HG)"),
         dict(stars=2, prompt="Draw a line through J and K.", svg=dotpaper({(2, 2): "J", (5, 1): "K"}), a="A line through J and K with an arrow at each end"),
-        dict(stars=2, prompt="Count the line segments.", svg=HOUSE, work=frame(f'{BOX} line segments'), a="6 line segments"),
+        dict(stars=2, prompt="Count the line segments.", svg=HOUSE, work=frame(f'{BOX}'), a="6 line segments"),
         dict(stars=3, prompt="Count the rays.", svg=rays_from([20, 100, 160]), work=frame(f'{BOX} rays'), a="3 rays"),
         dict(stars=3, prompt="1. Draw a ray from M through N. 2. Draw a line segment from N to P.", svg=dotpaper({(0, 2): "M", (3, 1): "N", (6, 2): "P"}),
              a="Ray MN (arrow past N); line segment NP (no arrows)"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the ray.", svg=lettered(U("line", 60, 200), U("segment"), U("ray", x2=200)),
+        dict(prompt="Circle the ray.", svg=lettered(U("line", 60, 200), U("segment"), U("ray", x2=200)),
              work=choices(["A", "B", "C"]), a="C"),
-        dict(wide=True, prompt="Draw a line segment from R to S.", svg=dotpaper({(1, 2): "R", (7, 1): "S"}, cols=10, rows=3), a="A straight segment from R to S, no arrows"),
+        dict(prompt="Draw a line segment from R to S.", svg=dotpaper({(1, 2): "R", (5, 1): "S"}, cols=7, rows=3), a="A straight segment from R to S, no arrows"),
     ],
 )
 
@@ -117,8 +117,8 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an arrow means it goes on forever; a ray is named from its endpoint first (ray PQ starts at P). Use a ruler for every straight drawing.</div>
 <h4>Key model</h4><p>Black dots with capital letters, straight paths, arrows only where the path goes on forever.</p>
 <h4>Avoid</h4><p>Angles, parallel and perpendicular lines (next lessons). Symbol notation.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, percents, multiply, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count sides.</li><li>Count vertices.</li><li>Straight or curved.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, percents, subtract, fractions.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count vertices.</li><li>Count sides.</li><li>Straight or curved.</li></ul>
 <div class="dnm"><b>Gate:</b> if “vertex” is not secure, trace shapes with a finger and touch each corner.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line segment</b> = a straight path with 2 endpoints</li><li><b>ray</b> = 1 endpoint and 1 arrow</li><li><b>line</b> = 2 arrows: it goes on forever both ways</li></ul>
 <h4>Teacher words</h4><ul><li>“Look at the ends. Dot or arrow?”</li><li>“An arrow means it goes on forever.”</li></ul>
@@ -133,7 +133,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a line drawn with no arrows. “Is it a line? What is missing?”</p>""",
     "Sheet": sheet_guide("“This is a ___.” “It has ___ endpoints and ___ arrows.” “Ray ___ starts at ___.”", "Rulers, dot paper, sticky dots for points, string for a line."),
 }
-L["warm_guide"] = warm_guide(["multiply facts", "percents", "multiply", "fractions"], "Give a multiplication chart for box 1 and counters for box 4.")
+L["warm_guide"] = warm_guide(["multiply facts", "percents", "subtract", "fractions"], "Give a multiplication chart for box 1 and counters for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will draw and name points, lines, line segments and rays.",
     point="Look at the ends: 2 endpoints, 1 endpoint and 1 arrow, or 2 arrows.",
@@ -144,10 +144,10 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We count the sides.", point="A pentagon has 5 sides.", steps=["Touch one side.", "Count each side once.", "5 sides."],
-             ell="Frame: “It has ___ sides.”", tier2="Mark each side with a pencil tick.", watch="Counting a side twice. Response: “Start with a tick.”", tools=[SH("pentagon")]),
         dict(intro="We count the vertices.", point="A hexagon has 6 vertices.", steps=["Find a corner.", "Count each corner once.", "6 vertices."],
              ell="Point and say “vertex”. Frame: “It has ___ vertices.”", tier2="Put a counter on each vertex.", watch="Counting sides instead. Response: “Vertices are the corners.”", tools=[SH("hexagon")]),
+        dict(intro="We count the sides.", point="A pentagon has 5 sides.", steps=["Touch one side.", "Count each side once.", "5 sides."],
+             ell="Frame: “It has ___ sides.”", tier2="Mark each side with a pencil tick.", watch="Counting a side twice. Response: “Start with a tick.”", tools=[SH("pentagon")]),
         dict(intro="We find the straight one.", point="B is straight; A curves.", steps=["Look at A: it bends.", "Look at B: it does not bend.", "Circle B."],
              ell="Gesture straight and curved. Frame: “___ is straight.”", tier2="Lay a ruler on each.", watch="Circling A. Response: “Does a ruler fit along it?”",
              stuck="Gate: if straight versus curved is unclear, sort straws and pipe cleaners."),
