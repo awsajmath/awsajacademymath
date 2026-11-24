@@ -102,14 +102,15 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partial product</b> = the answer for one part</li><li><b>placeholder</b> = the 0 in the ones column for the tens row</li><li><b>exchange</b> = 10 ones make 1 ten</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of the 3 in 31?”</li><li>“Which row of the area model is this?”</li><li>“Estimate first. Is the answer sensible?”</li></ul>
 <h4>Routine</h4><p>Estimate, ones row, placeholder 0, tens row, add, check against the estimate.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>32 × 21: area model, then the column method (no exchange).</li><li>43 × 26: exchanges in the ones row.</li><li>Sam's 28 × 41: the missing placeholder.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>32 × 21: area model, then the column method (no exchange).</li><li>Sam's 28 × 41: the missing placeholder.</li></ol>
 <h4>Watch for</h4><ul><li><b>No placeholder:</b> “The 4 is 4 tens. 28 × 40, not 28 × 4.”</li><li><b>Exchanged digit forgotten:</b> “Write the small 1, then add it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does the ones row, partner B the tens row. Both add and say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Lines up digits wrongly:</b> “One digit in each square.”</li><li><b>Missing digits:</b> “Work out each partial product first.”</li></ul>
+<h4>Route</h4><ol><li>35 × 23: estimate 40 × 20 = 800 first, then exchanges in the ones row.</li><li>Missing digits: work out each partial product.</li></ol>
 <h4>If stuck</h4><p>Draw the area model and match each box to a row.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and multiplication charts on the tables (read the chart down the columns).</p>
-<h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problems until two column problems are correct.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Kim's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Kim multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: the column method with the placeholder. Leave the ★★★ word problem and 356 × 47 until two column problems are correct.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>23 × 14 = 322 (rows 92 and 230). Shows: two partial products with the placeholder.</li><li>Explain why Kim's 47 × 63 = 423 is wrong: estimate 50 × 60 = 3,000. Kim multiplied by 6, not 60. Correct: 2,961. Shows: estimates and explains the placeholder.</li></ul>
 <h4>Show call</h4><p>True or false: 43 × 76 = 76 × 43. “Which way is easier to work out? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I multiply ___ by ___ ones. Then I multiply ___ by ___ tens.” “I add ___ and ___.”</p><h4>Support</h4><p>Squared paper grids (write exchanged digits small in the dashed strip under each row), area model, multiplication chart.</p>""",
@@ -207,3 +208,59 @@ for p, g in zip(L["exit"], [
         tier2="Allow a multiplication chart.", watch="Agreeing with 423. Response: “Estimate: 50 × 60. Is 423 close?”",
         reveals="Uses an estimate and the placeholder: 2,961."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# fitted landscape boxes, multi-step working grid, CCSS test formats (column method 3-digit × 2-digit, explain why).
+from lessons import coins_svg
+from defs._yb21 import intros, fit_boxes, warm_guide, FR
+L["warm4"] = [
+    dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q='<p class="big">1,213 × 3 =</p>', a="3,639", slide="1,213 × 3 = ___", strand="Multiply", when="last week", calc=True),
+    dict(q=f'Round 6,749 to the nearest 10.{FR(BOX)}', a="6,750", slide="Round 6,749 to the nearest 10.",
+         strand="Place value", when="last month"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 50, 10], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.60",
+         slide="Find the total: 0.50, 0.50, 0.50 and 0.10.", strand="Money", when="last term"),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["student_intro"] = "In this lesson we will multiply a 2-digit number by a 2-digit number. We use the column method."
+warm_guide(L, ["multiply facts", "multiply 4-digit by 1-digit", "rounding", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.10).")
+L["youdo"][1]["work"] = FR(f'{BOX} + {BOX} + {BOX} + {BOX}') + FR(f'= {BOX}')
+L["youdo"][6] = dict(L["youdo"][6], svg=None, work="", multistep=True)
+# You Do 8: 3-digit × 2-digit in columns (CCSS NBT test format, used again in Grade 5)
+L["youdo"][7] = dict(stars=3, calc=True, prompt="Use the column method.", q='<p class="big">356 × 47 =</p>', work="",
+                     a="356 × 7 = 2,492. 356 × 40 = 14,240. 2,492 + 14,240 = 16,732")
+L["youdo"][7]["guide"] = _gd(point="★★★ The same method with a 3-digit number: ones row, then a placeholder 0 and the tens row, then add.",
+    steps="1. 356 × 7 = 2,492. 2. Write 0 in the ones. 356 × 4 tens = 14,240. 3. Add: 2,492 + 14,240 = 16,732.",
+    tell="“Estimate first: 400 × 50 = 20,000. Your answer should be near.”", ell="Frame: “First I multiply 356 by 7. Then by 4 tens.”",
+    tier2="Line the digits up on the squares, one digit in each square.",
+    watch="No placeholder 0 (answer 3,916). Response: “4 means 4 tens: write the 0 first.”", reveals="Extends the column method (Grade 5 test item).")
+# Exit 2: explain why (test format)
+L["exit"][1] = dict(wide=True, prompt="Kim says 47 × 63 = 423. Estimate. Explain why Kim is wrong.",
+                    work=FR(f'50 × 60 = {BOX}') + lines(2), a="50 × 60 = 3,000, so 423 is far too small. Kim did not write the placeholder 0 for the 6 tens. 47 × 63 = 2,961")
+L["exit"][1]["guide"] = _gd(point="Estimate to check: 50 × 60 = 3,000, so 423 cannot be right.",
+    reveals="Uses an estimate to explain an error (Kim multiplied by 6, not 6 tens).",
+    ell="Read the question aloud once. Frame: “Kim is wrong because ___.”",
+    tier2="Accept the estimate and one sentence. No other help: this is the check.",
+    watch="Agreeing with Kim. Note it: re-teach estimating before multiplying.")
+intros(L,
+    learn="In this part we learn 3 words: partial product, placeholder and exchange.",
+    prereq=["In this problem we multiply by a multiple of 10.", "In this problem we multiply by a 1-digit number.",
+            "In this problem we add two partial products."],
+    ido=["In this problem we multiply 32 by 21.", "In this problem we multiply 43 by 26.", "In this problem we check what Sam says."],
+    wedo=["In this problem we multiply 21 by 14.", "In this problem we multiply 35 by 23.",
+          "In this problem we find the missing digits.", "In this problem we estimate, then multiply."],
+    youdo=["In this problem we use facts we know.", "In this problem we use the area model.",
+           "In this problem we multiply 24 by 12.", "In this problem we multiply 45 by 32.",
+           "In this problem we multiply 67 by 24.", "In this problem we find Tiny's mistake.",
+           "In this problem we find how many students can go.", "In this problem we multiply a 3-digit number by 47."],
+    exit=["In this problem we multiply 23 by 14.", "In this problem we explain why Kim is wrong."])
+fit_boxes(L)
+L["youdo"][0]["work"] = "".join(FR(f'{t} = {BOX}') for t in ("8 × 7", "8 × 70", "23 × 3", "23 × 30"))
+L["youdo"][0]["calc"] = False         # facts to use, not 4 grid calculations
+# page cap 5: the estimate problem joins We Do 2 (35 × 23) and We Do 4 goes
+L["wedo"][1]["prompt"] = "Estimate first: 40 × 20. Then work out 35 × 23."
+L["wedo"][1]["a"] = "Estimate 40 × 20 = 800. " + L["wedo"][1]["a"]
+del L["wedo"][3]
+del L["wedo"][0]          # 21 × 14 (no exchange) repeats I Do 1; the page cap is 5
+del L["ido"][1]           # 43 × 26: the same routine is modelled in We Do 1 (35 × 23, an exchange); page cap 5

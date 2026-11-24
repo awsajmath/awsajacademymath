@@ -205,3 +205,52 @@ for p, g in zip(L["exit"], [
         tier2="Allow counters: the tens column is empty.", watch="Writing 312. Response: “Check: 312 × 3. What goes in the tens?”",
         reveals="Writes the placeholder 0: 3,102."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# fitted landscape boxes, multi-step working grid, CCSS test formats (true or false).
+from lessons import coins_svg
+from defs._yb21 import intros, fit_boxes, warm_guide, FR, tf
+L["warm4"] = [
+    dict(q='<p class="big">9 × 6 =</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q='<p class="big">484 ÷ 4 =</p>', a="121", slide="484 ÷ 4 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Round 3,462 to the nearest 100.{FR(BOX)}', a="3,500", slide="Round 3,462 to the nearest 100.",
+         strand="Place value", when="last month"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 50, 25, 5], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 1.30",
+         slide="Find the total: 0.50, 0.50, 0.25 and 0.05.", strand="Money", when="last term"),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["student_intro"] = "In this lesson we will divide a 4-digit number with short division. We start with the thousands."
+warm_guide(L, ["multiply facts", "short division", "rounding", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.05).")
+# You Do 3: true or false (test format)
+_g = L["youdo"][2]["guide"]
+L["youdo"][2] = dict(stars=1, prompt="True or false? 8,048 ÷ 4 = 2,012", work=tf(), a="True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2")
+L["youdo"][2]["guide"] = _gd(point="True or false: divide to check. The 0 hundreds gives a 0 in the answer.",
+    steps="1. 8 ÷ 4 = 2. 2. 0 ÷ 4 = 0: write 0. 3. 4 ÷ 4 = 1. 4. 8 ÷ 4 = 2. 5. 2,012: circle True.",
+    tell="“Work it out first. Then circle True or False.”", ell="Frame: “It is true because 8,048 ÷ 4 = ___.”",
+    tier2="Check with multiplication: 2,012 × 4.", watch="Circling False because of the 0. Response: “No 4s in 0 hundreds: 0 is right.”")
+# You Do 7: two steps, working grid (Tim, 24 Nov)
+L["youdo"][6] = dict(stars=3, multistep=True, work="",
+                     prompt="A farm packs 8,532 dates into boxes of 9. 4 trucks take the boxes. Each truck takes the same number. How many boxes go on each truck?",
+                     a="8,532 ÷ 9 = 948 boxes. 948 ÷ 4 = 237 boxes on each truck")
+L["youdo"][6]["guide"] = _gd(point="★★★ Two steps: dates to boxes (÷ 9), then boxes to trucks (÷ 4).",
+    steps="1. Find the boxes: 8,532 ÷ 9 = 948. 2. Share the boxes: 948 ÷ 4 = 237. 3. Answer: 237 boxes on each truck.",
+    tell="“Two steps. Find the boxes first.”", ell="Frame: “First I find ___. Then I find ___.”",
+    tier2="Cover the second question until the boxes are found. Multiplication chart for 9s.",
+    watch="Dividing 8,532 by 4. Response: “What do the trucks take: dates or boxes?”", reveals="Plans a 2-step problem.")
+intros(L,
+    learn="In this part we learn 3 words: thousands, exchange and placeholder.",
+    prereq=["In this problem we use a fact we know.", "In this problem we divide a 3-digit number.",
+            "In this problem we exchange 1 thousand for hundreds."],
+    ido=["In this problem we share 6,396 pencils into 3 boxes.", "In this problem we write a 0 in the answer.",
+         "In this problem we exchange in every place."],
+    wedo=["In this problem we divide with no exchange.", "In this problem we write a 0 in the tens.",
+          "In this problem we write a 0 in the hundreds.", "In this problem we check what Tiny says."],
+    youdo=["In this problem we divide one place at a time.", "In this problem we divide 3,696 by 3.",
+           "In this problem we decide true or false.", "In this problem we exchange 3 times.",
+           "In this problem we start with no groups in the thousands.", "In this problem we find one part of the bar.",
+           "In this problem we find the boxes on each truck.", "In this problem we find Amir's number."],
+    exit=["In this problem we divide 6,115 by 5.", "In this problem we find the digit in the tens place."])
+fit_boxes(L)
+L["ido"][0]["multistep"] = False          # one step, modelled with counters and short division (no working grid)
+L["prereq"][2]["q"] = f'How many hundreds make 1 thousand?{FR(BOX + " hundreds")}'

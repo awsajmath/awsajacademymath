@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Equal groups in blue rings with the remainder in an orange dashed ring, then short division with an r box.</p>
 <h4>Avoid</h4><p>Writing the remainder as a decimal or a fraction (later). Rounding up unless the story needs it.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, shapes, measure, fractions.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Short division, no remainder: 848 ÷ 4 = 212.</li><li>A fact with a remainder: 13 ÷ 4 = 3 r 1.</li><li>Name the divisor: 5 in 85 ÷ 5.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>A fact with a remainder: 13 ÷ 4 = 3 r 1.</li><li>True or false: 848 ÷ 4 = 212 (true).</li><li>Circle the divisor: 5 in 85 ÷ 5.</li></ul>
 <div class="dnm"><b>Gate:</b> if 13 ÷ 4 is not secure, ring groups of 4 in 13 counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>remainder</b> = what is left over</li><li><b>divisor</b> = the number we divide by</li><li><b>r</b> = short for remainder</li></ul>
 <h4>Teacher words</h4><ul><li>“How many full groups? How many left?”</li><li>“Is the remainder less than the divisor?”</li><li>“Check: answer × divisor + remainder.”</li></ul>
@@ -205,3 +205,48 @@ for p, g in zip(L["exit"], [
         tier2="Allow counters.", watch="Writing 8. Response: “8 left makes another group of 8.”",
         reveals="Knows the remainder rule: 7."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb21, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money,
+# fitted landscape boxes, check problems that fit their cells.
+from lessons import coins_svg
+from defs._yb21 import intros, fit_boxes, warm_guide, FR
+L["warm4"] = [
+    dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q='<p class="big">2,468 ÷ 2 =</p>', a="1,234", slide="2,468 ÷ 2 = ___", strand="Divide", when="last week", calc=True),
+    dict(q=f'Round 7,850 to the nearest 1,000.{FR(BOX)}', a="8,000", slide="Round 7,850 to the nearest 1,000.",
+         strand="Place value", when="last month"),
+    dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10, 5, 5], grade="Grade 4")}</div>{FR("QR " + BOX)}', a="QR 0.95",
+         slide="Find the total: 0.50, 0.25, 0.10, 0.05 and 0.05.", strand="Money", when="last term"),
+]
+L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["student_intro"] = "In this lesson we will divide and find the remainder. The remainder is what is left over."
+warm_guide(L, ["multiply facts", "short division", "rounding", "money"],
+           extra_tier2="Read each box aloud. Allow a multiplication chart and play coins (QR 0.50, 0.25, 0.10, 0.05).")
+L["prereq"][0] = dict(q='<p class="big">848 ÷ 4 =</p>', a="212", slide="848 ÷ 4 = ___", calc=True, guide=L["prereq"][0]["guide"])
+L["prereq"][1]["q"] = f'<p class="big">13 ÷ 4 =</p>{FR(BOX + " r " + BOX)}'
+L["prereq"][1]["slide"] = "13 ÷ 4 = ___ r ___"
+L["prereq"][2]["q"] = f'Circle the divisor.<p class="big">85 ÷ 5</p>{choices(["85", "5"])}'
+L["prereq"][2]["slide"] = "Circle the divisor: 85 ÷ 5"
+L["ido"][0]["multistep"] = False
+intros(L,
+    learn="In this part we learn 3 words: remainder, divisor and r.",
+    prereq=["In this problem we divide with no remainder.", "In this problem we find a remainder.",
+            "In this problem we find the divisor."],
+    ido=["In this problem we make triangles with 17 sticks.", "In this problem we divide 6,253 by 4.",
+         "In this problem we check Mo's remainder."],
+    wedo=["In this problem we start with no groups in the thousands.", "In this problem we divide 9,743 by 6.",
+          "In this problem we find the greatest remainder.", "In this problem we find how many minibuses are needed."],
+    youdo=["In this problem we ring groups of 4.", "In this problem we divide 3,947 by 3.",
+           "In this problem we divide 5,862 by 5.", "In this problem we divide 7,415 by 8.",
+           "In this problem we find the answer that is wrong.", "In this problem we circle all the numbers with remainder 1.",
+           "In this problem we find full packs and bottles left.", "In this problem we find a number with remainder 2."],
+    exit=["In this problem we divide 8,407 by 4.", "In this problem we find the greatest remainder."])
+fit_boxes(L)
+L["prereq"][0] = dict(q=f'<p class="big">848 ÷ 4 = {SBOX}</p>', a="212", slide="848 ÷ 4 = ___", guide=L["prereq"][0]["guide"])
+L["wedo"][2]["work"] = "".join(f'<p class="big">÷ {d}: {BOX}</p>' for d in (7, 4, 9))
+L["wedo"][2]["prompt"] = "Write the greatest remainder you can have."
+L["wedo"][3] = dict(L["wedo"][3], svg=None, work="", multistep=True)
+L["prereq"][0], L["prereq"][1] = L["prereq"][1], L["prereq"][0]     # the wide remainder frame first, the grid cell gets room
+from defs._yb21 import tf
+L["prereq"][1] = dict(q=f'True or false?<p class="big">848 ÷ 4 = 212</p>{tf()}', a="True", slide="True or false? 848 ÷ 4 = 212",
+                      guide=L["prereq"][1]["guide"])
