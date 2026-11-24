@@ -39,6 +39,7 @@
 - [repeat] You Do 2 "double 4 on a ten frame" repeated We Do 3 (double 4 on the same ten frame) -> You Do 2 is now "Circle double or not double." (domino 1 and 2), notes rewritten
 - [layout-fill] You Do 5 and 7 empty ten frames ("Draw counters to help") took a full row each on the Extra sheet -> "Use counters to help. Complete." (counters in the steps)
 - [wording-sped-ell] Warm-up 4 "What comes after 79?" -> "Write the number after 79."
+- [layout-fill] You Do 4 "Circle the double": 3 dominoes tiny side by side in a half cell -> stacked in a column, big
 - [omission] Extra cap still drops We Do 3 (Tiny: double 4 is 44), We Do 4 (draw double 3), You Do 6 (double 0) and You Do 8 (Mo) from sheet and slides -> not fixed: K cap 4 + Extra cap 2 with full-width ten frames; moving Tiny up pushes the main sheet to 5 pages. Teacher: say the 44 misconception in the I Do (guide Watch for has it)
 
 ## K_Find_a_half_of_an_object_or_a_shape
@@ -105,3 +106,21 @@
 - [wording-sped-ell] "How many counters?", "How many?", "How many are left?", "True or false?", "Is Tiny right?" -> "Count the counters.", "Write how many are left.", "Circle True or False.", "... Circle Yes or No."
 - [layout-overflow] Extra You Do 7 (balloons, multi-step with grid): check_layout "picture off center 111 mm" -> not fixed: the centering check measures the problem against the whole cell, not the left part beside the work grid (Needs shared fix)
 - [omission] We Do 3, We Do 4, You Do 6 and You Do 8 dropped by the Extra cap -> not fixed
+
+## Needs shared fix
+- check_layout.py, text rule (UK spelling): flags "recognise" that comes only from the lesson TITLE (K_Recognise_a_half_of_an_object_or_a_shape, K_Recognise_and_name_2D_shapes). Proposed: skip the title/header text (or the exact L["title"] string) in the spelling check.
+- render_sheet_weasy.py build_pdf / drop_extra: problems over the Extra Practice 2-page cap are dropped from the sheet AND from the slides (17 K lessons here lose 1 to 4 We Do / You Do each). Proposed: keep dropped problems on the slides (Extra Practice slides) and only leave them off the PDF, or let K use a 3-page Extra sheet.
+- render_sheet2.py _needs_full: number tracks / number charts always take a full row for PK4 to G3, and K exit is planned at half a page; track- and ten-frame-heavy K lessons cannot meet the 4-page cap (K_Groups_of_tens_and_ones 5, K_Missing_number_problems 5, K_Subtraction_take_away_cross_out 6). Proposed: let short tracks (4 to 6 cells) sit in half cells, or allow K cap 5 when the planner reports it cannot fit.
+- K_Subtraction_take_away_cross_out: each row of take_row/plain_row pictures with a 1-line frame still grows to about half a page (6 pages). Needs a look at the K sheet sizing in render_sheet2.py (fill-the-cell for write pictures).
+- check_layout.py center rule: a multi-step cell with the work grid (with_workspace) is measured against the whole cell, so the problem looks 111 mm off center (K_Subtraction_take_away_How_many_left Extra You Do 7). Proposed: center against the left (problem) part when the cell has a .gwrap work grid.
+- defs/_yb01.py warrow(): prompt "What number is the arrow on?" has no command verb. Proposed: "Write the number the arrow is on." (overridden in k_subtraction_on_a_number_line.py; other lessons use the helper).
+
+COUNTS reviewed=17 found=73 fixed=53 by type: math=0, picture-mismatch=3, count-mismatch=0, unanswerable=0, wording-sped-ell=14, teacher-notes=5, omission=14, fraction-slash=0, money=0, layout-overflow=12, layout-fill=6, layout-pages=5, work-area=0, ccss-test-type=5, spelling-style=3, repeat=6, other=0
+
+## Lead follow-up (qa1)
+- [spelling-style] K_Recognise_a_half_of_an_object_or_a_shape, K_Recognise_and_name_2D_shapes: UK title failed check_layout -> US titles "Recognize ..." with slugs kept. 0 FAIL.
+- [layout-overflow] K_Subtraction_take_away_How_many_left Extra ★★★ center FAIL: false FAIL of check_layout on multi-step cells -> fixed in check_layout.py (center inside .mleft). 0 FAIL.
+- [layout-pages] K_Groups_of_tens_and_ones, K_Missing_number_problems (5 pages, cap 4) -> L["sheet_skip"] = ["ido"]: the I Do is modelled on the slides ("Watch"), so it stays on the slides only. 4 pages, 0 FAIL. Decision to confirm with Tim (other K lessons keep I Do on the sheet).
+- [layout-pages] K_Subtraction_take_away_cross_out (6 pages) -> sheet_skip ido; exits no longer wide; We Do 2 (True/False) drops its extra "Left" box (the answer is the circle). Page 2 was only the Learn box because that row was too tall. 4 pages, 0 FAIL.
+- [layout-fill] same lesson I Do 3: white counters marked data-cell="0" (cross-out targets, not write-in cells).
+- [spelling-style] same lesson: "sweets" -> "candies" (prompt and notes).

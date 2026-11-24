@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="7 apples. 5 are eaten. Cross out 5 apples. Count how many are left.", svg=plain_row(7, "apple", write=True),
              work=NOW, a="Cross out 5. First 7, then 5 taken away, now 2.",
              notes="Cross out 5 apples from the end, saying 1, 2, 3, 4, 5. Count the apples left: 2."),
-        dict(prompt="8 counters. Cross out 5. Count how many are left.", svg=plain_row(8, col="white", write=True),
+        dict(prompt="8 counters. Cross out 5. Count how many are left.", svg=plain_row(8, col="white", write=True).replace("<circle ", '<circle data-cell="0" '),
              work=NOW, a="Cross out 5. Now there are 3.",
              notes="Cross out 5 counters. Cover them with your hand. Count what is left: 3."),
     ],
@@ -77,13 +77,13 @@ L = dict(
              work=NOW, a="Now there are 3. (First there were 9. Then 6 were taken away.)"),
         dict(stars=2, prompt="7 cookies. 6 are eaten. Cross out 6 cookies.", svg=plain_row(7, "cookie", write=True),
              work=NOW, a="Cross out 6. Left: 1 cookie."),
-        dict(stars=3, prompt="8 sweets. 3 are eaten. Kim says 5 are left. Circle True or False.", svg=take_row(8, 3, "sweet"),
+        dict(stars=3, prompt="8 candies. 3 are eaten. Kim says 5 are left. Circle True or False.", svg=take_row(8, 3, "sweet"),
              work=TF, a="True. 8 take away 3 leaves 5."),
         dict(stars=3, prompt="2 were taken away. Now there are 3. Find how many there were first.", svg=take_row(5, 2, "counter"),
              work=fr("First: {B}"), a="5. Count all of them, crossed out too: 3 left and 2 taken away is 5."),
     ],
     exit=[
-        dict(wide=True, prompt="6 cookies. Cross out 4. Count how many are left.", svg=plain_row(6, "cookie", write=True),
+        dict(prompt="6 cookies. Cross out 4. Count how many are left.", svg=plain_row(6, "cookie", write=True),
              work=NOW, a="Cross out 4. Now there are 2."),
         dict(wide=True, prompt="First there were 5. Then 3 were taken away. Complete the sentence.", svg=take_row(5, 3, "counter"),
              work=NOW, a="2"),
@@ -222,11 +222,11 @@ for p, g in zip(L["youdo"], [
         tools=[CT(7), TFK(7)], tell="“Say “is” for 1 cookie: “Now there is 1 cookie.””",
         ell="Teach “there is” for 1 and “there are” for more than 1.", tier2="7 real counters; take away 6.",
         watch="Writing 7 or 6. Response: “Point to the cookie not crossed out. How many?”"),
-    _gd(intro="In this problem 8 sweets. 3 are eaten. Kim says 5 are left.", point="★★★ Check Kim: count the sweets left.", reveals="Checks a claim by counting what is left. Skip if overloaded.",
-        steps=["Count all the sweets: 8.", "3 are crossed out.", "Count the sweets left: 5.", "Kim is right. Circle True."],
+    _gd(intro="In this problem 8 candies. 3 are eaten. Kim says 5 are left.", point="★★★ Check Kim: count the candies left.", reveals="Checks a claim by counting what is left. Skip if overloaded.",
+        steps=["Count all the candies: 8.", "3 are crossed out.", "Count the candies left: 5.", "Kim is right. Circle True."],
         tools=[CT(8), TFK(8)], tell="“Count first. Then decide true or false.”",
         ell="Thumbs up for true. Frame: “Kim is right. There are 5 left.”", tier2="8 real counters; take 3 away; count.",
-        watch="Circling False without counting. Response: “Count the sweets left. Is it 5?”"),
+        watch="Circling False without counting. Response: “Count the candies left. Is it 5?”"),
     _gd(intro="In this problem 3 are left and 2 were taken away. How many were there first?", point="★★★ First means all of them: the ones left and the ones taken away.", reveals="Works back to the whole. Skip if overloaded.",
         steps=["Count the counters left: 3.", "Count the crossed out: 2.", "Count them all: 5.", "Write 5."],
         tools=[{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}, CT(5)], tell="“First is before any were taken away. Count all of them.”",
@@ -277,3 +277,6 @@ for _k in ("ido", "wedo", "youdo", "exit"):
 for _k in ("ido", "wedo", "youdo", "exit"):
     for _p in L[_k]:
         _p["multistep"] = False
+
+# K cap 4 pages (qa1): the I Do is modelled on the slides ("Watch"), so it stays on the slides only.
+L["sheet_skip"] = ["ido"]

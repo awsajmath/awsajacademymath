@@ -17,7 +17,8 @@ L = dict(
     id="G2_Measure_in_metres_and_centimetres", warm_h=30, check_h=46,
     tools=["ruler", "numberline", "convert", "grid"],
     grade="Grade 2",
-    title="Measure in metres and centimetres",
+    title="Measure in meters and centimeters",
+    slug="g2-measure-in-metres-and-centimetres",  # site title "Measure in metres and centimetres"; US spelling on the page
     ican="I can measure lengths in centimeters, and in meters and centimeters.",
     ccss="2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
     wrm="WRM Year 3 · Spring Block 2 · Step 1",

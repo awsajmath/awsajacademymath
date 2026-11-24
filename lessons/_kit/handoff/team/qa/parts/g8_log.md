@@ -103,3 +103,29 @@
 - [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
 - [layout-fill] You Do 8 (extra-information problem, one subtraction) was auto-read as multi-step: grid area, center + space FAIL alone on Extra page 2 -> multistep=False; Extra Practice is now 1 page, 0 FAIL
 - [teacher-notes] 16 Points were bare equations ("43 − 27 = 16.") -> each says why (same start, so the dashed gap is how much shorter; the shorter bar is the longer bar minus the gap)
+
+## G2_The_3_times_table
+- [layout-pages] 6 pages (cap 5), exit ticket 195 mm (not half a page), and the renderer dropped We Do 3 and We Do 4 from both sheets (Extra Practice full) -> exit 1 and You Do 4 now ask for one × fact and one ÷ fact (2 lines, not 4); the 1 to 30 square is no longer forced to a full row; sheet order kept as written, so only We Do "Complete" (same type as You Do 5) is left off by the Extra Practice cap; now 5 pages, 0 FAIL
+- [omission] We Do "Complete. ___ × 3 = 27, 18 ÷ 3 = ___, 3 × ___ = 30" is still dropped by the renderer's Extra Practice cap (drop_extra) -> not fixed: content needs a page; its type is practised in You Do 5
+- [layout-overflow] Check A num-size ("12, 15, 18, [ ]"), We Do 2 and You Do 1 num-size ("There are [ ] equal groups of 3."), warm-up 3 overflow (bar model "65 + [ ] = 100") -> sequence in large type with the box below; "[ ] × 3 = [ ]" with the prompt "Write the × fact."; warm-up box 3 replaced
+- [other] warm-up: 3 of 4 boxes were addition (9 + 6, 65 + ? = 100, add word problem) -> box 1 "Circle the time" (2 o'clock), box 3 "Find the length" (7 cm); warm_domains and Rotate line updated
+- [teacher-notes] 14 Points were labels ("Recall 5 × 3.", "Compare two products.") -> each says why (equal groups, × and ÷ inverse, 14 × 3 is 12 groups and 2 more)
+- [other] Extra Practice ★★★ "Use 12 × 3 = 36" calc cell: the stars print over the problem number -> not fixed: renderer calc_cell head (Needs shared fix)
+
+## Final re-render (all 20, after every fix)
+- audit "problems missing something: 0" on all 20; check_layout 0 FAIL on 15. The multi-step "center" FAILs noted above are gone with the lead's check_layout .mleft change (5b7c380).
+- Still FAIL: G2_Hundreds (You Do 7 space, multi-step cell), G2_Measure_in_centimetres_and_millimetres (title spelling; Extra You Do 8 space, multi-step cell), G2_Measure_in_metres_and_centimetres, G2_Measure_in_millimetres, G2_Metres_centimetres_and_millimetres (title spelling only).
+
+## Needs shared fix
+- check_layout.py "space" rule (around line 445, `pw < .85 * b.width`): in a multi-step cell the picture sits in the .mleft column (about 40% of the cell), so it is width-limited there but is judged against the whole cell's width and free height. Proposed: when the picture's ancestor is .mleft, use the .mleft box for `b` (width and free height), like ref_box now does for centering. Affects G2_Hundreds You Do 7, G2_Measure_in_centimetres_and_millimetres You Do 8.
+- check_layout.py "text" UK-spelling rule flags the lesson TITLE (centimetres, metres, millimetres) that the brief says must not change (the site links by title). Proposed: skip the title/header text (or the 4 G2 measurement titles) in the spelling check, or rename the titles site-wide in one go with slugs kept, as was done for G2_Compare_units.
+- defs/_cc_b2.py nl_arrow: the last label is centered on the end tick with only 18 px margin, so "1000" is cut off at the right edge, and numbers are not written with a comma (1,000). Proposed: width `x0 * 2 + n * unit + 24` (or pad by half the last label's width) and `f"{v:,}"` labels. Worked around locally in g2_shorter_by_bar_models.py (NL1000).
+- render_sheet2.py calc_cell head: in an Extra Practice ★★★ calc cell (G2_The_3_times_table "Use 12 × 3 = 36") the stars print on top of the problem number. Proposed: give the stars span its own inline space after .num in calc_cell, as _head does.
+- render_sheet_weasy.py build_pdf / drop_extra: when the main sheet and the 2-page Extra Practice are both full, a We Do problem is silently left out of both sheets (G2_The_3_times_table We Do "Complete"); it stays on the slides only. Proposed: report `dropped` in check_layout as a WARN/FAIL so builders see it.
+- Exit rule: in about half the G2 lessons the renderer moves exit 2 to Extra Practice when both exit problems are wide; making both half-width kept both on the sheet in 7 lessons. Proposed for the builders: write exit problems half-width (not wide=True) by default.
+
+COUNTS reviewed=20 found=71 fixed=59 by type: math=0, picture-mismatch=1, count-mismatch=0, unanswerable=0, wording-sped-ell=2, teacher-notes=14, omission=1, fraction-slash=1, money=0, layout-overflow=13, layout-fill=4, layout-pages=10, work-area=0, ccss-test-type=4, spelling-style=4, repeat=4, other=13 (not fixed 12: 4 title spellings, 4 multi-step center checks now cleared by the lead's check_layout change, 2 exit-in-Extra left by the renderer's exit rule, 1 We Do dropped by the Extra cap, 1 stars-over-number renderer glitch)
+
+## Lead follow-up (qa1)
+- [spelling-style] G2_Measure_in_centimetres_and_millimetres, G2_Measure_in_metres_and_centimetres, G2_Measure_in_millimetres, G2_Metres_centimetres_and_millimetres: UK titles failed check_layout -> US titles (centimeters, meters, millimeters) with slugs kept (as G2 compare units). 0 FAIL.
+- [layout-fill] G2_Hundreds You Do 7, G2_Measure_in_centimetres_and_millimetres Extra ★★★: false "space" FAIL on multi-step cells (picture judged against the whole cell width) -> check_layout.py space rule uses the .mleft column width. 0 FAIL.
