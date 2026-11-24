@@ -4,7 +4,8 @@ Sources: WRM Y3 Autumn Block 2 Step 17 teaching slides, worksheet, TA pre-teach 
 number in the tens and ones only; the column method lines the digits up by place value, carried digits small under
 the answer (defs/_w07_g2.py). Tiny's mistake shows a 2-digit number written in the wrong columns."""
 import svg
-from lessons import BOX, SBOX, choices, lines, _gd
+from lessons import BOX, SBOX, choices, lines
+from defs._yb18 import gd as _gd
 from defs._w07_g2 import pvc, colm, side, enl, cards, frame, eqn, pick
 
 L = dict(
@@ -15,20 +16,6 @@ L = dict(
     ican="I can line up the digits and add a 2-digit number to a 3-digit number.",
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 17",
-    warm_domains=["Fractions", "Time", "Length", "Multiply"],
-    warm=[
-        dict(low=dict(q=f'Half of 18 = {SBOX}', a="9", slide="Half of 18 = ___"),
-             high=dict(q=f'A quarter of 20 = {SBOX}', a="5", slide="A quarter of 20 = ___")),
-        dict(low=dict(q=f'3:30 is half past {SBOX}', a="3", slide="3:30 is half past ___"),
-             high=dict(q=f'It is 1:30. School ends at 2:00. How many minutes until school ends? {SBOX}', a="30 minutes",
-                       slide="It is 1:30. School ends at 2:00. How many minutes until school ends?")),
-        dict(low=dict(q=f'Which is shorter?{choices(["30 cm", "3 cm"])}', a="3 cm", slide="Which is shorter: 30 cm or 3 cm?"),
-             high=dict(q=f'Which is the longest?{choices(["1 m", "40 cm", "90 cm"])}', a="1 m (1 m = 100 cm)",
-                       slide="Which is the longest: 1 m, 40 cm or 90 cm?")),
-        dict(low=dict(q=f'2 × 9 = {SBOX}', a="18", slide="2 × 9 = ___"),
-             high=dict(q=f'Share 16 pencils equally between 2 children. How many pencils does each child get? {SBOX}', a="8",
-                       slide="Share 16 pencils equally between 2 children. How many pencils does each child get?")),
-    ],
     prereq=[
         dict(q=f'What is the value of the 5 in 252? {SBOX}', a="50 (5 tens)", slide="What is the value of the 5 in 252?"),
         dict(q=f'<p class="big">45 + 20 = {SBOX}</p>', a="65", slide="45 + 20 = ___"),
@@ -44,9 +31,9 @@ L = dict(
         dict(prompt="Work out 252 + 23. Line up the digits.", svg=side(pvc([(2, 5, 2), (0, 2, 3)], kind="b"), colm("252", "23")),
              work=eqn("252 + 23 = {B}"), a="Ones: 2 + 3 = 5 · Tens: 5 + 2 = 7 · Hundreds: 2 · 275",
              notes="SAY: '23 has 2 tens and 3 ones. No hundreds.' Point: 'The 2 goes under the 5 tens. The 3 goes under the 2 ones.' Add: 5 ones, 7 tens, 2 hundreds. 275. ASK: 'Why is the hundreds space empty under 2?'"),
-        dict(prompt="Sara saves $105. Ali saves $87. How much do they save altogether?", svg=colm("105", "87", carry={1: "1"}),
-             work=eqn("$105 + $87 = ${B}"), a="Ones: 5 + 7 = 12, write 2, exchange 10 ones for 1 ten · Tens: 0 + 8 + 1 = 9 · Hundreds: 1 · $192",
-             notes="SAY: 'Altogether: add.' Line up: 8 under the 0 tens, 7 under the 5 ones. '5 + 7 = 12. 12 ones is 1 ten and 2 ones. Write 2, exchange: a small 1 under the tens.' '0 + 8 + 1 = 9.' 1 hundred. $192. ASK: 'Where did the small 1 come from?'"),
+        dict(prompt="Sara saves QR 105. Ali saves QR 87. How much do they save altogether?", svg=colm("105", "87", carry={1: "1"}),
+             work=eqn("QR 105 + QR 87 = QR {B}"), a="Ones: 5 + 7 = 12, write 2, exchange 10 ones for 1 ten · Tens: 0 + 8 + 1 = 9 · Hundreds: 1 · QR 192",
+             notes="SAY: 'Altogether: add.' Line up: 8 under the 0 tens, 7 under the 5 ones. '5 + 7 = 12. 12 ones is 1 ten and 2 ones. Write 2, exchange: a small 1 under the tens.' '0 + 8 + 1 = 9.' 1 hundred. QR 192. ASK: 'Where did the small 1 come from?'"),
         dict(prompt="Tiny says 341 + 52 = 861. Is Tiny right?", svg=colm("341", "52 ", ans="861"),
              work=frame(pick("Yes", "No")) + eqn("341 + 52 = {B}"),
              a="No. Tiny put 52 in the hundreds and tens. The 2 is ones, the 5 is tens. 341 + 52 = 393",
@@ -73,8 +60,8 @@ L = dict(
              work=eqn("147 + 38 = {B}"), a="15 ones: exchange · 185"),
         dict(stars=1, prompt="Work out.", work=eqn("845 + 72 = {B}"), a="917"),
         dict(stars=2, prompt="Work out. How many exchanges?", work=eqn("436 + 85 = {B}"), a="521 (2 exchanges)"),
-        dict(stars=2, prompt="A bike costs $739. A helmet costs $68. How much do they cost altogether?",
-             work=eqn("$739 + $68 = ${B}"), a="$807"),
+        dict(stars=2, prompt="A bike costs QR 739. A helmet costs QR 68. How much do they cost altogether?",
+             work=eqn("QR 739 + QR 68 = QR {B}"), a="QR 807"),
         dict(stars=2, prompt="Mona has 286 beads. Mona gets 69 more beads. How many beads does Mona have now?",
              work=eqn("286 + 69 = {B} beads"), a="355 beads"),
         dict(stars=3, prompt="Use two of the cards to make a 2-digit number. 241 + your number must need exactly 1 exchange. Find one number that works.",
@@ -142,9 +129,9 @@ for p, g in zip(L["ido"], [
         watch="Writing 23 under the 2 and 5. Response: “Start from the ones. Where does the 3 go?”"),
     _gd(point="One exchange: 12 ones.", say="“12 ones is 1 ten and 2 ones.”",
         student="“I exchange 10 ones for 1 ten.”",
-        ell="Pre-teach “saves” and “altogether”. Frame: “They save $___ altogether.”",
+        ell="Pre-teach “saves” and “altogether”. Frame: “They save QR ___ altogether.”",
         tier2="Base 10 for 105 and 87; ring 10 ones.",
-        watch="$1812 (12 written in full). Response: “One digit in each column. Exchange the ten.”"),
+        watch="QR 1812 (12 written in full). Response: “One digit in each column. Exchange the ten.”"),
     _gd(point="Find the mistake: the digits were not lined up.", say="“Look where Tiny wrote 52.”",
         student="“Tiny put the 5 in the hundreds, but it has a value of 50.”",
         ell="Frame: “Tiny put ___ in the ___ column. It should be in the ___ column.”",
@@ -202,8 +189,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Altogether: add. 2. Ones: 9 + 8 = 17: write 7, exchange. 3. Tens: 3 + 6 + 1 = 10: write 0, exchange. 4. Hundreds: 7 + 1 = 8.",
         tell="“Write the dollar sign in the answer.”",
         ell="Pre-teach “bike”, “helmet” and “costs”.",
-        tier2="Draw a bar: $739 and $68.",
-        watch="$87 (no 0 tens). Response: “10 tens: write 0, exchange.”"),
+        tier2="Draw a bar: QR 739 and QR 68.",
+        watch="QR 87 (no 0 tens). Response: “10 tens: write 0, exchange.”"),
     _gd(point="A word problem with two exchanges.",
         steps="1. More: add. 2. Ones: 6 + 9 = 15. 3. Tens: 8 + 6 + 1 = 15. 4. Hundreds: 2 + 1 = 3.",
         tell="“Write beads after the answer.”",
@@ -237,3 +224,33 @@ for p, g in zip(L["exit"], [
         watch="Circling hundreds (lines up from the left). Note who still does this.",
         reveals="Knows the 8 in 84 has a value of 80."),
 ]): p["guide"] = g
+
+# ---------- yb19 upgrade (24 Nov): 4-box spaced warm-up, student line, intro and tools on every problem ----------
+from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
+
+WARM4 = [
+    calc("70 + 50 =", "120", "Addition", "fluency"),
+    Wm(big("5 × 4 = {B}"), "20", "5 × 4 = ___", "Multiplication", "last week"),
+    Wm(wq("Write &lt;, &gt; or =.", None, "476 {B} 467"), ">", "476 ___ 467", "Place value", "last month"),
+    Wm(big("Half of 18 = {B}"), "9", "Half of 18 = ___", "Fractions", "last term"),
+]
+NLJ = lambda a, b, j: {"k": "numberline", "from": a, "to": b, "step": 10, "labels": [a, b], "jumps": j}
+upgrade(L, {
+    "prereq": [E("In this problem we find what a digit is worth.", pvx(252)), E("In this problem we add tens.", NLJ(40, 70, [[45, 65, "+20"]])),
+               E("In this problem we add in columns.", col("+", 156, 263))],
+    "ido": [E("In this problem we line up a 2-digit number under a 3-digit number.", col("+", 252, 23), pvx(252)),
+            E("In this problem Sara and Ali save money.", col("+", 105, 87)),
+            E("In this problem we check Tiny's answer.", col("+", 341, 52))],
+    "wedo": [E("In this problem we add with counters.", pvx(328), col("+", 328, 36)), E("In this problem we count the exchanges.", col("+", 754, 66)),
+             E("In this problem we add on a number line.", NLJ(230, 300, [[234, 284, "+50"], [284, 291, "+7"]])),
+             E("In this problem a shop gets more dates.", col("+", 168, 42))],
+    "youdo": [E("In this problem we complete a column addition.", col("+", 572, 45)), E("In this problem we use a chart, then columns.", pvx(147), col("+", 147, 38)),
+              E("In this problem we add on grid paper.", col("+", 845, 72)), E("In this problem we count the exchanges.", col("+", 436, 85)),
+              E("In this problem we add 2 prices.", col("+", 739, 68)), E("In this problem Mona gets more beads.", col("+", 286, 69)),
+              E("In this problem we make a number that needs 1 exchange.", pvx(241)), E("In this problem we find missing digits.", col("+", 357, 49))],
+    "exit": [E("In this problem we add in columns.", col("+", 156, 63)), E("In this problem we line up the tens.", col("+", 307, 84))],
+}, WARM4, "In this lesson we will add a 2-digit number to a 3-digit number. We line up the ones and the tens, then exchange when we need to.",
+   "Use rods for 70 + 50; draw 5 groups of 4; build both numbers with counters; share 18 counters into 2 groups.")
+for _sec in ("ido", "wedo"):
+    for _p in L[_sec]: _p.setdefault("multistep", False)
+L["wedo"].insert(0, L["ido"].pop(2))   # the Tiny check becomes the first We Do (2 modeled I Do keep the sheet in its cap)
