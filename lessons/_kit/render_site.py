@@ -1,0 +1,100 @@
+"""Publish lessons to the Awsaj site in the shared-player format.
+
+    python3 render_site.py                 # every lesson in lessons.py
+    python3 render_site.py G4_Multiples    # one lesson by id
+
+For each lesson this writes  lessons/<slug>/index.html  (slides + LESSON settings, loads ../player/),
+lessons/<slug>/img/ (the pictures it uses), lessons/<slug>/sheet.pdf (the A4 student sheet), and updates
+lessons/index.json, the list the site reads to show "Play slides" and the READY badge.
+
+Pictures: WRM crops by default. Put redraw=True on a problem (or list its image key in REDRAW_KEYS)
+to use the redrawn picture from FRESH where a crop is not clear enough. REDRAW=1 redraws everything.
+"""
+import os, re, sys, json, shutil, html as H
+B = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, B)
+import render_html as R
+from lessons import LESSONS, FRESH
+
+SITE = os.path.abspath(os.path.join(B, '..'))          # the repo's lessons/ folder
+GRADE_ID = {'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
+REDRAW_KEYS = set()                                   # image keys (file name without .png) to always redraw
+
+
+def slug(L):
+    g = GRADE_ID.get(L['grade'], L['grade']).lower()
+    return g + '-' + re.sub(r'[^a-z0-9]+', '-', L['title'].lower()).strip('-')
+
+
+def render(L):
+    out = os.path.join(SITE, slug(L)); img = os.path.join(out, 'img')
+    shutil.rmtree(out, ignore_errors=True); os.makedirs(img)
+    used = []
+
+    def visual(p, cls='vis'):                          # same as render_html.visual, but files instead of data: URIs
+        if p.get('img'):
+            key = p['img'][:-4]
+            if (R.REDRAW or p.get('redraw') or key in REDRAW_KEYS) and key in FRESH:
+                return f'<div class="{cls}">{FRESH[key]}</div>'
+            shutil.copy(os.path.join(B, 'img', p['img']), os.path.join(img, p['img'])); used.append(p['img'])
+            return f'<div class="{cls}"><img src="img/{p["img"]}" alt=""></div>'
+        if p.get('svg'):
+            return f'<div class="{cls}">{p["svg"]}</div>'
+        m = re.search(r'<svg.*?</svg>', p.get('q', ''), re.S)
+        return f'<div class="{cls}">{m.group()}</div>' if m else ''
+    R.visual = visual
+    S = R.build(L)
+    gid = GRADE_ID.get(L['grade'], L['grade'])
+    # per-slide "this problem" Guide D notes, in the same order render_html.build makes the slides
+    def joined(items, label):
+        return ''.join(f'<div class="gq"><div class="gqh">{label(i, p)}</div>{p["guide"]}</div>' for i, p in enumerate(items) if p.get('guide'))
+    pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
+    yd = joined(L['youdo'], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
+    ex = joined(L['exit'], lambda i, p: f'Exit {i + 1}')
+    per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
+    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex]
+    assert len(per) == len(S), (len(per), len(S))
+    lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
+              'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
+              'guide': L.get('guide', {}), 'guideSlides': per, 'guideSrc': L.get('guide_src', ''),
+              'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf'}
+    page = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{H.escape(L["title"])} · {H.escape(L["grade"])}</title>
+<link rel="stylesheet" href="../player/player.css">
+</head>
+<body>
+<div id="wrap"><div id="stage">
+{chr(10).join(s["html"] for s in S)}
+<div id="paper"></div><div id="manip"></div><canvas id="ink" width="1600" height="900"></canvas>
+</div></div>
+<script>window.LESSON = {json.dumps(lesson, ensure_ascii=False)};</script>
+<script src="../player/vendor/pdf.min.js"></script>
+<script src="../player/player.js"></script>
+</body>
+</html>
+'''
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
+    # student sheet (Style B, A4)
+    import render_sheet as RS
+    from weasyprint import HTML
+    HTML(string=RS.build(L, RS.STYLES['B_Accent']), base_url=B).write_pdf(os.path.join(out, 'sheet.pdf'))
+    return {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
+            'sheet': 'lessons/' + slug(L) + '/sheet.pdf', 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+
+
+if __name__ == '__main__':
+    want = set(sys.argv[1:])
+    idx_path = os.path.join(SITE, 'index.json')
+    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {'lessons': []}
+    keep = {x['id']: x for x in idx['lessons']}
+    for L in LESSONS:
+        if want and L['id'] not in want: continue
+        e = render(L); keep[e['id']] = e
+        print(e['path'], e['slides'], 'slides')
+    idx['lessons'] = sorted(keep.values(), key=lambda x: (x['grade'], x['title']))
+    json.dump(idx, open(idx_path, 'w'), indent=1, ensure_ascii=False)
+    print('index.json:', len(idx['lessons']), 'lessons')

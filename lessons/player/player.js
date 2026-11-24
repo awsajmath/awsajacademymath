@@ -1,0 +1,412 @@
+/* Awsaj lesson player: one shared script for every customized lesson.
+   A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
+     { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
+       guide: { "Title": html, "Warm-up": html, ..., "Sheet": html }, guideSrc, sheet: "sheet.pdf" }
+   Slides: arrow keys, pen / highlighter / eraser, maths tools, Answer button, teacher notes (N), Guide D (G).
+   Student sheet (S): the lesson's sheet PDF, page by page, to write on with the same pens; Print saves a marked copy.
+   Feedback (K): a note on the exact slide or sheet page, sent to the site tracker (kept on this device until it can be sent).
+   Ink, pieces and sheet marks are saved in this browser only (localStorage). */
+(function () {
+  'use strict';
+  const L = window.LESSON || {};
+  const DECK = 'lesson:' + (L.id || location.pathname);
+  const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const PLAYER_DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
+  const NOTES = L.notes || [];
+  const LESSON_TOOLS = L.tools || ['hundred'];
+  const $ = id => document.getElementById(id);
+
+  /* ---------- page furniture (toolbar, panels) ---------- */
+  document.body.insertAdjacentHTML('beforeend', `
+<div id="sheet"></div>
+<div id="notes"></div>
+<div id="more"></div>
+<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
+<div id="fbm"><div class="box">
+  <h3>💬 Feedback on this lesson</h3><div class="where" id="fbWhere"></div>
+  <label>What kind?<select id="fbKind"><option>Wrong answer or mistake</option><option>Picture or layout</option><option>Too hard / too easy</option><option>Wording or language</option><option>Idea to improve</option><option>Other</option></select></label>
+  <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
+  <label id="fbNameRow">Your name<input id="fbName" placeholder="So we can ask you about it"></label>
+  <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
+</div></div>
+<div id="toast"></div>
+<div id="bar">
+  <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
+  <span class="sep"></span>
+  <button id="modeBtn" class="mode" title="Switch between slides and the student sheet (S)">📄 Sheet</button>
+  <span class="sep"></span>
+  <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
+  <button data-tool="pen" title="Pen (P)">✏️</button>
+  <button class="sw on" data-col="#111111" style="background:#111"></button>
+  <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
+  <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
+  <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
+  <button data-tool="hl" title="Highlighter (H)">🖍</button>
+  <button data-tool="eraser" title="Eraser (E)">🧽</button>
+  <button id="undo" title="Undo (Ctrl+Z)">↶</button>
+  <button id="clear" title="Clear ink on this slide or page">🗑</button>
+  <span class="sep"></span>
+  <span id="lessonTools"></span>
+  <button id="moreBtn">🧰 More</button>
+  <span class="sep"></span>
+  <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
+  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
+  <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
+  <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
+  <button id="fs" title="Full screen (F)">⛶</button>
+</div>`);
+
+  const slides = [...document.querySelectorAll('#stage section')];
+  const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');
+  const manip = $('manip'), paper = $('paper');
+  let cur = 0, tool = 'point', color = '#111111', scale = 1, mode = 'slides';
+  const store = (k, v) => { try { localStorage.setItem(DECK + ':' + k, JSON.stringify(v)); } catch (e) { } };
+  const load = (k, d) => { try { const v = localStorage.getItem(DECK + ':' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+  let strokes = load('ink', {}), pieces = load('pieces', {}), sheetInk = load('sheet', {});
+  const toast = t => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 3200); };
+  document.title = (L.title || 'Lesson') + (L.gradeName ? ' · ' + L.gradeName : '');
+
+  function fit() {
+    const gOpen = document.body.classList.contains('guideopen');
+    const w = window.innerWidth - (gOpen ? Math.min(450, window.innerWidth * 0.42) : 0), h = window.innerHeight - 64;
+    scale = Math.min(w / 1600, h / 900) * 0.98;
+    stage.style.transform = `scale(${scale})`;
+  }
+  window.addEventListener('resize', fit); fit();
+
+  function secOf(i) { return (slides[i] && slides[i].dataset.sec) || ''; }
+  function show(i) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, k) => s.classList.toggle('on', k === cur));
+    $('count').textContent = (cur + 1) + ' / ' + slides.length;
+    const a = slides[cur].querySelector('.answer');
+    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
+    if (a) a.hidden = true;
+    $('notes').textContent = NOTES[cur] || '';
+    guideWhole = false; redraw(); renderPieces(); renderGuide(); store('pos', cur);
+  }
+
+  /* ---------- slide ink ---------- */
+  function redraw() { ctx.clearRect(0, 0, 1600, 900); (strokes[cur] || []).forEach(s => drawStroke(ctx, s)); }
+  function drawStroke(c, s) {
+    if (!s.p.length) return;
+    c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = s.hl ? 0.35 : 1;
+    c.beginPath(); c.moveTo(s.p[0][0], s.p[0][1]); s.p.forEach(q => c.lineTo(q[0], q[1]));
+    if (s.p.length === 1) c.lineTo(s.p[0][0] + 0.1, s.p[0][1]);
+    c.stroke(); c.restore();
+  }
+  function newStroke(p, k) { return { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? 28 : 5) * k, hl: tool === 'hl', p: [p] }; }
+  const hit = (list, p, r) => list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < r));
+  function bindInk(cv, getList, setList, redrawFn, k, save) {
+    let drawing = null;
+    const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
+    cv.addEventListener('pointerdown', e => {
+      cv.setPointerCapture(e.pointerId); const p = pos(e);
+      if (tool === 'eraser') { setList(hit(getList(), p, 22 * k)); redrawFn(); drawing = { erase: true }; return; }
+      drawing = newStroke(p, k); const l = getList(); l.push(drawing); setList(l); onDraw(cv);
+    });
+    cv.addEventListener('pointermove', e => {
+      if (!drawing) return; const p = pos(e);
+      if (drawing.erase) { const l = getList(), n = hit(l, p, 22 * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
+      drawing.p.push(p); redrawFn();
+    });
+    const end = () => { if (drawing) { drawing = null; save(); } };
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+  }
+  bindInk(ink, () => strokes[cur] || [], l => strokes[cur] = l, redraw, 1, () => store('ink', strokes));
+  let lastSheetPage = 0;
+  function onDraw(cv) { if (cv.dataset.page) lastSheetPage = +cv.dataset.page; }
+
+  /* ---------- tools ---------- */
+  function setTool(t) {
+    tool = t;
+    document.querySelectorAll('[data-tool]').forEach(b => b.classList.toggle('on', b.dataset.tool === t));
+    ink.classList.toggle('active', t !== 'point');
+    document.querySelectorAll('.spage canvas.sink').forEach(c => c.classList.toggle('active', t !== 'point'));
+  }
+  document.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => setTool(b.dataset.tool));
+  document.querySelectorAll('.sw').forEach(b => b.onclick = () => {
+    color = b.dataset.col; document.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === b)); setTool('pen');
+  });
+  $('undo').onclick = () => {
+    if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
+    else { (strokes[cur] || []).pop(); redraw(); store('ink', strokes); }
+  };
+  $('clear').onclick = () => {
+    if (mode === 'sheet') { const p = visiblePage(); if (!confirm('Clear all marks on sheet page ' + (p + 1) + '?')) return; sheetInk[p] = []; redrawSheetPage(p); store('sheet', sheetInk); return; }
+    strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
+  };
+  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : show(cur - 1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : show(cur + 1);
+  $('ansBtn').onclick = () => {
+    const a = slides[cur].querySelector('.answer'); if (!a) return;
+    a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
+  };
+  const notesEl = $('notes');
+  $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
+  $('fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+
+  /* ---------- draggable pieces (per slide) ---------- */
+  function addPiece(kind) {
+    if (mode === 'sheet') setMode('slides');
+    (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
+    store('pieces', pieces); renderPieces(); setTool('point');
+  }
+  function renderPieces() {
+    manip.innerHTML = '';
+    (pieces[cur] || []).forEach((pc, i) => {
+      const d = document.createElement('div');
+      d.className = 'piece ' + ({ rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf' }[pc.k]);
+      if (pc.k === 'tenframe') d.innerHTML = '<div></div>'.repeat(10);
+      d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
+      d.title = 'Drag to move. Double-click to remove. Counters: click to flip colour.';
+      let sx, sy, ox, oy, moved;
+      d.addEventListener('pointerdown', e => { d.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = pc.x; oy = pc.y; moved = false; e.stopPropagation(); });
+      d.addEventListener('pointermove', e => {
+        if (sx === undefined) return;
+        const dx = (e.clientX - sx) / scale, dy = (e.clientY - sy) / scale;
+        if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+        pc.x = ox + dx; pc.y = oy + dy; d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
+      });
+      d.addEventListener('pointerup', () => {
+        sx = undefined; store('pieces', pieces);
+        if (!moved && (pc.k === 'red' || pc.k === 'yellow')) { pc.k = pc.k === 'red' ? 'yellow' : 'red'; store('pieces', pieces); renderPieces(); }
+      });
+      d.addEventListener('dblclick', () => { pieces[cur].splice(i, 1); store('pieces', pieces); renderPieces(); });
+      manip.appendChild(d);
+    });
+  }
+
+  /* ---------- floating panels and the tool library ---------- */
+  let pz = 0;
+  function panel(id, title, bodyFn, x, y) {
+    let p = $(id);
+    if (p) { p.remove(); return; }
+    p = document.createElement('div'); p.className = 'panel'; p.id = id;
+    p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 40 + (++pz);
+    p.innerHTML = `<div class="ph"><span>${title}</span><span><button class="sm">−</button><button class="x">✕</button></span></div><div class="pb2"></div>`;
+    document.body.appendChild(p);
+    bodyFn(p.querySelector('.pb2'));
+    p.querySelector('.x').onclick = () => p.remove();
+    p.querySelector('.sm').onclick = () => { const b = p.querySelector('.pb2'); b.style.display = b.style.display === 'none' ? '' : 'none'; };
+    const h = p.querySelector('.ph'); let sx, sy, ox, oy;
+    h.addEventListener('pointerdown', e => { if (e.target.tagName === 'BUTTON') return; h.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 40 + (++pz); });
+    h.addEventListener('pointermove', e => { if (sx === undefined) return; p.style.left = ox + e.clientX - sx + 'px'; p.style.top = oy + e.clientY - sy + 'px'; });
+    h.addEventListener('pointerup', () => sx = undefined);
+  }
+  const SHADES = ['', '#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6'];
+  const TOOLS = {
+    hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: click to shade (click again to change colour)', b => {
+      let t = '<table class="hs">';
+      for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td data-s="0">${r * 10 + c}</td>`; t += '</tr>'; }
+      b.innerHTML = t + '</table><div style="margin-top:6px"><button class="clr">Clear shading</button></div>';
+      b.querySelectorAll('td').forEach(td => td.onclick = () => { const s = (+td.dataset.s + 1) % SHADES.length; td.dataset.s = s; td.style.background = SHADES[s]; });
+      b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.dataset.s = 0; td.style.background = ''; });
+    }, 60, 60)],
+    multchart: ['✖️ Times chart', () => panel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
+      let t = '<table class="mc"><tr><td class="h">×</td>';
+      for (let c = 1; c <= 12; c++) t += `<td class="h" data-c="${c}">${c}</td>`;
+      t += '</tr>';
+      for (let r = 1; r <= 12; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let c = 1; c <= 12; c++) t += `<td data-rr="${r}" data-cc="${c}">${r * c}</td>`; t += '</tr>'; }
+      b.innerHTML = t + '</table>';
+      const cells = [...b.querySelectorAll('td[data-rr]')];
+      const clear = () => cells.forEach(x => x.className = '');
+      b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.cc === h.dataset.c) x.className = 'col'; }); });
+      b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.rr === h.dataset.r) x.className = 'row'; }); });
+      cells.forEach(x => x.onclick = () => { clear(); cells.forEach(y => { if (y.dataset.cc === x.dataset.cc && +y.dataset.rr <= +x.dataset.rr) y.className = 'col'; if (y.dataset.rr === x.dataset.rr && +y.dataset.cc <= +x.dataset.cc) y.className = 'row'; }); x.className = 'hit'; });
+    }, 60, 40)],
+    numberline: ['📏 Number line', () => panel('p-nl', 'Number line', b => {
+      b.innerHTML = '<div class="nlctl">From <input type="number" value="0" class="a"> to <input type="number" value="50" class="z"> step <input type="number" value="5" class="s"> <button class="go">Draw</button></div><div class="svg"></div>';
+      const draw = () => {
+        const a = +b.querySelector('.a').value, z = +b.querySelector('.z').value, s = Math.max(1, +b.querySelector('.s').value);
+        const n = Math.max(1, Math.round((z - a) / s)), W = 900, u = (W - 40) / n;
+        let g = `<svg width="${W}" height="80"><line x1="20" y1="30" x2="${W - 20}" y2="30" stroke="#222" stroke-width="3"/>`;
+        for (let i = 0; i <= n; i++) { const x = 20 + i * u; g += `<line x1="${x}" y1="18" x2="${x}" y2="42" stroke="#222" stroke-width="2"/><text x="${x}" y="68" font-size="18" text-anchor="middle" font-family="Andika">${a + i * s}</text>`; }
+        b.querySelector('.svg').innerHTML = g + '</svg>';
+      };
+      b.querySelector('.go').onclick = draw; draw();
+    }, 120, 120)],
+    tenframe: ['🔟 Ten frame', () => addPiece('tenframe')],
+    rod: ['▮ Ten rod', () => addPiece('rod')],
+    cube: ['▪ One cube', () => addPiece('cube')],
+    counters: ['🔴 Counter', () => addPiece('red')],
+    timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
+      b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
+      let left = 0, iv = null; const out = b.querySelector('.timer');
+      const tick = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };
+      b.querySelectorAll('[data-m]').forEach(x => x.onclick = () => { clearInterval(iv); left = 60 * x.dataset.m; tick(); iv = setInterval(() => { left--; if (left <= 0) { left = 0; clearInterval(iv); iv = null; } tick(); }, 1000); });
+      b.querySelector('.stop').onclick = () => { clearInterval(iv); iv = null; };
+    }, window.innerWidth - 360, 60)],
+    grid: ['▦ Grid paper', () => { paper.className = paper.className === 'grid' ? '' : 'grid'; }],
+    dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
+  };
+  // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
+  Object.assign(TOOLS, window.LESSON_TOOLS_EXTRA || {});
+  window.AwsajPlayer = { panel, addPiece, TOOLS };
+  const lt = $('lessonTools');
+  LESSON_TOOLS.forEach(k => { if (!TOOLS[k]) return; const b = document.createElement('button'); b.className = 'lt'; b.textContent = TOOLS[k][0]; b.onclick = TOOLS[k][1]; lt.appendChild(b); });
+  const more = $('more');
+  Object.keys(TOOLS).filter(k => !LESSON_TOOLS.includes(k)).forEach(k => { const b = document.createElement('button'); b.textContent = TOOLS[k][0]; b.onclick = () => { TOOLS[k][1](); more.classList.remove('open'); }; more.appendChild(b); });
+  $('moreBtn').onclick = () => more.classList.toggle('open');
+
+  /* ---------- student sheet view ---------- */
+  let sheetLoaded = false, sheetPages = [];
+  function redrawSheetPage(i) {
+    const pg = sheetPages[i]; if (!pg) return;
+    const c = pg.ctx; c.clearRect(0, 0, pg.cv.width, pg.cv.height);
+    (sheetInk[i] || []).forEach(s => drawStroke(c, s));
+  }
+  function visiblePage() {
+    const box = $('sheet').getBoundingClientRect(); const mid = box.top + box.height / 3;
+    let best = 0, bd = 1e9;
+    sheetPages.forEach((pg, i) => { const r = pg.el.getBoundingClientRect(); const d = r.top <= mid && r.bottom >= mid ? 0 : Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid)); if (d < bd) { bd = d; best = i; } });
+    return best;
+  }
+  function scrollToPage(i) {
+    i = Math.max(0, Math.min(sheetPages.length - 1, i));
+    if (sheetPages[i]) sheetPages[i].el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function updateSheetCount() { if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
+  $('sheet').addEventListener('scroll', () => { updateSheetCount(); renderGuide(); });
+  async function loadSheet() {
+    if (sheetLoaded) return; sheetLoaded = true;
+    const box = $('sheet');
+    if (!L.sheet) { box.innerHTML = '<div class="sheetmsg">This lesson has no student sheet yet.</div>'; return; }
+    if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
+    box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    try {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
+      const pdf = await pdfjsLib.getDocument(L.sheet).promise;
+      box.innerHTML = '';
+      for (let n = 1; n <= pdf.numPages; n++) {
+        const page = await pdf.getPage(n);
+        const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
+        const el = document.createElement('div'); el.className = 'spage';
+        const base = document.createElement('canvas'); base.width = vp.width; base.height = vp.height;
+        const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : ''); cv.width = vp.width; cv.height = vp.height; cv.dataset.page = n - 1;
+        el.innerHTML = `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`;
+        el.appendChild(base); el.appendChild(cv); box.appendChild(el);
+        await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
+        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') };
+        bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
+        redrawSheetPage(i);
+      }
+      updateSheetCount();
+    } catch (e) {
+      box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`;
+    }
+  }
+  function setMode(m) {
+    mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
+    $('modeBtn').textContent = m === 'sheet' ? '🖥 Slides' : '📄 Sheet';
+    $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
+    $('sheetBtns').style.display = m === 'sheet' ? '' : 'none';
+    if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { updateSheetCount(); renderGuide(); }); }
+    else show(cur);
+    renderGuide(); store('mode', m);
+  }
+  $('modeBtn').onclick = () => setMode(mode === 'sheet' ? 'slides' : 'sheet');
+  if (L.sheet) $('pdfLink').href = L.sheet; else $('pdfLink').style.display = 'none';
+  $('printBtn').onclick = () => { if (!sheetPages.length) return toast('The sheet is still loading.'); window.print(); };
+
+  /* ---------- Guide D panel ---------- */
+  // Shows, for the current slide: "This problem" (L.guideSlides[i]) then the notes for that part of the lesson
+  // (L.guide[section]). "Whole guide" lists every part, with a link to the Guide D PDF.
+  const G = L.guide || {}, GS = L.guideSlides || [];
+  const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
+  const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
+  let guideWhole = false;
+  function renderGuide() {
+    if (!$('guide').classList.contains('open')) return;
+    const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
+    const btn = `<button id="gWhole" class="gw">${guideWhole ? '◀ Back to this slide' : '📖 Whole guide'}</button>`;
+    let html = '';
+    if (guideWhole) {
+      $('guideTitle').textContent = 'Guide D · whole lesson';
+      html = ORDER.filter(k => G[k]).map(k => `<div class="gpart"><div class="gph">${PART[k] || k}</div>${G[k]}</div>`).join('');
+    } else if (mode === 'sheet') {
+      $('guideTitle').textContent = 'Guide D · Student sheet';
+      html = (G.Sheet || '') + (G.Title ? `<div class="gpart"><div class="gph">Lesson snapshot</div>${G.Title}</div>` : '');
+    } else {
+      const sec = secOf(cur), mine = GS[cur] || '';
+      $('guideTitle').textContent = 'Guide D · ' + (sec === 'Title' ? 'Lesson snapshot' : sec + ' · slide ' + (cur + 1));
+      if (mine) html += `<div class="gthis"><div class="gph">This problem</div>${mine}</div>`;
+      if (G[sec]) html += `<div class="gpart"><div class="gph">${sec === 'Title' ? 'Lesson snapshot' : 'This part of the lesson: ' + sec}</div>${G[sec]}</div>`;
+    }
+    $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
+    $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
+    $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+  }
+  function toggleGuide(on) {
+    const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
+    g.classList.toggle('open', open); document.body.classList.toggle('guideopen', open); store('guideOpen', open); fit(); renderGuide();
+  }
+  $('guideBtn').onclick = () => toggleGuide(); $('guideX').onclick = () => toggleGuide(false);
+  if (!Object.keys(G).length && !GS.some(Boolean)) $('guideBtn').style.display = 'none';
+
+  /* ---------- feedback ---------- */
+  const QKEY = 'awsaj_feedback_queue';
+  const queue = () => { try { return JSON.parse(localStorage.getItem(QKEY) || '[]'); } catch (e) { return []; } };
+  const setQueue = q => { try { localStorage.setItem(QKEY, JSON.stringify(q)); } catch (e) { } updateFbCount(); };
+  function trkAuth() { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } }
+  function where() {
+    if (mode === 'sheet') { const p = visiblePage(); return { view: 'sheet', page: p + 1, label: `Student sheet · page ${p + 1} of ${sheetPages.length || '?'}` }; }
+    return { view: 'slide', slide: cur + 1, section: secOf(cur), label: `Slide ${cur + 1} of ${slides.length} · ${secOf(cur)}` };
+  }
+  async function sendOne(item) {
+    const a = trkAuth(); const h = { 'content-type': 'application/json' };
+    if (a.token) h.authorization = 'Bearer ' + a.token;
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(item) });
+    if (!r.ok) throw new Error('tracker ' + r.status);
+  }
+  async function flush() {
+    const q = queue(); if (!q.length) return;
+    const left = [];
+    for (const it of q) { try { await sendOne(it); } catch (e) { left.push(it); } }
+    setQueue(left);
+  }
+  function updateFbCount() {
+    const n = queue().filter(x => x.lesson === L.id).length;
+    $('fbCt').innerHTML = n ? `<span class="badge-ct" title="Notes waiting to be sent from this device">${n}</span>` : '';
+  }
+  let fbWhere = null;
+  function openFb() {
+    fbWhere = where(); const a = trkAuth();
+    $('fbWhere').textContent = (L.gradeName || L.grade || '') + ' · ' + (L.title || '') + ' · ' + fbWhere.label;
+    $('fbNameRow').style.display = a.teacher ? 'none' : '';
+    $('fbMsg').textContent = ''; $('fbMsg').className = 'msg'; $('fbText').value = '';
+    $('fbm').classList.add('open'); setTimeout(() => $('fbText').focus(), 50);
+  }
+  $('fbBtn').onclick = openFb;
+  $('fbCancel').onclick = () => $('fbm').classList.remove('open');
+  $('fbSend').onclick = async () => {
+    const note = $('fbText').value.trim();
+    if (!note) { $('fbMsg').textContent = 'Please write your note first.'; $('fbMsg').className = 'msg err'; return; }
+    const a = trkAuth();
+    const item = Object.assign({ lesson: L.id, grade: L.grade, title: L.title, kind: $('fbKind').value, note,
+      name: a.teacher ? (a.teacher.name || a.teacher.email || '') : $('fbName').value.trim(), at: new Date().toISOString(), url: location.pathname }, fbWhere);
+    try { await sendOne(item); $('fbm').classList.remove('open'); toast('Thank you. Your feedback was sent.'); }
+    catch (e) { setQueue(queue().concat([item])); $('fbm').classList.remove('open'); toast('Saved on this device. It will be sent when the site can take it.'); }
+  };
+  updateFbCount(); flush().catch(() => { });
+
+  /* ---------- keys ---------- */
+  document.addEventListener('keydown', e => {
+    if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+    if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
+    if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
+    else if (['ArrowLeft', 'PageUp'].includes(e.key)) $('prev').click();
+    else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
+    else if (e.key === 'Escape') setTool('point'); else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
+    else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb();
+    else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
+  });
+
+  const start = parseInt((location.hash.match(/slide=(\d+)/) || [])[1] || load('pos', 0), 10) || 0;
+  show(/slide=/.test(location.hash) ? start - 1 : start);
+  if (load('guideOpen', false)) toggleGuide(true);
+  if (/sheet/.test(location.hash) || load('mode', 'slides') === 'sheet') setMode('sheet');
+})();

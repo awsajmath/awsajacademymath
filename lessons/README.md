@@ -1,0 +1,25 @@
+# Customized lessons
+
+Simplified White Rose lessons for SPED / ELL students: an HTML slide deck and an A4 student sheet per lesson,
+played on the site with one shared player.
+
+| Path | What it is |
+|---|---|
+| `player/` | The shared player: `player.js`, `player.css`, fonts (Andika, Lexend) and pdf.js. Every lesson uses it. |
+| `<grade>-<title>/` | One lesson: `index.html` (slides + settings), `img/` (its pictures), `sheet.pdf` (the student sheet). |
+| `index.json` | The list of finished lessons. The site reads it (through `_kit/patch_site_lessons.py`) to show ▶ READY and the paperclip links. |
+| `_kit/` | The build kit: `lessons.py` (all lesson content as data, including Guide D notes for each problem), `render_site.py`, the sheet renderer, drawings, WRM picture crops. |
+
+## Player
+Slides: arrow keys, pen (P), highlighter (H), eraser (E), undo, the lesson's own maths tools and the tool library (🧰 More), 👁 Answer, 📝 teacher notes (N).
+📄 Sheet (S): the student sheet page by page, to write on with the same pens; 🖨 Print saves a marked copy as a PDF.
+📘 Guide (G): a sidebar with Guide D notes for this problem, this part of the lesson, or the whole guide.
+💬 Feedback (K): a note on the exact slide or sheet page, sent to the tracker (see `_kit/TRACKER_FEEDBACK.md`).
+Marks and pieces are saved in that browser only. Link to a slide with `#slide=8`, to the sheet with `#sheet`.
+
+## Add or rebuild a lesson
+    cd lessons/_kit
+    pip install weasyprint            # once
+    python3 render_site.py            # all lessons, or: python3 render_site.py G4_Multiples
+    python3 patch_site_lessons.py ../../index.html ../index.json
+Then check every slide, sheet page and answer before publishing.

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title><!--TITLE--></title>
+<style>
+/*FONTS*/
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#2b2b2b;font-family:Andika,'Segoe UI',sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+#wrap{position:absolute;inset:0 0 64px 0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:1600px;height:900px;background:#fff;transform-origin:center center;box-shadow:0 6px 30px rgba(0,0,0,.4);overflow:hidden}
+section{position:absolute;inset:0;display:none;padding:0 50px}
+section.on{display:block}
+#paper,#ink,#manip{position:absolute;inset:0}
+#paper{pointer-events:none}
+#paper.grid{background-image:linear-gradient(#d9e4f2 1px,transparent 1px),linear-gradient(90deg,#d9e4f2 1px,transparent 1px);background-size:40px 40px}
+#paper.dots{background-image:radial-gradient(#9fb3c8 2px,transparent 2.5px);background-size:40px 40px}
+#ink{pointer-events:none;z-index:5}
+#ink.active{pointer-events:auto;cursor:crosshair}
+#manip{z-index:4;pointer-events:none}
+#manip>.piece{pointer-events:auto}
+/* ---------- slide content ---------- */
+.bar{margin:28px 0 0;height:84px;border-radius:6px;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-family:Lexend,sans-serif}
+.bar span{font-size:40px;font-weight:700}.bar small{font-size:22px;opacity:.9}
+.badge{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#1F4E8C;color:#fff;font:700 26px Lexend,sans-serif;flex:none}
+.titlebox{margin:230px -50px 0;height:190px;color:#fff;display:flex;align-items:center;justify-content:center;font:700 84px Lexend,sans-serif}
+.ican{text-align:center;font:700 46px Andika,sans-serif;margin-top:46px}
+.meta{position:absolute;bottom:40px;left:0;right:0;text-align:center;color:#888;font-size:22px}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-top:16px}
+.whead{font:700 30px Lexend;color:#D9731A}
+.wcell{border:3px solid #D9731A;border-radius:8px;height:150px;display:flex;align-items:center;gap:18px;padding:0 20px}
+.wtxt{font-size:36px;flex:1}
+.wvis svg,.wvis img{max-height:120px;max-width:260px;width:auto;height:auto}
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.acell{position:relative;border:3px solid #D9731A;border-radius:8px;height:350px;padding:18px 22px}
+.acell .badge{position:absolute;left:18px;top:18px}.atxt{margin-left:70px;font:700 36px Andika}
+.avis{margin:18px 0 0 70px}.avis svg,.avis img{max-height:140px;max-width:340px;width:auto;height:auto}
+.aval{position:absolute;right:26px;bottom:20px;font:700 50px Andika;color:#1E7B34}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.ccell{position:relative;border:3px solid #6A4C93;border-radius:8px;height:700px;padding:20px;text-align:center}
+.ccell .badge{position:absolute;left:18px;top:18px;background:#6A4C93}
+.ctxt{font:700 34px Andika;margin:6px 0 0 60px;text-align:left}.ctxt.huge{font-size:60px;text-align:center;margin:200px 0 0}
+.cvis{margin-top:40px}.cvis svg,.cvis img{max-width:420px;max-height:380px;width:auto;height:auto}
+.ccell .aval{left:0;right:0;bottom:40px}
+.learn{display:flex;gap:40px;align-items:center;margin-top:30px}
+.chips{display:flex;flex-direction:column;gap:22px;width:560px}
+.chip{font-size:30px}.chip b{display:inline-block;border:3px solid #1E8C80;border-radius:10px;padding:6px 18px;margin-right:10px;font-family:Lexend}
+.lvis{flex:1;text-align:center}.lvis img,.lvis svg{max-width:880px;max-height:430px;width:auto;height:auto}
+.rule{font:700 44px Andika;margin-top:34px}.say{font-size:36px;color:#333;margin-top:16px}
+.pb{position:absolute;left:50px;top:142px}
+.prompt{text-align:center;font:700 50px Andika;margin:38px 90px 0;min-height:70px}
+.pvis{text-align:center;margin-top:24px}.pvis img,.pvis svg{max-width:1250px;max-height:470px;width:auto;height:auto}
+.frame{text-align:center;font-size:40px;color:#333;margin-top:22px;line-height:1.5}
+.frame.huge{font-size:66px;margin-top:150px}
+.bignum{text-align:center;font:700 100px Andika;margin-top:170px;word-spacing:40px}
+.answer{position:absolute;right:60px;bottom:40px;background:#e6f4ea;border:4px solid #1E7B34;color:#1E7B34;border-radius:12px;padding:14px 30px;font:700 40px Andika;z-index:3}
+.lead{font:700 40px Andika;margin:30px 0 16px}
+.ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
+.ylist .st{color:#C0392B;width:90px;font-size:30px}.ylist .badge{background:#C0392B}
+.ylist.ans li{height:96px;font-size:26px;margin-top:4px}.ylist.ans .q{flex:1}.ylist.ans .a{font:700 32px Andika;color:#1E7B34;width:560px}
+.egrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
+.ecell{border:3px solid #444;border-radius:8px;height:560px;padding:22px;position:relative}
+.ecell .badge{background:#444}.etxt{font:700 38px Andika;margin:-48px 0 0 70px}
+.evis{text-align:center;margin-top:40px}.evis img,.evis svg{max-width:640px;max-height:330px;width:auto;height:auto}
+.ecell .frame{font-size:48px;margin-top:120px}
+.tick{font-size:32px;margin-top:22px;color:#333}
+section[data-sec="I Do"] .badge{background:#1F5FA8}section[data-sec="We Do"] .badge{background:#2E7D32}
+section[data-sec="Warm-up"] .badge{background:#D9731A}
+/* ---------- toolbar ---------- */
+#bar{position:fixed;left:0;right:0;bottom:0;height:64px;background:#1d1d1d;display:flex;align-items:center;gap:6px;padding:0 10px;color:#eee;font:15px 'Segoe UI',Andika,sans-serif;overflow-x:auto;z-index:50}
+#bar button{background:#333;color:#eee;border:1px solid #444;border-radius:8px;height:44px;min-width:44px;padding:0 12px;font:inherit;cursor:pointer;white-space:nowrap}
+#bar button:hover{background:#444}#bar button.on{background:#1F5FA8;border-color:#5b8fd0}
+#bar .sep{width:1px;height:36px;background:#444;margin:0 4px;flex:none}
+#bar .sw{width:30px;height:30px;min-width:30px;padding:0;border-radius:50%;border:3px solid #555}
+#bar .sw.on{border-color:#fff}
+#bar .lt{background:#2d4a2d;border-color:#4b7a4b}
+#count{min-width:70px;text-align:center}
+#lessonTools{display:flex;gap:6px;flex:none}
+#bar>*{flex:none}
+@media (max-width:1500px){#bar button{padding:0 8px;font-size:14px}}
+#more{position:fixed;bottom:70px;left:50%;transform:translateX(-50%);background:#1d1d1d;border:1px solid #444;border-radius:10px;padding:8px;display:none;gap:6px;flex-wrap:wrap;max-width:90vw;z-index:60}
+#more.open{display:flex}#more button{background:#333;color:#eee;border:1px solid #444;border-radius:8px;height:42px;padding:0 12px;cursor:pointer}
+/* ---------- floating panels ---------- */
+.panel{position:fixed;z-index:40;background:#fff;border:2px solid #333;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35);font-family:Andika,sans-serif}
+.panel .ph{background:#333;color:#fff;padding:6px 10px;border-radius:9px 9px 0 0;display:flex;justify-content:space-between;align-items:center;cursor:move;font:700 15px Lexend,sans-serif;touch-action:none}
+.panel .ph button{background:none;border:0;color:#fff;font-size:20px;cursor:pointer;margin-left:6px}
+.panel .pb2{padding:8px}
+.panel table{border-collapse:collapse}
+.hs td{width:36px;height:32px;border:1px solid #888;text-align:center;font-size:15px;cursor:pointer}
+.mc td{width:38px;height:30px;border:1px solid #bbb;text-align:center;font-size:15px;cursor:pointer}
+.mc td.h{background:#333;color:#fff;font-weight:700}
+.mc td.col{background:#ffe08a}.mc td.row{background:#d6e8ff}.mc td.hit{background:#f7a35c;font-weight:700}
+.nlctl{display:flex;gap:6px;align-items:center;margin-bottom:6px;font-size:14px}.nlctl input{width:56px}
+.timer{font:700 64px Lexend;text-align:center;padding:4px 30px}.timer.done{color:#C0392B}
+.tbtns{display:flex;gap:6px;justify-content:center;padding-bottom:6px}.tbtns button{padding:6px 10px}
+#notes{position:fixed;left:10px;right:10px;bottom:72px;background:#fffbe6;border:2px solid #e0c35a;border-radius:10px;padding:12px 16px;font-size:18px;z-index:45;display:none;white-space:pre-wrap}
+/* pieces */
+.piece{position:absolute;cursor:grab;touch-action:none}
+.rod{width:28px;height:280px;background:repeating-linear-gradient(#f2c300 0 27px,#222 27px 28px);border:2px solid #222}
+.cube{width:28px;height:28px;background:#d62828;border:2px solid #222}
+.ctr{width:50px;height:50px;border-radius:50%;border:2px solid #222}
+.ctr.r{background:#e63946}.ctr.y{background:#ffd23f}
+.tf{display:grid;grid-template-columns:repeat(5,64px);border:3px solid #222;background:#fff}
+.tf div{height:64px;border:1px solid #222}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+<!--SLIDES-->
+<div id="paper"></div><div id="manip"></div><canvas id="ink" width="1600" height="900"></canvas>
+</div></div>
+
+<div id="notes"></div>
+<div id="more"></div>
+<div id="bar">
+  <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
+  <span class="sep"></span>
+  <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
+  <button data-tool="pen" title="Pen (P)">✏️</button>
+  <button class="sw on" data-col="#111111" style="background:#111"></button>
+  <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
+  <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
+  <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
+  <button data-tool="hl" title="Highlighter (H)">🖍</button>
+  <button data-tool="eraser" title="Eraser (E)">🧽</button>
+  <button id="undo" title="Undo (Ctrl+Z)">↶</button>
+  <button id="clear" title="Clear ink and pieces on this slide">🗑</button>
+  <span class="sep"></span>
+  <span id="lessonTools"></span>
+  <button id="moreBtn">🧰 More</button>
+  <span class="sep"></span>
+  <button id="ansBtn">👁 Answer</button>
+  <button id="notesBtn" title="Teacher notes (N)">📝</button>
+  <button id="fs" title="Full screen (F)">⛶</button>
+</div>
+
+<script>
+const NOTES = /*NOTES*/[];
+const DECK = /*DECKID*/;
+const LESSON_TOOLS = /*LESSONTOOLS*/["hundred"];
+const slides = [...document.querySelectorAll('section')];
+const stage = document.getElementById('stage'), ink = document.getElementById('ink'), ctx = ink.getContext('2d');
+const manip = document.getElementById('manip'), paper = document.getElementById('paper');
+let cur = 0, tool = 'point', color = '#111111', scale = 1;
+const store = (k, v) => { try { localStorage.setItem(DECK + ':' + k, JSON.stringify(v)); } catch (e) {} };
+const load = (k, d) => { try { const v = localStorage.getItem(DECK + ':' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+let strokes = load('ink', {}), pieces = load('pieces', {});
+
+function fit() {
+  const w = window.innerWidth, h = window.innerHeight - 64;
+  scale = Math.min(w / 1600, h / 900) * 0.98;
+  stage.style.transform = `scale(${scale})`;
+}
+window.addEventListener('resize', fit); fit();
+
+function show(i) {
+  cur = Math.max(0, Math.min(slides.length - 1, i));
+  slides.forEach((s, k) => s.classList.toggle('on', k === cur));
+  document.getElementById('count').textContent = (cur + 1) + ' / ' + slides.length;
+  const a = slides[cur].querySelector('.answer');
+  const ab = document.getElementById('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
+  if (a) a.hidden = true;
+  document.getElementById('notes').textContent = NOTES[cur] || '';
+  redraw(); renderPieces();
+}
+
+/* ---------- ink ---------- */
+function redraw() {
+  ctx.clearRect(0, 0, 1600, 900);
+  (strokes[cur] || []).forEach(drawStroke);
+}
+function drawStroke(s) {
+  if (!s.p.length) return;
+  ctx.save();
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = s.c; ctx.lineWidth = s.w; ctx.globalAlpha = s.hl ? 0.35 : 1;
+  ctx.beginPath(); ctx.moveTo(s.p[0][0], s.p[0][1]);
+  s.p.forEach(q => ctx.lineTo(q[0], q[1]));
+  if (s.p.length === 1) ctx.lineTo(s.p[0][0] + 0.1, s.p[0][1]);
+  ctx.stroke(); ctx.restore();
+}
+function pos(e) { const r = ink.getBoundingClientRect(); return [(e.clientX - r.left) / scale, (e.clientY - r.top) / scale]; }
+let drawing = null;
+ink.addEventListener('pointerdown', e => {
+  ink.setPointerCapture(e.pointerId);
+  const p = pos(e);
+  if (tool === 'eraser') { erase(p); drawing = { erase: true }; return; }
+  drawing = { c: tool === 'hl' ? '#ffd400' : color, w: tool === 'hl' ? 28 : 5, hl: tool === 'hl', p: [p] };
+  (strokes[cur] = strokes[cur] || []).push(drawing);
+});
+ink.addEventListener('pointermove', e => {
+  if (!drawing) return;
+  const p = pos(e);
+  if (drawing.erase) { erase(p); return; }
+  drawing.p.push(p); redraw();
+});
+const endDraw = () => { if (drawing) { drawing = null; store('ink', strokes); } };
+ink.addEventListener('pointerup', endDraw); ink.addEventListener('pointercancel', endDraw);
+function erase(p) {
+  const list = strokes[cur] || [];
+  const keep = list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 22));
+  if (keep.length !== list.length) { strokes[cur] = keep; redraw(); }
+}
+
+/* ---------- tools ---------- */
+function setTool(t) {
+  tool = t;
+  document.querySelectorAll('[data-tool]').forEach(b => b.classList.toggle('on', b.dataset.tool === t));
+  ink.classList.toggle('active', t !== 'point');
+}
+document.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => setTool(b.dataset.tool));
+document.querySelectorAll('.sw').forEach(b => b.onclick = () => {
+  color = b.dataset.col; document.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === b)); setTool('pen');
+});
+document.getElementById('undo').onclick = () => { (strokes[cur] || []).pop(); redraw(); store('ink', strokes); };
+document.getElementById('clear').onclick = () => { strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces); };
+document.getElementById('prev').onclick = () => show(cur - 1);
+document.getElementById('next').onclick = () => show(cur + 1);
+document.getElementById('ansBtn').onclick = () => {
+  const a = slides[cur].querySelector('.answer'); if (!a) return;
+  a.hidden = !a.hidden; document.getElementById('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
+};
+const notesEl = document.getElementById('notes');
+document.getElementById('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
+document.getElementById('fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); show(cur + 1); }
+  else if (['ArrowLeft', 'PageUp'].includes(e.key)) show(cur - 1);
+  else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
+  else if (e.key === 'Escape') setTool('point'); else if (e.key === 'n') document.getElementById('notesBtn').click();
+  else if (e.key === 'f') document.getElementById('fs').click(); else if (e.key === 'a') document.getElementById('ansBtn').click();
+  else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) document.getElementById('undo').click();
+});
+
+/* ---------- draggable pieces (per slide) ---------- */
+function addPiece(kind) {
+  (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
+  store('pieces', pieces); renderPieces(); setTool('point');
+}
+function renderPieces() {
+  manip.innerHTML = '';
+  (pieces[cur] || []).forEach((pc, i) => {
+    const d = document.createElement('div');
+    d.className = 'piece ' + ({ rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf' }[pc.k]);
+    if (pc.k === 'tenframe') d.innerHTML = '<div></div>'.repeat(10);
+    d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
+    d.title = 'Drag to move. Double-click to remove. Counters: click to flip colour.';
+    let sx, sy, ox, oy, moved;
+    d.addEventListener('pointerdown', e => { d.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = pc.x; oy = pc.y; moved = false; e.stopPropagation(); });
+    d.addEventListener('pointermove', e => {
+      if (sx === undefined) return;
+      const dx = (e.clientX - sx) / scale, dy = (e.clientY - sy) / scale;
+      if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+      pc.x = ox + dx; pc.y = oy + dy; d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
+    });
+    d.addEventListener('pointerup', () => {
+      sx = undefined; store('pieces', pieces);
+      if (!moved && (pc.k === 'red' || pc.k === 'yellow')) { pc.k = pc.k === 'red' ? 'yellow' : 'red'; store('pieces', pieces); renderPieces(); }
+    });
+    d.addEventListener('dblclick', () => { pieces[cur].splice(i, 1); store('pieces', pieces); renderPieces(); });
+    manip.appendChild(d);
+  });
+}
+
+/* ---------- floating panels ---------- */
+let pz = 0;
+function panel(id, title, bodyFn, x, y) {
+  let p = document.getElementById(id);
+  if (p) { p.remove(); return; }
+  p = document.createElement('div'); p.className = 'panel'; p.id = id;
+  p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 40 + (++pz);
+  p.innerHTML = `<div class="ph"><span>${title}</span><span><button class="sm">−</button><button class="x">✕</button></span></div><div class="pb2"></div>`;
+  document.body.appendChild(p);
+  bodyFn(p.querySelector('.pb2'));
+  p.querySelector('.x').onclick = () => p.remove();
+  p.querySelector('.sm').onclick = () => { const b = p.querySelector('.pb2'); b.style.display = b.style.display === 'none' ? '' : 'none'; };
+  const h = p.querySelector('.ph'); let sx, sy, ox, oy;
+  h.addEventListener('pointerdown', e => { if (e.target.tagName === 'BUTTON') return; h.setPointerCapture(e.pointerId); sx = e.clientX; sy = e.clientY; ox = p.offsetLeft; oy = p.offsetTop; p.style.zIndex = 40 + (++pz); });
+  h.addEventListener('pointermove', e => { if (sx === undefined) return; p.style.left = ox + e.clientX - sx + 'px'; p.style.top = oy + e.clientY - sy + 'px'; });
+  h.addEventListener('pointerup', () => sx = undefined);
+}
+const SHADES = ['', '#ffe08a', '#a8d5a2', '#9cc3f0', '#f4a6a6'];
+const TOOLS = {
+  hundred: ['🔢 100 square', () => panel('p-hundred', '100 square: click to shade (click again to change colour)', b => {
+    let t = '<table class="hs">';
+    for (let r = 0; r < 10; r++) { t += '<tr>'; for (let c = 1; c <= 10; c++) t += `<td data-s="0">${r * 10 + c}</td>`; t += '</tr>'; }
+    b.innerHTML = t + '</table><div style="margin-top:6px"><button class="clr">Clear shading</button></div>';
+    b.querySelectorAll('td').forEach(td => td.onclick = () => { const s = (+td.dataset.s + 1) % SHADES.length; td.dataset.s = s; td.style.background = SHADES[s]; });
+    b.querySelector('.clr').onclick = () => b.querySelectorAll('td').forEach(td => { td.dataset.s = 0; td.style.background = ''; });
+  }, 60, 60)],
+  multchart: ['✖️ Times chart', () => panel('p-mult', 'Multiplication chart: click a top number to go DOWN its column', b => {
+    let t = '<table class="mc"><tr><td class="h">×</td>';
+    for (let c = 1; c <= 12; c++) t += `<td class="h" data-c="${c}">${c}</td>`;
+    t += '</tr>';
+    for (let r = 1; r <= 12; r++) { t += `<tr><td class="h" data-r="${r}">${r}</td>`; for (let c = 1; c <= 12; c++) t += `<td data-rr="${r}" data-cc="${c}">${r * c}</td>`; t += '</tr>'; }
+    b.innerHTML = t + '</table>';
+    const cells = [...b.querySelectorAll('td[data-rr]')];
+    const clear = () => cells.forEach(x => x.className = '');
+    b.querySelectorAll('td[data-c]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.cc === h.dataset.c) x.className = 'col'; }); });
+    b.querySelectorAll('td[data-r]').forEach(h => h.onclick = () => { clear(); cells.forEach(x => { if (x.dataset.rr === h.dataset.r) x.className = 'row'; }); });
+    cells.forEach(x => x.onclick = () => { clear(); cells.forEach(y => { if (y.dataset.cc === x.dataset.cc && +y.dataset.rr <= +x.dataset.rr) y.className = 'col'; if (y.dataset.rr === x.dataset.rr && +y.dataset.cc <= +x.dataset.cc) y.className = 'row'; }); x.className = 'hit'; });
+  }, 60, 40)],
+  numberline: ['📏 Number line', () => panel('p-nl', 'Number line', b => {
+    b.innerHTML = '<div class="nlctl">From <input type="number" value="0" class="a"> to <input type="number" value="50" class="z"> step <input type="number" value="5" class="s"> <button class="go">Draw</button></div><div class="svg"></div>';
+    const draw = () => {
+      const a = +b.querySelector('.a').value, z = +b.querySelector('.z').value, s = Math.max(1, +b.querySelector('.s').value);
+      const n = Math.max(1, Math.round((z - a) / s)), W = 900, u = (W - 40) / n;
+      let g = `<svg width="${W}" height="80"><line x1="20" y1="30" x2="${W - 20}" y2="30" stroke="#222" stroke-width="3"/>`;
+      for (let i = 0; i <= n; i++) { const x = 20 + i * u; g += `<line x1="${x}" y1="18" x2="${x}" y2="42" stroke="#222" stroke-width="2"/><text x="${x}" y="68" font-size="18" text-anchor="middle" font-family="Andika">${a + i * s}</text>`; }
+      b.querySelector('.svg').innerHTML = g + '</svg>';
+    };
+    b.querySelector('.go').onclick = draw; draw();
+  }, 120, 120)],
+  tenframe: ['🔟 Ten frame', () => addPiece('tenframe')],
+  rod: ['▮ Ten rod', () => addPiece('rod')],
+  cube: ['▪ One cube', () => addPiece('cube')],
+  counters: ['🔴 Counter', () => addPiece('red')],
+  timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
+    b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
+    let left = 0, iv = null; const out = b.querySelector('.timer');
+    const tick = () => { out.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0'); out.classList.toggle('done', left === 0 && iv === null); };
+    b.querySelectorAll('[data-m]').forEach(x => x.onclick = () => { clearInterval(iv); left = 60 * x.dataset.m; tick(); iv = setInterval(() => { left--; if (left <= 0) { left = 0; clearInterval(iv); iv = null; } tick(); }, 1000); });
+    b.querySelector('.stop').onclick = () => { clearInterval(iv); iv = null; };
+  }, window.innerWidth - 360, 60)],
+  grid: ['▦ Grid paper', () => { paper.className = paper.className === 'grid' ? '' : 'grid'; }],
+  dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
+};
+const lt = document.getElementById('lessonTools');
+LESSON_TOOLS.forEach(k => { if (!TOOLS[k]) return; const b = document.createElement('button'); b.className = 'lt'; b.textContent = TOOLS[k][0]; b.onclick = TOOLS[k][1]; lt.appendChild(b); });
+const more = document.getElementById('more');
+Object.keys(TOOLS).filter(k => !LESSON_TOOLS.includes(k)).forEach(k => { const b = document.createElement('button'); b.textContent = TOOLS[k][0]; b.onclick = () => { TOOLS[k][1](); more.classList.remove('open'); }; more.appendChild(b); });
+document.getElementById('moreBtn').onclick = () => more.classList.toggle('open');
+
+show(0);
+</script>
+</body>
+</html>
