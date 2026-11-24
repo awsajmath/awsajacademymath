@@ -24,7 +24,7 @@ L = dict(
     # warm-up: L["warm4"] at the end of the file (yb24 upgrade; the old US-coin warm rows are gone)
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
-        dict(q=f'Count back in tens. 150, 140, 130, {SBOX}', a="120", slide="Count back in tens: 150, 140, 130, ___"),
+        dict(q=f'Count back in tens.<p class="big">150, 140, 130,</p><p class="big">{SBOX}</p>', a="120", slide="Count back in tens: 150, 140, 130, ___"),
         dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___", calc=False),
     ],
     intro=dict(
@@ -56,7 +56,7 @@ L = dict(
         dict(prompt="Work out. There are no tens and no ones.", calc=True,
              work=eqn("400 − 26 = {B}"), a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones · 10 − 6 = 4 · 9 − 2 = 7 · 3 · 374",
              notes="Choral: 'Ones: 0 − 6? No ones. Tens? No tens. Exchange a hundred first.' '3 hundreds, 10 tens. Exchange a ten: 9 tens, 10 ones.' 10 − 6 = 4, 9 − 2 = 7, 3: 374."),
-        dict(prompt="True or false? Circle one. Check in the columns.", svg=colm("531", "42", "−"),
+        dict(prompt="True or false? Work it out. Circle one.", svg="",
              work='<p class="big">531 − 42 = 489</p>' + frame(pick("True", "False")), a="True. 1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)",
              notes="ASK: 'Ones: enough?' (no: exchange, 11 − 2 = 9). 'Tens: now 2 tens − 4 tens. Enough?' (no: exchange a hundred, 12 − 4 = 8). '4 hundreds.' 489, so the sentence is true."),
     ],

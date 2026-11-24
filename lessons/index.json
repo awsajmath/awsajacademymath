@@ -26,7 +26,8 @@
    "title": "Add across a 10",
    "path": "lessons/g1-add-across-a-10/",
    "sheet": "lessons/g1-add-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-add-across-a-10/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 9",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
   },
@@ -57,7 +58,8 @@
    "title": "Add to the next 10",
    "path": "lessons/g1-add-to-the-next-10/",
    "sheet": "lessons/g1-add-to-the-next-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-add-to-the-next-10/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 8",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
   },
@@ -68,7 +70,7 @@
    "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g1-add-two-2-digit-numbers-across-a-10/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
    "ccss": "1.NBT.C.4"
   },
@@ -78,7 +80,8 @@
    "title": "Add two 2-digit numbers (not across a 10)",
    "path": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/",
    "sheet": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 15",
    "ccss": "1.NBT.C.4"
   },
@@ -621,7 +624,7 @@
    "path": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/",
    "sheet": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/sheet.pdf",
    "extra": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 9",
    "ccss": "2.NBT.B.7, 3.MD.A.2"
   },

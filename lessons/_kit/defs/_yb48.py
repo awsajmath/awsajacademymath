@@ -450,3 +450,16 @@ def lettered_row(pics, gap=36, fs=40, h=None):
         b += inner + _lab(x + ww / 2, H + fs * 0.9, "ABCDEFG"[i], fs)
         x += ww + gap
     return svgw(x - gap, H + fs * 1.6, b)
+
+
+def raw_row(pics, gap=40, fs=40, letters=True):
+    """pictures side by side at their own size (bottoms lined up), a big letter under each."""
+    H = max(_wh(p)[1] for p in pics)
+    x, b = 0, ""
+    for i, p in enumerate(pics):
+        w_, h_ = _wh(p)
+        inner, _ = place(p, x, H - h_)
+        b += inner
+        if letters: b += _lab(x + w_ / 2, H + fs * 0.9, "ABCDEFG"[i], fs)
+        x += w_ + gap
+    return svgw(x - gap, H + (fs * 1.6 if letters else 0), b)

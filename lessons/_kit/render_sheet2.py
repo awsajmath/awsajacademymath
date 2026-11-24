@@ -1059,7 +1059,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = (bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
-                  and not re.search(r'[A-Za-z]{3,}', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner))))   # a bare number sentence (units like cm, kg allowed)
+                  and not re.search(r'[A-Za-z]{3,}', re.sub(r'^\s*[A-Z][a-z]+:', '', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner)))))   # a bare number sentence (units like cm, kg, and a "Mo:" label allowed)
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
         wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)

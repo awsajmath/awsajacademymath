@@ -26,7 +26,7 @@ def _next(kinds, s=62, gap=12):
 
 L = dict(
     id="PK_Explore_mapping", warm_h=30, check_h=46,
-    tools=["grid", "position", "objects", "shapes3d"],
+    tools=["gridmap", "grid", "position", "objects", "shapes3d"],
     grade="PK4",
     title="Explore mapping",
     ican="I can find places on a map.",
@@ -124,7 +124,11 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each flower; say the pattern aloud; push down on 2 real objects; pour water into a real cup.")
-_MAP = [{"k": "grid"}, {"k": "position"}]
+# the school map as a grid map: each place in the square where it is on the map (4 across, 5 up), a bug at the school door
+SCHOOL_GM = {"k": "gridmap", "cols": 4, "rows": 5, "mode": "arrows", "start": [1, 2],
+             "items": [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], [2, 2, "playground"], [2, 0, "soccer field"]]}
+_MAP = [SCHOOL_GM, {"k": "position"}]
+_route = lambda r, show=True: [dict(SCHOOL_GM, route=r, showRoute=show), {"k": "position"}]
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the table seen from above.",
         steps=["Look at each table.", "Ask: “What does a bird see?”", "A bird sees the top.", "Circle the table top."],
@@ -180,7 +184,7 @@ for p, g in zip(L["wedo"], [
         watch="Says the garden is next to the school. Response: “Put a finger on the garden. What is at its side?”"),
     _gd(intro="In this problem we follow a map to the garden.",
         steps=["Start at the dot by the school door.", "Follow the dashed line.", "Go along the path and over the crossing.", "Stop at the garden."],
-        tools=_MAP,
+        tools=_route("1 up, 2 right, 1 up"),
         point="We can follow a map to go somewhere: the path shows the way in order.", say="“Can you follow my map to the garden? Where do we go first?”", student="“I go out of the door, along the path, to the garden.”",
         ell="Say each part as you trace it.", tier2="Walk the route in the real school grounds.",
         watch="Jumps straight to the garden. Response: “We cannot fly there. Follow the line. Where does it go first?”"),
@@ -206,7 +210,7 @@ for p, g in zip(L["youdo"], [
         watch="Circling the road (below). Response: “Is the road at the side? Below is lower on the map.”"),
     _gd(intro="In this problem we draw a line from the school to the soccer field.",
         steps=["Find the school door.", "Go along the path.", "Go down the path to the soccer field.", "Draw the line."],
-        tools=_MAP,
+        tools=_route("1 up, 2 right, 3 down, 1 left", show=False),
         point="★★★ Follow a route on the map: stay on the path, as we would walk.", ell="Frame: “I go along the path to the soccer field.”", tier2="Trace with a finger first, then draw.",
         tell="“Stay on the path. Do not go over the road.”",
         watch="Drawing a line across the playground. Response: “Can we walk there? Where is the path? Follow it.”", reveals="Follows a route on a map. Skip if overloaded."),

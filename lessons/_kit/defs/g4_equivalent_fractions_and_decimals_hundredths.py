@@ -29,8 +29,8 @@ L = dict(
     prereq=[
         dict(q=f'Write 4/10 as a decimal. Circle.{choices(["0.4", "4.10", "0.04"])}', a="0.4", slide="4/10 as a decimal: 0.4, 4.10 or 0.04?"),
         dict(q=f'1 whole is how many hundredths?{big(f"{BOX} hundredths")}', a="100", slide="1 whole = ___ hundredths"),
-        dict(q=f'The 8 in 19.08 is 8 ___. Circle.{choices(["tens", "tenths", "hundredths"])}', a="hundredths",
-             slide="What is the value of the 8 in 19.08?"),
+        dict(q=f'Which digit of 19.08 is in the hundredths place? Circle.{choices(["0", "8", "9"])}', a="8",
+             slide="Which digit of 19.08 is in the hundredths place: 0, 8 or 9?"),
     ],
     intro=dict(
         vocab=[("hundredths", "1 whole split into 100 equal parts"), ("tenths", "1 whole split into 10 equal parts"),
@@ -86,7 +86,7 @@ L["guide"] = guide(
     model="The hundred square (1 whole) linked to a place value chart (ones, tenths, hundredths).",
     avoid="Dropping the 0 in the tenths place. Treating the hundred square as tenths. Saying “point seven” for 0.07 in steps: say “7 hundredths”.",
     rotate="multiply facts (fluency), factors (last term), adding fractions (last month), area (last term)",
-    checks=["4/10 = 0.4.", "1 whole = 100 hundredths.", "The 8 in 19.08 is 8 hundredths."],
+    checks=["4/10 = 0.4.", "1 whole = 100 hundredths.", "In 19.08 the hundredths digit is 8."],
     gate="if tenths as decimals is shaky, do not start hundredths: reteach 1 column of the hundred square = 1 tenth = 0.1 first.",
     vocab=[("hundredths", "1 of 100 equal parts"), ("tenths", "1 of 10 equal parts"), ("decimal point", "separates the ones from the tenths")],
     words=["“The hundred square is 1 whole. How many hundredths in 1 whole?”", "“How many hundredths are shaded? Write it over 100.”",
@@ -112,7 +112,7 @@ for p, g in zip(L["prereq"], [
     dict(intro="In this problem we count hundredths in 1 whole.", point="The hundred square has 100 equal squares: 100 hundredths = 1 whole.",
          ell="Frame: “1 whole is ___ hundredths.”", tier2="Count the columns: 10 squares each.", watch="Writing 10. Response: “10 columns of 10 squares.”", tools=[DG_T(100)]),
     dict(intro="In this problem we find the value of a digit.", point="19.08: 1 ten, 9 ones, 0 tenths, 8 hundredths.", ell="Point to each place and say its name.",
-         tier2="Write 19.08 in a place value chart.", watch="Choosing 8 tenths. Response: “Which place is right after the point?”", tools=[PV_T("19.08", ("T", "O", "t", "h"))]),
+         tier2="Write 19.08 in a place value chart.", watch="Circling 0 (the tenths digit). Response: “Tenths are first after the point. Hundredths are second.”", tools=[PV_T("19.08", ("T", "O", "t", "h"))]),
 ]): p["g"] = g
 for p, g in zip(L["ido"], [
     dict(intro="In this problem we write 9 hundredths 2 ways.", point="9 of 100 squares is 9/100. The 9 sits in the hundredths place, so a 0 holds the tenths: 0.09.",
