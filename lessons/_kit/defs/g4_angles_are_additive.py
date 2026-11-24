@@ -57,9 +57,9 @@ L = dict(
     warm4=[
         dict(q='<p class="big">8 × 9 =</p>', a="72", slide="8 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Find the difference.<div class="vis">{xeq([(5, 6), "−", (2, 6), "=", (None, 6)], fs=40)}</div>', a="3/6",
-             slide="5/6 − 2/6 = ___", strand="Fractions", when="last term"),
+             slide="Find the difference.", strand="Fractions", when="last term"),
         dict(q='<p class="big">3,456 + 2,789 =</p>', a="6,245", slide="3,456 + 2,789 = ___", strand="Add and subtract", when="last term", calc=True),
-        dict(q=f'Complete.<div class="vis">{xeq(["0.45 =", (None, 100)], fs=40)}</div>', a="45/100", slide="0.45 = ___/100",
+        dict(q=f'Complete.<div class="vis">{xeq(["0.45 =", (None, 100)], fs=40)}</div>', a="45/100", slide="Complete.",
              strand="Decimals", when="last month"),
     ],
     prereq=[
@@ -93,14 +93,14 @@ L = dict(
         dict(stars=1, prompt="Find the whole angle.", svg=A([35, 55], unknown="whole", whole="?"), work=EQ("35 + 55 = {B}"), a="90°"),
         dict(stars=2, prompt="Find the missing angle.", svg=A([90, 60], unknown=1, whole="150°"), work=EQ("150 − 90 = {B}"), a="60°"),
         dict(stars=2, prompt="Find the missing angle.", svg=A([45, 65], unknown=1, whole="110°"), work=EQ("{B} − {B} = {B}"), a="110° − 45° = 65°"),
-        dict(stars=2, prompt="Find the whole angle.", svg=A([30, 30, 30], unknown="whole", whole="?"), work=EQ("{B} + {B} + {B} = {B}"), a="30° + 30° + 30° = 90°"),
+        dict(stars=2, prompt="Find the whole angle.", svg=A([30, 30, 30], unknown="whole", whole="?"), work=EQ("30 + 30 + 30 = {B}"), a="30° + 30° + 30° = 90°"),
         dict(stars=3, prompt="Find the missing angle.", svg=A([25, 25, 40], unknown=1, whole="90°", right=True), work=EQ("25 + {B} + 40 = 90"), a="25°"),
         dict(stars=3, prompt="A fan turns 35°. Then it turns 40° more. Find the total turn.", svg=A([35, 40], unknown="whole", whole="?"),
-             work=EQ("{B} + {B} = {B}"), a="35° + 40° = 75°"),
+             work=EQ("{B} + {B} = {B}"), a="35° + 40° = 75°", multistep=False),
     ],
     exit=[
-        dict(wide=True, prompt="Find the whole angle.", svg=A([45, 25], unknown="whole", whole="?"), work=EQ("45 + 25 = {B}"), a="70°"),
-        dict(wide=True, prompt="Find the missing angle.", svg=A([15, 75], unknown=1, whole="90°", right=True), work=EQ("90 − 15 = {B}"), a="75°"),
+        dict(prompt="Find the whole angle.", svg=A([45, 25], unknown="whole", whole="?"), work=EQ("45 + 25 = {B}"), a="70°"),
+        dict(prompt="Find the missing angle.", svg=A([30, 60], unknown=1, whole="90°", right=True), work=EQ("90 − 30 = {B}"), a="60°"),
     ],
 )
 
@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Missing the right-angle square</b>: “Square corner: the whole is 90°.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Paper angle cut-outs on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: one whole and one missing part. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45° + 25° = 70°. Shows: adds the parts.</li><li>90° − 15° = 75°. Shows: subtracts from a right angle.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45° + 25° = 70°. Shows: adds the parts.</li><li>90° − 30° = 60°. Shows: subtracts from a right angle.</li></ul>
 <h4>Show call</h4><p>Show a right angle split 40° and ?. “What is the whole? How do you know?”</p>""",
     "Sheet": sheet_guide("“The whole angle is ___°.” “___° + ___° = ___°.” “The missing angle is ___°.”", "Paper angle cut-outs to put together, a square corner card for 90°, colored pencils."),
 }
@@ -138,12 +138,12 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We find 90 − 35.", point="55.", steps=["Count on from 35 to 40: 5.", "40 to 90: 50.", "5 + 50 = 55."],
+        dict(intro="We find 90 − 35.", point="55, because 35 + 55 = 90. Subtracting finds the gap from 35 up to 90.", steps=["Count on from 35 to 40: 5.", "40 to 90: 50.", "5 + 50 = 55."],
              ell="Frame: “90 − 35 = ___.”", tier2="Number line from 35 to 90.", watch="Writing 65. Response: “Check: 35 + 65 = 100, not 90.”",
              tools=[{"k": "numberline", "from": 30, "to": 90, "step": 5, "labels": "all", "jumps": [[35, 40, "5"], [40, 90, "50"]]}]),
-        dict(intro="We find 45 + 30.", point="75.", steps=["45 + 30: add the tens.", "4 tens + 3 tens = 7 tens.", "75."],
+        dict(intro="We find 45 + 30.", point="75: 30 is 3 tens, so 4 tens + 3 tens = 7 tens, and the 5 ones stay.", steps=["45 + 30: add the tens.", "4 tens + 3 tens = 7 tens.", "75."],
              ell="Frame: “45 + 30 = ___.”", tier2="Count on in tens from 45.", watch="Writing 48. Response: “30 is 3 tens.”"),
-        dict(intro="We find the right angle.", point="B: the square corner.", steps=["Look for a square corner.", "B has the square mark.", "Circle B."],
+        dict(intro="We find the right angle.", point="B: a square corner is a right angle (90°). A is smaller than a square corner; C is bigger.", steps=["Look for a square corner.", "B has the square mark.", "Circle B."],
              ell="Frame: “___ is a right angle.”", tier2="Hold a paper corner on each angle.", watch="Circling C (bigger). Response: “Does a square corner fit?”", tools=[AN(90)],
              stuck="Gate: check square corners on paper and books."),
     ],
@@ -183,7 +183,7 @@ finish(L, {
              tell="“Find the whole on the dashed arc.”", ell="Frame: “150° − ___° = ___°.”", tier2="Count on from 90 to 150.", watch="Writing 240°. Response: “The ? is a part.”", tools=[AN(150)]),
         dict(intro="Find the missing angle. Write the equation.", point="110° − 45° = 65°.", steps=["1. Whole: 110°.", "2. Part: 45°.", "3. Write 110 − 45 = 65."],
              tell="“Write the whole first.”", ell="Frame: “___° − ___° = ___°.”", tier2="Number line from 45 to 110.", watch="Writing 45 − 110. Response: “Whole first.”", tools=[AN(110)]),
-        dict(intro="Find the whole angle of 3 parts.", point="30° + 30° + 30° = 90°.", steps=["1. Find the 3 parts.", "2. Add all 3.", "3. Write 90°."],
+        dict(intro="Find the whole angle of 3 parts.", point="30° + 30° + 30° = 90°: 3 parts that do not overlap add to the whole, a right angle.", steps=["1. Find the 3 parts.", "2. Add all 3.", "3. Write 90°."],
              tell="“Add every part.”", ell="Frame: “___ + ___ + ___ = ___.”", tier2="3 paper pieces.", watch="Writing 60°. Response: “Count the parts: 3.”", tools=[AN(90)]),
         dict(intro="Find the missing part of a right angle with 3 parts.", point="25° + ? + 40° = 90°, so ? = 25°.", steps=["1. Add the parts you know: 65°.", "2. Whole: 90°.", "3. 90 − 65 = 25."],
              tell="“Add the parts you know first.”", ell="Frame: “The missing angle is ___°.”", tier2="Cover the ? and add the others.", watch="Writing 50°. Response: “Subtract both parts.”",
@@ -193,9 +193,9 @@ finish(L, {
              tools=[AN(75)], reveals="Writes an equation from words."),
     ],
     "exit": [
-        dict(intro="Find the whole angle.", point="70°.", ell="Read aloud. Frame: “___° + ___° = ___°.”", tier2="Paper angle pieces.",
+        dict(intro="Find the whole angle.", point="45° + 25° = 70°: the parts do not overlap, so together they make the whole.", ell="Read aloud. Frame: “___° + ___° = ___°.”", tier2="Paper angle pieces.",
              watch="Writing 20°. Response: “Whole: add.”", reveals="Adds the parts.", tools=[AN(70)]),
-        dict(intro="Find the missing part of a right angle.", point="75°.", ell="Frame: “90° − ___° = ___°.”", tier2="Count on from 15 to 90.",
-             watch="Writing 105°. Response: “A part is less than 90°.”", reveals="Subtracts from a right angle.", tools=[AN(90)]),
+        dict(intro="Find the missing part of a right angle.", point="90° − 30° = 60°: the square corner is the whole (90°), so the missing part is the whole minus the part we know.", ell="Frame: “90° − ___° = ___°.”", tier2="Count on from 30 to 90 in tens.",
+             watch="Writing 120°. Response: “A part is less than 90°.”", reveals="Subtracts from a right angle.", tools=[AN(90)]),
     ],
 })

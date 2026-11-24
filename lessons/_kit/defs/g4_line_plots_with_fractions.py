@@ -61,10 +61,10 @@ L = dict(
              a="9/8 = 1 1/8 inches"),
     ],
     wedo=[
-        dict(wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 4), E(2, 4), E(2, 4), E(3, 4), E(4, 4), E(5, 4)], 0, 2, 4, "Water in cups (liters)", caption="Water (liters)", W=780, fixed=True, per=2),
+        dict(wide=True, prompt="Show the data on the line plot.", svg=show([E(1, 4), E(2, 4), E(2, 4), E(3, 4), E(4, 4), E(5, 4)], 0, 2, 4, "Water in bottles (liters)", caption="Water (liters)", W=780, fixed=True, per=2),
              a="1/4: 1 X · 2/4: 2 X · 3/4: 1 X · 1: 1 X · 1 1/4: 1 X"),
         dict(wide=True, prompt="Find the difference between the longest and the shortest ribbon.",
-             svg=diff(P(0, 2, 4, [E(1, 4), E(3, 4), E(3, 4), E(5, 4), E(7, 4)], W=760, fs=23), 4), a="7/4 − 1/4 = 6/4 = 1 2/4 inches"),
+             svg=WR(side(P(0, 2, 4, [E(1, 4), E(3, 4), E(3, 4), E(5, 4), E(7, 4)], W=760, fs=23), xeq([("m", None, None, 4), "−", (None, 4), "=", ("m", None, None, 4)], fs=40), gap=40)), a="1 3/4 − 1/4 = 1 2/4 inches"),
         dict(prompt="Find how many leaves are longer than 4/8 inch.", svg=P(0, 1, 8, [E(2), E(4), E(4), E(5), E(6), E(6), E(7)]),
              work=frame(f'{BOX} leaves'), a="4 leaves"),
         dict(prompt="Tiny says the difference between the longest and the shortest is 5/8. Is Tiny right?",
@@ -83,12 +83,12 @@ L = dict(
              svg=WR(side(P(0, 1, 8, [E(1), E(2), E(2), E(2), E(2), E(5)], W=520, caption="Thickness (inches)"), xeq([(2, 8), "+", (2, 8), "+", (2, 8), "+", (2, 8), "=", (None, 8)], fs=32), gap=24)),
              a="8/8 = 1 inch"),
         dict(stars=2, wide=True, prompt="Find the difference between the longest and the shortest.",
-             svg=diff(P(1, 3, 4, [E(5, 4), E(6, 4), E(8, 4), E(9, 4), E(11, 4)], W=760, fs=23), 4), a="2 3/4 − 1 1/4 = 1 2/4 inches"),
-        dict(stars=3, wide=True, prompt="Pour all the 3/4 liter bottles into one jug. Find how much water.",
-             svg=WR(side(P(0, 1, 4, [E(1, 4), E(3, 4), E(2, 4), E(3, 4), E(3, 4)], W=440, caption="Water (liters)"), xeq([(None, 4), "+", (None, 4), "+", (None, 4), "=", (None, 4)], fs=34), gap=30)),
-             a="9/4 = 2 1/4 liters"),
+             svg=WR(side(P(1, 3, 4, [E(5, 4), E(6, 4), E(8, 4), E(9, 4), E(11, 4)], W=760, fs=23), xeq([("m", None, None, 4), "−", ("m", None, None, 4), "=", ("m", None, None, 4)], fs=40), gap=40)), a="2 3/4 − 1 1/4 = 1 2/4 inches"),
+        dict(stars=3, wide=True, prompt="Each X is the laps 1 student ran. Find the total laps of all the students.",
+             svg=WR(side(P(0, 1, 8, [E(2), E(3), E(3), E(6)], W=440, caption="Distance (laps)"), xeq([(None, 8), "+", (None, 8), "+", (None, 8), "+", (None, 8), "=", (None, 8)], fs=30), gap=20)),
+             a="2/8 + 3/8 + 3/8 + 6/8 = 14/8 = 1 6/8 laps"),
         dict(stars=3, prompt="1. Find the longest. 2. Find how much longer it is than 4/8 inch.",
-             svg=P(0, 1, 8, [E(2), E(3), E(4), E(5), E(5), E(7)]), work=frame(f'1. {BOX} inch') + frame(f'2. {BOX} inch'),
+             svg=P(0, 1, 8, [E(2), E(3), E(4), E(5), E(5), E(7)]), work=f'<div class="vis">{xeq(["1.", (None, 8), "inch", "   2.", (None, 8), "inch"], fs=34)}</div>',
              a="1. 7/8 inch 2. 7/8 − 4/8 = 3/8 inch"),
     ],
     exit=[
@@ -103,7 +103,7 @@ L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Show each measurement as an X on a fraction scale, then add or subtract from the plot: “The longest is ___. The shortest is ___. The difference is ___.”</p>
-<div class="dnm"><b>Do not miss:</b> the scale keeps one denominator (2/8, not 1/4) so subtracting is easy; the difference is longest − shortest; a total adds one fraction for each X.</div>
+<div class="dnm"><b>Do not miss:</b> the scale keeps one denominator (2/8, not 1/4) so subtracting is easy; the difference is longest − shortest; a total adds one fraction for each X (the total of all the data adds every X on the plot).</div>
 <h4>Key model</h4><p>A line plot with a scale in halves, quarters or eighths, blue X marks, then a fraction equation beside it.</p>
 <h4>Avoid</h4><p>Different denominators in one problem.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: divide, decimals, subtract, fraction of an amount.</p>""",
@@ -160,8 +160,8 @@ finish(L, {
     "wedo": [
         dict(intro="We show 6 amounts of water in quarters.", point="2/4 gets 2 X marks.", steps=["Read a value.", "Find it on the scale.", "Draw an X.", "Cross it off."],
              ell="Partners: one reads, one draws.", tier2="Choral count the scale first.", watch="Putting 1 1/4 above 1. Response: “Read the label under it.”", tools=[LP, NL(0, 2, 4)]),
-        dict(intro="We find the difference between the longest and the shortest ribbon.", point="7/4 − 1/4 = 6/4 = 1 2/4 feet.",
-             steps=["Longest: 1 3/4 = 7/4.", "Shortest: 1/4.", "7/4 − 1/4 = 6/4 = 1 2/4."],
+        dict(intro="We find the difference between the longest and the shortest ribbon.", point="1 3/4 − 1/4 = 1 2/4 inches: the difference is the distance from the shortest X to the longest X, 6 quarter jumps.",
+             steps=["Longest: 1 3/4.", "Shortest: 1/4.", "Keep the 1 whole. 3/4 − 1/4 = 2/4.", "1 3/4 − 1/4 = 1 2/4."],
              ell="Frame: “The difference is ___.”", tier2="Count the quarter jumps from 1/4 to 1 3/4: 6.", watch="Writing 1 3/4. Response: “Subtract the shortest.”", tools=[NL(0, 2, 4, ["1/4", "7/4"])]),
         dict(intro="We count the leaves longer than 4/8 inch.", point="The X marks to the right of 4/8: 4.", steps=["Find 4/8.", "Look to the right.", "Count: 4."],
              ell="Frame: “___ leaves are longer than 4/8 inch.”", tier2="Cover the plot up to 4/8.", watch="Counting the 4/8 column too (6). Response: “Longer than: start after 4/8.”"),
@@ -173,7 +173,7 @@ finish(L, {
         dict(intro="Find how many shells are 5/8 inch long.", point="3 X marks above 5/8.", steps=["1. Find 5/8.", "2. Count the X marks.", "3. Write 3."],
              tell="“Count one column.”", ell="Frame: “___ shells are 5/8 inch long.”", tier2="Touch each X.", watch="Writing 5. Response: “Count the X marks.”", tools=[LP]),
         dict(intro="Show the juice data on the line plot.", point="1 gets 3 X marks.", steps=["1. Read a value.", "2. Find it on the scale.", "3. Draw an X.", "4. Cross it off."],
-             tell="“6 values, so 6 X marks.”", ell="Frame: “___ jugs have ___ liters.”", tier2="Cover the list; show one value at a time.", watch="Missing 2/2. Response: “2/2 is 1.”", tools=[LP, NL(0, 2, 2)]),
+             tell="“6 values, so 6 X marks.”", ell="Frame: “___ jugs have ___ liters.”", tier2="Cover the list; show one value at a time.", watch="Putting 1 1/2 above 1. Response: “Read the label under it.”", tools=[LP, NL(0, 2, 2)]),
         dict(intro="Find the difference between the longest and the shortest.", point="7/8 − 3/8 = 4/8.", steps=["1. Longest: farthest right.", "2. Shortest: farthest left.", "3. Subtract."],
              tell="“Longest minus shortest.”", ell="Frame: “___ − ___ = ___.”", tier2="Finger on each end X.", watch="Adding. Response: “Difference means subtract.”", tools=[NL(0, 1, 8, ["3/8", "7/8"])]),
         dict(intro="Show the seed data on the line plot.", point="4/8 gets 3 X marks.", steps=["1. Read a value.", "2. Find it on the eighths scale.", "3. Draw an X.", "4. Cross it off."],
@@ -182,9 +182,11 @@ finish(L, {
              tell="“One 2/8 for each X.”", ell="Frame: “The total is ___.”", tier2="Fraction strips.", watch="Writing 2/8. Response: “4 erasers: add 4 times.”", tools=[NL(0, 1, 8, ["8/8"])]),
         dict(intro="Find the difference between the longest and the shortest.", point="2 3/4 − 1 1/4 = 1 2/4.", steps=["1. Longest: 2 3/4.", "2. Shortest: 1 1/4.", "3. Subtract: 1 2/4."],
              tell="“Wholes and quarters: subtract each.”", ell="Frame: “The difference is ___.”", tier2="Count quarter jumps on the scale: 6 = 1 2/4.", watch="Writing 1 3/4. Response: “Subtract the quarters too.”", tools=[NL(1, 3, 4, ["5/4", "11/4"])]),
-        dict(intro="Find how much water in all the 3/4 liter bottles.", point="3/4 + 3/4 + 3/4 = 9/4 = 2 1/4 liters.", steps=["1. Count the X marks at 3/4: 3.", "2. Add 3/4 three times.", "3. 9/4 = 2 1/4."],
-             tell="“Use only the 3/4 column.”", ell="Frame: “There is ___ liters of water.”", tier2="Fraction strips in quarters.", watch="Adding every X. Response: “Only the 3/4 bottles.”", tools=[NL(0, 3, 4, ["9/4"])],
-             reveals="Adds data from one column."),
+        dict(intro="Find the total laps of all the students.", point="2/8 + 3/8 + 3/8 + 6/8 = 14/8 = 1 6/8 laps: each X is one student, so the total adds one fraction for every X, both X marks at 3/8 too.",
+             steps=["1. Read every X: 2/8, 3/8, 3/8, 6/8.", "2. Add the numerators: 2 + 3 + 3 + 6 = 14.", "3. 14/8 = 8/8 + 6/8 = 1 6/8."],
+             tell="“Add one fraction for each X. Count the X marks first: 4.”", ell="Frame: “The total is ___ laps.”", tier2="Fraction strips in eighths: lay one strip for each X.",
+             watch="Adding each column once (11/8). Response: “How many X marks at 3/8? Add each one.”", tools=[LP, NL(0, 2, 8, ["14/8"])],
+             reveals="Finds the total of all the data on a plot."),
         dict(intro="Find the longest. Then find how much longer it is than 4/8.", point="Longest 7/8; 7/8 − 4/8 = 3/8.", steps=["1. Find the X farthest right: 7/8.", "2. Subtract 4/8.", "3. Write 3/8."],
              tell="“Two parts. Do part 1 first.”", ell="Frame: “The longest is ___. It is ___ longer.”", tier2="Cover part 2 until part 1 is done.", watch="Using 5/8 (tallest). Response: “Farthest right.”",
              tools=[NL(0, 1, 8, ["4/8", "7/8"])], reveals="Uses the plot in two steps."),
