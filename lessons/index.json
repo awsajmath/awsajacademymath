@@ -171,6 +171,26 @@
    "ccss": "2.MD.B.6, 2.NBT.B.5"
   },
   {
+   "id": "G2_Add_up_to_four_two_digit_numbers",
+   "grade": "G2",
+   "title": "Add up to four two-digit numbers",
+   "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
+   "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #16",
+   "ccss": "2.NBT.B.6"
+  },
+  {
+   "id": "G2_Apply_number_bonds_within_10",
+   "grade": "G2",
+   "title": "Apply number bonds within 10",
+   "path": "lessons/g2-apply-number-bonds-within-10/",
+   "sheet": "lessons/g2-apply-number-bonds-within-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 1",
+   "ccss": "2.OA.B.2"
+  },
+  {
    "id": "G2_Doubling_and_halving",
    "grade": "G2",
    "title": "Doubling and halving",
@@ -189,6 +209,36 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
+   "id": "G2_Inverse_operations",
+   "grade": "G2",
+   "title": "Inverse operations",
+   "path": "lessons/g2-inverse-operations/",
+   "sheet": "lessons/g2-inverse-operations/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 21",
+   "ccss": "2.NBT.B.7, 3.NBT.A.2"
+  },
+  {
+   "id": "G2_Make_decisions",
+   "grade": "G2",
+   "title": "Make decisions",
+   "path": "lessons/g2-make-decisions/",
+   "sheet": "lessons/g2-make-decisions/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
+   "ccss": "2.NBT.B.5, 2.NBT.B.7"
+  },
+  {
+   "id": "G2_Multiples_of_10",
+   "grade": "G2",
+   "title": "Multiples of 10",
+   "path": "lessons/g2-multiples-of-10/",
+   "sheet": "lessons/g2-multiples-of-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
+   "ccss": "2.NBT.A.2, 3.NBT.A.3"
   },
   {
    "id": "G2_Multiples_of_2",
@@ -269,6 +319,26 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
    "ccss": "2.OA.C.4, 3.OA.B.5"
+  },
+  {
+   "id": "G2_One_step_word_problems_bar_models",
+   "grade": "G2",
+   "title": "Solve one-step word problems using bar models",
+   "path": "lessons/g2-solve-one-step-word-problems-using-bar-models/",
+   "sheet": "lessons/g2-solve-one-step-word-problems-using-bar-models/sheet.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #17",
+   "ccss": "2.OA.A.1"
+  },
+  {
+   "id": "G2_Two_step_word_problems",
+   "grade": "G2",
+   "title": "Solve two-step word problems identifying both operations",
+   "path": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+   "sheet": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #18",
+   "ccss": "2.OA.A.1"
   },
   {
    "id": "G2_The_3_times_table",
