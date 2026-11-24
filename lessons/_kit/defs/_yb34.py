@@ -450,3 +450,26 @@ def hstack(*pics, gap=30):
 
 def vstack(*pics, gap=12):
     return svg.stack(*pics, gap=gap)
+
+
+def field_line(lo, hi, a, b, step=10, unit="m", W=380, fs=26, show_b=True):
+    """a running track as a number line (lo to hi in meters): a green START flag at a, a red STOP flag at b, and a
+    dashed bracket with a red ? over the distance run (the unknown change)."""
+    x0, x1 = 24, W - 24
+    sc = (x1 - x0) / (hi - lo)
+    X = lambda v: x0 + (v - lo) * sc
+    y = 112
+    s = f'<rect x="{x0-10}" y="{y-16}" width="{x1-x0+20}" height="32" fill="#cfe8c4" stroke="none"/>'
+    s += f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+    v = lo
+    while v <= hi:
+        s += f'<line x1="{X(v):.1f}" y1="{y-12}" x2="{X(v):.1f}" y2="{y+12}" stroke="{INK}" stroke-width="2.4"/>' + T(X(v), y + 38, f"{v}", fs)
+        v += step
+    for val, col, word, show in ((a, GRN, "start", True), (b, RED, "stop", show_b)):
+        xv = X(val)
+        s += (f'<line x1="{xv:.1f}" y1="{y}" x2="{xv:.1f}" y2="{y-58}" stroke="{col}" stroke-width="3"/>'
+              f'<path d="M{xv:.1f},{y-58} l28,8 l-28,8 Z" fill="{col}"/>'
+              f'<circle cx="{xv:.1f}" cy="{y}" r="7" fill="{col}"/>' + T(xv, y - 66, f"{word} {val if show else '?'}", fs - 2, "700", col))
+    s += (f'<path d="M{X(a):.1f},{y+50} L{X(a):.1f},{y+60} L{X(b):.1f},{y+60} L{X(b):.1f},{y+50}" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>'
+          + T((X(a) + X(b)) / 2, y + 86, "? m", fs + 2, "700", RED))
+    return svg._svg(W, y + 96, s)
