@@ -1,0 +1,166 @@
+"""G5 · Convert customary units of length (inches, feet, yards, miles). Custom CCSS lesson (5.MD.A.1), batch 5.
+No White Rose step. Sources: the CCSS standard (convert among different-sized standard measurement units within a
+given measurement system, e.g. 5 cm to 0.05 m, and use these conversions in multi-step, real-world problems), here for
+customary length: 12 inches = 1 foot, 3 feet = 1 yard, 36 inches = 1 yard, 5,280 feet = 1 mile, 1,760 yards = 1 mile.
+EE M.EE.5.MD.1.a (tell time to the half or quarter hour) has no length access point, so Tier 2 notes use the tables,
+the yard bar and real rulers. Pictures: conversion tables and a yard bar (3 feet, 36 inches), our own."""
+import svg
+from lessons import BOX, choices, _gd
+from defs._cc_b5 import (conv_table, yard_bar, frame, vis, finish, warm_guide, N, guide, learn_guide)
+
+CV = lambda n, each, unit: {"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": "?", "unit": unit, "answer": n * each}
+GP = lambda total, each, unit: {"k": "barmodel", "mode": "group", "total": total, "each": each, "groups": "?", "unit": unit, "answer": total // each}
+MC = lambda c: {"k": "multchart", "col": c}
+
+L = dict(
+    id="G5_Convert_customary_units_of_length", warm_h=30, check_h=46,
+    tools=["ruler", "barmodel", "multchart", "numberline"],
+    grade="Grade 5",
+    title="Convert customary units of length (inches, feet, yards, miles)",
+    ican="I can convert between inches, feet, yards and miles.",
+    ccss="5.MD.A.1",
+    wrm="Custom CCSS lesson · batch 5 · #6",
+    student_intro="In this lesson we will convert lengths between inches, feet, yards and miles.",
+    warm4=[
+        dict(q='<p class="big">8 × 12 =</p>', a="96", slide="8 × 12 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'<p class="big">3/4 of 20 = {BOX}</p>', a="15", slide="3/4 of 20 = ___", strand="Fractions", when="last month", calc=False),
+        dict(q='<p class="big">4.6 × 10 =</p>', a="46", slide="4.6 × 10 = ___", strand="Decimals", when="last term", calc=True),
+        dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(60)}</div>{frame(f"60° + {BOX}° = 90°")}', a="30°",
+             slide="Find the missing angle. 60° + ___° = 90°", strand="Angles", when="last term", calc=False),
+    ],
+    prereq=[
+        dict(q=f'Complete.<p class="big">1 foot = {BOX} inches</p>', a="12", slide="1 foot = ___ inches"),
+        dict(q=f'1 yard is how many feet? Circle.{choices([3, 12, 36])}', a="3", slide="1 yard = ___ feet: 3, 12 or 36?"),
+        dict(q='<p class="big">4 × 12 =</p>', a="48", slide="4 × 12 = ___", calc=True),
+    ],
+    intro=dict(
+        vocab=[("convert", "change to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
+        svg=yard_bar(1, inches=True),
+        rule="Big unit to small unit: multiply. Small unit to big unit: divide. 1 mile = 1,760 yards = 5,280 feet.",
+        stem="1 ___ = ___ ___. So ___ ___ = ___ ___.",
+    ),
+    ido=[
+        dict(prompt="Complete the table. Then complete the sentence.", svg=conv_table(["feet", "inches"], [[1, 12], [2, 24], [3, None]]),
+             work=frame(f'3 feet = {BOX} inches'), a="36"),
+        dict(prompt="Convert yards to feet.", svg=conv_table(["yards", "feet"], [[1, 3], [2, 6], [6, None]]), work=frame(f'6 yards = {BOX} feet'), a="18"),
+        dict(prompt="Convert inches to feet.", work=frame(f'48 inches = {BOX} feet'), a="4 (48 ÷ 12 = 4)"),
+    ],
+    wedo=[
+        dict(prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [5, None]]), work=frame(f'5 feet = {BOX} inches'), a="60"),
+        dict(prompt="Convert yards to feet.", work=frame(f'4 yards = {BOX} feet'), a="12"),
+        dict(prompt="1 mile = 5,280 feet. Convert miles to feet.", work=frame(f'2 miles = {BOX} feet'), a="10,560"),
+        dict(prompt="Convert feet to yards.", svg=yard_bar(3), work=frame(f'9 feet = {BOX} yards'), a="3"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),
+        dict(stars=1, prompt="Convert yards to feet.", svg=conv_table(["yards", "feet"], [[1, 3], [3, None]]), work=frame(f'3 yards = {BOX} feet'), a="9"),
+        dict(stars=1, prompt="Convert yards to inches.", svg=yard_bar(1, inches=True), work=frame(f'1 yard = {BOX} inches'), a="36"),
+        dict(stars=2, prompt="Convert inches to feet.", work=frame(f'72 inches = {BOX} feet'), a="6"),
+        dict(stars=2, prompt="Convert feet to yards.", work=frame(f'15 feet = {BOX} yards'), a="5"),
+        dict(stars=2, prompt="Compare. Circle >, < or =.", work='<p class="big">4 feet ○ 50 inches</p>' + choices(["<", ">", "="]), a="< (4 feet = 48 inches)"),
+        dict(stars=3, prompt="A rope is 7 yards long. Ali cuts off 5 feet. How many feet are left?", work=frame(f'{BOX} feet'),
+             a="16 feet (7 × 3 = 21, 21 − 5 = 16)"),
+        dict(stars=3, prompt="A track is 440 yards long. 1 mile = 1,760 yards. How many laps make 1 mile?", work=frame(f'{BOX} laps'), a="4 laps (1,760 ÷ 440 = 4)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Convert feet to inches.", work=frame(f'8 feet = {BOX} inches'), a="96"),
+        dict(wide=True, prompt="Convert feet to yards.", work=frame(f'24 feet = {BOX} yards'), a="8"),
+    ],
+)
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.A.1"
+L["guide_url"] = ""
+L["guide"] = guide(
+    one="To convert length, use the unit facts: a big unit to a small unit, multiply; a small unit to a big unit, divide.",
+    dnm="12 inches = 1 foot, 3 feet = 1 yard, 36 inches = 1 yard, 5,280 feet = 1 mile. Ask “Will the number get bigger or smaller?” before calculating.",
+    model="A conversion table (feet and inches) and the yard bar: 1 yard over 3 feet, with 12 inch marks in each foot.",
+    avoid="Multiplying both ways. Check: “More small units, fewer big units.”",
+    strands=["multiply facts", "fraction of an amount", "decimals", "angles"],
+    checks=["1 foot = 12 inches.", "1 yard = 3 feet.", "4 × 12 = 48."],
+    gate="if the unit facts are not known, give the fact card (12, 3, 36, 5,280) and practice with a real ruler and yardstick.",
+    vocab=[("convert", "change to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
+    words=["“Big unit to small unit: multiply.”", "“Small unit to big unit: divide.”", "“Will the number get bigger or smaller?”"],
+    routine="Say the unit fact. Decide: multiply or divide. Calculate. Check that the answer makes sense.",
+    route=["Table: feet to inches (× 12).", "Yards to feet (× 3).", "Inches to feet (÷ 12)."],
+    ido_watch=["<b>48 inches = 576 feet:</b> “Feet are bigger. Do we need more or fewer?”"],
+    talk="A says the unit fact, B says multiply or divide. Both check if the answer is bigger or smaller.",
+    wedo_watch=["<b>2 miles = 5,282 feet (adding):</b> “2 miles: 2 groups of 5,280.”"],
+    stuck="Give the fact card and the conversion table; students extend the table one row at a time.",
+    indep="Check every student's first ★ problem within 2 minutes. Fact cards and multiplication charts on the tables.",
+    skip="Protect: feet and inches, yards and feet both ways. Leave the miles laps problem (★★★) for later.",
+    exits=["8 feet = 96 inches. Shows: big to small, multiply.", "24 feet = 8 yards. Shows: small to big, divide."],
+    show="“A door is 7 feet tall. How many inches?” (84.) “Did the number get bigger or smaller? Why?”",
+    stems="“1 ___ = ___ ___. So ___ ___ = ___ ___.” “Feet are bigger, so I divide.”",
+    support="A fact card (12 inches = 1 foot, 3 feet = 1 yard, 36 inches = 1 yard, 5,280 feet = 1 mile), a ruler and a yardstick.",
+)
+L["warm_guide"] = warm_guide(["multiply facts", "fraction of an amount", "decimals", "angles"], "Give a multiplication chart for box 1 and a place value chart for box 3.")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will convert lengths between customary units.",
+    point="Big unit to small unit: multiply. Small unit to big unit: divide.",
+    ell="Pre-teach convert, foot, yard. Hold up a ruler (1 foot) and a yardstick. Frame: “1 yard = 3 feet.”",
+    student="“Big to small: multiply. Small to big: divide.” Choral, partner, alone.",
+    tier2="EE M.EE.5.MD.1.a has no length access point; use real objects: lay 3 rulers along a yardstick.",
+    watch="Multiplying for every problem. Response: “Bigger unit: fewer of them. Divide.”")
+
+finish(L, {
+    "prereq": [
+        N("We remember how many inches are in 1 foot.", "1 foot = 12 inches.", ["Show a foot ruler.", "Count the inches: 12."],
+          "Frame: “1 foot is 12 inches.”", "Use a real ruler.", "Writing 10. Response: “Count the inches on the ruler.”",
+          tools=[{"k": "ruler"}], stuck="Gate: give the fact card."),
+        N("We remember how many feet are in 1 yard.", "1 yard = 3 feet.", ["Lay 3 rulers on a yardstick.", "Circle 3."],
+          "Frame: “1 yard is 3 feet.”", "Put 3 rulers along a yardstick.", "Writing 12. Response: “That is inches in a foot.”"),
+        N("We multiply 4 by 12.", "× 12 fact.", ["4 × 10 = 40.", "4 × 2 = 8.", "40 + 8 = 48."],
+          "Frame: “4 times 12 is ___.”", "Multiplication chart, column 4.", "Writing 16 (4 × 4). Response: “4 groups of 12.”", tools=[MC(4)]),
+    ],
+    "ido": [
+        N("We convert 3 feet to inches with a table.", "Each foot adds 12 inches: × 12.", ["Read the table: 1 foot, 12 inches.", "3 feet: 3 × 12 = 36."],
+          "Point along each row. Frame: “3 feet = ___ inches.”", "Count on in 12s: 12, 24, 36.",
+          "Writing 15 (3 + 12). Response: “3 groups of 12.”", tools=[CV(3, 12, "inches")], say="“Big unit to small unit. Multiply or divide?”"),
+        N("We convert 6 yards to feet.", "1 yard = 3 feet: × 3.", ["Say: 1 yard = 3 feet.", "6 × 3 = 18."],
+          "Frame: “6 yards = ___ feet.”", "Count in 3s on fingers.", "Writing 2 (6 ÷ 3). Response: “Yards are big. More feet.”", tools=[CV(6, 3, "feet")]),
+        N("We convert 48 inches to feet.", "Small unit to big unit: ÷ 12.", ["Say: 12 inches = 1 foot.", "48 ÷ 12 = 4.", "Check: 4 × 12 = 48."],
+          "Frame: “Feet are bigger, so I divide.”", "Count in 12s to 48: 4 jumps.", "Writing 576 (48 × 12). Response: “More or fewer feet than inches?”",
+          tools=[GP(48, 12, "inches")], student="“Feet are bigger, so I divide. 48 inches = 4 feet.”"),
+    ],
+    "wedo": [
+        N("We convert 5 feet to inches.", "× 12.", ["5 × 12 = 60."], "Partners: “Big to small: multiply.”", "Count in 12s.",
+          "Writing 17. Response: “5 groups of 12.”", tools=[CV(5, 12, "inches")]),
+        N("We convert 4 yards to feet.", "× 3.", ["4 × 3 = 12."], "Frame: “4 yards = ___ feet.”", "Draw 4 yard bars, 3 feet each.",
+          "Writing 48 (× 12). Response: “Yards to feet: 3 feet in a yard.”", tools=[CV(4, 3, "feet")]),
+        N("We convert 2 miles to feet.", "1 mile = 5,280 feet: × 2.", ["Say: 1 mile = 5,280 feet.", "5,280 × 2 = 10,560."],
+          "Pre-teach mile: a long walk, about 20 minutes. Frame: “2 miles = ___ feet.”", "Double 5,280: 5,000 + 5,000, 280 + 280.",
+          "Writing 5,282. Response: “2 groups of 5,280.”", tools=[CV(2, 5280, "feet"), {"k": "column", "op": "x", "a": 5280, "b": 2}]),
+        N("We convert 9 feet to yards.", "Small to big: ÷ 3.", ["Say: 3 feet = 1 yard.", "9 ÷ 3 = 3."],
+          "Frame: “Yards are bigger, so I divide.”", "Use the yard bar: 3 feet in each yard.", "Writing 27. Response: “More or fewer yards?”",
+          tools=[GP(9, 3, "feet")]),
+    ],
+    "youdo": [
+        N("We convert 2 feet to inches.", "★ × 12.", ["2 × 12 = 24."], "Frame: “2 feet = ___ inches.”", "Count in 12s.",
+          "Writing 14 (2 + 12).", tell="“Use the table: add a row of 12.”", tools=[CV(2, 12, "inches")]),
+        N("We convert 3 yards to feet.", "★ × 3.", ["3 × 3 = 9."], "Frame: “3 yards = ___ feet.”", "Count in 3s.",
+          "Writing 1.", tell="“Big to small: multiply.”", tools=[CV(3, 3, "feet")]),
+        N("We convert 1 yard to inches.", "★ 3 feet × 12 = 36 inches.", ["1 yard = 3 feet.", "3 × 12 = 36."],
+          "Frame: “1 yard = ___ inches.”", "Count the inch marks in 3 feet in 12s.", "Writing 3 or 12.",
+          tell="“Look at the bar: 3 feet, 12 inches in each.”", tools=[CV(3, 12, "inches")]),
+        N("We convert 72 inches to feet.", "★★ ÷ 12.", ["12 inches = 1 foot.", "72 ÷ 12 = 6."], "Frame: “Feet are bigger, so I divide.”",
+          "Count in 12s to 72.", "Writing 864 (× 12). Response: “Fewer feet than inches.”", tell="“Small to big: divide.”", tools=[GP(72, 12, "inches")]),
+        N("We convert 15 feet to yards.", "★★ ÷ 3.", ["3 feet = 1 yard.", "15 ÷ 3 = 5."], "Frame: “15 feet = ___ yards.”",
+          "Draw 15 feet in groups of 3.", "Writing 45.", tell="“Will the number get bigger or smaller?”", tools=[GP(15, 3, "feet")]),
+        N("We compare 4 feet and 50 inches.", "★★ Convert first: 4 feet = 48 inches.", ["4 × 12 = 48 inches.", "48 is less than 50.", "Circle <."],
+          "Frame: “4 feet is ___ inches. ___ is less than 50.”", "Convert with the table.", "Circling > (4 feet sounds big). Response: “Use the same unit.”",
+          tell="“Change to the same unit before you compare.”", tools=[CV(4, 12, "inches")]),
+        N("We find how many feet of rope are left.", "★★★ Convert, then subtract.", ["Step 1: 7 yards = 7 × 3 = 21 feet.", "Step 2: 21 − 5 = 16 feet."],
+          "Pre-teach “cuts off”. Frame: “First I convert. Then I subtract.”", "Draw 7 yard bars, cross out 5 feet.",
+          "7 − 5 = 2. Response: “Yards and feet: make the units the same.”", tell="“Look out: two units. Convert first.”", tools=[CV(7, 3, "feet")]),
+        N("We find how many laps make 1 mile.", "★★★ 1,760 ÷ 440 = 4.", ["1 mile = 1,760 yards.", "Count in 440s: 440, 880, 1,320, 1,760.", "4 laps."],
+          "Pre-teach “lap” = once around the track. Frame: “___ laps make 1 mile.”", "Count on in 440s on a number line.",
+          "Multiplying 1,760 × 440. Response: “How many 440s fit in 1,760?”", tell="“Count how many 440s make 1,760.”",
+          tools=[GP(1760, 440, "yards"), {"k": "numberline", "from": 0, "to": 1760, "step": 440, "labels": "all"}]),
+    ],
+    "exit": [
+        N("We convert 8 feet to inches.", "Big to small: × 12.", ["8 × 12 = 96."], "Remind once: “Big to small?”", "Allow the fact card.",
+          "Writing 20 (8 + 12). Note who adds.", reveals="Multiplies for big to small."),
+        N("We convert 24 feet to yards.", "Small to big: ÷ 3.", ["24 ÷ 3 = 8."], "Read the problem aloud once.", "Allow the fact card.",
+          "Writing 72. Note who multiplies both ways.", reveals="Divides for small to big."),
+    ],
+})

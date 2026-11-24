@@ -1,0 +1,193 @@
+"""G4 · Measurement word problems: distance, time, mass, money and capacity. Custom CCSS lesson (4.MD.A.2), batch 5.
+No White Rose step. Sources: the CCSS standard (use the four operations to solve word problems involving distances,
+intervals of time, liquid volumes, masses of objects and money, including simple fractions or decimals; represent
+measurement quantities with diagrams such as number lines with a measurement scale) and its EE M.EE.4.MD.2 (tell time,
+solve problems with elapsed time to the hour) for the Tier 2 notes. Money is Qatari (Tim, 24 Nov): from Grade 3 riyals
+with dirhams written "QR 4.50". Pictures: bar models, open time number lines, a measuring jug and price tags, our own."""
+from lessons import BOX, choices, _gd
+from defs._cc_b5 import (open_line, tag, jug, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide, hstack)
+from defs._g2_w09 import bm as _bm
+from defs._cc_b5 import vstack
+from svg import clock as svg_clock
+
+
+def bm(whole, parts, widths=None, W=330, h=66):
+    return _bm(whole, parts, widths=widths, W=W, h=h)
+
+PW = lambda whole, parts, unit, ans: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": unit, "answer": ans}
+EQ = lambda g, e, unit: {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": "?", "unit": unit, "answer": g * e}
+GP = lambda t, e, unit: {"k": "barmodel", "mode": "group", "total": t, "each": e, "groups": "?", "unit": unit, "answer": t // e}
+CL = lambda a, b: {"k": "clock", "time": a, "to": b}
+MON = lambda price: {"k": "coins", "bills": [1, 5, 10], "coins": [50, 25], "price": price}
+
+L = dict(
+    id="G4_Measurement_word_problems", warm_h=30, check_h=46,
+    tools=["barmodel", "numberline", "clock", "coins"],
+    grade="Grade 4",
+    title="Measurement word problems: distance, time, mass, money and capacity",
+    ican="I can solve word problems about distance, time, mass, money and capacity.",
+    ccss="4.MD.A.2",
+    wrm="Custom CCSS lesson · batch 5 · #8",
+    student_intro="In this lesson we will solve word problems about measures. We will draw a bar model or a number line.",
+    warm4=[
+        dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'<p class="big">2/8 + 5/8 = {BOX}</p>', a="7/8", slide="2/8 + 5/8 = ___", strand="Fractions", when="last term", calc=False),
+        dict(q='<p class="big">1,000 − 365 =</p>', a="635", slide="1,000 − 365 = ___", strand="Subtract", when="last term", calc=True),
+        dict(q=f'Find the area.<div class="vis">{rect_sides("7 m", "4 m", W=210, H=110)}</div>{frame(f"{BOX} m²")}', a="28 m²",
+             slide="Find the area of a rectangle 7 m by 4 m.", strand="Area", when="last month", calc=False),
+    ],
+    prereq=[
+        dict(q=f'1 kg is how many grams? Circle.{choices([10, 100, "1,000"])}', a="1,000", slide="1 kg = ___ g: 10, 100 or 1,000?"),
+        dict(q=f'1 hour is how many minutes? Circle.{choices([10, 60, 100])}', a="60", slide="1 hour = ___ minutes: 10, 60 or 100?"),
+        dict(q='<p class="big">350 + 475 =</p>', a="825", slide="350 + 475 = ___", calc=True),
+    ],
+    intro=dict(
+        vocab=[("distance", "how far"), ("mass", "how heavy"), ("capacity", "how much a container can hold")],
+        svg=bm("?", [650, 650]),
+        rule="Read it twice. Draw a bar model or a number line. Choose +, −, × or ÷. Write the unit with the answer.",
+        stem="I know ___. I need to find ___. I will ___.",
+    ),
+    ido=[
+        dict(prompt="Omar walks 650 m to school. Then Omar walks 650 m home. How far does Omar walk?", svg=bm("?", [650, 650]),
+             work=frame(f'{BOX} m'), a="1,300 m"),
+        dict(prompt="A film starts at 4:15 p.m. It lasts 1 hour 30 minutes. When does it end?",
+             svg=open_line([("4:15", 0), ("5:15", 60), ("5:45", 90)], ["1 hour", "30 min"]), work=frame(f'{BOX} p.m.'), a="5:45 p.m."),
+        dict(prompt="A notebook costs QR 4.50. A pen costs QR 2.25. Find the total cost.", svg=vstack(tag("QR 4.50"), tag("QR 2.25")),
+             work=frame(f'QR {BOX}'), a="QR 6.75"),
+    ],
+    wedo=[
+        dict(prompt="A bag of flour is 2 kg. Sara uses 750 g. How much flour is left?", svg=bm("2,000 g", [750, "?"], widths=[750, 1250]),
+             work=frame(f'{BOX} g'), a="1,250 g (2 kg = 2,000 g)"),
+        dict(prompt="A jug holds 2 L of water. Each cup holds 250 mL. How many cups can you fill?", svg=bm("2 L = 2,000 mL", [250, "?"], widths=[2, 7]),
+             work=frame(f'{BOX} cups'), a="8 cups (2,000 ÷ 250 = 8)"),
+        dict(prompt="Ali has QR 10. Ali buys juice for QR 3.75. How much change does Ali get?", svg=bm("QR 10", ["QR 3.75", "?"], widths=[3.75, 6.25]),
+             work=frame(f'QR {BOX}'), a="QR 6.25"),
+        dict(prompt="Football practice is 45 minutes each day. How many minutes in 4 days?", svg=bm("?", [45, 45, 45, 45]),
+             work=frame(f'{BOX} minutes'), a="180 minutes (3 hours)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="A bus goes 25 km to the museum. Then it goes 25 km back. How far does it go?", svg=bm("?", [25, 25]),
+             work=frame(f'{BOX} km'), a="50 km"),
+        dict(stars=1, prompt="1 apple has a mass of 150 g. Find the mass of 4 apples.", svg=bm("?", [150, 150, 150, 150]),
+             work=frame(f'{BOX} g'), a="600 g"),
+        dict(stars=1, prompt="A bottle holds 1 L of water. Hana drinks 400 mL. How much water is left?", svg=bm("1,000 mL", [400, "?"], widths=[400, 600]),
+             work=frame(f'{BOX} mL'), a="600 mL (1 L = 1,000 mL)"),
+        dict(stars=2, prompt="Lunch starts at 11:40 a.m. It ends at 12:15 p.m. How long is lunch?",
+             svg=open_line([("11:40", 0), ("12:00", 20), ("12:15", 35)], [None, None]), work=frame(f'{BOX} minutes'), a="35 minutes (20 + 15)"),
+        dict(stars=2, prompt="1 notebook costs QR 2.50. Find the cost of 3 notebooks.", svg=tag("QR 2.50"), work=frame(f'QR {BOX}'), a="QR 7.50"),
+        dict(stars=2, prompt="A path is 3/4 km long. Kareem runs the path 2 times. How far does Kareem run?", svg=bm("?", ["3/4 km", "3/4 km"], widths=[1, 1]),
+             work=frame(f'{BOX} km'), a="6/4 km (1 2/4 km)"),
+        dict(stars=3, prompt="A cake needs 250 g of sugar. The cook has 1 kg of sugar. How many cakes can the cook make?",
+             work=frame(f'{BOX} cakes'), a="4 cakes (1,000 ÷ 250 = 4)"),
+        dict(stars=3, prompt="Omar has QR 20. Omar buys 2 books. Each book costs QR 6.50. How much change does Omar get?",
+             work=frame(f'QR {BOX}'), a="QR 7 (6.50 × 2 = 13, 20 − 13 = 7)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="A jug has 1 L of juice. 3 cups of 200 mL are poured. How much juice is left?",
+             svg=bm("1,000 mL", [200, 200, 200, "?"], widths=[200, 200, 200, 400]), work=frame(f'{BOX} mL'), a="400 mL (3 × 200 = 600, 1,000 − 600 = 400)"),
+        dict(wide=True, prompt="School starts at 7:15 a.m. Fatima arrives 20 minutes before school starts. When does Fatima arrive?",
+             svg=vstack(svg_clock(7, 15, r=95), open_line([("?", 0), ("7:15", 20)], [None], W=360)), work=frame(f'{BOX} a.m.'), a="6:55 a.m."),
+    ],
+)
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.2"
+L["guide_url"] = ""
+L["guide"] = guide(
+    one="Measurement word problems use the same plan every time: read, draw a bar model or a number line, choose the operation, answer with the unit.",
+    dnm="make the units match first (2 kg = 2,000 g; 1 L = 1,000 mL; 1 hour = 60 minutes). Time crosses the hour on a time number line.",
+    model="Bar models for distance, mass, capacity and money; an open time number line with jumps to the next hour.",
+    avoid="Subtracting times like whole numbers (12:15 − 11:40 = 75). Use the number line and jump to 12:00.",
+    strands=["multiply facts", "subtract", "area", "fractions"],
+    checks=["1 kg = 1,000 g.", "1 hour = 60 minutes.", "350 + 475 = 825."],
+    gate="if the unit facts are not known, give the fact card (1 kg = 1,000 g, 1 L = 1,000 mL, 1 hour = 60 minutes) on the table.",
+    vocab=[("distance", "how far"), ("mass", "how heavy"), ("capacity", "how much a container can hold")],
+    words=["“What do we know? What do we need to find?”", "“Draw it. Which operation?”", "“What is the unit in the answer?”"],
+    routine="Read it twice. Underline the numbers and the question. Draw. Choose the operation. Write the answer with the unit.",
+    route=["Distance: 650 m + 650 m.", "Time: jump 1 hour, then 30 minutes.", "Money: QR 4.50 + QR 2.25."],
+    ido_watch=["<b>Answer with no unit:</b> “1,300 what? Meters.”", "<b>4:15 + 1:30 = 5:45 done as 415 + 130:</b> use the number line."],
+    talk="A says what we know, B says what we need to find. Together choose the operation and draw.",
+    wedo_watch=["<b>2 − 750:</b> “Change 2 kg to grams first.”", "<b>Change as QR 13.75 (adding):</b> “Change is money back: subtract.”"],
+    stuck="Give the bar model already drawn; students write the numbers in and choose the operation.",
+    indep="Check every student's first ★ problem within 2 minutes. Fact cards, play money (QR notes, dh coins) and clocks on the tables.",
+    skip="Protect: the plan (read, draw, choose, unit) on one-step problems. Leave the ★★★ two-step problems for later.",
+    exits=["1,000 − 3 × 200 = 400 mL. Shows: two steps with capacity.", "7:15 back 20 minutes = 6:55 a.m. Shows: time across the hour."],
+    show="“A box has a mass of 3 kg. Another box is 1,500 g. Find the total mass in grams.” (4,500 g.)",
+    stems="“I know ___. I need to find ___. I will ___.” “The answer is ___ (unit).”",
+    support="Fact card, bar model frames, a time number line, play money (QR notes, dh coins), a measuring jug.",
+)
+L["warm_guide"] = warm_guide(["multiply facts", "subtract", "area", "fractions"], "Give a multiplication chart for box 1 and grid paper for box 2.")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will solve word problems about measures.",
+    point="Read, draw, choose the operation, answer with the unit.",
+    ell="Pre-teach distance, mass, capacity with objects: a ruler, a bag, a jug. Frame: “I know ___. I need to find ___.”",
+    student="“I know ___. I need to find ___. I will ___.” Choral, partner, alone.",
+    tier2="EE M.EE.4.MD.2 (tell time, elapsed time to the hour): start time problems with whole hours on a real clock.",
+    watch="Choosing the operation from one key word only. Response: “Draw it first. Then choose.”")
+
+finish(L, {
+    "prereq": [
+        N("We remember 1 kg in grams.", "1 kg = 1,000 g.", ["Say: 1 kg = 1,000 g.", "Circle 1,000."], "Frame: “1 kilogram is 1,000 grams.”",
+          "Hold a 1 kg bag.", "Writing 100. Response: “Kilo means 1,000.”", stuck="Gate: give the fact card."),
+        N("We remember 1 hour in minutes.", "1 hour = 60 minutes.", ["Count the minutes around a clock: 60.", "Circle 60."],
+          "Frame: “1 hour is 60 minutes.”", "Use a clock: count in 5s around it.", "Writing 100. Response: “Count around the clock.”", tools=[CL("3:00", "4:00")]),
+        N("We add 350 and 475.", "Column addition with exchanges.", ["Ones: 0 + 5 = 5.", "Tens: 5 + 7 = 12, exchange.", "Hundreds: 3 + 4 + 1 = 8."],
+          "Frame: “350 plus 475 is ___.”", "Place value counters.", "Writing 725 (no exchange). Response: “12 tens: exchange 10 tens for 1 hundred.”",
+          tools=[{"k": "column", "op": "+", "a": 350, "b": 475}]),
+    ],
+    "ido": [
+        N("We find how far Omar walks.", "Two parts: add.", ["Draw the bar: 650 and 650.", "650 + 650 = 1,300.", "Write 1,300 m."],
+          "Pre-teach “to school” and “home” with gestures. Frame: “Omar walks ___ m.”", "Double 650: 600 + 600 and 50 + 50.",
+          "Writing 1,300 with no unit. Response: “1,300 what?”", tools=[PW("?", [650, 650], "m", 1300)], say="“What do we know? What do we need?”"),
+        N("We find when the film ends.", "Jump 1 hour, then 30 minutes.", ["Start at 4:15.", "Jump 1 hour: 5:15.", "Jump 30 minutes: 5:45 p.m."],
+          "Pre-teach “lasts”. Frame: “The film ends at ___.”", "Use a real clock and move the hands.", "Writing 4:45 (only 30 minutes). Response: “1 hour AND 30 minutes.”",
+          tools=[CL("4:15", "5:45"), {"k": "numberline", "from": 0, "to": 90, "open": True, "jumps": [[0, 60, "1 hour"], [60, 90, "30 min"]]}]),
+        N("We find the total cost.", "Add riyals and dirhams.", ["Add the riyals: 4 + 2 = 6.", "Add the dirhams: 0.50 + 0.25 = 0.75.", "Total: QR 6.75."],
+          "Pre-teach “costs” and “total”. Frame: “The total is QR ___.”", "Play money: QR notes and dh coins.", "Writing QR 6.57. Response: “Line up the decimal points.”",
+          tools=[MON("QR 6.75"), {"k": "column", "op": "+", "a": "4.50", "b": "2.25"}], student="“The total is QR 6.75.”"),
+    ],
+    "wedo": [
+        N("We find how much flour is left.", "Make the units match: 2 kg = 2,000 g.", ["2 kg = 2,000 g.", "2,000 − 750 = 1,250.", "Write 1,250 g."],
+          "Partners: “First I change kg to g.”", "Use the fact card.", "2 − 750 or 750 − 2. Response: “Change 2 kg to grams first.”",
+          tools=[PW(2000, [750, "?"], "g", 1250)]),
+        N("We find how many cups of 250 mL in 2 L.", "Make the units match, then divide.", ["2 L = 2,000 mL.", "How many 250s in 2,000?", "4 in 1 L, so 8 in 2 L."],
+          "Pre-teach “holds” and “fill”. Frame: “I can fill ___ cups.”", "Count in 250s: 250, 500, 750, 1,000.", "Writing 4 (only 1 L). Response: “The jug holds 2 L.”",
+          tools=[GP(2000, 250, "mL")]),
+        N("We find Ali's change.", "Change: subtract.", ["Change is money back.", "10.00 − 3.75 = 6.25.", "Write QR 6.25."],
+          "Pre-teach “change” = money back. Frame: “Ali gets QR ___ change.”", "Count up with play money: 3.75 to 4, then to 10.",
+          "Adding: QR 13.75. Response: “Does Ali get more money than QR 10?”", tools=[MON("QR 3.75"), PW(10, [3.75, "?"], "QR", 6.25)]),
+        N("We find the minutes in 4 days of practice.", "Equal groups: multiply.", ["45 × 4 = 180.", "180 minutes = 3 hours."],
+          "Frame: “4 days of 45 minutes is ___ minutes.”", "Double 45 twice: 90, 180.", "Writing 49 (45 + 4). Response: “4 groups of 45.”",
+          tools=[EQ(4, 45, "minutes")]),
+    ],
+    "youdo": [
+        N("We find how far the bus goes.", "★ Two parts: add.", ["25 + 25 = 50.", "Write 50 km."], "Frame: “The bus goes ___ km.”", "Use the bar.",
+          "Writing 25 (one way).", tell="“There and back: two parts. Write km.”", tools=[PW("?", [25, 25], "km", 50)]),
+        N("We find the mass of 4 apples.", "★ Equal groups: multiply.", ["150 × 4 = 600.", "Write 600 g."], "Frame: “4 apples are ___ g.”",
+          "Double 150 twice: 300, 600.", "Writing 154.", tell="“4 apples, all the same: multiply.”", tools=[EQ(4, 150, "g")]),
+        N("We find how much water is left.", "★ 1 L = 1,000 mL, then subtract.", ["1 L = 1,000 mL.", "1,000 − 400 = 600 mL."],
+          "Pre-teach “drinks” and “left”. Frame: “___ mL is left.”", "Use the jug picture from We Do.", "1 − 400. Response: “Change 1 L to mL.”",
+          tell="“Look out: L and mL. Make them match.”", tools=[PW(1000, [400, "?"], "mL", 600)]),
+        N("We find how long lunch is.", "★★ Jump to 12:00, then on.", ["11:40 to 12:00: 20 minutes.", "12:00 to 12:15: 15 minutes.", "20 + 15 = 35 minutes."],
+          "Frame: “Lunch is ___ minutes long.”", "Use a real clock.", "1,215 − 1,140 = 75. Response: “Jump to 12:00 first.”",
+          tell="“Jump to the next hour first.”", tools=[CL("11:40", "12:15")]),
+        N("We find the cost of 3 notebooks.", "★★ Equal groups: multiply.", ["2.50 × 3 = 7.50.", "Write QR 7.50."], "Frame: “3 notebooks cost QR ___.”",
+          "Play money: 3 groups of QR 2 and 50 dh.", "Writing QR 6.150. Response: “150 dirhams is QR 1.50.”", tell="“Add 3 groups, or multiply by 3.”",
+          tools=[MON("QR 7.50"), EQ(3, 2.5, "QR")]),
+        N("We find how far Kareem runs.", "★★ 2 × 3/4 = 6/4.", ["3/4 + 3/4 = 6/4.", "6/4 = 1 2/4 km."], "Frame: “Kareem runs ___ km.”",
+          "Fraction bars: two 3/4 bars.", "Writing 6/8. Response: “The denominator stays 4.”", tell="“2 times: add 3/4 two times.”",
+          tools=[{"k": "fractionbar", "den": 4, "shaded": 6, "bars": 2}]),
+        N("We find how many cakes the cook can make.", "★★★ 1 kg = 1,000 g, then divide.", ["1 kg = 1,000 g.", "1,000 ÷ 250 = 4."],
+          "Frame: “The cook can make ___ cakes.”", "Count in 250s to 1,000.", "Writing 250. Response: “How many 250s in 1,000?”",
+          tell="“Make the units match first.”", tools=[GP(1000, 250, "g")]),
+        N("We find Omar's change.", "★★★ Two steps: multiply, then subtract.", ["Step 1: 6.50 × 2 = 13.", "Step 2: 20 − 13 = 7.", "Write QR 7."],
+          "Frame: “First I find the cost. Then I find the change.”", "Play money: 2 groups of QR 6.50.", "20 − 6.50 = 13.50 (one book). Response: “Omar buys 2 books.”",
+          tell="“Two steps: cost first, then change.”", tools=[EQ(2, 6.5, "QR"), PW(20, [13, "?"], "QR", 7)]),
+    ],
+    "exit": [
+        N("We find how much juice is left.", "Two steps: multiply, then subtract.", ["3 × 200 = 600 mL.", "1,000 − 600 = 400 mL."],
+          "Remind once: make the units match.", "Allow the bar model.", "1,000 − 200 = 800 (one cup). Note who misses a step.",
+          reveals="Plans two steps with capacity."),
+        N("We find when Fatima arrives.", "Jump back 20 minutes across the hour.", ["7:15 back 15 minutes: 7:00.", "Back 5 more: 6:55."],
+          "Read the problem aloud once.", "Allow a real clock.", "Writing 7:35 (adding) or 6:95. Note who adds.", reveals="Counts back across the hour."),
+    ],
+})
