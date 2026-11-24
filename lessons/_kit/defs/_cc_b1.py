@@ -364,7 +364,7 @@ def pv_table(h=None, t=None, o=None, cw=110, hh=70, fs=40):
     for i, (hd, v) in enumerate(zip(heads, (h, t, o))):
         x = 4 + i * cw
         body += f'<rect x="{x}" y="4" width="{cw}" height="40" fill="{cols_[i]}" stroke="{INK}" stroke-width="2"/>'
-        body += f'<text x="{x+cw/2}" y="31" {_F} font-size="19" font-weight="700" text-anchor="middle">{hd}</text>'
+        body += f'<text x="{x+cw/2}" y="31" {_F} font-size="{min(19, cw / 5.4):.0f}" font-weight="700" text-anchor="middle">{hd}</text>'
         body += f'<rect x="{x}" y="44" width="{cw}" height="{hh}" fill="white" stroke="{INK}" stroke-width="2"/>'
         if v is None:
             body += f'<rect x="{x+cw/2-24}" y="52" width="48" height="{hh-16}" rx="5" fill="white" stroke="{INK}" stroke-width="2.4"/>'

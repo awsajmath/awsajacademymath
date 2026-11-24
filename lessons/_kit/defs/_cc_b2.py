@@ -191,10 +191,12 @@ def table(headers, rows, w=(150, 150), rh=50, fs=25, tall=False):
 
 
 # ---------------------------------------------------------------- line plots
-def line_plot(lo, hi, data=None, ppu=48, unit="inches", rows=5, blank=False, mark_q=None, title=None):
+def line_plot(lo, hi, data=None, ppu=48, unit="inches", rows=None, blank=False, mark_q=None, title=None):
     """a line plot from lo to hi (whole numbers). data: list of values (one X each) or None. blank: empty plot to fill
     (data-write). mark_q: a value whose column gets a red ? (count it). Label under the line: Length (unit)."""
     data = data or []
+    if rows is None:
+        rows = 4 if not data else max(2, max(data.count(v) for v in set(data))) + 0.6
     x0, xr = 30, 16
     xs_h = 26
     top = 8 + (24 if title else 0)

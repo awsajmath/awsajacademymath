@@ -78,7 +78,7 @@ L = dict(
 )
 
 finish(L, [
-    W4("Count the dots.", tf(7, s=70), "7", "Count the dots.", "Number", "fluency"),
+    W4("Count the counters.", tf(7, s=70), "7", "Count the counters.", "Number", "fluency"),
     W4("Circle the shape that rolls.", opts(solid("cube", 120, "blue"), solid("sphere", 120, "orange"), gap=50), "the sphere (the ball shape, on the right)",
        "Circle the shape that rolls.", "3-D shapes", "last week"),
 ], "In this lesson we will find patterns around us. We will say what comes next.")
@@ -90,7 +90,7 @@ L["guide"] = gdict(
     dnm="a pattern repeats. Busy is not always a pattern: ask “Does it repeat?”",
     model="Real fabric, floor tiles and wrapping paper: point to the part that repeats, then make it again with objects.",
     avoid="Staying on the slides only. Children must make a real pattern. Do not accept “it's a pattern” without finding the part that repeats.",
-    warm="2 boxes, 3 minutes. Read each box aloud. Review: count to 10 on a ten frame (fluency); the shape that rolls (3-D shapes).",
+    warm="2 boxes, 3 minutes. Read each box aloud. Review: count 7 counters on a ten frame (fluency); the shape that rolls (3-D shapes).",
     check=["Circle what comes next: red, blue, red, blue, red.", "Copy a bead pattern: yellow, green, green."],
     gate="children must copy and continue a repeating pattern (Step 6). If not, copy short bead patterns with loose parts first.",
     words=[("pattern", "a part that repeats again and again"), ("repeat", "it happens again"), ("notice", "look and see")],
@@ -108,7 +108,7 @@ L["guide"] = gdict(
     support="Give a short strip (red, yellow) to copy along the plate before free design.",
     resources="WRM Reception Spring Block 6 Step 7 slides and adult-led ideas (wrapping paper, fabrics, natural objects, a pattern round a plate). Materials: fabric and wrapping paper samples, paper plates, counters, beads, crayons, printing objects.",
 )
-L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each dot; roll a real ball and a real box.")
+L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; roll a real ball and a real box.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: pattern, repeat, notice.", point="A pattern has a part that repeats.",
                        ell="Pre-teach: pattern (point along a strip), repeat (clap, clap again), notice (point to your eyes).",
                        student="“This is a ___ pattern. ___ comes next.” Rehearse: choral, partner, on your own.",

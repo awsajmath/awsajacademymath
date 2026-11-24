@@ -60,7 +60,7 @@ L = dict(
              a="the breakfast bowl (on the right)"),
         dict(stars=2, prompt="Match each picture to day or night.", svg=match([act("bed", sky=False, s=100), act("school", sky=False, s=100)], [skycard(False, 72), skycard(True, 72)], gap=36, vgap=16),
              a="the bed to night (moon); the school to day (sun)"),
-        dict(stars=3, prompt="Draw what you do at night.", svg=_w(side(skycard(True, 100), drawbox(300, 170, write=False), gap=20)),
+        dict(stars=3, prompt="Draw what you do at night.", svg=_w(stack(skycard(True, 90), drawbox(320, 200, write=False), gap=14)),
              a="a night picture (sleeping, pajamas, a story)"),
     ],
     exit=[
@@ -70,7 +70,7 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
-    dict(q=f'Count the dots.{V(dice(4, s=130))}', a="4", slide="Count the dots.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Count each dot.{V(dice(4, s=130))}', a="4", slide="Count each dot.", strand="Number", when="fluency", calc=False),
     dict(q=f'Circle the square.{V(opts(shape("circle", 80), shape("tri", 80), shape("square", 80)))}', a="the square (on the right)",
          slide="Circle the square.", strand="Shapes", when="last week", calc=False),
 ]

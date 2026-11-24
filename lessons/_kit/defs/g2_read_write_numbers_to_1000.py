@@ -1,0 +1,180 @@
+"""Grade 2 · Read and write numbers to 1,000 in words, numerals and expanded form.
+Custom CCSS lesson #1 (2.NBT.A.3: read and write numbers to 1000 using base-ten numerals, number names and expanded
+form). No White Rose step exists. Sources: the CCSS standard and its Essential Element from the site data,
+EE.2.NBT.3 (identify numerals 1 to 30), used for the Tier 2 access notes. Pictures are our own: base-ten blocks and a
+hundreds / tens / ones chart; word lines for number names."""
+import svg
+from lessons import _gd, lines, coins_svg
+from defs._cc_b1 import w4, pv_table, b10, tiles, rect, fr, frs, choices, vis, big, words, expanded
+
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+EXP = fr("{S} + {S} + {S}")
+EXP2 = fr("{S} + {S}")
+NUM = fr("{B}")
+WORDS = lines(1)
+
+
+def PV(n, show="hidden"):
+    return {"k": "pvchart", "digits": n, "show": show}
+
+
+BUN = lambda h, t, o: {"k": "pvchart", "digits": h * 100 + t * 10 + o, "show": "hidden"}
+W4, WARM = w4([
+    dict(q=big("8 + 7 = {B}"), a="15", slide="8 + 7 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'Circle the shape cut into 2 <b>equal</b> parts.{vis(svg.side_by_side(tiles([(rect(0, 0, 1, 1), "blue"), (rect(1, 0, 1, 1), "blue")], cell=34), tiles([(rect(0, 0, 0.6, 1), "blue"), (rect(0.6, 0, 1.4, 1), "blue")], cell=34), gap=30))}',
+         a="the first shape", slide="Circle the shape cut into 2 equal parts.", strand="Fractions", when="last term"),
+    dict(q=f'Count the money.{vis(coins_svg([10, 10, 5]))}<p class="big"><span class="box sm"></span> dirhams</p>', a="25 dirhams", slide="10 dh, 10 dh and 5 dh. How many dirhams?", strand="Money", when="last term"),
+    dict(q=big("56 − 23 = {B}"), a="33", slide="56 − 23 = ___", strand="Subtract", when="last term", calc=True),
+])
+
+L = dict(
+    id="G2_Read_write_numbers_to_1000", warm_h=30, check_h=46,
+    tools=["pvchart", "flat", "rod", "cube", "hundred"],
+    grade="Grade 2",
+    title="Read and write numbers to 1,000 in words, numerals and expanded form",
+    ican="I can read and write numbers to 1,000 in numerals, words and expanded form.",
+    ccss="2.NBT.A.3",
+    wrm="Custom CCSS lesson · #1",
+    warm_domains=["Add facts", "Fractions", "Money", "Subtract"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Count. How many?{vis(svg.base10(3, 6, s=10))}{big("{B}")}', a="36", slide="3 tens and 6 ones. How many?"),
+        dict(q=big("100 = {B} tens"), a="10", slide="100 = ___ tens"),
+        dict(q=f'Write the number.{vis(pv_table(3, 4, 2, cw=80, hh=50, fs=30))}{big("{B}")}', a="342", slide="3 hundreds, 4 tens, 2 ones. Write the number."),
+    ],
+    intro=dict(
+        vocab=[("numeral", "a number in digits: 345"), ("number word", "three hundred forty-five"), ("expanded form", "300 + 40 + 5")],
+        svg=svg.side_by_side(b10(3, 4, 5, s=8), pv_table(3, 4, 5, cw=90, hh=56, fs=34), gap=30),
+        rule="Read the hundreds first, then the tens and ones. A 0 means none: 405 = 400 + 5.",
+        stem="___ hundreds, ___ tens and ___ ones is ___.",
+    ),
+    ido=[
+        dict(prompt="1. Write the numeral. 2. Write it in expanded form.", svg=b10(2, 4, 6, s=8), work=NUM + EXP, a="246 · 200 + 40 + 6",
+             notes="DO: Count the flats: 100, 200. The rods: 210, 220, 230, 240. The cubes: 241 ... 246. SAY: “2 hundreds, 4 tens and 6 ones is 246.” Then: “246 = 200 + 40 + 6.”"),
+        dict(prompt="Write 317 in words.", svg=pv_table(3, 1, 7, cw=90, hh=56, fs=34), work=WORDS, a="three hundred seventeen",
+             notes="THINK ALOUD: “3 hundreds: three hundred. 1 ten and 7 ones is a teen number: seventeen.” Write: three hundred seventeen. No “and”."),
+        dict(prompt="1. Write the numeral. 2. Write it in expanded form.", svg=pv_table(5, 0, 8, cw=90, hh=56, fs=34), work=NUM + EXP2, a="508 · 500 + 8",
+             notes="ASK: “How many tens?” (0.) SAY: “0 holds the tens place. In expanded form we skip it: 500 + 8.” Read it: five hundred eight."),
+    ],
+    wedo=[
+        dict(prompt="Write the numeral for four hundred twenty-three.", work=NUM, a="423",
+             notes="Partners: A reads the words, B builds it with blocks. ASK: “How many hundreds? Tens? Ones?”"),
+        dict(prompt="Write 762 in expanded form.", svg=b10(7, 6, 2, s=6), work=EXP, a="700 + 60 + 2",
+             notes="ASK: “What is the 7 worth?” (700.) “The 6?” (60.) Point to each digit."),
+        dict(prompt="Write the numeral for 600 + 5.", work=NUM, a="605",
+             notes="ASK: “How many tens?” (0.) Write 0 in the tens place. Watch for 65."),
+        dict(prompt="Circle the numeral for six hundred fifty.", work=choices([615, 650, 6050]), a="650",
+             notes="ASK: “Fifty is 5 tens.” Check each choice: 615 is six hundred fifteen."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the numeral.", svg=pv_table(1, 5, 3, cw=90, hh=56, fs=34), work=NUM, a="153"),
+        dict(stars=1, prompt="Write 482 in expanded form.", work=EXP, a="400 + 80 + 2"),
+        dict(stars=1, prompt="Write the numeral for two hundred thirty-nine.", work=NUM, a="239"),
+        dict(stars=2, prompt="Write 560 in words.", work=WORDS, a="five hundred sixty"),
+        dict(stars=2, prompt="Write the numeral for 40 + 7 + 900.", work=NUM, a="947"),
+        dict(stars=2, prompt="Write 805 in expanded form.", work=EXP2, a="800 + 5"),
+        dict(stars=3, prompt="Tiny writes three hundred four as 3004. True or false?", work=TF + fr("three hundred four = {B}"), a="False. Three hundred four is 304."),
+        dict(stars=3, prompt="Circle the 2 that are the same as 470.", work=choices(["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"]),
+             a="400 + 70 and four hundred seventy"),
+    ],
+    exit=[
+        dict(wide=True, prompt="1. Write 359 in expanded form. 2. Write it in words.", work=EXP + WORDS, a="300 + 50 + 9 · three hundred fifty-nine"),
+        dict(wide=True, prompt="Write the numeral for six hundred two.", work=NUM, a="602"),
+    ],
+)
+L["student_intro"] = "In this lesson we will read and write numbers to 1,000 in numerals, words and expanded form."
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.NBT.A.3"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>One number, three ways: numeral (345), number word (three hundred forty-five) and expanded form (300 + 40 + 5): “___ hundreds, ___ tens and ___ ones is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> 0 holds a place (305, not 35). Teen words (seventeen) cover the tens and ones together. No “and” in the word name.</div>
+<h4>Key model</h4><p>Base-ten blocks and a hundreds / tens / ones chart; a word card for each number word (one to nineteen, twenty to ninety, hundred).</p>
+<h4>Avoid</h4><p>Comparing and ordering (next lesson). Numbers past 1,000.</p>
+<h4>Standard and EE</h4><p>2.NBT.A.3. EE.2.NBT.3: identify numerals 1 to 30.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, fractions, money, subtract.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Tens and ones to 100.</li><li>100 = 10 tens.</li><li>Hundreds, tens and ones to a numeral.</li></ul>
+<div class="dnm"><b>Gate:</b> if 2-digit place value is shaky (36 = 3 tens and 6 ones), build 2-digit numbers with rods and cubes first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numeral</b> = a number in digits: 345</li><li><b>number word</b> = three hundred forty-five</li><li><b>expanded form</b> = 300 + 40 + 5</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the 4 worth?”</li><li>“How many hundreds? Tens? Ones?”</li><li>“Is there a 0? It holds the place.”</li></ul>
+<h4>Routine</h4><p>Build it, say it, write it three ways. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Blocks to numeral to expanded form.</li><li>Numeral to words, with a teen.</li><li>A 0 in the tens: numeral and expanded form.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writes 50080 for 500 + 80:</b> “3 places only: hundreds, tens, ones.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A says a number word. B writes the numeral and the expanded form. Swap.</p>
+<h4>Watch for</h4><ul><li><b>65 for 600 + 5:</b> “How many tens? Write 0.”</li><li><b>Fifteen for fifty:</b> stretch the ending: fif-TY is 5 tens.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-ten blocks, a place value chart and word cards on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: numerals and expanded form. Leave word writing to the word cards (copy the words) if writing is slow.</p>""",
+    "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>300 + 50 + 9 and three hundred fifty-nine. Shows: expanded form and words.</li><li>602. Shows: a 0 holds the tens place.</li></ul>
+<h4>Show call</h4><p>Show “seven hundred twelve = 70012”. “Is it right? How do you know?” (No: 712, three digits.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ hundreds, ___ tens and ___ ones is ___.” “The ___ is worth ___.”</p><h4>Support</h4><p>Base-ten blocks, a place value chart, number word cards. EE access: read and match numerals 1 to 30 first.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: make 10 (8 + 2 + 5); fold a paper strip in half; count the coins in 10s then 5; subtract tens, then ones.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count tens and ones.", steps=["Count the rods in tens: 10, 20, 30.", "Count on the cubes: 31 ... 36.", "Write 36."], tools=[PV(36)],
+        point="2-digit place value.", say="“Tens first, then ones.”", ell="Frame: “3 tens and 6 ones is 36.”", tier2="EE access: read and match numerals to 30 first.",
+        watch="Writing 9 (counts pieces). Response: “A rod is 10.”", stuck="Gate: build 2-digit numbers with rods and cubes first."),
+    _gd(intro="In this problem we find how many tens make 100.", steps=["Count in tens to 100.", "Count the tens: 10."], tools=[{"k": "hundred", "end": 100, "multiples": 10}],
+        point="100 = 10 tens.", say="“Count in tens to 100.”", ell="Choral count in tens.", tier2="Lay 10 rods on a flat.", watch="Writing 100. Response: “How many rods?”"),
+    _gd(intro="In this problem we write the number from the chart.", steps=["Hundreds: 3.", "Tens: 4.", "Ones: 2.", "Write 342."], tools=[PV(342)],
+        point="Hundreds, tens and ones.", say="“Read the chart from the left.”", ell="Frame: “3 hundreds, 4 tens, 2 ones is 342.”", tier2="Build it with blocks.", watch="Writing 243. Response: “Hundreds first.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: numeral, number word and expanded form.", point="One number, three ways.",
+                       ell="Pre-teach 3 words: numeral, number word, expanded form. Hold up 3 cards for 345 and point as you name each.",
+                       student="“___ hundreds, ___ tens and ___ ones is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access: read numerals 1 to 30 on cards; build each number with blocks before writing.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we write a number from blocks.", steps=["Count the flats: 200.", "Count on the rods: 240.", "Count on the cubes: 246.", "Write 246 and 200 + 40 + 6."],
+        tools=[PV(246)], point="Blocks to numeral to expanded form.", say="“Hundreds, then tens, then ones.”", student="“2 hundreds, 4 tens and 6 ones is 246.”",
+        ell="Point to each block type as you name it.", tier2="Build it with real blocks.", watch="Writing 2 + 4 + 6. Response: “The 2 is worth 200.”"),
+    _gd(intro="In this problem we write 317 in words.", steps=["3 hundreds: three hundred.", "17 is a teen: seventeen.", "Write: three hundred seventeen."], tools=[PV(317, "number")],
+        point="Numeral to words, with a teen.", say="“1 ten and 7 ones is seventeen.”", student="“317 is three hundred seventeen.”", ell="Use word cards: three, hundred, seventeen.",
+        tier2="Copy the words from word cards.", watch="Writing “three hundred ten seven”. Response: “Teens are one word: seventeen.”"),
+    _gd(intro="In this problem the tens place is 0.", steps=["Hundreds: 5. Tens: 0. Ones: 8.", "Write 508.", "Expanded: 500 + 8."], tools=[PV(508)],
+        point="0 holds a place.", say="“How many tens? 0.”", student="“508 is 500 + 8.”", ell="Frame: “There are 0 tens.”", tier2="Build it: no rods.",
+        watch="Writing 58. Response: “Where are the hundreds? 3 places.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we write a numeral from words.", steps=["four hundred: 4 hundreds.", "twenty-three: 2 tens and 3 ones.", "Write 423."], tools=[PV(423)],
+        point="Words to numeral.", say="“How many hundreds? Tens? Ones?”", student="“Four hundred twenty-three is 423.”", ell="Read the words together.", tier2="Build it with blocks.",
+        watch="Writing 40023. Response: “Only 3 places.”"),
+    _gd(intro="In this problem we write 762 in expanded form.", steps=["7 is worth 700.", "6 is worth 60.", "2 is worth 2.", "Write 700 + 60 + 2."], tools=[PV(762)],
+        point="Numeral to expanded form.", say="“What is the 7 worth?”", student="“762 = 700 + 60 + 2.”", ell="Frame: “The 7 is worth 700.”", tier2="Use place value arrow cards.",
+        watch="Writing 7 + 6 + 2. Response: “What is each digit worth?”"),
+    _gd(intro="In this problem we write a numeral from 600 + 5.", steps=["6 hundreds.", "0 tens.", "5 ones: 605."], tools=[PV(605)],
+        point="Expanded form to numeral, with 0.", say="“How many tens?”", student="“600 + 5 is 605.”", ell="Frame: “There are 0 tens.”", tier2="Put 605 in a place value chart.",
+        watch="Writing 65. Response: “Write 0 in the tens place.”"),
+    _gd(intro="In this problem we find six hundred fifty.", steps=["six hundred: 6.", "fifty: 5 tens, 0 ones.", "Circle 650."], tools=[PV(650)],
+        point="Words to numeral.", say="“Fifty is 5 tens.”", student="“Six hundred fifty is 650.”", ell="Stretch: fif-TY.", tier2="Forced choice: 615 or 650.", watch="Circling 615. Response: “615 is six hundred fifteen.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we write the numeral from the chart.", steps=["Read the hundreds, tens, ones.", "Write 153."], tools=[PV(153)],
+        point="★ Chart to numeral.", tell="“Hundreds first.”", ell="Frame: “1 hundred, 5 tens, 3 ones is 153.”", tier2="Build it with blocks.", watch="Writing 351. Response: “Read from the left.”"),
+    _gd(intro="In this problem we write 482 in expanded form.", steps=["4 is worth 400.", "8 is worth 80.", "Write 400 + 80 + 2."], tools=[PV(482)],
+        point="★ Expanded form.", tell="“What is each digit worth?”", ell="Frame: “The 8 is worth 80.”", tier2="Use arrow cards.", watch="Writing 4 + 8 + 2. Response: “The 4 is in the hundreds.”"),
+    _gd(intro="In this problem we write a numeral from words.", steps=["two hundred: 2.", "thirty-nine: 3 tens, 9 ones.", "Write 239."], tools=[PV(239)],
+        point="★ Words to numeral.", tell="“Read the words in parts.”", ell="Read aloud first.", tier2="Use word cards and blocks.", watch="Writing 20039. Response: “3 places only.”"),
+    _gd(intro="In this problem we write 560 in words.", steps=["5 hundreds: five hundred.", "6 tens: sixty.", "0 ones: say nothing.", "Write: five hundred sixty."], tools=[PV(560, "number")],
+        point="★★ Numeral to words.", tell="“A 0 in the ones: we do not say it.”", ell="Give word cards: five, hundred, sixty.", tier2="Copy from word cards.",
+        watch="Writing “five hundred six”. Response: “6 tens is sixty.”"),
+    _gd(intro="In this problem the parts are in a new order.", steps=["Find the hundreds: 900.", "Tens: 40. Ones: 7.", "Write 947."], tools=[PV(947)],
+        point="★★ Expanded form in any order.", tell="“Find the hundreds first.”", ell="Frame: “900 + 40 + 7 is 947.”", tier2="Sort the parts on arrow cards.",
+        watch="Writing 479. Response: “Which part is hundreds?”"),
+    _gd(intro="In this problem we write 805 in expanded form.", steps=["8 is worth 800.", "0 tens: skip.", "Write 800 + 5."], tools=[PV(805)],
+        point="★★ Expanded form with 0.", tell="“We do not write + 0.”", ell="Frame: “There are 0 tens.”", tier2="Use arrow cards.", watch="Writing 800 + 50. Response: “The 5 is in the ones.”"),
+    _gd(intro="In this problem Tiny writes 3004 for three hundred four.", steps=["Three hundred: 3 in the hundreds.", "No tens: 0.", "Four: 4 ones. 304.", "Circle False."], tools=[PV(304)],
+        point="★★★ Spot Tiny's mistake.", tell="“How many places does a hundreds number have?”", ell="Frame: “Tiny is wrong. It is 304.”", tier2="Build it with blocks.",
+        watch="Circling True. Response: “3004 has 4 places. Too big.”", reveals="Writes numerals with 0 correctly. Skip if overloaded."),
+    _gd(intro="In this problem we find 2 ways to show 470.", steps=["470 = 400 + 70.", "Say it: four hundred seventy.", "Circle those 2."], tools=[PV(470)],
+        point="★★★ Same number, different forms.", tell="“Check what each digit is worth.”", ell="Read each choice aloud.", tier2="Build 470 with blocks.",
+        watch="Circling four hundred seven. Response: “Seventy is 7 tens.”", reveals="Links all three forms. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we write 359 two ways.", steps=["Expanded: 300 + 50 + 9.", "Words: three hundred fifty-nine."], tools=[PV(359)],
+        point="Expanded form and words.", reveals="300 + 50 + 9; three hundred fifty-nine.", ell="Read the prompt aloud.", tier2="Allow word cards.", watch="3 + 5 + 9. Note it for tomorrow."),
+    _gd(intro="In this problem we write six hundred two.", steps=["6 hundreds, 0 tens, 2 ones.", "Write 602."], tools=[PV(602)],
+        point="0 holds a place.", reveals="602.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="Writing 62 or 6002. Note it for tomorrow."),
+]): p["guide"] = g

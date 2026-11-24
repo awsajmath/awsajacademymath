@@ -16,6 +16,7 @@ from defs._k_addition import RED, YEL, GRN, ORG, K
 PUR, PNK, TEAL, NAVY = "#7b4bb7", "#e85d9a", "#1aa39a", "#2b3a8c"
 TEN, EXTRA = "#f2c300", "#3b5bdb"          # the full ten (yellow) and the extra ones (blue), as on the WRM slides
 GREY = "#9aa3ad"
+PAPER = "#fffdf6"      # off-white: cells children do not write in (the sheet sizes white cells as write-in boxes)
 V = lambda s: f'<div class="vis">{s}</div>'
 
 
@@ -78,7 +79,7 @@ def band(seq, n, s=80, gap=10, blanks=0, ring=False, bg="#fff7e0", q=False, writ
             k, c = seq[i % len(seq)]
             b += mot(k, cx, cy, s * 0.86, c)
         else:
-            b += mot("blank", cx, cy, s, None)
+            b += mot("blank", cx, cy, s, None).replace('fill="white"', f'fill="{PAPER}"' if q else 'fill="white"')
             if q:
                 b += f'<text x="{cx}" y="{cy+s*0.22}" {_F} font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
     if ring:
@@ -252,11 +253,11 @@ def ntrack(lo, hi, s=64, hide=(), ring=(), q=True, fill=None, write=False):
     for i, v in enumerate(range(lo, hi + 1)):
         x = 4 + i * s
         if v in hide:
-            b += f'<rect x="{x+3}" y="7" width="{s-6}" height="{s-6}" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+            b += f'<rect x="{x+3}" y="7" width="{s-6}" height="{s-6}" rx="8" fill="{PAPER if q else "white"}" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
             if q:
                 b += f'<text x="{x+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.56}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>'
             continue
-        f = (fill or {}).get(v, "white")
+        f = (fill or {}).get(v, PAPER)
         b += (f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="{f}" stroke="{INK}" stroke-width="2.6"/>'
               f'<text x="{x+s/2}" y="{4+s*0.72}" {_F} font-size="{s*0.52}" font-weight="700" text-anchor="middle">{v}</text>')
         if v in ring:
@@ -279,7 +280,7 @@ def chart(lo, hi, per=10, s=54, hide=(), fill=None, write=False):
         if v in hide:
             b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" rx="6" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
             continue
-        f = (fill or {}).get(v, "white")
+        f = (fill or {}).get(v, PAPER)
         b += (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{f}" stroke="{INK}" stroke-width="2"/>'
               f'<text x="{x+s/2}" y="{y+s*0.68}" {_F} font-size="{s*0.46}" font-weight="700" text-anchor="middle">{v}</text>')
     rows = (len(nums) + per - 1) // per
@@ -399,13 +400,13 @@ def net(kind, n, W=520, H=260, s=46, seed=7, cols=None):
 
 
 # ---------- add and take away ----------
-def tf(red=0, yel=0, out=0, s=66, c1=RED, c2=YEL, write=False):
+def tf(red=0, yel=0, out=0, s=66, c1=RED, c2=YEL, write=False, paper=None):
     """a ten frame filled five-wise: `red` counters, then `yel` counters in the second color, then `out` dashed
     empty rings (counters that were taken away)."""
     b = ""
     for i in range(10):
         x, y = 4 + (i % 5) * s, 4 + (i // 5) * s
-        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{paper or ("white" if write else PAPER)}" stroke="{INK}" stroke-width="2.6"/>'
         cx, cy = x + s / 2, y + s / 2
         if i < red:
             b += f'<circle cx="{cx}" cy="{cy}" r="{s*0.36}" fill="{c1}" stroke="{INK}" stroke-width="2"/>'
@@ -587,3 +588,56 @@ def darrow(w=50, h=70, col=INK):
     """an arrow pointing down."""
     return svg._svg(w, h, f'<line x1="{w/2}" y1="4" x2="{w/2}" y2="{h-18}" stroke="{col}" stroke-width="6"/>'
                           f'<polygon points="{w/2-14},{h-22} {w/2},{h-2} {w/2+14},{h-22}" fill="{col}"/>')
+
+
+def frames(n, s=60, gap=24, vertical=False, write=False):
+    """a teen number on two ten frames: a full ten (red) and n - 10 more (blue)."""
+    a, b = tf(10, s=s), tf(n - 10, s=s, c1=EXTRA)
+    out = stack(a, b, gap=gap) if vertical else side(a, b, gap=gap)
+    return _w(out) if write else out
+
+
+def empty_frames(s=60, gap=24, vertical=False, write=True):
+    out = stack(tf(0, s=s, paper="white"), tf(0, s=s, paper="white"), gap=gap) if vertical else side(tf(0, s=s, paper="white"), tf(0, s=s, paper="white"), gap=gap)
+    return _w(out) if write else out
+
+
+def blank_tower(n, s=26, flat=False):
+    """a tower of n white cubes to color."""
+    return tower(n, s=s, ten="white", extra="white", flat=flat)
+
+
+def color_tower(n, s=24, ten_rows=True):
+    """n white cubes to color, in rows of 10 (lying down): a first row of 10, then the rest."""
+    b = ""
+    for j in range(n):
+        x, y = 4 + (j % 10) * s, 4 + (j // 10) * (s + 14)
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2"/>'
+    rows = (n + 9) // 10
+    return svg._svg(10 * s + 8, rows * (s + 14) - 6, b)
+
+
+def jumble(ns, s=18, gap=26):
+    """cube towers standing in a jumbled order (no labels)."""
+    H = max(ns) * s
+    b = ""
+    for i, v in enumerate(ns):
+        x = 4 + i * (s + gap)
+        for j in range(v):
+            b += f'<rect x="{x}" y="{4+H-(j+1)*s}" width="{s}" height="{s}" fill="{TEN if j < 10 else EXTRA}" stroke="{INK}" stroke-width="1.6"/>'
+    return svg._svg(8 + len(ns) * (s + gap) - gap, H + 8, b)
+
+
+def stairs_color(lo, hi, gapv, s=20, gap=14):
+    """a staircase lo..hi where tower gapv is drawn as white cubes to color (labels under, ? under the gap)."""
+    out = stairs(lo, hi, s=s, gap=gap)
+    nums = list(range(lo, hi + 1))
+    tw = max(s + 12, 34)
+    i = nums.index(gapv)
+    x = 4 + i * (tw + gap)
+    H = hi * s
+    cover = f'<rect x="{x-2}" y="0" width="{tw+4}" height="{H+8}" fill="white"/>'
+    cubes = "".join(f'<rect x="{x+(tw-s)/2}" y="{4+H-(j+1)*s}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="1.6"/>' for j in range(gapv))
+    lab = (f'<rect x="{x}" y="{H+12}" width="{tw}" height="{tw*0.9}" rx="6" fill="#fdf3e3" stroke="{INK}" stroke-width="2"/>'
+           f'<text x="{x+tw/2}" y="{H+12+tw*0.66}" {_F} font-size="{tw*0.62}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+    return out.replace("</svg>", cover + cubes + lab + "</svg>")

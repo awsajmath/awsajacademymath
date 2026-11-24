@@ -445,16 +445,19 @@ def domino(a, b, s=90):
     return svg._svg(2 * s + 8, s + 8, body)
 
 
-def crossed(kind, n, out, s=64, gap=16, col=None):
-    """n pictures in a line, the last `out` crossed out (taken away)."""
+def crossed(kind, n, out, s=64, gap=16, col=None, per=None):
+    """n pictures in rows of `per` (default one line), the last `out` crossed out (taken away)."""
+    per = per or n
+    rows = (n + per - 1) // per
     body = ""
     for i in range(n):
-        cx = 4 + s / 2 + i * (s + gap)
-        body += pkpic(kind, cx, 4 + s / 2, s, col)
+        r, c = divmod(i, per)
+        cx, cy = 4 + s / 2 + c * (s + gap), 4 + s / 2 + r * (s + gap)
+        body += pkpic(kind, cx, cy, s, col)
         if i >= n - out:
-            body += (f'<line x1="{cx-s*0.45}" y1="{4+s*0.05}" x2="{cx+s*0.45}" y2="{4+s*0.95}" stroke="{RED}" stroke-width="5"/>'
-                     f'<line x1="{cx+s*0.45}" y1="{4+s*0.05}" x2="{cx-s*0.45}" y2="{4+s*0.95}" stroke="{RED}" stroke-width="5"/>')
-    return svg._svg(8 + n * (s + gap) - gap, s + 8, body)
+            body += (f'<line x1="{cx-s*0.45}" y1="{cy-s*0.45}" x2="{cx+s*0.45}" y2="{cy+s*0.45}" stroke="{RED}" stroke-width="5"/>'
+                     f'<line x1="{cx+s*0.45}" y1="{cy-s*0.45}" x2="{cx-s*0.45}" y2="{cy+s*0.45}" stroke="{RED}" stroke-width="5"/>')
+    return svg._svg(8 + min(n, per) * (s + gap) - gap, 8 + rows * (s + gap) - gap, body)
 
 
 def W4(q, pic_, a, slide, strand, when):

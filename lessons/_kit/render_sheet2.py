@@ -285,8 +285,6 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .qtxt { flex: none; }
 .checkrow .cell.vcell { display: flex; flex-direction: column; }
 .checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
-.checkrow .cell.vcell > .vis { display: block; text-align: center; }
-.checkrow .cell.vcell > .vis > svg, .checkrow .cell.vcell > .vis > img { display: inline-block; margin: 0 auto; }
 .warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
 .checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
@@ -674,7 +672,9 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     if WIDE_CHK >= 0 and not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1]:
         FULL_CHK, WIDE_CHK = WIDE_CHK, -1
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
-    WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
+    if WIDE_CHK >= 0 and FULL_CHK < 0: FULL_CHK, WIDE_CHK = WIDE_CHK, -1   # a line that will not fit a third: a row of its own
+    WIDES = {i for i, p in enumerate(L['prereq']) if _track(p) and i != FULL_CHK}
+    if FULL_CHK >= 0: WIDES = set()                     # the other two share their row in halves
     if WIDES and FULL_CHK < 0:              # the other checks must fit a quarter of the row, else the wide one gets a row of its own
         if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
                                      for i, p in enumerate(L['prereq']) if i not in WIDES):

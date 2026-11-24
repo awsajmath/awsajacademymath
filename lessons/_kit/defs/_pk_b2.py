@@ -198,7 +198,7 @@ def fields(a, b, kind="sheep", s=64, w=230, h=120):
     return side(field(a, kind, s, w, h), field(b, kind, s, w, h), gap=30)
 
 
-def hoop(inside, outside=0, kind="beanbag", s=56, col=None, w=280, h=150):
+def hoop(inside, outside=0, kind="beanbag", s=56, col=None, w=280, h=150, room=0):
     """a big hoop on the floor: `inside` things in it, `outside` things on the floor beside it (to the right)."""
     cols = col or [RED, YEL, GRN, BLU, ORG]
     body = f'<ellipse cx="{4+w/2}" cy="{4+h/2}" rx="{w/2-4}" ry="{h/2-4}" fill="white" stroke="#e8a317" stroke-width="10"/>'
@@ -210,7 +210,7 @@ def hoop(inside, outside=0, kind="beanbag", s=56, col=None, w=280, h=150):
         x = w + 40 + s / 2 + j * (s * 1.1)
         body += pkpic(kind, x, 4 + h / 2 + (12 if j % 2 else -12), s, cols[(inside + j) % len(cols)])
         W = x + s / 2 + 6
-    return svg._svg(W, h + 8, body)
+    return svg._svg(W + room, h + 8, body)
 
 
 def log_pond(on, inn, s=56, W=420, H=250):
@@ -400,3 +400,13 @@ def hmatch(tops, nums, size=120, gap=40, vgap=90, write=True):
         body += _place(b, x, cw + vgap) + f'<circle cx="{x+bw/2}" cy="{cw+vgap-16}" r="8" fill="{INK}"/>'
     out = flat(svg._svg(W, cw + vgap + bh, body))
     return _w(out) if write else out
+
+
+def blanket(out=3, under=2, s=80):
+    """teddies sitting out, and a blanket with a lump (teddies hidden under it)."""
+    W = out * (s + 14) + 260
+    body = "".join(pkpic("teddy", 10 + s / 2 + i * (s + 14), 30 + s / 2, s) for i in range(out))
+    x0 = out * (s + 14) + 30
+    body += (f'<path d="M{x0},{s+40} Q{x0+20},{10} {x0+110},{18} Q{x0+200},{10} {x0+220},{s+40} Z" fill="#9ecbe8" stroke="{INK}" stroke-width="2.6"/>'
+             + "".join(f'<circle cx="{x0+40+j*40}" cy="{s*0.6+j%2*10}" r="5" fill="white"/>' for j in range(4)))
+    return svg._svg(W, s + 48, body)

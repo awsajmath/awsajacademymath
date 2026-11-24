@@ -101,6 +101,17 @@
    "ccss": "1.NBT.B.3"
   },
   {
+   "id": "G1_Compose_and_recompose_shapes",
+   "grade": "G1",
+   "title": "Compose and recompose shapes",
+   "path": "lessons/g1-compose-and-recompose-shapes/",
+   "sheet": "lessons/g1-compose-and-recompose-shapes/sheet.pdf",
+   "extra": "lessons/g1-compose-and-recompose-shapes/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #33",
+   "ccss": "1.G.A.2"
+  },
+  {
    "id": "G1_Count_faces_on_3D_shapes",
    "grade": "G1",
    "title": "Count faces on 3D shapes",
@@ -494,6 +505,17 @@
    "ccss": "2.OA.C.3"
   },
   {
+   "id": "G2_Read_write_numbers_to_1000",
+   "grade": "G2",
+   "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+   "path": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+   "sheet": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/sheet.pdf",
+   "extra": "lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #1",
+   "ccss": "2.NBT.A.3"
+  },
+  {
    "id": "G2_Reasoning_about_multiplication",
    "grade": "G2",
    "title": "Reasoning about multiplication",
@@ -512,6 +534,17 @@
    "extra": "lessons/g2-record-the-measurement-data-in-a-table/extra.pdf",
    "slides": 21,
    "wrm": "Custom CCSS lesson · #17",
+   "ccss": "2.MD.D.9"
+  },
+  {
+   "id": "G2_Show_measurement_data_on_a_line_plot",
+   "grade": "G2",
+   "title": "Show measurement data on a line plot",
+   "path": "lessons/g2-show-measurement-data-on-a-line-plot/",
+   "sheet": "lessons/g2-show-measurement-data-on-a-line-plot/sheet.pdf",
+   "extra": "lessons/g2-show-measurement-data-on-a-line-plot/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #18",
    "ccss": "2.MD.D.9"
   },
   {
@@ -1157,6 +1190,17 @@
    "ccss": "4.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+   "grade": "G4",
+   "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+   "path": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+   "sheet": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/sheet.pdf",
+   "extra": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #27",
+   "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
+  },
+  {
    "id": "G4_Order_fractions_less_than_1",
    "grade": "G4",
    "title": "Order fractions less than 1",
@@ -1761,6 +1805,28 @@
    "ccss": "K.CC.B.4"
   },
   {
+   "id": "PK_Combine_2_groups",
+   "grade": "PK",
+   "title": "Combine 2 groups",
+   "path": "lessons/pk-combine-2-groups/",
+   "sheet": "lessons/pk-combine-2-groups/sheet.pdf",
+   "extra": "lessons/pk-combine-2-groups/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 9",
+   "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
+   "id": "PK_Combine_shapes_with_4_sides",
+   "grade": "PK",
+   "title": "Combine shapes with 4 sides",
+   "path": "lessons/pk-combine-shapes-with-4-sides/",
+   "sheet": "lessons/pk-combine-shapes-with-4-sides/sheet.pdf",
+   "extra": "lessons/pk-combine-shapes-with-4-sides/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 6 · Step 2",
+   "ccss": "K.G.B.6"
+  },
+  {
    "id": "PK_Compare_amounts",
    "grade": "PK",
    "title": "Compare amounts",
@@ -1816,6 +1882,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "PK_Compare_mass_spring",
+   "grade": "PK",
+   "title": "Compare mass",
+   "path": "lessons/pk-compare-mass-spring/",
+   "sheet": "lessons/pk-compare-mass-spring/sheet.pdf",
+   "extra": "lessons/pk-compare-mass-spring/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 2 · Step 1",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "PK_Compare_size",
    "grade": "PK",
    "title": "Compare size",
@@ -1838,6 +1915,17 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "PK_Composition_of_1_5",
+   "grade": "PK",
+   "title": "Composition of 1 - 5",
+   "path": "lessons/pk-composition-of-1-5/",
+   "sheet": "lessons/pk-composition-of-1-5/sheet.pdf",
+   "extra": "lessons/pk-composition-of-1-5/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 7",
+   "ccss": "K.OA.A.3"
+  },
+  {
    "id": "PK_Composition_of_1_2_and_3",
    "grade": "PK",
    "title": "Composition of 1, 2 and 3",
@@ -1849,13 +1937,24 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "PK_Composition_of_4_and_5",
+   "grade": "PK",
+   "title": "Composition of 4 and 5",
+   "path": "lessons/pk-composition-of-4-and-5/",
+   "sheet": "lessons/pk-composition-of-4-and-5/sheet.pdf",
+   "extra": "lessons/pk-composition-of-4-and-5/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 6",
+   "ccss": "K.OA.A.3"
+  },
+  {
    "id": "PK_Conceptual_subitising_to_5",
    "grade": "PK",
    "title": "Conceptual subitising to 5",
    "path": "lessons/pk-conceptual-subitising-to-5/",
    "sheet": "lessons/pk-conceptual-subitising-to-5/sheet.pdf",
-   "extra": null,
-   "slides": 14,
+   "extra": "lessons/pk-conceptual-subitising-to-5/extra.pdf",
+   "slides": 16,
    "wrm": "WRM Reception · Spring Block 1 · Step 8",
    "ccss": "K.CC.B.5, K.OA.A.3"
   },
@@ -1968,6 +2067,17 @@
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
+   "id": "PK_Find_a_balance",
+   "grade": "PK",
+   "title": "Find a balance",
+   "path": "lessons/pk-find-a-balance/",
+   "sheet": "lessons/pk-find-a-balance/sheet.pdf",
+   "extra": "lessons/pk-find-a-balance/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 2 · Step 2",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "PK_Identify_a_set",
    "grade": "PK",
    "title": "Identify a set",
@@ -1990,6 +2100,28 @@
    "ccss": "K.G.A.2"
   },
   {
+   "id": "PK_Identify_and_name_shapes_with_4_sides",
+   "grade": "PK",
+   "title": "Identify and name shapes with 4 sides",
+   "path": "lessons/pk-identify-and-name-shapes-with-4-sides/",
+   "sheet": "lessons/pk-identify-and-name-shapes-with-4-sides/sheet.pdf",
+   "extra": "lessons/pk-identify-and-name-shapes-with-4-sides/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 6 · Step 1",
+   "ccss": "K.G.A.2"
+  },
+  {
+   "id": "PK_Introduce_zero",
+   "grade": "PK",
+   "title": "Introduce zero",
+   "path": "lessons/pk-introduce-zero/",
+   "sheet": "lessons/pk-introduce-zero/sheet.pdf",
+   "extra": "lessons/pk-introduce-zero/extra.pdf",
+   "slides": 15,
+   "wrm": "WRM Reception · Spring Block 1 · Step 1",
+   "ccss": "K.CC.A.3, K.CC.B.4"
+  },
+  {
    "id": "PK_Make_pairs_odd_and_even",
    "grade": "PK",
    "title": "Make pairs-odd and even",
@@ -1999,6 +2131,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 3 · Step 6",
    "ccss": ""
+  },
+  {
+   "id": "PK_Manipulate_shapes",
+   "grade": "PK",
+   "title": "Manipulate shapes",
+   "path": "lessons/pk-manipulate-shapes/",
+   "sheet": "lessons/pk-manipulate-shapes/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Reception · Summer Block 3 · Step 3",
+   "ccss": "K.G.B.6"
   },
   {
    "id": "PK_Match_objects",
@@ -2021,6 +2164,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 1 · Step 2",
    "ccss": "K.MD.B.3 (readiness)"
+  },
+  {
+   "id": "PK_My_day_and_night",
+   "grade": "PK",
+   "title": "My day and night",
+   "path": "lessons/pk-my-day-and-night/",
+   "sheet": "lessons/pk-my-day-and-night/sheet.pdf",
+   "extra": "lessons/pk-my-day-and-night/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 6 · Step 4",
+   "ccss": ""
   },
   {
    "id": "PK_Represent_0_to_5",
@@ -2064,6 +2218,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
+   "id": "PK_Rotate_shapes",
+   "grade": "PK",
+   "title": "Rotate shapes",
+   "path": "lessons/pk-rotate-shapes/",
+   "sheet": "lessons/pk-rotate-shapes/sheet.pdf",
+   "extra": "lessons/pk-rotate-shapes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 2",
+   "ccss": "K.G.A.2"
   },
   {
    "id": "PK_Select_shapes_for_a_purpose",

@@ -1,0 +1,205 @@
+"""Grade 1 · Compose and recompose shapes.
+Custom CCSS lesson #33 (1.G.A.2: compose two-dimensional shapes (rectangles, squares, trapezoids, triangles,
+half-circles and quarter-circles) or three-dimensional shapes (cubes, right rectangular prisms, cones, cylinders) to
+create a composite shape, and compose new shapes from the composite shape). No White Rose step exists.
+Sources: the CCSS standard and its Essential Element from the site data, EE.1.G.2 (sort shapes of the same size and
+orientation: circles, squares, rectangles, triangles), used for the Tier 2 access notes (match and sort the pieces
+first). Pictures are our own: piece + piece = ?, shapes with their pieces dashed, simple cube buildings."""
+import math
+import svg
+from lessons import _gd
+from defs._cc_b1 import (w4, tiles, piece, plus, shapes_row, cubes, reg, sq, tri, rect, fr, choices, vis, big, TRI, SQ, RECT)
+from defs._g1_shapes import solids
+
+TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+C = 72
+SEMI = [(math.cos(math.pi + math.pi * i / 24), math.sin(math.pi + math.pi * i / 24)) for i in range(25)]          # top half circle
+SEMI_D = [(x, -y) for x, y in SEMI]                                                                                  # bottom half
+QUART = [(0, 0)] + [(math.cos(math.pi * i / 24), math.sin(math.pi * i / 24)) for i in range(13)]                   # quarter circle
+QUART2 = [(0, 0)] + [(-x, y) for x, y in QUART[1:]]
+CIRC = [(math.cos(2 * math.pi * i / 48), math.sin(2 * math.pi * i / 48)) for i in range(48)]
+H = reg(6, rot=30)
+TRAP_T = [H[4], H[5], H[0], H[1]]          # top half of the hexagon (a trapezoid)
+TRAP_B = [H[1], H[2], H[3], H[4]]
+HEX6 = [([(0, 0), H[i], H[(i + 1) % 6]], "green") for i in range(6)]
+SQ4 = [([(0, 0), (2, 0), (1, 1)], "yellow"), ([(2, 0), (2, 2), (1, 1)], "yellow"), ([(2, 2), (0, 2), (1, 1)], "yellow"), ([(0, 2), (0, 0), (1, 1)], "yellow")]
+
+
+def P(pts, fill="blue", cell=C):
+    return piece(pts, cell=cell, fill=fill)
+
+
+def join(a, b):
+    """a + b = ?"""
+    import re
+    s = plus(a, b, svg._svg(50, 60, '<text x="25" y="46" font-family="Andika, sans-serif" font-size="44" font-weight="700" text-anchor="middle">?</text>'))
+    idx = [m.start() for m in re.finditer(r'>\+</text>', s)]
+    if len(idx) == 2:
+        s = s[:idx[1]] + '>=</text>' + s[idx[1] + len('>+</text>'):]
+    return s
+
+
+SH = lambda *n: {"k": "shapes2d", "shapes": list(n)}
+S3 = lambda *n: {"k": "shapes3d", "shapes": list(n)}
+
+W4, WARM = w4([
+    dict(q=big("9 + 6 = {B}"), a="15", slide="9 + 6 = ___", strand="Add facts", when="fluency", calc=True),
+    dict(q=f'Count in 5s.{big("5, 10, 15, {B}")}', a="20", slide="Count in 5s: 5, 10, 15, ___", strand="Counting", when="last term"),
+    dict(q=f'Count. How many?{vis(svg.base10(4, 7, s=11))}{big("{B}")}', a="47", slide="4 tens and 7 ones. How many?", strand="Place value", when="last term"),
+    dict(q=big("23 + 14 = {B}"), a="37", slide="23 + 14 = ___", strand="Add 2-digit numbers", when="last month", calc=True),
+])
+
+L = dict(
+    id="G1_Compose_and_recompose_shapes", warm_h=30, check_h=46,
+    tools=["shapes2d", "shapes3d", "grid", "dots"],
+    grade="Grade 1",
+    title="Compose and recompose shapes",
+    ican="I can join shapes to make a new shape, and join those to make another shape.",
+    ccss="1.G.A.2",
+    wrm="Custom CCSS lesson · #33",
+    warm_domains=["Add facts", "Counting", "Place value", "Add 2-digit numbers"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Circle the <b>rectangle</b>.{vis(shapes_row([TRI, RECT, SQ], size=54, gap=18))}', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
+        dict(q=f'A hexagon has {{B}} sides.'.replace("{B}", '<span class="box sm"></span>') + vis(tiles([(H, "green")], cell=40)), a="6", slide="A hexagon has ___ sides."),
+        dict(q=f'Circle the <b>cube</b>.{vis(solids(["sphere", "cube", "cone"], size=56, letters=False))}', a="the cube (2nd)", slide="Circle the cube."),
+    ],
+    intro=dict(
+        vocab=[("compose", "join shapes to make a new shape"), ("composite shape", "a shape made of smaller shapes"), ("half circle", "1 of 2 equal parts of a circle")],
+        svg=plus(P(SEMI, "orange", 50), P(SEMI_D, "orange", 50), tiles([(SEMI, "orange"), (SEMI_D, "orange")], cell=50)),
+        rule="Join shapes side to side to compose a new shape. Join composite shapes to make a bigger shape.",
+        stem="I joined ___ and ___. I made a ___.",
+    ),
+    ido=[
+        dict(prompt="Join the 2 half circles. Circle the new shape.", svg=join(P(SEMI, "orange", 64), P(SEMI_D, "orange", 64)), work=choices(["circle", "square"]), a="circle",
+             notes="DO: Hold 2 paper half circles. Join the straight sides. SAY: “I joined a half circle and a half circle. I made a circle.”"),
+        dict(prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 0, 1)], s=46), work=fr("{S}"), a="4 cubes",
+             notes="DO: Build it with 4 real cubes. Touch each cube: 3 on the bottom, 1 on top. SAY: “I composed a new solid from 4 cubes.”"),
+        dict(prompt="2 squares make a rectangle. 2 rectangles make a new shape. Circle it.", svg=tiles([(sq(0, 0), "blue"), (sq(1, 0), "blue"), (sq(0, 1), "pink"), (sq(1, 1), "pink")], cell=C),
+             work=choices(["square", "triangle"]), a="a larger square",
+             notes="THINK ALOUD: “Blue squares make a rectangle. Pink squares make a rectangle. I join the 2 rectangles: a big square.” This is recompose: a shape made from composite shapes."),
+    ],
+    wedo=[
+        dict(prompt="Join the 2 trapezoids. Circle the new shape.", svg=join(P(TRAP_T, "red", 64), P(TRAP_B, "red", 64)), work=choices(["hexagon", "triangle"]), a="hexagon",
+             notes="Partners join 2 paper trapezoids along the long sides. ASK: “How many sides now?” (6: a hexagon.)"),
+        dict(prompt="Count the triangles in the hexagon.", svg=tiles(HEX6, cell=56, mode="dash", out=H), work=fr("{S}"), a="6",
+             notes="Touch each piece. ASK: “What composite shape is 3 of these triangles?” (a trapezoid: half the hexagon.)"),
+        dict(prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (1, 0, 1), (1, 0, 2), (2, 0, 0)], s=42), work=fr("{S}"), a="5 cubes",
+             notes="Build it with real cubes. Count the bottom row, then up the tower."),
+        dict(prompt="Draw 1 line. Make 2 triangles.", svg=tiles([(RECT, "white")], cell=70, mode="outline", out=RECT), a="a line from corner to corner",
+             notes="ASK: “Where does the line go?” Corner to corner. The rectangle is now 2 triangles."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Join the 2 squares. Circle the new shape.", svg=join(P(sq(0, 0), "blue"), P(sq(0, 0), "blue")), work=choices(["rectangle", "circle"]), a="rectangle"),
+        dict(stars=1, prompt="Count the triangles in the square.", svg=tiles(SQ4, cell=60, mode="dash", out=[(0, 0), (2, 0), (2, 2), (0, 2)]), work=fr("{S}"), a="4"),
+        dict(stars=1, prompt="Count the cubes.", svg=cubes([(0, 0, z) for z in range(5)], s=40), work=fr("{S}"), a="5 cubes"),
+        dict(stars=2, prompt="Join the 2 quarter circles. Circle the new shape.", svg=join(P(QUART2, "purple", 90), P(QUART, "purple", 90)), work=choices(["half circle", "square"]),
+             a="half circle"),
+        dict(stars=2, prompt="Count the rectangles.", svg=tiles([(rect(0, 0, 1, 2), "green"), (rect(1, 0, 1, 2), "green"), (rect(2, 0, 1, 2), "green")], cell=C, mode="dash", out=rect(0, 0, 3, 2)),
+             work=fr("{S}"), a="3"),
+        dict(stars=2, prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (2, 0, 0), (2, 0, 1), (2, 0, 2), (0, 0, 1)], s=40), work=fr("{S}"), a="6 cubes"),
+        dict(stars=3, prompt="2 triangles make a square. 2 squares make a new shape. Circle it.", svg=tiles([(tri(0, 0, "bl"), "yellow"), (tri(0, 0, "tr"), "yellow"), (tri(1, 0, "bl"), "orange"), (tri(1, 0, "tr"), "orange")], cell=C),
+             work=choices(["rectangle", "triangle"]), a="rectangle"),
+        dict(stars=3, prompt="Tiny says: “2 triangles always make a square.” Tiny's 2 triangles make this shape. True or false?",
+             svg=tiles([([(0, 1), (1, 0), (1, 1)], "green"), ([(1, 0), (2, 1), (1, 1)], "green")], cell=70), work=TF, a="False. These 2 triangles make a larger triangle."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Join the 2 triangles. Circle the new shape.", svg=join(P(tri(0, 0, "bl"), "pink"), P(tri(0, 0, "tr"), "pink")), work=choices(["square", "circle"]), a="square"),
+        dict(wide=True, prompt="Count the cubes.", svg=cubes([(0, 0, 0), (1, 0, 0), (0, 0, 1), (1, 0, 1)], s=46), work=fr("{S}"), a="4 cubes"),
+    ],
+)
+L["student_intro"] = "In this lesson we will join shapes to make a new shape, then join those shapes to make another shape."
+
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.G.A.2"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We compose: join shapes side to side to make a composite shape, then join composite shapes to make a new shape: “I joined ___ and ___. I made a ___.”</p>
+<div class="dnm"><b>Do not miss:</b> full sides touch, no gaps, no overlaps. The same pieces can make different shapes (2 triangles: a square or a larger triangle).</div>
+<h4>Key model</h4><p>Paper or pattern-block pieces (squares, triangles, trapezoids, half and quarter circles) and real cubes.</p>
+<h4>Avoid</h4><p>Fraction names for the parts (later this unit). Hidden cubes in buildings.</p>
+<h4>Standard and EE</h4><p>1.G.A.2. EE.1.G.2: sort shapes of the same size and orientation, including circles, squares, rectangles and triangles.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, counting, place value, add 2-digit numbers.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a rectangle.</li><li>Sides of a hexagon.</li><li>Name a cube.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot name the 2D shapes, sort real shapes by name first (EE.1.G.2).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compose</b> = join shapes to make a new shape</li><li><b>composite shape</b> = a shape made of smaller shapes</li><li><b>half circle</b> = 1 of 2 equal parts of a circle</li></ul>
+<h4>Teacher words</h4><ul><li>“Join the sides. No gaps.”</li><li>“What new shape did you make?”</li><li>“Now join 2 of those.”</li></ul>
+<h4>Routine</h4><p>Hold it, join it, name it, then the picture. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>2 half circles make a circle.</li><li>Cubes make a new solid: count them.</li><li>Recompose: 2 rectangles (each 2 squares) make a larger square.</li></ol>
+<h4>Watch for</h4><ul><li><b>Joins at a corner only:</b> “Full sides touch.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A joins 2 pieces and says the stem. B joins 2 of A's shapes to make a new shape. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Counts a cube twice:</b> “Bottom row first, then up.”</li><li><b>Line not corner to corner:</b> “That makes 2 rectangles. Go corner to corner.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper pieces and cubes on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: join 2 pieces and name the shape; count the pieces. Leave the recompose and Tiny until secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 triangles make a square. Shows: composes a 2D shape.</li><li>4 cubes. Shows: composes and counts a 3D shape.</li></ul>
+<h4>Show call</h4><p>Show 2 trapezoids joined at the short sides. “Is it a hexagon? How do you know?” (No: join the long sides.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I joined ___ and ___. I made a ___.”</p><h4>Support</h4><p>Paper pieces, pattern blocks, cubes. EE access: sort and match pieces of the same shape first.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: make 10 (9 + 1 + 5); count in 5s on fingers; count the rods in 10s; add the tens, then the ones.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the rectangle.", steps=["Count the sides of each shape.", "Find 4 sides: 2 long, 2 short.", "Circle it."], tools=[SH("triangle", "rectangle", "square")],
+        point="Name a rectangle.", say="“Which one is a rectangle?”", ell="Name each shape together.", tier2="EE access: match a real rectangle to the picture.",
+        watch="Circling the square. Response: “A rectangle has 2 long sides.”", stuck="Gate: sort real shapes by name first."),
+    _gd(intro="In this problem we count the sides of a hexagon.", steps=["Touch each side.", "Count: 1 to 6.", "Write 6."], tools=[SH("hexagon")],
+        point="Sides of a hexagon.", say="“Go around once.”", ell="Frame: “A hexagon has 6 sides.”", tier2="Put a counter on each side.", watch="Writing 5. Response: “Mark where you start.”"),
+    _gd(intro="In this problem we find the cube.", steps=["Look at each solid.", "Find 6 square faces.", "Circle the cube."], tools=[S3("sphere", "cube", "cone")],
+        point="Name a cube.", say="“Which one is a cube?”", ell="Name each solid together.", tier2="Hold a real cube.", watch="Circling the sphere. Response: “A cube has flat square faces.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: compose, composite shape and half circle.", point="Join shapes to make a composite shape; join composite shapes to make a new shape.",
+                       ell="Pre-teach 3 words: compose, composite shape, half circle. Act out “compose” with 2 paper half circles.",
+                       student="“I joined ___ and ___. I made a ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access: sort the pieces by shape first, then join 2 the same.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem 2 half circles make a new shape.", steps=["Join the straight sides.", "No gaps.", "Circle circle."], tools=[SH("semicircle", "semicircle", "circle")],
+        point="Compose a circle.", say="“Join the straight sides.”", student="“I joined a half circle and a half circle. I made a circle.”", ell="Gesture: 2 hands make a ball.",
+        tier2="Join 2 real paper half circles.", watch="Joining the curved sides. Response: “The straight sides touch.”"),
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up: 1 more.", "Write 4."], tools=[S3("cube")],
+        point="Compose a solid from cubes.", say="“Bottom row, then up.”", student="“I made it with 4 cubes.”", ell="Frame: “I see 4 cubes.”", tier2="Build it with real cubes.",
+        watch="Counting faces (7). Response: “Count cubes, not faces.”"),
+    _gd(intro="In this problem 2 rectangles make a new shape.", steps=["2 blue squares make a rectangle.", "2 pink squares make a rectangle.", "Join the 2 rectangles.", "Circle square."],
+        tools=[SH("square", "rectangle")], point="Recompose: join composite shapes.", say="“Now join the 2 rectangles.”", student="“I joined 2 rectangles. I made a square.”",
+        ell="Point: blue rectangle, pink rectangle.", tier2="Use 4 paper squares in 2 colors.", watch="Saying rectangle. Response: “Are all 4 sides the same?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem 2 trapezoids make a new shape.", steps=["Join the long sides.", "Count the sides: 6.", "Circle hexagon."], tools=[SH("trapezoid", "trapezoid", "hexagon")],
+        point="Compose a hexagon.", say="“How many sides now?”", student="“I joined 2 trapezoids. I made a hexagon.”", ell="Teach “trapezoid” with the picture.",
+        tier2="Use 2 pattern-block trapezoids.", watch="Circling triangle. Response: “Count the sides.”"),
+    _gd(intro="In this problem we count the triangles in a hexagon.", steps=["Touch each triangle.", "Count: 1 to 6.", "3 triangles make 1 trapezoid."], tools=[SH("hexagon", "equilateral triangle")],
+        point="See the pieces of a composite shape.", say="“Touch each piece once.”", student="“I see 6 triangles.”", ell="Choral count.", tier2="Put a counter on each piece.",
+        watch="Writing 5. Response: “Mark the first piece.”"),
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up the tower: 2 more.", "Write 5."], tools=[S3("cube")],
+        point="Compose a solid from cubes.", say="“Bottom row, then up.”", student="“I see 5 cubes.”", ell="Partners count together.", tier2="Build it with real cubes.",
+        watch="Writing 4 (misses one). Response: “Count the tower again.”"),
+    _gd(intro="In this problem we split a rectangle into 2 triangles.", steps=["Find 2 corners across from each other.", "Draw 1 straight line.", "Count: 2 triangles."], tools=[SH("rectangle", "right triangle")],
+        point="Decompose a rectangle.", say="“Corner to corner.”", student="“I made 2 triangles.”", ell="Gesture the line in the air.", tier2="Fold a paper rectangle corner to corner.",
+        watch="A line across the middle. Response: “That makes rectangles. Go corner to corner.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem 2 squares make a new shape.", steps=["Join the squares.", "Count the sides: 2 long, 2 short.", "Circle rectangle."], tools=[SH("square", "rectangle")],
+        point="★ Compose a rectangle.", tell="“Look at the sides: long and short.”", ell="Frame: “I made a rectangle.”", tier2="Join 2 real squares.", watch="Circling circle. Response: “Are the sides straight?”"),
+    _gd(intro="In this problem we count the triangles in a square.", steps=["Find the dashed lines.", "Touch each triangle.", "Write 4."], tools=[SH("square", "right triangle")],
+        point="★ See 4 pieces.", tell="“Touch each piece once.”", ell="Frame: “I see 4 triangles.”", tier2="Color each piece as you count.", watch="Writing 2. Response: “Look for both dashed lines.”"),
+    _gd(intro="In this problem we count the cubes in a tower.", steps=["Start at the bottom.", "Count up: 1 to 5.", "Write 5."], tools=[S3("cube")],
+        point="★ Count cubes.", tell="“Count from the bottom up.”", ell="Choral count.", tier2="Build a real tower.", watch="Writing 4. Response: “Touch the top cube too.”"),
+    _gd(intro="In this problem 2 quarter circles make a new shape.", steps=["Join the straight sides.", "Look at the new shape.", "Circle half circle."], tools=[SH("semicircle")],
+        point="★★ Compose a half circle.", tell="“2 quarter circles make a half circle.”", ell="Teach “quarter circle”.", tier2="Join 2 paper quarter circles.", watch="Circling square. Response: “Is one side curved?”"),
+    _gd(intro="In this problem we count the rectangles.", steps=["Find the dashed lines.", "Touch each rectangle.", "Write 3."], tools=[{"k": "grid", "cols": 3, "rows": 2}],
+        point="★★ See the pieces.", tell="“Count the tall rectangles.”", ell="Frame: “I see 3 rectangles.”", tier2="Color each piece.", watch="Writing 6 (counts squares in a grid). Response: “Count the pieces between the dashed lines.”"),
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 3.", "Count up each tower.", "Write 6."], tools=[S3("cube")],
+        point="★★ Count cubes in a building.", tell="“Bottom row first, then each tower.”", ell="Frame: “I see 6 cubes.”", tier2="Build it with real cubes.", watch="Writing 5. Response: “Count the left tower too.”"),
+    _gd(intro="In this problem 2 squares (each 2 triangles) make a new shape.", steps=["2 yellow triangles make a square.", "2 orange triangles make a square.", "Join the 2 squares.", "Circle rectangle."],
+        tools=[SH("right triangle", "square", "rectangle")], point="★★★ Recompose.", tell="“Find the 2 squares first.”", ell="Frame: “I joined 2 squares. I made a rectangle.”", tier2="Use 4 paper triangles.",
+        watch="Circling triangle. Response: “Count the sides of the whole shape.”", reveals="Composes from composite shapes. Skip if overloaded."),
+    _gd(intro="In this problem Tiny says 2 triangles always make a square.", steps=["Look at Tiny's shape.", "Count its sides: 3.", "It is a triangle, not a square.", "Circle False."],
+        tools=[SH("right triangle", "triangle")], point="★★★ The same pieces make different shapes.", tell="“Count the sides of Tiny's shape.”", ell="Frame: “Tiny is wrong. It is a triangle.”",
+        tier2="Join 2 paper triangles 2 ways.", watch="Circling True. Response: “How many sides does a square have?”", reveals="Knows pieces can make different shapes. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem 2 triangles make a new shape.", steps=["Join the long sides.", "Circle square."], tools=[SH("right triangle", "square")],
+        point="Compose a 2D shape.", reveals="Square.", ell="Read the prompt aloud.", tier2="Allow paper triangles.", watch="Circling circle. Note it for tomorrow."),
+    _gd(intro="In this problem we count the cubes.", steps=["Count the bottom row: 2.", "Count the top row: 2.", "Write 4."], tools=[S3("cube")],
+        point="Compose a solid from cubes.", reveals="4.", ell="Read the prompt aloud.", tier2="Allow real cubes.", watch="Counting faces. Note it for tomorrow."),
+]): p["guide"] = g

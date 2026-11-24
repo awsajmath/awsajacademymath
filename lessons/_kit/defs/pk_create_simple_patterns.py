@@ -25,7 +25,7 @@ L = dict(
     prereq=[
         dict(q=f'Circle what comes next.{V(stack(row(["star", "ball", "star"], s=80, blanks=1), choose(["star", "ball"], s=66, write=False), gap=20))}',
              a="the ball", slide="Circle what comes next."),
-        dict(q=f'Color to copy the pattern.{V(side(train([RED, YEL] * 2, s=60), train([], s=60, blanks=4), gap=50))}', a="red, yellow, red, yellow",
+        dict(q=f'Color to copy the pattern.{V(side(train([RED, YEL] * 2, s=60), train([], s=60, blanks=4), gap=50).replace('fill="white"', 'fill="#fffdf7"'))}', a="red, yellow, red, yellow",
              slide="Color to copy the pattern."),
     ],
     intro=dict(

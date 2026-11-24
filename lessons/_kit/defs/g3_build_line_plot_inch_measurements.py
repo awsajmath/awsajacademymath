@@ -37,7 +37,7 @@ L = dict(
              a="35 minutes", slide="How long is it from 9:15 to 9:50? ___ minutes", strand="Time", when="last month"),
     ],
     prereq=[
-        dict(q=f'Find the length to the nearest half inch.<div class="vis">{measure_f("crayon", 2.5, div=2, n=4)}</div><p class="frame">{BOX} inches</p>',
+        dict(q=f'Find the length to the nearest half inch.<div class="vis">{measure_f("crayon", 2.5, div=2, n=3, ppu=80)}</div><p class="frame">{BOX} inches</p>',
              a="2 1/2 inches", slide="Find the length of the crayon to the nearest half inch."),
         dict(q=f'Find how many X marks are above 3.<div class="vis">{lplot(1, 4, 1, [1, 2, 2, 3, 3, 3, 4], caption="", W=330, rows=3)}</div><p class="frame">{BOX}</p>',
              a="3", slide="How many X marks are above 3?"),

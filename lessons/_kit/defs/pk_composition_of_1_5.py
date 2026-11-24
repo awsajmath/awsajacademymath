@@ -1,0 +1,169 @@
+"""PK4 · Composition of 1 - 5 (Block 5 Step 7). Title as the site spells it.
+Sources: WRM Reception Autumn Block 5 (1, 2, 3, 4, 5) Step 7: the teaching slides (How many beanbags can you see? 5;
+children throw beanbags at a hoop: How many landed inside? How many outside? The whole is ___; beanbags and a hoop to
+explore numbers 1 to 5), the step page (notes and guidance, key questions, sentence stems, adult-led activities:
+number shapes, Anno's Counting Book, beanbags and a hoop, Five Little Teddy Bears hidden under a blanket) and its Guide D
+teaching guide. All pictures are redrawn."""
+from defs._pk_b2 import (_gd, V, side, stack, row, hoop, ff2, train, boxshapes, numcards, line_of, blanket, guide,
+                         WARM_GUIDE, attach, A)
+
+PALE = "#fffdf7"
+NC = lambda nums=(1, 2, 3, 4, 5): numcards(list(nums), w=56, h=66, fs=44, gap=12)
+
+L = dict(
+    id="PK_Composition_of_1_5", warm_h=30, check_h=46,
+    tools=["partwhole", "tenframe", "counters", "fingers"],
+    grade="PK4",
+    title="Composition of 1 - 5",
+    ican="I can find the parts of numbers to 5.",
+    ccss="K.OA.A.3",
+    wrm="WRM Reception · Autumn Block 5 · Step 7",
+    student_intro="In this lesson we will find the parts of numbers to 5.",
+    warm4=[
+        dict(q=f'<p>Circle the shape with no corners.</p>{V(boxshapes([("triangle", None, 0), ("circle", None, 0), ("tri_right", "#ffd84a", 0)], s=90))}',
+             a="the circle (middle)", slide="Circle the shape with no corners.", strand="Shapes", when="last month"),
+        dict(q=f'<p>Count the balls. Circle the number.</p>{V(stack(line_of("ball", 4, s=70, gap=20), NC((3, 4, 5)), gap=18))}',
+             a="4", slide="Count the balls. Circle the number.", strand="Numbers to 5", when="last week"),
+    ],
+    prereq=[
+        dict(q=f'How many red counters?{V(ff2(3, 2, s=80).replace('fill="white"', 'fill="#fffdf7"'))}', a="3", slide="How many red counters?"),
+        dict(q=f'Touch and count the beanbags.{V(row(["beanbag"] * 4, s=70, gap=24))}', a="4", slide="Touch and count the beanbags."),
+    ],
+    intro=dict(
+        vocab=[("part", "some of them"), ("whole", "all of them"), ("inside", "in the hoop")],
+        svg=hoop(3, 2, s=50, w=240, h=130),
+        rule="The parts make the whole.",
+        stem="___ is a part and ___ is a part. The whole is ___.",
+    ),
+    ido=[
+        dict(prompt="5 beanbags. How many are inside the hoop? How many are outside?", svg=hoop(3, 2, s=70, w=330, h=180),
+             a="3 inside, 2 outside. “3 is a part and 2 is a part. The whole is 5.”",
+             notes="Count the whole first: 5 beanbags. A child throws them at the hoop. Count inside: 3. Count outside: 2. "
+                   "SAY: '3 is a part and 2 is a part. The whole is 5.' Put them back together and count: still 5."),
+        dict(prompt="Throw again. How many are inside? How many are outside?", svg=hoop(4, 1, s=70, w=360, h=180),
+             a="“4 is a part and 1 is a part. The whole is 5.”",
+             notes="Throw the same 5 beanbags again. Count each part. ASK: 'Is the whole still 5?' Count all to check."),
+    ],
+    wedo=[
+        dict(prompt="4 beanbags. How many are inside? How many are outside?", svg=hoop(2, 2, s=70, w=260, h=170),
+             a="“2 is a part and 2 is a part. The whole is 4.”",
+             notes="A child chooses 4 beanbags: the whole is 4. Throw them. The class counts each part and says the stem. Repeat to find another way."),
+        dict(prompt="3 beanbags. How many are inside? How many are outside?", svg=hoop(1, 2, s=70, w=220, h=160),
+             a="“1 is a part and 2 is a part. The whole is 3.”",
+             notes="Now the whole is 3. Throw. Count each part. All say: '1 is a part and 2 is a part. The whole is 3.'"),
+        dict(prompt="5 beanbags. They all land inside. How many are outside?", svg=hoop(5, 0, s=60, w=360, h=170),
+             a="none: “5 is a part and 0 is a part. The whole is 5.”",
+             notes="Put all 5 inside. ASK: 'How many are outside?' (none, 0). SAY: '0 is a part too. 5 is a part and 0 is a part.'"),
+        dict(prompt="5 teddies. Some hide under the blanket. How many are hiding?", svg=blanket(3, 2, s=80),
+             a="2 are hiding. “3 is a part and 2 is a part. The whole is 5.”",
+             notes="Sing Five Little Teddy Bears. Children close their eyes; hide 2 under a blanket. ASK: 'How many can you see? How many are hiding?' "
+                   "Count on with fingers from 3: 4, 5. Lift the blanket to check."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="How many beanbags are outside? Circle the number.", svg=side(hoop(3, 1, s=50, w=240, h=130), NC(), gap=40),
+             a="1"),
+        dict(stars=1, prompt="Count all the beanbags. Circle the number.", svg=stack(hoop(2, 2, s=56, w=220, h=140), NC(), gap=24),
+             a="4"),
+        dict(stars=2, wide=True, prompt="The whole is 4. Color 2 parts.", svg=train([], s=80, blanks=4),
+             a="any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2"),
+        dict(stars=3, prompt="The whole is 5. Draw the beanbags outside.", svg=A._w(hoop(4, 0, s=56, w=300, h=170, room=140)),
+             a="1 beanbag drawn outside (4 and 1 make 5)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="5 beanbags. 3 are inside. How many are outside?", svg=hoop(3, 0, s=70, w=340, h=180), work="",
+             a="2. “3 is a part and 2 is a part. The whole is 5.”"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 7 · Composition of 1 - 5"
+L["guide_url"] = "https://drive.google.com/file/d/19iWy5wo6cyQxdqNLaQYPXtS_SXTtvkwK/view"
+L["guide"] = guide(
+    one_line="Any number 1 to 5 can be split into 2 parts and put back together to make the whole. Children say: “___ is a part and ___ is a part. The whole is ___.”",
+    dnm="count the whole first, then each part, then put the parts back: still the whole.",
+    model="Beanbags thrown at a hoop: inside is one part, outside is the other part.",
+    avoid="Plus and equals signs. Numbers past 5.",
+    rotate="shapes, numbers to 5",
+    check=["Count the red part of a five frame.", "Touch and count 4 beanbags."],
+    gate="if a child cannot split 4 and 5 into 2 parts, go back to the five frame and red and yellow counters (last lesson).",
+    words=["<b>part</b> = some of them", "<b>whole</b> = all of them", "<b>inside</b> = in the hoop (outside = not in the hoop)"],
+    tw=["“How many inside? How many outside?”", "“What is the whole?”", "“Can you find another way?”"],
+    routine="Choose the whole, throw, count each part, say the stem, put the parts back and count the whole.",
+    ido_route=["5 beanbags: 3 inside, 2 outside.", "Throw again: 4 and 1. Still 5."],
+    ido_watch=["<b>Says a part is the whole:</b> “That is one part. What is the whole?”"],
+    wedo="Wholes of 4 and 3, all 5 inside (5 and 0), then Five Little Teddy Bears hidden under a blanket.",
+    wedo_watch=["<b>Forgets the 0 part:</b> “How many outside? None. That is a part too.”"],
+    youdo="Read each prompt aloud. Beanbags, a hoop and counters on the tables. Check every child's first ★ problem.",
+    skip="Protect: find one part. Leave the ★★★ (missing part) until saying both parts is secure.",
+    exit_items=["Child throws 5 beanbags and says: “___ is a part and ___ is a part.”", "“3 landed inside. How many are outside?” (2) “What is the whole?” (5)"],
+    showcall="Show 4 inside and 1 outside, then 1 inside and 4 outside. “Same whole? What are the parts?”",
+    sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
+    stems="“___ is a part and ___ is a part.” “The whole is ___.” “If ___ is a part, the other part is ___.”",
+    support="Fewer beanbags (a whole of 3); count the whole every time.",
+    resources="WRM Reception Autumn Block 5 Step 7 slides and adult-led ideas (number shapes, beanbags and a hoop, Five Little Teddy Bears under a blanket). "
+              "Get ready: 5 beanbags, a hoop, 5 teddies and a blanket, five frames, red and yellow counters, cubes.",
+)
+L["warm_guide"] = WARM_GUIDE
+L["learn_guide"] = _gd(intro="In this lesson we will find the parts of numbers to 5.",
+                       point="The parts make the whole.",
+                       ell="Pre-teach 3 words: part (one hand), whole (both hands together), inside (point into the hoop).",
+                       student="“___ is a part and ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Real beanbags and a hoop; count the whole every time.")
+PW = lambda w, a, b: [{"k": "partwhole", "whole": w, "parts": [a, b]}, {"k": "tenframe", "count": w}]
+attach(L, {
+    "prereq": [
+        _gd(intro="Look at the five frame. How many red counters?", steps=["Look at the red counters.", "Count them: 3.", "Say: “3 is a part.”"],
+            tools=[{"k": "tenframe", "count": 5}], point="Find one part of 5 (last lesson).", ell="Name the colors first: red, yellow.",
+            tier2="Point to each red counter.", watch="Saying 5. Response: “That is all of them. How many red?”"),
+        _gd(intro="Here are some beanbags. Touch and count.", steps=["Touch each beanbag.", "Count: 1, 2, 3, 4.", "Say: “4.”"],
+            tools=[{"k": "counters", "n": 4, "color": "red"}], point="Count to 5 reliably.", ell="Count together on fingers.",
+            tier2="Move each beanbag as you count.", watch="Counting one twice. Response: “One touch, one number.”",
+            stuck="Gate: if a child cannot split 4 and 5, go back to the five frame and counters first."),
+    ],
+    "ido": [
+        _gd(intro="5 beanbags. Some are inside the hoop. Some are outside.", steps=["Count the whole: 5.", "Count inside: 3.", "Count outside: 2.", "Say the stem."],
+            tools=PW(5, 3, 2), point="5 is made of 3 and 2.", say="“How many inside? How many outside?”",
+            student="“3 is a part and 2 is a part. The whole is 5.”", ell="Point in for inside, out for outside.",
+            tier2="Real beanbags and a hoop.", watch="Saying the whole is 3. Response: “That is a part. Count them all.”"),
+        _gd(intro="Throw the 5 beanbags again.", steps=["Count inside: 4.", "Count outside: 1.", "Say the stem.", "Count all: still 5."],
+            tools=PW(5, 4, 1), point="Same whole, new parts.", say="“Is the whole still 5?”",
+            student="“4 is a part and 1 is a part. The whole is 5.”", ell="Frame: “The whole is ___.”",
+            tier2="Put the parts back together and count.", watch="Thinking the whole changed. Response: “Count them all again.”"),
+    ],
+    "wedo": [
+        _gd(intro="The whole is 4. Throw the beanbags.", steps=["Count the whole: 4.", "Count inside: 2.", "Count outside: 2.", "Say the stem."],
+            tools=PW(4, 2, 2), point="4 is made of 2 and 2.", say="“What is the whole?”", student="“2 is a part and 2 is a part. The whole is 4.”",
+            ell="Partners say the stem together.", tier2="Use 4 beanbags only.", watch="Counting a beanbag twice. Response: “Move it when you count it.”"),
+        _gd(intro="The whole is 3. Throw the beanbags.", steps=["Count the whole: 3.", "Count inside: 1.", "Count outside: 2.", "Say the stem."],
+            tools=PW(3, 1, 2), point="3 is made of 1 and 2.", say="“Can you find another way?”", student="“1 is a part and 2 is a part. The whole is 3.”",
+            ell="Frame: “___ is a part.”", tier2="Place the beanbags by hand.", watch="Saying the whole is 2. Response: “Count all the beanbags.”"),
+        _gd(intro="All 5 beanbags land inside.", steps=["Count inside: 5.", "Count outside: none.", "Say: “5 is a part and 0 is a part.”"],
+            tools=PW(5, 5, 0), point="0 is a part too.", say="“How many outside?”", student="“5 is a part and 0 is a part. The whole is 5.”",
+            ell="Show an empty hand: “none, 0.”", tier2="Point to the empty floor: “none.”",
+            watch="Saying there is no part. Response: “None is a part. 0.”"),
+        _gd(intro="5 teddies. Some hide under the blanket.", steps=["Count the teddies we can see: 3.", "Count on: 4, 5.", "2 are hiding.", "Lift the blanket to check."],
+            tools=PW(5, 3, 2), point="Find a hidden part.", say="“How many are hiding?”", student="“3 is a part and 2 is a part. The whole is 5.”",
+            ell="Frame: “If 3 is a part, the other part is ___.”", tier2="Count on with fingers from 3.",
+            watch="Saying 5 are hiding. Response: “5 altogether. 3 we can see. How many more?”"),
+    ],
+    "youdo": [
+        _gd(intro="Look at the hoop. How many beanbags are outside?", steps=["Look outside the hoop.", "Count: 1.", "Circle 1."],
+            tools=PW(4, 3, 1), point="Find one part.", ell="Frame: “1 is a part.”", tier2="Put a finger on the outside beanbag.",
+            tell="“Count only outside.”", watch="Circling 3. Response: “Is that inside or outside?”"),
+        _gd(intro="Look at the hoop. How many beanbags altogether?", steps=["Count inside: 2.", "Count outside: 2.", "Count all: 4. Circle 4."],
+            tools=PW(4, 2, 2), point="Find the whole from 2 parts.", ell="Frame: “The whole is 4.”", tier2="Touch each beanbag once.",
+            tell="“Count all of them.”", watch="Circling 2. Response: “That is a part. Count them all.”"),
+        _gd(intro="The whole is 4. Color 2 parts.", steps=["Color some cubes red.", "Color the rest blue.", "Say the parts."],
+            tools=PW(4, 2, 2), point="★★ Make your own 2 parts of 4.", ell="Frame: “___ is a part and ___ is a part.”", tier2="Build a tower of 4 in 2 colors first.",
+            tell="“Color all 4. Use 2 colors.”", watch="Using 1 color. Response: “That is 4 and 0. Can you use 2 colors?”"),
+        _gd(intro="The whole is 5. 4 are inside.", steps=["Count inside: 4.", "Count on: 5.", "Draw 1 beanbag outside."],
+            tools=PW(5, 4, 1), point="★★★ Find the missing part.", ell="Frame: “If 4 is a part, the other part is 1.”", tier2="Use 5 counters and a paper hoop.",
+            tell="“5 altogether.”", watch="Drawing 5 outside. Response: “5 altogether. Count all of them.”", reveals="Finds a missing part. Skip if overloaded."),
+    ],
+    "exit": [
+        _gd(intro="5 beanbags. 3 are inside.", steps=["Count inside: 3.", "Count on: 4, 5.", "Say: “2 are outside. The whole is 5.”"],
+            tools=PW(5, 3, 2), point="Find the other part of 5.", reveals="Says 2 and names the whole. Note who says 5 for outside.",
+            ell="Frame: “3 is a part and ___ is a part.”", tier2="Allow 5 real beanbags.",
+            watch="Saying 3. Note it; do not correct during the exit ticket."),
+    ],
+})

@@ -39,7 +39,7 @@ L = dict(
         stem="I can see ___.",
     ),
     ido=[
-        dict(prompt="Count the dots.", svg=dplate(pts=[(-0.7, -0.8), (-0.7, -0.1), (-0.7, 0.6), (0.1, 0.6), (0.8, 0.6)], s=230),
+        dict(prompt="Count each dot.", svg=dplate(pts=[(-0.7, -0.8), (-0.7, -0.1), (-0.7, 0.6), (0.1, 0.6), (0.8, 0.6)], s=230),
              a="5. “I can see 5.”",
              notes="SHOW the dot plate. Touch and count each dot: '1, 2, 3, 4, 5.' SAY: 'I can see 5.' "
                    "Show 5 fingers and the 5 card. All say: 'I can see 5.'"),
@@ -81,7 +81,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
     dict(q=f'Circle the <b>night</b> picture.{V(opts(skycard(False, 120), skycard(True, 120), gap=40))}', a="the dark sky with the moon (on the right)",
          slide="Circle the night picture.", strand="Time", when="last week", calc=False),
-    dict(q=f'Count the dots.{V(dplate(4, s=140))}', a="4", slide="Count the dots.", strand="Number", when="last month", calc=False),
+    dict(q=f'Count each dot.{V(dplate(4, s=140))}', a="4", slide="Count each dot.", strand="Number", when="last month", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 L["student_intro"] = "In this lesson we will find how many, from 0 to 5."
