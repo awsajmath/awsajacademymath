@@ -196,7 +196,7 @@ def build(L, youdo=None, extra=None, exits=None):
     ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
+                   f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>',
                    notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
                               say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
     # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
@@ -204,7 +204,7 @@ def build(L, youdo=None, extra=None, exits=None):
     W4 = warm4(L)
     cells = ""
     for i, w in enumerate(W4):
-        v = visual(w, "wvis") if "Count the dots" not in w["slide"] else ""
+        v = visual(w, "wvis")
         big = " wcalc" if w.get("calc") else ""
         span = " span2" if w.get("full") else ""
         cells += (f'<div class="wcell{big}{span}"><b class="badge">{i + 1}</b><span class="wtag">{esc(w.get("strand", ""))}</span>'
@@ -214,7 +214,7 @@ def build(L, youdo=None, extra=None, exits=None):
                               do=("Students do box 1, then try box 2." if len(W4) <= 2 else "Students do all 4 boxes on page 1: 1 and 2 first, then 3 and 4. 4 minutes."),
                               watch="Anyone stuck on box 1 or 2: work it with them on the board.")))
     acells = "".join(f'<div class="acell"><b class="badge">{i + 1}</b><div class="atxt">{esc(w["slide"])}</div>'
-                     f'{visual(w, "avis") if "Count the dots" not in w["slide"] else ""}'
+                     f'{visual(w, "avis")}'
                      f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
                    notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))

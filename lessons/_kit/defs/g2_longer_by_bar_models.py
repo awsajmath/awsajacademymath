@@ -5,9 +5,9 @@ same unit, using drawings such as drawings of rulers and equations with a symbol
 (ideas only, redrawn). Pictures: comparison bars (two bars, the dashed gap is the difference, red ? = the unknown) and
 two objects over one ruler."""
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b2 import (cmp, bm, measure_set, frame, vis, finish, sheet_guide, warm_guide)
+from defs._cc_b2 import (cmp, bm, measure_set, frame, vis, pick, finish, sheet_guide, warm_guide)
 
-PM = '<span class="pick">+</span> <span class="pick">−</span>'
+PM = pick("+", "−")
 OP = lambda a, b, u: frame(f'{a} {PM} {b} = ?') + frame(f'? = {BOX} {"in" if u == "inches" else u}')   # circle + or −
 EQ = lambda e, u: frame(e) + frame(f'? = {BOX} {"in" if u == "inches" else u}')
 BAR = lambda a, b, d=None, u="": {"k": "barmodel", "mode": "compare", "bars": [{"label": a[0], "value": a[1]}, {"label": b[0], "value": b[1]}], "diff": "?", "unit": u, "answer": d}

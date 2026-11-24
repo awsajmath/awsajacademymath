@@ -548,6 +548,17 @@
    "ccss": "2.MD.D.9"
   },
   {
+   "id": "G2_Solve_longer_by_problems_bar_models",
+   "grade": "G2",
+   "title": "Solve 'longer by' problems using bar models",
+   "path": "lessons/g2-solve-longer-by-problems-using-bar-models/",
+   "sheet": "lessons/g2-solve-longer-by-problems-using-bar-models/sheet.pdf",
+   "extra": "lessons/g2-solve-longer-by-problems-using-bar-models/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #19",
+   "ccss": "2.MD.B.5"
+  },
+  {
    "id": "G2_One_step_word_problems_bar_models",
    "grade": "G2",
    "title": "Solve one-step word problems using bar models",
@@ -1959,17 +1970,6 @@
    "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
-   "id": "PK_Continue_patterns_beyond_10_10_13",
-   "grade": "PK",
-   "title": "Continue patterns beyond 10 (10-13)",
-   "path": "lessons/pk-continue-patterns-beyond-10-10-13/",
-   "sheet": "lessons/pk-continue-patterns-beyond-10-10-13/sheet.pdf",
-   "extra": "lessons/pk-continue-patterns-beyond-10-10-13/extra.pdf",
-   "slides": 17,
-   "wrm": "WRM Reception · Summer Block 1 · Step 2",
-   "ccss": "K.CC.A.2, K.CC.B.4"
-  },
-  {
    "id": "PK_Copy_and_continue_simple_patterns",
    "grade": "PK",
    "title": "Copy and continue simple patterns",
@@ -2000,6 +2000,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 4 · Step 4",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Explain_shape_arrangements",
+   "grade": "PK",
+   "title": "Explain shape arrangements",
+   "path": "lessons/pk-explain-shape-arrangements/",
+   "sheet": "lessons/pk-explain-shape-arrangements/sheet.pdf",
+   "extra": "lessons/pk-explain-shape-arrangements/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 4",
+   "ccss": "K.G.B.6"
   },
   {
    "id": "PK_Explore_capacity",
@@ -2149,8 +2160,8 @@
    "title": "Manipulate shapes",
    "path": "lessons/pk-manipulate-shapes/",
    "sheet": "lessons/pk-manipulate-shapes/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/pk-manipulate-shapes/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Summer Block 3 · Step 3",
    "ccss": "K.G.B.6"
   },

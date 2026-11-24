@@ -580,7 +580,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
             f'<div class="title">{L["title"]}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]} · Awsaj Academy</small></div>')
-    foot = f'<span>{L["grade"]} · {L["wrm"]} · {L["ccss"]} · Awsaj Academy</span>'
+    foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", ""), "Awsaj Academy") if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
@@ -739,7 +739,9 @@ FILL_GRADES = {'PK4', 'Kindergarten', 'Grade 1', 'Grade 2', 'Grade 3', 'Grade 4'
 def _cells(svg):
     """heights of the write-in cells drawn in a picture (white boxes with an outline, white circles)."""
     hs, sz = [], []
+    marked = 'data-cell=' in svg                                # explicit write-in cells (data-cell="1") win over guessing
     for r in _RECT.findall(svg):
+        if marked and 'data-cell=' not in r: continue
         if not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r: continue
         w, h = _NUM('width', r), _NUM('height', r)
         if w and h and 22 <= h <= 140 and 22 <= w <= 160 and 0.45 <= w / h <= 2.4: hs.append(h); sz.append((w, h))
