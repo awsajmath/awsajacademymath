@@ -29,7 +29,7 @@ L = dict(
              slide="Find the missing angle. 60° + ___° = 90°", strand="Angles", when="last term", calc=False),
     ],
     prereq=[
-        dict(q=f'Complete.<p class="big">1 foot = {BOX} inches</p>', a="12", slide="1 foot = ___ inches"),
+        dict(q=f'Circle the inches in 1 foot.{choices([10, 12, 100])}', a="12", slide="1 foot = ___ inches: 10, 12 or 100?"),
         dict(q=f'Circle the feet in 1 yard.{choices([3, 12, 36])}', a="3", slide="1 yard = ___ feet: 3, 12 or 36?"),
         dict(q='<p class="big">4 × 12 =</p>', a="48", slide="4 × 12 = ___", calc=True),
     ],
@@ -104,7 +104,7 @@ L["learn_guide"] = learn_guide(
 
 finish(L, {
     "prereq": [
-        N("We find how many inches are in 1 foot.", "A foot ruler shows 12 inches: 1 foot = 12 inches.", ["Show a foot ruler.", "Count the inches: 12."],
+        N("We find how many inches are in 1 foot.", "A foot ruler shows 12 inches: 1 foot = 12 inches.", ["Show a foot ruler.", "Count the inches: 12.", "Circle 12."],
           "Frame: “1 foot is 12 inches.”", "Use a real ruler.", "Writing 10. Response: “Count the inches on the ruler.”",
           tools=[{"k": "ruler"}], stuck="Gate: give the fact card."),
         N("We find how many feet are in 1 yard.", "3 foot rulers fit on a yardstick: 1 yard = 3 feet.", ["Lay 3 rulers on a yardstick.", "Circle 3."],

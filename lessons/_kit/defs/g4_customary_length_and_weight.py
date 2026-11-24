@@ -7,7 +7,6 @@ Pictures: two-column tables, a yard bar, a pound bar of 16 ounces and a plain ki
 import svg
 from lessons import BOX, choices, _gd
 from defs._cc_b5 import (conv_table, yard_bar, yard_row, unit_bars, scale_pic, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
-from defs._cc_b2 import measure
 
 def straight_split(a, r=170, fs=30):
     """a straight line (180°) split by a ray: a° on the left, ? on the right."""
@@ -47,8 +46,7 @@ L = dict(
     prereq=[
         dict(q='<p class="big">3 × 12 =</p>', a="36", slide="3 × 12 = ___", calc=True),
         dict(q='<p class="big">2 × 16 =</p>', a="32", slide="2 × 16 = ___", calc=True),
-        dict(q=f'Find the length.<div class="vis">{measure("pencil", 5, "in", n=6, word=False)}</div>{frame(f"{BOX} inches")}', a="5 inches",
-             slide="How long is the pencil?"),
+        dict(q=f'Circle the inches in 1 foot.{choices([10, 12, 100])}', a="12", slide="1 foot = ___ inches: 10, 12 or 100?"),
     ],
     intro=dict(
         vocab=[("foot (feet)", "12 inches; 3 feet = 1 yard"), ("pound", "16 ounces"), ("table", "rows and columns that show equal amounts")],
@@ -94,7 +92,7 @@ L["guide"] = guide(
     model="A two-column table (feet and inches, pounds and ounces), the yard bar (3 feet) and the pound bar (16 ounces).",
     avoid="Adding the unit fact (4 feet = 16 inches). Say: “4 groups of 12.” Say “mass”, not “weight”, in the steps.",
     strands=["multiply facts", "angles", "perimeter", "fractions"],
-    checks=["3 × 12 = 36.", "2 × 16 = 32.", "Read a ruler in inches: 5 inches."],
+    checks=["3 × 12 = 36.", "2 × 16 = 32.", "1 foot = 12 inches."],
     gate="if × 12 and × 16 are slow, give a multiplication chart or let students add 12 or 16 down the table.",
     vocab=[("foot (feet)", "12 inches; 3 feet = 1 yard"), ("pound", "16 ounces"), ("table", "rows and columns that show equal amounts")],
     words=["“How many inches in 1 foot? In 4 feet?”", "“Big unit to small unit: multiply.”", "“Each row adds 12.”"],
@@ -126,8 +124,8 @@ finish(L, {
           "Multiplication chart, column 3.", "Writing 15 (3 + 12). Response: “3 groups of 12.”", tools=[MC(3)], stuck="Gate: give the multiplication chart."),
         N("We multiply 2 by 16.", "2 groups of 16 is 16 and 16 more.", ["16 + 16 = 32."], "Frame: “2 times 16 is ___.”", "Count on 16 from 16 with base ten.",
           "Writing 18 (2 + 16). Response: “2 groups of 16.”", tools=[CV(2, 16, "")]),
-        N("We find the length of the pencil in inches.", "Length is the distance from 0 to the end, so start at 0.", ["Find 0 under the pencil.", "Read the end: 5."],
-          "Frame: “It is ___ inches.”", "Use a real ruler and pencil.", "Writing 6 (the last number). Response: “Look at the end of the pencil.”",
+        N("We find how many inches are in 1 foot.", "A foot ruler shows 12 inches: 1 foot = 12 inches.", ["Show a foot ruler.", "Count the inches from 0 to 12.", "Circle 12."],
+          "Frame: “1 foot is 12 inches.”", "Use a real foot ruler: count the inches together.", "Circling 10 or 100. Response: “Count the inches on the ruler.”",
           tools=[{"k": "ruler"}]),
     ],
     "ido": [
