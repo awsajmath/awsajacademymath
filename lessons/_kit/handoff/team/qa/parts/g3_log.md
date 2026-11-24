@@ -62,3 +62,28 @@
 
 ## PK_Explore_own_pattern_rules
 - [spelling-style] "round the plate / round the outside" -> "around" (US); same fix in Explore_capacity, Explore_grouping ("Draw a loop around"), Explore_height, Find_2_D_shapes_..._summer, Find_9_and_10
+
+## PK_Explore_sharing
+- [repeat] We Do 4 (6 dates on 3 plates) was the same as You Do ★★★ (6 apples on 3 plates) -> We Do 4 shares 9 dates: 3 on each plate (answer, notes, steps, tool, stem updated)
+- [spelling-style] notes "because she has more than me" (unnamed child as "she") -> "because you have more than me"
+
+## PK_Explore_simple_patterns
+- [wording-sped-ell] Check A "What shape is it?" (2 shapes, no command, nothing to mark on paper) -> "Circle the star." (slide: then name the other shape); note steps updated
+- [wording-sped-ell] Check B "Show me: copy me. Clap, jump." -> "Copy me: clap, jump."
+
+## PK_Explore_sorting_techniques
+- [layout-overflow] I Do 1, We Do 1, We Do 2: buttons ran out of the hoops (cut at the hoop and slide edges); I Do 2 crowded -> wider hoops (w=340/320), smaller buttons
+- [wording-sped-ell] Check B "Show me: the same or different?" -> "Compare the buttons. Same or different?"
+- [layout-overflow] Warm-up answers slide box 1: the long answer "the green apple (in the middle)" is drawn over the picture -> not fixed: answer text comes from shared _pk_w4.color (see Needs shared fix)
+
+## PK_Find_0_to_5
+- [repeat] You Do ★ "Circle the card that shows 0" (dot cards and a blank card) was the same task as Check A and the exit ticket -> "Circle the plate with 0 dates" (3 plates: 3, 0, 1); note updated
+- [picture-mismatch] We Do 1 "Sort: 0 or not 0": the cards were already in the hoops (gave the answer) -> 4 cards above 2 empty hoops
+- [layout-overflow] warm-up answers slide: long answer "the dark sky with the moon (on the right)" drawn over the picture -> "the night (right)"
+
+## PK_Find_1_2_and_3
+- [wording-sped-ell] You Do ★★★ prompt "Match." (no object) -> "Match each card to its number."
+- [layout-fill] Extra ★★★ match cards small -> size param raised (picture is width-limited; little change)
+
+## PK_Find_2_D_shapes_within_3_D_shapes
+- [unanswerable] exit "2. Find the circle print shape." with only a cube and a circle print drawn (answer "the cylinder or the cone" not in the picture) -> picture adds a cuboid and a cone; "2. Circle the shape that made the circle print." (the cone); steps, reveals and guide updated; multistep=False

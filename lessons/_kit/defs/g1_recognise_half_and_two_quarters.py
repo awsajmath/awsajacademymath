@@ -375,7 +375,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 1/2 of 12.",
         steps=["12 is in 2 equal groups.", "1/2: take 1 group.", "Count it: 6."],
         tools=[EG(2, 6), {"k": "counters", "n": 12}],
-        point="★★ 1/2 of 12 is 1 of 2 equal groups.", ell="Frame: “1/2 of 12 = ___.”", tier2="Share 12 counters onto 2 plates.",
+        point="★★ 1/2 of 12 is 1 of 2 equal groups, so share 12 into 2 groups: 6 in each.", ell="Frame: “1/2 of 12 = ___.”", tier2="Share 12 counters onto 2 plates.",
         tell="“Count only 1 group.”", watch="Writing 12 or 2. Response: “How many in 1 group?”"),
     _gd(intro="In this problem we find 2/4 of 12.",
         steps=["12 is in 4 equal groups of 3.", "2/4: take 2 groups.", "Count: 3, 6.", "Check: same as 1/2 of 12."],
@@ -405,12 +405,12 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we color 1/2 and 2/4 of 2 bars.",
         steps=["Top bar: color 1 of 2 parts.", "Bottom bar: color 2 of 4 parts.", "Compare: circle “same amount”."],
         tools=[FB(2, 1), FB(4, 2)],
-        point="See and say 1/2 = 2/4 with shapes.", reveals="Same amount colored. Students who color 1 quarter need the strips again.",
+        point="The same whole cut into 2 or 4 equal parts: 1 half covers the same amount as 2 quarters, so 1/2 = 2/4.", reveals="Same amount colored. Students who color 1 quarter need the strips again.",
         ell="Read aloud.", tier2="Read aloud; allow paper strips.", watch="Coloring 1 part of the bottom bar. Note it for tomorrow."),
     _gd(intro="In this problem we find 1/2 of 20 and 2/4 of 20.",
         steps=["20 in 4 equal groups of 5.", "1/2 of 20: 2 groups, 10.", "2/4 of 20: 2 groups, 10.", "Same answer."],
         tools=[EG(4, 5), {"k": "counters", "n": 20}],
-        point="Equivalence of amounts.", reveals="10 and 10. Students who write 5 for 2/4 took only 1 group.",
+        point="1/2 of 20 is 10 and 2/4 of 20 is 10, so 1/2 and 2/4 of the same amount are equal.", reveals="10 and 10. Students who write 5 for 2/4 took only 1 group.",
         ell="Read aloud.", tier2="Allow counters.", watch="Writing 5 for 2/4 of 20. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 

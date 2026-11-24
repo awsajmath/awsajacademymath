@@ -22,7 +22,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 10",
     warm_domains=["Position", "Number"],
     prereq=[
-        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(tenframe(6, s=60), numcards([3, 4, 5], w=60, h=72, fs=46), gap=18))}', a="4",
+        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(tenframe(6, s=40), numcards([3, 4, 5], w=48, h=58, fs=38), gap=14))}', a="4",
              slide="Count the gaps. Circle how many more make 10."),
         dict(q=f'Count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Count all the ducks."),
     ],
@@ -62,7 +62,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Count the ducks in each place. Circle how many altogether.",
-             svg=stack(scene(3, 4, 3, W=380, H=250, s=32), numcards([3, 4, 10], w=60, h=72, fs=46), gap=16),
+             svg=stack(scene(2, 3, 5, W=400, H=260, s=28), numcards([3, 5, 10], w=60, h=72, fs=46), gap=16),
              a="10"),
         dict(stars=1, prompt="Color 6 red, 2 yellow, 2 blue.", svg=tenframe(10, "ring", s=40),
              a="6 red, 2 yellow and 2 blue: 10 altogether"),
@@ -182,11 +182,11 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the ducks in 3 places.",
-        steps=["Count the log: 3.", "Count the pond: 4.", "Count the grass: 3.", "Count all and circle 10."],
-        tools=[{"k": "partwhole", "whole": 10, "parts": [3, 4, 3]}, {"k": "tenframe", "count": 10}],
-        point="3, 4 and 3 make 10 altogether. Altogether means all the parts.", ell="Frame: “There are 10 altogether.”", tier2="Put a counter on each duck as you count.",
+        steps=["Count the log: 2.", "Count the pond: 3.", "Count the grass: 5.", "Count all and circle 10."],
+        tools=[{"k": "partwhole", "whole": 10, "parts": [2, 3, 5]}, {"k": "tenframe", "count": 10}],
+        point="2, 3 and 5 make 10 altogether. Altogether means all the parts.", ell="Frame: “There are 10 altogether.”", tier2="Put a counter on each duck as you count.",
         tell="“Count all 3 places.”",
-        watch="Circling 3 or 4 (one part). Response: “That is one part. Altogether means all the ducks. Count them all.”"),
+        watch="Circling 3 or 5 (one part). Response: “That is one part. Altogether means all the ducks. Count them all.”"),
     _gd(intro="In this problem we color 3 parts.",
         steps=["Color 6 red.", "Color 2 yellow.", "Color 2 blue.", "Count all: 10."],
         tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [6, 2, 2]}],

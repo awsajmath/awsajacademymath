@@ -40,7 +40,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count the counters.{vis(tfn(14, cell=22))}{big("{B}")}', a="14", slide="Count the counters."),
-        dict(q=f'Count forwards.{vis(trk([37, 38, 39, None], cell=40, h=40, fs=22))}', a="40", slide="Count forwards: 37, 38, 39, ___"),
+        dict(q=f'Count forwards.{vis(trk([38, 39, None], cell=44, h=44, fs=24))}', a="40", slide="Count forwards: 38, 39, ___"),
         dict(q=f'Count in 10s.{vis(rods(5, s=10, gap=5))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
     ],
     intro=dict(
@@ -61,11 +61,11 @@ L = dict(
              notes="A rod is 1 ten. Count the rods: 10, 20, 30, 40. Count on the cubes: 41 … 47."),
     ],
     wedo=[
-        dict(prompt="Count the counters. Complete the sentences.", svg=tfn(35, cell=24),
+        dict(prompt="Count the counters. Complete the sentences.", svg=tfn(35, cell=24, per=2),
              work=TOS, a="3 tens and 5 ones. The number is 35.",
              notes="Count the full frames in 10s: 10, 20, 30. Count on: 31 … 35."),
         dict(prompt="Kim has these tens. Ron has these ones. Find the number they make.",
-             svg=svg.side_by_side(tfn(20, cell=24), group("counter", 3, s=40, per=3), gap=50),
+             svg=svg.side_by_side(tfn(20, cell=24, per=1), group("counter", 3, s=40, per=3), gap=40),
              work=TOT, a="23 (2 tens and 3 ones)",
              notes="Kim: 2 tens, 20. Ron: 3 ones. 20 and 3 make 23."),
         dict(prompt="Count the tens. Count the ones. Complete.", svg=tens_ones(1, 8),
@@ -76,8 +76,8 @@ L = dict(
              notes="23: 2 tens and 3 ones. Draw 2 long rods, then 3 small squares."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the tens and ones. Complete the sentences.", svg=tens_ones(2, 5),
-             work=TOS, a="2 tens and 5 ones. The number is 25."),
+        dict(stars=1, prompt="Count the tens and ones. Complete.", svg=tens_ones(2, 5),
+             work=TO, a="2 tens and 5 ones (25)"),
         dict(stars=1, prompt="Count the counters. Complete the sentences.", svg=tfn(34, cell=24),
              work=TOS, a="3 tens and 4 ones. The number is 34."),
         dict(stars=1, prompt="Count the tens. Count the ones. Complete.", svg=tens_ones(1, 6),
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count the counters on 2 ten frames.", steps=["The full frame is 10.", "Count on: 11, 12, 13, 14.", "Write 14."], tools=[{"k": "tenframe", "count": 10, "count2": 4}],
         point="A full ten frame is 10: count on from 10.", ell="Frame: “There are 14 counters.”", tier2="Touch each counter on the second frame.",
         watch="Counting all from 1 and losing count. Response: “The full frame is 10. Count on.”"),
-    _gd(intro="In this problem we count forwards past 39.", steps=["Read 37, 38, 39.", "The number after 39 is 40.", "Write 40."], tools=[{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}],
+    _gd(intro="In this problem we count forwards past 39.", steps=["Read 38, 39.", "The number after 39 is 40.", "Write 40."], tools=[{"k": "numbertrack", "from": 37, "to": 40, "hide": [40]}],
         point="After 39 comes a new ten: 40.", ell="Frame: “After 39 comes 40.”", tier2="Use a hundred square.",
         watch="Writing 310. Response: “After 39 comes forty.”"),
     _gd(intro="In this problem we count 5 tens in 10s.", steps=["Touch each rod.", "Say 10, 20, 30, 40, 50.", "Write 50."], tools=[BU(5, 0)],
@@ -238,3 +238,6 @@ for p, g in zip(L["exit"], [
         ell="Read aloud: “Draw 32.”", tier2="Read aloud; allow real rods and cubes.", watch="Drawing 32 squares. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+# QA (g6): K cap 4 pages. I Do 1 (4 full ten frames and 6) is the same model as We Do 1 (3 full ten frames and 5): the
+# We Do keeps the ten-frame model, the I Do starts with the pencil packs.
+del L["ido"][0]

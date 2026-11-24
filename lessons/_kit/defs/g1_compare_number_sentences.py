@@ -199,7 +199,7 @@ guides(L, "wedo", [
 guides(L, "youdo", [
     _gd(intro="In this problem we compare 4 + 3 and 4 + 5.", steps=["1. Look at the bars.", "2. Which bar is longer?", "3. Write <, > or =."],
         tools=[BARS(("4 + 3", 7), ("4 + 5", 9))],
-        point="The longer bar is the greater side.", tell="“The open side faces the longer bar.”", ell="Frame: “4 + 3 is less than 4 + 5.”",
+        point="The bar shows the value of each side: 4 + 5 is longer, so 4 + 3 is less.", tell="“The open side faces the longer bar.”", ell="Frame: “4 + 3 is less than 4 + 5.”",
         tier2="Build with cubes.", watch="Writing >. Response: “Which bar is longer?”"),
     _gd(intro="In this problem we compare 7 + 22 and 4 + 22.", steps=["1. What is the same? 22.", "2. Compare 7 and 4.", "3. Write >."],
         tools=[{"k": "compare", "a": 29, "b": 26}],
@@ -211,11 +211,11 @@ guides(L, "youdo", [
         tier2="Use a hundred square to add.", watch="Writing > because 30 > 29. Response: “Compare the whole side.”"),
     _gd(intro="In this problem we cross out counters, then compare.", steps=["1. Cross out 5 on the top row.", "2. Cross out 4 on the bottom row.", "3. Count what is left.", "4. Write the symbol."],
         tools=[{"k": "counters", "n": 10, "rows": 10}],
-        point="★★ 5 left and 5 left: equal.", tell="“Count what is left, not what you crossed out.”", ell="Frame: “10 − 5 is equal to 9 − 4.”",
+        point="★★ After crossing out, both rows have 5 left, so the 2 sides have the same value: =.", tell="“Count what is left, not what you crossed out.”", ell="Frame: “10 − 5 is equal to 9 − 4.”",
         tier2="Use real counters.", watch="Writing >. Response: “Count what is left on each row.”"),
     _gd(intro="In this problem we compare 20 − 5 and 20 − 6.", steps=["1. Both start at 20.", "2. 20 − 6 takes away more.", "3. So 20 − 5 is greater: >."],
         tools=[{"k": "compare", "a": 15, "b": 14}],
-        point="★★ Take away less, more is left.", tell="“Who takes away more?”", ell="Frame: “I take away more, so ___ is less.”",
+        point="★★ Both start at 20; taking away 5 is less than taking away 6, so more is left: >.", tell="“Who takes away more?”", ell="Frame: “I take away more, so ___ is less.”",
         tier2="Check: 15 and 14.", watch="Writing < because 6 > 5. Response: “6 is taken away. Less is left.”"),
     _gd(intro="In this problem we check if 16 = 10 + 5 is true.", steps=["1. Read the = sign: both sides must have the same value.", "2. Work out 10 + 5 = 15.", "3. 16 and 15 are not the same.", "4. Circle False."],
         tools=[{"k": "compare", "a": 16, "b": 15}],
@@ -234,7 +234,7 @@ guides(L, "youdo", [
 ])
 guides(L, "exit", [
     _gd(intro="In this problem we compare 13 + 5 and 13 + 9.", steps=["Same 13.", "5 or 9: 9 is more.", "Write <."],
-        point="Compare by the part that is different.", reveals="<. Students who work out both sides can compare, but not yet reason.", ell="Read aloud.",
+        point="Both sides start with 13, so only 5 and 9 decide: 13 + 9 is greater.", reveals="<. Students who work out both sides can compare, but not yet reason.", ell="Read aloud.",
         tier2="Read aloud; allow bars.", watch="Writing >. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem we check if 20 − 7 = 8 + 5 is true.", steps=["Work out 20 − 7 = 13.", "Work out 8 + 5 = 13.", "Same value: circle True."],
         tools=[{"k": "compare", "a": 13, "b": 13}],

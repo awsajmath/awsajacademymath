@@ -11,7 +11,7 @@ PW = lambda whole, part: svg.part_whole(whole, [part, None], r=38, gap=40)
 
 def frames(a, b, c):
     """a + b on the left (red + yellow), c on the right (blue): the right side needs the missing part."""
-    return sides(tf(a, add=b, cell=40), tf(c, cell=40, col=BLUE, frames=2), fs=56)
+    return sides(tf(a, add=b, cell=32), tf(c, cell=32, col=BLUE, frames=2), fs=48)
 
 
 L = dict(
@@ -83,7 +83,7 @@ for _k in ("ido", "wedo", "youdo"):
     for _p in L[_k]:
         _p["wide"] = True
 # part-whole items sit 2 to a row (they fit half width); keeps the sheet within the 5-page cap
-for _p in L["wedo"][:3] + [L["youdo"][1], L["youdo"][4]]:
+for _p in [L["ido"][1]] + L["wedo"][:3] + [L["youdo"][1], L["youdo"][4]]:
     _p["wide"] = False
 
 L["student_intro"] = "In this lesson we will find a missing number. Both sides of = must be equal."
@@ -91,7 +91,7 @@ L["student_intro"] = "In this lesson we will find a missing number. Both sides o
 L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>smaller</b> number.{picks(53, 35)}', "35", "Circle the smaller number: 53 or 35.", "Place value", "last month"),
-    W('Find 10 less.' + eq("62 − 10 = {B}"), "52", "Find 10 less: 62 − 10 = ___", "Place value", "last week"),
+    W(calc("62 − 10"), "52", "Find 10 less: 62 − 10 = ___", "Place value", "last week", calc=True),
     W(f'Count the money.{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
       "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
 ]
@@ -178,16 +178,16 @@ guides(L, "wedo", [
 ])
 guides(L, "youdo", [
     _gd(intro="In this problem we make both sides the same.", steps=["1. The left side shows 14.", "2. The right side shows 12.", "3. How many more to make 14?", "4. Write it."],
-        tools=[TF(14, 12)], point="Both sides must show the same number.", tell="“Count the empty boxes you need.”",
+        tools=[TF(14, 12)], point="= means both sides have the same value, so 12 + ? must make 14, like 10 + 4.", tell="“Count the empty boxes you need.”",
         ell="Frame: “12 and ___ make 14.”", tier2="Put counters on the right frame.", watch="Writing 4. Response: “12 + 4 is 16. Is that 14?”"),
     _gd(intro="In this problem we partition 9 to match 15.", steps=["1. 15 is 10 and 5.", "2. Partition 9 into 5 and ___.", "3. Write the missing number."],
-        tools=[PWT(9, 5)], point="Partition to match the other side.", tell="“Find the part that is already on the other side.”",
+        tools=[PWT(9, 5)], point="15 is 10 and 5 more, so partition 9 into 5 and 4: the missing number is 4.", tell="“Find the part that is already on the other side.”",
         ell="Frame: “9 can be partitioned into 5 and ___.”", tier2="Use 9 cubes.", watch="Writing 5. Response: “5 is the part we match. What is the other part?”"),
     _gd(intro="In this problem the missing number is on the left.", steps=["1. 10 + 5 = 15.", "2. 12 and what make 15?", "3. Write it."],
         tools=[TF(12, 15)], point="The missing number can be on either side.", tell="“Read the whole line first.”",
         ell="Choral: “12 plus something is equal to 10 plus 5.”", tier2="Work out 10 + 5 first.", watch="Writing 15. Response: “Read it again. Both sides must be 15.”"),
     _gd(intro="In this problem we find a missing number to take away.", steps=["1. 10 + 2 = 12.", "2. 17 take away what is 12?", "3. Write it."],
-        tools=[{"k": "numberline", "from": 10, "to": 17}], point="★★ Subtract to make the sides equal.", tell="“Work out the side you know first.”",
+        tools=[{"k": "numberline", "from": 10, "to": 17}], point="★★ 17 take away the missing number must leave 12, the value of the other side.", tell="“Work out the side you know first.”",
         ell="Frame: “17 take away ___ is 12.”", tier2="Count back on a number line.", watch="Writing 12. Response: “17 − 12 is 5, not 12.”"),
     _gd(intro="In this problem we partition 9 in subtraction.", steps=["1. 56 is 6 more than 50.", "2. Partition 9 into 6 and 3.", "3. Take away 3 from 50."],
         tools=[PWT(9, 6)], point="★★ Start with 6 less, so take away 6 less.", tell="“Take away less when you start with less.”",
@@ -206,9 +206,9 @@ guides(L, "youdo", [
 ])
 guides(L, "exit", [
     _gd(intro="In this problem we find a missing number to add.", steps=["25 is 5 more than 20.", "5 less than 9 is 4."],
-        point="Match the parts.", reveals="4. Students who write 14 are adding 5 more.", ell="Read aloud.", tier2="Read aloud.",
+        point="25 is 5 more than 20, so the missing number is 5 less than 9: 4.", reveals="4. Students who write 14 are adding 5 more.", ell="Read aloud.", tier2="Read aloud.",
         watch="Writing 14. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem we find a missing number to take away.", steps=["50 is 3 less than 53.", "3 less than 9 is 6."],
-        point="Balance with subtraction.", reveals="6. Shows: the subtraction direction.", ell="Read aloud.", tier2="Read aloud.",
+        point="50 is 3 less than 53, so we take away 3 less: 9 − 3 = 6.", reveals="6. Shows: the subtraction direction.", ell="Read aloud.", tier2="Read aloud.",
         watch="Writing 12. Note it for tomorrow."),
 ])

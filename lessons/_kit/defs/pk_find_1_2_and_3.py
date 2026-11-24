@@ -68,7 +68,7 @@ L = dict(
              a="3"),
         dict(stars=2, prompt="Count the fingers. Circle the number.", svg=side(A.hand(2, s=130), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=70),
              a="2"),
-        dict(stars=3, prompt="Match.", svg=hmatch([one("banana", 80), ROWS("cookie", 3, 52), ROWS("bird", 2, 60)], [2, 3, 1], size=96, vgap=60),
+        dict(stars=3, prompt="Match each card to its number.", svg=hmatch([one("banana", 80), ROWS("cookie", 3, 52), ROWS("bird", 2, 60)], [2, 3, 1], size=130, vgap=60),
              a="1 banana to 1, 3 cookies to 3, 2 birds to 2"),
     ],
     exit=[

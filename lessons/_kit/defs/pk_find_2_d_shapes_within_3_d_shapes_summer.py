@@ -79,8 +79,8 @@ L = dict(
         dict(stars=3, prompt="Draw the shape the box prints.", svg=stack(solid("cuboid", 150, "orange"), drawbox(240, 150), gap=20, write=True), a="a rectangle"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the flat face of the tin. Circle its shape.", svg=side(solid("cylinder", 150, "green"), opts(shp("square", 80), shp("circle", 84, FACE), shp("tri", 90), write=False), gap=50, write=True), work="",
-             a="the circle; then “It is a cylinder because it has circle faces.”"),
+        dict(wide=True, prompt="Find the flat face of the cone. Circle its shape.", svg=side(solid("cone", 150, "orange"), opts(shp("square", 80), shp("tri", 90), shp("circle", 84, FACE), write=False), gap=50, write=True), work="",
+             a="the circle; then “It is a cone because it has a circle face.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -173,11 +173,11 @@ attach(L,
             reveals="Sees the 2-D face of a 3-D shape."),
     ],
     exit=[
-        _gd(intro="Feel the tin. What shape is its face?",
-            steps=["Feel the flat end.", "Circle the shape of the face.", "Say: “It is a cylinder because it has circle faces.”"],
-            tools=S3(shape="cylinder", show=["faces2d"]),
+        _gd(intro="Feel the cone. What shape is its flat face?",
+            steps=["Feel the flat end.", "Circle the shape of the face.", "Say: “It is a cone because it has a circle face.”"],
+            tools=S3(shape="cone", show=["faces2d"]),
             point="Name a 2-D face and link the 3-D shape to its faces.", reveals="Circles the circle and says the stem.",
-            ell="Frame: “It is a ___ because it has ___ faces.”", tier2="Allow a real tin to feel.",
-            watch="Calls the face a cylinder. Note it; do not correct during the exit ticket."),
+            ell="Frame: “It is a ___ because it has ___ faces.”", tier2="Allow a real cone to feel.",
+            watch="Circles the triangle (the side view of a cone), or calls the face a cone. Note it; do not correct during the exit ticket."),
     ])
 set_warm(L, "find2d")

@@ -20,13 +20,17 @@ def eq(t):
 
 
 T = dict(cell=62, h=58, fs=27)
+# QA g6: Check B as one picture (the given fact over the one to complete), so the check row stays on page 1
+FACTS = svg._svg(200, 130, '<text x="10" y="46" font-family="Andika, sans-serif" font-size="40">9 − 4 = 5</text>'
+                 '<text x="10" y="112" font-family="Andika, sans-serif" font-size="40">9 − 5 =</text>'
+                 '<rect x="138" y="72" width="56" height="52" fill="white" stroke="#222" stroke-width="2.5"/>').replace('<svg ', '<svg data-write="1" ', 1)
 STEM = "If ___ is the whole and ___ is a part, then the other part must be ___."
 
 W4, WARM = w4([
     wcount(8),
     dict(q=f'Circle the <b>taller</b> tower.{vis(wtowers(3, 6, s=22))}', a="the tower on the right", slide="Circle the taller tower.", strand="Height", when="last term"),
     wtrack("Count in 10s.", [40, 50, 60, None], 70),
-    wtens(9),
+    wtens(5),
 ])
 
 L = dict(
@@ -40,9 +44,9 @@ L = dict(
     warm_domains=["Counting", "Height", "Count in 10s", "Place value"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find 1 less than 6.{vis(trk([None, 6, 7], **T))}', a="5", slide="Find 1 less than 6."),
-        dict(q=f'Complete.{big("9 − 4 = 5")}{big("9 − 5 = {B}")}', a="4", slide="9 − 4 = 5. So 9 − 5 = ___"),
-        dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 4], r=24))}', a="7", slide="The parts are 3 and 4. Find the whole."),
+        dict(q=f'Write 1 less than 6.{vis(trk([None, 6, 7], cell=48, h=46, fs=24))}', a="5", slide="Find 1 less than 6."),
+        dict(q=f'Complete.{vis(FACTS)}', a="4", slide="9 − 4 = 5. So 9 − 5 = ___"),
+        dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 4], r=20))}', a="7", slide="The parts are 3 and 4. Find the whole."),
     ],
     intro=dict(
         vocab=[("missing number", "the number in the box"), ("part", "some of it"), ("whole", "all of it")],
@@ -62,9 +66,9 @@ L = dict(
              notes="Start on 3. Count the jumps to 9: 6."),
     ],
     wedo=[
-        dict(prompt="3 frogs. Some more jump in. Now there are 8. Find how many jumped in.", svg=tfn(3, add=5, cell=52),
+        dict(prompt="3 frogs. Some more jump in. Now there are 8. Find how many jumped in.", svg=plain_row(3, "frog", s=60),
              work=eq("3 + [] = 8"), a="5. 3 + 5 = 8",
-             notes="The whole is 8. 3 were there first. The new ones: 5."),
+             notes="The whole is 8. 3 were there first. Count on from 3 to 8: 5 jumped in."),
         dict(prompt="Complete the part-whole model and the sentence.", svg=pwc(9, 0, 5),
              work=eq("[] + 5 = 9"), a="4. 4 + 5 = 9",
              notes="The whole is 9. One part is 5. The other part: 4."),
@@ -82,11 +86,11 @@ L = dict(
              work=eq("[] + 2 = 7"), a="5. 5 + 2 = 7"),
         dict(stars=1, prompt="6 apples. Some are eaten. Now there are 4. Find how many were eaten.", svg=take_row(6, 2, "apple", s=50, gap=8),
              work=eq("6 - [] = 4"), a="2. 6 − 2 = 4"),
-        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nline(start=4, jumps=[(6, RED)], circles=(4, 10), unit=52, fs=28),
+        dict(stars=2, wide=True, prompt="Use the number line. Find the missing number.", svg=nline(start=4, jumps=[(6, RED)], circles=(4, 10), unit=52, fs=28),
              work=eq("4 + [] = 10"), a="6. 4 + 6 = 10"),
-        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nl10(start=10, back=3, rings=(10,)),
+        dict(stars=2, wide=True, prompt="Use the number line. Find the missing number.", svg=nl10(start=10, back=3, rings=(10,)),
              work=eq("10 - [] = 7"), a="3. 10 − 3 = 7"),
-        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nl10(),
+        dict(stars=2, wide=True, prompt="Use the number line. Find the missing number.", svg=nl10(),
              work=eq("[] - 2 = 5"), a="7. 7 − 2 = 5"),
         dict(stars=3, prompt="Kim thinks of a number. Find the number.", svg=think("Kim", "8 more than|my number is 10."),
              work=eq("[] + 8 = 10"), a="2. 2 + 8 = 10"),
@@ -177,7 +181,7 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 3 frogs. Some more jump in. Now 8.",
-        steps=["First 3: red.", "Now 8: the whole.", "Count the yellow: 5.", "Write 5."],
+        steps=["First 3 frogs: a part.", "Now 8: the whole.", "Count on from 3 to 8: 4, 5, 6, 7, 8.", "That is 5 more. Write 5."],
         tools=[PW(8, 3, "?", 5), {"k": "tenframe", "count": 8}],
         point="The new frogs are the missing part: from 3 to 8.", say="“If 8 is the whole and 3 is a part …”",
         ell="Partners say the stem together.", tier2="Count on from 3 on the ten frame.",

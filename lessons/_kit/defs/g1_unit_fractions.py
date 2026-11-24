@@ -8,6 +8,22 @@ from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pi
                         rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, nl100, INK, SHADE, F)
 from defs._cc_b1 import obj
 from lessons import yes_no
+from defs._yb18 import SBOX, BOX
+from defs._g2_numberline import nl as NL
+
+# A stacked 1-over-box written with no spaces inside the fraction's tags ("<span/class=...>", valid HTML): the sheet
+# renderer's no-wrap regex in render_sheet2._answers ((\S*\s*<span class="box...) otherwise starts inside the
+# denominator tag and prints 'class="fd">' as text (seen on this sheet, 24 Nov). Overrides _yb18.fr for this lesson.
+UNIT_BOX1 = '<span/class="sfrac"><span/class="fn">1</span><span/class="fd">' + SBOX + '</span></span>'
+
+
+def fr(text):
+    text = text.replace("1/{S}", UNIT_BOX1)
+    return f'<p class="frame">{text.replace("{B}", BOX).replace("{S}", SBOX)}</p>'
+
+
+def frs(*texts):
+    return "".join(fr(t) for t in texts)
 
 
 def cube_tower(n, shaded=(0,), s=44):
@@ -38,9 +54,9 @@ def hexagon(r=60):
 
 WARM4 = [
     calc("7 + 7 =", "14", "Addition", "fluency"),
-    Wm(wq("How many sides?", hexagon(), "{B}"), "6", "How many sides does the shape have?", "Shape", "last term"),
-    Wm(big("6 tens and 2 ones = {B}"), "62", "6 tens and 2 ones = ___", "Place value", "last month"),
-    Wm(wq("What number is the arrow on?", nl100(90), "{B}"), "90", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Count the sides.", hexagon()) + fr("{B}"), "6", "Count the sides of the shape.", "Shape", "last term"),
+    Wm(wq("Write the number.") + fr("60 + 2 = {B}"), "62", "Write the number: 60 + 2 = ___", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", nl100(90), "{B}"), "90", "Write the number the arrow is on.", "Number line", "last week"),
 ]
 
 FRAC3 = ("{S} parts", "{S} shaded", "1/{S}")
@@ -54,7 +70,7 @@ L = dict(
     ccss="1.G.A.3",
     wrm="WRM Year 2 · Summer Block 1 · Step 10",
     prereq=[
-        dict(q=wq("How many equal parts?", tri4(), "{B}"), a="4", slide="How many equal parts?"),
+        dict(q=wq("Count the equal parts.", tri4(), "{B}"), a="4", slide="Count the equal parts."),
         dict(q=wq("Find 1/2 of 10.", cbar(2, fill=[5, 5]), "{B}"), a="5", slide="Find 1/2 of 10."),
         dict(q=wq("Are the parts equal? Circle.", rect_parts([1, 2], w=180, h=90)) + yes_no(), a="no", slide="Are the parts equal?"),
     ],

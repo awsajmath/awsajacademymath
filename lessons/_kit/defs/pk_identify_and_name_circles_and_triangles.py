@@ -176,8 +176,3 @@ attach(L, {
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.nextnum([1, 2]), _E[1], _E[0], w.heavy("dog", "feather", "left", when="last month")])
-
-# QA: the long strand tag overlapped the 2-line prompt on the warm-up slide
-for _w4 in L["warm4"]:
-    if _w4.get("strand") == "Numbers to 3":
-        _w4["strand"] = "Number"

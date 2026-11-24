@@ -86,11 +86,11 @@ L = dict(
         dict(stars=2, prompt="About how long is a teacher's desk? Circle.", work=choices(["4 inches", "4 feet"]), a="4 feet"),
         dict(stars=2, prompt="About how long is a pencil? Circle.", work=choices(["6 inches", "6 feet"]), a="6 inches"),
         dict(stars=3, prompt="Circle True or False. Tiny says the pencil is 6 inches long.", svg=ruler(6, 60, 5, "pencil", start=1), work=TF + IN, a="False. It goes from 1 to 6, so it is 5 inches."),
-        dict(stars=3, prompt="1 foot is 12 inches. How many inches are 2 feet?", work=fr("2 feet = {B} inches"), a="24 inches"),
+        dict(stars=3, prompt="1 foot is 12 inches. How many inches are 2 feet?", work=fr("2 feet = {B}"), a="24 inches"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the length of the crayon.", svg=ruler(6, 60, 4, "crayon"), work=IN, a="4 inches"),
-        dict(wide=True, prompt="About how long is a guitar? Circle.", work=choices(["3 cm", "3 inches", "3 feet", "3 meters"]), a="3 feet"),
+        dict(prompt="Find the length of the crayon.", svg=ruler(6, 60, 4, "crayon"), work=IN, a="4 inches"),
+        dict(prompt="About how long is a guitar? Circle.", work=choices(["3 cm", "3 inches", "3 feet", "3 meters"]), a="3 feet"),
     ],
 )
 L["student_intro"] = "In this lesson we will measure in inches and estimate lengths in inches and feet."

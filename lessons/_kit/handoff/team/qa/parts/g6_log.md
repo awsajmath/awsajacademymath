@@ -43,3 +43,24 @@
 
 ## K_Find_a_half_of_an_object_or_a_shape
 - [wording-sped-ell] Check A and B, You Do 8, exit 2: questions with no command verb / not saying the second choice ("Is the circle cut in half?", "True or false?") -> "Circle Yes or No. ...", "Circle True or False. Circle equal or not equal."
+
+## K_Groups_of_tens_and_ones
+- [layout-overflow] Check row ran 5 mm below the page and past the side (Check B track, Check C rods) -> smaller track (38, 39, ___) and rods
+- [layout-overflow] You Do 4, 5, 7 and exit 1 number sentences: digits 7.7 mm beside 20 mm boxes (num-size FAIL) -> big type (40pt) rows
+- [ccss-test-type] NBT test Q1 (1 ten rod + cubes, "__ ten __ ones" for a teen number) missing -> We Do 3 (1 rod, 8 cubes) and You Do 3 (1 rod, 6 cubes) now use the "[] ten and [] ones" frame; notes rewritten
+- [layout-pages] sheet was 6 pages -> I Do 1 (4 ten frames and 6, same model as We Do 1) removed, the two-sentence frames joined into one ("[] tens and [] ones is []."): now 5 pages -> not fixed: still 1 over the K cap (every ten-frame / rod picture and big-type sentence takes a full row; the exit is planned at half a page)
+- [omission] Extra cap drops We Do 3/4 (teen rod, draw 23) and You Do 8 -> not fixed (same cause)
+- [teacher-notes] I Do and We Do Point lines were labels only -> conceptual (a rod is 10 cubes, so count it as 10)
+
+## K_Measure_length_using_objects
+- [wording-sped-ell] Warm-up 3 "1 more." (no command, unclear) -> "Write 1 more than 15."
+- [wording-sped-ell] 10 prompts were questions with no command verb ("How long is the pencil?", "Is Tiny right?") -> "Count the cubes. How long is the pencil?", "... Circle Yes or No."
+- [omission] We Do 4 (Jo: pen not level with the cubes) is dropped by the Extra cap -> not fixed: exit 2 practices the same start-level check
+
+## K_Missing_number_problems
+- [layout-overflow] Check row ended 4 mm below page 1 (Check B two big lines) -> Check B drawn as one picture (9 − 4 = 5 over 9 − 5 = [box]), smaller part-whole in Check C, warm-up 4 is 5 tens (shorter picture)
+- [picture-mismatch] We Do 1: "3 frogs. Some more jump in." showed a ten frame with the 5 new ones in yellow (gave the answer away) -> a row of 3 frogs; steps say count on from 3 to 8
+- [wording-sped-ell] Check A "Find 1 less than 6." -> "Write 1 less than 6."
+- [layout-fill] ★★ number-line You Do (0 to 10 with jumps) were tiny in half cells -> wide rows
+- [layout-pages] still 5 pages (cap 4) -> not fixed: I Do 3 number line and the part-whole We Do take full rows; the planner cannot move I Do
+- [omission] We Do 4 (Tiny thinks of a number) and You Do 8 dropped by the Extra cap -> not fixed (same cause)

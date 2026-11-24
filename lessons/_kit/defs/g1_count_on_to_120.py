@@ -36,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
         dict(q=f'Count on.<div class="vis">{trk([58, 59, None], cell=56, h=48, fs=23)}</div>', a="60", slide="Count on: 58, 59, ___"),
-        dict(q=f'<p class="big">10 tens = {SBOX}</p>', a="100", slide="10 tens = ___"),
+        dict(q=f'Count the straws.<div class="vis">{bundles(10, loose=0, s=0.45, per=5)}</div>' + eq("{B}"), a="100", slide="10 bundles of 10 straws. Count in 10s: ___"),
     ],
     intro=dict(
         vocab=[("count on", "start at a number and say 1 more each time"), ("one hundred ___", "101 is one hundred one"), ("120 chart", "numbers 1 to 120 in rows of 10")],

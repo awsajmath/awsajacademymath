@@ -39,3 +39,32 @@
 - [layout-overflow] Warm-up 4 "Write < or >" num-size FAIL -> "Circle < or >." with "467 ___ 476" and two choice chips
 - [layout-fill] Exit 2 in Extra Practice: picture 22% of its full-page cell (FAIL) -> problem no longer wide (svg + work), picture now fills
 - [teacher-notes] 15 Points were bare equations ("52 − 36 = 16.") -> each says why (same start, so the dashed gap is how much longer; the longer bar is the shorter bar plus the gap, so add)
+
+## G2_Measure_estimate_inches_feet
+- [ccss-test-type] MD test Q4 (4-choice best unit, same number) missing; exit 2 (car: 12 inches / 12 feet) had also been pushed to Extra Practice -> exit 2 now "About how long is a guitar? Circle." 3 cm / 3 inches / 3 feet / 3 meters; both exit problems half width so both stay on the exit half page; notes and guide updated
+- [other] warm-up boxes 1 (9 + 8) and 4 (70 + ? = 100) one strand -> box 1 now "Circle the time" (3 o'clock); Rotate line and warm_domains updated
+- [teacher-notes] every Point was a label ("Measure from 0.", "Choose the unit.") -> each now says why (the end number counts the inch spaces; not at 0: count the spaces covered, 5 − 2; a pencil is shorter than 1 foot ruler...)
+- [layout-overflow] You Do 8 (multistep): check_layout "center" FAIL -> not fixed: check_layout .mleft issue (Needs shared fix)
+
+## G2_Measure_in_centimetres_and_millimetres
+- [layout-overflow] Check B "1 cm = [ ] mm" crossed its cell edge by 5.7 mm (FAIL) -> "Count the mm in 1 cm." with "[ ] mm"
+- [layout-overflow] You Do 6 (Extra) num-size FAIL on "63 mm = [ ] cm and [ ] mm" -> "63 mm" in large type, "= [ ] cm and [ ] mm" below
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both now on the exit half page
+- [spelling-style] check_layout "UK spelling centimetres/millimetres" FAIL comes from the lesson TITLE -> not fixed: titles must stay as the site spells them (all other text is US)
+- [layout-overflow] You Do 8 (Extra, multistep): center + space FAIL -> not fixed: check_layout .mleft issue (Needs shared fix)
+
+## G2_Measure_in_metres_and_centimetres
+- [other] warm-up boxes 1 (8 + 7) and 4 (54 − 27) one strand -> box 1 now "Circle the time" (half past 9); Rotate line and warm guide updated
+- [layout-pages] exit 2 (bookcase tool) was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 7 Points were bare readings ("0 to 5: 5 cm.") -> say why (each space is 1 cm, so the end number counts the centimeters; not from 0: count the spaces, 13 − 4)
+- [spelling-style] check_layout UK spelling FAIL from the lesson TITLE ("metres", "centimetres") -> not fixed: titles stay as the site spells them
+
+## G2_Measure_in_millimetres
+- [layout-pages] exit 2 (75 mm line) was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 7 Points were bare readings ("The line ends at 30: 30 mm.") -> say why (each cm is 10 mm, so 7 cm is 70 mm; each small interval is 1 mm)
+- [spelling-style] UK spelling FAIL from the TITLE "millimetres" -> not fixed: title stays
+
+## G2_Measure_set_of_objects_nearest_unit
+- [other] warm-up boxes 1 (13 − 5) and 4 (52 − 28) one strand -> box 1 now "Count the money" (10 + 10 + 5 + 5 dh = 30 dirhams); Rotate line and warm guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 13 Points were bare ("Closer to 3.", "A 3, B 5, C 4.") -> say why (the end is past / before the middle, so it is closer to ...; each object starts at 0)

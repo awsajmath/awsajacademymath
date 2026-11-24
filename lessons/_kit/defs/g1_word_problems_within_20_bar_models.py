@@ -45,9 +45,9 @@ L = dict(
     warm_domains=["Add", "Place value", "Shape", "Add three numbers"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Find the missing part.{big("9 = 5 + {B}")}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
-        dict(q=big("8 + 5 = {B}"), a="13", slide="8 + 5 = ___", calc=True),
-        dict(q=big("12 − 4 = {B}"), a="8", slide="12 − 4 = ___", calc=True),
+        dict(q=f'Find the missing part.{fr("9 = 5 + {B}")}', a="4", slide="The whole is 9. One part is 5. What is the other part?"),
+        dict(q='<p class="big">8 + 5 =</p>', a="13", slide="8 + 5 = ___", calc=True),
+        dict(q='<p class="big">12 − 4 =</p>', a="8", slide="12 − 4 = ___", calc=True),
     ],
     intro=dict(
         vocab=[("bar model", "a picture of the story"), ("whole", "all of it: the top bar"), ("part", "one piece of the whole")],
@@ -93,6 +93,10 @@ L = dict(
         dict(wide=True, prompt="There are 16 cups. 7 cups break. How many cups are left?", svg=bm(16, [7, "?"], W=360), work=fr("? = {B}"), a="16 − 7 = 9 cups"),
     ],
 )
+# one-step word problems: no grid work area (it shrank the bar models); multi-step items do not occur in this lesson
+for _k in ("ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        _p["multistep"] = False
 L["student_intro"] = "In this lesson we will draw a bar model to solve a word problem within 20."
 
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.OA.A.1"
@@ -139,51 +143,51 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: bar model, whole an
                        tier2="EE access: act out the story with cubes first; lay the cubes on the bar.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find how many pens in all.", steps=["Read the story twice.", "Parts: 8 and 5.", "The whole is missing: add.", "8 + 5 = 13."],
-        tools=[BAR("?", [8, 5]), {"k": "tenframe", "count": 8, "count2": 5}], point="Put together: whole missing.", say="“What do we want? In all.”",
+        tools=[BAR("?", [8, 5]), {"k": "tenframe", "count": 8, "count2": 5}], point="Put together: the 2 parts are known and the whole is missing, so we add the parts.", say="“What do we want? In all.”",
         student="“The whole is 13. The parts are 8 and 5.”", ell="Teach “in all”: sweep both hands together.", tier2="Act it out: 8 red cubes, 5 blue cubes.",
         watch="Writing 8 − 5. Response: “In all is the whole. Add.”"),
     _gd(intro="In this problem we find how many dates are left.", steps=["The whole is 15.", "One part is 6 (eaten).", "A part is missing: subtract.", "15 − 6 = 9."],
-        tools=[BAR(15, [6, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 9, "−6"]]}], point="Take from: part missing.", say="“Is 15 the whole or a part?”",
+        tools=[BAR(15, [6, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 9, "−6"]]}], point="Take from: the whole and 1 part are known, so we subtract to find the other part.", say="“Is 15 the whole or a part?”",
         student="“A part is missing, so I subtract.”", ell="Teach “left”: what is still there.", tier2="Act it out with 15 counters.", watch="Writing 21 (adds). Response: “15 is all of them. Some are eaten. Subtract.”"),
     _gd(intro="In this problem we compare Omar and Mona.", steps=["Draw 2 bars: Mona 7, Omar 12.", "Find the gap.", "How many more: subtract.", "12 − 7 = 5."],
-        tools=[CMPT("Mona", 7, "Omar", 12), {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 12, "+5"]]}], point="Compare: the gap is the difference.", say="“How many more is the gap.”",
+        tools=[CMPT("Mona", 7, "Omar", 12), {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 12, "+5"]]}], point="Compare: the 2 bars start together; the extra piece of the longer bar is the difference, so we subtract.", say="“How many more is the gap.”",
         student="“Omar has 5 more stickers.”", ell="Teach “more than” with two cube towers.", tier2="Line up 7 and 12 cubes; count the extra.", watch="Writing 19 (adds). Response: “How many more is the gap. Subtract.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem more children get on the bus.", steps=["Parts: 9 and 7.", "The whole is missing: add.", "Make 10: 9 + 1 + 6 = 16."], tools=[BAR("?", [9, 7]), {"k": "tenframe", "count": 9, "count2": 7}],
-        point="Add to: whole missing.", say="“Whole or part missing?”", student="“The whole is 16.”", ell="Partners say the stem.", tier2="Use two ten frames.", watch="Writing 15. Response: “Make 10 first: 9 + 1.”"),
+        point="Add to: the start and the change are the parts, the end is the whole, so we add.", say="“Whole or part missing?”", student="“The whole is 16.”", ell="Partners say the stem.", tier2="Use two ten frames.", watch="Writing 15. Response: “Make 10 first: 9 + 1.”"),
     _gd(intro="In this problem some balloons pop.", steps=["The whole is 14.", "One part is 5.", "Subtract: 14 − 5 = 9."], tools=[BAR(14, [5, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[14, 9, "−5"]]}],
-        point="Take from: part missing.", say="“What is the whole?”", student="“A part is missing, so I subtract.”", ell="Teach “pop” with a gesture.", tier2="Count back on a number line.", watch="Writing 19. Response: “Pop means take away.”"),
+        point="Take from: the whole and 1 part are known, so we subtract to find the other part.", say="“What is the whole?”", student="“A part is missing, so I subtract.”", ell="Teach “pop” with a gesture.", tier2="Count back on a number line.", watch="Writing 19. Response: “Pop means take away.”"),
     _gd(intro="In this problem Huda gets more books. How many?", steps=["The whole is 11 (now).", "One part is 6.", "A part is missing: 11 − 6 = 5."], tools=[BAR(11, [6, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[6, 11, "+5"]]}],
-        point="Change unknown: the ? is in the middle.", say="“Is 11 the whole?”", student="“Huda got 5 books.”", ell="Teach “now”: at the end.", tier2="Count on from 6 to 11 on fingers.",
+        point="Change unknown: 6 and ? make 11, so the ? is a part: 11 − 6.", say="“Is 11 the whole?”", student="“Huda got 5 books.”", ell="Teach “now”: at the end.", tier2="Count on from 6 to 11 on fingers.",
         watch="Writing 17 (adds because of “more”). Response: “11 is all the books now. Find the part.”"),
     _gd(intro="In this problem Sam has 4 more cars than Ben.", steps=["Ben's bar: 10.", "Sam's bar: 10 and 4 more.", "Add: 10 + 4 = 14."], tools=[CMPT("Ben", 10, "Sam", "?", diff=4)],
-        point="Compare: bigger amount unknown.", say="“Who has more?”", student="“Sam has 14 cars.”", ell="Frame: “Sam has 4 more than Ben.”", tier2="Make a tower of 10, then add 4 cubes.", watch="Writing 6 (subtracts). Response: “Sam has more. Add.”"),
+        point="Compare: Sam's bar is Ben's 10 and 4 more, so we add to find the bigger amount.", say="“Who has more?”", student="“Sam has 14 cars.”", ell="Frame: “Sam has 4 more than Ben.”", tier2="Make a tower of 10, then add 4 cubes.", watch="Writing 6 (subtracts). Response: “Sam has more. Add.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many apples in all.", steps=["Parts: 7 and 6.", "Whole missing: add.", "7 + 6 = 13."], tools=[BAR("?", [7, 6])],
-        point="★ Put together.", tell="“In all: add the parts.”", ell="Frame: “The whole is 13.”", tier2="Use cubes in 2 colors.", watch="Writing 12. Response: “Make 10: 7 + 3, then 3 more.”"),
+        point="★ The 2 parts are known and the whole is missing, so we add the parts.", tell="“In all: add the parts.”", ell="Frame: “The whole is 13.”", tier2="Use cubes in 2 colors.", watch="Writing 12. Response: “Make 10: 7 + 3, then 3 more.”"),
     _gd(intro="In this problem some birds fly away.", steps=["The whole is 12.", "One part is 4.", "Subtract: 12 − 4 = 8."], tools=[BAR(12, [4, "?"])],
-        point="★ Take from.", tell="“Fly away: they leave. Subtract.”", ell="Gesture “fly away”.", tier2="Count back 4 on a number line.", watch="Writing 16. Response: “A part is missing. Subtract.”"),
+        point="★ The whole is 12 and 4 fly away, so the part left is 12 − 4.", tell="“Fly away: they leave. Subtract.”", ell="Gesture “fly away”.", tier2="Count back 4 on a number line.", watch="Writing 16. Response: “A part is missing. Subtract.”"),
     _gd(intro="In this problem we find how many cubes in all.", steps=["Parts: 5 and 9.", "Whole missing: add.", "5 + 9 = 14."], tools=[BAR("?", [5, 9])],
-        point="★ Put together.", tell="“Start with the bigger number: 9, then count on 5.”", ell="Frame: “5 add 9 is 14.”", tier2="Two ten frames.", watch="Writing 13. Response: “Count on again: 10, 11, 12, 13, 14.”"),
+        point="★ The 2 parts are known and the whole is missing, so we add the parts.", tell="“Start with the bigger number: 9, then count on 5.”", ell="Frame: “5 add 9 is 14.”", tier2="Two ten frames.", watch="Writing 13. Response: “Count on again: 10, 11, 12, 13, 14.”"),
     _gd(intro="In this problem we find how many girls.", steps=["The whole is 17 children.", "One part is 8 boys.", "Subtract: 17 − 8 = 9."], tools=[BAR(17, [8, "?"])],
-        point="★★ Take apart.", tell="“Children is the whole. Boys and girls are the parts.”", ell="Teach boys, girls, children.", tier2="Use 17 counters in 2 colors.", watch="Writing 25. Response: “17 is all the children. Subtract.”"),
+        point="★★ 17 children is the whole; boys and girls are the parts, so girls = 17 − 8.", tell="“Children is the whole. Boys and girls are the parts.”", ell="Teach boys, girls, children.", tier2="Use 17 counters in 2 colors.", watch="Writing 25. Response: “17 is all the children. Subtract.”"),
     _gd(intro="In this problem we find how many fewer stickers Lin has.", steps=["Lin's bar: 9. Ana's bar: 16.", "Find the gap.", "Subtract: 16 − 9 = 7."], tools=[CMPT("Lin", 9, "Ana", 16)],
-        point="★★ Compare: how many fewer.", tell="“Fewer is still the gap. Subtract.”", ell="Teach “fewer” with 2 towers.", tier2="Line up 9 and 16 cubes.", watch="Writing 25. Response: “How many fewer is the gap.”"),
+        point="★★ The bars start together; the gap from 9 to 16 is how many fewer, so we subtract.", tell="“Fewer is still the gap. Subtract.”", ell="Teach “fewer” with 2 towers.", tier2="Line up 9 and 16 cubes.", watch="Writing 25. Response: “How many fewer is the gap.”"),
     _gd(intro="In this problem we write the numbers in the bar model.", steps=["Write 7 and 8 in the parts.", "Write ? in the whole.", "Add: 7 + 8 = 15."], tools=[BAR("?", [7, 8])],
-        point="★★ Draw the model from the story.", tell="“Parts go on the bottom. The ? goes on top.”", ell="Frame: “The parts are 7 and 8.”", tier2="Give the numbers on sticky notes to place.",
+        point="★★ Each number in the story is a part or the whole; red and blue cars are parts, so the ? is the whole.", tell="“Parts go on the bottom. The ? goes on top.”", ell="Frame: “The parts are 7 and 8.”", tier2="Give the numbers on sticky notes to place.",
         watch="Putting 7 on top. Response: “The top is all the cars.”"),
     _gd(intro="In this problem we find how many fish were there at first.", steps=["The whole is 13 (now).", "One part is 6 (went in).", "The first part is missing: 13 − 6 = 7."], tools=[BAR(13, ["?", 6])],
-        point="★★★ Start unknown.", tell="“The ? is at the start of the story.”", ell="Teach “at first”.", tier2="Act it out with 13 counters: take 6 off.",
+        point="★★★ The start is missing, but it is still a part: 13 is the whole and 6 is a part, so 13 − 6.", tell="“The ? is at the start of the story.”", ell="Teach “at first”.", tier2="Act it out with 13 counters: take 6 off.",
         watch="Writing 19 (adds). Response: “13 is all the fish now. Find the part.”", reveals="Solves a start-unknown story. Skip if overloaded."),
     _gd(intro="In this problem Tiny writes 18 + 9 = 27. Is Tiny right?", steps=["The whole is 18.", "9 are eaten: a part.", "A part is missing: subtract.", "Circle False. 18 − 9 = 9."], tools=[BAR(18, [9, "?"])],
-        point="★★★ Spot Tiny's mistake.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Tiny is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
+        point="★★★ 18 is the whole, so the ? is a part and must be less than 18: subtract, not add.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Tiny is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
         watch="Circling True. Response: “Eaten means fewer are left.”", reveals="Chooses the operation from the model. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we draw the bar model and add.", steps=["Parts: 11 and 3.", "Whole missing: add.", "11 + 3 = 14."], tools=[BAR("?", [11, 3])],
-        point="Put together with a bar model.", reveals="Parts 11 and 3, 14 pencils.", ell="Read the story aloud.", tier2="Allow cubes.", watch="Putting 11 on top. Note it for tomorrow."),
+        point="The 2 amounts are parts and the total is the whole, so we add.", reveals="Parts 11 and 3, 14 pencils.", ell="Read the story aloud.", tier2="Allow cubes.", watch="Putting 11 on top. Note it for tomorrow."),
     _gd(intro="In this problem some cups break.", steps=["The whole is 16.", "One part is 7.", "Subtract: 16 − 7 = 9."], tools=[BAR(16, [7, "?"])],
-        point="Take from with a bar model.", reveals="16 − 7 = 9.", ell="Read the story aloud.", tier2="Allow a number line.", watch="Writing 23 (adds). Note it for tomorrow."),
+        point="16 is the whole and 7 break, so the part left is 16 − 7.", reveals="16 − 7 = 9.", ell="Read the story aloud.", tier2="Allow a number line.", watch="Writing 23 (adds). Note it for tomorrow."),
 ]): p["guide"] = g
