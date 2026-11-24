@@ -4,10 +4,11 @@ and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (svg.py an
 jars of 100 and 10, base 10 in place value order or jumbled, place value counters and an empty H | T | O chart."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._yb04 import eqs
 from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 Nov design: intro, steps and tools added below)
 from defs._g3_place_value import objects_hto, base10_jumble, pv3_blank, counters_row
 
-HTO = f'<p class="frame hto">{SBOX} hundreds {SBOX} tens {SBOX} ones</p>'
+HTO = eqs("[] hundreds [] tens [] ones", fs=30, bw=60, bh=46, split=False)
 NUM = f'<p class="frame">The number is {BOX}</p>'
 
 L = dict(
@@ -19,9 +20,9 @@ L = dict(
     ccss="2.NBT.A.1, 2.NBT.A.3",
     wrm="WRM Year 4 · Autumn Block 1 · Step 1",
     prereq=[
-        dict(q=f'What is a flat worth? {svg.base10_hto(1, 0, 0, s=6)}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
-        dict(q=f'<p class="big">100 + 100 + 100 + 100 = {SBOX}</p>', a="400", slide="100 + 100 + 100 + 100 = ___"),
-        dict(q=f'What number is shown? {svg.pv_counters(0, 3, 5, r=14)} {SBOX}', a="35", slide="What number is shown?"),
+        dict(q=f'Circle what a flat is worth.{vis(svg.base10_hto(1, 0, 0, s=6))}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
+        dict(q=f'Count in 100s.{big(f"4 hundreds = {BOX}")}', a="400", slide="4 hundreds = ___"),
+        dict(q=f'Write the number.{vis(svg.pv_counters(0, 3, 5, r=14))}{big(BOX)}', a="35", slide="What number is shown?"),
     ],
     intro=dict(
         vocab=[("value", "how much it is worth"), ("place value", "the column tells the value"), ("place holder", "a 0 for an empty column")],
@@ -30,39 +31,39 @@ L = dict(
         stem="There are ___ hundreds, ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="How many sweets are there?", svg=objects_hto(3, 6, 4), work=HTO + NUM, a="3 hundreds, 6 tens, 4 ones. 364 sweets.",
+        dict(prompt="Count the sweets.", svg=objects_hto(3, 6, 4), work=HTO + NUM, a="3 hundreds, 6 tens, 4 ones. 364 sweets.",
              notes="DO: Touch each jar of 100: 100, 200, 300. Then the jars of 10: 310, 320 … 360. Then the loose sweets: 361 … 364. SAY the stem: 'There are 3 hundreds, 6 tens and 4 ones. The number is 364.'"),
-        dict(prompt="What number is shown?", svg=svg.base10_hto(2, 5, 8, s=9), work=NUM, a="2 hundreds, 5 tens, 8 ones. 258.",
+        dict(prompt="Write the number shown.", svg=svg.base10_hto(2, 5, 8, s=9), work=NUM, a="2 hundreds, 5 tens, 8 ones. 258.",
              notes="SAY: 'A flat is worth 100, a rod 10, a cube 1.' Count each kind. Write one digit for each: 258. ASK: 'What is the 5 worth?' (50)."),
-        dict(prompt="There are no tens. What number is shown?", svg=svg.base10_hto(2, 0, 4, s=9), work=NUM, a="2 hundreds, 0 tens, 4 ones. 204.",
+        dict(prompt="There are no tens. Write the number shown.", svg=svg.base10_hto(2, 0, 4, s=9), work=NUM, a="2 hundreds, 0 tens, 4 ones. 204.",
              notes="THINK ALOUD: '2 hundreds. Tens? None. 4 ones.' SAY: 'When there are no tens, we write 0 as a place holder.' Write 204. ASK: 'What if I wrote 24?' (a different number)."),
     ],
     wedo=[
-        dict(wide=True, prompt="The pieces are mixed up. What number is shown?", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
+        dict(prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
              notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and tick): flats first, then rods, then cubes. Then the stem."),
-        dict(prompt="How many sweets are there?", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
+        dict(prompt="Count the sweets.", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
              notes="ASK: 'Are there any loose sweets?' (No.) 'So how many ones?' (0). SAY: 'There are no ones, so we use 0 as a place holder: 650.'"),
-        dict(prompt="What number is shown?", svg=svg.pv_counters(5, 2, 3, r=19), work=NUM, a="5 hundreds, 2 tens, 3 ones. 523.",
+        dict(prompt="Write the number shown.", svg=svg.pv_counters(5, 2, 3, r=19), work=NUM, a="5 hundreds, 2 tens, 3 ones. 523.",
              notes="SAY: 'Read the value on each counter, not how big it is.' Count the 100s, 10s, 1s. Cold call the stem."),
         dict(prompt="Draw base 10 to show 340.", svg=pv3_blank(), work="", a="3 flats (squares), 4 rods (lines), 0 cubes",
              notes="Students draw a square for 100, a line for 10, a dot for 1. ASK: 'How many ones in 340?' (0, so the ones column stays empty)."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many sweets are there?", svg=objects_hto(2, 4, 3), work=NUM, a="243"),
-        dict(stars=1, prompt="What number is shown?", svg=svg.base10_hto(2, 3, 6, s=9), work=NUM, a="2 hundreds, 3 tens, 6 ones. 236."),
-        dict(stars=1, prompt="What number is shown?", svg=svg.pv_counters(4, 1, 7, r=19), work=NUM, a="417"),
-        dict(stars=2, prompt="What number is shown?", svg=svg.base10_hto(3, 1, 0, s=9), work=NUM, a="3 hundreds, 1 ten, 0 ones. 310."),
-        dict(stars=2, prompt="The counters are mixed up. What number is shown?", svg=svg.pv_counters(5, 0, 8, r=19, jumble=True), work=NUM, a="508"),
+        dict(stars=1, prompt="Count the sweets.", svg=objects_hto(2, 4, 3), work=NUM, a="243"),
+        dict(stars=1, prompt="Write the number shown.", svg=svg.base10_hto(2, 3, 6, s=9), work=NUM, a="2 hundreds, 3 tens, 6 ones. 236."),
+        dict(stars=1, prompt="Write the number shown.", svg=svg.pv_counters(4, 1, 7, r=19), work=NUM, a="417"),
+        dict(stars=2, prompt="Write the number shown.", svg=svg.base10_hto(3, 1, 0, s=9), work=NUM, a="3 hundreds, 1 ten, 0 ones. 310."),
+        dict(stars=2, prompt="The counters are mixed up. Write the number shown.", svg=svg.pv_counters(5, 0, 8, r=19, jumble=True), work=NUM, a="508"),
         dict(stars=2, prompt="Draw counters to show 606.", svg=pv3_blank(), work="", a="6 hundred-counters, 0 ten-counters, 6 one-counters"),
         dict(stars=3, prompt="Dora says 64. Whitney says 406. Tommy says 460. Who is correct?", svg=svg.pv_counters(4, 0, 6, r=19),
              work=f'{choices(["Dora", "Whitney", "Tommy"])}', a="Whitney. 4 hundreds, 0 tens, 6 ones = 406."),
-        dict(stars=3, prompt="Kim wants to make 452. Which counters are missing?", svg=svg.pv_counters(2, 5, 1, r=19),
-             work=f'<p class="frame">{SBOX} hundreds {SBOX} tens {SBOX} ones are missing.</p>', a="2 hundreds, 0 tens, 1 one are missing."),
+        dict(stars=3, multistep=False, prompt="Kim wants to make 452. Find the missing counters.", svg=svg.pv_counters(2, 5, 1, r=19),
+             work=eqs("[] hundreds [] tens [] ones", fs=30, bw=60, bh=46, split=False), a="2 hundreds, 0 tens, 1 one are missing."),
     ],
     exit=[
         dict(wide=True, prompt="3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.", work=NUM, a="306"),
-        dict(wide=True, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Which counters are missing?",
-             work=f'<p class="frame">{SBOX} hundreds {SBOX} tens {SBOX} one</p>', a="3 hundreds, 2 tens, 1 one"),
+        dict(wide=True, multistep=False, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Find the missing counters.",
+             work=eqs("[] hundreds [] tens [] one", fs=30, bw=60, bh=46, split=False), a="3 hundreds, 2 tens, 1 one"),
     ],
 )
 
@@ -206,3 +207,48 @@ for p, g in zip(L["exit"], [
         watch="Writing 634 or 313. Note who does not compare columns.",
         reveals="Combines columns into the whole number: 3 hundreds, 2 tens, 1 one."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design (year batch yb04): spaced 4-box warm-up, student line, intro, steps and tools on every note ----------
+PV = lambda n: {"k": "pvchart", "digits": n}
+B10 = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+upgrade(L, warm4=[
+    W(big("48 + 35 ="), "83", "48 + 35 = ___", "Add and subtract", "fluency", calc=True),
+    W(f'Add the fractions.{big(f"2/5 + 2/5 = {BOX}")}', "4/5", "2/5 + 2/5 = ___", "Fractions", "last week"),
+    W(f'Write the time.{vis(svg.clock(6, 30, r=70))}{fr(f"{BOX} : {BOX}")}', "6:30", "What time is it? (6:30)", "Time", "last month"),
+    W(f'Circle the heavier mass.{choices(["800 g", "1 kg"])}', "1 kg", "Circle the heavier mass: 800 g or 1 kg.", "Measurement", "last term"),
+], student_intro="In this lesson we will show 3-digit numbers with base 10 and counters, and write the number.",
+   warm_tier2="Read the boxes aloud. Have a 100 square, fraction strips, a clock and a 1 kg bag.",
+   learn=dict(intro="In this lesson we will represent numbers to 1,000."),
+   extra={
+    "prereq": [
+        dict(intro="In this problem we find what a flat is worth.", steps=["Count the rods in a flat: 10.", "10 tens = 100.", "Circle 100."], tools=[PV(100)]),
+        dict(intro="In this problem we find 4 hundreds.", steps=["Count in 100s: 100, 200, 300, 400.", "Write 400."], tools=[PV(400)]),
+        dict(intro="In this problem we read 3 tens and 5 ones.", steps=["Count the 10 counters: 10, 20, 30.", "Count on the 1 counters: 31 … 35.", "Write 35."], tools=[PV(35)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we count the sweets in jars and bags.", steps=["Count the jars of 100: 3 hundreds.", "Count the bags of 10: 6 tens.", "Count the loose sweets: 4 ones.", "Write 364."], tools=[PV(364)]),
+        dict(intro="In this problem we read base 10.", steps=["Flats: 2 hundreds.", "Rods: 5 tens.", "Cubes: 8 ones.", "Write 258."], tools=[PV(258), B10(258)]),
+        dict(intro="In this problem we read base 10 with no tens.", steps=["2 hundreds.", "No tens: write 0.", "4 ones.", "Write 204."], tools=[PV(204)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we sort mixed-up base 10.", steps=["Sort: flats, rods, cubes.", "Count each: 3, 4, 7.", "Write 347."], tools=[PV(347)]),
+        dict(intro="In this problem we count sweets with no loose ones.", steps=["6 jars: 6 hundreds.", "5 bags: 5 tens.", "No loose sweets: 0 ones.", "Write 650."], tools=[PV(650)]),
+        dict(intro="In this problem we read place value counters.", steps=["Read the value on each counter.", "100s: 5. 10s: 2. 1s: 3.", "Write 523."], tools=[PV(523)]),
+        dict(intro="In this problem we draw base 10 for 340.", steps=["Draw 3 squares for 3 hundreds.", "Draw 4 lines for 4 tens.", "0 ones: draw nothing."], tools=[PV(340)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we count the sweets.", tools=[PV(243)]),
+        dict(intro="In this problem we read base 10.", tools=[PV(236)]),
+        dict(intro="In this problem we read place value counters.", tools=[PV(417)]),
+        dict(intro="In this problem we read base 10 with no ones.", tools=[PV(310)]),
+        dict(intro="In this problem we read mixed-up counters with no tens.", tools=[PV(508)]),
+        dict(intro="In this problem we draw counters for 606.", tools=[PV(606)]),
+        dict(intro="In this problem we check who is correct: 64, 406 or 460.", tools=[PV(406)]),
+        dict(intro="In this problem we find the counters Kim still needs for 452.", tools=[PV(251), PV(452)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we write the number from counters.", steps=["3 hundreds, 0 tens, 6 ones.", "Write 306."], tools=[PV(306)]),
+        dict(intro="In this problem we find the counters Dani still needs.", steps=["634 is 6 hundreds, 3 tens, 4 ones.", "Dani has 3, 1, 3.", "Missing: 3 hundreds, 2 tens, 1 one."], tools=[PV(313), PV(634)]),
+    ],
+})

@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{tower(4, 0, s=34)}</div><p class="big">{SBOX}</p>', a="4", slide="Count the cubes."),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div>', a="8", slide="The parts are 5 and 3. Find the whole."),
-        dict(q=f'Complete.<div class="vis">{bar(None, 3, 7, w=200, h=40).replace(' data-write="1"', '')}</div><p class="big">3 + 7 = {SBOX}</p>', a="10", slide="Bar model: 3 + 7 = ___"),
+        dict(q=f'Complete.<p class="big">3 + 7 = {SBOX}</p>', a="10", slide="3 + 7 = ___", calc=True),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],
@@ -107,7 +107,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model with double-sided counters, ten frame and cube towers.</p>
 <h4>Avoid</h4><p>Rushing to recall drills. Changing the whole. Keep it about splitting a whole.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count backwards (last month), tens (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Read a bar model: 3 + 7 = 10 (the fact family flashback).</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Add 3 + 7 = 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the TA pre-teach: 7 counters, all one color, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond</b> = 2 parts that make the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What could the parts be?”</li><li>“3 and 1 are a number bond to 4.”</li><li>“How else could you make this whole?”</li></ul>
@@ -137,9 +137,9 @@ for p, g in zip(L["prereq"], [
         point="Read a part-whole model as a number sentence.", say="“The parts are 5 and 3. What is the whole?”", stuck="Gate: if the model is not secure, run the TA pre-teach first.",
         ell="Point: top circle “whole”, bottom circles “parts”. Students read “5 plus 3 is equal to 8” chorally.", tier2="Put 5 and 3 counters in the part circles, slide them into the whole and count.",
         watch="Writing 2 (taking away). Response: “The parts go together. 5 and 3 together is?”"),
-    _gd(intro="In this problem we read a bar model: 3 and 7.", steps=['Point to the parts: 3 and 7.', 'Count on from 7: 8, 9, 10.', 'Write 10.'], tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 7], "answer": 10}],
-        point="Read a bar model: whole on top, parts below.", say="“3 plus 7 is equal to?”", tier2="Count on from 7.",
-        ell="Run your finger along the long bar: “whole.” Tap each short bar: “part, part.”", watch="Writing 4 (the difference). Response: “Plus means put together. Count on from 7: 8, 9, 10.”"),
+    _gd(intro="In this problem we add 3 and 7.", steps=['Say the parts: 3 and 7.', 'Count on from 7: 8, 9, 10.', 'Write 10.'], tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 7], "answer": 10}],
+        point="Add 2 parts: count on from the bigger part.", say="“3 plus 7 is equal to?”", tier2="Count on from 7.",
+        ell="Frame: “3 plus 7 is equal to 10.”", watch="Writing 4 (the difference). Response: “Plus means put together. Count on from 7: 8, 9, 10.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, whole, number bond.",
         point="2 parts that make a whole are a number bond. A whole splits in different ways.",

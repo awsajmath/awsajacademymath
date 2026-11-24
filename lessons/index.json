@@ -1761,6 +1761,17 @@
    "ccss": "K.G.A.1"
   },
   {
+   "id": "PK_Add_more",
+   "grade": "PK",
+   "title": "Add more",
+   "path": "lessons/pk-add-more/",
+   "sheet": "lessons/pk-add-more/sheet.pdf",
+   "extra": "lessons/pk-add-more/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 2 · Step 1",
+   "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
    "id": "PK_Build_numbers_beyond_10_10_13",
    "grade": "PK",
    "title": "Build numbers beyond 10 (10 -13)",
@@ -1769,6 +1780,17 @@
    "extra": "lessons/pk-build-numbers-beyond-10-10-13/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 1 · Step 1",
+   "ccss": "K.CC.B.5, K.NBT.A.1"
+  },
+  {
+   "id": "PK_Build_numbers_beyond_10_14_20",
+   "grade": "PK",
+   "title": "Build numbers beyond 10 (14-20)",
+   "path": "lessons/pk-build-numbers-beyond-10-14-20/",
+   "sheet": "lessons/pk-build-numbers-beyond-10-14-20/sheet.pdf",
+   "extra": "lessons/pk-build-numbers-beyond-10-14-20/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 3",
    "ccss": "K.CC.B.5, K.NBT.A.1"
   },
   {
@@ -1805,6 +1827,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "PK_Compare_capacity",
+   "grade": "PK",
+   "title": "Compare capacity",
+   "path": "lessons/pk-compare-capacity/",
+   "sheet": "lessons/pk-compare-capacity/sheet.pdf",
+   "extra": "lessons/pk-compare-capacity/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 3",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "PK_Compare_circles_and_triangles",
    "grade": "PK",
    "title": "Compare circles and triangles",
@@ -1814,6 +1847,28 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 4 · Step 2",
    "ccss": "K.G.B.4"
+  },
+  {
+   "id": "PK_Compare_height",
+   "grade": "PK",
+   "title": "Compare height",
+   "path": "lessons/pk-compare-height/",
+   "sheet": "lessons/pk-compare-height/sheet.pdf",
+   "extra": "lessons/pk-compare-height/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 4 · Step 4",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Compare_length",
+   "grade": "PK",
+   "title": "Compare length",
+   "path": "lessons/pk-compare-length/",
+   "sheet": "lessons/pk-compare-length/sheet.pdf",
+   "extra": "lessons/pk-compare-length/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 4 · Step 2",
+   "ccss": "K.MD.A.2"
   },
   {
    "id": "PK_Compare_mass_spring",
@@ -1904,6 +1959,39 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "PK_Composition_of_6_7_and_8",
+   "grade": "PK",
+   "title": "Composition of 6, 7 and 8",
+   "path": "lessons/pk-composition-of-6-7-and-8/",
+   "sheet": "lessons/pk-composition-of-6-7-and-8/sheet.pdf",
+   "extra": "lessons/pk-composition-of-6-7-and-8/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 5",
+   "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "PK_Conceptual_subitising",
+   "grade": "PK",
+   "title": "Conceptual subitising",
+   "path": "lessons/pk-conceptual-subitising/",
+   "sheet": "lessons/pk-conceptual-subitising/sheet.pdf",
+   "extra": "lessons/pk-conceptual-subitising/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 10",
+   "ccss": "K.CC.B.5, K.OA.A.3"
+  },
+  {
+   "id": "PK_Conceptual_subitising_to_10",
+   "grade": "PK",
+   "title": "Conceptual subitising to 10",
+   "path": "lessons/pk-conceptual-subitising-to-10/",
+   "sheet": "lessons/pk-conceptual-subitising-to-10/sheet.pdf",
+   "extra": "lessons/pk-conceptual-subitising-to-10/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 4",
+   "ccss": "K.CC.B.5, K.OA.A.3"
+  },
+  {
    "id": "PK_Conceptual_subitising_to_5",
    "grade": "PK",
    "title": "Conceptual subitising to 5",
@@ -1970,6 +2058,28 @@
    "ccss": ""
   },
   {
+   "id": "PK_Create_own_maps_and_plans_from_story_situations",
+   "grade": "PK",
+   "title": "Create own maps and plans from story situations",
+   "path": "lessons/pk-create-own-maps-and-plans-from-story-situations/",
+   "sheet": "lessons/pk-create-own-maps-and-plans-from-story-situations/sheet.pdf",
+   "extra": "lessons/pk-create-own-maps-and-plans-from-story-situations/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 5 · Step 11",
+   "ccss": ""
+  },
+  {
+   "id": "PK_Create_own_maps_from_familiar_places",
+   "grade": "PK",
+   "title": "Create own maps from familiar places",
+   "path": "lessons/pk-create-own-maps-from-familiar-places/",
+   "sheet": "lessons/pk-create-own-maps-from-familiar-places/sheet.pdf",
+   "extra": "lessons/pk-create-own-maps-from-familiar-places/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 5 · Step 10",
+   "ccss": ""
+  },
+  {
    "id": "PK_Create_own_pattern_rules",
    "grade": "PK",
    "title": "Create own pattern rules",
@@ -1990,6 +2100,28 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 2 · Step 6",
    "ccss": ""
+  },
+  {
+   "id": "PK_Create_sorting_rules",
+   "grade": "PK",
+   "title": "Create sorting rules",
+   "path": "lessons/pk-create-sorting-rules/",
+   "sheet": "lessons/pk-create-sorting-rules/sheet.pdf",
+   "extra": "lessons/pk-create-sorting-rules/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 6",
+   "ccss": "K.MD.B.3"
+  },
+  {
+   "id": "PK_Decompose_shapes",
+   "grade": "PK",
+   "title": "Decompose shapes",
+   "path": "lessons/pk-decompose-shapes/",
+   "sheet": "lessons/pk-decompose-shapes/sheet.pdf",
+   "extra": "lessons/pk-decompose-shapes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 6",
+   "ccss": "K.G.B.6"
   },
   {
    "id": "PK_Describe_position",
@@ -2033,6 +2165,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 3 · Step 4",
    "ccss": "K.G.B.6"
+  },
+  {
+   "id": "PK_Explore_capacity",
+   "grade": "PK",
+   "title": "Explore capacity",
+   "path": "lessons/pk-explore-capacity/",
+   "sheet": "lessons/pk-explore-capacity/sheet.pdf",
+   "extra": "lessons/pk-explore-capacity/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 2 · Step 3",
+   "ccss": "K.MD.A.1"
   },
   {
    "id": "PK_Explore_even_and_odd",
@@ -2090,6 +2233,17 @@
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
+   "id": "PK_Find_1_2_and_3",
+   "grade": "PK",
+   "title": "Find 1, 2 and 3",
+   "path": "lessons/pk-find-1-2-and-3/",
+   "sheet": "lessons/pk-find-1-2-and-3/sheet.pdf",
+   "extra": "lessons/pk-find-1-2-and-3/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
    "id": "PK_Find_2_D_shapes_within_3_D_shapes_summer",
    "grade": "PK",
    "title": "Find 2-D shapes within 3-D shapes",
@@ -2119,6 +2273,17 @@
    "sheet": "lessons/pk-find-4-and-5/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 5 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
+   "id": "PK_Find_6_7_and_8",
+   "grade": "PK",
+   "title": "Find 6, 7 and 8",
+   "path": "lessons/pk-find-6-7-and-8/",
+   "sheet": "lessons/pk-find-6-7-and-8/sheet.pdf",
+   "extra": "lessons/pk-find-6-7-and-8/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 1",
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
@@ -2152,6 +2317,17 @@
    "extra": "lessons/pk-how-many-did-i-add/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 2 · Step 2",
+   "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
+   "id": "PK_How_many_did_I_take_away",
+   "grade": "PK",
+   "title": "How many did I take away",
+   "path": "lessons/pk-how-many-did-i-take-away/",
+   "sheet": "lessons/pk-how-many-did-i-take-away/sheet.pdf",
+   "extra": "lessons/pk-how-many-did-i-take-away/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
@@ -2276,6 +2452,17 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "PK_Recognise_and_name_3_D_shapes",
+   "grade": "PK",
+   "title": "Recognize and name 3-D shapes",
+   "path": "lessons/pk-recognise-and-name-3-d-shapes/",
+   "sheet": "lessons/pk-recognise-and-name-3-d-shapes/sheet.pdf",
+   "extra": "lessons/pk-recognise-and-name-3-d-shapes/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 6 · Step 1",
+   "ccss": "K.G.A.2, K.G.A.3"
+  },
+  {
    "id": "PK_Replicate_and_build_scenes_and_constructions",
    "grade": "PK",
    "title": "Replicate and build scenes and constructions",
@@ -2381,6 +2568,17 @@
    "extra": "lessons/pk-subitise-0-to-5/extra.pdf",
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 1 · Step 3",
+   "ccss": "K.CC.B.5"
+  },
+  {
+   "id": "PK_Subitise_1_2_and_3",
+   "grade": "PK",
+   "title": "Subitise 1, 2 and 3",
+   "path": "lessons/pk-subitise-1-2-and-3/",
+   "sheet": "lessons/pk-subitise-1-2-and-3/sheet.pdf",
+   "extra": "lessons/pk-subitise-1-2-and-3/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 2",
    "ccss": "K.CC.B.5"
   },
   {

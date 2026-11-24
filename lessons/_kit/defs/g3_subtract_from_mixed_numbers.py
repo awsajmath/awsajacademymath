@@ -9,6 +9,7 @@ from defs._yb04 import gd as _gd, upgrade, W, vis, fr, big  # noqa: E402  (24 No
 from defs._g3_fractions import mixbar, pwf, fnl, eqm, col, row, says, M
 
 E = lambda *items, fs=34: eqm(list(items), fs=fs)
+mb = lambda *a, **k: mixbar(*a, **{"w": 440, "h": 24, "gap": 8, **k})
 pic = lambda *s: col(*s, gap=14)
 MINUS = "−"
 
@@ -27,24 +28,24 @@ L = dict(
     ],
     intro=dict(
         vocab=[("mixed number", "wholes and a fraction"), ("partition", "split into parts"), ("exchange", "break one whole into parts")],
-        svg=pic(mixbar(6, 3, 2, xw=2), E(M(3, 2, 6), MINUS, "2", "=", M(1, 2, 6))),
+        svg=pic(mb(6, 3, 2, xw=2), E(M(3, 2, 6), MINUS, "2", "=", M(1, 2, 6))),
         rule="Taking wholes? The fraction stays. Taking a fraction? The whole stays. Not enough parts? Break a whole.",
         stem="There are ___ fully shaded bars and ___ sixths remaining.",
     ),
     ido=[
-        dict(prompt="Take away wholes: 3 3/4 − 2.", svg=pic(mixbar(4, 3, 3, xw=2), E(M(3, 3, 4), MINUS, "2", "=", M(None, None, 4))), work="", a="1 3/4",
+        dict(prompt="Take away wholes: 3 3/4 − 2.", svg=pic(mb(4, 3, 3, xw=2), E(M(3, 3, 4), MINUS, "2", "=", M(None, None, 4))), work="", a="1 3/4",
              notes="SAY: 'Am I taking wholes or a fraction? Wholes.' Cross out 2 whole bars. 'The fraction does not change: still 3/4.' Write 1 3/4. Students say: 'I subtract the whole number; the fraction stays the same.'"),
-        dict(prompt="Take away a fraction: 1 9/10 − 3/10.", svg=pic(mixbar(10, 1, 9, xp=3), E(M(1, 9, 10), MINUS, (3, 10), "=", M(None, None, 10))), work="", a="1 6/10",
+        dict(prompt="Take away a fraction: 1 9/10 − 3/10.", svg=pic(mb(10, 1, 9, xp=3), E(M(1, 9, 10), MINUS, (3, 10), "=", M(None, None, 10))), work="", a="1 6/10",
              notes="SAY: 'Now I take a fraction. Cross out 3 tenths. The whole stays: 1.' Write 1 6/10. Watch for 6/10 (dropping the whole)."),
-        dict(prompt="Tiny says 1 1/4 − 3/4 is not possible. Break a whole to show it is.", svg=pic(mixbar(4, 1, 1, xp=3), E(M(1, 1, 4), MINUS, (3, 4), "=", (None, None))), work="", a="2/4",
+        dict(prompt="Tiny says 1 1/4 − 3/4 is not possible. Break a whole to show it is.", svg=pic(mb(4, 1, 1, xp=3), E(M(1, 1, 4), MINUS, (3, 4), "=", (None, None))), work="", a="2/4",
              notes="THINK ALOUD: 'Only 1 quarter. I need 3. There aren't enough parts, so I break one whole into 4 quarters. Now there are 5 quarters.' Cross out 3: 2/4 left. SAY: 'It IS possible: 2/4.'"),
     ],
     wedo=[
-        dict(prompt="Take away a whole: 2 2/5 − 1.", svg=pic(mixbar(5, 2, 2, xw=1), E(M(2, 2, 5), MINUS, "1", "=", M(None, None, 5))), work="", a="1 2/5",
+        dict(prompt="Take away a whole: 2 2/5 − 1.", svg=pic(mb(5, 2, 2, xw=1), E(M(2, 2, 5), MINUS, "1", "=", M(None, None, 5))), work="", a="1 2/5",
              notes="ASK: 'Whole or fraction?' (whole). Partners cross out one bar. 'Does the fraction change?' (No.)"),
-        dict(prompt="Take away a fraction: 1 5/7 − 3/7.", svg=pic(mixbar(7, 1, 5, xp=3), E(M(1, 5, 7), MINUS, (3, 7), "=", M(None, None, 7))), work="", a="1 2/7",
+        dict(prompt="Take away a fraction: 1 5/7 − 3/7.", svg=pic(mb(7, 1, 5, xp=3), E(M(1, 5, 7), MINUS, (3, 7), "=", M(None, None, 7))), work="", a="1 2/7",
              notes="ASK: 'Whole or fraction?' (fraction). Cross out 3 sevenths. 'Does the whole change?' (No.)"),
-        dict(prompt="Not enough parts: 2 4/8 − 7/8.", svg=pic(mixbar(8, 2, 4, xp=7), E(M(2, 4, 8), MINUS, (7, 8), "=", M(None, None, 8))), work="", a="1 5/8",
+        dict(prompt="Not enough parts: 2 4/8 − 7/8.", svg=pic(mb(8, 2, 4, xp=7), E(M(2, 4, 8), MINUS, (7, 8), "=", M(None, None, 8))), work="", a="1 5/8",
              notes="ASK: 'Are there enough eighths?' (No, only 4.) 'Break a whole.' Cross out 4, then 3 more from the full bar. Count: 1 whole and 5 eighths."),
         dict(wide=True, prompt="4 2/6 − 5/6 on a number line. Partition 5/6 into 2/6 and 3/6.",
              svg=row(fnl(6, 2, lo=3, start=8, jump=-5, w=460, fs=24, marks={8: M(4, 2, 6)}), E(M(4, 2, 6), MINUS, (5, 6), "=", M(None, None, 6)), gap=24),
@@ -52,22 +53,22 @@ L = dict(
              notes="SAY: 'Jump back 2/6 to reach 4. That is part of 5/6. 3/6 more to go.' Jump back 3/6: 3 3/6. Students say: 'I partitioned 5/6 into 2/6 and 3/6.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Work out 4 1/3 − 2.", svg=pic(mixbar(3, 4, 1, xw=2, h=26), E(M(4, 1, 3), MINUS, "2", "=", M(None, None, None), fs=30)), work="", a="2 1/3"),
-        dict(stars=1, prompt="Work out 2 5/8 − 2.", svg=pic(mixbar(8, 2, 5, xw=2), E(M(2, 5, 8), MINUS, "2", "=", (None, None))), work="", a="5/8"),
-        dict(stars=1, prompt="Work out 2 7/8 − 4/8.", svg=pic(mixbar(8, 2, 7, xp=4), E(M(2, 7, 8), MINUS, (4, 8), "=", M(None, None, None))), work="", a="2 3/8"),
-        dict(stars=2, prompt="Whole or fraction? Work them out.", svg=pic(E(M(3, 5, 7), MINUS, (2, 7), "=", M(None, None, None), fs=30), E(M(9, 4, 9), MINUS, "5", "=", M(None, None, None), fs=30)),
+        dict(stars=1, prompt="Find 4 1/3 − 2.", svg=pic(mb(3, 4, 1, xw=2, h=26), E(M(4, 1, 3), MINUS, "2", "=", M(None, None, None), fs=30)), work="", a="2 1/3"),
+        dict(stars=1, prompt="Find 2 5/8 − 2.", svg=pic(mb(8, 2, 5, xw=2), E(M(2, 5, 8), MINUS, "2", "=", (None, None))), work="", a="5/8"),
+        dict(stars=1, prompt="Find 2 7/8 − 4/8.", svg=pic(mb(8, 2, 7, xp=4), E(M(2, 7, 8), MINUS, (4, 8), "=", M(None, None, None))), work="", a="2 3/8"),
+        dict(stars=2, prompt="Whole or fraction? Find the answers.", svg=pic(E(M(3, 5, 7), MINUS, (2, 7), "=", M(None, None, None), fs=30), E(M(9, 4, 9), MINUS, "5", "=", M(None, None, None), fs=30)),
              work="", a="3 3/7 · 4 4/9"),
-        dict(stars=2, prompt="Cross out 6/8. Work out 2 3/8 − 6/8.", svg=pic(mixbar(8, 2, 3, write=True), E(M(2, 3, 8), MINUS, (6, 8), "=", M(None, None, 8))), work="", a="1 5/8"),
-        dict(stars=2, prompt="A plank of wood is 4 2/5 m long. Ron cuts off 4/5 m. How long is the plank now?", svg=mixbar(5, 4, 2, h=26, write=True),
+        dict(stars=2, prompt="Cross out 6/8. Find 2 3/8 − 6/8.", svg=pic(mb(8, 2, 3, write=True), E(M(2, 3, 8), MINUS, (6, 8), "=", M(None, None, 8))), work="", a="1 5/8"),
+        dict(stars=2, prompt="A plank of wood is 4 2/5 m long. Ron cuts off 4/5 m. How long is the plank now?", svg=mb(5, 4, 2, h=26, write=True),
              work=f'<p class="frame">The plank is {BOX} m long.</p>', a="3 3/5 m"),
-        dict(stars=3, prompt="Use Nijah's method: partition 7/9. Work out 2 2/9 − 7/9.", svg=pic(pwf((7, 9), [(2, 9), None], r=40, fs=22), E(M(2, 2, 9), MINUS, (7, 9), "=", M(None, None, 9), fs=30)),
+        dict(stars=3, prompt="Use Nijah's method: partition 7/9. Find 2 2/9 − 7/9.", svg=pic(pwf((7, 9), [(2, 9), None], r=40, fs=22), E(M(2, 2, 9), MINUS, (7, 9), "=", M(None, None, 9), fs=30)),
              work="", a="7/9 = 2/9 + 5/9. 2 2/9 − 2/9 = 2, 2 − 5/9 = 1 4/9"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E(M(3, 8, 16), MINUS, (None, None), "=", M(2, 15, 16)), work="", a="9/16"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 4 5/6 − 3 and 4 5/6 − 3/6.", svg=pic(E(M(4, 5, 6), MINUS, "3", "=", M(None, None, None), fs=30), E(M(4, 5, 6), MINUS, (3, 6), "=", M(None, None, None), fs=30)),
+        dict(wide=True, prompt="Find 4 5/6 − 3 and 4 5/6 − 3/6.", svg=pic(E(M(4, 5, 6), MINUS, "3", "=", M(None, None, None), fs=30), E(M(4, 5, 6), MINUS, (3, 6), "=", M(None, None, None), fs=30)),
              work="", a="1 5/6 · 4 2/6"),
-        dict(wide=True, prompt="Work out 2 3/5 − 4/5. Partition 4/5 to help.", svg=E(M(2, 3, 5), MINUS, (4, 5), "=", M(None, None, 5)), work="", a="1 4/5"),
+        dict(wide=True, prompt="Find 2 3/5 − 4/5. Partition 4/5 to help.", svg=E(M(2, 3, 5), MINUS, (4, 5), "=", M(None, None, 5)), work="", a="1 4/5"),
     ],
 )
 
@@ -213,3 +214,50 @@ for p, g in zip(L["exit"], [
         watch="Writing 2 1/5 (subtracting 3 from 4). Note who does not break a whole.",
         reveals="2 3/5 − 4/5 = 1 4/5."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design (year batch yb04): spaced 4-box warm-up, student line, intro, steps and tools on every note ----------
+from lessons import money_svg  # noqa: E402
+MX = lambda w, n, d, **k: dict({"k": "mixedfrac", "whole": w, "num": n, "den": d}, **k)
+FB = lambda d, sh, bars: {"k": "fractionbar", "den": d, "shaded": sh, "bars": bars}
+upgrade(L, warm4=[
+    W(big("72 − 35 ="), "37", "72 − 35 = ___", "Add and subtract", "fluency", calc=True),
+    W(f'Write the multiplication.{vis(svg.dot_array(4, 5, r=11, gap=30))}{fr(f"4 × 5 = {BOX}")}', "20", "4 rows of 5: 4 × 5 = ___", "Multiply", "last month"),
+    W(f'Write the total.{vis(money_svg([1], [50, 10], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 1.60", "A QR 1 note, a 0.50 coin and a 0.10 coin. Total = QR ___",
+      "Money", "last term"),
+    W(f'Write the time.{vis(svg.clock(8, 15, r=70))}{fr(f"{BOX} : {BOX}")}', "8:15", "What time is it? (8:15)", "Time", "last term"),
+], student_intro="In this lesson we will subtract a whole number or a fraction from a mixed number.",
+   warm_tier2="Read the boxes aloud. Have a 100 square, counters, play QR notes and coins, and a clock.",
+   learn=dict(intro="In this lesson we will subtract from mixed numbers."),
+   extra={
+    "prereq": [
+        dict(intro="In this problem we split 3 2/6 into a whole and a fraction.", steps=["The whole number part is 3.", "The fraction part is 2/6.", "Write 3 and 2/6."], tools=[MX(3, 2, 6)]),
+        dict(intro="In this problem we write 2 2/3 in thirds.", steps=["1 whole = 3 thirds, so 2 wholes = 6 thirds.", "Add the 2 thirds: 8 thirds.", "Write 8/3."], tools=[MX(2, 2, 3), FB(3, 8, 3)]),
+        dict(intro="In this problem we subtract 4/6 from 5/6.", steps=["Same denominator: sixths.", "5 − 4 = 1.", "Write 1/6."], tools=[FB(6, 5, 1)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we take 2 wholes from 3 3/4.", steps=["Am I taking wholes or a fraction? Wholes.", "Cross out 2 whole bars.", "The fraction stays 3/4.", "Write 1 3/4."], tools=[MX(3, 3, 4), FB(4, 15, 4)]),
+        dict(intro="In this problem we take 3/10 from 1 9/10.", steps=["Taking a fraction.", "Cross out 3 tenths.", "The whole stays 1.", "Write 1 6/10."], tools=[MX(1, 9, 10), FB(10, 19, 2)]),
+        dict(intro="In this problem we check Tiny: 1 1/4 − 3/4.", steps=["Only 1 quarter. We need 3.", "Break 1 whole into 4 quarters: 5 quarters.", "Cross out 3: 2 quarters left.", "Write 2/4."], tools=[MX(1, 1, 4), FB(4, 5, 2)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we take 1 whole from 2 2/5.", steps=["Taking a whole.", "Cross out 1 bar.", "Write 1 2/5."], tools=[MX(2, 2, 5)]),
+        dict(intro="In this problem we take 3/7 from 1 5/7.", steps=["Taking a fraction.", "Cross out 3 sevenths.", "Write 1 2/7."], tools=[MX(1, 5, 7)]),
+        dict(intro="In this problem we take 7/8 from 2 4/8. There are not enough eighths.", steps=["Only 4 eighths. We need 7.", "Break 1 whole: 12 eighths and 1 whole.", "Cross out 7 eighths: 5 left.", "Write 1 5/8."], tools=[MX(2, 4, 8), FB(8, 20, 3)]),
+        dict(intro="In this problem we subtract 5/6 from 4 2/6 on a number line.", steps=["Jump back 2/6 to reach 4.", "5/6 is 2/6 and 3/6.", "Jump back 3/6 more.", "Land on 3 3/6."], tools=[{"k": "numberline", "from": 3, "to": 5, "den": 6}, MX(4, 2, 6)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we take 2 wholes from 4 1/3.", tools=[MX(4, 1, 3)]),
+        dict(intro="In this problem we take 2 wholes from 2 5/8.", tools=[MX(2, 5, 8)]),
+        dict(intro="In this problem we take 4/8 from 2 7/8.", tools=[MX(2, 7, 8)]),
+        dict(intro="In this problem we decide: whole or fraction? Then subtract.", tools=[MX(3, 5, 7), MX(9, 4, 9)]),
+        dict(intro="In this problem we cross out 6/8 from 2 3/8.", tools=[MX(2, 3, 8), FB(8, 19, 3)]),
+        dict(intro="In this problem we find the plank length after Ron cuts 4/5 m.", tools=[MX(4, 2, 5), {"k": "numberline", "from": 3, "to": 5, "den": 5}]),
+        dict(intro="In this problem we use Nijah's method for 2 2/9 − 7/9.", tools=[MX(2, 2, 9), {"k": "numberline", "from": 1, "to": 3, "den": 9}]),
+        dict(intro="In this problem we find the missing fraction: 3 8/16 − ? = 2 15/16.", tools=[{"k": "numberline", "from": 2, "to": 4, "den": 16}]),
+    ],
+    "exit": [
+        dict(intro="In this problem we take 3 wholes, then 3/6, from 4 5/6.", steps=["4 5/6 − 3: the fraction stays: 1 5/6.", "4 5/6 − 3/6: the whole stays: 4 2/6."], tools=[MX(4, 5, 6)]),
+        dict(intro="In this problem we subtract 4/5 from 2 3/5.", steps=["Only 3 fifths: partition 4/5 into 3/5 and 1/5.", "2 3/5 − 3/5 = 2.", "2 − 1/5 = 1 4/5."], tools=[MX(2, 3, 5), {"k": "numberline", "from": 1, "to": 3, "den": 5}]),
+    ],
+})

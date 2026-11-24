@@ -583,13 +583,24 @@ def is_multistep(p):
     nums = re.findall(r'(?<![\w./])\d[\d,.]*(?![\w/])', stem)
     story = len(re.findall(r'[.?!](?:\s|$)', stem)) >= 2 and re.search(r'\b(how (?:many|much|far|long)|find|is that|who|what is the)\b', stem, re.I)
     if len(words) < 8 or not story: return False
-    return len(nums) >= 3 or (len(nums) >= 2 and bool(MSTEP_RE.search(stem)))
+    return len(nums) >= 3 and bool(MSTEP_RE.search(stem)) or len(nums) >= 4
+
+
+MSTEP_COMPACT = False      # set by build_html: True = the compact variant (problem on top, grid below) to keep page caps
 
 
 def with_workspace(cell, avail=66):
-    """The problem (stem and answer) on the left (about 40%), grid paper on the right (about 60%) to the cell edges."""
+    """The problem (stem and answer) on the left (about 40%), grid paper on the right (about 60%) to the cell edges.
+    Compact (when the side-by-side layout would push the sheet past its page cap): the problem on top, grid below it
+    filling the cell (the cell keeps its normal width)."""
     m = re.match(r'(<div\b[^>]*class=")([^"]*)("[^>]*>)(.*)</div>$', cell, re.S)
     if not m: return cell
+    if MSTEP_COMPACT:
+        sq = CALC_SQ.get(GRADE, 8)
+        inner = re.sub(r'<div class="gridpad"[^>]*></div>', '', m.group(4)).replace('<div class="gapfill"></div>', '')
+        cls = re.sub(r'\s+', ' ', ('hasgrid ' + m.group(2).replace('hasgrid', '').replace(' full', '')).strip())
+        pad = f'<div class="gridpad" style="--gc:8;--gr:4;--grs:3;--sqx:{sq}mm;--sq:{sq}mm"></div>'
+        return f'{m.group(1)}{cls}{m.group(3)}{inner}{pad}</div>'
     inner = _answers(m.group(4), GRADE, avail)[0]
     cls = re.sub(r'\s+', ' ', m.group(2).replace('hasgrid', '') + ' full mstep').strip()
     inner = inner.replace('<div class="gapfill"></div>', '')
@@ -645,15 +656,15 @@ def _tag(html, key):
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
-def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False):
+def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=False, mstep_compact=False):
     """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
     extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
     with the same header, boxes and grid paper. An extra item may also be a pair (kind, index) with kind 'wedo',
     'youdo' or 'exit' (a We Do or exit problem that did not fit on the main sheet).
     wedo / exits: indexes of the We Do / exit problems kept on the main sheet (default all).
     exit_small: the exit ticket a little smaller (Tim, Q6: when it is taller than half a page)."""
-    global GRADE
-    GRADE = L.get('grade', '')
+    global GRADE, MSTEP_COMPACT
+    GRADE = L.get('grade', ''); MSTEP_COMPACT = mstep_compact
     s = STYLE
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
@@ -721,7 +732,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
             continue
         if is_multistep(w):
-            wc.append(with_workspace(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>', 70))
+            wc.append(with_workspace(f'<div data-q="warm-{i}" class="cell wcell{"" if MSTEP_COMPACT else " full"}"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>', 70))
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
@@ -742,11 +753,19 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
         if RH.is_calc(p):
-            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=45 if WIDES else 60)
+            nck = len(L['prereq']); frac = 1 / (nck + len(WIDES))
+            c = calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=(182 - 3 * (nck - 1)) * frac)
+            if WIDES: c = c.replace('class="cell calcA', f'style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important" class="cell calcA', 1)
+            return c
         q = _vis(_pull(RH.frac_box(p['q'], p.get('a'))))
         wide = i in WIDES
         narrow = bool(WIDES) and not wide
-        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
+        # the real share of the row (a wide check takes 2 shares): its picture and answer line are sized to it
+        nck = len(L['prereq']); shares = nck + len(WIDES)
+        frac = (2 if wide else 1) / shares
+        wmm = (182 - 3 * (nck - 1)) * frac
+        sty = f' style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important"' if WIDES else ''
+        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"{sty}><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, wmm - 8, floor=True)[0], G_, avail=wmm - 6, hmax=22)
     if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
         _w = [not RH.is_calc(p) and not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
         WIDE_CHK = _w.index(True) if True in _w else -1

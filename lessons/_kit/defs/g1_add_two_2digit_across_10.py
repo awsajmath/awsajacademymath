@@ -5,7 +5,8 @@ with a dashed ring round the 10 ones that are exchanged for 1 ten."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._g1_add_sub import to_chart, place, ns, eq, fit, yn_line
-from defs._yb02 import calc
+from defs._yb02 import calc, pad_right
+TC = lambda rows, **k: pad_right(to_chart(rows, **k), 30)
 
 EXCH = eq("{S} ones = 1 ten {S} ones")
 
@@ -35,29 +36,26 @@ L = dict(
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten"), ("ones", "single cubes"), ("tens", "rods worth 10")],
-        svg=to_chart([(3, 6), (2, 5), (5, 11)], sign=["+", "="], ring=[2]),
-        rule="Add the ones. 10 ones or more? Exchange 10 ones for 1 ten. Then add the tens.",
+        svg=to_chart([(5, 11)], ring=[0], s=16, cs=26),
+        rule="36 + 25: 5 tens and 11 ones. Add the ones. 10 ones or more? Exchange 10 ones for 1 ten. Then add the tens: 61.",
         stem="___ ones = 1 ten and ___ ones, so I exchange.",
     ),
     ido=[
-        dict(wide=True, prompt="Count the ones. Make an exchange.", svg=to_chart([(0, 14)], ring=[0], s=16, cs=26),
-             work=eq("14 ones =") + eq("{B} ten {B} ones"), a="1 ten and 4 ones",
+        dict(prompt="14 ones. Make an exchange.", svg=to_chart([(0, 14)], ring=[0], s=16, cs=26),
+             work=eq("{B} ten {B} ones"), a="1 ten and 4 ones",
              notes="DO: Put 5 cubes and 9 cubes together. SAY: '14 ones. That is 10 or more, so I can exchange.' Ring 10 cubes, swap them for 1 rod. '14 ones = 1 ten and 4 ones.' ASK: 'How do you know when to exchange?' (10 ones or more)."),
-        dict(wide=True, prompt="Use base 10. Work out 45 + 37.", svg=to_chart([(4, 5), (3, 7)], s=16, cs=24),
+        dict(prompt="Use base 10. Work out 45 + 37.", svg=TC([(4, 5), (3, 7)], s=16, cs=24),
              work=eq("5 + 7 = {B} ones") + eq("45 + 37 = {B}"), a="12 ones = 1 ten 2 ones · 82",
              notes="THINK ALOUD: 'Ones first. 5 ones + 7 ones = 12 ones. 12 is more than 10, so I exchange: 1 ten and 2 ones.' Move the new rod to the tens. 'Now the tens: 4 tens + 3 tens + 1 ten = 8 tens. 8 tens and 2 ones is 82.'"),
-        dict(wide=True, prompt="Tiny says 27 + 36 = 513. Is Tiny correct?", svg=to_chart([(2, 7), (3, 6)], s=16, cs=24),
-             work=yes_no() + eq("27 + 36 = {B}"), a="No. 13 ones = 1 ten and 3 ones. 27 + 36 = 63",
-             notes="SAY: 'Tiny has 5 tens and 13 ones and wrote 513.' ASK: 'Can we have 13 in the ones?' (No, 9 or less.) Exchange 10 ones for 1 ten: 6 tens and 3 ones = 63."),
     ],
     wedo=[
-        dict(prompt="Use base 10. Work out 38 + 24.", svg=to_chart([(3, 8), (2, 4)], s=16, cs=24), work=eq("38 + 24 = {B}"),
+        dict(prompt="Use base 10. Work out 38 + 24.", svg=TC([(3, 8), (2, 4)], s=16, cs=24), work=eq("38 + 24 = {B}"),
              a="12 ones = 1 ten 2 ones · 62",
              notes="ASK: 'Do I need to make an exchange?' Partners: one moves the cubes, one says the stem. Then add the tens, with the new ten."),
-        dict(prompt="Will it need an exchange? Look at the ones.", work=yn_line("52 + 34") + yn_line("27 + 46") + yn_line("63 + 18") + yn_line("44 + 35"),
-             a="No (6 ones) · Yes (13 ones) · Yes (11 ones) · No (9 ones)",
+        dict(prompt="Will it need an exchange? Look at the ones.", work=yn_line("52 + 34") + yn_line("27 + 46"),
+             a="No (6 ones) · Yes (13 ones)",
              notes="SAY: 'Only look at the ones. Do they make 10 or more?' Thumbs up for yes, down for no. Cold call: 'How do you know?'"),
-        dict(prompt="Kim says: I need an exchange. How does Kim know? Work out 28 + 19.", svg=to_chart([(2, 8), (1, 9)], s=16, cs=24),
+        dict(prompt="Kim says: I need an exchange. How does Kim know? Work out 28 + 19.", svg=TC([(2, 8), (1, 9)], s=16, cs=24),
              work=eq("8 + 9 = {B}") + eq("28 + 19 = {B}"), a="8 + 9 = 17, more than 10 · 47",
              notes="ASK: 'Kim did not work it out yet. How did Kim know?' (8 + 9 is more than 10.) Then work it out: 17 ones = 1 ten 7 ones, 2 + 1 + 1 = 4 tens, 47."),
         dict(prompt="Work out the whole. What do you notice?", svg=svg.part_whole(None, [37, 43], r=40, gap=40), work=eq("37 + 43 = {B}"),
@@ -65,23 +63,23 @@ L = dict(
              notes="ASK: 'How many ones?' (10.) '10 ones is exactly 1 ten. No ones are left: 8 tens and 0 ones, 80.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the ones. Complete.", svg=to_chart([(0, 12)], s=16, cs=26), work=eq("12 ones =") + eq("{B} ten {B} ones"), a="1 ten and 2 ones"),
-        dict(stars=1, prompt="Use base 10. Work out 47 + 15.", svg=to_chart([(4, 7), (1, 5)], s=16, cs=24), work=eq("47 + 15 = {B}"),
+        dict(stars=1, prompt="Count the ones. Exchange 10 ones.", svg=to_chart([(0, 12)], s=16, cs=26), work=eq("{B} ten {B} ones"), a="1 ten and 2 ones"),
+        dict(stars=1, prompt="Use base 10. Work out 47 + 15.", svg=TC([(4, 7), (1, 5)], s=16, cs=24), work=eq("47 + 15 = {B}"),
              a="12 ones = 1 ten 2 ones · 62"),
         dict(stars=1, prompt="", work=calc("18 + 64"), calc=True, a="82"),
-        dict(stars=2, prompt="Tiny says 26 + 15 = 311. What mistake has Tiny made?", svg=to_chart([(2, 6), (1, 5)], s=16, cs=24), work=eq("26 + 15 = {B}"),
+        dict(stars=2, prompt="Tiny says 26 + 15 = 311. What mistake has Tiny made?", svg=TC([(2, 6), (1, 5)], s=16, cs=24), work=eq("26 + 15 = {B}"),
              a="Tiny did not exchange: 3 tens 11 ones = 4 tens 1 one. 26 + 15 = 41"),
         dict(stars=2, prompt="Work them out. What do you notice?", work=eq("16 + 47 = {B}") + eq("46 + 17 = {B}"),
              a="63 · 63. Swapping the ones digits gives the same total."),
-        dict(stars=2, prompt="Which need an exchange? Circle yes or no.", work=yn_line("52 + 36") + yn_line("38 + 25") + yn_line("64 + 17") + yn_line("71 + 22"),
-             a="No · Yes · Yes · No"),
-        dict(stars=3, work_grid=True, prompt="What could the missing digits be?", work=eq("{S}9 + {S}3 = 62"),
+        dict(stars=2, prompt="Which need an exchange? Circle yes or no.", work=yn_line("38 + 25") + yn_line("71 + 22"),
+             a="Yes · No"),
+        dict(stars=3, wide=True, work_grid=True, prompt="What could the missing digits be?", work=eq("{S}9 + {S}3 = 62"),
              a="19 + 43, 29 + 33, 39 + 23 or 49 + 13 (the tens make 5, plus the exchanged ten)"),
         dict(stars=3, prompt="Tiny says 46 + 2_ = 7_ will not work. Do you agree?", work=yes_no() + eq("46 + 2{S} = 7{S}"),
              a="No. Use an exchange: e.g. 46 + 27 = 73 (any ones digit 4 to 9)"),
     ],
     exit=[
-        dict(wide=True, prompt="Use base 10. Work out 35 + 26.", svg=to_chart([(3, 5), (2, 6)], s=14, cs=22),
+        dict(prompt="Use base 10. Work out 35 + 26.", svg=TC([(3, 5), (2, 6)], s=14, cs=22),
              work=eq("35 + 26 = {B}"), a="11 ones = 1 ten 1 one · 61"),
         dict(wide=True, prompt="Will it need an exchange? Circle yes or no.", work=yn_line("43 + 21") + yn_line("27 + 35"),
              a="No (3 + 1 = 4 ones) · Yes (7 + 5 = 12 ones)"),
@@ -102,7 +100,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 ones for 1 ten</li><li><b>ones</b> = single cubes</li><li><b>tens</b> = rods worth 10</li></ul>
 <h4>Teacher words</h4><ul><li>“Do we need to make an exchange? How do you know?”</li><li>“Swap ten ones for one ten. Move it to the tens.”</li><li>“Now add all the tens. Do not forget the new one.”</li></ul>
 <h4>Routine</h4><p>Add the ones, check for 10 or more, exchange, add the tens, say it. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count ones past 10 and exchange (14 ones = 1 ten 4 ones).</li><li>Build both numbers in the chart.</li><li>Add the ones; 10 or more? Exchange.</li><li>Add the tens, including the new ten.</li><li>Recombine and write the number sentence.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count ones past 10 and exchange (14 ones = 1 ten 4 ones).</li><li>Build both numbers in the chart.</li><li>Add the ones; 10 or more? Exchange.</li><li>Add the tens, including the new ten.</li><li>Write the number sentence.</li></ol>
 <h4>Watch for</h4><ul><li><b>“5 tens 13 ones = 513” (Tiny):</b> “13 ones is 1 ten and 3 ones. Exchange.”</li><li><b>Forgets the new ten:</b> “You made a new ten. Count it with the tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A moves the cubes and says “10 or more?”, partner B makes the exchange; swap.</p>
 <h4>Watch for</h4><ul><li><b>Never exchanges:</b> “Ten or more ones? Then swap for a ten.”</li><li><b>Predicting from the tens:</b> only the ones decide.</li></ul>
@@ -146,10 +144,6 @@ for p, g in zip(L["ido"], [
         ell="Point to “ones” then “tens” on the chart as you think aloud; students say the stem with you.",
         tier2="Move the new rod physically into the tens column before counting the tens.",
         watch="Forgetting the exchanged ten (answer 72). Response: “You made a new ten. Count it with the tens.”"),
-    _gd(point="The ones place holds 9 or less.", say="“Can we write 13 in the ones?”", student="“Tiny is wrong. 13 ones is 1 ten and 3 ones. 63.”",
-        ell="Pre-teach “correct” and “wrong” with thumbs up and down. Frame: “Tiny is ___ because…”",
-        tier2="Forced choice: “Is it 513 or 63?” Then build it to check.",
-        watch="Writing 513: “13 ones is 1 ten and 3 ones. Exchange.”", reveals="Whether students see why the exchange must happen."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Decide: exchange or not?", say="“Do I need to make an exchange?”",
@@ -261,8 +255,6 @@ upall(L, {
         dict(intro="In this problem we add 45 and 37.", tools=[PV(82), {"k": "bundles", "tens": 7, "ones": 12}],
              steps=["Ones: 5 + 7 = 12.", "12 is 10 or more: exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 82."],
              point="Add the ones first: they can make a new ten. The new ten joins the tens."),
-        dict(intro="In this problem we check Tiny's answer, 513.", tools=[PV(63)],
-             steps=["Ones: 7 + 6 = 13.", "13 ones = 1 ten and 3 ones.", "Tens: 2 + 3 + 1 = 6.", "27 + 36 = 63, not 513."]),
     ],
     "wedo": [
         dict(intro="In this problem we add 38 and 24.", tools=[PV(62)], steps=["Ones: 8 + 4 = 12.", "Exchange: 1 ten and 2 ones.", "Tens: 3 + 2 + 1 = 6.", "Write 62."]),

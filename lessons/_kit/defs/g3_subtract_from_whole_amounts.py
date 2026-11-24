@@ -21,7 +21,7 @@ def wb(d, wholes, take, h=40, w=330):
 
 
 def in_whole(d, name, k=1):
-    return f'<p class="frame">{k} = {SBOX}/{d} ({name})</p>'
+    return f'<div class="vis">{E(str(k), "=", (None, d), fs=30)}</div>'
 
 
 L = dict(
@@ -38,25 +38,25 @@ L = dict(
         dict(q=f'How many wholes? {E((8, 4), "=", "box", fs=30)}', a="2 (8 quarters = 2 wholes)", slide="8/4 = ___ wholes"),
     ],
     intro=dict(
-        vocab=[("whole", "one complete amount"), ("improper fraction", "numerator bigger than denominator"), ("remaining", "what is left")],
+        vocab=[("whole", "one complete amount"), ("improper fraction", "numerator the same as or greater than the denominator"), ("left", "what is still there")],
         svg=pic(wb(8, 2, 7), E("2", MINUS, (7, 8), "=", M(1, 1, 8))),
         rule="Change each whole into parts (1 = 8/8). Then cross out the fraction.",
         stem="There are ___ eighths in 1 whole, so there are ___ eighths in ___ wholes.",
     ),
     ido=[
-        dict(prompt="Work out 1 − 3/10.", svg=pic(wb(10, 1, 3), E("1", MINUS, (3, 10), "=", (None, 10))), work=in_whole(10, "tenths"), a="1 = 10/10. 10/10 − 3/10 = 7/10",
+        dict(prompt="Find 1 − 3/10.", svg=pic(wb(10, 1, 3), E("1", MINUS, (3, 10), "=", (None, 10))), work=in_whole(10, "tenths"), a="1 = 10/10. 10/10 − 3/10 = 7/10",
              notes="SAY: '1 whole is 10 tenths. 1 = 10/10.' Cross out 3 tenths. Count what is left: 7 tenths. SAY: 'First there was 1. Then 3/10 was subtracted. Now there is 7/10 remaining.'"),
-        dict(prompt="Work out 2 − 3/5. Draw one bar for each whole.", svg=pic(wb(5, 2, 3), E("2", MINUS, (3, 5), "=", M(None, None, 5))), work=in_whole(5, "fifths", 2), a="2 = 10/5. 2 − 3/5 = 1 2/5",
+        dict(prompt="Find 2 − 3/5. Draw one bar for each whole.", svg=pic(wb(5, 2, 3), E("2", MINUS, (3, 5), "=", M(None, None, 5))), work="", a="2 = 10/5. 2 − 3/5 = 1 2/5",
              notes="SAY: 'There are 5 fifths in 1 whole, so 10 fifths in 2 wholes.' Cross out 3 fifths on the second bar. ASK: 'How many whole bars are left?' (1). 'And fifths?' (2). Write 1 2/5."),
-        dict(prompt="Work out 2 − 10/8. 10/8 is more than 1 whole!", svg=pic(wb(8, 2, 10), E("2", MINUS, (10, 8), "=", (None, 8))), work="", a="6/8",
+        dict(prompt="Find 2 − 10/8. 10/8 is more than 1 whole!", svg=pic(wb(8, 2, 10), E("2", MINUS, (10, 8), "=", (None, 8))), work="", a="6/8",
              notes="THINK ALOUD: '10/8 is more than 1 whole. Cross out one whole bar (8/8), then 2 more eighths.' Count what is left: 6 eighths. SAY: '2 − 10/8 = 6/8.'"),
     ],
     wedo=[
-        dict(prompt="Work out 1 − 5/8.", svg=pic(wb(8, 1, 5), E("1", MINUS, (5, 8), "=", (None, None))), work=in_whole(8, "eighths"), a="3/8",
+        dict(prompt="Find 1 − 5/8.", svg=pic(wb(8, 1, 5), E("1", MINUS, (5, 8), "=", (None, None))), work="", a="3/8",
              notes="Partners: A says '1 = 8/8', B crosses out 5 and counts: 3/8."),
-        dict(prompt="Work out 3 − 5/3.", svg=pic(wb(3, 3, 5, h=36), E("3", MINUS, (5, 3), "=", (None, 3), "=", M(None, None, 3), fs=30)), work="", a="4/3 = 1 1/3",
+        dict(prompt="Find 3 − 5/3.", svg=pic(wb(3, 3, 5, h=36), E("3", MINUS, (5, 3), "=", (None, 3), "=", M(None, None, 3), fs=30)), work="", a="4/3 = 1 1/3",
              notes="ASK: 'Is 5/3 more than 1 whole?' (Yes.) Cross out one whole bar and 2 more thirds. Count: 1 whole and 1 third left. Write 4/3 = 1 1/3."),
-        dict(prompt="Huan says 3 − 2/5 = 1/5. Is Huan correct?", svg=says("Huan", ["3", MINUS, (2, 5), "=", (1, 5)], w=300, fs=30),
+        dict(prompt="Huan says 3 − 2/5 = 1/5. Circle Yes or No.", svg=says("Huan", ["3", MINUS, (2, 5), "=", (1, 5)], w=300, fs=30),
              work=yes_no() + f'<p class="frame">3 − 2/5 = {BOX}</p>', a="No. 3 = 15/5, so 3 − 2/5 = 13/5 = 2 3/5. Huan used 3 fifths, not 3 wholes.",
              notes="ASK: 'Is the 3 three fifths or three wholes?' Draw 3 bars. SAY: '3 is 3 wholes = 15 fifths. Cross out 2 fifths: 2 3/5.'"),
         dict(wide=True, prompt="2 − ? = 1 5/8. Count back from 2 to find the missing fraction.", svg=row(fnl(8, 1, lo=1, start=8, jump=-3, w=440, fs=24, marks={5: M(1, 5, 8)}), E("2", MINUS, (None, None), "=", M(1, 5, 8)), gap=30),
@@ -64,19 +64,19 @@ L = dict(
              notes="SAY: 'Start at 2. Count back in eighths until you reach 1 5/8: 1 7/8, 1 6/8, 1 5/8. That is 3 jumps: 3/8.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Work out 1 − 2/3.", svg=pic(wb(3, 1, 2), E("1", MINUS, (2, 3), "=", (None, None))), work="", a="1/3"),
-        dict(stars=1, prompt="Work out 2 − 2/3.", svg=pic(wb(3, 2, 2), E("2", MINUS, (2, 3), "=", M(None, None, None))), work="", a="1 1/3"),
-        dict(stars=1, prompt="Work out 2 − 5/7.", svg=pic(wb(7, 2, 5), E("2", MINUS, (5, 7), "=", M(None, None, None))), work="", a="1 2/7"),
-        dict(stars=2, prompt="Work out 4 − 5/7.", svg=E("4", MINUS, (5, 7), "=", M(None, None, 7)), work=f'<p class="frame">4 = {SBOX}/7</p>', a="4 = 28/7. 4 − 5/7 = 3 2/7"),
-        dict(stars=2, prompt="Work out 3 − 8/5.", svg=pic(wb(5, 3, 8, h=34), E("3", MINUS, (8, 5), "=", M(None, None, 5), fs=30)), work="", a="1 2/5 (7/5)"),
-        dict(stars=2, prompt="Aisha has 4 pies. Aisha gives 5/8 of a pie to Mo. How much pie does Aisha have left?", svg=WR(pies(8, 32, r=34, gap=12)),
-             work=f'<p class="frame">{SBOX} whole pies and {SBOX}/8 of a pie</p>', a="3 whole pies and 3/8 (3 3/8)"),
-        dict(stars=3, prompt="Teddy has 4 liters of juice. Teddy pours 3/4 of a liter into each of 3 jugs. How much juice is left?",
+        dict(stars=1, prompt="Find 1 − 2/3.", svg=pic(wb(3, 1, 2), E("1", MINUS, (2, 3), "=", (None, None))), work="", a="1/3"),
+        dict(stars=1, prompt="Find 2 − 2/3.", svg=pic(wb(3, 2, 2), E("2", MINUS, (2, 3), "=", M(None, None, None))), work="", a="1 1/3"),
+        dict(stars=1, prompt="Find 2 − 5/7.", svg=pic(wb(7, 2, 5), E("2", MINUS, (5, 7), "=", M(None, None, None))), work="", a="1 2/7"),
+        dict(stars=2, prompt="Find 4 − 5/7.", svg=E("4", MINUS, (5, 7), "=", M(None, None, 7)), work=in_whole(7, "sevenths", 4), a="4 = 28/7. 4 − 5/7 = 3 2/7"),
+        dict(stars=2, prompt="Find 3 − 8/5.", svg=pic(wb(5, 3, 8, h=34), E("3", MINUS, (8, 5), "=", M(None, None, 5), fs=30)), work="", a="1 2/5 (7/5)"),
+        dict(stars=2, prompt="Aisha has 4 pies. Aisha gives 5/8 of a pie to Mo. Find the pie Aisha has left.", svg=WR(pies(8, 32, r=34, gap=12)),
+             work=f'<div class="vis">{E(M(None, None, 8), "pies", fs=30)}</div>', a="3 whole pies and 3/8 (3 3/8)"),
+        dict(stars=3, prompt="Teddy has 4 liters of juice. Teddy pours 3/4 of a liter into each of 3 jugs. Find the juice left.",
              svg=WR(wb(4, 4, 0, h=30, w=300)), work=f'<p class="frame">{BOX} liters are left.</p>', a="3/4 + 3/4 + 3/4 = 9/4 = 2 1/4 liters poured. 4 − 2 1/4 = 1 3/4 liters left"),
         dict(stars=3, prompt="Find the missing fraction.", svg=E("4", MINUS, (None, None), "=", M(3, 3, 8)), work="", a="5/8"),
     ],
     exit=[
-        dict(wide=True, prompt="Work out 2 − 5/8. Draw on the bars if it helps.", svg=pic(cbar(8, [], n=2, h=32, w=300, gap=10, write=True), E("2", MINUS, (5, 8), "=", M(None, None, 8), fs=30)), work="", a="1 3/8"),
+        dict(wide=True, prompt="Find 2 − 5/8. Draw on the bars if it helps.", svg=pic(cbar(8, [], n=2, h=32, w=300, gap=10, write=True), E("2", MINUS, (5, 8), "=", M(None, None, 8), fs=30)), work="", a="1 3/8"),
         dict(wide=True, prompt="Find the missing fraction: 3 − ? = 2 3/10.", svg=E("3", MINUS, (None, None), "=", M(2, 3, 10)), work="", a="7/10"),
     ],
 )
@@ -225,3 +225,52 @@ for p, g in zip(L["exit"], [
         watch="Writing 3/10 (copying) or 1 7/10. Note who cannot count back to the whole.",
         reveals="Counts back to find the part: 7/10."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design (year batch yb04): spaced 4-box warm-up, student line, intro, steps and tools on every note ----------
+from lessons import money_svg  # noqa: E402
+PENT = svg._svg(150, 130, '<polygon points="75,8 142,58 116,122 34,122 8,58" fill="#d9ecf9" stroke="#222" stroke-width="3"/>')
+FB = lambda d, sh, bars: {"k": "fractionbar", "den": d, "shaded": sh, "bars": bars}
+NLF = lambda lo, hi, d: {"k": "numberline", "from": lo, "to": hi, "den": d}
+upgrade(L, warm4=[
+    W(big("81 − 46 ="), "35", "81 − 46 = ___", "Add and subtract", "fluency", calc=True),
+    W(f'Write the multiplication.{vis(svg.dot_array(3, 6, r=11, gap=30))}{fr(f"3 × 6 = {BOX}")}', "18", "3 rows of 6: 3 × 6 = ___", "Multiply", "last month"),
+    W(f'Count the sides.{vis(PENT)}{fr(f"{BOX} sides")}',
+      "5 sides", "How many sides does a pentagon have?", "Shapes", "last term"),
+    W(f'Write the total.{vis(money_svg([5], [25], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 5.25", "A QR 5 note and a 0.25 coin. Total = QR ___",
+      "Money", "last term"),
+], student_intro="In this lesson we will subtract a fraction from a whole number. We change the wholes into equal parts first.",
+   warm_tier2="Read the boxes aloud. Have a 100 square, counters, shape cards, and play QR notes and coins.",
+   learn=dict(intro="In this lesson we will subtract fractions from whole amounts."),
+   extra={
+    "prereq": [
+        dict(intro="In this problem we write 1 whole in fifths.", steps=["1 whole has 5 equal parts.", "Write 5/5."], tools=[FB(5, 5, 1)]),
+        dict(intro="In this problem we subtract 2/8 from 8/8.", steps=["Same denominator.", "8 − 2 = 6.", "Write 6/8."], tools=[FB(8, 8, 1)]),
+        dict(intro="In this problem we find the wholes in 8/4.", steps=["4 quarters fill 1 whole.", "8 quarters fill 2 wholes.", "Write 2."], tools=[FB(4, 8, 2)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we find 1 − 3/10.", steps=["1 whole = 10/10.", "Cross out 3 tenths.", "Count what is left: 7/10."], tools=[FB(10, 10, 1), NLF(0, 1, 10)]),
+        dict(intro="In this problem we find 2 − 3/5.", steps=["2 wholes = 10 fifths.", "Cross out 3 fifths on the second bar.", "1 whole and 2 fifths left: 1 2/5."], tools=[FB(5, 10, 2), NLF(0, 2, 5)]),
+        dict(intro="In this problem we find 2 − 10/8.", steps=["10/8 is 1 whole and 2/8.", "Cross out 1 whole bar.", "Cross out 2 more eighths.", "6/8 left."], tools=[FB(8, 16, 2)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we find 1 − 5/8.", steps=["1 = 8/8.", "Cross out 5 eighths.", "3/8 left."], tools=[FB(8, 8, 1)]),
+        dict(intro="In this problem we find 3 − 5/3.", steps=["5/3 is 1 whole and 2/3.", "Cross out 1 whole and 2 thirds.", "4/3 = 1 1/3 left."], tools=[FB(3, 9, 3)]),
+        dict(intro="In this problem we check Huan: 3 − 2/5 = 1/5.", steps=["The 3 is 3 wholes: 15/5.", "15/5 − 2/5 = 13/5.", "13/5 = 2 3/5. Huan is not correct."], tools=[FB(5, 15, 3)]),
+        dict(intro="In this problem we count back from 2 to 1 5/8.", steps=["Start at 2.", "Count back in eighths: 1 7/8, 1 6/8, 1 5/8.", "3 jumps: 3/8."], tools=[NLF(1, 2, 8)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we find 1 − 2/3.", tools=[FB(3, 3, 1)]),
+        dict(intro="In this problem we find 2 − 2/3.", tools=[FB(3, 6, 2)]),
+        dict(intro="In this problem we find 2 − 5/7.", tools=[FB(7, 14, 2)]),
+        dict(intro="In this problem we find 4 − 5/7.", tools=[FB(7, 28, 4)]),
+        dict(intro="In this problem we find 3 − 8/5.", tools=[FB(5, 15, 3)]),
+        dict(intro="In this problem we find the pie Aisha has left.", tools=[{"k": "fractioncircles", "den": 8, "shaded": 32}, FB(8, 32, 4)]),
+        dict(intro="In this problem we find the juice Teddy has left.", tools=[FB(4, 16, 4), NLF(0, 4, 4)]),
+        dict(intro="In this problem we find the missing fraction: 4 − ? = 3 3/8.", tools=[NLF(3, 4, 8)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we find 2 − 5/8.", steps=["2 = 16/8.", "Cross out 5 eighths.", "1 3/8 left."], tools=[FB(8, 16, 2)]),
+        dict(intro="In this problem we find the missing fraction: 3 − ? = 2 3/10.", steps=["Start at 3.", "Count back to 2 3/10.", "7 tenths: 7/10."], tools=[NLF(2, 3, 10)]),
+    ],
+})

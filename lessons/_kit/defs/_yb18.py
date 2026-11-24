@@ -464,3 +464,14 @@ def obj_rows(kind, a, b, s=46, gap=10, cols=(None, None)):
         for i in range(n):
             out += obj(kind, 6 + s / 2 + i * (s + gap), 6 + s / 2 + r * (s + 18), s * 0.9, col)
     return nc(svg._svg(12 + max(a, b) * (s + gap) - gap, 12 + 2 * s + 18, out))
+
+
+def slots(n=3, w=64, h=52, gap=26, fs=34):
+    """n empty write-in boxes in a row with commas between (write numbers in order); fewer than 4, so not a track."""
+    b = ""
+    for i in range(n):
+        x = 4 + i * (w + gap)
+        b += f'<rect x="{x}" y="4" width="{w}" height="{h}" fill="white" stroke="{INK}" stroke-width="2.4" data-cell="1"/>'
+        if i < n - 1:
+            b += f'<text x="{x+w+gap/2}" y="{4+h}" {F} font-size="{fs}" text-anchor="middle">,</text>'
+    return W(svg._svg(8 + n * w + (n - 1) * gap, h + 8, b))
