@@ -180,7 +180,8 @@ L = dict(
     id="G1_Recognise_the_equivalence_of_a_half_and_two_quarters", warm_h=30, check_h=48,
     tools=["fractionbar", "fractionlines", "equalgroups", "counters"],
     grade="Grade 1",
-    title="Recognise the equivalence of a half and two quarters",
+    title="Recognize the equivalence of a half and two quarters",
+    slug="g1-recognise-the-equivalence-of-a-half-and-two-quarters",  # site title "Recognise ..."; US spelling on the page
     ican="I can show that 1 half and 2 quarters are the same amount.",
     ccss="1.G.A.3, 3.NF.A.3.B",
     wrm="WRM Year 2 · Summer Block 1 · Step 12",

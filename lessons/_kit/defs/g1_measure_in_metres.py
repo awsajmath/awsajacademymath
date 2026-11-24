@@ -354,7 +354,8 @@ L = dict(
     id="G1_Measure_in_metres", warm_h=30, check_h=46,
     tools=["numberline", "unitmeasure", "ruler"],
     grade="Grade 1",
-    title="Measure in metres",
+    title="Measure in meters",
+    slug="g1-measure-in-metres",  # site title "Measure in metres"; US spelling on the page (as G2 compare units)
     ican="I can measure long things in meters.",
     ccss="1.MD.A.2, 2.MD.A.1",
     wrm="WRM Year 2 · Spring Block 3 · Step 2",

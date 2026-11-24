@@ -11,6 +11,7 @@ from defs._yb01 import (warrow, group, w4, wpics, wshape, wcmp, wtens, take_row,
 # QA g6: short frames (the long story frames wrapped onto 6 lines in half cells: 7 pages); the full stem is said aloud
 FTN = fr("Left: {B}")
 NOW = fr("Left: {B}")
+TL = frs("Taken away: {B}", "Left: {B}")
 
 W4, WARM = w4([
     wpics("star", 7, "stars"),
@@ -62,7 +63,7 @@ L = dict(
              work=NOW, a="First there were 8. Then 3 were taken away. Now there are 5.",
              notes="The crossed-out counters are gone. Count the counters left: 5."),
         dict(prompt="10 counters. 4 are taken away. Count how many are left.", svg=tfn(10, take=4, cell=52),
-             work=NOW, a="First there were 10. Then 4 were taken away. Now there are 6.",
+             work=TL, a="First there were 10. Then 4 were taken away. Now there are 6.",
              notes="A full ten frame is 10. Cross out 4. Count what is left: 6."),
     ],
     youdo=[
@@ -75,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="9 apples. 4 are eaten. Cross out 4 apples. Count how many are left.", svg=plain_row(9, "apple", write=True),
              work=NOW, a="Cross out 4. First 9, then 4 taken away, now 5."),
         dict(stars=2, prompt="9 counters. 6 are taken away. Count how many are left.", svg=tfn(9, take=6, cell=52),
-             work=NOW, a="First there were 9. Then 6 were taken away. Now there are 3."),
+             work=TL, a="First there were 9. Then 6 were taken away. Now there are 3."),
         dict(stars=2, prompt="7 cookies. 6 are eaten. Cross out 6 cookies.", svg=plain_row(7, "cookie", write=True),
              work=NOW, a="Cross out 6. Left: 1 cookie."),
         dict(stars=3, prompt="8 sweets. 3 are eaten. Kim says 5 are left. Circle True or False.", svg=take_row(8, 3, "sweet"),
@@ -86,7 +87,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="6 cookies. Cross out 4. Count how many are left.", svg=plain_row(6, "cookie", write=True),
              work=NOW, a="Cross out 4. Now there are 2."),
-        dict(wide=True, prompt="Count how many are left.", svg=take_row(5, 3, "counter"),
+        dict(wide=True, prompt="Count how many are left.", svg=take_row(5, 3, "counter", s=80, per=2),
              work=frs("First: 5", "Taken away: 3", "Left: {B}"), a="2"),
     ],
 )

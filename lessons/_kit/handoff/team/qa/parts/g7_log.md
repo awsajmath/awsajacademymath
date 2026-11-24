@@ -12,6 +12,7 @@
 - [layout-fill] true/false equations printed small -> big line
 - [wording-sped-ell] "Is Tiny right?", "Is Tommy right?", "Who has more stickers?" -> "... Circle Yes or No.", "Circle who has more stickers."
 - [teacher-notes] weak points (You Do ★, ★★, exit 1) -> say why (bar shows value of each side; same start, take away less leaves more)
+- [work-area] You Do ★★★ "Complete. Then compare." (38 + 12, 38 − 12, compare) used work_grid=True, a key no renderer reads, so it has no grid -> not fixed: multistep=True pushes the sheet to 6 pages and the mstep cell FAILs check_layout centering; lead to decide
 
 ## G1_Compose_and_recompose_shapes
 - [ccss-test-type] G Q4 (draw lines inside a hexagon: 4 triangles + 1 rhombus) and G Q5 (circle: 1 half circle + 2 quarter circles) missing -> We Do 2 now "Draw lines on the dashed lines. Show 4 triangles and 1 rhombus."; You Do ★★ "Show 1 half circle and 2 quarter circles" (circle with dashed quarters) and "Show 1 trapezoid and 3 triangles" (replace count-rectangles and a 4th cube count)
@@ -43,7 +44,8 @@
 - [layout-overflow] check A "1/2 of 8 = [ ]" wrapped to 3 lines, page 1 overflow, sheet 6 pages (FAIL) -> answer box only (the prompt already says it)
 - [layout-overflow] warm-up 3 "56 = 50 + [ ]" wrapped -> "50 + 6 = [ ]"
 - [omission] I Do 1 had 2 frames for the same answer ("Each part is", "1/4 of 8 =") and no command -> one frame, "Find 1 part.", multistep=False (it was given a work grid)
-- [work-area] You Do ★★★ "Which whole is greater?" is 2 steps -> multistep=True, "1. Find each whole. 2. Circle the greater whole."
+- [work-area] You Do ★★★ "Which whole is greater?" is 2 steps -> multistep=True, "1. Find each whole. 2. Circle the greater whole." (check_layout then FAILs "answer line off center" on this Extra cell: checker issue, see shared fix)
+- [wording-sped-ell] check B "How many equal parts?" -> "Count the equal parts."
 - [wording-sped-ell] "How many sweets were there?", "How long is the ribbon/race?", "Is Tiny right?", "Draw the bar." (bar already drawn) -> command verbs, "1/3 of the whole is 2. Write 2 in each part."
 
 ## G1_Introduce_the_multiplication_symbol
@@ -59,6 +61,7 @@
 ## G1_Missing_number_problems
 - [layout-pages] 6 pages (cap 5, FAIL) -> part-whole items sit 2 to a row (I Do 2, We Do 1-3, You Do ★ and ★★), ten frames smaller
 - [layout-overflow] warm-up 3 digits too small (FAIL) -> bare calculation 62 − 10 (calc=True)
+- [work-area] ★★★ fruit costs used work_grid=True (dead key; the grid came only from auto-detection) -> multistep=True (check_layout centering FAIL on this Extra cell remains: checker issue)
 - [unanswerable] ★★★ fruit costs: no prices given in the stem -> "An apple (28 dh) and a pineapple (43 dh) cost the same as an orange (41 dh) and a banana."
 - [wording-sped-ell] "How much money?", "Is Tiny right?" -> "Count the money.", "... Circle Yes or No."
 - [teacher-notes] We Do / You Do / exit points -> why added
@@ -72,7 +75,8 @@
 - [fraction-slash] You Do ★★ "1/2 = [ ]/4" printed a slash -> stacked box over 4
 - [layout-overflow] You Do 4 (1/2 of 12), Extra 5 (2/4 of 12), You Do 7 bar ran past the cell/page side; ★★★ dirhams digits too small (FAILs) -> answer box only, bar narrower
 - [layout-overflow] warm-up 2 "[ ] tens [ ] ones" wrapped -> 2 lines
-- [wording-sped-ell] check "What fraction is shaded? Circle." -> "Circle the fraction that is shaded."
+- [wording-sped-ell] check "What fraction is shaded? Circle." -> "Circle the shaded fraction."
+- [layout-overflow] page 1 ran past the page body (renderer report) -> warm-up 2 answer is one box (the number), shorter check prompts
 - [teacher-notes] 3 points -> why
 - [spelling-style] check_layout FAIL: "recognise" comes only from the title -> not fixed: title must stay
 
@@ -85,15 +89,29 @@
 - [fraction-slash] Learn "Say it" stem "1/___ is shaded" (slash on the Learn slide, sheet and guide) -> "One ___ is shaded."; guide one/skip/stems lines too
 - [layout-overflow] sheet printed 'class="fd">' as text beside every "1/[ ] is shaded/circled" frame and those frames ran past the cell/page side (You Do 2, 7, We Do 1, I Do 3, Extra; 18 FAILs, 6 pages) -> lesson-local fr() writes the stacked 1-over-box without spaces inside its tags (cause is shared, see below)
 - [layout-overflow] warm-up 3 digits too small (FAIL) -> "Write the number. 60 + 2 = [ ]"
+- [fraction-slash] slides: every "1/[ ] is shaded" frame shows "1 [ ]" side by side, not stacked (render_html.plain flattens the stacked box) -> not fixed: shared renderer, see below
 - [wording-sped-ell] "What fraction is shaded? How many parts? How many shaded?", "What fraction is circled?", "Is it a unit fraction?", "Is Tiny right?", "What is the same? What is different?" -> "Write the fraction that is shaded/circled.", "... Circle yes or no.", "Write each fraction. Explain what is the same."
 
 ## G1_Word_problems_within_20_bar_models
 - [layout-fill] every one-step word problem got the multi-step grid, bar models shrank to 23 mm (8 FAILs: picture off center / 26-36% of the cell) -> multistep=False on all (the lesson is one-step only)
-- [layout-overflow] check A digits small (FAIL); check B/C calc type too small (FAIL) -> frame line and plain big calculations
+- [layout-overflow] check A "9 = 5 + [ ]" too small, then too wide (FAILs) -> part-whole model 9 / 5 / [ ]; check B/C calc type too small (FAIL) -> plain big calculations
+- [layout-overflow] We Do 3 "6 + ? = 11   ? = [ ]" digits too small (FAIL) -> "6 + [ ] = 11"
 - [teacher-notes] 18 points were labels ("★ Take from.") -> why added (part/whole: whole missing so add, part missing so subtract)
 
 ## Needs shared fix
 - render_sheet2.py `_answers`: `re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)` starts the match inside a preceding tag when the box sits in `<span class="fd">` (stacked 1-over-box from `_yb18.UNIT_BOX`), printing `class="fd">` as text and breaking the no-wrap span. Proposed: exclude tags from the lead, e.g. `(?:(?<=\s)|^)([^\s<>]*\s*<span class="box[^>]*></span>[.,?!¢]?)`, or skip the wrap when the box is inside `.sfrac`. Worked around locally in g1_unit_fractions.py only; any other lesson using `_yb18.fr("1/{S} ...")` in a sentence frame has the same bug.
 - svg.py `clock`: numerals sit at r − 22 with font r × 0.27, so at the default r=62 the 10, 11, 12 crowd/overlap. Proposed: place numerals at r × 0.72.
 - check_layout.py UK-spelling rule FAILs on lesson titles that must keep UK spelling ("Measure in metres", "Recognise the equivalence ..."): skip the title/header text.
+- render_html.py `plain()` (problem work on slides) strips all tags, so a stacked fraction with an answer box (`.sfrac.fbox`, e.g. `_yb18.fr("1/{S}")`, and the new stacked box in Recognise ★★ "1/2 = [ ]/4") shows on the slide as "1 ___" / "___ 4" side by side, not stacked. Proposed: before stripping tags, turn `<span class="sfrac...">N</span><span class="fd">BOX</span>` into a placeholder that the slide box pass renders as a stacked pair (as `frac_box` already does for single answers).
 - check_layout.py "answer line off center" / "picture off center" FAIL on every multi-step cell (problem left 40%, grid right 60%): the centering rule should measure within `.mleft`, not the whole cell (e.g. Missing number ★★★, Find the whole ★★★).
+
+## Status after fixes (final check_layout run, audit 0 missing on all 15)
+- 0 FAIL: 10s on the number line, Compare number sentences, Compose and recompose shapes, Count on to 120, Doubling and halving (PASS), Equal and unequal parts, Introduce the multiplication symbol, Multiplication sentences, The 2 times-table, Unit fractions (5 pages, was 6), Word problems within 20 bar models.
+- Still 1 FAIL, not fixable in the def: Measure in metres and Recognise the equivalence ... (UK spelling only in the kept title); Find the whole and Missing number problems (centering FAIL on the multi-step Extra cell, checker vs mstep layout).
+
+COUNTS reviewed=15 found=68 fixed=64 by type: math=0, picture-mismatch=2, count-mismatch=0, unanswerable=1, wording-sped-ell=14, teacher-notes=14, omission=2, fraction-slash=3, money=0, layout-overflow=15, layout-fill=6, layout-pages=1, work-area=3, ccss-test-type=2, spelling-style=2, repeat=3, other=0
+
+## Lead follow-up (qa1)
+- [spelling-style] G1_Measure_in_metres, G1_Recognise_the_equivalence_of_a_half_and_two_quarters: UK title failed check_layout -> US titles "Measure in meters", "Recognize the equivalence ..." with slugs kept (same as G2 compare units). 0 FAIL.
+- [other] check_layout.py ref_box: answer lines in a multi-step cell were measured against the whole cell (grid included), a false FAIL on G1_Find_the_whole and G1_Missing_number_problems Extra ★★★ -> center inside .mleft (the problem column). 0 FAIL.
+- [work-area] G1_Compare_number_sentences You Do ★★★ "Complete. Then compare." is 2-step but has no grid: multistep=True gives 6 pages (cap 5) and the renderer cannot move it to Extra -> not fixed: Tim/lead to decide (move it to Extra Practice by hand in render_sheet2, or accept the box version).

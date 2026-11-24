@@ -103,3 +103,11 @@
 - [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
 - [layout-fill] You Do 8 (extra-information problem, one subtraction) was auto-read as multi-step: grid area, center + space FAIL alone on Extra page 2 -> multistep=False; Extra Practice is now 1 page, 0 FAIL
 - [teacher-notes] 16 Points were bare equations ("43 − 27 = 16.") -> each says why (same start, so the dashed gap is how much shorter; the shorter bar is the longer bar minus the gap)
+
+## G2_The_3_times_table
+- [layout-pages] 6 pages (cap 5), exit ticket 195 mm (not half a page), and the renderer dropped We Do 3 and We Do 4 from both sheets (Extra Practice full) -> exit 1 and You Do 4 now ask for one × fact and one ÷ fact (2 lines, not 4); the 1 to 30 square is no longer forced to a full row; sheet order kept as written, so only We Do "Complete" (same type as You Do 5) is left off by the Extra Practice cap; now 5 pages, 0 FAIL
+- [omission] We Do "Complete. ___ × 3 = 27, 18 ÷ 3 = ___, 3 × ___ = 30" is still dropped by the renderer's Extra Practice cap (drop_extra) -> not fixed: content needs a page; its type is practised in You Do 5
+- [layout-overflow] Check A num-size ("12, 15, 18, [ ]"), We Do 2 and You Do 1 num-size ("There are [ ] equal groups of 3."), warm-up 3 overflow (bar model "65 + [ ] = 100") -> sequence in large type with the box below; "[ ] × 3 = [ ]" with the prompt "Write the × fact."; warm-up box 3 replaced
+- [other] warm-up: 3 of 4 boxes were addition (9 + 6, 65 + ? = 100, add word problem) -> box 1 "Circle the time" (2 o'clock), box 3 "Find the length" (7 cm); warm_domains and Rotate line updated
+- [teacher-notes] 14 Points were labels ("Recall 5 × 3.", "Compare two products.") -> each says why (equal groups, × and ÷ inverse, 14 × 3 is 12 groups and 2 more)
+- [other] Extra Practice ★★★ "Use 12 × 3 = 36" calc cell: the stars print over the problem number -> not fixed: renderer calc_cell head (Needs shared fix)

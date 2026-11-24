@@ -267,6 +267,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             c = _cls(a)
             if 'gwrap' in c: return None, None
             if 'pwork' in c or ('vis' in c and 'pw' in _cls(PARENT.get(id(a)))): return a, 'part'
+            if 'mleft' in c: return a, 'part'                  # multi-step cell: center in the problem column beside the grid
             if 'cell' in c: return a, 'cell'
             if 'remember' in c: return None, None
         return None, None
