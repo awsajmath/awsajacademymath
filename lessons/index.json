@@ -1689,20 +1689,9 @@
    "title": "Copy and continue simple patterns",
    "path": "lessons/pk-copy-and-continue-simple-patterns/",
    "sheet": "lessons/pk-copy-and-continue-simple-patterns/sheet.pdf",
-   "extra": null,
-   "slides": 15,
+   "extra": "lessons/pk-copy-and-continue-simple-patterns/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Reception · Autumn Block 2 · Step 5",
-   "ccss": ""
-  },
-  {
-   "id": "PK_Create_simple_patterns",
-   "grade": "PK",
-   "title": "Create simple patterns",
-   "path": "lessons/pk-create-simple-patterns/",
-   "sheet": "lessons/pk-create-simple-patterns/sheet.pdf",
-   "extra": "lessons/pk-create-simple-patterns/extra.pdf",
-   "slides": 16,
-   "wrm": "WRM Reception · Autumn Block 2 · Step 6",
    "ccss": ""
   },
   {

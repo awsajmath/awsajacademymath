@@ -133,3 +133,6 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Number-line tool: jumps start hidden and appear one by one. OK, or show all at once?
 - Old earlier question: rebuild all 171 sheets with the new layout and put them live, extra pages included?
 - Teacher-decide items from reviews: in lessons/_kit/handoff/reviews/ (decisions page will gather them).
+
+### Open question for Tim (from coin labels)
+- From G3, amounts under 1 riyal are written "QR 0.75" (to match coins reading 0.25), not "75 dirhams". Confirm or change.
