@@ -1328,7 +1328,7 @@
     const f = frame(b), st = Object.assign({ coords: coordG, char: 'bot' }, cfg, { rev: {} });
     let C, Rr, pts, cellS, bx, by, W, H, x, y, h, ang, log, hist, trail, marks, mode, busy = null, hideMoves = !!st.hide, msgT = null;
     const coords = () => !!st.coords, noChar = () => st.char === 'none' || st.char === false, rot = () => SHAPE_ICON[st.char] ? 0 : ang;
-    let showPts = !st.plot;
+    let showPts = false;
     function setup() {
       const n = int(st.size, coords() ? (/^G5/.test(grade()) ? 10 : 8) : 5);
       C = clamp(int(st.cols, n), 1, 15); Rr = clamp(int(st.rows, n), 1, 15);
@@ -1343,7 +1343,9 @@
       cellS = Math.floor(Math.min(110, 680 / (coords() ? C : C), 540 / (coords() ? Rr : Rr)));
       const gw = cellS * C, gh = cellS * Rr; W = Math.max(900, gw + pad * 2 + 20); H = gh + (coords() ? 120 : 50);
       bx = (W - gw) / 2 + (coords() ? 10 : 0); by = coords() ? 56 : 25;
-      pts = { obst: pairs(st.obstacles), items: pairs(st.items || st.points), goal: pairs(st.goal)[0] || null };
+      // plot: true hides all the items (they are the points to plot); toPlot: hidden points to plot beside items that stay shown
+      const its = pairs(st.items || st.points), tp = pairs(st.toPlot);
+      pts = { obst: pairs(st.obstacles), items: st.plot ? [] : its, hidden: st.plot ? its.concat(tp) : tp, goal: pairs(st.goal)[0] || null };
       draw();
     }
     const at = (px, py) => coords() ? [bx + px * cellS, by + (Rr - py) * cellS] : [bx + (px + 0.5) * cellS, by + (Rr - 1 - py + 0.5) * cellS];
@@ -1388,8 +1390,9 @@
         : `<rect x="${sx - q}" y="${sy - q}" width="${q * 2}" height="${q * 2}" rx="8" fill="#c8f0d2" stroke="${GREEN}" stroke-width="3"/>`;
       g += (coords() ? T(sx + 8, sy - q * 0.95, 'Start', clamp(cellS * 0.26, 14, 18), GREEN, 'start') : T(sx, sy + q - 12, 'Start', clamp(cellS * 0.2, 12, 18), GREEN));
       pts.obst.forEach(o => { if (!inside(o[0], o[1])) return; const [ox, oy] = at(o[0], o[1]), r = cellS * 0.42; g += `<g><rect x="${ox - r}" y="${oy - r}" width="${2 * r}" height="${2 * r}" rx="8" fill="#8d8d8d" stroke="${INK}" stroke-width="3"/><path d="M${ox - r} ${oy} h${2 * r} M${ox} ${oy - r} v${r} M${ox - r / 2} ${oy} v${r} M${ox + r / 2} ${oy} v${r}" stroke="#5c5c5c" stroke-width="3"/></g>`; });
-      if (showPts) pts.items.forEach(it => { g += itemSVG(it, true); });
-      else marks.forEach(m => { const it = pts.items.find(i => i[0] === m[0] && i[1] === m[1] && i[2]); if (it) { const [cx, cy] = at(m[0], m[1]); g += T(cx + 14, cy - 18, String(it[2]), 24, GREEN, 'start'); } });
+      pts.items.forEach(it => { g += itemSVG(it, true); });
+      if (showPts) pts.hidden.forEach(it => { g += itemSVG(it, true); });
+      else marks.forEach(m => { const it = pts.hidden.find(i => i[0] === m[0] && i[1] === m[1] && i[2]); if (it) { const [cx, cy] = at(m[0], m[1]); g += T(cx + 14, cy - 18, String(it[2]), 24, GREEN, 'start'); } });
       if (pts.goal) {
         const [gx, gy] = at(pts.goal[0], pts.goal[1]), k = pts.goal[2] && PIC(pts.goal[2]);
         g += `<g class="tk-goal">${k ? itemSVG(pts.goal, true) : star(gx, gy, cellS * 0.38, '#f5c518')}</g>`;
@@ -1521,7 +1524,7 @@
     }
     pads();
     if (st.route) btn(f.btns, '▶ Follow the route', play, 'tk-main');
-    if (st.plot) { const sb = btn(f.btns, 'Show the points', () => { showPts = !showPts; sb.textContent = showPts ? 'Hide the points' : 'Show the points'; draw(); }, 'tk-main'); }
+    if (st.plot || st.toPlot) { const sb = btn(f.btns, 'Show the points', () => { showPts = !showPts; sb.textContent = showPts ? 'Hide the points' : 'Show the points'; draw(); }, 'tk-main'); }
     btn(f.btns, '↶ Undo', () => { if (busy) return; if (noChar()) { marks.pop(); draw(); } else undo(); });
     btn(f.btns, '⟲ Start again', () => { clearTimeout(busy); busy = null; const m = mode; setup(); mode = m; pads(); readout(); });
     const mb = btn(f.btns, '', () => { mode = mode === 'turns' ? 'arrows' : 'turns'; log = []; hist = []; trail = [[x, y]]; mb.textContent = mbt(); pads(); place(0); });

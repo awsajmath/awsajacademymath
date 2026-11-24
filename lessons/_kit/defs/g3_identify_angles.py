@@ -16,7 +16,7 @@ WARM4 = [
     Wm(wq("Find the perimeter.", rect(7, 2)) + big("{B} cm"), "18 cm", "2 × (7 + 2) = ___", "Perimeter", "last week"),
     calc("72 ÷ 3 =", "24", "Divide 2-digit by 1-digit", "last month"),
     Wm(wq("Write the turn.", turn("up", 0.25, True, s=150)) + big("{B} turn"), "quarter", "The arrow makes a ___ turn clockwise.",
-       "Turns", "earlier grade"),
+       "Turns", "last term"),
 ]
 
 L = dict(

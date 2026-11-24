@@ -338,10 +338,10 @@
   "checked": "2026-11-24 23:23"
  },
  "PK_Use_3_D_shapes_for_tasks": {
-  "hash": "9d9d32fca21d8d5ad15eed18a4af21b6e72459bba390de8213ac47907993dfd1",
+  "hash": "5df639642dac3342b7cab0575d82ce7d59be17ef4c1142d638dfaab401f7df80",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:59"
+  "checked": "2026-11-24 23:24"
  },
  "K_Compare_numbers": {
   "hash": "5f80e4c787adf4319bd177938cef2d493b5a4615a67a6dae84eeb577b9430414",
@@ -668,12 +668,10 @@
   "checked": "2026-11-24 23:23"
  },
  "PK_Visualise_from_different_positions": {
-  "hash": "f4d635720ce60d971a5b9cc6a8ce6dc2362f929b7e22d748a2f1d60048ef581f",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p0 Sheet text: UK spelling \"visualise\" (use US spelling))"
-  ],
-  "checked": "2026-11-24 21:00"
+  "hash": "a0f81954a6402de55d5565344a20b788d154fdd43fa52751f2a33c0dc83ac81e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:24"
  },
  "K_Compose_shapes": {
   "hash": "a8decce454655684fd9ed88a544dca5019594e7da41a9c1117e0c937d694c712",
@@ -1217,10 +1215,10 @@
   "checked": "2026-11-24 23:23"
  },
  "PK_Talk_about_time": {
-  "hash": "2900fa22cfb653893ed631f59cd45bc5e5b5f2f308dea5a4df6cfee6453c7970",
+  "hash": "5abb373a3021857608c89faa8f9a0984b0d2a35cde04caf41d74078cfb7d88b7",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:22"
+  "checked": "2026-11-24 23:24"
  },
  "PK_Sharing": {
   "hash": "12ae33ae00e47ed0700767ff67d7af6ae2a264577e61b2421c0f11881f14f2fc",

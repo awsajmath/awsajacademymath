@@ -677,8 +677,8 @@ def with_workspace(cell, avail=66):
 
 
 def _cell(p, n, cls='', stars=None):
-    if p.get('work') is True: p = dict(p, work='')
-    ms = is_multistep(p)
+    ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
+    if p.get('work') is True: p = dict(p, work='', multistep=True)
     if ms:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         body = _head(RS.cell(dict(p, wide=False, multistep=None), n, cls, stars))

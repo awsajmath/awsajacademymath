@@ -271,6 +271,12 @@ def _wk(p):
 
 
 def slide(sec, inner, notes="", answer=""):
+    # a fraction with an answer space ("___/4", "3/___", "___/___"): stacked, with the box as numerator or denominator
+    def _fb(m):
+        n, d = m.group(1), m.group(2)
+        return frac_html(SBOX if n.startswith('_') else n, SBOX if d.startswith('_') else d)
+    inner = re.sub(r"(?<![\w/])(_{3,}|\d+)\s*/\s*(_{3,}|\d+)(?![\w/])",
+                   lambda m: _fb(m) if '_' in m.group(0) else m.group(0), inner)
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
