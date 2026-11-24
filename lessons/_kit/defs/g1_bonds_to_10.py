@@ -63,9 +63,6 @@ L = dict(
         dict(prompt="Find the bonds to 10. Start at 10 + 0.",
              work=frs("10 + 0 = 10", "9 + {S} = 10", "8 + {S} = 10", "7 + {S} = 10"), a="1, 2, 3 (then 6 + 4, 5 + 5 ...)",
              notes="Take 1 red away, add 1 yellow each time. One part goes down 1, the other goes up 1. The total stays 10."),
-        dict(prompt="Dora says: “I need to add 4 to 6 to make 10.” Is Dora right?", svg=tf2(6, 4),
-             work=choices(["yes", "no"]) + fr("6 + {S} = 10"), a="Yes. 6 + 4 = 10.",
-             notes="6 red. Count the empty squares: 4. Fill them: 10. Say Dora's sentence."),
     ],
     wedo=[
         dict(prompt="Complete the number bonds.", work=frs("8 + {S} = 10", "{S} + 9 = 10", "10 = 5 + {S}"), a="2, 1, 5",
@@ -160,10 +157,6 @@ attach(L, {
           ["Start: 10 + 0.", "Swap 1 red for 1 yellow: 9 + 1.", "Again: 8 + 2, 7 + 3.", "Say the pattern."], "Frame: “9 and 1 make 10.”",
           "Swap counters on a real frame one at a time.", "Missing a bond. Response: “Go in order. What comes after 8 + 2?”",
           student="“One part goes down. The other goes up.”", tools=[TF_(9, 1)]),
-        N("In this problem we check Dora's bond.", "6 red and 4 empty squares: 6 and 4 make 10, so Dora is right.",
-          ["Count red: 6.", "Count the empty part: 4.", "6 + 4 = 10.", "Circle yes."], "Frame: “I need to add 4 to 6 to make 10.”",
-          "Fill the empty squares with yellow counters.", "Counting on from 4 and losing track. Response: “Start at 6, the bigger number.”",
-          tools=[TF_(6, 4), PW(6, 4)]),
     ],
     "wedo": [
         N("In this problem we complete 3 bonds.", "Each bond is a full ten frame. The = can be at the start or the end.",

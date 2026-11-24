@@ -633,7 +633,9 @@ def _cell(p, n, cls='', stars=None):
     if p.get('wide') and p.get('img'): pic, rest = RS.visual(p), wk
     elif p.get('wide') and wk.startswith('<div class="vis">') and 'class="box' in wk:
         o = RH.outer_svg(wk)
-        if o and wk.startswith(f'<div class="vis">{o}</div>'): pic, rest = f'<div class="vis">{o}</div>', wk[len(f'<div class="vis">{o}</div>'):]
+        if o and wk.startswith(f'<div class="vis">{o}</div>'):
+            pic, rest = f'<div class="vis">{o}</div>', wk[len(f'<div class="vis">{o}</div>'):]
+            if p.get('svg') or p.get('img'): pic = RS.visual(p) + pic        # keep the problem's own picture too
     if pic is not None:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         head = f'<div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
@@ -868,7 +870,12 @@ def _cells(svg):
 
 
 def _is_track(svg):
-    """a number track or number chart: 4 or more write-in boxes of the same size."""
+    """a number track or number chart: 4 or more write-in boxes of the same size. Explicit markers win: data-track="1"
+    on the svg, or data-cell="1" cells; an unmarked picture counts only if students write on it (data-write)."""
+    head = svg[:svg.index('>') + 1] if '>' in svg else svg
+    if 'data-track="1"' in head: return True
+    if 'data-track="0"' in head: return False
+    if 'data-cell="1"' not in svg and 'data-write' not in head: return False
     _, sz = _cells(svg)
     if len(sz) < 4: return False
     w0, h0 = sz[0]

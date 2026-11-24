@@ -5,6 +5,10 @@ plates and in boxes, arrays of 3s, number lines with jumps of 3 and bar models o
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._yb03 import W, eq, calc, picks, upgrade, pv3, shown
+
+
+def sent(per):
+    return frame(f'{BOX} groups of {per}') + frame(f'{BOX} × {per} = {BOX}')
 from defs._g2_mult import (cols_array, groups, array, jumps, bar, track4, draw_box, label, roomy, pw, vis, frame, add_frame, sentence, BLUE, RED, GRN, YEL)
 
 
@@ -25,9 +29,9 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 3 · Step 6",
     warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
-        dict(q=f'Count in 3s.<p class="big">3, 6, 9, {SBOX}</p>', a="12", slide="Count in 3s: 3, 6, 9, ___"),
-        dict(q=f'How many groups?<div class="vis">{groups(4, 3, r=8)}</div><p class="big">{SBOX} groups of 3</p>', a="4", slide="How many groups of 3?"),
-        dict(q=f'<p class="big">3 + 3 + 3 = {SBOX}</p>', a="9", slide="3 + 3 + 3 = ___"),
+        dict(q='Count in 3s.' + eq("6, 9, {B}"), a="12", slide="Count in 3s: 6, 9, ___"),
+        dict(q=f'Count the groups of 3.<div class="vis">{groups(4, 3, r=8)}</div>' + eq("{B}"), a="4", slide="How many groups of 3?"),
+        dict(q='Find the total.' + eq("3 + 3 + 3 = {B}"), a="9", slide="Find the total. 3 + 3 + 3 = ___", calc=False),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("multiply", "equal groups (×)"), ("altogether", "the total")],
@@ -37,7 +41,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="How many altogether?", wide=True, svg=groups(5, 3, r=12, color=RED),
-             work=frame(f'There are {BOX} equal groups of 3.') + add_frame(5) + frame(f'{BOX} × 3 = {BOX}'),
+             work=frame(f'{BOX} groups of 3') + frame(f'3 + 3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
              a="5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15",
              notes="DO: Touch each plate. ASK: 'How many plates? How many on each plate?' SAY: 'There are 5 equal groups of 3.' Count in 3s: 3, 6, 9, 12, 15. Write the addition, then SAY: '5 groups of 3. 5 × 3 = 15.' ASK: 'Is the answer 5?' (No, 5 is the number of groups.)"),
         dict(prompt="3 × 3 three ways.", wide=True, svg=roomy(THREE_WAYS),
@@ -46,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="8 boxes. 3 counters in each box. How many counters?", svg=groups(8, 3, r=9, per_row=4, shape="box", color=GRN),
-             work=sentence(3), a="8 groups of 3. 8 × 3 = 24",
+             work=sent(3), a="8 groups of 3. 8 × 3 = 24",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together, touching each box: 3, 6 … 24. Partners say: 'There are 8 equal groups of 3. 8 × 3 = 24.'"),
         dict(prompt="Write two multiplication sentences for the array.", svg=array(5, 3, r=11, gap=30),
              work=mult() + mult(), a="5 × 3 = 15, 3 × 5 = 15",
@@ -59,17 +63,17 @@ L = dict(
              notes="Cover the yellow column. SAY: '5 columns of 3 is 15.' Uncover it: 'One more group of 3. 15 + 3 = 18.' ASK: 'Is 6 groups of 3 6 more than 5 groups of 3?' (No, 3 more.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg=groups(2, 3, r=11, color=YEL), work=sentence(3), a="2 groups of 3. 2 × 3 = 6"),
+        dict(stars=1, prompt="Complete.", svg=groups(2, 3, r=11, color=YEL), work=sent(3), a="2 groups of 3. 2 × 3 = 6"),
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", svg=track4(["3", "6", "", "12", "", "", "21", ""], per_row=4),
              work="", a="9, 15, 18, 24"),
         dict(stars=1, prompt="Write the addition and the multiplication.", svg=groups(3, 3, r=11, color=RED),
-             work=add_frame(3) + frame(f'{BOX} × 3 = {BOX}'), a="3 + 3 + 3 = 9. 3 × 3 = 9"),
+             work=frame(f'3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'), a="3 + 3 + 3 = 9. 3 × 3 = 9"),
         dict(stars=2, prompt="Write two multiplication sentences for the bar model.", svg=bar(3, 7, ''),
              work=mult() + mult(), a="7 × 3 = 21, 3 × 7 = 21"),
         dict(stars=2, prompt="Complete the number line.", svg=jumps(3, 10, blanks={3, 5, 7, 10}, unit=48),
              work=frame(f'10 × 3 = {BOX}'), a="9, 15, 21, 30. 10 × 3 = 30"),
         dict(stars=2, prompt="Draw 6 equal groups of 3.", svg=draw_box(340, 140).replace('<svg ', '<svg data-write="1" ', 1),
-             work=frame(' + '.join([BOX] * 6) + ' = 18') + frame(f'{BOX} × 3 = 18'), a="3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18"),
+             work=frame(f'{BOX} × 3 = 18'), a="3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18"),
         dict(stars=3, prompt="Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct?",
              svg=svg.speech("Dora", "6 groups of 3 is 6 more|than 5 groups of 3.", 230),
              work=yes_no() + frame(f'It is {BOX} more.'), a="No. It is 3 more (15, then 18)"),
@@ -78,7 +82,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="There are 4 equal groups of 3. Write the addition and the multiplication.",
-             work=vis(groups(4, 3, r=11)) + add_frame(4) + frame(f'{BOX} × 3 = {BOX}'),
+             work=vis(groups(4, 3, r=11)) + frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
              a="3 + 3 + 3 + 3 = 12 · 4 × 3 = 12"),
         dict(wide=True, prompt="Count in 3s: 0, 3, 6, ___, ___, ___, ___. Then finish 6 × 3.",
              work=vis(jumps(3, 6, blanks={3, 4, 5, 6}, unit=56)) + frame(f'6 × 3 = {BOX}'),
@@ -245,7 +249,7 @@ L["student_intro"] = "In this lesson we will multiply by 3. We will use equal gr
 # Upgrade (24 Nov): a student-facing Introduce line on every note, a 'why' on the teaching point, tools set up with the numbers.
 upgrade(L, {
     "prereq": [
-        ("In this problem we count on in 3s.", "Each step adds one more group of 3.", [{"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "marks": [{"at": 12, "show": "?"}], "answer": 12}]),
+        ("In this problem we count on in 3s from 6.", "Each step adds one more group of 3.", [{"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": [0, 3, 6, 9], "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"]], "marks": [{"at": 12, "show": "?"}], "answer": 12}]),
         ("In this problem we count the groups of 3.", "The number of groups is not the total.", [{"k": "equalgroups", "groups": 4, "each": 3}]),
         ("In this problem we add 3 three times.", "Adding the same number again is the start of multiplying.", [{"k": "equalgroups", "groups": 3, "each": 3, "total": "?", "answer": 9}]),
     ],

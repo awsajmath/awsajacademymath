@@ -41,6 +41,17 @@
    "ccss": "1.NBT.C.4, 1.NBT.C.6"
   },
   {
+   "id": "G1_Add_three_1digit_numbers",
+   "grade": "G1",
+   "title": "Add three 1-digit numbers",
+   "path": "lessons/g1-add-three-1-digit-numbers/",
+   "sheet": "lessons/g1-add-three-1-digit-numbers/sheet.pdf",
+   "extra": "lessons/g1-add-three-1-digit-numbers/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 7",
+   "ccss": "1.OA.A.2, 1.OA.B.3"
+  },
+  {
    "id": "G1_Add_to_the_next_10",
    "grade": "G1",
    "title": "Add to the next 10",
@@ -78,7 +89,7 @@
    "path": "lessons/g1-bonds-to-10/",
    "sheet": "lessons/g1-bonds-to-10/sheet.pdf",
    "extra": "lessons/g1-bonds-to-10/extra.pdf",
-   "slides": 21,
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 1",
    "ccss": "1.OA.C.6, K.OA.A.4"
   },
@@ -131,8 +142,8 @@
    "path": "lessons/g1-compose-and-recompose-shapes/",
    "sheet": "lessons/g1-compose-and-recompose-shapes/sheet.pdf",
    "extra": "lessons/g1-compose-and-recompose-shapes/extra.pdf",
-   "slides": 19,
-   "wrm": "Custom CCSS lesson · #33",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #7",
    "ccss": "1.G.A.2"
   },
   {
@@ -172,8 +183,9 @@
    "title": "Count on to 120",
    "path": "lessons/g1-count-on-to-120/",
    "sheet": "lessons/g1-count-on-to-120/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #13",
+   "extra": "lessons/g1-count-on-to-120/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #6",
    "ccss": "1.NBT.A.1"
   },
   {
@@ -461,7 +473,7 @@
   {
    "id": "G2_Compare_units_inches_feet_yards_cm",
    "grade": "G2",
-   "title": "Compare units: inches, feet, yards and centimetres",
+   "title": "Compare units: inches, feet, yards and centimeters",
    "path": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
    "sheet": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/sheet.pdf",
    "extra": "lessons/g2-compare-units-inches-feet-yards-and-centimetres/extra.pdf",
@@ -633,7 +645,7 @@
    "path": "lessons/g2-multiply-by-3/",
    "sheet": "lessons/g2-multiply-by-3/sheet.pdf",
    "extra": "lessons/g2-multiply-by-3/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 6",
    "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
   },
@@ -644,7 +656,7 @@
    "path": "lessons/g2-multiply-by-4/",
    "sheet": "lessons/g2-multiply-by-4/sheet.pdf",
    "extra": "lessons/g2-multiply-by-4/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 9",
    "ccss": "2.OA.C.4, 3.OA.A.1, 3.OA.C.7"
   },
@@ -740,7 +752,7 @@
    "path": "lessons/g2-solve-longer-by-problems-using-bar-models/",
    "sheet": "lessons/g2-solve-longer-by-problems-using-bar-models/sheet.pdf",
    "extra": "lessons/g2-solve-longer-by-problems-using-bar-models/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #19",
    "ccss": "2.MD.B.5"
   },
@@ -783,7 +795,7 @@
    "path": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/",
    "sheet": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/sheet.pdf",
    "extra": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 18",
    "ccss": "2.NBT.B.7"
   },
@@ -2322,7 +2334,7 @@
    "path": "lessons/k-doubles/",
    "sheet": "lessons/k-doubles/sheet.pdf",
    "extra": "lessons/k-doubles/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 4",
    "ccss": "K.OA.A.1, 1.OA.C.6"
   },
@@ -3160,8 +3172,8 @@
    "title": "Explore mapping",
    "path": "lessons/pk-explore-mapping/",
    "sheet": "lessons/pk-explore-mapping/sheet.pdf",
-   "extra": "lessons/pk-explore-mapping/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Summer Block 5 · Step 8",
    "ccss": "K.G.A.1"
   },

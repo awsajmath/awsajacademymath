@@ -139,7 +139,7 @@ def colm(top, bot, op="+", ans=None, carry=None, exch=None, gets=(), n=4, cw=54,
         body += f'<text x="{lx+c*cw+cw/2}" y="{y+20}" {F} font-size="21" fill="{BLUE}" font-weight="700" text-anchor="middle">{d}</text>'
     y += crow
     body += f'<line x1="{lx-6}" y1="{y}" x2="{lx+n*cw+4}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
-    out = svg._svg(lx + n * cw + 8, y + 4, body)
+    out = svg._svg(2 * lx + n * cw, y + 4, body)      # as wide on the right as the sign column: centered
     return W(out) if write else out
 
 

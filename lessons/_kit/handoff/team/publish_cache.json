@@ -401,10 +401,12 @@
   "checked": "2026-11-24 21:00"
  },
  "G1_Introduce_the_multiplication_symbol": {
-  "hash": "e5d45aebd4556e8109e91ed65a25b87904d77111c1c5252311899299068f9798",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:00"
+  "hash": "4ea4ec172978caa59146d129ca7673b006c38a09e24f2088024090fbf8ad1b9c",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check C calc: problem type 5.8 mm, want at least 6.3 mm (large))"
+  ],
+  "checked": "2026-11-24 21:59"
  },
  "G2_Compare_units_inches_feet_yards_cm": {
   "hash": "ec3299875aff5249a3063e463366783bbc19522889d379f7c997a2be641b26f3",
@@ -748,10 +750,10 @@
   "checked": "2026-11-24 21:56"
  },
  "G1_The_2_times_table": {
-  "hash": "334734464f8eb3373859a9a38ba095be085c6ef83b2814202933a43c577aabd0",
+  "hash": "05ea18d3fe4c6236053db5e00253ebbb9798cf88778a8b3abaaef72cbcca0c08",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:01"
+  "checked": "2026-11-24 21:59"
  },
  "G2_Count_in_50s": {
   "hash": "c424daa7f7c143b0dc371f212ef31be1f016800476cbc993ade3daef2427f06d",
@@ -1352,21 +1354,21 @@
   "checked": "2026-11-24 21:57"
  },
  "G1_Unit_fractions": {
-  "hash": "c801db9bbf6223eb189f99b13726a2525896596662df489f9aedc81ea8d68760",
+  "hash": "8394477b4eecdd7d25588d5ab4aed2f77d661793a2aa51751b82420d7a533aac",
   "pass": false,
   "reasons": [
    "fraction: 34 slash fraction(s) (slides: \"1/4\" in \"qual parts. 1 part is shaded. 1/4 is shaded.” DO: 1. Check: the\"; slides: \"1/4\" in \"the shaded parts: 1. 4. Write 1/4. WATCH FOR: Writing 4/1. Resp\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:29"
+  "checked": "2026-11-24 21:59"
  },
  "G1_Missing_number_problems": {
-  "hash": "0a81a1c7e44bc341e63c784c06b9056a02b0ce9638b1a448801e9be8c620db71",
+  "hash": "b2859958c517b519b3bdaf466d70a117e56eb9e18d64ae6a48f648a67f462744",
   "pass": false,
   "reasons": [
    "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 21:30"
+  "checked": "2026-11-24 21:58"
  },
  "G2_Equivalent_fractions_as_bar_models": {
   "hash": "1566ca74e58ecef0f78451bd0b72cfa9e288a4b70e7462d1a981eff93f6f1902",
@@ -1387,10 +1389,10 @@
   "checked": "2026-11-24 21:30"
  },
  "G1_Multiplication_sentences": {
-  "hash": "0cc54b80f2d5146e303a23fe0bb201513991fb5a510e227fa6cd7429b9d64a68",
+  "hash": "49156d15511d2cf6f8d308e1877387ca8e104e3cc903acd48da27b1ce81c54f0",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:30"
+  "checked": "2026-11-24 21:59"
  },
  "G1_Word_problems_within_20_bar_models": {
   "hash": "f0ee5ed5604771eaf11ec717dd9138e125953ecd8673a9a4a57f9d0dab1b1031",
@@ -1401,12 +1403,10 @@
   "checked": "2026-11-24 21:31"
  },
  "G2_Hundreds": {
-  "hash": "d2ea6db75b85bdff9cc9661bc438b094f9617a5eb78283a718895bfec8ea8c71",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p5 youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
-  ],
-  "checked": "2026-11-24 21:31"
+  "hash": "5ebff00defc76c88ef7e9a8346a2fbc1ee9911069c15b99b426ff48661aaaa92",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:01"
  },
  "G2_Measure_in_centimetres_and_millimetres": {
   "hash": "d5e5a33ad68446e3fffb386ae775988325eeeaa8553ec54bc1fcf17fa76c75e1",
@@ -1455,10 +1455,10 @@
   "checked": "2026-11-24 21:34"
  },
  "G2_Represent_numbers_to_1000": {
-  "hash": "ea9b7de51c6c852cc8b6083f1fcda27055b09c623ff7a967e59171a695288209",
+  "hash": "67ca576d60fa2506105203b5cf15166306ba22c9a4685889dd89ba2554248cd1",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:34"
+  "checked": "2026-11-24 22:02"
  },
  "G2_Partition_rectangle_rows_columns_squares": {
   "hash": "dabd2c1335f0e2e1ce10521b733f6992aaa17693ccf5d757cc74227ff56c2c36",
@@ -1469,13 +1469,13 @@
   "checked": "2026-11-24 21:35"
  },
  "G3_Informal_written_methods_for_multiplication": {
-  "hash": "97624644eeb908d185243e6cb0d6d32f0465de3184acbfe435cc63adc8fa8a60",
+  "hash": "3df9ad52ef0af11cb6ae222e7cf0a1c17171d423c89e67c3fdf1a882c27a9341",
   "pass": false,
   "reasons": [
    "fraction: 3 slash fraction(s) (slides: \"3/8\" in \"Circle the greater fraction: 3/8 or 5/8.\"; slides: \"5/8\" in \"the greater fraction: 3/8 or 5/8.\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:35"
+  "checked": "2026-11-24 22:01"
  },
  "G3_Find_the_rule_in_an_input_output_table": {
   "hash": "752505983b2d9eb18359d1ddf2aaf1eade34645cc121692bc5d2f85cf815dbb8",
@@ -1493,22 +1493,22 @@
   "checked": "2026-11-24 21:35"
  },
  "G3_Multiply_a_3_digit_number_by_a_1_digit_number": {
-  "hash": "c5c27575d14e49715d1ed662f81efdbe930dc740984ce792c7bd5b2b961fd1c0",
+  "hash": "b4d8e1e9b1c1e12e51fc56616825113af3efc2e75e66d242f16fd8c64b5e38ed",
   "pass": false,
   "reasons": [
    "fraction: 2 slash fraction(s) (slides: \"3/4\" in \"3/4 = ___ eighths\"; slides: \"6/8\" in \"6 eighths (6/8)\")",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:35"
+  "checked": "2026-11-24 22:01"
  },
  "G3_Multiply_three_numbers": {
-  "hash": "6cfff31b944f11a45a8acfcf34520f691b27bdfc4c6f4c2ebf980233f722fb0a",
+  "hash": "ba15488e6e564f3e13fc6d25de68fdb00e79f5b23d1d4f88d66acb8d8b02ddd8",
   "pass": false,
   "reasons": [
    "fraction: 3 slash fraction(s) (slides: \"2/7\" in \"2/7 + 3/7 = ___\"; slides: \"3/7\" in \"2/7 + 3/7 = ___\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:35"
+  "checked": "2026-11-24 22:01"
  },
  "G3_Distributive_and_additive_area": {
   "hash": "b9ae9f049a9e185c3d3e625ebd02703c5297fc1a436ed5470e0d26cd1681e726",
@@ -1532,22 +1532,22 @@
   "checked": "2026-11-24 21:36"
  },
  "G4_Add_fractions_with_total_greater_than_1": {
-  "hash": "947bf53162abebca5128a59df7194438234fce03146b434f9c77d57d8a301b84",
+  "hash": "e44b70eb2143a94154dc42f752d9043ffe4455bd2126d97ebc997f3a78844ba0",
   "pass": false,
   "reasons": [
    "fraction: 133 slash fraction(s) (slides: \"2/3\" in \"STUDENTS: We find 2/3 + 5/6. SAY: “The total fills\"; slides: \"5/6\" in \"STUDENTS: We find 2/3 + 5/6. SAY: “The total fills 1 bar.\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G4_Add_fractions_within_1": {
-  "hash": "8a32209a76789a4d9bfd4fe4f835c5632ee5a552dfe9a72a6b9d449cccfc1350",
+  "hash": "23a36deda652128cda3d7dda578c77afe38b765186136d0366d15066680691fe",
   "pass": false,
   "reasons": [
    "fraction: 117 slash fraction(s) (slides: \"1/3\" in \"STUDENTS: We find 1/3 + 1/6. SAY: “Cut each third i\"; slides: \"1/6\" in \"STUDENTS: We find 1/3 + 1/6. SAY: “Cut each third into 2.\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G4_Add_tenths_and_hundredths": {
   "hash": "9e7ae6bb4651e691bb9fc848f122a06bb6d304da0f7d218f850b353035d5b33f",
@@ -1559,22 +1559,22 @@
   "checked": "2026-11-24 21:36"
  },
  "G4_Add_to_a_mixed_number": {
-  "hash": "aeb9918b91015396802a321be31d8085c912148d6768de1be0f85a08bc3c6a58",
+  "hash": "195878d38b066566aed9b6aa6b5203a9f5dfc881cd3ad6f1a7814465fe0f185e",
   "pass": false,
   "reasons": [
    "fraction: 72 slash fraction(s) (slides: \"3/5\" in \"STUDENTS: We find 2 3/5 + 5. SAY: “5 is 5 wholes. Add\"; slides: \"3/5\" in \"wholes.” DO: 1. Partition: 2 3/5 = 2 + 3/5. 2. Add the wholes:\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G4_Add_two_mixed_numbers": {
-  "hash": "06a17b1c0aca8acd64bdf0e1aa1ef990d9c8adc9677926bcff962d1501d5bcc5",
+  "hash": "bf7c7ca90e314d513b55a3c9eed45f8639da136116e28d3c1b1e09d5c37cc562",
   "pass": false,
   "reasons": [
    "fraction: 82 slash fraction(s) (slides: \"1/5\" in \"STUDENTS: We find 2 1/5 + 3 3/5. SAY: “2 wholes and 3\"; slides: \"3/5\" in \"STUDENTS: We find 2 1/5 + 3 3/5. SAY: “2 wholes and 3 wholes:\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G3_Partition_decimals": {
   "hash": "c1a8403ac22ad6d634a7666ca2f1e0bdd8b2fb88aa8451299bd7e878f06e1a97",
@@ -1592,13 +1592,13 @@
   "checked": "2026-11-24 21:36"
  },
  "G4_Decimal_sequences": {
-  "hash": "db6296b0bf493b621e38f0e62c3fc246fb0dfc9e7dcd01b4d3415157ec9f4c90",
+  "hash": "4dcff5d941043d8ccba560ff4b11eecf2c96e5ce20c7c9a986fb73841ff28a46",
   "pass": false,
   "reasons": [
    "fraction: 5 slash fraction(s) (slides: \"3/4\" in \"Write or =: 3/4 ___ 5/8\"; slides: \"5/8\" in \"Write or =: 3/4 ___ 5/8\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G4_Measurement_word_problems": {
   "hash": "01e7bda5d49778bee18f3d1d46d867b8d47143e9469fb79e98592e83031ba4e9",
@@ -1610,13 +1610,13 @@
   "checked": "2026-11-24 21:36"
  },
  "G4_Multi_step_addition_and_subtraction_problems": {
-  "hash": "06c230aef8425ea82f574b45f25318496656faeaf122e5eefcf1288310d16f6e",
+  "hash": "13414649a2d8a57b68069d4ec6d5ea056ae0601985353898cbd5de3bcf033052",
   "pass": false,
   "reasons": [
    "fraction: 2 slash fraction(s) (slides: \"2/3\" in \"2/3 = ___ sixths\"; slides: \"4/6\" in \"4 sixths (4/6)\")",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G4_Problem_solving_with_coordinates": {
   "hash": "8573cfa7d58b66c1570f2439bd4ee10c7579f33a4c0672e74213b69bf5c8eed5",
@@ -1637,22 +1637,22 @@
   "checked": "2026-11-24 21:36"
  },
  "G5_Compare_and_order_denominator": {
-  "hash": "238a061d19bccaaf29ff035dc96bfdc7a40e9205e1a97b9ff41fe31a55d1fbeb",
+  "hash": "0512de4ae33a7a49fa3252717a13f622eeddec605b5ed567c6926dd878814c45",
   "pass": false,
   "reasons": [
    "fraction: 96 slash fraction(s) (slides: \"2/3\" in \"STUDENTS: We compare 2/3 and 11/18. SAY: “Tiny says 11\"; slides: \"11/18\" in \"STUDENTS: We compare 2/3 and 11/18. SAY: “Tiny says 11 > 2. Are\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G5_Compare_and_order_numerator": {
-  "hash": "41bdcc7d94b31249e532af68696052f50e90b1e4770bba97b5505d409fd7c046",
+  "hash": "453e0c6370eab699ca6985b75e96078150af70cd4af25ceed2fe7873c5c75189",
   "pass": false,
   "reasons": [
    "fraction: 55 slash fraction(s) (slides: \"1/5\" in \"erator) 4 Tiny says 1 4 < 1/5 because 4 < 5. Is Tiny righ\"; slides: \"4/9\" in \"STUDENTS: We compare 4/9 and 4/5. SAY: “What is the sa\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G5_Compare_digit_values": {
   "hash": "db51f037202b22d07be18cbc51f19f6a71c34d6ee7d985b0dde6eb83e6f68f8d",
@@ -1673,22 +1673,22 @@
   "checked": "2026-11-24 21:36"
  },
  "G5_Equivalent_fractions_and_simplifying": {
-  "hash": "10871da8cbd1da16f00cd2d475711015736dc95d5043a510f5910ea3a30c64d8",
+  "hash": "11448c7e0c28a28d257670a4608827bcf984c72968ac357ea0662be250a9d2bb",
   "pass": false,
   "reasons": [
    "fraction: 31 slash fraction(s) (slides: \"6/9\" in \"STUDENTS: We simplify 6/9. SAY: “Ring the factors that\"; slides: \"2/3\" in \"any common factor left? Write 2/3. WATCH FOR: Dividing top and\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G5_Equivalent_fractions_on_a_number_line": {
-  "hash": "5fc44327bfac8a0e9e08a4ea11a47e5b877a48c18c774377fb2e787b60b7169e",
+  "hash": "32c33d85ae3cb23778176c7d429cc145a60a24b75aeb00fc4d5601309721e0b9",
   "pass": false,
   "reasons": [
    "fraction: 60 slash fraction(s) (slides: \"4/6\" in \"point: 4 intervals. 3. Write 4/6. WATCH FOR: Counting the mark\"; slides: \"2/6\" in \"1: 6. 2. Count to the point: 2/6. 3. Line B: 3 intervals, the\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:36"
+  "checked": "2026-11-24 22:01"
  },
  "G5_Fraction_line_plots": {
   "hash": "78bfdb4155ba2a7a5c08c617b3fa023481660ade880d2c3b5eb12670e3a11315",
@@ -1817,5 +1817,55 @@
    "layout: 2 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
   "checked": "2026-11-24 21:53"
+ },
+ "G2_Hundreds_tens_and_ones": {
+  "hash": "feaef3da7772992451463c3b950c61a5eb7edec7f29fe43aa2bff461d7f32b9a",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:01"
+ },
+ "G2_Subtract_fractions": {
+  "hash": "e45afde0b8c801b225e07a875eebc49e9b96221d560d2b36bdc6b6fdfbfecc80",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"4/8\" in \"Students work alone. ANSWERS: 4/8\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:01"
+ },
+ "G3_Divide_by_10": {
+  "hash": "4928625326efdce892477c976e031a5ab19842df1a81edce9397bdbb1df5b031",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"5/6\" in \"5/6 − 2/6 = ___\"; slides: \"2/6\" in \"5/6 − 2/6 = ___\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:01"
+ },
+ "G3_Two_step_word_problems_with_the_four_operations": {
+  "hash": "b7fadad23f2f7908c64bc80792991762401387dbc97c63e784863ec2fa6ee920",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"1/2\" in \"1/2\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:01"
+ },
+ "G5_Add_and_subtract_simple_fractions": {
+  "hash": "09ac952008cf4e1fea5d03fa06d6c4a946f168ba2457ef64067baf1f5f26623d",
+  "pass": false,
+  "reasons": [
+   "fraction: 109 slash fraction(s) (slides: \"1/5\" in \"STUDENTS: We find 1/5 + 3/10. SAY: “Cut each fifth\"; slides: \"3/10\" in \"STUDENTS: We find 1/5 + 3/10. SAY: “Cut each fifth into 2.\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:01"
+ },
+ "G2_Multiply_a_2digit_number_by_a_1digit_number_with_exchange": {
+  "hash": "19d16694c78cdd34100622ff9fb6365e149ddc5d17683ea5e4f5d01377037929",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 I Do 1 space: picture uses 50% of the free height in its cell (28 of 57 mm): scale it up; p5 You Do 4 calc: option A cell: 36% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-24 22:02"
  }
 }

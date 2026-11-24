@@ -5,7 +5,11 @@ plates, arrays, towers of cubes, number lines with jumps of 4, bar models of 4s 
 Money is in dirhams (generic Qatari money)."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
-from defs._yb03 import W, eq, calc, picks, upgrade, pv3, shown, poly
+from defs._yb03 import W, eq, eqs, calc, picks, upgrade, pv3, shown, poly
+
+
+def sent(per):
+    return frame(f'{BOX} groups of {per}') + frame(f'{BOX} × {per} = {BOX}')
 from defs._g2_mult import (cols_array, groups, array, jumps, bar, chain, label, roomy, pw, vis, frame, add_frame, sentence,
                            BLUE, RED, GRN, YEL)
 
@@ -29,9 +33,9 @@ L = dict(
     wrm="WRM Year 3 · Autumn Block 3 · Step 9",
     warm_domains=["Add", "Place value", "Money", "Shapes"],
     prereq=[
-        dict(q=f'Count in 4s.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Count in 4s: 4, 8, 12, ___"),
+        dict(q='Count in 4s.' + eq("8, 12, {B}"), a="16", slide="Count in 4s: 8, 12, ___"),
         dict(q=f'<p class="big">Double 6 = {SBOX}</p>', a="12", slide="Double 6 = ___"),
-        dict(q=f'How many groups of 4?<div class="vis">{groups(3, 4, r=8)}</div><p class="big">{SBOX} groups</p>', a="3", slide="How many groups of 4?"),
+        dict(q=f'Count the groups of 4.<div class="vis">{groups(3, 4, r=8)}</div>' + eq("{B}"), a="3", slide="How many groups of 4?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("double", "2 times as many")],
@@ -41,7 +45,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="How many counters?", svg=roomy(groups(8, 4, r=10, per_row=4, shape="box", color=RED)),
-             work=sentence(4), a="8 groups of 4. 8 × 4 = 32",
+             work=sent(4), a="8 groups of 4. 8 × 4 = 32",
              notes="DO: Touch each box. ASK: 'How many boxes? How many in each box?' SAY: 'There are 8 equal groups of 4.' Count in 4s: 4, 8, 12 … 32. SAY: '8 groups of 4. 8 × 4 = 32.' ASK: 'Is the answer 8?' (No, 8 is the number of groups.)"),
         dict(prompt="Double, then double again: 7 × 4.", svg=roomy(dd(7, blank=False)),
              work=frame(f'7 × 2 = {BOX}') + frame(f'7 × 4 = {BOX}'), a="7 × 2 = 14, so 7 × 4 = 28",
@@ -64,7 +68,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg=groups(5, 4, r=10, color=GRN, shape="box"),
-             work=frame(f'There are {BOX} boxes.') + frame(f'There are {BOX} in each box.') + frame(f'There are {BOX} in total.'), a="5 · 4 · 20"),
+             work=eqs("{B} boxes", "{B} in each box", "{B} in total"), a="5 · 4 · 20"),
         dict(stars=1, prompt="Complete.", svg=groups(2, 4, r=12, color=YEL), work=frame(f'{BOX} × 4 = {BOX}'), a="2 × 4 = 8"),
         dict(stars=1, prompt="4 towers of 3 cubes. How many cubes?", svg=roomy(label(cols_array(3, 4, r=13, gap=36, color=GRN), "4 towers of 3", 22)),
              work=frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'4 × 3 = {BOX}'), a="12 · 12"),

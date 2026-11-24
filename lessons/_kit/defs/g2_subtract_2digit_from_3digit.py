@@ -9,6 +9,8 @@ from defs._yb24 import gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, COLT, 
 from defs._yb24 import choices as mc
 from lessons import coins_svg
 from defs._w07_g2 import pvc, colm, side, cmp, frame, eqn, pick
+from defs._yb24 import colm as _colm4
+colm = lambda *a, **k: _colm4(*a, n=3, **k)      # H T O, centered in its cell
 
 L = dict(
     id="G2_Subtract_2digit_from_3digit", warm_h=30, check_h=48,
@@ -67,7 +69,7 @@ L = dict(
              work=eqn("400 − 26 = {B}"), a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones · 10 − 6 = 4 · 9 − 2 = 7 · 3 · 374",
              notes="Choral: 'Ones: 0 − 6? No ones. Tens? No tens. Exchange a hundred first.' '3 hundreds, 10 tens. Exchange a ten: 9 tens, 10 ones.' 10 − 6 = 4, 9 − 2 = 7, 3: 374."),
         dict(prompt="True or false? Circle one. Check in the columns.", svg=colm("531", "42", "−"),
-             work=eqn("531 − 42 = 489") + frame(pick("True", "False")), a="True. 1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)",
+             work='<p class="big">531 − 42 = 489</p>' + frame(pick("True", "False")), a="True. 1 − 2: exchange, 11 − 2 = 9 · 2 − 4: exchange, 12 − 4 = 8 · 4 · 489 (2 exchanges)",
              notes="ASK: 'Ones: enough?' (no: exchange, 11 − 2 = 9). 'Tens: now 2 tens − 4 tens. Enough?' (no: exchange a hundred, 12 − 4 = 8). '4 hundreds.' 489, so the sentence is true."),
     ],
     youdo=[
@@ -105,13 +107,13 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line up</b> = ones under ones, tens under tens</li><li><b>exchange</b> = swap 1 ten for 10 ones</li><li><b>no tens</b> = a 0 in the tens column</li></ul>
 <h4>Teacher words</h4><ul><li>“Where does the 2-digit number go? How do you know?”</li><li>“Are there enough ones? Enough tens?”</li><li>“There are no tens. What can you exchange?”</li></ul>
 <h4>Routine</h4><p>Line up, make the top number, check the ones, check the tens, exchange where needed, subtract, write the hundreds digit, read the answer back.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>351 − 26: line up, one exchange.</li><li>201 − 37: no tens, so exchange a hundred and then a ten.</li><li>Tiny's mistake: 31 written in the wrong columns.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>351 − 26: line up, one exchange.</li><li>201 − 37: no tens, so exchange a hundred and then a ten.</li></ol>
 <h4>Watch for</h4><ul><li><b>Hundreds digit left out (25 for 351 − 26):</b> “3 hundreds take away nothing is 3 hundreds.”</li><li><b>0 tens: student gets stuck:</b> “No tens? Exchange a hundred first.”</li></ul>""",
-    "We Do": """<h4>Partner talk</h4><p>A lines up the 2-digit number and says “enough” or “not enough” for each column, B moves the base 10 and writes; swap.</p>
-<h4>Watch for</h4><ul><li><b>18 for 180 − 72:</b> “7 − 7 is 0 tens. Write the 0.”</li><li><b>400 − 26 = 426 or 384:</b> “Exchange through the 0: a hundred, then a ten.”</li></ul>
+    "We Do": """<h4>Partner talk</h4><p>We Do 2: partners find Tiny's mistake (31 written in the wrong columns). A lines up the 2-digit number and says “enough” or “not enough” for each column, B moves the base 10 and writes; swap.</p>
+<h4>Watch for</h4><ul><li><b>Agreeing with Tiny's 216:</b> “What is the value of the 3 in 31?”</li><li><b>True or false: circling before working it out:</b> “Work it out first.”</li><li><b>400 − 26 = 426 or 384:</b> “Exchange through the 0: a hundred, then a ten.”</li></ul>
 <h4>If stuck</h4><p>Build the top number with base 10 and act out each exchange before writing anything.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain subtractions have grid paper: write the 2-digit number under the tens and ones.</p>
-<h4>Skip if overloaded</h4><p>Protect: line up, exchange, write the hundreds digit. Leave the ★★★ mistake and missing digits until one exchange is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: line up, exchange, write the hundreds digit. Layla's ★ problem: 108, not 18 (“7 − 7 is 0 tens. Write the 0.”). Leave the ★★★ mistake and missing digits until one exchange is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>463 − 38 = 425. Shows: lines up, one exchange.</li><li>302 − 45 = 257. Shows: exchanges through a 0.</li></ul>
 <h4>Show call</h4><p>Show Aisha's 602 − 35 = 633. “What did Aisha do?” (5 − 2 and 3 − 0: smaller from bigger.) “What is the right answer?” (567.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -306,4 +308,14 @@ upgrade(L, {
    learn=dict(intro="In this part we learn 3 words: line up, exchange, no tens.",
               point="An exchange keeps the value the same: 1 ten is 10 ones. A 0 means there is nothing to exchange there, so we go to the next place first."))
 L["wedo"][2], L["wedo"][3] = L["wedo"][3], L["wedo"][2]     # the true or false test item before the long 400 − 26
+# page cap (5 + 2 Extra Practice): 2 I Do in one row; Tiny's mistake is done with partners; Layla's difference problem
+# becomes the third ★ You Do (the plain 538 − 75 goes: the exit ticket has a plain column subtraction).
+_tiny, _layla = L["ido"].pop(2), L["wedo"][1]
+_tiny["guide"] = _gd(**dict(_tiny["guide"].kw, intro="In this problem we check Tiny's answer with a partner."))
+L["wedo"][1] = _tiny
+_layla = dict(_layla, stars=1)
+_layla.pop("notes", None)
+_layla["guide"] = _gd(**dict(_layla["guide"].kw, steps="1. How many more: find the difference. 2. Write 72 under the tens and ones of 180. 3. Ones: 0 − 2? Exchange: 10 − 2 = 8. 4. Tens: 7 − 7 = 0. Write the 0. 5. Hundreds: 1. Layla has 108 more.",
+                       tell="“How many more means find the difference: subtract.”"))
+L["youdo"][2] = _layla
 finish(L)
