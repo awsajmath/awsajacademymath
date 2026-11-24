@@ -62,16 +62,19 @@ def bigs(t):
 
 
 # ---------------------------------------------------------------- finishing
-_STU = ("q", "prompt", "work", "slide", "a")
+_STU = ("q", "prompt", "work")   # slide and answer text stay a/b: the slide renderer escapes HTML there and stacks a/b itself
 
 
 def fin(L, notes):
     _finish(L, notes)
     for sec in ("prereq", "ido", "wedo", "youdo", "exit"):
         for p in L[sec]:
-            if p.get("work") is True: p["calc"] = False
+            if p.get("work") is True: p["calc"] = False; p["multistep"] = True   # renderer drops work=True before its multi-step test
             for k in ("guide", "notes"):
                 if p.get(k): p[k] = fwords(p[k])
+            w = p.get("work")
+            if p.get("svg") == "" and isinstance(w, str) and w.startswith('<div class="vis">') and w.endswith("</div>") and w.count("<svg") == w.count("</svg>") and w[17:].startswith("<svg") and w[17:-6].endswith("</svg>"):
+                p["svg"], p["work"] = w[17:-6], ""        # an equation alone: the picture (slides show svg, not work)
             for k in _STU:
                 if isinstance(p.get(k), str): p[k] = stack_fracs(p[k])
     for w in L.get("warm4", []):
@@ -85,10 +88,6 @@ def fin(L, notes):
         if L.get(k): L[k] = fwords(L[k])
     if L.get("guide"):
         L["guide"] = {k: fwords(v) for k, v in L["guide"].items()}
-    it = L.get("intro", {})
-    for k in ("rule", "stem"):
-        if isinstance(it.get(k), str): it[k] = stack_fracs(it[k])
-    it["vocab"] = [(w, stack_fracs(m)) for w, m in it.get("vocab", [])]
     return L
 
 
@@ -339,3 +338,19 @@ def abc(*pics, gap=16, fs=34):
         body += f'<svg x="0" y="{y:.1f}" width="{re.search(r'width="([\d.]+)"', r).group(1)}" height="{h}" viewBox="{vb}">{inner}</svg>'
         y += h + gap
     return svg._svg(Wd, y - gap, body)
+
+
+def story(*lines, fs=28):
+    """a word problem drawn as lines of text with stacked fractions (each line a list of xeq tokens:
+    str text, (n, d) fraction, ('m', w, n, d) mixed number). Keeps fractions out of the one-line prompt."""
+    from defs._g4_fractions_b import xeq
+    rows = [xeq(list(l), fs=fs, write=False, gap=8) for l in lines]
+    ws = [float(re.search(r'width="([\d.]+)"', r).group(1)) for r in rows]
+    Wd, y, body = max(ws), 0, ""
+    for r in rows:
+        h = float(re.search(r'height="([\d.]+)"', r).group(1))
+        vb = re.search(r'viewBox="([^"]+)"', r).group(1)
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', r)
+        body += f'<svg x="0" y="{y:.1f}" width="{re.search(r"width=.([0-9.]+)", r).group(1)}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        y += h - fs * 0.2
+    return svg._svg(Wd, y + fs * 0.2, body)
