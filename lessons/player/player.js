@@ -35,7 +35,7 @@
   <button id="fs" title="Full screen (F)">⛶</button>
   <span class="sep"></span>
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
-  <span class="pick" title="Pick a problem, even with the pen on (↑ and ↓ keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
+  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
   <span class="sep"></span>
   <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
@@ -102,6 +102,14 @@
     gs.forEach((g, k) => g.classList.toggle('gpick', mode === 'slides' && k === pick && gs.length === probs().length));
     const g = gs[pick];
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  function arrowStep(d) {
+    if (mode === 'sheet') return SMAP.length ? stepSheetProblem(d) : $(d > 0 ? 'next' : 'prev').click();
+    if (pop >= 0) return stepPop(d);
+    if (!probs().length) return d > 0 ? $('next').click() : $('prev').click();
+    stepProblem(d);
+    // answer slides: moving onto a problem shows its answer
+    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) a.classList.remove('stephide');
   }
   function stepProblem(d) {
     if (mode === 'sheet') return stepSheetProblem(d);
@@ -414,7 +422,11 @@
   function updateSheetCount() { if (mode === 'sheet' && sheetPages.length) $('count').textContent = 'Page ' + (visiblePage() + 1) + ' / ' + sheetPages.length; }
   let followT;
   $('sheet').addEventListener('scroll', () => { updateSheetCount(); clearTimeout(followT);
-    followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect(); focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
+    followT = setTimeout(() => { const b = $('sheet').getBoundingClientRect();
+      // keep the picked problem while any of it is still in view (an arrow key scrolls to it); re-pick only once it has left
+      const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
+      if (fr && fr.bottom > b.top + 8 && fr.top < b.bottom - 8) return;
+      focusSheet(sheetSpotAt(b.top + b.height * 0.4)); }, 120); });
   $('sheet').addEventListener('click', e => { if (tool === 'point') focusSheet(sheetSpotAt(e.clientY, e.clientX)); });
   async function loadSheet() {
     if (sheetLoaded) return; sheetLoaded = true;
@@ -464,6 +476,10 @@
     const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
     const base = new URL(L.sheet, location.href).href, lvl = d.body.dataset.level || '';
     const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
+    if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
     pages.forEach((pg, i) => {
@@ -479,6 +495,8 @@
       redrawSheetPage(i);
     });
     fr.remove(); fitHtmlPages(); updateSheetCount();
+    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
+    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }
   function fitHtmlPages() {
     document.querySelectorAll('.hpage').forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; });
@@ -492,7 +510,7 @@
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
     $('sheetBtns').style.display = m === 'sheet' ? '' : 'none';
-    if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { updateSheetCount(); renderGuide(); }); }
+    if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { fitHtmlPages(); updateSheetCount(); renderGuide(); }); }
     else show(cur);
     renderGuide(); store('mode', m);
   }
@@ -530,7 +548,8 @@
   }
   function stepSheetProblem(d) {
     if (!SMAP.length || !sheetPages.length) return;
-    const order = SMAP.map((m, k) => k).sort((a, b) => SMAP[a].p - SMAP[b].p || SMAP[a].t - SMAP[b].t || SMAP[a].l - SMAP[b].l);
+    // the sheet's own reading order: page by page, then as the problems are numbered on the page (row by row, left to right)
+    const order = SMAP.map((m, k) => k).sort((a, b) => SMAP[a].p - SMAP[b].p || a - b);
     let at = sheetQ ? order.findIndex(k => SMAP[k] === sheetQ) : -1;
     at = at === -1 ? (d > 0 ? 0 : order.length - 1) : Math.max(0, Math.min(order.length - 1, at + d));
     const m = SMAP[order[at]]; focusSheet(m);
@@ -645,9 +664,12 @@
   document.addEventListener('keydown', e => {
     if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
     if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
-    if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
-    else if (['ArrowLeft', 'PageUp'].includes(e.key)) $('prev').click();
-    else if (e.key === 'ArrowDown') { e.preventDefault(); stepProblem(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); stepProblem(-1); }
+    // all four arrows move through the problems in the student sheet's order (→ ↓ next, ← ↑ back), pen on or off;
+    // a slide with no problems moves to the next or last slide. Space, Page Up and Page Down still move a slide or page.
+    if (['ArrowRight', 'ArrowDown'].includes(e.key)) { e.preventDefault(); arrowStep(1); }
+    else if (['ArrowLeft', 'ArrowUp'].includes(e.key)) { e.preventDefault(); arrowStep(-1); }
+    else if (['PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
+    else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
     else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
