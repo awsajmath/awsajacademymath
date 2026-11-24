@@ -1662,6 +1662,17 @@
    "ccss": "K.CC.B.4"
   },
   {
+   "id": "PK_Copy_and_continue_simple_patterns",
+   "grade": "PK",
+   "title": "Copy and continue simple patterns",
+   "path": "lessons/pk-copy-and-continue-simple-patterns/",
+   "sheet": "lessons/pk-copy-and-continue-simple-patterns/sheet.pdf",
+   "extra": "lessons/pk-copy-and-continue-simple-patterns/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 5",
+   "ccss": ""
+  },
+  {
    "id": "PK_Describe_position",
    "grade": "PK",
    "title": "Describe position",
@@ -1680,6 +1691,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 5 · Step 1",
    "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
+   "id": "PK_Match_objects",
+   "grade": "PK",
+   "title": "Match objects",
+   "path": "lessons/pk-match-objects/",
+   "sheet": "lessons/pk-match-objects/sheet.pdf",
+   "extra": "lessons/pk-match-objects/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 1",
+   "ccss": "K.MD.B.3 (readiness)"
   },
   {
    "id": "PK_Represent_4_and_5",

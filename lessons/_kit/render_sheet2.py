@@ -460,6 +460,14 @@ def _head(html):
 
 
 def _cell(p, n, cls='', stars=None):
+    wk = p.get('work', '')
+    if p.get('wide') and not p.get('img') and wk.startswith('<div class="vis">') and 'class="box' in wk:
+        o = RH.outer_svg(wk)                   # a picture then answer lines in the work: picture left, lines right
+        if o and wk.startswith(f'<div class="vis">{o}</div>'):
+            rest = wk[len(f'<div class="vis">{o}</div>'):]
+            st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+            return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
+                    f'<div class="pw"><div class="vis">{o}</div><div class="pwork">{rest}</div></div></div>')
     if p.get('wide') and p.get('img'):        # full-width picture problem: picture left, writing right, both grow
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'

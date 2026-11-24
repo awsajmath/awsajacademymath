@@ -306,3 +306,49 @@ def warm_guide(strands, tier2):
                point="Review of earlier skills, not today's lesson. Boxes 1 and 2 are easier, 3 and 4 harder. Rotate: " + ", ".join(strands) + ".",
                ell="Read each box aloud once. Point to the key word.", tier2=tier2,
                watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
+
+
+# ---------------------------------------------------------------- warm-up pictures
+def nl_arrow(lo, hi, step, at, unit=None, label_every=1):
+    """a number line lo..hi with ticks every `step`, labels every `label_every` ticks, a red arrow at `at`."""
+    n = (hi - lo) // step
+    unit = unit or max(26, min(60, 330 // n))
+    x0 = 18
+    b = f'<line x1="{x0}" y1="40" x2="{x0+n*unit}" y2="40" stroke="{INK}" stroke-width="2.4"/>'
+    for i in range(n + 1):
+        x = x0 + i * unit
+        b += f'<line x1="{x}" y1="31" x2="{x}" y2="49" stroke="{INK}" stroke-width="2"/>'
+        if i % label_every == 0:
+            b += f'<text x="{x}" y="72" {F} font-size="18" text-anchor="middle">{lo+i*step}</text>'
+    ax = x0 + (at - lo) / step * unit
+    b += f'<path d="M{ax:.1f},34 L{ax-9:.1f},12 L{ax+9:.1f},12 Z" fill="{QRED}"/>'
+    return svg._svg(x0 * 2 + n * unit, 80, b)
+
+
+def poly(n, r=46, fill="#cfe3f5"):
+    """a regular polygon with n sides."""
+    import math
+    pts = " ".join(f"{56+r*math.cos(math.pi*2*i/n-math.pi/2):.1f},{56+r*math.sin(math.pi*2*i/n-math.pi/2):.1f}" for i in range(n))
+    return svg._svg(112, 112, f'<polygon points="{pts}" fill="{fill}" stroke="{INK}" stroke-width="2.6"/>')
+
+
+def tally(n):
+    """tally marks: groups of 5 (4 and a cross line)."""
+    b, x = "", 8
+    while n > 0:
+        k = min(5, n)
+        for i in range(min(4, k)):
+            b += f'<line x1="{x+i*14}" y1="8" x2="{x+i*14}" y2="58" stroke="{INK}" stroke-width="3"/>'
+        if k == 5:
+            b += f'<line x1="{x-6}" y1="50" x2="{x+48}" y2="16" stroke="{INK}" stroke-width="3"/>'
+        x += 76
+        n -= k
+    return svg._svg(x - 10, 66, b)
+
+
+def frac_rect(parts, shaded, w=200, h=70):
+    """a rectangle in equal parts with the first `shaded` parts colored."""
+    b = ""
+    for i in range(parts):
+        b += f'<rect x="{4+i*w/parts:.1f}" y="4" width="{w/parts:.1f}" height="{h}" fill="{"#9fc6ef" if i < shaded else "white"}" stroke="{INK}" stroke-width="2.2"/>'
+    return svg._svg(w + 8, h + 8, b)

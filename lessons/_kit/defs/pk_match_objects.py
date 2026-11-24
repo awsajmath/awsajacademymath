@@ -1,0 +1,172 @@
+"""PK4 · Match objects (Block 1, W01).
+Sources: WRM Reception Autumn Block 1 (Match, sort and compare) Step 1: the teaching slides (name each object: button, cow,
+pencil, frog with "I can see a ___."; a target object above a line-up of four, "The ___ matches the ___. They are the same.";
+a feely bag of classroom objects and a second set lined up), the step page (key questions, sentence stems, adult-led
+activities: feely bag, painted creature pebbles, mixed-up objects to match, matching towers) and its Guide D teaching guide.
+All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_b1 import (one, choose, frame, side, stack, caption, row, match, find_row, target, towers, drawbox, _w, V,
+                         RED, BLU, YEL, GRN)
+from defs._pk_a import feely
+
+L = dict(
+    id="PK_Match_objects", warm_h=30, check_h=46,
+    tools=["counters", "shapes2d", "timer"],
+    grade="PK4",
+    title="Match objects",
+    ican="I can find a match.",
+    ccss="K.MD.B.3 (readiness)",
+    wrm="WRM Reception · Autumn Block 1 · Step 1",
+    warm_domains=["Colors", "Shapes"],
+    warm=[
+        dict(low=dict(q=f'Circle the <b>red</b> ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball."),
+             high=dict(q=f'Circle the <b>red</b> ball.{V(choose(["ball", "ball", "ball"], s=72, col=[BLU, RED, YEL], write=False))}', a="the red ball (middle)", slide="Circle the red ball.")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.{V(choose(["triangle", "circle", "tile"], s=72, write=False))}', a="the circle (middle)", slide="Circle the circle."),
+             high=dict(q=f'Circle the <b>circle</b>.{V(choose(["triangle", "tile", "circle"], s=72, write=False))}', a="the circle (right)", slide="Circle the circle.")),
+    ],
+    prereq=[
+        dict(q=f'What is this? Say: “I can see a ___.”{V(one("cow", 130))}', a="“I can see a cow.”", slide="What is this? Say: “I can see a ___.”"),
+        dict(q=f'Show me: the same or different?{V(side(one("button", 100), one("button", 100), gap=60))}', a="the same", slide="Show me: the same or different?"),
+    ],
+    intro=dict(
+        vocab=[("match", "goes with the one that is the same"), ("same", "alike, looks the same"), ("different", "not alike")],
+        svg=side(frame(side(one("frog", 90), one("frog", 90), gap=24), pad=12, fill="#e6f4e1"), frame(side(one("frog", 90), one("car", 90), gap=24), pad=12, fill="#fde2e2"), gap=50),
+        rule="Two things match when they are the same.",
+        stem="The ___ matches the ___.",
+    ),
+    ido=[
+        dict(prompt="Find the match for the cow.", svg=find_row("cow", ["button", "cow", "pencil", "frog"], s=90, ts=120),
+             a="the cow. “The cow matches the cow. They are the same.”",
+             notes="SAY: 'I can see a cow.' Touch each object in the row: 'Same? No. Same? Yes!' "
+                   "Put the two cows side by side. All say: 'The cow matches the cow. They are the same.'"),
+        dict(prompt="Find the match for the frog.", svg=find_row("frog", ["button", "cow", "pencil", "frog"], s=90, ts=120),
+             a="the frog. “The frog matches the frog.”",
+             notes="SAY: 'I can see a frog.' Hold the frog next to each object: 'Same?' Stop at the frog. "
+                   "All say: 'The frog matches the frog. They are the same.'"),
+    ],
+    wedo=[
+        dict(prompt="Find the match for the button.", svg=find_row("button", ["button", "cow", "pencil", "frog"], s=90, ts=120),
+             a="the button (first). “The button matches the button.”",
+             notes="ASK: 'What is this?' (a button) A child comes and touches the match. All say the stem: 'The button matches the button.'"),
+        dict(prompt="Find the match for the pencil.", svg=find_row("pencil", ["button", "cow", "pencil", "frog"], s=90, ts=120),
+             a="the pencil (third). “The pencil matches the pencil.”",
+             notes="ASK: 'Can you find a match?' A child touches the pencil. ASK: 'Why do they match?' (same color, same shape). All say the stem."),
+        dict(prompt="Feely bag: take out one thing. Find the match.", svg=side(feely(190), row(["fork", "car", "book", "duck"], s=80, gap=24), gap=50),
+             a="each object is matched to the same object in the line",
+             notes="Put classroom objects in a feely bag. Line up a second set where all can see. A child takes out one object and names it: 'I can see a ___.' "
+                   "The child finds the match in the line. All say: 'The ___ matches the ___.'"),
+        dict(prompt="Find the one that does not match.", svg=row([("car", RED), ("car", RED), ("car", BLU), ("car", RED)], s=96, gap=30),
+             a="the blue car (third). “It is different. It is blue.”",
+             notes="ASK: 'Which car does not match?' A child points to the blue car. SAY: 'It is different. It is a different color.' "
+                   "All say: 'The blue car does not match.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the match.", svg=find_row("duck", ["fish", "duck", "flower"], s=90, ts=100),
+             a="the duck (middle)"),
+        dict(stars=1, prompt="Match. Draw a line.", svg=match([one("ball", 70), one("cat", 70), one("apple", 70)], [one("apple", 70), one("ball", 70), one("cat", 70)], gap=60),
+             a="ball to ball, cat to cat, apple to apple"),
+        dict(stars=2, prompt="Circle the match.", svg=find_row("apple", ["apple", "apple", "ball"], s=90, ts=100, tcol=RED, cols=["#9ccc4a", RED, RED]),
+             a="the red apple (middle); the green apple is a different color"),
+        dict(stars=3, prompt="Circle the one that does not match.", svg=_w(row([("star", YEL), ("star", YEL), ("star", YEL), ("star", BLU)], s=92, gap=34)),
+             a="the blue star (last)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the match. Say: “The ___ matches the ___.”", svg=find_row("pencil", ["teddy", "pencil", "ball"], s=96, ts=110), work="",
+             a="the pencil (middle). “The pencil matches the pencil.”"),
+    ],
+)
+L["warm4"] = [dict(L["warm"][0]["low"], strand="Colors", when="earlier grade"), dict(L["warm"][1]["high"], strand="Shapes", when="earlier grade")]
+L["student_intro"] = "In this lesson we will find things that match."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 1 · Step 1 · Match objects"
+L["guide_url"] = "https://drive.google.com/file/d/1m9PqjtpXCzlBqfyWKlOHPQq5zbEJ-z5l/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Two objects match when they are the same. Children find the match and say: “The ___ matches the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> name the object first, then match, then say why: “They are the same.”</div>
+<h4>Key model</h4><p>One object on top, a line of objects below: hold the object next to each one, “Same?”</p>
+<h4>Avoid</h4><p>Counting, sorting into groups and number words. That comes later in the block.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes, both from before school (colors, shapes). Read each prompt aloud. Children point first, then circle. 3 minutes.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a cow: “I can see a cow.”</li><li>Same or different: two buttons.</li></ul>
+<div class="dnm"><b>Gate:</b> if children cannot name the objects, they cannot match them. Name each object first: “I can see a ___.”</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>match</b> = goes with the one that is the same</li><li><b>same</b> = alike</li><li><b>different</b> = not alike</li></ul>
+<h4>Teacher words</h4><ul><li>“Can you find a match?”</li><li>“Why do they match?”</li><li>“What is the same? What is different?”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, match it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Name the object: “I can see a cow.”</li><li>Hold it next to each object: “Same?”</li><li>Say the stem: “The cow matches the cow.”</li></ol>
+<h4>Watch for</h4><ul><li><b>Picks an object that is only a bit like it:</b> “Look again. Is it the same?”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Match the button and the pencil, the feely bag game, then find the car that does not match.</p>
+<h4>Watch for</h4><ul><li><b>Points but cannot say why:</b> “Same color? Same shape?” Children echo the words.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Real object pairs on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: find the match, say “They are the same.” Leave the ★★ apples and the ★★★ star until matching is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child finds the pencil that matches and says: “The pencil matches the pencil.”</li><li>If time: “Find one that does not match. Why?”</li></ul>
+<h4>Show call</h4><p>Hold up a real spoon. “Find the one that matches. How do you know?” A child puts the two spoons side by side.</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“The ___ matches the ___.” “They are the same.” “It is different.”</p><h4>Support</h4><p>Real object pairs: match real objects before the pictures.</p>
+<h4>Resources</h4><p>WRM Reception Autumn Block 1 Step 1 slides and adult-led ideas (feely bag, painted creature pebbles, mixed-up objects, matching towers). Materials: a feely bag, pairs of classroom objects (buttons, pencils, cars, toy animals), cubes.</p>""",
+}
+L["warm_guide"] = _gd(intro="We start with colors and shapes.", point="Warm-up is review, not new learning. Both boxes come from before school.",
+                      ell="Say the color or shape word, children repeat, then point.", tier2="Hold up a real red ball and a real circle. Let children point before they circle.",
+                      watch="Circling the first picture every time. Response: “Look at each one. Which is red?”")
+for p, g in zip(L["prereq"], [
+    _gd(intro="Look. What is this?", steps=["Look at the picture.", "Say: “I can see a cow.”"],
+        point="Name the object before matching it.", say="“What is this?”", ell="Frame: “I can see a ___.” Choral, then on your own.",
+        tier2="Show a toy cow. Children touch it and say “cow”.", watch="No word for the object. Response: say it, children echo: “cow”."),
+    _gd(intro="Look at the two buttons. Same or different?", steps=["Look at both buttons.", "Say: “They are the same.”"],
+        point="Notice same and different.", say="“Are these the same or different?”", ell="Teach a gesture: hands together for same, hands apart for different.",
+        tier2="Give two real buttons to hold side by side.", watch="Saying “different” for two the same. Response: “Put them side by side. Look. Same?”",
+        stuck="Gate: hold up two the same, then two different. Label each pair: “same”, “different”."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this lesson we will find things that match.", point="Two things match when they are the same.",
+                       ell="Pre-teach 3 words: match (hands together), same (point to both), different (shake head).",
+                       student="“The ___ matches the ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Use real object pairs. Keep the pair side by side while children say the stem.",
+                       watch="Saying “match” for things that are only a bit alike. Response: “Is it the same, or just close?”")
+for p, g in zip(L["ido"], [
+    _gd(intro="Here is a cow. We find the one that is the same.", steps=["Say: “I can see a cow.”", "Touch each one: “Same?”", "Stop at the cow.", "Say: “The cow matches the cow.”"],
+        tools=[{"k": "objects"}], point="Find the match: the same object.", say="“Same? No. Same? Yes!”", student="“The cow matches the cow. They are the same.”",
+        ell="Point and say: “cow”, “cow”.", tier2="Use 2 toy cows and 2 other toys. Hold the cow next to each one.",
+        watch="Touching the frog because it is an animal. Response: “Is it the same? Look again.”"),
+    _gd(intro="Here is a frog. We find the one that is the same.", steps=["Say: “I can see a frog.”", "Hold it next to each one: “Same?”", "Say: “The frog matches the frog.”"],
+        tools=[{"k": "objects"}], point="Same color, same shape: they match.", say="“How do you know they match?”", student="“The frog matches the frog.”",
+        ell="Frame: “They are the same.”", tier2="Start with a line of 2: the frog and one clear odd one.",
+        watch="Pointing without saying why. Response: “Same color? Same shape?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="Here is a button. Who can find the match?", steps=["Name it: “button”.", "Touch the one that is the same.", "Say the stem."],
+        tools=[{"k": "objects"}], point="Find the match and say the stem.", say="“Can you find a match?”", student="“The button matches the button.”",
+        ell="Frame: “The ___ matches the ___.”", tier2="Give the child a real button to hold next to each picture.",
+        watch="Saying “match” without naming. Response: “What is it? Say the name first.”"),
+    _gd(intro="Here is a pencil. Who can find the match?", steps=["Name it: “pencil”.", "Touch the match.", "Say why: “same color, same shape”."],
+        tools=[{"k": "objects"}], point="Say why two things match.", say="“Why do they match?”", student="“They are the same color. They are the same shape.”",
+        ell="Echo: “same color”, “same shape”.", tier2="Put a real pencil beside the picture.",
+        watch="“Because it is.” Response: “Look. Same color? Same shape?”"),
+    _gd(intro="Take one thing out of the bag. Find the one that is the same.", steps=["Take out one thing.", "Say: “I can see a ___.”", "Find the same one in the line.", "Say the stem."],
+        tools=[{"k": "objects"}], point="Match a hidden object to one we can see.", say="“Which object is it the same as?”", student="“The fork matches the fork.”",
+        ell="Name each object in the line first, all together.", tier2="Line up only 2 objects at first.",
+        watch="Choosing a near match (a spoon for a fork). Response: “Put them side by side. Same?”"),
+    _gd(intro="Look at the cars. One does not match.", steps=["Look at each car.", "Find the different one.", "Say: “It is different. It is blue.”"],
+        tools=[{"k": "objects"}], point="Spot what does not match and say why.", say="“Which one does not match? Why?”", student="“The blue car does not match. It is different.”",
+        ell="Frame: “It is different. It is ___.”", tier2="Use 3 red toy cars and 1 blue car.",
+        watch="Pointing to a red car. Response: “Same color as these? Look again.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="Here is a duck. Find the one that is the same.", steps=["Look at the duck on top.", "Look at each picture.", "Circle the duck."],
+        tools=[{"k": "objects"}], point="★ Find the match.", ell="Frame: “The duck matches the duck.”", tier2="Give a toy duck to hold next to each picture.",
+        tell="“Find the one that is the same.”", watch="Circling the fish (an animal too). Response: “Is it the same? Look again.”"),
+    _gd(intro="Match the pictures that are the same.", steps=["Touch the ball.", "Find the other ball.", "Draw a line from dot to dot.", "Do the cat, then the apple."],
+        tools=[{"k": "objects"}], point="★ Match 3 pairs with a line.", ell="Say each name: ball, cat, apple.", tier2="Do the first line together, hand over hand.",
+        tell="“One line for each pair. Dot to dot.”", watch="Joining across in a straight line. Response: “Is it the same? Find the ball.”"),
+    _gd(intro="Here is a red apple. Find the one that is the same.", steps=["Look at the red apple.", "Look at the color too.", "Circle the red apple."],
+        tools=[{"k": "objects"}], point="★★ The same color and the same shape.", ell="Frame: “It is red. It is an apple.”", tier2="Cover the ball. Choose from 2 apples.",
+        tell="“Look at the color too.”", watch="Circling the green apple. Response: “Same shape. Same color?”"),
+    _gd(intro="Look at the stars. One does not match.", steps=["Look at each star.", "Find the different one.", "Circle it."],
+        tools=[{"k": "objects"}], point="★★★ Find the one that does not match.", ell="Frame: “It is different. It is blue.”", tier2="Use real colored stars or counters.",
+        tell="“Find the one that is different.”", watch="Circling a yellow star. Response: “Same color as the others? Look again.”",
+        reveals="Uses same and different to find the odd one. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="Here is a pencil. Find the one that is the same.", steps=["Name it: “pencil”.", "Find the match.", "Say: “The pencil matches the pencil.”"],
+        tools=[{"k": "objects"}], point="Find a match and say the stem.", reveals="Finds the pencil and says the stem. Note who points but cannot say it.",
+        ell="Frame: “The ___ matches the ___.”", tier2="Allow the child to hold a real pencil next to each picture.",
+        watch="Pointing to the teddy. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
