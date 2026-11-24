@@ -559,3 +559,24 @@ def padx(s, left=0, right=0):
     x, y, w, h = (float(v) for v in m.groups())
     s = s.replace(m.group(0), f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', 1)
     return re.sub(r'(<svg[^>]*?\swidth=")([0-9.]+)"', lambda k: f'{k.group(1)}{float(k.group(2)) + left + right:g}"', s, count=1)
+
+
+def share1(rows, tens, ones, r=16, gap=5, head=True):
+    """a Tens | Ones chart with one row per group, all the counters of a cell in ONE line (a short, wide picture)."""
+    cwt = max(110, tens * (2 * r + gap) + 24)
+    cwo = max(110, ones * (2 * r + gap) + 24)
+    rh = 2 * r + 16
+    hh = 40 if head else 0
+    b = ""
+    x = 4
+    for name, k, n, cw in (("Tens", "t", tens, cwt), ("Ones", "o", ones, cwo)):
+        if head:
+            b += f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{PV_HEAD[k]}" stroke="{INK}" stroke-width="2"/>' + T(x + cw / 2, 2 + hh / 2 + 8, name, 22)
+        for i in range(rows):
+            y = 2 + hh + i * rh
+            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+            tw = n * (2 * r + gap) - gap
+            for c in range(n):
+                b += _ctr(x + (cw - tw) / 2 + r + c * (2 * r + gap), y + rh / 2, r, PV_COL[k], "10" if k == "t" else "1")
+        x += cw
+    return NC(svg._svg(round(x + 4), round(4 + hh + rows * rh), b))

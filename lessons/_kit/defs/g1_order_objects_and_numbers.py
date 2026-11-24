@@ -1,9 +1,12 @@
 """G1 · Order objects and numbers.
 Sources: WRM Y2 Autumn Block 1 Step 14 teaching slides, worksheet, answers and its Guide D teaching guide
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: groups side by side with a name or letter underneath
-(base 10, ten frames, bags of 10), a number line with big dots, and number cards."""
+(base 10, ten frames, bags of 10), a number line with big dots, and number cards.
+Year build yb23 (24 Nov): spaced 4-box warm-up (no US coins), shorter answer frames (page cap 5), student line, intro and
+tools on every problem."""
 import svg
-from lessons import SBOX, lines, choices, _gd
+from lessons import SBOX, lines, choices
+from defs._yb18 import gd as _gd   # notes remember their fields (the yb23 upgrade adds intro and tools)
 from defs._w07_g1 import nl, eq, eqs, b10, tfn, bag, row_lab, cards, clock, balance
 
 W = dict(W=640, fs=21)
@@ -28,8 +31,8 @@ L = dict(
              high=dict(q=f'<p class="big">8 + 4 + 2 = {SBOX}</p>', a="14", slide="8 + 4 + 2 = ___")),
         dict(low=dict(q=f'What time is it? <div class="vis">{clock(11, r=44)}</div>{choices(["11 o\'clock", "1 o\'clock"])}', a="11 o'clock", slide="What time is it? 11 o'clock or 1 o'clock?"),
              high=dict(q=f'What time is it? <div class="vis">{clock(4, 30, r=44)}</div>{choices(["half past 4", "half past 5"])}', a="half past 4", slide="What time is it? Half past 4 or half past 5?")),
-        dict(low=dict(q=f'Which coin is worth 1 cent?{choices(["penny", "dime"])}', a="penny", slide="Which coin is worth 1 cent: penny or dime?"),
-             high=dict(q=f'3 pennies and 1 nickel<p class="big">{SBOX} cents</p>', a="8", slide="3 pennies and 1 nickel = ___ cents")),
+        dict(low=dict(q=f'Which coin is worth 1 dirham?{choices(["1 dh", "10 dh"])}', a="1 dh", slide="Which coin is worth 1 dirham?"),
+             high=dict(q=f'3 coins of 1 dh and 1 coin of 5 dh<p class="big">{SBOX} dirhams</p>', a="8", slide="1 + 1 + 1 + 5 = ___ dirhams")),
         dict(low=dict(q=f'Which is <b>heavier</b>? <div class="vis">{balance(["apple"], ["banana"], 1)}</div>{choices(["apple", "banana"])}', a="apple", slide="Which is heavier: the apple or the banana?"),
              high=dict(q=f'The apple balances how many cubes? <div class="vis">{balance(["apple"], ["cube"] * 6, 0)}</div> {SBOX} cubes', a="6", slide="The apple balances ___ cubes.")),
     ],
@@ -186,3 +189,59 @@ for p, g in zip(L["exit"], [
     _gd(point="Order smallest first with a 1-digit number.", reveals="8, 58, 85.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Putting 8 last. Note it for the warm-up tomorrow."),
 ]): p["guide"] = g
+
+# ---------- Year build yb23 (24 Nov): spaced warm-up, shorter frames (page cap 5), intro / tools ----------
+from defs._yb18 import upgrade as _up, calc as _calc, Wm as _Wm, wq as _wq, big as _big, rect_parts as _rp
+from defs._yb01 import nl100 as _nl100
+
+L["ido"][2].update(work=eq("{S} &lt; {S} &lt; {S}"), a="45 &lt; 47 &lt; 49 (greatest first: 49, 47, 45)")
+L["wedo"][0].update(prompt="Which is the greatest? Which is the smallest? Write the letters.", work=eqs("Greatest: {S} &nbsp; Smallest: {S}"),
+                    a="C is the greatest (56). B is the smallest (19). A is 54.")
+L["youdo"][0].update(prompt="Count each group. Write the numbers from smallest to greatest.", work=eq(ORDER3), a="A = 22, B = 17, C = 26. 17, 22, 26")
+L["youdo"][2].update(work=eqs("Greatest first: " + ORDER3), a="50, 35, 15")
+
+WARM4 = [
+    _calc("6 + 4 + 3 =", "13", "Addition", "fluency"),
+    _Wm(_wq("What fraction is shaded?", _rp([1, 1, 1], shaded=(0,), w=210, h=80), "{B}"), "1/3", "What fraction is shaded?", "Fractions", "last week"),
+    _Wm(_big("8 + {B} = 10"), "2", "8 + ___ = 10", "Bonds to 10", "last month"),
+    _Wm(_wq("What number is the arrow on?", _nl100(40), "{B}"), "40", "What number is the arrow on?", "Number line", "last term"),
+]
+BU = lambda n: {"k": "bundles", "tens": n // 10, "ones": n % 10}
+NL = lambda lo, hi, *m: {"k": "numberline", "from": lo, "to": hi, "marks": list(m)}
+_up(L, {
+    "prereq": [dict(intro="In this problem we compare 45 and 54.", tools=[BU(45), BU(54)]),
+               dict(intro="In this problem we find the greater number.", tools=[BU(38), BU(83)]),
+               dict(intro="In this problem we count tens and ones.", tools=[BU(26)])],
+    "ido": [dict(intro="In this problem 3 children have bags of 10 balloons.", steps=["Count the bags: Jo has 4 tens.", "Dora and Mo have 3 tens.", "Compare the ones: 2 is less than 5.", "Jo has the most. Mo has the fewest."],
+                 tools=[BU(35), BU(32), BU(40)]),
+            dict(intro="In this problem we find 3 numbers on a number line.", steps=["Find 58, 64, 68 on the line.", "Smallest is furthest left.", "Write 58, 64, 68."], tools=[NL(55, 70, 64, 58, 68)]),
+            dict(intro="In this problem the tens are the same.", steps=["All have 4 tens.", "Compare the ones: 5, 7, 9.", "Write 45 &lt; 47 &lt; 49."], tools=[NL(40, 50, 49, 45, 47)])],
+    "wedo": [dict(intro="In this problem 3 pictures show numbers.", steps=["Count each: A 54, B 19, C 56.", "Fewest tens: B.", "A and C have 5 tens: compare the ones.", "C is the greatest."], tools=[BU(54), BU(19), BU(56)]),
+             dict(intro="In this problem we order 3 number cards.", steps=["Fewest tens: 78.", "83 and 87 have 8 tens: compare the ones.", "Write 78, 83, 87."], tools=[NL(75, 90, 87, 78, 83)]),
+             dict(intro="In this problem the numbers are words.", steps=["Write each as digits: 48, 14, 84.", "Compare the tens.", "Write 14, 48, 84."], tools=[BU(48), BU(14), BU(84)]),
+             dict(intro="In this problem we order 5 numbers.", steps=["Find the smallest: 12. Cross it out.", "Next: 49, then 57, 59.", "Last: 75."], tools=[NL(10, 80, 57, 12, 49, 75, 59)])],
+    "youdo": [dict(intro="In this problem we count bags of 10, then order.", tools=[BU(22), BU(17), BU(26)]),
+              dict(intro="In this problem we use a number line.", tools=[NL(20, 30, 27, 22, 30)]),
+              dict(intro="In this problem we order greatest first.", tools=[NL(10, 50, 50, 15, 35)]),
+              dict(intro="In this problem the tens are the same.", tools=[NL(60, 70, 68, 61, 64)]),
+              dict(intro="In this problem we count 4 pictures.", tools=[BU(23), BU(45), BU(55), BU(18)]),
+              dict(intro="In this problem we order 5 numbers.", tools=[NL(0, 50, 31, 42, 29, 36, 9)]),
+              dict(intro="In this problem we check Tiny's idea.", tools=[BU(24), BU(21), BU(19), BU(31)]),
+              dict(intro="In this problem we make numbers from cards.", tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 49}])],
+    "exit": [dict(intro="In this problem we order greatest first.", steps=["Most tens: 73 and 70 (7 tens).", "73 is greater than 70.", "Write 73, 70, 37."]),
+             dict(intro="In this problem we order smallest first.", steps=["8 has 0 tens: smallest.", "Then 58, then 85.", "Write 8, 58, 85."])],
+}, WARM4, "In this lesson we will put numbers in order. We compare the tens first, then the ones.",
+   "Make 10 first (6 + 4), then add 3; fold a strip into 3; fill a ten frame from 8; count in 10s along the line.",
+   learn=dict(intro="In this part we learn 3 words: order, smallest, greatest.",
+              point="Tens are worth more than ones, so the number with fewer tens is smaller. When the tens are the same, the ones decide."))
+
+
+def _fix(sec, i, **kw):
+    k = dict(L[sec][i]["guide"].kw); k.update(kw); L[sec][i]["guide"] = _gd(**k)
+
+
+_fix("ido", 2, point="Same tens, so the ones decide: 5 ones is less than 7 ones, which is less than 9 ones.",
+     watch="Writing 49 first. Response: “Smallest first. Which has the fewest ones?”")
+_fix("wedo", 0, student="“C is the greatest. B is the smallest.”", ell="Frame: “___ is the greatest.” Point to the letter.")
+_fix("youdo", 2, point="Greatest first: start with the most tens.", steps="1. Find the greatest: 50. 2. Then 35. 3. Then 15. 4. Write 50, 35, 15.",
+     watch="Writing 15, 35, 50. Response: “Greatest first. Which is the most?”")

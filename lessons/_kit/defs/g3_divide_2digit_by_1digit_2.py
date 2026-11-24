@@ -4,12 +4,12 @@ answers, true or false and its Guide D teaching guide (Curriculum Hub). This ste
 redrawn: cubes in circled equal groups with the ones left over apart (defs/_yb39.groups), a Tens | Ones chart with
 one row per group (defs/_yb08.share) and a "Left over" box beside it, and a part-whole model with ÷ on each part.
 No formal short division (WRM: not yet)."""
-from defs._yb39 import (BOX, big, fr, vis, groups, rem_box, share, pwd, row, choices, mc, tf_rows, done, guide, C, Wb,
+from defs._yb39 import (BOX, big, fr, vis, groups, rem_box, share, share1, pwd, row, choices, mc, tf_rows, done, guide, C, Wb,
                         COL_T, EQG_T, MC_T, PV_T, PW_T, padx)
 from defs._w07_g3 import clock
 
 RB = f"{BOX} r {BOX}"
-SH = lambda g, t, o, rt=0, ro=0: row(share(g, t, o, cw=200, r=14), rem_box(rt, ro, r=15), gap=26)
+SH = lambda g, t, o, rt=0, ro=0: row(share1(g, t, o), rem_box(rt, ro, r=16), gap=26)
 HT = ("T", "O")
 
 L = dict(
@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Put 23 cubes in groups of 4.", svg=groups(23, 4), work=fr(f"23 ÷ 4 = {RB}"), a="5 r 3",
              notes="Partners count the groups: 5. Point to the cubes left over: 3. “23 ÷ 4 = 5 r 3.” ASK: “Can 3 make another group of 4?”"),
-        dict(prompt="Share 58 into 3 equal rows.", svg=SH(3, 1, 9, 0, 1), work=fr(f"58 ÷ 3 = {RB}"), a="19 r 1",
+        dict(wide=True, prompt="Share 58 into 3 equal rows.", svg=SH(3, 1, 9, 0, 1), work=fr(f"58 ÷ 3 = {RB}"), a="19 r 1",
              notes="ASK: “5 tens into 3 rows?” (1 each, 2 left.) “Exchange 2 tens: 20 ones + 8 = 28 ones.” 28 ones: 9 in each row, 1 left. 19 r 1."),
         dict(wide=True, prompt="Tiny says, “56 ÷ 4 has remainder 2, because 6 ÷ 4 = 1 r 2.” Do you agree?",
              svg=SH(4, 1, 4), work=choices(["Agree", "Disagree"]) + fr(f"56 ÷ 4 = {BOX}"),
@@ -64,7 +64,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Put 17 cubes in groups of 5.", svg=groups(17, 5), work=fr(f"17 ÷ 5 = {RB}"), a="3 r 2"),
-        dict(stars=1, prompt="Share 79 into 3 equal rows.", svg=SH(3, 2, 6, 0, 1), work=fr(f"79 ÷ 3 = {RB}"), a="26 r 1"),
+        dict(stars=1, wide=True, prompt="Share 79 into 3 equal rows.", svg=SH(3, 2, 6, 0, 1), work=fr(f"79 ÷ 3 = {RB}"), a="26 r 1"),
         dict(stars=1, prompt="Find the answer.", work=big("65 ÷ 2 ="), calc=True, a="32 r 1"),
         dict(stars=2, prompt="Find 74 ÷ 3. Complete the part-whole model.", svg=pwd(74, [60, 14], 3), work="", a="20 and 4 r 2: 24 r 2"),
         dict(stars=2, prompt="Find the answer.", work=big("89 ÷ 4 ="), calc=True, a="22 r 1"),

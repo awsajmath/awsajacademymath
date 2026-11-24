@@ -102,13 +102,13 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>plus (+)</b> = put the parts together</li><li><b>is equal to (=)</b> = the same as</li><li><b>whole</b> = all of it</li></ul>
 <h4>Teacher words</h4><ul><li>“What is one part? What is the other part? What is the whole?”</li><li>“Plus means we put the parts together.”</li><li>“= means is equal to: the same as.”</li><li>“Say it first, then write it.”</li></ul>
 <h4>Routine</h4><p>Build it, say the stem, write it, read it back. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Name the 2 parts and the whole.</li><li>+ means plus: put the parts together.</li><li>= means is equal to.</li><li>Say “2 plus 1 is equal to 3”, then write 2 + 1 = 3.</li><li>Swap the parts: 5 + 2 = 7 and 2 + 5 = 7.</li><li>Only then put the whole first: 9 = 5 + 4.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Name the 2 parts and the whole.</li><li>+ means plus: put the parts together.</li><li>= means is equal to.</li><li>Say “2 plus 1 is equal to 3”, then write 2 + 1 = 3.</li><li>Swap the parts out loud: 1 + 2 = 3 too.</li><li>Only then put the whole first: 9 = 5 + 4.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says “equals” or “makes”:</b> model the phrase, chorus “is equal to”.</li><li><b>Thinks 2 + 1 and 1 + 2 are different:</b> swap the counter groups. “Same whole?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a part, the other part, then the whole. Partner B says “___ plus ___ is equal to ___.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Whole in a part's place (1 = 6 + 7):</b> “Point to the whole. Whole is equal to part plus part.”</li><li><b>Miscounts the whole:</b> count on from the bigger part, check on a ten frame.</li></ul>
 <h4>If stuck</h4><p>Give + and = cards: the student only places the numbers. Use 2 + 1 first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a part-whole mat on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a part-whole model, say the stem, write part + part = whole. Leave whole-first sentences and “ways to make 8” until the basic sentence is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read a part-whole model, say the stem, write part + part = whole. Leave the whole-first sentence and the true or false ★★★ until the basic sentence is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li><li>9 = ___ + 2: 7. Shows: knows 9 is the whole and reads = as “is equal to”.</li></ul>
 <h4>Show call</h4><p>Show 3 + 5 = 8 with counters: “True or false? How do you know?” (True: 3 and 5 are the parts, 8 is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -260,3 +260,8 @@ _wide3(L)
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
 from defs._kcap import pics_only as _pics_only, remove as _remove
 _pics_only(L)
+# K page cap: 2 I Do, 3 We Do and 5 You Do keep the sheet at 4 pages and the Extra Practice at 2 pages
+_remove(L, "ido", [1])            # 5 + 2 and 2 + 5: 2 sentences; the swap is said out loud in I Do 1
+_remove(L, "wedo", [2])           # complete 2 + 6 = 8: the same as We Do 1
+_y = L["youdo"]
+L["youdo"] = [_y[1], _y[0], _y[3], _y[4], _y[7]]   # first ★ is the short one; 3 + 3, whole first x2 and "2 ways to make 8" (We Do 3) left out

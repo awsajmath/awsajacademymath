@@ -199,10 +199,12 @@
   "checked": "2026-11-24 22:28"
  },
  "PK_Identify_and_name_shapes_with_4_sides": {
-  "hash": "f8836c066cbea83f26bdbeba60e90c00ec64b1a430cf925c4f327ce78a98b99b",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:58"
+  "hash": "98f6a32c361608d8856306d78a2a8a310c198219065071dbb44528ae66fb18ce",
+  "pass": false,
+  "reasons": [
+   "error: FileNotFoundError: [Errno 2] No such file or directory: '/home/user/awsajacademymath/lessons/pk-identify-and-name-shapes-with-4-sides/index.html' (re-run once the folder is rebuilt)"
+  ],
+  "checked": "2026-11-24 22:29"
  },
  "G5_Solve_multi_step_problems": {
   "hash": "e8a66f4b396d20f28c7f0398197f0f53520b8bc5cc1ee0df8b73cf89e579292a",
@@ -211,12 +213,12 @@
   "checked": "2026-11-24 22:24"
  },
  "K_Addition_add_more": {
-  "hash": "826862fd4365ced70e980a0b286ffbee9163a8724080dca254273ed6db8edf1e",
+  "hash": "2444ef3b1b3ed2f6f89ffd11e3e08ef883359fbae7e2c1bae379087b6ec8e6cb",
   "pass": false,
   "reasons": [
-   "layout: 6 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 2 overflow: problem runs past the side of the page; p1 Check C num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 20:59"
+  "checked": "2026-11-24 22:31"
  },
  "G1_Compare_numbers": {
   "hash": "936ce7e142727d1810f8e78056c528c5ac3bef72d935819b824acae2f31425d6",
@@ -546,10 +548,10 @@
   "checked": "2026-11-24 22:28"
  },
  "PK_How_many_did_I_add": {
-  "hash": "4e02111d45057b5be71485a1a5b8db155b671cd1ef6e5375e01aaee8176556af",
+  "hash": "885e234cf3cd8b7b7dc43741294cc321ecb05079d7f303da8bb3682b4a55379b",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 22:29"
  },
  "K_Addition_add_together": {
   "hash": "dcb2e3f512be33a83e1df215728eb8cc0a26782eb1cba4c98e2420dfc14a1ce1",
@@ -894,16 +896,16 @@
   "checked": "2026-11-24 22:28"
  },
  "PK_Identify_and_name_circles_and_triangles": {
-  "hash": "01ecf3c7dd4c82be1a8d6d2bc78acd3411a774600cc86a2a5a7e0fa4c4b2ee38",
+  "hash": "b01372513c0c46b284106e5bd096ddfc18cb80f02400d6e22084d07694d0dc6a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 22:29"
  },
  "PK_Represent_6_7_and_8": {
-  "hash": "87028c09801a5dcda4d8075c79ee8c4651499cf5c393869ceb85fd71c11f4c85",
+  "hash": "4f9960565adf1ffe72143bbad2cb66276ec583591684ce39c470abee0521695b",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 22:30"
  },
  "G3_Equivalent_fraction_families": {
   "hash": "51e7e69056218788c6682198eb896ca5105778a29ba51d414fcfc736687642b0",
@@ -1030,24 +1032,22 @@
   "checked": "2026-11-24 22:28"
  },
  "PK_How_many_did_I_take_away": {
-  "hash": "b32e57cd5d42d8c7ec44640191fe8b02e1e2905e3cdba81cc432c0b1bbe59055",
+  "hash": "9e3bcab1fa922a41803e6496dce84361565def69aa491d1aedd37bb3fe763d96",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:12"
+  "checked": "2026-11-24 22:29"
  },
  "PK_Make_arrangements_of_10": {
-  "hash": "cda839dd3493ac9ed317e2c3f39a3945920b4a5dbe1b8629446227133f80802b",
-  "pass": false,
-  "reasons": [
-   "layout: 5 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 7.2 mm below the page body; p1 Check A overflow: problem ends 7.2 mm below the page body ...)"
-  ],
-  "checked": "2026-11-24 21:45"
- },
- "PK_Recognise_and_name_3_D_shapes": {
-  "hash": "67208de43435685eca8eb70e63776738d9c98484ae192c5fe9ab26628971f6b3",
+  "hash": "0dbd87a052fc7bc3e6da85f56e63f317ab3969a4b118d1f16cbc6a9dc68d32da",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:12"
+  "checked": "2026-11-24 22:29"
+ },
+ "PK_Recognise_and_name_3_D_shapes": {
+  "hash": "1b309cfc1b0444111e54b9dde743961166309c484aa76a666b2b48002f2aaae0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:30"
  },
  "G4_Solve_problems_mult_and_div": {
   "hash": "31fd9e7eb69aef66ca1bf6d1a153d271e138369e30d13b85a9dac823ed1b3219",

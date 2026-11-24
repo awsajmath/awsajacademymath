@@ -440,7 +440,7 @@ def _lab2(a, b_, s, words=("Start", "End")):
 
 
 # ---------------------------------------------------------------- tracks: left / right, forwards / backwards
-def car(cx, by, s=70, face="right", col=RED, kind="car"):
+def car(cx, by, s=70, face="right", col=RED, kind="car", arrow=False):
     """a side view car (or bus) standing on y = by, facing left or right (headlight and arrow at the front)."""
     w, h = s * (1.5 if kind == "bus" else 1.0), s * 0.62
     x0 = cx - w / 2
@@ -457,6 +457,9 @@ def car(cx, by, s=70, face="right", col=RED, kind="car"):
         g += f'<circle cx="{x0+w*wx}" cy="{by-h*0.2}" r="{s*0.14}" fill="#333" stroke="{INK}" stroke-width="1.6"/>'
     if face == "left":
         g = f'<g transform="translate({2*cx},0) scale(-1,1)">{g}</g>'
+    if arrow:
+        ay = by - h * (1.12 if kind == "car" else 1.2) - s * 0.12
+        g += _arrow(cx, ay, 90 if face == "right" else 270, L=s * 0.5, col=GRN, w=s * 0.1)
     return g
 
 
@@ -473,7 +476,8 @@ def track(n=8, items=(), cell=64, labels=False, lr=False, write=False, marks=(),
         cx, cy = 4 + i * cell + cell / 2, 4 + cell / 2
         if k.startswith(("car", "bus")):
             kind, face = k.split("-")
-            b += car(cx, 4 + cell - 6, s=cell * (0.78 if kind == "car" else 0.56), face="right" if face == "r" else "left", kind=kind)
+            b += car(cx, 4 + cell - 6, s=cell * (0.84 if kind == "car" else 0.6), face="right" if face == "r" else "left", kind=kind,
+                     arrow=True)
         else:
             b += shape(k, cx, cy, cell * 0.62)
     for i in marks:

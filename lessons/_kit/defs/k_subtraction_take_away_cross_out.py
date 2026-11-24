@@ -266,3 +266,4 @@ _wide3(L)
 from defs._kcap import pics_only as _pics_only, remove as _remove
 _pics_only(L)
 _remove(L, "ido", [2])            # 8 counters, cross out 5: the same cross-out model as I Do 2 (apples)
+_remove(L, "youdo", [2, 5, 6])     # bears, 9 counters, cookies: the same cross out and count as the ★ and ★★ kept

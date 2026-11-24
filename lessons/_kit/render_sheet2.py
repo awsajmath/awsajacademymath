@@ -289,7 +289,8 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
 .cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
-.cell.calcA .cband > .stars { position: absolute; left: 9.5mm; top: 2.2mm; }
+.cell.calcA .cband .stars { position: static; margin: 0 1mm 0 0; }
+.cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
 .cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
 .cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 0.4mm solid #9fb6cf; }
 .cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
@@ -480,7 +481,11 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
         band += f * 1.2; rows += 2
-    pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
+    stars = re.match(r'(<span class="stars">.*?</span>)', tag or '')
+    if stars: tag = tag.replace(stars.group(1), '')
+    if prompt or stars:                                               # stars sit before the command, after the number
+        pr = f'<div class="cpr">{stars.group(1) + " " if stars else ""}{prompt}</div>'; band += 0 if prompt else 6; rows += 0 if prompt else 1
+    else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
         body = (f'<div class="cband">{head}<p class="cq" style="font-size:{f:.2f}mm">{texts[0]}</p></div><div class="cgrid"></div>')
@@ -542,6 +547,51 @@ def _children(inner):
         kind = 'keep' if _KEEP.match(piece) else ('inline' if name in _INLINE and 'display:block' not in m.group(0) else 'block')
         out.append((kind, piece)); i = j
     return out
+
+
+def _tighten(svg):
+    """A picture made of nested <svg x y width height> parts with empty margins (a dot array centred in a wide box):
+    its viewBox is cut to the parts, so the picture grows to fill its cell instead of the empty margins."""
+    head_end = svg.index('>') + 1
+    vb = re.search(r'viewBox="([-0-9. ]+)"', svg[:head_end])
+    if not vb: return svg
+    try: X, Y, W, Hh = [float(v) for v in vb.group(1).split()]
+    except ValueError: return svg
+    body = svg[head_end:svg.rindex('</svg>')]
+    kids, depth, i = [], 0, 0
+    for m in re.finditer(r'<(/?)(\w+)\b([^>]*?)(/?)>', body):
+        closing, name, attrs, selfc = m.groups()
+        if depth == 0 and not closing:
+            kids.append((name, attrs))
+        if not closing and not selfc: depth += 1
+        elif closing: depth -= 1
+    if not kids or any(n != 'svg' for n, _ in kids): return svg
+    boxes = []
+    for _, a in kids:
+        g = {k: re.search(r'\b' + k + r'="([-0-9.]+)"', a) for k in ('x', 'y', 'width', 'height')}
+        if not g['width'] or not g['height']: return svg
+        x0 = float(g['x'].group(1)) if g['x'] else 0; y0 = float(g['y'].group(1)) if g['y'] else 0
+        boxes.append((x0, y0, x0 + float(g['width'].group(1)), y0 + float(g['height'].group(1))))
+    x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
+    x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
+    if (x1 - x0) > .85 * W and (y1 - y0) > .85 * Hh: return svg
+    pad = 4
+    nb = f'{x0 - pad:.1f} {y0 - pad:.1f} {x1 - x0 + 2 * pad:.1f} {y1 - y0 + 2 * pad:.1f}'
+    head = svg[:head_end].replace(vb.group(0), f'viewBox="{nb}"', 1)
+    head = re.sub(r'\swidth="[0-9.]+"', f' width="{x1 - x0 + 2 * pad:.1f}"', head, count=1)
+    head = re.sub(r'\sheight="[0-9.]+"', f' height="{y1 - y0 + 2 * pad:.1f}"', head, count=1)
+    return head + svg[head_end:]
+
+
+def tighten_svgs(html):
+    out, i = [], 0
+    while True:
+        j = html.find('<svg', i)
+        if j < 0: out.append(html[i:]); break
+        o = RH.outer_svg(html[j:])
+        if not o: out.append(html[i:]); break
+        out.append(html[i:j]); out.append(_tighten(o)); i = j + len(o)
+    return ''.join(out)
 
 
 def flexcells(html):
@@ -689,7 +739,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
-        inner = RH.stack_fracs(flexcells(inner))                # teacher: fractions are always stacked, never "4/6"
+        inner = RH.stack_fracs(tighten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):
