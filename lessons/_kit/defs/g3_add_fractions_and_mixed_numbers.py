@@ -1,91 +1,398 @@
 """G3 · Add fractions and mixed numbers.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 12 teaching slides, worksheet, TA pre-teach and TA worksheet,
-true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn (defs/_g3_fractions.py):
-one bar per whole (the mixed number in blue, the added fraction in yellow), a number line that starts on the mixed
-number, part-whole models and stacked-fraction equations with write-in boxes."""
+true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg.
+Upgraded by year batch yb30 in the new design (warm4, intros, tools, test formats). Every fraction is stacked: the
+number sentences, true / false rows, choices, stories and speech bubbles are drawn in svg (FR toolkit below), and the
+answers and notes say fractions in words ("1 and 6 sevenths"), so no slash fraction is printed anywhere.
+
+FR toolkit (used by the G3 W10 yb30 fraction lessons, imported by g3_subtract_two_fractions and
+g3_convert_improper_fractions_to_mixed_numbers):
+  EQ(*tokens)   a number sentence: 7 or "+" (text), (n, d) a stacked fraction, M(w, n, d) a mixed number,
+                None a write-in box (inside a fraction: box over a bar over box; landscape boxes)
+  TF(*rows)     true / false rows: each row a list of tokens, then True and False to circle
+  MC(opts)      a) b) c) d) choices, each a token
+  STORY(*lines) a short story: each line a list of words and tokens (fractions stay stacked)
+  SAYS(name, tokens)  a speech bubble with a name
+  PW(whole, parts)    part-whole model
+  NL(d, lo, hi, ...)  a number line with jumps (one color per group), marks under ticks
+  BARS(d, parts)      bars cut into d equal parts, colored by part, crossed-out parts
+  wf / wm       fractions in words for answers and notes ("6 sevenths", "1 and 6 sevenths")"""
+import re
 import svg
-from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._g3_fractions import cbar, pwf, fnl, eqm, col, row, says, M, COLS
+from lessons import BOX, lines, yes_no, _gd
+from defs._g4_fractions import col, row
+from defs._yb30 import add_intros, add_tools, calc, big_boxes, warm_text, warm_guide, fix_prompts, fr
 
-E = lambda *items, fs=34: eqm(list(items), fs=fs)
-pic = lambda *s: col(*s, gap=14)
-MIX = [COLS[1], COLS[0]]                     # mixed number blue, the fraction added yellow
+FF = 'font-family="Andika, sans-serif"'
+INK, BLUE, ORANGE, RED, GREEN = "#222", "#1f6fb2", "#E08A1E", "#c0392b", "#2e8b57"
+YEL, LBLUE, LGREEN, PINK = "#F6C445", "#7FB3E0", "#8BC98A", "#E9A6C8"
+M = lambda w, n, d: ("m", w, n, d)
+_OPS = set("+−-×÷=<>?,")
+_S = {'bs': 1.0}
+BIGC = ' data-cell="1"'   # the whole-number boxes set the print size (the stacked boxes are 2 thirds as tall)
+_DEN = {2: "half", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth",
+        11: "eleventh", 12: "twelfth"}
 
 
-def mbar(d, have, add, h=40, w=340):
-    """bars for a mixed number (`have` parts in all) plus `add` parts."""
-    return cbar(d, [have, add], cols=MIX, h=h, w=w, gap=10)
+def wf(n, d):
+    """a fraction in words: wf(6, 7) = '6 sevenths'."""
+    name = _DEN[d] + ("" if n == 1 else ("ves" if d == 2 else "s"))
+    if d == 2 and n != 1: name = "halves"
+    return f"{n} {name}"
 
 
+def wm(w, n, d):
+    """a mixed number in words: wm(1, 6, 7) = '1 and 6 sevenths'."""
+    return f"{w} and {wf(n, d)}" if n else str(w)
+
+
+# ---------------------------------------------------------------- tokens
+def _t(x, y, s, fs, fill=INK, anchor="middle", weight="700"):
+    return f'<text x="{x:.1f}" y="{y:.1f}" {FF} font-size="{fs:.0f}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}">{s}</text>'
+
+
+def _bx(x, y, w, h, cell=""):
+    """a write-in box; cell=' data-cell="1"' marks the whole-number box that sets the picture's print size."""
+    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="4" fill="white" stroke="{INK}" stroke-width="2.6"{cell}/>'
+
+
+def _isnum(s):
+    return bool(re.fullmatch(r"[\d,.]+", s)) or s in _OPS
+
+
+def _fw(n, d, fs):
+    bw = fs * 1.45 * _S['bs']
+    a = bw if n is None else len(str(n)) * fs * 0.62
+    b = bw if d is None else len(str(d)) * fs * 0.62
+    return max(a, b) + 14
+
+
+def _ww(w, fs):
+    return fs * 2.2 * _S['bs'] if w is None else len(str(w)) * fs * 0.8 + 6
+
+
+def tw(it, fs):
+    """width of one token."""
+    if it is None: return fs * 2.2 * _S['bs']
+    if isinstance(it, tuple):
+        if it[0] == "m": return _ww(it[1], fs) + 6 + _fw(it[2], it[3], fs)
+        return _fw(it[0], it[1], fs)
+    s = str(it)
+    if _isnum(s): return len(s) * fs * 0.7 + 14 if s not in _OPS else fs * 1.0
+    return len(s) * fs * 0.47 + 8
+
+
+def _frac(cx, cy, n, d, fs, fill=INK):
+    w = _fw(n, d, fs)
+    bh, bw = fs * 0.95 * _S['bs'], fs * 1.45 * _S['bs']
+    o = f'<line x1="{cx - w / 2 + 3:.1f}" y1="{cy:.1f}" x2="{cx + w / 2 - 3:.1f}" y2="{cy:.1f}" stroke="{fill}" stroke-width="{max(2.4, fs / 14):.1f}"/>'
+    o += _bx(cx - bw / 2, cy - fs * 0.12 - bh, bw, bh) if n is None else _t(cx, cy - fs * 0.2, n, fs, fill)
+    o += _bx(cx - bw / 2, cy + fs * 0.12, bw, bh) if d is None else _t(cx, cy + fs * 0.93, d, fs, fill)
+    return o
+
+
+def tok(x, cy, it, fs, fill=INK):
+    """draw one token with its left edge at x and its middle (fraction line) at cy."""
+    if it is None:
+        k = _S['bs']
+        return _bx(x + 2, cy - fs * 0.7 * k, fs * 2.2 * k - 4, fs * 1.4 * k, BIGC)
+    if isinstance(it, tuple):
+        if it[0] == "m":
+            _, w, n, d = it
+            ww = _ww(w, fs)
+            o = _bx(x + 2, cy - fs * 0.7 * _S['bs'], ww - 4, fs * 1.4 * _S['bs'], BIGC) if w is None else _t(x + ww / 2, cy + fs * 0.45, w, fs * 1.3, fill)
+            return o + _frac(x + ww + 6 + _fw(n, d, fs) / 2, cy, n, d, fs, fill)
+        return _frac(x + _fw(it[0], it[1], fs) / 2, cy, it[0], it[1], fs, fill)
+    s = str(it)
+    if _isnum(s): return _t(x + tw(s, fs) / 2, cy + fs * 0.4, s, fs * 1.15, fill)
+    return _t(x + 4, cy + fs * 0.3, s, fs * 0.85, fill, anchor="start", weight="400")
+
+
+def _blank(items):
+    for it in items:
+        if it is None: return True
+        if isinstance(it, tuple) and None in it: return True
+    return False
+
+
+def _wr(s):
+    return s if "data-write" in s[:120] else s.replace("<svg ", '<svg data-write="1" ', 1)
+
+
+def _line(items, fs, x=0, cy=0, gap=12, fill=INK):
+    out = ""
+    for it in items:
+        out += tok(x, cy, it, fs, fill)
+        x += tw(it, fs) + gap
+    return out, x - gap
+
+
+def EQ(*items, fs=44, gap=12, bs=1.0):
+    """a number sentence with stacked fractions; None = a write-in box. bs: box size factor (bigger boxes print the
+    picture smaller, e.g. so 2 exit problems fit in half a page)."""
+    _S['bs'] = bs
+    cy = fs * 1.2 * max(1, bs) + 6
+    body, x = _line(items, fs, 8, cy, gap)
+    _S['bs'] = 1.0
+    s = svg._svg(round(x + 8), round(2 * cy), body)
+    return _wr(s) if _blank(items) else s
+
+
+def _pill(x, cy, s, fs):
+    w, h = len(s) * fs * 0.55 + 26, fs * 1.35
+    return (f'<rect x="{x:.1f}" y="{cy - h / 2:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{h / 2:.1f}" fill="#eef3f8" stroke="{INK}" stroke-width="2"/>'
+            + _t(x + w / 2, cy + fs * 0.33, s, fs * 0.9)), w
+
+
+def TF(*rows, fs=44):
+    """true / false rows: each row a list of tokens; True and False pills to circle at the right."""
+    lw = max(sum(tw(i, fs) + 12 for i in r) - 12 for r in rows)
+    rh = fs * 2.5
+    body = ""
+    for k, r in enumerate(rows):
+        cy = fs * 1.25 + k * rh
+        b, _ = _line(r, fs, 8, cy)
+        x = lw + 8 + fs * 0.8
+        p1, w1 = _pill(x, cy, "True", fs)
+        p2, _ = _pill(x + w1 + fs * 0.5, cy, "False", fs)
+        body += b + p1 + p2
+        if k: body += f'<line x1="4" y1="{cy - rh / 2:.1f}" x2="{x + w1 * 2 + fs:.1f}" y2="{cy - rh / 2:.1f}" stroke="#c9ced4" stroke-width="1.5" stroke-dasharray="6 5"/>'
+    W = lw + 8 + fs * 0.8 + 2 * (len("False") * fs * 0.55 + 26) + fs * 0.5 + 8
+    return _wr(svg._svg(round(W), round(len(rows) * rh), body))
+
+
+def MC(opts, fs=40, per=4, letters="abcd"):
+    """a) b) c) d) choices (tokens) to circle, `per` in a row."""
+    lab = fs * 1.5
+    cw = max(tw(o, fs) for o in opts) + lab + fs * 1.4
+    rh = fs * 2.7
+    body = ""
+    for i, o in enumerate(opts):
+        x, cy = 6 + (i % per) * cw, fs * 1.3 + (i // per) * rh
+        body += _t(x + 4, cy + fs * 0.35, letters[i] + ")", fs * 0.95, anchor="start") + tok(x + lab, cy, o, fs)
+    n = min(len(opts), per)
+    return _wr(svg._svg(round(12 + n * cw - fs * 1.4), round(((len(opts) - 1) // per + 1) * rh), body))
+
+
+def STORY(*lns, fs=34):
+    """a short story, one list of words / tokens per line (fractions stay stacked); None = a box to write in."""
+    rh = fs * 2.55
+    body, W = "", 0
+    for k, ln in enumerate(lns):
+        b, x = _line(ln, fs, 6, fs * 1.25 + k * rh, gap=6)
+        body += b
+        W = max(W, x)
+    s = svg._svg(round(W + 10), round(len(lns) * rh), body)
+    return _wr(s) if any(_blank(ln) for ln in lns) else s
+
+
+def SAYS(name, items, fs=36):
+    """a speech bubble: the name, then the tokens."""
+    w = sum(tw(i, fs) + 12 for i in items) - 12 + 44
+    w = max(w, len(name) * fs * 0.5 + 60)
+    h = fs * 2.6 + fs * 1.1
+    body = (f'<rect x="3" y="3" width="{w:.1f}" height="{h:.1f}" rx="18" fill="#fffdf3" stroke="{INK}" stroke-width="2.4"/>'
+            f'<path d="M 34 {h + 2:.1f} L 26 {h + 26:.1f} L 60 {h + 2:.1f}" fill="#fffdf3" stroke="{INK}" stroke-width="2.4"/>'
+            f'<line x1="36" y1="{h + 2:.1f}" x2="58" y2="{h + 2:.1f}" stroke="#fffdf3" stroke-width="4"/>'
+            + _t(22, fs * 1.0 + 4, name + ":", fs * 0.8, anchor="start"))
+    b, _ = _line(items, fs, 22, fs * 1.1 + fs * 1.3 + 8)
+    s = svg._svg(round(w + 8), round(h + 30), body + b)
+    return _wr(s) if _blank(items) else s
+
+
+def PW(whole, parts, fs=34, r=None, gap=34):
+    """part-whole model: the whole on top, the parts below; tokens, None = blank to write in."""
+    r = r or max([tw(t, fs) for t in [whole] + list(parts)] + [fs * 2.2]) / 2 + 14
+    n = len(parts)
+    W = n * 2 * r + (n - 1) * gap + 8
+    wx, wy = W / 2, 4 + r
+    py = wy + 2.6 * r
+    body = ""
+    xs = [4 + r + i * (2 * r + gap) for i in range(n)]
+    for px in xs:
+        body += f'<line x1="{wx:.1f}" y1="{wy:.1f}" x2="{px:.1f}" y2="{py:.1f}" stroke="{INK}" stroke-width="2.4"/>'
+
+    def node(cx, cy, it, fill):
+        o = f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{fill}" stroke="{INK}" stroke-width="2.6"/>'
+        o += tok(cx - tw(it, fs) / 2, cy, it, fs)
+        return o
+    body += node(wx, wy, whole, "#fff4d6")
+    for px, p in zip(xs, parts):
+        body += node(px, py, p, "#fffdf3")
+    s = svg._svg(round(W), round(py + r + 4), body)
+    return _wr(s) if _blank([whole] + list(parts)) else s
+
+
+def NL(d, lo, hi, start=None, hops=(), marks=None, w=640, fs=42, back=False, dot=True):
+    """number line from lo to hi (whole numbers), each whole cut into d equal steps.
+    start: the step (from lo) where the jumps begin; hops: [(k, color, label token or None), ...] groups of k unit jumps
+    (forward, or back when back=True); marks: {step: token} under a tick (e.g. a mixed number)."""
+    steps = d * (hi - lo)
+    x0 = 36
+    X = lambda i: x0 + w * i / steps
+    lab = any(h[2] is not None for h in hops)
+    y = (fs * 2.6 + 80 if lab else 78) if hops else 26
+    body = f'<line x1="{x0 - 16}" y1="{y}" x2="{X(steps) + 16:.1f}" y2="{y}" stroke="{INK}" stroke-width="3.2"/>'
+    for i in range(steps + 1):
+        big = i % d == 0
+        body += f'<line x1="{X(i):.1f}" y1="{y - (17 if big else 11)}" x2="{X(i):.1f}" y2="{y + (17 if big else 11)}" stroke="{INK}" stroke-width="{3 if big else 2.2}"/>'
+        if big:
+            body += _t(X(i), y + fs * 1.5 + 6, lo + i // d, fs * 1.2)
+        elif marks and i in marks:
+            body += tok(X(i) - tw(marks[i], fs * 0.8) / 2, y + fs * 1.45, marks[i], fs * 0.8, BLUE)
+    if start is not None and hops:
+        sgn = -1 if back else 1
+        at = start
+        for k, colr, lb in hops:
+            a0 = at
+            for j in range(k):
+                a, b = X(at), X(at + sgn)
+                body += f'<path d="M{a:.1f},{y - 4} Q{(a + b) / 2:.1f},{y - 62} {b:.1f},{y - 4}" fill="none" stroke="{colr}" stroke-width="4"/>'
+                at += sgn
+            body += svg.arc_head((a + b) / 2, y - 62, b, y - 4, colr, L=17, W=9)
+            if lb is not None:
+                mid = (X(a0) + X(at)) / 2
+                body += tok(mid - tw(lb, fs * 0.75) / 2, y - 62 - fs * 1.05, lb, fs * 0.8, colr)
+        if dot:
+            body += f'<circle cx="{X(start):.1f}" cy="{y}" r="8" fill="{BLUE}" stroke="{INK}" stroke-width="1.5"/>'
+    H = y + fs * 2.6 + (14 if marks else 4)
+    return svg._svg(round(X(steps) + 36), round(H), body)
+
+
+def BARS(d, parts, cols=(LBLUE, YEL, LGREEN, PINK), n=None, w=440, h=52, gap=12, cross=0, write=False):
+    """bars each cut into d equal parts, filled in order with `parts` (counts, one color each), on to the next bar
+    past a whole. n = number of bars. cross = the last `cross` shaded parts crossed out. write = students shade."""
+    total = sum(parts)
+    n = n or max(1, -(-total // d))
+    fill = []
+    for i, k in enumerate(parts):
+        fill += [cols[i % len(cols)]] * k
+    body, x0, cw = "", 6, w / d
+    for b in range(n):
+        y0 = 6 + b * (h + gap)
+        for i in range(d):
+            j = b * d + i
+            c = fill[j] if j < len(fill) and not write else "white"
+            x = x0 + i * cw
+            body += f'<rect x="{x:.1f}" y="{y0}" width="{cw:.1f}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="2.4"{NCA if not write else ""}/>'
+            if cross and total - cross <= j < total:
+                body += (f'<path d="M{x + 7:.1f},{y0 + 7} L{x + cw - 7:.1f},{y0 + h - 7} M{x + cw - 7:.1f},{y0 + 7} L{x + 7:.1f},{y0 + h - 7}" '
+                         f'stroke="{RED}" stroke-width="3.6" stroke-linecap="round"/>')
+    s = svg._svg(round(w + 2 * x0), round(12 + n * (h + gap) - gap), body)
+    return _wr(s) if write else s
+
+
+pic = lambda *s: col(*s, gap=18)
+side = lambda *s: row(*s, gap=44)   # picture and sentence side by side: a wide picture that fills a full-width cell
+NCA = ' data-cell="0"'
+
+
+def ntool(d, lo, hi, start=None, jumps=()):
+    """numberline tool set up with this problem's line and jumps (values as numbers)."""
+    t = {"k": "numberline", "from": lo, "to": hi, "den": d}
+    if start is not None:
+        t["marks"] = [round(lo + start / d, 4)]
+    if jumps:
+        t["jumps"] = [[round(a, 4), round(b, 4), ""] for a, b in jumps]
+    return t
+
+
+def fbar(d, shaded, bars=None):
+    t = {"k": "fractionbar", "den": d, "shaded": shaded}
+    if bars: t["bars"] = bars
+    return t
+
+
+def pwt(whole, parts):
+    return {"k": "partwhole", "whole": whole, "parts": parts}
+
+
+# ================================================================ the lesson
 L = dict(
     id="G3_Add_fractions_and_mixed_numbers", warm_h=30, check_h=48,
-    tools=["numberline", "grid", "counters", "dots"],
+    tools=["fractionbar", "numberline", "partwhole", "grid"],
     grade="Grade 3",
     title="Add fractions and mixed numbers",
     ican="I can add a fraction to a whole number or a mixed number.",
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 12",
-    warm_domains=["Place value", "Add", "Times", "Money"],
-    warm=[
-        dict(low=dict(q=f'<p class="big">508 = 500 + {SBOX}</p>', a="8", slide="508 = 500 + ___"),
-             high=dict(q=f'Which is greater?{choices(["6 hundreds", "58 tens"])}', a="6 hundreds (600 > 580)", slide="Which is greater: 6 hundreds or 58 tens?")),
-        dict(low=dict(q=f'<p class="big">64 + 29 = {SBOX}</p>', a="93", slide="64 + 29 = ___"),
-             high=dict(q=f'<p class="big">538 + 276 = {SBOX}</p>', a="814", slide="538 + 276 = ___")),
-        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
-             high=dict(q=f'<p class="big">7 × 7 = {SBOX}</p>', a="49", slide="7 × 7 = ___")),
-        dict(low=dict(q=f'4 dimes and 3 nickels.<p class="big">{SBOX} ¢</p>', a="55¢", slide="4 dimes and 3 nickels = ___ cents"),
-             high=dict(q=f'You have $1. You spend 65¢. What is left?<p class="big">{SBOX} ¢</p>', a="35¢", slide="You have $1. You spend 65¢. What is left? ___ cents")),
+    student_intro="In this lesson we will add a fraction to a whole number or to a mixed number.",
+    warm4=[
+        dict(q=f'Find the total.<div class="vis">{__import__("lessons").notes_svg([5, 1, 1], w=150, h=78)}</div><p class="frame">QR {BOX}</p>', a="QR 7",
+             slide="QR 5 + QR 1 + QR 1 = QR ___", strand="Money", when="last term", calc=False),
+        dict(q=calc("7 × 6 ="), a="42", slide="7 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=calc("356 + 248 ="), a="604", slide="356 + 248 = ___", strand="Add", when="last term", calc=True),
+        dict(q=f'Ali has 3 bags. Each bag has 8 dates. Ali eats 5 dates. How many dates are left?<p class="frame">{BOX} dates</p>', a="19 dates (3 × 8 = 24, 24 − 5 = 19)",
+             slide="Ali has 3 bags of 8 dates. Ali eats 5 dates. How many dates are left?", strand="Two-step problems", when="last month", calc=False),
     ],
     prereq=[
-        dict(q=f'Split it into a whole and a fraction. {pwf(M(3, 2, 5), [None, None], r=40, fs=22)}', a="3 and 2/5", slide="Split 3 2/5 into a whole and a fraction."),
-        dict(q=f'{E((2, 5), "+", (2, 5), "=", (None, 5), fs=28)}', a="4/5", slide="2/5 + 2/5 = ___"),
-        dict(q=f'Write as a mixed number. {E((7, 5), "=", M(None, None, 5), fs=28)}', a="1 2/5", slide="7/5 = ___ (as a mixed number)"),
+        dict(q=f'Complete the part-whole model.<div class="vis">{PW(M(3, 2, 5), [None, (None, None)], fs=30)}</div>', a="3 and 2 fifths",
+             slide="Split the mixed number into a whole number and a fraction."),
+        dict(q=f'Add.<div class="vis">{pic(EQ((2, 5), "+", (2, 5), fs=44), EQ("=", (None, 5), fs=44))}</div>', a="4 fifths", slide="Add the fifths."),
+        dict(q=f'Write as a mixed number.<div class="vis">{pic(EQ((7, 5), fs=44), EQ("=", M(None, None, 5), fs=44))}</div>', a="1 and 2 fifths",
+             slide="Write the improper fraction as a mixed number."),
     ],
     intro=dict(
-        vocab=[("mixed number", "a whole and a fraction"), ("partition", "split into parts"), ("improper fraction", "top bigger than bottom")],
-        svg=pic(mbar(6, 8, 3), E(M(1, 2, 6), "+", (3, 6), "=", M(1, 5, 6))),
-        rule="Keep the whole. Add only the fractions. If the fractions make a whole, regroup.",
+        vocab=[("mixed number", "a whole number and a fraction"), ("partition", "split into parts"),
+               ("improper fraction", "the numerator is equal to or greater than the denominator")],
+        svg=pic(BARS(6, [8, 3], w=380, h=44), EQ(M(1, 2, 6), "+", (3, 6), "=", M(1, 5, 6), fs=40)),
+        rule="Keep the whole number. Add only the fractions. If the fractions make a whole, regroup.",
         stem="The denominators are the same, so I add the numerators.",
     ),
     ido=[
-        dict(prompt="Add 1 + 2/5.", svg=pic(mbar(5, 5, 2), E("1", "+", (2, 5), "=", M(None, None, None))), work="", a="1 2/5",
-             notes="SAY: '1 whole is a full bar. 2 fifths more.' Point: 'The whole stays. The fraction sits next to it: 1 and 2 fifths.' Write 1 2/5."),
-        dict(prompt="Add 1 3/7 + 3/7.", svg=pic(mbar(7, 10, 3), E(M(1, 3, 7), "+", (3, 7), "=", M(None, None, 7))), work="", a="1 6/7",
-             notes="SAY: 'Keep the 1 whole. Add only the fractions: 3 sevenths + 3 sevenths = 6 sevenths.' Shade 3 more on the second bar. Write 1 6/7. ASK: 'Did the whole change?' (No.)"),
-        dict(wide=True, prompt="Add 2 6/8 + 5/8. Start on 2 6/8 and jump forward.",
-             svg=row(fnl(8, 2, lo=2, start=6, jump=5, w=460, fs=24, marks={6: M(2, 6, 8)}), E(M(2, 6, 8), "+", (5, 8), "=", M(None, None, 8), fs=34), gap=20),
-             work=f'<p class="frame">I can partition 5/8 into 2/8 and 3/8.</p>', a="3 3/8",
-             notes="THINK ALOUD: 'Start on 2 6/8. 2 more eighths make 3 whole. I partition 5/8 into 2/8 and 3/8.' Jump to 3, then 3 more eighths: 3 3/8. SAY: 'I can partition 5/8 into 2/8 and 3/8.'"),
+        dict(prompt="Add a whole number and a fraction.", svg=pic(BARS(5, [5, 2]), EQ(1, "+", (2, 5), "=", M(None, None, None))), work="",
+             a="1 and 2 fifths"),
+        dict(prompt="Add. Keep the whole. Add the sevenths.", svg=pic(BARS(7, [10, 3]), EQ(M(1, 3, 7), "+", (3, 7), "=", M(None, None, 7))), work="",
+             a="1 and 6 sevenths"),
+        dict(wide=True, prompt="Start on the mixed number. Partition the fraction. Jump to the next whole, then jump again.",
+             svg=side(NL(8, 2, 4, start=6, hops=[(2, ORANGE, (2, 8)), (3, GREEN, (3, 8))], marks={6: M(2, 6, 8)}, w=560),
+                      EQ(M(2, 6, 8), "+", (5, 8), "=", M(None, None, 8))), work="",
+             a="3 and 3 eighths (5 eighths = 2 eighths + 3 eighths)"),
     ],
     wedo=[
-        dict(prompt="Add 3 3/8 + 2/8.", svg=pic(mbar(8, 27, 2, h=30), E(M(3, 3, 8), "+", (2, 8), "=", M(None, None, 8), fs=30)), work="", a="3 5/8",
-             notes="ASK: 'How many whole bars?' (3). 'Keep them. Add the eighths: 3 + 2 = 5.' Partners say: 'The denominators are the same, so I add the numerators.'"),
-        dict(prompt="Add 1 1/5 + 3/5.", svg=pic(mbar(5, 6, 3), E(M(1, 1, 5), "+", (3, 5), "=", M(None, None, 5))), work="", a="1 4/5",
-             notes="Cold call: 'What stays the same?' (the 1 whole). 'What do we add?' (1/5 + 3/5 = 4/5)."),
-        dict(wide=True, prompt="Add 1 4/7 + 6/7. Partition 6/7 to jump to the next whole.",
-             svg=row(fnl(7, 2, lo=1, start=4, jump=6, w=460, fs=24, marks={4: M(1, 4, 7)}), E(M(1, 4, 7), "+", (6, 7), "=", M(None, None, 7), fs=34), gap=20),
-             work=f'<p class="frame">I can partition 6/7 into {BOX} and {BOX}.</p>', a="Partition 6/7 into 3/7 and 3/7. 1 4/7 + 6/7 = 2 3/7",
-             notes="ASK: 'How many sevenths from 1 4/7 to 2?' (3). 'So partition 6/7 into 3/7 and 3/7.' Jump 3 to 2, then 3 more: 2 3/7."),
-        dict(prompt="Whitney says 1 4/9 + 2/9 = 7/9. Is Whitney correct?", svg=says("Whitney", [M(1, 4, 9), "+", (2, 9), "=", (7, 9)], w=300, fs=30),
-             work=yes_no() + f'<p class="frame">1 4/9 + 2/9 = {BOX}</p>', a="No. 1 4/9 + 2/9 = 1 6/9. Whitney added the whole to the numerator.",
-             notes="ASK: 'What does the 1 mean in 1 4/9?' (1 whole, not 1 ninth). SAY: 'Keep the whole. Add only the fractions: 1 6/9.'"),
+        dict(prompt="Add. Keep the 3 wholes.", wide=True, svg=side(BARS(8, [27, 2], w=360, h=36, gap=8), EQ(M(3, 3, 8), "+", (2, 8), "=", M(None, None, 8))), work="",
+             a="3 and 5 eighths"),
+        dict(prompt="Find the total. Circle the answer.",
+             wide=True, svg=side(EQ(M(1, 1, 5), "+", (3, 5), "=", "?"), MC([M(1, 4, 5), (4, 5), M(1, 4, 10), M(2, 4, 5)], per=2)), work="",
+             a="a) 1 and 4 fifths"),
+        dict(wide=True, prompt="Partition the fraction to jump to the next whole. Complete.",
+             svg=side(NL(7, 1, 3, start=4, hops=[(3, ORANGE, (None, 7)), (3, GREEN, (None, 7))], marks={4: M(1, 4, 7)}, w=560),
+                      EQ(M(1, 4, 7), "+", (6, 7), "=", M(None, None, 7))), work="",
+             a="Partition 6 sevenths into 3 sevenths and 3 sevenths. The total is 2 and 3 sevenths."),
+        dict(prompt="Whitney adds. Is Whitney right? Explain why.",
+             svg=side(SAYS("Whitney", [M(1, 4, 9), "+", (2, 9), "=", (7, 9)]), EQ(M(1, 4, 9), "+", (2, 9), "=", M(None, None, 9), fs=40)),
+             work=yes_no() + fr("Whitney is not right because") + lines(1),
+             a="No. The total is 1 and 6 ninths. Whitney added the whole number 1 to the numerator. The 1 is 1 whole, not 1 ninth."),
     ],
     youdo=[
-        dict(stars=1, prompt="Add 1 1/8 + 5/8.", svg=pic(mbar(8, 9, 5), E(M(1, 1, 8), "+", (5, 8), "=", M(None, None, 8))), work="", a="1 6/8"),
-        dict(stars=1, prompt="Add 1 2/5 + 2/5.", svg=pic(mbar(5, 7, 2), E(M(1, 2, 5), "+", (2, 5), "=", M(None, None, 5))), work="", a="1 4/5"),
-        dict(stars=1, prompt="Add 2 + 3/4.", svg=pic(mbar(4, 8, 3, h=32), E("2", "+", (3, 4), "=", M(None, None, None))), work="", a="2 3/4"),
-        dict(stars=2, prompt="Shade the bars. Add 2 4/8 + 3/8.", svg=pic(cbar(8, [], n=3, h=32, w=340, gap=10, write=True), E(M(2, 4, 8), "+", (3, 8), "=", M(None, None, 8), fs=30)),
-             work="", a="2 7/8"),
-        dict(stars=2, prompt="Start on 1 7/9. Jump forward 5/9.", svg=pic(fnl(9, 2, lo=1, start=7, jump=5, w=480, fs=24, marks={7: M(1, 7, 9)}), E(M(1, 7, 9), "+", (5, 9), "=", M(None, None, 9), fs=30)),
-             work="", a="2 3/9"),
-        dict(stars=2, prompt="Add 4 3/6 + 5/6.", svg=E(M(4, 3, 6), "+", (5, 6), "=", M(None, None, 6)), work=f'<p class="frame">3/6 + 5/6 = {SBOX}/6</p>', a="5 2/6 (3/6 + 5/6 = 8/6 = 1 2/6)"),
-        dict(stars=3, prompt="Tiny says 5 7/10 + 6/10 = 5 13/10. How can Tiny's answer be improved?", svg=says("Tiny", [M(5, 7, 10), "+", (6, 10), "=", M(5, 13, 10)], w=360, fs=28),
-             work=f'<p class="frame">13/10 = 1 {SBOX}/10, so the answer is {BOX}</p>', a="13/10 = 1 3/10, so 6 3/10"),
-        dict(stars=3, prompt="Complete.", svg=E("box", "=", M(2, 5, 8), "+", (7, 8)), work="", a="3 4/8"),
+        dict(stars=1, wide=True, prompt="Add. Keep the whole.", svg=side(BARS(8, [9, 5], w=360, h=44), EQ(M(1, 1, 8), "+", (5, 8), "=", M(None, None, 8))), work="",
+             a="1 and 6 eighths"),
+        dict(stars=1, prompt="Add a whole number and a fraction.", svg=pic(BARS(4, [8, 3], w=360, h=34), EQ(2, "+", (3, 4), "=", M(None, None, None))), work="",
+             a="2 and 3 fourths"),
+        dict(stars=1, prompt="Circle True or False for each one.",
+             svg=TF([M(1, 2, 5), "+", (2, 5), "=", M(1, 4, 5)], [3, "+", (1, 6), "=", (4, 6)], [M(2, 1, 3), "+", (1, 3), "=", M(2, 2, 3)]), work="",
+             a="True. False (3 + 1 sixth = 3 and 1 sixth). True."),
+        dict(stars=2, prompt="Shade the bars. Then add.", svg=pic(BARS(8, [], n=3, h=40, write=True), EQ(M(2, 4, 8), "+", (3, 8), "=", M(None, None, 8))), work="",
+             a="2 and 7 eighths"),
+        dict(stars=2, prompt="Start on the mixed number. Jump to 2 first. Write the 2 jumps. Then add.",
+             svg=side(NL(9, 1, 3, start=7, hops=[(2, ORANGE, (None, 9)), (3, GREEN, (None, 9))], marks={7: M(1, 7, 9)}, w=560),
+                      EQ(M(1, 7, 9), "+", (5, 9), "=", M(None, None, 9))), work="",
+             a="2 and 3 ninths (5 ninths = 2 ninths + 3 ninths)"),
+        dict(stars=2, prompt="Find the total. Circle the answer.",
+             svg=pic(EQ(M(4, 3, 6), "+", (5, 6), "=", "?"), MC([M(4, 8, 12), M(5, 2, 6), M(4, 2, 6), (12, 6)], per=2)), work="",
+             a="b) 5 and 2 sixths (8 sixths = 1 and 2 sixths)"),
+        dict(stars=3, prompt="Tiny's answer is not finished. Explain why. Write a better answer.",
+             svg=side(SAYS("Tiny", [M(5, 7, 10), "+", (6, 10), "=", M(5, 13, 10)]), EQ(M(5, 13, 10), "=", M(None, None, 10), fs=40)),
+             work=fr("13 tenths is more than 1 whole because") + lines(1),
+             a="6 and 3 tenths. 13 tenths is more than 1 whole: 10 tenths make 1 whole, so 13 tenths = 1 and 3 tenths, and 5 + 1 and 3 tenths = 6 and 3 tenths."),
+        dict(stars=3, wide=True, work=True, multistep=True, prompt="Sara walks on 3 days. Find how far she walks in all.",
+             svg=STORY(["Sunday:", M(1, 2, 6), "km"], ["Monday:", (3, 6), "km"], ["Tuesday:", (4, 6), "km"], ["In all:", None, "km"]),
+             a="2 and 3 sixths km (2 sixths + 3 sixths + 4 sixths = 9 sixths = 1 and 3 sixths; 1 + 1 and 3 sixths = 2 and 3 sixths)"),
     ],
     exit=[
-        dict(wide=True, prompt="Add 2 3/10 + 6/10.", svg=E(M(2, 3, 10), "+", (6, 10), "=", M(None, None, 10)), work="", a="2 9/10"),
-        dict(wide=True, prompt="Add 1 4/5 + 3/5. Use the number line.", svg=pic(fnl(5, 2, lo=1, w=400, fs=24), E(M(1, 4, 5), "+", (3, 5), "=", M(None, None, 5), fs=30)), work="", a="2 2/5"),
+        dict(prompt="Add. Keep the whole.", svg=EQ(M(2, 3, 10), "+", (6, 10), "=", M(None, None, 10), bs=1.3), work="", a="2 and 9 tenths"),
+        dict(prompt="Add. Make a whole first.", svg=EQ(M(1, 4, 5), "+", (3, 5), "=", M(None, None, 5), bs=1.3),
+             work="", a="2 and 2 fifths"),
     ],
 )
 
@@ -93,141 +400,181 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 12 · Add fractions and mixed numbers"
 L["guide_url"] = "https://drive.google.com/file/d/19pln5eqxK4t_64RPTIPhkbEtzzDyA2RL/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>To add a fraction to a whole or mixed number, keep the whole and add only the fractions (same denominator); when the fractions cross a whole, regroup: “If the denominators are the same, to add the fractions I add the numerators.”</p>
-<div class="dnm"><b>Do not miss:</b> in 1 3/7 the 1 is a whole, not part of the fraction. Do not leave 1 6/5: regroup to 2 1/5.</div>
-<h4>Key model</h4><p>Bar model (one bar per whole) and a number line that starts on the mixed number (best for crossing a whole).</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>To add a fraction to a whole number or a mixed number, keep the whole and add only the fractions (same denominator); when the fractions make a whole, regroup: “The denominators are the same, so I add the numerators.”</p>
+<div class="dnm"><b>Do not miss:</b> in 1 and 3 sevenths the 1 is 1 whole, not part of the fraction. Do not leave 1 and 6 fifths: 6 fifths is 1 whole and 1 fifth, so the total is 2 and 1 fifth.</div>
+<h4>Key model</h4><p>Bars (one bar for each whole) and a number line that starts on the mixed number (best for crossing a whole).</p>
 <h4>Avoid</h4><p>Subtracting fractions and different denominators. They come later.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add, times, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Partition a mixed number: 3 2/5 = 3 and 2/5.</li><li>Add same-denominator fractions: 2/5 + 2/5 = 4/5.</li><li>Improper to mixed: 7/5 = 1 2/5.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot partition a mixed number (3 2/5 → 3 + 2/5), stop and run the WR TA pre-teach first. Every method here depends on it.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole and a fraction</li><li><b>partition</b> = split into parts</li><li><b>improper fraction</b> = top bigger than bottom</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Partition a mixed number: 3 and 2 fifths = 3 + 2 fifths.</li><li>Add fractions with the same denominator: 2 fifths + 2 fifths = 4 fifths.</li><li>Improper fraction to mixed number: 7 fifths = 1 and 2 fifths.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot partition a mixed number into a whole number and a fraction, stop and run the WR TA pre-teach first. Every method here depends on it.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>partition</b> = split into parts</li><li><b>improper fraction</b> = the numerator is equal to or greater than the denominator</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Why does that matter?”</li><li>“Keep the whole number. Now add only the fractions.”</li><li>“Start on the mixed number, then jump forward.”</li><li>“Do you have an improper fraction? Write it as a mixed number.”</li></ul>
-<h4>Routine</h4><p>Read, model, say the structure, solve, justify. Say “one and three sevenths”, not “one three sevenths”.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Add a fraction to a whole (1 + 2/5).</li><li>Add a fraction to a mixed number without crossing (bar model).</li><li>Cross a whole on a number line: start on the mixed number; partition the fraction to make the next whole.</li></ol>
-<h4>Watch for</h4><ul><li><b>Adding the whole to the numerator (1 3/10 + 1/10 = 4/10):</b> “The 1 is a whole, not a tenth.”</li><li><b>Counting forward from 0:</b> “Start on 2 6/8, then jump.”</li></ul>""",
+<h4>Routine</h4><p>Read, model, say the structure, solve, explain. Say “one and three sevenths”, not “one three sevenths”.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Add a fraction to a whole number (1 + 2 fifths).</li><li>Add a fraction to a mixed number without crossing a whole (bars).</li><li>Cross a whole on a number line: start on the mixed number; partition the fraction to make the next whole.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adding the whole number to the numerator:</b> “The 1 is 1 whole, not 1 tenth.”</li><li><b>Counting forward from 0:</b> “Start on the mixed number, then jump.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “Keep the whole”; partner B adds the fractions; swap.</p>
-<h4>Watch for</h4><ul><li><b>Leaving 1 6/5:</b> “6/5 is more than one whole: 6/5 = 1 1/5.”</li><li><b>Adding denominators:</b> “The parts are still fifths.”</li></ul>
-<h4>If stuck</h4><p>Forced choice: “Does the whole change: yes or no?” Then simpler numbers.</p>""",
+<h4>Watch for</h4><ul><li><b>Leaving an improper fraction:</b> “6 fifths is more than 1 whole: 1 and 1 fifth.”</li><li><b>Adding the denominators:</b> “The parts are still fifths.”</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Does the whole change: yes or no?” Then smaller numbers.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a number line on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: fraction + whole, then fraction + mixed number without crossing. Leave the number line crossing and ★★★ reasoning until that is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/10 + 6/10 = 2 9/10. Shows: adding to a mixed number, no crossing.</li><li>1 4/5 + 3/5 = 2 2/5. Shows: crossing a whole and converting the improper part.</li></ul>
-<h4>Show call</h4><p>Whitney's 1 2/5 + 1/5 = 4/5. “What mistake has Whitney made?” (Whitney added the whole to the numerator; 1 3/5.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4), multiple choice (★★ 5 and We Do 2), a 2-step word problem with a working grid (★★★ 7).</p>
+<h4>Skip if overloaded</h4><p>Protect: fraction + whole number, then fraction + mixed number without crossing a whole. Leave the number line crossing and ★★★ until that is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 and 4 fifths + 3 fifths = 2 and 2 fifths. Shows: crossing a whole and regrouping.</li><li>2 and 3 tenths + 6 tenths = 2 and 9 tenths. Shows: adding to a mixed number, no crossing (on the Extra Practice sheet when the exit does not fit in half a page).</li></ul>
+<h4>Show call</h4><p>Whitney: 1 and 2 fifths + 1 fifth = 4 fifths. “What mistake has Whitney made?” (Whitney added the whole number to the numerator; the total is 1 and 3 fifths.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real dimes and nickels for the money row.")
-L["learn_guide"] = _gd(point="Keep the whole; add only the fractions; regroup when the fractions make a whole.", ell="Pre-teach 3 words only: mixed number, partition, improper fraction. Say “one and two sixths”.",
+warm_text(L, "money (last term), multiply facts (fluency), column addition (last term), a 2-step problem (last month)")
+L["warm_guide"] = warm_guide("Play QR notes for box 1; a multiplication chart for box 2; grid paper for box 3; 3 cups of 8 counters for box 4.")
+L["learn_guide"] = _gd(intro="In this lesson we will add a fraction to a whole number or to a mixed number.",
+                       point="Keep the whole; add only the fractions; regroup when the fractions make a whole. The denominator names the size of the parts, so it stays the same.",
+                       ell="Pre-teach 3 words only: mixed number, partition, improper fraction. Say “one and two sixths”: stress the word “and”.",
                        student="“The denominators are the same, so I add the numerators.” · “I can partition ___ into ___ and ___.”",
-                       tier2="Model before procedure: lay fraction strips so students see the whole stay and the fractions combine.")
+                       tier2="Model before procedure: lay fraction strips so students see the whole stay and the fractions join. Keep the strips out all lesson.")
+
 for p, g in zip(L["prereq"], [
-    _gd(point="A mixed number is a whole and a fraction.", say="“Split 3 2/5 into a whole and a fraction.”",
-        ell="Point to the 3 and say “whole”, point to 2/5 and say “fraction”. Frame: “3 2/5 is 3 and 2/5.”",
-        tier2="Give 3 whole fraction strips and 2 fifth pieces; students push the wholes to one side and the fifths to the other.",
-        watch="Writing 3 and 5, or 32 and 5. Response: “The whole is the big number. The fraction keeps its top and bottom.”",
+    _gd(point="A mixed number is a whole number and a fraction: 3 and 2 fifths is 3 wholes and 2 fifths more.", say="“Split it into the whole number and the fraction.”",
+        ell="Point to the 3 and say “whole number”; point to the fraction and say “fraction”. Frame: “3 and 2 fifths is 3 and ___.”",
+        tier2="Give 3 whole strips and 2 fifth pieces; students push the wholes to one side and the fifths to the other.",
+        watch="Writing 3 and 5. Response: “The whole number is 3. The fraction keeps its numerator and its denominator: 2 fifths.”",
         stuck="Gate: run the TA pre-teach part-whole model before the lesson."),
-    _gd(point="Add same-denominator fractions (Step 11).", say="“Which number stays the same?”",
-        ell="Pre-teach “numerator” (top) and “denominator” (bottom) with a point. Frame: “2 fifths + 2 fifths = 4 fifths.”",
-        tier2="Shade 2 then 2 more on one fifths strip and count the shaded parts.",
-        watch="Writing 4/10 (adding the denominators). Response: “The parts are still fifths. Only count how many.”"),
-    _gd(point="Improper to mixed: 7/5 = 1 2/5.", say="“5 fifths make 1 whole. 2 fifths more.”",
-        ell="Teach the gesture: hands round a circle for “1 whole”. Frame: “7 fifths is 1 whole and 2 fifths.”",
-        tier2="Count fifths on a number line past 1, or fill one fifths strip and put the extra 2 on a second strip.",
-        watch="Writing 1 7/5 or 2/5. Response: “Take 5 fifths out to make the whole. What is left?”"),
+    _gd(point="Same-size parts: add how many parts. 2 fifths + 2 fifths = 4 fifths, because the parts are still fifths.", say="“Which number stays the same? Why?”",
+        ell="Pre-teach numerator (how many parts) and denominator (parts in 1 whole) with a point. Frame: “2 fifths + 2 fifths = ___ fifths.”",
+        tier2="Shade 2, then 2 more, on one fifths strip and count the shaded parts.",
+        watch="Writing 4 tenths (adding the denominators). Response: “The parts are still fifths. Only count how many.”"),
+    _gd(point="5 fifths make 1 whole, so 7 fifths = 1 and 2 fifths.", say="“How many fifths make 1 whole? What is left?”",
+        ell="Gesture: hands round a circle for “1 whole”. Frame: “7 fifths is 1 whole and ___ fifths.”",
+        tier2="Fill one fifths strip with 5 pieces, put the extra 2 on a second strip.",
+        watch="Writing 1 and 7 fifths. Response: “Take 5 fifths out to make the whole. What is left?”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Fraction + whole: the fraction sits next to the whole.", say="“1 whole and 2 fifths.”",
-        ell="Say “1 and 2 fifths”, students echo twice. Stress the word “and”.",
-        tier2="Hold up one full strip and 2 fifth pieces; place them side by side, do not stack them.",
-        watch="Writing 3/5 (adding 1 to the numerator). Response: “The 1 is a whole bar, not a fifth.”"),
-    _gd(point="Fraction + mixed number, no crossing: keep the whole.", say="“Keep the 1. Add the sevenths.”", student="“1 3/7 + 3/7 = 1 6/7.”",
+    _gd(point="Whole number + fraction: the fraction sits next to the whole. 1 + 2 fifths = 1 and 2 fifths, because the full bar is 1 whole.",
+        say="“1 whole bar and 2 fifths more: 1 and 2 fifths.”", steps="1. Point to the full bar: 1. 2. Point to the 2 yellow fifths. 3. Write 1, then 2 over 5.",
+        ell="Say “1 and 2 fifths”; students echo twice. Stress the word “and”.",
+        tier2="Hold up one full strip and 2 fifth pieces; place them side by side, not on top of each other.",
+        watch="Writing 3 fifths (adding 1 to the numerator). Response: “The 1 is a whole bar, not a fifth.”"),
+    _gd(point="Keep the whole; add the sevenths: 3 sevenths + 3 sevenths = 6 sevenths. The full bar did not change, so the 1 stays.",
+        say="“Keep the 1. Add the sevenths.”", student="“1 and 3 sevenths + 3 sevenths = 1 and 6 sevenths.”",
+        steps="1. Keep the whole: write 1. 2. Add the numerators: 3 + 3 = 6. 3. Keep sevenths. 4. Write 1 and 6 sevenths.",
         ell="Point to the whole bar: “keep”; point to the sevenths: “add”. Choral: “Keep the whole. Add the fractions.”",
         tier2="Cover the whole bar with a card so only the sevenths show; add 3 + 3, then uncover the whole.",
-        watch="Writing 4/7 or 1 6/14. Response: “Did the whole change? Are the parts still sevenths?”"),
-    _gd(point="Crossing a whole: start on the mixed number; partition the fraction.", say="“2 more eighths make 3. Then 3 more.”", student="“I can partition 5/8 into 2/8 and 3/8.”",
+        watch="Writing 4 sevenths or 6 fourteenths. Response: “Did the whole change? Are the parts still sevenths?”"),
+    _gd(point="Crossing a whole: start on 2 and 6 eighths. 2 more eighths make 3, so partition 5 eighths into 2 eighths and 3 eighths: 3 and 3 eighths.",
+        say="“2 more eighths make 3. Then 3 more.”", student="“I can partition 5 eighths into 2 eighths and 3 eighths.”",
+        steps="1. Put a finger on 2 and 6 eighths. 2. Jump 2 eighths to 3 (orange). 3. Jump the last 3 eighths (green). 4. Write 3 and 3 eighths.",
         ell="Pre-teach “partition” with a hand chop: split 5 eighths into two jumps. Students repeat the stem.",
         tier2="Keep the number line visible; jump with a finger and say each eighth aloud.",
-        watch="Leaving 2 11/8. Response: “11 eighths is more than 1 whole. Make the next whole first.”"),
+        watch="Leaving 2 and 11 eighths. Response: “11 eighths is more than 1 whole. Make the next whole first.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Keep the 3 wholes; add the eighths.", say="“How many whole bars? Keep them.”",
+    _gd(point="Keep the 3 wholes; add the eighths: 3 + 2 = 5. 3 and 5 eighths.", say="“How many whole bars? Keep them.”",
         ell="Partners say the stem together: “The denominators are the same, so I add the numerators.”",
         tier2="Cover the 3 full bars; students count only the colored eighths on the last bar.",
-        watch="Adding 3 to the numerator (8/8). Response: “The 3 is 3 whole bars. Keep them.”"),
-    _gd(point="Keep the whole; add the fifths.", say="“What stays the same?”",
-        ell="Frame: “The ___ stays the same. I add ___ fifths and ___ fifths.” Cold call, then choral.",
-        tier2="Forced choice: “Does the whole change: yes or no?” Then count 1 fifth + 3 fifths on the bar.",
-        watch="Writing 4/5 (dropping the whole). Response: “Where did the 1 whole go? Write it first.”"),
-    _gd(point="Partition 6/7 into 3/7 and 3/7 to reach 2.", say="“How many sevenths to get to 2?”",
-        ell="Frame on the board: “I can partition 6/7 into ___ and ___.” Partners rehearse it before writing.",
-        tier2="Use the bars: fill the second bar first, then put the leftover sevenths on the next bar.",
+        watch="Adding 3 to the numerator (8 eighths). Response: “The 3 is 3 whole bars. Keep them.”"),
+    _gd(point="Multiple choice: keep the 1, add 1 fifth + 3 fifths = 4 fifths, so 1 and 4 fifths (a).", say="“Which choice kept the whole and the fifths?”",
+        ell="Read the 4 choices aloud. Frame: “The answer is ___ because I kept the ___.”",
+        tier2="Cross out the choices that lost the whole (b) or changed the denominator (c) first.",
+        watch="Circling c (adding the denominators) or b (losing the whole). Response: “Are the parts still fifths? Where is the 1 whole?”"),
+    _gd(point="1 and 4 sevenths needs 3 sevenths to reach 2, so partition 6 sevenths into 3 sevenths and 3 sevenths: 2 and 3 sevenths.",
+        say="“How many sevenths to get to 2?”", steps="1. Count the jumps from 1 and 4 sevenths to 2: 3. 2. 6 sevenths = 3 sevenths + 3 sevenths. 3. Write 3 sevenths over each jump. 4. Jump 3 more past 2: 2 and 3 sevenths.",
+        ell="Frame on the board: “I can partition 6 sevenths into ___ and ___.” Partners say it before writing.",
+        tier2="Use bars: fill the second bar first, then put the sevenths that are left on the next bar.",
         watch="One big jump that miscounts across the whole. Response: “Stop at 2 first. How many jumps are left?”",
         stuck="Use the bars: fill the second bar first."),
-    _gd(point="Spot the error: the whole was added to the numerator.", student="“Whitney is wrong. The 1 is a whole. 1 4/9 + 2/9 = 1 6/9.”",
-        ell="Pre-teach “correct” and “wrong” with thumbs up and down. Frame: “Whitney is ___ because ___.”",
-        tier2="Build 1 4/9 with strips, add 2 ninths, and compare with Whitney's 7/9.",
-        watch="Agreeing with Whitney. Response: “What does the 1 mean in 1 4/9? Is it 1 ninth or 1 whole?”",
-        reveals="Understands the whole in a mixed number."),
+    _gd(point="Explain why: Whitney added the whole number to the numerator. The 1 is 1 whole, so the total is 1 and 6 ninths.",
+        student="“Whitney is not right because the 1 is 1 whole, not 1 ninth.”",
+        ell="Pre-teach “right” and “not right” with thumbs up and down. Frame: “Whitney is not right because ___.”",
+        tier2="Build 1 and 4 ninths with strips, add 2 ninths, and compare with Whitney's 7 ninths.",
+        watch="Agreeing with Whitney. Response: “What does the 1 mean? Is it 1 ninth or 1 whole?”",
+        reveals="Understands the whole number in a mixed number."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="Bars: keep the whole, add the eighths.",
-        steps="1. “Keep the whole”: write 1. 2. Add the numerators: 1 + 5. 3. Keep the denominator 8. 4. Write 1 6/8.",
+    _gd(point="★ Keep the whole, add the eighths: 1 + 5 = 6, so 1 and 6 eighths. The blue bar is the whole: it does not change.",
+        steps="1. Keep the whole: write 1. 2. Add the numerators: 1 + 5 = 6. 3. Keep the denominator 8. 4. Write 1 and 6 eighths.",
         tell="“Look at the blue whole bar. It stays. Only add the eighths.”",
-        ell="Point to “whole” and “eighths” on the bar. Frame: “1 and ___ eighths.”",
-        tier2="Count the yellow parts onto the blue.",
-        watch="Writing 6/8 and losing the whole. Response: “Is the full bar still there? Write the 1.”"),
-    _gd(point="Bars: keep the whole, add the fifths.",
-        steps="1. “Keep the whole”: write 1. 2. Add 2 + 2 = 4. 3. Keep fifths. 4. Write 1 4/5.",
-        tell="“Same as before: keep the whole, add the fifths. Check the bottom number stays 5.”",
-        ell="Partner whisper: “1 and 4 fifths.” Then write.",
-        tier2="Cover the whole bar and count only the fifths that are shaded.",
-        watch="Writing 1 4/10. Response: “The parts are still fifths. Keep the 5.”"),
-    _gd(point="Whole + fraction.",
-        steps="1. Write the whole: 2. 2. Write the fraction next to it: 3/4. 3. Read it: “2 and 3 quarters.”",
-        tell="“There is nothing to add to the 2. Just put the fraction next to it.”",
-        ell="Say “2 and 3 quarters” together; point to “and” in the answer.",
-        tier2="Two full quarter strips and 3 quarter pieces on the table; say it as you place them.",
-        watch="Writing 5/4 or 2/4. Response: “The 2 is 2 whole bars. Keep it as a whole.”"),
-    _gd(point="★★ Shade 2 4/8, then 3/8 more.",
+        ell="Point to “whole” and “eighths” on the bars. Frame: “1 and ___ eighths.”",
+        tier2="Count the yellow parts on from the blue ones.",
+        watch="Writing 6 eighths and losing the whole. Response: “Is the full bar still there? Write the 1.”"),
+    _gd(point="★ Whole number + fraction: 2 + 3 fourths = 2 and 3 fourths. Nothing joins the 2; the fraction sits next to it.",
+        steps="1. Write the whole number: 2. 2. Write the fraction next to it: 3 over 4. 3. Read it: “2 and 3 fourths.”",
+        tell="“There is nothing to add to the 2. Write the fraction next to it.”",
+        ell="Say “2 and 3 fourths” together; point to the word “and”.",
+        tier2="2 full fourths strips and 3 fourth pieces on the table; say it as you place them.",
+        watch="Writing 5 fourths or 2 fourths. Response: “The 2 is 2 whole bars. Keep it as a whole number.”"),
+    _gd(point="★ True or false: check each total. Row 2 is false: 3 + 1 sixth = 3 and 1 sixth, not 4 sixths.",
+        steps="1. Read one row. 2. Keep the whole; add the fractions. 3. Same as the right side: circle True. 4. Not the same: circle False.",
+        tell="“Check every row. Look out for a whole number added to the numerator.”",
+        ell="Teach True = right, False = not right. Frame: “It is false because ___.”",
+        tier2="Cover two rows with a card; check one row at a time with strips.",
+        watch="Circling True for row 2. Response: “Is 3 a numerator or 3 wholes? 3 wholes and 1 sixth.”"),
+    _gd(point="★★ Shade 2 whole bars, then 4 eighths, then 3 more: 2 and 7 eighths. Shading shows why the whole number stays.",
         steps="1. Shade 2 full bars. 2. Shade 4 eighths on the third bar. 3. Shade 3 more eighths. 4. Count: 2 and 7 eighths.",
         tell="“A whole bar is all 8 parts. Shade 2 whole bars first.”",
         ell="Point to “shade” and do the coloring gesture. Frame: “I shaded ___ bars and ___ eighths.”",
-        tier2="Shade 2 full bars first.",
-        watch="Shading 4 parts per bar. Response: “2 means 2 whole bars. Color every part of them.”"),
-    _gd(point="★★ Number line across a whole: 2 3/9.",
-        steps="1. Put a finger on 1 7/9. 2. Jump 2 ninths to 2. 3. Jump the last 3 ninths. 4. Write 2 3/9.",
-        tell="“Start on 1 7/9, not 0. Stop at 2, then keep jumping.”",
-        ell="Frame: “I can partition 5/9 into 2/9 and 3/9.” Rehearse with a partner first.",
-        tier2="Draw each jump as an arc and count the arcs out loud; stop at 5.",
-        watch="Starting at 0. Response: “Put your finger on 1 7/9 first. Jump from there.”", reveals="Starts on the mixed number and regroups."),
-    _gd(point="★★ 3/6 + 5/6 = 8/6 = 1 2/6, so 5 2/6.",
-        steps="1. “Keep the whole”: 4. 2. Add the fractions: 3/6 + 5/6 = 8/6. 3. 6/6 is 1 whole: 8/6 = 1 2/6. 4. 4 + 1 2/6 = 5 2/6.",
-        tell="“Watch out: your fraction may be more than 1 whole. Change it and add the whole on.”",
-        ell="Teach “more than 1 whole”: top bigger than bottom. Frame: “8/6 is 1 whole and ___ sixths.”",
+        tier2="Shade the 2 full bars with the student first.",
+        watch="Shading 4 parts in each bar. Response: “2 means 2 whole bars. Color every part of them.”"),
+    _gd(point="★★★ Jump to 2 first: 1 and 7 ninths needs 2 ninths. Partition 5 ninths into 2 ninths and 3 ninths: 2 and 3 ninths.",
+        steps="1. Put a finger on 1 and 7 ninths. 2. Jump 2 ninths to 2. 3. Jump the last 3 ninths. 4. Write 2 ninths and 3 ninths over the jumps. 5. Write 2 and 3 ninths.",
+        tell="“Start on 1 and 7 ninths, not on 1. Stop at 2, then keep jumping.”",
+        ell="Frame: “I can partition 5 ninths into ___ and ___.” Say it to a partner first.",
+        tier2="Draw each jump as an arc and count the arcs aloud; stop at 5.",
+        watch="Starting at 0 or at 1. Response: “Put your finger on 1 and 7 ninths first. Jump from there.”", reveals="Starts on the mixed number and regroups."),
+    _gd(point="★★ Multiple choice: 3 sixths + 5 sixths = 8 sixths = 1 and 2 sixths, so 4 + 1 and 2 sixths = 5 and 2 sixths (b).",
+        steps="1. Keep the 4. 2. Add the sixths: 8 sixths. 3. 6 sixths make 1 whole: 8 sixths = 1 and 2 sixths. 4. Add the whole to the 4: circle b.",
+        tell="“Look out: the fractions make more than 1 whole. Add that whole to the 4.”",
+        ell="Read the 4 choices aloud. Frame: “8 sixths is 1 whole and ___ sixths.”",
         tier2="Two sixths strips: fill the first with 6 sixths, put the extra 2 on the second.",
-        watch="Leaving 4 8/6. Response: “Is 8/6 more than 1 whole? Make the whole and add it to the 4.”", reveals="Converts the improper part."),
-    _gd(point="★★★ Improve Tiny's answer: 5 13/10 = 6 3/10.", student="“13 tenths is 1 whole and 3 tenths.”",
-        steps="1. Look at 13/10. 2. “10 tenths make 1 whole.” 3. 13/10 = 1 3/10. 4. 5 + 1 3/10 = 6 3/10.",
-        tell="“Tiny's answer is not wrong, but the fraction is too big. Make a whole out of it.”",
-        ell="Pre-teach “improve”: make it better. Frame: “Tiny can write ___ because 13/10 = ___.”",
+        watch="Circling a (adding the denominators) or c (losing the new whole). Response: “Did 8 sixths make a whole? Where did it go?”",
+        reveals="Regroups the improper part."),
+    _gd(point="★★ Explain why: 13 tenths is more than 1 whole. 10 tenths make 1 whole, so 13 tenths = 1 and 3 tenths, and the answer is 6 and 3 tenths.",
+        student="“13 tenths is more than 1 whole because 10 tenths make 1 whole.”",
+        steps="1. Look at 13 tenths. 2. 10 tenths make 1 whole. 3. 13 tenths = 1 and 3 tenths. 4. 5 + 1 and 3 tenths = 6 and 3 tenths.",
+        tell="“Tiny's answer is not wrong, but the fraction is more than 1 whole. Make a whole from it.”",
+        ell="Pre-teach “finished”: nothing more to do. Frame: “13 tenths is more than 1 whole because ___.”",
         tier2="Give 13 tenth pieces; build a full strip of 10 and count what is left.",
-        watch="Writing 5 3/10 (dropping the new whole). Response: “Where did the whole from 13/10 go?”",
-        reveals="Regrouping. Skip if overloaded."),
-    _gd(point="★★★ The equals sign can come first.",
-        steps="1. Read it as “What is the same as 2 5/8 + 7/8?” 2. Add the eighths: 12/8. 3. 12/8 = 1 4/8. 4. 2 + 1 4/8 = 3 4/8.",
-        tell="“The box is on the left. Do the adding on the right, then write the answer in the box.”",
-        ell="Teach “equals” = “is the same as”. Students read the sentence aloud using those words.",
-        tier2="Rewrite it the usual way on a whiteboard first: 2 5/8 + 7/8 = box.",
-        watch="Thinking the box must be on the right, or writing 2 5/8. Response: “The = sign means is the same as. What is 2 5/8 + 7/8?”", reveals="Reads = as “the same as”."),
+        watch="Writing 5 and 3 tenths (dropping the new whole). Response: “Where did the whole from 13 tenths go?”",
+        reveals="Regroups and explains with the size of a whole."),
+    _gd(point="★★★ 2-step word problem: add the fractions first (2 + 3 + 4 = 9 sixths = 1 and 3 sixths), then add the whole: 2 and 3 sixths km.",
+        steps="1. Underline the 3 amounts. 2. Keep the whole number 1. 3. Add the sixths: 9 sixths. 4. 6 sixths make 1 whole: 1 and 3 sixths. 5. 1 + 1 and 3 sixths = 2 and 3 sixths.",
+        tell="“Use the grid. Write each step. Check: is your fraction more than 1 whole?”",
+        ell="Pre-teach “in all” = add them all. Frame: “Sara walks ___ km in all.”",
+        tier2="Give sixths strips; build the 3 amounts, then join them.",
+        watch="Adding only 2 amounts, or writing 1 and 9 sixths. Response: “How many days? Is 9 sixths more than 1 whole?”",
+        reveals="Adds 3 fractions with a mixed number and regroups. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(point="Add a fraction to a mixed number, no crossing.",
-        ell="Read the problem aloud once. Point to “add”. Students may say the answer to themselves first.",
-        tier2="Fraction strips stay on the table; no adult prompting.",
-        watch="Writing 9/10 or 2 9/20. Note who drops the whole or adds denominators.",
-        reveals="Keeps the whole: 2 9/10."),
-    _gd(point="Cross a whole on the number line.",
-        ell="Point to “number line” and “start”. Students can say “Start on 1 4/5” in their head before jumping.",
-        tier2="The number line is on the sheet; allow a finger to jump. Do not prompt the partition.",
-        watch="Writing 1 7/5. Note it; that student needs the regrouping step again.",
-        reveals="Students who write 1 7/5 need the regrouping step again tomorrow."),
+    _gd(point="Keep the whole: 2 and 3 tenths + 6 tenths = 2 and 9 tenths.",
+        ell="Read the problem aloud once. Point to “add”.", tier2="Fraction strips stay on the table; no adult prompting.",
+        watch="Writing 9 tenths or 2 and 9 twentieths. Note who loses the whole or adds the denominators.",
+        reveals="Keeps the whole number."),
+    _gd(point="Cross a whole: 1 and 4 fifths + 1 fifth = 2, then 2 fifths more: 2 and 2 fifths.",
+        ell="Read the problem aloud once. Students may say “Start on 1 and 4 fifths” in their head.",
+        tier2="Allow a number line or fraction strips. Do not prompt the partition.",
+        watch="Writing 1 and 7 fifths. Note it; that student needs the regrouping step again.",
+        reveals="Crosses a whole and regroups."),
 ]): p["guide"] = g
+
+add_intros(L,
+    prereq=["In this problem we split a mixed number.", "In this problem we add 2 fractions.", "In this problem we write a mixed number."],
+    ido=["In this problem we add a whole number and a fraction.", "In this problem we add a fraction to a mixed number.",
+         "In this problem we jump to the next whole on a number line."],
+    wedo=["In this problem we add to a mixed number with 3 wholes.", "In this problem we choose the right total.",
+          "In this problem we partition a fraction to jump to the next whole.", "In this problem we check Whitney's answer and explain why."],
+    youdo=["In this problem we keep the whole and add the eighths.", "In this problem we add a whole number and a fraction.",
+           "In this problem we check if each equation is true.", "In this problem we shade the bars and add.",
+           "In this problem we jump to 2 on the number line.", "In this problem we choose the right total.",
+           "In this problem we explain why Tiny's answer is not finished.", "In this problem we find how far Sara walks in 3 days."],
+    exit=["In this problem we add a fraction to a mixed number.", "In this problem we add and make a whole."])
+add_tools(L, "prereq", [[fbar(5, 17, 4)], [fbar(5, 4)], [fbar(5, 7, 2)]])
+add_tools(L, "ido", [[fbar(5, 7, 2)], [fbar(7, 13, 2)], [ntool(8, 2, 4, 6, [(2.75, 3), (3, 3.375)]), fbar(8, 27, 4)]])
+add_tools(L, "wedo", [[fbar(8, 29, 4)], [fbar(5, 9, 2)], [ntool(7, 1, 3, 4, [(11 / 7, 2), (2, 17 / 7)]), fbar(7, 17, 3)],
+                      [fbar(9, 15, 2)]])
+add_tools(L, "youdo", [[fbar(8, 14, 2)], [fbar(4, 11, 3)], [fbar(5, 9, 2)], [fbar(8, 23, 3)], [ntool(9, 1, 3, 7), fbar(9, 21, 3)],
+                       [fbar(6, 32, 6)], [fbar(10, 63, 7)], [fbar(6, 15, 3), {"k": "grid", "cols": 16, "rows": 10}]])
+add_tools(L, "exit", [[fbar(10, 29, 3)], [ntool(5, 1, 3, 4)]])
+big_boxes(L)
+fix_prompts(L)
+
+# You Do order: the first ★, ★★ (explain why) and ★★★ (word problem with a working grid) always stay on the sheet
+L["youdo"] = [L["youdo"][i] for i in (0, 2, 1, 6, 5, 3, 7, 4)]
+L["youdo"][3]["stars"] = 2      # explain why (Tiny): the first ★★ stays on the sheet
+L["youdo"][7]["stars"] = 3      # crossing a whole on the number line
+L["exit"] = L["exit"][::-1]     # crossing a whole first: only the first exit problem fits in half a page
