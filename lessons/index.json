@@ -214,6 +214,17 @@
    "ccss": "1.NBT.A.1, 2.MD.B.6"
   },
   {
+   "id": "G1_Introduce_the_multiplication_symbol",
+   "grade": "G1",
+   "title": "Introduce the multiplication symbol",
+   "path": "lessons/g1-introduce-the-multiplication-symbol/",
+   "sheet": "lessons/g1-introduce-the-multiplication-symbol/sheet.pdf",
+   "extra": "lessons/g1-introduce-the-multiplication-symbol/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 4",
+   "ccss": "3.OA.A.1"
+  },
+  {
    "id": "G1_Lines_of_symmetry_on_shapes",
    "grade": "G1",
    "title": "Lines of symmetry on shapes",
@@ -243,6 +254,17 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
    "ccss": "1.NBT.C.4, 1.OA.A.1"
+  },
+  {
+   "id": "G1_Multiplication_sentences",
+   "grade": "G1",
+   "title": "Multiplication sentences",
+   "path": "lessons/g1-multiplication-sentences/",
+   "sheet": "lessons/g1-multiplication-sentences/sheet.pdf",
+   "extra": "lessons/g1-multiplication-sentences/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
+   "ccss": "3.OA.A.1"
   },
   {
    "id": "G1_Order_objects_and_numbers",
@@ -837,6 +859,17 @@
    "ccss": "3.NF.A.2"
   },
   {
+   "id": "G3_Informal_written_methods_for_multiplication",
+   "grade": "G3",
+   "title": "Informal written methods for multiplication",
+   "path": "lessons/g3-informal-written-methods-for-multiplication/",
+   "sheet": "lessons/g3-informal-written-methods-for-multiplication/sheet.pdf",
+   "extra": "lessons/g3-informal-written-methods-for-multiplication/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 8",
+   "ccss": "3.OA.B.5, 4.NBT.B.5"
+  },
+  {
    "id": "G3_Multiply_three_numbers",
    "grade": "G3",
    "title": "Multiply three numbers",
@@ -1056,6 +1089,17 @@
    "sheet": "lessons/g4-add-and-subtract-fractions-with-the-same-denominator/sheet.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 9",
+   "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Add_fractions_within_1",
+   "grade": "G4",
+   "title": "Add fractions within 1",
+   "path": "lessons/g4-add-fractions-within-1/",
+   "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
+   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
    "ccss": "4.NF.B.3"
   },
   {
@@ -1863,7 +1907,8 @@
    "title": "Compare numbers to 20",
    "path": "lessons/k-compare-numbers-to-20/",
    "sheet": "lessons/k-compare-numbers-to-20/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-compare-numbers-to-20/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 11",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },

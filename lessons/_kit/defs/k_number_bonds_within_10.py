@@ -38,8 +38,8 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{tower(4, 0, s=34)}</div><p class="big">{SBOX}</p>', a="4", slide="Count the cubes."),
-        dict(q=f'Write a sentence.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div><p class="big">5 + 3 = {SBOX}</p>', a="8", slide="The parts are 5 and 3. 5 + 3 = ___"),
-        dict(q=f'Complete.<div class="vis">{bar(None, 3, 7, w=200, h=40)}</div><p class="big">3 + 7 = {SBOX}</p>', a="10", slide="Bar model: 3 + 7 = ___"),
+        dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div>', a="8", slide="The parts are 5 and 3. Find the whole."),
+        dict(q=f'Complete.<div class="vis">{bar(None, 3, 7, w=200, h=40).replace(' data-write="1"', '')}</div><p class="big">3 + 7 = {SBOX}</p>', a="10", slide="Bar model: 3 + 7 = ___"),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],

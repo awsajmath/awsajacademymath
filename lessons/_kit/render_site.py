@@ -141,15 +141,32 @@ def render(L):
             'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
 
 
+def update_index(entries):
+    """Merge this run's lessons into lessons/index.json: other builders may be writing it at the same time, so it is
+    re-read under a lock right before writing, only these ids change, and it is replaced atomically (temp file + rename)."""
+    import fcntl, tempfile
+    idx_path = os.path.join(SITE, 'index.json')
+    with open(idx_path + '.lock', 'w') as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        try:
+            idx = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {'lessons': []}
+            keep = {x['id']: x for x in idx.get('lessons', [])}
+            keep.update(entries)
+            idx['lessons'] = sorted(keep.values(), key=lambda x: (x['grade'], x['title']))
+            fd, tmp = tempfile.mkstemp(dir=SITE, prefix='.index.', suffix='.json')
+            with os.fdopen(fd, 'w', encoding='utf-8') as f: json.dump(idx, f, indent=1, ensure_ascii=False)
+            os.replace(tmp, idx_path)
+        finally:
+            fcntl.flock(lk, fcntl.LOCK_UN)
+    return len(idx['lessons'])
+
+
 if __name__ == '__main__':
     want = set(sys.argv[1:])
-    idx_path = os.path.join(SITE, 'index.json')
-    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {'lessons': []}
-    keep = {x['id']: x for x in idx['lessons']}
+    mine = {}
     for L in LESSONS:
         if want and L['id'] not in want: continue
-        e = render(L); keep[e['id']] = e
+        e = render(L); mine[e['id']] = e
         print(e['path'], e['slides'], 'slides')
-    idx['lessons'] = sorted(keep.values(), key=lambda x: (x['grade'], x['title']))
-    json.dump(idx, open(idx_path, 'w'), indent=1, ensure_ascii=False)
-    print('index.json:', len(idx['lessons']), 'lessons')
+    n = update_index(mine)
+    print('index.json:', n, 'lessons')

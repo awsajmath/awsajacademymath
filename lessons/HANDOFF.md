@@ -169,3 +169,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Teacher wording formats (Tim, 24 Nov): on screen = Teacher script (Say biggest, numbered steps, Watch/ELL/Tier 2/Point as tap chips) with an Expand all toggle; print = choice of Cards (portrait) or Table (landscape), for Lesson / Extra Practice / Both.
 - Spelling: WRM step titles with UK spelling (Recognise, Subitise, metres...) stay as-is in site data for now (resources match by title); later: US display with UK/US-tolerant matching. Word bank: 181 Arabic terms marked check for Tim (WORDBANK.md).
 - Working grids (Tim, 24 Nov): graph paper in a cell always fills all the space left, down to the bottom edge and side to side. No blank band under the grid.
+- Publishing (Tim, 24 Nov): push lessons to main as soon as they are checked and pass (audit 0 missing + check_layout 0 FAIL), batch by batch, via lessons/_kit/publish_main.py.

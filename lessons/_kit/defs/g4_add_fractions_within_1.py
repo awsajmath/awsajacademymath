@@ -4,9 +4,18 @@ Sources: the step's Guide D teaching guide (lesson journey, teaching points, mis
 missing numerators). One denominator is a multiple of the other; totals stay within 1 (Step 11 crosses 1).
 Pictures are our own: fraction bars of the same length that line up, and × arrows top and bottom."""
 from defs._yb17 import (BOX, SBOX, choices, _gd, finish, warm_guide, guide, learn_guide, calc, xeq, fbars, R, col,
-                        C1, C2, addbars, scale, wcompare, n_add, n_gen, tools_fb, tools_fl, stack, MC)
+                        C1, C2, addbars, scale, wcompare, n_add, n_gen, tools_fb, tools_fl, stack, MC, eqa, markall, vis)
 
-E = lambda *it, fs=36: xeq(list(it), fs=fs)
+E = lambda *it, fs=40: xeq(list(it), fs=fs)
+
+
+def P(f1, f2, bars=True, split=False, total=True, **kw):
+    """an addition problem: the bars on top (if any), the 2-line working below."""
+    d = dict(prompt=f"Find {f1[0]}/{f1[1]} + {f2[0]}/{f2[1]}.", work=vis(eqa(f1, f2)))
+    if bars:
+        d["svg"] = addbars(f1, f2, total=total, split=split, lab_total=None)
+    d.update(kw)
+    return d
 
 L = dict(
     id="G4_Add_fractions_within_1", warm_h=30, check_h=48,
@@ -28,57 +37,48 @@ L = dict(
     prereq=[
         dict(q=f'Complete.<div class="vis">{scale(1, 3, 2, n2=None)}</div>', a="2/6", slide="1/3 = ___/6"),
         dict(q='<p class="big">2/6 + 1/6 =</p>', a="3/6", slide="2/6 + 1/6 = ___", calc=True),
-        dict(q=f'<p class="big">5 × {SBOX} = 20</p>', a="4", slide="5 × ___ = 20"),
+        dict(q='<p class="big">20 ÷ 5 =</p>', a="4", slide="20 ÷ 5 = ___", calc=True),
     ],
     intro=dict(
         vocab=[("denominator", "the bottom number: the equal parts in 1 whole"), ("numerator", "the top number: how many parts"),
                ("equivalent fractions", "fractions with the same value: 1/3 = 2/6")],
-        svg=stack(addbars((1, 3), (1, 6), lab_total=(3, 6)), E((1, 3), "+", (1, 6), "=", (2, 6), "+", (1, 6), "=", (3, 6), fs=34)),
+        svg=stack(addbars((1, 3), (1, 6), lab_total=(3, 6)), E((1, 3), "+", (1, 6), "=", (2, 6), "+", (1, 6), "=", (3, 6), fs=30)),
         rule="Make the denominators the same. Then add the numerators. The denominator stays the same.",
         stem="I change ___ to ___. Then ___ + ___ = ___.",
     ),
     ido=[
-        dict(prompt="Find 1/3 + 1/6.", svg=stack(addbars((1, 3), (1, 6)), E((1, 3), "+", (1, 6), "=", (None, 6), "+", (1, 6), "=", (None, 6))),
-             a="2/6 + 1/6 = 3/6"),
-        dict(prompt="Find 3/4 + 1/12.", svg=stack(addbars((3, 4), (1, 12), unit=360), E((3, 4), "+", (1, 12), "=", (None, 12), "+", (1, 12), "=", (None, 12))),
-             a="9/12 + 1/12 = 10/12"),
-        dict(prompt="Find 7/20 + 2/5.", svg=stack(scale(2, 5, 4, n2=None, d2=20), E((7, 20), "+", (None, 20), "=", (None, 20))),
-             a="2/5 = 8/20; 7/20 + 8/20 = 15/20"),
+        P((1, 3), (1, 6), a="2/6 + 1/6 = 3/6"),
+        P((3, 4), (1, 12), a="9/12 + 1/12 = 10/12"),
+        P((7, 20), (2, 5), bars=False, svg=scale(2, 5, 4), a="2/5 = 8/20; 7/20 + 8/20 = 15/20"),
     ],
     wedo=[
-        dict(prompt="Find 1/4 + 3/8.", svg=stack(addbars((1, 4), (3, 8)), E((1, 4), "+", (3, 8), "=", (None, 8), "+", (3, 8), "=", (None, 8))),
-             a="2/8 + 3/8 = 5/8"),
-        dict(prompt="Find 2/5 + 3/10.", svg=stack(addbars((2, 5), (3, 10)), E((2, 5), "+", (3, 10), "=", (None, 10), "+", (3, 10), "=", (None, 10))),
-             a="4/10 + 3/10 = 7/10"),
-        dict(prompt="Find 1/3 + 1/9.", svg=stack(scale(1, 3, 3, n2=None, d2=9), E((None, 9), "+", (1, 9), "=", (None, 9))),
-             a="1/3 = 3/9; 3/9 + 1/9 = 4/9"),
+        P((1, 4), (3, 8), a="2/8 + 3/8 = 5/8"),
+        P((2, 5), (3, 10), total=False, a="4/10 + 3/10 = 7/10"),
+        P((1, 3), (1, 9), bars=False, svg=scale(1, 3, 3), a="1/3 = 3/9; 3/9 + 1/9 = 4/9"),
         dict(prompt="Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?", svg=addbars((1, 2), (1, 4), lab_total=None),
-             work=choices(["Yes", "No"]) + f'<div class="vis">{E((1, 2), "+", (1, 4), "=", (None, None))}</div>',
+             work=choices(["Yes", "No"]),
              a="No. 2/4 + 1/4 = 3/4."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 1/2 + 1/4.", svg=stack(addbars((1, 2), (1, 4)), E((1, 2), "+", (1, 4), "=", (None, 4), "+", (1, 4), "=", (None, 4))),
-             a="2/4 + 1/4 = 3/4"),
-        dict(stars=1, prompt="Find 1/5 + 2/10.", svg=stack(addbars((1, 5), (2, 10)), E((1, 5), "+", (2, 10), "=", (None, 10), "+", (2, 10), "=", (None, 10))),
-             a="2/10 + 2/10 = 4/10"),
-        dict(stars=1, prompt="Find 2/3 + 1/6.", svg=stack(addbars((2, 3), (1, 6)), E((2, 3), "+", (1, 6), "=", (None, 6), "+", (1, 6), "=", (None, 6))),
-             a="4/6 + 1/6 = 5/6"),
-        dict(stars=2, prompt="Find 3/8 + 1/4.", svg=E((3, 8), "+", (1, 4), "=", (3, 8), "+", (None, 8), "=", (None, 8), fs=40),
-             a="3/8 + 2/8 = 5/8"),
+        P((1, 2), (1, 4), stars=1, split=True, total=False, a="2/4 + 1/4 = 3/4"),
+        P((1, 5), (2, 10), stars=1, split=True, total=False, a="2/10 + 2/10 = 4/10"),
+        P((2, 3), (1, 6), stars=1, total=False, a="4/6 + 1/6 = 5/6"),
+        P((3, 8), (1, 4), stars=2, bars=False, a="3/8 + 2/8 = 5/8"),
         dict(stars=2, prompt="Find 1/6 + 1/2.", work='<p class="big">1/6 + 1/2 =</p>', calc=True, a="1/6 + 3/6 = 4/6"),
         dict(stars=2, prompt="A jug has 1/4 liter of juice. Ali pours in 5/8 liter. Find how much juice is in the jug.",
-             svg=E((1, 4), "+", (5, 8), "=", (None, 8), "+", (5, 8), "=", (None, 8), fs=36), a="2/8 + 5/8 = 7/8 liter"),
-        dict(stars=3, prompt="Find the missing numerator.", svg=E((1, 3), "+", (None, 12), "=", (11, 12), fs=44),
+             work=vis(eqa((1, 4), (5, 8))), a="2/8 + 5/8 = 7/8 liter"),
+        dict(stars=3, prompt="Find the missing numerator.", svg=E((1, 3), "+", (None, 12), "=", (11, 12), fs=48),
              a="7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)"),
         dict(stars=3, prompt="Mo says 2/5 + 1/10 = 1/2. Is Mo right? Explain.", svg=addbars((2, 5), (1, 10), lab_total=None),
              work=choices(["Yes", "No"]), a="Yes. 4/10 + 1/10 = 5/10, and 5/10 = 1/2."),
     ],
     exit=[
-        dict(wide=True, prompt="Find 1/4 + 1/8.", svg=E((1, 4), "+", (1, 8), "=", (None, 8), "+", (1, 8), "=", (None, 8), fs=40), a="2/8 + 1/8 = 3/8"),
-        dict(wide=True, prompt="Find 2/3 + 2/9.", svg=E((2, 3), "+", (2, 9), "=", (None, 9), "+", (2, 9), "=", (None, 9), fs=40), a="6/9 + 2/9 = 8/9"),
+        P((1, 4), (1, 8), bars=False, a="2/8 + 1/8 = 3/8"),
+        P((2, 3), (2, 9), bars=False, a="6/9 + 2/9 = 8/9"),
     ],
 )
 
+markall(L)
 L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 10 · Add fractions within 1"
 L["guide_url"] = "https://drive.google.com/file/d/1-yDFGm_3Fb9Lqlh9NuI2LtSd-Zgt5avk/view"
 L["guide"] = guide(
@@ -128,8 +128,8 @@ finish(L, {
               "Frame: “2 sixths + 1 sixth = ___ sixths.”", "Shade 2, then 1 part on a bar of 6.",
               "Writing 3/12. Response: “Sixths + sixths = sixths.”", [tools_fb(6, 3)], you=False,
               stuck="Gate: if students add the denominators here, practice with bars first."),
-        n_gen("We find the missing factor.", "5 × 4 = 20. This fact helps us change fifths to twentieths.", ["Count in 5s to 20.", "Count the jumps: 4.", "Write 4."],
-              "Frame: “5 times ___ is 20.”", "Use the multiplication chart: column 5, down to 20.", "Writing 15 (20 − 5). Response: “Times, not minus.”",
+        n_gen("We divide 20 by 5.", "20 ÷ 5 = 4 because 5 × 4 = 20. This fact helps us change fifths to twentieths.", ["Count in 5s to 20.", "Count the jumps: 4.", "Write 4."],
+              "Frame: “5 times ___ is 20.”", "Use the multiplication chart: column 5, down to 20.", "Writing 15 (20 − 5). Response: “Divide, not subtract.”",
               [MC(5)], you=False),
     ],
     "ido": [

@@ -15,7 +15,7 @@ W4, WARM = w4([
     wpics("star", 7, "stars"),
     wshape("triangle", ("square", "circle", "tri"), "the triangle (on the right)"),
     wcmp("biggest", [13, 20, 8], 20),
-    warrow(80),
+    wtens(7),
 ])
 
 L = dict(
@@ -30,7 +30,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count the apples.{vis(group("apple", 6, s=44, per=3))}{big("{B}")}', a="6", slide="Count the apples."),
-        dict(q=f'Circle the <b>whole</b>.{vis(svg.part_whole(5, [3, 2], r=24))}{choices([5, 3, 2])}', a="5", slide="Circle the whole: 5, 3 or 2."),
+        dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 2], r=24))}', a="5", slide="The parts are 3 and 2. Find the whole."),
         dict(q=f'Find the other part.{vis(svg.part_whole(4, [3, None], r=24))}', a="1", slide="The whole is 4. One part is 3. Find the other part."),
     ],
     intro=dict(
@@ -130,10 +130,10 @@ for p, g in zip(L["prereq"], [
         tools=[OB("apple", 6, "red"), CT(6)],
         point="Count a set: one number for each apple. The last number we say is how many.", ell="Frame: “There are 6 apples.”", tier2="Cross off each apple with a finger as you count.",
         watch="Counting an apple twice. Response: “Touch each one once.”"),
-    _gd(intro="In this problem we find the whole.", steps=["Look at 5, 3 and 2.", "The whole is all of them: the biggest.", "Circle 5."],
-        tools=[{"k": "partwhole", "whole": 5, "parts": [3, 2]}],
+    _gd(intro="In this problem the parts are 3 and 2. We find the whole.", steps=["Point to the parts: 3 and 2.", "Count on from 3: 4, 5.", "Write 5 in the whole."],
+        tools=[{"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}],
         point="The whole is all of it, before any are taken away.", ell="Big circle gesture for “whole”. Frame: “The whole is 5.”", tier2="Build 5 counters; split them into 3 and 2; push them back together.",
-        watch="Circling 3. Response: “Is 3 all of it? Which is the biggest?”"),
+        watch="Writing 3 or 2. Response: “The whole is all of them. Put the parts together.”"),
     _gd(intro="In this problem the whole is 4 and one part is 3.", steps=["The whole is 4.", "One part is 3.", "3 and ___ make 4: 1.", "Write 1."],
         tools=[{"k": "partwhole", "whole": 4, "parts": [3, "?"], "answer": 1}, CT(4)],
         point="Whole and part: what is left when 3 of the 4 go is the other part.", ell="Frame: “The other part is 1.”", tier2="Hold 4 counters; hide 3 in your hand; count what is left.",

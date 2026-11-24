@@ -52,8 +52,7 @@ L = dict(
     warm4=[
         dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'<p class="big">¾ of 20 = {SBOX}</p>', a="15", slide="¾ of 20 = ___", strand="Fractions", when="last month", calc=True),
-        dict(q=f'Find the area.<div class="vis">{right_tri(6, 4)}</div><p class="frame">{BOX} cm²</p>', a="12 cm²",
-             slide="Find the area of the right triangle. Base 6 cm, height 4 cm.", strand="Area", when="last week", calc=False),
+        dict(q=f'<p class="big">2.5 × 4 = {SBOX}</p>', a="10", slide="2.5 × 4 = ___", strand="Decimals", when="last month", calc=True),
         dict(q=f'<p class="big">2 + 3 × (8 − 4) = {SBOX}</p>', a="14", slide="2 + 3 × (8 − 4) = ___", strand="Order of operations",
              when="last term", calc=True),
     ],
@@ -123,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> volume is additive. The 2 prisms do not overlap, so the total is A + B. Each prism uses its own length, width and height.</div>
 <h4>Key model</h4><p>The solid in 2 colors: prism A blue, prism B yellow, each labelled with its own 3 lengths. Then the same solid in gray, where students find the split.</p>
 <h4>Avoid</h4><p>Multiplying the 3 longest lengths of the whole solid (one big prism). Using a length of A for B.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, area, order of operations.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, fractions, decimals, order of operations.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count unit cubes: 12 cubes.</li><li>Volume of one prism: 4 × 3 × 2 = 24 cm³.</li><li>Multiply 3 numbers: 5 × 2 × 6 = 60.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot find the volume of one prism, build it with cubes first: “cubes in 1 layer × layers”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>volume</b> = the space a solid takes up, in cubes (cm³)</li><li><b>rectangular prism</b> = a box shape with 6 rectangle faces</li><li><b>composite solid</b> = a solid made of 2 rectangular prisms</li></ul>
@@ -140,8 +139,8 @@ L["guide"] = {
     "Sheet": sheet_guide("“Prism A is ___ cm³. Prism B is ___ cm³. The total volume is ___ cm³.”",
                          "Linking cubes (about 30 per pair), a times table square, and colored pencils to mark the split."),
 }
-L["warm_guide"] = warm_guide(["multiply", "fractions", "area", "order of operations"],
-                             "Allow a times table square for boxes 1 and 2. Box 3: “base × height, then half”.")
+L["warm_guide"] = warm_guide(["multiply", "fractions", "decimals", "order of operations"],
+                             "Allow a times table square for boxes 1 and 2. Box 3: “2.5 is 2 and 5 tenths: 4 × 2, then 4 × 0.5.”")
 L["learn_guide"] = _gd(
     intro="In this lesson we will find the volume of a solid made of 2 rectangular prisms.",
     point="Volume is additive: split the solid into 2 prisms, find each volume, add.",

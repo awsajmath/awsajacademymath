@@ -64,7 +64,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Divide 70 by 10. Use the array.", svg=rows10(7, r=9, gap=24),
-             work=fr(f"70 = {BOX} groups of 10") + fr(f"70 ÷ 10 = {BOX}"), a="7 groups of 10. 70 ÷ 10 = 7.",
+             work=fr(f"70 = {BOX} tens") + fr(f"70 ÷ 10 = {BOX}"), a="7 groups of 10. 70 ÷ 10 = 7.",
              notes="Partners count the rows of 10 together. Both say: 'There are 7 groups of 10 in 70.'"),
         dict(prompt="Whitney divides 150 by 10. Complete.", svg=svg.base10_hto(1, 5, 0, s=9),
              work=fr(f"1 hundred = {BOX} tens") + fr(f"150 = {BOX} tens") + fr(f"150 ÷ 10 = {BOX}"),
@@ -80,8 +80,8 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="", work=big("30 ÷ 10 ="), calc=True, a="3"),
-        dict(stars=1, prompt="Divide 50 by 10. Use the array.", svg=rows10(5, r=9, gap=24),
-             work=fr(f"50 = {BOX} groups of 10") + fr(f"50 ÷ 10 = {BOX}"), a="5 groups of 10. 50 ÷ 10 = 5."),
+        dict(stars=1, prompt="Divide 50 by 10. Use the array.", svg=rows10(5, r=8, gap=21),
+             work=fr(f"50 = {BOX} tens") + fr(f"50 ÷ 10 = {BOX}"), a="5 groups of 10. 50 ÷ 10 = 5."),
         dict(stars=1, prompt="Divide 230 by 10.", svg=svg.base10_hto(2, 3, 0, s=9),
              work=fr(f"230 = {BOX} hundreds + {BOX} tens") + fr(f"230 ÷ 10 = {BOX}"), a="2 hundreds + 3 tens. 230 ÷ 10 = 23."),
         dict(stars=2, prompt="Divide 410 by 10 on the place value chart.", svg=chart(410), work=fr(f"410 ÷ 10 = {BOX}"), a="41"),

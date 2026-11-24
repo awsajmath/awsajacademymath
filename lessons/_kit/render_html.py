@@ -266,10 +266,15 @@ def build(L, youdo=None, extra=None, exits=None):
                    notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
+    def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
+        v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
+        o = outer_svg(p.get("work", "")) if not v else None
+        if o: v = f'<div class="evis">{o}</div>'
+        work = plain(p.get("work", ""))
+        return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):
-        v = visual(p, "evis") if p.get("img") else ""
-        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or ("<div class=frame>" + lines_html(plain(p["work"])) + "</div>" if p.get("work") else "")}</div>'
+        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{exit_body(p)}</div>'
     S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
                    notes_text("Show me what you learned today.", do="Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs)),
                    " | ".join(p["a"] for p in xs)))

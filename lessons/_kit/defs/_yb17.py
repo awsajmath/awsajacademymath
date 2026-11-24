@@ -322,3 +322,91 @@ def rect_grid(cols, rows, cell=34, fill="#cfe3f7"):
 def wcompare(a, b, unit=240, h=40, fs=28):
     """warm-up: two fraction bars and a < > = circle row."""
     return col(fbars([R(a[1], a[0], fill=C1), R(b[1], b[0], fill=C2)], unit=unit, h=h, fs=fs), xeq([a, "o", b], fs=34), gap=8)
+
+
+# ---------------------------------------------------------------- write-in cells for the sheet layout
+_BOXRX = re.compile(r'(<rect\b[^>]*rx="3")(\s*/>)')
+_WHITE = re.compile(r'(<rect\b[^>]*fill="(?:white|#fff|#ffffff)"[^>]*?)(\s*/>)')
+
+
+def mark(s):
+    """mark the real write-in boxes (data-cell="1") so the sheet does not size the picture by the white parts of
+    fraction bars; a picture with no write-in box gets data-cell="0" on its white parts."""
+    if '<svg' not in s:
+        return s
+    if 'rx="3"' in s:
+        s = _BOXRX.sub(lambda m: m.group(1) + ('' if 'data-cell' in m.group(1) else ' data-cell="1"') + m.group(2), s)
+        return s
+    return _WHITE.sub(lambda m: m.group(1) + ('' if 'data-cell' in m.group(1) else ' data-cell="0"') + m.group(2), s)
+
+
+def markall(L):
+    """apply mark() to every picture string in a lesson."""
+    def fix(d):
+        for k, v in list(d.items()):
+            if isinstance(v, str) and '<svg' in v:
+                d[k] = _mark_each(v)
+    def _walk(x):
+        if isinstance(x, dict):
+            fix(x)
+            for v in x.values():
+                if isinstance(v, (dict, list)):
+                    _walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                _walk(v)
+    for key in ("warm4", "prereq", "intro", "ido", "wedo", "youdo", "exit"):
+        if key in L:
+            _walk(L[key])
+    return L
+
+
+def _mark_each(html):
+    """mark() each top-level svg of an html string on its own."""
+    out, pos, depth, start = [], 0, 0, None
+    for m in re.finditer(r'<svg\b|</svg>', html):
+        if m.group(0) == '<svg':
+            if depth == 0:
+                start = m.start()
+            depth += 1
+        else:
+            depth -= 1
+            if depth == 0 and start is not None:
+                out.append(html[pos:start]); out.append(mark(html[start:m.end()])); pos = m.end(); start = None
+    out.append(html[pos:])
+    return ''.join(out)
+
+
+def eqa(a, b, fs=40, mixed_line=False, given=False):
+    """the working for a + b as 2 short lines: '1/3 = □/6' then '□/6 + 1/6 = □/6' (same denominators: one line).
+    mixed_line=True adds a third line '= □ □/D' for a total over 1. given=True prints the changed numerator."""
+    D, x, y, f, which = conv(a, b)
+    lines = []
+    if which is not None:
+        ch = [a, b][which]
+        lines.append(xeq([(ch[-2], ch[-1]), "=", ((x if which == 0 else y), D) if given else (None, D)], fs=fs))
+        A = (None, D) if which == 0 else (a[-2], a[-1])
+        B = (None, D) if which == 1 else (b[-2], b[-1])
+    else:
+        A, B = (a[-2], a[-1]), (b[-2], b[-1])
+    lines.append(xeq([A, "+", B, "=", (None, D)], fs=fs))
+    if mixed_line:
+        lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
+    return W(col(*lines, gap=4))
+
+
+def times_bars(n1, v, n2, k, unit=70, h=52, fs=26, ask=True):
+    """multiplicative comparison: n1 has a bar of v; n2 has k bars of v (the total under a brace is '?')."""
+    lw = max(len(n1), len(n2)) * fs * 0.6 + 14
+    body = T(lw - 10, 6 + h / 2 + fs * 0.36, n1, fs, "700", INK, "end")
+    body += f'<rect x="{lw}" y="6" width="{unit}" height="{h}" fill="{C1}" stroke="{INK}" stroke-width="2.4"/>' + T(lw + unit / 2, 6 + h / 2 + fs * 0.36, v, fs)
+    y2 = 6 + h + 18
+    body += T(lw - 10, y2 + h / 2 + fs * 0.36, n2, fs, "700", INK, "end")
+    for i in range(k):
+        body += f'<rect x="{lw + i * unit}" y="{y2}" width="{unit}" height="{h}" fill="{C2}" stroke="{INK}" stroke-width="2.4"/>' + T(lw + i * unit + unit / 2, y2 + h / 2 + fs * 0.36, v, fs)
+    yb = y2 + h + 8
+    x1 = lw + k * unit
+    body += f'<path d="M {lw} {yb} Q {lw} {yb + 14} {lw + 12} {yb + 14} L {x1 - 12} {yb + 14} Q {x1} {yb + 14} {x1} {yb}" fill="none" stroke="{BLUE}" stroke-width="2.4"/>'
+    if ask:
+        body += T((lw + x1) / 2, yb + 44, "?", 30, "700", BLUE)
+    return svg._svg(round(x1 + 10), round(yb + 54), body)

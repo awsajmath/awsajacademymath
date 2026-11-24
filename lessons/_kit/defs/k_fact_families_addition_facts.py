@@ -33,7 +33,7 @@ L = dict(
              high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(5, 3, 4)}</div>', a="the 2nd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[
-        dict(q=f'Circle the <b>whole</b>.<div class="vis">{svg.part_whole(6, [4, 2], r=24)}</div>{choices([6, 4, 2])}', a="6", slide="The whole is 6, the parts are 4 and 2. Which number is the whole?"),
+        dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 2], r=24)}</div>', a="6", slide="The parts are 4 and 2. Find the whole."),
         dict(q=f'Complete.<div class="vis">{crow(3, 1, r=14, gap=34, split=True)}</div><p class="big">3 + 1 = {SBOX}</p>', a="4", slide="3 red and 1 yellow. 3 + 1 = ___"),
         dict(q=f'True or false?<p class="big">6 = 5 + 1</p><p class="choices"><span class="ch">True</span><span class="ch">False</span></p>', a="True", slide="6 = 5 + 1. True or false?"),
     ],
@@ -126,9 +126,9 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     ell="Point to each picture as you read. Frames: “There are ___.” “There are more ___.”",
     tier2="Touch each counter once; match the 2 rows one to one; find both numbers on a number track; count in 10s along the line.")
 for p, g in zip(L["prereq"], [
-    _gd(intro="In this problem we find the whole in a part-whole model.", steps=['Look at the 3 numbers: 6, 4, 2.', 'The whole is all of it: the biggest.', 'Circle 6.'], tools=[{"k": "partwhole", "whole": 6, "parts": [4, 2]}],
+    _gd(intro="In this problem the parts are 4 and 2. We find the whole.", steps=['Point to the parts: 4 and 2.', 'Count on from 4: 5, 6.', 'Write 6 in the whole.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}],
         point="The whole is all of it: the biggest number.", say="“Which are the parts? Which is the whole?”", tier2="Point to the top circle: the whole.",
-        ell="Teach “whole” with a gesture: hands make a big circle. “Part”: one hand cupped. Frame: “The whole is ___.”", watch="Circling 4 (the first part). Response: “The whole is all of it. Which is the biggest?”",
+        ell="Teach “whole” with a gesture: hands make a big circle. “Part”: one hand cupped. Frame: “The whole is ___.”", watch="Writing 4 or 2 in the whole. Response: “The whole is all of it. Put the parts together.”",
         stuck="Gate: if the parts and whole are not secure, run the TA pre-teach (bus story on a part-whole model)."),
     _gd(intro="In this problem we write a sentence for 3 red and 1 yellow.", steps=['Count the red: 3.', 'Count on the yellow: 4.', 'Write 4.'], tools=[{"k": "counters", "n": 4}, {"k": "tenframe", "count": 4}],
         point="Complete a number sentence from a picture.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",

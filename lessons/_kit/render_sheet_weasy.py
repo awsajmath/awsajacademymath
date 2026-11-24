@@ -439,7 +439,7 @@ def _picture_sizes(doc):
                     if nat is None:
                         vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
                         nat = vb[3] if len(vb) == 4 else None
-                if nat: h = max(min(h, 4 * nat), min(20, h))
+                if nat: h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
                 sizes[k] = (h * ar, h)
     return sizes
 

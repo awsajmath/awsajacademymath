@@ -71,8 +71,7 @@ L = dict(
         dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Count the cubes.<div class="vis">{cubes([(0, 0, 0, 4, 2, 2, "A")], s=30)}</div><p class="frame">{BOX} cubes</p>',
              a="16 cubes", slide="Count the cubes. The prism is 4 cubes long, 2 wide, 2 tall.", strand="Volume", when="last week", calc=False),
-        dict(q=f'Find the area.<div class="vis">{parallelogram_bh(7, 4)}</div><p class="frame">{BOX} cm²</p>', a="28 cm²",
-             slide="Find the area of the parallelogram. Base 7 cm, height 4 cm.", strand="Area", when="last month", calc=False),
+        dict(q=f'<p class="big">3 ÷ 1/4 = {SBOX}</p>', a="12", slide="3 ÷ 1/4 = ___", strand="Fractions", when="last month", calc=True),
         dict(q=f'<p class="big">1,248 ÷ 4 = {SBOX}</p>', a="312", slide="1,248 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
     ],
     prereq=[
@@ -140,7 +139,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> an X means one thing (one crayon, one cup), not one inch. The fraction under the X is its measure. To find a total, multiply: 3 X's at ½ is 3 × ½.</div>
 <h4>Key model</h4><p>A number line split in halves, quarters or eighths, the label under it with the unit, and one blue X for each piece of data. A red ring marks the column to count.</p>
 <h4>Avoid</h4><p>Reading the number of X's as the measure. Putting X's between the ticks.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, volume, area, divide.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply, volume, fractions, divide.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find ¾ on a number line in quarters.</li><li>Add unit fractions: ¼ + ¼ + ¼ = ¾.</li><li>Equivalent fractions: ½ = 4/8.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot place fractions on a number line, count the quarters on a fraction bar first: “1 quarter, 2 quarters, 3 quarters”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line plot</b> = a number line with an X for each piece of data</li><li><b>data</b> = the numbers we collect</li><li><b>total</b> = all the amounts added together</li></ul>
@@ -157,8 +156,8 @@ L["guide"] = {
     "Sheet": sheet_guide("“There are ___ X's above ___.” “The total is ___ × ___ = ___.” “The difference is ___ − ___ = ___.”",
                          "Fraction bars (halves, quarters, eighths), a sticky note to cover the other columns, colored pencils."),
 }
-L["warm_guide"] = warm_guide(["multiply", "volume", "area", "divide"],
-                             "Allow a times table square for boxes 1 and 4. Box 2: “1 layer, then the layers”.")
+L["warm_guide"] = warm_guide(["multiply", "volume", "fractions", "divide"],
+                             "Allow a times table square for boxes 1 and 4. Box 2: “1 layer, then the layers”. Box 3: “How many 1/4s in 3? 4 in each whole.”")
 L["learn_guide"] = _gd(
     intro="In this lesson we will make line plots with fractions and use them to answer questions.",
     point="Each X is one piece of data; the fraction under it is its measure.",

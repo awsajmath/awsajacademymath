@@ -17,10 +17,10 @@ L = dict(
     warm_domains=["Subtract", "Add", "Place value", "Shapes"],
     warm=[],
     prereq=[
+        dict(q='Count in 5s.' + eq("5, 10, 15, {S}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
         dict(q=f'How many groups? How many in each group?<div class="vis">{plates(3, 2, r=10)}</div>' + eq("{S} groups of {S}"),
              a="3 groups of 2", slide="How many groups? How many in each group?"),
         dict(q=calc("2 + 2 + 2"), a="6", slide="2 + 2 + 2 = ___", calc=True),
-        dict(q='Count in 5s.' + eq("5, 10, 15, {S}"), a="20", slide="Count in 5s: 5, 10, 15, ___"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("multiply", "× means groups of, times")],
@@ -74,9 +74,9 @@ L["student_intro"] = "In this lesson we will write equal groups with the × symb
 
 L["warm4"] = [
     W(calc("10 − 3"), "7", "10 − 3 = ___", "Subtract", "fluency", calc=True),
-    W(calc("35 + 20"), "55", "35 + 20 = ___", "Add", "last week", calc=True),
     W(f'Circle the number <b>between</b> 46 and 48.{picks(45, 47, 49)}', "47", "Circle the number between 46 and 48: 45, 47, 49.", "Place value", "last month"),
     W(f'Count the sides.<div class="vis">{svg.triangle()}</div>' + eq("{B} sides"), "3 sides", "A triangle has ___ sides.", "Shapes", "last term"),
+    W(calc("35 + 20"), "55", "35 + 20 = ___", "Add", "last week", calc=True),
 ]
 
 L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 4 · Introduce the multiplication symbol"
@@ -86,8 +86,8 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one number in the addition for each GROUP, not for each counter. In 4 × 3, the 4 is the groups and the 3 is in each group.</div>
 <h4>Key model</h4><p>Plates (each plate is one group), then repeated addition, then the × sentence.</p>
 <h4>Avoid</h4><p>Times-table drills. Saying “lots of” (our word is “groups of”). Marking 3 × 5 wrong for 5 groups of 3: both make 15.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), add 10s, place value, shapes.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>See equal groups: 3 groups of 2.</li><li>Repeated addition: 2 + 2 + 2 = 6.</li><li>Count in 5s.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), place value, shapes, add 10s.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s.</li><li>See equal groups: 3 groups of 2.</li><li>Repeated addition: 2 + 2 + 2 = 6.</li></ul>
 <div class="dnm"><b>Gate:</b> if repeated addition of equal groups is not secure, stay there: draw 3 groups of 2 and write 2 + 2 + 2 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>repeated addition</b> = add the same number again</li><li><b>multiply</b> (×) = groups of, times</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal groups? How many in each group?”</li><li>“Write it as adding: one number for each group.”</li><li>“Write the groups first, then how many in each.”</li></ul>
@@ -115,6 +115,9 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: equal groups, repea
 
 EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
 guides(L, "prereq", [
+    _gd(intro="In this problem we count in 5s.", steps=["Say 5, 10, 15.", "Add 5 more.", "Write 20."],
+        tools=[{"k": "hundred", "end": 30, "multiples": 5}], point="Skip count in 5s.", say="“Add 5 each time.”", ell="Clap on each number.",
+        tier2="Use a hundred square.", watch="Writing 16. Response: “Add 5, not 1.”"),
     _gd(intro="In this problem we count groups and how many in each.", steps=["Count the plates: 3.", "Count one plate: 2.", "Say: “3 groups of 2.”"],
         tools=[EG(3, 2)], point="See equal groups.", say="“How many plates? How many on each plate?”", ell="Frame: “___ groups of ___.”",
         tier2="Use real plates.", watch="Writing 6 groups. Response: “Count the plates, not the counters.”",
@@ -123,9 +126,6 @@ guides(L, "prereq", [
         tools=[{"k": "numberline", "from": 0, "to": 6, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]]}],
         point="Repeated addition.", say="“Add 2 again and again.”", ell="Frame: “2 and 2 and 2 make ___.”",
         tier2="Use cubes in pairs.", watch="Writing 222 or 4. Response: “Add each 2.”"),
-    _gd(intro="In this problem we count in 5s.", steps=["Say 5, 10, 15.", "Add 5 more.", "Write 20."],
-        tools=[{"k": "hundred", "end": 30, "multiples": 5}], point="Skip count in 5s.", say="“Add 5 each time.”", ell="Clap on each number.",
-        tier2="Use a hundred square.", watch="Writing 16. Response: “Add 5, not 1.”"),
 ])
 guides(L, "ido", [
     _gd(intro="In this problem we write 4 groups of 3 two ways.",

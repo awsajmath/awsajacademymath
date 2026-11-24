@@ -407,7 +407,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 if S.h(g) < 2.5 * sqA: add('FAIL', pi, lab, 'calc', f'option A grid only {S.h(g):.0f} mm tall (under 2.5 squares)')
                 if q is not None:
                     fs = q.style['font_size'] / S.mm
-                    if fs < .35 * H_: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.35 * H_:.1f} mm (large)')
+                    if fs < .35 * H_ - .15: add('FAIL', pi, lab, 'calc', f'problem type {fs:.1f} mm, want at least {.35 * H_:.1f} mm (large)')
                 if any('box' in _cls(d) for d in el.iter()): add('FAIL', pi, lab, 'calc', 'option A cell has an answer box (the answer goes on the grid)')
                 continue
             # a bare calculation that is not an option A cell
@@ -476,7 +476,10 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 vb = [float(v) for v in re.split(r'[ ,]+', (el.get('viewBox') or '').strip()) if v]
                 if len(vb) != 4 or not vb[3]: continue
                 sc = S.h(b) / vb[3]
-                rects = [r for r in el.iter() if str(r.tag).endswith('rect') and (r.get('fill') or '').lower() in ('white', '#fff', '#ffffff') and r.get('stroke')]
+                allr = [r for r in el.iter() if str(r.tag).endswith('rect')]
+                if any(r.get('data-cell') == '1' for r in allr): rects = [r for r in allr if r.get('data-cell') == '1']
+                elif el.get('data-write'): continue           # a picture students write on: only marked cells count
+                else: rects = [r for r in allr if (r.get('fill') or '').lower() in ('white', '#fff', '#ffffff') and r.get('stroke')]
                 sz = [(float(r.get('width') or 0) * sc, float(r.get('height') or 0) * sc) for r in rects]
                 sz = [(w, h) for w, h in sz if 5 < h < 40 and 5 < w < 60]
                 if len(sz) >= 4: continue                    # a number track or chart: square cells

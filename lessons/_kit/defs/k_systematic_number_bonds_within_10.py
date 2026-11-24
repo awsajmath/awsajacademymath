@@ -38,7 +38,7 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> towers that are the same height.<div class="vis">{wtowers(4, 4, 2)}</div>', a="the 1st and 2nd towers", slide="Circle the 2 towers that are the same height.")),
     ],
     prereq=[
-        dict(q=f'Complete.<div class="vis">{bar(9, 6, 3, w=200, h=40)}</div><p class="big">6 + 3 = {SBOX}</p>', a="9", slide="Bar model: 6 + 3 = ___"),
+        dict(q=f'Complete.<div class="vis">{bar(9, 6, 3, w=200, h=40).replace(' data-write="1"', '')}</div><p class="big">6 + 3 = {SBOX}</p>', a="9", slide="Bar model: 6 + 3 = ___"),
         dict(q=f'Count the dots.<div class="vis">{svg.dots(7, per_row=4, r=12, gap=32)}</div>', a="7", slide="Count the dots."),
         dict(q=f'What bond?<div class="vis">{tf2(5, 2, cell=26)}</div><p class="big">5 + {SBOX} = 7</p>', a="2", slide="5 red and 2 yellow. 5 + ___ = 7"),
     ],
