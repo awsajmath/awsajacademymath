@@ -11,8 +11,8 @@ from defs._w07_g3 import rparts
 from defs._w10_g2g3 import arr
 
 FR = lambda t: f'<p class="frame">{t}</p>'
-RC = lambda r, c, u="square units": FR(f'{BOX} rows of {BOX} squares') + FR(f'{BOX} × {BOX} = {BOX} {u}')
-SQ = lambda u: FR(f'{BOX} × {BOX} = {BOX} {u}')
+RC = lambda r, c, u="square units": FR(f'{BOX} rows of {BOX} squares') + FR(f'{BOX} × {BOX}') + FR(f'= {BOX} {u}')
+SQ = lambda u: FR(f'{BOX} × {BOX}') + FR(f'= {BOX} {u}')
 
 L = dict(
     id="G3_Area_as_multiplication", warm_h=30, check_h=48,

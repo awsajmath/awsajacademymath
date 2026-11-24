@@ -249,7 +249,7 @@ def unit_codes(G, unit):
         for c in it['codes']:
             if c not in codes:
                 codes.append(c)
-    key = lambda c: [int(x) if x.isdigit() else x for x in re.split(r'[.]', c)]
+    key = lambda c: [(0, int(x), '') if x.isdigit() else (1, 0, x) for x in c.split('.')]
     own = sorted([c for c in codes if c.split('.')[0] == pre], key=key)
     other = sorted([c for c in codes if c.split('.')[0] != pre], key=key)
     return own, other

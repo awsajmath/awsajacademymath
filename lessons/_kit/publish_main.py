@@ -219,6 +219,8 @@ def check(c):
     if a: reasons.append(f'audit: {len(a)} missing ({"; ".join(a[:3])}{" ..." if len(a) > 3 else ""})')
     f = fractions(c)
     if f: reasons.append(f'fraction: {len(f)} slash fraction(s) ({"; ".join(f[:2])}{" ..." if len(f) > 2 else ""})')
+    if reasons:                                   # audit / fraction already fail it: skip the slow render
+        return reasons + ['layout: not checked (fix the above first)']
     lf = layout(c['id'])
     if lf: reasons.append(f'layout: {len(lf)} FAIL ({"; ".join(lf[:3])}{" ..." if len(lf) > 3 else ""})')
     return reasons
@@ -332,68 +334,143 @@ def verify(idx, ok):
 
 
 # ---------------------------------------------------------------- run
+YEAR = os.path.join(KIT, 'handoff', 'team', 'year_status.json')
+
+
+def priority(cands):
+    """Order: lessons scheduled in W11, then W12 to W14, then W07 to W10, then the rest (year_status.json weeks)."""
+    weeks = {}
+    try:
+        for r in json.load(open(YEAR, encoding='utf-8'))['lessons']:
+            if r.get('built_id'):
+                weeks.setdefault(r['built_id'], set()).update([r.get('week')] + list(r.get('other_weeks') or []))
+    except Exception as e:
+        print('  year_status.json not read:', e)
+    def rank(c):
+        ws = {int(w[1:]) for w in weeks.get(c['id'], ()) if w and re.fullmatch(r'W\d+', w)}
+        if 11 in ws: return 0
+        if ws & {12, 13, 14}: return 1
+        if ws & {7, 8, 9, 10}: return 2
+        return 3
+    for c in cands: c['rank'] = rank(c)
+    return sorted(cands, key=lambda c: (c['rank'], GRADES.index(c['grade']) if c['grade'] in GRADES else 9, c['id']))
+
+
+def avail_mb():
+    try:
+        for ln in open('/proc/meminfo'):
+            if ln.startswith('MemAvailable'): return int(ln.split()[1]) // 1024
+    except Exception: pass
+    return 99999
+
+
+def counts_of(ok):
+    by = {}
+    for c in ok: by[c['grade']] = by.get(c['grade'], 0) + 1
+    return by, ', '.join(f'{g} {by[g]}' for g in GRADES if g in by) or 'none'
+
+
+def publish_round(ok, push, new_ids):
+    """Publish every PASS lesson so far, verify, commit, push. Returns the commit hash or None (nothing new / failed)."""
+    ensure_main()
+    idx = publish(ok)
+    fresh = [c for c in ok if c['id'] in new_ids] or ok
+    probs = verify(idx, fresh)
+    if probs:
+        sh(['git', '-C', MAIN, 'checkout', '--', '.']); sh(['git', '-C', MAIN, 'clean', '-fdq'])
+        print('VERIFY FAILED, main left unchanged:\n  ' + '\n  '.join(probs), flush=True); return None
+    sh(['git', '-C', MAIN, 'add', '-A'])
+    if sh(['git', '-C', MAIN, 'diff', '--cached', '--quiet'], check=False).returncode == 0:
+        print('main already up to date, nothing to commit', flush=True); return None
+    by, counts = counts_of(ok)
+    new = sh(['git', '-C', MAIN, 'diff', '--cached', '--name-only']).stdout.split()
+    changed = sorted({c['id'] for c in ok if any(p.startswith(f"lessons/{c['slug']}/") for p in new)})
+    msg = (f'Publish checked lessons: {len(changed)} new or updated ({counts} passing in all)\n\n'
+           f'Lessons that passed the gate (audit, check_layout 0 FAIL, cells contain their boxes, no slash fractions): {len(ok)}\n'
+           + ''.join(f'  {g}: {by[g]}\n' for g in GRADES if g in by)
+           + f'New or changed in this commit: {len(changed)}\n'
+           f'Main lessons/index.json: {len(idx["lessons"])} lessons; index.html READY links rebuilt from it.\n\n' + TRAILER)
+    sh(['git', '-C', MAIN, 'commit', '-q', '-F', '-'], input=msg)
+    commit = sh(['git', '-C', MAIN, 'rev-parse', 'HEAD']).stdout.strip()
+    if not push: print('committed (not pushed)', commit, flush=True); return commit
+    for i in range(5):
+        r = sh(['git', '-C', MAIN, 'push', 'origin', 'main'], check=False)
+        if r.returncode == 0:
+            print(f'PUSHED {commit}: {len(changed)} new or updated, {len(ok)} passing ({counts})', flush=True); return commit
+        print('push failed, retrying:', r.stderr.strip()[-200:], flush=True)
+        if i < 4:
+            time.sleep(2 ** (i + 1))
+            if 'non-fast-forward' in r.stderr or 'fetch first' in r.stderr:
+                sh(['git', '-C', MAIN, 'pull', '--rebase', 'origin', 'main'], check=False)
+    print('PUSH FAILED (commit is on local main in', MAIN, ')', flush=True)
+    return None
+
+
 def main(argv):
+    """--dry: check only. --no-push. -j N parallel checks (default 3, held back while under 2.5 GB is free).
+    --first N: first push once N lessons pass (default 15) or after --first-min minutes (default 12) with any pass;
+    --every N: push again every N new passes (default 20)."""
+    import threading
+    from concurrent.futures import wait, FIRST_COMPLETED
     dry, push = '--dry' in argv, '--no-push' not in argv
-    jobs = int(argv[argv.index('-j') + 1]) if '-j' in argv else 2
-    cands = load()
+    arg = lambda k, d: type(d)(argv[argv.index(k) + 1]) if k in argv else d
+    jobs, first_n, first_min, every = arg('-j', 3), arg('--first', 15), arg('--first-min', 12.0), arg('--every', 20)
+    t0 = time.time()
+    cands = priority(load())
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
     for c in cands: c['hash'] = digest(c)
     todo = [c for c in cands if cache.get(c['id'], {}).get('hash') != c['hash']]
-    print(f'{len(cands)} candidates, {len(todo)} to check ({len(cands) - len(todo)} cached)', flush=True)
+    print(f'{len(cands)} candidates, {len(todo)} to check ({len(cands) - len(todo)} cached); '
+          f'by priority: ' + ', '.join(f'{n} {sum(1 for c in cands if c["rank"] == r)}' for r, n in
+                                        enumerate(['W11', 'W12-14', 'W07-10', 'rest'])), flush=True)
+    lock = threading.Lock()
 
     def run(c):
-        t0 = time.time(); r = check(c)
-        print(f"  {'PASS' if not r else 'FAIL'} {c['id']} ({time.time() - t0:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
-        return c, r
-    with ThreadPoolExecutor(max(1, jobs)) as ex:
-        for c, r in ex.map(run, todo):
+        while avail_mb() < 2500: time.sleep(5)    # WeasyPrint is memory hungry: wait for room
+        t1 = time.time(); r = check(c)
+        print(f"  {'PASS' if not r else 'FAIL'} {c['id']} [{['W11', 'W12-14', 'W07-10', 'rest'][c['rank']]}] "
+              f"({time.time() - t1:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
+        with lock:
             cache[c['id']] = {'hash': c['hash'], 'pass': not r, 'reasons': r, 'checked': time.strftime('%Y-%m-%d %H:%M')}
             tmp = CACHE + '.tmp'; json.dump(cache, open(tmp, 'w'), indent=1, ensure_ascii=False); os.replace(tmp, CACHE)
+        return c
 
-    ok, failed = [], []
-    for c in cands:
-        e = cache[c['id']]
-        if not e['pass']: failed.append((c['id'], '; '.join(e['reasons']))); continue
-        if digest(c) != c['hash']:                  # edited while it was being checked: next run checks it again
-            failed.append((c['id'], 'changed during the check, re-run')); continue
-        ok.append(c)
+    def passing():
+        ok, failed = [], []
+        for c in cands:
+            e = cache.get(c['id'])
+            if not e or e.get('hash') != c['hash']: continue           # not checked yet
+            if not e['pass']: failed.append((c['id'], '; '.join(e['reasons']))); continue
+            if digest(c) != c['hash']: failed.append((c['id'], 'changed during the check, re-run')); continue
+            ok.append(c)
+        return ok, failed
 
-    by = {}
-    for c in ok: by[c['grade']] = by.get(c['grade'], 0) + 1
-    counts = ', '.join(f'{g} {by[g]}' for g in GRADES if g in by) or 'none'
-    commit = None
-    if not dry and ok:
-        ensure_main()
-        idx = publish(ok)
-        probs = verify(idx, ok)
-        if probs:
-            sh(['git', '-C', MAIN, 'checkout', '--', '.']); sh(['git', '-C', MAIN, 'clean', '-fdq'])
-            print('VERIFY FAILED, main left unchanged:\n  ' + '\n  '.join(probs)); return 1
-        sh(['git', '-C', MAIN, 'add', '-A'])
-        if sh(['git', '-C', MAIN, 'diff', '--cached', '--quiet'], check=False).returncode == 0:
-            print('main already up to date, nothing to commit')
-        else:
-            new = sh(['git', '-C', MAIN, 'diff', '--cached', '--name-only']).stdout.split()
-            changed = sorted({c['id'] for c in ok if any(p.startswith(f"lessons/{c['slug']}/") for p in new)})
-            msg = (f'Publish {len(ok)} checked lessons ({counts})\n\n'
-                   f'Lessons that passed the gate (audit, check_layout 0 FAIL, no slash fractions) and are on main: {len(ok)}\n'
-                   + ''.join(f'  {g}: {by[g]}\n' for g in GRADES if g in by)
-                   + f'New or changed in this commit: {len(changed)}\n'
-                   f'Main lessons/index.json: {len(idx["lessons"])} lessons; index.html READY links rebuilt from it.\n\n' + TRAILER)
-            sh(['git', '-C', MAIN, 'commit', '-q', '-F', '-'], input=msg)
-            commit = sh(['git', '-C', MAIN, 'rev-parse', 'HEAD']).stdout.strip()
-            if push:
-                for i in range(5):
-                    r = sh(['git', '-C', MAIN, 'push', 'origin', 'main'], check=False)
-                    if r.returncode == 0: print('pushed', commit); break
-                    print('push failed, retrying:', r.stderr.strip()[-200:]); time.sleep(2 ** (i + 1))
-                else:
-                    print('PUSH FAILED (commit is on local main in', MAIN, ')'); return 1
+    commits, published = [], set()
+    def maybe_publish(final=False):
+        ok, _ = passing()
+        new = {c['id'] for c in ok} - published
+        if dry or not new: return
+        due = final or (not published and (len(new) >= first_n or (time.time() - t0) / 60 >= first_min)) \
+              or (published and len(new) >= every)
+        if not due: return
+        cm = publish_round(ok, push, new)
+        if cm: commits.append(cm)
+        if cm or not push: published.update(c['id'] for c in ok)
 
-    print(f'\npublished: {len(ok)} ({counts}){" [dry run]" if dry else ""}')
+    with ThreadPoolExecutor(max(1, jobs)) as ex:
+        pend = {ex.submit(run, c) for c in todo}
+        while pend:
+            done, pend = wait(pend, timeout=30, return_when=FIRST_COMPLETED)
+            for f in done: f.result()
+            maybe_publish()
+    maybe_publish(final=True)
+
+    ok, failed = passing()
+    by, counts = counts_of(ok)
+    print(f'\npublished: {len(ok)} ({counts}){" [dry run]" if dry else ""}  ({(time.time() - t0) / 60:.0f} min)')
     print(f'failed: {len(failed)}')
     for i, r in failed: print(f'  {i}: {r}')
-    if commit: print('main commit:', commit)
+    if commits: print('main commits:', ' '.join(commits))
     return 0
 
 

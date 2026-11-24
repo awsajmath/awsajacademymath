@@ -3,7 +3,7 @@ Sources: WRM Y2 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach 
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 in a Tens / Ones chart,
 with a dashed ring round the 10 ones that are exchanged for 1 ten."""
 import svg
-from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._g1_add_sub import to_chart, place, ns, eq, fit, yn_line
 
 EXCH = eq("{S} ones = 1 ten {S} ones")
@@ -18,8 +18,8 @@ L = dict(
     wrm="WRM Year 2 · Autumn Block 2 · Step 16",
     warm_domains=["Money", "Time", "Length", "Shapes"],
     warm=[
-        dict(low=dict(q=f'Which coin is worth 10 cents?{choices(["a dime", "a penny"])}', a="a dime", slide="Which coin is worth 10 cents: a dime or a penny?"),
-             high=dict(q=f'3 nickels =<p class="big">{SBOX} cents</p>', a="15", slide="3 nickels = ___ cents")),
+        dict(low=dict(q=f'Circle the coin worth 10 dh.{coins_svg([[1], [10]], sep=60, grade="Grade 1")}', a="the 10 dh coin", slide="Circle the coin worth 10 dh."),
+             high=dict(q=f'How much money?{coins_svg([5, 5, 5], grade="Grade 1")}<p class="big">{SBOX} dirhams</p>', a="15", slide="5 dh + 5 dh + 5 dh = ___ dirhams")),
         dict(low=dict(q=f'What month comes after <b>March</b>?{choices(["April", "February"])}', a="April", slide="What month comes after March? April or February?"),
              high=dict(q=f'Today is <b>Wednesday</b>. What day was yesterday?{choices(["Tuesday", "Thursday"])}', a="Tuesday", slide="Today is Wednesday. What day was yesterday? Tuesday or Thursday?")),
         dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a flower", "a palm tree"])}', a="a palm tree", slide="Which is taller: a flower or a palm tree?"),
@@ -28,9 +28,9 @@ L = dict(
              high=dict(q=f'A pentagon and a triangle have {SBOX} sides altogether.', a="8", slide="A pentagon and a triangle have ___ sides altogether.")),
     ],
     prereq=[
-        dict(q=f'<p class="big">5 + 6 = {SBOX}</p>', a="11", slide="5 + 6 = ___"),
+        dict(q='<p class="big">5 + 6 =</p>', calc=True, a="11", slide="5 + 6 = ___"),
         dict(q=f'What is 14? <div class="vis">{svg.dots(14, 5)}</div><p class="frame">{SBOX} ten {SBOX} ones</p>', a="1 ten 4 ones", slide="14 = ___ ten ___ ones"),
-        dict(q=f'<p class="big">35 + 21 = {SBOX}</p>', a="56", slide="35 + 21 = ___"),
+        dict(q='<p class="big">35 + 21 =</p>', calc=True, a="56", slide="35 + 21 = ___"),
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten"), ("ones", "single cubes"), ("tens", "rods worth 10")],
@@ -73,7 +73,7 @@ L = dict(
              a="63 · 63 · 93 · 93. Swapping the ones digits gives the same total."),
         dict(stars=2, prompt="Which need an exchange? Circle yes or no.", work=yn_line("52 + 36") + yn_line("38 + 25") + yn_line("64 + 17") + yn_line("71 + 22"),
              a="No · Yes · Yes · No"),
-        dict(stars=3, prompt="What could the missing digits be?", work=eq("{S}9 + {S}3 = 62") + eq("{S}9 + {S}3 = 62") + '<div class="drawbox"></div>',
+        dict(stars=3, work_grid=True, prompt="What could the missing digits be?", work=eq("{S}9 + {S}3 = 62") + eq("{S}9 + {S}3 = 62") + '<div class="drawbox"></div>',
              a="19 + 43, 29 + 33, 39 + 23 or 49 + 13 (the tens make 5, plus the exchanged ten)"),
         dict(stars=3, prompt="Tiny says 46 + 2_ = 7_ will not work. Do you agree?", work=yes_no() + eq("46 + 2{S} = 7{S}") + '<div class="drawbox"></div>',
              a="No. Use an exchange: e.g. 46 + 27 = 73 (any ones digit 4 to 9)"),
@@ -94,7 +94,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the exchange is a real swap: 10 cubes for 1 rod. Then count the new ten with the tens.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart; ring 10 ones and swap them for a rod.</p>
 <h4>Avoid</h4><p>Saying “carry the 1”. Keep it as a swap of objects, not a written trick.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: money, time, length, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract (fluency), place value, shapes, add 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add ones across 10: 5 + 6 = 11.</li><li>14 = 1 ten and 4 ones.</li><li>Add without an exchange: 35 + 21 = 56.</li></ul>
 <div class="dnm"><b>Gate:</b> if 10 ones = 1 ten is not secure, stop and rehearse the exchange physically (count 10 cubes, swap for a rod) before any addition. The whole step depends on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 ones for 1 ten</li><li><b>ones</b> = single cubes</li><li><b>tens</b> = rods worth 10</li></ul>
@@ -109,10 +109,13 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: add ones, exchange, add tens, recombine. Leave the ★★★ missing digits until the exchange is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>35 + 26: 11 ones = 1 ten 1 one, 61. Shows: adds ones, exchanges, recombines.</li><li>43 + 21 no, 27 + 35 yes. Shows: predicts the exchange from the ones.</li></ul>
 <h4>Show call</h4><p>True or false: “37 + 25 = 62.” Show the exchange. (True: 7 + 5 = 12 ones, exchange, 6 tens 2 ones.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ones = 1 ten and ___ ones, so I exchange.” “I need an exchange because the ones make 10 or more.”</p><h4>Support</h4><p>Base 10, a Tens / Ones chart and a ten frame on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Let students point before they write.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point before they write.")
 for p, g in zip(L["prereq"], [
     _gd(point="Add ones past 10.", say="“5 + 5 = 10, and 1 more is 11.”",
         ell="Frame: “5 and 6 make ___.” Choral, then partners.",
@@ -128,7 +131,7 @@ for p, g in zip(L["prereq"], [
         tier2="Build 35 and 21 with base 10 and push them together.",
         watch="Adding a ten to a one (35 + 21 = 47). Response: “Ones with ones, tens with tens.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="When the ones make 10 or more, exchange 10 ones for 1 ten.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: exchange, ones, tens.", point="When the ones make 10 or more, exchange 10 ones for 1 ten.",
                        ell="Pre-teach 3 words only: exchange, ones, tens. Act out “exchange”: give 10 cubes, get 1 rod back.",
                        student="“___ ones = 1 ten and ___ ones, so I exchange.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: physically swap 10 cubes for a rod in the chart before any writing. Keep the new ten in view.")
@@ -230,3 +233,55 @@ for p, g in zip(L["exit"], [
         watch="Using the tens to decide. Response: “Which digits decide? Only the ones.”",
         reveals="No for 43 + 21, yes for 27 + 35. Students who look at the tens need the ten frame routine again."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design upgrade (year batch yb02): spaced warm-up, student lines, tools, the WHY in the notes ----------
+from defs._yb02 import upall, W, calc as _calc, picks as _picks
+L["student_intro"] = "In this lesson we will add two 2-digit numbers. When the ones make 10 or more, we exchange 10 ones for 1 ten."
+L["warm4"] = [
+    W(_calc("12 − 4"), "8", "12 − 4 = ___", "Subtract", "fluency", calc=True),
+    W(f'Circle the number with 6 tens and 3 ones.{_picks(36, 63, 603)}', "63", "Circle 6 tens and 3 ones: 36, 63, 603.", "Place value", "last month"),
+    W(f'Circle the shape with 4 corners.<div class="vis">{svg.shapes_row()}</div>', "the square", "Circle the shape with 4 corners.", "Shapes", "last term"),
+    W(_calc("57 + 30"), "87", "57 + 30 = ___", "Add", "last week", calc=True),
+]
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+TF = lambda a, b: {"k": "tenframe", "count": a, "count2": b}
+upall(L, {
+    "prereq": [
+        dict(intro="In this problem we add 5 and 6.", tools=[TF(10, 1)], steps=["5 + 5 = 10.", "1 more is 11."]),
+        dict(intro="In this problem we find the ten in 14.", tools=[{"k": "bundles", "tens": 1, "ones": 4}], steps=["Find the full row of 10.", "That is 1 ten.", "4 ones are left."]),
+        dict(intro="In this problem we add 35 and 21.", tools=[PV(56)], steps=["Ones: 5 + 1 = 6.", "Tens: 3 + 2 = 5.", "Write 56."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we exchange 10 ones for 1 ten.", tools=[PV(14), TF(10, 4)],
+             steps=["Count the ones: 14.", "Ring 10 ones.", "Swap them for 1 ten.", "Say: “14 ones = 1 ten and 4 ones.”"],
+             say="“10 ones are the same amount as 1 ten, so we can swap them. The number does not change.”"),
+        dict(intro="In this problem we add 45 and 37.", tools=[PV(82), {"k": "bundles", "tens": 7, "ones": 12}],
+             steps=["Ones: 5 + 7 = 12.", "12 is 10 or more: exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 82."],
+             point="Add the ones first: they can make a new ten. The new ten joins the tens."),
+        dict(intro="In this problem we check Tiny's answer, 513.", tools=[PV(63)],
+             steps=["Ones: 7 + 6 = 13.", "13 ones = 1 ten and 3 ones.", "Tens: 2 + 3 + 1 = 6.", "27 + 36 = 63, not 513."]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we add 38 and 24.", tools=[PV(62)], steps=["Ones: 8 + 4 = 12.", "Exchange: 1 ten and 2 ones.", "Tens: 3 + 2 + 1 = 6.", "Write 62."]),
+        dict(intro="In this problem we decide: exchange or not?", tools=[TF(10, 3)], steps=["Cover the tens.", "Add the ones.", "10 or more? Yes. Less? No."],
+             point="Only the ones can make a new ten, so only the ones decide."),
+        dict(intro="In this problem we see how Kim knows.", tools=[TF(10, 7), PV(47)], steps=["Ones: 8 + 9 = 17.", "17 is more than 10: exchange.", "Tens: 2 + 1 + 1 = 4.", "Write 47."]),
+        dict(intro="In this problem the ones make exactly 10.", tools=[{"k": "partwhole", "whole": "?", "parts": [37, 43]}, PV(80)],
+             steps=["Ones: 7 + 3 = 10.", "Exchange: 1 ten and 0 ones.", "Tens: 3 + 4 + 1 = 8.", "Write 80."]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we exchange 12 ones.", tools=[TF(10, 2)]),
+        dict(intro="In this problem we add 47 and 15.", tools=[PV(62)]),
+        dict(intro="In this problem we add three times, with an exchange each time.", tools=[PV(51)]),
+        dict(intro="In this problem we find Tiny's mistake.", tools=[PV(41)]),
+        dict(intro="In this problem we look for a pattern.", tools=[PV(63)]),
+        dict(intro="In this problem we decide: exchange or not?", tools=[TF(10, 4)]),
+        dict(intro="In this problem we find missing digits.", tools=[PV(62)]),
+        dict(intro="In this problem we check what Tiny says.", tools=[PV(73)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we add 35 and 26.", steps=["Ones: 5 + 6 = 11.", "Exchange: 1 ten and 1 one.", "Tens: 3 + 2 + 1 = 6.", "Write 61."]),
+        dict(intro="In this problem we decide: exchange or not?", steps=["Add the ones.", "10 or more: yes.", "Say why."]),
+    ],
+})
