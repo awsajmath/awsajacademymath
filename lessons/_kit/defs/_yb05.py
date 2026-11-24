@@ -42,9 +42,9 @@ def _add(g, t):
 
 def _ans_w(a, n):
     """width in mm for a box holding the answer (the first n answers of the answer text)."""
-    toks = re.findall(r'[\d][\d,./]*', a or "")
+    toks = re.findall(r'\d+ r \d+|[\d][\d,./]*', a or "")
     t = max(toks[:max(n, 1)], key=len) if toks else ""
-    return max(len(t) * 6.4 + 4, 0)
+    return min(max(len(t.replace(' ', '')) * 6.4 + 6, 0), 34)
 
 
 def fit_boxes(L, minw=None):
