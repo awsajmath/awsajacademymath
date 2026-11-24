@@ -43,3 +43,4 @@ Everything big, clear, uncluttered and centered; no tiny boxes in big cells; not
 - Numbers as digits; one question per box; never two steps hidden in one sentence (split them: "1. ... 2. ...").
 - Teacher wording: short and step by step; sentence frames for students ("I see ___. There are ___.").
 - Read your text aloud once: if a 2nd-language 7-year-old could not follow it, simplify.
+- Answer boxes (Tim, 24 Nov, replaces "tall" in Q4): landscape like a picture frame. Height = the grade box height; width = the bigger of the fitted answer width and 1.5 x height (G2: 17 mm tall, at least 26 mm wide).
