@@ -1639,6 +1639,76 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 5",
    "ccss": "4.OA.B.4"
+  },
+  {
+   "id": "PK_1_less",
+   "grade": "PK",
+   "title": "1 less",
+   "path": "lessons/pk-1-less/",
+   "sheet": "lessons/pk-1-less/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 5",
+   "ccss": "K.CC.B.4"
+  },
+  {
+   "id": "PK_1_more",
+   "grade": "PK",
+   "title": "1 more",
+   "path": "lessons/pk-1-more/",
+   "sheet": "lessons/pk-1-more/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 4",
+   "ccss": "K.CC.B.4"
+  },
+  {
+   "id": "PK_Describe_position",
+   "grade": "PK",
+   "title": "Describe position",
+   "path": "lessons/pk-describe-position/",
+   "sheet": "lessons/pk-describe-position/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 4 · Step 4",
+   "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Find_4_and_5",
+   "grade": "PK",
+   "title": "Find 4 and 5",
+   "path": "lessons/pk-find-4-and-5/",
+   "sheet": "lessons/pk-find-4-and-5/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
+   "id": "PK_Represent_4_and_5",
+   "grade": "PK",
+   "title": "Represent 4 and 5",
+   "path": "lessons/pk-represent-4-and-5/",
+   "sheet": "lessons/pk-represent-4-and-5/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 3",
+   "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
+   "id": "PK_Shapes_in_the_environment",
+   "grade": "PK",
+   "title": "Shapes in the environment",
+   "path": "lessons/pk-shapes-in-the-environment/",
+   "sheet": "lessons/pk-shapes-in-the-environment/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 4 · Step 3",
+   "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Subitise_4_and_5",
+   "grade": "PK",
+   "title": "Subitise 4 and 5",
+   "path": "lessons/pk-subitise-4-and-5/",
+   "sheet": "lessons/pk-subitise-4-and-5/sheet.html",
+   "slides": 16,
+   "wrm": "WRM Reception · Autumn Block 5 · Step 2",
+   "ccss": "K.CC.B.5"
   }
  ]
 }
