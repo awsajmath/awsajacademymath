@@ -262,6 +262,7 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
+.cell.stack > .vis { flex: 1 1 auto; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }
@@ -545,24 +546,24 @@ def _head(html):
 
 
 def _cell(p, n, cls='', stars=None):
+    # a picture and its sentence in one cell (teacher, 24 Nov): STACKED, picture full width on top and scaled up, the
+    # sentence below in the grade's large type. Side by side only when the cell is wide and the sentence stays large.
     wk = p.get('work', '')
-    if p.get('wide') and not p.get('img') and wk.startswith('<div class="vis">') and 'class="box' in wk:
-        o = RH.outer_svg(wk)                   # a picture then answer lines in the work: picture left, lines right
-        if o and wk.startswith(f'<div class="vis">{o}</div>'):
-            rest = wk[len(f'<div class="vis">{o}</div>'):]
-            st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
-            rest = _answers(rest, GRADE, 94)[0]
-            return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
-                    f'<div class="pw pwr"><div class="vis">{o}</div><div class="pwork">{rest}</div></div></div>')
-    if p.get('wide') and p.get('img'):        # full-width picture problem: picture left, writing right, both grow
+    pic = None
+    if p.get('wide') and p.get('img'): pic, rest = RS.visual(p), wk
+    elif p.get('wide') and wk.startswith('<div class="vis">') and 'class="box' in wk:
+        o = RH.outer_svg(wk)
+        if o and wk.startswith(f'<div class="vis">{o}</div>'): pic, rest = f'<div class="vis">{o}</div>', wk[len(f'<div class="vis">{o}</div>'):]
+    if pic is not None:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
-        wk, pwc = p.get('work', ''), 'pw'
-        if 'class="box' in wk:                 # size the answer lines for the work side (wider work side if they need it)
-            wk2, ok = _answers(wk, GRADE, 70)
-            if not ok: wk2, pwc = _answers(wk, GRADE, 94)[0], 'pw pwr'
-            wk = wk2
-        return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
-                f'<div class="{pwc}">{RS.visual(p)}<div class="pwork">{wk}</div></div></div>')
+        head = f'<div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
+        F = ANS_H.get(GRADE, 15) / 1.35
+        side, ok = _answers(rest, GRADE, 70) if 'class="box' in rest else (rest, True)
+        fs = [float(x) for x in re.findall(r'font-size:calc\(([0-9.]+)mm', side)]
+        if 'class="box' in rest and ok and fs and min(fs) >= .95 * F and 'u wd"' not in side:
+            return f'<div class="cell {cls} full">{head}<div class="pw">{pic}<div class="pwork">{side}</div></div></div>'
+        below = _answers(rest, GRADE, 164)[0] if 'class="box' in rest else rest
+        return f'<div class="cell {cls} full stack">{head}{pic}<div class="pwork">{below}</div></div>'
     cp = calc_parts(p)
     if cp:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''

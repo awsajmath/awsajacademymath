@@ -8,7 +8,7 @@ rectangle in parts that are not the same size (a non-example)."""
 from lessons import BOX, SBOX, yes_no, coins_svg, _gd
 from defs._cc_b2 import (rect_grid, tally, frame, vis, finish, sheet_guide, warm_guide)
 
-ROWS = frame(f'{SBOX} rows of {SBOX}') + frame(f'{BOX} squares')
+ROWS = frame(f'{SBOX} rows') + frame(f'{SBOX} in each row') + frame(f'{BOX} squares')
 GR = lambda r, c: [{"k": "grid", "rows": r, "cols": c}, {"k": "array", "rows": r, "cols": c, "showTotal": True}]
 
 L = dict(
