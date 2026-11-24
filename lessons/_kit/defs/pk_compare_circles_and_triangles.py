@@ -1,0 +1,183 @@
+"""PK4 · Compare circles and triangles (Block 4 Step 2).
+Sources: WRM Reception Autumn Block 4 (Light and dark) Step 2: the teaching slides (mixed circles and triangles of
+different sizes, colors and turns: "What do you notice about the shapes?"; "I know this is a triangle because it has
+three straight sides / 3 corners"; "I know this is a circle because it is round"; a mystery box of shapes to sort by
+size and type), the step page (notes and guidance, key questions, sentence stems, adult-led activities: a mystery box,
+big triangles made with sticks and ropes, printing with flat faces, a tuff tray) and its Guide D teaching guide.
+All pictures are redrawn."""
+from defs._pk_b2 import (_gd, V, side, stack, row, dplate, numcards, shp, boxshapes, frame, drawbox, guide, WARM_GUIDE,
+                         attach, match, A)
+
+PALE = "#fffdf7"
+MIX = side(shp("circle", 110, "#ffd84a"), shp("triangle", 120, "#8e5cc0"), shp("tri_right", 110, "#d33"), shp("circle", 140, "#7cc45a"),
+           shp("triangle", 110, "#2f6fd1", 180), gap=26)
+
+L = dict(
+    id="PK_Compare_circles_and_triangles", warm_h=30, check_h=46,
+    tools=["shapes2d", "counters"],
+    grade="PK4",
+    title="Compare circles and triangles",
+    ican="I can say how circles and triangles are the same or different.",
+    ccss="K.G.B.4",
+    wrm="WRM Reception · Autumn Block 4 · Step 2",
+    student_intro="In this lesson we will say how shapes are the same or different.",
+    warm4=[
+        dict(q=f'<p>How many dots? Circle the number.</p>{V(stack(dplate("2up", s=120), numcards([1, 2, 3], w=60, h=70, fs=48, gap=20), gap=18))}',
+             a="2", slide="How many dots? Circle the number.", strand="Numbers to 3", when="last month"),
+        dict(q=f'<p>Circle the mistake.</p>{V(row(["cat", "dog", "cat", "dog", "dog", "cat"], s=70))}',
+             a="the second dog in a row (5th picture)", slide="Circle the mistake.", strand="Patterns", when="last month"),
+    ],
+    prereq=[
+        dict(q=f'Circle the triangle.{V(boxshapes([("circle", None, 0), ("triangle", None, 0)], s=110))}', a="the triangle (right)", slide="Circle the triangle."),
+        dict(q=f'Circle the big circle.{V(side(shp("circle", 70), shp("circle", 150), gap=50))}', a="the circle on the right", slide="Circle the big circle."),
+    ],
+    intro=dict(
+        vocab=[("same", "alike"), ("different", "not the same"), ("sort", "put the same ones together")],
+        svg=side(shp("triangle", 120), shp("triangle", 80, "#9ecbe8", 180), shp("tri_right", 110, "#ffd84a"), gap=40),
+        rule="A triangle is still a triangle when it is big, small or turned.",
+        stem="I know this is a ___ because ___.",
+    ),
+    ido=[
+        dict(prompt="What do you notice about the shapes?", svg=MIX,
+             a="there are circles and triangles; they are different sizes, colors and turns",
+             notes="Point to each shape. ASK: 'What do you notice?' Accept: 'big, small, yellow, pointy.' Then point to the edges: "
+                   "'This one is round: a circle. This one has 3 corners: a triangle.' SAY: 'Color and size do not change the shape.'"),
+        dict(prompt="Is this a triangle?", svg=side(shp("triangle", 200, "#ffd84a", 180), shp("triangle", 200, "#ffd84a"), gap=60),
+             a="yes. “It has 3 straight sides and 3 corners.”",
+             notes="Hold up a triangle with the point down. ASK: 'Is it a triangle?' Touch and count: 3 corners, 3 straight sides. "
+                   "Turn it slowly: 'It is still a triangle.' All say: 'I know this is a triangle because it has 3 corners.'"),
+    ],
+    wedo=[
+        dict(prompt="Find a shape the same as mine.", svg=side(frame(shp("circle", 140, "#2f6fd1"), pad=10, fill="#fff7d6"),
+                                                              boxshapes([("triangle", None, 0), ("circle", "#ffd84a", 0), ("tri_right", None, 0)], s=100), gap=60),
+             a="the yellow circle: “It is the same because it is round.”",
+             notes="Hold up a blue circle. A child finds a shape the same from the tray. ASK: 'Why is it the same?' (It is round.) "
+                   "SAY: 'It is a different color. It is still a circle.'"),
+        dict(prompt="Find a shape that is different.", svg=side(frame(shp("triangle", 140, "#d33"), pad=10, fill="#fff7d6"),
+                                                               boxshapes([("triangle", "#7cc45a", 180), ("circle", None, 0), ("tri_thin", None, 0)], s=100), gap=60),
+             a="the circle: “It is different because it is round. It has no corners.”",
+             notes="Hold up a red triangle. ASK: 'Which shape is different?' A child points to the circle. "
+                   "Student: 'It is different because it is round.' Then: 'Is the thin one a triangle?' (Yes, 3 corners.)"),
+        dict(prompt="Sort the shapes: circles and triangles.", svg=stack(A.hoops2(labels=(shp("circle", 60), shp("triangle", 60)), w=230, h=130),
+                                                                      side(shp("circle", 70, "#ffd84a"), shp("triangle", 80, "#7cc45a"), shp("circle", 50, "#d33"), shp("tri_right", 70), gap=24), gap=24),
+             a="circles in the circle hoop; triangles in the triangle hoop",
+             notes="Take shapes from the mystery box. A child puts each one in a hoop. ASK: 'How do you know?' "
+                   "All say: 'These shapes have been sorted by shape.'"),
+        dict(prompt="Sort the shapes: big and small.", svg=side(shp("circle", 150, "#9ecbe8"), shp("triangle", 70), shp("triangle", 150, "#ffd84a"), shp("circle", 60, "#7cc45a"), gap=30),
+             a="big: the big circle and big triangle; small: the small triangle and small circle",
+             notes="Sort the same shapes a new way: big and small. SAY: 'A big circle and a small circle are both circles.' "
+                   "All say: 'These shapes have been sorted by size.'"),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Circle the shape that is different.", svg=boxshapes([("triangle", None, 0), ("triangle", "#9ecbe8", 180), ("circle", "#ffd84a", 0), ("tri_right", "#7cc45a", 0)], s=100, gap=24),
+             a="the circle (3rd)"),
+        dict(stars=1, prompt="Match the same shapes.", svg=match([shp("circle", 90, "#d33"), shp("triangle", 90, "#2f6fd1")],
+                                                                 [frame(shp("triangle", 70, "#ffd84a", 180), pad=8), frame(shp("circle", 60, "#7cc45a"), pad=8)]),
+             a="circle to circle, triangle to triangle"),
+        dict(stars=2, wide=True, prompt="Color all the triangles.", svg=side(shp("tri_thin", 110, PALE), shp("circle", 100, PALE), shp("triangle", 80, PALE, 180),
+                                                                               shp("tri_right", 110, PALE), shp("circle", 70, PALE), gap=26),
+             a="the 3 triangles (1st, 3rd, 4th)"),
+        dict(stars=3, prompt="Draw a small triangle.", svg=drawbox(320, 200),
+             a="a small triangle: 3 straight sides, 3 corners"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Is this a triangle? Say how you know.", svg=shp("triangle", 220, "#8e5cc0", 180), work="",
+             a="yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 4 · Step 2 · Compare circles and triangles"
+L["guide_url"] = "https://drive.google.com/file/d/1X72Gm4GG7fUpQhmOZzGv2moogDefkbpJ/view"
+L["guide"] = guide(
+    one_line="A shape stays the same shape when its size, color or turn changes. Children compare circles and triangles by what they have: “I know this is a ___ because ___.”",
+    dnm="compare by sides, corners and round edges, not by color or size.",
+    model="A tray of circles and triangles: different sizes, colors, turns and kinds of triangle.",
+    avoid="New shape names (squares come later). Sorting by color only.",
+    rotate="numbers to 3, patterns",
+    check=["Find the triangle.", "Find the big circle."],
+    gate="if a child cannot name a circle and a triangle, re-show last lesson's tiles: name, trace and count together.",
+    words=["<b>same</b> = alike", "<b>different</b> = not the same", "<b>sort</b> = put the same ones together"],
+    tw=["“What do you notice?”", "“Is it the same or different? Why?”", "“Is this still a triangle?”"],
+    routine="Look, trace the edge, count the corners, say same or different and why.",
+    ido_route=["Notice a mixed set: name each shape by its edge.", "Turn a triangle: still 3 sides, 3 corners."],
+    ido_watch=["<b>Upside-down is not a triangle:</b> rotate the tile slowly: “Still 3 sides, 3 corners.”"],
+    wedo="Find a shape the same, then one that is different; sort shapes from a mystery box by shape, then by size.",
+    wedo_watch=["<b>Sorts by color:</b> “Are the sides straight? Is it round? Sort by shape.”"],
+    youdo="Read each prompt aloud. Shape tiles on the tables. Check every child's first ★ problem.",
+    skip="Protect: circle the shape that is different. Leave the drawing (★★★) until comparing is secure.",
+    exit_items=["Child finds a shape the same as yours, then one different.", "Show an upside-down triangle: “Is this a triangle?” (yes: 3 sides, 3 corners)"],
+    showcall="Show a big red triangle and a small blue triangle. “Same or different? How?”",
+    sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
+    stems="“This shape is the same / different because ___.” “I know this is a ___ because ___.” “These shapes have been sorted by ___.”",
+    support="Hold a real tile; rotate it in front of the child.",
+    resources="WRM Reception Autumn Block 4 Step 2 slides and adult-led ideas (a mystery box, big triangles with sticks and ropes, printing with flat faces, a tuff tray). "
+              "Get ready: circles and triangles in different sizes, colors and kinds, a mystery box, 2 hoops, sticks or ropes.",
+)
+L["warm_guide"] = WARM_GUIDE
+L["learn_guide"] = _gd(intro="In this lesson we will say how shapes are the same or different.",
+                       point="A triangle is still a triangle when it is big, small or turned.",
+                       ell="Pre-teach 3 words: same (2 hands together), different (hands apart), sort (move into groups).",
+                       student="“I know this is a ___ because ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Real tiles; rotate them in front of the child.")
+S = lambda *names: [{"k": "shapes2d", "shapes": list(names), "show": ["sides", "vertices"]}]
+attach(L, {
+    "prereq": [
+        _gd(intro="Look at the shapes. Find the triangle.", steps=["Look at each shape.", "Find 3 corners.", "Circle the triangle."],
+            tools=S("circle", "triangle"), point="Name a triangle (last lesson).", ell="Frame: “This shape is a triangle.”", tier2="Hold real tiles.",
+            watch="Circling the circle. Response: “Does it have corners?”"),
+        _gd(intro="Look at the circles. Find the big one.", steps=["Look at both circles.", "Which is big?", "Circle it."],
+            tools=S("circle"), point="Use big and small.", ell="Show big with wide arms, small with hands close.", tier2="Put real circles on top of each other.",
+            watch="Circling the small one. Response: “Show me big with your arms. Which one?”",
+            stuck="Gate: if a child cannot name a circle and a triangle, re-show last lesson's tiles first."),
+    ],
+    "ido": [
+        _gd(intro="Look at the shapes. What do you notice?", steps=["Point to each shape.", "Is it round? Circle.", "Does it have 3 corners? Triangle."],
+            tools=S("circle", "triangle", "right triangle"), point="Notice shape, not color or size.", say="“What do you notice?”",
+            student="“This one is round. It is a circle.”", ell="Accept color words, then ask: “Round or corners?”", tier2="Sort real tiles in front of the child.",
+            watch="Naming by color. Response: “Is it round, or does it have corners?”"),
+        _gd(intro="This triangle points down. Is it a triangle?", steps=["Count the corners: 3.", "Trace the sides: 3 straight.", "Say: “It is still a triangle.”"],
+            tools=[{"k": "shapes2d", "shape": {"name": "triangle", "rotate": 180}, "show": ["sides", "vertices"]}], point="Turning does not change the shape.",
+            say="“Is it still a triangle?”", student="“I know this is a triangle because it has 3 corners.”", ell="Turn your hand: “turn.”",
+            tier2="Turn a real tile slowly.", watch="Saying no. Response: “Count the corners with me. Still 3.”"),
+    ],
+    "wedo": [
+        _gd(intro="Here is my circle. Find a shape the same.", steps=["Look at my shape: round.", "Find another round shape.", "Say why it is the same."],
+            tools=S("circle", "triangle"), point="Same shape, different color.", say="“Why is it the same?”",
+            student="“It is the same because it is round.”", ell="Frame: “It is the same because ___.”", tier2="Lay the tiles on top of each other.",
+            watch="Choosing by color. Response: “Same shape, not same color.”"),
+        _gd(intro="Here is my triangle. Find a shape that is different.", steps=["Look at my shape: 3 corners.", "Find a shape with no corners.", "Say why it is different."],
+            tools=S("triangle", "circle"), point="Different shape: round, no corners.", say="“Why is it different?”",
+            student="“It is different because it is round.”", ell="Frame: “It is different because ___.”", tier2="Feel the corners and the round edge.",
+            watch="Choosing the thin triangle. Response: “Count its corners. Is it a triangle?”"),
+        _gd(intro="Sort the shapes: circles and triangles.", steps=["Take a shape.", "Round or 3 corners?", "Put it in the right hoop."],
+            tools=S("circle", "triangle"), point="Sort by shape.", say="“How do you know?”",
+            student="“These shapes have been sorted by shape.”", ell="Point to each hoop label as you name it.", tier2="Only 4 shapes to sort.",
+            watch="Sorting by color. Response: “Round or corners?”"),
+        _gd(intro="Sort the shapes: big and small.", steps=["Take a shape.", "Big or small?", "Put it in the right group."],
+            tools=S("circle", "triangle"), point="Sort the same shapes a new way.", say="“Are they still circles?”",
+            student="“These shapes have been sorted by size.”", ell="Show big and small with your arms.", tier2="Compare 2 shapes at a time.",
+            watch="Thinking a small circle is not a circle. Response: “Is it round? Yes. A small circle.”"),
+    ],
+    "youdo": [
+        _gd(intro="Look at the shapes. Which one is different?", steps=["Look at each shape.", "3 corners or round?", "Circle the different one."],
+            tools=S("triangle", "circle"), point="Find the different shape.", ell="Frame: “It is different because it is round.”", tier2="Use real tiles to compare.",
+            tell="“Look at corners, not color.”", watch="Circling the blue triangle. Response: “Count its corners. Is it a triangle?”"),
+        _gd(intro="Match the shapes that are the same.", steps=["Look at a shape.", "Find the same shape.", "Draw a line."],
+            tools=S("circle", "triangle"), point="Match by shape, not color or turn.", ell="Frame: “It is the same because ___.”", tier2="Match real tiles first.",
+            tell="“Same shape. The color can be different.”", watch="Matching by color. Response: “Round or corners?”"),
+        _gd(intro="Look at the shapes. Which ones are triangles?", steps=["Look at each shape.", "Count the corners.", "Color the triangles."],
+            tools=S("triangle", "right triangle", "circle"), point="★★ Find triangles of different kinds.", ell="Frame: “This shape is a triangle.”",
+            tier2="Count corners with a finger.", tell="“Some triangles are thin or turned.”", watch="Missing the thin one. Response: “Count its corners.”"),
+        _gd(intro="Draw a small triangle.", steps=["Draw 3 straight sides.", "Make it small.", "Check: 3 corners."],
+            tools=S("triangle"), point="★★★ A triangle can be any size.", ell="Frame: “My triangle is small.”", tier2="Join 3 dots close together.",
+            tell="“Small, with 3 straight sides.”", watch="Drawing a circle. Response: “A triangle has corners.”", reveals="Draws a triangle to a size. Skip if overloaded."),
+    ],
+    "exit": [
+        _gd(intro="Look at this shape. Is it a triangle?", steps=["Count the corners: 3.", "Say: “Yes. It has 3 straight sides and 3 corners.”"],
+            tools=[{"k": "shapes2d", "shape": {"name": "triangle", "rotate": 180}, "show": ["sides", "vertices"]}],
+            point="Turning does not change the shape.", reveals="Says yes and names a property. Note who says no because it is turned.",
+            ell="Frame: “I know because ___.”", tier2="Allow a real tile to turn.",
+            watch="Saying no. Note it; do not correct during the exit ticket."),
+    ],
+})

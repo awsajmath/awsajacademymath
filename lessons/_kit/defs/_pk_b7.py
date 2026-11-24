@@ -581,3 +581,9 @@ def vopts(*svgs, gap=22, pad=10, write=False):
     """pictures one above the other, each in its own box (to circle one)."""
     out = stack(*[frame(s, pad=pad) for s in svgs], gap=gap)
     return _w(out) if write else out
+
+
+def darrow(w=50, h=70, col=INK):
+    """an arrow pointing down."""
+    return svg._svg(w, h, f'<line x1="{w/2}" y1="4" x2="{w/2}" y2="{h-18}" stroke="{col}" stroke-width="6"/>'
+                          f'<polygon points="{w/2-14},{h-22} {w/2},{h-2} {w/2+14},{h-22}" fill="{col}"/>')

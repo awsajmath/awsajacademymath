@@ -221,6 +221,17 @@
    "ccss": "1.NBT.B.2"
   },
   {
+   "id": "G1_Word_problems_within_20_bar_models",
+   "grade": "G1",
+   "title": "Solve one-step word problems within 20 using bar models",
+   "path": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+   "sheet": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/sheet.pdf",
+   "extra": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #2",
+   "ccss": "1.OA.A.1"
+  },
+  {
    "id": "G1_Sort_2D_shapes",
    "grade": "G1",
    "title": "Sort 2D shapes",
@@ -499,7 +510,7 @@
    "path": "lessons/g2-record-the-measurement-data-in-a-table/",
    "sheet": "lessons/g2-record-the-measurement-data-in-a-table/sheet.pdf",
    "extra": "lessons/g2-record-the-measurement-data-in-a-table/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #17",
    "ccss": "2.MD.D.9"
   },
@@ -1783,6 +1794,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "PK_Compare_circles_and_triangles",
+   "grade": "PK",
+   "title": "Compare circles and triangles",
+   "path": "lessons/pk-compare-circles-and-triangles/",
+   "sheet": "lessons/pk-compare-circles-and-triangles/sheet.pdf",
+   "extra": "lessons/pk-compare-circles-and-triangles/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 4 · Step 2",
+   "ccss": "K.G.B.4"
+  },
+  {
    "id": "PK_Compare_mass",
    "grade": "PK",
    "title": "Compare mass",
@@ -1805,6 +1827,17 @@
    "ccss": "K.MD.A.2"
   },
   {
+   "id": "PK_Composition",
+   "grade": "PK",
+   "title": "Composition",
+   "path": "lessons/pk-composition/",
+   "sheet": "lessons/pk-composition/sheet.pdf",
+   "extra": "lessons/pk-composition/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 1 · Step 7",
+   "ccss": "K.OA.A.3"
+  },
+  {
    "id": "PK_Composition_of_1_2_and_3",
    "grade": "PK",
    "title": "Composition of 1, 2 and 3",
@@ -1814,6 +1847,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 3 · Step 6",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "PK_Conceptual_subitising_to_5",
+   "grade": "PK",
+   "title": "Conceptual subitising to 5",
+   "path": "lessons/pk-conceptual-subitising-to-5/",
+   "sheet": "lessons/pk-conceptual-subitising-to-5/sheet.pdf",
+   "extra": null,
+   "slides": 14,
+   "wrm": "WRM Reception · Spring Block 1 · Step 8",
+   "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
    "id": "PK_Copy_and_continue_simple_patterns",
@@ -2022,6 +2066,17 @@
    "ccss": "K.CC.A.3, K.CC.B.5"
   },
   {
+   "id": "PK_Select_shapes_for_a_purpose",
+   "grade": "PK",
+   "title": "Select shapes for a purpose",
+   "path": "lessons/pk-select-shapes-for-a-purpose/",
+   "sheet": "lessons/pk-select-shapes-for-a-purpose/sheet.pdf",
+   "extra": "lessons/pk-select-shapes-for-a-purpose/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 1",
+   "ccss": "K.G.B.4"
+  },
+  {
    "id": "PK_Shapes_in_the_environment",
    "grade": "PK",
    "title": "Shapes in the environment",
@@ -2048,8 +2103,8 @@
    "title": "Subitise 0 to 5",
    "path": "lessons/pk-subitise-0-to-5/",
    "sheet": "lessons/pk-subitise-0-to-5/sheet.pdf",
-   "extra": null,
-   "slides": 14,
+   "extra": "lessons/pk-subitise-0-to-5/extra.pdf",
+   "slides": 16,
    "wrm": "WRM Reception · Spring Block 1 · Step 3",
    "ccss": "K.CC.B.5"
   },
