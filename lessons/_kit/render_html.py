@@ -239,7 +239,7 @@ def build(L, youdo=None, extra=None, exits=None):
     ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>',
+                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>',
                    notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
                               say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))
     # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid, 1 and 2 easier, 3 and 4 harder.
@@ -282,7 +282,7 @@ def build(L, youdo=None, extra=None, exits=None):
              '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
                    f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
-                   f'<div class="rule">Rule: {esc(I["rule"])}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
+                   f'<div class="rule">Rule: {I["rule"]}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
                    notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
                               do="Point to the picture as you say the rule.")))
     # problems

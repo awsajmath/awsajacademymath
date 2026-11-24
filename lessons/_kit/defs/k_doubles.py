@@ -80,7 +80,7 @@ L = dict(
              work=DS(4) + AS(4), a="Double 4 is 8. 4 + 4 = 8."),
         dict(stars=1, prompt="Complete the sentences.", svg=hands(3, 3),
              work=DS(3) + AS(3), a="Double 3 is 6. 3 + 3 = 6."),
-        dict(stars=2, prompt="Circle the double.", svg=svg.side_by_side(domino(2, 3, s=34), domino(4, 4, s=34), domino(1, 5, s=34), gap=30),
+        dict(stars=2, wide=True, prompt="Circle the double.", svg=svg.side_by_side(domino(2, 3, s=34), domino(4, 4, s=34), domino(1, 5, s=34), gap=30),
              work="", a="the middle domino (4 and 4)"),
         dict(stars=2, prompt="Draw counters to help. Complete.", svg=EMPTY,
              work=fr("Double {B} is 4."), a="2. Double 2 is 4."),

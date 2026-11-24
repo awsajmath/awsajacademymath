@@ -27,7 +27,7 @@ L = dict(
         dict(q='<p class="big">936 ÷ 4 =</p>', a="234", slide="936 ÷ 4 = ___", strand="Divide", when="last term", calc=True),
     ],
     prereq=[
-        dict(q='<p class="big">3/4 + 1/12 =</p>', a="10/12", slide="3/4 + 1/12 = ___", calc=True),
+        dict(q=f'Find 3/4 + 1/12.<div class="vis">{E((3, 4), "+", (1, 12), "=", (None, 12), fs=40)}</div>', a="10/12", slide="3/4 + 1/12 = ___"),
         dict(q=f'Write 9/6 as a mixed number.<div class="vis">{fbars([R(6, 9, nb=2, lab=(9, 6))], unit=200, h=40, fs=28)}</div><div class="vis">{E(("m", None, None, 6), fs=40)}</div>',
              a="1 3/6", slide="Write 9/6 as a mixed number."),
         dict(q=f'Complete.<div class="vis">{scale(2, 3, 2, n2=None)}</div>', a="4/6", slide="2/3 = ___/6"),

@@ -233,4 +233,4 @@ for p, g in zip(L["exit"], [
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
 
 from defs._yb01 import wide3 as _wide3
-_wide3(L)
+_wide3(L, n=2)

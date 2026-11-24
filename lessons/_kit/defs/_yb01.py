@@ -265,12 +265,12 @@ def grid_counters(red, white, per=2, r=20, gap=50):
     return svg._svg(12 + 2 * r + (per - 1) * gap, 12 + 2 * r + (rows - 1) * gap, body)
 
 
-def wide3(L, parts=("ido", "wedo", "youdo", "exit")):
+def wide3(L, parts=("ido", "wedo", "youdo", "exit"), n=3):
     """K (yb01): a sentence frame with 3 or more answer boxes on one line is too wide for a half-width cell
     (it runs past the cell edge), so that problem takes the full width. The picture stays in `svg` (slides keep it)."""
     import re
     for k in parts:
         for p in L[k]:
             frames = re.findall(r'<p class="frame">(.*?)</p>', p.get("work", ""), re.S)
-            if any(f.count('class="box') >= 3 for f in frames):
+            if any(f.count('class="box') >= n for f in frames):
                 p["wide"] = True

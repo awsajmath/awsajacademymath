@@ -1642,5 +1642,59 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-24 21:36"
+ },
+ "G5_Compare_and_order_numerator": {
+  "hash": "41bdcc7d94b31249e532af68696052f50e90b1e4770bba97b5505d409fd7c046",
+  "pass": false,
+  "reasons": [
+   "fraction: 55 slash fraction(s) (slides: \"1/5\" in \"erator) 4 Tiny says 1 4 < 1/5 because 4 < 5. Is Tiny righ\"; slides: \"4/9\" in \"STUDENTS: We compare 4/9 and 4/5. SAY: “What is the sa\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Compare_digit_values": {
+  "hash": "db51f037202b22d07be18cbc51f19f6a71c34d6ee7d985b0dde6eb83e6f68f8d",
+  "pass": false,
+  "reasons": [
+   "fraction: 108 slash fraction(s) (slides: \"1/10\" in \"es the place to its right and 1/10 of the place to its left · Gr\"; slides: \"1/10\" in \"es the place to its right and 1/10 of the place to its left I ca\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Convert_customary_units_of_length": {
+  "hash": "e2f4c6a7b19f33c0305727e4c2739dd648437eda55eaff99f8ce0210dd8f886b",
+  "pass": false,
+  "reasons": [
+   "fraction: 4 slash fraction(s) (slides: \"3/4\" in \"ultiply 8 × 12 = 2 Fractions 3/4 of 20 = 3 Decimals 4.6 × 10\"; slides: \"3/4\" in \"ds, miles) 1 8 × 12 = = 96 2 3/4 of 20 = = 15 3 4.6 × 10 = =\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Equivalent_fractions_and_simplifying": {
+  "hash": "10871da8cbd1da16f00cd2d475711015736dc95d5043a510f5910ea3a30c64d8",
+  "pass": false,
+  "reasons": [
+   "fraction: 31 slash fraction(s) (slides: \"6/9\" in \"STUDENTS: We simplify 6/9. SAY: “Ring the factors that\"; slides: \"2/3\" in \"any common factor left? Write 2/3. WATCH FOR: Dividing top and\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Equivalent_fractions_on_a_number_line": {
+  "hash": "5fc44327bfac8a0e9e08a4ea11a47e5b877a48c18c774377fb2e787b60b7169e",
+  "pass": false,
+  "reasons": [
+   "fraction: 60 slash fraction(s) (slides: \"4/6\" in \"point: 4 intervals. 3. Write 4/6. WATCH FOR: Counting the mark\"; slides: \"2/6\" in \"1: 6. 2. Count to the point: 2/6. 3. Line B: 3 intervals, the\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
+ },
+ "G5_Fraction_line_plots": {
+  "hash": "78bfdb4155ba2a7a5c08c617b3fa023481660ade880d2c3b5eb12670e3a11315",
+  "pass": false,
+  "reasons": [
+   "fraction: 16 slash fraction(s) (slides: \"1/4\" in \"wide, 2 tall. 3 Fractions 3 ÷ 1/4 = 4 Divide 1,248 ÷ 4 = Wa\"; slides: \"1/4\" in \"ide, 2 tall. = 16 cubes 3 3 ÷ 1/4 = = 12 4 1,248 ÷ 4 = = 312\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:36"
  }
 }
