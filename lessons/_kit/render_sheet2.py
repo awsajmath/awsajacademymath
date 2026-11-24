@@ -902,7 +902,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
-            dg = lambda h: re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
+            dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*)(?![\dA-Za-z])', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?)?">)', html)
             out2, mode = [], None
             for x in parts_:

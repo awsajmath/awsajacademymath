@@ -13,7 +13,7 @@ body.hasnav #guide{top:58px}
 #navTitle{flex:1 1 auto;min-width:0;text-align:center;font:700 16px Lexend,sans-serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #navTitle small{font-weight:400;color:#bbb;font-size:14px}
 @media (max-width:900px){#navTitle{display:none}#navbar .nb{padding:0 12px;font-size:16px}}
-body.dock-zoom #navbar{display:none}
+body.dock-zoom #navbar{display:none}body.dock-zoom.hasnav #guide{top:6px}
 /* the sheet view's Print (with my writing) is in the Print menu now */
 body.navprint #printBtn{display:none}
 
