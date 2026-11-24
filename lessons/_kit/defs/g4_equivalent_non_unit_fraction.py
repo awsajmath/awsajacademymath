@@ -21,8 +21,8 @@ L = dict(
              high=dict(q=f'<p class="frame">507,040 = 500,000 + {SBOX} + 40</p>', a="7,000", slide="507,040 = 500,000 + ___ + 40")),
         dict(low=dict(q=f'Science starts at 9:15 and ends at 9:55. How many minutes?<p class="big">{SBOX} minutes</p>', a="40", slide="Science starts at 9:15 and ends at 9:55. How many minutes? ___ minutes"),
              high=dict(q=f'Science lasts 45 minutes. It ends at 10:10. It started at<p class="big">{SBOX}</p>', a="9:25", slide="Science lasts 45 minutes. It ends at 10:10. It started at ___")),
-        dict(low=dict(q=f'<p class="frame">248¢ = ${SBOX} and {SBOX}¢</p>', a="$2 and 48¢", slide="248¢ = $___ and ___¢"),
-             high=dict(q=f'<p class="big">$3 and 5¢ = {SBOX}¢</p>', a="305¢", slide="$3 and 5¢ = ___¢")),
+        dict(low=dict(q=f'<p class="frame">248 dirhams = QR {SBOX}</p>', a="QR 2.48", slide="248 dirhams = QR ___"),
+             high=dict(q=f'<p class="big">QR 3.05 = {SBOX} dirhams</p>', a="305", slide="QR 3.05 = ___ dirhams")),
         dict(low=dict(q=f'<p class="big">456 + 378 = {SBOX}</p>', a="834", slide="456 + 378 = ___"),
              high=dict(q=f'<p class="big">4,567 + 3,688 = {SBOX}</p>', a="8,255", slide="4,567 + 3,688 = ___")),
     ],
@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“The numerator × ___, so the denominator × ___. They are equivalent.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Allow a place value chart and play coins.")
+                      tier2="Read the ★ questions aloud. Allow a place value chart and place value counters.")
 for p, g in zip(L["prereq"], [
     _gd(point="Non-unit = more than 1 on top.", say="“Is 3/5 unit or non-unit? Why?”",
         ell="Sort cards into two piles: unit, non-unit. Frame: “3/5 is non-unit because the top is more than 1.”",
@@ -231,3 +231,32 @@ for p, g in zip(L["exit"], [
         tier2="Read the question aloud. Accept a short reason: “You must times, not add.”",
         watch="Circling Yes because both changed by 2. Note it: re-teach with the strips."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">3 × 8 =</p>', a="24", slide="3 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'27 children. 4 children fit in a car. How many cars are needed?<p class="frame">{BOX} cars</p>', a="7 (27 ÷ 4 = 6 r 3, round up)",
+         slide="27 children. 4 children fit in a car. How many cars are needed?", strand="Divide", when="last week", calc=False),
+    dict(q=f'Write &lt;, &gt; or =.<p class="big">4,503 ◯ 4,530</p>', a="4,503 < 4,530", slide="Write <, > or =: 4,503 ○ 4,530",
+         strand="Place value", when="last term", calc=False),
+    dict(q=f'Circle a common multiple of 3 and 4.{choices([8, 12, 16])}', a="12", slide="Circle a common multiple of 3 and 4: 8, 12, 16.",
+         strand="Multiples", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will find fractions equivalent to a non-unit fraction. We multiply or divide the top and the bottom by the same number."
+warm_guide(L, ["multiply", "divide with a remainder", "compare numbers", "common multiples"])
+intros(L,
+    learn="In this part we learn 3 words: non-unit fraction, equivalent, numerator and denominator.",
+    prereq=["In this problem we find the non-unit fractions.", "In this problem we find a fraction equal to 1/2.",
+            "In this problem we multiply and divide."],
+    ido=["In this problem we split quarters to find a fraction equal to 2/4.", "In this problem we use a number line to find a fraction equal to 2/3.",
+         "In this problem we multiply the top and the bottom by 3."],
+    wedo=["In this problem we split fifths to find a fraction equal to 2/5.", "In this problem we shade a bar to find a fraction equal to 3/4.",
+          "In this problem we divide the top and the bottom by 3.", "In this problem we complete equivalent fractions."],
+    youdo=["In this problem we use bars to complete 2/3 = ?/9.", "In this problem we use bars to complete 4/5 = ?/10.",
+           "In this problem we use a number line to complete 2/5 = ?/15.", "In this problem we find the missing numbers for 4/7.",
+           "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 4/7.",
+           "In this problem we find fractions equal to 6/9.", "In this problem we check both arrows."],
+    exit=["In this problem we complete equivalent fractions.", "In this problem we check what Tiny says."])
+fit_boxes(L)

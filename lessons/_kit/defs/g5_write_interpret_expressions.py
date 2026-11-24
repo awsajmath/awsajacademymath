@@ -33,7 +33,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<p class="big">(5 + 7) × 2 = {SBOX}</p>', a="24", slide="(5 + 7) × 2 = ___"),
-        dict(q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
+        dict(calc=True, q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
         dict(q=f'Which is “the sum of 4 and 5”?{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Which is “the sum of 4 and 5”?"),
     ],
     intro=dict(
@@ -220,3 +220,27 @@ for p, g in zip(L["exit"], [
         watch="Working out 3,456 + 128, or writing 3,584. Note who calculates.",
         reveals="Interprets without evaluating. Students who calculate need the bar model again."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">81 ÷ 9 =</p>', a="9", slide="81 ÷ 9 = ___", strand="Divide", when="fluency", calc=True),
+    dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.",
+         strand="Prime numbers", when="last week", calc=False),
+    dict(q='<p class="big">2.5 × 10 =</p>', a="25", slide="2.5 × 10 = ___", strand="Decimals", when="last month", calc=True),
+    dict(q='<p class="big">7,003 − 2,648 =</p>', a="4,355", slide="7,003 − 2,648 = ___", strand="Subtract", when="last term", calc=True),
+]
+L["student_intro"] = "In this lesson we will write expressions from words. We will say what an expression means in words."
+warm_guide(L, ["divide", "prime numbers", "decimals", "subtract"])
+_w = "In this problem we write an expression from words."
+intros(L,
+    learn="In this part we learn the words expression, sum, product and times as large.",
+    prereq=["In this problem we work out the parentheses first.", "In this problem we double a number.",
+            "In this problem we find the sum of 4 and 5."],
+    ido=[_w, "In this problem we compare two expressions without working them out."],
+    wedo=[_w, _w, "In this problem we match words to an expression.", "In this problem we compare two expressions without working them out."],
+    youdo=[_w, _w, "In this problem we choose the expression that matches the words.", "In this problem we write an expression in words.",
+           "In this problem we compare without working it out.", "In this problem we find which is larger.",
+           "In this problem we write one expression for a story.", "In this problem we check what Tiny says."],
+    exit=[_w, "In this problem we compare without working it out."])
+fit_boxes(L)

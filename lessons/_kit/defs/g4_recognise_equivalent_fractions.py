@@ -207,12 +207,12 @@ L = dict(
              high=dict(q=f'A square has sides of 11 m. Perimeter =<p class="big">{SBOX} m</p>', a="44 m", slide="A square has sides of 11 m. Perimeter = ___ m")),
         dict(low=dict(q=f'How many faces does a cube have?<p class="big">{SBOX}</p>', a="6", slide="How many faces does a cube have? ___"),
              high=dict(q=f'How many faces does a square pyramid have?<p class="big">{SBOX}</p>', a="5", slide="How many faces does a square pyramid have? ___")),
-        dict(low=dict(q=f'Ali has 3 dimes. Sara has 5 nickels. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (30¢ is more than 25¢)", slide="Ali has 3 dimes. Sara has 5 nickels. Who has more money?"),
-             high=dict(q=f'Ali has 6 dimes. Sara has 2 quarters and 3 nickels. Who has more money?{choices(["Ali", "Sara"])}', a="Sara (65¢ is more than 60¢)", slide="Ali has 6 dimes. Sara has 2 quarters and 3 nickels. Who has more money?")),
+        dict(low=dict(q=f'Ali has QR 3. Sara has QR 2.50. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (QR 3 is more than QR 2.50)", slide="Ali has QR 3. Sara has QR 2.50. Who has more money?"),
+             high=dict(q=f'Ali has QR 6. Sara has QR 5.25 and QR 0.50. Who has more money?{choices(["Ali", "Sara"])}', a="Ali (QR 6 is more than QR 5.75)", slide="Ali has QR 6. Sara has QR 5.25 and QR 0.50. Who has more money?")),
     ],
     prereq=[
         dict(q=f'Complete. {eq([(1, 2), "=", (None, 6)], fs=30, write=True)}', a="3", slide="1/2 = ___/6"),
-        dict(q=f'List the common factors of 20 and 24.<p class="frame">{SBOX} {SBOX} {SBOX}</p>', a="1, 2, 4",
+        dict(q=f'List the common factors of 20 and 24.<p class="frame"><span class="box" style="min-width:40mm;min-height:14mm"></span></p>', a="1, 2, 4",
              slide="List the common factors of 20 and 24."),
         dict(q=f'Are the shaded parts the same size?{bars([(2, 1), (4, 2)])}{choices(["Yes", "No"])}',
              a="Yes. 1/2 = 2/4", slide="1/2 and 2/4: are the shaded parts the same size?"),
@@ -306,7 +306,7 @@ L["guide"] = {
 <h4>Sentence stem</h4><p>“___ is equivalent to ___ because both are × ___.”</p><h4>Support</h4><p>Fraction wall, fraction strips and a times table square on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
-                      tier2="Read the ★ questions aloud. Have a clock, a cube and play coins ready.")
+                      tier2="Read the ★ questions aloud. Have a clock and a cube ready.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find an equivalent fraction by multiplying both parts.", say="“2 × 3 = 6. So 1 × 3 = ?”",
         ell="Point up for numerator, down for denominator. Frame: “1/2 is equivalent to 3/6.”",
@@ -416,3 +416,31 @@ for p, g in zip(L["exit"], [
         tier2="Read each card aloud. Times table square allowed.",
         watch="Circling 6/8 (both + 1). Note it: re-teach with the arrows."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">9 × 7 =</p>', a="63", slide="9 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'1 quarter is the same as 2 eighths.{bars([(4, 1), (8, 2)], w=260, h=36)}<p class="frame">1/4 = {BOX}/8</p>', a="2",
+         slide="1/4 = ___/8", strand="Fractions", when="last week", calc=False),
+    dict(q=f'Round 6,750 to the nearest 1,000.<p class="frame">{BOX}</p>', a="7,000", slide="Round 6,750 to the nearest 1,000.",
+         strand="Rounding", when="last term", calc=False),
+    dict(q='<p class="big">84 ÷ 3 =</p>', a="28", slide="84 ÷ 3 = ___", strand="Divide", when="last month", calc=True),
+]
+L["student_intro"] = "In this lesson we will decide if two fractions are equivalent. We will check the numerator and the denominator."
+warm_guide(L, ["multiply", "fractions", "rounding", "divide"], "Read each box aloud. Allow a times table square and a fraction wall.")
+intros(L,
+    learn="In this part we learn 3 words: equivalent, numerator and denominator, and common factor.",
+    prereq=["In this problem we find a fraction equal to 1/2.", "In this problem we find the common factors of 20 and 24.",
+            "In this problem we compare two shaded bars."],
+    ido=["In this problem we use the fraction wall to find a fraction equal to 3/4.", "In this problem we check if 3/5 and 12/20 are equivalent.",
+         "In this problem we check if 2/3 and 8/15 are equivalent."],
+    wedo=["In this problem we use the fraction wall to complete equivalent fractions.", "In this problem we check if 1/3 and 4/12 are equivalent.",
+          "In this problem we divide to check if 8/12 and 2/3 are equivalent.", "In this problem we check if 2/5 and 12/25 are equivalent."],
+    youdo=["In this problem we use the fraction wall to complete equivalent fractions.", "In this problem we compare two shaded bars.",
+           "In this problem we check if 1/5 and 5/25 are equivalent.", "In this problem we check if 4/7 and 8/21 are equivalent.",
+           "In this problem we divide to check if 3/21 and 1/7 are equivalent.", "In this problem we find fractions equal to 1/8.",
+           "In this problem we explain why Tiny is wrong.", "In this problem we find fractions equal to 9/12."],
+    exit=["In this problem we check if 3/4 and 12/16 are equivalent.", "In this problem we find fractions equal to 5/7."])
+fit_boxes(L)

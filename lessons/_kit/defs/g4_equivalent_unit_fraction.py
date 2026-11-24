@@ -230,3 +230,32 @@ for p, g in zip(L["exit"], [
         tier2="Read the instruction aloud. Let them count the small parts with a pencil.",
         watch="Writing 1/12. Note it: re-teach with the strips."),
 ]): p["guide"] = g
+
+# ---------- Upgrade (year batch yb05, 24 Nov rules): 4 spaced warm-up boxes, student lines, fitted landscape boxes.
+from lessons import BOX
+from defs._yb05 import intros, fit_boxes, warm_guide
+L["warm4"] = [
+    dict(q='<p class="big">4 × 6 =</p>', a="24", slide="4 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'A box holds 6 eggs. How many eggs are in 5 boxes?<p class="frame">{BOX} eggs</p>', a="30",
+         slide="A box holds 6 eggs. How many eggs are in 5 boxes?", strand="Multiply", when="last week", calc=False),
+    dict(q=f'Circle the bigger fraction.{choices(["1/3", "1/5"])}', a="1/3", slide="Which is bigger: 1/3 or 1/5?",
+         strand="Fractions", when="last term", calc=False),
+    dict(q=f'Is 29 a prime number?{yes_no()}', a="Yes: its only factors are 1 and 29", slide="Is 29 a prime number?",
+         strand="Prime numbers", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will find fractions equivalent to a unit fraction. We split each part into equal smaller parts."
+warm_guide(L, ["multiply", "word problems", "compare fractions", "prime numbers"])
+intros(L,
+    learn="In this part we learn 3 words: unit fraction, equivalent, numerator and denominator.",
+    prereq=["In this problem we find the unit fractions.", "In this problem we name the shaded fraction.",
+            "In this problem we compare 1/2 and 2/4."],
+    ido=["In this problem we split quarters to find a fraction equal to 1/4.", "In this problem we split thirds to find a fraction equal to 1/3.",
+         "In this problem we multiply the top and the bottom by 3."],
+    wedo=["In this problem we split sixths to find a fraction equal to 1/6.", "In this problem we shade a bar to find a fraction equal to 1/3.",
+          "In this problem we multiply to complete a fraction equal to 1/5.", "In this problem we use the times 5 pattern."],
+    youdo=["In this problem we use bars to complete 1/4 = ?/16.", "In this problem we use bars to complete 1/5 = ?/10.",
+           "In this problem we use a number line to complete 1/2 = ?/8.", "In this problem we find the missing numbers for 1/7.",
+           "In this problem we complete equivalent fractions.", "In this problem we write three fractions equal to 1/3.",
+           "In this problem we find Tiny's mistake.", "In this problem we find fractions equal to 1/8."],
+    exit=["In this problem we complete a fraction equal to 1/4.", "In this problem we use bars to find a fraction equal to 1/3."])
+fit_boxes(L)
