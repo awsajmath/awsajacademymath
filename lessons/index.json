@@ -1,6 +1,46 @@
 {
  "lessons": [
   {
+   "id": "G1_Add_and_subtract_10s",
+   "grade": "G1",
+   "title": "Add and subtract 10s",
+   "path": "lessons/g1-add-and-subtract-10s/",
+   "sheet": "lessons/g1-add-and-subtract-10s/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
+   "ccss": "1.NBT.C.4, 1.NBT.C.6"
+  },
+  {
+   "id": "G1_Add_two_2digit_across_10",
+   "grade": "G1",
+   "title": "Add two 2-digit numbers (across a 10)",
+   "path": "lessons/g1-add-two-2-digit-numbers-across-a-10/",
+   "sheet": "lessons/g1-add-two-2-digit-numbers-across-a-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
+   "ccss": "1.NBT.C.4"
+  },
+  {
+   "id": "G1_Add_two_2digit_not_across_10",
+   "grade": "G1",
+   "title": "Add two 2-digit numbers (not across a 10)",
+   "path": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/",
+   "sheet": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 15",
+   "ccss": "1.NBT.C.4"
+  },
+  {
+   "id": "G1_Count_sides_on_2D_shapes",
+   "grade": "G1",
+   "title": "Count sides on 2D shapes",
+   "path": "lessons/g1-count-sides-on-2d-shapes/",
+   "sheet": "lessons/g1-count-sides-on-2d-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 2",
+   "ccss": "1.G.A.1"
+  },
+  {
    "id": "G1_Mixed_addition_and_subtraction",
    "grade": "G1",
    "title": "Mixed addition and subtraction",
@@ -19,6 +59,26 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
    "ccss": "1.NBT.B.2"
+  },
+  {
+   "id": "G1_Subtract_two_2digit_across_10",
+   "grade": "G1",
+   "title": "Subtract two 2-digit numbers (across a 10)",
+   "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
+   "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
+   "ccss": "1.NBT.C.6, 2.NBT.B.5"
+  },
+  {
+   "id": "G1_Subtract_two_2digit_not_across_10",
+   "grade": "G1",
+   "title": "Subtract two 2-digit numbers (not across a 10)",
+   "path": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/",
+   "sheet": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
+   "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
   {
    "id": "G2_Odd_and_even_numbers",
