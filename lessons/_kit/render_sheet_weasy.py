@@ -164,8 +164,11 @@ def _paint_order(s):
 def _parts(L):
     h = _paint_order(_chrome_borders(R2.build_html(L)))
     css = _between(h, '<style>', '</style>')
+    bc = re.search(r'<body class="([^"]*)"', h)                  # the grade class (body.g1 ...): the sizes by grade hang on it
+    css = f'/*bodyclass:{bc.group(1) if bc else ""}*/' + css
     # body[data-level] -> div[data-level] (same specificity), so one layout can hold every level
     css = css.replace('body[data-level=', 'div[data-level=')
+    css = re.sub(r'body\.([\w-]+)\[data-level', r'body.\1 div[data-level', css)
     css += _row_css(css)
     head = _between(h, '<template id="headTpl">', '</template>')
     foot = _between(h, '<template id="footTpl">', '</template>')
@@ -185,7 +188,9 @@ def _add_class(block, cls):
 
 
 def _doc(css, body):
-    return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{EXTRA_CSS}</style></head><body>{body}</body></html>'
+    bc = re.match(r'/\*bodyclass:([^*]*)\*/', css)
+    cls = f' class="{bc.group(1)}"' if bc and bc.group(1) else ''
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{EXTRA_CSS}</style></head><body{cls}>{body}</body></html>'
 
 
 def _page(head, foot, inner, pn='', fill=False):

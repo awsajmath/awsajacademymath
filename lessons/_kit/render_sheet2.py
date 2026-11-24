@@ -196,14 +196,35 @@ body.gk[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk[data-level] { --pic:
 .frame { line-height: calc(var(--fl) * var(--k)); }
 .wline { height: calc(var(--wl) * var(--k)); }
 .cell .drawbox { min-height: calc(var(--db) * var(--k)); }
-.gridpad { --sq: calc(var(--sqg) * var(--k)); }
-.p1.t1 .gwrap .gridpad { --sq: calc(var(--sqg) * var(--k) - 1mm); }
+.gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k)); }
+.p1.t1 .gwrap .gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k) - 1mm); }
 .cell { font-size: calc(12.5pt * var(--fs) * var(--k)); }
 .cell .big, .cell.third .big { font-size: calc(18pt * var(--fs) * var(--k)); }
 .warmrow .big, .p1.t1 .warmrow .big, .p1.t2 .warmrow .big { font-size: calc(21pt * var(--fs) * var(--k)); }
 .cell .bigline { font-size: calc(17pt * var(--fs) * var(--k)); }
 .ch, .choices .ch, .p1.t2 .choices .ch, .p1.t3 .choices .ch { font-size: calc(20pt * var(--fs) * var(--k)); }
 .p1.t3 .checkrow .big { font-size: calc(15pt * var(--fs)); }
+/* fill the box (lessons/README.md): numbers, answer boxes, sentence frames, word chips and the hundred square
+   grow into the space they sit in */
+body.fillg .warmrow .big, body.fillg .checkrow .big { font-size: calc(26pt * var(--fs) * var(--k)); line-height: 1.25; margin: 1mm 0; }
+body.fillg .p1.t2 .warmrow .big, body.fillg .p1.t2 .checkrow .big { font-size: calc(23pt * var(--fs) * var(--k)); }
+body.fillg .p1.t3 .warmrow .big, body.fillg .p1.t3 .checkrow .big { font-size: calc(20pt * var(--fs) * var(--k)); }
+body.fillg .cell .big { font-size: calc(22pt * var(--fs) * var(--k)); }
+body.fillg .big .box, body.fillg .big .box.sm { width: 1.8em; height: 1.3em; vertical-align: middle; }
+body.fillg .cell > .frame { font-size: 1.2em; line-height: calc(var(--fl) * 1.25 * var(--k)); margin-top: auto; margin-bottom: auto; }
+body.fillg .cell > .frame .box { width: calc(var(--bw) * 1.3 * var(--k)); height: calc(var(--bh) * 1.25 * var(--k)); vertical-align: middle; }
+body.fillg .cell:has(> .frame) > .gapfill { flex-grow: 0; min-height: 1.5mm; }
+.checkrow .cell.wide2 { flex: 2 1 0; }
+body.fillg .remember .words { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+body.fillg .chip { flex: 1 1 auto; margin: 0; text-align: center; font-size: calc(11.5pt * var(--fs)); padding: 1mm 3mm; }
+body.fillg .rule { flex: 1 1 100%; font-size: calc(13pt * var(--fs)); margin-top: 1mm; }
+body.fillg .stem { flex: 1 1 100%; font-size: calc(12pt * var(--fs)); }
+body.fillg .support > div { flex: 1 1 0; width: auto !important; font-size: calc(12.5pt * var(--fs)); }
+body.fillg .support svg[data-hs] { height: 82mm; max-width: 62%; }
+body.fillg[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 72mm; }
+.nline { position: relative; height: 13mm; margin: 1mm 3mm 2mm; border-bottom: 0.5mm solid #333; }
+.nline i { position: absolute; bottom: -2.2mm; width: 0; height: 4mm; border-left: 0.5mm solid #333; } .nline i + i { right: 0; }
+.nline i:first-child { left: 0; }
 .cell .vis > svg[data-write] { max-height: calc(var(--pic) * 1.25 * var(--k)) !important; }
 .cell .vis:has(svg[data-write]) { min-height: calc(var(--pic) * 1.4 * var(--k)) !important; }
 .cell .vis { min-height: calc(var(--pic) * var(--k)); }
@@ -302,16 +323,35 @@ def _text(html):
     return re.sub(r'\s+', ' ', t).strip()
 
 
+# grid squares (mm): (the grade's smallest, the biggest). Squares grow so the grid reaches out toward the sides
+# of its cell (about 4/5 of the width); the grid stays 5 high and digits + 2 wide (lessons/README.md "Grid paper").
+SQ_GRID = {'Grade 5': (6.5, 10), 'Grade 4': (6.5, 10), 'Grade 3': (9, 11), 'Grade 2': (9.5, 11.5), 'Grade 1': (10, 12),
+           'Kindergarten': (10.5, 12), 'PK4': (11, 12)}
+TIMESPAN = re.compile(r'(how long|how many (minutes|hours)|from)\b[^<]*\b\d{1,2}:\d{2}\b[^<]*\b\d{1,2}:\d{2}', re.I)
+
+
+def workspace(html):
+    """A problem that needs a calculation gets working space (spec: lessons/README.md "Fill the box").
+    Elapsed time (from 8:10 to 8:45): an open number line to jump along, above the answer."""
+    if 'nline' in html or 'gridpad' in html or '<svg' in html or not TIMESPAN.search(_text(html)): return html
+    line = '<div class="nline"><i></i><i></i></div>'
+    if '<p class="big">' in html: return html.replace('<p class="big">', line + '<p class="big">', 1)
+    return html[:-len('</div>')] + line + '</div>'
+
+
 def gridify(html, compact=False):
     """Add a grid work space to a cell whose problem is worked out in columns (spec: lessons/README.md "Grid paper").
     Addition and subtraction: 5 squares high, digits + 2 wide. Multiplication and division: sized by muldiv_grid.
     compact (page 1 warm-up and check): one row less (never under 4), beside the calculation when there is room."""
-    if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return html
+    if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return workspace(html)
     md = muldiv_grid(_text(html))
     if md: cols, rows = md
     elif needs_grid(html): cols, rows = grid_digits(html) + 2, 5
-    else: return html
-    pad = f'<div class="gridpad" style="--gc:{cols};--gr:{rows};--grs:{max(4, rows - 1)}"></div>'
+    else: return workspace(html)
+    base, cap = SQ_GRID.get(GRADE, (6.5, 10))
+    if compact: cap *= .85
+    sq = max(base, min(cap, (62 if compact else 66) / cols))           # stretch out toward the sides of the cell
+    pad = f'<div class="gridpad" style="--gc:{cols};--gr:{rows};--grs:{max(4, rows - 1)};--sqx:{sq:.2f}mm"></div>'
     html = html.replace('class="cell', 'class="hasgrid cell', 1)
     if compact:
         m = re.match(r'(<div[^>]*>(?:<span class="(?:num|dtag)">[^<]*</span>)*)(.*)</div>$', html, re.S)
@@ -355,17 +395,18 @@ def build_html(L):
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
+    G_ = L.get('grade')
+    FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
-            c2 = _num_space(c, L.get('grade'))
-            if _needs_full(c2) and not re.match(r'<div (?:data-q="[^"]*" )?class="cell[^"]*\bfull\b', c):
-                c = re.sub(r'class="cell\b', 'class="cell full', c, count=1)
-            if re.match(r'<div (?:data-q="[^"]*" )?class="cell[^"]*\bfull\b', c):
+            if not FULL.match(c) and _needs_full(_num_space(c, G_), G_):
+                c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
+            if FULL.match(c):
                 if pend: out.append(pend); pend = []
-                out.append([c])
+                out.append([_num_space(c, G_, avail=172, hmax=64)])
             else:
-                pend.append(c)
+                pend.append(_num_space(c, G_, avail=82, hmax=60))
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
@@ -374,9 +415,12 @@ def build_html(L):
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow">' + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>', True)
-                          + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div>', True) + '</div>')
-    check = ''.join(gridify(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>', True) for i, p in enumerate(L['prereq']))
+        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row[k]["q"])}</div>', True), G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
+    def chk(i, p):
+        q = _vis(p['q'])
+        wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S))
+        return _num_space(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, avail=82 if wide else 50, hmax=22)
+    check = ''.join(chk(i, p) for i, p in enumerate(L['prereq']))
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
@@ -405,11 +449,11 @@ def build_html(L):
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
     exc = [_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit'])]
-    ex = ''.join(rows(exc)) if any(_needs_full(_num_space(c, L.get('grade'))) for c in exc) else f'<div class="row">{ex}</div>'
+    ex = ''.join(rows(exc)) if (G_ in FILL_GRADES or any(_needs_full(_num_space(c, G_), G_) for c in exc)) else f'<div class="row">{ex}</div>'
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need one more day.</span></div>', 'exitblk', grow=True)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
-    pk_cls = f' class="{"pk " if pk else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
+    pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
@@ -423,34 +467,62 @@ _RECT = re.compile(r'<rect\b[^>]*>')
 _NUM = lambda a, t: (lambda m: float(m.group(1)) if m else None)(re.search(r'\b' + a + r'="([0-9.]+)"', t))
 
 
-def _num_space(html, grade, f=1, maxw=180):
+FILL_GRADES = {'PK4', 'Kindergarten', 'Grade 1', 'Grade 2', 'Grade 3', 'Grade 4', 'Grade 5'}   # Teacher: every grade fills its box
+
+
+def _cells(svg):
+    """heights of the write-in cells drawn in a picture (white boxes with an outline, white circles)."""
+    hs, sz = [], []
+    for r in _RECT.findall(svg):
+        if not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r: continue
+        w, h = _NUM('width', r), _NUM('height', r)
+        if w and h and 22 <= h <= 140 and 22 <= w <= 160 and 0.45 <= w / h <= 2.4: hs.append(h); sz.append((w, h))
+    for c in re.findall(r'<circle\b[^>]*>', svg):              # part-whole circles students write in
+        if not re.search(r'fill="(white|#fff|#ffffff)"', c) or 'stroke=' not in c: continue
+        rr = _NUM('r', c)
+        if rr and 14 <= rr <= 80: hs.append(rr * 1.4)
+    return hs, sz
+
+
+def _is_track(svg):
+    """a number track or number chart: 4 or more write-in boxes of the same size."""
+    _, sz = _cells(svg)
+    if len(sz) < 4: return False
+    w0, h0 = sz[0]
+    return sum(1 for w, h in sz if abs(w - w0) <= .15 * w0 and abs(h - h0) <= .15 * h0) >= 4
+
+
+def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
+    """Give each picture with write-in cells its height. Grades 4 and 5: the number space only (min-height).
+    PK4 to Grade 3 (fill the box, lessons/README.md): as big as the space it sits in allows (avail mm wide,
+    hmax mm tall), with write-in cells no bigger than 1.6 times the number space and never under it."""
     D = NUM_SPACE.get(grade)
     if not D: return html
     D *= f
+    fill = grade in FILL_GRADES and avail
     def fix(m):
         svg = m.group(0)
         head = svg[:svg.index('>') + 1]
         vb = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', head)
         if not vb or 'min-height' in head: return svg
         W, Hh = float(vb.group(1)), float(vb.group(2))
-        hs = []
-        for r in _RECT.findall(svg):
-            if not re.search(r'fill="(white|#fff|#ffffff)"', r) or 'stroke=' not in r: continue
-            w, h = _NUM('width', r), _NUM('height', r)
-            if w and h and 22 <= h <= 140 and 22 <= w <= 160 and 0.45 <= w / h <= 2.4: hs.append(h)
-        for c in re.findall(r'<circle\b[^>]*>', svg):              # part-whole circles students write in
-            if not re.search(r'fill="(white|#fff|#ffffff)"', c) or 'stroke=' not in c: continue
-            rr = _NUM('r', c)
-            if rr and 14 <= rr <= 80: hs.append(rr * 1.4)
+        hs, _ = _cells(svg)
         if not hs: return svg
-        mh = min(D * Hh / min(hs), 120)                              # mm; never taller than 120 mm
-        if mh * W / Hh > maxw: mh = maxw * Hh / W                    # never wider than its space
+        lo = D * Hh / min(hs)                                        # mm tall at the number space
+        if fill:
+            mh = min(avail * Hh / W, 1.6 * lo, hmax or 120)
+            mh = max(mh, min(lo, avail * Hh / W))
+        else:
+            mh = min(lo, 120)                                        # mm; never taller than 120 mm
+            if mh * W / Hh > maxw: mh = maxw * Hh / W                # never wider than its space
         return svg.replace(head, head[:-1] + f' style="min-height:{mh:.1f}mm"' + '>', 1)
     return re.sub(r'<svg\b.*?</svg>', fix, html, flags=re.S)
 
 
-def _needs_full(cell):
-    """A problem whose picture, at its number-space height, is wider than half the page gets the whole width."""
+def _needs_full(cell, grade=None):
+    """A problem whose picture, at its number-space height, is wider than half the page gets the whole width.
+    PK4 to Grade 3: number tracks and number charts (counting to 100 or 120) always get the whole width."""
+    if grade in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', cell, re.S)): return True
     for m in re.finditer(r'<svg\b[^>]*viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"[^>]*style="min-height:([0-9.]+)mm"', cell):
         if float(m.group(3)) * float(m.group(1)) / float(m.group(2)) > 84: return True
     return False

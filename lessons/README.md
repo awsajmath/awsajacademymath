@@ -37,7 +37,7 @@ problem going below its minimum size, then every page is stretched so it is full
 A section bar stays with its first problem and the exit ticket stays whole.
 
 Grid paper: every problem that needs ordered working out, where digits must line up in columns, gets written working space
-on square grid paper (7.5 mm squares in Grades 4 and 5, larger in younger grades: see Writing space by grade). The grid is sized to the method:
+on square grid paper (squares sized by grade and stretched to the box: see Writing space by grade and Fill the box). The grid is sized to the method:
 - Addition and subtraction (both numbers 2 digits or more, including money and decimals such as $2.50 + $1.25): 5 squares
   high (a row for carried or exchanged digits, the first number, the second number with its sign, the answer, and a spare row
   for crossing out and rewriting) and the digits + 2 squares wide (the + or − sign, and an answer that grows a digit: a 5-digit
@@ -58,22 +58,45 @@ confirm every such problem has one, and the page counts still fit.
 
 ### Writing space by grade
 Younger children write bigger and need more room, so every writing area scales with the grade (Teacher's rules: "for lower
-grades its larger areas to write ... grade appropriate/proportionate", then "for all make bigger"). Every grade is about a
-quarter larger than the first scale, and each younger grade steps up from the one above:
+grades its larger areas to write ... grade appropriate/proportionate", "for all make bigger", then for PK to G2 "1/2 inch to
+3/4 inch big for numbers", "the problems themselves should be bigger", "even make grade 3 big too"). Grade 3 steps up to the
+young-grade sizes; Grades 4 and 5 stay smaller. These are each grade's starting sizes; "Fill the box" below grows them into
+the space a problem has.
 
-| Grade | Answer box (w × h) | Writing line / frame line | Grid square | Drawing box | Pictures students write on |
-|---|---|---|---|---|---|
-| G4, G5 | 19 × 15 mm | 15 / 16.25 mm | 7.5 mm | 50 mm | × 1.25 |
-| G3 | 21 × 17 mm | 17 / 18 mm | 8.75 mm | 56 mm | × 1.4 |
-| G2 | 22.5 × 18 mm | 18 / 19.5 mm | 9.5 mm | 60 mm | × 1.5 |
-| G1 | 24.5 × 19.5 mm | 19.5 / 21 mm | 10 mm | 65 mm | × 1.63 |
-| K | 26 × 21 mm | 21 / 22.5 mm | 10.5 mm | 70 mm | × 1.75 |
-| PK4 | 29 × 24 mm | 24 / 25 mm | 11.25 mm | 78 mm | × 1.88 |
+| Grade | Answer box (w × h) | Writing line / frame line | Grid square (smallest to biggest) | Drawing box | Number space (smallest write-in cell in a picture) | Text size |
+|---|---|---|---|---|---|---|
+| G4, G5 | 16 × 12.5 mm | 12.5 / 13.5 mm | 6.5 to 10 mm | 42 mm | 9 mm | × 1 |
+| G3 | 26 × 12.5 mm | 15 / 16 mm | 9 to 11 mm | 50 mm | 12.5 mm (1/2 inch) | × 1.12 |
+| G2 | 26 × 13.5 mm | 16 / 17 mm | 9.5 to 11.5 mm | 55 mm | 13.5 mm | × 1.2 |
+| G1 | 26 × 15 mm | 18 / 19 mm | 10 to 12 mm | 60 mm | 15 mm | × 1.3 |
+| K | 24 × 17 mm | 20 / 21 mm | 10.5 to 12 mm | 68 mm | 17 mm | × 1.4 |
+| PK4 | 24 × 19 mm | 22 / 23 mm | 11 to 12 mm | 75 mm | 19 mm (3/4 inch) | × 1.5 |
 
-`GRADE_SCALE` and `GRADE_CSS` in `render_sheet2.py` set these through a class on the sheet's body (g5, g4, g3, g2, g1, gk, gpk).
-When a sheet must tighten to fit its pages (levels 1 and 2), lines and drawing boxes shrink by a little from the grade's own
-size, never down to the older grades' size. If the bigger spaces push a sheet past its page target, keep the spaces and
-let the sheet take the extra page; report which sheets did.
+`GRADE_SCALE`, `GRADE_CSS`, `NUM_SPACE` and `SQ_GRID` in `render_sheet2.py` set these through a class on the sheet's body
+(g5, g4, g3, g2, g1, gk, gpk, and fillg). The built-in PDF builder (`render_sheet_weasy.py`) must carry that body class into the
+pages it lays out, or every grade prints at the Grade 4 and 5 sizes. When a sheet must tighten to fit its pages (levels 1 and 2),
+Grades 4 and 5 shrink lines and drawing boxes a little; younger grades keep their sizes. If the bigger spaces push a sheet past
+its page target, keep the spaces and let the sheet take the extra page; report which sheets did.
+
+### Fill the box (every grade)
+Teacher's rule: problems "could be bigger because they have a lot of white space OR are not using the space well", "counting to
+100 they should take over both columns", and for Grades 4 and 5 too "these types can be spaced better", "some of these which
+need calculation need working space", "take the graph paper out to the sides more". So every problem uses the box it sits in:
+- Number tracks and number charts (4 or more write-in boxes the same size: counting tracks, 100 and 120 charts) always take the
+  full page width, never half a row. In the page 1 check row, a track takes two shares of the row.
+- A picture with write-in cells grows to the width of its box, up to 1.6 times the grade's number space per cell and about
+  64 mm tall (60 mm in a half-width box), never below the number space.
+- Number sentences in the warm-up and check ("8 + 2 = [ ]") use big numbers (26 pt × the grade's text size), and their answer
+  box grows with the numbers (1.8 × 1.3 of the text height).
+- Sentence frames ("one hundred twelve: [ ]") are 1.2 times bigger with 1.3-times answer boxes, and spread down the box
+  instead of bunching at the top.
+- Word chips, the rule and the "Say it" stem fill the width of the Learn box; the hundred square on the You Do support strip is
+  82 mm tall, with its label beside it in bigger text.
+- Working space for every problem that needs a calculation, suited to the method: grid paper for column methods (stretched
+  toward the sides of the box, about 4/5 of its width, with bigger squares, still 5 high and digits + 2 wide), an open number
+  line for elapsed time ("How long is it from 8:10 to 8:45?"), and open space under any other worded calculation.
+`_num_space()`, `_is_track()`, `_needs_full()`, `workspace()` and `gridify()` in `render_sheet2.py` do this; a check must look at
+every page for problems that still sit small in a big box.
 
 ## Lesson content rules (every grade)
 - Fidelity: each lesson follows its White Rose small step (Teaching Guide, slides, worksheet, answers) or, for a custom lesson,
