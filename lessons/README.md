@@ -41,6 +41,13 @@ interactive tool because it already has it".
 - New tools live in `player/tools.js` and `player/tools.css`; the existing ones in `player/player.js`. Build order: most lessons
   served first (the catalogue with counts is in `_kit/TOOLS_CATALOGUE.md`).
 
+### Teacher wording layout (Tim, 24 Nov)
+Tim: "using background shading and color headings to differentiate parts of teacher wording as it's difficult to read all unbroken" and "Have it begin with student facing wording ('In this lesson we will') but teacher facing notes underneath student wording for lessons, explanations, problems etc."
+- Split the teacher wording into parts (lesson intro, each explanation, each problem, exit). Each part has a colored heading and its own background shading, so no long unbroken block.
+- Each part opens with the student-facing words the teacher says aloud (for the lesson: "In this lesson we will ..."), set apart, then the teacher-facing notes underneath (steps, point, watch, ELL, tier 2, tools).
+- Same order and colors in every lesson and grade, on the slides' teacher panel and the guide.
+- Not built yet (24 Nov): player.js guide panel and render_html.py teacher notes need the layout; the 7 samples still show the old unbroken notes.
+
 ### Fixed tool list (use these names and keys only)
 - Number and counting: `counters` Two-color counters, `objects` Picture counters, `dotcards` Dot and dice cards, `fingers` Finger patterns, `dice` Dice and spinner, `tenframe` Ten frame, `rekenrek` Bead string / rekenrek, `numbertrack` Number track, `hundred` 100 square, `countingstick` Counting stick, `numcards` Number cards, `compare` Compare mat (<, >, =).
 - Place value: `bundles` 10 and 1 bundles (straws), `rod` Ten rod, `cube` One cube, `flat` Hundred flat, `pv100` Place value counter 100, `pv10` Place value counter 10, `pv1` Place value counter 1, `pvchart` Place value chart, `partwhole` Part-whole model, `arrowcards` Place value arrow cards, `gattegno` Gattegno chart, `pvslider` Place value slider, `roman` Roman numeral builder.
