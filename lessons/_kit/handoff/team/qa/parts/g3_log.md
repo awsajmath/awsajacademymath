@@ -21,6 +21,7 @@
 - [layout-overflow] Check A picture off center (check_layout FAIL), Check B squeezed to a thin column with tiny frames -> smaller Check A picture, bigger Check B frames; both cells share the row; 0 FAIL
 - [picture-mismatch] We Do 1 to 3 "Show double 3/2/5": the ten frame already showed both rows, so the picture gave the answer -> top row only, the class builds the bottom row
 - [repeat] warm-up box 4 "Circle the double" (2|2 and 2|3 hands) was the same task as Check B -> warm-up box 4 is "Count the apples and 1 more" (6, 1 more)
+- [spelling-style] "ladybird" in the You Do ★ note -> "ladybug"
 
 ## PK_Even_and_odd_sharing
 - [picture-mismatch] You Do ★ "Count the 2 equal groups. Circle even or odd." and ★★ "Find the 1 left over. Circle even or odd." gave the answer in the prompt -> both "Count each plate. Circle even or odd."
@@ -62,3 +63,48 @@
 
 ## PK_Explore_own_pattern_rules
 - [spelling-style] "round the plate / round the outside" -> "around" (US); same fix in Explore_capacity, Explore_grouping ("Draw a loop around"), Explore_height, Find_2_D_shapes_..._summer, Find_9_and_10
+
+## PK_Explore_sharing
+- [repeat] We Do 4 (6 dates on 3 plates) was the same as You Do ★★★ (6 apples on 3 plates) -> We Do 4 shares 9 dates: 3 on each plate (answer, notes, steps, tool, stem updated)
+- [spelling-style] notes "because she has more than me" (unnamed child as "she") -> "because you have more than me"
+
+## PK_Explore_simple_patterns
+- [wording-sped-ell] Check A "What shape is it?" (2 shapes, no command, nothing to mark on paper) -> "Circle the star." (slide: then name the other shape); note steps updated
+- [wording-sped-ell] Check B "Show me: copy me. Clap, jump." -> "Copy me: clap, jump."
+
+## PK_Explore_sorting_techniques
+- [layout-overflow] I Do 1, We Do 1, We Do 2: buttons ran out of the hoops (cut at the hoop and slide edges); I Do 2 crowded -> wider hoops (w=340/320), smaller buttons
+- [wording-sped-ell] Check B "Show me: the same or different?" -> "Compare the buttons. Same or different?"
+- [layout-overflow] Warm-up answers slide box 1: the long answer "the green apple (in the middle)" is drawn over the picture -> not fixed: answer text comes from shared _pk_w4.color (see Needs shared fix)
+
+## PK_Find_0_to_5
+- [repeat] You Do ★ "Circle the card that shows 0" (dot cards and a blank card) was the same task as Check A and the exit ticket -> "Circle the plate with 0 dates" (3 plates: 3, 0, 1); note updated
+- [picture-mismatch] We Do 1 "Sort: 0 or not 0": the cards were already in the hoops (gave the answer) -> 4 cards above 2 empty hoops
+- [layout-overflow] warm-up answers slide: long answer "the dark sky with the moon (on the right)" drawn over the picture -> "the night (right)"
+
+## PK_Find_1_2_and_3
+- [wording-sped-ell] You Do ★★★ prompt "Match." (no object) -> "Match each card to its number."
+- [layout-fill] Extra ★★★ match cards small -> size param raised (picture is width-limited; little change)
+
+## PK_Find_2_D_shapes_within_3_D_shapes
+- [unanswerable] exit "2. Find the circle print shape." with only a cube and a circle print drawn (answer "the cylinder or the cone" not in the picture) -> picture adds a cuboid and a cone; "2. Circle the shape that made the circle print." (the cone); steps, reveals and guide updated; multistep=False
+
+## PK_Find_2_D_shapes_within_3_D_shapes_summer
+- [repeat] exit "Find the flat face of the tin. Circle its shape." was the same item as You Do ★ (Extra) "Circle the face of the tin." -> exit uses the cone (circle face; triangle as the tempting wrong choice); answer, steps, tool, tier2, watch updated
+- [picture-mismatch] We Do 1 clue "2 circle faces, curved surface": the cylinder was drawn next to the clue (gave the answer) -> 3 shapes to choose from (cube, cylinder, pyramid)
+
+## PK_Find_6_7_and_8
+- [picture-mismatch] You Do ★★ "Color 7 balls." but the picture shows plain circles -> "Color 7 circles." (answer and note updated)
+- [repeat] Learn picture (ten frame 7, dice 6, 8 chicks) showed the exact cards and answers of We Do 3 -> ten frame 6, 7 chicks, 8 fingers
+- [layout-overflow] warm-up answers slide: long answers drawn over the pictures -> "the night (right)", "the right picture"
+
+## PK_Find_9_and_10
+- [picture-mismatch] You Do ★★★ answer "9 rings colored" but the prompt and picture say circles -> "9 circles colored"
+- [spelling-style] watch "the grey bead" -> "the gray bead"
+
+## Needs shared fix
+- lessons/_kit/defs/_pk_b5.py `heights(..., labels=...)`: the svg width ends 12 px after the last item, so a label wider than a narrow tower is clipped ("short" on the PK_Explore_height Learn slide). Proposed: widen W by max(0, label_width/2 - item_width/2) on each side (or pad W by ~40 px when labels are given).
+- lessons/_kit/defs/_pk_w4.py `color()` (and other helpers with long answers, e.g. "the yellow star (on the left)"): on the Warm-up answers slide the answer is drawn over the picture when it is long (seen in PK_Explore_sorting_techniques, PK_Find_1_2_and_3). Proposed: short answers in the helpers ("the green apple", "yellow star") or the player places the warm-up answer below the picture / shrinks it to fit. I shortened the long local answers in my own defs.
+- Renderer (render_sheet2 / PK Extra Practice layout): PK_Explore_even_and_odd Extra Practice puts its 2 items on 2 pages with one item per page (within the cap of 2, but a mostly empty page); worth checking why the ★ item takes a full row.
+
+COUNTS reviewed=22 found=58 fixed=54 by type: math=0, picture-mismatch=8, count-mismatch=1, unanswerable=2, wording-sped-ell=9, teacher-notes=1, omission=0, fraction-slash=0, money=0, layout-overflow=8, layout-fill=9, layout-pages=1, work-area=0, ccss-test-type=0, spelling-style=8, repeat=11, other=0

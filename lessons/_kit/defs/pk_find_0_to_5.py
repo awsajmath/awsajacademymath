@@ -49,7 +49,7 @@ L = dict(
                    "ASK: 'How many fingers show 4?'"),
     ],
     wedo=[
-        dict(prompt="Sort: 0 or not 0.", svg=hoops_txt(("0", "not 0"), inside=((blank(60, 70), fist(80)), (numcard(2, w=60, h=70, fs=50), hand(3, 80))), w=270, h=160),
+        dict(prompt="Sort: 0 or not 0.", svg=stack(side(blank(60, 70), numcard(2, w=60, h=70, fs=50), fist(80), hand(3, 80), gap=30), hoops_txt(("0", "not 0"), w=270, h=140), gap=20),
              a="0: the blank card and the fist. Not 0: the 2 card and 3 fingers.",
              notes="Give out cards: numerals, dot cards, fingers, a blank card, a fist. A child names a card and puts it in a hoop. "
                    "ASK: 'How many? Is it zero?' Frame: 'I can see ___.'"),
@@ -65,8 +65,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the balls. Circle the number.", svg=stack(line_of("ball", 2, s=80, gap=30), numcards([1, 2, 3], w=64, h=76, fs=54, gap=26, write=False), gap=24, write=True),
              a="2"),
-        dict(stars=1, prompt="Circle the card that shows 0.", svg=side(dotcard(3, 100), blank(100, 100), dotcard(1, 100), gap=36, write=True),
-             a="the empty card (in the middle)"),
+        dict(stars=1, prompt="Circle the plate with 0 dates.", svg=stack(dish(3, s=46, W=220, H=120), dish(0, W=220, H=120), dish(1, s=46, W=220, H=120), gap=16, write=True),
+             a="the empty plate (in the middle)"),
         dict(stars=2, prompt="Match the cards with the same amount.", svg=match([hand(2, 100), blank(80, 90)], [0, 2], gap=60),
              a="2 fingers to 2; the empty card to 0"),
         dict(stars=3, prompt="Count the fish. Circle the number.", svg=stack(fishbowl(0, 140), numcards([0, 1, 2], w=64, h=76, fs=54, gap=26, write=False), gap=18, write=True),
@@ -79,7 +79,7 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
-    dict(q=f'Circle the <b>night</b> picture.{V(opts(skycard(False, 120), skycard(True, 120), gap=40))}', a="the dark sky with the moon (on the right)",
+    dict(q=f'Circle the <b>night</b> picture.{V(opts(skycard(False, 120), skycard(True, 120), gap=40))}', a="the night (right)",
          slide="Circle the night picture.", strand="Time", when="last week", calc=False),
     dict(q=f'Count each dot.{V(dplate(4, s=140))}', a="4", slide="Count each dot.", strand="Number", when="last month", calc=False),
 ]
@@ -167,11 +167,11 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "numbertrack", "from": 0, "to": 5, "marker": 2}],
         point="Count the balls: one number each. The last number is how many.", ell="Frame: “I can see 2.”", tier2="Put a counter on each ball.",
         tell="“Touch each one.”", watch="Circling 1. Response: “Count again. Touch each one.”"),
-    _gd(intro="In this problem we find 0.",
-        steps=["Look at each card.", "Find the card with no dots.", "Circle it."],
+    _gd(intro="In this problem we find the plate with 0 dates.",
+        steps=["Look at each plate.", "Find the plate with no dates.", "Circle it."],
         tools=[{"k": "tenframe", "count": 0}],
-        point="An empty card shows 0: there are no dots.", ell="Frame: “There are zero dots.”", tier2="Count the dots on each card together.",
-        tell="“Look for none.”", watch="Circling 1 dot. Response: “1 dot is something. Zero is none.”"),
+        point="An empty plate shows 0: there are no dates to count.", ell="Frame: “There are zero dates.”", tier2="Count the dates on each plate together.",
+        tell="“Look for none.”", watch="Circling the plate with 1 date. Response: “1 date is something. Zero is none.”"),
     _gd(intro="In this problem we match the same amount.",
         steps=["Count the fingers: 2.", "Draw a line to 2.", "Look at the empty card: 0.", "Draw a line to 0."],
         tools=[{"k": "numbertrack", "from": 0, "to": 5}],

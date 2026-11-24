@@ -93,7 +93,7 @@ L = dict(
     wrm="WRM Year 3 · Spring Block 2 · Step 3",
     prereq=[
         dict(q=f'Find the length.<div class="vis">{meas("pencil", 40, n=5, ppc=50)}</div><p class="frame">{SBOX} cm</p>', a="4 cm", slide="How long is the pencil? ___ cm"),
-        dict(q=f'Count the small spaces.<div class="vis">{zoom_cm(200)}</div><p class="frame">1 cm = {SBOX} mm</p>', a="10", slide="1 cm = ___ mm"),
+        dict(q=f'Count the mm in 1 cm.<div class="vis">{zoom_cm(200)}</div><p class="frame">{SBOX} mm</p>', a="10 mm", slide="1 cm = ___ mm"),
         dict(q=f'Circle the longer length.{choices(["5 cm", "5 mm"])}', a="5 cm", slide="Which is longer: 5 cm or 5 mm?"),
     ],
     intro=dict(
@@ -129,15 +129,15 @@ L = dict(
              work=frame("A: {B} cm and {B} mm") + frame("B: {B} cm and {B} mm"), a="A: 6 cm and 4 mm · B: 2 cm and 3 mm"),
         dict(stars=2, prompt="Use a real ruler. Draw a line 5 cm and 7 mm long.", wide=True, work=DRAW, a="A line 57 mm long (check with a ruler)."),
         dict(stars=2, prompt="This ruler shows mm. Write the length in cm and mm.", wide=True, svg=meas("stick", 63, n=8, mmlab=True, ppc=48),
-             work=frame("63 mm = {B} cm and {B} mm"), a="6 cm and 3 mm"),
+             work='<p class="big">63 mm</p>' + frame("= {B} cm and {B} mm"), a="6 cm and 3 mm"),
         dict(stars=3, prompt="Tiny says the glue stick is 6 cm and 4 mm long. Is Tiny right? Circle.", wide=True, svg=meas("glue", 64, n=8, edge=True, ppc=48),
              work=choices(["Yes", "No"]), a="No. The glue stick does not start at 0."),
         dict(stars=3, prompt="This is Sara's line: 5 cm and 4 mm. Omar's line is 5 mm shorter. Find the length of Omar's line.",
              wide=True, svg=meas("ribbon", 54, n=7, ppc=56, color="#7cc16b", oh=12), work=frame("Omar's line: {B} cm and {B} mm"), a="4 cm and 9 mm (49 mm)"),
     ],
     exit=[
-        dict(wide=True, prompt="Find the length of the straw.", svg=meas("straw", 35, n=5, ppc=60), work=CM_MM, a="3 cm and 5 mm"),
-        dict(wide=True, prompt="Is 85 mm the same length as 8 cm and 5 mm? Circle.", work=choices(["Yes", "No"]) + frame("8 cm = {B} mm"),
+        dict(prompt="Find the length of the straw.", svg=meas("straw", 35, n=5, ppc=60), work=CM_MM, a="3 cm and 5 mm"),
+        dict(prompt="Is 85 mm the same length as 8 cm and 5 mm? Circle.", work=choices(["Yes", "No"]) + frame("8 cm = {B} mm"),
              a="Yes. 8 cm = 80 mm, and 80 mm + 5 mm = 85 mm."),
     ],
 )

@@ -11,8 +11,8 @@ from defs._g2_numberline import nl as NL
 WARM4 = [
     calc("15 − 6 =", "9", "Subtraction", "fluency"),
     Wm(wq("Circle the <b>taller</b> tower.", towers(5, 8, cols=("#2f6fd1", "#3f9b3a"))), "the 2nd tower (8 cubes)", "Circle the taller tower.", "Height", "last term"),
-    Wm(wq("Count the tens and ones. Write the number.", svg.base10(5, 6)) + fr("{B}"), "56", "Count the tens and ones. Write the number.", "Place value", "last month"),
-    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=330, fs=26, arrows=[(70, None)])), "70", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Write the number.") + fr("50 + 6 = {B}"), "56", "Write the number: 50 + 6 = ___", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", nl100(70), "{B}"), "70", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(
@@ -36,7 +36,7 @@ L = dict(
         stem="The whole is split into ___ equal parts. One part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=cbar(4, fill=[2, 2, 2, 2], whole=8),
+        dict(multistep=False, prompt="The whole is 8. It has 4 equal parts. Find 1 part.", svg=cbar(4, fill=[2, 2, 2, 2], whole=8),
              work=fr("1/4 of 8 = {S}"), a="Each part is 2. 1/4 of 8 = 2.",
              notes="Point to the whole: 8. Count the boxes: 4 equal parts. Each box has 2. So 1/4 of 8 is 2."),
         dict(prompt="Ron eats 1/3 of the sweets. He eats 4. Find how many sweets there were.", svg=cbar(3, fill=[4, None, None], whole="?"),

@@ -58,6 +58,12 @@ def sub_first(b, c):
     return f'<p class="frame">{BOX} = {b} {M} {c}</p>'
 
 
+def _cubes(n, x0, s=40):
+    return "".join(f'<rect x="{x0 + i * s}" y="6" width="{s}" height="{s}" fill="#5f9bd6" stroke="#222" stroke-width="2"/>' for i in range(n))
+
+
+# QA g6 (OA test Q1): cubes picture − cubes picture = ___
+CUBES54 = svg._svg(5 * 40 + 60 + 4 * 40 + 8, 52, _cubes(5, 4) + f'<text x="{4 + 5 * 40 + 30}" y="40" {_F} font-size="40" text-anchor="middle">{M}</text>' + _cubes(4, 4 + 5 * 40 + 60))
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 TFR = lambda n: {"k": "tenframe", "count": n}
 CTR = lambda n: {"k": "counters", "n": n, "color": "red", "rows": 5}
@@ -74,8 +80,8 @@ L = dict(
     wrm="WRM Year 1 · Autumn Block 2 · Step 15",
     warm_domains=["Number", "Compare", "Number track", "Part-whole"],
     prereq=[
-        dict(q=f'How many are <b>left</b>?<div class="vis">{tfx(6, 2, cell=24)}</div><p class="big">{SBOX}</p>', a="4", slide="2 are crossed out. How many are left?"),
-        dict(q=f'How many?<div class="vis">{tfx(9, 0, cell=24)}</div><p class="big">{SBOX}</p>', a="9", slide="Count the counters. How many?"),
+        dict(q=f'Count how many are <b>left</b>.<div class="vis">{tfx(6, 2, cell=24)}</div><p class="big">{SBOX}</p>', a="4", slide="2 are crossed out. Write how many are left."),
+        dict(q=f'Count the counters.<div class="vis">{tfx(9, 0, cell=24)}</div><p class="big">{SBOX}</p>', a="9", slide="Count the counters. How many?"),
         dict(q=f'Circle the <b>take away</b> sign.{choices(["+", M, "="])}', a=M, slide="Circle the take away sign: +, − or =."),
     ],
     intro=dict(
@@ -85,7 +91,7 @@ L = dict(
         stem="First there were ___. Then ___ were taken away. Now there are ___.",
     ),
     ido=[
-        dict(wide=True, prompt="5 birds. 3 fly away. How many are left?", svg=rowx("bird", 5, 3, col=BLU),
+        dict(wide=True, prompt="5 birds. 3 fly away. Write how many are left.", svg=rowx("bird", 5, 3, col=BLU),
              work=sub(), a="5 − 3 = 2. 2 birds are left.",
              notes="DO: Point to all 5 birds: 'First there were 5 birds.' Point to the crossed out birds: 'Then 3 flew away.' Touch the birds left: 'Now there are 2.' Write 5 − 3 = 2. SAY: '5 take away 3 is equal to 2.'"),
         dict(wide=True, prompt="7 counters. 2 are taken away. Write the subtraction.", svg=tfx(7, 2),
@@ -96,33 +102,33 @@ L = dict(
         dict(wide=True, prompt="10 counters. 3 are taken away. Write the subtraction.", svg=tfx(10, 3),
              work=sub(), a="10 − 3 = 7",
              notes="ASK: 'How many first? How many taken away? How many left?' Partners say the story, then write 10 − 3 = 7."),
-        dict(wide=True, prompt="6 counters. 4 are taken away. How many are left?", svg=tfx(6, 4, cell=40),
+        dict(wide=True, prompt="6 counters. 4 are taken away. Write how many are left.", svg=tfx(6, 4, cell=40),
              work=sub_first(6, 4), a="2 = 6 − 4",
              notes="ASK: 'The box is first now. What goes in it?' The number left: 2. 'The whole is still 6: it comes after the =.' 2 = 6 − 4."),
-        dict(wide=True, prompt="8 children in the pool. 3 get out. How many are left?", svg=rowx("child", 8, 3, col=BLU, s=40),
+        dict(wide=True, prompt="8 children in the pool. 3 get out. Write how many are left.", svg=rowx("child", 8, 3, col=BLU, s=40),
              work=sub(), a="8 − 3 = 5",
              notes="Act it out: 8 students stand in a hoop (the pool), 3 step out. ASK: 'How many are left in the pool?' 8 − 3 = 5."),
-        dict(wide=True, prompt="7 cookies. Tiny eats 3. Ron eats 2. How many are left?", svg=rowx("cookie", 7, 5, s=40),
+        dict(wide=True, prompt="7 cookies. Tiny eats 3. Ron eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
              work=sub(7), a="7 − 5 = 2. 2 cookies are left.",
              notes="ASK: 'How many did Tiny eat? Ron? How many were eaten altogether?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="9 counters. 4 are taken away. Write the subtraction.", svg=tfx(9, 4), work=sub(), a="9 − 4 = 5"),
-        dict(stars=1, wide=True, prompt="Cross out 1. Write the subtraction.", svg=tfx(6, 0), work=sub(), a="6 − 1 = 5"),
-        dict(stars=1, wide=True, prompt="Cross out 4. How many are left?", svg=tfx(4, 0, cell=40), work=sub(4, 4), a="4 − 4 = 0"),
-        dict(stars=2, wide=True, prompt="10 cars in the parking lot. 4 cars leave. How many are left?", svg=rowx("car", 10, 0, s=40),
+        dict(stars=1, wide=True, prompt="Count the cubes. Write the answer.", svg=CUBES54, work=f'<p class="frame">5 {M} 4 = {BOX}</p>', a="1"),
+        dict(stars=1, wide=True, prompt="Cross out 4. Write how many are left.", svg=tfx(4, 0, cell=40), work=sub(4, 4), a="4 − 4 = 0"),
+        dict(stars=2, wide=True, prompt="10 cars in the parking lot. 4 cars leave. Write how many are left.", svg=rowx("car", 10, 0, s=40),
              work=sub(), a="10 − 4 = 6. 6 cars are left."),
-        dict(stars=2, wide=True, prompt="7 counters. Cross out 4. How many are left?", svg=tfx(7, 0), work=sub_first(7, 4), a="3 = 7 − 4"),
-        dict(stars=2, wide=True, prompt="9 apples on a tree. 2 fall down. How many are left?", svg=rowx("apple", 9, 0, s=40),
+        dict(stars=2, wide=True, prompt="7 counters. Cross out 4. Write how many are left.", svg=tfx(7, 0), work=sub_first(7, 4), a="3 = 7 − 4"),
+        dict(stars=2, wide=True, prompt="9 apples on a tree. 2 fall down. Write how many are left.", svg=rowx("apple", 9, 0, s=40),
              work=sub(), a="9 − 2 = 7. 7 apples are left."),
-        dict(stars=3, wide=True, prompt="9 balloons. 2 pop. Then 1 more pops. How many are left?", svg=rowx("balloon", 9, 0, s=40),
+        dict(stars=3, wide=True, prompt="9 balloons. 2 pop. Then 1 more pops. Write how many are left.", svg=rowx("balloon", 9, 0, s=40),
              work=sub(9), a="9 − 3 = 6. 6 balloons are left."),
-        dict(stars=3, wide=True, prompt="8 counters. 3 are taken away. Tiny writes 3 − 8 = 5. Is Tiny right?", svg=tfx(8, 3),
+        dict(stars=3, wide=True, prompt="8 counters. 3 are taken away. Tiny writes 3 − 8 = 5. Is Tiny right? Circle Yes or No.", svg=tfx(8, 3),
              work=yes_no() + sub(), a="No. The whole goes first: 8 − 3 = 5."),
     ],
     exit=[
         dict(wide=True, prompt="8 counters. Cross out 2. Write the subtraction.", svg=tfx(8, 0, cell=34), work=sub(), a="8 − 2 = 6"),
-        dict(wide=True, prompt="Ron has 7 sweets. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. True or false?", svg=rowx("sweet", 7, 3, s=36),
+        dict(wide=True, prompt="Ron has 7 sweets. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.", svg=rowx("sweet", 7, 3, s=36),
              work=TF + sub(), a="False. 7 − 3 = 4"),
     ],
 )
@@ -231,10 +237,10 @@ for p, g in zip(L["youdo"], [
         point="Whole − taken away = left.", steps=["First there were 9.", "4 are crossed out.", "Count the counters left: 5.", "Write 9 − 4 = 5."],
         tell="“Count the counters that are NOT crossed out.”", ell="Frame: “First 9. Then 4 taken away. Now 5.”", tier2="Cover the crossed out counters with a hand.",
         watch="Writing 9 − 5 = 4. Response: “How many were taken away? Count the crosses.”"),
-    _gd(intro="In this problem we cross out 1 counter.", tools=[TFR(6), PWT(6, 1, 5)],
-        point="Take away 1: the number left is 1 less.", steps=["Count the counters: 6.", "Cross out 1.", "Count the counters left: 5.", "Write 6 − 1 = 5."],
-        tell="“Cross out the last counter. Then count what is left.”", ell="Model the X with a finger. Frame: “6 take away 1 is 5.”", tier2="Take 1 real counter off a ten frame.",
-        watch="Crossing out 1 but writing 6. Response: “Is the crossed out one still there? Count again.”"),
+    _gd(intro="In this problem 5 cubes take away 4 cubes.", tools=[{"k": "cube"}, PWT(5, 4, 1)],
+        point="★ A picture subtraction: the first train is the whole, the train after − is taken away, so 5 − 4 leaves 1.", steps=["Count the first cubes: 5.", "Count the cubes after −: 4.", "Take 4 away from 5: 1 is left.", "Write 1."],
+        tell="“The first cubes are the whole. Take away the second cubes.”", ell="Frame: “5 take away 4 is 1.”", tier2="Build 5 real cubes; take 4 off.",
+        watch="Writing 9 (adds). Response: “Look at the sign: take away. Fewer are left.”"),
     _gd(intro="In this problem we take away all 4.", tools=[TFR(4), PWT(4, 4, 0)],
         point="Take away all of them: 0 are left.", steps=["Count the counters: 4.", "Cross out all 4.", "None are left: 0.", "Write 4 − 4 = 0."],
         tell="“None left is 0.”", ell="Show an empty hand: “zero, none.” Frame: “4 take away 4 is 0.”", tier2="Take 4 real counters off the frame. “How many now?”",
@@ -279,7 +285,7 @@ for p, g in zip(L["exit"], [
 # K W12: last week W11 (part-whole, number bonds within 10), last month W08 (the number line to 50), last term W07
 # (compare numbers to 20), fluency (count to 10).
 L["warm4"] = [
-    dict(q=f'How many counters?<div class="vis">{tf2(8, cell=34)}</div>', a="8", slide="How many counters?", strand="Number", when="fluency", calc=False),
+    dict(q=f'Count the counters.<div class="vis">{tf2(8, cell=34)}</div>', a="8", slide="Count the counters.", strand="Number", when="fluency", calc=False),
     dict(q=f'Circle the <b>smaller</b> number.{choices([16, 13])}', a="13", slide="Circle the smaller number: 16 or 13.", strand="Compare", when="last term", calc=False),
     dict(q=f'Write the missing number.<div class="vis">{_trk([38, 39, None, 41], cell=72, h=70, fs=34)}</div>', a="40", slide="Write the missing number.", strand="Number track", when="last month", calc=False),
     dict(q=f'Find the missing part.<div class="vis">{pw(9, [5, None], r=34, fs=30)}</div>', a="4", slide="The whole is 9. One part is 5. Find the other part.", strand="Part-whole", when="last week", calc=False),

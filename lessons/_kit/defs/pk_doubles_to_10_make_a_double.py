@@ -194,7 +194,7 @@ for p, g in zip(L["wedo"], [
         watch="Splitting 8 into 5 and 3. Response: “A double needs the same in each row. Move one: 4 and 4.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we make the ladybird a double.",
+    _gd(intro="In this problem we make the ladybug a double.",
         steps=["Count the spots: 3.", "Draw 3 spots on the other wing.", "Say: “Double 3 is 6.”"],
         tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
         point="Make the same on the other side: 3 spots and 3 spots.", ell="Frame: “3 here and 3 there.”", tier2="Put 3 counters on the empty wing first.",

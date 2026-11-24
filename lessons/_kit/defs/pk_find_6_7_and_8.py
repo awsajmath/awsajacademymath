@@ -26,7 +26,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("how many", "count them: the last number we say"), ("altogether", "all of them"), ("same", "an equal amount")],
-        svg=side(tenframe(7, s=70), F(die(6, s=110), pad=6), F(grid_of("chick", 8, per=4, s=48, gap=10)), gap=40),
+        svg=side(tenframe(6, s=70), F(grid_of("chick", 7, per=4, s=48, gap=10)), hands(8, s=100), gap=40),
         rule="Touch and count. The last number tells how many.",
         stem="There are ___.",
     ),
@@ -59,8 +59,8 @@ L = dict(
              a="6"),
         dict(stars=1, prompt="Circle the ten frame with 8.", svg=_w(stack(F(tenframe(7, s=40)), F(tenframe(8, s=40)), gap=14)),
              a="the bottom ten frame (8)"),
-        dict(stars=2, prompt="Color 7 balls.", svg=_w(rings(10, per=4, s=56, gap=16)),
-             a="7 balls colored; 3 left white"),
+        dict(stars=2, prompt="Color 7 circles.", svg=_w(rings(10, per=4, s=56, gap=16)),
+             a="7 circles colored; 3 left white"),
         dict(stars=3, prompt="Match each card to its number.",
              svg=match([die(6, s=90), hands(7, s=80), grid_of("fish", 8, per=4, s=36, gap=8)], [8, 6, 7], gap=50, vgap=18),
              a="dice to 6; fingers to 7; fish to 8"),
@@ -73,9 +73,9 @@ L = dict(
 L["warm4"] = [
     W("Count the dots.", die(4, s=130), "4", "Count the dots.", "Number", "fluency"),
     W("How many dots? Do not count.", parts(3, 2, step=34, r=13), "5 (3 and 2)", "How many dots? Do not count.", "Number", "last week"),
-    W("Circle the night picture.", side(sky(True, s=130), sky(False, s=130), gap=30), "the dark picture with the moon (on the right)", "Circle the night picture.", "Time", "last month"),
+    W("Circle the night picture.", side(sky(True, s=130), sky(False, s=130), gap=30), "the night (right)", "Circle the night picture.", "Time", "last month"),
     W("Circle the cat <b>under</b> the table.", side(F(pos("cat", "on", "table", W=170, H=140)), F(pos("cat", "under", "table", W=170, H=140)), gap=24),
-      "the picture on the right (the cat is under the table)", "Circle the cat under the table.", "Position", "last term"),
+      "the right picture", "Circle the cat under the table.", "Position", "last term"),
 ]
 L["student_intro"] = "In this lesson we will find 6, 7 and 8."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -175,9 +175,9 @@ attach(L,
             point="The full top row is 5. 5 and 3 more is 8.", ell="Frame: “This ten frame has 8.”", tier2="Say “5” for the full row, then count on.",
             tell="“The top row is 5.”",
             watch="Circling 7. Response: “The top row is 5. Count on the bottom row: 6, 7, 8.”"),
-        _gd(intro="In this problem we color 7 balls.", steps=["Color one ball.", "Count as you color.", "Stop at 7."],
+        _gd(intro="In this problem we color 7 circles.", steps=["Color one circle.", "Count as you color.", "Stop at 7."],
             tools=[{"k": "counters", "n": 7, "color": "red"}],
-            point="★★ Count out 7 and stop: when you say 7, you have 7.", ell="Frame: “I colored 7 balls.”", tier2="Put counters on 7 balls first.",
+            point="★★ Count out 7 and stop: when you say 7, you have 7.", ell="Frame: “I colored 7 circles.”", tier2="Put counters on 7 circles first.",
             tell="“Stop at 7.”",
             watch="Coloring all 10. Response: “Count. Stop when you say 7.”"),
         _gd(intro="In this problem we match each card to its number.", steps=["Count the first card.", "Draw a line to its number.", "Do the next card."],

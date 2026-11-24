@@ -237,8 +237,3 @@ for p, g in zip(L["exit"], [
 from defs import _pk_w4 as w
 _E = L["warm4"]
 w.w4(L, [w.dots(6), w.shape_pick("triangle", ["circle", "square", "triangle"], "triangle", when="last term"), _E[0], _E[1]])
-
-# QA: the long strand tag overlapped the 2-line prompt on the warm-up slide
-for _w4 in L["warm4"]:
-    if _w4.get("strand") == "Number: 1 more":
-        _w4["strand"] = "Number"

@@ -6,8 +6,12 @@ e.g. big / small) and EE.K.CC.6 (count out up to 3 objects from a larger set, on
 for the Tier 2 access notes. Pictures are our own: a mixed mat of objects, sorting hoops and a count table."""
 import svg
 from lessons import _gd
-from defs._cc_b1 import W, cstack, w4, jumble, ctable, hoops, row, fr, frs, choices, vis, big, RED, YEL, BLU, GRN
+from defs._k_w09 import trk
+from defs._cc_b1 import obj, W, cstack, w4, jumble, ctable, hoops, row, fr, frs, choices, vis, big, RED, YEL, BLU, GRN
 
+# QA g6 (MD test Q5): one mixed row to sort by coloring (white pictures), then count each kind and the total
+CB = W(svg._svg(4 * 100 + 10, 210, "".join(obj(k, 55 + (i % 4) * 100 + (50 if i >= 4 else 0), 55 + (i // 4) * 100, 80, "white")
+                                           for i, k in enumerate(["car", "ball", "ball", "car", "ball", "car", "ball"]))))
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 A, B_, C = ("apple", None), ("ball", YEL), ("car", RED)
 
@@ -45,7 +49,7 @@ def HT(groups, labels=None, w=200, h=150, s=42, per=3):
 W4, WARM = w4([
     dict(q=big("3 + 2 = {B}"), a="5", slide="3 + 2 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the <b>bigger</b> number.{choices([12, 18])}', a="18", slide="Circle the bigger number: 12 or 18.", strand="Compare", when="last term"),
-    dict(q=f'Count backwards.{big("15, 14, 13, {B}")}', a="12", slide="Count backwards: 15, 14, 13, ___", strand="Counting", when="last month"),
+    dict(q=f'Count backwards.{vis(trk([15, 14, 13, None], cell=56, h=56, fs=30))}', a="12", slide="Count backwards: 15, 14, 13, ___", strand="Counting", when="last month"),
     dict(q=f'Count. How many?{vis(svg.frames(1, 6, cell=20))}{big("{B}")}', a="16", slide="1 full ten frame and 6 more. How many?", strand="Place value", when="last week"),
 ])
 
@@ -93,7 +97,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count each group. Find the total.", svg=MT(mix((A, 3), (("ball", YEL), 2), cols=3), [("apple", None, "apples"), ("ball", YEL, "balls")]), a="apples 3, balls 2, total 5"),
         dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 4, [("bird", None)] * 2], labels=["frogs", "birds"], w=200, h=150, s=42), a="frogs 4, birds 2, total 6"),
-        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("car", RED)] * 3, [("car", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), a="red 3, blue 3, total 6"),
+        dict(stars=1, wide=True, prompt="Color the cars red. Color the balls blue. Count each group. Find the total.", svg=CB,
+             work=fr("{S} cars") + fr("{S} balls") + fr("Total: {S}"), a="cars 3, balls 4, total 7"),
         dict(stars=2, prompt="Count each group. Find the total.", svg=MT(mix(("bear", 3), (("ball", YEL), 4), (C, 2), cols=3, s=44, cell=58), [("bear", None, "bears"), ("ball", YEL, "balls"), ("car", RED, "cars")]), a="bears 3, balls 4, cars 2, total 9"),
         dict(stars=2, prompt="Count each group. Circle the group with more.", svg=hoops([[("balloon", None)] * 5, [("banana", None)] * 7], labels=["balloons", "bananas"], w=220, h=170, s=40, per=4),
              work=choices(["balloons", "bananas"]), a="bananas (7 is more than 5)"),
@@ -184,8 +189,8 @@ for p, g in zip(L["youdo"], [
         point="★ Sort 2 groups.", tell="“Tick each one when you count it.”", ell="Frame: “There are 3 apples.”", tier2="Put a counter on each apple.", watch="Counting all for apples. Response: “Count only the apples.”"),
     _gd(intro="In this problem we count frogs and birds.", steps=["Count the frogs: 4.", "Count the birds: 2.", "Count on from 4: 5, 6."], tools=[{"k": "counters", "n": 6}],
         point="★ Count each hoop; find the total.", tell="“Start at 4. Count on.”", ell="Frame: “The total is 6.”", tier2="Use 6 cubes.", watch="Writing 2 for the total. Response: “The total is both hoops.”"),
-    _gd(intro="In this problem we count red cars and blue cars.", steps=["Count the red cars: 3.", "Count the blue cars: 3.", "Count all: 6."], tools=[{"k": "counters", "n": 6}],
-        point="★ Sorted by color.", tell="“Count each color.”", ell="Name the colors first.", tier2="Use red and blue cubes.", watch="Writing 3 for the total. Response: “Count both colors.”"),
+    _gd(intro="In this problem we sort by coloring: cars red, balls blue.", steps=["Color each car red.", "Color each ball blue.", "Count the red: 3 cars. Count the blue: 4 balls.", "Count all: 7."], tools=[{"k": "counters", "n": 7}],
+        point="★ Coloring sorts the row: each color is one group, so we can count each group and then the total.", tell="“Color first. Then count each color.”", ell="Name the cars and balls first; point to each.", tier2="Put a red or blue cube on each picture first.", watch="Coloring a ball red. Response: “Is it a car? Cars are red.”"),
     _gd(intro="In this problem we sort 3 kinds.", steps=["Tick and count the bears: 3.", "The balls: 4.", "The cars: 2.", "Count all: 9."], tools=[{"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}],
         point="★★ Sort 3 groups.", tell="“One kind at a time.”", ell="Say each name first.", tier2="Cover the mat; show one kind at a time.", watch="Missing one. Response: “Is every one ticked?”"),
     _gd(intro="In this problem we find the group with more.", steps=["Count the balloons: 5.", "Count the bananas: 7.", "7 is more than 5.", "Circle bananas."], tools=[{"k": "counters", "n": 7}],
@@ -205,6 +210,9 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count frogs and cats.", steps=["Count the frogs: 5.", "Count the cats: 3.", "Count all: 8."], tools=[{"k": "counters", "n": 8}],
         point="Count sorted groups; find the total.", reveals="5, 3, total 8.", ell="Read the prompt aloud.", tier2="Allow fingers.", watch="Recounting from 1. Note it; teach count on tomorrow."),
 ]): p["guide"] = g
+
+# QA (g6): keep the coloring sort (MD test Q5) on a sheet: the last ★ that moves is the one the Extra cap drops
+L["youdo"][1], L["youdo"][2] = L["youdo"][2], L["youdo"][1]
 
 # ---------- CCSS test gap (K MD test Q5): sort ONE mixed row by coloring, then count each kind and the total (branch tgaps) ----------
 from defs._tgaps import vehicles_row

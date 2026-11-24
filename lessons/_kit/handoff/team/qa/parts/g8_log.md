@@ -39,3 +39,67 @@
 - [layout-overflow] Warm-up 4 "Write < or >" num-size FAIL -> "Circle < or >." with "467 ___ 476" and two choice chips
 - [layout-fill] Exit 2 in Extra Practice: picture 22% of its full-page cell (FAIL) -> problem no longer wide (svg + work), picture now fills
 - [teacher-notes] 15 Points were bare equations ("52 − 36 = 16.") -> each says why (same start, so the dashed gap is how much longer; the longer bar is the shorter bar plus the gap, so add)
+
+## G2_Measure_estimate_inches_feet
+- [ccss-test-type] MD test Q4 (4-choice best unit, same number) missing; exit 2 (car: 12 inches / 12 feet) had also been pushed to Extra Practice -> exit 2 now "About how long is a guitar? Circle." 3 cm / 3 inches / 3 feet / 3 meters; both exit problems half width so both stay on the exit half page; notes and guide updated
+- [other] warm-up boxes 1 (9 + 8) and 4 (70 + ? = 100) one strand -> box 1 now "Circle the time" (3 o'clock); Rotate line and warm_domains updated
+- [teacher-notes] every Point was a label ("Measure from 0.", "Choose the unit.") -> each now says why (the end number counts the inch spaces; not at 0: count the spaces covered, 5 − 2; a pencil is shorter than 1 foot ruler...)
+- [layout-overflow] You Do 8 (multistep): check_layout "center" FAIL -> not fixed: check_layout .mleft issue (Needs shared fix)
+
+## G2_Measure_in_centimetres_and_millimetres
+- [layout-overflow] Check B "1 cm = [ ] mm" crossed its cell edge by 5.7 mm (FAIL) -> "Count the mm in 1 cm." with "[ ] mm"
+- [layout-overflow] You Do 6 (Extra) num-size FAIL on "63 mm = [ ] cm and [ ] mm" -> "63 mm" in large type, "= [ ] cm and [ ] mm" below
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both now on the exit half page
+- [spelling-style] check_layout "UK spelling centimetres/millimetres" FAIL comes from the lesson TITLE -> not fixed: titles must stay as the site spells them (all other text is US)
+- [layout-overflow] You Do 8 (Extra, multistep): center + space FAIL -> not fixed: check_layout .mleft issue (Needs shared fix)
+
+## G2_Measure_in_metres_and_centimetres
+- [other] warm-up boxes 1 (8 + 7) and 4 (54 − 27) one strand -> box 1 now "Circle the time" (half past 9); Rotate line and warm guide updated
+- [layout-pages] exit 2 (bookcase tool) was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 7 Points were bare readings ("0 to 5: 5 cm.") -> say why (each space is 1 cm, so the end number counts the centimeters; not from 0: count the spaces, 13 − 4)
+- [spelling-style] check_layout UK spelling FAIL from the lesson TITLE ("metres", "centimetres") -> not fixed: titles stay as the site spells them
+
+## G2_Measure_in_millimetres
+- [layout-pages] exit 2 (75 mm line) was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 7 Points were bare readings ("The line ends at 30: 30 mm.") -> say why (each cm is 10 mm, so 7 cm is 70 mm; each small interval is 1 mm)
+- [spelling-style] UK spelling FAIL from the TITLE "millimetres" -> not fixed: title stays
+
+## G2_Measure_set_of_objects_nearest_unit
+- [other] warm-up boxes 1 (13 − 5) and 4 (52 − 28) one strand -> box 1 now "Count the money" (10 + 10 + 5 + 5 dh = 30 dirhams); Rotate line and warm guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [teacher-notes] 13 Points were bare ("Closer to 3.", "A 3, B 5, C 4.") -> say why (the end is past / before the middle, so it is closer to ...; each object starts at 0)
+
+## G2_Metres_centimetres_and_millimetres
+- [layout-overflow] Check A, B "1 cm = [ ] mm", "1 m = [ ] cm" ran out of their third-width cells (overflow + split FAIL) -> "Write how many mm are in 1 cm. [ ] mm" / "Write how many cm are in 1 m. [ ] cm"
+- [repeat] Exit 1 (mm in 1 cm, cm in 1 m) repeated We Do 3 / You Do 4 and failed num-size -> now "Write <, > or =. 50 cm [ ] 1 m" (<); notes and guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [spelling-style] UK spelling FAIL from the TITLE -> not fixed: title stays
+
+## G2_Partition_rectangle_rows_columns_squares
+- [other] warm-up boxes 1 (9 + 8) and 4 (345 + 30) one strand -> box 1 now "Circle the time" (4 o'clock; not geometry, the lesson's domain); Rotate line and warm guide updated
+- [teacher-notes] 19 Points were bare ("3 rows of 5 = 15.", "4 squares.") -> say why (every row has the same number of same-size squares, so add the rows; Hamad counted only 2 rows)
+- [layout-pages] exit 2 sits in Extra Practice (renderer exit rule: exit too tall for half a page); tried half-width exits, renderer still keeps one -> left (allowed by Q6)
+
+## G2_Read_write_numbers_to_1000
+- [ccss-test-type] NBT test Q12 ("Explain why 325 = 300 + 20 + 5", exit) missing -> exit 2 (602 numeral; the 0 placeholder is still in You Do 6) replaced by "Explain why 325 = 300 + 20 + 5. Complete." 325 has [3] hundreds [2] tens [5] ones; notes and guide updated; both exits half width so both stay on the sheet
+- [layout-overflow] Check B "100 = [ ] tens" crossed its cell edge (overflow + split FAIL) -> "Write how many tens are in 100. [ ] tens"
+- [other] warm-up boxes 1 (8 + 7) and 4 (56 − 23) one strand -> box 1 now "Circle the time" (half past 7); Rotate line and warm_domains updated
+- [teacher-notes] 20 Points were labels ("Words to numeral.", "0 holds a place.") -> each says why (each digit is worth its place; 0 holds the tens place so 605 not 65; a flat is 10 rods)
+
+## G2_Record_measurement_data_in_a_table
+- [layout-pages] 6 pages (cap 5) + 5 center FAILs: the five "1. Find the length ... 2. Write the lengths in the table." problems were auto-read as multi-step and got grid work areas they do not need (the answer goes in the table) -> multistep=False on those 5; now 5 pages, level 0, 0 FAIL
+- [layout-overflow] Warm-up 2 num-size FAIL ("25, 30, 35, [ ]" at 4.6 mm) -> sequence in large type, answer box below
+- [other] warm-up boxes 1 (6 + 9) and 4 (65 − 40) one strand -> box 1 now "Count the money" (25 + 5 + 1 = 31 dirhams); Rotate line and warm guide updated
+- [teacher-notes] 20 Points were bare ("Find every 7.", "Straw 4, crayon 3.") -> each says why (each row is one object/child; same unit so the biggest number is the longest; round to the closer mark)
+
+## G2_Represent_numbers_to_1000
+- [teacher-notes] 11 Points were labels ("Count flats in 100s.", "Read base 10 in order.") -> each says why (each flat is 10 tens so count in 100s; each piece keeps its value so mixed-up pieces make the same number; need minus see)
+- [layout-pages] exit 2 (draw 307) sits in Extra Practice by the renderer's exit rule; tried half-width exits, the renderer still keeps one -> left (allowed by Q6)
+- math, counts in pictures, wording checked: all correct
+
+## G2_Solve_shorter_by_problems_bar_models
+- [picture-mismatch] Warm-up 3 number line: the end label "1000" was cut off at the right edge ("100C") by the shared nl_arrow -> local widened copy (NL1000) in the def, label written 1,000 (helper bug in Needs shared fix)
+- [other] warm-up boxes 1 (15 − 7) and 4 (85 − 37) one strand -> box 1 now "Count the money" (50 + 25 = 75 dirhams); Rotate line and warm guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [layout-fill] You Do 8 (extra-information problem, one subtraction) was auto-read as multi-step: grid area, center + space FAIL alone on Extra page 2 -> multistep=False; Extra Practice is now 1 page, 0 FAIL
+- [teacher-notes] 16 Points were bare equations ("43 − 27 = 16.") -> each says why (same start, so the dashed gap is how much shorter; the shorter bar is the longer bar minus the gap)

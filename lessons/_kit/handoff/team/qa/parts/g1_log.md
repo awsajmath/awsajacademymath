@@ -40,7 +40,8 @@
 
 ## PK_Compare_amounts
 - [repeat] You Do 1 (5 apples and 2 apples, more on top) repeated the exit (5 ducks and 2 ducks) -> You Do 1 is 3 apples and 6 apples (more at the bottom); note updated
-- [layout-pages] sheet was 3 pages (cap 2): every You Do picture was wide, so each took a full row and nothing could move -> You Do 1 scene made squarer (W 380, H 250) and You Do 3 counter boxes stacked, so ★ and ★★ sit side by side; 2 pages + 1 Extra Practice
+- [layout-pages] sheet was 3 pages (cap 2): every You Do picture was wide, so each took a full row and nothing could move -> You Do 1 scene made squarer (W 400, H 260; ducks 2, 3 and 5 so no duck overlaps), You Do 3 counter boxes stacked, so ★ and ★★ sit side by side; 2 pages + 1 Extra Practice; note updated
+- [layout-overflow] Check A picture off center (check_layout FAIL): the white ten frame and number cards were taken as write-in boxes -> near-white fill, no data-write; 0 FAIL
 
 ## PK_Compare_capacity
 - [repeat] We Do 1 (big cup and small cup: which holds more) was the same item as the exit (Guide D exit: big and small cup) -> We Do 1 uses a big and a small bottle; prompt, answer, note and Guide line updated
@@ -104,4 +105,4 @@
 - wordbank.py (entry "mass", line ~237: syn=["heavy", "heavier", "lighter"]): WB.ar()/translit() map "heavy", "heavier" and "lighter" to الكتلة al-kutla (mass), so PK_Compare_mass and PK_Compare_mass_spring show the Arabic for "mass" beside heavy / heavier / lighter on the Learn slide and guide. Proposed: give them their own entries (heavy ثقيل thaqil, heavier أثقل athqal, light خفيف khafif, lighter أخف akhaff) and drop them from the "mass" synonyms. ("light" already shows khafif.)
 - defs/_pk_b7.py wb(): the "taller" and "teen13" warm-up boxes (used by PK_Add_more) draw small pictures (towers s=48, ten frames s=34) that leave a lot of empty cell; proposed: bigger s, or let the sheet scale them up like other PK warm-up pictures.
 
-COUNTS reviewed=24 found=52 fixed=48 by type: math=13, repeat=15, wording-sped-ell=8, picture-mismatch=5, layout-overflow=4, layout-pages=2, omission=2, other=2, layout-fill=1, count-mismatch=0, unanswerable=0, teacher-notes=0, fraction-slash=0, money=0, work-area=0, ccss-test-type=0, spelling-style=0
+COUNTS reviewed=24 found=53 fixed=49 by type: math=13, repeat=15, wording-sped-ell=8, picture-mismatch=5, layout-overflow=5, layout-pages=2, omission=2, other=2, layout-fill=1, count-mismatch=0, unanswerable=0, teacher-notes=0, fraction-slash=0, money=0, work-area=0, ccss-test-type=0, spelling-style=0
