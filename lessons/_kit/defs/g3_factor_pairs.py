@@ -1,0 +1,270 @@
+"""G3 · Factor pairs (support block, G3 W09).
+Sources: WRM Y4 Spring Block 1 (Multiplication and division B) Step 1 teaching slides, worksheet, TA pre-teach,
+answers and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: arrays of counters (rows go across)
+and a factor rainbow (the factors in order, an arc joins each factor pair) in place of the WRM factor bug.
+CCSS test (OA test Q6, 3.OA.A.4): the unknown in any position (3 × ___ = 18, ___ ÷ 7 = 10) in You Do and Exit."""
+import svg
+from svg import _svg
+from lessons import BOX, SBOX, choices, yes_no, lines
+from defs._yb18 import gd, Wm, calc, big, fr, TF, vis, W, nc
+from defs._yb24 import finish as fwfinish
+from defs._cc_b2 import side, arr, frac_rect
+
+F = 'font-family="Andika, sans-serif"'
+INK = "#222"
+ARC = ["#d62828", "#2f6fd1", "#3f9b3a", "#7b4fb3", "#e07b00"]
+
+
+def factors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+def rainbow(n, blanks=(), cw=64, fs=28, title=True):
+    """a factor rainbow for n: the factors in order on a line, an arc joins each factor pair (a square's middle factor
+    has no partner). blanks: factors drawn as write-in boxes."""
+    fs_ = factors(n)
+    k = len(fs_)
+    W_ = k * cw + 8
+    top = 34 if title else 6
+    hmax = (k // 2) * 22 + 20
+    base = top + hmax + 8
+    b = ""
+    if title:
+        b += f'<text x="{W_/2}" y="26" {F} font-size="24" font-weight="700" text-anchor="middle">Factors of {n}</text>'
+    for i in range(k // 2):
+        x1, x2 = 4 + cw / 2 + i * cw, 4 + cw / 2 + (k - 1 - i) * cw
+        hh = (k // 2 - i) * 22 + 12
+        b += f'<path d="M{x1},{base-4} C{x1},{base-4-hh*1.3} {x2},{base-4-hh*1.3} {x2},{base-4}" fill="none" stroke="{ARC[i % 5]}" stroke-width="3.2"/>'
+    for i, f in enumerate(fs_):
+        cx = 4 + cw / 2 + i * cw
+        if f in blanks:
+            b += f'<rect x="{cx-cw/2+5}" y="{base}" width="{cw-10}" height="{fs+20}" rx="5" fill="white" stroke="#333" stroke-width="2.2"/>'
+        else:
+            b += f'<text x="{cx}" y="{base+fs+6}" {F} font-size="{fs}" text-anchor="middle">{f}</text>'
+    s = _svg(W_, base + fs + 24, b)
+    return W(s) if blanks else nc(s)
+
+
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+MC = lambda c, r=None: {"k": "multchart", "col": c, **({"hit": [r, c]} if r else {})}
+CNT = lambda n, rows=None: {"k": "counters", "n": n, "color": "red", **({"rows": rows} if rows else {})}
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
+PAIR = lambda n: fr(f"{SBOX} × {SBOX} = {n}")
+
+L = dict(
+    id="G3_Factor_pairs", warm_h=30, check_h=46,
+    tools=["array", "counters", "multchart", "equalgroups"],
+    grade="Grade 3",
+    title="Factor pairs",
+    ican="I can find the factor pairs of a number.",
+    ccss="3.OA.A.4, 4.OA.B.4",
+    wrm="WRM Year 4 · Spring Block 1 · Step 1",
+    student_intro="In this lesson we will use arrays to find the factor pairs of a number.",
+    warm4=[
+        calc("90 − 36 =", "54", "Add and subtract", "fluency"),
+        Wm(f'Circle the fraction that is shaded.{vis(frac_rect(5, 2, w=260, h=60))}{choices(["2/5", "3/5", "2/3"])}', "2/5",
+           "What fraction is shaded? 2 fifths, 3 fifths or 2 thirds", "Fractions", "last week"),
+        Wm(f'What time is it?{vis(svg.clock(9, 15, r=70))}{fr("{B}")}', "9:15", "What time is it? (clock: 9:15)", "Time", "last month"),
+        Wm(f'Write the number.<br>3 thousands, 0 hundreds, 4 tens, 6 ones.{fr("{B}")}', "3,046",
+           "3 thousands, 0 hundreds, 4 tens, 6 ones = ___", "Place value", "last term"),
+    ],
+    prereq=[
+        dict(q=big(f"3 × 6 = {SBOX}"), a="18", slide="3 × 6 = ___"),
+        dict(q=f'2 rows of 5. Find the product.{vis(arr(2, 5, r=12, gap=32))}{fr(f"2 × 5 = {BOX}")}', a="10", slide="2 rows of 5. 2 × 5 = ___"),
+        dict(q=big(f"24 ÷ 4 = {SBOX}"), a="6", slide="24 ÷ 4 = ___"),
+    ],
+    intro=dict(
+        vocab=[("factor", "a whole number that multiplies to make another number"), ("product", "the answer when we multiply"),
+               ("factor pair", "2 factors that multiply to make the number")],
+        svg=side(arr(2, 3, r=16, gap=40), arr(1, 6, r=16, gap=40), words=["2 × 3 = 6", "1 × 6 = 6"], gap=60),
+        rule="Each array of the number is a factor pair. Turn the array: it is the same pair. Factors are whole numbers.",
+        stem="___ rows of ___ are equal to ___, so ___ and ___ are factors of ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Find the factors of 6. Use the arrays.", svg=side(arr(1, 6, r=15, gap=38), arr(2, 3, r=15, gap=38), words=["1 row of 6", "2 rows of 3"], gap=70),
+             work=fr(f"The factors of 6 are {SBOX}, {SBOX}, {SBOX} and {SBOX}."), a="1, 2, 3 and 6"),
+        dict(prompt="Find all the factor pairs of 24. Go in order.",
+             work=fr(f"1 × {SBOX} = 24") + fr(f"2 × {SBOX} = 24") + fr(f"3 × {SBOX} = 24") + fr(f"4 × {SBOX} = 24"),
+             a="1 × 24, 2 × 12, 3 × 8, 4 × 6 (5 is not a factor)"),
+        dict(prompt="Look at the factor rainbow for 18.", svg=rainbow(18),
+             work=fr(f"Factor pairs: {SBOX}") + fr(f"Factors: {SBOX}"), a="3 factor pairs · 6 factors"),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Write the factor pairs of 10.", svg=side(arr(1, 10, r=13, gap=34), arr(2, 5, r=13, gap=34), gap=60),
+             work=PAIR(10) + PAIR(10), a="1 × 10 · 2 × 5"),
+        dict(prompt="Complete the factor rainbow for 28.", svg=rainbow(28, blanks=(4, 7, 14), cw=60), a="1, 2, 4, 7, 14, 28 (1 and 28, 2 and 14, 4 and 7)"),
+        dict(prompt="True or false? Circle one.", work=big("3 is a factor of 20.") + TF, a="False. 3 rows of 6 is 18; 2 are left over."),
+        dict(prompt="Is 2 1/2 a factor of 5? Circle Yes or No. Explain why.", work=yes_no() + lines(1),
+             a="No. Factors are whole numbers. 2 1/2 is not a whole number."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the factor pair.", work=vis(arr(3, 4, r=15, gap=38)) + PAIR(12), a="3 × 4 = 12 (or 4 × 3)"),
+        dict(stars=1, prompt="Circle all the factors of 8.", work=choices(["1", "2", "3", "4", "5", "8"]), a="1, 2, 4 and 8"),
+        dict(stars=1, prompt="Find the missing number.", work=big(f"3 × {SBOX} = 18"), a="6"),
+        dict(stars=2, prompt="Find the missing numbers.", work=big(f"{SBOX} ÷ 7 = 10") + big(f"{SBOX} ÷ 9 = 5"), a="70 · 45"),
+        dict(stars=2, prompt="Find all the factor pairs of 15.", svg=rainbow(15, blanks=(3, 5, 15)), a="1 and 15, 3 and 5"),
+        dict(stars=2, prompt="Which number has the most factor pairs? Find the pairs. Then circle the number.", work=True, multistep=True,
+             a="24 (1 × 24, 2 × 12, 3 × 8, 4 × 6). 10 has 2 pairs, 15 has 2 pairs.",
+             svg=None),
+        dict(stars=3, prompt="36 children stand in equal rows. Find 3 different ways.", work=True, multistep=True,
+             a="Any 3 of: 1 row of 36, 2 rows of 18, 3 rows of 12, 4 rows of 9, 6 rows of 6 (or turned: 36 rows of 1 and so on)."),
+        dict(stars=3, prompt="Ali says: “A greater number has more factor pairs.” Show that Ali is wrong. Explain why.",
+             work=fr(f"Pairs of 6: {SBOX}") + fr(f"Pairs of 7: {SBOX}") + lines(1),
+             a="6 has 2 factor pairs (1 × 6, 2 × 3). 7 has 1 (1 × 7). 7 is greater but has fewer factor pairs."),
+    ],
+    exit=[
+        dict(prompt="Find the missing numbers.", work=big(f"4 × {SBOX} = 28") + big(f"{SBOX} ÷ 6 = 3"), a="7 · 18"),
+        dict(prompt="Complete the factor rainbow for 20.", svg=rainbow(20, blanks=(2, 4, 5, 10), cw=62), a="1, 2, 4, 5, 10, 20 (1 × 20, 2 × 10, 4 × 5)"),
+    ],
+)
+L["youdo"][5]["prompt"] = "Which number has the most factor pairs: 10, 15 or 24? Find the pairs. Then write the number."
+L["youdo"][5].pop("svg")
+
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 1 · Step 1 · Factor pairs"
+L["guide_url"] = "https://drive.google.com/file/d/1zwT1KvR7qb_DjTzpUbIlkKt21j8ID3ow/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A factor pair is 2 whole numbers that multiply to make a number, and each array of the number shows one pair: “___ rows of ___ are equal to ___, so ___ and ___ are factors of ___.”</p>
+<div class="dnm"><b>Do not miss:</b> search in order (1, 2, 3 ...) and stop when the pairs repeat. 2 × 9 and 9 × 2 are the same pair. Factors are whole numbers.</div>
+<h4>Key model</h4><p>Counter arrays (rows go across), then the factor rainbow: the factors in order, an arc joins each pair.</p>
+<h4>Avoid</h4><p>Listing pairs at random. Counting a turned array as a new pair. Prime and square number words (not this step).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: add and subtract (fluency), fractions (last week), time (last month), place value (last term).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Times table fact: 3 × 6.</li><li>Read an array: 2 rows of 5.</li><li>× and ÷ are linked: 24 ÷ 4.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot build a rectangle array with counters, stop and build arrays first. The whole lesson reads factor pairs from arrays.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = a whole number that multiplies to make another number</li><li><b>product</b> = the answer when we multiply</li><li><b>factor pair</b> = 2 factors that multiply to make the number</li></ul>
+<h4>Teacher words</h4><ul><li>“Build an array. How many rows? How many in each row?”</li><li>“Which 2 numbers multiply to make it? They are a factor pair.”</li><li>“Have we gone in order? What comes next: 1, 2, 3 ...?”</li><li>“Can a factor be half a counter? Why not?”</li></ul>
+<h4>Routine</h4><p>Build it, read the rows and the columns, say the pair, write it, try the next number.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>6: the arrays 1 row of 6 and 2 rows of 3 give the factors 1, 2, 3, 6.</li><li>24 in order: 1 × 24, 2 × 12, 3 × 8, 4 × 6; 5 leaves counters over.</li><li>The factor rainbow for 18: 3 pairs, 6 factors.</li></ol>
+<h4>Watch for</h4><ul><li><b>Missing pairs:</b> “Did we try 1, then 2, then 3?”</li><li><b>Counting 2 × 9 and 9 × 2 as 2 pairs:</b> “Turn the array. Same 2 numbers? Same pair.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A builds an array; partner B says “___ rows of ___ are equal to ___.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>3 is a factor of 20:</b> “Build rows of 3. Any left over?”</li><li><b>2 1/2 as a factor:</b> “Can you make an array with half a counter?”</li></ul>
+<h4>If stuck</h4><p>Use 12 first so every pair fits on the table. Ask “Can you make equal rows with none left over?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and multiplication charts on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: build arrays, name factor pairs, go in order. Leave the 36 children and Ali's claim until pairs are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × ___ = 28 (7) and ___ ÷ 6 = 3 (18). Shows: the unknown in any place.</li><li>The factor rainbow for 20: 1, 2, 4, 5, 10, 20. Shows: finds all pairs in order.</li></ul>
+<h4>Show call</h4><p>A factor rainbow for 12 with 2 factors blank. “Which factors are missing? How do you know we have them all?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ rows of ___ are equal to ___.” “___ and ___ are a factor pair of ___.” “Factors are whole numbers.”</p><h4>Support</h4><p>Counters, squared paper and a multiplication chart.</p>""",
+}
+L["warm_guide"] = gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Review, not today's lesson. Rotate: add and subtract, fractions, time, place value.",
+    ell="Point to the key word in each box: “shaded”, “time”, “thousands”.",
+    tier2="Read the boxes aloud. Fraction strips, a clock and a place value chart ready.",
+    watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
+L["learn_guide"] = gd(intro="In this lesson we will use arrays to find the factor pairs of a number.",
+    point="An array with equal rows and none left over shows 2 numbers that multiply to make the total. Each different array is one factor pair; turning it gives the same pair.",
+    ell="Pre-teach factor, product, factor pair. Point to the rows, then the columns, then say the pair. Choral, partner, alone.",
+    student="“___ rows of ___ are equal to ___, so ___ and ___ are factors of ___.”",
+    tier2="Concrete first: build arrays with real counters, then draw them, then write the pair.",
+    watch="Students who confuse factor and multiple. Response: “A factor goes into the number: 2 rows of 3 make 6.”",
+    tools=[AR(2, 3), AR(1, 6)])
+
+NOTES = {
+    "prereq": [
+        dict(intro="In this problem we multiply 3 by 6.", point="3 groups of 6 is 18: count in 6s 3 times.",
+             steps=["Count in 6s: 6, 12, 18.", "Write 18."], ell="Frame: “3 groups of 6 is ___.”",
+             tier2="Multiplication chart: read down the 6 column to row 3.", watch="Writing 9 (adding). Response: “3 groups of 6, not 3 add 6.”",
+             tools=[MC(6, 3)]),
+        dict(intro="In this problem we write a multiplication from an array.", point="2 rows of 5 counters: 2 × 5 = 10.",
+             steps=["Count the rows: 2.", "Count in 1 row: 5.", "Write 2 × 5 = 10."],
+             ell="Frame: “___ rows of ___ are equal to ___.”", tier2="Run a finger along each row.",
+             watch="Writing 2 × 10. Response: “How many in 1 row?”", tools=[AR(2, 5)],
+             stuck="Gate: build arrays with counters if this is not secure."),
+        dict(intro="In this problem we divide 24 by 4.", point="× and ÷ are linked: 4 × 6 = 24, so 24 ÷ 4 = 6.",
+             steps=["Think: 4 × ___ = 24.", "4 × 6 = 24.", "So 24 ÷ 4 = 6."],
+             ell="Frame: “4 × ___ = 24, so 24 ÷ 4 = ___.”", tier2="Multiplication chart: down the 4 column to 24.",
+             watch="Writing 20 or 28. Response: “How many groups of 4 make 24?”", tools=[MC(4, 6), EG(4, 6)]),
+    ],
+    "ido": [
+        dict(intro="In this problem we find the factors of 6 from 2 arrays.",
+             point="1 row of 6 gives the pair 1 and 6; 2 rows of 3 gives the pair 2 and 3. So the factors of 6 are 1, 2, 3 and 6.",
+             steps=["1 row of 6: 1 × 6 = 6.", "2 rows of 3: 2 × 3 = 6.", "List each number once, in order: 1, 2, 3, 6."],
+             say="“2 rows of 3 are equal to 6, so 2 and 3 are factors of 6.”", student="“1 and 6 are a factor pair of 6.”",
+             ell="Point to the rows, then the columns, then say the pair.", tier2="Build both arrays with 6 real counters.",
+             watch="Listing 6 twice or missing 1. Response: “1 row of 6 counts too: 1 is a factor.”", tools=[AR(1, 6), AR(2, 3)]),
+        dict(intro="In this problem we find all the factor pairs of 24 in order.",
+             point="Try 1, 2, 3, 4, 5 in order. 5 rows leave counters over, so 5 is not a factor. Next is 6, but 4 × 6 is found: stop.",
+             steps=["1 row of 24: 1 × 24.", "2 rows of 12: 2 × 12.", "3 rows of 8: 3 × 8.", "4 rows of 6: 4 × 6.", "5 rows: 4 left over. 6 is found: stop."],
+             say="“Have we gone in order? What comes next?”", student="“5 is not a factor of 24 because 4 are left over.”",
+             ell="Frame: “___ rows of ___ are equal to 24.”", tier2="24 counters: move them into 1, 2, 3, 4 rows.",
+             watch="Writing 5 × 5 = 24. Response: “5 rows of 5 is 25. Not 24.”", tools=[CNT(24), AR(4, 6), MC(24)]),
+        dict(intro="In this problem we read the factor rainbow for 18.",
+             point="Each arc joins a factor pair: 1 and 18, 2 and 9, 3 and 6. 3 pairs make 6 factors.",
+             steps=["Count the arcs: 3 factor pairs.", "Count the numbers: 6 factors.", "Check: 2 × 9 = 18."],
+             say="“Each arc joins 2 factors that multiply to 18.”", student="“18 has 3 factor pairs and 6 factors.”",
+             ell="Pre-teach “pair” = 2 together. Trace each arc with a finger.", tier2="Build 3 rows of 6 to check one arc.",
+             watch="Saying 6 pairs. Response: “A pair is 2 numbers. Count the arcs.”", tools=[AR(3, 6), AR(2, 9)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we write the factor pairs of 10 from arrays.", point="1 row of 10 and 2 rows of 5: the pairs are 1 × 10 and 2 × 5.",
+             steps=["Read the first array: 1 × 10.", "Read the second array: 2 × 5.", "Write both pairs."],
+             ell="Partners: A says the rows, B says the columns.", tier2="10 real counters.",
+             watch="Adding 5 × 2 as a new pair. Response: “Turn the array. Same pair.”", tools=[AR(1, 10), AR(2, 5)]),
+        dict(intro="In this problem we complete the factor rainbow for 28.", point="Go in order: 1 × 28, 2 × 14, 4 × 7. 3, 5 and 6 leave counters over.",
+             steps=["1 and 28 are given.", "2 × 14 = 28: write 14.", "3? No. 4 × 7 = 28: write 4 and 7."],
+             say="“Which number joins 2 to make 28?”", student="“2 and 14 are a factor pair of 28.”",
+             ell="Frame: “___ × ___ = 28.”", tier2="Multiplication chart: find 28 in the 4 and 7 columns.",
+             watch="Writing 3 in a box. Response: “3 rows of 9 is 27. Is 3 a factor?”", tools=[AR(4, 7), MC(7, 4)]),
+        dict(intro="In this problem we check if 3 is a factor of 20.", point="Rows of 3 make 18, then 2 are left over. So 3 is not a factor: false.",
+             steps=["Count in 3s: 3, 6, ... 18, 21.", "20 is not in the count.", "Circle False."],
+             student="“3 is not a factor of 20 because 2 are left over.”",
+             ell="Thumbs up for true, thumbs down for false.", tier2="20 counters in rows of 3.",
+             watch="Circling True. Response: “Make rows of 3. Any left over?”", tools=[CNT(20, 3), MC(3)]),
+        dict(intro="In this problem we explain why 2 1/2 is not a factor of 5.", point="Factors are whole numbers: an array cannot have half a counter in a row.",
+             steps=["Is 2 1/2 a whole number? No.", "Circle No.", "Explain: factors are whole numbers."],
+             say="“Can you make an array with half a counter?”", student="“No, because factors are whole numbers.”",
+             ell="Frame: “No, because ___.”", tier2="Try to build 5 counters in 2 equal rows.",
+             watch="Saying yes because 2 1/2 × 2 = 5. Response: “Factors must be whole numbers.”", tools=[CNT(5)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we write a factor pair from an array.", point="3 rows of 4 make 12: 3 and 4 are a factor pair.",
+             steps=["1. Count the rows: 3.", "2. Count in 1 row: 4.", "3. Write 3 × 4 = 12."],
+             tell="“Rows first, then how many in each row.”", ell="Frame: “3 rows of 4 are equal to 12.”",
+             tier2="Run a finger along each row.", watch="Writing 3 × 12. Response: “How many in 1 row?”", tools=[AR(3, 4)]),
+        dict(intro="In this problem we circle all the factors of 8.", point="1 × 8 and 2 × 4 make 8, so 1, 2, 4 and 8 are factors. 3 and 5 leave counters over.",
+             steps=["1. Try each number: does it make equal rows of 8?", "2. Circle 1, 2, 4 and 8.", "3. Check: 3 and 5 leave counters over."],
+             tell="“There is more than 1 answer. Circle all of them.”", ell="Pre-teach “all”.",
+             tier2="8 real counters to build rows.", watch="Circling only 2 and 4. Response: “Is 1 row of 8 an array?”", tools=[CNT(8), MC(8)]),
+        dict(intro="In this problem we find the missing number in 3 × ___ = 18.", point="3 rows of what make 18? Count in 3s to 18: 6 jumps.",
+             steps=["1. Count in 3s: 3, 6, 9, 12, 15, 18.", "2. That is 6 counts.", "3. Write 6."],
+             tell="“The box can be anywhere. Ask: 3 times what is 18?”", ell="Frame: “3 × ___ = 18.”",
+             tier2="Multiplication chart: down the 3 column to 18.", watch="Writing 15 or 21. Response: “Check: 3 × your number. Is it 18?”", tools=[MC(3, 6), AR(3, 6)]),
+        dict(intro="In this problem we find the number that is divided.", point="___ ÷ 7 = 10 means 10 groups of 7: 70. ___ ÷ 9 = 5 means 5 groups of 9: 45.",
+             steps=["1. ___ ÷ 7 = 10: think 10 × 7 = 70.", "2. ___ ÷ 9 = 5: think 5 × 9 = 45.", "3. Check: 70 ÷ 7 = 10."],
+             tell="“Use the inverse: multiply to find the whole.”", ell="Frame: “10 × 7 = ___, so ___ ÷ 7 = 10.”",
+             tier2="Multiplication chart: the 9 column, row 5.", watch="Writing 17 or 3 (adding or subtracting). Response: “Multiply to find the whole.”", tools=[MC(9, 5), EG(10, 7)]),
+        dict(intro="In this problem we find all the factor pairs of 15.", point="1 × 15 and 3 × 5. 2 and 4 leave counters over.",
+             steps=["1. Start with 1: 1 × 15.", "2. Try 2: no. Try 3: 3 × 5.", "3. Try 4: no. 5 is found: stop.", "4. Write 3, 5 and 15 in the boxes."],
+             tell="“Go in order: 1, 2, 3 ... Stop when the pairs repeat.”", ell="Frame: “___ and ___ are a factor pair of 15.”",
+             tier2="15 counters: try rows of 2, 3, 4.", watch="Writing 2 in a box. Response: “2 rows of 7 is 14. Is 2 a factor?”", tools=[CNT(15), AR(3, 5)]),
+        dict(intro="In this problem we find which number has the most factor pairs.", point="10 has 2 pairs, 15 has 2 pairs, 24 has 4 pairs. 24 has the most.",
+             steps=["1. Pairs of 10: 1 × 10, 2 × 5.", "2. Pairs of 15: 1 × 15, 3 × 5.", "3. Pairs of 24: 1 × 24, 2 × 12, 3 × 8, 4 × 6.", "4. Write 24."],
+             tell="“Find the pairs for each number on the grid. Then compare.”", ell="Frame: “___ has ___ factor pairs.”",
+             tier2="Do 10 first with counters, then 15.", watch="Choosing 15 (the biggest number?). Response: “Count the pairs, not the size.”", tools=[MC(10), AR(4, 6)]),
+        dict(intro="In this problem 36 children stand in equal rows.", point="Each way to make equal rows is a factor pair of 36: 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6.",
+             steps=["1. Try 2 rows: 2 × 18 = 36.", "2. Try 3 rows: 3 × 12 = 36.", "3. Try 4 rows: 4 × 9 = 36.", "4. Write 3 ways."],
+             tell="“Equal rows means no child left over.”", ell="Pre-teach “equal rows”. Frame: “___ rows of ___ children.”",
+             tier2="Multiplication chart: find 36 in the columns.", watch="Writing 5 rows of 7. Response: “5 × 7 is 35. One child is left over.”",
+             tools=[MC(36), AR(4, 9)], reveals="Uses factor pairs in a real problem."),
+        dict(intro="In this problem we show that Ali is wrong.", point="7 is greater than 6, but 7 has 1 factor pair and 6 has 2. A greater number does not always have more pairs.",
+             steps=["1. Pairs of 6: 1 × 6, 2 × 3. That is 2.", "2. Pairs of 7: 1 × 7. That is 1.", "3. Explain: 7 is greater but has fewer pairs."],
+             tell="“One example is enough to show a claim is wrong.”", ell="Frame: “Ali is wrong because ___.”",
+             tier2="Build 6 and 7 with counters: try 2 rows of each.", watch="Agreeing with Ali. Response: “Find the pairs of 6 and of 7. Which has more?”",
+             tools=[AR(2, 3), CNT(7)], reveals="Reasons with a counter-example."),
+    ],
+    "exit": [
+        dict(intro="In this problem we find the missing numbers.", point="4 × 7 = 28; 18 ÷ 6 = 3 because 3 × 6 = 18.",
+             ell="Frame: “4 × ___ = 28.”", tier2="Allow a multiplication chart.",
+             watch="Writing 2 for ___ ÷ 6 = 3. Note it.", reveals="Finds the unknown in any place.", tools=[MC(4, 7), MC(6, 3)]),
+        dict(intro="In this problem we complete the factor rainbow for 20.", point="In order: 1 × 20, 2 × 10, 4 × 5. 3 leaves counters over, so the boxes are 2, 4, 5 and 10.",
+             ell="Read the problem aloud once.", tier2="Allow counters; no adult prompting.",
+             watch="Missing 4 × 5. Note who does not go in order.", reveals="Finds all pairs in order.", tools=[CNT(20), MC(20)]),
+    ],
+}
+for sec, lst in NOTES.items():
+    assert len(lst) == len(L[sec]), (sec, len(lst), len(L[sec]))
+    for p, g in zip(L[sec], lst):
+        p["guide"] = gd(**g)
+L["warm"] = [dict(low={k: w[k] for k in ("q", "a", "slide")}, high={k: w[k] for k in ("q", "a", "slide")}) for w in L["warm4"]]
+L["warm_domains"] = [w["strand"] for w in L["warm4"]]
+fwfinish(L)
