@@ -124,6 +124,8 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 .spage canvas.sink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .spage canvas.sink.active{pointer-events:auto;cursor:crosshair}
 .spage .plabel{position:absolute;right:-6px;top:-18px;font:12px Lexend,sans-serif;color:#ddd}
+.hpage{aspect-ratio:210/296.5;overflow:hidden}
+.hpage .hframe{position:absolute;left:0;top:0;width:210mm;height:296.5mm;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
 .sheetmsg{color:#eee;font:18px Lexend,sans-serif;text-align:center;margin-top:80px;line-height:1.6}
 .sheetmsg a{color:#ffd84d}
 #guide{position:fixed;right:6px;top:6px;bottom:70px;width:min(330px,28vw);background:#f2f7ff;border:2px solid #1F5FA8;border-radius:12px;z-index:44;display:none;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.35)}
@@ -154,6 +156,7 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
   #sheet{display:block!important;position:static!important;overflow:visible!important;background:#fff!important;padding:0!important}
   .spage{width:210mm!important;margin:0!important;box-shadow:none!important;page-break-after:always;break-after:page}
   .spage .plabel{display:none}
+  .hpage{height:296.5mm!important;aspect-ratio:auto!important}.hpage .hframe{transform:none!important}
 }
 #guide .gw{font:13px Lexend,sans-serif;border:1px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:6px;padding:4px 10px;cursor:pointer;margin-bottom:8px}
 #guide .gthis{background:#fff;border:2px solid #1F5FA8;border-radius:10px;padding:8px 12px;margin-bottom:12px}
