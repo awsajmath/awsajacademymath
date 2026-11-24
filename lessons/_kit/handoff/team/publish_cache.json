@@ -1311,12 +1311,12 @@
   "checked": "2026-11-24 21:26"
  },
  "K_Missing_number_problems": {
-  "hash": "559962546de3d25d4d5f48c517bc96888d48efea41bd256860c372efcd5a9301",
+  "hash": "47d10b43416fab82c9f749229956c792ede416079aa4f4f653b5729579397bb6",
   "pass": false,
   "reasons": [
    "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 21:26"
+  "checked": "2026-11-24 21:52"
  },
  "K_Subtraction_on_a_number_line": {
   "hash": "5e0819d127c33ab87ec88fb039aecf178f7477eabc0095e9a427c332aa91f633",
