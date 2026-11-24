@@ -42,7 +42,8 @@ L = dict(
     id="PK_Visualise_from_different_positions", warm_h=30, check_h=46,
     tools=["cube", "counters", "timer"],
     grade="PK4",
-    title="Visualise from different positions",
+    title="Visualize from different positions",
+    slug="pk-visualise-from-different-positions",  # site title "Visualise from different positions"; US spelling on the page (as PK 3-D shapes)
     ican="I can say what I see from here.",
     ccss="K.G.A.1",
     wrm="WRM Reception · Summer Block 5 · Step 5",
@@ -184,7 +185,7 @@ for p, g in zip(L["wedo"], [
         steps=["Look from the front: no cat.", "Move to the back.", "Say: “If I move, now I can see the cat.”"],
         tools=[POS], point="The box is in the way from the front. Walk round to the back and we see the cat.", say="“Can you see the cat from the front?”", student="“If I move, now I can see the cat.”",
         ell="Frame: “I can't see ___. Now I can see ___.”", tier2="Hide a real toy cat behind a real box.",
-        watch="Saying the box is empty. Response: “Walk round. Look from the back.”"),
+        watch="Saying the box is empty. Response: “Walk around. Look from the back.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
         steps=["Look at the cup from the top: a circle.", "Join the cup to the circle.", "Look at the box from the top: a square.", "Join the box to the square."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}, {"k": "shapes2d"}], point="From the top we see only the top of a thing. The top of a cup is a circle.",
@@ -212,7 +213,7 @@ for p, g in zip(L["youdo"], [
         steps=["Look at Ali's picture: the duck is in front of the log.", "Sara sits on the other side.", "From there, the duck is behind the log.", "Circle that picture."],
         tools=[POS], point="★★★ From the other side, in front of and behind swap, because we look from the other way.", ell="Frame: “Sara sees the duck behind the log.”",
         tier2="Act it out with a real duck and log; walk round.", tell="“The other side looks different.”",
-        watch="Circling the same picture as Ali's. Response: “Walk round. What does Sara see?”", reveals="Visualizes the view from the other side. Skip if overloaded."),
+        watch="Circling the same picture as Ali's. Response: “Walk around. What does Sara see?”", reveals="Visualizes the view from the other side. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we sit in one place. We say where the camel is.",

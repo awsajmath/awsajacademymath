@@ -103,3 +103,6 @@
 - render_sheet2.py is_multistep(): PK prompts written as "1. ... 2. ..." or "Share 3 ... between 3 ... Circle how many each." are treated as multi-step word problems and get grid paper; suggest skipping the detector for grade PK4 (worked around per lesson with multistep=False).
 
 COUNTS reviewed=21 found=53 fixed=49 by type: repeat=18, wording-sped-ell=12, picture-mismatch=8, layout-fill=6, spelling-style=3, unanswerable=2, work-area=2, fraction-slash=1, other=1, math=0, count-mismatch=0, teacher-notes=0, omission=0, money=0, layout-overflow=0, layout-pages=0, ccss-test-type=0
+
+## Lead follow-up (qa1)
+- [spelling-style] PK_Visualise_from_different_positions title: UK "Visualise" failed check_layout -> title "Visualize from different positions" with slug kept (same as PK 3-D shapes precedent); guide "Walk round" -> "Walk around". check_layout 0 FAIL.

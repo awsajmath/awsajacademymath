@@ -70,3 +70,9 @@
 - [wording-sped-ell] Yes/No and True/False questions had no command verb -> "... Circle Yes or No." / "Circle True or False." / "Circle equal or not equal." (Check B, I Do 1-2, We Do 4, You Do 3, 7, 8, exit 2)
 - [spelling-style] check_layout FAIL: UK spelling "recognise" -> not fixed: it is the lesson TITLE (must stay as the site spells it); needs a check_layout title exemption
 - [omission] We Do 4 (half of a square shaded? no) dropped by the Extra cap -> not fixed: exit 2 and You Do 7 practice the same check
+
+## K_Recognise_and_name_2D_shapes
+- [ccss-test-type] G test Q2 color-by-shape (4 kinds by a key, turned shapes) missing -> You Do 5 is now "Color the shapes. Triangles red. Squares blue. Rectangles green. Circles yellow." (8 shapes, some turned), notes written; it replaces the ★★ "Circle the circles" that repeated We Do 1
+- [wording-sped-ell] "True or false?" and "What flat shape is ...?" prompts -> "Circle True or False. Count the sides." / "Circle the flat shape on ..."
+- [spelling-style] check_layout FAIL: "recognise" -> not fixed: lesson TITLE (needs a check_layout title exemption)
+- [omission] We Do 4 (flat face of a can) and You Do 8 (flat face of a cube) dropped by the Extra cap -> not fixed: K.G.A.3 flat/solid is still in Check A

@@ -87,3 +87,7 @@
 
 ## PK_Find_2_D_shapes_within_3_D_shapes
 - [unanswerable] exit "2. Find the circle print shape." with only a cube and a circle print drawn (answer "the cylinder or the cone" not in the picture) -> picture adds a cuboid and a cone; "2. Circle the shape that made the circle print." (the cone); steps, reveals and guide updated; multistep=False
+
+## PK_Find_2_D_shapes_within_3_D_shapes_summer
+- [repeat] exit "Find the flat face of the tin. Circle its shape." was the same item as You Do ★ (Extra) "Circle the face of the tin." -> exit uses the cone (circle face; triangle as the tempting wrong choice); answer, steps, tool, tier2, watch updated
+- [picture-mismatch] We Do 1 clue "2 circle faces, curved surface": the cylinder was drawn next to the clue (gave the answer) -> 3 shapes to choose from (cube, cylinder, pyramid)
