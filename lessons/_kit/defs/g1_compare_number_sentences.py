@@ -77,7 +77,7 @@ L = dict(
              work=cmp("10 − 5", "9 − 4"), a="10 − 5 = 9 − 4 (5 = 5)"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("20 − 5", "20 − 6"), a="20 − 5 > 20 − 6"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=cmp("17 − 4", "13 − 4"), a="17 − 4 > 13 − 4"),
-        dict(stars=3, prompt="Complete. Then compare.", work=eqs("38 + 12 = {B}", "38 − 12 = {B}") + cmp("38 + 12", "38 − 12"),
+        dict(stars=3, work_grid=True, prompt="Complete. Then compare.", work=eqs("38 + 12 = {B}", "38 − 12 = {B}") + cmp("38 + 12", "38 − 12"),
              a="50 · 26 · 38 + 12 > 38 − 12"),
         dict(stars=3, prompt="Sam has 65 stickers. Mo has 65 stickers. Sam gets 17 more. Mo gets 16 more. Who has more stickers?",
              work=picks("Sam", "Mo") + cmp("65 + 17", "65 + 16"), a="Sam. 65 + 17 > 65 + 16"),

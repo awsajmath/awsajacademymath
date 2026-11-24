@@ -1008,7 +1008,8 @@
    "title": "Number line to 1,000",
    "path": "lessons/g3-number-line-to-1000/",
    "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-number-line-to-1000/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },

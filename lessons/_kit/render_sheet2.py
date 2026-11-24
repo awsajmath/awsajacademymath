@@ -269,6 +269,14 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
   min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
 body[data-level="1"] .row > .cell.hasgrid > .gridpad, body[data-level="2"] .row > .cell.hasgrid > .gridpad,
 div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
+
+/* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
+.cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
+.cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
+.cell.mstep > .mgrid { flex: none; width: calc(60% + 3mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.warmrow.w4 .cell.mstep > .mleft > .num { position: absolute; left: -0.5mm; top: -6.5mm; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -556,8 +564,46 @@ def _head(html):
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
 
 
+MSTEP_RE = re.compile(r"\b(find the change|change\b|altogether|in all|in total|left over|how many (?:more|left)|each|total)\b", re.I)
+
+
+def is_multistep(p):
+    """A problem that needs room to work (teacher, 24 Nov): flagged multistep=True (or work=True), or a word problem
+    with 3 or more numbers, or 2 or more numbers and words such as "find the change", "altogether", "how many more"."""
+    if p.get('multistep') is not None: return bool(p['multistep'])
+    if p.get('work') is True: return True
+    if p.get('calc'): return False
+    raw = ' '.join(str(p.get(k, '') or '') for k in ('q', 'prompt', 'work'))
+    if 'drawbox' in raw or 'gridpad' in raw or 'class="ch"' in raw or 'class="pick"' in raw or 'choices' in raw: return False
+    raw = re.sub(r'<svg\b.*?</svg>', ' ', raw, flags=re.S)
+    t = _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', raw))
+    words = re.findall(r'[A-Za-z]{2,}', t)
+    nums = re.findall(r'(?<![\w.])\d[\d,.]*', t)
+    if len(words) < 8: return False
+    return len(nums) >= 3 or (len(nums) >= 2 and bool(MSTEP_RE.search(t)))
+
+
+def with_workspace(cell, avail=66):
+    """The problem (stem and answer) on the left (about 40%), grid paper on the right (about 60%) to the cell edges."""
+    m = re.match(r'(<div\b[^>]*class=")([^"]*)("[^>]*>)(.*)</div>$', cell, re.S)
+    if not m: return cell
+    inner = _answers(m.group(4), GRADE, avail)[0]
+    cls = re.sub(r'\s+', ' ', m.group(2).replace('hasgrid', '') + ' full mstep').strip()
+    inner = inner.replace('<div class="gapfill"></div>', '')
+    inner = re.sub(r'<div class="gridpad"[^>]*></div>', '', inner)
+    sq = CALC_SQ.get(GRADE, 8)
+    return (f'{m.group(1)}{cls}{m.group(3)}<div class="mleft">{inner}</div>'
+            f'<div class="mgrid" style="--csq:{sq}mm;min-height:{5 * sq}mm"></div></div>')
+
+
 def _cell(p, n, cls='', stars=None):
-    if p.get('work') and p.get('a'): p = dict(p, work=RH.frac_box(p['work'], p['a']))   # a fraction answer: box over box
+    if p.get('work') is True: p = dict(p, work='')
+    ms = is_multistep(p)
+    if ms:
+        st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+        body = _head(RS.cell(dict(p, wide=False, multistep=None), n, cls, stars))
+        return with_workspace(body)
+    if isinstance(p.get('work'), str) and p.get('work') and p.get('a'): p = dict(p, work=RH.frac_box(p['work'], p['a']))   # fraction: box over box
     # a picture and its sentence in one cell (teacher, 24 Nov): STACKED, picture full width on top and scaled up, the
     # sentence below in the grade's large type. Side by side only when the cell is wide and the sentence stays large.
     wk = p.get('work', '')
@@ -670,6 +716,9 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         tag = f'<span class="dtag">{w.get("strand", "")}</span>'
         if w['calc']:
             wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
+            continue
+        if is_multistep(w):
+            wc.append(with_workspace(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>', 70))
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
@@ -873,7 +922,9 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             long_ = nb and ' ' in txt.strip() and (not re.search(r',\s', txt) or avail >= 150) and (1.2 * _em(txt) * FD + 1.06 * nb * (max(bw * FD, 1.5 * H_) + .3 * FD)) > avail * .9
             if len(re.findall(r'[A-Za-z]{2,}', txt)) >= 3 or (nb == 0 and len(units) > 1) or long_:
-                # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it
+                # a sentence: it may wrap between words, but each box stays with the word before it and the mark after it;
+                # an amount never breaks ("QR 1.35")
+                u = re.sub(r'\bQR\s+(?=\d)', 'QR&nbsp;', u)
                 if long_ and len(re.findall(r'[A-Za-z]{2,}', txt)) < 3 and re.search(r'\s=\s', u):
                     # a number sentence that will not fit: the sum on one line, "= [ ]" centered on the line under it
                     k = u.rindex(' = ') if ' = ' in u else u.rindex('= ')
@@ -928,7 +979,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
-        if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
+        if False and digits and wordyf and f < FD:                      # (retired: digits in a sentence stay the sentence's size)
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)

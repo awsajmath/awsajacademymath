@@ -774,7 +774,7 @@ def coord(x, y, label, xmax=6, ymax=5, cell=34):
     return col(grid(xmax, ymax, cell=cell, pts=[(x, y, label)]), pair(label, None, None, fs=30, bw=46), gap=8)
 
 
-def fl(d, hi=1, w=520, fs=28, k=None, box=True, lab=(), name=None, mixed=False, given=None):
+def fl(d, hi=1, w=260, fs=34, k=None, box=True, lab=(), name=None, mixed=False, given=None):
     """a fraction number line 0..hi in steps of 1/d: whole numbers labeled, fraction labels at the steps in lab,
     tick k marked (orange dot and arrow) with a write-in fraction under it (box=True), or a given label (given=(n, d)).
     name: a letter on the left (A, B) for a pair of lines. mixed=True writes labels past 1 as mixed numbers."""
@@ -811,6 +811,6 @@ def fl(d, hi=1, w=520, fs=28, k=None, box=True, lab=(), name=None, mixed=False, 
     return W(s) if (k is not None and box and not given) else s
 
 
-def fl2(d1, d2, k1, k2, hi=1, w=520, fs=28, lab1=(), lab2=(), box1=True, box2=True, given1=None, given2=None):
+def fl2(d1, d2, k1, k2, hi=1, w=260, fs=34, lab1=(), lab2=(), box1=True, box2=True, given1=None, given2=None):
     """two lines of the same length (A over B): the same point marked on both."""
     return col(fl(d1, hi, w, fs, k1, box1, lab1, "A", given=given1), fl(d2, hi, w, fs, k2, box2, lab2, "B", given=given2), gap=4)

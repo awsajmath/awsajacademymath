@@ -45,7 +45,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Sam and Max made numbers. Who made the greater number?", svg=nc(named([("Sam", 17), ("Max", 13)], cell=28)),
-             work=frs("Sam has {S}. Max has {S}.", "{S} is greater than {S}."), a="Sam 17, Max 13. 17 is greater than 13. Sam.",
+             work=fr("Sam {S} Max {S}") + fr(pick("Sam", "Max")), a="Sam 17, Max 13. 17 is greater than 13. Sam.",
              notes="SAY: 'One full ten and 7 more: 17. One full ten and 3 more: 13.' Both have a ten, so look at the ones: 7 is more than 3. '17 is greater than 13.'"),
         dict(prompt="Circle 13 and 19 on the number line.", svg=line20(ring=()),
              work=frs(f"13 is {LR('less', 'greater')} than 19.", f"19 is {LR('less', 'greater')} than 13."),
@@ -56,9 +56,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Circle the words that fit.", svg=nc(named([("18", 18), ("10", 10)], cell=24)),
-             work=fr("18 is " + PHRASES + " 10."), a="18 is greater than 10.",
+             work=fr("18 is " + pick("greater than", "less than") + " 10."), a="18 is greater than 10.",
              notes="ASK: 'How many tens in 18? In 10?' Both have 1 ten. 18 has 8 more ones. Partners say: '18 is greater than 10.'"),
-        dict(prompt="Circle the words that fit.", work=fr("Twenty is " + PHRASES + " 20."), a="Twenty is equal to 20.",
+        dict(prompt="Circle the words that fit.", work=fr("Twenty is " + pick("equal to", "greater than") + " 20."), a="Twenty is equal to 20.",
              notes="ASK: 'What number is twenty?' Write 20 under the word. SAY: 'They are the same number. Twenty is equal to 20.'"),
         dict(prompt="Write &lt; or &gt;.", work=big("14 {B} 9") + big("19 {B} 20"), a="14 > 9 · 19 < 20",
              notes="Partners: A says the sentence ('14 is greater than 9'), B writes the symbol. Swap for 19 and 20. Use the number line: 20 is further along."),
@@ -74,7 +74,7 @@ L = dict(
         dict(stars=1, prompt="Circle the <b>smaller</b> number.", svg=nc(named([("16", 16), ("8", 8)], cell=22)),
              work=choices([16, 8]), a="8"),
         dict(stars=2, prompt="Circle the words that fit.", svg=nc(frames20(13, cell=24)),
-             work=fr("1 ten and 3 ones is " + PHRASES + " 14."), a="1 ten and 3 ones (13) is less than 14."),
+             work=fr("1 ten and 3 ones is " + pick("greater than", "less than") + " 14."), a="1 ten and 3 ones (13) is less than 14."),
         dict(stars=2, prompt="Write &lt; or &gt;.", work=big("9 {B} 11") + big("12 {B} 5"), a="9 < 11 · 12 > 5"),
         dict(stars=2, prompt="Circle the <b>greatest</b> number.", work=choices(["fifteen", "9", "twenty", "10"]), a="twenty (20)"),
         dict(stars=3, prompt="Write a number that makes each one true.", work=frs("17 is greater than {B}.", "{B} is less than 13."),
@@ -84,7 +84,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write &lt; or &gt;.", work=big("15 {B} 13"), a="15 > 13"),
-        dict(wide=True, prompt="Circle the words that fit: 12 is ___ 15.", work=fr("12 is " + PHRASES + " 15."), a="12 is less than 15."),
+        dict(wide=True, prompt="Circle the words that fit.", work=fr("12 is " + pick("greater than", "less than") + " 15."), a="12 is less than 15."),
     ],
 )
 
@@ -182,11 +182,11 @@ for p, g in zip(L["exit"], [
 # ---------- Year build yb18 (24 Nov): spaced 4-box warm-up, student line, intro / steps / tools on every note ----------
 WARM4 = [
     Wm(wq("How many counters?", nc(tfn(8, cell=40)), "{B}"), "8", "How many counters?", "Counting", "fluency"),
-    Wm(wq("What comes next? Draw it.", pattern(["circle", "square", "circle", "square", "circle"])), "a square",
+    Wm(wq("What comes next? Draw it.", pattern(["circle", "square", "circle", "square"])), "a circle",
        "What comes next in the pattern? Draw it.", "Pattern", "last term"),
     Wm(wq("9 counters. Take 1 away. How many now?", take_row(9, 1, s=34, gap=8, per=5), "{B}"), "8",
        "9 counters. Take 1 away. How many now?", "1 less", "last month"),
-    Wm(wq("Write the missing number.", nl20(blank=16, lo=10, hi=20, unit=42, fs=26)), "16", "Write the missing number on the number line.",
+    Wm(wq("What number is the arrow on?", nl20(arrow=16, lo=10, hi=20, unit=42, fs=26), "{B}"), "16", "What number is the arrow on?",
        "Number line", "last week"),
 ]
 TF20 = lambda a, b=None: {"k": "tenframe", "count": a, "frames": 2} if b is None else {"k": "tenframe", "count": a, "frames": 2, "count2": b}

@@ -12,5 +12,17 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:52"
+ },
+ "G1_10s_on_the_number_line_to_100": {
+  "hash": "728ec65752dedcf68c6ae7899501e6c1ee31e0016030d153c195050e18130600",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:53"
+ },
+ "G1_Compare_number_sentences": {
+  "hash": "c80cb2783b2d1d5028e5c1f81c13e85120d780d35ad6ab255e69b0264979e64c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:53"
  }
 }

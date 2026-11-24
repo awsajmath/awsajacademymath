@@ -114,7 +114,12 @@ def big(text):
     return f'<p class="big">{text.replace("{B}", SBOX)}</p>'
 
 
+UNIT_BOX = '<span class="sfrac fbox"><span class="fn">1</span><span class="fd">' + SBOX + '</span></span>'
+
+
 def fr(text):
+    """one frame line: {B} = box, {S} = small box, 1/{S} = a stacked fraction with 1 over a box (never a/b)."""
+    text = text.replace("1/{S}", UNIT_BOX)
     return f'<p class="frame">{text.replace("{B}", BOX).replace("{S}", SBOX)}</p>'
 
 

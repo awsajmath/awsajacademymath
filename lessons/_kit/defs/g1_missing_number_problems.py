@@ -71,7 +71,7 @@ L = dict(
         dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right?",
              svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20."),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
-        dict(stars=3, prompt="An apple and a pineapple cost the same as an orange and a banana. Find the cost of the banana.",
+        dict(stars=3, work_grid=True, prompt="An apple and a pineapple cost the same as an orange and a banana. Find the cost of the banana.",
              work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} dirhams."), a="30 dirhams"),
     ],
     exit=[
