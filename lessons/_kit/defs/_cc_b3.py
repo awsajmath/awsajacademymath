@@ -205,13 +205,13 @@ def lshape(w1, h1, w2, h2, s=36, grid=True, split=True, labels=None, fills=(C1, 
     """An L shape: rectangle A (w1 × h1 squares) on top, rectangle B (w2 × h2, w2 < w1) under it, lined up on the left.
     labels: which side lengths to print: 'top' (w1), 'right' (h1), 'bottom' (w2), 'left' (h1 + h2), 'step' (w1 - w2),
     'drop' (h2). Default: all the outside sides. split draws the line between A and B (colored parts)."""
-    labels = labels if labels is not None else ("top", "right", "bottom", "left", "step", "drop")
+    labels = labels if labels is not None else ("top", "right", "bottom", "left", "drop")
     u = f" {unit}" if unit else ""
     lx, ty = 70, 46
     b = ""
     cells = [(r, c, 0) for r in range(h1) for c in range(w1)] + [(h1 + r, c, 1) for r in range(h2) for c in range(w2)]
     for r, c, k in cells:
-        f = fills[k] if split else "white"
+        f = fills[k] if split else "#fefefe"
         b += f'<rect x="{lx + c * s}" y="{ty + r * s}" width="{s}" height="{s}" fill="{f}" stroke="{"#8d98a4" if grid else f}" stroke-width="1.4"/>'
     X = lambda c: lx + c * s
     Y = lambda r: ty + r * s
