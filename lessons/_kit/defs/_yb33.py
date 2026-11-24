@@ -598,3 +598,40 @@ def pfrac(a_, b, op="+", bars_=False, lists=False, prompt=None, **kw):
     d["a"] = frac_ans(a, b, op)
     d.update(kw)
     return d
+
+
+# ---------------------------------------------------------------- K and G1 pictures
+KRED, KYEL, KBLU = "#d62828", "#f2c300", "#2f6fd1"
+
+
+def nd_rows(a, b, r=22, gap=56, ring=True):
+    """near double: a red counters on top, b yellow below, lined up from the left; the 1 extra counter ringed
+    (dashed blue) so the double and the 1 more (or 1 less) show."""
+    body = ""
+    for row, (n, c) in enumerate(((a, KRED), (b, KYEL))):
+        for i in range(n):
+            cx, cy = 8 + r + i * gap, 8 + r + row * (2 * r + 22)
+            body += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="2.2"/>'
+    if ring and a != b:
+        row, i = (0, a - 1) if a > b else (1, b - 1)
+        cx, cy = 8 + r + i * gap, 8 + r + row * (2 * r + 22)
+        body += f'<circle cx="{cx}" cy="{cy}" r="{r + 9}" fill="none" stroke="{KBLU}" stroke-width="3.4" stroke-dasharray="7 5"/>'
+    return svg._svg(16 + 2 * r + (max(a, b) - 1) * gap + 10, 16 + 4 * r + 22 + 10, body)
+
+
+def food(kind, s=150):
+    """a plain object to split (write-in): pizza (circle), sandwich (square), chocolate bar (rectangle), cake."""
+    if kind in ("pizza", "cake"):
+        fill, edge = ("#f6c66b", "#b5651d") if kind == "pizza" else ("#f7d6e6", "#a8557a")
+        b = (f'<circle cx="{6+s/2}" cy="{6+s/2}" r="{s/2}" fill="{edge}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
+             f'<circle cx="{6+s/2}" cy="{6+s/2}" r="{s/2-10}" fill="{fill}" stroke="none" data-cell="0"/>')
+        if kind == "pizza":
+            for dx, dy in ((-30, -25), (28, -18), (-12, 30), (32, 28), (0, -2)):
+                b += f'<circle cx="{6+s/2+dx*s/150:.1f}" cy="{6+s/2+dy*s/150:.1f}" r="{8*s/150:.1f}" fill="#d94b3d" data-cell="0"/>'
+        return W(svg._svg(s + 12, s + 12, b))
+    if kind == "sandwich":
+        b = f'<rect x="6" y="6" width="{s}" height="{s}" rx="10" fill="#f3dfb0" stroke="#b07a3a" stroke-width="7" data-cell="0"/>'
+        return W(svg._svg(s + 12, s + 12, b))
+    w, h = s * 1.7, s * 0.9
+    b = f'<rect x="6" y="6" width="{w:.0f}" height="{h:.0f}" rx="6" fill="#c99a6b" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
+    return W(svg._svg(round(w + 12), round(h + 12), b))
