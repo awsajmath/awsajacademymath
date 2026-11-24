@@ -31,6 +31,16 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Form_expressions",
+   "grade": "G5",
+   "title": "Form expressions",
+   "path": "lessons/g5-form-expressions/",
+   "sheet": "lessons/g5-form-expressions/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
+   "ccss": "6.EE.A.2.A"
+  },
+  {
    "id": "K_Number_bonds_to_10",
    "grade": "K",
    "title": "Number bonds to 10",
