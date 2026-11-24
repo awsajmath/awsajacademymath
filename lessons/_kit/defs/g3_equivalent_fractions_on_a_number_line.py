@@ -40,9 +40,9 @@ L = dict(
         stem="___ and ___ are at the same point, so ___ is equivalent to ___.",
     ),
     ido=[
-        dict(prompt="Find the fractions at the same point.", svg=P(dnl(3, 12, 0, 1, bot="improper", ring=[1, 2], w=560, fs=26), row(E((1, 3), "=", (None, 12)), E((8, 12), "=", (None, 3)), gap=40)),
-             a="1/3 = 4/12 and 8/12 = 2/3",
-             notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (Yes.) Put a ruler straight down from 1/3. SAY: '1/3 and 4/12 are at the same point, so 1/3 is equivalent to 4/12.' Repeat for 8/12 and 2/3."),
+        dict(prompt="Find the fractions at the same point.", svg=P(dnl(3, 12, 0, 1, bot="improper", ring=[1, 2], w=560, fs=26), row(E((2, 3), "=", (None, 12)), E((4, 12), "=", (None, 3)), gap=40)),
+             a="2/3 = 8/12 and 4/12 = 1/3",
+             notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (Yes.) Put a ruler straight down from 2/3. SAY: '2/3 and 8/12 are at the same point, so 2/3 is equivalent to 8/12.' Then go straight up from 4/12: 1/3."),
         dict(prompt="Use the double number line.", svg=P(dnl(4, 8, 1, 3, ring=[2, 7], w=500, fs=30, only_top={2, 7}, only_bot=set()), row(E(M(1, 2, 4), "=", MB(1, 8)), E(M(2, 3, 4), "=", MB(2, 8)), gap=50)),
              a="1 2/4 = 1 4/8 and 2 3/4 = 2 6/8",
              notes="SAY: 'Now the lines go from 1 to 3. Line up 1, 2 and 3 first.' Follow the red frame down from 1 2/4: 1 4/8. 'Same point, same value.'"),
@@ -60,9 +60,9 @@ L = dict(
         dict(prompt="Complete the equivalent improper fractions.", svg=P(dnl(4, 8, 1, 2, top="improper", bot="improper", ring=[1, 2], w=500, fs=28), row(E((5, 4), "=", (None, 8)), E((6, 4), "=", (None, 8)), gap=50)),
              a="5/4 = 10/8 and 6/4 = 12/8",
              notes="SAY: 'Improper fractions work the same way.' Follow the frame down from 5/4: 10/8. Then 6/4: 12/8."),
-        dict(prompt="Tiny says, “1 3/4 is equivalent to 1 4/5.” Is Tiny right?", svg=dnl(4, 5, 0, 2, ring=[7], w=440, fs=28, only_top={7}, only_bot={9}),
-             work=choices(["Yes", "No"]) + f'<p class="frame">1 3/4 and 1 4/5 are {BOX} at the same point.</p>', a="No. They are not at the same point (1 3/4 is between 1 3/5 and 1 4/5).",
-             notes="ASK: 'Look down the red frame. Is 1 4/5 at the same point?' (No.) SAY: 'Tiny matched the 3rd and 4th marks. Only marks at the same point are equivalent.'"),
+        dict(prompt="Tiny says, “2/3 is equivalent to 3/4 because they line up.” Is Tiny right?", svg=col(nl(3, 0, 1, w=480, fs=26, label_all=True), nl(4, 0, 1, w=320, fs=26, label_all=True), gap=0),
+             work=choices(["Yes", "No"]) + f'<p class="frame">The lines are not the {BOX} length.</p>', a="No. The lines are different lengths, so 0 and 1 are not lined up. 2/3 is not equal to 3/4.",
+             notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (No.) SAY: 'Line up 0 and 1 first. Only then do marks at the same point show equivalent fractions.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the equivalent fractions.", svg=P(dnl(3, 6, 0, 1, top="improper", bot="improper", ring=[1, 2], w=440, fs=30), row(E((1, 3), "=", (None, 6)), E((2, 3), "=", (None, 6)), gap=30)),
@@ -97,7 +97,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equivalent fractions sit at the same point on the number line: when two lines of the same length are split into different equal parts, the marks that line up name the same value. “___ and ___ are at the same point, so ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the lines must be the same length with the whole numbers lined up. Match by position, not by counting ticks.</div>
 <h4>Key model</h4><p>A double number line (0 to 1, then 1 to 3) with a ruler straight down.</p>
-<h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths.</p>""",
+<h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths, except as Tiny's mistake to spot.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions on a line.</li><li>Equivalent = the same value.</li><li>Mixed numbers on a line between 1 and 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if students count ticks instead of jumps, stay here. Count the jumps from 0 to 1 aloud on a printed line first.</div>""",
@@ -107,12 +107,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>0 to 1: thirds over twelfths.</li><li>1 to 3: quarters over eighths with mixed numbers.</li><li>An unlabelled line: count the divisions first.</li></ol>
 <h4>Watch for</h4><ul><li><b>Matches by counting ticks:</b> “Use the ruler. Same point?”</li><li><b>Misreads the unit:</b> “How many equal divisions between 1 and 2?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A runs a finger or ruler down; partner B reads the bottom line; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (3rd mark = 4th mark):</b> “Look straight down. Is it the same point?”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Tiny (lines of different lengths):</b> “Line up 0 and 1 first.”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
 <h4>If stuck</h4><p>Give printed lines of the same length and a ruler.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read equivalents straight down on 0 to 1 lines. Leave 3 to 6 and improper lines until 0 to 1 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/3 = 4/12. Shows: reads an equivalent from aligned lines.</li><li>3 1/3 and 6 2/6: No. Shows: justifies with position.</li></ul>
-<h4>Show call</h4><p>Tiny's lines: “What mistake did Tiny make?” (Matched marks that are not at the same point.)</p>""",
+<h4>Show call</h4><p>Tiny's lines: “What mistake did Tiny make?” (The lines are different lengths, so 0 and 1 are not lined up.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ and ___ are at the same point, so ___ is equivalent to ___.” “There are ___ equal divisions, so it counts in ___.”</p><h4>Support</h4><p>A ruler and printed lines of the same length.</p>""",
 }
@@ -135,10 +135,10 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Marks that line up are equivalent.", say="“Same point, so what can you say?”",
-        student="“1/3 and 4/12 are at the same point, so 1/3 is equivalent to 4/12.”",
-        ell="Gesture straight down. Frame: “___ is equivalent to ___.”", tier2="Lay a ruler straight down from 1/3.",
-        steps="1. Check: same length, 0 and 1 lined up. 2. Find 1/3. 3. Go straight down. 4. Read 4/12.",
-        watch="Counting 1 tick on the bottom (1/12). Response: “Go straight down, not one tick along.”"),
+        student="“2/3 and 8/12 are at the same point, so 2/3 is equivalent to 8/12.”",
+        ell="Gesture straight down. Frame: “___ is equivalent to ___.”", tier2="Lay a ruler straight down from 2/3.",
+        steps="1. Check: same length, 0 and 1 lined up. 2. Find 2/3. 3. Go straight down. 4. Read 8/12. 5. Go up from 4/12: 1/3.",
+        watch="Counting 2 ticks on the bottom (2/12). Response: “Go straight down, not two ticks along.”"),
     _gd(point="Lines from 1 to 3 with mixed numbers.", say="“Line up the whole numbers first.”",
         student="“1 2/4 is equivalent to 1 4/8.”",
         ell="Point to 1, 2, 3 on both lines.", tier2="Cover the part of the line you do not need.",
@@ -160,9 +160,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Improper fractions line up the same way.", say="“Same lines, same method.”", student="“5/4 is equivalent to 10/8.”",
         ell="Point to top then bottom while reading.", tier2="Use a ruler.",
         watch="Writing 5/8. Response: “Read the bottom label straight down.”"),
-    _gd(point="Only marks at the same point are equivalent (Tiny).", say="“Look down the red frame.”", student="“No. 1 3/4 and 1 4/5 are not at the same point.”",
-        ell="Thumbs up or down. Frame: “They are not at the same point.”", tier2="Lay a ruler down from 1 3/4.",
-        watch="Agreeing because 3rd and 4th marks look close. Response: “Close is not the same point.”"),
+    _gd(point="Lines must be the same length with 0 and 1 lined up (Tiny).", say="“Are the lines the same length?”", student="“No. Tiny's lines are different lengths.”",
+        ell="Frame: “The lines are not the same ___.”", tier2="Lay a ruler under both 0s, then both 1s.",
+        watch="Agreeing because the marks look lined up. Response: “Check 0 and 1 first. Do they line up?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Thirds and sixths.",
@@ -190,7 +190,7 @@ for p, g in zip(L["youdo"], [
         tell="“The whole numbers stay the same. Only the fraction changes.”", ell="Frame: “4 1/3 is equivalent to ___.”",
         tier2="Cover all but 4 to 5 with paper.", watch="Writing 4 1/6. Response: “Use the ruler straight down.”"),
     _gd(point="★★★ Improper fractions on lines from 1 to 2.", student="“4/3 is equivalent to 12/9.”",
-        steps="1. Count ninths from 0: 1 = 9/9. 2. Find 4/3. 3. Down: 12/9. 4. 15/9 up: 5/3.",
+        steps="1. 1 = 3/3 = 9/9. 2. Find 4/3. 3. Count ninths on from 9/9: 12/9. 4. Up from 15/9: 5/3.",
         tell="“1 whole is 9/9. Count on from there.”", ell="Frame: “___ is equivalent to ___.”",
         tier2="Write 9/9 under the 1 first.", watch="Writing 4/9. Response: “The bottom counts from 9/9 at 1.”",
         reveals="Applies the line method to improper fractions."),

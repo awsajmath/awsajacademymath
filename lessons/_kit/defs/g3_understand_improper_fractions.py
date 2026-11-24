@@ -48,7 +48,7 @@ L = dict(
              a="All equal 3 wholes. The parts are different sizes: thirds, fifths, tenths.",
              notes="ASK: 'What is the same?' (3 whole bars.) 'What is different?' (The number of parts.) SAY: '9/3, 15/5 and 30/10 are all 3 wholes. The bottom number is the parts in ONE whole, not the number of wholes.'"),
         dict(wide=True, prompt="Where is 5/4? Use the double number line.",
-             svg=nl(4, 0, 2, w=560, fs=32, top={i: M(i // 4, i % 4, 4) for i in range(5, 8)}, marks={i: (i, 4) for i in range(1, 9) if i != 4}),
+             svg=nl(4, 0, 2, w=560, fs=32, top={4: "1", 5: M(1, 1, 4), 8: "2"}, marks={i: (i, 4) for i in range(1, 9) if i != 4}),
              a="5/4 = 1 1/4",
              notes="SAY: 'Mixed numbers on top. Improper fractions below.' Count on in quarters from 0: 1/4, 2/4, 3/4, 4/4 (= 1), 5/4. 'Look up: 5/4 is the same point as 1 1/4.'"),
     ],
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete the number line.", svg=nl(3, 0, 3, w=600, fs=30, top={3: "1", 6: "2", 9: "3"}, marks={1: (1, 3), 2: (2, 3), 5: (5, 3)}, boxes={3, 4, 6, 9}),
              a="3/3, 4/3, 6/3, 9/3"),
         dict(stars=2, prompt="How many wholes?", svg=col(row(W(15, 3), W(15, 5), gap=30), W(20, 10), gap=10), a="5, 3, 2"),
-        dict(stars=3, prompt="Dexter says it shows 3 2/3. Kim says it shows 11/3. Who is right?", svg=B([R(3, 11, nb=4)], unit=90, h=50),
+        dict(stars=3, prompt="Dexter says it shows 3 2/3. Kim says it shows 11/3. Who is right?", svg=B([R(3, 11, nb=4, lab=None)], unit=90, h=50),
              work=choices(["Dexter", "Kim", "Both"]), a="Both. 11/3 = 3 2/3."),
         dict(stars=3, prompt="Which fractions make this true?", svg=col(xeq(["1", "&lt;", "box", "&lt;", "3"], fs=40), cards2([(5, 6), (13, 6), (20, 6), (17, 6)], fs=40, write=False, ch=110), gap=12),
              work=f'<p class="frame">{BOX} and {BOX}</p>', a="13/6 and 17/6 (between 6/6 and 18/6)"),
@@ -111,7 +111,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and a number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count parts across wholes, name the improper fraction, n/n = 1 whole. Leave the ★★★ problems until thirds and quarters are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 quarters = 12/4. Shows: counts parts across wholes.</li><li>5/5 and 7/4. Shows: recognises improper, including n/n.</li></ul>
-<h4>Show call</h4><p>5/6, 13/6, 20/6, 17/6 with “1 &lt; ___ &lt; 3”. “Which make it true? How do you know?”</p>""",
+<h4>Show call</h4><p>“1 &lt; ___ &lt; 2: which of 4/3, 7/3, 5/3 fit?” (4/3 and 5/3.) “How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ thirds in 1 whole, so there are ___ thirds in ___ wholes.” “It is improper because the top is the same as or greater than the bottom.”</p><h4>Support</h4><p>Fraction strips and a 0 to 3 number line.</p>""",
 }

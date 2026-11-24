@@ -84,16 +84,16 @@ L = dict(
         dict(stars=2, prompt="Start at 3. Add 3. Odd or even?", svg=two(["3", "6", "9", None, None, None], "+ 3"), work=choices(OE), a="12, 15, 18. Odd, even, odd, even."),
         dict(stars=2, prompt="Start at 6. Add 4. Write the units digits. What units digit comes next?", svg=two(["6", "10", "14", None, None, None], "+ 4", lab="units"),
              work=f'<p class="frame">Next units digit: {BOX}</p>', a="18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30)."),
-        dict(stars=3, prompt="Start at 2. Add 4. Will 50 be in the pattern?", svg=strack(["2", "6", "10", "14", "18", "22"], rule="+ 4", cw=58, gap=10, units=True, fs=26),
-             work=yes_no() + f'<p class="frame">because {BOX}</p>', a="Yes. The units digits cycle 2, 6, 0, 4, 8: 30, 50 end in 0 (… 42, 46, 50)."),
+        dict(stars=3, prompt="Start at 2. Add 4. Will 47 be in the pattern?", svg=strack(["2", "6", "10", "14", "18", "22"], rule="+ 4", cw=58, gap=10, units=True, fs=26),
+             work=yes_no() + f'<p class="frame">because {BOX}</p>', a="No. Every number is even (units 2, 6, 0, 4, 8), and 47 is odd."),
         dict(stars=3, prompt="Start at 5. Add 10. Will you ever get an even number?", svg=strack(["5", "15", "25", "35"], rule="+ 10", cw=66, gap=12, units=True),
              work=yes_no() + f'<p class="frame">because {BOX}</p>', a="No. The units digit is always 5, so every number is odd."),
     ],
     exit=[
-        dict(wide=True, work=choices(OE), prompt="Start at 1. Add 3. Write O or E. What do you notice?", svg=two(["1", "4", "7", None, None], "+ 3"),
-             a="10, 13. O, E, O, E, O: odd and even alternate."),
-        dict(wide=True, work="", prompt="Start at 2. Add 4. Write the units digits.", svg=two(["2", "6", None, None, None], "+ 4", lab="units"),
-             a="10, 14, 18. Units 2, 6, 0, 4, 8: then they repeat."),
+        dict(wide=True, work=choices(OE), prompt="Start at 2. Add 3. Write O or E. What do you notice?", svg=two(["2", "5", "8", None, None], "+ 3"),
+             a="11, 14. E, O, E, O, E: odd and even alternate."),
+        dict(wide=True, work="", prompt="Start at 4. Add 4. Write the units digits.", svg=two(["4", "8", None, None, None], "+ 4", lab="units"),
+             a="12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat."),
     ],
 )
 
@@ -119,8 +119,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>A hundred square: colour the pattern and look down the columns.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: odd / even features. Leave units digit cycles and the ★★★ predictions until O / E is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 3 from 1: alternates. Shows: spots odd and even.</li><li>Add 4 from 2: 2, 6, 0, 4, 8. Shows: spots a units digit cycle.</li></ul>
-<h4>Show call</h4><p>“Start at 5, add 10. Will you ever get an even number?” (No: always ends in 5.)</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 3 from 2: alternates. Shows: spots odd and even.</li><li>Add 4 from 4: 4, 8, 2, 6, 0. Shows: spots a units digit cycle.</li></ul>
+<h4>Show call</h4><p>“Start at 5, add 2. Will you ever get an even number?” (No.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I notice the numbers ___. The rule does not say this.”</p><h4>Support</h4><p>Hundred square and counters to pair up.</p>""",
 }
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
         watch="Choosing alternate. Response: “Check each one: 9, 11, 13.”"),
     _gd(point="Add 6 from 4: all even, units cycle.", say="“Which units digits do we get?”", student="“All even. The units digits repeat.”",
         ell="Frame: “The units digits go ___.”", tier2="Write units digits on a circle card.",
-        watch="Writing 2 for 22 as odd. Response: “2 is even.”"),
+        watch="Writing O for 22. Response: “22 ends in 2: even.”"),
     _gd(point="Add 5 from 7: units 7, 2, 7, 2.", say="“Odd or even each time?”", student="“The units digits go 7, 2, 7, 2. Odd and even alternate.”",
         ell="Frame: “I notice ___.”", tier2="Hop on a number line.",
         watch="Writing 22 + 5 = 28. Response: “2 + 5 = 7: 27.”"),
@@ -197,10 +197,10 @@ for p, g in zip(L["youdo"], [
         steps="1. Extend. 2. Write the units digits. 3. Find the cycle. 4. Say the next one.",
         tell="“When does the units digit start again?”", ell="Frame: “The next units digit is ___.”",
         tier2="Units digits on a circle card.", watch="Saying 30 instead of 0. Response: “Only the units digit.”"),
-    _gd(point="★★★ Predict with the cycle.", student="“Yes. 50 ends in 0, and 0 is in the cycle.”",
-        steps="1. Find the units cycle: 2, 6, 0, 4, 8. 2. Does 50 end in one of these? 3. Check by extending.",
-        tell="“Check the units digit first, then extend to be sure.”", ell="Frame: “Yes, because ___.”",
-        tier2="Extend on a hundred square.", watch="Saying no because 50 is far. Response: “Keep adding 4: 42, 46, 50.”",
+    _gd(point="★★★ Predict with the cycle.", student="“No. All the numbers are even, and 47 is odd.”",
+        steps="1. Find the units digits: 2, 6, 0, 4, 8. 2. Are they odd or even? 3. 47 ends in 7. 4. Explain.",
+        tell="“Can a number ending in 7 ever appear?”", ell="Frame: “No, because ___.”",
+        tier2="Extend on a hundred square.", watch="Saying yes because 47 is close to 46. Response: “46 + 4 = 50. Is 47 a term?”",
         reveals="Uses a feature to predict."),
     _gd(point="★★★ A feature that never changes.", student="“No. It always ends in 5, so it is always odd.”",
         steps="1. Look at the units digits. 2. Always 5. 3. 5 is odd. 4. Explain.",
@@ -210,9 +210,9 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Spot odd and even alternating.", ell="Read the prompt aloud. Frame: “I notice ___.”",
-        tier2="Allow counters.", watch="Choosing all odd. Response: “Is 4 odd?”",
+        tier2="Allow counters.", watch="Choosing all even. Response: “Is 5 even?”",
         reveals="Spots alternating odd and even."),
     _gd(point="Spot a units digit cycle.", ell="Frame: “The units digits go ___.”",
         tier2="Allow a hundred square.", watch="Writing whole numbers below. Response: “Only the units digit.”",
-        reveals="Finds 2, 6, 0, 4, 8."),
+        reveals="Finds 4, 8, 2, 6, 0."),
 ]): p["guide"] = g

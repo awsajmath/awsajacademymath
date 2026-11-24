@@ -68,8 +68,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Write the mixed numbers. Write &lt; or &gt;.", svg=mbars([(3, 1), (2, 1)], 2, 4, unit=80, h=60, labels=False),
              work=f'<p class="frame">{BOX} ◯ {BOX}</p>', a="3 1/2 > 2 1/2"),
-        dict(stars=1, prompt="Write &lt; or &gt;.", svg=col(mbars([(2, 3), (2, 4)], 5, 3, unit=110, h=60, fs=30), cmp(M(2, 3, 5), M(2, 4, 5)), gap=10),
-             a="2 3/5 < 2 4/5"),
+        dict(stars=1, prompt="Write &lt; or &gt;.", svg=col(mbars([(1, 4), (1, 2)], 5, 2, unit=110, h=60, fs=30), cmp(M(1, 4, 5), M(1, 2, 5)), gap=10),
+             a="1 4/5 > 1 2/5"),
         dict(stars=1, prompt="Compare the wholes. Write &lt; or &gt;.", svg=col(cmp(M(7, 1, 4), M(5, 1, 4), fs=46), cmp(M(13, 1, 9), M(6, 8, 9), fs=46), gap=16),
              a="7 1/4 > 5 1/4 and 13 1/9 > 6 8/9"),
         dict(stars=2, prompt="The wholes are the same. Write &lt; or &gt;.", svg=col(cmp(M(6, 2, 7), M(6, 5, 7), fs=46), cmp(M(9, 4, 5), M(9, 3, 5), fs=46), gap=16),
@@ -113,7 +113,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: compare the wholes, then the fractions, then write &lt; or &gt;. Leave the ★★★ problems until pair comparison is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/5 &lt; 2 4/5 and 4 1/2 &gt; 2 1/2. Shows: same-whole and different-whole compare.</li><li>1 1/4, 1 3/4, 2 1/4. Shows: orders by wholes, then fractions.</li></ul>
-<h4>Show call</h4><p>True or false: 3 5/8 &lt; 3 5/6? “How do you know?” Use same-denominator pairs only on the board.</p>""",
+<h4>Show call</h4><p>True or false: 3 5/8 &lt; 3 7/8? “How do you know?” Use same-denominator pairs only on the board.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I compare the wholes.” “If they are the same, I compare the fractions.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
@@ -172,9 +172,9 @@ for p, g in zip(L["youdo"], [
         tell="“Count the full bars first. Is the last bar full?”", ell="Frame: “___ wholes and 1 half.”",
         tier2="Tick each full bar as you count it.", watch="Writing 7/2. Response: “Write it as wholes and a half.”"),
     _gd(point="Same wholes on bars: compare the fractions.",
-        steps="1. Wholes: 2 and 2. 2. Compare 3/5 and 4/5. 3. Write &lt; or &gt;.",
+        steps="1. Wholes: 1 and 1. 2. Compare 4/5 and 2/5. 3. Write &gt;.",
         tell="“The wholes are the same. Look at the last bar.”", ell="Frame: “The wholes are the same, so I compare ___.”",
-        tier2="Cover the full bars; compare only the last bars.", watch="Writing &gt;. Response: “Which last bar is longer?”"),
+        tier2="Cover the full bars; compare only the last bars.", watch="Writing &lt;. Response: “Which last bar is longer?”"),
     _gd(point="Different wholes: the fraction does not matter.",
         steps="1. Circle the wholes. 2. The greater whole wins. 3. Write the sign.",
         tell="“Look at 13 1/9 and 6 8/9. Do not be tricked by 8/9.”", ell="Point to the whole numbers. Say: “13 is greater than 6.”",

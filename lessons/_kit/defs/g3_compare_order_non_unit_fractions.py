@@ -65,9 +65,9 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Use the bars. Write &lt; or &gt;.", svg=PAIR((5, 8), (3, 8)), a="5/8 > 3/8"),
         dict(stars=1, prompt="Use the bars. Write &lt; or &gt;.", svg=PAIR((2, 6), (5, 6)), a="2/6 < 5/6"),
-        dict(stars=1, prompt="Same denominator. Write &lt; or &gt;.", svg=col(cmp((5, 6), (2, 6), fs=46), cmp((2, 7), (6, 7), fs=46), gap=16), a="5/6 > 2/6 and 2/7 < 6/7"),
+        dict(stars=1, prompt="Same denominator. Write &lt; or &gt;.", svg=col(cmp((3, 6), (4, 6), fs=46), cmp((2, 7), (6, 7), fs=46), gap=16), a="3/6 < 4/6 and 2/7 < 6/7"),
         dict(stars=2, prompt="Shade the bars. Write &lt; or &gt;.", svg=PAIR((3, 4), (3, 5), unit=340, write=True), a="3/4 > 3/5"),
-        dict(stars=2, prompt="Same numerator. Write &lt; or &gt;.", svg=col(cmp((4, 5), (4, 7), fs=46), cmp((4, 13), (4, 9), fs=46), gap=16), a="4/5 > 4/7 and 4/13 < 4/9"),
+        dict(stars=2, prompt="Same numerator. Write &lt; or &gt;.", svg=col(cmp((4, 6), (4, 10), fs=46), cmp((4, 13), (4, 9), fs=46), gap=16), a="4/6 > 4/10 and 4/13 < 4/9"),
         dict(stars=2, prompt="Order from smallest to greatest.", svg=ORD([(7, 9), (2, 9), (4, 9), (1, 9)]), a="1/9, 2/9, 4/9, 7/9"),
         dict(stars=3, prompt="Order from smallest to greatest.", svg=ORD([(3, 8), (3, 4), (3, 10), (3, 5)]), a="3/10, 3/8, 3/5, 3/4"),
         dict(stars=3, prompt="Use a digit card: 1, 2, 4, 5 or 9. What could the missing numerator be?", svg=xeq([(2, 9), "&lt;", (None, 9), "&lt;", "1"], fs=44),
@@ -102,7 +102,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: same denominator compare and order. Leave the ★★★ same-numerator ordering and digit cards until same-denominator is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5/6 &gt; 2/6. Shows: same denominator, compare numerators.</li><li>4/5 &gt; 4/7. Shows: same numerator, greater denominator is smaller.</li></ul>
-<h4>Show call</h4><p>“Which is greater, 4/5 or 4/7?” Fold two strips to check.</p>""",
+<h4>Show call</h4><p>“True or false: 3/8 &gt; 3/5?” (False.) Fold two strips to check.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“When the denominators are the same, the greater the numerator, the greater the fraction.” “When the numerators are the same, the greater the denominator, the smaller the fraction.”</p><h4>Support</h4><p>Fraction strips of the same length.</p>""",
 }

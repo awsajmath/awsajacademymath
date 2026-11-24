@@ -202,4 +202,4 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #lessonTools{display:none!important}
 /* fit the whole toolbar on a laptop or Chromebook screen (1366 px) without scrolling */
 @media (max-width:1500px){#bar{gap:4px;padding:0 6px}#bar button{min-width:38px;height:40px;padding:0 6px}#bar .sw{width:26px;height:26px;min-width:26px}#bar .sz{min-width:30px;width:30px}#bar .sep{margin:0 2px}#bar .pick button{min-width:34px;padding:0 6px}}
-@media (max-width:1400px){#bar button{font-size:13px}#bar .grp{gap:4px}}
+@media (max-width:1400px){#bar button{font-size:13px}#bar .grp{gap:4px}#bar .modeseg{margin:0 3px}#bar .modeseg button{padding:6px 9px;font-size:14px}#bar .sizes{gap:2px}#bar .sz{min-width:28px;width:28px}}

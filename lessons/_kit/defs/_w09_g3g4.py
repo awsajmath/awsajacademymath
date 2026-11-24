@@ -307,7 +307,13 @@ def steps_row(kind, n=3, s=22, draw_next=True, show_new=False, start=1, fs=22, g
     prev = set()
     for k in range(start, start + n):
         cells = f(k, **kw) if kw else f(k)
-        new = set(cells) - prev if (show_new and k > start) else set()
+        if show_new and k > start:
+            # line the previous step up with this one (best overlap) so only the squares really added are orange
+            sh = max(((dr, dc) for dr in range(-k, k + 1) for dc in range(-k, k + 1)),
+                     key=lambda t: (len(set(cells) & {(r + t[0], c + t[1]) for r, c in prev}), -abs(t[0]) - abs(t[1])))
+            new = set(cells) - {(r + sh[0], c + sh[1]) for r, c in prev}
+        else:
+            new = set()
         figs.append(fig(cells, s=s, new=new))
         caps.append(f"Step {k}")
         prev = set(cells)

@@ -59,8 +59,8 @@ L = dict(
         dict(prompt="Find the rule. Then extend the pattern.", svg=T(["27", "25", "23", "21", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: subtract 2. 19, 17",
              notes="ASK: 'What happens from 27 to 25?' (− 2.) 'And 25 to 23?' (− 2.) 'Same every time: the rule is subtract 2.' 21 − 2 = 19, 19 − 2 = 17."),
         dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” What is the mistake?", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
-             work=choices(["15 + 5 = 20", "10 + 5 = 15"]) + f'<p class="frame">The next number should be {BOX}</p>', a="15 + 5 = 20, not 21",
-             notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). SAY: 'Check every jump is the rule.'"),
+             work=choices(["5 to 10", "10 to 15", "15 to 21"]) + f'<p class="frame">The 4th number should be {BOX}</p>', a="The jump from 15 to 21 is + 6. The 4th number should be 20.",
+             notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). Circle 15 to 21. SAY: 'Check every jump is the rule. 15 + 5 = 20, so the 4th number should be 20.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Start at 5. Add 5 each time.", svg=T(["5", "10", None, None, None], rule="+ 5", cw=72), a="15, 20, 25"),
@@ -103,7 +103,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add and subtract rules on a track. Leave × 2 and the ★★★ problems until the routine is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9, 15, 21, 27, 33. Shows: applies a given rule.</li><li>Subtract 4, then 34. Shows: finds a rule and extends.</li></ul>
-<h4>Show call</h4><p>“Start at 7, add 4. Will 30 be in the pattern?” (No: it jumps from 27 to 31.)</p>""",
+<h4>Show call</h4><p>“Start at 3, add 5. Will 40 be in the pattern?” (No: 38, 43.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The rule is ___. The next number is ___ because ___ + ___ = ___.”</p><h4>Support</h4><p>Number lines, a hundred square and a multiplication chart.</p>""",
 }
@@ -151,8 +151,8 @@ for p, g in zip(L["wedo"], [
     _gd(point="Find the rule from two terms, then check.", say="“What happens each time?”", student="“The rule is subtract 2.”",
         ell="Frame: “From ___ to ___ is ___.”", tier2="Write the jump in each top box first.",
         watch="Writing + 2. Response: “Are the numbers getting bigger or smaller?”"),
-    _gd(point="Check every jump (Tiny).", say="“Check each jump against the rule.”", student="“15 + 5 = 20, not 21.”",
-        ell="Frame: “The mistake is ___.”", tier2="Write each jump above the arc.",
+    _gd(point="Check every jump (Tiny).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
+        ell="Frame: “The 4th number should be ___.”", tier2="Write each jump above the arc.",
         watch="Missing the error. Response: “Check 15 to 21. Is it + 5?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
