@@ -139,3 +139,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 
 - Answer boxes (Tim, 24 Nov, replaces "tall" in Q4): landscape like a picture frame. Height = the grade box height; width = the bigger of the fitted answer width and 1.5 x height (G2: 17 mm tall, at least 26 mm wide).
 - Fill the cell (Tim, 24 Nov): pictures (ten frames, counters, models) scale UP to fill the free space in their cell; choice and answer boxes grow with them. No big empty bands under a small picture.
+- PK batch 1 (for Tim): CCSS labels written by us for Match objects, Match pictures and objects, Identify a set (K.MD.B.3 readiness) and Explore simple patterns (readiness, no code): confirm. Compare capacity uses a camel instead of WRM's giraffe. W01 warm-ups review colors and shapes from before school.

@@ -295,7 +295,7 @@ def sun(n=8, R=70, col="#ffd84a", tri_col="#f6a21a"):
 
 def boxshapes(items, s=110, gap=26, write=False):
     """shapes side by side, each in its own card (to circle or color some)."""
-    out = side(*[frame(shp(k, s, c, r), pad=8) for k, c, r in items], gap=gap)
+    out = side(*[frame(shp(k, s, c, r), pad=8, fill="#fffdf7") for k, c, r in items], gap=gap)
     return _w(out) if write else out
 
 

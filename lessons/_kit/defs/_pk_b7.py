@@ -483,3 +483,101 @@ def pond(n, kind="duck", s=70, W=None, H=None, per=5):
     b = (f'<ellipse cx="{W/2}" cy="{H/2}" rx="{W/2-4}" ry="{H/2-4}" fill="#cfe8fb" stroke="{NAVY}" stroke-width="2.8"/>'
          f'<g transform="translate({(W-gw)/2},{(H-gh)/2})">{inner}</g>')
     return svg._svg(W, H, b)
+
+
+# ---------- small fixes ----------
+def tiles2(cols, per=4, rows=2, s=70, blanks=0, write=False):
+    """floor tiles in colors that repeat; the last `blanks` tiles are dashed white (to color)."""
+    n = per * rows
+    b = ""
+    for i in range(n):
+        x, y = 4 + (i % per) * s, 4 + (i // per) * s
+        if i < n - blanks:
+            b += (f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{cols[i % len(cols)]}" stroke="{INK}" stroke-width="2.6"/>'
+                  f'<polygon points="{x+s/2},{y+s*0.2} {x+s*0.8},{y+s/2} {x+s/2},{y+s*0.8} {x+s*0.2},{y+s/2}" fill="white" opacity="0.6"/>')
+        else:
+            b += f'<rect x="{x+3}" y="{y+3}" width="{s-6}" height="{s-6}" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+    out = svg._svg(per * s + 8, rows * s + 8, b)
+    return _w(out) if write else out
+
+
+# ---------- lesson plumbing ----------
+def W4(q, pic, a, slide, strand, when):
+    """one warm-up box (picture-led, never today's skill)."""
+    return dict(q=f'{q}{V(pic)}', a=a, slide=slide, strand=strand, when=when, calc=False)
+
+
+def finish(L, warm4, student_intro):
+    L["warm4"] = warm4
+    L["warm"] = [dict(low=warm4[0], high=warm4[1])]
+    L["sheet_skip"] = ["learn", "ido", "wedo"]
+    L["student_intro"] = student_intro
+
+
+def attach(L, **parts):
+    for k, gs in parts.items():
+        assert len(gs) == len(L[k]), (L["id"], k, len(gs), len(L[k]))
+        for p, g in zip(L[k], gs):
+            p["guide"] = g
+
+
+def warm_guide(tier2):
+    return _gd(intro="In this warm-up we practice 2 skills from before.",
+               steps=["Read each box aloud.", "Children point first, then circle.", "Check the answers together."],
+               point="Warm-up is review, not new learning. Box 1 is easier. Box 2 is harder.", tier2=tier2)
+
+
+def _li(xs):
+    return "".join(f"<li>{x}</li>" for x in xs)
+
+
+def gdict(one, dnm, model, avoid, warm, check, gate, words, tw, routine, ido, ido_watch, wedo, wedo_watch, youdo, skip,
+          exit_items, showcall, stems, support, resources):
+    """the Guide D section dict in the house layout."""
+    return {
+        "Title": f"<h4>Lesson in one sentence</h4><p>{one}</p>\n<div class=\"dnm\"><b>Do not miss:</b> {dnm}</div>\n"
+                 f"<h4>Key model</h4><p>{model}</p>\n<h4>Avoid</h4><p>{avoid}</p>",
+        "Warm-up": f"<h4>Warm-up</h4><p>{warm}</p>",
+        "Check": f"<h4>Prerequisite check</h4><ul>{_li(check)}</ul>\n<div class=\"dnm\"><b>Gate:</b> {gate}</div>",
+        "Learn": f"<h4>Teach 3 words only</h4><ul>{_li(f'<b>{w}</b> = {m}' for w, m in words)}</ul>\n"
+                 f"<h4>Teacher words</h4><ul>{_li(tw)}</ul>\n<h4>Routine</h4><p>{routine}</p>",
+        "I Do": f"<h4>Teaching route</h4><ol>{_li(ido)}</ol>\n<h4>Watch for</h4><ul><li><b>{ido_watch[0]}:</b> {ido_watch[1]}</li></ul>",
+        "We Do": f"<h4>Whole-class activities</h4><p>{wedo}</p>\n<h4>Watch for</h4><ul><li><b>{wedo_watch[0]}:</b> {wedo_watch[1]}</li></ul>",
+        "You Do": f"<h4>Independent work</h4><p>{youdo}</p>\n<h4>Skip if overloaded</h4><p>{skip}</p>",
+        "Exit": f"<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul>{_li(exit_items)}</ul>\n<h4>Show call</h4><p>{showcall}</p>",
+        "Sheet": f"<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>\n"
+                 f"<h4>Sentence stems</h4><p>{' '.join(stems)}</p><h4>Support</h4><p>{support}</p>\n<h4>Resources</h4><p>{resources}</p>",
+    }
+
+
+def swatch(kind, s=170, seed=3):
+    """a square piece of fabric: "stars" (star, moon in rows: a repeating pattern), "dots" (random spots) or
+    "swirl" (wavy lines that do not repeat)."""
+    rnd = random.Random(seed)
+    b = f'<rect x="3" y="3" width="{s-6}" height="{s-6}" rx="12" fill="#fff7e0" stroke="{INK}" stroke-width="2.6"/>'
+    if kind == "stars":
+        u = (s - 20) / 3
+        for i in range(9):
+            cx, cy = 10 + u / 2 + (i % 3) * u, 10 + u / 2 + (i // 3) * u
+            b += mot("star" if i % 2 == 0 else "moon", cx, cy, u * 0.72, YEL if i % 2 == 0 else NAVY)
+    elif kind == "dots":
+        for _ in range(14):
+            r = rnd.choice((6, 10, 16))
+            b += f'<circle cx="{rnd.uniform(14+r, s-14-r):.0f}" cy="{rnd.uniform(14+r, s-14-r):.0f}" r="{r}" fill="{rnd.choice((RED, BLU, PUR, GRN))}" stroke="{INK}" stroke-width="1.4"/>'
+    else:
+        for k in range(5):
+            y = 26 + k * (s - 52) / 4 + rnd.uniform(-8, 8)
+            a1, a2 = rnd.uniform(-30, 30), rnd.uniform(-30, 30)
+            b += f'<path d="M14,{y:.0f} C{s*0.35:.0f},{y+a1:.0f} {s*0.6:.0f},{y+a2:.0f} {s-14},{y+rnd.uniform(-20,20):.0f}" fill="none" stroke="{rnd.choice((NAVY, TEAL, PNK))}" stroke-width="{rnd.choice((4, 8, 12))}" stroke-linecap="round"/>'
+    return svg._svg(s, s, b)
+
+
+def stripe(col, w=70, h=110):
+    """one scarf stripe (a choice card)."""
+    return svg._svg(w + 8, h + 8, f'<rect x="4" y="4" width="{w}" height="{h}" fill="{col}" stroke="{INK}" stroke-width="2.4"/>')
+
+
+def vopts(*svgs, gap=22, pad=10, write=False):
+    """pictures one above the other, each in its own box (to circle one)."""
+    out = stack(*[frame(s, pad=pad) for s in svgs], gap=gap)
+    return _w(out) if write else out

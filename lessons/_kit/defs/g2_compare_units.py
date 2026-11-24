@@ -27,7 +27,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Find the length.<div class="vis">{measure("crayon", 4, "cm", n=5, ppu=44, word=False)}</div><p class="big">{SBOX} cm</p>', a="4 cm", slide="How long is the crayon? ___ cm"),
-        dict(q=f'Find the length.<div class="vis">{measure("pencil", 5, "in", n=6, word=False)}</div><p class="big">{SBOX} inches</p>', a="5 inches", slide="How long is the pencil? ___ inches"),
+        dict(q=f'Find the length.<div class="vis">{measure("pencil", 5, "in", n=6, word=False)}</div><p class="big">{SBOX} in</p>', a="5 inches", slide="How long is the pencil? ___ inches"),
         dict(q=f'Circle. 12 inches is the same as:{choices(["1 foot", "1 yard"])}', a="1 foot", slide="12 inches is the same as 1 foot or 1 yard?"),
     ],
     intro=dict(

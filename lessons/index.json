@@ -605,6 +605,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Build_a_line_plot_from_inch_measurements",
+   "grade": "G3",
+   "title": "Build a line plot from inch measurements",
+   "path": "lessons/g3-build-a-line-plot-from-inch-measurements/",
+   "sheet": "lessons/g3-build-a-line-plot-from-inch-measurements/sheet.pdf",
+   "extra": "lessons/g3-build-a-line-plot-from-inch-measurements/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #25",
+   "ccss": "3.MD.B.4"
+  },
+  {
    "id": "G3_Compare_and_order_mixed_numbers",
    "grade": "G3",
    "title": "Compare and order mixed numbers",
@@ -1792,6 +1803,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 2 · Step 1",
    "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Composition_of_1_2_and_3",
+   "grade": "PK",
+   "title": "Composition of 1, 2 and 3",
+   "path": "lessons/pk-composition-of-1-2-and-3/",
+   "sheet": "lessons/pk-composition-of-1-2-and-3/sheet.pdf",
+   "extra": "lessons/pk-composition-of-1-2-and-3/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 6",
+   "ccss": "K.OA.A.3"
   },
   {
    "id": "PK_Copy_and_continue_simple_patterns",

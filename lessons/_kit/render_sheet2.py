@@ -286,6 +286,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 .checkrow .cell.vcell { display: flex; flex-direction: column; }
 .checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
 .checkrow .cell.vcell > .vis { display: block; text-align: center; }
+.checkrow .cell.vcell > .vis > svg, .checkrow .cell.vcell > .vis > img { display: inline-block; margin: 0 auto; }
 .warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
 .checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
@@ -675,12 +676,12 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
     WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
     if WIDES and FULL_CHK < 0:              # the other checks must fit a quarter of the row, else the wide one gets a row of its own
-        if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 38)[1]
+        if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 32)[1]
                                      for i, p in enumerate(L['prereq']) if i not in WIDES):
             FULL_CHK = min(WIDES); WIDES = set()
     if FULL_CHK >= 0:
         p0 = L['prereq'][FULL_CHK]; q0 = _vis(_pull(p0['q']))
-        top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full"><span class="num">{chr(65 + FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
+        top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full{" vcell" if 'class="vis"' in q0 else ""}"><span class="num">{chr(65 + FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
         rest = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i != FULL_CHK)
         checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
     else:

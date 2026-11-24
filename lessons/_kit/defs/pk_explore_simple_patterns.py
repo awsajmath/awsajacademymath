@@ -46,7 +46,7 @@ L = dict(
              high=dict(q=f'Circle all the red buttons.{V(_w(row([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL)], s=64, gap=20)))}', a="the 2 red buttons", slide="Circle all the red buttons.")),
     ],
     prereq=[
-        dict(q=f'What shape? What color?{V(side(one("star", 110, YEL), one("circle", 110, BLU), gap=60))}', a="a yellow star; a blue circle", slide="What shape? What color?"),
+        dict(q=f'What shape is it?{V(side(one("star", 110, YEL), one("circle", 110, BLU), gap=60))}', a="a star; a circle", slide="What shape is it?"),
         dict(q=f'Show me: copy me. Clap, jump.{V(actions(["clap", "jump"], s=100))}', a="the child claps, then jumps", slide="Show me: copy me. Clap, jump."),
     ],
     intro=dict(
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Fabric and clothes: spotty, stripy, check, star, flower.</p>
 <h4>Avoid</h4><p>Continuing a pattern or naming the repeating unit (next lesson).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: holds more (capacity, this week), red buttons (sorting, earlier). Read each prompt aloud.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape and a color.</li><li>Copy an action: clap, jump.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape.</li><li>Copy an action: clap, jump.</li></ul>
 <div class="dnm"><b>Gate:</b> my turn, your turn with one jump and one clap before action patterns.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = the same thing again and again</li><li><b>spotty</b> = lots of spots</li><li><b>stripy</b> = lots of stripes</li></ul>
 <h4>Teacher words</h4><ul><li>“What pattern can you see?”</li><li>“What pattern can you hear?”</li><li>“What do you notice?”</li></ul>
@@ -125,9 +125,9 @@ L["warm_guide"] = _gd(intro="We start with capacity and sorting.", point="Warm-u
                       ell="Say “holds more” and “red”, children repeat.", tier2="Show a real bucket and cup.",
                       watch="Circling the mug (it is nearer). Response: “Which can more go into?”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Look. What shape? What color?", steps=["Point to the star: “a yellow star”.", "Point to the circle: “a blue circle”."],
-        point="Name shapes and colors (we see them in patterns).", say="“What color? What shape?”", ell="Frame: “It is a ___ ___.”",
-        tier2="Give shape cards to hold.", watch="Naming color only. Response: “Yes, yellow. What shape?”"),
+    _gd(intro="Look. What shape is it?", steps=["Point to the star: “a star”.", "Point to the circle: “a circle”."],
+        point="Name shapes (we see them in patterns).", say="“What shape is it?”", ell="Frame: “It is a ___.”",
+        tier2="Give shape cards to hold.", watch="Naming the color only. Response: “Yes, yellow. What shape?”"),
     _gd(intro="Copy me: clap, jump.", steps=["Watch me: clap, jump.", "Your turn: clap, jump."],
         point="Copy an action.", say="“Do what I do.”", ell="My turn, your turn.", tier2="Hold the child's hands for the clap.",
         watch="Doing a different action. Response: “Watch again. Clap. Jump.”", stuck="Gate: my turn, your turn with one action at a time."),

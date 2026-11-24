@@ -74,7 +74,7 @@ L = dict(
              notes="Partners join 2 paper squares. ASK: “How many sides now? Are they all the same?” It is a rectangle."),
         dict(prompt="Count the squares in the rectangle.", svg=tiles([(sq(i, 0), "blue") for i in range(3)], cell=C, mode="dash", out=rect(0, 0, 3, 1)), work=fr("{S}"), a="3",
              notes="Touch each piece. Choral count: 1, 2, 3."),
-        dict(prompt="Draw 1 line. Make 2 triangles.", svg=tiles([(T1, "white"), (T2, "white")], cell=90, mode="outline", out=SQ), a="a line from corner to corner",
+        dict(prompt="Draw 1 line. Make 2 triangles.", svg=tiles([(T1, "white"), (T2, "white")], cell=150, mode="outline", out=SQ), a="a line from corner to corner",
              notes="Model with a paper square: fold it corner to corner. ASK: “How many pieces? What shape is each piece?”"),
         dict(prompt="Join the 2 triangles. Circle the shape they make.", svg=join(P([(0, 1), (1, 0), (1, 1)], "green"), P([(0, 0), (1, 1), (0, 1)], "green")),
              work=choices(["triangle", "circle"]), a="a larger triangle",

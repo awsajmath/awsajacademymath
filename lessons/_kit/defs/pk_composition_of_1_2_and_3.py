@@ -63,7 +63,7 @@ L = dict(
                    "Count all the apples: 'Still 3 altogether.'"),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Draw 3 sheep in the 2 fields.", svg=fields(0, 0, w=260, h=170),
+        dict(stars=1, wide=True, prompt="Draw 3 sheep in the 2 fields.", svg=fields(0, 0, w=300, h=125),
              a="any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3"),
         dict(stars=1, prompt="How many apples altogether? Circle the number.", svg=stack(two_plates(1, 2, kind="apple", s=56, pw=160), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
              a="3"),

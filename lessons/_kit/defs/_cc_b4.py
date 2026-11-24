@@ -74,7 +74,7 @@ def ruler_f(x0, y, n, ppu, div=4, h=50, fs=22):
     return b
 
 
-def measure_f(kind, length, div=2, n=None, ppu=80, h=30):
+def measure_f(kind, length, div=2, n=None, ppu=90, h=36, word=False):
     """one object above an inch ruler marked in halves (div=2) or quarters (div=4); red dashed lines from its ends."""
     n = n or int(length + 1)
     x0, oy = 22, 8
@@ -83,9 +83,10 @@ def measure_f(kind, length, div=2, n=None, ppu=80, h=30):
     body = thing(kind, a, b, oy, h=h)
     for x in (a, b):
         body += f'<line x1="{x:.1f}" y1="{oy+h/2:.1f}" x2="{x:.1f}" y2="{ry}" stroke="{RED}" stroke-width="1.8" stroke-dasharray="4 3"/>'
-    body += ruler_f(x0, ry, n, ppu, div)
-    body += T(x0 + n * ppu + 18, ry + 30, "inches", 20, w="400", fill="#555", anchor="start")
-    return svg._svg(x0 + n * ppu + 96, ry + 56, body)
+    body += ruler_f(x0, ry, n, ppu, div, h=58, fs=26)
+    if word:
+        body += T(x0 + n * ppu + 18, ry + 30, "inches", 20, w="400", fill="#555", anchor="start")
+    return svg._svg(x0 + n * ppu + (96 if word else 28), ry + 62, body)
 
 
 def measure_set_f(items, div=2, n=None, ppu=80, h=26, gap=14):
@@ -106,50 +107,79 @@ def measure_set_f(items, div=2, n=None, ppu=80, h=26, gap=14):
 
 
 # ---------------------------------------------------------------- line plots with fractions
-def lplot(lo, hi, d, data=(), ppu=None, rows=5, blank=False, ring=None, caption="Length (inches)", fs=24, title=None, W=560,
-          label=None):
+def lplot(lo, hi, d, data=(), ppu=None, rows=None, blank=False, ring=None, caption="Length (inches)", fs=26, W=520,
+          label=None, xh=30):
     """a line plot from lo to hi (whole numbers) with a tick every 1/d; every tick labeled (reduced: 1 1/2, not 1 2/4),
-    or only the ticks in `label` (a set of Fractions; others get a write-in box). data: Fractions, one X each.
-    blank=True: students draw the X marks (data-write). ring: a value whose column gets a red dashed ring."""
+    or only the ticks in `label` (a set of Fractions; the others get a write-in box). data: Fractions, one X each.
+    rows: the height in X marks (default: the tallest column). blank=True: students draw the X marks (data-write).
+    ring: a value whose column gets a red dashed ring. No title inside: the context goes in the prompt or data list."""
     n = int((hi - lo) * d)
-    ppu = ppu or (W - 70) / n
-    x0 = 36
-    top = 8 + (30 if title else 0)
-    xh = 28
-    base = top + rows * xh + 14
+    x0 = 40
+    ppu = ppu or (W - 2 * x0) / n
+    cnt = {}
+    for v in data:
+        cnt[Fr(v)] = cnt.get(Fr(v), 0) + 1
+    rows = rows or max(list(cnt.values()) + [1])
+    top = 6
+    base = top + rows * xh + 12
     Wt = x0 * 2 + n * ppu
-    b = ""
-    if title:
-        b += T(Wt / 2, 26, title, 21)
-    b += f'<line x1="{x0-20}" y1="{base}" x2="{x0+n*ppu+20:.1f}" y2="{base}" stroke="{INK}" stroke-width="2.6"/>'
-    lab_y = base + 14 + fs * 0.9
+    b = f'<line x1="{x0-22}" y1="{base}" x2="{x0+n*ppu+22:.1f}" y2="{base}" stroke="{INK}" stroke-width="2.8"/>'
+    lab_y = base + 16 + fs * 0.95
     for i in range(n + 1):
         x = x0 + i * ppu
         v = Fr(lo) + Fr(i, d)
         big = v.denominator == 1
-        b += f'<line x1="{x:.1f}" y1="{base-(10 if big else 7)}" x2="{x:.1f}" y2="{base+(10 if big else 7)}" stroke="{INK}" stroke-width="{2.4 if big else 1.8}"/>'
+        b += f'<line x1="{x:.1f}" y1="{base-(11 if big else 8)}" x2="{x:.1f}" y2="{base+(11 if big else 8)}" stroke="{INK}" stroke-width="{2.6 if big else 2}"/>'
         if label is None or v in label:
             b += tok_at(x, lab_y, v, fs)
         else:
-            bw, bh = min(ppu - 6, 54), fs * 2.1
+            bw, bh = min(ppu - 8, 64), fs * 2.2
             b += f'<rect x="{x-bw/2:.1f}" y="{lab_y-bh/2:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="white" stroke="{INK}" stroke-width="2"/>'
-    cnt = {}
+    seen = {}
     for v in data:
         v = Fr(v)
-        k = cnt.get(v, 0)
-        cnt[v] = k + 1
+        k = seen.get(v, 0)
+        seen[v] = k + 1
         x = x0 + float((v - lo) * d) * ppu
-        y = base - 20 - k * xh
-        b += T(x, y + 10, "X", 27, fill=BLUE)
+        y = base - 14 - k * xh
+        b += T(x, y, "X", xh * 1.05, fill=BLUE)
     if ring is not None:
         x = x0 + float((Fr(ring) - lo) * d) * ppu
-        b += f'<rect x="{x-19:.1f}" y="{top-4}" width="38" height="{base-top-4}" rx="7" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>'
-    H = lab_y + fs * 1.6
+        b += f'<rect x="{x-20:.1f}" y="{top-2}" width="40" height="{base-top}" rx="7" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>'
+    H = lab_y + fs * 1.45
     if caption:
-        b += T(Wt / 2, H + 8, caption, 19, w="400", fill="#444")
-        H += 18
+        b += T(Wt / 2, H + 12, caption, 20, w="400", fill="#444")
+        H += 20
     out = svg._svg(round(Wt), round(H), b)
     return WR(out) if (blank or label is not None) else out
+
+
+def show(vals, lo, hi, d, title, W=560, rows=None, label=None, per=3):
+    """'Show the data': the data list (in rows of `per`) at the left, a blank line plot at the right (students draw X)."""
+    cnt = {}
+    for v in vals:
+        cnt[Fr(v)] = cnt.get(Fr(v), 0) + 1
+    rows = rows or max(cnt.values()) + 1
+    lst = hgrid(vals, title=title, per=per)
+    return WR(side(lst, lplot(lo, hi, d, blank=True, W=W, rows=rows, label=label), gap=30))
+
+
+def hgrid(vals, fs=28, per=3, title=None, cw=None):
+    """a data list in a yellow box, `per` values to a row (Fractions as mixed numbers)."""
+    cw = cw or max(_tok_w(tok(v), fs) for v in vals) + 24
+    nr = math.ceil(len(vals) / per)
+    rh = fs * 2.5
+    top = 36 if title else 6
+    Wb = cw * min(per, len(vals)) + 20
+    W = max(Wb, (len(title) * 10.5 + 20) if title else 0)
+    xo = (W - Wb) / 2
+    b = f'<rect x="{xo+2:.1f}" y="{top-2}" width="{Wb-4:.1f}" height="{nr*rh+8:.1f}" rx="10" fill="#fff8e1" stroke="#999" stroke-width="2"/>'
+    if title:
+        b += T(W / 2, 24, title, 19)
+    for i, v in enumerate(vals):
+        r, c = divmod(i, per)
+        b += tok_at(xo + 10 + c * cw + cw / 2, top + 4 + r * rh + rh / 2, v, fs)
+    return svg._svg(round(W), round(top + nr * rh + 10), b)
 
 
 def dtable(head, rows, w=(150, 150), rh=50, fs=24, hfill="#dcebfa"):

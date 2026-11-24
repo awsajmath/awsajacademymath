@@ -7,8 +7,7 @@ their ends; line plots with a fraction scale (1 1/2, not 1 2/4) and blue X marks
 from fractions import Fraction as Fr
 import svg
 from lessons import BOX, SBOX, choices, _gd
-from defs._cc_b4 import (measure_f, measure_set_f, lplot, hlist, col, frame, finish, sheet_guide, warm_guide, ftxt)
-from defs._g4_fractions_b import fbars, R
+from defs._cc_b4 import (measure_f, measure_set_f, lplot, show, xeq, col, frame, finish, sheet_guide, warm_guide, ftxt)
 
 
 def m(w, n=0, d=1):
@@ -18,11 +17,6 @@ def m(w, n=0, d=1):
 NL = lambda a, b, den, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "den": den, "labels": "all", "marks": list(marks)}
 SET = lambda *ls: frame("&nbsp;&nbsp;".join(f'{l}: {SBOX} in' for l in ls))
 INS = frame(f'{BOX} inches')
-
-
-def show(vals, lo, hi, d, title, W=470, **kw):
-    """the data list over a blank line plot (students draw the X marks)."""
-    return col(hlist(vals, title=title), lplot(lo, hi, d, blank=True, W=W, rows=4, **kw), gap=6)
 
 
 L = dict(
@@ -36,8 +30,8 @@ L = dict(
     student_intro="In this lesson we will measure lengths in inches and show the data on a line plot.",
     warm4=[
         dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Circle the greater fraction.<div class="vis">{fbars([R(8, 3), R(8, 5)], unit=260, h=40)}</div>{choices(["3/8", "5/8"])}',
-             a="5/8", slide="Circle the greater fraction: 3/8 or 5/8.", strand="Fractions", when="last term"),
+        dict(q=f'Write &lt;, &gt; or =.<div class="vis">{xeq([(3, 8), "o", (5, 8)], fs=40)}</div>',
+             a="3/8 &lt; 5/8", slide="Write &lt;, &gt; or =: 3/8 ___ 5/8", strand="Fractions", when="last term"),
         dict(q='<p class="big">4,205 − 1,368 =</p>', a="2,837", slide="4,205 − 1,368 = ___", strand="Add and subtract", when="last term", calc=True),
         dict(q=f'Find how long it is from 9:15 to 9:50.<div class="vis">{svg.side_by_side(svg.clock(9, 15, label=True), svg.clock(9, 50, label=True), gap=40)}</div><p class="frame">{BOX} minutes</p>',
              a="35 minutes", slide="How long is it from 9:15 to 9:50? ___ minutes", strand="Time", when="last month"),
@@ -47,12 +41,12 @@ L = dict(
              a="2 1/2 inches", slide="Find the length of the crayon to the nearest half inch."),
         dict(q=f'Find how many X marks are above 3.<div class="vis">{lplot(1, 4, 1, [1, 2, 2, 3, 3, 3, 4], caption="", W=330, rows=3)}</div><p class="frame">{BOX}</p>',
              a="3", slide="How many X marks are above 3?"),
-        dict(q=f'Circle the longer length.{choices(["2 1/4 inches", "2 3/4 inches"])}', a="2 3/4 inches", slide="Circle the longer length: 2 1/4 inches or 2 3/4 inches."),
+        dict(q=f'Circle the longer length.<p class="frame">(inches)</p>{choices(["2 1/4", "2 3/4"])}', a="2 3/4 inches", slide="Circle the longer length: 2 1/4 inches or 2 3/4 inches."),
     ],
     intro=dict(
         vocab=[("line plot", "a number line with an X for each measurement"), ("data", "the numbers we collect"),
                ("scale", "the numbers on the line, in equal steps")],
-        svg=lplot(2, 4, 2, [2, m(2, 1, 2), m(2, 1, 2), 3, 3, 3, m(3, 1, 2)], title="Lengths of our pencils", W=520),
+        svg=lplot(2, 4, 2, [2, m(2, 1, 2), m(2, 1, 2), 3, 3, 3, m(3, 1, 2)], W=520),
         rule="Find the smallest and the greatest length. Mark the scale in halves or quarters. Draw one X above each length.",
         stem="___ pencils are ___ inches long.",
     ),
@@ -64,54 +58,53 @@ L = dict(
              svg=show([2, m(2, 1, 2), 3, m(2, 1, 2), m(3, 1, 2), m(2, 1, 2)], 2, 4, 2, "Leaf lengths (inches)", W=520),
              a="2: 1 X · 2 1/2: 3 X · 3: 1 X · 3 1/2: 1 X"),
         dict(prompt="Find how many shells are 1 3/4 inches long.",
-             svg=lplot(1, 2, 4, [m(1, 1, 4), m(1, 1, 2), m(1, 3, 4), m(1, 3, 4), 2, m(1, 3, 4), m(1, 1, 4)], title="Shell lengths", W=420),
+             svg=lplot(1, 2, 4, [m(1, 1, 4), m(1, 1, 2), m(1, 3, 4), m(1, 3, 4), 2, m(1, 3, 4), m(1, 1, 4)]),
              work=frame(f'{BOX} shells'), a="3 shells"),
     ],
     wedo=[
         dict(wide=True, prompt="Measure each object to the nearest quarter inch.",
              svg=measure_set_f([("A", "pencil", 3.25), ("B", "straw", 2.75), ("C", "marker", 3.5)], div=4, n=4, ppu=100),
              work=SET("A", "B", "C"), a="A: 3 1/4 in · B: 2 3/4 in · C: 3 1/2 in"),
-        dict(prompt="Show the data on the line plot.",
-             svg=show([1, m(1, 1, 2), m(1, 1, 2), 2, m(1, 1, 2), m(2, 1, 2)], 1, 3, 2, "Ribbon lengths (inches)", W=420),
+        dict(wide=True, prompt="Show the data on the line plot.",
+             svg=show([1, m(1, 1, 2), m(1, 1, 2), 2, m(1, 1, 2), m(2, 1, 2)], 1, 3, 2, "Ribbon lengths (inches)"),
              a="1: 1 X · 1 1/2: 3 X · 2: 1 X · 2 1/2: 1 X"),
         dict(prompt="Find the most common length.",
-             svg=lplot(2, 3, 4, [2, m(2, 1, 4), m(2, 1, 2), m(2, 1, 2), m(2, 1, 2), m(2, 3, 4), 3, m(2, 1, 4)], title="Eraser lengths", W=420),
+             svg=lplot(2, 3, 4, [2, m(2, 1, 4), m(2, 1, 2), m(2, 1, 2), m(2, 1, 2), m(2, 3, 4), 3, m(2, 1, 4)]),
              work=INS, a="2 1/2 inches"),
         dict(prompt="Yusuf says 4 straws are 3 inches long. Is Yusuf right?",
-             svg=lplot(2, 4, 2, [2, m(2, 1, 2), 3, 3, 3, m(3, 1, 2), 4], title="Straw lengths", W=420),
+             svg=lplot(2, 4, 2, [2, m(2, 1, 2), 3, 3, 3, m(3, 1, 2), 4]),
              work=choices(["Yes", "No"]), a="No. 3 straws are 3 inches long."),
     ],
     youdo=[
         dict(stars=1, prompt="Find how many crayons are 3 inches long.",
-             svg=lplot(2, 4, 2, [m(2, 1, 2), 3, 3, 3, 3, m(3, 1, 2), 4, m(2, 1, 2)], title="Crayon lengths", W=420),
+             svg=lplot(2, 4, 2, [m(2, 1, 2), 3, 3, 3, 3, m(3, 1, 2), 4, m(2, 1, 2)]),
              work=frame(f'{BOX} crayons'), a="4 crayons"),
         dict(stars=1, prompt="Measure the ribbon to the nearest half inch.", svg=measure_f("ribbon", 3.5, div=2, n=4, ppu=90),
              work=INS, a="3 1/2 inches"),
-        dict(stars=1, prompt="Show the data on the line plot.",
-             svg=show([3, m(3, 1, 2), 4, m(3, 1, 2), 3], 3, 5, 2, "Stick lengths (inches)", W=420),
+        dict(stars=1, wide=True, prompt="Show the data on the line plot.",
+             svg=show([3, m(3, 1, 2), 4, m(3, 1, 2), 3], 3, 5, 2, "Stick lengths (inches)"),
              a="3: 2 X · 3 1/2: 2 X · 4: 1 X"),
         dict(stars=2, prompt="Measure the pencil to the nearest quarter inch.", svg=measure_f("pencil", 2.75, div=4, n=4, ppu=90),
              work=INS, a="2 3/4 inches"),
-        dict(stars=2, prompt="Show the data on the line plot.",
-             svg=show([m(1, 1, 4), m(1, 1, 2), m(1, 1, 4), 2, m(1, 3, 4), m(1, 1, 4)], 1, 2, 4, "Key lengths (inches)", W=420),
+        dict(stars=2, wide=True, prompt="Show the data on the line plot.",
+             svg=show([m(1, 1, 4), m(1, 1, 2), m(1, 1, 4), 2, m(1, 3, 4), m(1, 1, 4)], 1, 2, 4, "Key lengths (inches)"),
              a="1 1/4: 3 X · 1 1/2: 1 X · 1 3/4: 1 X · 2: 1 X"),
         dict(stars=2, prompt="Find how many shells are longer than 2 inches.",
-             svg=lplot(1, 3, 4, [m(1, 3, 4), 2, m(2, 1, 4), m(2, 1, 4), m(2, 1, 2), 2, m(2, 3, 4)], title="Shell lengths", W=440),
+             svg=lplot(1, 3, 4, [m(1, 3, 4), 2, m(2, 1, 4), m(2, 1, 4), m(2, 1, 2), 2, m(2, 3, 4)], W=760, fs=21),
              work=frame(f'{BOX} shells'), a="4 shells"),
-        dict(stars=3, prompt="1. Complete the scale. 2. Show the data.",
-             svg=col(hlist([m(2, 1, 4), m(2, 1, 2), m(2, 1, 4), m(2, 3, 4)], title="Leaf lengths (inches)"),
-                     lplot(2, 3, 4, rows=4, W=420, label={Fr(2), Fr(3)}), gap=6),
+        dict(stars=3, wide=True, prompt="1. Complete the scale. 2. Show the data.",
+             svg=show([m(2, 1, 4), m(2, 1, 2), m(2, 1, 4), m(2, 3, 4)], 2, 3, 4, "Leaf lengths (inches)", label={Fr(2), Fr(3)}, per=2),
              a="Scale: 2 1/4, 2 1/2, 2 3/4. X: 2 1/4 (2), 2 1/2 (1), 2 3/4 (1)"),
         dict(stars=3, prompt="1. Find how many pencils in all. 2. Find the most common length.",
-             svg=lplot(4, 6, 2, [4, m(4, 1, 2), m(4, 1, 2), 5, 5, 5, m(5, 1, 2), 6], title="Pencil lengths", W=420),
+             svg=lplot(4, 6, 2, [4, m(4, 1, 2), m(4, 1, 2), 5, 5, 5, m(5, 1, 2), 6]),
              work=frame(f'1. {BOX} pencils') + frame(f'2. {BOX} inches'), a="1. 8 pencils 2. 5 inches"),
     ],
     exit=[
         dict(wide=True, prompt="Show the data on the line plot.",
-             svg=show([2, m(2, 1, 2), 3, m(2, 1, 2)], 2, 3, 2, "Crayon lengths (inches)", W=380),
+             svg=show([2, m(2, 1, 2), 3, m(2, 1, 2)], 2, 3, 2, "Crayon lengths (inches)", W=420),
              a="2: 1 X · 2 1/2: 2 X · 3: 1 X"),
         dict(wide=True, prompt="Find how many sticks are 1 3/4 inches long.",
-             svg=lplot(1, 2, 4, [m(1, 1, 4), m(1, 3, 4), m(1, 3, 4), 2, m(1, 1, 2)], title="Stick lengths", W=420, rows=3),
+             svg=lplot(1, 2, 4, [m(1, 1, 4), m(1, 3, 4), m(1, 3, 4), 2, m(1, 1, 2)]),
              work=frame(f'{BOX} sticks'), a="2 sticks"),
     ],
 )

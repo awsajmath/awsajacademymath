@@ -27,7 +27,7 @@ L = dict(
         dict(q=f'<p class="big">52 − 28 = {SBOX}</p>', a="24", slide="52 − 28 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
-        dict(q=f'Find the length.<div class="vis">{measure("pencil", 4, "in", n=5, word=False)}</div><p class="big">{SBOX} inches</p>', a="4 inches", slide="How long is the pencil? ___ inches"),
+        dict(q=f'Find the length.<div class="vis">{measure("pencil", 4, "in", n=5, word=False)}</div><p class="big">{SBOX} in</p>', a="4 inches", slide="How long is the pencil? ___ inches"),
         dict(q=f'Circle the closer number.<div class="vis">{nl_arrow(3, 5, 1, 3.2, unit=80)}</div>{choices(["3", "4"])}', a="3", slide="The arrow is between 3 and 4. Which is closer?"),
         dict(q=f'Circle the longer length.{choices(["5 inches", "8 inches"])}', a="8 inches", slide="Which is longer: 5 inches or 8 inches?"),
     ],
