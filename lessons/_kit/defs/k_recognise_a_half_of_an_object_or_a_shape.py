@@ -246,7 +246,8 @@ L = dict(
     id="K_Recognise_a_half_of_an_object_or_a_shape", warm_h=30, check_h=46,
     tools=["shapes2d", "grid", "counters"],
     grade="Kindergarten",
-    title="Recognise a half of an object or a shape",
+    title="Recognize a half of an object or a shape",
+    slug="k-recognise-a-half-of-an-object-or-a-shape",  # site title "Recognise ..."; US spelling on the page
     ican="I can tell if an object or a shape is cut in half.",
     ccss="1.G.A.3",
     wrm="WRM Year 1 · Summer Block 2 · Step 1",

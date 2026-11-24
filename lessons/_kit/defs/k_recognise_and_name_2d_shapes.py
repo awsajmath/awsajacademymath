@@ -70,7 +70,8 @@ L = dict(
     id="K_Recognise_and_name_2D_shapes", warm_h=30, check_h=46,
     tools=["shapes2d", "shapes3d", "counters", "grid"],
     grade="Kindergarten",
-    title="Recognise and name 2D shapes",
+    title="Recognize and name 2D shapes",
+    slug="k-recognise-and-name-2d-shapes",  # site title "Recognise ..."; US spelling on the page
     ican="I can name circles, triangles, squares and rectangles.",
     ccss="K.G.A.2, K.G.A.3",
     wrm="WRM Year 1 · Autumn Block 3 · Step 3",

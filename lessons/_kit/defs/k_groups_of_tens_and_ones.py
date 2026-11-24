@@ -241,3 +241,6 @@ for p, g in zip(L["exit"], [
 # QA (g6): K cap 4 pages. I Do 1 (4 full ten frames and 6) is the same model as We Do 1 (3 full ten frames and 5): the
 # We Do keeps the ten-frame model, the I Do starts with the pencil packs.
 del L["ido"][0]
+
+# K cap 4 pages (qa1): the I Do is modelled on the slides ("Watch"), so it stays on the slides only.
+L["sheet_skip"] = ["ido"]

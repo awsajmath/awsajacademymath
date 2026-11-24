@@ -248,3 +248,6 @@ for p, g in zip(L["exit"], [
         ell="Read the story aloud.", tier2="Read aloud; allow counters.", watch="Writing 16. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+# K cap 4 pages (qa1): the I Do is modelled on the slides ("Watch"), so it stays on the slides only.
+L["sheet_skip"] = ["ido"]
