@@ -112,7 +112,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the digits stay the same and move; the decimal point stays still. An empty column up to the ones gets a placeholder 0 (3.12 × 1,000 = 3,120).</div>
 <h4>Key model</h4><p>Gattegno chart (up a row) → place value chart with arrows (digits move left).</p>
 <h4>Avoid</h4><p>“Add a zero” and “move the decimal point”. Both break with decimals (2.8 × 10 is not 2.80).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, geometry, data.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes: 1 and 2 easier, 3 and 4 harder. 4 minutes. Read every box aloud. Rotate: fractions, time, geometry, data.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>32 × 100 = 3,200.</li><li>The 4 in 2.41 is worth 0.4.</li><li>3 is 10 times the size of 0.3.</li></ul>
 <div class="dnm"><b>Gate:</b> if students say “× 10 just adds a zero”, stop. Show 0.3 × 10 = 3 on the Gattegno chart: no zero is added.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>10 times the size</b> = 10 of the small one fit in the big one</li><li><b>place</b> = a column on the chart</li><li><b>placeholder zero</b> = a 0 that holds an empty column</li></ul>
@@ -228,3 +228,78 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “change” = become different.", tier2="Allow a place value chart.",
         watch="6,290 or 0.629000. Note it: re-teach 3 places with the chart."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): yb22 upgrade (warm4, intros, tools, test formats, calc cells) ----------
+from defs._yb22 import add_intros, add_tools, tf_rows, mc, calc, PV
+
+for k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for p in L[k]:
+        if p.get("prompt"): p["prompt"] = p["prompt"].replace("Work out", "Find")
+# bare calculations: option A grid cells
+L["prereq"][0].update(q=calc("32 × 100 ="), calc=True)
+# test formats (CCSS test review): 4-option multiple choice, true / false equations
+L["youdo"][1] = dict(stars=1, prompt="Which is equal to 3.6 × 100? Circle it.", work=mc(["36", "360", "3.600", "3,600"]),
+                     a="b) 360 (the digits move 2 places to the left)")
+L["youdo"][7] = dict(stars=3, prompt="Circle True or False for each one.",
+                     work=tf_rows("2.5 × 10 = 25", "0.4 × 100 = 4", "1.2 × 1,000 = 1,200"),
+                     a="True. False (0.4 × 100 = 40). True.")
+L["youdo"][1]["guide"] = _gd(point="★ Pick the product: × 100 moves the digits 2 places to the left.",
+    steps="1. × 100: 2 places. 2. 3 ones become 3 hundreds; 6 tenths become 6 tens. 3. Circle 360.",
+    tell="“Look out: 3.600 has the same value as 3.6. The digits did not move.”",
+    ell="Read the 4 choices aloud. Frame: “3.6 × 100 = ___ because the digits move ___ places.”",
+    tier2="Put 3.6 on a place value chart with counters; slide each counter 2 columns left.",
+    watch="Circling 3.600 (adds zeros) or 3,600 (3 places). Response: “× 100 is 2 places. Show it on the chart.”")
+L["youdo"][7]["guide"] = _gd(point="★★★ Test each equation: count the places, then check.",
+    steps="1. Read one equation. 2. Count the places for × 10, × 100, × 1,000. 3. Move the digits. 4. Same answer: True. Not the same: False.",
+    tell="“Check every one. Do not guess from how it looks.”",
+    ell="Teach True = right, False = not right. Frame: “It is false because ___.”",
+    tier2="One place value chart; check one equation at a time.",
+    watch="Calling 0.4 × 100 = 4 true. Response: “4 tenths × 100: 2 places left. 4 tens, so 40.”",
+    reveals="Checks a product with the place value rule, not by the look of the zeros.")
+
+L["student_intro"] = "In this lesson we will multiply decimals by 10, 100 and 1,000. The digits move to the left."
+L["warm4"] = [
+    dict(q=calc("7 × 8 ="), a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Write the value of the 6 in 4.065.{choices(["6", "0.6", "0.06"])}', a="0.06", slide="What is the value of the 6 in 4.065? 6, 0.6 or 0.06?",
+         strand="Decimals", when="last week", calc=False),
+    dict(q=calc("246 × 3 ="), a="738", slide="246 × 3 = ___", strand="Multiply", when="last month", calc=True),
+    dict(q=f'A rectangle is 9 cm long and 4 cm wide. Find the perimeter.<p class="frame">{SBOX} cm</p>', a="26 cm",
+         slide="A rectangle is 9 cm long and 4 cm wide. Find the perimeter.", strand="Measurement", when="last term", calc=False),
+]
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; draw the rectangle for box 4.")
+add_intros(L,
+    prereq=["In this problem we multiply a whole number by 100.", "In this problem we find the value of a digit.", "In this problem we compare 3 and 0.3."],
+    ido=["In this problem we use the Gattegno chart to multiply by 10 and 100.", "In this problem we multiply 3.12 by 100.", "In this problem we multiply 3.12 by 1,000."],
+    wedo=["In this problem we draw the arrows for 2.3 × 100.", "In this problem we multiply 4.4 by 1, 10, 100 and 1,000.",
+          "In this problem we multiply by 200: by 2, then by 100.", "In this problem we compare two products."],
+    youdo=["In this problem we follow the arrows for 5.7 × 10.", "In this problem we choose the answer to 3.6 × 100.",
+           "In this problem we draw the arrows for 0.86 × 100.", "In this problem we multiply 3 decimals.",
+           "In this problem we find the missing numbers.", "In this problem we multiply by 10 three times.",
+           "In this problem we check Kim's answer and explain.", "In this problem we check if each equation is true."],
+    exit=["In this problem we multiply 4.7 by 100.", "In this problem we multiply 0.629 by 1,000."])
+C = ["Th", "H", "T", "O", "t", "h", "th"]
+add_tools(L, "prereq", [[PV("32", C[:4])], [PV("2.41", ["O", "t", "h"])], [PV("0.3", ["O", "t"])]])
+add_tools(L, "ido", [[PV("0.3", ["T", "O", "t"])], [PV("3.12", C[1:6])], [PV("3.12", C[:6])]])
+add_tools(L, "wedo", [[PV("2.3", C[1:5])], [PV("4.4", C[:5])], [PV("8.4", C[1:5])], [PV("7.2", C[:5])]])
+add_tools(L, "youdo", [[PV("5.7", ["T", "O", "t"])], [PV("3.6", C[1:5])], [PV("0.86", C[2:6])], [PV("26.53", C[1:6])],
+                       [PV("1.03", C[1:6])], [PV("6.058", C[:7])], [PV("28.6", C[:5])], [PV("0.4", C[1:5])]])
+add_tools(L, "exit", [[PV("4.7", C[1:5])], [PV("0.629", C[:7])]])
+from defs._yb22 import big_boxes
+big_boxes(L)
+# layout fixes (check_layout): frames with boxes, not grid cells, for the multi-line completes; stacked compare
+L["wedo"][1]["calc"] = False
+L["youdo"][3]["calc"] = False
+L["prereq"][2].update(q=f'Complete.<p class="big">3 = {BOX} × 0.3</p>', slide="3 = ___ × 0.3")
+L["wedo"][2]["svg"] = chain(["4.2", None, None], ["× 2", "× 100"], fs=34, bh=96, gap=80, minw=100)
+L["wedo"][3].update(prompt="Compare. Circle &lt;, &gt; or =.",
+                    work=f'<p class="big">7.2 × 10 × 10</p>{choices(["&lt;", "&gt;", "="])}<p class="big">7.2 × 1,000</p>')
+L["prereq"][0] = dict(q=f'32 × 100 = ? Circle.{choices(["320", "3,200", "32,000"])}', a="3,200",
+                      slide="32 × 100 = ? 320, 3,200 or 32,000?", guide=L["prereq"][0]["guide"])
+L["prereq"][2].update(q=f'3 is how many times the size of 0.3? Circle.{choices(["10", "100", "1,000"])}', a="10",
+                      slide="3 is how many times the size of 0.3? 10, 100 or 1,000?")
+from defs._yb22 import warm_text
+warm_text(L, "multiply facts (fluency), decimal place value (last week), multiply 3-digit by 1-digit (last month), perimeter (last term)")
