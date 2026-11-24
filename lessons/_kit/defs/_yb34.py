@@ -479,3 +479,41 @@ def field_line(lo, hi, a, b, step=10, unit="m", W=380, fs=26, show_b=True):
     s += (f'<path d="M{X(a):.1f},{y+50} L{X(a):.1f},{y+60} L{X(b):.1f},{y+60} L{X(b):.1f},{y+50}" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>'
           + T((X(a) + X(b)) / 2, y + 86, "? m", fs + 2, "700", RED))
     return svg._svg(W, y + 96, s)
+
+
+def _ruler_h(x0, y, n, ppc, h=40, fs=18):
+    """a horizontal cm ruler, 0 at x0, top edge at y (numbers under the marks)."""
+    s = f'<rect x="{x0-12}" y="{y}" width="{n*ppc+24}" height="{h}" rx="4" fill="#fbe7a1" stroke="{INK}" stroke-width="1.6"/>'
+    for i in range(n + 1):
+        x = x0 + i * ppc
+        s += f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+16}" stroke="{INK}" stroke-width="2"/>' + T(x, y + 34, i, fs)
+        if i < n:
+            s += f'<line x1="{x+ppc/2}" y1="{y}" x2="{x+ppc/2}" y2="{y+9}" stroke="{INK}" stroke-width="1.4"/>'
+    return s
+
+
+def _ruler_v(x, y0, n, ppc, w=40, fs=18):
+    """a vertical cm ruler on the left of x (its right edge at x), 0 at y0 (the bottom), numbers up the side."""
+    s = f'<rect x="{x-w}" y="{y0-n*ppc-12}" width="{w}" height="{n*ppc+24}" rx="4" fill="#fbe7a1" stroke="{INK}" stroke-width="1.6"/>'
+    for i in range(n + 1):
+        y = y0 - i * ppc
+        s += f'<line x1="{x}" y1="{y}" x2="{x-16}" y2="{y}" stroke="{INK}" stroke-width="2"/>' + T(x - 27, y + 6, i, fs)
+        if i < n:
+            s += f'<line x1="{x}" y1="{y-ppc/2}" x2="{x-9}" y2="{y-ppc/2}" stroke="{INK}" stroke-width="1.4"/>'
+    return s
+
+
+def rect_rulers(w, h, ppc=34, fill=FILL, square=False):
+    """a w x h cm rectangle with a cm ruler under its bottom side and one up its left side (0 at the bottom left corner),
+    so students read the side lengths. square=True: only the bottom ruler (all 4 sides are equal, tick marks)."""
+    x0, gap = (30 if square else 70), 8
+    top = 14
+    y0 = top + h * ppc
+    s = f'<rect x="{x0}" y="{top}" width="{w*ppc}" height="{h*ppc}" fill="{fill}" stroke="{INK}" stroke-width="3.2"/>'
+    if square:
+        for (a, b, c, d) in ((x0, top, x0 + w * ppc, top), (x0 + w * ppc, top, x0 + w * ppc, y0), (x0, y0, x0 + w * ppc, y0), (x0, top, x0, y0)):
+            s += _tick(a, b, c, d)
+    else:
+        s += _ruler_v(x0 - gap, y0, h, ppc)
+    s += _ruler_h(x0, y0 + gap, w, ppc)
+    return svg._svg(x0 + w * ppc + 30, y0 + gap + 48, s)
