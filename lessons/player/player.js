@@ -35,7 +35,7 @@
   <button id="fs" title="Full screen (F)">⛶</button>
   <span class="sep"></span>
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
-  <span class="pick" title="Pick a problem, even with the pen on (↑ and ↓ keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
+  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
   <span class="sep"></span>
   <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
@@ -491,6 +491,8 @@
       redrawSheetPage(i);
     });
     fr.remove(); fitHtmlPages(); updateSheetCount();
+    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
+    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }
   function fitHtmlPages() {
     document.querySelectorAll('.hpage').forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; });
@@ -504,7 +506,7 @@
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
     $('sheetBtns').style.display = m === 'sheet' ? '' : 'none';
-    if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { updateSheetCount(); renderGuide(); }); }
+    if (m === 'sheet') { notesEl.style.display = 'none'; loadSheet().then(() => { fitHtmlPages(); updateSheetCount(); renderGuide(); }); }
     else show(cur);
     renderGuide(); store('mode', m);
   }
