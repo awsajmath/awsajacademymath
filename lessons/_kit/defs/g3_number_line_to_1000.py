@@ -146,10 +146,13 @@ for p, g in zip(L["ido"], [
         ell="Frame: “Each interval is ___. The arrow points to ___.” Partners say it after you.",
         tier2="Draw the jumps as arcs; count each arc.",
         watch="Reading the arrow before finding the interval value. Response: “Step first. What is one gap worth?”"),
-    _gd(point="Midpoint = half an interval: 100 ÷ 2 = 50, so 250.", say="“Halfway between 200 and 300. Half of 100 is 50.”", student="“The midpoint is 250.”",
-        ell="Pre-teach “midpoint” with a hand chop in the middle of a gap. Choral: “halfway”.",
-        tier2="Fold a paper strip from 200 to 300 in half to find the middle.",
-        watch="Adding a whole interval (300 instead of 250): “Half of one interval.”"),
+    _gd(point="Each arrow is at a midpoint, halfway between two marks. First find the interval: 1,000 ÷ 10 = 100. Half an interval is 100 ÷ 2 = 50, so the arrows point to 250 and 850.",
+        steps="1. Count the gaps: 10. 2. Find one gap: 1,000 ÷ 10 = 100. 3. Find the mark before each arrow: 200, then 800. 4. Add half a gap: + 50. 5. Write 250 and 850.",
+        say="“Each gap is worth 100. The arrow is halfway between 200 and 300. Half of 100 is 50. 200 + 50 = 250.” Then: “Now the second arrow: halfway between 800 and 900.”",
+        student="“The arrow is halfway between ___ and ___. The midpoint is ___.”",
+        ell="Pre-teach “midpoint” and “halfway” with a hand chop in the middle of a gap. Students point to each arrow and say the frame.",
+        tier2="Label the marks 100, 200 … 900 on the line first. Fold a paper strip from 200 to 300 in half to show the middle.",
+        watch="Reading the arrow as the next mark (300 or 900) or counting each gap as 10 (writing 25). Response: “What is one gap worth? The arrow is in the middle, so add half a gap.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Same routine on a zoomed line: 300 to 400 in 10 gaps is 10 each.", say="“What is the difference? How many intervals?”",
