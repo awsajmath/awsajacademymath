@@ -4,7 +4,7 @@ is marked off in whole-number units), its EE M.EE.2.MD.9 ("Create physical bar g
 different colored toy cars)."), MW4K "Data & Graphs · 19 Make a Line Plot Easy", "Data & Graphs · 06 Make a Line Plot
 Moderate" and "Data & Graphs · 21 Make and Interpret Easy" (ideas only, all redrawn). Pictures: line plots with whole
 number scales, X marks stacked over each length, empty line plots to fill."""
-from lessons import BOX, SBOX, _gd
+from lessons import BOX, SBOX, _gd, coins_svg
 from defs._cc_b2 import (line_plot, table, nl_arrow, frame, vis, finish, sheet_guide, warm_guide)
 
 LP = lambda a, b, xs=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(xs)}
@@ -20,8 +20,8 @@ L = dict(
     wrm="Custom CCSS lesson · #18",
     student_intro="In this lesson we will show lengths on a line plot. We will read the line plot.",
     warm4=[
-        dict(q=f'<p class="big">14 − 6 = {SBOX}</p>', a="8", slide="14 − 6 = ___", strand="Add and subtract", when="fluency", calc=True),
-        dict(q=f'Find 10 more than 356.<p class="big">{SBOX}</p>', a="366", slide="10 more than 356 is ___", strand="Place value", when="last term"),
+        dict(q=f'Count the money.<div class="vis">{coins_svg([25, 10, 5], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="40 dirhams", slide="Count the money: 25 dh, 10 dh, 5 dh. ___ dirhams", strand="Money", when="last term"),
+        dict(q=f'Complete.<p class="big">10 more than 356</p><p class="frame">is {BOX}</p>', a="366", slide="10 more than 356 is ___", strand="Place value", when="last term"),
         dict(q=f'<p class="big">2 × 9 = {SBOX}</p>', a="18", slide="2 × 9 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">63 + 29 = {SBOX}</p>', a="92", slide="63 + 29 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
@@ -87,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> one X for each object, never one X for each number; Xs stack straight up; the scale is whole inches in order.</div>
 <h4>Key model</h4><p>A line plot with a whole-number scale and the label Length (inches).</p>
 <h4>Avoid</h4><p>Gaps in the scale. Xs of different sizes. Starting the scale at the first data value with no space.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: subtract facts, 10 more, multiply, add 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: money, 10 more, multiply, add 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a length in a table.</li><li>Read a number line.</li><li>Count how many of one number in a list.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot count the 4s in a list, practice crossing out as you count first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>line plot</b> = a number line with an X for each object</li><li><b>data</b> = the numbers we collect</li><li><b>most</b> = the number with the most Xs</li></ul>
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a line plot with one X too many. “Check it against the list. What is wrong?”</p>""",
     "Sheet": sheet_guide("“___ objects are ___ inches long.” “The most Xs are at ___.”", "Counters, sticky notes, a floor number line, rulers."),
 }
-L["warm_guide"] = warm_guide(["subtract facts", "10 more", "multiply", "add 2-digit numbers"], "Give counters for box 1, a hundred square for box 2 and base ten for box 4.")
+L["warm_guide"] = warm_guide(["money", "10 more", "multiply", "add 2-digit numbers"], "Give play dirham coins for box 1, a hundred square for box 2 and base ten for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will show lengths on a line plot.",
     point="One object, one X, stacked above its length.",
@@ -115,7 +115,7 @@ L["learn_guide"] = _gd(
 D = lambda a, b, xs: dict(LP(a, b, xs))
 finish(L, {
     "prereq": [
-        dict(intro="We read a length in a table.", point="Find the row, read across.",
+        dict(intro="We read a length in a table.", point="Find the row, read across: each row is one object and its length.",
              steps=["Find pencil.", "Read across.", "Write 6."],
              ell="Frame: “The pencil is ___ inches.”", tier2="A paper strip under the row.",
              watch="Writing 3 (the crayon). Response: “Point to pencil first.”",
@@ -130,66 +130,66 @@ finish(L, {
              watch="Writing 5 (all the numbers). Response: “Count only the 4s.”"),
     ],
     "ido": [
-        dict(intro="We read a line plot of pencil lengths.", point="Count the Xs above 6.",
+        dict(intro="We read a line plot of pencil lengths.", point="Each X is one pencil, so the Xs above 6 tell how many pencils are 6 inches: 3.",
              steps=["Find 6 on the line.", "Count the Xs above it: 3.", "Write 3 pencils."],
              say="“Each X is one pencil.”", student="“3 pencils are 6 inches long.”",
              ell="Point to one X: “one pencil”. Frame: “___ pencils are ___ inches long.”", tier2="Cover the other columns.",
              watch="Writing 6 (the length). Response: “How many pencils? Count the Xs.”", tools=[D(3, 8, [6])]),
-        dict(intro="We make a line plot from a list.", point="One X for each crayon, stacked.",
+        dict(intro="We make a line plot from a list.", point="One X for each crayon, stacked, so the height of a stack shows how many: 4 has 3 Xs.",
              steps=["Read 3. Cross it out.", "Draw an X above 3.", "Do 4, 4, 5, 4.", "Count: 5 Xs for 5 crayons."],
              say="“Read, cross out, draw an X.”", student="“3 inches: 1 X. 4 inches: 3 Xs. 5 inches: 1 X.”",
              ell="Frame: “I draw an X above ___.”", tier2="Place counters first, then draw.",
              watch="Drawing one X above 4 for all the 4s. Response: “Each crayon gets its own X.”", tools=[D(2, 6, [3, 4, 5])]),
-        dict(intro="We find the length with the most Xs.", point="The tallest stack is at 8.",
+        dict(intro="We find the length with the most Xs.", point="Each X is one ribbon, so the tallest stack is the length most ribbons have: 8 inches.",
              steps=["Look for the tallest stack.", "Read its number: 8.", "Write 8 inches."],
              say="“Where is the tallest stack?”", student="“8 inches has the most Xs.”",
              ell="Gesture “tall”. Frame: “___ inches has the most Xs.”", tier2="Count each stack and write the count under it.",
              watch="Writing 4 (the count). Response: “Which length? Read the number under the stack.”", tools=[D(5, 10, [8])]),
     ],
     "wedo": [
-        dict(intro="We make a line plot of straw lengths.", point="5: 1, 6: 3, 7: 1.",
+        dict(intro="We make a line plot of straw lengths.", point="5 numbers, so 5 Xs: 5: 1, 6: 3, 7: 1. Three straws are 6 inches, so 3 Xs stack above 6.",
              steps=["Read a length. Cross it out.", "Draw an X above it.", "Count: 5 Xs."],
              ell="Partners: A reads, B draws.", tier2="Counters first.",
              watch="Xs side by side. Response: “Stack them straight up.”", tools=[D(4, 8, [5, 6, 7])]),
-        dict(intro="We count the ribbons that are 5 inches.", point="2 Xs above 5.",
+        dict(intro="We count the ribbons that are 5 inches.", point="One X is one ribbon: 2 Xs above 5 means 2 ribbons are 5 inches.",
              steps=["Find 5.", "Count the Xs: 2."],
              ell="Frame: “___ ribbons are 5 inches long.”", tier2="Cover the other stacks.",
              watch="Counting the Xs above 4. Response: “Find 5 first.”", tools=[D(2, 7, [5])]),
-        dict(intro="We count all the leaves.", point="Count every X: 7.",
+        dict(intro="We count all the leaves.", point="Every X is one leaf, so all the Xs together are all the leaves: 7.",
              steps=["Count each stack: 1, 2, 3, 1.", "Add: 7."],
              ell="Frame: “There are ___ leaves in all.”", tier2="Touch and count each X once.",
              watch="Writing 4 (the stacks). Response: “Each X is one leaf.”"),
-        dict(intro="We draw Xs from a table.", point="6: 2 Xs, 8: 1 X.",
+        dict(intro="We draw Xs from a table.", point="One X for each child in the table: 3 rows, 3 Xs. Two pencils are 6 inches, so 2 Xs above 6.",
              steps=["Read Omar: 6. Draw an X.", "Read Sara: 8. Draw an X.", "Read Ali: 6. Draw an X."],
              ell="Frame: “___ is ___ inches. I draw an X above ___.”", tier2="Tick each row after drawing.",
              watch="Drawing an X above 7 too. Response: “Only lengths in the table.”", tools=[D(5, 9, [6, 8])]),
     ],
     "youdo": [
-        dict(intro="Count the crayons that are 5 inches.", point="3 Xs above 5.",
+        dict(intro="Count the crayons that are 5 inches.", point="Each X is one crayon: 3 Xs above 5 means 3 crayons are 5 inches.",
              steps=["1. Find 5.", "2. Count the Xs.", "3. Write the number."],
              tell="“Each X is one crayon.”", ell="Frame: “___ crayons are 5 inches long.”",
              tier2="Cover the other stacks.", watch="Writing 5. Response: “How many Xs?”", tools=[D(3, 7, [5])]),
-        dict(intro="Draw an X for each eraser.", point="2: 1, 3: 2, 4: 1.",
+        dict(intro="Draw an X for each eraser.", point="4 erasers, 4 Xs: 2: 1, 3: 2, 4: 1. The two 3s stack.",
              steps=["1. Read a length.", "2. Cross it out.", "3. Draw an X above it."],
              tell="“4 erasers, so 4 Xs.”", ell="Frame: “I draw an X above ___.”",
              tier2="Counters first.", watch="One X for both 3s. Response: “Each eraser gets an X.”", tools=[D(1, 5, [2, 3, 4])]),
-        dict(intro="Count the sticks that are 6 inches.", point="2 Xs above 6.",
+        dict(intro="Count the sticks that are 6 inches.", point="Each X is one stick: 2 Xs above 6 means 2 sticks are 6 inches.",
              steps=["1. Find 6.", "2. Count the Xs.", "3. Write the number."],
              tell="“Find the number first.”", ell="Frame: “___ sticks are 6 inches long.”",
              tier2="Cover the other stacks.", watch="Writing 6. Response: “Count the Xs.”", tools=[D(4, 8, [6])]),
-        dict(intro="Draw an X for each marker.", point="6: 2, 7: 1, 8: 3.",
+        dict(intro="Draw an X for each marker.", point="6 markers, 6 Xs: 6: 2, 7: 1, 8: 3. The same length stacks up.",
              steps=["1. Read a length.", "2. Cross it out.", "3. Draw an X.", "4. Count: 6 Xs."],
              tell="“6 markers, so 6 Xs.”", ell="Frame: “I draw an X above ___.”",
              tier2="Counters first.", watch="Missing a length. Response: “Cross out each one as you draw.”", tools=[D(5, 9, [6, 7, 8])]),
-        dict(intro="Find the length with the most Xs.", point="4 inches has 4 Xs.",
+        dict(intro="Find the length with the most Xs.", point="The tallest stack has the most objects: 4 inches has 4 Xs.",
              steps=["1. Find the tallest stack.", "2. Read its number."],
              tell="“Write the length, not the count.”", ell="Frame: “___ inches has the most Xs.”",
              tier2="Write the count under each stack.", watch="Writing 4 Xs as “4 objects”. Response: “Which length?”", tools=[D(2, 6, [4])]),
-        dict(intro="Draw an X for each pencil in the table.", point="5: 2, 6: 1, 7: 1.",
+        dict(intro="Draw an X for each pencil in the table.", point="4 rows in the table, 4 Xs: 5: 2, 6: 1, 7: 1.",
              steps=["1. Read a row.", "2. Draw an X above that length.", "3. Tick the row."],
              tell="“4 children, so 4 Xs.”", ell="Frame: “___ is ___ inches.”",
              tier2="Tick each row.", watch="Skipping Fatima. Response: “Tick each row after the X.”", tools=[D(4, 8, [5, 6, 7])]),
-        dict(intro="Compare two stacks.", point="7 has 3, 5 has 1: 2 more.",
+        dict(intro="Compare two stacks.", point="Each X is one pencil. 7 has 3, 5 has 1. The difference is 3 − 1 = 2 more.",
              steps=["1. Count above 7: 3.", "2. Count above 5: 1.", "3. Subtract: 3 − 1."],
              tell="“How many more means the difference.”", ell="Frame: “___ more pencils are 7 inches.”",
              tier2="Line up counters for each stack.", watch="Writing 3. Response: “More than the 5s: subtract.”",
@@ -201,10 +201,10 @@ finish(L, {
              reveals="Reads a line plot with “longer than”."),
     ],
     "exit": [
-        dict(intro="Draw an X for each brush.", point="3: 1, 4: 1, 5: 3.",
+        dict(intro="Draw an X for each brush.", point="5 brushes, 5 Xs: 3: 1, 4: 1, 5: 3.",
              ell="Read the list aloud.", tier2="Allow counters first.",
              watch="One X for all the 5s. Response: “Each brush gets an X.”", reveals="Makes a line plot.", tools=[D(2, 6, [3, 4, 5])]),
-        dict(intro="Count the spoons that are 7 inches.", point="2 Xs above 7.",
+        dict(intro="Count the spoons that are 7 inches.", point="Each X is one spoon: 2 Xs above 7 means 2 spoons are 7 inches.",
              ell="Frame: “___ spoons are 7 inches long.”", tier2="Cover the other stacks.",
              watch="Writing 7. Response: “Count the Xs.”", reveals="Reads a line plot.", tools=[D(5, 9, [7])]),
     ],

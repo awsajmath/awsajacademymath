@@ -48,7 +48,7 @@ L = dict(
         stem=STEM,
     ),
     ido=[
-        dict(prompt="Ron has 5 coins. 4 are out. Find how many are under the cup.", svg=cup(4, "coin"),
+        dict(prompt="5 coins. 4 are out. Find the coins under the cup.", svg=cup(4, "coin"),
              work=miss(4, None, 5), a="1 coin. 4 + 1 = 5",
              notes="DO: Show 5 real coins. Hide some under a cup. SAY: 'The whole is 5. I can see 4. 4 is a part.' "
                    "THINK ALOUD: 'What goes with 4 to make 5? 1.' Lift the cup to check. "
@@ -79,7 +79,7 @@ L = dict(
                    "Draw a part-whole model: 6 on top, 4 in one part. 'The bond to 6 for 4 is 2.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Mo has 8 marbles. 5 are out. Find how many are in the cup.", svg=cup(5, "marble"),
+        dict(stars=1, prompt="8 marbles. 5 are out. Find the marbles in the cup.", svg=cup(5, "marble"),
              work=miss(None, 5, 8), a="3 marbles. 3 + 5 = 8"),
         dict(stars=1, prompt="The whole is 6. One part is 3. Find the other part.", svg=pw(6, [3, None], r=46, fs=38),
              work=miss(3, None, 6), a="3. 3 + 3 = 6"),
@@ -250,3 +250,10 @@ L["student_intro"] = "In this lesson we will find the other part when we know th
 
 from defs._yb01 import wide3 as _wide3
 _wide3(L)
+
+# K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
+from defs._kcap import pics_only as _pics_only
+_pics_only(L)
+from defs._kcap import remove as _remove
+_remove(L, "wedo", [2])           # 9 apples: same idea as wedo 1 (2 wear glasses)
+_remove(L, "youdo", [1, 2, 5])    # whole 6 / 3, whole 7 / 6, whole 10 / 5: same type as the ★★ problems kept

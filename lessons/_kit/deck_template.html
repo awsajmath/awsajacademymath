@@ -161,7 +161,7 @@ function show(i) {
   const a = slides[cur].querySelector('.answer');
   const ab = document.getElementById('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
   if (a) a.hidden = true;
-  document.getElementById('notes').textContent = NOTES[cur] || '';
+  document.getElementById('notes').innerHTML = NOTES[cur] || '';
   redraw(); renderPieces();
 }
 

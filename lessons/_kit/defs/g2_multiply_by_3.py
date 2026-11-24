@@ -7,7 +7,7 @@ from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._yb03 import W, eq, calc, picks, upgrade, pv3, shown
 
 
-def sentence(per):
+def sent(per):
     return frame(f'{BOX} groups of {per}') + frame(f'{BOX} × {per} = {BOX}')
 from defs._g2_mult import (cols_array, groups, array, jumps, bar, track4, draw_box, label, roomy, pw, vis, frame, add_frame, sentence, BLUE, RED, GRN, YEL)
 
@@ -30,7 +30,7 @@ L = dict(
     warm_domains=["Subtract", "Place value", "Money", "Time"],
     prereq=[
         dict(q='Count in 3s.' + eq("6, 9, {B}"), a="12", slide="Count in 3s: 6, 9, ___"),
-        dict(q=f'How many groups?<div class="vis">{groups(4, 3, r=8)}</div><p class="big">{SBOX} groups of 3</p>', a="4", slide="How many groups of 3?"),
+        dict(q=f'Count the groups of 3.<div class="vis">{groups(4, 3, r=8)}</div>' + eq("{B}"), a="4", slide="How many groups of 3?"),
         dict(q='Find the total.' + eq("3 + 3 + 3 = {B}"), a="9", slide="Find the total. 3 + 3 + 3 = ___", calc=False),
     ],
     intro=dict(
@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="8 boxes. 3 counters in each box. How many counters?", svg=groups(8, 3, r=9, per_row=4, shape="box", color=GRN),
-             work=sentence(3), a="8 groups of 3. 8 × 3 = 24",
+             work=sent(3), a="8 groups of 3. 8 × 3 = 24",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together, touching each box: 3, 6 … 24. Partners say: 'There are 8 equal groups of 3. 8 × 3 = 24.'"),
         dict(prompt="Write two multiplication sentences for the array.", svg=array(5, 3, r=11, gap=30),
              work=mult() + mult(), a="5 × 3 = 15, 3 × 5 = 15",
@@ -63,7 +63,7 @@ L = dict(
              notes="Cover the yellow column. SAY: '5 columns of 3 is 15.' Uncover it: 'One more group of 3. 15 + 3 = 18.' ASK: 'Is 6 groups of 3 6 more than 5 groups of 3?' (No, 3 more.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg=groups(2, 3, r=11, color=YEL), work=sentence(3), a="2 groups of 3. 2 × 3 = 6"),
+        dict(stars=1, prompt="Complete.", svg=groups(2, 3, r=11, color=YEL), work=sent(3), a="2 groups of 3. 2 × 3 = 6"),
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", svg=track4(["3", "6", "", "12", "", "", "21", ""], per_row=4),
              work="", a="9, 15, 18, 24"),
         dict(stars=1, prompt="Write the addition and the multiplication.", svg=groups(3, 3, r=11, color=RED),

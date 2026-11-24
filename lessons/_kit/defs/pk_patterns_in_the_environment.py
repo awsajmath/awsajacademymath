@@ -2,7 +2,7 @@
 Sources: the teaching slides (What pattern can you see? What do you notice about the pattern? on stripes, hearts,
 a swirl, spots, rainbows and dots; design your own wrapping paper), the step page (notes and guidance, key questions,
 sentence stems "This is a ___ pattern." "___ will come next in the pattern."; adult-led learning: wrapping paper,
-fabrics from different cultures, natural objects outside, a pattern round a hoop or a paper plate) and its Guide D
+fabrics from different cultures, natural objects outside, a pattern around a hoop or a paper plate) and its Guide D
 teaching guide. Qatar context: floor tiles at school and an Al Sadu woven band. All pictures are redrawn."""
 from defs._pk_a import frame, side, stack, caption, one
 from defs._g1_shapes import solid
@@ -52,9 +52,9 @@ L = dict(
              a="red, black, white (then it repeats)",
              notes="SAY: 'This is Al Sadu weaving.' Children point and say: 'red, black, white, red, black, white.' A child loops one red, black, white part with a finger. "
                    "ASK: 'Where else do we see patterns?' (rugs, clothes, the classroom)"),
-        dict(prompt="Continue the pattern round the plate.", svg=ringplate([RED, YEL], 10, blanks=4, R=130, bs=46),
+        dict(prompt="Continue the pattern around the plate.", svg=ringplate([RED, YEL], 10, blanks=4, R=130, bs=46),
              a="red, yellow, red, yellow",
-             notes="Children put red and yellow counters round a paper plate. ASK: 'What comes next?' Go all the way round. "
+             notes="Children put red and yellow counters around a paper plate. ASK: 'What comes next?' Go all the way around. "
                    "ASK: 'Does it fit? Is the last one next to the first one right?' (yellow next to red: yes)"),
         dict(prompt="Make wrapping paper. What comes next?", svg=band([("star", YEL), ("heart", PNK)], 4, s=80, blanks=4),
              a="star, heart, star, heart",
@@ -68,7 +68,7 @@ L = dict(
              a="the yellow stripe (on the left)"),
         dict(stars=2, prompt="Color the tiles. Continue the pattern.", svg=tiles2([RED, GRN], per=4, rows=3, s=90, blanks=3, write=True),
              a="green, red, green"),
-        dict(stars=3, prompt="Color the beads. Continue the pattern round the plate.", svg=ringplate([BLU, BLU, YEL], 9, blanks=3, R=120, bs=48, write=True),
+        dict(stars=3, prompt="Color the beads. Continue the pattern around the plate.", svg=ringplate([BLU, BLU, YEL], 9, blanks=3, R=120, bs=48, write=True),
              a="blue, blue, yellow"),
     ],
     exit=[
@@ -99,7 +99,7 @@ L["guide"] = gdict(
     routine="Find it, point to it, say it, make it.",
     ido=["Scarf: point to each stripe, say red, white.", "Trace the part that repeats.", "Hearts and stars or busy dots: “Does it repeat?”"],
     ido_watch=("Calls any busy picture a pattern", "“Find the part that repeats. Is there one?”"),
-    wedo="Floor tiles (what comes next), an Al Sadu woven band (find the part that repeats), counters round a paper plate, wrapping paper with stars and hearts.",
+    wedo="Floor tiles (what comes next), an Al Sadu woven band (find the part that repeats), counters around a paper plate, wrapping paper with stars and hearts.",
     wedo_watch=("Names colors but not the order", "“Say it in order: red, black, white. Again.”"),
     youdo="Read each prompt aloud. Children point and say the pattern before they circle or color. Crayons in the colors on the page.",
     skip="Protect: circle the pattern and say what comes next. Leave the plate (★★★) until the strip patterns are secure.",
@@ -107,7 +107,7 @@ L["guide"] = gdict(
     showcall="Show one repeating fabric and one busy fabric. “Which one is a pattern? How do you know?”",
     stems=["“This is a ___ pattern.”", "“___ comes next.”", "“This part repeats.”"],
     support="Give a short strip (red, yellow) to copy along the plate before free design.",
-    resources="WRM Reception Spring Block 6 Step 7 slides and adult-led ideas (wrapping paper, fabrics, natural objects, a pattern round a plate). Materials: fabric and wrapping paper samples, paper plates, counters, beads, crayons, printing objects.",
+    resources="WRM Reception Spring Block 6 Step 7 slides and adult-led ideas (wrapping paper, fabrics, natural objects, a pattern around a plate). Materials: fabric and wrapping paper samples, paper plates, counters, beads, crayons, printing objects.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; roll a real ball and a real box.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: pattern, repeat, notice.", point="A pattern has a part that repeats.",
@@ -155,10 +155,10 @@ attach(L,
             point="Find the part that repeats: red, black, white. Then it starts again.", say="“Which part repeats?”", student="“Red, black, white repeats.”",
             ell="Frame: “This part repeats.”", tier2="Color-match: put a red, black and white counter on the first 3.",
             watch="Looping only red and black. Response: “Say it again. What comes after black?”"),
-        _gd(intro="In this problem we continue a pattern round a plate.",
-            steps=["Say the beads: red, yellow.", "Put the next counter in each gap.", "Go all the way round.", "Check: does it fit?"],
+        _gd(intro="In this problem we continue a pattern around a plate.",
+            steps=["Say the beads: red, yellow.", "Put the next counter in each gap.", "Go all the way around.", "Check: does it fit?"],
             tools=[{"k": "counters", "n": 6, "color": "red"}, {"k": "patternmaker"}],
-            point="A pattern can go round a circle. The same part repeats all the way round.", say="“Does your pattern fit?”", student="“Red, yellow, red, yellow.”",
+            point="A pattern can go around a circle. The same part repeats all the way around.", say="“Does your pattern fit?”", student="“Red, yellow, red, yellow.”",
             ell="Say each color as you place it.", tier2="Use a real paper plate and 2 colors of counters.",
             watch="Two reds side by side. Response: “Say it from the start. What comes after red?”"),
         _gd(intro="In this problem we make wrapping paper with a pattern.",
@@ -184,12 +184,12 @@ attach(L,
             tools=[{"k": "patternmaker"}],
             point="★★ The pattern keeps going on the next row. It does not start again.", ell="Say each color, then color it.", tier2="Put red and green counters on the tiles first.",
             tell="“Say it, then color it.”", watch="Starting again with red. Response: “What came before the gap?”"),
-        _gd(intro="In this problem we continue a pattern round the plate.",
+        _gd(intro="In this problem we continue a pattern around the plate.",
             steps=["Say the beads: blue, blue, yellow.", "Say the next 3 beads.", "Color them.", "Check the end and the start."],
             tools=[{"k": "patternmaker"}, {"k": "counters", "n": 6, "color": "red"}],
-            point="★★★ The part that repeats is blue, blue, yellow. Say it as you go round.", ell="Frame: “Blue, blue, yellow repeats.”", tier2="Use real counters on a paper plate.",
+            point="★★★ The part that repeats is blue, blue, yellow. Say it as you go around.", ell="Frame: “Blue, blue, yellow repeats.”", tier2="Use real counters on a paper plate.",
             tell="“2 blues, then 1 yellow.”", watch="Blue, yellow, blue. Response: “How many blues before yellow?”",
-            reveals="Keeps an ABB unit going round a shape. Skip if overloaded."),
+            reveals="Keeps an ABB unit going around a shape. Skip if overloaded."),
     ],
     exit=[
         _gd(intro="In this problem we find a pattern and say it.",

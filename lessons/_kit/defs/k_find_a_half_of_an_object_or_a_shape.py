@@ -46,8 +46,8 @@ L = dict(
     warm_domains=["Add", "Length", "Counting", "Compare"],
     warm4=W4, warm=WARM,
     prereq=[
-        dict(q=f'Is the circle cut in half?{vis(one("circle", size=120, cut=(V, 0), fill="#fff0a8"))}{YN}', a="Yes", slide="Is the circle cut in half?"),
-        dict(q=f'Are the 2 parts equal?{vis(one("rect", size=140, cut=(V, 0.8), fill="#cdeac0"))}{YN}', a="No", slide="Are the 2 parts equal?"),
+        dict(q=f'Circle Yes or No. Is the circle cut in half?{vis(one("circle", size=120, cut=(V, 0), fill="#fff0a8"))}{YN}', a="Yes", slide="Is the circle cut in half?"),
+        dict(q=f'Circle Yes or No. Are the 2 parts equal?{vis(one("rect", size=140, cut=(V, 0.8), fill="#cdeac0"))}{YN}', a="No", slide="Are the 2 parts equal?"),
         dict(q=f'Circle the square that shows a half.{vis(row([dict(shape="square", cut=(H, 0.5), shade=1), dict(shape="square", cut=(H, 0), shade=1)], size=90, gap=34))}',
              a="B", slide="Circle the square that shows a half."),
     ],
@@ -81,12 +81,12 @@ L = dict(
         dict(stars=2, prompt="Draw a line to split the shape in half.", svg=one("heart", size=170, fill="#f9cfe0", write=True), a="a line from the top dip straight down to the point"),
         dict(stars=2, prompt="Draw the other half of the shape.", svg=other(HOUSE_H, 8, 7, 4), a="a matching half on the right"),
         dict(stars=3, prompt="Show a half in 3 different ways.", svg=three("square", size=110), a="for example: up and down, across, corner to corner"),
-        dict(stars=3, prompt="Max says: “I split the rectangle in half.” True or false?", svg=one("rect", size=180, cut=(V, -0.9), fill="#ddd0f0"), work=TF + EQ,
+        dict(stars=3, prompt="Max says: “I split the rectangle in half.” Circle True or False. Circle equal or not equal.", svg=one("rect", size=180, cut=(V, -0.9), fill="#ddd0f0"), work=TF + EQ,
              a="False. The parts are not equal."),
     ],
     exit=[
         dict(wide=True, prompt="Draw a line to split the rectangle in half.", svg=one("rect", size=200, fill="#cfe3f7", write=True), a="a line through the middle"),
-        dict(wide=True, prompt="Is the shape split in half?", svg=one("square", size=140, cut=(H, 0.5), fill="#cdeac0"), work=YN + EQ, a="No. The parts are not equal."),
+        dict(wide=True, prompt="Is the shape split in half? Circle Yes or No. Circle equal or not equal.", svg=one("square", size=140, cut=(H, 0.5), fill="#cdeac0"), work=YN + EQ, a="No. The parts are not equal."),
     ],
 )
 L["student_intro"] = "In this lesson we will split a whole into 2 equal parts. Each part is a half."

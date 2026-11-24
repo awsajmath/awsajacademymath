@@ -113,10 +113,10 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; show a real empty plate; hold a real bun and a brick; run a finger round each shape and count the sides.")
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; show a real empty plate; hold a real bun and a brick; run a finger around each shape and count the sides.")
 L["learn_guide"] = _gd(intro="In this lesson we will fill a jug and count how many things fit.",
                        point="Capacity is how much a container holds. Fill to the top and count.",
-                       ell="Pre-teach 3 words: full (hand flat at the top of the jug), capacity (hands round the jug: “how much it holds”), more (arms wide).",
+                       ell="Pre-teach 3 words: full (hand flat at the top of the jug), capacity (hands around the jug: “how much it holds”), more (arms wide).",
                        student="“The jug holds ___ stones.” Rehearse: choral, partner, on your own.",
                        tier2="Real jug and stones on the carpet. Leave the full jug where all can see it.")
 attach(L,

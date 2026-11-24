@@ -247,10 +247,11 @@
   {
    "id": "G1_Recognise_tens_and_ones",
    "grade": "G1",
-   "title": "Recognise tens and ones",
+   "title": "Recognize tens and ones",
    "path": "lessons/g1-recognise-tens-and-ones/",
    "sheet": "lessons/g1-recognise-tens-and-ones/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-recognise-tens-and-ones/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
    "ccss": "1.NBT.B.2"
   },
@@ -1909,6 +1910,17 @@
    "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
+   "id": "PK_Bonds_to_10_2_parts",
+   "grade": "PK",
+   "title": "Bonds to 10 (2 parts)",
+   "path": "lessons/pk-bonds-to-10-2-parts/",
+   "sheet": "lessons/pk-bonds-to-10-2-parts/sheet.pdf",
+   "extra": "lessons/pk-bonds-to-10-2-parts/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 8",
+   "ccss": "K.OA.A.3, K.OA.A.4"
+  },
+  {
    "id": "PK_Build_numbers_beyond_10_10_13",
    "grade": "PK",
    "title": "Build numbers beyond 10 (10 -13)",
@@ -1929,6 +1941,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 1 · Step 3",
    "ccss": "K.CC.B.5, K.NBT.A.1"
+  },
+  {
+   "id": "PK_Combine_2_groups",
+   "grade": "PK",
+   "title": "Combine 2 groups",
+   "path": "lessons/pk-combine-2-groups/",
+   "sheet": "lessons/pk-combine-2-groups/sheet.pdf",
+   "extra": "lessons/pk-combine-2-groups/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 9",
+   "ccss": "K.OA.A.1, K.OA.A.2"
   },
   {
    "id": "PK_Combine_shapes_with_4_sides",
@@ -2104,6 +2127,17 @@
    "extra": "lessons/pk-composition-of-6-7-and-8/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 3 · Step 5",
+   "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "PK_Composition_to_10",
+   "grade": "PK",
+   "title": "Composition to 10",
+   "path": "lessons/pk-composition-to-10/",
+   "sheet": "lessons/pk-composition-to-10/sheet.pdf",
+   "extra": "lessons/pk-composition-to-10/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 7",
    "ccss": "K.OA.A.3"
   },
   {
@@ -2301,6 +2335,17 @@
    "extra": "lessons/pk-double-to-8-make-a-double/extra.pdf",
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 3 · Step 8",
+   "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "PK_Doubles_to_10_find_a_double",
+   "grade": "PK",
+   "title": "Doubles to 10 (find a double)",
+   "path": "lessons/pk-doubles-to-10-find-a-double/",
+   "sheet": "lessons/pk-doubles-to-10-find-a-double/sheet.pdf",
+   "extra": "lessons/pk-doubles-to-10-find-a-double/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 11",
    "ccss": "K.OA.A.1"
   },
   {

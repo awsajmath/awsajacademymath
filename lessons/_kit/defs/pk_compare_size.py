@@ -66,10 +66,10 @@ L = dict(
         dict(prompt="Which spoon is for the big bear?", svg=stack(two_items("spoon", 50, 120, gap=80), bears(), gap=20),
              a="the big spoon (right)",
              notes="ASK: 'Which spoon is bigger?' A child gives it to the big bear. SAY: 'The big spoon is bigger than the small spoon.'"),
-        dict(prompt="Which tower is taller?", svg=side(tower(6, 44, RED), tower(3, 44, BLU), gap=80),
+        dict(prompt="Which tower is taller?", svg=side(tower(6, 44, RED), tower(3, 44, BLU), gap=80, valign="bottom"),
              a="the red tower is taller; the blue tower is shorter",
              notes="Build two cube towers. Stand them side by side on the table. ASK: 'Which tower is taller?' SAY: 'The red tower is taller than the blue tower.'"),
-        dict(prompt="Which ribbon is longer?", svg=stack(ribbon(380, RED), ribbon(180, BLU), gap=30),
+        dict(prompt="Which ribbon is longer?", svg=stack(ribbon(380, RED), side(ribbon(180, BLU), svg._svg(200, 34, ""), gap=0), gap=30),
              a="the red ribbon is longer",
              notes="Lay two ribbons on the floor, ends lined up. ASK: 'Which ribbon is longer?' SAY: 'Line up the ends. The red ribbon is longer.' "
                    "Children find a partner with a longer or shorter ribbon."),

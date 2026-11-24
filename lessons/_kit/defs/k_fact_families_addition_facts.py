@@ -232,3 +232,7 @@ L["student_intro"] = "In this lesson we will write 4 addition facts for 2 parts 
 
 from defs._yb01 import wide3 as _wide3
 _wide3(L)
+
+# K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
+from defs._kcap import pics_only as _pics_only, remove as _remove
+_pics_only(L)

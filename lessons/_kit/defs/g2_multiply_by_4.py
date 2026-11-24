@@ -8,7 +8,7 @@ from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._yb03 import W, eq, eqs, calc, picks, upgrade, pv3, shown, poly
 
 
-def sentence(per):
+def sent(per):
     return frame(f'{BOX} groups of {per}') + frame(f'{BOX} × {per} = {BOX}')
 from defs._g2_mult import (cols_array, groups, array, jumps, bar, chain, label, roomy, pw, vis, frame, add_frame, sentence,
                            BLUE, RED, GRN, YEL)
@@ -35,7 +35,7 @@ L = dict(
     prereq=[
         dict(q='Count in 4s.' + eq("8, 12, {B}"), a="16", slide="Count in 4s: 8, 12, ___"),
         dict(q=f'<p class="big">Double 6 = {SBOX}</p>', a="12", slide="Double 6 = ___"),
-        dict(q=f'How many groups of 4?<div class="vis">{groups(3, 4, r=8)}</div><p class="big">{SBOX} groups</p>', a="3", slide="How many groups of 4?"),
+        dict(q=f'Count the groups of 4.<div class="vis">{groups(3, 4, r=8)}</div>' + eq("{B}"), a="3", slide="How many groups of 4?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("repeated addition", "add the same number again"), ("double", "2 times as many")],
@@ -44,25 +44,25 @@ L = dict(
         stem="___ groups of 4 = ___ × 4 = ___.",
     ),
     ido=[
-        dict(prompt="How many counters?", svg=roomy(groups(8, 4, r=10, per_row=4, shape="box", color=RED)),
-             work=sentence(4), a="8 groups of 4. 8 × 4 = 32",
+        dict(prompt="How many counters?", svg=groups(8, 4, r=8, per_row=8, shape="box", color=RED),
+             work=frame(f'{BOX} × 4 = {BOX}'), a="8 groups of 4. 8 × 4 = 32",
              notes="DO: Touch each box. ASK: 'How many boxes? How many in each box?' SAY: 'There are 8 equal groups of 4.' Count in 4s: 4, 8, 12 … 32. SAY: '8 groups of 4. 8 × 4 = 32.' ASK: 'Is the answer 8?' (No, 8 is the number of groups.)"),
-        dict(prompt="Double, then double again: 7 × 4.", svg=roomy(dd(7, blank=False)),
-             work=frame(f'7 × 2 = {BOX}') + frame(f'7 × 4 = {BOX}'), a="7 × 2 = 14, so 7 × 4 = 28",
+        dict(prompt="Double, then double again: 7 × 4.", svg=roomy(chain([7, 14, 28], ["double", "double"], w=96, h=96)),
+             work=frame(f'7 × 2 = {BOX}' + '&nbsp;' * 6 + f'7 × 4 = {BOX}'), a="7 × 2 = 14, so 7 × 4 = 28",
              notes="SAY: '4 is double 2. So to multiply by 4, double, then double again.' Point: 'Double 7 is 14. That is 7 × 2. Double 14 is 28. That is 7 × 4.' ASK: 'Why double twice?' (2 × 2 = 4)."),
     ],
     wedo=[
         dict(prompt="Count in 4s on the number line.", wide=True, svg=jumps(4, 5, blanks={3, 4, 5}, unit=80),
              work=frame(f'5 × 4 = {BOX}'), a="12, 16, 20. 5 × 4 = 20",
              notes="Jump together with your finger: '+4, +4.' Students write each number. ASK: 'How many jumps of 4 to get to 20?' (5, so 5 × 4 = 20.)"),
-        dict(prompt="Write two multiplication sentences for the array.", svg=array(4, 10, r=10, gap=27, color=BLUE),
+        dict(prompt="Write two multiplication sentences for the array.", svg=array(4, 10, r=9, gap=24, color=BLUE),
              work=mult() + mult(), a="4 × 10 = 40, 10 × 4 = 40",
              notes="Point along the rows: '4 rows of 10: 4 × 10.' Then down the columns: '10 columns of 4: 10 × 4.' ASK: 'Same counters? Same total?' (Yes, 40.)"),
-        dict(prompt="Dora sells 9 cards. Each card is 4 dirhams. Find how much money Dora gets.", svg=roomy(bar(4, 9, None, w=330)),
-             work=frame(f'9 × 4 = {BOX}') + frame(f'{BOX} dirhams'), a="9 × 4 = 36. 36 dirhams",
+        dict(prompt="Dora sells 9 cards. Each card is 4 dirhams. Find how much money Dora gets.", svg=bar(4, 9, None, w=330),
+             work=frame(f'9 × 4 = {BOX}' + '&nbsp;' * 6 + f'{BOX} dirhams'), a="9 × 4 = 36. 36 dirhams",
              notes="ASK: 'How many parts? How much in each part?' Count in 4s along the bar together. Partners say: '9 groups of 4 is 36.'"),
         dict(prompt="Pencils come in sets of 4. There are 29 children. The teacher has 8 sets. Are there enough pencils?",
-             svg=label(groups(8, 4, r=9, per_row=8, shape="box", color=YEL), "8 sets of 4 pencils", 22),
+             svg=label(groups(8, 4, r=9, per_row=4, shape="box", color=YEL), "8 sets of 4 pencils", 22),
              work=frame(f'8 × 4 = {BOX}') + yes_no(), a="8 × 4 = 32. Yes, 32 is more than 29",
              notes="ASK: 'What do we need to find?' (how many pencils). Double, double: 8, 16, 32. ASK: 'Is 32 more than 29?' Cold call for the stem."),
     ],

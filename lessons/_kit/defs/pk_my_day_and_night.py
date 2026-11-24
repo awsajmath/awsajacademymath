@@ -44,7 +44,7 @@ L = dict(
              a="Day: school, breakfast, playing. Night: pajamas, bed, brushing teeth.",
              notes="Give out picture cards. A child names the card and puts it under the sun or the moon. ASK: 'Do we do this in the day or at night? Why?' "
                    "Frame: 'In the day, I ___.' / 'At night, I ___.' Accept brushing teeth in both and talk about it."),
-        dict(prompt="Order: first, then.", svg=side(caption(act("wake", False, 170), "first"), arrow(), caption(act("school", False, 170), "then"), gap=24),
+        dict(prompt="Order the cards: first, then.", svg=side(caption(act("wake", False, 170), "first"), arrow(), caption(act("school", False, 170), "then"), gap=24),
              a="First I wake up, then I go to school.",
              notes="Show 2 cards. ASK: 'What do we do first?' A child puts 'wake up' first. SAY: 'First I wake up. Then I go to school.' "
                    "Repeat with 'pajamas, then bed'. Use the class visual timetable: 'What do we do next?'"),
@@ -64,7 +64,7 @@ L = dict(
              a="a night picture (sleeping, pajamas, a story)"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the pictures we see at night.", svg=opts(act("pjs", sky=False, s=140), act("school", sky=False, s=140), act("bed", sky=False, s=140), act("bowl", sky=False, s=140), gap=24, write=True), work="",
+        dict(wide=True, prompt="Circle what we do at night.", svg=opts(act("pjs", sky=False, s=140), act("school", sky=False, s=140), act("bed", sky=False, s=140), act("bowl", sky=False, s=140), gap=24, write=True), work="",
              a="the pajamas and the bed; then: “First I wake up, then I go to school.”"),
     ],
 )

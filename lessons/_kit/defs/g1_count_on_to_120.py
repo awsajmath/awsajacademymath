@@ -35,7 +35,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([97, 98, 99, None], cell=50, h=48, fs=23)}</div>', a="100", slide="97, 98, 99, ___"),
-        dict(q=f'<p>Write the number <b>after</b> 59.</p><p class="big">59, {SBOX}</p>', a="60", slide="Write the number after 59: 59, ___"),
+        dict(q=f'<p>Count on.</p><div class="vis">{trk([58, 59, None], cell=56, h=48, fs=23)}</div>', a="60", slide="Count on: 58, 59, ___"),
         dict(q=f'<p class="big">10 tens = {SBOX}</p>', a="100", slide="10 tens = ___"),
     ],
     intro=dict(
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=1, prompt="Count on to 120.", svg=trk([115, 116, None, None, None, None], **T), a="117, 118, 119, 120"),
         dict(stars=1, wide=True, prompt="Write the number.", work=eqs("one hundred twelve: {B}", "one hundred twenty: {B}", "one hundred five: {B}"), a="112 · 120 · 105"),
         dict(stars=2, prompt="Count back.", svg=trk([120, 119, None, None, None], **T), a="118, 117, 116"),
-        dict(stars=2, prompt="Count the straws. Write the number.", svg=bundles(10, loose=6, s=0.8, per=5), work=eqs("{S} tens and {S} ones.", "The number is {B}."), a="10 tens and 6 ones. 106."),
+        dict(stars=2, wide=True, prompt="Count the straws. Write the number.", svg=bundles(10, loose=6, s=0.8, per=5), work=eqs("{S} tens and {S} ones.", "The number is {B}."), a="10 tens and 6 ones. 106."),
         dict(stars=2, prompt="Fill in the 120 chart.", svg=hwin(96, rows=3, cols=5, blanks=(98, 100, 107, 109, 118, 120), cell=58, fs=24),
              a="98, 100 · 107, 109 · 118, 120"),
         dict(stars=3, prompt="Tiny counts: “108, 109, 200.” Write the number after 109.", svg=trk([108, 109, 200], **T), work=eq("After 109 comes {B}."),
