@@ -64,15 +64,15 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the double.", svg=_w(stack(domino(2, 2, s=90), domino(1, 3, s=90), gap=30)), a="the top domino (2 and 2)"),
-        dict(stars=1, prompt="Double or not double? Circle.", svg=_w(stack(_pair(grid_of("strawberry", 2, per=2, s=56), grid_of("strawberry", 2, per=2, s=56), gap=30), _yn(80), gap=24)),
+        dict(stars=1, prompt="Double or not double? Circle.", svg=_w(stack(F(grid_of("strawberry", 2, per=2, s=70), pad=10), F(grid_of("strawberry", 2, per=2, s=70), pad=10), _yn(80), gap=20)),
              a="double (thumb up): 2 and 2"),
         dict(stars=2, prompt="Circle the double.", svg=_w(stack(_pair(die(4, s=80), die(3, s=80)), _pair(die(4, s=80), die(4, s=80)), gap=22)), a="the bottom pair (4 and 4)"),
-        dict(stars=3, prompt="Count. Circle the number. Double 3 is ___.", svg=_w(side(_pair(grid_of("apple", 3, per=2, s=48), grid_of("apple", 3, per=2, s=48), gap=30),
-                                                                                       stack(*[numcard(n, w=56, h=62, fs=44) for n in (5, 6, 7)], gap=10), gap=40)),
+        dict(stars=3, prompt="Count. Circle the number. Double 3 is ___.", svg=_w(stack(F(grid_of("apple", 3, per=3, s=60), pad=10), F(grid_of("apple", 3, per=3, s=60), pad=10),
+                                                                                       side(*[numcard(n, w=56, h=62, fs=44) for n in (5, 6, 7)], gap=14), gap=30)),
              a="6"),
     ],
     exit=[
-        dict(wide=True, prompt="Point to the double. Then: double 4 is ___?", svg=side(domino(3, 3, s=110), domino(2, 4, s=110), gap=60), work="",
+        dict(wide=True, prompt="Point to the double.", svg=side(domino(3, 3, s=110), domino(2, 4, s=110), gap=60), work="",
              a="the 3 and 3 domino; double 4 is 8 (two hands of 4)"),
     ],
 )
@@ -190,7 +190,7 @@ attach(L,
     exit=[
         _gd(intro="In this problem we point to the double.", steps=["Count each domino.", "Point to 3 and 3.", "Show two hands of 4.", "Say: “Double 4 is 8.”"],
             tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}],
-            point="Recognise a double (the same again) and say the double sentence to 8.", reveals="Points to 3 and 3; says “Double 4 is 8.” Note who picks 2 and 4.",
+            point="Recognize a double (the same again) and say the double sentence to 8.", reveals="Points to 3 and 3; says “Double 4 is 8.” Note who picks 2 and 4.",
             ell="Frame: “Double ___ is ___.”", tier2="Allow counting with a finger.",
             watch="Pointing to 2 and 4 (also 6 dots). Note it; do not correct during the exit ticket."),
     ],

@@ -5,6 +5,7 @@ Tier 2 access notes use concrete building (real straws and play dough) and traci
 Pictures are our own: shapes built from sticks with clay balls at the corners, piles of sticks and balls, dot paper."""
 import svg
 from lessons import _gd
+from defs._k_w09 import trk
 from defs._cc_b1 import w4, sticks, kit, dotgrid, outline, fr, choices, vis, big, TRI, SQ, RECT, HEX, PENT
 
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
@@ -25,7 +26,7 @@ DOTS = {"k": "dots"}
 W4, WARM = w4([
     dict(q=big("4 + 1 = {B}"), a="5", slide="4 + 1 = ___", strand="Add", when="fluency", calc=True),
     dict(q=f'Circle the <b>longer</b> line.{vis(svg.two_lines(True))}', a="the top line", slide="Circle the longer line.", strand="Length", when="last month"),
-    dict(q=f'Count backwards.{big("20, 19, 18, {B}")}', a="17", slide="Count backwards: 20, 19, 18, ___", strand="Counting", when="last term"),
+    dict(q=f'Count backwards.{vis(trk([20, 19, 18, None], cell=56, h=56, fs=30))}', a="17", slide="Count backwards: 20, 19, 18, ___", strand="Counting", when="last term"),
     dict(q=f'Count. How many?{vis(svg.frames(1, 5, cell=20))}{big("{B}")}', a="15", slide="1 full ten frame and 5 more. How many?", strand="Place value", when="last term"),
 ])
 
@@ -73,13 +74,13 @@ L = dict(
         dict(stars=2, prompt="Draw over the dashed lines. Count the sides.", svg=dotgrid(6, 5, 38, dashed=[BOXT]), work=fr("{S} sides"), a="a rectangle · 4 sides"),
         dict(stars=2, prompt="Count the sides.", svg=sticks(PENT, 130), work=fr("{S} sides"), a="5 sticks (a pentagon)"),
         dict(stars=2, prompt="Draw a triangle. Use the dots.", svg=dotgrid(5, 4, 40), a="any triangle: 3 straight sides, 3 corners"),
-        dict(stars=3, prompt="Circle True or False. Tiny says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("A square needs {S} sticks."),
+        dict(stars=3, prompt="Circle True or False. Tiny says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("{S} sticks"),
              a="False. A square needs 4 sticks."),
-        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 5, 38), a="for example a rectangle 3 dots by 1 dot"),
+        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 1 dot"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(SQ, 120), work=fr("{S} sides") + choices(["triangle", "square"]), a="4 sticks · square"),
-        dict(wide=True, prompt="Draw a triangle. Use the dots.", svg=dotgrid(6, 3, 40), a="any triangle"),
+        dict(wide=True, prompt="Draw a rectangle. Use the dots.", svg=dotgrid(6, 3, 40), a="any rectangle: 2 long sides, 2 short sides"),
     ],
 )
 L["student_intro"] = "In this lesson we will build shapes with sticks and clay, and draw shapes on dot paper."
@@ -104,7 +105,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Calls a rectangle a square:</b> “Are all 4 sides the same?”</li><li><b>Counts a stick twice:</b> “Start at the red stick. Go around once.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep sticks and play dough on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count the sticks, finish a shape, draw over dashed lines. Leave Tiny and the “not a square” drawing until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li><li>Draws a triangle. Shows: draws a shape with 3 straight sides that meet.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 sticks, square. Shows: links sticks to sides and names the shape.</li><li>Draws a rectangle. Shows: draws 4 straight sides that meet.</li></ul>
 <h4>Show call</h4><p>Show a drawn triangle with a gap at one corner. “Is it a triangle? How do you know?” (Not yet: the sides must meet.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I used ___ sticks and ___ balls. I made a ___.”</p><h4>Support</h4><p>Real sticks or straws and play dough; dot paper; a shape card to copy.</p>""",
@@ -130,21 +131,21 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: side, corner and bu
                        tier2="Build with real sticks first. Then look at the picture. Then draw.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count the sticks in a shape.", steps=["Touch each stick: 1, 2, 3.", "Touch each ball: 1, 2, 3.", "Say: “I made a triangle.”", "Circle triangle."],
-        tools=[sh("tri")], point="Sticks are sides.", say="“Each stick is a side.”", student="“I used 3 sticks and 3 balls. I made a triangle.”", ell="Point to each stick as the class counts.",
+        tools=[sh("tri")], point="Sticks are sides: each straight stick is 1 side and each ball is where 2 sides meet, so 3 sticks make a 3-sided shape.", say="“Each stick is a side.”", student="“I used 3 sticks and 3 balls. I made a triangle.”", ell="Point to each stick as the class counts.",
         tier2="Build it with 3 real sticks.", watch="Writing 6 (sticks and balls). Response: “Count only the sticks.”"),
     _gd(intro="In this problem we finish a square.", steps=["Count the sticks: 3.", "A square has 4 sides.", "Draw the missing side, ball to ball."], tools=[sh("sq")],
-        point="A shape needs all its sides.", say="“What is missing?”", student="“A square has 4 sides.”", ell="Frame: “1 side is missing.”", tier2="Give the 4th real stick to place.",
+        point="A shape needs all its sides: a square is closed, so with 3 sticks there is a gap until the 4th side joins the corners.", say="“What is missing?”", student="“A square has 4 sides.”", ell="Frame: “1 side is missing.”", tier2="Give the 4th real stick to place.",
         watch="Drawing a curved line. Response: “A side is straight. Use a ruler edge.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we choose a shape to build.", steps=["Count the sticks: 4.", "Count the balls: 4.", "A square has 4 sides.", "Circle square."], tools=[sh("sq")],
-        point="Match sticks to a shape.", say="“How many sides does a square have?”", student="“4 sticks make a square.”", ell="Partners count together.",
+        point="Match sticks to a shape: the number of sticks is the number of sides, so 4 sticks can build a 4-sided shape.", say="“How many sides does a square have?”", student="“4 sticks make a square.”", ell="Partners count together.",
         tier2="Build with 4 real sticks.", watch="Circling triangle. Response: “A triangle has 3 sides. Here are 4 sticks.”"),
     _gd(intro="In this problem we build a rectangle.", steps=["Count the sticks: 4.", "Look: 2 long, 2 short.", "Circle rectangle."], tools=[sh("rect")],
-        point="A rectangle: 4 sides, 2 long and 2 short.", say="“Are all the sticks the same?”", student="“I used 4 sticks. I made a rectangle.”", ell="Gesture: long arms, short arms.",
+        point="A rectangle: 4 sides, 2 long and 2 short; the side lengths, not the number of sides, tell it from a square.", say="“Are all the sticks the same?”", student="“I used 4 sticks. I made a rectangle.”", ell="Gesture: long arms, short arms.",
         tier2="Use 2 long and 2 short real sticks.", watch="Saying square. Response: “Are all 4 sides the same?”"),
     _gd(intro="In this problem we draw a square on dot paper.", steps=["Start at a dot.", "Go 2 across.", "Go 2 down, 2 back, 2 up."], tools=[DOTS, sh("sq")],
-        point="Draw a square.", say="“Make the 4 sides the same.”", student="“My square has 4 sides.”", ell="Count the dots aloud: 1, 2.",
+        point="Draw a square: the dots let us count, so we can make all 4 sides the same length.", say="“Make the 4 sides the same.”", student="“My square has 4 sides.”", ell="Count the dots aloud: 1, 2.",
         tier2="Give dashed lines to draw over first.", watch="Sides of different lengths. Response: “Count the dots on each side.”"),
     _gd(intro="In this problem we count the sticks in a hexagon.", steps=["Start at the top stick.", "Touch each stick: 1 to 6.", "Write 6."], tools=[sh("hex")],
         point="More sides: a hexagon has 6.", say="“Go around once.”", student="“I used 6 sticks.”", ell="Teach “hexagon”: 6 sides.",
@@ -163,7 +164,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Count 5 sides.", tell="“Go around once.”", ell="Teach “pentagon”: 5 sides.", tier2="Mark the first stick with a counter.", watch="Writing 6. Response: “Stop when you get back to the start.”"),
     _gd(intro="In this problem we draw a triangle.", steps=["Choose 3 dots.", "Draw a straight line between each pair.", "Check: 3 sides, 3 corners."], tools=[DOTS, sh("tri")],
         point="★★ Draw a triangle.", tell="“3 straight sides. They must meet.”", ell="Frame: “My triangle has 3 sides.”", tier2="Give 3 dots circled to join.", watch="A gap at a corner. Response: “Join the sides at a dot.”"),
-    _gd(intro="In this problem Tiny says a square needs 3 sticks. Is Tiny right?", steps=["A square has 4 sides.", "Each side is 1 stick.", "Circle False. Write 4."], tools=[sh("sq")],
+    _gd(intro="In this problem Tiny says a square needs 3 sticks. Is Tiny right?", steps=["A square has 4 sides.", "Each side is 1 stick.", "Circle False.", "Write 4: a square needs 4 sticks."], tools=[sh("sq")],
         point="★★★ Sides of a square.", tell="“How many sides does a square have?”", ell="Frame: “Tiny is wrong. A square needs 4 sticks.”", tier2="Try it: build with 3 real sticks.",
         watch="Circling True. Response: “Count the sides of a square.”", reveals="Knows a square has 4 sides. Skip if overloaded."),
     _gd(intro="In this problem we draw 4 sides, not a square.", steps=["Draw 2 long sides.", "Draw 2 short sides.", "Check: 4 sides, not all the same."], tools=[DOTS, sh("rect")],
@@ -173,6 +174,6 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count the sticks and name the shape.", steps=["Count the sticks: 4.", "Circle square."], tools=[sh("sq")],
         point="Sticks are sides.", reveals="4, square.", ell="Read the prompt aloud.", tier2="Allow a counter on each stick.", watch="Writing 8 (sticks and balls). Note it for tomorrow."),
-    _gd(intro="In this problem we draw a triangle.", steps=["Choose 3 dots.", "Join them with straight lines."], tools=[DOTS],
-        point="Draw a triangle.", reveals="3 straight sides that meet.", ell="Read the prompt aloud.", tier2="Allow 3 circled dots.", watch="Gaps or curves. Note it for tomorrow."),
+    _gd(intro="In this problem we draw a rectangle.", steps=["Draw 2 long sides.", "Draw 2 short sides.", "Join them at the corners."], tools=[DOTS, sh("rect")],
+        point="Draw a rectangle: 4 straight sides that meet, 2 long and 2 short.", reveals="4 straight sides that meet at 4 corners.", ell="Read the prompt aloud.", tier2="Allow 4 circled dots.", watch="Gaps, curves or a square. Note it for tomorrow."),
 ]): p["guide"] = g

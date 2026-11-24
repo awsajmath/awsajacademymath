@@ -5,6 +5,7 @@ Sources: the CCSS standard; the site lists no EE for K.OA.A.5 and refers to M.EE
 objects beside each column sum, crossed out for take away."""
 import svg
 from lessons import _gd
+from defs._k_w09 import trk
 from defs._cc_b1 import w4, col, row, fr, frs, choices, vis, big, MINUS, YEL, RED, GRN, BLU
 
 M = MINUS
@@ -25,7 +26,7 @@ W4, WARM = w4([
          strand="Compare", when="last term"),
     dict(q=f'Count the dots.{vis(svg.dots(8, per_row=4, r=10, gap=28))}{big("{B}")}', a="8", slide="Count the dots. How many?",
          strand="Counting", when="fluency"),
-    dict(q=f'Count forwards.{big("47, 48, 49, {B}")}', a="50", slide="Count forwards: 47, 48, 49, ___",
+    dict(q=f'Count forwards.{vis(trk([47, 48, 49, None], cell=56, h=56, fs=30))}', a="50", slide="Count forwards: 47, 48, 49, ___",
          strand="Number order", when="last month"),
 ])
 
@@ -55,7 +56,7 @@ L = dict(
              notes="DO: Point to the 2 apples, then the 1 more. SAY: “2 add 1 is 3.” Point down the column: 2, add 1, the line, 3."),
         dict(prompt="Count. Write the answer.", svg=col(4, M, 1, pic=row("ball", 4, take=1, s=60, col=YEL)), a="3",
              notes="DO: Count 4 balls. Cross 1 out. Count the balls left: 3. SAY: “4 take away 1 is 3.” Write 3 under the line."),
-        dict(prompt="Write 1 + 3 in a column. Write the answer.", svg=svg.side_by_side(
+        dict(prompt="1 + 3 goes down in a column. Write the answer.", svg=svg.side_by_side(
             svg._svg(220, 80, '<text x="110" y="58" font-family="Andika, sans-serif" font-size="50" font-weight="700" text-anchor="middle">1 + 3 =</text>'),
             col(1, "+", 3, blank=None), gap=30), a="1 + 3 = 4 · column: 1, + 3, line, 4",
              notes="THINK ALOUD: “Same sum, but down. 1 on top. + 3 under it. Draw the line. 1 add 3 is 4.” Count on fingers: 1, then 2, 3, 4."),
@@ -78,7 +79,7 @@ L = dict(
         dict(stars=2, prompt="Write the answer.", svg=col(5, M, 1), a="4"),
         dict(stars=2, prompt="Write the answer.", svg=col(0, "+", 4), a="4"),
         dict(stars=3, prompt="Write the missing number.", svg=col(2, "+", None, 5, blank="b"), a="3 (2 + 3 = 5)"),
-        dict(stars=3, prompt=f"Circle True or False. Tiny writes 4 {M} 1 = 5.", svg=col(4, M, 1, 5), work=TF + fr("4 take away 1 is {B}."),
+        dict(stars=3, prompt=f"Circle True or False. Tiny writes 4 {M} 1 = 5.", svg=col(4, M, 1, 5), work=TF + big("4 take away 1 is {B}").replace('class="big"', 'class="big" style="font-size:40pt"'),
              a="False. 4 take away 1 is 3."),
     ],
     exit=[
@@ -142,38 +143,38 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we add 2 apples and 1 apple.",
         steps=["Count 2 apples.", "Count 1 more.", "Say: “2 add 1 is 3.”", "Write 3 under the line."],
         tools=[{"k": "counters", "n": 3}, {"k": "column", "op": "+", "a": 2, "b": 1}],
-        point="Add in a column with a picture.", say="“Read it from the top: 2, add 1.”", student="“2 add 1 is 3.”", ell="Point to each number as the class says it.",
+        point="Add in a column with a picture: the column is the same 2 apples and 1 more, written down, so the answer is the total of all the apples.", say="“Read it from the top: 2, add 1.”", student="“2 add 1 is 3.”", ell="Point to each number as the class says it.",
         tier2="Move real apples or cubes together.", watch="Writing 21 (copies the digits). Response: “The line means is. 2 add 1 is 3.”"),
     _gd(intro="In this problem we take away 1 ball from 4 balls.",
         steps=["Count 4 balls.", "Cross out 1.", "Count the balls left: 3.", "Write 3 under the line."],
         tools=[{"k": "counters", "n": 4}, {"k": "column", "op": "-", "a": 4, "b": 1}],
-        point="Take away in a column with a picture.", say="“Look at the sign: take away.”", student="“4 take away 1 is 3.”", ell="Gesture: pull 1 away.",
+        point="Take away in a column with a picture: the crossed-out ball is the 1 we take away, so the answer is the balls still there.", say="“Look at the sign: take away.”", student="“4 take away 1 is 3.”", ell="Gesture: pull 1 away.",
         tier2="Take 1 cube off a tower of 4.", watch="Adding (writes 5). Response: “Touch the sign. It is take away.”"),
     _gd(intro="In this problem we write 1 + 3 down, in a column.",
         steps=["Write 1 on top.", "Write + 3 under it.", "Draw the line.", "Count on: 1, then 2, 3, 4. Write 4."],
         tools=[{"k": "column", "op": "+", "a": 1, "b": 3}, {"k": "numberline", "from": 0, "to": 5, "jumps": [[1, 2, ""], [2, 3, ""], [3, 4, ""]]}],
-        point="Same sum, across or down.", say="“Same sum. Now it goes down.”", student="“1 add 3 is 4.”", ell="Gesture: hand across, then hand down.",
+        point="Same sum, across or down: the numbers and the sign do not change, so the answer does not change.", say="“Same sum. Now it goes down.”", student="“1 add 3 is 4.”", ell="Gesture: hand across, then hand down.",
         tier2="Give number cards 1, +, 3 to lay down in a column.", watch="Writing the + on the top row. Response: “The sign goes next to the second number.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we add 3 cars and 2 cars.",
         steps=["Count the blue cars: 3.", "Count the red cars: 2.", "Count all: 5.", "Write 5 under the line."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
-        point="Add in a column.", say="“How many cars in all?”", student="“3 add 2 is 5.”", ell="Partners say the stem together.",
+        point="Add in a column: 3 blue cars and 2 red cars are the 2 parts; the answer is all the cars.", say="“How many cars in all?”", student="“3 add 2 is 5.”", ell="Partners say the stem together.",
         tier2="Count with a finger on each car.", watch="Writing 32. Response: “Count all the cars. 3 add 2 is 5.”"),
     _gd(intro="In this problem we take away 2 stars from 5 stars.",
         steps=["Count 5 stars.", "2 are crossed out.", "Count the stars left: 3.", "Write 3."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
-        point="Take away in a column.", say="“How many are left?”", student="“5 take away 2 is 3.”", ell="Gesture: pull 2 away.",
+        point="Take away in a column: 2 stars are taken away, so fewer are left than at the start.", say="“How many are left?”", student="“5 take away 2 is 3.”", ell="Gesture: pull 2 away.",
         tier2="Use 5 cubes and take 2 away.", watch="Counting the crossed-out stars. Response: “Count only the stars left.”"),
     _gd(intro="In this problem we add 2 and 2 with our fingers.",
         steps=["Look at the sign: add.", "Show 2 fingers, then 2 fingers.", "Count all: 4.", "Write 4."],
         tools=[{"k": "counters", "n": 4}, {"k": "tenframe", "count": 4}],
-        point="Add in a column with no picture.", say="“Show it on your fingers.”", student="“2 add 2 is 4.”", ell="Choral: “2 add 2 is 4.”",
+        point="Add in a column with no picture: fingers stand for the objects, so we can still count all.", say="“Show it on your fingers.”", student="“2 add 2 is 4.”", ell="Choral: “2 add 2 is 4.”",
         tier2="Give 4 cubes in two colors.", watch="Writing 2. Response: “Count both hands.”"),
     _gd(intro=f"In this problem we find the column that shows 4 {M} 3.",
         steps=["Look at each sign.", "We need take away.", "Circle the 2nd column."],
-        point="Read the sign in a column.", say="“Which column has take away?”", student="“This one. 4 take away 3 is 1.”", ell="Point to each sign and name it.",
+        point="Read the sign in a column: the same 2 numbers give a different answer with + or −, so the sign tells us what to do.", say="“Which column has take away?”", student="“This one. 4 take away 3 is 1.”", ell="Point to each sign and name it.",
         tier2="Cover one column; check one at a time.", watch="Circling the + column. Response: “Look at the sign first.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

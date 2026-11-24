@@ -136,7 +136,7 @@ L = dict(
              a="1 flower drawn; 5 flowers"),
     ],
     exit=[
-        dict(wide=True, prompt="Put 1 more counter. How many now? Point to it on the track.", svg=side(fiveframe(3, s=96), track(1, 5, s=84), gap=60), work="",
+        dict(wide=True, prompt="Put 1 more counter. Point to how many now on the track.", svg=side(fiveframe(3, s=96), track(1, 5, s=84), gap=60), work="",
              a="4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5"),
     ],
 )

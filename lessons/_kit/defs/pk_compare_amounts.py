@@ -74,8 +74,8 @@ L = dict(
              notes="Line the mugs up, a spoon under each. ASK: 'Does every mug have a spoon?' (no) 'How do we make them the same?' A child adds 1 spoon."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2(("apple", 5), ("apple", 2))),
-             a="the set of 5 apples (top)"),
+        dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2(("apple", 3), ("apple", 6))),
+             a="the set of 6 apples (bottom)"),
         dict(stars=1, prompt="Circle the set with fewer.", svg=_w(rows2(("fish", 1), ("fish", 4))),
              a="the set with 1 fish (top)"),
         dict(stars=2, prompt="Match each mug to a spoon. Circle the set with more.", svg=_w(lined(("mug", 4, RED), ("spoon", 2), s=80, gap=34)),
@@ -158,8 +158,8 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Look at the 2 sets of apples.", steps=["Look at both sets.", "Find the set with a lot.", "Circle it."],
-        tools=[{"k": "counters", "n": 5, "color": "red"}], point="★ The set with more has some left over when we match them.", ell="Frame: “This set has more.”", tier2="Build both sets with counters.",
-        tell="“More: it has some left over when we match.”", watch="Circling the set of 2. Response: “Match them, one with one. Which set has some left over?”"),
+        tools=[{"k": "counters", "n": 6, "color": "red"}], point="★ The set with more has some left over when we match them.", ell="Frame: “This set has more.”", tier2="Build both sets with counters.",
+        tell="“More: it has some left over when we match.”", watch="Circling the set of 3. Response: “Match them, one with one. Which set has some left over?”"),
     _gd(intro="Look at the 2 sets of fish.", steps=["Look at both sets.", "Find the set with not many.", "Circle it."],
         tools=[{"k": "counters", "n": 4}], point="★ Fewer means not as many. The set with fewer runs out first when we match.", ell="Frame: “This set has fewer.”", tier2="Build both sets with counters.",
         tell="“Fewer means not as many.”", watch="Circling the set with more. Response: “Match them. Which set runs out first? That set has fewer.”"),

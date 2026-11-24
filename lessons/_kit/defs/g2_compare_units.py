@@ -7,6 +7,17 @@ only, every picture redrawn). Pictures: an object over an inch ruler and a centi
 big cubes."""
 from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b2 import (measure, measure_two, cubes_vs, bm, frame, vis, finish, sheet_guide, warm_guide, poly)
+import svg
+
+
+def cubes_up(kind, small, big):
+    """cubes_vs turned upright (object standing, small cubes then big cubes beside it), so it fills a half-width cell."""
+    import re
+    pic = cubes_vs(kind, small, big)
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', pic)
+    W, H = float(m.group(1)), float(m.group(2))
+    body = pic[pic.index('>') + 1:pic.rindex('</svg>')]
+    return svg._svg(H, W, f'<g transform="translate(0,{W:g}) rotate(-90)">{body}</g>')
 
 NL = lambda a, b, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(marks)}
 
@@ -21,7 +32,7 @@ L = dict(
     wrm="Custom CCSS lesson · #15",
     student_intro="In this lesson we will measure one object in two units. We will see why the numbers are different.",
     warm4=[
-        dict(q=f'<p class="big">8 + 7 = {SBOX}</p>', a="15", slide="8 + 7 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Count the sides.<div class="vis">{poly(6)}</div><p class="big">{SBOX} sides</p>', a="6 sides", slide="Count the sides of the hexagon. ___ sides", strand="Shapes", when="earlier grade"),
         dict(q=f'<p class="big">5 × 4 = {SBOX}</p>', a="20", slide="5 × 4 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">300 + 40 + 6 = {SBOX}</p>', a="346", slide="300 + 40 + 6 = ___", calc=True, strand="Place value", when="last term"),
         dict(q=f'<p class="big">46 + 27 = {SBOX}</p>', a="73", slide="46 + 27 = ___", strand="Add and subtract", when="last term", calc=True),
@@ -39,7 +50,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Find the length of the ribbon in small cubes. Then find it in big cubes.", svg=cubes_vs("ribbon", 8, 4),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="8 small cubes · 4 big cubes"),
+             work=frame(f'small: {BOX}&nbsp;&nbsp; big: {BOX}'), a="8 small cubes · 4 big cubes"),
         dict(prompt="Find the length of the pencil in inches and in centimeters.", svg=measure_two("pencil", 4),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="4 inches · about 10 cm"),
         dict(prompt="Order the units from shortest to longest.", work=choices(["yard", "inch", "centimeter", "foot"]) + frame(f'{BOX} {BOX} {BOX} {BOX}'),
@@ -47,7 +58,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the length of the straw in small cubes. Then find it in big cubes.", svg=cubes_vs("straw", 10, 5),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="10 small cubes · 5 big cubes"),
+             work=frame(f'small: {BOX}&nbsp;&nbsp; big: {BOX}'), a="10 small cubes · 5 big cubes"),
         dict(prompt="Find the length of the marker in inches and in centimeters.", svg=measure_two("marker", 6),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="6 inches · about 15 cm"),
         dict(prompt="Complete.", work=f'<p class="big">1 yard = {BOX} feet</p>', a="3"),
@@ -58,7 +69,7 @@ L = dict(
         dict(stars=1, prompt="Find the length of the eraser in inches and in centimeters.", svg=measure_two("eraser", 2, n_in=4),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="2 inches · about 5 cm"),
         dict(stars=1, prompt="Find the length of the crayon in small cubes. Then find it in big cubes.", svg=cubes_vs("crayon", 6, 3),
-             work=frame(f'small cubes: {BOX}') + frame(f'big cubes: {BOX}'), a="6 small cubes · 3 big cubes"),
+             work=frame(f'small: {BOX}&nbsp;&nbsp; big: {BOX}'), a="6 small cubes · 3 big cubes"),
         dict(stars=1, prompt="Complete.", work=f'<p class="big">1 foot = {BOX} inches</p>', a="12"),
         dict(stars=2, prompt="Find the length of the glue stick in inches and in centimeters.", svg=measure_two("glue", 3, n_in=5),
              work=frame(f'{BOX} inches') + frame(f'{BOX} cm'), a="3 inches · about 8 cm"),
@@ -85,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the object does not change, only the unit. Start at 0 on both rulers. 12 inches = 1 foot, 3 feet = 1 yard; a centimeter is smaller than an inch.</div>
 <h4>Key model</h4><p>One object over two rulers (inches on top, centimeters below), and one object under small cubes and big cubes.</p>
 <h4>Avoid</h4><p>Converting with numbers (no 2.54). Students only compare the size of the unit and the size of the number.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: add facts, multiply, place value, add 2-digit numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: shapes, multiply, place value, add 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a centimeter ruler from 0.</li><li>Read an inch ruler from 0.</li><li>12 inches = 1 foot.</li></ul>
 <div class="dnm"><b>Gate:</b> if a student starts at 1 or at the end of the ruler, practice “Start at 0” with a real ruler first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inch</b> = a unit of length; 12 inches = 1 foot</li><li><b>foot</b> = 12 inches; 3 feet = 1 yard</li><li><b>centimeter</b> = a unit smaller than an inch</li></ul>
@@ -101,7 +112,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a book measured as 9 inches and about 23 cm. “Which number is bigger? Why?”</p>""",
     "Sheet": sheet_guide("“It is ___ inches. It is about ___ centimeters.” “A small unit gives a big number.”", "Inch rulers, centimeter rulers, small and big cubes, a foot ruler and a yardstick."),
 }
-L["warm_guide"] = warm_guide(["add facts", "multiply", "place value", "add 2-digit numbers"], "Give counters for box 1 and base ten for boxes 3 and 4.")
+L["warm_guide"] = warm_guide(["shapes", "multiply", "place value", "add 2-digit numbers"], "Give a shape to touch for box 1 and base ten for boxes 3 and 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will measure one object in two units.",
     point="Same object, two units: a small unit gives a big number.",
@@ -148,11 +159,11 @@ finish(L, {
              watch="Putting inch before centimeter. Response: “Put them side by side. Which is shorter?”"),
     ],
     "wedo": [
-        dict(intro="We measure the straw with small cubes and with big cubes.", point="Big unit, fewer units.",
+        dict(intro="We measure the straw with small cubes and with big cubes.", point="Big unit, fewer units: 1 big cube covers 2 small cubes, so 10 small cubes = 5 big cubes.",
              steps=["Count the small cubes: 10.", "Count the big cubes: 5.", "Say the rule."],
              ell="Partners: A says “small cubes: 10”, B says “big cubes: 5”.", tier2="Real cubes on a paper straw.",
              watch="Counting one big cube twice. Response: “Touch each cube once.”", tools=[{"k": "cube"}]),
-        dict(intro="We find the length of the marker in inches and in centimeters.", point="6 inches, about 15 cm.",
+        dict(intro="We find the length of the marker in inches and in centimeters.", point="6 inches, about 15 cm: the cm number is bigger because a centimeter is a smaller unit.",
              steps=["Find 0 on both rulers.", "Read the inch ruler: 6.", "Read the cm ruler: about 15."],
              ell="Frame: “It is ___ inches. It is about ___ centimeters.”", tier2="A finger follows the red line down.",
              watch="Writing 16 cm (the next number). Response: “Which mark is closest to the red line?”", tools=T2(6)),
@@ -166,11 +177,11 @@ finish(L, {
              tier2="Show one inch and one centimeter on the rulers.", watch="Circling smaller. Response: “Small units: do you need more or fewer?”"),
     ],
     "youdo": [
-        dict(intro="Find the length of the eraser in inches and in centimeters.", point="2 inches, about 5 cm.",
+        dict(intro="Find the length of the eraser in inches and in centimeters.", point="2 inches, about 5 cm: more centimeters fit, because a centimeter is smaller than an inch.",
              steps=["1. Find 0 on both rulers.", "2. Read inches at the red line.", "3. Read cm at the red line."],
              tell="“Start at 0. Read the mark at the red line.”", ell="Frame: “It is ___ inches. It is about ___ centimeters.”",
              tier2="Cover the cm ruler. Read inches first.", watch="Writing 3 inches (the next mark). Response: “Follow the red line down.”", tools=T2(2)),
-        dict(intro="Find the length of the crayon in small cubes and in big cubes.", point="6 small cubes, 3 big cubes.",
+        dict(intro="Find the length of the crayon in small cubes and in big cubes.", point="6 small cubes, 3 big cubes: 1 big cube is as long as 2 small cubes, so we need half as many.",
              steps=["1. Count the small cubes.", "2. Count the big cubes.", "3. Write both."],
              tell="“Touch each cube once.”", ell="Frame: “small cubes: ___, big cubes: ___.”",
              tier2="Real cubes on the picture.", watch="Writing 3 small and 6 big. Response: “Which row has more cubes?”", tools=[{"k": "cube"}]),
@@ -178,7 +189,7 @@ finish(L, {
              steps=["1. Think of a foot ruler.", "2. Count its inches.", "3. Write 12."],
              tell="“A foot ruler has 12 inches.”", ell="Frame: “1 foot is ___ inches.”",
              tier2="Give a foot ruler to count on.", watch="Writing 3. Response: “3 feet make a yard. How many inches in a foot?”"),
-        dict(intro="Find the length of the glue stick in inches and in centimeters.", point="3 inches, about 8 cm.",
+        dict(intro="Find the length of the glue stick in inches and in centimeters.", point="3 inches, about 8 cm: the smaller unit gives the bigger number.",
              steps=["1. Find 0 on both rulers.", "2. Read inches: 3.", "3. Find the closest cm mark: 8."],
              tell="“The red line is between 7 and 8. Which is closer?”", ell="Frame: “It is about ___ centimeters.”",
              tier2="Forced choice: “7 or 8?”", watch="Writing 7. Response: “Look closely. Is the line nearer 7 or 8?”", tools=T2(3)),
@@ -203,7 +214,7 @@ finish(L, {
              reveals="Compares lengths in two units."),
     ],
     "exit": [
-        dict(intro="Find the length of the brush in inches and in centimeters.", point="5 inches, about 13 cm.",
+        dict(intro="Find the length of the brush in inches and in centimeters.", point="5 inches, about 13 cm: same brush, the smaller unit gives the bigger number.",
              ell="Read aloud. Frame: “It is ___ inches. It is about ___ centimeters.”", tier2="Allow a real ruler.",
              watch="Writing 12 cm. Response: “Is the red line nearer 12 or 13?”", reveals="Reads two rulers from 0.", tools=T2(5)),
         dict(intro="Think: one pencil, two units.", point="Centimeters are smaller, so the number is bigger.",

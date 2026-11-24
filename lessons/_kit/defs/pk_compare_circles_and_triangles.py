@@ -81,7 +81,7 @@ L = dict(
              a="a small triangle: 3 straight sides, 3 corners"),
     ],
     exit=[
-        dict(wide=True, prompt="Is this a triangle? Say how you know.", svg=shp("triangle", 220, "#8e5cc0", 180), work="",
+        dict(wide=True, prompt="Is this a triangle? Say how you know.", svg=shp("tri_right", 220, "#8e5cc0", 90), work="",
              a="yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)"),
     ],
 )
@@ -185,4 +185,4 @@ attach(L, {
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-w.w4(L, [w.fingers(3), _E[1], _E[0], w.one_more("ball", 2, [2, 3, 4])])
+w.w4(L, [w.fingers(3), _E[1], _E[0], w.count("chick", 3, [1, 2, 3], when="last week")])

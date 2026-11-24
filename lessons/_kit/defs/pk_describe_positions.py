@@ -100,8 +100,8 @@ L = dict(
              a="the strawberries (the middle shelf)"),
         dict(stars=2, prompt="Draw a ball in front of the school.", svg=_w(school(kids=False, W=340, H=260)),
              a="a ball drawn at the front of the school (on the grass)"),
-        dict(stars=3, prompt="Draw a bird above the bus.", svg=_w(bus(bird=False, W=340, H=270)),
-             a="a bird drawn higher up than the bus"),
+        dict(stars=3, prompt="Draw a sun above the bus.", svg=_w(bus(bird=False, W=340, H=270)),
+             a="a sun drawn higher up than the bus, not touching it"),
     ],
     exit=[
         dict(wide=True, prompt="Find the ball. Explain: “It is in between the ___ and the ___.”", svg=playground(W=460, H=270), work="",
@@ -131,8 +131,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Mixes above and under:</b> flat hand up for the top thing, fist under it: “higher up is above.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. A teddy and a box on the tables to act it out.</p>
 <h4>Skip if overloaded</h4><p>Protect: say where a thing is with one position word. Leave the drawing (★★ and ★★★) until under and above are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, spoken, one child at a time)</h4><ul><li>Playground picture: “Where is the ball?” (in between the slide and the swing)</li><li>If time, words only, no pointing: “Where are the children in the school picture?” (in front of the school)</li></ul>
-<h4>Show call</h4><p>Show the fruit shelf. “Where are the plums? Where are the apples?” Draw out under and above with full sentences.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, spoken, one child at a time)</h4><ul><li>Playground picture: “Where is the ball?” (in between the slide and the swing)</li><li>If time, words only, no pointing: “Where is the slide from the trees?” (in front of the trees)</li></ul>
+<h4>Show call</h4><p>Put a teddy on a chair, then under it. “Where is the teddy now?” Draw out on and under with full sentences.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The ___ is ___ the ___.” “The ___ is in between the ___ and the ___.”</p><h4>Support</h4><p>Act it out with a real toy before circling or drawing.</p>
 <h4>Resources</h4><p>WRM Reception Summer Block 5 Step 6 slides and adult-led ideas (photos of familiar places; act out We're Going on a Bear Hunt; describe characters in story pictures). Materials: picture cards, small-world toys, a bench, real fruit.</p>""",
@@ -204,17 +204,17 @@ for p, g in zip(L["youdo"], [
         tools=[POS], point="★★ In front of: at the front, so nothing is in the way.", ell="Frame: “The ball is in front of the school.”",
         tier2="Put a real ball in front of a toy house first.", tell="“Draw it on the grass, at the front.”",
         watch="Drawing the ball on the roof. Response: “That is on the school. In front is at the front, on the grass.”"),
-    _gd(intro="In this problem we draw a bird above the bus.",
-        steps=["Find the bus.", "Look higher up.", "Draw a bird above the bus."],
-        tools=[POS], point="★★★ Above means higher up, not touching.", ell="Frame: “The bird is above the bus.”",
-        tier2="Hold a toy bird above a toy bus first.", tell="“Above is higher up.”",
-        watch="Drawing the bird under the bus. Response: “Show me above with your hand. Higher than the bus.”", reveals="Places a thing from a position word. Skip if overloaded."),
+    _gd(intro="In this problem we draw a sun above the bus.",
+        steps=["Find the bus.", "Look higher up.", "Draw a sun above the bus."],
+        tools=[POS], point="★★★ Above means higher up, not touching: the sky over the bus.", ell="Frame: “The sun is above the bus.”",
+        tier2="Hold a paper sun above a toy bus first.", tell="“Above is higher up.”",
+        watch="Drawing the sun on the bus or under it. Response: “Show me above with your hand. Higher than the bus.”", reveals="Places a thing from a position word. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we say where the ball is.",
         steps=["Name the slide.", "Name the swing.", "Find the ball in the middle.", "Say: “The ball is in between the slide and the swing.”"],
         tools=[POS], point="In between with 2 named things: the ball has a thing on each side.",
-        reveals="Says “in between” and names both things. Then, words only: “The children are in front of the school.”",
+        reveals="Says “in between” and names both things. Then, words only: “The slide is in front of the trees.”",
         ell="Frame: “The ball is in between the ___ and the ___.”", tier2="Allow the child to point to each thing first.",
         watch="Naming only one thing. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g

@@ -58,9 +58,9 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the spots. Circle the whole.", svg=_w(side(ladybug(4, 2, s=190), stack(*[numcard(n, w=56, h=62, fs=44) for n in (6, 7, 8)], gap=10), gap=36)),
              a="6"),
-        dict(stars=1, prompt="Draw 3 spots on the other wing. Make 6.", svg=_w(_bug(3, 0, n=6, s=220)), a="3 spots drawn on the empty wing: 3 and 3 make 6"),
+        dict(stars=1, prompt="Draw 3 spots on the other wing. Make 6.", svg=_w(stack(numcard(6, w=70, h=80, fs=54, fill="#d9f0d3"), ladybug(3, 0, s=240), gap=18)), a="3 spots drawn on the empty wing: 3 and 3 make 6"),
         dict(stars=2, prompt="The whole is 7. Draw the other part.", svg=_w(_bug(5, 0, n=7, s=220)), a="2 spots drawn: 5 and 2 make 7"),
-        dict(stars=3, prompt="The whole is 8. Draw the spots 2 ways.", svg=_w(side(ladybug(0, 0, s=170), ladybug(0, 0, s=170), numcard(8, w=64, h=74, fs=50, fill="#d9f0d3"), gap=20)),
+        dict(stars=3, prompt="The whole is 8. Draw the spots 2 ways.", svg=_w(side(stack(ladybug(0, 0, s=200), ladybug(0, 0, s=200), gap=16), numcard(8, w=64, h=74, fs=50, fill="#d9f0d3"), gap=16)),
              a="two different ways, for example 4 and 4, 5 and 3, 6 and 2, 7 and 1"),
     ],
     exit=[

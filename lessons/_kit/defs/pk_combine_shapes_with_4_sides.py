@@ -64,8 +64,8 @@ L = dict(
         dict(stars=1, prompt="Circle the shape they make.", svg=stack(side(shape("tall", 100), shape("tall", 100, col=SQ), gap=30),
                                                                          opts(shape("square", 90), shape("circle", 90), shape("tri", 90)), gap=26, write=True),
              a="the square"),
-        dict(stars=1, prompt="Circle the shape you make.", svg=stack(side(shape("bigsq", 110, col="#f4b183", dash="v"), arrow(), gap=20),
-                                                                        opts(shape("circle", 80), shape("tall", 80, col="#f4b183"), shape("tri", 80)), gap=26, write=True),
+        dict(stars=1, prompt="Circle the shape you make.", svg=stack(side(shape("bigsq", 110, col="#f4b183", dash="h"), arrow(), gap=20),
+                                                                        opts(shape("circle", 80), shape("rect", 90, col="#f4b183"), shape("tri", 80)), gap=26, write=True),
              a="the rectangle (in the middle)"),
         dict(stars=2, prompt="Circle the shape 2 squares make.", svg=stack(side(shape("square", 80), shape("square", 80, col=ORG), gap=30),
                                                                               opts(shape("tri", 80), shape("rect", 90), shape("circle", 80)), gap=26, write=True),
@@ -75,7 +75,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Fold the square. Circle the shape you make.", svg=side(shape("bigsq", 120, col="#f4b183", dash="v"), arrow(),
                                                                                        opts(shape("tall", 90, col="#f4b183"), shape("circle", 90), shape("tri", 90)), gap=30, write=True), work="",
-             a="the rectangle; then the child joins 2 shapes to make a bigger square"),
+             a="the rectangle (on the left)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -176,9 +176,9 @@ for p, g in zip(L["youdo"], [
         point="2 rectangles make a square: the new shape has 4 sides, all the same.", ell="Frame: “The shapes make a square.”", tier2="Join 2 paper rectangles first.",
         tell="“Push them together in your head.”", watch="Circling the triangle. Response: “Count its sides. 3. Our new shape has 4.”"),
     _gd(intro="In this problem we fold the square.",
-        steps=["Look at the fold line.", "Fold a paper square the same way.", "Circle the shape you make."],
+        steps=["Look at the fold line: it goes across.", "Fold a paper square the same way.", "Circle the shape you make."],
         tools=[{"k": "shapes2d", "shape": "square"}],
-        point="A folded square makes a rectangle: 2 long and 2 short sides.", ell="Frame: “I can fold this shape to make a rectangle.”", tier2="Fold a real paper square.",
+        point="A square folded across makes a long, flat rectangle: 2 long and 2 short sides, because the fold halves 2 of the sides.", ell="Frame: “I can fold this shape to make a rectangle.”", tier2="Fold a real paper square.",
         tell="“Fold on the line.”", watch="Circling the circle. Response: “Does a circle have sides? Our paper has straight sides.”"),
     _gd(intro="In this problem we join 2 squares.",
         steps=["Look at the 2 squares.", "Push them together.", "Circle the rectangle."],
@@ -194,7 +194,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="Fold the square. Which shape do you make?",
-        steps=["Fold a paper square on the line.", "Circle the shape you make.", "Join 2 rectangles to make a bigger square."],
+        steps=["Fold a paper square on the line.", "Look at the sides: 2 long, 2 short.", "Circle the shape you make."],
         tools=[{"k": "shapes2d", "shape": "square"}],
         point="Fold and join shapes with 4 sides; say which new shape and why, from its sides.", reveals="Folds evenly, names the rectangle, joins edge to edge with no gaps.",
         ell="Frame: “I can fold this shape to make a ___.”", tier2="Let the child fold real paper.",

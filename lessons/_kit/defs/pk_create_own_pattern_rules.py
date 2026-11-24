@@ -3,7 +3,7 @@ Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 2: the tea
 with its own rule: "My pattern rule is green, blue, red." (diamonds); "stick, stone, stone"; "What is the pattern rule?"),
 the step page (notes and guidance: model your own rules and say them as you make them, a puppet that can get it wrong,
 patterns that start mid-repeat; key questions, sentence stems, adult-led activities: a puppet's rule to work out, partners
-guess each other's rule, a jewelry workshop with beads, patterns round a paper plate) and its Guide D teaching guide.
+guess each other's rule, a jewelry workshop with beads, patterns around a paper plate) and its Guide D teaching guide.
 All pictures are redrawn."""
 from defs._pk_b9b import (fit, vline, dbox, says, pline, ubox, unit_card, plate_ring, _gd, V, side, stack, frame, choose, train,
                           beads, guide, attach, RED, YEL, GRN, BLUE, PUR, PNK)
@@ -66,7 +66,7 @@ L = dict(
                    "A child puts cup, cup, spoon. Then again. All say: 'The rule is cup, cup, spoon.'"),
         dict(prompt="Find the rule on the plate.", svg=plate_ring([CR, CY] * 4, R=110, s=56),
              a="red, yellow (or yellow, red: start anywhere)",
-             notes="Put red and yellow counters round a paper plate. ASK: 'What is the rule?' Start at the top: red, yellow. "
+             notes="Put red and yellow counters around a paper plate. ASK: 'What is the rule?' Start at the top: red, yellow. "
                    "SAY: 'A circle has no end. We can start at yellow too: yellow, red.' Children make their own plate pattern with cubes."),
         dict(prompt="Find my rule.", svg=pline(["palm", "palm", ("camel", None)] * 3, s=78),
              a="palm, palm, camel",
@@ -74,8 +74,8 @@ L = dict(
                    "ASK: 'What is my rule? How do you know?' Then partners swap."),
     ],
     youdo=[
-        dict(stars=1, prompt="Color the plate: red, yellow.", svg=fit(plate_ring([CR, CY], n=8, R=110, s=56), 280),
-             a="red, yellow, red, yellow, red, yellow round the plate"),
+        dict(stars=1, prompt="Color the plate: blue, yellow.", svg=fit(plate_ring([CB, CY], n=8, R=110, s=56), 280),
+             a="blue, yellow, blue, yellow, blue, yellow around the plate"),
         dict(stars=1, wide=True, prompt="Circle the pattern with the rule: star, flower.",
              svg=side(F(unit_card(["star", "flower"], s=80)), stack(F(pline(["star", "flower"] * 2, s=70)), F(pline(["star", "star", "flower", "flower"], s=70)), gap=22), gap=50),
              a="the middle line (star, flower, star, flower)"),
@@ -109,13 +109,13 @@ L["guide"] = guide(
     routine="Choose 2 or 3 things, say the rule, build it, say it again, repeat it 3 times, then say the stem.",
     ido_route=["The puppet's diamonds: find the rule green, blue, red.", "Make my own rule: stick, stone, stone."],
     ido_watch=["<b>Makes a random line:</b> “Choose a rule. Then do it again.”"],
-    wedo="A bead bracelet to finish, the puppet who stops after one go, a pattern round a plate (start anywhere), then a guess-my-rule partner game.",
+    wedo="A bead bracelet to finish, the puppet who stops after one go, a pattern around a plate (start anywhere), then a guess-my-rule partner game.",
     wedo_watch=["<b>Stops after one go:</b> “Now do your rule again, and again.”", "<b>Copies a friend:</b> use the puppet: “What rule shall we try?”"],
     youdo="Read each prompt aloud. Crayons, counters and cubes on the tables. Children say their rule to you as they work. Check every child's first ★ problem.",
     skip="Protect: repeat a rule and say it. Leave the 3-color rule (★★★) until 2-color rules are secure.",
     exit_items=["Child makes a pattern with beads or cubes. “What is your rule?” Child says it.",
                 "The puppet makes a rule. “What is the puppet's rule?” Child says it."],
-    showcall="Show a pattern round a paper plate. “What is the rule? Can we start somewhere else?” More than one start works.",
+    showcall="Show a pattern around a paper plate. “What is the rule? Can we start somewhere else?” More than one start works.",
     sheet="Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“My rule is ___.” “I have made a ___ pattern.” “I need ___ to finish my pattern.”",
     support="Forced choice: “Will your rule be red, blue or red, red, blue?” Then thread it together.",
@@ -168,11 +168,11 @@ attach(L, {
             tools=[OBJ, PM], point="A pattern repeats the rule more than once. One cup, cup, spoon is just the rule, not yet a pattern.", say="“Is it a pattern? Why not yet? What do we need?”",
             student="“Do the rule again.”", ell="Roll your hands: again and again.", tier2="Real cups and spoons.",
             watch="Saying yes, it is a pattern. Response: “A pattern goes again and again. Does the rule go again?”"),
-        _gd(intro="In this problem the pattern goes round a plate.",
-            steps=["Start at the top: red, yellow.", "Go round: red, yellow ...", "Say the rule.", "Start at a yellow: yellow, red. It works too."],
-            tools=[CNT, PM], point="A pattern round a circle has no end, so it can start anywhere: red, yellow or yellow, red.", say="“What is the rule? Can we start somewhere else?”",
-            student="“The rule is red, yellow.”", ell="Trace round the plate with a finger as you say it.", tier2="A real paper plate and counters.",
-            watch="Thinking it is wrong to start at yellow. Response: “Go round: yellow, red, yellow, red. It still repeats, so it is a pattern.”"),
+        _gd(intro="In this problem the pattern goes around a plate.",
+            steps=["Start at the top: red, yellow.", "Go around: red, yellow ...", "Say the rule.", "Start at a yellow: yellow, red. It works too."],
+            tools=[CNT, PM], point="A pattern around a circle has no end, so it can start anywhere: red, yellow or yellow, red.", say="“What is the rule? Can we start somewhere else?”",
+            student="“The rule is red, yellow.”", ell="Trace around the plate with a finger as you say it.", tier2="A real paper plate and counters.",
+            watch="Thinking it is wrong to start at yellow. Response: “Go around: yellow, red, yellow, red. It still repeats, so it is a pattern.”"),
         _gd(intro="In this problem we guess the rule.",
             steps=["Read it: palm, palm, camel ...", "Find where palm comes again.", "Say the rule.", "Say how you know."],
             tools=[OBJ, PM], point="Work out someone's rule: find the part that goes again and again. Palm, palm, camel.", say="“What is my rule? How do you know?”",
@@ -180,10 +180,10 @@ attach(L, {
             tier2="Picture cards to move into one repeat.", watch="Saying palm, camel. Response: “Count the palms before each camel: 1, 2.”"),
     ],
     "youdo": [
-        _gd(intro="In this problem we finish the plate. The rule is red, yellow.",
-            steps=["Start at the top: red, yellow.", "Color the next circle red.", "Then yellow. Go round."],
-            tools=[CNT, PM], point="Follow the rule red, yellow all the way round, so it repeats.", ell="Frame: “My rule is red, yellow.”", tier2="Put real counters on first, then color.",
-            tell="“Go round. Red, then yellow.”", watch="Two reds together. Response: “The rule is red, yellow. What comes after red?”"),
+        _gd(intro="In this problem we finish the plate. The rule is blue, yellow.",
+            steps=["Start at the top: blue, yellow.", "Color the next circle blue.", "Then yellow. Go around."],
+            tools=[{"k": "counters", "n": 8, "color": "blue"}, PM], point="Follow the rule blue, yellow all the way around, so it repeats.", ell="Frame: “My rule is blue, yellow.”", tier2="Put real counters on first, then color.",
+            tell="“Go around. Blue, then yellow.”", watch="Two blues together. Response: “The rule is blue, yellow. What comes after blue?”"),
         _gd(intro="In this problem we find the pattern with the rule star, flower.",
             steps=["Say the rule: star, flower.", "Read each line.", "Circle the line that goes star, flower, star, flower."],
             tools=[PM], point="Match a pattern to its rule: the rule star, flower repeats again and again.", ell="Frame: “This one has the rule star, flower.”", tier2="Cover all but one line with a card.",

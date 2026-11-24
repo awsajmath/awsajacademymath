@@ -37,7 +37,7 @@ L = dict(
                    "Show a closed hand and the 0 card. SAY: 'When it is full, it is 5. When it is empty, it is 0.'"),
     ],
     wedo=[
-        dict(prompt="Show the number on your fingers.", svg=side(bag(n_out=2, kind="cube", s=170), hand(2, 140), gap=40),
+        dict(prompt="Show the number on your fingers.", svg=bag(n_out=2, kind="cube", s=200),
              a="2. “There are 2 cubes. I counted 2.”",
              notes="Take things out of the feely bag one at a time (2 cubes, a 5-pointed star, a 4-legged toy). ASK: 'What number does it show? How do you know?' "
                    "Children show it on fingers, then on a five frame with counters."),
@@ -61,7 +61,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the apples. Circle the number.", svg=stack(line_of("apple", 3, s=90, gap=36), numcards([0, 1, 2, 3, 4, 5], w=60, h=72, fs=52, gap=14, write=False), gap=26, write=True), work="",
-             a="3; then the empty five frame: 0"),
+             a="3 (circle the 3)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]

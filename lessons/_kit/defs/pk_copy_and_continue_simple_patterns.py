@@ -70,14 +70,14 @@ L = dict(
         dict(stars=1, prompt="Circle what comes next.",
              svg=side(row(["ball", "car", "ball", "car", "ball"], s=70, blanks=1), choose(["ball", "car"], s=60, gap=14, write=False), gap=50),
              a="the car"),
-        dict(stars=2, prompt="Color to copy the pattern.", svg=side(train(AB(RED, YEL, 2), s=64), train([], s=64, blanks=4), gap=60, write=True),
+        dict(stars=2, prompt="Color to copy the pattern.", svg=stack(train(AB(RED, YEL, 2), s=64), train([], s=64, blanks=4), gap=30, write=True),
              a="red, yellow, red, yellow"),
         dict(stars=3, prompt="Draw the next 2.", svg=row(AB("counter", "ring"), s=74, blanks=2, q=False, write=True),
              a="a dot, then a ring (red counter, then empty circle)"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy the train. Add the next cube.", svg=stack(train([RED, BLU, RED, BLU], s=64), train([], s=64, blanks=5), gap=24),
-             work="", a="red, blue, red, blue, then red. “The red comes next.”"),
+        dict(wide=True, prompt="Copy the train. Add the next cube.", svg=stack(train([BLU, YEL, BLU, YEL], s=64), train([], s=64, blanks=5), gap=24),
+             work="", multistep=False, a="blue, yellow, blue, yellow, then blue. “The blue comes next.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -101,7 +101,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Puts 2 the same (a, a):</b> “After date always comes ... banana.”"],
     youdo="Read each prompt aloud and point. Cubes and crayons (red, blue, yellow) on the tables. Check every child's first ★ problem.",
     skip="Protect: color the next cube. Leave the drawing (★★★) until copy and continue is secure.",
-    exit_items=["Child copies red, blue, red, blue with cubes and adds the next cube (red).", "Child says: “The pattern is red, blue. The red comes next.”"],
+    exit_items=["Child copies blue, yellow, blue, yellow with cubes and adds the next cube (blue).", "Child says: “The pattern is blue, yellow. The blue comes next.”"],
     showcall="Show an AB pattern with the last thing hidden. “Read the pattern. What comes next? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“The pattern is ___, ___.” “The ___ comes next.”",
@@ -166,7 +166,7 @@ attach(L, {
         _gd(intro="Look at the ball and car. What comes next?", steps=["Read it: ball, car, ball ...", "The last one is ball.", "Circle the car."],
             point="The part ball, car repeats. After ball comes car.", ell="Frame: “The car comes next.”", tier2="Point to each picture with them.",
             tell="“Say the pattern first.”", watch="Circling the ball. Response: “Read it: ball, car, ball ... After ball comes car.”"),
-        _gd(intro="Copy the cube train.", steps=["Look at the top cube: red.", "Color the cube under it red.", "Next: yellow. Keep going."],
+        _gd(intro="Copy the cube train.", steps=["Look at the first cube on top: red.", "Color the cube under it red.", "Next: yellow. Keep going."],
             tools=[{"k": "cube"}],
             point="★★ Copy item under item: each cube the same color as the one above.", ell="Say each color as you color.", tier2="Cover the rest; show one cube at a time.",
             tell="“Look up, then color under it.”", watch="Colors out of order. Response: “Is it the same as the top one? Look up, then color under it.”"),
@@ -176,11 +176,11 @@ attach(L, {
             reveals="Continues an AB pattern 2 more. Skip if overloaded."),
     ],
     "exit": [
-        _gd(intro="Copy the train. Add the next cube.", steps=["Build red, blue, red, blue.", "Add the next cube: red.", "Say: “The red comes next.”"],
+        _gd(intro="Copy the train. Add the next cube.", steps=["Build blue, yellow, blue, yellow.", "Add the next cube: blue.", "Say: “The blue comes next.”"],
             tools=[{"k": "cube"}],
-            point="Copy an AB pattern and continue it; the part that repeats tells what comes next.", reveals="Copies and adds red; names both parts. Note who adds any color.",
-            ell="Frame: “The pattern is red, blue. The red comes next.”", tier2="Allow real cubes.",
-            watch="Adding blue. Note it; do not correct during the exit ticket."),
+            point="Copy an AB pattern and continue it; the part that repeats tells what comes next.", reveals="Copies and adds blue; names both parts. Note who adds any color.",
+            ell="Frame: “The pattern is blue, yellow. The blue comes next.”", tier2="Allow real cubes.",
+            watch="Adding yellow. Note it; do not correct during the exit ticket."),
     ],
 })
 

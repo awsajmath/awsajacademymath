@@ -48,9 +48,9 @@ L = dict(
              notes="Show a small, a long and a tall box. Hold up a car, a pencil and a bottle. ASK: 'Which box could it fit in?' Try each. SAY: 'The tall box holds the bottle.'"),
     ],
     wedo=[
-        dict(prompt="Which cup holds more?", svg=cups(150, 80),
-             a="the big cup holds more",
-             notes="Fill both cups with water to the top. Pour each into a jug. ASK: 'Which cup holds more?' SAY: 'The big cup holds more. The small cup holds less.'"),
+        dict(prompt="Which bottle holds more?", svg=cups(160, 90, kinds=("bottle", "bottle")),
+             a="the big bottle holds more",
+             notes="Fill both bottles with water to the top. Pour each into a jug. ASK: 'Which bottle holds more?' SAY: 'The big bottle holds more. The small bottle holds less.'"),
         dict(prompt="Which holds more: the bucket or the cup?", svg=cups(160, 80, kinds=("bucket", "cup")),
              a="the bucket holds more",
              notes="Fill a cup with sand and tip it into the bucket. Do it again and again. SAY: 'The bucket holds more. The cup holds less.'"),
@@ -59,7 +59,7 @@ L = dict(
              notes="Fill one bottle to the top: 'full'. Pour some out: 'not full'. Tip it all out: 'empty'. Children show full (hand at the top) and empty (hand at the bottom)."),
         dict(prompt="Which holds more? Pour to find out.", svg=side(container("bottle", 0, 160), container("cup", 0, 110), gap=60, valign="bottom"),
              a="test it: fill one and pour into the other",
-             notes="Show a tall thin bottle and a short wide bowl. ASK: 'Which holds more? Guess.' Fill one and pour it into the other. SAY: 'Tall does not always hold more. We test it.'"),
+             notes="Show a tall thin bottle and a short wide cup. ASK: 'Which holds more? Guess.' Fill one and pour it into the other. SAY: 'Tall does not always hold more. We test it.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the one that holds more.", svg=_w(cups(70, 150, kinds=("cup", "bucket"), level=(0, 0))),
@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Guess, fill to the top, pour, say the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>What could be inside the box? A frog, not a camel.</li><li>Three boxes: what fits in each?</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks anything fits:</b> “Try it. Does it go in?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Big and small cups, bucket and cup, full and empty, tall bottle and wide bowl.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Big and small bottles, bucket and cup, full and empty, tall bottle and wide cup.</p>
 <h4>Watch for</h4><ul><li><b>Says the tall one holds more without testing:</b> “Let's pour and see.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Cups and a water or sand tray nearby.</p>
 <h4>Skip if overloaded</h4><p>Protect: circle the one that holds more. Leave the ★★★ drawing until this is secure.</p>""",
@@ -131,16 +131,16 @@ for p, g in zip(L["ido"], [
         ell="Name the boxes: small, long, tall.", tier2="Try real objects in real boxes.", watch="Choosing the small box for the pencil. Response: “The pencil is long. Is the small box long? Try it.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="Look at the big cup and the small cup.", steps=["Fill both cups to the top.", "Pour each into a jug.", "Say: “The big cup holds more.”"],
-        tools=[{"k": "jug"}], point="Fill one cup and pour it into the other. If it all fits, the second cup holds more.", say="“Which cup holds more? How do you know?”", student="“The big cup holds more. The small cup holds less.”",
-        ell="Frame: “The ___ holds more.”", tier2="Pour real water.", watch="Comparing cups that are not full. Response: “Fill to the top first, so we know how much it holds.”"),
+    _gd(intro="Look at the big bottle and the small bottle.", steps=["Fill both bottles to the top.", "Pour each into a jug.", "Say: “The big bottle holds more.”"],
+        tools=[{"k": "jug"}], point="Fill one bottle and pour it into the other. If it all fits, the second bottle holds more.", say="“Which bottle holds more? How do you know?”", student="“The big bottle holds more. The small bottle holds less.”",
+        ell="Frame: “The ___ holds more.”", tier2="Pour real water.", watch="Comparing bottles that are not full. Response: “Fill to the top first, so we know how much it holds.”"),
     _gd(intro="Look at the bucket and the cup.", steps=["Fill the cup.", "Tip it into the bucket.", "Do it again and again.", "Say: “The bucket holds more.”"],
         tools=[{"k": "jug"}], point="The bucket holds more: many cups of sand go in before it is full.", say="“Which holds the most? How do you know?”", student="“The bucket holds more.”",
         ell="Count the cups out loud together.", tier2="Use the sand tray.", watch="Saying the cup holds more (it was full first). Response: “It was full first because it holds less. Pour the cup in. Is the bucket full?”"),
     _gd(intro="Look at the bottles. Full or empty?", steps=["Point to the full bottle.", "Point to the empty bottle.", "Say each word."],
         tools=[{"k": "jug"}], point="Full: no more can go in. Empty: nothing inside. Half full is in between.", say="“Is it full or empty? How do you know?”", student="“It is full.” “It is empty.”",
         ell="Gesture: hand at the top, hand at the bottom.", tier2="Fill and empty a real bottle.", watch="Calling the middle bottle full. Response: “Can more go in? Yes. So it is not full.”"),
-    _gd(intro="Look at the tall bottle and the wide bowl.", steps=["Guess which holds more.", "Fill one.", "Pour it into the other.", "Say what you find."],
+    _gd(intro="Look at the tall bottle and the wide cup.", steps=["Guess which holds more.", "Fill one.", "Pour it into the other.", "Say what you find."],
         tools=[{"k": "jug"}], point="Tall does not always hold more. A wide one can hold more. Pour to find out.", say="“How can you find out? Why can we not just look?”", student="“I poured it. The ___ holds more.”",
         ell="Frame: “I think ___. I found ___.”", tier2="Do the pour with a partner.", watch="Choosing the tall one without testing. Response: “Tall is one way to be big. Wide is another. Let's pour and see.”"),
 ]): p["guide"] = g

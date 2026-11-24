@@ -29,8 +29,8 @@ L = dict(
     warm_domains=["Number", "Capacity", "Mass", "Shape"],
     warm=[],
     prereq=[
-        dict(q=f'Count the cars. How many?{V(line_of("car", 7, s=54, gap=16))}', a="7", slide="Count the cars. How many?"),
-        dict(q=f'How many? Do not count.{V(tenframe(5, s=50))}', a="5 (a full row)", slide="How many? Do not count."),
+        dict(q=f'Count the cars.{V(stack(line_of("car", 4, s=78, gap=18), line_of("car", 3, s=78, gap=18), gap=14))}', a="7", slide="Count the cars."),
+        dict(q=f'Find how many. Do not count.{V(tenframe(5, s=64))}', a="5 (a full row)", slide="Find how many. Do not count."),
     ],
     intro=dict(
         vocab=[("ten frame", "2 rows of 5 boxes"), ("row", "one line across"), ("represent", "show it another way")],
@@ -57,14 +57,14 @@ L = dict(
              notes="Count the dots: 6. A child fills the ten frame. Partners compare their ten frames: 'Do they look the same?'"),
     ],
     youdo=[
-        dict(stars=1, prompt="How many? Circle the number.", svg=_w(side(tenframe(6, s=56), _nums(6, 7, 8), gap=40)), a="6"),
+        dict(stars=1, prompt="Count the counters. Circle the number.", svg=_w(side(tenframe(6, s=56), _nums(6, 7, 8), gap=40)), a="6"),
         dict(stars=1, prompt="Color 7. Fill the top row first.", svg=_w(tenframe(0, s=64)), a="the top row (5) and 2 in the bottom row colored"),
-        dict(stars=2, prompt="Match the plate to the ten frame.", svg=match([dotplate(P8["4and4"], s=100), dotplate(P6["ring"], s=100)], [tenframe(6, s=30), tenframe(8, s=30)], gap=40, vgap=20),
+        dict(stars=2, prompt="Match the plate to the ten frame.", svg=match([dotplate(P8["4and4"], s=100), dotplate(P6["ring"], s=100)], [tenframe(6, s=40), tenframe(8, s=40)], gap=40, vgap=20),
              a="the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6"),
         dict(stars=3, prompt="Make 8. Draw more counters.", svg=_w(tenframe(6, s=64)), a="2 counters drawn in the bottom row (5 and 3 more = 8)"),
     ],
     exit=[
-        dict(wide=True, prompt="Build 7 on the ten frame. The top row is full. How many is that?", svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
+        dict(wide=True, prompt="1. Build 7 on the ten frame. 2. Find how many in the top row.", svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
              work="", a="7: top row 5 and 2 below; the full top row is 5"),
     ],
 )

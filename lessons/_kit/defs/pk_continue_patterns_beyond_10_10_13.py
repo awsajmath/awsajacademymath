@@ -1,8 +1,8 @@
 """PK4 · Continue patterns beyond 10 (10-13) (WRM Reception Summer Block 1 Step 2).
-Sources: the teaching slides (children count round a circle saying one number each; the child who says 13 sits down;
+Sources: the teaching slides (children count around a circle saying one number each; the child who says 13 sits down;
 What number comes after 10? After 12? Which number comes next?), the step page (notes and guidance, key questions,
 sentence stems "I can see 1 ten and ___", "___ and ___ makes ___", "___ comes after ___"; adult-led learning: What's
-the time, Mr Wolf?, counting round the circle to 13, throwing balls into crates, a 1 to 13 track with a 1 to 3 dice)
+the time, Mr Wolf?, counting around the circle to 13, throwing balls into crates, a 1 to 13 track with a 1 to 3 dice)
 and its Guide D teaching guide. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, numcard
 from defs._g1_shapes import solid
@@ -47,13 +47,13 @@ L = dict(
         stem="___ comes after ___.",
     ),
     ido=[
-        dict(prompt="The children count round the circle. What comes after 10?", svg=kids_count([8, 9, 10, "?"], h=160, gap=120),
+        dict(prompt="The children count around the circle. What comes after 10?", svg=kids_count([8, 9, 10, "?"], h=160, gap=120),
              a="11. “11 comes after 10.”",
              notes="Stand in a circle. Each child says one number. Stop at 10. ASK: 'What comes after 10?' Point along a number track: '10 ... 11.' "
                    "All say: '11 comes after 10.'"),
         dict(prompt="What comes after 12? The child who says 13 sits down.", svg=kids_count([10, 11, 12, "?"], h=160, gap=120),
              a="13. “13 comes after 12.”",
-             notes="Count round the circle again from 10. ASK: 'What comes after 12?' (13) The child who says 13 sits down. "
+             notes="Count around the circle again from 10. ASK: 'What comes after 12?' (13) The child who says 13 sits down. "
                    "Start again from 0. Keep going until one child is standing."),
     ],
     wedo=[
@@ -75,12 +75,12 @@ L = dict(
                    "A child shows Tiny the gap: '12 comes after 11.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the number that comes after 10.", svg=stack(ntrack(8, 11, s=78, hide=(11,)), cards([11, 9], w=90, h=104, fs=62, gap=70), gap=36, write=True),
-             a="11"),
+        dict(stars=1, prompt="Circle the number that comes after 11.", svg=stack(ntrack(9, 12, s=78, hide=(12,)), cards([12, 10], w=90, h=104, fs=62, gap=70), gap=36, write=True),
+             a="12"),
         dict(stars=1, prompt="Count on. Circle what comes next.", svg=stack(ntrack(10, 13, s=78, hide=(13,)), cards([13, 10], w=90, h=104, fs=62, gap=70), gap=36, write=True),
              a="13"),
-        dict(stars=2, prompt="Find the missing number. Circle it.", svg=stack(ntrack(9, 13, s=70, hide=(12,)), cards([12, 21], w=90, h=104, fs=62, gap=70), gap=36, write=True),
-             a="12"),
+        dict(stars=2, prompt="Find the missing number. Circle it.", svg=stack(ntrack(9, 13, s=70, hide=(11,)), cards([11, 10], w=90, h=104, fs=62, gap=70), gap=36, write=True),
+             a="11"),
         dict(stars=3, prompt="Draw the counters for 13.", svg=_draw_rows(s=40),
              a="3 counters in the empty frame: 10 and 3 is 13"),
     ],
@@ -110,7 +110,7 @@ L["guide"] = gdict(
     words=[("after", "the next number when we count"), ("next", "the number that comes now"), ("pattern", "it repeats: 10 and 1, 10 and 2, 10 and 3")],
     tw=["“What number comes after ___?”", "“Which number comes next?”", "“What pattern can you see?”", "“What do you notice about that number?”"],
     routine="Point to the number, count on, say it, move the counter.",
-    ido=["Count round the circle: what comes after 10?", "After 12: the child who says 13 sits down."],
+    ido=["Count around the circle: what comes after 10?", "After 12: the child who says 13 sits down."],
     ido_watch=("Says 12 after 10", "“Point and count: 10 ... the next one is 11.”"),
     wedo="The next number on a track, the pattern 10 and 1, 10 and 2, 10 and 3, the dice track game to 13, Tiny the puppet makes a counting mistake.",
     wedo_watch=("Confuses after and before", "“After means the next one. Point that way.”"),
@@ -120,7 +120,7 @@ L["guide"] = gdict(
     showcall="Point to 12 on the track. “What comes after 12? How do you know?” (13: I counted on 1)",
     stems=["“___ comes after ___.”", "“___ is the next number.”", "“I can see 1 ten and ___.”"],
     support="Build a cube train and point along it as you count on 11, 12, 13.",
-    resources="WRM Reception Summer Block 1 Step 2 slides and adult-led ideas (counting round the circle, What's the time, Mr Wolf?, crates and balls, a 1 to 13 track with a 1 to 3 dice). Materials: a number track 1 to 13, a 1 to 3 dice, counters, ten frames, a puppet.",
+    resources="WRM Reception Summer Block 1 Step 2 slides and adult-led ideas (counting around the circle, What's the time, Mr Wolf?, crates and balls, a 1 to 13 track with a 1 to 3 dice). Materials: a number track 1 to 13, a 1 to 3 dice, counters, ten frames, a puppet.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: hold a real cube and ball; pour water into a real glass.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: after, next, pattern.", point="After 10 we say 11, 12, 13.",
@@ -149,7 +149,7 @@ attach(L,
             ell="Point forward on the track for “after”.", tier2="Walk from 10 to 11 on a floor track.",
             watch="Saying 12. Response: “After means just 1 more: 10 ... 11.”"),
         _gd(intro="In this problem we say what comes after 12.",
-            steps=["Count round: 10, 11, 12.", "Say the next number: 13.", "The child who says 13 sits down."],
+            steps=["Count around: 10, 11, 12.", "Say the next number: 13.", "The child who says 13 sits down."],
             tools=[NT(hide=[13], marker=12)],
             point="13 comes after 12. It is 1 more than 12: a ten and 3.", say="“Who says 13? Why 13?”", student="“13 comes after 12.”",
             ell="Stress “thir-teen”.", tier2="Hold a number card for your number.",
@@ -182,21 +182,21 @@ attach(L,
             watch="Missing the error. Response: “Count with me. Each number is 1 more. Which number did Tiny miss?”"),
     ],
     youdo=[
-        _gd(intro="In this problem we find the number after 10.",
-            steps=["Point and say: 8, 9, 10.", "Step to the gap.", "Circle 11."],
-            tools=[NT(1, 13, hide=[11], marker=10)],
-            point="11 comes after 10: 1 more than 10.", ell="Frame: “11 comes after 10.”", tier2="Step along a floor track.",
-            tell="“Count on 1.”", watch="Circling 9. Response: “9 is before 10. After means the next one: 1 more.”"),
+        _gd(intro="In this problem we find the number after 11.",
+            steps=["Point and say: 9, 10, 11.", "Step to the gap.", "Circle 12."],
+            tools=[NT(1, 13, hide=[12], marker=11)],
+            point="12 comes after 11: 1 more than 11, a ten and 2.", ell="Frame: “12 comes after 11.”", tier2="Step along a floor track.",
+            tell="“Count on 1.”", watch="Circling 10. Response: “10 is before 11. After means the next one: 1 more.”"),
         _gd(intro="In this problem we count on to 13.",
             steps=["Point and say: 10, 11, 12.", "Say the next number.", "Circle 13."],
             tools=[NT(9, 13, hide=[13], marker=12)],
             point="13 comes after 12: 1 more than 12.", ell="Frame: “13 is the next number.”", tier2="Move a counter along the track.",
             tell="“What comes after 12?”", watch="Circling 10. Response: “Count on, not back. 12 and 1 more?”"),
         _gd(intro="In this problem we find the missing number.",
-            steps=["Count along: 9, 10, 11.", "Stop at the gap.", "Say: 12.", "Circle 12."],
-            tools=[NT(9, 13, hide=[12])],
-            point="★★ Find the missing number: each number is 1 more than the one before.", ell="Forced choice: “12 or 21?”", tier2="Count on a full number track first.",
-            tell="“Say every number.”", watch="Circling 21. Response: “Say it: twelve. Twelve is a ten and 2: 1 then 2.”"),
+            steps=["Count along: 9, 10.", "Stop at the gap.", "Say: 11.", "Circle 11."],
+            tools=[NT(9, 13, hide=[11])],
+            point="★★ Find the missing number: each number is 1 more than the one before. 11 is 1 more than 10.", ell="Forced choice: “10 or 11?”", tier2="Count on a full number track first.",
+            tell="“Say every number.”", watch="Circling 10. Response: “10 is before the gap. Count on 1 from 10: 11.”"),
         _gd(intro="In this problem we draw the counters for 13.",
             steps=["Say: 10 and 1, 10 and 2.", "Say: 10 and 3.", "Draw 3 counters."],
             tools=[TF(13)],

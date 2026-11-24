@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The + and = signs. Only ever showing 5 and 5.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (taller tower), box 2 is harder (1 more than 7). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Find the full ten frame: 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practise touch and count with 10 cubes in a line before arranging.</div>""",
+<div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practice touch and count with 10 cubes in a line before arranging.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them (sweep a big circle round the set)</li><li><b>arrangement</b> = the way we lay them out</li><li><b>the same</b> = not changed</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“I moved them. Is it still 10?”</li><li>“Show me a different way to make 10.”</li></ul>
 <h4>Resources</h4><p>10 pom-poms or counters per pair, two trays, ten frames, loose parts (shells, buttons, conkers), the book Ten Black Dots.</p>""",
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
         point="A ten frame has 10 boxes. Full, no empty box, means 10.", say="“Is it full? Then it is 10.”", ell="Pat each box: “full”.",
         tier2="Count the counters with a finger. Point to the empty box: that is why this one is not 10.",
         watch="Circling the 9 frame. Response: “Look: one box is empty. Is it full?”",
-        stuck="Gate: if a child cannot count 10 the same way twice, practise touch and count with 10 cubes before the lesson."),
+        stuck="Gate: if a child cannot count 10 the same way twice, practice touch and count with 10 cubes before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, arrangement, the same.",
                        point="10 is still 10, however we lay it out.",
