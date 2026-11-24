@@ -93,6 +93,7 @@ body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { 
 .p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
 .p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
+.p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
 .gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
 .gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
@@ -134,7 +135,7 @@ function paginate(){
   const p1 = blocks.find(b => b.classList.contains('p1'));
   const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
   pack(0);
-  for (const t of ['t1', 't2']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
+  for (const t of ['t1', 't2', 't3']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
   let best = 0, bestN = pack(0);
   for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
   if (+document.body.dataset.level !== best) pack(best);
