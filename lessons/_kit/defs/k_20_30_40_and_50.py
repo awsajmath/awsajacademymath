@@ -23,11 +23,11 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 3 · Step 2",
     warm_domains=["More/less", "Compare", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'<b>1 less</b> than 9 is<p class="big">{SBOX}</p>', a="8", slide="1 less than 9 is ___"),
-             high=dict(q=f'<b>1 more</b> than 17 is<p class="big">{SBOX}</p>', a="18", slide="1 more than 17 is ___")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([10, 7])}', a="7", slide="Which is smaller: 10 or 7?"),
-             high=dict(q=f'Circle the <b>smallest</b> number.{choices([9, 5, 7])}', a="5", slide="Which is smallest: 9, 5 or 7?")),
-        dict(low=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the triangle (3rd shape)", slide="Circle the triangle."),
+        dict(low=dict(q=f'Draw <b>1 more</b> counter. How many now?<div class="vis">{tfn(8, cell=26, write=True)}</div><p class="big">{SBOX}</p>', a="9", slide="Draw 1 more counter. How many now?"),
+             high=dict(q=f'There are 17 cubes. Add <b>1 more</b> cube. How many now?<p class="big">{SBOX}</p>', a="18", slide="There are 17 cubes. Add 1 more cube. How many now?")),
+        dict(low=dict(q=f'Which is <b>less</b>, 10 or 7? Circle it.{choices([10, 7])}', a="7", slide="Which is less, 10 or 7? Circle it."),
+             high=dict(q=f'Which number is the <b>smallest</b>? Circle it.{choices([9, 5, 7])}', a="5", slide="Which number is the smallest? Circle it: 9, 5 or 7.")),
+        dict(low=dict(q=f'Which shape is a <b>square</b>? Circle it.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the square (2nd shape)", slide="Which shape is a square? Circle it."),
              high=dict(q=f'How many <b>circles</b>?<div class="vis">{wshapes("circle", "square", "circle_s", "tri", "circle")}</div><p class="big">{SBOX}</p>', a="3", slide="How many circles?")),
         dict(low=dict(q=f'Circle the <b>shorter</b> ribbon.<div class="vis">{ribbons(130, 220)}</div>', a="the top ribbon", slide="Circle the shorter ribbon."),
              high=dict(q=f'Circle the <b>longest</b> ribbon.<div class="vis">{ribbons(170, 120, 230)}</div>', a="the bottom ribbon", slide="Circle the longest ribbon.")),
@@ -96,7 +96,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> group into full tens, then count the tens: 10, 20, 30. 3 tens make 30, not 3.</div>
 <h4>Key model</h4><p>Full ten frames and bundles of 10 straws, then base 10 tens.</p>
 <h4>Avoid</h4><p>Numbers between the tens (34, 47): this step is only 20, 30, 40 and 50. Counting a full ten frame one by one.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is 10.</li><li>12 is 1 ten and 2 ones.</li><li>2 tens is equal to 20.</li></ul>
 <div class="dnm"><b>Gate:</b> if a full ten frame is still counted one by one, stay here. Run the TA pre-teach: 10 counters into a frame, “10 ones is equal to 1 ten.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ones</b> = single things</li><li><b>ten</b> = 10 ones together</li><li><b>tens</b> = how many full groups of 10</li></ul>
@@ -113,7 +113,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones in ___.” “There are ___ tens in ___.” “10 ones is equal to 1 ten.”</p><h4>Support</h4><p>Ten frames, counters and tens rods on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find the numbers on the number track to compare; trace each shape with a finger; lay real ribbons or paper strips side by side.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: draw the new counter in the next empty box and count again; for 17 cubes, say 17 and count on 1 with a real cube; find the numbers on the number track to compare; trace each shape with a finger; lay real ribbons or paper strips side by side.")
 for p, g in zip(L["prereq"], [
     _gd(point="A full ten frame is 10.", say="“Don't count. A full frame is ...?”", ell="Frame: “It is full. It is 10.”", tier2="Count the 10 counters once, then say “one ten”.",
         watch="Counting one by one every time. Response: “Is every box full? A full frame is 10.”"),

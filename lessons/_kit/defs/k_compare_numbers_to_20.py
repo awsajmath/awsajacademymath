@@ -6,7 +6,7 @@ import svg
 from defs.k_number_bonds_to_10 import wshapes, wtowers
 from lessons import SBOX, choices, yes_no, _gd
 from defs._k_w09 import trk
-from defs._w07_k import frames20, named, line20, cmpc, jars, pencils, fr, frs, pick, PHRASES
+from defs._w07_k import frames20, named, line20, cmpc, jars, pencils, objs, fr, frs, pick, PHRASES
 
 LR = lambda a, b: f'<b>{a} · {b}</b>'
 
@@ -22,11 +22,11 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Count on.<div class="vis">{trk([9, 10, 11, None], cell=50, h=48, fs=24)}</div>', a="12", slide="Count on: 9, 10, 11, ___"),
              high=dict(q=f'Count back.<div class="vis">{trk([18, 17, 16, None], cell=50, h=48, fs=24)}</div>', a="15", slide="Count back: 18, 17, 16, ___")),
-        dict(low=dict(q=f'<b>1 more</b> than 6 is<p class="big">{SBOX}</p>', a="7", slide="1 more than 6 is ___"),
-             high=dict(q=f'<b>1 less</b> than 13 is<p class="big">{SBOX}</p>', a="12", slide="1 less than 13 is ___")),
-        dict(low=dict(q=f'Circle the <b>rectangle</b>.<div class="vis">{wshapes("square", "rect", "circle")}</div>', a="the rectangle (2nd shape)", slide="Circle the rectangle."),
+        dict(low=dict(q=f'6 frogs. <b>1 more</b> frog jumps in. How many frogs now?<div class="vis">{objs("frog", 6, s=40)}</div><p class="big">{SBOX}</p>', a="7", slide="6 frogs. 1 more frog jumps in. How many frogs now?"),
+             high=dict(q=f'Which number is <b>1 less</b> than 13? Circle it.{choices([14, 12, 3])}', a="12", slide="Which number is 1 less than 13? Circle it: 14, 12 or 3.")),
+        dict(low=dict(q=f'Put an X on the <b>square</b>.<div class="vis">{wshapes("circle", "square", "tri")}</div>', a="the square (2nd shape)", slide="Put an X on the square."),
              high=dict(q=f'How many <b>triangles</b>?<div class="vis">{wshapes("tri", "circle", "tri_down", "square", "tri_thin")}</div><p class="big">{SBOX}</p>', a="3", slide="How many triangles?")),
-        dict(low=dict(q=f'Circle the <b>longer</b> pencil.<div class="vis">{pencils(130, 210)}</div>', a="the bottom pencil", slide="Circle the longer pencil."),
+        dict(low=dict(q=f'Which pencil is <b>longer</b>? Circle it.<div class="vis">{pencils(130, 210)}</div>', a="the bottom pencil", slide="Which pencil is longer? Circle it."),
              high=dict(q=f'Circle the <b>shortest</b> pencil.<div class="vis">{pencils(170, 230, 110)}</div>', a="the bottom pencil", slide="Circle the shortest pencil.")),
     ],
     prereq=[
@@ -80,7 +80,7 @@ L = dict(
              work=yes_no() + fr(f"14 is {LR('greater', 'less')} than 8."), a="No. 14 has a ten and 8 has no ten. 14 is greater than 8."),
     ],
     exit=[
-        dict(wide=True, prompt="Write &lt; or &gt;.", svg=cmpc((15, 13)), work=fr("15 is " + pick("greater than", "less than") + " 13."), a="15 > 13. 15 is greater than 13."),
+        dict(wide=True, prompt="Write &lt; or &gt;: 15 ○ 13.", svg=cmpc((15, 13)), work="", a="15 > 13"),
         dict(wide=True, prompt="Circle the words that fit: 12 is ___ 15.", work=fr("12 is " + PHRASES + " 15."), a="12 is less than 15."),
     ],
 )
@@ -110,7 +110,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>Two ten frames, counters and a 0 to 20 number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch each box on the track and say the numbers; show 6 counters and add 1, or 13 and take 1; trace each shape with a finger; lay real pencils side by side.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch each box on the track and say the numbers; count the frogs, then count on 1 more; find 13 on a number track and step back 1; trace each shape with a finger; lay real pencils side by side.")
 for p, g in zip(L["prereq"], [
     _gd(point="Read a teen number on two ten frames.", say="“One full ten and how many more?”", ell="Frame: “1 ten and 6 ones is 16.”", tier2="Count on from 10: touch each counter in the second frame.",
         watch="Counting every counter from 1 and losing track. Response: “The full frame is 10. Start at 10: 11, 12 ...”"),

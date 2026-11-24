@@ -7,7 +7,7 @@ from lessons import SBOX, choices, yes_no, _gd
 from defs.k_number_bonds_to_10 import wshapes, wtowers
 from defs._k_w09 import tfn, trk
 from defs._g2_numberline import nl
-from defs._w07_k import objs, fr, frs, pick, _w
+from defs._w07_k import objs, two_groups, fr, frs, pick, _w
 
 
 def ones(a, b, miss, W=560, fs=26):
@@ -28,13 +28,13 @@ L = dict(
     warm_domains=["Count", "Compare", "Shape", "Length"],
     warm=[
         dict(low=dict(q=f'How many cars?<div class="vis">{objs("car", 6, s=42)}</div><p class="big">{SBOX}</p>', a="6", slide="How many cars?"),
-             high=dict(q=f'How many counters?<div class="vis">{tfn(14, cell=22)}</div><p class="big">{SBOX}</p>', a="14", slide="How many counters?")),
-        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([10, 8])}', a="10", slide="Which is bigger: 10 or 8?"),
-             high=dict(q=f'Circle the <b>greatest</b> number.{choices([18, 12, 15])}', a="18", slide="Which is greatest: 18, 12 or 15?")),
-        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{wshapes("tri", "square", "circle")}</div>', a="the square (2nd shape)", slide="Circle the square."),
+             high=dict(q=f'How many cookies?<div class="vis">{objs("cookie", 14, s=38)}</div><p class="big">{SBOX}</p>', a="14", slide="How many cookies?")),
+        dict(low=dict(q=f'Which box has <b>more</b> pears? Circle it.<div class="vis">{two_groups("pear", 9, 6, s=32)}</div>', a="the 1st box (9 pears)", slide="Which box has more pears? Circle it."),
+             high=dict(q=f'Which number is the <b>greatest</b>? Circle it.{choices([18, 12, 15])}', a="18", slide="Which number is the greatest? Circle it: 18, 12 or 15.")),
+        dict(low=dict(q=f'Put an X on the <b>circle</b>.<div class="vis">{wshapes("tri", "square", "circle")}</div>', a="the circle (3rd shape)", slide="Put an X on the circle."),
              high=dict(q=f'How many <b>squares</b>?<div class="vis">{wshapes("square", "rect", "square_s", "circle")}</div><p class="big">{SBOX}</p>', a="2", slide="How many squares?")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(8, 5)}</div>', a="the 2nd tower", slide="Circle the shorter tower."),
-             high=dict(q=f'Circle the <b>tallest</b> tower.<div class="vis">{wtowers(5, 9, 7)}</div>', a="the middle tower", slide="Circle the tallest tower.")),
+        dict(low=dict(q=f'Which tower is <b>shorter</b>? Circle it.<div class="vis">{wtowers(8, 5)}</div>', a="the 2nd tower", slide="Which tower is shorter? Circle it."),
+             high=dict(q=f'Which tower is the <b>tallest</b>? Circle it.<div class="vis">{wtowers(5, 9, 7)}</div>', a="the middle tower", slide="Which tower is the tallest? Circle it.")),
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([36, 37, 38, None], cell=50, h=48, fs=24)}</div>', a="39", slide="Count on: 36, 37, 38, ___"),
@@ -85,10 +85,10 @@ L = dict(
              work=yes_no() + fr("It goes up in {S}."), a="No. 10 is on the next mark, so it goes up in 10s."),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the number line: 30, 31, ___, ___, ___, 35.", svg=nl(30, 35, 5, labels=[30, 31, 35], W=560, fs=26),
-             work=fr("30, 31, {S}, {S}, {S}, 35"), a="32, 33, 34"),
+        dict(wide=True, prompt="Complete the number line: 30, 31, ___, ___, ___, 35.", svg=nl(30, 35, 5, labels=[30, 31, 35], boxes=(32, 33, 34), W=560, fs=26),
+             work="", a="32, 33, 34"),
         dict(wide=True, prompt="A number line goes 0, 10, ___, ___, 40, 50. Fill the gaps. What does it go up in?",
-             svg=nl(0, 50, 5, labels=[0, 10, 40, 50], W=560, fs=26), work=fr("0, 10, {S}, {S}, 40, 50") + fr("It goes up in {S}."), a="20, 30. It goes up in 10s."),
+             svg=nl(0, 50, 5, labels=[0, 10, 40, 50], boxes=(20, 30), W=560, fs=26), work=fr("It goes up in {S}."), a="20, 30. It goes up in 10s."),
     ],
 )
 
@@ -117,7 +117,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The first number is ___.” “The last number is ___.” “It goes up in ___.” “The number goes on the mark.”</p><h4>Support</h4><p>A 0 to 50 number line and number cards on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count each car once, and count on from 10 in the second frame; find the numbers on a number track to compare; trace each shape with a finger; build the towers with real cubes.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count each car or cookie once, in rows; match the pears one to one, and find the numbers on a number track to compare; trace each shape with a finger; build the towers with real cubes.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on past 30.", say="“Count on from 36.”", ell="Choral count with a finger on each box.", tier2="Use a 1 to 50 grid; move a counter.",
         watch="Writing 310 or 40. Response: “After 38 comes 39. Then a new ten.”"),

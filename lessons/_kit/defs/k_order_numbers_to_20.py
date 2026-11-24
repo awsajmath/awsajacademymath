@@ -21,12 +21,12 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 1 · Step 12",
     warm_domains=["Words", "Count", "Shape", "Length"],
     warm=[
-        dict(low=dict(q=f'Circle <b>eight</b>.{choices([3, 8, 6])}', a="8", slide="Which number is eight: 3, 8 or 6?"),
-             high=dict(q=f'Circle <b>seventeen</b>.{choices([70, 7, 17])}', a="17", slide="Which number is seventeen: 70, 7 or 17?")),
+        dict(low=dict(q=f'Write the number.<p class="big"><b>eight</b> = {SBOX}</p>', a="8", slide="Write the number: eight = ___"),
+             high=dict(q=f'Write the number.<p class="big"><b>seventeen</b> = {SBOX}</p>', a="17", slide="Write the number: seventeen = ___")),
         dict(low=dict(q=f'How many stars?<div class="vis">{objs("star", 8, s=38)}</div><p class="big">{SBOX}</p>', a="8", slide="How many stars?"),
              high=dict(q=f'How many apples?<div class="vis">{objs("apple", 13, s=34)}</div><p class="big">{SBOX}</p>', a="13", slide="How many apples?")),
-        dict(low=dict(q=f'Circle the <b>square</b>.<div class="vis">{wshapes("circle", "tri", "square")}</div>', a="the square (3rd shape)", slide="Circle the square."),
-             high=dict(q=f'Circle the <b>2</b> rectangles.<div class="vis">{wshapes("rect", "square", "rect")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 rectangles.")),
+        dict(low=dict(q=f'Which shape is a <b>circle</b>? Circle it.<div class="vis">{wshapes("tri", "square", "circle_s")}</div>', a="the circle (3rd shape)", slide="Which shape is a circle? Circle it."),
+             high=dict(q=f'Circle <b>all</b> the squares.<div class="vis">{wshapes("square", "rect", "tri", "square_s")}</div>', a="the 1st and 4th shapes (2 squares)", slide="Circle all the squares.")),
         dict(low=dict(q=f'Circle the <b>longer</b> ribbon.<div class="vis">{ribbons(200, 120)}</div>', a="the top ribbon", slide="Circle the longer ribbon."),
              high=dict(q=f'Circle the <b>2</b> ribbons that are the same length.<div class="vis">{ribbons(150, 210, 150)}</div>', a="the top and bottom ribbons", slide="Circle the 2 ribbons that are the same length.")),
     ],
@@ -116,7 +116,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is the greatest.” “___ is the smallest.” “In order: ___, ___, ___.”</p><h4>Support</h4><p>A 0 to 20 number line, ten frames and cubes on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: say each number on the cards aloud and match the word; touch and count each picture once; trace each shape with a finger; lay real ribbons or strips side by side.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: say the word slowly and show it with counters before writing the number; touch and count each picture once; trace each shape with a finger; lay real ribbons or strips side by side.")
 for p, g in zip(L["prereq"], [
     _gd(point="Compare two numbers with &lt; or &gt;.", say="“Is 14 greater or less than 16?”", ell="Frame: “14 is less than 16.”", tier2="Find both on the 0 to 20 line.",
         watch="Writing &gt;. Response: “Say the words first. The open side faces the greater number.”"),

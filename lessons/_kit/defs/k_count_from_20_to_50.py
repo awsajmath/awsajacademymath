@@ -6,7 +6,7 @@ import svg
 from lessons import SBOX, choices, yes_no, _gd
 from defs.k_number_bonds_to_10 import wshapes
 from defs._k_w09 import tfn, trk, hwin, b10
-from defs._w07_k import objs, pencils, fr, frs, pick
+from defs._w07_k import objs, pencils, trains, fr, frs, pick
 
 T = dict(cell=62, h=56, fs=27)
 T2 = dict(cell=56, h=54, fs=25)
@@ -23,11 +23,11 @@ L = dict(
     warm=[
         dict(low=dict(q=f'How many balls?<div class="vis">{objs("ball", 7, s=38)}</div><p class="big">{SBOX}</p>', a="7", slide="How many balls?"),
              high=dict(q=f'How many counters?<div class="vis">{tfn(17, cell=22)}</div><p class="big">{SBOX}</p>', a="17", slide="How many counters?")),
-        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([7, 5])}', a="7", slide="Which is bigger: 7 or 5?"),
+        dict(low=dict(q=f'Which is <b>more</b>, 7 or 5? Circle it.{choices([7, 5])}', a="7", slide="Which is more, 7 or 5? Circle it."),
              high=dict(q=f'Circle the <b>greatest</b> number.{choices([3, 8, 5])}', a="8", slide="Which is greatest: 3, 8 or 5?")),
-        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the circle (2nd shape)", slide="Circle the circle."),
-             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("rect", "tri_thin", "square")}</div>', a="the thin triangle (2nd shape)", slide="Circle the triangle.")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> pencil.<div class="vis">{pencils(220, 140)}</div>', a="the bottom pencil", slide="Circle the shorter pencil."),
+        dict(low=dict(q=f'Put an X on the <b>triangle</b>.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the triangle (3rd shape)", slide="Put an X on the triangle."),
+             high=dict(q=f'Circle the <b>2</b> shapes that are the same.<div class="vis">{wshapes("tri", "circle", "rect", "circle")}</div>', a="the 2nd and 4th shapes (the 2 circles)", slide="Circle the 2 shapes that are the same.")),
+        dict(low=dict(q=f'Which cube train is <b>shorter</b>? Circle it.<div class="vis">{trains(8, 5)}</div>', a="the bottom train", slide="Which cube train is shorter? Circle it."),
              high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{pencils(120, 190, 190)}</div>', a="the 2nd and 3rd pencils", slide="Circle the 2 pencils that are the same length.")),
     ],
     prereq=[
@@ -77,7 +77,7 @@ L = dict(
              work=fr("Jo says 29: " + pick("Yes", "No")) + fr("Mo says 29: " + pick("Yes", "No")), a="Yes and yes. 29 is between 21 and 36, so both say it."),
     ],
     exit=[
-        dict(wide=True, prompt="Fill in the track: 38, 39, ___, ___, 42.", svg=trk([38, 39, None, None, 42], **T), work=fr("38, 39, {S}, {S}, 42"), a="40, 41"),
+        dict(wide=True, prompt="Fill in the track: 38, 39, ___, ___, 42.", svg=trk([38, 39, None, None, 42], **T), work="", a="40, 41"),
         dict(wide=True, prompt="What comes before 44? What comes after 32?", work=frs("Before 44 is {B}.", "After 32 is {B}."), a="43 · 33"),
     ],
 )
@@ -107,7 +107,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.” “I am counting forwards / backwards.”</p><h4>Support</h4><p>A 1 to 50 grid and a counter to move on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count each ball once, and count on from 10 in the second frame; find both numbers on a number track; trace each shape with a finger; lay real pencils side by side.")
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count each ball once, and count on from 10 in the second frame; find both numbers on a number track; trace each shape with a finger; build the trains with real cubes and lay real pencils side by side.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count on to 20.", say="“Count on from 15.”", ell="Choral count with a finger on each box.", tier2="Use a 0 to 20 number line; hop one mark at a time.",
         watch="Starting again from 1. Response: “Start at 15. Say the next one.”"),
@@ -146,8 +146,8 @@ for p, g in zip(L["youdo"], [
         tell="“Backwards: the numbers get smaller.”", watch="Writing 28, 29 (turns around). Response: “Are we counting forwards or backwards?”"),
     _gd(point="★★ Fill both sides of a forwards track.", ell="Frame: “Before 41 is 40.”", tier2="Fill the right side first, then the left.", steps="1. Before 41: 40. 2. After 43: 44, 45.",
         tell="“Start from a number you know.”", watch="Writing 39 in the first box. Response: “Just 1 before 41.”"),
-    _gd(point="★★ Fill both sides of a backwards track.", ell="Point down for backwards.", tier2="Read the track aloud first: 36, 35, 34.", steps="1. The track counts back. 2. Before 36 on this track: 37. 3. After 34: 33, 32.",
-        tell="“Check which way the track goes.”", watch="Writing 35 in the first box. Response: “This track goes down. What comes just before 36 here?”"),
+    _gd(point="★★ Fill both sides of a backwards track.", ell="Point down for backwards.", tier2="Read the track aloud first: 36, 35, 34.", steps="1. The track counts back. 2. The box left of 36 is 1 more: 37. 3. Then 1 less each box: 33, 32.",
+        tell="“Check which way the track goes.”", watch="Writing 35 in the first box. Response: “This track goes down. What is 1 more than 36?”"),
     _gd(point="★★ Before and after past 20.", ell="Frames: “Before 31 is ___.”", tier2="Use the grid: one box left, one box right.", steps="1. Before 31: 30. 2. After 47: 48. 3. After 29: 30, 31.",
         tell="“Before is 1 less. After is 1 more.”", watch="Writing 32 for before 31. Response: “Before means 1 less.”"),
     _gd(point="★★★ A backwards track with both ends missing.", ell="Say the track aloud, going down.", tier2="Cover all but one empty box at a time.", steps="1. The track goes down: 24, 23. 2. Left side: 25, 26, 27. 3. Right side: 22, 21, 20.",
