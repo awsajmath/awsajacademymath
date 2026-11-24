@@ -1133,5 +1133,11 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:17"
+ },
+ "PK_Conceptual_subitising": {
+  "hash": "1dc41256b0e30aa1dfaf5e16d32a140d2ed83c4644357a54ab337c12027d4a2d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:17"
  }
 }

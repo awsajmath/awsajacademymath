@@ -37,7 +37,7 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(110, 190, 110)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
-        dict(q=f'Complete the bond.<div class="vis">{grid_counters(2, 2)}</div><p class="big">2 + {SBOX} = 4</p>', a="2", slide="What goes with 2 to make 4?"),
+        dict(q=f'2 and ___ make 4.<div class="vis">{grid_counters(2, 2)}</div><p class="big">{SBOX}</p>', a="2", slide="2 and ___ make 4."),
         dict(q=f'Count them all.<div class="vis">{crow(5, 1, r=13, gap=30, split=True)}</div><p class="big">{SBOX}</p>', a="6", slide="5 red and 1 yellow. How many altogether?"),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 4], r=24)}</div>', a="8", slide="The parts are 4 and 4. What is the whole?"),
     ],

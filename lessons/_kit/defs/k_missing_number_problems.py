@@ -43,7 +43,7 @@ L = dict(
     prereq=[
         dict(q=f'Find 1 less than 6.{vis(tfn(6, cell=26))}{big("{B}")}', a="5", slide="Find 1 less than 6."),
         dict(q=f'Count them all.{vis(crow(4, 2, r=13, gap=30, split=True))}{big("{B}")}', a="6", slide="4 red and 2 yellow. How many altogether?"),
-        dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 4], r=24))}', a="7", slide="The parts are 3 and 4. Find the whole."),
+        dict(q=f'The parts are 3 and 4. Circle the whole.{choices([3, 7, 4])}', a="7", slide="The parts are 3 and 4. Circle the whole: 3, 7 or 4."),
     ],
     intro=dict(
         vocab=[("missing number", "the number in the box"), ("part", "some of it"), ("whole", "all of it")],
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model with counters, First, Then, Now stories, a 0 to 10 number line.</p>
 <h4>Avoid</h4><p>Adding every number in sight (5 + 9 = 14 for 5 + ___ = 9). Kindergarten numbers stay within 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (last term), count in 10s (last month), number line to 100 (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>1 less than 6 is 5.</li><li>Add 2 groups: 4 and 2 make 6.</li><li>Find the whole: 3 and 4 make 7.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>1 less than 6 is 5.</li><li>Add 2 groups: 4 and 2 make 6.</li><li>Circle the whole: 3 and 4 make 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot find the whole from 2 parts, stay with part-whole counters before any boxes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>missing number</b> = the number in the box</li><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the box a part or the whole?”</li><li>“What is the whole? What part do we know?”</li><li>“Can a part be bigger than the whole?”</li></ul>
@@ -146,9 +146,9 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count 4 red and 2 yellow.", steps=["Count the red: 4.", "Count on the yellow: 5, 6.", "Write 6."], tools=[PW("?", 4, 2, 6), CT(6)],
         point="Two parts together make the whole.", ell="Frame: “There are 6 altogether.”", tier2="Touch each counter once.",
         watch="Writing 4. Response: “Count the yellow too.”"),
-    _gd(intro="In this problem the parts are 3 and 4. We find the whole.", steps=["Point to the parts: 3 and 4.", "Count on from 4: 5, 6, 7.", "Write 7 in the whole."], tools=[PW("?", 3, 4, 7)],
+    _gd(intro="In this problem the parts are 3 and 4. We circle the whole.", steps=["The parts are 3 and 4.", "Count on from 4: 5, 6, 7.", "The whole is 7: the biggest. Circle 7."], tools=[PW("?", 3, 4, 7)],
         point="The whole is the 2 parts together.", ell="Big circle gesture for “whole”. Frame: “The whole is 7.”", tier2="Build 3 and 4 with counters; push them together.",
-        watch="Writing 1 (the difference). Response: “Put the parts together.”",
+        watch="Circling 4 (a part). Response: “The whole is all of it. Put the parts together.”",
         stuck="Gate: if finding the whole is not secure, use part-whole counters before boxes."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: missing number, part, whole.",

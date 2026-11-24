@@ -357,7 +357,8 @@
    "title": "Subtract two 2-digit numbers (across a 10)",
    "path": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-subtract-two-2-digit-numbers-across-a-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
