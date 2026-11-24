@@ -1,0 +1,152 @@
+"""G3 · Partition numbers to 1,000.
+Sources: WRM Y4 Autumn Block 1 Step 2 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). MW4K core sheets for this step: Place Value 37 (expanded form),
+28 (value of the underlined digit). Pictures are redrawn: base-10 and counters in place value order for SPED/ELL."""
+import svg
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+
+def ns(n, k=3, given=None):
+    """number sentence: n = ___ + ___ + ___ (given = {index: value} fills some parts)."""
+    given = given or {}
+    parts = [str(given[i]) if i in given else BOX for i in range(k)]
+    return f'<p class="frame">{n} = ' + ' + '.join(parts) + '</p>'
+
+HTO = f'<p class="frame hto">{SBOX} hundreds {SBOX} tens {SBOX} ones</p>'
+
+L = dict(
+    id="G3_Partition_numbers_to_1000", warm_h=30, check_h=48,
+    tools=["pvchart", "pv100", "pv10", "pv1", "flat", "rod", "cube"],
+    grade="Grade 3",
+    title="Partition numbers to 1,000",
+    ican="I can partition a 3-digit number into hundreds, tens and ones.",
+    ccss="2.NBT.A.1, 2.NBT.A.3",
+    wrm="WRM Year 4 · Autumn Block 1 · Step 2",
+    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm=[
+        dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
+             high=dict(q=f'Count in 100s.<p class="big">200, 300, 400, {SBOX}</p>', a="500", slide="Count in 100s: 200, 300, 400, ___")),
+        dict(low=dict(q=f'<p class="big">6 + 4 = {SBOX}</p>', a="10", slide="6 + 4 = ___"),
+             high=dict(q=f'<p class="big">35 + 10 = {SBOX}</p>', a="45", slide="35 + 10 = ___")),
+        dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
+             high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
+        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">47 = {SBOX} + 40</p>', a="7", slide="47 = ___ + 40"),
+        dict(q=f'Complete. <div class="vis">{svg.part_whole(93, [90, None], r=26)}</div>', a="3", slide="93 = 90 + ___"),
+        dict(q=f'What is the <b>3</b> worth in 38?{choices([3, 30])}', a="30", slide="What is the 3 worth in 38?  3 or 30?"),
+    ],
+    intro=dict(
+        vocab=[("partition", "split into parts"), ("hundreds, tens, ones", "the 3 places"), ("place holder", "a 0 that keeps a place")],
+        svg=svg.base10_hto(2, 5, 9, s=9),
+        rule="Count the hundreds, then the tens, then the ones. Write the value of each part.",
+        stem="___ hundreds, ___ tens, ___ ones. ___ = ___ + ___ + ___",
+    ),
+    ido=[
+        dict(prompt="Partition 259.", svg=svg.base10_hto(2, 5, 9), work=HTO + ns(259), a="2 hundreds, 5 tens, 9 ones. 259 = 200 + 50 + 9",
+             notes="DO: Point to each group. SAY: '2 hundreds, 5 tens, 9 ones.' Then write the VALUES: 'The 2 is worth 200.' Write 259 = 200 + 50 + 9. ASK: 'What is the 5 worth?' (50, not 5)."),
+        dict(prompt="Partition 182. Complete the part-whole model.", svg=svg.part_whole(182, [None, None, None]), work=ns(182),
+             a="100, 80, 2. 182 = 100 + 80 + 2",
+             notes="DO: Write 182 in the whole. SAY: 'The whole is 182. The parts are the hundreds, tens and ones.' Fill 100, 80, 2, then the number sentence."),
+        dict(prompt="Partition 304.", svg=svg.pv_chart(3, 0, 4, "digits"), work=ns(304, 2), a="304 = 300 + 4",
+             notes="THINK ALOUD: '3 hundreds is 300. 0 tens: there are no tens. 4 ones is 4.' SAY: 'The zero is a place holder. It keeps the tens place.' Write 304 = 300 + 4, not 300 + 0 + 4."),
+    ],
+    wedo=[
+        dict(prompt="Put the counters in order. Partition 425.", svg=svg.pv_counters(4, 2, 5, jumble=True), work=ns(425), a="425 = 400 + 20 + 5",
+             notes="ASK: 'Which counters are hundreds?' Sort them first: 100s, then 10s, then 1s. Count each group, then write the values."),
+        dict(prompt="Complete the part-whole model.", svg=svg.part_whole(735, [700, None, None]), work=ns(735, 3, {0: 700}), a="30 and 5. 735 = 700 + 30 + 5",
+             notes="ASK: 'What is the 3 worth? What is the 5 worth?' Partners say the stem together."),
+        dict(prompt="What number is shown? Partition it.", svg=svg.pv_chart(6, 3, 1), work=HTO + f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>',
+             a="6 hundreds, 3 tens, 1 one. 631 = 600 + 30 + 1",
+             notes="Count each column. SAY: 'There are 6 hundreds, 3 tens and 1 one. The number is 631.' Then the values."),
+        dict(prompt="Partition 283.", svg=svg.base10_hto(2, 8, 3), work=ns(283, 3, {0: 200}), a="283 = 200 + 80 + 3",
+             notes="Cold call: 'How many tens? What are 8 tens worth?' (80). Students write, then show."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Partition 364.", svg=svg.base10_hto(3, 6, 4), work=ns(364, 3, {0: 300}), a="364 = 300 + 60 + 4"),
+        dict(stars=1, prompt="Complete the part-whole model.", svg=svg.part_whole(491, [400, None, None]), work=ns(491), a="491 = 400 + 90 + 1"),
+        dict(stars=1, prompt="What number is shown? Partition it.", svg=svg.pv_counters(2, 1, 6), work=f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>',
+             a="216 = 200 + 10 + 6"),
+        dict(stars=2, prompt="Complete.", work=f'<p class="frame">328 = {BOX} + 20 + 8</p><p class="frame">249 = 200 + {BOX} + 9</p><p class="frame">804 = {BOX} + 4</p>',
+             a="300 · 40 · 800"),
+        dict(stars=2, prompt="What number is shown? Partition it.", svg=svg.pv_chart(5, 0, 7), work=f'<p class="frame">{BOX} = {BOX} + {BOX}</p>',
+             a="507 = 500 + 7"),
+        dict(stars=2, prompt="Tiny says 435 = 4 + 3 + 5. Is Tiny correct?", svg=svg.speech("Tiny", "435 = 4 + 3 + 5", 200),
+             work=yes_no() + ns(435), a="No. 435 = 400 + 30 + 5"),
+        dict(stars=3, prompt="Use all 3 cards. Make a number greater than 500. Partition it.", svg=svg.digit_cards([3, 8, 6]),
+             work=f'<p class="frame">{BOX} = {BOX} + {BOX} + {BOX}</p>', a="e.g. 638 = 600 + 30 + 8 (or 683, 836, 863)"),
+        dict(stars=3, prompt="What are the missing numbers?", work=f'<p class="frame">{BOX} = 900 + 40</p><p class="frame">{BOX} = 700 + 5</p><p class="frame">{BOX} = 60 + 3 + 200</p>',
+             a="940 · 705 · 263"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Partition 486.", work=ns(486), a="486 = 400 + 80 + 6"),
+        dict(wide=True, prompt="Complete.", work=f'<p class="frame">250 = 200 + {BOX}</p><p class="frame">405 = 400 + {BOX}</p>', a="50 · 5"),
+    ],
+)
+
+# ---------- Guide D (Y4 Aut B1 Step 2), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 1 · Step 2 · Partition numbers to 1,000"
+L["guide_url"] = "https://drive.google.com/file/d/1F_OXmKwJirkpXt92Ix2D-oQbNIiLBUz5/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A 3-digit number splits by place value into hundreds, tens and ones: “___ hundreds, ___ tens, ___ ones → ___ = ___ + ___ + ___.”</p>
+<div class="dnm"><b>Do not miss:</b> each digit's value depends on its place (300, not 3). A zero holds an empty place: 304 = 300 + 4.</div>
+<h4>Key model</h4><p>Base-10 blocks, then the part-whole model, then the number sentence.</p>
+<h4>Avoid</h4><p>Comparing and ordering numbers. They are later steps. Do not skip the concrete base-10 stage.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 47 = ___ + 40.</li><li>Part-whole with 2 parts: 93 = 90 + 3.</li><li>Value of a digit: the 3 in 38 is worth 30.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot do 47 = ___ + 40 or the 93 part-whole, 2-digit partitioning is not secure and 3-digit partitioning will not land. Run the TA pre-teach first: build 542 and 301 in base-10.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split into parts</li><li><b>hundreds, tens, ones</b> = the three places</li><li><b>place holder</b> = a 0 that keeps a place</li></ul>
+<h4>Teacher words</h4><ul><li>“How many hundreds? How many tens? How many ones?”</li><li>“What is the 3 worth here?” (300, not 3)</li><li>“Now write the value of each part.”</li></ul>
+<h4>Routine</h4><p>Build it, say it (H, T, O), write the values, check. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Build the number in base-10.</li><li>Say: “___ hundreds, ___ tens, ___ ones.”</li><li>Write the values: 200 + 50 + 9.</li><li>Draw the part-whole model.</li><li>Then the tricky case: the place-holder zero (304).</li></ol>
+<h4>Watch for</h4><ul><li><b>423 = 4 + 2 + 3:</b> build it. “Is that 4, or 4 hundreds?”</li><li><b>304 = 300 + 0 + 4:</b> “0 tens adds nothing. Write 300 + 4.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A builds or points, partner B says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Parts matched by position, not value:</b> colour-match block, part and value.</li><li><b>“423 has 20 tens”:</b> point to the tens column. “2 tens = 20.”</li></ul>
+<h4>If stuck</h4><p>Drop to a simpler number (231) or only hundreds and ones (208), then come back.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 and the place value chart on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: build, say H/T/O, write the number sentence. Leave the ★★★ digit cards until the standard form is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>486 = 400 + 80 + 6. Shows: standard partition and number sentence.</li><li>250 = 200 + 50 and 405 = 400 + 5. Shows: two-part partition and the place-holder 0.</li></ul>
+<h4>Show call</h4><p>Show 304 = 300 + 0 + 4: “Is this the best way? How can Tiny improve it?” (300 + 4)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ hundreds, ___ tens, ___ ones. ___ = ___ + ___ + ___”</p><h4>Support</h4><p>Keep base-10, place value counters and a place value chart on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s and 100s together on fingers.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Partition a 2-digit number into tens and ones.", say="“47 is 4 tens and 7 ones. 40 and what?”", tier2="Build 47 with 4 rods and 7 cubes.", stuck="Gate: if this is not secure, run the TA pre-teach (build 542 and 301 in base-10) before the main lesson."),
+    _gd(point="A part-whole model splits the whole into its parts.", say="“The whole is 93. One part is 90. What is the other part?”", ell="Point: “whole” (top), “part” (bottom). Students point and repeat.", watch="Writing 93 in a part circle."),
+    _gd(point="A digit's value depends on its place.", say="“Is the 3 worth 3 or 30?”", ell="Forced choice first, then the reason: “The 3 is in the tens place.”", watch="Choosing 3 (reading the digit, not its value)."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Partition means split into parts: hundreds, tens and ones.", ell="Pre-teach 3 words only: partition, hundreds / tens / ones, place holder. Say each word, students repeat, point to the blocks.",
+                       student="“___ hundreds, ___ tens, ___ ones. ___ = ___ + ___ + ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: build the number in base-10 before writing anything. Keep the blocks on the desk.")
+for p, g in zip(L["ido"], [
+    _gd(point="Count hundreds, then tens, then ones. Then write the values.", say="“2 hundreds, 5 tens, 9 ones. The 2 is worth 200.”", student="“259 = 200 + 50 + 9.”",
+        ell="Point to each group before you say its value; students echo.", watch="Writing 2 + 5 + 9: “Is that 2, or 2 hundreds?”"),
+    _gd(point="Show it as a part-whole model: whole on top, three parts below.", say="“The whole is 182. The parts are 100, 80 and 2.”", tier2="Colour-match: hundreds part green, tens yellow, ones red.",
+        watch="Matching parts by position, not value."),
+    _gd(point="Place-holder zero: 0 tens, so the tens part is missing.", say="“There are no tens. What holds the tens place?” (the zero)", student="“The zero is a place holder. There are no tens.”",
+        watch="Writing 300 + 0 + 4 as the final answer: “0 tens adds nothing. Write 300 + 4.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Parts are not always in value order. Sort the counters first.", say="“Which counters are hundreds? Move them together.”", tier2="Students move real counters into a place value chart.",
+        watch="Counting every counter as 1 (11 counters is not 11)."),
+    _gd(point="Find the missing parts from the digits.", say="“What is the 3 worth? What is the 5 worth?”", ell="Partners say the stem together, then one alone.", watch="Writing 3 and 5 instead of 30 and 5."),
+    _gd(point="Read a place value chart: count each column.", say="“How many hundreds? Tens? Ones? The number is…”", student="“There are 6 hundreds, 3 tens and 1 one. The number is 631.”",
+        tier2="Cover all but the current column.", watch="“631 has 30 tens”: point to the tens column. “3 tens = 30.”"),
+    _gd(point="Read base-10: flats, rods, cubes.", say="“What are 8 tens worth?” (80)", stuck="Drop to a simpler number (231), then come back."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Base-10 to number sentence.", tier2="Build it with real blocks first."),
+    _gd(point="Part-whole: the 400 part is given.", watch="Writing 9 and 1 instead of 90 and 1."),
+    _gd(point="Read the counters, then partition.", watch="Writing the number of counters (9) as the number."),
+    _gd(point="★★ Missing parts, including 804 = 800 + 4.", watch="804 = 8 + 4: “What is the 8 worth?”"),
+    _gd(point="★★ Empty tens column: 507 = 500 + 7.", watch="Writing 57 (missing the place holder).", reveals="Whether the student understands the zero holds the tens place."),
+    _gd(point="★★ Tiny writes digits, not values.", student="“Tiny is wrong. The 4 is worth 400.”", reveals="Value versus digit."),
+    _gd(point="★★★ Make a number, then partition it.", watch="Partitioning the cards (3 + 8 + 6) instead of the number.", reveals="Can choose an order and partition the new number. Skip if overloaded."),
+    _gd(point="★★★ Put the parts back together, even out of order.", watch="263 written as 632 (parts not in value order): “Which part is the hundreds?”", tier2="Build each part with counters on a place value chart, then read the number."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Partition 486 into hundreds, tens and ones.", reveals="Standard partition and number sentence: 400 + 80 + 6."),
+    _gd(point="Two-part partitions: 250 = 200 + 50, 405 = 400 + 5.", reveals="The place-holder zero. Students who write 405 = 400 + 50 need tomorrow's pre-teach."),
+]): p["guide"] = g

@@ -318,3 +318,14 @@ for p, g in zip(G4["exit"], [
     _gd(point="List the first five multiples of 6.", reveals="Can skip count and list, starting at 6."),
     _gd(point="Test 42 with a fact: 7 × 6 = 42.", reveals="Tests membership with a reason."),
 ]): p["guide"] = g
+
+
+# ---------- more lessons: one file per lesson in defs/ (each defines L, and FRESH if it has redrawn pictures) ----------
+def _load_defs():
+    import importlib, os as _os
+    d = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'defs')
+    for f in sorted(_os.listdir(d)):
+        if f.endswith('.py') and not f.startswith('_'):
+            m = importlib.import_module('defs.' + f[:-3])
+            LESSONS.append(m.L); FRESH.update(getattr(m, 'FRESH', {}))
+_load_defs()

@@ -61,6 +61,11 @@ body[data-level="2"] .support svg[data-hs] { height: 46mm; }
 .warmrow .big { font-size: 21pt; }
 .whead { display: flex; gap: 3mm; margin-top: 1mm; } .whead div { flex: 1; font: 700 10.5pt Lexend, sans-serif; color: #1f4e8c; padding: 0 1mm; }
 .checkrow .cell { min-height: 32mm; }
+.checkrow .cell .vis { height: 24mm; } body[data-level="2"] .checkrow .cell .vis { height: 20mm; }
+.choices .ch { border: 1.4px solid #9aa3ad; border-radius: 3mm; padding: 0.3mm 4mm; margin: 0 2mm; }
+.frame.hto { white-space: nowrap; font-size: 12.5pt; }
+/* pictures students write into (part-whole models) get more room */
+.cell .vis:has(svg[data-write]) { min-height: 36mm !important; } body[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: 30mm !important; }
 
 .exitblk .row .cell { min-height: 50mm; }
 body[data-level="1"] .cell .vis { min-height: 21mm; }
@@ -99,7 +104,9 @@ function paginate(){
     for (const b of blocks) {
       if (b.dataset.newpage === '1' && body.children.length) body = newPage();
       body.appendChild(b);
-      if (!fits() && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
+      // at most 6 problems on a practice page (SPED rule: 4-6 per page)
+      const nprob = body.querySelectorAll('.row:not(.warmrow):not(.checkrow) > .cell').length;
+      if ((!fits() || nprob > 6) && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
     }
     return document.querySelectorAll('.page').length;
   }

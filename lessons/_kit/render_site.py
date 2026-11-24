@@ -23,7 +23,7 @@ REDRAW_KEYS = set()                                   # image keys (file name wi
 
 def slug(L):
     g = GRADE_ID.get(L['grade'], L['grade']).lower()
-    return g + '-' + re.sub(r'[^a-z0-9]+', '-', L['title'].lower()).strip('-')
+    return g + '-' + re.sub(r'[^a-z0-9]+', '-', re.sub(r'(\d),(\d)', r'\1\2', L['title'].lower())).strip('-')
 
 
 def render(L):

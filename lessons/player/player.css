@@ -100,6 +100,13 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 .ctr.r{background:#e63946}.ctr.y{background:#ffd23f}
 .tf{display:grid;grid-template-columns:repeat(5,64px);border:3px solid #222;background:#fff}
 .tf div{height:64px;border:1px solid #222}
+.flat{width:280px;height:280px;background:#8cc63f;border:2px solid #222;background-image:linear-gradient(#4d7a1c 1px,transparent 1px),linear-gradient(90deg,#4d7a1c 1px,transparent 1px);background-size:28px 28px}
+.pvc{width:64px;height:64px;border-radius:50%;border:2px solid #222;color:#fff;font:700 24px Andika,sans-serif;display:flex;align-items:center;justify-content:center;user-select:none}
+.pvc.h{background:#3f9b3a;font-size:21px}.pvc.t{background:#f2b705}.pvc.o{background:#e04a3a}
+.pvchart{display:grid;grid-template-columns:repeat(3,260px);grid-template-rows:54px 300px;border:3px solid #222;background:#fff;opacity:.97}
+.pvchart div{display:flex;align-items:center;justify-content:center;font:28px Andika,sans-serif;border:1.5px solid #222}
+.pvchart div:nth-child(1){background:#d6ecd0}.pvchart div:nth-child(2){background:#fdeebd}.pvchart div:nth-child(3){background:#f8cfca}
+.pvchart i{border:1.5px solid #222}
 
 /* ===== player additions: student sheet view, Guide D panel, feedback ===== */
 #bar .grp{display:flex;gap:6px;align-items:center;flex:none}

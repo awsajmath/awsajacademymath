@@ -86,7 +86,7 @@ def build(L):
     I = L["intro"]
     chips = "".join(f'<div class="chip"><b>{esc(w)}</b> = {esc(m)}</div>' for w, m in I["vocab"])
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
-                   f'<div class="learn"><div class="chips">{chips}</div>{visual({"img": I["img"]}, "lvis")}</div>'
+                   f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
                    f'<div class="rule">Rule: {esc(I["rule"])}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
                    "Say each word; students repeat. Point to the picture as you say the rule."))
     # problems

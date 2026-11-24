@@ -158,8 +158,11 @@
     manip.innerHTML = '';
     (pieces[cur] || []).forEach((pc, i) => {
       const d = document.createElement('div');
-      d.className = 'piece ' + ({ rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf' }[pc.k]);
+      d.className = 'piece ' + ({ rod: 'rod', cube: 'cube', red: 'ctr r', yellow: 'ctr y', tenframe: 'tf', flat: 'flat',
+        p100: 'pvc h', p10: 'pvc t', p1: 'pvc o', pvchart: 'pvchart' }[pc.k]);
       if (pc.k === 'tenframe') d.innerHTML = '<div></div>'.repeat(10);
+      if (pc.k === 'p100' || pc.k === 'p10' || pc.k === 'p1') d.textContent = pc.k.slice(1);
+      if (pc.k === 'pvchart') d.innerHTML = '<div>Hundreds</div><div>Tens</div><div>Ones</div><i></i><i></i><i></i>';
       d.style.left = pc.x + 'px'; d.style.top = pc.y + 'px';
       d.title = 'Drag to move. Double-click to remove. Counters: click to flip colour.';
       let sx, sy, ox, oy, moved;
@@ -232,6 +235,11 @@
     rod: ['▮ Ten rod', () => addPiece('rod')],
     cube: ['▪ One cube', () => addPiece('cube')],
     counters: ['🔴 Counter', () => addPiece('red')],
+    flat: ['🟩 Hundred flat', () => addPiece('flat')],
+    pv100: ['🟢 100', () => addPiece('p100')],
+    pv10: ['🟡 10', () => addPiece('p10')],
+    pv1: ['🔴 1', () => addPiece('p1')],
+    pvchart: ['▥ Place value chart', () => { if (mode === 'sheet') setMode('slides'); (pieces[cur] = pieces[cur] || []).unshift({ k: 'pvchart', x: 380, y: 300 }); store('pieces', pieces); renderPieces(); setTool('point'); }],
     timer: ['⏱ Timer', () => panel('p-timer', 'Timer', b => {
       b.innerHTML = '<div class="timer">0:00</div><div class="tbtns"><button data-m="1">1 min</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="5">5</button><button class="stop">Stop</button></div>';
       let left = 0, iv = null; const out = b.querySelector('.timer');
@@ -406,6 +414,13 @@
   });
 
   const start = parseInt((location.hash.match(/slide=(\d+)/) || [])[1] || load('pos', 0), 10) || 0;
+  // drawn (svg) pictures: scale each one up to fill its picture area on the slide, keeping its shape
+  document.querySelectorAll('#stage section svg[width][height]').forEach(sv => {
+    const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
+    const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
+    if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
+    const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
+  });
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', false)) toggleGuide(true);
   if (/sheet/.test(location.hash) || load('mode', 'slides') === 'sheet') setMode('sheet');
