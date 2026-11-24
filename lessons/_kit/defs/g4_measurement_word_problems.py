@@ -191,3 +191,18 @@ finish(L, {
           "Read the problem aloud once.", "Allow a real clock.", "Writing 7:35 (adding) or 6:95. Note who adds.", reveals="Counts back across the hour."),
     ],
 })
+
+# ---------- CCSS test gap (G4 MD test Q3): divide, then convert pounds to ounces (branch tgaps) ----------
+L["youdo"].insert(7, dict(stars=3, multistep=True, prompt="6 books have a mass of 12 pounds in all. Each book has the same mass. Find the mass of 1 book in ounces.",
+    svg=bm("12 lb", ["?"] * 6), work=frame(f'1. 1 book = {BOX} pounds') + frame(f'2. 1 book = {BOX} ounces'),
+    a="1. 12 ÷ 6 = 2 pounds 2. 2 × 16 = 32 ounces",
+    guide=_gd(intro="In this problem 6 books share 12 pounds. We find 1 book in pounds, then change it to ounces.",
+        point="★★★ Two steps. Equal parts: 12 pounds in 6 equal parts is 2 pounds each. Then convert: 1 pound is 16 ounces, "
+              "so 2 pounds is 2 groups of 16 = 32 ounces. A small unit gives a bigger number.",
+        steps=["Step 1: the bar is 12 pounds in 6 equal parts.", "12 ÷ 6 = 2. 1 book is 2 pounds.",
+               "Step 2: 1 pound = 16 ounces.", "2 pounds = 2 × 16 = 32 ounces.", "Write 32 ounces."],
+        tools=[GP(12, 2, "pounds"), EQ(2, 16, "ounces")],
+        tell="“Find 1 book first. Then change pounds to ounces.”",
+        ell="Frame: “1 book is ___ pounds. ___ pounds is ___ ounces.”",
+        tier2="Share 12 cubes into 6 cups: 2 each. Then show the pound bar of 16 ounces, 2 times.",
+        watch="Stopping at 2 (pounds) or writing 12 × 16. Response: “What unit does the question ask for? Is it 1 book or all 6?”")))

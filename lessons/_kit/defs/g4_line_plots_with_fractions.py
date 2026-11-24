@@ -196,3 +196,18 @@ finish(L, {
              watch="Using the tallest column. Response: “Farthest right.”", reveals="Subtracts with data from a plot.", tools=[NL(0, 1, 8, ["2/8", "6/8"])]),
     ],
 })
+
+# ---------- CCSS test gap (G4 MD test Q5): the TOTAL of all the data on a line plot (branch tgaps) ----------
+L["youdo"].insert(6, dict(stars=3, multistep=True, prompt="Students ran laps. The line plot shows each student's laps. Find the total laps for all the students.",
+    svg=P(0, 1, 8, [E(1), E(3), E(3), E(4), E(6), E(7)], caption="Laps"), work=frame(f'{BOX} laps'),
+    a="1/8 + 3/8 + 3/8 + 4/8 + 6/8 + 7/8 = 24/8 = 3 laps",
+    guide=_gd(intro="In this problem each X is one student. We add the laps of ALL the students.",
+        point="★★★ The total of the data means every X, not one column. All the values are eighths, so we add the numerators: "
+              "24 eighths. 8 eighths make 1 whole, so 24 eighths is 3 whole laps.",
+        steps=["Write the value of every X: 1/8, 3/8, 3/8, 4/8, 6/8, 7/8.", "Count the X marks: 6 students, so 6 values.",
+               "Add the numerators: 1 + 3 + 3 + 4 + 6 + 7 = 24.", "24/8: 8 eighths make 1 lap, so 24/8 = 3.", "Write 3 laps."],
+        tools=[NL(0, 3, 8, ["24/8"]), LP],
+        tell="“Every X counts. A column with 2 X marks counts 2 times.”",
+        ell="Frame: “The students ran ___ eighths. That is ___ laps.”",
+        tier2="Cross off each X as you write its value. Use fraction bars in eighths: count 3 full bars.",
+        watch="Adding 3/8 only once (one per column). Response: “2 X marks over 3/8: 2 students ran 3/8 each.”")))

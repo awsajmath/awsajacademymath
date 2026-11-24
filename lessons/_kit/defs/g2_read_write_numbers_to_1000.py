@@ -39,7 +39,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count. How many?{vis(svg.base10(3, 6, s=10))}{big("{B}")}', a="36", slide="3 tens and 6 ones. How many?"),
-        dict(q=big("100 = {B} tens"), a="10", slide="100 = ___ tens"),
+        dict(q=f'How many tens make 100?{big("{B} tens")}', a="10", slide="How many tens make 100?"),
         dict(q=f'Write the number.{vis(pv_table(3, 4, 2, cw=80, hh=50, fs=30))}{big("{B}")}', a="342", slide="3 hundreds, 4 tens, 2 ones. Write the number."),
     ],
     intro=dict(
@@ -178,3 +178,19 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write six hundred two.", steps=["6 hundreds, 0 tens, 2 ones.", "Write 602."], tools=[PV(602)],
         point="0 holds a place.", reveals="602.", ell="Read the prompt aloud.", tier2="Allow blocks.", watch="Writing 62 or 6002. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G2 NBT test Q12): Explain why 325 = 300 + 20 + 5, with a sentence frame (branch tgaps) ----------
+from defs._tgaps import exit_swap
+exit_swap(L, dict(wide=True, prompt="Explain why 325 = 300 + 20 + 5. Complete the sentences.",
+    work=frs("325 has {S} hundreds, {S} tens and {S} ones.", "3 hundreds = {S}. 2 tens = {S}. 5 ones = {S}."),
+    a="325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
+    guide=_gd(intro="In this problem we explain expanded form in words: 325 = 300 + 20 + 5.",
+        steps=["Name each digit's place: 3 hundreds, 2 tens, 5 ones.", "Write the value of each part: 300, 20, 5.",
+               "The parts add back to 325, so both show the same number."],
+        tools=[PV(325, "digits"), {"k": "flat"}],
+        point="Expanded form shows the value of each digit. The 3 is worth 300 because it is in the hundreds place.",
+        reveals="3, 2, 5 then 300, 20, 5. Students who write 3, 2, 5 in the second line see digits, not values: build 325 with blocks tomorrow.",
+        ell="Read the frame aloud first. Point to each digit in a place value chart.", tier2="Read aloud; allow base 10 blocks.",
+        watch="Writing 3 for “3 hundreds =”. Note it for tomorrow.")))
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

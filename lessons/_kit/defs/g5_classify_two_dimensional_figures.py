@@ -227,3 +227,18 @@ finish(L, {
              reveals="Uses the property that defines the category.", tools=[S2("square", "rhombus", show=("sides",))]),
     ],
 })
+
+# ---------- CCSS test gap (G5 G test Q4): draw 3 different quadrilaterals and name each (branch tgaps) ----------
+from defs._tgaps import exit_swap, dot_panels
+exit_swap(L, dict(wide=True, prompt="Draw 3 different quadrilaterals. Write the name under each one.", svg=dot_panels(3),
+    a="Any 3 different quadrilaterals with correct names, e.g. square, rectangle, trapezoid (also rhombus, parallelogram, kite)",
+    guide=_gd(intro="In this problem we draw 3 different shapes with 4 sides on the dot grids and name them.",
+        steps=["Join 4 dots with straight lines: a closed shape with 4 sides.", "Make each shape different: check the sides and angles.",
+               "Name each one with its best name: square, rectangle, rhombus, parallelogram, trapezoid or kite."],
+        tools=[{"k": "dots"}, {"k": "shapes2d", "shapes": ["square", "rectangle", "trapezoid", "rhombus", "parallelogram"]}],
+        point="Every quadrilateral has 4 sides. Its sides and angles decide its best name, so 3 different names need 3 different sets of properties.",
+        reveals="3 correct shapes and names. Students who draw a triangle or an open shape need the meaning of quadrilateral again.",
+        ell="Word bank on the board: square, rectangle, rhombus, parallelogram, trapezoid, kite.", tier2="Read aloud; give the shape cards to copy.",
+        watch="3 squares of different sizes. Note it: “different” means a different name.")), tell="“Check the properties. Is it true for every one?”", steps=["A rhombus has 4 equal sides.", "Does every square have 4 equal sides? Yes.", "So every square is a rhombus. Circle True."])
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

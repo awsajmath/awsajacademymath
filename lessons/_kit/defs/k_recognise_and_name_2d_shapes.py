@@ -238,3 +238,25 @@ for p, g in zip(L["exit"], [
         point="Count sides; reject a near-shape.", reveals="B and C. Students who circle A guess from the look; count sides tomorrow.", ell="Read the task aloud once.",
         tier2="Read aloud; no other help.", watch="Circling the house. Note it for tomorrow's warm-up."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (K G test Q2): color by shape, 4 kinds by a key, turned and different sizes (branch tgaps) ----------
+from defs._tgaps import shape_mix, color_key
+_MIX = [("triangle", 1, 0), ("square", .7, 0), ("circle", .6, 0), ("rectangle", 1, 90), ("triangle", .6, 180),
+        ("square", 1, 45), ("rectangle", .8, 0), ("circle", 1, 0), ("triangle", .8, 30), ("square", .6, 20)]
+_p = dict(stars=2, prompt="Color the shapes. Use the key.",
+          svg=svg.stack(color_key(["triangle", "square", "rectangle", "circle"]), shape_mix(_MIX)),
+          work=fr("Triangles red. Squares blue. Rectangles green. Circles yellow."),
+          a="Red: 3 triangles. Blue: 3 squares (1 turned). Green: 2 rectangles (1 standing up). Yellow: 2 circles.",
+          guide=_gd(intro="In this problem we color 10 shapes by a key. Some shapes are turned. Some are big and some are small.",
+              point="★★ This is the test format: 4 kinds of shape, one color each. A shape keeps its name when it turns or changes size: "
+                    "a turned square still has 4 equal sides; a rectangle standing up still has 2 long and 2 short sides.",
+              steps=["Read the key: triangles red, squares blue, rectangles green, circles yellow.",
+                     "Color all the triangles red: count 3 sides first.", "Color all the squares blue: 4 equal sides.",
+                     "Color all the rectangles green: 2 long sides, 2 short sides.", "Color the circles yellow.",
+                     "Check: every shape has a color."],
+              tools=[{"k": "shapes2d"}],
+              tell="“One shape at a time. Count the sides, then color.”",
+              ell="Point to each key shape and say its name and color. Frame: “This is a ___. It has ___ sides.”",
+              tier2="Give cut-out shapes. Turn a square: “Is it still a square? Count the sides.”",
+              watch="Coloring the turned square as a triangle or a diamond. Response: “Count the sides. Are they all the same length?”"))
+L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet

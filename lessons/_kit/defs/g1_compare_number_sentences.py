@@ -235,3 +235,28 @@ guides(L, "exit", [
         point="Sum is greater than difference.", reveals=">. Shows: reads the operation.", ell="Read aloud; point to + and −.",
         tier2="Read aloud.", watch="Writing =. Note it for tomorrow's warm-up."),
 ])
+
+# ---------- CCSS test gap (G1 OA test Q11): True or False equations, total alone on the left (branch tgaps) ----------
+from defs._tgaps import exit_swap
+_TF = picks("True", "False")
+L["youdo"].insert(3, dict(stars=2, prompt="Circle True or False.", work=eq("17 = 12 + 6") + _TF,
+    a="False. 12 + 6 = 18, and 17 is not 18.",
+    guide=_gd(intro="In this problem the total is on the left: 17 = 12 + 6. We decide True or False.",
+        point="★★ = means “is the same as”. It does not mean “the answer comes next”. Work out each side. "
+              "If both sides are the same number, it is true. 12 + 6 = 18, and 18 is not 17, so it is false.",
+        steps=["Read it: “17 is the same as 12 + 6.”", "Work out the right side: 12 + 6 = 18.",
+               "Compare the 2 sides: 17 and 18.", "They are not the same. Circle False."],
+        tools=[{"k": "barmodel", "whole": 18, "parts": [12, 6]}, {"k": "compare", "a": 17, "b": 18}],
+        tell="“Find the number on each side. Same number? True.”",
+        ell="Frame: “17 is ___ the same as 18. It is ___.” Teach “the same as” for =.",
+        tier2="Build 17 cubes and 12 + 6 cubes. Put the towers side by side. Same height?",
+        watch="Circling True because 17 comes first like an answer. Response: “= means the same as. Is 17 the same as 18?”")))
+exit_swap(L, dict(wide=True, prompt="Circle True or False.", work=eq("20 − 7 = 8 + 5") + _TF,
+    a="True. 20 − 7 = 13 and 8 + 5 = 13.",
+    guide=_gd(intro="In this problem we check if both sides are the same: 20 − 7 and 8 + 5.",
+        steps=["Work out the left side: 20 − 7 = 13.", "Work out the right side: 8 + 5 = 13.", "13 and 13 are the same. Circle True."],
+        tools=[{"k": "compare", "a": 13, "b": 13}],
+        point="= means “is the same as”: both sides make 13, so it is true.",
+        reveals="True. Students who circle False because there is “no answer after =” still read = as “makes”.",
+        ell="Read the equation aloud: “20 take away 7 is the same as 8 add 5.”", tier2="Read aloud; allow cubes.",
+        watch="Working only one side. Note it for tomorrow.")))

@@ -188,3 +188,29 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem we estimate a car.", steps=["A car is big.", "Circle 12 feet."], tools=[{"k": "ruler", "length": 12}],
         point="Estimate in feet.", reveals="12 feet.", ell="Read the prompt aloud.", tier2="Read the choices aloud.", watch="Circling 12 inches. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G2 MD test Q4): best estimate, 4 choices with the same number (branch tgaps) ----------
+from defs._tgaps import exit_swap
+_wd = L["wedo"][2]
+_wd.update(prompt="About how long is a classroom door? Circle 1.", work=choices(["a) 7 cm", "b) 7 inches", "c) 7 feet", "d) 7 meters"]),
+           a="c) 7 feet", notes="Same number, 4 units. Picture each unit 7 times: 7 cm is a finger, 7 inches is a book, 7 feet is a door, 7 meters is a classroom.")
+_wd["guide"] = _gd(intro="In this problem we estimate a door. The 4 choices all say 7. Only the unit changes.",
+    point="The number is the same, so the unit decides the size. Picture 7 of each unit end to end: only 7 feet (7 rulers) is about as tall as a door.",
+    steps=["Read the 4 choices. They all say 7.", "Picture 7 cm: a finger. Too small.", "Picture 7 inches: a book. Too small.",
+           "Picture 7 feet: 7 rulers. About a door.", "Picture 7 meters: taller than the classroom. Too big.", "Circle c) 7 feet."],
+    tools=[{"k": "ruler", "length": 12}, {"k": "unitmeasure"}],
+    say="“Same number. Which unit makes it about the size of a door?”", student="“A door is about 7 feet tall.”",
+    ell="Show a 1 cm cube, a 1 inch tile, a 1 foot ruler and a 1 meter stick. Say each unit as you show it.",
+    tier2="Hold up a ruler 7 times against the door, or stand 1 student with a meter stick beside it.",
+    watch="Circling d) 7 meters because a door is “big”. Response: “1 meter is a meter stick. Would 7 sticks fit under our ceiling?”")
+exit_swap(L, dict(wide=True, prompt="About how long is a guitar? Circle 1.", work=choices(["a) 3 cm", "b) 3 inches", "c) 3 feet", "d) 3 meters"]),
+    a="c) 3 feet",
+    guide=_gd(intro="In this problem we choose the best estimate for a guitar from 4 choices.",
+        steps=["Read the 4 choices. They all say 3.", "Picture 3 of each unit.", "3 rulers is about a guitar. Circle c) 3 feet."],
+        tools=[{"k": "ruler", "length": 12}],
+        point="Same number, different units: picture each unit to choose.",
+        reveals="c) 3 feet. Students who circle b) or d) cannot yet picture the units: compare a ruler and a meter stick tomorrow.",
+        ell="Read the choices aloud.", tier2="Read the choices aloud; show a ruler.",
+        watch="Circling 3 inches. Note it for tomorrow.")))
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

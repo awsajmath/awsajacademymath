@@ -181,3 +181,15 @@ for p, g in zip(L["exit"], [
     _gd(intro="We find the area from side lengths.", steps=["4 × 7 = 28.", "Write square cm."], tools=[AR(4, 7)], point="4 cm and 7 cm mean 4 rows of 7 squares.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Writing 22 (perimeter). Note it for tomorrow.", reveals="Multiplies side lengths, writes the unit."),
 ]): p["guide"] = g
+
+# ---------- CCSS test gap (G3 MD test Q8): area word problem with NO picture (branch tgaps) ----------
+from defs._tgaps import exit_swap
+exit_swap(L, dict(wide=True, prompt="A classroom rug is 9 feet wide and 8 feet long. Find its area.", work=SQ("square feet"),
+    a="9 × 8 = 72 square feet",
+    guide=_gd(intro="In this problem there is no picture. We use the 2 side lengths to find the area of the rug.",
+        steps=["Picture the rug, or sketch a rectangle. Label 9 ft and 8 ft.", "Area = width × length: 9 × 8.", "9 × 8 = 72. Write 72 square feet."],
+        tools=[GR(9, 8), {"k": "multchart", "col": 8, "hit": [9, 8]}],
+        point="Area is rows × squares in each row: 9 rows of 8 square feet. The side lengths give the rows and columns, so we do not need the squares drawn.",
+        reveals="72 square feet. Students who write 17 add the sides (that is not area); students who write 34 find the distance around.",
+        ell="Read aloud. Show “feet” on a ruler. Frame: “The area is ___ square feet.”", tier2="Read aloud; let them sketch a rectangle on grid paper.",
+        watch="Adding 9 + 8. Note it for tomorrow.")))

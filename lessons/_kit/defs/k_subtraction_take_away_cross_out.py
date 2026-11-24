@@ -242,3 +242,19 @@ for p, g in zip(L["exit"], [
         ell="Read the sentences aloud with the class.", tier2="Read aloud; let them cover the crossed counters.", watch="Writing 5 or 8. Note it for tomorrow."),
 ]): p["guide"] = g
 # yb01: beside(L) left out: it drops the picture from the I Do / We Do / You Do slides
+
+# ---------- CCSS test gap (K OA test Q1): picture − picture = __ (branch tgaps) ----------
+from defs._tgaps import cubes_minus
+_p = dict(stars=2, prompt="Count the cubes. Write the number sentence.", svg=cubes_minus(5, 4),
+          work=fr("{B} − {B} = {B}"), a="5 − 4 = 1",
+          guide=_gd(intro="In this problem we see 5 red cubes, take away 4 blue cubes.",
+              point="★★ This is the test picture: cubes − cubes = ___. The − sign means take away. "
+                    "Take 4 away from 5 and 1 is left, so 5 − 4 = 1.",
+              steps=["Count the red cubes: 5. Write 5.", "Count the blue cubes: 4. Write 4.",
+                     "Say: “5 take away 4.” Cross out 4 of the 5 red cubes.", "Count what is left: 1. Write 1."],
+              tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
+              tell="“The − sign means take away. Start with the first group.”",
+              ell="Point to − and say “take away”. Frame: “5 take away 4 is 1.”",
+              tier2="Build 5 cubes. Take 4 away into a cup. Count what is left. Then point to the picture.",
+              watch="Writing 9 (adding the groups). Response: “− means take away. Are there more or fewer now?”"))
+L["youdo"].insert(3, _p)   # the first ★★ always stays on the main sheet

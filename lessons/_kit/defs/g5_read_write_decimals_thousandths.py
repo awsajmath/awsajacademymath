@@ -183,3 +183,30 @@ finish(L, {
           "Read the words aloud once.", "Allow the chart.", "Writing 4.9. Note who forgets the 0.", reveals="Uses 0 as a place holder."),
     ],
 })
+
+# ---------- CCSS test gap (G5 NBT test Q3): expanded form with multiplication and unit fractions, and word form (branch tgaps) ----------
+from defs._tgaps import exit_swap
+L["youdo"].insert(4, dict(stars=2, prompt="1. Write 7.462 in expanded form with fractions. 2. Write it in words.", svg=pv(C4, ["7", "4", "6", "2"]),
+    work=frame('7 × 1') + frame(f'+ {BOX} × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1,000') + frame(f'7 and {BOX} thousandths'),
+    a="7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1,000 · seven and four hundred sixty-two thousandths",
+    guide=_gd(intro="In this problem we write 7.462 as digits times place values. Then we write it in words.",
+        point="★★ Each digit times its place value: 4 tenths is 4 × 1/10, the same as 0.4. The fraction names the place, "
+              "and each place is 1/10 of the place to its left. In words, we say the last place: thousandths.",
+        steps=["Read the chart: 7 ones, 4 tenths, 6 hundredths, 2 thousandths.", "Ones: 7 × 1.", "Tenths: 4 × 1/10.",
+               "Hundredths: 6 × 1/100.", "Thousandths: 2 × 1/1,000.", "Words: “seven and four hundred sixty-two thousandths.”"],
+        tools=[PV("7.462")],
+        tell="“Digit times place. The last place names the decimal part.”",
+        ell="Read 1/10 as “one tenth”. Frame: “___ × 1/10 is ___ tenths.”",
+        tier2="Show 7.462 in the chart. Point to each column and say “4 tenths is 4 × 1/10.”",
+        watch="Writing 4 × 1/100 for the tenths. Response: “Which column is the 4 in? Tenths: 1/10.”")))
+exit_swap(L, dict(wide=True, prompt="Write 5.093 in expanded form with fractions.", svg=pv(C4, ["5", "0", "9", "3"]),
+    work=frame('5 × 1') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1,000'), a="5 × 1 + 9 × 1/100 + 3 × 1/1,000 (0 tenths)",
+    guide=_gd(intro="In this problem we write 5.093 with fractions. The 0 holds the tenths place.",
+        steps=["5 ones: 5 × 1.", "0 tenths: nothing to write.", "9 hundredths: 9 × 1/100.", "3 thousandths: 3 × 1/1,000."],
+        tools=[PV("5.093")],
+        point="Each digit times its place value. A 0 digit adds nothing.",
+        reveals="9 and 3. Students who write 9 × 1/10 skipped the 0 place.",
+        ell="Read 1/100 as “one hundredth”.", tier2="Read aloud; allow the chart.",
+        watch="Writing 9 × 1/10. Note it for tomorrow.")), tell="“Find the place of each digit first.”")
+# This sheet's exit ticket holds 1 problem: the test-format problem goes first (the other exit problem prints on Extra Practice).
+L["exit"][0], L["exit"][1] = L["exit"][1], L["exit"][0]

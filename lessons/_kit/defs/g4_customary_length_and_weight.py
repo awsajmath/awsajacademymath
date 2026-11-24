@@ -179,3 +179,16 @@ finish(L, {
           "Writing 19 and 22. Note who adds.", reveals="Records equivalents in a two-column table."),
     ],
 })
+
+# ---------- CCSS test gap (G4 MD test Q2): best estimate, 4 choices across units (branch tgaps) ----------
+from defs._tgaps import exit_swap
+exit_swap(L, dict(wide=True, prompt="Find the best estimate for the mass of a laptop. Circle 1.",
+    work=choices(["a) 4 ounces", "b) 4 pounds", "c) 4 grams", "d) 4 tons"]), a="b) 4 pounds",
+    guide=_gd(intro="In this problem all 4 choices say 4. Only the unit changes. We picture each unit.",
+        steps=["Picture 4 ounces: 4 slices of bread. Too light.", "Picture 4 pounds: 4 bags of sugar. About a laptop.",
+               "4 grams is a few paper clips. 4 tons is 2 cars. Circle b) 4 pounds."],
+        tools=[{"k": "scale", "value": 4}],
+        point="Same number, different units: the unit decides the size. Know a benchmark for each unit (1 ounce: a slice of bread; 1 pound: a bag of sugar).",
+        reveals="b). Students who circle a) or c) do not yet have benchmarks for small units.",
+        ell="Read the choices aloud. Show a 1-pound bag.", tier2="Read aloud; hold a 1-pound bag and a real laptop.",
+        watch="Circling a) 4 ounces. Note it for tomorrow.")))
