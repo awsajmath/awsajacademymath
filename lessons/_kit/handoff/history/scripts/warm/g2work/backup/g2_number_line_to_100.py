@@ -1,0 +1,190 @@
+"""G2 · Number line to 100.
+Sources: WRM Y3 Autumn Block 1 Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Number lines are redrawn big and clean for SPED/ELL, with blue
+span brackets (whole and one interval), write-in boxes and orange arrows (defs/_g2_numberline.py)."""
+from lessons import BOX, SBOX, yes_no, choices, _gd
+from defs._g2_numberline import nl, frame
+
+STEPS = (frame(f'The start is {BOX} The end is {BOX}')
+         + frame(f'There are {BOX} intervals. Each interval is worth {BOX}'))
+EACH = frame(f'Each interval is worth {BOX}')
+EST = frame(f'It is between {BOX} and {BOX}. It is closer to {BOX}')
+
+L = dict(
+    id="G2_Number_line_to_100", warm_h=30, check_h=48,
+    tools=["numberline", "hundred", "rod", "cube"],
+    grade="Grade 2",
+    title="Number line to 100",
+    ican="I can find what each interval is worth and read numbers on a number line to 100.",
+    ccss="2.MD.B.6, 2.NBT.A.1",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 3",
+    warm_domains=["Number", "Add", "Times", "Measure"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">4 tens and 6 ones = {SBOX}</p>', a="46", slide="4 tens and 6 ones = ___"),
+             high=dict(q=f'<p class="big">63 = 50 + {SBOX}</p>', a="13", slide="63 = 50 + ___")),
+        dict(low=dict(q=f'<p class="big">30 + 20 = {SBOX}</p>', a="50", slide="30 + 20 = ___"),
+             high=dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___")),
+        dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
+             high=dict(q=f'<p class="big">4 × 6 = {SBOX}</p>', a="24", slide="4 × 6 = ___")),
+        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+             high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+    ],
+    prereq=[
+        dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
+        dict(q=f'<p class="big">100 ÷ 10 = {SBOX}</p>', a="10", slide="100 ÷ 10 = ___"),
+        dict(q=f'How many <b>intervals</b> (spaces)? {nl(0, 20, 4, W=300, fs=24)} {SBOX}', a="4", slide="How many intervals (spaces) from 0 to 20?"),
+    ],
+    intro=dict(
+        vocab=[("interval", "the space between two marks"), ("mark", "a line on the number line"), ("estimate", "a close, sensible guess")],
+        svg=nl(0, 50, 5, labels="all", spans=[(0, 10, "10"), (0, 50, "50")]),
+        rule="Read the start and the end. Count the intervals (spaces, not marks). Find what each interval is worth. Then count up.",
+        stem="The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="What are the missing numbers?", svg=nl(0, 20, 10, labels=[0, 20], boxes=[2 * i for i in range(1, 10)]),
+             work=STEPS, a="Start 0, end 20 · 10 intervals · 20 ÷ 10 = 2 each: 2, 4, 6, 8, 10, 12, 14, 16, 18",
+             notes="SAY: 'The start is 0. The end is 20.' Point to each SPACE and count: 1, 2 … 10. SAY: 'There are 10 intervals. 20 ÷ 10 = 2. Each interval is worth 2. The line counts up in 2s.' Count up and write 2, 4 … 18."),
+        dict(wide=True, prompt="What are the missing numbers?", svg=nl(20, 40, 4, labels=[20, 40], boxes=[25, 30, 35]),
+             work=STEPS, a="Start 20, end 40 · 4 intervals · 20 ÷ 4 = 5 each: 25, 30, 35",
+             notes="THINK ALOUD: 'This line does not start at 0. Start 20, end 40. The difference is 20.' Count the 4 spaces. SAY: '20 ÷ 4 = 5. Each interval is worth 5.' Count up from 20: 25, 30, 35."),
+        dict(wide=True, prompt="What number is the arrow pointing to?", svg=nl(0, 100, 10, labels="all", arrows=[(65, None)]),
+             work=frame(f'It is halfway between {BOX} and {BOX}') + frame(f'Half of 10 is {BOX}. The number is {BOX}'),
+             a="65 (halfway between 60 and 70, half of 10 is 5)",
+             notes="ASK: 'Is the arrow on a mark?' (No.) 'Which two marks is it between?' (60 and 70.) SAY: 'It is halfway. Half of 10 is 5. 60 + 5 = 65.'"),
+    ],
+    wedo=[
+        dict(wide=True, prompt="What are the missing numbers?", svg=nl(0, 50, 5, labels=[0, 50], boxes=[10, 20, 30, 40]),
+             work=STEPS, a="Start 0, end 50 · 5 intervals · 50 ÷ 5 = 10 each: 10, 20, 30, 40",
+             notes="ASK: 'What is the start? The end?' Partners point to each space and count: 5 intervals. 'So each interval is worth…?' (10). Count up together and fill the boxes."),
+        dict(wide=True, prompt="Ron says this number line counts up in 5s. Show Ron is correct.", svg=nl(0, 50, 10, labels=[0, 50], boxes=[5, 10, 15, 20, 25, 30, 35, 40, 45]),
+             work=frame(f'50 ÷ 10 = {BOX}. It counts up in {BOX}s.'), a="50 ÷ 10 = 5. It counts up in 5s: 5, 10, 15 … 45",
+             notes="ASK: 'How many intervals?' (10, not 11 marks.) '50 ÷ 10?' (5). Partners count up in 5s and fill every box. SAY: 'Ron is correct. Each interval is worth 5.'"),
+        dict(prompt="Draw an arrow to show where 30 and 80 belong.", svg=nl(0, 100, 10, labels=[0, 100], draw=True, W=400, fs=26, room=40),
+             work=EACH, a="Each interval is worth 10. 30 is on the 3rd mark after 0. 80 is on the 8th mark (2 marks before 100).",
+             notes="SAY: 'First find what each interval is worth: 100 ÷ 10 = 10.' Touch the marks: 10, 20, 30. Draw the arrow. ASK: 'Is it quicker to count back from 100 for 80?' (100, 90, 80)."),
+        dict(prompt="Estimate the number the arrow is pointing to.", svg=nl(0, 50, 5, labels="all", arrows=[(28, None)], W=400, fs=26, abw=62),
+             work=EST, a="about 28 (between 20 and 30, closer to 30)",
+             notes="ASK: 'Is the arrow on a mark?' (No.) SAY: 'So we estimate.' 'Between which marks?' (20 and 30.) 'Halfway is 25. Is it before or after halfway?' (After, closer to 30.) Accept 27, 28 or 29."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Complete the number line.", svg=nl(0, 100, 10, labels=[0, 10, 20, 50, 60, 80, 100], boxes=[30, 40, 70, 90]),
+             work="", a="30 · 40 · 70 · 90"),
+        dict(stars=1, wide=True, prompt="Complete the number line.", svg=nl(20, 30, 10, labels=[20, 22, 24, 26, 27, 29, 30], boxes=[21, 23, 25, 28]),
+             work="", a="21 · 23 · 25 · 28 (each interval is worth 1)"),
+        dict(stars=1, prompt="What numbers are the arrows pointing to?", svg=nl(0, 100, 10, labels=[0, 100], arrows=[(20, None), (50, None), (80, None)], W=400, fs=26, abw=62),
+             work=EACH, a="20 · 50 · 80 (each interval is worth 10)"),
+        dict(stars=2, prompt="What numbers are the arrows pointing to?", svg=nl(60, 70, 10, labels=[60, 70], arrows=[(63, None), (66, None), (69, None)], W=400, fs=26, abw=62),
+             work=EACH, a="63 · 66 · 69 (each interval is worth 1)"),
+        dict(stars=2, prompt="Draw an arrow to show where 10, 35 and 45 belong.", svg=nl(0, 50, 10, labels=[0, 25, 50], draw=True, W=400, fs=26, room=40),
+             work=EACH, a="Each interval is worth 5. 10 is the 2nd mark · 35 is the 7th mark · 45 is the 9th mark (one before 50)."),
+        dict(stars=2, prompt="Complete the number line.", svg=nl(0, 100, 5, labels=[0, 100], boxes=[20, 40, 60, 80], W=400, fs=26, abw=62),
+             work=EACH, a="Each interval is worth 20: 20 · 40 · 60 · 80"),
+        dict(stars=3, prompt="Estimate the numbers the arrows are pointing to.", svg=nl(0, 100, 10, labels=[0, 50, 100], arrows=[(15, None), (45, None), (75, None)], W=400, fs=26, abw=62),
+             work="", a="about 15 · about 45 · about 75 (each is halfway between two marks)"),
+        dict(stars=3, prompt="Estimate where 27, 48 and 79 belong. Draw arrows.", svg=nl(0, 100, 10, labels=[0, 20, 40, 60, 80, 100], draw=True, W=400, fs=26, room=40),
+             work=frame(f'27 is between 20 and 30. It is closer to {BOX}'), a="27: a little before halfway between 20 and 30 (closer to 30) · 48: just before 50 · 79: just before 80"),
+    ],
+    exit=[
+        dict(wide=True, prompt="This line goes from 0 to 50 with 5 intervals. What is each interval worth?", svg=nl(0, 50, 5, labels=[0, 50], boxes=[10, 20, 30, 40], W=420, fs=24),
+             work=frame(f'Each interval is worth {BOX}') + frame(f'It counts up in {BOX}s.'), a="10. The line counts up in 10s: 10, 20, 30, 40"),
+        dict(wide=True, prompt="Draw an arrow to estimate where 75 belongs.", svg=nl(0, 100, 10, labels=[0, 20, 40, 60, 80, 100], draw=True, W=420, fs=24, room=40),
+             work=frame(f'75 is between {BOX} and {BOX}'), a="Halfway between 70 and 80. It is an estimate because 75 is not on a mark."),
+    ],
+)
+
+# ---------- Guide D (Y3 Aut B1 Step 3), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 3 · Number line to 100"
+L["guide_url"] = "https://drive.google.com/file/d/1x2flj2MMypwUUigxeARcNBJ8NR0LZ2CZ/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number line is split into equal intervals, and each interval is worth the whole ÷ the number of intervals: “The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p>
+<div class="dnm"><b>Do not miss:</b> work out what each interval is worth first, then everything else follows. Count the intervals (spaces), not the marks.</div>
+<h4>Key model</h4><p>A big number line with the marks labelled in colour; count the spaces, not the marks.</p>
+<h4>Avoid</h4><p>Only showing 0 to 100 lines in 10s. Accepting a placed number without asking “Is it on a mark or between marks?”</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s: 40, 50, 60, 70.</li><li>Divide the whole by the intervals: 100 ÷ 10 = 10.</li><li>Count intervals, not marks: 0 to 20 has 4 spaces.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot count in 10s or 5s, or cannot answer 100 ÷ 10 and 50 ÷ 5, they cannot find the interval value. Stop and run the TA pre-teach: counting stick, count forwards and back in 10s, then divide the line.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the space between two marks</li><li><b>mark</b> (WRM: division) = a line on the number line</li><li><b>estimate</b> = a close, sensible guess</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the start point? What is the end point?”</li><li>“How many intervals? What is each interval worth?”</li><li>“What is the line counting up in? How do you know?”</li><li>“Why can you only estimate this one? Is it on a mark?”</li></ul>
+<h4>Routine</h4><p>Read the ends, count the intervals, divide, label, then place or estimate. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Read the start and the end.</li><li>Count the intervals (spaces, not marks).</li><li>Each interval = range ÷ intervals.</li><li>Say what the line counts up in; label the marks.</li><li>For an arrow between marks: find the two marks, then halfway.</li></ol>
+<h4>Watch for</h4><ul><li><b>Assumes it counts in 1s or 10s:</b> “Read the ends. Divide by the intervals. What is each worth?”</li><li><b>Counts marks, not intervals:</b> “Count the spaces between the marks.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A points to each space and counts; partner B says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Treats an estimate as exact:</b> “Is it on a mark? No, so we estimate.”</li><li><b>Miscounts intervals, so wrong labels:</b> re-count, re-divide, label each mark.</li></ul>
+<h4>If stuck</h4><p>Forced choice first: “Before or after halfway? Closer to which end?” then the number.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big labelled 0 to 100 line on the board.</p>
+<h4>Skip if overloaded</h4><p>Protect: read the line, find the interval value, place exact numbers. Leave the ★★★ estimating until reading marks is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 to 50, 5 intervals: each is worth 10, counting up in 10s. Shows: interval value = range ÷ intervals.</li><li>Estimate 75 on a 0 to 100 line in 10s: halfway between 70 and 80. Shows: estimating within an interval.</li></ul>
+<h4>Show call</h4><p>Show a 0 to 100 line in 10s with an arrow at 65. “What number? On a mark or between? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.”</p><h4>Support</h4><p>Keep a large 0 to 100 number line visible, and 10 rods to show each interval is 10.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Give rods and cubes for 4 tens and 6 ones.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on in 10s.", say="“40, 50, 60… what comes next?”", ell="Choral count in 10s with a hand jump for each ten.",
+        tier2="Count along 10 rods, touching each one.", watch="Saying 61 (counting in 1s). Response: “Jump a whole ten: 60, 70.”",
+        stuck="Gate: if counting in 10s is not secure, run the TA pre-teach with the counting stick."),
+    _gd(point="Divide 100 into 10 equal parts.", say="“10 groups of 10 make 100. So 100 ÷ 10 is…?”", ell="Frame: “100 shared into 10 is ___.”",
+        tier2="Show 10 rods making 100; share them into 10 piles.", watch="Answering 90 (subtracting). Response: “÷ means share into equal groups.”"),
+    _gd(point="Count intervals (spaces), not marks.", say="“Point to each space. How many spaces?”", ell="Teach: “interval = space”. Students point and say “space” for each one.",
+        tier2="Shade each space in a different colour, then count the colours.", watch="Counting 5 marks instead of 4 spaces. Response: “Count the spaces, not the lines.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Each interval is worth the whole ÷ the number of intervals.", ell="Pre-teach 3 words only: interval, mark, estimate. Point to a space, a mark and a between-point as you say each word.",
+                       student="“The start is ___. The end is ___. There are ___ intervals. Each interval is worth ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: label every mark in colour on a big line before any reading. Keep the labelled line up all lesson.")
+for p, g in zip(L["ido"], [
+    _gd(point="Read the ends, count 10 intervals, divide: 20 ÷ 10 = 2.", steps="1. Read the start and end. 2. Count the spaces. 3. Divide. 4. Count up and write.",
+        say="“The start is 0. The end is 20. There are 10 intervals. Each interval is worth 2.”", student="Students echo the full stem.",
+        ell="Point to each space as the class counts aloud; then chorus the stem.", tier2="Hop a finger along the line saying 2, 4, 6.",
+        watch="Writing 1, 2, 3 (assumes it counts in 1s). Response: “Read the ends. 20 ÷ 10. What is each worth?”"),
+    _gd(point="A line that does not start at 0: the range is 40 − 20 = 20, so 20 ÷ 4 = 5.", say="“Start 20, end 40. How far is that? How many intervals?”",
+        student="“Each interval is worth 5. The line counts up in 5s.”", ell="Gesture the range: one hand on 20, one on 40, “the difference is 20.”",
+        tier2="Cover the 20 with a sticky note showing 0 and 20, then reveal: same jumps, start at 20.", watch="Writing 21, 22, 23 or 30, 40, 50. Response: “Find the difference first, then divide.”"),
+    _gd(point="An arrow between marks: find the two marks, then halfway (half of 10 is 5).", say="“Is it on a mark? Which two marks is it between?”",
+        student="“It is halfway between 60 and 70. It is 65.”", ell="Point and say: “between”, “halfway”. Students repeat with the gesture.",
+        tier2="Zoom in: draw 60 to 70 on the board with 10 small marks and find the middle.", watch="Saying 60 or 70 (snapping to a mark). Response: “Is it on the mark? No. It is between.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Same routine: 50 ÷ 5 = 10 each.", say="“What is the start? The end? How many intervals?”", ell="Partners say the stem together, then one alone.",
+        tier2="Give a 5-space paper strip to fold and count.", watch="Writing 5, 10, 15 (dividing by 10 marks instead of 5 spaces). Response: “Count the spaces: 5. 50 ÷ 5.”"),
+    _gd(point="Ron is correct: 10 intervals, 50 ÷ 10 = 5.", say="“How many intervals? So what does each interval count up in?”", student="“Ron is correct. Each interval is worth 5.”",
+        ell="Frame: “Ron is correct because ___.”", tier2="Count up in 5s on fingers, touching each box.",
+        watch="Counting 11 marks and saying it cannot be 5s. Response: “Count the spaces, not the marks.”"),
+    _gd(point="Place exact numbers on marks: first find each interval (10), then count to the mark.", say="“What is each interval worth? Count the marks: 10, 20, 30.”",
+        ell="Students point and say “30 is here, on a mark.”", tier2="Lightly write 10, 20 … 90 under the marks first, then draw the arrows.",
+        watch="Drawing 30 on the 4th mark (counting 0 as 1). Response: “0 is the start. The first jump lands on 10.”"),
+    _gd(point="Between marks we can only estimate: before or after halfway, closer to which mark.", say="“Is it on a mark? Before or after halfway?”",
+        student="“It is between 20 and 30. It is closer to 30. It is about 28.”", ell="Pair “closer to” with “nearer to” and point.",
+        tier2="Forced choice: “Is it nearer 20 or 30?” then the number.", watch="Writing exactly 25 for every between-point. Response: “Is it at halfway, or past it?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Fill missing tens on a 0 to 100 line.", steps="1. Each interval is worth 10. 2. Count up from the last number. 3. Write it in the box.",
+        tell="“Look at the numbers already there. What does the line count up in?”", ell="Count aloud in 10s while writing.",
+        tier2="Use the hundred square column 10, 20, 30 next to the line.", watch="Writing 35 after 20 (guessing halfway). Response: “Count up one interval: 20, 30.”"),
+    _gd(point="A zoomed line from 20 to 30: each interval is worth 1.", steps="1. Start 20, end 30. 2. Count the spaces: 10. 3. 10 ÷ 10 = 1. 4. Count up in 1s.",
+        tell="“This line counts in 1s, not 10s. Look at 22 and 24.”", ell="Frame: “After 20 comes ___.”", tier2="Lay 10 cubes along the line, one per space.",
+        watch="Writing 30, 40 (assumes 10s). Response: “Read the ends: 20 to 30. Count the spaces.”"),
+    _gd(point="Read arrows on marks: each interval is worth 10.", steps="1. Find what each interval is worth. 2. Hop from 0 to the arrow. 3. Write the number.",
+        tell="“Count the jumps, not the marks. Start counting after 0.”", ell="Say each answer: “The arrow points to ___.”",
+        tier2="Draw small jump arcs from 0 and count them.", watch="Writing 2, 5, 8 (counting marks, not values). Response: “Each jump is worth 10.”"),
+    _gd(point="★★ 60 to 70: each interval is worth 1.", steps="1. Range 70 − 60 = 10. 2. 10 intervals, so 1 each. 3. Count up from 60.",
+        tell="“The line starts at 60, not 0.”", ell="Frame: “The arrow points to ___.”", tier2="Write 61 to 69 lightly under the marks first.",
+        watch="Writing 3, 6, 9 or 30, 60, 90. Response: “Start at 60. Count on.”"),
+    _gd(point="★★ Place numbers on a line counting in 5s (only 0, 25, 50 shown).", steps="1. 50 ÷ 10 = 5. 2. Count in 5s to each number. 3. Draw the arrow on that mark.",
+        tell="“Use 25 to help: 35 is two jumps after 25.”", ell="Students say “35 is 2 jumps after 25.”", tier2="Write the 5s under the marks first.",
+        watch="Putting 10 on the 10th mark (counting in 1s). Response: “Each interval is worth 5.”"),
+    _gd(point="★★ 5 intervals on 0 to 100: 100 ÷ 5 = 20 each.", steps="1. Count the spaces: 5. 2. 100 ÷ 5 = 20. 3. Count in 20s.",
+        tell="“It is not 10s this time. Count the spaces.”", ell="Frame: “Each interval is worth ___.”", tier2="Fold a paper strip into 5 equal parts.",
+        watch="Writing 10, 20, 30, 40 (assumes 10s). Response: “5 spaces for 100. 100 ÷ 5?”"),
+    _gd(point="★★★ Estimate arrows between marks: each sits halfway.", steps="1. Find the two marks. 2. Is it halfway? 3. Write about ___.",
+        tell="“Look out: the arrows are between marks. Find halfway.”", ell="Frame: “It is halfway between ___ and ___.”",
+        tier2="Label the tens lightly first.", watch="Writing 20, 40, 70 (snapping to a mark). Response: “Is it on the mark?”", reveals="Estimating within an interval. Skip if overloaded."),
+    _gd(point="★★★ Estimate positions: closer to which ten?", steps="1. Find the two tens. 2. Before or after halfway? 3. Draw the arrow.",
+        tell="“48 is very close to 50. 79 is very close to 80.”", ell="Frame: “___ is closer to ___.”", tier2="Forced choice: “Is 79 nearer 70 or 80?”",
+        watch="Putting 27 at 25 (everything at halfway). Response: “More or less than halfway? Which end is nearer?”", reveals="Closer-to reasoning."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Interval value = range ÷ intervals: 50 ÷ 5 = 10.", ell="Read the prompt aloud; point to the 5 spaces.", tier2="Allow a 5-part paper strip.",
+        watch="Writing 5 (the number of intervals). Response: “5 is how many spaces. What is each worth?”", reveals="Interval value. Students who write 5 need the TA pre-teach tomorrow."),
+    _gd(point="Estimate 75 within an interval: halfway between 70 and 80.", ell="Frame: “75 is between 70 and 80.”", tier2="Forced choice: “Is it on 70, on 80, or between?”",
+        watch="Arrow on 70 or 80. Response: “Is 75 on a mark? No, so it goes between.”", reveals="Estimating within an interval and why it is an estimate."),
+]): p["guide"] = g

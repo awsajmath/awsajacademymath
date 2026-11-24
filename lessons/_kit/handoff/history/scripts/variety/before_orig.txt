@@ -1,0 +1,256 @@
+== Kindergarten: 20 repeated texts, max 8
+  [8] 'Circle the triangle.'
+       k_1_more_1_less row2 low Shape
+       k_addition_add_more row2 high Shape
+       k_addition_add_together row2 low Shape
+       k_count_from_50_to_100 row2 high Shape
+       k_fact_families_the_eight_facts row2 low Shape
+       k_introduce_parts_and_wholes row2 high Shape
+       k_number_bonds_within_10 row2 low Shape
+       k_part_whole_model row2 low Shape
+  [7] 'Circle the square.'
+       k_addition_add_more row2 low Shape
+       k_count_from_50_to_100 row2 low Shape
+       k_find_a_part row2 low Shape
+       k_systematic_number_bonds_within_10 row2 low Shape
+       k_tens_to_100 row2 low Shape
+       k_the_number_line_to_100 row2 high Shape
+       k_write_number_sentences row2 low Shape
+  [6] 'Circle the longer line.'
+       k_1_more_1_less row3 low Length
+       k_addition_add_more row3 low Length
+       k_find_a_part row3 low Length
+       k_number_bonds_within_10 row3 low Length
+       k_the_number_line_to_100 row3 low Length
+       k_write_number_sentences row3 low Length
+  [6] 'Circle the circle.'
+       k_addition_problems row2 low Shape
+       k_count_in_10s row2 low Shape
+       k_fact_families_addition_facts row2 low Shape
+       k_introduce_parts_and_wholes row2 low Shape
+       k_number_bonds_to_10 row2 low Shape
+       k_the_number_line_to_100 row2 low Shape
+  [4] 'Circle the taller tower.'
+       k_addition_problems row3 low Length
+       k_count_in_10s row3 low Length
+       k_introduce_parts_and_wholes row3 low Length
+       k_systematic_number_bonds_within_10 row3 low Length
+  [4] 'Circle the shorter line.'
+       k_count_from_50_to_100 row3 low Length
+       k_fact_families_the_eight_facts row3 low Length
+       k_number_bonds_to_10 row3 low Length
+       k_part_whole_model row3 low Length
+  [4] 'Circle the longest line.'
+       k_count_from_50_to_100 row3 high Length
+       k_fact_families_the_eight_facts row3 high Length
+       k_number_bonds_within_10 row3 high Length
+       k_part_whole_model row3 high Length
+  [3] 'Which is bigger: 4 or 9?'
+       k_1_more_1_less row1 low Compare
+       k_addition_problems row0 low Compare
+       k_write_number_sentences row1 low Compare
+  [3] 'Circle the shortest line.'
+       k_1_more_1_less row3 high Length
+       k_addition_add_more row3 high Length
+       k_write_number_sentences row3 high Length
+  [3] 'Circle the shorter tower.'
+       k_addition_add_together row3 low Length
+       k_fact_families_addition_facts row3 low Length
+       k_tens_to_100 row3 low Length
+  [3] 'Circle the shortest tower.'
+       k_addition_problems row3 high Length
+       k_count_in_10s row3 high Length
+       k_fact_families_addition_facts row3 high Length
+  [3] 'Circle the rectangle.'
+       k_count_in_10s row2 high Shape
+       k_fact_families_the_eight_facts row2 high Shape
+       k_write_number_sentences row2 high Shape
+  [3] '5, 6, 7, ___'
+       k_fact_families_the_eight_facts row0 low Order
+       k_part_whole_model row0 low Order
+       k_write_number_sentences row0 low Order
+  [3] 'Circle the 2 lines that are the same length.'
+       k_find_a_part row3 high Length
+       k_number_bonds_to_10 row3 high Length
+       k_the_number_line_to_100 row3 high Length
+  [2] 'Circle the 2 triangles.'
+       k_1_more_1_less row2 high Shape
+       k_number_bonds_to_10 row2 high Shape
+  [2] 'Circle the tallest tower.'
+       k_addition_add_together row3 high Length
+       k_introduce_parts_and_wholes row3 high Length
+  [2] 'Circle the 2 squares.'
+       k_addition_problems row2 high Shape
+       k_part_whole_model row2 high Shape
+  [2] '1, 2, 3, ___'
+       k_number_bonds_to_10 row0 low Order
+       k_systematic_number_bonds_within_10 row0 low Order
+  [2] 'Circle the 2 circles.'
+       k_number_bonds_within_10 row2 high Shape
+       k_tens_to_100 row2 high Shape
+  [2] 'Circle the 2 towers that are the same height.'
+       k_systematic_number_bonds_within_10 row3 high Length
+       k_tens_to_100 row3 high Length
+== Grade 1: 14 repeated texts, max 19
+  [19] 'How many cubes long is the pencil?'
+       lessons.py row2 high Length
+       g1_10_more_10_less row2 high Length
+       g1_add_across_a_10 row2 high Length
+       g1_add_and_subtract_10s row2 high Length
+       g1_add_to_the_next_10 row2 high Length
+       g1_add_two_2digit_across_10 row2 high Length
+       g1_add_two_2digit_not_across_10 row2 high Length
+       g1_bonds_to_100_tens row2 high Length
+       g1_count_faces_on_3d_shapes row3 high Length
+       g1_count_on_to_120 row2 high Length
+       g1_count_sides_on_2d_shapes row3 high Length
+       g1_count_vertices_on_2d_shapes row3 high Length
+       g1_draw_2d_shapes row3 high Length
+       g1_mixed_addition_and_subtraction row2 high Length
+       g1_sort_2d_shapes row3 high Length
+       g1_subtract_1digit_from_2digit_across_10 row2 high Length
+       g1_subtract_from_a_10 row2 high Length
+       g1_subtract_two_2digit_across_10 row2 high Length
+       g1_subtract_two_2digit_not_across_10 row2 high Length
+  [13] 'Circle the longer line.'
+       lessons.py row2 low Length
+       g1_10_more_10_less row2 low Length
+       g1_add_across_a_10 row2 low Length
+       g1_add_and_subtract_10s row2 low Length
+       g1_add_two_2digit_not_across_10 row2 low Length
+       g1_bonds_to_100_tens row2 low Length
+       g1_count_faces_on_3d_shapes row3 low Length
+       g1_count_on_to_120 row2 low Length
+       g1_count_sides_on_2d_shapes row3 low Length
+       g1_draw_2d_shapes row3 low Length
+       g1_mixed_addition_and_subtraction row2 low Length
+       g1_subtract_from_a_10 row2 low Length
+       g1_subtract_two_2digit_not_across_10 row2 low Length
+  [6] 'Circle the shorter line.'
+       g1_add_to_the_next_10 row2 low Length
+       g1_add_two_2digit_across_10 row2 low Length
+       g1_count_vertices_on_2d_shapes row3 low Length
+       g1_sort_2d_shapes row3 low Length
+       g1_subtract_1digit_from_2digit_across_10 row2 low Length
+       g1_subtract_two_2digit_across_10 row2 low Length
+  [3] 'Circle the circle.'
+       lessons.py row3 low Shapes
+       g1_subtract_1digit_from_2digit_across_10 row3 low Shapes
+       g1_subtract_two_2digit_not_across_10 row3 low Shapes
+  [3] 'A triangle has ___ sides.'
+       lessons.py row3 high Shapes
+       g1_add_two_2digit_not_across_10 row3 low Shapes
+       g1_bonds_to_100_tens row3 low Shapes
+  [3] 'Circle the square.'
+       g1_10_more_10_less row3 low Shapes
+       g1_mixed_addition_and_subtraction row3 low Shapes
+       g1_subtract_two_2digit_across_10 row3 low Shapes
+  [3] 'A triangle has ___ corners.'
+       g1_add_and_subtract_10s row3 low Shapes
+       g1_count_on_to_120 row3 low Shapes
+       g1_mixed_addition_and_subtraction row3 high Shapes
+  [3] 'A pentagon has ___ sides.'
+       g1_add_to_the_next_10 row3 high Shapes
+       g1_add_two_2digit_across_10 row3 high Shapes
+       g1_subtract_1digit_from_2digit_across_10 row3 high Shapes
+  [2] 'A quarter is worth ___ cents.'
+       g1_10_more_10_less row0 low Money
+       g1_lines_of_symmetry_on_shapes row3 low Money
+  [2] '8 − 3 = ___'
+       g1_10_more_10_less row1 low Subtract
+       g1_count_vertices_on_2d_shapes row2 low Subtract
+  [2] 'A dime is worth ___ cents.'
+       g1_add_across_a_10 row0 low Money
+       g1_mixed_addition_and_subtraction row0 low Money
+  [2] 'A rectangle has ___ sides.'
+       g1_add_across_a_10 row3 low Shapes
+       g1_subtract_two_2digit_across_10 row3 high Shapes
+  [2] 'A hexagon has ___ sides.'
+       g1_add_across_a_10 row3 high Shapes
+       g1_add_two_2digit_not_across_10 row3 high Shapes
+  [2] 'Circle the triangle.'
+       g1_add_two_2digit_across_10 row3 low Shapes
+       g1_subtract_from_a_10 row3 low Shapes
+== Grade 2: 17 repeated texts, max 5
+  [5] 'Which is heavier: 1 g or 1 kg?'
+       g2_add_subtract_number_line row3 low Mass
+       g2_estimate_number_line_to_1000 row3 low Mass
+       g2_multiply_by_3 row3 low Mass
+       g2_reasoning_about_multiplication row3 low Mass
+       g2_the_4_times_table row3 low Mass
+  [3] '1 hour = ___ minutes'
+       g2_add_up_to_four_two_digit_numbers row0 low Time
+       g2_doubling_and_halving row2 low Time
+       g2_multiplication_equal_groups row2 low Time
+  [3] 'A hexagon has ___ sides.'
+       g2_estimate_number_line_to_1000 row1 low Shapes
+       g2_inverse_operations row1 low Shapes
+       g2_use_arrays row2 low Shapes
+  [3] 'A pentagon has ___ vertices.'
+       g2_number_line_to_100 row1 low Shapes
+       g2_one_step_bar_models row1 low Shapes
+       g2_the_4_times_table row2 low Shapes
+  [2] '4 quarters = ___ whole'
+       g2_add_subtract_number_line row0 low Fractions
+       g2_make_decisions row0 low Fractions
+  [2] '1 whole = ___ thirds'
+       g2_add_subtract_number_line row0 high Fractions
+       g2_apply_number_bonds_within_10 row0 high Fractions
+  [2] '1 whole = ___ quarters'
+       g2_add_up_to_four_two_digit_numbers row1 low Fractions
+       g2_multiples_of_5_and_10 row2 low Fractions
+  [2] '1 whole = ___ halves'
+       g2_apply_number_bonds_within_10 row0 low Fractions
+       g2_number_line_to_100 row0 low Fractions
+  [2] 'An octagon has ___ sides.'
+       g2_apply_number_bonds_within_10 row2 low Shapes
+       g2_odd_and_even_numbers row2 low Shapes
+  [2] 'A cube has ___ edges.'
+       g2_apply_number_bonds_within_10 row2 high Shapes
+       g2_the_4_times_table row2 high Shapes
+  [2] 'A cylinder has ___ flat faces.'
+       g2_estimate_number_line_to_1000 row1 high Shapes
+       g2_multiples_of_10 row1 high Shapes
+  [2] '1 half = ___ quarters'
+       g2_make_decisions row0 high Fractions
+       g2_number_line_to_100 row0 high Fractions
+  [2] 'A pentagon has ___ sides.'
+       g2_make_decisions row3 low Shapes
+       g2_multiply_by_3 row2 low Shapes
+  [2] 'A cuboid has ___ faces.'
+       g2_make_decisions row3 high Shapes
+       g2_number_line_to_100 row1 high Shapes
+  [2] 'An octagon has ___ vertices.'
+       g2_multiples_of_10 row1 low Shapes
+       g2_multiples_of_5_and_10 row0 low Shapes
+  [2] 'Which is longer: 1 cm or 1 m?'
+       g2_multiples_of_2 row3 low Length
+       g2_odd_and_even_numbers row3 low Length
+  [2] '1 day = ___ hours'
+       g2_number_line_to_100 row3 low Time
+       g2_two_step_word_problems row3 low Time
+== Grade 3: 8 repeated texts, max 2
+  [2] '8 × 3 = ___'
+       g3_add_fractions_and_mixed_numbers row2 high Times
+       g3_estimate_number_line_to_10000 row2 low Times
+  [2] 'How many sides does a pentagon have?'
+       g3_add_two_or_more_fractions row0 low Shapes
+       g3_round_to_nearest_10 row1 low Shapes
+  [2] '3 × 4 = ___'
+       g3_add_two_or_more_fractions row2 low Times
+       g3_understand_improper_fractions row2 low Times
+  [2] '3 quarters = ___ cents'
+       g3_convert_mixed_to_improper row3 low Money
+       g3_roman_numerals row1 low Money
+  [2] '1 hour = ___ minutes'
+       g3_equivalent_fraction_families row3 low Time
+       g3_represent_numbers_to_1000 row3 low Time
+  [2] 'How many sides does a hexagon have?'
+       g3_equivalent_fractions_on_a_number_line row0 low Shapes
+       g3_roman_numerals row3 low Shapes
+  [2] '9 × 3 = ___'
+       g3_number_line_to_10000 row2 low Times
+       g3_subtract_from_whole_amounts row2 high Times
+  [2] 'How many sides does a quadrilateral have?'
+       g3_subtract_from_whole_amounts row0 low Shapes
+       g3_thousands row3 low Shapes
