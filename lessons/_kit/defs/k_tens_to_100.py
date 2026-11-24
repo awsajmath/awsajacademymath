@@ -7,6 +7,7 @@ from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import SBOX, choices, yes_no, _gd
 from defs._k_w09 import tfn, trk, trays, rods, bundles, tens_tab, rod_ones, fr, frs, TF, RED
 from defs._g1_w10 import packs10
+from defs._yb26 import nowrite
 
 STEM = "There are {B} tens. This is equal to {B}."
 
@@ -44,21 +45,12 @@ L = dict(
     ican="I can count in tens to 100 and say how many tens.",
     ccss="K.CC.A.1, 1.NBT.B.2",
     wrm="WRM Year 1 · Summer Block 4 · Step 2",
-    warm_domains=["More/less", "Compare", "Shape", "Length"],
-    warm=[
-        dict(low=dict(q=f'<b>1 more</b> than 45 is<p class="big">{SBOX}</p>', a="46", slide="1 more than 45 is ___"),
-             high=dict(q=f'<b>1 less</b> than 60 is<p class="big">{SBOX}</p>', a="59", slide="1 less than 60 is ___")),
-        dict(low=dict(q=f'Circle the <b>smaller</b> number.{choices([14, 41])}', a="14", slide="Which is smaller: 14 or 41?"),
-             high=dict(q=f'Circle the <b>biggest</b> number.{choices([24, 42, 22])}', a="42", slide="Which is biggest: 24, 42 or 22?")),
-        dict(low=dict(q=f'Circle the <b>big</b> square.<div class="vis">{wshapes("square_s", "tri", "square")}</div>', a="the big square (3rd shape)", slide="Circle the big square."),
-             high=dict(q=f'Circle the <b>2</b> circles.<div class="vis">{wshapes("circle", "square", "circle_s")}</div>', a="the 1st and 3rd shapes", slide="Circle the 2 circles.")),
-        dict(low=dict(q=f'Circle the <b>shorter</b> tower.<div class="vis">{wtowers(5, 3)}</div>', a="the 2nd tower", slide="Circle the shorter tower."),
-             high=dict(q=f'Circle the <b>2</b> towers that are the same height.<div class="vis">{wtowers(3, 5, 3)}</div>', a="the 1st and 3rd towers", slide="Circle the 2 towers that are the same height.")),
-    ],
+    warm_domains=["Number", "Shape", "Compare", "Count in 10s"],
+    warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
-        dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, 40, None], cell=46, h=46, fs=22)}</div>', a="50", slide="10, 20, 30, 40, ___"),
-        dict(q=f'How many?<div class="vis">{tfn(10, cell=30)}</div><p class="big">{SBOX}</p>', a="10", slide="A full ten frame. How many?"),
-        dict(q=f'<div class="vis">{rod_ones(s=12)}</div><p class="big">1 ten = {SBOX} ones</p>', a="10", slide="1 ten is equal to ___ ones"),
+        dict(q=f'10, 20, 30, 40. What comes next? Circle it.{choices([41, 50])}', a="50", slide="10, 20, 30, 40, ___"),
+        dict(q=f'How many?<div class="vis">{tfn(10, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="A full ten frame. How many?"),
+        dict(q=f'How many ones make 1 ten?{choices([1, 10])}', a="10", slide="1 ten is equal to ___ ones"),
     ],
     intro=dict(
         vocab=[("ten", "a group of 10 ones"), ("equal to", "the same amount"), ("multiple of 10", "only whole tens")],
@@ -67,32 +59,27 @@ L = dict(
         stem="There are ___ tens. This is equal to ___.",
     ),
     ido=[
-        dict(prompt="Count the straws. Use the bundles.", svg=bundles(4, s=1.1), work=frs("There are {B} groups of 10.", "There are {B} straws."),
+        dict(wide=True, prompt="Count the straws. Use the bundles.", svg=bundles(4, s=1.1), work=frs("{B} groups of 10", "{B} straws"),
              a="4 groups of 10. 40 straws.",
              notes="ASK: 'Are loose straws easy to count?' (no). Bundle them in tens. Touch each bundle: '10, 20, 30, 40. There are 40 straws.'"),
-        dict(prompt="How many tens? What number?", svg=tfn(60, cell=24, per=3), work=fr(STEM), a="6 tens. 60.",
-             notes="DO: Touch each full frame: '10, 20, 30, 40, 50, 60.' SAY: '6 ten frames are full. There are 6 tens. This is equal to 60.'"),
-        dict(prompt="Is 73 a multiple of 10?", svg=bundles(7, loose=3, s=0.85, per=7), work=yes_no() + fr("{B} tens and {B} ones"),
+        dict(wide=True, prompt="Is 73 a multiple of 10?", svg=bundles(7, loose=3, s=0.85, per=7), work=choices(["Yes", "No"]) + fr("{B} tens {B} ones"),
              a="No. 7 tens and 3 ones: 73.",
              notes="THINK ALOUD: '10, 20, ... 70. Then 3 loose straws: 71, 72, 73.' SAY: 'A multiple of 10 is only whole tens. 73 has 3 extra ones, so no.'"),
     ],
     wedo=[
-        dict(prompt="Complete the table.", svg=tens_tab([(6, False, True), (8, False, True), (9, True, False)], s=8, cw=(190, 110, 190)),
+        dict(prompt="Complete the table.", svg=tens_tab([(6, False, True), (8, False, True), (9, True, False)], s=6, cw=(130, 90, 170)),
              a="60 · 80 · 9 tens",
              notes="Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 90?' (9)."),
-        dict(prompt="How many?", svg=tfn(55, cell=24, per=3), work=fr("{B} tens and 5 more is {B}."), a="5 tens and 5 more is 55.",
+        dict(prompt="How many?", svg=nowrite(tfn(55, cell=22, per=2)), work=fr("{B} tens and 5") + fr("is {B}."), a="5 tens and 5 more is 55.",
              notes="ASK: 'How many full frames? 5. That is 50.' Count on the extra: 51, 52, 53, 54, 55."),
-        dict(prompt="Tiny says: “6 + 3 = 9.” What mistake has Tiny made?", svg=tfn(63, cell=22, per=4), work=fr("6 tens and 3 ones is {B}."),
-             a="Tiny counted the frames as 6, not 60. 60 + 3 = 63.",
-             notes="ASK: 'What is each full frame worth?' (10). 'So 6 frames are 60, and 3 more is 63.'"),
         dict(prompt="Count in tens to 100.", svg=rods(10, s=16, gap=5), work=fr("10 tens = {B}"), a="10 tens = 100",
              notes="Choral: touch each rod, '10, 20, 30 ... 90, 100.' SAY: '10 tens is equal to 100.'"),
     ],
     youdo=[
         dict(stars=1, prompt="How many apples?", svg=trays(3, "apple", s=26, per=3), work=fr("There are {B} apples."), a="30 apples"),
         dict(stars=1, prompt="How many tens? What number?", svg=rods(5, s=18, gap=6), work=fr(STEM), a="5 tens. 50."),
-        dict(stars=1, prompt="How many tens? What number?", svg=tfn(40, cell=24, per=2), work=fr(STEM), a="4 tens. 40."),
-        dict(stars=2, prompt="Fill in the missing numbers.", work=frs("6 tens = {B}", "{B} tens = 80", "9 tens = {B}", "{B} tens = 100"), a="60 · 8 · 90 · 10"),
+        dict(stars=1, prompt="How many tens? What number?", svg=nowrite(tfn(40, cell=24, per=2)), work=fr(STEM), a="4 tens. 40."),
+        dict(stars=2, prompt="Fill in the missing numbers.", work=frs("6 tens = {B}", "{B} tens = 80"), a="60 · 8"),
         dict(stars=2, prompt="Each bag has 10 sweets. How many sweets?", svg=packs10(8, s=40), work=fr("There are {B} sweets."), a="80 sweets"),
         dict(stars=2, prompt="Circle the multiples of 10.", work=choices([40, 73, 90, 55, 100, 19]), a="40, 90, 100"),
         dict(stars=3, prompt="Tiny says there are 9 straws. Is Tiny right?", svg=bundles(8, loose=1, s=0.9, per=8), work=yes_no() + fr("There are {B} straws."),
@@ -101,7 +88,7 @@ L = dict(
              work=fr("Ron scores {B}."), a="90"),
     ],
     exit=[
-        dict(wide=True, prompt="7 full ten frames. How many tens? What number?", svg=tfn(70, cell=26, per=4), work=fr(STEM), a="7 tens. 70."),
+        dict(wide=True, prompt="7 full ten frames. How many tens? What number?", svg=nowrite(tfn(70, cell=26, per=4)), work=fr(STEM), a="7 tens. 70."),
         dict(wide=True, prompt="1 ten is equal to 10 ones. True or false?", svg=rod_over_ones(), work=TF, a="True"),
     ],
 )
@@ -123,12 +110,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Try loose straws: hard to count.</li><li>Bundle in tens and count “10, 20, 30”.</li><li>Show 1 ten = 10 ones.</li><li>Is it a multiple of 10? (73 is not.)</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts bundles 1, 2, 3:</b> “Each bundle is 10. 10, 20, 30.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A touches each ten, B says the ten and the sentence. Swap.</p>
-<h4>Watch for</h4><ul><li><b>6 tens and 3 is 9:</b> “Each frame is 10. 60 and 3 more is 63.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>5 tens and 5 is 10:</b> “Each full frame is 10. 50 and 5 more is 55.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Tiny and the darts until counting in tens is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li><li>1 ten = 10 ones: True. Shows: sees 10 ones as 1 ten.</li></ul>
 <h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many altogether?” (True: 50 and 1 more is 51.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
@@ -146,8 +133,6 @@ L["learn_guide"] = _gd(point="A bundle or full frame is 1 ten; count tens in 10s
 for p, g in zip(L["ido"], [
     _gd(point="Bundles are easier to count.", say="“Are loose straws easy to count?”", student="“There are 4 groups of 10. There are 40 straws.”",
         ell="Teach “bundle”: hands squeeze together.", tier2="Students bundle real straws with bands.", watch="Saying 4 straws. Response: “4 bundles. Each is 10.”"),
-    _gd(point="Full frames are tens.", say="“6 ten frames are full.”", student="“There are 6 tens. This is equal to 60.”", ell="Point and say “ten” for each frame.",
-        tier2="Forced choice: “6 or 60?”", watch="Writing 6 for the number. Response: “6 tens. Count: 10, 20 ... 60.”"),
     _gd(point="A multiple of 10 has no extra ones.", say="“73 has 3 extra ones.”", student="“73 is not a multiple of 10.”", ell="Teach “extra”: point to the loose straws.",
         tier2="Cover the loose straws: “70 is a multiple. Now uncover.”", watch="Saying yes. Response: “Are there any loose straws?”"),
 ]): p["guide"] = g
@@ -157,8 +142,6 @@ for p, g in zip(L["wedo"], [
         watch="Writing 6 for the number in the first row. Response: “Count the rods in tens: 10, 20 ... 60.”"),
     _gd(point="Tens and some more.", say="“5 full frames is 50. Count on the rest.”", student="“5 tens and 5 more is 55.”", ell="Teach “more”: add a finger.",
         tier2="Cover the last frame first.", watch="Writing 10 (5 + 5). Response: “Full frames are tens: 50.”"),
-    _gd(point="Spot Tiny's mistake: frames are tens.", say="“What is each full frame worth?”", student="“Tiny is wrong. 60 and 3 is 63.”",
-        ell="Frame: “Tiny is wrong because ___.”", tier2="Count the frames in tens with a finger.", watch="Agreeing 9. Response: “Count in tens: 10, 20 ...”"),
     _gd(point="10 tens = 100.", say="“10, 20, 30 ... 100.”", student="“10 tens is equal to 100.”", ell="Choral count; stretch “one hun-dred”.",
         tier2="Count real rods with a partner.", watch="Saying 10. Response: “10 rods. Each is 10.”"),
 ]): p["guide"] = g
@@ -170,8 +153,8 @@ for p, g in zip(L["youdo"], [
     _gd(point="Full ten frames.", ell="Frame: “There are 4 tens. This is equal to 40.”", tier2="Put a counter on each frame as you count.",
         steps="1. Count the frames: 4. 2. Count in tens to 40. 3. Write 4 and 40.", tell="“Each full frame is 1 ten.”", watch="Writing 14. Response: “For-TY: 4 tens.”"),
     _gd(point="★★ Tens and numbers, both ways.", ell="Read each line aloud: “6 tens is equal to ___.”", tier2="Give rods to build each one.",
-        steps="1. ___ tens: count in tens to the number. 2. Tens given: say the ty number.", tell="“Look: is the box the tens or the number?”",
-        watch="10 tens = 10. Response: “10 tens is 100.”"),
+        steps="1. 6 tens: count in tens to 60. 2. 80: count the tens to 80: 8.", tell="“Look: is the box the tens or the number?”",
+        watch="Writing 6 for 6 tens. Response: “6 tens: 10, 20 ... 60.”"),
     _gd(point="★★ Bags of 10.", ell="Teach “bag” and “each”.", tier2="Touch each bag and count in tens.", steps="1. Each bag is 10. 2. Count bags: 10, 20 ... 80.",
         tell="“Each bag is 10. Count in tens.”", watch="Writing 8. Response: “8 bags. How many sweets?”"),
     _gd(point="★★ Multiples of 10 end in 0.", ell="Teach “multiple of 10”: only whole tens.", tier2="Build each with rods: are there loose cubes?",
@@ -188,3 +171,32 @@ for p, g in zip(L["exit"], [
     _gd(point="1 ten = 10 ones.", reveals="True. Sees 10 ones as one ten.", ell="Teach “true” (thumbs up) and “false” (thumbs down).",
         tier2="Read aloud; let them count the cubes.", watch="Circling False. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- New design (yb26): spaced 4-box warm-up, student line, an Introduce line and tools on every problem ----------
+from defs._yb26 import finish, W  # noqa: E402
+
+finish(L, "In this lesson we will count in tens to 100. We will say how many tens.",
+       [W(f'Count the counters.<div class="vis">{tfn(8, cell=30)}</div><p class="big">{SBOX}</p>', "8", "Count the counters.", "Number", "fluency"),
+        W(f'Circle the <b>triangle</b>.<div class="vis">{wshapes("square", "tri", "circle")}</div>', "the triangle (in the middle)", "Circle the triangle.", "Shape", "last term"),
+        W(f'Circle the <b>bigger</b> number.{choices([36, 63])}', "63", "Circle the bigger number: 36 or 63.", "Compare", "last month"),
+        W(f'Count in 10s.<div class="vis">{trk([10, 20, None, 40], cell=62, h=58, fs=27)}</div>', "30", "Count in 10s: 10, 20, ___, 40", "Count in 10s", "last week")],
+       "count, shape, compare, count in 10s",
+       "Read every box aloud. Let students point first. Help: touch each counter; trace each shape with a finger; find both numbers on the hundred square; count in 10s on fingers.",
+       dict(prereq=["In this problem we count in 10s to 50.", "In this problem we count a full ten frame.", "In this problem we see that 1 ten is equal to 10 ones."],
+            ido=["In this problem we count straws in bundles of 10.", "In this problem we check if 73 is a multiple of 10."],
+            wedo=["In this problem we match base 10, the number and how many tens.", "In this problem we count tens and then 5 more.",
+                  "In this problem we count 10 tens to 100."],
+            youdo=["In this problem we count trays of 10 apples.", "In this problem we count tens rods.", "In this problem we count full ten frames.",
+                   "In this problem we write tens and numbers.", "In this problem we count bags of 10 sweets.", "In this problem we find the multiples of 10.",
+                   "In this problem we check Tiny's count of the straws.", "In this problem we find Ron's score in tens."],
+            exit=["In this problem we count 7 full ten frames.", "In this problem we decide true or false: 1 ten is 10 ones."]),
+       dict(prereq=[[{"k": "hundred", "end": 100, "multiples": 10, "hide": [50]}], [{"k": "tenframe", "count": 10}], [{"k": "bundles", "tens": 1, "ones": 0}]],
+            ido=[[{"k": "bundles", "tens": 4, "ones": 0}], [{"k": "bundles", "tens": 7, "ones": 3}, {"k": "hundred", "end": 100, "multiples": 10, "shade": [73]}]],
+            wedo=[[{"k": "bundles", "tens": 6, "ones": 0}], [{"k": "bundles", "tens": 5, "ones": 5}],
+                  [{"k": "bundles", "tens": 10, "ones": 0}, {"k": "hundred", "end": 100, "multiples": 10}]],
+            youdo=[[{"k": "bundles", "tens": 3, "ones": 0}], [{"k": "bundles", "tens": 5, "ones": 0}], [{"k": "tenframe", "count": 10}],
+                   [{"k": "hundred", "end": 100, "multiples": 10}], [{"k": "bundles", "tens": 8, "ones": 0}], [{"k": "hundred", "end": 100, "multiples": 10}],
+                   [{"k": "bundles", "tens": 8, "ones": 1}], [{"k": "bundles", "tens": 9, "ones": 0}]],
+            exit=[[{"k": "bundles", "tens": 7, "ones": 0}], [{"k": "bundles", "tens": 1, "ones": 0}]]))
+L["wedo"] = [L["wedo"][1], L["wedo"][2], L["wedo"][0]]    # 55 and 10 tens side by side on the sheet; the table moves first to Extra Practice
+L["youdo"] = L["youdo"][:3] + [L["youdo"][5], L["youdo"][3], L["youdo"][4]] + L["youdo"][6:]   # first ★★ is the short one (page cap)
