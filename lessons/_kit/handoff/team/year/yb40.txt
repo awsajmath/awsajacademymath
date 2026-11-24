@@ -1,0 +1,10 @@
+K | W19 | none | - | Count by making groups of tens | wrm B6 S3 | ccss K.NBT.A.1,1.NBT.A.1 | kind standard
+K | W19 | none | - | Understand 17, 18 and 19 | wrm B4 S5 | ccss K.NBT.A.1 | kind standard
+K | W19 | none | - | Understand 20 | wrm B4 S6 | ccss K.CC.A.3,K.NBT.A.1 | kind standard
+K | W19 | none | - | Describe position - forwards and backwards | wrm B11 S3 | ccss  | kind support_block
+K | W19 | none | - | Describe position - left and right | wrm B11 S2 | ccss  | kind support_block
+K | W19 | none | - | Describe turns | wrm B11 S1 | ccss  | kind support_block
+K | W19 | none | - | Ordinal numbers | wrm B11 S5 | ccss  | kind support_block
+K | W19 | none | - | Describe position - above and below | wrm B11 S4 | ccss  | kind support_block
+K | W19 | none | - | Add equal groups | wrm B9 S5 | ccss  | kind support_block
+G1 | W19 | none | - | Describe movement | wrm B11 S2 | ccss K.G.A.1 | kind standard

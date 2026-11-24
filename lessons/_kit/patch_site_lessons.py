@@ -21,7 +21,7 @@ import json, re, sys
 site, idx = sys.argv[1], sys.argv[2]
 L = json.load(open(idx, encoding='utf-8'))['lessons']
 # must match clNorm in LOOKUP below
-norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', re.sub(r'(\d)\s*-\s*d\b', r'\1d', t.lower()).replace('&', ' and ')).strip()
+norm = lambda t: re.sub(r'([a-z])iz(e|es|ed|ing)\b', r'\1is\2', re.sub(r'[^a-z0-9]+', ' ', re.sub(r'(\d)\s*-\s*d\b', r'\1d', t.lower()).replace('&', ' and ')).strip())  # US/UK: recognize = recognise
 WR_GRADE = {'Reception': 'PK', 'Year 1': 'K', 'Year 2': 'G1', 'Year 3': 'G2', 'Year 4': 'G3', 'Year 5': 'G4', 'Year 6': 'G5'}
 TERMS = ['Autumn', 'Spring', 'Summer']
 def entry(x):
@@ -107,13 +107,13 @@ else:
     app = app[:k] + 'custom&&React.createElement(CustomLessonBox,{cl:custom}),' + app[k:]
 
 # ---- lookup with looser matching + the small "▶" chip in every other place that names a lesson ----
-LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();'
+LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim().replace(/([a-z])iz(e|es|ed|ing)\\b/g,"$1is$2");'
           'const clTail=x=>x.replace(/ (?:review|pre teach|preteach)$/,"").replace(/ (?:step|part|day|lesson|s) ?\\d+$/,"").replace(/ \\d$/,"");'
           'const clHead=x=>x.replace(/^(?:(?:no|step|lesson|s|b|w|wk) ?)?\\d+ (?:s ?\\d+ )?/,"");'
           'const clCache={};'
           # global block number of each "Term Block n" in a grade, from the White Rose folder names in RES
           'function clBlocks(gid){const c="b|"+gid;if(clCache[c])return clCache[c];const o={};const B=(RES[gid]||{}).b||{};'
-          'for(const[n,v]of Object.entries(B)){const m=/(Autumn|Spring|Summer)\\s*-\\s*Block\\s*(\\d+)/i.exec((v&&v.n)||"");if(m)o[m[1][0].toUpperCase()+m[1].slice(1).toLowerCase()+"|"+parseInt(m[2],10)]=String(n);}return clCache[c]=o;}'
+          'for(const[n,v]of Object.entries(B)){const m=/(Autumn|Spring|Summer)\\s*-?\\s*Block\\s*(\\d+)/i.exec((v&&v.n)||"");if(m)o[m[1][0].toUpperCase()+m[1].slice(1).toLowerCase()+"|"+parseInt(m[2],10)]=String(n);}return clCache[c]=o;}'
           'function clPos(gid,e){if(!e||!e.wb||e.wg!==gid)return null;const b=clBlocks(gid)[e.wb[0]+"|"+e.wb[1]];return b==null?null:b+"|"+e.wb[2];}'
           # every place a title is taught in a grade's pacing: block|step -> first week
           'function clOcc(gid,k){const c="o|"+gid+"|"+k;if(clCache[c])return clCache[c];const o={};const P=((window.PACING||{}).grades||{})[gid];'

@@ -33,6 +33,7 @@
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
+    c.querySelectorAll('div, p, li, br, span.lbl, small').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim(); };
   const slideText = i => { const s = slides[i]; if (!s) return ''; return cleanText(s.querySelector('.prompt, .frame, .rule')); };
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
@@ -150,6 +151,9 @@
 
   /* ---------- print ---------- */
   const hasXpWords = TOC.some(p => p.xp && p.items.some(it => it.key));
+  const lsGet = (k, d) => { try { const v = localStorage.getItem('awsajPlayer:' + k); return v === null ? d : v; } catch (e) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem('awsajPlayer:' + k, v); } catch (e) { } };
+  let twLayout = lsGet('twLayout', 'cards') === 'table' ? 'table' : 'cards';
   function renderPrint() {
     const sheetMode = mode() === 'sheet';
     const item = (act, icon, title, sub, extra) => `<div class="npi-row"><button class="npi" data-a="${act}" role="menuitem"><span class="ic">${icon}</span><span><b>${title}</b><small>${sub}</small></span></button>${extra || ''}</div>`;
@@ -159,20 +163,23 @@
     h += L.sheet ? item('sheet', '📄', 'Student sheet', 'The lesson sheet, ready to hand out', open(L.sheet)) : '';
     h += extraUrl ? item('extra', '➕', 'Extra Practice', 'More problems for early finishers or another day', open(extraUrl)) : '';
     if (sheetMode && document.getElementById('printBtn')) h += item('marked', '✏️', 'Student sheet with my writing', 'What is drawn on the sheet here, printed or saved as a PDF');
-    h += '<div class="nps">For teachers (small groups)</div>';
-    h += item('tw-lesson', '🗣', 'Teacher wording: Lesson', 'What to say for every problem, Warm-up to Exit ticket');
-    if (hasXpWords) { h += item('tw-xp', '🗣', 'Teacher wording: Extra Practice', 'What to say for the Extra Practice problems');
+    h += `<div class="nps">Teacher wording (small groups)</div>
+      <div class="twlay" role="group" aria-label="Layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>▦ Cards</b><small>2 per row · portrait</small></button>` +
+      `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>☰ Table</b><small>a row per problem · landscape</small></button></div>`;
+    h += item('tw-lesson', '🗣', 'Teacher wording: Lesson', 'Every problem, Warm-up to Exit ticket');
+    if (hasXpWords) { h += item('tw-xp', '🗣', 'Teacher wording: Extra Practice', 'The Extra Practice problems');
       h += item('tw-both', '🗣', 'Teacher wording: Both', 'The lesson, then Extra Practice'); }
     printBox.innerHTML = h + '</div>';
   }
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.x) return closeAll();
+    if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
     const a = b.dataset.a; closeAll();
     if (a === 'sheet') printPdf(L.sheet, 'Student sheet');
     else if (a === 'extra') printPdf(extraUrl, 'Extra Practice');
     else if (a === 'marked') $('printBtn').click();
-    else if (a && a.startsWith('tw-')) printWords(a.slice(3));
+    else if (a && a.startsWith('tw-')) printWords(a.slice(3), twLayout);
   });
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
   function printFrame(setup, what) {
@@ -180,18 +187,19 @@
     const f = document.createElement('iframe'); f.id = 'navPrintFrame'; f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
     f.onload = () => setTimeout(() => {
       try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { if (what.url) window.open(what.url, '_blank', 'noopener'); }
-    }, what.url ? 600 : 250);
+    }, what.url ? 600 : 400);
     setup(f); document.body.appendChild(f);
     toast('Opening the print window: ' + what.name + ' …');
   }
   function printPdf(url, name) { if (!url) return; printFrame(f => { f.src = url; }, { url, name }); }
-  function printWords(which) {
-    const html = teacherDoc(which);
+  function printWords(which, layout) {
+    const html = teacherDoc(which, layout);
     printFrame(f => { f.srcdoc = html; }, { name: 'Teacher wording' });
   }
 
-  /* ---------- teacher wording (an A4 document from window.LESSON) ---------- */
-  // same colored blocks as the Guide D panel: For the class, Point, Do, Say, Watch for, ELL / Tier 2
+  /* ---------- a Guide D note, in parts ---------- */
+  // Notes are HTML with <h4> headings (Introduce, Teaching point, How to do it, Teacher words, Students say, Tell students,
+  // ELL access, Tier 2 access, Watch for ...). The player shapes them into colored blocks (.gblk.k-*); parts() reads either.
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
     ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
@@ -205,7 +213,7 @@
   const ORDER_K = ['stu', 'pt', 'do', 'say', 'watch', 'acc', 'oth'];
   const noteKind = t => { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; };
   const toolName = k => { const T = (window.AwsajPlayer || {}).TOOLS || {}; return T[k] ? T[k][0] : k; };
-  function shapeHost(el) {
+  function shapeHost(el) {                          // same blocks as player.js shapeHost (.gblk .gbh .gbl .gsub)
     const lead = [], blocks = [], tools = []; let part = null;
     const blockOf = (kind, label) => { let b = blocks.find(x => x.kind === kind && (kind !== 'oth' || x.label === label));
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
@@ -224,10 +232,10 @@
     blocks.sort((a, b) => ORDER_K.indexOf(a.kind) - ORDER_K.indexOf(b.kind));
     el.textContent = '';
     const add = b => {
-      const d = document.createElement('div'); d.className = 'blk k-' + b.kind;
-      const h = document.createElement('div'); h.className = 'bh'; h.textContent = b.label; d.appendChild(h);
-      b.parts.forEach(pt => { const l = document.createElement('div'); l.className = 'bl';
-        if (pt.sub) { const s = document.createElement('b'); s.className = 'sub'; s.textContent = pt.sub + ': ';
+      const d = document.createElement('div'); d.className = 'gblk k-' + b.kind;
+      const h = document.createElement('div'); h.className = 'gbh'; h.textContent = b.label; d.appendChild(h);
+      b.parts.forEach(pt => { const l = document.createElement('div'); l.className = 'gbl';
+        if (pt.sub) { const s = document.createElement('b'); s.className = 'gsub'; s.textContent = pt.sub + ': ';
           const f = pt.nodes[0]; if (f && f.nodeType === 1 && f.tagName === 'P') f.insertBefore(s, f.firstChild); else l.appendChild(s); }
         pt.nodes.forEach(n => l.appendChild(n)); d.appendChild(l); });
       el.appendChild(d);
@@ -235,101 +243,213 @@
     blocks.filter(b => b.kind === 'stu').forEach(add);
     lead.forEach(n => el.appendChild(n));
     blocks.filter(b => b.kind !== 'stu').forEach(add);
-    tools.forEach(t => { let list = []; try { list = JSON.parse(t.dataset.tools || '[]'); } catch (e) { }
-      if (!list.length) return; const d = document.createElement('div'); d.className = 'tools';
-      d.innerHTML = '<b>Tools:</b> ' + list.map(c => esc(c.label || toolName(c.k))).join(' · '); el.appendChild(d); });
+    tools.forEach(n => el.appendChild(n));
   }
-  function shape(html, intro) {
-    if (intro && !/<h4>\s*Introduce/i.test(html)) {
-      const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), it = String(intro).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-      if (!plain.includes(it)) html = `<h4>Introduce</h4><p>${intro}</p>` + html;
-    }
-    html = html.replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
+  const withIntro = (html, intro) => {
+    if (!intro || /<h4>\s*Introduce/i.test(html)) return html;
+    const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '), it = String(intro).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    return plain.includes(it) ? html : `<h4>Introduce</h4><p>${intro}</p>` + html;
+  };
+  function shapedBox(html, intro) {                 // raw note -> a div of .gblk blocks
+    html = withIntro(html || '', intro).replace(/“([^”<]{2,300})”/g, '<b class="kw">“$1”</b>');
     const box = document.createElement('div'); box.innerHTML = html;
     box.querySelectorAll('script, button').forEach(x => x.remove());
     [box, ...box.querySelectorAll('*')].filter(e => [...e.children].some(c => c.tagName === 'H4')).forEach(shapeHost);
-    return box.innerHTML;
+    return box;
   }
+  // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
+  function parts(host) {
+    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null };
+    const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
+      if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
+    const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
+      const lis = box.querySelectorAll('li'); if (lis.length) return [...lis].map(li => li.innerHTML.replace(/^\s*\d+[.)]\s*/, '').trim());
+      const t = box.innerHTML, bits = t.split(/(?:^|\s)\d+[.)]\s+/).map(x => x.trim()).filter(Boolean);
+      return bits.length > 1 ? bits : [t]; };
+    [...host.children].forEach(b => {
+      if (b.matches('.gtools')) { P.tools = b; return; }
+      if (!b.matches('.gblk')) return;
+      const kind = (b.className.match(/k-(\w+)/) || [])[1], label = ((b.querySelector('.gbh') || {}).textContent || '').trim();
+      b.querySelectorAll(':scope > .gbl').forEach(g => { const { sub, h } = inner(g); if (!h) return;
+        if (kind === 'stu') P.stu.push(h);
+        else if (kind === 'pt') P.point.push(sub ? `<b>${esc(sub)}:</b> ${h}` : h);
+        else if (kind === 'do') { if (sub) P.other.push({ label: sub, html: h }); else P.steps.push(...stepsOf(h)); }
+        else if (kind === 'say') { if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
+        else if (kind === 'watch') P.watch.push(h);
+        else if (kind === 'acc') { if (/tier|sped/i.test(sub)) P.tier2.push(/sped/i.test(sub) ? `<b>SPED:</b> ${h}` : h); else P.ell.push(h); }
+        else P.other.push({ label: sub || label, html: h });
+      });
+    });
+    return P;
+  }
+  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
+  const unq = h => h.replace(/<b class="kw">“([\s\S]*?)”<\/b>/g, '“$1”');   // the Say line is bold already
+  const watchHtml = h => h.replace(/\s*Response:\s*/i, '<br><b class="rs">Say:</b> ');
+
+  /* ---------- on screen: the guide panel as a teacher script (Tim: Option B) ---------- */
+  // Student line first, the Do steps numbered, the Say line biggest, "Students say", then chips (Watch for, ELL, Tier 2,
+  // Point ...) that open on a tap; "Expand all" opens every chip (remembered in this browser).
+  let expandAll = lsGet('twExpand', '0') === '1';
+  const CHIPS = [['watch', '⚠ Watch for'], ['ell', 'ELL'], ['tier2', 'Tier 2'], ['point', 'Point']];
+  function scriptHtml(P) {
+    let h = '';
+    P.stu.forEach(s => { h += `<div class="tws-stu">${s}</div>`; });
+    P.steps.forEach((s, i) => { h += `<div class="tws-line"><span class="tws-ic tws-do">${i + 1}</span><span class="tws-step">${s}</span></div>`; });
+    P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
+    P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
+    const chips = CHIPS.filter(c => P[c[0]].length).map(c => ({ k: c[0], label: c[1], html: P[c[0]].map(c[0] === 'watch' ? watchHtml : x => x).join('<br>') }))
+      .concat(P.other.map((o, i) => ({ k: 'oth' + i, cls: 'oth', label: o.label, html: o.html })));
+    if (chips.length) {
+      h += '<div class="tws-chips">' + chips.map(c => `<button class="tws-chip c-${c.cls || c.k}${expandAll ? ' on' : ''}" data-k="${c.k}" aria-expanded="${expandAll}">${esc(c.label)} <span class="car">▾</span></button>`).join('') + '</div>';
+      h += chips.map(c => `<div class="tws-pan c-${c.cls || c.k}" data-k="${c.k}"${expandAll ? '' : ' hidden'}><b class="tws-pl">${esc(c.label.replace(/^⚠ /, ''))}:</b> ${c.html}</div>`).join('');
+    }
+    return h;
+  }
+  function scriptGuide() {
+    const gb = $('guideBody'); if (!gb) return;
+    const hosts = [...gb.querySelectorAll('.gthis, .gthis *')].filter(e => !e.dataset.tws && [...e.children].some(c => c.matches('.gblk')));
+    hosts.forEach(host => {
+      const P = parts(host); if (!hasParts(P) || (!P.steps.length && !P.say.length && !P.student.length)) return;
+      host.dataset.tws = '1';
+      const keep = [...host.children].filter(c => !c.matches('.gblk, .gtools'));   // headings (.gph, .gqh) stay on top
+      const tools = P.tools;
+      host.textContent = '';
+      keep.forEach(n => host.appendChild(n));
+      const d = document.createElement('div'); d.className = 'tws'; d.innerHTML = scriptHtml(P); host.appendChild(d);
+      if (tools) host.appendChild(tools);                                         // the same buttons, still wired to the tools
+    });
+    if (gb.querySelector('[data-tws]') && !gb.querySelector('.tws-all')) {
+      const b = document.createElement('button'); b.className = 'tws-all' + (expandAll ? ' on' : '');
+      b.textContent = expandAll ? '▴ Close all' : '▾ Expand all'; b.title = 'Open or close every Watch for, ELL, Tier 2 and Point note';
+      const w = gb.querySelector('#gWhole'); if (w) w.insertAdjacentElement('afterend', b); else gb.insertBefore(b, gb.firstChild);
+    }
+  }
+  if ($('guideBody')) {
+    const gb = $('guideBody');
+    new MutationObserver(() => { scriptGuide(); updateWhere(); }).observe(gb, { childList: true });
+    gb.addEventListener('click', e => {
+      const all = e.target.closest('.tws-all');
+      if (all) { expandAll = !expandAll; lsSet('twExpand', expandAll ? '1' : '0');
+        all.classList.toggle('on', expandAll); all.textContent = expandAll ? '▴ Close all' : '▾ Expand all';
+        gb.querySelectorAll('.tws-chip').forEach(c => { c.classList.toggle('on', expandAll); c.setAttribute('aria-expanded', expandAll); });
+        gb.querySelectorAll('.tws-pan').forEach(p => { p.hidden = !expandAll; }); return; }
+      const c = e.target.closest('.tws-chip'); if (!c) return;
+      const tws = c.closest('.tws'), pan = tws.querySelector(`.tws-pan[data-k="${c.dataset.k}"]`), on = !c.classList.contains('on');
+      c.classList.toggle('on', on); c.setAttribute('aria-expanded', on); if (pan) pan.hidden = !on;
+    });
+    scriptGuide();
+  }
+
+  /* ---------- teacher wording to print (Tim: "Cards" 2 per row, portrait, or "Table" a row per problem, landscape) ---------- */
   const vocab = () => (L.vocab || L.keyWords || []).map(v => {
-    const isAr = x => /[؀-ۿ]/.test(x || '');
+    const isAr = x => /[\u0600-\u06FF]/.test(x || '');
     if (Array.isArray(v)) return isAr(v[1]) ? { en: v[0], ar: v[1], tr: v[2] } : { en: v[0], m: v[1], ar: v[2], tr: v[3] };
     return v && typeof v === 'object' ? { en: v.en || v.w || v.term || v.word, m: v.m || v.meaning, ar: v.ar || v.arabic, tr: v.tr || v.translit } : { en: String(v) };
   }).filter(v => v.en);
-  const G = L.guide || {};
-  function problemCard(it, prev) {
-    const g = it.key && GP[it.key]; if (!g) return '';
-    const q = it.text ? `<div class="q"><span>Problem</span> ${esc(it.text)}</div>` : '';
-    // the same note as the problem before (warm-up boxes): print it once
-    const same = prev && GP[prev.key] && (GP[prev.key].html || '') === (g.html || '') && g.html;
-    const note = same ? (g.intro ? shape(`<h4>Introduce</h4><p>${g.intro}</p>`) : '') + `<div class="same">Same notes as ${esc(GP[prev.key].label)}.</div>` : shape(g.html || '', g.intro);
-    return `<div class="prob"><div class="ph">${esc(g.label)}</div>${q}${note}</div>`;
-  }
-  function partHtml(p) {
-    let body = '';
+  const toolsText = P => { if (!P.tools) return ''; let list = []; try { list = JSON.parse(P.tools.dataset.tools || '[]'); } catch (e) { }
+    return list.length ? list.map(c => esc(c.label || toolName(c.k))).join(' · ') : ''; };
+  const notePartsOf = (html, intro) => { const box = shapedBox(html, intro); return parts(box); };
+  // one entry per problem: { label, q, P, same } (P = the note in parts; same = the label of the problem with the same note)
+  function entries(p) {
+    const out = [], seen = new Set(); let prev = null;
     if (p.pfx === 'learn') {
-      const si = L.studentIntro || L.student_intro || (GP.learn && GP.learn.intro) || '', vs = vocab();
-      if (si) body += `<div class="blk k-stu"><div class="bh">For the class</div><div class="bl"><p>${si}</p></div></div>`;
-      if (vs.length) body += '<div class="blk k-kw"><div class="bh">Key words</div><table class="kwt">' + vs.map(v =>
-        `<tr><td class="en">${esc(v.en)}</td><td class="ar" lang="ar" dir="rtl">${esc(v.ar || '')}</td><td class="tr">${esc(v.tr || '')}</td><td class="m">${esc(v.m || '')}</td></tr>`).join('') + '</table></div>';
-      if (GP.learn && GP.learn.html) body += shape(GP.learn.html);
-      else if (G.Learn) body += shape(G.Learn);
-    } else {
-      const general = p.pfx === 'warm' && GP.warm ? GP.warm.html : '';
-      const secNote = !p.xp && G[p.sec] ? G[p.sec] : '';
-      if (secNote) body += `<div class="secnote"><div class="sn">This part of the lesson</div>${shape(secNote)}</div>`;
-      else if (general) body += `<div class="secnote"><div class="sn">This part of the lesson</div>${shape(general)}</div>`;
-      // older lessons have one note for all the warm-up boxes: list the boxes once, under that note
-      const shared = p.items.filter(it => it.key === p.pfx);
-      if (shared.length) body += '<div class="prob"><div class="ph">Problems</div><ol class="plist">' +
-        shared.map(it => `<li><b>${esc(it.label.replace(/^\S+ /, ''))}</b> ${esc(it.text)}</li>`).join('') + '</ol></div>';
-      const seen = new Set();
-      let prev = null; p.items.forEach(it => { if (!it.key || it.key === p.pfx || seen.has(it.key)) return; seen.add(it.key); body += problemCard(it, prev); prev = it; });
+      const g = GP.learn || {}, P = notePartsOf(g.html || (L.guide || {}).Learn || '', L.studentIntro || L.student_intro || g.intro);
+      return [{ label: 'Learn', q: '', P, learn: true }];
     }
-    if (!body) return '';
-    return `<section class="part" style="--pc:${esc(p.color)}"><h2>${esc(p.title)}</h2>${body}</section>`;
+    const shared = p.items.filter(it => it.key === p.pfx);         // older lessons: one note for all the warm-up boxes
+    if (shared.length) out.push({ label: p.title + ' (all boxes)', q: shared.map(it => it.label.replace(/^\S+ /, '') + ': ' + it.text).join(' · '),
+      P: notePartsOf(GP[p.pfx] ? GP[p.pfx].html : '', '') });
+    p.items.forEach(it => {
+      if (!it.key || it.key === p.pfx || seen.has(it.key) || !GP[it.key]) return; seen.add(it.key);
+      const g = GP[it.key], same = prev && g.html && (GP[prev.key].html || '') === g.html ? GP[prev.key].label : '';
+      out.push({ label: g.label, q: it.text, P: same ? notePartsOf('', g.intro) : notePartsOf(g.html, g.intro), same });
+      prev = it;
+    });
+    return out;
   }
-  function teacherDoc(which) {
-    which = which || 'lesson';
-    const parts = TOC.filter(p => which === 'both' || (which === 'xp' ? p.xp : !p.xp));
+  const li = a => a.length > 1 ? '<ol>' + a.map(s => `<li>${s}</li>`).join('') + '</ol>' : a.length ? `<p>${a[0]}</p>` : '';
+  function keyWordsHtml() {
+    const vs = vocab(); if (!vs.length) return '';
+    return '<div class="kws"><b>Key words:</b> ' + vs.map(v => `<span class="kwi"><b>${esc(v.en)}</b>` + (v.ar ? ` · <span class="ar" lang="ar" dir="rtl">${esc(v.ar)}</span>` : '') +
+      (v.tr ? ` <i>(${esc(v.tr)})</i>` : '') + '</span>').join(' &nbsp;·&nbsp; ') + '</div>';
+  }
+  function card(e) {
+    const P = e.P; let h = `<div class="card"><div class="t">${esc(e.label)}</div>`;
+    if (e.q) h += `<div class="q">${esc(e.q)}</div>`;
+    P.stu.forEach(s => { h += `<div class="stu">${s}</div>`; });
+    if (e.learn) h += keyWordsHtml();
+    if (e.same) return h + `<div class="same">Same notes as ${esc(e.same)}.</div></div>`;
+    if (P.point.length) h += `<h5 class="pt">Point</h5><p>${P.point.join(' ')}</p>`;
+    if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
+    P.other.forEach(o => { h += `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>`; });
+    if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
+    if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
+    if (P.ell.length || P.tier2.length) h += `<h5 class="ell">ELL / Tier 2</h5><p>${P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>')}</p>`;
+    const t = toolsText(P); if (t) h += `<div class="tl"><b>Tools:</b> ${t}</div>`;
+    return h + '</div>';
+  }
+  function row(e) {
+    const P = e.P;
+    let c1 = `<b class="t">${esc(e.label)}</b>` + (e.q ? `<span class="q">${esc(e.q)}</span>` : '') + P.stu.map(s => `<div class="stu">${s}</div>`).join('');
+    if (e.learn) c1 += keyWordsHtml();
+    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
+    if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
+    const c2 = li(P.steps) + P.other.map(o => `<p><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (toolsText(P) ? `<p class="tl"><b>Tools:</b> ${toolsText(P)}</p>` : '');
+    const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
+    const c4 = P.watch.map(watchHtml).join('<br>');
+    const c5 = P.ell.map(x => '<b>ELL:</b> ' + x).concat(P.tier2.map(x => '<b>Tier 2:</b> ' + x)).join('<br>');
+    return `<tr><td>${c1}</td><td>${c2}</td><td>${c3}</td><td>${c4}</td><td>${c5}</td></tr>`;
+  }
+  function teacherDoc(which, layout) {
+    which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards';
+    const parts_ = TOC.filter(p => which === 'both' || (which === 'xp' ? p.xp : !p.xp));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
-    const body = parts.map(partHtml).filter(Boolean).join('');
+    let body = '';
+    const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL / Tier 2</th></tr></thead>';
+    [parts_.filter(p => !p.xp), parts_.filter(p => p.xp)].forEach((grp, gi) => {
+      let rows = '';
+      grp.forEach(p => {
+        const es = entries(p); if (!es.length) return;
+        const brk = gi && body ? ' brk' : '';                          // Both: Extra Practice starts on a new page
+        if (layout === 'cards') body += `<h2 class="sec${brk}" style="--pc:${esc(p.color)}">${esc(p.title)}</h2><div class="grid">${es.map(card).join('')}</div>`;
+        else rows += `<tr class="sec" style="--pc:${esc(p.color)}"><td colspan="5">${esc(p.title)}</td></tr>${es.map(row).join('')}`;
+      });
+      if (rows) body += `<table class="${gi && body ? 'brk' : ''}">${THEAD}<tbody>${rows}</tbody></table>`;
+    });
     const font = f => `${PLAYER_DIR}fonts/${f}`;
-    const head = `${esc(L.title || '')} · ${esc(L.gradeName || L.grade || '')}`;
-    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teacher wording · ${head}</title><style>
+    const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`.replace(/["\\<>]/g, '');
+    const portrait = layout === 'cards';
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Teacher wording · ${esc(head)}</title><style>
 @font-face{font-family:Lexend;src:url(${font('lexend-400.woff')}) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${font('lexend-700.woff')}) format('woff');font-weight:700}
 @font-face{font-family:Andika;src:url(${font('andika-400.woff')}) format('woff');font-weight:400}
 @font-face{font-family:Andika;src:url(${font('andika-700.woff')}) format('woff');font-weight:700}
-@page{size:A4;margin:13mm 13mm 15mm;@bottom-right{content:"Page " counter(page) " of " counter(pages);font:9pt Lexend,sans-serif;color:#555;white-space:nowrap;width:30mm}
-  @bottom-left{content:"${head.replace(/["\\]/g, '')} · Teacher wording";font:8pt Lexend,sans-serif;color:#888;white-space:nowrap;width:150mm}}
+@page{size:A4 ${portrait ? 'portrait' : 'landscape'};margin:${portrait ? '12mm 12mm 14mm' : '10mm 10mm 12mm'};
+  @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8.5pt Lexend,sans-serif;color:#555;white-space:nowrap}
+  @bottom-left{content:"${head} · Teacher wording · ${what}";font:8pt Lexend,sans-serif;color:#888;white-space:nowrap}}
 *{box-sizing:border-box}html,body{margin:0;background:#fff;color:#111}
-body{font:10.5pt/1.38 Andika,'Segoe UI',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-header{border-bottom:2.5px solid #1F4E8C;padding:0 0 6px;margin:0 0 8px}
-header h1{font:700 17pt Lexend,sans-serif;margin:0;color:#14325a}header .sub{font:9.5pt Lexend,sans-serif;color:#555;margin-top:2px}
-header .what{display:inline-block;font:700 9pt Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#1F4E8C;border-radius:4px;padding:2px 8px;margin-bottom:5px}
-.part{break-before:page}.part:first-of-type{break-before:auto}
-h2{font:700 13pt Lexend,sans-serif;color:#fff;background:var(--pc,#1F4E8C);border-radius:6px;padding:5px 12px;margin:0 0 8px;break-after:avoid}
-.secnote{border:1.5px dashed #b8c2cf;border-radius:8px;padding:5px 9px;margin:0 0 9px}
-.secnote .sn{font:700 8.5pt Lexend,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#5a6b80}
-.secnote h4{font:700 9pt Lexend,sans-serif;margin:5px 0 1px;color:#334}.secnote p{margin:0 0 3px}
-.prob{border-left:5px solid var(--pc,#1F4E8C);padding:2px 0 2px 10px;margin:0 0 10px;break-inside:avoid}
-.prob .ph{font:700 11.5pt Lexend,sans-serif;color:#111;margin:0 0 3px}
-.q{font-size:9.5pt;color:#333;background:#f4f4f4;border-radius:5px;padding:3px 8px;margin:0 0 5px}.q span{font:700 7.5pt Lexend,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#777;margin-right:4px}
-.blk{border-radius:6px;padding:3px 9px 4px;margin:4px 0;border-left:4px solid var(--gk,#5a6b80);background:var(--gs,#f3f5f8);break-inside:avoid}
-.blk .bh{font:700 8.5pt Lexend,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--gk,#5a6b80);margin:0 0 1px}
-.blk .bl p{margin:0 0 2px}.blk ol,.blk ul{margin:1px 0 1px 18px;padding:0}.blk li{margin:1px 0}.blk ol{list-style:none;margin-left:2px}
-.blk .sub{font:700 8.5pt Lexend,sans-serif;color:var(--gk,#5a6b80)}
-.k-stu{--gk:#1F4E8C;--gs:#fff;border:1.8px solid #1F4E8C;border-left-width:5px;font-size:11.5pt}.k-stu .bl p{font-weight:700;color:#14325a}
-.k-pt{--gk:#6A3FA0;--gs:#f3edfb}.k-do{--gk:#2E7D32;--gs:#ebf6ec}.k-say{--gk:#1F5FA8;--gs:#e7f0fb}
-.k-watch{--gk:#c62828;--gs:#fdeceb}.k-acc{--gk:#b35300;--gs:#fff1e1}.k-kw{--gk:#0f766e;--gs:#e8f6f4}
-b.kw{color:#0d2f5c}.tools{font-size:9.5pt;color:#333;margin:3px 0 0}.tools b{font-family:Lexend,sans-serif}
-.kwt{border-collapse:collapse;width:100%;margin:2px 0}.kwt td{padding:2px 6px;border-bottom:1px solid #cfe5e1;vertical-align:top}
-.kwt .en{font-weight:700;white-space:nowrap}.kwt .ar{font:12pt 'Segoe UI',Tahoma,'Noto Naskh Arabic',sans-serif;white-space:nowrap}.kwt .tr{font-style:italic;color:#444;white-space:nowrap}.kwt .m{color:#333}
-.plist{list-style:none;margin:0;padding:0;columns:2;column-gap:14px;font-size:9.5pt}.plist li{break-inside:avoid;margin:0 0 2px}.plist b{font-family:Lexend,sans-serif;margin-right:4px}
-.same{font-size:9pt;color:#666;font-style:italic;margin:2px 0 0}
+body{font:${portrait ? '10.5pt/1.35' : '10pt/1.3'} Lexend,'Segoe UI',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.say{color:#1f5fbf}.do{color:#1e7d32}.watch{color:#c62828}.ell{color:#e65100}.pt{color:#6a1b9a}
+.hd{border-bottom:2px solid #1f4e8c;padding-bottom:2.5mm;margin-bottom:3.5mm}
+.hd h1{margin:0;font:700 ${portrait ? 16 : 15}pt Lexend,sans-serif;color:#1f4e8c}.hd span{font-size:9pt;color:#555}
+.kws{background:#f5f7fa;border-radius:2mm;padding:1.5mm 2.5mm;margin:1.5mm 0;font-size:9.5pt}.kws .ar{font-family:'Segoe UI',Tahoma,'Noto Naskh Arabic',sans-serif;font-size:10.5pt}.kws i{color:#555}
+h2.sec{font:700 11.5pt Lexend,sans-serif;color:#fff;background:var(--pc,#1f4e8c);border-radius:1.5mm;padding:1.2mm 3mm;margin:4mm 0 2.5mm;break-after:avoid}
+h2.sec:first-of-type{margin-top:0}.brk{break-before:page}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm}
+.card{border:1.2px solid #1f4e8c;border-radius:3mm;padding:2.5mm 3.5mm;break-inside:avoid}
+.card .t{font:700 11pt Lexend,sans-serif;color:#1f4e8c}.card .q{font-size:9.5pt;color:#444;margin:.5mm 0 1.5mm;font-style:italic;font-family:Andika,Lexend,sans-serif}
+.stu{background:#eef4ff;border-radius:1.5mm;padding:1.2mm 2.5mm;font-weight:700;margin:1mm 0 1.5mm}
+.card h5{margin:1.8mm 0 .3mm;font:700 8.5pt Lexend,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.card p,.card ol{margin:0}.card ol,td ol{padding-left:5mm;margin:0}td p{margin:0 0 1mm}
+.tl{font-size:9pt;color:#444;margin-top:1.5mm}.same{color:#666;font-style:italic;font-size:9pt}b.rs{color:#c62828}
+table{width:100%;border-collapse:collapse}thead{display:table-header-group}
+th{font:700 9pt Lexend,sans-serif;text-transform:uppercase;text-align:left;padding:1.8mm 2mm;border-bottom:2px solid #333}
+td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:avoid}
+td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
+td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
+tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
 .none{font:11pt Lexend,sans-serif;color:#666;margin-top:20px}
-</style></head><body><header><div class="what">Teacher wording · ${esc(what)}</div><h1>${esc(L.title || '')}</h1>
-<div class="sub">${esc([L.gradeName || L.grade, L.wrm, L.ccss].filter(Boolean).join(' · '))}</div></header>
+</style></head><body><div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>
 ${body || '<p class="none">No teacher wording for this part yet.</p>'}</body></html>`;
   }
 

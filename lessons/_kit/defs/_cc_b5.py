@@ -169,7 +169,7 @@ def yard_row(yards=3, ft_w=92, h=56, fs=24):
             x = x0 + i * ft_w
             b += f'<rect x="{x}" y="{6+h}" width="{ft_w}" height="{h}" fill="{FILL["yellow"]}" stroke="{INK}" stroke-width="2"/>'
             b += T(x + ft_w / 2, 6 + h + h / 2 + fs * 0.36, "1 foot", fs)
-    return WR(svg._svg(W, 2 * h + 12, b))
+    return svg._svg(W, 2 * h + 12, b)
 
 
 def unit_bars(big, small, n, unit_w=None, h=44, W=520, big_n=1, label_small=None):

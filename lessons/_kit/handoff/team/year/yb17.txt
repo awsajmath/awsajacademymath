@@ -1,0 +1,10 @@
+G4 | W14 | none | - | Add fractions with total greater than 1 | wrm B4 S11 | ccss 4.NF.B.3 | kind standard
+G4 | W14 | none | - | Add fractions within 1 | wrm B4 S10 | ccss 4.NF.B.3 | kind standard
+G4 | W14 | none | - | Add to a mixed number | wrm B4 S12 | ccss 4.NF.B.3 | kind standard
+G4 | W14 | none | - | Add two mixed numbers | wrm B4 S13 | ccss 4.NF.B.3 | kind standard
+G4 | W14 | none | - | Decimal sequences | wrm B12 S9 | ccss  | kind support_block
+G5 | W14 | none | - | Add and subtract simple fractions | wrm B3 S5 | ccss 5.NF.A.1 | kind standard
+G5 | W14 | none | - | Compare and order (denominator) | wrm B3 S3 | ccss 4.NF.A.2 | kind standard
+G5 | W14 | none | - | Compare and order (numerator) | wrm B3 S4 | ccss 4.NF.A.2 | kind standard
+G5 | W14 | none | - | Equivalent fractions and simplifying | wrm B3 S1 | ccss 4.NF.A.1 | kind standard
+G5 | W14 | none | - | Equivalent fractions on a number line | wrm B3 S2 | ccss 4.NF.A.1 | kind standard

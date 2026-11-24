@@ -1,0 +1,10 @@
+G4 | W26 | none | - | Perimeter of rectilinear shapes | wrm B8 S2 | ccss 3.MD.D.8 | kind standard
+G5 | W26 | none | - | Angles in a triangle | wrm B12 S4 | ccss 4.MD.C.7 | kind standard
+G5 | W26 | none | - | Angles in a triangle - missing angles | wrm B12 S6 | ccss 4.MD.C.7 | kind standard
+G5 | W26 | none | - | Calculate angles | wrm B12 S2 | ccss 4.MD.C.7 | kind standard
+G5 | W26 | none | - | Vertically opposite angles | wrm B12 S3 | ccss 4.MD.C.7 | kind standard
+K | W27 | none | - | Recognise and name 3D shapes | wrm B3 S1 | ccss K.G.A.2,K.G.A.3 | kind standard
+G1 | W27 | none | - | Choose notes and coins | wrm B4 S4 | ccss 2.MD.C.8 | kind standard
+G3 | W27 | none | - | Measure to the half and quarter inch | wrm None | ccss 3.MD.B.4 | kind ccss_build
+G3 | W27 | none | - | Describe translation on a grid | wrm B14 S5 | ccss  | kind support_block
+G3 | W27 | none | - | Draw 2-D shapes on a grid | wrm B14 S3 | ccss  | kind support_block

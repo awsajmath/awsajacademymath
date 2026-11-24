@@ -349,7 +349,7 @@
       let out = `<span>How many? ${hq(st, 'n', n)}</span>`;
       if (hoops) {
         const inH = cx => items.filter(it => Math.hypot(it.x + it.s / 2 - cx, it.y + it.s / 2 - 200) < 180).length;
-        out += `<span class="tk-small">Red hoop ${hq(st, 'h1', inH(220))} · Blue hoop ${hq(st, 'h2', inH(650))}</span>`;
+        out += `<span class="tk-small">Red hoop ${hq(st, 'h1', inH(220))}</span><span class="tk-small">Blue hoop ${hq(st, 'h2', inH(650))}</span>`;
       }
       f.out.innerHTML = out;
     }

@@ -1,0 +1,7 @@
+# Year build: one batch file = 10 lessons (lessons/_kit/handoff/team/year/ybNN.txt)
+
+Each line: grade | first week | status | existing id | exact site title | wrm block/step | ccss | kind.
+- status "old": the lesson exists (defs file with that id, or in lessons.py). UPGRADE it in place to every rule in BUILD2.md (warm4 4 spaced boxes, student_intro, intro= and full notes on every problem, You Do steps + tell, Qatari money, SPED/ELL language, conceptual understanding in notes, landscape boxes, pictures fill cells and stack big on top of sentences, option A calc cells, Arabic key words, US spelling). Keep the id and slug. Check the math, the pictures and the wording against the WRM step.
+- status "none": BUILD the lesson new (BUILD2.md), title exactly as given (it must match the site). Find the WRM step with fetch_step.py (the grade's White Rose year per the site; support-block lessons may come from an earlier year: use wrm block/step). CCSS-only lessons ("kind ccss_build") are custom-built (no WRM; see BUILD2.md CCSS notes).
+- Every lesson: render with render_site.py, audit.py "problems missing something: 0", check_layout.py 0 FAIL, look at the sheet, Extra Practice and slide PNGs and fix what looks wrong. Sheet page caps: K 4, G1-G5 5; Extra Practice at most 2 pages.
+- Shared files (render_*.py, check_layout.py, lessons/player/*, wordbank.py, index.html, patch_site_lessons.py) belong to the lead: report problems, do not edit. New helper code goes in defs/_yb<NN>.py.

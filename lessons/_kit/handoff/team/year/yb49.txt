@@ -1,0 +1,10 @@
+G5 | W21 | none | - | Imperial measures | wrm B5 S5 | ccss 5.MD.A.1 | kind standard
+G5 | W21 | none | - | Miles and kilometres | wrm B5 S4 | ccss 5.MD.A.1 | kind standard
+G5 | W21 | none | - | Shapes - same area | wrm B10 S1 | ccss 3.MD.D.8 | kind standard
+K | W22 | none | - | Hours, minutes and seconds | wrm B14 S4 | ccss  | kind support_block
+G1 | W22 | none | - | Compare mass | wrm B7 S1 | ccss K.MD.A.2 | kind standard
+G1 | W22 | none | - | Compare amounts of money | wrm B4 S6 | ccss  | kind support_block
+G2 | W22 | none | - | Hours and minutes - use start and end times | wrm B10 S8 | ccss 2.MD.C.7,3.MD.A.1 | kind standard
+G2 | W22 | none | - | Days and hours | wrm B10 S7 | ccss 2.MD.C.7 | kind standard
+G2 | W22 | none | - | Hours and minutes - use durations | wrm B10 S9 | ccss 2.MD.C.7,3.MD.A.1 | kind standard
+G2 | W22 | none | - | Minutes and seconds | wrm B10 S10 | ccss 2.MD.C.7 | kind standard

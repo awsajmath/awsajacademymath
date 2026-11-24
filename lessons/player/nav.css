@@ -54,3 +54,34 @@ body.navprint #printBtn{display:none}
 .npo:hover{background:#e7f0fb}
 #navPrintFrame{position:fixed;right:0;bottom:0;width:2px;height:2px;border:0;opacity:0;pointer-events:none}
 @media print{#navbar,.navpop,#navPrintFrame{display:none!important}}
+/* print menu: teacher wording layout */
+.twlay{display:flex;gap:6px;margin:4px 0 2px}
+.twlay button{flex:1;text-align:left;background:#fff;border:2px solid #c9d6ea;border-radius:10px;padding:7px 10px;cursor:pointer;color:#111}
+.twlay button b{display:block;font:700 15px Lexend,sans-serif}.twlay button small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.twlay button.on{border-color:#1F4E8C;background:#e7f0fb;box-shadow:inset 0 0 0 1px #1F4E8C}
+
+/* guide panel: each problem note as a teacher script (Tim: Option B) */
+#guide .tws{font:15px/1.4 Lexend,'Segoe UI',sans-serif;color:#111}
+#guide .tws-stu{background:#eef4ff;border-left:5px solid #1f4e8c;padding:8px 10px;border-radius:6px;font-weight:700;color:#14325a;margin:4px 0 10px}
+#guide .tws-stu p{margin:0}
+#guide .tws-line{display:flex;gap:10px;margin:8px 0;align-items:flex-start}
+#guide .tws-ic{flex:0 0 28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 14px Lexend,sans-serif}
+#guide .tws-do{background:#1e7d32}#guide .tws-sayic{background:#1f5fbf;font-size:13px}#guide .tws-stic{background:#555;font-size:13px}
+#guide .tws-step{padding-top:3px}
+#guide .tws-say{font-size:19px;font-weight:700;color:#1f5fbf;line-height:1.3;padding-top:1px}
+#guide .tws-say b.kw{color:inherit}
+#guide .tws-st{padding-top:3px}#guide .tws-st b{color:#222}#guide .tws-st b.kw{color:#222}
+#guide .tws-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;border-top:1px solid #d5dce6;padding-top:9px}
+#guide .tws-chip{border:2px solid currentColor;border-radius:16px;padding:4px 11px;font:600 13.5px Lexend,sans-serif;background:#fff;cursor:pointer;min-height:32px}
+#guide .tws-chip .car{display:inline-block;transition:transform .15s}#guide .tws-chip.on .car{transform:rotate(180deg)}
+#guide .c-watch{color:#c62828}#guide .c-ell,#guide .c-tier2{color:#e65100}#guide .c-point{color:#6a1b9a}#guide .c-oth{color:#2e5e30}
+#guide .tws-chip.on{color:#fff!important}#guide .tws-chip.c-watch.on{background:#c62828;border-color:#c62828}
+#guide .tws-chip.c-ell.on,#guide .tws-chip.c-tier2.on{background:#e65100;border-color:#e65100}#guide .tws-chip.c-point.on{background:#6a1b9a;border-color:#6a1b9a}
+#guide .tws-chip.c-oth.on{background:#2e5e30;border-color:#2e5e30}
+#guide .tws-pan{border-radius:7px;padding:7px 10px;margin-top:7px;font-size:14px;color:#111;background:#f3f5f8}
+#guide .tws-pan[hidden]{display:none}
+#guide .tws-pan.c-watch{background:#fdecec}#guide .tws-pan.c-ell,#guide .tws-pan.c-tier2{background:#fff1e3}#guide .tws-pan.c-point{background:#f4ecfa}#guide .tws-pan.c-oth{background:#ebf6ec}
+#guide .tws-pan .tws-pl{font:700 13px Lexend,sans-serif}#guide .tws-pan p{margin:0}#guide .tws-pan b.kw{color:#0d2f5c}
+#guide .tws-all{font:600 13px Lexend,sans-serif;border:1px solid #1F5FA8;background:#fff;color:#1F5FA8;border-radius:6px;padding:4px 10px;cursor:pointer;margin:0 0 8px 6px}
+#guide .tws-all.on{background:#1F5FA8;color:#fff}
+#guide .tws-pan.c-watch .tws-pl{color:#c62828}#guide .tws-pan.c-ell .tws-pl,#guide .tws-pan.c-tier2 .tws-pl{color:#e65100}#guide .tws-pan.c-point .tws-pl{color:#6a1b9a}#guide .tws-pan.c-oth .tws-pl{color:#2e5e30}
