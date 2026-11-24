@@ -17,7 +17,7 @@ WARM4 = [
     Wm(wq("Write the inches in 1 foot.", None, "{B} inches"), "12", "1 foot = ___ inches", "Length", "last month"),
     dict(q='<p class="big">46 + 37</p>', a="83", slide="46 + 37 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
-    Wm(wq("Write the time.", clock(4, 35, r=96), "{B}"), "4:35", "Write the time: the clock shows 4:35.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(4, 35, r=96), "{B}"), "4:35", "What time does the clock show?", "Time", "last week"),
 ]
 
 L = dict(

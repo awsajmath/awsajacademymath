@@ -126,7 +126,6 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: left, right, between
                       watch="Students who name only one object. Response: “Left of what?”")
 
 POS = lambda o="ball": {"k": "position", "obj": o}
-GM = {"k": "gridmap"}
 S2 = lambda *s: {"k": "shapes2d", "shapes": list(s)}
 attach(L, {
     "prereq": [
@@ -155,7 +154,7 @@ attach(L, {
         N("In this problem we check Tiny's idea.", "The pear is on the left side, so Tiny is wrong.", ["Hold up the L-hand.", "The pear is on the left.", "Circle False."],
           "Frame: “False. The pear is to the left of the ball.”", "Put a real pear and ball in a row.", "Circling True. Response: “Which side is the pear?”", tools=[POS("apple")]),
         N("In this problem we draw on a grid.", "Above the ball is the box higher up in the same column.", ["Find the ball.", "Go up 1 box.", "Draw a star."],
-          "Frame: “The star is above the ball.”", "Point up from the ball.", "Drawing below. Response: “Above is higher up.”", tools=[GM]),
+          "Frame: “The star is above the ball.”", "Point up from the ball.", "Drawing below. Response: “Above is higher up.”", tools=[{"k": "gridmap", "size": 3, "items": [[1, 1, "ball"], [0, 0, "car"]], "char": "star", "start": [0, 2], "mode": "arrows"}]),
     ],
     "youdo": [
         N("In this problem we find left of the ball.", "The apple is on the left side of the ball.", ["Find the ball.", "Look left.", "Circle apple."],
@@ -174,7 +173,7 @@ attach(L, {
           tell="“Below means lower down.”", tools=[POS("teddy")]),
         N("In this problem we draw on a grid.", "Right of the car is the next box on the right side.", ["Find the car.", "Go 1 box right.", "Draw a circle."],
           "Frame: “The circle is to the right of the car.”", "Use the L-hand.", "Drawing left. Response: “Which hand is not the L?”",
-          tell="“Right is not the L-hand side.”", tools=[GM]),
+          tell="“Right is not the L-hand side.”", tools=[{"k": "gridmap", "size": 3, "items": [[1, 1, "car"], [0, 2, "star"]], "char": "ball", "start": [0, 0], "mode": "arrows"}]),
         N("In this problem we follow 4 clues.", "Do the clue we know first: green at the bottom, yellow on top; then red below yellow; blue fills the gap.",
           ["Color the bottom green.", "Color the top yellow.", "Red goes below yellow.", "Blue is between green and red."],
           "Read each clue aloud; point to the cube.", "Build it with real cubes first.", "Coloring red at the bottom. Response: “Below yellow: just under it.”",

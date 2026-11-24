@@ -30,7 +30,7 @@ WARM4 = [
 
 L = dict(
     id="G1_Describe_movement", warm_h=30, check_h=48,
-    tools=["grid", "numbertrack", "position"],
+    tools=["gridmap", "numbertrack", "position"],
     grade="Grade 1",
     title="Describe movement",
     ican="I can say how a thing moves: the direction and the number of squares.",
@@ -133,6 +133,16 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: move, square, to the
                       tier2="Step it on a floor grid first. Put a finger on each square as you count.")
 
 GR = {"k": "grid"}
+
+
+def GM(start, goal=None, face=None, cols=6, rows=4):
+    """the grid map tool with this problem's grid: squares (col, row) as in G() (row 0 at the top), turned into [x, y] from the bottom left.
+    A dot counter moves up / down / left / right; a counter with an arrow (face) moves forwards / backwards."""
+    xy = lambda p: [p[0], rows - 1 - p[1]]
+    d = {"k": "gridmap", "cols": cols, "rows": rows, "start": xy(start)}
+    if goal: d["goal"] = xy(goal)
+    d.update({"face": face, "mode": "turns", "char": "arrow"} if face else {"mode": "arrows"})
+    return d
 NT = lambda a, b, m=None: dict({"k": "numbertrack", "from": a, "to": b}, **({"marker": m} if m else {}))
 POS = {"k": "position", "obj": "ball"}
 attach(L, {
@@ -143,58 +153,58 @@ attach(L, {
         N("In this problem we count squares.", "We count each square once.", ["Touch each square.", "Count to 6.", "Write 6."],
           "Frame: “There are 6 squares.”", "Put a cube in each square.", "Writing 5. Response: “Touch each one.”", tools=[NT(1, 6)]),
         N("In this problem we read an arrow.", "The point of the arrow shows the way: down.", ["Find the point.", "It points down.", "Circle down."],
-          "Gesture: point down.", "Hold an arrow card the same way.", "Circling up. Response: “Where is the point?”", tools=[{"k": "angle", "deg": 90}]),
+          "Gesture: point down.", "Hold an arrow card the same way.", "Circling up. Response: “Where is the point?”", tools=[{"k": "turns", "start": "down"}]),
     ],
     "ido": [
         N("In this problem we describe a move.", "The counter moves into 3 squares, going right: 3 squares to the right.",
           ["Put a finger on the counter.", "Move to the star: 1, 2, 3.", "The way is right.", "Write 3. Circle right."],
           "Frame: “The counter moves 3 squares to the right.”", "Step it on a floor grid.", "Writing 4 (counts the start). Response: “Start from the next square.”",
-          say="“Which direction? How many squares?”", student="“The counter moves 3 squares to the right.”", tools=[GR]),
+          say="“Which direction? How many squares?”", student="“The counter moves 3 squares to the right.”", tools=[GM((0, 1), (3, 1))]),
         N("In this problem the counter moves forwards.", "The arrow points up, so forwards is up. 2 squares up.",
           ["Look at the arrow: up.", "Forwards is up.", "Count 1, 2.", "Draw a dot."], "Frame: “It moves 2 squares forwards.”",
-          "Hold a counter with an arrow sticker and move it.", "Drawing the dot to the right. Response: “Which way is it facing?”", tools=[GR]),
+          "Hold a counter with an arrow sticker and move it.", "Drawing the dot to the right. Response: “Which way is it facing?”", tools=[GM((2, 3), face="up")]),
     ],
     "wedo": [
         N("In this problem the counter moves up.", "3 squares up to the star.", ["Finger on the counter.", "Move up: 1, 2, 3.", "Write 3. Circle up."],
           "Partner talk: “The counter moves 3 squares up.”", "Trace the path with a finger.", "Writing 4. Response: “Do not count the start square.”",
-          tools=[GR]),
+          tools=[GM((3, 3), (3, 0))]),
         N("In this problem the counter faces left.", "Forwards is the way it faces: left. 3 squares.", ["Arrow: left.", "Forwards is left.", "Count 1, 2, 3.", "Draw a dot."],
           "Frame: “It moves 3 squares forwards.”", "Turn the counter on a real grid.", "Drawing it up the page. Response: “Which way is it facing?”",
-          tools=[GR]),
+          tools=[GM((4, 1), face="left")]),
         N("In this problem we check Tiny's idea.", "Forwards is the way it faces. This counter faces down, so forwards is down.",
           ["Look at the arrow: down.", "Forwards is down.", "Circle False."], "Frame: “False. Forwards is the way it faces.”",
-          "Face the back wall and step forwards.", "Circling True. Response: “Which way is this one facing?”", tools=[GR]),
+          "Face the back wall and step forwards.", "Circling True. Response: “Which way is this one facing?”", tools=[GM((1, 1), face="down", cols=3, rows=3)]),
         N("In this problem we make a route.", "Two moves: 3 squares right, then 2 squares up.",
           ["Go right to the star's column: 1, 2, 3.", "Go up: 1, 2.", "Write 3 and 2."], "Frame: “3 squares right and 2 squares up.”",
-          "Trace the route with a finger.", "Counting the diagonal. Response: “Move along the squares, not across corners.”", tools=[GR]),
+          "Trace the route with a finger.", "Counting the diagonal. Response: “Move along the squares, not across corners.”", tools=[GM((0, 3), (3, 1))]),
     ],
     "youdo": [
         N("In this problem the counter moves right.", "It moves 3 squares to the right.", ["Finger on the counter.", "Look at the way it goes.", "Circle right."],
           "Frame: “The counter moves 3 squares to the right.”", "Point with the right hand.", "Circling left. Response: “Make your L.”",
-          tell="“Look where the star is.”", tools=[GR]),
+          tell="“Look where the star is.”", tools=[GM((1, 2), (4, 2))]),
         N("In this problem the counter moves down.", "3 squares down to the star.", ["Finger on the counter.", "Move down: 1, 2, 3.", "Write 3."],
           "Frame: “The counter moves 3 squares down.”", "Trace with a finger.", "Writing 4. Response: “Do not count the start square.”",
-          tell="“Do not count the start square.”", tools=[GR]),
+          tell="“Do not count the start square.”", tools=[GM((2, 0), (2, 3))]),
         N("In this problem we move 2 squares to the left.", "Count the squares we move into: 1, 2.", ["Finger on the counter.", "Move left: 1, 2.", "Draw a dot."],
           "Frame: “It moves 2 squares to the left.”", "Move a real counter.", "Dot to the right. Response: “Left is this way ←.”",
-          tell="“Left is this way ←.”", tools=[GR]),
+          tell="“Left is this way ←.”", tools=[GM((3, 1))]),
         N("In this problem the counter faces right.", "Forwards is right. 3 squares.", ["Arrow: right.", "Count 1, 2, 3.", "Draw a dot."],
           "Frame: “It moves 3 squares forwards.”", "Move a counter with an arrow sticker.", "Counting the start square. Response: “Start from the next square.”",
-          tell="“Look at the red arrow first.”", tools=[GR]),
+          tell="“Look at the red arrow first.”", tools=[GM((0, 2), face="right")]),
         N("In this problem the counter moves backwards.", "It faces left, so backwards is right. 2 squares.",
           ["Arrow: left.", "Backwards is the other way: right.", "Count 1, 2.", "Draw a dot."], "Frame: “It moves 2 squares backwards.”",
           "Walk backwards 2 steps yourself.", "Dot to the left. Response: “Backwards is the other way.”",
-          tell="“Backwards is the other way from the arrow.”", tools=[GR]),
+          tell="“Backwards is the other way from the arrow.”", tools=[GM((3, 2), face="left")]),
         N("In this problem we make a route.", "3 squares up, then 2 squares right.", ["Go up: 1, 2, 3.", "Go right: 1, 2.", "Write 3 and 2."],
           "Frame: “3 squares up and 2 squares right.”", "Trace the route with a finger.", "Counting across a corner. Response: “Move along the squares.”",
-          tell="“Do one move at a time.”", tools=[GR]),
+          tell="“Do one move at a time.”", tools=[GM((0, 3), (2, 0))]),
         N("In this problem we compare 2 ways to say a move.", "It faces up, so forwards is up. 2 squares up and 2 squares forwards are the same move.",
           ["Look at the arrow: up.", "Forwards is up.", "Both are right."], "Frame: “Both are right. Forwards is up here.”",
           "Act it out facing the front.", "Circling Sam only. Response: “Which way is it facing?”",
-          tell="“Look at the red arrow.”", reveals="Links forwards to the facing. Skip if overloaded.", tools=[GR]),
+          tell="“Look at the red arrow.”", reveals="Links forwards to the facing. Skip if overloaded.", tools=[GM((1, 3), (1, 1), face="up", cols=4, rows=4)]),
         N("In this problem we do 2 moves.", "1 square up, then 3 squares right.", ["Move up: 1.", "Move right: 1, 2, 3.", "Draw a dot."],
           "Frame: “It moves 1 square up and 3 squares right.”", "Trace one move at a time.", "Doing only the first move. Response: “Now do the second move.”",
-          tell="“Do one move, then the next move.”", reveals="Follows a 2-move route. Skip if overloaded.", tools=[GR]),
+          tell="“Do one move, then the next move.”", reveals="Follows a 2-move route. Skip if overloaded.", tools=[GM((0, 3))]),
     ],
     "exit": [
         N("In this problem we do 2 moves.", "2 left, then 1 up.", ["Move left: 1, 2.", "Move up: 1."],

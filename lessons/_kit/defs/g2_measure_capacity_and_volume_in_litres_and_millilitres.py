@@ -22,7 +22,7 @@ def J(v, n=10, maxv=1000, labels=None, **k):
 
 WARM4 = [
     calc("3 × 10 =", "30", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(9, 50, r=96), "{B} p.m."), "9:50", "The clock shows 9:50 at night.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(9, 50, r=96), "{B} p.m."), "9:50", "What time does the clock show? It is night.", "Time", "last week"),
     dict(q='<p class="big">64 + 29</p>', a="93", slide="64 + 29 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1 kg = {B} g"), "1,000", "1 kg = ___ g", "Mass", "last month"),

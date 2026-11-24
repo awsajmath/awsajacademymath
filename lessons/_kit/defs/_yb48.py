@@ -55,7 +55,8 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
     bx = [p[0] for p in P]
     by = [p[1] for p in P]
     labs = []
-    for i in range(n):
+    order = sorted(range(n), key=lambda i: abs(P[(i + 1) % n][1] - P[i][1]) < 1e-9)   # vertical sides first
+    for i in order:
         if labels is None: break
         lab = labels if labels == "auto" else labels[i]
         if lab is None: continue
@@ -71,7 +72,15 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
         hw = len(str(lab)) * fs * 0.29            # half the text width
         off = fs * 0.75 + abs(nx) * hw
         lx, ly = (x1 + x2) / 2 + nx * off, (y1 + y2) / 2 + ny * off
-        labs.append((lx, ly, str(lab)))
+        ux, uy = dx / d, dy / d
+        for _ in range(12):                      # slide along the side until it clears the labels already placed
+            hit = [(ox, oy, ow) for ox, oy, ow in [(a[0], a[1], a[3]) for a in labs]
+                   if abs(ox - lx) < ow + hw + 6 and abs(oy - ly) < fs * 1.05]
+            if not hit: break
+            ox, oy, _w = hit[0]
+            sdir = 1 if (lx - ox) * ux + (ly - oy) * uy >= 0 else -1
+            lx, ly = lx + ux * sdir * fs * 0.5, ly + uy * sdir * fs * 0.5
+        labs.append((lx, ly, str(lab), hw))
         bx += [lx - hw - 4, lx + hw + 4]
         by += [ly - fs * 0.6, ly + fs * 0.6]
     pad = pad if pad is not None else 12
@@ -107,12 +116,12 @@ def poly(pts, labels=None, unit="cm", scale=40, fs=30, fill=FILL, grid=False, ti
             if ticks[i]:
                 (x1, y1), (x2, y2) = P[i], P[(i + 1) % n]
                 b += _tick(x1, y1, x2, y2, ticks[i])
-    for lx, ly, t in labs:
+    for lx, ly, t, _hw in labs:
         b += _lab(lx - minx, ly - miny, t, fs, RED if t.startswith("?") else INK)
     return svgw(Wd, Hd, b, write)
 
 
-def rect(l, w, unit="cm", labels="lw", scale=None, fs=32, fill=FILL, grid=False, ticks=False, maxw=380, maxh=190):
+def rect(l, w, unit="cm", labels="lw", scale=None, fs=34, fill=FILL, grid=False, ticks=False, maxw=250, maxh=125):
     """a rectangle l long and w wide. labels: "lw" (top and left), "all", "none", or a list [top, right, bottom, left]."""
     sc = scale or min(maxw / l, maxh / w, 60)
     pts = [(0, 0), (l, 0), (l, w), (0, w)]
@@ -428,3 +437,16 @@ def signpost(rows, fs=30, w=330):
         b += T(20, y + (rh - 8) / 2 + fs * 0.36, p, fs, fill="white", anchor="start")
         b += T(w - 20, y + (rh - 8) / 2 + fs * 0.36, d, fs, fill="white", anchor="end")
     return svgw(w, len(rows) * rh + 70, b)
+
+
+def lettered_row(pics, gap=36, fs=40, h=None):
+    """pictures side by side, scaled to the same height, a big letter A, B, C under each (for "Circle all ...")."""
+    H = h or 150
+    x, b = 0, ""
+    for i, p in enumerate(pics):
+        w_, h_ = _wh(p)
+        ww = w_ * H / h_
+        inner, _ = place(p, x, 0, ww)
+        b += inner + _lab(x + ww / 2, H + fs * 0.9, "ABCDEFG"[i], fs)
+        x += ww + gap
+    return svgw(x - gap, H + fs * 1.6, b)

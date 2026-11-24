@@ -18,9 +18,9 @@ WORK = dict(multistep=True)
 
 WARM4 = [
     calc("2 × 8 =", "16", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(11, 5, r=96), "{B} a.m."), "11:05", "The clock shows 11:05 in the morning.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(11, 5, r=96), "{B} a.m."), "11:05", "What time does the clock show? It is the morning.", "Time", "last week"),
     dict(q='<p class="big">300 + 400</p>', a="700", slide="300 + 400 = ___", strand="Add hundreds", when="last term", calc=True),
-    Wm(wq("Write the mass.", dial2(600, r=100), "{B} g"), "600", "The scale shows 600 g.", "Mass", "last month"),
+    Wm(wq("Write the mass.", dial2(600, r=100), "{B} g"), "600", "What mass does the scale show?", "Mass", "last month"),
 ]
 
 L = dict(
@@ -54,7 +54,7 @@ L = dict(
              notes="Add the grams: 500 + 200 + 200 + 100 = 1,000 g. That is equivalent to 1 kg."),
     ],
     wedo=[
-        dict(prompt="Complete.", svg=bar1000([650, None], whole="1 kg = 1,000 g"), work=big("650 g + {B} g = 1 kg"), a="350"),
+        dict(prompt="Complete.", svg=bar1000([650, None], whole="1 kg = 1,000 g"), work=fr("650 g + {B} g = 1 kg"), a="350"),
         dict(prompt="Complete.", svg=bar1000([500, 500], whole="1 kg = 1,000 g"), work=big("1/2 kg = {B} g"), a="500"),
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole="1 kg = 1,000 g"), work=big("1/4 kg = {B} g"), a="250"),
         dict(prompt="Tiny says: “1,000 kg = 1 g.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"), a="False; 1,000"),
@@ -62,17 +62,17 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Complete.", svg=None, work=big("1 kg = {B} g"), a="1,000"),
         dict(stars=1, prompt="Do the weights make 1 kg? Circle Yes or No.", svg=weights(["500 g", "500 g"]), work=choices(["Yes", "No"]), a="Yes (500 + 500 = 1,000)"),
-        dict(stars=1, prompt="Complete.", svg=bar1000([400, None], whole="1 kg = 1,000 g"), work=big("400 g + {B} g = 1 kg"), a="600"),
+        dict(stars=1, prompt="Complete.", svg=bar1000([400, None], whole="1 kg = 1,000 g"), work=fr("400 g + {B} g = 1 kg"), a="600"),
         dict(stars=2, prompt="Find how many more grams make 1 kg.", svg=weights(["200 g", "200 g", "100 g"]), work=fr("{B} g more"), a="500 g", **WORK),
         dict(stars=2, prompt="Circle all that make 1 kg.", svg=None,
              work=mc(["500 g + 500 g", "700 g + 200 g", "250 g + 750 g", "600 g + 300 g"]), a="a) and c)"),
-        dict(stars=2, prompt="Complete.", svg=None, work=big("1/2 kg = {B} g"), a="500"),
+        dict(stars=2, prompt="Circle the mass equivalent to 1/4 kg.", svg=None, work=mc(["25 g", "250 g", "400 g", "4 g"]), a="b) 250 g"),
         dict(stars=3, prompt="Find how many more grams make 1 kg.", svg=dial2(750, r=110), work=fr("{B} g more"), a="250 g", **WORK),
         dict(stars=3, prompt="Noor has 300 g of dates. She buys 450 g more. How many more grams make 1 kg?", svg=None,
              work=fr("{B} g"), a="250 g (300 + 450 = 750; 1,000 − 750 = 250)", **WORK),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=None, work=big("400 g + {B} g = 1 kg"), a="600"),
+        dict(wide=True, prompt="Complete.", svg=None, work=fr("400 g + {B} g = 1 kg"), a="600"),
         dict(wide=True, prompt="Complete.", svg=None, work=big("1/2 kg = {B} g") + big("1/4 kg = {B} g"), a="500; 250"),
     ],
 )
@@ -158,8 +158,8 @@ attach(L, {
         N("In this problem we circle all that fit.", "500 + 500 and 250 + 750 make 1,000; 900 and 900 do not.", ["Add each pair.", "Is it 1,000?", "Circle a) and c)."],
           "Frame: “It is equivalent to 1 kg because it is 1,000 g.”", "Check each with hundred flats.", "Circling one only. Response: “Check every one.”",
           tell="“There can be more than 1 answer.”", tools=[NL(0, 1000, 100)]),
-        N("In this problem we find half a kilogram.", "1,000 g in 2 equal parts is 500 g.", ["1 kg = 1,000 g.", "Half of 1,000.", "Write 500."],
-          "Frame: “Half a kilogram is 500 g.”", "Fold a strip in half.", "Writing 50. Response: “Half of 1,000.”", tell="“1 kg is 1,000 g first.”", tools=[PW(1000, [500, 500])]),
+        N("In this problem we find a quarter of a kilogram.", "1,000 g in 4 equal parts is 250 g (half of 500).", ["1 kg = 1,000 g.", "Halve: 500. Halve again: 250.", "Circle 250 g."],
+          "Frame: “A quarter of a kilogram is 250 g.”", "Fold a strip in half, then half again.", "Circling 4 g or 400 g. Response: “4 equal parts of 1,000.”", tell="“1 kg is 1,000 g first.”", tools=[PW(1000, [250, 250, 250, 250])]),
         N("In this problem we read, then count on.", "The dial shows 750 g; 750 + 250 = 1,000.", ["1. Read the dial: 750 g.", "2. Count on to 1,000.", "Write 250."],
           "Frame: “I need 250 more grams to make 1 kg.”", "Count on a number line: 800, 900, 1,000 then 50 back.", "Writing 750. Response: “How many MORE?”",
           tell="“Read first. Then count on.”", reveals="Reads a scale and counts on. Skip if overloaded.", tools=[G1000(750), NL(700, 1000, 50), GR]),

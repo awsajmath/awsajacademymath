@@ -16,7 +16,7 @@ SQ = [(1, 1), (4, 1), (4, 4), (1, 4)]
 
 WARM4 = [
     calc("40 + 30 =", "70", "Add tens", "fluency"),
-    Wm(wq("Write the time.", clock(2, 45, r=96), "{B}"), "2:45", "Write the time: the clock shows 2:45.", "Time", "last month"),
+    Wm(wq("Write the time.", clock(2, 45, r=96), "{B}"), "2:45", "What time does the clock show?", "Time", "last month"),
     dict(q='<p class="big">63 − 28</p>', a="35", slide="63 − 28 = ___ (column method)", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), "20", "5, 10, 15, ___", "Times tables", "last week"),

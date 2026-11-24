@@ -29,7 +29,7 @@ WARM4 = [
 
 L = dict(
     id="K_Describe_position_left_and_right", warm_h=30, check_h=48,
-    tools=["numbertrack", "position", "shapes2d", "counters"],
+    tools=["gridmap", "numbertrack", "position", "shapes2d", "counters"],
     grade="Kindergarten",
     title="Describe position - left and right",
     ican="I can say if a shape is to the left or to the right. I can move a shape left or right.",
@@ -129,6 +129,15 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: to the left, to the 
 
 NT = lambda a, b, m=None: dict({"k": "numbertrack", "from": a, "to": b}, **({"marker": m} if m else {}))
 POS = {"k": "position", "obj": "ball"}
+
+
+def LR(n, items, move=None, goal=None):
+    """the grid map as this problem's track: n squares in a row (0 = the left end), the shapes on it, and the shape to move
+    (square, shape) with the left and right buttons."""
+    d = {"k": "gridmap", "cols": n, "rows": 1, "mode": "arrows", "items": [[i, 0, k] for i, k in items]}
+    d.update({"char": move[1], "start": [move[0], 0]} if move else {"char": "none"})
+    if goal is not None: d["goal"] = [goal, 0]
+    return d
 attach(L, {
     "prereq": [
         N("In this problem we find the square.", "A square has 4 sides the same length.", ["Look at each shape.", "Find 4 sides.", "Circle the square."],
@@ -144,54 +153,54 @@ attach(L, {
         N("In this problem we say where the triangle is.", "We look at the page. The triangle is on the left side of the circle.",
           ["Find the circle.", "Look at the triangle: this side ←.", "Circle left."], "Frame: “The triangle is to the left of the circle.”",
           "Hold up the left hand in an L beside the page.", "Circling right. Response: “Make your L. Which side is it on?”",
-          say="“Which side is the triangle on: left or right?”", student="“The triangle is to the left of the circle.”", tools=[POS]),
+          say="“Which side is the triangle on: left or right?”", student="“The triangle is to the left of the circle.”", tools=[LR(5, [(1, "triangle"), (3, "circle")])]),
         N("In this problem we move the star 3 squares to the right.", "We count the squares we move into, not the start square.",
           ["Put a finger on the star.", "Move right →: 1, 2, 3.", "Draw the star."], "Frame: “The star moves 3 squares to the right.”",
           "Hop a counter along a real track.", "Counting the start square (lands 1 short). Response: “The next square is 1.”",
-          tools=[NT(1, 6, 2)]),
+          tools=[LR(6, [], (1, "star"))]),
     ],
     "wedo": [
         N("In this problem we say where the heart is.", "The heart is on the right side of the square.",
           ["Find the square.", "Look at the heart: that side →.", "Circle right."], "Partner talk: “The heart is to the right of the square.”",
-          "Point with the right hand.", "Circling left. Response: “Which hand points to it?”", tools=[POS]),
+          "Point with the right hand.", "Circling left. Response: “Which hand points to it?”", tools=[LR(5, [(0, "square"), (3, "heart")])]),
         N("In this problem we draw to the left.", "Left is this side ←. The circle goes in a square on that side.",
           ["Find the triangle.", "Look to the left ←.", "Draw a circle in the next square."], "Frame: “The circle is to the left of the triangle.”",
-          "Put a circle tile there first.", "Drawing on the right. Response: “Show me your left hand.”", tools=[POS]),
+          "Put a circle tile there first.", "Drawing on the right. Response: “Show me your left hand.”", tools=[LR(5, [(3, "triangle")], (0, "circle"))]),
         N("In this problem we move the square 2 squares to the left.", "Count the squares we move into: 1, 2.",
           ["Finger on the square.", "Move left ←: 1, 2.", "Draw the square."], "Frame: “The square moves 2 squares to the left.”",
-          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tools=[NT(1, 6, 5)]),
+          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tools=[LR(6, [], (4, "square"))]),
         N("In this problem we check a sentence.", "The triangle is on the right side of the circle, so it is true.",
           ["Find the circle.", "Where is the triangle? Right.", "Circle True."], "Frame: “True. The triangle is to the right.”",
-          "Point with the right hand.", "Circling False. Response: “Point to the triangle. Which hand?”", tools=[POS]),
+          "Point with the right hand.", "Circling False. Response: “Point to the triangle. Which hand?”", tools=[LR(4, [(0, "circle"), (2, "triangle")])]),
     ],
     "youdo": [
         N("In this problem we say where the star is.", "The star is on the left side of the circle.", ["Find the circle.", "Look at the star.", "Circle left."],
           "Frame: “The star is to the left of the circle.”", "Make the L with the left hand.", "Circling right. Response: “Make your L.”",
-          tell="“Find the circle first. Then look at the star.”", tools=[POS]),
+          tell="“Find the circle first. Then look at the star.”", tools=[LR(4, [(0, "star"), (2, "circle")])]),
         N("In this problem we say where the square is.", "The square is on the right side of the heart.", ["Find the heart.", "Look at the square.", "Circle right."],
           "Frame: “The square is to the right of the heart.”", "Point with the right hand.", "Circling left. Response: “Which hand points to it?”",
-          tell="“Find the heart first.”", tools=[POS]),
+          tell="“Find the heart first.”", tools=[LR(4, [(1, "heart"), (3, "square")])]),
         N("In this problem we draw to the right.", "Right is that side →. Draw the square next to the star on that side.",
           ["Find the star.", "Look to the right →.", "Draw a square."], "Frame: “The square is to the right of the star.”",
-          "Put a square tile there first.", "Drawing on the left. Response: “Right is this way →.”", tell="“Right is this way →.”", tools=[POS]),
+          "Put a square tile there first.", "Drawing on the left. Response: “Right is this way →.”", tell="“Right is this way →.”", tools=[LR(5, [(1, "star")], (0, "square"))]),
         N("In this problem we move the circle 4 squares to the right.", "Count the squares we move into: 1, 2, 3, 4.",
           ["Finger on the circle.", "Move right →: 1, 2, 3, 4.", "Draw the circle."], "Frame: “The circle moves 4 squares to the right.”",
           "Hop a counter on a real track.", "Counting the start square. Response: “The next square is 1.”",
-          tell="“Do not count the square it starts in.”", tools=[NT(1, 6, 1)]),
+          tell="“Do not count the square it starts in.”", tools=[LR(6, [], (0, "circle"))]),
         N("In this problem we move the triangle 3 squares to the left.", "Count the squares we move into: 1, 2, 3.",
           ["Finger on the triangle.", "Move left ←: 1, 2, 3.", "Draw the triangle."], "Frame: “The triangle moves 3 squares to the left.”",
-          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tell="“Left is this way ←.”", tools=[NT(1, 6, 6)]),
+          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tell="“Left is this way ←.”", tools=[LR(6, [], (5, "triangle"))]),
         N("In this problem we count how far the heart moves.", "From the heart to the dot is 3 squares to the right.",
           ["Finger on the heart.", "Hop to the dot: 1, 2, 3.", "Write 3."], "Frame: “The heart moves 3 squares to the right.”",
-          "Hop a counter.", "Writing 4 (counts the start). Response: “The next square is 1.”", tell="“Count the hops.”", tools=[NT(1, 6, 2)]),
+          "Hop a counter.", "Writing 4 (counts the start). Response: “The next square is 1.”", tell="“Count the hops.”", tools=[LR(6, [], (1, "heart"), goal=4)]),
         N("In this problem we make 2 moves.", "3 to the right, then 1 back to the left: it stops 2 squares to the right of the start.",
           ["Move right →: 1, 2, 3.", "Move left ←: 1.", "Draw the star."], "Frame: “The star stops 2 squares to the right.”",
           "Hop a counter: do one move at a time.", "Drawing after the first move only. Response: “Now move 1 to the left.”",
-          tell="“Do the first move. Then do the second move.”", reveals="Two moves on a track. Skip if overloaded.", tools=[NT(1, 6, 1)]),
+          tell="“Do the first move. Then do the second move.”", reveals="Two moves on a track. Skip if overloaded.", tools=[LR(6, [], (0, "star"))]),
         N("In this problem we find all the shapes to the right.", "The star and the triangle are on the right side of the heart.",
           ["Find the heart.", "Look to the right →.", "Circle the star and the triangle."], "Frame: “The star and the triangle are to the right.”",
           "Cover the left side with a hand.", "Circling only the star. Response: “Look all the way to the end.”",
-          tell="“There can be more than 1 shape.”", reveals="Uses right for a whole side. Skip if overloaded.", tools=[POS]),
+          tell="“There can be more than 1 shape.”", reveals="Uses right for a whole side. Skip if overloaded.", tools=[LR(6, [(0, "circle"), (1, "square"), (2, "heart"), (3, "star"), (5, "triangle")])]),
     ],
     "exit": [
         N("In this problem we say where the circle is.", "The circle is on the left side of the square.", ["Find the square.", "Circle left."],

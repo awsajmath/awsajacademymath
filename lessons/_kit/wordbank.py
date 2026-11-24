@@ -12,6 +12,12 @@ script, only use for key words not sentences".
     standard("top-heavy")    -> "improper fraction"
     frames("G2")             -> [(term, frame), ...] for every term first used in Grade 2 or before
     unknown_terms(L)         -> vocab terms in lesson L that the bank does not know
+    ar("left", "the side of your left hand")  -> "يسار"   (a word with two meanings: the meaning picks the sense)
+    ar("left (remaining)")   -> "الباقي";  label("left (remaining)") -> "left";  ambiguous(L) -> chips with no sense picked
+
+Lookups are exact on the whole chip (term, "word (sense)", listed plural, explicit alias in AR_SAME or an A() row,
+or a chip naming 2+ such words). English synonyms (syn/keep/avoid) never lend their term's Arabic: that is how
+"left" once became الباقي in a position lesson, "forwards" a counting word and "first" خطوتان.
 
 Arabic: Modern Standard Arabic school math words as used in Gulf (Qatar) classrooms, single words without the article
 where the word stands alone, no diacritics unless needed. conf="check" marks a word the teacher should confirm is the
@@ -57,7 +63,7 @@ BANK = [
     E("how many", "Counting", "PK", "The last number we say when we count.", ["There are ___."], "كم", "kam",
       avoid=["the amount"]),
     E("same", "Counting", "PK", "Not more, not fewer.", ["___ and ___ are the same."], "نفس العدد", "nafs al-'adad", "check",
-      syn=["the same", "same amount", "same number"], sense="number", cue=r"number|how many|amount|fewer|more|equal|none left"),
+      syn=["the same", "same amount", "same number"], sense="number", cue=r"number|how many|amount|fewer|more|equal|none left|not changed"),
     E("same (alike)", "Counting", "PK", "Looks just like it.", ["___ and ___ are the same."], "متشابه", "mutashabih", "check",
       word="same", sense="alike", default=True),
     E("more", "Counting", "K", "A greater number of things.", ["___ has more than ___."], "أكثر", "akthar"),
@@ -371,7 +377,10 @@ BANK = [
     E("line plot", "Data", "G2", "Xs above a number line.", ["___ Xs are above ___."], "التمثيل بالنقاط", "at-tamthil bin-niqat", "check", avoid=["dot plot"]),
     E("table", "Data", "G1", "Rows and columns of data.", ["The table shows ___."], "جدول", "jadwal"),
     E("key", "Data", "G2", "Tells what one picture is worth.", ["The key shows 1 picture = ___."], "مفتاح", "miftah"),
-    E("scale", "Data", "G3", "The numbers along the side of a graph.", ["The scale counts in ___s."], "مقياس الرسم", "miqyas ar-rasm", "check"),
+    E("scale", "Data", "G3", "The numbers along the side of a graph.", ["The scale counts in ___s."], "التدريج", "at-tadrij", "check",
+      sense="numbers", default=True),
+    E("scale (scaling)", "Multiply and divide", "G5", "Make greater or less by multiplying.", ["___ scaled by ___ is ___."], "تكبير أو تصغير", "takbir aw tasghir", "check",
+      word="scale", sense="scaling", cue=r"multiply|greater or less|times as"),
     E("most", "Data", "K", "The greatest number.", ["___ has the most."], "الأكثر", "al-akthar"),
     E("least", "Data", "K", "The smallest number.", ["___ has the least."], "الأقل", "al-aqall"),
     # ------------------------------------------------------------------ Position and direction
@@ -513,6 +522,7 @@ BANK = [
     E("short", "Measurement", "PK", "A little from end to end, or not up high.", ["The ___ is short."], "قصير", "qasir", "check"),
     E("longer", "Measurement", "PK", "Has more length.", ["___ is longer than ___."], "أطول", "atwal", "check", syn=["taller"]),
     E("shorter", "Measurement", "PK", "Has less length.", ["___ is shorter than ___."], "أقصر", "aqsar", "check"),
+    E("shortest", "Measurement", "PK", "The shortest of all.", ["___ is the shortest."], "الأقصر", "al-aqsar", "check"),
     E("tallest", "Measurement", "PK", "The tallest of all.", ["___ is the tallest."], "الأطول", "al-atwal", "check", syn=["longest"]),
     E("same length", "Measurement", "PK", "The ends match.", ["___ and ___ are the same length."], "نفس الطول", "nafs at-tul", "check", syn=["measure the same as"]),
     E("big", "Measurement", "PK", "Large, takes a lot of space.", ["The ___ is big."], "كبير", "kabir", "check"),
@@ -615,7 +625,7 @@ BANK += [
     A("multiple of 1,000", "multiple of 10", "مضاعف الألف", "muda'af al-alf"),
     A("next ten", "multiple of 10", "العشرة التالية", "al-'ashara at-taliya"), A("next 10", "multiple of 10", "العشرة التالية", "al-'ashara at-taliya"),
     A("the other part", "part", "الجزء الآخر", "al-juz' al-akhar", "sure"),
-    A("how many more", "difference", "كم يزيد", "kam yazid"), A("how many fewer", "difference", "كم ينقص", "kam yanqus"),
+    A("how many more", "difference", "كم يزيد", "kam yazid"), A("how much more", "difference", "كم يزيد", "kam yazid"), A("how many fewer", "difference", "كم ينقص", "kam yanqus"),
     A("complement", "number bond", "العدد المكمّل", "al-'adad al-mukammil"),
     A("make 10", "number bond", "تكوين العشرة", "takwin al-'ashara"), A("make a ten", "number bond", "تكوين العشرة", "takwin al-'ashara"),
     A("line up", "column method", "محاذاة الأرقام", "muhadhat al-arqam"),
@@ -676,7 +686,7 @@ AR_SAME = {
     "place holder": "placeholder", "placeholder zero": "placeholder", "round to the nearest": "round (number)",
     ">": "greater than", "<": "less than", "is equal to": "equal to", "equals": "equal to", "=": "equal to",
     "roman numeral": "Roman numerals", "sum": "total", "in total": "total", "in all": "total", "altogether": "total",
-    "all together": "total", "take away": "subtract",
+    "all together": "total", "take away": "subtract", "less": "fewer",
     "remaining": "left (remaining)", "left over": "left (remaining)", "spare": "left (remaining)", "the rest": "left (remaining)",
     "bond": "number bond", "bond to 10": "number bond", "bond to 100": "number bond", "number bond to 10": "number bond",
     "across a 10": "cross a ten", "across a ten": "cross a ten", "bridge 10": "cross a ten",
@@ -686,7 +696,8 @@ AR_SAME = {
     "multiple of 2": "multiple", "multiple of 3": "multiple", "turnaround": "commutative", "prime": "prime number",
     "composite": "composite number", "÷": "divide", "r": "remainder", "dmsb": "long division",
     "times as large": "times as many", "times the size": "times as many", "10 times the size": "times as many",
-    "dirham": "dirhams", "dh": "dirhams", "riyal": "riyals", "qr": "riyals", "bill": "note",
+    "dirham": "dirhams", "dh": "dirhams", "riyal": "riyals", "qr": "riyals", "bill": "note", "dirham (dh)": "dirhams",
+    "dirhams (dh)": "dirhams", "riyal (qr)": "riyals", "riyals (qr)": "riyals", "percentage": "percent",
     "2d shape": "2D shape", "flat shape": "2D shape", "2-d shape": "2D shape",
     "3d shape": "3D shape", "solid shape": "3D shape", "3-d shape": "3D shape",
     "straight side": "side", "cuboid": "rectangular prism", "acute": "acute angle", "obtuse": "obtuse angle",
@@ -861,7 +872,7 @@ def _pick(k, ts, meaning="", senses=None):
     if want:
         for t in ts:
             if t["sense"] == want: return t
-    m = _norm(meaning)
+    m = str(meaning or "").lower()
     for t in ts:
         if t["cue"] and m and re.search(t["cue"], m, re.I): return t
     for t in ts:
@@ -902,6 +913,7 @@ def resolve(term, meaning="", senses=None):
             t = _lookup(p, pm, senses)
             if not t: return None                  # every part must be a known word, or no Arabic at all
             got.append(t)
+        got = [t for i, t in enumerate(got) if i == 0 or t["ar"] != got[i - 1]["ar"]]   # "left / spare": one الباقي
         return " · ".join(t["ar"] for t in got), " · ".join(t["tr"] for t in got)
     return None
 

@@ -17,7 +17,7 @@ WORK = dict(multistep=True)
 
 WARM4 = [
     calc("6 × 4 =", "24", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(3, 47, r=96), "{B}"), "3:47", "The clock shows 3:47.", "Time to the minute", "last week"),
+    Wm(wq("Write the time.", clock(3, 47, r=96), "{B}"), "3:47", "What time does the clock show?", "Time to the minute", "last week"),
     dict(q='<p class="big">5,302 − 1,270</p>', a="4,032", slide="5,302 − 1,270 = ___ (column method)", strand="Subtract 4-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1/4 of 20 = {B}"), "5", "1/4 of 20 = ___", "Fractions", "last month"),

@@ -19,10 +19,10 @@ LW = "1 L = 1,000 mL"
 
 WARM4 = [
     calc("6 + 7 =", "13", "Add", "fluency"),
-    Wm(wq("Write the mass.", kgline(1, 2, 10, arrows=[4], w=360), "{B} kg {B} g"), "1 kg 400 g", "The scale shows 1 kg and 400 g.", "Mass", "last week"),
+    Wm(wq("Write the mass.", kgline(1, 2, 10, arrows=[4], w=360), "{B} kg {B} g"), "1 kg 400 g", "What mass does the scale show?", "Mass", "last week"),
     dict(q='<p class="big">93 − 48</p>', a="45", slide="93 − 48 = ___ (column method)", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
-    Wm(wq("Write the time.", clock(1, 35, r=96), "{B} p.m."), "1:35", "The clock shows 1:35 in the afternoon.", "Time", "last month"),
+    Wm(wq("Write the time.", clock(1, 35, r=96), "{B} p.m."), "1:35", "What time does the clock show? It is the afternoon.", "Time", "last month"),
 ]
 
 L = dict(
@@ -48,7 +48,7 @@ L = dict(
     ido=[
         dict(prompt="Complete.", svg=bottles(["200 mL"] * 5), work=big("5 × 200 mL = {B} mL"), a="1,000 mL",
              notes="5 bottles of 200 mL: 200, 400, 600, 800, 1,000. 1,000 mL is equivalent to 1 L."),
-        dict(prompt="Complete.", svg=bar1000([750, None], whole=LW), work=big("750 mL + {B} mL = 1 L"), a="250",
+        dict(prompt="Complete.", wide=True, svg=bar1000([750, None], whole=LW), work=fr("750 mL + {B} mL = 1 L"), a="250",
              notes="The whole bar is 1,000 mL. 750 + 250 = 1,000, so 250 mL more makes 1 L."),
         dict(prompt="Use the bond to 100. Complete.", svg=None, work=big("30 + 70 = 100") + big("300 + {B} = 1,000"), a="700",
              notes="30 + 70 = 100, so 300 + 700 = 1,000: the same bond, ten times bigger."),
@@ -61,10 +61,10 @@ L = dict(
         dict(prompt="Tiny says: “100 mL = 1 L.” Circle True or False.", svg=None, work=TF + fr("1 L = {B} mL"), a="False; 1,000"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete.", svg=bar1000([500, None], whole=LW), work=big("500 mL + {B} mL = 1 L"), a="500"),
+        dict(stars=1, prompt="Complete.", svg=bar1000([500, None], whole=LW), work=fr("500 mL + {B} mL = 1 L"), a="500"),
         dict(stars=1, prompt="Complete.", svg=bar1000([500, 500], whole=LW), work=big("1/2 L = {B} mL"), a="500"),
         dict(stars=1, prompt="Complete.", svg=bottles(["500 mL"] * 2), work=big("2 × 500 mL = {B} mL"), a="1,000"),
-        dict(stars=2, prompt="Complete.", svg=None, work=big("600 mL + {B} mL = 1 L"), a="400"),
+        dict(stars=2, prompt="Complete.", svg=None, work=fr("600 mL + {B} mL = 1 L"), a="400"),
         dict(stars=2, prompt="Find how many more mL make 1 L.", svg=jug(450, n=20, labels=[10, 20], lab=L_lab), work=fr("{B} mL more"), a="550 mL", **WORK),
         dict(stars=2, prompt="Circle all that make 1 L.", svg=None, work=mc(["250 mL + 750 mL", "400 mL + 500 mL", "800 mL + 200 mL", "1,000 mL"]),
              a="a), c) and d)"),

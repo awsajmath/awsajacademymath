@@ -14,7 +14,7 @@ NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s}
 
 WARM4 = [
     calc("10 × 5 =", "50", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(8, 20, r=96), "{B} a.m."), "8:20", "The clock shows 8:20 in the morning.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(8, 20, r=96), "{B} a.m."), "8:20", "What time does the clock show? It is the morning.", "Time", "last week"),
     dict(q='<p class="big">58 + 26</p>', a="84", slide="58 + 26 = ___ (column method)", strand="Add 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1/4 of 12 = {B}"), "3", "1/4 of 12 = ___", "Fractions", "last month"),

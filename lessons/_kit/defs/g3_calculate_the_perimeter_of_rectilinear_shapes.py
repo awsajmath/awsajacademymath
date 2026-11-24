@@ -20,13 +20,13 @@ P = lambda u="cm": fr("Perimeter = {B} " + u)
 def ushape():
     """a U shape 9 wide, 7 tall, a 3 by 4 notch in the top middle. Sides from the top left, clockwise:
     3, 4, 3, 4, 3, 7, 9, 7 (the second 4 is not labeled)."""
-    pts = [(0, 0), (3, 0), (3, 4), (6, 4), (6, 0), (9, 0), (9, 7), (0, 7)]
-    return rshape(pts, [3, 4, 3, None, 3, 7, 9, 7], s=40)
+    pts = [(0, 0), (3, 0), (3, 4), (7, 4), (7, 0), (10, 0), (10, 7), (0, 7)]      # the notch drawn a little wider so labels fit
+    return rshape(pts, [3, 4, 3, None, 3, 7, 9, 7], s=30, at={1: .25})
 
 
 WARM4 = [
     calc("7 × 3 =", "21", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(10, 22, r=96), "{B}"), "10:22", "The clock shows 10:22.", "Time to the minute", "last month"),
+    Wm(wq("Write the time.", clock(10, 22, r=96), "{B}"), "10:22", "What time does the clock show?", "Time to the minute", "last month"),
     dict(q='<p class="big">2,468 + 1,357</p>', a="3,825", slide="2,468 + 1,357 = ___ (column method)", strand="Add 4-digit numbers",
          when="last term", calc=True),
     Wm(wq("Find the missing side.", lsh(9, 6, 5, 2, show=(0, 1, 3, 4, 5), hide=(2,), size=240), "{B} cm"), "4", "Bottom 9 cm, top 5 cm: the step is ___", "Missing lengths", "last week"),

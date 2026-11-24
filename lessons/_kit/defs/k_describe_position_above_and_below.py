@@ -56,7 +56,7 @@ WARM4 = [
 
 L = dict(
     id="K_Describe_position_above_and_below", warm_h=30, check_h=48,
-    tools=["position", "objects", "shapes2d"],
+    tools=["position", "objects", "shapes2d", "gridmap"],
     grade="Kindergarten",
     title="Describe position - above and below",
     ican="I can say if a thing is above or below another thing.",
@@ -210,7 +210,7 @@ attach(L, {
           ["Find the star.", "Draw a circle in the square under it.", "Draw a heart in the square over it."],
           "Frame: “The circle is below the star. The heart is above the star.”", "Use shape tiles on a 3 by 3 grid first.",
           "Swapping above and below. Response: “Hand up for above.”", tell="“Read one sentence at a time.”",
-          reveals="Places shapes from 2 clues. Skip if overloaded.", tools=[{"k": "grid"}]),
+          reveals="Places shapes from 2 clues. Skip if overloaded.", tools=[{"k": "gridmap", "size": 3, "items": [[1, 1, "star"]], "char": "circle", "start": [0, 0], "mode": "arrows"}]),
     ],
     "exit": [
         N("In this problem the heart is higher.", "Higher than the star: above.", ["Find the star.", "Circle above or below."],

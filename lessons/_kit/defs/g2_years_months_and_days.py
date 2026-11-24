@@ -14,7 +14,7 @@ JUNE = dict(name="June", start=2, ndays=30)
 
 WARM4 = [
     calc("4 × 10 =", "40", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(10, 40, r=96), "{B}"), "10:40", "Write the time: the clock shows 10:40.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(10, 40, r=96), "{B}"), "10:40", "What time does the clock show?", "Time", "last week"),
     dict(q='<p class="big">72 − 35</p>', a="37", slide="72 − 35 = ___ (column method)", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Complete.", None, "1/2 of 8 = {B}"), "4", "1/2 of 8 = ___", "Fractions", "last month"),

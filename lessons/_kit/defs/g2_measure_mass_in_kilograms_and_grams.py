@@ -19,7 +19,7 @@ KG = lambda v: f"{int(v)} kg {round((v - int(v)) * 1000)} g" if v != int(v) else
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(6, 15, r=96), "{B} p.m."), "6:15", "The clock shows 6:15 in the evening.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(6, 15, r=96), "{B} p.m."), "6:15", "What time does the clock show? It is the evening.", "Time", "last week"),
     dict(q='<p class="big">81 − 47</p>', a="34", slide="81 − 47 = ___ (column method)", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
     Wm(wq("Count in 100s.", trk([600, 700, 800, None], cell=80, h=60, fs=28)), "900", "600, 700, 800, ___", "Place value", "last month"),

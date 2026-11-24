@@ -26,7 +26,7 @@ WARM4 = [
 
 L = dict(
     id="K_Describe_position_forwards_and_backwards", warm_h=30, check_h=48,
-    tools=["numbertrack", "position", "counters"],
+    tools=["gridmap", "numbertrack", "position", "counters"],
     grade="Kindergarten",
     title="Describe position - forwards and backwards",
     ican="I can move a car forwards or backwards. I can say how many squares it moves.",
@@ -128,6 +128,14 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: move forwards, move 
 
 NT = lambda a, b, m=None: dict({"k": "numbertrack", "from": a, "to": b}, **({"marker": m} if m else {}))
 POS = {"k": "position", "obj": "car"}
+
+
+def TR(n, at, face, goal=None, **k):
+    """the grid map as this problem's track: n squares in a row, the car on square `at` (0 = the left end) facing left or right, the dot as the goal."""
+    d = {"k": "gridmap", "cols": n, "rows": 1, "start": [at, 0], "face": face, "mode": "turns", "char": "car"}
+    if goal is not None: d["goal"] = [goal, 0]
+    d.update(k)
+    return d
 attach(L, {
     "prereq": [
         N("In this problem we use left and right.", "The circle is on the left side of the square.", ["Find the square.", "Look at the circle.", "Circle left."],
@@ -143,54 +151,54 @@ attach(L, {
         N("In this problem the car moves the way it faces.", "The car faces right and moves right: forwards. 3 squares.",
           ["Look at the arrow: →.", "The car moves →: forwards.", "Count: 1, 2, 3."], "Frame: “The car moves 3 squares forwards.”",
           "Move a toy car on a real track.", "Counting the start square. Response: “The next square is 1.”",
-          say="“Which way is it facing? That way is forwards.”", student="“The car moves 3 squares forwards.”", tools=[NT(1, 6, 2)]),
+          say="“Which way is it facing? That way is forwards.”", student="“The car moves 3 squares forwards.”", tools=[TR(6, 1, "right", 4)]),
         N("In this problem the bus moves the other way.", "The bus faces left but moves right: the other way, so backwards.",
           ["Look at the arrow: ←.", "The bus moves →: backwards.", "Count: 1, 2."], "Frame: “The bus moves 2 squares backwards.”",
-          "Walk backwards 2 steps yourself.", "Saying forwards (it moves right). Response: “Which way does the bus face?”", tools=[NT(1, 6, 3)]),
+          "Walk backwards 2 steps yourself.", "Saying forwards (it moves right). Response: “Which way does the bus face?”", tools=[TR(6, 2, "left", 4)]),
     ],
     "wedo": [
         N("In this problem the car moves to the left.", "The car faces right. Moving left is the other way: backwards.",
           ["Arrow: →.", "The car moves ←: backwards.", "Count: 1, 2."], "Partner talk: “The car moves 2 squares backwards.”",
-          "Move a toy car.", "Saying left instead. Response: “Use forwards or backwards.”", tools=[NT(1, 6, 4)]),
+          "Move a toy car.", "Saying left instead. Response: “Use forwards or backwards.”", tools=[TR(6, 3, "right", 1)]),
         N("In this problem the bus moves forwards to the left.", "The bus faces left, so forwards is to the left. 3 squares.",
           ["Arrow: ←.", "Forwards is ←.", "Count: 1, 2, 3.", "Draw a dot."], "Frame: “The bus moves 3 squares forwards.”",
-          "Put a finger on the arrow and follow it.", "Dot to the right. Response: “Which way is the arrow?”", tools=[NT(6, 1, 6)]),
+          "Put a finger on the arrow and follow it.", "Dot to the right. Response: “Which way is the arrow?”", tools=[TR(6, 5, "left")]),
         N("In this problem the car moves backwards.", "The car faces right, so backwards is to the left. 2 squares.",
           ["Arrow: →.", "Backwards is ←.", "Count: 1, 2.", "Draw a dot."], "Frame: “The car moves 2 squares backwards.”",
-          "Walk it backwards yourself.", "Dot to the right. Response: “Backwards is the other way.”", tools=[NT(1, 6, 4)]),
+          "Walk it backwards yourself.", "Dot to the right. Response: “Backwards is the other way.”", tools=[TR(6, 3, "right")]),
         N("In this problem we check Tiny's idea.", "Forwards is the way it faces. This bus faces left, so forwards is left.",
           ["Look at the arrow: ←.", "Forwards is ←.", "Circle False."], "Frame: “False. Forwards is the way it faces.”",
-          "Turn a toy bus round and step it forwards.", "Circling True. Response: “Which way does this bus face?”", tools=[POS]),
+          "Turn a toy bus round and step it forwards.", "Circling True. Response: “Which way does this bus face?”", tools=[TR(6, 3, "left")]),
     ],
     "youdo": [
         N("In this problem the car moves the way it faces.", "Arrow → and the car moves →: forwards.", ["Look at the arrow.", "Look where it moves.", "Circle forwards."],
           "Frame: “The car moves forwards.”", "Move a toy car.", "Circling backwards. Response: “Same way as the arrow?”",
-          tell="“Look at the green arrow first.”", tools=[NT(1, 5, 1)]),
+          tell="“Look at the green arrow first.”", tools=[TR(5, 0, "right", 2)]),
         N("In this problem the car moves the other way.", "Arrow ← but the car moves →: backwards.", ["Look at the arrow.", "Look where it moves.", "Circle backwards."],
           "Frame: “The car moves backwards.”", "Walk backwards yourself.", "Circling forwards (moves right). Response: “Which way does it face?”",
-          tell="“The arrow shows forwards.”", tools=[NT(5, 1, 2)]),
+          tell="“The arrow shows forwards.”", tools=[TR(5, 3, "left", 4)]),
         N("In this problem we count the squares.", "From the car to the dot is 3 squares.", ["Finger on the car.", "Hop: 1, 2, 3.", "Write 3."],
           "Frame: “The car moves 3 squares forwards.”", "Hop a counter.", "Writing 4. Response: “The next square is 1.”",
-          tell="“Do not count the square it starts in.”", tools=[NT(1, 6, 2)]),
+          tell="“Do not count the square it starts in.”", tools=[TR(6, 1, "right", 4)]),
         N("In this problem the bus moves 2 squares forwards.", "The bus faces right, so forwards is right. Count 1, 2.",
           ["Arrow: →.", "Count: 1, 2.", "Draw a dot."], "Frame: “The bus moves 2 squares forwards.”", "Move a toy bus.",
-          "Dot 3 squares on. Response: “Count the hops.”", tell="“Go the way the arrow points.”", tools=[NT(1, 6, 2)]),
+          "Dot 3 squares on. Response: “Count the hops.”", tell="“Go the way the arrow points.”", tools=[TR(6, 1, "right")]),
         N("In this problem the bus moves 3 squares backwards.", "The bus faces left, so backwards is right. Count 1, 2, 3.",
           ["Arrow: ←.", "Backwards is →.", "Count: 1, 2, 3.", "Draw a dot."], "Frame: “The bus moves 3 squares backwards.”",
           "Walk it backwards yourself.", "Dot to the left. Response: “Backwards is the other way.”",
-          tell="“Backwards is the other way from the arrow.”", tools=[NT(1, 6, 3)]),
+          tell="“Backwards is the other way from the arrow.”", tools=[TR(6, 2, "left")]),
         N("In this problem we find the square number.", "The car is in square 6. Backwards is left. 4 squares back: square 2.",
           ["The car is in square 6.", "Backwards is ←.", "Count back 4: 5, 4, 3, 2.", "Circle 2."],
           "Frame: “It stops on square 2.”", "Hop a counter on a numbered track.", "Circling 10 (adds). Response: “Backwards: count back.”",
-          tell="“Read the number under each square.”", tools=[NT(1, 7, 6)]),
+          tell="“Read the number under each square.”", tools=[TR(7, 5, "right")]),
         N("In this problem the car makes 2 moves.", "4 forwards, then 1 backwards: 3 squares on from the start.",
           ["Forwards →: 1, 2, 3, 4.", "Backwards ←: 1.", "Draw a dot."], "Frame: “The car stops 3 squares from the start.”",
           "Do one move at a time with a toy car.", "Dot after the first move only. Response: “Now do the second move.”",
-          tell="“Do the first move. Then the second move.”", reveals="Two moves, forwards then backwards. Skip if overloaded.", tools=[NT(1, 6, 1)]),
+          tell="“Do the first move. Then the second move.”", reveals="Two moves, forwards then backwards. Skip if overloaded.", tools=[TR(6, 0, "right")]),
         N("In this problem we explain why.", "Forwards is the way each one faces. The car faces right, the bus faces left: not the same way.",
           ["Look at the car's arrow: →.", "Look at the bus's arrow: ←.", "Circle No.", "Say why."],
           "Frame: “No. They face different ways.”", "Hold two toy cars facing each other.", "Circling Yes. Response: “Look at each arrow.”",
-          tell="“Look at both green arrows.”", reveals="Forwards depends on the facing. Skip if overloaded.", tools=[POS]),
+          tell="“Look at both green arrows.”", reveals="Forwards depends on the facing. Skip if overloaded.", tools=[TR(6, 1, "right", label="Track: the car"), TR(6, 4, "left", label="Track: the bus")]),
     ],
     "exit": [
         N("In this problem we read the facing.", "The car moves the way it faces: forwards.", ["Look at the arrow.", "Circle the word."],

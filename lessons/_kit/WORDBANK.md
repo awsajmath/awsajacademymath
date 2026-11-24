@@ -6,7 +6,7 @@ Made from `lessons/_kit/wordbank.py` (`python3 wordbank.py --md > WORDBANK.md`).
 
 In code: `from wordbank import ar, translit, entry, frames, standard, unknown_terms`.
 
-**376 terms.** By grade first used: PK 107, K 47, G1 56, G2 62, G3 28, G4 42, G5 34. **181 Arabic words to confirm** (marked check).
+**420 terms**, 64 other forms with their own Arabic. By grade first used: PK 115, K 73, G1 59, G2 62, G3 34, G4 42, G5 35. **239 Arabic words to confirm** (marked check).
 
 ## Rules for teacher notes and slides
 1. Use the bank's term every time, in every grade. If a problem uses another word (sum, altogether, in all), read it, then say the bank's term.
@@ -43,8 +43,10 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **count** | PK | Touch each one and say one number. | I count: 1, 2, 3, ___. | <span dir="rtl" lang="ar">عدّ</span> | 'add |  |  |
 | **different** | PK | Not the same. | ___ and ___ are different. | <span dir="rtl" lang="ar">مختلف</span> | mukhtalif (check) |  |  |
 | **dot plate** | PK | A plate with dots on it. | The dot plate shows ___. | <span dir="rtl" lang="ar">صحن النقاط</span> | sahn an-niqat (check) |  |  |
+| **each** | PK | Every one, one at a time. | Each ___ has ___. | <span dir="rtl" lang="ar">كل واحد</span> | kull wahid (check) |  |  |
 | **fewer** | PK | A smaller number of things you count. | ___ has fewer than ___. | <span dir="rtl" lang="ar">أقل</span> | aqall | less |  |
 | **five frame** | PK | A frame with 5 boxes in a row. | ___ in the five frame. ___ more make 5. | <span dir="rtl" lang="ar">إطار الخمسة</span> | itar al-khamsa (check) |  |  |
+| **group** | PK | Things put together. | There are ___ in the group. | <span dir="rtl" lang="ar">مجموعة</span> | majmu'a |  |  |
 | **how many** | PK | The last number we say when we count. | There are ___. | <span dir="rtl" lang="ar">كم</span> | kam |  | the amount |
 | **match** | PK | Goes with the one that is the same. | ___ matches ___. | <span dir="rtl" lang="ar">مطابقة</span> | mutabaqa (check) |  |  |
 | **missing** | PK | Not there: the gap. | ___ is missing. | <span dir="rtl" lang="ar">مفقود</span> | mafqud (check) |  |  |
@@ -57,6 +59,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **pair** | PK | 2 together. | This is a pair. | <span dir="rtl" lang="ar">زوج</span> | zawj (check) |  |  |
 | **partner** | PK | One of a pair of 2. | My partner is ___. | <span dir="rtl" lang="ar">شريك</span> | sharik (check) |  |  |
 | **same** | PK | Not more, not fewer. | ___ and ___ are the same. | <span dir="rtl" lang="ar">نفس العدد</span> | nafs al-'adad (check) | the same, same amount, same number |  |
+| **same (alike)** | PK | Looks just like it. | ___ and ___ are the same. | <span dir="rtl" lang="ar">متشابه</span> | mutashabih (check) |  |  |
 | **see** | PK | Look and know how many. | I see ___. | <span dir="rtl" lang="ar">رؤية</span> | ru'ya (check) |  |  |
 | **set** | PK | Things that go together. | The set has ___. | <span dir="rtl" lang="ar">مجموعة</span> | majmu'a (check) |  |  |
 | **show** | PK | Make a number with things. | I show ___ with ___. | <span dir="rtl" lang="ar">إظهار</span> | izhar (check) |  |  |
@@ -67,22 +70,33 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **all** | K | None missing. | All of them are ___. | <span dir="rtl" lang="ar">كل</span> | kull (check) |  |  |
 | **between** | K | In the middle of two numbers. | ___ is between ___ and ___. | <span dir="rtl" lang="ar">بين</span> | bayn | in between |  |
 | **closer to** | K | Nearer to. | ___ is closer to ___. | <span dir="rtl" lang="ar">أقرب إلى</span> | aqrab ila (check) | closer |  |
+| **eighth (position)** | K | Number 8 in the line. | ___ is eighth. | <span dir="rtl" lang="ar">الثامن</span> | ath-thamin | 8th |  |
 | **estimate** | K | A close answer, not exact. | I estimate about ___. | <span dir="rtl" lang="ar">تقدير</span> | taqdir | about | guess |
+| **fifth (position)** | K | Number 5 in the line. | ___ is fifth. | <span dir="rtl" lang="ar">الخامس</span> | al-khamis | 5th |  |
+| **first** | K | Number 1 in the line: at the front. | ___ is first. | <span dir="rtl" lang="ar">الأول</span> | al-awwal | 1st |  |
 | **first number** | K | Where the line starts. | The first number is ___. | <span dir="rtl" lang="ar">العدد الأول</span> | al-'adad al-awwal (check) |  |  |
+| **fourth (position)** | K | Number 4 in the line. | ___ is fourth. | <span dir="rtl" lang="ar">الرابع</span> | ar-rabi' | 4th |  |
 | **greatest** | K | The one that is the most. | ___ is the greatest. | <span dir="rtl" lang="ar">الأكبر</span> | al-akbar | biggest, largest |  |
 | **halfway** | K | The middle of two numbers. | Halfway between ___ and ___ is ___. | <span dir="rtl" lang="ar">المنتصف</span> | al-muntasaf | midpoint, the middle |  |
 | **hundred square** | K | A grid of the numbers 1 to 100. | ___ is under ___ on the hundred square. | <span dir="rtl" lang="ar">لوحة المئة</span> | lawhat al-mi'a (check) |  | hundred chart, number grid, 100 chart |
+| **last** | K | At the end of the line. | ___ is last. | <span dir="rtl" lang="ar">الأخير</span> | al-akhir |  |  |
 | **last number** | K | Where the line ends. | The last number is ___. | <span dir="rtl" lang="ar">العدد الأخير</span> | al-'adad al-akhir (check) |  |  |
 | **mark** | K | A small line for one number. | The mark shows ___. | <span dir="rtl" lang="ar">علامة</span> | 'alama | tick, tick mark |  |
 | **more** | K | A greater number of things. | ___ has more than ___. | <span dir="rtl" lang="ar">أكثر</span> | akthar |  |  |
+| **ninth (position)** | K | Number 9 in the line. | ___ is ninth. | <span dir="rtl" lang="ar">التاسع</span> | at-tasi' | 9th |  |
 | **number line** | K | Numbers at points on a line, in order. | ___ is on the number line between ___ and ___. | <span dir="rtl" lang="ar">خط الأعداد</span> | khatt al-a'dad |  |  |
 | **number track** | K | Boxes with one number in each. | The missing number is ___. | <span dir="rtl" lang="ar">شريط الأعداد</span> | sharit al-a'dad (check) |  |  |
 | **order** | K | Put numbers from smallest to greatest. | In order: ___, ___, ___. | <span dir="rtl" lang="ar">ترتيب</span> | tartib | in order |  |
+| **second (position)** | K | Number 2 in the line. | ___ is second. | <span dir="rtl" lang="ar">الثاني</span> | ath-thani | 2nd |  |
+| **seventh (position)** | K | Number 7 in the line. | ___ is seventh. | <span dir="rtl" lang="ar">السابع</span> | as-sabi' | 7th |  |
+| **sixth (position)** | K | Number 6 in the line. | ___ is sixth. | <span dir="rtl" lang="ar">السادس</span> | as-sadis | 6th |  |
 | **smallest** | K | The one that is the least. | ___ is the smallest. | <span dir="rtl" lang="ar">الأصغر</span> | al-asghar | least |  |
 | **ten frame** | K | A frame with 10 boxes, 2 rows of 5. | ___ in the ten frame. ___ more make 10. | <span dir="rtl" lang="ar">إطار العشرة</span> | itar al-'ashara (check) |  |  |
+| **tenth (position)** | K | Number 10 in the line. | ___ is tenth. | <span dir="rtl" lang="ar">العاشر</span> | al-'ashir | 10th |  |
+| **third (position)** | K | Number 3 in the line. | ___ is third. | <span dir="rtl" lang="ar">الثالث</span> | ath-thalith | 3rd |  |
 | **120 chart** | G1 | The numbers 1 to 120 in rows of 10. | ___ is 10 more than ___. | <span dir="rtl" lang="ar">لوحة 120</span> | lawhat 120 (check) |  |  |
-| **count back** | G1 | Start at a number and say 1 less each time. | I start at ___. I count back: ___, ___, ___. | <span dir="rtl" lang="ar">العدّ التنازلي</span> | al-'add at-tanazuli (check) | count backwards, backwards | count down |
-| **count on** | G1 | Start at a number and say 1 more each time. | I start at ___. I count on: ___, ___, ___. | <span dir="rtl" lang="ar">العدّ التصاعدي</span> | al-'add at-tasa'udi (check) | count forwards, forwards | count up |
+| **count back** | G1 | Start at a number and say 1 less each time. | I start at ___. I count back: ___, ___, ___. | <span dir="rtl" lang="ar">العدّ التنازلي</span> | al-'add at-tanazuli (check) | count backwards | count down |
+| **count on** | G1 | Start at a number and say 1 more each time. | I start at ___. I count on: ___, ___, ___. | <span dir="rtl" lang="ar">العدّ التصاعدي</span> | al-'add at-tasa'udi (check) | count forwards | count up |
 | **interval** | G1 | The gap between two marks. | Each interval is worth ___. | <span dir="rtl" lang="ar">فترة</span> | fatra (check) | equal intervals, equal divisions, gap |  |
 | **skip count** | G1 | Count on by the same number each time. | I skip count in ___s: ___, ___, ___. | <span dir="rtl" lang="ar">العدّ القفزي</span> | al-'add al-qafzi (check) | count in 2s, count in 3s, count in 5s, count in 10s | jump count |
 | **start and end** | G1 | The first and last numbers. | It starts at ___ and ends at ___. | <span dir="rtl" lang="ar">البداية والنهاية</span> | al-bidaya wan-nihaya (check) | start, end |  |
@@ -113,7 +127,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **represent** | G1 | Stands for, is worth. | The ___ represents ___. | <span dir="rtl" lang="ar">يمثل</span> | yumaththil | represents, stands for |  |
 | **stays the same** | G1 | Does not change. | The ___ digit stays the same. | <span dir="rtl" lang="ar">يبقى كما هو</span> | yabqa kama huwa (check) |  |  |
 | **expanded form** | G2 | 300 + 40 + 5. | In expanded form, ___ is ___ + ___ + ___. | <span dir="rtl" lang="ar">الصيغة الموسعة</span> | as-sigha al-muwassa'a (check) |  |  |
-| **no tens** | G2 | A 0 in the tens place. | There are no tens. | <span dir="rtl" lang="ar">لا عشرات</span> | la 'asharat (check) |  |  |
+| **no tens** | G2 | A 0 in the tens place. | There are no tens. | <span dir="rtl" lang="ar">لا توجد عشرات</span> | la tujad 'asharat (check) |  |  |
 | **number word** | G2 | The number written in words: three hundred forty-five. | ___ in words is ___. | <span dir="rtl" lang="ar">العدد بالحروف</span> | al-'adad bil-huruf (check) |  |  |
 | **ones digit** | G2 | The last digit. | The ones digit is ___. | <span dir="rtl" lang="ar">رقم الآحاد</span> | raqm al-ahad (check) | units digit |  |
 | **place value chart** | G2 | A chart with a column for each place. | ___ goes in the ___ column. | <span dir="rtl" lang="ar">جدول المنازل</span> | jadwal al-manazil (check) |  |  |
@@ -151,7 +165,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **column method** | G2 | Line up the places; start with the ones. | Ones first: ___ + ___ = ___. | <span dir="rtl" lang="ar">الطريقة العمودية</span> | at-tariqa al-'amudiyya (check) | line up, ones first, check each column | stack it |
 | **double** | G2 | Add the same number again: 2 times. | Double ___ is ___. | <span dir="rtl" lang="ar">ضعف</span> | di'f |  |  |
 | **inverse** | G2 | The operation that undoes it. | ___ is the inverse of ___. | <span dir="rtl" lang="ar">العملية العكسية</span> | al-'amaliyya al-'aksiyya |  | opposite |
-| **left** | G2 | What is still there after we take away. | There are ___ left. | <span dir="rtl" lang="ar">الباقي</span> | al-baqi | remaining, left over, spare |  |
+| **left (remaining)** | G2 | What is still there after we take away. | There are ___ left. | <span dir="rtl" lang="ar">الباقي</span> | al-baqi | remaining, left over, spare |  |
 | **difference** | G3 | How many more or fewer one is. | The difference between ___ and ___ is ___. | <span dir="rtl" lang="ar">الفرق</span> | al-farq | how many more, how many fewer |  |
 | **equation** | G4 | A number sentence with =. | ___ = ___. | <span dir="rtl" lang="ar">معادلة</span> | mu'adala | number sentence |  |
 | **operation** | G4 | +, −, × or ÷. | The operation is ___ because ___. | <span dir="rtl" lang="ar">عملية</span> | 'amaliyya |  |  |
@@ -163,12 +177,12 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 |---|---|---|---|---|---|---|---|
 | **fair** | PK | Each one has the same. | It is fair. | <span dir="rtl" lang="ar">عادل</span> | 'adil (check) |  |  |
 | **not fair** | PK | One has more. | It is not fair. | <span dir="rtl" lang="ar">غير عادل</span> | ghayr 'adil (check) |  |  |
-| **share** | PK | Give one to you, one to me. | I share ___ between ___. | <span dir="rtl" lang="ar">مشاركة</span> | musharaka (check) |  |  |
+| **share** | PK | Give one to you, one to me. | I share ___ between ___. | <span dir="rtl" lang="ar">توزيع</span> | tawzi' (check) |  |  |
 | **array** | G2 | Equal rows and equal columns. | ___ rows of ___ is ___. | <span dir="rtl" lang="ar">مصفوفة</span> | masfufa |  |  |
 | **both** | G2 | In the two groups. | ___ is in both. | <span dir="rtl" lang="ar">كلاهما</span> | kilahuma (check) |  |  |
 | **commutative** | G2 | Swap the order, same answer. | ___ × ___ = ___ × ___. | <span dir="rtl" lang="ar">خاصية الإبدال</span> | khassiyyat al-ibdal | turnaround |  |
 | **divide** | G2 | Share into equal groups. | ___ ÷ ___ = ___. / ___ shared into ___ equal groups is ___ each. | <span dir="rtl" lang="ar">قسمة</span> | qisma | share equally, split equally, ÷, how many groups | goes into, bus stop |
-| **equal groups** | G2 | Groups with the same number in each. | There are ___ equal groups of ___. | <span dir="rtl" lang="ar">مجموعات متساوية</span> | majmu'at mutasawiya | groups of, groups of 3, each | lots of, sets of |
+| **equal groups** | G2 | Groups with the same number in each. | There are ___ equal groups of ___. | <span dir="rtl" lang="ar">مجموعات متساوية</span> | majmu'at mutasawiya | groups of, groups of 3 | lots of, sets of |
 | **factor** | G2 | A number that multiplies to make another. | ___ is a factor of ___ because ___ × ___ = ___. | <span dir="rtl" lang="ar">عامل</span> | 'amil |  |  |
 | **multiple** | G2 | A number in a times table, like 3, 6, 9. | ___ is a multiple of ___ because ___ × ___ = ___. | <span dir="rtl" lang="ar">مضاعف</span> | muda'af | multiple of 2, multiple of 3 |  |
 | **multiplication chart** | G2 | All the times tables in a grid. Read down. | Column ___, down to row ___: ___. | <span dir="rtl" lang="ar">لوحة الضرب</span> | lawhat ad-darb (check) | multiplication table, times table square | times grid |
@@ -203,24 +217,31 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **exponent** | G5 | A small raised number: how many times to multiply. | 10 to the power ___ is ___. | <span dir="rtl" lang="ar">الأس</span> | al-uss |  |  |
 | **how many in** | G5 | How many groups fit. | There are ___ in ___. | <span dir="rtl" lang="ar">كم مرة يحتوي</span> | kam marra yahtawi (check) |  |  |
 | **long division** | G5 | Divide, Multiply, Subtract, Bring down (DMSB). | D: ___ ÷ ___. M: ___ × ___. S: ___ − ___. B: bring down ___. | <span dir="rtl" lang="ar">القسمة المطولة</span> | al-qisma al-mutawwala | DMSB |  |
-| **power of 10** | G5 | 10, 100, 1,000: 10s multiplied together. | ___ is a power of 10. | <span dir="rtl" lang="ar">قوى العشرة</span> | quwa al-'ashara |  |  |
+| **power of 10** | G5 | 10, 100, 1,000: 10s multiplied together. | ___ is a power of 10. | <span dir="rtl" lang="ar">قوة العشرة</span> | quwwat al-'ashara (check) |  |  |
 | **quotient** | G5 | The answer when we divide. | The quotient is ___. | <span dir="rtl" lang="ar">ناتج القسمة</span> | natij al-qisma |  |  |
+| **scale (scaling)** | G5 | Make greater or less by multiplying. | ___ scaled by ___ is ___. | <span dir="rtl" lang="ar">تكبير أو تصغير</span> | takbir aw tasghir (check) |  |  |
 
 ## Fractions
 
 | Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |
 |---|---|---|---|---|---|---|---|
 | **fraction** | G1 | Equal parts of a whole. | ___ out of ___ equal parts is ___. | <span dir="rtl" lang="ar">كسر</span> | kasr |  |  |
-| **quarter** | G1 | One of 4 equal parts (a fourth). | ___ is one quarter of ___. | <span dir="rtl" lang="ar">ربع</span> | rub' | quarters, fourth, fourths |  |
+| **quarter** | G1 | One of 4 equal parts (a fourth). | ___ is one quarter of ___. | <span dir="rtl" lang="ar">ربع</span> | rub' | quarters, fourths |  |
 | **half** | G2 | One of 2 equal parts. | ___ is half of ___. | <span dir="rtl" lang="ar">نصف</span> | nisf | halves |  |
 | **third** | G2 | One of 3 equal parts. | ___ is one third of ___. | <span dir="rtl" lang="ar">ثلث</span> | thulth | thirds |  |
 | **denominator** | G3 | The bottom number: equal parts in 1 whole. | The denominator is ___. There are ___ equal parts in 1 whole. | <span dir="rtl" lang="ar">المقام</span> | al-maqam |  |  |
+| **eighth** | G3 | One of 8 equal parts. | ___ is one eighth of ___. | <span dir="rtl" lang="ar">ثُمن</span> | thumn |  |  |
 | **equal parts** | G3 | Parts that are the same size. | The whole has ___ equal parts. | <span dir="rtl" lang="ar">أجزاء متساوية</span> | ajza' mutasawiya | equal area, split equally | pieces, bits |
 | **equivalent fractions** | G3 | Fractions with the same value, different numbers. | ___ is equivalent to ___. | <span dir="rtl" lang="ar">كسور متكافئة</span> | kusur mutakafi'a | equivalent, fraction family | the same fraction |
+| **fifth** | G3 | One of 5 equal parts. | ___ is one fifth of ___. | <span dir="rtl" lang="ar">خُمس</span> | khums |  |  |
+| **fourth** | G3 | One of 4 equal parts: a quarter. | ___ is one fourth of ___. | <span dir="rtl" lang="ar">ربع</span> | rub' |  |  |
 | **improper fraction** | G3 | The numerator is the same as or greater than the denominator. | ___ is an improper fraction because the numerator is the same as or greater than the denominator. | <span dir="rtl" lang="ar">كسر غير فعلي</span> | kasr ghayr fi'li |  | top-heavy |
 | **mixed number** | G3 | Wholes and a fraction, like 1 3/4. | ___ is ___ wholes and ___. | <span dir="rtl" lang="ar">عدد كسري</span> | 'adad kasri | whole number part, fraction part |  |
+| **ninth** | G3 | One of 9 equal parts. | ___ is one ninth of ___. | <span dir="rtl" lang="ar">تُسع</span> | tus' |  |  |
 | **non-unit fraction** | G3 | A fraction with a numerator more than 1. | ___ is a non-unit fraction. | <span dir="rtl" lang="ar">كسر غير الوحدة</span> | kasr ghayr al-wahda (check) |  |  |
 | **numerator** | G3 | The top number: how many parts. | The numerator is ___. It shows ___ parts. | <span dir="rtl" lang="ar">البسط</span> | al-bast |  |  |
+| **seventh** | G3 | One of 7 equal parts. | ___ is one seventh of ___. | <span dir="rtl" lang="ar">سُبع</span> | sub' |  |  |
+| **sixth** | G3 | One of 6 equal parts. | ___ is one sixth of ___. | <span dir="rtl" lang="ar">سُدس</span> | suds |  |  |
 | **unit fraction** | G3 | A fraction with 1 as the numerator. | ___ is a unit fraction. | <span dir="rtl" lang="ar">كسر الوحدة</span> | kasr al-wahda |  |  |
 | **whole number** | G3 | 0, 1, 2, 3 and so on, no fraction. | ___ is a whole number. | <span dir="rtl" lang="ar">عدد كلي</span> | 'adad kulli |  |  |
 | **compare the wholes** | G4 | More wholes = greater. | ___ has more wholes, so it is greater. | <span dir="rtl" lang="ar">مقارنة الأعداد الكلية</span> | muqaranat al-a'dad al-kulliyya (check) |  |  |
@@ -256,6 +277,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **same length** | PK | The ends match. | ___ and ___ are the same length. | <span dir="rtl" lang="ar">نفس الطول</span> | nafs at-tul (check) | measure the same as |  |
 | **short** | PK | A little from end to end, or not up high. | The ___ is short. | <span dir="rtl" lang="ar">قصير</span> | qasir (check) |  |  |
 | **shorter** | PK | Has less length. | ___ is shorter than ___. | <span dir="rtl" lang="ar">أقصر</span> | aqsar (check) |  |  |
+| **shortest** | PK | The shortest of all. | ___ is the shortest. | <span dir="rtl" lang="ar">الأقصر</span> | al-aqsar (check) |  |  |
 | **sink** | PK | Go down under the water. | The ___ sinks. | <span dir="rtl" lang="ar">يغرق</span> | yaghraq (check) |  |  |
 | **small** | PK | Little, takes not much space. | The ___ is small. | <span dir="rtl" lang="ar">صغير</span> | saghir (check) |  |  |
 | **tallest** | PK | The tallest of all. | ___ is the tallest. | <span dir="rtl" lang="ar">الأطول</span> | al-atwal (check) | longest |  |
@@ -293,7 +315,9 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 |---|---|---|---|---|---|---|---|
 | **day** | PK | It is light; the sun is up. | In the day I ___. | <span dir="rtl" lang="ar">النهار</span> | an-nahar (check) |  |  |
 | **finally** | PK | The last part. | Finally, ___. | <span dir="rtl" lang="ar">أخيرًا</span> | akhiran (check) |  |  |
+| **first (sequence)** | PK | What happens at the start. | First, ___. | <span dir="rtl" lang="ar">أولًا</span> | awwalan (check) |  |  |
 | **night** | PK | It is dark; the moon is up. | At night I ___. | <span dir="rtl" lang="ar">الليل</span> | al-layl (check) |  |  |
+| **then** | PK | What happens after that. | First ___, then ___. | <span dir="rtl" lang="ar">ثم</span> | thumma |  |  |
 | **timer** | PK | It shows how long. | The timer shows ___. | <span dir="rtl" lang="ar">مؤقت</span> | mu'aqqit (check) |  |  |
 | **tomorrow** | PK | The day after today. | Tomorrow I will ___. | <span dir="rtl" lang="ar">غدًا</span> | ghadan (check) |  |  |
 | **yesterday** | PK | The day before today. | Yesterday I ___. | <span dir="rtl" lang="ar">أمس</span> | ams (check) |  |  |
@@ -318,7 +342,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **coin** | K | A round piece of money. | The coin is worth ___ dirhams. | <span dir="rtl" lang="ar">قطعة نقدية</span> | qit'a naqdiyya |  |  |
 | **dirhams** | K | Small units of Qatar money (dh). 100 dirhams = QR 1. | ___ dirhams + ___ dirhams = ___ dirhams. | <span dir="rtl" lang="ar">درهم</span> | dirham | dirham, dh | cents, cent, ¢ |
 | **money** | K | Coins and notes we pay with. | I have ___ in all. | <span dir="rtl" lang="ar">نقود</span> | nuqud |  |  |
-| **change** | G2 | Money you get back. | My change is ___ − ___ = ___. | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |  |  |
+| **change** | G2 | Money you get back. | My change is ___ − ___ = ___. | <span dir="rtl" lang="ar">الباقي</span> | al-baqi (check) |  |  |
 | **cost** | G2 | What you pay. | It costs ___. | <span dir="rtl" lang="ar">التكلفة</span> | at-taklifa | price |  |
 | **note** | G2 | Paper money. | The note is worth ___. | <span dir="rtl" lang="ar">ورقة نقدية</span> | waraqa naqdiyya | bill |  |
 | **riyals** | G2 | Qatar money (QR). QR 1 = 100 dirhams. | It costs QR ___. | <span dir="rtl" lang="ar">ريال</span> | riyal | riyal, QR | dollars, dollar, $ |
@@ -342,6 +366,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **print** | PK | Press it in paint to make a mark. | The print is a ___. | <span dir="rtl" lang="ar">طبعة</span> | tab'a (check) |  |  |
 | **rectangle** | PK | 4 sides and 4 right angles. | It is a rectangle. | <span dir="rtl" lang="ar">مستطيل</span> | mustatil |  |  |
 | **roll** | PK | Move round and round. | The ___ can roll. | <span dir="rtl" lang="ar">دحرجة</span> | dahraja (check) |  |  |
+| **round (shape)** | PK | Curved all the way, like a ball. | The ___ is round. | <span dir="rtl" lang="ar">دائري</span> | da'iri (check) |  |  |
 | **shape** | PK | The outline of a thing: circle, square. | It is a ___. | <span dir="rtl" lang="ar">شكل</span> | shakl |  |  |
 | **side** | PK | A straight edge of a 2D shape. | It has ___ sides. | <span dir="rtl" lang="ar">ضلع</span> | dil' | straight side |  |
 | **slide** | PK | Move it along. | I slide the ___. | <span dir="rtl" lang="ar">انزلاق</span> | inzilaq (check) |  |  |
@@ -367,7 +392,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **line of symmetry** | G1 | A fold line where the halves match. | The line of symmetry cuts it into 2 matching halves. | <span dir="rtl" lang="ar">محور التماثل</span> | mihwar at-tamathul |  | mirror line |
 | **pentagon** | G1 | A 2D shape with 5 sides. | It is a pentagon: 5 sides. | <span dir="rtl" lang="ar">شكل خماسي</span> | shakl khumasi (check) |  |  |
 | **pyramid** | G1 | A 3D shape with triangle faces meeting at a point. | It is a pyramid. | <span dir="rtl" lang="ar">هرم</span> | haram |  |  |
-| **sort** | G1 | Put things into groups by a rule. | I sort by ___. | <span dir="rtl" lang="ar">تصنيف</span> | tasnif | group |  |
+| **sort** | G1 | Put things into groups by a rule. | I sort by ___. | <span dir="rtl" lang="ar">تصنيف</span> | tasnif |  |  |
 | **straight** | G1 | No bends, not curved. | The side is straight. | <span dir="rtl" lang="ar">مستقيم</span> | mustaqim |  |  |
 | **symmetrical** | G1 | The same on both sides of a line. | It is symmetrical because ___. | <span dir="rtl" lang="ar">متماثل</span> | mutamathil |  |  |
 | **vertex** | G1 | A corner point where sides or edges meet. | It has ___ vertices. | <span dir="rtl" lang="ar">رأس</span> | ra's | vertices | point |
@@ -408,7 +433,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **bar graph** | G2 | A graph that uses bars. | The ___ bar shows ___. | <span dir="rtl" lang="ar">التمثيل بالأعمدة</span> | at-tamthil bil-a'mida |  | bar chart |
 | **key** | G2 | Tells what one picture is worth. | The key shows 1 picture = ___. | <span dir="rtl" lang="ar">مفتاح</span> | miftah |  |  |
 | **line plot** | G2 | Xs above a number line. | ___ Xs are above ___. | <span dir="rtl" lang="ar">التمثيل بالنقاط</span> | at-tamthil bin-niqat (check) |  | dot plot |
-| **scale** | G3 | The numbers along the side of a graph. | The scale counts in ___s. | <span dir="rtl" lang="ar">مقياس الرسم</span> | miqyas ar-rasm (check) |  |  |
+| **scale** | G3 | The numbers along the side of a graph. | The scale counts in ___s. | <span dir="rtl" lang="ar">التدريج</span> | at-tadrij (check) |  |  |
 | **overlap** | G5 | The middle part of a Venn diagram: in both. | ___ goes in the overlap. | <span dir="rtl" lang="ar">التقاطع</span> | at-taqatu' (check) |  |  |
 
 ## Position and direction
@@ -421,18 +446,35 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **from here** | PK | The place I look from. | From here I see ___. | <span dir="rtl" lang="ar">من هنا</span> | min huna (check) |  |  |
 | **in front of** | PK | Ahead of, facing you. | The ___ is in front of the ___. | <span dir="rtl" lang="ar">أمام</span> | amam |  |  |
 | **inside** | PK | In it. | The ___ is inside the ___. | <span dir="rtl" lang="ar">داخل</span> | dakhil | in |  |
-| **instruction** | PK | Words that tell someone what to do. | My instruction is ___. | <span dir="rtl" lang="ar">تعليمات</span> | ta'limat (check) |  |  |
+| **instruction** | PK | Words that tell someone what to do. | My instruction is ___. | <span dir="rtl" lang="ar">تعليمة</span> | ta'lima (check) |  |  |
 | **map** | PK | A picture that shows where places are. | On the map, ___ is next to ___. | <span dir="rtl" lang="ar">خريطة</span> | kharita (check) |  |  |
 | **model** | PK | A small copy we build. | My model shows ___. | <span dir="rtl" lang="ar">نموذج</span> | namudhaj (check) |  |  |
 | **move** | PK | Go to a new place. | Move ___. | <span dir="rtl" lang="ar">تحريك</span> | tahrik (check) |  |  |
 | **next to** | PK | Right beside. | The ___ is next to the ___. | <span dir="rtl" lang="ar">بجانب</span> | bi-janib |  | near |
+| **place (position)** | PK | Where something goes. | It goes in this place. | <span dir="rtl" lang="ar">مكان</span> | makan (check) |  |  |
 | **route** | PK | The way you go. | The route goes past ___. | <span dir="rtl" lang="ar">مسار</span> | masar (check) |  |  |
 | **story map** | PK | A map of where a character goes. | First ___ goes to ___. | <span dir="rtl" lang="ar">خريطة القصة</span> | kharitat al-qissa (check) |  |  |
-| **to the left** | K | The side of your left hand. | Turn to the left. | <span dir="rtl" lang="ar">يسار</span> | yasar | left side, turn left |  |
-| **to the right** | K | The side of your right hand. | Turn to the right. | <span dir="rtl" lang="ar">يمين</span> | yamin | right side, turn right |  |
-| **turn** | G1 | Move around a point. | Make a ___ turn. | <span dir="rtl" lang="ar">دوران</span> | dawaran | quarter turn, half turn, full turn |  |
-| **clockwise** | G2 | The way clock hands move. | Turn ___ clockwise. | <span dir="rtl" lang="ar">مع عقارب الساعة</span> | ma'a 'aqarib as-sa'a |  |  |
-| **counterclockwise** | G2 | The other way to clock hands. | Turn ___ counterclockwise. | <span dir="rtl" lang="ar">عكس عقارب الساعة</span> | 'aks 'aqarib as-sa'a |  | anticlockwise |
+| **backwards** | K | The way your back is facing. | Move ___ backwards. | <span dir="rtl" lang="ar">إلى الخلف</span> | ila al-khalf | backward |  |
+| **bottom** | K | The lowest part. | The ___ is at the bottom. | <span dir="rtl" lang="ar">الأسفل</span> | al-asfal (check) |  |  |
+| **forwards** | K | The way you are facing. | Move ___ forwards. | <span dir="rtl" lang="ar">إلى الأمام</span> | ila al-amam | forward |  |
+| **front** | K | The part that faces forwards. | The ___ is at the front. | <span dir="rtl" lang="ar">الأمام</span> | al-amam (check) |  |  |
+| **full turn** | K | 4 quarter turns: you face the same way again. | Make a full turn. | <span dir="rtl" lang="ar">دورة كاملة</span> | dawra kamila | whole turn |  |
+| **half (turn)** | K | A half turn. | Make a half turn. | <span dir="rtl" lang="ar">نصف دورة</span> | nisf dawra |  |  |
+| **half turn** | K | 2 quarter turns: you face the other way. | Make a half turn. | <span dir="rtl" lang="ar">نصف دورة</span> | nisf dawra |  |  |
+| **left (direction)** | K | The side of your left hand. | The ___ is on the left. | <span dir="rtl" lang="ar">يسار</span> | yasar |  |  |
+| **move backwards** | K | Go the other way, back. | Move ___ backwards. | <span dir="rtl" lang="ar">تحرّك إلى الخلف</span> | taharrak ila al-khalf (check) |  |  |
+| **move forwards** | K | Go the way you are facing. | Move ___ forwards. | <span dir="rtl" lang="ar">تحرّك إلى الأمام</span> | taharrak ila al-amam (check) |  |  |
+| **position** | K | Where something is. | The position of the ___ is ___. | <span dir="rtl" lang="ar">الموقع</span> | al-mawqi' (check) |  |  |
+| **quarter (turn)** | K | A quarter turn. | Make a quarter turn. | <span dir="rtl" lang="ar">ربع دورة</span> | rub' dawra |  |  |
+| **quarter turn** | K | A small turn: 1 of 4 equal turns, a right angle. | Make a quarter turn. | <span dir="rtl" lang="ar">ربع دورة</span> | rub' dawra |  |  |
+| **right (direction)** | K | The side of your right hand. | The ___ is on the right. | <span dir="rtl" lang="ar">يمين</span> | yamin |  |  |
+| **to the left** | K | The side of your left hand. | Turn to the left. | <span dir="rtl" lang="ar">إلى اليسار</span> | ila al-yasar | left side, turn left |  |
+| **to the right** | K | The side of your right hand. | Turn to the right. | <span dir="rtl" lang="ar">إلى اليمين</span> | ila al-yamin | right side, turn right |  |
+| **top** | K | The highest part. | The ___ is at the top. | <span dir="rtl" lang="ar">الأعلى</span> | al-a'la (check) |  |  |
+| **three-quarter turn** | G1 | 3 quarter turns. | Make a three-quarter turn. | <span dir="rtl" lang="ar">ثلاثة أرباع دورة</span> | thalathat arba' dawra | three quarter turn |  |
+| **turn** | G1 | Move around a point. | Make a ___ turn. | <span dir="rtl" lang="ar">دوران</span> | dawaran (check) |  |  |
+| **clockwise** | G2 | The way clock hands move. | Turn ___ clockwise. | <span dir="rtl" lang="ar">في اتجاه عقارب الساعة</span> | fi ittijah 'aqarib as-sa'a |  |  |
+| **counterclockwise** | G2 | The other way to clock hands. | Turn ___ counterclockwise. | <span dir="rtl" lang="ar">عكس اتجاه عقارب الساعة</span> | 'aks ittijah 'aqarib as-sa'a |  | anticlockwise |
 | **axis** | G5 | A number line on the grid: x across, y up. | The ___-axis goes ___. | <span dir="rtl" lang="ar">محور</span> | mihwar | axes, x-axis, y-axis |  |
 | **coordinates** | G5 | A pair of numbers (x, y) for a point. | The coordinates are (___, ___). | <span dir="rtl" lang="ar">الإحداثيات</span> | al-ihdathiyyat |  |  |
 | **ordered pair** | G5 | (x, y): x first, then y. | The ordered pair is (___, ___). | <span dir="rtl" lang="ar">زوج مرتب</span> | zawj murattab |  |  |
@@ -470,11 +512,132 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **because** | PK | The reason why. | I know because ___. | <span dir="rtl" lang="ar">لأن</span> | li'anna (check) |  |  |
 | **mistake** | PK | Something is wrong. | The mistake is ___. | <span dir="rtl" lang="ar">خطأ</span> | khata' (check) |  |  |
 | **notice** | PK | Look and see. | I notice ___. | <span dir="rtl" lang="ar">ملاحظة</span> | mulahaza (check) |  |  |
+| **change (alter)** | G1 | Make it different. | The ___ changes. | <span dir="rtl" lang="ar">تغيير</span> | taghyir (check) |  |  |
 | **check** | G1 | Do it another way to see it is right. | I check with ___. | <span dir="rtl" lang="ar">تحقق</span> | tahaqquq |  |  |
+| **right (correct)** | G1 | Correct, not wrong. | My answer is right because ___. | <span dir="rtl" lang="ar">صحيح</span> | sahih |  |  |
 | **strategy** | G1 | A way to solve it. | My strategy is ___. | <span dir="rtl" lang="ar">استراتيجية</span> | istiratijiyya |  |  |
 | **efficient** | G2 | Quick and correct, with few steps. | The efficient way is ___ because ___. | <span dir="rtl" lang="ar">فعال</span> | fa''al (check) |  |  |
 | **step** | G2 | One part of the working. | Step 1: ___. Step 2: ___. | <span dir="rtl" lang="ar">خطوة</span> | khutwa |  |  |
-| **two-step** | G2 | Needs two calculations, one after the other. | First ___. Then ___. | <span dir="rtl" lang="ar">خطوتان</span> | khutwatan (check) | two steps, multi-step, first, then, one step at a time |  |
+| **two-step** | G2 | Needs two calculations, one after the other. | First ___. Then ___. | <span dir="rtl" lang="ar">من خطوتين</span> | min khutwatayn (check) | two steps, multi-step, one step at a time |  |
+
+## Words with two meanings
+
+The Arabic depends on the meaning. A lesson picks it with the chip text ("left (direction)"; students see "left"), or `L["senses"] = {"left": "direction"}`; otherwise the sense whose cue matches the chip's meaning, otherwise the default sense (marked *), otherwise no Arabic (`ambiguous(L)` lists those chips).
+
+| Word | Sense | Arabic | Say it |
+|---|---|---|---|
+| change | money * | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |
+| change | alter | <span dir="rtl" lang="ar">تغيير</span> | taghyir |
+| eighth | fraction * | <span dir="rtl" lang="ar">ثُمن</span> | thumn |
+| eighth | position | <span dir="rtl" lang="ar">الثامن</span> | ath-thamin |
+| fifth | fraction * | <span dir="rtl" lang="ar">خُمس</span> | khums |
+| fifth | position | <span dir="rtl" lang="ar">الخامس</span> | al-khamis |
+| first | position * | <span dir="rtl" lang="ar">الأول</span> | al-awwal |
+| first | sequence | <span dir="rtl" lang="ar">أولًا</span> | awwalan |
+| fourth | fraction * | <span dir="rtl" lang="ar">ربع</span> | rub' |
+| fourth | position | <span dir="rtl" lang="ar">الرابع</span> | ar-rabi' |
+| half | fraction * | <span dir="rtl" lang="ar">نصف</span> | nisf |
+| half | turn | <span dir="rtl" lang="ar">نصف دورة</span> | nisf dawra |
+| left | remaining | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |
+| left | direction | <span dir="rtl" lang="ar">يسار</span> | yasar |
+| ninth | fraction * | <span dir="rtl" lang="ar">تُسع</span> | tus' |
+| ninth | position | <span dir="rtl" lang="ar">التاسع</span> | at-tasi' |
+| place | value * | <span dir="rtl" lang="ar">منزلة</span> | manzila |
+| place | position | <span dir="rtl" lang="ar">مكان</span> | makan |
+| quarter | fraction * | <span dir="rtl" lang="ar">ربع</span> | rub' |
+| quarter | turn | <span dir="rtl" lang="ar">ربع دورة</span> | rub' dawra |
+| right | direction | <span dir="rtl" lang="ar">يمين</span> | yamin |
+| right | correct | <span dir="rtl" lang="ar">صحيح</span> | sahih |
+| round | number * | <span dir="rtl" lang="ar">تقريب</span> | taqrib |
+| round | shape | <span dir="rtl" lang="ar">دائري</span> | da'iri |
+| same | number | <span dir="rtl" lang="ar">نفس العدد</span> | nafs al-'adad |
+| same | alike * | <span dir="rtl" lang="ar">متشابه</span> | mutashabih |
+| scale | numbers * | <span dir="rtl" lang="ar">التدريج</span> | at-tadrij |
+| scale | scaling | <span dir="rtl" lang="ar">تكبير أو تصغير</span> | takbir aw tasghir |
+| second | time * | <span dir="rtl" lang="ar">ثانية</span> | thaniya |
+| second | position | <span dir="rtl" lang="ar">الثاني</span> | ath-thani |
+| seventh | fraction * | <span dir="rtl" lang="ar">سُبع</span> | sub' |
+| seventh | position | <span dir="rtl" lang="ar">السابع</span> | as-sabi' |
+| sixth | fraction * | <span dir="rtl" lang="ar">سُدس</span> | suds |
+| sixth | position | <span dir="rtl" lang="ar">السادس</span> | as-sadis |
+| tenth | fraction * | <span dir="rtl" lang="ar">جزء من عشرة</span> | juz' min 'ashara |
+| tenth | position | <span dir="rtl" lang="ar">العاشر</span> | al-'ashir |
+| third | fraction * | <span dir="rtl" lang="ar">ثلث</span> | thulth |
+| third | position | <span dir="rtl" lang="ar">الثالث</span> | ath-thalith |
+
+## Other forms with their own Arabic
+
+Forms students meet whose Arabic is not the main term's word. The English is still the main term.
+
+| Form | Main term | Arabic | Say it |
+|---|---|---|---|
+| plus | add | <span dir="rtl" lang="ar">زائد</span> | za'id |
+| + | add | <span dir="rtl" lang="ar">زائد</span> | za'id |
+| minus | subtract | <span dir="rtl" lang="ar">ناقص</span> | naqis |
+| − | subtract | <span dir="rtl" lang="ar">ناقص</span> | naqis |
+| join | add | <span dir="rtl" lang="ar">ضمّ</span> | damm (check) |
+| put together | add | <span dir="rtl" lang="ar">ضمّ</span> | damm (check) |
+| more than | greater than | <span dir="rtl" lang="ar">أكثر من</span> | akthar min |
+| multiple of 100 | multiple of 10 | <span dir="rtl" lang="ar">مضاعف المئة</span> | muda'af al-mi'a (check) |
+| multiple of 1,000 | multiple of 10 | <span dir="rtl" lang="ar">مضاعف الألف</span> | muda'af al-alf (check) |
+| next ten | multiple of 10 | <span dir="rtl" lang="ar">العشرة التالية</span> | al-'ashara at-taliya (check) |
+| next 10 | multiple of 10 | <span dir="rtl" lang="ar">العشرة التالية</span> | al-'ashara at-taliya (check) |
+| the other part | part | <span dir="rtl" lang="ar">الجزء الآخر</span> | al-juz' al-akhar |
+| how many more | difference | <span dir="rtl" lang="ar">كم يزيد</span> | kam yazid (check) |
+| how much more | difference | <span dir="rtl" lang="ar">كم يزيد</span> | kam yazid (check) |
+| how many fewer | difference | <span dir="rtl" lang="ar">كم ينقص</span> | kam yanqus (check) |
+| complement | number bond | <span dir="rtl" lang="ar">العدد المكمّل</span> | al-'adad al-mukammil (check) |
+| make 10 | number bond | <span dir="rtl" lang="ar">تكوين العشرة</span> | takwin al-'ashara (check) |
+| make a ten | number bond | <span dir="rtl" lang="ar">تكوين العشرة</span> | takwin al-'ashara (check) |
+| line up | column method | <span dir="rtl" lang="ar">محاذاة الأرقام</span> | muhadhat al-arqam (check) |
+| number sentence | equation | <span dir="rtl" lang="ar">جملة عددية</span> | jumla 'adadiyya (check) |
+| multi-step | two-step | <span dir="rtl" lang="ar">متعدد الخطوات</span> | muta'addid al-khutuwat (check) |
+| one step at a time | two-step | <span dir="rtl" lang="ar">خطوة خطوة</span> | khutwa khutwa (check) |
+| missing number | unknown | <span dir="rtl" lang="ar">العدد المفقود</span> | al-'adad al-mafqud |
+| first common multiple | common multiple | <span dir="rtl" lang="ar">المضاعف المشترك الأصغر</span> | al-muda'af al-mushtarak al-asghar (check) |
+| common | common multiple | <span dir="rtl" lang="ar">مشترك</span> | mushtarak |
+| share equally | divide | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi (check) |
+| split equally | divide | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi (check) |
+| how many groups | divide | <span dir="rtl" lang="ar">كم مجموعة</span> | kam majmu'a (check) |
+| how many times as many | times as many | <span dir="rtl" lang="ar">كم مثلًا</span> | kam mithlan (check) |
+| equal area | equal parts | <span dir="rtl" lang="ar">مساحات متساوية</span> | masahat mutasawiya (check) |
+| equal intervals | interval | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya (check) |
+| equal divisions | interval | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya (check) |
+| whole number part | mixed number | <span dir="rtl" lang="ar">الجزء الصحيح</span> | al-juz' as-sahih (check) |
+| fraction part | mixed number | <span dir="rtl" lang="ar">الجزء الكسري</span> | al-juz' al-kasri (check) |
+| equivalent | equivalent fractions | <span dir="rtl" lang="ar">متكافئ</span> | mutakafi' |
+| fraction family | equivalent fractions | <span dir="rtl" lang="ar">عائلة الكسور</span> | 'a'ilat al-kusur (check) |
+| heavy | mass | <span dir="rtl" lang="ar">ثقيل</span> | thaqil |
+| heavier | mass | <span dir="rtl" lang="ar">أثقل</span> | athqal |
+| lighter | mass | <span dir="rtl" lang="ar">أخف</span> | akhaff |
+| price | cost | <span dir="rtl" lang="ar">السعر</span> | as-si'r |
+| solid | 3D shape | <span dir="rtl" lang="ar">مجسم</span> | mujassam (check) |
+| curved | curved surface | <span dir="rtl" lang="ar">منحنٍ</span> | munhanin (check) |
+| in | inside | <span dir="rtl" lang="ar">في</span> | fi |
+| left side | to the left | <span dir="rtl" lang="ar">الجهة اليسرى</span> | al-jiha al-yusra |
+| right side | to the right | <span dir="rtl" lang="ar">الجهة اليمنى</span> | al-jiha al-yumna |
+| x-axis | axis | <span dir="rtl" lang="ar">محور السينات</span> | mihwar as-sinat |
+| y-axis | axis | <span dir="rtl" lang="ar">محور الصادات</span> | mihwar as-sadat |
+| x-coordinate | coordinates | <span dir="rtl" lang="ar">الإحداثي السيني</span> | al-ihdathi as-sini (check) |
+| y-coordinate | coordinates | <span dir="rtl" lang="ar">الإحداثي الصادي</span> | al-ihdathi as-sadi (check) |
+| growing pattern | pattern | <span dir="rtl" lang="ar">نمط متزايد</span> | namat mutazayid (check) |
+| function | rule | <span dir="rtl" lang="ar">الدالة</span> | ad-dalla (check) |
+| corresponding terms | term | <span dir="rtl" lang="ar">الحدود المتناظرة</span> | al-hudud al-mutanazira (check) |
+| braces | parentheses | <span dir="rtl" lang="ar">الحاصرتان</span> | al-hasiratan (check) |
+| priority | order of operations | <span dir="rtl" lang="ar">الأولوية</span> | al-awlawiyya (check) |
+| not enough tens | not enough | <span dir="rtl" lang="ar">عشرات غير كافية</span> | 'asharat ghayr kafiya (check) |
+| about | estimate | <span dir="rtl" lang="ar">تقريبًا</span> | taqriban |
+| nearest | round | <span dir="rtl" lang="ar">الأقرب</span> | al-aqrab |
+| equal | equal to | <span dir="rtl" lang="ar">متساوٍ</span> | mutasawin |
+| group of 10 | ten | <span dir="rtl" lang="ar">مجموعة من عشرة</span> | majmu'a min 'ashara (check) |
+| groups of 10 | ten | <span dir="rtl" lang="ar">مجموعات من عشرة</span> | majmu'at min 'ashara (check) |
+| without counting | subitize | <span dir="rtl" lang="ar">بدون عدّ</span> | bidun 'add (check) |
+| in order | order | <span dir="rtl" lang="ar">بالترتيب</span> | bit-tartib |
+| endpoint | point | <span dir="rtl" lang="ar">نقطة النهاية</span> | nuqtat an-nihaya (check) |
+| piece | part | <span dir="rtl" lang="ar">قطعة</span> | qit'a |
+
+Same Arabic as the main term (explicit aliases): same amount → same (number), same number → same (number), ten fewer → 10 less, 10 fewer → 10 less, comes next → next, one hundred ___ → one hundred, in between → between, count forwards → count on, count backwards → count back, count in 2s → skip count, count in 3s → skip count, count in 5s → skip count, count in 10s → skip count, subitise → subitize, biggest → greatest, largest → greatest, tick → mark, tick mark → mark, gap → interval, midpoint → halfway, the middle → halfway, represents → represent, stands for → represent, split → partition, break apart → partition, decompose → partition, regroup → exchange, place holder → placeholder, placeholder zero → placeholder, round to the nearest → round (number), > → greater than, < → less than, is equal to → equal to, equals → equal to, = → equal to, roman numeral → Roman numerals, sum → total, in total → total, in all → total, altogether → total, all together → total, take away → subtract, less → fewer, remaining → left (remaining), left over → left (remaining), spare → left (remaining), the rest → left (remaining), bond → number bond, bond to 10 → number bond, bond to 100 → number bond, number bond to 10 → number bond, across a 10 → cross a ten, across a ten → cross a ten, bridge 10 → cross a ten, mental math → mental, in your head → mental, two steps → two-step, times → multiply, × → multiply, multiply by 3 → multiply, groups of → equal groups, groups of 3 → equal groups, times-table → times table, multiplication table → multiplication chart, times table square → multiplication chart, multiple of 2 → multiple, multiple of 3 → multiple, turnaround → commutative, prime → prime number, composite → composite number, ÷ → divide, r → remainder, dmsb → long division, times as large → times as many, times the size → times as many, 10 times the size → times as many, dirham → dirhams, dh → dirhams, riyal → riyals, qr → riyals, bill → note, dirham (dh) → dirhams, dirhams (dh) → dirhams, riyal (qr) → riyals, riyals (qr) → riyals, percentage → percent, 2d shape → 2D shape, flat shape → 2D shape, 2-d shape → 2D shape, 3d shape → 3D shape, solid shape → 3D shape, 3-d shape → 3D shape, straight side → side, cuboid → rectangular prism, acute → acute angle, obtuse → obtuse angle, tally → tally chart, on top of → above, under → below, turn left → to the left, turn right → to the right, forward → forwards, backward → backwards, anticlockwise → counterclockwise, counter-clockwise → counterclockwise, anti-clockwise → counterclockwise, three quarter turn → three-quarter turn, whole turn → full turn, brackets → parentheses, 0 → zero, closer → closer to, start, end → start and end, units digit → ones digit, one-tenth the size → one tenth, tall → long, taller → longer, longest → tallest, measure the same as → same length, balance → balance scale, inches → inch, inch (in) → inch, feet → foot, foot (feet) → foot, foot (ft) → foot, ft → foot, yards → yard, yd → yard, pounds → pound, lb → pound, gallons → gallon, larger shape → composite shape, ° → degree, how long → elapsed time, vertex (vertices) → vertex, 1st → first (position), 2nd → second (position), 3rd → third (position), 4th → fourth (position), 5th → fifth (position), 6th → sixth (position), 7th → seventh (position), 8th → eighth (position), 9th → ninth (position), 10th → tenth (position).
+
 
 ## Arabic words to confirm
 
@@ -483,6 +646,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | Term | Arabic | Say it |
 |---|---|---|
 | same | <span dir="rtl" lang="ar">نفس العدد</span> | nafs al-'adad |
+| same (alike) | <span dir="rtl" lang="ar">متشابه</span> | mutashabih |
 | 1 more | <span dir="rtl" lang="ar">أكثر بواحد</span> | akthar bi-wahid |
 | 1 less | <span dir="rtl" lang="ar">أقل بواحد</span> | aqall bi-wahid |
 | 10 more | <span dir="rtl" lang="ar">أكثر بعشرة</span> | akthar bi-'ashara |
@@ -498,10 +662,12 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | five frame | <span dir="rtl" lang="ar">إطار الخمسة</span> | itar al-khamsa |
 | ten frame | <span dir="rtl" lang="ar">إطار العشرة</span> | itar al-'ashara |
 | numeral | <span dir="rtl" lang="ar">العدد بالأرقام</span> | al-'adad bil-arqam |
+| place (position) | <span dir="rtl" lang="ar">مكان</span> | makan |
 | place value chart | <span dir="rtl" lang="ar">جدول المنازل</span> | jadwal al-manazil |
 | partition | <span dir="rtl" lang="ar">تجزئة</span> | tajzi'a |
 | exchange | <span dir="rtl" lang="ar">إعادة التجميع</span> | i'adat at-tajmi' |
 | placeholder | <span dir="rtl" lang="ar">صفر</span> | sifr |
+| round (shape) | <span dir="rtl" lang="ar">دائري</span> | da'iri |
 | number bond | <span dir="rtl" lang="ar">رابطة عددية</span> | rabita 'adadiyya |
 | part-whole model | <span dir="rtl" lang="ar">نموذج الجزء والكل</span> | namudhaj al-juz' wal-kull |
 | fact family | <span dir="rtl" lang="ar">عائلة الحقائق</span> | 'a'ilat al-haqa'iq |
@@ -509,23 +675,34 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | bar model | <span dir="rtl" lang="ar">نموذج الأشرطة</span> | namudhaj al-ashrita |
 | cross a ten | <span dir="rtl" lang="ar">تجاوز العشرة</span> | tajawuz al-'ashara |
 | efficient | <span dir="rtl" lang="ar">فعال</span> | fa''al |
-| two-step | <span dir="rtl" lang="ar">خطوتان</span> | khutwatan |
+| two-step | <span dir="rtl" lang="ar">من خطوتين</span> | min khutwatayn |
 | multiplication chart | <span dir="rtl" lang="ar">لوحة الضرب</span> | lawhat ad-darb |
 | factor pair | <span dir="rtl" lang="ar">زوج من العوامل</span> | zawj min al-'awamil |
 | short division | <span dir="rtl" lang="ar">القسمة المختصرة</span> | al-qisma al-mukhtasara |
 | partial product | <span dir="rtl" lang="ar">ناتج جزئي</span> | natij juz'i |
 | times as many | <span dir="rtl" lang="ar">أمثال</span> | amthal |
+| power of 10 | <span dir="rtl" lang="ar">قوة العشرة</span> | quwwat al-'ashara |
 | non-unit fraction | <span dir="rtl" lang="ar">كسر غير الوحدة</span> | kasr ghayr al-wahda |
 | liquid volume | <span dir="rtl" lang="ar">حجم السائل</span> | hajm as-sa'il |
 | o'clock | <span dir="rtl" lang="ar">تمامًا</span> | tamaman |
 | elapsed time | <span dir="rtl" lang="ar">الزمن المنقضي</span> | az-zaman al-munqadi |
+| change | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |
+| change (alter) | <span dir="rtl" lang="ar">تغيير</span> | taghyir |
 | corner | <span dir="rtl" lang="ar">ركن</span> | rukn |
 | pentagon | <span dir="rtl" lang="ar">شكل خماسي</span> | shakl khumasi |
 | hexagon | <span dir="rtl" lang="ar">شكل سداسي</span> | shakl sudasi |
 | tally chart | <span dir="rtl" lang="ar">جدول الإشارات</span> | jadwal al-isharat |
 | picture graph | <span dir="rtl" lang="ar">التمثيل بالصور</span> | at-tamthil bis-suwar |
 | line plot | <span dir="rtl" lang="ar">التمثيل بالنقاط</span> | at-tamthil bin-niqat |
-| scale | <span dir="rtl" lang="ar">مقياس الرسم</span> | miqyas ar-rasm |
+| scale | <span dir="rtl" lang="ar">التدريج</span> | at-tadrij |
+| scale (scaling) | <span dir="rtl" lang="ar">تكبير أو تصغير</span> | takbir aw tasghir |
+| move forwards | <span dir="rtl" lang="ar">تحرّك إلى الأمام</span> | taharrak ila al-amam |
+| move backwards | <span dir="rtl" lang="ar">تحرّك إلى الخلف</span> | taharrak ila al-khalf |
+| front | <span dir="rtl" lang="ar">الأمام</span> | al-amam |
+| top | <span dir="rtl" lang="ar">الأعلى</span> | al-a'la |
+| bottom | <span dir="rtl" lang="ar">الأسفل</span> | al-asfal |
+| position | <span dir="rtl" lang="ar">الموقع</span> | al-mawqi' |
+| turn | <span dir="rtl" lang="ar">دوران</span> | dawaran |
 | plot | <span dir="rtl" lang="ar">تعيين نقطة</span> | ta'yin nuqta |
 | input | <span dir="rtl" lang="ar">المدخلة</span> | al-mudkhala |
 | output | <span dir="rtl" lang="ar">المخرجة</span> | al-mukhraja |
@@ -549,6 +726,8 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | last number | <span dir="rtl" lang="ar">العدد الأخير</span> | al-'adad al-akhir |
 | start and end | <span dir="rtl" lang="ar">البداية والنهاية</span> | al-bidaya wan-nihaya |
 | jump | <span dir="rtl" lang="ar">قفزة</span> | qafza |
+| first (sequence) | <span dir="rtl" lang="ar">أولًا</span> | awwalan |
+| each | <span dir="rtl" lang="ar">كل واحد</span> | kull wahid |
 | ascending | <span dir="rtl" lang="ar">تصاعدي</span> | tasa'udi |
 | descending | <span dir="rtl" lang="ar">تنازلي</span> | tanazuli |
 | stays the same | <span dir="rtl" lang="ar">يبقى كما هو</span> | yabqa kama huwa |
@@ -556,7 +735,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | number word | <span dir="rtl" lang="ar">العدد بالحروف</span> | al-'adad bil-huruf |
 | word form | <span dir="rtl" lang="ar">الصيغة اللفظية</span> | as-sigha al-lafziyya |
 | ones digit | <span dir="rtl" lang="ar">رقم الآحاد</span> | raqm al-ahad |
-| no tens | <span dir="rtl" lang="ar">لا عشرات</span> | la 'asharat |
+| no tens | <span dir="rtl" lang="ar">لا توجد عشرات</span> | la tujad 'asharat |
 | comma | <span dir="rtl" lang="ar">الفاصلة</span> | al-fasila |
 | greatest place | <span dir="rtl" lang="ar">المنزلة الكبرى</span> | al-manzila al-kubra |
 | one tenth | <span dir="rtl" lang="ar">عُشر</span> | 'ushr |
@@ -564,7 +743,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | taken away | <span dir="rtl" lang="ar">أُخذ</span> | ukhidha |
 | not a double | <span dir="rtl" lang="ar">ليس ضعفًا</span> | laysa di'fan |
 | not enough | <span dir="rtl" lang="ar">غير كافٍ</span> | ghayr kafin |
-| share | <span dir="rtl" lang="ar">مشاركة</span> | musharaka |
+| share | <span dir="rtl" lang="ar">توزيع</span> | tawzi' |
 | fair | <span dir="rtl" lang="ar">عادل</span> | 'adil |
 | not fair | <span dir="rtl" lang="ar">غير عادل</span> | ghayr 'adil |
 | both | <span dir="rtl" lang="ar">كلاهما</span> | kilahuma |
@@ -583,6 +762,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | short | <span dir="rtl" lang="ar">قصير</span> | qasir |
 | longer | <span dir="rtl" lang="ar">أطول</span> | atwal |
 | shorter | <span dir="rtl" lang="ar">أقصر</span> | aqsar |
+| shortest | <span dir="rtl" lang="ar">الأقصر</span> | al-aqsar |
 | tallest | <span dir="rtl" lang="ar">الأطول</span> | al-atwal |
 | same length | <span dir="rtl" lang="ar">نفس الطول</span> | nafs at-tul |
 | big | <span dir="rtl" lang="ar">كبير</span> | kabir |
@@ -642,7 +822,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | overlap | <span dir="rtl" lang="ar">التقاطع</span> | at-taqatu' |
 | move | <span dir="rtl" lang="ar">تحريك</span> | tahrik |
 | from here | <span dir="rtl" lang="ar">من هنا</span> | min huna |
-| instruction | <span dir="rtl" lang="ar">تعليمات</span> | ta'limat |
+| instruction | <span dir="rtl" lang="ar">تعليمة</span> | ta'lima |
 | map | <span dir="rtl" lang="ar">خريطة</span> | kharita |
 | story map | <span dir="rtl" lang="ar">خريطة القصة</span> | kharitat al-qissa |
 | route | <span dir="rtl" lang="ar">مسار</span> | masar |
@@ -663,3 +843,44 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | because | <span dir="rtl" lang="ar">لأن</span> | li'anna |
 | notice | <span dir="rtl" lang="ar">ملاحظة</span> | mulahaza |
 | mistake | <span dir="rtl" lang="ar">خطأ</span> | khata' |
+| join | <span dir="rtl" lang="ar">ضمّ</span> | damm |
+| put together | <span dir="rtl" lang="ar">ضمّ</span> | damm |
+| multiple of 100 | <span dir="rtl" lang="ar">مضاعف المئة</span> | muda'af al-mi'a |
+| multiple of 1,000 | <span dir="rtl" lang="ar">مضاعف الألف</span> | muda'af al-alf |
+| next ten | <span dir="rtl" lang="ar">العشرة التالية</span> | al-'ashara at-taliya |
+| next 10 | <span dir="rtl" lang="ar">العشرة التالية</span> | al-'ashara at-taliya |
+| how many more | <span dir="rtl" lang="ar">كم يزيد</span> | kam yazid |
+| how much more | <span dir="rtl" lang="ar">كم يزيد</span> | kam yazid |
+| how many fewer | <span dir="rtl" lang="ar">كم ينقص</span> | kam yanqus |
+| complement | <span dir="rtl" lang="ar">العدد المكمّل</span> | al-'adad al-mukammil |
+| make 10 | <span dir="rtl" lang="ar">تكوين العشرة</span> | takwin al-'ashara |
+| make a ten | <span dir="rtl" lang="ar">تكوين العشرة</span> | takwin al-'ashara |
+| line up | <span dir="rtl" lang="ar">محاذاة الأرقام</span> | muhadhat al-arqam |
+| number sentence | <span dir="rtl" lang="ar">جملة عددية</span> | jumla 'adadiyya |
+| multi-step | <span dir="rtl" lang="ar">متعدد الخطوات</span> | muta'addid al-khutuwat |
+| one step at a time | <span dir="rtl" lang="ar">خطوة خطوة</span> | khutwa khutwa |
+| first common multiple | <span dir="rtl" lang="ar">المضاعف المشترك الأصغر</span> | al-muda'af al-mushtarak al-asghar |
+| share equally | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi |
+| split equally | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi |
+| how many groups | <span dir="rtl" lang="ar">كم مجموعة</span> | kam majmu'a |
+| how many times as many | <span dir="rtl" lang="ar">كم مثلًا</span> | kam mithlan |
+| equal area | <span dir="rtl" lang="ar">مساحات متساوية</span> | masahat mutasawiya |
+| equal intervals | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya |
+| equal divisions | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya |
+| whole number part | <span dir="rtl" lang="ar">الجزء الصحيح</span> | al-juz' as-sahih |
+| fraction part | <span dir="rtl" lang="ar">الجزء الكسري</span> | al-juz' al-kasri |
+| fraction family | <span dir="rtl" lang="ar">عائلة الكسور</span> | 'a'ilat al-kusur |
+| solid | <span dir="rtl" lang="ar">مجسم</span> | mujassam |
+| curved | <span dir="rtl" lang="ar">منحنٍ</span> | munhanin |
+| x-coordinate | <span dir="rtl" lang="ar">الإحداثي السيني</span> | al-ihdathi as-sini |
+| y-coordinate | <span dir="rtl" lang="ar">الإحداثي الصادي</span> | al-ihdathi as-sadi |
+| growing pattern | <span dir="rtl" lang="ar">نمط متزايد</span> | namat mutazayid |
+| function | <span dir="rtl" lang="ar">الدالة</span> | ad-dalla |
+| corresponding terms | <span dir="rtl" lang="ar">الحدود المتناظرة</span> | al-hudud al-mutanazira |
+| braces | <span dir="rtl" lang="ar">الحاصرتان</span> | al-hasiratan |
+| priority | <span dir="rtl" lang="ar">الأولوية</span> | al-awlawiyya |
+| not enough tens | <span dir="rtl" lang="ar">عشرات غير كافية</span> | 'asharat ghayr kafiya |
+| group of 10 | <span dir="rtl" lang="ar">مجموعة من عشرة</span> | majmu'a min 'ashara |
+| groups of 10 | <span dir="rtl" lang="ar">مجموعات من عشرة</span> | majmu'at min 'ashara |
+| without counting | <span dir="rtl" lang="ar">بدون عدّ</span> | bidun 'add |
+| endpoint | <span dir="rtl" lang="ar">نقطة النهاية</span> | nuqtat an-nihaya |

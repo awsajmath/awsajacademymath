@@ -411,7 +411,7 @@ def bottles(vals, s=1.0, fs=24, gap=46):
 
 
 # ---------------------------------------------------------------- rectilinear shapes (G3)
-def rshape(pts, labels, s=40, fs=34, fill="#e3effa", unit="cm", write=None, ticks=False, inner=None, at=None):
+def rshape(pts, labels, s=40, fs=36, fill="#e3effa", unit="cm", write=None, ticks=False, inner=None, at=None):
     """a rectilinear shape (lengths are labeled; the drawing need not be to scale). pts: corners in drawing units,
     going clockwise from the top left. labels: one per side (side i joins pts[i] to pts[i+1]): a number (printed with
     the unit), a string (printed as is), '?' (a red ? : the missing side), a letter 'a' / 'b' (in a red circle) or
@@ -420,7 +420,7 @@ def rshape(pts, labels, s=40, fs=34, fill="#e3effa", unit="cm", write=None, tick
     at = at or {}
     xs = [p[0] for p in pts]
     ys = [p[1] for p in pts]
-    mx_, my_ = 128, 62
+    mx_, my_ = 112, 58
     ox, oy = mx_ - min(xs) * s, my_ - min(ys) * s
     P = [(ox + x * s, oy + y * s) for x, y in pts]
     b = f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" stroke-width="4" stroke-linejoin="miter" data-cell="0"/>'
@@ -467,7 +467,7 @@ def rect_pts(w, h):
     return [(0, 0), (w, 0), (w, h), (0, h)]
 
 
-def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=330, **k):
+def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=230, **k):
     """an L shape (top right corner cut out) from its lengths: W_ wide, H_ tall, top side a, cut c deep.
     Sides: 0 top (a), 1 drop (c), 2 step (W_ - a), 3 right (H_ - c), 4 bottom (W_), 5 left (H_).
     show = side indexes to label (default all); hide = sides shown as a red ?; letters = {side: 'a'}.
@@ -481,17 +481,17 @@ def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=330, **k
         elif i in show: labs.append(v)
         else: labs.append(None)
     sc = size / max(W_, H_)
-    wd, ht = W_ * sc, H_ * sc
-    ad = min(max(a * sc, .3 * wd), .6 * wd)
-    cd = min(max(c * sc, .4 * ht, 96), .7 * ht)
+    wd, ht = max(W_ * sc, 210), max(H_ * sc, 190)
+    ad = min(max(a * sc, .3 * wd), .6 * wd, wd - 112)
+    cd = min(max(c * sc, .45 * ht, 112), .7 * ht)
     pts = [(0, 0), (ad, 0), (ad, cd), (wd, cd), (wd, ht), (0, ht)]
     return rshape(pts, labs, s=1, unit=unit, at={1: .25, 2: .66}, **k)
 
 
-def rect(w, h, show=(0, 1), unit="cm", size=330, hide=(), **k):
+def rect(w, h, show=(0, 1), unit="cm", size=240, hide=(), **k):
     """a rectangle w by h, sides 0 top, 1 right, 2 bottom, 3 left."""
     lens = [w, h, w, h]
     labs = ["?" if i in hide else (v if i in show else None) for i, v in enumerate(lens)]
     sc = size / max(w, h)
-    wd, ht = max(w * sc, 150), max(h * sc, 120)
+    wd, ht = max(w * sc, 130), max(h * sc, 100)
     return rshape([(0, 0), (wd, 0), (wd, ht), (0, ht)], labs, s=1, unit=unit, **k)
