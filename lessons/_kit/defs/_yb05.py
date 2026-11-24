@@ -92,3 +92,25 @@ _CH2 = '<span style="border:1.4px solid #7a8794;border-radius:3mm;padding:0.2mm 
 # the four remainder cards as small chips that may wrap to two lines in a narrow cell
 DEC2 = ('<p class="frame" style="font-size:9pt;line-height:6.5mm">'
         + " ".join(_CH2.format(t) for t in ["Round up", "Drop it", "The answer", "Share it"]) + '</p>')
+
+
+def objs(kind, n, add=0, take=0, per=5, s=46, gap=10, row_gap=14):
+    """K pictures: n simple icons in rows of `per` (fives, easy to count), then `add` new ones in a yellow ring;
+    take = the last `take` icons crossed out (they leave or are eaten)."""
+    from svg import _svg
+    from defs._k_addition import icon
+    total = n + add
+    body = ""
+    rows = (total + per - 1) // per
+    for i in range(total):
+        r, c = i // per, i % per
+        cx, cy = 8 + s / 2 + c * (s + gap), 8 + s / 2 + r * (s + row_gap)
+        if i >= n:
+            body += f'<circle cx="{cx}" cy="{cy}" r="{s*0.62}" fill="#fff3b0" stroke="#e0a800" stroke-width="3"/>'
+        body += icon(kind, cx, cy, s * 0.9)
+        if take and n - take <= i < n:
+            d = s * 0.5
+            body += (f'<line x1="{cx-d}" y1="{cy-d}" x2="{cx+d}" y2="{cy+d}" stroke="#1f5fbf" stroke-width="4"/>'
+                     f'<line x1="{cx+d}" y1="{cy-d}" x2="{cx-d}" y2="{cy+d}" stroke="#1f5fbf" stroke-width="4"/>')
+    cols = min(total, per)
+    return _svg(16 + cols * s + (cols - 1) * gap, 16 + rows * s + (rows - 1) * row_gap, body)
