@@ -518,7 +518,7 @@ def calc_parts(p):
     m = re.search(r'(\d[\d,.]*\s*[+\u2212×÷-]\s*\d[\d,.]*)\s*[.?]?\s*$', _text(pr))
     if m and len(RH.BOXRE.findall(wk)) == 1 and not re.search(r'\w', _text(RH.BOXRE.sub('', wk))) and len(re.findall(r'\d+', _text(pr))) == 2:
         cmd = _text(pr)[:m.start()].strip()
-        if len(cmd.split()) <= 4: return cmd, m.group(1) + ' ='
+        if len(cmd.split()) <= 4: return cmd, m.group(1).rstrip('.') + ' ='
     return None
 
 

@@ -78,7 +78,7 @@ L = dict(
         dict(stars=1, prompt="Write in order.", work=f'<div class="vis">{cards([50, 15, 35])}</div>' + eqs("Greatest first: " + ORDER3, "Smallest first: " + ORDER3),
              a="50, 35, 15 · 15, 35, 50"),
         dict(stars=2, prompt="Write from greatest to smallest.", work=f'<div class="vis">{cards([68, 61, 64])}</div>' + eq(ORDER3), a="68, 64, 61"),
-        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=__import__("defs._yb18", fromlist=["nc"]).nc(__import__("defs._cc_b1", fromlist=["cstack"]).cstack(row_lab([(b10(23, s=12), "A"), (b10(45, s=12), "B")], gap=60), row_lab([(b10(55, s=12), "C"), (b10(18, s=12), "D")], gap=60), gap=16)),
+        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=__import__("defs._yb18", fromlist=["nc"]).nc(__import__("defs._cc_b1", fromlist=["cstack"]).cstack(row_lab([(b10(23, s=20), "A"), (b10(45, s=20), "B")], gap=90), row_lab([(b10(55, s=20), "C"), (b10(18, s=20), "D")], gap=90), gap=16)),
              work=eqs("Smallest: {S} &nbsp; Greatest: {S}"), a="23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C)."),
         dict(stars=2, prompt="Write from smallest to greatest.", work=f'<div class="vis">{cards([31, 42, 29, 36, 9])}</div>' + slots(5), a="9, 29, 31, 36, 42"),
         dict(stars=3, prompt="Tiny says: “The number with more ones is always the greatest.” Always, sometimes or never?",
