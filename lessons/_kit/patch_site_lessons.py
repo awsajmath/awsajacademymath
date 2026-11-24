@@ -263,6 +263,11 @@ if 'function ResLessonBlock({data,title,showHeader,unitName})' in app:
 _B = 'data.build?"This CCSS lesson is not in White Rose and still needs to be made.'
 if _B in app and 'data.build&&ready?' not in app:
     app = app.replace(_B, 'data.build&&ready?"This CCSS lesson is built: open it from the ▶ READY box above (Presentation, Student sheet, Extra Practice). The Twinkl search and the MW4K sheets below are extra practice.":' + _B, 1)
+# ... and its note box is green (the READY green) instead of orange
+_S = 'color:data.build?"#7A3A06":"var(--ink-2)",background:data.build?"#FFE3C4":"#F1EDE4",border:"1px solid "+(data.build?"#E8A35C":"var(--line)")'
+if _S in app:
+    app = app.replace(_S, 'color:data.build&&ready?"#1B5E20":data.build?"#7A3A06":"var(--ink-2)",background:data.build&&ready?"#E8F5E9":data.build?"#FFE3C4":"#F1EDE4",'
+                      'border:"1px solid "+(data.build&&ready?"#2E7D32":data.build?"#E8A35C":"var(--line)")', 1)
 # support-lesson paperclips also show the READY box first
 insert('function SupportPillBase({p}){const pop=useResPopover();', 'const clR=customLesson(p.lookupTag||p.tag,p.name);')
 insert('React.createElement(ResPanel,{anchor:pop.ref.current,items:items,title:p.name,', 'custom:clR,')
