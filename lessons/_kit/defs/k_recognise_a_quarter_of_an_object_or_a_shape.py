@@ -1,0 +1,283 @@
+"""Kindergarten · Recognise a quarter of an object or a shape.
+Sources: WRM Year 1 Summer Block 2 (Fractions) Step 5 teaching slides, worksheet, TA pre-teach, answers, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: oranges, cakes, chocolate bars and flat shapes
+cut into 4 parts (equal or not equal), some with one part shaded. No fraction symbol yet (WRM: a quarter is judged by
+4 equal parts). Uses the half-drawing helpers in k_recognise_a_half_of_an_object_or_a_shape.py. Year build yb29."""
+import svg
+from lessons import _gd
+from defs._cc_b1 import fr, big, choices, vis, w4
+from defs._k_w09 import tfn, trk
+from defs._yb01 import wcount, wshape, wcmp
+from defs.k_recognise_a_half_of_an_object_or_a_shape import one, row, tool, clip, SH, OBJ, YN, TF, EQ, V, H, D, INK, SHADE, _F
+
+CROSS = [(V, 0), (H, 0)]              # up and down + across, through the middle: 4 equal parts
+XX = [(D, 0), (-D, 0)]                # corner to corner both ways: 4 equal parts
+BAD = [(V, 0.42), (H, -0.38)]         # 4 parts that are not equal
+
+
+def qpart(shape, cuts, sides):
+    """one part (in units) of a shape cut by 2 lines: sides = (+1/-1, +1/-1), one per cut."""
+    P = SH[OBJ[shape][0] if shape in OBJ else shape]
+    for c, s in zip(cuts, sides):
+        P = clip(P, c[0], c[1], s)
+    return P
+
+
+def Q(shape, cuts=CROSS, shade=None, **kw):
+    """an item for row(): shape cut by `cuts`; shade = list of (side, side) parts to shade."""
+    d = dict(shape=shape, cut=cuts, **kw)
+    if shade:
+        d["shade"] = [qpart(shape, cuts[:2], s) for s in shade]
+    return d
+
+
+def strips4(shape="rect", eq=True, shade=(), across=False, **kw):
+    """a rectangle cut into 4 strips (eq=False: strips not equal); shade = indexes of strips to shade."""
+    P = SH[shape]
+    if across:
+        lo, hi, a = min(p[1] for p in P), max(p[1] for p in P), H
+    else:
+        lo, hi, a = min(p[0] for p in P), max(p[0] for p in P), V
+    w = hi - lo
+    cuts_at = [lo + w * f for f in ((0.25, 0.5, 0.75) if eq else (0.12, 0.4, 0.82))]
+    # angle V: side = -x - o, so the line x = c has o = -c; angle H: side = y - o, so the line y = c has o = c
+    cuts = [(a, (c if across else -c)) for c in cuts_at]
+    polys = []
+    edges = [lo] + cuts_at + [hi]
+    for i in shade:
+        Pp = P
+        Pp = clip(Pp, a, (edges[i] if across else -edges[i]), 1 if across else -1)
+        Pp = clip(Pp, a, (edges[i + 1] if across else -edges[i + 1]), -1 if across else 1)
+        polys.append(Pp)
+    d = dict(shape=shape, cut=cuts, **kw)
+    if polys:
+        d["shade"] = polys
+    return d
+
+
+def tri4(size=150, mid=True, write=False):
+    """a triangle cut into 4 equal triangles (mid=True: lines join the middles of the sides);
+    mid=False: cut by one line up and down and one line across (4 parts that are not equal)."""
+    p, w = 12, size
+    h = w * 0.87
+    A, B, C = (p + w / 2, p), (p, p + h), (p + w, p + h)
+    m = lambda u, v: ((u[0] + v[0]) / 2, (u[1] + v[1]) / 2)
+    body = f'<polygon points="{A[0]},{A[1]} {B[0]},{B[1]} {C[0]},{C[1]}" fill="white" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+    if mid:
+        ab, bc, ca = m(A, B), m(B, C), m(C, A)
+        body += f'<polygon points="{ab[0]:.1f},{ab[1]:.1f} {bc[0]:.1f},{bc[1]:.1f} {ca[0]:.1f},{ca[1]:.1f}" fill="none" stroke="{INK}" stroke-width="4"/>'
+    else:
+        yy = p + h * 0.55
+        xl, xr = p + w / 2 - (yy - p) / h * w / 2, p + w / 2 + (yy - p) / h * w / 2
+        body += (f'<line x1="{A[0]}" y1="{A[1]}" x2="{A[0]}" y2="{p+h}" stroke="{INK}" stroke-width="4"/>'
+                 f'<line x1="{xl:.1f}" y1="{yy:.1f}" x2="{xr:.1f}" y2="{yy:.1f}" stroke="{INK}" stroke-width="4"/>')
+    s = svg._svg(w + 2 * p, h + 2 * p, body)
+    return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
+
+
+def lettered(*pics, gap=50):
+    """pictures side by side, each with a letter above it (to circle)."""
+    import re
+    xs, body, x, Hm = [], "", 0, 0
+    for i, pc in enumerate(pics):
+        w = float(re.search(r'width="([\d.]+)"', pc).group(1)); h = float(re.search(r'height="([\d.]+)"', pc).group(1))
+        vb = re.search(r'viewBox="([^"]+)"', pc).group(1)
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', pc)
+        body += (f'<text x="{x + w / 2:.0f}" y="30" {_F} font-size="28" font-weight="700" text-anchor="middle">{chr(65 + i)}</text>'
+                 f'<svg x="{x:.0f}" y="40" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>')
+        x += w + gap; Hm = max(Hm, h)
+    return svg._svg(round(x - gap), round(Hm + 44), body).replace('<svg ', '<svg data-write="1" ', 1)
+
+
+QF = '<p class="frame"><span class="box sm"></span> quarters</p>'
+
+W4, WARM = w4([
+    wcount(7),
+    wshape("circle", ("square", "tri", "circle"), "the circle (3rd shape)"),
+    wcmp("smaller", [16, 12], 12),
+    dict(q=f'Count in 10s.{vis(trk([10, 20, 30, None], cell=62, h=58, fs=27))}', a="40", slide="Count in 10s: 10, 20, 30, ___", strand="Count in 10s", when="last week"),
+])
+
+L = dict(
+    id="K_Recognise_a_quarter_of_an_object_or_a_shape", warm_h=30, check_h=46,
+    tools=["shapes2d", "patternblocks", "grid", "counters"],
+    grade="Kindergarten",
+    title="Recognise a quarter of an object or a shape",
+    ican="I can tell if an object or a shape is cut into quarters.",
+    ccss="1.G.A.3",
+    wrm="WRM Year 1 · Summer Block 2 · Step 5",
+    warm_domains=["Counting", "Shape", "Compare", "Count in 10s"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Count the parts.{vis(row([strips4("rect", fill="#fff0a8")], size=150, letters=False, write=False))}{big("{B}")}', a="4", slide="Count the parts."),
+        dict(q=f'Are the parts equal?{vis(one("square", size=120, cut=BAD, fill="#cdeac0"))}{YN}', a="No", slide="Are the 4 parts the same size?"),
+        dict(q=f'Is the circle cut in half?{vis(one("circle", size=120, cut=(V, 0), fill="#fbe3a8"))}{YN}', a="Yes", slide="Is the circle cut in half?"),
+    ],
+    intro=dict(
+        vocab=[("whole", "all of it"), ("equal parts", "parts that are the same size"), ("quarter", "1 of 4 equal parts")],
+        svg=one("orange", size=200, cut=CROSS),
+        rule="The whole is split into 4 equal parts. Each part is a quarter. There are 4 quarters in a whole.",
+        stem="The whole is split into 4 equal parts. This is a quarter because the parts are equal.",
+    ),
+    ido=[
+        dict(prompt="Is the orange split into quarters?", svg=one("orange", size=170, cut=CROSS), work=YN,
+             a="Yes. The whole is split into 4 equal parts.",
+             notes="DO: Point to the whole orange. Count the parts: 1, 2, 3, 4. ASK: “Are the 4 parts the same size?” SAY: “Yes. 4 equal parts. Each part is a quarter.”"),
+        dict(prompt="Tiny says: “I cut the cake into quarters.” Is Tiny right?", svg=one("cake", size=170, cut=BAD), work=YN + EQ,
+             a="No. There are 4 parts, but they are not equal.",
+             notes="THINK ALOUD: “I count 4 parts. Is one part bigger? Yes. The parts are not equal, so they are not quarters.”"),
+    ],
+    wedo=[
+        dict(prompt="Circle the squares split into quarters.", svg=row([Q("square"), dict(shape="square", cut=(D, 0)), Q("square", XX)], size=120, per=2),
+             a="A and C", notes="ASK for each: “How many parts? Are they equal?” B has only 2 parts: halves. A and C have 4 equal parts."),
+        dict(prompt="Circle the circles split into quarters.", svg=row([Q("circle", BAD), Q("circle", XX), dict(shape="circle", cut=(V, 0))], size=120, per=2),
+             a="B", notes="A: 4 parts, not equal. B: 4 equal parts, cut on a slant. C: 2 parts. Only B shows quarters."),
+        dict(prompt="Is one quarter shaded?", svg=one("circle", size=160, cut=CROSS, shade=[qpart("circle", CROSS, (1, -1))]), work=YN,
+             a="Yes. 1 of 4 equal parts is shaded.",
+             notes="Count the parts: 4. Equal? Yes. Count the shaded part: 1. “1 of 4 equal parts is a quarter.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the cake cut into 4 equal parts.", svg=row([Q("cake"), Q("cake", BAD)], size=140), a="A"),
+        dict(stars=1, prompt="Max says: “4 parts, so it shows quarters.” Is Max right?", svg=row([strips4("rect", eq=False, fill="#cdeac0")], size=170, letters=False),
+             work=YN, a="No. There are 4 parts, but they are not equal.",),
+        dict(stars=1, prompt="Circle the bar split into quarters.", svg=row([strips4("rect", eq=False, fill="#c9764a"), strips4("rect", fill="#c9764a")], size=150, per=1), a="B"),
+        dict(stars=2, prompt="Circle the shapes with one quarter shaded.",
+             svg=row([Q("circle", shade=[(1, -1)]), Q("circle", shade=[(1, -1), (1, 1)]), dict(shape="circle", cut=(V, 0), shade=1)], size=120, per=2), a="A"),
+        dict(stars=2, prompt="Circle the shapes with one quarter shaded.",
+             svg=row([Q("square", XX, shade=[(1, 1)]), strips4("square", across=True, shade=(0,)), strips4("square", eq=False, across=True, shade=(0,))], size=120, per=2),
+             a="A and B"),
+        dict(stars=2, prompt="Count the quarters.", svg=one("circle", size=150, cut=CROSS, fill="#fbe3a8"), work=QF, a="4"),
+        dict(stars=3, prompt="Tiny says: “This triangle is not cut into quarters.” Is Tiny right?", svg=tri4(), work=YN,
+             a="No. The 4 small triangles are equal, so they are quarters."),
+        dict(stars=3, prompt="True or false? This triangle is cut into quarters.", svg=tri4(mid=False), work=TF,
+             a="False. There are 4 parts, but they are not equal."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle the shape split into quarters.", svg=row([Q("square", BAD), Q("square")], size=130), a="B"),
+        dict(wide=True, prompt="How many equal parts are in quarters? Circle.", work=choices([2, 4]), a="4"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find out if a whole is cut into quarters. A quarter is 1 of 4 equal parts."
+
+# ---------- Guide D (Y1 Sum B2 Step 5), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 5 · Recognise a quarter of an object or a shape"
+L["guide_url"] = "https://drive.google.com/file/d/1n2Sl-IyggVksHRF5CdwFyVI0zPQ7CV-k/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A quarter is 1 of 4 equal parts of a whole: “The whole is split into 4 equal parts. This is a quarter because the parts are equal.”</p>
+<div class="dnm"><b>Do not miss:</b> 4 parts is not enough. The 4 parts must be the same size. A cut across, up and down, or corner to corner can all make quarters.</div>
+<h4>Key model</h4><p>Paper circles and squares folded in half, then in half again: 4 equal parts.</p>
+<h4>Avoid</h4><p>The fraction symbol, “divide by 4”, and calling 2 parts a quarter.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), count in 10s (last week).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count 4 parts.</li><li>Equal or not equal parts.</li><li>Recognise a half: 2 equal parts.</li></ul>
+<div class="dnm"><b>Gate:</b> if equal parts is not secure, stay here. Run the TA pre-teach: cut an apple into 4 equal parts and a doughnut into 4 parts that are not equal. “Which shows quarters? Why?”</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>quarter</b> = 1 of 4 equal parts</li></ul>
+<h4>Teacher words</h4><ul><li>“How many parts is the whole split into?”</li><li>“Are all 4 parts equal? How do you know?”</li><li>“Fold it in half, then in half again.”</li></ul>
+<h4>Routine</h4><p>Fold it, check the parts are equal, count 4, say “a quarter”. Choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Show a whole orange cut into 4 equal parts.</li><li>Count the parts: 4. Are they equal? Yes: each part is a quarter.</li><li>Tiny's cake: 4 parts that are not equal. Not quarters.</li></ol>
+<h4>Watch for</h4><ul><li><b>“4 parts = quarters”:</b> “Are the 4 parts equal? A quarter needs equal parts.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A counts the parts. B says “equal” or “not equal”. Together: “quarters” or “not quarters”. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Only the cross counts:</b> “Corner to corner also makes 4 equal parts.”</li><li><b>Calls 2 parts a quarter:</b> “How many equal parts for quarters? 4, not 2.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper shapes to fold on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: 4 equal parts are quarters; 4 parts that are not equal are not. Leave the ★★★ triangles until this is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>B: picks the square with 4 equal parts.</li><li>4: knows quarters are 4 equal parts.</li></ul>
+<h4>Show call</h4><p>Show the triangle cut by one line up and down and one line across: “Is it in quarters?” (No. The 4 parts are not equal.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The whole is split into 4 equal parts.” “This is a quarter because the parts are equal.” “This is not a quarter because the parts are not equal.”</p><h4>Support</h4><p>Paper circles and squares to fold; scissors.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    ell="Point to each picture as you read. Frames: “There are ___.” “___ is smaller.”",
+    tier2="Read every box aloud. Touch each counter once; trace each shape; find both numbers on a number track; count in 10s on a number track.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we count the parts.", steps=["Touch each part.", "Count: 1, 2, 3, 4.", "Write 4."], tools=[tool("rectangle")],
+        point="Lines split a whole into parts.", say="“How many parts?”", ell="Touch and count aloud together.",
+        tier2="Give a paper strip folded into 4.", watch="Counting the lines (3). Response: “Touch the parts, not the lines.”"),
+    _gd(intro="In this problem we check if the parts are equal.", steps=["Look at the 4 parts.", "Is one part bigger?", "Circle yes or no."], tools=[tool("square")],
+        point="Equal means the same size.", say="“Are the parts the same size?”", ell="Show “same size” with 2 level hands.",
+        tier2="Cut the parts out of paper and lay them on top of each other.", watch="Saying yes because there are 4 parts. Response: “Is one part bigger?”",
+        stuck="Gate: if equal parts is shaky, run the TA pre-teach (apple and doughnut) first."),
+    _gd(intro="In this problem we check if the circle is cut in half.", steps=["Count the parts: 2.", "Are they equal? Yes.", "Circle yes."], tools=[tool("circle")],
+        point="A half is 1 of 2 equal parts.", say="“2 equal parts: is it a half?”", ell="Frame: “It is cut in half.”",
+        tier2="Fold a paper circle once.", watch="Saying no. Response: “Fold it. Do the parts match?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, equal parts, quarter.",
+                       point="A quarter is 1 of 4 equal parts. Fold in half, then in half again: the 4 parts match, so each is a quarter.",
+                       ell="Pre-teach 3 words: whole, equal parts, quarter. Point to the whole orange, then to each quarter.",
+                       student="“The whole is split into 4 equal parts. There are 4 quarters in a whole.” Rehearse: choral, partner, on your own.",
+                       tier2="Model first: fold a paper square in half, then in half again. Open it: 4 equal parts.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we check if the orange is in quarters.", tools=[tool("circle")],
+        steps=["Point to the whole orange.", "Count the parts: 1, 2, 3, 4.", "Ask: “Are the parts equal?”", "Say: “Yes. 4 equal parts. Each part is a quarter.”"],
+        point="4 equal parts: each part is a quarter, because the parts are the same size.", say="“The whole is split into 4 equal parts.”",
+        student="“There are 4 quarters in a whole.”", ell="Say “quarter” and point to each part; students echo.",
+        tier2="Fold a paper circle in half, then in half again.", watch="Saying 2 quarters. Response: “Count the parts: 1, 2, 3, 4.”"),
+    _gd(intro="In this problem we check Tiny. Tiny says the cake is in quarters.", tools=[tool("circle")],
+        steps=["Count the parts: 4.", "Ask: “Are the parts equal?”", "No: one part is bigger.", "Say: “Not equal, so not quarters.”"],
+        point="4 parts is not enough: they must be equal to be quarters.", say="“Is one part bigger?”", student="“No. The parts are not equal.”",
+        ell="Teach “equal” (2 hands level) and “not equal” (hands at different heights).",
+        tier2="Cut a paper circle off-center into 4; the parts do not match.", watch="Saying yes because there are 4 parts. Response: “Are the 4 parts equal?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the squares in quarters.", tools=[tool("square")],
+        steps=["Count the parts in each square.", "Are they equal?", "Circle the squares with 4 equal parts."],
+        point="Quarters can be cut with a cross or corner to corner: both make 4 equal parts.", say="“How many parts? Are they equal?”",
+        student="“A and C show quarters.”", ell="Partners point and say “4 equal parts” or “not quarters”.", tier2="Fold paper squares both ways.",
+        watch="Circling B. Response: “Count the parts. 2 parts is a half.”"),
+    _gd(intro="In this problem we find the circle in quarters.", tools=[tool("circle")],
+        steps=["Circle A: 4 parts, are they equal?", "Circle B: 4 parts, are they equal?", "Circle C: how many parts?", "Circle B."],
+        point="Judge by equal parts, not by the direction of the lines.", say="“Are all 4 parts the same size?”", student="“B shows quarters because the parts are equal.”",
+        ell="Frame: “___ shows quarters.”", tier2="Look at one circle at a time; cover the others.",
+        watch="Circling A. Response: “Is one part of A bigger?”"),
+    _gd(intro="In this problem we check if one quarter is shaded.", tools=[tool("circle")],
+        steps=["Count the parts: 4.", "Are they equal? Yes.", "Count the shaded parts: 1.", "Circle yes."],
+        point="1 of 4 equal parts is one quarter.", say="“How many parts are shaded?”", student="“1 of 4 equal parts is shaded.”",
+        ell="Point: “shaded”, “white”.", tier2="Color 1 part of a folded paper circle.", watch="Circling no. Response: “4 equal parts. 1 is shaded. That is a quarter.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the cake cut into 4 equal parts.", tools=[tool("circle")],
+        steps=["1. Count the parts in each cake.", "2. Are they equal?", "3. Circle the cake with 4 equal parts."],
+        point="Equal parts are quarters.", tell="“Look for 4 parts that are the same size.”", ell="Frame: “A is cut into 4 equal parts.”",
+        tier2="Forced choice: point to A or B.", watch="Circling B. Response: “Is one part of B bigger?”"),
+    _gd(intro="In this problem we check Max. Max says 4 parts are quarters.", tools=[tool("rectangle")],
+        steps=["Count the parts: 4.", "Are they equal? No.", "So Max is not right.", "Circle no."],
+        tell="“Count the parts. Then check: are they equal?”", point="Quarters must be 4 EQUAL parts. Counting 4 is not enough.", say="“Are the 4 parts the same size?”",
+        student="“Max is not right. The parts are not equal.”", ell="Thumbs up for right, down for not right.", tier2="Cut a paper strip into 4 parts that are not equal.",
+        watch="Agreeing with Max. Response: “Is the thin part the same as the wide part?”"),
+    _gd(intro="In this problem we find the bar split into quarters.", tools=[tool("rectangle")],
+        steps=["1. Count the parts in each bar: 4.", "2. Are they equal?", "3. Circle the bar with 4 equal parts."],
+        point="Strips can be quarters too, if all 4 are the same size.", tell="“Both have 4 parts. Look at the sizes.”", ell="Point: “thin”, “wide”.",
+        tier2="Lay a paper strip folded into 4 on each bar.", watch="Circling A. Response: “Are the strips in A the same size?”"),
+    _gd(intro="In this problem we find one quarter shaded.", tools=[tool("circle")],
+        steps=["1. Count the equal parts.", "2. Count the shaded parts.", "3. 1 of 4 equal parts? Circle it."],
+        point="★★ One quarter is 1 of 4 equal parts. 2 of 4 is a half, not a quarter.", tell="“Check 2 things: 4 equal parts, and 1 shaded.”",
+        ell="Frame: “1 of 4 equal parts is shaded.”", tier2="Check one circle at a time.", watch="Circling B. Response: “How many parts are shaded in B?”"),
+    _gd(intro="In this problem we find one quarter shaded in squares.", tools=[tool("square")],
+        steps=["1. Count the parts in each square.", "2. Are they equal?", "3. Is 1 part shaded?", "4. Circle each one that shows a quarter."],
+        point="★★ Quarters can be triangles or strips, as long as the 4 parts are equal.", tell="“There can be more than 1 answer.”",
+        ell="Frame: “___ shows one quarter.”", tier2="Give paper squares to fold both ways.", watch="Circling C. Response: “Is the shaded strip in C the same size as the others?”"),
+    _gd(intro="In this problem we count the quarters in a whole.", tools=[tool("circle")],
+        steps=["1. Touch each part.", "2. Count: 1, 2, 3, 4.", "3. Write 4."],
+        point="★★ There are 4 quarters in a whole.", tell="“Count every part once.”", ell="Frame: “There are 4 quarters in a whole.”",
+        tier2="Fold and count paper quarters.", watch="Writing 2. Response: “Touch and count every part.”"),
+    _gd(intro="In this problem we check Tiny. Tiny says the triangle is not in quarters.", tools=[tool("triangle"), {"k": "patternblocks"}],
+        steps=["1. Count the small triangles: 4.", "2. Are they the same size? Yes.", "3. So they are quarters. Circle no."],
+        point="★★★ 4 equal small triangles are quarters, even if the middle one is upside down.", tell="“Look at all 4 small triangles.”",
+        ell="Frame: “Tiny is not right. The 4 parts are equal.”", tier2="Use 4 green triangle pattern blocks to cover a big triangle.",
+        watch="Agreeing with Tiny. Response: “Turn the middle one. Is it the same as the others?”", reveals="Sees equal parts in any position. Skip if overloaded."),
+    _gd(intro="In this problem we check if the triangle is in quarters.", tools=[tool("triangle")],
+        steps=["1. Count the parts: 4.", "2. Are they equal? No: the bottom parts are bigger.", "3. Circle false."],
+        point="★★★ 4 parts that are not equal are not quarters.", tell="“Compare the top parts and the bottom parts.”",
+        ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Cut a paper triangle the same way and compare.",
+        watch="Circling true. Response: “Is the top part the same size as the bottom part?”", reveals="Checks equal, not only 4. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we find the square split into quarters.", tools=[tool("square")],
+        steps=["Count the parts.", "Check: equal?", "Circle the square with 4 equal parts."],
+        point="Judge by 4 equal parts.", reveals="B. Judges by equal parts, not only by 4 parts.", ell="Read the task aloud once.",
+        tier2="Read aloud; no other help.", watch="Circling A. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we say how many equal parts make quarters.", tools=[tool("circle")],
+        steps=["Think: a quarter is 1 of how many equal parts?", "Circle 4."],
+        point="Quarters are 4 equal parts.", reveals="4. Students who circle 2 mix up half and quarter.", ell="Read the question aloud once.",
+        tier2="Read aloud; no other help.", watch="Circling 2. Note it for tomorrow."),
+]): p["guide"] = g
