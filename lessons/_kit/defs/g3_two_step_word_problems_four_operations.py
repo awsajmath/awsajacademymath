@@ -216,7 +216,8 @@ for p, g in zip(L["exit"], [
 # (27 books on 3 shelves); the money I Do with the letter n becomes We Do 3 (in place of Mona's pages, the same + then −
 # type as the bus You Do). You Do keeps one problem of each type: pens (as oranges), the bus and Yusuf (as Ali's We Do)
 # are left out so Extra Practice holds every other problem in 2 pages.
-_omar = L["ido"].pop(1)
+_omar = L["ido"].pop(2)
+del L["ido"][1]
 L["wedo"][2] = _omar
 for _i in (7, 4, 1):
     del L["youdo"][_i]

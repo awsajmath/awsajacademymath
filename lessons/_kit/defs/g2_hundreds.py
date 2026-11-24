@@ -38,7 +38,7 @@ L = dict(
         dict(prompt="What number is shown? Count in 100s.", svg=flats(5, s=9, per_row=3),
              work=eq("{B}"), a="500 (5 hundreds)",
              notes="DO: Touch each flat: '100, 200, 300, 400, 500.' SAY: 'Each flat is one hundred. 5 hundreds is 500.' Write 500 with 2 zeros: no tens, no ones."),
-        dict(prompt="How many tens are in 200?", svg=svg.side_by_side(flats(2, s=10), gap=10),
+        dict(wide=True, prompt="How many tens are in 200?", svg=svg.side_by_side(flats(2, s=10), gap=10),
              work=eqs("100 = {B} tens", "200 = {B} tens"), a="100 = 10 tens, 200 = 20 tens",
              notes="DO: Count the ten-columns in one flat: 10. SAY: '10 tens make 1 hundred.' Second flat: 10 more tens. SAY: '10 tens and 10 tens is 20 tens. There are 20 tens in 200.'"),
     ],

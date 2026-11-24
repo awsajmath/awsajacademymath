@@ -212,3 +212,9 @@ guides(L, "exit", [
         point="50 is 3 less than 53, so we take away 3 less: 9 − 3 = 6.", reveals="6. Shows: the subtraction direction.", ell="Read aloud.", tier2="Read aloud.",
         watch="Writing 12. Note it for tomorrow."),
 ])
+
+# Page cap (G1 5 pages, Extra Practice 2 pages, nothing left out): 28 − 6 = 25 − ___ is the same type as ★★ 56 − 9 = 50 − ___,
+# 12 + ___ = 10 + 5 the same as ★ 10 + 4 = 12 + ___, and the ★ part-whole 10 + 9 = 15 + ___ the same as We Do 1 and 2
+del L["youdo"][5]
+del L["youdo"][2]
+del L["youdo"][1]

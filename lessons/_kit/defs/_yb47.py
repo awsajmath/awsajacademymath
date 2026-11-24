@@ -18,8 +18,8 @@ GREY = "#8d98a4"
 
 
 def svgw(w, h, b, write=False):
-    out = svg._svg(round(w), round(h), b)
-    return W(out) if write else nc(out)
+    out = nc(svg._svg(round(w), round(h), b))
+    return W(out) if write else out
 
 
 def _box(cx, cy, w=64, h=46):
@@ -119,27 +119,27 @@ MONTHS = [("January", 31), ("February", 28), ("March", 31), ("April", 30), ("May
           ("August", 31), ("September", 30), ("October", 31), ("November", 30), ("December", 31)]
 
 
-def calendar(name, start, ndays, ring=(), cell=62, fs=24, shade_col=None):
+def calendar(name, start, ndays, ring=(), cell=92, ch=54, fs=28, shade_col=None):
     """a month calendar: 7 columns Sun to Sat; the 1st falls on column `start` (0 = Sunday). ring = dates circled;
-    shade_col = a weekday column shaded (to count Mondays)."""
+    shade_col = a weekday column shaded (to count Mondays). Cells are wider than tall so it reads big in a wide cell."""
     rows = (start + ndays + 6) // 7
-    b = (f'<rect x="4" y="4" width="{7 * cell}" height="46" fill="#2f6fd1" stroke="{INK}" stroke-width="2" data-cell="0"/>'
-         + T(4 + 3.5 * cell, 37, name, 30, fill="white"))
+    b = (f'<rect x="4" y="4" width="{7 * cell}" height="50" fill="#2f6fd1" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+         + T(4 + 3.5 * cell, 40, name, 34, fill="white"))
     for i, d in enumerate(DAYS):
         x = 4 + i * cell
-        b += (f'<rect x="{x}" y="50" width="{cell}" height="38" fill="#dfe9f7" stroke="{INK}" stroke-width="2" data-cell="0"/>'
-              + T(x + cell / 2, 77, d, fs - 2))
+        b += (f'<rect x="{x}" y="54" width="{cell}" height="42" fill="#dfe9f7" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+              + T(x + cell / 2, 84, d, fs))
     for r in range(rows):
         for c in range(7):
-            x, yy = 4 + c * cell, 88 + r * cell
+            x, yy = 4 + c * cell, 96 + r * ch
             fill = "#fff3c4" if shade_col == c else "white"
-            b += f'<rect x="{x}" y="{yy}" width="{cell}" height="{cell}" fill="{fill}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+            b += f'<rect x="{x}" y="{yy}" width="{cell}" height="{ch}" fill="{fill}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
             n = r * 7 + c - start + 1
             if 1 <= n <= ndays:
-                b += T(x + cell / 2, yy + cell / 2 + fs * .36, n, fs)
+                b += T(x + cell / 2, yy + ch / 2 + fs * .36, n, fs)
                 if n in ring:
-                    b += f'<circle cx="{x + cell / 2}" cy="{yy + cell / 2}" r="{cell * .4}" fill="none" stroke="{RED}" stroke-width="3.5"/>'
-    return svgw(8 + 7 * cell, 92 + rows * cell, b)
+                    b += f'<ellipse cx="{x + cell / 2}" cy="{yy + ch / 2}" rx="{cell * .34}" ry="{ch * .44}" fill="none" stroke="{RED}" stroke-width="3.5"/>'
+    return svgw(8 + 7 * cell, 100 + rows * ch, b)
 
 
 def months_chart(hide=(), cw=None, ch=70, fs=None, per=4):
@@ -246,7 +246,7 @@ def shapes_abc(kinds, s=110, gap=40):
 
 
 # ---------------------------------------------------------------- scales (number lines)
-def nline(lo, hi, n, labels="ends", arrows=(), boxes=(), w=520, fs=34, unit="", lab=None, write=None, hl=None):
+def nline(lo, hi, n, labels="ends", arrows=(), boxes=(), w=380, fs=34, unit="", lab=None, write=None, hl=None):
     """a measuring scale as a number line from lo to hi with n equal intervals.
     labels: 'ends' (lo and hi), 'all' (every mark), 'none', or a list of mark indexes to label.
     lab: a function value -> text (default: the number, then the unit).
@@ -273,7 +273,8 @@ def nline(lo, hi, n, labels="ends", arrows=(), boxes=(), w=520, fs=34, unit="", 
         b += f'<line x1="{x:.1f}" y1="{y - (20 if end else 14)}" x2="{x:.1f}" y2="{y + (20 if end else 14)}" stroke="{INK}" stroke-width="{3.4 if end else 2.4}"/>'
         v = lo + (hi - lo) * k / n
         if k in boxes:
-            b += f'<rect x="{x - 40:.1f}" y="{y + 24}" width="80" height="46" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+            bw = min(80, step * 0.92)
+            b += f'<rect x="{x - bw / 2:.1f}" y="{y + 24}" width="{bw:.1f}" height="46" fill="white" stroke="{INK}" stroke-width="2.4"/>'
         elif k in show:
             b += T(x, y + 30 + fs, lab(v), fs)
     for k in arrows:

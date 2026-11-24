@@ -6,7 +6,7 @@ whole as "?" above, the known amount under the numerator's parts (a brace), the 
 denominator to build the whole. Money is in riyals (QR)."""
 from defs._yb39 import (BOX, SFB, big, fr, vis, fbar, col, choices, mc, tf_rows, done, guide, C, Wb, BAR_T, FB_T, MC_T)
 
-FW = lambda d, k, known, parts=None, w=None: fbar(d, "?", parts=parts or [""] * d, shade=k, under=(0, k - 1, known), w=min(40 * d + 120, 320), h=80)
+FW = lambda d, k, known, parts=None, w=None: fbar(d, "?", parts=parts or [""] * d, shade=k, under=(0, k - 1, known), w=min(40 * d + 120, 320), h=80, fs=44)
 
 L = dict(
     id="G5_Fraction_of_an_amount_find_the_whole", warm_h=30, check_h=48,
@@ -36,9 +36,9 @@ L = dict(
         stem="If ___ is ___, then one part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Compare. Find the part. Then find the whole.", svg=col(fbar(3, 18, parts=["6", "", ""], shade=1, w=400), FW(3, 1, "18", parts=["18", "", ""], w=400), gap=16),
+        dict(wide=True, prompt="Compare. Find the part. Then find the whole.", svg=FW(3, 1, "18", parts=["18", "", ""]),
              work=fr(f"1/3 of 18 = {BOX}") + fr(f"1/3 of {BOX} = 18"), a="6 and 54",
-             notes="SAY: “Top bar: the whole is 18. One part is 18 ÷ 3 = 6.” “Bottom bar: the whole is ?. One part is 18.” “3 parts: 18 × 3 = 54.” ASK: “Which bar has the whole missing?”"),
+             notes="SAY: “First line: the whole is 18. One part is 18 ÷ 3 = 6.” “The bar: the whole is ?. One part is 18.” “3 parts: 18 × 3 = 54.” ASK: “Which line has the whole missing?”"),
         dict(prompt="1/6 of a number is 30. Find the number.", svg=FW(6, 1, "30", w=480), work=fr(f"The whole is {BOX}"), a="30 × 6 = 180",
              notes="SAY: “30 is one part, not the whole.” “6 equal parts: 30 × 6 = 180.” Check: 180 ÷ 6 = 30."),
         dict(prompt="2/5 of a number is 100. Find the number.", svg=FW(5, 2, "100", w=480), work=fr(f"One part is {BOX}") + fr(f"The whole is {BOX}"), a="100 ÷ 2 = 50. 50 × 5 = 250.",
@@ -109,10 +109,10 @@ for p, g in zip(L["prereq"], [
          tier2="Point to the shaded part, then the whole bar.", watch="Circling Yes. Response: “Is the bar full?”", tools=[FB_T(6, 1)]),
 ]): p["g"] = g
 for p, g in zip(L["ido"], [
-    dict(intro="In this problem we compare finding a part and finding the whole.", point="Top: the whole is known, find a part (÷). Bottom: a part is known, find the whole (×). They are inverses.",
-         steps=["Top: 18 ÷ 3 = 6.", "Bottom: one part is 18.", "3 parts: 18 × 3 = 54."],
-         say="“Which bar has the whole missing?”", student="“1/3 of 54 is 18.”",
-         ell="Point to the ? on the bottom bar.", tier2="Cover one bar at a time.", watch="Writing 6 for both. Response: “Where is the ? in each bar?”", tools=[BAR_T(18, 3, 6), BAR_T(54, 3, 18)]),
+    dict(intro="In this problem we compare finding a part and finding the whole.", point="First line: the whole is known, find a part (÷). Second line and the bar: a part is known, find the whole (×). They are inverses.",
+         steps=["First line: 18 ÷ 3 = 6.", "Second line: one part is 18.", "3 parts: 18 × 3 = 54."],
+         say="“Which line has the whole missing?”", student="“1/3 of 54 is 18.”",
+         ell="Point to the ? on the bottom bar.", tier2="Draw a bar for the first line too: 18 split into 3.", watch="Writing 6 for both. Response: “In the second line, 18 is one part.”", tools=[BAR_T(18, 3, 6), BAR_T(54, 3, 18)]),
     dict(intro="In this problem 1/6 of a number is 30.", point="30 is one of 6 equal parts, so the whole is 6 × 30 = 180.",
          steps=["30 is 1 part.", "The whole has 6 parts.", "30 × 6 = 180.", "Check: 180 ÷ 6 = 30."],
          say="“Is 30 the whole, or part of it?”", student="“If 1/6 is 30, the whole is 180.”",

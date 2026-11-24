@@ -77,7 +77,7 @@ L = dict(
         dict(stars=3, prompt="Is Amir correct? Circle Yes or No.",
              svg=svg.stack(svg.speech("Kim", "Half of my number is 6.", 230), svg.speech("Amir", "Kim's number is 3.", 200), gap=8),
              work=yes_no() + eq("Kim's number is {B}."), a="No. Amir halved 6. Double 6 = 12, so Kim's number is 12"),
-        dict(stars=3, prompt="Find the missing numbers.",
+        dict(stars=3, wide=True, prompt="Find the missing numbers.",
              work=eqs("Double {B} = 14", "Half of {B} = 5"), a="7 · 10"),
     ],
     exit=[

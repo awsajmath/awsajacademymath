@@ -294,12 +294,10 @@
   "checked": "2026-11-24 20:59"
  },
  "K_Count_from_50_to_100": {
-  "hash": "08128708917f5e788603c09bb05dccaf126d6a687a9e3f74cee272cf296b9529",
-  "pass": false,
-  "reasons": [
-   "layout: 7 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p1 Check B num-size: digits 5.4 mm tall beside 20.0 mm boxes (ratio 0.27, want 0.5 or more); p2 I Do 1 num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
-  ],
-  "checked": "2026-11-24 20:59"
+  "hash": "983f2cc1dee951c3c830a0c3481e3d2eddd93e1cf72251b610a0b83554326aac",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:02"
  },
  "PK_Even_and_odd_sharing": {
   "hash": "9982f50109d2a821b36b974a618a5c879e629f18401822780b7ec1d0827ae6b4",
@@ -624,12 +622,10 @@
   "checked": "2026-11-24 20:59"
  },
  "G1_Count_on_to_120": {
-  "hash": "71278fcbb14b435ea2f9ba01869c2dc92967ab8b451d58ae9aacac2422fa57a0",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Check B num-size: digits 4.8 mm tall beside 18.0 mm boxes (ratio 0.27, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 21:00"
+  "hash": "7fb704c57e00f75dcc83ded5d5609247fbe850c3bb14aecf1b4ee368be49585c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:04"
  },
  "PK_Describe_positions": {
   "hash": "db54459ca54448cc239abbfff95684a271e90fe1af358ff42ddb0d19257cd977",
@@ -1080,13 +1076,13 @@
   "checked": "2026-11-24 22:53"
  },
  "G3_Understand_improper_fractions": {
-  "hash": "20344e0f24c5356b39aa97ca62915f89c3255f6e27b26e7f84beb24b4203517d",
+  "hash": "5121f08b8d389473517de71c26dc04ebc931e165cfd3ddf568114ef4ba29e97d",
   "pass": false,
   "reasons": [
-   "fraction: 149 slash fraction(s) (slides: \"4/4\" in \"How many thirds in 1 whole? B 4/4 = ___ whole 4 4 = whole C Cou\"; slides: \"1/4\" in \"= whole C Count in quarters: 1/4, 2/4, ___, ___ 1 4 , 2 4 , 4\" ...)",
+   "fraction: 55 slash fraction(s) (slides: \"12/4\" in \"Write the improper fraction: 12/4. 4. Count the wholes: 12/4 =\"; slides: \"12/4\" in \"n: 12/4. 4. Count the wholes: 12/4 = 3 wholes. WATCH FOR: Saying\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:16"
+  "checked": "2026-11-24 23:04"
  },
  "PK_Subitise_1_2_and_3": {
   "hash": "b25c6f92f0e641f8c03bdc2801ccbbc94b3e297477d50a96658e90a8635ed109",
@@ -1119,10 +1115,12 @@
   "checked": "2026-11-24 21:18"
  },
  "K_Compare_numbers_to_20": {
-  "hash": "3816d3cf5ca579dc871926301bb806e9e0151e4f26ca4b10750ae3737651c087",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:47"
+  "hash": "c8b9e927e3f9365b9e4a6091ff454ed340e893b146bbb050ab629fa3e0d54dee",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 Extra You Do 8 space: picture uses 44% of the free height in its cell (30 of 68 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 23:01"
  },
  "PK_Create_own_maps_and_plans_from_story_situations": {
   "hash": "faab5f4f36aa2cb0d90307c34eb9ea016613dfb5ea981b175798e775b82a8707",
@@ -1746,28 +1744,30 @@
   "checked": "2026-11-24 22:18"
  },
  "K_1_more_1_less": {
-  "hash": "dbf9868d637a99996b023b9373f61510159d63b56f17d4a6cf13191791eaf455",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:47"
+  "hash": "5ea83ac34d334cea5a50623439fe215e7628792777640f7dfe43e4508a3c84c9",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Extra You Do 3 num-size: digits 7.7 mm tall beside 21.2 mm boxes (ratio 0.36, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:00"
  },
  "K_20_30_40_and_50": {
-  "hash": "662091406cadb3f90196a3ffa954b8d2ee47e9398e7a74a39d49233895d0730d",
+  "hash": "122b95489149d61a11c624b0a91e67d4d12759779230dc0eba790b3eca2b7795",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:47"
+  "checked": "2026-11-24 22:59"
  },
  "K_Count_from_20_to_50": {
-  "hash": "b055b2380079c020fa5f84ecdf565eb8b3837849d17340bf74e805693bfacb2e",
+  "hash": "e03896eb22f9601235a234afcdc0a1dd099d8746c6441ec814c039fa4e4c9ea2",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:49"
+  "checked": "2026-11-24 23:01"
  },
  "K_Order_numbers_to_20": {
-  "hash": "d30791695976b2d6e1faeeee9bc68c2f48e2a43923a605170c9a8c8f2d374aa8",
+  "hash": "d7caf81c42957242e59e98e309e516f72fafdaa759ba98b570940cf01bbaae7a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:49"
+  "checked": "2026-11-24 23:03"
  },
  "PK_Manipulate_shapes": {
   "hash": "52caa993e438eb109fe2d2ce1e930d5bebe79af7bc6f08bd76c8ece3804d9938",
@@ -1776,10 +1776,10 @@
   "checked": "2026-11-24 21:49"
  },
  "G1_Compare_objects": {
-  "hash": "12f3947d2768a1ec0cc69fb646cc13bbcc3ab5b671f180f02cdc054a3f79dd22",
+  "hash": "129f4cc8230a406d1f97c486d5818a06a1a0411b251f2325635d4e2f05a889c6",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:50"
+  "checked": "2026-11-24 23:04"
  },
  "K_Groups_of_tens_and_ones": {
   "hash": "c06a1aaad74fe5ac3350a4d2e5a00bd7f3b67686cd6d52f978847abc81c7b00c",

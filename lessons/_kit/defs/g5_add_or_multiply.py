@@ -42,7 +42,7 @@ L = dict(
              notes="SAY: “The B bar is the A bar and 6 more.” “2 + 6 = 8. The inverse: 8 − 6 = 2.” “8 is 6 more than 2. 2 is 6 less than 8.”"),
         dict(wide=True, prompt="Link 2 and 8 by multiplying.", svg=row(arrows2(2, 8, "× 4", "÷ 4"), cbars(2, 8, k=4), gap=40), work=fr(f"8 is {BOX} times the size of 2."), a="4",
              notes="SAY: “The B bar is 4 copies of the A bar.” “2 × 4 = 8. The inverse: 8 ÷ 4 = 2.” “8 is 4 times the size of 2. 2 is a quarter the size of 8.”"),
-        dict(prompt="What comes next? Find 2 answers.", svg=seqrow([3, 6, None]), work=fr(f"Add 3: {BOX}") + fr(f"Multiply by 2: {BOX}"), a="9 (+ 3) or 12 (× 2)",
+        dict(wide=True, prompt="What comes next? Find 2 answers.", svg=seqrow([3, 6, None]), work=fr(f"Add 3: {BOX}") + fr(f"Multiply by 2: {BOX}"), a="9 (+ 3) or 12 (× 2)",
              notes="ASK: “3 to 6: what is the step?” (+ 3, or × 2.) SAY: “Both are true for 3 and 6. Adding gives 9. Multiplying gives 12.” “2 numbers are not enough to know the rule.”"),
     ],
     wedo=[
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Link 5 and 15 by adding. Fill the boxes.", svg=arrows2(5, 15, None, None), work="", a="+ 10 and − 10"),
         dict(stars=1, prompt="Link 5 and 15 by multiplying. Fill the boxes.", svg=arrows2(5, 15, None, None), work="", a="× 3 and ÷ 3"),
         dict(stars=1, prompt="Complete.", svg=cbars(3, 12, k=4), work=fr(f"B is {BOX} times the size of A."), a="4"),
-        dict(stars=2, prompt="Continue 5, 10 in 2 ways.", work=fr(f"Add 5: 5, 10, {BOX}, {BOX}") + fr(f"Multiply by 2: 5, 10, {BOX}, {BOX}"), a="15, 20 and 20, 40"),
+        dict(stars=2, prompt="Continue 5, 10 in 2 ways.", work=big(f"+ 5: 5, 10, {BOX}, {BOX}") + big(f"× 2: 5, 10, {BOX}, {BOX}"), a="15, 20 and 20, 40"),
         dict(stars=2, wide=True, prompt="Complete the double number line.", svg=dnl2([0, 3, 6, 9, 12], [0, 12, None, None, None], kdown="× 4"), work="", a="24, 36, 48"),
         dict(stars=2, prompt="Which is true for 6 and 24? Circle.",
              work=mc(["24 is 4 times the size of 6", "24 is 4 more than 6", "6 is 18 times the size of 24", "24 is 6 times the size of 6"]), a="a)"),

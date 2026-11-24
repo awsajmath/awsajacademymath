@@ -22,8 +22,8 @@ L = dict(
     warm_domains=["Multiplication facts", "Money", "Fractions", "Place value"],
     prereq=[
         dict(q=f'<p class="big">355 + 137 = {SBOX}</p>', a="492", slide="355 + 137 = ___", calc=False),
-        dict(q='Complete.' + fr("25 ones = {S} tens {S} ones"), a="2 tens 5 ones", slide="25 ones = ___ tens ___ ones"),
-        dict(q='Complete.' + fr("10 hundreds = {S} thousand"), a="1", slide="10 hundreds = ___ thousand"),
+        dict(q='How many tens are in 25 ones?' + fr("{S} tens"), a="2 (and 5 ones)", slide="How many tens are in 25 ones?"),
+        dict(q='How many hundreds make 1 thousand?' + fr("{S} hundreds"), a="10", slide="How many hundreds make 1 thousand?"),
     ],
     intro=dict(
         vocab=[("column method", "line up the digits and add each column"), ("exchange", "swap 10 of one place for 1 of the next place"),
@@ -84,7 +84,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Place value counters on a Th H T O chart beside the column method.</p>
 <h4>Avoid</h4><p>More than one exchange (next lesson). “Carry the 1” with no meaning: say “exchange 10 ones for 1 ten”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiplication facts (fluency), money (last term), fractions (last week), place value (last month).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>3-digit add with one exchange: 355 + 137 = 492.</li><li>25 ones = 2 tens 5 ones.</li><li>10 hundreds = 1 thousand.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>3-digit add with one exchange: 355 + 137 = 492.</li><li>25 ones has 2 tens.</li><li>10 hundreds make 1 thousand.</li></ul>
 <div class="dnm"><b>Gate:</b> if exchanging 10 ones for 1 ten in a 3-digit sum is not secure, run 355 + 137 with counters on the chart before any 4-digit work.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column method</b> = line up the digits and add each column</li><li><b>exchange</b> = swap 10 of one place for 1 of the next place</li><li><b>place value</b> = what a digit is worth</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first?”</li><li>“Can 12 ones stay in the ones column?”</li><li>“Where does the exchanged 1 go?”</li></ul>
@@ -116,12 +116,12 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add two 3-digit numbers.", steps=["Ones: 5 + 7 = 12. Exchange: write 2, small 1.", "Tens: 5 + 3 + 1 = 9.", "Hundreds: 3 + 1 = 4.", "Write 492."], tools=[C(355, 137)],
         point="The same exchange works for any place.", ell="Frame: “I have 12 ones, so I exchange.”", tier2="Counters on an H T O chart.",
         watch="Writing 4812. Response: “A column holds one digit.”", stuck="Gate: if this is not secure, practice it with counters first."),
-    _gd(intro="In this problem we exchange ones for tens.", steps=["10 ones make 1 ten.", "25 ones: 2 groups of 10 and 5 left.", "Write 2 tens 5 ones."], tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 25}],
+    _gd(intro="In this problem we find the tens in 25 ones.", steps=["10 ones make 1 ten.", "25 ones: 2 groups of 10 and 5 left.", "Write 2."], tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 25}],
         point="25 ones and 2 tens 5 ones are the same amount.", ell="Frame: “25 ones is ___ tens and ___ ones.”", tier2="25 cubes: make towers of 10.",
         watch="Writing 25 tens. Response: “How many groups of 10?”"),
-    _gd(intro="In this problem we exchange hundreds for a thousand.", steps=["10 hundreds make 1 thousand.", "Write 1."], tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}],
+    _gd(intro="In this problem we find the hundreds in a thousand.", steps=["Count in hundreds to 1,000.", "That is 10 hundreds.", "Write 10."], tools=[{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 1000}],
         point="Ten of one place is 1 of the next place, every time.", ell="Frame: “10 hundreds is 1 thousand.”", tier2="10 hundred counters on the chart.",
-        watch="Writing 10. Response: “10 hundreds: how many thousands?”"),
+        watch="Writing 1. Response: “Count the hundreds to 1,000.”"),
 ]): p["guide"] = g
 
 for p, g in zip(L["ido"], [

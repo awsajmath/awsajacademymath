@@ -35,10 +35,10 @@ L = dict(
     ccss="K.OA.A.1, 3.OA.A.1 (readiness)",
     wrm="WRM Year 1 · Summer Block 1 · Step 5",
     prereq=[
+        dict(q=wq("Circle the group that is not the same.", P([3, 3, 2], s=30)), a="the plate with 2",
+             slide="Which group is not the same as the others?"),
         dict(q=wq("Count in 2s.", trk([2, 4, 6, None], cell=64, h=60, fs=30)), a="8", slide="Count in 2s: 2, 4, 6, ___"),
         dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
-        dict(q=wq("Are the groups equal?", P([3, 3, 2], s=30)) + fr(pick("Yes", "No")), a="No",
-             slide="Are the groups equal? Yes or no?"),
     ],
     intro=dict(
         vocab=[("equal groups", "the same number in each group"), ("altogether", "all of them"), ("number sentence", "the math we write")],
@@ -125,14 +125,14 @@ NL = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step}
 HS = lambda m: {"k": "hundred", "multiples": m}
 attach(L, {
     "prereq": [
+        N("In this problem we check the groups.", "Equal means the same number in each group. One plate has 2, so not equal.",
+          ["Count each plate: 3, 3, 2.", "The last plate has 2.", "Circle it."], "Frame: “The groups are not equal.”",
+          "Put real counters on 3 plates.", "Circling a plate of 3. Response: “Count each plate.”", tools=[EG(3, 3)]),
         N("In this problem we count in 2s.", "Counting in 2s helps us add groups of 2.", ["Say 2, 4, 6.", "Say the next number.", "Write 8."],
           "Choral count, whisper the odd numbers.", "Use a hundred square with the 2s shaded.", "Writing 7. Response: “Jump 2: 6, 7, 8.”",
           stuck="Gate: if counting in 2s and 5s is not secure, count real pairs of shoes first.", tools=[HS(2)]),
         N("In this problem we count in 5s.", "Counting in 5s helps us add groups of 5.", ["Say 5, 10, 15.", "Say the next number.", "Write 20."],
           "Choral count with a hand of 5 each time.", "Point to the 5s on a hundred square.", "Writing 16. Response: “Jump 5.”", tools=[HS(5)]),
-        N("In this problem we check the groups.", "Equal means the same number in each group. One plate has 2, so not equal.",
-          ["Count each plate: 3, 3, 2.", "Not the same.", "Circle No."], "Frame: “The groups are not equal.”",
-          "Put real counters on 3 plates.", "Circling Yes. Response: “Count each plate.”", tools=[EG(3, 3)]),
     ],
     "ido": [
         N("In this problem we name the groups and add them.", "3 equal groups of 2. One 2 for each plate: 2 + 2 + 2 = 6.",
