@@ -422,3 +422,24 @@ def turn_sym(quarters, cw=True, r=60, fs=22, label=True):
 
 def row(*pics, gap=40):
     return nc(svg.side_by_side(*pics, gap=gap)) if len(pics) == 2 else nc(lettered(list(pics), letters=[""] * len(pics), gap=gap, fs=2))
+
+
+_UQ = [0]
+
+
+def uniq(s):
+    """make a picture's size unique (1 px wider each time), so the sheet does not shrink repeated pictures on one page
+    to the size of the smallest copy: each one fills its own cell."""
+    import re
+    _UQ[0] += 1
+    k = _UQ[0]
+    m = re.search(r'width="([\d.]+)" height="([\d.]+)" viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', s)
+    if m:
+        w, h, x, y, vw, vh = (float(v) for v in m.groups())
+        return s.replace(m.group(0), f'width="{w + k:.1f}" height="{h}" viewBox="{x - k / 2:.1f} {y} {vw + k:.1f} {vh}"', 1)
+    m = re.search(r'viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', s)
+    if m:
+        x, y, vw, vh = (float(v) for v in m.groups())
+        s = s.replace(m.group(0), f'viewBox="{x - k / 2:.1f} {y} {vw + k:.1f} {vh}"', 1)
+        s = re.sub(r'width="([\d.]+)"', lambda mm: f'width="{float(mm.group(1)) + k:.1f}"', s, count=1)
+    return s
