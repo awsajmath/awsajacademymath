@@ -81,6 +81,16 @@
    "ccss": "4.NF.A.1"
   },
   {
+   "id": "G5_1_step_function_machines",
+   "grade": "G5",
+   "title": "1-step function machines",
+   "path": "lessons/g5-1-step-function-machines/",
+   "sheet": "lessons/g5-1-step-function-machines/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 1",
+   "ccss": "5.OA.A.2"
+  },
+  {
    "id": "G5_Form_expressions",
    "grade": "G5",
    "title": "Form expressions",
