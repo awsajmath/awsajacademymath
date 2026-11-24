@@ -691,6 +691,16 @@
    "ccss": "5.OA.A.1"
   },
   {
+   "id": "G5_Primes_to_100",
+   "grade": "G5",
+   "title": "Primes to 100",
+   "path": "lessons/g5-primes-to-100/",
+   "sheet": "lessons/g5-primes-to-100/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 5",
+   "ccss": "4.OA.B.4"
+  },
+  {
    "id": "G5_Solve_multi_step_problems",
    "grade": "G5",
    "title": "Solve multi-step problems",
