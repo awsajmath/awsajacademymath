@@ -832,7 +832,7 @@
    "path": "lessons/g2-use-arrays/",
    "sheet": "lessons/g2-use-arrays/sheet.pdf",
    "extra": "lessons/g2-use-arrays/extra.pdf",
-   "slides": 19,
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 2",
    "ccss": "2.OA.C.4"
   },
@@ -2362,7 +2362,7 @@
    "path": "lessons/k-groups-of-tens-and-ones/",
    "sheet": "lessons/k-groups-of-tens-and-ones/sheet.pdf",
    "extra": "lessons/k-groups-of-tens-and-ones/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 4",
    "ccss": "K.NBT.A.1, 1.NBT.B.2"
   },
@@ -2436,7 +2436,7 @@
    "path": "lessons/k-recognise-notes-us-dollars-cents/",
    "sheet": "lessons/k-recognise-notes-us-dollars-cents/sheet.pdf",
    "extra": "lessons/k-recognise-notes-us-dollars-cents/extra.pdf",
-   "slides": 24,
+   "slides": 23,
    "wrm": "WRM Year 1 · Summer Block 5 · Step 3",
    "ccss": "2.MD.C.8 (readiness)"
   },
@@ -2480,7 +2480,7 @@
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
    "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },

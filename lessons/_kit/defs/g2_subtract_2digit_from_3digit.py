@@ -35,7 +35,7 @@ L = dict(
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
         dict(q=f'Count back in tens. 150, 140, 130, {SBOX}', a="120", slide="Count back in tens: 150, 140, 130, ___"),
-        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___", calc=True),
+        dict(q=f'<p class="big">372 − 145 = {SBOX}</p>', a="227", slide="372 − 145 = ___"),
     ],
     intro=dict(
         vocab=[("line up", "ones under ones, tens under tens"), ("exchange", "swap 1 ten for 10 ones"), ("no tens", "a 0 in the tens column")],
@@ -44,10 +44,10 @@ L = dict(
         stem="There are no tens, so I exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
     ),
     ido=[
-        dict(prompt="Work out 351 − 26. Make only 351.", svg=side(pvc([(3, 4, 11)], ghost={0: (0, 1, 0)}, ring=[(0, 2)]), colm("351", "26", "−", exch={1: "4"}, gets={2})),
+        dict(prompt="Work out 351 − 26. Line up the digits.", svg=colm("351", "26", "−", exch={1: "4"}, gets={2}),
              work=eqn("351 − 26 = {B}"), a="Ones: 1 − 6, exchange: 11 − 6 = 5 · Tens: 4 − 2 = 2 · Hundreds: 3 · 325",
              notes="SAY: '26 has 2 tens and 6 ones. It goes under the tens and ones.' 'Ones: 1 − 6? Not enough. Exchange 1 ten for 10 ones.' Cross out 5, write 4, small 1 by the ones. '11 − 6 = 5. 4 − 2 = 2. 3 hundreds: nothing to take. 325.' ASK: 'Why do we still write the 3?'"),
-        dict(prompt="Work out 201 − 37. There are no tens!", svg=side(pvc([(1, 9, 11)], ghost={0: (1, 1, 0)}, ring=[(0, 2)]), colm("201", "37", "−", exch={0: "1", 1: "9"}, gets={2})),
+        dict(prompt="Work out 201 − 37. There are no tens!", svg=colm("201", "37", "−", exch={0: "1", 1: "9"}, gets={2}),
              work=eqn("201 − 37 = {B}"), a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 1 hundred, 9 tens, 11 ones · 11 − 7 = 4 · 9 − 3 = 6 · 1 · 164",
              notes="SAY: 'Ones: 1 − 7? Not enough. Can I exchange a ten? There are no tens!' 'First exchange 1 hundred for 10 tens. Now 1 hundred, 10 tens.' 'Then exchange 1 ten for 10 ones: 9 tens, 11 ones.' '11 − 7 = 4. 9 − 3 = 6. 1. 164.' ASK: 'Why is the 0 now a 9?'"),
         dict(prompt="Tiny says 526 − 31 = 216. Is Tiny right?", svg=colm("526", "31 ", "−", ans="216"),
@@ -60,10 +60,10 @@ L = dict(
              work=eqn("253 − 27 = {B}"), a="3 − 7: exchange, 4 tens 13 ones · 13 − 7 = 6 · 4 − 2 = 2 · 2 · 226",
              notes="Partners: A lines up 27 and checks each column, B moves the base 10. Swap a rod for 10 cubes. 13 − 7 = 6, 4 − 2 = 2, 2 hundreds: 226. Both say the stem."),
         dict(prompt="Layla has 180 stickers. Saad has 72 stickers. How many more stickers does Layla have?",
-             svg=side(cmp("Saad", 72, "Layla", 180, diff="?", W=300, lw=86), colm("180", "72", "−")),
+             svg=colm("180", "72", "−"),
              work=eqn("180 − 72 = {B}"), a="0 − 2: exchange, 7 tens 10 ones · 10 − 2 = 8 · 7 − 7 = 0 · 1 · 108",
              notes="ASK: 'How many more: add or subtract?' (subtract: find the difference). '0 − 2? Exchange a ten: 7 tens, 10 ones. 10 − 2 = 8. 7 − 7 = 0: write 0. 1 hundred.' 108. Watch for 18 (no 0 tens)."),
-        dict(prompt="Use place value counters. Work out 400 − 26.", svg=side(pvc([(4, 0, 0)], write=True), colm("400", "26", "−")),
+        dict(prompt="Work out 400 − 26. There are no tens and no ones.", svg=colm("400", "26", "−"),
              work=eqn("400 − 26 = {B}"), a="Exchange 1 hundred for 10 tens, then 1 ten for 10 ones: 3 hundreds, 9 tens, 10 ones · 10 − 6 = 4 · 9 − 2 = 7 · 3 · 374",
              notes="Choral: 'Ones: 0 − 6? No ones. Tens? No tens. Exchange a hundred first.' '3 hundreds, 10 tens. Exchange a ten: 9 tens, 10 ones.' 10 − 6 = 4, 9 − 2 = 7, 3: 374."),
         dict(prompt="True or false? Circle one. Check in the columns.", svg=colm("531", "42", "−"),
@@ -72,7 +72,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column subtraction.", svg=colm("426", "82", "−"), work="", a="6 − 2 = 4 · 12 − 8 = 4 · 3 · 344"),
-        dict(stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=side(pvc([(2, 6, 5)], write=True), colm("265", "38", "−")),
+        dict(stars=1, prompt="Use the place value chart. Work out 265 − 38.", svg=pvc([(2, 6, 5)], write=True),
              work=eqn("265 − 38 = {B}"), a="5 tens 15 ones · 227"),
         dict(stars=1, prompt="Work out. Use the column method.", work=eqn("538 − 75 = {B}"), a="463", calc=True),
         dict(stars=2, prompt="A rope is 212 cm long. 42 cm is cut off. How long is the rope now?",
