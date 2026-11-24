@@ -12,6 +12,7 @@ played on the site with one shared player.
 
 ## Player
 Slides: arrow keys, pen (P), highlighter (H), eraser (E), undo, the lesson's own maths tools and the tool library (🧰 More), 👁 Answer, 📝 teacher notes (N).
+On answer slides (warm-up, check and You Do answers) each answer appears one at a time: press → or ▶, or click a question to show just its answer. Going back shows them all.
 📄 Sheet (S): the student sheet page by page, to write on with the same pens; 🖨 Print saves a marked copy as a PDF.
 📘 Guide (G): a sidebar with Guide D notes for this problem, this part of the lesson, or the whole guide.
 💬 Feedback (K): a note on the exact slide or sheet page, sent to the tracker (see `_kit/TRACKER_FEEDBACK.md`).

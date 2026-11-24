@@ -76,8 +76,14 @@
   window.addEventListener('resize', fit); fit();
 
   function secOf(i) { return (slides[i] && slides[i].dataset.sec) || ''; }
+  // answer slides: answers appear one at a time (next / → / click on a question); going back shows them all
+  const STEP_SEL = '.aval, .ylist.ans .a';
+  function steps() { return [...slides[cur].querySelectorAll(STEP_SEL)]; }
+  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) h.classList.remove('stephide'); return !!h; }
   function show(i) {
+    const back = i < cur;
     cur = Math.max(0, Math.min(slides.length - 1, i));
+    steps().forEach(x => x.classList.toggle('stephide', !back));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
@@ -139,7 +145,12 @@
     strokes[cur] = []; pieces[cur] = []; redraw(); renderPieces(); store('ink', strokes); store('pieces', pieces);
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : show(cur - 1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : show(cur + 1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : (revealNext() || show(cur + 1));
+  // click a question on an answer slide to show just its answer
+  slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
+    const box = a.closest('.acell, .ccell, li') || a;
+    box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
+  }));
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
     a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';

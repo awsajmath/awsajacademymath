@@ -162,3 +162,6 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 body.guideopen #wrap{right:min(450px,42vw)}
 body.guideopen.sheetmode #sheet{right:min(450px,42vw)}
 #bar{scrollbar-width:thin}
+
+.stephide{visibility:hidden}
+.acell,.ccell,.ylist.ans li{cursor:pointer}
