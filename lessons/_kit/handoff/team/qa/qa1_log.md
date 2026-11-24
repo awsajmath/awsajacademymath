@@ -983,3 +983,8 @@ COUNTS reviewed=20 found=71 fixed=59 by type: math=0, picture-mismatch=1, count-
 ### Lead follow-up (qa1)
 - [spelling-style] G2_Measure_in_centimetres_and_millimetres, G2_Measure_in_metres_and_centimetres, G2_Measure_in_millimetres, G2_Metres_centimetres_and_millimetres: UK titles failed check_layout -> US titles (centimeters, meters, millimeters) with slugs kept (as G2 compare units). 0 FAIL.
 - [layout-fill] G2_Hundreds You Do 7, G2_Measure_in_centimetres_and_millimetres Extra ★★★: false "space" FAIL on multi-step cells (picture judged against the whole cell width) -> check_layout.py space rule uses the .mleft column width. 0 FAIL.
+
+---
+## Final verification (all 157, after every fix, 24 Nov)
+- audit.py: "problems missing something: 0"
+- check_layout.py: 157 sheets: 5 PASS, 152 WARN only, 0 FAIL
