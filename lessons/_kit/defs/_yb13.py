@@ -294,3 +294,19 @@ def given(items, fs=40, gap=18):
              f'<tspan fill="{XC}">{x}</tspan>, <tspan fill="{YC}">{y}</tspan>)</text>')
         rows.append(svg._svg(round((len(str(lab)) + len(str(x)) + len(str(y)) + 6) * fs * 0.56), round(fs * 1.3), b))
     return vstack(*rows, gap=gap, center=False)
+
+
+def workgrid(cols=7, rows=5, sq=40):
+    """an empty box of grid paper to work a word problem out in (beside the answer)."""
+    W, H = cols * sq, rows * sq
+    b = f'<rect x="2" y="2" width="{W}" height="{H}" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+    for i in range(1, cols):
+        b += f'<line x1="{2+i*sq}" y1="2" x2="{2+i*sq}" y2="{2+H}" stroke="#9fc3e6" stroke-width="1.4"/>'
+    for j in range(1, rows):
+        b += f'<line x1="2" y1="{2+j*sq}" x2="{2+W}" y2="{2+j*sq}" stroke="#9fc3e6" stroke-width="1.4"/>'
+    return WR(svg._svg(W + 4, H + 4, b))
+
+
+def wordwork(answer=("QR", None), cols=7, rows=5):
+    """a word problem's work area: grid paper on the left, the answer line on the right (a separate empty box)."""
+    return f'<div class="vis">{hstack(workgrid(cols, rows), wline(list(answer), fs=36, bh=70), gap=24)}</div>'
