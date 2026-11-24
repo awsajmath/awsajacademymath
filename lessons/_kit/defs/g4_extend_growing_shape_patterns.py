@@ -202,3 +202,54 @@ for p, g in zip(L["exit"], [
         tier2="Allow a number line.", watch="Writing 13 (3 + 10). Response: “Fill the table step by step.”",
         reveals="Extends the table: 11."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, tf_rows, mc
+
+RT = lambda rule, ins=(1, 2, 3, 4), outs=None: dict(k="ruletable", rule=rule, inputs=list(ins), **({"outputs": outs} if outs else {}))
+GR = {"k": "grid", "cols": 16, "rows": 10}
+swap(L, "youdo", 1, dict(stars=1, prompt="Each step adds 2 squares. Circle True or False.", svg=SR("rect2", 3, s=20, draw_next=False),
+                          work=tf_rows("Step 4 has 8 squares.", "Step 5 has 11 squares.", "Every step has an even number."),
+                          a="True. False (step 5 has 10). True.", wide=True),
+     intro="In this problem we check 3 sentences about the pattern.", point="★ 2, 4, 6, then 8, 10: adding 2 to an even number gives an even number.",
+     steps="1. Count steps 1, 2, 3: 2, 4, 6. 2. Add 2 to find steps 4 and 5. 3. Check each sentence. 4. Circle True or False.",
+     tell="“Find steps 4 and 5 first. Then read each sentence.”", ell="Teach True = right, False = not right. Read each sentence aloud.",
+     tier2="Build steps 4 and 5 with cubes (2 rows).", watch="Calling 11 true. Response: “Add 2 to step 4: 8 + 2 = 10.”",
+     tools=[RT("× 2", (1, 2, 3, 4, 5)), GR])
+swap(L, "youdo", 4, dict(stars=2, prompt="Step 1 has 4 squares. Each step adds 3 squares. How many squares in step 4? Circle.",
+                          svg=step_table([4, None, None, None], cw=60), work=mc(["10", "13", "16", "7"]), a="b) 13 (4, 7, 10, 13)"),
+     intro="In this problem we choose the number of squares in step 4.", point="★★ Add 3 each step: 4, 7, 10, 13.",
+     steps="1. Write 4 under step 1. 2. Add 3: 7. 3. Add 3: 10. 4. Add 3: 13. 5. Circle b.",
+     tell="“Fill the table first. Then circle.”", ell="Frame: “Each step adds 3. Step 4 has ___ squares.”",
+     tier2="Number line: start at 4, jump 3 three times.", watch="Circling 16 (4 × 4) or 10 (stopped at step 3). Response: “Count the jumps: step 1 to step 4 is 3 jumps.”",
+     tools=[RT("× 3 + 1"), {"k": "numberline", "from": 0, "to": 16, "jumps": [[4, 7, "+ 3"], [7, 10, "+ 3"], [10, 13, "+ 3"]]}])
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("9 × 6 ="), "54", "9 × 6 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("34 × 20 ="), "680", "34 × 20 = ___", "Multiply", "last week", calc=True),
+        Wm(f'Circle the smaller fraction.{mc(["2/3", "2/9"])}', "2/9", "Which is smaller: 2/3 or 2/9?", "Fractions", "last month"),
+        Wm(f'Write in digits: forty thousand, seventy-five.{fr("{B}")}', "40,075", "Write in digits: forty thousand, seventy-five.", "Place value", "last term"),
+    ],
+    student_intro="In this lesson we will find what is added each step. We use it to draw and count the next steps.",
+    warm_tier2="Multiplication chart for boxes 1 and 2; fraction strips for box 3; place value chart for box 4.",
+    intros=dict(
+        prereq=["In this problem we count the squares.", "In this problem we find the next number.", "In this problem we find the next shape."],
+        ido=["In this problem we draw step 4 of the L pattern.", "In this problem we find where the new squares go.", "In this problem we find step 4 of the plus pattern."],
+        wedo=["In this problem we draw step 4 and complete the table.", "In this problem we find how many are added each step.",
+              "In this problem we complete the table for the plus pattern.", "In this problem we check Tiny's idea about step 10."],
+        youdo=["In this problem we draw step 4 and count.", "", "In this problem we complete the table.", "In this problem we complete the table.",
+               "", "In this problem we find step 4 of the T pattern.", "In this problem we find which step has 15 squares.",
+               "In this problem we find step 5 of the staircase."],
+        exit=["In this problem we draw step 4 and count.", "In this problem we find step 5 from the rule."]),
+    tools=dict(
+        prereq=[[GR], [{"k": "numberline", "from": 0, "to": 12, "jumps": [[5, 7, "+ 2"], [7, 9, "+ 2"], [9, 11, "+ 2"]]}],
+                [{"k": "patternmaker", "pattern": "AB", "repeats": 2, "blanks": 1}]],
+        ido=[[RT("× 2 + 1"), GR], [RT("× 2", (1, 2, 3, 4, 5)), GR], [RT("× 4 + 1"), GR]],
+        wedo=[[RT("+ 1"), GR], [GR], [RT("× 4 + 1", (1, 2, 3, 4, 5))], [RT("× 2", (1, 2, 3, 10))]],
+        youdo=[[RT("× 2 - 1"), GR], None, [RT("× 4"), GR], [RT("× 3", (1, 2, 3, 4, 5)), GR], None, [RT("× 3 + 1"), GR],
+               [RT("× 2 + 1", (1, 2, 3, 4, 5, 6, 7))], [GR]],
+        exit=[[RT("× 3 - 1"), GR], [RT("× 2 + 1", (1, 2, 3, 4, 5))]]))
+from defs._yb28 import fillpics
+fillpics(L)

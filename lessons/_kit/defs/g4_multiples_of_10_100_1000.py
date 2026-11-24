@@ -7,7 +7,7 @@ from defs._g4_problems import S
 from defs._w09_g3g4 import chain, caption, row, col
 from defs._w10_g2g3 import match
 
-C = lambda *a, **k: chain(*a, **k)
+C = lambda it, ops, **k: chain(it, ops, **{**dict(gap=66, minw=78, fs=30, bh=60), **k})  # compact: scales up in a half cell
 T = lambda t: caption(t, fs=26, color="#222")
 
 L = dict(
@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<p class="big">24 × 10 = {SBOX}</p>', a="240", slide="24 × 10 = ___"),
-        dict(q=f'<p class="big">3,600 ÷ 10 = {SBOX}</p>', a="360", slide="3,600 ÷ 10 = ___"),
+        dict(q=f'<p class="big">480 ÷ 10 = {SBOX}</p>', a="48", slide="480 ÷ 10 = ___"),
         dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
     ],
     intro=dict(
@@ -68,7 +68,7 @@ L = dict(
              work=f'<p class="frame">To multiply by 50, multiply by 5, then by {BOX}.</p><p class="frame">To multiply by 200, multiply by {BOX}, then by {BOX}.</p><p class="frame">To multiply by 7,000, multiply by 7, then by {BOX}.</p>', a="10 · 2 and 100 · 1,000"),
         dict(stars=1, prompt="7 × 500", svg=C(["7", None, None], ["× 5", "× 100"]), a="35, then 3,500"),
         dict(stars=2, prompt="Show the steps.", svg=col(T("6,000 × 8"), C(["6,000", None], ["× 8"]), T("300 × 90"), C(["300", None, None], ["× 9", "× 10"]), gap=8), a="6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000"),
-        dict(stars=2, prompt="42 × 3 = 126. Use it.", work=S("42 × 30 = □", "42 × 300 = □", "420 × 3 = □"), a="1,260 · 12,600 · 1,260"),
+        dict(stars=2, prompt="Use 42 × 3 = 126. Complete.", work=S("42 × 30 = □", "42 × 300 = □", "420 × 3 = □"), a="1,260 · 12,600 · 1,260"),
         dict(stars=2, prompt="4,200 ÷ 200", svg=C(["4,200", None, None], ["÷ 100", "÷ 2"]), a="42, then 21"),
         dict(stars=3, prompt="Find the missing numbers.", work=S("300 × □ = 9,000", "□ × 90 = 27,000"), a="30 · 300"),
         dict(stars=3, prompt="Match each calculation to its answer.", svg=match(["8 × 40", "3,200 ÷ 80", "4 × 800", "32,000 ÷ 40"], [T("3,200"), T("320"), T("40"), T("800")], lw=170, gap=60, fs=24),
@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Key model</h4><p>A two-step arrow chain with the split written on the arrows.</p>
 <h4>Avoid</h4><p>Long multiplication or long division (later). “Add a zero” as a rule.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, shapes, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>× 10: 24 × 10 = 240.</li><li>÷ 10: 3,600 ÷ 10 = 360.</li><li>Times-table fact: 6 × 4.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>× 10: 24 × 10 = 240.</li><li>÷ 10: 480 ÷ 10 = 48.</li><li>Times-table fact: 6 × 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if × and ÷ 10 are not secure, stay here. Use a place value chart: digits move one place.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 10</b> = ends in 0, like 20 or 300</li><li><b>split</b> = 20 is 2 × 10</li><li><b>two steps</b> = a fact, then × or ÷ 10, 100, 1,000</li></ul>
 <h4>Teacher words</h4><ul><li>“What can I split 300 into?”</li><li>“Which step first? Does the order matter?”</li><li>“Dividing: both steps divide.”</li></ul>
@@ -118,8 +118,8 @@ for p, g in zip(L["prereq"], [
         watch="Writing 2,400. Response: “× 10 is one place, not two.”",
         stuck="Gate: if × and ÷ 10 are not secure, practice on a place value chart first."),
     _gd(point="÷ 10 moves digits one place right.", say="“Each digit is 10 times smaller.”",
-        ell="Frame: “3,600 divided by 10 is ___.”", tier2="Use a place value chart.",
-        watch="Writing 36. Response: “÷ 10 is one place.”"),
+        ell="Frame: “480 divided by 10 is ___.”", tier2="Use a place value chart.",
+        watch="Writing 4.8. Response: “÷ 10 is one place.”"),
     _gd(point="Recall a times-table fact.", say="“6 fours.”",
         ell="Choral count in 4s.", tier2="Multiplication chart.",
         watch="Writing 10 (adding). Response: “Times means groups of.”"),
@@ -199,3 +199,64 @@ for p, g in zip(L["exit"], [
         tier2="Allow a multiplication chart.", watch="Multiplying by 7. Response: “Both steps divide.”",
         reveals="Two-step divide: 60."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, tf_rows, mc, PV, MC
+
+_TH = ["Th", "H", "T", "O"]
+swap(L, "youdo", 2, dict(stars=1, prompt="Which one is equal to 7 × 500? Circle it.",
+                          work=mc(["7 × 5 × 10", "7 × 5 × 100", "7 × 50 × 100"]), a="b) 7 × 5 × 100 = 3,500"),
+     intro="In this problem we choose the two steps for 7 × 500.", point="★ 500 is 5 × 100, so 7 × 500 = 7 × 5 × 100 = 3,500.",
+     steps="1. Split 500: 5 × 100. 2. Find the choice with × 5 and × 100. 3. Circle b.",
+     tell="“Split 500 first. Then look for those two numbers.”", ell="Read the 3 choices aloud. Frame: “500 is 5 times 100.”",
+     tier2="Write 500 = 5 × 100 on a card; match it to a choice.", watch="Circling a (× 10). Response: “5 × 10 is 50, not 500.”",
+     tools=[MC(col=7, hit=[7, 5]), PV("3,500", _TH)])
+swap(L, "youdo", 5, dict(stars=2, prompt="Circle True or False for each one.",
+                          work=tf_rows("60 × 30 = 180", "4,800 ÷ 60 = 80", "7 × 300 = 2,100"), a="False (1,800). True. True."),
+     intro="In this problem we check if each equation is true.", point="★★ Split each multiple of 10, then check: 60 × 30 = 6 × 3 × 100 = 1,800.",
+     steps="1. Split the multiples of 10. 2. Do the fact. 3. × or ÷ by 10 or 100. 4. Same answer: True. Different: False.",
+     tell="“60 × 30 has two tens: × 100 in all. Count the zeros in the split, not in the answer.”",
+     ell="Teach True = correct, False = not correct.", tier2="Arrow chains on grid paper for each line.",
+     watch="Calling 60 × 30 = 180 true. Response: “6 × 3 = 18. Then × 10 and × 10 again.”",
+     tools=[MC(col=6, hit=[6, 3]), PV("1,800", _TH)])
+
+for _i, _q in enumerate(["24 × 10 =", "480 ÷ 10 =", "6 × 4 ="]):
+    L["prereq"][_i].update(q=calc(_q), calc=True)
+for _sec, _i, _t in (("ido", 0, "342 × 20 = {B}"), ("ido", 1, "14 × 300 = {B}"), ("wedo", 0, "12 × 20 = {B}"),
+                     ("wedo", 1, "12 × 600 = {B}"), ("wedo", 2, "6,400 ÷ 200 = {B}"), ("youdo", 0, "7 × 20 = {B}")):
+    L[_sec][_i]["work"] = fr(_t)
+    L[_sec][_i]["prompt"] = "Find it in 2 steps."
+L["youdo"][1]["wide"] = True
+L["youdo"][5]["wide"] = True
+L["youdo"][6]["wide"] = True
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("7 × 8 ="), "56", "7 × 8 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("4,500 ÷ 100 ="), "45", "4,500 ÷ 100 = ___", "Divide by 100", "last week", calc=True),
+        Wm(f'Round 6,482 to the nearest 100.{fr("{B}")}', "6,500", "Round 6,482 to the nearest 100.", "Rounding", "last month"),
+        Wm(f'A rectangle is 6 cm long and 4 cm wide. Find its area.{fr("{B} sq cm")}', "24 square cm",
+           "A rectangle is 6 cm by 4 cm. Find its area.", "Area", "last term"),
+    ],
+    student_intro="In this lesson we will multiply and divide by 20, 300, 80 and more. We split the number and work in two steps.",
+    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; grid paper for box 4.",
+    intros=dict(
+        prereq=["In this problem we multiply 24 by 10.", "In this problem we divide 480 by 10.", "In this problem we find 6 × 4."],
+        ido=["In this problem we find 342 × 20 in two steps.", "In this problem we find 14 × 300 in two steps.",
+             "In this problem we find 5,600 ÷ 80 in two steps."],
+        wedo=["In this problem we find 12 × 20.", "In this problem we find 12 × 600.", "In this problem we find 6,400 ÷ 200.",
+              "In this problem we check Jack's and Brett's working."],
+        youdo=["In this problem we find 7 × 20.", "In this problem we complete the split for each number.", "",
+               "In this problem we show the steps for 2 calculations.", "In this problem we use 42 × 3 = 126.", "",
+               "In this problem we find the missing numbers.", "In this problem we match each calculation to its answer."],
+        exit=["In this problem we find 13 × 300 in two steps.", "In this problem we find 4,200 ÷ 70 in two steps."]),
+    tools=dict(
+        prereq=[[PV("24", _TH)], [PV("480", _TH)], [MC(col=6, hit=[6, 4])]],
+        ido=[[MC(col=2), PV("684", _TH)], [PV("1,400", _TH), MC(col=3)], [PV("560", _TH), MC(col=8, hit=[7, 8])]],
+        wedo=[[PV("24", _TH)], [PV("1,200", _TH), MC(col=6)], [PV("64", _TH), MC(col=2)], [PV("350", _TH), MC(col=7, hit=[5, 7])]],
+        youdo=[[PV("14", _TH)], [MC(col=5)], None, [MC(col=9, hit=[3, 9]), PV("2,700", _TH)], [PV("1,260", _TH)], None,
+               [MC(col=3, hit=[3, 3])], [MC(col=8)]],
+        exit=[[PV("1,300", _TH)], [PV("420", _TH), MC(col=7, hit=[6, 7])]]))
+from defs._yb28 import fillpics
+fillpics(L, skip={("youdo", 7)})
