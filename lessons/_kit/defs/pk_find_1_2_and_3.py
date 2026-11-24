@@ -6,7 +6,7 @@ number cards with numerals and pictures) and its Guide D teaching guide. All pic
 from defs._pk_b2 import (_gd, V, side, stack, one, row, beads, pcard, dice, numcards, ff, line_of, guide, WARM_GUIDE,
                          attach, match, hmatch, RED, BLU, A)
 
-C = lambda inner: pcard(inner, size=110)
+C = lambda inner: pcard(inner, size=100)
 ROWS = lambda kind, n, s=44: A.dice_of(kind, n, s=150, ps=56) if n == 3 else line_of(kind, n, s=s, gap=10)
 H = lambda n: A.hand(n, s=120)
 
@@ -66,7 +66,7 @@ L = dict(
              a="the 3 apples and the 3 ducks"),
         dict(stars=1, prompt="Count the fish. Circle the number.", svg=side(line_of("fish", 3, s=80, gap=24), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=60),
              a="3"),
-        dict(stars=2, prompt="Match.", svg=hmatch([one("banana", 80), ROWS("cookie", 3, 52), ROWS("bird", 2, 60)], [2, 3, 1], size=110),
+        dict(stars=2, prompt="Match.", svg=hmatch([one("banana", 80), ROWS("cookie", 3, 52), ROWS("bird", 2, 60)], [2, 3, 1], size=96, vgap=70),
              a="1 banana to 1, 3 cookies to 3, 2 birds to 2"),
         dict(stars=3, prompt="Draw 2 balls.", svg=A.drawbox(380, 170),
              a="2 balls drawn"),

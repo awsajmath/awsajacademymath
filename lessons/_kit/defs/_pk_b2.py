@@ -363,7 +363,7 @@ def kebab(kinds, s=80):
 
 def pcard(inner, size=150):
     """a square picture card (all cards the same size), flat."""
-    return flat(A.card(inner, size=size))
+    return flat(A.card(inner, size=size)).replace('fill="white" stroke="#777"', 'fill="#fffdf7" stroke="#777"', 1)
 
 
 def dice(n, s=110):

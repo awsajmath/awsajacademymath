@@ -83,10 +83,10 @@ L = dict(
 L["warm4"] = [
     W("How many fingers?", hand(4, s=150), "4", "How many fingers?", "Number", "fluency"),
     W("Circle the <b>lighter</b> one.", balance("feather", "teddy", heavy="right"), "the feather (its side is up)", "Circle the lighter one.", "Mass", "last week"),
-    W("3 counters. 1 more. Circle how many.", stack(side(fiveframe(3, s=48), one("counter", 44, "#3f9b3a"), gap=18), numcards([3, 4, 5], w=52, h=62, fs=42, gap=16, write=False), gap=16),
+    W("3 counters. 1 more. Circle how many.", stack(fiveframe(3, s=48), one("counter", 44, "#3f9b3a"), numcards([3, 4, 5], w=52, h=62, fs=42, gap=16, write=False), gap=12),
       "4", "3 counters. 1 more. Circle how many.", "Number", "last month"),
-    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple", "banana"], s=50, gap=8), choose(["apple", "banana"], s=50, write=False), gap=14),
-      "the apple", "Apple, banana, apple, banana ... What comes next?", "Pattern", "last term"),
+    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple"], s=54, gap=10), choose(["apple", "banana"], s=50, write=False), gap=14),
+      "the banana", "Apple, banana, apple ... What comes next?", "Pattern", "last term"),
 ]
 L["student_intro"] = "In this lesson we will find which container holds more."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
