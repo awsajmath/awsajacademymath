@@ -44,7 +44,7 @@ Builders on: A page caps + Extra Practice + half-page exit (render_sheet2/_weasy
 
 ## Next steps, in order
 Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builders A to F were started and stopped at once, so none of them changed files.
-1. Page caps, Extra Practice PDF and slides, half-page exit ticket (A_caps.md). Files: render_sheet2.py, render_sheet_weasy.py, render_html.py, render_site.py. Keep the first ★, ★★, ★★★ You Do on the main sheet; move the rest to extra.pdf and to an Extra Practice section after the exit ticket. Support an optional L['slug'] so title spelling changes keep live URLs.
+1. Page caps, Extra Practice PDF and slides, half-page exit ticket (A_caps.md): BUILT, commit 1dac3c9; 4 samples still over the cap pending Tim's answers (Open questions). Player still needs an Extra Practice button when LESSON.extra is set (player.js). Files: render_sheet2.py, render_sheet_weasy.py, render_html.py, render_site.py. Keep the first ★, ★★, ★★★ You Do on the main sheet; move the rest to extra.pdf and to an Extra Practice section after the exit ticket. Support an optional L['slug'] so title spelling changes keep live URLs.
 2. Automatic layout check script lessons/_kit/check_layout.py (B_check.md): overflow, caps, exit half page, box sizes vs ANS_H, box shape, number size vs box, centering, no splits, unused space, grid to the sides, banned words, UK spellings, US coin names. Run before any sample goes to Tim.
 3. Rebuild the 7 samples, run the check, send them to Tim with page counts (main + extra). Wait for his yes.
 4. US spelling: DONE in defs, lessons.py, svg.py, player.js and the catalogue (commit 261d9af; 3 titles changed and keep their old slug via L['slug'], which render_site.slug must honour). Still to apply: lessons/_kit/handoff/spelling_render_files.patch hunks for render_html.py and render_slides.py ("coloured pen"), and README colour/practises/neighbouring lines.
@@ -55,6 +55,7 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 9. After Tim approves samples: roll out to all 171 lessons (new sheet layout, caps, extra practice, generic money in ~30 defs, teacher notes intro/steps/tools on every problem, spaced warm-ups, spelling, Arabic), render, check, publish to main, check live.
 
 ## Open questions for Tim
+- Page caps (asked 24 Nov 18:10Z): after caps (commit 1dac3c9) samples run PK 3 (cap 2), K 6 (cap 4), G1 5+2 extra, G2 6+2 (cap 5), G3 6+2 (cap 5), G4 5, G5 5. Over because K to G2 two-problem exit tickets need 175 to 235 mm (half page is about 125 mm), PK can't keep ★, ★★, ★★★ plus a half-page exit in 2 pages, and K/G2/G3 I Do + We Do already fill the pages. Asked: one exit problem in K to G2 (or smaller exit boxes)? PK keep only ★ and ★★? Let the last We Do move to Extra Practice?
 - Box shape: "twice as tall as wide" literally (2:1), or taller than before with width fitted to the answer (current build)?
 - Money amounts of 100¢ and more: write $1.00 or 100¢?
 - Money tool: a plain-number price counts as whole dollars/riyals when notes are shown. OK?
