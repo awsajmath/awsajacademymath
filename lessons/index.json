@@ -670,6 +670,17 @@
    "ccss": "2.MD.D.9"
   },
   {
+   "id": "G2_Represent_numbers_to_1000",
+   "grade": "G2",
+   "title": "Represent numbers to 1,000",
+   "path": "lessons/g2-represent-numbers-to-1000/",
+   "sheet": "lessons/g2-represent-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-represent-numbers-to-1000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 5",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
    "id": "G2_Show_measurement_data_on_a_line_plot",
    "grade": "G2",
    "title": "Show measurement data on a line plot",
@@ -1009,7 +1020,7 @@
    "path": "lessons/g3-number-line-to-1000/",
    "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
    "extra": "lessons/g3-number-line-to-1000/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
@@ -2152,7 +2163,7 @@
    "path": "lessons/k-compare-numbers-to-20/",
    "sheet": "lessons/k-compare-numbers-to-20/sheet.pdf",
    "extra": "lessons/k-compare-numbers-to-20/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 11",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
   },

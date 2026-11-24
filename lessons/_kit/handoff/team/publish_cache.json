@@ -24,5 +24,27 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:53"
+ },
+ "PK_Combine_2_groups": {
+  "hash": "ef239fd9b9191788c6d5f7c36543c4983f0eac59ae9931db05bc71ea04529d10",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p0  pages: 3 pages, cap for PK4 is 2 (move the rest to Extra Practice); p2 You Do 3 center: picture off center: 0.8 mm left, 111.5 mm right; p2 You Do 3 space: picture uses 50% of the free height in its cell (43 of 86 mm): scale it up ...)"
+  ],
+  "checked": "2026-11-24 20:55"
+ },
+ "PK_Build_numbers_beyond_10_10_13": {
+  "hash": "952133231eaa94cd593b18bdd1e3d2d4b978684d7b29e9da5ea1de4401794b11",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:55"
+ },
+ "PK_Bonds_to_10_2_parts": {
+  "hash": "993925ce091d1dfe7cceac161247e7508a6bf38a99ce0c971fac1660b00453b2",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 13.7 mm right; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:56"
  }
 }

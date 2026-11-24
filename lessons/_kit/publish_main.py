@@ -69,10 +69,11 @@ def load():
     return out
 
 
-def digest(c):
+def digest(c, rel=True):
+    """rel=True: paths relative to the repo (same hash on every machine); rel=False: the older absolute-path hash."""
     h = hashlib.sha256(f'gate{GATE_VERSION}'.encode())
     for f in c['defs']:
-        h.update(f.encode()); h.update(open(f, 'rb').read())
+        h.update((os.path.relpath(f, DRAFT) if rel else f).encode()); h.update(open(f, 'rb').read())
     for root, dirs, fs in os.walk(c['dir']):
         dirs.sort()
         for f in sorted(fs):
@@ -406,8 +407,22 @@ def publish_round(ok, push, new_ids):
     return None
 
 
+def read_caches(path):
+    """The main cache plus every shard cache (publish_cache_<i>of<N>.json, from --check-only --shard runs)."""
+    import glob
+    out = {}
+    for f in [path] + sorted(glob.glob(os.path.join(os.path.dirname(CACHE), 'publish_cache_*of*.json'))):
+        try: d = json.load(open(f))
+        except Exception: continue
+        for k, v in d.items():
+            out.setdefault(k, []).append(v)
+    return out
+
+
 def main(argv):
-    """--dry: check only. --no-push. -j N parallel checks (default 3, held back while under 2.5 GB is free).
+    """--check-only --shard i/N: check only candidates whose index in priority order % N == i, results to
+    handoff/team/publish_cache_<i>of<N>.json, no publishing (run it on other machines; a normal run merges them).
+    --dry: check only. --no-push. -j N parallel checks (default 3, held back while under 2.5 GB is free).
     --first N: first push once N lessons pass (default 15) or after --first-min minutes (default 12) with any pass;
     --every N: push again every N new passes (default 20)."""
     import threading
@@ -416,9 +431,24 @@ def main(argv):
     arg = lambda k, d: type(d)(argv[argv.index(k) + 1]) if k in argv else d
     jobs, first_n, first_min, every = arg('-j', 3), arg('--first', 15), arg('--first-min', 12.0), arg('--every', 20)
     t0 = time.time()
+    cache_path = CACHE
+    if '--shard' in argv or '--check-only' in argv:
+        dry = True
     cands = priority(load())
-    cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
-    for c in cands: c['hash'] = digest(c)
+    if '--shard' in argv:
+        si, sn = map(int, argv[argv.index('--shard') + 1].split('/'))
+        cands = [c for k, c in enumerate(cands) if k % sn == si]
+        cache_path = os.path.join(os.path.dirname(CACHE), f'publish_cache_{si}of{sn}.json')
+    for c in cands: c['hash'] = digest(c); c['hashes'] = {c['hash'], digest(c, rel=False)}
+    cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
+
+    def merge():                                  # results from the shard caches (and older hashes) that still match
+        for k, vs in read_caches(cache_path).items():
+            c = next((c for c in cands if c['id'] == k), None)
+            if c is None or cache.get(k, {}).get('hash') == c['hash']: continue
+            m = [v for v in vs if v.get('hash') in c['hashes']]
+            if m: cache[k] = dict(m[-1], hash=c['hash'])
+    merge()
     todo = [c for c in cands if cache.get(c['id'], {}).get('hash') != c['hash']]
     print(f'{len(cands)} candidates, {len(todo)} to check ({len(cands) - len(todo)} cached); '
           f'by priority: ' + ', '.join(f'{n} {sum(1 for c in cands if c["rank"] == r)}' for r, n in
@@ -427,12 +457,14 @@ def main(argv):
 
     def run(c):
         while avail_mb() < 2500: time.sleep(5)    # WeasyPrint is memory hungry: wait for room
+        with lock: merge()
+        if cache.get(c['id'], {}).get('hash') == c['hash']: return c     # a shard checked it meanwhile
         t1 = time.time(); r = check(c)
         print(f"  {'PASS' if not r else 'FAIL'} {c['id']} [{['W11', 'W12-14', 'W07-10', 'rest'][c['rank']]}] "
               f"({time.time() - t1:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
         with lock:
             cache[c['id']] = {'hash': c['hash'], 'pass': not r, 'reasons': r, 'checked': time.strftime('%Y-%m-%d %H:%M')}
-            tmp = CACHE + '.tmp'; json.dump(cache, open(tmp, 'w'), indent=1, ensure_ascii=False); os.replace(tmp, CACHE)
+            tmp = cache_path + '.tmp'; json.dump(cache, open(tmp, 'w'), indent=1, ensure_ascii=False); os.replace(tmp, cache_path)
         return c
 
     def passing():
@@ -462,7 +494,9 @@ def main(argv):
         while pend:
             done, pend = wait(pend, timeout=30, return_when=FIRST_COMPLETED)
             for f in done: f.result()
+            with lock: merge()
             maybe_publish()
+    with lock: merge()
     maybe_publish(final=True)
 
     ok, failed = passing()

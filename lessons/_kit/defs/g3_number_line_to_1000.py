@@ -235,11 +235,11 @@ NL = lambda lo, hi, step, **k: dict({"k": "numberline", "from": lo, "to": hi, "s
 upgrade(L, warm4=[
     W(big("7 × 4 ="), "28", "7 × 4 = ___", "Multiply", "fluency", calc=True),
     W(f'Add the fractions.{big(f"3/9 + 4/9 = {BOX}")}', "7/9", "3/9 + 4/9 = ___", "Fractions", "last week"),
-    W(f'Write the total.{vis(money_svg([1, 1], [50], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 2.50", "Two QR 1 notes and a 0.50 coin. Total = QR ___",
+    W(f'Write the total.{vis(money_svg([5], [50], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 5.50", "A QR 5 note and a 0.50 coin. Total = QR ___",
       "Money", "last month"),
-    W(f'Run: 12 votes. Swim: 7 votes. Find how many more chose run.{big(BOX)}', "5", "Run 12, swim 7. How many more chose run?", "Data", "last term"),
+    W(f'Write the time.{vis(svg.clock(3, 40, r=70))}{fr(f"{BOX} : {BOX}")}', "3:40", "What time is it? (3:40)", "Time", "last term"),
 ], student_intro="In this lesson we will find what each interval on a number line is worth. Then we read and place numbers to 1,000.",
-   warm_tier2="Read the boxes aloud. Have a multiplication chart, fraction strips and play QR notes and coins.",
+   warm_tier2="Read the boxes aloud. Have a multiplication chart, fraction strips, play QR notes and coins, and a clock.",
    learn=dict(intro="In this lesson we will read number lines to 1,000."),
    extra={
     "prereq": [

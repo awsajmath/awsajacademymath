@@ -577,10 +577,12 @@ def is_multistep(p):
     if 'drawbox' in raw or 'gridpad' in raw or 'class="ch"' in raw or 'class="pick"' in raw or 'choices' in raw: return False
     raw = re.sub(r'<svg\b.*?</svg>', ' ', raw, flags=re.S)
     t = _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', raw))
-    words = re.findall(r'[A-Za-z]{2,}', t)
-    nums = re.findall(r'(?<![\w.])\d[\d,.]*', t)
-    if len(words) < 8: return False
-    return len(nums) >= 3 or (len(nums) >= 2 and bool(MSTEP_RE.search(t)))
+    stem = _text(re.sub(r'<svg\b.*?</svg>', ' ', str(p.get('prompt') or p.get('q') or ''), flags=re.S))
+    words = re.findall(r'[A-Za-z]{2,}', stem)
+    nums = re.findall(r'(?<![\w./])\d[\d,.]*(?![\w/])', stem)
+    story = len(re.findall(r'[.?!](?:\s|$)', stem)) >= 2 and re.search(r'\b(how (?:many|much|far|long)|find|is that|who|what is the)\b', stem, re.I)
+    if len(words) < 8 or not story: return False
+    return len(nums) >= 3 or (len(nums) >= 2 and bool(MSTEP_RE.search(stem)))
 
 
 def with_workspace(cell, avail=66):

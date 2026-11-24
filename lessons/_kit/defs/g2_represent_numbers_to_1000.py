@@ -75,7 +75,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Draw base 10 to show 540.", svg=pv3(0, 0, 0, blank=True, cw=190), work="",
              a="5 hundreds, 4 tens, 0 ones"),
         dict(stars=2, prompt="The number is 573. Some pieces are hidden. Find the hidden pieces.", svg=B10(3, 5, 1, s=8),
-             work=eqs("{B} hundreds", "{B} tens", "{B} ones"), a="2 hundreds, 0 tens, 2 ones are hidden"),
+             work=eqs("{B} hundreds", "{B} tens", "{B} ones"), a="2 hundreds, 2 tens, 2 ones are hidden"),
         dict(stars=3, wide=True, prompt="Tiny says, “Dora and Eva made the same number.” Is Tiny correct?",
              svg=svg.stack(labelled("Dora", B10(2, 2, 2, s=8)), labelled("Eva", B10(1, 12, 2, s=8)), gap=14),
              work=yes_no() + eq("The number is {B}."), a="Yes. Eva used 10 tens instead of 1 hundred. Both make 222"),
