@@ -307,3 +307,4 @@ L["ido"][0]["wide"] = True
 L["youdo"][7]["wide"] = True
 L["ido"][0]["multistep"] = False
 L["youdo"][7]["multistep"] = False
+L["warm"] = []  # replaced by warm4 (the old rows held slash fractions)
