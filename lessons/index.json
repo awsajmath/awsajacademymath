@@ -1959,6 +1959,17 @@
    "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
+   "id": "PK_Continue_patterns_beyond_10_10_13",
+   "grade": "PK",
+   "title": "Continue patterns beyond 10 (10-13)",
+   "path": "lessons/pk-continue-patterns-beyond-10-10-13/",
+   "sheet": "lessons/pk-continue-patterns-beyond-10-10-13/sheet.pdf",
+   "extra": "lessons/pk-continue-patterns-beyond-10-10-13/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 1 · Step 2",
+   "ccss": "K.CC.A.2, K.CC.B.4"
+  },
+  {
    "id": "PK_Copy_and_continue_simple_patterns",
    "grade": "PK",
    "title": "Copy and continue simple patterns",
