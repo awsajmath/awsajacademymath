@@ -1,0 +1,185 @@
+"""G5 · Multi-step problems. WRM Y6 Autumn Block 3 (Fractions A) Step 9.
+Sources: the step's teaching slides, worksheet (add and subtract mixed numbers, missing values on a bar and a number
+line, a part-whole model, 5/6 + 1 2/9 − 1/2, true or false without calculating, an addition grid, the painter's green
+and purple paint, Eva and Amir), TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
+Core idea (Guide D): no new fraction skill: read the whole problem, plan the steps, do one step at a time with a
+common denominator, then check the question is answered. CCSS domain test (NF Q3 and Q4, 5.NF.A.2): word problems
+adding fractions with unlike denominators (1/5 cup + 3/4 cup) and subtracting mixed numbers with unlike denominators
+(4 1/8 in − 2 1/2 in) are taught in We Do and practised in You Do and the exit ticket. Multi-step word problems have
+their own grid working space (work=True). Pictures are our own: stacked equations and word problems drawn with stacked
+fractions. Year build yb35."""
+from defs._yb35 import (BOX, choices, fin, N, guide, learn_guide, warm_guide, calc, mc, tf_rows, FB, MIXT, story)
+from defs._g4_fractions_b import xeq, col
+
+E = lambda *it, fs=36: xeq(list(it), fs=fs)
+V = lambda *it, fs=36: f'<div class="vis">{E(*it, fs=fs)}</div>'
+FB_ = (None, None)
+MB = ("m", None, None, None)
+M = lambda w, n, d: ("m", w, n, d)
+FL = lambda dens: [{"k": "fractionlines", "dens": dens, "to": 2}]
+
+L = dict(
+    id="G5_Multi_step_problems", warm_h=30, check_h=48,
+    tools=["fractionlines", "mixedfrac", "fractionbar", "barmodel"],
+    grade="Grade 5",
+    title="Multi-step problems",
+    ican="I can solve problems with 2 or more steps using fractions.",
+    ccss="5.NF.A.2",
+    wrm="WRM Year 6 · Autumn Block 3 · Step 9",
+    student_intro="In this lesson we will solve problems with 2 or more steps. We plan the steps. We do one step at a time.",
+    warm4=[
+        dict(q=calc("12 × 11 ="), a="132", slide="12 × 11 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=f'Complete.{V((1, 2), "×", (1, 4), "=", FB_, fs=40)}', a="1/8", slide="1/2 × 1/4 = ___", strand="Fractions", when="last week"),
+        dict(q=calc("3.6 × 4 ="), a="14.4", slide="3.6 × 4 = ___", strand="Decimals", when="last month", calc=True),
+        dict(q=f'Write as an improper fraction.{V(M(2, 3, 4), "=", FB_, fs=40)}', a="11/4", slide="Write 2 3/4 as an improper fraction.", strand="Fractions", when="last term"),
+    ],
+    prereq=[
+        dict(q=f'Complete.{V((2, 3), "+", (1, 6), "=", FB_, fs=38)}', a="5/6", slide="2/3 + 1/6 = ___"),
+        dict(q=f'Complete.{V(M(3, 1, 4), "−", M(1, 1, 2), "=", MB, fs=34)}', a="1 3/4", slide="3 1/4 − 1 1/2 = ___"),
+        dict(q=f'Complete.{V((5, 6), "−", (1, 3), "=", FB_, fs=38)}', a="3/6 = 1/2", slide="5/6 − 1/3 = ___"),
+    ],
+    intro=dict(
+        vocab=[("denominator", "the bottom number: the size of the parts"), ("mixed number", "a whole number and a fraction: 1 5/9"),
+               ("difference", "how much more or less")],
+        svg=col(E((5, 6), "+", M(1, 2, 9), "−", (1, 2), fs=34), E("=", (15, 18), "+", (22, 18), "−", (9, 18), "=", (28, 18), "=", M(1, 5, 9), fs=30), gap=6),
+        rule="Read the whole problem. Plan the steps. Make the denominators the same. Do one step at a time. Check the question.",
+        stem="First I ___. Then I ___. The answer is ___.",
+    ),
+    ido=[
+        dict(prompt="Find the answer. Make the denominators the same first.", svg=col(E((5, 6), "+", M(1, 2, 9), fs=34), E("−", (1, 2), "=", MB, fs=34), gap=2),
+             work=True, a="15/18 + 22/18 − 9/18 = 28/18 = 1 10/18 = 1 5/9"),
+        dict(prompt="How much more green paint than purple paint?",
+             svg=story(["Green paint:", (2, 3), "L and", (3, 5), "L."], ["Purple paint:", (1, 4), "L and", (1, 6), "L."], fs=32),
+             work=True, a="Green 2/3 + 3/5 = 19/15 L. Purple 1/4 + 1/6 = 5/12 L. 19/15 − 5/12 = 76/60 − 25/60 = 51/60 = 17/20 L."),
+    ],
+    wedo=[
+        dict(prompt="How much does Noor drink in all?", svg=story(["Noor drinks", (1, 5), "cup of milk."], ["Noor drinks", (3, 4), "cup of water."], fs=32),
+             work=f'<p class="frame">{BOX} cup</p>', a="1/5 + 3/4 = 4/20 + 15/20 = 19/20 cup"),
+        dict(prompt="How much taller is the first plant?", svg=story(["Plant A is", M(4, 1, 8), "inches tall."], ["Plant B is", M(2, 1, 2), "inches tall."], fs=32),
+             work=f'<p class="frame">{BOX} inches</p>', a="4 1/8 − 2 1/2 = 33/8 − 20/8 = 13/8 = 1 5/8 inches"),
+        dict(prompt="Find the missing value.", svg="", work=V(M(3, 1, 4), "+", MB, "=", "10"), a="6 3/4"),
+        dict(prompt="Find the missing part.", svg="",
+             work=V(M(4, 1, 2), "−", M(1, 1, 3), "−", M(2, 1, 6), "=", "box", fs=32), a="27/6 − 8/6 − 13/6 = 6/6 = 1"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Find the answer.", svg="", work=V((2, 3), "+", (1, 6), "+", (1, 12), "=", FB_), a="8/12 + 2/12 + 1/12 = 11/12"),
+        dict(stars=1, prompt="Find the answer.", svg="", work=V(M(3, 1, 2), "−", M(1, 1, 4), "=", MB), a="2 1/4"),
+        dict(stars=1, prompt="Find the answer.", svg="", work=V(M(1, 3, 4), "−", (1, 2), "+", (1, 4), "=", MB, fs=34), a="7/4 − 2/4 + 1/4 = 6/4 = 1 1/2"),
+        dict(stars=2, prompt="Circle True or False. Do not calculate. Explain why.", svg=E(M(2, 1, 3), "+", M(3, 1, 4), "=", M(3, 1, 3), "+", M(2, 1, 4), fs=30),
+             work=choices(["True", "False"]) + '<p class="frame">Because ___</p>', a="True. Both sides have 5 wholes and 1/3 + 1/4."),
+        dict(stars=2, prompt="Find the missing number.", svg="", work=V((2, 5), "+", FB_, "=", M(1, 1, 10)), a="7/10"),
+        dict(stars=2, prompt="How much taller is the sunflower?", svg=story(["A sunflower is", M(5, 1, 4), "feet tall."], ["A rose is", M(2, 1, 2), "feet tall."], fs=32),
+             work=f'<p class="frame">{BOX} feet</p>', a="21/4 − 10/4 = 11/4 = 2 3/4 feet"),
+        dict(stars=3, prompt="How much rope is left?", svg=story(["Ali has", M(3, 1, 2), "m of rope."], ["Ali cuts", (3, 4), "m and", M(1, 1, 8), "m."], fs=32),
+             work=True, a="28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m"),
+        dict(stars=3, prompt="How much water is in the jug now?", svg=story(["A jug has", M(2, 1, 4), "L of water."], ["Mo pours out", (3, 8), "L."], ["Then Mo adds", (1, 2), "L."], fs=32),
+             work=True, a="18/8 − 3/8 + 4/8 = 19/8 = 2 3/8 L"),
+    ],
+    exit=[
+        dict(prompt="Find the answer.", svg="", work=V((3, 4), "+", M(1, 1, 3), "−", (1, 2), "=", MB, fs=34), a="9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"),
+        dict(prompt="How much more water than milk does Noor drink?", svg=story(["Milk:", (1, 5), "cup. Water:", (3, 4), "cup."], fs=30),
+             work=f'<p class="frame">{BOX} cup</p>', a="3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 9 · Multi-step problems"
+L["guide_url"] = "https://drive.google.com/file/d/1tavGJ6seHHKO140X_WJmvA5qESKt5taS/view"
+L["guide"] = guide(
+    one="No new fraction skill: read the whole problem, plan the steps, make the denominators the same, do one step at a time and check the question is answered: “First I ___. Then I ___.”",
+    dnm="a multi-step problem is not finished after step 1: re-read the question. Find a common denominator before adding or subtracting.",
+    model="A step plan (Step 1, Step 2, Answer) on grid paper; bar models for comparing amounts.",
+    avoid="Adding the denominators. Stopping after one step. Converting everything when partitioning is quicker.",
+    strands=["multiply facts", "multiply fractions", "multiply decimals", "mixed to improper"],
+    checks=["2/3 + 1/6 = 5/6.", "3 1/4 − 1 1/2 = 1 3/4.", "5/6 − 1/3 = 1/2."],
+    gate="if adding fractions with different denominators is not secure, practice 2/3 + 1/6 with fraction strips first (TA pre-teach).",
+    vocab=[("denominator", "the bottom number: the size of the parts"), ("mixed number", "a whole number and a fraction"), ("difference", "how much more or less")],
+    words=["“What does the question ask?”", "“What is step 1? What is step 2?”", "“Are the denominators the same?”", "“Have you answered the question?”"],
+    routine="Read, underline the question, plan the steps, common denominator, calculate, simplify, check. Choral, partner, alone.",
+    route=["5/6 + 1 2/9 − 1/2: denominators to 18; 15/18 + 22/18 − 9/18 = 28/18 = 1 5/9.",
+           "Paint: green 2/3 + 3/5 = 19/15; purple 1/4 + 1/6 = 5/12; difference 51/60 = 17/20 L."],
+    ido_watch=["<b>Stops after green</b>: “Re-read the question: how much MORE?”", "<b>Adds the denominators</b>: “The parts must be the same size first.”"],
+    talk="Partner A says the plan (“First I ___. Then I ___.”), partner B does the steps. Swap.",
+    wedo_watch=["<b>4 1/8 − 2 1/2 = 2 3/8</b> (subtracts parts the wrong way): “Can you take 4 eighths from 1 eighth? Exchange a whole.”", "<b>19/9 cups</b>: “Make the denominators the same.”"],
+    stuck="Draw a bar model for the amounts, label what you know and put a ? on what you need.",
+    indep="Check every student's first ★ problem within 2 minutes. Fraction strips, the Compare fraction lines tool and grid paper ready.",
+    skip="Protect: one common denominator and two-step calculations. Leave the rope and jug problems until this is secure.",
+    exits=["3/4 + 1 1/3 − 1/2 = 1 7/12. Shows: plans and sequences the steps.", "3/4 − 1/5 = 11/20 cup. Shows: the CCSS word problem with unlike denominators."],
+    show="Show Eva's long way and Amir's quick way for 3/4 − 25/100 − 2/9 + 5/36: “Which is quicker? Why?” (3/4 − 25/100 = 1/2 first.)",
+    stems="“First I ___. Then I ___. The answer is ___.” · “I changed the denominators to ___.”",
+    support="Fraction strips, the Compare fraction lines tool, grid paper, multiplication chart.",
+)
+L["warm_guide"] = warm_guide(["multiply facts", "multiply fractions", "multiply decimals", "mixed to improper"],
+                             "Multiplication chart for box 1; fraction strips for boxes 2 and 4; place value chart for box 3.")
+L["learn_guide"] = learn_guide(
+    intro="In this lesson we will solve problems with 2 or more steps.",
+    point="Each step is a skill we know. We plan the steps, then do them one at a time. To add or subtract, the parts must be the same size, so we find a common denominator first.",
+    ell="Pre-teach denominator, mixed number, difference. Underline the question. Frame: “First I ___. Then I ___.”",
+    student="“First I add the green paint. Then I find the difference.” Choral, partner, alone.",
+    tier2="Give a 2-box plan on the grid: Step 1 and Step 2. Fraction strips to check each step.",
+    watch="Students who stop after one step. Response: “Read the question again. Is it answered?”")
+
+fin(L, {
+    "prereq": [
+        N("We add 2/3 + 1/6.", "Thirds to sixths: 4/6 + 1/6 = 5/6.", ["6 is a multiple of 3.", "2/3 = 4/6.", "4/6 + 1/6 = 5/6."],
+          "Frame: “2 thirds is ___ sixths.”", "Fraction strips: thirds and sixths.", "Writing 3/9. Response: “Same size parts first.”", tools=FL([3, 6])),
+        N("We subtract mixed numbers.", "3 1/4 − 1 1/2: 13/4 − 6/4 = 7/4 = 1 3/4.", ["Make quarters: 1 1/2 = 1 2/4.", "Exchange: 3 1/4 = 2 5/4.", "2 5/4 − 1 2/4 = 1 3/4."],
+          "Frame: “I exchange 1 whole for 4 quarters.”", "Mixed numbers tool.", "Writing 2 1/4. Response: “Can you take 2 quarters from 1 quarter?”", tools=[MIXT(13, 4)]),
+        N("We subtract 1/3 from 5/6.", "5/6 − 2/6 = 3/6 = 1/2.", ["1/3 = 2/6.", "5/6 − 2/6 = 3/6.", "Simplify: 1/2."],
+          "Frame: “1 third is ___ sixths.”", "Fraction strips.", "Writing 4/3. Response: “Same denominator first.”", tools=FL([3, 6]),
+          stuck="Gate: if unlike denominators are not secure, use fraction strips first."),
+    ],
+    "ido": [
+        N("We add and subtract in one calculation.", "Denominators 6, 9 and 2 all go into 18: 15/18 + 22/18 − 9/18 = 28/18 = 1 10/18 = 1 5/9.",
+          ["Find a common denominator: 18.", "Change each fraction: 15/18, 22/18, 9/18.", "Add, then subtract: 28/18.", "Convert and simplify: 1 5/9."],
+          "Frame: “I changed the denominators to ___.”", "Fraction lines for sixths, ninths, halves.", "Adding the denominators. Response: “Are the parts the same size?”",
+          say="“Step 1: same denominators. Step 2: add and subtract.”", student="“The answer is 1 5/9.”", tools=FL([2, 6, 9])),
+        N("We compare the green and the purple paint.", "3 steps: green 2/3 + 3/5 = 19/15 L; purple 1/4 + 1/6 = 5/12 L; difference 19/15 − 5/12 = 51/60 = 17/20 L.",
+          ["Step 1: green: 10/15 + 9/15 = 19/15.", "Step 2: purple: 3/12 + 2/12 = 5/12.", "Step 3: 76/60 − 25/60 = 51/60.", "Simplify: 17/20 L."],
+          "Underline “how much more”. Frame: “First I ___. Then I ___.”", "Bar model: green bar above purple bar, ? for the difference.",
+          "Stopping at 19/15. Response: “Is that the answer to the question?”", say="“Plan before you calculate.”", student="“There is 17/20 L more green paint.”",
+          tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "green", "value": "1 4/15"}, {"label": "purple", "value": "5/12"}], "diff": "?"}]),
+    ],
+    "wedo": [
+        N("We add milk and water.", "1/5 + 3/4 with denominator 20: 4/20 + 15/20 = 19/20 cup (a CCSS test format).",
+          ["Common denominator: 20.", "1/5 = 4/20, 3/4 = 15/20.", "Add: 19/20 cup."], "Partners: A finds the denominator, B adds. Frame: “Noor drinks ___ cup.”",
+          "Fraction lines for fifths and quarters.", "Writing 4/9 (adds the bottoms). Response: “Same size parts first.”", tools=FL([4, 5])),
+        N("We find how much taller plant A is.", "4 1/8 − 2 1/2 = 33/8 − 20/8 = 13/8 = 1 5/8 inches (a CCSS test format).",
+          ["2 1/2 = 2 4/8.", "Exchange: 4 1/8 = 3 9/8.", "3 9/8 − 2 4/8 = 1 5/8 inches."], "Frame: “Plant A is ___ inches taller.”",
+          "Bar model: two bars, ? for the difference.", "Writing 2 3/8. Response: “Can you take 4 eighths from 1 eighth?”", tools=[MIXT(33, 8)]),
+        N("We find the missing value.", "10 − 3 1/4 = 6 3/4.", ["The whole is 10.", "Take away 3: 7.", "Take away 1/4: 6 3/4."],
+          "Frame: “3 1/4 and ___ make 10.”", "Count on from 3 1/4 to 4, then to 10.", "Writing 7 1/4. Response: “Take away the quarter too.”", tools=[MIXT(27, 4)]),
+        N("We find the missing part.", "Sixths: 27/6 − 8/6 − 13/6 = 6/6 = 1.", ["Change to sixths.", "Subtract both parts.", "6/6 = 1."],
+          "Frame: “The missing part is ___.”", "Part-whole model with the whole 4 1/2.", "Subtracting only one part. Response: “There are 2 parts to take away.”",
+          tools=[{"k": "partwhole", "whole": "4 1/2", "parts": ["1 1/3", "2 1/6", "?"]}]),
+    ],
+    "youdo": [
+        N("Add three fractions.", "Twelfths: 8/12 + 2/12 + 1/12 = 11/12.", ["1. Common denominator: 12.", "2. Change each fraction.", "3. Add: 11/12."],
+          "Frame: “I changed the denominators to ___.”", "Fraction strips.", "Writing 4/21. Response: “Same size parts first.”",
+          tell="“Find one denominator for all 3.”", tools=FL([3, 6, 12])),
+        N("Subtract mixed numbers.", "3 2/4 − 1 1/4 = 2 1/4.", ["1. 1/2 = 2/4.", "2. Wholes: 3 − 1 = 2.", "3. Parts: 2/4 − 1/4 = 1/4."],
+          "Frame: “Wholes ___, parts ___.”", "Mixed numbers tool.", "Writing 2 1/2. Response: “Quarters first.”", tell="“Wholes, then parts.”", tools=[MIXT(14, 4)]),
+        N("Subtract, then add.", "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2.", ["1. Quarters: 7/4, 2/4, 1/4.", "2. Left to right: 5/4, then 6/4.", "3. 6/4 = 1 2/4 = 1 1/2."],
+          "Frame: “First I subtract. Then I add.”", "Fraction strips.", "Adding first then subtracting. Response: “Left to right.”",
+          tell="“Work left to right.”", tools=[MIXT(6, 4)]),
+        N("Decide true or false without calculating.", "★★ Both sides have the same wholes (2 + 3 and 3 + 2) and the same parts (1/3 + 1/4): true (a test format).",
+          ["1. Compare the wholes: 5 and 5.", "2. Compare the parts: the same.", "3. Circle True and explain."], "Frame: “It is true because ___.”",
+          "Write each side's wholes and parts.", "Calculating every row fully. Response: “Look at the parts first.”",
+          tell="“Look for the same numbers.”", tools=FL([2, 4])),
+        N("Find the missing fraction.", "★★ 1 1/10 − 2/5 = 11/10 − 4/10 = 7/10.", ["1. Tenths: 2/5 = 4/10.", "2. 1 1/10 = 11/10.", "3. 11 − 4 = 7: 7/10."],
+          "Frame: “2 fifths and ___ make 1 1/10.”", "Fraction strips in tenths.", "Writing 7/5. Response: “Tenths.”", tell="“Use the inverse: subtract.”", tools=FL([5, 10])),
+        N("Find how much taller the sunflower is.", "★★ 5 1/4 − 2 1/2 = 21/4 − 10/4 = 11/4 = 2 3/4 feet.", ["1. 2 1/2 = 2 2/4.", "2. Exchange: 5 1/4 = 4 5/4.", "3. 4 5/4 − 2 2/4 = 2 3/4."],
+          "Frame: “The sunflower is ___ feet taller.”", "Bar model.", "Writing 3 1/4. Response: “Exchange a whole.”", tell="“Difference means subtract.”", tools=[MIXT(21, 4)]),
+        N("Find how much rope is left.", "★★★ 2 steps: 28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m.", ["1. Eighths: 3 1/2 = 28/8, 3/4 = 6/8, 1 1/8 = 9/8.", "2. 28 − 6 − 9 = 13.", "3. 13/8 = 1 5/8 m."],
+          "Frame: “First Ali cuts ___. Then ___.”", "Bar model: 3 1/2 with two parts cut.", "Subtracting only one piece. Response: “Ali cuts 2 pieces.”",
+          tell="“Work on the grid. Plan 2 steps.”", reveals="Multi-step problem. Skip if overloaded."),
+        N("Find the water in the jug.", "★★★ 2 steps: 18/8 − 3/8 = 15/8; 15/8 + 4/8 = 19/8 = 2 3/8 L.", ["1. Eighths: 18/8, 3/8, 4/8.", "2. Pour out: 15/8.", "3. Add: 19/8 = 2 3/8 L."],
+          "Pre-teach “pours out” (less) and “adds” (more).", "Draw the jug level at each step.", "Adding both. Response: “Pours out means less.”",
+          tell="“Work on the grid. One step at a time.”", reveals="Multi-step problem. Skip if overloaded."),
+    ],
+    "exit": [
+        N("Add and subtract.", "1 7/12.", ["Twelfths.", "Add, then subtract.", "Convert."], "Read the task aloud once.", "No prompting.",
+          "Adding the denominators. Note it for tomorrow.", reveals="Sequences the steps with a common denominator."),
+        N("Find how much more water.", "3/4 − 1/5 = 11/20 cup.", ["Twentieths.", "Subtract."], "Read the problem aloud once.", "No prompting.",
+          "Writing 2/1 or 4/20. Note it for tomorrow.", reveals="CCSS word problem with unlike denominators."),
+    ],
+})
