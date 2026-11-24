@@ -107,22 +107,26 @@ def build(L):
                    f'<div class="rule">Rule: {esc(I["rule"])}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
                    "Say each word; students repeat. Point to the picture as you say the rule."))
     # problems
-    def prob(sec, n, p, stars=0):
-        st = "★" * stars + " " if stars else ""
+    def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
         work = plain(p.get("work", ""))
         if p.get("big"):
-            body = f'<div class="bignum">{esc(p["big"])}</div>'
-        elif v:
-            body = v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
-        else:
-            body = f'<div class="frame huge">{lines_html(work)}</div>' if work else ""
+            return f'<div class="bignum">{esc(p["big"])}</div>'
+        if v:
+            return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
+        return f'<div class="frame huge">{lines_html(work)}</div>' if work else ""
+    def prob(sec, n, p, stars=0):
+        st = "★" * stars + " " if stars else ""
+        body = pbody(p)
         return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{body}',
                      p.get("notes", ""), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span>{plain(p["prompt"])}</li>' for i, p in enumerate(L["youdo"]))
-    S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>',
+    # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
+    pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
+                   for i, p in enumerate(L["youdo"]))
+    S.append(slide("You Do", bar("You Do", T, "You Do") + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
                    "Check every student's first ★ problem within 2 minutes."))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(L["youdo"]))
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a coloured pen."))

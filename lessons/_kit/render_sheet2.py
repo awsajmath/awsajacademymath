@@ -81,6 +81,23 @@ body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line
 body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
 body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
 .remember { margin-top: 1mm; }
+/* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
+   5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
+   digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(5 * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 0.3mm solid #9fb6cf; box-sizing: border-box;
+  background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
+  background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
+/* page 1 too tall: t1 then t2 tighten page 1 only */
+.p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
+.p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
+.p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 3mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
+body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
 """
@@ -109,9 +126,17 @@ function paginate(){
       const nprob = body.querySelectorAll('.row:not(.warmrow):not(.checkrow) > .cell').length;
       if ((!fits() || nprob > 6) && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
     }
-    return document.querySelectorAll('.page').length;
+    // a page that still overflows (page 1 cannot move its warm-up or check) counts as worse than any extra page
+    const over = [...document.querySelectorAll('.pbody')].some(b => b.scrollHeight > b.clientHeight + 2);
+    return document.querySelectorAll('.page').length + (over ? 100 : 0);
   }
   window.__pack = pack;
+  // page 1 (I can, warm-up, check) never moves: if it is too tall, tighten page 1 itself first (t1, then t2),
+  // so the other pages keep their full sizes
+  const p1 = blocks.find(b => b.classList.contains('p1'));
+  const p1over = () => { const b = document.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2; };
+  pack(0);
+  for (const t of ['t1', 't2', 't3']) { if (!p1 || !p1over()) break; p1.classList.add(t); pack(0); }
   let best = 0, bestN = pack(0);
   for (const lv of [1, 2]) { if (bestN <= 4) break; const n = pack(lv); if (n < bestN) { best = lv; bestN = n; } }
   if (+document.body.dataset.level !== best) pack(best);
@@ -142,6 +167,49 @@ function paginate(){
 HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
 
 
+# a number with 2+ digits, or money and decimals such as $2.50 or 0.75
+NUM_RX = r'\$?(?:\d[\d,]*\d(?:\.\d+)?|\d\.\d+)'
+CALC_RE = re.compile(r'(?<![\d,.$])' + NUM_RX + r'\s*[+\u2212-]\s*' + NUM_RX + r'\s*=\s*(?:\u25a1|_+|\?|$)')
+
+
+WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subtraction))\b[^.?=]*?(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d(?!\s*=\s*\d)', re.I)
+
+
+def needs_grid(html):
+    """A plain multi-digit addition or subtraction to work out (both numbers 2+ digits, answer to write): give it a grid."""
+    if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return False
+    t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
+    t = re.sub(r'\s+', ' ', t).strip()
+    # a list of 3 or more sums is a set of facts or a pattern to spot, not one sum to work out in columns
+    if len(re.findall(r'\d\s*[+\u2212-]\s*\d[\d,]*\s*=', t)) >= 3: return False
+    if any(CALC_RE.search(seg.strip()) for seg in re.split(r'(?<=[=□?])\s(?=\D)|\.\s', t + ' ')): return True
+    return bool(WORK_RE.search(t))
+
+
+def grid_digits(html):
+    """Most digits in any number of the cell's addition or subtraction (commas ignored)."""
+    t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
+    nums = []
+    for rx in (CALC_RE, WORK_RE):
+        for m in rx.finditer(t): nums += re.findall(r'\d[\d,.]*\d|\d', m.group(0))
+    return max([len(n.replace(',', '').replace('.', '')) for n in nums] or [2])
+
+
+def gridify(html, compact=False):
+    """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction:
+    5 squares high, digits + 2 squares wide (6 mm squares). compact (page 1 warm-up and check):
+    4 squares high, set beside the calculation when the cell is wide enough, so page 1 stays one page."""
+    if not needs_grid(html): return html
+    pad = f'<div class="gridpad" style="--gc:{grid_digits(html) + 2}"></div>'
+    html = html.replace('class="cell', 'class="hasgrid cell', 1)
+    if compact:
+        m = re.match(r'(<div[^>]*>(?:<span class="(?:num|dtag)">[^<]*</span>)*)(.*)</div>$', html, re.S)
+        if m: return f'{m.group(1)}<div class="gwrap">{m.group(2).replace('<div class="gapfill"></div>', '')}{pad}</div></div>'
+    if '<div class="gapfill"></div>' in html:
+        return html.replace('<div class="gapfill"></div>', pad, 1)
+    return html[:-len('</div>')] + pad + '</div>'
+
+
 def _head(html):
     """Keep the number badge, stars and question on one line (cells are flex columns)."""
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
@@ -155,12 +223,12 @@ def _cell(p, n, cls='', stars=None):
     html = _head(RS.cell(p, n, cls, stars))
     if 'class="vis"' not in html and 'drawbox' not in html:   # text-only problems get a growing work space
         html = html[:-len('</div>')] + '<div class="gapfill"></div></div>'
-    return html
+    return gridify(html)
 
 
 def _tag(html, key):
     """mark a problem cell so the player can find it on the printed page (guide follows the sheet)."""
-    return html.replace('<div class="cell', f'<div data-q="{key}" class="cell', 1)
+    return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
 def build_html(L):
@@ -189,9 +257,9 @@ def build_html(L):
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow"><div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>'
-                          f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div></div>')
-    check = ''.join(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>' for i, p in enumerate(L['prereq']))
+        warm_cells.append(f'<div class="row warmrow">' + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>', True)
+                          + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div>', True) + '</div>')
+    check = ''.join(gridify(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>', True) for i, p in enumerate(L['prereq']))
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
@@ -232,7 +300,34 @@ def _vis(q):
     return q
 
 
+DRAFT_BANNER_JS = """
+(function () {   // draft check: shows page count and overflow on screen, for a browser without print-to-PDF
+  function go() {
+    if (!window.__done) return setTimeout(go, 200);
+    const pages = [...document.querySelectorAll('.page')];
+    const over = pages.map((p, i) => { const b = p.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2 ? (i + 1) + ' by ' + ((b.scrollHeight - b.clientHeight) * 25.4 / 96).toFixed(0) + 'mm' : 0; }).filter(Boolean);
+    pages.forEach((p, i) => { if (over.some(o => parseInt(o) === i + 1)) p.style.outline = '6px solid red'; });
+    const d = document.createElement('div'); d.id = 'draftReport';
+    d.style.cssText = 'position:sticky;top:0;z-index:9;background:#222;color:#fff;font:16px sans-serif;padding:8px 12px';
+    d.textContent = 'DRAFT SHEET CHECK: ' + pages.length + ' pages; overflow: ' + (over.length ? 'page ' + over.join(', ') : 'none') + '; level ' + document.body.dataset.level;
+    document.body.prepend(d);
+  }
+  go();
+})();
+"""
+
+
+def build_draft_html(L, html_path):
+    """No Chrome here: write the sheet as a web page (fonts beside it) to check in a browser. Chrome prints the real PDF later."""
+    t = build_html(L).replace(RS.FONTS, '../_kit/fonts/')
+    t = t.replace('</body></html>', f'<script>{DRAFT_BANNER_JS}</script></body></html>')
+    open(html_path, 'w', encoding='utf-8').write(t)
+    return {'map': [], 'pages': 0, 'youdoPage': 0, 'overflow': [], 'draft': True}
+
+
 def build_pdf(L, pdf_path):
+    if os.environ.get('NOCHROME'):
+        return build_draft_html(L, os.path.join(os.path.dirname(pdf_path), 'sheet-draft.html'))
     with tempfile.NamedTemporaryFile('w', suffix='.html', dir=B, delete=False, encoding='utf-8') as f:
         f.write(build_html(L)); tmp = f.name
     try:
