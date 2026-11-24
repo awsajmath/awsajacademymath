@@ -7,6 +7,7 @@ from lessons import BOX, coins_svg, _gd
 from defs._yb02 import eq, eqs, calc, picks, W, guides, plates, pairs_of, DRAW, RED, GRN, YEL
 
 SENT = eq("{B} groups of {B} = {B}") + eq("{B} × {B} = {B}")
+MULT = eq("{B} × {B} = {B}")
 
 L = dict(
     id="G1_Multiplication_sentences", warm_h=30, check_h=46,
@@ -50,23 +51,23 @@ L = dict(
              notes="ASK: 'How many in each group? Just 1.' SAY: '9 groups of 1 is 9.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the sentences.", svg=plates(4, 3, r=15, color=GRN), work=SENT, a="4 groups of 3 = 12 · 4 × 3 = 12"),
-        dict(stars=1, prompt="Complete the sentences.", svg=plates(6, 5, r=11, per_row=6, color=RED), work=SENT, a="6 groups of 5 = 30 · 6 × 5 = 30"),
+        dict(stars=1, prompt="Write the multiplication.", svg=plates(4, 3, r=15, color=GRN), work=MULT, a="4 × 3 = 12"),
+        dict(stars=1, prompt="Write the multiplication.", svg=plates(6, 5, r=12, per_row=6, color=RED), work=MULT, a="6 × 5 = 30"),
         dict(stars=1, prompt="1. Draw 2 groups of 4. 2. Find the total.", work=DRAW + eq("2 × 4 = {B}"), a="8"),
-        dict(stars=2, prompt="How many shoes? Complete the sentences.", svg=pairs_of(5, kind="shoe", s=1.15), work=SENT,
-             a="5 groups of 2 = 10 · 5 × 2 = 10"),
+        dict(stars=2, prompt="How many shoes? Write the multiplication.", svg=pairs_of(5, kind="shoe", s=1.15), work=MULT,
+             a="5 × 2 = 10"),
         dict(stars=2, prompt="Complete.", work=eq("3 groups of 5 = {B}") + eq("3 × 5 = {B}"), a="15 · 15"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=eq("2 × 3 {B} 3 × 2"), a="= (both are 6)"),
-        dict(stars=3, prompt="The answer is 10. Write 2 multiplications.", work=eqs("{B} × {B} = 10", "{B} × {B} = 10"),
+        dict(stars=3, prompt="The answer is 10. Write 2 multiplications.", work=eqs("{S} × {S} = 10", "{S} × {S} = 10"),
              a="2 × 5, 5 × 2, 1 × 10 or 10 × 1"),
-        dict(stars=3, prompt="The answer is 15. Write a multiplication.", work=eq("{B} × {B} = 15"), a="3 × 5, 5 × 3, 1 × 15 or 15 × 1"),
+        dict(stars=3, prompt="The answer is 15. Write a multiplication.", work=eq("{S} × {S} = 15"), a="3 × 5, 5 × 3, 1 × 15 or 15 × 1"),
     ],
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=plates(4, 5, r=11), work=SENT, a="4 groups of 5 = 20 · 4 × 5 = 20"),
         dict(wide=True, prompt="The answer is 12. Write a multiplication.", work=eq("{B} × {B} = 12"), a="2 × 6, 6 × 2, 3 × 4, 4 × 3, 1 × 12 or 12 × 1"),
     ],
 )
-for _k, _i in (("ido", 1), ("wedo", 2), ("wedo", 3), ("youdo", 1), ("youdo", 3)):
+for _k, _i in (("ido", 0), ("ido", 1), ("wedo", 0), ("wedo", 2), ("wedo", 3), ("youdo", 0), ("youdo", 1), ("youdo", 3), ("youdo", 4), ("youdo", 6), ("youdo", 7)):
     L[_k][_i]["wide"] = True
 
 L["student_intro"] = "In this lesson we will write multiplication sentences and find the total."
@@ -154,10 +155,10 @@ guides(L, "wedo", [
         ell="Choral count the plates.", tier2="Touch each plate.", watch="Writing 10. Response: “Count the plates again.”"),
 ])
 guides(L, "youdo", [
-    _gd(intro="In this problem we write a sentence for 4 groups of 3.", steps=["1. Count the plates.", "2. Count one plate.", "3. Count in 3s for the total."],
+    _gd(intro="In this problem we write the multiplication for 4 groups of 3.", steps=["1. Count the plates: the groups.", "2. Count one plate.", "3. Count in 3s for the total.", "4. Write 4 × 3 = 12."],
         tools=[EG(4, 3)], point="Groups, in each, total.", tell="“Do not forget the total.”", ell="Frame: “___ groups of ___ = ___.”",
-        tier2="Use real plates.", watch="Writing 3 groups of 4. Response: “How many plates?”"),
-    _gd(intro="In this problem we write a sentence for 6 groups of 5.", steps=["1. Count the plates: 6.", "2. 5 on each.", "3. Count in 5s: 5 ... 30."],
+        tier2="Say “4 groups of 3” first, then write.", watch="Writing 3 × 4. Response: “How many plates? That number first.”"),
+    _gd(intro="In this problem we write the multiplication for 6 groups of 5.", steps=["1. Count the plates: 6.", "2. 5 on each.", "3. Count in 5s: 5 ... 30.", "4. Write 6 × 5 = 30."],
         tools=[EG(6, 5)], point="Count in 5s for the total.", tell="“Count in 5s, not 1s.”", ell="Clap on each count.",
         tier2="Use a hundred square for 5s.", watch="Writing 25. Response: “Touch each plate as you count.”"),
     _gd(intro="In this problem we draw 2 groups of 4.", steps=["1. Draw 2 circles.", "2. Draw 4 dots in each.", "3. Count the total."],

@@ -44,12 +44,12 @@ L = dict(
     ido=[
         P((1, 3), (1, 6), conv_line=True, a="2/6 + 1/6 = 3/6"),
         P((3, 4), (1, 12), conv_line=True, a="9/12 + 1/12 = 10/12"),
-        P((7, 20), (2, 5), bars=False, svg=scale(2, 5, 4), a="2/5 = 8/20; 7/20 + 8/20 = 15/20"),
+        P((7, 20), (2, 5), bars=scale(2, 5, 4, n2=None), a="2/5 = 8/20; 7/20 + 8/20 = 15/20"),
     ],
     wedo=[
         P((1, 4), (3, 8), a="2/8 + 3/8 = 5/8"),
         P((2, 5), (3, 10), total=False, a="4/10 + 3/10 = 7/10"),
-        P((1, 3), (1, 9), bars=False, svg=scale(1, 3, 3), a="1/3 = 3/9; 3/9 + 1/9 = 4/9"),
+        P((1, 3), (1, 9), bars=scale(1, 3, 3, n2=None), a="1/3 = 3/9; 3/9 + 1/9 = 4/9"),
         dict(prompt="Tiny says 1/2 + 1/4 = 2/6. Is Tiny right?", svg=addbars((1, 2), (1, 4), lab_total=None),
              work=choices(["Yes", "No"]),
              a="No. 2/4 + 1/4 = 3/4."),

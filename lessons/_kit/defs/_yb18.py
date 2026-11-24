@@ -220,9 +220,9 @@ def towers(*ns, s=30, gap=50, cols=(GRN, YEL, BLU), nums=False, fs=28):
 
 
 def towers_sym(a, b, sym=None, s=30, fs=46):
-    """two cube towers with a write-in circle (or a symbol) between them, numbers under the towers."""
+    """two cube towers (a symbol between them if sym), numbers under the towers."""
     H = max(a, b, 1) * s
-    gap = 110
+    gap = 110 if sym else 70
     out = ""
     for i, (n, col) in enumerate(((a, GRN), (b, YEL))):
         x = 10 + i * (s + gap)
@@ -232,13 +232,11 @@ def towers_sym(a, b, sym=None, s=30, fs=46):
     cx, cy = 10 + s + gap / 2, 6 + H - 22
     if sym:
         out += f'<text x="{cx}" y="{cy+fs*0.35}" {F} font-size="{fs}" font-weight="700" text-anchor="middle" fill="{RED}">{sym}</text>'
-    else:
-        out += f'<circle cx="{cx}" cy="{cy}" r="28" fill="white" stroke="{INK}" stroke-width="2.6" data-cell="1"/>'
     return svg._svg(20 + 2 * s + gap, H + 54, out)
 
 
-def frames2(a, b, cell=30, gap=70):
-    """two ten frames side by side (a and b counters, each up to 10) with a write-in circle between them."""
+def frames2(a, b, cell=30, gap=40):
+    """two ten frames side by side (a and b counters, each up to 10), to compare."""
     out = ""
     for f, n in enumerate((a, b)):
         x0 = 4 + f * (5 * cell + gap)
@@ -247,8 +245,6 @@ def frames2(a, b, cell=30, gap=70):
             out += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>'
             if i < n:
                 out += f'<circle cx="{x+cell/2}" cy="{y+cell/2}" r="{cell*0.37}" fill="{RED}" stroke="{INK}" stroke-width="1.4" data-cell="0"/>'
-    cx = 4 + 5 * cell + gap / 2
-    out += f'<circle cx="{cx}" cy="{4+cell}" r="26" fill="white" stroke="{INK}" stroke-width="2.6" data-cell="1"/>'
     return svg._svg(8 + 10 * cell + gap, 8 + 2 * cell, out)
 
 
@@ -453,3 +449,13 @@ def frac_cards(fracs, w=64, h=96, fs=34, gap=18):
               f'<line x1="{x+14}" y1="{4+h/2}" x2="{x+w-14}" y2="{4+h/2}" stroke="{INK}" stroke-width="3"/>'
               f'<text x="{x+w/2}" y="{4+h*0.86}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{d}</text>')
     return svg._svg(8 + len(fracs) * (w + gap) - gap, h + 8, b)
+
+
+def obj_rows(kind, a, b, s=46, gap=10, cols=(None, None)):
+    """two rows of pictures, lined up from the left (a on top, b below), to compare by matching."""
+    from defs._cc_b1 import obj
+    out = ""
+    for r, (n, col) in enumerate(((a, cols[0]), (b, cols[1]))):
+        for i in range(n):
+            out += obj(kind, 6 + s / 2 + i * (s + gap), 6 + s / 2 + r * (s + 18), s * 0.9, col)
+    return nc(svg._svg(12 + max(a, b) * (s + gap) - gap, 12 + 2 * s + 18, out))

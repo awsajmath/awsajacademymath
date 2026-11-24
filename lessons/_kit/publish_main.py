@@ -1,0 +1,350 @@
+"""Publish checked lessons from the drafts working tree to main (the live site). Safe to run again: only what changed
+since the last run is checked again.
+
+    cd /home/user/awsajacademymath/lessons/_kit && python3 publish_main.py            # check, publish, verify, push
+    python3 publish_main.py --dry      # check only: print what would be published, touch nothing on main
+    python3 publish_main.py --no-push  # commit on main but do not push
+    python3 publish_main.py -j 2       # check_layout jobs at once (WeasyPrint; default 2, memory is limited)
+
+1. Candidates: every lesson in LESSONS in the new design (L['warm4'] and L['student_intro']) whose folder
+   lessons/<slug>/ in the drafts tree has index.html and sheet.pdf.
+2. Gate (PASS = all three; results cached in handoff/team/publish_cache.json by a hash of the lesson's def file(s)
+   and its folder, so a re-run only re-checks lessons that changed):
+     audit       every problem's guide has ELL access / Tier 2 access / Watch for; You Do also How to do it / Tell students
+     layout      check_layout.py on the lesson: 0 FAIL
+     fraction    no slash fraction ("4/6") in visible text: slides page (index.html text + LESSON strings),
+                 sheet.pdf and extra.pdf text (URLs and file paths ignored). Fractions are always stacked.
+3. Publish PASS lessons to the main worktree (/home/user/main-wt, branch main): lessons/<slug>/ (mirrored),
+   lessons/player/ (whole folder), lessons/_kit files main already tracks (refreshed) plus the def files of the
+   published lessons; main's lessons/index.json = its entries + the published ones; drafts' index.html patched
+   with patch_site_lessons.py against MAIN's index.json.
+4. Verify on main: every index.json entry has its index.html and sheet; Playwright smoke test (home + 3 random lessons).
+5. Commit on main (counts by grade) and push (4 retries).
+"""
+import os, re, sys, json, hashlib, random, shutil, subprocess, time, socket, tempfile, html as H
+from html.parser import HTMLParser
+from concurrent.futures import ThreadPoolExecutor
+
+KIT = os.path.dirname(os.path.abspath(__file__))
+DRAFT = os.path.abspath(os.path.join(KIT, '..', '..'))       # drafts working tree (repo root)
+MAIN = '/home/user/main-wt'
+CACHE = os.path.join(KIT, 'handoff', 'team', 'publish_cache.json')
+PW = '/opt/node-tools/node_modules/playwright'
+GATE_VERSION = 2                                             # bump when the gate changes: every lesson is re-checked
+TRAILER = ('Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n'
+           'Claude-Session: https://claude.ai/code/session_0155K6GKFMbwnHerygqq1bUz')
+GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
+
+sys.path.insert(0, KIT)
+os.chdir(KIT)
+
+
+def sh(cmd, cwd=None, check=True, **kw):
+    r = subprocess.run(cmd, cwd=cwd, shell=isinstance(cmd, str), text=True, capture_output=True, **kw)
+    if check and r.returncode:
+        raise RuntimeError(f'{cmd} failed ({r.returncode}):\n{r.stdout}\n{r.stderr}')
+    return r
+
+
+# ---------------------------------------------------------------- candidates
+def load():
+    import lessons
+    from render_site import slug, GRADE_ID
+    mods = {id(m.L): m for n, m in sys.modules.items() if n.startswith('defs.') and hasattr(m, 'L')}
+    out = []
+    for L in lessons.LESSONS:
+        if 'warm4' not in L or 'student_intro' not in L: continue
+        s = slug(L); d = os.path.join(DRAFT, 'lessons', s)
+        if not (os.path.isfile(os.path.join(d, 'index.html')) and os.path.isfile(os.path.join(d, 'sheet.pdf'))): continue
+        m = mods.get(id(L))
+        files = [m.__file__] if m else [os.path.join(KIT, 'lessons.py')]
+        if m:                                                 # shared helpers the def imports (defs/_x.py)
+            src = open(m.__file__, encoding='utf-8').read()
+            for h in sorted(set(re.findall(r'\b(_[a-z0-9_]+)\b', src))):
+                p = os.path.join(KIT, 'defs', h + '.py')
+                if os.path.isfile(p): files.append(p)
+        out.append({'L': L, 'id': L['id'], 'slug': s, 'dir': d, 'defs': files, 'grade': GRADE_ID.get(L['grade'], L['grade'])})
+    return out
+
+
+def digest(c):
+    h = hashlib.sha256(f'gate{GATE_VERSION}'.encode())
+    for f in c['defs']:
+        h.update(f.encode()); h.update(open(f, 'rb').read())
+    for root, dirs, fs in os.walk(c['dir']):
+        dirs.sort()
+        for f in sorted(fs):
+            p = os.path.join(root, f)
+            h.update(os.path.relpath(p, c['dir']).encode()); h.update(open(p, 'rb').read())
+    return h.hexdigest()
+
+
+# ---------------------------------------------------------------- gate
+def audit(L):
+    miss = []
+    for k in ('prereq', 'ido', 'wedo', 'youdo', 'exit'):
+        for i, p in enumerate(L.get(k) or []):
+            g = p.get('guide', '')
+            need = [('ell', 'ELL access'), ('tier2', 'Tier 2 access'), ('watch', 'Watch for')]
+            if k == 'youdo': need += [('steps', 'How to do it'), ('tell', 'Tell students')]
+            m = [n for n, t in need if t not in g]
+            if m: miss.append(f"{k}[{i}] missing {','.join(m)}")
+    return miss
+
+
+def layout(lid):
+    fd, jp = tempfile.mkstemp(suffix='.json'); os.close(fd)
+    try:
+        r = sh([sys.executable, 'check_layout.py', lid, '-j', '1', '--json', jp], cwd=KIT, check=False, timeout=900)
+        try:
+            res = json.load(open(jp))[0]
+        except Exception:
+            return [f'check_layout did not finish (exit {r.returncode}): {(r.stderr or r.stdout).strip()[-300:]}']
+        if 'error' in res: return [f"check_layout error: {res['error']}"[:300]]
+        return [f"p{(f.get('page') if f.get('page') is not None else '-')} {f.get('label', '')} {f.get('rule', '')}: {f.get('msg', f.get('text', ''))}".strip()
+                for f in res['findings'] if f['level'] == 'FAIL']
+    except subprocess.TimeoutExpired:
+        return ['check_layout timed out']
+    finally:
+        os.path.exists(jp) and os.remove(jp)
+
+
+SLASH = re.compile(r'(?<![\w/.\-])\d+/\d+(?![\w/])')       # "9 / 10" with spaces means "9 or 10", not a fraction
+URLISH = re.compile(r'(?:https?://|www\.)\S+|\S+\.(?:png|jpe?g|svg|pdf|html?|js|css|json|webp|gif)\b\S*', re.I)
+
+
+class _Text(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.skip = 0; self.parts = []
+    def handle_starttag(self, t, a):
+        if t in ('script', 'style'): self.skip += 1
+    def handle_endtag(self, t):
+        if t in ('script', 'style') and self.skip: self.skip -= 1
+    def handle_data(self, d):
+        if not self.skip: self.parts.append(d)
+
+
+def _strings(o):
+    if isinstance(o, str): yield o
+    elif isinstance(o, dict):
+        for v in o.values(): yield from _strings(v)
+    elif isinstance(o, list):
+        for v in o: yield from _strings(v)
+
+
+def _visible(fragment):
+    t = re.sub(r'<[^>]*>', ' ', fragment)                     # tags and their attributes (src, href, svg data) go
+    return URLISH.sub(' ', H.unescape(t))
+
+
+def fractions(c):
+    """Slash fractions in visible text of the slides page and the PDFs: ['index.html: "4/6" in ...', ...]."""
+    hits = []
+    def scan(where, text):
+        for m in SLASH.finditer(text):
+            ctx = re.sub(r'\s+', ' ', text[max(0, m.start() - 30):m.end() + 30]).strip()
+            hits.append(f'{where}: "{m.group(0)}" in "{ctx}"')
+    ip = os.path.join(c['dir'], 'index.html'); s = open(ip, encoding='utf-8').read()
+    p = _Text(); p.feed(s); scan('slides', URLISH.sub(' ', ' '.join(p.parts)))
+    dec = json.JSONDecoder()
+    for m in re.finditer(r'window\.LESSON\s*=\s*|Object\.assign\(window\.LESSON,\s*', s):
+        try: obj, _ = dec.raw_decode(s, m.end())
+        except Exception: continue
+        for st in _strings(obj): scan('slides', _visible(st))
+    for pdf in ('sheet.pdf', 'extra.pdf'):
+        pp = os.path.join(c['dir'], pdf)
+        if os.path.isfile(pp):
+            r = sh(['pdftotext', '-layout', pp, '-'], check=False)
+            scan(pdf, URLISH.sub(' ', r.stdout))
+    seen, out = set(), []
+    for h_ in hits:
+        if h_ not in seen: seen.add(h_); out.append(h_)
+    return out
+
+
+def check(c):
+    reasons = []
+    a = audit(c['L'])
+    if a: reasons.append(f'audit: {len(a)} missing ({"; ".join(a[:3])}{" ..." if len(a) > 3 else ""})')
+    f = fractions(c)
+    if f: reasons.append(f'fraction: {len(f)} slash fraction(s) ({"; ".join(f[:2])}{" ..." if len(f) > 2 else ""})')
+    lf = layout(c['id'])
+    if lf: reasons.append(f'layout: {len(lf)} FAIL ({"; ".join(lf[:3])}{" ..." if len(lf) > 3 else ""})')
+    return reasons
+
+
+# ---------------------------------------------------------------- main worktree
+def ensure_main():
+    if not os.path.isdir(os.path.join(MAIN, '.git')) and not os.path.isfile(os.path.join(MAIN, '.git')):
+        sh(['git', '-C', DRAFT, 'fetch', 'origin', 'main'])
+        sh(['git', '-C', DRAFT, 'worktree', 'add', '-B', 'main', MAIN, 'origin/main'])
+    st = sh(['git', '-C', MAIN, 'status', '--porcelain']).stdout.strip()
+    if st: raise RuntimeError(f'{MAIN} has uncommitted changes, clean it first:\n{st}')
+    for i in range(4):
+        r = sh(['git', '-C', MAIN, 'pull', '--ff-only', 'origin', 'main'], check=False)
+        if r.returncode == 0: return
+        time.sleep(2 ** i * 2)
+    raise RuntimeError('git pull --ff-only on main failed:\n' + r.stderr)
+
+
+def index_entry(c, drafts_idx):
+    if c['id'] in drafts_idx: return drafts_idx[c['id']]
+    L, s = c['L'], c['slug']
+    t = open(os.path.join(c['dir'], 'index.html'), encoding='utf-8').read()
+    m = re.search(r'window\.LESSON\s*=\s*', t); n = 0
+    if m:
+        try: n = len(json.JSONDecoder().raw_decode(t, m.end())[0].get('notes', []))
+        except Exception: pass
+    has_extra = os.path.isfile(os.path.join(c['dir'], 'extra.pdf'))
+    return {'id': L['id'], 'grade': c['grade'], 'title': L['title'], 'path': f'lessons/{s}/', 'sheet': f'lessons/{s}/sheet.pdf',
+            'extra': f'lessons/{s}/extra.pdf' if has_extra else None, 'slides': n, 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+
+
+def rsync(src, dst, delete):
+    os.makedirs(dst, exist_ok=True)
+    sh(['rsync', '-a'] + (['--delete'] if delete else []) + ['--exclude', '__pycache__', src.rstrip('/') + '/', dst.rstrip('/') + '/'])
+
+
+def publish(ok):
+    """Copy PASS lessons + player + kit into main; rebuild index.json and index.html there."""
+    for c in ok:
+        rsync(c['dir'], os.path.join(MAIN, 'lessons', c['slug']), delete=True)
+    rsync(os.path.join(DRAFT, 'lessons', 'player'), os.path.join(MAIN, 'lessons', 'player'), delete=False)
+    # lessons/_kit: refresh the files main already tracks, add the published lessons' def files (no scratch)
+    tracked = sh(['git', '-C', MAIN, 'ls-files', 'lessons/_kit']).stdout.split()
+    want = set(tracked)
+    for c in ok:
+        for f in c['defs']: want.add(os.path.relpath(f, DRAFT))
+    if any(x.startswith('lessons/_kit/') for x in tracked):
+        for rel in sorted(want):
+            src = os.path.join(DRAFT, rel)
+            if os.path.isfile(src):
+                dst = os.path.join(MAIN, rel); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst)
+    # index.json: main's entries + the published ones (drafts' entry, or built like render_site.py)
+    ip = os.path.join(MAIN, 'lessons', 'index.json')
+    idx = json.load(open(ip, encoding='utf-8')) if os.path.exists(ip) else {'lessons': []}
+    di = json.load(open(os.path.join(DRAFT, 'lessons', 'index.json'), encoding='utf-8'))
+    dmap = {x['id']: x for x in di.get('lessons', [])}
+    keep = {x['id']: x for x in idx.get('lessons', [])}
+    for c in ok: keep[c['id']] = index_entry(c, dmap)
+    idx['lessons'] = sorted(keep.values(), key=lambda x: (x['grade'], x['title']))
+    json.dump(idx, open(ip, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    # the site: drafts' index.html, READY links only for lessons on main
+    shutil.copy2(os.path.join(DRAFT, 'index.html'), os.path.join(MAIN, 'index.html'))
+    sh([sys.executable, os.path.join(KIT, 'patch_site_lessons.py'), 'index.html', 'lessons/index.json'], cwd=MAIN)
+    return idx
+
+
+# ---------------------------------------------------------------- verify
+SMOKE_JS = r"""
+const { chromium } = require(process.argv[2]);
+(async () => {
+  const base = process.argv[3], pages = JSON.parse(process.argv[4]); const bad = [];
+  const b = await chromium.launch();
+  for (const p of pages) {
+    const pg = await b.newPage(); const errs = [];
+    pg.on('pageerror', e => errs.push(String(e && e.message || e)));
+    pg.on('response', r => { if (r.status() >= 400 && r.url().startsWith(base)) errs.push('HTTP ' + r.status() + ' ' + r.url()); });
+    try { await pg.goto(base + p, { waitUntil: 'load', timeout: 60000 }); await pg.waitForTimeout(2500); }
+    catch (e) { errs.push('load: ' + e.message); }
+    if (errs.length) bad.push({ page: p, errs });
+    console.log((errs.length ? 'FAIL ' : 'ok   ') + p + (errs.length ? ' ' + errs.slice(0, 3).join(' | ') : ''));
+    await pg.close();
+  }
+  await b.close(); process.exit(bad.length ? 1 : 0);
+})().catch(e => { console.error(e); process.exit(2); });
+"""
+
+
+def verify(idx, ok):
+    probs = []
+    for e in idx['lessons']:
+        if not os.path.isfile(os.path.join(MAIN, e['path'], 'index.html')): probs.append(f"{e['id']}: no {e['path']}index.html")
+        if not os.path.isfile(os.path.join(MAIN, e['sheet'])): probs.append(f"{e['id']}: no {e['sheet']}")
+    if probs: return probs
+    s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
+    srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=MAIN,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        for _ in range(50):
+            try: socket.create_connection(('127.0.0.1', port), 0.2).close(); break
+            except OSError: time.sleep(0.1)
+        pages = [''] + random.sample([f"lessons/{c['slug']}/" for c in ok], min(3, len(ok)))
+        fd, js = tempfile.mkstemp(suffix='.js'); os.write(fd, SMOKE_JS.encode()); os.close(fd)
+        r = sh(['node', js, PW, f'http://127.0.0.1:{port}/', json.dumps(pages)], check=False, timeout=600)
+        os.remove(js)
+        print(r.stdout.rstrip())
+        if r.returncode: probs.append('smoke test: ' + (r.stdout + r.stderr).strip()[-600:])
+    finally:
+        srv.terminate(); srv.wait()
+    return probs
+
+
+# ---------------------------------------------------------------- run
+def main(argv):
+    dry, push = '--dry' in argv, '--no-push' not in argv
+    jobs = int(argv[argv.index('-j') + 1]) if '-j' in argv else 2
+    cands = load()
+    cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+    for c in cands: c['hash'] = digest(c)
+    todo = [c for c in cands if cache.get(c['id'], {}).get('hash') != c['hash']]
+    print(f'{len(cands)} candidates, {len(todo)} to check ({len(cands) - len(todo)} cached)', flush=True)
+
+    def run(c):
+        t0 = time.time(); r = check(c)
+        print(f"  {'PASS' if not r else 'FAIL'} {c['id']} ({time.time() - t0:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
+        return c, r
+    with ThreadPoolExecutor(max(1, jobs)) as ex:
+        for c, r in ex.map(run, todo):
+            cache[c['id']] = {'hash': c['hash'], 'pass': not r, 'reasons': r, 'checked': time.strftime('%Y-%m-%d %H:%M')}
+            tmp = CACHE + '.tmp'; json.dump(cache, open(tmp, 'w'), indent=1, ensure_ascii=False); os.replace(tmp, CACHE)
+
+    ok, failed = [], []
+    for c in cands:
+        e = cache[c['id']]
+        if not e['pass']: failed.append((c['id'], '; '.join(e['reasons']))); continue
+        if digest(c) != c['hash']:                  # edited while it was being checked: next run checks it again
+            failed.append((c['id'], 'changed during the check, re-run')); continue
+        ok.append(c)
+
+    by = {}
+    for c in ok: by[c['grade']] = by.get(c['grade'], 0) + 1
+    counts = ', '.join(f'{g} {by[g]}' for g in GRADES if g in by) or 'none'
+    commit = None
+    if not dry and ok:
+        ensure_main()
+        idx = publish(ok)
+        probs = verify(idx, ok)
+        if probs:
+            sh(['git', '-C', MAIN, 'checkout', '--', '.']); sh(['git', '-C', MAIN, 'clean', '-fdq'])
+            print('VERIFY FAILED, main left unchanged:\n  ' + '\n  '.join(probs)); return 1
+        sh(['git', '-C', MAIN, 'add', '-A'])
+        if sh(['git', '-C', MAIN, 'diff', '--cached', '--quiet'], check=False).returncode == 0:
+            print('main already up to date, nothing to commit')
+        else:
+            new = sh(['git', '-C', MAIN, 'diff', '--cached', '--name-only']).stdout.split()
+            changed = sorted({c['id'] for c in ok if any(p.startswith(f"lessons/{c['slug']}/") for p in new)})
+            msg = (f'Publish {len(ok)} checked lessons ({counts})\n\n'
+                   f'Lessons that passed the gate (audit, check_layout 0 FAIL, no slash fractions) and are on main: {len(ok)}\n'
+                   + ''.join(f'  {g}: {by[g]}\n' for g in GRADES if g in by)
+                   + f'New or changed in this commit: {len(changed)}\n'
+                   f'Main lessons/index.json: {len(idx["lessons"])} lessons; index.html READY links rebuilt from it.\n\n' + TRAILER)
+            sh(['git', '-C', MAIN, 'commit', '-q', '-F', '-'], input=msg)
+            commit = sh(['git', '-C', MAIN, 'rev-parse', 'HEAD']).stdout.strip()
+            if push:
+                for i in range(5):
+                    r = sh(['git', '-C', MAIN, 'push', 'origin', 'main'], check=False)
+                    if r.returncode == 0: print('pushed', commit); break
+                    print('push failed, retrying:', r.stderr.strip()[-200:]); time.sleep(2 ** (i + 1))
+                else:
+                    print('PUSH FAILED (commit is on local main in', MAIN, ')'); return 1
+
+    print(f'\npublished: {len(ok)} ({counts}){" [dry run]" if dry else ""}')
+    print(f'failed: {len(failed)}')
+    for i, r in failed: print(f'  {i}: {r}')
+    if commit: print('main commit:', commit)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

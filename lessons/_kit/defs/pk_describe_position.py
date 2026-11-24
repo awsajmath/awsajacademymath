@@ -98,7 +98,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> in and on are different. In is inside; on is on top.</div>
 <h4>Key model</h4><p>A real teddy and a real box, table and chair: move it, then say the sentence.</p>
 <h4>Avoid</h4><p>Left and right, maps and written position words. Keep it spoken and acted.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: numbers to 3, capacity.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud; children point first, then circle. Rotate: numbers to 3, capacity.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a familiar toy: find the teddy.</li><li>Point to the object you name: table, then teddy.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot name the table, chair and box, pause. Touch and name each real object first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>under</b> = lower down, below</li><li><b>in</b> = inside</li><li><b>behind</b> = at the back, part hidden</li></ul>
@@ -112,11 +112,11 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: on, under. Leave drawing on the table (★★) and behind (★★★) until under and in are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On the picture: “Where is teddy?” Child says “Teddy is under the chair.”</li><li>Then: “Now put teddy behind the box.” Child puts a real teddy behind a real box.</li></ul>
 <h4>Show call</h4><p>Put a cube in a cup and another on a cup. “Which cube is in the cup? How do you know?” A child shows it.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“Teddy is ___ the ___.” “It is in / on / under / behind / between.”</p><h4>Support</h4><p>A small toy and a cup or box on each table to act out each picture first.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 4 Step 4 slides and adult-led ideas (Where's my teddy? hide game, position stories, obstacle course, treasure hunt); sheet ideas from the MW4K Above and Below, Front and Behind, and Over and Under sheets, redrawn. Materials: a teddy, a box, a table, a chair, 2 cones, cubes and cups.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: count 2 real toy birds and hold up 2 fingers; pour water into a real cup until it is full.")
 for p, g in zip(L["prereq"], [
     _gd(point="Name the toys first, so we can say where each one is.", say="“Which one is the teddy? How do you know?”", ell="Show a real teddy and say “teddy” together.",

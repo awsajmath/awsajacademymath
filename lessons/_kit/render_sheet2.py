@@ -557,6 +557,7 @@ def _head(html):
 
 
 def _cell(p, n, cls='', stars=None):
+    if p.get('work') and p.get('a'): p = dict(p, work=RH.frac_box(p['work'], p['a']))   # a fraction answer: box over box
     # a picture and its sentence in one cell (teacher, 24 Nov): STACKED, picture full width on top and scaled up, the
     # sentence below in the grade's large type. Side by side only when the cell is wide and the sentence stays large.
     wk = p.get('work', '')
@@ -613,7 +614,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
-        inner = flexcells(inner)
+        inner = RH.stack_fracs(flexcells(inner))                # teacher: fractions are always stacked, never "4/6"
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):
@@ -641,13 +642,15 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
             blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
             for r in rs[1:]: blk(r, grow=True)
     else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)
-    pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
+    pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '') + RH.FRAC_CSS + FRAC_SHEET_CSS
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
 
+FRAC_SHEET_CSS = (".sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; }"
+                  " p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; }")
 FULL = re.compile(r'<div (?:data-q="[^"]*" )?class="(?:hasgrid )?cell[^"]*\bfull\b')
 
 
@@ -668,7 +671,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         if w['calc']:
             wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
             continue
-        c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'
+        c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
         if _half_too_small(c, G_):                         # Tim, Q2: a whole row only when the picture needs it
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
@@ -688,7 +691,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     def chk(i, p):
         if RH.is_calc(p):
             return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=45 if WIDES else 60)
-        q = _vis(_pull(p['q']))
+        q = _vis(_pull(RH.frac_box(p['q'], p.get('a'))))
         wide = i in WIDES
         narrow = bool(WIDES) and not wide
         return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
@@ -876,7 +879,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                     u = re.sub(r'(\d)\s+([=+\u2212×÷<>])', '\\1&nbsp;\\2', u)
                 u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
-                out.append(f'<span class="u wd{"" if nb else " lead"}">{u}</span>')
+                out.append(f'<span class="u wd{"" if nb else " lead"}{" ns" if long_ and len(re.findall(r"[A-Za-z]{2,}", txt)) < 3 else ""}">{u}</span>')
                 if not nb: parts.append((w, 0, 0))
             else:
                 w = _em(txt) + nb * (bwf + .3)
@@ -886,7 +889,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
-        wordyf = any('u wd' in o for o in out)                        # any sentence or lead line: words may print smaller
+        wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)
         f = max(F * (wr if wordyf else 1), lo if digits else 0)        # sentence words print a little smaller
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
@@ -913,7 +916,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*)(?![\dA-Za-z])', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
-            parts_ = re.split(r'(<span class="u(?: wd(?: lead)?)?">)', html)
+            parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)
             out2, mode = [], None
             for x in parts_:
                 if x.startswith('<span class="u'): mode = 'wd' if 'wd' in x else 'u'

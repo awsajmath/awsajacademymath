@@ -164,7 +164,7 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: put 1 more, say how many now. Leave the groups (★★) and the flowers (★★★) until 1 more than 2 and 3 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child puts 1 more counter on the 3: “1 more than 3 is 4.” Points to 4 on the track.</li><li>If time: “What is 1 more than 4?” Child steps to 5.</li></ul>
 <h4>Show call</h4><p>Show a tower of 2 cubes and a tower of 3. “Is this 1 more? How do you know?” A child puts the towers side by side.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “Now there are ___.”</p><h4>Support</h4><p>A five frame and counters: add a real counter before drawing.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 4 slides and adult-led ideas (five frames and 1 to 5 tracks, The Very Hungry Caterpillar with cubes, a 5-page counting book, a bus route, staircase towers); sheet ideas from the MW4K Adding One Set sheets, redrawn. Materials: five frames, counters, multilink cubes, a floor number track 1 to 5, The Very Hungry Caterpillar book.</p>""",
 }

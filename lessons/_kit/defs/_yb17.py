@@ -419,6 +419,174 @@ def padd(f1, f2, bars=True, split=False, total=True, prompt=None, conv_line=Fals
     D, x, y, f, which = conv(f1, f2)
     d = dict(prompt=prompt or f"Find {fs_(f1)} + {fs_(f2)}.", work=vis(eqa(f1, f2, mixed_line=x + y > D, conv_line=conv_line)))
     if bars:
-        d["svg"] = addbars(f1, f2, total=total, split=split, lab_total=None)
+        d["svg"] = stack(addbars(f1, f2, total=total, split=split, lab_total=None) if bars is True else bars, eqa(f1, f2, mixed_line=x + y > D, conv_line=conv_line), gap=22)
+        del d["work"]
     d.update(kw)
     return d
+
+
+# ---------------------------------------------------------------- mixed numbers
+def M(w, n, d):
+    return ("m", w, n, d)
+
+
+def mrow(t, fill=C1):
+    """one fbars row for a mixed number, a fraction or a whole number of wholes (t = ('w', k, d))."""
+    if t[0] == "m":
+        _, w, n, d = t
+        return R(d, w * d + n, fill=fill, lab=t, nb=w + (1 if n else 0))
+    if t[0] == "w":
+        _, k, d = t
+        return R(d, k * d, fill=fill, lab=None, nb=k)
+    return R(t[1], t[0], fill=fill, lab=t)
+
+
+def mixbars(*items, unit=None, h=38, fs=28):
+    rows = [mrow(t, c) for t, c in zip(items, (C1, C2, C3))]
+    nb = max(r.get("nb") or 1 for r in rows)
+    unit = unit or max(60, min(220, round(400 / nb)))
+    return fbars(rows, unit=unit, h=h, fs=fs, bgap=10)
+
+
+def madd(a, b):
+    """a (mixed) + b (int, fraction or mixed) -> (D, parts) where parts describe the working."""
+    _, w1, n1, d1 = a
+    if isinstance(b, int):
+        return dict(kind="whole", W=w1 + b, n=n1, D=d1, s=n1)
+    if b[0] == "m":
+        _, w2, n2, d2 = b
+    else:
+        w2, (n2, d2) = 0, b
+    D = max(d1, d2)
+    x, y = n1 * (D // d1), n2 * (D // d2)
+    s = x + y
+    W0 = w1 + w2
+    return dict(kind="frac", W0=W0, x=x, y=y, s=s, D=D, W=W0 + s // D, n=s % D, f1=D // d1, f2=D // d2, cross=s >= D)
+
+
+def mtxt(w, n, d):
+    return f"{w}" if n == 0 else (f"{n}/{d}" if w == 0 else f"{w} {n}/{d}")
+
+
+def mwork(a, b, fs=38):
+    """the working lines for a + b (a mixed)."""
+    r = madd(a, b)
+    _, w1, n1, d1 = a
+    if r["kind"] == "whole":
+        return W(xeq([a, "+", str(b), "=", ("m", None, None, d1)], fs=fs))
+    D = r["D"]
+    lines = []
+    if b[0] == "m":
+        _, w2, n2, d2 = b
+        lines.append(xeq([str(w1), "+", str(w2), "=", "box"], fs=fs))
+        lines.append(xeq([(n1, D) if d1 == D else (None, D), "+", (n2, D) if d2 == D else (None, D), "=", (None, D)], fs=fs))
+        lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
+        if r["cross"]:
+            lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
+    else:
+        n2, d2 = b
+        lines.append(xeq([("m", w1, n1 if d1 == D else None, D), "+", (n2, D) if d2 == D else (None, D), "=", ("m", None, None, D)], fs=fs))
+        if r["cross"]:
+            lines.append(xeq(["=", ("m", None, None, D)], fs=fs))
+    return W(col(*lines, gap=4))
+
+
+def pmix(m1, m2, bars=True, prompt=None, **kw):
+    bt = ("w", m2, m1[3]) if isinstance(m2, int) else m2
+    d = dict(prompt=prompt or f"Find {fs_(m1)} + {fs_(m2)}.", work=vis(mwork(m1, m2)))
+    if bars:
+        d["svg"] = stack(mixbars(m1, bt) if bars is True else bars, mwork(m1, m2), gap=22)
+        del d["work"]
+    d.update(kw)
+    return d
+
+
+def ans_mix(a, b):
+    r = madd(a, b)
+    if r["kind"] == "whole":
+        return mtxt(r["W"], r["n"], r["D"])
+    _, w1, n1, d1 = a
+    if b[0] == "m":
+        _, w2, n2, d2 = b
+        s = f"{w1} + {w2} = {r['W0']}; {r['x']}/{r['D']} + {r['y']}/{r['D']} = {r['s']}/{r['D']}"
+    else:
+        s = f"{mtxt(w1, r['x'], r['D'])} + {r['y']}/{r['D']}"
+    s += f" = {mtxt(r['W0'], r['s'], r['D'])}" if not b[0] == "m" else f"; {mtxt(r['W0'], r['s'], r['D'])}"
+    if r["cross"]:
+        s += f" = {mtxt(r['W'], r['n'], r['D'])}"
+    return s
+
+
+def n_mix(a, b, you=True, tools=None, **kw):
+    """note for a + b where a is a mixed number and b a whole number, a fraction or a mixed number."""
+    r = madd(a, b)
+    _, w1, n1, d1 = a
+    A = fs_(a)
+    if r["kind"] == "whole":
+        Bt = str(b)
+        pt = f"Partition {A} into {w1} and {n1}/{d1}. Add the wholes: {w1} + {b} = {r['W']}. The fraction stays {n1}/{d1}. Answer {mtxt(r['W'], n1, d1)}."
+        st = [f"Partition: {A} = {w1} + {n1}/{d1}.", f"Add the wholes: {w1} + {b} = {r['W']}.", f"Keep {n1}/{d1}: write {mtxt(r['W'], n1, d1)}."]
+        ell = f"Frame: “The whole is ___. The fraction is ___.” Point to {w1}, then to {n1}/{d1}."
+        tier2 = f"Bars: {w1} full bars and {n1}/{d1}; add {b} more full bars, then count the full bars."
+        watch = f"Adding {b} to the numerator ({w1} {n1 + b}/{d1}). Response: “{b} is wholes. Add it to the wholes.”"
+        tl = tools or [tools_mx(r["W"], n1, d1), tools_fb(d1, r["W"] * d1 + n1)]
+    else:
+        D = r["D"]
+        mixed2 = b[0] == "m"
+        Bt = fs_(b)
+        conv_t = []
+        if d1 != D:
+            conv_t.append(f"{n1}/{d1} = {r['x']}/{D}")
+        bn, bd = (b[2], b[3]) if mixed2 else b
+        if bd != D:
+            conv_t.append(f"{bn}/{bd} = {r['y']}/{D}")
+        ct = (" Make the denominators the same: " + ", ".join(conv_t) + ".") if conv_t else ""
+        if mixed2:
+            pt = (f"Partition both. Wholes: {w1} + {b[1]} = {r['W0']}.{ct} Parts: {r['x']}/{D} + {r['y']}/{D} = {r['s']}/{D}. "
+                  f"Recombine: {mtxt(r['W0'], r['s'], D)}.")
+            st = [f"Add the wholes: {w1} + {b[1]} = {r['W0']}."]
+        else:
+            pt = f"Keep the whole {w1}.{ct} Add the parts: {r['x']}/{D} + {r['y']}/{D} = {r['s']}/{D}. Answer {mtxt(r['W0'], r['s'], D)}."
+            st = [f"Keep the whole: {w1}."]
+        if conv_t:
+            st.append("Change: " + ", ".join(conv_t) + ".")
+        st.append(f"Add the parts: {r['x']} + {r['y']} = {r['s']}. Keep {D}.")
+        if r["cross"]:
+            pt += f" {r['s']}/{D} is more than 1: {r['s']}/{D} = 1 {r['n']}/{D}, so the total is {mtxt(r['W'], r['n'], D)}." if r['n'] else \
+                  f" {r['s']}/{D} = 1 whole, so the total is {r['W']}."
+            st.append(f"{r['s']}/{D} = 1 {r['n']}/{D}. Write {mtxt(r['W'], r['n'], D)}.")
+        else:
+            st.append(f"Write {mtxt(r['W0'], r['s'], D)}.")
+        ell = ("Frame: “I add the wholes. Then I add the parts.”" if mixed2 else "Frame: “The whole stays ___. I add the parts.”") + \
+              (f" Point to the denominators: “same or different?”" if conv_t else "")
+        tier2 = (f"Bars: shade the parts in two colors and count them on a bar of {D}." if not r["cross"] else
+                 f"Bars of {D}: shade {r['s']} parts, ring {D} of them (1 whole), count the {r['n']} left.")
+        watch = (f"Adding the denominators ({n1 + bn}/{d1 + bd}). Response: “The denominator names the parts. It stays {D}.”" if not r["cross"]
+                 else f"Leaving {mtxt(r['W0'], r['s'], D)}. Response: “{r['s']}/{D} is more than 1. Make 1 more whole.”")
+        if not mixed2 and not r["cross"] and d1 == D == bd:
+            watch = f"Dropping the whole ({r['s']}/{D}). Response: “Where did the {w1} go? Keep the whole.”"
+        tl = tools or [tools_mx(r["W"], r["n"], D), tools_fb(D, r["s"])]
+    if you:
+        st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
+    d = dict(intro=f"We find {A} + {Bt}.", point=pt, steps=st, ell=ell, tier2=tier2, watch=watch, tools=tl)
+    if you:
+        d["tell"] = "“Wholes with wholes. Parts with parts.”"
+    d.update(kw)
+    return d
+
+
+def part_mixed(m, fs=40):
+    """part-whole picture of a mixed number: the mixed number on top, its whole and its fraction below."""
+    from defs._g4_fractions import _tok, _tok_w
+    _, w, n, d = m
+    Wd = 360
+    top_w = _tok_w(m, fs) + 30
+    body = f'<rect x="{(Wd - top_w) / 2:.1f}" y="6" width="{top_w:.1f}" height="{fs * 2.5:.1f}" rx="14" fill="#eef5fc" stroke="{INK}" stroke-width="3"/>'
+    body += _tok((Wd - top_w) / 2 + 15, 6 + fs * 1.25, m, fs)
+    y2 = 6 + fs * 2.5 + 60
+    for cx, it in ((90, str(w)), (270, (n, d))):
+        bw = _tok_w(it, fs) + 40
+        body += f'<line x1="{Wd / 2:.1f}" y1="{6 + fs * 2.5:.1f}" x2="{cx}" y2="{y2}" stroke="{INK}" stroke-width="3"/>'
+        body += f'<rect x="{cx - bw / 2:.1f}" y="{y2}" width="{bw:.1f}" height="{fs * 2.5:.1f}" rx="14" fill="#fff6dc" stroke="{INK}" stroke-width="3"/>'
+        body += _tok(cx - _tok_w(it, fs) / 2, y2 + fs * 1.25, it, fs)
+    return svg._svg(Wd, round(y2 + fs * 2.5 + 8), body)

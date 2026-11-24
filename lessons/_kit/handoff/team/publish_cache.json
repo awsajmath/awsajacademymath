@@ -1,0 +1,52 @@
+{
+ "G4_Multiples": {
+  "hash": "22034c12ac533c8233d040d41aeb2fcc18ad52f33e40e138aba733cffdf3b42e",
+  "pass": false,
+  "reasons": [
+   "fraction: 15 slash fraction(s) (slides: \"1/4\" in \",000. ___ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/\"; slides: \"1/6\" in \"__ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/4 ○ 3/8\" ...)"
+  ],
+  "checked": "2026-11-24 20:36"
+ },
+ "G1_Compare_number_sentences": {
+  "hash": "cbf0c5d0536881209fe8448b2bfd3115839ab66f5ef92948c1b9fd6f791b5452",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:36"
+ },
+ "G1_Compose_and_recompose_shapes": {
+  "hash": "35e57763b707c76db9fc4cb0007a1ea0fc33f97a85dc1963f141eb576931f490",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 center: answer line off center: 26.6 mm left, 20.8 mm right)"
+  ],
+  "checked": "2026-11-24 20:37"
+ },
+ "G1_Count_on_to_120": {
+  "hash": "3429e6cf7b4e01b316b51d4d6f087d722f5406aeb89b440c4f512f1e00f20559",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:38"
+ },
+ "G1_Doubling_and_halving": {
+  "hash": "4ad586893917fa6304ef278e3de062b30739be7439c95f5792e47b31891d3aba",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p0 Extra Practice pages: Extra Practice sheet is 3 pages, cap is 2 ...)"
+  ],
+  "checked": "2026-11-24 20:39"
+ },
+ "G1_Introduce_the_multiplication_symbol": {
+  "hash": "cbe58f483cbaa3e21f2f6f7df8c8a11d820a640bd391becbecf5d7fe4f0200e0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:40"
+ },
+ "G1_Missing_number_problems": {
+  "hash": "0a7964b842f0ff2d617bcab685c7ec08c5b29ad295028646abe4afce3260b22c",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-24 20:40"
+ }
+}

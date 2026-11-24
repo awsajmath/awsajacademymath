@@ -42,12 +42,12 @@ L = dict(
     ido=[
         padd((2, 3), (5, 6), conv_line=True, a="4/6 + 5/6 = 9/6 = 1 3/6"),
         padd((3, 4), (7, 12), conv_line=True, a="9/12 + 7/12 = 16/12 = 1 4/12"),
-        padd((11, 20), (4, 5), bars=False, svg=scale(4, 5, 4), a="4/5 = 16/20; 11/20 + 16/20 = 27/20 = 1 7/20"),
+        padd((11, 20), (4, 5), bars=scale(4, 5, 4, n2=None), a="4/5 = 16/20; 11/20 + 16/20 = 27/20 = 1 7/20"),
     ],
     wedo=[
         padd((1, 2), (3, 4), a="2/4 + 3/4 = 5/4 = 1 1/4"),
         padd((4, 5), (7, 10), total=False, a="8/10 + 7/10 = 15/10 = 1 5/10"),
-        padd((7, 8), (1, 2), bars=False, svg=scale(1, 2, 4), a="1/2 = 4/8; 7/8 + 4/8 = 11/8 = 1 3/8"),
+        padd((7, 8), (1, 2), bars=scale(1, 2, 4, n2=None), a="1/2 = 4/8; 7/8 + 4/8 = 11/8 = 1 3/8"),
         dict(prompt="Tiny says 5/6 + 1/2 = 2 2/6. Is Tiny right?", svg=addbars((5, 6), (1, 2), lab_total=None, unit=200),
              work=choices(["Yes", "No"]), a="No. 5/6 + 3/6 = 8/6 = 1 2/6."),
     ],

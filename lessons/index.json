@@ -204,6 +204,17 @@
    "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5"
   },
   {
+   "id": "G1_Equal_and_unequal_parts",
+   "grade": "G1",
+   "title": "Equal and unequal parts",
+   "path": "lessons/g1-equal-and-unequal-parts/",
+   "sheet": "lessons/g1-equal-and-unequal-parts/sheet.pdf",
+   "extra": "lessons/g1-equal-and-unequal-parts/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Summer Block 1 · Step 2",
+   "ccss": "1.G.A.3"
+  },
+  {
    "id": "G1_Estimate_numbers_on_a_number_line",
    "grade": "G1",
    "title": "Estimate numbers on a number line",
@@ -262,7 +273,7 @@
    "path": "lessons/g1-multiplication-sentences/",
    "sheet": "lessons/g1-multiplication-sentences/sheet.pdf",
    "extra": "lessons/g1-multiplication-sentences/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
    "ccss": "3.OA.A.1"
   },
@@ -748,6 +759,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Area_as_multiplication",
+   "grade": "G3",
+   "title": "Area as multiplication",
+   "path": "lessons/g3-area-as-multiplication/",
+   "sheet": "lessons/g3-area-as-multiplication/sheet.pdf",
+   "extra": "lessons/g3-area-as-multiplication/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #28",
+   "ccss": "3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B"
+  },
+  {
    "id": "G3_Build_a_line_plot_from_inch_measurements",
    "grade": "G3",
    "title": "Build a line plot from inch measurements",
@@ -797,6 +819,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 2",
    "ccss": "3.NF.A.1"
+  },
+  {
+   "id": "G3_Distributive_and_additive_area",
+   "grade": "G3",
+   "title": "Distributive and additive area",
+   "path": "lessons/g3-distributive-and-additive-area/",
+   "sheet": "lessons/g3-distributive-and-additive-area/sheet.pdf",
+   "extra": "lessons/g3-distributive-and-additive-area/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #29",
+   "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
   },
   {
    "id": "G3_Efficient_multiplication",
@@ -849,6 +882,17 @@
    "ccss": "2.NBT.B.8, 4.NBT.A.1"
   },
   {
+   "id": "G3_Find_the_rule_in_an_input_output_table",
+   "grade": "G3",
+   "title": "Find the rule in an input-output table",
+   "path": "lessons/g3-find-the-rule-in-an-input-output-table/",
+   "sheet": "lessons/g3-find-the-rule-in-an-input-output-table/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #24",
+   "ccss": "3.OA.D.9"
+  },
+  {
    "id": "G3_Fractions_on_a_number_line",
    "grade": "G3",
    "title": "Fractions on a number line",
@@ -865,9 +909,31 @@
    "path": "lessons/g3-informal-written-methods-for-multiplication/",
    "sheet": "lessons/g3-informal-written-methods-for-multiplication/sheet.pdf",
    "extra": "lessons/g3-informal-written-methods-for-multiplication/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 8",
    "ccss": "3.OA.B.5, 4.NBT.B.5"
+  },
+  {
+   "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+   "grade": "G3",
+   "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+   "path": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+   "sheet": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/sheet.pdf",
+   "extra": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #30",
+   "ccss": "3.MD.A.2"
+  },
+  {
+   "id": "G3_Measure_to_the_half_and_quarter_inch",
+   "grade": "G3",
+   "title": "Measure to the half and quarter inch",
+   "path": "lessons/g3-measure-to-the-half-and-quarter-inch/",
+   "sheet": "lessons/g3-measure-to-the-half-and-quarter-inch/sheet.pdf",
+   "extra": "lessons/g3-measure-to-the-half-and-quarter-inch/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #31",
+   "ccss": "3.MD.B.4"
   },
   {
    "id": "G3_Multiply_three_numbers",
@@ -941,6 +1007,17 @@
    "ccss": "3.G.A.2"
   },
   {
+   "id": "G3_Patterns_on_the_multiplication_table",
+   "grade": "G3",
+   "title": "Patterns on the multiplication table",
+   "path": "lessons/g3-patterns-on-the-multiplication-table/",
+   "sheet": "lessons/g3-patterns-on-the-multiplication-table/sheet.pdf",
+   "extra": "lessons/g3-patterns-on-the-multiplication-table/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #23",
+   "ccss": "3.OA.D.9, 3.OA.C.7"
+  },
+  {
    "id": "G3_Properties_of_multiplication",
    "grade": "G3",
    "title": "Properties of multiplication: commutative, identity and distributive",
@@ -1012,6 +1089,17 @@
    "ccss": "3.NBT.A.1"
   },
   {
+   "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+   "grade": "G3",
+   "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+   "path": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+   "sheet": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/sheet.pdf",
+   "extra": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #27",
+   "ccss": "3.NBT.A.2, 3.OA.D.8"
+  },
+  {
    "id": "G3_Subtract_from_mixed_numbers",
    "grade": "G3",
    "title": "Subtract from mixed numbers",
@@ -1050,6 +1138,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 4",
    "ccss": "4.NBT.A.1, 4.NBT.A.2"
+  },
+  {
+   "id": "G3_Two_step_word_problems_with_the_four_operations",
+   "grade": "G3",
+   "title": "Two-step word problems with the four operations",
+   "path": "lessons/g3-two-step-word-problems-with-the-four-operations/",
+   "sheet": "lessons/g3-two-step-word-problems-with-the-four-operations/sheet.pdf",
+   "extra": "lessons/g3-two-step-word-problems-with-the-four-operations/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #25",
+   "ccss": "3.OA.D.8"
   },
   {
    "id": "G3_Understand_improper_fractions",
@@ -1098,7 +1197,7 @@
    "path": "lessons/g4-add-fractions-with-total-greater-than-1/",
    "sheet": "lessons/g4-add-fractions-with-total-greater-than-1/sheet.pdf",
    "extra": "lessons/g4-add-fractions-with-total-greater-than-1/extra.pdf",
-   "slides": 20,
+   "slides": 22,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 11",
    "ccss": "4.NF.B.3"
   },
@@ -1108,8 +1207,8 @@
    "title": "Add fractions within 1",
    "path": "lessons/g4-add-fractions-within-1/",
    "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
    "ccss": "4.NF.B.3"
   },
@@ -1123,6 +1222,17 @@
    "slides": 20,
    "wrm": "Custom CCSS lesson · #28",
    "ccss": "4.NF.C.5"
+  },
+  {
+   "id": "G4_Add_to_a_mixed_number",
+   "grade": "G4",
+   "title": "Add to a mixed number",
+   "path": "lessons/g4-add-to-a-mixed-number/",
+   "sheet": "lessons/g4-add-to-a-mixed-number/sheet.pdf",
+   "extra": "lessons/g4-add-to-a-mixed-number/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 12",
+   "ccss": "4.NF.B.3"
   },
   {
    "id": "G4_Angles_are_additive",
@@ -1911,6 +2021,17 @@
    "slides": 20,
    "wrm": "Custom CCSS lesson · #59",
    "ccss": "K.G.B.5"
+  },
+  {
+   "id": "K_Compare_numbers",
+   "grade": "K",
+   "title": "Compare numbers",
+   "path": "lessons/k-compare-numbers/",
+   "sheet": "lessons/k-compare-numbers/sheet.pdf",
+   "extra": "lessons/k-compare-numbers/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 13",
+   "ccss": "K.CC.C.7"
   },
   {
    "id": "K_Compare_numbers_to_20",

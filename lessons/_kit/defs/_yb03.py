@@ -194,3 +194,9 @@ def split_tree(top, left, right, w=240, fs=28):
             + node(cx, 26, top) + node(cx - 80, 122, left) + node(cx + 80, 122, right))
     s = svg._svg(w, 152, body)
     return _w(s) if None in (top, left, right) else s
+
+
+def shown(s):
+    """a picture students only look at (ten frames, charts): its white cells are not write-in cells, so the sheet
+    sizes it as a picture, not by the number space."""
+    return s.replace('fill="white"', 'fill="#fefefe"')

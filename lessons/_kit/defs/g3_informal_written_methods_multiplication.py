@@ -5,7 +5,7 @@ for each group, number lines with one jump for each ten (10 × 3) and one for th
 “× 3 =” under each part (defs/_yb04.py)."""
 import svg
 from lessons import BOX, choices, money_svg
-from defs._yb04 import b10_groups, finish, N, guide, warm_guide, gd, W, vis, fr, big, split_mult, jumpline, T
+from defs._yb04 import eq, b10_groups, finish, N, guide, warm_guide, gd, W, vis, fr, big, split_mult, jumpline, T
 
 
 def b10_rows(tens, ones, times, s=12):
@@ -19,7 +19,7 @@ def line_for(n, m, write=False, wrong_tens=None):
     t, o = divmod(n, 10)
     k = t if wrong_tens is None else wrong_tens
     jumps = [(10 * m, f"10 × {m}")] * k + ([(o * m, f"{o} × {m}")] if o else [])
-    return jumpline(0, jumps, W=620, fs=24, write=write)
+    return jumpline(0, jumps, W=560, fs=28, write=write)
 
 
 PW = lambda n, m: f"{n} × {m} = {BOX} + {BOX} = {BOX}"
@@ -34,15 +34,15 @@ L = dict(
     wrm="WRM Year 4 · Spring Block 1 · Step 8",
     warm4=[
         W(big("56 + 37 ="), "93", "56 + 37 = ___", "Add and subtract", "fluency", calc=True),
-        W(f'Complete.{big(f"1 = {BOX}/5")}', "5/5", "1 whole = ___ fifths", "Fractions", "last week"),
+        W(f'Circle the greater fraction.{choices(["3/8", "5/8"])}', "5/8", "Circle the greater fraction: 3/8 or 5/8.", "Fractions", "last week"),
         W(f'Write the time.{vis(svg.clock(9, 20, r=70))}{fr(f"{BOX} : {BOX}")}', "9:20", "What time is it? (9:20)", "Time", "last month"),
         W(f'Write the total.{vis(money_svg([], [50, 25, 10], grade="Grade 3"))}{fr(f"QR {BOX}")}', "QR 0.85",
           "A 0.50 coin, a 0.25 coin and a 0.10 coin. Total = QR ___", "Money", "last term"),
     ],
     prereq=[
-        dict(q=f'Partition 24.{vis(svg.part_whole(24, [None, None], r=34))}', a="20 and 4", slide="Partition 24 into tens and ones."),
-        dict(q=big(f"20 × 3 = {BOX}"), a="60", slide="20 × 3 = ___"),
-        dict(q=big(f"60 + 12 = {BOX}"), a="72", slide="60 + 12 = ___"),
+        dict(q=vis(eq(["24", "=", None, "+", "4"], fs=34, bw=70, bh=50)), a="20", slide="24 = ___ + 4"),
+        dict(q=vis(eq(["20", "×", "3", "=", None], fs=34, bw=70, bh=50)), a="60", slide="20 × 3 = ___"),
+        dict(q=vis(eq(["60", "+", "12", "=", None], fs=34, bw=70, bh=50)), a="72", slide="60 + 12 = ___"),
     ],
     intro=dict(
         vocab=[("partition", "split a number into tens and ones"), ("multiply", "make equal groups: 24 × 3 is 3 groups of 24"),
@@ -59,9 +59,6 @@ L = dict(
         dict(wide=True, prompt="Work out 42 × 3 on the number line.", svg=line_for(42, 3),
              work=fr(f"42 × 3 = {BOX}"), a="126 (30 + 30 + 30 + 30 + 6)",
              notes="SAY: '42 is 4 tens and 2 ones.' One jump of 10 × 3 = 30 for each ten: 30, 60, 90, 120. 'Then the ones: 2 × 3 = 6.' 120 + 6 = 126."),
-        dict(prompt="Work out 28 × 4 with a part-whole model.", svg=split_mult(28, 4),
-             work=fr(PW(28, 4)), a="20 × 4 = 80. 8 × 4 = 32. 28 × 4 = 80 + 32 = 112.",
-             notes="SAY: 'Partition 28: 20 and 8.' 'Multiply each part by 4: 20 × 4 = 80, 8 × 4 = 32.' 'Add the parts: 80 + 32 = 112.'"),
     ],
     wedo=[
         dict(prompt="Work out 23 × 4 with base 10.", svg=b10_rows(2, 3, 4),
@@ -74,19 +71,19 @@ L = dict(
              work=choices(["Yes", "No"]) + fr(f"34 × 7 = {BOX}"), a="No. 34 has 3 tens, so 3 jumps of 70. 70 + 70 + 70 + 28 = 238.",
              notes="ASK: 'How many tens in 34?' (3.) 'How many jumps of 10 × 7 did Tiny make?' (2.) Add the missing jump: 210 + 28 = 238."),
         dict(calc=False, prompt="Sam partitions 43 × 5: 40 × 5 = 200, 3 × 5 = 15, total 215. Use Sam's method for 27 × 6.",
-             work=fr(f"20 × 6 = {BOX}") + fr(f"7 × 6 = {BOX}") + fr(f"27 × 6 = {BOX}"), a="120, 42. 27 × 6 = 162.",
+             work=fr(PW(27, 6)), a="27 × 6 = 120 + 42 = 162",
              notes="SAY: 'Sam partitions 43 into 40 and 3, multiplies each part, then adds.' Do 27 × 6 together: 120 + 42 = 162."),
     ],
     youdo=[
         dict(stars=1, prompt="Work out 32 × 3 with the part-whole model.", svg=split_mult(32, 3), work=fr(PW(32, 3)), a="90 + 6 = 96"),
         dict(stars=1, prompt="Work out 13 × 4 with base 10.", svg=b10_rows(1, 3, 4),
              work=fr(PW(13, 4)), a="40 and 12. 13 × 4 = 40 + 12 = 52."),
-        dict(calc=False, stars=1, prompt="Complete.", work=fr(f"20 × 4 = {BOX}") + fr(f"1 × 4 = {BOX}") + fr(f"21 × 4 = {BOX}"), a="80, 4. 21 × 4 = 84."),
+        dict(calc=False, stars=1, prompt="Partition 21. Multiply each part by 4. Add the parts.", work=fr(PW(21, 4)), a="21 × 4 = 80 + 4 = 84"),
         dict(stars=2, wide=True, prompt="Work out 32 × 5 on the number line. Write the numbers.", svg=line_for(32, 5, write=True),
              work=fr(f"32 × 5 = {BOX}"), a="50, 100, 150, 160. 32 × 5 = 160."),
         dict(stars=2, prompt="Work out 31 × 7 with the part-whole model.", svg=split_mult(31, 7), work=fr(PW(31, 7)), a="210 + 7 = 217"),
         dict(calc=False, stars=2, prompt="Partition 36. Multiply each part by 3. Add the parts.",
-             work=fr(f"30 × 3 = {BOX}") + fr(f"6 × 3 = {BOX}") + fr(f"36 × 3 = {BOX}"), a="90, 18. 36 × 3 = 108."),
+             work=fr(PW(36, 3)), a="36 × 3 = 90 + 18 = 108"),
         dict(stars=3, prompt="There are 6 buses. Each bus has 35 seats. Find the seats.", work=fr(PW(35, 6)) + fr(f"{BOX} seats"),
              a="35 × 6 = 180 + 30 = 210 seats"),
         dict(stars=3, prompt="Omar says 35 × 4 = 12 + 20 = 32. Is Omar correct?", work=choices(["Yes", "No"]) + fr(f"35 × 4 = {BOX} + {BOX} = {BOX}"),
@@ -107,7 +104,7 @@ L["guide"] = guide(
     model="Base 10 (the number once for each group), then a number line (one jump of 10 × 3 for each ten), then a part-whole tree.",
     avoid="The formal column method (Steps 9 and 10). “Multiply the 3 by 4” for the tens: say “30 × 4”.",
     strands=["add and subtract", "fractions", "time", "money"],
-    checks=["Partition 24: 20 and 4.", "Multiply a multiple of 10: 20 × 3 = 60.", "Add the parts: 60 + 12 = 72."],
+    checks=["Partition 24: 24 = 20 + 4.", "Multiply a multiple of 10: 20 × 3 = 60.", "Add the parts: 60 + 12 = 72."],
     gate="if partitioning or 20 × 3 = 60 are not secure, students will multiply tens as ones. Secure “2 tens × 3 = 6 tens = 60” with base 10 first.",
     vocab=[("partition", "split a number into tens and ones"), ("multiply", "make equal groups: 24 × 3 is 3 groups of 24"),
            ("total", "all the parts added together")],
@@ -115,7 +112,7 @@ L["guide"] = guide(
            "“Is it 3 × 8, or 30 × 8?”"],
     routine="Partition, multiply each part, add the parts, check. Rehearse the stem: choral, partner, alone.",
     route=["Base 10: 24 three times. 6 tens = 60, 12 ones = 12, 60 + 12 = 72.", "Number line: 42 × 3, four jumps of 30, one jump of 6.",
-           "Part-whole: 28 × 4 = 80 + 32 = 112."],
+           "Part-whole (Learn box and You Do): partition, multiply each part, add."],
     ido_watch=["<b>Multiplies tens as ones:</b> “Is it 2 or 20? Show 20 with rods.”", "<b>Forgets to add the parts:</b> “You found both parts. Now add them.”"],
     talk="Partner A multiplies the tens, partner B multiplies the ones; together they add the parts and say the stem.",
     wedo_watch=["<b>Too few ten-jumps (Tiny):</b> “How many tens in 34? Count the jumps.”", "<b>Adds instead of multiplies a part:</b> “× first, + at the end.”"],
@@ -144,7 +141,7 @@ EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
 finish(L, {
     "prereq": [
         N("In this problem we partition 24.", "24 is 2 tens and 4 ones, so 24 = 20 + 4.",
-          ["Say: “24 is 2 tens and 4 ones.”", "Write 20 in one part.", "Write 4 in the other part."],
+          ["Say: “24 is 2 tens and 4 ones.”", "2 tens = 20.", "Write 20."],
           "Frame: “24 is ___ and ___.”", "Build 24 with 2 rods and 4 cubes.",
           "Writing 2 and 4. Response: “What is the 2 worth?”", tools=[PWT(24), BU(2, 4)]),
         N("In this problem we multiply 20 × 3.", "2 tens × 3 = 6 tens = 60.",
@@ -167,11 +164,6 @@ finish(L, {
           ["Count the tens in 42: 4.", "Jump 30 four times: 30, 60, 90, 120.", "Jump the ones: 2 × 3 = 6.", "Land on 126."],
           "Frame: “4 jumps of 30 is ___.”", "Count the jumps with a finger.",
           "Making 3 ten-jumps. Response: “How many tens in 42?”", tools=[NL(42, 3)], student="“42 × 3 = 120 + 6 = 126.”"),
-        N("In this problem we work out 28 × 4 with a part-whole model.", "Partition 28 into 20 and 8. Multiply each part by 4. Add: 80 + 32 = 112.",
-          ["Partition 28: 20 and 8.", "20 × 4 = 80.", "8 × 4 = 32.", "Add: 80 + 32 = 112."],
-          "Frame: “20 × 4 = ___. 8 × 4 = ___.”", "Use the multiplication chart for 8 × 4 (column 8, down to row 4).",
-          "Forgetting to add. Response: “Two parts. Now find the total.”", tools=[PWT(28), {"k": "multchart", "col": 8, "row": 4}],
-          student="“28 × 4 = 80 + 32 = 112.”"),
     ],
     "wedo": [
         N("In this problem we work out 23 × 4 with base 10.", "4 groups of 23: 8 tens = 80 and 12 ones. 80 + 12 = 92.",

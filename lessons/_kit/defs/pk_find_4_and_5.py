@@ -121,7 +121,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the last number you say tells how many. A spread-out 4 is not more than a close-together 5: count to check.</div>
 <h4>Key model</h4><p>Picture cards (chicks, dice, pencils) sorted into a 4 hoop and a 5 hoop.</p>
 <h4>Avoid</h4><p>Adding or taking away, writing numerals, and counting past 5. Calling a bigger or spread-out picture “more” without counting.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: size, sorting.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud; children point first, then circle. Rotate: size, sorting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Say the number names 1 to 5 in order: touch 5 stones.</li><li>Touch and count 3 apples; the last number tells how many: 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 4 objects touching each one once, pause. Count real objects one by one, moving each into a line, before any dice or pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>altogether</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
@@ -135,19 +135,19 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: count, recognize, find 4 and 5. Do 4 before 5. Leave the spread-out stars (★★) and the dice drawing (★★★) until counting 4 and 5 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I counted ___.” “There are 4 / 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 1 slides and adult-led ideas (hoop sort, picture cards, feely bag); sheet ideas from the MW4K Count the Pictures and Identifying Number 4s sheets, redrawn. Materials: 2 hoops, picture cards showing 4 and 5, multilink cubes, a feely bag, counters, a big dice.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: hold up a real big ball and a small ball; line up 3 toy cars; put real fruit and a toy car on the table and ask “Can we eat it?”")
 for p, g in zip(L["prereq"], [
-    _gd(point="Say the number names 1 to 5 in order.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
+    _gd(point="Say the number names 1 to 5 in order: each number is 1 more, one for each stone.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
         tier2="Put 5 real mats on the floor; the child jumps from mat to mat and says each number.",
         watch="Saying numbers out of order (1, 2, 4). Response: chant 1 to 5 slowly together, pointing to each stone."),
-    _gd(point="Touch each one; the last number tells how many.", say="“How many apples altogether?”", ell="Frame: “There are 3 apples.”",
+    _gd(point="Touch each one; the last number tells how many.", say="“How many apples altogether? How do you know?”", ell="Frame: “There are 3 apples.”",
         tier2="Give 3 real counters; the child moves each one as they count.",
-        watch="Counting again from 1 when asked how many. Response: “You said 3. So there are 3.”",
+        watch="Counting again from 1 when asked how many. Response: “You said 3 last. The last number tells how many. So there are 3.”",
         stuck="Gate: if a child cannot count 4 objects touching each once, count real objects in a line before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Touch each one and say a number. The last number tells how many.",
@@ -155,7 +155,7 @@ L["learn_guide"] = _gd(point="Touch each one and say a number. The last number t
                        student="“There are 4 ___. I counted 4.” Rehearse: choral, partner, on your own.",
                        tier2="Model first with real objects on a five frame or in a line. Leave them out while the child says the total.")
 for p, g in zip(L["ido"], [
-    _gd(point="Touch and count 4 chicks; the last number is how many.", say="“Touch each one. One number for each.”", student="“There are 4 chicks.”",
+    _gd(point="Touch and count 4 chicks; the last number is how many.", say="“Touch each one. One number for each. How many? How do you know?”", student="“There are 4 chicks.”",
         ell="Children echo each number and show a finger for each chick.", tier2="Count 4 toy animals moved one by one into a line.",
         watch="Skipping a chick or saying 5. Response: “Touch each one once. Let's count again together.”"),
     _gd(point="5 looks different as strawberries and as a dice, but it is the same amount.", say="“How many dots? We know this pattern. Count to check.”",
@@ -163,13 +163,13 @@ for p, g in zip(L["ido"], [
         watch="Thinking the spread-out strawberries are more. Response: “Count them. 5 and 5. Same amount.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Match a picture to the number 4 or 5.", say="“This shows ___.”", student="“There are 5 dots.” “There are 4 pencils.”",
+    _gd(point="Match a picture to 4 or 5: count it, because big things are not always more.", say="“This shows ___. How do you know?”", student="“There are 5 dots.” “There are 4 pencils.”",
         ell="Say the number word as you point to the card: four, five.", tier2="Forced choice: “Is this 4 or 5?” before “How do you know?”",
         watch="Joining the pencil pot to 5 because it is big. Response: “Count the pencils. Touch each one.”"),
     _gd(point="Count each card, then sort it into the 4 hoop or the 5 hoop.", say="“Does it show 4 or 5? Count to check.”", student="“It shows 5. It goes in the 5 hoop.”",
         ell="Stand up for 5, sit down for 4. Say “4” or “5” together.", tier2="Start with 4 only (find the cards that show 4), then add 5.",
         watch="Guessing from a glance at a new pattern. Response: “We know dice patterns. For the others, count to check.”"),
-    _gd(point="Say the total in a sentence.", say="“How many pencils? Say it all.”", student="“There are 5 pencils.”",
+    _gd(point="Say the total in a sentence: the number and what we counted.", say="“How many pencils? Say it all.”", student="“There are 5 pencils.”",
         ell="Stem on the board: “There are ___ ___.” Choral, partner, then alone.", tier2="Touch real pencils while the class counts.",
         watch="Saying only “5”. Response: “5 what? There are 5 ...”"),
     _gd(point="Count by touch, without looking.", say="“How do you know it has 4 cubes?”", student="“I counted 4.”",
@@ -180,7 +180,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Count 5 ducks and find the number 5.", ell="Frame: “There are 5 ducks.”", tier2="Put a counter on each duck as you count.",
         steps="1. Touch each duck. 2. Say 1, 2, 3, 4, 5. 3. The last number is 5. 4. Circle 5.", tell="“Touch each one. The last number tells how many.”",
         watch="Circling 4 (missed a duck). Response: “Touch each duck again, slowly.”"),
-    _gd(point="Count out 4 from a group of 5.", ell="Say “color 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
+    _gd(point="Count out 4 from a group of 5: stop when you say 4, because 4 is how many we need.", ell="Say “color 4” and show 4 fingers.", tier2="Count out 4 real counters first and put one on each ball.",
         steps="1. Touch a ball, say 1, color it. 2. Then 2, 3, 4. 3. Stop at 4. 4. One ball stays white.", tell="“Stop when you say 4.”",
         watch="Coloring all 5. Response: “How many did you color? We need 4. Stop at 4.”"),
     _gd(point="★★ A spread-out 4 is not more than a close-together 5.", ell="Frame: “There are 5 stars.”", tier2="Put a counter on each star, then line the counters up.",

@@ -63,6 +63,47 @@ def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))
 def bar(label, title, sec):
     return f'<div class="bar" style="background:{SEC[sec]}"><span>{esc(label)}</span><small>{esc(title)}</small></div>'
 
+# ---------- stacked fractions (teacher rule: never "4/6"; numerator over a bar over denominator, same size as the text)
+VULGAR = {"½": (1, 2), "⅓": (1, 3), "⅔": (2, 3), "¼": (1, 4), "¾": (3, 4), "⅕": (1, 5), "⅖": (2, 5), "⅗": (3, 5), "⅘": (4, 5),
+          "⅙": (1, 6), "⅚": (5, 6), "⅐": (1, 7), "⅛": (1, 8), "⅜": (3, 8), "⅝": (5, 8), "⅞": (7, 8), "⅑": (1, 9), "⅒": (1, 10)}
+FRAC_RE = re.compile(r"(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])|([" + "".join(VULGAR) + r"])")
+FRAC_CSS = (".sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}"
+            ".sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}"
+            ".sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}")
+
+
+def frac_html(n, d, whole=None):
+    w = f'<span class="mixw">{whole}</span>' if whole else ""
+    return f'{w}<span class="sfrac"><span class="fn">{n}</span><span class="fd">{d}</span></span>'
+
+
+def stack_fracs(html):
+    """Every "4/6", "1 1/4" and "¾" in the visible text of html becomes a stacked fraction. Tags, attributes, <svg>,
+    <style>, <script>, <template> attributes and URLs are left alone (SVG pictures draw their own fractions)."""
+    if not html or not (("/" in html) or any(c in html for c in VULGAR)): return html
+    out, i = [], 0
+    skip = re.compile(r"<(svg|style|script)\b.*?</\1>|<[^>]+>|https?://\S+", re.S | re.I)
+    for m in skip.finditer(html):
+        out.append(_frac_text(html[i:m.start()])); out.append(m.group(0)); i = m.end()
+    out.append(_frac_text(html[i:]))
+    return "".join(out)
+
+
+def _frac_text(t):
+    def one(m):
+        if m.group(4): n, d = VULGAR[m.group(4)]; return frac_html(n, d)
+        return frac_html(m.group(2), m.group(3), m.group(1))
+    return FRAC_RE.sub(one, t)
+
+
+def frac_box(html, answer):
+    """A single answer box whose answer is a fraction becomes a stacked pair: box over a bar over box."""
+    a = str(answer or "").strip()
+    if not re.fullmatch(r"\d+\s*/\s*\d+|[" + "".join(VULGAR) + r"]", a): return html
+    if len(BOXRE.findall(html)) != 1: return html
+    return BOXRE.sub(lambda m: f'<span class="sfrac fbox"><span class="fn">{m.group(0)}</span><span class="fd">{m.group(0)}</span></span>', html)
+
+
 BOXRE = re.compile(r'<span class="box[^"]*"[^>]*></span>')
 CALC_LINE = re.compile(r'^\s*\(?\s*[\d.,]+(?:\s*[+−\-×÷x]\s*\(?[\d.,]+\)?)+\s*=\s*□\s*$')
 
@@ -184,6 +225,8 @@ def slide(sec, inner, notes="", answer=""):
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
+    inner, a = stack_fracs(inner), stack_fracs(a)
+    if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
 def build(L, youdo=None, extra=None, exits=None):

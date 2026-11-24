@@ -67,9 +67,10 @@ def render(L):
     si = L.get('student_intro', '')
     intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + ['', '', '']
     intros += [R.student_line(L[k][i]) for k, i in xk]
+    per = [R.stack_fracs(x) for x in per]; intros = [R.stack_fracs(x) for x in intros]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
               'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
-              'guide': L.get('guide', {}), 'guideSlides': per, 'guideIntros': intros, 'guideSrc': L.get('guide_src', ''),
+              'guide': {k: R.stack_fracs(v) if isinstance(v, str) else v for k, v in L.get('guide', {}).items()}, 'guideSlides': per, 'guideIntros': intros, 'guideSrc': L.get('guide_src', ''),
               'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None,
               # teacher wording layout (Tim, Q9) and Arabic key words (Q10) for the guide panel:
               # studentIntro = the lesson's student-facing line ("In this lesson we will ..."), shown first;
@@ -89,6 +90,7 @@ def render(L):
 <link rel="stylesheet" href="../player/tools.css">
 <link rel="stylesheet" href="../player/tools3d.css">
 <link rel="stylesheet" href="../player/toolscol.css">
+<style>{R.FRAC_CSS}</style>
 <link rel="stylesheet" href="../player/nav.css">
 </head>
 <body>
@@ -132,6 +134,8 @@ def render(L):
             lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             if (key, i) in xk: lab = f'Extra Practice {xk.index((key, i)) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', ''), 'intro': R.student_line(p)}
+    for v in gp.values():                                  # stacked fractions in the teacher wording too
+        v['html'] = R.stack_fracs(v.get('html', '')); v['intro'] = R.stack_fracs(v.get('intro', ''))
     extra = {'sheetMap': rep.get('map', []), 'guideProblems': gp}
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)

@@ -1,0 +1,246 @@
+"""Kindergarten · Missing number problems.
+Sources: WRM Y1 Spring Block 2 (Addition and subtraction within 20) Step 10 teaching slides, worksheet, TA pre-teach,
+true or false, answers and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: numbers
+within 10. Pictures are our own: part-whole models with counters, First, Then, Now rows, 0 to 10 number lines with
+jumps and thought clouds. Year build yb01."""
+import svg
+from lessons import BOX, _gd
+from defs._k_w09 import tfn, trk
+from defs._k_w11 import pwc
+from defs._k_w13 import nline, think, RED
+from defs.k_number_bonds_to_10 import wtowers
+from defs._yb01 import (w4, wcount, wtrack, wtens, take_row, plain_row, nl10, vis, big, fr, choices, TF, beside, MINUS)
+
+M = MINUS
+
+
+def eq(t):
+    """a number sentence: [] is a box."""
+    return fr(t.replace("[]", "{B}").replace("-", M))
+
+
+T = dict(cell=62, h=58, fs=27)
+STEM = "If ___ is the whole and ___ is a part, then the other part must be ___."
+
+W4, WARM = w4([
+    wcount(8),
+    dict(q=f'Circle the <b>taller</b> tower.{vis(wtowers(3, 6, s=22))}', a="the tower on the right", slide="Circle the taller tower.", strand="Height", when="last term"),
+    wtrack("Count in 10s.", [40, 50, 60, None], 70),
+    wtens(9),
+])
+
+L = dict(
+    id="K_Missing_number_problems", warm_h=30, check_h=48,
+    tools=["partwhole", "numberline", "counters", "tenframe"],
+    grade="Kindergarten",
+    title="Missing number problems",
+    ican="I can find the missing number in a number sentence.",
+    ccss="K.OA.A.1, 1.OA.D.8",
+    wrm="WRM Year 1 · Spring Block 2 · Step 10",
+    warm_domains=["Counting", "Height", "Count in 10s", "Place value"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Find 1 less than 6.{vis(trk([None, 6, 7], **T))}', a="5", slide="Find 1 less than 6."),
+        dict(q=f'Complete.{big("9 − 4 = 5")}{big("9 − 5 = {B}")}', a="4", slide="9 − 4 = 5. So 9 − 5 = ___"),
+        dict(q=f'Find the whole.{vis(svg.part_whole(None, [3, 4], r=24))}', a="7", slide="The parts are 3 and 4. Find the whole."),
+    ],
+    intro=dict(
+        vocab=[("missing number", "the number in the box"), ("part", "some of it"), ("whole", "all of it")],
+        svg=pwc(7, 4, 0, r=64),
+        rule="The box is a part or the whole. Find the whole first. Then find the missing part.",
+        stem=STEM,
+    ),
+    ido=[
+        dict(prompt="8 birds. Some fly away. Now there are 6. Find how many flew away.", svg=take_row(8, 2, "bird", s=50, gap=8),
+             work=eq("8 - [] = 6"), a="2. 8 − 2 = 6",
+             notes="The whole is 8. 6 are left: a part. The other part flew away: 2."),
+        dict(prompt="Complete the part-whole model and the sentence.", svg=pwc(6, 4, 0),
+             work=eq("4 + [] = 6"), a="2. 4 + 2 = 6",
+             notes="The whole is 6. One part is 4. Draw counters to 6: 2 more."),
+        dict(prompt="Use the number line. Find the missing number.", svg=nline(start=3, jumps=[(6, RED)], circles=(3, 9), unit=52, fs=28),
+             work=eq("3 + [] = 9"), a="6. 3 + 6 = 9",
+             notes="Start on 3. Count the jumps to 9: 6."),
+    ],
+    wedo=[
+        dict(prompt="3 frogs. Some more jump in. Now there are 8. Find how many jumped in.", svg=tfn(3, add=5, cell=52),
+             work=eq("3 + [] = 8"), a="5. 3 + 5 = 8",
+             notes="The whole is 8. 3 were there first. The new ones: 5."),
+        dict(prompt="Complete the part-whole model and the sentence.", svg=pwc(9, 0, 5),
+             work=eq("[] + 5 = 9"), a="4. 4 + 5 = 9",
+             notes="The whole is 9. One part is 5. The other part: 4."),
+        dict(prompt="5 + [] = 9. Max says the missing number is 14. Circle True or False.".replace("[]", "___"), svg=pwc(9, 5, 0),
+             work=TF + eq("5 + [] = 9"), a="False. A part cannot be bigger than the whole. 5 + 4 = 9",
+             notes="Max added 5 and 9. The box is a part: 4."),
+        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "I add 3 to my number.|I get 8."),
+             work=eq("[] + 3 = 8"), a="5. 5 + 3 = 8",
+             notes="The whole is 8. 3 is a part. Tiny's number is the other part: 5."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the part-whole model and the sentence.", svg=pwc(5, 3, 0),
+             work=eq("3 + [] = 5"), a="2. 3 + 2 = 5"),
+        dict(stars=1, prompt="Complete the part-whole model and the sentence.", svg=pwc(7, 0, 2),
+             work=eq("[] + 2 = 7"), a="5. 5 + 2 = 7"),
+        dict(stars=1, prompt="6 apples. Some are eaten. Now there are 4. Find how many were eaten.", svg=take_row(6, 2, "apple", s=50, gap=8),
+             work=eq("6 - [] = 4"), a="2. 6 − 2 = 4"),
+        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nline(start=4, jumps=[(6, RED)], circles=(4, 10), unit=52, fs=28),
+             work=eq("4 + [] = 10"), a="6. 4 + 6 = 10"),
+        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nl10(start=10, back=3, rings=(10,)),
+             work=eq("10 - [] = 7"), a="3. 10 − 3 = 7"),
+        dict(stars=2, prompt="Use the number line. Find the missing number.", svg=nl10(),
+             work=eq("[] - 2 = 5"), a="7. 7 − 2 = 5"),
+        dict(stars=3, prompt="Kim thinks of a number. Find the number.", svg=think("Kim", "8 more than|my number is 10."),
+             work=eq("[] + 8 = 10"), a="2. 2 + 8 = 10"),
+        dict(stars=3, prompt="3 + ___ = 7. Tiny says the missing number is 10. Circle True or False.", svg=pwc(7, 3, 0),
+             work=TF + eq("3 + [] = 7"), a="False. 3 + 4 = 7. 10 is bigger than the whole."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Use the number line. Find the missing number.", svg=nl10(),
+             work=eq("2 + [] = 9"), a="7. 2 + 7 = 9"),
+        dict(wide=True, prompt="9 birds. Some fly away. Now there are 7. Find how many flew away.", svg=plain_row(9, "bird", s=50, gap=8),
+             work=eq("9 - [] = 7"), a="2. 9 − 2 = 7"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find the missing number in a number sentence. We find the whole and the parts."
+
+# ---------- Guide D (Y1 Spr B2 Step 10), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 2 · Step 10 · Missing number problems"
+L["guide_url"] = "https://drive.google.com/file/d/1qFXjaiVhWC0cbpgsq7Dd2ykOpUerwtx0/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A missing-number box is a part or the whole: find the whole, then use the parts to find the box, not just add the numbers you can see: “If ___ is the whole and ___ is a part, then the other part must be ___.”</p>
+<div class="dnm"><b>Do not miss:</b> ask “Is the box a part or the whole?” A part can never be bigger than the whole.</div>
+<h4>Key model</h4><p>Part-whole model with counters, First, Then, Now stories, a 0 to 10 number line.</p>
+<h4>Avoid</h4><p>Adding every number in sight (5 + 9 = 14 for 5 + ___ = 9). Kindergarten numbers stay within 10.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), height (last term), count in 10s (last month), tens (last week).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>1 less than 6 is 5.</li><li>Related facts: 9 − 4 = 5, so 9 − 5 = 4.</li><li>Find the whole: 3 and 4 make 7.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot find the whole from 2 parts, stay with part-whole counters before any boxes.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>missing number</b> = the number in the box</li><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li></ul>
+<h4>Teacher words</h4><ul><li>“Is the box a part or the whole?”</li><li>“What is the whole? What part do we know?”</li><li>“Can a part be bigger than the whole?”</li></ul>
+<h4>Routine</h4><p>Find the whole, find the part, say the stem, write the box, check.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Tell a First, Then, Now story with a missing middle.</li><li>Put the numbers on a part-whole model.</li><li>Say the stem: the other part must be ___.</li><li>Write the box. Check: does the sentence work?</li><li>Use a number line: count the jumps.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds all the numbers:</b> “Is the box a part or the whole? Point to it.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A hides some counters from a whole. Partner B says the stem. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Answer bigger than the whole (Max's 14):</b> “Bigger than the whole? Then it cannot be right.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, part-whole mats and number lines on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: part-whole missing parts. Leave the ★★★ thinking problems until the stem is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 + ___ = 9: 7. Shows: finds a missing part by counting on.</li><li>9 − ___ = 7: 2. Shows: a First, Then, Now story to a missing part.</li></ul>
+<h4>Show call</h4><p>“6 + ___ = 8. Sam says 14. Do you agree? How do you know?” (No: a part cannot be bigger than the whole. 6 + 2 = 8.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“If ___ is the whole and ___ is a part, then the other part must be ___.”</p><h4>Support</h4><p>Counters, part-whole mats and number lines on the tables.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    ell="Point to each picture as you read. Frames: “There are ___.” “This tower is taller.”",
+    tier2="Touch each counter once; stand real cube towers side by side; count in 10s on fingers; slide a finger along each rod: “10.”")
+PW = lambda w, a, b, ans=None: dict({"k": "partwhole", "whole": w, "parts": [a, b]}, **({"answer": ans} if ans is not None else {}))
+NLF = lambda start, n, ans=None: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [start],
+                                   "jumps": [[start + i, start + i + 1, ""] for i in range(n)]}
+NLB = lambda start, n: {"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [start],
+                        "jumps": [[start - i, start - i - 1, ""] for i in range(n)]}
+CT = lambda n: {"k": "counters", "n": n}
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find 1 less than 6.", steps=["Find 6.", "Count back 1.", "Write 5."], tools=[{"k": "numbertrack", "from": 5, "to": 7, "hide": [5]}],
+        point="1 less is the number before.", ell="Frame: “1 less than 6 is 5.”", tier2="Count back on fingers.",
+        watch="Writing 7. Response: “Less means before. Count back.”"),
+    _gd(intro="In this problem we use 9 − 4 = 5 to find 9 − 5.", steps=["9 is the whole.", "4 and 5 are the parts.", "Take away 5: 4 is left.", "Write 4."], tools=[PW(9, 4, 5)],
+        point="Related facts: the same whole and parts in a different order.", ell="Frame: “9 − 5 = 4.”", tier2="9 counters split 4 and 5; take the 5 away.",
+        watch="Writing 5 again. Response: “This time we take away 5. What part is left?”"),
+    _gd(intro="In this problem the parts are 3 and 4. We find the whole.", steps=["Point to the parts: 3 and 4.", "Count on from 4: 5, 6, 7.", "Write 7 in the whole."], tools=[PW("?", 3, 4, 7)],
+        point="The whole is the 2 parts together.", ell="Big circle gesture for “whole”. Frame: “The whole is 7.”", tier2="Build 3 and 4 with counters; push them together.",
+        watch="Writing 1 (the difference). Response: “Put the parts together.”",
+        stuck="Gate: if finding the whole is not secure, use part-whole counters before boxes."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: missing number, part, whole.",
+                       point="The box is a part or the whole. Find the whole first, then the missing part: the parts together must make the whole.",
+                       ell="Pre-teach 3 words. Point to an empty box: “missing number”. Big circle gesture for “whole”.",
+                       student="“If ___ is the whole and ___ is a part, then the other part must be ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: put the numbers on a part-whole mat with counters, then write the sentence.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem 8 birds. Some fly away. 6 are left.",
+        steps=["The whole is 8: first.", "Now there are 6: a part.", "8 and 6: the other part is 2.", "Write 2. Check: 8 − 2 = 6."],
+        tools=[PW(8, 6, "?", 2), CT(8)],
+        point="The birds that flew away are the missing part: the whole minus the part left.", say="“If 8 is the whole and 6 is a part, then the other part must be 2.”", student="“2 flew away.”",
+        ell="Act it out: 8 students, 2 walk away.", tier2="8 counters; cover 6; count the rest.",
+        watch="Writing 14 (adding 8 and 6). Response: “Is the box a part or the whole?”"),
+    _gd(intro="In this problem the whole is 6 and one part is 4.",
+        steps=["The whole is 6.", "One part is 4.", "Draw counters: count on from 4 to 6.", "2 more. Write 2."],
+        tools=[PW(6, 4, "?", 2), {"k": "tenframe", "count": 4}],
+        point="Count on from the part to the whole: the counters we add are the missing part.", say="“4 and how many more make 6?”", student="“The other part must be 2.”",
+        ell="Frame: “4 plus 2 is equal to 6.”", tier2="Real counters on the mat.",
+        watch="Writing 10. Response: “Is 10 bigger than the whole?”"),
+    _gd(intro="In this problem 3 + ___ = 9 on a number line.",
+        steps=["Start on 3.", "Count the jumps to 9: 1, 2, 3, 4, 5, 6.", "6 jumps. Write 6.", "Check: 3 + 6 = 9."],
+        tools=[NLF(3, 6)],
+        point="The jumps from the part to the whole are the missing part.", say="“How many jumps from 3 to 9?”", student="“3 + 6 = 9.”",
+        ell="Count the jumps aloud together.", tier2="Hop a counter and count the hops.",
+        watch="Writing 9 or 12. Response: “Count the jumps, not the numbers.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem 3 frogs. Some more jump in. Now 8.",
+        steps=["First 3: red.", "Now 8: the whole.", "Count the yellow: 5.", "Write 5."],
+        tools=[PW(8, 3, "?", 5), {"k": "tenframe", "count": 8}],
+        point="The new frogs are the missing part: from 3 to 8.", say="“If 8 is the whole and 3 is a part …”",
+        ell="Partners say the stem together.", tier2="Count on from 3 on the ten frame.",
+        watch="Writing 11. Response: “Now there are 8. Can a part be 11?”"),
+    _gd(intro="In this problem the whole is 9 and one part is 5.",
+        steps=["The whole is 9.", "One part is 5.", "5 and ___ make 9: 4.", "Write 4 in the box."],
+        tools=[PW(9, "?", 5, 4), CT(9)],
+        point="The box comes first, but it is still a part.", say="“Is the box a part or the whole?”",
+        ell="Frame: “4 plus 5 is equal to 9.”", tier2="Counters on the model.",
+        watch="Writing 14. Response: “The box is a part. 14 is bigger than 9.”"),
+    _gd(intro="In this problem Max says 5 + ___ = 9 is 14.",
+        steps=["The whole is 9.", "Can a part be 14? No.", "Circle False.", "5 and 4 make 9. Write 4."],
+        tools=[PW(9, 5, "?", 4)],
+        point="A part is never bigger than the whole: check the answer against the whole.", say="“Is 14 bigger than the whole?”",
+        ell="Thumbs down for false. Frame: “Max is wrong. The part is 4.”", tier2="9 counters: can you find 14 in them?",
+        watch="Agreeing with Max. Response: “Max added the numbers. Is the box the whole?”"),
+    _gd(intro="In this problem we find Tiny's number.",
+        steps=["Tiny gets 8: the whole.", "3 is a part.", "3 and ___ make 8: 5.", "Tiny's number is 5."],
+        tools=[PW(8, "?", 3, 5), CT(8)],
+        point="“I get 8” tells us the whole.", say="“What is the whole? What part do we know?”",
+        ell="Read the cloud twice. Frame: “Tiny's number is 5.”", tier2="8 counters; take 3; count the rest.",
+        watch="Writing 11. Response: “Tiny gets 8. Is 11 the whole?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem the whole is 5 and one part is 3.", point="Find the other part of 5.",
+        steps=["The whole is 5.", "One part is 3.", "3 and ___ make 5: 2.", "Draw 2 counters. Write 2."], tools=[PW(5, 3, "?", 2)],
+        tell="“The box is a part. It is smaller than 5.”", ell="Frame: “The other part must be 2.”", tier2="Counters on the model.",
+        watch="Writing 8. Response: “Is 8 bigger than the whole?”"),
+    _gd(intro="In this problem the whole is 7 and one part is 2.", point="The box is the first part.",
+        steps=["The whole is 7.", "One part is 2.", "___ and 2 make 7: 5.", "Write 5."], tools=[PW(7, "?", 2, 5)],
+        tell="“Find the whole first.”", ell="Frame: “5 plus 2 is equal to 7.”", tier2="7 counters; take 2 away.",
+        watch="Writing 9. Response: “The box is a part.”"),
+    _gd(intro="In this problem 6 apples. Some are eaten. 4 are left.", point="The eaten apples are the missing part.",
+        steps=["The whole is 6.", "4 are left: a part.", "6 and 4: the other part is 2.", "Write 2."], tools=[PW(6, 4, "?", 2), CT(6)],
+        tell="“The crossed-out apples were eaten.”", ell="Frame: “2 were eaten.”", tier2="Count the crossed-out apples.",
+        watch="Writing 4. Response: “4 are left. How many were eaten?”"),
+    _gd(intro="In this problem 4 + ___ = 10 on a number line.", point="★★ Count the jumps from 4 to 10.",
+        steps=["Start on 4.", "Count the jumps to 10: 6.", "Write 6.", "Check: 4 + 6 = 10."], tools=[NLF(4, 6)],
+        tell="“Count jumps, not numbers.”", ell="Count the jumps aloud.", tier2="Hop a counter along the line.",
+        watch="Writing 7 (counting 4). Response: “Do not count where you start.”"),
+    _gd(intro="In this problem 10 − ___ = 7 on a number line.", point="★★ The jumps back from 10 to 7 are taken away.",
+        steps=["Start on 10.", "Count the jumps back to 7: 3.", "Write 3.", "Check: 10 − 3 = 7."], tools=[NLB(10, 3)],
+        tell="“The box is how many jumps.”", ell="Frame: “10 take away 3 is 7.”", tier2="10 counters; take some away to leave 7.",
+        watch="Writing 17. Response: “Take away makes fewer. Count the jumps.”"),
+    _gd(intro="In this problem ___ − 2 = 5. The box is the whole.", point="★★ The box is the whole: the 2 parts together.",
+        steps=["The box is the start: the whole.", "The parts are 2 and 5.", "2 and 5 make 7.", "Write 7. Check: 7 − 2 = 5."], tools=[PW("?", 2, 5, 7), NLB(7, 2)],
+        tell="“Here the box is the whole. It is the biggest number.”", ell="Frame: “The whole is 7.”", tier2="Put 2 and 5 counters together.",
+        watch="Writing 3. Response: “Is the box a part or the whole?”"),
+    _gd(intro="In this problem we find Kim's number.", point="★★★ “8 more than my number is 10”: 10 is the whole, 8 is a part.", reveals="Reads a missing-number story. Skip if overloaded.",
+        steps=["The whole is 10.", "8 is a part.", "8 and ___ make 10: 2.", "Kim's number is 2."], tools=[PW(10, "?", 8, 2), {"k": "tenframe", "count": 8}],
+        tell="“Find the whole first: the biggest number.”", ell="Read the cloud twice. Frame: “Kim's number is 2.”", tier2="Ten frame: 8 red; how many empty?",
+        watch="Writing 18. Response: “Is 18 bigger than the whole?”"),
+    _gd(intro="In this problem Tiny says 3 + ___ = 7 is 10.", point="★★★ Check against the whole: 10 is bigger than 7.", reveals="Checks a part against the whole. Skip if overloaded.",
+        steps=["The whole is 7.", "10 is bigger than 7. Circle False.", "3 and ___ make 7: 4.", "Write 4."], tools=[PW(7, 3, "?", 4)],
+        tell="“A part is never bigger than the whole.”", ell="Frame: “Tiny is wrong. The part is 4.”", tier2="7 counters: take 3, count the rest.",
+        watch="Circling True. Response: “Is 10 a part of 7?”"),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem 2 + ___ = 9.", steps=["Start on 2.", "Count on to 9: 7 jumps.", "Write 7."], tools=[NLF(2, 7)],
+        point="Find a missing part by counting on.", reveals="7. Students who write 11 added the numbers.", ell="Read the sentence aloud.",
+        tier2="Read aloud; allow a number line.", watch="Writing 11. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem 9 birds. Some fly away. 7 are left.", steps=["The whole is 9.", "7 are left.", "The other part is 2. Write 2."], tools=[PW(9, 7, "?", 2)],
+        point="A First, Then, Now story to a missing part.", reveals="2. Students who write 16 added; who write 7 copied the part.",
+        ell="Read the story aloud.", tier2="Read aloud; allow counters.", watch="Writing 16. Note it for tomorrow."),
+]): p["guide"] = g
+beside(L)

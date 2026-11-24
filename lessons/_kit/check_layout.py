@@ -529,6 +529,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
 BANNED = re.compile(r'\b(pigs?|piglets?|hogs?|hams?|pork|lard|sows?|bacon)\b', re.I)
 COINS = re.compile(r'\b(penny|pennies|nickels?|dimes?)\b', re.I)
 QUARTER_COIN = re.compile(r'\bquarters?\b(?=[^.]{0,30}(¢|cents?|coins?|money|\$))|(coins?|¢|cents?)[^.]{0,30}\bquarters?\b', re.I)
+SLASH_FRAC = re.compile(r'(?<![\w/.:])\d+\s*/\s*\d+(?![\w/])|[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅐⅛⅜⅝⅞⅑⅒]')
 MONEY = re.compile(r'[$¢]|\b(?:cents?|dollars?|quarters? coin|half[- ]dollar)\b', re.I)   # Tim, Q7-Q8: no US money at all
 UK = re.compile(r'\b(\w*(?:colour|centre|litre|metre|favourite|neighbour|behaviour|honour|labour|organis|recognis|realis|memoris|'
                 r'summaris|categoris|emphasis(?:e|ed|es|ing)\b|visualis|apologis|criticis|prioritis|maximis|minimis|utilis|finalis|'
@@ -553,6 +554,8 @@ def check_text(html, rep):
         def add(level, msg):
             out.append({'level': level, 'page': pg + 1 if pg >= 0 else 0, 'label': lab, 'rule': 'text', 'msg': msg})
         if '\u2014' in raw or '&mdash;' in raw or '&#8212;' in raw: add('FAIL', 'em dash')
+        vis_text = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', re.sub(r'<svg\b.*?</svg>', ' ', raw, flags=re.S)))
+        for fr in sorted(set(SLASH_FRAC.findall(vis_text))): add('FAIL', f'slash fraction "{fr}" (fractions are always stacked)')
         for w in sorted({m.group(0).lower() for m in BANNED.finditer(text)}): add('FAIL', f'banned word "{w}"')
         for w in sorted({m.group(0).lower() for m in COINS.finditer(text)}): add('FAIL', f'US coin name "{w}"')
         if QUARTER_COIN.search(text): add('FAIL', 'US coin name "quarter" (as a coin)')
@@ -640,6 +643,33 @@ def report(res):
     return '\n'.join(lines)
 
 
+def scan_fractions():
+    """List every lesson def that still writes a slash fraction ("4/6", "1 1/4", "¾") in student text (q, prompt, work,
+    slide, a, frames). The renderers stack them anyway, but the defs should be fixed too. SVG pictures are listed
+    separately (their <text> labels need a stacked drawing in svg.py)."""
+    from lessons import LESSONS
+    import inspect
+    n = 0
+    for L in LESSONS:
+        hits, svg_hits = [], []
+        items = [('warm4', w) for w in L.get('warm4', [])] + [(f'warm{i}', r[sd]) for i, r in enumerate(L.get('warm', [])) for sd in ('low', 'high') if sd in r]
+        for k in ('prereq', 'ido', 'wedo', 'youdo', 'exit'):
+            items += [(f'{k}{i + 1}', p) for i, p in enumerate(L.get(k, []))]
+        for lab, p in items:
+            for f in ('q', 'prompt', 'work', 'slide', 'a'):
+                v = str(p.get(f, '') or '')
+                txt = re.sub(r'<[^>]+>', ' ', re.sub(r'<svg\b.*?</svg>', ' ', v, flags=re.S))
+                for fr in SLASH_FRAC.findall(txt): hits.append(f'{lab}.{f}: {fr}')
+                for t in re.findall(r'<text\b[^>]*>([^<]*)</text>', v):
+                    if SLASH_FRAC.search(t): svg_hits.append(f'{lab}.{f} svg: {t.strip()}')
+        if hits or svg_hits:
+            n += 1
+            print(f"{L['id']} ({L.get('grade')}): {len(hits)} in text, {len(svg_hits)} in pictures")
+            for h in (hits + svg_hits)[:12]: print('   ', h)
+    print(f'{n} lessons still write slash fractions')
+    return 0
+
+
 def main(argv):
     args = list(argv)
     jobs, jpath, pdf_dir, allx = 4, None, None, False
@@ -649,6 +679,7 @@ def main(argv):
     v = opt('-j'); jobs = int(v) if v else jobs
     jpath = opt('--json'); pdf_dir = opt('--pdf')
     if '--all' in args: args.remove('--all'); allx = True
+    if '--scan-fractions' in args: return scan_fractions()
     from lessons import LESSONS
     ids = [L['id'] for L in LESSONS] if allx else (args or SAMPLES)
     if pdf_dir: os.makedirs(pdf_dir, exist_ok=True)

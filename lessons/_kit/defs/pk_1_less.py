@@ -144,7 +144,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count back from the number you have: 5 ... 4. The number before is 1 less.</div>
 <h4>Key model</h4><p>Five Currant Buns on a five frame, with a 1 to 5 number track to step back along.</p>
 <h4>Avoid</h4><p>The − and = signs and number sentences. Numbers past 5.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Children do one side: ★ Try this or ★★ Challenge. 3 minutes. Read every question aloud; children point first, then circle. Rotate: capacity, position.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud; children point first, then circle. Rotate: capacity, position.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count back from 5: 5, 4, 3, then 2.</li><li>Compare 2 groups: which has fewer?</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count back from 5, pause. Chant the rocket count (5, 4, 3, 2, 1, blast off) on a floor track first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>less</b> = not as many</li><li><b>take away</b> = one goes away</li><li><b>before</b> = the number just before</li></ul>
@@ -158,11 +158,11 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: take 1 away, say how many now. Leave the matching (★★) and drawing 1 less (★★★) until 1 less than 3 and 4 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child shows 5 fingers, folds 1 down: “1 less than 5 is 4.”</li><li>“What number is before 3?” Child points to 2 on the track: “1 less than 3 is 2.”</li></ul>
 <h4>Show call</h4><p>Show a tower of 4 cubes and a tower of 3. “Which is 1 less? How do you know?” A child stands them side by side.</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“1 less than ___ is ___.” “Now there are ___.” “___ comes before ___.”</p><h4>Support</h4><p>A five frame and counters: take a real counter away before drawing or coloring.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 5 slides and adult-led ideas (Five Currant Buns with coins, the rocket count back, a bag of 4 things, Five Little Men in a Flying Saucer, towers and five frames); sheet ideas from the MW4K Counting Pictures Up to 5 and one more, one less sheets, redrawn. Materials: five frames, counters, play coins, a cloth bag, multilink cubes, a floor number track 1 to 5.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Children choose one side.",
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
                       tier2="Read every question aloud. Let children point before they circle. Help: pour water into real bottles; put a real ball on and under a table.")
 for p, g in zip(L["prereq"], [
     _gd(point="Count back from 5. Each number is 1 less than the one before.", say="“5, 4, 3, ... what comes next? Fold a finger down: we have 1 less each time.”", ell="Fold 1 finger down for each number: “One goes down. 1 less.”",
