@@ -228,7 +228,7 @@ def _cell(p, n, cls='', stars=None):
 
 def _tag(html, key):
     """mark a problem cell so the player can find it on the printed page (guide follows the sheet)."""
-    return html.replace('<div class="cell', f'<div data-q="{key}" class="cell', 1)
+    return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
 def build_html(L):
