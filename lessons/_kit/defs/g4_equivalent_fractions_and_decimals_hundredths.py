@@ -29,7 +29,7 @@ L = dict(
     prereq=[
         dict(q=f'Write 4/10 as a decimal. Circle.{choices(["0.4", "4.10", "0.04"])}', a="0.4", slide="4/10 as a decimal: 0.4, 4.10 or 0.04?"),
         dict(q=f'1 whole is how many hundredths?{big(f"{BOX} hundredths")}', a="100", slide="1 whole = ___ hundredths"),
-        dict(q=f'What is the value of the 8 in 19.08? Circle.{choices(["8 tens", "8 tenths", "8 hundredths"])}', a="8 hundredths",
+        dict(q=f'The 8 in 19.08 is 8 ___. Circle.{choices(["tens", "tenths", "hundredths"])}', a="hundredths",
              slide="What is the value of the 8 in 19.08?"),
     ],
     intro=dict(

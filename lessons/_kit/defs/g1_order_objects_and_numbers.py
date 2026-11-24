@@ -78,7 +78,7 @@ L = dict(
         dict(stars=1, prompt="Write in order.", work=f'<div class="vis">{cards([50, 15, 35])}</div>' + eqs("Greatest first: " + ORDER3, "Smallest first: " + ORDER3),
              a="50, 35, 15 · 15, 35, 50"),
         dict(stars=2, prompt="Write from greatest to smallest.", work=f'<div class="vis">{cards([68, 61, 64])}</div>' + eq(ORDER3), a="68, 64, 61"),
-        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=__import__("defs._yb18", fromlist=["nc"]).nc(__import__("defs._cc_b1", fromlist=["cstack"]).cstack(row_lab([(b10(23, s=20), "A"), (b10(45, s=20), "B")], gap=90), row_lab([(b10(55, s=20), "C"), (b10(18, s=20), "D")], gap=90), gap=16)),
+        dict(stars=2, prompt="Count each picture. Write the smallest number and the greatest number.", svg=__import__("defs._yb18", fromlist=["labeled"]).labeled([b10(23, s=14), b10(45, s=14), b10(55, s=14), b10(18, s=14)], gap=40),
              work=eqs("Smallest: {S} &nbsp; Greatest: {S}"), a="23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C)."),
         dict(stars=2, prompt="Write from smallest to greatest.", svg=__import__("defs._yb18", fromlist=["cards"]).cards([31, 42, 29, 36, 9], w=90, h=80, fs=40, gap=16), work=slots(5), a="9, 29, 31, 36, 42"),
         dict(stars=3, prompt="Tiny says: “The number with more ones is always the greatest.” Always, sometimes or never?",
@@ -199,7 +199,9 @@ L["ido"][2].update(work=eq("{S} &lt; {S} &lt; {S}"), a="45 &lt; 47 &lt; 49 (grea
 L["wedo"][0].update(prompt="Which is the greatest? Which is the smallest? Write the letters.", work=eqs("Greatest: {S} &nbsp; Smallest: {S}"),
                     a="C is the greatest (56). B is the smallest (19). A is 54.")
 L["youdo"][0].update(prompt="Count each group. Write the numbers from smallest to greatest.", work=eq(ORDER3), a="A = 22, B = 17, C = 26. 17, 22, 26")
-L["youdo"][2].update(work=eqs("Greatest first: " + ORDER3), a="50, 35, 15")
+from defs._yb18 import cards as _bc
+L["youdo"][2].update(svg=_bc([50, 15, 35], w=110, h=130, fs=56, gap=26), work=eqs("Greatest first: " + ORDER3), a="50, 35, 15")
+L["youdo"][7]["svg"] = _bc([4, 9, 2], w=110, h=130, fs=56, gap=26)
 
 WARM4 = [
     _calc("6 + 4 + 3 =", "13", "Addition", "fluency"),

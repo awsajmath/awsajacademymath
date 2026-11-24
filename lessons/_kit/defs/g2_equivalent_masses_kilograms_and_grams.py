@@ -32,7 +32,7 @@ L = dict(
     ccss="2.NBT.B.7, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 4",
     prereq=[
-        dict(q=wq("Complete.", None, "600 + {B} = 1,000"), a="400", slide="600 + ___ = 1,000"),
+        calc("1,000 − 600 =", "400", "Subtract hundreds", "check"),
         dict(q=wq("Complete.", None, "1/2 of 1,000 = {B}"), a="500", slide="Half of 1,000 = ___"),
         dict(q=wq("Count in 100s.", trk([700, 800, 900, None], cell=88, h=60, fs=28)), a="1,000", slide="700, 800, 900, ___"),
     ],
@@ -54,7 +54,7 @@ L = dict(
              notes="Add the grams: 500 + 200 + 200 + 100 = 1,000 g. That is equivalent to 1 kg."),
     ],
     wedo=[
-        dict(prompt="Complete.", svg=nline(0, 1000, 10, labels=[0, 10], w=380), work=big("650 g + {B} g = 1 kg"), a="350"),
+        dict(prompt="Complete.", svg=bar1000([650, None], whole="1 kg = 1,000 g"), work=big("650 g + {B} g = 1 kg"), a="350"),
         dict(prompt="Complete.", svg=bar1000([500, 500], whole="1 kg = 1,000 g"), work=big("1/2 kg = {B} g"), a="500"),
         dict(prompt="Complete.", svg=bar1000([250, 250, 250, 250], whole="1 kg = 1,000 g"), work=big("1/4 kg = {B} g"), a="250"),
         dict(prompt="Tiny says: “1,000 kg = 1 g.” Circle True or False.", svg=None, work=TF + fr("1 kg = {B} g"), a="False; 1,000"),
@@ -118,8 +118,8 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: equivalent, kilogram
 
 attach(L, {
     "prereq": [
-        N("In this problem we make 1,000.", "6 hundreds and 4 hundreds make 10 hundreds: 1,000.", ["Think 6 + 4 = 10.", "So 600 + 400 = 1,000.", "Write 400."],
-          "Frame: “600 + 400 = 1,000.”", "Use 10 hundred flats.", "Writing 4. Response: “Hundreds, not ones.”", tools=[NL(0, 1000, 100)]),
+        N("In this problem we subtract from 1,000.", "10 hundreds take away 6 hundreds leaves 4 hundreds: 400.", ["Think 10 − 6 = 4.", "So 1,000 − 600 = 400.", "Write 400."],
+          "Frame: “1,000 − 600 = 400.”", "Use 10 hundred flats.", "Writing 4. Response: “Hundreds, not ones.”", tools=[NL(0, 1000, 100)]),
         N("In this problem we halve 1,000.", "1,000 in 2 equal parts is 500 each.", ["Split 1,000 into 2.", "Write 500."],
           "Frame: “Half of 1,000 is 500.”", "Fold a 1,000 strip in half.", "Writing 50. Response: “How many hundreds in each half?”", tools=[PW(1000, [500, 500])]),
         N("In this problem we count in 100s.", "900 and 100 more is 1,000.", ["Say 700, 800, 900.", "100 more.", "Write 1,000."],
@@ -137,7 +137,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we count on to 1,000.", "650 to 700 is 50; 700 to 1,000 is 300; 50 + 300 = 350.", ["Jump to 700: 50.", "Jump to 1,000: 300.", "50 + 300 = 350."],
-          "Frame: “I need 350 more grams to make 1 kg.”", "Draw the 2 jumps on the line.", "Writing 450. Response: “Count the jumps again.”", tools=[NL(600, 1000, 50)]),
+          "Frame: “I need 350 more grams to make 1 kg.”", "Draw the 2 jumps on a number line.", "Writing 450. Response: “Count the jumps again.”", tools=[NL(600, 1000, 50), PW(1000, [650, "?"])]),
         N("In this problem we find half a kilogram.", "1,000 g in 2 equal parts: 500 g each.", ["1 kg = 1,000 g.", "Split into 2.", "Write 500."],
           "Frame: “Half a kilogram is 500 g.”", "Fold a strip in half.", "Writing 2 or 50. Response: “Half of 1,000.”", tools=[PW(1000, [500, 500])]),
         N("In this problem we find a quarter of a kilogram.", "1,000 g in 4 equal parts: 250 g each (half of 500).", ["1,000 in 4 parts.", "Half of half.", "Write 250."],

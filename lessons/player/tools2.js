@@ -4,6 +4,7 @@
    Shape, space, pattern: patternblocks (pattern blocks and tangram), position, patternmaker.
    Measure: ruler, unitmeasure (non-standard units, compare length / height), scale (balance or dial), jug,
    angle and protractor, decimalgrid, lineplot, ruletable, convert.
+   Position and direction: turns (quarter / half / three-quarter / full turns), gridmap (moves on a grid, coordinates).
    Every tool opens already set up from the problem's cfg (lessons/_kit/TOOLS_SPEC.md); with no cfg it opens with defaults.
    Big, clear SVG (900 wide, scales with the panel), touch and mouse (pointer events), "?" readouts tap to show. */
 (function () {
@@ -1150,6 +1151,370 @@
     draw();
   }
 
+  /* ================= 19. Turns: an arrow (or a character) on a centre point; quarter, half, three-quarter, full turns ================= */
+  // shared by turns and gridmap: a character drawn facing up, centred on 0,0, about `s` across
+  const DIRS = ['up', 'right', 'down', 'left'];
+  const DIR_ALIAS = { up: 0, north: 0, n: 0, right: 1, east: 1, e: 1, down: 2, south: 2, s: 2, left: 3, west: 3, w: 3 };
+  const dirOf = (v, d) => { if (fin(num(v))) return ((Math.round(num(v) / 90) % 4) + 4) % 4; const k = DIR_ALIAS[String(v == null ? '' : v).trim().toLowerCase()]; return k == null ? d : k; };
+  function charSVG(kind, s, col) {
+    const k = s / 100;
+    if (kind === 'arrow') {
+      const c = col || '#e5484d';
+      return `<g transform="scale(${k})"><path d="M-16 34 L-16 -78 L-48 -78 L0 -150 L48 -78 L16 -78 L16 34 Z" fill="${c}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>` +
+        `<circle cx="0" cy="0" r="22" fill="#fff" stroke="${INK}" stroke-width="6"/><circle cx="0" cy="0" r="8" fill="${INK}"/></g>`;
+    }
+    if (kind === 'bot' || !ICON[kind]) {
+      // a friendly round bug, looking the way it faces (eyes and a pointed nose at the top)
+      const c = col || '#2fb36b';
+      return `<g transform="scale(${k})"><path d="M0 -62 L20 -40 L-20 -40 Z" fill="${ORANGE}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
+        `<circle cx="0" cy="4" r="44" fill="${c}" stroke="${INK}" stroke-width="5"/>` +
+        `<path d="M0 -38 L0 46" stroke="${INK}" stroke-width="3" opacity=".35"/>` +
+        `<circle cx="-16" cy="-18" r="12" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="16" cy="-18" r="12" fill="#fff" stroke="${INK}" stroke-width="3"/>` +
+        `<circle cx="-16" cy="-22" r="5" fill="${INK}"/><circle cx="16" cy="-22" r="5" fill="${INK}"/>` +
+        `<path d="M-12 14 q12 10 24 0" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/></g>`;
+    }
+    // a picture (teddy, car, ...) with a red pointer above its head showing which way it faces
+    return `<g transform="scale(${k})"><path d="M-18 -50 L0 -74 L18 -50 Z" fill="#e5484d" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
+      `<g transform="translate(-46 -46) scale(.92)">${ICON[kind](colOf(col || KIND_COL[kind] || 'brown'))}</g></g>`;
+  }
+  const TURN_NAME = ['no turn', 'quarter turn', 'half turn', 'three-quarter turn', 'full turn'];
+  const turnName = q => q <= 4 ? TURN_NAME[q] : q % 4 === 0 ? (q / 4) + ' full turns' : q + ' quarter turns';
+  const wayWord = (cw, anti) => cw ? 'clockwise' : (anti ? 'anticlockwise' : 'counterclockwise');
+  function quarters(v) {
+    if (fin(num(v))) return clamp(Math.round(num(v)), 0, 8);
+    const s = String(v || '').toLowerCase();
+    return /three|3\/4|¾|270/.test(s) ? 3 : /half|1\/2|½|180/.test(s) ? 2 : /full|whole|360/.test(s) ? 4 : /quarter|1\/4|¼|90/.test(s) ? 1 : 0;
+  }
+  function turns(b, cfg, fresh) {
+    const f = frame(b), st = Object.assign({ start: 'up', char: 'arrow' }, cfg, { rev: {} });
+    const CX = 450, CY = 300, RT = 205;
+    let start, ang, ghost = true, last = null, net = 0, busy = null, hideName = !!st.hide;
+    const anti = /anti/i.test(String(st.dir || '')) || !!st.anti;
+    const ccwOK = st.ways !== 'clockwise' && st.ways !== false;
+    const word = h => { const a = Array.isArray(st.around) ? st.around[((h % 4) + 4) % 4] : null; return a ? 'the ' + a : DIRS[((h % 4) + 4) % 4]; };
+    const pt = (deg, r) => [CX + r * Math.sin(deg * Math.PI / 180), CY - r * Math.cos(deg * Math.PI / 180)];
+    function board() {
+      let g = `<circle cx="${CX}" cy="${CY}" r="${RT}" fill="#f4f8fc" stroke="#c9d6e3" stroke-width="4" stroke-dasharray="14 10"/>`;
+      for (let i = 0; i < 4; i++) { const [x, y] = pt(i * 90, RT); g += `<circle cx="${x}" cy="${y}" r="9" fill="#9fb3c8"/>`; }
+      if (Array.isArray(st.around)) st.around.slice(0, 4).forEach((w, i) => {
+        if (!w) return; const [x, y] = pt(i * 90, RT + 52), pic = ICON[String(w).toLowerCase()];
+        if (pic) { g += `<g transform="translate(${x - 34} ${y - 34}) scale(.68)">${pic(colOf(KIND_COL[String(w).toLowerCase()] || 'red'))}</g>`; return; }
+        const s = String(w), wpx = Math.max(90, s.length * 15 + 26);
+        g += `<rect x="${x - wpx / 2}" y="${y - 22}" width="${wpx}" height="44" rx="10" fill="#fff8dc" stroke="#b8900a" stroke-width="3"/>` + T(x, y, s, 24);
+      });
+      return g;
+    }
+    function draw() {
+      f.view.innerHTML = svgOpen(900, 600) + board() +
+        `<g class="tk-tarc"></g><g class="tk-tghost" style="transform:translate(${CX}px,${CY}px) rotate(${start * 90}deg)">${charSVG(st.char, st.char === 'arrow' ? 120 : 190, '#9aa5b1')}</g>` +
+        `<g class="tk-tchar" style="transform:translate(${CX}px,${CY}px) rotate(${ang}deg)">${charSVG(st.char, st.char === 'arrow' ? 120 : 190)}</g></svg>`;
+      paint(0);
+    }
+    // the blue (clockwise) or purple (counterclockwise) arrow around the last turn, with its quarter turns counted 1, 2, 3
+    function arcSVG() {
+      if (!last || !last.q) return '';
+      const col = last.cw ? '#2f6fbd' : '#8e44ad', r = 150, a0 = last.from, sweep = (last.cw ? 1 : -1) * last.q * 90;
+      const a1 = a0 + sweep - (last.cw ? 9 : -9), [x0, y0] = pt(a0, r);
+      let d = `M${x0} ${y0}`;
+      for (let k = 1; k <= 24; k++) { const [x, y] = pt(a0 + (a1 - a0) * k / 24, r); d += ` L${x.toFixed(1)} ${y.toFixed(1)}`; }
+      const [hx, hy] = pt(a0 + sweep, r), [bx, by] = pt(a1, r), ux = hx - bx, uy = hy - by, L = Math.hypot(ux, uy) || 1, nx = -uy / L * 16, ny = ux / L * 16;
+      let g = `<path d="${d}" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round"/>` +
+        `<path d="M${hx + ux / L * 8} ${hy + uy / L * 8} L${bx + nx} ${by + ny} L${bx - nx} ${by - ny} Z" fill="${col}"/>`;
+      if (last.q > 1) for (let k = 1; k <= last.q; k++) { const [x, y] = pt(a0 + (last.cw ? 1 : -1) * (k * 90 - 45), r + 34); g += `<circle cx="${x}" cy="${y}" r="17" fill="#fff" stroke="${col}" stroke-width="3"/>` + T(x, y, String(k), 20, col); }
+      return g;
+    }
+    function paint(ms) {
+      const c = f.view.querySelector('.tk-tchar'), gh = f.view.querySelector('.tk-tghost'), arc = f.view.querySelector('.tk-tarc');
+      if (!c) return;
+      c.style.transition = ms ? `transform ${ms}ms ease-in-out` : 'none';
+      c.style.transform = `translate(${CX}px,${CY}px) rotate(${ang}deg)`;
+      gh.style.display = ghost ? '' : 'none';
+      clearTimeout(busy);
+      const fin2 = () => { busy = null; arc.innerHTML = arcSVG(); readout(); };
+      if (ms) { arc.innerHTML = ''; readout(true); busy = setTimeout(fin2, ms + 30); } else fin2();
+    }
+    function readout(moving) {
+      const h = Math.round(ang / 90), faces = `<span class="tk-small">It faces <b class="tk-word">${esc(word(h))}</b></span>`;
+      if (moving) { f.out.innerHTML = `<span class="tk-small">Turning…</span>`; return; }
+      if (!last) { f.out.innerHTML = `<span class="tk-small">Start: it faces <b class="tk-word">${esc(word(start))}</b></span>`; return; }
+      const name = turnName(last.q), way = last.q ? wayWord(last.cw, anti) : '';
+      // hidden: one "?" box for the turn and its way (tap to show both)
+      if (hideName && !shown(st, 'n')) { f.out.innerHTML = `<span>The turn: ${hq(st, 'n', '')}</span>` + faces; return; }
+      let o = `<span class="tk-tag${hideName ? ' tk-hq on' : ''}"${hideName ? ' data-q="n"' : ''}>${esc(name)}</span>` +
+        (way ? `<span class="tk-tway ${last.cw ? 'cw' : 'ccw'}">${last.cw ? '↻' : '↺'} ${esc(way)}</span>` : '') + faces;
+      const n = ((Math.round((ang - start * 90) / 90) % 4) + 4) % 4;
+      if (net > 1) o += `<span class="tk-small">From the start: ${n === 0 ? 'back where it started' : 'a ' + turnName(n) + ' clockwise' + (n !== 2 ? ' (or a ' + turnName(4 - n) + ' ' + wayWord(false, anti) + ')' : '')}</span>`;
+      f.out.innerHTML = o;
+    }
+    function turn(q, cw) {
+      const from = ang; ang += (cw ? 1 : -1) * q * 90; last = { q, cw, from }; net++; st.rev = {};
+      paint(q === 4 ? 1500 : q === 3 ? 1200 : q === 2 ? 950 : 650);
+    }
+    function setup() {
+      start = dirOf(st.start, 0); ang = start * 90; last = null; net = 0; st.rev = {};
+      const q = quarters(st.turn), cw = !/counter|anti|ccw|left/i.test(String(st.dir || ''));
+      if (q && st.end) { last = { q, cw, from: ang }; ang += (cw ? 1 : -1) * q * 90; net = 1; }
+      draw();
+    }
+    pointer(f.view, {
+      start: (p, e) => (e.target.closest && e.target.closest('.tk-tchar')) && !busy ? { a0: ang, prev: Math.atan2(p[0] - CX, CY - p[1]) * 180 / Math.PI, acc: 0 } : null,
+      move: (d, p) => {
+        const a = Math.atan2(p[0] - CX, CY - p[1]) * 180 / Math.PI; let da = a - d.prev; if (da > 180) da -= 360; if (da < -180) da += 360;
+        d.prev = a; d.acc += da; ang = d.a0 + d.acc;
+        const c = f.view.querySelector('.tk-tchar'); c.style.transition = 'none'; c.style.transform = `translate(${CX}px,${CY}px) rotate(${ang}deg)`;
+      },
+      end: (d, moved) => {
+        if (!moved) return;
+        const q = Math.round(d.acc / 90); ang = d.a0 + q * 90;
+        if (q) { last = { q: Math.abs(q), cw: q > 0, from: d.a0 }; net++; st.rev = {}; }
+        paint(200);
+      },
+    });
+    tapOut(f.out, st, () => readout());
+    const row = (cw) => {
+      const r = document.createElement('div'); r.className = 'tk-numrow tk-trow ' + (cw ? 'cw' : 'ccw');
+      const lab = document.createElement('span'); lab.className = 'tk-trl'; lab.textContent = (cw ? '↻ ' : '↺ ') + wayWord(cw, anti); r.appendChild(lab);
+      [[1, 'Quarter turn'], [2, 'Half turn'], [3, 'Three-quarter turn'], [4, 'Full turn']].forEach(([q, l]) => btn(r, l, () => turn(q, cw)));
+      f.btns.parentNode.insertBefore(r, f.btns);
+    };
+    row(true); if (ccwOK) row(false);
+    if (quarters(st.turn)) btn(f.btns, '▶ Show the turn', () => { setup0(); setTimeout(() => turn(quarters(st.turn), !/counter|anti|ccw|left/i.test(String(st.dir || ''))), 60); }, 'tk-main');
+    const setup0 = () => { const e = st.end; st.end = false; setup(); st.end = e; };
+    btn(f.btns, '⟲ Back to start', () => setup0());
+    const gb = btn(f.btns, 'Hide start', () => { ghost = !ghost; gb.textContent = ghost ? 'Hide start' : 'Show start'; paint(0); });
+    const hb = btn(f.btns, hideName ? 'Show turn name' : 'Hide turn name', () => { hideName = !hideName; st.rev = {}; hb.textContent = hideName ? 'Show turn name' : 'Hide turn name'; readout(); });
+    const dsel = [['up', 'up'], ['right', 'right'], ['down', 'down'], ['left', 'left']];
+    fields(f.row, [fld(st, 'start', 'Start facing', 'sel', dsel),
+      fld(st, 'char', 'Picture', 'sel', [['arrow', 'arrow'], ['bot', 'bug'], ['teddy', 'teddy'], ['car', 'car'], ['fish', 'fish']]),
+      fld(st, 'around', 'Things around (up, right, down, left)', 'list')], () => setup());
+    setup();
+  }
+
+  /* ================= 20. Grid map: move a character on a grid (forwards / turns, or up / down / left / right); coordinates ================= */
+  // [x, y] pairs from [[1, 2], ...], "1,2; 3,1", or {x, y}
+  function pairs(v) {
+    if (v == null || v === '') return [];
+    if (typeof v === 'string') return v.split(/;|\)\s*,?\s*\(/).map(s => s.replace(/[()]/g, '').split(/[ ,]+/).filter(Boolean).map(Number)).filter(p => p.length >= 2 && fin(p[0]) && fin(p[1]));
+    if (Array.isArray(v) && v.length >= 2 && !Array.isArray(v[0]) && fin(num(v[0])) && fin(num(v[1])) && (v.length === 2 || typeof v[2] === 'string')) return [[num(v[0]), num(v[1]), v[2]]];
+    return (Array.isArray(v) ? v : [v]).map(p => Array.isArray(p) ? [num(p[0]), num(p[1]), p[2]] : p && typeof p === 'object' ? [num(p.x != null ? p.x : (p.at || [])[0]), num(p.y != null ? p.y : (p.at || [])[1]), p.label || p.obj] : null)
+      .filter(p => p && fin(p[0]) && fin(p[1]));
+  }
+  // a route "2 forwards, turn right, 1 forwards" or "3 right, 2 up" (or a list) as single moves
+  function parseRoute(r) {
+    const out = [];
+    (Array.isArray(r) ? r : String(r || '').split(/[,;]|\bthen\b/i)).forEach(s => {
+      s = String(s).trim().toLowerCase(); if (!s) return;
+      let m = s.match(/turn\s*(left|right)|quarter turn\s*(clockwise|counter|anti)/);
+      if (m) { out.push(m[1] === 'left' || (m[2] && m[2] !== 'clockwise') ? 'L' : 'R'); return; }
+      m = s.match(/(\d+)?\s*(?:squares?|steps?)?\s*(forwards?|backwards?|up|down|left|right)/);
+      if (!m) return;
+      const n = clamp(m[1] ? +m[1] : 1, 1, 20), w = m[2].replace(/s$/, '');
+      for (let i = 0; i < n; i++) out.push(w === 'forward' ? 'f' : w === 'backward' ? 'b' : w);
+    });
+    return out;
+  }
+  function gridmap(b, cfg, fresh) {
+    const coordG = /^G[3-9]/.test(grade());
+    const f = frame(b), st = Object.assign({ coords: coordG, char: 'bot' }, cfg, { rev: {} });
+    let C, Rr, pts, cellS, bx, by, W, H, x, y, h, ang, log, hist, trail, marks, mode, busy = null, hideMoves = !!st.hide, msgT = null;
+    const coords = () => !!st.coords;
+    function setup() {
+      const n = int(st.size, coords() ? (/^G5/.test(grade()) ? 10 : 8) : 5);
+      C = clamp(int(st.cols, n), 1, 15); Rr = clamp(int(st.rows, n), 1, 15);
+      mode = st.mode === 'arrows' || st.mode === 'turns' ? st.mode : (coords() ? 'arrows' : 'turns');
+      const s0 = pairs(st.start)[0] || [0, 0];
+      const mx = coords() ? C : C - 1, my = coords() ? Rr : Rr - 1;
+      st._s = [clamp(Math.round(s0[0]), 0, mx), clamp(Math.round(s0[1]), 0, my)];
+      x = st._s[0]; y = st._s[1]; h = dirOf(st.face, coords() ? 1 : 0); ang = h * 90;
+      log = []; hist = []; trail = [[x, y]]; marks = []; st.rev = {};
+      // board size: fit about 640 by 520
+      const pad = coords() ? 70 : 20;
+      cellS = Math.floor(Math.min(110, 680 / (coords() ? C : C), 540 / (coords() ? Rr : Rr)));
+      const gw = cellS * C, gh = cellS * Rr; W = Math.max(900, gw + pad * 2 + 20); H = gh + (coords() ? 120 : 50);
+      bx = (W - gw) / 2 + (coords() ? 10 : 0); by = coords() ? 56 : 25;
+      pts = { obst: pairs(st.obstacles), items: pairs(st.items || st.points), goal: pairs(st.goal)[0] || null };
+      draw();
+    }
+    const at = (px, py) => coords() ? [bx + px * cellS, by + (Rr - py) * cellS] : [bx + (px + 0.5) * cellS, by + (Rr - 1 - py + 0.5) * cellS];
+    const inside = (px, py) => coords() ? px >= 0 && py >= 0 && px <= C && py <= Rr : px >= 0 && py >= 0 && px < C && py < Rr;
+    const blocked = (px, py) => !inside(px, py) || pts.obst.some(o => o[0] === px && o[1] === py);
+    const cellAt = p => coords() ? [Math.round((p[0] - bx) / cellS), Rr - Math.round((p[1] - by) / cellS)] : [Math.floor((p[0] - bx) / cellS), Rr - 1 - Math.floor((p[1] - by) / cellS)];
+    const VEC = [[0, 1], [1, 0], [0, -1], [-1, 0]];
+    function itemSVG(it, big) {
+      const [cx, cy] = at(it[0], it[1]), lab = it[2], s = cellS * (big ? 0.8 : 0.7);
+      if (lab && ICON[String(lab).toLowerCase()]) { const k = String(lab).toLowerCase(); return `<g transform="translate(${cx - s / 2} ${cy - s / 2}) scale(${s / 100})">${ICON[k](colOf(KIND_COL[k]))}</g>`; }
+      if (coords()) return `<path d="M${cx - 10} ${cy - 10} L${cx + 10} ${cy + 10} M${cx + 10} ${cy - 10} L${cx - 10} ${cy + 10}" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>` + (lab ? T(cx + 14, cy - 18, String(lab), 24, '#c0392b', 'start') : '');
+      return `<circle cx="${cx}" cy="${cy}" r="${s * 0.32}" fill="#3b7dd8" stroke="${INK}" stroke-width="3"/>` + (lab ? T(cx, cy, String(lab), Math.min(26, s * 0.4), '#fff') : '');
+    }
+    function star(cx, cy, r, fill) {
+      let d = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; d += (i ? 'L' : 'M') + (cx + rr * Math.cos(a)).toFixed(1) + ' ' + (cy + rr * Math.sin(a)).toFixed(1); }
+      return `<path d="${d}Z" fill="${fill}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>`;
+    }
+    function board() {
+      let g = '';
+      const gw = cellS * C, gh = cellS * Rr;
+      if (coords()) {
+        g += `<rect x="${bx}" y="${by}" width="${gw}" height="${gh}" fill="#fbfdff"/>`;
+        for (let i = 0; i <= C; i++) g += `<line x1="${bx + i * cellS}" y1="${by}" x2="${bx + i * cellS}" y2="${by + gh}" stroke="#b7c7d8" stroke-width="2"/>`;
+        for (let j = 0; j <= Rr; j++) g += `<line x1="${bx}" y1="${by + j * cellS}" x2="${bx + gw}" y2="${by + j * cellS}" stroke="#b7c7d8" stroke-width="2"/>`;
+        // axes with arrows, numbers on the lines
+        g += `<line x1="${bx}" y1="${by + gh}" x2="${bx + gw + 26}" y2="${by + gh}" stroke="${COL.blue}" stroke-width="5"/><path d="M${bx + gw + 38} ${by + gh} l-16 -9 v18z" fill="${COL.blue}"/>`;
+        g += `<line x1="${bx}" y1="${by + gh}" x2="${bx}" y2="${by - 22}" stroke="#c0392b" stroke-width="5"/><path d="M${bx} ${by - 34} l-9 16 h18z" fill="#c0392b"/>`;
+        g += T(bx + gw + 34, by + gh + 28, 'x', 30, COL.blue) + T(bx + 28, by - 34, 'y', 30, '#c0392b');
+        const fs = clamp(cellS * 0.42, 15, 24);
+        for (let i = 0; i <= C; i++) g += T(bx + i * cellS, by + gh + 22, String(i), fs, COL.blue);
+        for (let j = 1; j <= Rr; j++) g += T(bx - 20, by + (Rr - j) * cellS, String(j), fs, '#c0392b', 'end');
+        marks.forEach(m => { g += itemSVG([m[0], m[1], ''], false); const [cx, cy] = at(m[0], m[1]); g += T(cx + 12, cy + 22, `(${m[0]}, ${m[1]})`, 18, '#c0392b', 'start', 700); });
+      } else {
+        for (let i = 0; i < C; i++) for (let j = 0; j < Rr; j++) g += `<rect x="${bx + i * cellS}" y="${by + j * cellS}" width="${cellS}" height="${cellS}" fill="${(i + j) % 2 ? '#eef6e8' : '#f7fbf3'}" stroke="#8fae7e" stroke-width="2"/>`;
+        g += `<rect x="${bx}" y="${by}" width="${gw}" height="${gh}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+      }
+      // start marker
+      const [sx, sy] = at(st._s[0], st._s[1]), q = cellS * 0.46;
+      g += coords() ? `<circle cx="${sx}" cy="${sy}" r="${q * 0.7}" fill="none" stroke="${GREEN}" stroke-width="4" stroke-dasharray="7 5"/>`
+        : `<rect x="${sx - q}" y="${sy - q}" width="${q * 2}" height="${q * 2}" rx="8" fill="#c8f0d2" stroke="${GREEN}" stroke-width="3"/>`;
+      g += (coords() ? T(sx + 8, sy - q * 0.95, 'Start', clamp(cellS * 0.26, 14, 18), GREEN, 'start') : T(sx, sy + q - 12, 'Start', clamp(cellS * 0.2, 12, 18), GREEN));
+      pts.obst.forEach(o => { if (!inside(o[0], o[1])) return; const [ox, oy] = at(o[0], o[1]), r = cellS * 0.42; g += `<g><rect x="${ox - r}" y="${oy - r}" width="${2 * r}" height="${2 * r}" rx="8" fill="#8d8d8d" stroke="${INK}" stroke-width="3"/><path d="M${ox - r} ${oy} h${2 * r} M${ox} ${oy - r} v${r} M${ox - r / 2} ${oy} v${r} M${ox + r / 2} ${oy} v${r}" stroke="#5c5c5c" stroke-width="3"/></g>`; });
+      pts.items.forEach(it => { g += itemSVG(it, true); });
+      if (pts.goal) {
+        const [gx, gy] = at(pts.goal[0], pts.goal[1]), k = pts.goal[2] && ICON[String(pts.goal[2]).toLowerCase()];
+        g += `<g class="tk-goal">${k ? itemSVG(pts.goal, true) : star(gx, gy, cellS * 0.38, '#f5c518')}</g>`;
+      }
+      return g;
+    }
+    function trailSVG() {
+      if (trail.length < 2) return '';
+      return `<polyline points="${trail.map(p => at(p[0], p[1]).join(',')).join(' ')}" fill="none" stroke="${ORANGE}" stroke-width="${clamp(cellS * 0.09, 4, 8)}" stroke-dasharray="12 8" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>`;
+    }
+    function routeSVG() {
+      if (!st.showRoute || !st.route) return '';
+      let px = st._s[0], py = st._s[1], hh = dirOf(st.face, coords() ? 1 : 0); const P = [[px, py]];
+      parseRoute(st.route).forEach(m => {
+        if (m === 'L' || m === 'R') { hh = (hh + (m === 'R' ? 1 : 3)) % 4; return; }
+        const v = m === 'f' ? VEC[hh] : m === 'b' ? VEC[(hh + 2) % 4] : VEC[DIRS.indexOf(m)]; px += v[0]; py += v[1]; P.push([px, py]);
+      });
+      return `<polyline points="${P.map(p => at(p[0], p[1]).join(',')).join(' ')}" fill="none" stroke="#8e44ad" stroke-width="${clamp(cellS * 0.12, 5, 10)}" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>`;
+    }
+    function draw() {
+      const [cx, cy] = at(x, y);
+      f.view.innerHTML = svgOpen(W, H) + board() + routeSVG() + `<g class="tk-gtrail">${trailSVG()}</g>` +
+        `<g class="tk-gchar" style="transform:translate(${cx}px,${cy}px) rotate(${ang}deg)"><g class="tk-gin">${charSVG(st.char || 'bot', cellS * (coords() ? 0.85 : 0.78))}</g></g></svg>`;
+      readout();
+    }
+    function place(ms) {
+      const c = f.view.querySelector('.tk-gchar'); if (!c) return draw();
+      const [cx, cy] = at(x, y);
+      c.style.transition = ms ? `transform ${ms}ms ease-in-out` : 'none';
+      c.style.transform = `translate(${cx}px,${cy}px) rotate(${ang}deg)`;
+      f.view.querySelector('.tk-gtrail').innerHTML = trailSVG();
+      readout();
+    }
+    // the moves so far, joined: "2 forwards, turn right, 1 forwards" or "3 right, 2 up"
+    function movesText() {
+      const parts = [];
+      log.forEach(m => { const l = parts[parts.length - 1]; if (l && l.m === m && m !== 'L' && m !== 'R') l.n++; else parts.push({ m, n: 1 }); });
+      return parts.map(p => p.m === 'L' ? 'turn left' : p.m === 'R' ? 'turn right' : p.m === 'f' ? p.n + ' forwards' : p.m === 'b' ? p.n + ' backwards' : p.n + ' ' + p.m).join(', ');
+    }
+    function readout(msg) {
+      const steps = log.filter(m => m !== 'L' && m !== 'R').length, tn = log.length - steps, mt = movesText();
+      const atGoal = pts.goal && pts.goal[0] === x && pts.goal[1] === y;
+      let o = `<span class="tk-gmoves">Moves: ${mt ? (hideMoves ? hq(st, 'm', mt) : '<b class="tk-word">' + esc(mt) + '</b>') : '<span class="tk-small">none yet</span>'}</span>`;
+      o += `<span class="tk-small">Steps: <b>${steps}</b>${mode === 'turns' ? ` · Turns: <b>${tn}</b>` : ''}</span>`;
+      if (coords()) { const v = `(${x}, ${y})`; o += `<span>Position: ${hideMoves ? hq(st, 'p', v) : `<b>(<span style="color:${COL.blue}">${x}</span>, <span style="color:#c0392b">${y}</span>)</b>`}</span>`; }
+      if (st.route) o += `<span class="tk-small">Route: ${st.hideRoute ? hq(st, 'r', String(Array.isArray(st.route) ? st.route.join(', ') : st.route)) : esc(Array.isArray(st.route) ? st.route.join(', ') : st.route)}</span>`;
+      if (msg) o += `<span class="tk-warn">${esc(msg)}</span>`;
+      else if (atGoal && log.length) o += `<span class="tk-tag">⭐ You got there!</span>`;
+      f.out.innerHTML = o;
+      const gl = f.view.querySelector('.tk-goal'); if (gl) gl.classList.toggle('on', !!atGoal);
+    }
+    function bump(text) {
+      const c = f.view.querySelector('.tk-gin'); if (c) { c.classList.remove('tk-bump'); c.getBoundingClientRect(); requestAnimationFrame(() => c.classList.add('tk-bump')); }
+      clearTimeout(msgT); readout(text || 'Blocked! Try another way.'); msgT = setTimeout(() => readout(), 1400);
+    }
+    // one move: 'f', 'b', 'L', 'R' or 'up' / 'down' / 'left' / 'right'; returns false when blocked
+    function move(m, ms = 380) {
+      hist.push([x, y, h, ang, log.length, trail.length]);
+      if (m === 'L' || m === 'R') { h = (h + (m === 'R' ? 1 : 3)) % 4; ang += m === 'R' ? 90 : -90; log.push(m); place(ms); return true; }
+      let v;
+      if (m === 'f') v = VEC[h]; else if (m === 'b') v = VEC[(h + 2) % 4];
+      else { const d = DIRS.indexOf(m); v = VEC[d]; if (d !== h) { let da = (d - h + 4) % 4; ang += da === 3 ? -90 : da * 90; h = d; } }
+      if (blocked(x + v[0], y + v[1])) { hist.pop(); place(ms); bump(inside(x + v[0], y + v[1]) ? 'Blocked! Try another way.' : 'That is the edge of the grid.'); return false; }
+      x += v[0]; y += v[1]; log.push(m); trail.push([x, y]); st.rev = {}; place(ms); return true;
+    }
+    // a step towards square d (from a drag or a tap): in turns mode, turn to face it first
+    function stepTo(d, ms) {
+      if (mode === 'arrows') return move(DIRS[d], ms);
+      if (blocked(x + VEC[d][0], y + VEC[d][1])) { bump(inside(x + VEC[d][0], y + VEC[d][1]) ? 'Blocked! Try another way.' : 'That is the edge of the grid.'); return false; }
+      if (d === h) return move('f', ms);
+      if (d === (h + 2) % 4) return move('b', ms);
+      move(d === (h + 1) % 4 ? 'R' : 'L', ms); return move('f', ms);
+    }
+    function undo() { const s = hist.pop(); if (!s) return; [x, y, h, ang] = s; log.length = s[4]; trail.length = s[5]; place(250); }
+    function play() {
+      const list = parseRoute(st.route); if (!list.length) return;
+      x = st._s[0]; y = st._s[1]; h = dirOf(st.face, coords() ? 1 : 0); ang = h * 90; log = []; hist = []; trail = [[x, y]]; place(0);
+      let i = 0; clearTimeout(busy);
+      const next = () => { if (i >= list.length) { busy = null; return; } const ok = move(list[i++], 420); busy = ok ? setTimeout(next, 560) : null; };
+      busy = setTimeout(next, 300);
+    }
+    pointer(f.view, {
+      start: (p, e) => {
+        if (busy) return null;
+        if (e.target.closest && e.target.closest('.tk-gchar')) return { drag: true };
+        return { tap: cellAt(p) };
+      },
+      move: (d, p) => {
+        if (!d.drag) return;
+        const [tx, ty] = cellAt(p); let guard = 0;
+        while ((tx !== x || ty !== y) && guard++ < 4) {
+          const dx = tx - x, dy = ty - y, d4 = Math.abs(dx) >= Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 0 : 2);
+          if (!stepTo(d4, 120)) break;
+        }
+      },
+      end: (d, moved) => {
+        if (moved || !d.tap) return;
+        const [tx, ty] = d.tap;
+        if (coords()) {
+          // tap a grid point to plot (or take away) a cross
+          if (!inside(tx, ty)) return;
+          const k = marks.findIndex(m => m[0] === tx && m[1] === ty);
+          if (k >= 0) marks.splice(k, 1); else marks.push([tx, ty]);
+          draw(); return;
+        }
+        const dx = tx - x, dy = ty - y;
+        if (Math.abs(dx) + Math.abs(dy) === 1) stepTo(dx > 0 ? 1 : dx < 0 ? 3 : dy > 0 ? 0 : 2, 380);
+      },
+    });
+    tapOut(f.out, st, () => readout());
+    const pad = document.createElement('div'); pad.className = 'tk-gpad';
+    f.btns.parentNode.insertBefore(pad, f.btns);
+    function pads() {
+      pad.innerHTML = '';
+      const B = (l, fn, cls) => { const x2 = btn(pad, l, () => { if (!busy) fn(); }); x2.className = cls; return x2; };
+      if (mode === 'turns') {
+        B('↰ Turn left', () => move('L'), 'tl'); B('⬆ Forwards', () => move('f'), 'fw'); B('↱ Turn right', () => move('R'), 'tr'); B('⬇ Backwards', () => move('b'), 'bw');
+      } else {
+        B('↑ Up', () => move('up'), 'up'); B('← Left', () => move('left'), 'lf'); B('→ Right', () => move('right'), 'rt'); B('↓ Down', () => move('down'), 'dn');
+      }
+      pad.className = 'tk-gpad ' + mode;
+    }
+    pads();
+    if (st.route) btn(f.btns, '▶ Follow the route', play, 'tk-main');
+    btn(f.btns, '↶ Undo', () => { if (!busy) undo(); });
+    btn(f.btns, '⟲ Start again', () => { clearTimeout(busy); busy = null; const m = mode; setup(); mode = m; pads(); readout(); });
+    const mb = btn(f.btns, '', () => { mode = mode === 'turns' ? 'arrows' : 'turns'; log = []; hist = []; trail = [[x, y]]; mb.textContent = mbt(); pads(); place(0); });
+    const mbt = () => mode === 'turns' ? 'Use up, down, left, right' : 'Use forwards and turns'; mb.textContent = mbt();
+    const hb = btn(f.btns, hideMoves ? 'Show moves' : 'Hide moves', () => { hideMoves = !hideMoves; st.rev = {}; hb.textContent = hideMoves ? 'Show moves' : 'Hide moves'; readout(); });
+    const ptxt = v => pairs(v).map(p => p[0] + ',' + p[1]).join('; ');
+    const sp = { start: ptxt(st.start), goal: ptxt(st.goal), obstacles: ptxt(st.obstacles) };
+    fields(f.row, [fld(st, 'cols', 'Across'), fld(st, 'rows', 'Up'), fld(sp, 'start', 'Start x,y', 'text'), fld(sp, 'goal', 'Goal x,y', 'text'),
+      fld(sp, 'obstacles', 'Walls x,y; x,y', 'text'), fld(st, 'coords', 'Coordinates (x, y)', 'chk'),
+      fld(st, 'char', 'Picture', 'sel', [['bot', 'bug'], ['arrow', 'arrow'], ['teddy', 'teddy'], ['car', 'car'], ['fish', 'fish']])], () => {
+      st.start = sp.start; st.goal = sp.goal; st.obstacles = sp.obstacles; st.mode = null; setup(); pads(); mb.textContent = mbt();
+    });
+    setup(); pads(); mb.textContent = mbt();
+  }
+
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     fingers: ['✋ Fingers', c => open('p-fingers', 'Fingers: tap a finger to show that many', c, fingers, 120, 70)],
     dice: ['🎲 Dice', c => open('p-dice', 'Dice: roll, or tap a dice to change it', c, dice, 140, 80)],
@@ -1172,6 +1537,8 @@
     lineplot: ['✕ Line plot', c => open('p-lineplot', 'Line plot: tap above a mark to add an X', c, lineplot, 90, 70)],
     ruletable: ['⇢ Rule table', c => open('p-ruletable', 'Rule table: tap ? to show', c, ruletable, 110, 80)],
     convert: ['⇄ Convert units', c => open('p-convert', 'Convert units: tap ? to show', c, convert, 120, 70)],
+    turns: ['↻ Turns and directions', c => open('p-turns', 'Turns: tap a turn, or drag the arrow round', c, turns, 110, 60)],
+    gridmap: ['🗺 Grid map moves', c => open('p-gridmap', 'Grid map: move with the buttons, or drag', c, gridmap, 90, 50)],
   });
-  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos };
+  window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs };
 })();

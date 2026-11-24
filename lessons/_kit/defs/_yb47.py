@@ -305,7 +305,7 @@ def kgdial(value, maxv=4, minor=0.1, r=130, fs=26):
 
 
 # ---------------------------------------------------------------- mass
-def bal(left, right, tip="level", W_=440, fs=24, caps=(None, None)):
+def bal(left, right, tip="level", W_=400, fs=24, caps=(None, None)):
     """a balance with labeled weights: left / right = lists of labels ("1 kg", "100 g"). tip 'left' / 'right' (that side
     down: heavier) or 'level'."""
     def wt(cx, by, t, s):
@@ -325,7 +325,7 @@ def bal(left, right, tip="level", W_=440, fs=24, caps=(None, None)):
         b += (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y + 12}" stroke="{INK}" stroke-width="3"/>'
               f'<path d="M{x - pw},{y + 12} L{x + pw},{y + 12} Q{x},{y + 36} {x - pw},{y + 12} Z" fill="#c9ccd1" stroke="{INK}" stroke-width="2"/>')
         n = len(items)
-        s = 1.25 if n == 1 else 1.0 if n <= 3 else 0.5
+        s = 1.6 if n == 1 else 1.1 if n <= 3 else 0.5
         per = n if n <= 3 else 5
         for i, t in enumerate(items):
             rr, cc = divmod(i, per)
@@ -338,12 +338,12 @@ def bal(left, right, tip="level", W_=440, fs=24, caps=(None, None)):
 
 
 # ---------------------------------------------------------------- capacity
-def jug(value, maxv=1000, n=10, labels=None, unit="mL", h=260, w=150, fs=24, write=False, lab=None, level_lab=False):
+def jug(value, maxv=1000, n=10, labels=None, unit="mL", h=300, w=150, fs=32, write=False, lab=None, level_lab=False):
     """a measuring jug: a scale from 0 to maxv with n equal intervals on the left; water up to value (None / 0 = empty).
     labels: mark indexes to number ('all' = every mark, default: the top mark and the middle when it is whole).
     lab: a function value -> text (default '500 mL'; for liters use L_lab)."""
     lab = lab or (lambda v: f"{v:,g} {unit}")
-    x0, y0 = 150, 24
+    x0, y0 = round(fs * 4.3), 24
     bot = y0 + h
     sh = h - 26
     b = (f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 58} {y0 + 40} {x0 + w + 58} {y0 + h * .55} {x0 + w} {y0 + h * .6}" fill="none" stroke="{INK}" stroke-width="10"/>'
@@ -374,12 +374,12 @@ def L_lab(v):
     return f"{l} L" if l else f"{ml} mL"
 
 
-def bar1000(parts, whole="1,000 mL", w=560, h=66, fs=28, shade=(), fill="#cfe8c8"):
+def bar1000(parts, whole="1,000 mL", w=560, h=66, fs=28, shade=(), fill="#cfe8c8", full=None):
     """a bar model: the whole on top, the parts below sized by value; a part None or '?' is a write-in box."""
     tot = sum(p if isinstance(p, (int, float)) else 0 for p in parts) or 1
     n_unknown = sum(1 for p in parts if not isinstance(p, (int, float)))
     known = sum(p for p in parts if isinstance(p, (int, float)))
-    full = 1000 if "1,000" in str(whole) or "1 " in str(whole) else tot
+    full = full or (1000 if "1,000" in str(whole) else tot)
     x0, y1, y2 = 6, 6, 6 + h + 10
     b = (f'<rect x="{x0}" y="{y1}" width="{w}" height="{h}" fill="#fff8e1" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
          + T(x0 + w / 2, y1 + h / 2 + fs * .36, whole, fs))
@@ -471,3 +471,28 @@ def lpts(W_, H_, a, c):
 
 def rect_pts(w, h):
     return [(0, 0), (w, 0), (w, h), (0, h)]
+
+
+def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=330, **k):
+    """an L shape (top right corner cut out) drawn to scale from its lengths: W_ wide, H_ tall, top side a, cut c deep.
+    Sides: 0 top (a), 1 drop (c), 2 step (W_ - a), 3 right (H_ - c), 4 bottom (W_), 5 left (H_).
+    show = side indexes to label (default all); hide = sides shown as a write-in box; letters = {side: 'a'}."""
+    lens = [a, c, W_ - a, H_ - c, W_, H_]
+    show = range(6) if show is None else show
+    labs = []
+    for i, v in enumerate(lens):
+        if letters and i in letters: labs.append(letters[i])
+        elif i in hide: labs.append("?")
+        elif i in show: labs.append(v)
+        else: labs.append(None)
+    s = size / max(W_, H_)
+    return rshape(lpts(W_, H_, a, c), labs, s=s, unit=unit, **k)
+
+
+def rect(w, h, show=(0, 1), unit="cm", size=330, hide=(), **k):
+    """a rectangle w by h, sides 0 top, 1 right, 2 bottom, 3 left."""
+    lens = [w, h, w, h]
+    labs = ["?" if i in hide else (v if i in show else None) for i, v in enumerate(lens)]
+    s = size / max(w, h)
+    if min(w, h) * s < 90: s = 90 / min(w, h)
+    return rshape(rect_pts(w, h), labs, s=s, unit=unit, **k)
