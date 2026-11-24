@@ -62,7 +62,7 @@ L = dict(
         dict(prompt="How many counters? Write the × fact.", svg=groups(7, 3, r=9, per_row=4, shape="box", color=GRN), work=frame(f'{BOX} × 3 = {BOX}'),
              a="7 groups of 3. 7 × 3 = 21",
              notes="ASK: 'How many groups? How many in each?' Count in 3s together. Partners say: '7 groups of 3 = 7 × 3 = 21.'"),
-        dict(prompt="Shade the 3 times table.", wide=True, svg=roomy(hsq(30, write=True)), work="",
+        dict(prompt="Shade the 3 times table.", svg=hsq(30, write=True), work="",
              a="3, 6, 9, 12, 15, 18, 21, 24, 27, 30",
              notes="Count in 3s while students shade. ASK: 'What pattern do you see?' (a diagonal pattern; odd, even, odd, even)."),
         dict(prompt="Complete.", work=frame(f'{BOX} × 3 = 27') + frame(f'18 ÷ 3 = {BOX}') + frame(f'3 × {BOX} = 30'),
@@ -74,8 +74,8 @@ L = dict(
         dict(stars=1, prompt="Count in 3s. Fill in the missing numbers.", svg=track4(["0", "3", "6", "", "", "15", "", ""], per_row=4),
              work="", a="9, 12, 18, 21"),
         dict(stars=1, prompt="Complete.", work=frame(f'2 × 3 = {BOX}') + frame(f'6 × 3 = {BOX}') + frame(f'10 × 3 = {BOX}'), a="6 · 18 · 30"),
-        dict(stars=2, prompt="Write two × and two ÷ facts.", svg=array(3, 5, r=11, gap=30, color=RED), work=facts4(),
-             a="3 × 5 = 15, 5 × 3 = 15, 15 ÷ 3 = 5, 15 ÷ 5 = 3"),
+        dict(stars=2, prompt="Write one × fact and one ÷ fact.", svg=array(3, 5, r=11, gap=30, color=RED), work=frame(f'{BOX} × {BOX} = {BOX}') + frame(f'{BOX} ÷ {BOX} = {BOX}'),
+             a="5 × 3 = 15 (or 3 × 5 = 15), 15 ÷ 3 = 5 (or 15 ÷ 5 = 3)"),
         dict(stars=2, prompt="Complete.", work=frame(f'{BOX} ÷ 3 = 5') + frame(f'3 × {BOX} = 24') + frame(f'{BOX} × 3 = 0'), a="15 · 8 · 0"),
         dict(stars=2, prompt="Work out the missing value.", svg=bar(3, 6, None, w=300), work=frame(f'6 × 3 = {BOX}'), a="18"),
         dict(stars=3, prompt="Mo has 7 packets of 3 stickers. Eva has 3 packets of 9 stickers. Who has more?",
@@ -225,10 +225,10 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “___ groups of 3 is ___.” Say each one before writing.",
         tier2="Count in 3s on the track, one finger per group.",
         watch="10 × 3 = 13 (adding). Response: “10 groups of 3. Count in 3s 10 times.”"),
-    _gd(intro="In this problem we write 4 facts. The array has 3 rows of 5.",
-        steps=["Count the rows: 3. Count the columns: 5.", "Write 3 × 5 = 15 and 5 × 3 = 15.", "Divide: start with the total, 15.", "Write 15 ÷ 3 = 5 and 15 ÷ 5 = 3."],
+    _gd(intro="In this problem we write a × fact and a ÷ fact. The array has 3 rows of 5.",
+        steps=["Count the rows: 3. Count the columns: 5.", "Write 5 × 3 = 15.", "Divide: start with the total, 15.", "Write 15 ÷ 3 = 5."],
         tools=[{"k": "array", "rows": 3, "cols": 5, "showTotal": True}, {"k": "multchart", "col": 3, "hit": [5, 3]}],
-        point="★★ Array to four facts.",
+        point="★★ 5 columns of 3 make 15, so 5 × 3 = 15; shared into groups of 3 it makes 5 groups, so 15 ÷ 3 = 5.",
         tell="“All four facts use the same three numbers. ÷ facts start with the total.”",
         ell="Point to rows and columns. Frame: “15 shared into groups of 3 is ___.”",
         tier2="Give a fact family triangle with 15, 3, 5. Cover one number to find each fact.",
@@ -288,8 +288,8 @@ for p, g in zip(L["exit"], [
         watch="Writing 38 (adding 2). Response: “2 more groups of 3.”",
         reveals="Derives from a known fact: two more 3s is 6 more. Students who write 38 added 2, not 2 threes."),
 ]): p["guide"] = g
-# sheet order: the 1 to 30 square last, as a full row
-L["wedo"] = [L["wedo"][i] for i in (0, 1, 3, 2)]
+# sheet order: kept as written (the 1 to 30 square third), so if the last We Do must leave the sheet it is the
+# "Complete" item (the same type is in You Do 5), not the only 3s pattern problem
 
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
 # when: last week / last month / last term (or an earlier grade) / fluency. calc=True: a bare calculation, written on grid paper.

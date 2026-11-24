@@ -417,8 +417,8 @@ for p, g in zip(L["exit"], [
 # ---------- Spaced warm-up: 4 boxes, boxes 1-2 easier, 3-4 harder. Never today's skill.
 L["warm4"] = [
     dict(q='<p class="big">8 + 7 =</p>', a="15", slide="8 + 7 = ___", strand="Add", when="fluency", calc=True),
-    dict(q=f'Count the tens and ones.<div class="vis">{svg.base10(3, 7)}</div><p class="frame">{BOX} tens</p><p class="frame">{BOX} ones</p>', a="3 tens 7 ones (37)",
-         slide="Count the tens and ones. ___ tens ___ ones", strand="Place value", when="last month", calc=False),
+    dict(q=f'Count the tens and ones. Write the number.<div class="vis">{svg.base10(3, 7)}</div><p class="frame">{BOX}</p>', a="37 (3 tens 7 ones)",
+         slide="Count the tens and ones. Write the number. ___", strand="Place value", when="last month", calc=False),
     dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1], grade="Grade 1")}</div><p class="frame">{BOX} dirhams</p>', a="26 dirhams",
          slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term", calc=False),
     dict(q='<p class="big">15 − 8 =</p>', a="7", slide="15 − 8 = ___", strand="Subtract", when="last week", calc=True),

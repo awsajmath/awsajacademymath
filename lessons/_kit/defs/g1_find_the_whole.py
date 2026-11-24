@@ -25,7 +25,7 @@ L = dict(
     wrm="WRM Year 2 · Summer Block 1 · Step 9",
     prereq=[
         dict(q=wq("Find 1/2 of 8.", cbar(2, fill=[4, 4]), "{B}"), a="4", slide="Find 1/2 of 8."),
-        dict(q=wq("How many equal parts?", cbar(3), "{B}"), a="3", slide="How many equal parts in the bar?"),
+        dict(q=wq("Count the equal parts.", cbar(3), "{B}"), a="3", slide="Count the equal parts in the bar."),
         dict(q=wq("Is 6 the part or the whole? Circle.", cbar(2, fill=[3, 3], whole=6)) + '<p class="frame"><span class="pick">part</span> <span class="pick">whole</span></p>',
              a="the whole", slide="Is 6 the part or the whole?"),
     ],
