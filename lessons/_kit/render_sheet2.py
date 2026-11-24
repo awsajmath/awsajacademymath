@@ -89,6 +89,7 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
   background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
 body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { height: 24.6mm; }
+body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
 """
@@ -117,7 +118,9 @@ function paginate(){
       const nprob = body.querySelectorAll('.row:not(.warmrow):not(.checkrow) > .cell').length;
       if ((!fits() || nprob > 6) && body.children.length > 1) { body.removeChild(b); body = newPage(); body.appendChild(b); }
     }
-    return document.querySelectorAll('.page').length;
+    // a page that still overflows (page 1 cannot move its warm-up or check) counts as worse than any extra page
+    const over = [...document.querySelectorAll('.pbody')].some(b => b.scrollHeight > b.clientHeight + 2);
+    return document.querySelectorAll('.page').length + (over ? 100 : 0);
   }
   window.__pack = pack;
   let best = 0, bestN = pack(0);
