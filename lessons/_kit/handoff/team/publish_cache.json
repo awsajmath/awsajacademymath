@@ -38,18 +38,16 @@
   "checked": "2026-11-24 20:57"
  },
  "PK_Build_numbers_beyond_10_10_13": {
-  "hash": "4ab8a4062d386248057e4cdc436dc67b17a97f04aad85393f27517cef54a0478",
+  "hash": "fca819c0c1da7805b571934b8a2bfd4f1c1986b3156ecd7ddbc2edab83ab3733",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:57"
+  "checked": "2026-11-24 22:03"
  },
  "PK_Bonds_to_10_2_parts": {
-  "hash": "4a978eb352c03daa41c57f5dd2a9e5d4806b1a6f62d8c77027b517ce1094e160",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 13.7 mm right; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
-  ],
-  "checked": "2026-11-24 20:57"
+  "hash": "e76157f8480ee160d3d8395261cb6895bfdef7268ea1d0f26360c564a1e655a0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:03"
  },
  "PK_Composition_of_1_2_and_3": {
   "hash": "2be327218fc64c2acbcbc771dc05cce0dfb18e9a965a896bee91e9aef8606167",

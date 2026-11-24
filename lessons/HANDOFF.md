@@ -181,3 +181,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - yb18 (for Tim): K_1_more_1_less kept on Y1 Spring B3 S8 (numbers to 50) though pacing lists B12 S5 (within 100): which? G1 support fraction lessons tagged 1.G.A.3 and use earlier WRM fraction steps.
 - yb17 (for Tim): WRM Y5 add-fraction steps (related denominators, 5.NF level) carry the site tag 4.NF.B.3; G5 lessons carry 4.NF.A.1/A.2 site codes; Decimal sequences has no CCSS on the site.
 - K page cap (decided as recommended, 24 Nov): K keeps the 4-page cap; at most 2 fact lines / number sentences per K problem; extra goes to later problems / Extra Practice. Boxes stay grade size.
+- yb02 (for Tim): G1 lesson title kept as US 'Recognize tens and ones' (site list says Recognise). Word bank 'tens' = عشرات ('asharat) expected; check (bank had 'ashara).
