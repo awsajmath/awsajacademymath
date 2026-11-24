@@ -398,7 +398,7 @@
    "path": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
    "sheet": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/sheet.pdf",
    "extra": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "Custom CCSS lesson · #16",
    "ccss": "2.MD.D.9"
   },
@@ -1631,7 +1631,7 @@
    "path": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
    "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
    "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #48",
    "ccss": "K.MD.B.3, K.CC.B.5"
   },

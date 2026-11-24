@@ -5,7 +5,7 @@ buttons into the set one at a time), the step page (key questions, sentence stem
 sort picture cards, rules for pens and pencils, odd one out of four objects) and its Guide D teaching guide.
 All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_b1 import (btns, btngrid, one, choose, frame, side, stack, row, hoop, mixed, drawbox, _w, V, RED, BLU, YEL, GRN, PUR)
+from defs._pk_b1 import (choose_grid, btns, btngrid, one, choose, frame, side, stack, row, hoop, mixed, drawbox, _w, V, RED, BLU, YEL, GRN, PUR)
 
 B = "btn_"
 
@@ -25,8 +25,8 @@ L = dict(
     wrm="WRM Reception · Autumn Block 1 · Step 6",
     warm_domains=["Sets", "Sorting"],
     warm=[
-        dict(low=dict(q=f'Circle the one that does not belong.{V(choose(["sandwich", "juice", "apple", "car"], s=64, write=False))}', a="the car", slide="Circle the one that does not belong."),
-             high=dict(q=f'Circle the one that does not belong.{V(choose(["sandwich", "juice", "apple", "car"], s=64, write=False))}', a="the car", slide="Circle the one that does not belong.")),
+        dict(low=dict(q=f'Circle the one that does not belong.{V(choose_grid(["sandwich", "juice", "apple", "car"], s=60, write=False))}', a="the car", slide="Circle the one that does not belong."),
+             high=dict(q=f'Circle the one that does not belong.{V(choose_grid(["sandwich", "juice", "apple", "car"], s=60, write=False))}', a="the car", slide="Circle the one that does not belong.")),
         dict(low=dict(q=f'Circle all the small buttons.{V(_w(btngrid([("round4", BLU, 1.2), ("round2", RED, 0.6), ("round4", YEL, 1.2), ("round2", GRN, 0.6)], per=2, s=66, gap=24)))}', a="the 2 small buttons", slide="Circle all the small buttons."),
              high=dict(q=f'Circle all the small buttons.{V(_w(btngrid([("round4", BLU, 1.2), ("round2", RED, 0.6), ("round4", YEL, 1.2), ("round2", GRN, 0.6)], per=2, s=66, gap=24)))}', a="the 2 small buttons", slide="Circle all the small buttons.")),
     ],
@@ -66,7 +66,7 @@ L = dict(
              notes="ASK: 'How could we sort the pens and pencils? What will the rule be?' A child makes a rule and sorts. Others guess the rule."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the odd one out.", svg=_w(choose(["duck", "duck", "duck", "ball"], s=86)),
+        dict(stars=1, prompt="Circle the odd one out.", svg=choose_grid(["duck", "duck", "ball", "duck"], s=90),
              a="the ball"),
         dict(stars=1, prompt="My rule is: all red. Circle the one that does not belong.", svg=_w(btns([("round4", RED, 1), ("square2", RED, 1), ("round2", BLU, 1), ("heart2", RED, 1)], s=88, gap=30)),
              a="the blue button"),

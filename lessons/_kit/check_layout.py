@@ -353,27 +353,6 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
         free = S.bot(pi, pb) - end
         if free > .25 * S.h(pb):
             add('WARN', pi, '', 'space', f'page content ends {free:.0f} mm above the bottom ({free / S.h(pb):.0%} of the page body empty)')
-    WORK = {'gridpad', 'drawbox', 'nline', 'wline', 'cgrid'}
-    for pi, P in enumerate(S.pages):
-        for b, anc in P['boxes']:
-            el = b.element
-            if 'cell' not in _cls(el) or S.first(el)[1] is not b: continue
-            if any(WORK & _cls(d) or d.get('data-write') for d in el.iter()): continue
-            ink = []
-            for x in S.leaves(b):
-                ink.append((x.border_box_y(), x.border_box_y() + x.border_height()))
-            if not b.height: continue
-            ink.sort(); cov, cur = 0, None
-            for y0, y1 in ink:
-                if cur and y0 <= cur[1]: cur[1] = max(cur[1], y1)
-                else:
-                    if cur: cov += cur[1] - cur[0]
-                    cur = [y0, y1]
-            if cur: cov += cur[1] - cur[0]
-            empty = 1 - cov / b.height
-            if empty > .7:
-                add('WARN', pi, S.label(anc, el), 'space', f'problem box {S.h(b):.0f} mm tall is {empty:.0%} empty (no grid or work space)')
-
     # ---- grid paper
     for pi, P in enumerate(S.pages):
         for b, anc in P['boxes']:
@@ -428,25 +407,34 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                              if not ({'num', 'dtag', 'stars'} & _cls(d)))
                 t = re.sub(r'\s+', ' ', t.replace('\xa0', ' ')).strip()
                 if CALC_LINE.match(t): add('FAIL', pi, lab, 'calc', f'bare calculation "{t}" is not an option A grid cell')
-            # empty share: page-1 cells (warm-up and check) are judged at 35% (WARN), with pictures and work counted as ink
-            if not (lab.startswith('Warm-up') or lab.startswith('Check')): continue
-            spans = []
+            # empty share (teacher, 24 Nov): no large empty bands in any cell; pictures scale up to fill the cell.
+            # WARN when more than 35% of a cell is empty; FAIL when a picture uses under 50% of the free height.
+            if any(({'gridpad', 'drawbox', 'nline', 'wline', 'cgrid'} & _cls(d)) for d in el.iter()): continue
+            def union(sp):
+                sp = sorted(sp); cov, cur = 0, None
+                for y0, y1 in sp:
+                    if cur and y0 <= cur[1]: cur[1] = max(cur[1], y1)
+                    else:
+                        if cur: cov += cur[1] - cur[0]
+                        cur = [y0, y1]
+                return cov + (cur[1] - cur[0] if cur else 0)
+            pics, other = [], []
             for x, a in P['boxes']:
                 if el not in a: continue
-                xc = _cls(x.element)
-                if type(x).__name__ in ('TextBox', 'InlineBlockBox') or 'Replaced' in type(x).__name__ or ({'gridpad', 'nline', 'choices', 'vis'} & xc):
-                    if 'vis' in xc or 'Replaced' in type(x).__name__ or type(x).__name__ == 'InlineBlockBox' or 'gridpad' in xc or (getattr(x, 'text', '') or '').strip():
-                        spans.append((x.border_box_y(), x.border_box_y() + x.border_height()))
-            spans.sort(); cov, cur = 0, None
-            for y0, y1 in spans:
-                if cur and y0 <= cur[1]: cur[1] = max(cur[1], y1)
-                else:
-                    if cur: cov += cur[1] - cur[0]
-                    cur = [y0, y1]
-            if cur: cov += cur[1] - cur[0]
-            empty = 1 - cov / b.height
-            if empty > .35 + .2:
+                tn = type(x).__name__
+                sp = (x.border_box_y(), x.border_box_y() + x.border_height())
+                if 'Replaced' in tn and not any('box' in _cls(q) for q in a): pics.append(sp)
+                elif tn == 'InlineBlockBox' or (tn == 'TextBox' and (getattr(x, 'text', '') or '').strip()):
+                    if not any((q.tag == 'svg' or str(q.tag).endswith('svg')) for q in a): other.append(sp)
+            if not b.height: continue
+            ch = b.height
+            empty = 1 - union(pics + other) / ch
+            if empty > .35:
                 add('WARN', pi, lab, 'space', f'{S.h(b):.0f} mm box is {empty:.0%} empty (aim for 35% or less)')
+            if pics:
+                ph, free = union(pics), ch - union(other)
+                if free > 0 and ph < .5 * free and S.h(b) > 30:
+                    add('FAIL', pi, lab, 'space', f'picture uses {ph / free:.0%} of the free height in its cell ({ph / S.mm:.0f} of {free / S.mm:.0f} mm): scale it up')
 
     # ---- box fit: a lone answer box is wide enough for its answer (Tim, Q4: width fitted to the answer)
     ans = {}

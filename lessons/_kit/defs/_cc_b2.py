@@ -15,7 +15,7 @@ COL = {"pencil": "#f2c300", "crayon": "#e04a3a", "ribbon": "#4f8fd6", "straw": "
        "eraser": "#f4a6b8", "glue": "#f7f7f7", "stick": "#c8955a", "brush": "#5fb3a8", "spoon": "#bfc7cf"}
 
 
-def fit(pic, ar=2.25):
+def fit(pic, ar=3.0):
     """keep a picture at most `ar` times wider than tall (blank room above and below), so the sheet keeps it in a half-width
     cell (render_sheet2 gives a picture the whole row when it is wider than about 2.3 x its height)."""
     import re

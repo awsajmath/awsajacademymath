@@ -421,6 +421,22 @@ def _picture_sizes(doc):
                     cb = boxes.get(id(c))
                     ar = (cb.width or 1) / (cb.height or 1) if cb is not None and cb.height else 1
                 h = max(20, min(room, w / ar))
+                # grow to fill the cell, but never past about 3 x the picture's own size (never blurry or absurd)
+                nat = None
+                if c.tag == 'img':
+                    try:
+                        from PIL import Image
+                        src = c.get('src') or ''
+                        pth = unquote(urlparse(src).path) if src.startswith('file:') else os.path.join(B, src)
+                        with Image.open(pth) as im: nat = im.height * .75
+                    except Exception: nat = None
+                else:
+                    try: nat = float(c.get('height') or 0) or None
+                    except ValueError: nat = None
+                    if nat is None:
+                        vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
+                        nat = vb[3] if len(vb) == 4 else None
+                if nat: h = max(min(h, 3 * nat), min(20, h))
                 sizes[k] = (h * ar, h)
     return sizes
 

@@ -6,7 +6,7 @@ e.g. big / small) and EE.K.CC.6 (count out up to 3 objects from a larger set, on
 for the Tier 2 access notes. Pictures are our own: a mixed mat of objects, sorting hoops and a count table."""
 import svg
 from lessons import _gd
-from defs._cc_b1 import cstack, w4, jumble, ctable, hoops, row, fr, frs, choices, vis, big, RED, YEL, BLU, GRN
+from defs._cc_b1 import W, cstack, w4, jumble, ctable, hoops, row, fr, frs, choices, vis, big, RED, YEL, BLU, GRN
 
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 A, B_, C = ("apple", None), ("ball", YEL), ("car", RED)
@@ -20,14 +20,26 @@ def mix(*groups, cols=5, seed=3, s=46, cell=60):
     return jumble(items, cols_=cols, seed=seed, s=s, cell=cell)
 
 
-def TOT(rows):
-    """answer lines: one per group, then the total."""
-    return frs(*[f"{{S}} {lab}" for _, _, lab in rows], "Total: {B}")
+def MT(mat, rows):
+    """a mixed mat with a small count table beside it (a picture of each group, a box for each, then the total)."""
+    return svg.side_by_side(mat, ctable([(k[0] if isinstance(k, tuple) else k, k[1] if isinstance(k, tuple) else c, None) for k, c, *_ in rows], total=True, h=54, cw=(96, 84), head=("", "How many?")), gap=20)
 
 
-def HT(groups, labels=None, **kw):
-    """sorted hoops; the counts and the total are written under them."""
-    return hoops(groups, labels=labels, **kw)
+def HT(groups, labels=None, w=200, h=150, s=42, per=3):
+    """sorted hoops with a box under each hoop and a total box under them."""
+    import re as _re
+    hp = hoops(groups, labels=labels, w=w, h=h, s=s, per=per)
+    HW = float(_re.search(r'width="([\d.]+)"', hp).group(1)); HH = float(_re.search(r'height="([\d.]+)"', hp).group(1))
+    inner = _re.sub(r'^<svg[^>]*>|</svg>$', '', hp)
+    body = f'<svg x="0" y="0" width="{HW}" height="{HH}">{inner}</svg>'
+    y = HH + 8
+    for n in range(len(groups)):
+        cx = 6 + w / 2 + n * (w + 24)
+        body += f'<rect x="{cx-30}" y="{y}" width="60" height="58" rx="6" fill="white" stroke="#222" stroke-width="2.6"/>'
+    y2 = y + 74
+    body += (f'<text x="{HW/2-12}" y="{y2+40}" font-family="Andika, sans-serif" font-size="30" font-weight="700" text-anchor="end">Total</text>'
+             f'<rect x="{HW/2}" y="{y2}" width="66" height="60" rx="6" fill="white" stroke="#222" stroke-width="2.6"/>')
+    return W(svg._svg(round(HW), round(y2 + 64), body))
 
 
 W4, WARM = w4([
@@ -60,19 +72,19 @@ L = dict(
         stem="There are ___ apples. There are ___ cars. The total is ___.",
     ),
     ido=[
-        dict(prompt="Sort. Count each group. Find the total.", svg=mix((A, 3), (C, 2), cols=5), work=TOT([("apple", None, "apples"), ("car", RED, "cars")]),
+        dict(prompt="Sort. Count each group. Find the total.", svg=MT(mix((A, 3), (C, 2), cols=3), [("apple", None, "apples"), ("car", RED, "cars")]),
              a="apples 3, cars 2, total 5",
              notes="DO: Touch each apple and tick it: 1, 2, 3. Then the cars: 1, 2. SAY: “There are 3 apples. There are 2 cars. The total is 5.”"),
-        dict(prompt="Count each group. Find the total.", svg=HT([[("ball", RED)] * 4, [("ball", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["red", "blue"]]), a="red 4, blue 3, total 7",
+        dict(prompt="Count each group. Find the total.", svg=HT([[("ball", RED)] * 4, [("ball", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), a="red 4, blue 3, total 7",
              notes="SAY: “These are sorted by color.” Count each hoop. Count on for the total: 4, then 5, 6, 7."),
-        dict(prompt="Sort. Count each group. Find the total.", svg=mix(("dog", 4), ("cat", 2), ("bird", 3), cols=3, s=44, cell=58), work=TOT([("dog", None, "dogs"), ("cat", None, "cats"), ("bird", None, "birds")]),
+        dict(prompt="Sort. Count each group. Find the total.", svg=MT(mix(("dog", 4), ("cat", 2), ("bird", 3), cols=3, s=44, cell=58), [("dog", None, "dogs"), ("cat", None, "cats"), ("bird", None, "birds")]),
              a="dogs 4, cats 2, birds 3, total 9",
              notes="THINK ALOUD: “3 kinds: dogs, cats, birds. I count one kind at a time and tick it.” Total: count all the ticks, 9."),
     ],
     wedo=[
-        dict(prompt="Sort by color. Count each group. Find the total.", svg=mix((("star", YEL), 5), (("star", RED), 3), cols=4, s=44, cell=58), work=TOT([("star", YEL, "yellow"), ("star", RED, "red")]), a="yellow 5, red 3, total 8",
+        dict(prompt="Sort by color. Count each group. Find the total.", svg=MT(mix((("star", YEL), 5), (("star", RED), 3), cols=3, s=44, cell=58), [("star", YEL, "yellow"), ("star", RED, "red")]), a="yellow 5, red 3, total 8",
              notes="Partners: A counts the yellow stars, B counts the red stars. Together: count all for the total."),
-        dict(prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 6, [("ball", GRN)] * 4], labels=["cookies", "balls"], w=210, h=160, s=40), work=TOT([(0, 0, x) for x in ["cookies", "balls"]]), a="cookies 6, balls 4, total 10",
+        dict(prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 6, [("ball", GRN)] * 4], labels=["cookies", "balls"], w=210, h=160, s=40), a="cookies 6, balls 4, total 10",
              notes="ASK: “Which group has more?” (cookies). Count on from 6 for the total: 7, 8, 9, 10."),
         dict(prompt="Count each group. Circle the group with fewer.", svg=hoops([[("car", BLU)] * 4, [("bear", None)] * 6], labels=["cars", "bears"], w=210, h=160, s=40),
              work=choices(["cars", "bears"]), a="cars (4 is fewer than 6)",
@@ -82,22 +94,22 @@ L = dict(
              notes="ASK: “Is every thing in this hoop an apple?” Point to each one and say its name."),
     ],
     youdo=[
-        dict(stars=1, prompt="Sort. Count each group. Find the total.", svg=mix((A, 3), (("ball", YEL), 2), cols=5), work=TOT([("apple", None, "apples"), ("ball", YEL, "balls")]), a="apples 3, balls 2, total 5"),
-        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 4, [("bird", None)] * 2], labels=["frogs", "birds"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["frogs", "birds"]]), a="frogs 4, birds 2, total 6"),
-        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("car", RED)] * 3, [("car", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), work=TOT([(0, 0, x) for x in ["red", "blue"]]), a="red 3, blue 3, total 6"),
-        dict(stars=2, prompt="Sort. Count each group. Find the total.", svg=mix(("bear", 3), (("ball", YEL), 4), (C, 2), cols=3, s=44, cell=58), work=TOT([("bear", None, "bears"), ("ball", YEL, "balls"), ("car", RED, "cars")]), a="bears 3, balls 4, cars 2, total 9"),
+        dict(stars=1, prompt="Sort. Count each group. Find the total.", svg=MT(mix((A, 3), (("ball", YEL), 2), cols=3), [("apple", None, "apples"), ("ball", YEL, "balls")]), a="apples 3, balls 2, total 5"),
+        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 4, [("bird", None)] * 2], labels=["frogs", "birds"], w=200, h=150, s=42), a="frogs 4, birds 2, total 6"),
+        dict(stars=1, prompt="Count each group. Find the total.", svg=HT([[("car", RED)] * 3, [("car", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), a="red 3, blue 3, total 6"),
+        dict(stars=2, prompt="Sort. Count each group. Find the total.", svg=MT(mix(("bear", 3), (("ball", YEL), 4), (C, 2), cols=3, s=44, cell=58), [("bear", None, "bears"), ("ball", YEL, "balls"), ("car", RED, "cars")]), a="bears 3, balls 4, cars 2, total 9"),
         dict(stars=2, prompt="Count each group. Circle the group with more.", svg=hoops([[("balloon", None)] * 5, [("banana", None)] * 7], labels=["balloons", "bananas"], w=220, h=170, s=40, per=4),
              work=choices(["balloons", "bananas"]), a="bananas (7 is more than 5)"),
-        dict(stars=2, prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 7, [("star", None)] * 5], labels=["cookies", "stars"], w=220, h=170, s=40, per=4), work=TOT([(0, 0, x) for x in ["cookies", "stars"]]), a="cookies 7, stars 5, total 12"),
+        dict(stars=2, prompt="Count each group. Find the total.", svg=HT([[("cookie", None)] * 7, [("star", None)] * 5], labels=["cookies", "stars"], w=220, h=170, s=40, per=4), a="cookies 7, stars 5, total 12"),
         dict(stars=3, prompt="Circle the one in the wrong group.", svg=hoops([[("dog", None)] * 3, [("cat", None), ("cat", None), ("dog", None), ("cat", None)]], labels=["dogs", "cats"], w=210, h=150, s=42),
              a="the dog in the cats hoop"),
-        dict(stars=3, prompt="Sort. Count each group. Find the total.", svg=mix((A, 5), (("pear", None), 4), (("orange", None), 3), cols=4, s=42, cell=56), work=TOT([("apple", None, "apples"), ("pear", None, "pears"), ("orange", None, "oranges")]),
+        dict(stars=3, prompt="Sort. Count each group. Find the total.", svg=MT(mix((A, 5), (("pear", None), 4), (("orange", None), 3), cols=3, s=42, cell=56), [("apple", None, "apples"), ("pear", None, "pears"), ("orange", None, "oranges")]),
              a="apples 5, pears 4, oranges 3, total 12"),
     ],
     exit=[
-        dict(wide=True, prompt="Sort. Count each group. Find the total.", svg=mix((("ball", RED), 4), (("bear", None), 3), cols=4, seed=5),
-             work=TOT([(0, 0, "balls"), (0, 0, "bears")]), a="balls 4, bears 3, total 7"),
-        dict(wide=True, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 5, [("cat", None)] * 3], labels=["frogs", "cats"], w=210, h=150, s=42), work=TOT([(0, 0, x) for x in ["frogs", "cats"]]), a="frogs 5, cats 3, total 8"),
+        dict(wide=True, prompt="Sort. Count each group. Find the total.", svg=MT(mix((("ball", RED), 4), (("bear", None), 3), cols=4, seed=5), [("ball", RED), ("bear", None)]),
+             a="balls 4, bears 3, total 7"),
+        dict(wide=True, prompt="Count each group. Find the total.", svg=HT([[("frog", None)] * 5, [("cat", None)] * 3], labels=["frogs", "cats"], w=210, h=150, s=42), a="frogs 5, cats 3, total 8"),
     ],
 )
 L["student_intro"] = "In this lesson we will sort things into groups, count each group and find the total."

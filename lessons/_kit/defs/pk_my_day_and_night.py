@@ -58,9 +58,9 @@ L = dict(
              a="the pajamas (on the right)"),
         dict(stars=1, prompt="Circle what we do in the day.", svg=opts(act("bed", sky=False, s=S), act("bowl", sky=False, s=S), gap=40, write=True),
              a="the breakfast bowl (on the right)"),
-        dict(stars=2, prompt="Match each picture to day or night.", svg=match([act("bed", sky=False, s=120), act("school", sky=False, s=120)], [skycard(False, 110), skycard(True, 110)]),
+        dict(stars=2, prompt="Match each picture to day or night.", svg=match([act("bed", sky=False, s=100), act("school", sky=False, s=100)], [skycard(False, 72), skycard(True, 72)], gap=36, vgap=16),
              a="the bed to night (moon); the school to day (sun)"),
-        dict(stars=3, prompt="Draw what you do at night.", svg=_w(stack(skycard(True, 100), drawbox(320, 170, write=False), gap=12)),
+        dict(stars=3, prompt="Draw what you do at night.", svg=_w(side(skycard(True, 100), drawbox(300, 170, write=False), gap=20)),
              a="a night picture (sleeping, pajamas, a story)"),
     ],
     exit=[

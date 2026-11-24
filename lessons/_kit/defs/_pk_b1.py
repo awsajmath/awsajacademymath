@@ -420,3 +420,11 @@ def btngrid(spec, per=3, s=92, gap=30):
     """buttons in rows of `per` (bigger and squarer than one long row)."""
     rows = [spec[i:i + per] for i in range(0, len(spec), per)]
     return stack(*[btns(r, s=s, gap=gap) for r in rows], gap=gap)
+
+
+def choose_grid(kinds, per=2, s=80, gap=22, cols=None, write=True):
+    """boxed pictures in rows of `per` (squarer than one long row)."""
+    cols = cols or [None] * len(kinds)
+    rows = [side(*[frame(one(k, s, c), pad=8) for k, c in zip(kinds[i:i + per], cols[i:i + per])], gap=gap) for i in range(0, len(kinds), per)]
+    out = stack(*rows, gap=gap)
+    return _w(out) if write else out
