@@ -351,13 +351,13 @@ def scarf(pat=None, w=360, h=90, stripes_done=0):
     inner = _pattern_fill(pat, 4, 4, w, h, 14) if pat else ""
     guides = ""
     if stripes_done:
-        u = 28
+        u = 40
         for i in range(int(w / (2 * u)) + 1):
             x = 4 + 14 + i * 2 * u
             if i < stripes_done:
                 guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="{RED}"/>'
             else:
-                guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="none" stroke="{GREY}" stroke-width="2" stroke-dasharray="6 5"/>'
+                guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="#eef0f3" stroke="{GREY}" stroke-width="2.5" stroke-dasharray="6 5"/>'
     fr = "".join(f'<line x1="{x}" y1="{h+4}" x2="{x}" y2="{h+22}" stroke="{INK}" stroke-width="3"/>' for x in range(14, w, 18))
     out = svg._svg(w + 8, h + 26, f'<clipPath id="{cid}"><rect x="4" y="4" width="{w}" height="{h}" rx="10"/></clipPath>'
                                   f'<rect x="4" y="4" width="{w}" height="{h}" rx="10" fill="white"/><g clip-path="url(#{cid})">{inner}{guides}</g>'

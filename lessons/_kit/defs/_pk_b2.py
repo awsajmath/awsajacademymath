@@ -168,7 +168,7 @@ PL = {1: [(0, 0)], 2: [(-0.6, 0), (0.6, 0)], "2up": [(0, -0.6), (0, 0.6)], "2sla
 
 def dplate(key, s=170, dot=None):
     """a dot plate from PL (1, 2, 3 in several arrangements)."""
-    return plate(PL[key], s=s, dot=dot or INK)
+    return plate(PL[key], s=s, dot=dot or INK).replace('fill="white"', 'fill="#fffdf7"', 1)
 
 
 def ff2(a, b, s=80, ca=RED, cb=YEL, write=False):
@@ -194,8 +194,8 @@ def field(n, kind="sheep", s=64, w=230, h=120, col=None):
     return svg._svg(w + 8, h + 8, body)
 
 
-def fields(a, b, kind="sheep", s=64):
-    return side(field(a, kind, s), field(b, kind, s), gap=30)
+def fields(a, b, kind="sheep", s=64, w=230, h=120):
+    return side(field(a, kind, s, w, h), field(b, kind, s, w, h), gap=30)
 
 
 def hoop(inside, outside=0, kind="beanbag", s=56, col=None, w=280, h=150):

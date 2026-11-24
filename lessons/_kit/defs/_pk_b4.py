@@ -13,6 +13,12 @@ from defs._k_addition import RED, YEL, GRN, BRN, ORG, K
 _F = 'font-family="Andika, sans-serif"'
 WATER = "#7cc4f0"
 GLASS = "#eef7fd"
+PAPER = "#fdfdfd"      # near-white: the sheet treats pure white outlined boxes as write-in cells (number space)
+
+
+def F(s, pad=10):
+    """a picture card (near-white, so it is not taken for a write-in box)."""
+    return frame(s, pad=pad, fill=PAPER)
 
 
 # ---------- capacity ----------
@@ -141,7 +147,7 @@ def tenframe(n, kind="counter", s=70, col=None, col2=None, order="five", ghost=(
     cells = [(i % 5, i // 5) for i in range(10)] if order == "five" else [(i // 2, i % 2) for i in range(10)]
     for c in range(5):
         for r in range(2):
-            body += f'<rect x="{4+c*s}" y="{4+r*s}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+            body += f'<rect x="{4+c*s}" y="{4+r*s}" width="{s}" height="{s}" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/>'
     for i in range(n):
         c, r = cells[i]
         second = (i >= 5) if order == "five" else (r == 1)
@@ -155,7 +161,7 @@ def tenframe(n, kind="counter", s=70, col=None, col2=None, order="five", ghost=(
     return _w(out) if write else out
 
 
-def dotplate(pts, s=170, col=INK, fill="white"):
+def dotplate(pts, s=170, col=INK, fill=PAPER):
     """a round paper plate with dots; pts in units -1..1."""
     r = s / 2
     body = (f'<circle cx="{r+4}" cy="{r+4}" r="{r}" fill="{fill}" stroke="{INK}" stroke-width="2.6"/>'
@@ -181,7 +187,7 @@ def dots_box(pts, step=40, r=15, col=INK, pad=22, box=True, stroke="#3f9b3a"):
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
     w = (max(xs) - min(xs)) * step + 2 * pad
     h = (max(ys) - min(ys)) * step + 2 * pad
-    body = f'<rect x="3" y="3" width="{w}" height="{h}" rx="16" fill="white" stroke="{stroke}" stroke-width="3"/>' if box else ""
+    body = f'<rect x="3" y="3" width="{w}" height="{h}" rx="16" fill="{PAPER}" stroke="{stroke}" stroke-width="3"/>' if box else ""
     body += "".join(f'<circle cx="{3+pad+(x-min(xs))*step}" cy="{3+pad+(y-min(ys))*step}" r="{r}" fill="{col}"/>' for x, y in pts)
     return svg._svg(w + 6, h + 6, body)
 
@@ -228,7 +234,7 @@ def domino(a, b, s=110, col=INK, vertical=False):
     """a domino: a dots on one half, b on the other."""
     from defs._pk_a import dice_pts
     W, H = (2 * s, s) if not vertical else (s, 2 * s)
-    body = f'<rect x="4" y="4" width="{W}" height="{H}" rx="{s*0.14}" fill="white" stroke="{INK}" stroke-width="3"/>'
+    body = f'<rect x="4" y="4" width="{W}" height="{H}" rx="{s*0.14}" fill="{PAPER}" stroke="{INK}" stroke-width="3"/>'
     body += (f'<line x1="{4+s}" y1="{4+s*0.12}" x2="{4+s}" y2="{4+s*0.88}" stroke="{INK}" stroke-width="3"/>' if not vertical else
              f'<line x1="{4+s*0.12}" y1="{4+s}" x2="{4+s*0.88}" y2="{4+s}" stroke="{INK}" stroke-width="3"/>')
     for k, n in enumerate((a, b)):
@@ -271,7 +277,7 @@ def thumbs(up=True, s=70):
     t = (f'<rect x="{s*0.3}" y="{s*0.45}" width="{s*0.42}" height="{s*0.36}" rx="6" fill="#f2c9a0" stroke="{INK}" stroke-width="2"/>'
          f'<rect x="{s*0.38}" y="{s*0.18}" width="{s*0.14}" height="{s*0.34}" rx="6" fill="#f2c9a0" stroke="{INK}" stroke-width="2"/>')
     g = f'<g transform="rotate(180 {s/2} {s/2})">{t}</g>' if not up else t
-    return svg._svg(s, s, f'<circle cx="{s/2}" cy="{s/2}" r="{s/2-3}" fill="white" stroke="{c}" stroke-width="4"/>' + g)
+    return svg._svg(s, s, f'<circle cx="{s/2}" cy="{s/2}" r="{s/2-3}" fill="{PAPER}" stroke="{c}" stroke-width="4"/>' + g)
 
 
 def sock(cx, cy, h, col):
@@ -452,7 +458,7 @@ def sort_boxes(left_items=(), right_items=(), labels=("long", "short"), w=280, h
     for i, (lab, items) in enumerate(zip(labels, (left_items, right_items))):
         x = 4 + i * (w + 30)
         body += (f'<text x="{x+w/2}" y="34" {_F} font-size="32" font-weight="700" fill="{BLU}" text-anchor="middle">{lab}</text>'
-                 f'<rect x="{x}" y="46" width="{w}" height="{h}" rx="18" fill="white" stroke="{BLU}" stroke-width="3"/>')
+                 f'<rect x="{x}" y="46" width="{w}" height="{h}" rx="18" fill="{PAPER}" stroke="{BLU}" stroke-width="3"/>')
         yy = 60
         for s in items:
             a, b = _size(s)
@@ -525,3 +531,45 @@ def plate_of(n, kind="cookie", s=150, ps=40):
     if n:
         body += "".join(pkpic(kind, x, y, ps) for x, y in dice_pts(n, r + 4, r * 0.7 + 4, ps * 0.55))
     return svg._svg(s + 8, s * 0.7 + 8 + 4, body)
+
+
+def ring(cx, cy, s):
+    """an empty ball outline to color in."""
+    return f'<circle cx="{cx}" cy="{cy}" r="{s*0.4}" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/>'
+
+
+def rings(n, per=5, s=60, gap=16):
+    rows = (n + per - 1) // per
+    body = "".join(ring(4 + s / 2 + (i % per) * (s + gap), 4 + s / 2 + (i // per) * (s + gap), s) for i in range(n))
+    return svg._svg(8 + min(n, per) * (s + gap) - gap, 8 + rows * (s + gap) - gap, body)
+
+
+def die(n, s=120):
+    """a dice face (near-white, not a write-in box)."""
+    from defs._pk_a import dice
+    return dice(n, s=s, face=PAPER)
+
+
+def pick(kinds, s=60, gap=22, col=None):
+    """pictures side by side, each on its own card, to circle one."""
+    from defs._pk_a import one
+    cols = col if isinstance(col, (list, tuple)) else [col] * len(kinds)
+    return side(*[F(one(k, s, c), pad=8) for k, c in zip(kinds, cols)], gap=gap)
+
+
+def sock_rows(rows, s=64, gap=18, pgap=40, vgap=26, loops=True):
+    """socks in rows; each row is a list of groups, each group a list of colors (a group of 2 gets a loop)."""
+    body, W_, y = "", 0, 4
+    for row in rows:
+        x = 4
+        for g in row:
+            x0 = x
+            for j, c in enumerate(g):
+                body += sock(x + s / 2, y + 12 + s / 2, s / 2, c)
+                x += s + (gap if j < len(g) - 1 else 0)
+            if loops and len(g) == 2:
+                body += f'<rect x="{x0-8}" y="{y}" width="{x-x0+16}" height="{s+24}" rx="20" fill="none" stroke="{BLU}" stroke-width="3"/>'
+            x += pgap
+        W_ = max(W_, x - pgap + 12)
+        y += s + 24 + vgap
+    return svg._svg(W_, y - vgap + 4, body)

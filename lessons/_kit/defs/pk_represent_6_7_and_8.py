@@ -1,0 +1,195 @@
+"""PK4 · Represent 6, 7 and 8 (Block 9).
+Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 2: the teaching slides (represent the dots you see on a ten frame:
+dot plates of 6, 8, 7, 7, 8, 6 in different arrangements, each filled five-wise on a ten frame; your turn: hold up a
+dot plate, children make it on their ten frame and compare with a partner), the step page (notes and guidance,
+adult-led ideas: make your own collections of 6, 7 and 8 and explain) and its Guide D teaching guide. Redrawn."""
+from lessons import _gd
+from defs._pk_a import side, stack, numcards, numcard, line_of, balance, match
+from defs._w07_k import _w
+from defs._pk_b4 import V, W, F, die, attach, tenframe, dotplate, vessel, shape, P6, P7, P8, arrow
+
+
+def _show(pts, n, s=160, ts=56, filled=True):
+    """a dot plate, an arrow, and the ten frame that shows it (five-wise)."""
+    return side(dotplate(pts, s=s), arrow(70, 36), tenframe(n if filled else 0, s=ts), gap=24)
+
+
+def _nums(*ns):
+    return stack(*[numcard(n, w=56, h=62, fs=44) for n in ns], gap=10)
+
+
+L = dict(
+    id="PK_Represent_6_7_and_8", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "numbertrack"],
+    grade="PK4",
+    title="Represent 6, 7 and 8",
+    ican="I can show 6, 7 and 8 on a ten frame.",
+    ccss="K.CC.A.3, K.CC.B.5",
+    wrm="WRM Reception · Spring Block 3 · Step 2",
+    warm_domains=["Number", "Capacity", "Mass", "Shape"],
+    warm=[],
+    prereq=[
+        dict(q=f'Count the cars. How many?{V(line_of("car", 7, s=54, gap=16))}', a="7", slide="Count the cars. How many?"),
+        dict(q=f'How many? Do not count.{V(tenframe(5, s=50))}', a="5 (a full row)", slide="How many? Do not count."),
+    ],
+    intro=dict(
+        vocab=[("ten frame", "2 rows of 5 boxes"), ("row", "one line across"), ("represent", "show it another way")],
+        svg=_show(P7["5and2"], 7, s=150, ts=60),
+        rule="Fill the top row first. A full row is 5.",
+        stem="There are ___. 5 and ___ more.",
+    ),
+    ido=[
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P6["dice"], 6, s=190, ts=70), a="6: a full top row (5) and 1 more. “There are 6. 5 and 1 more.”",
+             notes="SAY: 'How many dots?' Count: 6. DO: Put counters on the ten frame, top row first, left to right: 1 to 5. SAY: 'The top row is full. That is 5.' "
+                   "Put 1 more below. All say: 'There are 6. 5 and 1 more.'"),
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P8["2x4"], 8, s=190, ts=70), a="8: 5 on top and 3 more. “There are 8. 5 and 3 more.”",
+             notes="Count the dots: 8. Fill the top row: 'Full. 5.' Count on: '6, 7, 8.' SAY: 'There are 8. 5 and 3 more.'"),
+    ],
+    wedo=[
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P7["5and2"], 7, s=180, ts=66, filled=False), a="7: 5 on top and 2 more",
+             notes="Children count the dots: 7. A child fills the class ten frame, top row first. ASK: 'The top row is full. How many?' (5) "
+                   "Count on: '6, 7.' All say: 'There are 7. 5 and 2 more.'"),
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P7["7col"], 7, s=180, ts=66, filled=False), a="7 again: 5 on top and 2 more",
+             notes="ASK: 'How many dots?' (7) 'Is it the same as before?' Fill the ten frame. SAY: 'The dots look different. The ten frame looks the same. Both are 7.'"),
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P8["ring"], 8, s=180, ts=66, filled=False), a="8: 5 on top and 3 more",
+             notes="The dots are in a ring: children put a finger on one dot to start. Count: 8. Fill the ten frame. All say: 'There are 8. 5 and 3 more.'"),
+        dict(prompt="Show the dots on the ten frame.", svg=_show(P6["4and2"], 6, s=180, ts=66, filled=False), a="6: 5 on top and 1 more",
+             notes="Count the dots: 6. A child fills the ten frame. Partners compare their ten frames: 'Do they look the same?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many? Circle the number.", svg=_w(side(tenframe(6, s=56), _nums(6, 7, 8), gap=40)), a="6"),
+        dict(stars=1, prompt="Color 7. Fill the top row first.", svg=_w(tenframe(0, s=64)), a="the top row (5) and 2 in the bottom row colored"),
+        dict(stars=2, prompt="Match the plate to the ten frame.", svg=match([dotplate(P8["4and4"], s=100), dotplate(P6["ring"], s=100)], [tenframe(6, s=30), tenframe(8, s=30)], gap=40, vgap=20),
+             a="the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6"),
+        dict(stars=3, prompt="Make 8. Draw more counters.", svg=_w(tenframe(6, s=64)), a="2 counters drawn in the bottom row (5 and 3 more = 8)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Build 7 on the ten frame. The top row is full. How many is that?", svg=side(dotplate(P7["flower"], s=170), arrow(70, 36), tenframe(0, s=70), gap=30),
+             work="", a="7: top row 5 and 2 below; the full top row is 5"),
+    ],
+)
+L["warm4"] = [
+    W("Count the dots.", die(5, s=130), "5", "Count the dots.", "Number", "fluency"),
+    W("Circle the one that holds more.", side(F(vessel("eggcup", 0, s=1.6)), F(vessel("jug", 0, s=1.0)), gap=30, valign="bottom"),
+      "the jug", "Circle the one that holds more.", "Capacity", "last week"),
+    W("Circle the <b>heavier</b> one.", balance("bucket", "feather", heavy="left"), "the bucket (its side is down)", "Circle the heavier one.", "Mass", "last month"),
+    W("Circle the circle.", side(F(shape("triangle", 70)), F(shape("square", 66)), F(shape("circle", 70)), gap=20),
+      "the circle (on the right)", "Circle the circle.", "Shape", "last term"),
+]
+L["student_intro"] = "In this lesson we will show 6, 7 and 8 on a ten frame."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Spr B3 Step 2), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 2 · Represent 6, 7 and 8"
+L["guide_url"] = "https://drive.google.com/file/d/19WkLd4ZJnVbl1ceDdC7VKqitOwzLatsu/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We show 6, 7 and 8 on a ten frame, top row first, and see each number as 5 and a bit: “There are 7. 5 and 2 more.”</p>
+<div class="dnm"><b>Do not miss:</b> fill the top row first, left to right. A full row is 5: no recounting.</div>
+<h4>Key model</h4><p>A dot plate and a ten frame filled five-wise.</p>
+<h4>Avoid</h4><p>+ and = signs. 1 more and 1 less (later steps).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: dots (fluency), capacity (last week), mass (last month), shapes (last term).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count 7 cars.</li><li>See a full row as 5 without counting.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child recounts a full row every time, pause on the top row only: fill 5, “That's 5, a full row.” Then add the extra below.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten frame</b> = 2 rows of 5 boxes</li><li><b>row</b> = one line across</li><li><b>represent</b> = show it another way</li></ul>
+<h4>Teacher words</h4><ul><li>“Represent the dots you can see on the ten frame.”</li><li>“The top row is full. How many is that?”</li><li>“How do you know?”</li></ul>
+<h4>Routine</h4><p>Count the dots, fill the top row, say 5, count on, say the stem.</p>
+<h4>Resources</h4><p>Dot plates of 6, 7 and 8, a ten frame and counters for each child, a big class ten frame.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>A plate of 6: fill the top row, 1 more below.</li><li>A plate of 8: 5 and 3 more.</li></ol>
+<h4>Watch for</h4><ul><li><b>Fills randomly:</b> “Top row first, left to right.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Plates of 7, 7, 8 and 6 in new arrangements; partners compare ten frames.</p>
+<h4>Watch for</h4><ul><li><b>New picture, new number:</b> “The dots look different. Both ten frames show 7.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. A ten frame and counters on each table.</p>
+<h4>Skip if overloaded</h4><p>Protect: fill the top row first, say 5 and a bit. Leave matching (★★) and making 8 (★★★) until this is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child builds 7 the five-wise way: top row 5 and 2 below.</li><li>“The top row is full. How many is that?” (5)</li></ul>
+<h4>Show call</h4><p>Show a full top row and 2 below. “How many? How do you know?” Then: “How many ways can you show 7?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“There are ___. 5 and ___ more.” “The top row is full. That is 5.”</p>
+<h4>Resources</h4><p>WRM Reception Spring Block 3 Step 2 slides and adult-led ideas (dot plates, ten frames, partner compare), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; pour a real egg cup into a jug; hold a bucket and a feather; trace each shape with a finger.")
+L["learn_guide"] = _gd(intro="In this lesson we will show 6, 7 and 8 on a ten frame.",
+                       point="Fill the ten frame five-wise: a full top row is 5, then count on.",
+                       ell="Pre-teach 3 words: ten frame (point to the boxes), row (sweep a hand across), represent (“show it another way”).",
+                       student="“There are ___. 5 and ___ more.” Rehearse: choral, partner, on your own.",
+                       tier2="Real ten frame and counters for every child. Cover the top row and say “5”.")
+attach(L,
+    prereq=[
+        _gd(intro="In this problem we count the cars. How many?", steps=["Touch each car once.", "Count: 1 to 7.", "Say: “There are 7 cars.”"],
+            tools=[{"k": "counters", "n": 7, "color": "red"}],
+            point="Count to 7, one touch each.", say="“How many cars?”", ell="Frame: “There are 7 cars.”",
+            tier2="Put a counter on each car as you count.",
+            watch="Missing a car. Response: “One touch, one number.”"),
+        _gd(intro="In this problem we see a full row.", steps=["Look at the row.", "Do not count.", "Say: “5. A full row.”"],
+            tools=[{"k": "tenframe", "count": 5}],
+            point="A full row is 5.", say="“How many? Do not count.”", ell="Frame: “A full row is 5.”",
+            tier2="Flash a real five frame, then hide it.",
+            watch="Counting each one. Response: “Every box is full. That is 5.”",
+            stuck="Gate: if a child cannot see a full row as 5, fill the top row only and say “5” together before the lesson."),
+    ],
+    ido=[
+        _gd(intro="In this problem we show 6 dots on a ten frame.", steps=["Count the dots: 6.", "Fill the top row: 5.", "Put 1 more below.", "Say: “There are 6. 5 and 1 more.”"],
+            tools=[{"k": "tenframe", "count": 6}],
+            point="Fill five-wise: top row first.", say="“The top row is full. That is 5.”", student="“There are 6. 5 and 1 more.”",
+            ell="Sweep a hand along the top row: “full”.", tier2="Each child fills a real ten frame.",
+            watch="Filling the bottom row first. Response: “Top row first, left to right.”"),
+        _gd(intro="In this problem we show 8 dots on a ten frame.", steps=["Count the dots: 8.", "Fill the top row: 5.", "Count on: 6, 7, 8.", "Say: “There are 8. 5 and 3 more.”"],
+            tools=[{"k": "tenframe", "count": 8}],
+            point="8 is 5 and 3 more.", say="“How many more after the top row?”", student="“There are 8. 5 and 3 more.”",
+            ell="Frame: “5 and ___ more.”", tier2="Cover the top row: “5.” Count on the rest.",
+            watch="Counting all from 1. Response: “The top row is 5. Count on: 6, 7, 8.”"),
+    ],
+    wedo=[
+        _gd(intro="In this problem we show 7 dots on a ten frame.", steps=["Count the dots: 7.", "Fill the top row: 5.", "Put 2 more below.", "Say: “There are 7. 5 and 2 more.”"],
+            tools=[{"k": "tenframe", "count": 7}],
+            point="7 is 5 and 2 more.", say="“The top row is full. How many?”", student="“There are 7. 5 and 2 more.”",
+            ell="Frame: “There are ___.”", tier2="Fill a real ten frame with the child.",
+            watch="Recounting the top row. Response: “A full row is always 5.”"),
+        _gd(intro="In this problem we show 7 again. The dots look different.", steps=["Count the dots: 7.", "Fill the ten frame.", "Say: “It looks the same. Both are 7.”"],
+            tools=[{"k": "tenframe", "count": 7}],
+            point="Different dots, the same 7.", say="“Is it the same as before?”", student="“Both are 7.”",
+            ell="Two hands level: “the same”.", tier2="Put the two plates side by side and count both.",
+            watch="Thinking a new picture is a new number. Response: “Count both. Both are 7.”"),
+        _gd(intro="In this problem we show 8 dots in a ring.", steps=["Put a finger on one dot.", "Count round: 1 to 8.", "Fill the ten frame.", "Say: “5 and 3 more.”"],
+            tools=[{"k": "tenframe", "count": 8}],
+            point="Mark where you start in a ring.", say="“Where did you start?”", student="“There are 8. 5 and 3 more.”",
+            ell="Frame: “I started here.”", tier2="Put a counter on each dot as it is counted.",
+            watch="Counting round twice. Response: “Mark the first dot. Stop when you get back.”"),
+        _gd(intro="In this problem we show 6 and compare with a partner.", steps=["Count the dots: 6.", "Fill the ten frame.", "Look at your partner's ten frame.", "Say: “They look the same.”"],
+            tools=[{"k": "tenframe", "count": 6}],
+            point="Five-wise ten frames of 6 always look the same.", say="“Do they look the same?”", student="“There are 6. 5 and 1 more.”",
+            ell="Partner talk: “Mine shows 6.”", tier2="Fill the ten frame side by side with the teacher.",
+            watch="A counter in the wrong box. Response: “Top row first. Then the next box.”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we find how many on the ten frame.", steps=["The top row is full: 5.", "Count on: 6.", "Circle 6."],
+            tools=[{"k": "tenframe", "count": 6}],
+            point="See 5, count on.", ell="Frame: “There are 6. 5 and 1 more.”", tier2="Cover the top row: “5.”",
+            tell="“The top row is 5.”",
+            watch="Circling 7. Response: “5 and how many more?”"),
+        _gd(intro="In this problem we color 7 on the ten frame.", steps=["Color the top row: 5.", "Color 2 more below.", "Count: 7."],
+            tools=[{"k": "tenframe", "count": 7}],
+            point="Fill five-wise.", ell="Frame: “5 and 2 more.”", tier2="Put real counters on the boxes first.",
+            tell="“Top row first, left to right.”",
+            watch="Coloring the bottom row first. Response: “Start at the top. Left to right.”"),
+        _gd(intro="In this problem we match each plate to a ten frame.", steps=["Count the plate.", "Find the ten frame with the same number.", "Draw a line."],
+            tools=[{"k": "tenframe", "count": 8}],
+            point="★★ The same number, shown two ways.", ell="Frame: “The plate has 8. The ten frame has 8.”", tier2="Count both with a finger.",
+            tell="“Count first. Then draw a line.”",
+            watch="Matching by how it looks. Response: “Count the plate. Count the ten frame.”"),
+        _gd(intro="In this problem we make 8.", steps=["Count the counters: 6.", "Count on and draw: 7, 8.", "Say: “5 and 3 more.”"],
+            tools=[{"k": "tenframe", "count": 6}],
+            point="★★★ Count on from 6 to make 8.", ell="Frame: “Now there are 8.”", tier2="Add real counters to a ten frame.",
+            tell="“Count on from 6.”",
+            watch="Drawing 8 more. Response: “There are 6. We need 8. Count on.”", reveals="Counts on from 6 to make 8. Skip if overloaded."),
+    ],
+    exit=[
+        _gd(intro="In this problem we build 7 on the ten frame.", steps=["Count the dots: 7.", "Fill the top row: 5.", "Put 2 more below.", "Say: “The top row is 5.”"],
+            tools=[{"k": "tenframe", "count": 7}],
+            point="Build 7 five-wise; see the full row as 5.", reveals="Fills the top row first, 2 below; says 5 for the full row without counting.",
+            ell="Frame: “There are 7. 5 and 2 more.”", tier2="Allow real counters on a real ten frame.",
+            watch="Filling randomly. Note it; do not correct during the exit ticket."),
+    ],
+)

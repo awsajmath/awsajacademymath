@@ -8,9 +8,8 @@ import svg
 from lessons import _gd
 from defs._pk_a import side, stack, frame, numcards, balance, hand, fiveframe, one, pattern, choose
 from defs._w07_k import _w
-from defs._pk_b4 import V, W, attach, jug, vessel, holds, cups, cup, arrow
+from defs._pk_b4 import V, W, F, die, pick, rings, attach, jug, vessel, holds, cups, cup, arrow
 
-F = lambda s: frame(s, pad=10)
 
 
 def _row(*vs, gap=40):
@@ -85,7 +84,7 @@ L["warm4"] = [
     W("Circle the <b>lighter</b> one.", balance("feather", "teddy", heavy="right"), "the feather (its side is up)", "Circle the lighter one.", "Mass", "last week"),
     W("3 counters. 1 more. Circle how many.", stack(fiveframe(3, s=48), one("counter", 44, "#3f9b3a"), numcards([3, 4, 5], w=52, h=62, fs=42, gap=16, write=False), gap=12),
       "4", "3 counters. 1 more. Circle how many.", "Number", "last month"),
-    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple"], s=54, gap=10), choose(["apple", "banana"], s=50, write=False), gap=14),
+    W("What comes next? Circle it.", stack(pattern(["apple", "banana", "apple"], s=54, gap=10), pick(["apple", "banana"], s=50), gap=14),
       "the banana", "Apple, banana, apple ... What comes next?", "Pattern", "last term"),
 ]
 L["student_intro"] = "In this lesson we will find which container holds more."

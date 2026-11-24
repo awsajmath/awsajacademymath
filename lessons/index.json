@@ -398,7 +398,7 @@
    "path": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
    "sheet": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/sheet.pdf",
    "extra": "lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "Custom CCSS lesson · #16",
    "ccss": "2.MD.D.9"
   },
@@ -491,6 +491,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
    "ccss": "2.OA.C.4, 3.OA.B.5"
+  },
+  {
+   "id": "G2_Record_measurement_data_in_a_table",
+   "grade": "G2",
+   "title": "Record the measurement data in a table",
+   "path": "lessons/g2-record-the-measurement-data-in-a-table/",
+   "sheet": "lessons/g2-record-the-measurement-data-in-a-table/sheet.pdf",
+   "extra": "lessons/g2-record-the-measurement-data-in-a-table/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #17",
+   "ccss": "2.MD.D.9"
   },
   {
    "id": "G2_One_step_word_problems_bar_models",
@@ -1495,6 +1506,17 @@
    "ccss": "K.OA.A.2"
   },
   {
+   "id": "K_Build_and_draw_shapes",
+   "grade": "K",
+   "title": "Build and draw shapes",
+   "path": "lessons/k-build-and-draw-shapes/",
+   "sheet": "lessons/k-build-and-draw-shapes/sheet.pdf",
+   "extra": "lessons/k-build-and-draw-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #59",
+   "ccss": "K.G.B.5"
+  },
+  {
    "id": "K_Compare_numbers_to_20",
    "grade": "K",
    "title": "Compare numbers to 20",
@@ -1503,6 +1525,17 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Spring Block 1 · Step 11",
    "ccss": "K.CC.C.7, 1.NBT.B.3"
+  },
+  {
+   "id": "K_Compose_shapes",
+   "grade": "K",
+   "title": "Compose shapes from smaller shapes",
+   "path": "lessons/k-compose-shapes-from-smaller-shapes/",
+   "sheet": "lessons/k-compose-shapes-from-smaller-shapes/sheet.pdf",
+   "extra": "lessons/k-compose-shapes-from-smaller-shapes/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #60",
+   "ccss": "K.G.B.6"
   },
   {
    "id": "K_Count_from_20_to_50",
@@ -1631,7 +1664,7 @@
    "path": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
    "sheet": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/sheet.pdf",
    "extra": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "Custom CCSS lesson · #48",
    "ccss": "K.MD.B.3, K.CC.B.5"
   },
@@ -1706,6 +1739,17 @@
    "ccss": "K.CC.B.4"
   },
   {
+   "id": "PK_Compare_amounts",
+   "grade": "PK",
+   "title": "Compare amounts",
+   "path": "lessons/pk-compare-amounts/",
+   "sheet": "lessons/pk-compare-amounts/sheet.pdf",
+   "extra": "lessons/pk-compare-amounts/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 7",
+   "ccss": "K.CC.C.6"
+  },
+  {
    "id": "PK_Compare_capacity_spring",
    "grade": "PK",
    "title": "Compare capacity",
@@ -1714,6 +1758,39 @@
    "extra": "lessons/pk-compare-capacity-spring/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 2 · Step 4",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Compare_capacity",
+   "grade": "PK",
+   "title": "Compare capacity",
+   "path": "lessons/pk-compare-capacity/",
+   "sheet": "lessons/pk-compare-capacity/sheet.pdf",
+   "extra": "lessons/pk-compare-capacity/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 3",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Compare_mass",
+   "grade": "PK",
+   "title": "Compare mass",
+   "path": "lessons/pk-compare-mass/",
+   "sheet": "lessons/pk-compare-mass/sheet.pdf",
+   "extra": "lessons/pk-compare-mass/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 2",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Compare_size",
+   "grade": "PK",
+   "title": "Compare size",
+   "path": "lessons/pk-compare-size/",
+   "sheet": "lessons/pk-compare-size/sheet.pdf",
+   "extra": "lessons/pk-compare-size/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 1",
    "ccss": "K.MD.A.2"
   },
   {
@@ -1760,6 +1837,17 @@
    "ccss": "K.MD.A.1"
   },
   {
+   "id": "PK_Explore_simple_patterns",
+   "grade": "PK",
+   "title": "Explore simple patterns",
+   "path": "lessons/pk-explore-simple-patterns/",
+   "sheet": "lessons/pk-explore-simple-patterns/sheet.pdf",
+   "extra": "lessons/pk-explore-simple-patterns/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 4",
+   "ccss": "Pre-K readiness (patterns; leads to K.OA)"
+  },
+  {
    "id": "PK_Explore_sorting_techniques",
    "grade": "PK",
    "title": "Explore sorting techniques",
@@ -1771,13 +1859,24 @@
    "ccss": "K.MD.B.3"
   },
   {
+   "id": "PK_Find_0_to_5",
+   "grade": "PK",
+   "title": "Find 0 to 5",
+   "path": "lessons/pk-find-0-to-5/",
+   "sheet": "lessons/pk-find-0-to-5/sheet.pdf",
+   "extra": "lessons/pk-find-0-to-5/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 1 · Step 2",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
    "id": "PK_Find_1_2_and_3",
    "grade": "PK",
    "title": "Find 1, 2 and 3",
    "path": "lessons/pk-find-1-2-and-3/",
    "sheet": "lessons/pk-find-1-2-and-3/sheet.pdf",
-   "extra": null,
-   "slides": 14,
+   "extra": "lessons/pk-find-1-2-and-3/extra.pdf",
+   "slides": 16,
    "wrm": "WRM Reception · Autumn Block 3 · Step 1",
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
@@ -1790,6 +1889,39 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 5 · Step 1",
    "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
+   "id": "PK_Find_6_7_and_8",
+   "grade": "PK",
+   "title": "Find 6, 7 and 8",
+   "path": "lessons/pk-find-6-7-and-8/",
+   "sheet": "lessons/pk-find-6-7-and-8/sheet.pdf",
+   "extra": "lessons/pk-find-6-7-and-8/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
+   "id": "PK_Identify_a_set",
+   "grade": "PK",
+   "title": "Identify a set",
+   "path": "lessons/pk-identify-a-set/",
+   "sheet": "lessons/pk-identify-a-set/sheet.pdf",
+   "extra": "lessons/pk-identify-a-set/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 3",
+   "ccss": "K.MD.B.3 (readiness)"
+  },
+  {
+   "id": "PK_Make_pairs_odd_and_even",
+   "grade": "PK",
+   "title": "Make pairs-odd and even",
+   "path": "lessons/pk-make-pairs-odd-and-even/",
+   "sheet": "lessons/pk-make-pairs-odd-and-even/sheet.pdf",
+   "extra": "lessons/pk-make-pairs-odd-and-even/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 3 · Step 6",
+   "ccss": ""
   },
   {
    "id": "PK_Match_objects",
@@ -1814,6 +1946,28 @@
    "ccss": "K.MD.B.3 (readiness)"
   },
   {
+   "id": "PK_Represent_0_to_5",
+   "grade": "PK",
+   "title": "Represent 0 to 5",
+   "path": "lessons/pk-represent-0-to-5/",
+   "sheet": "lessons/pk-represent-0-to-5/sheet.pdf",
+   "extra": "lessons/pk-represent-0-to-5/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 1 · Step 4",
+   "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
+   "id": "PK_Represent_1_2_and_3",
+   "grade": "PK",
+   "title": "Represent 1, 2 and 3",
+   "path": "lessons/pk-represent-1-2-and-3/",
+   "sheet": "lessons/pk-represent-1-2-and-3/sheet.pdf",
+   "extra": "lessons/pk-represent-1-2-and-3/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 3",
+   "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
    "id": "PK_Represent_4_and_5",
    "grade": "PK",
    "title": "Represent 4 and 5",
@@ -1821,6 +1975,17 @@
    "sheet": "lessons/pk-represent-4-and-5/sheet.pdf",
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 5 · Step 3",
+   "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
+   "id": "PK_Represent_6_7_and_8",
+   "grade": "PK",
+   "title": "Represent 6, 7 and 8",
+   "path": "lessons/pk-represent-6-7-and-8/",
+   "sheet": "lessons/pk-represent-6-7-and-8/sheet.pdf",
+   "extra": "lessons/pk-represent-6-7-and-8/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.3, K.CC.B.5"
   },
   {
@@ -1843,6 +2008,28 @@
    "slides": 17,
    "wrm": "WRM Reception · Autumn Block 1 · Step 4",
    "ccss": "K.MD.B.3"
+  },
+  {
+   "id": "PK_Subitise_0_to_5",
+   "grade": "PK",
+   "title": "Subitise 0 to 5",
+   "path": "lessons/pk-subitise-0-to-5/",
+   "sheet": "lessons/pk-subitise-0-to-5/sheet.pdf",
+   "extra": null,
+   "slides": 14,
+   "wrm": "WRM Reception · Spring Block 1 · Step 3",
+   "ccss": "K.CC.B.5"
+  },
+  {
+   "id": "PK_Subitise_1_2_and_3",
+   "grade": "PK",
+   "title": "Subitise 1, 2 and 3",
+   "path": "lessons/pk-subitise-1-2-and-3/",
+   "sheet": "lessons/pk-subitise-1-2-and-3/sheet.pdf",
+   "extra": "lessons/pk-subitise-1-2-and-3/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 3 · Step 2",
+   "ccss": "K.CC.B.5"
   },
   {
    "id": "PK_Subitise_4_and_5",

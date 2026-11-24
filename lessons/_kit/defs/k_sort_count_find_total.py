@@ -22,7 +22,7 @@ def mix(*groups, cols=5, seed=3, s=46, cell=60):
 
 def MT(mat, rows):
     """a mixed mat with a small count table beside it (a picture of each group, a box for each, then the total)."""
-    return svg.side_by_side(mat, ctable([(k[0] if isinstance(k, tuple) else k, k[1] if isinstance(k, tuple) else c, None) for k, c, *_ in rows], total=True, h=54, cw=(96, 84), head=("", "How many?")), gap=20)
+    return svg.side_by_side(mat, ctable([(k[0] if isinstance(k, tuple) else k, k[1] if isinstance(k, tuple) else c, None) for k, c, *_ in rows], total=True, h=54, cw=(96, 84), head=("", "Count")), gap=20)
 
 
 def HT(groups, labels=None, w=200, h=150, s=42, per=3):
@@ -77,9 +77,6 @@ L = dict(
              notes="DO: Touch each apple and tick it: 1, 2, 3. Then the cars: 1, 2. SAY: “There are 3 apples. There are 2 cars. The total is 5.”"),
         dict(prompt="Count each group. Find the total.", svg=HT([[("ball", RED)] * 4, [("ball", BLU)] * 3], labels=["red", "blue"], w=200, h=150, s=42), a="red 4, blue 3, total 7",
              notes="SAY: “These are sorted by color.” Count each hoop. Count on for the total: 4, then 5, 6, 7."),
-        dict(prompt="Sort. Count each group. Find the total.", svg=MT(mix(("dog", 4), ("cat", 2), ("bird", 3), cols=3, s=44, cell=58), [("dog", None, "dogs"), ("cat", None, "cats"), ("bird", None, "birds")]),
-             a="dogs 4, cats 2, birds 3, total 9",
-             notes="THINK ALOUD: “3 kinds: dogs, cats, birds. I count one kind at a time and tick it.” Total: count all the ticks, 9."),
     ],
     wedo=[
         dict(prompt="Sort by color. Count each group. Find the total.", svg=MT(mix((("star", YEL), 5), (("star", RED), 3), cols=3, s=44, cell=58), [("star", YEL, "yellow"), ("star", RED, "red")]), a="yellow 5, red 3, total 8",
@@ -128,7 +125,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put the same things together</li><li><b>group</b> = things that are the same</li><li><b>total</b> = how many in all</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it the same? Put it with its group.”</li><li>“Count one group. Tick each one.”</li><li>“Add the groups. What is the total?”</li></ul>
 <h4>Routine</h4><p>Sort real objects first (hoops on the carpet), then the picture. Choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Sort a mat of 2 kinds; tick and count each kind; write the total.</li><li>Count sorted hoops (by color).</li><li>Sort a mat of 3 kinds.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Sort a mat of 2 kinds; tick and count each kind; write the total.</li><li>Count sorted hoops (by color).</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts an object twice:</b> “Tick it when you count it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A sorts a handful of real objects into hoops. B counts each hoop and says the total. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Writes the last group as the total:</b> “The total is all the groups together.”</li><li><b>Puts a thing in the wrong hoop:</b> “Say its name. Is it the same?”</li></ul>""",
@@ -167,9 +164,6 @@ for p, g in zip(L["ido"], [
         tools=[{"k": "counters", "n": 7}, {"k": "tenframe", "count": 7}], point="Sort by color; count on for the total.", say="“Start at 4. Count on 3.”",
         student="“There are 4 red. There are 3 blue. The total is 7.”", ell="Name the colors together: red, blue.", tier2="Use red and blue counters on a ten frame.",
         watch="Writing 3 for the total. Response: “The total is both hoops.”"),
-    _gd(intro="In this problem we sort 3 kinds: dogs, cats and birds.", steps=["Find the dogs. Tick and count: 4.", "Find the cats: 2.", "Find the birds: 3.", "Count all ticks: 9."],
-        tools=[{"k": "counters", "n": 9}, {"k": "tenframe", "count": 9}], point="Sort 3 groups.", say="“One kind at a time.”", student="“The total is 9.”",
-        ell="Say each animal name; students echo.", tier2="Cover the mat and show one kind at a time.", watch="Missing a bird. Response: “Check: is every one ticked?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we sort stars by color.", steps=["Count the yellow stars: 5.", "Count the red stars: 3.", "Count on from 5: 6, 7, 8.", "Write the total: 8."],

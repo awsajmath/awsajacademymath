@@ -15,7 +15,7 @@ COL = {"pencil": "#f2c300", "crayon": "#e04a3a", "ribbon": "#4f8fd6", "straw": "
        "eraser": "#f4a6b8", "glue": "#f7f7f7", "stick": "#c8955a", "brush": "#5fb3a8", "spoon": "#bfc7cf"}
 
 
-def fit(pic, ar=3.0):
+def fit(pic, ar=9.0):
     """keep a picture at most `ar` times wider than tall (blank room above and below), so the sheet keeps it in a half-width
     cell (render_sheet2 gives a picture the whole row when it is wider than about 2.3 x its height)."""
     import re
@@ -77,7 +77,7 @@ def thing(kind, x0, x1, y, h=26, color=None):
 UNIT_WORD = {"in": "inches", "cm": "centimeters", "ft": "feet"}
 
 
-def ruler_body(x0, y, n, ppu, unit="in", h=48, halves=False, fs=22):
+def ruler_body(x0, y, n, ppu, unit="in", h=50, halves=False, fs=24):
     """a ruler from 0 to n at x0 (the 0 mark), top at y. ppu = pixels per unit. Every whole unit labeled."""
     pad = 12
     fs = min(fs, ppu * 0.66)
@@ -92,12 +92,12 @@ def ruler_body(x0, y, n, ppu, unit="in", h=48, halves=False, fs=22):
     return b
 
 
-def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, color=None, word=True, h=30):
+def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, color=None, word=False, h=30):
     """one object lying above a ruler. length and start in units (may be decimals: the end between two marks).
     Dashed guide lines drop from the object's ends to the ruler."""
     n = n or int(start + length + 1.5)
-    ppu = ppu or (56 if unit == "in" else 32)
-    x0 = 22
+    ppu = ppu or (46 if unit == "in" else 32)
+    x0 = 18
     oy, ry = 8, 8 + h + 12
     a, b = x0 + start * ppu, x0 + (start + length) * ppu
     body = thing(kind, a, b, oy, h=h, color=color)
@@ -105,7 +105,7 @@ def measure(kind, length, unit="in", n=None, ppu=None, start=0, guides=True, col
         for x in (a, b):
             body += f'<line x1="{x:.1f}" y1="{oy+h/2:.1f}" x2="{x:.1f}" y2="{ry}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
     body += ruler_body(x0, ry, n, ppu, unit)
-    W = x0 + n * ppu + 22
+    W = x0 + n * ppu + 18
     if word:
         body += f'<text x="{x0+n*ppu+16:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
         W += 62
@@ -162,11 +162,12 @@ def objects_row(items, ppu=30, h=24, gap=22, label_w=96):
 
 
 # ---------------------------------------------------------------- tables
-def table(headers, rows, w=(190, 150), rh=46, fs=21):
+def table(headers, rows, w=(150, 150), rh=48, fs=25, tall=True):
     """a data table: headers (2 or more), rows of values; None = an empty cell to write in."""
     cols = len(headers)
     ws = list(w) + [w[-1]] * (cols - len(w))
     W = sum(ws) + 4
+    if tall: rh = min(66, max(rh, W / (1.35 * (len(rows) + 1))))   # not much wider than tall: the sheet keeps it in a half cell
     body = ""
     y = 2
     x = 2
@@ -373,7 +374,7 @@ def frac_rect(parts, shaded, w=200, h=70):
 def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
     """a set of objects, each in its own row with a letter (A, B, C), all starting at 0 above ONE ruler.
     items: [(letter, kind, length)]. Red dashed lines drop from each object's end to the ruler."""
-    ppu = ppu or (56 if unit == "in" else 32)
+    ppu = ppu or (46 if unit == "in" else 32)
     n = n or int(max(L for _, _, L in items) + 1.5)
     x0 = 44
     body = ""
@@ -387,5 +388,4 @@ def measure_set(items, unit="in", n=None, ppu=None, h=26, gap=14):
         body += f'<line x1="{xe:.1f}" y1="{y+h/2:.1f}" x2="{xe:.1f}" y2="{ry}" stroke="{QRED}" stroke-width="1.6" stroke-dasharray="4 3"/>'
     body += ruler_body(x0, ry, n, ppu, unit)
     W = x0 + n * ppu + 16
-    body += f'<text x="{W:.0f}" y="{ry+30}" {F} font-size="20" fill="#555">{"inches" if unit == "in" else unit}</text>'
-    return fit(svg._svg(W + 62, ry + 52, body))
+    return fit(svg._svg(W, ry + 52, body))

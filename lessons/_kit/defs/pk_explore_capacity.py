@@ -7,9 +7,8 @@ import svg
 from lessons import _gd
 from defs._pk_a import side, frame, numcards, balance, dice
 from defs._w07_k import _w
-from defs._pk_b4 import V, W, attach, jug, vessel, plate_of, shape, unit, arrow
+from defs._pk_b4 import V, W, F, die, pick, rings, attach, jug, vessel, plate_of, shape, unit, arrow
 
-F = lambda s: frame(s, pad=10)
 
 
 def _stones(n, s=60, gap=18):
@@ -74,7 +73,7 @@ L = dict(
     ],
 )
 L["warm4"] = [
-    W("Count the dots.", dice(5, s=130), "5", "Count the dots.", "Number", "fluency"),
+    W("Count the dots.", die(5, s=130), "5", "Count the dots.", "Number", "fluency"),
     W("Circle the plate with 0 cookies.", side(F(plate_of(2, s=170, ps=46)), F(plate_of(0, s=170)), gap=40),
       "the plate on the right (no cookies)", "Circle the plate with 0 cookies.", "Number", "last month"),
     W("Circle the <b>heavier</b> one.", balance("bun", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last week"),

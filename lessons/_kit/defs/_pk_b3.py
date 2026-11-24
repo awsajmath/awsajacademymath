@@ -10,12 +10,13 @@ from defs._pk_a import (pkpic, one, frame, side, stack, caption, numcard, line_o
 
 V = lambda s: f'<div class="vis">{s}</div>'
 SQ, RC, CI, TR = "#5b8def", "#3fae5a", "#f2c300", "#e8524a"      # square blue, rectangle green, circle yellow, triangle red
+PAPER = "#fffffe"     # white to the eye; not pure white, so the sheet does not take a picture card for a write-in box
 SW = f'stroke="{INK}" stroke-width="3" stroke-linejoin="round"'
 
 
 def opts(*svgs, gap=26, pad=10, write=False):
     """pictures side by side, each in its own box (to circle one)."""
-    out = side(*[frame(s, pad=pad) for s in svgs], gap=gap)
+    out = side(*[frame(s, pad=pad, fill=PAPER) for s in svgs], gap=gap)
     return _w(out) if write else out
 
 
@@ -221,12 +222,12 @@ def tree(n, s=170):
 
 def blank(w=100, h=120):
     """an empty card (zero: nothing on it)."""
-    return svg._svg(w + 8, h + 8, f'<rect x="4" y="4" width="{w}" height="{h}" rx="12" fill="white" stroke="{INK}" stroke-width="2.6"/>')
+    return svg._svg(w + 8, h + 8, f'<rect x="4" y="4" width="{w}" height="{h}" rx="12" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/>')
 
 
 def dotcard(n, s=120, col=None):
     """a square card with n dots in a dice pattern; 0 = an empty card."""
-    return dice(n, s=s, col=col or RED) if n else blank(s, s)
+    return dice(n, s=s, col=col or RED, face=PAPER) if n else blank(s, s)
 
 
 def fist(s=150):
@@ -244,7 +245,7 @@ def dplate(n=None, pts=None, cols=None, s=160):
     pts = pts if pts is not None else LAY[n]
     cols = cols or [RED] * len(pts)
     r = s / 2
-    body = (f'<circle cx="{r+4}" cy="{r+4}" r="{r}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+    body = (f'<circle cx="{r+4}" cy="{r+4}" r="{r}" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/>'
             f'<circle cx="{r+4}" cy="{r+4}" r="{r*0.84}" fill="none" stroke="#c9ccd1" stroke-width="2"/>')
     body += "".join(f'<circle cx="{r+4+x*r*0.6}" cy="{r+4+y*r*0.6}" r="{r*0.13}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>' for (x, y), c in zip(pts, cols))
     return svg._svg(s + 8, s + 8, body)

@@ -283,7 +283,11 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 
 /* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
 .qtxt { flex: none; }
-.checkrow .cell:not(.calcA) { display: flex; flex-direction: column; }
+.checkrow .cell.vcell { display: flex; flex-direction: column; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
+.checkrow .cell.vcell > .vis { display: block; text-align: center; }
+.warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
+.checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
 .checkrow .cell .vis > img, .checkrow .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
 .cell > p.choices { flex: none; }
@@ -541,8 +545,13 @@ def _cell(p, n, cls='', stars=None):
                     f'<div class="pw pwr"><div class="vis">{o}</div><div class="pwork">{rest}</div></div></div>')
     if p.get('wide') and p.get('img'):        # full-width picture problem: picture left, writing right, both grow
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
+        wk, pwc = p.get('work', ''), 'pw'
+        if 'class="box' in wk:                 # size the answer lines for the work side (wider work side if they need it)
+            wk2, ok = _answers(wk, GRADE, 70)
+            if not ok: wk2, pwc = _answers(wk, GRADE, 94)[0], 'pw pwr'
+            wk = wk2
         return (f'<div class="cell {cls} full"><div class="qh"><span class="num">{n}</span>{st}<span class="prompt">{p["prompt"]}</span></div>'
-                f'<div class="pw">{RS.visual(p)}<div class="pwork">{p.get("work", "")}</div></div></div>')
+                f'<div class="{pwc}">{RS.visual(p)}<div class="pwork">{wk}</div></div></div>')
     cp = calc_parts(p)
     if cp:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
@@ -650,19 +659,35 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     warm_cells = [f'<div class="row warmrow w4">{"".join(r)}</div>' for r in wrows]
     def chk(i, p):
         if RH.is_calc(p):
-            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third', avail=45 if WIDE_CHK >= 0 else 60)
+            return calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=45 if WIDES else 60)
         q = _vis(_pull(p['q']))
-        wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
-        narrow = WIDE_CHK >= 0 and not wide
-        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
+        wide = i in WIDES
+        narrow = bool(WIDES) and not wide
+        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
     if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
         _w = [not RH.is_calc(p) and not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
         WIDE_CHK = _w.index(True) if True in _w else -1
     else: WIDE_CHK = -1
-    check = ''.join(chk(i, p) for i, p in enumerate(L['prereq']))
+    # a check line that will not fit even two thirds (landscape boxes, Tim Q4) takes the whole width in a row of its own
+    FULL_CHK = -1
+    if WIDE_CHK >= 0 and not _answers(f'<div class="cell">{_vis(_pull(L["prereq"][WIDE_CHK]["q"]))}</div>', G_, 78)[1]:
+        FULL_CHK, WIDE_CHK = WIDE_CHK, -1
+    def _track(p): return G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', _vis(_pull(p['q'])), re.S))
+    WIDES = {i for i, p in enumerate(L['prereq']) if (i == WIDE_CHK or _track(p)) and i != FULL_CHK}
+    if WIDES and FULL_CHK < 0:              # the other checks must fit a quarter of the row, else the wide one gets a row of its own
+        if len(WIDES) > 1 or not all(RH.is_calc(p) or _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 38)[1]
+                                     for i, p in enumerate(L['prereq']) if i not in WIDES):
+            FULL_CHK = min(WIDES); WIDES = set()
+    if FULL_CHK >= 0:
+        p0 = L['prereq'][FULL_CHK]; q0 = _vis(_pull(p0['q']))
+        top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full"><span class="num">{chr(65 + FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
+        rest = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i != FULL_CHK)
+        checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
+    else:
+        checkrows = f'<div class="row checkrow">{"".join(chk(i, p) for i, p in enumerate(L["prereq"]))}</div>'
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do 1 and 2. Then try 3 and 4.</span></div>'
         + ''.join(warm_cells) +
-        f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
+        f'<div class="bar sec-check">Check: what do I already know?</div>{checkrows}', 'p1', grow=True)
     skip = set(L.get('sheet_skip', ()))                                    # PK4: class-activity parts stay on the slides only
     # ---- Learn (stays with the support strip)
     I = L['intro']

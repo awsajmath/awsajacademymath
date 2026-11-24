@@ -29,7 +29,7 @@ L = dict(
     prereq=[
         dict(q=f'Find the length.<div class="vis">{measure("pencil", 4, "in", n=5, word=False)}</div><p class="big">{SBOX} inches</p>', a="4 inches", slide="How long is the pencil? ___ inches"),
         dict(q=f'Circle the closer number.<div class="vis">{nl_arrow(3, 5, 1, 3.2, unit=80)}</div>{choices(["3", "4"])}', a="3", slide="The arrow is between 3 and 4. Which is closer?"),
-        dict(q=f'Circle the longest.<div class="vis">{objects_row([("A", "pencil", 5), ("B", "crayon", 3), ("C", "straw", 7)], ppu=26)}</div>{choices(["A", "B", "C"])}', a="C", slide="Which is the longest: A, B or C?"),
+        dict(q=f'Circle the longer length.{choices(["5 inches", "8 inches"])}', a="8 inches", slide="Which is longer: 5 inches or 8 inches?"),
     ],
     intro=dict(
         vocab=[("nearest", "the closest whole number"), ("about", "close to the number, not exact"), ("length", "how long something is")],
@@ -129,10 +129,10 @@ finish(L, {
              steps=["Find the two numbers: 3 and 4.", "Look where the arrow is.", "It is very close to 3."],
              ell="Gesture “close” and “far”. Frame: “The arrow is closer to ___.”", tier2="Forced choice: point to 3, then 4. “Which is near the arrow?”",
              watch="Circling 4 because it is the next number. Response: “Is the arrow near 3 or near 4?”", tools=[NL(3, 4)]),
-        dict(intro="We find the longest object.", point="Line up the ends to compare.",
-             steps=["All start at the same place.", "Look at the ends.", "C goes the farthest."],
-             ell="Frame: “___ is the longest.”", tier2="Line up 3 real objects on a table edge.",
-             watch="Circling the thickest object. Response: “Long means from end to end.”"),
+        dict(intro="We find the longer length.", point="Same unit: the bigger number is longer.",
+             steps=["Both are in inches.", "8 is more than 5.", "Circle 8 inches."],
+             ell="Frame: “___ inches is longer.”", tier2="Show 5 and 8 on a ruler.",
+             watch="Circling 5 inches. Response: “Which number is bigger? Same unit, so that one is longer.”", tools=[NL(0, 8, [5, 8])]),
     ],
     "ido": [
         dict(intro="We find the length of the pencil to the nearest inch.", point="The end is between 5 and 6, closer to 5: about 5 inches.",

@@ -1,0 +1,184 @@
+"""PK4 · Subitise 1, 2 and 3 (Block 3 Step 2). Title as the site spells it; the text uses US "subitize".
+Sources: WRM Reception Autumn Block 3 (It's me 1, 2, 3!) Step 2: the teaching slides (dot plates of 1, 2 and 3 in
+different arrangements: "How many dots? Show the number on your fingers."; "Match the numerals to the dot plates.";
+"Each choose a dot plate. Find someone with the same number of dots as you."), the step page (notes and guidance, key
+questions, sentence stems, adult-led activities: a track game with a 1 to 3 dice, objects under bowls, How to Count to
+One) and its Guide D teaching guide. All pictures are redrawn."""
+from defs._pk_b2 import (_gd, V, side, stack, one, choose, container, dplate, numcards, hand, line_of, guide, WARM_GUIDE,
+                         attach, A, INK)
+import svg
+
+P = lambda k, s=150: dplate(k, s=s)
+EMPTY = lambda s=150: A.plate([], s=s)
+
+
+def _arrow(w=80, h=40):
+    return svg._svg(w, h, f'<line x1="4" y1="{h/2}" x2="{w-18}" y2="{h/2}" stroke="{INK}" stroke-width="5"/>'
+                          f'<polygon points="{w-22},{h/2-12} {w-2},{h/2} {w-22},{h/2+12}" fill="{INK}"/>')
+
+
+L = dict(
+    id="PK_Subitise_1_2_and_3", warm_h=30, check_h=46,
+    tools=["dotcards", "fingers", "counters", "dice"],
+    grade="PK4",
+    title="Subitise 1, 2 and 3",
+    ican="I can see 1, 2 and 3 without counting.",
+    ccss="K.CC.B.5",
+    wrm="WRM Reception · Autumn Block 3 · Step 2",
+    student_intro="In this lesson we will see how many dots without counting.",
+    warm4=[
+        dict(q=f'<p>Circle the 2 that match.</p>{V(choose(["fish", "duck", "fish"], s=90, write=False))}',
+             a="the 2 fish (first and last)", slide="Circle the 2 that match.", strand="Matching", when="last month"),
+        dict(q=f'<p>Circle the empty cup.</p>{V(side(A.container("cup", 0.9, s=130), A.container("cup", 0, s=130), A.container("cup", 0.5, s=130), gap=40))}',
+             a="the middle cup", slide="Circle the empty cup.", strand="Capacity", when="last week"),
+    ],
+    prereq=[
+        dict(q=f'Count the stars. Show me on your fingers.{V(line_of("star", 3, s=80, gap=30))}', a="3 (shows 3 fingers)",
+             slide="Count the stars. Show me on your fingers."),
+        dict(q=f'Circle 2.{V(numcards([1, 2, 3], w=80, h=96, fs=64, gap=30))}', a="the 2 (middle card)", slide="Circle 2."),
+    ],
+    intro=dict(
+        vocab=[("subitize", "see how many without counting"), ("dot plate", "a plate with dots on it"), ("same", "the same number")],
+        svg=side(P(2, 120), P("2up", 120), P("2slant", 120), gap=30),
+        rule="I can see how many. I do not need to count.",
+        stem="There are ___ dots.",
+    ),
+    ido=[
+        dict(prompt="How many dots? Show me on your fingers.", svg=side(P(2, 200), hand(2, s=170), gap=80),
+             a="2. “There are 2 dots.”",
+             notes="Flash the plate for 2 seconds, then hide it. ASK: 'How many dots?' Children show fingers. Show the plate again: "
+                   "'2 dots. I can see 2. I did not count.' Show 2 fingers. All say: 'There are 2 dots.'"),
+        dict(prompt="How many dots? Show me on your fingers.", svg=side(P(3, 200), hand(3, s=170), gap=80),
+             a="3. “There are 3 dots.”",
+             notes="Flash a plate of 3 (a triangle). Hide it. ASK: 'How many?' Children show 3 fingers. Reveal: 'Yes, 3. I can see 3 without counting.' "
+                   "Then flash 1 dot: 'There is 1 dot.'"),
+    ],
+    wedo=[
+        dict(prompt="How many dots? Show me on your fingers.", svg=side(P("3line", 200), P("3diag", 200), gap=60),
+             a="3 and 3. Both plates show 3.",
+             notes="Flash the first plate (3 in a line), then the second (3 on a slant). ASK: 'How many dots?' for each. "
+                   "SAY: '3 can look different. It is still 3.' Children show 3 fingers each time."),
+        dict(prompt="How many dots? Show me on your fingers.", svg=side(P("2up", 200), P(1, 200), gap=60),
+             a="2, then 1",
+             notes="Flash each plate quickly. Children show fingers. If a child counts each dot, flash faster: 'Just look.' "
+                   "SAY: 'There are 2 dots.' 'There is 1 dot.'"),
+        dict(prompt="Match the numbers to the dot plates.", svg=stack(side(P("2up", 150), P(3, 150), P(1, 150), gap=50), numcards([3, 1, 2], w=80, h=96, fs=64, gap=110), gap=40),
+             a="2 dots to 2, 3 dots to 3, 1 dot to 1",
+             notes="Children take turns: hold a numeral card next to the plate it matches. ASK: 'How do you know?' "
+                   "Student: 'There are 3 dots. I can see 3.'"),
+        dict(prompt="Find a partner with the same number of dots.", svg=side(P("3L", 150), P(2, 150), P("3line", 150), P("2slant", 150), gap=30),
+             a="3 and 3 are partners; 2 and 2 are partners",
+             notes="Give each child a dot plate. Children walk, look and find someone with the same number of dots. "
+                   "Partners say: 'We have 3 dots. They look different. It is still 3.'"),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Circle the plates with 2 dots.", svg=side(P(2, 120), P(3, 120), P("2up", 120), P(1, 120), gap=26),
+             a="the first and third plates (2 dots)"),
+        dict(stars=1, prompt="How many dots? Circle the number.", svg=stack(P("3diag", 140), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
+             a="3"),
+        dict(stars=2, wide=True, prompt="Circle the plates with 3 dots.", svg=side(P("3line", 120), P(2, 120), P("3L", 120), P("2slant", 120), gap=26),
+             a="the first and third plates (3 dots)"),
+        dict(stars=3, prompt="Draw the same number of dots.", svg=side(P(3, 140), _arrow(), A.plate([], s=140), gap=30),
+             a="3 dots drawn on the empty plate"),
+    ],
+    exit=[
+        dict(wide=True, prompt="How many dots? Show me on your fingers.", svg=P(3, 220), work="",
+             a="3, shows 3 fingers without counting each dot"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 2 · Subitise 1, 2 and 3"
+L["guide_url"] = "https://drive.google.com/file/d/1_0CLjoNKA307qucVvuXIVZHQL9umQ9aK/view"
+L["guide"] = guide(
+    one_line="Children see 1, 2 or 3 in one look, without counting, and say: “There are ___ dots. I can see ___ without counting.”",
+    dnm="flash the plate, then hide it, so children look and do not count.",
+    model="Paper dot plates: 1, 2 and 3 dots in different arrangements; children answer with fingers.",
+    avoid="Numbers past 3. Counting each dot. Only showing 3 as a dice pattern.",
+    rotate="matching, capacity",
+    check=["Count 3 stars and show 3 fingers.", "Find the numeral 2."],
+    gate="if a child cannot say or show 1, 2 and 3 on fingers, chant 1, 2, 3 with fingers before the lesson.",
+    words=["<b>subitize</b> = see how many without counting", "<b>dot plate</b> = a plate with dots on it", "<b>same</b> = the same number"],
+    tw=["“How many dots? Just look.”", "“Show me on your fingers.”", "“How do you know?”"],
+    routine="Flash the plate, hide it, children show fingers, reveal and check, say the stem.",
+    ido_route=["Flash 2: show 2 fingers.", "Flash 3 (a triangle), then 1."],
+    ido_watch=["<b>Counts each dot:</b> flash faster and hide the plate: “Just look.”"],
+    wedo="3 in a line and on a slant, 2 and 1, match numerals to plates, then find a partner with the same number of dots.",
+    wedo_watch=["<b>Thinks 3 only looks like a dice:</b> show 3 in a line, a triangle, spread out: “Still 3.”"],
+    youdo="Read each prompt aloud. Children look quickly, then circle. Real dot plates on the tables to check. Check every child's first ★ problem.",
+    skip="Protect: circle the plates with 2 dots. Leave the drawing (★★★) until 1, 2 and 3 are seen at once.",
+    exit_items=["Flash a plate of 3 (a triangle). “How many?” Child says 3 and shows 3 fingers.", "Show 2 dots in 2 new places. “Is it the same number? How many?” (yes, 2)"],
+    showcall="Show 2 plates with 3 dots in different places. “Are they the same? How do you know?”",
+    sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
+    stems="“There is 1 dot.” “There are ___ dots.” “I can see ___ without counting.”",
+    support="Start with 1 and 2 only. Add 3 when 1 and 2 are quick.",
+    resources="WRM Reception Autumn Block 3 Step 2 slides and adult-led ideas (dot plates, a track game with a 1 to 3 dice, objects under bowls). "
+              "Get ready: paper plates with 1, 2 and 3 dots in different places, a 1 to 3 dice, small bowls and counters.",
+)
+L["warm_guide"] = WARM_GUIDE
+L["learn_guide"] = _gd(intro="In this lesson we will see how many dots without counting.",
+                       point="I can see how many. I do not need to count.",
+                       ell="Pre-teach 3 words: subitize (point to your eyes: see it), dot plate (hold one up), same (2 hands together).",
+                       student="“There are ___ dots.” Rehearse: choral, partner, on your own.",
+                       tier2="Start with 1 and 2. Let children show fingers before they say the number.")
+D = lambda n: [{"k": "dotcards", "n": n}, {"k": "fingers", "n": n}]
+attach(L, {
+    "prereq": [
+        _gd(intro="Here are some stars. Count them. Show me on your fingers.", steps=["Count the stars: 1, 2, 3.", "Show 3 fingers.", "Say: “3.”"],
+            tools=[{"k": "counters", "n": 3, "color": "red"}, {"k": "fingers", "n": 3}], point="Say 1, 2, 3 and show it on fingers.",
+            ell="Count with fingers: 1, 2, 3.", tier2="Touch each star as you count.", watch="Showing 2 fingers. Response: “Count again with me.”"),
+        _gd(intro="Here are some numbers. Find 2.", steps=["Point to each card: 1, 2, 3.", "Find 2.", "Circle 2."],
+            tools=[{"k": "numcards", "from": 1, "to": 3}], point="Know the numeral 2.", ell="Say each number as you point.",
+            tier2="Trace the 2 with a finger.", watch="Circling 3. Response: “Say them with me: 1, 2 ... stop. Which is 2?”",
+            stuck="Gate: if a child cannot say or show 1, 2, 3, chant with fingers before the lesson."),
+    ],
+    "ido": [
+        _gd(intro="Look at the plate. How many dots?", steps=["Flash the plate. Hide it.", "Children show fingers.", "Show it again: 2.", "Say: “There are 2 dots.”"],
+            tools=D(2), point="See 2 without counting.", say="“How many dots? Just look.”", student="“There are 2 dots.”",
+            ell="Point to your eyes: “Look.” Then show fingers.", tier2="Show the plate a little longer at first.",
+            watch="Counting 1, 2 aloud. Response: “Just look. How many?”"),
+        _gd(intro="Look at the plate. How many dots?", steps=["Flash the plate of 3. Hide it.", "Children show fingers.", "Show it again: 3.", "Say: “I can see 3 without counting.”"],
+            tools=D(3), point="See 3 without counting.", say="“How many dots? Show me.”", student="“There are 3 dots.”",
+            ell="Frame: “I can see ___.”", tier2="Show 3 counters in a triangle to copy.",
+            watch="Saying 2 quickly. Response: “Look again. Show it on your fingers to check.”"),
+    ],
+    "wedo": [
+        _gd(intro="Look at 2 plates. How many dots on each?", steps=["Flash the first plate: 3.", "Flash the second plate: 3.", "Say: “3 can look different. It is still 3.”"],
+            tools=D(3), point="3 can look different.", say="“Is it still 3?”", student="“It is still 3.”",
+            ell="Hold up 3 fingers for each plate.", tier2="Move 3 counters into a line, then a slant.",
+            watch="Thinking a line is a new number. Response: “Count it to check: 3. Still 3.”"),
+        _gd(intro="Look at the plates. How many dots?", steps=["Flash the first plate: 2.", "Flash the second plate: 1.", "Show fingers each time."],
+            tools=D(2), point="See 1 and 2 at once.", say="“How many? Show me.”", student="“There are 2 dots.” “There is 1 dot.”",
+            ell="For 1, say “There is 1 dot.”", tier2="Use real counters on a plate.",
+            watch="Guessing a number. Response: “Look again. Show me on your fingers.”"),
+        _gd(intro="Match the numbers to the dot plates.", steps=["Look at a plate.", "Say how many.", "Find the number card.", "Put it under the plate."],
+            tools=[{"k": "numcards", "from": 1, "to": 3}, {"k": "dotcards", "n": 3}], point="Match numerals to dot plates.", say="“How do you know?”",
+            student="“There are 3 dots. I can see 3.”", ell="Point to the numeral and say it.", tier2="Match 1 and 2 first.",
+            watch="Matching by position. Response: “How many dots? Find that number.”"),
+        _gd(intro="Find a partner with the same number of dots.", steps=["Look at your plate.", "Say how many.", "Find a plate with the same number."],
+            tools=D(3), point="Same number, different look.", say="“Is it the same number?”", student="“We have 3 dots. It is still 3.”",
+            ell="Partners say the frame together.", tier2="Walk with the child and compare 2 plates.",
+            watch="Looking for the same picture. Response: “Not the same picture. The same number.”"),
+    ],
+    "youdo": [
+        _gd(intro="Look at the plates. Which ones have 2 dots?", steps=["Look at each plate.", "Say how many.", "Circle the plates with 2."],
+            tools=D(2), point="Find 2 in different arrangements.", ell="Frame: “There are 2 dots.”", tier2="Cover the other plates; show one at a time.",
+            tell="“Look. Do not count.”", watch="Circling only one plate. Response: “Look again. Find another 2.”"),
+        _gd(intro="Look at the plate. How many dots?", steps=["Look at the dots.", "Say how many: 3.", "Circle 3."],
+            tools=D(3), point="See 3 and find the numeral.", ell="Frame: “There are 3 dots.”", tier2="Put a counter on each dot to check.",
+            tell="“Just look. Then circle the number.”", watch="Circling 2. Response: “Look again. Show me on your fingers.”"),
+        _gd(intro="Look at the plates. Which ones have 3 dots?", steps=["Look at each plate.", "Say how many.", "Circle the plates with 3."],
+            tools=D(3), point="★★ Find 3 in different arrangements.", ell="Frame: “There are 3 dots.”", tier2="Check with counters.",
+            tell="“3 can look different.”", watch="Missing the 3 in an L shape. Response: “Look at this one. How many?”"),
+        _gd(intro="Look at the plate. Draw the same number of dots.", steps=["Look: 3 dots.", "Draw 3 dots on the empty plate.", "Check: still 3."],
+            tools=D(3), point="★★★ Make the same number a new way.", ell="Frame: “I drew 3 dots.”", tier2="Put 3 counters on the plate first.",
+            tell="“Your dots can go anywhere.”", watch="Drawing 4 dots. Response: “Look again. How many on my plate?”",
+            reveals="Shows 3 in a new arrangement. Skip if overloaded."),
+    ],
+    "exit": [
+        _gd(intro="Look at the plate. How many dots?", steps=["Flash the plate. Hide it.", "Child says how many.", "Child shows 3 fingers."],
+            tools=D(3), point="See 3 without counting.", reveals="Says 3 at once and shows 3 fingers. Note who counts each dot.",
+            ell="Frame: “There are 3 dots.”", tier2="Allow a second look.",
+            watch="Counting each dot. Note it; do not correct during the exit ticket."),
+    ],
+})
