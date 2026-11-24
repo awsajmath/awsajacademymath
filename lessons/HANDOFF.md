@@ -151,3 +151,14 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Sheet HTML hooks (Tim, 24 Nov): every problem in sheet.html and extra.html links to its own teacher wording and tools in the player (data-q per problem).
 - PK batch 8 (for Tim): sharing/grouping lessons (B16 S1-3) carry 'K.CC.B.5 (readiness)', pacing has no code: keep or blank? No pattern-block/tangram tool yet (uses 2D/3D shapes tools). Third duplicate title: Find 2-D shapes within 3-D shapes (W24 and W32).
 - PK batch 7 (for Tim): Al Sadu woven band + floor tiles as Qatar pattern context; names Tiny (they), Amir, Noor, Mo, Ali, Sara; take-away uses 'Draw an X on' (Cross out not in verb list: add it?); WRM slide error fixed (11 comes after 10, not 12).
+
+### Decisions taken as recommended (Tim, 24 Nov: "do everything as recommended")
+- G3 up: amounts under 1 riyal written QR 0.75.
+- Our CCSS readiness labels on PK lessons stay (incl. K.CC.B.5 readiness on sharing/grouping).
+- Same-title lessons link by week on the site.
+- "Cross out" added to the command-verb list.
+- Titles keep site spelling where they are site titles, but UK spellings in site titles are changed to US in the site data too ("centimetres" -> "centimeters"), then lessons follow.
+- CCSS build numbers follow the site's current PACING build order; older defs are renumbered.
+- Missing Arabic words are added to the word bank and flagged "check" for Tim.
+- K and G2 page caps: move more We Do to Extra Practice (keep 2 on the sheet).
+- Tools that show "Coming soon" and are used by lessons get built (pattern blocks/tangram, ruler, unit measure, pattern maker, dice, fingers, bar model, dots).

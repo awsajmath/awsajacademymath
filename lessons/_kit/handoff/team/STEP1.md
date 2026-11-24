@@ -38,7 +38,7 @@ Everything big, clear, uncluttered and centered; no tiny boxes in big cells; not
 
 ## SPED / ELL language (teacher rule, applies to every word students or teachers read)
 - Student-facing text: short sentences (about 10 words or fewer), one instruction per sentence, present tense, everyday words.
-- Start prompts with one clear command verb from this set: Count, Circle, Write, Draw, Match, Color, Find, Show, Complete, Compare, Order, Explain.
+- Start prompts with one clear command verb from this set: Count, Circle, Write, Draw, Match, Color, Find, Show, Complete, Compare, Order, Explain, Cross out.
 - Use only the fixed math words from lessons/README.md "Fixed math words" and the word bank; say the same thing the same way every time; no idioms, no slang, no tricky names or long contexts.
 - Numbers as digits; one question per box; never two steps hidden in one sentence (split them: "1. ... 2. ...").
 - Teacher wording: short and step by step; sentence frames for students ("I see ___. There are ___.").

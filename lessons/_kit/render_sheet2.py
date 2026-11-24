@@ -900,7 +900,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         if digits and wordyf and f < FD:                                # teacher: digits at least half the box height
             em = FD / f
-            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:{em:.2f}em">{m.group(2)}</span>', html)
+            html = re.sub(r'(<[^>]+>)|(\d[\d,.]*)', lambda m: m.group(1) or f'<span class="dg" style="font-size:max({em:.2f}em, {FD:.2f}mm)">{m.group(2)}</span>', html)
         fsz = f'max(calc({f:.2f}mm * var(--k)), {min(f, lo):.2f}mm)' if digits else f'calc({f:.2f}mm * var(--k))'
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
