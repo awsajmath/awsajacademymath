@@ -2,10 +2,35 @@
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 5 teaching slides, worksheet, TA pre-teach, answers, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: rows of whole bars of the same length (so the
 mixed numbers line up), < > circles, mixed number cards with write-in order rows and a number line from 1 to 3."""
-from lessons import SBOX, BOX, choices, _gd
+from lessons import SBOX, BOX, choices, _gd as _gd_old  # noqa: F401
+from defs._yb18 import nc, gd as _gd, upgrade, Wm, wq, calc as wcalc
+from defs._yb24 import finish as yfinish
+from lessons import coins_svg
+import svg as SV
 from defs._w09_g3g4 import M, O, mbars, cmp, nl, xeq, cards2, order_row, bubble, says_t, ord_boxes, row, col
 from defs._g4_fractions import barsm
 
+
+def cmp(a, b, fs=42, sym=None):
+    """a ○ b with a BIG write-in circle (yb27): the circle is 2 × the digit size, so the sheet sizes the picture by
+    the circle and two comparisons can share a row."""
+    from defs._g4_fractions import _tok, _tok_w
+    import svg as _s
+    r = fs * 1.0
+    wa, wb = _tok_w(a, fs), _tok_w(b, fs)
+    cy = fs * 1.3 + 4
+    x = 8
+    body = _tok(x, cy, a, fs); x += wa + 14
+    body += f'<circle cx="{x + r:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="white" stroke="#222" stroke-width="2.8"/>'
+    if sym:
+        body += f'<text x="{x + r:.1f}" y="{cy + fs*0.36:.1f}" font-family="Andika, sans-serif" font-size="{fs*1.05:.0f}" font-weight="700" text-anchor="middle">{sym}</text>'
+    x += 2 * r + 14
+    body += _tok(x, cy, b, fs); x += wb
+    out = _s._svg(round(x + 8), round(cy + fs * 1.3 + 6), body)
+    return out if sym else out.replace('<svg ', '<svg data-write="1" ', 1)
+
+
+CMPI = lambda a, b, fs=46: cmp(a, b, fs=fs)
 ORD = lambda items, asc=True: col(cards2(items, fs=34, write=False, ch=96), ord_boxes(len(items), sym="<" if asc else ">", asc=asc), gap=10)
 
 L = dict(
@@ -34,17 +59,17 @@ L = dict(
              slide="What mixed number is shown?"),
     ],
     intro=dict(
-        vocab=[("whole number", "the number before the fraction"), ("mixed number", "wholes and a fraction, like 2 1/3"),
+        vocab=[("whole number", "the number before the fraction"), ("mixed number", "wholes and a fraction"),
                ("compare", "decide which is greater")],
-        svg=col(mbars([(2, 1), (1, 2)], 3, 3, unit=120), cmp(M(2, 1, 3), M(1, 2, 3), sym="&gt;"), gap=8),
+        svg=col(nc(mbars([(2, 1), (1, 2)], 3, 3, unit=120)), cmp(M(2, 1, 3), M(1, 2, 3), sym="&gt;"), gap=8),
         rule="First compare the wholes. The greater whole wins. If the wholes are the same, compare the fractions.",
         stem="First I compare the wholes. ___ is greater than ___ because ___.",
     ),
     ido=[
-        dict(prompt="Which is greater, 2 1/3 or 1 2/3?", svg=col(mbars([(2, 1), (1, 2)], 3, 3, unit=120, h=64, fs=32), cmp(M(2, 1, 3), M(1, 2, 3)), gap=10),
+        dict(prompt="Which is greater, 2 1/3 or 1 2/3?", svg=col(nc(mbars([(2, 1), (1, 2)], 3, 3, unit=58, h=58, fs=28)), CMPI(M(2, 1, 3), M(1, 2, 3), fs=46), gap=8),
              a="2 1/3 > 1 2/3",
              notes="SAY: 'First I compare the wholes.' Point: 2 whole bars and 1 whole bar. '2 is greater than 1, so 2 1/3 is greater.' Show the bars: the blue row is longer. Write >."),
-        dict(prompt="Which is smaller, 1 1/4 or 1 3/4?", svg=col(mbars([(1, 1), (1, 3)], 4, 2, unit=170, h=64, fs=32), cmp(M(1, 1, 4), M(1, 3, 4)), gap=10),
+        dict(prompt="Which is smaller, 1 1/4 or 1 3/4?", svg=col(nc(mbars([(1, 1), (1, 3)], 4, 2, unit=80, h=58, fs=28)), CMPI(M(1, 1, 4), M(1, 3, 4), fs=46), gap=8),
              a="1 1/4 < 1 3/4",
              notes="ASK: 'Are the wholes the same?' (Yes, 1 and 1.) SAY: 'If they are the same, I compare the fractions.' Same denominator: 1 quarter is less than 3 quarters. Write <."),
         dict(prompt="Order from smallest to greatest.", svg=ORD([M(3, 4, 6), M(5, 2, 6), M(1, 1, 6), M(3, 3, 6)]),
@@ -52,7 +77,7 @@ L = dict(
              notes="THINK ALOUD: 'Wholes first: 3, 5, 1, 3. The smallest whole is 1, so 1 1/6 is first. The greatest whole is 5, so 5 2/6 is last.' Two have 3 wholes: 'Same wholes, so compare the fractions: 3/6 before 4/6.'"),
     ],
     wedo=[
-        dict(prompt="Write &lt; or &gt;.", svg=col(mbars([(3, 2), (2, 4)], 5, 4, unit=96, h=60, fs=30), cmp(M(3, 2, 5), M(2, 4, 5)), gap=10),
+        dict(prompt="Write &lt; or &gt;.", svg=col(nc(mbars([(3, 2), (2, 4)], 5, 3, unit=62, h=58, fs=28)), CMPI(M(3, 2, 5), M(2, 4, 5), fs=46), gap=8),
              a="3 2/5 > 2 4/5",
              notes="Partner A says the wholes: '3 and 2.' Partner B decides: '3 is greater.' Both say: 'First I compare the wholes. 3 2/5 is greater than 2 4/5.' Check on the bars."),
         dict(prompt="The wholes are the same. Write &lt; or &gt;.", svg=col(cmp(M(4, 3, 8), M(4, 5, 8), fs=48), cmp(M(6, 7, 9), M(6, 2, 9), fs=48), gap=16),
@@ -66,9 +91,9 @@ L = dict(
              notes="Cold call: 'What did Tiny compare first?' (The fractions.) SAY: 'Compare the wholes first. 3 wholes beats 2 wholes.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Write the mixed numbers. Write &lt; or &gt;.", svg=mbars([(3, 1), (2, 1)], 2, 4, unit=80, h=60, labels=False),
+        dict(stars=1, prompt="Write the mixed numbers. Write &lt; or &gt;.", svg=mbars([(3, 1), (2, 1)], 2, 4, unit=64, h=44, labels=False).replace("data-write=\"1\" ", ""),
              work=f'<p class="frame">{BOX} ◯ {BOX}</p>', a="3 1/2 > 2 1/2"),
-        dict(stars=1, prompt="Write &lt; or &gt;.", svg=col(mbars([(1, 4), (1, 2)], 5, 2, unit=110, h=60, fs=30), cmp(M(1, 4, 5), M(1, 2, 5)), gap=10),
+        dict(stars=1, prompt="Write &lt; or &gt;.", svg=col(nc(mbars([(1, 4), (1, 2)], 5, 2, unit=80, h=58, fs=28)), CMPI(M(1, 4, 5), M(1, 2, 5), fs=46), gap=8),
              a="1 4/5 > 1 2/5"),
         dict(stars=1, prompt="Compare the wholes. Write &lt; or &gt;.", svg=col(cmp(M(7, 1, 4), M(5, 1, 4), fs=46), cmp(M(13, 1, 9), M(6, 8, 9), fs=46), gap=16),
              a="7 1/4 > 5 1/4 and 13 1/9 > 6 8/9"),
@@ -210,3 +235,86 @@ for p, g in zip(L["exit"], [
         tier2="Allow cards to move.", watch="1 3/4, 1 1/4, 2 1/4. Response: “Same wholes: compare 1/4 and 3/4.”",
         reveals="Sorts by wholes, then fractions."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb27 (25 Nov): spaced 4-box warm-up (Qatari money), student line, intro / steps / tools on every
+# problem, the WHY (wholes are worth more than any proper fraction), test formats (true or false, circle all that apply,
+# explain why). Teacher wording has no slash fractions (yfinish). ----------
+FL = lambda marks, den, to=3: {"k": "fractionlines", "dens": [den], "to": to, "marks": marks}
+MX = lambda w, n, d: {"k": "mixedfrac", "whole": w, "num": n, "den": d}
+NLd = lambda d, lo, hi: {"k": "numberline", "from": lo, "to": hi, "den": d, "labels": "all"}
+TFP = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
+
+L["wedo"][1] = dict(prompt="True or false? Circle one.", svg=xeq([M(6, 7, 9), "&lt;", M(6, 2, 9)], fs=50), work=TFP,
+                    a="False. The wholes are the same (6). 7/9 is greater than 2/9, so 6 7/9 > 6 2/9.")
+L["youdo"][3] = dict(stars=2, prompt="Circle all the numbers greater than 3 2/4.",
+                     work=choices(["3 3/4", "2 3/4", "4 1/4", "3 1/4"]), a="3 3/4 and 4 1/4")
+
+WARM4 = [
+    wcalc("7 × 6 =", "42", "Multiplication facts", "fluency"),
+    Wm(wq("Write the time.", SV.clock(4, 45, r=70), "{B}"), "4:45", "Write the time: the hour hand is near 5, the minute hand on 9.", "Time", "last term"),
+    Wm(wq("Count the money.", coins_svg([100, 25, 25], grade="Grade 3"), "QR {B}"), "QR 1.50",
+       "Count the money: QR 1 note, 0.25, 0.25. QR ___", "Money", "last month"),
+    wcalc("2,456 + 1,378 =", "3,834", "Addition (4-digit)", "last week"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we compare 3 eighths and 5 eighths.", tools=[{"k": "fractionlines", "dens": [8], "marks": ["3/8", "5/8"]}],
+             steps=["The parts are the same size: eighths.", "3 eighths is fewer parts than 5 eighths.", "Write &lt;."],
+             point="Same denominator means same-size parts, so more parts is more: 3 eighths &lt; 5 eighths."),
+        dict(intro="In this problem we read &lt; and &gt;.", tools=[{"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [4, 7]}],
+             steps=["Which is greater: 7 or 4?", "The open side faces 7.", "Write &gt;. Say “7 is greater than 4.”"],
+             point="7 is further along the number line than 4, so 7 is greater."),
+        dict(intro="In this problem we read a mixed number from bars.", tools=[MX(2, 1, 4)],
+             steps=["Count the full bars: 2 wholes.", "Count the shaded parts in the last bar: 1 quarter.", "Write 2 1/4."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we compare 2 1/3 and 1 2/3.", tools=[FL(["2 1/3", "1 2/3"], 3), MX(2, 1, 3)],
+             point="A fraction part is always less than 1 whole, so 2 wholes and a bit is more than 1 whole and a bit: the wholes decide."),
+        dict(intro="In this problem the wholes are the same.", tools=[FL(["1 1/4", "1 3/4"], 4, 2)],
+             point="Same wholes: the difference is only in the last bar, so we compare the fractions. 1 quarter &lt; 3 quarters."),
+        dict(intro="In this problem we order 4 mixed numbers.", tools=[FL(["3 4/6", "5 2/6", "1 1/6", "3 3/6"], 6, 6)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we compare 3 2/5 and 2 4/5 on bars.", tools=[FL(["3 2/5", "2 4/5"], 5, 4)],
+             steps=["Count the whole bars: 3 and 2.", "3 wholes is more.", "Write &gt;."],
+             point="2 4/5 is less than 3: it needs 1 more fifth to reach 3. So any 3 and a bit is greater."),
+        dict(intro="In this problem we decide if a sentence is true or false.", tools=[FL(["6 7/9", "6 2/9"], 9, 7)],
+             point="True or false: compare first, then check the sign. Same wholes (6), so 7 ninths &gt; 2 ninths: the sentence is false.",
+             steps=["Wholes: 6 and 6, the same.", "Compare 7 ninths and 2 ninths: 7 ninths is greater.", "The sentence says less than: circle False."],
+             say="“Read it: 6 and 7 ninths is less than 6 and 2 ninths. Is that true?”", student="“It is false. 6 7/9 is greater.”",
+             ell="Pre-teach “true” (right) and “false” (wrong) with thumbs up and down.", tier2="Cover the 6s. Compare only the fractions on fraction strips.",
+             watch="Circling True because the sign looks right. Response: “Work it out first. Which is greater?”"),
+        dict(intro="In this problem we mark mixed numbers on a number line.", tools=[NLd(4, 1, 3)],
+             point="On a number line the whole number tells us which part of the line; the fraction tells us how far past it. Further right is greater."),
+        dict(intro="In this problem we check what Tiny says.", tools=[FL(["3 1/10", "2 9/10"], 10, 4)],
+             steps=["Find the wholes: 3 and 2.", "3 wholes is more than 2 and 9 tenths.", "Circle Disagree. Write why."],
+             point="2 9/10 is 1 tenth less than 3, so it is still less than 3 1/10."),
+    ],
+    "youdo": [
+        dict(intro="In this problem we read the bars and compare.", tools=[MX(3, 1, 2), FL(["3 1/2", "2 1/2"], 2, 4)]),
+        dict(intro="In this problem the wholes are the same.", tools=[FL(["1 4/5", "1 2/5"], 5, 2)]),
+        dict(intro="In this problem the wholes are different.", tools=[NLd(4, 5, 8)],
+             point="Different wholes: the greater whole wins, even when the other fraction looks big (8 ninths is still less than 1 whole)."),
+        dict(intro="In this problem we circle every number greater than 3 2/4.", tools=[FL(["3 2/4", "3 3/4", "2 3/4", "4 1/4", "3 1/4"], 4, 5)],
+             point="Circle all that apply: test each number. Compare the wholes first, then the quarters.",
+             steps="1. Look at each number. 2. Wholes: is it 3, more or less? 3. 4 wholes: greater. 2 wholes: less. 4. 3 wholes: compare the quarters with 2 quarters. 5. Circle 3 3/4 and 4 1/4.",
+             tell="“There may be more than one answer. Check every number.”",
+             ell="Frame: “___ is greater than 3 2/4 because ___.”", tier2="Mark 3 2/4 on a number line in quarters; circle the numbers to its right.",
+             watch="Circling only one, or circling 3 1/4. Response: “Check each number. 1 quarter or 2 quarters: which is more?”"),
+        dict(intro="In this problem we order from smallest to greatest.", tools=[FL(["2 4/5", "7 1/5", "4/5", "2 1/5"], 5, 7)]),
+        dict(intro="In this problem we order from greatest to smallest.", tools=[FL(["3 5/8", "1 7/8", "3 1/8", "2 3/8"], 8, 4)]),
+        dict(intro="In this problem we decide who is right and explain why.", tools=[FL(["3 2/5", "1 4/5"], 5, 4)]),
+        dict(intro="In this problem we find a number between two mixed numbers.", tools=[NLd(5, 2, 5)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we compare two pairs.", tools=[FL(["2 3/5", "2 4/5"], 5)],
+             steps=["Compare the wholes.", "If they are the same, compare the fractions.", "Write &lt; or &gt;."]),
+        dict(intro="In this problem we order 3 mixed numbers.", tools=[FL(["1 3/4", "2 1/4", "1 1/4"], 4)],
+             steps=["Find the smallest whole.", "Same wholes: compare the quarters.", "Write in order."]),
+    ],
+}, WARM4, "In this lesson we will compare and order mixed numbers. We look at the whole numbers first.",
+   "Multiplication chart for 7 × 6; a clock to move; QR coins and a note; the column grid for 2,456 + 1,378.",
+   learn=dict(intro="In this part we learn 3 words: whole number, mixed number, compare.",
+              point="The fraction in a mixed number is always less than 1 whole, so the whole numbers decide first. Only when the wholes are the same do the fractions decide."))
+yfinish(L)

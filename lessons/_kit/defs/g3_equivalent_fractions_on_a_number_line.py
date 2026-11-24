@@ -2,7 +2,12 @@
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 9 teaching slides, worksheet, TA pre-teach, answers, true or false
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: double number lines of the SAME length with
 the whole numbers lined up, red frames around the points that match, and write-in fraction rows."""
-from lessons import SBOX, BOX, choices, _gd
+import re
+from lessons import SBOX, BOX, choices, _gd as _gd_old  # noqa: F401
+from defs._yb18 import nc, gd as _gd, upgrade, Wm, wq, calc as wcalc
+from defs._yb24 import finish as yfinish
+from lessons import coins_svg
+import svg as SV
 from defs._w09_g3g4 import M, nl, dnl, xeq, row, col
 
 E = lambda *items, fs=36: xeq(list(items), fs=fs)
@@ -29,9 +34,9 @@ L = dict(
              high=dict(q=f'4 quarters.<p class="big">$ {SBOX}</p>', a="$1", slide="4 quarters = $___")),
     ],
     prereq=[
-        dict(q=f'Count in fifths. {nl(5, 0, 1, w=300, fs=22, marks={1: (1, 5), 3: (3, 5)}, boxes={2, 4})}', a="2/5 and 4/5", slide="Complete the number line in fifths."),
+        dict(q=f'Count in fifths. {nl(5, 0, 1, w=220, fs=24, marks={1: (1, 5), 3: (3, 5)}, boxes={2, 4})}', a="2/5 and 4/5", slide="Complete the number line in fifths."),
         dict(q=f'Equivalent means…{choices(["the same value", "the same numbers"])}', a="the same value", slide="What does equivalent mean?"),
-        dict(q=f'Count in quarters. {nl(4, 1, 2, w=300, fs=22, marks={2: M(1, 2, 4)}, boxes={1, 3})}', a="1 1/4 and 1 3/4", slide="Complete the number line from 1 to 2 in quarters."),
+        dict(q=f'Count in quarters. {nl(4, 1, 2, w=220, fs=22, marks={2: M(1, 2, 4)}, boxes={1, 3})}', a="1 1/4 and 1 3/4", slide="Complete the number line from 1 to 2 in quarters."),
     ],
     intro=dict(
         vocab=[("equivalent", "the same value"), ("equal divisions", "equal parts between the whole numbers"), ("line up", "the same point, straight down")],
@@ -40,24 +45,24 @@ L = dict(
         stem="___ and ___ are at the same point, so ___ is equivalent to ___.",
     ),
     ido=[
-        dict(prompt="Find the fractions at the same point.", svg=P(dnl(3, 12, 0, 1, bot="improper", ring=[1, 2], w=560, fs=26), row(E((2, 3), "=", (None, 12)), E((4, 12), "=", (None, 3)), gap=40)),
+        dict(prompt="Find the fractions at the same point.", svg=nc(dnl(3, 12, 0, 1, bot="improper", ring=[1, 2], w=480, fs=26)),
              a="2/3 = 8/12 and 4/12 = 1/3",
              notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (Yes.) Put a ruler straight down from 2/3. SAY: '2/3 and 8/12 are at the same point, so 2/3 is equivalent to 8/12.' Then go straight up from 4/12: 1/3."),
-        dict(prompt="Use the double number line.", svg=P(dnl(4, 8, 1, 3, ring=[2, 7], w=500, fs=30, only_top={2, 7}, only_bot=set()), row(E(M(1, 2, 4), "=", MB(1, 8)), E(M(2, 3, 4), "=", MB(2, 8)), gap=50)),
+        dict(prompt="Use the double number line.", svg=nc(dnl(4, 8, 1, 3, ring=[2, 7], w=480, fs=30, only_top={2, 7}, only_bot=set())),
              a="1 2/4 = 1 4/8 and 2 3/4 = 2 6/8",
              notes="SAY: 'Now the lines go from 1 to 3. Line up 1, 2 and 3 first.' Follow the red frame down from 1 2/4: 1 4/8. 'Same point, same value.'"),
-        dict(wide=True, prompt="How many equal divisions? Complete.", svg=P(dnl(4, 12, 1, 3, bot="wholes", ring=[3], w=500, fs=30, only_top={3}), E(M(1, 3, 4), "=", MB(1, 12))),
+        dict(wide=True, prompt="How many equal divisions? Complete.", svg=nc(dnl(4, 12, 1, 3, bot="wholes", ring=[3], w=480, fs=30, only_top={3})),
              work=f'<p class="frame">There are {BOX} equal divisions between the whole numbers, so it counts in {BOX}.</p>', a="12 divisions: twelfths. 1 3/4 = 1 9/12",
              notes="THINK ALOUD: 'The bottom line has no labels. Count the jumps from 1 to 2: 12. So it counts in twelfths.' Count down the red frame: 1 9/12."),
     ],
     wedo=[
-        dict(prompt="Complete the equivalent fractions.", svg=P(dnl(5, 10, 0, 1, bot="improper", top="improper", ring=[1, 3], w=540, fs=26, only_bot=set(range(0, 11, 2))), row(E((1, 5), "=", (None, 10)), E((3, 5), "=", (None, 10)), gap=40)),
+        dict(prompt="Complete the equivalent fractions.", svg=nc(dnl(5, 10, 0, 1, bot="improper", top="improper", ring=[1, 3], w=480, fs=26, only_bot=set(range(0, 11, 2)))),
              a="1/5 = 2/10 and 3/5 = 6/10",
              notes="Partner A runs a finger down from the top mark; partner B reads the bottom. Both say: '1/5 and 2/10 are at the same point.'"),
-        dict(prompt="Complete the equivalent fractions.", svg=P(dnl(9, 3, 1, 2, top="mixed", bot="wholes", ring=[3, 6], w=520, fs=26, only_top={3, 6}), row(E(M(1, 3, 9), "=", MB(1, 3)), E(M(1, 6, 9), "=", MB(1, 3)), gap=40)),
+        dict(prompt="Complete the equivalent fractions.", svg=nc(dnl(9, 3, 1, 2, top="mixed", bot="wholes", ring=[3, 6], w=380, fs=26, only_top={3, 6})),
              a="1 3/9 = 1 1/3 and 1 6/9 = 1 2/3",
              notes="ASK: 'This time the bottom has fewer parts. Which ninth lines up with the first third?' (3/9.) 'Bigger parts, fewer of them.'"),
-        dict(prompt="Complete the equivalent improper fractions.", svg=P(dnl(4, 8, 1, 2, top="improper", bot="improper", ring=[1, 2], w=500, fs=28), row(E((5, 4), "=", (None, 8)), E((6, 4), "=", (None, 8)), gap=50)),
+        dict(prompt="Complete the equivalent improper fractions.", svg=nc(dnl(4, 8, 1, 2, top="improper", bot="improper", ring=[1, 2], w=380, fs=28)),
              a="5/4 = 10/8 and 6/4 = 12/8",
              notes="SAY: 'Improper fractions work the same way.' Follow the frame down from 5/4: 10/8. Then 6/4: 12/8."),
         dict(prompt="Tiny says, “2/3 is equivalent to 3/4 because they line up.” Is Tiny right?", svg=col(nl(3, 0, 1, w=480, fs=26, label_all=True), nl(4, 0, 1, w=320, fs=26, label_all=True), gap=0),
@@ -65,25 +70,25 @@ L = dict(
              notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (No.) SAY: 'Line up 0 and 1 first. Only then do marks at the same point show equivalent fractions.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the equivalent fractions.", svg=P(dnl(3, 6, 0, 1, top="improper", bot="improper", ring=[1, 2], w=440, fs=30), row(E((1, 3), "=", (None, 6)), E((2, 3), "=", (None, 6)), gap=30)),
+        dict(stars=1, prompt="Complete the equivalent fractions.", svg=nc(dnl(3, 6, 0, 1, top="improper", bot="improper", ring=[1, 2], w=380, fs=30)),
              a="1/3 = 2/6 and 2/3 = 4/6"),
-        dict(stars=1, prompt="Complete the equivalent fractions.", svg=P(dnl(4, 8, 0, 1, top="improper", bot="improper", w=460, fs=28), row(E((1, 4), "=", (None, 8)), E((3, 4), "=", (None, 8)), gap=30)),
+        dict(stars=1, prompt="Complete the equivalent fractions.", svg=nc(dnl(4, 8, 0, 1, top="improper", bot="improper", w=380, fs=28)),
              a="1/4 = 2/8 and 3/4 = 6/8"),
-        dict(stars=1, prompt="Complete the equivalent fractions.", svg=P(dnl(5, 10, 0, 1, top="improper", bot="improper", w=500, fs=26), row(E((4, 5), "=", (None, 10)), E((None, 5), "=", (4, 10)), gap=30)),
+        dict(stars=1, prompt="Complete the equivalent fractions.", svg=nc(dnl(5, 10, 0, 1, top="improper", bot="improper", w=480, fs=26)),
              a="4/5 = 8/10 and 2/5 = 4/10"),
-        dict(stars=2, prompt="Complete the equivalent fractions.", svg=P(dnl(6, 3, 1, 2, w=460, fs=26, only_top={2, 4}), row(E(M(1, 4, 6), "=", MB(1, 3)), E(M(1, 2, 6), "=", MB(1, 3)), gap=30)),
+        dict(stars=2, prompt="Complete the equivalent fractions.", svg=nc(dnl(6, 3, 1, 2, w=380, fs=26, only_top={2, 4})),
              a="1 4/6 = 1 2/3 and 1 2/6 = 1 1/3"),
-        dict(stars=2, prompt="Count the equal divisions. Complete.", svg=P(dnl(2, 4, 0, 3, top="mixed", bot="wholes", w=500, fs=28), row(E(M(1, 1, 2), "=", MB(1, 4)), E(M(2, 2, 4), "=", MB(2, 2)), gap=50)),
+        dict(stars=2, prompt="Count the equal divisions. Complete.", svg=nc(dnl(2, 4, 0, 3, top="mixed", bot="wholes", w=480, fs=28)),
              a="1 1/2 = 1 2/4 and 2 2/4 = 2 1/2"),
-        dict(stars=2, prompt="Complete the equivalent fractions.", svg=P(dnl(3, 6, 3, 6, top="mixed", bot="mixed", w=500, fs=26, only_top={4}, only_bot={16}), row(E(M(4, 1, 3), "=", MB(4, 6)), E(M(5, 4, 6), "=", MB(5, 3)), gap=50)),
+        dict(stars=2, prompt="Complete the equivalent fractions.", svg=nc(dnl(3, 6, 3, 6, top="mixed", bot="mixed", w=480, fs=26, only_top={4}, only_bot={16})),
              a="4 1/3 = 4 2/6 and 5 4/6 = 5 2/3"),
-        dict(stars=3, prompt="Complete the equivalent improper fractions.", svg=P(dnl(3, 9, 1, 2, top="improper", bot="wholes", w=460, fs=28), row(E((4, 3), "=", (None, 9)), E((None, 3), "=", (15, 9)), gap=30)),
+        dict(stars=3, prompt="Complete the equivalent improper fractions.", svg=nc(dnl(3, 9, 1, 2, top="improper", bot="wholes", w=380, fs=28)),
              a="4/3 = 12/9 and 5/3 = 15/9"),
         dict(stars=3, prompt="Split each quarter into 2 equal parts. Complete.", svg=P(nl(4, 4, 5, w=480, fs=26, write=True), E(M(4, 3, 4), "=", MB(4, 8))),
              a="Each quarter splits into 2 eighths. 4 3/4 = 4 6/8"),
     ],
     exit=[
-        dict(wide=True, work="", prompt="Complete. 1/3 = ___/12", svg=P(dnl(3, 12, 0, 1, top="improper", bot="improper", w=560, fs=26), E((1, 3), "=", (None, 12))),
+        dict(wide=True, work="", prompt="Find the fraction equal to 1/3. Complete.", svg=nc(dnl(3, 12, 0, 1, top="improper", bot="improper", w=480, fs=26)),
              a="1/3 = 4/12"),
         dict(wide=True, work=choices(["Yes", "No"]) + f'<p class="frame">because {BOX}</p>', prompt="Is 3 1/3 equivalent to 6 2/6? How do you know?", svg=E(M(3, 1, 3), "and", M(6, 2, 6), fs=40),
              a="No. 3 1/3 is near 3 and 6 2/6 is near 6: different points. (3 1/3 = 3 2/6.)"),
@@ -208,3 +213,104 @@ for p, g in zip(L["exit"], [
         tier2="Allow a 0 to 7 number line.", watch="Saying yes because 1/3 = 2/6. Response: “Look at the wholes: 3 and 6.”",
         reveals="Uses wholes and position, not just the fraction."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb27 (25 Nov): spaced 4-box warm-up (Qatari money), student line, intro / steps / tools on every
+# problem, the WHY (same point = same distance from 0 = same value), the CCSS test item NF Q7 in We Do (two number
+# lines, quarters above eighths: "Which fraction is equal to 1/4?", 4-option choice). No slash fractions in teacher
+# wording (yfinish). ----------
+FL = lambda dens, marks, to=1: {"k": "fractionlines", "dens": dens, "to": to, "marks": marks}
+
+L["wedo"][2] = dict(prompt="Use the number lines. Which fraction is equal to 1/4? Circle it.",
+                    svg=dnl(4, 8, 0, 1, top="improper", bot="wholes", w=520, fs=28),
+                    work=choices(["1/8", "2/8", "3/8", "4/8"]), a="2/8")
+L["youdo"][1].update(svg=nc(dnl(4, 8, 0, 1, top="improper", bot="improper", w=380, fs=28)),
+                     a="2/4 = 4/8 and 3/4 = 6/8")
+
+# the equations as large frame lines under the picture (stacked fractions, box over the printed denominator), so the
+# number lines fill the cell and the numbers students write are big (yb27)
+def EQ(*lines):
+    sf = lambda d: f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{d}</span></span>'
+    return "".join(f'<p class="frame">{re.sub(r"[{]N[}]/(\d+)", lambda m: sf(m.group(1)), t)}</p>' for t in lines)
+
+
+for sec, i, lines in [("ido", 0, ["2/3 = {N}/12", "4/12 = {N}/3"]), ("ido", 1, ["1 2/4 = 1 {N}/8", "2 3/4 = 2 {N}/8"]),
+                      ("ido", 2, ["1 3/4 = 1 {N}/12"]), ("wedo", 0, ["1/5 = {N}/10", "3/5 = {N}/10"]),
+                      ("wedo", 1, ["1 3/9 = 1 {N}/3", "1 6/9 = 1 {N}/3"]), ("youdo", 0, ["1/3 = {N}/6", "2/3 = {N}/6"]),
+                      ("youdo", 1, ["2/4 = {N}/8", "3/4 = {N}/8"]), ("youdo", 2, ["4/5 = {N}/10", "{N}/5 = 4/10"]),
+                      ("youdo", 3, ["1 4/6 = 1 {N}/3", "1 2/6 = 1 {N}/3"]), ("youdo", 4, ["1 1/2 = 1 {N}/4", "2 2/4 = 2 {N}/2"]),
+                      ("youdo", 5, ["4 1/3 = 4 {N}/6", "5 4/6 = 5 {N}/3"]), ("youdo", 6, ["4/3 = {N}/9", "{N}/3 = 15/9"]),
+                      ("youdo", 7, ["4 3/4 = 4 {N}/8"]), ("exit", 0, ["1/3 = {N}/12"])]:
+    p = L[sec][i]
+    if sec == "youdo" and i == 7: p["svg"] = nl(4, 4, 5, w=480, fs=26, write=True)
+    p["work"] = EQ(*lines) + (p.get("work") or "")
+
+WARM4 = [
+    wcalc("9 × 3 =", "27", "Multiplication facts", "fluency"),
+    Wm(wq("Count the money.", coins_svg([100, 50, 10], grade="Grade 3"), "QR {B}"), "QR 1.60",
+       "Count the money: QR 1 note, 0.50, 0.10. QR ___", "Money", "last term"),
+    Wm(wq("Round 3,462 to the nearest 1,000.", None, "{B}"), "3,000", "Round 3,462 to the nearest 1,000.", "Rounding", "last month"),
+    wcalc("3,648 + 2,475 =", "6,123", "Addition (4-digit)", "last week"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we count in fifths on a number line.", tools=[{"k": "numberline", "from": 0, "to": 1, "den": 5, "labels": "all"}],
+             steps=["Count the jumps from 0 to 1: 5.", "Say 1 fifth, 2 fifths, 3 fifths, 4 fifths.", "Write 2/5 and 4/5 in the boxes."],
+             point="Each jump is 1 fifth because 5 equal jumps make 1 whole."),
+        dict(intro="In this problem we say what equivalent means.", tools=[{"k": "balance"}],
+             steps=["Read both choices.", "Equivalent: the same value, like 3 + 3 and 5 + 1.", "Circle “the same value”."]),
+        dict(intro="In this problem we count in quarters from 1 to 2.", tools=[{"k": "numberline", "from": 1, "to": 2, "den": 4, "labels": "all"}],
+             steps=["Start at 1.", "Count on in quarters: 1 1/4, 1 2/4, 1 3/4.", "Write the missing ones."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we find fractions at the same point.", tools=[FL([3, 12], ["2/3", "4/12"])],
+             steps=["Check: same length, 0 and 1 lined up.", "Go straight down from 2/3: 8/12.", "Go straight up from 4/12: 1/3."],
+             point="Equivalent fractions are the same distance from 0, so they sit at the same point. 1 third is cut into 4 twelfths, so 2 thirds is 8 twelfths."),
+        dict(intro="In this problem the lines go from 1 to 3.", tools=[FL([4, 8], ["1 2/4", "2 3/4"], 3)],
+             point="Each quarter is cut into 2 eighths, so the number of parts doubles but the point stays the same."),
+        dict(intro="In this problem we count the equal divisions first.", tools=[FL([4, 12], ["1 3/4"], 3)],
+             point="We must know the unit before we can name a point: 12 equal divisions between whole numbers means twelfths."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we match fifths and tenths.", tools=[FL([5, 10], ["1/5", "3/5"])],
+             steps=["Put a ruler down from 1/5.", "Read the tenth: 2/10.", "Do the same for 3/5: 6/10."],
+             point="Each fifth is 2 tenths, so the tenths count is double: same point, same value."),
+        dict(intro="In this problem the bottom line has bigger parts.", tools=[FL([9, 3], ["1 3/9", "1 6/9"], 2)],
+             steps=["Find 1 3/9 on top.", "Go straight down: 1 1/3.", "Find 1 6/9: down to 1 2/3."],
+             point="3 ninths fill 1 third, so fewer, bigger parts can name the same point."),
+        dict(intro="In this problem we answer a test question: which fraction is equal to 1/4?", tools=[FL([4, 8], [{"at": "1/4", "show": "?"}])],
+             point="Equal fractions are at the same point. 1/4 lines up with 2/8 because each quarter is cut into 2 eighths.",
+             steps=["Find 1/4 on the top line.", "Go straight down to the bottom line.", "Count the eighths from 0: 1, 2. It is 2/8.", "Circle 2/8."],
+             say="“Where is 1 quarter? Go straight down. How many eighths from 0?”", student="“1/4 is equal to 2/8 because they are at the same point.”",
+             ell="Frame: “___ is equal to ___ because they are at the same point.” Point to “equal”.",
+             tier2="Lay a ruler straight down from 1/4. Count the eighth jumps with a finger.",
+             watch="Circling 1/8 (same numerator). Response: “Is 1/8 at the same point as 1/4? Use the ruler.”"),
+        dict(intro="In this problem we check what Tiny says.", tools=[FL([3, 4], ["2/3", "3/4"])],
+             steps=["Are the lines the same length? No.", "0 and 1 are not lined up.", "Circle No.", "2/3 and 3/4 are not equal."],
+             point="We can only compare points when 0 and 1 line up: the whole must be the same size."),
+    ],
+    "youdo": [
+        dict(intro="In this problem we match thirds and sixths.", tools=[FL([3, 6], ["1/3", "2/3"])]),
+        dict(intro="In this problem we match quarters and eighths.", tools=[FL([4, 8], ["2/4", "3/4"])],
+             steps="1. Find 2/4. 2. Lay the ruler straight down. 3. Read the eighth. 4. Repeat for 3/4.",
+             ell="Frame: “2/4 is equivalent to ___.”"),
+        dict(intro="In this problem we go down and up.", tools=[FL([5, 10], ["4/5", "4/10"])]),
+        dict(intro="In this problem we match sixths and thirds.", tools=[FL([6, 3], ["1 4/6", "1 2/6"], 2)]),
+        dict(intro="In this problem we count the divisions first.", tools=[FL([2, 4], ["1 1/2", "2 2/4"], 3)]),
+        dict(intro="In this problem the lines go from 3 to 6.", tools=[{"k": "numberline", "from": 3, "to": 6, "den": 6, "labels": "all"}]),
+        dict(intro="In this problem we match improper fractions.", tools=[FL([3, 9], ["4/3", "15/9"], 2)],
+             point="1 whole is 3 thirds and 9 ninths at the same point; each third is 3 ninths, so 4 thirds is 12 ninths."),
+        dict(intro="In this problem we split each quarter into 2.", tools=[{"k": "numberline", "from": 4, "to": 5, "den": 8, "labels": "all"}],
+             point="Splitting every quarter into 2 equal parts makes eighths. The point does not move, only its name: 4 3/4 = 4 6/8."),
+    ],
+    "exit": [
+        dict(intro="In this problem we find a fraction equal to 1/3.", tools=[FL([3, 12], ["1/3"])],
+             steps=["Find 1/3 on top.", "Go straight down.", "Read the twelfth: 4/12."]),
+        dict(intro="In this problem we decide and explain.", tools=[{"k": "numberline", "from": 0, "to": 7, "labels": "all", "marks": [3, 6]}],
+             steps=["3 1/3 is just after 3.", "6 2/6 is just after 6.", "Different points: circle No. Write why."]),
+    ],
+}, WARM4, "In this lesson we will find equivalent fractions on two number lines. Fractions at the same point are equal.",
+   "Multiplication chart for 9 × 3; QR coins and a note; a 0 to 10,000 number line for rounding; the column grid for 3,648 + 2,475.",
+   learn=dict(intro="In this part we learn 3 words: equivalent, equal divisions, line up.",
+              point="A point on a number line shows how far a number is from 0. Two fractions at the same point are the same distance, so they have the same value, even with different numbers of parts."))
+yfinish(L)

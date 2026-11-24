@@ -4,7 +4,11 @@ true or false and its Guide D teaching guide (Curriculum Hub). Pictures are redr
 length cut into equal parts (count the parts in the wholes, then add the extra parts), a number line in quarters
 with whole numbers above and improper fractions below, and the stem sentence written out step by step.
 Pitched at the Year 4 step: bar models first, then the stem, then 'multiply the wholes by the denominator'."""
-from lessons import SBOX, BOX, choices, yes_no, lines, _gd
+from lessons import SBOX, BOX, choices, yes_no, lines, _gd as _gd_old  # noqa: F401
+from defs._yb18 import gd as _gd, upgrade, Wm, wq, calc as wcalc
+from defs._yb24 import finish as yfinish
+from lessons import coins_svg
+import svg as SV
 from defs._w09_g3g4 import M, nl, xeq, bubble, strack, row, col, R, C1, C2, C3
 from defs._g4_fractions_b import fbars
 
@@ -51,8 +55,8 @@ L = dict(
         dict(q=f'Circle the mixed number.{choices(["7/4", "1 3/4"])}', a="1 3/4", slide="Which is the mixed number: 7/4 or 1 3/4?"),
     ],
     intro=dict(
-        vocab=[("mixed number", "a whole number and a fraction, like 1 1/4"),
-               ("improper fraction", "the top is the same as or greater than the bottom, like 5/4"),
+        vocab=[("mixed number", "a whole number and a fraction"),
+               ("improper fraction", "the top is the same as or greater than the bottom"),
                ("convert", "write the same amount a different way")],
         svg=col(B([R(4, 5, nb=2, lab=None)], unit=150, h=50), xeq([M(1, 1, 4), "=", (4, 4), "+", (1, 4), "=", (5, 4)], fs=34), gap=8),
         rule="Count the parts in all the wholes. Then add the extra parts. The denominator stays the same.",
@@ -80,11 +84,11 @@ L = dict(
              a="1 3/4 = 7/4",
              notes="Point to 1 on top and 4/4 below: 'Same point.' Count on 3 quarters from 4/4: 5/4, 6/4, 7/4. 'Land on the mark.' 1 3/4 = 7/4."),
         dict(prompt="Convert 2 1/3. Teddy says 3/3. Alex says 6/3. Who is right?",
-             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=26), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=26), gap=30),
+             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=34), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=34), gap=24),
                      B([R(3, 7, nb=3, lab=None)], unit=100, h=44), gap=10),
              work=choices(["Teddy", "Alex", "Neither"]) + f'<p class="frame">2 1/3 = {BOX}</p>',
              a="Neither. 2 wholes = 6 thirds, add 1 more third: 7/3.",
-             notes="ASK: 'What did Teddy do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Alex do?' (2 × 3 = 6.) 'He found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
+             notes="ASK: 'What did Teddy do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Alex do?' (2 × 3 = 6.) 'Alex found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
         dict(prompt="True or false? The missing numerator is 16 every time.",
              svg=row(xeq([M(2, 4, 6), "=", (None, 6)], fs=28), xeq([M(5, 1, 3), "=", (None, 3)], fs=28), xeq([M(3, 1, 5), "=", (None, 5)], fs=28), gap=30),
              work=choices(["True", "False"]), a="True. 16/6, 16/3 and 16/5.",
@@ -118,7 +122,7 @@ L = dict(
         dict(wide=True, work="", prompt="Convert 2 3/5 to an improper fraction. Count the parts in the wholes, then add.",
              svg=row(B([R(5, 13, nb=3, lab=None)], unit=120, h=50), CV(2, 3, 5), gap=30),
              a="10/5 + 3/5 = 13/5"),
-        dict(wide=True, work="", prompt="Teddy says 3 1/4 = 5/4. Is he right? Write the correct improper fraction.",
+        dict(wide=True, work="", prompt="Teddy says 3 1/4 = 5/4. Is Teddy right? Write the correct improper fraction.",
              svg=row(bubble("Teddy", [M(3, 1, 4), "=", (5, 4)], fs=30), CV(3, 1, 4), gap=40),
              a="No. 3 wholes = 12 quarters, + 1 = 13/4"),
     ],
@@ -260,3 +264,106 @@ for p, g in zip(L["exit"], [
         tier2="Read the yes or no question aloud. Times table square allowed.",
         watch="Writing 12/4 (forgot the 1). Note it: “You found the wholes, now add the extra part.”"),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb27 (25 Nov): spaced 4-box warm-up, student line, intro / steps / tools on every problem,
+# the WHY (each whole is d parts, so wholes × d parts, then the extra parts), test formats (4-option choice, true or
+# false, who is right), the two-step "convert both, then find between" problem gets a working grid (work=True).
+# Teacher wording has no slash fractions (yfinish). ----------
+MX = lambda w, n, d: {"k": "mixedfrac", "whole": w, "num": n, "den": d, "show": "mixed"}
+FB = lambda d, shaded: {"k": "fractionbar", "den": d, "shaded": shaded}
+NL4 = {"k": "numberline", "from": 0, "to": 4, "den": 4, "labels": "all"}
+
+L["youdo"][5] = dict(stars=2, prompt="Circle the improper fraction equal to 5 2/3.",
+                     work=choices(["7/3", "10/3", "17/3", "15/3"]), a="17/3")
+L["youdo"][7]["work"] = True
+L["youdo"][7]["multistep"] = True
+L["youdo"][7]["prompt"] = ("1. Convert 3 5/7 and 5 2/7. 2. Write an improper fraction between them."
+                           f'<p class="frame">{BOX} sevenths</p>')
+L["youdo"][7].pop("svg", None)
+
+# pictures with no write-in cells + the conversion as a large frame line (the sheet then sizes the bars by the cell,
+# so two problems can share a row; the answer box is stacked: a box over the printed denominator)
+from defs._yb18 import nc
+FQ = lambda w, n, d: f'<p class="frame">{w} {n}/{d} = <span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{d}</span></span></p>'
+BB = lambda d, tot, nb, unit=60, h=50: nc(B([R(d, tot, nb=nb, lab=None)], unit=unit, h=h))
+L["prereq"][1].update(q=f'Count in 3s.<p class="big">9, 12, {SBOX}</p>', a="15", slide="Count in 3s: 9, 12, ___")
+L["ido"][0].update(svg=BB(3, 5, 2, 90), work=FQ(1, 2, 3))
+L["ido"][2].update(svg=BB(5, 19, 4, 64), work=FQ(3, 4, 5))
+L["wedo"][0].update(prompt="Convert 2 3/6. Say the stem.", svg=BB(6, 15, 3, 72), work=FQ(2, 3, 6))
+L["wedo"][1].update(work=FQ(1, 3, 4))
+L["youdo"][2].update(prompt="Convert 2 1/4. Say the stem.", svg=BB(4, 9, 3, 70), work=FQ(2, 1, 4))
+L["youdo"][3].update(work=FQ(2, 2, 4) + FQ(3, 3, 4))
+L["exit"][0].update(svg=BB(5, 13, 3, 80), work=FQ(2, 3, 5))
+
+FB_ = lambda n, d: f'<span class="sfrac fbox"><span class="fn">{n}</span><span class="fd">{d}</span></span>'
+L["prereq"][0]["q"] = f'How many fifths in 1 whole? {nc(B([R(5, 5, lab=None)], unit=120, h=40))}<p class="big">{SBOX}</p>'
+L["ido"][1].update(prompt="Write 2 and 3 as quarters.", svg=nc(B([R(4, 8, nb=2, fill=C2, lab=None), R(4, 12, nb=3, fill=C3, lab=None)], unit=80, h=46)),
+                   work=f'<p class="frame">2 = {FB_(BOX, 4)} &nbsp; 3 = {FB_(BOX, 4)}</p>', a="2 = 8/4, 3 = 12/4")
+L["youdo"][0].update(svg=nc(B([R(3, 8, nb=3, lab=None)], unit=90, h=50)), work=f'<p class="frame">{BOX} {FB_(BOX, 3)} = {FB_(BOX, 3)}</p>')
+L["youdo"][6].update(work=FQ(4, 4, 8) + FQ(5, 5, 8))
+
+WARM4 = [
+    wcalc("8 × 4 =", "32", "Multiplication facts", "fluency"),
+    Wm(wq("Complete.", None, "1 m = {B} cm"), "100", "1 m = ___ cm", "Measurement", "last term"),
+    Wm(wq("Write the number.<br>4 thousands, 0 hundreds, 6 tens, 2 ones.", None, "{B}"), "4,062",
+       "4 thousands, 0 hundreds, 6 tens, 2 ones = ___", "Place value", "last month"),
+    wcalc("5,236 − 1,415 =", "3,821", "Subtraction (4-digit)", "last week"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we count the fifths in 1 whole.", tools=[FB(5, 5)], steps=["Touch each part.", "Count: 1, 2, 3, 4, 5.", "Write 5."],
+             point="The denominator tells how many equal parts make 1 whole: 5 fifths fill 1 bar."),
+        dict(intro="In this problem we count in 3s.", tools=[{"k": "numberline", "from": 0, "to": 15, "labels": "all", "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"]]}],
+             steps=["Say 3, 6, 9, 12.", "Add 3 more to 12.", "Write 15."], point="Counting in 3s is how we count thirds in many wholes: 1 whole is 3 thirds, 2 wholes is 6 thirds."),
+        dict(intro="In this problem we find the mixed number.", tools=[MX(1, 3, 4)], steps=["Look for a whole number in front.", "1 3/4 has a whole number.", "Circle 1 3/4."]),
+    ],
+    "ido": [
+        dict(intro="In this problem one bar has two names.", tools=[MX(1, 2, 3)],
+             point="Converting does not change the amount: the same shaded parts are 1 whole and 2 thirds, or 5 thirds."),
+        dict(intro="In this problem we write whole numbers as quarters.", tools=[FB(4, 12), NL4],
+             point="Each whole is 4 quarters, so 2 wholes is 2 groups of 4 = 8 quarters. That is why we can multiply the whole number by the denominator."),
+        dict(intro="In this problem we convert 3 4/5 with the stem.", tools=[MX(3, 4, 5), {"k": "multchart"}],
+             point="3 wholes are 3 groups of 5 fifths = 15 fifths. Then add the 4 extra fifths: 19 fifths. The denominator stays 5 because the parts are still fifths."),
+    ],
+    "wedo": [
+        dict(intro="In this problem we convert 2 3/6 with the stem.", tools=[MX(2, 3, 6)],
+             steps=["Each whole is 6 sixths.", "2 wholes: 6, 12 sixths.", "Add 3 more: 12 + 3 = 15.", "Write 15/6."]),
+        dict(intro="In this problem we use the number line.", tools=[NL4],
+             steps=["Find 1 on top. Below it is 4/4.", "Count on 3 quarters: 5/4, 6/4, 7/4.", "Write 7/4."],
+             point="The number line shows both names at the same point: 1 3/4 and 7 quarters are the same distance from 0."),
+        dict(intro="In this problem we check Teddy and Alex.", tools=[MX(2, 1, 3)],
+             steps=["Teddy added 2 + 1: wrong.", "Alex did 2 × 3 = 6 but did not add the 1 third.", "2 wholes = 6 thirds, add 1: 7/3.", "Circle Neither."]),
+        dict(intro="In this problem we decide if it is true or false.", tools=[MX(2, 4, 6), MX(5, 1, 3), MX(3, 1, 5)],
+             steps=["2 × 6 + 4 = 16.", "5 × 3 + 1 = 16.", "3 × 5 + 1 = 16.", "All are 16: circle True."]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we read the bars two ways.", tools=[MX(2, 2, 3)]),
+        dict(intro="In this problem we write whole numbers as fractions.", tools=[FB(4, 16), {"k": "multchart"}],
+             point="A whole number is full bars: 4 wholes of quarters is 4 × 4 = 16 quarters."),
+        dict(intro="In this problem we use the stem for 2 1/4.", tools=[MX(2, 1, 4)]),
+        dict(intro="In this problem we use the number line.", tools=[NL4]),
+        dict(intro="In this problem we multiply, then add.", tools=[MX(3, 1, 6), {"k": "multchart"}],
+             point="3 × 6 counts the sixths in 3 wholes; + 1 adds the extra sixth."),
+        dict(intro="In this problem we choose the right improper fraction.", tools=[MX(5, 2, 3)],
+             point="Work it out, then circle: 5 wholes = 15 thirds, add 2 thirds = 17 thirds.",
+             steps="1. Each whole is 3 thirds. 2. 5 wholes: 5 × 3 = 15 thirds. 3. Add 2 more: 17 thirds. 4. Circle 17/3.",
+             tell="“Work it out first. Then find it in the list. Watch out for 7/3 and 15/3.”",
+             ell="Frame: “5 wholes are ___ thirds. Add ___. That is ___ thirds.”", tier2="Draw 5 bars in thirds, or use the mixed number tool.",
+             watch="Circling 7/3 (5 + 2) or 15/3 (forgot the 2 thirds). Response: “How many thirds in 1 whole? Did you add the extra parts?”"),
+        dict(intro="In this problem we use a fact we know.", tools=[MX(4, 5, 8)]),
+        dict(intro="In this problem we convert two numbers, then find one between.", tools=[MX(3, 5, 7), MX(5, 2, 7)],
+             steps="1. 3 5/7: 3 × 7 = 21, + 5 = 26/7. 2. 5 2/7: 5 × 7 = 35, + 2 = 37/7. 3. Pick a numerator from 27 to 36 over 7. 4. Write it in the box.",
+             tell="“Two steps. Convert both on the grid first. Then choose.”"),
+    ],
+    "exit": [
+        dict(intro="In this problem we convert 2 3/5.", tools=[MX(2, 3, 5)],
+             steps=["2 wholes = 10 fifths.", "Add 3 fifths: 13 fifths.", "Write 13/5."]),
+        dict(intro="In this problem we check Teddy.", tools=[MX(3, 1, 4)],
+             steps=["3 wholes = 12 quarters.", "Add 1 quarter: 13 quarters.", "Circle No. Write 13/4."]),
+    ],
+}, WARM4, "In this lesson we will change mixed numbers into improper fractions. We count the parts in the wholes, then add the extra parts.",
+   "Multiplication chart for 8 × 4; a meter stick; a place value chart for 4,062; the column grid for 5,236 − 1,415.",
+   learn=dict(intro="In this part we learn 3 words: mixed number, improper fraction, convert.",
+              point="Each whole is made of d equal parts, so the wholes give whole × d parts; the extra parts are added on. The amount stays the same, only the name changes."))
+yfinish(L)
