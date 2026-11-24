@@ -82,7 +82,7 @@ def render(L):
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
-        t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../_kit/fonts/')
+        t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../player/fonts/')
         open(os.path.join(out, 'sheet.html'), 'w', encoding='utf-8').write(t)
         lesson['sheet'] = 'sheet.html'
     print('  sheet:', rep['pages'], 'pages', '(overflow on page ' + str(rep['overflow']) + ')' if rep['overflow'] else '')
