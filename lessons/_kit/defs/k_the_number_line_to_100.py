@@ -7,6 +7,8 @@ from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import SBOX, choices, _gd
 from defs._g2_numberline import nl
 from defs._k_w09 import tfn, trk, fr, frs, TF
+from defs._yb09 import add_intros, add_tools, labels_only
+from defs._w07_k import objs, two_groups
 
 
 def ones(a, b, miss, W=600, fs=28):
@@ -42,9 +44,9 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(170, 100, 170)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
-        dict(q=f'Count on.<div class="vis">{trk([68, 69, None, None], cell=50, h=48, fs=24)}</div>', a="70, 71", slide="68, 69, ___, ___"),
-        dict(q=f'What comes <b>after</b> 79?<p class="big">{SBOX}</p>', a="80", slide="What comes after 79?"),
-        dict(q=f'What number is missing?<div class="vis">{ones(25, 30, (28,), W=330, fs=22)}</div>', a="28", slide="25, 26, 27, ___, 29, 30"),
+        dict(q=f'68, 69, ... Circle the next number.{choices([610, 70])}', a="70", slide="68, 69, ___"),
+        dict(q=f'<b>After</b> 79 is<p class="big">{SBOX}</p>', a="80", slide="What comes after 79?"),
+        dict(q=f'What number is missing?<div class="vis">{ones(26, 29, (28,), W=280, fs=26)}</div>', a="28", slide="26, 27, ___, 29"),
     ],
     intro=dict(
         vocab=[("number line", "numbers in order on a line"), ("mark", "a small line for one number"), ("midpoint", "the middle: 50 on 0 to 100")],
@@ -84,7 +86,7 @@ L = dict(
         dict(stars=3, prompt="Match each number to an arrow.", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(28, "C"), (65, "A"), (92, "B")], W=600, fs=22),
              work=frs("28 is at {S}", "65 is at {S}", "92 is at {S}"), a="28 at C, 65 at A, 92 at B"),
         dict(stars=3, prompt="Tiny says: “59 is to the left of 50.” Is Tiny right?", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], W=440, fs=22),
-             work=PICK("Yes", "No") + fr("59 is to the <b>left · right</b> of 50."), a="No. 59 is more than 50, so it is to the right."),
+             work=PICK("Yes", "No"), a="No. 59 is more than 50, so it is to the right."),
     ],
     exit=[
         dict(wide=True, prompt="What number is at the arrow?", svg=nl(70, 80, 10, labels=[70, 80], arrows=[(75, "")], W=600, fs=26), work=fr("The arrow is at {B}."), a="75"),
@@ -101,8 +103,8 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count on in 1s from a number you know; slow down at a ten (79, 80, 81). On 0 to 100, find 50 first, then decide left or right.</div>
 <h4>Key model</h4><p>A labeled number line (and a bead string), then a 0 to 100 line with the midpoint.</p>
 <h4>Avoid</h4><p>Guessing without counting on. Treating estimates as exact.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 68, 69, 70, 71.</li><li>Cross a ten: after 79 is 80.</li><li>Read a short number line: the missing mark is 28.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number bonds to 10 (fluency), compare (last term), add more (last week), count in 10s (last month).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 68, 69, 70.</li><li>Cross a ten: after 79 is 80.</li><li>Read a short number line: the missing mark is 28.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting breaks at a ten (79, 70, 71), stay here. Run the TA pre-teach: chalk line 25 to 35, jump in 1s across 29, 30, 31.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>mark</b> = a small line for one number</li><li><b>midpoint</b> = the middle (50 on 0 to 100)</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the first number? The last number? What is it going up in?”</li><li>“Count on from a number you know.”</li><li>“Is it left or right of 50?”</li></ul>
@@ -115,19 +117,22 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: complete 1s lines, including one across a ten. Leave the estimating (★★★) until counting on is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The middle of 70 to 80 is 75. Shows: reads a mark.</li><li>39 is before the middle (left of 50). Shows: estimates with the midpoint.</li></ul>
 <h4>Show call</h4><p>“Where does 47 go on 0 to 100? How do you know?” (Just left of 50: it is a little less than 50.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The first number is ___. The last number is ___. It goes up in ___.” “___ is left / right of 50.”</p><h4>Support</h4><p>A 0 to 100 line, a bead string and a hundred square on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count the dots and counters; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point first. Help: count the empty spaces in the ten frame; find both numbers on a number track; count on from 5 with fingers; count in 10s with ten rods.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on in 1s across 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
-        watch="Writing 610. Response: “After 69 comes seventy.”"),
+    _gd(point="Count on in 1s to 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
+        watch="Circling 610. Response: “After 69 comes seventy: 70.”"),
     _gd(point="Cross a ten: 79, 80.", say="“What comes after 79?”", ell="Frame: “After 79 comes 80.”", tier2="Say 77, 78, 79, 80 slowly together.",
         watch="Saying 70. Response: “79, then a new ten: eighty.”", stuck="Gate: if this breaks, run the TA pre-teach chalk line first."),
     _gd(point="Read a short number line.", say="“Touch each mark and say the number.”", ell="Teach “mark”: point to one small line.", tier2="Put a counter on each mark as you count.",
         watch="Writing 29 (skipping a mark). Response: “Touch every mark.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Equal marks, in order; count on from a mark you know.", ell="Pre-teach 3 words: number line, mark, midpoint. Point to each on the line.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, mark and midpoint.", point="Equal marks, in order; count on from a mark you know.", ell="Pre-teach 3 words: number line, mark, midpoint. Point to each on the line.",
                        student="“The first number is ___. The last number is ___. It goes up in ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: walk a floor number line, one step per mark.")
 for p, g in zip(L["ido"], [
@@ -163,7 +168,7 @@ for p, g in zip(L["youdo"], [
         tell="“Touch every mark. Count on from 70.”", watch="Writing 71 or 76. Response: “Start at 70. Touch the next mark: 71.”"),
     _gd(point="★★★ Estimate with the middle.", ell="Frame: “___ is at ___.”", tier2="First mark 50. Then sort: less than 50, more than 50.", steps="1. 28 is less than 50: left. 2. 65 is a bit more than 50. 3. 92 is close to 100.",
         tell="“Find 50 first. Left or right?”", watch="Matching 28 to A (the first letter). Response: “Is 28 more or less than 50?”", reveals="Estimates with the midpoint. Skip if overloaded."),
-    _gd(point="★★★ More than 50 is right of the middle.", ell="Frame: “59 is to the right of 50.”", tier2="Forced choice: left or right half.", steps="1. Find 50. 2. 59 is more than 50. 3. More goes right. 4. Circle No and right.",
+    _gd(point="★★★ More than 50 is right of the middle.", ell="Frame: “59 is to the right of 50.”", tier2="Forced choice: left or right half.", steps="1. Find 50. 2. 59 is more than 50. 3. More goes right. 4. Circle No.",
         tell="“More than 50 goes on the right.”", watch="Agreeing with Tiny. Response: “Is 59 bigger than 50?”", reveals="Uses the midpoint to reason. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -172,3 +177,37 @@ for p, g in zip(L["exit"], [
     _gd(point="Estimate with the midpoint.", reveals="Before (left of 50).", ell="Teach “before” as “left” on the line, “after” as “right”.",
         tier2="Read aloud; point to 50 first.", watch="Circling after. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+def NL(a, b, hide=(), step=1, marks=(), labels="all"):
+    return {"k": "numberline", "from": a, "to": b, "step": step, "labels": labels,
+            "marks": [{"at": v, "show": "?"} for v in hide] + list(marks)}
+add_intros(L,
+    prereq=["In this problem we count on from 68.", "In this problem we find the number after 79.", "In this problem we find the missing number."],
+    ido=["In this problem we count on from 80 to 90.", "In this problem we count on from 53, past 60.", "In this problem the line goes up in 10s."],
+    wedo=["In this problem we read 3 arrows on 72 to 82.", "In this problem we count in 10s to 100.",
+          "In this problem we check Tiny. Is 21 left of the midpoint?", "In this problem we find where 94 goes."],
+    youdo=["In this problem we count on from 0 to 10.", "In this problem we count on from 50 to 60.",
+           "In this problem we count on from 90 to 100.", "In this problem we count on from 65.",
+           "In this problem we count in 10s to 100.", "In this problem we read 2 arrows on 70 to 80.",
+           "In this problem we match 3 numbers to arrows.", "In this problem we check Tiny. Is 59 left of 50?"],
+    exit=["In this problem we read an arrow.", "In this problem we find if 39 is before or after the middle."])
+add_tools(L, "prereq", [[{"k": "numbertrack", "from": 68, "to": 70, "hide": [70], "marker": 68}], [{"k": "numbertrack", "from": 77, "to": 81, "hide": [80]}],
+                        [NL(26, 29, [28])]])
+add_tools(L, "ido", [[NL(80, 90, [84, 86, 87])], [NL(53, 63, [54, 55, 62, 63])], [NL(0, 50, [10, 20, 30, 40], step=10), {"k": "bundles", "tens": 5, "ones": 0}]])
+add_tools(L, "wedo", [[NL(72, 82, [73, 79, 81])], [NL(0, 100, [20, 40, 60, 80], step=10)],
+                      [NL(0, 100, step=10, marks=[21, 50], labels=[0, 50, 100])], [NL(0, 100, step=10, marks=[94, 50], labels=[0, 50, 100])]])
+add_tools(L, "youdo", [[NL(0, 10, [2, 5, 9])], [NL(50, 60, [52, 55, 59])], [NL(90, 100, [92, 93, 95, 99])], [NL(63, 73, [67, 70, 72])],
+                       [NL(0, 100, [30, 50, 70, 90], step=10)], [NL(70, 80, [72, 77])],
+                       [NL(0, 100, step=10, marks=[28, 65, 92], labels=[0, 50, 100])], [NL(0, 100, step=10, marks=[50, 59], labels=[0, 50, 100])]])
+add_tools(L, "exit", [[NL(70, 80, [75])], [NL(0, 100, step=10, marks=[39, 50], labels=[0, 50, 100])]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'How many more make 10?<div class="vis">{tfn(7, cell=32)}</div><p class="big">{SBOX}</p>', a="3", slide="7 counters. How many more make 10?", strand="Number bonds to 10", when="fluency", calc=False),
+    dict(q=f'Circle the <b>bigger</b> number.{choices([18, 12])}', a="18", slide="Circle the bigger number: 18 or 12.", strand="Compare", when="last term", calc=False),
+    dict(q=f'5 birds. 2 more come. How many now?<div class="vis">{objs("bird", 7, per=4, s=34)}</div><p class="big">{SBOX}</p>', a="7", slide="5 birds. 2 more come. How many birds now?", strand="Add more", when="last week", calc=False),
+    dict(q=f'Count in 10s: 40, 50, 60. Circle the next number.{choices([61, 70, 80])}', a="70", slide="Count in 10s: 40, 50, 60, ___", strand="Count in 10s", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will find numbers on a number line to 100. We count on from a number we know."

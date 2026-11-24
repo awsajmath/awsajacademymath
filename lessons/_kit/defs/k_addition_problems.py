@@ -5,6 +5,14 @@ two-color ten frames, a bead string and a 0 to 10 number line, big and unclutter
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers, wpencils
 from lessons import BOX, SBOX, choices, _gd
+from defs._yb09 import add_intros, add_tools, labels_only
+from defs._w07_k import objs
+from defs._g2_numberline import nl as _nl
+
+
+def nl_k(a, b, miss):
+    return _nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v != miss], boxes=(miss,), W=300, fs=26)
+
 from defs._k_addition import group, triangle_big
 from defs.k_number_bonds_to_10 import square
 from defs._k_w13 import (vstack, who_has, many, tf3, tf2, nline, crow, add_sent, total, miss, TF,
@@ -17,7 +25,8 @@ def st(word):
 
 
 def story(*rows, **k):
-    return who_has(list(rows), **k)
+    """the story band: its rounded boxes are labels, not write-in cells."""
+    return labels_only(who_has(list(rows), **k))
 
 
 L = dict(
@@ -40,53 +49,53 @@ L = dict(
              high=dict(q=f'Circle the <b>shortest</b> tower.<div class="vis">{wtowers(3, 5, 2)}</div>', a="the 3rd tower", slide="Circle the shortest tower.")),
     ],
     prereq=[
-        dict(q=f'Complete the bond.<div class="vis">{crow(3, 0, 2, r=14, gap=34)}</div><p class="big">3 + {SBOX} = 5</p>', a="2", slide="3 plus what is equal to 5?"),
-        dict(q=f'How many <b>altogether</b>?<div class="vis">{tf2(4, 3)}</div><p class="big">{SBOX}</p>', a="7", slide="4 red and 3 yellow. How many altogether?"),
-        dict(q=f'Start at 7. Jump 2.<div class="vis">{nline(start=7, jumps=[(2, RED)], circles=(7,), write=False)}</div><p class="big">7 + 2 = {SBOX}</p>', a="9", slide="Use the number line: 7 + 2 = ___"),
+        dict(q=f'<p class="big">3 + {SBOX} = 5</p>', a="2", slide="3 plus what is equal to 5?", calc=False),
+        dict(q=f'How many <b>altogether</b>?<div class="vis">{crow(4, 3, 0, r=13, gap=30)}</div><p class="big">{SBOX}</p>', a="7", slide="4 red and 3 yellow. How many altogether?"),
+        dict(q=f'<p class="big">7 + 2 = {SBOX}</p>', a="9", slide="7 + 2 = ___", calc=False),
     ],
     intro=dict(
         vocab=[("altogether", "all of them put together"), ("in total", "altogether"), ("now", "after more come")],
         svg=svg.side_by_side(story(("Kim", many("star", 2, RED)), ("Ron", many("star", 4, YEL)), write=False),
                              tf3(2, 4, cell=64, write=False), gap=40),
-        rule="Read the story. Find the 2 parts. Put them together. Write ___ + ___ = ___.",
-        stem="First there are ___, then ___ more, so there are ___ altogether.",
+        rule="Find the 2 parts. Put them together.",
+        stem="___ and ___ more is ___ altogether.",
     ),
     ido=[
-        dict(prompt="Kim has 2 stickers. Ron has 4. How many altogether?",
-             svg=tf3(2, 4, cell=56),
+        dict(wide=True, prompt="Kim has 2 stickers. Ron has 4. How many altogether?",
+             svg=labels_only(tf3(2, 4, cell=44)),
              work=st("stickers"), a="2 + 4 = 6. 6 stickers altogether",
              notes="READ the story twice. ASK: 'What is happening?' Point: Kim's 2 stickers are red on the ten frame, Ron's 4 are yellow. "
                    "SAY: '2 and 4 more make 6.' Write 2 + 4 = 6. Say: '2 plus 4 is equal to 6. There are 6 stickers altogether.'"),
-        dict(prompt="Mo has 4 cookies. Mo gets 3 more. How many in total?",
-             svg=nline(start=4, jumps=[(3, RED)], circles=(4, 7)),
+        dict(wide=True, prompt="Mo has 4 cookies. Mo gets 3 more. How many in total?",
+             svg=labels_only(nline(start=4, jumps=[(3, RED)], circles=(4, 7))),
              work=st("cookies"), a="4 + 3 = 7. 7 cookies in total",
              notes="DO: Put your finger on 4. Jump 1, 2, 3. Land on 7. SAY: 'Start at 4. 3 more. I land on 7.' "
                    "Write 4 + 3 = 7. 'In total' means altogether: we add. Then show the same story on a bead string: 4 red, 3 yellow."),
     ],
     wedo=[
-        dict(prompt="Ann has 3 cats. Ben has 2 cats. How many cats in total?",
+        dict(wide=True, prompt="Ann has 3 cats. Ben has 2 cats. How many cats in total?",
              svg=story(("Ann", many("cat", 3)), ("Ben", many("cat", 2, "#c98b4a"))),
              work=st("cats"), a="3 + 2 = 5. 5 cats in total",
              notes="Partners: A puts red counters for Ann's cats, B puts yellow counters for Ben's cats on a ten frame. "
                    "ASK: 'How many in total?' Students count the frame, then say '3 plus 2 is equal to 5.'"),
-        dict(prompt="Mo has 2 red and 3 yellow sweets. Ron has 4 blue. How many in total?",
-             svg=tf3(2, 3, 4, cell=56),
-             work=f'<p class="frame">2 + 3 = {SBOX} &nbsp; {SBOX} + 4 = {SBOX}</p>', a="2 + 3 = 5. Then 5 + 4 = 9. 9 sweets",
+        dict(wide=True, prompt="Mo has 2 red and 3 yellow sweets. Ron has 4 blue. How many in total?",
+             svg=labels_only(tf3(2, 3, 4, cell=40)),
+             work=f'<p class="frame">2 + 3 = {SBOX}</p><p class="frame">{SBOX} + 4 = {SBOX}</p>', a="2 + 3 = 5. Then 5 + 4 = 9. 9 sweets",
              notes="2 STEPS. ASK: 'How many does Mo have?' 2 + 3 = 5. 'Now add Ron's sweets.' 5 + 4 = 9. "
                    "Point to the red, yellow and blue counters. If a student stops at 5: 'That was one part. Now add the next part.'"),
-        dict(prompt="Dan has 7 pens. Kay has 3 pens. How many pens altogether?",
+        dict(wide=True, prompt="Dan has 7 pens. Kay has 3 pens. How many pens altogether?",
              svg=story(("Dan", many("pen", 7)), ("Kay", many("pen", 3, GRN)), s=40, per=7),
              work=st("pens"), a="7 + 3 = 10. 10 pens. 7 and 3 is a bond to 10",
              notes="ASK: 'Do we need to count them all? Which number bond helps?' Tiny says: 'I used my number bonds.' "
                    "7 and 3 is a bond to 10, so 7 + 3 = 10. Students say: 'The bond to 10 for 7 is 3, so I did not count.'"),
-        dict(prompt="Kim needs 9 stickers. Kim has 5, then gets 2. How many more?",
+        dict(wide=True, prompt="Kim needs 9 stickers. Kim has 5, then gets 2. How many more?",
              svg=nline(start=5, jumps=[(2, RED)], circles=(5, 9)),
-             work=f'<p class="frame">5 + 2 = {SBOX} &nbsp; 7 + {SBOX} = 9</p>', a="5 + 2 = 7. 7 + 2 = 9. Kim needs 2 more stickers",
+             work=f'<p class="frame">5 + 2 = {SBOX}</p><p class="frame">7 + {SBOX} = 9</p>', a="5 + 2 = 7. 7 + 2 = 9. Kim needs 2 more stickers",
              notes="FIRST: 5 + 2 = 7 (the red jumps). ASK: 'Kim needs 9. Kim has 7. How many more jumps to 9?' "
                    "Students draw the jumps: 8, 9. 2 more. Write 7 + 2 = 9."),
     ],
     youdo=[
-        dict(stars=1, prompt="Max has 6 sweets. Jo has 4 sweets. How many in total?",
+        dict(stars=1, prompt="How many sweets in total?",
              svg=story(("Max", many("sweet", 6, BLU)), ("Jo", many("sweet", 4, PNK)), s=40, per=6),
              work=st("sweets"), a="6 + 4 = 10. 10 sweets"),
         dict(stars=1, prompt="Ron has 6 marbles in one hand and 1 in the other. How many in total?",
@@ -95,25 +104,25 @@ L = dict(
         dict(stars=1, prompt="Sam has 3 stickers. Sam gets 4 more. How many now?",
              svg=story(("Sam", many("star", 3, YEL)), ("Then", many("star", 4, RED), "+")),
              work=st("stickers"), a="3 + 4 = 7. 7 stickers now"),
-        dict(stars=2, prompt="Ann has 2 cats, 2 dogs. Ben has 1 cat, 3 dogs. How many pets?",
+        dict(stars=2, prompt="How many pets altogether?",
              svg=story(("Ann", many("cat", 2) + many("dog", 2)), ("Ben", many("cat", 1) + many("dog", 3))),
              work=f'<p class="frame">{SBOX} + {SBOX} = {BOX} pets</p>', a="Ann 4, Ben 4. 4 + 4 = 8 pets"),
         dict(stars=2, prompt="Dan has 2 pens. Kay has 3 more than Dan. How many in total?",
              svg=story(("Dan", many("pen", 2)), ("Kay", "?")),
-             work=f'<p class="frame">Kay {SBOX} &nbsp; {SBOX} + {SBOX} = {BOX}</p>', a="Kay has 5. 2 + 5 = 7 pens in total"),
+             work=f'<p class="frame">Kay has {SBOX}</p><p class="frame">{SBOX} + {SBOX} = {BOX}</p>', a="Kay has 5. 2 + 5 = 7 pens in total"),
         dict(stars=2, prompt="Jo scores 7 points, then 2 points. How many in total?",
              svg=nline(write=True),
              work=st("points"), a="7 + 2 = 9. 9 points"),
         dict(stars=3, prompt="Kim needs 10 points. Kim has 6, then gets 3. How many more?",
-             svg=tf3(6, 3),
-             work=f'<p class="frame">6 + 3 = {SBOX} &nbsp; 9 + {SBOX} = 10</p>', a="6 + 3 = 9. 9 + 1 = 10. 1 more point"),
+             svg=labels_only(tf3(6, 3)),
+             work=f'<p class="frame">6 + 3 = {SBOX}</p><p class="frame">9 + {SBOX} = 10</p>', a="6 + 3 = 9. 9 + 1 = 10. 1 more point"),
         dict(stars=3, prompt="Alex and Mo both have 8 sweets. True or false?",
              svg=story(("Alex", many("sweet", 2, PNK) + many("sweet", 6, BLU)), ("Mo", many("sweet", 7, PNK) + many("sweet", 1, BLU)), s=36, per=8),
-             work=TF + f'<p class="frame">2 + 6 = {SBOX} &nbsp; 7 + 1 = {SBOX}</p>', a="True. 2 + 6 = 8 and 7 + 1 = 8"),
+             work=TF, a="True. 2 + 6 = 8 and 7 + 1 = 8"),
     ],
     exit=[
         dict(wide=True, prompt="Dan has 5 stickers. Fay has 3 stickers. How many in total?",
-             svg=story(("Dan", many("star", 5, YEL)), ("Fay", many("star", 3, RED))),
+             svg=story(("Dan", many("star", 5, YEL)), ("Fay", many("star", 3, RED)), s=30),
              work=st("stickers"), a="5 + 3 = 8. 8 stickers"),
         dict(wide=True, prompt="6 children are on a bus. Then 2 more get on. How many now?",
              svg=story(("Bus", many("child", 6)), ("Then", many("child", 2, RED), "+"), per=6),
@@ -129,7 +138,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> read the story, find the parts, add, write ___ + ___ = ___. Always finish with the number sentence. Use a number bond where you can, not counting from 1.</div>
 <h4>Key model</h4><p>Ten frame with two-color counters (first part red, added part yellow). Also the bead string and the 0 to 10 number line.</p>
 <h4>Avoid</h4><p>Only reading the numbers and grabbing them. Skipping “What is the addition sentence?” Keep all sums within 10.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: compare, number words, shape, length.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), number line to 100 (last week), 1 less (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Number bonds within 10: 3 + ___ = 5.</li><li>Add two parts: 4 and 3 more is 7.</li><li>Add on a number line: 7 + 2 = 9.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are shaky, run the TA pre-teach first (make the bond inside 3 + ___ = 5), so students add by using bonds, not only counting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them put together</li><li><b>in total</b> = altogether</li><li><b>now</b> = after more come</li></ul>
@@ -144,25 +153,28 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: read, model and write one-step additions with the stem. Leave the two-step, “how many more” and ★★★ questions until one-step is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dan has 5 stickers, Fay has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li><li>6 on a bus, 2 more get on: 6 + 2 = 8. Shows: adds “now” and can use a bond.</li></ul>
 <h4>Show call</h4><p>Show 8 + 1 = 9: “Tell me a story that matches this addition.” (Many stories are correct.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Ten frames, two-color counters, cubes and a 0 to 10 number line on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: find both numbers on the number track to compare; say the number word together, then find it; trace each shape with a finger; line up real pencils or cube towers to compare.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point first. Help: touch and count each picture once; trace each shape with a finger; count on from 60; count back 1 on a number track.")
 for p, g in zip(L["prereq"], [
     _gd(point="Find the bond inside a number sentence: 3 and 2 make 5.", say="“3 plus what is equal to 5?”",
-        ell="Point to the box: “This is the part we need.” Students say “3 and 2 make 5.”", tier2="Count the empty circles. Give 5 real counters to cover the circles.",
+        ell="Point to the box: “This is the part we need.” Students say “3 and 2 make 5.”", tier2="Give 5 counters: 3 red, then find how many more make 5.",
         watch="Writing 8 (adding 3 and 5). Say: “5 is the total. What goes with 3 to make 5?”",
         stuck="Gate: if bonds within 10 are shaky, run the TA pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
     _gd(point="Altogether: count both colors.", say="“How many red? How many yellow? How many altogether?”",
         ell="Gesture “altogether”: sweep both hands round both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
         watch="Counting only one color (4). Say: “Altogether means red and yellow.”"),
     _gd(point="Add on a number line: start at 7, jump 2.", say="“Put your finger on 7. Jump 1, jump 2.”",
-        ell="Say the stem: “Start at 7. Jump 2. I land on 9.”", tier2="Use a floor number line or a finger on the printed line; count the jumps, not the marks.",
+        ell="Say the stem: “Start at 7. Count on 2. I land on 9.”", tier2="Count on with fingers from 7: 8, 9. Or use a number line.",
         watch="Counting 7 as the first jump (lands on 8). Say: “7 is where we start. Jump to 8: that is 1.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="A story can mean add: find the parts and put them together.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, in total and now.", point="A story can mean add: find the parts and put them together.",
                        ell="Pre-teach 3 words only: altogether, in total, now. Say it, students repeat, sweep both hands together for “altogether”.",
-                       student="“First there are ___, then ___ more, so there are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       student="“___ and ___ more is ___ altogether.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the story on a ten frame with two-color counters (first part red, added part yellow) before writing.",
                        watch="Only reading the numbers. Say: “Tell me the story first. What is happening?”")
 for p, g in zip(L["ido"], [
@@ -233,3 +245,34 @@ for p, g in zip(L["exit"], [
     _gd(point="Add “now” and use a bond.", ell="Point to “Then +”.", tier2="Count on from 6.",
         watch="Writing 2 (only the new children). Say: “How many are on the bus now?”", reveals="Writes 6 + 2 = 8. Ask: “Which bond helped?”"),
 ]): p["guide"] = g
+
+
+# ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
+TF2 = lambda a, b: {"k": "tenframe", "count": a + b}
+BAR = lambda a, b, unit="": {"k": "barmodel", "mode": "partwhole", "parts": [a, b], "whole": "?", "answer": a + b, "unit": unit}
+add_intros(L,
+    prereq=["In this problem we find the missing part of 5.", "In this problem we count red and yellow altogether.", "In this problem we add 7 and 2."],
+    ido=["In this problem Kim and Ron have stickers. We add.", "In this problem Mo gets more cookies. We add on a number line."],
+    wedo=["In this problem Ann and Ben have cats. We add.", "In this problem we add in 2 steps.",
+          "In this problem we use a bond to 10.", "In this problem we find how many more Kim needs."],
+    youdo=["In this problem Max and Jo have sweets. We add.", "In this problem we add the marbles in 2 hands.",
+           "In this problem Sam gets more stickers. We add.", "In this problem we add all the pets.",
+           "In this problem Kay has 3 more than Dan.", "In this problem Jo scores points. We add on a number line.",
+           "In this problem we find how many more Kim needs.", "In this problem we check if Alex and Mo have the same."],
+    exit=["In this problem Dan and Fay have stickers. We add.", "In this problem more children get on the bus. We add."])
+add_tools(L, "prereq", [[{"k": "partwhole", "whole": 5, "parts": [3, "?"]}], [TF2(4, 3)], [{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, ""], [8, 9, ""]]}]])
+add_tools(L, "ido", [[TF2(2, 4), BAR(2, 4, "stickers")], [{"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 5, ""], [5, 6, ""], [6, 7, ""]]}, {"k": "rekenrek", "beads": 20, "show": 7}]])
+add_tools(L, "wedo", [[TF2(3, 2), BAR(3, 2, "cats")], [{"k": "tenframe", "count": 9}, {"k": "counters", "n": 9}], [TF2(7, 3)],
+                      [{"k": "numberline", "from": 0, "to": 10, "jumps": [[5, 7, "+ 2"], [7, 9, "?"]]}]])
+add_tools(L, "youdo", [[TF2(6, 4)], [TF2(6, 1)], [TF2(3, 4)], [BAR(4, 4, "pets")], [BAR(2, 5, "pens")],
+                       [{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 9, "+ 2"]]}], [TF2(6, 3)], [TF2(2, 6), TF2(7, 1)]])
+add_tools(L, "exit", [[TF2(5, 3)], [TF2(6, 2)]])
+
+# Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'How many balls?<div class="vis">{objs("ball", 9, per=5, s=36)}</div><p class="big">{SBOX}</p>', a="9", slide="How many balls?", strand="Count", when="fluency", calc=False),
+    dict(q=f'Circle the triangle.<div class="vis">{wshapes("circle", "tri", "square")}</div>', a="the triangle (in the middle)", slide="Circle the triangle.", strand="Shape", when="last term", calc=False),
+    dict(q=f'60, 61, 62, ... Circle the next number.{choices([63, 72])}', a="63", slide="60, 61, 62, ___", strand="Number line to 100", when="last week", calc=False),
+    dict(q=f'<b>1 less</b> than 70 is<p class="big">{SBOX}</p>', a="69", slide="1 less than 70 is ___", strand="1 less", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will solve stories by adding. We find the 2 parts and put them together."

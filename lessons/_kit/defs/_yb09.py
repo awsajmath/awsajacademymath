@@ -41,4 +41,6 @@ def pairf(label=""):
 def labels_only(s):
     """A picture whose white boxes are labels (arrow names, given numbers), not write-in cells: mark it so the sheet
     does not size it up as if students wrote in those boxes (render_sheet2._cells reads data-cell)."""
+    import re
+    s = re.sub(r'(<circle\b[^>]*?)fill="(?:white|#fff|#ffffff)"', r'\1fill="#fffffe"', s)   # given numbers in circles: not write-in
     return s.replace('<svg ', '<svg data-cell="0" ', 1)
