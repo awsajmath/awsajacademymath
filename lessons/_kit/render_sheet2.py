@@ -82,12 +82,12 @@ body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line
 body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
 .remember { margin-top: 1mm; }
 /* multi-digit adding and subtracting: a square grid to write on, so digits line up in columns */
-.gridpad { flex: 1 1 auto; min-height: 16mm; margin: 1.5mm 0 0.5mm; border: 1px solid #9fb6cf; border-radius: 1.5mm;
+.gridpad { flex: 1 1 auto; min-height: 24.6mm; margin: 1.5mm 0 0.5mm; border: 1px solid #9fb6cf; border-radius: 1.5mm;
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: flex; flex-direction: column; }
-.warmrow .gridpad, .checkrow .gridpad { min-height: 13mm; }
-body[data-level="1"] .gridpad { min-height: 13mm; } body[data-level="2"] .gridpad { min-height: 11mm; }
+/* 4 rows of squares (carry, two numbers, answer); never fewer than 3 */
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { min-height: 18.6mm; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
 """
