@@ -235,12 +235,12 @@ def lshape(w1, h1, w2, h2, s=36, grid=True, split=True, labels=None, fills=(C1, 
 def dial(value, maxv=1000, major=100, minor=50, unit="g", r=110, label_every=None, write=False):
     """A kitchen scale: a round dial (0 at the top, clockwise to maxv just before the top) on a base and a pan.
     The red pointer shows value (None: no pointer). label_every: label every n units (default major)."""
-    cx, cy = r + 24, r + 74
-    b = f'<rect x="{cx - r * .9}" y="14" width="{r * 1.8}" height="22" rx="10" fill="#c9d3de" stroke="{INK}" stroke-width="2.5"/>'
-    b += f'<rect x="{cx - 14}" y="36" width="28" height="{cy - r - 36}" fill="#c9d3de" stroke="{INK}" stroke-width="2"/>'
+    cx, cy = r + 20, r + 44
+    b = f'<rect x="{cx - r * .8:.1f}" y="4" width="{r * 1.6:.1f}" height="16" rx="8" fill="#c9d3de" stroke="{INK}" stroke-width="2.5"/>'
+    b += f'<rect x="{cx - 12}" y="20" width="24" height="{cy - r - 30}" fill="#c9d3de" stroke="{INK}" stroke-width="2"/>'
     b += f'<circle cx="{cx}" cy="{cy}" r="{r + 14}" fill="#dfe6ee" stroke="{INK}" stroke-width="3"/>'
     b += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="white" stroke="{INK}" stroke-width="2"/>'
-    le = label_every or major
+    le = label_every or (major * 2 if maxv / major > 6 else major)
     labs = ""
     n = int(round(maxv / minor))
     for i in range(n):
@@ -252,19 +252,19 @@ def dial(value, maxv=1000, major=100, minor=50, unit="g", r=110, label_every=Non
               f'y2="{cy + r1 * math.sin(a):.1f}" stroke="{INK}" stroke-width="{3 if big else 1.6}"/>')
         if abs(v / le - round(v / le)) < 1e-9:
             t = f"{v:g}"
-            labs += T(cx + (r - 38) * math.cos(a), cy + (r - 38) * math.sin(a) + 7, t, 19).replace('<text ', '<text stroke="white" stroke-width="4" paint-order="stroke" ', 1)
-    b += T(cx, cy + 40, unit, 22)
+            labs += T(cx + (r - 40) * math.cos(a), cy + (r - 40) * math.sin(a) + 8, t, 23).replace('<text ', '<text stroke="white" stroke-width="4" paint-order="stroke" ', 1)
+    b += T(cx, cy - r * .22, unit, 24, fill="#555")
     if value is not None:
         a = math.radians(360 * value / maxv - 90)
         b += (f'<line x1="{cx}" y1="{cy}" x2="{cx + (r - 14) * math.cos(a):.1f}" y2="{cy + (r - 14) * math.sin(a):.1f}" '
               f'stroke="{RED}" stroke-width="5" stroke-linecap="round"/>')
     b += labs + f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}"/>'
-    return wr(svg._svg(2 * cx, cy + r + 22, b), write)
+    return wr(svg._svg(2 * cx, cy + r + 18, b), write)
 
 
-def jug(value, maxv=1000, major=100, minor=50, unit="ml", h=260, w=130, label_every=None, write=False):
+def jug(value, maxv=1000, major=100, minor=50, unit="mL", h=230, w=170, label_every=None, write=False):
     """A measuring jug with a scale on the left side; blue liquid up to value (None: empty)."""
-    x0, y0 = 70, 20
+    x0, y0 = 76, 20
     b = f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 60} {y0 + 40} {x0 + w + 60} {y0 + h * .55} {x0 + w} {y0 + h * .6}" fill="none" stroke="{INK}" stroke-width="10"/>'
     b += f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 60} {y0 + 40} {x0 + w + 60} {y0 + h * .55} {x0 + w} {y0 + h * .6}" fill="none" stroke="#eef3f8" stroke-width="5"/>'
     top = y0 + 20
@@ -283,7 +283,7 @@ def jug(value, maxv=1000, major=100, minor=50, unit="ml", h=260, w=130, label_ev
         big = abs(v / major - round(v / major)) < 1e-9
         b += f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + (30 if big else 16)}" y2="{y:.1f}" stroke="{INK}" stroke-width="{3 if big else 1.6}"/>'
         if abs(v / le - round(v / le)) < 1e-9:
-            b += T(x0 - 10, y + 7, f"{v:g}", 20, anchor="end")
+            b += T(x0 - 10, y + 8, f"{v:g}", 24, anchor="end")
     b += T(x0 + w / 2, bot + 30, unit, 22)
     return wr(svg._svg(x0 + w + 64, bot + 40, b), write)
 
