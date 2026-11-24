@@ -4,7 +4,8 @@ Sources: WRM Y3 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach 
 stays as a dashed, crossed-out counter and its 10 tens sit in a dashed ring. The column method shows the crossed-out
 hundreds digit, the new digit above it and the small 1 by the tens (defs/_w07_g2.py)."""
 import svg
-from lessons import BOX, SBOX, choices, lines, _gd
+from lessons import BOX, SBOX, choices, lines
+from defs._yb18 import gd as _gd
 from defs._w07_g2 import pvc, colm, side, cmp, sorter, frame, eqn, pick
 
 L = dict(
@@ -15,18 +16,6 @@ L = dict(
     ican="I can subtract 3-digit numbers and exchange 1 hundred for 10 tens.",
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 16",
-    warm_domains=["Money", "Shapes", "Capacity", "Multiply"],
-    warm=[
-        dict(low=dict(q=f'1 dime and 3 nickels = {SBOX}¢', a="25¢", slide="1 dime and 3 nickels = ___¢"),
-             high=dict(q=f'3 quarters and 1 nickel = {SBOX}¢', a="80¢", slide="3 quarters and 1 nickel = ___¢")),
-        dict(low=dict(q=f'How many corners does a circle have? {SBOX}', a="0", slide="How many corners does a circle have?"),
-             high=dict(q=f'How many faces does a triangular prism have? {SBOX}', a="5 (2 triangles and 3 rectangles)",
-                       slide="How many faces does a triangular prism have?")),
-        dict(low=dict(q=f'We measure juice in:{choices(["liters", "meters"])}', a="liters", slide="We measure juice in liters or meters?"),
-             high=dict(q=f'A cup of water holds about:{choices(["200 ml", "200 l"])}', a="200 ml", slide="A cup of water holds about 200 ml or 200 l?")),
-        dict(low=dict(q=f'10 × 6 = {SBOX}', a="60", slide="10 × 6 = ___"),
-             high=dict(q=f'4 bags. 5 dates in each bag. How many dates? {SBOX}', a="20", slide="4 bags. 5 dates in each bag. How many dates?")),
-    ],
     prereq=[
         dict(q=f'<p class="big">13 tens − 5 tens = {SBOX} tens</p>', a="8 tens", slide="13 tens − 5 tens = ___ tens"),
         dict(q=f'Complete.<div class="vis">{svg.part_whole(537, [400, None, 7], r=28)}</div>', a="130", slide="537 = 400 + ___ + 7"),
@@ -88,7 +77,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Work out 418 − 153. Show the exchange.", work=eqn("418 − 153 = {B}"), a="8 − 3 = 5 · 11 − 5 = 6 · 3 − 1 = 2 · 265"),
         dict(wide=True, prompt="How many exchanges does 621 − 245 need? Work it out.",
-             work=frame(pick("0", "1", "2")) + eqn("621 − 245 = {B}"), a="2 exchanges · 376"),
+             work=choices(["0", "1", "2"]) + eqn("621 − 245 = {B}"), a="2 exchanges · 376"),
     ],
 )
 
@@ -242,3 +231,31 @@ for p, g in zip(L["exit"], [
         watch="Circling 1 (stops after the ones). Note who does not check the tens.",
         reveals="Checks each column in order."),
 ]): p["guide"] = g
+
+# ---------- yb19 upgrade (24 Nov): 4-box spaced warm-up, student line, intro and tools on every problem ----------
+from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
+
+WARM4 = [
+    calc("140 − 60 =", "80", "Subtraction", "fluency"),
+    Wm(big("10 × 6 = {B}"), "60", "10 × 6 = ___", "Multiplication", "last week"),
+    Wm(big("50 dh − 20 dh = {B} dh"), "30 dh", "50 dh − 20 dh = ___ dh", "Money", "last month"),
+    Wm(big("A cube has {B} faces."), "6", "A cube has ___ faces.", "Shape", "last term"),
+]
+L["youdo"][7]["multistep"] = True
+upgrade(L, {
+    "prereq": [E("In this problem we subtract tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we partition 537.", pvx(537)),
+               E("In this problem we subtract with an exchange in the tens.", col("-", 451, 325))],
+    "ido": [E("In this problem we exchange 1 hundred for 10 tens.", pvx(326), col("-", 326, 134)), E("In this problem we count the exchanges.", col("-", 537, 252), col("-", 531, 252)),
+            E("In this problem we check Tiny's answer.", col("-", 627, 354))],
+    "wedo": [E("In this problem we subtract with counters.", pvx(444), col("-", 444, 262)), E("In this problem we sort by the exchanges.", pvx(642)),
+             E("In this problem we make 2 exchanges.", col("-", 834, 157)), E("In this problem we find Ali's stickers.", col("-", 528, 163))],
+    "youdo": [E("In this problem we complete a column subtraction.", col("-", 514, 241)), E("In this problem we use a chart, then columns.", pvx(745), col("-", 745, 372)),
+              E("In this problem we subtract on grid paper.", col("-", 836, 396)), E("In this problem books are taken out.", col("-", 723, 157)),
+              E("In this problem we sort by the exchanges.", pvx(500)), E("In this problem we check Dana's idea.", col("-", 315, 221)),
+              E("In this problem we find missing digits.", col("-", 546, 283)), E("In this problem we subtract 2 times.", col("-", 852, 167), col("-", 685, 245))],
+    "exit": [E("In this problem we show the exchange.", col("-", 418, 153)), E("In this problem we count the exchanges.", col("-", 621, 245))],
+}, WARM4, "In this lesson we will subtract two 3-digit numbers. When we cannot take away the tens, we exchange 1 hundred for 10 tens.",
+   "Count back in 10s for 140 − 60; use 6 rods; take away 10 dh coins; turn a cube and count the faces.")
+for _sec in ("ido", "wedo"):
+    for _p in L[_sec]: _p.setdefault("multistep", False)
+L["wedo"].append(L["ido"].pop(2))   # the Tiny check becomes the last We Do (2 modeled I Do keep the sheet in its cap)

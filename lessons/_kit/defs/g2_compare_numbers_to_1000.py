@@ -1,0 +1,170 @@
+"""Grade 2 · Compare numbers to 1,000.
+Sources: WRM Y3 Autumn Block 1 (Place value) Step 12 teaching slides, worksheet, answers, true or false, TA pre-teach
+and its Guide D teaching guide (Curriculum Hub). Pictures redrawn: place value counters in a Hundreds / Tens / Ones
+chart, H T O tables with a circle for the sign, number rows to circle. CCSS test items added (NBT test Q7: 476 ___ 467,
+153 ___ 160) and test formats: "circle all", 4-option multiple choice, "Explain why". Year build yb19 (24 Nov)."""
+from lessons import lines
+from defs._yb19 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, wq, Wm, calc, choices,
+                        pvt, pvt2, num_row, cmp_line, named_rows)
+from defs._w07_g2 import pvc
+
+PICK3 = pick("is less than", "is greater than")
+
+WARM4 = [
+    calc("45 + 30 =", "75", "Addition", "fluency"),
+    Wm(big("3 × 5 = {B}"), "15", "3 × 5 = ___", "Multiplication", "last week"),
+    Wm(wq("Count in 50s.", None, "50, 100, 150, {B}"), "200", "Count in 50s: 50, 100, 150, ___", "Counting", "last month"),
+    Wm(big("10 more than 46 = {B}"), "56", "10 more than 46 = ___", "Place value", "last term"),
+]
+
+L = dict(
+    id="G2_Compare_numbers_to_1000", warm_h=30, check_h=46,
+    tools=["pvchart", "numberline", "hundred", "pv100"],
+    grade="Grade 2",
+    title="Compare numbers to 1,000",
+    ican="I can compare numbers to 1,000 with <, > and =.",
+    ccss="2.NBT.A.4",
+    wrm="WRM Year 3 · Autumn Block 1 · Step 12",
+    prereq=[
+        dict(q=wq("Circle the greater number.", num_row([46, 64], fs=40, gap=60)), a="64", slide="Which is greater: 46 or 64?"),
+        dict(q=wq("Write the number.", pvt(305), "{B}"), a="305", slide="3 hundreds, 0 tens, 5 ones. Write the number."),
+        dict(q=wq("Write &lt; or &gt;.", None, "38 {B} 83"), a="<", slide="38 ___ 83: write < or >"),
+    ],
+    intro=dict(
+        vocab=[("greater than", "more than (&gt;)"), ("less than", "fewer than (&lt;)"), ("place value", "what a digit is worth")],
+        svg=pvt2(476, 467),
+        rule="Compare the hundreds first. The same? Compare the tens. Then the ones. 476 &gt; 467 because 7 tens is more than 6 tens.",
+        stem="___ is greater than ___ because ___.",
+    ),
+    ido=[
+        dict(prompt="Which number is greater? Circle A or B.", svg=named_rows([("A", pvc([(3, 2, 4)])), ("B", pvc([(2, 6, 7)]))], lw=50),
+             work=fr(pick("A", "B")), a="A. 324 is greater than 267: 3 hundreds is more than 2 hundreds.",
+             notes="Look at the hundreds first: 3 and 2. 3 hundreds is more, so 324 is greater. We do not need the tens."),
+        dict(prompt="Write &lt;, &gt; or =.", svg=pvt2(401, 426), a="401 &lt; 426",
+             notes="Hundreds: 4 and 4, the same. Tens: 0 and 2. 0 tens is less, so 401 is less than 426. The open mouth faces the greater number."),
+    ],
+    wedo=[
+        dict(prompt="Write &lt;, &gt; or =.", svg=pvt2(476, 467), a="476 &gt; 467", notes="Hundreds the same. Tens: 7 and 6. 476 is greater."),
+        dict(prompt="Circle all the numbers greater than 350.", svg=num_row([700, 396, 299, 167, 342, 400]), a="700, 396 and 400",
+             notes="Check the hundreds first: 7, 3, 2, 1, 3, 4. 299 and 167 are less. 396 and 342 have 3 hundreds: compare the tens with 350."),
+        dict(prompt="Circle the missing words.", work=fr("328 " + PICK3 + " 344"), a="328 is less than 344",
+             notes="Hundreds the same. Tens: 2 and 4. 328 is less than 344."),
+        dict(prompt="Write &lt;, &gt; or =.", work=cmp_line(153, 160), a="153 &lt; 160", notes="Hundreds the same. Tens: 5 and 6. 153 is less."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", svg=pvt2(295, 372), a="295 &lt; 372"),
+        dict(stars=1, prompt="Which number is greater? Circle A or B.", svg=named_rows([("A", pvc([(2, 0, 3)])), ("B", pvc([(1, 9, 8)]))], lw=50),
+             work=fr(pick("A", "B")), a="A (203 &gt; 198)"),
+        dict(stars=1, prompt="Write &lt;, &gt; or =.", work=cmp_line(757, 747), a="757 &gt; 747"),
+        dict(stars=2, prompt="Circle all the numbers less than 718.", svg=num_row([634, 800, 715, 720, 66, 1000]), a="634, 715 and 66"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("392 {B}") + big("300 + 90 + 2"), a="= (300 + 90 + 2 = 392)"),
+        dict(stars=2, prompt="Which number is the greatest? Circle.", work=choices(["489", "498", "849", "839"]), a="849"),
+        dict(stars=3, prompt="Film A lasts 200 minutes. Film B lasts 185 minutes. Which film lasts longer? Explain why.",
+             work=fr("Film {S} lasts longer.") + lines(1), a="Film A. 200 has 2 hundreds; 185 has 1 hundred."),
+        dict(stars=3, prompt="Write a digit to make it true.", work=big("621 &gt; 6{B}4"), a="0 or 1 (the tens must be less than 2)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write &lt;, &gt; or =.", work=cmp_line(538, 583), a="538 &lt; 583"),
+        dict(wide=True, prompt="Circle all the numbers greater than 450.", svg=num_row([405, 540, 454, 445], per_row=4), a="540 and 454"),
+    ],
+)
+L["student_intro"] = "In this lesson we will compare numbers to 1,000. We will use greater than, less than and the signs &lt;, &gt; and =."
+finish_warm(L, WARM4, "Use rods and cubes for 45 + 30; draw 3 groups of 5; count in 50s on a number line; add 1 rod to 46.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 1 · Step 12 · Compare numbers to 1,000"
+L["guide_url"] = "https://drive.google.com/file/d/16WYRIedAWhiE-x5JxDXydO9nOF5Ymr_X/view"
+L["guide"] = guide(
+    one="To compare 3-digit numbers we look at the greatest place value first: hundreds, then tens, then ones. “___ is greater than ___ because ___.”",
+    dnm="start with the hundreds. Only if they are the same do we look at the tens. The sign's open side faces the greater number.",
+    model="Place value counters in a chart, then H T O tables side by side with a circle for the sign.",
+    avoid="Comparing the ones first or the first digit you see. The “crocodile” story: say “greater than” and “less than”.",
+    strands=["addition (fluency)", "multiplication (last week)", "counting (last month)", "place value (last term)"],
+    checks=["64 is greater than 46.", "3 hundreds 0 tens 5 ones = 305.", "38 &lt; 83."],
+    gate="if a student cannot read a 3-digit number in a place value chart, stop: run the TA pre-teach (make 2 numbers with counters and compare the hundreds).",
+    vocab=[("greater than", "more than (&gt;)"), ("less than", "fewer than (&lt;)"), ("place value", "what a digit is worth")],
+    words=["“Look at the hundreds first.”", "“The hundreds are the same. What next?”", "“Which is greater? How do you know?”", "“Read it: 476 is greater than 467.”"],
+    routine="Line up the numbers, compare hundreds, then tens, then ones; say the sentence, then write the sign.",
+    route=["Make 324 and 267 with counters.", "Hundreds: 3 and 2. 3 is more.", "Say “324 is greater than 267.”",
+           "Same hundreds: 401 and 426. Compare the tens.", "Write the sign: the open side faces the greater number."],
+    ido_watch=["<b>Picks 267 (7 is big):</b> “Which place is worth the most? Start there.”", "<b>Writes the sign backwards:</b> read it aloud left to right."],
+    talk="Partner A says the hundreds, then the tens. Partner B says the full sentence and writes the sign. Swap.",
+    wedo_watch=["<b>Circles 342 as greater than 350:</b> “Hundreds the same. Tens: 4 or 5?”", "<b>Reads &lt; as greater:</b> point to the small, closed end."],
+    stuck="Build both numbers with counters and line them up; take away the matching hundreds and tens until one is clearly more.",
+    indep="Check every student's first ★ problem within 2 minutes. Keep counters and H T O charts on the tables. Read each question aloud.",
+    skip="Protect: compare 2 numbers with different hundreds, then same hundreds. Leave the ★★★ film and missing digit until comparing is secure.",
+    exits=["538 &lt; 583: compares the tens when the hundreds are the same.", "540 and 454: picks all numbers greater than 450."],
+    show="Show 476 and 467 on charts. “Which is greater? How do you know?” (Hundreds the same; 7 tens is more than 6 tens.)",
+    stems="“___ is greater than ___.” “___ is less than ___.” “The hundreds are the same, so I look at the tens.”",
+    support="Place value counters, base 10, H T O charts and a 0 to 1,000 number line on the tables.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: greater than, less than, place value.",
+                      point="The hundreds are worth the most, so we compare them first. Only when they are the same do we look at the tens.",
+                      ell="Act out “greater than” with 2 towers of cubes. Point to the open side of &gt; and say “greater”. Students echo.",
+                      student="“476 is greater than 467 because 7 tens is more than 6 tens.” Choral, partner, alone.",
+                      tier2="Build both numbers with counters in 2 rows of a chart. Cover the tens and ones; compare the hundreds first.")
+
+PV = lambda n: {"k": "pvchart", "digits": n}
+NL = lambda a, b, m: {"k": "numberline", "from": a, "to": b, "step": 10 if b - a <= 200 else 100, "labels": [a, b], "marks": m}
+attach(L, {
+    "prereq": [
+        N("In this problem we compare 2-digit numbers.", "Compare the tens first: 6 tens is more than 4 tens.", ["Look at the tens: 4 and 6.", "6 is more.", "Circle 64."],
+          "Frame: “64 is greater than 46.”", "Build both with rods.", "Circling 46 (6 ones). Response: “Tens first.”", tools=[PV(64)]),
+        N("In this problem we read a place value table.", "3 hundreds, 0 tens, 5 ones: 305.", ["Read the hundreds: 3.", "Tens: 0.", "Ones: 5.", "Write 305."],
+          "Say “3 hundreds, 0 tens, 5 ones”.", "Make it with counters.", "Writing 35. Response: “There are 0 tens. Write 0.”", tools=[PV(305)]),
+        N("In this problem we write a sign.", "3 tens is less than 8 tens, so 38 &lt; 83.", ["Tens: 3 and 8.", "3 is less.", "Write &lt;."],
+          "Frame: “38 is less than 83.”", "Give a sign card to turn.", "Writing &gt;. Response: “Read it aloud. Is 38 greater?”",
+          stuck="Gate: if place value is not secure, run the TA pre-teach first.", tools=[NL(0, 100, [38, 83])]),
+    ],
+    "ido": [
+        N("In this problem we compare 2 numbers in charts.", "The hundreds are worth the most: 3 hundreds beats 2 hundreds.",
+          ["Read A: 324. Read B: 267.", "Hundreds: 3 and 2.", "3 is more, so A.", "We do not need the tens."], "Frame: “324 is greater than 267.”",
+          "Cover the tens and ones with a card.", "Choosing B (6 tens, 7 ones). Response: “Which place is worth most?”",
+          say="“Look at the hundreds first.”", student="“324 is greater than 267.”", tools=[PV(324), PV(267)]),
+        N("In this problem the hundreds are the same.", "Same hundreds, so the tens decide: 0 tens is less than 2 tens.",
+          ["Hundreds: 4 and 4. The same.", "Tens: 0 and 2.", "0 is less.", "Write &lt;."], "Frame: “The hundreds are the same, so I look at the tens.”",
+          "Line up 401 and 426 with counters.", "Writing &gt; (6 ones more). Response: “Tens before ones.”", student="“401 is less than 426.”",
+          tools=[PV(401), NL(400, 430, [401, 426])]),
+    ],
+    "wedo": [
+        N("In this problem we compare 476 and 467.", "Same hundreds; 7 tens is more than 6 tens.", ["Hundreds: same.", "Tens: 7 and 6.", "Write &gt;."],
+          "Partner A says hundreds and tens, B writes.", "Make both with counters.", "Writing &lt; (6 ones more). Response: “Tens first.”", tools=[PV(476), PV(467)]),
+        N("In this problem we circle all the greater numbers.", "Greater than 350: 4 or more hundreds, or 3 hundreds and more than 5 tens.",
+          ["Check each hundreds digit.", "7, 4: greater. 2, 1: less.", "3 hundreds: compare the tens with 5.", "Circle 700, 396, 400."],
+          "Frame: “___ is greater than 350.”", "Use a number line with 350 marked.", "Circling 342. Response: “Tens: 4 or 5?”", tools=[NL(0, 1000, [350])]),
+        N("In this problem we choose the words.", "Same hundreds; 2 tens is less than 4 tens.", ["Hundreds: same.", "Tens: 2 and 4.", "Circle “is less than”."],
+          "Read both choices aloud.", "Build both numbers.", "Choosing greater (8 ones). Response: “Tens first.”", tools=[PV(328), PV(344)]),
+        N("In this problem we write a sign.", "Same hundreds; 5 tens is less than 6 tens.", ["Hundreds: same.", "Tens: 5 and 6.", "Write &lt;."],
+          "Frame: “153 is less than 160.”", "Use a number line 150 to 160.", "Writing &gt; (3 ones vs 0). Response: “Tens before ones.”", tools=[NL(150, 170, [153, 160])]),
+    ],
+    "youdo": [
+        N("In this problem we compare different hundreds.", "2 hundreds is less than 3 hundreds.", ["Hundreds: 2 and 3.", "2 is less.", "Write &lt;."],
+          "Frame: “295 is less than 372.”", "Cover the tens and ones.", "Writing &gt; (9 tens). Response: “Hundreds first.”", tell="“Look at the hundreds first.”", tools=[PV(295)]),
+        N("In this problem we compare counters.", "2 hundreds beats 1 hundred, even with 9 tens.", ["Count A: 203.", "Count B: 198.", "Hundreds: 2 and 1.", "Circle A."],
+          "Frame: “203 is greater than 198.”", "Count the 100 counters only.", "Choosing B (more counters). Response: “What is each counter worth?”",
+          tell="“Count the value, not the counters.”", tools=[PV(203), PV(198)]),
+        N("In this problem we compare tens.", "Same hundreds; 5 tens is more than 4 tens.", ["Hundreds: same.", "Tens: 5 and 4.", "Write &gt;."],
+          "Frame: “757 is greater than 747.”", "Build both.", "Writing =. Response: “Look at every place.”", tell="“If the hundreds match, look at the tens.”", tools=[PV(757)]),
+        N("In this problem we circle all the smaller numbers.", "Less than 718: fewer hundreds, or 7 hundreds and fewer than 1 ten.",
+          ["66: 0 hundreds, less.", "634: 6 hundreds, less.", "715: same hundreds and tens, 5 ones less than 8.", "Circle 634, 715, 66."],
+          "Frame: “___ is less than 718.”", "Mark 718 on a number line.", "Missing 66 (short number). Response: “How many hundreds?”", tell="“Check every number.”",
+          tools=[NL(0, 1000, [718])]),
+        N("In this problem one side is in parts.", "300 + 90 + 2 is 392, so the sides are equal.", ["Add the parts: 392.", "392 and 392.", "Write =."],
+          "Frame: “392 is equal to 392.”", "Make 300 + 90 + 2 with counters.", "Writing &gt; (more digits). Response: “Add the parts first.”",
+          tell="“Find the number first.”", tools=[PV(392)]),
+        N("In this problem we choose the greatest.", "Look at the hundreds: 8 is most. 849 and 839: 4 tens beats 3 tens.", ["Hundreds: 4, 4, 8, 8.", "8 is most.", "Tens: 4 and 3.", "Circle 849."],
+          "Read each number aloud.", "Cross out 489 and 498 first.", "Circling 498 (9 tens). Response: “Hundreds first.”", tell="“Hundreds first, then tens.”", tools=[PV(849)]),
+        N("In this problem we compare times.", "200 has 2 hundreds; 185 has 1 hundred. A is longer.", ["Hundreds: 2 and 1.", "200 is greater.", "Write A and explain."],
+          "Frame: “Film A lasts longer because 200 is greater than 185.”", "Give the frame on a card.", "Choosing B (8 tens). Response: “Hundreds first.”",
+          tell="“Explain with hundreds.”", reveals="Explains a comparison. Skip if overloaded.", tools=[NL(100, 200, [185, 200])]),
+        N("In this problem we find a missing digit.", "The hundreds match. The tens of 621 is 2, so the missing tens digit must be less than 2.",
+          ["Hundreds: 6 and 6.", "Tens: 2 and ?.", "? must be 0 or 1.", "Check: 604 and 614 are less."],
+          "Frame: “The digit can be ___.”", "Try each digit with counters.", "Writing 3. Response: “Is 634 less than 621?”", tell="“Try a digit. Check it.”",
+          reveals="Reasons with place value. Skip if overloaded.", tools=[PV(621)]),
+    ],
+    "exit": [
+        N("In this problem we write a sign.", "Same hundreds; 3 tens is less than 8 tens.", ["Hundreds same.", "Tens: 3 and 8.", "Write &lt;."], "Read the question aloud.",
+          "Read aloud.", "Writing &gt;. Note it; do not correct now.", reveals="Compares tens when hundreds match."),
+        N("In this problem we circle all the greater numbers.", "540 and 454 are greater than 450.", ["Check each number.", "Circle 540 and 454."], "Read the question aloud.",
+          "Read aloud.", "Circling 445. Note it for tomorrow.", reveals="Compares many numbers to one."),
+    ],
+})

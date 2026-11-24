@@ -3,7 +3,8 @@ Sources: WRM Y3 Autumn Block 2 Step 14 teaching slides, worksheet, TA pre-teach 
 (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 and place value counters in a Hundreds / Tens / Ones
 chart beside the written column method; the 10 tens that become 1 hundred sit in a dashed ring, and the carried
 digit is written small under the answer (defs/_w07_g2.py). Plain calculations get grid paper on the sheet."""
-from lessons import BOX, SBOX, yes_no, choices, lines, _gd
+from lessons import BOX, SBOX, yes_no, choices, lines
+from defs._yb18 import gd as _gd
 from defs._w07_g2 import pvc, colm, side, speech, sorter, frame, eqn, eq, pick
 
 L = dict(
@@ -14,19 +15,6 @@ L = dict(
     ican="I can add two 3-digit numbers and exchange 10 tens for 1 hundred.",
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 14",
-    warm_domains=["Time", "Money", "Shapes", "Multiply"],
-    warm=[
-        dict(low=dict(q=f'Lunch starts at 12 o’clock. It lasts 1 hour. It ends at {SBOX} o’clock.', a="1 o’clock",
-                      slide="Lunch starts at 12 o’clock. It lasts 1 hour. It ends at ___ o’clock."),
-             high=dict(q=f'School starts at 7:30. Break is 2 hours later. Break is at {SBOX}', a="9:30",
-                       slide="School starts at 7:30. Break is 2 hours later. Break is at ___")),
-        dict(low=dict(q=f'<p class="big">3 nickels = {SBOX}¢</p>', a="15¢", slide="3 nickels = ___¢"),
-             high=dict(q=f'<p class="big">1 quarter and 4 dimes = {SBOX}¢</p>', a="65¢", slide="1 quarter and 4 dimes = ___¢")),
-        dict(low=dict(q=f'A triangle has {SBOX} vertices.', a="3", slide="A triangle has ___ vertices."),
-             high=dict(q=f'A square-based pyramid has {SBOX} faces.', a="5", slide="A square-based pyramid has ___ faces.")),
-        dict(low=dict(q=f'<p class="big">5 × 6 = {SBOX}</p>', a="30", slide="5 × 6 = ___"),
-             high=dict(q=f'<p class="big">40 ÷ 5 = {SBOX}</p>', a="8", slide="40 ÷ 5 = ___")),
-    ],
     prereq=[
         dict(q=f'<p class="big">7 tens + 6 tens = {SBOX} tens</p>', a="13 tens", slide="7 tens + 6 tens = ___ tens"),
         dict(q=f'<p class="big">13 tens = {SBOX} hundred {SBOX} tens</p>', a="1 hundred 3 tens", slide="13 tens = ___ hundred ___ tens"),
@@ -40,11 +28,11 @@ L = dict(
     ),
     ido=[
         dict(prompt="Use base 10. Work out 243 + 172.", svg=side(pvc([(2, 4, 3), (1, 7, 2), (3, 11, 5)], kind="b", ring=[(2, 1)]), colm("243", "172")),
-             work=eq("Tens: 4 + 7 = {S} tens = 1 hundred {S} ten") + eqn("243 + 172 = {B}"),
+             work=eqn("243 + 172 = {B}"),
              a="Ones 3 + 2 = 5 · Tens 4 + 7 = 11 tens = 1 hundred 1 ten · Hundreds 2 + 1 + 1 = 4 · 243 + 172 = 415",
              notes="DO: Point to the ones. SAY: '3 ones + 2 ones = 5 ones.' Then the tens: '4 tens + 7 tens = 11 tens. That is 10 or more, so I exchange.' Ring 10 rods, swap them for 1 flat. '11 tens = 1 hundred and 1 ten.' Write 1 in the tens, the small 1 under the hundreds. '2 + 1 + 1 = 4 hundreds. 415.' ASK: 'Where did the new hundred come from?'"),
         dict(prompt="Omar scores 371 points. Mariam scores 263 points. How many points altogether?", svg=side(pvc([(3, 7, 1), (2, 6, 3)]), colm("371", "263")),
-             work=eq("Tens: 7 + 6 = {S} tens") + eqn("371 + 263 = {B}"),
+             work=eqn("371 + 263 = {B}"),
              a="Ones 4 · Tens 13 tens = 1 hundred 3 tens · Hundreds 3 + 2 + 1 = 6 · 634 points",
              notes="THINK ALOUD: 'Ones first: 1 + 3 = 4.' 'Tens: 7 tens + 6 tens = 13 tens. Exchange 10 tens for 1 hundred.' Move 10 counters out, put one 100 counter in the hundreds. Write 3 in the tens, a small 1 under the hundreds. 'Hundreds: 3 + 2 + 1 = 6. 634 points.' Stress: add the new hundred."),
         dict(prompt="Tiny says 257 + 161 = 318. Is Tiny correct?", svg=side(speech("Tiny", "257 + 161 = 318", 210), colm("257", "161")),
@@ -54,13 +42,13 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Use place value counters. Work out 254 + 162.", svg=side(pvc([(2, 5, 4), (1, 6, 2)]), colm("254", "162")),
-             work=eq("Tens: 5 + 6 = {S} tens") + eqn("254 + 162 = {B}"), a="11 tens · 254 + 162 = 416",
+             work=eqn("254 + 162 = {B}"), a="11 tens · 254 + 162 = 416",
              notes="Partners: A makes the numbers with counters, B writes the columns. ASK: 'Ones: 10 or more?' (no, 6). 'Tens: 5 + 6 = 11 tens. Exchange?' (yes). Both say the stem, then add the hundreds with the new one."),
         dict(prompt="Where is the exchange? Write each addition in the table.", svg=sorter(["365 + 172", "438 + 245", "281 + 446", "527 + 216"]), work="",
              a="Across a 10: 438 + 245, 527 + 216 · Across a 100: 365 + 172, 281 + 446",
              notes="SAY: 'Do not work them out. Look at each column.' Ones make 10 or more: across a 10. Tens make 10 or more: across a 100. Thumbs up for the ones, hands on head for the tens. Cold call: 'How do you know?'"),
         dict(prompt="Work out 637 + 295. How many exchanges?", svg=colm("637", "295"),
-             work=frame("Exchanges: " + pick("1", "2")) + eqn("637 + 295 = {B}"),
+             work=frame("How many exchanges?") + choices(["1", "2"]) + eqn("637 + 295 = {B}"),
              a="2 exchanges: 12 ones, 13 tens · 637 + 295 = 932",
              notes="SAY: 'Ones: 7 + 5 = 12. Exchange: 1 ten, 2 ones.' 'Tens: 3 + 9 + 1 = 13 tens. Exchange again: 1 hundred, 3 tens.' 'Hundreds: 6 + 2 + 1 = 9.' ASK: 'What is each small 1 worth?' (1 ten, then 1 hundred)."),
         dict(prompt="What are the missing digits?", svg=colm("3?6", "28?", ans="627"),
@@ -243,3 +231,33 @@ for p, g in zip(L["exit"], [
         watch="Circling True (4 + 5 = 9 only). Note who forgets the new ten.",
         reveals="Checks the tens after the ones exchange."),
 ]): p["guide"] = g
+
+# ---------- yb19 upgrade (24 Nov): 4-box spaced warm-up, student line, intro and tools on every problem ----------
+from defs._yb19 import upgrade, E, col, pvx, calc, Wm, wq, big  # noqa: E402
+from lessons import coins_svg  # noqa: E402
+
+WARM4 = [
+    calc("90 + 40 =", "130", "Addition", "fluency"),
+    Wm(big("5 × 6 = {B}"), "30", "5 × 6 = ___", "Multiplication", "last week"),
+    Wm(big("A triangle has {B} vertices."), "3", "A triangle has ___ vertices.", "Shape", "last month"),
+    Wm(wq("How much money?", coins_svg([25, 10, 5]), "{B} dh"), "40 dh", "How much money? 25 dh, 10 dh, 5 dh", "Money", "last term"),
+]
+L["youdo"][7]["multistep"] = True
+L["youdo"][3]["multistep"] = False   # one step: the column frame is enough
+upgrade(L, {
+    "prereq": [E("In this problem we add tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we exchange 10 tens for 1 hundred.", pvx(130)),
+               E("In this problem we add with an exchange in the ones.", col("+", 156, 128))],
+    "ido": [E("In this problem we add with base 10.", pvx(243), col("+", 243, 172)), E("In this problem Omar and Mariam score points.", col("+", 371, 263)),
+            E("In this problem we check Tiny's answer.", col("+", 257, 161))],
+    "wedo": [E("In this problem we add with counters.", pvx(254), col("+", 254, 162)), E("In this problem we find where the exchange is.", pvx(365)),
+             E("In this problem we count 2 exchanges.", col("+", 637, 295)), E("In this problem we find missing digits.", col("+", 346, 281))],
+    "youdo": [E("In this problem we complete a column addition.", col("+", 281, 436)), E("In this problem we use a chart, then columns.", pvx(187), col("+", 187, 471)),
+              E("In this problem we add on grid paper.", col("+", 392, 144)), E("In this problem we add 2 sets of stickers.", col("+", 248, 390)),
+              E("In this problem we check Tiny's idea.", col("+", 345, 258)), E("In this problem we sort by the exchange.", pvx(482)),
+              E("In this problem we find missing digits.", col("+", 466, 253)), E("In this problem we add 2 scores in 2 steps.", col("+", 277, 114), col("+", 277, 391))],
+    "exit": [E("In this problem we add across a hundred.", col("+", 284, 135)), E("In this problem we decide true or false.", col("+", 245, 356))],
+}, WARM4, "In this lesson we will add two 3-digit numbers. When the tens make 10 or more, we exchange 10 tens for 1 hundred.",
+   "Use rods for 90 + 40; draw 5 groups of 6; point to each corner of a paper triangle; count coins from the biggest.")
+for _sec in ("ido", "wedo"):
+    for _p in L[_sec]: _p.setdefault("multistep", False)
+L["wedo"].append(L["ido"].pop(2))   # the Tiny check becomes the last We Do (2 modeled I Do keep the sheet in its cap)
