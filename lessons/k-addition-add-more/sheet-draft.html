@@ -157,7 +157,9 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
-body[data-level="1"] .gridpad, body[data-level="2"] .gridpad { height: 24.6mm; }
+body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: 24.6mm; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
