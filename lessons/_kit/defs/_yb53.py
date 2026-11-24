@@ -187,3 +187,26 @@ def letters(txt, fs=72, gap=46):
     b = "".join(f'<text x="{10+i*(fs*0.7+gap)+fs*0.35:.0f}" y="{fs+4}" font-family="Arial, sans-serif" font-size="{fs}" font-weight="700" '
                 f'text-anchor="middle">{c}</text>' for i, c in enumerate(txt))
     return nc(svg._svg(20 + len(txt) * (fs * 0.7 + gap) - gap, fs + 20, b))
+
+
+def rline(lo, hi, t, lab, mid=None, w=460, fs=34, blank=False):
+    """a rounding number line from lo to hi (labels), the halfway point (mid label, dashed tick) and a red arrow at
+    t (0..1) with its amount above. blank=True leaves an empty box over the arrow instead (write the amount)."""
+    y0, x0, L = 130, 66, w - 132
+    X = lambda u: x0 + u * L
+    b = (f'<line x1="{x0-20}" y1="{y0}" x2="{x0+L+20}" y2="{y0}" stroke="{INK}" stroke-width="3"/>'
+         + "".join(f'<line x1="{X(i/10):.1f}" y1="{y0-(14 if i in (0, 10) else 8)}" x2="{X(i/10):.1f}" y2="{y0+(14 if i in (0, 10) else 8)}" '
+                   f'stroke="{INK}" stroke-width="{3 if i in (0, 10) else 1.6}"/>' for i in range(11))
+         + f'<text x="{X(0)}" y="{y0+44}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{lo}</text>'
+         + f'<text x="{X(1)}" y="{y0+44}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{hi}</text>')
+    if mid:
+        b += (f'<line x1="{X(.5)}" y1="{y0-22}" x2="{X(.5)}" y2="{y0+22}" stroke="{GRN}" stroke-width="3" stroke-dasharray="6 4"/>'
+              f'<text x="{X(.5)}" y="{y0+44}" {F} font-size="{fs-4}" fill="{GRN}" font-weight="700" text-anchor="middle">{mid}</text>')
+    xa = X(t)
+    b += f'<polygon points="{xa},{y0-6} {xa-11},{y0-30} {xa+11},{y0-30}" fill="{RED}"/><line x1="{xa}" y1="{y0-30}" x2="{xa}" y2="{y0-52}" stroke="{RED}" stroke-width="4"/>'
+    if blank:
+        b += f'<rect x="{xa-55}" y="{y0-112}" width="110" height="52" fill="white" stroke="{RED}" stroke-width="2.4"/>'
+    else:
+        b += f'<text x="{xa}" y="{y0-62}" {F} font-size="{fs}" font-weight="700" fill="{RED}" text-anchor="middle">{lab}</text>'
+    out = svg._svg(w, y0 + 56, b)
+    return W(out) if blank else out
