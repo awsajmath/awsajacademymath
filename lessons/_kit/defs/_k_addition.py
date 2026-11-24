@@ -172,7 +172,7 @@ def nline(start=None, jumps=0, circles=(), lo=0, hi=10, unit=50, blanks=(), writ
         for j in range(jumps):
             a, b = x0 + (start - lo + j) * unit, x0 + (start - lo + j + 1) * unit
             body += (f'<path d="M{a+3},{y0-14} Q{(a+b)/2},{y0-62} {b-3},{y0-14}" fill="none" stroke="{RED}" stroke-width="3"/>'
-                     f'<polygon points="{b-3},{y0-13} {b-12},{y0-24} {b+1},{y0-26}" fill="{RED}"/>')
+                     + svg.arc_head((a+b)/2, y0-62, b-3, y0-14, RED))
     s = svg._svg(W, y0 + 32 + fs, body)
     return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
 

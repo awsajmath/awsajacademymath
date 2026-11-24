@@ -5,6 +5,7 @@ Not a lesson (the leading underscore stops auto-loading).
 Colors: x (across) is blue, y (up) is red, on every grid, table and slide. Pattern A gives x; pattern B gives y.
 Every drawing with a blank to fill gets data-write="1" so the sheet gives it more room."""
 import re
+import svg
 from svg import _svg
 
 _F = 'font-family="Andika, sans-serif"'
@@ -252,12 +253,12 @@ def seq_table(rows, cw=56, ch=56, hw=124, jumps=True, link=None, term_head=True,
                 if r == 0:
                     y0 = top
                     b += (f'<path d="M{x1} {y0-2} Q{(x1+x2)/2} {y0-24} {x2} {y0-4}" fill="none" stroke="{col}" stroke-width="2"/>'
-                          f'<polygon points="{x2-6},{y0-11} {x2+1},{y0-2} {x2+4},{y0-12}" fill="{col}"/>')
+                          + svg.arc_head((x1+x2)/2, y0-24, x2, y0-4, col, 11, 6))
                     b += _t((x1 + x2) / 2, y0 - 19, lab, 18, col, "700")
                 else:
                     y0 = top + 2 * ch
                     b += (f'<path d="M{x1} {y0+2} Q{(x1+x2)/2} {y0+24} {x2} {y0+4}" fill="none" stroke="{col}" stroke-width="2"/>'
-                          f'<polygon points="{x2-6},{y0+11} {x2+1},{y0+2} {x2+4},{y0+12}" fill="{col}"/>')
+                          + svg.arc_head((x1+x2)/2, y0+24, x2, y0+4, col, 11, 6))
                     b += _t((x1 + x2) / 2, y0 + 32, lab, 18, col, "700")
                     H = top + 2 * ch + 36
     W = 4 + hw + n * cw + 4
@@ -265,7 +266,7 @@ def seq_table(rows, cw=56, ch=56, hw=124, jumps=True, link=None, term_head=True,
         x0 = W + 4
         ya, yb = top + ch / 2, top + ch * 1.5
         b += (f'<path d="M{x0} {ya} Q{x0+26} {ya} {x0+26} {(ya+yb)/2} Q{x0+26} {yb} {x0+8} {yb}" fill="none" stroke="{ORANGE}" stroke-width="3"/>'
-              f'<polygon points="{x0+14},{yb-7} {x0+2},{yb} {x0+14},{yb+7}" fill="{ORANGE}"/>')
+              + svg.arc_head(x0+26, yb, x0+4, yb, ORANGE, 13, 7))
         if link == "":
             blank = True
             b += _t(x0 + 46, (ya + yb) / 2 + 10, "×", 30, ORANGE, "700")
