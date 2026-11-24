@@ -72,7 +72,7 @@ L = dict(
              svg=svg.side_by_side(pv3(0, 5, 1, kinds=("h", "h", "o")), svg.speech("Tiny", "My number is 51.", 200), gap=20),
              work=yes_no() + eq("The number is {B}."), a="No. The 100 counters are in the tens column. The number is 501"),
         dict(stars=3, multistep=True, prompt="Tommy has 4 hundreds, 21 tens and 14 ones. Find Tommy's number.",
-             work=eq("{B}"), a="624 (400 + 210 + 14)"),
+             work="", a="624 (400 + 210 + 14)"),
         dict(stars=3, multistep=False, prompt="Mo makes a number with 6 counters. 3 are hundreds. The rest are tens or ones. Find 2 numbers Mo could make.",
              svg=counters_loose("hhh", r=22, cols=3), work=eqs("{B}", "{B}"), a="Any 2 of 330, 321, 312, 303"),
     ],

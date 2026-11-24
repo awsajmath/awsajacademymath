@@ -35,8 +35,8 @@ L = dict(
     ],
     intro=dict(
         vocab=[("exchange", "swap 10 ones for 1 ten"), ("ones", "single cubes"), ("tens", "rods worth 10")],
-        svg=to_chart([(3, 6), (2, 5), (5, 11)], sign=["+", "="], ring=[2]),
-        rule="Add the ones. 10 ones or more? Exchange 10 ones for 1 ten. Then add the tens.",
+        svg=to_chart([(5, 11)], ring=[0], s=16, cs=26),
+        rule="36 + 25: 5 tens and 11 ones. Add the ones. 10 ones or more? Exchange 10 ones for 1 ten. Then add the tens: 61.",
         stem="___ ones = 1 ten and ___ ones, so I exchange.",
     ),
     ido=[
@@ -46,9 +46,6 @@ L = dict(
         dict(prompt="Use base 10. Work out 45 + 37.", svg=to_chart([(4, 5), (3, 7)], s=16, cs=24),
              work=eq("5 + 7 = {B} ones") + eq("45 + 37 = {B}"), a="12 ones = 1 ten 2 ones · 82",
              notes="THINK ALOUD: 'Ones first. 5 ones + 7 ones = 12 ones. 12 is more than 10, so I exchange: 1 ten and 2 ones.' Move the new rod to the tens. 'Now the tens: 4 tens + 3 tens + 1 ten = 8 tens. 8 tens and 2 ones is 82.'"),
-        dict(prompt="Tiny says 27 + 36 = 513. Is Tiny correct?", svg=to_chart([(2, 7), (3, 6)], s=16, cs=24),
-             work=yes_no() + eq("27 + 36 = {B}"), a="No. 13 ones = 1 ten and 3 ones. 27 + 36 = 63",
-             notes="SAY: 'Tiny has 5 tens and 13 ones and wrote 513.' ASK: 'Can we have 13 in the ones?' (No, 9 or less.) Exchange 10 ones for 1 ten: 6 tens and 3 ones = 63."),
     ],
     wedo=[
         dict(prompt="Use base 10. Work out 38 + 24.", svg=to_chart([(3, 8), (2, 4)], s=16, cs=24), work=eq("38 + 24 = {B}"),
@@ -102,7 +99,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 ones for 1 ten</li><li><b>ones</b> = single cubes</li><li><b>tens</b> = rods worth 10</li></ul>
 <h4>Teacher words</h4><ul><li>“Do we need to make an exchange? How do you know?”</li><li>“Swap ten ones for one ten. Move it to the tens.”</li><li>“Now add all the tens. Do not forget the new one.”</li></ul>
 <h4>Routine</h4><p>Add the ones, check for 10 or more, exchange, add the tens, say it. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count ones past 10 and exchange (14 ones = 1 ten 4 ones).</li><li>Build both numbers in the chart.</li><li>Add the ones; 10 or more? Exchange.</li><li>Add the tens, including the new ten.</li><li>Recombine and write the number sentence.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Count ones past 10 and exchange (14 ones = 1 ten 4 ones).</li><li>Build both numbers in the chart.</li><li>Add the ones; 10 or more? Exchange.</li><li>Add the tens, including the new ten.</li><li>Write the number sentence.</li></ol>
 <h4>Watch for</h4><ul><li><b>“5 tens 13 ones = 513” (Tiny):</b> “13 ones is 1 ten and 3 ones. Exchange.”</li><li><b>Forgets the new ten:</b> “You made a new ten. Count it with the tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A moves the cubes and says “10 or more?”, partner B makes the exchange; swap.</p>
 <h4>Watch for</h4><ul><li><b>Never exchanges:</b> “Ten or more ones? Then swap for a ten.”</li><li><b>Predicting from the tens:</b> only the ones decide.</li></ul>
@@ -146,10 +143,6 @@ for p, g in zip(L["ido"], [
         ell="Point to “ones” then “tens” on the chart as you think aloud; students say the stem with you.",
         tier2="Move the new rod physically into the tens column before counting the tens.",
         watch="Forgetting the exchanged ten (answer 72). Response: “You made a new ten. Count it with the tens.”"),
-    _gd(point="The ones place holds 9 or less.", say="“Can we write 13 in the ones?”", student="“Tiny is wrong. 13 ones is 1 ten and 3 ones. 63.”",
-        ell="Pre-teach “correct” and “wrong” with thumbs up and down. Frame: “Tiny is ___ because…”",
-        tier2="Forced choice: “Is it 513 or 63?” Then build it to check.",
-        watch="Writing 513: “13 ones is 1 ten and 3 ones. Exchange.”", reveals="Whether students see why the exchange must happen."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Decide: exchange or not?", say="“Do I need to make an exchange?”",
@@ -261,8 +254,6 @@ upall(L, {
         dict(intro="In this problem we add 45 and 37.", tools=[PV(82), {"k": "bundles", "tens": 7, "ones": 12}],
              steps=["Ones: 5 + 7 = 12.", "12 is 10 or more: exchange.", "Tens: 4 + 3 + 1 = 8.", "Write 82."],
              point="Add the ones first: they can make a new ten. The new ten joins the tens."),
-        dict(intro="In this problem we check Tiny's answer, 513.", tools=[PV(63)],
-             steps=["Ones: 7 + 6 = 13.", "13 ones = 1 ten and 3 ones.", "Tens: 2 + 3 + 1 = 6.", "27 + 36 = 63, not 513."]),
     ],
     "wedo": [
         dict(intro="In this problem we add 38 and 24.", tools=[PV(62)], steps=["Ones: 8 + 4 = 12.", "Exchange: 1 ten and 2 ones.", "Tens: 3 + 2 + 1 = 6.", "Write 62."]),

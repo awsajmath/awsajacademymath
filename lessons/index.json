@@ -1426,8 +1426,8 @@
    "title": "Decimal sequences",
    "path": "lessons/g4-decimal-sequences/",
    "sheet": "lessons/g4-decimal-sequences/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g4-decimal-sequences/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 9",
    "ccss": ""
   },
@@ -2232,7 +2232,8 @@
    "title": "Count from 20 to 50",
    "path": "lessons/k-count-from-20-to-50/",
    "sheet": "lessons/k-count-from-20-to-50/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-count-from-20-to-50/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 1",
    "ccss": "K.CC.A.1, 1.NBT.A.1"
   },

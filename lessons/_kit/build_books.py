@@ -735,6 +735,11 @@ def main(argv):
             p = os.path.join(gdir, fn)
             pages, fill = make_book(p, PAC, G, gname, [u], False, notes)
             ready = sum(1 for it in u['items'] if it['sheet'])
+            if not ready:  # its only lessons vanished while we read them (another build is rewriting them)
+                os.remove(p)
+                books.append({'label': lab, 'name': u['name'], 'weeks': f'{wk} · {dates}', 'ready': 0, 'total': len(u['items']),
+                              'pages': 0, 'mb': 0, 'href': '', 'none': True})
+                continue
             keep.add(fn)
             mb = os.path.getsize(p) / 1e6
             books.append({'label': lab, 'name': u['name'], 'weeks': f'{wk} · {dates}', 'ready': ready, 'total': len(u['items']),

@@ -21,7 +21,7 @@ L = dict(
     wrm="WRM Year 4 · Autumn Block 1 · Step 1",
     prereq=[
         dict(q=f'Circle what a flat is worth.{vis(svg.base10_hto(1, 0, 0, s=6))}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
-        dict(q=eqs("100 + 100 + 100 + 100 = []", fs=30, bw=64, bh=46), a="400", slide="100 + 100 + 100 + 100 = ___"),
+        dict(q=f'Count in 100s.{big(f"4 hundreds = {BOX}")}', a="400", slide="4 hundreds = ___"),
         dict(q=f'Write the number.{vis(svg.pv_counters(0, 3, 5, r=14))}{big(BOX)}', a="35", slide="What number is shown?"),
     ],
     intro=dict(
@@ -223,7 +223,7 @@ upgrade(L, warm4=[
    extra={
     "prereq": [
         dict(intro="In this problem we find what a flat is worth.", steps=["Count the rods in a flat: 10.", "10 tens = 100.", "Circle 100."], tools=[PV(100)]),
-        dict(intro="In this problem we add four 100s.", steps=["Count in 100s: 100, 200, 300, 400.", "Write 400."], tools=[PV(400)]),
+        dict(intro="In this problem we find 4 hundreds.", steps=["Count in 100s: 100, 200, 300, 400.", "Write 400."], tools=[PV(400)]),
         dict(intro="In this problem we read 3 tens and 5 ones.", steps=["Count the 10 counters: 10, 20, 30.", "Count on the 1 counters: 31 … 35.", "Write 35."], tools=[PV(35)]),
     ],
     "ido": [
