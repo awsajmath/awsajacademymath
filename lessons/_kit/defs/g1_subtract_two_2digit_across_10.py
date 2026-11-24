@@ -28,9 +28,9 @@ L = dict(
              high=dict(q=f'A square and a triangle have {SBOX} corners altogether.', a="7", slide="A square and a triangle have ___ corners altogether.")),
     ],
     prereq=[
-        dict(q='<p class="big">13 − 3 =</p>', calc=True, a="10", slide="13 − 3 = ___"),
+        dict(q=f'Circle the answer.<p class="big">13 − 3</p>{choices([10, 13, 16])}', a="10", slide="13 − 3: circle 10, 13 or 16."),
         dict(q=f'<div class="vis">{svg.rod(10, 12)}</div><p class="frame">1 ten = {SBOX} ones</p>', a="10", slide="1 ten = ___ ones"),
-        dict(q='<p class="big">15 − 6 =</p>', calc=True, a="9", slide="15 − 6 = ___"),
+        dict(q=f'Circle the answer.<p class="big">15 − 6</p>{choices([9, 11, 21])}', a="9", slide="15 − 6: circle 9, 11 or 21."),
     ],
     intro=dict(
         vocab=[("exchange", "swap 1 ten for 10 ones"), ("not enough", "too few to take away"), ("ones", "single cubes")],
@@ -39,7 +39,7 @@ L = dict(
         stem="There are not enough ones, so I exchange 1 ten for 10 ones.",
     ),
     ido=[
-        dict(wide=True, prompt="Work out 34 − 5. There are only 4 ones.", svg=svg.side_by_side(to_chart([(3, 4)], s=14, cs=22), to_chart([(2, 14)], cross=[(0, 5)], ghost={0: 1}, s=14, cs=22), gap=40),
+        dict(prompt="Work out 34 − 5. There are only 4 ones.", svg=svg.stack(to_chart([(3, 4)], s=14, cs=22), to_chart([(2, 14)], cross=[(0, 5)], ghost={0: 1}, s=14, cs=22), gap=16),
              work=eq("34 = 2 tens and {S} ones") + eq("34 − 5 = {B}"), a="34 = 2 tens and 14 ones · 34 − 5 = 29",
              notes="SAY: 'Ron wants to take away 5 ones. There are only 4 ones. Not enough!' DO: Take 1 rod, swap it for 10 cubes. 'Now there are 2 tens and 14 ones. It is still 34.' Cross out 5 ones: '14 − 5 = 9 ones. 2 tens and 9 ones is 29.'"),
         dict(prompt="Use base 10. Work out 43 − 16.", svg=to_chart([(3, 13)], cross=[(1, 6)], ghost={0: 1}, s=14, cs=22),
@@ -68,14 +68,14 @@ L = dict(
         dict(stars=1, prompt="", work=calc("33 − 17"), calc=True, a="16"),
         dict(stars=2, prompt="Work out the missing part.", svg=bar(64, [18, None], [18, 46]), work=eq("64 − 18 = {B}"), a="46"),
         dict(stars=2, prompt="Work out the missing part.", svg=svg.part_whole(53, [46, None], r=38, gap=40), work=eq("53 − 46 = {B}"), a="7"),
-        dict(stars=2, wide=True, work_grid=True, prompt="Mo has 33 bricks. Kim has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.",
+        dict(stars=2, work_grid=True, prompt="Mo has 33 bricks. Kim has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.",
              work=eq("33 + 19 = {B}") + eq("33 − 19 = {B}"), a="52 altogether · Mo has 14 more"),
         dict(stars=3, prompt="Find the difference between 94 and 37.", svg=bar(94, [37, None], [37, 57]), work=eq("94 − 37 = {B}"), a="57"),
-        dict(stars=3, wide=True, prompt="74 − 28 = 46. Write 3 more facts. Do not work them out!", work=eq("{B} + {B} = {B}") + eq("{B} + {B} = {B}") + eq("{B} − {B} = {B}"),
+        dict(stars=3, prompt="74 − 28 = 46. Write 3 more facts. Do not work them out!", work=eq("{B} + {B} = {B}") + eq("{B} + {B} = {B}") + eq("{B} − {B} = {B}"),
              a="28 + 46 = 74 · 46 + 28 = 74 · 74 − 46 = 28"),
     ],
     exit=[
-        dict(wide=True, prompt="Use base 10. Work out 43 − 25. Do you need to exchange?", svg=to_chart([(4, 3)], s=14, cs=22, write=True),
+        dict(prompt="Use base 10. Work out 43 − 25. Do you need to exchange?", svg=to_chart([(4, 3)], s=14, cs=22, write=True),
              work=yes_no() + eq("43 − 25 = {B}"), a="Yes (3 − 5) · 43 − 25 = 18"),
         dict(wide=True, prompt="Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?",
              work=eq("65 − 29 = {B}"), a="Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36"),

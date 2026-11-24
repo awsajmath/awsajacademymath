@@ -475,3 +475,15 @@ def slots(n=3, w=64, h=52, gap=26, fs=34):
         if i < n - 1:
             b += f'<text x="{x+w+gap/2}" y="{4+h}" {F} font-size="{fs}" text-anchor="middle">,</text>'
     return W(svg._svg(8 + n * w + (n - 1) * gap, h + 8, b))
+
+
+def unit_slots(labels=("A", "B", "C"), w=60, h=52, gap=60, fs=40):
+    """stacked unit fractions to complete: 1 over a bar over an empty write-in box, one per label."""
+    b = ""
+    for i, lab in enumerate(labels):
+        x = 4 + i * (w + gap)
+        b += (f'<text x="{x+w/2}" y="{fs*0.9}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">1</text>'
+              f'<line x1="{x}" y1="{fs*1.15}" x2="{x+w}" y2="{fs*1.15}" stroke="{INK}" stroke-width="3"/>'
+              f'<rect x="{x}" y="{fs*1.3}" width="{w}" height="{h}" fill="white" stroke="{INK}" stroke-width="2.4" data-cell="1"/>'
+              f'<text x="{x+w/2}" y="{fs*1.3+h+30}" {F} font-size="26" font-weight="700" text-anchor="middle">{lab}</text>')
+    return W(svg._svg(8 + len(labels) * (w + gap) - gap, fs * 1.3 + h + 40, b))

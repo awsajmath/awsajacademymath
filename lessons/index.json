@@ -414,6 +414,17 @@
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
   {
+   "id": "G2_Measure_in_metres_and_centimetres",
+   "grade": "G2",
+   "title": "Measure in metres and centimetres",
+   "path": "lessons/g2-measure-in-metres-and-centimetres/",
+   "sheet": "lessons/g2-measure-in-metres-and-centimetres/sheet.pdf",
+   "extra": "lessons/g2-measure-in-metres-and-centimetres/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 1",
+   "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
+  },
+  {
    "id": "G2_Measure_set_of_objects_nearest_unit",
    "grade": "G2",
    "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -513,6 +524,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 3",
    "ccss": "2.OA.C.4, 3.OA.B.5"
+  },
+  {
+   "id": "G2_Show_measurement_data_on_a_line_plot",
+   "grade": "G2",
+   "title": "Show measurement data on a line plot",
+   "path": "lessons/g2-show-measurement-data-on-a-line-plot/",
+   "sheet": "lessons/g2-show-measurement-data-on-a-line-plot/sheet.pdf",
+   "extra": "lessons/g2-show-measurement-data-on-a-line-plot/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #18",
+   "ccss": "2.MD.D.9"
   },
   {
    "id": "G2_One_step_word_problems_bar_models",
@@ -655,6 +677,17 @@
    "ccss": "3.NF.A.1"
   },
   {
+   "id": "G3_Distributive_and_additive_area",
+   "grade": "G3",
+   "title": "Distributive and additive area",
+   "path": "lessons/g3-distributive-and-additive-area/",
+   "sheet": "lessons/g3-distributive-and-additive-area/sheet.pdf",
+   "extra": "lessons/g3-distributive-and-additive-area/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #29",
+   "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
+  },
+  {
    "id": "G3_Efficient_multiplication",
    "grade": "G3",
    "title": "Efficient multiplication",
@@ -705,6 +738,17 @@
    "ccss": "2.NBT.B.8, 4.NBT.A.1"
   },
   {
+   "id": "G3_Find_the_rule_in_an_input_output_table",
+   "grade": "G3",
+   "title": "Find the rule in an input-output table",
+   "path": "lessons/g3-find-the-rule-in-an-input-output-table/",
+   "sheet": "lessons/g3-find-the-rule-in-an-input-output-table/sheet.pdf",
+   "extra": "lessons/g3-find-the-rule-in-an-input-output-table/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #24",
+   "ccss": "3.OA.D.9"
+  },
+  {
    "id": "G3_Fractions_on_a_number_line",
    "grade": "G3",
    "title": "Fractions on a number line",
@@ -713,6 +757,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 7",
    "ccss": "3.NF.A.2"
+  },
+  {
+   "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+   "grade": "G3",
+   "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+   "path": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+   "sheet": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/sheet.pdf",
+   "extra": "lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #30",
+   "ccss": "3.MD.A.2"
   },
   {
    "id": "G3_Number_line_to_1000",
@@ -753,6 +808,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 3",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Partition_decimals",
+   "grade": "G3",
+   "title": "Partition decimals",
+   "path": "lessons/g3-partition-decimals/",
+   "sheet": "lessons/g3-partition-decimals/sheet.pdf",
+   "extra": "lessons/g3-partition-decimals/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Summer Block 1 · Step 3",
+   "ccss": "4.NF.C.6, 5.NBT.A.3.A"
   },
   {
    "id": "G3_Partition_numbers_to_1000",
@@ -984,6 +1050,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 5",
    "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Customary_capacity",
+   "grade": "G4",
+   "title": "Customary capacity: cups, pints, quarts and gallons",
+   "path": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+   "sheet": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #32",
+   "ccss": "4.MD.A.1"
   },
   {
    "id": "G4_Decompose_a_fraction",
@@ -1608,6 +1685,17 @@
    "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4"
   },
   {
+   "id": "K_Find_a_half_of_an_object_or_a_shape",
+   "grade": "K",
+   "title": "Find a half of an object or a shape",
+   "path": "lessons/k-find-a-half-of-an-object-or-a-shape/",
+   "sheet": "lessons/k-find-a-half-of-an-object-or-a-shape/sheet.pdf",
+   "extra": "lessons/k-find-a-half-of-an-object-or-a-shape/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Summer Block 2 · Step 2",
+   "ccss": "1.G.A.3"
+  },
+  {
    "id": "K_Find_a_part",
    "grade": "K",
    "title": "Find a part",
@@ -1677,6 +1765,17 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 2",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Recognise_a_half_of_an_object_or_a_shape",
+   "grade": "K",
+   "title": "Recognise a half of an object or a shape",
+   "path": "lessons/k-recognise-a-half-of-an-object-or-a-shape/",
+   "sheet": "lessons/k-recognise-a-half-of-an-object-or-a-shape/sheet.pdf",
+   "extra": "lessons/k-recognise-a-half-of-an-object-or-a-shape/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 2 · Step 1",
+   "ccss": "1.G.A.3"
   },
   {
    "id": "K_Systematic_number_bonds_within_10",
@@ -2145,6 +2244,28 @@
    "ccss": "K.G.A.1"
   },
   {
+   "id": "PK_Double_to_8_find_a_double",
+   "grade": "PK",
+   "title": "Double to 8 (find a double)",
+   "path": "lessons/pk-double-to-8-find-a-double/",
+   "sheet": "lessons/pk-double-to-8-find-a-double/sheet.pdf",
+   "extra": "lessons/pk-double-to-8-find-a-double/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 3 · Step 7",
+   "ccss": "K.OA.A.1"
+  },
+  {
+   "id": "PK_Double_to_8_make_a_double",
+   "grade": "PK",
+   "title": "Double to 8 (make a double)",
+   "path": "lessons/pk-double-to-8-make-a-double/",
+   "sheet": "lessons/pk-double-to-8-make-a-double/sheet.pdf",
+   "extra": "lessons/pk-double-to-8-make-a-double/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Spring Block 3 · Step 8",
+   "ccss": "K.OA.A.1"
+  },
+  {
    "id": "PK_Even_and_odd_sharing",
    "grade": "PK",
    "title": "Even and odd sharing",
@@ -2189,6 +2310,28 @@
    "ccss": ""
   },
   {
+   "id": "PK_Explore_grouping",
+   "grade": "PK",
+   "title": "Explore grouping",
+   "path": "lessons/pk-explore-grouping/",
+   "sheet": "lessons/pk-explore-grouping/sheet.pdf",
+   "extra": "lessons/pk-explore-grouping/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 3",
+   "ccss": "K.CC.B.5 (readiness)"
+  },
+  {
+   "id": "PK_Explore_height",
+   "grade": "PK",
+   "title": "Explore height",
+   "path": "lessons/pk-explore-height/",
+   "sheet": "lessons/pk-explore-height/sheet.pdf",
+   "extra": "lessons/pk-explore-height/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 4 · Step 3",
+   "ccss": "K.MD.A.1"
+  },
+  {
    "id": "PK_Explore_length",
    "grade": "PK",
    "title": "Explore length",
@@ -2209,6 +2352,28 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 5 · Step 3",
    "ccss": ""
+  },
+  {
+   "id": "PK_Explore_sharing",
+   "grade": "PK",
+   "title": "Explore sharing",
+   "path": "lessons/pk-explore-sharing/",
+   "sheet": "lessons/pk-explore-sharing/sheet.pdf",
+   "extra": "lessons/pk-explore-sharing/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 1",
+   "ccss": "K.CC.B.5 (readiness)"
+  },
+  {
+   "id": "PK_Explore_simple_patterns",
+   "grade": "PK",
+   "title": "Explore simple patterns",
+   "path": "lessons/pk-explore-simple-patterns/",
+   "sheet": "lessons/pk-explore-simple-patterns/sheet.pdf",
+   "extra": "lessons/pk-explore-simple-patterns/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 2 · Step 4",
+   "ccss": "Pre-K readiness (patterns; leads to K.OA)"
   },
   {
    "id": "PK_Explore_sorting_techniques",
@@ -2287,6 +2452,17 @@
    "ccss": "K.CC.B.4, K.CC.B.5"
   },
   {
+   "id": "PK_Find_9_and_10",
+   "grade": "PK",
+   "title": "Find 9 and 10",
+   "path": "lessons/pk-find-9-and-10/",
+   "sheet": "lessons/pk-find-9-and-10/sheet.pdf",
+   "extra": "lessons/pk-find-9-and-10/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 1",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
    "id": "PK_Find_a_balance",
    "grade": "PK",
    "title": "Find a balance",
@@ -2296,6 +2472,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Spring Block 2 · Step 2",
    "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "PK_Give_instructions_to_build",
+   "grade": "PK",
+   "title": "Give instructions to build",
+   "path": "lessons/pk-give-instructions-to-build/",
+   "sheet": "lessons/pk-give-instructions-to-build/sheet.pdf",
+   "extra": "lessons/pk-give-instructions-to-build/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 5 · Step 7",
+   "ccss": "K.G.A.1"
   },
   {
    "id": "PK_Grouping",
@@ -2408,6 +2595,17 @@
    "ccss": ""
   },
   {
+   "id": "PK_Match_objects",
+   "grade": "PK",
+   "title": "Match objects",
+   "path": "lessons/pk-match-objects/",
+   "sheet": "lessons/pk-match-objects/sheet.pdf",
+   "extra": "lessons/pk-match-objects/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Autumn Block 1 · Step 1",
+   "ccss": "K.MD.B.3 (readiness)"
+  },
+  {
    "id": "PK_Match_pictures_and_objects",
    "grade": "PK",
    "title": "Match pictures and objects",
@@ -2438,6 +2636,28 @@
    "extra": "lessons/pk-order-and-sequence-time/extra.pdf",
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 4 · Step 6",
+   "ccss": ""
+  },
+  {
+   "id": "PK_Patterns_and_relationships",
+   "grade": "PK",
+   "title": "Patterns and relationships",
+   "path": "lessons/pk-patterns-and-relationships/",
+   "sheet": "lessons/pk-patterns-and-relationships/sheet.pdf",
+   "extra": "lessons/pk-patterns-and-relationships/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 6 · Step 2",
+   "ccss": ""
+  },
+  {
+   "id": "PK_Patterns_in_the_environment",
+   "grade": "PK",
+   "title": "Patterns in the environment",
+   "path": "lessons/pk-patterns-in-the-environment/",
+   "sheet": "lessons/pk-patterns-in-the-environment/sheet.pdf",
+   "extra": "lessons/pk-patterns-in-the-environment/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 6 · Step 7",
    "ccss": ""
   },
   {
@@ -2517,6 +2737,28 @@
    "ccss": "K.CC.A.3, K.CC.B.5"
   },
   {
+   "id": "PK_Represent_9_and_10",
+   "grade": "PK",
+   "title": "Represent 9 and 10",
+   "path": "lessons/pk-represent-9-and-10/",
+   "sheet": "lessons/pk-represent-9-and-10/sheet.pdf",
+   "extra": "lessons/pk-represent-9-and-10/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 3",
+   "ccss": "K.CC.A.3, K.CC.B.5"
+  },
+  {
+   "id": "PK_Represent_maps_with_models",
+   "grade": "PK",
+   "title": "Represent maps with models",
+   "path": "lessons/pk-represent-maps-with-models/",
+   "sheet": "lessons/pk-represent-maps-with-models/sheet.pdf",
+   "extra": "lessons/pk-represent-maps-with-models/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 5 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "PK_Rotate_shapes",
    "grade": "PK",
    "title": "Rotate shapes",
@@ -2547,6 +2789,17 @@
    "slides": 16,
    "wrm": "WRM Reception · Autumn Block 4 · Step 3",
    "ccss": "K.G.A.1"
+  },
+  {
+   "id": "PK_Sharing",
+   "grade": "PK",
+   "title": "Sharing",
+   "path": "lessons/pk-sharing/",
+   "sheet": "lessons/pk-sharing/sheet.pdf",
+   "extra": "lessons/pk-sharing/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 4 · Step 2",
+   "ccss": "K.CC.B.5 (readiness)"
   },
   {
    "id": "PK_Sort_objects_to_a_type",
@@ -2602,6 +2855,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 2 · Step 3",
    "ccss": "K.OA.A.1, K.OA.A.2"
+  },
+  {
+   "id": "PK_Talk_about_time",
+   "grade": "PK",
+   "title": "Talk about time",
+   "path": "lessons/pk-talk-about-time/",
+   "sheet": "lessons/pk-talk-about-time/sheet.pdf",
+   "extra": "lessons/pk-talk-about-time/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 4 · Step 5",
+   "ccss": ""
   },
   {
    "id": "PK_Use_3_D_shapes_for_tasks",

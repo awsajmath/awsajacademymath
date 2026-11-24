@@ -3,8 +3,9 @@ Sources: WRM Y2 Autumn Block 2 Step 17 teaching slides, worksheet, TA pre-teach 
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: only the whole is built in a
 Tens / Ones chart, and the part taken away is crossed out (ones first, then tens)."""
 import svg
-from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._g1_add_sub import to_chart, place, ns, eq, fit
+from defs._yb02 import calc
 from defs.g1_mixed_addition_and_subtraction import bar
 
 L = dict(
@@ -19,17 +20,17 @@ L = dict(
     warm=[
         dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓</p>', a="5", slide="Class vote. How many ✗? ✗ ✗ ✓ ✗ ✓ ✗ ✗ ✓"),
              high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗</p>', a="✗ (3 ✗, 5 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✓ ✗")),
-        dict(low=dict(q=f'Which coin is worth 1 cent?{choices(["a penny", "a nickel"])}', a="a penny", slide="Which coin is worth 1 cent: a penny or a nickel?"),
-             high=dict(q=f'Which is more money?{choices(["1 dime", "12 pennies"])}', a="12 pennies (12 cents)", slide="Which is more money: 1 dime or 12 pennies?")),
+        dict(low=dict(q=f'Circle the 1 dh coin.{coins_svg([[5], [1], [10]], sep=50, grade="Grade 1")}', a="the 1 dh coin", slide="Circle the 1 dh coin."),
+             high=dict(q=f'Which is more money?{choices(["10 dh", "12 dh"])}', a="12 dh", slide="Which is more money: 10 dh or 12 dh?")),
         dict(low=dict(q=f'Half past 2 comes between 2 o’clock and<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="Half past 2 comes between 2 o’clock and ___ o’clock"),
              high=dict(q=f'Lunch is at half past 11. Play is 1 hour later. When is play?{choices(["half past 12", "12 o’clock"])}', a="half past 12", slide="Lunch is at half past 11. Play is 1 hour later. When is play? half past 12 or 12 o’clock?")),
         dict(low=dict(q=f'Circle the shape with <b>3</b> corners. <div class="vis">{svg.shapes_row()}</div>', a="the triangle (right)", slide="Circle the shape with 3 corners."),
              high=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides.")),
     ],
     prereq=[
-        dict(q=f'<p class="big">8 − 7 = {SBOX}</p>', a="1", slide="8 − 7 = ___"),
-        dict(q=f'<p class="big">48 − 7 = {SBOX}</p>', a="41", slide="48 − 7 = ___"),
-        dict(q=f'<p class="big">58 − 20 = {SBOX}</p>', a="38", slide="58 − 20 = ___"),
+        dict(q='<p class="big">8 − 7 =</p>', calc=True, a="1", slide="8 − 7 = ___"),
+        dict(q='<p class="big">48 − 7 =</p>', calc=True, a="41", slide="48 − 7 = ___"),
+        dict(q='<p class="big">58 − 20 =</p>', calc=True, a="38", slide="58 − 20 = ___"),
     ],
     intro=dict(
         vocab=[("subtract", "take away"), ("tens", "rods worth 10"), ("ones", "single cubes")],
@@ -39,45 +40,42 @@ L = dict(
     ),
     ido=[
         dict(prompt="Use base 10. Work out 57 − 25.", svg=fit(to_chart([(5, 7)], cross=[(2, 5)], s=14, cs=22), 300),
-             work=place("−", "ones") + place("−", "tens") + ns("−", 57, 25), a="7 − 5 = 2 ones · 5 − 2 = 3 tens · 57 − 25 = 32",
+             work=eq("7 − 5 = {B} ones") + eq("57 − 25 = {B}"), a="7 − 5 = 2 ones · 5 − 2 = 3 tens · 57 − 25 = 32",
              notes="DO: Build ONLY 57. SAY: 'Ones first. Take away 5 ones.' Cross out 5 cubes. '7 ones − 5 ones = 2 ones. The number is now 52.' 'Now take away 2 tens.' Cross out 2 rods. '5 tens − 2 tens = 3 tens. 32.' ASK: 'How much did we take away altogether?' (25)."),
         dict(prompt="Tiny made 45 and 13. What mistake has Tiny made?", svg=fit(to_chart([(4, 5), (1, 3)], sign="−"), 330),
-             work=eq("Make only {S}. Take away 13.") + ns("−", 45, 13), a="Tiny made both numbers. Make only 45, then take away 13: 32",
+             work=eq("Make only {S}.") + eq("45 − 13 = {B}"), a="Tiny made both numbers. Make only 45, then take away 13: 32",
              notes="SAY: 'Tiny made both numbers. For subtraction we make only the whole, 45. Then we take 13 away from it.' Rebuild 45, cross out 3 ones then 1 ten: 32."),
-        dict(prompt="Work out 67 − 37. Tiny says the answer is 3.", svg=fit(to_chart([(6, 7)], cross=[(3, 7)], s=14, cs=22), 300),
-             work=place("−", "ones") + place("−", "tens") + ns("−", 67, 37), a="0 ones · 3 tens · 67 − 37 = 30, not 3",
-             notes="THINK ALOUD: '7 ones − 7 ones = 0 ones. 6 tens − 3 tens = 3 tens.' ASK: 'Tiny says 3. What are 3 tens worth?' (30). SAY: 'There are no ones, so we write 0 in the ones: 30.'"),
     ],
     wedo=[
         dict(prompt="Make 76. Cross out 43. What is left?", svg=fit(to_chart([(7, 6)], s=14, cs=22, write=True), 300),
-             work=place("−", "ones") + place("−", "tens") + ns("−", 76, 43), a="3 ones · 3 tens · 76 − 43 = 33",
+             work=eq("76 − 43 = {B}"), a="3 ones · 3 tens · 76 − 43 = 33",
              notes="ASK: 'Which do we take away first?' (the ones). Partners: one crosses out, one says the stem. 'How many ones are left? How many tens?'"),
-        dict(prompt="Work out the missing part.", svg=svg.part_whole(68, [47, None]), work=ns("−", 68, 47), a="68 − 47 = 21",
+        dict(prompt="Work out the missing part.", svg=svg.part_whole(68, [47, None]), work=eq("68 − 47 = {B}"), a="68 − 47 = 21",
              notes="SAY: 'The whole is 68. One part is 47. To find the other part, subtract.' ASK: 'What number sentences could you write?' (47 + 21 = 68, 68 − 21 = 47)."),
-        dict(prompt="Work out the missing part.", svg=bar(97, [None, 62], [35, 62]), work=ns("−", 97, 62), a="97 − 62 = 35",
+        dict(prompt="Work out the missing part.", svg=bar(97, [None, 62], [35, 62]), work=eq("97 − 62 = {B}"), a="97 − 62 = 35",
              notes="ASK: 'Is the whole missing or a part?' (a part). 'So add or subtract?' Ones first: 7 − 2 = 5. Tens: 9 − 6 = 3. 35."),
         dict(prompt="Tommy has 47 stickers. Tommy gives Eva 16 stickers. How many does Tommy have now?", svg=fit(to_chart([(4, 7)], s=14, cs=22, write=True), 300),
-             work=ns("−", 47, 16), a="47 − 16 = 31 stickers",
+             work=eq("47 − 16 = {B}"), a="47 − 16 = 31 stickers",
              notes="ASK: 'Does Tommy get more or fewer?' (fewer, Tommy gives some away). Make 47, cross out 6 ones then 1 ten: 31."),
     ],
     youdo=[
         dict(stars=1, prompt="Write the subtraction shown.", svg=to_chart([(3, 8)], cross=[(1, 5)], s=14, cs=22), work=eq("{B} − {B} = {B}"), a="38 − 15 = 23"),
         dict(stars=1, prompt="Here is 45. Cross out 4 ones. Then 3 tens.", svg=to_chart([(4, 5)], s=14, cs=22, write=True), work=eq("45 − {B} = {B}"), a="45 − 34 = 11"),
-        dict(stars=1, prompt="Use base 10.", work=eq("7 − 2 = {B}") + eq("48 − 11 = {B}") + eq("37 − 12 = {B}") + eq("63 − 61 = {B}"), a="5 · 37 · 25 · 2"),
-        dict(stars=2, prompt="Work out the missing parts.", svg=svg.side_by_side(svg.part_whole(34, [12, None]), svg.part_whole(None, [43, 25]), gap=40),
-             work=eq("34 − 12 = {B}") + eq("43 + 25 = {B}"), a="22 · 68"),
-        dict(stars=2, prompt="Work out the missing part.", svg=bar(87, [53, None], [53, 34]), work=ns("−", 87, 53), a="87 − 53 = 34"),
-        dict(stars=2, prompt="Jo has 25 balloons. Tom has 11 fewer than Jo. How many does Tom have? How many altogether?",
-             work=eq("Tom: 25 − 11 = {B}") + eq("Altogether: 25 + {B} = {B}"), a="Tom has 14 · altogether 39"),
-        dict(stars=3, prompt="What could the missing digits be?", work=eq("4{S} − 2{S} = 23") + eq("4{S} − 2{S} = 23") + '<div class="drawbox"></div>',
+        dict(stars=1, prompt="", work=calc("48 − 11"), calc=True, a="37"),
+        dict(stars=2, prompt="Find the whole.", svg=svg.part_whole(None, [43, 25], r=34, gap=36),
+             work=eq("43 + 25 = {B}"), a="68"),
+        dict(stars=2, prompt="Work out the missing part.", svg=bar(87, [53, None], [53, 34]), work=eq("87 − 53 = {B}"), a="87 − 53 = 34"),
+        dict(stars=2, work_grid=True, prompt="Jo has 25 balloons. Tom has 11 fewer than Jo. 1. Find how many Tom has. 2. Find how many altogether.",
+             work=eq("25 − 11 = {B}") + eq("25 + {B} = {B}"), a="Tom has 14 · altogether 39"),
+        dict(stars=3, wide=True, work_grid=True, prompt="What could the missing digits be?", work=eq("4{S} − 2{S} = 23"),
              a="Ones 3 apart: 43 − 20, 44 − 21, 45 − 22 … 49 − 26"),
-        dict(stars=3, prompt="Find the difference between 59 and 33.", svg=bar(59, [33, None], [33, 26]), work=ns("−", 59, 33), a="59 − 33 = 26"),
+        dict(stars=3, prompt="Find the difference between 59 and 33.", svg=bar(59, [33, None], [33, 26]), work=eq("59 − 33 = {B}"), a="59 − 33 = 26"),
     ],
     exit=[
-        dict(wide=True, prompt="Use base 10. Work out 47 − 12.", svg=fit(to_chart([(4, 7)], s=14, cs=22, write=True), 300),
-             work=place("−", "ones") + place("−", "tens") + ns("−", 47, 12), a="5 ones · 3 tens · 47 − 12 = 35"),
+        dict(prompt="Use base 10. Work out 47 − 12.", svg=to_chart([(4, 7)], s=14, cs=22, write=True),
+             work=eq("47 − 12 = {B}"), a="5 ones · 3 tens · 47 − 12 = 35"),
         dict(wide=True, prompt="Find the missing part. Check by adding.", svg=svg.part_whole(54, [24, None]),
-             work=ns("−", 54, 24) + eq("Check: 24 + {B} = 54"), a="54 − 24 = 30 · 24 + 30 = 54"),
+             work=eq("54 − 24 = {B}") + eq("24 + {B} = 54"), a="54 − 24 = 30 · 24 + 30 = 54"),
     ],
 )
 
@@ -89,7 +87,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> make only the first number (the whole). Ones first. Say the value: 3 tens is 30.</div>
 <h4>Key model</h4><p>Base 10 in a Tens / Ones chart; cross out what is taken away.</p>
 <h4>Avoid</h4><p>Any example where the ones cannot be taken away. That needs an exchange (the next step).</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: data, money, time, shapes.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), place value, money, subtract 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Subtract ones: 8 − 7 = 1.</li><li>Subtract ones from a 2-digit number: 48 − 7 = 41.</li><li>Subtract a multiple of 10: 58 − 20 = 38.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot subtract a multiple of 10 (58 − 20), stay here. Run the TA pre-teach first: build 58, remove 2 tens, say “5 tens − 2 tens = 3 tens.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subtract</b> = take away</li><li><b>tens</b> = groups of ten</li><li><b>ones</b> = single cubes</li></ul>
@@ -104,10 +102,13 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: build the whole, take away ones, take away tens. Leave the ★★★ missing digits until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>47 − 12: 5 ones, 3 tens, 35. Shows: subtracts ones then tens, no exchange.</li><li>Whole 54, part 24: 30, check 24 + 30 = 54. Shows: missing part by subtracting, checks by adding.</li></ul>
 <h4>Show call</h4><p>Show 86 − 46 in base 10: “Which do we take away first? What are 4 tens worth?” (40: no ones left)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ones − ___ ones = ___ ones. ___ tens − ___ tens = ___ tens.” “I start with the whole and take a part away.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Let students point before they write.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Let students point before they write.")
 for p, g in zip(L["prereq"], [
     _gd(point="Subtract ones.", say="“8 take away 7?”",
         ell="Frame: “8 take away 7 is ___.” Choral, then partners.",
@@ -123,7 +124,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 56 (took 2 ones). Response: “20 is 2 tens. Take rods.”",
         stuck="Gate: if this is not secure, run the TA pre-teach (build 58, remove 2 tens) before the main lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Build only the whole. Take away the ones, then the tens.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: subtract, tens, ones.", point="Build only the whole. Take away the ones, then the tens.",
                        ell="Pre-teach 3 words only: subtract, tens, ones. Act out “take away”: cross out cubes.",
                        student="“___ ones − ___ ones = ___ ones. ___ tens − ___ tens = ___ tens.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build the whole in a Tens / Ones chart, then remove cubes and rods. Keep the chart visible.")
@@ -136,10 +137,6 @@ for p, g in zip(L["ido"], [
         ell="Pre-teach “mistake” and “whole”. Frame: “Tiny's mistake is ___.”",
         tier2="Forced choice: “Build 45 only, or 45 and 13?” Then rebuild 45 and take 13 away.",
         watch="Building both numbers and counting everything (58).", reveals="Sees subtraction as taking a part from the whole."),
-    _gd(point="Say the value: 3 tens is 30.", say="“3 tens: what is that worth?”", student="“3 tens is worth 30.”",
-        ell="Frame: “There are ___ tens and 0 ones. The number is ___.”",
-        tier2="Count the 3 rods left in tens: 10, 20, 30.",
-        watch="Writing 3 for 30 when there are 0 ones. Response: “Write a 0 to show no ones.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Cross out the ones, then the tens.", say="“Which do we take away first?”",
@@ -173,17 +170,17 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “I took away ___. There are ___ left.”",
         tier2="Use real base 10 on the picture.",
         watch="Writing 45 − 43 (digits swapped). Response: “3 tens and 4 ones is 34.”"),
-    _gd(point="Subtract with numbers only.",
-        steps="1. Take away the ones. 2. Take away the tens. 3. Write tens then ones.",
-        tell="“Look out for 63 − 61. The tens are all gone.”",
-        ell="Partners say the stem for each one: “___ ones − ___ ones = ___ ones.”",
-        tier2="Build each with base 10; do one at a time and cover the rest.",
-        watch="63 − 61 = 2: students who write 02 or 20 need to say the tens and ones."),
-    _gd(point="★★ One missing part (subtract) and one missing whole (add).",
-        steps="1. Look at what is missing in each. 2. Part missing: subtract. Whole missing: add. 3. Ones first, then tens.",
-        tell="“The two models are different. One adds and one subtracts.”",
+    _gd(point="Subtract with numbers only: 8 ones take away 1 one, then 4 tens take away 1 ten.",
+        steps="1. Ones: 8 − 1 = 7. 2. Tens: 4 − 1 = 3. 3. Write 37.",
+        tell="“Write the ones under the ones on the grid.”",
+        ell="Frame: “8 ones − 1 one = 7 ones.”",
+        tier2="Build 48 with base 10 and take away 11.",
+        watch="Writing 59 (adding). Response: “Read the sign: take away.”"),
+    _gd(point="★★ The whole is missing, so we add the parts.",
+        steps="1. The whole is missing. 2. Add the parts: 43 + 25. 3. Ones first, then tens: 68.",
+        tell="“Is the whole missing or a part?”",
         ell="Forced choice: “whole or part missing?” Frame: “The ___ is missing, so I ___.”",
-        tier2="Cover one model while doing the other.",
+        tier2="Build 43 and 25 with base 10 and push them together.",
         watch="Subtracting to find the whole. Response: “Is the whole missing? Then add the parts.”",
         reveals="Knows when to add and when to subtract."),
     _gd(point="★★ Bar model missing part.",
@@ -225,3 +222,50 @@ for p, g in zip(L["exit"], [
         watch="Writing 3 for 30. Response: “3 tens and 0 ones. Write the 0.”",
         reveals="54 − 24 = 30 and 24 + 30 = 54. Students who add 54 + 24 need the part-whole routine again."),
 ]): p["guide"] = g
+
+
+# ---------- 24 Nov design upgrade (year batch yb02): spaced warm-up, student lines, tools, the WHY in the notes ----------
+from defs._yb02 import upall, W, picks as _picks
+L["student_intro"] = "In this lesson we will subtract two 2-digit numbers. We take away the ones, then the tens."
+L["warm4"] = [
+    W(calc("9 + 6"), "15", "9 + 6 = ___", "Add", "fluency", calc=True),
+    W(f'Circle the number <b>after</b> 69.{_picks(68, 70, 79)}', "70", "Circle the number after 69: 68, 70, 79.", "Place value", "last month"),
+    W(f'How much money?{coins_svg([10, 10, 5], grade="Grade 1")}<p class="frame">{BOX} dirhams</p>', "25 dirhams", "10 dh + 10 dh + 5 dh = ___ dirhams", "Money", "last term"),
+    W(calc("68 − 20"), "48", "68 − 20 = ___", "Subtract", "last week", calc=True),
+]
+PV = lambda n: {"k": "pvchart", "cols": ["T", "O"], "digits": n}
+BAR = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [p, "?"]}
+upall(L, {
+    "prereq": [
+        dict(intro="In this problem we take 7 from 8.", tools=[{"k": "counters", "n": 8}], steps=["Start at 8.", "Take away 7.", "1 is left."]),
+        dict(intro="In this problem we take 7 ones from 48.", tools=[PV(48)], steps=["Only the ones change.", "8 − 7 = 1.", "Write 41."]),
+        dict(intro="In this problem we take 2 tens from 58.", tools=[PV(58)], steps=["Only the tens change.", "5 tens − 2 tens = 3 tens.", "Write 38."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we work out 57 − 25.", tools=[PV(57), {"k": "bundles", "tens": 5, "ones": 7}],
+             steps=["Build 57 only.", "Cross out 5 ones: 2 ones left.", "Cross out 2 tens: 3 tens left.", "Write 32."],
+             say="“We build only 57, because 25 is the part we take away from it.”"),
+        dict(intro="In this problem we find Tiny's mistake.", tools=[PV(45)],
+             steps=["Tiny built 45 and 13.", "We build only 45.", "Take away 13 from it.", "Write 32."]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we take 43 from 76.", tools=[PV(76)], steps=["Make 76.", "Cross out 3 ones.", "Cross out 4 tens.", "Write 33."]),
+        dict(intro="In this problem we find a missing part.", tools=[{"k": "partwhole", "whole": 68, "parts": [47, "?"]}], steps=["68 is the whole.", "47 is a part.", "68 − 47 = 21."]),
+        dict(intro="In this problem we find a missing part in a bar.", tools=[BAR(97, 62)], steps=["97 is the whole.", "62 is a part.", "97 − 62 = 35."]),
+        dict(intro="In this problem Tommy gives away stickers.", tools=[PV(47)], steps=["Tommy has 47.", "Gives away 16: subtract.", "47 − 16 = 31."]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we read a subtraction from a picture.", tools=[PV(38)]),
+        dict(intro="In this problem we cross out ones, then tens.", tools=[PV(45)]),
+        dict(intro="In this problem we work out 48 − 11.", tools=[PV(48)]),
+        dict(intro="In this problem we find a whole.", tools=[{"k": "partwhole", "whole": "?", "parts": [43, 25]}]),
+        dict(intro="In this problem we find a missing part.", tools=[BAR(87, 53)]),
+        dict(intro="In this problem we subtract, then add.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "Jo", "value": 25}, {"label": "Tom", "value": 14}], "diff": 11}]),
+        dict(intro="In this problem we find missing digits.", tools=[PV(23)]),
+        dict(intro="In this problem we find a difference.", tools=[{"k": "barmodel", "mode": "compare", "bars": [{"label": "59", "value": 59}, {"label": "33", "value": 33}], "diff": "?"}]),
+    ],
+    "exit": [
+        dict(intro="In this problem we work out 47 − 12.", steps=["7 − 2 = 5 ones.", "4 − 1 = 3 tens.", "Write 35."]),
+        dict(intro="In this problem we find a missing part and check.", steps=["54 − 24 = 30.", "Check: 24 + 30 = 54."]),
+    ],
+})

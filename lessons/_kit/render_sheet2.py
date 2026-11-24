@@ -252,6 +252,7 @@ body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level]
 body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
 /* ---- Tim's answers, 24 Nov evening ---- */
 /* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
+body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * var(--k)) !important; }
 .warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
 .warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
 .warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
@@ -467,7 +468,7 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     texts = text if isinstance(text, list) else [text]
     cap = .45 * H_ if ('wcell' in cls or 'third' in cls) else .62 * H_   # page 1 boxes are small: a slimmer band
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
-    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.12) for t in texts))
+    f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
     band = f * 1.3 + 3 + (6 if prompt else 0)
     pr = f'<div class="cpr">{prompt}</div>' if prompt else ''
@@ -965,7 +966,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
                     u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
                     u = re.sub(r'(\d)\s+([=+\u2212×÷<>])', '\\1&nbsp;\\2', u)
-                u = re.sub(r'(\S*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
+                u = re.sub(r'((?:[^\s<>"]|<(?:b|i)>|</(?:b|i)>)*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
                 out.append(f'<span class="u wd{"" if nb else " lead"}{" ns" if long_ and len(re.findall(r"[A-Za-z]{2,}", txt)) < 3 else ""}">{u}</span>')
                 if not nb: parts.append((w, 0, 0))
@@ -1001,7 +1002,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
-        if False and digits and wordyf and f < FD:                      # (retired: digits in a sentence stay the sentence's size)
+        if digits and wordyf and f < FD:                                # a number unit beside a lead sentence keeps its full size
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
             parts_ = re.split(r'(<span class="u(?: wd(?: lead)?(?: ns)?)?">)', html)
@@ -1009,7 +1010,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             for x in parts_:
                 if x.startswith('<span class="u'): mode = 'wd' if 'wd' in x else 'u'
                 if mode == 'u' and x == '<span class="u">': out2.append(f'<span class="u" style="font-size:{FD:.2f}mm">'); continue
-                out2.append(dg(x) if mode == 'wd' and not x.startswith('<span class="u') else x)
+                out2.append(x)                                         # words and numbers in a sentence stay the sentence's size
             html = ''.join(out2)
         fsz = f'{f:.2f}mm' if digits else f'calc({f:.2f}mm * var(--k))'   # lines with digits never shrink below their size
         return f'<p class="ans {kind}{extra}" style="font-size:{fsz}">{html}</p>'

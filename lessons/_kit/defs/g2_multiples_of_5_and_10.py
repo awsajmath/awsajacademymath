@@ -1,18 +1,23 @@
 """G2 · Multiples of 5 and 10.
 Sources: WRM Y3 Autumn Block 3 Step 4 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: a 5s number line lined up over a
-10s number line, big number tracks, a 1 to 50 square, number cards and US coins (5¢ and 10¢, the school uses US money)."""
+10s number line, big number tracks, a 1 to 50 square, number cards and generic dirham coins (5 dh and 10 dh: plain circles)."""
 import svg
-from lessons import BOX, SBOX, lines, yes_no, choices, _gd
-from defs._g2_mult import (track4, jumps, hsq, coins, cards, sort_rows, roomy, pw, vis, frame, SP, F)
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
+from defs._g2_mult import (track4, jumps, hsq, cards, sort_rows, roomy, pw, vis, frame, SP, F)
+from defs._yb03 import W, eq, calc, picks, poly, upgrade
+
+
+def coins(vals):
+    return coins_svg(vals, grade="Grade 2")
 
 
 def yn(t):
-    return f'<p class="frame">{t} <span class="pick">Yes</span> <span class="pick">No</span></p>'
+    return f'<p>{t}</p>' + picks("Yes", "No")
 
 
 def tf(t):
-    return f'<p class="frame">{t} <span class="pick">True</span> <span class="pick">False</span></p>'
+    return f'<p>{t}</p>' + picks("True", "False")
 
 
 def tagged(tag, pic):
@@ -33,32 +38,22 @@ L = dict(
     ican="I can find multiples of 5 and 10 and explain how I know.",
     ccss="2.NBT.A.2, 2.OA.C.4",
     wrm="WRM Year 3 · Autumn Block 3 · Step 4",
-    warm_domains=["Shapes", "Length", "Fractions", "Time"],
-    warm=[
-        dict(low=dict(q=f'A shape with 8 sides is a…{choices(["hexagon", "octagon"])}', a="octagon", slide="A shape with 8 sides is a hexagon or an octagon?"),
-             high=dict(q=f'A triangle-based pyramid has {SBOX} vertices.', a="4", slide="A triangle-based pyramid has ___ vertices.")),
-        dict(low=dict(q=f'A desk is 70 {SBOX} tall. cm or m?', a="cm", slide="A desk is 70 ___ tall. cm or m?"),
-             high=dict(q=f'A wall is 3 {SBOX} tall. cm or m?', a="m", slide="A wall is 3 ___ tall. cm or m?")),
-        dict(low=dict(q=f'Half of 6 = {SBOX}', a="3", slide="Half of 6 = ___"),
-             high=dict(q=f'2 thirds + {SBOX} third = 1 whole', a="1", slide="2 thirds + ___ third = 1 whole")),
-        dict(low=dict(q=f"1 hour after 3 o'clock is {SBOX} o'clock.", a="4", slide="1 hour after 3 o'clock is ___ o'clock."),
-             high=dict(q=f'1 hour after half past 8 is half past {SBOX}.', a="9", slide="1 hour after half past 8 is half past ___.")),
-    ],
+    warm_domains=["Subtract", "Shapes", "Length", "Fractions"],
     prereq=[
-        dict(q=f'Count in 5s.<p class="big">15, 20, 25, {SBOX}</p>', a="30", slide="Count in 5s: 15, 20, 25, ___"),
-        dict(q=f'Count in 10s.<p class="big">50, 60, 70, {SBOX}</p>', a="80", slide="Count in 10s: 50, 60, 70, ___"),
+        dict(q='Count in 5s.' + eq("20, 25, {B}"), a="30", slide="Count in 5s: 20, 25, ___"),
+        dict(q='Count in 10s.' + eq("60, 70, {B}"), a="80", slide="Count in 10s: 60, 70, ___"),
         dict(q=f'What is the <b>ones</b> digit in 45?{choices([4, 5])}', a="5", slide="What is the ones digit in 45?  4 or 5?"),
     ],
     intro=dict(
         vocab=[("multiple", "a number in that times-table"), ("ones digit", "the last digit"), ("both", "in the 5s and the 10s")],
         svg=FIVE_TEN,
         rule="Multiples of 5 end in 5 or 0. Multiples of 10 end in 0. Every multiple of 10 is also a multiple of 5.",
-        stem="A multiple of ___ has a ___ in the ones column.",
+        stem="A multiple of ___ has a ___ in the ones place.",
     ),
     ido=[
-        dict(prompt="How much money? Count in 5s.", svg=coins([5, 5, 5, 5, 5, 5]),
-             work=frame(f'{BOX} ¢') + frame(f'6 × 5 = {BOX}'), a="30¢. 6 × 5 = 30",
-             notes="DO: Touch each coin and count in 5s: 5, 10, 15, 20, 25, 30. SAY: '6 coins of 5 cents. 6 lots of 5. 6 × 5 = 30.' ASK: 'Look at the numbers we said. What is the last digit each time?' (5 or 0)."),
+        dict(prompt="Count the money in 5s.", svg=coins([5, 5, 5, 5, 5, 5]),
+             work=frame(f'{BOX} dirhams') + frame(f'6 × 5 = {BOX}'), a="30 dirhams. 6 × 5 = 30",
+             notes="DO: Touch each coin and count in 5s: 5, 10, 15, 20, 25, 30. SAY: '6 coins of 5 dirhams. 6 groups of 5. 6 × 5 = 30.' ASK: 'Look at the numbers we said. What is the last digit each time?' (5 or 0)."),
         dict(prompt="Count in 5s and in 10s. Fill in the tracks.", wide=True,
              svg=roomy(svg.stack(tagged("5s", track4(["30", "35", "40", "", "", "", "", ""])),
                                  tagged("10s", track4(["30", "40", "50", "", "", "", "", ""])), gap=12)),
@@ -70,7 +65,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Shade the multiples of 5. Circle the multiples of 10.", wide=True, svg=roomy(hsq(50, write=True)),
-             work=frame(f'A multiple of 10 has a {BOX} in the ones column.'), a="Shade 5, 10, 15 … 50. Circle 10, 20, 30, 40, 50. 0",
+             work=frame(f'A multiple of 10 has a {BOX} in the ones place.'), a="Shade 5, 10, 15 … 50. Circle 10, 20, 30, 40, 50. 0",
              notes="Count in 5s together while students shade. Then count in 10s and circle. ASK: 'What do you notice?' (two columns shaded: the 5 column and the 0 column; the circles are all in the 0 column)."),
         dict(prompt="Count back. Fill in the tracks.",
              svg=svg.stack(track4(["100", "", "", "70", "60"]), track4(["320", "325", "", "", ""]), gap=14),
@@ -80,7 +75,7 @@ L = dict(
              work=tf("All multiples of 10 are multiples of 5.") + tf("All multiples of 5 are multiples of 10."),
              a="True · False (25 ends in 5, so it is not a multiple of 10)",
              notes="Partners decide, then justify. ASK: 'Can you find a multiple of 5 that is NOT a multiple of 10?' (15, 25, 35). Show the two number lines again."),
-        dict(prompt="How much money?", svg=coins([10, 10, 10, 10, 5, 5, 5, 5]), work=frame(f'{BOX} ¢'), a="60¢ (40¢ + 20¢)",
+        dict(prompt="Count the money.", svg=coins([10, 10, 10, 10, 5, 5, 5, 5]), work=frame(f'{BOX} dirhams'), a="60 dirhams (40 + 20)",
              notes="ASK: 'Which coins will you count first?' Count the 10s: 10, 20, 30, 40. Then count on in 5s: 45, 50, 55, 60."),
     ],
     youdo=[
@@ -89,16 +84,16 @@ L = dict(
         dict(stars=1, prompt="Count in 10s. Fill in the missing numbers.", svg=track4(["10", "20", "", "40", "", "", "70", ""], per_row=4),
              work="", a="30, 50, 60, 80"),
         dict(stars=1, prompt="Complete.",
-             work=frame(f'A multiple of 10 has a {BOX} in the ones column.') + frame(f'A multiple of 5 has a {BOX} or a {BOX} in the ones column.'),
+             work=frame(f'A multiple of 10 has a {BOX} in the ones place.') + frame(f'A multiple of 5 has a {BOX} or a {BOX} in the ones place.'),
              a="0 · 5 or 0"),
         dict(stars=2, prompt="Circle the multiples of 5.", svg=cards([15, 22, 40, 53, 65, 90], per_row=3),
              work=frame(f'Which are also multiples of 10? {BOX} {BOX}'), a="15, 40, 65, 90 · 40 and 90"),
         dict(stars=2, prompt="Aisha counts in 5s. Circle Aisha's mistake.", svg=cards([455, 460, 465, 469, 475], w=62, gap=10),
              work=frame(f'It should be {BOX}'), a="469 should be 470"),
-        dict(stars=2, prompt="How much money?", svg=coins([10, 10, 10, 5, 5]), work=frame(f'{BOX} ¢'), a="40¢"),
+        dict(stars=2, prompt="Count the money.", svg=coins([10, 10, 10, 5, 5]), work=frame(f'{BOX} dirhams'), a="40 dirhams"),
         dict(stars=3, prompt="Sort the numbers: 35, 60, 82, 100, 45, 17", svg=sort_rows(["5s, not 10s", "5s and 10s", "neither"]),
              work="", a="35, 45 · 60, 100 · 82, 17"),
-        dict(stars=3, prompt="Two numbers add to 65. One is a multiple of 5 but not 10. The other is a multiple of 10. Find two pairs.",
+        dict(stars=3, multistep=False, prompt="Two numbers add to 65. One is a multiple of 5 but not 10. The other is a multiple of 10. Find two pairs.",
              work=frame(f'{BOX} + {BOX} = 65') + frame(f'{BOX} + {BOX} = 65'),
              a="Any two of: 5 + 60, 15 + 50, 25 + 40, 35 + 30, 45 + 20, 55 + 10"),
     ],
@@ -116,12 +111,12 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 4 · Multiples of 5 and 10"
 L["guide_url"] = "https://drive.google.com/file/d/1cUldrSAxEGXsTSgxxdVGGijH4Bx6Cb_c/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>A multiple of 5 ends in 5 or 0, a multiple of 10 ends in 0, and every multiple of 10 is also a multiple of 5: “A multiple of 5 has a 5 or 0 in the ones column; a multiple of 10 has a 0.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>A multiple of 5 ends in 5 or 0, a multiple of 10 ends in 0, and every multiple of 10 is also a multiple of 5: “A multiple of 5 has a 5 or 0 in the ones place; a multiple of 10 has a 0.”</p>
 <div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way round.</div>
 <h4>Key model</h4><p>Number lines counting in 5s and in 10s, lined up; then the 1 to 50 square.</p>
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, length, fractions, time.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 15.</li><li>Count on in 10s from 50.</li><li>Find the ones digit: 45.</li></ul>
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, length, fractions.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 5s from 20.</li><li>Count on in 10s from 60.</li><li>Find the ones digit: 45.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting in 5s and 10s is not fluent, stay here. Run the TA pre-teach: complete a number line in 5s, then in 10s, and notice which numbers are on both.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in that times-table</li><li><b>ones digit</b> = the last digit</li><li><b>both</b> = in the 5s and the 10s</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the ones digit? Is it 5, 0, or something else?”</li><li>“Which numbers come when we count in 5s and in 10s?”</li><li>“Is every multiple of 10 also a multiple of 5? Is it true the other way?”</li></ul>
@@ -135,41 +130,44 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: count in 5s and 10s, the ones-digit rule, and the overlap (all 10s are 5s). Leave the ★★★ sort and the 65 pairs, and 3-digit numbers, until the 2-digit rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>90 is a multiple of 5 and of 10: the ones digit is 0. Shows: uses the ones-digit rule.</li><li>Circle 45 and 70. Shows: applies “ends in 5 or 0”.</li></ul>
 <h4>Show call</h4><p>Show 85 and 40. “Is 85 a multiple of 10? Is 40 a multiple of 5? How do you know?” (85: no, the ones digit is 5. 40: yes, it ends in 0, and every multiple of 10 is a multiple of 5.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“A multiple of 5 has a 5 or a 0 in the ones column.” “A multiple of 10 has a 0 in the ones column.” “I know ___ is a multiple of ___ because…”</p><h4>Support</h4><p>Hundred square and 5¢ / 10¢ coins on the tables.</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“A multiple of 5 has a 5 or a 0 in the ones place.” “A multiple of 10 has a 0 in the ones place.” “I know ___ is a multiple of ___ because…”</p><h4>Support</h4><p>Hundred square and 5 dh and 10 dh coins on the tables.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a pyramid shape, a ruler and a clock on the table.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read the boxes aloud. Have shape cards, a ruler and fraction strips on the table.")
 for p, g in zip(L["prereq"], [
-    _gd(point="Count on in 5s.", say="“15, 20, 25… keep going.”",
+    _gd(point="Count on in 5s.", say="“20, 25… keep going.”",
         ell="Point to each number as the class says it. Frame: “After 25 comes ___.”",
         tier2="Count along a number line in 5s, or hold up one hand per 5.",
         watch="Adding 1 (26) instead of 5. Response: “Each step is 5. 25 and 5 more is…?”",
         stuck="Gate: if counting in 5s and 10s is not fluent, run the TA pre-teach: number line in 5s, then in 10s."),
-    _gd(point="Count on in 10s.", say="“50, 60, 70… keep going.”",
+    _gd(point="Count on in 10s.", say="“60, 70… keep going.”",
         ell="Students say the count together, then a partner says it alone. Frame: “After 70 comes ___.”",
         tier2="Count on a hundred square, one row down each time.",
         watch="71 (adding 1). Response: “Count in 10s. Go one row down on the hundred square.”"),
     _gd(point="The ones digit is the last digit.", say="“Point to the ones digit in 45.”",
         ell="Say “ones” and point to the last digit; students repeat.",
-        tier2="Show 45 on a place value chart with tens and ones columns.",
+        tier2="Show 45 on a place value chart with tens and ones places.",
         watch="Choosing 4 (the tens). Response: “The ones digit is the last one, on the right.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Count in 5s and 10s on lined-up number lines. The 10s numbers are all on the 5s line too.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: multiple, ones digit, both.", point="Count in 5s and 10s on lined-up number lines. The 10s numbers are all on the 5s line too, because 2 jumps of 5 make 1 jump of 10.",
                        ell="Pre-teach 3 words only: multiple, ones digit, both. Say each word, students repeat, point to the lines.",
-                       student="“A multiple of ___ has a ___ in the ones column.” Rehearse: choral, partner, on your own.",
+                       student="“A multiple of ___ has a ___ in the ones place.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: draw the jumps on the number line before stating the rule. Keep both lines visible.")
 for p, g in zip(L["ido"], [
-    _gd(point="Counting in 5s gives multiples of 5: 6 × 5 = 30.", say="“Count the coins in 5s with me.”", student="“6 lots of 5 is 30. 6 × 5 = 30.”",
-        ell="Pre-teach “coin” and “cents”. Students echo “5, 10, 15…” as you touch each coin.",
-        tier2="Use real or paper 5¢ coins; touch each one.",
-        watch="Counting each coin as 1 (6 cents). Response: “Each coin is worth 5. Count in 5s.”"),
+    _gd(point="Counting in 5s gives multiples of 5: 6 × 5 = 30.", say="“Count the coins in 5s with me.”", student="“6 groups of 5 is 30. 6 × 5 = 30.”",
+        ell="Pre-teach “coin” and “dirhams”. Students echo “5, 10, 15…” as you touch each coin.",
+        tier2="Use real or paper 5 dh coins; touch each one.",
+        watch="Counting each coin as 1 (6 dirhams). Response: “Each coin is worth 5. Count in 5s.”"),
     _gd(point="Fill a 5s track and a 10s track; the 10s are on both.", say="“Which numbers come when we count in both 5s and 10s?”",
         student="“30, 40, 50, 60 are on both. They end in 0.”",
         ell="Point and say “both”. Frame: “___ is on both tracks.”",
         tier2="Put the two tracks one above the other and draw lines between the numbers that match.",
         watch="Losing the step after 40 on the 5s track. Response: “40 and 5 more. Use your hand: 5 fingers.”"),
     _gd(point="Use the ones digit: 5 or 0 is a multiple of 5; 0 is a multiple of 10.", say="“What is the ones digit? 5, 0, or something else?”",
-        student="“70 is a multiple of 10 because it has a 0 in the ones column.”",
+        student="“70 is a multiple of 10 because it has a 0 in the ones place.”",
         ell="Point to the ones digit on each card. Students say “zero” or “five” or “neither”.",
         tier2="Cover the tens digit so only the ones digit shows.",
         watch="Choosing 35 as a multiple of 10. Response: “It ends in 5. A multiple of 10 ends in 0.”"),
@@ -191,9 +189,9 @@ for p, g in zip(L["wedo"], [
         tier2="Point to the shaded hundred square: “Is every shaded square circled?”",
         watch="Saying both are true (the WR-flagged reverse). Response: “Find 25. Is it circled?”"),
     _gd(point="Count 10s first, then count on in 5s.", say="“Which coins will you count first?”",
-        ell="Students name each coin: “10 cents”, “5 cents”. Frame: “40 and 20 is ___.”",
-        tier2="Sort the coins into 10¢ and 5¢ first.",
-        watch="Counting all the coins in 10s (80¢). Response: “Look at the small coins. How much is each?”"),
+        ell="Students name each coin: “10 dirhams”, “5 dirhams”. Frame: “40 and 20 is ___.”",
+        tier2="Sort the coins into 10 dh and 5 dh first.",
+        watch="Counting all the coins in 10s (80 dirhams). Response: “Look at the small coins. How much is each?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Count on in 5s.",
@@ -211,7 +209,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="The ones-digit rule in words.",
         steps="1. Look at the 10s track: what do they end in? 2. Look at the 5s track: what do they end in? 3. Write the digits.",
         tell="“Write one digit in each box, not a whole number.”",
-        ell="Read each sentence aloud together. Point to “ones column” on a place value chart.",
+        ell="Read each sentence aloud together. Point to “ones place” on a place value chart.",
         tier2="Show the two tracks and circle the ones digits.",
         watch="Writing 10 in the first box. Response: “Just the ones digit. What is the last digit of 10?”"),
     _gd(point="★★ Circle multiples of 5, then pick out the 10s.",
@@ -228,11 +226,11 @@ for p, g in zip(L["youdo"], [
         watch="Writing 468 or 469 as the fix. Response: “465 and 5 more is…?”",
         reveals="Whether the student checks the ones digit: 469 cannot be a multiple of 5."),
     _gd(point="★★ Mixed coins: 10s then 5s.",
-        steps="1. Count the 10¢ coins in 10s. 2. Count on the 5¢ coins in 5s. 3. Write the total.",
+        steps="1. Count the 10 dh coins in 10s. 2. Count on the 5 dh coins in 5s. 3. Write the total.",
         tell="“Start with the big coins. Then count on in 5s.”",
         ell="Students name each coin before counting. Frame: “30 and 10 is ___.”",
-        tier2="Give paper coins to sort into 10¢ and 5¢ first.",
-        watch="Counting the 5¢ coins as 10¢ (50¢). Response: “How much is the small coin?”"),
+        tier2="Give paper coins to sort into 10 dh and 5 dh first.",
+        watch="Counting the 5 dh coins as 10 dh (50 dirhams). Response: “How much is the small coin?”"),
     _gd(point="★★★ Sort by the ones digit.",
         steps="1. Look at the ones digit. 2. 5 goes in “5s, not 10s”. 3. 0 goes in “5s and 10s”. 4. Anything else is “neither”.",
         tell="“A number ending in 0 is in the 5s and the 10s.”",
@@ -244,7 +242,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Pick a multiple of 10, like 60. 2. Find what is left: 65 − 60. 3. Check it ends in 5. 4. Try a different 10.",
         tell="“One number ends in 5, the other ends in 0.”",
         ell="Frame: “___ + ___ = 65.”",
-        tier2="Give 10¢ and 5¢ coins to make 65¢ two ways.",
+        tier2="Give 10 dh and 5 dh coins to make 65 dirhams two ways.",
         watch="Using two multiples of 10, or 60 + 5 and 5 + 60 as two pairs. Response: “Find a different 10 number.”",
         reveals="Working systematically. Skip if overloaded."),
 ]): p["guide"] = g
@@ -260,3 +258,45 @@ for p, g in zip(L["exit"], [
         watch="Circling 52. Response: “The 5 is in the tens. Look at the ones.”",
         reveals="Applies “ends in 5 or 0”. Students who circle 52 or 63 are reading the tens digit."),
 ]): p["guide"] = g
+
+L["warm4"] = [
+    W(calc("17 − 8"), "9", "17 − 8 = ___", "Subtract", "fluency", calc=True),
+    W(f'Count the vertices.<div class="vis">{poly(6)}</div>' + eq("{B} vertices"), "6 vertices", "Count the vertices of the shape. ___ vertices", "Shapes", "last term"),
+    W("A desk is 70 ___ tall. Circle the unit." + picks("cm", "m"), "cm", "A desk is 70 ___ tall. cm or m?", "Length", "last month"),
+    W(f'Find half of 8.<div class="vis">{svg.dots(8, per_row=4, r=13, gap=36)}</div>' + eq("Half of 8 = {B}"), "4", "Half of 8 = ___", "Fractions", "last week"),
+]
+L["student_intro"] = "In this lesson we will find multiples of 5 and 10. We will use the ones digit to explain how we know."
+
+# Upgrade (24 Nov): a student-facing Introduce line on every note, a 'why' on the teaching point, tools set up with the numbers.
+upgrade(L, {
+    "prereq": [
+        ("In this problem we count on in 5s from 20.", "Each jump adds 5, so the ones digit goes 5, 0, 5, 0.", [{"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": [20, 25], "marks": [{"at": 30, "show": "?"}], "answer": 30}]),
+        ("In this problem we count on in 10s from 60.", "Each jump adds 1 ten, so the ones digit stays 0.", [{"k": "hundred", "end": 100, "multiples": 10}]),
+        ("In this problem we find the ones digit in 45.", "The ones digit tells us how many ones are left after the tens.", [{"k": "pvchart", "cols": ["T", "O"], "digits": 45}]),
+    ],
+    "ido": [
+        ("In this problem we count 5 dh coins in 5s.", "6 coins of 5 is 6 groups of 5, so counting in 5s and 6 × 5 give the same total.", [{"k": "coins", "coins": [5, 5, 5, 5, 5, 5]}, {"k": "multchart", "col": 5, "hit": [6, 5]}]),
+        ("In this problem we fill a 5s track and a 10s track.", "Two jumps of 5 make one jump of 10, so every 10s number is on the 5s track.", [{"k": "numberline", "from": 30, "to": 100, "step": 5, "labels": "all"}]),
+        ("In this problem we look at the ones digit to find multiples of 10.", "Counting in 10s from 0 always lands on a whole ten, so the ones digit is 0.", [{"k": "hundred", "end": 100, "multiples": 10}]),
+    ],
+    "wedo": [
+        ("In this problem we shade the multiples of 5 and circle the multiples of 10.", "The circles sit inside the shading because 10 is two 5s.", [{"k": "hundred", "end": 100, "window": [1, 50], "multiples": 5}]),
+        ("In this problem we count back in 10s and on in 5s.", "The jump size stays the same along a track.", [{"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all"}, {"k": "numberline", "from": 320, "to": 340, "step": 5, "labels": "all"}]),
+        ("In this problem we decide true or false.", "A multiple of 5 that ends in 5 is half-way between two tens, so it is not a multiple of 10.", [{"k": "hundred", "end": 100, "window": [1, 50], "multiples": 5}]),
+        ("In this problem we count 10 dh and 5 dh coins.", "Counting the bigger coins first makes fewer steps.", [{"k": "coins", "coins": [10, 10, 10, 10, 5, 5, 5, 5]}]),
+    ],
+    "youdo": [
+        ("In this problem we count in 5s to fill the track.", None, [{"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": [5, 10, 15, 30]}]),
+        ("In this problem we count in 10s to fill the track.", None, [{"k": "numberline", "from": 0, "to": 80, "step": 10, "labels": [10, 20, 40, 70]}]),
+        ("In this problem we write the ones digit rule.", "The rule comes from the tracks we counted.", [{"k": "hundred", "end": 100, "multiples": 5}]),
+        ("In this problem we circle multiples of 5, then find the multiples of 10.", None, [{"k": "hundred", "end": 100, "multiples": 5}]),
+        ("In this problem we find the mistake in a 5s count.", None, [{"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}]),
+        ("In this problem we count 10 dh and 5 dh coins.", None, [{"k": "coins", "coins": [10, 10, 10, 5, 5]}]),
+        ("In this problem we sort numbers by the ones digit.", None, [{"k": "sorter"}]),
+        ("In this problem we find 2 numbers that add to 65.", None, [{"k": "coins", "coins": [50, 10, 5]}]),
+    ],
+    "exit": [
+        ("In this problem we decide if 90 is a multiple of 5 and of 10.", None, [{"k": "hundred", "end": 100, "multiples": 5}]),
+        ("In this problem we circle the multiples of 5.", None, [{"k": "hundred", "end": 100, "multiples": 5}]),
+    ],
+})
