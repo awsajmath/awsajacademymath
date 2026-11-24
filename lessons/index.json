@@ -359,6 +359,17 @@
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
   {
+   "id": "G1_The_2_times_table",
+   "grade": "G1",
+   "title": "The 2 times-table",
+   "path": "lessons/g1-the-2-times-table/",
+   "sheet": "lessons/g1-the-2-times-table/sheet.pdf",
+   "extra": "lessons/g1-the-2-times-table/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 9",
+   "ccss": "2.OA.C.3, 3.OA.C.7"
+  },
+  {
    "id": "G2_Add_2digit_and_3digit_numbers",
    "grade": "G2",
    "title": "Add 2-digit and 3-digit numbers",
