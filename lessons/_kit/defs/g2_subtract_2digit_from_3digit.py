@@ -56,7 +56,7 @@ L = dict(
              notes="SAY: 'Look where Tiny wrote 31. The 3 is in the hundreds!' ASK: 'What is the value of the 3 in 31?' (30). Rewrite with 31 under the tens and ones: 6 − 1 = 5, 2 − 3: exchange, 12 − 3 = 9, 4. 495."),
     ],
     wedo=[
-        dict(prompt="Use base 10. Work out 253 − 27.", svg=side(pvc([(2, 5, 3)], kind="b", write=True), colm("253", "27", "−")),
+        dict(prompt="Use base 10. Work out 253 − 27.", svg=colm("253", "27", "−"),
              work=eqn("253 − 27 = {B}"), a="3 − 7: exchange, 4 tens 13 ones · 13 − 7 = 6 · 4 − 2 = 2 · 2 · 226",
              notes="Partners: A lines up 27 and checks each column, B moves the base 10. Swap a rod for 10 cubes. 13 − 7 = 6, 4 − 2 = 2, 2 hundreds: 226. Both say the stem."),
         dict(prompt="Layla has 180 stickers. Saad has 72 stickers. How many more stickers does Layla have?",

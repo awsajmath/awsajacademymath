@@ -47,8 +47,6 @@ L = dict(
     ido=[
         dict(prompt="What is the value of the counter?", svg=counters([5], r=80), work=fr(VAL), a="5",
              notes="Count the dots: 5. It is 1 counter, but its value is 5."),
-        dict(prompt="What is the total value?", svg=counters([1, 1, 1, 1, 1], r=40), work=fr(TOT), a="5",
-             notes="Each counter has a value of 1. Count in 1s: 1, 2, 3, 4, 5."),
         dict(prompt="What is the total value? Count in 5s.", svg=counters([5, 5, 5, 5], r=44), work=fr(TOT), a="20",
              notes="4 counters, but each has a value of 5. Count in 5s: 5, 10, 15, 20."),
     ],
@@ -140,9 +138,6 @@ attach(L, {
           ["Count the dots: 5.", "Say “The value is 5.”", "Write 5."], "Frame: “The value is 5.”",
           "Put 5 cubes on the counter.", "Writing 1. Response: “1 counter. What is it worth?”",
           say="“How many dots? What is the value of this counter?”", student="“The value is 5.”", tools=[DC(5)]),
-        N("In this problem each counter has 1 dot.", "Each counter has a value of 1, so we count in 1s.",
-          ["Each counter: value 1.", "Count 1, 2, 3, 4, 5.", "Write 5."], "Frame: “The total is 5.”",
-          "Touch each counter once.", "Skipping a counter. Response: “Touch and count.”", tools=[{"k": "counters", "n": 5}]),
         N("In this problem 4 counters have 5 dots each.", "4 counters, but each is worth 5, so we count in 5s: 20.",
           ["Each counter: value 5.", "Count in 5s: 5, 10, 15, 20.", "Write 20."], "Frame: “The total is 20.”",
           "Put up 1 hand (5 fingers) for each counter.", "Writing 4. Response: “What is each one worth?”",
