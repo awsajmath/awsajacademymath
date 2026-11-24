@@ -365,7 +365,9 @@ def gridify(html, compact=False):
     base, cap = SQ_GRID.get(GRADE, (6.5, 10))
     if compact: cap *= .85
     sq = max(base, min(cap, (62 if compact else 66) / cols))           # stretch out toward the sides of the cell
-    pad = f'<div class="gridpad" style="--gc:{cols};--gr:{rows};--grs:{max(4, rows - 1)};--sqx:{sq:.2f}mm"></div>'
+    pin = compact and GRADE in ('Grade 4', 'Grade 5')    # Teacher: G4 and G5 squares 8 mm, also on page 1 (3 rows there)
+    pad = (f'<div class="gridpad" style="--gc:{cols};--gr:{rows};--grs:{3 if pin else max(4, rows - 1)};--sqx:{sq:.2f}mm'
+           f'{f";--sq:{sq:.2f}mm" if pin else ""}"></div>')
     html = html.replace('class="cell', 'class="hasgrid cell', 1)
     if compact:
         m = re.match(r'(<div[^>]*>(?:<span class="(?:num|dtag)">[^<]*</span>)*)(.*)</div>$', html, re.S)
@@ -396,10 +398,12 @@ def _tag(html, key):
     return re.sub(r'<div class="((?:hasgrid )?cell)', lambda m: f'<div data-q="{key}" class="{m.group(1)}', html, count=1)
 
 
-def build_html(L, youdo=None, extra=None):
+def build_html(L, youdo=None, extra=None, wedo=None, exits=None):
     """youdo: indexes of the You Do problems kept on the main sheet (default all; numbered 1, 2, 3 ... in order).
     extra: indexes of the You Do problems for the "Extra Practice" sheet: that sheet holds only them (numbered 1, 2 ...),
-    with the same header, boxes and grid paper."""
+    with the same header, boxes and grid paper. An extra item may also be a pair (kind, index) with kind 'wedo',
+    'youdo' or 'exit' (a We Do or exit problem that did not fit on the main sheet).
+    wedo / exits: indexes of the We Do / exit problems kept on the main sheet (default all)."""
     global GRADE
     GRADE = L.get('grade', '')
     s = STYLE
@@ -428,12 +432,17 @@ def build_html(L, youdo=None, extra=None):
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
-    if extra is not None:                                                    # the Extra Practice sheet: You Do problems only
-        rs = rows([_tag(_cell(L['youdo'][i], n + 1, 'youdo', L['youdo'][i]['stars']), f'youdo-{i}') for n, i in enumerate(extra)])
+    if extra is not None:                                                    # the Extra Practice sheet: moved problems only
+        items = [('youdo', x) if isinstance(x, int) else tuple(x) for x in extra]
+        def xcell(n, kind, i):
+            p = L[kind][i]
+            c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' else None)
+            return _tag(c, f'{kind}-{i}')
+        rs = rows([xcell(n, k, i) for n, (k, i) in enumerate(items)])
         if rs:
             blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
             for r in rs[1:]: blk(r, grow=True)
-    else: _main(L, blk, rows, G_, youdo)
+    else: _main(L, blk, rows, G_, youdo, wedo, exits)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '')
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
@@ -441,18 +450,24 @@ def build_html(L, youdo=None, extra=None):
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
 
-def _main(L, blk, rows, G_, youdo=None):
+def _plain(p, n):
+    cls = 'cell full' if p.get('wide') else 'cell'
+    work = p.get('work') or (f'<div class="bigline">{H.escape(p["big"])}</div>' if p.get('big') else '')
+    return f'<div class="{cls}"><div class="qh"><span class="num">{n}</span><span class="prompt">{p["prompt"]}</span></div><div class="gapfill"></div>{work}<div class="gapfill"></div></div>'
+
+
+def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None):
     # ---- page 1: I can, warm-up, check (always one page)
     ican = L['ican'][6:] if L['ican'].startswith('I can ') else L['ican']
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(_answers(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(_pull(row[k]["q"]))}</div>', True), G_, 74, .6)[0], G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
+        warm_cells.append(f'<div class="row warmrow">' + ''.join(_num_space(_answers(gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(_pull(row[k]["q"]))}</div>', True), G_, 74, .6, True)[0], G_, avail=78, hmax=26) for k in ('low', 'high')) + '</div>')
     def chk(i, p):
         q = _vis(_pull(p['q']))
         wide = G_ in FILL_GRADES and any(_is_track(m.group(0)) for m in re.finditer(r'<svg\b.*?</svg>', q, re.S)) or i == WIDE_CHK
         narrow = WIDE_CHK >= 0 and not wide
-        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48))[0], G_, avail=82 if wide else 50, hmax=22)
+        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}"><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, 78 if wide else (38 if narrow else 48), floor=True)[0], G_, avail=82 if wide else 50, hmax=22)
     if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
         _w = [not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
         WIDE_CHK = _w.index(True) if True in _w else -1
@@ -479,14 +494,16 @@ def _main(L, blk, rows, G_, youdo=None):
     if 'ido' not in skip: section('<div class="bar sec-ido">I Do<span class="hint">Watch. Then write it with me.</span></div>',
             [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'ido-{i}') for i, p in enumerate(L['ido'])])
     if 'wedo' not in skip: section('<div class="bar sec-wedo">We Do<span class="hint">Work with your partner.</span></div>',
-            [_tag(_cell(p, i + 1) if not p.get('big') else plain(p, i + 1), f'wedo-{i}') for i, p in enumerate(L['wedo'])])
+            [_tag(_cell(L['wedo'][i], n + 1) if not L['wedo'][i].get('big') else plain(L['wedo'][i], n + 1), f'wedo-{i}')
+             for n, i in enumerate(range(len(L['wedo'])) if wedo is None else wedo)])
     ys = L['youdo']
     keep = list(range(len(ys))) if youdo is None else list(youdo)
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
             [_tag(_cell(ys[i], n + 1, 'youdo', ys[i]['stars']), f'youdo-{i}') for n, i in enumerate(keep)],
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
-    ex = ''.join(_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit']))
-    exc = [_tag(_cell(p, i + 1, 'ex'), f'exit-{i}') for i, p in enumerate(L['exit'])]
+    xs = list(range(len(L['exit']))) if exits is None else list(exits)
+    ex = ''.join(_tag(_cell(L['exit'][i], n + 1, 'ex'), f'exit-{i}') for n, i in enumerate(xs))
+    exc = [_tag(_cell(L['exit'][i], n + 1, 'ex'), f'exit-{i}') for n, i in enumerate(xs)]
     ex = ''.join(rows(exc)) if (G_ in FILL_GRADES or any(_needs_full(_num_space(c, G_), G_) for c in exc)) else f'<div class="row">{ex}</div>'
     blk(f'<div class="cut">✂ cut here</div><div class="bar sec-exit">Exit ticket</div>{ex}'
         f'<div class="selfcheck"><span><i></i>I can do this.</span><span><i></i>I need more practice.</span></div>', 'exitblk', grow=True)
@@ -572,7 +589,7 @@ def _box_em(nd):
     return max(1.1, .56 * nd + .5)
 
 
-def _answers(cell, grade, avail, wr=.72):
+def _answers(cell, grade, avail, wr=.72, floor=False):
     """Size every answer line in a cell for avail mm of width. Returns (html, fits). fits is False when a line, kept
     whole, needs more room than 3/4 of its size allows (the caller then gives the problem the whole width)."""
     H_ = ANS_H.get(grade)
@@ -585,7 +602,7 @@ def _answers(cell, grade, avail, wr=.72):
     def one(m):
         kind, extra, inner = m.group(1), m.group(2), m.group(3)
         if 'class="box' not in inner or '<svg' in inner or 'class="pick"' in inner: return m.group(0)
-        units = [u for u in re.split(r'(?:&nbsp;|\s){3,}|<br\s*/?>', inner) if u.strip()]
+        units = [u for u in _split_top(inner) if u.strip()]
         lead = re.match(r'^((?:[^<]|</?b>){4,}?[.?!:])\s+(.+)$', units[0], re.S) if units else None
         if lead and 'box' in lead.group(2): units[:1] = [lead.group(1), lead.group(2)]   # "Count in 3s." | "12, 15, 18, _"
         if len(units) > 1 and 'box' not in units[0] and not re.search(r'\d', _text(units[0])): units[0] = f'{units[0]}'
@@ -618,8 +635,44 @@ def _answers(cell, grade, avail, wr=.72):
         if wordy:                                                      # box height stays the grade's answer height
             sc = min(F / f, 1.6)
             html = re.sub(r'style="width:([0-9.]+)em"', lambda b: f'style="width:{float(b.group(1)) * sc:.2f}em;height:{1.35 * sc:.2f}em"', html)
+        hmin = .76 * H_                                                # Teacher: page-1 boxes no smaller than they need to be
+        def box(b):
+            w, h = float(b.group(1)), float(b.group(2)) if b.group(2) else 1.3
+            if kind != 'big' and not b.group(2):
+                if not floor: return b.group(0)
+                hh = f'max(calc(var(--bh) * 1.25 * var(--k)), {hmin:.1f}mm)'   # page 1 frames: no box under the floor
+                return f'style="width:min(max({w:.2f}em, {hmin:.1f}mm), calc(2.1 * {hh}));height:{hh}"'
+            hh = f'max({h:.2f}em, {hmin:.1f}mm)'
+            return f'style="width:min({w:.2f}em, calc(2.1 * {hh}));height:{hh}"'
+        html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
         return f'<p class="ans {kind}{extra}" style="font-size:calc({f:.2f}mm * var(--k))">{html}</p>'
     return _ANS.sub(one, cell), fits[0]
+
+def _split_top(inner):
+    """Split an answer line into units at runs of 3+ spaces or <br>, only at the top level (never inside a span).
+    A top-level <span style="display:block"> (one number sentence a line) is a unit of its own."""
+    out, cur, stack, i = [], '', [], 0
+    sep = re.compile(r'(?:&nbsp;|\s){3,}|<br\s*/?>')
+    def flush():
+        nonlocal cur
+        out.append(re.sub(r'(?:&nbsp;|\s)+$', '', cur)); cur = ''
+    while i < len(inner):
+        if inner[i] == '<' and not re.match(r'<br\s*/?>', inner[i:]):
+            j = inner.index('>', i) + 1; tag = inner[i:j]; i = j
+            if tag.startswith('</'):
+                if stack and stack.pop() == 'blk': flush(); continue
+            elif not tag.endswith('/>'):
+                if not stack and re.match(r'<span\b[^>]*display:\s*block', tag):
+                    flush(); stack.append('blk'); continue
+                stack.append('t')
+            cur += tag; continue
+        m = sep.match(inner, i) if not stack or stack == ['blk'] else None
+        if m and m.end() > i:
+            flush(); i = m.end(); continue
+        cur += inner[i]; i += 1
+    flush()
+    return out
+
 
 def _needs_full(cell, grade=None):
     """A problem whose picture, at its number-space height, is wider than half the page gets the whole width.

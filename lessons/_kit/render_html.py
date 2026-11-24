@@ -67,9 +67,11 @@ def slide(sec, inner, notes="", answer=""):
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
-def build(L, youdo=None, extra=None):
+def build(L, youdo=None, extra=None, exits=None):
     """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
-    Extra Practice sheet. Those get an "Extra Practice" section at the end, after the exit ticket, one slide each."""
+    Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
+    Those get an "Extra Practice" section at the end, after the exit ticket, one slide each, in the order and with the
+    numbers of extra.pdf. exits: indexes of the exit problems on the sheet; the exit slide shows only those."""
     T = L["title"]; S = []
     yk = list(range(len(L["youdo"]))) if youdo is None else list(youdo)
     ys = [L["youdo"][i] for i in yk]
@@ -134,15 +136,16 @@ def build(L, youdo=None, extra=None):
                    "Check every student's first ★ problem within 2 minutes."))
     items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + f'<ol class="ylist ans">{items}</ol>', "Students mark their own work with a colored pen."))
-    ex = ""
-    for i, p in enumerate(L["exit"]):
+    ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
+    for i, p in enumerate(xs):
         v = visual(p, "evis") if p.get("img") else ""
         ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{v or ("<div class=frame>" + lines_html(plain(p["work"])) + "</div>" if p.get("work") else "")}</div>'
     S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need one more day.</div>',
-                   "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in L["exit"]), " | ".join(p["a"] for p in L["exit"])))
+                   "Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs), " | ".join(p["a"] for p in xs)))
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
-    for n, i in enumerate(extra or []):
-        p = L["youdo"][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") else ""
+    for n, x in enumerate(extra or []):
+        kind, i = ("youdo", x) if isinstance(x, int) else x
+        p = L[kind][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
         S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
                        p.get("notes", "") or "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day.", p["a"]))
     return S

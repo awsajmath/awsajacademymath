@@ -71,6 +71,7 @@ def _render(html, fc):
 
 # WeasyPrint-only additions (the sheet CSS itself stays in render_sheet2.py)
 EXTRA_CSS = """
+.exlv { display: flex; flex-direction: column; } .exlv > .blk { flex: 1 1 auto; }
 @page { size: A4; margin: 0; }
 @page tall { size: 210mm 6000mm; margin: 0; }
 .mwrap { page: tall; break-after: page; }
@@ -178,6 +179,8 @@ def _parts(L, **kw):
     def tag(m):                                     # every picture gets an id, so its size can be set later
         k[0] += 1; return f'{m.group(1)} data-wp="{k[0]}"'
     blocks = [re.sub(r'(<(?:svg|img))\b', tag, b) for b in blocks]
+    # the exit ticket is half a page: it is laid out with the compact (level 2) sizes, then grows into its half
+    blocks = [f'<div class="exlv" data-level="2">{b}</div>' if 'class="blk exitblk' in b[:200] else b for b in blocks]
     blocks = [b.replace('<div ', f'<div data-bi="{i}" ', 1) for i, b in enumerate(blocks)]
     return css, head, foot, blocks
 
@@ -241,7 +244,7 @@ class Measure:
     def __init__(self, css, head, foot, blocks, fc, cache=None):
         self.css, self.head, self.foot, self.blocks, self.fc = css, head, foot, blocks, fc
         self.p1 = next((i for i, b in enumerate(blocks) if re.match(r'<div[^>]*class="blk p1\b', b)), None)
-        self.exit = next((i for i, b in enumerate(blocks) if re.match(r'<div[^>]*class="blk exitblk\b', b)), None)
+        self.exit = next((i for i, b in enumerate(blocks) if 'class="exlv"' in b[:120]), None)
         # heights are kept by the block's own html (ids taken out), so a sheet built again with fewer You Do
         # problems measures only the rows that changed
         self.keys = [re.sub(r' data-(?:bi|wp)="\d+"', '', b) for b in blocks]
@@ -449,11 +452,14 @@ def page_cap(L):
     return PAGE_CAP.get(L.get('grade'), 5)
 
 
-def move_order(youdo):
+ONE_EXIT = {'Kindergarten', 'Grade 1', 'Grade 2'}  # Teacher: the main sheet's exit ticket shows only the first problem
+
+
+def move_order(youdo, grade=None):
     """The You Do problems that may go to the Extra Practice sheet, in the order they move: from the end, but the
-    first ★, the first ★★ and the first ★★★ always stay on the main sheet."""
+    first ★, the first ★★ and the first ★★★ always stay on the main sheet (PK4: only the first ★ and ★★ stay)."""
     stars = [p.get('stars', 1) for p in youdo]
-    keep = {stars.index(s) for s in set(stars)}
+    keep = {stars.index(s) for s in set(stars) if grade != 'PK4' or s < 3}
     return [i for i in reversed(range(len(youdo))) if i not in keep]
 
 
@@ -482,22 +488,31 @@ def build_pdf(L, pdf_path, extra_path=None):
     (default: extra.pdf beside sheet.pdf, else <name>_extra.pdf). Returns the print_sheet.js report
     {map, pages, youdoPage, level, overflow} plus youdo (kept indexes), extra (moved indexes), extraPages, extraPdf, cap."""
     fc = FontConfiguration(); cache = {}
-    cap = page_cap(L); n = len(L['youdo']); order = move_order(L['youdo'])
+    cap = page_cap(L); n = len(L['youdo']); order = move_order(L['youdo'], L.get('grade'))
+    nw, nx = len(L['wedo']), len(L['exit'])
+    exits = [0] if L.get('grade') in ONE_EXIT and nx else list(range(nx))
     if extra_path is None: extra_path = extra_path_for(pdf_path)
     best = None
-    for r in range(len(order) + 1):
-        keep = [i for i in range(n) if i not in order[:r]]
-        M = Measure(*_parts(L, youdo=keep), fc, cache)
-        level, t, pages, over0 = _plan(M, min(4, cap))
-        alone = M.exit is not None and len(pages[-1]) < 2
-        ok = not over0 and len(pages) <= cap and not alone
-        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, r)
-        if best is None or score < best[0]: best = (score, keep, M, level, t, pages)
-        if ok: break
-    _, keep, M, level, t, pages = best
+    # You Do problems move first (one at a time); only if the sheet is still over its cap does the last We Do move too
+    for wd in (False, True):
+        if wd and (best[0][0] == 0 or nw < 2 or 'wedo' in L.get('sheet_skip', ())): break
+        wedo = list(range(nw - 1 if wd else nw))
+        for r in range(len(order) + 1):
+            keep = [i for i in range(n) if i not in order[:r]]
+            M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits), fc, cache)
+            level, t, pages, over0 = _plan(M, min(4, cap))
+            alone = M.exit is not None and len(pages[-1]) < 2
+            ok = not over0 and len(pages) <= cap and not alone
+            score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, wd, r)
+            if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages)
+            if ok: break
+    _, keep, wedo, M, level, t, pages = best
+    ok = best[0][0] == 0
     rep = _print(M, level, t, pages, fc, pdf_path)
-    moved = [i for i in range(n) if i not in keep]
-    rep.update(cap=cap, overCap=not ok, youdo=keep, extra=moved, extraPages=0, extraPdf=None)
+    # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
+    moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
+             [['exit', i] for i in range(nx) if i not in exits])
+    rep.update(cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, extra=moved, extraPages=0, extraPdf=None)
     if moved:
         E = Measure(*_parts(L, extra=moved), fc)
         elevel, et, epages, eover = _plan(E)
@@ -541,6 +556,6 @@ if __name__ == '__main__':
     for lid, grade, rep, err, dt in it:
         if err: print(lid, grade, 'ERROR', err, flush=True); continue
         print(lid, grade, 'pages', rep['pages'], f"(cap {rep['cap']}{' OVER' if rep['overCap'] else ''})", 'extra', rep['extraPages'],
-              'moved', [i + 1 for i in rep['extra']], 'level', rep['level'], 'youdo p', rep['youdoPage'],
+              'moved', [f'{k} {i + 1}' for k, i in rep['extra']], 'level', rep['level'], 'youdo p', rep['youdoPage'],
               'overflow', rep['overflow'], f'{dt:.1f}s', flush=True)
     print(f'{len(ids)} sheets in {time.time() - t0:.0f}s', flush=True)

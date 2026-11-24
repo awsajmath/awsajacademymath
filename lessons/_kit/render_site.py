@@ -48,18 +48,19 @@ def render(L):
     # extra.pdf, the Extra Practice sheet, which the slides then show at the end
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))
-    yk = rep.get('youdo') or list(range(len(L['youdo']))); xk = rep.get('extra') or []
+    yk = rep.get('youdo') or list(range(len(L['youdo']))); xk = [tuple(x) for x in rep.get('extra') or []]
+    ek = rep.get('exits') or list(range(len(L['exit'])))
     has_extra = bool(xk) and os.path.exists(os.path.join(out, 'extra.pdf'))
-    S = R.build(L, yk, xk)
+    S = R.build(L, yk, xk, ek)
     gid = GRADE_ID.get(L['grade'], L['grade'])
     # per-slide "this problem" Guide D notes, in the same order render_html.build makes the slides
     def joined(items, label):
         return ''.join(f'<div class="gq"><div class="gqh">{label(i, p)}</div>{p["guide"]}</div>' for i, p in enumerate(items) if p.get('guide'))
     pre = joined(L['prereq'], lambda i, p: 'Check ' + chr(65 + i))
     yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
-    ex = joined(L['exit'], lambda i, p: f'Exit {i + 1}')
+    ex = joined([L['exit'][i] for i in ek], lambda i, p: f'Exit {i + 1}')
     per = ['', L.get('warm_guide', ''), L.get('warm_guide', ''), L.get('warm_guide', ''), pre, pre, L.get('learn_guide', '')]
-    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L['youdo'][i].get('guide', '') for i in xk]
+    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L[k][i].get('guide', '') for k, i in xk]
     assert len(per) == len(S), (len(per), len(S))
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
               'ccss': L.get('ccss', ''), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
@@ -74,6 +75,7 @@ def render(L):
 <link rel="stylesheet" href="../player/player.css">
 <link rel="stylesheet" href="../player/tools.css">
 <link rel="stylesheet" href="../player/tools3d.css">
+<link rel="stylesheet" href="../player/toolscol.css">
 </head>
 <body>
 <div id="wrap"><div id="stage">
@@ -84,6 +86,7 @@ def render(L):
 <script src="../player/vendor/pdf.min.js"></script>
 <script src="../player/tools.js"></script>
 <script src="../player/tools3d.js"></script>
+<script src="../player/toolscol.js"></script>
 <script src="../player/player.js"></script>
 </body>
 </html>
@@ -105,9 +108,9 @@ def render(L):
     for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):
-            num = (yk.index(i) + 1 if i in yk else len(yk) + xk.index(i) + 1) if key == 'youdo' else i + 1
+            num = yk.index(i) + 1 if key == 'youdo' and i in yk else ek.index(i) + 1 if key == 'exit' and i in ek else i + 1
             lab = 'Check ' + chr(65 + i) if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
-            if key == 'youdo' and i in xk: lab = f'Extra Practice {xk.index(i) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            if (key, i) in xk: lab = f'Extra Practice {xk.index((key, i)) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', '')}
     extra = {'sheetMap': rep.get('map', []), 'guideProblems': gp}
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
