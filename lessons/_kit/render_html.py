@@ -294,6 +294,7 @@ def build(L, youdo=None, extra=None, exits=None):
     # problems
     def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
+        if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
         work = plain(_wk(p))
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'

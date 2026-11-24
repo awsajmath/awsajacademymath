@@ -22,10 +22,12 @@
   "checked": "2026-11-24 20:53"
  },
  "G1_Compare_number_sentences": {
-  "hash": "d2eca6b9fd3c77e081b3bf7be15165da9362d69b19905c65e26c7e40fafe594a",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:28"
+  "hash": "b4bbf5c9d0ebef0a9ac82131ba61bd41e348ca6a613b71e8b01343a7a2ac1294",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 warm-2 contain: gridpad sticks out 0.7 mm past the bottom edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:55"
  },
  "PK_Combine_2_groups": {
   "hash": "26311808eb1d78d45d00550bd13878e229f5341c79ebe057375fa9f591d3503b",
@@ -738,12 +740,12 @@
   "checked": "2026-11-24 21:01"
  },
  "K_Subtraction_take_away_cross_out": {
-  "hash": "54a85b7103ee7208bb876a2e335cbee2ddacd7eb19eab9bbfea386a7f0715fcb",
+  "hash": "b205cee8ba822caa870d67c56f975b79fd9ecdaee3954e5593c8f7abf484df65",
   "pass": false,
   "reasons": [
    "layout: 3 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p2 Extra Exit 2 space: picture uses 44% of the free height in its cell (28 of 65 mm): scale it up)"
   ],
-  "checked": "2026-11-24 21:01"
+  "checked": "2026-11-24 21:56"
  },
  "G1_The_2_times_table": {
   "hash": "334734464f8eb3373859a9a38ba095be085c6ef83b2814202933a43c577aabd0",
@@ -1319,33 +1321,35 @@
   "checked": "2026-11-24 21:52"
  },
  "K_Subtraction_on_a_number_line": {
-  "hash": "5e0819d127c33ab87ec88fb039aecf178f7477eabc0095e9a427c332aa91f633",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Extra You Do 3 center: answer line off center: 3.5 mm left, 0.2 mm right)"
-  ],
-  "checked": "2026-11-24 21:28"
+  "hash": "905fac2b4023b2b11eece822b34192b6759b01d5180a7381c3c423ac2cda042e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:54"
  },
  "G1_Find_the_whole": {
-  "hash": "8e05a7d33311dc1ace54638837527047fa3bd7bdc5cb3635b9e7e050f76960e7",
+  "hash": "f62e57a844b4eaca30bf756fa6e5279e2cc7c0c5cff7e78dd771a87f1a76dade",
   "pass": false,
   "reasons": [
    "fraction: 12 slash fraction(s) (slides: \"1/3\" in \"part or the whole? A part. 2. 1/3: draw 3 boxes. 3. Copy 4 into\"; slides: \"1/4\" in \"e part is the number 5. SAY: “1/4 of 20 is 5.” DO: 1. 1/4: 4 eq\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 21:28"
+  "checked": "2026-11-24 21:56"
  },
  "G1_Doubling_and_halving": {
-  "hash": "1ea689f8d141d5c3125cb65cd30139882d3761a0e2903d984ebc94f5f1cd011e",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:28"
+  "hash": "087fbd71db906c0ef451a90e4320469425953a524cd76c6183e85712077607dc",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 Extra You Do 6 space: picture uses 49% of the free height in its cell (30 of 62 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 21:56"
  },
  "G1_Equal_and_unequal_parts": {
-  "hash": "068a9cc4363fb84bd41383a782af95fc91eed844b524e8647b2a07506752f0f4",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:29"
+  "hash": "a9ac112870f17355bd434f6ba250322ae7a6c3f6195f529441ced04a1c8aff9d",
+  "pass": false,
+  "reasons": [
+   "layout: 6 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 27.1 mm below the page body; p1 Check A overflow: problem ends 24.8 mm below the page body ...)"
+  ],
+  "checked": "2026-11-24 21:57"
  },
  "G1_Unit_fractions": {
   "hash": "c801db9bbf6223eb189f99b13726a2525896596662df489f9aedc81ea8d68760",
@@ -1805,5 +1809,13 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:50"
+ },
+ "K_Groups_of_tens_and_ones": {
+  "hash": "c06a1aaad74fe5ac3350a4d2e5a00bd7f3b67686cd6d52f978847abc81c7b00c",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-24 21:53"
  }
 }
