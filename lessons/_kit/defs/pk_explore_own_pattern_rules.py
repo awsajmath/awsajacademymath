@@ -1,0 +1,207 @@
+"""PK4 · Explore own pattern rules (Summer Block 5 Step 3).
+Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 3: the teaching slides (a child makes a pattern with
+items found in the sand: pebble, shell; "Can you help me to copy the pattern?": "First, ... needs a pebble. Next, ..."; a
+purple, red, green jewel pattern, copied one repeat at a time: "Continue to copy each unit of repeat"), the step page
+(notes and guidance: describe your own and other children's patterns, "My pattern is a ___ pattern. I know this
+because ...", "The rule is ___."; adult-led activities: show the same rule with different items, beach loose parts in a
+sand tray, sound patterns on a stage, a pattern inside a paper plate copied round the outside) and its Guide D teaching
+guide. All pictures are redrawn."""
+from defs._pk_b9b import (fit, sand, pline, ubox, unit_card, plate_ring, train, _gd, V, side, stack, frame, choose, guide, attach,
+                          RED, YEL, GRN, BLUE, PUR)
+from defs._pk_a import hand, container, line_of
+from defs._pk_b3 import skycard
+
+F = lambda s: frame(s, pad=10)
+JP, JR, JG = ("jewel", PUR), ("jewel", RED), ("jewel", GRN)
+ST, SH = ("stone", None), ("shell", None)
+
+L = dict(
+    id="PK_Explore_own_pattern_rules", warm_h=30, check_h=46,
+    tools=["patternmaker", "cube", "counters", "objects"],
+    grade="PK4",
+    title="Explore own pattern rules",
+    ican="I can copy a pattern and say its rule.",
+    ccss="",
+    wrm="WRM Reception · Summer Block 5 · Step 3",
+    student_intro="In this lesson we will copy patterns and say the rule.",
+    warm4=[
+        dict(q=f'Count the fingers.{V(hand(4, s=150))}', a="4", slide="Count the fingers.", strand="Number", when="fluency", calc=False),
+        dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0.2, s=100), container("cup", 0.95, s=100), container("cup", 0.5, s=100), gap=26))}',
+             a="the middle cup", slide="Circle the full cup.", strand="Capacity", when="last month", calc=False),
+        dict(q=f'Count the groups of 2.{V(fit(stack(side(F(line_of("apple", 2, s=56, gap=10)), F(line_of("apple", 2, s=56, gap=10)), gap=16), F(line_of("apple", 2, s=56, gap=10)), gap=16), 260))}',
+             a="3 groups", slide="Count the groups of 2.", strand="Grouping", when="last week", calc=False),
+        dict(q=f'Circle the night.{V(side(F(skycard(False, s=130)), F(skycard(True, s=130)), gap=30))}',
+             a="the second picture (the moon and stars)", slide="Circle the night.", strand="Time", when="last term", calc=False),
+    ],
+    prereq=[
+        dict(q=f'Circle what comes next.{V(stack(pline(["fish", "duck", "fish", "duck", "fish"], s=64, blanks=1, q=True), choose(["fish", "duck"], s=70, write=False), gap=20))}',
+             a="the duck", slide="Fish, duck, fish, duck, fish ... Circle what comes next."),
+        dict(q=f'Circle the repeat.{V(fit(stack(pline(["flower", "flower", "leaf"] * 2, s=58), side(F(unit_card(["flower", "flower", "leaf"], s=50)), F(unit_card(["flower", "leaf"], s=50)), gap=24), gap=26), 320))}',
+             a="the flower, flower, leaf card (on the left)", slide="Flower, flower, leaf ... Circle the repeat."),
+    ],
+    intro=dict(
+        vocab=[("rule", "the part we copy again and again"), ("copy", "make it the same"), ("same", "it matches")],
+        svg=stack(pline([ST, SH] * 3, s=60), pline([ST, SH, ST], s=60, blanks=3), gap=20),
+        rule="To copy a pattern, copy the rule again and again.",
+        stem="My pattern is a ___ pattern. The rule is ___.",
+    ),
+    ido=[
+        dict(prompt="A pattern from the sand. What pattern can you see?", svg=stack(sand([ST, SH, ST, SH, ST], s=60), pline([ST, SH] * 3, s=76, u=2, loops=1), gap=20),
+             a="“This is a stone, shell pattern. The rule is stone, shell.”",
+             notes="Tell the story: 'At the beach, a child finds stones and shells in the sand and makes a pattern.' Point and say: stone, shell, stone, shell. "
+                   "Loop the first stone, shell. SAY: 'The rule is stone, shell. It goes again and again.'"),
+        dict(prompt="Copy the pattern. Next we need a ___.", svg=stack(pline([ST, SH] * 3, s=72), pline([ST, SH, ST], s=72, blanks=3, q=True), gap=24),
+             a="a shell (then stone, shell)",
+             notes="SAY: 'Let's copy it. First we need a stone. Next we need a shell. Next we need a stone.' Point to the gap: 'Next we need a ___?' (shell). "
+                   "Finish the copy with real stones and shells. Check: 'Is it the same? Yes, the rule is stone, shell.'"),
+    ],
+    wedo=[
+        dict(prompt="Copy each repeat: purple, red, green.", svg=stack(pline([JP, JR, JG] * 3, s=60), pline([JP, JR, JG], s=60, blanks=6), gap=24),
+             a="purple, red, green; purple, red, green",
+             notes="Show the jewel pattern. ASK: 'What is the rule?' (purple, red, green). A child copies one repeat at a time: 'First purple, next red, next green.' "
+                   "SAY: 'One repeat, then copy it again.' All say: 'The rule is purple, red, green.'"),
+        dict(prompt="Same rule, new things. Show it with cubes.", svg=stack(pline([SH, SH, ST] * 2, s=66), train([RED, RED, BLUE], s=60, blanks=3), gap=24),
+             a="red, red, blue (any 2 colors: same, same, different)",
+             notes="Show shell, shell, stone. ASK: 'Can we show the same rule with cubes?' SAY: 'Shell, shell, stone ... red, red, blue.' "
+                   "A child finishes the train. SAY: 'New things, same rule.'"),
+        dict(prompt="Copy the pattern round the outside of the plate.", svg=plate_ring([("counter", RED), ("counter", YEL)], n=8, R=120, s=50,
+                                                                                         inner=[("counter", RED), ("counter", YEL)] * 2, inner_R=48),
+             a="red, yellow, red, yellow, red, yellow, red, yellow (6 more counters)",
+             notes="A child makes red, yellow inside the plate. A second child copies it round the outside. ASK: 'The outside is bigger. Is the pattern finished?' "
+                   "SAY: 'We need more repeats: red, yellow, red, yellow.' Count the counters on the outside: 8."),
+        dict(prompt="Is it a pattern? How do you know?", svg=stack(F(pline([SH, ST] * 3, s=64)), F(pline([SH, SH, ST, SH, ST, ST], s=64)), gap=24),
+             a="the top line is a pattern (shell, stone again and again); the bottom line is not",
+             notes="Show two children's lines (as photos). ASK: 'Which one is a pattern? How do you know?' "
+                   "Children answer: 'My pattern is a shell, stone pattern. I know this because it goes again and again.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Copy the pattern. Draw it.", svg=fit(stack(pline([SH, ST] * 2, s=70), ubox(1, 2, s=84, write=False), ubox(1, 2, s=84, write=False), gap=18), 300),
+             a="shell, stone, shell, stone"),
+        dict(stars=1, wide=True, prompt="Circle the pattern.",
+             svg=stack(F(pline(["cup9", "spoon"] * 3, s=70)), F(pline(["cup9", "cup9", "spoon", "cup9", "spoon", "spoon"], s=70)), gap=26),
+             a="the top line (cup, spoon, again and again)"),
+        dict(stars=2, prompt="Finish the copy. Color the jewels.", svg=fit(stack(pline([JP, JR, JG] * 2, s=50, gap=8), ubox(1, 3, s=74, circles=True, fill=[JP, JR, JG], write=False), ubox(1, 3, s=74, circles=True, write=False), gap=18), 300),
+             a="purple, red, green"),
+        dict(stars=3, wide=True, prompt="Same rule. Color the cubes.", svg=stack(pline([SH, SH, ST] * 2, s=70), ubox(2, 3, s=70, cube=True, write=False), gap=30),
+             a="2 colors: same, same, different (e.g. red, red, blue; red, red, blue)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Copy the pattern. Say: “The rule is ___.”",
+             svg=stack(pline([ST, SH, SH] * 2, s=78), ubox(2, 3, s=78, write=False), gap=30), work="",
+             a="stone, shell, shell; stone, shell, shell (“The rule is stone, shell, shell.”)"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 3 · Explore own pattern rules"
+L["guide_url"] = "https://drive.google.com/file/d/1tp9HwCyNEfiUBZ-BMJPnqlWUCpzojzKX/view"
+L["guide"] = guide(
+    one_line="A pattern rule is the repeat you keep copying. Children copy, make and describe patterns: “My pattern is a ___ pattern. The rule is ___.”",
+    dnm="copy the whole repeat each time and say the rule aloud.",
+    model="Real loose parts (stones, shells, jewels) in a line; copy one repeat at a time underneath.",
+    avoid="Letter codes (AB, ABC). Accepting a random line as a pattern.",
+    rotate="number, capacity, grouping, time",
+    check=["Continue a pattern: fish, duck.", "Find the repeat: flower, flower, leaf."],
+    gate="if a child cannot find the repeat (Steps 1 and 2), practice copying one repeat before they make their own.",
+    words=["<b>rule</b> = the part we copy again and again", "<b>copy</b> = make it the same", "<b>same</b> = it matches"],
+    tw=["“What pattern can you see?”", "“What is the rule?”", "“Next we need a ___.”", "“Can you show the same rule with different things?”"],
+    routine="Read the pattern, say the rule, copy it one repeat at a time, check it is the same, describe it with the stem.",
+    ido_route=["Stones and shells from the sand: say the rule stone, shell.", "Copy it: “First a stone. Next a shell.”"],
+    ido_watch=["<b>Copies only one item:</b> loop the repeat: “Copy the whole repeat.”"],
+    wedo="Copy a jewel pattern one repeat at a time, show the same rule with cubes, copy a plate pattern round the outside, then decide which line is a pattern.",
+    wedo_watch=["<b>Stuck on 3-part rules:</b> copy each repeat slowly; chant all 3.", "<b>Names colors, not the rule:</b> “What keeps repeating? That is the rule.”"],
+    youdo="Read each prompt aloud. Stones, shells and cubes on the tables. Check every child's first ★ problem within 2 minutes.",
+    skip="Protect: copy a pattern and say the rule. Leave “same rule, new things” (★★★) until copying is secure.",
+    exit_items=["Child copies stone, shell, shell with real loose parts.", "Child says: “The rule is stone, shell, shell.”"],
+    showcall="Show photos of two children's patterns. “Can you guess the rule? How do you know?” Praise a child who says the whole rule.",
+    sheet="Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
+    stems="“My pattern is a ___ pattern.” “I know this because ___.” “The rule is ___.” “Next we need a ___.”",
+    support="Keep the model pattern out while the child copies. My turn, your turn: build one repeat each.",
+    resources="WRM Reception Summer Block 5 Step 3 slides and adult-led ideas (beach loose parts in a sand tray, the same rule with new items, sound patterns, plate patterns). "
+              "Get ready: a sand tray, stones and shells, colored jewels or beads, cubes, paper plates, counters, cups and spoons.",
+)
+L["guide"]["Warm-up"] = ("<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. "
+                         "Rotate: number, capacity, grouping, time.</p>")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each finger; fill a real cup with water; put real apples in groups of 2; talk about what we see at night.")
+L["learn_guide"] = _gd(intro="In this lesson we will copy patterns and say the rule.", point="To copy a pattern, copy the rule again and again.",
+                       ell="Pre-teach 3 words: rule (loop the repeat with your hands), copy (my turn, your turn), same (put 2 things together: they match).",
+                       student="“My pattern is a ___ pattern. The rule is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Real stones and shells; copy one repeat under the model.")
+CUBE, CNT, OBJ, PM = {"k": "cube"}, {"k": "counters", "n": 8, "color": "red"}, {"k": "objects"}, {"k": "patternmaker"}
+attach(L, {
+    "prereq": [
+        _gd(intro="In this problem we find what comes next. Fish, duck.",
+            steps=["Say: fish, duck, fish, duck, fish.", "Say what comes after fish.", "Circle the duck."],
+            tools=[OBJ, PM], point="Continue a pattern (taught before).", ell="Frame: “The duck comes next.”", tier2="Picture cards to continue.",
+            watch="Circling the fish. Response: “Say it with me. After fish comes ...?”"),
+        _gd(intro="In this problem we find the repeat: flower, flower, leaf.",
+            steps=["Say: flower, flower, leaf ...", "Look at the 2 cards.", "Circle the card that matches."],
+            tools=[PM], point="Find the repeat (Step 1).", ell="Frame: “The repeat is flower, flower, leaf.”", tier2="Cover the line after the first 3.",
+            watch="Circling flower, leaf. Response: “Count the flowers: 1, 2.”",
+            stuck="Gate: if a child cannot find the repeat, practice pulling out repeats with cubes first."),
+    ],
+    "ido": [
+        _gd(intro="In this problem we find the rule in a sand pattern.",
+            steps=["Point and say: stone, shell, stone, shell.", "Find where stone comes again.", "Loop stone, shell.", "Say: “The rule is stone, shell.”"],
+            tools=[OBJ, PM], point="The rule is the part that repeats.", say="“What pattern can you see?”",
+            student="“This is a stone, shell pattern. The rule is stone, shell.”", ell="Hold up a real stone and a real shell as you say them.",
+            tier2="Real stones and shells in a sand tray.", watch="Saying stone, stone. Response: “Touch each one: stone, shell.”"),
+        _gd(intro="In this problem we copy the pattern. What do we need next?",
+            steps=["Say the rule: stone, shell.", "Copy: first a stone, next a shell.", "Point to the gap: “Next we need a ___.”", "Check: is it the same?"],
+            tools=[OBJ, PM], point="Copy a pattern by its rule.", say="“Next we need a ___.”", student="“Next we need a shell.”",
+            ell="Frame: “Next we need a ___.”", tier2="Lay each real object under the one it copies.",
+            watch="Putting a stone. Response: “Look up. What is above the gap?”"),
+    ],
+    "wedo": [
+        _gd(intro="In this problem we copy each repeat: purple, red, green.",
+            steps=["Say the rule: purple, red, green.", "Copy one repeat.", "Copy it again.", "Say: “The rule is purple, red, green.”"],
+            tools=[OBJ, PM], point="Copy a 3-part rule one repeat at a time.", say="“First purple, next ...?”",
+            student="“The rule is purple, red, green.”", ell="Chant the 3 colors with a clap for each.", tier2="Real jewels or beads; copy one repeat at a time.",
+            watch="Copying purple, green. Response: “Look again: purple, red, green. Chant it.”"),
+        _gd(intro="In this problem we show the same rule with cubes.",
+            steps=["Say: shell, shell, stone.", "Choose 2 colors: red, blue.", "Make red, red, blue.", "Say: “New things, same rule.”"],
+            tools=[CUBE, PM], point="The same rule can use different things.", say="“Can you show the same rule with cubes?”",
+            student="“Shell, shell, stone. Red, red, blue.”", ell="Point to a shell, then a red cube: “same place.”", tier2="Put each cube under the object it matches.",
+            watch="Making red, blue, red. Response: “How many shells first? 2. So 2 reds.”"),
+        _gd(intro="In this problem we copy the plate pattern round the outside.",
+            steps=["Say the inside rule: red, yellow.", "Copy it round the outside.", "Keep going: red, yellow.", "Count the counters: 8."],
+            tools=[CNT, PM], point="A bigger space needs more repeats.", say="“Is the pattern finished?”", student="“We need more red, yellow.”",
+            ell="Trace round the plate as you say the rule.", tier2="A real paper plate and counters.",
+            watch="Stopping after 4 counters. Response: “Is the outside full? Keep copying the rule.”"),
+        _gd(intro="In this problem we say which line is a pattern.",
+            steps=["Read the top line aloud.", "Read the bottom line aloud.", "Find the line that goes again and again.", "Say how you know."],
+            tools=[OBJ, PM], point="A pattern has a rule that repeats; a random line does not.", say="“Which one is a pattern? How do you know?”",
+            student="“My pattern is a shell, stone pattern. I know this because it goes again and again.”",
+            ell="Frame: “I know this because ___.”", tier2="Loop the repeat with a finger on each line.",
+            watch="Choosing the bottom line. Response: “Read it. Does it go again and again?”"),
+    ],
+    "youdo": [
+        _gd(intro="In this problem we copy the pattern: shell, stone.",
+            steps=["Say: shell, stone, shell, stone.", "Draw a shell, then a stone.", "Draw them again."],
+            tools=[OBJ, PM], point="Copy a pattern.", ell="Frame: “The rule is shell, stone.”", tier2="Copy with real objects first, then draw.",
+            tell="“Draw it the same.”", watch="Drawing shell, shell. Response: “Look up. What is next?”"),
+        _gd(intro="In this problem we find the pattern.",
+            steps=["Read the top line: cup, spoon ...", "Read the bottom line.", "Circle the line that goes again and again."],
+            tools=[OBJ, PM], point="Tell a pattern from a random line.", ell="Frame: “This one is a pattern.”", tier2="Real cups and spoons to lay out.",
+            tell="“A pattern goes again and again.”", watch="Circling the bottom line. Response: “Read it with me. Is it the same each time?”"),
+        _gd(intro="In this problem we finish the copy of the jewels.",
+            steps=["Say: purple, red, green.", "Look at the box that is done.", "Color purple, red, green."],
+            tools=[OBJ, PM], point="★★ Copy a 3-part rule.", ell="Say each color as you color.", tier2="Give only 3 crayons: purple, red, green.",
+            tell="“Copy the whole rule.”", watch="Coloring red, purple, green. Response: “What is first? Purple.”"),
+        _gd(intro="In this problem we show the same rule with cubes.",
+            steps=["Say: shell, shell, stone.", "Choose 2 colors.", "Color same, same, different.", "Do it again."],
+            tools=[CUBE, PM], point="★★★ Same rule, new things.", ell="Frame: “Shell, shell, stone. Red, red, blue.”", tier2="Build it with real cubes first.",
+            tell="“2 the same, then 1 different.”", watch="Using 3 colors. Response: “The rule has 2 things. Choose 2 colors.”",
+            reveals="Sees the rule apart from the things. Skip if overloaded."),
+    ],
+    "exit": [
+        _gd(intro="In this problem we copy the pattern and say the rule.",
+            steps=["Say: stone, shell, shell.", "Copy it one repeat at a time.", "Say: “The rule is stone, shell, shell.”"],
+            tools=[OBJ, PM], point="Copy a pattern by its rule and say the rule.",
+            reveals="Copies whole repeats and says the rule. Note who copies item by item without the rule.",
+            ell="Frame: “The rule is ___.”", tier2="Allow real stones and shells.", watch="Copying stone, shell. Note it; do not correct during the exit ticket."),
+    ],
+})
