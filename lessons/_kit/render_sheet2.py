@@ -88,13 +88,14 @@ body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cel
   background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
   background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
 body[data-level="1"] .gridpad, body[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(4 * var(--sq) + 0.6mm); }
 /* page 1 too tall: t1 then t2 tighten page 1 only */
 .p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
 .p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
 .p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
 .p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
-.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 5mm; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 3mm; }
 .gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
 body[data-level="1"] .hasgrid .big, body[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
 .bar { margin: 3mm 0 0; }
