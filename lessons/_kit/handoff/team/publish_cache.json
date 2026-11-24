@@ -1,6 +1,6 @@
 {
  "G4_Multiples": {
-  "hash": "618667664ffc9d98dd7e6a2b1f8aa2d878aabdcf825ba564d2279b743d56731f",
+  "hash": "4bbde9eb79526c97d2a8aed27e2b0a297d57df7058b196e39aa9b673826ce212",
   "pass": false,
   "reasons": [
    "fraction: 15 slash fraction(s) (slides: \"1/4\" in \",000. ___ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/\"; slides: \"1/6\" in \"__ 3 Which is greater: 1/4 or 1/6? 3 Write <, > or =: 3/4 ○ 3/8\" ...)"
@@ -8,13 +8,15 @@
   "checked": "2026-11-24 20:51"
  },
  "G1_10s_and_1s_on_the_number_line_to_100": {
-  "hash": "848ae39955a88a442051e7136fb321b3eab6eda8d2d0228cd1fb49d36546f552",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 20:52"
+  "hash": "691e0877d76b7a68b2110192f3e1f892cad31e319609b57f203260082b941cb6",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 Extra Exit 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 20:58"
  },
  "G1_10s_on_the_number_line_to_100": {
-  "hash": "728ec65752dedcf68c6ae7899501e6c1ee31e0016030d153c195050e18130600",
+  "hash": "ff6af50cff4765f81e87a9622fcc30698b6dbf4bc215ff6e98e3712643e9a125",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:53"
@@ -26,125 +28,969 @@
   "checked": "2026-11-24 20:53"
  },
  "PK_Combine_2_groups": {
-  "hash": "ef239fd9b9191788c6d5f7c36543c4983f0eac59ae9931db05bc71ea04529d10",
+  "hash": "26311808eb1d78d45d00550bd13878e229f5341c79ebe057375fa9f591d3503b",
   "pass": false,
   "reasons": [
    "layout: 5 FAIL (p0  pages: 3 pages, cap for PK4 is 2 (move the rest to Extra Practice); p2 You Do 3 center: picture off center: 0.8 mm left, 111.5 mm right; p2 You Do 3 space: picture uses 50% of the free height in its cell (43 of 86 mm): scale it up ...)"
   ],
-  "checked": "2026-11-24 20:55"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Build_numbers_beyond_10_10_13": {
-  "hash": "952133231eaa94cd593b18bdd1e3d2d4b978684d7b29e9da5ea1de4401794b11",
+  "hash": "4ab8a4062d386248057e4cdc436dc67b17a97f04aad85393f27517cef54a0478",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:55"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Bonds_to_10_2_parts": {
-  "hash": "993925ce091d1dfe7cceac161247e7508a6bf38a99ce0c971fac1660b00453b2",
+  "hash": "4a978eb352c03daa41c57f5dd2a9e5d4806b1a6f62d8c77027b517ce1094e160",
   "pass": false,
   "reasons": [
    "layout: 2 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 13.7 mm right; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
   ],
-  "checked": "2026-11-24 20:56"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Composition_of_1_2_and_3": {
-  "hash": "3dbf021f26578f02952b83739f751250921878e68f6dc22f8cc22e5e17a9336d",
+  "hash": "2be327218fc64c2acbcbc771dc05cce0dfb18e9a965a896bee91e9aef8606167",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:56"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Compare_numbers_to_10": {
-  "hash": "2134fb9c3744988da4a3bf3eb3959c6fa0765c4cf875f8c22ae7bf958e5987ba",
+  "hash": "996e206274a4161b8493c9b7da21b3a218ec960d194c76d9cf65a718ef965c5a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:56"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Composition_of_1_5": {
-  "hash": "9c9be0edb90356e02a9714b35fe74c7a5ed475e2387a16babdd8a0d8696dbb09",
+  "hash": "d433e15fd96539a5c8c57af972a8d44ca1ae46944645e6e5e635485d41b2c056",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:57"
  },
  "PK_Composition_of_4_and_5": {
-  "hash": "fed8d512f2b9c1aee6b52ca97a0211a5a9de466ebd485af0c3c8c40eec456ebe",
+  "hash": "34a05593aa29b511d63a91c6e8ce3d1591e70adfd575b32a0829f52c1f1f52ec",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:57"
  },
  "PK_Composition_to_10": {
-  "hash": "8aa6165e0a17cf307f472edce8e01706f563b710cdfad8961bb3b23755697ba8",
+  "hash": "bb2e3744342288f8df09c5f2bf40c12c83af2bbf3bde0b8cf5471128e48faedd",
   "pass": false,
   "reasons": [
    "layout: 3 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Exit 1 space: picture uses 19% of the free height in its cell (14 of 72 mm): scale it up; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Doubles_to_10_find_a_double": {
-  "hash": "cc0e999f333565af8365b25f58b1ba12a2c9cb9011e9d879cb0b196ebcb7a61b",
+  "hash": "676c9312f69e08d60824bd455c63c977fbca63a2c6d93948188e342b485265c7",
   "pass": false,
   "reasons": [
    "layout: 3 FAIL (p2 Exit 1 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Exit 1 space: picture uses 25% of the free height in its cell (18 of 72 mm): scale it up; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 20:57"
  },
  "PK_Find_0_to_5": {
-  "hash": "5e886bda8a4480655a29651c803cb80ed824f434e78c1a4668ed099946db1ff1",
+  "hash": "95f2df3c692fc922bd1480477a64746d034dcdd1096b7a141126549e5dddbf87",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Introduce_zero": {
+  "hash": "3b48e4b166363f25679c0a8e5dd36fd31d98c7a9e0419eb49a42c8fd3838ee3e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Make_pairs_odd_and_even": {
+  "hash": "5525b1e7b5c0dde570cddc341e85832fdf883c968fa9d257c52780a642a33449",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Represent_0_to_5": {
+  "hash": "8a49b85c89164c72f1779075d16b1822b4ec350c75e178093445f1db892fed80",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Sort_objects_to_a_type": {
+  "hash": "12a7f4f9fdaa9f5379fff4b203bb9ec6a7b836df908007bf915fd908388bd703",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Subitise_0_to_5": {
+  "hash": "bee4bda432ebd18d4cee534960cf842f4f8c88bfab0b5886ea292495c91104da",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Subitise_4_and_5": {
+  "hash": "5a89e14916d8ddcccc0ee10153724288d81c60e46ea09ee48c39c137edd59510",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Take_away": {
+  "hash": "7de4a4751b02eaf8266b788fc2a81daeefa549ffd61437f093a7d628fefaa58d",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Verbal_counting_beyond_20": {
+  "hash": "523dbbb49b64987326517d0cd9ea40e9d5abbc94ecfaa91a9e4b2641be33946f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Verbal_counting_patterns": {
+  "hash": "ffb14d024de530207b90538ea30e3725d3bbc1191ac4a7985ec213bc8bbd5932",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "G4_Convert_improper_fractions_to_mixed_numbers": {
+  "hash": "256838458e05204536b03c4cd1ae6370749183f13e6d55c70ef7aa895fe8cafd",
+  "pass": false,
+  "reasons": [
+   "fraction: 183 slash fraction(s) (slides: \"7/3\" in \"B Which is the mixed number: 7/3 or 2 1/3? C 17 ÷ 5 = r 17\"; slides: \"1/3\" in \"is the mixed number: 7/3 or 2 1/3? C 17 ÷ 5 = r 17 ÷ 5 = r\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "G4_Find_missing_numbers": {
+  "hash": "0a1dff1e82cc9914b051ece22a9a42028c298caf0bdc757512d527b71427599a",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:58"
  },
- "PK_Introduce_zero": {
-  "hash": "d601dcaf87287249e9f743e7447031fbf0cd3ca8925f0f56af930795d10640c0",
+ "G1_Count_in_3s": {
+  "hash": "7d7c6d3a8296755fa43821d61ccc86e9640fbf5ae6aaea8d692b4ae6ff8aab3e",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p5 You Do 7 center: answer line off center: 0.0 mm left, 18.6 mm right; p5 youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Compare_capacity_spring": {
+  "hash": "f2ea06c8d627ca28f958645633bd7ef0a9e0bed31d9b4d5f19772971594294be",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Compare_size": {
+  "hash": "95658586522e18d593a8548fe7de0b971bca8f1db05c9750996c8d2e6c316b89",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Copy_2_D_shape_pictures": {
+  "hash": "2c62df978ec83dd6ed89f83e600c86ae84bfd31ebe2412d51699ce790da40f06",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Explore_length": {
+  "hash": "829bd96b8d7071f7a42b5944bb656f97b289bb7a46a287a4c5a2e34b6240a0d8",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Grouping": {
+  "hash": "8731a5b48fd8326982080bbc2f17740ed9f1dab958f190dbc2c4d27296392bc4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Identify_and_name_shapes_with_4_sides": {
+  "hash": "f8836c066cbea83f26bdbeba60e90c00ec64b1a430cf925c4f327ce78a98b99b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "G5_Solve_multi_step_problems": {
+  "hash": "c90b9459b678f2dec83d31ac3360ca8113224e6bcef0502687b7c66869a7b2c9",
+  "pass": false,
+  "reasons": [
+   "layout: 33 FAIL (p0  pages: 6 pages, cap for Grade 5 is 5 (move the rest to Extra Practice); p2 I Do 1 center: picture off center: 0.8 mm left, 69.8 mm right; p3 I Do 2 center: picture off center: 0.8 mm left, 94.8 mm right ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "K_Addition_add_more": {
+  "hash": "826862fd4365ced70e980a0b286ffbee9163a8724080dca254273ed6db8edf1e",
+  "pass": false,
+  "reasons": [
+   "layout: 6 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 2 overflow: problem runs past the side of the page; p1 Check C num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "G1_Compare_numbers": {
+  "hash": "936ce7e142727d1810f8e78056c528c5ac3bef72d935819b824acae2f31425d6",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p5 We Do 4 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "G1_Estimate_numbers_on_a_number_line": {
+  "hash": "9fec17552dc4a194f13aae31747c5e27da1b5a22836ee15586e5928f92f4f87c",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 I Do 1 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p5 Exit 1 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_1_more": {
+  "hash": "90b8b94b23bdf97c9e1f2dd28d791ba3b716d8195a2b0379de6d28848c01b251",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:59"
  },
- "PK_Make_pairs_odd_and_even": {
-  "hash": "66742ef00deaff533c4ff748d010218887acd0b2fcd48bcdf6984605550b74b4",
+ "PK_Continue_patterns_beyond_10_10_13": {
+  "hash": "ab2653ddc1ba024e80dbf8742645127694d8e8a5bd0996bf334175965579f2e9",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:59"
  },
- "PK_Represent_0_to_5": {
-  "hash": "d4ce2803d80dd2de8660a815ecea11f7ea73e18138acb12ea8301924239b993d",
+ "G5_1_step_function_machines": {
+  "hash": "40f789ebaf179fc5456e01fdff3bd1c5d5501ef32609ab100381ddc98fc7561a",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p1 Check C num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more); p2 I Do 1 num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more); p3 We Do 4 overflow: part of the problem crosses its cell edge by 0.9 mm ...)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "G4_Multiply_divide_multiples_of_10_basic_facts": {
+  "hash": "2a608326c6cc6a1891201b8702db469defcda72077705c4712386e0a00dbb870",
+  "pass": false,
+  "reasons": [
+   "fraction: 10 slash fraction(s) (slides: \"3/8\" in \"− 23,450 = 4 Fractions Find 3/8 + 4/8. 3 8 4 8 Warm-up answ\"; slides: \"4/8\" in \"450 = 4 Fractions Find 3/8 + 4/8. 3 8 4 8 Warm-up answers Mu\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_My_day_and_night": {
+  "hash": "794caecdf333d0ea92f90b8d563f25e9d5d2a53fb59241df97f46147fd3bad57",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:59"
  },
- "PK_Sort_objects_to_a_type": {
-  "hash": "a9c6efd50f30162eedc32795cbd5bece1492b27d2a8d4a9083c1830d8c5d92ac",
+ "PK_Compare_mass": {
+  "hash": "a0164fd6e6886fe370501f6b8d6e11f6d70191a5c739996ff2e5c0e8713202e1",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:59"
  },
- "PK_Subitise_0_to_5": {
-  "hash": "7284f6b6548a05c537e492589d348596c9556e484bb813b8134d536f22e0c024",
+ "PK_Copy_and_continue_patterns": {
+  "hash": "f422931e6694bd3429cce065e41d7e3e761ed69367ef28843668715e6e8bd862",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 20:59"
  },
- "PK_Subitise_4_and_5": {
-  "hash": "29d8f776d01743bd17ed6ee9988b2b5a4ca2bbf08b2bbd04fc8277a6a1f7cb58",
+ "PK_Create_own_pattern_rules": {
+  "hash": "806b058bfea4a2be8e8d89f205180cb7c0595f1dbdd5ca7ec9fa2eff02b173d9",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Deepen_understanding": {
+  "hash": "c0f2142ba142543a7940b6edb1bcce6c0a6ec5d00eb8fa0d4432fe8eb2bae971",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p0  pages: 3 pages, cap for PK4 is 2 (move the rest to Extra Practice); p1 Check B center: picture off center: 2.5 mm left, 51.0 mm right; p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "K_Count_from_50_to_100": {
+  "hash": "08128708917f5e788603c09bb05dccaf126d6a687a9e3f74cee272cf296b9529",
+  "pass": false,
+  "reasons": [
+   "layout: 7 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p1 Check B num-size: digits 5.4 mm tall beside 20.0 mm boxes (ratio 0.27, want 0.5 or more); p2 I Do 1 num-size: digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Even_and_odd_sharing": {
+  "hash": "9982f50109d2a821b36b974a618a5c879e629f18401822780b7ec1d0827ae6b4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Explore_sorting_techniques": {
+  "hash": "0056085301ac638eecbc387f4f1278fa8ad78e8622f88956d377dbe1992ddabc",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Explore_mapping": {
+  "hash": "797ae58f6aeb8908fa4d026dfeca36e8152c0bf57e1c03ea59330f532a85f0a9",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 Exit 1 center: picture off center: 8.2 mm left, 119.2 mm right; p2 exit-0 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Identify_more_complex_patterns": {
+  "hash": "6392e5b9af4fce906a7b6027b1ceb4a36aef409a6ce2284a759d5e691127a9f6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Play_with_and_build_doubles": {
+  "hash": "89abe1da40ca56b983fc2c2ccced27d9fb980fe6549e442ad62fe16cf9e88feb",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Match_pictures_and_objects": {
+  "hash": "f074e167929769ac123a364ceb2675397f52e7167800b763d02eecbe630f9806",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Rotate_shapes": {
+  "hash": "86995abd6ddcbde9a7c1cd35adb3473d91d3654a81a1c618d23e179f86b81c14",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Use_3_D_shapes_for_tasks": {
+  "hash": "9d9d32fca21d8d5ad15eed18a4af21b6e72459bba390de8213ac47907993dfd1",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "K_Compare_numbers": {
+  "hash": "253420aafb99e6a23b328405276ffeb42c830d564c49027f683d37532327c04b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "K_Recognise_and_name_2D_shapes": {
+  "hash": "6b41ceeef74b2326ca7f642764f38a363b82de2091a2af9838345418e88ea43b",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p0 Sheet text: UK spelling \"recognise\" (use US spelling))"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "G1_Compose_and_recompose_shapes": {
+  "hash": "d8d5033d939b5ba2eb67936d4f3825502571a04d696ed1ee656a20a6874f1a99",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 4.8 mm tall beside 18.0 mm boxes (ratio 0.27, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "G1_Recognise_the_equivalence_of_a_half_and_two_quarters": {
+  "hash": "7ea5a8e98487fc63b8ad459ed80d043ee1af483ec4efb3601b9bf1b16250264a",
+  "pass": false,
+  "reasons": [
+   "fraction: 306 slash fraction(s) (slides: \"1/2\" in \"rs A What fraction is shaded: 1/2 or 1/4? B What fraction is sh\"; slides: \"1/4\" in \"at fraction is shaded: 1/2 or 1/4? B What fraction is shaded: 1\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "K_Subtraction_take_away_How_many_left": {
+  "hash": "4d69fd3ffc8480d3c63f1d7586a3da103a9b70c98695e1419efd86f9f864584e",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 Extra You Do 7 center: picture off center: 0.8 mm left, 111.8 mm right; p2 Extra You Do 7 center: answer line off center: 6.9 mm left, 119.4 mm right; p2 Extra youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "G1_Introduce_the_multiplication_symbol": {
+  "hash": "e5d45aebd4556e8109e91ed65a25b87904d77111c1c5252311899299068f9798",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:00"
  },
- "PK_Take_away": {
-  "hash": "c75d6b24abf3038f9f3a914911cd93c8186257e22c1fe4f1851b0c4a2c425c04",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:00"
+ "G2_Compare_units_inches_feet_yards_cm": {
+  "hash": "ec3299875aff5249a3063e463366783bbc19522889d379f7c997a2be641b26f3",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 I Do 1 space: picture uses 44% of the free height in its cell (34 of 78 mm): scale it up; p4 You Do 2 space: picture uses 50% of the free height in its cell (44 of 87 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 21:01"
  },
- "PK_Verbal_counting_beyond_20": {
-  "hash": "927085a9ac5bb1069100cbff5d64e8431e8ad7724b3a18f5296ffb78dac1a1fe",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:00"
+ "G2_Measure_in_millimetres": {
+  "hash": "9110bd1bc4c8b81350a51dded6b0fec31ef9dd86a1bb95d8941cac841296577e",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p0 Sheet text: UK spelling \"millimetres\" (use US spelling))"
+  ],
+  "checked": "2026-11-24 21:01"
  },
- "PK_Verbal_counting_patterns": {
-  "hash": "eca6b9b87bcc31bc33f9d4042e608d0d605eec9b8dccd7e3e066ac60e7e251d4",
+ "G3_Describe_position_using_coordinates": {
+  "hash": "85856e909948f57f72a4bc8e265531be4ed2fd42d1d07d839c0fbd0805c68892",
+  "pass": false,
+  "reasons": [
+   "fraction: 16 slash fraction(s) (slides: \"1/3\" in \"3 Fractions Write <, > or =: 1/3 1/5 1/3 1/5 4 Measurement F\"; slides: \"1/5\" in \"ctions Write <, > or =: 1/3 1/5 1/3 1/5 4 Measurement Find th\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G3_Flexibly_partition_decimals": {
+  "hash": "0f7904f02a05c7128525debb89bb6a7120b8d77d687be454310bd77b51ae4c1d",
+  "pass": false,
+  "reasons": [
+   "fraction: 7 slash fraction(s) (slides: \"1/4\" in \"456 + 238 = 4 Fractions Find 1/4 of 20. 1/4 of 20 = Warm-up\"; slides: \"1/4\" in \"4 Fractions Find 1/4 of 20. 1/4 of 20 = Warm-up answers Fle\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Read_write_numbers_to_1000": {
+  "hash": "0b3e8e8a374cd68544535acd260ab6752a692dc19c128fce49e4fd62d372cea7",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p1 Check B split: answer line 68 mm wide, its cell has 54 mm: it runs out of the box; p1 Check B overflow: part of the problem crosses its cell edge by 3.7 mm; p1 pre-1 contain: u wd ns sticks out 3.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G3_Plot_coordinates": {
+  "hash": "ca9b63e453c9fe8fe5d8c270859fb2f95f3a3bc0e3cf3fe8b5da903553e57cfa",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 21:01"
+ },
+ "G5_Area_rectangle_fractional_sides": {
+  "hash": "5241d8f647a83304aa138626da11572c8019badb2abc92f1fd19b12ee7d0d8b8",
+  "pass": false,
+  "reasons": [
+   "fraction: 324 slash fraction(s) (slides: \"5/6\" in \"Multiply 8 × 6 = 2 Fractions 5/6 − 2/6 = 3 Decimals 0.6 × 4 =\"; slides: \"2/6\" in \"ly 8 × 6 = 2 Fractions 5/6 − 2/6 = 3 Decimals 0.6 × 4 = 4 Ex\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G5_Divide_whole_by_unit_fraction": {
+  "hash": "769d4236cdf08147a0373b07a58b865a15f62b6edf92e60b2749bb2f70eba843",
+  "pass": false,
+  "reasons": [
+   "fraction: 145 slash fraction(s) (slides: \"1/4\" in \"ole 1 4 1 4 1 4 1 4 Rule: 3 ÷ 1/4 means: how many 1/4s are in 3\"; slides: \"1/4\" in \"e, so 3 × 4 = 12. Check: 12 × 1/4 = 3. Say it: “There are s\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G5_Read_write_decimals_thousandths": {
+  "hash": "a19b7617d2e4b39283749fdb77181999beb2360b6b1fd6952d5c35854126f3f0",
+  "pass": false,
+  "reasons": [
+   "fraction: 19 slash fraction(s) (slides: \"3/8\" in \"2 What fraction is shaded? = 3/8 3 4,325 + 1,248 = = 5,573 4\"; slides: \"7/10\" in \"orm and expanded form A Write 7/10 as a decimal. B What is the v\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G4_Place_value_10_times_and_one_tenth": {
+  "hash": "b29ffca1a7fa8f86839735c1e92aac98bdc3bcb6603c00fbb12cdd65ebb6362d",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p5 Exit 1 num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Solve_longer_by_problems_bar_models": {
+  "hash": "5f3e38ab59d82ec734a213689b6ad59155b1a34dc8ef57e99cf83983cc56cd7a",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Warm-up 4 num-size: digits 6.6 mm tall beside 17.0 mm boxes (ratio 0.39, want 0.5 or more); p2 Extra Exit 2 space: picture uses 22% of the free height in its cell (40 of 177 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G4_Divide_and_interpret_the_remainder": {
+  "hash": "7252f80cadf43b8cd1f46be01528e3ccdb02cfb131e08c0f7f20624398abfeb1",
+  "pass": false,
+  "reasons": [
+   "fraction: 8 slash fraction(s) (slides: \"1/4\" in \"y 4 people. Each person gets 1/4 Let's learn Multi-step word\"; slides: \"1/2\" in \"r 1. Share the last pizza: 2 1/2 pizzas each. We Do Multi-st\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "G4_Recognise_equivalent_fractions": {
+  "hash": "e59e64978ae91099ca6bac43804956c4693ac791800d61f731937ac2ffda425c",
+  "pass": false,
+  "reasons": [
+   "fraction: 251 slash fraction(s) (slides: \"1/4\" in \"Multiply 9 × 7 = 2 Fractions 1/4 = /8 3 Rounding Round 6,750\"; slides: \"1/4\" in \"t fractions 1 9 × 7 = = 63 2 1/4 = /8 = 2 3 Round 6,750 to th\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "K_Number_bonds_to_10": {
+  "hash": "b7f039bf76961ad9971b201b3a74e883e57c414ed3b7f634c727abfd375c14e1",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "G5_Write_and_interpret_numerical_expressions": {
+  "hash": "14c5de3112909ddd6f05b91c277c1850f5481c9501a5c18ee55b94b7d0420eb7",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p5 You Do 5 num-size: digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Compare_circles_and_triangles": {
+  "hash": "f853dd6f1ce6463b70b9bb4e5834fb67b5a86402ec538686c987eccfcc6bdf45",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Composition": {
+  "hash": "babad0ac610be13011c9d21f245cf89df0c7e1527944a4c77f8e370efd529695",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Doubles_to_10_make_a_double": {
+  "hash": "43e52a998c3589b8653e02af2c8d3881682ac021c051ba142ce6a8d4c2e74643",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check A center: picture off center: 1.5 mm left, 50.0 mm right)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Find_2_D_shapes_within_3_D_shapes_summer": {
+  "hash": "da22c5b9620f9b57a718bfa5233bd84d37453e8b9f07a8b923bd1a1c4da7e0db",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_How_many_did_I_add": {
+  "hash": "4e02111d45057b5be71485a1a5b8db155b671cd1ef6e5375e01aaee8176556af",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "K_Addition_add_together": {
+  "hash": "dcb2e3f512be33a83e1df215728eb8cc0a26782eb1cba4c98e2420dfc14a1ce1",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p4 You Do 4 overflow: problem runs past the side of the page; p3 We Do 2 center: picture off center: 0.8 mm left, 111.8 mm right ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "G1_Count_faces_on_3D_shapes": {
+  "hash": "0c423e051040dadcf92157d1795fe6b2f4cd4864c6eec1c5ec7cf9b2d7df40dd",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p1 Warm-up 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p1 Warm-up 4 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p2 Extra You Do 8 center: picture off center: 8.0 mm left, 118.7 mm right ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "G1_Lines_of_symmetry_on_shapes": {
+  "hash": "d24599d4b8e0fceeb3ed1543b864e3a91dddf89108a8edb898488d748b2dcba9",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "G5_2_step_function_machines": {
+  "hash": "f155cd2d073ea89afeb2892daab8a977315a0844bd2da70442de974e98b54f3b",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 Extra You Do 8 center: picture off center: 0.8 mm left, 13.4 mm right; p2 Extra You Do 8 center: answer line off center: 2.7 mm left, 114.2 mm right; p2 Extra youdo-7 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Bonds_to_10_3_parts": {
+  "hash": "fc1a38d81404ef6cba51eb0fe10ba32d6ccea527e2f96c54080a881937658479",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check A center: picture off center: 2.1 mm left, 50.6 mm right)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Continue_patterns_beyond_10_14_20": {
+  "hash": "9d7815415378d3f3b0792c80e043cc30dd8a1e3c30259062c84f669625f9ba11",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Represent_1_2_and_3": {
+  "hash": "5f6b56f1804c01fab6505caf044c3b614ddc981ab055f92f074867a69ff5142a",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "G2_The_3_times_table": {
+  "hash": "925e05707d77184c41de31c4d13e407fe451049e7b18f5eb48839a96df38aea1",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p0  pages: 6 pages, cap for Grade 2 is 5 (move the rest to Extra Practice); p6 Exit ticket exit: exit ticket is 195 mm tall, more than half a page (148.5 mm); p6 Exit ticket exit: exit ticket starts 89 mm from the top, not in the bottom half (from 148.5 mm) ...)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_3_D_shapes_in_the_environment": {
+  "hash": "05ec659176c5d344e0b652d5782d1fb7daff55fe7272e359f80745d66517cfb2",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Compose_shapes": {
+  "hash": "d16f2edc060a46527f0f3a99fa74fa143688bf2642c1c393993fae1191a1c527",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 8.7 mm below the page body; p1 Check A overflow: problem ends 8.7 mm below the page body ...)"
+  ],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Copy_and_continue_simple_patterns": {
+  "hash": "d140ab1af77ea6e465547905554fca744bd6dc56841347aedbe6c6393d0c6d2e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "PK_Create_simple_patterns": {
+  "hash": "44168387eab218501fa8419a5087e7bacfa6dddc92a4f2e2445dd8f23b94064b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:59"
+ },
+ "G1_Count_on_to_120": {
+  "hash": "71278fcbb14b435ea2f9ba01869c2dc92967ab8b451d58ae9aacac2422fa57a0",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check B num-size: digits 4.8 mm tall beside 18.0 mm boxes (ratio 0.27, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Describe_positions": {
+  "hash": "db54459ca54448cc239abbfff95684a271e90fe1af358ff42ddb0d19257cd977",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Explain_shape_arrangements": {
+  "hash": "346c72e21b8fe0fd4b95184a0f42010eff52c9f35e388f8e14ec2d913634398e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Explore_own_pattern_rules": {
+  "hash": "f0ea35edb5e735c2cc0f672557f79ec9ef19cab6dc15d4d86a0ce57533eaf596",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Find_2_D_shapes_within_3_D_shapes": {
+  "hash": "ac80ec91ffaa42aa57525c08bb7998cbf114eceeb34a8cc3f9baa9829f9f93e1",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Identify_units_of_repeating_patterns": {
+  "hash": "5cd29dd8396b1bf084bb69139e3a7302726ee652c9a07f65bd1e26d2ee330e2a",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Order_and_sequence_time": {
+  "hash": "a362bb3c4e9b0e366a4993dbe5871ed5347d1923f9a25f051aa70a2f4f53d855",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Replicate_and_build_scenes_and_constructions": {
+  "hash": "8d0d8c20265e21225b1dc57c2a2897861299727355e5ab3804ed1fd606a4f7e3",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Select_shapes_for_a_purpose": {
+  "hash": "0d30c0d2d12faf4d6341df15e75fe350f7ecfc3557badb550e7dc5083e6ca6ad",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "PK_Visualise_from_different_positions": {
+  "hash": "f4d635720ce60d971a5b9cc6a8ce6dc2362f929b7e22d748a2f1d60048ef581f",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p0 Sheet text: UK spelling \"visualise\" (use US spelling))"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "K_Compose_shapes": {
+  "hash": "a8decce454655684fd9ed88a544dca5019594e7da41a9c1117e0c937d694c712",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "K_Measure_length_using_objects": {
+  "hash": "bb114faa7db14d93b7d9120b6e25ce56d0167e3edd582b816c727966256f1017",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:00"
+ },
+ "K_Sort_2D_shapes": {
+  "hash": "4c573a9f15da4a6a595cb575fa7e558c395e8b8d6856de53edfb2e4f95a508ea",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Warm-up 3 num-size: digits 7.7 mm tall beside 20.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 21:00"
+ },
+ "G1_Measure_in_metres": {
+  "hash": "7e1639b0e5d6259b60ccafad42648effc74bc9d00548d76aa801808e9c5454f1",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p0 Sheet text: UK spelling \"metres\" (use US spelling))"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "K_Subtraction_take_away_cross_out": {
+  "hash": "54a85b7103ee7208bb876a2e335cbee2ddacd7eb19eab9bbfea386a7f0715fcb",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap; p2 Extra Exit 2 space: picture uses 44% of the free height in its cell (28 of 65 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G1_The_2_times_table": {
+  "hash": "334734464f8eb3373859a9a38ba095be085c6ef83b2814202933a43c577aabd0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Count_in_50s": {
+  "hash": "c424daa7f7c143b0dc371f212ef31be1f016800476cbc993ade3daef2427f06d",
+  "pass": false,
+  "reasons": [
+   "layout: 6 FAIL (p1 Warm-up 4 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more); p5 Exit 2 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more); p5 Exit 2 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Measure_estimate_inches_feet": {
+  "hash": "4377bc5803b38c80e94cd447ddf4d0d79a3ef7ba92f92e31673702fcc1650463",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p5 You Do 8 center: answer line off center: 17.5 mm left, 129.4 mm right; p5 youdo-7 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Measure_set_of_objects_nearest_unit": {
+  "hash": "72d6624adb5ea299e463a3cf41f70380f32ccfdd86f7c91627de2ad5e337bbf2",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Record_measurement_data_in_a_table": {
+  "hash": "61432b01515cde0651cd0b4c942c262f27efe3640ae9eaddc91ab53b19eb169d",
+  "pass": false,
+  "reasons": [
+   "layout: 13 FAIL (p0  pages: 6 pages, cap for Grade 2 is 5 (move the rest to Extra Practice); p1 Warm-up 2 num-size: digits 4.6 mm tall beside 17.0 mm boxes (ratio 0.27, want 0.5 or more); p2 I Do 1 center: picture off center: 0.8 mm left, 111.5 mm right ...)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G3_Properties_of_multiplication": {
+  "hash": "820ea04c4c8f4f70823254f9cdbeecd78256b65319a87d047ae1a37cf0f7d1cd",
+  "pass": false,
+  "reasons": [
+   "fraction: 2 slash fraction(s) (slides: \"1/4\" in \"3 What fraction is shaded? = 1/4 4 352 − 27 = = 325 Check:\"; slides: \"1/4\" in \"1/4\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G4_Angles_are_additive": {
+  "hash": "c888913d9dddc17d7724e2b098b76aab839f30c3b47d84e93ce1ada49d2c7e86",
+  "pass": false,
+  "reasons": [
+   "fraction: 10 slash fraction(s) (slides: \"5/6\" in \"Multiply 8 × 9 = 2 Fractions 5/6 − 2/6 = 5 6 − 2 6 = 6 3 Add\"; slides: \"2/6\" in \"ly 8 × 9 = 2 Fractions 5/6 − 2/6 = 5 6 − 2 6 = 6 3 Add and su\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G4_Line_plots_with_fractions": {
+  "hash": "b5a7065ba7f14d1151ebb8ef2db850720ec469838d9cd98e94a7a21d92947420",
+  "pass": false,
+  "reasons": [
+   "fraction: 276 slash fraction(s) (slides: \"3/10\" in \"de 72 ÷ 8 = 2 Decimals Write 3/10 as a decimal. 3 10 = 3 Add an\"; slides: \"2/5\" in \"2 − 1,856 = 4 Fractions Find 2/5 of 35. 2 5 of 35 = Warm-up\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G4_Points_lines_line_segments_and_rays": {
+  "hash": "65d62eb0a8410a7a1caad4b214f97ebbfa9d674088043acbfd9baf2612f96d8c",
+  "pass": false,
+  "reasons": [
+   "fraction: 4 slash fraction(s) (slides: \"3/4\" in \"2,465 × 3 = 4 Fractions Find 3/4 of 20. 1 1 1 1 1 1 1 1 1 1 1\"; slides: \"3/4\" in \"3 2,465 × 3 = = 7,395 4 Find 3/4 of 20. 1 1 1 1 1 1 1 1 1 1 1\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G5_Classify_two_dimensional_figures_in_a_hierarchy": {
+  "hash": "71f89fc232ff396abcf4d3fc9e3c01ed6016ac4c2d042422eb0f7100d457937b",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p4 You Do 3 overflow: part of the problem crosses its cell edge by 0.9 mm; p4 youdo-2 contain: u wd ns sticks out 0.9 mm past the bottom edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G5_Volume_of_composite_solids": {
+  "hash": "6baccb8ce287e1054e9f96b9258f29eb7206a8f8197a8208cd593e3d962224b3",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p4 You Do 6 center: picture off center: 0.8 mm left, 111.5 mm right; p5 You Do 8 center: picture off center: 0.8 mm left, 111.5 mm right; p1 Warm-up 2 calc: option A cell: 36% of the cell is not grid paper (over 35%) ...)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "G2_Solve_shorter_by_problems_bar_models": {
+  "hash": "09027d12654477df7f9ad9a1083844b8d91ae9961e289a8ae3f2bf317852c87f",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 Extra You Do 8 center: picture off center: 0.8 mm left, 54.1 mm right; p2 Extra You Do 8 center: answer line off center: 2.6 mm left, 113.3 mm right; p2 Extra youdo-7 contain: mgrid sticks out 5.7 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-24 21:02"
+ },
+ "G3_Add_two_or_more_fractions": {
+  "hash": "664fcb72db446e5c766cf63d9e0258f4d4a6338fd8ca332ac58acd05e40862d3",
+  "pass": false,
+  "reasons": [
+   "fraction: 310 slash fraction(s) (slides: \"1/5\" in \"fractions A Count in fifths: 1/5, 2/5, , 1 5 , 2 5 , 5 , 5 B\"; slides: \"2/5\" in \"tions A Count in fifths: 1/5, 2/5, , 1 5 , 2 5 , 5 , 5 B How\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "G4_Equivalent_to_a_unit_fraction": {
+  "hash": "685c875b3e9691bca4ddf8576d0c614a105c7022742756c9ed315aba84ee7436",
+  "pass": false,
+  "reasons": [
+   "fraction: 279 slash fraction(s) (slides: \"1/3\" in \"3 Fractions Which is bigger: 1/3 or 1/5? 4 Prime numbers Is 29\"; slides: \"1/5\" in \"tions Which is bigger: 1/3 or 1/5? 4 Prime numbers Is 29 a prim\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Compare_amounts": {
+  "hash": "c55520a2c5f7da5a08301607aba0d2d57807c50191bffdc69ba5560ba21168df",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "G5_Evaluate_expressions_with_brackets": {
+  "hash": "2c002d8232b241ec24229345490eb97f5ba8f39bc30f1097457978ce4aa0955b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Compare_mass_spring": {
+  "hash": "1bc0f5095ecfb9cefb544e86b2b83e4ed8d368f1d7630f5c5b6869d6b6e4e711",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:57"
+ },
+ "PK_Conceptual_subitising_to_5": {
+  "hash": "218cf853b2e60d76d5be933ab346c32a112dad4af085fd19098fdc212b61640c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "K_Number_bonds_within_10": {
+  "hash": "7b1ec7ff9a166de2d8450b22894724d0e832cdf06f3e1a968937bba6dc8a1b60",
+  "pass": false,
+  "reasons": [
+   "layout: 10 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 10.8 mm below the page body; p1 Check A overflow: problem ends 10.8 mm below the page body ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Explore_even_and_odd": {
+  "hash": "d86bac2030a2212567864dbb7b89614a0bb32650ea3c2d112e005984bb1ff9ca",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Find_a_balance": {
+  "hash": "37a67892f1cf05f0ec90025df927d1248d4c87fa8e1cab9b2dd4b89b2360c69c",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Identify_and_name_circles_and_triangles": {
+  "hash": "01ecf3c7dd4c82be1a8d6d2bc78acd3411a774600cc86a2a5a7e0fa4c4b2ee38",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Represent_6_7_and_8": {
+  "hash": "87028c09801a5dcda4d8075c79ee8c4651499cf5c393869ceb85fd71c11f4c85",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "G3_Equivalent_fraction_families": {
+  "hash": "51e7e69056218788c6682198eb896ca5105778a29ba51d414fcfc736687642b0",
+  "pass": false,
+  "reasons": [
+   "fraction: 193 slash fraction(s) (slides: \"1/2\" in \"quivalent fraction families A 1/2 and 2/4: same amount shaded?\"; slides: \"2/4\" in \"t fraction families A 1/2 and 2/4: same amount shaded? B How ma\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "G1_Draw_2D_shapes": {
+  "hash": "363994cc042e9500afd41e8d2546fd1de49660d8d9e08f797cf957b401cba28b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Combine_shapes_with_4_sides": {
+  "hash": "ff3da36350f54108f449eec9a80b861b000a9f252020d7bb3b28a57258e3a200",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "PK_Identify_a_set": {
+  "hash": "4f0443f6b33d1ef207507010111a34a79d97c1afa33c1514e659bdeb51012dcd",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 20:58"
+ },
+ "G5_The_first_quadrant": {
+  "hash": "a391bdec50187066e5748cb8f161a79a85cf1cd3beff8da235b67c4bcb30bf49",
+  "pass": false,
+  "reasons": [
+   "layout: 6 FAIL (p5 You Do 7 center: picture off center: 6.4 mm left, 117.1 mm right; p5 You Do 7 center: answer line off center: 6.3 mm left, 117.0 mm right; p5 youdo-6 contain: mgrid sticks out 5.7 mm past the right edge of its cell ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "G5_Multiplication_as_scaling": {
+  "hash": "9dcbd1aa50d54ea97a7374cafb3efaf5189d59db036dcce6101c4b2685b209be",
+  "pass": false,
+  "reasons": [
+   "fraction: 219 slash fraction(s) (slides: \"3/8\" in \"Multiply 9 × 7 = 2 Fractions 3/8 + 2/8 = 3 Order of operation\"; slides: \"2/8\" in \"ly 9 × 7 = 2 Fractions 3/8 + 2/8 = 3 Order of operations 4 +\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:01"
+ },
+ "K_Write_number_sentences": {
+  "hash": "1c973886a17e6c4c5d47c4ea63d8a9f95ade3c4b229c9245f57c0ed788ab8b0d",
+  "pass": false,
+  "reasons": [
+   "layout: 9 FAIL (p3 I Do 2 overflow: problem runs past the side of the page; p5 We Do 2 overflow: problem runs past the side of the page; p0  pages: 7 pages, cap for Kindergarten is 4 (move the rest to Extra Practice) ...)"
+  ],
+  "checked": "2026-11-24 20:58"
+ },
+ "K_Systematic_number_bonds_within_10": {
+  "hash": "9cc28b74b68c9b0c3fb21f0559f3267541d5262c1c08491c1d9f54bd4652f087",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p6 Exit ticket exit: exit ticket is 164 mm tall, more than half a page (148.5 mm); p6 Exit ticket exit: exit ticket starts 119 mm from the top, not in the bottom half (from 148.5 mm) ...)"
+  ],
+  "checked": "2026-11-24 21:07"
+ },
+ "G3_Number_line_to_1000": {
+  "hash": "eba2c5ee47ca8b8886340756760bf10e5649610e4f8615f2b46da81163eb17e0",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"3/9\" in \"3/9 + 4/9 = ___\"; slides: \"4/9\" in \"3/9 + 4/9 = ___\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:07"
+ },
+ "G4_Equivalent_to_a_non_unit_fraction": {
+  "hash": "bfb4896df4ad807e674bc7758ee3054d085cad8a7fcf49e4be7c45c46bc0cce4",
+  "pass": false,
+  "reasons": [
+   "fraction: 263 slash fraction(s) (slides: \"3/5\" in \"ircle the non-unit fractions: 3/5, 1/8, 5/6, 1/3 B 1/2 = /4 1\"; slides: \"1/8\" in \"the non-unit fractions: 3/5, 1/8, 5/6, 1/3 B 1/2 = /4 1 2 = 4\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 21:07"
  }
 }

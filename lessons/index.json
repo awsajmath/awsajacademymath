@@ -1115,6 +1115,7 @@
    "title": "Represent numbers to 1,000",
    "path": "lessons/g3-represent-numbers-to-1000/",
    "sheet": "lessons/g3-represent-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g3-represent-numbers-to-1000/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
@@ -2136,7 +2137,7 @@
    "path": "lessons/k-20-30-40-and-50/",
    "sheet": "lessons/k-20-30-40-and-50/sheet.pdf",
    "extra": "lessons/k-20-30-40-and-50/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 2",
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
