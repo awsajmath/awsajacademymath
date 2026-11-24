@@ -197,7 +197,7 @@ L["warm_domains"] = ["Multiply", "Time", "Shapes", "Money"]
 L["warm4"] = [
     dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(7, 15, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="7:15 (quarter past 7)",
-         slide="Write the time. (The clock shows quarter past 7.)", strand="Time", when="last term", calc=False),
+         slide="Write the time.", strand="Time", when="last term", calc=False),
     dict(q=f'Count the sides in all.<div class="vis">{polygon(5, r=44)}{polygon(8, r=44)}</div><p class="frame">{BOX} sides</p>', a="13 sides (5 + 8)",
          slide="A pentagon and an octagon. How many sides in all? ___ sides", strand="Geometry", when="last month", calc=False),
     dict(q=f'Find the total.<div class="vis">{coins_svg([100, 50, 25, 5], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 1.80",

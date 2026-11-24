@@ -306,7 +306,7 @@ for p, g in zip(L["exit"], [
 L["warm4"] = [
     dict(q='<p class="big">36 + 47 =</p>', a="83", slide="36 + 47 = ___", strand="Add and subtract", when="fluency", calc=True),
     dict(q=f'Write the time.<div class="vis">{svg.clock(3, 45, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="3:45 (quarter to 4)",
-         slide="Write the time. (The clock shows quarter to 4.)", strand="Time", when="last term", calc=False),
+         slide="Write the time.", strand="Time", when="last term", calc=False),
     dict(q=f'Find the total.<div class="vis">{coins_svg([50, 25, 10], grade="Grade 3")}</div><p class="frame">QR {BOX}</p>', a="QR 0.85",
          slide="Find the total: 0.50, 0.25 and 0.10. QR ___", strand="Money", when="last month", calc=False),
     dict(q=f'Write the multiplication for the array.<div class="vis">{svg.dot_array(4, 5, r=12, gap=34)}</div><p class="frame">{BOX} × {BOX} = 20</p>',

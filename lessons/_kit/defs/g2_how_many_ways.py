@@ -291,6 +291,6 @@ L["warm4"] = [
     dict(q=f'Count the money.<div class="vis">{coins_svg([10, 10, 5, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="26 dirhams",
          slide="Count the money: 10 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last month", calc=False),
     dict(q=f'Write the time.<div class="vis">{svg.clock(7, 30, r=70)}</div><p class="frame">{BOX} : {BOX}</p>', a="7:30 (half past 7)",
-         slide="Write the time. (The clock shows half past 7.)", strand="Time", when="last week", calc=False),
+         slide="Write the time.", strand="Time", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will pick 1 from each group. We will find all the ways and multiply."

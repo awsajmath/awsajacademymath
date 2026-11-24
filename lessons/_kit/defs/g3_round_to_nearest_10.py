@@ -35,8 +35,8 @@ L = dict(
              high=dict(q=f'How many corners in all: 2 triangles and 2 squares?<p class="big">{SBOX}</p>', a="14", slide="How many corners in all: 2 triangles and 2 squares?")),
         dict(low=dict(q=f'<p class="big">4 × 9 = {SBOX}</p>', a="36", slide="4 × 9 = ___"),
              high=dict(q=f'<p class="big">72 ÷ 8 = {SBOX}</p>', a="9", slide="72 ÷ 8 = ___")),
-        dict(low=dict(q=f'4 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="50¢", slide="4 dimes and 2 nickels = ___ cents"),
-             high=dict(q=f'An apple costs 45¢. A banana costs 38¢. Total?<p class="big">{SBOX} ¢</p>', a="83¢", slide="An apple costs 45¢. A banana costs 38¢. Total = ___ cents")),
+        dict(low=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams"),
+             high=dict(q=f'<p class="big">QR 1 = {SBOX} dirhams</p>', a="100", slide="QR 1 = ___ dirhams")),
     ],
     prereq=[
         dict(q=f'What is the <b>ones</b> digit in 73?<p class="big">{SBOX}</p>', a="3", slide="What is the ones digit in 73?"),
