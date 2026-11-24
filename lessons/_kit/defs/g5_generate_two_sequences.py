@@ -4,9 +4,19 @@ sequence is twice the first), the Essential Element M.EE.5.OA.3 (identify and ex
 SPED access notes, and the MW4K sheets the site lists (Patterns 01 Multiplying or Dividing to Complete Numerical
 Patterns; In and Out Boxes), reworded and redrawn. Pictures: two-row sequence tables, pattern A in blue and
 pattern B in red, with the rule in the row label, "+ n" jump arcs, and an orange "× n" arrow linking corresponding
-terms. Money is in dollars."""
+terms. Money is in Qatari riyals (QR)."""
 from lessons import BOX, SBOX, choices, _gd
-from defs._g5_coordinates import seq_table, big
+from defs._g5_coordinates import seq_table, big, grid
+from defs._cc_b1 import w4
+from defs._yb14 import intros, curly
+
+W4, WARM = w4([
+    dict(q='<p class="big">6 × 9 =</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),
+    dict(q=f'Write the coordinates of B.<div class="vis">{grid(5, 5, cell=40, pts=[(4, 2, "B")])}</div><p class="big">( {SBOX} , {SBOX} )</p>', a="(4, 2)",
+         slide="Write the coordinates of point B.", strand="Coordinates", when="last week"),
+    dict(q='<p class="big">⅖ of 35 =</p>', a="14", slide="⅖ of 35 = ___", strand="Fractions", when="last month", calc=True),
+    dict(q='<p class="big">4,750 + 3,080 =</p>', a="7,830", slide="4,750 + 3,080 = ___", strand="Add", when="last term", calc=True),
+])
 
 
 def T(rows, link=None, mm=30, **k):
@@ -25,16 +35,7 @@ L = dict(
     ccss="5.OA.B.3",
     wrm="Custom CCSS lesson · #56",
     warm_domains=["Number", "Add", "Fractions", "Coordinates"],
-    warm=[
-        dict(low=dict(q=f'Round to the nearest 100.<p class="big">2,851 → {BOX}</p>', a="2,900", slide="Round 2,851 to the nearest 100."),
-             high=dict(q=f'Round to the nearest whole number.<p class="big">14.5 → {BOX}</p>', a="15", slide="Round 14.5 to the nearest whole number.")),
-        dict(low=dict(q=f'<p class="big">4,750 + 3,080 = {BOX}</p>', a="7,830", slide="4,750 + 3,080 = ___"),
-             high=dict(q=f'<p class="big">5,002 − 1,996 = {BOX}</p>', a="3,006", slide="5,002 − 1,996 = ___")),
-        dict(low=dict(q=f'<p class="big">⅓ of 27 = {BOX}</p>', a="9", slide="⅓ of 27 = ___"),
-             high=dict(q=f'<p class="big">⅝ of 40 = {BOX}</p>', a="25", slide="⅝ of 40 = ___")),
-        dict(low=dict(q=f'Write the point: across 4, up 1.<p class="big">( {SBOX} , {SBOX} )</p>', a="(4, 1)", slide="Write the point: across 4, up 1."),
-             high=dict(q=f'A point is on the x-axis at 7. Write its coordinates.<p class="big">( {SBOX} , {SBOX} )</p>', a="(7, 0)", slide="A point is on the x-axis at 7. Write its coordinates.")),
-    ],
+    warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Continue the pattern.<p class="big">4, 8, 12, {SBOX}</p>', a="16", slide="Continue the pattern: 4, 8, 12, ___"),
         dict(q=f'What is the rule?<p class="big">5, 10, 15, 20</p><p class="big">Add {SBOX}</p>', a="Add 5", slide="5, 10, 15, 20. What is the rule?"),
@@ -74,11 +75,11 @@ L = dict(
              work=f'<p class="frame">Each A term is {SBOX} times the B term.</p><p class="frame">Circle: each B term is <b>double</b> / <b>half</b> the A term.</p>',
              a="2 times. Each Add 2 term is half the Add 4 term.",
              notes="SAY: 'Careful: now the top row is bigger.' ASK: 'Is 2 bigger or smaller than 4?' Students see each Add 2 term is half. Both statements are true: 8 is 2 times 4, and 4 is half of 8."),
-        dict(prompt="Sam saves $2 each week. Kim saves $6 each week. Both start with $0.",
-             svg=T([("Sam: add $2", [0, None, None, None, None]), ("Kim: add $6", [0, None, None, None, None])], head="Week", first=0, hw=150),
+        dict(prompt="Sam saves QR 2 each week. Kim saves QR 6 each week. Both start with QR 0.",
+             svg=T([("Sam: add QR 2", [0, None, None, None, None]), ("Kim: add QR 6", [0, None, None, None, None])], head="Week", first=0, hw=170),
              work=f'<p class="frame">Kim always has {SBOX} times as much as Sam.</p>',
-             a="Sam: $0, $2, $4, $6, $8 · Kim: $0, $6, $12, $18, $24 · 3 times",
-             notes="Week 0 is the start: both have $0. Partners fill week by week. ASK: 'In week 4, Sam has $8 and Kim has $24. How many times as much?' (3). SAY: 'Add 6 is three jumps of 2, so Kim has 3 times as much every week.'"),
+             a="Sam: QR 0, 2, 4, 6, 8 · Kim: QR 0, 6, 12, 18, 24 · 3 times",
+             notes="Week 0 is the start: both have QR 0. Partners fill week by week. ASK: 'In week 4, Sam has QR 8 and Kim has QR 24. How many times as much?' (3). SAY: 'Add 6 is three jumps of 2, so Kim has 3 times as much every week.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Start at 0. The rule is Add 5. Write the next terms.",
@@ -121,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> compare DOWN the columns, not along the row. Add 6 from 0 gives terms 2 times the Add 3 terms because one jump of 6 is two jumps of 3.</div>
 <h4>Key model</h4><p>A two-row table: pattern A blue on top, pattern B red below, rule in the row label, “+ n” jump arcs, and an orange “× n” arrow down a column.</p>
 <h4>Avoid</h4><p>Starting at a number other than 0 for the main work (the × relationship only holds cleanly from 0). Ordered pairs and graphs are the next lesson.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, coordinates (yesterday).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: multiplication facts, coordinates (last week), fractions of an amount (last month), adding 4-digit numbers (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Continue a pattern: 4, 8, 12, 16.</li><li>Name the rule: 5, 10, 15, 20 is add 5.</li><li>Missing factor: 4 × 3 = 12.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot extend a counting pattern (EE M.EE.5.OA.3), stay here: count by 2s and 10s on the hundred square and say the rule aloud before making two patterns.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>rule</b> = what we do each time</li><li><b>term</b> = one number in a pattern</li><li><b>corresponding</b> = in the same place in both patterns</li></ul>
@@ -130,16 +131,20 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>One rule, one pattern: add 3 from 0.</li><li>Two rules from 0: add 3 and add 6.</li><li>Compare down the columns: × 2.</li><li>Explain why: one jump of 6 is two jumps of 3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Comparing along the row:</b> “Look down the column: 3 with 6, 6 with 12. Not 3 with 6 along the top row.”</li><li><b>“It is add 3” for the relationship:</b> check 9 and 18: 9 + 3 is not 18.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A fills pattern A, partner B fills pattern B; together they compare columns. Stem: “Each term in pattern B is ___ times the term in pattern A.”</p>
-<h4>Watch for</h4><ul><li><b>Pattern A bigger (add 4 and add 2):</b> say both: “2 times” and “half”.</li><li><b>Money:</b> week 0 is the start with $0.</li></ul>
+<h4>Watch for</h4><ul><li><b>Pattern A bigger (add 4 and add 2):</b> say both: “2 times” and “half”.</li><li><b>Money:</b> week 0 is the start with QR 0.</li></ul>
 <h4>If stuck</h4><p>Use the times chart: find the blue term and the red term in one row of the chart.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number line and times chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a pattern from a rule, and compare one column. Reduce or skip the ★★★ problems (no full table; make a rule) until filling and comparing are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 4 and add 8 from 0: 0, 4, 8, 12 and 0, 8, 16, 24. Shows: generates two patterns.</li><li>Each Add 8 term is 2 times the Add 4 term. Shows: compares corresponding terms.</li></ul>
 <h4>Show call</h4><p>Add 5 and Add 15 from 0. Tiny's claim: “Each Add 15 term is 10 more than the Add 5 term.” “Check the column 10 and 30. Is it 10 more?” (No: 30 is 3 times 10.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The rule is add ___.” · “Each term in pattern B is ___ times the term in pattern A.”</p><h4>Support</h4><p>Number line and times chart on the tables. Pattern A is always blue, pattern B always red.</p>""",
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and a small grid for the coordinates question.")
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together: “How do you know?”"],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    ell="Point to the key word in each box: times, coordinates, of, add.",
+    tier2="Read every box aloud. Allow the times chart; for ⅖ of 35, draw 5 equal groups of 7, then take 2 of them.")
 for p, g in zip(L["prereq"], [
     _gd(point="Continue a pattern by finding the jump.", say="“What do we add each time?”", ell="Say the numbers aloud together and clap on each jump.",
         tier2="Jump along the number line tool in 4s.", watch="Writing 13 (adding 1). Response: “How far is 8 to 12? Do that again.”"),
@@ -149,7 +154,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Missing factor: how many times 4 is 12?", say="“4 times what is 12?”", ell="Read it as “4 times something is 12”.",
         tier2="Make 3 groups of 4 counters.", watch="Writing 8 (12 − 4). Response: “It says times, not take away. Count in 4s to 12.”"),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="A rule makes a pattern. Two rules make two patterns. Compare the terms in the same column.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: rule, term and corresponding.", point="A rule makes a pattern. Two rules make two patterns. Compare the terms in the same column.",
                        ell="Pre-teach 3 words only: rule, term, corresponding. Point to a row for “pattern”, a box for “term”, a column for “corresponding”.",
                        student="“Each term in pattern B is ___ times the term in pattern A.” Rehearse: choral, partner, on your own.",
                        tier2="EE access (M.EE.5.OA.3): identify and extend one pattern first. Build add 3 and add 6 with cube towers side by side: each red tower is two blue towers.")
@@ -176,9 +181,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="When pattern A is bigger: A is 2 times B, and B is half of A.", say="“Which row is bigger now?”", student="“Each Add 2 term is half the Add 4 term.”",
         ell="Teach “double” and “half” with a paper strip folded in two.", tier2="Cover all but one column (8 and 4) and ask “double or half?”",
         watch="Saying “Add 2 is 2 times Add 4”. Response: “Is 4 bigger than 8? The smaller one is half.”"),
-    _gd(point="A money context: weeks and dollars. Kim has 3 times as much as Sam.", say="“Week 0 is the start. How much do they have?”", student="“Kim always has 3 times as much as Sam.”",
-        ell="Teach “saves” (keeps money) and “each week”. Read $2 as “two dollars”.", tier2="Use play dollar bills for the first two weeks.",
-        watch="Starting week 0 at $2 or $6. Response: “At the start they have $0. The first save is week 1.”"),
+    _gd(point="A money context: weeks and riyals. Kim has 3 times as much as Sam, because one jump of QR 6 is three jumps of QR 2.", say="“Week 0 is the start. How much do they have?”", student="“Kim always has 3 times as much as Sam.”",
+        ell="Teach “saves” (keeps money) and “each week”. Read QR 2 as “2 riyals”.", tier2="Use play QR notes for the first two weeks: Sam puts down one QR 2 note, Kim three.",
+        watch="Starting week 0 at QR 2 or QR 6. Response: “At the start they have QR 0. The first save is week 1.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Extend one pattern: add 5 from 0.", steps="1. Read the rule. 2. Add 5 to the last term. 3. Write it. 4. Repeat.",
@@ -215,3 +220,16 @@ for p, g in zip(L["exit"], [
     _gd(point="Compare corresponding terms: × 2.", ell="Frame: “Each Add 8 term is ___ times the Add 4 term.”", tier2="Allow the times chart.",
         watch="Writing 4 (8 − 4). Response: “Check 12 and 24: is it 4 more?”", reveals="Identifies the relationship. Students who answer “4 more” need the column check again tomorrow."),
 ]): p["guide"] = g
+
+curly(L)
+intros(L, "prereq", ["In this problem we continue a pattern.", "In this problem we find the rule of a pattern.", "In this problem we find a missing factor."])
+intros(L, "ido", ["In this problem we use one rule to make a pattern.", "In this problem we use two rules to make two patterns.",
+                  "In this problem we compare the terms in each column."])
+intros(L, "wedo", ["In this problem we make Add 2 and Add 4 patterns and compare them.", "In this problem we make Add 1 and Add 5 patterns and compare them.",
+                   "In this problem pattern A is the bigger one.", "In this problem we compare how much Sam and Kim save."])
+intros(L, "youdo", ["In this problem we write the next terms for Add 5.", "In this problem we fill Add 4 and Add 12 and compare them.",
+                    "In this problem we compare Add 5 and Add 10.", "In this problem we find each rule from the terms.",
+                    "In this problem we check Tiny's idea about Add 3 and Add 9.", "In this problem we count the wheels on cars.",
+                    "In this problem we find a term far along the pattern.", "In this problem we write our own rule for pattern B."])
+intros(L, "exit", ["In this problem we write the first 4 terms of two patterns.", "In this problem we compare the two patterns."])
+L["student_intro"] = "In this lesson we will make two patterns from two rules. We will compare the terms in the same column."
