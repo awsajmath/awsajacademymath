@@ -47,8 +47,8 @@
   <button id="undo" title="Undo (Ctrl+Z)">↶</button>
   <button id="clear" title="Clear ink on this slide or page">🗑</button>
   <span class="sep"></span>
-  <span id="lessonTools"></span>
-  <button id="moreBtn">🧰 More</button>
+  <span id="lessonTools" hidden></span>
+  <button id="moreBtn" class="toolsbtn" title="Maths tools for this lesson and the tool library">🧰 Tools ▾</button>
   <span class="sep"></span>
   <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
@@ -293,9 +293,16 @@
   window.AwsajPlayer = { panel, addPiece, TOOLS };
   const lt = $('lessonTools');
   LESSON_TOOLS.forEach(k => { if (!TOOLS[k]) return; const b = document.createElement('button'); b.className = 'lt'; b.textContent = TOOLS[k][0]; b.onclick = TOOLS[k][1]; lt.appendChild(b); });
+  // one tidy Tools menu: this lesson's tools first, then the whole library
   const more = $('more');
-  Object.keys(TOOLS).filter(k => !LESSON_TOOLS.includes(k)).forEach(k => { const b = document.createElement('button'); b.textContent = TOOLS[k][0]; b.onclick = () => { TOOLS[k][1](); more.classList.remove('open'); }; more.appendChild(b); });
-  $('moreBtn').onclick = () => more.classList.toggle('open');
+  const addTool = (k, cls) => { const b = document.createElement('button'); b.textContent = TOOLS[k][0]; if (cls) b.className = cls;
+    b.onclick = () => { TOOLS[k][1](); more.classList.remove('open'); }; more.appendChild(b); };
+  const head = t => { const h = document.createElement('div'); h.className = 'mhead'; h.textContent = t; more.appendChild(h); };
+  const mine = LESSON_TOOLS.filter(k => TOOLS[k]);
+  if (mine.length) { head('This lesson'); mine.forEach(k => addTool(k, 'mine')); }
+  head('All tools'); Object.keys(TOOLS).filter(k => !mine.includes(k)).forEach(k => addTool(k));
+  $('moreBtn').onclick = e => { e.stopPropagation(); more.classList.toggle('open'); };
+  document.addEventListener('click', e => { if (!more.contains(e.target)) more.classList.remove('open'); });
 
   /* ---------- student sheet view ---------- */
   let sheetLoaded = false, sheetPages = [];

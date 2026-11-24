@@ -187,3 +187,9 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #bar .modeseg button{border:0;border-radius:0;margin:0;padding:8px 16px;font:700 17px Lexend,sans-serif;background:#3a3f48;color:#e8e8e8}
 #bar .modeseg button.on{background:#ffd23f;color:#1b1b1b}
 #bar .modeseg button:not(.on):hover{background:#555c68}
+/* Tools menu */
+#bar button.toolsbtn{background:#2d4a2d;border-color:#4b7a4b;font-weight:700}
+#more{left:auto;right:12px;transform:none;flex-direction:column;align-items:stretch;flex-wrap:nowrap;max-height:70vh;overflow:auto;min-width:230px}
+#more .mhead{font:700 12px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9ab;padding:6px 4px 2px}
+#more button{text-align:left}#more button.mine{background:#2d4a2d;border-color:#4b7a4b}
+#lessonTools{display:none!important}
