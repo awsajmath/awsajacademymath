@@ -8,6 +8,7 @@ access. The hierarchy is the quadrilateral family: quadrilateral, parallelogram,
 (trapezoids and kites are shown only as quadrilaterals, so no definition question about trapezoids comes up).
 Every picture is our own: shapes with equal-side ticks (red), parallel arrows (blue) and right-angle squares."""
 from lessons import BOX, SBOX, choices, lines, _gd  # noqa: F401
+from defs._cc_b1 import dotgrid
 from defs._cc_b6 import quad, quads_row, tree, cubes, triangle_angles, frame, vis, finish, sheet_guide, warm_guide
 
 NAMES = ["quadrilateral", "parallelogram", "rectangle", "rhombus", "square"]
@@ -30,9 +31,9 @@ L = dict(
     warm4=[
         dict(q=f'<p class="big">6 × 9 = {SBOX}</p>', a="54", slide="6 × 9 = ___", strand="Multiply", when="fluency", calc=True),
         dict(q=f'Count the cubes.<div class="vis">{cubes([(0, 0, 0, 2, 2, 2, "A"), (2, 0, 0, 4, 2, 1, "B")], s=30)}</div><p class="frame">{BOX} cubes</p>',
-             a="12 cubes", slide="Count the cubes in the blue prism and the yellow prism.", strand="Volume", when="last month", calc=False),
+             a="12 cubes", slide="Count the cubes.", strand="Volume", when="last month", calc=False),
         dict(q=f'Find the missing angle.<div class="vis">{triangle_angles(60, 70)}</div><p class="frame">{BOX}°</p>', a="50°",
-             slide="Find the missing angle in the triangle. 60° and 70°.", strand="Angles", when="last week", calc=False),
+             slide="Find the missing angle.", strand="Angles", when="last week", calc=False),
         dict(q=f'<p class="big">⅖ of 30 = {SBOX}</p>', a="12", slide="⅖ of 30 = ___", strand="Fractions", when="last term", calc=True),
     ],
     prereq=[
@@ -72,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Circle True or False. All rhombuses are parallelograms.", svg=quads_row(["rhombus", "parallelogram"], tags=False, labels=["rhombus", "parallelogram"]),
              work=TF, a="True: a rhombus has 2 pairs of parallel sides."),
         dict(stars=1, prompt="Count the right angles in the rectangle.", svg=quad("rectangle", marks=["right"], rot=90, scale=0.9),
-             work=frame(f'{BOX} right angles'), a="4 right angles"),
+             work=frame(f'{BOX}'), a="4 right angles"),
         dict(stars=2, prompt="Circle True or False. All parallelograms are rectangles.", svg=quads_row(["parallelogram", "rectangle"], tags=False, labels=["parallelogram", "rectangle"]),
              work=TF, a="False: a parallelogram does not always have right angles."),
         dict(stars=2, wide=True, prompt="Circle the shapes that are parallelograms.", svg=quads_row(["square", "trapezoid", "rhombus", "kite", "rectangle"], scale=0.8),
@@ -87,6 +88,8 @@ L = dict(
              a="rhombus (a parallelogram too, but rhombus is the best name)"),
     ],
     exit=[
+        dict(wide=True, prompt="Draw 3 different quadrilaterals on the dots. Write the name under each one.", svg=dotgrid(12, 5, 36),
+             a="any 3 different quadrilaterals, each named, for example a square, a rectangle and a parallelogram (or a trapezoid, a kite)"),
         dict(wide=True, prompt="Circle every name for this parallelogram.", svg=quad("parallelogram"), work=choices(NAMES),
              a="quadrilateral, parallelogram"),
         dict(wide=True, prompt="Circle True or False. All squares are rhombuses.", svg=quads_row(["square", "rhombus"], tags=False, labels=["square", "rhombus"]),
@@ -113,7 +116,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Turning the statement around:</b> all squares are rectangles is true; all rectangles are squares is false.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. The family tree stays on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: every name for one shape, and true or false with squares and rectangles. Leave the ★★★ explain and riddle for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Quadrilateral, parallelogram. Shows: no right angles and sides not all equal, so not a rectangle or rhombus.</li><li>True. Shows: a square has 4 equal sides, so it is a rhombus.</li></ul>
+    "Exit": """<h4>Exit ticket (about 6 minutes)</h4><ul><li>3 different quadrilaterals, each named. Shows: knows the properties well enough to draw them.</li><li>Quadrilateral, parallelogram. Shows: no right angles and sides not all equal, so not a rectangle or rhombus.</li><li>True. Shows: a square has 4 equal sides, so it is a rhombus.</li></ul>
 <h4>Show call</h4><p>Show a rhombus turned on its side. “Is it a square?” (No: no right angles.) “Is it a parallelogram?” (Yes: 2 pairs of parallel sides.)</p>""",
     "Sheet": sheet_guide("“A ___ is a ___ because it has ___.” “All ___ are ___.”",
                          "Paper shapes (square, rectangle, rhombus, parallelogram, trapezoid, kite), a paper corner to test right angles, a ruler."),
@@ -177,7 +180,7 @@ finish(L, {
              watch="4 right angles. Response: “Look at the corners. Are they square corners?”", tools=[S2("parallelogram", show=("sides", "angles"))]),
     ],
     "youdo": [
-        dict(intro="Circle every name for the rhombus.", point="★ quadrilateral, parallelogram, rhombus.",
+        dict(intro="Circle every name for the rhombus.", point="★ quadrilateral, parallelogram, rhombus: it has 4 sides, 2 pairs of parallel sides and 4 equal sides, but no right angles, so it is not a rectangle or a square.",
              steps=["1. Check 4 sides.", "2. Check parallel arrows.", "3. Check right angles.", "4. Check equal sides."],
              tell="“Check each name. A rhombus has no right angles.”", ell="Frame: “It is a ___ because it has ___.”",
              tier2="Name cards: yes and no piles.", watch="Circling square. Response: “Square needs right angles. Are there any?”", tools=[S2("rhombus")]),
@@ -186,7 +189,7 @@ finish(L, {
              tell="“Look for 2 pairs of blue arrows.”", ell="Frame: “All rhombuses are parallelograms because ___.”",
              tier2="Point to the arrows on the rhombus.", watch="False, because the shapes look different. Response: “Check the property, not the look.”",
              tools=[S2("rhombus", "parallelogram", show=("sides",))]),
-        dict(intro="Count the right angles in the rectangle.", point="★ every rectangle has 4 right angles.",
+        dict(intro="Count the right angles in the rectangle.", point="★ 4: every rectangle has 4 right angles. Turning a shape does not change its angles.",
              steps=["1. Find the small squares.", "2. Count them."], tell="“The rectangle is standing up. It still has 4 right angles.”",
              ell="Frame: “Every rectangle has ___ right angles.”", tier2="Test the corners with a paper corner.",
              watch="Writing 2 because it is turned. Response: “Turning does not change the angles.”", tools=[S2("rectangle", show=("angles",))]),
@@ -195,33 +198,37 @@ finish(L, {
              tell="“The order matters: rectangles are parallelograms, but not all parallelograms are rectangles.”",
              ell="Frame: “Not all parallelograms are rectangles because ___.”", tier2="Look at the corners of the parallelogram picture.",
              watch="True. Response: “Look at the parallelogram's corners. Square corners?”", tools=[S2("parallelogram", "rectangle", show=("angles",))]),
-        dict(intro="Circle the shapes that are parallelograms.", point="★★ A, C, E: square, rhombus, rectangle.",
+        dict(intro="Circle the shapes that are parallelograms.", point="★★ A, C, E: each has 2 pairs of parallel sides, so each is a parallelogram, even with another name.",
              steps=["1. Look at each shape.", "2. Find 2 pairs of parallel sides.", "3. Circle each letter that has them."],
              tell="“Squares, rhombuses and rectangles are parallelograms too.”", ell="Frame: “___ is a parallelogram because it has ___.”",
              tier2="Lay a ruler along opposite sides to check they never meet.", watch="Circling only C. Response: “Check the square and the rectangle too.”",
              tools=[S2("square", "trapezoid", "rhombus", "kite", "rectangle", show=("sides",))]),
-        dict(intro="Complete: a square is a rhombus because it has ...", point="★★ 4 equal sides.",
+        dict(intro="Complete: a square is a rhombus because it has ...", point="★★ 4 equal sides: that is what makes a rhombus, and every square has it.",
              steps=["1. What makes a rhombus? 4 equal sides.", "2. Does the square have them? Yes.", "3. Circle 4 equal sides."],
              tell="“The square is turned. It is still a square.”", ell="Frame: “A square is a rhombus because it has ___.”",
              tier2="Measure the sides with a strip.", watch="Circling 4 right angles. Response: “That makes it a rectangle. What makes a rhombus?”",
              tools=[S2({"name": "square", "rotate": 45}, show=("sides",))]),
-        dict(intro="Explain why a square is a rectangle.", point="★★★ a square has 4 right angles.",
+        dict(intro="Explain why a square is a rectangle.", point="★★★ a rectangle needs 4 right angles. A square has 4 right angles, so it is a rectangle too.",
              steps=["1. What makes a rectangle?", "2. Does a square have it?", "3. Write: “it has 4 right angles.”"],
              tell="“Use the family tree. Square is under rectangle.”", ell="Frame: “A square is a rectangle because it has ___.”",
              tier2="Give the word cards: 4 right angles, 4 equal sides.", watch="Writing “it has 4 sides”. Response: “Every quadrilateral has 4 sides. What makes a rectangle?”",
              tools=[S2("square", "rectangle", show=("angles",))], reveals="Uses a property to explain a hierarchy fact."),
-        dict(intro="Find my best name: 4 equal sides, no right angles.", point="★★★ rhombus.",
+        dict(intro="Find my best name: 4 equal sides, no right angles.", point="★★★ rhombus: 4 equal sides makes it a rhombus; no right angles means it cannot be a square.",
              steps=["1. 4 equal sides: rhombus or square.", "2. No right angles: not a square.", "3. Circle rhombus."],
              tell="“The best name is the one lowest in the tree that still fits.”", ell="Frame: “It is a ___ because ___.”",
              tier2="Cross out names one clue at a time.", watch="Circling square. Response: “A square has right angles. Read clue 2.”",
              tools=[S2("rhombus", "square")], reveals="Uses 2 properties to place a shape in the tree."),
     ],
     "exit": [
-        dict(intro="Circle every name for the parallelogram.", point="Quadrilateral, parallelogram.",
+        dict(intro="Draw 3 different quadrilaterals. Name each one.", point="Every quadrilateral has 4 sides; its other properties give its name, so 3 different sets of properties make 3 names.",
+             ell="Frame: “This is a ___. It has ___.” Show the name cards.", tier2="Allow the family tree poster. Start with a square: 2 dots by 2 dots.",
+             watch="Drawing the same square 3 times in different sizes. Response: “Same properties, same name. Change the sides or the angles.”",
+             reveals="Uses properties to draw and name quadrilaterals.", tools=[{"k": "dots"}, S2("square", "rectangle", "parallelogram")]),
+        dict(intro="Circle every name for the parallelogram.", point="Quadrilateral, parallelogram: 2 pairs of parallel sides, but no right angles and sides not all equal.",
              ell="Read the names aloud.", tier2="Allow the family tree poster.",
              watch="Circling rhombus. Response: “Are all 4 sides equal? Look at the ticks.”", reveals="Checks each name against the properties.",
              tools=[S2("parallelogram")]),
-        dict(intro="Think: are all squares rhombuses?", point="True: 4 equal sides.",
+        dict(intro="Think: are all squares rhombuses?", point="True: a rhombus needs only 4 equal sides, and every square has 4 equal sides.",
              ell="Frame: “All squares are rhombuses because ___.”", tier2="Point to the ticks on both shapes.",
              watch="False because the rhombus has no right angles. Response: “Does a rhombus need right angles? No, only equal sides.”",
              reveals="Uses the property that defines the category.", tools=[S2("square", "rhombus", show=("sides",))]),

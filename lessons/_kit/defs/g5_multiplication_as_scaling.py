@@ -4,11 +4,50 @@ fraction greater than 1 gives a greater product, by a fraction less than 1 a sma
 is multiplying by n/n = 1). The site data lists no EE for 5.NF.B.5; Tier 2 notes use bar models and forced choice.
 Pictures: a start bar and a scaled bar under it, our own."""
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (scale_bars, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
+from defs._cc_b5 import (rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
+from defs._cc_b5 import T, fr_txt, INK, RED, BLUE, FILL
+import svg
+
+
+def _mtxt(x, y, t, fs=26, fill=INK, anchor="middle"):
+    """text such as '1/2 × 6' with every a/b drawn as a stacked fraction (no slash), centered on the line y."""
+    toks = t.split()
+    fw = lambda k: fs * 0.62 * max(len(k.split("/")[0]), len(k.split("/")[1])) + fs * 0.3 if "/" in k else fs * 0.56 * len(k)
+    ws = [fw(k) for k in toks]
+    tot = sum(ws) + fs * 0.3 * (len(toks) - 1)
+    x0 = x - tot / 2 if anchor == "middle" else (x - tot if anchor == "end" else x)
+    out = ""
+    for k, w in zip(toks, ws):
+        if "/" in k:
+            n, d = k.split("/")
+            out += fr_txt(x0 + w / 2, y - 2, n, d, fs * 0.78, fill)
+        else:
+            out += T(x0 + w / 2, y + fs * 0.36, k, fs, "700", fill)
+        x0 += w + fs * 0.3
+    return out
+
+
+def scale_bars(base, factor_txt, scaled, h=64, base_lab="5", res_lab="?", top="Start", bot=None, span=300):
+    """local copy of _cc_b5.scale_bars: a start bar and the scaled bar under it, lined up at the left, with labels
+    that draw fractions stacked (Tim, 24 Nov: never a slash fraction in a picture)."""
+    unit_w = span / max(base, scaled)
+    lw = 128
+    W = lw + max(base, scaled) * unit_w + 12
+    s = _mtxt(lw - 10, 6 + h / 2, top, 24, INK, "end")
+    s += f'<rect x="{lw}" y="6" width="{base*unit_w:.1f}" height="{h}" fill="{FILL["yellow"]}" stroke="{INK}" stroke-width="2.4"/>'
+    s += _mtxt(lw + base * unit_w / 2, 6 + h / 2, base_lab, 28)
+    y2 = 6 + h + 26
+    s += _mtxt(lw - 10, y2 + h / 2, bot or factor_txt, 24, BLUE, "end")
+    s += f'<rect x="{lw}" y="{y2}" width="{scaled*unit_w:.1f}" height="{h}" fill="{FILL["blue"]}" stroke="{INK}" stroke-width="2.4"/>'
+    cx = (scaled / 2) if scaled <= base or abs(scaled / 2 - base) * unit_w > 50 else (base + scaled) / 2
+    s += _mtxt(lw + cx * unit_w, y2 + h / 2, res_lab, 28, RED if res_lab == "?" else INK)
+    xe = lw + base * unit_w
+    s += f'<line x1="{xe:.1f}" y1="2" x2="{xe:.1f}" y2="{y2+h+6}" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 5"/>'
+    return svg._svg(W, y2 + h + 10, s)
 
 BM = lambda base, f, res, unit="": {"k": "barmodel", "mode": "compare", "bars": [{"label": "start", "value": base}, {"label": f, "value": res}], "diff": "?", "unit": unit}
 FB = lambda den, shaded: {"k": "fractionbar", "den": den, "shaded": shaded}
-CMP = choices(["<", ">", "="])
+CMP = choices(["&lt;", "&gt;", "="])
 
 
 def cmp(expr, other):
@@ -38,7 +77,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("scale", "make greater or less by multiplying"), ("factor", "a number we multiply"), ("product", "the answer when we multiply")],
-        svg=scale_bars(6, "× 1/2", 3, base_lab="6", res_lab="3", top="6", bot="6 × 1/2"),
+        svg=scale_bars(6, "× 1/2", 3, base_lab="6", res_lab="3", top="6", bot="1/2 × 6"),
         rule="Multiply by a number greater than 1: the product is greater. Multiply by a number less than 1: the product is less. Multiply by 1: the product is the same.",
         stem="___ is less than 1, so the product is less than ___.",
     ),
@@ -64,9 +103,10 @@ L = dict(
         dict(stars=1, prompt="Compare. Circle >, < or =.", work=cmp("1/3 × 7", "7"), a="<"),
         dict(stars=2, prompt="Compare. Circle >, < or =.", work=cmp("6/5 × 20", "20"), a=">"),
         dict(stars=2, prompt="Circle the product that is greater than 15.", work=choices(["3/4 × 15", "5/3 × 15", "1/10 × 15"]), a="5/3 × 15"),
-        dict(stars=2, prompt="Order from least to greatest.", work=choices(["3/2 × 12", "1 × 12", "1/2 × 12"]) + frame(f'{BOX} , {BOX} , {BOX}'),
-             a="1/2 × 12, 1 × 12, 3/2 × 12 (6, 12, 18)"),
-        dict(stars=3, prompt="Mona's plant is 30 cm tall. Omar's plant is 2/3 as tall. 1. Circle: taller or shorter? 2. Find the height of Omar's plant.",
+        dict(stars=2, prompt="Do not multiply. Circle the greater product. Explain.",
+             work=choices(["A: 3/8 × 1/2", "B: 3/8 × 1/3"]) + frame(f'Explain: 1/2 is {BOX} than 1/3.'),
+             a="A · greater (1/2 is greater than 1/3, so 3/8 × 1/2 is greater)"),
+        dict(stars=3, prompt="Mona's plant is 30 cm tall. Omar's plant is 2/3 as tall. 1. Circle. 2. Find the height of Omar's plant.",
              svg=scale_bars(30, "× 2/3", 20, base_lab="30 cm", res_lab="?", top="Mona", bot="Omar"),
              work=choices(["taller", "shorter"]) + frame(f'{BOX} cm'), a="shorter · 20 cm"),
         dict(stars=3, prompt="Khalid says: “Multiplying always makes a number greater.” 1. Circle. 2. Write an example.",
@@ -165,9 +205,11 @@ finish(L, {
         N("We find the product greater than 15.", "★★ Only 5/3 is more than 1 whole, so only 5/3 × 15 is more than 15.", ["Check each fraction with 1.", "5/3 is greater than 1.", "Circle 5/3 × 15."],
           "Read the 3 choices aloud.", "Sort the fractions: less than 1, greater than 1.", "Circling 3/4 × 15. Response: “Is 3/4 more than 1?”",
           tell="“Find the fraction greater than 1.”", tools=[FB(3, 5)]),
-        N("We order 3 products.", "★★ × 1/2 is least, × 1 is the same, × 3/2 is greatest.", ["1/2 is less than 1: least.", "1 keeps 12.", "3/2 is greater than 1: greatest."],
-          "Frame: “___ is the least.”", "Give 3 cards to put in order.", "Ordering by the numerators only.",
-          tell="“Compare each factor with 1.”", tools=[BM(12, "1/2 × 12", 6), BM(12, "3/2 × 12", 18)]),
+        N("We compare 2 products without multiplying.", "★★ Both products start with 3/8. Half of 3/8 is more than 1 third of 3/8, because 1/2 is greater than 1/3. So A is greater.",
+          ["Both products start with 3/8.", "Compare the other factors: 1/2 and 1/3.", "1/2 is greater: circle A.", "Write “greater” in the box."],
+          "Frame: “1/2 is greater than 1/3, so A is greater.”", "Fraction strips: 1 half and 1 third under 1 whole. Ask: “Which part is longer?”",
+          "Circling B because 3 is greater than 2. Response: “More equal parts make each part smaller. Look at the strips.”",
+          tell="“Find the factor that changes. Compare it. Do not multiply.”", tools=[FB(2, 1), FB(3, 1)]),
         N("We find the height of Omar's plant.", "★★★ 2/3 is less than 1, so shorter; 2/3 of 30 = 20.", ["2/3 is less than 1: shorter.", "30 ÷ 3 = 10.", "10 × 2 = 20 cm."],
           "Pre-teach “as tall”. Frame: “Omar's plant is shorter. It is ___ cm.”", "Bar of 30 in 3 equal parts.", "Writing 45 (30 + 15). Response: “2/3 as tall: less than 1.”",
           tell="“Circle first. Then find the height.”", tools=[{"k": "barmodel", "mode": "share", "total": 30, "groups": 3, "each": "?", "unit": "cm", "answer": 10}]),

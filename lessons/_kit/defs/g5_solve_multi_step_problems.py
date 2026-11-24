@@ -1,7 +1,7 @@
 """G5 · Solve multi-step problems.
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 14 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a numbered step planner
-(one box per step, then the answer), a tile picture and a bar model. Money is Qatari: riyals (QR), written "QR 20" (Tim, 24 Nov)."""
+(one box per step, then the answer), a tile picture and a bar model. Money is Qatari: riyals (QR), written "QR 20" (Tim, 24 Nov)."""
 from svg import _svg
 from lessons import BOX, SBOX, choices, _gd
 from defs._g5_expressions import planner
@@ -24,15 +24,48 @@ def tiles(n=3, w=96, h=48, label=True):
     return _svg(x0 + n * w + 6, y0 + h + 42, body)
 
 
-def P(n, unit="", first=None):
-    """step planner with n blank steps (first = text for step 1)."""
-    st = [None] * n
-    if first:
-        st[0] = first
-    return planner(st, unit=unit)
+def P(n, unit=""):
+    """a narrow step planner (local version of _g5_expressions.planner): n numbered blank step boxes, one under the
+    other with arrows, then the red Answer box UNDER the last step with the unit beside it, so the whole picture fits
+    the problem column beside the grid paper (the shared planner puts the answer box to the right and crossed the column)."""
+    fs, bw, bh, rh = 22, 230, 46, 62
+    r = 13
+    x0 = 4 + 2 * r + 10
+    body, y = "", 4
+    for k in range(n + 1):
+        cy = y + bh / 2
+        last = k == n
+        if not last:
+            body += (f'<circle cx="{4 + r}" cy="{cy}" r="{r}" fill="#e07b00"/>'
+                     f'<text x="{4 + r}" y="{cy + 6}" {_F} font-size="16" font-weight="700" fill="#fff" text-anchor="middle">{k + 1}</text>'
+                     f'<rect x="{x0}" y="{y}" width="{bw}" height="{bh}" rx="6" fill="#fff" stroke="#222" stroke-width="2"/>')
+        else:
+            aw = 120
+            body += (f'<text x="{x0 + 4}" y="{cy + 7}" {_F} font-size="{fs*0.8:.0f}" font-weight="700" fill="#d62828" text-anchor="start">Answer</text>'
+                     f'<rect x="{x0 + 90}" y="{y}" width="{aw}" height="{bh}" rx="6" fill="#fff" stroke="#d62828" stroke-width="2.6"/>'
+                     f'<text x="{x0 + 90 + aw + 6}" y="{cy + 7}" {_F} font-size="{fs*0.85:.0f}" fill="#222">{unit}</text>')
+        if k < n:
+            ax = x0 + bw / 2
+            col = "#d62828" if k == n - 1 else "#e07b00"
+            body += (f'<line x1="{ax}" y1="{y+bh+2}" x2="{ax}" y2="{y+rh-6}" stroke="{col}" stroke-width="2.4"/>'
+                     f'<polygon points="{ax-6},{y+rh-10} {ax},{y+rh-2} {ax+6},{y+rh-10}" fill="{col}"/>')
+            y += rh
+    W = x0 + 90 + 120 + 6 + len(unit) * fs * 0.5 + 6
+    return svg._svg(round(max(W, x0 + bw + 4)), round(y + bh + 4), body).replace('<svg ', '<svg data-write="1" ', 1)
 
 
 import svg
+
+
+def ANS(unit="", money=False):
+    """the answer line under a word problem: the working goes on the grid paper beside it (multistep=True)."""
+    return f'<p class="frame">QR {BOX}</p>' if money else f'<p class="frame">{BOX} {unit}</p>'
+
+
+def STEPS(*lines_):
+    """one frame per step for the ★ problems (SPED scaffold: one step on each line)."""
+    return "".join(f'<p class="frame">{t}</p>' for t in lines_)
+
 
 L = dict(
     id="G5_Solve_multi_step_problems", warm_h=30, check_h=48,
@@ -67,50 +100,50 @@ L = dict(
     ),
     ido=[
         dict(prompt="A box of apples is 25 kg. A box of oranges is 24 kg. A shop orders 300 kg of apples and 600 kg of oranges. How many boxes altogether?",
-             svg=P(3, "boxes"), work="", a="300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
+             svg=P(3, "boxes"), work="", multistep=True, a="300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
              notes="Read it twice. Underline: 25 kg, 24 kg, 300 kg, 600 kg, 'how many boxes altogether'. ASK: 'What can we work out first?' (boxes of apples). Step 1: 300 ÷ 25 = 12 (25 × 4 = 100, so 25 × 12 = 300). Step 2: 600 ÷ 24 = 25. Step 3: altogether = add: 12 + 25 = 37 boxes."),
         dict(prompt="A coach has 55 seats. A minibus has 17 seats. A school books 6 coaches and 8 minibuses. 431 people go. How many spare seats?",
-             svg=P(4, "seats"), work="", a="55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
+             svg=P(4, "seats"), work="", multistep=True, a="55 × 6 = 330 · 17 × 8 = 136 · 330 + 136 = 466 · 466 − 431 = 35 spare seats",
              notes="SAY: 'What can we work out first?' Coach seats: 55 × 6 = 330. Minibus seats: 17 × 8 = 136. All seats: 330 + 136 = 466. ASK: 'Is 466 the answer?' (No: the question asks for SPARE seats.) 466 − 431 = 35. SAY: 'Have we answered the question that was asked?'"),
     ],
     wedo=[
         dict(prompt="A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?",
-             svg=vstack(tiles(), P(3, "tiles"), gap=14), work="", a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
+             svg=tiles(), work=ANS("tiles"), multistep=True, a="40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
              notes="ASK: 'What do we need to know first?' (the length of one tile). Area = length × width, so 40 ÷ 5 = 8 cm. ASK: 'The strip is in m. The tile is in cm. What must we do?' (Convert so the units match: 4 m = 400 cm.) 400 ÷ 8 = 50 tiles. Partners: 'First I can work out the length of one tile. Then I can use that to find the number of tiles.'"),
-        dict(prompt="Ron saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
-             svg=P(2, "riyals"), work="", a="3 + 4 = QR 7 a week · 7 × 13 = QR 91",
+        dict(prompt="Ron saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
+             work=ANS(money=True), multistep=True, a="3 + 4 = QR 7 a week · 7 × 13 = QR 91",
              notes="Partner A finds what they save together each week (3 + 4 = 7). Partner B uses it: 7 × 13 = 91. Another way: 3 × 13 + 4 × 13 = 39 + 52 = 91. Same answer."),
         dict(prompt="There are 12 sweets in a bag. Friends have 16 bags. They eat 9 bags. How many sweets are left?",
-             svg=P(2, "sweets"), work="", a="16 − 9 = 7 bags · 7 × 12 = 84 sweets",
+             work=ANS("sweets"), multistep=True, a="16 − 9 = 7 bags · 7 × 12 = 84 sweets",
              notes="Watch the word: 9 BAGS, not 9 sweets. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
-        dict(prompt="Pens cost QR 3. Pencils cost QR 1. Jack buys 7 pens and 6 pencils. Jack has QR 20. Is that enough money?",
-             svg=P(3), work=choices(["Yes", "No"]), a="7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
+        dict(prompt="Pens cost QR 3. Pencils cost QR 1. Jack buys 7 pens and 6 pencils. Jack has QR 20. Is that enough money?",
+             work=choices(["Yes", "No"]), multistep=True, a="7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
              notes="ASK: 'What can we work out first?' The pens: 7 × 3 = 21. The pencils: 6. Total: 27. Compare with 20. SAY: 'Price each item first, then add, then compare.'"),
     ],
     youdo=[
         dict(stars=1, prompt="There are 8 pencils in a pack. Ms Lee buys 5 packs. Ms Lee gives out 26 pencils. How many are left?",
-             svg=P(2, "pencils", "5 × 8 ="), work="", a="5 × 8 = 40 · 40 − 26 = 14 pencils"),
+             work=STEPS(f"5 × 8 = {BOX}", f"{BOX} − 26 =") + ANS("pencils"), multistep=True, a="5 × 8 = 40 · 40 − 26 = 14 pencils"),
         dict(stars=1, prompt="A cinema has 9 rows of 12 seats. 85 people come. How many seats are empty?",
-             svg=P(2, "seats"), work="", a="9 × 12 = 108 · 108 − 85 = 23 seats"),
-        dict(stars=1, prompt="Apples cost QR 2 each. Bananas cost QR 1 each. Sam buys 6 apples and 5 bananas. How much does Sam pay?",
-             svg=P(3, "riyals"), work="", a="6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17"),
-        dict(stars=2, prompt="Nijah plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many each?",
-             svg=P(3, "marbles"), work="", a="3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles"),
+             work=STEPS(f"9 × 12 = {BOX}", f"{BOX} − 85 =") + ANS("seats"), multistep=True, a="9 × 12 = 108 · 108 − 85 = 23 seats"),
+        dict(stars=1, prompt="Apples cost QR 2 each. Bananas cost QR 1 each. Sam buys 6 apples and 5 bananas. How much does Sam pay?",
+             work=ANS(money=True), multistep=True, a="6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17"),
+        dict(stars=2, prompt="Noor plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many does each person get?",
+             work=ANS("marbles"), multistep=True, a="3 × 123 = 369 · 1 + 8 = 9 people · 369 ÷ 9 = 41 marbles"),
         dict(stars=2, prompt="A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
-             svg=P(2, "miles"), work="", a="13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles"),
-        dict(stars=2, prompt="Ron saves QR 3 a week and Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?",
-             svg=P(2, "weeks"), work="", a="3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks"),
+             work=ANS("miles"), multistep=True, a="13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles"),
+        dict(stars=2, prompt="Ron saves QR 3 a week. Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?",
+             work=ANS("weeks"), multistep=True, a="3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks"),
         dict(stars=3, prompt="Sticker book A: 6 pages of 5 columns and 12 rows. Book B: 8 pages of 9 columns and 16 rows. How many more stickers does B hold?",
-             svg=P(3, "stickers"), work="", a="5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more"),
-        dict(stars=3, prompt="268 children need a bottle of water each. A pack of 6 costs QR 4. A pack of 9 costs QR 5. Which packs are cheaper? By how much?",
-             svg=P(3, "riyals"), work="",
-             a="Packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs × QR 4 = QR 180. Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper."),
+             work=ANS("more stickers"), multistep=True, a="5 × 12 × 6 = 360 · 9 × 16 × 8 = 1,152 · 1,152 − 360 = 792 more"),
+        dict(stars=3, prompt="268 children need 1 bottle of water each. A pack of 6 costs QR 4. A pack of 9 costs QR 5. 1. Circle the cheaper packs. 2. Find how much cheaper.",
+             work=choices(["packs of 6", "packs of 9"]) + ANS(money=True), multistep=True,
+             a="Packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs × QR 4 = QR 180. Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper."),
     ],
     exit=[
         dict(wide=True, prompt="There are 12 sweets in a bag. There are 16 bags. They eat 9 sweets. How many sweets are left?",
-             svg=P(2, "sweets"), work="", a="12 × 16 = 192 · 192 − 9 = 183 sweets"),
+             work=ANS("sweets"), multistep=True, a="12 × 16 = 192 · 192 − 9 = 183 sweets"),
         dict(wide=True, prompt="A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?",
-             svg=P(2, "boxes"), work="", a="561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes"),
+             work=ANS("full boxes"), multistep=True, a="561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes"),
     ],
 )
 
@@ -129,16 +162,16 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“What can you work out first?”</li><li>“What calculation is needed for this step?”</li><li>“Now use that answer. What is the next step?”</li><li>“Have we answered the question that was asked?”</li></ul>
 <h4>Routine</h4><p>Read it twice, underline the facts and the question, plan the steps, solve each step, check the answer fits the question.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read twice; underline what is known and the final question.</li><li>Ask “What can I work out first?” and plan the steps.</li><li>Choose the operation for step 1 and calculate it.</li><li>Use that answer in step 2 (and 3).</li><li>Convert units if they differ before combining.</li><li>Combine, then check the answer matches the question.</li></ol>
-<h4>Watch for</h4><ul><li><b>Stopping at 466:</b> “Re-read: what does the question ask for?”</li><li><b>Working is one jumble:</b> one box per step on the planner.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Stopping at 466:</b> “Re-read: what does the question ask for?”</li><li><b>Working is one jumble:</b> one box per step on the planner; on the sheet, one step on each line of the grid.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A plans step 1, partner B does it; swap for step 2. Stem: “First I can work out ___. Then I can use that to find ___.”</p>
 <h4>Watch for</h4><ul><li><b>Wrong operation from the words:</b> “each”, “every” → ×; “shared”, “how many groups” → ÷.</li><li><b>“Eat 9 bags” read as “eat 9”:</b> the unit changes the calculation.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is the first step × or ÷?” Then ask why. Or give step 1 so the student only continues.</p>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Step 1 is started for them on ★1. A calculator may be used for the ★★★ problems: the planning is the learning.</p>
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A line for each step is given on the first two ★ problems. A calculator may be used for the ★★★ problems: the planning is the learning.</p>
 <h4>Skip if overloaded</h4><p>Protect: the “What first?” plan, one step at a time, and check the question. Reduce or skip: the sticker books and water packs until two-step problems are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12 × 16 = 192, 192 − 9 = 183 sweets. Shows: plans × then − in order.</li><li>561 − 45 = 516, 516 ÷ 24 = 21 r 12, so 21 full boxes. Shows: multi-step with a remainder rounded down.</li></ul>
 <h4>Show call</h4><p>“A shop has 4 crates of 36 water bottles. It sells 85 bottles. How many bottles are left?” “What did you work out first? Then?” (4 × 36 = 144, then 144 − 85 = 59 bottles.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“First I can work out ___. Then I can use that to find ___.” · “My answer is ___, which answers ‘how many ___?’”</p><h4>Support</h4><p>Every problem has a step planner: one box per step, then the answer with its unit.</p>""",
+<h4>Sentence stems</h4><p>“First I can work out ___. Then I can use that to find ___.” · “My answer is ___, which answers ‘how many ___?’”</p><h4>Support</h4><p>I Do shows the step planner: one box per step, then the answer with its unit. Every problem has grid paper beside it: write one step on each line. The first two ★ problems have a line for each step.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -182,7 +215,7 @@ for p, g in zip(L["ido"], [
         tools=[{"k": "barmodel", "mode": "equal", "groups": 6, "each": 55, "total": "?", "unit": "seats", "answer": 330, "label": "Step 1: coach seats"}, {"k": "barmodel", "mode": "equal", "groups": 8, "each": 17, "total": "?", "unit": "seats", "answer": 136, "label": "Step 2: minibus seats"}, {"k": "barmodel", "mode": "partwhole", "whole": 466, "parts": [431, "?"], "unit": "seats", "answer": 35, "label": "Step 4: spare seats"}],
         point="× × + − in order, then check the question.", say="“Is 466 the answer? What does the question ask?”", student="“My answer is 35, which answers ‘how many spare seats?’”",
         ell="Pre-teach “spare” = not used, empty. Point to an empty chair.",
-        tier2="Use the step planner: one box per step, 4 boxes. Cover the boxes you have not reached.",
+        tier2="Use the step planner: one box per step, 4 boxes. Cover the boxes you have not reached. Students copy one step on each line of the grid.",
         watch="Stopping at 466 (all seats).", reveals="Keeps track of the final question across 4 steps."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -193,9 +226,9 @@ for p, g in zip(L["wedo"], [
         ell="Pre-teach “wide”, “long” and “strip” with gestures: hands show width, then length.",
         tier2="Point to the ? cm on the tile picture. Meter stick: 4 m = 400 cm.", watch="4 ÷ 8 or 400 ÷ 40. Say: “Convert so the units match: 4 m = 400 cm. Is 40 a length or an area?”"),
     _gd(intro="In this problem we find how much Ron and Mo save in 13 weeks.",
-        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: 13 weeks: 7 × 13 = QR 91.", "Check the question: how much altogether? QR 91."],
+        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: 13 weeks: 7 × 13 = QR 91.", "Check the question: how much altogether? QR 91."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "equal", "groups": 13, "each": 7, "total": "?", "unit": "QR", "answer": 91, "label": "Step 2: 13 weeks"}],
-        point="Combine the weekly savings, then multiply.", student="“Together they save QR 7 a week. 7 × 13 = 91.”", ell="“altogether” = add.",
+        point="Combine the weekly savings, then multiply.", student="“Together they save QR 7 a week. 7 × 13 = 91.”", ell="“altogether” = add.",
         tier2="Partition 7 × 13 as 7 × 10 + 7 × 3.",
         watch="Doing 3 × 13 only and forgetting Mo. Say: “Who is saving? Both of them.”",
         reveals="Either order works: (3 + 4) × 13 or 3 × 13 + 4 × 13."),
@@ -206,11 +239,11 @@ for p, g in zip(L["wedo"], [
         ell="Point to the word “bags” in the problem and circle it. Frame: “They eat 9 bags.”",
         tier2="Draw 16 bags as boxes and cross out 9.",
         watch="192 − 9 = 183 (that is a different question).", stuck="Bags left first: 16 − 9 = 7."),
-    _gd(intro="In this problem we check if QR 20 is enough.",
-        steps=["Step 1: pens: 7 × 3 = QR 21.", "Step 2: pencils: 6 × 1 = QR 6.", "Step 3: altogether: 21 + 6 = QR 27.", "Step 4: compare: QR 27 is more than QR 20. Circle No."],
+    _gd(intro="In this problem we check if QR 20 is enough.",
+        steps=["Step 1: pens: 7 × 3 = QR 21.", "Step 2: pencils: 6 × 1 = QR 6.", "Step 3: altogether: 21 + 6 = QR 27.", "Step 4: compare: QR 27 is more than QR 20. Circle No."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 7, "each": 3, "total": "?", "unit": "QR", "answer": 21, "label": "Step 1: pens"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [21, 6], "unit": "QR", "answer": 27, "label": "Step 3: altogether"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Cost", "value": 27}, {"label": "Jack has", "value": 20}], "diff": "?", "unit": "QR", "answer": 7, "label": "Step 4: compare"}],
-        point="Price each item, total, then compare.", say="“How much are the pens? The pencils? Together?”", student="“Jack does not have enough because QR 27 is more than QR 20.”",
-        ell="Pre-teach “enough” and “more than”. Frame: “QR 27 is more than QR 20, so Jack does not have enough.”",
+        point="Price each item, total, then compare.", say="“How much are the pens? The pencils? Together?”", student="“Jack does not have enough because QR 27 is more than QR 20.”",
+        ell="Pre-teach “enough” and “more than”. Frame: “QR 27 is more than QR 20, so Jack does not have enough.”",
         tier2="Play money or counters: 7 groups of 3 and 6 ones.",
         watch="Adding 3 + 1 and multiplying by 13."),
 ]): p["guide"] = g
@@ -228,24 +261,24 @@ for p, g in zip(L["youdo"], [
         point="★ × then −: all seats, then empty seats.",
         tell="“Find all the seats first. The question asks for empty seats, so keep going.”",
         ell="Pre-teach “rows” and “empty”. Point to an empty chair: “empty”.",
-        tier2="9 × 12 as 9 × 10 + 9 × 2. Step planner with 2 boxes.",
+        tier2="9 × 12 as 9 × 10 + 9 × 2. The 2 step lines show the plan.",
         watch="Stopping at 108 (all seats). Say: “Read the question again. All seats or empty seats?”"),
     _gd(intro="In this problem we find how much Sam pays.",
-        steps=["Step 1: apples: 6 × 2 = QR 12.", "Step 2: bananas: 5 × 1 = QR 5.", "Step 3: altogether: 12 + 5 = QR 17."],
+        steps=["Step 1: apples: 6 × 2 = QR 12.", "Step 2: bananas: 5 × 1 = QR 5.", "Step 3: altogether: 12 + 5 = QR 17."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "QR", "answer": 12, "label": "Step 1: apples"}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 5], "unit": "QR", "answer": 17, "label": "Step 3: altogether"}],
         point="★ × × then +: price each fruit, then the total.",
         tell="“Find the cost of each fruit first. Then add them. Look out: the prices are different.”",
         ell="Pre-teach “cost” and “each”. Frame: “The apples cost ___. The bananas cost ___.”",
-        tier2="Play money: 6 groups of QR 2, then 5 groups of QR 1.",
+        tier2="Play money: 6 groups of QR 2, then 5 groups of QR 1.",
         watch="6 + 5 = 11 (adding the items, not the prices)."),
     _gd(intro="In this problem we share marbles equally. We find how many each.",
-        steps=["Step 1: all marbles: 3 × 123 = 369.", "Step 2: count the people: Nijah + 8 = 9.", "Step 3: share: 369 ÷ 9 = 41 each."],
+        steps=["Step 1: all marbles: 3 × 123 = 369.", "Step 2: count the people: Noor + 8 = 9.", "Step 3: share: 369 ÷ 9 = 41 each."],
         tools=[{"k": "barmodel", "mode": "equal", "groups": 3, "each": 123, "total": "?", "unit": "marbles", "answer": 369, "label": "Step 1: 3 bags"}, {"k": "barmodel", "mode": "share", "total": 369, "groups": 9, "each": "?", "unit": "marbles", "answer": 41, "label": "Step 3: share by 9"}],
-        point="★★ × then ÷, and count the people: Nijah + 8 friends = 9.",
-        tell="“Count everyone who shares. Look out: Nijah plays too.”",
+        point="★★ × then ÷, and count the people: Noor + 8 friends = 9.",
+        tell="“Count everyone who shares. Look out: Noor plays too.”",
         ell="Pre-teach “share equally” with a gesture: dealing out cards. Frame: “There are 9 people, so I ÷ 9.”",
-        tier2="Count the people with drawings: 1 Nijah and 8 friends. Multiplication chart for ÷ 9.",
-        watch="369 ÷ 8 (forgetting Nijah).", reveals="Reads the words carefully, not only the numbers."),
+        tier2="Count the people with drawings: 1 Noor and 8 friends. Multiplication chart for ÷ 9.",
+        watch="369 ÷ 8 (forgetting Noor).", reveals="Reads the words carefully, not only the numbers."),
     _gd(intro="In this problem we find how far the car goes in 3 hours.",
         steps=["Step 1: 4 × 15 minutes = 1 hour.", "Step 2: miles in 1 hour: 13 × 4 = 52.", "Step 3: miles in 3 hours: 52 × 3 = 156."],
         tools=[{"k": "clock", "time": "12:00", "to": "12:15", "label": "15 minutes"}, {"k": "barmodel", "mode": "equal", "groups": 4, "each": 13, "total": "?", "unit": "miles", "answer": 52, "label": "Step 2: 1 hour"}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 52, "total": "?", "unit": "miles", "answer": 156, "label": "Step 3: 3 hours"}],
@@ -255,11 +288,11 @@ for p, g in zip(L["youdo"], [
         tier2="Table: 15 min 13 miles, 30 min 26, 45 min 39, 60 min 52.",
         say="“How many 15 minutes in 1 hour?”", watch="13 × 3 = 39 (using 3 as minutes).", stuck="Step 1: miles in 1 hour. Step 2: × 3."),
     _gd(intro="In this problem we find how many weeks Ron and Mo save.",
-        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: weeks: 343 ÷ 7 = 49.", "Check the question: how many weeks? 49."],
+        steps=["Step 1: altogether each week: 3 + 4 = QR 7.", "Step 2: weeks: 343 ÷ 7 = 49.", "Check the question: how many weeks? 49."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 4], "unit": "QR", "answer": 7, "label": "Step 1: each week"}, {"k": "barmodel", "mode": "group", "total": 343, "each": 7, "groups": "?", "unit": "QR", "answer": 49, "label": "Step 2: weeks"}, {"k": "multchart", "col": 7}],
         point="★★ + then ÷: savings per week, then weeks.",
         tell="“They save together, so add their savings first. Then find how many weeks.”",
-        ell="Frame: “Together they save QR 7 a week, so I ÷ 7.”",
+        ell="Frame: “Together they save QR 7 a week, so I ÷ 7.”",
         tier2="Use 7 × 50 = 350, then subtract one 7: 49.",
         watch="343 ÷ 3 or 343 ÷ 4. Say: “Is one person saving, or two?”"),
     _gd(intro="In this problem we find how many more stickers Book B holds.",
@@ -270,7 +303,7 @@ for p, g in zip(L["youdo"], [
         ell="Pre-teach “columns”, “rows”, “pages”. Draw a small grid to show rows and columns.",
         watch="Comparing pages only.", tier2="Calculator allowed. Skip if overloaded."),
     _gd(intro="In this problem we find which packs of water are cheaper.",
-        steps=["Step 1: packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs.", "Step 2: cost: 45 × QR 4 = QR 180.", "Step 3: packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs.", "Step 4: cost: 30 × QR 5 = QR 150.", "Step 5: compare: QR 180 − QR 150 = QR 30. Packs of 9 are cheaper."],
+        steps=["Step 1: packs of 6: 268 ÷ 6 = 44 r 4, so 45 packs.", "Step 2: cost: 45 × QR 4 = QR 180.", "Step 3: packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs.", "Step 4: cost: 30 × QR 5 = QR 150.", "Step 5: compare: QR 180 − QR 150 = QR 30. Packs of 9 are cheaper."],
         tools=[{"k": "barmodel", "mode": "group", "total": 268, "each": 6, "groups": "?", "unit": "bottles", "answer": "44 r 4", "label": "Step 1: packs of 6"}, {"k": "barmodel", "mode": "group", "total": 268, "each": 9, "groups": "?", "unit": "bottles", "answer": "29 r 7", "label": "Step 3: packs of 9"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Packs of 6", "value": 180}, {"label": "Packs of 9", "value": 150}], "diff": "?", "unit": "QR", "answer": 30, "label": "Step 5: compare"}],
         point="★★★ Interpret remainders: 44 r 4 means 45 packs (every child needs a bottle).",
         tell="“Every child needs a bottle. Look out: a remainder means you need one more pack.”",
@@ -283,7 +316,7 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "barmodel", "mode": "equal", "groups": 16, "each": 12, "total": "?", "unit": "sweets", "answer": 192, "label": "Step 1: 16 bags"}, {"k": "barmodel", "mode": "partwhole", "whole": 192, "parts": [9, "?"], "unit": "sweets", "answer": 183, "label": "Step 2: left"}],
         point="× then −: 192 − 9 = 183.",
         ell="Remind once: circle the unit word (“sweets”).",
-        tier2="Step planner with 2 boxes. Allow 12 × 16 as 12 × 10 + 12 × 6.",
+        tier2="Write “Step 1” and “Step 2” on the grid. Allow 12 × 16 as 12 × 10 + 12 × 6.",
         watch="84 (taking 9 bags as in We Do). Note who does not reread the unit.",
         reveals="Plans × then − in order. Students who write 84 have read “9 bags”: check the unit."),
     _gd(intro="In this problem we find how many full boxes.",
@@ -302,7 +335,7 @@ L["warm4"] = [
     dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
     dict(q=f'Circle the prime number.{choices([21, 23, 27])}', a="23", slide="Circle the prime number: 21, 23, 27.", strand="Prime numbers", when="last week", calc=False),
     dict(q='<p class="big">0.3 × 4 =</p>', a="1.2", slide="0.3 × 4 = ___", strand="Decimals", when="last month", calc=True),
-    dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">34° + {BOX}° = 90°</p>', a="56°",
-         slide="Find the missing angle. 34° + ___° = 90°", strand="Angles", when="last term", calc=False),
+    dict(q=f'Find the missing angle.<div class="vis">{svg.right_angle_split(34)}</div><p class="frame">{BOX}°</p>', a="56° (90° − 34°)",
+         slide="Find the missing angle. The right angle is 90°. One part is 34°.", strand="Angles", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will solve word problems in steps. We will check that we answer the question."

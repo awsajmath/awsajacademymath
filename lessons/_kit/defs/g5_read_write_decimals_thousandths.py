@@ -3,7 +3,7 @@ Custom CCSS lesson (5.NBT.A.3.A), batch 5. No White Rose step. Sources: the CCSS
 thousandths using base-ten numerals, number names and expanded form, e.g. 347.392 = 3 × 100 + 4 × 10 + 7 × 1 +
 3 × (1/10) + 9 × (1/100) + 2 × (1/1000)) and its EE M.EE.5.NBT.3.a (compare whole numbers up to 100 with symbols) for
 the Tier 2 notes. Pictures: place value charts (ones to thousandths), our own."""
-from lessons import BOX, choices, _gd
+from lessons import BOX, choices, _gd, lines
 from defs._cc_b5 import (pv, rect_sides, frame, vis, finish, warm_guide, N, guide, learn_guide)
 from defs._cc_b2 import frac_rect
 
@@ -41,35 +41,38 @@ L = dict(
     ),
     ido=[
         dict(prompt="Write 0.456 in word form and in expanded form.", svg=pv(C4, ["0", "4", "5", "6"]),
-             work=frame(f'{BOX} thousandths') + frame(f'0.456 = {BOX} + {BOX} + {BOX}'), a="456 thousandths · 0.4 + 0.05 + 0.006"),
+             work=frame(f'{BOX} thousandths') + frame(f'0.456 = {BOX}') + frame(f'+ {BOX} + {BOX}'),
+             a="456 thousandths (four hundred fifty-six thousandths) · 0.4 + 0.05 + 0.006"),
         dict(prompt="Write 3.27 in word form and in expanded form.", svg=pv(["O", "t", "h"], ["3", "2", "7"]),
-             work=frame(f'3 and {BOX} hundredths') + frame(f'3.27 = 3 + {BOX} + {BOX}'), a="3 and 27 hundredths · 3 + 0.2 + 0.07"),
+             work=frame(f'3 and {BOX} hundredths') + frame(f'3.27 = 3 + {BOX} + {BOX}'), a="3 and 27 hundredths (three and twenty-seven hundredths) · 3 + 0.2 + 0.07"),
         dict(prompt="Write the number.", svg=pv(C4, [None, None, None, None]),
              work=f'<p class="big">5 + 0.3 + 0.008 = {BOX}</p>', a="5.308 (0 in the hundredths place)"),
     ],
     wedo=[
-        dict(prompt="Write 0.384 in word form.", svg=pv(C4, ["0", "3", "8", "4"]), work=frame(f'{BOX} thousandths'), a="384 thousandths"),
-        dict(prompt="Write 4.62 in expanded form.", svg=pv(["O", "t", "h"], ["4", "6", "2"]), work=frame(f'4.62 = 4 + {BOX} + {BOX}'), a="4 + 0.6 + 0.02"),
+        dict(prompt="Write 0.384 in word form.", svg=pv(C4, ["0", "3", "8", "4"]), work=frame(f'{BOX} thousandths'), a="384 thousandths (three hundred eighty-four thousandths)"),
+        dict(prompt="Write 4.62 in expanded form.", svg=pv(["O", "t", "h"], ["4", "6", "2"]), work=frame(f'4.62 = {BOX}') + frame(f'+ {BOX} + {BOX}'), a="4 + 0.6 + 0.02"),
         dict(prompt="Write the number: two and fifteen hundredths.", svg=pv(["O", "t", "h"], [None, None, None]), work=frame(BOX), a="2.15"),
         dict(prompt="Write the number.", svg=pv(C4, [None, None, None, None]), work=f'<p class="big">6 + 0.04 + 0.009 = {BOX}</p>',
              a="6.049 (0 in the tenths place)"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the word form of 0.7.", svg=pv(["O", "t"], ["0", "7"]), work=choices(["7 tenths", "7 hundredths"]), a="7 tenths"),
-        dict(stars=1, prompt="Write 0.25 in expanded form.", svg=pv(["O", "t", "h"], ["0", "2", "5"]), work=frame(f'0.25 = {BOX} + {BOX}'), a="0.2 + 0.05"),
+        dict(stars=1, prompt="Write 0.25 in expanded form.", svg=pv(["O", "t", "h"], ["0", "2", "5"]), work=frame(f'0.25 = {BOX}') + frame(f'+ {BOX}'), a="0.2 + 0.05"),
         dict(stars=1, prompt="Write the number.", work=f'<p class="big">3 + 0.4 + 0.06 = {BOX}</p>', a="3.46", calc=False),
-        dict(stars=2, prompt="Write 0.637 in word form.", svg=pv(C4, ["0", "6", "3", "7"]), work=frame(f'{BOX} thousandths'), a="637 thousandths"),
-        dict(stars=2, prompt="Write 8.502 in expanded form.", svg=pv(C4, ["8", "5", "0", "2"]), work=frame(f'8.502 = 8 + {BOX} + {BOX}'), a="8 + 0.5 + 0.002"),
+        dict(stars=2, prompt="Write 0.637 in word form.", svg=pv(C4, ["0", "6", "3", "7"]), work=frame(f'{BOX} thousandths'), a="637 thousandths (six hundred thirty-seven thousandths)"),
+        dict(stars=2, prompt="Write 8.502 in expanded form.", svg=pv(C4, ["8", "5", "0", "2"]), work=frame(f'8.502 = {BOX}') + frame(f'+ {BOX} + {BOX}'), a="8 + 0.5 + 0.002"),
         dict(stars=2, prompt="Write the number: nine and forty-two thousandths.", svg=pv(C4, [None, None, None, None]), work=frame(BOX), a="9.042"),
-        dict(stars=3, prompt="Complete the expanded form of 1.408.",
-             work=frame('1.408 = 1 × 1 + 4 × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000'), a="0 and 8"),
+        dict(stars=3, prompt="1. Complete the expanded form of 6.215. 2. Write 6.215 in words.", svg=pv(C4, ["6", "2", "1", "5"]),
+             work=frame(f'6.215 = 6 × 1 + {BOX} × 1/10') + frame(f'+ {BOX} × 1/100 + {BOX} × 1/1000') + lines(1),
+             a="2, 1, 5 · six and two hundred fifteen thousandths"),
         dict(stars=3, prompt="Ali writes five and six hundredths as 5.6. 1. Circle. 2. Write the number.", svg=pv(["O", "t", "h"], [None, None, None]),
              work=choices(["Ali is right.", "Ali is wrong."]) + frame(BOX), a="Ali is wrong. 5.06 (5.6 is five and six tenths)."),
     ],
     exit=[
-        dict(wide=True, prompt="Write 2.375 in word form and in expanded form.", svg=pv(C4, ["2", "3", "7", "5"]),
-             work=frame(f'2 and {BOX} thousandths') + frame(f'2.375 = 2 + {BOX} + {BOX} + {BOX}'), a="2 and 375 thousandths · 2 + 0.3 + 0.07 + 0.005"),
-        dict(wide=True, prompt="Write the number: four and nine hundredths.", svg=pv(["O", "t", "h"], [None, None, None]), work=frame(BOX), a="4.09"),
+        dict(wide=True, prompt="Complete the expanded form of 2.375.",
+             work=frame(f'2.375 = 2 × 1 + {BOX} × 1/10') + frame(f'+ {BOX} × 1/100 + {BOX} × 1/1000'),
+             a="3, 7, 5 (2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000)"),
+        dict(wide=True, prompt="Write 4.09 in words.", work=lines(1), a="four and nine hundredths"),
     ],
 )
 
@@ -93,8 +96,8 @@ L["guide"] = guide(
     wedo_watch=["<b>2.015 for two and fifteen hundredths:</b> “Hundredths is 2 places after the point.”"],
     stuck="Give the chart with the columns already labeled; students place one digit per column.",
     indep="Check every student's first ★ problem within 2 minutes. Charts on the tables.",
-    skip="Protect: word form with the last place name and decimal expanded form. Leave the × (1/10) form (★★★) for later.",
-    exits=["2 and 375 thousandths, 2 + 0.3 + 0.07 + 0.005. Shows: both forms.", "4.09. Shows: a 0 in the tenths place."],
+    skip="Protect: word form with the last place name and decimal expanded form. The × 1/10 form and the full words (★★★) are on the test: teach them on the exit if ★★★ is skipped.",
+    exits=["2 × 1 + 3 × 1/10 + 7 × 1/100 + 5 × 1/1000. Shows: the test's expanded form.", "four and nine hundredths. Shows: word form with a 0 in the tenths place."],
     show="“Write 7.204 in words.” (7 and 204 thousandths.) “Which place has a 0?”",
     stems="“___ and ___ thousandths.” “___ = ___ + ___ + ___.”",
     support="A place value chart from ones to thousandths and digit cards.",
@@ -122,7 +125,7 @@ finish(L, {
     ],
     "ido": [
         N("We write 0.456 in word form and expanded form.", "The last place is thousandths, so it is 456 thousandths.",
-          ["Read the last place: thousandths.", "Say: 456 thousandths.", "Write each value: 0.4, 0.05, 0.006."],
+          ["Read the last place: thousandths.", "Say: 456 thousandths.", "In words: four hundred fifty-six thousandths.", "Write each value: 0.4, 0.05, 0.006."],
           "Frame: “___ thousandths.” Point to each column.", "Cover all but one column at a time.",
           "Writing 0.4 + 0.5 + 0.6. Response: “Read the place of each digit.”", tools=[PV("0.456")],
           say="“What is the last place?”", student="“0.456 is 456 thousandths.”"),
@@ -168,18 +171,23 @@ finish(L, {
         N("We write nine and forty-two thousandths.", "★★ 42 thousandths is 0 tenths, 4 hundredths, 2 thousandths.", ["Write 9 and the point.", "42 thousandths: 3 places.", "Write 9.042."],
           "Underline “and” and “thousandths”.", "Give the chart with 4 columns.", "Writing 9.42. Response: “Thousandths needs 3 places.”",
           tell="“Thousandths: 3 places after the point. Look out for a 0.”", tools=[PV("9.042")]),
-        N("We complete the expanded form with fractions.", "★★★ Each place is 1/10 of the place to its left: 0 hundredths, 8 thousandths.", ["Read 1.408 in the chart.", "Hundredths: 0.", "Thousandths: 8."],
-          "Read 1/100 as “one hundredth”.", "Show 1.408 in a chart next to the problem.", "Writing 8 in the hundredths box. Response: “Which place is the 8 in?”",
-          tell="“Match each digit to its place.”", tools=[PV("1.408")]),
+        N("We write 6.215 in expanded form with fractions, then in words.", "★★★ Each digit times its place value: 2 tenths is 2 × 1/10, because 1 tenth is 1/10 of 1 whole. The words name the last place: thousandths.",
+          ["Read 6.215 in the chart.", "Tenths: 2 × 1/10. Hundredths: 1 × 1/100.", "Thousandths: 5 × 1/1000.", "Write: six and two hundred fifteen thousandths."],
+          "Read 1/100 as “one hundredth”. Frame: “___ and ___ thousandths.” Give a word card for numbers to 999.", "Show 6.215 in the chart. Point to one column at a time.",
+          "Writing 215 in one box, or “six point two one five”. Response: “One digit for each place. Say and at the point.”",
+          tell="“Match each digit to its place. Then say it aloud before you write it.”", tools=[PV("6.215")]),
         N("We check Ali's number.", "★★★ 6 hundredths goes in the hundredths place, so tenths need a 0: 5.06.", ["Six hundredths is 0.06.", "Circle “Ali is wrong.”", "Write 5.06."],
           "Frame: “Ali is wrong because 5.6 is five and six tenths.”", "Forced choice: “Is 6 hundredths 0.6 or 0.06?”",
           "Agreeing with Ali. Response: “Read 5.6 aloud. What is the last place?”", tell="“Check the last place name.”", tools=[PV("5.06", ["O", "t", "h"])]),
     ],
     "exit": [
-        N("We write 2.375 in word form and expanded form.", "The words and the sum both show each digit's place value.", ["Write 375.", "Write 0.3, 0.07, 0.005."],
-          "Remind once: say “and” at the point.", "Allow the chart.", "Writing 0.3 + 0.7 + 0.5. Note who ignores the places.",
-          reveals="Reads and writes decimals to thousandths."),
-        N("We write four and nine hundredths.", "A 0 in the tenths place.", ["Write 4 and the point.", "9 hundredths: 4.09."],
-          "Read the words aloud once.", "Allow the chart.", "Writing 4.9. Note who forgets the 0.", reveals="Uses 0 as a place holder."),
+        N("We write 2.375 in expanded form with fractions.", "Each digit times its place value: 3 × 1/10, 7 × 1/100, 5 × 1/1000, because each place is 1/10 of the place to its left.",
+          ["Tenths: 3.", "Hundredths: 7.", "Thousandths: 5."],
+          "Read 1/10 as “one tenth”.", "Allow the chart.", "Writing 375 in one box. Note who ignores the places.",
+          reveals="Writes a decimal to thousandths in expanded form with unit fractions."),
+        N("We write 4.09 in words.", "The 0 holds the tenths place, so the last place is hundredths: four and nine hundredths.",
+          ["Read 4. Say “and” at the point.", "The last place is hundredths.", "Write: four and nine hundredths."],
+          "Read the number aloud once.", "Allow the chart and a word card.", "Writing “four and nine tenths”. Note who forgets the last place.",
+          reveals="Reads a 0 as a place holder and names the last place."),
     ],
 })

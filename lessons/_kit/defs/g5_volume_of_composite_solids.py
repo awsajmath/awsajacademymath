@@ -51,7 +51,7 @@ L = dict(
     student_intro="In this lesson we will find the volume of a solid made of 2 rectangular prisms. We will split it, find each volume, then add.",
     warm4=[
         dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'<p class="big">¾ of 20 = {SBOX}</p>', a="15", slide="¾ of 20 = ___", strand="Fractions", when="last month", calc=True),
+        dict(q=f'Find ¾ of 20.{frame(BOX)}', a="15", slide="Find ¾ of 20.", strand="Fractions", when="last month", calc=False),
         dict(q=f'<p class="big">2.5 × 4 = {SBOX}</p>', a="10", slide="2.5 × 4 = ___", strand="Decimals", when="last month", calc=True),
         dict(q=f'<p class="big">2 + 3 × (8 − 4) = {SBOX}</p>', a="14", slide="2 + 3 × (8 − 4) = ___", strand="Order of operations",
              when="last term", calc=True),
