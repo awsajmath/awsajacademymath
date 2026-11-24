@@ -164,3 +164,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Tools that show "Coming soon" and are used by lessons get built (pattern blocks/tangram, ruler, unit measure, pattern maker, dice, fingers, bar model, dots).
 - CCSS batch 4 (for Tim): G4 line plots label in one denominator (2/8 not 1/4) for easy subtraction; G3 line plot reduces (1 1/2).
 - Navigation (Tim, 24 Nov): READY opens a popup (Presentation / Student sheet / Extra Practice); READY entries first in the paperclip; prominent Print button in the player (Student sheet or Extra Practice); a Contents menu to jump to any section/problem in the slides or the PDF.
+- Print teacher wording (Tim, 24 Nov): Print menu also offers Teacher wording for the Lesson, the Extra Practice, or both (for small groups), as a clean A4 document.

@@ -78,8 +78,8 @@ L = dict(
     prereq=[
         dict(q=f'Write the fraction at the X.<div class="vis">{fplot(0, 1, 4, [TQ], rows=1, label_all=False, what="Length", unit="inches")}</div>'
                f'<p class="frame">{BOX} inch</p>', a="¾ inch", slide="Write the fraction at the X. The line goes from 0 to 1 in quarters."),
-        dict(q=f'Add.<div class="vis">{vstack(eq_row(["¼ + ¼ + ¼"], fs=34), eq_row(["=", None], bw=70, bh=56, fs=34), gap=6)}</div>', a="¾", slide="¼ + ¼ + ¼ = ___"),
-        dict(q=f'Complete.<div class="vis">{vstack(eq_row(["½ ="], fs=34), eq_row([None, "eighths"], bw=70, bh=56, fs=30), gap=6)}</div>', a="4 (4/8)", slide="½ = ___ eighths"),
+        dict(q=f'Add.<div class="vis">{vstack(eq_row(["¼ + ¼ + ¼"], fs=34), eq_row(["=", None], bw=86, bh=56, fs=34), gap=6)}</div>', a="¾", slide="¼ + ¼ + ¼ = ___"),
+        dict(q=f'Complete.<div class="vis">{vstack(eq_row(["½ ="], fs=34), eq_row([None, "eighths"], bw=86, bh=56, fs=30), gap=6)}</div>', a="4 (4/8)", slide="½ = ___ eighths"),
     ],
     intro=dict(
         vocab=[("line plot", "a number line with an X for each piece of data"), ("data", "the numbers we collect"),

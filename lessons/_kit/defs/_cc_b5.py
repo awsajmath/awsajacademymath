@@ -244,7 +244,7 @@ def area_rect(a, b, shade=True, cell=None, W=240, H=240, label=True, units=1, sh
         s += _flab(x0 - fs * 0.85, y0 + H - float(b) * uy / 2 + 2, b, BLUE, fs)
     if sq_lab:
         s += T(x0 + W - 8, y0 + 24, "1 unit²" if units == 1 else "", 16, "700", "#555", "end")
-    return WR(svg._svg(x0 + W + 8, y0 + H + fs * 2.2, s))
+    return svg._svg(x0 + W + 8, y0 + H + fs * 2.2, s)
 
 
 def _flab(x, y, v, fill=INK, fs=22):

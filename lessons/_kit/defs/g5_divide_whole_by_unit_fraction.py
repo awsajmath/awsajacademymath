@@ -60,7 +60,7 @@ L = dict(
              a="15 pieces (3 ÷ 1/5 = 15)"),
         dict(stars=3, prompt="Lina has 4 liters of juice. Each cup holds 1/6 liter. Find the number of cups.", work=frame(f'{BOX} cups'),
              a="24 cups (4 ÷ 1/6 = 24)"),
-        dict(stars=3, prompt="1. Complete. 2. Circle the greater answer.", work=frame(f'5 ÷ 1/2 = {BOX}&nbsp;&nbsp;5 ÷ 1/3 = {BOX}') + choices(["5 ÷ 1/2", "5 ÷ 1/3"]),
+        dict(stars=3, prompt="1. Complete. 2. Circle the greater answer.", work=frame(f'5 ÷ 1/2 = {BOX}') + frame(f'5 ÷ 1/3 = {BOX}') + choices(["5 ÷ 1/2", "5 ÷ 1/3"]),
              a="5 ÷ 1/3 (15 is greater than 10: thirds are smaller, so more fit)"),
     ],
     exit=[

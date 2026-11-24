@@ -455,7 +455,7 @@ def vstack(*pics, gap=10, align="center"):
     return WR(out) if any('data-write' in p[:150] for p in pics) else out
 
 
-def eq_row(parts, bw=66, bh=50, fs=26):
+def eq_row(parts, bw=80, bh=50, fs=26):
     """a write-in number sentence: parts are strings (written) or None (an empty white box). e.g.
     ["A", None, "+ B", None, "=", None, "cm³"]."""
     x, body = 4, ""
@@ -486,7 +486,7 @@ def hstack(*pics, gap=16):
     return WR(out) if any('data-write' in p[:150] for p in pics) else out
 
 
-def sum_col(unit="cm³", bw=66, bh=50, fs=26):
+def sum_col(unit="cm³", bw=80, bh=50, fs=26):
     """the write-in steps in a column: A [ ], B [ ], Total [ ] unit."""
     rows = [("A", ""), ("B", ""), ("Total", unit)]
     lw = 78
@@ -506,16 +506,16 @@ def with_sum(pic, unit="cm³", gap=26):
     return hstack(pic, sum_col(unit), gap=gap)
 
 
-def sum_grid(unit="cm³", bw=66, bh=50, fs=26):
+def sum_grid(unit="cm³", bw=80, bh=50, fs=26):
     """the write-in steps in 2 rows: A [ ]  B [ ] / Total [ ] unit."""
     body = ""
     def cell(x, y, t):
         return (f'<text x="{x - 8}" y="{y + bh/2 + fs*0.36:.1f}" {F} font-size="{fs}" text-anchor="end">{t}</text>'
                 f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="4" fill="#fff" stroke="{INK}" stroke-width="2"/>')
-    body += cell(40, 4, "A") + cell(160, 4, "B")
+    body += cell(40, 4, "A") + cell(170, 4, "B")
     y2 = bh + 20
     body += cell(110, y2, "Total") + f'<text x="{110 + bw + 8}" y="{y2 + bh/2 + fs*0.36:.1f}" {F} font-size="{fs}">{unit}</text>'
-    W = max(160 + bw + 4, 110 + bw + 8 + len(unit) * fs * 0.62 + 6)
+    W = max(170 + bw + 4, 110 + bw + 8 + len(unit) * fs * 0.62 + 6)
     return WR(svg._svg(round(W), y2 + bh + 4, body))
 
 
