@@ -1,0 +1,243 @@
+"""G1 · Recognise 2D and 3D shapes (W15).
+Sources: WRM Y2 Autumn Block 3 Step 1 teaching slides, worksheet, answers, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Slides → I Do / We Do (flat or solid, hexagons that look different,
+sort into 2D and 3D, odd one out, name the 3D shape, Tiny's 5-sided shape, count each kind), worksheet → You Do (circle
+the 2D / 3D shapes, match shapes to names, odd one out, count the shapes), Guide D exit ticket → Exit (a square and a
+cube are not both squares; sort triangle, cylinder, circle, cube). Shapes are drawn by defs/_b011 (2D flat, 3D shaded
+solids with hidden edges dashed). No counting of faces, edges or vertices: those are later steps."""
+import svg
+from lessons import BOX, SBOX, yes_no, choices, coins_svg
+from defs._cc_b1 import big, vis
+from defs._cc_b5 import guide, P, finish5, warm_note
+from defs._wk14g1 import frame, S3, AR, learn5, mh
+from defs._g1_shapes import BOW, C_HEX
+from defs.g1_count_sides_on_2d_shapes import ARROW
+from defs._g1_shapes import _w as W
+from defs._b011 import shp, lettered, grid4, tbl2, match, scatter, rows
+
+S2 = lambda *n, **kw: dict({"k": "shapes2d", "shapes": list(n)}, **kw)
+GAP = '<span style="display:inline-block;min-width:28mm;border-bottom:1.5px solid #222"></span>'
+LET = lambda n: choices([chr(65 + i) for i in range(n)])
+TURNED = [(1, 0), (2, 1), (1, 2), (0, 1)]   # a square turned on its vertex
+SORT = frame(f'2D: {GAP} &nbsp; 3D: {GAP}')
+
+L = dict(
+    id="G1_Recognise_2D_and_3D_shapes", warm_h=30, check_h=46,
+    tools=["shapes2d", "shapes3d", "timer"],
+    grade="Grade 1",
+    title="Recognize 2D and 3D shapes",
+    slug="g1-recognise-2d-and-3d-shapes",  # keep the pacing-title URL; title in US spelling
+    ican="I can tell if a shape is 2D or 3D, and name it.",
+    ccss="1.G.A.1",
+    wrm="WRM Year 2 · Autumn Block 3 · Step 1",
+    student_intro="In this lesson we will sort shapes into 2D and 3D. A 2D shape is flat. A 3D shape is solid. We will name each shape.",
+    warm4=[
+        dict(q='<p class="big">7 + 8 =</p>', a="15", slide="7 + 8 = ___", strand="Add facts", when="fluency", calc=True),
+        dict(q=f'Count in 2s.{big("46, 48, {B}")}', a="50", slide="Count in 2s: 46, 48, ___", strand="Counting", when="last term"),
+        dict(q=f'How many dirhams?{vis(coins_svg([[10, 5, 1]], grade="Grade 1"))}{big("{B} dirhams")}', a="16 dirhams",
+             slide="How many dirhams? 10 dh, 5 dh and 1 dh.", strand="Money", when="last term"),
+        dict(q='<p class="big">34 + 25 =</p>', a="59", slide="34 + 25 = ___", strand="Add 2-digit numbers", when="last month", calc=True),
+    ],
+    prereq=[
+        dict(q=f'Name this shape.{vis(shp("square", "red", 100))}{choices(["square", "circle"])}', a="square",
+             slide="Name this shape: square or circle?"),
+        dict(q=f'Name this shape.{vis(shp("cylinder", "blue", 110))}{choices(["cylinder", "cube"])}', a="cylinder",
+             slide="Name this shape: cylinder or cube?"),
+        dict(q=f'Count the sides.{vis(shp("pentagon", "orange", 100))}<p class="frame">{BOX} sides</p>', a="5",
+             slide="How many sides does this shape have?"),
+    ],
+    intro=dict(
+        vocab=[("2D shape", "flat, like paper"), ("3D shape", "solid: you can hold it"), ("sort", "put shapes into groups")],
+        svg=svg.side_by_side(shp("square", "green", 120), shp("cube", "green", 130), gap=70),
+        rule="Flat shapes are 2D. Solid shapes are 3D. A cube is not a square: a cube is solid.",
+        stem="A ___ is a 2D shape. A ___ is a 3D shape.",
+    ),
+    ido=[
+        dict(prompt="Which shape is 3D? Circle it.", svg=W(lettered([("square", "green"), ("cube", "green")], size=150, gap=50)), a="B. The cube is solid, so it is 3D. The square is flat, so it is 2D."),
+        dict(prompt="Which shapes are hexagons? Circle them.", svg=grid4([("hexagon", "blue"), (BOW, "blue"), ("pentagon", "blue"), (C_HEX, "blue")], size=96),
+             work=LET(4), a="A, B and D: they each have 6 sides. C has 5 sides."),
+        dict(wide=True, prompt="Sort the shapes. Write the letters in the table.",
+             svg=rows(lettered([("triangle", "orange"), ("pyramid", "pink"), ("cylinder", "purple"), ("cube", "yellow"), ("circle", "yellow"), ("square", "blue")], size=84, gap=26), tbl2(w=290, h=110), gap=24),
+             a="2D: A, E, F (triangle, circle, square). 3D: B, C, D (pyramid, cylinder, cube)."),
+    ],
+    wedo=[
+        dict(prompt="Which shape is the odd one out?", svg=grid4([("cube", "yellow"), ("cuboid", "orange"), ("triangle", "pink"), ("pyramid", "pink")], size=96),
+             work=LET(4), a="C. The triangle is the only 2D shape."),
+        dict(prompt="Name this 3D shape.", svg=shp("prism", "green", 120),
+             work=choices(["triangular prism", "pyramid", "cuboid"]), a="triangular prism"),
+        dict(prompt="Tiny's shape is 2D. It has 5 sides. Which is Tiny's shape?",
+             svg=lettered([("hexagon", "teal"), ("pentagon", "teal"), ("pyramid", "teal")], size=96, gap=30),
+             work=LET(3), a="B (the pentagon). C is 3D. A has 6 sides."),
+        dict(wide=True, prompt="Count the 2D shapes. Count the 3D shapes.",
+             svg=lettered([("circle", "red"), ("sphere", "red"), ("rectangle", "blue"), ("cuboid", "blue"), ("triangle", "green"), ("cone", "green"), ("square", "yellow")], size=72, gap=18),
+             work=frame(f'{BOX} 2D shapes &nbsp; {BOX} 3D shapes'), a="4 2D shapes (A, C, E, G). 3 3D shapes (B, D, F)."),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Circle the 2D shapes.",
+             svg=W(lettered([("pyramid", "pink"), ("triangle", "blue"), ("cube", "yellow"), ("cylinder", "purple"), ("square", "red")], size=92, gap=26)), a="B and E (the triangle and the square)"),
+        dict(stars=1, wide=True, prompt="Circle the 3D shapes.",
+             svg=W(lettered([("cone", "green"), ("rectangle", "purple"), ("cuboid", "blue"), ("square", "pink"), ("sphere", "red")], size=92, gap=26)), a="A, C and E (the cone, the cuboid and the sphere)"),
+        dict(stars=1, wide=True, prompt="Match the shape to its name.",
+             svg=mh(match([("circle", "pink"), ("hexagon", "red"), ("triangle", "purple"), ("pentagon", "orange")], ["triangle", "pentagon", "circle", "hexagon"], size=96), 58),
+             a="circle to circle, hexagon to hexagon, triangle to triangle, pentagon to pentagon"),
+        dict(stars=2, wide=True, prompt="Match the shape to its name.",
+             svg=mh(match([("cylinder", "purple"), ("prism", "green"), ("sphere", "red"), ("pyramid", "pink")], ["sphere", "pyramid", "cylinder", "triangular prism"], size=96), 58),
+             a="cylinder to cylinder, triangular prism to triangular prism, sphere to sphere, pyramid to pyramid"),
+        dict(stars=2, prompt="Which shape is the odd one out?", svg=grid4([("rectangle", "yellow"), (TURNED, "yellow"), ("cube", "yellow"), ("square", "red")], size=90),
+             work=LET(4), a="C. The cube is 3D. The others are 2D."),
+        dict(stars=2, prompt="Which shape is the odd one out?", svg=grid4([("triangle", "orange"), ([(0, 0), (2.2, 1.1), (0, 2.2)], "green"), (ARROW, "orange"), ([(0, 2), (2.4, 2), (2.4, 0)], "orange")], size=90),
+             work=LET(4), a="C. It has 4 sides. The others are triangles: 3 sides."),
+        dict(stars=3, wide=True, prompt="Count each shape. Write the totals.",
+             svg=scatter([("triangle", "orange", 0, 0), ("circle", "pink", 1.2, 0.1), ("square", "green", 2.4, 0), ("triangle", "orange", 3.6, 0.2),
+                          ("circle", "pink", 4.8, 0), ("triangle", "orange", 6, 0.1),
+                          ("square", "green", 0.5, 1.2), ("triangle", "orange", 1.7, 1.3), ("circle", "pink", 2.9, 1.2), ("triangle", "orange", 4.1, 1.3),
+                          ("square", "green", 5.3, 1.2), ("circle", "pink", 0, 2.4), ("triangle", "orange", 1.2, 2.4)], size=60),
+             work=frame(f'triangle {BOX} &nbsp; circle {BOX} &nbsp; square {BOX}'), a="triangle 6, circle 4, square 3"),
+        dict(stars=3, prompt="Tiny's shape is 3D. It has a curved surface and 1 flat face. Which is Tiny's shape?",
+             svg=grid4([("sphere", "blue"), ("cylinder", "blue"), ("cone", "blue"), ("circle", "blue")], size=96),
+             work=LET(4), a="C (the cone). A has no flat face. B has 2 flat faces. D is 2D."),
+    ],
+    exit=[
+        dict(wide=True, prompt="True or false? These shapes are both squares.", svg=svg.side_by_side(shp("square", "green", 80), shp("cube", "green", 86), gap=60),
+             work=choices(["True", "False"]), a="False. A square is a 2D shape. A cube is a 3D shape."),
+        dict(wide=True, prompt="Write each name next to 2D or 3D: triangle, cylinder, circle, cube.",
+             work=SORT, a="2D: triangle, circle. 3D: cylinder, cube."),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 3 · Step 1 · Recognise 2-D and 3-D shapes"
+L["guide_url"] = "https://drive.google.com/file/d/10w7fOhOPIjWBdchP2JX_6IOh59WPJEu0/view"
+L["guide"] = guide(
+    one="2D shapes are flat and 3D shapes are solid. We decide flat or solid first, then name the shape: “A ___ is a 2D shape.” “A ___ is a 3D shape.”",
+    dnm="flat is 2D, solid is 3D. A cube has square faces, but a cube is not a square. Turning a shape does not change its name.",
+    model="A two-column sort: 2D shapes | 3D shapes. Real flat tiles and real solids in the hand.",
+    avoid="Counting sides, faces, edges or vertices (later steps). Calling a cube a square. Only showing shapes the usual way up.",
+    strands=["add facts", "counting in 2s", "money", "add 2-digit numbers"],
+    checks=["Name a square.", "Name a cylinder.", "A pentagon has 5 sides."],
+    gate="if students cannot name the shapes from last year (circle, square, triangle, cube, sphere, cylinder), stay there. Run the TA pre-teach: pick up each shape and name it before the slides turn them.",
+    vocab=[("2D shape", "flat, like paper"), ("3D shape", "solid: you can hold it"), ("sort", "put shapes into groups")],
+    words=["“Is this shape flat or solid?”", "“Which shapes are 2D? Which are 3D? How do you know?”",
+           "“Name this shape.”", "“It is turned around. Is it still the same shape?”"],
+    routine="See it, touch it (flat or solid?), say it, sort it.",
+    route=["Decide first: flat (2D) or solid (3D)?", "Name it: “A ___ is a 2D shape.”", "Show a turned shape: still the same name.",
+           "Sort a mixed set into 2 columns."],
+    ido_watch=["<b>Calls a cube a square:</b> “Can you hold it? Then it is solid: a cube.”"],
+    talk="A holds up a shape. B says “flat or solid”, then the name and the stem. Swap.",
+    wedo_watch=["<b>Picks the odd one out by color:</b> “Which is the only flat one?”",
+                "<b>Mixes up 2D and 3D:</b> “Feel the tile and the block. Flat is 2D. Solid is 3D.”"],
+    stuck="Use a feely bag: reach in, decide flat or solid by touch, then name it.",
+    indep="Check every student's first ★ problem within 2 minutes. Tiles and solids on every table.",
+    skip="Protect: flat or solid, name, sort. Leave the triangles odd one out, the count and Tiny's cone until naming and sorting are secure.",
+    exits=["False: a square is 2D, a cube is 3D. Shows: a solid is not its face.", "2D: triangle, circle. 3D: cylinder, cube. Shows: sorts by flat or solid."],
+    show="Hold up one flat shape and one solid. “Which is 2D? Which is 3D? How do you know?”",
+    stems="“A ___ is a 2D shape. It is flat.” “A ___ is a 3D shape. It is solid.” “This shape is a ___ because ...”",
+    support="2D shape tiles, 3D solids, 2 hoops for sorting, a feely bag, the 2D and 3D shapes tools.",
+)
+L["warm_guide"] = warm_note(["add facts", "counting in 2s", "money", "add 2-digit numbers"],
+                            "Read every box aloud. Allow cubes for box 1, a 100 square for box 2, real coins for box 3 and grid paper for box 4.")
+L["learn_guide"] = learn5(
+    ["2D shape", "3D shape", "sort"], "Flat shapes are 2D. Solid shapes are 3D. Decide flat or solid first, then name it.",
+    say="“Is it flat or solid? Can you hold it?”", student="“A square is a 2D shape. A cube is a 3D shape.”",
+    tier2="Give a square tile and a cube. Students lay the tile flat and hold up the cube.",
+    watch="Calling the cube a square. Response: “Can you hold it? It is solid: a cube.”")
+
+finish5(L, {
+    "prereq": [
+        P("In this problem we name a square.", "A square has 4 sides the same.", ["Look at the sides.", "4 sides, all the same.", "Circle square."],
+          "“What is this shape called?”", "“It is a square.”", "Say both names. Students repeat. " + AR("square", "circle"),
+          "Give a square tile to trace.", "Circling circle. Response: “Does a circle have straight sides?”",
+          [S2("square", "circle")], stuck="Gate: if names are shaky, run the TA pre-teach first."),
+        P("In this problem we name a cylinder.", "A cylinder has 2 circle faces and a curved surface.", ["Look at the top: a circle.", "Look at the side: curved.", "Circle cylinder."],
+          "“Is the top a circle or a square?”", "“It is a cylinder.”", "Say both names. Students repeat. " + AR("cylinder", "cube"),
+          "Hold a real cylinder and a real cube.", "Circling cube. Response: “A cube has square faces. Is this round?”",
+          [S3("cylinder", "cube")]),
+        P("In this problem we count the sides of a pentagon.", "A pentagon has 5 sides.", ["Put a finger on one side.", "Count each side once.", "Write 5."],
+          "“Touch each side. Count.”", "“It has ___ sides.”", "Count aloud together. " + AR("side", "pentagon"),
+          "Mark each side with a dot as you count.", "Writing 4 or 6. Response: “Start with a dot. Count each side once.”",
+          [S2("pentagon", show=["sides"])]),
+    ],
+    "ido": [
+        P("In this problem we find the 3D shape.", "A 3D shape is solid. You can hold it.", ["Look at A: flat, like paper.", "Look at B: solid, you can hold it.", "Circle B."],
+          "“Is it flat or solid?”", "“A cube is a 3D shape.”", "Gesture: flat hand for 2D, cupped hands for 3D. " + AR("2D shape", "3D shape", "flat"),
+          "Lay a square tile on the table. Hold up a cube.", "Saying both are squares. Response: “Can you hold it? Then it is solid: a cube.”",
+          [S2("square"), S3("cube")]),
+        P("In this problem we find the hexagons.", "Every shape with 6 sides is a hexagon, even if it looks different.",
+          ["Count the sides of each shape.", "6 sides: hexagon.", "Circle A, B and D."],
+          "“Count the sides. Do all hexagons look the same?”", "“It is a hexagon because it has 6 sides.”",
+          "Count sides aloud together. " + AR("hexagon", "side"),
+          "Put a dot on each side as you count.", "Only circling A. Response: “Count the sides of B. Is it 6?”",
+          [S2("hexagon", {"name": "hexagon", "regular": False}, "pentagon", show=["sides"])]),
+        P("In this problem we sort shapes into 2D and 3D.", "Flat goes in 2D. Solid goes in 3D.",
+          ["Look at each shape: flat or solid?", "Flat: write the letter under 2D.", "Solid: write the letter under 3D.", "Check: 3 and 3."],
+          "“Flat or solid? Which column?”", "“A ___ is a 2D shape.”", "Point to each column heading. " + AR("sort", "2D shape", "3D shape"),
+          "Sort real shapes into 2 hoops first.", "Putting the square under 3D. Response: “Can you hold it? It is flat.”",
+          [S2("triangle", "circle", "square"), S3("square pyramid", "cylinder", "cube")]),
+    ],
+    "wedo": [
+        P("In this problem we find the odd one out.", "3 shapes are 3D. 1 shape is 2D.", ["Say flat or solid for each.", "A, B, D are solid.", "C is flat. Circle C."],
+          "“Which is the only flat one?”", "“The triangle is the odd one out because it is 2D.”", "Frame on the board. " + AR("odd one out", "triangle"),
+          "Hold each real shape. Flat or solid?", "Circling D (same color as C). Response: “Look at the shape, not the color.”",
+          [S3("cube", "cuboid", "square pyramid"), S2("triangle")]),
+        P("In this problem we name a 3D shape.", "A triangular prism has 2 triangle faces and long rectangle faces.",
+          ["Look at the end: a triangle.", "Look at the long faces: rectangles.", "Circle triangular prism."],
+          "“What shape is at the end?”", "“It is a triangular prism.”", "Say the name slowly; students echo. Arabic: triangle مثلث (muthallath), 3D shape شكل ثلاثي الأبعاد (shakl thulathi al-ab'ad).",
+          "Hold a real prism. Trace the triangle end.", "Circling pyramid. Response: “Do the faces meet at a point?”",
+          [S3("triangular prism", "square pyramid")]),
+        P("In this problem we find Tiny's shape.", "2D and 5 sides: a pentagon.", ["Cross out the 3D shape: C.", "Count the sides of A and B.", "B has 5 sides. Circle B."],
+          "“Is it 2D? How many sides?”", "“Tiny's shape is a pentagon.”", "Read Tiny's clues one at a time. " + AR("pentagon", "2D shape"),
+          "Use 1 clue at a time. Cross out as you go.", "Circling A. Response: “Count the sides of A again.”",
+          [S2("hexagon", "pentagon", show=["sides"]), S3("square pyramid")]),
+        P("In this problem we count the 2D and 3D shapes.", "Decide flat or solid, then count each group.",
+          ["Say flat or solid for each shape.", "Count the flat shapes: 4.", "Count the solid shapes: 3.", "Check: 4 + 3 = 7."],
+          "“Flat or solid? Make a tally.”", "“There are ___ 2D shapes.”", "Partners: A says flat or solid, B tallies. " + AR("count", "2D shape", "3D shape"),
+          "Put a counter on each shape as you count.", "Counting the sphere as 2D (it looks like a circle). Response: “Is it shaded like a ball? It is solid.”",
+          [S2("circle", "rectangle", "triangle", "square"), S3("sphere", "cuboid", "cone")]),
+    ],
+    "youdo": [
+        P("In this problem we circle the 2D shapes.", "★ 2D shapes are flat.", ["Say flat or solid for each.", "Circle the flat ones: B and E."],
+          "“Which shapes are flat?”", "“A ___ is a 2D shape.”", "Gesture: flat hand. " + AR("2D shape", "flat"),
+          "Match each picture to a real shape.", "Circling A (a pyramid has triangle faces). Response: “Can you hold it? It is solid.”",
+          [S2("triangle", "square"), S3("square pyramid", "cube", "cylinder")], tell="“Flat shapes are 2D.”"),
+        P("In this problem we circle the 3D shapes.", "★ 3D shapes are solid.", ["Say flat or solid for each.", "Circle the solid ones: A, C and E."],
+          "“Which shapes can you hold?”", "“A ___ is a 3D shape.”", "Gesture: cupped hands. " + AR("3D shape", "cone", "sphere"),
+          "Match each picture to a real shape.", "Circling D (the square). Response: “Is it flat? Then it is 2D.”",
+          [S3("cone", "cuboid", "sphere"), S2("rectangle", "square")], tell="“Solid shapes are 3D.”"),
+        P("In this problem we match 2D shapes to their names.", "★ Name each 2D shape.", ["Name the shape.", "Find the name.", "Draw a line, dot to dot."],
+          "“What is this shape called?”", "“It is a ___.”", "Read each name card aloud first. " + AR("circle", "hexagon", "triangle", "pentagon"),
+          "Count the sides for hexagon and pentagon.", "Matching hexagon to pentagon. Response: “Count the sides: 5 or 6?”",
+          [S2("circle", "hexagon", "triangle", "pentagon", show=["sides"])], tell="“Count the sides for the hexagon and the pentagon.”"),
+        P("In this problem we match 3D shapes to their names.", "★★ Name each 3D shape.", ["Name the shape.", "Find the name.", "Draw a line, dot to dot."],
+          "“What is this 3D shape called?”", "“It is a ___.”", "Read each name card aloud first. " + AR("cylinder", "sphere", "pyramid"),
+          "Hold each real solid as you match.", "Matching the prism to pyramid. Response: “Do the faces meet at a point?”",
+          [S3("cylinder", "triangular prism", "sphere", "square pyramid")], tell="“Look at the faces. Are they flat or curved?”"),
+        P("In this problem we find the odd one out.", "★★ 3 shapes are 2D. The cube is 3D.", ["Say flat or solid for each.", "C is solid.", "Circle C."],
+          "“Which is the only solid one?”", "“The cube is the odd one out because it is 3D.”", "Frame on the board. " + AR("odd one out", "cube"),
+          "Hold a square tile and a cube.", "Circling D (the only red one). Response: “Look at the shape, not the color.”",
+          [S2("rectangle", "square", {"name": "square", "rotate": 45}), S3("cube")], tell="“Do not look at the color. Flat or solid?”"),
+        P("In this problem we find the odd one out.", "★★ 3 triangles and 1 shape with 4 sides.", ["Count the sides of each shape.", "A, B and D have 3 sides.", "C has 4 sides. Circle C."],
+          "“Count the sides. Which is different?”", "“C is the odd one out because it has 4 sides.”", "Count aloud together. " + AR("triangle", "side"),
+          "Put a dot on each side as you count.", "Circling B (it is green). Response: “Count the sides of C.”",
+          [S2("triangle", {"name": "triangle", "regular": False, "rotate": 90}, "kite", show=["sides"])], tell="“Count the sides. Do not look at the color.”"),
+        P("In this problem we count each shape.", "★★★ Cross out each shape as you count it.",
+          ["Count the triangles. Cross out each one.", "Count the circles. Then the squares.", "Write 6, 4 and 3.", "Check: 6 + 4 + 3 = 13."],
+          "“How will you count them all?”", "“There are ___ triangles.”", "Point and count aloud. " + AR("count", "triangle", "circle", "square"),
+          "Use a different color pencil for each shape.", "Counting a shape twice. Response: “Cross out each shape as you count it.”",
+          [S2("triangle", "circle", "square"), {"k": "tally"}], tell="“Cross out each shape as you count it.”",
+          reveals="Counts with a system. Skip if overloaded."),
+        P("In this problem we find Tiny's 3D shape.", "★★★ A cone has a curved surface and 1 flat face.",
+          ["Cross out D: it is 2D.", "A has no flat face.", "B has 2 flat faces.", "C has 1 flat face. Circle C."],
+          "“How many flat faces?”", "“Tiny's shape is a cone.”", "Read 1 clue at a time. " + AR("cone", "curved surface", "flat face"),
+          "Feel real solids: count the flat faces.", "Circling B. Response: “Count the flat faces on a cylinder: 2.”",
+          [S3("sphere", "cylinder", "cone", show=["faces"])], tell="“Read 1 clue at a time.”", reveals="Uses properties to name a shape. Skip if overloaded."),
+    ],
+    "exit": [
+        P("In this problem we decide true or false.", "A square is 2D. A cube is 3D.", ["Look at the first shape: flat.", "Look at the second shape: solid.", "Circle False."],
+          "“Are they both flat?”", "“False. A square is a 2D shape. A cube is a 3D shape.”", "Read the prompt aloud. " + AR("square", "cube"),
+          "Allow a real tile and a real cube.", "Circling True. Response: note it; tomorrow hold a tile and a cube.",
+          [S2("square"), S3("cube")], reveals="False. Knows a solid is not its face."),
+        P("In this problem we sort 4 shapes.", "Flat goes in 2D. Solid goes in 3D.", ["Read each name.", "Flat: triangle, circle.", "Solid: cylinder, cube."],
+          "“Flat or solid?”", "“A ___ is a 2D shape.”", "Read the names aloud. " + AR("sort", "2D shape", "3D shape"),
+          "Allow real shapes to sort.", "Putting the circle with 3D. Response: note it; tomorrow sort real shapes.",
+          [S2("triangle", "circle"), S3("cylinder", "cube")], reveals="2D: triangle, circle. 3D: cylinder, cube."),
+    ],
+})
