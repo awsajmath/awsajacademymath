@@ -70,6 +70,11 @@ def load():
 
 
 def digest(c, rel=True):
+    try: return _digest(c, rel)
+    except OSError: return 'missing-files'          # a file vanished while hashing (folder being rebuilt)
+
+
+def _digest(c, rel=True):
     """rel=True: paths relative to the repo (same hash on every machine); rel=False: the older absolute-path hash."""
     h = hashlib.sha256(f'gate{GATE_VERSION}'.encode())
     for f in c['defs']:
@@ -476,6 +481,7 @@ def main(argv):
         cands = [c for k, c in enumerate(cands) if k % sn == si]
         cache_path = os.path.join(os.path.dirname(CACHE), f'publish_cache_{si}of{sn}.json')
     for c in cands: c['hash'] = digest(c); c['hashes'] = {c['hash'], digest(c, rel=False)}
+    cands = [c for c in cands if c['hash'] != 'missing-files']
     cache = json.load(open(cache_path)) if os.path.exists(cache_path) else {}
 
     def merge():                                  # results from the shard caches (and older hashes) that still match
@@ -498,7 +504,10 @@ def main(argv):
         while avail_mb() < 2500: time.sleep(5)    # WeasyPrint is memory hungry: wait for room
         with lock: merge()
         if cache.get(c['id'], {}).get('hash') == c['hash']: return c     # a shard checked it meanwhile
-        t1 = time.time(); r = check(c)
+        t1 = time.time()
+        try: r = check(c)
+        except Exception as e:                    # a folder rebuilt mid-check (files gone): fail it, keep going
+            r = [f'error: {type(e).__name__}: {e} (re-run once the folder is rebuilt)']
         print(f"  {'PASS' if not r else 'FAIL'} {c['id']} [{['W11', 'W12-14', 'W07-10', 'rest'][c['rank']]}] "
               f"({time.time() - t1:.0f}s){'  ' + ' | '.join(r) if r else ''}", flush=True)
         with lock:
@@ -512,7 +521,7 @@ def main(argv):
             e = cache.get(c['id'])
             if not e or e.get('hash') != c['hash']: continue           # not checked yet
             if not e['pass']: failed.append((c['id'], '; '.join(e['reasons']))); continue
-            if digest(c) != c['hash']: failed.append((c['id'], 'changed during the check, re-run')); continue
+            if digest(c) != c['hash'] or not os.path.isfile(os.path.join(c['dir'], 'sheet.pdf')): failed.append((c['id'], 'changed during the check, re-run')); continue
             ok.append(c)
         return ok, failed
 
