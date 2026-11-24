@@ -3,12 +3,17 @@ No White Rose step exists. Sources: the CCSS standard 3.G.A.2 (partition shapes 
 the area of each part as a unit fraction of the whole: a shape cut into 4 parts of equal area, each part is 1/4 of
 the area); its Essential Element EE.3.G.2 (recognize that shapes can be cut into equal parts) for the SPED access
 notes; the MW4K sheets the site lists (halves, thirds and fourths sets; fractions divide and color), reworded and
-redrawn. Pictures: shapes made of grid squares cut into parts with thick lines, so students COUNT the squares to test
+redrawn. Upgraded 24 Nov: warm4, student intro, intro lines, Qatari money, stacked fraction boxes. Pictures: shapes made of grid squares cut into parts with thick lines, so students COUNT the squares to test
 equal area (equal parts do not need the same shape), plus rectangles, circles, hexagons, squares and triangles cut
 into equal and unequal parts (non-examples)."""
-from lessons import SBOX, BOX, choices, _gd
+from lessons import SBOX, BOX, choices, _gd, money_svg
+from defs._yb20 import big, fr, xeq, warm_guide, sheet_guide, NC
+from defs._w07_g3 import clock
 from defs._w07_g3 import gshape, rparts, cparts, hexparts, sqdiag, triparts, lab, row, col, C1, C2, C3, C4
 from defs._w07_g3 import rect_cells
+_rp, _gs = rparts, gshape          # plain pictures: their white squares are not write-in cells (the sheet sizes them as pictures)
+rparts = lambda *a, **k: _rp(*a, **k) if k.get('write') else NC(_rp(*a, **k))
+gshape = lambda *a, **k: _gs(*a, **k) if k.get('write') else NC(_gs(*a, **k))
 
 PC = [C1, C2, C3, C4]
 G = lambda parts, s=44, shade=None, **k: gshape(parts, s=s, shade=range(len(parts)) if shade is None else shade, fills=PC, **k)
@@ -22,7 +27,8 @@ ILJ = [[(0, 0), (0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (2, 1), (2, 2)], [(1, 
 UNEQ3 = [[(0, 0), (1, 0)], [(0, 1), (1, 1)], [(0, 2), (0, 3), (1, 2), (1, 3)]]                # 2, 2, 4 squares
 TLL = [[(0, 0), (0, 1), (0, 2)], [(1, 0), (2, 0), (2, 1)], [(1, 1), (1, 2), (2, 2)]]                # a strip + 2 L shapes, 3 squares each
 EIGHTHS = [k / 8 for k in range(8)]
-EQ = lambda: f'<p class="frame">There are {BOX} equal parts. Each part is {BOX} of the area.</p>'
+FR = lambda fs=40: xeq([(None, None)], fs=fs, write=True)
+EQ = lambda: FR()
 
 L = dict(
     id="G3_Partition_shapes_into_equal_areas", warm_h=30, check_h=48,
@@ -32,21 +38,17 @@ L = dict(
     ican="I can split a shape into parts with equal areas and name each part as a unit fraction.",
     ccss="3.G.A.2",
     wrm="Custom CCSS lesson · #26",
-    warm_domains=["Place value", "Length", "Times", "Money"],
-    warm=[
-        dict(low=dict(q=f'4 hundreds, 2 tens, 9 ones.<p class="big">{SBOX}</p>', a="429", slide="4 hundreds, 2 tens, 9 ones = ___"),
-             high=dict(q=f'What is 10 less than 503?<p class="big">{SBOX}</p>', a="493", slide="What is 10 less than 503?")),
-        dict(low=dict(q=f'A glue stick is 9 cm long. A ruler is 30 cm long. How much longer is the ruler?<p class="big">{SBOX} cm</p>', a="21 cm",
-                      slide="A glue stick is 9 cm long. A ruler is 30 cm long. How much longer is the ruler? ___ cm"),
-             high=dict(q=f'A plant was 38 cm tall. It grew 25 cm. How tall is it now?<p class="big">{SBOX} cm</p>', a="63 cm",
-                       slide="A plant was 38 cm tall. It grew 25 cm. How tall is it now? ___ cm")),
-        dict(low=dict(q=f'3 bags with 9 dates in each. How many dates?<p class="big">{SBOX}</p>', a="27", slide="3 bags with 9 dates in each. How many dates?"),
-             high=dict(q=f'<p class="big">32 ÷ 4 = {SBOX}</p>', a="8", slide="32 ÷ 4 = ___")),
-        dict(low=dict(q=f'1 quarter and 2 dimes.<p class="big">{SBOX} ¢</p>', a="45¢", slide="1 quarter and 2 dimes = ___ cents"),
-             high=dict(q=f'3 quarters, 3 nickels and 2 pennies.<p class="big">{SBOX} ¢</p>', a="92¢", slide="3 quarters, 3 nickels and 2 pennies = ___ cents")),
+    student_intro="In this lesson we will split shapes into parts with the same area. Each equal part is a unit fraction of the whole.",
+    warm4=[
+        dict(q=big("4 × 9 ="), a="36", slide="4 × 9 = ___", strand="Multiply", when="fluency", calc=True),
+        dict(q=big("503 − 10 ="), a="493", slide="503 − 10 = ___", strand="Place value", when="last month", calc=True),
+        dict(q=f'Count the money.<div class="vis">{money_svg([1], [50, 25, 10], grade="Grade 3")}</div>{big(f"QR {BOX}")}', a="QR 1.85",
+             slide="Count the money: QR 1, 0.50, 0.25 and 0.10.", strand="Money", when="last term"),
+        dict(q=f'Write the time.<div class="vis">{clock(6, 40, r=70)}</div>{big(f"{BOX} : {BOX}")}', a="6:40",
+             slide="What time does the clock show?", strand="Time", when="last term"),
     ],
     prereq=[
-        dict(q=f'How many squares cover the rectangle? {gshape([rect_cells(2, 4)], s=36)}<p class="big">{SBOX}</p>', a="8", slide="How many squares cover the rectangle?"),
+        dict(q=f'Count the squares.<div class="vis">{NC(gshape([rect_cells(2, 4)], s=40))}</div>{big(BOX)}', a="8", slide="How many squares cover the rectangle?"),
         dict(q=f'Which shape is cut into halves? {row(lab(rparts([0.5], w=130, h=80), "A"), lab(rparts([0.3], w=130, h=80), "B"), gap=30)}{choices(["A", "B"])}',
              a="A", slide="Which shape is cut into halves? A or B?"),
         dict(q=f'1 of 4 equal parts is shaded. {cparts([0, 0.25, 0.5, 0.75], r=46, shade={0})}{choices(["one half", "one third", "one fourth"])}',
@@ -63,11 +65,11 @@ L = dict(
              work=EQ(), a="4 equal parts. Each part is 1/4 of the area.",
              notes="DO: Touch and count the parts: 1, 2, 3, 4. ASK: 'Are they the same size?' (Yes.) SAY: 'The shape is split into 4 equal parts. Each part is 1/4 of the area.' Write 1/4: '1 part out of 4 equal parts.'"),
         dict(prompt="Count the squares in each part. Are the 4 parts equal?", svg=G(IOJL),
-             work=f'<p class="frame">Each part has {BOX} squares.</p>' + choices(["equal", "not equal"]) + f'<p class="frame">Each part is {BOX} of the area.</p>',
+             work=choices(["equal", "not equal"]) + FR(),
              a="Each part has 4 squares. Equal. Each part is 1/4 of the area.",
              notes="THINK ALOUD: 'The parts look different. Are they equal?' Count the squares in each color: 4, 4, 4, 4. SAY: 'Same number of squares, so the same area. Equal parts can be different shapes.' Each part is 1/4."),
         dict(prompt="Is each part 1/4 of the area?", svg=G(UNEQ4),
-             work=choices(["Yes", "No"]) + f'<p class="frame">The parts have {BOX}, {BOX}, {BOX} and {BOX} squares.</p>',
+             work=choices(["Yes", "No"]),
              a="No. The parts have 1, 2, 2 and 3 squares. They are not equal.",
              notes="SAY: 'There are 4 parts. Are they fourths?' Count: 1, 2, 2, 3. 'The areas are different, so the parts are not equal. They are not fourths.' Stress: 4 parts is not enough; they must be equal."),
     ],
@@ -78,9 +80,9 @@ L = dict(
         dict(prompt="What fraction of the area is shaded?", svg=hexparts(r=80, shade={0}), work=EQ(), a="6 equal parts. The shaded part is 1/6 of the area.",
              notes="Partner A counts the parts; partner B checks they are equal (same triangles). Both say: 'The hexagon is split into 6 equal parts. The shaded part is 1/6 of the area.'"),
         dict(prompt="Count the squares. Are the 4 parts equal?", svg=G(SQ_STRIP),
-             work=choices(["equal", "not equal"]) + f'<p class="frame">Each part is {BOX} of the area.</p>', a="Equal: 4 squares each. Each part is 1/4 of the area.",
+             work=choices(["equal", "not equal"]) + FR(), a="Equal: 4 squares each. Each part is 1/4 of the area.",
              notes="ASK: 'Two squares and two long strips. Can they all be fourths?' Count: 4, 4, 4, 4. SAY: 'Same area, different shapes. Each part is 1/4.'"),
-        dict(prompt="Is the circle split into fourths?", svg=cparts([0, 0.2, 0.5, 0.65], r=80), work=choices(["Yes", "No"]) + f'<p class="frame">The parts are not {BOX}.</p>',
+        dict(prompt="Is the circle split into fourths?", svg=cparts([0, 0.2, 0.5, 0.65], r=80), work=choices(["Yes", "No"]),
              a="No. The 4 parts are not equal.",
              notes="ASK: 'How many parts?' (4.) 'Are they the same size?' (No.) SAY: '4 parts, but not equal parts, so they are not fourths.' Thumbs up or down first, then the reason."),
     ],
@@ -97,7 +99,7 @@ L = dict(
         dict(stars=2, prompt="Split the rectangle into 4 equal parts. Shade 1/4.", svg=gshape([rect_cells(2, 8)], s=40, write=True),
              a="Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part."),
         dict(stars=2, prompt="Tiny says, “This shape is split into thirds because it has 3 parts.” Is Tiny right?", svg=G(UNEQ3),
-             work=choices(["Yes", "No"]) + f'<p class="frame">The parts have {BOX}, {BOX} and {BOX} squares.</p>', a="No. The parts have 2, 2 and 4 squares. They are not equal."),
+             work=choices(["Yes", "No"]), a="No. The parts have 2, 2 and 4 squares. They are not equal."),
         dict(stars=3, prompt="The squares are the same size. Amira and Omar each shaded 1/4. Who shaded more?",
              svg=row(lab(sqdiag(s=130, shade={0}), "Amira"), lab(rparts([0.25, 0.5, 0.75], w=130, h=130, vertical=False, shade={0}), "Omar"), gap=50),
              work=choices(["Amira", "Omar", "The same"]), a="The same. Both are 1/4 of the same square."),
@@ -105,10 +107,10 @@ L = dict(
              a="Each part has 4 squares, e.g. a 2 by 2 square, an L shape and another L shape."),
     ],
     exit=[
-        dict(wide=True, prompt="A rectangle is split into 3 equal parts. What fraction of the area is each part?", svg=rparts([1 / 3, 2 / 3], w=300, h=100),
-             work="", a="1/3"),
-        dict(wide=True, prompt="Look at the shape on your sheet. Count the squares. Are the parts equal? What fraction of the area is each part?",
-             svg=G(TLL, s=46), work="", a="Yes: 3 squares each. Each part is 1/3 of the area."),
+        dict(prompt="A rectangle is split into 3 equal parts. What fraction of the area is each part?", svg=rparts([1 / 3, 2 / 3], w=300, h=100),
+             work=FR(), a="1/3"),
+        dict(prompt="Count the squares. Are the parts equal? What fraction of the area is each part?",
+             svg=G(TLL, s=46), work=choices(["equal", "not equal"]) + FR(), a="Yes: 3 squares each. Each part is 1/3 of the area."),
     ],
 )
 
@@ -120,7 +122,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> equal parts must have the same AREA, not the same look. Count the squares to check. Parts that are not equal are not fourths (or thirds), even if there are 4 (or 3).</div>
 <h4>Key model</h4><p>Shapes made of grid squares, cut with thick lines. Count the squares in each part.</p>
 <h4>Avoid</h4><p>Non-unit fractions (next lesson), formal area units (W19). Do not accept “4 parts, so fourths” without checking the parts are equal.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, length, times, money.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, place value, money in QR, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the squares that cover a rectangle: 8.</li><li>Halves: equal parts only (A).</li><li>Name one of 4 equal parts: one fourth.</li></ul>
 <div class="dnm"><b>Gate:</b> if students choose B (unequal parts) as halves, stop. Fold paper squares into equal and unequal parts and lay them on top of each other before the lesson.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>area</b> = the space inside a shape</li><li><b>equal area</b> = the same amount of space</li><li><b>unit fraction</b> = 1 of the equal parts, like 1/4</li></ul>
@@ -135,11 +137,13 @@ L["guide"] = {
 <h4>Skip if overloaded</h4><p>Protect: count parts, check equal, name 1/n. Leave the ★★★ problems (same area, different shapes) until equal parts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 equal parts: 1/3. Shows: names the unit fraction.</li><li>A strip of 3 squares and two L shapes of 3 squares: equal, 1/3 each. Shows: equal area with different shapes.</li></ul>
 <h4>Show call</h4><p>A 2 by 4 rectangle cut into two L shapes of 4 squares each. Ben says, “Not halves: halves must be rectangles.” “Is Ben right?” (No. 4 squares each: same area, so halves.)</p>""",
-    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“The shape is split into ___ equal parts. Each part is 1/___ of the area.” “The parts are not equal because ___.”</p><h4>Support</h4><p>Squared paper, paper shapes to fold, colored pencils.</p>""",
+    "Sheet": sheet_guide("“The shape is split into ___ equal parts. Each part is 1/___ of the area.” “Each part has ___ squares.”", "Squared paper, scissors, paper shapes to fold, pattern blocks, colored pencils."),
 }
-L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins for the money row and a ruler for the length row.")
-L["learn_guide"] = _gd(point="Equal parts have equal area. They do not need the same shape. Each part is 1/n of the whole.",
+L["warm_guide"] = warm_guide(["multiply facts", "place value", "money in QR", "time to 5 minutes"],
+                             "Read the boxes aloud. Have a multiplication chart, base ten blocks, plain QR notes and coins, a real clock.")
+L["learn_guide"] = _gd(intro="In this lesson we will split shapes into parts with the same area. Each equal part is a unit fraction of the whole.",
+                       point="Equal parts have equal area: the same number of squares fits in each. They do not need the same shape. 4 equal parts each cover 1/4 of the whole.",
+                       watch="Students who call 4 unequal parts fourths. Response: “Count the squares in each part. Equal?”",
                        ell="Pre-teach 3 words: area (sweep a hand over the inside), equal area, unit fraction. Students repeat and point.",
                        student="“The shape is split into ___ equal parts. Each part is 1/___ of the area.” Rehearse: choral, partner, alone.",
                        tier2="EE.3.G.2: fold paper shapes into equal parts and lay the parts on top of each other. Count grid squares with a finger.")
@@ -226,3 +230,25 @@ for p, g in zip(L["exit"], [
         tier2="No adult prompting.", watch="Saying not equal (a strip and L shapes). Note it for tomorrow.",
         reveals="Checks equal area by counting squares: 1/3 each."),
 ]): p["guide"] = g
+
+# ---------- 24 Nov upgrade: the student-facing intro line (and tools) first in every note ----------
+GT = lambda r, c: [{"k": "grid", "rows": r, "cols": c}]
+PB = [{"k": "patternblocks", "set": "blocks"}]
+INTROS = {
+    "prereq": [("In this problem we count the squares that cover a rectangle.", GT(2, 4)), ("In this problem we find halves.", None),
+               ("In this problem we name one fourth.", None)],
+    "ido": [("In this problem we name each part of a rectangle.", None), ("In this problem we count squares to test equal parts.", GT(4, 4)),
+            ("In this problem we check if 4 parts are fourths.", GT(2, 4))],
+    "wedo": [("In this problem we split a rectangle into 3 equal parts.", GT(3, 6)), ("In this problem we name a part of a hexagon.", PB),
+             ("In this problem we compare squares and strips.", GT(4, 4)), ("In this problem we check a circle for fourths.", None)],
+    "youdo": [("Name the shaded part of the rectangle.", None), ("Name the shaded part of the circle.", None), ("Find the shapes with equal parts.", None),
+              ("Count squares to test the parts.", GT(3, 4)), ("Split the rectangle into 4 equal parts.", GT(2, 8)), ("Check Tiny's thirds.", GT(2, 4)),
+              ("Compare Amira's and Omar's shading.", None), ("Make 3 equal parts with different shapes.", GT(2, 6))],
+    "exit": [("Name each part of the rectangle.", None), ("Count squares to test the parts.", GT(3, 3))],
+}
+for sec, lst in INTROS.items():
+    assert len(lst) == len(L[sec]), sec
+    for p, (t, tl) in zip(L[sec], lst):
+        p["guide"] = _gd(intro=t, tools=tl) + p["guide"]
+L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
+L["warm_domains"] = [w["strand"] for w in L["warm4"]]
