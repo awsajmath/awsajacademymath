@@ -31,3 +31,25 @@
 .tk-card{position:absolute;display:flex;align-items:center;justify-content:center;background:#fff;border:3px solid #1d2a3a;border-radius:12px;box-shadow:0 3px 6px rgba(0,0,0,.25);
   font-family:Andika,sans-serif;font-weight:700;color:#1d2a3a;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;box-sizing:border-box}
 .tk-card.down{background:repeating-linear-gradient(45deg,#3d5a80 0 12px,#4f6f97 12px 24px)}
+/* turns and grid map */
+.tk-tchar,.tk-gchar{cursor:grab}
+.tk-tghost{opacity:.3;pointer-events:none}
+.tk-trow{align-items:center}
+.tk-trow .tk-trl{font:700 18px Andika,sans-serif;min-width:190px;text-align:right;padding-right:4px}
+.tk-trow.cw .tk-trl{color:#2f6fbd}.tk-trow.ccw .tk-trl{color:#8e44ad}
+.tk-trow button{font-size:17px}
+.tk-trow.cw button{border-color:#2f6fbd;background:#eaf2fc}.tk-trow.ccw button{border-color:#8e44ad;background:#f4ecf9}
+.tk-out .tk-tway{font-size:22px}.tk-out .tk-tway.cw{color:#2f6fbd}.tk-out .tk-tway.ccw{color:#8e44ad}
+.tk-gpad{display:grid;gap:6px;justify-content:center;padding:6px 0 2px}
+.tk-gpad button{font:700 20px Andika,sans-serif;min-width:150px;min-height:52px;padding:6px 12px;border:3px solid #1d2a3a;border-radius:12px;background:#fff8dc;cursor:pointer;touch-action:manipulation}
+.tk-gpad button:active{background:#ffe08a}
+.tk-gpad.turns{grid-template-columns:repeat(3,auto);grid-template-areas:". fw ." "tl bw tr"}
+.tk-gpad.turns .fw{grid-area:fw}.tk-gpad.turns .tl{grid-area:tl}.tk-gpad.turns .tr{grid-area:tr}.tk-gpad.turns .bw{grid-area:bw}
+.tk-gpad.arrows{grid-template-columns:repeat(3,auto);grid-template-areas:". up ." "lf dn rt"}
+.tk-gpad.arrows .up{grid-area:up}.tk-gpad.arrows .lf{grid-area:lf}.tk-gpad.arrows .rt{grid-area:rt}.tk-gpad.arrows .dn{grid-area:dn}
+.tk-goal.on{animation:tk-glow .9s ease-in-out 2}
+@keyframes tk-glow{50%{opacity:.35}}
+.tk-gin.tk-bump{animation:tk-bump .35s ease-in-out}
+@keyframes tk-bump{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.tk-out .tk-gmoves{flex-basis:100%;text-align:center}
+@media (prefers-reduced-motion:reduce){.tk-tchar,.tk-gchar{transition:none!important}}

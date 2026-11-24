@@ -60,7 +60,7 @@ L = dict(
              notes="SAY: '1 red and 4 yellow: 1 + 4 = 5. 4 red and 1 yellow: 4 + 1 = 5. Same numbers, swapped. They are 2 different sentences, and both are in our list.'"),
     ],
     wedo=[
-        dict(prompt="Complete the last 2 bonds to 8.", svg=ladder(8, given=1, rows=3, start=6), wide=True,
+        dict(prompt="Complete the last 2 bonds to 8.", svg=ladder(8, given=1, rows=3, start=6, r=10, gap=24), wide=True,
              work='', a="1 + 7 = 8 and 0 + 8 = 8 (after 8 + 0, 7 + 1, 6 + 2, 5 + 3, 4 + 4, 3 + 5, 2 + 6)",
              notes="ASK: 'What comes after 7 + 1? Turn over one more.' Partners say each row: '6 red and 2 yellow. 6 and 2 are a bond to 8.' Point to the pattern: red goes down 1, yellow goes up 1."),
         dict(prompt="Find the missing bond to 7.", svg=listing(["7 + 0", "6 + 1", "5 + 2", "", "3 + 4", "2 + 5", "1 + 6", "0 + 7"]),
@@ -82,7 +82,7 @@ L = dict(
              work=add_sent(None, None, 7), a="0 + 7 = 7"),
         dict(stars=2, prompt="Find the missing bond to 9.", svg=listing(["9 + 0", "8 + 1", "7 + 2", "6 + 3", "5 + 4", "", "3 + 6", "2 + 7", "1 + 8", "0 + 9"]),
              work=add_sent(None, None, 9), a="4 + 5 = 9"),
-        dict(stars=2, prompt="Complete the last 2 bonds to 6.", svg=ladder(6, given=1, rows=3, start=4), wide=True,
+        dict(stars=2, prompt="Complete the last 2 bonds to 6.", svg=ladder(6, given=1, rows=3, start=4, r=12, gap=28), wide=True,
              work='', a="1 + 5 = 6 and 0 + 6 = 6"),
         dict(stars=2, prompt="Complete. Swap the parts.", svg=crow(2, 7, split=True),
              work=add_sent(2, 7) + add_sent(), a="2 + 7 = 9 and 7 + 2 = 9"),
@@ -92,7 +92,7 @@ L = dict(
              work='', a="7 + 0, 6 + 1, 5 + 2, 4 + 3, 3 + 4, 2 + 5, 1 + 6, 0 + 7"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete the last 2 bonds to 5.", svg=ladder(5, given=1, rows=3, start=3),
+        dict(wide=True, prompt="Complete the last 2 bonds to 5.", svg=ladder(5, given=1, rows=3, start=3, r=14, gap=32),
              work='', a="1 + 4 = 5 and 0 + 5 = 5"),
         dict(wide=True, prompt="Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.",
              work=yes_no(), a="No. Missing 4 + 0 and 0 + 4"),
