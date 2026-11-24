@@ -31,6 +31,16 @@
    "ccss": "1.NBT.C.4"
   },
   {
+   "id": "G1_Count_faces_on_3D_shapes",
+   "grade": "G1",
+   "title": "Count faces on 3D shapes",
+   "path": "lessons/g1-count-faces-on-3d-shapes/",
+   "sheet": "lessons/g1-count-faces-on-3d-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
+   "ccss": "1.G.A.1, 2.G.A.1"
+  },
+  {
    "id": "G1_Count_sides_on_2D_shapes",
    "grade": "G1",
    "title": "Count sides on 2D shapes",
@@ -39,6 +49,36 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 2",
    "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Count_vertices_on_2D_shapes",
+   "grade": "G1",
+   "title": "Count vertices on 2D shapes",
+   "path": "lessons/g1-count-vertices-on-2d-shapes/",
+   "sheet": "lessons/g1-count-vertices-on-2d-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
+   "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Draw_2D_shapes",
+   "grade": "G1",
+   "title": "Draw 2D shapes",
+   "path": "lessons/g1-draw-2d-shapes/",
+   "sheet": "lessons/g1-draw-2d-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 4",
+   "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5"
+  },
+  {
+   "id": "G1_Lines_of_symmetry_on_shapes",
+   "grade": "G1",
+   "title": "Lines of symmetry on shapes",
+   "path": "lessons/g1-lines-of-symmetry-on-shapes/",
+   "sheet": "lessons/g1-lines-of-symmetry-on-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
+   "ccss": "1.G.A.1, 4.G.A.3"
   },
   {
    "id": "G1_Mixed_addition_and_subtraction",
@@ -59,6 +99,16 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
    "ccss": "1.NBT.B.2"
+  },
+  {
+   "id": "G1_Sort_2D_shapes",
+   "grade": "G1",
+   "title": "Sort 2D shapes",
+   "path": "lessons/g1-sort-2d-shapes/",
+   "sheet": "lessons/g1-sort-2d-shapes/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Autumn Block 3 · Step 7",
+   "ccss": "1.G.A.1, K.G.B.4"
   },
   {
    "id": "G1_Subtract_two_2digit_across_10",
