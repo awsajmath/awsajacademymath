@@ -7,6 +7,7 @@ from lessons import SBOX, yes_no, _gd, choices
 from defs._g1_w10 import bridge_line, eq, eqs
 from defs._k_w09 import tfn, b10
 from defs._g1_w09 import pw_split
+from defs._yb26 import nowrite
 
 STEM = "The bond to 10 for {S} is {S}. Then I add {S} more."
 
@@ -24,17 +25,8 @@ L = dict(
     ican="I can add across a 10 by making the ten first.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 9",
-    warm_domains=["Money", "Data", "Time", "Shapes"],
-    warm=[
-        dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
-             high=dict(q=f'Which is more money?{choices(["2 nickels", "8 pennies"])}', a="2 nickels (10 cents)", slide="Which is more money: 2 nickels or 8 pennies?")),
-        dict(low=dict(q=f'Class vote. How many ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗</p>', a="6", slide="Class vote. How many ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✗ ✓ ✗"),
-             high=dict(q=f'Which has fewer votes, ✓ or ✗? {SBOX}<p class="big">✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓</p>', a="✗ (3 ✗, 6 ✓)", slide="Which has fewer votes, ✓ or ✗? ✓ ✗ ✓ ✓ ✗ ✓ ✗ ✓ ✓")),
-        dict(low=dict(q=f'The long hand points to 12. The short hand points to 3. What time is it?<p class="big">{SBOX} o’clock</p>', a="3 o’clock", slide="The long hand points to 12. The short hand points to 3. What time is it? ___ o’clock"),
-             high=dict(q=f'The long hand points to 6. The short hand is between 6 and 7. What time is it?{choices(["half past 6", "half past 7"])}', a="half past 6", slide="The long hand points to 6. The short hand is between 6 and 7. What time is it? half past 6 or half past 7?")),
-        dict(low=dict(q=f'A rectangle has {SBOX} sides.', a="4", slide="A rectangle has ___ sides."),
-             high=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides.")),
-    ],
+    warm_domains=["Add", "Money", "Place value", "Add tens"],
+    warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<p class="big">The bond to 10 for 8 is {SBOX}</p>', a="2", slide="The bond to 10 for 8 is ___"),
         dict(q=f'Split 5.<div class="vis">{pw_split(5, 4, None, r=26)}</div>', a="1", slide="5 is 4 and ___"),
@@ -47,10 +39,10 @@ L = dict(
         stem="The bond to 10 for ___ is ___. Then I need to add ___ more.",
     ),
     ido=[
-        dict(prompt="Work out 6 + 5. Make the ten first.", svg=svg.side_by_side(tfn(6, cell=30, add=5, frames=2, per=1), pw_split(5, 4, 1, r=28), gap=24),
+        dict(prompt="Work out 6 + 5. Make the ten first.", svg=svg.stack(nowrite(tfn(6, cell=30, add=5, frames=2, per=1)), pw_split(5, 4, 1, r=28), gap=14),
              work=eqs("6 + 4 = {S}", "10 + 1 = {S}"), a="6 + 4 = 10, 10 + 1 = 11. 6 + 5 = 11",
              notes="SAY: 'We go past 10. Let's make the ten first.' 6 needs 4. Split 5 into 4 and 1. 'The bond to 10 for 6 is 4. Then I add 1 more: 11.'"),
-        dict(prompt="Work out 18 + 7.", svg=bridge_line(18, 25, hops=[(18, 20), (20, 25)], unit=42), work=two(18, 7) + eq("18 + 7 = {B}"),
+        dict(prompt="Work out 18 + 7.", svg=bridge_line(18, 25, hops=[(18, 20), (20, 25)], unit=42), work=eq("18 + 2 = {S}") + eq("20 + 5 = {S}"),
              a="18 + 2 = 20, 20 + 5 = 25",
              notes="THINK ALOUD: '18 has 8 ones. Bond for 8 is 2. Jump to 20. 7 is 2 and 5. Then jump 5 more: 25.'"),
         dict(prompt="Work out 28 + 7. What is the same?", svg=bridge_line(28, 35, hops=[(28, 30), (30, 35)], unit=36), work=eq("28 + 7 = {B}"),
@@ -58,7 +50,7 @@ L = dict(
              notes="ASK: 'What is the same as 18 + 7?' (8 ones, split 7 into 2 and 5). 'What is different?' (the ten: 30)."),
     ],
     wedo=[
-        dict(prompt="Work out 8 + 4. Make the ten first.", svg=svg.side_by_side(tfn(8, cell=30, add=4, frames=2, per=1), pw_split(4, 2, None, r=28), gap=24),
+        dict(prompt="Work out 8 + 4. Make the ten first.", svg=svg.side_by_side(nowrite(tfn(8, cell=30, add=4, frames=2, per=1)), pw_split(4, 2, None, r=28), gap=24),
              work=eqs("8 + 2 = {S}", "10 + {S} = {S}"), a="8 + 2 = 10, 10 + 2 = 12",
              notes="Partners: A moves 2 counters to fill the frame, B says 'The bond to 10 for 8 is 2. Then I add 2 more: 12.'"),
         dict(prompt="Work out 25 + 7.", svg=bridge_line(25, 33, unit=48, write=True), work=two(25, 7), a="25 + 5 = 30, 30 + 2 = 32",
@@ -70,7 +62,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=46, write=True), work=eqs("16 + 4 = {S}", "16 + 5 = {S}", "16 + 6 = {S}"), a="20 · 21 · 22"),
-        dict(stars=1, prompt="Work out 7 + 5. Make the ten first.", svg=svg.side_by_side(tfn(7, cell=30, add=5, frames=2, per=1), pw_split(5, 3, None, r=28), gap=24),
+        dict(stars=1, prompt="Work out 7 + 5. Make the ten first.", svg=svg.stack(nowrite(tfn(7, cell=30, add=5, frames=2, per=1)), pw_split(5, 3, None, r=28), gap=14),
              work=eqs("7 + 3 = {S}", "10 + {S} = {S}"), a="7 + 3 = 10, 10 + 2 = 12"),
         dict(stars=1, prompt="Work out 9 + 6. Make the ten first.", svg=pw_split(6, None, None, r=28), work=eqs("9 + {S} = 10", "10 + {S} = {S}"), a="9 + 1 = 10, 10 + 5 = 15"),
         dict(stars=2, prompt="Complete the additions.", work=eqs("14 + 7 = {B}", "13 + 9 = {B}", "19 + 6 = {B}", "4 + 19 = {B}"), a="21 · 22 · 25 · 23"),
@@ -95,7 +87,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>An addition that crosses a ten is easier if we make the ten first, then add the rest: “The bond to 10 for ___ is ___. Then I need to add ___ more.”</p>
 <div class="dnm"><b>Do not miss:</b> split the number we add using the bond to 10 (6 + 5: 5 is 4 and 1). It works with 2-digit numbers too: 18 + 7 = 18 + 2 + 5 = 25.</div>
 <h4>Key model</h4><p>Ten frame and counters, then the part-whole split, then the number line (jump to the ten, then jump on).</p>
-<h4>Avoid</h4><p>The column method. Counting on in ones without making the ten.</p>""",
+<h4>Avoid</h4><p>Counting on in ones without making the ten. The column layout is only another way to write the same sum (tests use it): ones under ones, tens under tens.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: money, data, time, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10 for 8 is 2.</li><li>Split 5 into 4 and 1.</li><li>10 + 3 = 13.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach: 8 + 4 on two ten frames, move 2 across to make 10, then 10 + 2.</div>""",
@@ -168,3 +160,70 @@ for p, g in zip(L["exit"], [
     _gd(point="Bridge from a 2-digit start.", reveals="22, made 20 first.", ell="Read aloud.", tier2="Read aloud; allow the line.",
         watch="Writing 21. Note it for tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb26): spaced warm-up, student line, intro + tools on every problem, CCSS test formats ----------
+from defs._yb26 import finish, W, big, frame, colsum, nowrite  # noqa: E402
+from defs._yb20 import vcol  # noqa: E402
+from defs._yb22 import fix_prompts  # noqa: E402
+from lessons import BOX  # noqa: E402
+
+L["wedo"].insert(2, dict(prompt="Find 27 + 6. Write it in columns.", svg=colsum(27, 6),
+    a="33. 7 + 6 = 13: write 3 ones, 1 ten goes to the tens. 2 tens + 1 ten = 3 tens.",
+    notes="Line up ones under ones, tens under tens. Add the ones: 7 + 6 = 13 = 1 ten and 3 ones. Write 3, the ten joins the tens. Check by making the ten: 27 + 3 = 30, 30 + 3 = 33.",
+    guide=_gd(intro="In this problem we add 27 + 6 in columns. Tests write sums this way.",
+              steps=["Write 27. Write 6 under the 7: ones under ones.", "Add the ones: 7 + 6 = 13.", "13 is 1 ten and 3 ones. Write 3 in the ones.", "Add the tens: 2 + 1 = 3. Write 3. The answer is 33."],
+              tools=[{"k": "column", "op": "+", "a": 27, "b": 6, "mode": "steps"}, {"k": "tenframe", "count": 7, "count2": 6}],
+              point="Columns are the same sum written down: the ones make a new ten, just like making the ten.", say="“Ones under ones. 7 + 6 = 13. That is 1 ten and 3 ones.”",
+              student="“7 and 6 is 13. I write 3 ones and 1 more ten.”", ell="Point to the T and O heads: “tens”, “ones”. Partners say the frame.",
+              tier2="Build 27 and 6 with base 10. Exchange 10 ones for a ten, then write it.", watch="Writing 213 or 23. Response: “13 ones is 1 ten and 3 ones. Where does the ten go?”")))
+L["youdo"].insert(4, dict(stars=2, prompt="Complete. Make the ten first.", work="".join(frame(t) for t in (
+        f"5 + 6 = 10 + {BOX}", f"8 + 7 = 10 + {BOX}", f"9 + 4 = 10 + {BOX}")), a="1 · 5 · 3",
+    guide=_gd(intro="In this problem we show the same sum as 10 plus a number.",
+              steps=["5 needs 5 to make 10.", "6 is 5 and 1.", "So 5 + 6 = 10 + 1.", "Do the same for 8 + 7 and 9 + 4."],
+              tools=[{"k": "tenframe", "count": 5, "count2": 6}],
+              point="“Is the same as” means both sides are equal: 5 + 6 and 10 + 1 are both 11.", ell="Teach “is the same as” = “equals”. Frame: “5 + 6 is the same as 10 + ___.”",
+              tier2="Two ten frames: move counters to fill the first frame, then read 10 + the rest.", tell="“Fill the ten. What is left over goes in the box.”",
+              watch="Writing 11 in the box (the total). Response: “10 + 11 is 21. What do we add to 10 to make 11?”")))
+L["youdo"].append(dict(stars=3, prompt="Find 38 + 5. Write it in columns.", svg=colsum(38, 5), a="43",
+    guide=_gd(intro="In this problem we add 38 + 5 in columns.",
+              steps=["Ones under ones: 5 under the 8.", "8 + 5 = 13: 1 ten and 3 ones.", "Write 3 ones. 3 tens + 1 ten = 4 tens.", "38 + 5 = 43. Check: 38 + 2 = 40, 40 + 3 = 43."],
+              tools=[{"k": "column", "op": "+", "a": 38, "b": 5, "mode": "manual"}],
+              point="★★★ The column sum makes a new ten, like the number line jump to 40.", ell="Say “ones” and “tens” as you point to each column.",
+              tier2="Base 10 on a place value mat.", tell="“Line up the ones. 13 ones is a new ten.”", watch="Writing 313. Response: “13 ones: 1 ten and 3 ones.”",
+              reveals="Uses columns with a new ten. Skip if overloaded.")))
+fix_prompts(L)
+L["exit"][0]["prompt"] = "Find 8 + 5. Make a ten. Draw 5 counters."
+
+from defs._yb26 import coins_row  # noqa: E402
+finish(L, "In this lesson we will add across a 10. We make the ten first, then add the rest.",
+       [W(big("6 + 4 ="), "10", "6 + 4 = ___", "Add", "fluency", calc=True),
+        W(f'How much money?<div class="vis">{coins_row(3, 5)}</div><p class="big">{BOX} dirhams</p>', "15 dirhams", "How much money? 3 coins of 5 dh.", "Money", "last term"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(5, 2)}</div><p class="frame">{BOX} tens {BOX} ones</p>', "5 tens 2 ones (52)", "Count the tens and ones.", "Place value", "last month"),
+        W(big("40 + 30 ="), "70", "40 + 30 = ___", "Add tens", "last week", calc=True)],
+       "add, money, place value, add tens",
+       "Read every box aloud. Let students point first. Help: a ten frame for 6 + 4; count the coins in 5s; touch each rod, then each cube; 4 tens and 3 tens with rods.",
+       dict(prereq=["In this problem we find the bond to 10 for 8.", "In this problem we split 5 into 2 parts.", "In this problem we add 10 + 3."],
+            ido=["In this problem we find 6 + 5. We make the ten first.", "In this problem we find 18 + 7. We jump to 20 first.", "In this problem we find 28 + 7. What is the same?"],
+            wedo=["In this problem we find 8 + 4 on ten frames.", "In this problem we find 25 + 7 on a number line.", "",
+                  "In this problem we find 59 + 5. We jump to 60 first.", "In this problem we help Jack finish 78 + 6."],
+            youdo=["In this problem we jump on the number line from 16.", "In this problem we find 7 + 5 with ten frames.", "In this problem we split 6 to find 9 + 6.",
+                   "In this problem we make the ten with no picture.", "", "In this problem we find 47 + 5 with base 10.", "In this problem we add bigger numbers.",
+                   "In this problem we check Max. Is 17 + 5 = 21?", "In this problem we find 76 + 8 with 2 jumps.", ""],
+            exit=["In this problem we find 8 + 5. We make a ten.", "In this problem we find 18 + 4."]),
+       dict(prereq=[[{"k": "tenframe", "count": 8}], [{"k": "partwhole", "whole": 5, "parts": [4, "?"]}], [{"k": "tenframe", "count": 10, "count2": 3}]],
+            ido=[[{"k": "tenframe", "count": 6, "count2": 5}], [{"k": "numberline", "from": 18, "to": 25, "jumps": [[18, 20, "+2"], [20, 25, "+5"]]}],
+                 [{"k": "numberline", "from": 28, "to": 35, "jumps": [[28, 30, "+2"], [30, 35, "+5"]]}]],
+            wedo=[[{"k": "tenframe", "count": 8, "count2": 4}], [{"k": "numberline", "from": 25, "to": 33, "jumps": [[25, 30, "+5"], [30, 32, "+2"]]}], None,
+                  [{"k": "numberline", "from": 59, "to": 65, "jumps": [[59, 60, "+1"], [60, 64, "+4"]]}], [{"k": "partwhole", "whole": 6, "parts": [2, "?"]}, {"k": "numberline", "from": 78, "to": 85}]],
+            youdo=[[{"k": "numberline", "from": 16, "to": 22}], [{"k": "tenframe", "count": 7, "count2": 5}], [{"k": "partwhole", "whole": 6, "parts": ["?", "?"]}],
+                   [{"k": "numberline", "from": 10, "to": 30}], None, [{"k": "bundles", "tens": 4, "ones": 7}], [{"k": "hundred", "end": 100}],
+                   [{"k": "numberline", "from": 17, "to": 23}], [{"k": "numberline", "from": 76, "to": 85}], None],
+            exit=[[{"k": "tenframe", "count": 8, "count2": 5}], [{"k": "numberline", "from": 18, "to": 23}]]))
+
+# page cap (G1: 5 pages): the column and "10 + ___" test formats stay on the main sheet; 28 + 7, 59 + 5 and the 2nd list go
+_ido, _wd, _yd = L["ido"], L["wedo"], L["youdo"]
+L["ido"] = _ido[:2]
+L["wedo"] = [_wd[0], _wd[2], _wd[1], _wd[4]]
+_col = _yd[9]; _col["stars"] = 2; _col["guide"] = _col["guide"].replace("★★★ ", "★★ ").replace(" Skip if overloaded.", "")
+L["youdo"] = _yd[:3] + [_col, _yd[4], _yd[3], _yd[5], _yd[7], _yd[8]]

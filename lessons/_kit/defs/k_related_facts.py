@@ -1,0 +1,261 @@
+"""Kindergarten · Related facts.
+Sources: WRM Y1 Spring Block 2 (Addition and subtraction within 20) Step 9 teaching slides, worksheet, TA pre-teach,
+answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two ten frames,
+part-whole models and bar models (whole on top, 2 parts below) for fact families within 20."""
+import svg
+from lessons import SBOX, BOX, choices, yes_no, _gd
+from defs.k_number_bonds_to_10 import wshapes
+from defs._k_w09 import tfn, trk, TF
+from defs._k_w13 import miss, sub_sent, two_col, MINUS
+from defs._yb26 import finish, W, big, bar2, nowrite, tf_rows
+
+M = MINUS
+T = lambda f: {"k": "tenframe", "count": f[0], "count2": f[1]}
+
+
+def add(a=None, b=None, c=None, eq_first=False):
+    return miss(a, b, c, eq_first=eq_first, bx=SBOX)
+
+
+def sub(w=None, a=None, b=None, eq_first=False):
+    return sub_sent(w, a, b, eq_first=eq_first, bx=SBOX)
+
+
+def fam4(w, a, b):
+    """the 4 related facts: 2 add (left), 2 subtract (right); answers to write."""
+    bw = '<span class="box" style="min-width:calc(1.5 * var(--ah) * var(--k) + 4mm)"></span>'
+    return two_col(miss(a, b, bx=bw) + miss(b, a, bx=bw), sub_sent(w, a, bx=bw) + sub_sent(w, b, bx=bw))
+
+
+def fam2(w, a, b):
+    """1 add fact and 1 subtract fact, stacked (fits a half-width Kindergarten cell)."""
+    return add(b, a) + sub(w, a)
+
+
+def pwm(whole, parts, r=34):
+    return svg.part_whole(whole, parts, r=r)
+
+
+def PW(w, a, b):
+    return {"k": "partwhole", "whole": w, "parts": [a, b]}
+
+
+def BM(w, a, b):
+    return {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": [a, b]}
+
+
+STEM = "___ and ___ make ___. ___ + ___ = ___. ___ − ___ = ___."
+
+L = dict(
+    id="K_Related_facts", warm_h=30, check_h=46,
+    tools=["tenframe", "counters", "partwhole", "barmodel"],
+    grade="Kindergarten",
+    title="Related facts",
+    ican="I can write 4 related facts for 2 parts and a whole.",
+    ccss="K.OA.A.3, 1.OA.B.3, 1.OA.B.4",
+    wrm="WRM Year 1 · Spring Block 2 · Step 9",
+    warm_domains=["Number", "Shape", "Compare", "Count in 10s"],
+    warm=[],
+    prereq=[
+        dict(q=f'4 + 5 = 9.<p class="big">5 + 4 = {SBOX}</p>', a="9", slide="4 + 5 = 9. 5 + 4 = ___"),
+        dict(q=f'Find the whole.<div class="vis">{pwm(None, [3, 4], r=26)}</div>', a="7", slide="3 and 4 make ___"),
+        dict(q=f'5 + 3 = 8.<p class="big">15 + 3 = {SBOX}</p>', a="18", slide="5 + 3 = 8. 15 + 3 = ___"),
+    ],
+    intro=dict(
+        vocab=[("part", "some of it"), ("whole", "all of it"), ("fact family", "the facts for the same 3 numbers")],
+        svg=svg.side_by_side(nowrite(tfn(10, cell=34, add=4, frames=2, per=1)), pwm(14, [10, 4], r=40), gap=40),
+        rule=f"10 and 4 make 14. 10 + 4 = 14 and 4 + 10 = 14. 14 {M} 10 = 4 and 14 {M} 4 = 10.",
+        stem=f"___ and ___ make ___. ___ + ___ = ___. ___ {M} ___ = ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Write the fact family for the ten frames.",
+             svg=svg.side_by_side(nowrite(tfn(10, cell=30, add=4, frames=2, per=1)), pwm(14, [10, 4], r=34), gap=30),
+             work=fam4(14, 10, 4), a=f"10 + 4 = 14, 4 + 10 = 14, 14 {M} 10 = 4, 14 {M} 4 = 10",
+             notes=f"DO: Point to the red, then the yellow. SAY: '10 and 4 make 14.' Write 10 + 4 = 14 and 4 + 10 = 14: the parts swap. "
+                   f"Cover the yellow with your hand: '14 {M} 4 = 10.' Cover the red: '14 {M} 10 = 4.' The whole comes first in a subtraction."),
+        dict(wide=True, prompt="Write the fact family for the bar model.", svg=bar2(17, 11, 6, unit=16),
+             work=fam4(17, 11, 6), a=f"11 + 6 = 17, 6 + 11 = 17, 17 {M} 11 = 6, 17 {M} 6 = 11",
+             notes=f"SAY: 'The top bar is the whole: 17. The 2 bars below are the parts: 11 and 6.' Point part, part, whole for each add fact, "
+                   f"then whole, part, part for each subtract fact. ASK: 'Which number is biggest? Where does it go?'"),
+    ],
+    wedo=[
+        dict(prompt="Write 2 facts.", svg=pwm(18, [10, 8], r=30), work=fam2(18, 10, 8),
+             a=f"8 + 10 = 18, 18 {M} 10 = 8",
+             notes="Partner A points to the parts, B says the add facts. Swap for the subtract facts: whole first."),
+        dict(prompt="Find the whole. Then write 2 facts.", svg=bar2(None, 4, 8, unit=18, h=70),
+             work=add(4, 8) + sub(12, 4), a=f"12. 4 + 8 = 12, 12 {M} 4 = 8",
+             notes="ASK: 'The parts are 4 and 8. What is the whole?' Count on from 8: 9, 10, 11, 12. Write 12 in the top bar."),
+        dict(prompt="Circle the 2 facts that match the ten frames.", svg=nowrite(tfn(15, cell=22, add=3, frames=2, per=1)),
+             work=choices(["15 + 3 = 18", f"15 {M} 3 = 18", f"18 {M} 15 = 3", "18 + 3 = 15"]), a=f"15 + 3 = 18 and 18 {M} 15 = 3",
+             notes="ASK: 'What is the whole? 18. What are the parts? 15 and 3.' Test each fact: does the whole come first in a subtract fact?"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write 2 facts.", svg=pwm(16, [10, 6], r=30), work=fam2(16, 10, 6),
+             a=f"6 + 10 = 16, 16 {M} 10 = 6"),
+        dict(stars=1, prompt="9 + 4 = 13. Write 2 more facts.", svg=nowrite(tfn(9, cell=22, add=4, frames=2, per=1)),
+             work=add(4, 9) + sub(13, 4), a=f"4 + 9 = 13, 13 {M} 4 = 9"),
+        dict(stars=1, prompt="Complete.", work=big(f"5 + 3 = 8") + big(f"15 + 3 = {SBOX}"), a="18"),
+        dict(stars=2, prompt="Write 2 facts for the bar model.", svg=bar2(18, 11, 7, unit=15), work=fam2(18, 11, 7),
+             a=f"7 + 11 = 18, 18 {M} 11 = 7"),
+        dict(stars=2, prompt="Complete. The whole comes first.", svg=bar2(19, 4, 15, unit=14),
+             work=add(eq_first=True) + sub(eq_first=True), a=f"19 = 4 + 15 (or 15 + 4), 15 = 19 {M} 4 (or 4 = 19 {M} 15)"),
+        dict(stars=2, prompt="Circle the facts that match. Circle all that match.", svg=pwm(17, [10, 7], r=28),
+             work=choices(["10 + 7 = 17", f"17 {M} 7 = 10", f"7 {M} 17 = 10", "7 + 10 = 17"]), a=f"10 + 7 = 17, 17 {M} 7 = 10, 7 + 10 = 17"),
+        dict(stars=3, prompt=f"Tiny says: “13 {M} 9 = 4, so 9 {M} 13 = 4.” Is Tiny right?", svg=pwm(13, [9, 4], r=28),
+             work=yes_no() + sub(13, 4), a=f"No. The whole comes first: 13 {M} 4 = 9."),
+        dict(stars=3, wide=True, prompt="Make your own. The whole is 20.", svg=pwm(20, [None, None], r=28),
+             work=two_col(add() + add(), sub() + sub()), a=f"Any 2 parts that make 20, e.g. 15 + 5 = 20, 5 + 15 = 20, 20 {M} 15 = 5, 20 {M} 5 = 15"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write the fact family.", svg=pwm(15, [10, 5], r=30), work=fam4(15, 10, 5),
+             a=f"10 + 5 = 15, 5 + 10 = 15, 15 {M} 10 = 5, 15 {M} 5 = 10"),
+        dict(wide=True, prompt="6 + 2 = 8. True or false?", work=tf_rows("2 + 6 = 8", f"8 {M} 6 = 2", f"6 {M} 8 = 2"), a="True · True · False"),
+    ],
+)
+
+# ---------- Guide D (Y1 Spr B2 Step 9), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 2 · Step 9 · Related facts"
+L["guide_url"] = "https://drive.google.com/file/d/1AjlEu557gt8kPh2-W7f2SDZ52KxtrcBf/view"
+L["guide"] = {
+    "Title": f"""<h4>Lesson in one sentence</h4><p>The same 3 numbers make a fact family: 2 add facts and 2 subtract facts. “___ and ___ make ___.”</p>
+<div class="dnm"><b>Do not miss:</b> in an add fact the parts can swap (10 + 4 = 4 + 10). In a subtract fact the whole comes first (14 {M} 4, never 4 {M} 14).</div>
+<h4>Key model</h4><p>Two ten frames, then the part-whole model, then the bar model (whole on top, parts below).</p>
+<h4>Avoid</h4><p>The word “commutative”. Numbers over 20.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>The parts can swap: 4 + 5 = 5 + 4.</li><li>Find the whole from 2 parts.</li><li>5 + 3 = 8, so 15 + 3 = 18.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot find a whole from 2 parts, stay there. Run the TA pre-teach: drop 5 counters on a part-whole mat and say the facts.</div>""",
+    "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>fact family</b> = the facts for the same 3 numbers</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the whole? What are the parts?”</li><li>“Can you swap the parts?”</li><li>“Which number comes first when we take away?”</li></ul>
+<h4>Routine</h4><p>Point part, part, whole (add). Point whole, part, part (subtract). Say each fact aloud.</p>""",
+    "I Do": f"""<h4>Teaching route</h4><ol><li>Ten frames: 10 red and 4 yellow make 14.</li><li>Write 2 add facts: swap the parts.</li><li>Cover a part: write 2 subtract facts, whole first.</li><li>Same facts from a bar model: whole on top.</li></ol>
+<h4>Watch for</h4><ul><li><b>4 {M} 14:</b> “Can we take 14 away from 4? The whole comes first.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to the parts, B says the add facts. Swap for the subtract facts.</p>
+<h4>Watch for</h4><ul><li><b>Circles 15 − 3 = 18:</b> “In a subtract fact the answer is a part, smaller than the whole.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and a part-whole mat on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: the fact family from a part-whole model. Leave the whole-first facts, Tiny and “make your own” until the 4 facts are secure.</p>""",
+    "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>15, 10, 5: all 4 facts. Shows: links add and subtract.</li><li>6 + 2 = 8: true, true, false. Shows: the whole comes first in a subtract fact.</li></ul>
+<h4>Show call</h4><p>“12 {M} 5 = 7. Write an add fact for the same family. How do you know?” (5 + 7 = 12: the same 3 numbers.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ and ___ make ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Ten frames, two colors of counters and a part-whole mat.</p>""",
+}
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we swap the parts: 4 + 5 and 5 + 4.", steps=["Read 4 + 5 = 9.", "The parts swap: 5 + 4.", "The whole is still 9."],
+        tools=[T((4, 5))], point="The parts can swap; the whole stays the same.", say="“4 and 5 make 9. Do 5 and 4 make 9?”",
+        ell="Frame: “5 and 4 make ___.”", tier2="4 red and 5 yellow counters: turn the frame round.", watch="Counting again from 1. Response: “Same counters, same whole.”"),
+    _gd(intro="In this problem we find the whole. The parts are 3 and 4.", steps=["Put 3 counters and 4 counters.", "Push them together.", "Count: 7."],
+        tools=[PW(7, 3, 4)], point="The whole is both parts together.", say="“3 and 4 make ___.”", ell="Point: part, part, whole.",
+        tier2="Real counters on a part-whole mat.", watch="Writing 1 (4 − 3). Response: “The whole is all of them.”",
+        stuck="Gate: if a whole from 2 parts is shaky, run the TA pre-teach first."),
+    _gd(intro="In this problem we use 5 + 3 = 8 to find 15 + 3.", steps=["5 + 3 = 8.", "15 is 10 and 5.", "10 and 8 make 18."],
+        tools=[T((10, 5))], point="15 + 3 is 10 more than 5 + 3.", say="“5 + 3 = 8. What is 10 more?”", ell="Frame: “15 + 3 = ___.”",
+        tier2="A full ten frame and 5 more, then add 3.", watch="Writing 8. Response: “Is there a full ten too?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, whole and fact family.", point="The same 3 numbers give 2 add facts and 2 subtract facts.",
+                       ell="Pre-teach part, whole, fact family. Hands apart for the parts, hands together for the whole.",
+                       student="“___ and ___ make ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: counters on a part-whole mat; move them, then write.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we write 4 facts for 10, 4 and 14.",
+        steps=["Count: 10 red and 4 yellow make 14.", "Add facts: 10 + 4 = 14, 4 + 10 = 14.", f"Cover the yellow: 14 {M} 4 = 10.", f"Cover the red: 14 {M} 10 = 4."],
+        tools=[T((10, 4)), PW(14, 10, 4)], point="2 parts and a whole give 4 facts: the parts swap in add facts.", say="“The whole comes first when we take away.”",
+        student=f"“10 and 4 make 14. 14 {M} 4 = 10.”", ell="Point part, part, whole as you read each fact.", tier2="Students build it with 2 colors of counters.",
+        watch=f"Writing 4 {M} 14. Response: “Which is the whole? It comes first.”"),
+    _gd(intro="In this problem we write 4 facts from a bar model.",
+        steps=["Top bar: the whole, 17.", "Bottom bars: the parts, 11 and 6.", "Add: 11 + 6 = 17, 6 + 11 = 17.", f"Subtract: 17 {M} 11 = 6, 17 {M} 6 = 11."],
+        tools=[BM(17, 11, 6)], point="A bar model shows the whole on top and the parts below: the same fact family.",
+        say="“Which bar is the whole? It is the long one.”", student=f"“11 and 6 make 17. 17 {M} 6 = 11.”", ell="Trace the whole bar, then each part bar.",
+        tier2="Build 17 with cubes: 11 red, 6 blue. Lay them under one long tower.", watch="Writing 11 + 17. Response: “Point: part, part, whole.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we write an add fact and a subtract fact for 10, 8 and 18.", steps=["Whole: 18. Parts: 10 and 8.", "Add: 8 + 10 = 18.", f"Subtract, whole first: 18 {M} 10 = 8.", "Say the other 2 facts aloud."],
+        tools=[PW(18, 10, 8)], point="Same 3 numbers, 4 facts.", say="“Point to the parts. Now the whole.”", student=f"“10 and 8 make 18. 18 {M} 8 = 10.”",
+        ell="Partners say each fact before writing.", tier2="A full ten frame and 8 more.", watch="Writing 18 + 8. Response: “18 is the whole. Add the parts.”"),
+    _gd(intro="In this problem we find the whole. Then we write 2 facts.", steps=["Parts: 4 and 8.", "Count on from 8: 9, 10, 11, 12.", "Write 12 in the top bar.", f"Write 4 + 8 = 12 and 12 {M} 4 = 8."],
+        tools=[BM("?", 4, 8)], point="The whole is the parts together.", say="“The parts are 4 and 8. What is the whole?”", student=f"“4 and 8 make 12.”",
+        ell="Frame: “The whole is ___.”", tier2="4 cubes and 8 cubes: join and count.", watch="Writing 4 (8 − 4). Response: “The whole is all of it.”"),
+    _gd(intro="In this problem we circle the 2 facts that match.", steps=["Whole: 18. Parts: 15 and 3.", "Read each fact.", "Same 3 numbers, whole in the right place? Circle it."],
+        tools=[T((15, 3))], point="A subtract fact starts with the whole and ends with a part.", say="“Does the whole come first in this one?”",
+        student=f"“15 + 3 = 18 matches. 18 {M} 15 = 3 matches.”", ell="Read each fact chorally.", tier2="Test each one with the counters.",
+        watch=f"Circling 15 {M} 3 = 18. Response: “Can you take away and get more?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we write 2 facts for 10, 6 and 16.", steps=["Whole: 16. Parts: 10 and 6.", "Add: 6 + 10 = 16.", f"Subtract, whole first: 16 {M} 10 = 6."],
+        tools=[PW(16, 10, 6)], point="★ Fact family from a part-whole model.", ell="Frame: “10 and 6 make 16.”", tier2="Counters on a part-whole mat.",
+        tell="“Add: part + part. Subtract: whole first.”", watch=f"Writing 6 {M} 16. Response: “Whole first.”"),
+    _gd(intro="In this problem we use 9 + 4 = 13 to write 2 more facts.", steps=["Swap the parts: 4 + 9 = 13.", f"Take away the yellow: 13 {M} 4 = 9."],
+        tools=[T((9, 4))], point="★ One fact gives the others.", ell="Point to the red and yellow.", tier2="Cover the yellow with a hand.",
+        tell="“Use the same 3 numbers.”", watch="Writing 9 + 4 again. Response: “Swap the parts.”"),
+    _gd(intro="In this problem we use 5 + 3 = 8 to find 15 + 3.", steps=["5 + 3 = 8.", "15 + 3 has 10 more.", "10 and 8 make 18."],
+        tools=[T((10, 5))], point="★ A fact within 10 helps a fact within 20.", ell="Frame: “15 + 3 = ___.”", tier2="A full ten frame and 5, then 3 more.",
+        tell="“Look at the ones: 5 + 3.”", watch="Writing 8. Response: “Where is the 10?”"),
+    _gd(intro="In this problem we write 2 facts from a bar model.", steps=["Top: 18. Bottom: 11 and 7.", "Add: 7 + 11 = 18.", f"Subtract, whole first: 18 {M} 11 = 7."],
+        tools=[BM(18, 11, 7)], point="★★ Bar model: whole on top.", ell="Trace the whole bar.", tier2="Cubes: 11 and 7 under a tower of 18.",
+        tell="“The long bar is the whole.”", watch="Writing 11 + 18. Response: “Parts are the short bars.”"),
+    _gd(intro="In this problem the whole comes first in every fact.", steps=["The whole is 19.", "19 = 4 + 15.", f"15 = 19 {M} 4."],
+        tools=[BM(19, 4, 15)], point="★★ = means “is the same as”: the whole can come first.", ell="Read “19 is the same as 4 plus 15.”",
+        tier2="Give the first number of each fact.", tell="“Read the = as “is the same as”.”", watch="Writing 23 = 4 + 19. Response: “Which is the whole?”"),
+    _gd(intro="In this problem we circle all the facts that match. Tests ask it this way.", steps=["Whole: 17. Parts: 10 and 7.", "Check each fact.", "Circle every one that matches."],
+        tools=[PW(17, 10, 7)], point="★★ More than one can be right.", ell="Teach “all”: every one.", tier2="Read each fact; point to the numbers on the model.",
+        tell="“There is more than one answer.”", watch=f"Circling 7 {M} 17 = 10. Response: “Whole first.”"),
+    _gd(intro=f"In this problem we check Tiny. Is 9 {M} 13 = 4?", steps=["The whole is 13.", "The whole comes first.", f"13 {M} 9 = 4, not 9 {M} 13.", "Circle No."],
+        tools=[PW(13, 9, 4)], point="★★★ The parts can swap in add facts, not in subtract facts.", ell="Frame: “Tiny is wrong because ___.”",
+        tier2="9 counters: can you take 13 away?", tell="“Can you take 13 away from 9?”", watch="Circling Yes. Response: “Try it with counters.”",
+        reveals="Knows the whole comes first. Skip if overloaded."),
+    _gd(intro="In this problem we choose 2 parts that make 20. Then we write 4 facts.", steps=["Choose 2 parts that make 20.", "Write them in the circles.", "Write 2 add and 2 subtract facts."],
+        tools=[PW(20, "?", "?"), T((10, 10))], point="★★★ Any 2 parts that make 20 give a fact family.", ell="Frame: “___ and ___ make 20.”",
+        tier2="Give 2 full ten frames: move some counters to make 2 parts.", tell="“Check: do your parts make 20?”",
+        watch="Parts that make 19 or 21. Response: “Count both parts together.”", reveals="Makes own fact family. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we write 4 facts for 10, 5 and 15.", steps=["Whole 15, parts 10 and 5.", "2 add facts.", "2 subtract facts."],
+        tools=[PW(15, 10, 5)], point="Fact family from a part-whole model.", reveals="All 4 facts. Students who write 5 − 15 need tomorrow's pre-teach.",
+        ell="Read aloud.", tier2="Read aloud; allow counters.", watch="Whole last in a subtract fact. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we decide true or false.", steps=["6 and 2 make 8.", "Check each fact.", "Whole first in subtract facts."],
+        tools=[PW(8, 6, 2)], point="The whole comes first in a subtract fact.", reveals="True, true, false.", ell="Teach “true” (thumbs up) and “false” (thumbs down).",
+        tier2="Read aloud; allow counters.", watch=f"Circling True for 6 {M} 8 = 2. Note it for tomorrow."),
+]): p["guide"] = g
+
+from defs._k_w09 import tfn as _tfn  # noqa: E402
+finish(L, "In this lesson we will write related facts. We use 2 parts and a whole.",
+       [W(f'Count the counters.<div class="vis">{_tfn(9, cell=30)}</div><p class="big">{SBOX}</p>', "9", "Count the counters.", "Number", "fluency"),
+        W(f'Circle the <b>circle</b>.<div class="vis">{wshapes("tri", "square", "circle")}</div>', "the circle (3rd shape)", "Circle the circle.", "Shape", "last term"),
+        W(f'Circle the <b>smaller</b> number.{choices([17, 12])}', "12", "Circle the smaller number: 17 or 12.", "Compare", "last month"),
+        W(f'Count in 10s.<div class="vis">{trk([30, 40, None, 60], cell=62, h=58, fs=27)}</div>', "50", "Count in 10s: 30, 40, ___, 60", "Count in 10s", "last week")],
+       "count, shape, compare, count in 10s",
+       "Read every box aloud. Let students point first. Help: touch each counter; trace each shape with a finger; find both numbers on a number track; count in 10s on fingers.",
+       {})
+
+# Page cap (K: 4 pages). Kindergarten number sentences with 2-digit numbers fill a half-width cell, so the sheet keeps
+# 1 I Do (ten frames), the bar-model fact family as the first We Do (full width), and short problems first in You Do.
+_i, _w, _y = L["ido"], L["wedo"], L["youdo"]
+_bar = _i[1]
+_bar["notes"] = _bar["notes"]
+L["ido"] = [_i[0]]
+_w[1]["work"] = add(4, 8)
+_w[1]["a"] = "12. 4 + 8 = 12"
+_w[1]["guide"] = _w[1]["guide"].replace(f"Write 4 + 8 = 12 and 12 {M} 4 = 8.", "Write 4 + 8 = 12.").replace("Then we write 2 facts.", "Then we write the add fact.")
+_w[1]["prompt"] = "Find the whole. Then write the add fact."
+L["wedo"] = [_bar, _w[2], _w[1], _w[0]]
+L["youdo"] = [_y[2], _y[0], _y[1], _y[5], _y[3], _y[4], _y[6], _y[7]]
+# short first ★ and first ★★ (they stay on the sheet), test-style choices
+L["youdo"][0] = dict(stars=1, prompt="5 + 3 = 8. What is 15 + 3? Circle it.", work=choices([8, 13, 18]), a="18",
+    guide=_gd(intro="In this problem we use 5 + 3 = 8 to find 15 + 3.", steps=["5 + 3 = 8.", "15 is 10 and 5.", "10 and 8 make 18.", "Circle 18."],
+              tools=[T((10, 5))], point="★ A fact within 10 helps a fact within 20: 15 + 3 is 10 more than 5 + 3.", ell="Frame: “15 + 3 = ___.”",
+              tier2="A full ten frame and 5, then 3 more.", tell="“Look at the ones: 5 + 3.”", watch="Circling 8. Response: “Where is the 10?”"))
+L["youdo"].insert(3, dict(stars=2, prompt=f"10 + 7 = 17. What is 17 {M} 7? Circle it.", work=choices([7, 10, 24]), a="10",
+    guide=_gd(intro=f"In this problem we use 10 + 7 = 17 to find 17 {M} 7.", steps=["The whole is 17.", "The parts are 10 and 7.", "Take away the part 7: the other part is left.", "Circle 10."],
+              tools=[PW(17, 10, 7), T((10, 7))], point="★★ An add fact tells you the subtract fact: take away one part, the other part is left.",
+              ell=f"Frame: “17 {M} 7 = ___.”", tier2="A full ten frame and 7 more: cover the 7.", tell="“Same 3 numbers. Which part is left?”",
+              watch="Circling 24 (adding). Response: “Take away makes it smaller.”")))
+L["exit"] = [L["exit"][1], L["exit"][0]]
+# Extra Practice cap (2 pages): 6 You Do problems in all
+_y = L["youdo"]
+L["youdo"] = [_y[0], _y[1], _y[3], _y[4], _y[5], _y[7]]
+_y = L["youdo"]
+_y[1] = dict(stars=1, prompt=f"6 + 4 = 10. What is 10 {M} 4? Circle it.", svg=nowrite(tfn(6, cell=30, add=4)), work=choices([4, 6, 14]), a="6",
+    guide=_gd(intro=f"In this problem we use 6 + 4 = 10 to find 10 {M} 4.", steps=["The whole is 10.", "The parts are 6 and 4.", "Take away the 4 yellow: 6 are left.", "Circle 6."],
+              tools=[T((6, 4)), PW(10, 6, 4)], point="★ Take away one part: the other part is left.", ell=f"Frame: “10 {M} 4 = ___.”",
+              tier2="Cover the yellow counters with a hand.", tell="“Which part is left?”", watch="Circling 14. Response: “Take away makes it smaller.”"))
+L["youdo"] = [_y[0], _y[1], _y[2], _y[3], _y[5]]
+L["exit"] = L["exit"][:1]          # Kindergarten: one exit problem (Extra Practice cap); the fact family is in I Do and We Do
+L["guide"]["Exit"] = (f"<h4>Exit ticket (about 3 minutes)</h4><ul><li>6 + 2 = 8: true, true, false. Shows: same 3 numbers, and the whole comes first in a subtract fact.</li></ul>"
+                      f"<h4>Show call</h4><p>“12 {M} 5 = 7. Write an add fact for the same family. How do you know?” (5 + 7 = 12: the same 3 numbers.)</p>")

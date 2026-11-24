@@ -7,6 +7,7 @@ from lessons import SBOX, lines, yes_no, _gd, choices
 from defs._g1_w10 import bridge_line, eq, eqs
 from defs._k_w09 import tfn, b10, _w
 import re
+from defs._yb26 import nowrite
 
 
 def tall(s, pad=18):
@@ -24,21 +25,12 @@ L = dict(
     ican="I can use a bond to 10 to add to the next 10.",
     ccss="1.NBT.C.4, 1.OA.C.6",
     wrm="WRM Year 2 · Autumn Block 2 · Step 8",
-    warm_domains=["Money", "Time", "Length", "Shapes"],
-    warm=[
-        dict(low=dict(q=f'A nickel is worth<p class="big">{SBOX} cents</p>', a="5", slide="A nickel is worth ___ cents."),
-             high=dict(q=f'Which is more money?{choices(["1 dime", "3 nickels"])}', a="3 nickels (15 cents)", slide="Which is more money: 1 dime or 3 nickels?")),
-        dict(low=dict(q=f'What month comes after <b>January</b>?{choices(["February", "December"])}', a="February", slide="What month comes after January? February or December?"),
-             high=dict(q=f'What month is 2 months after <b>March</b>?{choices(["April", "May"])}', a="May", slide="What month is 2 months after March? April or May?")),
-        dict(low=dict(q=f'Which is <b>shorter</b>?{choices(["a key", "a broom"])}', a="a key", slide="Which is shorter: a key or a broom?"),
-             high=dict(q=f'Ribbons: red 9 cubes, blue 6 cubes, green 8 cubes. Which is the <b>longest</b>?{choices(["red", "blue", "green"])}', a="red (9 cubes)", slide="Ribbons: red 9 cubes, blue 6 cubes, green 8 cubes. Which is the longest?")),
-        dict(low=dict(q=f'A square has {SBOX} sides.', a="4", slide="A square has ___ sides."),
-             high=dict(q=f'Which shape has <b>5</b> sides?{choices(["a hexagon", "a pentagon"])}', a="a pentagon", slide="Which shape has 5 sides: a hexagon or a pentagon?")),
-    ],
+    warm_domains=["Add", "Money", "Compare", "Add tens"],
+    warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<div class="vis">{tfn(7, cell=26)}</div><p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
-        dict(q=f'<p class="big">57 has {SBOX} ones</p>', a="7", slide="How many ones in 57?"),
-        dict(q=f'The <b>next 10</b> after 43 is<p class="big">{SBOX}</p>', a="50", slide="What is the next 10 after 43?"),
+        dict(q=f'How many ones in 57?<p class="big">{SBOX}</p>', a="7", slide="How many ones in 57?"),
+        dict(q=f'What is the <b>next 10</b> after 43?<p class="big">{SBOX}</p>', a="50", slide="What is the next 10 after 43?"),
     ],
     intro=dict(
         vocab=[("bond to 10", "2 numbers that make 10"), ("next 10", "the multiple of 10 just after"), ("multiple of 10", "10, 20, 30 ...")],
@@ -47,9 +39,9 @@ L = dict(
         stem="The bond to 10 for ___ is ___. I need to add ___ to get to the next 10.",
     ),
     ido=[
-        dict(prompt="Use the ten frames.", svg=tfn(16, cell=28, add=4, per=2), work=eqs("6 + 4 = {B}", "16 + 4 = {B}"), a="10 · 20",
+        dict(prompt="Use the ten frames.", svg=nowrite(tfn(16, cell=28, add=4, per=2)), work=eqs("6 + 4 = {B}", "16 + 4 = {B}"), a="10 · 20",
              notes="SAY: '6 and 4 make 10. 16 has 6 ones, so 16 + 4 fills the frame: 20.' ASK: 'What would 26 + 4 be?' (30)."),
-        dict(prompt="Use the number line. Work out 43 + ___ = 50.", svg=tall(bridge_line(40, 50, hops=[(43, 50)], unit=46)), work=eq(STEM) + eq("43 + {B} = 50"),
+        dict(prompt="Use the number line. Work out 43 + ___ = 50.", svg=tall(bridge_line(40, 50, hops=[(43, 50)], unit=46)), work=eq("43 + {B} = 50"),
              a="The bond to 10 for 3 is 7. 43 + 7 = 50.",
              notes="THINK ALOUD: '43 has 3 ones. The bond to 10 for 3 is 7. I add 7 to get to 50.' Jump from 43 to 50 and label it +7."),
         dict(prompt="Add ones to make the next 10.", svg=b10(57, s=13, add=3), work=eq("57 + {B} = 60"), a="3",
@@ -164,3 +156,38 @@ for p, g in zip(L["exit"], [
     _gd(point="Missing number first.", reveals="7, bond for 3 is 7.", ell="Read aloud; point to the box.", tier2="Read aloud; allow a bond strip.",
         watch="Writing 113 or 3. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- New design (yb26): spaced warm-up, student line, intro + tools on every problem, test formats ----------
+from defs._yb26 import finish, W, big, coins_row, mc  # noqa: E402
+from defs._yb22 import fix_prompts  # noqa: E402
+from lessons import BOX  # noqa: E402
+
+L["youdo"][5] = dict(stars=2, prompt="Circle the number that makes the next 10.", work=f'<p class="big">64 + {SBOX} = 70</p>' + mc([4, 6, 16]),
+    a="b) 6", guide=_gd(intro="In this problem we choose the number that makes the next 10. Tests ask it this way.",
+        steps=["Look at the ones: 64 has 4 ones.", "The bond to 10 for 4 is 6.", "64 + 6 = 70.", "Circle b) 6."],
+        tools=[{"k": "numberline", "from": 60, "to": 70, "jumps": [[64, 70, "+?"]]}, {"k": "bundles", "tens": 6, "ones": 4}],
+        point="The next 10 needs the bond to 10 for the ones digit.", ell="Read each choice aloud. Frame: “The bond to 10 for 4 is ___.”",
+        tier2="Build 64 with base 10. Add ones until the ten is full.", tell="“Check each choice. Only one makes 70.”",
+        watch="Circling 4 (same as the ones). Response: “4 + 4 is 8, not 10.”"))
+fix_prompts(L)
+finish(L, "In this lesson we will add to the next 10. We use a bond to 10.",
+       [W(big("8 + 2 ="), "10", "8 + 2 = ___", "Add", "fluency", calc=True),
+        W(f'How much money?<div class="vis">{coins_row(4, 10, r=28)}</div><p class="big">{BOX} dirhams</p>', "40 dirhams", "How much money? 4 coins of 10 dh.", "Money", "last term"),
+        W(f'Circle the <b>greater</b> number.{choices([58, 85])}', "85", "Circle the greater number: 58 or 85.", "Compare", "last month"),
+        W(big("60 + 30 ="), "90", "60 + 30 = ___", "Add tens", "last week", calc=True)],
+       "add, money, compare, add tens",
+       "Read every box aloud. Let students point first. Help: a ten frame for 8 + 2; count the coins in 10s; compare the tens first; 6 tens and 3 tens with rods.",
+       dict(prereq=["In this problem we find the bond to 10 for 7.", "In this problem we find the ones in 57.", "In this problem we find the next 10 after 43."],
+            ido=["In this problem we add to 10, then to 20, with ten frames.", "In this problem we find 43 + ___ = 50 on a number line.", "In this problem we add ones to 57 to make 60."],
+            wedo=["In this problem we add ones to 84 to make 90.", "In this problem we find the next 10 after 37.", "In this problem we check Rosie.", "In this problem we find ___ + 26 = 30."],
+            youdo=["In this problem we draw 2 counters to make 30.", "In this problem we draw ones to make 70.", "In this problem we write the next 10.",
+                   "In this problem we use a number line to make 40.", "In this problem we fill in the missing numbers.", "",
+                   "In this problem we write 3 more facts like Max.", "In this problem we check Sam."],
+            exit=["In this problem we find 67 + ___ = 70.", "In this problem we find ___ + 53 = 60 and say the bond."]),
+       dict(prereq=[[{"k": "tenframe", "count": 7}], [{"k": "bundles", "tens": 5, "ones": 7}], [{"k": "hundred", "end": 100, "window": [41, 50]}]],
+            ido=[[{"k": "tenframe", "count": 10, "count2": 6}], [{"k": "numberline", "from": 40, "to": 50, "jumps": [[43, 50, "+7"]]}], [{"k": "bundles", "tens": 5, "ones": 7}]],
+            wedo=[[{"k": "bundles", "tens": 8, "ones": 4}], [{"k": "hundred", "end": 100, "window": [31, 40]}], [{"k": "numberline", "from": 70, "to": 80, "jumps": [[72, 80, "+8"]]}],
+                  [{"k": "numberline", "from": 20, "to": 30}]],
+            youdo=[[{"k": "tenframe", "count": 10, "count2": 8}], [{"k": "bundles", "tens": 6, "ones": 4}], [{"k": "hundred", "end": 100}],
+                   [{"k": "numberline", "from": 30, "to": 40}], [{"k": "tenframe", "count": 7}], None, [{"k": "hundred", "end": 100}], [{"k": "numberline", "from": 50, "to": 60}]],
+            exit=[[{"k": "numberline", "from": 60, "to": 70}], [{"k": "tenframe", "count": 3}]]))
