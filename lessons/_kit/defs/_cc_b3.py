@@ -306,11 +306,11 @@ def ruler_in(inches=6, obj=None, u=84, start=0, quarter=True, kind="pencil", fil
     arrow: a value to point at with a red arrow under the ruler (for "what mark is this?")."""
     x0 = 30
     oy = 16
-    ry = oy + 46 if obj else 16
-    rh = 70
+    ry = oy + 50 if obj else 16
+    rh = 84
     b = ""
     if obj:
-        b += _pencil(x0 + start * u, x0 + (start + obj) * u, oy, 30, fill, kind)
+        b += _pencil(x0 + start * u, x0 + (start + obj) * u, oy, 34, fill, kind)
         if guide:
             for v in (start, start + obj):
                 b += f'<line x1="{x0 + v * u:.1f}" y1="{oy + 30}" x2="{x0 + v * u:.1f}" y2="{ry}" stroke="{RED}" stroke-width="2" stroke-dasharray="5 4"/>'
@@ -318,10 +318,10 @@ def ruler_in(inches=6, obj=None, u=84, start=0, quarter=True, kind="pencil", fil
     step = 4 if quarter else 2
     for i in range(inches * step + 1):
         x = x0 + i * u / step
-        k = 36 if i % step == 0 else 24 if (i * 2) % step == 0 else 14
+        k = 44 if i % step == 0 else 30 if (i * 2) % step == 0 else 18
         b += f'<line x1="{x:.1f}" y1="{ry}" x2="{x:.1f}" y2="{ry + k}" stroke="{INK}" stroke-width="{2.6 if i % step == 0 else 1.8}"/>'
         if i % step == 0 and labels:
-            b += T(x, ry + rh - 8, i // step, 22)
+            b += T(x, ry + rh - 8, i // step, 28)
     b += T(x0 + inches * u - 10, ry + rh - 34, "in", 16, "400", anchor="end") if False else ""
     H = ry + rh + 6
     if arrow is not None:
