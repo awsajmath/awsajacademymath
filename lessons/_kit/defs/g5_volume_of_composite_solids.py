@@ -23,6 +23,7 @@ def _missing():
     boxes = [(0, 0, 0, 4, 3, 2, "N"), (0, 0, 2, 2, 3, 5, "N")]
     la = [("4 cm", (0, 0, 0), (4, 0, 0), None, "below"), ("2 cm", (4, 3, 0), (4, 3, 2), None, "right"),
           ("3 cm", (4, 0, 0), (4, 3, 0), None, "slant"), ("2 cm", (0, 3, 5), (2, 3, 5), None, "above"),
+          ("3 cm", (2, 0, 5), (2, 3, 5), None, "right"),
           ("5 cm", (0, 0, 0), (0, 0, 5), "#c0392b", "left")]
     return prisms(boxes, la, s=30)
 
