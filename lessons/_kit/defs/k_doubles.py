@@ -47,29 +47,29 @@ L = dict(
     intro=dict(
         vocab=[("double", "2 groups the same, added"), ("the same", "equal: not more, not fewer"), ("add", "put together")],
         svg=svg.side_by_side(domino(3, 3, s=44), dbl_frame(3, cell=60), gap=50),
-        rule="A double is 2 groups that are the same. Double 3 is 3 + 3 = 6.",
+        rule="A double is 2 groups that are the same.",
         stem="Double ___ is ___. ___ + ___ = ___.",
     ),
     ido=[
-        dict(prompt="Circle double or not double. Complete.", svg=domino(2, 2),
-             work=choices(["double", "not double"]) + DS(2), a="double. Double 2 is 4.",
+        dict(prompt="Complete the sentence.", svg=domino(2, 2),
+             work=DS(2), a="Double 2 is 4.",
              notes="2 dots and 2 dots: the same. It is a double. 2 + 2 = 4."),
         dict(prompt="Complete the sentences.", svg=dbl_frame(5),
              work=DS(5) + AS(5), a="Double 5 is 10. 5 + 5 = 10.",
              notes="5 on top, 5 below: the same. A full ten frame: 10."),
-        dict(prompt="Complete the sentences.", svg=two_rows(7, 7),
-             work=DS(7) + AS(7), a="Double 7 is 14. 7 + 7 = 14.",
+        dict(prompt="Complete the sentence.", svg=two_rows(7, 7),
+             work=DS(7), a="Double 7 is 14. (7 + 7 = 14)",
              notes="7 red, 7 blue: the same. Count all: 14."),
     ],
     wedo=[
-        dict(prompt="Complete the sentences.", svg=hands(2, 2),
-             work=DS(2) + AS(2), a="Double 2 is 4. 2 + 2 = 4.",
+        dict(prompt="Complete the sentence.", svg=hands(2, 2),
+             work=DS(2), a="Double 2 is 4. (2 + 2 = 4)",
              notes="2 fingers and 2 fingers: the same. Count all: 4."),
         dict(prompt="Is it a double? Circle yes or no.", svg=domino(3, 4),
              work=choices(["yes", "no"]), a="No. 3 and 4 are not the same.",
              notes="3 dots and 4 dots: not the same. Not a double."),
         dict(prompt="Tiny says double 4 is 44. Circle True or False.", svg=dbl_frame(4),
-             work=TF + DS(4), a="False. Double 4 is 8.",
+             work=TF, a="False. Double 4 is 8.",
              notes="Double 4 is 4 + 4: count all the counters, 8."),
         dict(prompt="Draw 3 counters on top. Draw 3 below.", svg=EMPTY,
              work=DS(3), a="Double 3 is 6.",
@@ -92,7 +92,7 @@ L = dict(
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
         dict(stars=3, prompt="Mo has 1 cookie. Now Mo has 3. Mo says: “I doubled it.” Circle True or False.",
              svg=svg.side_by_side(group("cookie", 1, s=50), group("cookie", 3, s=50), gap=70),
-             work=TF + DS(1), a="False. Double 1 is 2, not 3."),
+             work=TF, a="False. Double 1 is 2, not 3."),
     ],
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=two_rows(6, 6),
@@ -117,7 +117,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = 2 groups the same, added</li><li><b>the same</b> = equal: not more, not fewer</li><li><b>add</b> = put together</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the 2 groups the same?”</li><li>“Double ___ is ___.”</li><li>“How do you know it is a double?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Show doubles on fingers and dice games.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Look at 2 groups: the same or not?</li><li>The same: it is a double.</li><li>Count all: Double 2 is 4.</li><li>Ten frame: the same on each row.</li><li>Bigger doubles: 2 rows of 7.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Look at 2 groups: the same or not?</li><li>The same: it is a double.</li><li>Count all: Double 2 is 4.</li><li>Ten frame: the same on each row.</li><li>Say the addition too: 5 + 5 = 10.</li></ol>
 <h4>Watch for</h4><ul><li><b>Calls any 2 groups a double:</b> “Are they the same? Match them one to one.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Roll 2 dice. A double scores a point. Say “Double ___ is ___.” First to 3 points wins.</p>
 <h4>Watch for</h4><ul><li><b>“Double 4 is 44”:</b> “Double means 4 + 4. Build it on the ten frame.”</li><li><b>Not the same called a double (3 and 4):</b> line up the dots one to one.</li></ul>""",
@@ -156,7 +156,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: double, the same, a
                        tier2="Model before procedure: make 2 equal towers of cubes, put them side by side, then join and count.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we look at a domino: 2 and 2.",
-        steps=["Count each side: 2 and 2.", "They are the same: circle double.", "Count all: 4.", "Write 4."],
+        steps=["Count each side: 2 and 2.", "They are the same: say “double”.", "Count all: 4.", "Write 4."],
         tools=[DOTS(2, 2)],
         point="2 groups the same is a double. We match them one to one to check.", say="“Are the 2 sides the same? Then it is a double.”", student="“Double 2 is 4.”",
         ell="Two hands side by side for “the same”.", tier2="Put counters on each dot; match them in pairs.",
@@ -168,7 +168,7 @@ for p, g in zip(L["ido"], [
         ell="Students show 5 and 5 on fingers.", tier2="Build 5 + 5 on a real ten frame.",
         watch="Writing 55. Response: “Double 5 is 5 + 5. Count the ten frame.”"),
     _gd(intro="In this problem we double 7: 2 rows of 7.",
-        steps=["Count the top row: 7.", "Count the bottom row: 7. The same.", "Count all: 14.", "Write 14 twice."],
+        steps=["Count the top row: 7.", "Count the bottom row: 7. The same.", "Count all: 14.", "Write 14."],
         tools=[{"k": "counters", "n": 14, "rows": 7}, TFK(14)],
         point="Bigger doubles work the same way: 7 and 7 more.", say="“Is each row the same? Count on from 7.”", student="“Double 7 is 14.”",
         ell="Frame: “Double 7 is 14.” Choral.", tier2="Count on from 7: 8, 9 … 14 on a number track.",
@@ -188,7 +188,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “3 and 4 are not the same.”", tier2="Counters on each dot; pair them up: 1 is left.",
         watch="Circling yes. Response: “Count each side. Are they the same?”"),
     _gd(intro="In this problem Tiny says double 4 is 44.",
-        steps=["Count the top row: 4.", "Count the bottom row: 4.", "Count all: 8, not 44.", "Circle False. Write 8."],
+        steps=["Count the top row: 4.", "Count the bottom row: 4.", "Count all: 8, not 44.", "Circle False. Say: “Double 4 is 8.”"],
         tools=[TFK(8)],
         point="Double 4 is 4 + 4 = 8: we add the groups, we do not write the digit twice.", say="“Is 44 the same as 4 and 4 more?”",
         ell="Thumbs down for false. Frame: “Tiny is wrong. Double 4 is 8.”", tier2="Build 4 + 4 on a ten frame.",
@@ -230,7 +230,7 @@ for p, g in zip(L["youdo"], [
         tell="“Fill the ten frame. Count 1 row.”", ell="Frame: “Double 5 is 10.”", tier2="Fill a real ten frame; count 1 row.",
         watch="Writing 20. Response: “The answer is 10. Count 1 row.”"),
     _gd(intro="In this problem Mo had 1 cookie. Now Mo has 3.", point="★★★ Double 1 is 2, not 3: Mo added 2 more, not the same again.", reveals="Checks a double claim. Skip if overloaded.",
-        steps=["Mo started with 1.", "Double 1 is 1 + 1 = 2.", "Mo has 3, not 2.", "Circle False. Write 2."], tools=[DOTS(1, 1), {"k": "counters", "n": 3}],
+        steps=["Mo started with 1.", "Double 1 is 1 + 1 = 2.", "Mo has 3, not 2.", "Circle False."], tools=[DOTS(1, 1), {"k": "counters", "n": 3}],
         tell="“Double means the same again.”", ell="Frame: “Mo is wrong. Double 1 is 2.”", tier2="1 counter and 1 more: how many?",
         watch="Circling True. Response: “Is 3 the same as 1 and 1?”"),
 ]): p["guide"] = g
@@ -252,3 +252,5 @@ _wide3(L)
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
+# K cap: 1 sentence per problem except Double 5 (2 lines); 2 I Do (QA g6 above), 4 We Do, 5 You Do
+_remove(L, "youdo", [1, 2])       # double or not (as We Do 2) and hands 3 + 3 (as We Do 1)

@@ -219,20 +219,20 @@
   "checked": "2026-11-24 22:31"
  },
  "G1_Compare_numbers": {
-  "hash": "936ce7e142727d1810f8e78056c528c5ac3bef72d935819b824acae2f31425d6",
+  "hash": "bd54c9fb541170636cc8e3f73a87ce812e0373f22df3f0473525f973c9aca2f9",
   "pass": false,
   "reasons": [
-   "layout: 3 FAIL (p0  pages: 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice); p5 We Do 4 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p0  pages: renderer could not keep the sheet within its page cap)"
+   "layout: 5 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 21.3 mm below the page body; p1 Check B overflow: problem ends 18.5 mm below the page body ...)"
   ],
-  "checked": "2026-11-24 20:59"
+  "checked": "2026-11-24 22:38"
  },
  "G1_Estimate_numbers_on_a_number_line": {
-  "hash": "9fec17552dc4a194f13aae31747c5e27da1b5a22836ee15586e5928f92f4f87c",
+  "hash": "b3a0d1f40b5951f90f484ba6fc077a7014519d46ea039f7cbbccfdab8ddd5730",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p2 I Do 1 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p5 Exit 1 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
+   "layout: 2 FAIL (p1  overflow: content runs past the page body (renderer report); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
-  "checked": "2026-11-24 20:59"
+  "checked": "2026-11-24 22:43"
  },
  "PK_1_more": {
   "hash": "90b8b94b23bdf97c9e1f2dd28d791ba3b716d8195a2b0379de6d28848c01b251",
@@ -558,20 +558,16 @@
   "checked": "2026-11-24 22:32"
  },
  "G1_Count_faces_on_3D_shapes": {
-  "hash": "0c423e051040dadcf92157d1795fe6b2f4cd4864c6eec1c5ec7cf9b2d7df40dd",
-  "pass": false,
-  "reasons": [
-   "layout: 5 FAIL (p1 Warm-up 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p1 Warm-up 4 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more); p2 Extra You Do 8 center: picture off center: 8.0 mm left, 118.7 mm right ...)"
-  ],
-  "checked": "2026-11-24 20:58"
+  "hash": "b4d244517fe153607cdabf18543392c5f279f669e48413b6bc1825fab3ea03df",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:38"
  },
  "G1_Lines_of_symmetry_on_shapes": {
-  "hash": "d24599d4b8e0fceeb3ed1543b864e3a91dddf89108a8edb898488d748b2dcba9",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p1 Warm-up 2 num-size: digits 7.0 mm tall beside 18.0 mm boxes (ratio 0.39, want 0.5 or more))"
-  ],
-  "checked": "2026-11-24 20:58"
+  "hash": "92aaf11209f91a80860cf74b50b3bdb190cede5f8f5f2af33c1ea07504056f39",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:43"
  },
  "G5_2_step_function_machines": {
   "hash": "f155cd2d073ea89afeb2892daab8a977315a0844bd2da70442de974e98b54f3b",
@@ -913,10 +909,10 @@
   "checked": "2026-11-24 20:58"
  },
  "G1_Draw_2D_shapes": {
-  "hash": "363994cc042e9500afd41e8d2546fd1de49660d8d9e08f797cf957b401cba28b",
+  "hash": "140b93e15ed69f570634b81cd30d9679b3a86e93f2ce2b84cb90cb892a590132",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-24 22:42"
  },
  "PK_Combine_shapes_with_4_sides": {
   "hash": "ff3da36350f54108f449eec9a80b861b000a9f252020d7bb3b28a57258e3a200",
@@ -1052,10 +1048,10 @@
   "checked": "2026-11-24 22:23"
  },
  "G1_Count_in_2s_5s_and_10s": {
-  "hash": "bf649dd264010bd622e63030deb55613a3d1b14c10a64349d2781f6dca12ff1e",
+  "hash": "ce7c5c2fc8bf6a066032604673736d8eda6b913da30ab65da17e34208756b0b2",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 21:14"
+  "checked": "2026-11-24 22:39"
  },
  "K_Estimate_on_a_number_line_to_50": {
   "hash": "025c3bf32295051210051b336a2abab4fb98d3d90ea5b96b4d84675ff413bd63",
@@ -1064,10 +1060,12 @@
   "checked": "2026-11-24 22:33"
  },
  "G1_Sort_2D_shapes": {
-  "hash": "9c39ad82e086db46c249e1c247f247153b792d458a90a84cdf4d7fe85355b9fd",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 21:15"
+  "hash": "0162e370b76d74cba8b83d054e9e15de1a6b37512bd1f69df87dc04e17510949",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p3 We Do 3 space: picture uses 45% of the free height in its cell (27 of 61 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 22:45"
  },
  "PK_Build_numbers_beyond_10_14_20": {
   "hash": "1f334c125fe743c6f8db838d62d85c653238192fe3d28d9cac538bd2f196108e",
@@ -1912,5 +1910,43 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 22:36"
+ },
+ "G1_Count_sides_on_2D_shapes": {
+  "hash": "fa57953bc4aa98ba66775e5015b324e40c0993440af2d0fd7c73ff973a8bc4c4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:40"
+ },
+ "G1_Count_vertices_on_2D_shapes": {
+  "hash": "46b878b53293f39ae1b719e48cfea2731bd53751e27bcee9337c58cde5b2ba6b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 22:41"
+ },
+ "G2_Add_and_subtract_on_a_number_line": {
+  "hash": "31cc3623e54efce9b4db8774fde3e6f5ba29b2c72b9cda2aa3a41628ccb76bc8",
+  "pass": false,
+  "reasons": [
+   "fraction: 4 slash fraction(s) (slides: \"1/2\" in \"9 10 11 12 3 Fractions Color 1/2 of the bar. 4 4 times table 4\"; slides: \"1/2\" in \"10 11 12 = 9 o’clock 3 Color 1/2 of the bar. = 2 of the 4 part\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:45"
+ },
+ "G2_Apply_number_bonds_within_10": {
+  "hash": "80c03745cefc9e4232696adb906695778f9fb184811f803adcb6f0c478114878",
+  "pass": false,
+  "reasons": [
+   "fraction: 14 slash fraction(s) (slides: \"1/2\" in \"the fraction that is shaded: 1/2, 1/3 or 1/4? 4 Odd and even I\"; slides: \"1/3\" in \"fraction that is shaded: 1/2, 1/3 or 1/4? 4 Odd and even Is 7 o\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-24 22:45"
+ },
+ "G1_Mixed_addition_and_subtraction": {
+  "hash": "049d597a2a675e5bc269facfc2375d7b34d1536c77ef24c1bc524aea76968047",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p2 I Do 1 space: picture uses 45% of the free height in its cell (26 of 57 mm): scale it up; p3 We Do 1 space: picture uses 49% of the free height in its cell (30 of 61 mm): scale it up)"
+  ],
+  "checked": "2026-11-24 22:45"
  }
 }

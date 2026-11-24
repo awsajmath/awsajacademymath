@@ -74,9 +74,9 @@ L = dict(
              work=eq("[] + 5 = 9"), a="4. 4 + 5 = 9",
              notes="The whole is 9. One part is 5. The other part: 4."),
         dict(prompt="5 + [] = 9. Max says the missing number is 14. Circle True or False.".replace("[]", "___"), svg=pwc(9, 5, 0),
-             work=TF + eq("5 + [] = 9"), a="False. A part cannot be bigger than the whole. 5 + 4 = 9",
+             work=TF, a="False. A part cannot be bigger than the whole. 5 + 4 = 9",
              notes="Max added 5 and 9. The box is a part: 4."),
-        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "I add 3 to my number.|I get 8."),
+        dict(prompt="Tiny thinks of a number. Find the number.", svg=think("Tiny", "I add 3 to my number.|I get 8.", w=380),
              work=eq("[] + 3 = 8"), a="5. 5 + 3 = 8",
              notes="The whole is 8. 3 is a part. Tiny's number is the other part: 5."),
     ],
@@ -194,7 +194,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “4 plus 5 is equal to 9.”", tier2="Counters on the model.",
         watch="Writing 14. Response: “The box is a part. 14 is bigger than 9.”"),
     _gd(intro="In this problem Max says 5 + ___ = 9 is 14.",
-        steps=["The whole is 9.", "Can a part be 14? No.", "Circle False.", "5 and 4 make 9. Write 4."],
+        steps=["The whole is 9.", "Can a part be 14? No.", "Circle False.", "Say: “5 and 4 make 9. The part is 4.”"],
         tools=[PW(9, 5, "?", 4)],
         point="A part is never bigger than the whole: check the answer against the whole.", say="“Is 14 bigger than the whole?”",
         ell="Thumbs down for false. Frame: “Max is wrong. The part is 4.”", tier2="9 counters: can you find 14 in them?",
@@ -256,3 +256,5 @@ _wide3(L)
 # K page cap (24 Nov): pictures above a number sentence are pictures only (the answer goes in the box)
 from defs._kcap import pics_only as _pics_only, remove as _remove, wide_sents as _wide_sents
 _pics_only(L)
+_remove(L, "ido", [1])            # K cap: the part-whole model is shown in Learn and practised in We Do 2
+_remove(L, "youdo", [1, 4, 7])    # K cap: a second part-whole, 10 − ___ = 7 and a second true or false (as We Do 3)

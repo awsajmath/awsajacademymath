@@ -745,14 +745,14 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
-            half, fits = _answers(c, G_, 76)
+            half, fits = _answers(c, G_, 84)
             if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
                 out.append([_num_space(_answers(c, G_, 164)[0], G_, avail=172, hmax=64)])
             else:
-                pend.append(_num_space(half, G_, avail=82, hmax=60))
+                pend.append(_num_space(half, G_, avail=84, hmax=60))
                 if len(pend) == per: out.append(pend); pend = []
         if pend: out.append(pend)
         return [f'<div class="row {cls}">{"".join(r)}</div>' for r in out]
@@ -936,7 +936,11 @@ def _is_track(svg):
     _, sz = _cells(svg)
     if len(sz) < 4: return False
     w0, h0 = sz[0]
-    return sum(1 for w, h in sz if abs(w - w0) <= .15 * w0 and abs(h - h0) <= .15 * h0) >= 4
+    same = sum(1 for w, h in sz if abs(w - w0) <= .15 * w0 and abs(h - h0) <= .15 * h0)
+    if same < 4: return False
+    vb = re.search(r'viewBox="[-0-9. ]*?([0-9.]+)[ ,]+([0-9.]+)"', head)
+    wide = vb and float(vb.group(1)) / max(float(vb.group(2)), 1) >= 3.2
+    return bool(wide) or same >= 20                    # a one-row track, or a 100 / 120 chart (not a ten frame)
 
 
 def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
@@ -956,9 +960,8 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
         hs, _ = _cells(svg)
         if not hs: return svg
         lo = D * Hh / min(hs)                                        # mm tall at the number space
-        if fill:
-            mh = min(avail * Hh / W, 1.6 * lo, hmax or 120)
-            mh = max(mh, min(lo, avail * Hh / W))
+        if fill:                     # plan at the number space only; the picture grows into the room left afterwards
+            mh = min(lo, hmax or 120, avail * Hh / W)
         else:
             mh = min(lo, 120)                                        # mm; never taller than 120 mm
             if mh * W / Hh > maxw: mh = maxw * Hh / W                # never wider than its space
@@ -1057,8 +1060,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.2 * t * g + 1.06 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
-        av = avail * .9                                                # room for rounding in the estimate
+            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+        av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
             if need(f) > av * 1.02: fits[0] = False

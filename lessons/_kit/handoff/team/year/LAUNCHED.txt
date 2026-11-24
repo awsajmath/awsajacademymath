@@ -1,1 +1,2 @@
 next=47 (local: yb03 yb23 yb24 yb38 yb39 yb40; sessions up to yb46)
+HOLD: do not merge origin/qa1 until the K page-cap agent reports done

@@ -408,7 +408,8 @@ def _final_html(M, pages, level, t, heights, sizes=None):
 
 def _picture_sizes(doc):
     sizes = {}
-    for pg in doc.pages:
+    kinds = {}                                    # (page, picture shape) -> keys: pictures of one kind share one scale
+    for pi, pg in enumerate(doc.pages):
         for b, el, anc in _first_boxes(pg._page_box):
             if 'vis' not in _classes(el): continue
             if not any({'cell', 'remember'} & set(_classes(a)) for a in anc): continue
@@ -445,6 +446,13 @@ def _picture_sizes(doc):
                         nat = vb[3] if len(vb) == 4 else None
                 if nat: h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
                 sizes[k] = (h * ar, h, len(kids) == 1)
+                vbk = (c.get('viewBox') or c.get('viewbox') or c.get('src') or '').strip()
+                if vbk: kinds.setdefault((pi, vbk), []).append(k)
+    for ks in kinds.values():                     # the same picture on one page prints at one size (the smallest)
+        if len(ks) < 2: continue
+        hmin = min(sizes[k][1] for k in ks)
+        for k in ks:
+            w, h, al = sizes[k]; sizes[k] = (w * hmin / h, hmin, al)
     return sizes
 
 

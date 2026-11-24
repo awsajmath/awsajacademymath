@@ -44,7 +44,7 @@ L = dict(
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],
         svg=svg.side_by_side(tower(3, 1, s=64, c2=YEL), pw(4, [3, 1], r=52, fs=44), gap=60),
-        rule="Split the whole into 2 parts. The 2 parts are a number bond. A whole can split in different ways.",
+        rule="Split the whole into 2 parts. The 2 parts are a number bond.",
         stem="___ and ___ are a number bond to ___.",
     ),
     ido=[
@@ -65,8 +65,8 @@ L = dict(
         dict(prompt="Find the bond to 9. Write the sentence.", svg=tf(8, 1),
              work=add_sent(), a="8 + 1 = 9",
              notes="ASK: 'How many red? How many yellow?' SAY: '8 and 1 are a number bond to 9.' Point to the empty square: 'Is the whole 10? No, the whole is 9.'"),
-        dict(prompt="Find 3 ways to make 4.", svg=crow(0, 0, 4, write=True),
-             work=two_sents(4, 3), a="Any 3, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4 (also 1 + 3, 0 + 4)",
+        dict(prompt="Find 2 ways to make 4.", svg=crow(0, 0, 4, write=True),
+             work=two_sents(4), a="Any 2, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4 (also 1 + 3, 0 + 4)",
              notes="DO: Use 4 double-sided counters. Turn some over. ASK: 'How many red? How many yellow?' Write it. 'How else could you make 4?' Keep the whole 4. Remember 0."),
         dict(prompt="Circle the bonds to 5.", svg=sums_grid(["1 + 4", "3 + 3", "4 + 1", "4 + 2"], cols=2),
              work='', a="1 + 4 and 4 + 1",
