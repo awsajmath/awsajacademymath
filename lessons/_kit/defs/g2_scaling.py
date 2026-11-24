@@ -1,0 +1,201 @@
+"""Grade 2 · Scaling.
+Sources: WRM Y3 Spring Block 1 (Multiplication and division B) Step 10 teaching slides, worksheet, answers, true or
+false, TA pre-teach and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: two rows of counters,
+ribbons against a scale, comparison bar models with one equal part for each "time", big and uncluttered for SPED / ELL
+students. Test formats added: multiple choice, explain why, multi-step problems with a working grid. Year build yb36 (24 Nov)."""
+import svg
+from lessons import yes_no
+from defs._yb36 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, wq, Wm, calc, choices, labeled, cmp_bars,
+                        ribbons, numbar, F, INK, RED, YEL)
+
+
+def two_rows(a, b, ca=YEL, cb=RED, r=15, gap=10, la="", lb="", fs=24, lw=90):
+    """2 rows of counters lined up from the left, with a name on each row."""
+    sp = 2 * r + gap
+    out = ""
+    for row, (n, col, lab) in enumerate(((a, ca, la), (b, cb, lb))):
+        y = 8 + r + row * (sp + 10)
+        out += f'<text x="{lw - 10}" y="{y + fs * 0.36:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="end">{lab}</text>'
+        for i in range(n):
+            out += f'<circle cx="{lw + r + i * sp}" cy="{y}" r="{r}" fill="{col}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+    return svg._svg(lw + max(a, b) * sp, 2 * sp + 26, out)
+
+
+WARM4 = [
+    calc("5 × 3 =", "15", "Multiplication", "fluency"),
+    Wm(big("Double 15 = {B}"), "30", "Double 15 = ___", "Doubles", "last month"),
+    Wm(wq("Count the money.", __import__("lessons").coins_svg([25, 25, 10], grade="Grade 2")) + fr("{S} dirhams"), "60 dirhams", "Count the money.", "Money", "last week"),
+    calc("63 − 28 =", "35", "Subtraction", "last term"),
+]
+
+L = dict(
+    id="G2_Scaling", warm_h=30, check_h=46,
+    tools=["barmodel", "counters", "equalgroups", "multchart"],
+    grade="Grade 2",
+    title="Scaling",
+    ican="I can solve “times as many” problems with a bar model.",
+    ccss="3.OA.A.1, 4.OA.A.1",
+    wrm="WRM Year 3 · Spring Block 1 · Step 10",
+    prereq=[
+        dict(q=wq("Find 2 groups of 5.") + fr("{S}"), a="10", slide="2 groups of 5 = ___"),
+        dict(q=wq("Find 3 groups of 10.") + fr("{S}"), a="30", slide="3 groups of 10 = ___"),
+        dict(q=wq("Count the equal parts.", numbar(3, w=240, h=56)) + fr("{S} parts"), a="3 parts", slide="How many equal parts?"),
+    ],
+    intro=dict(
+        vocab=[("times as many", "multiply: make that many equal copies"), ("multiply", "add equal groups"), ("bar model", "bars that show the numbers")],
+        svg=cmp_bars([("Teddy", 1, "3"), ("Alex", 2, "3")]),
+        rule="Twice as many means 2 times as many. 3 times as many means multiply by 3. Draw 1 equal part for each time.",
+        stem="There are ___ times as many ___ as ___.",
+    ),
+    ido=[
+        dict(prompt="Teddy has 3 snowballs. Alex has twice as many. Find how many Alex has.", svg=cmp_bars([("Teddy", 1, "3"), ("Alex", 2, "3")], whole=(1, "?")),
+             work=fr("2 × 3 = {S}"), a="2 × 3 = 6 snowballs",
+             notes="SAY: “Twice as many: 2 times as many.” Draw 2 parts of 3 for Alex. 2 × 3 = 6."),
+        dict(prompt="Annie has 10 stickers. Ron has 3 times as many. Find how many Ron has.", svg=cmp_bars([("Annie", 1, "10"), ("Ron", 3, "10")], whole=(1, "?")),
+             work=fr("3 × 10 = {S}"), a="3 × 10 = 30 stickers",
+             notes="SAY: “3 times as many: draw 3 equal parts, each 10.” 3 × 10 = 30. NOT 10 + 3."),
+        dict(prompt="Complete the sentences.", svg=two_rows(3, 9, la="yellow", lb="red"),
+             work=frs("There are {S} yellow.", "There are {S} red.", "There are {S} times as many red."), a="3 yellow, 9 red: 3 times as many red as yellow.",
+             notes="Ring the reds in groups of 3: 3 groups. “There are 3 times as many red as yellow.”"),
+    ],
+    wedo=[
+        dict(prompt="Complete the sentence.", svg=ribbons(4, 16, unit=22, la="spotty", lb="plain"), work=fr("The plain ribbon is {S} times as long."),
+             a="4 (16 = 4 × 4)", notes="Mark 4 lengths of the spotty ribbon along the plain ribbon: 4 times as long."),
+        dict(prompt="There are 3 purple balloons. There are 4 times as many pink. Find how many pink.", svg=cmp_bars([("purple", 1, "3"), ("pink", 4, "3")], whole=(1, "?")),
+             work=fr("4 × 3 = {S}"), a="12 pink balloons", notes="One part for each time: 4 parts of 3. 4 × 3 = 12."),
+        dict(prompt="Which bar model shows 3 times as many boys as girls? Circle.", wide=True,
+             svg=labeled([cmp_bars([("girls", 1, ""), ("boys", 4, "")], unit=44, h=40, lab_w=80), cmp_bars([("girls", 1, ""), ("boys", 3, "")], unit=44, h=40, lab_w=80)], gap=60),
+             work=choices(["A", "B"]), a="B", notes="Count the boys' parts: A has 4, B has 3. 3 times as many: B."),
+        dict(prompt="Tiny says: “Twice as many as 6 is 8.” Is Tiny right? Circle.", svg=cmp_bars([("6", 1, "6"), ("twice", 2, "6")]), work=yes_no(),
+             a="No. 2 × 6 = 12. Tiny added 2.", notes="ASK: “Twice as many: add 2, or 2 times?” 2 × 6 = 12."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete the sentence.", svg=two_rows(2, 6, la="cats", lb="dogs"), work=fr("There are {S} times as many dogs as cats."), a="3"),
+        dict(stars=1, prompt="A red rope is 5 m. A blue rope is twice as long. Find the length of the blue rope.",
+             svg=cmp_bars([("red", 1, "5"), ("blue", 2, "5")], whole=(1, "?")), work=fr("{S} m"), a="10 m"),
+        dict(stars=1, prompt="Sam has 4 cards. Lee has 3 times as many. Find how many Lee has.", svg=cmp_bars([("Sam", 1, "4"), ("Lee", 3, "4")], whole=(1, "?")),
+             work=fr("3 × 4 = {S}"), a="12 cards"),
+        dict(stars=2, prompt="A red rope is 8 m. A blue rope is 5 times as long. Find the length of the blue rope.",
+             svg=cmp_bars([("red", 1, "8"), ("blue", 5, None)], unit=56, whole=(1, "?")), work=fr("{S} m"), a="5 × 8 = 40 m"),
+        dict(stars=2, prompt="Ron has 4 apples. Esther has 5 times as many. Draw a bar model. Find how many Esther has.", work=True, a="5 × 4 = 20 apples"),
+        dict(stars=2, prompt="Which number is 3 times as many as 4? Circle.", svg=cmp_bars([("4", 1, "4"), ("3 times", 3, "4")], lab_w=120), work=choices(["7", "12", "34", "1"]), a="12"),
+        dict(stars=3, prompt="Annie has 10 stickers. Ron has 3 times as many. Find how many more Ron has than Annie.", work=True,
+             a="3 × 10 = 30. 30 − 10 = 20 more."),
+        dict(stars=3, prompt="Amir has twice as many cards as Ron. They have 24 cards in total. Find how many Amir has.", work=True,
+             a="3 equal parts make 24. 24 ÷ 3 = 8. Amir has 2 × 8 = 16 cards."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Ron has 5 bananas. Esther has 6 times as many. Find how many Esther has.", svg=cmp_bars([("Ron", 1, "5"), ("Esther", 6, None)], unit=52, whole=(1, "?")),
+             work=fr("{S} bananas"), a="6 × 5 = 30 bananas"),
+        dict(wide=True, prompt="Tiny says: “3 times as many as 4 is 7.” Is Tiny right? Explain why.", work=yes_no() + fr("3 × 4 = {S}"), a="No. 3 × 4 = 12. 7 is 3 more, not 3 times."),
+    ],
+)
+L["student_intro"] = "In this lesson we will solve “times as many” problems. Times as many means multiply."
+finish_warm(L, WARM4, "Skip count on fingers; build 15 twice with base 10; count play coins from the greatest; jump back on a number line.")
+
+# ---------- Guide D (Y3 Spr B1 Step 10), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 1 · Step 10 · Scaling"
+L["guide_url"] = "https://drive.google.com/file/d/13-thVu5zDuvSzW3-YLKxuJ7EQWrFofU6/view"
+L["guide"] = guide(
+    one="Scaling makes an amount a number of times as big: “3 times as many” means multiply by 3, one equal part for each time: “There are ___ times as many ___ as ___.”",
+    dnm="times as many is MULTIPLY, not add: 3 times as many as 4 is 12, not 7. Draw one equal part for each time. Times as many is not the same as more than.",
+    model="Counters or cubes first, then a comparison bar model with one part per time.",
+    avoid="Adding the scale number. Mixing “times as many” and “more than”. Skipping the counters before the bar model.",
+    strands=["multiplication (fluency)", "doubles (last month)", "money (last week)", "subtraction (last term)"],
+    checks=["2 × 5 = 10.", "3 × 10 = 30.", "A bar in 3 equal parts."],
+    gate="if “twice as many” is unclear, run the TA pre-teach: 2 red and 4 yellow counters, “twice as many”; add more for “3 times as many”.",
+    vocab=[("times as many", "multiply: equal copies"), ("multiply", "add equal groups"), ("bar model", "bars that show the numbers")],
+    words=["“Twice as many means how many groups? Show me.”", "“How many equal parts should the longer bar have?”",
+           "“What else can the bar tell us: how many more? the total?”", "“Times as many is multiplying, not adding.”"],
+    routine="Read it, build it, draw the bars, say the sentence, solve it, check “times, not more”.",
+    route=["Build the small set; make twice as many.", "Twice as many: 2 × 3 = 6.", "3 times as many: 3 parts of 10 = 30.",
+           "Compare rows of counters: 3 times as many red.", "Read more from the bar: how many more, the total; then work back from a total."],
+    ido_watch=["<b>Adds 3 for “3 times as many” (13):</b> “Make 3 copies of the set, not 3 more.”",
+               "<b>Draws the wrong number of parts:</b> “One equal part for each time: draw 3.”"],
+    talk="Partner A reads the problem and builds it with counters. Partner B draws the bars and says the sentence. Swap.",
+    wedo_watch=["<b>Says twice as many as 6 is 8:</b> “Twice: 2 lots of 6.”", "<b>Picks bar A (4 parts):</b> “Count the parts: 3 times means 3 parts.”"],
+    stuck="Start with twice as many as a small set (3 → 6) with counters before 3 times and before working back.",
+    indep="Check every student's first ★ problem within 2 minutes. Counters, cubes and a multiplication chart on the tables. Read each question aloud.",
+    skip="Protect: twice or 3 times as many, build it, bar model, find the amount. Leave the ★★★ problems (how many more, work back from a total) until the bar model is secure.",
+    exits=["Ron 5, Esther 6 times as many: 30. Scales up with a bar model.", "3 times as many as 4 is 12, not 7. Explains times, not more."],
+    show="Draw a red rope of 8 m and a blue rope 5 times as long. “How many parts? How long is blue?” (5 parts of 8: 40 m.)",
+    stems="“There are ___ times as many ___ as ___.” “___ multiplied by ___ is ___.” “The longer bar has ___ equal parts.” “Times as many is multiplying, not adding.”",
+    support="Counters, cubes, paper strips for bars, a multiplication chart (read down the columns).",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: times as many, multiply, bar model.",
+                      point="Times as many makes equal copies of the small amount, so we multiply; each copy is one equal part of the long bar.",
+                      ell="Pre-teach 3 words with counters: times as many (make copies), multiply, bar model (draw it). Frame: “There are ___ times as many ___ as ___.”",
+                      student="“There are 2 times as many snowballs. 2 × 3 = 6.” Rehearse: choral, partner, on your own.",
+                      tier2="Build both amounts with counters, then lay paper strips as bars. Start with twice as many.",
+                      watch="Students who add the number of times. Response: “Copies, not more.”")
+
+BM = lambda small, times, la="small", lb="big": {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": small}, {"label": lb, "value": small * times}], "diff": "?", "answer": small * times}
+EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e}
+CT = lambda n: {"k": "counters", "n": n}
+attach(L, {
+    "prereq": [
+        N("In this problem we multiply 2 by 5.", "2 × 5 is 2 groups of 5: 10.", ["Count in 5s: 5, 10.", "Write 10."], "Frame: “2 times 5 is 10.”",
+          "2 groups of 5 counters.", "Writing 7 (adds). Response: “Times: 2 groups of 5.”", tools=[EG(2, 5)],
+          stuck="Gate: if multiplying small numbers is not secure, use a multiplication chart (read down the columns)."),
+        N("In this problem we multiply 3 by 10.", "3 groups of 10 are 30.", ["Count in 10s: 10, 20, 30."], "Frame: “3 times 10 is 30.”",
+          "3 ten rods.", "Writing 13. Response: “3 groups of 10.”", tools=[EG(3, 10)]),
+        N("In this problem we count the equal parts of a bar.", "The bar has 3 equal parts.", ["Touch each part.", "Count: 3."], "Frame: “There are 3 equal parts.”",
+          "Fold a paper strip in 3.", "Writing 2 (the lines). Response: “Count the parts.”", tools=[{"k": "fractionbar", "den": 3, "shaded": 0}]),
+    ],
+    "ido": [
+        N("In this problem Alex has twice as many as Teddy.", "Twice as many is 2 equal copies of 3: 2 × 3 = 6.",
+          ["Teddy: 1 part of 3.", "Alex: 2 parts of 3.", "2 × 3 = 6."], "Gesture 2 equal copies. Frame: “Alex has 2 times as many.”",
+          "Build 3 counters, then 2 groups of 3.", "Writing 5 (3 + 2). Response: “Twice: 2 copies.”", say="“Twice as many means how many groups? Show me.”",
+          student="“There are 2 times as many snowballs. 2 × 3 = 6.”", tools=[BM(3, 2, "Teddy", "Alex"), EG(2, 3)]),
+        N("In this problem Ron has 3 times as many as Annie.", "3 times as many: 3 equal parts of 10, so 3 × 10 = 30.",
+          ["Annie: 1 part of 10.", "Ron: 3 parts of 10.", "3 × 10 = 30."], "Frame: “Ron has 3 times as many.”",
+          "Build with 3 ten rods.", "Writing 13 (adds 3). Response: “3 copies of 10.”", say="“How many equal parts should the longer bar have?”",
+          tools=[BM(10, 3, "Annie", "Ron"), EG(3, 10)]),
+        N("In this problem we compare 2 rows of counters.", "9 red is 3 groups of 3 yellow, so 3 times as many red.",
+          ["Count yellow: 3.", "Count red: 9.", "Ring the red in 3s: 3 groups.", "3 times as many."], "Frame: “There are 3 times as many red as yellow.”",
+          "Real counters; ring groups of 3.", "Writing 6 (9 − 3). Response: “Times as many: how many groups of 3?”", tools=[CT(12), EG(3, 3)]),
+    ],
+    "wedo": [
+        N("In this problem we compare 2 ribbons.", "4 spotty ribbons fit along the plain ribbon: 4 times as long.", ["Spotty: 4.", "Plain: 16.", "4 × 4 = 16: 4 times."],
+          "Partners mark the spotty length along the plain ribbon.", "Use paper strips.", "Writing 12 (16 − 4). Response: “How many spotty ribbons fit?”",
+          tools=[BM(4, 4, "spotty", "plain")]),
+        N("In this problem pink is 4 times as many as purple.", "4 equal parts of 3: 4 × 3 = 12.", ["Purple: 1 part of 3.", "Pink: 4 parts of 3.", "4 × 3 = 12."],
+          "Frame: “There are 12 pink balloons.”", "4 groups of 3 counters.", "Writing 7. Response: “4 copies of 3.”", tools=[BM(3, 4, "purple", "pink")]),
+        N("In this problem we match a bar model to a sentence.", "3 times as many boys means the boys' bar has 3 parts: B.",
+          ["Count the boys' parts in A: 4.", "Count in B: 3.", "Circle B."], "Frame: “B shows 3 times as many.”", "Cover A, then B.",
+          "Circling A. Response: “Count the parts.”", tools=[BM(1, 3, "girls", "boys")]),
+        N("In this problem we check Tiny's idea.", "Twice as many as 6 is 2 × 6 = 12, not 6 + 2.", ["Twice: 2 copies.", "2 × 6 = 12.", "Circle no."],
+          "Frame: “Tiny is wrong. Twice as many as 6 is 12.”", "2 groups of 6 counters.", "Agreeing with Tiny. Response: “Copies or more?”", tools=[BM(6, 2, "6", "twice")]),
+    ],
+    "youdo": [
+        N("In this problem we compare cats and dogs.", "6 dogs is 3 groups of 2 cats: 3 times as many.", ["Cats: 2.", "Dogs: 6.", "Ring the dogs in 2s: 3 groups."],
+          "Frame: “There are 3 times as many dogs as cats.”", "Real counters.", "Writing 4 (6 − 2). Response: “How many groups of 2?”",
+          tell="“Ring groups the size of the small row.”", tools=[EG(3, 2)]),
+        N("In this problem the blue rope is twice as long.", "2 parts of 5: 10 m.", ["Red: 5.", "Blue: 2 parts of 5.", "2 × 5 = 10."], "Frame: “The blue rope is 10 m.”",
+          "Paper strips.", "Writing 7. Response: “Twice: 2 copies.”", tell="“Twice means 2 times.”", tools=[BM(5, 2, "red", "blue")]),
+        N("In this problem Lee has 3 times as many as Sam.", "3 parts of 4: 12.", ["Sam: 4.", "Lee: 3 parts of 4.", "3 × 4 = 12."], "Frame: “Lee has 12 cards.”",
+          "3 groups of 4 counters.", "Writing 7. Response: “3 copies of 4.”", tell="“One part for each time.”", tools=[BM(4, 3, "Sam", "Lee")]),
+        N("In this problem the blue rope is 5 times as long.", "★★ 5 parts of 8: 40 m.", ["Red: 8.", "Blue: 5 parts of 8.", "5 × 8 = 40."], "Frame: “The blue rope is 40 m.”",
+          "Count in 8s on a multiplication chart (down the column).", "Writing 13. Response: “5 copies of 8.”", tell="“Write 8 in each part first.”", tools=[BM(8, 5, "red", "blue")]),
+        N("In this problem we draw our own bar model.", "★★ Ron 1 part of 4; Esther 5 parts of 4: 20.", ["Draw Ron's bar: 4.", "Draw Esther's bar: 5 parts of 4.", "5 × 4 = 20."],
+          "Frame: “Esther has 20 apples.”", "Lay out paper strips first.", "Drawing 5 parts but writing 9. Response: “Each part is 4.”",
+          tell="“Draw the small bar first. Then 5 equal parts.”", tools=[BM(4, 5, "Ron", "Esther")]),
+        N("In this problem we choose 3 times as many as 4.", "★★ 3 × 4 = 12; 7 is 3 more, not 3 times.", ["3 parts of 4.", "4, 8, 12.", "Circle 12."],
+          "Read the 4 choices aloud.", "3 groups of 4 counters.", "Circling 7. Response: “Times, not more.”", tell="“Times as many: multiply.”", tools=[BM(4, 3, "4", "3 times")]),
+        N("In this problem we find how many more Ron has.", "★★★ Step 1: 3 × 10 = 30. Step 2: 30 − 10 = 20 more.",
+          ["Draw the bars: Annie 1 part, Ron 3 parts of 10.", "Ron: 3 × 10 = 30.", "The gap is 2 parts.", "30 − 10 = 20."],
+          "Frame: “Ron has 20 more than Annie.”", "Paper strips: cover Annie's part on Ron's bar.", "Writing 30 (stops after step 1). Response: “How many MORE?”",
+          tell="“Find Ron's amount first. Then the difference.”", reveals="Reads the difference from a scaling bar. Skip if overloaded.", tools=[BM(10, 3, "Annie", "Ron")]),
+        N("In this problem we work back from a total.", "★★★ Ron 1 part, Amir 2 parts: 3 equal parts make 24, so 1 part is 8 and Amir has 16.",
+          ["Draw Ron: 1 part. Amir: 2 parts.", "3 parts make 24.", "24 ÷ 3 = 8.", "Amir: 2 × 8 = 16."], "Frame: “1 part is 8. Amir has 16.”",
+          "Share 24 counters into 3 equal groups.", "Writing 12 (24 ÷ 2). Response: “How many parts in all?”",
+          tell="“Count ALL the parts first.”", reveals="Works back from a total. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": 24, "groups": 3, "each": 8}]),
+    ],
+    "exit": [
+        N("In this problem Esther has 6 times as many.", "6 parts of 5: 30.", ["Ron: 5.", "Esther: 6 parts of 5.", "6 × 5 = 30."],
+          "Read the question aloud.", "Read aloud. Allow counters.", "Writing 11. Note it; do not correct during the exit ticket.", reveals="Scales up with a bar model.", tools=[BM(5, 6, "Ron", "Esther")]),
+        N("In this problem we check Tiny's idea.", "3 times as many as 4 is 12; 7 is 3 more.", ["3 × 4 = 12.", "Circle no."],
+          "Read the question aloud.", "Read aloud.", "Agreeing with Tiny. Note it for tomorrow.", reveals="Knows times is not more.", tools=[BM(4, 3, "4", "3 times")]),
+    ],
+})
+finish(L)

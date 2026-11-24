@@ -33,8 +33,8 @@ L = dict(
     ],
     warm_domains=["Place value", "Patterns"],
     prereq=[
-        dict(q=f'<p class="big">345 + 200 = {SBOX}</p>', a="545", slide="345 + 200 = ___"),
-        dict(q=f'<p class="big">600 − 250 = {SBOX}</p>', a="350", slide="600 − 250 = ___"),
+        dict(q=f'Find 200 more than 345.<p class="frame">{SBOX}</p>', a="545", slide="What is 200 more than 345?"),
+        dict(q=f'Find 250 less than 600.<p class="frame">{SBOX}</p>', a="350", slide="What is 250 less than 600?"),
         dict(q=f'Find the whole.{bar([(30, "30"), (40, "40")], whole="?", w=170, h=56)}<p class="big">{SBOX}</p>', a="70", slide="Bar model: parts 30 and 40. Find the whole."),
     ],
     intro=dict(
@@ -65,7 +65,7 @@ L = dict(
              work=EQ(f'{BOX} cm'), a="625 − 390 = 235 cm",
              notes="Two bars lined up. 'The difference is the gap.' 625 − 390 = 235 cm."),
         dict(prompt="Omar says, “412 + 297 = 609.” Round to the nearest 100 to check. Circle: does it make sense?", svg=PW([(412, "412"), (297, "297")], "?"),
-             work=EQ(f'About {BOX}') + choices(["makes sense", "does not make sense"]), a="400 + 300 = 700. 609 does not make sense. 412 + 297 = 709.",
+             work=EQ(f'About {BOX}') + choices(["makes sense", "does not make sense"]), multistep=True, a="400 + 300 = 700. 609 does not make sense. 412 + 297 = 709.",
              notes="ROUND: 412 → 400, 297 → 300. 400 + 300 = 700. ASK: 'Is 609 close to 700?' (No.) Find the mistake: Omar did not exchange: 709."),
     ],
     youdo=[
@@ -73,19 +73,21 @@ L = dict(
         dict(stars=1, prompt="A hall has 690 seats. 250 seats are full. Find how many are empty.", svg=PW([(250, "250"), (440, "?", G)], "690"), work=EQ(f'{BOX} empty seats'), a="440 seats"),
         dict(stars=1, prompt="Huda has 560 stickers. Noor has 340. Find how many more Huda has.", svg=CMP(560, 340, "560", "340", "Huda", "Noor"), work=EQ(f'{BOX} more'), a="220 more"),
         dict(stars=2, prompt="A plane has 304 seats. 178 people sit down. Find how many seats are empty.", svg=PW([(178, "178"), (126, "?", G)], "304"), work=EQ(f'{BOX} empty seats'), a="126 seats"),
-        dict(stars=2, prompt="A show has 900 tickets. 475 are sold. Find how many are not sold.", svg=PW([(475, "475"), (425, "?", G)], "900"), work=EQ(f'{BOX} tickets'), a="425 tickets"),
+        dict(stars=2, prompt="Solve in columns.", big="837 − 659 =", calc=True, a="178"),
         dict(stars=2, prompt="Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.", svg=CMP(533, 386, "?", "386", "Khalid", "Ali", "147"), work=EQ(f'{BOX} marbles'), a="533 marbles"),
         dict(stars=3, prompt="A shop has 450 pens. It sells 128 on Monday and 135 on Tuesday. Find how many are left.",
-             svg=PW([(128, "128"), (135, "135"), (187, "?", G)], "450"), work=EQ(f'{BOX} sold') + EQ(f'{BOX} left'), a="128 + 135 = 263. 450 − 263 = 187 pens."),
+             svg=PW([(128, "128"), (135, "135"), (187, "?", G)], "450"), work=True, multistep=True, a="128 + 135 = 263. 450 − 263 = 187 pens."),
         dict(stars=3, prompt="Huda says, “703 − 348 = 455.” Round to the nearest 10 to check. Circle: does it make sense?", svg=PW([(348, "348"), (355, "?", G)], "703"),
-             work=EQ(f'About {BOX}') + choices(["makes sense", "does not make sense"]), a="700 − 350 = 350. 455 does not make sense. 703 − 348 = 355."),
+             work=EQ(f'About {BOX}') + choices(["makes sense", "does not make sense"]), multistep=True, a="700 − 350 = 350. 455 does not make sense. 703 − 348 = 355."),
     ],
     exit=[
-        dict(prompt="A school has 425 books. It buys 238 more. Find how many books it has now.", svg=PW([(425, "425"), (238, "238")], "?"), work="", a="425 + 238 = 663 books"),
-        dict(prompt="760 people are at a show. 385 are adults. Find how many are children.", svg=PW([(385, "385"), (375, "?", G)], "760"), work="", a="760 − 385 = 375 children"),
+        dict(prompt="A school has 425 books. It buys 238 more. Find how many books it has now.", svg=PW([(425, "425"), (238, "238")], "?"), work=EQ(f'{BOX} books'), a="425 + 238 = 663 books"),
+        dict(prompt="760 people are at a show. 385 are adults. Find how many are children.", svg=PW([(385, "385"), (375, "?", G)], "760"), work=EQ(f'{BOX} children'), a="760 − 385 = 375 children"),
     ],
 )
-L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
+L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
+L["warm_domains"] = [w["strand"] for w in L["warm4"]]
+L["youdo"][6]["calc"] = False   # multi-step: grid paper beside it
 
 # ---------- custom guide (Guide D format), 3.NBT.A.2 + 3.OA.D.8 / EE.3.NBT.2, EE.3.OA.7, keyed to problem types ----------
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.NBT.A.2, 3.OA.D.8"
@@ -166,8 +168,9 @@ for p, g in zip(L["youdo"], [
         point="Huda's bar is longer; the extra piece is 560 − 340.", tell="“How many more: find the gap.”", ell="Frame: “Huda has ___ more.”", tier2="Count on from 340 to 560.", watch="Writing 900. Response: “The gap, not the total.”"),
     _gd(intro="304 seats, 178 people.", steps=["Whole: 304. Part: 178.", "Exchange: 3 hundreds → 2 hundreds, 9 tens, 14 ones.", "304 − 178 = 126."], tools=[BM(mode="partwhole", whole=304, parts=[178, "?"], answer=126), COL("-", 304, 178)],
         point="★★ 304 is the whole; empty seats are the other part. Exchange 1 hundred for 10 tens.", tell="“0 tens: exchange a hundred first.”", ell="Frame: “___ seats are empty.”", tier2="Base 10 blocks: exchange.", watch="Writing 274. Response: “4 − 8: exchange first.”"),
-    _gd(intro="900 tickets, 475 sold.", steps=["Whole: 900. Part: 475.", "900 − 475 = 425.", "Check: 425 + 475 = 900."], tools=[BM(mode="partwhole", whole=900, parts=[475, "?"], answer=425), COL("-", 900, 475)],
-        point="★★ 900 is the whole; sold and not sold are the parts.", tell="“Check by adding back.”", ell="Frame: “___ tickets are not sold.”", tier2="Number line: count on from 475 to 900.", watch="Writing 535. Response: “Exchange across both zeros.”"),
+    _gd(intro="In this problem we subtract in columns: 837 − 659.", steps=["Line up hundreds, tens and ones.", "Ones: 7 − 9: exchange 1 ten. 17 − 9 = 8.", "Tens: 2 − 5: exchange 1 hundred. 12 − 5 = 7.", "Hundreds: 7 − 6 = 1. Answer 178."],
+        tools=[COL("-", 837, 659)], point="★★ Test format: column subtraction with 2 exchanges; each exchange makes 1 of a place into 10 of the next place.", tell="“Start with the ones. Exchange when the top digit is smaller.”",
+        ell="Frame: “I exchange 1 ten for 10 ones.”", tier2="Base 10 blocks on a place value mat; exchange for real.", watch="Writing 222 (takes the smaller digit from the bigger). Response: “7 − 9: can we? Exchange first.”"),
     _gd(intro="Khalid has 147 more than Ali.", steps=["Ali's bar: 386.", "Khalid's bar is longer by 147.", "Khalid = 386 + 147 = 533."], tools=[BM(mode="compare", bars=[{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], diff=147, answer=533), COL("+", 386, 147)],
         point="★★ Khalid's bar is Ali's bar plus 147 more, so we add.", tell="“Who has more? Their bar is longer.”", ell="Frame: “Khalid has ___ marbles.”", tier2="Two cube towers.", watch="Subtracting (239). Response: “Khalid has MORE than Ali.”"),
     _gd(intro="450 pens, sold 128 and 135.", steps=["Step 1: 128 + 135 = 263 sold.", "Step 2: 450 − 263 = 187.", "Check: 187 + 263 = 450."], tools=[BM(mode="partwhole", whole=450, parts=[128, 135, "?"], answer=187), COL("+", 128, 135), COL("-", 450, 263)],
