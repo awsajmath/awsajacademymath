@@ -37,7 +37,7 @@ L = dict(
         dict(q=f'4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷.{OP}', a="× (4 × 6 = 24 sweets)",
              slide="4 bags, 6 sweets in each bag. How many sweets? × or ÷?"),
         dict(q=f'<p class="big">84 ÷ 4 = {SBOX}</p>', a="21", slide="84 ÷ 4 = ___"),
-        dict(q=f'<p class="frame">26 ÷ 4 = {SBOX}</p>', a="6 r 2", slide="26 ÷ 4 = ___ r ___"),
+        dict(q=f'<p class="frame">26 ÷ 4 = {SBOX}</p>', a="6 r 2", slide="26 ÷ 4 = ___"),
     ],
     intro=dict(
         vocab=[("operation", "the sign you choose: ×, ÷, + or −"), ("remainder", "the amount left over"),
