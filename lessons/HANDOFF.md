@@ -15,6 +15,30 @@ Screenshots: lessons/_kit/handoff/tim-feedback-2026-11-24/ (calc-cells-too-small
 5. **Teacher wording layout** (Tim): colored headings and shading per part, student-facing words first ("In this lesson we will ..."), teacher notes under. See README "Teacher wording layout". Not built.
 6. Then the rest of "Next steps, in order" below, then rebuild the 7 samples (scripts/samp.sh), run check_layout.py, and send them to Tim. Push to main only on his yes.
 
+## Tim's answers, 24 Nov evening (Q1 to Q15; these override older notes)
+1. **Warm-up:** ONE set of 4 large boxes (no ★ / ★★ sides). Boxes 1 to 2 easier, 3 to 4 harder.
+2. **Warm-up layout:** 2×2 grid of large boxes (about 90 × 65 mm); a box takes a full row only when its picture needs it.
+3. **Calculation cells:** Option A everywhere. The whole cell is grid paper, edge to edge (G4/5 8 mm squares, bigger for lower grades), the problem in large type across the top, no answer box: the answer is written on the grid. Sample page: Tim saw A, B, C side by side.
+4. **Answer boxes elsewhere** (sentence frames, number sentences, pictures): tall, at least the grade's box height, width fitted to the expected answer (option 1 of the box samples).
+5. **K page cap:** hold 4 pages; move the last We Do and the ★★★ You Do problems to Extra Practice; pictures stay full size.
+6. **Exit ticket (all grades):** if it fits in half a page, leave it; otherwise make it a little smaller; if still too tall, keep one exit problem (the other goes to Extra Practice).
+7. **Money amounts of 100 or more:** up to G2 write the small unit (120 dirhams); from G3 write riyals with dirhams (QR 1.20).
+8. **Currency:** Qatari money everywhere: generic riyal (QR) notes and dirham coins (1, 5, 10, 25, 50 dh; 100 dh = QR 1), plain circles and notes, no real designs. Replaces $ and ¢ in every lesson, the money tool and the word bank.
+9. **Teacher wording layout:** student-facing line first ("In this lesson we will ..."), then shaded blocks with colored headings (Say, Do, Watch for, ELL / Tier 2), one short line each.
+10. **Arabic key words** (Arabic script + English-letter transliteration, key words only): sheet vocab box, Learn slide, AND the teacher guide.
+11. **Spaced warm-ups:** the 4 boxes rotate through time (last week, last month, last term or earlier grade, fluency) and through strands.
+12. **Number-line tool:** jumps appear one by one, with a "Show all" button.
+13. **Sign-off:** after Tim approves the 7 samples, publish each rollout batch once it passes check_layout.py and a visual review, then send Tim a short summary.
+14. **Rollout order:** the current week (W11) first, then 3 weeks ahead (W12 to W14), then 4 weeks back (W07 to W10), then forward from W15 through the year, then back to W01.
+15. **Branches:** main stays frozen (live, 171 lessons) until Tim approves the samples; all work on drafts-w09. wip-lessons-w09-w13 deleted (its work is already on main).
+Also 24 Nov: the pencil size control (thin / medium / thick, [ and ] keys) is live; nothing to build.
+
+## Plan (agreed 24 Nov evening)
+1. Samples (drafts-w09, not live): build the answers above into render_sheet2.py / render_sheet_weasy.py / render_html.py and the 7 sample defs: 4-box 2×2 spaced warm-up (sheet and slide), option-A grid calculation cells, fitted tall boxes, K cap 4, exit rule, Qatari money (lessons.coins_svg and notes, money tool), teacher wording layout (player guide panel + slide notes), Arabic key words in vocab box, Learn slide and guide, wording matches picture (double number line). Add check_layout.py rules: calc cells option A, empty share of a cell under 35%, box height and fit, money words (no $, ¢, US coin names). Rebuild with samp.sh, check, send to Tim.
+2. Player and tools: Extra Practice button; number-line jumps one by one + Show all; dock / two tools at once; zoom to the problem with a settings switch; try tools3d and toolscol in a browser; update both tool catalogues.
+3. Rollout in the Q14 order, batch by week: rewrite warm-ups to 4 spaced boxes, convert money in every def, teacher notes (intro, steps, tools) on every problem, word bank, Arabic, US spelling; render, check_layout, visual review, publish to main, summary to Tim.
+4. Keep building new weeks and the CCSS build lessons to the final spec.
+
 ## Where things are
 - Repo: timjmills/awsajacademymath. Live site: GitHub Pages from `main` at https://timjmills.github.io/awsajacademymath/ (live commit ce52fb6, 171 lessons in lessons/index.json).
 - Work branch: `drafts-w09` (draft PR #1). Everything below that is "not live" sits here. Push to main ONLY when Tim approves the samples.
