@@ -1,0 +1,244 @@
+"""PK4 · Give instructions to build (Summer Block 5).
+Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 7: the teaching slides (a leader and a builder with
+matching farm sets and a screen between them: "The hay is next to the fence.", "The cow is under the tree.", "The sheep is
+inside the fence.", "The hen is on top of the hay.", "The horse is in front of the sheep."; Your turn: matching sets of
+small-world animals, the leader gives instructions), the step page (notes and guidance, key questions, sentence stems
+"I have put the ___ behind / in front of / next to the ___." and "Next, you need to ___.", adult-led activities: matching
+sets, a plan of a model built one brick at a time, Gonna Build a House, If I Built a House) and its Guide D teaching guide.
+All pictures are drawn for this lesson."""
+import svg
+from lessons import _gd
+from defs._w07_k import _w
+from defs._pk_a import (one, choose, frame, side, stack, line_of, grid_of, dice, pos, INK, BLU)
+from defs._pk_b2 import two_plates
+from defs._pk_b9d import farm, screen_pair, hay_mini, ctower, pencil_h, RED, YEL, GRN
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=8)
+FW = lambda s: frame(s, pad=8, write=True)
+
+
+def _dom(a, b, s=78):
+    """two dice faces, one above the other, in one domino frame."""
+    return F(stack(dice(a, s=s), dice(b, s=s), gap=8))
+
+
+# the leader's scene and the builder's scene, small, with a screen between
+def _pair(lead, build):
+    return screen_pair(farm(lead, W=440, H=250, s=72), farm(build, W=440, H=250, s=72))
+
+
+HAY = ("hay", "next_fence")
+
+L = dict(
+    id="PK_Give_instructions_to_build", warm_h=30, check_h=46,
+    tools=["objects", "position", "cube", "counters"],
+    grade="PK4",
+    title="Give instructions to build",
+    ican="I can tell a friend where to put things.",
+    ccss="K.G.A.1",
+    wrm="WRM Reception · Summer Block 5 · Step 7",
+    warm_domains=["Number", "Length"],
+    warm=[
+        dict(low=dict(q=f'Count the apples.{V(grid_of("apple", 6, per=3, s=66, gap=18))}', a="6", slide="Count the apples."),
+             high=dict(q=f'Circle the <b>longer</b> pencil.{V(stack(F(pencil_h(320)), F(pencil_h(200, RED)), gap=20))}', a="the blue pencil (on top)", slide="Circle the longer pencil.")),
+        dict(low=dict(q=f'Circle the <b>double</b>.{V(side(_dom(3, 3), _dom(3, 2), gap=40))}', a="3 and 3 (the left domino)", slide="Circle the double."),
+             high=dict(q=f'Circle the plates that are <b>fair</b>.{V(stack(F(two_plates(3, 3, "apple", s=50, pw=170)), F(two_plates(4, 2, "apple", s=50, pw=170)), gap=16))}', a="3 and 3 (on top)", slide="Circle the plates that are fair.")),
+    ],
+    prereq=[
+        dict(q=f'Circle the cat <b>under</b> the table.{V(side(F(pos("cat", "on", "table", W=210, H=170)), F(pos("cat", "under", "table", W=210, H=170)), gap=24))}',
+             a="the second picture (the cat is under the table)", slide="Circle the cat under the table."),
+        dict(q=f'Circle the tower that is the <b>same</b>.{V(side(frame(ctower([BLU, RED, YEL], s=46), pad=10, fill="#fff7d6"), F(ctower([RED, BLU, YEL], s=46)), F(ctower([BLU, RED, YEL], s=46)), gap=26))}',
+             a="the tower on the right (blue, red, yellow)", slide="Look at the yellow card. Circle the tower that is the same."),
+    ],
+    intro=dict(
+        vocab=[("instruction", "words that tell someone what to do"), ("next to", "at the side of"), ("on top of", "up on it")],
+        svg=farm([HAY, ("cow", "under_tree"), ("hen", "on_hay")], W=520, H=270, s=80),
+        rule="Say the position word. Your friend cannot see.",
+        stem="I have put the ___ next to the ___.",
+    ),
+    ido=[
+        dict(prompt="The hay is next to the fence.", svg=_pair([HAY], [HAY]),
+             a="The builder puts the hay next to the fence. “I have put the hay next to the fence.”",
+             notes="Put a screen between two matching farm sets. SAY: 'I can't see your farm. I say where.' Place the hay. SAY: 'I have put the hay next to the fence.' "
+                   "The builder places theirs. Lift the screen: 'Same!' All say the stem."),
+        dict(prompt="The cow is under the tree.", svg=_pair([HAY, ("cow", "under_tree")], [HAY]),
+             a="The builder puts the cow under the tree.",
+             notes="SAY: 'Next, you need to put the cow under the tree.' Wait. The builder places the cow. Do not point over the screen. "
+                   "Lift the screen and check: 'Is the cow under the tree? Same or different?'"),
+    ],
+    wedo=[
+        dict(prompt="The sheep is inside the fence.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen")], [HAY, ("cow", "under_tree")]),
+             a="The sheep goes inside the fence. “Next, you need to put the sheep inside the fence.”",
+             notes="A child is the leader. They place the sheep and say the stem. The class is the builder. "
+                   "ASK: 'Where is the sheep?' Children answer with the position word. Lift the screen and compare."),
+        dict(prompt="The hen is on top of the hay.", svg=_pair([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "on_hay")], [HAY, ("cow", "under_tree"), ("sheep", "in_pen")]),
+             a="The hen goes on top of the hay.",
+             notes="A new leader places the hen. Prompt: 'Say the position word: on top of.' The builder places it. "
+                   "Lift the screen: 'Same or different?'"),
+        dict(prompt="Same or different? Which instruction was not clear?",
+             svg=side(F(farm([HAY, ("cow", "under_tree")], W=440, H=250, s=72)), F(farm([HAY, ("cow", "next_tree")], W=440, H=250, s=72)), gap=24),
+             a="Different: the cow is next to the tree, not under the tree. Say it clearly: “The cow is under the tree.”",
+             notes="Lift the screen on two finished farms. ASK: 'Are they the same?' Children point to the cow. "
+                   "SAY: 'The leader said by the tree. That was not clear. Say it a clearer way.' Chorus: 'The cow is under the tree.'"),
+        dict(prompt="Build my tower. Listen to each instruction.", svg=side(ctower([BLU, RED, YEL], s=70), ctower([BLU, None, None], s=70), gap=80),
+             a="blue at the bottom, red on top of the blue, yellow on top of the red",
+             notes="Hide your tower. SAY one step at a time: 'Put the blue cube down. Next, you need to put the red cube on top of the blue cube.' Wait. "
+                   "'Next, put the yellow cube on top of the red cube.' Show your tower: 'Same?' Then a child gives the instructions."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="The cow is under the tree. Circle the picture.",
+             svg=stack(F(farm([HAY, ("cow", "under_tree")], W=440, H=240, s=74)), F(farm([HAY, ("cow", "next_tree")], W=440, H=240, s=74)), gap=18),
+             a="the top picture (the cow is under the tree)"),
+        dict(stars=1, prompt="Draw a hen on top of the hay.", svg=_w(hay_mini("sheep", "next", W=330, H=600, s=124)),
+             a="a hen drawn on top of the hay"),
+        dict(stars=2, prompt="The dog is in front of the hay. Circle the picture.",
+             svg=stack(F(hay_mini("dog", "behind", W=240, H=210, s=96)), F(hay_mini("dog", "front", W=240, H=210, s=96)), gap=18),
+             a="the bottom picture (the dog is in front of the hay)"),
+        dict(stars=3, prompt="Look at the 2 farms. Circle what is different.",
+             svg=stack(F(farm([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "on_hay")], W=380, H=300, s=66)),
+                       F(farm([HAY, ("cow", "under_tree"), ("sheep", "in_pen"), ("hen", "front_hay")], W=380, H=300, s=66)), gap=18),
+             a="the hen: it is on top of the hay on top, in front of the hay on the bottom"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Tell me where to put the sheep. Then put the hen on top of the hay.",
+             svg=side(farm([HAY], W=520, H=270, s=84), stack(one("sheep", 96), one("hen", 96), gap=16), gap=40), work="",
+             a="a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
+
+# ---------- Guide D (Reception Sum B5 Step 7), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 7 · Give instructions to build"
+L["guide_url"] = "https://drive.google.com/file/d/1JbFIf_shdkL9UIMJc5Qfl2degsn3CIvy/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Children give and follow one-step instructions with a position word, so a friend can build the same scene without seeing it: “I have put the ___ next to the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> the builder cannot see. The position word carries the whole message. One instruction, then wait.</div>
+<h4>Key model</h4><p>Two matching small-world farm sets with a screen between them. Lift the screen to check: same or different?</p>
+<h4>Avoid</h4><p>Writing instructions. Pointing over the screen. Moving on if position words are still shaky (go back to Describe positions).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, length, doubles, sharing.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Circle the cat under the table (position words).</li><li>Find the tower that is the same (copy a model you can see).</li></ul>
+<div class="dnm"><b>Gate:</b> if under, on top of, next to and inside are not secure, rehearse them with real objects before you put a screen between children.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>instruction</b> = words that tell someone what to do</li><li><b>next to</b> = at the side of</li><li><b>on top of</b> = up on it</li></ul>
+<h4>Teacher words</h4><ul><li>“How will you make the models the same?”</li><li>“What instruction do you need to give?”</li><li>“What do you need to do next?”</li></ul>
+<h4>Routine</h4><p>Leader places one thing, says the stem, waits. Builder places it. Lift the screen: same or different?</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Screen up. “The hay is next to the fence.” Builder places it.</li><li>“Next, you need to put the cow under the tree.” Wait, then check.</li></ol>
+<h4>Watch for</h4><ul><li><b>Points or says “there”:</b> “I can't see. Say the position word.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Children lead: sheep inside the fence, hen on top of the hay. Lift the screen on two farms: what is different? Then build a cube tower from spoken instructions.</p>
+<h4>Watch for</h4><ul><li><b>Gives 3 moves at once:</b> “One instruction, then wait. What do you need to do next?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Small-world animals on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: follow one instruction with a position word. Leave in front of (★★) and spot the difference (★★★) until on, under and inside are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>“Give me one instruction to put the sheep somewhere.” Child uses a position word.</li><li>Teacher says: “Put the hen on top of the hay.” Child places it.</li></ul>
+<h4>Show call</h4><p>Lift the screen on two finished scenes. “Are they the same? Which instruction was hard to follow? How could we say it more clearly?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“I have put the ___ next to the ___.” “Next, you need to ___.”</p><h4>Support</h4><p>Real small-world animals: place the animal first, then circle or draw.</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 7 slides and adult-led ideas (matching sets of small-world animals, a plan of a model built one brick at a time, the song Gonna Build a House, If I Built a House). Materials: 2 matching farm sets (tree, fence, hay, cow, sheep, hen), a screen (a big book or board), multilink cubes.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each apple; lay 2 real pencils side by side; hold up fingers for each dice; count each plate.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the cat under the table.",
+        steps=["Point to each cat.", "Ask: “Is it on top or under?”", "Circle the cat under the table."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Know the position word under.", say="“Where is the cat?”", ell="Frame: “The cat is under the table.” Gesture: hand under the other hand.",
+        tier2="Put a toy cat under a real table first.",
+        watch="Circling the cat on the table. Response: “On top is up here. Under is down here.”",
+        stuck="Gate: if under, on top of, next to are shaky, play Describe positions with real objects first."),
+    _gd(intro="In this problem we find the tower that is the same.",
+        steps=["Look at the yellow card tower.", "Say the colors from the bottom: blue, red, yellow.", "Check each tower.", "Circle the same one."],
+        tools=[{"k": "cube"}, {"k": "objects"}],
+        point="Copy a model you can see: same colors in the same places.", say="“Is it the same? Check each cube.”", ell="Frame: “It is the same. Blue, red, yellow.”",
+        tier2="Build the yellow card tower with real cubes and hold it next to each one.",
+        watch="Circling the first tower (same colors, wrong order). Response: “Check the bottom cube. Is it blue?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: instruction, next to, on top of.",
+                       point="An instruction tells the builder what to do and where. The builder cannot see, so the words must be exact.",
+                       ell="Pre-teach 3 words with real objects: instruction (talk with your hand), next to (side by side), on top of (one hand on the other).",
+                       student="“I have put the ___ next to the ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Use real farm animals. Point, then say. Give a forced choice: “Next to or on top of?”")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we tell the builder where the hay is.",
+        steps=["Put up the screen.", "Put the hay next to the fence.", "Say: “I have put the hay next to the fence.”", "Lift the screen: same?"],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="An instruction says what and where.", say="“I can't see your farm. Tell me where.”", student="“I have put the hay next to the fence.”",
+        ell="Point to next to on the real set while you say it.", tier2="Sit beside the child so both see the same front.",
+        watch="Builder puts the hay inside the fence. Response: “Next to is at the side. Listen again.”"),
+    _gd(intro="In this problem we tell the builder where the cow is.",
+        steps=["Put the cow under the tree.", "Say: “Next, you need to put the cow under the tree.”", "Wait for the builder.", "Lift the screen: same?"],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="One instruction at a time, then wait.", say="“Next, you need to ___.”", student="“The cow is under the tree.”",
+        ell="Chorus: “under the tree.” Hand under the other hand.", tier2="Give the builder only the cow.",
+        watch="Builder puts the cow next to the tree. Response: re-model with the real cow; chorus “under the tree.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem a child tells us where the sheep is.",
+        steps=["A child is the leader.", "Leader puts the sheep inside the fence.", "Leader says the stem.", "Class places it. Lift the screen."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Inside the fence means in the pen.", say="“Say the position word.”", student="“Next, you need to put the sheep inside the fence.”",
+        ell="Frame: “Next, you need to put the ___ inside the ___.”", tier2="Forced choice: “Inside or next to the fence?”",
+        watch="Leader points over the screen. Response: “I can't see. Say it.”"),
+    _gd(intro="In this problem we put the hen on top of the hay.",
+        steps=["A new leader puts the hen on top of the hay.", "Leader says: “on top of the hay.”", "Builder places it.", "Lift the screen: same?"],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="On top of: the hen is up on the hay.", say="“Where is the hen?”", student="“The hen is on top of the hay.”",
+        ell="Gesture: one hand on top of the other.", tier2="Hand the builder the hen and the hay only.",
+        watch="Saying “on the hay” then the builder puts it next to it. Response: “Say on top of. Show me with your hands.”"),
+    _gd(intro="In this problem we look at 2 farms. Are they the same?",
+        steps=["Lift the screen.", "Look at the cow on each farm.", "Say what is different.", "Say a clearer instruction."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Vague words make a different model.", say="“Which instruction was not clear?”", student="“They are different. The cow is next to the tree.”",
+        ell="Frame: “They are different because ___.”", tier2="Cover all but the cows; compare one thing.",
+        watch="Saying “the same” at a glance. Response: “Point to the cow on this farm. Now this farm.”"),
+    _gd(intro="In this problem we build a tower. Listen to each instruction.",
+        steps=["Put the blue cube down.", "Put the red cube on top of the blue cube.", "Put the yellow cube on top of the red cube.", "Compare the towers."],
+        tools=[{"k": "cube"}, {"k": "objects"}],
+        point="Follow instructions one step at a time.", say="“Next, you need to put the red cube on top of the blue cube.”", student="“I have put the red cube on top.”",
+        ell="Hold up each cube as you say its color.", tier2="Give the child only the 3 cubes they need.",
+        watch="Builder guesses ahead. Response: “Wait. Place only what you hear.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the cow under the tree.",
+        steps=["Look at the cow in each picture.", "Ask: “Is it under the tree?”", "Circle that picture."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Match an instruction to a picture.", ell="Frame: “The cow is under the tree.”", tier2="Put a toy cow under a toy tree first.",
+        tell="“Look for the tree. Find the cow under it.”",
+        watch="Circling the bottom farm. Response: “Where is the tree? Is the cow under it?”"),
+    _gd(intro="In this problem we draw a hen on top of the hay.",
+        steps=["Find the hay.", "Put a finger on top of the hay.", "Draw the hen there."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Follow the instruction: on top of.", ell="Frame: “I have put the hen on top of the hay.”", tier2="Put a real counter on top of the hay first; draw a circle for the hen.",
+        tell="“On top of means up on the hay.”",
+        watch="Drawing the hen next to the hay. Response: “Is it on top? Show me with your hands.”"),
+    _gd(intro="In this problem we find the dog in front of the hay.",
+        steps=["Look at each dog.", "Ask: “Can I see all the dog?”", "In front of: the dog is at the front.", "Circle that picture."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="★★ In front of and behind.", ell="Frame: “The dog is in front of the hay.”", tier2="Hold a toy dog in front of a real box, then behind it.",
+        tell="“Behind is at the back. In front is at the front.”",
+        watch="Circling the dog behind (it looks higher). Response: “Is the dog at the back or the front?”"),
+    _gd(intro="In this problem we find what is different on 2 farms.",
+        steps=["Look at the cow on both farms.", "Look at the sheep. Then the hen.", "Find what is not the same.", "Circle it."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="★★★ Compare two models to check the instructions.", ell="Frame: “The hen is different. It is in front of the hay.”", tier2="Cover the farms and show one animal at a time.",
+        tell="“Check one animal at a time.”",
+        watch="Circling the cow. Response: “Is the cow under the tree on both? Check the hen.”", reveals="Compares two models one object at a time. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem you tell me where to put the sheep. Then you put the hen.",
+        steps=["Child gives 1 instruction for the sheep.", "Listen for a position word.", "Say: “Put the hen on top of the hay.”", "Child places the hen."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Give and follow a clear position instruction.", reveals="Gives one clear instruction with a position word; follows on top of. Note who points or says “there”.",
+        ell="Frame: “Put the sheep ___ the ___.”", tier2="Allow real animals and a forced choice of 2 position words.",
+        watch="Saying “there”. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'Count the apples.{V(grid_of("apple", 6, per=3, s=66, gap=18))}', a="6", slide="Count the apples.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Circle the <b>longer</b> pencil.{V(stack(F(pencil_h(320)), F(pencil_h(200, RED)), gap=20))}', a="the blue pencil (on top)", slide="Circle the longer pencil.", strand="Length", when="last term", calc=False),
+    dict(q=f'Circle the <b>double</b>.{V(side(_dom(3, 3), _dom(3, 2), gap=40))}', a="3 and 3 (the left domino)", slide="Circle the double.", strand="Number", when="last week", calc=False),
+    dict(q=f'Circle the plates that are <b>fair</b>.{V(stack(F(two_plates(3, 3, "apple", s=50, pw=170)), F(two_plates(4, 2, "apple", s=50, pw=170)), gap=16))}',
+         a="3 and 3 (on top)", slide="Circle the plates that are fair.", strand="Sharing", when="last month", calc=False),
+]
+L["student_intro"] = "In this lesson we will tell a friend where to put things."

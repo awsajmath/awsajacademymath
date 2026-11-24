@@ -1,0 +1,232 @@
+"""PK4 · Replicate and build scenes and constructions (Summer Block 5, Step 4).
+Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 4: the teaching slides (a grass mat; a girl opposite the
+tree, a house in between the girl and the tree, a squirrel behind the tree, a car in front of the house; a copy of the
+scene: what is the same? what is different?), the step page (notes and guidance, key questions, sentence stems, adult-led
+activities: build a small-world scene and a partner copies it; copy a scene of different-sized houses with large
+construction; recreate scenes from stories outdoors) and its Guide D teaching guide. All pictures are redrawn."""
+import svg
+from lessons import _gd
+from defs._w07_k import _w
+from defs._pk_a import side, stack, frame, dice, towers, pattern, pos, INK
+from defs._pk_b3 import dish, arrow
+from defs._pk_b9c import scene, tower, blocks_house
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=8)
+R, B, Y, G = "#e8524a", "#2f6fd1", "#f2c300", "#3fae5a"
+PINK = "#e85d9a"
+
+# the class scene (slides): tree, girl opposite the tree, house in between, cat behind the tree, car in front of the house
+FULL = [("cat", 152, 152, 54), ("tree", 95, 185, 150), ("house", 225, 178, 110), ("child", 355, 190, 84, PINK), ("car", 225, 228, 70)]
+PART = [("tree", 95, 185, 150), ("house", 225, 178, 110)]
+
+
+def _sc(spec, W=440, H=250):
+    return scene(spec, W, H)
+
+
+L = dict(
+    id="PK_Replicate_and_build_scenes_and_constructions", warm_h=30, check_h=46,
+    tools=["cube", "counters", "timer"],
+    grade="PK4",
+    title="Replicate and build scenes and constructions",
+    ican="I can copy a scene.",
+    ccss="K.G.B.5",
+    wrm="WRM Reception · Summer Block 5 · Step 4",
+    warm_domains=["Number", "Height"],
+    warm=[
+        dict(low=dict(q=f'Count the dots.{V(dice(5, s=130))}', a="5", slide="Count the dots."),
+             high=dict(q=f'Circle the plates that are shared equally.{V(side(F(side(dish(2, "apple", s=56, W=170, H=110), dish(2, "apple", s=56, W=170, H=110), gap=10)), F(side(dish(3, "apple", s=56, W=170, H=110), dish(1, "apple", s=56, W=170, H=110), gap=10)), gap=24))}',
+                       a="the 2 plates with 2 apples each (on the left)", slide="Circle the plates that are shared equally.")),
+        dict(low=dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=70))}', a="the tower of 5 (on the right)", slide="Circle the taller tower."),
+             high=dict(q=f'What comes next? Draw it.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=64))}', a="a banana", slide="Apple, banana, apple, banana, apple. What comes next?")),
+    ],
+    prereq=[
+        dict(q=f'Circle the cat <b>behind</b> the tree.{V(side(F(scene([("tree", 95, 175, 170), ("cat", 135, 190, 70)], 200, 200)), F(scene([("cat", 140, 120, 64), ("tree", 95, 175, 170)], 200, 200)), gap=30))}',
+             a="the second picture (the cat is behind the tree)", slide="Circle the cat behind the tree."),
+        dict(q=f'Circle the 2 towers that are the <b>same</b>.{V(side(tower([R, B, Y], s=50), tower([B, R, Y], s=50), tower([R, B, Y], s=50), gap=60))}',
+             a="the first and the last tower (red, blue, yellow)", slide="Circle the 2 towers that are the same."),
+    ],
+    intro=dict(
+        vocab=[("copy", "make it the same"), ("same", "just like it"), ("different", "not the same")],
+        svg=side(scene([("tree", 60, 140, 110), ("house", 160, 136, 80), ("car", 160, 165, 50)], 230, 180),
+                 arrow(), scene([("tree", 60, 140, 110), ("house", 160, 136, 80), ("car", 160, 165, 50)], 230, 180), gap=20),
+        rule="To copy a scene, put each thing in the same place.",
+        stem="The ___ is ___ the ___.",
+    ),
+    ido=[
+        dict(prompt="I build a scene. Where does each thing go?", svg=_sc(FULL),
+             a="The girl is opposite the tree. The house is in between. The cat is behind the tree. The car is in front of the house.",
+             notes="Build it with real toys on a green mat, one thing at a time. SAY: 'I put the tree here.' 'I put the girl opposite the tree.' "
+                   "'I put the house in between the girl and the tree.' 'The cat is behind the tree.' 'The car is in front of the house.' Children point to each thing as you say its place."),
+        dict(prompt="Copy my scene. Put each thing in the same place.", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("tree", 65, 141, 114), ("house", 153, 135, 84)], 300, 190)), gap=24),
+             a="a copy with the girl opposite the tree, the house in between, the cat behind the tree and the car in front of the house",
+             notes="Leave your scene on show. Build the copy next to it, saying the place of each thing: 'My tree is here, the same. My car is in front of the house, the same.' "
+                   "Point from one scene to the other for each thing. SAY: 'My scene is the same because the car is in front of the house.'"),
+    ],
+    wedo=[
+        dict(prompt="What is the same? What is different?", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 30 + 25, 170, 52)], 300, 190)), gap=24),
+             a="Same: the tree, the house, the girl and the cat. Different: the car is next to the tree, not in front of the house.",
+             notes="Show both scenes. ASK: 'What is the same?' Children point: tree, house, girl, cat. ASK: 'What is different?' (the car) "
+                   "'Where is the car here? Where is it there?' A child moves the toy car to make the copy the same. All say: 'The car is in front of the house.'"),
+        dict(prompt="Where does the ball go? Copy the scene.", svg=side(F(scene([("bench", 150, 170, 120), ("teddy", 150, 92, 60), ("ball", 150, 172, 44)], 300, 200)),
+                                                                        F(scene([("bench", 150, 170, 120), ("teddy", 150, 92, 60)], 300, 200)), gap=24),
+             a="under the bench (the teddy is on the bench)",
+             notes="Set out a toy bench, a teddy and a ball like the first picture. Build the copy, leaving the ball out. ASK: 'Where does the ball go?' "
+                   "A child puts it under the bench. All say: 'The ball is under the bench.'"),
+        dict(prompt="Build the same tower.", svg=side(tower([R, B, Y], s=70), arrow(), tower(["w"] * 3, s=70, outline=True), gap=40),
+             a="red at the bottom, then blue, then yellow at the top",
+             notes="Show a cube tower: red, blue, yellow. ASK: 'Which block is at the bottom?' (red) 'Next?' (blue) 'At the top?' (yellow) "
+                   "A child builds the same tower with real cubes, bottom first. Stand the towers side by side: 'Is it the same?'"),
+        dict(prompt="Build the same house with blocks.", svg=side(blocks_house(s=80), arrow(), blocks_house(s=80, outline=True), gap=40),
+             a="a red block and a blue block side by side, the yellow roof on top",
+             notes="Show a block model: 2 square blocks side by side and a triangle roof. ASK: 'What did I use?' (2 blocks and a triangle) "
+                   "Children copy it with real blocks. SAY: 'The roof is on top. The red block is next to the blue block.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the copy that is the same.",
+             svg=_w(stack(frame(scene([("tree", 70, 140, 120), ("house", 175, 136, 90), ("ball", 175, 162, 36)], 250, 170), pad=8, fill="#fff7d6"),
+                          side(F(scene([("tree", 70, 140, 120), ("house", 175, 136, 90), ("ball", 70, 166, 36)], 250, 170)),
+                               F(scene([("tree", 70, 140, 120), ("house", 175, 136, 90), ("ball", 175, 162, 36)], 250, 170)), gap=24), gap=22)),
+             a="the picture on the right (the ball is in front of the house)"),
+        dict(stars=1, prompt="Color the tower the same.", svg=_w(side(tower([G, R, B], s=78), arrow(), tower(["w"] * 3, s=78, outline=True), gap=50)),
+             a="green at the bottom, red in the middle, blue at the top"),
+        dict(stars=2, prompt="Draw the ball in the same place.",
+             svg=_w(side(F(scene([("table", 105, 195, 130), ("ball", 105, 196, 56)], 210, 220)), F(scene([("table", 105, 195, 130)], 210, 220)), gap=20)),
+             a="a ball drawn under the table"),
+        dict(stars=3, prompt="Circle what is different.",
+             svg=_w(stack(F(scene([("bench", 120, 168, 110), ("cat", 120, 98, 60), ("pot", 220, 170, 80)], 260, 190)),
+                          F(scene([("bench", 120, 168, 110), ("cat", 120, 172, 52), ("pot", 220, 170, 80)], 260, 190)), gap=20)),
+             a="the cat (it is on the bench, then under the bench)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Copy this scene with toys. Say where the cat is.", svg=scene([("cat", 178, 165, 60), ("tree", 120, 195, 160), ("house", 290, 190, 120)], 420, 240), work="",
+             a="copies the scene: the cat behind the tree, the house next to the tree; says “The cat is behind the tree.”"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Sum B5 Step 4), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 4 · Replicate and build scenes and constructions"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To copy a scene, put each thing in the same place. Children say where things go: “The ___ is ___ the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> copy WHERE each thing goes, not just WHAT it is. Say the position word every time.</div>
+<h4>Key model</h4><p>Two green mats side by side: the teacher's scene stays on show; the copy is built next to it, one thing at a time.</p>
+<h4>Avoid</h4><p>Drawing maps, left and right. Keep it hands-on with real toys and blocks.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, height, sharing, pattern.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find the cat behind the tree.</li><li>Find 2 towers that are the same.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot point to “behind” or “in front of” with real toys, act it out on a table first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>copy</b> = make it the same</li><li><b>same</b> = just like it</li><li><b>different</b> = not the same</li></ul>
+<h4>Teacher words</h4><ul><li>“What will you use to build?”</li><li>“Where does the ___ go?”</li><li>“What is the same? What is different?”</li></ul>
+<h4>Routine</h4><p>Look at one thing, say where it is, put it in the same place, check: same?</p>
+<h4>Resources</h4><p>Green mats or trays, small-world toys (tree, house, people, cat, car), a toy bench, a teddy, a ball, cubes, wooden blocks with a triangle roof.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Build one thing at a time; say its place.</li><li>Copy the scene next to it.</li><li>Point from scene to copy for each thing.</li></ol>
+<h4>Watch for</h4><ul><li><b>Copies the toys, not the places:</b> “Look: where is the car? Put yours in the same place.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Spot the difference in a copy, finish a copy (the ball under the bench), then copy a cube tower and a block house.</p>
+<h4>Watch for</h4><ul><li><b>Places things randomly:</b> build one thing at a time from the model; keep the model on show.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Real toys and cubes on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: copy one thing in the same place and say where it is. Leave the spot the difference (★★★) until copying is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, with real toys)</h4><ul><li>Child copies the scene: a tree, a cat behind the tree, a house next to it.</li><li>Child says: “The cat is behind the tree.”</li></ul>
+<h4>Show call</h4><p>Show two built scenes. “What is the same? What is different?” Praise a position word used well.</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“The ___ is ___ the ___.” “It is the same because ___.” “It is different because ___.”</p><h4>Support</h4><p>A photo of the model scene to copy from; real cubes before coloring.</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 4 slides and adult-led ideas (build a scene and a partner copies it; copy a scene of different-sized houses with large construction; story scenes outdoors). Materials: green mats, small-world toys, cubes, wooden blocks.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: touch each dot; stand 2 real towers side by side; share real apples on 2 plates; say the pattern aloud.")
+POS = {"k": "position"}
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the cat behind the tree.",
+        steps=["Look at both pictures.", "Find the cat you can only see a little.", "Circle it."],
+        tools=[POS], point="Behind: the tree is in front, the cat is at the back.", say="“Where is the cat?”", ell="Frame: “The cat is behind the tree.”",
+        tier2="Hide a toy cat behind a real object, then in front of it.",
+        watch="Circling the cat in front. Response: “Can you see all of the cat? Behind means at the back.”"),
+    _gd(intro="In this problem we find 2 towers that are the same.",
+        steps=["Look at the bottom block of each tower.", "Then the middle, then the top.", "Circle the 2 that match."],
+        tools=[{"k": "cube"}], point="Same: every block matches, bottom to top.", say="“Which 2 towers are the same?”", ell="Frame: “These are the same.”",
+        tier2="Build the 3 towers with real cubes and stand them side by side.",
+        watch="Circling the middle tower. Response: “Look at the bottom block. Is it red?”",
+        stuck="Gate: if a child cannot spot same and different, compare 2 very close towers first."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: copy, same, different.", point="To copy a scene, put each thing in the same place.",
+                       ell="Pre-teach 3 words with real toys: copy (I do, you do), same (thumbs up), different (shake head).",
+                       student="“The ___ is ___ the ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Copy one thing at a time from a model on a tray next to the child.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we build a scene. We say where each thing goes.",
+        steps=["Put the tree on the mat.", "Put the girl opposite the tree.", "Put the house in between.", "Put the cat behind the tree and the car in front of the house."],
+        tools=[POS, {"k": "objects"}], point="Each thing has a place. Say the place as you put it.", say="“I put the house in between the girl and the tree.”",
+        student="“The car is in front of the house.”", ell="Point and say each place word: opposite, in between, behind, in front of.",
+        tier2="Hand the child one toy at a time; say its place together.",
+        watch="Children naming the toys only. Response: “Yes, a car. Where is the car?”"),
+    _gd(intro="In this problem we copy my scene. Each thing goes in the same place.",
+        steps=["Look at one thing in my scene.", "Say where it is.", "Put it in the same place in the copy.", "Check: is it the same?"],
+        tools=[POS, {"k": "objects"}], point="A copy has each thing in the same place.", say="“My car is in front of the house. The same.”",
+        student="“It is the same because ___.”", ell="Frame: “The ___ is ___ the ___.”", tier2="Build the copy on a tray right next to the model.",
+        watch="Putting the car anywhere. Response: “Look at my scene. Where is the car? Put yours there.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find what is the same and what is different.",
+        steps=["Point to each thing in the first scene.", "Find it in the second scene.", "Find the thing in a new place: the car.", "Say: “The car is different.”"],
+        tools=[POS], point="Same things, one in a different place: the car.", say="“What is different?”", student="“It is different because the car is next to the tree.”",
+        ell="Thumbs up for same, shake head for different.", tier2="Check one thing at a time; cover the rest.",
+        watch="Saying “all the same” because the toys match. Response: “Look where the car is.”"),
+    _gd(intro="In this problem we copy the scene. Where does the ball go?",
+        steps=["Look at the first scene.", "Find the ball: under the bench.", "Put the ball under the bench in the copy.", "Say: “The ball is under the bench.”"],
+        tools=[POS], point="Finish a copy: the ball goes under the bench.", say="“Where does the ball go?”", student="“The ball is under the bench.”",
+        ell="Gesture under with a flat hand and a fist below it.", tier2="Use a real toy bench and ball.",
+        watch="Putting the ball on the bench. Response: “Look again. Is the ball on or under?”"),
+    _gd(intro="In this problem we build the same tower.",
+        steps=["Find the bottom block: red.", "Then blue.", "Then yellow at the top.", "Stand the towers side by side: same?"],
+        tools=[{"k": "cube"}], point="Copy a construction from the bottom up.", say="“Which block is at the bottom?”", student="“Red, blue, yellow. It is the same.”",
+        ell="Say the colors with the class, pointing bottom to top.", tier2="Give the child just the 3 cubes needed.",
+        watch="Building from the top color down. Response: “Start at the bottom. What is at the bottom?”"),
+    _gd(intro="In this problem we build the same house with blocks.",
+        steps=["Find the 2 square blocks.", "Put them side by side: red, then blue.", "Put the triangle roof on top."],
+        tools=[{"k": "cube"}, {"k": "shapes3d", "shape": "cube"}], point="Copy a model: same blocks, same places.", say="“What did I use? Where does the roof go?”",
+        student="“The roof is on top.”", ell="Frame: “I used ___ to build ___.”", tier2="Give the child the 3 blocks; build one block at a time.",
+        watch="Putting the roof between the blocks. Response: “Look: where is the roof? On top.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the copy that is the same.",
+        steps=["Look at the top picture.", "Find the ball: in front of the house.", "Find the copy with the ball in the same place.", "Circle it."],
+        tools=[POS], point="Same things and same places.", ell="Frame: “This one is the same.”", tier2="Put a counter on the ball in each picture.",
+        tell="“Look where the ball is.”",
+        watch="Circling the left picture. Response: “Is the ball in front of the house there?”"),
+    _gd(intro="In this problem we color the tower the same.",
+        steps=["Look at the bottom block: green.", "Color the bottom block green.", "Then red in the middle.", "Then blue at the top."],
+        tools=[{"k": "cube"}], point="Copy a tower from the bottom up.", ell="Say each color as you point: green, red, blue.",
+        tier2="Build the tower with real cubes first, then color.", tell="“Start at the bottom.”",
+        watch="Coloring top to bottom in the wrong order. Response: “Which block is at the bottom? Color that one first.”"),
+    _gd(intro="In this problem we draw the ball in the same place.",
+        steps=["Look at the first picture.", "Find the ball: under the table.", "Draw the ball under the table in the second picture."],
+        tools=[POS], point="Copy a position: under the table.", ell="Frame: “The ball is under the table.”",
+        tier2="Put a real ball under a real table first.", tell="“Look: is the ball on or under?”",
+        watch="Drawing the ball on the table. Response: “Look at the first picture again. Under.”"),
+    _gd(intro="In this problem we find what is different.",
+        steps=["Look at the first picture.", "Look at the second picture.", "Find the thing in a new place.", "Circle it."],
+        tools=[POS], point="★★★ The cat moved: on the bench, then under the bench.", ell="Frame: “It is different because the cat is under the bench.”",
+        tier2="Check one thing at a time: bench, pot, cat.", tell="“Check each thing: is it in the same place?”",
+        watch="Circling the pot. Response: “Is the pot in the same place? Yes. Look at the cat.”", reveals="Compares positions in two scenes. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we copy the scene with toys. We say where the cat is.",
+        steps=["Look at the scene.", "Put the tree, the house and the cat in the same places.", "Say: “The cat is behind the tree.”"],
+        tools=[POS, {"k": "objects"}], point="Copy the positions and say one position word.",
+        reveals="Copies the places, not just the toys, and says “behind”. Note who needs the model next to them.",
+        ell="Frame: “The ___ is behind the ___.”", tier2="Allow the child to copy one toy at a time.",
+        watch="Putting the cat in front of the tree. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+L["warm4"] = [
+    dict(q=f'Count the dots.{V(dice(5, s=130))}', a="5", slide="Count the dots.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=70))}', a="the tower of 5 (on the right)", slide="Circle the taller tower.", strand="Height", when="last term", calc=False),
+    dict(q=f'Circle the plates shared equally.{V(stack(F(side(dish(2, "apple", s=50, W=150, H=96), dish(2, "apple", s=50, W=150, H=96), gap=8)), F(side(dish(3, "apple", s=50, W=150, H=96), dish(1, "apple", s=50, W=150, H=96), gap=8)), gap=12))}',
+         a="the top 2 plates (2 apples on each)", slide="Circle the plates shared equally.", strand="Sharing", when="last month", calc=False),
+    dict(q=f'What comes next? Draw it.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=54))}', a="a banana", slide="Apple, banana, apple, banana, apple. What comes next?",
+         strand="Pattern", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will copy a scene."

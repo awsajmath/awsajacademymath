@@ -1,0 +1,226 @@
+"""PK4 · Play with and build doubles (W34).
+Sources: WRM Reception Summer Block 4 (Sharing and grouping) Step 6: the teaching slides (double bingo: a numeral
+card 10, 4, 8, 6; which number doubled makes it? double 5 is 10, double 2 is 4, double 4 is 8, double 3 is 6; your
+turn: double bingo with cubes to help), the step page (notes and guidance, key questions, sentence stems, adult-led
+ideas: a 1 to 5 spinner and towers or blank dominoes, caterpillar doubles with a dice, a doubles town) and its Guide D
+teaching guide (exit: show double 4; this is 6, which number was doubled?). All pictures are redrawn."""
+from lessons import _gd
+from defs._pk_a import side, stack, frame, numcard, numcards, dice, pkpic, line_of
+from defs._w07_k import _w
+from defs._pk_b4 import tenframe, ladybug, domino, shape, thing, arrow
+from defs._pk_b9a import V, W, attach, tower, towers_row, bingo, caterpillar, seeds
+from defs._k_addition import RED, YEL, BLU, GRN
+
+F = lambda s: frame(s, pad=10)
+NC = dict(w=80, h=96, fs=64, gap=26, write=False)
+
+
+def _lb(left, right, s=240):
+    """the ladybug, with a little more room at the bottom so the wing edge is not cut."""
+    import re
+    out = ladybug(left, right, s=s)
+    h = float(re.search(r'height="([\d.]+)"', out).group(1))
+    return out.replace(f'height="{h}"', f'height="{h+s*0.06}"', 1).replace(f' {h}"', f' {h+s*0.06}"', 1)
+
+
+def _double(n, s=48, col=RED, col2=BLU, gap=30):
+    """two towers of n: the same number twice."""
+    return towers_row([n, n], s=s, gap=gap, cols=[col, col2])
+
+
+L = dict(
+    id="PK_Play_with_and_build_doubles", warm_h=30, check_h=46,
+    tools=["tenframe", "cube", "counters", "dice"],
+    grade="PK4",
+    title="Play with and build doubles",
+    ican="I can build a double and say “double ___ is ___”.",
+    ccss="K.OA.A.1",
+    wrm="WRM Reception · Summer Block 4 · Step 6",
+    warm_domains=["Number", "Shape", "Length", "Grouping"],
+    warm=[],
+    prereq=[
+        dict(q=f'Circle the 2 towers that are the same.{V(towers_row([3, 2, 3], s=44, gap=40, cols=[RED, GRN, BLU]))}',
+             a="the first and the last towers (3 and 3)", slide="Circle the 2 towers that are the same."),
+        dict(q=f'2 and 2. How many altogether?{V(stack(side(line_of("apple", 2, s=64, gap=14), line_of("apple", 2, s=64, gap=14), gap=60), numcards([3, 4, 5], **NC), gap=20))}',
+             a="4", slide="2 apples and 2 apples. How many altogether?"),
+    ],
+    intro=dict(
+        vocab=[("double", "the same number 2 times"), ("the same", "equal: no more, no fewer"), ("altogether", "put them together and count")],
+        svg=side(_double(4, s=40), arrow(), tower(8, s=40, col=GRN), gap=24),
+        rule="A double is 2 equal groups. Put them together and count.",
+        stem="Double ___ is ___.",
+    ),
+    ido=[
+        dict(prompt="5 and 5. Double 5 is ___.", svg=tenframe(10, s=86, col=RED, col2=YEL),
+             a="10. “Double 5 is 10.”",
+             notes="Show 5 red counters on the top row. SAY: 'Now the same again.' Put 5 yellow on the bottom row. "
+                   "Count all: 10. All say: 'Double 5 is 10. I can see 5 and 5.'"),
+        dict(prompt="This is 4. What was doubled?", svg=side(numcard(4, w=100, h=120, fs=80), _double(2, s=56, gap=40), gap=70),
+             a="2. “Double 2 is 4.”",
+             notes="Hold up card 4. SAY: 'This is a double. Which number doubled makes 4?' Build 4 cubes. Split them into 2 equal towers: 2 and 2. "
+                   "All say: 'Double 2 is 4. This is double 2.'"),
+    ],
+    wedo=[
+        dict(prompt="Count the spots. Double 3 is ___.", svg=_lb(3, 3, s=240),
+             a="6. “Double 3 is 6.”",
+             notes="ASK: 'How many spots on this wing?' (3) 'On the other wing?' (3) 'The same: it is a double.' "
+                   "Count all the spots: 6. All say: 'Double 3 is 6. I can see 3 and 3.'"),
+        dict(prompt="Bingo! The card is 8. Which number is doubled?", svg=side(bingo((1, 2, 4, 3), s=110), numcard(8, w=110, h=130, fs=90), gap=70),
+             a="4. Put a counter on 4. “Double 4 is 8.”",
+             notes="Children have a bingo board (1, 2, 3, 4) and counters. Show card 8. ASK: 'Which number doubled makes 8?' "
+                   "Children build 8 cubes in 2 equal towers (4 and 4) if they need to. They cover 4. All say: 'Double 4 is 8.'"),
+        dict(prompt="The dice shows 1. Double 1 is ___. Find it on the caterpillar.", svg=stack(dice(1, s=120), caterpillar((6, 8, 4, 2, 10), s=96), gap=24),
+             a="2. Put a counter on 2.",
+             notes="Roll a 1 to 5 dice (set it to 1). SAY: 'Double it.' Show 1 finger on each hand: 2. "
+                   "A child puts a counter on 2 on the caterpillar. Roll again and repeat. ASK: 'Can you say it fast without fingers?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Draw the same spots on the other wing.", svg=_w(_lb(2, 0, s=280)),
+             a="2 spots drawn; double 2 is 4"),
+        dict(stars=1, prompt="Circle the domino that shows a double.",
+             svg=_w(stack(domino(2, 3, s=110), domino(4, 4, s=110), domino(1, 5, s=110), gap=30)),
+             a="the middle domino (4 and 4)"),
+        dict(stars=2, prompt="Color the same tower. Circle how many altogether.",
+             svg=_w(stack(side(tower(3, s=60, col=RED), tower(0, s=60, empty=3), gap=50), numcards([5, 6, 7], **NC), gap=30)),
+             a="3 cubes colored; circle 6 (double 3 is 6)"),
+        dict(stars=3, prompt="This is 10. Circle what was doubled.",
+             svg=_w(side(numcard(10, w=170, h=170, fs=110), stack(*[numcard(n, w=120, h=140, fs=96) for n in (4, 5, 6)], gap=30), gap=70)),
+             a="5 (double 5 is 10)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Show me double 4. What is it?", svg=tenframe(4, s=112, col=RED), work="",
+             a="4 and 4 make 8: “Double 4 is 8.” (If time: “This is 6. Which number was doubled?” 3)"),
+    ],
+)
+L["warm4"] = [
+    W("Count the dots.", dice(5, s=130), "5", "Count the dots.", "Number", "fluency"),
+    W("Circle the square.", side(F(shape("triangle", 80)), F(shape("square", 76)), F(shape("circle", 80)), gap=26),
+      "the square (in the middle)", "Circle the square.", "Shape", "last term"),
+    W("Circle the <b>shorter</b> one.", stack(F(thing("pencil", 200, col="#2f6fd1")), F(thing("pencil", 340, col="#3f9b3a")), gap=18),
+      "the top pencil (blue)", "Circle the shorter one.", "Length", "last month"),
+    W("Loop groups of 2. How many groups?", seeds(6, s=70, gap=30, per=3),
+      "3 groups of 2", "Loop groups of 2. How many groups?", "Grouping", "last week"),
+]
+L["student_intro"] = "In this lesson we will build doubles and say “double ___ is ___”."
+L["sheet_skip"] = ["learn", "ido", "wedo"]
+
+# ---------- Guide D (Reception Sum B4 Step 6), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 4 · Step 6 · Play with and build doubles"
+L["guide_url"] = "https://drive.google.com/file/d/1V7Gcgkb1aKWQtHeNBJeVNT2eTKjsGcpa/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A double is the same number 2 times. Children build it, join it and say “Double ___ is ___”, then work back: “This is double ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a double has 2 equal groups. Build, join, count, say.</div>
+<h4>Key model</h4><p>2 equal cube towers, a ten frame with 5 and 5, ladybug wings and dominoes.</p>
+<h4>Avoid</h4><p>The × sign and “times 2”. Build and recall doubles with objects.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting dots (fluency), shapes (last term), length (last month), grouping (last week).</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find 2 towers that are the same.</li><li>2 and 2: how many altogether?</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot make 2 equal groups, recap Step 5: share between 2.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same number 2 times</li><li><b>the same</b> = equal: no more, no fewer</li><li><b>altogether</b> = put them together and count</li></ul>
+<h4>Teacher words</h4><ul><li>“What is a double?”</li><li>“What is double ___?”</li><li>“How can you show me double ___?”</li></ul>
+<h4>Routine</h4><p>Build one group, build the same, join, count, say “Double ___ is ___”.</p>
+<h4>Resources</h4><p>Multilink cubes, ten frames and counters, dominoes, a 1 to 5 dice or spinner, bingo boards (1, 2, 3, 4), numeral cards 2 to 10, a caterpillar track (2, 4, 6, 8, 10).</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>5 and 5 on a ten frame: double 5 is 10.</li><li>Card 4: split into 2 equal towers: double 2 is 4.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds 2 different numbers:</b> “A double is the same number. Make the towers the same.”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Ladybug spots (double 3), double bingo with card 8 (4), caterpillar doubles with a dice (double 1).</p>
+<h4>Watch for</h4><ul><li><b>Confuses double with 1 more:</b> “Double 4 is not 5. It is 4 and 4.”</li><li><b>Guesses the number doubled:</b> “Build it. Split it into 2 equal towers.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes and dominoes on each table.</p>
+<h4>Skip if overloaded</h4><p>Protect: build a double and say “Double ___ is ___”. Leave working back from 10 (★★★) until doubles to 6 are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, cubes or a ten frame)</h4><ul><li>“Show me double 4.” The child builds 4 and 4: “Double 4 is 8.”</li><li>If time: “This is 6. Which number was doubled?” “3. Double 3 is 6.”</li></ul>
+<h4>Show call</h4><p>Hold up a numeral card. “How can you show me this double? Which number was doubled?” A child builds it with cubes.</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“Double ___ is ___.” “I can see ___ and ___.” “I can see ___ altogether.” “This is double ___.”</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 4 Step 6 slides (double bingo) and adult-led ideas (spinner and towers, caterpillar doubles, a doubles town), redrawn.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; run a finger round each shape; lay 2 real pencils side by side; push real seeds into pairs.")
+L["learn_guide"] = _gd(intro="In this lesson we will build doubles and say “double ___ is ___”.",
+                       point="A double is 2 equal groups joined together.",
+                       ell="Pre-teach 3 words: double (hold up the same fingers on both hands), the same (two hands level), altogether (sweep hands together).",
+                       student="“Double ___ is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Keep the 2 towers side by side while children answer.")
+attach(L,
+    prereq=[
+        _gd(intro="In this problem we find 2 towers that are the same.", steps=["Count each tower.", "Find 2 towers with 3.", "Circle them."],
+            tools=[{"k": "cube"}],
+            point="Equal groups: the same number.", say="“Which towers are the same?”", ell="Frame: “3 and 3. They are the same.”",
+            tier2="Stand real towers side by side to compare.",
+            watch="Circling the 2 and a 3. Response: “Count each one. Is 2 the same as 3?”"),
+        _gd(intro="In this problem we put 2 and 2 together.", steps=["Count the first group: 2.", "Count the next group: 2.", "Count them all: 4. Circle 4."],
+            tools=[{"k": "counters", "n": 4, "color": "red", "rows": 2}],
+            point="Combine 2 groups and count all.", say="“How many altogether?”", ell="Frame: “There are 4 altogether.”",
+            tier2="Push 2 and 2 real counters together and count.",
+            watch="Circling 2. Response: “Count both groups. Touch each one.”",
+            stuck="Gate: if combining 2 groups is not secure, count 2 hoops of objects together first."),
+    ],
+    ido=[
+        _gd(intro="In this problem we double 5. There are 5 and 5.",
+            steps=["Count the top row: 5.", "Put the same again: 5.", "Count all: 10.", "Say: “Double 5 is 10.”"],
+            tools=[{"k": "tenframe", "count": 10}, {"k": "counters", "n": 10, "color": "red", "rows": 5}],
+            point="Double = the same number twice: 5 and 5 is 10.", say="“5 and another 5. That is double 5.”", student="“Double 5 is 10.”",
+            ell="Show 5 fingers on each hand.", tier2="Fill a real ten frame with 2 colors.",
+            watch="Saying 6 (1 more). Response: “Double is the same again: 5 and 5.”"),
+        _gd(intro="In this problem we work back. This is 4. What was doubled?",
+            steps=["Count out 4 cubes.", "Make 2 equal towers.", "Each tower has 2.", "Say: “Double 2 is 4.”"],
+            tools=[{"k": "cube"}, {"k": "counters", "n": 4, "color": "red", "rows": 2}],
+            point="Work back from a double: 4 is double 2.", say="“Which number doubled makes 4?”", student="“This is double 2.”",
+            ell="Frame: “This is double ___.”", tier2="Give 4 cubes and let the child split them.",
+            watch="Saying 4. Response: “Split the 4 into 2 equal towers. How many in each?”"),
+    ],
+    wedo=[
+        _gd(intro="In this problem we count the ladybug spots. 3 and 3.",
+            steps=["Count one wing: 3.", "Count the other wing: 3.", "They are the same: a double.", "Count all: 6."],
+            tools=[{"k": "counters", "n": 6, "color": "red", "rows": 3}, {"k": "tenframe", "count": 6}],
+            point="3 and 3: double 3 is 6.", say="“Is it the same on both wings?”", student="“Double 3 is 6. I can see 3 and 3.”",
+            ell="Frame: “I can see ___ and ___.”", tier2="Put a counter on each spot.",
+            watch="Counting one wing only. Response: “Count both wings. Altogether?”"),
+        _gd(intro="In this problem we play bingo. The card is 8.",
+            steps=["Look at the card: 8.", "Build 8 cubes.", "Make 2 equal towers: 4 and 4.", "Cover 4 on the board."],
+            tools=[{"k": "cube"}, {"k": "counters", "n": 8, "color": "red", "rows": 4}],
+            point="Work back: 8 is double 4.", say="“Which number doubled makes 8?”", student="“Double 4 is 8.”",
+            ell="Frame: “This is double ___.”", tier2="Give 8 cubes to split into 2 towers.",
+            watch="Covering 3 (guessing). Response: “Build it. 3 and 3 is 6, not 8.”"),
+        _gd(intro="In this problem we roll the dice and double it.",
+            steps=["Look at the dice: 1.", "Show 1 finger on each hand.", "Count: 2.", "Find 2 on the caterpillar."],
+            tools=[{"k": "dice"}, {"k": "counters", "n": 2, "color": "red"}],
+            point="Double the dice number: double 1 is 2.", say="“Can you say it fast?”", student="“Double 1 is 2.”",
+            ell="Show the same fingers on both hands.", tier2="Use a real dice and cubes.",
+            watch="Putting the counter on 1. Response: “Double it: the same again. 1 and 1?”"),
+    ],
+    youdo=[
+        _gd(intro="In this problem we draw the same spots on the other wing.",
+            steps=["Count the spots: 2.", "Draw 2 spots on the empty wing.", "Count all: 4."],
+            tools=[{"k": "counters", "n": 4, "color": "red", "rows": 2}],
+            point="Make a double: 2 and 2.", ell="Frame: “Double 2 is 4.”", tier2="Put 2 real counters on the empty wing first.",
+            tell="“The same on both wings.”",
+            watch="Drawing 3 spots. Response: “Count both wings. Are they the same?”"),
+        _gd(intro="In this problem we find the domino that shows a double.",
+            steps=["Count both sides of each domino.", "Find the same on both sides.", "Circle it: 4 and 4."],
+            tools=[{"k": "dice"}, {"k": "counters", "n": 8, "color": "red", "rows": 4}],
+            point="A double has the same on both sides.", ell="Frame: “4 and 4. It is a double.”", tier2="Cover one side with a hand, count, then the other.",
+            tell="“Look for the same on both sides.”",
+            watch="Circling 1 and 5 (it makes 6). Response: “Is 1 the same as 5?”"),
+        _gd(intro="In this problem we color the same tower. Then we count.",
+            steps=["Count the red tower: 3.", "Color 3 cubes on the other tower.", "Count all: 6.", "Circle 6."],
+            tools=[{"k": "cube"}, {"k": "tenframe", "count": 6}],
+            point="★★ Build a double and count: double 3 is 6.", ell="Frame: “I can see 3 and 3. Double 3 is 6.”", tier2="Build 2 real towers of 3.",
+            tell="“Make it the same. Then count all.”",
+            watch="Circling 3. Response: “Count both towers. Altogether?”"),
+        _gd(intro="In this problem we work back. This is 10. What was doubled?",
+            steps=["Count out 10 cubes.", "Make 2 equal towers.", "Each tower has 5.", "Circle 5."],
+            tools=[{"k": "tenframe", "count": 10}, {"k": "cube"}],
+            point="★★★ Work back: 10 is double 5.", ell="Frame: “This is double 5.”", tier2="Show 10 fingers: 5 on each hand.",
+            tell="“Think: which 2 same numbers make 10?”",
+            watch="Circling 4 or 6. Response: “Build it: 4 and 4 is 8. Try 5 and 5.”",
+            reveals="Works back from a double. Skip if overloaded."),
+    ],
+    exit=[
+        _gd(intro="In this problem we show double 4.",
+            steps=["Build 4.", "Build the same: 4.", "Count all: 8.", "Say: “Double 4 is 8.”"],
+            tools=[{"k": "tenframe", "count": 8}, {"k": "cube"}],
+            point="Build and name a double; then work back.", reveals="Says “Double 4 is 8.” Then “This is 6”: says 3. Note who needs cubes for each fact.",
+            ell="Frame: “Double ___ is ___.”", tier2="Allow cubes or a ten frame.",
+            watch="Says 5 (1 more). Note it; do not correct during the exit ticket."),
+    ],
+)
