@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="Circle the number that does not belong.",
              work=f'<p class="frame">Count in 2s:</p>{choices([2, 4, 6, 9, 10])}<p class="frame">Count in 5s:</p>{choices([15, 20, 26, 30, 35])}', a="9 · 26"),
         dict(stars=3, prompt="Count in 10s from 37, forwards and backwards.", work=eqs("37, {S}, {S}, {S}", "37, {S}, {S}, {S}"), a="47, 57, 67 · 27, 17, 7"),
-        dict(stars=3, prompt="Eva counts in 5s from 0. Will she say 32? How do you know?", work=yes_no() + lines(1),
+        dict(stars=3, prompt="Eva counts in 5s from 0. Will Eva say 32? How do you know?", work=yes_no() + lines(1),
              a="No. Counting in 5s from 0, every number ends in 5 or 0. 32 ends in 2."),
     ],
     exit=[

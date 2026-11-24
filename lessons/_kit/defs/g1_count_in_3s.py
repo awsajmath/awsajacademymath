@@ -68,9 +68,9 @@ L = dict(
         dict(stars=2, prompt="Count back in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([60, 57, None, None, None, 45], **T)}</div>', a="54, 51, 48"),
         dict(stars=2, prompt="Count in 3s. Fill in the missing numbers.", work=f'<div class="vis">{trk([18, 21, None, None, None, None], **T)}</div>', a="24, 27, 30, 33"),
         dict(stars=2, prompt="Count in 3s from 0. Do you say these numbers?", work=f'<p class="frame">9: {YN}</p><p class="frame">11: {YN}</p>', a="9: Yes · 11: No"),
-        dict(stars=3, prompt="Kim has 12 stickers. She gets 3 more stickers each day for 4 days. How many stickers does she have now?",
+        dict(stars=3, prompt="Kim has 12 stickers. Kim gets 3 more stickers each day for 4 days. How many stickers does Kim have now?",
              work=eq("12, {S}, {S}, {S}, {S}") + eq("Kim has {S} stickers."), a="15, 18, 21, 24. Kim has 24 stickers."),
-        dict(stars=3, prompt="Which numbers do you say when you count in 2s and when you count in 3s, up to 20?", work=eq("{S}, {S}, {S}") + lines(1), a="6, 12, 18"),
+        dict(stars=3, prompt="Count in 2s from 2 to 20. Count in 3s from 3 to 18. Which numbers are in both counts?", work=eq("{S}, {S}, {S}") + lines(1), a="6, 12, 18"),
     ],
     exit=[
         dict(wide=True, prompt="Count in 3s. 63, 66, 69, ___, ___, 78", work=eq("63, 66, 69, {S}, {S}, 78"), a="72, 75"),
@@ -165,7 +165,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Count in 3s in a story.", steps="1. Start at 12. 2. Day 1: 15. 3. Day 2: 18, day 3: 21. 4. Day 4: 24.",
         tell="“Count one jump for each day.”", ell="Frame: “Kim has ___ stickers.”", tier2="Draw 4 jumps on a line.",
         watch="Writing 16 (adds 4). Response: “3 more each day.”", reveals="Applies a count to a story. Skip if overloaded."),
-    _gd(point="★★★ Numbers in both the 2s and the 3s.", steps="1. Count in 2s to 20. 2. Count in 3s to 20. 3. Find the same numbers. 4. 6, 12, 18.",
+    _gd(point="★★★ Numbers in both the 2s and the 3s.", steps="1. Count in 2s to 20. 2. Count in 3s to 18. 3. Find the same numbers. 4. 6, 12, 18.",
         tell="“Circle the 2s, then the 3s. Which have both?”", ell="Frame: “I say ___ in both.”", tier2="Colour 2s and 3s on a hundred square.",
         watch="Writing 3 or 4. Response: “Is 3 in the 2s count?”", reveals="Compares two counts. Skip if overloaded."),
 ]): p["guide"] = g

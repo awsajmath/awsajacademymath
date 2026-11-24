@@ -40,12 +40,12 @@ L = dict(
                        slide="Which shape is between the square and the hexagon: triangle or circle?")),
         dict(low=dict(q=f'Which day comes <b>before</b> Friday?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Which day comes before Friday: Thursday or Saturday?"),
              high=dict(q=f'What day is it <b>2 days after</b> Sunday?{choices(["Monday", "Tuesday"])}', a="Tuesday", slide="What day is 2 days after Sunday: Monday or Tuesday?")),
-        dict(low=dict(q=f'A nickel is worth<p class="big">{SBOX} cents</p>', a="5", slide="A nickel is worth ___ cents."),
+        dict(low=dict(q=f'Which coin is worth the <b>most</b>?{choices(["penny", "nickel", "dime"])}', a="dime", slide="Which coin is worth the most: penny, nickel or dime?"),
              high=dict(q=f'2 dimes<p class="big">{SBOX} cents</p>', a="20", slide="2 dimes = ___ cents")),
     ],
     prereq=[
         dict(q=f'How many?<div class="vis">{b10(34, s=11)}</div> {SBOX}', a="34", slide="3 tens and 4 ones. How many?"),
-        dict(q=f'Circle the <b>greater</b> number.{choices([27, 72])}', a="72", slide="Which is greater: 27 or 72?"),
+        dict(q=f'How many counters?<div class="vis">{tfn(28, cell=15, per=3)}</div> {SBOX}', a="28", slide="Ten frames. How many counters?"),
         dict(q=f'How many tens are in 50?<p class="big">{SBOX} tens</p>', a="5", slide="How many tens are in 50?"),
     ],
     intro=dict(
@@ -90,7 +90,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt=SYM, svg=row_lab([(b10(53), "A"), (b10(47), "B")], gap=70), work=eq("5 tens 3 ones {S} 4 tens 7 ones"), a="53 &gt; 47"),
-        dict(wide=True, prompt="Ali has 63 stickers. Sara has 36 stickers. Who has more?", work=choices(["Ali", "Sara"]) + eq(STEM), a="Ali. 63 is greater than 36."),
+        dict(wide=True, prompt="Ali has 3 tens and 6 ones. Sara has 4 tens. Who has more stickers?", svg=row_lab([(bag(3, 6), "Ali"), (bag(4, 0), "Sara")], gap=70),
+             work=choices(["Ali", "Sara"]) + eq(STEM), a="Sara. 40 is greater than 36."),
     ],
 )
 
@@ -103,7 +104,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Two groups side by side as base 10, ten frames or bags of 10, with a name underneath each.</p>
 <h4>Avoid</h4><p>Comparing the ones first. Judging by how big the picture looks.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: add, shapes, time, money.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Read base 10: 3 tens 4 ones is 34.</li><li>72 is greater than 27.</li><li>50 is 5 tens.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Read base 10: 3 tens 4 ones is 34.</li><li>Count full ten frames in 10s, then the ones: 28.</li><li>50 is 5 tens.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot read tens and ones from base 10, count the rods in 10s together before comparing.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greater than</b> = more</li><li><b>less than</b> = fewer</li><li><b>equal to</b> = the same</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens does each group have?”</li><li>“The tens are the same. Now what do we compare?”</li><li>“Say it in a sentence, then write the symbol.”</li></ul>
@@ -115,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Cover the ones with a hand; compare the tens alone.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count tens, compare tens, then ones, say the sentence. Leave the tens and ones words (★★★) until symbols are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>53 &gt; 47. Shows: compares the tens first.</li><li>Ali has more: 63 &gt; 36. Shows: compares without pictures.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>53 &gt; 47. Shows: compares the tens first.</li><li>Sara has more: 40 &gt; 36. Shows: compares the value, not how many pieces.</li></ul>
 <h4>Show call</h4><p>Show 58 and 6 tens. “Which is greater? How do you know?” (6 tens, because 6 tens is more than 5 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>Rods and cubes on the tables. A card with &lt; and &gt; and an open mouth drawn on each.</p>""",
@@ -129,8 +130,8 @@ for p, g in zip(L["prereq"], [
     _gd(point="Read tens and ones from base 10.", say="“Count the rods in 10s, then the ones.”", ell="Frame: “___ tens and ___ ones.”",
         tier2="Touch and count each rod: 10, 20, 30.", watch="Writing 7 (counts rods and cubes as ones). Response: “Each rod is 10.”",
         stuck="Gate: if students cannot read base 10, count the rods in 10s together first."),
-    _gd(point="Find the greater of two numbers.", say="“Which has more tens?”", ell="Frame: “___ is greater.”",
-        tier2="Build both with rods.", watch="Choosing 27. Response: “How many tens in 72?”"),
+    _gd(point="Count objects: 10s first, then 1s.", say="“A full frame is 10. Count 10, 20, then the ones.”", ell="Frame: “___ tens and ___ ones is ___.”",
+        tier2="Touch each full frame: 10, 20. Then count on: 21, 22 ...", watch="Counting every counter from 1 and losing count. Response: “Count the full frames in 10s first.”"),
     _gd(point="A multiple of 10 as tens.", say="“Count in 10s to 50. How many 10s?”", ell="Show 5 fingers as you count 10, 20, 30, 40, 50.",
         tier2="Lay out 5 rods.", watch="Writing 50. Response: “How many tens, not how many ones.”"),
 ]): p["guide"] = g
@@ -152,7 +153,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Same digits, different places.", say="“Tens in A? Tens in B?”", student="“45 is less than 54.”",
         ell="Frame: “___ is less than ___.”", tier2="Point to the rods only.",
         watch="Saying they are equal. Response: “Count the rods. Are they the same?”"),
-    _gd(point="Spot the error: comparing the ones first.", say="“What did Ron compare? What should he compare?”", student="“False. Dora has 4 tens. Dora has more.”",
+    _gd(point="Spot the error: comparing the ones first.", say="“What did Ron compare? What should Ron compare?”", student="“False. Dora has 4 tens. Dora has more.”",
         ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Cover the loose beads.",
         watch="Saying true. Response: “Count the bags of 10 first.”"),
     _gd(point="Draw two numbers and compare.", say="“Same tens. Who has more ones?”", student="“16 is greater than 12.”",
@@ -188,6 +189,6 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="Compare two groups using the tens.", reveals="53 &gt; 47.", ell="Read the task aloud once.",
         tier2="No prompting.", watch="Writing &lt; because 7 &gt; 3. Note it; do not correct during the exit ticket."),
-    _gd(point="Compare in a story with no picture.", reveals="Ali: 63 is greater than 36.", ell="Read the task aloud once.",
-        tier2="No prompting.", watch="Choosing Sara. Note it for the warm-up tomorrow."),
+    _gd(point="More pieces does not mean more: compare the tens.", reveals="Sara: 40 is greater than 36.", ell="Read the task aloud once.",
+        tier2="No prompting.", watch="Choosing Ali (more pieces). Note it for the warm-up tomorrow."),
 ]): p["guide"] = g

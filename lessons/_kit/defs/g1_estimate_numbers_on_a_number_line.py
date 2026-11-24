@@ -21,7 +21,7 @@ L = dict(
     wrm="WRM Year 2 · Autumn Block 1 · Step 11",
     warm_domains=["Money", "Length", "Subtract", "Time"],
     warm=[
-        dict(low=dict(q=f'A dime is worth<p class="big">{SBOX} cents</p>', a="10", slide="A dime is worth ___ cents."),
+        dict(low=dict(q=f'How many pennies make a dime?<p class="big">{SBOX} pennies</p>', a="10", slide="How many pennies make a dime? ___ pennies"),
              high=dict(q=f'1 dime and 4 pennies<p class="big">{SBOX} cents</p>', a="14", slide="1 dime and 4 pennies = ___ cents")),
         dict(low=dict(q=f'Which tower is <b>taller</b>? <div class="vis">{towers([5, 8], unit=9, w=34)}</div>{choices(["A", "B"])}', a="B", slide="Which tower is taller, A or B?"),
              high=dict(q=f'Which tower is the <b>shortest</b>? <div class="vis">{towers([7, 4, 9], unit=8, w=32, gap=26)}</div>{choices(["A", "B", "C"])}', a="B", slide="Which tower is the shortest: A, B or C?")),
@@ -84,7 +84,7 @@ L = dict(
         dict(stars=3, prompt="Ron and Ben estimate where 57 goes. Can they both be correct?",
              svg=svg.stack(nl(0, 100, 10, arrows=[(56, "Ron")], abw=64, **T), nl(0, 100, 10, arrows=[(58, "Ben")], abw=64, **T), gap=14),
              work=yes_no() + lines(1), a="Yes. Both arrows are just past halfway between 50 and 60. Both are good estimates."),
-        dict(stars=3, prompt="Kim spills paint on her number. What could her number be?", svg=paint_line(),
+        dict(stars=3, prompt="Kim spills paint on a number on the line. What could the number be?", svg=paint_line(),
              work=eq("It could be {B} or {B}."), a="Any 2 numbers between 40 and 60, e.g. 45 and 52."),
     ],
     exit=[

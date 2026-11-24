@@ -22,7 +22,7 @@ L = dict(
         dict(low=dict(q=f'<p class="big">4 + 5 + 1 = {SBOX}</p>', a="10", slide="4 + 5 + 1 = ___"),
              high=dict(q=f'<p class="big">7 + 6 + 3 = {SBOX}</p>', a="16", slide="7 + 6 + 3 = ___")),
         dict(low=dict(q=f'Which month comes first in the year?{choices(["January", "March"])}', a="January", slide="Which month comes first in the year: January or March?"),
-             high=dict(q=f'How many months are in a year?<p class="big">{SBOX} months</p>', a="12", slide="How many months are in a year? ___ months")),
+             high=dict(q=f'What month is 2 months after August?{choices(["September", "October"])}', a="October", slide="What month is 2 months after August: September or October?")),
         dict(low=dict(q=f'How many <b>red</b> counters? <div class="vis">{dot_mix([RED, BLUE, RED, RED, BLUE, RED, BLUE, BLUE, RED], r=13)}</div> {SBOX}', a="5", slide="How many red counters?"),
              high=dict(q=f'How many counters in all? <div class="vis">{dot_mix([BLUE, RED, BLUE, BLUE, RED, BLUE, RED, BLUE, BLUE, RED, BLUE, RED], r=13, per=6)}</div> {SBOX}', a="12", slide="How many counters in all?")),
         dict(low=dict(q=f'A ball is the shape of a{choices(["sphere", "cube"])}', a="sphere", slide="A ball is the shape of a: sphere or cube?"),
@@ -58,7 +58,7 @@ L = dict(
              notes="ASK: 'What are the start and end? So is each interval 10 or 1?' Count on from 28: 29, 30, 31. SAY: 'Tiny counted 38, 48, 58. That is counting in 10s.'"),
         dict(prompt="Fill in the number line.", svg=nl(45, 55, 10, labels=[45, 46, 47, 50, 55], boxes=[48, 49, 51, 52, 53, 54], **W),
              a="48, 49 · 51, 52, 53, 54",
-             notes="ASK: 'Where is the 10 on this line?' (50, in the middle). Partners: A counts on from 47, B writes. Swap after 50."),
+             notes="ASK: 'Where is the 10 on this line?' (50, in the middle). Partners: A counts on from 47, B writes. Swap after 50. Then show a 54 to 64 line: 'Why is 54 in a different place?' (The start is different.)"),
         dict(prompt="Draw arrows to show sixty-one and sixty-eight.", svg=nl(60, 70, 10, room=58, draw=True, **W),
              a="61: 1 mark after 60. 68: 2 marks before 70.",
              notes="Read the words together. Write the numerals first: 61, 68. ASK: 'Is 68 closer to 60 or 70?' Count back from 70: 69, 68. Draw the arrow on the mark, not in a gap."),
@@ -108,7 +108,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 100 square and a long number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Tiny until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The arrow is on 53. Shows: reads a 1s arrow between two 10s.</li><li>Fifty-nine: 4 marks after 55. Shows: places a number word on a line that does not start at a 10.</li></ul>
-<h4>Show call</h4><p>Show a 30 to 40 line in 1s and a 0 to 100 line in 10s, each with an arrow on the 4th mark: “What is each interval worth? Read the start and end first.” (34 and 40)</p>""",
+<h4>Show call</h4><p>Show a 60 to 70 line in 1s and a 0 to 100 line in 10s, each with an arrow on the 4th mark: “What is each interval worth? Read the start and end first.” (64 and 40)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. Each interval is worth 1.” “It is between ___ and ___. It is ___.”</p><h4>Support</h4><p>A 100 square and a long number line on the tables.</p>""",
 }

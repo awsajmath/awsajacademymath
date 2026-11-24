@@ -149,16 +149,17 @@ def kids(heights, names, gap=30):
     return svg._svg(W, H + 32, body)
 
 
-def ruler(cm, length, u=34, col=RED):
-    """a ribbon of `length` cm lying on a ruler from 0, numbered every 1 cm up to `cm`."""
+def ruler(cm, length, u=34, col=RED, labels=None):
+    """a ribbon of `length` cm lying on a ruler from 0, numbered every 1 cm up to `cm` (or only at `labels`)."""
     W = cm * u + 40
     x0 = 20
     body = f'<rect x="{x0}" y="10" width="{length*u}" height="18" rx="4" fill="{col}" stroke="#222" stroke-width="1.6"/>'
     body += f'<rect x="{x0-12}" y="34" width="{cm*u+24}" height="44" rx="4" fill="#fdf2c4" stroke="#222" stroke-width="2"/>'
     for k in range(cm + 1):
         x = x0 + k * u
-        body += (f'<line x1="{x}" y1="34" x2="{x}" y2="50" stroke="#222" stroke-width="2"/>'
-                 f'<text x="{x}" y="70" {_F} font-size="16" text-anchor="middle">{k}</text>')
+        body += f'<line x1="{x}" y1="34" x2="{x}" y2="50" stroke="#222" stroke-width="2"/>'
+        if labels is None or k in labels:
+            body += f'<text x="{x}" y="70" {_F} font-size="16" text-anchor="middle">{k}</text>'
         if k < cm:
             body += f'<line x1="{x+u/2}" y1="34" x2="{x+u/2}" y2="42" stroke="#222" stroke-width="1.2"/>'
     body += f'<text x="{x0+cm*u-4}" y="48" {_F} font-size="11" text-anchor="end"></text>'
