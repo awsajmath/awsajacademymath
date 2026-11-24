@@ -16,7 +16,7 @@ SPL = lambda **k: area(s=34, **k)
 
 L = dict(
     id="G3_Distributive_and_additive_area", warm_h=30, check_h=48,
-    tools=["array", "grid", "areamodel", "multchart"],
+    tools=["array", "grid", "multchart"],
     grade="Grade 3",
     title="Distributive and additive area",
     ican="I can split a shape into rectangles, find each area and add them.",

@@ -16,7 +16,7 @@ SQ = lambda u: FR(f'{BOX} × {BOX}') + FR(f'= {BOX} {u}')
 
 L = dict(
     id="G3_Area_as_multiplication", warm_h=30, check_h=48,
-    tools=["array", "grid", "multchart", "areatiles"],
+    tools=["array", "grid", "multchart", "ruler"],
     grade="Grade 3",
     title="Area as multiplication",
     ican="I can multiply the side lengths of a rectangle to find its area.",
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="The area is 24 square cm. Find the missing side length.", svg=area(4, 6, s=36, grid=False, top="? cm", left="4 cm", inner="24 square cm"),
              work=FR(f'4 × {BOX} = 24') + FR(f'The side is {BOX} cm.'), a="4 × 6 = 24. The side is 6 cm."),
         dict(stars=3, prompt="Circle the 2 rectangles with an area of 12 square units.",
-             svg=row(lab(area(3, 4, s=24), "A"), lab(area(2, 6, s=24), "B"), lab(area(3, 5, s=24), "C"), gap=24), work=choices(["A", "B", "C"]),
+             svg=row(lab(area(3, 4, s=32), "A"), lab(area(2, 6, s=32), "B"), lab(area(3, 5, s=32), "C"), gap=28), work=choices(["A", "B", "C"]),
              a="A (3 × 4 = 12) and B (2 × 6 = 12). C is 15."),
         dict(stars=3, wide=True, prompt="A classroom floor is 9 m long and 6 m wide. Square meter tiles cover it. Find how many tiles.",
              svg=area(6, 9, s=30, grid=False, top="9 m", left="6 m"), work=SQ("tiles"), a="6 × 9 = 54 tiles"),
