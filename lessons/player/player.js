@@ -32,7 +32,10 @@
 </div></div>
 <div id="toast"></div>
 <div id="bar">
+  <button id="fs" title="Full screen (F)">⛶</button>
+  <span class="sep"></span>
   <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
+  <span class="pick" title="Pick a problem, even with the pen on (↑ and ↓ keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button></span>
   <span class="sep"></span>
   <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
@@ -55,7 +58,6 @@
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
   <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
   <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
-  <button id="fs" title="Full screen (F)">⛶</button>
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
@@ -84,6 +86,30 @@
   const STEP_SEL = '.aval, .ylist.ans .a';
   function steps() { return [...slides[cur].querySelectorAll(STEP_SEL)]; }
   function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) h.classList.remove('stephide'); return !!h; }
+  // picking a problem: slides with several problems (warm-up, check, You Do, exit) glow yellow on the picked one,
+  // and its Guide D note glows too. ↑ / ↓ (or the ▲ ▼ buttons) step through problems with any tool on, pen included.
+  const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
+  let pick = -1;
+  const probs = i => [...slides[i === undefined ? cur : i].querySelectorAll(PROB_SEL)];
+  function setPick(n) {
+    const ps = probs(); pick = ps.length ? Math.max(0, Math.min(ps.length - 1, n)) : -1;
+    ps.forEach((el, k) => el.classList.toggle('picked', k === pick));
+    applyGuidePick(true);
+  }
+  function applyGuidePick(scroll) {
+    const gs = [...document.querySelectorAll('#guideBody .gthis .gq')];
+    gs.forEach((g, k) => g.classList.toggle('gpick', mode === 'slides' && k === pick && gs.length === probs().length));
+    const g = gs[pick];
+    if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  function stepProblem(d) {
+    if (mode === 'sheet') return stepSheetProblem(d);
+    const ps = probs();
+    if (ps.length && pick + d >= 0 && pick + d < ps.length) return setPick(pick === -1 ? (d > 0 ? 0 : ps.length - 1) : pick + d);
+    if (ps.length && pick === -1) return setPick(d > 0 ? 0 : ps.length - 1);
+    const j = cur + d; if (j < 0 || j >= slides.length) return;
+    show(j); const n = probs().length; if (n) setPick(d > 0 ? 0 : n - 1);
+  }
   function show(i) {
     const back = i < cur;
     cur = Math.max(0, Math.min(slides.length - 1, i));
@@ -94,6 +120,7 @@
     const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
     if (a) a.hidden = true;
     $('notes').textContent = NOTES[cur] || '';
+    pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
     guideWhole = false; redraw(); renderPieces(); renderGuide(); store('pos', cur);
   }
 
@@ -163,6 +190,8 @@
     const box = a.closest('.acell, .ccell, li') || a;
     box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
   }));
+  slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => { if (tool === 'point' && si === cur) setPick(k); })));
+  $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
     a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
@@ -408,6 +437,14 @@
     }
     return null;
   }
+  function stepSheetProblem(d) {
+    if (!SMAP.length || !sheetPages.length) return;
+    const order = SMAP.map((m, k) => k).sort((a, b) => SMAP[a].p - SMAP[b].p || SMAP[a].t - SMAP[b].t || SMAP[a].l - SMAP[b].l);
+    let at = sheetQ ? order.findIndex(k => SMAP[k] === sheetQ) : -1;
+    at = at === -1 ? (d > 0 ? 0 : order.length - 1) : Math.max(0, Math.min(order.length - 1, at + d));
+    const m = SMAP[order[at]]; focusSheet(m);
+    const f = document.querySelector('.sfocus'); if (f) f.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
   function focusSheet(m) {
     if (!m || (sheetQ && sheetQ.q === m.q && sheetQ.p === m.p && sheetQ.l === m.l)) return;
     sheetQ = m;
@@ -448,6 +485,7 @@
                .replace(/<h4>((?:ELL|Tier 2|SPED)[^<]*)<\/h4>(\s*)<(p|ul)>/g, '<h4 class="ca">$1</h4>$2<$3 class="ca">');
     $('guideBody').innerHTML = btn + (html || '<p>No Guide D notes for this slide.</p>');
     $('gWhole').onclick = () => { guideWhole = !guideWhole; renderGuide(); $('guideBody').scrollTop = 0; };
+    applyGuidePick(false);
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
   }
   function toggleGuide(on) {
@@ -509,6 +547,7 @@
     if ($('fbm').classList.contains('open')) { if (e.key === 'Escape') $('fbm').classList.remove('open'); return; }
     if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); $('next').click(); }
     else if (['ArrowLeft', 'PageUp'].includes(e.key)) $('prev').click();
+    else if (e.key === 'ArrowDown') { e.preventDefault(); stepProblem(1); } else if (e.key === 'ArrowUp') { e.preventDefault(); stepProblem(-1); }
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') setTool('point'); else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
@@ -527,5 +566,5 @@
   });
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
-  if (/sheet/.test(location.hash) || load('mode', 'slides') === 'sheet') setMode('sheet');
+  if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
 })();

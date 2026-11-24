@@ -81,6 +81,13 @@ body[data-level="1"] .wline { height: 11mm; } body[data-level="1"] .frame { line
 body[data-level="2"] .wline { height: 10mm; } body[data-level="2"] .frame { line-height: 11mm; } body[data-level="2"] .gapfill { min-height: 1mm; }
 body[data-level="2"] .selfcheck { margin-top: 1.5mm; } body[data-level="2"] .cell { padding: 2mm 2.5mm; }
 .remember { margin-top: 1mm; }
+/* multi-digit adding and subtracting: a square grid to write on, so digits line up in columns */
+.gridpad { flex: 1 1 auto; min-height: 16mm; margin: 1.5mm 0 0.5mm; border: 1px solid #9fb6cf; border-radius: 1.5mm;
+  background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
+  background-size: 6mm 6mm; background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .gridpad, .checkrow .gridpad { min-height: 13mm; }
+body[data-level="1"] .gridpad { min-height: 13mm; } body[data-level="2"] .gridpad { min-height: 11mm; }
 .bar { margin: 3mm 0 0; }
 .p1 .bar:first-of-type { margin-top: 2mm; }
 """
@@ -142,6 +149,30 @@ function paginate(){
 HEADRE = re.compile(r'(<span class="num">.*?</span>(?:<span class="stars">.*?</span>)?<span class="prompt">.*?</span>)', re.S)
 
 
+CALC_RE = re.compile(r'(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d\s*=\s*(?:\u25a1|_+|\?|$)')
+
+
+WORK_RE = re.compile(r'\b(?:work out|calculate|solve|use column (?:addition|subtraction))\b[^.?=]*?(?<![\d,])\d[\d,]*\d\s*[+\u2212-]\s*\d[\d,]*\d(?!\s*=\s*\d)', re.I)
+
+
+def needs_grid(html):
+    """A plain multi-digit addition or subtraction to work out (both numbers 2+ digits, answer to write): give it a grid."""
+    if 'class="vis"' in html or '<img' in html or '<svg' in html or 'drawbox' in html: return False
+    t = re.sub(r'<[^>]+>', ' ', html).replace('&nbsp;', ' ')
+    t = re.sub(r'\s+', ' ', t).strip()
+    if any(CALC_RE.search(seg.strip()) for seg in re.split(r'(?<=[=□?])\s(?=\D)|\.\s', t + ' ')): return True
+    return bool(WORK_RE.search(t))
+
+
+def gridify(html):
+    """Add a grid work space to a cell whose problem is a multi-digit addition or subtraction."""
+    if not needs_grid(html): return html
+    html = html.replace('class="cell', 'class="hasgrid cell', 1)
+    if '<div class="gapfill"></div>' in html:
+        return html.replace('<div class="gapfill"></div>', '<div class="gridpad"></div>', 1)
+    return html[:-len('</div>')] + '<div class="gridpad"></div></div>'
+
+
 def _head(html):
     """Keep the number badge, stars and question on one line (cells are flex columns)."""
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
@@ -155,7 +186,7 @@ def _cell(p, n, cls='', stars=None):
     html = _head(RS.cell(p, n, cls, stars))
     if 'class="vis"' not in html and 'drawbox' not in html:   # text-only problems get a growing work space
         html = html[:-len('</div>')] + '<div class="gapfill"></div></div>'
-    return html
+    return gridify(html)
 
 
 def _tag(html, key):
@@ -189,9 +220,9 @@ def build_html(L):
     warm_cells = []
     for i, (row, dom) in enumerate(zip(L['warm'], L['warm_domains'])):
         tag = f'<span class="dtag">{dom}</span>'
-        warm_cells.append(f'<div class="row warmrow"><div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>'
-                          f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div></div>')
-    check = ''.join(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>' for i, p in enumerate(L['prereq']))
+        warm_cells.append(f'<div class="row warmrow">' + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["low"]["q"])}</div>')
+                          + gridify(f'<div data-q="warm" class="cell"><span class="num">{i+1}</span>{tag}{_vis(row["high"]["q"])}</div>') + '</div>')
+    check = ''.join(gridify(f'<div data-q="pre-{i}" class="cell third"><span class="num">{chr(65+i)}</span>{_vis(p["q"])}</div>') for i, p in enumerate(L['prereq']))
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">Do one side. Try the ★★ side if you can.</span></div>'
         f'<div class="whead"><div>★ Try this</div><div>★★ Challenge</div></div>' + ''.join(warm_cells) +
         f'<div class="bar sec-check">Check: what do I already know?</div><div class="row checkrow">{check}</div>', 'p1', grow=True)
