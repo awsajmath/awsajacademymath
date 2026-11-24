@@ -64,3 +64,9 @@
 - [layout-fill] ★★ number-line You Do (0 to 10 with jumps) were tiny in half cells -> wide rows
 - [layout-pages] still 5 pages (cap 4) -> not fixed: I Do 3 number line and the part-whole We Do take full rows; the planner cannot move I Do
 - [omission] We Do 4 (Tiny thinks of a number) and You Do 8 dropped by the Extra cap -> not fixed (same cause)
+
+## K_Recognise_a_half_of_an_object_or_a_shape
+- [picture-mismatch] We Do 2 "Kim and Max each shade a half": the 2 circles had no names -> labeled Kim and Max; prompt "Circle who is right."
+- [wording-sped-ell] Yes/No and True/False questions had no command verb -> "... Circle Yes or No." / "Circle True or False." / "Circle equal or not equal." (Check B, I Do 1-2, We Do 4, You Do 3, 7, 8, exit 2)
+- [spelling-style] check_layout FAIL: UK spelling "recognise" -> not fixed: it is the lesson TITLE (must stay as the site spells it); needs a check_layout title exemption
+- [omission] We Do 4 (half of a square shaded? no) dropped by the Extra cap -> not fixed: exit 2 and You Do 7 practice the same check
