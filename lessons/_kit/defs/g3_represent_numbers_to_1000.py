@@ -21,7 +21,7 @@ L = dict(
     wrm="WRM Year 4 · Autumn Block 1 · Step 1",
     prereq=[
         dict(q=f'Circle what a flat is worth.{vis(svg.base10_hto(1, 0, 0, s=6))}{choices([10, 100])}', a="100", slide="What is one flat worth? 10 or 100?"),
-        dict(q=f'<p class="big">100 + 100 + 100 + 100 = {SBOX}</p>', a="400", slide="100 + 100 + 100 + 100 = ___"),
+        dict(q=eqs("100 + 100 + 100 + 100 = []", fs=30, bw=64, bh=46), a="400", slide="100 + 100 + 100 + 100 = ___"),
         dict(q=f'Write the number.{vis(svg.pv_counters(0, 3, 5, r=14))}{big(BOX)}', a="35", slide="What number is shown?"),
     ],
     intro=dict(
@@ -31,7 +31,7 @@ L = dict(
         stem="There are ___ hundreds, ___ tens and ___ ones. The number is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Count the sweets.", svg=objects_hto(3, 6, 4), work=HTO + NUM, a="3 hundreds, 6 tens, 4 ones. 364 sweets.",
+        dict(prompt="Count the sweets.", svg=objects_hto(3, 6, 4), work=HTO + NUM, a="3 hundreds, 6 tens, 4 ones. 364 sweets.",
              notes="DO: Touch each jar of 100: 100, 200, 300. Then the jars of 10: 310, 320 … 360. Then the loose sweets: 361 … 364. SAY the stem: 'There are 3 hundreds, 6 tens and 4 ones. The number is 364.'"),
         dict(prompt="Write the number shown.", svg=svg.base10_hto(2, 5, 8, s=9), work=NUM, a="2 hundreds, 5 tens, 8 ones. 258.",
              notes="SAY: 'A flat is worth 100, a rod 10, a cube 1.' Count each kind. Write one digit for each: 258. ASK: 'What is the 5 worth?' (50)."),
@@ -39,7 +39,7 @@ L = dict(
              notes="THINK ALOUD: '2 hundreds. Tens? None. 4 ones.' SAY: 'When there are no tens, we write 0 as a place holder.' Write 204. ASK: 'What if I wrote 24?' (a different number)."),
     ],
     wedo=[
-        dict(wide=True, prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
+        dict(prompt="The pieces are mixed up. Write the number shown.", svg=base10_jumble(3, 4, 7, s=9, maxw=620), work=HTO + NUM, a="3 hundreds, 4 tens, 7 ones. 347.",
              notes="ASK: 'Which pieces are hundreds?' Partners sort the pieces (or point and tick): flats first, then rods, then cubes. Then the stem."),
         dict(prompt="Count the sweets.", svg=objects_hto(6, 5, 0), work=NUM, a="6 hundreds, 5 tens, 0 ones. 650.",
              notes="ASK: 'Are there any loose sweets?' (No.) 'So how many ones?' (0). SAY: 'There are no ones, so we use 0 as a place holder: 650.'"),
@@ -57,12 +57,12 @@ L = dict(
         dict(stars=2, prompt="Draw counters to show 606.", svg=pv3_blank(), work="", a="6 hundred-counters, 0 ten-counters, 6 one-counters"),
         dict(stars=3, prompt="Dora says 64. Whitney says 406. Tommy says 460. Who is correct?", svg=svg.pv_counters(4, 0, 6, r=19),
              work=f'{choices(["Dora", "Whitney", "Tommy"])}', a="Whitney. 4 hundreds, 0 tens, 6 ones = 406."),
-        dict(stars=3, prompt="Kim wants to make 452. Find the missing counters.", svg=svg.pv_counters(2, 5, 1, r=19),
+        dict(stars=3, multistep=False, prompt="Kim wants to make 452. Find the missing counters.", svg=svg.pv_counters(2, 5, 1, r=19),
              work=eqs("[] hundreds [] tens [] ones", fs=30, bw=60, bh=46, split=False), a="2 hundreds, 0 tens, 1 one are missing."),
     ],
     exit=[
         dict(wide=True, prompt="3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.", work=NUM, a="306"),
-        dict(wide=True, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Find the missing counters.",
+        dict(wide=True, multistep=False, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Find the missing counters.",
              work=eqs("[] hundreds [] tens [] one", fs=30, bw=60, bh=46, split=False), a="3 hundreds, 2 tens, 1 one"),
     ],
 )

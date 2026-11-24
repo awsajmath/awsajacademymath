@@ -992,5 +992,13 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-24 21:07"
+ },
+ "K_Find_a_part": {
+  "hash": "4c8db445c45dc898d0659a68e250cce59fa3945cd943a0aae6a8abd853182b9d",
+  "pass": false,
+  "reasons": [
+   "layout: 10 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 30.2 mm below the page body; p1 Check A overflow: problem ends 27.4 mm below the page body ...)"
+  ],
+  "checked": "2026-11-24 21:08"
  }
 }
