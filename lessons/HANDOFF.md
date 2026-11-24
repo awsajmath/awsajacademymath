@@ -39,12 +39,15 @@ Done and committed (samples only, NOT live):
 - NOT approved: exit ticket taps in the player. Leave out.
 - Earlier standing asks: build and check with agent teams, then update the website; push to main only on Tim's approval of checked work; no errors, gaps or omissions against the spec; grid paper for problems that need ordered working; PK4 one lesson per topic, picture based; teacher notes introduce each problem and go step by step in minimal, consistent math language, list suggested tools per problem; samples first, then all lessons.
 
+## Running when this was last updated (24 Nov ~18:00 Qatar 21:00)
+Builders on: A page caps + Extra Practice + half-page exit (render_sheet2/_weasy, render_html, render_site), B check_layout.py, C word bank + Arabic + transliteration (wordbank.py, 7 sample defs), D spaced warm-ups (spaced.py, lessons.py), F decisions page (make_decisions.py), G column tool (toolscol.js/css), H dock for two tools (dock.js/css). Uncommitted work in the tree belongs to them; if a session ends mid-way, check `git status` and finish from the briefs.
+
 ## Next steps, in order
 Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builders A to F were started and stopped at once, so none of them changed files.
 1. Page caps, Extra Practice PDF and slides, half-page exit ticket (A_caps.md). Files: render_sheet2.py, render_sheet_weasy.py, render_html.py, render_site.py. Keep the first ★, ★★, ★★★ You Do on the main sheet; move the rest to extra.pdf and to an Extra Practice section after the exit ticket. Support an optional L['slug'] so title spelling changes keep live URLs.
 2. Automatic layout check script lessons/_kit/check_layout.py (B_check.md): overflow, caps, exit half page, box sizes vs ANS_H, box shape, number size vs box, centering, no splits, unused space, grid to the sides, banned words, UK spellings, US coin names. Run before any sample goes to Tim.
 3. Rebuild the 7 samples, run the check, send them to Tim with page counts (main + extra). Wait for his yes.
-4. US spelling sweep (E_spell.md): colour, centre, litre, metre, grey, favourite, -ise verbs, maths, PK4 included. Keep slugs, ids, image names and WRM source titles.
+4. US spelling: DONE in defs, lessons.py, svg.py, player.js and the catalogue (commit 261d9af; 3 titles changed and keep their old slug via L['slug'], which render_site.slug must honour). Still to apply: lessons/_kit/handoff/spelling_render_files.patch hunks for render_html.py and render_slides.py ("coloured pen"), and README colour/practises/neighbouring lines.
 5. Word bank, sentence frames and Arabic key words (C_words.md): lessons/_kit/wordbank.py with ar(term), WORDBANK.md, apply to sample notes; Arabic plus an English-letter transliteration under key terms (key words only, never sentences) on the sheet vocab box and slides (needs an Arabic font for WeasyPrint; check `fc-list :lang=ar`). Flag unsure Arabic terms for Tim.
 6. Spaced warm-ups (D_spaced.md): schedule (handoff/scripts/pacing.json has week dates), tag all problems by standard, rows from last week / last month / last term / fluency, mostly with visuals, hook in lessons.py.
 7. Weekly decisions page (F_decide.md): one page per week of teacher-decide items from handoff/reviews/*.md and the Arabic flags; copy to /mnt/project-files/wrm-decisions/.
