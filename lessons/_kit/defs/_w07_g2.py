@@ -235,7 +235,7 @@ def enl(points, jumps=(), Wd=620, dots=(), lab=None, boxes=(), arrows=()):
         mx = (x1 + x2) / 2
         b += f'<path d="M{x1:.1f},{y-5} Q{mx:.1f},{y-5-2*hgt:.1f} {x2:.1f},{y-5}" fill="none" stroke="{col}" stroke-width="3"/>'
         dx = -1 if c > a else 1
-        b += f'<polygon points="{x2:.1f},{y-4} {x2+dx*10:.1f},{y-16} {x2+dx*1:.1f},{y-18}" fill="{col}"/>'
+        b += svg.arc_head(mx, y-5-2*hgt, x2, y-5, col)
         ty = y - 5 - hgt - 6
         if t is None:
             write = True

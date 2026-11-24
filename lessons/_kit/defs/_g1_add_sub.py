@@ -119,10 +119,9 @@ def jumps(start, n, step=10, unit=46, labels=None):
     for i in range(n):
         a, b = pts[i], pts[i + 1]
         x1, x2 = 20 + (a - lo) / abs(step) * unit, 20 + (b - lo) / abs(step) * unit
-        tip = (f'{x2},{y-5} {x2-8},{y-14} {x2+1},{y-15}' if step > 0 else f'{x2},{y-5} {x2+8},{y-14} {x2-1},{y-15}')
         body += (f'<path d="M{x1},{y-6} Q{(x1+x2)/2},{y-48} {x2},{y-6}" fill="none" stroke="{c}" stroke-width="2.5"/>'
-                 f'<polygon points="{tip}" fill="{c}"/>'
-                 f'<text x="{(x1+x2)/2}" y="{y-34}" {_F} font-size="15" fill="{c}" text-anchor="middle">{"+" if step > 0 else "−"}{abs(step)}</text>')
+                 + svg.arc_head((x1+x2)/2, y-48, x2, y-6, c)
+                 + f'<text x="{(x1+x2)/2}" y="{y-34}" {_F} font-size="15" fill="{c}" text-anchor="middle">{"+" if step > 0 else "−"}{abs(step)}</text>')
     s_ = svg._svg(W, y + 50, body)
     return s_.replace('<svg ', '<svg data-write="1" ', 1) if labels is False else s_
 

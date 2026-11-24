@@ -237,7 +237,7 @@ def strack(cells, rule=None, cw=78, ch=64, fs=30, gap=14, rules=None, units=Fals
         a = 4 + lw + i * (cw + gap) + cw * 0.55
         b = 4 + lw + (i + 1) * (cw + gap) + cw * 0.45
         body += (f'<path d="M{a:.0f},{top - 2} Q{(a + b) / 2:.0f},{top - 30} {b:.0f},{top - 2}" fill="none" stroke="{ORANGE}" stroke-width="2.6"/>'
-                 f'<polygon points="{b - 7:.0f},{top - 10} {b + 3:.0f},{top - 9} {b:.0f},{top}" fill="{ORANGE}"/>')
+                 + svg.arc_head((a + b) / 2, top - 30, b, top - 2, ORANGE))
         if lab is None:
             body += _box((a + b) / 2 - 26, 0, 52, 28)
         else:

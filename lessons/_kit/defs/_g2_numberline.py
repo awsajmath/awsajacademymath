@@ -97,7 +97,7 @@ def nl(start, end, n, labels="ends", major=None, arrows=(), boxes=(), jumps=(), 
         b += f'<path d="M{x1:.1f},{y-4} Q{mx:.1f},{y-4-2*hgt:.1f} {x2:.1f},{y-4}" fill="none" stroke="{col}" stroke-width="3"/>'
         # arrowhead at the landing end
         dx = -1 if c > a else 1
-        b += f'<polygon points="{x2:.1f},{y-3} {x2+dx*9:.1f},{y-15} {x2+dx*1:.1f},{y-17}" fill="{col}"/>'
+        b += svg.arc_head(mx, y-4-2*hgt, x2, y-4, col)
         ty = y - 4 - hgt - 8
         if t is None:
             b += f'<rect x="{mx-21:.1f}" y="{ty-24:.1f}" width="42" height="28" rx="4" fill="white" stroke="#555" stroke-width="1.6"/>'
