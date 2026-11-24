@@ -36,7 +36,7 @@ L = dict(
     intro=dict(
         vocab=[("more", "the bigger number: some left over"), ("fewer", "the smaller number: not enough"), ("the same", "they match, none left over")],
         svg=rows_match(10, 8, "apple", "pear", s=50, lines=True),
-        rule="Line up the two groups. Match one to one. The group with some left over has more.",
+        rule="Match one to one. The group with some left over has more.",
         stem="___ has more than ___. ___ has fewer than ___.",
     ),
     ido=[
@@ -62,7 +62,7 @@ L = dict(
              notes="ASK: 'Which has more? How do you know?' A child points to the empty box: 'This one has a gap. It has 9. The full one has 10.' "
                    "All say: '10 is more than 9.' Then: '9 is fewer than 10.'"),
         dict(prompt="Find the book with more votes.",
-             svg=heights([("tower", 6, BLU), ("tower", 8, RED)], gap=120, labels=["Book A", "Book B"]),
+             svg=heights([("tower", 6, BLU), ("tower", 8, RED)], gap=120, labels=["A", "B"]),
              a="Book B: 8 votes is more than 6 votes",
              notes="Each child puts a cube on the book they like. Build a cube tower for each book and stand them side by side. "
                    "ASK: 'Which tower is taller? Which book has more votes?' Count each tower: 6 and 8. '8 is more than 6.'"),

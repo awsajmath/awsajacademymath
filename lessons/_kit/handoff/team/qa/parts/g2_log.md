@@ -34,6 +34,7 @@
 
 ## PK_Continue_patterns_beyond_10_14_20
 - [repeat] Exit (staircase 14 to 18, 16 missing) was identical to You Do ★ and repeated We Do 4 (16 missing); exit follow-up questions (after 18, before 20) repeated You Do ★ and ★★ -> You Do ★ now 14 missing from 12 to 16; You Do ★ (2nd) now "after 19" (20); exit now 13 missing from 11 to 15, follow-ups after 18 / before 16; all notes, tools, guide exit lines and skip line updated
+- [other] warm-up answers slide: the shared answer "the second picture (the ball is on the table)" covered the picture -> overridden in the def to "the right picture" (shared fix listed below)
 
 ## PK_Copy_2_D_shape_pictures
 - [teacher-notes] no learn_guide (Learn slide had no intro/point/ELL/tier2 note) -> added learn_guide with intro, conceptual point (same shape, same place, same turn), ELL, student stem, tier2
@@ -69,6 +70,8 @@
 - [repeat] Exit (rectangle cut corner to corner -> 2 triangles) echoes I Do 1 -> not fixed: it is the Guide D exit ticket; it uses the other diagonal and a choice format
 
 ## PK_Deepen_understanding
+- [layout-pages] sheet was 3 pages (cap 2; check_layout 3 FAIL): the empty ten frames (Check B, You Do ★★) were read as number tracks, so Check B took two thirds of the row (off center) and You Do ★★ a full row -> those ten frames drawn near-white (#fefefe) so they size as pictures; the frame and plate cards also near-white; Check A plates side by side (answer "the right plate"); now 2 pages + 1 Extra, 0 FAIL
+- [wording-sped-ell] Check B "Show 4. Color 4 boxes." (2 commands for 1 action) -> "Color 4 boxes."
 - [wording-sped-ell] Exit prompt "Count all the marbles." but the cell has an empty ten frame to fill -> "Count the marbles. Color 1 box for each marble."; multistep=False
 
 ## PK_Describe_positions
@@ -78,3 +81,10 @@
 
 ## PK_Create_simple_patterns
 - [picture-mismatch] Exit "Make a pattern with these 2 things." but the cell is a row of empty cubes to color (the 2 things are colored counters) -> "Color a pattern. Use these 2 colors."; multistep=False
+
+## Needs shared fix
+- render_html.py (warm-up slide boxes): a long prompt runs under the strand tag in the top right corner ("6 counters. 1 more. Circle how many." under "Number", "Count the counters. Circle the number." under "Numbers to 20"). Proposed: give the prompt line right padding equal to the tag width, or put the tag on its own line above the prompt.
+- render_html.py (warm-up answers slide): a long answer ("the second picture (the ball is on the table)", from defs/_pk_b7.py wb("on")) is drawn over the picture. Proposed: wrap the answer below the picture, or shorten the shared wb("on") answer to "the right picture" (overridden in PK_Continue_patterns_beyond_10_14_20 only).
+- render_sheet2.py _is_track(): an empty ten frame to color (white cells, PK/K tenframe helpers with the data-cell marker) is taken for a number track, so a check gets "wide2" (off center) and a You Do takes a full row; this pushed PK_Deepen_understanding to 3 pages. Proposed: return False when the svg has the data-cell marker or the cells form a 2 x 5 grid. Worked around in the def with near-white (#fefefe) cells.
+
+COUNTS reviewed=18 found=46 fixed=42 by type: math=0,picture-mismatch=5,count-mismatch=0,unanswerable=0,wording-sped-ell=8,teacher-notes=4,omission=0,fraction-slash=0,money=0,layout-overflow=2,layout-fill=2,layout-pages=1,work-area=0,ccss-test-type=0,spelling-style=8,repeat=13,other=3

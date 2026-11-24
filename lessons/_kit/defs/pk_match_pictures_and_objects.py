@@ -42,7 +42,7 @@ L = dict(
              high=dict(q=f'Circle the yellow duck.{V(choose(["duck", "duck", "duck"], s=72, col=[RED, BLU, YEL], write=False))}', a="the yellow duck (right)", slide="Circle the yellow duck.")),
     ],
     prereq=[
-        dict(q=f'Find one the same as this.{V(find_side("spoon", ["mug", "spoon", "key"]))}', a="the spoon (middle)", slide="Find one the same as this."),
+        dict(q=f'Circle the one that is the same.{V(find_side("spoon", ["mug", "spoon", "key"]))}', a="the spoon (middle)", slide="Circle the one that is the same."),
         dict(q=f'What is this? Say: “I can see a ___.”{V(one("pear", 150))}', a="“I can see a pear.”", slide="What is this? Say: “I can see a ___.”"),
     ],
     intro=dict(
@@ -125,7 +125,7 @@ L["warm_guide"] = _gd(intro="We start with matching and colors.", point="Warm-up
                       ell="Say “match” and the color word, children repeat, then point.", tier2="Give a real ball to hold next to each picture.",
                       watch="Circling the car (also a toy). Response: “Is it the same? Look again.”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Here is a spoon. Find one the same.", steps=["Look at the spoon on top.", "Touch the one that is the same."],
+    _gd(intro="Here is a spoon. Find one the same.", steps=["Look at the spoon in the yellow box.", "Circle the one that is the same."],
         point="Match object to object (last lesson): the same shape and the same color.", say="“Find one the same as this. How do you know?”", ell="Frame: “The spoon matches the spoon.”",
         tier2="Use 2 real spoons and a cup.", watch="Touching the key (also metal). Response: “Same shape? Look again.”",
         stuck="Gate: pair real objects (two spoons) before using cards."),

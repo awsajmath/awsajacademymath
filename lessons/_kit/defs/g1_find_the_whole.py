@@ -11,8 +11,8 @@ from defs._g2_numberline import nl as NL
 WARM4 = [
     calc("15 − 6 =", "9", "Subtraction", "fluency"),
     Wm(wq("Circle the <b>taller</b> tower.", towers(5, 8, cols=("#2f6fd1", "#3f9b3a"))), "the 2nd tower (8 cubes)", "Circle the taller tower.", "Height", "last term"),
-    Wm(wq("Count the tens and ones. Write the number.", svg.base10(5, 6), "{B}"), "56", "Count the tens and ones. Write the number.", "Place value", "last month"),
-    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=440, fs=30, arrows=[(70, None)])), "70", "What number is the arrow on?", "Number line", "last week"),
+    Wm(wq("Count the tens and ones. Write the number.", svg.base10(5, 6)) + fr("{B}"), "56", "Count the tens and ones. Write the number.", "Place value", "last month"),
+    Wm(wq("Write the number the arrow is on.", NL(0, 100, 10, labels=[0, 50, 100], W=330, fs=26, arrows=[(70, None)])), "70", "What number is the arrow on?", "Number line", "last week"),
 ]
 
 L = dict(

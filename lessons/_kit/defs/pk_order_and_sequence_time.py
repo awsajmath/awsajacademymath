@@ -71,13 +71,13 @@ L = dict(
         dict(stars=1, prompt="Circle what happens next.",
              svg=_w(stack(cards(["seed", "sprout"], s=96, gap=18), cards(["seed", "plant"], s=96, gap=60), gap=26)),
              a="the flower (bottom right)"),
-        dict(stars=2, prompt="Write 1, 2, 3. Order the towers.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
+        dict(stars=2, prompt="Order the towers from short to tall. Write 1, 2, 3.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
              a="3, 1, 2 (the tower of 1 is first, then 3, then 5)"),
         dict(stars=3, prompt="Draw what happens finally.", svg=_w(side(cards(["egg", "egg_crack"], s=110, gap=20), drawspace(124, 124), gap=20)),
              a="a chick drawn in the last box"),
     ],
     exit=[
-        dict(wide=True, prompt="Order the pictures. Explain: “First ___, then ___.”", svg=cards(["sandwich", "bread", "bread_cheese"], s=110, gap=40), work="",
+        dict(wide=True, prompt="Order the pictures. Explain: “First ___, then ___, finally ___.”", svg=cards(["sandwich", "bread", "bread_cheese"], s=110, gap=40), work="",
              a="First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)"),
     ],
 )

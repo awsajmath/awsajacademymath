@@ -20,6 +20,7 @@ def AS(n="{B}", r="{B}"):
 
 
 EMPTY = tfn(0, cell=60, write=True)
+up8 = tfn(0, cell=44, write=True)   # QA g6: a smaller frame keeps the Extra Practice sheet at 2 pages
 
 W4, WARM = w4([
     dict(q=f'Count the cubes.{vis(tower(6, 0, s=40))}{big("{B}")}', a="6", slide="Count the cubes.", strand="Counting", when="fluency"),
@@ -77,17 +78,17 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Complete the sentence.", svg=domino(1, 1),
              work=DS(1), a="Double 1 is 2."),
-        dict(stars=1, prompt="Complete the sentences.", svg=dbl_frame(4),
-             work=DS(4) + AS(4), a="Double 4 is 8. 4 + 4 = 8."),
+        dict(stars=1, prompt="Circle double or not double.", svg=domino(1, 2),
+             work=choices(["double", "not double"]), a="not double (1 and 2 are not the same)"),
         dict(stars=1, prompt="Complete the sentences.", svg=hands(3, 3),
              work=DS(3) + AS(3), a="Double 3 is 6. 3 + 3 = 6."),
         dict(stars=2, wide=True, prompt="Circle the double.", svg=svg.side_by_side(domino(2, 3, s=34), domino(4, 4, s=34), domino(1, 5, s=34), gap=30),
              work="", a="the middle domino (4 and 4)"),
-        dict(stars=2, prompt="Draw counters to help. Complete.", svg=EMPTY,
+        dict(stars=2, prompt="Use counters to help. Complete.",
              work=fr("Double {B} is 4."), a="2. Double 2 is 4."),
         dict(stars=2, prompt="Complete the sentence.", svg=domino(0, 0),
              work=DS(0), a="Double 0 is 0."),
-        dict(stars=3, prompt="Draw counters to help. Complete.", svg=EMPTY,
+        dict(stars=3, prompt="Use counters to help. Complete.",
              work=fr("Double {B} is 10."), a="5. Double 5 is 10."),
         dict(stars=3, prompt="Mo has 1 cookie. Now Mo has 3. Mo says: “I doubled it.” Circle True or False.",
              svg=svg.side_by_side(group("cookie", 1, s=50), group("cookie", 3, s=50), gap=70),
@@ -96,7 +97,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=two_rows(6, 6),
              work=DS(6) + AS(6), a="Double 6 is 12. 6 + 6 = 12."),
-        dict(wide=True, prompt="I double a number. I get 8. Find the number.", svg=EMPTY,
+        dict(wide=True, prompt="I double a number. I get 8. Find the number.", svg=up8,
              work=fr("Double {B} is 8."), a="4. Double 4 is 8 (4 + 4 = 8)."),
     ],
 )
@@ -204,10 +205,10 @@ for p, g in zip(L["youdo"], [
         steps=["Count each side: 1 and 1.", "Count all: 2.", "Write 2."], tools=[DOTS(1, 1)],
         tell="“Count all the dots.”", ell="Frame: “Double 1 is 2.”", tier2="Show 1 finger on each hand.",
         watch="Writing 1 or 11. Response: “1 and 1 more. Count them.”"),
-    _gd(intro="In this problem we double 4 on a ten frame.", point="4 on top and 4 below: the same.",
-        steps=["Count the top row: 4.", "Count the bottom row: 4.", "Count all: 8.", "Write 8 twice."], tools=[TFK(8)],
-        tell="“Both rows are the same. Count all of them.”", ell="Frame: “Double 4 is 8.”", tier2="Real ten frame and counters.",
-        watch="Writing 44. Response: “Count the counters.”"),
+    _gd(intro="In this problem a domino: 1 and 2. Is it a double?", point="★ A double has the same on both sides; 2 is 1 more than 1, so it is not a double.",
+        steps=["Count each side: 1 and 2.", "Match the dots. 1 is left over.", "Not the same: circle not double."], tools=[DOTS(1, 2)],
+        tell="“Count each side. Are they the same?”", ell="Frame: “1 and 2 are not the same.”", tier2="Put counters on the dots; pair them.",
+        watch="Circling double. Response: “Match the dots. Is one left over?”"),
     _gd(intro="In this problem 3 fingers and 3 fingers.", point="The same on each hand: double 3.",
         steps=["Count each hand: 3 and 3.", "Count all: 6.", "Write 6 twice."], tools=[FING(6)],
         tell="“Show it on your own hands.”", ell="Say “3 and 3, double 3”.", tier2="Touch each finger.",
@@ -217,7 +218,7 @@ for p, g in zip(L["youdo"], [
         tell="“A double has the same on both sides.”", ell="Frame: “4 and 4 are the same.”", tier2="Counters on the dots; pair them.",
         watch="Circling 1 and 5 (also 6 dots). Response: “Are 1 and 5 the same?”"),
     _gd(intro="In this problem double what is 4?", point="★★ Work back: 4 shared into 2 equal rows is 2 and 2.",
-        steps=["Draw 4 counters: 2 on top, 2 below.", "Each row has 2.", "Double 2 is 4.", "Write 2."], tools=[TFK(4)],
+        steps=["Put 4 counters on a ten frame: 2 on top, 2 below.", "Each row has 2.", "Double 2 is 4.", "Write 2."], tools=[TFK(4)],
         tell="“Make 2 rows that are the same.”", ell="Frame: “Double 2 is 4.”", tier2="Share 4 real counters into 2 rows.",
         watch="Writing 8 (doubling 4). Response: “The answer is 4. What number did we double?”"),
     _gd(intro="In this problem double 0.", point="★★ 0 and 0 more is still 0.",
@@ -225,7 +226,7 @@ for p, g in zip(L["youdo"], [
         tell="“No dots on each side.”", ell="Show 2 empty hands: “0 and 0”.", tier2="Show 2 empty cups.",
         watch="Writing 1 or 2. Response: “How many dots? None.”"),
     _gd(intro="In this problem double what is 10?", point="★★★ A full ten frame shared into 2 equal rows: 5 and 5.", reveals="Works back from a double. Skip if overloaded.",
-        steps=["Draw 10 counters: fill the ten frame.", "Each row has 5.", "Double 5 is 10.", "Write 5."], tools=[TFK(10)],
+        steps=["Put 10 counters on a ten frame: fill it.", "Each row has 5.", "Double 5 is 10.", "Write 5."], tools=[TFK(10)],
         tell="“Fill the ten frame. Count 1 row.”", ell="Frame: “Double 5 is 10.”", tier2="Fill a real ten frame; count 1 row.",
         watch="Writing 20. Response: “The answer is 10. Count 1 row.”"),
     _gd(intro="In this problem Mo had 1 cookie. Now Mo has 3.", point="★★★ Double 1 is 2, not 3: Mo added 2 more, not the same again.", reveals="Checks a double claim. Skip if overloaded.",

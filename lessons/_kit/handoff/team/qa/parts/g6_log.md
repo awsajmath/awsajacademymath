@@ -33,3 +33,13 @@
 - [wording-sped-ell] questions without a command verb (We Do 2 "What number did Tiny miss?", We Do 3 "What should Tiny say? Circle it.", exit 2 "True or false?", "Fill in ...") -> "Write the number Tiny missed.", "Circle what Tiny should say.", "Circle True or False. Jo says ...", "Complete the number track / hundred square."
 - [teacher-notes] I Do 1-3, We Do 2, 4: Point was a label only -> conceptual Point (tens, 1 more / 1 less)
 - [omission] the last 2 We Do are dropped by the Extra cap (every number track takes a full row by renderer rule) -> swapped so the seventeen/seventy item stays; "Tiny missed 90" and "count backwards from 75" are dropped -> not fixed: K cap 4 + Extra 2 cannot hold 17 track rows
+
+## K_Doubles
+- [layout-pages] sheet was 5 pages (cap 4), renderer could not keep the cap -> I Do 1 (domino 2 and 2, a repeat of We Do 1 double 2) removed; We Do 2 frame "[] and [] are not the same." removed (the yes/no choice stays, the notes say it); now 4 pages
+- [repeat] You Do 2 "double 4 on a ten frame" repeated We Do 3 (double 4 on the same ten frame) -> You Do 2 is now "Circle double or not double." (domino 1 and 2), notes rewritten
+- [layout-fill] You Do 5 and 7 empty ten frames ("Draw counters to help") took a full row each on the Extra sheet -> "Use counters to help. Complete." (counters in the steps)
+- [wording-sped-ell] Warm-up 4 "What comes after 79?" -> "Write the number after 79."
+- [omission] Extra cap still drops We Do 3 (Tiny: double 4 is 44), We Do 4 (draw double 3), You Do 6 (double 0) and You Do 8 (Mo) from sheet and slides -> not fixed: K cap 4 + Extra cap 2 with full-width ten frames; moving Tiny up pushes the main sheet to 5 pages. Teacher: say the 44 misconception in the I Do (guide Watch for has it)
+
+## K_Find_a_half_of_an_object_or_a_shape
+- [wording-sped-ell] Check A and B, You Do 8, exit 2: questions with no command verb / not saying the second choice ("Is the circle cut in half?", "True or false?") -> "Circle Yes or No. ...", "Circle True or False. Circle equal or not equal."

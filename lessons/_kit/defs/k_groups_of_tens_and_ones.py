@@ -10,8 +10,15 @@ from defs._k_w10 import draw_box
 from defs._yb01 import (w4, wpics, wshape, wcmp, tens_ones, pencil_packs, group, vis, big, fr, frs, beside)
 
 T = dict(cell=62, h=58, fs=27)
-TO = fr("There are {B} tens and {B} ones.")
+TO = fr("{B} tens and {B} ones")
 TOT = fr("The number is {B}.")
+TOS = fr("{B} tens and {B} ones is {B}.")     # QA g6: one line (K cap 4 pages)
+TO1 = fr("{B} ten and {B} ones")          # the test frame for a teen number (K.NBT.A.1)
+
+
+def BG(text):
+    """a number sentence in big type (digits at least half the box height), QA g6."""
+    return big(text).replace('class="big"', 'class="big" style="font-size:40pt"', 1)
 DRAW = draw_box(440, 170)
 
 W4, WARM = w4([
@@ -34,7 +41,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the counters.{vis(tfn(14, cell=22))}{big("{B}")}', a="14", slide="Count the counters."),
         dict(q=f'What comes after 39?{big("{B}")}', a="40", slide="What comes after 39?"),
-        dict(q=f'Count in 10s.{vis(rods(5, s=14, gap=6))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
+        dict(q=f'Count in 10s.{vis(rods(5, s=10, gap=5))}{big("{B}")}', a="50", slide="5 tens. Count in 10s."),
     ],
     intro=dict(
         vocab=[("tens", "groups of 10"), ("ones", "single ones, not in a 10"), ("total", "how many altogether")],
@@ -44,50 +51,50 @@ L = dict(
     ),
     ido=[
         dict(prompt="Count the counters. Complete the sentences.", svg=tfn(46, cell=24),
-             work=TO + TOT, a="4 tens and 6 ones. The number is 46.",
+             work=TOS, a="4 tens and 6 ones. The number is 46.",
              notes="A full ten frame is 1 ten. Count the tens: 10, 20, 30, 40. Count on the ones: 41 … 46."),
         dict(prompt="Count the pencils. Complete the sentences.", svg=pencil_packs(2, 8),
-             work=TO + TOT, a="2 tens and 8 ones. The number is 28.",
+             work=TOS, a="2 tens and 8 ones. The number is 28.",
              notes="Each pack says 10. Count the packs: 10, 20. Count on: 21 … 28."),
         dict(prompt="Count the tens and ones. Complete the sentences.", svg=tens_ones(4, 7),
-             work=TO + TOT, a="4 tens and 7 ones. The number is 47.",
+             work=TOS, a="4 tens and 7 ones. The number is 47.",
              notes="A rod is 1 ten. Count the rods: 10, 20, 30, 40. Count on the cubes: 41 … 47."),
     ],
     wedo=[
         dict(prompt="Count the counters. Complete the sentences.", svg=tfn(35, cell=24),
-             work=TO + TOT, a="3 tens and 5 ones. The number is 35.",
+             work=TOS, a="3 tens and 5 ones. The number is 35.",
              notes="Count the full frames in 10s: 10, 20, 30. Count on: 31 … 35."),
         dict(prompt="Kim has these tens. Ron has these ones. Find the number they make.",
              svg=svg.side_by_side(tfn(20, cell=24), group("counter", 3, s=40, per=3), gap=50),
              work=TOT, a="23 (2 tens and 3 ones)",
              notes="Kim: 2 tens, 20. Ron: 3 ones. 20 and 3 make 23."),
-        dict(prompt="Complete. Use the picture to help.", svg=tens_ones(1, 8),
-             work=fr("1 ten and 8 ones = {B}"), a="18",
-             notes="1 ten is 10. Count on 8 ones: 11 … 18."),
+        dict(prompt="Count the tens. Count the ones. Complete.", svg=tens_ones(1, 8),
+             work=TO1, a="1 ten and 8 ones (18)",
+             notes="1 rod is 1 ten. Count the cubes: 8 ones. 1 ten and 8 ones is 18."),
         dict(prompt="Draw tens and ones to show 23.", svg=DRAW,
              work=TO, a="2 tens (rods) and 3 ones (cubes). 2 tens and 3 ones.",
              notes="23: 2 tens and 3 ones. Draw 2 long rods, then 3 small squares."),
     ],
     youdo=[
         dict(stars=1, prompt="Count the tens and ones. Complete the sentences.", svg=tens_ones(2, 5),
-             work=TO + TOT, a="2 tens and 5 ones. The number is 25."),
+             work=TOS, a="2 tens and 5 ones. The number is 25."),
         dict(stars=1, prompt="Count the counters. Complete the sentences.", svg=tfn(34, cell=24),
-             work=TO + TOT, a="3 tens and 4 ones. The number is 34."),
-        dict(stars=1, prompt="Count the pencils. Complete the sentences.", svg=pencil_packs(1, 6),
-             work=TO + TOT, a="1 ten and 6 ones. The number is 16."),
-        dict(stars=2, prompt="Complete. The ones come first.", work=fr("3 ones and 4 tens = {B}"),
+             work=TOS, a="3 tens and 4 ones. The number is 34."),
+        dict(stars=1, prompt="Count the tens. Count the ones. Complete.", svg=tens_ones(1, 6),
+             work=TO1, a="1 ten and 6 ones (16)"),
+        dict(stars=2, prompt="Complete. The ones come first.", wide=True, work=BG("3 ones and 4 tens = {B}"),
              a="43"),
-        dict(stars=2, prompt="Complete.", work=fr("{B} = 3 tens and 9 ones"),
+        dict(stars=2, prompt="Complete.", wide=True, work=BG("{B} = 3 tens and 9 ones"),
              a="39"),
         dict(stars=2, prompt="Draw tens and ones to show 41.", svg=DRAW,
              work=TO, a="4 tens (rods) and 1 one (cube)."),
         dict(stars=3, prompt="Complete. Use the picture to help.", svg=tens_ones(2, 10),
-             work=fr("2 tens and 10 ones = {B}"), a="30. 10 ones make 1 more ten: 3 tens."),
+             work=BG("2 tens and 10 ones = {B}"), a="30. 10 ones make 1 more ten: 3 tens."),
         dict(stars=3, prompt="Fay has these tens. Ben has 9 ones. Find the number they make.", svg=rods(2, s=18, gap=8),
              work=TOT, a="29 (2 tens and 9 ones)"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete. The ones come first.", work=fr("4 ones and 2 tens = {B}"), a="24"),
+        dict(wide=True, prompt="Complete. The ones come first.", work=BG("4 ones and 2 tens = {B}"), a="24"),
         dict(wide=True, prompt="Draw tens and ones to show 32.", svg=DRAW, work=TO, a="3 tens (rods) and 2 ones (cubes)."),
     ],
 )
@@ -158,7 +165,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem rods and cubes: 4 tens and 7 ones.",
         steps=["Each rod is 1 ten.", "Count the rods: 10, 20, 30, 40.", "Count on the cubes: 41 … 47.", "Write 4, 7 and 47."],
         tools=[BU(4, 7), PV(47)],
-        point="A rod is 10 cubes joined: 1 ten.", say="“Tens first, then ones.”", student="“There are 4 tens and 7 ones. There are 47 in total.”",
+        point="A rod is 10 cubes joined: 1 ten. We count the rods in 10s first because each rod is worth 10, then count on the cubes.", say="“Tens first, then ones.”", student="“There are 4 tens and 7 ones. There are 47 in total.”",
         ell="Long hand for a rod, 1 finger for a cube.", tier2="Lay real rods and cubes on the picture.",
         watch="Writing 74. Response: “Tens first: 4 tens is 40.”"),
 ]): p["guide"] = g
@@ -166,19 +173,19 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem 3 full ten frames and 5 more.",
         steps=["Count the full frames in 10s: 10, 20, 30.", "Count on: 31 … 35.", "Write 3, 5 and 35."],
         tools=[BU(3, 5), PV(35)],
-        point="Tens first, then ones.", say="“How many tens? How many ones?”",
+        point="Tens first, then ones: each full frame is 10, so 3 frames are 30, and the 5 extra counters make 35.", say="“How many tens? How many ones?”",
         ell="Partners say the stem together.", tier2="Real ten frames and counters.",
         watch="Writing 8 (3 + 5). Response: “Each frame is 10, not 1.”"),
     _gd(intro="In this problem Kim has 2 tens. Ron has 3 ones.",
         steps=["Kim's tens: 2 full frames, 20.", "Ron's ones: 3.", "20 and 3 make 23.", "Write 23."],
         tools=[BU(2, 3), PV(23)],
-        point="Tens and ones together make one number.", say="“What do Kim's tens make? Add Ron's ones.”",
+        point="Tens and ones together make one number: 2 tens are 20, and 3 ones more make 23.", say="“What do Kim's tens make? Add Ron's ones.”",
         ell="Frame: “The number is 23.”", tier2="Put 2 rods and 3 cubes together.",
         watch="Writing 5. Response: “Kim has 2 tens: 20, not 2.”"),
     _gd(intro="In this problem 1 ten and 8 ones.",
-        steps=["1 ten is 10.", "Count on 8: 11 … 18.", "Write 18."],
+        steps=["Count the rods: 1 ten.", "Count the cubes: 8 ones.", "Write 1 and 8.", "Say: “1 ten and 8 ones is 18.”"],
         tools=[BU(1, 8), PV(18)],
-        point="1 ten and some ones is a teen number.", say="“1 ten is 10. Count on.”",
+        point="1 ten and some ones is a teen number: the rod is 10, so 8 more cubes make 18.", say="“1 ten is 10. Count on.”",
         ell="Frame: “1 ten and 8 ones is 18.”", tier2="1 rod and 8 cubes.",
         watch="Writing 9. Response: “The ten is 10.”"),
     _gd(intro="In this problem we draw 23 with tens and ones.",
@@ -197,10 +204,10 @@ for p, g in zip(L["youdo"], [
         steps=["Count the full frames: 10, 20, 30.", "Count on: 31 … 34.", "Write 3, 4 and 34."], tools=[BU(3, 4), PV(34)],
         tell="“Only full frames are tens.”", ell="Frame: “The number is 34.”", tier2="Cover the ones; count the tens.",
         watch="Counting the last frame as a ten. Response: “Is it full?”"),
-    _gd(intro="In this problem 1 pack of 10 and 6 pencils.", point="1 pack is 1 ten.",
-        steps=["The pack is 10.", "Count on 6: 11 … 16.", "Write 1, 6 and 16."], tools=[BU(1, 6), PV(16)],
-        tell="“Do not open the pack. It is 10.”", ell="Frame: “1 ten and 6 ones.”", tier2="Bundle 10 straws; add 6.",
-        watch="Writing 7. Response: “The pack is 10, not 1.”"),
+    _gd(intro="In this problem 1 rod and 6 cubes.", point="1 rod is 10 cubes joined, so it is 1 ten; the 6 loose cubes are ones. A teen number is 1 ten and some ones.",
+        steps=["Count the rods: 1 ten.", "Count the cubes: 6 ones.", "Write 1 and 6."], tools=[BU(1, 6), PV(16)],
+        tell="“The rod is 1 ten. Each cube is 1 one.”", ell="Frame: “1 ten and 6 ones.”", tier2="Lay a real rod and 6 cubes on the picture.",
+        watch="Writing 7 tens. Response: “The rod is 1 ten, not 1 one. Count only the cubes as ones.”"),
     _gd(intro="In this problem the ones come first: 3 ones and 4 tens.", point="★★ Tens still go first in the number: 4 tens is 40, and 3 more.",
         steps=["Find the tens: 4 tens, 40.", "Find the ones: 3.", "40 and 3 make 43.", "Write 43."], tools=[BU(4, 3), PV(43)],
         tell="“Look for the tens first, even if they are written last.”", ell="Underline the word “tens”.", tier2="Build 4 rods and 3 cubes.",

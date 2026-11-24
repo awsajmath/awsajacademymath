@@ -68,10 +68,10 @@ L = dict(
         dict(stars=2, prompt="Complete the part-whole model. Then find the missing number.", svg=PW(9, 6),
              work=eq("56 − 9 = 50 − {B}"), a="3"),
         dict(stars=2, prompt="Find the missing number.", work=eq("28 − 6 = 25 − {B}"), a="3"),
-        dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right?",
+        dict(stars=3, prompt="Tiny says the missing number is 20. Is Tiny right? Circle Yes or No.",
              svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
-        dict(stars=3, work_grid=True, prompt="An apple and a pineapple cost the same as an orange and a banana. Find the cost of the banana.",
+        dict(stars=3, work_grid=True, prompt="An apple (28 dh) and a pineapple (43 dh) cost the same as an orange (41 dh) and a banana. Find the cost of the banana.",
              work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} dirhams."), a="30 dirhams"),
     ],
     exit=[
@@ -82,14 +82,17 @@ L = dict(
 for _k in ("ido", "wedo", "youdo"):
     for _p in L[_k]:
         _p["wide"] = not ("part-whole" in _p["prompt"] or "Partition" in _p["prompt"])   # part-whole problems fit half a row
+# part-whole items sit 2 to a row (they fit half width); keeps the sheet within the 5-page cap
+for _p in L["wedo"][:3] + [L["youdo"][1], L["youdo"][4]]:
+    _p["wide"] = False
 
 L["student_intro"] = "In this lesson we will find a missing number. Both sides of = must be equal."
 
 L["warm4"] = [
     W(calc("6 + 6"), "12", "6 + 6 = ___", "Add", "fluency", calc=True),
     W(f'Circle the <b>smaller</b> number.{picks(53, 35)}', "35", "Circle the smaller number: 53 or 35.", "Place value", "last month"),
-    W('Find 10 less than 62.' + eq("10 less than 62 is {B}."), "52", "10 less than 62 is ___.", "Place value", "last week"),
-    W(f'How much money?{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
+    W('Find 10 less.' + eq("62 − 10 = {B}"), "52", "Find 10 less: 62 − 10 = ___", "Place value", "last week"),
+    W(f'Count the money.{coins_svg([10, 5, 1], grade="Grade 1")}' + eq("{B} dirhams"), "16 dirhams",
       "10 dh + 5 dh + 1 dh = ___ dirhams", "Money", "last term"),
 ]
 

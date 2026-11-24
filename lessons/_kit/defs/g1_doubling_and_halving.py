@@ -52,7 +52,7 @@ L = dict(
         dict(prompt="Find double 5.", svg=pair(tframes(5), tframes(5, 5), "double", v=True),
              work=eqs("5 + 5 = {B}", "5 × 2 = {B}"), a="5 + 5 = 10, 5 × 2 = 10, double 5 = 10",
              notes="Partners: A says 'double 5 is 5 + 5', B says 'that is 5 × 2'. Count the counters to check: 10."),
-        dict(prompt="Which picture shows halving? Circle A or B.",
+        dict(wide=True, prompt="Which picture shows halving? Circle A or B.",
              svg=svg.stack(labelled("A", pair(tframes(8), halves(8))), labelled("B", pair(tframes(8), two_groups(5, 3))), gap=18),
              work=picks("A", "B"), a="A (4 and 4: 2 equal parts). B is 5 and 3, not equal.",
              notes="ASK: 'Count each part. Are the 2 parts equal?' A: 4 and 4, yes. B: 5 and 3, no. SAY: 'Half means 2 equal parts.'"),

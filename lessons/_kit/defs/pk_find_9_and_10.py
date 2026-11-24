@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find 9 and 10.",
                        point="Touch each object once; the last number we say is how many.",
-                       ell="Pre-teach 3 words: nine (9 fingers), ten (10 fingers), altogether (arms round the whole group).",
+                       ell="Pre-teach 3 words: nine (9 fingers), ten (10 fingers), altogether (arms around the whole group).",
                        student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
                        tier2="A ten frame and counters; move each counter as you count.")
 for p, g in zip(L["ido"], [

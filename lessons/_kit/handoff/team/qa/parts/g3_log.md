@@ -29,3 +29,36 @@
 
 ## PK_Explain_shape_arrangements
 - [picture-mismatch] We Do 3 answer "The orange square is next to the green rectangle": in the floor picture they are far apart (the purple triangle is between) -> answer uses the purple triangle / the red triangle beside the blue square
+
+## PK_Explore_capacity
+- [repeat] exit compared the cup and the bucket, the same as We Do 3 -> exit compares the cup and a big bowl (answer, notes, resources updated)
+- [teacher-notes] exit guide said "the pot" holds more but the picture showed a bucket -> now "the bowl" everywhere
+- [wording-sped-ell] exit had 2 questions in one line -> "1. Fill the cup with stones. Count. 2. Circle the one that holds more."
+- [layout-fill] Extra Practice ★ and ★★★: small side-by-side pictures in tall cells -> stacked and bigger
+
+## PK_Explore_even_and_odd
+- [repeat] You Do ★ (5 apples) and ★★ (4 vs 5 counters) used the same numbers as the exit ticket (4 and 5, Guide D) -> ★ 7 apples, ★★ 6 vs 3 (stacked); answers, steps and tools updated
+- [wording-sped-ell] Check B "Circle the 2 groups that are the same." (each box holds 2 groups) -> "Circle the box with 2 groups the same."
+- [layout-pages] Extra Practice is 2 pages with one item each (renderer puts each on a full row); within the cap of 2, not changed
+
+## PK_Explore_grouping
+- [count-mismatch] I Do 1: 8 sheep in the pile AND 8 more already in the 4 fields (16 drawn) -> pile of 8 above 5 empty fields
+- [picture-mismatch] We Do 1 (cows), 2 (chicks), 3 (cakes): pictures already showed the groups, so they answered "How many fields / Any left over / How many plates" -> pile of 8 cows + 3 empty fields; 10 loose chicks; 6 cakes + 3 empty plates
+
+## PK_Explore_height
+- [repeat] exit towers 2 and 6 cubes were the same as I Do 2 (6 and 2) -> exit towers 5 (green) and 1 (yellow); answer, steps, tool and guide updated
+- [layout-fill] warm-up box 4 dominoes tiny (s=40) -> s=58; Check B 3-cube tower tiny -> 5 cubes
+- [layout-overflow] Learn slide: the label "short" under the right tower is clipped at the picture edge -> not fixed: shared helper (see Needs shared fix)
+
+## PK_Explore_length
+- [wording-sped-ell] You Do ★★ "Draw a line: long or short?" (a matching task) -> "Match each one to long or short."
+- [layout-fill] warm-up box 3: pot of 7 pencils tiny -> bigger pot
+- [layout-fill] You Do ★ / Extra ★ (thin objects lying flat) leave empty space under them -> not fixed: long thin objects are width-limited; kept as they read clearly
+
+## PK_Explore_mapping
+- [layout-overflow] exit: 2-line prompt read as multi-step, got a grid; map off center (check_layout FAIL) -> multistep=False; 0 FAIL
+- [repeat] exit part 2 "Find the car park" was the same as You Do ★ (Extra) "Circle the car park" -> "Find the road" (answer, steps, guide: the road is below the parking lot)
+- [spelling-style] "car park" -> "parking lot", "pitch" -> "soccer field" in all prompts, answers and notes (map helper keys unchanged; the map has no labels)
+
+## PK_Explore_own_pattern_rules
+- [spelling-style] "round the plate / round the outside" -> "around" (US); same fix in Explore_capacity, Explore_grouping ("Draw a loop around"), Explore_height, Find_2_D_shapes_..._summer, Find_9_and_10

@@ -78,10 +78,10 @@ L = dict(
                    "Move to Sara's side: 'I can't see the bird. The tree is in the way.' Children move round and check."),
     ],
     wedo=[
-        dict(prompt="Find the camel from each side.",
-             svg=side(view(two("camel", True, s=0.62), "Ali sees"), view(two("camel", False, s=0.62), "Sara sees"), gap=40),
-             a="Ali: “The camel is in front of the log.” Sara: “The camel is behind the log.”",
-             notes="Put a toy camel next to a log. Half the class sits on each side. ASK each side: 'Where is the camel?' "
+        dict(prompt="Find the cow from each side.",
+             svg=side(view(two("cow", True, s=0.62), "Ali sees"), view(two("cow", False, s=0.62), "Sara sees"), gap=40),
+             a="Ali: “The cow is in front of the log.” Sara: “The cow is behind the log.”",
+             notes="Put a toy cow next to a log. Half the class sits on each side. ASK each side: 'Where is the cow?' "
                    "Each side says its sentence. SAY: 'You are both right. You look from different places.'"),
         dict(prompt="Find the cat. Explain: can you see it?",
              svg=side(view([("cat", 120, 170, 56), ("box", 130, 190, 150)], "front"), view([("box", 130, 170, 140), ("cat", 120, 195, 70)], "back"), gap=40),
@@ -96,8 +96,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the teddy in front of the log.", svg=_w(side(view(two("teddy", False, s=0.56), W=210, H=240), view(two("teddy", True, s=0.56), W=210, H=240), gap=20)),
              a="the picture on the right"),
-        dict(stars=1, prompt="Circle the picture where you can see the cat.",
-             svg=_w(side(view([("cat", 120, 170, 56), ("box", 130, 190, 150)], W=240, H=210), view([("box", 130, 170, 140), ("cat", 120, 195, 70)], W=240, H=210), gap=24)),
+        dict(stars=1, prompt="Circle the picture where you can see the ball.",
+             svg=_w(side(view([("ball", 120, 170, 56), ("box", 130, 190, 150)], W=240, H=210), view([("box", 130, 170, 140), ("ball", 120, 195, 70)], W=240, H=210), gap=24)),
              a="the picture on the right (the back of the box)"),
         dict(stars=2, prompt="Match each thing to its top view.", svg=match2([side_view("box", 120), side_view("ball", 120)], [top_view("ball", 120), top_view("box", 120)], gap=80),
              a="the box goes to the square; the ball goes to the circle"),
@@ -127,10 +127,10 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>see</b> = look with your eyes</li><li><b>from here</b> = the place I look from</li><li><b>move</b> = go to a new place</li></ul>
 <h4>Teacher words</h4><ul><li>“What can you see?”</li><li>“If you move, what can you see now?”</li><li>“Where is the ___?”</li></ul>
 <h4>Routine</h4><p>Sit, look, say what you see; move to the other side; look and say again.</p>
-<h4>Resources</h4><p>A small-world mat, a log or block, a toy giraffe, camel, cat, bird, teddy and duck, a box, a cup, a ball, a cardboard tube to look through.</p>""",
+<h4>Resources</h4><p>A small-world mat, a log or block, a toy giraffe, camel, cow, cat, bird, teddy and duck, a box, a cup, a ball, a cardboard tube to look through.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Sit on one side: say where the giraffe is.</li><li>Move to the other side: say it again.</li><li>Both are right: “We look from different places.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks only one answer is right:</b> “Come and sit here. What can you see now?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>The camel and the log from two sides, the cat hidden behind a box, then real objects seen from the top.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>The cow and the log from two sides, the cat hidden behind a box, then real objects seen from the top.</p>
 <h4>Watch for</h4><ul><li><b>Describes from the teacher's side:</b> “Look from YOUR place. What do you see?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Toys and a log on the tables to check with.</p>
 <h4>Skip if overloaded</h4><p>Protect: say what I see from one place. Leave the other side (★★★) until in front of and behind are secure.</p>""",
@@ -175,10 +175,10 @@ for p, g in zip(L["ido"], [
         watch="Saying “the bird is gone”. Response: “It is still there. The tree is in the way.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we look at the camel from 2 sides.",
-        steps=["Ali's side: look at the camel.", "Say: “The camel is in front of the log.”", "Sara's side: look again.", "Say: “The camel is behind the log.”"],
-        tools=[POS], point="From one side the camel is in front; from the other side it is behind. Where we sit changes the words.", say="“Where is the camel from your side?”",
-        student="“From here, the camel is ___ the log.”", ell="Each side says its sentence chorally.", tier2="Sit the child right next to the real scene.",
+    _gd(intro="In this problem we look at the cow from 2 sides.",
+        steps=["Ali's side: look at the cow.", "Say: “The cow is in front of the log.”", "Sara's side: look again.", "Say: “The cow is behind the log.”"],
+        tools=[POS], point="From one side the cow is in front; from the other side it is behind. Where we sit changes the words.", say="“Where is the cow from your side?”",
+        student="“From here, the cow is ___ the log.”", ell="Each side says its sentence chorally.", tier2="Sit the child right next to the real scene.",
         watch="Copying the other side's answer. Response: “Look from YOUR place.”"),
     _gd(intro="In this problem we find the cat behind the box.",
         steps=["Look from the front: no cat.", "Move to the back.", "Say: “If I move, now I can see the cat.”"],
@@ -198,11 +198,11 @@ for p, g in zip(L["youdo"], [
         tools=[POS], point="In front of: nothing is in the way, so we see all of the teddy.", ell="Frame: “The teddy is in front of the log.”",
         tier2="Put a real teddy in front of and behind a block.", tell="“Can you see all of the teddy?”",
         watch="Circling the teddy behind. Response: “Is the log in the way? Then it is behind.”"),
-    _gd(intro="In this problem we find the picture where we can see the cat.",
-        steps=["Look at the first picture: can you see the cat?", "Look at the second picture.", "Circle the picture with the cat."],
-        tools=[POS], point="From one side the box is in the way, so the cat is hidden.", ell="Frame: “I can see the cat here.”",
-        tier2="Hide a real toy cat behind a box and walk round.", tell="“Find the cat.”",
-        watch="Circling the box only. Response: “Can you see the cat there? No. Look at the other one.”"),
+    _gd(intro="In this problem we find the picture where we can see the ball.",
+        steps=["Look at the first picture: can you see the ball?", "Look at the second picture.", "Circle the picture with the ball."],
+        tools=[POS], point="From one side the box is in the way, so the ball is hidden.", ell="Frame: “I can see the ball here.”",
+        tier2="Hide a real toy ball behind a box and walk round.", tell="“Find the ball.”",
+        watch="Circling the box only. Response: “Can you see the ball there? No. Look at the other one.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
         steps=["Look at the box. From the top it is a square.", "Join the box to the square.", "Look at the ball. From the top it is a circle.", "Join the ball to the circle."],
         tools=[{"k": "shapes3d", "shapes": ["cube", "sphere"]}, {"k": "shapes2d"}], point="★★ From the top we see only the top: the ball is a circle, the box is a square.",
