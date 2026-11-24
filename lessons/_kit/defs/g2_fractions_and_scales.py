@@ -36,7 +36,8 @@ L = dict(
     prereq=[
         dict(q=wq("How many equal parts?", bar_parts(4, 0, w=260, h=70)) + big("{B}"), a="4", slide="How many equal parts?"),
         dict(q=wq("What fraction is shaded?", bar_parts(3, 2, w=260, h=70)) + fr("{B}"), a="2/3", slide="What fraction is shaded?"),
-        dict(q=wq("Write the number at the arrow.", fline(1, labels="ends", w=10) if False else "") , a="", slide=""),
+        dict(q=wq("Write the number at the arrow.", fline(5, arrow=3, labels="ends").replace(">1<", ">5<")) + big("{B}"), a="3",
+             slide="What number is the arrow pointing to? (0 to 5)"),
     ],
     intro=dict(
         vocab=[("equal parts", "parts of the whole that are the same size"), ("denominator", "the bottom number: how many equal parts"),
@@ -47,7 +48,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="What fraction is the arrow pointing to?", svg=fline(4, arrow=3, labels="ends", hl=3),
-             work=fr("{B} equal parts") + fr("The fraction is {B}."), a="4 equal parts. The fraction is 3/4.",
+             work=fr("The fraction is {B}."), a="3/4",
              notes="Point to 0 and 1: the whole. Count the gaps (not the lines): 4 equal parts, the denominator. Count the parts to the arrow: 3."),
         dict(prompt="How long is the ribbon?", svg=ruler1(2, 1), work=fr("The ribbon is {B} m long."), a="1/2",
              notes="The stick is 1 meter. It is split into 2 equal parts. The ribbon reaches the end of 1 part: 1 half of a meter. Say “1 half meter”, not 50 cm."),
@@ -66,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="How heavy is the box?", svg=dial1(4, 3), work=fr("{B} kg"), a="3/4"),
         dict(stars=2, prompt="Where is the arrow? Circle.", svg=fline(3, arrow=2, labels="ends"),
              work=mc([SF(1, 3), SF(2, 3), SF(3, 3)]), a="b) 2/3"),
-        dict(stars=2, prompt=f"Draw an arrow at {SF(1, 4)}.", svg=fline(4, labels="ends").replace('<svg ', '<svg data-write="1" ', 1), work="",
+        dict(stars=2, prompt="Draw an arrow at 1 quarter.", svg=fline(4, labels="ends").replace('<svg ', '<svg data-write="1" ', 1), work="",
              a="An arrow at the first mark after 0."),
         dict(stars=3, prompt="Both jugs hold 1 liter. Tiny says: “Jug A has more water.” Circle True or False. Explain why.",
              svg=row([jug1(2, 1, wd=110, ht=300, label="1 liter"), jug1(2, 1, wd=230, ht=150, label="1 liter")], gap=60),
@@ -75,14 +76,12 @@ L = dict(
              work=mc(["A", "B", "C"]), a="b) B (3/4 kg)"),
     ],
     exit=[
-        dict(wide=True, prompt="How heavy is the bag?", svg=dial1(4, 3), work=fr("{B} equal parts") + fr("{B} kg"), a="4 equal parts. 3/4 kg."),
+        dict(wide=True, prompt="How heavy is the bag?", svg=dial1(4, 3), work=fr("{B} kg"), a="3/4"),
         dict(wide=True, prompt="Both jugs hold 1 liter. Which has more water? Circle.",
              svg=row([jug1(2, 1, wd=230, ht=150), jug1(2, 1, wd=110, ht=300)], gap=60),
              work=f'<p class="frame">{pick("A", "B", "the same")}</p>', a="the same (both 1/2 liter)"),
     ],
 )
-L["prereq"][2] = dict(q=wq("Write the number at the arrow.", fline(5, arrow=3, labels="ends").replace(">1<", ">5<")) + big("{B}"), a="3",
-                      slide="What number is the arrow pointing to? (0 to 5)")
 L["student_intro"] = "In this lesson we will read scales as fractions. The whole scale is 1."
 finish_warm(L, WARM4, "Make 5 groups of 4 with cubes; count in 3s on a hundred square; fold a paper strip into 4; subtract with base ten.")
 
@@ -190,7 +189,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we read a kg scale.", "4 equal parts, needle at the 3rd mark: 3 quarters kg.", ["Count the parts.", "Count to the needle."],
-          "Read the question aloud.", "Read aloud; no prompting.", "Writing 5 parts or 3 kg. Note it for tomorrow.", reveals="Reads equal parts and the mark as a fraction of 1."),
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 3 kg or 3 over 5. Note it for tomorrow.", reveals="3 quarters kg. Reads equal parts and the mark as a fraction of 1."),
         N("In this problem we compare 2 jugs.", "Both are 1 liter and half full: the same.", ["Check each jug: half full.", "Circle the same."],
           "Read the question aloud.", "Read aloud.", "Circling the taller jug. Note it for tomorrow.", reveals="Container size is not the fraction."),
     ],

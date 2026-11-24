@@ -2335,5 +2335,19 @@
    "layout: 2 FAIL (p1 Warm-up 3 num-size: digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more); p2 Extra You Do 8 space: picture uses 44% of the free height in its cell (30 of 68 mm): scale it up)"
   ],
   "checked": "2026-11-24 23:55"
+ },
+ "G2_Add_10s_across_a_100": {
+  "hash": "48c22e0f9789b46dbb5f0003eff325f022e1dd4208a8d6d2b14dd37b55103665",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p1 Check A calc: option A cell: 35% of the cell is not grid paper (over 35%); p1 Extra You Do 8 num-size: digits 5.1 mm tall beside 17.0 mm boxes (ratio 0.30, want 0.5 or more))"
+  ],
+  "checked": "2026-11-24 23:58"
+ },
+ "G2_Add_and_subtract_100s": {
+  "hash": "cf6c3768470277844f8c2f614b2820981713f3425ec0f721489b194e313bf139",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:58"
  }
 }

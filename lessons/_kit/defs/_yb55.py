@@ -40,8 +40,8 @@ def _inner(s):
 
 
 # ---------------------------------------------------------------- data (G2)
-def bar_graph(cats, vals, top, step=1, every=None, uh=None, cw=86, gap=26, fs=24, scale=True, write=None, cols=None,
-              ylab=None, H=300):
+def bar_graph(cats, vals, top, step=1, every=None, uh=None, cw=104, gap=36, fs=26, scale=True, write=None, cols=None,
+              ylab=None, H=230):
     """a vertical bar graph. vals: one total per category; None = no bar (students draw it). top: the top of the
     scale; step: one gridline per step; every: label every `every` units (default step). scale=False: the scale
     numbers are boxes for students to write (except 0). Bars are equal width with equal gaps."""

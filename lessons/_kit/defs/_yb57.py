@@ -111,27 +111,27 @@ def _sbox(x, y, bw=46, bh=40):
 
 
 def _arrow_down(x, y, col=RED, L=46):
-    return (f'<line x1="{x:.1f}" y1="{y - L}" x2="{x:.1f}" y2="{y - 14}" stroke="{col}" stroke-width="5"/>'
-            f'<polygon points="{x:.1f},{y - 2} {x - 11:.1f},{y - 20} {x + 11:.1f},{y - 20}" fill="{col}"/>')
+    return (f'<line x1="{x:.1f}" y1="{y - L}" x2="{x:.1f}" y2="{y - 18}" stroke="{col}" stroke-width="7"/>'
+            f'<polygon points="{x:.1f},{y - 2} {x - 15:.1f},{y - 26} {x + 15:.1f},{y - 26}" fill="{col}"/>')
 
 
-def fline(d, arrow=None, labels="ends", boxes=(), unit="", w=560, fs=30, hl=None):
+def fline(d, arrow=None, labels="ends", boxes=(), unit="", w=400, fs=40, hl=None):
     """a 0 to 1 scale (number line) in d equal parts. labels: 'ends' (0 and 1), 'all' (stacked fractions at every
     mark) or a list of mark indexes; boxes: marks with an empty stacked box to write in; arrow: a red arrow above
     mark k. unit: written after 0 and 1 ('m', 'kg'). hl: shade the first hl parts (the parts counted)."""
-    x0, y = 50, 96
+    x0, y = 50, 110
     step = w / d
     b = ""
     if hl:
         b += f'<rect x="{x0}" y="{y - 14}" width="{hl * step:.1f}" height="28" fill="#fff07a" data-cell="0"/>'
-    b += f'<line x1="{x0}" y1="{y}" x2="{x0 + w}" y2="{y}" stroke="{INK}" stroke-width="3.6"/>'
+    b += f'<line x1="{x0}" y1="{y}" x2="{x0 + w}" y2="{y}" stroke="{INK}" stroke-width="5"/>'
     show = set(range(d + 1)) if labels == "all" else ({0, d} if labels == "ends" else set(labels) | {0, d})
     for k in range(d + 1):
         x = x0 + k * step
         end = k in (0, d)
-        b += f'<line x1="{x:.1f}" y1="{y - (22 if end else 16)}" x2="{x:.1f}" y2="{y + (22 if end else 16)}" stroke="{INK}" stroke-width="{3.6 if end else 2.8}"/>'
+        b += f'<line x1="{x:.1f}" y1="{y - (26 if end else 20)}" x2="{x:.1f}" y2="{y + (26 if end else 20)}" stroke="{INK}" stroke-width="{5 if end else 4}"/>'
         if k in boxes:
-            b += _sbox(x, y + 76)
+            b += _sbox(x, y + 84, 52, 46)
         elif k in show:
             if end:
                 t = ("0" if k == 0 else "1") + (f" {unit}" if unit else "")
@@ -139,22 +139,22 @@ def fline(d, arrow=None, labels="ends", boxes=(), unit="", w=560, fs=30, hl=None
             else:
                 b += sfrac(x, y + 30 + fs, k, d, fs)
     if arrow is not None:
-        b += _arrow_down(x0 + arrow * step, y - 4)
-    H = y + (130 if boxes or (labels not in ("ends",)) else 50 + fs)
+        b += _arrow_down(x0 + arrow * step, y - 6, L=80)
+    H = y + (146 if boxes or (labels not in ("ends",)) else 50 + fs)
     out = svg._svg(round(2 * x0 + w), round(H), b)
     return W(out) if boxes else nc(out)
 
 
-def ruler1(d, upto, w=560, fs=28, ribbon="#e64b8b", labels="ends", boxes=()):
+def ruler1(d, upto, w=400, fs=36, ribbon="#e64b8b", labels="ends", boxes=()):
     """a 1 meter stick (0 m to 1 m) marked in d equal parts, a ribbon lying on it from 0 to mark `upto`."""
     x0, y = 50, 70
     step = w / d
-    b = (f'<rect x="{x0 - 14}" y="{y}" width="{w + 28}" height="56" rx="6" fill="#f7e2a8" stroke="{INK}" stroke-width="2.6"/>'
-         f'<rect x="{x0}" y="{y - 40}" width="{upto * step:.1f}" height="30" rx="6" fill="{ribbon}" stroke="{INK}" stroke-width="2"/>')
+    b = (f'<rect x="{x0 - 14}" y="{y}" width="{w + 28}" height="60" rx="6" fill="#f7e2a8" stroke="{INK}" stroke-width="3.4"/>'
+         f'<rect x="{x0}" y="{y - 46}" width="{upto * step:.1f}" height="36" rx="6" fill="{ribbon}" stroke="{INK}" stroke-width="2.6"/>')
     for k in range(d + 1):
         x = x0 + k * step
-        b += f'<line x1="{x:.1f}" y1="{y}" x2="{x:.1f}" y2="{y + (34 if k in (0, d) else 26)}" stroke="{INK}" stroke-width="3"/>'
-    b += T(x0, y + 50 + fs, "0 m", fs) + T(x0 + w, y + 50 + fs, "1 m", fs)
+        b += f'<line x1="{x:.1f}" y1="{y}" x2="{x:.1f}" y2="{y + (38 if k in (0, d) else 30)}" stroke="{INK}" stroke-width="4"/>'
+    b += T(x0, y + 56 + fs, "0 m", fs) + T(x0 + w, y + 56 + fs, "1 m", fs)
     for k in boxes:
         b += _sbox(x0 + k * step, y + 112)
     out = svg._svg(round(2 * x0 + w), round(y + (170 if boxes else 64 + fs)), b)
@@ -163,7 +163,7 @@ def ruler1(d, upto, w=560, fs=28, ribbon="#e64b8b", labels="ends", boxes=()):
 
 def jug1(d, k, wd=170, ht=260, fs=28, label="1 liter", marks=True, name=None):
     """a measuring jug: the top line is 1 liter, d equal parts marked on the side, water up to mark k."""
-    x0, y0 = 30, 46
+    x0, y0 = 30, 70
     bot = y0 + ht
     lvl = bot - ht * k / d
     b = ""
@@ -174,7 +174,7 @@ def jug1(d, k, wd=170, ht=260, fs=28, label="1 liter", marks=True, name=None):
         for i in range(1, d + 1):
             y = bot - ht * i / d
             b += f'<line x1="{x0}" y1="{y:.1f}" x2="{x0 + (wd * .42 if i == d else wd * .3):.1f}" y2="{y:.1f}" stroke="{INK}" stroke-width="3"/>'
-        b += T(x0 + wd * .45 + 6, y0 + fs * .35, label, fs - 2, anchor="start")
+        b += T(x0 + wd / 2 + 14, y0 - 34, label, fs, anchor="middle")
     if name:
         b += T(x0 + wd / 2, bot + fs + 10, name, fs + 4)
     return nc(svg._svg(round(x0 + wd + 70), round(bot + (fs + 22 if name else 10)), b))

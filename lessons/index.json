@@ -2712,6 +2712,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Perimeter_of_rectilinear_shapes",
+   "grade": "G4",
+   "title": "Perimeter of rectilinear shapes",
+   "path": "lessons/g4-perimeter-of-rectilinear-shapes/",
+   "sheet": "lessons/g4-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-rectilinear-shapes/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 2",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G4_Place_value_10_times_and_one_tenth",
    "grade": "G4",
    "title": "Place value: 10 times and one tenth of a digit's value",

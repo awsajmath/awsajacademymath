@@ -18,7 +18,7 @@ CT = lambda n: {"k": "counters", "n": n, "rows": 5}
 def tab_graph(cats, vals, top, step=1, heads=("Choice", "Children"), **k):
     """the data table beside an empty bar graph to draw on."""
     return W(svg.side_by_side(ttable(list(heads), [[c, v] for c, v in zip(cats, vals)], w0=130, w=130, rh=50, fs=26),
-                              bar_graph(cats, [None] * len(cats), top, step, H=260, cw=70, gap=22, **k), gap=30))
+                              bar_graph(cats, [None] * len(cats), top, step, H=240, cw=80, gap=26, **k), gap=30))
 
 
 WARM4 = [
