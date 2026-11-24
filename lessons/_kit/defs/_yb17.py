@@ -590,3 +590,42 @@ def part_mixed(m, fs=40):
         body += f'<rect x="{cx - bw / 2:.1f}" y="{y2}" width="{bw:.1f}" height="{fs * 2.5:.1f}" rx="14" fill="#fff6dc" stroke="{INK}" stroke-width="3"/>'
         body += _tok(cx - _tok_w(it, fs) / 2, y2 + fs * 1.25, it, fs)
     return svg._svg(Wd, round(y2 + fs * 2.5 + 8), body)
+
+
+# ---------------------------------------------------------------- decimal sequence notes and tools
+def nl_dec(lo, hi, step, jumps=(), places=1):
+    return {"k": "numberline", "from": lo, "to": hi, "step": step, "decimals": places, "jumps": [list(j) for j in jumps]}
+
+
+def pv_dec(n, cols=("O", "t")):
+    return {"k": "pvchart", "cols": list(cols), "digits": n}
+
+
+def n_seq(terms, step, ans, places=1, you=True, intro=None, watch=None, tell=None, tier2=None, ell=None, point=None, steps=None, **kw):
+    """note for a decimal sequence: terms known, step (signed float), ans = the answer text."""
+    inc = step > 0
+    s = abs(step)
+    f = lambda v: f"{v:.{places}f}"
+    a, b = terms[0], terms[1]
+    rule = f"{'add' if inc else 'subtract'} {f(s) if s < 1 else f(s)}"
+    pt = point or (f"The terms are {'increasing' if inc else 'decreasing'}. {f(a)} to {f(b)} is {'+' if inc else '−'} {f(s)}, "
+                   f"and it is the same every time, so the rule is {rule}. {ans}.")
+    st = steps or [f"Is it increasing or decreasing? {'Increasing' if inc else 'Decreasing'}.",
+                   f"Find the step: {f(a)} to {f(b)} is {'+' if inc else '−'} {f(s)}.",
+                   f"Check the rule works for every term.", f"Use the rule: {ans}."]
+    if you:
+        st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
+    lo, hi = round(min(terms) - 2 * s, places), round(max(terms) + 2 * s, places)
+    jumps = [[round(terms[i], places), round(terms[i] + step, places), ("+" if inc else "−") + " " + f(s)] for i in range(len(terms) - 1)]
+    d = dict(intro=intro or f"We find the rule and the next term.", point=pt, steps=st,
+             ell=ell or f"Frame: “The sequence is {'increasing' if inc else 'decreasing'}. The rule is {rule}. The next term is ___.”",
+             tier2=tier2 or f"Number line: write {('+' if inc else '−')} {f(s)} above each jump, then count on from the last term.",
+             watch=watch or f"Finding the rule from one gap only. Response: “Does {rule} work every time? Check all the terms.”",
+             tools=[{"k": "numberline", "from": max(0, lo), "to": hi, "step": s, "decimals": places,
+                     "labels": "ends", "jumps": jumps}, pv_dec(f(terms[-1]), ("O", "t", "h") if places == 2 else ("O", "t"))])
+    if you:
+        d["tell"] = tell or "“Find the step between two terms. That is the rule.”"
+    elif tell:
+        d["tell"] = tell
+    d.update(kw)
+    return d
