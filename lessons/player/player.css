@@ -72,6 +72,9 @@ section[data-sec="Warm-up"] .badge{background:#D9731A}
 #bar .sep{width:1px;height:36px;background:#444;margin:0 4px;flex:none}
 #bar .sw{width:30px;height:30px;min-width:30px;padding:0;border-radius:50%;border:3px solid #555}
 #bar .sw.on{border-color:#fff}
+#bar .sizes{display:flex;gap:3px;align-items:center;flex:none}
+#bar .sz{min-width:34px;width:34px;padding:0;display:flex;align-items:center;justify-content:center}
+#bar .sz i{display:block;border-radius:50%;background:#eee}
 #bar .lt{background:#2d4a2d;border-color:#4b7a4b}
 #count{min-width:70px;text-align:center}
 #lessonTools{display:flex;gap:6px;flex:none}

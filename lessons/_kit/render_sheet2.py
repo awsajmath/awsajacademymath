@@ -232,7 +232,34 @@ def _vis(q):
     return q
 
 
+DRAFT_BANNER_JS = """
+(function () {   // draft check: shows page count and overflow on screen, for a browser without print-to-PDF
+  function go() {
+    if (!window.__done) return setTimeout(go, 200);
+    const pages = [...document.querySelectorAll('.page')];
+    const over = pages.map((p, i) => { const b = p.querySelector('.pbody'); return b && b.scrollHeight > b.clientHeight + 2 ? i + 1 : 0; }).filter(Boolean);
+    pages.forEach((p, i) => { if (over.includes(i + 1)) p.style.outline = '6px solid red'; });
+    const d = document.createElement('div'); d.id = 'draftReport';
+    d.style.cssText = 'position:sticky;top:0;z-index:9;background:#222;color:#fff;font:16px sans-serif;padding:8px 12px';
+    d.textContent = 'DRAFT SHEET CHECK: ' + pages.length + ' pages; overflow: ' + (over.length ? 'page ' + over.join(', ') : 'none');
+    document.body.prepend(d);
+  }
+  go();
+})();
+"""
+
+
+def build_draft_html(L, html_path):
+    """No Chrome here: write the sheet as a web page (fonts beside it) to check in a browser. Chrome prints the real PDF later."""
+    t = build_html(L).replace(RS.FONTS, '../_kit/fonts/')
+    t = t.replace('</body></html>', f'<script>{DRAFT_BANNER_JS}</script></body></html>')
+    open(html_path, 'w', encoding='utf-8').write(t)
+    return {'map': [], 'pages': 0, 'youdoPage': 0, 'overflow': [], 'draft': True}
+
+
 def build_pdf(L, pdf_path):
+    if os.environ.get('NOCHROME'):
+        return build_draft_html(L, os.path.join(os.path.dirname(pdf_path), 'sheet-draft.html'))
     with tempfile.NamedTemporaryFile('w', suffix='.html', dir=B, delete=False, encoding='utf-8') as f:
         f.write(build_html(L)); tmp = f.name
     try:

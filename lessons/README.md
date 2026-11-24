@@ -11,7 +11,7 @@ played on the site with one shared player.
 | `_kit/` | The build kit: `lessons.py` (all lesson content as data, including Guide D notes for each problem), `render_site.py`, the sheet renderer, drawings, WRM picture crops. |
 
 ## Player
-Slides: arrow keys, pen (P), highlighter (H), eraser (E), undo, the 🧰 Tools menu (this lesson's tools first, then the whole library), 👁 Answer, 📝 teacher notes (N).
+Slides: arrow keys, pen (P), highlighter (H), eraser (E), pencil size (thin, medium, thick; [ and ] keys, remembered in that browser), undo, the 🧰 Tools menu (this lesson's tools first, then the whole library), 👁 Answer, 📝 teacher notes (N).
 On answer slides (warm-up, check and You Do answers) each answer appears one at a time: press → or ▶, or click a question to show just its answer. Going back shows them all.
 Tools: drag the blue dot on a piece (or the corner of a tool panel) to make it bigger or smaller; panels also have A− / A+. The 100 square has colours: pick one, then click or drag over squares (click again to clear, ⌫ erases).
 📄 Sheet (S): the student sheet page by page, to write on with the same pens; 🖨 Print saves a marked copy as a PDF.

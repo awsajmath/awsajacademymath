@@ -42,6 +42,7 @@
   <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
   <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
   <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
+  <span class="sizes" title="Pencil size ([ and ] keys)"><button class="sz" data-sz="0" title="Thin pencil"><i style="width:4px;height:4px"></i></button><button class="sz" data-sz="1" title="Medium pencil"><i style="width:9px;height:9px"></i></button><button class="sz" data-sz="2" title="Thick pencil"><i style="width:16px;height:16px"></i></button></span>
   <button data-tool="hl" title="Highlighter (H)">🖍</button>
   <button data-tool="eraser" title="Eraser (E)">🧽</button>
   <button id="undo" title="Undo (Ctrl+Z)">↶</button>
@@ -64,6 +65,9 @@
   const store = (k, v) => { try { localStorage.setItem(DECK + ':' + k, JSON.stringify(v)); } catch (e) { } };
   const load = (k, d) => { try { const v = localStorage.getItem(DECK + ':' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
   let strokes = load('ink', {}), pieces = load('pieces', {}), sheetInk = load('sheet', {});
+  // pencil size: thin / medium / thick, for the pen, highlighter and eraser; remembered across every lesson in this browser
+  const SIZES = { pen: [3, 6, 12], hl: [18, 28, 44], eraser: [12, 22, 40] };
+  let size = (() => { try { const v = +localStorage.getItem('awsajPlayer:penSize'); return v >= 0 && v <= 2 && localStorage.getItem('awsajPlayer:penSize') !== null ? v : 1; } catch (e) { return 1; } })();
   const toast = t => { const el = $('toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => el.style.display = 'none', 3200); };
   document.title = (L.title || 'Lesson') + (L.gradeName ? ' · ' + L.gradeName : '');
 
@@ -103,19 +107,19 @@
     if (s.p.length === 1) c.lineTo(s.p[0][0] + 0.1, s.p[0][1]);
     c.stroke(); c.restore();
   }
-  function newStroke(p, k) { return { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? 28 : 5) * k, hl: tool === 'hl', p: [p] }; }
+  function newStroke(p, k) { return { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl : SIZES.pen)[size] * k, hl: tool === 'hl', p: [p] }; }
   const hit = (list, p, r) => list.filter(s => !s.p.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < r));
   function bindInk(cv, getList, setList, redrawFn, k, save) {
     let drawing = null;
     const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height]; };
     cv.addEventListener('pointerdown', e => {
       cv.setPointerCapture(e.pointerId); const p = pos(e);
-      if (tool === 'eraser') { setList(hit(getList(), p, 22 * k)); redrawFn(); drawing = { erase: true }; return; }
+      if (tool === 'eraser') { setList(hit(getList(), p, SIZES.eraser[size] * k)); redrawFn(); drawing = { erase: true }; return; }
       drawing = newStroke(p, k); const l = getList(); l.push(drawing); setList(l); onDraw(cv);
     });
     cv.addEventListener('pointermove', e => {
       if (!drawing) return; const p = pos(e);
-      if (drawing.erase) { const l = getList(), n = hit(l, p, 22 * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
+      if (drawing.erase) { const l = getList(), n = hit(l, p, SIZES.eraser[size] * k); if (n.length !== l.length) { setList(n); redrawFn(); } return; }
       drawing.p.push(p); redrawFn();
     });
     const end = () => { if (drawing) { drawing = null; save(); } };
@@ -136,6 +140,14 @@
   document.querySelectorAll('.sw').forEach(b => b.onclick = () => {
     color = b.dataset.col; document.querySelectorAll('.sw').forEach(x => x.classList.toggle('on', x === b)); setTool('pen');
   });
+  function setSize(n) {
+    size = Math.max(0, Math.min(2, n));
+    try { localStorage.setItem('awsajPlayer:penSize', String(size)); } catch (e) { }
+    document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
+    if (tool === 'point') setTool('pen');
+  }
+  document.querySelectorAll('.sz').forEach(b => b.onclick = () => setSize(+b.dataset.sz));
+  document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
   $('undo').onclick = () => {
     if (mode === 'sheet') { (sheetInk[lastSheetPage] || []).pop(); redrawSheetPage(lastSheetPage); store('sheet', sheetInk); }
     else { (strokes[cur] || []).pop(); redraw(); store('ink', strokes); }
@@ -502,6 +514,7 @@
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();
+    else if (e.key === '[') setSize(size - 1); else if (e.key === ']') setSize(size + 1);
   });
 
   const start = parseInt((location.hash.match(/slide=(\d+)/) || [])[1] || load('pos', 0), 10) || 0;
