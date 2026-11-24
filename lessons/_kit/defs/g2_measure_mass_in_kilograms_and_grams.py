@@ -34,7 +34,7 @@ L = dict(
     ccss="2.MD.B.6, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 3",
     prereq=[
-        dict(q=wq("Complete.", None, "1 kg = {B} g"), a="1,000", slide="1 kilogram = ___ grams"),
+        dict(q=wq("Write the grams in 1 kg.", None, "{B} g"), a="1,000", slide="1 kilogram = ___ grams"),
         calc("1,000 ÷ 10 =", "100", "Divide", "check"),
         dict(q=wq("Write the mass.", dial2(300, r=100), "{B} g"), a="300", slide="What mass does the scale show?"),
     ],

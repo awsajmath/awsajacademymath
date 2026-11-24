@@ -21,19 +21,7 @@ L = dict(
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 18",
     warm_domains=["Money", "Shapes", "Data", "Time"],
-    warm=[
-        dict(low=dict(q=f'5 nickels = {SBOX}¢', a="25¢", slide="5 nickels = ___¢"),
-             high=dict(q=f'How many dimes make 70¢? {SBOX}', a="7 dimes", slide="How many dimes make 70¢?")),
-        dict(low=dict(q=f'Which shape has 5 sides?{choices(["pentagon", "hexagon"])}', a="pentagon", slide="Which shape has 5 sides: a pentagon or a hexagon?"),
-             high=dict(q=f'2 squares and 1 triangle. How many sides in all? {SBOX}', a="11 (4 + 4 + 3)",
-                       slide="2 squares and 1 triangle. How many sides in all?")),
-        dict(low=dict(q=f'Apples: 6 votes. Bananas: 9 votes. Which fruit got more votes?{choices(["apples", "bananas"])}', a="bananas",
-                      slide="Apples: 6 votes. Bananas: 9 votes. Which fruit got more votes?"),
-             high=dict(q=f'Red: 7 votes. Blue: 4 votes. Green: 5 votes. Which color got the fewest votes?{choices(["red", "blue", "green"])}', a="blue",
-                       slide="Red: 7 votes. Blue: 4 votes. Green: 5 votes. Which color got the fewest votes?")),
-        dict(low=dict(q=f'30 minutes after 6:00 is {SBOX}', a="6:30 (half past 6)", slide="30 minutes after 6:00 is ___"),
-             high=dict(q=f'15 minutes after 4:30 is {SBOX}', a="4:45 (quarter to 5)", slide="15 minutes after 4:30 is ___")),
-    ],
+    # warm-up: L["warm4"] at the end of the file (yb24 upgrade; the old US-coin warm rows are gone)
     prereq=[
         dict(q=f'<p class="big">12 tens − 4 tens = {SBOX} tens</p>', a="8 tens", slide="12 tens − 4 tens = ___ tens"),
         dict(q=f'Count back in tens. 150, 140, 130, {SBOX}', a="120", slide="Count back in tens: 150, 140, 130, ___"),

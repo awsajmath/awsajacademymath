@@ -2149,5 +2149,17 @@
    "layout: 2 FAIL (p1 Check B num-size: digits 4.2 mm tall beside 17.0 mm boxes (ratio 0.25, want 0.5 or more); p3 We Do 3 center: picture off center: 7.8 mm left, 10.8 mm right)"
   ],
   "checked": "2026-11-24 23:05"
+ },
+ "G4_Divide_with_remainders": {
+  "hash": "18ac8d6de2935570f5d1057e28e66709a323c80b03ff32335454ac7b5ef6e290",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:06"
+ },
+ "G4_Efficient_division": {
+  "hash": "5eb0f0ddfa1e717cbd997a41e7b42cbe2c8cf4b9b42821860f45a9f56d90fb2b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-24 23:07"
  }
 }

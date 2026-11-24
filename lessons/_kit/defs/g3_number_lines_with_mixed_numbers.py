@@ -19,21 +19,7 @@ L = dict(
     ccss="3.NF.A.2",
     wrm="WRM Year 4 · Spring Block 3 · Step 4",
     warm_domains=["Data", "Add and subtract", "Times", "Time"],
-    warm=[
-        dict(low=dict(q=f'Hobby vote: drawing 11, reading 15, singing 7. How many more chose reading than singing?<p class="big">{SBOX}</p>', a="8",
-                      slide="Hobby vote: drawing 11, reading 15, singing 7. How many more chose reading than singing?"),
-             high=dict(q=f'Hobby vote: drawing 11, reading 15, singing 7. How many children voted in all?<p class="big">{SBOX}</p>', a="33",
-                       slide="Hobby vote: drawing 11, reading 15, singing 7. How many children voted in all?")),
-        dict(low=dict(q=f'<p class="big">66 + 27 = {SBOX}</p>', a="93", slide="66 + 27 = ___"),
-             high=dict(q=f'<p class="big">504 − 178 = {SBOX}</p>', a="326", slide="504 − 178 = ___")),
-        dict(low=dict(q=f'<p class="big">27 ÷ 3 = {SBOX}</p>', a="9", slide="27 ÷ 3 = ___"),
-             high=dict(q=f'A pack has 6 juice boxes. How many juice boxes are in 7 packs?<p class="big">{SBOX}</p>', a="42",
-                       slide="A pack has 6 juice boxes. How many juice boxes are in 7 packs?")),
-        dict(low=dict(q=f'The hour hand is just before 8. The minute hand points to 9. It is<p class="big">7:{SBOX}</p>', a="45",
-                      slide="The hour hand is just before 8. The minute hand points to 9. It is 7:___"),
-             high=dict(q=f'The hour hand is just before 3. The minute hand points to 11. What time is it?<p class="big">{SBOX}</p>', a="2:55",
-                       slide="The hour hand is just before 3. The minute hand points to 11. What time is it?")),
-    ],
+    # warm-up: L["warm4"] at the end of the file (yb24 upgrade; the old US-coin warm rows are gone)
     prereq=[
         dict(q=f'What number is the arrow pointing to? {wline(0, 100, 10, 5, arrow=30, w=420, fs=20)}', a="30", slide="What number is the arrow pointing to?"),
         dict(q=f'Count on in fifths. {track(["1", M(1, 1, 5), None], fs=24, ch=76, minw=84)}', a="1 2/5", slide="Count on in fifths: 1, 1 1/5, ___"),

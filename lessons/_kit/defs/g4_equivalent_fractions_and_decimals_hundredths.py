@@ -37,7 +37,7 @@ L = dict(
                ("decimal point", "it separates the ones from the tenths")],
         svg=row(HG(47), pvd(list(D3), [0, 4, 7], mode="digits"), gap=40),
         rule="Count the shaded squares: that many hundredths. Hundredths fill 2 places after the decimal point.",
-        stem="___ hundredths is ___/100, which is the decimal 0.___.",
+        stem="___ hundredths is ___ over 100, which is the decimal 0.___.",
     ),
     ido=[
         dict(prompt="What fraction is shaded? Write it as a decimal.", svg=HG(9), work=fr(f"{SFB} = {BOX}"), a="9/100 = 0.09",
@@ -81,7 +81,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 3 · Step 3 · Equivalent fractions and decimals (hundredths)"
 L["guide_url"] = "https://drive.google.com/file/d/1Ti3X5wAlSuaZYszkmb8dyIYfcV3vWg5W/view"
 L["guide"] = guide(
-    one="A hundredths fraction is the same number as a 2-place decimal: “___ hundredths is ___/100, which is the decimal 0.___.” 1 square of the hundred square = 1/100 = 0.01; 1 column = 10/100 = 0.1.",
+    one="A hundredths fraction is the same number as a 2-place decimal: “___ hundredths is ___ over 100, which is the decimal 0.___.” 1 square of the hundred square = 1/100 = 0.01; 1 column = 10/100 = 0.1.",
     dnm="7 hundredths is 0.07, not 0.7: hundredths need 2 places, with a 0 in the tenths place if there are no tenths.",
     model="The hundred square (1 whole) linked to a place value chart (ones, tenths, hundredths).",
     avoid="Dropping the 0 in the tenths place. Treating the hundred square as tenths. Saying “point seven” for 0.07 in steps: say “7 hundredths”.",
@@ -101,7 +101,7 @@ L["guide"] = guide(
     skip="Protect: shade, fraction over 100, 2-place decimal. Leave mixed numbers over 1 and the ★★★ items until single hundredths are secure.",
     exits=["3/100 = 0.03 and 0.06 = 6/100. Shows: fraction to decimal both ways.", "2 55/100 = 2.55. Shows: numbers greater than 1."],
     show="A hundred square with 7 squares shaded. “Fraction? Decimal? Is it 0.7 or 0.07? How do you know?”",
-    stems="“There are ___ hundredths shaded.” “___ hundredths is ___/100, which is 0.___.” “7 hundredths is 0.07, not 0.7.”",
+    stems="“There are ___ hundredths shaded.” “___ hundredths is ___ over 100, which is 0.___.” “7 hundredths is 0.07, not 0.7.”",
     support="Hundred squares, a place value chart (ones, tenths, hundredths), decimal place value counters.",
 )
 
@@ -184,6 +184,6 @@ done(L, ["multiply facts", "factors", "add fractions", "area"],
      dict(intro="In this lesson we will write hundredths 2 ways: as a fraction and as a decimal.",
           point="The hundred square is 1 whole. Each square is 1/100 = 0.01 and each column is 10/100 = 0.1, so the fraction and the decimal show the same shaded amount.",
           ell="Pre-teach 3 words: hundredths (point to one square), tenths (one column), decimal point (tap the dot).",
-          student="“___ hundredths is ___/100, which is the decimal 0.___.” Choral, partner, alone.",
+          student="“___ hundredths is ___ over 100, which is the decimal 0.___.” Choral, partner, alone.",
           tier2="Shade a hundred square and fill a place value chart side by side before writing the decimal.",
           watch="Students who write 0.7 for 7 hundredths. Response: “Hundredths need 2 places. Put 0 in the tenths.”"))

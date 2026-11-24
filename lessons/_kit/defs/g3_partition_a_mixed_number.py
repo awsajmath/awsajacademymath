@@ -24,18 +24,7 @@ L = dict(
     ccss="3.NF.A.1, 4.NF.B.3",
     wrm="WRM Year 4 · Spring Block 3 · Step 3",
     warm_domains=["Place value", "Add and subtract", "Time", "Money"],
-    warm=[
-        dict(low=dict(q=f'What is the value of the 9 in 194?<p class="big">{SBOX}</p>', a="90", slide="What is the value of the 9 in 194?"),
-             high=dict(q=f'What is 10 more than 795?<p class="big">{SBOX}</p>', a="805", slide="What is 10 more than 795?")),
-        dict(low=dict(q=f'<p class="big">56 + 35 = {SBOX}</p>', a="91", slide="56 + 35 = ___"),
-             high=dict(q=f'<p class="big">800 − 347 = {SBOX}</p>', a="453", slide="800 − 347 = ___")),
-        dict(low=dict(q=f'The hour hand is between 1 and 2. The minute hand points to 6. It is<p class="big">1:{SBOX}</p>', a="30",
-                      slide="The hour hand is between 1 and 2. The minute hand points to 6. It is 1:___"),
-             high=dict(q=f'The hour hand is just before 12. The minute hand points to 10. It is<p class="big">11:{SBOX}</p>', a="50",
-                       slide="The hour hand is just before 12. The minute hand points to 10. It is 11:___")),
-        dict(low=dict(q=f'4 dimes and 3 pennies.<p class="big">{SBOX} ¢</p>', a="43¢", slide="4 dimes and 3 pennies = ___ cents"),
-             high=dict(q=f'1 quarter, 4 dimes and 2 nickels.<p class="big">{SBOX} ¢</p>', a="75¢", slide="1 quarter, 4 dimes and 2 nickels = ___ cents")),
-    ],
+    # warm-up: L["warm4"] at the end of the file (yb24 upgrade; the old US-coin warm rows are gone)
     prereq=[
         dict(q=f'Complete the part-whole model. {PW("52", ["50", None], r=40)}', a="2", slide="52 = 50 + ___"),
         dict(q=f'Count on in thirds. {track([(2, 3), "1", None], fs=24, ch=76, minw=84)}', a="1 1/3", slide="Count on in thirds: 2/3, 1, ___"),

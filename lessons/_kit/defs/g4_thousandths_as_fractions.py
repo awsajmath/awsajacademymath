@@ -32,14 +32,14 @@ L = dict(
     prereq=[
         dict(q=f'10 hundredths = ? Circle.{choices(["1 tenth", "10 tenths", "1 whole"])}', a="1 tenth", slide="10 hundredths = 1 tenth, 10 tenths or 1 whole?"),
         dict(q=f'Which is greater? Circle.{choices(["3/10", "3/100"])}', a="3/10", slide="Which is greater: 3/10 or 3/100?"),
-        dict(q=f'Complete.{big(f"1/10 = {FD(100)}")}', a="10/100", slide="1/10 = ___/100"),
+        dict(q=f'Complete.{big(f"1/10 = {FD(100)}")}', a="10/100", slide="1/10 = ___ hundredths"),
     ],
     intro=dict(
         vocab=[("thousandths", "1 whole split into 1,000 equal parts"), ("partition", "split into tenths, hundredths and thousandths"),
                ("equivalent", "worth the same: 1/100 = 10/1000")],
         svg=row(K(143), PV(1, 4, 3), gap=30),
         rule="1 whole = 1,000 thousandths. 10 thousandths make 1 hundredth. 10 hundredths make 1 tenth.",
-        stem="___/1000 = ___/10 + ___/100 + ___/1000.",
+        stem="___ thousandths = ___ tenths + ___ hundredths + ___ thousandths.",
     ),
     ido=[
         dict(prompt="The grid is 1 whole. What fraction is shaded?", svg=K(6), work=big(SFB), a="6/1000",
@@ -80,7 +80,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y5 · Spring · Block 3 · Step 5 · Thousandths as fractions"
 L["guide_url"] = "https://drive.google.com/file/d/1by8IUzXZAgXulesC16mFKS93wynkYa4Z/view"
 L["guide"] = guide(
-    one="A thousandth is 1 of 1,000 equal parts of a whole, so a 3-digit numerator over 1000 partitions into tenths, hundredths and thousandths: “___/1000 = ___/10 + ___/100 + ___/1000.”",
+    one="A thousandth is 1 of 1,000 equal parts of a whole, so a 3-digit numerator over 1000 partitions into tenths, hundredths and thousandths: “___ thousandths = ___ tenths + ___ hundredths + ___ thousandths.”",
     dnm="10 thousandths = 1 hundredth, so 1/100 = 10/1000 and 9/1000 is LESS than 1/100. Stay in fraction form: decimals for thousandths come next lesson.",
     model="The thousandths grid (column = tenth, box = hundredth, thin part = thousandth), then place value counters for tenths, hundredths and thousandths.",
     avoid="Writing decimals (0.006) in this lesson. Comparing numerators with different denominators. Counting every thin part.",
@@ -100,7 +100,7 @@ L["guide"] = guide(
     skip="Protect: read, shade and partition into tenths, hundredths and thousandths. Leave the non-standard partitions (★★★) until the standard one is secure.",
     exits=["243/1000 = 2/10 + 4/100 + 3/1000. Shows: the standard partition.", "1/100 > 7/1000 because 1/100 = 10/1000. Shows: compares by equivalence."],
     show="Sam says: “9/1000 is greater than 1/100.” “Agree? Prove it with equivalent fractions.” (1/100 = 10/1000 > 9/1000.)",
-    stems="“___ parts out of 1,000 are shaded, so it is ___/1000.” “Ten thousandths equal one hundredth.” “1/100 is the same as 10/1000.”",
+    stems="“___ parts out of 1,000 are shaded, so it is ___ thousandths.” “Ten thousandths equal one hundredth.” “1/100 is the same as 10/1000.”",
     support="Thousandths grids, a hundred square, a place value chart to thousandths, place value counters.",
 )
 
@@ -110,7 +110,7 @@ for p, g in zip(L["prereq"], [
          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[DG_T(10)]),
     dict(intro="In this problem we compare tenths and hundredths.", point="3 tenths = 30 hundredths, so 3/10 is greater than 3/100.", ell="Frame: “___ is greater than ___.”",
          tier2="Shade 3 columns and 3 squares on a hundred square.", watch="Saying 3/100 (bigger denominator). Response: “Shade both. Which covers more?”", tools=[DG_T(30, 3)]),
-    dict(intro="In this problem we write an equivalent fraction.", point="1 tenth is 10 hundredths: 1/10 = 10/100.", ell="Frame: “1/10 = ___/100.”",
+    dict(intro="In this problem we write an equivalent fraction.", point="1 tenth is 10 hundredths: 1/10 = 10/100.", ell="Frame: “1/10 = ___ hundredths.”",
          tier2="Hundred square: shade 1 column.", watch="Writing 1/100. Response: “1 column has how many squares?”", tools=[DG_T(10)]),
 ]): p["g"] = g
 for p, g in zip(L["ido"], [
@@ -156,10 +156,10 @@ for p, g in zip(L["youdo"], [
          ell="Point to each column.", tier2="Real counters.", watch="Writing 352/10. Response: “The whole is 1,000 parts.”", tools=[PT("0.352")]),
     dict(intro="In this problem we partition 685/1000.", point="6 hundred thousandths = 6 tenths; 8 tens of thousandths = 8 hundredths; 5 thousandths.",
          steps=["1. 600/1000 = 6/10.", "2. 80/1000 = 8/100.", "3. 5/1000."], tell="“Each digit tells one part.”",
-         ell="Frame: “685/1000 = ___/10 + ___/100 + ___/1000.”", tier2="Place value chart.", watch="Writing 68/10. Response: “One digit in each place.”", tools=[PT("0.685")]),
+         ell="Frame: “685/1000 = ___ tenths + ___ hundredths + ___ thousandths.”", tier2="Place value chart.", watch="Writing 68/10. Response: “One digit in each place.”", tools=[PT("0.685")]),
     dict(intro="In this problem we write equivalent fractions in thousandths.", point="1/100 = 10/1000 and 3/10 = 300/1000.",
          steps=["1. 1 hundredth = 10 thousandths.", "2. 1 tenth = 100 thousandths.", "3. 3 tenths = 300 thousandths."], tell="“× 10 for each place.”",
-         ell="Frame: “1/100 = ___/1000.”", tier2="Grid: 1 box, 3 columns.", watch="Writing 30/1000. Response: “A column is 100 thousandths.”", tools=[PT("0.3")]),
+         ell="Frame: “1/100 = ___ thousandths.”", tier2="Grid: 1 box, 3 columns.", watch="Writing 30/1000. Response: “A column is 100 thousandths.”", tools=[PT("0.3")]),
     dict(intro="In this problem we find a fraction greater than 1/100.", point="1/100 = 10/1000, so only 15/1000 is greater.",
          steps=["1. 1/100 = 10/1000.", "2. Which numerator is more than 10?", "3. Circle b) 15/1000."], tell="“Change 1/100 to thousandths first.”",
          ell="Read the choices aloud.", tier2="Grid: shade 1 box.", watch="Circling 9/1000. Response: “Is 9 thousandths more than 10 thousandths?”", tools=[PT("0.015")]),
@@ -182,6 +182,6 @@ done(L, ["multiply facts", "rounding", "subtract fractions", "multiples"],
      dict(intro="In this lesson we will split 1 whole into 1,000 equal parts. Each part is 1 thousandth.",
           point="Each place is 10 times the next: 10 thousandths make 1 hundredth, 10 hundredths make 1 tenth. That is why 143/1000 = 1/10 + 4/100 + 3/1000.",
           ell="Pre-teach 3 words with the grid: thousandths (one thin part), partition (split hands), equivalent (same value).",
-          student="“___/1000 = ___/10 + ___/100 + ___/1000.” Choral, partner, alone.",
+          student="“___ thousandths = ___ tenths + ___ hundredths + ___ thousandths.” Choral, partner, alone.",
           tier2="Place value counters on a chart to thousandths, the grid beside it. Start with small numbers (6/1000, 22/1000).",
           watch="Students who think 9/1000 > 1/100. Response: “Change 1/100 to thousandths: 10/1000.”"))

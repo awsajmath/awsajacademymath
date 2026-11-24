@@ -615,6 +615,17 @@
    "ccss": "2.G.A.1"
   },
   {
+   "id": "G2_Equivalent_masses_kilograms_and_grams",
+   "grade": "G2",
+   "title": "Equivalent masses (kilograms and grams)",
+   "path": "lessons/g2-equivalent-masses-kilograms-and-grams/",
+   "sheet": "lessons/g2-equivalent-masses-kilograms-and-grams/sheet.pdf",
+   "extra": "lessons/g2-equivalent-masses-kilograms-and-grams/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 4",
+   "ccss": "2.NBT.B.7, 3.MD.A.2"
+  },
+  {
    "id": "G2_Estimate_answers",
    "grade": "G2",
    "title": "Estimate answers",

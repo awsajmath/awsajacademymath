@@ -183,3 +183,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - K page cap (decided as recommended, 24 Nov): K keeps the 4-page cap; at most 2 fact lines / number sentences per K problem; extra goes to later problems / Extra Practice. Boxes stay grade size.
 - yb02 (for Tim): G1 lesson title kept as US 'Recognize tens and ones' (site list says Recognise). Word bank 'tens' = عشرات ('asharat) expected; check (bank had 'ashara).
 - yb40 (for Tim): Ordinal numbers labelled K.CC.B.4 (readiness) (no site code): confirm. K 'groups of tens' uses '___ tens and ___ ones'.
+- K page cap result (for Tim): K sheets now hold 2 I Do, 3-4 We Do, 4-6 You Do; some K problems ask for one sentence and students say the swapped fact aloud; pictures on pages 2-3 print smaller (part-whole ~26 mm); Systematic bonds ladder boxes ~12-15 mm (under the 20 mm K size). Alternative: allow K 5 pages. G3 Two-step now has 1 I Do.
