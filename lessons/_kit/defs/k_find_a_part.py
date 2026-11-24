@@ -7,6 +7,7 @@ import svg
 from defs.k_number_bonds_to_10 import wshapes, wlines, wtowers
 from lessons import BOX, SBOX, choices, _gd
 from defs._k_addition import group, rect_big, circle_big
+from defs._yb01 import grid_counters
 from defs._k_w13 import who_has, many, pw, pwc, pw_side, pw_up, cup, think, crow, miss, TF, RED, GRN
 
 
@@ -36,7 +37,7 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> lines that are the same length.<div class="vis">{wlines(110, 190, 110)}</div>', a="the top and bottom lines", slide="Circle the 2 lines that are the same length.")),
     ],
     prereq=[
-        dict(q=f'Complete the bond.<div class="vis">{crow(2, 0, 2, r=14, gap=34)}</div><p class="big">2 + {SBOX} = 4</p>', a="2", slide="What goes with 2 to make 4?"),
+        dict(q=f'Complete the bond.<div class="vis">{grid_counters(2, 2)}</div><p class="big">2 + {SBOX} = 4</p>', a="2", slide="What goes with 2 to make 4?"),
         dict(q=f'Circle the <b>whole</b>.<div class="vis">{svg.part_whole(6, [5, 1], r=24).replace(' data-write="1"', '')}</div>{choices([6, 5, 1])}', a="6", slide="Which number is the whole: 6, 5 or 1?"),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [4, 4], r=24)}</div>', a="8", slide="The parts are 4 and 4. What is the whole?"),
     ],

@@ -23,7 +23,7 @@ L = dict(
     student_intro="In this lesson we will measure with a ruler to the nearest half inch and quarter inch.",
     warm4=[
         dict(q=f'<p class="big">63 ÷ 7 = {SBOX}</p>', a="9", slide="63 ÷ 7 = ___", strand="Division", when="fluency", calc=True),
-        dict(q=f'Find the total.{money_svg([5, 1], [50])}<p class="big">QR {SBOX}</p>', a="QR 6.50", slide="A QR 5 note, a QR 1 note and a 50 dh coin. Find the total.",
+        dict(q=f'Find the total.{money_svg([5, 1], [50], grade="Grade 3")}<p class="big">QR {SBOX}</p>', a="QR 6.50", slide="A QR 5 note, a QR 1 note and a QR 0.50 coin. Find the total.",
              strand="Money", when="last month"),
         dict(q=f'School starts at 7:30. Break is 2 hours later. Write the time of the break.<p class="big">{SBOX}</p>', a="9:30",
              slide="School starts at 7:30. Break is 2 hours later. What time is the break?", strand="Time", when="last week"),
@@ -32,10 +32,10 @@ L = dict(
     ],
     warm_domains=["Division", "Time"],
     prereq=[
-        dict(q=f'How many quarters make 1 whole?<p class="big">{SBOX}</p>', a="4", slide="How many quarters make 1 whole?"),
+        dict(q=f'Write how many quarters make 1 whole.<p class="big">{SBOX}</p>', a="4", slide="Write how many quarters make 1 whole."),
         dict(q=f'Write the fraction that is shaded.{rparts([0.25, 0.5, 0.75], w=200, h=56, shade={0, 1, 2})}<p class="big">{SBOX}</p>', a="3/4",
              slide="Write the fraction that is shaded."),
-        dict(q=f'How long is the pencil?{ruler_in(4, obj=3, u=60, quarter=False)}<p class="big">{SBOX} in</p>', a="3 inches", slide="How long is the pencil?"),
+        dict(q=f'Find the length of the pencil.{ruler_in(4, obj=3, u=60, quarter=False)}<p class="big">{SBOX} inches</p>', a="3 inches", slide="Find the length of the pencil."),
     ],
     intro=dict(
         vocab=[("inch (in)", "a unit of length"), ("half inch", "halfway between 2 inch marks"), ("quarter inch", "1 of 4 equal parts of an inch")],

@@ -69,12 +69,12 @@ L = dict(
              notes="ROUND: 412 → 400, 297 → 300. 400 + 300 = 700. ASK: 'Is 609 close to 700?' (No.) Find the mistake: Omar did not exchange: 709."),
     ],
     youdo=[
-        dict(stars=1, prompt="A car park has 135 red cars and 242 blue cars. Find how many cars there are.", svg=PW([(135, "135"), (242, "242")], "?"), work=EQ(f'{BOX} cars'), a="377 cars"),
+        dict(stars=1, prompt="A parking lot has 135 red cars and 242 blue cars. Find how many cars there are.", svg=PW([(135, "135"), (242, "242")], "?"), work=EQ(f'{BOX} cars'), a="377 cars"),
         dict(stars=1, prompt="A hall has 690 seats. 250 seats are full. Find how many are empty.", svg=PW([(250, "250"), (440, "?", G)], "690"), work=EQ(f'{BOX} empty seats'), a="440 seats"),
         dict(stars=1, prompt="Huda has 560 stickers. Noor has 340. Find how many more Huda has.", svg=CMP(560, 340, "560", "340", "Huda", "Noor"), work=EQ(f'{BOX} more'), a="220 more"),
         dict(stars=2, prompt="A plane has 304 seats. 178 people sit down. Find how many seats are empty.", svg=PW([(178, "178"), (126, "?", G)], "304"), work=EQ(f'{BOX} empty seats'), a="126 seats"),
         dict(stars=2, prompt="A show has 900 tickets. 475 are sold. Find how many are not sold.", svg=PW([(475, "475"), (425, "?", G)], "900"), work=EQ(f'{BOX} tickets'), a="425 tickets"),
-        dict(stars=2, prompt="Ali has 386 marbles. Ben has 147 more than Ali. Find how many Ben has.", svg=CMP(533, 386, "?", "386", "Ben", "Ali", "147"), work=EQ(f'{BOX} marbles'), a="533 marbles"),
+        dict(stars=2, prompt="Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.", svg=CMP(533, 386, "?", "386", "Khalid", "Ali", "147"), work=EQ(f'{BOX} marbles'), a="533 marbles"),
         dict(stars=3, prompt="A shop has 450 pens. It sells 128 on Monday and 135 on Tuesday. Find how many are left.",
              svg=PW([(128, "128"), (135, "135"), (187, "?", G)], "450"), work=EQ(f'{BOX} sold') + EQ(f'{BOX} left'), a="128 + 135 = 263. 450 − 263 = 187 pens."),
         dict(stars=3, prompt="Huda says, “703 − 348 = 455.” Round to the nearest 10 to check. Circle: does it make sense?", svg=PW([(348, "348"), (355, "?", G)], "703"),
@@ -94,7 +94,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A bar model shows the parts and the whole, so we know to add or subtract: “The whole is ___. The parts are ___ and ___.”</p>
 <div class="dnm"><b>Do not miss:</b> decide first: is the unknown a part, the whole or the difference? Know the parts: add. Know the whole and a part: subtract. Compare: subtract to find the difference.</div>
 <h4>Key model</h4><p>Part-whole bar and comparison bars (two bars lined up at the start). Column method for the calculation, rounding to check.</p>
-<h4>Avoid</h4><p>Key-word tricks (“more means add”: Ben has 147 MORE, but “how many more” is subtract). Draw the bar.</p>""",
+<h4>Avoid</h4><p>Key-word tricks (“more means add”: Khalid has 147 MORE, but “how many more” is subtract). Draw the bar.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes: 1 and 2 first, then 3 and 4. Rounding (last month), 7 × 8 (fluency), estimating (last week), a rule table (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>345 + 200 = 545.</li><li>600 − 250 = 350.</li><li>Parts 30 and 40: the whole is 70.</li></ul>
 <div class="dnm"><b>Gate:</b> if the whole from 2 parts is not secure, do part-whole bars with numbers to 20 and cubes first (EE.3.OA.7).</div>""",
@@ -109,7 +109,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Base 10 blocks and a place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the whole, find a part. Leave the two-step and checking problems (★★★) until the bar model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>425 + 238 = 663. Shows: finds the whole.</li><li>760 − 385 = 375. Shows: finds a part.</li></ul>
-<h4>Show call</h4><p>“Ben has 147 more than Ali. Tiny subtracts.” Draw the bars: who is longer? (Ben: add.)</p>""",
+<h4>Show call</h4><p>“Khalid has 147 more than Ali. Tiny subtracts.” Draw the bars: who is longer? (Khalid: add.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “I add because ___.” “It makes sense because ___.”</p><h4>Support</h4><p>Base 10 blocks, place value chart, grid paper for the column method.</p>""",
 }
@@ -168,8 +168,8 @@ for p, g in zip(L["youdo"], [
         point="★★ Subtract across a zero.", tell="“0 tens: exchange a hundred first.”", ell="Frame: “___ seats are empty.”", tier2="Base 10 blocks: exchange.", watch="Writing 274. Response: “4 − 8: exchange first.”"),
     _gd(intro="900 tickets, 475 sold.", steps=["Whole: 900. Part: 475.", "900 − 475 = 425.", "Check: 425 + 475 = 900."], tools=[BM(mode="partwhole", whole=900, parts=[475, "?"], answer=425), COL("-", 900, 475)],
         point="★★ Subtract from hundreds.", tell="“Check by adding back.”", ell="Frame: “___ tickets are not sold.”", tier2="Number line: count on from 475 to 900.", watch="Writing 535. Response: “Exchange across both zeros.”"),
-    _gd(intro="Ben has 147 more than Ali.", steps=["Ali's bar: 386.", "Ben's bar is longer by 147.", "Ben = 386 + 147 = 533."], tools=[BM(mode="compare", bars=[{"label": "Ben", "value": "?"}, {"label": "Ali", "value": 386}], diff=147, answer=533), COL("+", 386, 147)],
-        point="★★ “More than” can mean add.", tell="“Who has more? Their bar is longer.”", ell="Frame: “Ben has ___ marbles.”", tier2="Two cube towers.", watch="Subtracting (239). Response: “Ben has MORE than Ali.”"),
+    _gd(intro="Khalid has 147 more than Ali.", steps=["Ali's bar: 386.", "Khalid's bar is longer by 147.", "Khalid = 386 + 147 = 533."], tools=[BM(mode="compare", bars=[{"label": "Khalid", "value": "?"}, {"label": "Ali", "value": 386}], diff=147, answer=533), COL("+", 386, 147)],
+        point="★★ “More than” can mean add.", tell="“Who has more? Their bar is longer.”", ell="Frame: “Khalid has ___ marbles.”", tier2="Two cube towers.", watch="Subtracting (239). Response: “Khalid has MORE than Ali.”"),
     _gd(intro="450 pens, sold 128 and 135.", steps=["Step 1: 128 + 135 = 263 sold.", "Step 2: 450 − 263 = 187.", "Check: 187 + 263 = 450."], tools=[BM(mode="partwhole", whole=450, parts=[128, 135, "?"], answer=187), COL("+", 128, 135), COL("-", 450, 263)],
         point="★★★ Two steps with a bar model.", student="“187 pens are left.”", tell="“Add the sold pens first.”", ell="Frame: “First I ___. Then I ___.”", tier2="Do step 1, stop, then step 2.",
         watch="Writing 322 (one day only). Response: “Two days of sales.”", reveals="Plans a two-step solution."),

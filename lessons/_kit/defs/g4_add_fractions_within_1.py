@@ -4,18 +4,13 @@ Sources: the step's Guide D teaching guide (lesson journey, teaching points, mis
 missing numerators). One denominator is a multiple of the other; totals stay within 1 (Step 11 crosses 1).
 Pictures are our own: fraction bars of the same length that line up, and × arrows top and bottom."""
 from defs._yb17 import (BOX, SBOX, choices, _gd, finish, warm_guide, guide, learn_guide, calc, xeq, fbars, R, col,
-                        C1, C2, addbars, scale, wcompare, n_add, n_gen, tools_fb, tools_fl, stack, MC, eqa, markall, vis)
+                        C1, C2, addbars, scale, wcompare, n_add, n_gen, tools_fb, tools_fl, stack, MC, eqa, markall, vis, padd)
+
+P = padd
 
 E = lambda *it, fs=40: xeq(list(it), fs=fs)
 
 
-def P(f1, f2, bars=True, split=False, total=True, **kw):
-    """an addition problem: the bars on top (if any), the 2-line working below."""
-    d = dict(prompt=f"Find {f1[0]}/{f1[1]} + {f2[0]}/{f2[1]}.", work=vis(eqa(f1, f2)))
-    if bars:
-        d["svg"] = addbars(f1, f2, total=total, split=split, lab_total=None)
-    d.update(kw)
-    return d
 
 L = dict(
     id="G4_Add_fractions_within_1", warm_h=30, check_h=48,
@@ -47,8 +42,8 @@ L = dict(
         stem="I change ___ to ___. Then ___ + ___ = ___.",
     ),
     ido=[
-        P((1, 3), (1, 6), a="2/6 + 1/6 = 3/6"),
-        P((3, 4), (1, 12), a="9/12 + 1/12 = 10/12"),
+        P((1, 3), (1, 6), conv_line=True, a="2/6 + 1/6 = 3/6"),
+        P((3, 4), (1, 12), conv_line=True, a="9/12 + 1/12 = 10/12"),
         P((7, 20), (2, 5), bars=False, svg=scale(2, 5, 4), a="2/5 = 8/20; 7/20 + 8/20 = 15/20"),
     ],
     wedo=[
@@ -65,7 +60,7 @@ L = dict(
         P((2, 3), (1, 6), stars=1, total=False, a="4/6 + 1/6 = 5/6"),
         P((3, 8), (1, 4), stars=2, bars=False, a="3/8 + 2/8 = 5/8"),
         dict(stars=2, prompt="Find 1/6 + 1/2.", work='<p class="big">1/6 + 1/2 =</p>', calc=True, a="1/6 + 3/6 = 4/6"),
-        dict(stars=2, prompt="A jug has 1/4 liter of juice. Ali pours in 5/8 liter. Find how much juice is in the jug.",
+        dict(stars=2, prompt="A jug has 1/4 liter. Ali adds 5/8 liter. Find the total.",
              work=vis(eqa((1, 4), (5, 8))), a="2/8 + 5/8 = 7/8 liter"),
         dict(stars=3, prompt="Find the missing numerator.", svg=E((1, 3), "+", (None, 12), "=", (11, 12), fs=48),
              a="7 (1/3 = 4/12; 4/12 + 7/12 = 11/12)"),
@@ -153,8 +148,8 @@ finish(L, {
         n_add((2, 3), (1, 6)),
         n_add((3, 8), (1, 4), tell="“Which fraction changes? Only the quarters.”"),
         n_add((1, 6), (1, 2), tell="“The second fraction changes. Write your working on the grid.”"),
-        n_add((1, 4), (5, 8), intro="We find how much juice is in the jug.", tell="“Add the two amounts. Write liters.”",
-              ell="Frame: “The jug has ___ liter.” Point to “pours in”: add."),
+        n_add((1, 4), (5, 8), intro="We find the total in the jug.", tell="“Add the two amounts. Write liter.”",
+              ell="Frame: “The jug has ___ liter.” Point to “adds”: we add."),
         n_gen("We find the missing numerator.", "1/3 = 4/12. 4/12 + ___/12 = 11/12, so the missing numerator is 7 (4 + 7 = 11).",
               ["Change 1/3 to twelfths: 4/12.", "4 + ___ = 11.", "Write 7."], "Frame: “4 + ___ = 11.”",
               "Bar of 12: shade 4, then count on to 11.", "Writing 10 (11 − 1). Response: “Change 1/3 first.”",

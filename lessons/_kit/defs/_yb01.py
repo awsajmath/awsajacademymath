@@ -253,3 +253,13 @@ def beside(L, parts=("ido", "wedo", "youdo"), skip=()):
                 continue
             p["work"] = f'<div class="vis">{p.pop("svg")}</div>' + p["work"]
             p["wide"] = True
+
+
+def grid_counters(red, white, per=2, r=20, gap=50):
+    """red counters then white (empty) counters in a small block, `per` a row (a bond picture for a check box)."""
+    body = ""
+    for i in range(red + white):
+        cx, cy = 6 + r + (i % per) * gap, 6 + r + (i // per) * gap
+        body += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{RED if i < red else "white"}" stroke="#222" stroke-width="2.2"/>'
+    rows = (red + white + per - 1) // per
+    return svg._svg(12 + 2 * r + (per - 1) * gap, 12 + 2 * r + (rows - 1) * gap, body)

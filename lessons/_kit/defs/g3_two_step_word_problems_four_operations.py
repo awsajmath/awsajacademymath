@@ -6,6 +6,7 @@ notes: step 1 is taught as its own one-step problem first; our own problems in s
 Pictures: bar models drawn with svg (segments, a bracket for the whole, a bracket under the part found in step 1)."""
 from lessons import SBOX, BOX, choices, _gd, coins_svg
 from defs._cc_b3 import bar, iotable, col, lab, C1, C2, C3, C5
+from defs._w07_g3 import rparts
 
 STEP = lambda a, b: f'<p class="frame">{a}</p><p class="frame">{b}</p>'
 G = "#e6e9ee"
@@ -23,11 +24,11 @@ L = dict(
         dict(q=f'Find the rule. Write the missing output.{iotable([1, 2, 3], [4, 5, None], cw=70, ch=62, hw=80, fs=26)}', a="add 3: 6",
              slide="In 1, 2, 3. Out 4, 5, ___. Find the rule.", strand="Patterns", when="last week"),
         dict(q=f'<p class="big">6 × 7 = {SBOX}</p>', a="42", slide="6 × 7 = ___", strand="Multiplication", when="last month", calc=True),
-        dict(q=f'Find the total.{coins_svg([50, 25, 10])}<p class="big">{SBOX} dirhams</p>', a="85 dirhams",
-             slide="50 dh, 25 dh and 10 dh. Find the total.", strand="Money", when="last term"),
+        dict(q=f'Write the fraction that is shaded.{rparts([0.5], w=200, h=64, shade={0})}<p class="big">{SBOX}</p>', a="1/2",
+             slide="Write the fraction that is shaded.", strand="Fractions", when="earlier grade"),
         dict(q=f'<p class="big">58 + 36 = {SBOX}</p>', a="94", slide="58 + 36 = ___", strand="Add and subtract", when="fluency", calc=True),
     ],
-    warm_domains=["Patterns", "Money"],
+    warm_domains=["Patterns", "Fractions"],
     prereq=[
         dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
         dict(q=f'<p class="big">35 − 12 = {SBOX}</p>', a="23", slide="35 − 12 = ___"),
@@ -46,7 +47,7 @@ L = dict(
              svg=col(bar([(5, "5"), (5, "5"), (5, "5")], whole="?", w=320, h=62), bar([(11, "n"), (4, "4", G)], whole="15", w=320, h=62), gap=10),
              work=STEP(f'3 × 5 = {BOX}', f'{BOX} − 4 = {BOX}'), a="3 × 5 = 15. 15 − 4 = 11. 11 dates are left.",
              notes="SAY: 'What do we need first?' (all the dates.) Step 1: 3 bags of 5: 3 × 5 = 15. Step 2: she eats 4: 15 − 4 = 11. CHECK: '11 is less than 15. That makes sense.'"),
-        dict(prompt="24 pencils are shared equally into 4 cups. Then 3 more go in one cup. Find how many are in that cup.",
+        dict(prompt="Ali shares 24 pencils equally into 4 cups. Then Ali puts 3 more in one cup. Find the pencils in that cup.",
              svg=col(bar([(6, "?")] * 4, whole="24", w=320, h=62), bar([(6, "6"), (3, "3", C3)], whole="n", w=240, h=62), gap=10),
              work=STEP(f'24 ÷ 4 = {BOX}', f'{BOX} + 3 = {BOX}'), a="24 ÷ 4 = 6. 6 + 3 = 9. 9 pencils.",
              notes="Step 1: share 24 into 4 cups: 24 ÷ 4 = 6. Step 2: 3 more: 6 + 3 = 9. SAY: 'First I divided. Then I added. The answer is 9.'"),
@@ -60,7 +61,7 @@ L = dict(
              svg=bar([(19, "n"), (5, "5", G)], whole="4 × 6", w=320, h=62), work=STEP(f'4 × 6 = {BOX}', f'{BOX} − 5 = {BOX}'),
              a="4 × 6 = 24. 24 − 5 = 19 chairs.",
              notes="Partners: Step 1 (all the chairs) 4 × 6 = 24. Step 2 (take the empty ones) 24 − 5 = 19. Check: 19 + 5 = 24."),
-        dict(prompt="18 students go on a trip. 3 more come. They sit 3 in each car. Find how many cars they need.",
+        dict(prompt="18 students go on a trip. 3 more come. 3 students sit in each car. Find how many cars they need.",
              svg=bar([(3, "3")] * 7, whole="18 + 3", w=340, h=62), work=STEP(f'18 + 3 = {BOX}', f'{BOX} ÷ 3 = {BOX}'),
              a="18 + 3 = 21. 21 ÷ 3 = 7 cars.",
              notes="ASK: 'How many students in all?' (21.) 'How many groups of 3 in 21?' (7.) SAY: 'First I added. Then I divided.'"),
@@ -87,13 +88,13 @@ L = dict(
         dict(stars=2, prompt="A bus has 45 seats. 18 adults and 19 children get on. Find how many seats are empty.",
              svg=bar([(18, "18"), (19, "19"), (8, "n", G)], whole="45", w=340, h=62), work=STEP(f'18 + 19 = {BOX}', f'45 − {BOX} = {BOX}'),
              a="18 + 19 = 37. 45 − 37 = 8 seats."),
-        dict(stars=2, prompt="27 books are shared equally on 3 shelves. Then 2 books are added to each shelf. Find how many books are on each shelf.",
+        dict(stars=2, prompt="Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.",
              svg=col(bar([(9, "?")] * 3, whole="27", w=300, h=60), bar([(9, "9"), (2, "2", C3)], whole="n", w=220, h=60), gap=8),
              work=STEP(f'27 ÷ 3 = {BOX}', f'{BOX} + 2 = {BOX}'), a="27 ÷ 3 = 9. 9 + 2 = 11 books."),
-        dict(stars=3, prompt="Fatima has 3 packs of 6 stickers. She gets 5 more. Circle the bar model that matches. Then solve.",
+        dict(stars=3, prompt="Fatima has 3 packs of 6 stickers. She gets 5 more. 1. Circle the bar model that matches. 2. Solve.",
              svg=col(lab(bar([(6, "6"), (6, "6"), (6, "6"), (5, "5", C3)], whole="n", w=230, h=56), "A"), lab(bar([(6, "6"), (5, "5", C3)], whole="n", w=110, h=56), "B"), gap=4),
              work=choices(["A", "B"]) + f'<p class="frame">n = {BOX}</p>', a="A. 3 × 6 = 18. 18 + 5 = 23 stickers."),
-        dict(stars=3, prompt="8 bags have 5 balls each. 9 balls are lost. Yusuf says, “31 balls are left.” Circle: does it make sense? Show why.",
+        dict(stars=3, prompt="8 bags have 5 balls each. 9 balls are lost. Yusuf says, “31 balls are left.” 1. Circle: does it make sense? 2. Show why.",
              svg=bar([(31, "n"), (9, "9", G)], whole="8 × 5", w=320, h=62),
              work=choices(["makes sense", "does not make sense"]) + STEP(f'8 × 5 = {BOX}', f'{BOX} − 9 = {BOX}'), a="Makes sense. 8 × 5 = 40. 40 − 9 = 31."),
     ],

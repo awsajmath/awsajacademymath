@@ -377,14 +377,15 @@ def _mark_each(html):
     return ''.join(out)
 
 
-def eqa(a, b, fs=40, mixed_line=False, given=False):
+def eqa(a, b, fs=40, mixed_line=False, given=False, conv_line=False):
     """the working for a + b as 2 short lines: '1/3 = □/6' then '□/6 + 1/6 = □/6' (same denominators: one line).
     mixed_line=True adds a third line '= □ □/D' for a total over 1. given=True prints the changed numerator."""
     D, x, y, f, which = conv(a, b)
     lines = []
     if which is not None:
         ch = [a, b][which]
-        lines.append(xeq([(ch[-2], ch[-1]), "=", ((x if which == 0 else y), D) if given else (None, D)], fs=fs))
+        if conv_line:
+            lines.append(xeq([(ch[-2], ch[-1]), "=", ((x if which == 0 else y), D) if given else (None, D)], fs=fs))
         A = (None, D) if which == 0 else (a[-2], a[-1])
         B = (None, D) if which == 1 else (b[-2], b[-1])
     else:
@@ -412,11 +413,11 @@ def times_bars(n1, v, n2, k, unit=70, h=52, fs=26, ask=True):
     return svg._svg(round(x1 + 10), round(yb + 54), body)
 
 
-def padd(f1, f2, bars=True, split=False, total=True, prompt=None, **kw):
+def padd(f1, f2, bars=True, split=False, total=True, prompt=None, conv_line=False, **kw):
     """an addition problem dict: the bars on top (if any), the short working below (a mixed-number line when the
     total passes 1)."""
     D, x, y, f, which = conv(f1, f2)
-    d = dict(prompt=prompt or f"Find {fs_(f1)} + {fs_(f2)}.", work=vis(eqa(f1, f2, mixed_line=x + y > D)))
+    d = dict(prompt=prompt or f"Find {fs_(f1)} + {fs_(f2)}.", work=vis(eqa(f1, f2, mixed_line=x + y > D, conv_line=conv_line)))
     if bars:
         d["svg"] = addbars(f1, f2, total=total, split=split, lab_total=None)
     d.update(kw)

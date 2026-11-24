@@ -219,7 +219,7 @@ for p, g in zip(L["exit"], [
 from defs._yb01 import w4, wtrack, wtens, big, vis, beside
 from defs._k_w11 import tower as _tw
 L["warm4"], L["warm"] = w4([
-    dict(q=f'Count the cubes.{vis(_tw(8, 0, s=40))}{big("{B}")}', a="8", slide="Count the cubes.", strand="Counting", when="fluency"),
+    dict(q=f'Count the cubes.{vis(wtowers(8, s=24))}{big("{B}")}', a="8", slide="Count the cubes.", strand="Counting", when="fluency"),
     dict(q=f'Circle the <b>longer</b> line.{vis(wlines(130, 220))}', a="the bottom line", slide="Circle the longer line.", strand="Length", when="last term"),
     wtrack("Count backwards.", [18, 17, 16, None], 15),
     wtens(5),

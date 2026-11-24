@@ -265,9 +265,9 @@ def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True):
     """an open number line from `start`, one arc per jump: jumps = [(size, label)], label None = a write-in box above the arc.
     The end points are labeled (None = blank box under the point when write=True)."""
     tot = sum(j for j, _ in jumps)
-    x0, x1, y = 30, W - 30, 120
+    x0, x1, y = 44, W - 44, 120
     span = x1 - x0
-    ws = [max(j / tot * span, 90) for j, _ in jumps]       # every jump at least 90 wide so the labels never touch
+    ws = [max(j / tot * span, 112) for j, _ in jumps]       # every jump at least 90 wide so the labels never touch
     ws = [w * span / sum(ws) for w in ws]
     pos = {start: x0}
     acc, vv = x0, start
@@ -296,7 +296,7 @@ def jumpline(start, jumps, W=560, fs=24, write=False, show_ends=True):
         if i == 0 or (show_ends and not write) or (i < len(pts) - 1 and not write):
             b += T(x, y + 44, f"{p:,}", fs)
         elif write:
-            b += f'<rect x="{x - 40:.1f}" y="{y + 18}" width="80" height="42" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
+            b += f'<rect x="{x - 36:.1f}" y="{y + 18}" width="72" height="42" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>'
     s = svg._svg(W, y + 66, b)
     return WR(s) if write or any(l is None for _, l in jumps) else s
 
@@ -380,3 +380,29 @@ def colwork(top, mult, ans=None, carry=None, op="×", sq=48, fs=34):
         cx = 4 + (ncol - 1 - k) * sq + sq / 2
         b += T(cx, 4 + 3 * sq + sq * 0.62, d, round(fs * 0.6), "700", ORANGE)
     return svg._svg(W, H, b)
+
+
+def b10_groups(tens, ones, times, s=11, per_row=4):
+    """the number in base 10 (tens rods, ones cubes) drawn `times` times, each group in its own box, side by side."""
+    rod_w, gap = s, 5
+    cube_cols = (ones + 4) // 5
+    gw = 16 + tens * (rod_w + gap) + (10 if ones else 0) + cube_cols * (s + 3) + 6
+    gh = 16 + 10 * s
+    b = ""
+    for k in range(times):
+        ox = 4 + (k % per_row) * (gw + 18)
+        oy = 4 + (k // per_row) * (gh + 18)
+        b += f'<rect x="{ox}" y="{oy}" width="{gw}" height="{gh}" rx="10" fill="#f4f8fd" stroke="#555" stroke-width="2"/>'
+        x = ox + 10
+        for _ in range(tens):
+            b += f'<rect x="{x}" y="{oy + 8}" width="{rod_w}" height="{10 * s}" fill="#f2c300" stroke="{INK}" stroke-width="1.4"/>'
+            for j in range(1, 10):
+                b += f'<line x1="{x}" y1="{oy + 8 + j * s}" x2="{x + rod_w}" y2="{oy + 8 + j * s}" stroke="{INK}" stroke-width="0.8"/>'
+            x += rod_w + gap
+        x += 8
+        for i in range(ones):
+            cx, cy = x + (i // 5) * (s + 3), oy + 8 + 10 * s - (i % 5 + 1) * (s + 3) + 3
+            b += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="{INK}" stroke-width="1.2"/>'
+    cols = min(times, per_row)
+    rows = (times + per_row - 1) // per_row
+    return svg._svg(8 + cols * gw + (cols - 1) * 18, 8 + rows * gh + (rows - 1) * 18, b)

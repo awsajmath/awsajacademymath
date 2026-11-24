@@ -19,7 +19,7 @@ L = dict(
     warm_domains=["Add", "Place value", "Place value", "Money"],
     warm=[],
     prereq=[
-        dict(q='Write the addition as a multiplication.' + eq("3 + 3 + 3 + 3 = {S} × {S}"), a="4 × 3", slide="3 + 3 + 3 + 3 = ___ × ___"),
+        dict(q='Write 3 + 3 + 3 + 3 with ×.' + eq("{S} × {S}"), a="4 × 3", slide="Write 3 + 3 + 3 + 3 with ×: ___ × ___"),
         dict(q=f'What does × mean?{picks("groups of", "take away")}', a="groups of", slide="What does × mean: groups of or take away?"),
         dict(q=f'How many groups? How many in each group?<div class="vis">{plates(3, 4, r=9)}</div>' + eq("{S} groups of {S}"),
              a="3 groups of 4", slide="How many groups? How many in each group?"),
@@ -66,9 +66,8 @@ L = dict(
         dict(wide=True, prompt="The answer is 12. Write a multiplication.", work=eq("{B} × {B} = 12"), a="2 × 6, 6 × 2, 3 × 4, 4 × 3, 1 × 12 or 12 × 1"),
     ],
 )
-for _k in ("ido", "wedo", "youdo"):
-    for _p in L[_k]:
-        _p["wide"] = True
+for _k, _i in (("ido", 1), ("wedo", 2), ("wedo", 3), ("youdo", 1), ("youdo", 3)):
+    L[_k][_i]["wide"] = True
 
 L["student_intro"] = "In this lesson we will write multiplication sentences and find the total."
 

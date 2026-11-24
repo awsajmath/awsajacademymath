@@ -10,6 +10,9 @@ PV_COL = {"h": "#3f9b3a", "t": "#f2b705", "o": "#e04a3a"}
 PV_HEAD = {"h": "#d6ecd0", "t": "#fdeebd", "o": "#f8cfca"}
 
 
+SP = "&nbsp;" * 6
+
+
 def _w(s):
     """mark a picture students write into (the sheet gives it more room)."""
     return s if 'data-write' in s[:160] else s.replace('<svg ', '<svg data-write="1" ', 1)
@@ -17,7 +20,7 @@ def _w(s):
 
 def eq(text):
     """one big frame line: {B} = answer box, {S} = small box."""
-    return f'<p class="frame">{text.replace("{B}", BOX).replace("{S}", SBOX)}</p>'
+    return f'<p class="frame">{text.replace("{B}", BOX).replace("{S}", SBOX).replace("{SP}", SP)}</p>'
 
 
 def eqs(*texts):

@@ -65,9 +65,9 @@ L = dict(
         dict(stars=2, prompt="Find the rule. Write the missing output.", svg=IO([2, 3, 4, 5], [10, 15, 20, None]), a="multiply by 5. 25"),
         dict(stars=2, prompt="Find the rule. Write the missing output.", svg=IO([6, 8, 10, 12], [3, 4, 5, None]), a="divide by 2. 6"),
         dict(stars=2, prompt="The rule is add 6. Write the missing inputs.", svg=IO([4, None, 9, None], [10, 13, 15, 20], rule="add 6"), a="7, 14"),
-        dict(stars=3, prompt="Amal says, “The rule is add 6.” Circle Yes or No. Write the rule.", svg=IO([2, 4, 5], [8, 16, 20], rule=""),
-             work=choices(["Yes", "No"]), a="No (4 + 6 = 10, not 16). The rule is multiply by 4."),
-        dict(stars=3, prompt="1 notebook costs QR 3. Write the missing costs.", svg=IO([1, 2, 4, 5], ["QR 3", "QR 6", None, None], heads=("Books", "Cost"), cw=96, hw=110, fs=28, rule=""),
+        dict(stars=3, prompt="Amal says, “The rule is add 6.” 1. Circle Yes or No. 2. Complete.", svg=IO([2, 4, 5], [8, 16, 20], rule=""),
+             work=choices(["Yes", "No"]) + f'<p class="frame">4 + 6 = {BOX}, not 16.</p>', a="No. 4 + 6 = 10, not 16. The rule is multiply by 4."),
+        dict(stars=3, prompt="1 book costs QR 3. Write the missing costs.", svg=IO([1, 2, 4, 5], ["QR 3", "QR 6", None, None], heads=("Books", "Cost"), cw=96, hw=110, fs=28, rule=""),
              a="QR 12, QR 15. The rule is multiply by 3."),
     ],
     exit=[

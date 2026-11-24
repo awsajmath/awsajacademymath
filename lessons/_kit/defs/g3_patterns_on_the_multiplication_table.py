@@ -7,6 +7,7 @@ shaded, ringed or left blank."""
 from lessons import SBOX, BOX, choices, _gd, coins_svg
 from defs._cc_b3 import mchart, C1, C2, C3, C5
 from defs._g2_mult import groups
+from defs._w07_g3 import rparts
 
 R10 = range(1, 11)
 col_shade = lambda c, rows=R10, f=C5: {(r, c): f for r in rows}
@@ -26,13 +27,13 @@ L = dict(
         dict(q=f'<p class="big">7 × 0 = {SBOX}</p>', a="0", slide="7 × 0 = ___", strand="Multiplication", when="last week", calc=True),
         dict(q=f'Count the dots. 3 groups of 6.{groups(3, 6)}<p class="big">{SBOX}</p>', a="18", slide="3 groups of 6. How many dots?",
              strand="Multiplication", when="last month"),
-        dict(q=f'Find the total.{coins_svg([25, 25, 10, 5])}<p class="big">{SBOX} dirhams</p>', a="65 dirhams",
-             slide="25 dh, 25 dh, 10 dh and 5 dh. Find the total.", strand="Money", when="last term"),
+        dict(q=f'Write the fraction that is shaded.{rparts([0.25, 0.5, 0.75], w=220, h=64, shade={0})}<p class="big">{SBOX}</p>', a="1/4",
+             slide="Write the fraction that is shaded.", strand="Fractions", when="earlier grade"),
         dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___", strand="Add and subtract", when="fluency", calc=True),
     ],
-    warm_domains=["Multiplication", "Money"],
+    warm_domains=["Multiplication", "Fractions"],
     prereq=[
-        dict(q=f'What is 4 more than 12?<p class="big">{SBOX}</p>', a="16", slide="What is 4 more than 12?"),
+        dict(q=f'Find 4 more than 12.<p class="big">{SBOX}</p>', a="16", slide="Find 4 more than 12."),
         dict(q=f'Circle even or odd.<p class="big">14</p>{choices(["even", "odd"])}', a="even", slide="Is 14 even or odd?"),
         dict(q=f'<p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 × 5 = ___"),
     ],
@@ -60,10 +61,10 @@ L = dict(
         dict(prompt="Write the missing numbers in the 3 column.", svg=mchart(rows=range(5, 9), cols=range(1, 7), cell=44, blanks={(6, 3), (7, 3), (8, 3)}, shade=col_shade(3, range(5, 9), "#fff6c9")),
              a="18, 21, 24",
              notes="Partners count on in 3s from 15: 18, 21, 24. Check: 3 × 8 = 24. SAY: 'Down the 3 column, the numbers go up by 3.'"),
-        dict(prompt="Circle: is 6 × 7 even or odd?", svg=None, work=f'<p class="big">6 × 7</p>' + EO(f'6 is {BOX}, so the product is'),
+        dict(prompt="Circle even or odd.", svg=None, work=f'<p class="big">6 × 7</p>' + EO(f'6 is {BOX}, so the product is'),
              a="even (6 is even, so 6 × 7 = 42 is even)",
              notes="ASK: 'Is 6 even or odd?' (even.) SAY: 'One factor is even, so the product is even.' Check: 6 × 7 = 42, it ends in 2."),
-        dict(prompt="Ring every 12 on the chart.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44),
+        dict(prompt="Circle every 12 on the chart.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44),
              work=f'<p class="frame">I found {BOX} twelves.</p>', a="3: 6 × 2, 4 × 3, 3 × 4",
              notes="Partners hunt for 12. ASK: 'Where is 3 × 4? Where is 4 × 3?' SAY: '3 × 4 = 4 × 3. Turned-around facts have the same product.'"),
         dict(prompt="Tiny says, “The 10 column is double the 5 column.” Circle Yes or No.", svg=mchart(rows=range(1, 5), cols=range(1, 11), cell=44, shade={**col_shade(5, range(1, 5), C1), **col_shade(10, range(1, 5), C3)}),
@@ -77,11 +78,11 @@ L = dict(
         dict(stars=1, prompt="Circle even or odd.", work=EO("3 × 5 is") + EO("4 × 7 is") + EO("2 × 9 is"), a="odd, even, even"),
         dict(stars=2, prompt="Write the missing numbers in the 9 column.", svg=mchart(rows=range(4, 8), cols=range(6, 11), cell=44, blanks={(5, 9), (6, 9), (7, 9)}, shade=col_shade(9, range(4, 8), "#fff6c9")),
              work=f'<p class="frame">The tens digit goes up by 1. The ones digit goes {BOX} by 1.</p>', a="45, 54, 63. down"),
-        dict(stars=2, prompt="Ring every 24 on the chart.", svg=mchart(rows=range(3, 7), cols=range(1, 9), cell=44),
+        dict(stars=2, prompt="Circle every 24 on the chart.", svg=mchart(rows=range(3, 7), cols=range(1, 9), cell=44),
              work=f'<p class="frame">I found {BOX} twenty-fours.</p>', a="3: 8 × 3, 6 × 4, 4 × 6"),
-        dict(stars=2, prompt="Circle: is 7 × 9 even or odd?", work=f'<p class="big">7 × 9</p><p class="frame">7 is {BOX}. 9 is {BOX}.</p>' + EO("So the product is"),
+        dict(stars=2, prompt="Circle even or odd.", work=f'<p class="big">7 × 9</p><p class="frame">7 is {BOX}. 9 is {BOX}.</p>' + EO("So the product is"),
              a="odd, odd: so the product is odd (63)"),
-        dict(stars=3, prompt="Amira says, “The 6 column is double the 3 column.” Circle Yes or No. Write 1 example.",
+        dict(stars=3, prompt="Amira says, “The 6 column is double the 3 column.” 1. Circle Yes or No. 2. Write 1 example.",
              svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44, shade={**col_shade(3, range(1, 5), C1), **col_shade(6, range(1, 5), C3)}),
              work=choices(["Yes", "No"]) + f'<p class="frame">3 × {BOX} = {BOX}. 6 × {BOX} = {BOX}.</p>', a="Yes. e.g. 3 × 4 = 12, 6 × 4 = 24: double."),
         dict(stars=3, prompt="A product in the 5 column is even. Write the digit it ends in.", svg=mchart(rows=range(1, 5), cols=range(1, 9), cell=44, shade=col_shade(5, range(1, 5))),
@@ -89,7 +90,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Write the missing numbers in the 4 column.", svg=mchart(rows=range(2, 6), cols=range(2, 7), cell=44, blanks={(4, 4), (5, 4)}), work="", a="16, 20"),
-        dict(prompt="Circle: is 5 × 8 even or odd?", work=f'<p class="big">5 × 8</p>' + choices(["even", "odd"]), a="even (8 is even; 40)"),
+        dict(prompt="Circle even or odd.", work=f'<p class="big">5 × 8</p>' + choices(["even", "odd"]), a="even (8 is even; 40)"),
     ],
 )
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
@@ -172,7 +173,7 @@ for p, g in zip(L["wedo"], [
         point="One even factor makes an even product.", student="“6 is even, so the product is even.”",
         ell="Frame: “___ is even, so the product is ___.”", tier2="Forced choice first: “even or odd?”",
         watch="Choosing odd because 7 is odd. Response: “Is one factor even?”"),
-    _gd(intro="We find every 12 on the chart.", steps=["Look down each column for 12.", "Ring it.", "Say the fact: 6 × 2, 4 × 3, 3 × 4.", "See: 4 × 3 and 3 × 4 are turned around."],
+    _gd(intro="We find every 12 on the chart.", steps=["Look down each column for 12.", "Circle it.", "Say the fact: 6 × 2, 4 × 3, 3 × 4.", "See: 4 × 3 and 3 × 4 are turned around."],
         tools=[MC(hit=[4, 3]), {"k": "array", "rows": 4, "cols": 3, "showTotal": True}],
         point="Turned-around facts give the same product (3 × 4 = 4 × 3).", student="“3 × 4 and 4 × 3 are both 12.”",
         ell="Frame: “I found 12 at ___ × ___.”", tier2="Cover the chart with a ruler; slide down one column at a time.",
@@ -199,7 +200,7 @@ for p, g in zip(L["youdo"], [
         tools=[MC(col=9), {"k": "hundred", "multiples": 9}], point="★★ The 9 column: tens up 1, ones down 1.",
         tell="“Add 10, then take away 1.”", ell="Frame: “The ones digit goes ___ by 1.”",
         tier2="Use fingers for the 9s (fold down one finger).", watch="Writing 46 (added 10). Response: “Add 9: 10 then back 1.”"),
-    _gd(intro="We find every 24 on the chart.", steps=["Look down each column for 24.", "Ring each one.", "Say the facts: 8 × 3, 6 × 4, 4 × 6."],
+    _gd(intro="We find every 24 on the chart.", steps=["Look down each column for 24.", "Circle each one.", "Say the facts: 8 × 3, 6 × 4, 4 × 6."],
         tools=[MC(hit=[3, 8], upTo=10), {"k": "array", "rows": 6, "cols": 4, "showTotal": True}], point="★★ Turned-around facts come in pairs.",
         tell="“Find one 24, then look for its turned-around fact.”", ell="Frame: “I found 24 at ___ × ___.”",
         tier2="Slide a ruler down one column at a time.", watch="Missing 4 × 6. Response: “6 × 4 has a turned-around partner.”"),

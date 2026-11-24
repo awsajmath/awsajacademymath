@@ -30,7 +30,7 @@ L = dict(
     warm_domains=["Add and subtract", "Perimeter"],
     prereq=[
         dict(q=f'Count in 100s.<p class="big">100, 200, {SBOX}</p>', a="300", slide="Count in 100s: 100, 200, ___"),
-        dict(q=f'What is 50 more than 100?<p class="big">{SBOX}</p>', a="150", slide="What is 50 more than 100?"),
+        dict(q=f'Find 50 more than 100.<p class="big">{SBOX}</p>', a="150", slide="Find 50 more than 100."),
         dict(q=f'Circle the heavier one.{row(lab(icon("apple", 70), "A"), lab(icon("melon", 70), "B"), gap=20)}{choices(["A", "B"])}', a="B (the melon)",
              slide="Which is heavier: A, the apple, or B, the melon?"),
     ],
@@ -72,7 +72,7 @@ L = dict(
              work=FR(f'{BOX} mL'), a="900 − 350 = 550 mL"),
         dict(stars=3, prompt="4 bags of flour are 2 kg each. Find the total mass.", svg=row(*[lab(icon("bag", 64), "2 kg") for _ in range(4)], gap=12),
              work=FR(f'{BOX} × {BOX} = {BOX} kg'), a="4 × 2 = 8 kg"),
-        dict(stars=3, prompt="20 L of water is shared equally into 4 buckets. Find how much is in each bucket.", svg=row(*[icon("bucket", 64) for _ in range(4)], gap=12),
+        dict(stars=3, prompt="Share 20 L of water equally into 4 buckets. Find the water in each bucket.", svg=row(*[icon("bucket", 64) for _ in range(4)], gap=12),
              work=FR(f'{BOX} ÷ {BOX} = {BOX} L'), a="20 ÷ 4 = 5 L"),
     ],
     exit=[

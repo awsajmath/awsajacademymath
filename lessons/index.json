@@ -262,7 +262,7 @@
    "path": "lessons/g1-multiplication-sentences/",
    "sheet": "lessons/g1-multiplication-sentences/sheet.pdf",
    "extra": "lessons/g1-multiplication-sentences/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 5",
    "ccss": "3.OA.A.1"
   },
@@ -1092,13 +1092,24 @@
    "ccss": "4.NF.B.3"
   },
   {
+   "id": "G4_Add_fractions_with_total_greater_than_1",
+   "grade": "G4",
+   "title": "Add fractions with total greater than 1",
+   "path": "lessons/g4-add-fractions-with-total-greater-than-1/",
+   "sheet": "lessons/g4-add-fractions-with-total-greater-than-1/sheet.pdf",
+   "extra": "lessons/g4-add-fractions-with-total-greater-than-1/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Autumn Block 4 · Step 11",
+   "ccss": "4.NF.B.3"
+  },
+  {
    "id": "G4_Add_fractions_within_1",
    "grade": "G4",
    "title": "Add fractions within 1",
    "path": "lessons/g4-add-fractions-within-1/",
    "sheet": "lessons/g4-add-fractions-within-1/sheet.pdf",
-   "extra": "lessons/g4-add-fractions-within-1/extra.pdf",
-   "slides": 20,
+   "extra": null,
+   "slides": 16,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 10",
    "ccss": "4.NF.B.3"
   },
