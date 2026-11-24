@@ -1,4 +1,4 @@
-"""G3 · Two-step word problems with the four operations. Custom CCSS lesson #52 · 3.OA.D.8.
+"""G3 · Two-step word problems with the four operations. Custom CCSS lesson #25 · 3.OA.D.8.
 No White Rose step exists. Sources: the CCSS standard 3.OA.D.8 (solve two-step word problems using the four operations;
 represent them with equations with a letter for the unknown; assess whether answers are reasonable); its Essential
 Element EE.3.OA.7 (solve one-step real-world problems within 20, using addition or subtraction) for the SPED access
@@ -17,7 +17,7 @@ L = dict(
     title="Two-step word problems with the four operations",
     ican="I can solve a two-step word problem and check that my answer makes sense.",
     ccss="3.OA.D.8",
-    wrm="Custom CCSS lesson · #52",
+    wrm="Custom CCSS lesson · #25",
     student_intro="In this lesson we will solve word problems in two steps, with a bar model, and check the answer makes sense.",
     warm4=[
         dict(q=f'Find the rule. Write the missing output.{iotable([1, 2, 3], [4, 5, None], cw=70, ch=62, hw=80, fs=26)}', a="add 3: 6",

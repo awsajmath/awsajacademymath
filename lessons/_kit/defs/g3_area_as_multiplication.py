@@ -1,4 +1,4 @@
-"""G3 · Area as multiplication. Custom CCSS lesson #54 · 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B.
+"""G3 · Area as multiplication. Custom CCSS lesson #28 · 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B.
 No White Rose step exists. Sources: the CCSS standard 3.MD.C.7 (relate area to the operations of multiplication and
 addition) with 3.MD.C.7.A (tile a rectangle and show the area is the same as multiplying the side lengths) and
 3.MD.C.7.B (multiply side lengths to find areas of rectangles in real-world problems); the site lists no Essential
@@ -21,7 +21,7 @@ L = dict(
     title="Area as multiplication",
     ican="I can multiply the side lengths of a rectangle to find its area.",
     ccss="3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B",
-    wrm="Custom CCSS lesson · #54",
+    wrm="Custom CCSS lesson · #28",
     student_intro="In this lesson we will find the area of a rectangle by multiplying: rows × squares in each row.",
     warm4=[
         dict(q=f'<p class="big">48 ÷ 4 = {SBOX}</p>', a="12", slide="48 ÷ 4 = ___", strand="Division", when="last week", calc=True),

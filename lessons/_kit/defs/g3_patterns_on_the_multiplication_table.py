@@ -1,4 +1,4 @@
-"""G3 · Patterns on the multiplication table. Custom CCSS lesson #50 · 3.OA.D.9 (with 3.OA.C.7).
+"""G3 · Patterns on the multiplication table. Custom CCSS lesson #23 · 3.OA.D.9 (with 3.OA.C.7).
 No White Rose step exists. Sources: the CCSS standard 3.OA.D.9 (identify arithmetic patterns, including patterns in the
 multiplication table, and explain them using properties of operations) and 3.OA.C.7 (fluently multiply within 100);
 their Essential Elements EE.3.OA.8 (identify arithmetic patterns) and EE.3.OA.6 for the SPED access notes; our own
@@ -20,7 +20,7 @@ L = dict(
     title="Patterns on the multiplication table",
     ican="I can find and explain patterns on the multiplication chart.",
     ccss="3.OA.D.9, 3.OA.C.7",
-    wrm="Custom CCSS lesson · #50",
+    wrm="Custom CCSS lesson · #23",
     student_intro="In this lesson we will find patterns on the multiplication chart and explain them.",
     warm4=[
         dict(q=f'<p class="big">7 × 0 = {SBOX}</p>', a="0", slide="7 × 0 = ___", strand="Multiplication", when="last week", calc=True),

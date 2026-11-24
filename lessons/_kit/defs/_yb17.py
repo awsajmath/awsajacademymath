@@ -410,3 +410,14 @@ def times_bars(n1, v, n2, k, unit=70, h=52, fs=26, ask=True):
     if ask:
         body += T((lw + x1) / 2, yb + 44, "?", 30, "700", BLUE)
     return svg._svg(round(x1 + 10), round(yb + 54), body)
+
+
+def padd(f1, f2, bars=True, split=False, total=True, prompt=None, **kw):
+    """an addition problem dict: the bars on top (if any), the short working below (a mixed-number line when the
+    total passes 1)."""
+    D, x, y, f, which = conv(f1, f2)
+    d = dict(prompt=prompt or f"Find {fs_(f1)} + {fs_(f2)}.", work=vis(eqa(f1, f2, mixed_line=x + y > D)))
+    if bars:
+        d["svg"] = addbars(f1, f2, total=total, split=split, lab_total=None)
+    d.update(kw)
+    return d

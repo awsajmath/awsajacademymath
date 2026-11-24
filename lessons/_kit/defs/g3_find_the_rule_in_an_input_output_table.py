@@ -1,4 +1,4 @@
-"""G3 · Find the rule in an input-output table. Custom CCSS lesson #51 · 3.OA.D.9.
+"""G3 · Find the rule in an input-output table. Custom CCSS lesson #24 · 3.OA.D.9.
 No White Rose step exists. Sources: the CCSS standard 3.OA.D.9 (identify arithmetic patterns and explain them using
 properties of operations); its Essential Element EE.3.OA.8 (identify arithmetic patterns) for the SPED access notes;
 our own problems. Pictures: In / Out tables drawn with svg (pale yellow cells to fill), a rule box to write in."""
@@ -16,7 +16,7 @@ L = dict(
     title="Find the rule in an input-output table",
     ican="I can find the rule in an input-output table and use it.",
     ccss="3.OA.D.9",
-    wrm="Custom CCSS lesson · #51",
+    wrm="Custom CCSS lesson · #24",
     student_intro="In this lesson we will find the rule in an In and Out table and use it to find missing numbers.",
     warm4=[
         dict(q=f'<p class="big">12 × 2 = {SBOX}</p>', a="24", slide="12 × 2 = ___", strand="Multiplication", when="last week", calc=True),

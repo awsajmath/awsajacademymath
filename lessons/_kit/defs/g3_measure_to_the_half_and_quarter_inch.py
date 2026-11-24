@@ -1,4 +1,4 @@
-"""G3 · Measure to the half and quarter inch. Custom CCSS lesson #57 · 3.MD.B.4.
+"""G3 · Measure to the half and quarter inch. Custom CCSS lesson #31 · 3.MD.B.4.
 No White Rose step exists. Sources: the CCSS standard 3.MD.B.4 (generate measurement data by measuring lengths using
 rulers marked with halves and fourths of an inch); its Essential Element EE.3.MD.4 (measure the length of objects using
 standard tools including rulers, yardsticks, and meter sticks) for the SPED access notes; our own problems.
@@ -19,7 +19,7 @@ L = dict(
     title="Measure to the half and quarter inch",
     ican="I can measure lengths to the nearest half inch and quarter inch.",
     ccss="3.MD.B.4",
-    wrm="Custom CCSS lesson · #57",
+    wrm="Custom CCSS lesson · #31",
     student_intro="In this lesson we will measure with a ruler to the nearest half inch and quarter inch.",
     warm4=[
         dict(q=f'<p class="big">63 ÷ 7 = {SBOX}</p>', a="9", slide="63 ÷ 7 = ___", strand="Division", when="fluency", calc=True),

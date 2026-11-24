@@ -1,4 +1,4 @@
-"""G3 · Solve addition and subtraction word problems within 1,000 using bar models. Custom CCSS lesson #53 ·
+"""G3 · Solve addition and subtraction word problems within 1,000 using bar models. Custom CCSS lesson #27 ·
 3.NBT.A.2, 3.OA.D.8. No White Rose step exists. Sources: the CCSS standards 3.NBT.A.2 (fluently add and subtract within
 1000) and 3.OA.D.8 (solve two-step word problems; assess the reasonableness of answers using estimation strategies
 including rounding); their Essential Elements EE.3.NBT.2 (place value to tens) and EE.3.OA.7 (one-step real-world
@@ -20,7 +20,7 @@ L = dict(
     title="Solve addition and subtraction word problems within 1,000 using bar models",
     ican="I can draw a bar model to solve add and subtract word problems within 1,000.",
     ccss="3.NBT.A.2, 3.OA.D.8",
-    wrm="Custom CCSS lesson · #53",
+    wrm="Custom CCSS lesson · #27",
     student_intro="In this lesson we will use bar models to solve add and subtract word problems with numbers to 1,000.",
     warm4=[
         dict(q=f'Round 74 to the nearest 10.{svg.number_line(70, 80, 1, 10, unit=34)}<p class="big">{SBOX}</p>', a="70", slide="Round 74 to the nearest 10.",

@@ -1,4 +1,4 @@
-"""G3 · Measure and estimate mass and liquid volume (g, kg, ml, l). Custom CCSS lesson #56 · 3.MD.A.2.
+"""G3 · Measure and estimate mass and liquid volume (g, kg, ml, l). Custom CCSS lesson #30 · 3.MD.A.2.
 No White Rose step exists. Sources: the CCSS standard 3.MD.A.2 (measure and estimate liquid volumes and masses of
 objects using grams, kilograms and liters; solve one-step word problems about masses or volumes given in the same
 units); its Essential Element EE.3.MD.2 (identify the appropriate measurement tool to solve one-step word problems
@@ -17,7 +17,7 @@ L = dict(
     title="Measure and estimate mass and liquid volume (g, kg, ml, l)",
     ican="I can read scales and jugs, and estimate mass in g or kg and liquid volume in mL or L.",
     ccss="3.MD.A.2",
-    wrm="Custom CCSS lesson · #56",
+    wrm="Custom CCSS lesson · #30",
     student_intro="In this lesson we will read scales and jugs, and choose g or kg, mL or L.",
     warm4=[
         dict(q=f'<p class="big">36 + 45 = {SBOX}</p>', a="81", slide="36 + 45 = ___", strand="Add and subtract", when="fluency", calc=True),

@@ -1,4 +1,4 @@
-"""G3 · Distributive and additive area. Custom CCSS lesson #55 · 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D.
+"""G3 · Distributive and additive area. Custom CCSS lesson #29 · 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D.
 No White Rose step exists. Sources: the CCSS standard 3.MD.C.7 (relate area to the operations of multiplication and
 addition) with 3.MD.C.7.C (use tiling to show that the area of a rectangle a by b + c is the sum of a × b and a × c) and
 3.MD.C.7.D (find areas of rectilinear figures by splitting them into non-overlapping rectangles and adding the areas);
@@ -20,7 +20,7 @@ L = dict(
     title="Distributive and additive area",
     ican="I can split a shape into rectangles, find each area and add them.",
     ccss="3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D",
-    wrm="Custom CCSS lesson · #55",
+    wrm="Custom CCSS lesson · #29",
     student_intro="In this lesson we will split shapes into 2 rectangles, find each area and add the areas.",
     warm4=[
         dict(q=f'<p class="big">23 × 3 = {SBOX}</p>', a="69", slide="23 × 3 = ___", strand="Multiplication", when="last week", calc=True),

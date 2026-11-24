@@ -1970,7 +1970,8 @@
    "title": "Fact families - addition facts",
    "path": "lessons/k-fact-families-addition-facts/",
    "sheet": "lessons/k-fact-families-addition-facts/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-fact-families-addition-facts/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
   },
@@ -1990,7 +1991,8 @@
    "title": "Find a part",
    "path": "lessons/k-find-a-part/",
    "sheet": "lessons/k-find-a-part/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/k-find-a-part/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
    "ccss": "K.OA.A.3"
   },
@@ -2020,7 +2022,8 @@
    "title": "Number bonds within 10",
    "path": "lessons/k-number-bonds-within-10/",
    "sheet": "lessons/k-number-bonds-within-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-number-bonds-within-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 5",
    "ccss": "K.OA.A.3"
   },
@@ -2072,7 +2075,8 @@
    "title": "Systematic number bonds within 10",
    "path": "lessons/k-systematic-number-bonds-within-10/",
    "sheet": "lessons/k-systematic-number-bonds-within-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/k-systematic-number-bonds-within-10/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
   },
