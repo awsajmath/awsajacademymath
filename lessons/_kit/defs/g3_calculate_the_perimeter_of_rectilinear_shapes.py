@@ -29,7 +29,7 @@ WARM4 = [
     Wm(wq("Write the time.", clock(10, 22, r=96), "{B}"), "10:22", "The clock shows 10:22.", "Time to the minute", "last month"),
     dict(q='<p class="big">2,468 + 1,357</p>', a="3,825", slide="2,468 + 1,357 = ___ (column method)", strand="Add 4-digit numbers",
          when="last term", calc=True),
-    Wm(wq("Find the missing side.", lsh(9, 6, 5, 2, show=(0, 1, 3, 4, 5), hide=(2,), size=240)), "4 cm", "Bottom 9 cm, top 5 cm: the step is ___", "Missing lengths", "last week"),
+    Wm(wq("Find the missing side.", lsh(9, 6, 5, 2, show=(0, 1, 3, 4, 5), hide=(2,), size=240), "{B} cm"), "4", "Bottom 9 cm, top 5 cm: the step is ___", "Missing lengths", "last week"),
 ]
 
 L = dict(
@@ -44,7 +44,7 @@ L = dict(
         calc("8 + 5 + 8 + 5 =", "26", "Add", "check"),
         dict(q=wq("Circle what perimeter means.", None, None) + choices(["the distance all the way around", "the space inside"]),
              a="the distance all the way around", slide="Perimeter is ___"),
-        dict(q=wq("Find the missing side.", lsh(10, 7, 7, 3, show=(0, 1, 3, 4, 5), hide=(2,), size=240)), a="3 cm", slide="Bottom 10, top 7: step ___"),
+        dict(q=wq("Find the missing side.", lsh(10, 7, 7, 3, show=(0, 1, 3, 4, 5), hide=(2,), size=240), "{B} cm"), a="3", slide="Bottom 10, top 7: step ___"),
     ],
     intro=dict(
         vocab=[("perimeter", "the distance all the way around a shape"), ("side", "a straight edge of a shape"),

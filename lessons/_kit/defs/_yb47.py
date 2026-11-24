@@ -392,9 +392,9 @@ def bar1000(parts, whole="1,000 mL", w=560, h=66, fs=28, shade=(), fill="#cfe8c8
         if isinstance(p, (int, float)):
             b += T(x + pw / 2, y2 + h / 2 + fs * .36, f"{p:,}", fs if pw > 70 else fs - 6)
         else:
-            b += f'<rect x="{x + pw / 2 - 42:.1f}" y="{y2 + 10}" width="84" height="{h - 20}" fill="white" stroke="{INK}" stroke-width="2.2"/>'
+            b += T(x + pw / 2, y2 + h / 2 + fs * .36, "?", fs + 4, fill=RED)
         x += pw
-    return svgw(w + 12, y2 + h + 6, b, write=n_unknown > 0)
+    return svgw(w + 12, y2 + h + 6, b)
 
 
 def bottles(vals, s=1.0, fs=24, gap=46):
@@ -411,56 +411,50 @@ def bottles(vals, s=1.0, fs=24, gap=46):
 
 
 # ---------------------------------------------------------------- rectilinear shapes (G3)
-def rshape(pts, labels, s=40, fs=28, fill="#e3effa", unit="cm", write=None, ticks=False, inner=None):
-    """a rectilinear shape (not to scale). pts: corners in grid units, going clockwise from the top left.
-    labels: one per side (side i joins pts[i] to pts[i+1]): a number (printed with the unit), a string (printed as is),
-    '?' (a write-in box), a letter 'a' / 'b' (in a red circle) or None (no label).
-    Labels sit outside the shape at the middle of each side."""
+def rshape(pts, labels, s=40, fs=34, fill="#e3effa", unit="cm", write=None, ticks=False, inner=None, at=None):
+    """a rectilinear shape (lengths are labeled; the drawing need not be to scale). pts: corners in drawing units,
+    going clockwise from the top left. labels: one per side (side i joins pts[i] to pts[i+1]): a number (printed with
+    the unit), a string (printed as is), '?' (a red ? : the missing side), a letter 'a' / 'b' (in a red circle) or
+    None (no label). at = {side: fraction along the side} moves a label (default the middle).
+    Labels sit outside the shape."""
+    at = at or {}
     xs = [p[0] for p in pts]
     ys = [p[1] for p in pts]
-    ox, oy = 150 - min(xs) * s, 70 - min(ys) * s
+    mx_, my_ = 128, 62
+    ox, oy = mx_ - min(xs) * s, my_ - min(ys) * s
     P = [(ox + x * s, oy + y * s) for x, y in pts]
     b = f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" stroke-width="4" stroke-linejoin="miter" data-cell="0"/>'
-    # clockwise in screen coordinates: the outside normal of side (dx, dy) is (dy, -dx) normalized
     area2 = sum(P[i][0] * P[(i + 1) % len(P)][1] - P[(i + 1) % len(P)][0] * P[i][1] for i in range(len(P)))
     sign = 1 if area2 > 0 else -1
-    has_box = False
     for i, labv in enumerate(labels):
         if labv is None:
             continue
         (x1, y1), (x2, y2) = P[i], P[(i + 1) % len(P)]
-        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        f = at.get(i, 0.5)
+        mx, my = x1 + (x2 - x1) * f, y1 + (y2 - y1) * f
         dx, dy = x2 - x1, y2 - y1
         ln = math.hypot(dx, dy) or 1
         nx, ny = sign * dy / ln, -sign * dx / ln
         horiz = abs(dy) < 1e-6
-        if labv == "?":
-            has_box = True
-            bw, bh = 86, 46
-            cx, cy = mx + nx * (bh / 2 + 10 if horiz else bw / 2 + 10), my + ny * (bh / 2 + 10 if horiz else bw / 2 + 10)
-            b += f'<rect x="{cx - bw / 2:.1f}" y="{cy - bh / 2:.1f}" width="{bw}" height="{bh}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
-            if unit:
-                b += T(cx + bw / 2 + 4, cy + fs * .36, unit, fs - 4, anchor="start", w="400") if not horiz else T(cx, cy + bh / 2 + fs - 2, unit, fs - 4, w="400")
-        elif isinstance(labv, str) and len(labv) == 1 and labv.isalpha():
+        if isinstance(labv, str) and len(labv) == 1 and labv.isalpha():
             cx, cy = mx + nx * 30, my + ny * 30
-            b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="20" fill="white" stroke="{RED}" stroke-width="3" data-cell="0"/>'
-                  + T(cx, cy + 9, labv, 26, fill=RED))
-        else:
-            t = f"{labv} {unit}".strip() if isinstance(labv, (int, float)) else labv
-            d = 22 if horiz else 14
-            cx, cy = mx + nx * d, my + ny * d
-            anchor = "middle" if horiz else ("start" if nx > 0 else "end")
-            b += T(cx, cy + (fs * .36 if not horiz else (fs * .8 if ny > 0 else 0)), t, fs, anchor=anchor)
-        if ticks:
-            pass
+            b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="22" fill="white" stroke="{RED}" stroke-width="3" data-cell="0"/>'
+                  + T(cx, cy + 10, labv, 30, fill=RED))
+            continue
+        q = labv == "?"
+        t = "?" if q else (f"{labv} {unit}".strip() if isinstance(labv, (int, float)) else labv)
+        d = 14 if horiz else 14
+        cx, cy = mx + nx * d, my + ny * d
+        anchor = "middle" if horiz else ("start" if nx > 0 else "end")
+        fsz = fs + 10 if q else fs
+        b += T(cx, cy + (fsz * .36 if not horiz else (fsz * .8 if ny > 0 else -4)), t, fsz, fill=RED if q else INK, anchor=anchor)
     if inner:
         cx = ox + sum(xs) / len(xs) * s
         cy = oy + sum(ys) / len(ys) * s
         b += T(cx, cy, inner, 24, fill="#555")
-    Wd = (max(xs) - min(xs)) * s + 300
-    Hd = (max(ys) - min(ys)) * s + 140
-    wr = has_box if write is None else write
-    return svgw(Wd, Hd, b, wr)
+    Wd = (max(xs) - min(xs)) * s + 2 * mx_
+    Hd = (max(ys) - min(ys)) * s + 2 * my_
+    return svgw(Wd, Hd, b, bool(write))
 
 
 def lpts(W_, H_, a, c):
@@ -474,9 +468,10 @@ def rect_pts(w, h):
 
 
 def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=330, **k):
-    """an L shape (top right corner cut out) drawn to scale from its lengths: W_ wide, H_ tall, top side a, cut c deep.
+    """an L shape (top right corner cut out) from its lengths: W_ wide, H_ tall, top side a, cut c deep.
     Sides: 0 top (a), 1 drop (c), 2 step (W_ - a), 3 right (H_ - c), 4 bottom (W_), 5 left (H_).
-    show = side indexes to label (default all); hide = sides shown as a write-in box; letters = {side: 'a'}."""
+    show = side indexes to label (default all); hide = sides shown as a red ?; letters = {side: 'a'}.
+    The cut is drawn at least 40% of the width and height (labeled lengths, not to scale) so labels never collide."""
     lens = [a, c, W_ - a, H_ - c, W_, H_]
     show = range(6) if show is None else show
     labs = []
@@ -485,14 +480,18 @@ def lsh(W_, H_, a, c, hide=(), letters=None, unit="cm", show=None, size=330, **k
         elif i in hide: labs.append("?")
         elif i in show: labs.append(v)
         else: labs.append(None)
-    s = size / max(W_, H_)
-    return rshape(lpts(W_, H_, a, c), labs, s=s, unit=unit, **k)
+    sc = size / max(W_, H_)
+    wd, ht = W_ * sc, H_ * sc
+    ad = min(max(a * sc, .3 * wd), .6 * wd)
+    cd = min(max(c * sc, .4 * ht, 96), .7 * ht)
+    pts = [(0, 0), (ad, 0), (ad, cd), (wd, cd), (wd, ht), (0, ht)]
+    return rshape(pts, labs, s=1, unit=unit, at={1: .25, 2: .66}, **k)
 
 
 def rect(w, h, show=(0, 1), unit="cm", size=330, hide=(), **k):
     """a rectangle w by h, sides 0 top, 1 right, 2 bottom, 3 left."""
     lens = [w, h, w, h]
     labs = ["?" if i in hide else (v if i in show else None) for i, v in enumerate(lens)]
-    s = size / max(w, h)
-    if min(w, h) * s < 90: s = 90 / min(w, h)
-    return rshape(rect_pts(w, h), labs, s=s, unit=unit, **k)
+    sc = size / max(w, h)
+    wd, ht = max(w * sc, 150), max(h * sc, 120)
+    return rshape([(0, 0), (wd, 0), (wd, ht), (0, ht)], labs, s=1, unit=unit, **k)

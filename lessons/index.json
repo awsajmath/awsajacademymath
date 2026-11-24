@@ -1152,6 +1152,17 @@
    "ccss": "3.MD.B.4"
   },
   {
+   "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+   "grade": "G3",
+   "title": "Calculate the perimeter of rectilinear shapes",
+   "path": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
+   "sheet": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/sheet.pdf",
+   "extra": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 7",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G3_Compare_and_order_mixed_numbers",
    "grade": "G3",
    "title": "Compare and order mixed numbers",
@@ -1446,6 +1457,17 @@
    "slides": 22,
    "wrm": "Custom CCSS lesson · #23",
    "ccss": "3.OA.D.9, 3.OA.C.7"
+  },
+  {
+   "id": "G3_Perimeter_of_a_rectangle",
+   "grade": "G3",
+   "title": "Perimeter of a rectangle",
+   "path": "lessons/g3-perimeter-of-a-rectangle/",
+   "sheet": "lessons/g3-perimeter-of-a-rectangle/sheet.pdf",
+   "extra": "lessons/g3-perimeter-of-a-rectangle/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 4",
+   "ccss": "3.MD.D.8"
   },
   {
    "id": "G3_Properties_of_multiplication",

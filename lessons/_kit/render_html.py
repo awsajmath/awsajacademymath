@@ -249,7 +249,12 @@ def key_words(L):
     for w, m in L["intro"]["vocab"]:
         ar = tr = ""
         if WB:
-            try: ar, tr = WB.ar(w) or "", WB.translit(w) or ""
+            # exact lookup on the whole chip; the meaning and L["senses"] pick the sense of a word with two meanings
+            # ("left": direction or remaining); "left (direction)" picks it in the chip and shows as "left"
+            try:
+                r = WB.resolve(w, m, L.get("senses"))
+                if r: ar, tr = r
+                w = WB.label(w)
             except Exception: pass
         out.append({"w": w, "m": m, "ar": ar, "tr": tr})
     return out

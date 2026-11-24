@@ -603,6 +603,107 @@ BANK = [
     E("mistake", "Problem solving", "PK", "Something is wrong.", ["The mistake is ___."], "خطأ", "khata'", "check"),
 ]
 
+# ---------------------------------------------------------------- Arabic for other forms
+# Synonyms and forms students meet whose Arabic is NOT the parent term's word (A rows, in the bank so a "check" reaches
+# the decisions page). The English still standardizes to the parent: standard("plus") is "add".
+BANK += [
+    A("plus", "add", "زائد", "za'id", "sure"), A("+", "add", "زائد", "za'id", "sure"),
+    A("minus", "subtract", "ناقص", "naqis", "sure"), A("−", "subtract", "ناقص", "naqis", "sure"),
+    A("join", "add", "ضمّ", "damm"), A("put together", "add", "ضمّ", "damm"),
+    A("more than", "greater than", "أكثر من", "akthar min", "sure"),
+    A("multiple of 100", "multiple of 10", "مضاعف المئة", "muda'af al-mi'a"),
+    A("multiple of 1,000", "multiple of 10", "مضاعف الألف", "muda'af al-alf"),
+    A("next ten", "multiple of 10", "العشرة التالية", "al-'ashara at-taliya"), A("next 10", "multiple of 10", "العشرة التالية", "al-'ashara at-taliya"),
+    A("the other part", "part", "الجزء الآخر", "al-juz' al-akhar", "sure"),
+    A("how many more", "difference", "كم يزيد", "kam yazid"), A("how many fewer", "difference", "كم ينقص", "kam yanqus"),
+    A("complement", "number bond", "العدد المكمّل", "al-'adad al-mukammil"),
+    A("make 10", "number bond", "تكوين العشرة", "takwin al-'ashara"), A("make a ten", "number bond", "تكوين العشرة", "takwin al-'ashara"),
+    A("line up", "column method", "محاذاة الأرقام", "muhadhat al-arqam"),
+    A("number sentence", "equation", "جملة عددية", "jumla 'adadiyya"),
+    A("multi-step", "two-step", "متعدد الخطوات", "muta'addid al-khutuwat"),
+    A("one step at a time", "two-step", "خطوة خطوة", "khutwa khutwa"),
+    A("missing number", "unknown", "العدد المفقود", "al-'adad al-mafqud", "sure"),
+    A("first common multiple", "common multiple", "المضاعف المشترك الأصغر", "al-muda'af al-mushtarak al-asghar"),
+    A("common", "common multiple", "مشترك", "mushtarak", "sure"),
+    A("share equally", "divide", "التوزيع بالتساوي", "at-tawzi' bit-tasawi"), A("split equally", "divide", "التوزيع بالتساوي", "at-tawzi' bit-tasawi"),
+    A("how many groups", "divide", "كم مجموعة", "kam majmu'a"),
+    A("how many times as many", "times as many", "كم مثلًا", "kam mithlan"),
+    A("equal area", "equal parts", "مساحات متساوية", "masahat mutasawiya"),
+    A("equal intervals", "interval", "فترات متساوية", "fatarat mutasawiya"), A("equal divisions", "interval", "فترات متساوية", "fatarat mutasawiya"),
+    A("whole number part", "mixed number", "الجزء الصحيح", "al-juz' as-sahih"),
+    A("fraction part", "mixed number", "الجزء الكسري", "al-juz' al-kasri"),
+    A("equivalent", "equivalent fractions", "متكافئ", "mutakafi'", "sure"),
+    A("fraction family", "equivalent fractions", "عائلة الكسور", "'a'ilat al-kusur"),
+    A("heavy", "mass", "ثقيل", "thaqil", "sure"), A("heavier", "mass", "أثقل", "athqal", "sure"), A("lighter", "mass", "أخف", "akhaff", "sure"),
+    A("price", "cost", "السعر", "as-si'r", "sure"),
+    A("solid", "3D shape", "مجسم", "mujassam"),
+    A("curved", "curved surface", "منحنٍ", "munhanin"),
+    A("in", "inside", "في", "fi", "sure"),
+    A("left side", "to the left", "الجهة اليسرى", "al-jiha al-yusra", "sure"),
+    A("right side", "to the right", "الجهة اليمنى", "al-jiha al-yumna", "sure"),
+    A("x-axis", "axis", "محور السينات", "mihwar as-sinat", "sure"), A("y-axis", "axis", "محور الصادات", "mihwar as-sadat", "sure"),
+    A("x-coordinate", "coordinates", "الإحداثي السيني", "al-ihdathi as-sini"), A("y-coordinate", "coordinates", "الإحداثي الصادي", "al-ihdathi as-sadi"),
+    A("growing pattern", "pattern", "نمط متزايد", "namat mutazayid"),
+    A("function", "rule", "الدالة", "ad-dalla"),
+    A("corresponding terms", "term", "الحدود المتناظرة", "al-hudud al-mutanazira"),
+    A("braces", "parentheses", "الحاصرتان", "al-hasiratan"),
+    A("priority", "order of operations", "الأولوية", "al-awlawiyya"),
+    A("not enough tens", "not enough", "عشرات غير كافية", "'asharat ghayr kafiya"),
+    A("about", "estimate", "تقريبًا", "taqriban", "sure"),
+    A("nearest", "round", "الأقرب", "al-aqrab", "sure"),
+    A("equal", "equal to", "متساوٍ", "mutasawin", "sure"),
+    A("group of 10", "ten", "مجموعة من عشرة", "majmu'a min 'ashara"), A("groups of 10", "ten", "مجموعات من عشرة", "majmu'at min 'ashara"),
+    A("without counting", "subitize", "بدون عدّ", "bidun 'add"),
+    A("in order", "order", "بالترتيب", "bit-tartib", "sure"),
+    A("endpoint", "point", "نقطة النهاية", "nuqtat an-nihaya"),
+    A("piece", "part", "قطعة", "qit'a", "sure"),
+]
+for _e in BANK:
+    if _e["alias_of"]:
+        _p = next(p for p in BANK if p["term"] == _e["alias_of"])
+        _e["strand"], _e["grade"] = _p["strand"], _p["grade"]
+
+# Synonyms and forms that take the parent's Arabic word as it is (explicit: nothing else borrows a term's Arabic).
+# The value is the bank term, or "word (sense)" for one sense of a word with two meanings.
+AR_SAME = {
+    "same amount": "same (number)", "same number": "same (number)",
+    "ten fewer": "10 less", "10 fewer": "10 less", "comes next": "next", "one hundred ___": "one hundred",
+    "in between": "between", "count forwards": "count on", "count backwards": "count back",
+    "count in 2s": "skip count", "count in 3s": "skip count", "count in 5s": "skip count", "count in 10s": "skip count",
+    "subitise": "subitize", "biggest": "greatest", "largest": "greatest", "tick": "mark", "tick mark": "mark", "gap": "interval",
+    "midpoint": "halfway", "the middle": "halfway", "represents": "represent", "stands for": "represent",
+    "split": "partition", "break apart": "partition", "decompose": "partition", "regroup": "exchange",
+    "place holder": "placeholder", "placeholder zero": "placeholder", "round to the nearest": "round (number)",
+    ">": "greater than", "<": "less than", "is equal to": "equal to", "equals": "equal to", "=": "equal to",
+    "roman numeral": "Roman numerals", "sum": "total", "in total": "total", "in all": "total", "altogether": "total",
+    "all together": "total", "take away": "subtract",
+    "remaining": "left (remaining)", "left over": "left (remaining)", "spare": "left (remaining)", "the rest": "left (remaining)",
+    "bond": "number bond", "bond to 10": "number bond", "bond to 100": "number bond", "number bond to 10": "number bond",
+    "across a 10": "cross a ten", "across a ten": "cross a ten", "bridge 10": "cross a ten",
+    "mental math": "mental", "in your head": "mental", "two steps": "two-step",
+    "times": "multiply", "×": "multiply", "multiply by 3": "multiply", "groups of": "equal groups", "groups of 3": "equal groups",
+    "times-table": "times table", "multiplication table": "multiplication chart", "times table square": "multiplication chart",
+    "multiple of 2": "multiple", "multiple of 3": "multiple", "turnaround": "commutative", "prime": "prime number",
+    "composite": "composite number", "÷": "divide", "r": "remainder", "dmsb": "long division",
+    "times as large": "times as many", "times the size": "times as many", "10 times the size": "times as many",
+    "dirham": "dirhams", "dh": "dirhams", "riyal": "riyals", "qr": "riyals", "bill": "note",
+    "2d shape": "2D shape", "flat shape": "2D shape", "2-d shape": "2D shape",
+    "3d shape": "3D shape", "solid shape": "3D shape", "3-d shape": "3D shape",
+    "straight side": "side", "cuboid": "rectangular prism", "acute": "acute angle", "obtuse": "obtuse angle",
+    "tally": "tally chart", "on top of": "above", "under": "below", "turn left": "to the left", "turn right": "to the right",
+    "forward": "forwards", "backward": "backwards", "anticlockwise": "counterclockwise", "counter-clockwise": "counterclockwise",
+    "anti-clockwise": "counterclockwise", "three quarter turn": "three-quarter turn", "whole turn": "full turn",
+    "brackets": "parentheses", "0": "zero", "closer": "closer to", "start, end": "start and end", "units digit": "ones digit",
+    "one-tenth the size": "one tenth", "tall": "long", "taller": "longer", "longest": "tallest",
+    "measure the same as": "same length", "balance": "balance scale",
+    "inches": "inch", "inch (in)": "inch", "feet": "foot", "foot (feet)": "foot", "foot (ft)": "foot", "ft": "foot",
+    "yards": "yard", "yd": "yard", "pounds": "pound", "lb": "pound", "gallons": "gallon", "larger shape": "composite shape",
+    "°": "degree", "how long": "elapsed time", "vertex (vertices)": "vertex",
+    "1st": "first (position)", "2nd": "second (position)", "3rd": "third (position)", "4th": "fourth (position)",
+    "5th": "fifth (position)", "6th": "sixth (position)", "7th": "seventh (position)", "8th": "eighth (position)",
+    "9th": "ninth (position)", "10th": "tenth (position)",
+}
+
 # PK4 and K say a simpler word for some terms (README "Fixed math words"); entry(term)["early"] gives it.
 EARLY = {"count on": "count forwards", "count back": "count backwards", "subtract": "take away", "vertex": "corner",
          "1 more": "1 more", "equal to": "the same as", "greater than": "more than"}
@@ -642,9 +743,12 @@ def _add(k, e, primary=False):
     _INDEX.setdefault(k, e)
 
 
-for _e in BANK:
+_TERMS = [e for e in BANK if not e["alias_of"]]   # the English terms (A rows are Arabic-only forms)
+for _e in _TERMS:
     _add(_e["term"], _e, True)
-for _e in BANK:
+for _e in _TERMS:                                  # a word with two senses: the bare word finds its default (or first) sense
+    if _e["word"] != _e["term"] and (_e["default"] or _norm(_e["word"]) not in _INDEX): _INDEX[_norm(_e["word"])] = _e
+for _e in _TERMS:
     for _k in _e["syn"] + _e["keep"] + _e["avoid"]:
         _add(_k, _e)
 # a primary term always wins over another entry's synonym of the same spelling
@@ -710,47 +814,126 @@ def entry(term):
     return None
 
 
-def _pair(term, key):
-    """A chip that names two terms ("forwards · backwards", "numerator / denominator"): both words, joined with " · "."""
+# ---------------------------------------------------------------- Arabic lookup (exact)
+# The Arabic comes only from the whole chip: a bank term, "word (sense)", a plural listed in pl, an A row, an AR_SAME
+# alias, a number pattern (_PATTERNS), or a chip that names 2 or more such words ("before · after", "hundreds, tens, ones").
+# No part of a chip, and no English synonym, ever lends its Arabic to the whole chip.
+_AR = {}         # normalized key -> [target, ...]; more than one target = a word with two meanings
+
+
+def _ar_add(k, t):
+    k = _norm(k)
+    if not k: return
+    lst = _AR.setdefault(k, [])
+    if not any(x is t for x in lst): lst.append(t)
+
+
+for _e in BANK:
+    _ar_add(_e["term"], _e)
+    if _e["sense"]:
+        _ar_add(_e["word"], _e)
+        _ar_add(f'{_e["word"]} ({_e["sense"]})', _e)
+    for _p, _a, _t in _e["pl"]:
+        _ar_add(_p, dict(_e, term=_p, ar=_a, tr=_t, sense=None, cue=None, pl=[]))
+for _k, _v in AR_SAME.items():
+    for _t in _AR[_norm(_v)]:
+        _ar_add(_k, _t)
+SENSES = {w: [t["sense"] for t in ts] for w, ts in _AR.items() if len(ts) > 1}   # word -> its senses
+
+
+def _split_sense(k):
+    """'left (direction)' -> ('left', 'direction') when that is a known sense, else (k, None)."""
+    m = re.match(r"^(.*?)\s*\(([^()]+)\)$", k)
+    if m and m.group(2).strip() in SENSES.get(m.group(1).strip(), []): return m.group(1).strip(), m.group(2).strip()
+    return k, None
+
+
+def label(term):
+    """The chip as students see it: 'left (direction)' -> 'left' (the sense picks the Arabic, it is not shown)."""
+    w, s = _split_sense(_norm(term))
+    if not s: return term
+    return re.sub(r"\s*\([^()]+\)\s*$", "", str(term))
+
+
+def _pick(k, ts, meaning="", senses=None):
+    if len(ts) == 1: return ts[0]
+    want = (senses or {}).get(k)
+    if want:
+        for t in ts:
+            if t["sense"] == want: return t
+    m = _norm(meaning)
+    for t in ts:
+        if t["cue"] and m and re.search(t["cue"], m, re.I): return t
+    for t in ts:
+        if t["default"]: return t
+    return None                                    # two meanings and nothing says which: no Arabic (see ambiguous())
+
+
+def _lookup(k, meaning="", senses=None):
+    """The target for one whole normalized key, or None."""
+    w, s = _split_sense(k)
+    if s: return _pick(w, _AR[w], meaning, {w: s})
+    for cand in dict.fromkeys((k, _strip_sign(k))):
+        if cand in _AR: return _pick(cand, _AR[cand], meaning, senses)
+        for sg in _singular(cand):
+            if sg in _AR: return _pick(sg, _AR[sg], meaning, senses)
+        for pat, to in _PATTERNS:
+            if re.match(pat, cand):
+                if to is None:
+                    n, w2 = re.match(r"^([\d,]+) (more|less|fewer)$", cand).groups()
+                    to = (n + (" more" if w2 == "more" else " less")) if n in ("1", "10") else ("more" if w2 == "more" else "fewer")
+                return _pick(_norm(to), _AR[_norm(to)], meaning, senses)
+    return None
+
+
+def resolve(term, meaning="", senses=None):
+    """(arabic, translit) for a chip, or None. meaning: the chip's meaning in the lesson (picks a sense by its cue);
+    senses: the lesson's {word: sense} choices (L["senses"])."""
     k = _norm(term)
-    parts = [p for p in re.split(r"\s*[·/]\s*", k) if p]
-    if len(parts) < 2: return None
-    es = [entry(p) for p in parts]
-    if not all(es) or len({e["term"] for e in es}) < 2: return None
-    return " · ".join(e[key] for e in es)
+    if not k: return None
+    t = _lookup(k, meaning, senses)
+    if t: return t["ar"], t["tr"]
+    parts = [p for p in re.split(r"\s*[·/]\s*|\s*,\s*", k) if p]
+    if len(parts) > 1:
+        mparts = [p for p in re.split(r"\s*[·/]\s*", _norm(meaning))] if meaning else []
+        got = []
+        for i, p in enumerate(parts):
+            pm = mparts[i] if len(mparts) == len(parts) else meaning
+            t = _lookup(p, pm, senses)
+            if not t: return None                  # every part must be a known word, or no Arabic at all
+            got.append(t)
+        return " · ".join(t["ar"] for t in got), " · ".join(t["tr"] for t in got)
+    return None
 
 
-def _whole(term):
-    """The entry when the whole term is known (not only one part of a pair)."""
-    k = _norm(term)
-    return entry(term) if k and (re.split(r"\s*[·/]\s*", k) == [k]) else None
+def ar(term, meaning="", senses=None):
+    """Arabic school word for a whole chip (term, explicit alias, listed plural, or "a · b"), or None.
+    A word with two meanings ("left") needs a sense: "left (direction)", senses={"left": "direction"}, or a meaning
+    that matches a sense's cue; see resolve()."""
+    r = resolve(term, meaning, senses)
+    return r[0] if r else None
 
 
-def ar(term):
-    """Arabic school word for an English math term (synonyms and plurals too), or None.
-    A chip naming two terms ("forwards · backwards") gives both words: "العدّ التصاعدي · العدّ التنازلي"."""
-    e = _whole(term)
-    if e: return e["ar"]
-    p = _pair(term, "ar")
-    if p: return p
-    e = entry(term)
-    return e["ar"] if e else None
+def translit(term, meaning="", senses=None):
+    """English-letter transliteration of the Arabic word (key words only), or None. Same lookup as ar()."""
+    r = resolve(term, meaning, senses)
+    return r[1] if r else None
 
 
-def translit(term):
-    """English-letter transliteration of the Arabic word (key words only), or None. Pairs as in ar()."""
-    e = _whole(term)
-    if e: return e["tr"]
-    p = _pair(term, "tr")
-    if p: return p
-    e = entry(term)
-    return e["tr"] if e else None
+def ambiguous(L):
+    """Chips in lesson L that name a word with two meanings and get no Arabic because nothing picks the sense."""
+    out = []
+    for v in (L.get("intro") or {}).get("vocab") or []:
+        t, m = (v[0], v[1] if len(v) > 1 else "") if isinstance(v, (list, tuple)) else (v, "")
+        k = _norm(t)
+        if k in SENSES and resolve(t, m, L.get("senses")) is None: out.append(t)
+    return out
 
 
 def standard(term):
     """The preferred English term for this word, or None if the bank does not know it."""
     e = entry(term)
-    return e["term"] if e else None
+    return e["word"] if e else None
 
 
 def is_avoid(term):
@@ -768,13 +951,13 @@ def _gidx(g):
 def frames(grade, only=False):
     """[(term, frame), ...] for every term first used in this grade or before (only=True: this grade only)."""
     gi = _gidx(grade)
-    return [(e["term"], f) for e in BANK for f in e["frames"]
+    return [(e["word"], f) for e in _TERMS for f in e["frames"]
             if (_gidx(e["grade"]) == gi if only else _gidx(e["grade"]) <= gi)]
 
 
 def terms(grade=None, strand=None):
     """Bank entries, optionally only those first used by this grade and/or in this strand."""
-    out = BANK
+    out = _TERMS
     if grade is not None: out = [e for e in out if _gidx(e["grade"]) <= _gidx(grade)]
     if strand is not None: out = [e for e in out if e["strand"] == strand]
     return out
@@ -811,19 +994,19 @@ RULES = """## Rules for teacher notes and slides
 def to_markdown():
     """WORDBANK.md: the bank as readable tables by strand, the rules, and the Arabic words to confirm."""
     esc = lambda t: str(t).replace("|", "\\|")
-    by_g = {g: sum(1 for e in BANK if e["grade"] == g) for g in GRADES}
+    by_g = {g: sum(1 for e in _TERMS if e["grade"] == g) for g in GRADES}
     out = ["# Math word bank", "",
            "One English term per idea, the same kid definition in every grade, sentence frames, and the Arabic school word with "
            "an English-letter form so students who cannot read Arabic script can say it (key words only, never sentences).", "",
            "Made from `lessons/_kit/wordbank.py` (`python3 wordbank.py --md > WORDBANK.md`). Grade is the grade the term is "
            "first taught as a vocab chip in our lessons, or the CCSS grade where no lesson teaches it yet.", "",
            "In code: `from wordbank import ar, translit, entry, frames, standard, unknown_terms`.", "",
-           f"**{len(BANK)} terms.** By grade first used: " + ", ".join(f"{g} {n}" for g, n in by_g.items()) +
+           f"**{len(_TERMS)} terms**, {sum(1 for e in BANK if e['alias_of'])} other forms with their own Arabic. By grade first used: " + ", ".join(f"{g} {n}" for g, n in by_g.items()) +
            f". **{len(checks())} Arabic words to confirm** (marked check).", "", RULES,
            "## Early words (PK4 and K)", "", "| Term (Grade 1 on) | Say in PK4 and K |", "|---|---|"]
     out += [f"| {k} | {v} |" for k, v in EARLY.items() if k != v]
     for st in STRANDS:
-        rows = [e for e in BANK if e["strand"] == st]
+        rows = [e for e in _TERMS if e["strand"] == st]
         if not rows: continue
         rows.sort(key=lambda e: (_gidx(e["grade"]), e["term"].lower()))
         out += ["", f"## {st}", "", "| Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |",
@@ -833,6 +1016,22 @@ def to_markdown():
             also = ", ".join(e["keep"] + e["syn"])
             out.append(f"| **{esc(e['term'])}** | {e['grade']} | {esc(e['kid'])} | {esc(' / '.join(e['frames']))} | "
                        f"<span dir=\"rtl\" lang=\"ar\">{e['ar']}</span> | {esc(e['tr'])}{flag} | {esc(also)} | {esc(', '.join(e['avoid']))} |")
+    out += ["", "## Words with two meanings", "",
+            "The Arabic depends on the meaning. A lesson picks it with the chip text (\"left (direction)\"; students see "
+            "\"left\"), or `L[\"senses\"] = {\"left\": \"direction\"}`; otherwise the sense whose cue matches the chip's meaning, "
+            "otherwise the default sense (marked *), otherwise no Arabic (`ambiguous(L)` lists those chips).", "",
+            "| Word | Sense | Arabic | Say it |", "|---|---|---|---|"]
+    for w in sorted(SENSES):
+        if w != _norm(w) or any(t.get("alias_of") for t in _AR[w]): continue
+        for t in _AR[w]:
+            if not t["sense"]: continue
+            out.append(f"| {esc(w)} | {t['sense']}{' *' if t['default'] else ''} | <span dir=\"rtl\" lang=\"ar\">{t['ar']}</span> | {esc(t['tr'])} |")
+    out += ["", "## Other forms with their own Arabic", "",
+            "Forms students meet whose Arabic is not the main term's word. The English is still the main term.", "",
+            "| Form | Main term | Arabic | Say it |", "|---|---|---|---|"]
+    out += [f"| {esc(e['term'])} | {esc(e['alias_of'])} | <span dir=\"rtl\" lang=\"ar\">{e['ar']}</span> | {esc(e['tr'])}"
+            f"{' (check)' if e['conf'] == 'check' else ''} |" for e in BANK if e["alias_of"]]
+    out += ["", "Same Arabic as the main term (explicit aliases): " + ", ".join(f"{esc(k)} → {esc(v)}" for k, v in AR_SAME.items()) + ".", ""]
     out += ["", "## Arabic words to confirm", "",
             "These are the words I am least sure are the usual Qatari classroom word. Please confirm or give the word you use.", "",
             "| Term | Arabic | Say it |", "|---|---|---|"]
@@ -846,4 +1045,4 @@ if __name__ == "__main__":
         sys.stdout.write(to_markdown()); raise SystemExit
     for a in sys.argv[1:] or ["number line", "Fractions", "top-heavy", "vertices", "count in 4s", "greater than (&gt;)"]:
         print(f"{a!r:28} -> {standard(a)!r:24} {ar(a) or '-':22} {translit(a) or '-'}")
-    print(len(BANK), "terms,", len(checks()), "to check")
+    print(len(_TERMS), "terms,", len(checks()), "to check")

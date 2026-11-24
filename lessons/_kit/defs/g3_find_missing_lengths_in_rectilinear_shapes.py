@@ -34,7 +34,7 @@ L = dict(
     prereq=[
         calc("12 − 7 =", "5", "Subtract", "check"),
         dict(q=wq("Write the missing part.", nc(svg.part_whole(9, [3, None], r=44, gap=40)), "{B}"), a="6", slide="Whole 9, part 3, other part ___"),
-        dict(q=wq("Write the missing side.", rect(8, 3, show=(0, 1), hide=(2,), size=260)), a="8 cm", slide="A rectangle: top 8 cm. Bottom ___"),
+        dict(q=wq("Write the missing side.", rect(8, 3, show=(0, 1), hide=(2,), size=260), "{B} cm"), a="8", slide="A rectangle: top 8 cm. Bottom ___"),
     ],
     intro=dict(
         vocab=[("rectilinear shape", "a shape with straight sides and right angles"), ("horizontal", "going across, like the floor"),
