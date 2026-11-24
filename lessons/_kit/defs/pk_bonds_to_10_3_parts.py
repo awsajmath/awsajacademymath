@@ -80,7 +80,7 @@ L = dict(
 )
 L["warm4"] = [
     dict(q=f'Circle the cat <b>under</b> the table.{V(side(F(pos("cat", "on", "table", W=170, H=140)), F(pos("cat", "under", "table", W=170, H=140)), gap=24))}',
-         a="the second picture", slide="Circle the cat under the table.", strand="Position", when="last term", calc=False),
+         a="picture 2", slide="Circle the cat under the table.", strand="Position", when="last term", calc=False),
     dict(q=f'5 here and 5 here. How many altogether?{V(stack(side(rows_of([3, 2], "apple", s=48, gap=10), rows_of([3, 2], "apple", s=48, gap=10), gap=40), numcards([5, 9, 10], w=60, h=72, fs=46), gap=16))}',
          a="10", slide="5 here and 5 here. How many altogether?", strand="Number", when="last week", calc=False),
 ]

@@ -229,3 +229,65 @@ def ribbons(lens, unit=46, h=26, cols=("#e85d9a", "#2f8fd8"), gap=26):
         body += f'<rect x="10" y="{y}" width="{L_*unit}" height="{h}" rx="6" fill="{c}" stroke="{INK}" stroke-width="2.4"/>'
         y += h + gap
     return svg._svg(max(lens) * unit + 20, y - gap + 4, body)
+
+
+# ---------- odd and even ----------
+def vframe(n, s=54, col="R"):
+    """a ten frame stood up (2 columns, 5 rows), filled 2 by 2, row by row (the pair-wise pattern)."""
+    body = ""
+    for i in range(10):
+        x, y = 4 + (i % 2) * s, 4 + (i // 2) * s
+        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        if i < n:
+            body += _item("counter", x + s / 2, y + s / 2, s * 0.78, col)
+    return svg._svg(2 * s + 8, 5 * s + 8, body)
+
+
+def pairs(n, kind="counter", s=56, gap=14, col=None, link=True):
+    """n things in pairs: one above the other, 2 by 2 from the left; an odd one out sits alone at the end (top row)."""
+    k = (n + 1) // 2
+    W = k * (s + gap) - gap + 8
+    H = 2 * s + gap * 2 + 8
+    body = ""
+    for i in range(n):
+        c, r = i // 2, i % 2
+        cx, cy = 4 + s / 2 + c * (s + gap), 4 + s / 2 + r * (s + gap * 2)
+        if link and r == 1:
+            body += f'<line x1="{cx}" y1="{cy-s-gap*2+s/2}" x2="{cx}" y2="{cy-s/2}" stroke="#9aa3ad" stroke-width="4"/>'
+        body += _item(kind, cx, cy, s, col)
+    return svg._svg(W, H, body)
+
+
+def alien(eyes=2, teeth=0, spots=0, arms=0, hairs=0, s=220, col="#4f7fd8", write=False):
+    """a friendly blob alien: count its eyes, teeth, spots, arms or hairs."""
+    W = s * (1.7 if arms else 1.1)
+    cx, top = W / 2, s * (0.34 if hairs else 0.08)
+    bot = top + s * 0.85
+    body = ""
+    for i in range(hairs):
+        x = cx - s * 0.25 + (i * s * 0.5 / max(1, hairs - 1) if hairs > 1 else s * 0.25)
+        body += f'<path d="M{x},{top+10} Q{x-14},{top-s*0.14} {x+4},{top-s*0.28}" fill="none" stroke="{INK}" stroke-width="4.5"/>'
+    for i in range(arms):
+        side_ = -1 if i % 2 == 0 else 1
+        y = top + s * 0.3 + (i // 2) * s * 0.2
+        x0 = cx + side_ * s * 0.36
+        x1 = x0 + side_ * s * 0.36
+        body += (f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y-s*0.08}" stroke="{INK}" stroke-width="15" stroke-linecap="round"/>'
+                 f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y-s*0.08}" stroke="{col}" stroke-width="10" stroke-linecap="round"/>'
+                 f'<circle cx="{x1}" cy="{y-s*0.08}" r="{s*0.05}" fill="{col}" stroke="{INK}" stroke-width="2.5"/>')
+    body += (f'<path d="M{cx-s*0.4},{bot} Q{cx-s*0.45},{top} {cx},{top} Q{cx+s*0.45},{top} {cx+s*0.4},{bot} Z" fill="{col}" stroke="{INK}" stroke-width="3"/>')
+    ey = top + s * 0.2
+    for i in range(eyes):
+        x = cx + (i - (eyes - 1) / 2) * s * 0.17
+        body += (f'<circle cx="{x}" cy="{ey}" r="{s*0.07}" fill="white" stroke="{INK}" stroke-width="2"/>'
+                 f'<circle cx="{x}" cy="{ey}" r="{s*0.03}" fill="{INK}"/>')
+    my = top + s * 0.42
+    body += f'<path d="M{cx-s*0.2},{my} Q{cx},{my+s*0.2} {cx+s*0.2},{my}" fill="#6b1f2a" stroke="{INK}" stroke-width="2.5"/>'
+    for i in range(teeth):
+        x = cx - s * 0.16 + i * (s * 0.32 / max(1, teeth))
+        body += f'<polygon points="{x},{my+1} {x+s*0.06},{my+1} {x+s*0.03},{my+s*0.07}" fill="white" stroke="{INK}" stroke-width="1.2"/>'
+    sp = [(-0.22, 0.75), (0, 0.8), (0.22, 0.75), (-0.11, 0.66), (0.11, 0.66), (-0.27, 0.62), (0.27, 0.62), (-0.11, 0.88), (0.11, 0.88)]
+    for x, y in sp[:spots]:
+        body += f'<circle cx="{cx+x*s}" cy="{top+y*s*0.85}" r="{s*0.035}" fill="#3fb24a" stroke="{INK}" stroke-width="1.2"/>'
+    out = svg._svg(W, bot + 6, body)
+    return _w(out) if write else out

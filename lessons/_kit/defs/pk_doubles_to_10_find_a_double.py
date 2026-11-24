@@ -83,7 +83,7 @@ L = dict(
     ],
 )
 L["warm4"] = [
-    dict(q=f'Circle the <b>longer</b> ribbon.{V(ribbons([6, 3], unit=44))}', a="the pink ribbon (on top)",
+    dict(q=f'Circle the <b>longer</b> ribbon.{V(ribbons([6, 3], unit=44))}', a="the pink one",
          slide="Circle the longer ribbon.", strand="Measures: length", when="last month", calc=False),
     dict(q=f'6 here and 4 here. How many altogether?{V(stack(side(rows_of([3, 3], "strawberry", s=46, gap=10), rows_of([2, 2], "strawberry", s=46, gap=10), gap=40), numcards([4, 6, 10], w=60, h=72, fs=46), gap=14))}',
          a="10", slide="6 here and 4 here. How many altogether?", strand="Number", when="last week", calc=False),
