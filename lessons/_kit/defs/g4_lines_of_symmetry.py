@@ -54,7 +54,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Shade squares to make the shape symmetrical.", svg=symgrid(8, 6, [(1, 1), (2, 1), (3, 1), (3, 2), (2, 3), (3, 3), (3, 4)], ("v", 4), cell=44),
-             work="", a="Shade the mirror squares on the right: (4,1) (5,1) (6,1) (4,2) (4,3) (5,3) (4,4)."),
+             work="", a="The mirror image on the right: each shaded square has a partner the same number of squares from the line (7 squares shaded)."),
         dict(wide=True, prompt="Circle the shapes that have a line of symmetry.", svg=shapes_row(["right triangle", "rectangle", "arrow", "parallelogram", "octagon"], s=62, write=False),
              work=choices(["A", "B", "C", "D", "E"]), a="B, C and E"),
         dict(wide=True, prompt="Draw a line of symmetry on each shape.", svg=shapes_row(["circle", "trapezoid", "octagon", "rhombus"], s=66),
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Draw the line of symmetry.", svg=sshape("triangle", s=110, write=True), work="", a="1 vertical line from the top vertex."),
         dict(stars=1, prompt="Is the dashed line a line of symmetry? Circle Yes or No.", svg=sshape("heart", s=100, lines="all"), work=YN, a="Yes"),
         dict(stars=1, prompt="Shade squares to make the shape symmetrical.", svg=symgrid(8, 6, [(1, 0), (2, 0), (1, 1), (4, 1), (5, 1), (2, 2), (3, 2), (4, 2)], ("h", 3), cell=44),
-             work="", a="Mirror below the line: (2,3) (3,3) (4,3) (1,4) (4,4) (5,4) (1,5) (2,5)."),
+             work="", a="The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded)."),
         dict(stars=2, prompt="Draw all the lines of symmetry. Write how many.", svg=sshape("hexagon", s=105, write=True), work=fr("{B} lines"), a="6"),
         dict(stars=2, prompt="How many lines of symmetry does this pentagon have? Circle one.", svg=sshape("pentagon", s=95), work=mc(["1", "2", "4", "5"]), a="d) 5"),
         dict(stars=2, wide=True, prompt="Circle all the shapes with more than 1 line of symmetry.", svg=shapes_row(["kite", "square", "arrow", "hexagon"], s=66, write=False),
