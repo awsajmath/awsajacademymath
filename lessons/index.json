@@ -481,6 +481,16 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "K_Addition_problems",
+   "grade": "K",
+   "title": "Addition problems",
+   "path": "lessons/k-addition-problems/",
+   "sheet": "lessons/k-addition-problems/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 10",
+   "ccss": "K.OA.A.2"
+  },
+  {
    "id": "K_Fact_families_addition_facts",
    "grade": "K",
    "title": "Fact families - addition facts",
@@ -489,6 +499,26 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 4",
    "ccss": "K.OA.A.1, K.OA.A.3, 1.OA.B.3"
+  },
+  {
+   "id": "K_Fact_families_the_eight_facts",
+   "grade": "K",
+   "title": "Fact families - the eight facts",
+   "path": "lessons/k-fact-families-the-eight-facts/",
+   "sheet": "lessons/k-fact-families-the-eight-facts/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 13",
+   "ccss": "K.OA.A.1, 1.OA.B.3, 1.OA.B.4"
+  },
+  {
+   "id": "K_Find_a_part",
+   "grade": "K",
+   "title": "Find a part",
+   "path": "lessons/k-find-a-part/",
+   "sheet": "lessons/k-find-a-part/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 11",
+   "ccss": "K.OA.A.3"
   },
   {
    "id": "K_Number_bonds_to_10",
