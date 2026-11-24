@@ -219,3 +219,83 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud.", tier2="Allow a place value chart.",
         watch="Writing 2.8. Note it: re-teach estimating first."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (QR, not
+# US money), test formats (true or false, multiple choice), a multi-step money problem with grid paper beside it.
+from defs._yb25 import up, mc, tf_rows, split_frames
+FR = lambda t: f'<p class="frame">{t}</p>'
+NW = lambda t: f'<span style="white-space:nowrap">{t}</span>'
+L["wedo"][3] = dict(prompt="Dates cost QR 1.20 for 1 kg. Max buys 2.5 kg. How much does Max pay?",
+                    work=FR(f"12 × 25 = {BOX}") + FR(f"1.20 × 2.5 = {NW('QR ' + BOX)}"), a="300. QR 3.00",
+                    notes="ASK: “Estimate: about QR 1 × 2.5 = QR 2.50, a bit more.” Whole-number fact: 12 × 25 = 300. “1.20 has 2 decimal places, 2.5 has 1: 3 places in all, 3.000 = QR 3.00.” Write money with 2 places.",
+                    guide=_gd(point="Money: 12 × 25 = 300, so 1.20 × 2.5 = 3.00: QR 3.00.",
+                              say="“About QR 1 × 2.5. A bit more.”", ell="Teach “for 1 kg” = the price of 1 kilogram. Frame: “Max pays QR ___.”",
+                              tier2="Add: QR 1.20 + QR 1.20 + QR 0.60 (half of 1.20).",
+                              watch="Writing QR 30.00 or QR 0.30. Response: “Check: about QR 2.50.”"))
+L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("0.3 × 0.3 = 0.9", "0.1 × 0.1 = 0.01", "0.5 × 0.4 = 0.2"),
+                     a="False (0.09), True, True (20 hundredths = 0.2)",
+                     guide=_gd(point="★ True or false: tenths × tenths = hundredths, so the product has 2 decimal places.",
+                               steps="1. Multiply the digits: 3 × 3 = 9. 2. Tenths × tenths = hundredths: 0.09. 3. Compare. 4. Circle.",
+                               tell="“The answer is smaller than both numbers.”",
+                               ell="Frame: “3 tenths × 3 tenths = ___ hundredths.”", tier2="Shade a 10 × 10 grid for 0.3 × 0.3.",
+                               watch="Circling True for 0.3 × 0.3 = 0.9. Response: “Tenths × tenths: tenths or hundredths?”"))
+L["youdo"][5] = dict(stars=2, prompt="Find 3.5 × 0.4. Circle the answer.", work=mc(["14", "1.4", "0.14", "140"]), a="b) 1.4 (35 × 4 = 140, 1.40)",
+                     guide=_gd(point="★★ Use the fact 35 × 4 = 140; 3.5 × 0.4 has 2 decimal places: 1.40 = 1.4. Estimate: 3.5 × 0.4 is a bit more than 1.",
+                               steps="1. 35 × 4 = 140. 2. 1 + 1 = 2 decimal places: 1.40. 3. Estimate: about 4 × 0.4 = 1.6. 4. Circle b) 1.4.",
+                               tell="“Estimate first. Which choice is close?”", ell="Read the choices aloud. Frame: “3.5 × 0.4 = ___.”",
+                               tier2="Allow a multiplication chart for 35 × 4.",
+                               watch="Circling 0.14 (3 places). Response: “3.5 has 1 place, 0.4 has 1 place: 2 in all.”"))
+L["youdo"][7] = dict(stars=3, prompt="Ribbon costs QR 2.40 for 1 m. Ella buys 1.5 m. She pays with QR 5. How much change does she get?",
+                     work=FR(f"Cost: {NW('QR ' + BOX)}") + FR(f"Change: {NW('QR ' + BOX)}"), multistep=True,
+                     a="2.40 × 1.5 = QR 3.60. 5 − 3.60 = QR 1.40 change",
+                     guide=_gd(point="★★★ Two steps: multiply to find the cost (24 × 15 = 360, so QR 3.60), then subtract for the change: QR 1.40.",
+                               steps="1. 24 × 15 = 360. 2. 2 decimal places: 3.60. 3. 5 − 3.60 = 1.40. 4. QR 1.40.",
+                               tell="“2 steps: find the cost first. Then the change.”",
+                               ell="Teach “change” = money back. Frame: “Ella gets QR ___ back.”",
+                               tier2="Step 1 with the fact 24 × 15. Step 2 with play coins.",
+                               watch="Stopping at QR 3.60. Response: “That is the cost. What does she get back?”",
+                               reveals="Multi-step money problem with decimal × decimal."))
+L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>Money:</b> write 2 places: $3.00.</li>", "<li><b>Money:</b> write 2 places: QR 3.00.</li>")
+up(L,
+   warm4=[
+       dict(q='<p class="big">6 × 7 =</p>', a="42", slide="6 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q='<p class="big">4.7 + 2.85 =</p>', a="7.55", slide="4.7 + 2.85 = ___", strand="Decimals", when="last week", calc=True),
+       dict(q='<p class="big">2,345 × 6 =</p>', a="14,070", slide="2,345 × 6 = ___", strand="Multiply", when="last month", calc=True),
+       dict(q=f'A rectangle is 8 m long and 6 m wide. Find the area.<p class="frame">{BOX} m²</p>', a="48 m²",
+            slide="A rectangle is 8 m long and 6 m wide. Find the area.", strand="Measurement", when="last term"),
+   ],
+   student_intro="In this lesson we will multiply a decimal by a decimal. Tenths × tenths make hundredths.",
+   strands=["multiply facts", "decimals", "multiply", "measurement"],
+   tier2="Read each box aloud. Allow a multiplication chart and grid paper; draw the rectangle for box 4.",
+   learn_intro="In this part we learn 3 words: tenth, hundredth and product.",
+   prereq=["In this problem we recall a multiplication fact.", "In this problem we write hundredths as a decimal.",
+           "In this problem we multiply tenths by a whole number."],
+   ido=["In this problem we find 0.3 × 0.4 on a grid.", "In this problem we find 0.5 × 0.7 on a grid.",
+        "In this problem we use a whole-number fact for 1.2 × 0.3."],
+   wedo=["In this problem we shade a grid for 0.6 × 0.4.", "In this problem we use 2 × 9 to find 0.2 × 0.9.",
+         "In this problem we estimate, then find 2.4 × 0.2.", "In this problem we find how much Max pays for dates."],
+   youdo=["In this problem we find 0.2 × 0.3 on a grid.", "In this problem we find 0.4 × 0.7 on a grid.",
+          "In this problem we decide true or false.", "In this problem we shade a grid for 0.8 × 0.5.",
+          "In this problem we use 13 × 2 to find 1.3 × 0.2.", "In this problem we choose the answer to 3.5 × 0.4.",
+          "In this problem we check what Kim says.", "In this problem we find Ella's change."],
+   exit=["In this problem we find 0.6 × 0.3.", "In this problem we find 1.4 × 0.2."])
+split_frames(L)
+# page cap (G5: 5): each hundredths grid fills half a page, so one grid problem per part is kept;
+# the exit is answered with a grid OR a fact (no printed grid).
+L["ido"].pop(1)                    # 0.5 × 0.7: same model as 0.3 × 0.4
+L["youdo"].pop(3)                  # shade 0.8 × 0.5: same model as You Do 1 and 2
+L["exit"][0].pop("svg", None)
+L["exit"][0]["prompt"] = "Find 0.6 × 0.3. Use a fact."
+L["exit"][0]["work"] = FR(f"6 × 3 = {BOX}") + FR(f"0.6 × 0.3 = {BOX}")
+L["wedo"][2]["work"] = FR("Estimate:") + FR(f"2 × 0.2 = {BOX}") + FR(f"24 × 2 = {BOX}") + FR(f"2.4 × 0.2 = {BOX}")
+L["wedo"][0]["svg"] = L["wedo"][0]["svg"].replace('<svg ', '<svg data-cell="0" ', 1) if 'data-cell' not in L["wedo"][0]["svg"][:200] else L["wedo"][0]["svg"]
+L["wedo"].pop(1)                   # 0.2 × 0.9 by a fact: the same move as I Do 2 (1.2 × 0.3) and We Do 3 (2.4 × 0.2)
+L["youdo"].pop(1)                  # 0.4 × 0.7 grid: You Do 1 (0.2 × 0.3) keeps the grid model
+# the true or false item goes first so the grid problem can move to Extra Practice when the sheet is full
+_tf = next(i for i, p in enumerate(L["youdo"]) if "True or False" in p.get("prompt", ""))
+L["youdo"].insert(0, L["youdo"].pop(_tf))
+L["wedo"].pop(0)                   # shading 0.6 × 0.4: the grid model stays in I Do 1 and You Do 2
+L["guide"]["I Do"] = L["guide"]["I Do"].replace("<li>0.5 × 0.7: link to 5 × 7 = 35.</li>", "")
+L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>0.2 × 0.9 = 1.8:</b>", "<li><b>2.4 × 0.2 = 4.8:</b>").replace("less than 0.9?", "less than 2.4?")

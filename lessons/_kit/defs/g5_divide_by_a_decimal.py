@@ -233,3 +233,73 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “draw or explain”.", tier2="Allow a tenths strip.",
         watch="Writing 0.3. Note it: re-teach with the strip."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (QR, not
+# US coins), test formats (true or false, multiple choice), a multi-step money problem with grid paper beside it.
+from defs._yb25 import up, mc, tf_rows
+FR = lambda t: f'<p class="frame">{t}</p>'
+L["wedo"][3] = dict(prompt="A coin is QR 0.25. How many of these coins make QR 3?",
+                    work=FR("3.00 ÷ 0.25 = 300 ÷ 25") + FR(f"= {BOX} coins"), a="12 coins",
+                    notes="ASK: “How many QR 0.25 coins make QR 1?” 4. “QR 3?” 12. Link: “× 100 both: 300 ÷ 25 = 12.”",
+                    guide=_gd(point="Money: 4 coins of QR 0.25 make QR 1, so 12 make QR 3. × 100 both: 300 ÷ 25 = 12.",
+                              say="“How many QR 0.25 coins make QR 1?”", ell="Teach “coin” and “make”. Frame: “___ coins make QR 3.”",
+                              tier2="Play coins: QR 0.25 coins, make QR 1, then QR 3.",
+                              watch="Answering 0.75 (multiplied). Response: “Is it more or fewer than 3 coins? Count them.”"))
+L["youdo"][4] = dict(stars=2, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("5.6 ÷ 0.7 = 8", "1.5 ÷ 0.5 = 0.3", "4 ÷ 0.2 = 20"),
+                     a="True (56 ÷ 7), False (15 ÷ 5 = 3), True (40 ÷ 2)",
+                     guide=_gd(point="★★ True or false: make the divisor a whole number, then check.",
+                               steps="1. × 10 both numbers. 2. Divide the whole numbers. 3. Compare with the answer given. 4. Circle.",
+                               tell="“Dividing by a number less than 1 makes the answer BIGGER.”",
+                               ell="Frame: “It is false because ___ ÷ ___ = ___.”", tier2="Tenths strip for 1.5 ÷ 0.5: count the halves.",
+                               watch="Circling True for 1.5 ÷ 0.5 = 0.3. Response: “How many 0.5s are in 1.5? Is it less than 1?”"))
+L["youdo"][5] = dict(stars=2, prompt="Find 6 ÷ 0.2. Circle the answer.", work=mc(["3", "30", "0.3", "12"]), a="b) 30 (60 ÷ 2)",
+                     guide=_gd(point="★★ 6 ÷ 0.2 = 60 ÷ 2 = 30: there are 5 groups of 0.2 in each 1, so 30 in 6.",
+                               steps="1. × 10 both: 60 ÷ 2. 2. 60 ÷ 2 = 30. 3. Check: 5 in each 1, 5 × 6 = 30. 4. Circle b).",
+                               tell="“Is the answer bigger or smaller than 6? Then choose.”",
+                               ell="Read the choices aloud. Frame: “There are ___ groups of 0.2 in 6.”",
+                               tier2="Tenths strip: count the 0.2s in 1 (5), then in 6.",
+                               watch="Circling 3 (6 ÷ 2). Response: “× 10 BOTH numbers: 60 ÷ 2.”"))
+L["youdo"][7] = dict(stars=3, prompt="Sara has QR 5. She buys a pen for QR 2.20. She spends the rest on stickers. A sticker costs QR 0.35. How many stickers does she buy?",
+                     work=FR(f"5 − 2.20 = QR {BOX}") + FR(f"{BOX} ÷ 0.35 = {BOX} stickers"), multistep=True,
+                     a="5 − 2.20 = QR 2.80. 2.80 ÷ 0.35 = 280 ÷ 35 = 8 stickers",
+                     guide=_gd(point="★★★ Two steps: subtract to find the money left, then divide by the decimal: 280 ÷ 35 = 8.",
+                               steps="1. 5 − 2.20 = 2.80. 2. 2.80 ÷ 0.35: × 100 both. 3. 280 ÷ 35 = 8. 4. 8 stickers.",
+                               tell="“2 steps: find the money left first. Then divide.”",
+                               ell="Teach “the rest” = what is left. Frame: “Sara has QR ___ left.”",
+                               tier2="Play coins for step 1. Count in 35s to 280 for step 2.",
+                               watch="Dividing 5 by 0.35 first. Response: “She spends QR 2.20 first. What is left?”",
+                               reveals="Multi-step money problem with a decimal divisor."))
+L["guide"]["We Do"] = L["guide"]["We Do"].replace("<li><b>Quarters:</b> “4 quarters make $1.”</li>",
+                                                  "<li><b>QR 0.25 coins:</b> “4 coins of QR 0.25 make QR 1.”</li>")
+up(L,
+   warm4=[
+       dict(q='<p class="big">9 × 8 =</p>', a="72", slide="9 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 3.45 × 100.<p class="frame">{BOX}</p>', a="345", slide="3.45 × 100 = ___", strand="Decimals", when="last week"),
+       dict(q='<p class="big">456 × 23 =</p>', a="10,488", slide="456 × 23 = ___", strand="Multiply", when="last month", calc=True),
+       dict(q=f'A cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.<p class="frame">{BOX} cm³</p>', a="24 cm³",
+            slide="A cuboid is 4 cm long, 3 cm wide and 2 cm tall. Find the volume.", strand="Measurement", when="last term"),
+   ],
+   student_intro="In this lesson we will divide by a decimal. We ask: how many groups of the divisor fit?",
+   strands=["multiply facts", "decimals", "multiply", "measurement"],
+   tier2="Read each box aloud. Allow a multiplication chart, a place value chart, grid paper and cubes for the volume.",
+   learn_intro="In this part we learn 3 words: divisor, quotient and how many groups.",
+   prereq=["In this problem we find how many 2s are in 10.", "In this problem we multiply a decimal by 10.",
+           "In this problem we write a decimal in tenths."],
+   ido=["In this problem we find how many 0.2s are in 1.", "In this problem we find how many 0.3s are in 1.2.",
+        "In this problem we make the divisor a whole number."],
+   wedo=["In this problem we count groups of 0.12 on a grid.", "In this problem we find how many 0.5s are in 2.",
+         "In this problem we multiply both numbers by 10.", "In this problem we find how many QR 0.25 coins make QR 3."],
+   youdo=["In this problem we find how many 0.5s are in 1.", "In this problem we find how many 0.2s are in 0.8.",
+          "In this problem we count groups of 0.12 on a grid.", "In this problem we make the divisor a whole number.",
+          "In this problem we decide true or false.", "In this problem we choose the answer to 6 ÷ 0.2.",
+          "In this problem we check what Ben says.", "In this problem we find how many stickers Sara buys."],
+   exit=["In this problem we find 2.4 ÷ 0.3.", "In this problem we find how many 0.2s are in 0.6."])
+from defs._yb25 import split_frames
+L["prereq"][1] = dict(q='<p class="big">0.6 × 10 =</p>', a="6", slide="0.6 × 10 = ___", calc=True, guide=L["prereq"][1]["guide"])
+L["prereq"][2]["q"] = f'<p class="frame">2.4 =</p><p class="frame">{BOX} tenths</p>'
+split_frames(L)
+L["prereq"][1].update(q=f'<p class="frame">0.6 × 10 = {BOX}</p>', calc=False)
+L["prereq"][1]["q"] = f'<p class="frame">0.6 × 10</p><p class="frame">= {BOX}</p>'
+L["youdo"][7]["work"] = FR(f'Money left: <span style="white-space:nowrap">QR {BOX}</span>') + FR(f"Stickers: {BOX}")

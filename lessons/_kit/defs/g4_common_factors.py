@@ -206,3 +206,54 @@ for p, g in zip(L["exit"], [
         tier2="Allow a multiplication chart.", watch="Writing 7. Response: “Is 14 a factor of both?”",
         reveals="Finds the greatest common factor: 14."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (no US
+# money in the warm-up), test formats (true or false, multiple choice), grid paper beside the multi-step problem.
+from lessons import coins_svg
+from defs._yb25 import up, mc, tf_rows
+L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("3 is a common factor of 21 and 27.", "2 is a common factor of 9 and 12.", "5 is a common factor of 15 and 40."),
+                     a="True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8)",
+                     guide=_gd(point="★ A common factor divides BOTH numbers with no remainder.",
+                               steps="1. Does it divide the first number? 2. Does it divide the second number? 3. Both: True. Only one: False.",
+                               tell="“Check both numbers. One is not enough.”", ell="Frame: “___ is a common factor because ___ × ___ = ___ and ___ × ___ = ___.”",
+                               tier2="Multiplication chart: read down the column for each number.",
+                               watch="Circling True for 2, 9 and 12 because 2 divides 12. Response: “Does 2 divide 9 too?”"))
+L["youdo"][4] = dict(stars=2, prompt="Circle the common factor of 30 and 42.", work=mc(["5", "6", "7", "10"]), a="b) 6",
+                     guide=_gd(point="★★ Multiple choice: test each choice on BOTH numbers. 6 × 5 = 30 and 6 × 7 = 42.",
+                               steps="1. 5: divides 30, not 42. 2. 6: divides both. 3. 7: divides 42, not 30. 4. 10: divides 30, not 42. 5. Circle b) 6.",
+                               tell="“Each choice must divide 30 AND 42.”", ell="Read the choices aloud. Frame: “6 is a factor of 30 and of 42.”",
+                               tier2="Two lists side by side: factors of 30 and factors of 42.",
+                               watch="Circling 5 or 10 (factors of 30 only). Response: “Check 42 too.”"))
+L["youdo"][6]["multistep"] = True       # multi-step: grid paper beside it
+up(L,
+   warm4=[
+       dict(q='<p class="big">6 × 8 =</p>', a="48", slide="6 × 8 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 52 × 100.<p class="frame">{BOX}</p>', a="5,200", slide="52 × 100 = ___", strand="Place value", when="last week"),
+       dict(q='<p class="big">3,024 − 1,567 =</p>', a="1,457", slide="3,024 − 1,567 = ___", strand="Subtract", when="last month", calc=True),
+       dict(q=f'Find the total.<div class="vis">{coins_svg([25, 25, 25, 10, 5], grade="Grade 4")}</div><p class="frame">QR {BOX}</p>',
+            a="QR 0.90", slide="Find the total: 0.25, 0.25, 0.25, 0.10 and 0.05.", strand="Money", when="last term"),
+   ],
+   student_intro="In this lesson we will find common factors. A common factor divides both numbers.",
+   strands=["multiply facts", "place value", "subtract", "money"],
+   tier2="Read each box aloud. Allow a multiplication chart, grid paper and play coins (QR 0.25, 0.10, 0.05).",
+   learn_intro="In this part we learn 3 words: common, common factor and greatest common factor.",
+   prereq=["In this problem we write all the factors of 15.", "In this problem we check if 4 is a factor of 30.",
+           "In this problem we check if 1 is a factor of 13."],
+   ido=["In this problem we find the common factors of 14 and 21.", "In this problem we sort factors into a Venn diagram.",
+        "In this problem we find the greatest common factor of 16 and 24."],
+   wedo=["In this problem we find the common factors of 10 and 15.", "In this problem we sort the factors of 12 and 18.",
+         "In this problem we find pairs with only 1 common factor.", "In this problem we find bag sizes for dates."],
+   youdo=["In this problem we ring the common factors of 6 and 15.", "In this problem we sort the factors of 8 and 14.",
+          "In this problem we decide true or false.", "In this problem we find the common factors of 22 and 33.",
+          "In this problem we choose the common factor of 30 and 42.", "In this problem we find the greatest common factor of 27 and 36.",
+          "In this problem we pack dates and apricots into bags.", "In this problem we check what Mo says."],
+   exit=["In this problem we find the common factors of 20 and 32.", "In this problem we find the greatest common factor of 28 and 42."])
+# Venn diagrams: big pictures (students write the numbers in the circles), not small write-in tracks
+from defs._yb18 import nc
+for p, a, b, nums in ((L["ido"][1], "Factors of 9", "Factors of 15", "1, 3, 5, 9, 15"),
+                      (L["wedo"][1], "Factors of 12", "Factors of 18", "1, 2, 3, 4, 6, 9, 12, 18"),
+                      (L["youdo"][1], "Factors of 8", "Factors of 14", "1, 2, 4, 7, 8, 14")):
+    p["svg"] = nc(venn(a, b, w=600, h=210, fs=30))
+    p["prompt"] = f"Sort the {a.lower()} and {b[11:]} into the Venn diagram: {nums}."

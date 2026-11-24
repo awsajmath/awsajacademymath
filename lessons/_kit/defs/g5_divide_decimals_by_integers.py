@@ -222,3 +222,59 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “how do you know?” = explain.", tier2="Allow a place value chart.",
         watch="Writing 2.06 again. Note it: re-teach 10 times bigger."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (QR, not
+# US money), test formats (true or false, multiple choice), a multi-step money problem with grid paper beside it.
+from defs._yb25 import up, mc, tf_rows, split_frames
+FR = lambda t: f'<p class="frame">{t}</p>'
+NW = lambda t: f'<span style="white-space:nowrap">{t}</span>'
+L["youdo"][1] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("5.4 ÷ 6 = 0.9", "0.72 ÷ 9 = 0.8", "3.6 ÷ 4 = 0.9"),
+                     a="True (54 ÷ 6 = 9), False (0.72 ÷ 9 = 0.08), True (36 ÷ 4 = 9)",
+                     guide=_gd(point="★ Use the whole-number fact, then keep the place value: 72 hundredths ÷ 9 = 8 hundredths = 0.08.",
+                               steps="1. Find the fact: 54 ÷ 6 = 9. 2. 54 tenths ÷ 6 = 9 tenths = 0.9. 3. Compare. 4. Circle.",
+                               tell="“Say the number in tenths or hundredths first.”",
+                               ell="Frame: “___ hundredths ÷ 9 = ___ hundredths.”", tier2="Place value counters: share 72 hundredths into 9 groups.",
+                               watch="Circling True for 0.72 ÷ 9 = 0.8. Response: “0.72 is 72 hundredths. 8 what?”"))
+L["youdo"][5] = dict(stars=2, prompt="Find 18.48 ÷ 6. Circle the answer.", work=mc(["3.8", "3.08", "30.8", "3.008"]), a="b) 3.08",
+                     guide=_gd(point="★★ Short division: 18 ÷ 6 = 3, 4 tenths ÷ 6 = 0 r 4, 48 hundredths ÷ 6 = 8: 3.08.",
+                               steps="1. 18 ÷ 6 = 3. 2. 4 tenths ÷ 6 = 0, exchange 4 tenths. 3. 48 hundredths ÷ 6 = 8. 4. 3.08. 5. Circle b).",
+                               tell="“Estimate: 18 ÷ 6 = 3, so the answer is about 3.”",
+                               ell="Read the choices aloud. Frame: “18.48 ÷ 6 = ___.”", tier2="Squared paper with the decimal point column shaded.",
+                               watch="Circling 3.8 (missed the 0 in the tenths). Response: “4 tenths ÷ 6: how many? Write 0.”"))
+L["youdo"][7] = dict(stars=3, prompt="5 friends share QR 9.75 equally. Each friend spends QR 0.80. How much does each friend have left?",
+                     work=FR(f"Each share: {NW('QR ' + BOX)}") + FR(f"Left: {NW('QR ' + BOX)}"), multistep=True,
+                     a="9.75 ÷ 5 = QR 1.95. 1.95 − 0.80 = QR 1.15 left",
+                     guide=_gd(point="★★★ Two steps: divide to find each share (9.75 ÷ 5 = 1.95), then subtract what is spent: QR 1.15.",
+                               steps="1. 9.75 ÷ 5: 9 ÷ 5 = 1 r 4. 2. 47 tenths ÷ 5 = 9 r 2. 3. 25 hundredths ÷ 5 = 5. 4. QR 1.95. 5. 1.95 − 0.80 = 1.15.",
+                               tell="“2 steps: share first. Then take away.”",
+                               ell="Teach “share equally” and “left”. Frame: “Each friend has QR ___ left.”",
+                               tier2="Play money: QR 1 notes and 0.25, 0.10 and 0.05 coins.",
+                               watch="Writing QR 1.9 (money needs 2 places) or stopping at QR 1.95. Response: “What do they spend? What is left?”",
+                               reveals="Multi-step money problem with decimal division."))
+up(L,
+   warm4=[
+       dict(q='<p class="big">8 × 6 =</p>', a="48", slide="8 × 6 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q='<p class="big">6.3 − 2.48 =</p>', a="3.82", slide="6.3 − 2.48 = ___", strand="Decimals", when="last week", calc=True),
+       dict(q='<p class="big">3,648 ÷ 4 =</p>', a="912", slide="3,648 ÷ 4 = ___", strand="Divide", when="last month", calc=True),
+       dict(q=f'A square has sides of 7 cm. Find the perimeter.<p class="frame">{BOX} cm</p>', a="28 cm",
+            slide="A square has sides of 7 cm. Find the perimeter.", strand="Measurement", when="last term"),
+   ],
+   student_intro="In this lesson we will divide decimals by whole numbers. We share one place at a time.",
+   strands=["multiply facts", "decimals", "divide", "measurement"],
+   tier2="Read each box aloud. Allow a multiplication chart, grid paper and a drawing of the square.",
+   learn_intro="In this part we learn 3 words: tenth, hundredth and exchange.",
+   prereq=["In this problem we recall a division fact.", "In this problem we exchange 1 one for tenths.",
+           "In this problem we use short division."],
+   ido=["In this problem we use 24 ÷ 2 to divide decimals.", "In this problem we cut a 3.96 m plank into 3 pieces.",
+        "In this problem we divide 5.28 by 4 with an exchange."],
+   wedo=["In this problem we divide 4.08 by 4.", "In this problem we divide 6.45 by 3 with short division.",
+         "In this problem we divide 4.2 by 4 and exchange tenths.", "In this problem we use 36 ÷ 6 to divide decimals."],
+   youdo=["In this problem we share counters into 3 groups.", "In this problem we decide true or false.",
+          "In this problem we share counters into 4 groups.", "In this problem we divide 13.2 by 6.",
+          "In this problem we divide 25.6 by 8.", "In this problem we choose the answer to 18.48 ÷ 6.",
+          "In this problem we check what Jo says.", "In this problem we find the money each friend has left."],
+   exit=["In this problem we divide 7.32 by 3.", "In this problem we use 8.24 ÷ 4 to find 82.4 ÷ 4."])
+split_frames(L)
+L["ido"][1]["work"] = FR("3.96 ÷ 3") + FR(f"= {BOX} m")

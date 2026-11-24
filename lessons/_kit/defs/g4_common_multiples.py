@@ -206,3 +206,54 @@ for p, g in zip(L["exit"], [
         tier2="Allow a hundred square.", watch="Agreeing with 80. Response: “List the 10s and check.”",
         reveals="Finds the first common multiple: 40."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (no US
+# money in the warm-up), test formats (true or false, multiple choice), grid paper beside the multi-step problems.
+from defs._yb25 import up, mc, tf_rows
+from defs._yb18 import nc
+L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("36 is a common multiple of 4 and 9.", "20 is a common multiple of 4 and 6.", "30 is a common multiple of 3 and 5."),
+                     a="True (4 × 9, 9 × 4), False (20 is not in the 6 times table), True (3 × 10, 5 × 6)",
+                     guide=_gd(point="★ A common multiple is in BOTH times tables.",
+                               steps="1. Is it in the first times table? 2. Is it in the second times table? 3. Both: True. Only one: False.",
+                               tell="“Check both times tables. One is not enough.”", ell="Frame: “___ is a common multiple because ___ × ___ = ___ and ___ × ___ = ___.”",
+                               tier2="Multiplication chart: read down the two columns and look for the number in both.",
+                               watch="Circling True for 20 because 4 × 5 = 20. Response: “Is 20 in the 6 times table too? 6, 12, 18, 24.”"))
+L["youdo"][5] = dict(stars=2, prompt="Find the first common multiple of 9 and 12. Circle it.", work=mc(["108", "36", "18", "3"]), a="b) 36",
+                     guide=_gd(point="★★ Multiple choice: list the multiples of 12 and stop at the first one in the 9 times table: 36.",
+                               steps="1. 12, 24, 36. 2. Is 24 a multiple of 9? No. 3. Is 36? Yes: 9 × 4. 4. Circle b) 36.",
+                               tell="“The FIRST common multiple is the smallest one. 9 × 12 = 108 is not the first.”",
+                               ell="Read the choices aloud. Frame: “36 is in the 9s and the 12s.”",
+                               tier2="Two rows of multiples on squared paper. Ring the first match.",
+                               watch="Circling 108 (9 × 12). Response: “108 works, but is there a smaller one?”"))
+L["wedo"][1]["svg"] = nc(venn("Multiples of 2", "Multiples of 9", w=600, h=210, fs=30))
+L["wedo"][1]["prompt"] = "Sort the numbers into the Venn diagram: 4, 9, 14, 18, 27, 36, 40, 45."
+L["wedo"][3]["multistep"] = True        # multi-step: grid paper beside them
+L["youdo"][6]["multistep"] = True
+up(L,
+   warm4=[
+       dict(q='<p class="big">7 × 9 =</p>', a="63", slide="7 × 9 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 4,800 ÷ 10.<p class="frame">{BOX}</p>', a="480", slide="4,800 ÷ 10 = ___", strand="Place value", when="last week"),
+       dict(q='<p class="big">1,347 + 2,586 =</p>', a="3,933", slide="1,347 + 2,586 = ___", strand="Add", when="last month", calc=True),
+       dict(q=f'How many right angles does a rectangle have?<p class="frame">{BOX}</p>', a="4",
+            slide="How many right angles does a rectangle have?", strand="Shapes", when="last term"),
+   ],
+   student_intro="In this lesson we will find common multiples. A common multiple is in both times tables.",
+   strands=["multiply facts", "place value", "add", "shapes"],
+   tier2="Read each box aloud. Allow a multiplication chart, grid paper and a paper rectangle to check the corners.",
+   learn_intro="In this part we learn 3 words: multiple, common and common multiple.",
+   prereq=["In this problem we continue the 9 times table.", "In this problem we circle the multiples of 6.",
+           "In this problem we write the first 5 multiples of 4."],
+   ido=["In this problem we find common multiples on a hundred square.", "In this problem we ring the common multiples of 3 and 5.",
+        "In this problem we find the first common multiple of 8 and 12."],
+   wedo=["In this problem we ring the common multiples of 3 and 7.", "In this problem we sort numbers into a Venn diagram.",
+         "In this problem we check what Tiny says.", "In this problem we find when 2 buses leave together."],
+   youdo=["In this problem we circle the common multiples of 5 and 10.", "In this problem we ring the common multiples of 3 and 9.",
+          "In this problem we decide true or false.", "In this problem we find 3 common multiples of 2 and 7.",
+          "In this problem we shade and ring multiples on a hundred square.", "In this problem we choose the first common multiple.",
+          "In this problem we find when Noor and Ali swim together.", "In this problem we find a common multiple between 60 and 100."],
+   exit=["In this problem we write 3 common multiples of 3 and 6.", "In this problem we check what Yusuf says."])
+from defs._yb25 import boxes
+L["prereq"][0]["q"] = f'Count in 9s.<p class="frame">9, 18, {BOX},</p><p class="frame">{BOX}, {BOX}</p>'
+L["prereq"][2]["q"] = "Write the first 5 multiples of 4." + boxes(5, per=2, sep=", ")

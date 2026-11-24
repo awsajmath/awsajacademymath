@@ -214,3 +214,47 @@ for p, g in zip(L["exit"], [
         tier2="Forced choice.", watch="Choosing 4 or 10. Response: “Factors of 4: 1, 2, 4.”",
         reveals="Knows even ≠ never prime."),
 ]): p["guide"] = g
+
+
+# ---------- Upgrade (year batch yb25, 24 Nov rules): 4 spaced warm-up boxes, student lines, Qatari money (no US
+# money in the warm-up), test formats (true or false), grid paper beside the multi-step puzzles, landscape boxes.
+from defs._yb25 import up, tf_rows
+L["youdo"][2] = dict(stars=1, wide=True, prompt="Circle True or False.",
+                     work=tf_rows("13 is a prime number.", "21 is a prime number.", "2 is a prime number."),
+                     a="True (1, 13), False (1, 3, 7, 21), True (1, 2)",
+                     guide=_gd(point="★ True or false: a prime number has exactly 2 factors, 1 and itself.",
+                               steps="1. List the factors of each number. 2. Count them. 3. Exactly 2 factors: True. More: False.",
+                               tell="“Count the factors. Is it exactly 2?”", ell="Frame: “___ is prime because its factors are 1 and ___.”",
+                               tier2="Counters: try to make equal rows. Only 1 row means prime.",
+                               watch="Circling True for 21 because it is odd. Response: “Odd is not the same as prime. Try 3.”"))
+up(L,
+   warm4=[
+       dict(q='<p class="big">8 × 7 =</p>', a="56", slide="8 × 7 = ___", strand="Multiply", when="fluency", calc=True),
+       dict(q=f'Find 3,600 ÷ 100.<p class="frame">{BOX}</p>', a="36", slide="3,600 ÷ 100 = ___", strand="Place value", when="last week"),
+       dict(q='<p class="big">5,207 + 2,946 =</p>', a="8,153", slide="5,207 + 2,946 = ___", strand="Add", when="last month", calc=True),
+       dict(q=f'Complete.<p class="frame">1 kg = {BOX} g</p>', a="1,000 g", slide="1 kg = ___ g", strand="Measurement", when="last term"),
+   ],
+   student_intro="In this lesson we will find prime numbers. A prime number has exactly 2 factors.",
+   strands=["multiply facts", "place value", "add", "measurement"],
+   tier2="Read each box aloud. Allow a multiplication chart, grid paper and a 1 kg mass.",
+   learn_intro="In this part we learn 3 words: prime number, composite number and factor.",
+   prereq=["In this problem we count the factors of 1.", "In this problem we list the factors of 9.",
+           "In this problem we list the factors of 17."],
+   ido=["In this problem we check if 5 is prime.", "In this problem we check if 6 is prime.", "In this problem we check if 1 is prime."],
+   wedo=["In this problem we complete a table of factors.", "In this problem we ring the prime numbers up to 20.",
+         "In this problem we explain why big numbers are not prime.", "In this problem we check what Mo says."],
+   youdo=["In this problem we check if 7 is prime.", "In this problem we check if 14 is prime.",
+          "In this problem we decide true or false.", "In this problem we explain if 25 is prime.",
+          "In this problem we complete prime numbers in order.", "In this problem we ring the prime numbers.",
+          "In this problem we find Teddy's number.", "In this problem we find Kim's number."],
+   exit=["In this problem we check if 15 is prime.", "In this problem we find the only even prime number."])
+L["youdo"][6]["work"] = True    # multi-step puzzles: grid paper beside them
+L["youdo"][7]["work"] = True
+# factor lists in rows of 2 boxes (a row of 4 landscape boxes runs past a half-width cell)
+from defs._yb25 import boxes
+L["prereq"][1]["q"] = "List the factors of 9." + boxes(3)
+L["prereq"][2]["q"] = "List the factors of 17." + boxes(2)
+for p, n in ((L["ido"][0], 2), (L["ido"][1], 4), (L["youdo"][0], 2), (L["youdo"][1], 4), (L["youdo"][3], 3), (L["exit"][0], 4)):
+    p["work"] = boxes(n, "Factors: ") + yes_no()
+for p in (L["youdo"][6], L["youdo"][7]):
+    p["multistep"] = True       # render_sheet2._cell clears work=True before its multi-step test
