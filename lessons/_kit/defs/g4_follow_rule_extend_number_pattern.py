@@ -200,3 +200,57 @@ for p, g in zip(L["exit"], [
         tier2="Allow a hundred square.", watch="Writing add 4. Response: “Bigger or smaller?”",
         reveals="Finds subtract 4 and writes 34."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from lessons import lines as _lines
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, tf_rows, fillpics
+
+JL = lambda start, step, n, lo=None, hi=None: {"k": "numberline", "from": lo if lo is not None else min(start, start + step * n),
+                                               "to": hi if hi is not None else max(start, start + step * n),
+                                               "jumps": [[start + step * i, start + step * (i + 1), f"{'+' if step > 0 else '−'} {abs(step)}"] for i in range(n)]}
+RT = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": list(ins)}
+swap(L, "youdo", 1, dict(stars=1, prompt="Start at 40. Subtract 2 each time. Which is the 4th number? Circle it.",
+                          svg=T(["40", "38", None, None], rule="− 2", cw=72), work=mc(["34", "32", "36", "30"]), a="a) 34 (40, 38, 36, 34)"),
+     intro="In this problem we find the 4th number and circle it.", point="★ Subtract 2 each time: 40, 38, 36, 34. The 4th number is 34.",
+     steps="1. Write 36 in box 3. 2. Write 34 in box 4. 3. Circle the 4th number: 34.",
+     tell="“Count the boxes: the 4th box is the 4th number.”", ell="Teach “4th”: point and count “1st, 2nd, 3rd, 4th”.",
+     tier2="Number line: start at 40, hop back 2 three times.", watch="Circling 32 (one hop too many). Response: “40 is the 1st number. Count again.”",
+     tools=[JL(40, -2, 3, 30, 42)])
+swap(L, "youdo", 5, dict(stars=2, prompt="Does each pattern follow its rule? Circle True or False.",
+                          work=tf_rows("Start at 5. Add 5: 5, 10, 15, 20", "Start at 30. Subtract 3: 30, 27, 23, 21", "Start at 2. Multiply by 2: 2, 4, 8, 16"),
+                          a="True. False (30, 27, 24, 21). True.", wide=True),
+     intro="In this problem we check if each pattern follows its rule.", point="★★ Check every jump: one wrong jump makes it False (27 to 23 is − 4, not − 3).",
+     steps="1. Read the rule. 2. Do the rule to each number. 3. Every jump right: True. One jump wrong: False.",
+     tell="“Check every jump, not only the first one.”", ell="Teach True = right, False = not right.",
+     tier2="Number line for each pattern; draw each hop.", watch="Calling the 2nd pattern True after the first jump. Response: “Check 27 to 23. Is that − 3?”",
+     tools=[JL(30, -3, 3, 18, 32), RT("× 2", (1, 2, 3, 4))])
+L["youdo"][7]["work"] = yes_no() + _lines(1)
+L["youdo"][7]["prompt"] = "A pattern starts at 7. The rule is add 4. Will 30 be in the pattern? Explain why."
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("6 × 8 ="), "48", "6 × 8 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("52 × 100 ="), "5,200", "52 × 100 = ___", "Multiply by 100", "last week", calc=True),
+        Wm(f'Round 4,682 to the nearest 1,000.{fr("{B}")}', "5,000", "Round 4,682 to the nearest 1,000.", "Rounding", "last month"),
+        Wm(f'Write quarter to 9 in digits.{fr("{B}")}', "8:45", "Write quarter to 9 in digits.", "Time", "last term"),
+    ],
+    student_intro="In this lesson we will follow a rule. We start at the first number and do the rule each time.",
+    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; a clock for box 4.",
+    intros=dict(
+        prereq=["In this problem we count in 5s.", "In this problem we add 6 to 47.", "In this problem we subtract 8 from 60."],
+        ido=["In this problem we add 2 each time from 6.", "In this problem we subtract 4 each time from 71.", "In this problem we multiply by 2 each time from 3."],
+        wedo=["In this problem we add 8 each time from 18.", "In this problem we subtract 10 each time from 60.",
+              "In this problem we find the rule, then extend.", "In this problem we find Tiny's mistake."],
+        youdo=["In this problem we add 5 each time.", "", "In this problem we add 2 each time from 12.", "In this problem we subtract 7 each time from 77.",
+               "In this problem we find the rule, then extend.", "", "In this problem we find the missing numbers.", "In this problem we decide if 30 is in the pattern."],
+        exit=["In this problem we add 6 each time from 9.", "In this problem we find the rule and the next number."]),
+    tools=dict(
+        prereq=[[JL(15, 5, 2, 10, 35)], [JL(47, 3, 2, 45, 55)], [JL(60, -8, 1, 50, 62)]],
+        ido=[[JL(6, 2, 5, 4, 18)], [JL(71, -4, 4, 50, 72)], [RT("× 2", (1, 2, 3, 4, 5)), {"k": "multchart", "col": 2}]],
+        wedo=[[JL(18, 8, 5, 15, 60)], [JL(60, -10, 4, 10, 60), {"k": "hundred", "shade": [60, 50, 40, 30, 20]}], [JL(27, -2, 5, 15, 28)], [JL(5, 5, 3, 0, 25)]],
+        youdo=[[JL(5, 5, 4, 0, 30), {"k": "hundred", "multiples": 5, "window": [1, 30]}], None, [JL(12, 2, 4, 10, 22)], [JL(77, -7, 4, 45, 80), {"k": "multchart", "col": 7}],
+               [JL(3, 3, 5, 0, 20), {"k": "hundred", "multiples": 3, "window": [1, 20]}], None, [JL(48, -3, 5, 30, 50)],
+               [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}]],
+        exit=[[JL(9, 6, 4, 5, 35)], [JL(50, -4, 4, 30, 52)]]))
+fillpics(L)

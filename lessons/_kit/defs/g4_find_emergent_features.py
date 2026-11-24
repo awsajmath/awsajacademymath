@@ -217,3 +217,63 @@ for p, g in zip(L["exit"], [
         tier2="Allow a hundred square.", watch="Writing whole numbers below. Response: “Only the units digit.”",
         reveals="Finds 4, 8, 2, 6, 0."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, circ, fillpics
+
+JL = lambda start, step, n=5, top=None: {"k": "numberline", "from": 0, "to": top or start + step * n,
+                                         "jumps": [[start + step * i, start + step * (i + 1), f"+ {step}"] for i in range(n)]}
+HS = lambda **k: dict(k="hundred", **k)
+swap(L, "youdo", 1, dict(stars=1, prompt="Start at 3. Add 5. Circle all the numbers in the pattern.",
+                          svg=strack(["3", "8", None, None, None], rule="+ 5", cw=60, gap=10, units=True, fs=26),
+                          work=circ(["13", "15", "18", "20", "23"]), a="13, 18, 23 (3, 8, 13, 18, 23: units digits 3 and 8)", wide=True),
+     intro="In this problem we circle every number that is in the pattern.", point="★ Adding 5 makes the units digit go 3, 8, 3, 8: 13, 18 and 23 are in, 15 and 20 are not.",
+     steps="1. Continue: 3, 8, 13, 18, 23. 2. Look at each number. 3. Is it in the list? Circle it.",
+     tell="“Circle ALL the numbers that fit. There can be more than 1.”", ell="Teach “circle all”. Frame: “___ is in the pattern.”",
+     tier2="Hundred square: shade 3, 8, 13, 18, 23.", watch="Circling only 13. Response: “Check every number. Is 18 in your list?”",
+     tools=[JL(3, 5, 4), HS(shade=[3, 8, 13, 18, 23], window=[1, 30])])
+swap(L, "youdo", 2, dict(stars=1, prompt="Start at 4. Add 10. What is the units digit of every number? Circle it.",
+                          svg=strack(["4", "14", "24", None, None], rule="+ 10", cw=60, gap=10, units=True, fs=26),
+                          work=mc(["0", "4", "5", "1"]), a="b) 4 (4, 14, 24, 34, 44)"),
+     intro="In this problem we find the units digit that repeats.", point="★ Adding 10 changes the tens, not the ones: the units digit stays 4.",
+     steps="1. Continue: 34, 44. 2. Look at the orange units digits. 3. Circle the digit you see every time.",
+     tell="“Look only at the last digit.”", ell="Point to the units digit. Frame: “The units digit is always ___.”",
+     tier2="Hundred square: 4, 14, 24 go straight down one column.", watch="Circling 1 (the tens of 14). Response: “The units digit is the last digit.”",
+     tools=[JL(4, 10, 4, 50), HS(shade=[4, 14, 24, 34, 44], window=[1, 50])])
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("8 × 7 ="), "56", "8 × 7 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("350 ÷ 10 ="), "35", "350 ÷ 10 = ___", "Divide by 10", "last week", calc=True),
+        Wm(f'Round 3,749 to the nearest 10.{fr("{B}")}', "3,750", "Round 3,749 to the nearest 10.", "Rounding", "last month"),
+        Wm(f'A rectangle is 7 cm long and 5 cm wide. Find its perimeter.{fr("{B} cm")}', "24 cm",
+           "A rectangle is 7 cm by 5 cm. Find its perimeter.", "Perimeter", "last term"),
+    ],
+    student_intro="In this lesson we will continue patterns. We look at odd and even and at the units digits. We say what repeats.",
+    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; grid paper for box 4.",
+    intros=dict(
+        prereq=["In this problem we say if 36 is odd or even.", "In this problem we find the units digit of 274.", "In this problem we add 3 to continue."],
+        ido=["In this problem we write O or E for each number.", "In this problem we write the units digits for + 4.", "In this problem we write the units digits for + 5."],
+        wedo=["In this problem we continue + 2 and say odd or even.", "In this problem we write the units digits for + 6.",
+              "In this problem we find what repeats for + 5 from 7.", "In this problem we check Ann's idea about the 8th number."],
+        youdo=["In this problem we continue + 2 and say odd or even.", "", "", "In this problem we continue + 4 from 1.",
+               "In this problem we continue + 3 from 3.", "In this problem we find the next units digit.",
+               "In this problem we decide if 47 is in the pattern.", "In this problem we decide if we get an even number."],
+        exit=["In this problem we write O or E and say what we notice.", "In this problem we write the units digits for + 4."]),
+    tools=dict(
+        prereq=[[HS(window=[31, 40])], [{"k": "pvchart", "digits": "274"}], [JL(1, 3, 3, 12)]],
+        ido=[[JL(1, 3, 5, 18), HS(shade=[1, 4, 7, 10, 13, 16], window=[1, 20])], [JL(2, 4, 6, 28), HS(shade=[2, 6, 10, 14, 18, 22, 26], window=[1, 30])],
+             [JL(5, 5, 5, 30), HS(multiples=5, window=[1, 30])]],
+        wedo=[[JL(3, 2, 5, 14)], [JL(4, 6, 5, 36), HS(shade=[4, 10, 16, 22, 28, 34], window=[1, 40])], [JL(7, 5, 5, 34)],
+              [JL(1, 3, 7, 24), HS(shade=[1, 4, 7, 10, 13, 16, 19, 22], window=[1, 30])]],
+        youdo=[[JL(2, 2, 4, 12)], None, None, [JL(1, 4, 5, 22)], [JL(3, 3, 5, 20)], [JL(6, 4, 6, 32), HS(shade=[6, 10, 14, 18, 22, 26, 30], window=[1, 40])],
+               [HS(shade=[2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50], window=[1, 50])], [HS(shade=[5, 15, 25, 35, 45, 55], window=[1, 60])]],
+        exit=[[JL(2, 3, 4, 15)], [JL(4, 4, 4, 22)]]))
+fillpics(L)
+from lessons import lines as _lines
+L["wedo"][2]["wide"] = True
+L["wedo"][3]["wide"] = True
+for _i in (6, 7):
+    L["youdo"][_i]["work"] = yes_no() + _lines(1)
+    L["youdo"][_i]["prompt"] += " Explain why."
