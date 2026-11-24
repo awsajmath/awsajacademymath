@@ -5,7 +5,7 @@ M.EE.5.MD.5.a ("Determine the volume of a rectangular prism by counting units of
 access. Every picture is our own: solids of unit cubes in two colors, and labelled prisms A (blue) and B (yellow);
 the harder problems show the solid in one gray, so students find the split themselves."""
 from lessons import BOX, SBOX, _gd  # noqa: F401
-from defs._cc_b6 import (with_sum2 as with_sum, with_sum as with_col, sum_col, cubes, L_solid, stack_solid, box, prisms, right_tri, frame, vis, finish, sheet_guide,
+from defs._cc_b6 import (with_lines, work_lines, cubes, L_solid, stack_solid, box, prisms, right_tri, frame, vis, finish, sheet_guide,
                          warm_guide, CA, CB)
 
 
@@ -73,46 +73,46 @@ L = dict(
         stem="Prism A is ___ cm³. Prism B is ___ cm³. The total volume is ___ cm³.",
     ),
     ido=[
-        dict(prompt="Count the cubes in A. Count the cubes in B. Find the total.",
-             svg=with_sum(cubes([(0, 0, 0, 3, 2, 2, "A"), (3, 0, 0, 5, 2, 1, "B")], s=34), "cubes"),
+        dict(wide=True, prompt="Count the cubes in A. Count the cubes in B. Find the total.",
+             svg=with_lines(cubes([(0, 0, 0, 3, 2, 2, "A"), (3, 0, 0, 5, 2, 1, "B")], s=34), "cubes"),
              work="", a="A: 12 cubes · B: 4 cubes · Total: 16 cubes"),
-        dict(prompt="Find the volume of the solid.", svg=with_sum(S_i2, "cm³"), work="",
+        dict(wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_i2, "cm³"), work="",
              a="A: 3 × 4 × 5 = 60 cm³ · B: 4 × 4 × 2 = 32 cm³ · Total: 60 + 32 = 92 cm³"),
     ],
     wedo=[
-        dict(prompt="Count the cubes in A. Count the cubes in B. Find the total.",
-             svg=with_sum(cubes([(0, 0, 0, 2, 2, 3, "A"), (2, 0, 0, 5, 2, 1, "B")], s=34), "cubes"),
+        dict(wide=True, prompt="Count the cubes in A. Count the cubes in B. Find the total.",
+             svg=with_lines(cubes([(0, 0, 0, 2, 2, 3, "A"), (2, 0, 0, 5, 2, 1, "B")], s=34), "cubes"),
              work="", a="A: 12 cubes · B: 6 cubes · Total: 18 cubes"),
-        dict(prompt="Find the volume of the solid.", svg=with_sum(S_w2, "cm³"), work="",
+        dict(wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_w2, "cm³"), work="",
              a="A: 2 × 3 × 4 = 24 cm³ · B: 5 × 3 × 2 = 30 cm³ · Total: 54 cm³"),
-        dict(prompt="Find the volume of the solid.", svg=with_sum(S_w3, "cm³"), work="",
+        dict(wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_w3, "cm³"), work="",
              a="A: 5 × 3 × 2 = 30 cm³ · B: 2 × 3 × 2 = 12 cm³ · Total: 42 cm³"),
-        dict(prompt="The school stage has 2 blocks. Find the total volume.", svg=with_sum(S_w4, "m³"), work="",
+        dict(wide=True, prompt="The school stage has 2 blocks. Find the total volume.", svg=with_lines(S_w4, "m³"), work="",
              a="A: 6 × 3 × 1 = 18 m³ · B: 3 × 3 × 1 = 9 m³ · Total: 27 m³"),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the cubes in A and B. Find the total.",
-             svg=with_sum(cubes([(0, 0, 0, 2, 2, 2, "A"), (2, 0, 0, 4, 2, 1, "B")], s=34), "cubes"),
+        dict(stars=1, wide=True, prompt="Count the cubes in A and B. Find the total.",
+             svg=with_lines(cubes([(0, 0, 0, 2, 2, 2, "A"), (2, 0, 0, 4, 2, 1, "B")], s=34), "cubes"),
              work="", a="A: 8 cubes · B: 4 cubes · Total: 12 cubes"),
-        dict(stars=1, prompt="Find the volume of the solid.", svg=with_sum(S_y2, "cm³"), work="",
+        dict(stars=1, wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_y2, "cm³"), work="",
              a="A: 2 × 2 × 3 = 12 cm³ · B: 3 × 2 × 1 = 6 cm³ · Total: 18 cm³"),
-        dict(stars=1, prompt="Find the volume of the solid.", svg=with_sum(S_y3, "cm³"), work="",
+        dict(stars=1, wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_y3, "cm³"), work="",
              a="A: 4 × 2 × 1 = 8 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 16 cm³"),
-        dict(stars=2, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_sum(S_y4, "cm³"), work="",
+        dict(stars=2, wide=True, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_lines(S_y4, "cm³"), work="",
              a="A: 3 × 5 × 4 = 60 cm³ · B: 4 × 5 × 2 = 40 cm³ · Total: 100 cm³"),
-        dict(stars=2, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_sum(S_y5, "m³"), work="",
+        dict(stars=2, wide=True, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_lines(S_y5, "m³"), work="",
              a="A: 5 × 4 × 2 = 40 m³ · B: 5 × 2 × 3 = 30 m³ · Total: 70 m³"),
-        dict(stars=2, prompt="Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
-             svg=sum_col(), work="", a="A: 4 × 3 × 2 = 24 cm³ · B: 5 × 2 × 2 = 20 cm³ · Total: 44 cm³"),
-        dict(stars=3, prompt="The whole solid is 5 cm tall. Find the volume.", svg=with_sum(_missing(), "cm³"), work="",
+        dict(stars=2, wide=True, prompt="Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+             svg=work_lines(), work="", a="A: 4 × 3 × 2 = 24 cm³ · B: 5 × 2 × 2 = 20 cm³ · Total: 44 cm³"),
+        dict(stars=3, wide=True, prompt="The whole solid is 5 cm tall. Find the volume.", svg=with_lines(_missing(), "cm³"), work="",
              a="Bottom prism: 4 × 3 × 2 = 24 cm³ · Top prism: height 5 − 2 = 3 cm, 2 × 3 × 3 = 18 cm³ · Total: 42 cm³"),
-        dict(stars=3, prompt="Omar says the volume is 7 × 3 × 5 = 105 cm³. Find the correct volume.", svg=with_sum(S_y8), work="",
+        dict(stars=3, wide=True, prompt="Omar says the volume is 7 × 3 × 5 = 105 cm³. Find the correct volume.", svg=with_lines(S_y8), work="",
              a="78 cm³ (A: 4 × 3 × 5 = 60, B: 3 × 3 × 2 = 18, 60 + 18 = 78). Omar used one big prism 7 cm long and 5 cm tall."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the volume of the solid.", svg=with_col(S_e1, "cm³"), work="",
+        dict(wide=True, prompt="Find the volume of the solid.", svg=with_lines(S_e1, "cm³"), work="",
              a="A: 3 × 2 × 4 = 24 cm³ · B: 2 × 2 × 2 = 8 cm³ · Total: 32 cm³"),
-        dict(wide=True, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_col(S_e2, "cm³"), work="",
+        dict(wide=True, prompt="Split the solid into 2 prisms. Find the volume.", svg=with_lines(S_e2, "cm³"), work="",
              a="A: 5 × 3 × 2 = 30 cm³ · B: 3 × 3 × 2 = 18 cm³ · Total: 48 cm³"),
     ],
 )
@@ -134,7 +134,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>One big prism:</b> “Is the solid a full box? No. Split it first.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds prism A, partner B finds prism B, then they add together. Stem: “Prism A is ___ cm³. Prism B is ___ cm³. The total volume is ___ cm³.”</p>
 <h4>Watch for</h4><ul><li><b>Mixing lengths:</b> “Use the blue numbers for A and the yellow numbers for B.”</li></ul>""",
-    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. ★★ solids are gray: students draw the split line first.</p>
+    "You Do": """<h4>Independent work</h4><p>Each problem has 3 lines: write the calculation on the line (A: 2 × 5 × 3, B: 2 × 3 × 1, Total: 30 + 6) and the result in the box (30, 6, 36). Check every student's first ★ problem within 2 minutes. ★★ solids are gray: students draw the split line first.</p>
 <h4>Skip if overloaded</h4><p>Protect: split, find each volume, add. Leave the ★★★ problems (missing height, find the mistake) for later.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>24 + 8 = 32 cm³. Shows: finds each prism and adds.</li><li>30 + 18 = 48 cm³. Shows: finds the split in a gray solid.</li></ul>
 <h4>Show call</h4><p>Show a solid: A 2 cm × 2 cm × 5 cm, B 4 cm × 2 cm × 1 cm. “Where do you split it? What is the total?” (20 + 8 = 28 cm³.)</p>""",

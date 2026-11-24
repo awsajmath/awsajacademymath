@@ -521,3 +521,39 @@ def sum_grid(unit="cm³", bw=66, bh=50, fs=26):
 
 def with_sum2(pic, unit="cm³", gap=12):
     return vstack(pic, sum_grid(unit), gap=gap)
+
+
+def work_lines(unit="cm³", L=470, row=112, fs=30, bw=84, bh=62):
+    """3 writing rows for the working: A: ________ = [ ] unit / B: ________ = [ ] unit / Total: ________ = [ ] unit.
+    The line holds the calculation (2 × 5 × 3, 2 × 3 × 1, 30 + 6), the box holds the result (30, 6, 36)."""
+    lw = 104
+    body = ""
+    for i, (t, c) in enumerate([("A:", CA), ("B:", CB), ("Total:", INK)]):
+        top = 6 + i * row
+        y = top + bh - 6                      # writing line level with the bottom of the box
+        tx = top + bh / 2 + fs * 0.36
+        body += f'<text x="{lw - 12}" y="{tx:.1f}" {F} font-size="{fs}" font-weight="700" fill="{c}" text-anchor="end">{t}</text>'
+        body += f'<line x1="{lw}" y1="{y}" x2="{lw + L}" y2="{y}" stroke="{INK}" stroke-width="2"/>'
+        bx = lw + L + 46
+        body += f'<text x="{lw + L + 23}" y="{tx:.1f}" {F} font-size="{fs}" text-anchor="middle">=</text>'
+        body += f'<rect x="{bx}" y="{top}" width="{bw}" height="{bh}" rx="4" fill="#fff" stroke="{INK}" stroke-width="2"/>'
+        body += f'<text x="{bx + bw + 10}" y="{tx:.1f}" {F} font-size="{fs}">{unit}</text>'
+    W = lw + L + 46 + bw + 10 + len(unit) * fs * 0.62 + 6
+    return WR(svg._svg(round(W), 2 * row + bh + 12, body))
+
+
+def with_lines(pic, unit="cm³", gap=40):
+    """the solid on the left, scaled up to the height of the 3 writing rows on the right (a full-width problem)."""
+    import re
+    lines = work_lines(unit)
+    x0, y0, w, h = _dims(pic)
+    H = _dims(lines)[3]
+    k = min(H / h, 1.9)
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', pic)
+    big = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}" '
+           f'width="{w * k:.0f}" height="{h * k:.0f}">{inner}</svg>')
+    big = re.sub(r'viewBox="[^"]+" width="[^"]+" height="[^"]+"', lambda m: m.group(0), big)
+    # restate the view box in the scaled size so hstack places it at k times
+    big = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w * k:.1f} {h * k:.1f}" width="{w * k:.0f}" height="{h * k:.0f}">'
+           f'<svg x="0" y="0" width="{w * k:.1f}" height="{h * k:.1f}" viewBox="{x0:.1f} {y0:.1f} {w:.1f} {h:.1f}">{inner}</svg></svg>')
+    return hstack(big, lines, gap=gap)
