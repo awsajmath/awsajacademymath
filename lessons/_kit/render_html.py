@@ -70,7 +70,7 @@ def slide(sec, inner, notes="", answer=""):
 def build(L):
     T = L["title"]; S = []
     # title
-    S.append(slide("Title", f'<div class="titlebox" style="background:{SEC["Title"]}">{esc(T)}</div>'
+    S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
                    f'<div class="ican">{esc(L["ican"])}</div><div class="meta">{esc(L["grade"])} · {esc(L["wrm"])} · {esc(L["ccss"])}</div>',
                    f'SAY: "Today we will learn: {L["ican"]}" Students repeat it (choral, then partner).'))
     # warm-up (both columns)

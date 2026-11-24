@@ -21,7 +21,8 @@ section.on{display:block}
 .bar{margin:28px 0 0;height:84px;border-radius:6px;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-family:Lexend,sans-serif}
 .bar span{font-size:40px;font-weight:700}.bar small{font-size:22px;opacity:.9}
 .badge{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#1F4E8C;color:#fff;font:700 26px Lexend,sans-serif;flex:none}
-.titlebox{margin:230px -50px 0;height:190px;color:#fff;display:flex;align-items:center;justify-content:center;font:700 84px Lexend,sans-serif}
+.titlebox{margin:230px -50px 0;min-height:190px;padding:10px 90px;box-sizing:border-box;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;font:700 84px Lexend,sans-serif}
+.titlebox.long{font-size:60px;margin-top:190px}.titlebox.xlong{font-size:48px;margin-top:170px}
 .ican{text-align:center;font:700 46px Andika,sans-serif;margin-top:46px}
 .meta{position:absolute;bottom:40px;left:0;right:0;text-align:center;color:#888;font-size:22px}
 .wgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-top:16px}

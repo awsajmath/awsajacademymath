@@ -371,6 +371,26 @@
    "ccss": "5.OA.A.2"
   },
   {
+   "id": "G5_2_step_function_machines",
+   "grade": "G5",
+   "title": "2-step function machines",
+   "path": "lessons/g5-2-step-function-machines/",
+   "sheet": "lessons/g5-2-step-function-machines/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 2",
+   "ccss": "5.OA.A.2"
+  },
+  {
+   "id": "G5_Evaluate_expressions_with_brackets",
+   "grade": "G5",
+   "title": "Evaluate expressions with parentheses, brackets and braces",
+   "path": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+   "sheet": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #25",
+   "ccss": "5.OA.A.1"
+  },
+  {
    "id": "G5_Form_expressions",
    "grade": "G5",
    "title": "Form expressions",
@@ -379,6 +399,36 @@
    "slides": 16,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
    "ccss": "6.EE.A.2.A"
+  },
+  {
+   "id": "G5_Order_of_operations",
+   "grade": "G5",
+   "title": "Order of operations",
+   "path": "lessons/g5-order-of-operations/",
+   "sheet": "lessons/g5-order-of-operations/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
+   "ccss": "5.OA.A.1"
+  },
+  {
+   "id": "G5_Solve_multi_step_problems",
+   "grade": "G5",
+   "title": "Solve multi-step problems",
+   "path": "lessons/g5-solve-multi-step-problems/",
+   "sheet": "lessons/g5-solve-multi-step-problems/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
+   "ccss": "4.OA.A.3"
+  },
+  {
+   "id": "G5_Write_and_interpret_numerical_expressions",
+   "grade": "G5",
+   "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+   "path": "lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+   "sheet": "lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/sheet.pdf",
+   "slides": 16,
+   "wrm": "Custom CCSS lesson · #26",
+   "ccss": "5.OA.A.2"
   },
   {
    "id": "K_Addition_add_more",

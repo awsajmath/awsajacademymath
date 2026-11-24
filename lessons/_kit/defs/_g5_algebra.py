@@ -69,15 +69,15 @@ def machine(inp, ops, out, mids=None, back=None, bw=84, bh=72, gap=40, labels=Tr
         for j, lab in enumerate(back):          # j = 0 undoes the last op
             r = len(items) - 1 - j               # from box r back to box r-1
             x1, x2 = xs[r] + bw * 0.3, xs[r - 1] + bw * 0.7
-            d = 30
+            d = 26
             body += (f'<path d="M{x1} {y0} C{x1} {y0+d}, {x2} {y0+d}, {x2} {y0+6}" fill="none" stroke="{RED}" stroke-width="2.6"/>'
                      f'<polygon points="{x2-7},{y0+14} {x2},{y0+2} {x2+7},{y0+14}" fill="{RED}"/>')
             cx, cy = (x1 + x2) / 2, y0 + d * 0.75
             if lab is None:
-                body += f'<rect x="{cx-38}" y="{cy-16}" width="76" height="42" rx="4" fill="#fff" stroke="{RED}" stroke-width="2"/>'
+                body += f'<rect x="{cx-38}" y="{cy-14}" width="76" height="38" rx="4" fill="#fff" stroke="{RED}" stroke-width="2"/>'
             else:
                 body += f'<rect x="{cx-34}" y="{cy-12}" width="68" height="34" fill="#fff"/>' + _txt(cx, cy + 14, lab, 26, RED, "700")
-        H = y0 + 30 * 0.75 + 30
+        H = y0 + 26 * 0.75 + 27
     blank = None in [inp, out] + ops or (mids and None in mids) or (back and None in back)
     return _w(_svg(W, H, body), blank)
 
