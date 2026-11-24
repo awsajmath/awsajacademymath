@@ -159,7 +159,7 @@ BANK = [
     E("equal groups", "Multiply and divide", "G2", "Groups with the same number in each.", ["There are ___ equal groups of ___."], "مجموعات متساوية", "majmu'at mutasawiya",
       syn=["groups of", "groups of 3", "each"], avoid=["lots of", "sets of"]),
     E("multiply", "Multiply and divide", "G2", "Find the total of equal groups.", ["___ × ___ = ___.", "___ groups of ___ is ___."], "ضرب", "darb",
-      syn=["times", "×", "multiply by 3", "10 times"], avoid=["times-ing"]),
+      syn=["times", "×", "multiply by 3"], avoid=["times-ing"]),
     E("product", "Multiply and divide", "G4", "The answer when we multiply.", ["The product of ___ and ___ is ___."], "ناتج الضرب", "natij ad-darb"),
     E("repeated addition", "Multiply and divide", "G2", "Add the same number again and again.", ["___ + ___ + ___ = ___ × ___."], "الجمع المتكرر", "al-jam' al-mutakarrir"),
     E("array", "Multiply and divide", "G2", "Equal rows and equal columns.", ["___ rows of ___ is ___."], "مصفوفة", "masfufa"),
@@ -489,6 +489,9 @@ BANK = [
     E("alternate", "Algebra and patterns", "G4", "Take turns: odd, even, odd, even.", ["The ___ alternate: ___, ___, ___."], "تبادل", "tabadul", "check"),
     E("feature", "Algebra and patterns", "G4", "Something you notice that the rule does not say.", ["A feature is ___."], "ميزة", "miza", "check"),
     E("corresponding", "Algebra and patterns", "G5", "In the same place in both patterns.", ["___ and ___ are corresponding terms."], "متناظر", "mutanazir", "check"),
+    E("arrangement", "Counting", "PK", "The way we lay them out.", ["My arrangement shows ___."], "تنظيم", "tanzim", "check"),
+    E("10 times", "Multiply and divide", "G4", "10 copies of it: each digit moves one place to the left.", ["___ is 10 times ___."], "عشرة أمثال", "'asharat amthal", "check"),
+    E("point", "Geometry", "G4", "An exact place, shown with a dot.", ["Point ___ is on the line."], "نقطة", "nuqta", "check", syn=["points", "endpoint"]),
     # Problem solving
     E("because", "Problem solving", "PK", "The reason why.", ["I know because ___."], "لأن", "li'anna", "check"),
     E("notice", "Problem solving", "PK", "Look and see.", ["I notice ___."], "ملاحظة", "mulahaza", "check"),

@@ -456,6 +456,28 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             if S.w(bx[0]) < .8 * need:
                 add('WARN', pi, S.label(anc, el), 'box-fit', f'answer box {S.w(bx[0]):.0f} mm wide, answer "{ans[q]}" needs about {need:.0f} mm')
 
+    # ---- write-in boxes drawn inside pictures (white outlined rects, not number tracks): landscape too (WARN)
+    seen_svg = set()
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            if not str(el.tag).endswith('svg') or 'Replaced' not in type(b).__name__ or id(el) in seen_svg: continue
+            seen_svg.add(id(el))
+            try:
+                import xml.etree.ElementTree as ET
+                vb = [float(v) for v in re.split(r'[ ,]+', (el.get('viewBox') or '').strip()) if v]
+                if len(vb) != 4 or not vb[3]: continue
+                sc = S.h(b) / vb[3]
+                rects = [r for r in el.iter() if str(r.tag).endswith('rect') and (r.get('fill') or '').lower() in ('white', '#fff', '#ffffff') and r.get('stroke')]
+                sz = [(float(r.get('width') or 0) * sc, float(r.get('height') or 0) * sc) for r in rects]
+                sz = [(w, h) for w, h in sz if 5 < h < 40 and 5 < w < 60]
+                if len(sz) >= 4: continue                    # a number track or chart: square cells
+                bad = [(w, h) for w, h in sz if w < 1.5 * h - .5]
+                if bad:
+                    w, h = bad[0]
+                    add('WARN', pi, S.label(anc, el), 'box-shape', f'write-in box in the picture {w:.0f} x {h:.0f} mm (want width 1.5 x height)')
+            except Exception: pass
+
     # ---- every problem links to its own teacher wording and tools (player guide: LESSON.guideProblems[data-q])
     try:
         import render_html as _RH
