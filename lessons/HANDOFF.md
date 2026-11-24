@@ -55,7 +55,7 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 9. After Tim approves samples: roll out to all 171 lessons (new sheet layout, caps, extra practice, generic money in ~30 defs, teacher notes intro/steps/tools on every problem, spaced warm-ups, spelling, Arabic), render, check, publish to main, check live.
 
 ## Open questions for Tim
-- Page caps (asked 24 Nov 18:10Z): after caps (commit 1dac3c9) samples run PK 3 (cap 2), K 6 (cap 4), G1 5+2 extra, G2 6+2 (cap 5), G3 6+2 (cap 5), G4 5, G5 5. Over because K to G2 two-problem exit tickets need 175 to 235 mm (half page is about 125 mm), PK can't keep ★, ★★, ★★★ plus a half-page exit in 2 pages, and K/G2/G3 I Do + We Do already fill the pages. Asked: one exit problem in K to G2 (or smaller exit boxes)? PK keep only ★ and ★★? Let the last We Do move to Extra Practice?
+- Page caps: ANSWERED 24 Nov 17:57Z, Tim said "Yes" to: one exit ticket problem on the K, G1 and G2 sheets (the rest go to Extra Practice); the last We Do may move to Extra Practice when a sheet is still over its cap; PK4 keeps only the first ★ and ★★ You Do. Being built.
 - Box shape: "twice as tall as wide" literally (2:1), or taller than before with width fitted to the answer (current build)?
 - Money amounts of 100¢ and more: write $1.00 or 100¢?
 - Money tool: a plain-number price counts as whole dollars/riyals when notes are shown. OK?
