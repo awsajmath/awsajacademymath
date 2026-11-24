@@ -1,0 +1,163 @@
+"""Kindergarten · Count from 20 to 50.
+Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 1 teaching slides, worksheet, answers, true or false,
+TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a 21 to 50 hundred-square
+window, base 10 that grows by one cube, and big number tracks forwards, backwards and with both ends missing."""
+import svg
+from lessons import SBOX, choices, yes_no, _gd
+from defs.k_number_bonds_to_10 import wshapes
+from defs._k_w09 import tfn, trk, hwin, b10
+from defs._w07_k import objs, pencils, fr, frs, pick
+
+T = dict(cell=62, h=56, fs=27)
+T2 = dict(cell=56, h=54, fs=25)
+
+L = dict(
+    id="K_Count_from_20_to_50", warm_h=30, check_h=46,
+    tools=["hundred", "numberline", "rod", "cube"],
+    grade="Kindergarten",
+    title="Count from 20 to 50",
+    ican="I can count from 20 to 50, forwards and backwards.",
+    ccss="K.CC.A.1, 1.NBT.A.1",
+    wrm="WRM Year 1 · Spring Block 3 · Step 1",
+    warm_domains=["Count", "Compare", "Shape", "Length"],
+    warm=[
+        dict(low=dict(q=f'How many balls?<div class="vis">{objs("ball", 7, s=38)}</div><p class="big">{SBOX}</p>', a="7", slide="How many balls?"),
+             high=dict(q=f'How many counters?<div class="vis">{tfn(17, cell=22)}</div><p class="big">{SBOX}</p>', a="17", slide="How many counters?")),
+        dict(low=dict(q=f'Circle the <b>bigger</b> number.{choices([7, 5])}', a="7", slide="Which is bigger: 7 or 5?"),
+             high=dict(q=f'Circle the <b>greatest</b> number.{choices([3, 8, 5])}', a="8", slide="Which is greatest: 3, 8 or 5?")),
+        dict(low=dict(q=f'Circle the <b>circle</b>.<div class="vis">{wshapes("square", "circle", "tri")}</div>', a="the circle (2nd shape)", slide="Circle the circle."),
+             high=dict(q=f'Circle the <b>triangle</b>.<div class="vis">{wshapes("rect", "tri_thin", "square")}</div>', a="the thin triangle (2nd shape)", slide="Circle the triangle.")),
+        dict(low=dict(q=f'Circle the <b>shorter</b> pencil.<div class="vis">{pencils(220, 140)}</div>', a="the bottom pencil", slide="Circle the shorter pencil."),
+             high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{pencils(120, 190, 190)}</div>', a="the 2nd and 3rd pencils", slide="Circle the 2 pencils that are the same length.")),
+    ],
+    prereq=[
+        dict(q=f'Count on.<div class="vis">{trk([15, 16, 17, None], cell=50, h=48, fs=24)}</div>', a="18", slide="Count on: 15, 16, 17, ___"),
+        dict(q=f'What comes <b>after</b> 19?<p class="big">{SBOX}</p>', a="20", slide="What comes after 19?"),
+        dict(q=f'Circle <b>fourteen</b>.{choices([41, 14])}', a="14", slide="Which number is fourteen: 41 or 14?"),
+    ],
+    intro=dict(
+        vocab=[("after", "the next number: 1 more"), ("before", "the number just behind: 1 less"), ("forwards · backwards", "count up · count down")],
+        svg=hwin(21, rows=3, cols=10, cell=56, fs=24, shade=(30, 40, 50)),
+        rule="The count keeps going past 20 in the same pattern. After 29 comes 30. After 39 comes 40.",
+        stem="The number after ___ is ___. The number before ___ is ___.",
+    ),
+    ido=[
+        dict(prompt="Add 1 cube each time. Complete the number track.", svg=svg.stack(svg.side_by_side(b10(18, s=12), b10(19, s=12), b10(20, s=12), gap=64), trk([18, 19, 20, None, None, None], **T), gap=14),
+             work=fr("The number after 20 is {B}."), a="21, 22, 23. The number after 20 is 21.",
+             notes="DO: Show 18 in base 10. Add one cube: '19.' Add one more: 'ten ones make a second ten: 20.' SAY: '1 more than 20 is 21.' Fill 21, 22, 23."),
+        dict(prompt="Count forwards. Complete the number track.", svg=trk([40, 41, None, 43, None, 45, None, 47, None, None, 50], **T2),
+             a="42, 44, 46, 48, 49",
+             notes="SAY: 'Forwards: each step is 1 more.' Touch each box: '40, 41, forty-two ...' Slow down at 49, 50."),
+        dict(prompt="Count backwards. Complete the number track.", svg=trk([32, 31, None, None, None, None], **T),
+             work=fr("The number before 30 is {B}."), a="30, 29, 28, 27. The number before 30 is 29.",
+             notes="SAY: 'Backwards: each step is 1 less.' Point down. '32, 31, THIR-TY, twenty-nine.' Keep going the same way past 30."),
+    ],
+    wedo=[
+        dict(prompt="Complete the number track. Start from the numbers you know.", svg=trk([None, None, None, None, 19, 20, 21, None, None, None], cell=54, h=54, fs=25),
+             a="15, 16, 17, 18 · 22, 23, 24",
+             notes="ASK: 'Which numbers do we know?' (19, 20, 21). Count back from 19 to fill the left: 18, 17, 16, 15. Count on from 21 to fill the right."),
+        dict(prompt="Tiny counts up from 24 to 40. Circle the numbers Tiny will say.", work=choices([49, 29, 19, 39]), a="29, 39",
+             notes="ASK: 'Is 49 between 24 and 40?' (no, it is after 40). 'Is 19?' (no, before 24). Partners test each card on the hundred square."),
+        dict(prompt="Ron counts back from 43: “43, 42, 41, 40, 41, 42.” What mistake did Ron make?", svg=trk([43, 42, 41, 40, 41, 42], **T),
+             work=fr("After 40, Ron should say {B}."), a="Ron turned around at 40 and counted forwards. Counting back, 40 then 39.",
+             notes="ASK: 'Forwards or backwards?' Point down. 'After 40, keep going down: 39, 38.' Ron changed direction at the ten."),
+        dict(prompt="Which number is <b>forty-one</b>? Circle it.", work=choices([14, 41, 40]), a="41",
+             notes="Say both slowly: 'four-TEEN, for-TY-one.' ASK: 'Forty-one: 4 tens and 1 more.' Point to 41 on the hundred square."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count forwards. Complete the number track.", svg=trk([26, 27, None, None, None, None], **T), a="28, 29, 30, 31"),
+        dict(stars=1, prompt="Count forwards. Complete the number track.", svg=trk([45, 46, None, None, None, 50], **T), a="47, 48, 49"),
+        dict(stars=1, prompt="Count backwards. Complete the number track.", svg=trk([28, 27, None, None, None, None], **T), a="26, 25, 24, 23"),
+        dict(stars=2, prompt="Complete the number track.", svg=trk([None, 41, 42, 43, None, None], **T), a="40 · 44, 45"),
+        dict(stars=2, prompt="Count backwards. Complete the number track.", svg=trk([None, 36, 35, 34, None, None], **T), a="37 · 33, 32"),
+        dict(stars=2, prompt="Fill in the numbers.", work=frs("The number before 31 is {S}.", "The number after 47 is {S}.", "The two numbers after 29 are {S} and {S}."),
+             a="30 · 48 · 30 and 31"),
+        dict(stars=3, prompt="This track counts backwards. Complete it.", svg=trk([None, None, None, 24, 23, None, None, None], **T2), a="27, 26, 25 · 22, 21, 20"),
+        dict(stars=3, prompt="Jo counts forwards from 21 to 36. Mo counts backwards from 36 to 21. Will they both say 29?",
+             work=fr("Jo says 29: " + pick("Yes", "No")) + fr("Mo says 29: " + pick("Yes", "No")), a="Yes and yes. 29 is between 21 and 36, so both say it."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Fill in the track: 38, 39, ___, ___, 42.", svg=trk([38, 39, None, None, 42], **T), work=fr("38, 39, {S}, {S}, 42"), a="40, 41"),
+        dict(wide=True, prompt="What comes before 44? What comes after 32?", work=frs("Before 44 is {B}.", "After 32 is {B}."), a="43 · 33"),
+    ],
+)
+
+# ---------- Guide D (Y1 Spr B3 Step 1), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 3 · Step 1 · Count from 20 to 50"
+L["guide_url"] = "https://drive.google.com/file/d/1V7yzkURAV8hY1NzO4pyVKWhDiawjE4kA/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Past 20 the count keeps the same 1 more, 1 less pattern, so we count forwards and backwards from 20 to 50: “The number after ___ is ___. The number before ___ is ___.”</p>
+<div class="dnm"><b>Do not miss:</b> keep going the same way through 30 and 40 (39, 40, 41). Thir-TEEN is not thir-TY; 14 is not 41.</div>
+<h4>Key model</h4><p>A number track and the 21 to 50 hundred square; base 10 shows the number growing by 1 cube.</p>
+<h4>Avoid</h4><p>Turning this into tens and ones (place value comes later). Turning around at a ten (40, 41 when counting back).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count on to 20: 15, 16, 17, 18.</li><li>The number after 19 is 20.</li><li>Fourteen is 14, not 41.</li></ul>
+<div class="dnm"><b>Gate:</b> if counting on and back to 20 is not fluent, stay here. Run the TA pre-teach: chant 0 to 20 and back, order shuffled 1 to 20 cards, find the hidden card.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>after</b> = the next number (1 more)</li><li><b>before</b> = the number just behind (1 less)</li><li><b>forwards · backwards</b> = count up · count down (point up, point down)</li></ul>
+<h4>Teacher words</h4><ul><li>“What number comes after ___?”</li><li>“Are we counting forwards or backwards?”</li><li>“After 29 comes ... keep going the same way.”</li></ul>
+<h4>Routine</h4><p>Point to it, say it, move one box, write it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Build 18 to 23 with base 10: one more cube each time.</li><li>Count on in 1s from 40 to 50.</li><li>Count back in 1s from 32.</li><li>Slow down at each ten.</li></ol>
+<h4>Watch for</h4><ul><li><b>Back to 20 after 29:</b> “After 29 is 30. The count keeps growing.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to a box and says forwards or backwards. B says the next number. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Says Tiny will say 49:</b> “Tiny stops at 40. Is 49 before 40?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 1 to 50 grid on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: count on and back from 20 to 50, and say the number before and after. Leave the both-ends track and Jo and Mo (★★★) until one-ended tracks are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li><li>43 and 33: before and after past 20.</li></ul>
+<h4>Show call</h4><p>Show the track 36, 37, 38, 39, 14, 41, 42. “True or false? Which number is wrong?” (False: 14 should be 40.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.” “I am counting forwards / backwards.”</p><h4>Support</h4><p>A 1 to 50 grid and a counter to move on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: touch and count each ball once, and count on from 10 in the second frame; find both numbers on a number track; trace each shape with a finger; lay real pencils side by side.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on to 20.", say="“Count on from 15.”", ell="Choral count with a finger on each box.", tier2="Use a 0 to 20 number line; hop one mark at a time.",
+        watch="Starting again from 1. Response: “Start at 15. Say the next one.”"),
+    _gd(point="After 19 comes 20.", say="“What comes after 19?”", ell="Frame: “After 19 comes 20.”", tier2="Fill two ten frames: 19, then one more makes 20.",
+        watch="Saying 10 or 110. Response: “19, then two full tens: twenty.”", stuck="Gate: if this breaks, run the TA pre-teach chant to 20 and back first."),
+    _gd(point="Teen numbers: say and write them the right way round.", say="“Four-TEEN. Which card?”", ell="Say “fourteen” and “forty-one” slowly side by side.", tier2="Build 14 with 1 ten and 4 ones.",
+        watch="Circling 41. Response: “Fourteen is 1 ten and 4. Which card starts with 1?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Each step forwards is 1 more; each step back is 1 less, right through 30 and 40.", ell="Pre-teach 3 words: after, before, forwards and backwards. Point up for forwards, down for backwards.",
+                       student="“The number after ___ is ___. The number before ___ is ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Keep the 21 to 50 grid in front of students. Move a counter one box at a time.")
+for p, g in zip(L["ido"], [
+    _gd(point="1 more cube each step; ten ones make a new ten.", say="“1 more than 20 is 21.”", student="“The number after 20 is 21.”", ell="Chorus each number as a cube is added.",
+        tier2="Add real cubes to a base 10 model.", watch="Writing 30 after 20. Response: “Add just 1 cube. 20, then 21.”"),
+    _gd(point="Count forwards in 1s to 50.", say="“Each step is 1 more.”", student="“After 49 comes 50.”", ell="Touch each box and say it together.",
+        tier2="Cover all but the next box.", watch="Writing 410 after 49. Response: “After 49 comes a new ten: fifty.”"),
+    _gd(point="Count backwards in 1s past 30.", say="“Keep going the same way: 30, 29.”", student="“The number before 30 is 29.”", ell="Point down while counting back.",
+        tier2="Move a counter left one box each time on the 21 to 50 grid.", watch="Writing 31 after 30 (turns around). Response: “Backwards. 1 less than 30?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Work outwards from the numbers you know.", say="“Which numbers do we know?”", student="“The number before 19 is 18.”", ell="Frame: “Before ___ is ___.”",
+        tier2="Cover the right half while filling the left.", watch="Starting at 1 and counting up. Response: “Start at 19. Step one box left.”"),
+    _gd(point="Use the start and end of a count.", say="“Is 49 between 24 and 40?”", student="“Tiny will say 29.”", ell="Teach “between” with two hands.",
+        tier2="Find 24 and 40 on the grid; slide a finger from one to the other.", watch="Circling 49 or 19. Response: “Where does Tiny start? Where does Tiny stop?”"),
+    _gd(point="Keep the same direction past a ten.", say="“Forwards or backwards?”", student="“After 40, Ron should say 39.”", ell="Point down for backwards.",
+        tier2="Move a counter back on the grid: 43, 42, 41, 40, 39.", watch="Writing 41. Response: “Backwards means smaller. 1 less than 40?”"),
+    _gd(point="Forty-one is 41, not 14.", say="“for-TY-one.”", student="“Forty-one is 41.”", ell="Stretch the endings: four-TEEN, for-TY.",
+        tier2="Build 41 with base 10: 4 tens and 1.", watch="Circling 14. Response: “Forty: 4 tens. Which card starts with 4?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Count forwards past 30.", ell="Say each number aloud as you write.", tier2="Use the 21 to 50 grid.", steps="1. Start at 27. 2. Count on: 28, 29. 3. Slow down: 30, 31.",
+        tell="“After 29 comes 30.”", watch="Writing 210 after 29. Response: “After 29 comes a new ten: thirty.”"),
+    _gd(point="Count forwards to 50.", ell="Read the last box: fifty.", tier2="Cover all but the next box.", steps="1. Start at 46. 2. Count on: 47, 48, 49. 3. Check: 50 is next.",
+        tell="“Your last number must come before 50.”", watch="Writing 410. Response: “After 49 comes 50.”"),
+    _gd(point="Count backwards.", ell="Point down: backwards.", tier2="Move a counter back on the grid.", steps="1. Start at 27. 2. 1 less each box: 26, 25, 24, 23.",
+        tell="“Backwards: the numbers get smaller.”", watch="Writing 28, 29 (turns around). Response: “Are we counting forwards or backwards?”"),
+    _gd(point="★★ Fill both sides of a forwards track.", ell="Frame: “Before 41 is 40.”", tier2="Fill the right side first, then the left.", steps="1. Before 41: 40. 2. After 43: 44, 45.",
+        tell="“Start from a number you know.”", watch="Writing 39 in the first box. Response: “Just 1 before 41.”"),
+    _gd(point="★★ Fill both sides of a backwards track.", ell="Point down for backwards.", tier2="Read the track aloud first: 36, 35, 34.", steps="1. The track counts back. 2. Before 36 on this track: 37. 3. After 34: 33, 32.",
+        tell="“Check which way the track goes.”", watch="Writing 35 in the first box. Response: “This track goes down. What comes just before 36 here?”"),
+    _gd(point="★★ Before and after past 20.", ell="Frames: “Before 31 is ___.”", tier2="Use the grid: one box left, one box right.", steps="1. Before 31: 30. 2. After 47: 48. 3. After 29: 30, 31.",
+        tell="“Before is 1 less. After is 1 more.”", watch="Writing 32 for before 31. Response: “Before means 1 less.”"),
+    _gd(point="★★★ A backwards track with both ends missing.", ell="Say the track aloud, going down.", tier2="Cover all but one empty box at a time.", steps="1. The track goes down: 24, 23. 2. Left side: 25, 26, 27. 3. Right side: 22, 21, 20.",
+        tell="“Find 24 and step out both ways.”", watch="Writing 21, 22, 23 on the left. Response: “Which way does this track go?”", reveals="Works outwards in both directions. Skip if overloaded."),
+    _gd(point="★★★ Direction does not change the numbers you say.", ell="Frame: “Yes, because 29 is between 21 and 36.”", tier2="Count both ways on the grid with a finger.", steps="1. Is 29 between 21 and 36? 2. Yes. 3. Both say 29.",
+        tell="“Forwards or backwards, you pass the same numbers.”", watch="Saying Mo will not say 29. Response: “Count back from 36. Do you pass 29?”", reveals="Sees that counting back says the same numbers. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Count on across 40.", reveals="40, 41. Students who write 14 or 310 need tomorrow's pre-teach.", ell="Read the numbers aloud.",
+        tier2="Read aloud; allow the grid.", watch="Writing 14 for 40. Note it; do not correct during the exit ticket."),
+    _gd(point="Say the number before and after.", reveals="43 and 33.", ell="Read “before” and “after” aloud with the gesture.",
+        tier2="Read aloud; let them point on the grid.", watch="Swapping before and after (45, 31). Note it for tomorrow."),
+]): p["guide"] = g
