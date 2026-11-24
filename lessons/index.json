@@ -181,6 +181,16 @@
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
   {
+   "id": "G2_Multiplication_equal_groups",
+   "grade": "G2",
+   "title": "Multiplication - equal groups",
+   "path": "lessons/g2-multiplication-equal-groups/",
+   "sheet": "lessons/g2-multiplication-equal-groups/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 1",
+   "ccss": "2.OA.C.4, 3.OA.A.1"
+  },
+  {
    "id": "G2_Multiply_by_3",
    "grade": "G2",
    "title": "Multiply by 3",
@@ -251,6 +261,16 @@
    "ccss": "2.OA.C.4, 3.OA.C.7"
   },
   {
+   "id": "G2_Use_arrays",
+   "grade": "G2",
+   "title": "Use arrays",
+   "path": "lessons/g2-use-arrays/",
+   "sheet": "lessons/g2-use-arrays/sheet.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 3 · Autumn Block 3 · Step 2",
+   "ccss": "2.OA.C.4"
+  },
+  {
    "id": "G3_Add_fractions_and_mixed_numbers",
    "grade": "G3",
    "title": "Add fractions and mixed numbers",
@@ -269,6 +289,16 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
    "ccss": "3.NF.A.1, 4.NF.B.3"
+  },
+  {
+   "id": "G3_Equivalent_fraction_families",
+   "grade": "G3",
+   "title": "Equivalent fraction families",
+   "path": "lessons/g3-equivalent-fraction-families/",
+   "sheet": "lessons/g3-equivalent-fraction-families/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 3 · Step 10",
+   "ccss": "3.NF.A.3.B, 4.NF.A.1"
   },
   {
    "id": "G3_Estimate_on_a_number_line_to_10000",
