@@ -4,7 +4,7 @@ whole unit, or by repeated measurements of the same object), its EE M.EE.2.MD.9 
 sorted objects (e.g., line up different colored toy cars)."), MW4K "Length · 02 Measuring Objects with a Ruler Customary
 Units", "Length · 01 Measuring Objects with a Ruler Metric Units" and "Data & Graphs · 18 Drawing Tally and Word
 Problems" (ideas only, all redrawn). Pictures: sets of objects over one ruler and data tables to fill in or read."""
-from lessons import BOX, SBOX, choices, _gd
+from lessons import BOX, SBOX, choices, _gd, coins_svg
 from defs._cc_b2 import (measure, measure_set, table, nl_arrow, frame, vis, finish, sheet_guide, warm_guide)
 
 NL = lambda a, b, marks=(): {"k": "numberline", "from": a, "to": b, "step": 1, "labels": "all", "marks": list(marks)}
@@ -21,7 +21,7 @@ L = dict(
     wrm="Custom CCSS lesson · #17",
     student_intro="In this lesson we will measure objects and write the lengths in a table.",
     warm4=[
-        dict(q=f'<p class="big">6 + 9 = {SBOX}</p>', a="15", slide="6 + 9 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Count the money.<div class="vis">{coins_svg([25, 5, 1], grade="Grade 2")}</div><p class="frame">{BOX} dirhams</p>', a="31 dirhams", slide="Count the money: 25 dh, 5 dh, 1 dh. ___ dirhams", strand="Money", when="last term"),
         dict(q=f'Count in 5s.<p class="big">25, 30, 35, {SBOX}</p>', a="40", slide="Count in 5s: 25, 30, 35, ___", strand="Counting", when="last term"),
         dict(q=f'<p class="big">4 × 7 = {SBOX}</p>', a="28", slide="4 × 7 = ___", strand="Multiply", when="last month", calc=True),
         dict(q=f'<p class="big">65 − 40 = {SBOX}</p>', a="25", slide="65 − 40 = ___", strand="Add and subtract", when="last term", calc=True),
@@ -38,7 +38,7 @@ L = dict(
         stem="The ___ is about ___ inches. I write ___ in the table.",
     ),
     ido=[
-        dict(prompt="1. Find the length of each object. 2. Write the lengths in the table.", wide=True,
+        dict(multistep=False, prompt="1. Find the length of each object. 2. Write the lengths in the table.", wide=True,
              svg=measure_set([("A", "pencil", 6.1), ("B", "crayon", 2.9), ("C", "eraser", 2.2)], "in", n=7),
              work=vis(table(["Object", LEN_IN], [["A pencil", None], ["B crayon", None], ["C eraser", None]], w=TW)), a="A pencil 6 · B crayon 3 · C eraser 2"),
         dict(prompt="Circle the longest object in the table.", svg=table(["Object", LEN_IN], [["pencil", 6], ["crayon", 3], ["eraser", 2]], w=TW),
@@ -48,7 +48,7 @@ L = dict(
              work=frame(f'{BOX} children'), a="3 children"),
     ],
     wedo=[
-        dict(prompt="1. Find the length of each object. 2. Write the lengths in the table.",
+        dict(multistep=False, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
              svg=measure_set([("A", "ribbon", 8.1), ("B", "stick", 4.9), ("C", "glue", 7.2)], "cm", n=10),
              work=vis(table(["Object", LEN_CM], [["A ribbon", None], ["B stick", None], ["C glue", None]], w=TW)), a="A ribbon 8 · B stick 5 · C glue 7"),
         dict(prompt="Circle the name with the shortest pencil.", svg=table(["Name", LEN_IN], [["Omar", 5], ["Sara", 7], ["Ali", 4], ["Noor", 7]], w=TW),
@@ -59,14 +59,14 @@ L = dict(
              svg=table([LEN_IN, "How many"], [[4, None], [5, None], [6, None]], w=(150, 130)), work="", a="4: 1 · 5: 1 · 6: 3"),
     ],
     youdo=[
-        dict(stars=1, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
+        dict(stars=1, multistep=False, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
              svg=measure_set([("A", "straw", 4.1), ("B", "crayon", 2.9)], "in", n=5),
              work=vis(table(["Object", LEN_IN], [["A straw", None], ["B crayon", None]], w=TW)), a="A straw 4 · B crayon 3"),
         dict(stars=1, prompt="Circle the longest object in the table.", svg=table(["Object", LEN_CM], [["eraser", 4], ["glue", 8], ["ribbon", 10]], w=TW),
              work="", a="ribbon (10 cm)"),
         dict(stars=1, prompt="Find the length of the marker.", svg=table(["Object", LEN_IN], [["brush", 7], ["marker", 5], ["straw", 6]], w=TW),
              work=frame(f'{BOX} inches'), a="5 inches"),
-        dict(stars=2, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
+        dict(stars=2, multistep=False, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
              svg=measure_set([("A", "eraser", 3.8), ("B", "crayon", 7.1), ("C", "stick", 9.2)], "cm", n=10),
              work=vis(table(["Object", LEN_CM], [["A eraser", None], ["B crayon", None], ["C stick", None]], w=TW)), a="A 4 · B 7 · C 9"),
         dict(stars=2, prompt="The lengths are 3, 5, 3, 4, 3 inches. Complete the table.",
@@ -80,7 +80,7 @@ L = dict(
              work=frame(f'{BOX} inches'), a="3 inches (7 − 4)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
+        dict(wide=True, multistep=False, prompt="1. Find the length of each object. 2. Write the lengths in the table.",
              work=vis(measure_set([("A", "pencil", 5.1), ("B", "crayon", 3.8)], "in", n=6)) + vis(table(["Object", LEN_IN], [["A pencil", None], ["B crayon", None]], w=TW)),
              a="A pencil 5 · B crayon 4"),
         dict(wide=True, prompt="Circle the shortest object in the table.",

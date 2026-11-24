@@ -68,3 +68,20 @@
 - [other] warm-up boxes 1 (13 − 5) and 4 (52 − 28) one strand -> box 1 now "Count the money" (10 + 10 + 5 + 5 dh = 30 dirhams); Rotate line and warm guide updated
 - [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
 - [teacher-notes] 13 Points were bare ("Closer to 3.", "A 3, B 5, C 4.") -> say why (the end is past / before the middle, so it is closer to ...; each object starts at 0)
+
+## G2_Metres_centimetres_and_millimetres
+- [layout-overflow] Check A, B "1 cm = [ ] mm", "1 m = [ ] cm" ran out of their third-width cells (overflow + split FAIL) -> "Write how many mm are in 1 cm. [ ] mm" / "Write how many cm are in 1 m. [ ] cm"
+- [repeat] Exit 1 (mm in 1 cm, cm in 1 m) repeated We Do 3 / You Do 4 and failed num-size -> now "Write <, > or =. 50 cm [ ] 1 m" (<); notes and guide updated
+- [layout-pages] exit 2 was pushed to Extra Practice -> both exit problems half width; both on the exit half page
+- [spelling-style] UK spelling FAIL from the TITLE -> not fixed: title stays
+
+## G2_Partition_rectangle_rows_columns_squares
+- [other] warm-up boxes 1 (9 + 8) and 4 (345 + 30) one strand -> box 1 now "Circle the time" (4 o'clock; not geometry, the lesson's domain); Rotate line and warm guide updated
+- [teacher-notes] 19 Points were bare ("3 rows of 5 = 15.", "4 squares.") -> say why (every row has the same number of same-size squares, so add the rows; Hamad counted only 2 rows)
+- [layout-pages] exit 2 sits in Extra Practice (renderer exit rule: exit too tall for half a page); tried half-width exits, renderer still keeps one -> left (allowed by Q6)
+
+## G2_Read_write_numbers_to_1000
+- [ccss-test-type] NBT test Q12 ("Explain why 325 = 300 + 20 + 5", exit) missing -> exit 2 (602 numeral; the 0 placeholder is still in You Do 6) replaced by "Explain why 325 = 300 + 20 + 5. Complete." 325 has [3] hundreds [2] tens [5] ones; notes and guide updated; both exits half width so both stay on the sheet
+- [layout-overflow] Check B "100 = [ ] tens" crossed its cell edge (overflow + split FAIL) -> "Write how many tens are in 100. [ ] tens"
+- [other] warm-up boxes 1 (8 + 7) and 4 (56 − 23) one strand -> box 1 now "Circle the time" (half past 7); Rotate line and warm_domains updated
+- [teacher-notes] 20 Points were labels ("Words to numeral.", "0 holds a place.") -> each says why (each digit is worth its place; 0 holds the tens place so 605 not 65; a flat is 10 rods)

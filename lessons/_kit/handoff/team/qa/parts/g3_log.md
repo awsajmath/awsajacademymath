@@ -21,6 +21,7 @@
 - [layout-overflow] Check A picture off center (check_layout FAIL), Check B squeezed to a thin column with tiny frames -> smaller Check A picture, bigger Check B frames; both cells share the row; 0 FAIL
 - [picture-mismatch] We Do 1 to 3 "Show double 3/2/5": the ten frame already showed both rows, so the picture gave the answer -> top row only, the class builds the bottom row
 - [repeat] warm-up box 4 "Circle the double" (2|2 and 2|3 hands) was the same task as Check B -> warm-up box 4 is "Count the apples and 1 more" (6, 1 more)
+- [spelling-style] "ladybird" in the You Do ★ note -> "ladybug"
 
 ## PK_Even_and_odd_sharing
 - [picture-mismatch] You Do ★ "Count the 2 equal groups. Circle even or odd." and ★★ "Find the 1 left over. Circle even or odd." gave the answer in the prompt -> both "Count each plate. Circle even or odd."
@@ -91,3 +92,12 @@
 ## PK_Find_2_D_shapes_within_3_D_shapes_summer
 - [repeat] exit "Find the flat face of the tin. Circle its shape." was the same item as You Do ★ (Extra) "Circle the face of the tin." -> exit uses the cone (circle face; triangle as the tempting wrong choice); answer, steps, tool, tier2, watch updated
 - [picture-mismatch] We Do 1 clue "2 circle faces, curved surface": the cylinder was drawn next to the clue (gave the answer) -> 3 shapes to choose from (cube, cylinder, pyramid)
+
+## PK_Find_6_7_and_8
+- [picture-mismatch] You Do ★★ "Color 7 balls." but the picture shows plain circles -> "Color 7 circles." (answer and note updated)
+- [repeat] Learn picture (ten frame 7, dice 6, 8 chicks) showed the exact cards and answers of We Do 3 -> ten frame 6, 7 chicks, 8 fingers
+- [layout-overflow] warm-up answers slide: long answers drawn over the pictures -> "the night (right)", "the right picture"
+
+## PK_Find_9_and_10
+- [picture-mismatch] You Do ★★★ answer "9 rings colored" but the prompt and picture say circles -> "9 circles colored"
+- [spelling-style] watch "the grey bead" -> "the gray bead"

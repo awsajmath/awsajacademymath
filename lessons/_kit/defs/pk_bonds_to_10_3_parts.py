@@ -22,7 +22,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 10",
     warm_domains=["Position", "Number"],
     prereq=[
-        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(tenframe(6, s=40), numcards([3, 4, 5], w=48, h=58, fs=38), gap=14))}', a="4",
+        dict(q=f'Count the gaps. Circle how many more make 10.{V(stack(tenframe(6, s=60), numcards([3, 4, 5], w=60, h=72, fs=46), gap=18).replace(' data-write="1"', '').replace('fill="white"', 'fill="#fffdf7"'))}', a="4",
              slide="Count the gaps. Circle how many more make 10."),
         dict(q=f'Count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Count all the ducks."),
     ],

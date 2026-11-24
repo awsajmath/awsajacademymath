@@ -76,3 +76,22 @@
 - [wording-sped-ell] "True or false?" and "What flat shape is ...?" prompts -> "Circle True or False. Count the sides." / "Circle the flat shape on ..."
 - [spelling-style] check_layout FAIL: "recognise" -> not fixed: lesson TITLE (needs a check_layout title exemption)
 - [omission] We Do 4 (flat face of a can) and You Do 8 (flat face of a cube) dropped by the Extra cap -> not fixed: K.G.A.3 flat/solid is still in Check A
+
+## K_Sort_2D_shapes
+- [layout-overflow] Warm-up 3 "What comes after 29? [box]" num-size FAIL -> number track 28, 29, ___ "Write the number after 29."
+- [repeat] Exit 2 "This square is turned. Is it still a square?" repeated Check C -> exit 2 names a group of squares (some turned): "Circle the label for this group." (notes + guide)
+- [wording-sped-ell] "How are the shapes sorted? Circle it.", "Is Max correct?", Check C -> "Circle how the shapes are sorted.", "... Circle Yes or No."
+- [omission] We Do 4, You Do 6 and You Do 8 dropped by the Extra cap -> not fixed (sorting pictures take full rows)
+
+## K_Sort_count_find_total
+- [layout-overflow] Warm-up 3 "15, 14, 13, [box]" num-size FAIL -> number track
+- [ccss-test-type] MD test Q5 (one mixed row, sort by coloring, count each kind and the total) missing -> new You Do 2: "Color the cars red. Color the balls blue. Count each group. Find the total." (7 white pictures, frames cars / balls / Total); it replaces the red/blue cars hoops that repeated I Do 2 (red/blue balls); placed so the Extra cap does not drop it
+- [omission] We Do 4, You Do 6 and You Do 8 dropped by the Extra cap -> not fixed
+
+## K_Subtraction_on_a_number_line
+- [repeat] Exit 2 "The jumps show 7 − 3" repeated I Do 1 (7 − 3 on the same line) -> 8 − 3, choices 3 / 5 (notes + guide)
+- [layout-overflow] Extra You Do 3 "[] − [] = []" wrapped and sat off center (center FAIL) -> one big-type line
+- [spelling-style] Learn chip read "take away = − : some go away" -> "take away −" = "some go away"
+- [wording-sped-ell] Warm-up 4 "What number is the arrow on?" (shared helper warrow) -> overridden in the def: "Write the number the arrow is on."
+- [layout-fill] the 0 to 10 number lines in half cells are small (Check B, We Do, You Do) -> not fixed: full rows would push the K sheet over 4 pages
+- [omission] We Do 3 (write the subtraction for 10 back 4) and We Do 4 (Sam's stickers) dropped by the Extra cap -> not fixed

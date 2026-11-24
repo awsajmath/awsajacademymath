@@ -5,7 +5,8 @@ use the site's approaching-level band for 2.G.A.2 (rows and columns of squares t
 in rows) and concrete square tiles. No MW4K sheet is listed for this lesson. Pictures: rectangles in rows and columns,
 rectangles with tick marks (students draw the lines), rectangles with only the rows or only the columns drawn, and a
 rectangle in parts that are not the same size (a non-example)."""
-from lessons import BOX, SBOX, yes_no, coins_svg, _gd
+import svg
+from lessons import BOX, SBOX, yes_no, coins_svg, choices, _gd
 from defs._cc_b2 import (rect_grid, tally, frame, vis, finish, sheet_guide, warm_guide)
 
 ROWS = frame(f'{SBOX} rows') + frame(f'{SBOX} in each row') + frame(f'{BOX} squares')
@@ -21,7 +22,7 @@ L = dict(
     wrm="Custom CCSS lesson · #21",
     student_intro="In this lesson we will split a rectangle into rows and columns of squares. We will count the squares.",
     warm4=[
-        dict(q=f'<p class="big">9 + 8 = {SBOX}</p>', a="17", slide="9 + 8 = ___", strand="Add and subtract", when="fluency", calc=True),
+        dict(q=f'Circle the time.<div class="vis">{svg.clock(4, 0)}</div>{choices(["4 o’clock", "half past 4"])}', a="4 o’clock", slide="Circle the time: 4 o’clock or half past 4?", strand="Time", when="last term"),
         dict(q=f'Count the tally marks.<div class="vis">{tally(7)}</div><p class="big">{SBOX}</p>', a="7", slide="How many tally marks?", strand="Data", when="last week"),
         dict(q=f'How much money?<div class="vis">{coins_svg([10, 10, 5, 1])}</div><p class="big">{SBOX} dirhams</p>', a="26 dirhams", slide="10 dh + 10 dh + 5 dh + 1 dh = ___ dirhams", strand="Money", when="last month"),
         dict(q=f'<p class="big">345 + 30 = {SBOX}</p>', a="375", slide="345 + 30 = ___", strand="Add and subtract", when="last term", calc=True),
@@ -67,9 +68,9 @@ L = dict(
              work=yes_no(), a="No: 4 + 4 + 4 + 4 = 16 squares"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
+        dict(prompt="1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
              work=vis(rect_grid(2, 4, cell=50, mode="ticks")) + frame(f'{BOX} squares'), a="8 squares"),
-        dict(wide=True, prompt="Count the rows. Count the squares in one row. Count all the squares.",
+        dict(prompt="Count the rows. Count the squares in one row. Count all the squares.",
              work=vis(rect_grid(4, 3, cell=40)) + ROWS, a="4 rows of 3 · 12 squares"),
     ],
 )
@@ -81,7 +82,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> the squares must be the same size; lines go from side to side; count row by row (repeated addition).</div>
 <h4>Key model</h4><p>A rectangle with tick marks on its sides; join the ticks with a ruler to make rows and columns.</p>
 <h4>Avoid</h4><p>Counting squares one by one with no rows. Freehand lines that make different sizes.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: add facts, tally marks, money, add tens.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: time, tally marks, money, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count squares in a rectangle.</li><li>Repeated addition: 4 + 4 + 4.</li><li>Same size or not.</li></ul>
 <div class="dnm"><b>Gate:</b> if 4 + 4 + 4 is not secure, count each row with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = squares going across</li><li><b>column</b> = squares going down</li><li><b>square</b> = 4 sides the same length</li></ul>
@@ -97,7 +98,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Show a rectangle with uneven columns. “Are these same-size squares? How do you know?”</p>""",
     "Sheet": sheet_guide("“There are ___ rows of ___.” “___ + ___ + ___ = ___ squares.”", "Rulers, square tiles, grid paper."),
 }
-L["warm_guide"] = warm_guide(["add facts", "tally marks", "money", "add tens"], "Give counters for box 1, play coins (dh) for box 3 and base ten for box 4.")
+L["warm_guide"] = warm_guide(["time", "tally marks", "money", "add tens"], "Give a clock for box 1, play coins (dh) for box 3 and base ten for box 4.")
 L["learn_guide"] = _gd(
     intro="In this lesson we will split a rectangle into rows and columns of squares.",
     point="Rows go across, columns go down; all the squares are the same size.",
@@ -108,91 +109,91 @@ L["learn_guide"] = _gd(
 
 finish(L, {
     "prereq": [
-        dict(intro="We count the squares.", point="Count each row: 3 + 3 = 6.",
+        dict(intro="We count the squares.", point="Each row has the same number of squares, so add the rows: 3 + 3 = 6.",
              steps=["Count the top row: 3.", "Count the bottom row: 3.", "3 + 3 = 6."],
              ell="Frame: “There are ___ squares.”", tier2="Put a counter on each square.",
              watch="Writing 5 (missing one). Response: “Touch each square once.”", tools=GR(2, 3),
              stuck="Gate: if counting is not secure, use tiles."),
-        dict(intro="We add the same number 3 times.", point="4 + 4 + 4 = 12.",
+        dict(intro="We add the same number 3 times.", point="Equal groups: 3 groups of 4 is 4 + 4 + 4 = 12. This is how we add the rows.",
              steps=["4 + 4 = 8.", "8 + 4 = 12."],
              ell="Frame: “4 + 4 + 4 = ___.”", tier2="Count on in 4s with counters.",
              watch="Writing 8 (only two 4s). Response: “How many 4s? Point to each one.”", tools=[{"k": "numberline", "from": 0, "to": 12, "step": 1, "labels": "all", "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"]]}]),
-        dict(intro="We check if the parts are the same size.", point="The parts are not the same size.",
+        dict(intro="We check if the parts are the same size.", point="Squares in a partition must be the same size; these parts are not, so No.",
              steps=["Look at each part.", "One is thin, one is wide.", "Circle No."],
              ell="Frame: “The parts are / are not the same size.”", tier2="Cut out the parts and lay them on top of each other.",
              watch="Circling Yes because there are 3 parts. Response: “Same number is not same size.”"),
     ],
     "ido": [
-        dict(intro="We count the rows and the squares.", point="2 rows of 4: 4 + 4 = 8.",
+        dict(intro="We count the rows and the squares.", point="Every row has 4 same-size squares, so add the rows: 2 rows of 4 is 4 + 4 = 8.",
              steps=["Sweep across: 2 rows.", "Count one row: 4.", "Add the rows: 4 + 4 = 8."],
              say="“Rows go across. How many in each row?”", student="“There are 2 rows of 4. That is 8 squares.”",
              ell="Sweep a hand across for “row”. Frame: “There are ___ rows of ___.”", tier2="Cover all but one row with paper.",
              watch="Writing 4 rows of 2 (columns). Response: “Rows go across. Sweep your hand across.”", tools=GR(2, 4)),
-        dict(intro="We draw the lines, then count.", point="Join the ticks: 3 rows of 3 = 9.",
+        dict(intro="We draw the lines, then count.", point="Join the ticks across and down: each row then has 3 same-size squares, so 3 + 3 + 3 = 9.",
              steps=["Join the ticks across with a ruler.", "Join the ticks down.", "Check: same size.", "Count: 3 + 3 + 3 = 9."],
              say="“Tick to tick, side to side.”", student="“3 rows of 3 is 9 squares.”",
              ell="Gesture across, then down. Frame: “I draw a line from ___ to ___.”", tier2="Lay 9 square tiles on the rectangle first.",
              watch="Freehand lines that make different sizes. Response: “Use the ruler and the ticks.”", tools=GR(3, 3)),
     ],
     "wedo": [
-        dict(intro="We count the rows and the squares.", point="3 rows of 5 = 15.",
+        dict(intro="We count the rows and the squares.", point="Every row has 5 squares, so add the rows: 5 + 5 + 5 = 15.",
              steps=["Count the rows: 3.", "Count one row: 5.", "5 + 5 + 5 = 15."],
              ell="Partners: A says the rows, B says the total.", tier2="Count on in 5s on fingers.",
              watch="Writing 5 rows of 3. Response: “Rows go across.”", tools=GR(3, 5)),
-        dict(intro="We draw 2 rows and 3 columns.", point="6 same-size squares.",
+        dict(intro="We draw 2 rows and 3 columns.", point="Lines across make 2 rows, lines down make 3 columns: each row has 3 squares, so 3 + 3 = 6.",
              steps=["One line across.", "Two lines down.", "Count: 3 + 3 = 6."],
              ell="Frame: “There are ___ squares.”", tier2="Tiles first, then lines.",
              watch="Drawing 3 lines across. Response: “2 rows needs 1 line across.”", tools=GR(2, 3)),
-        dict(intro="We check: same-size squares?", point="The parts are different sizes: No.",
+        dict(intro="We check: same-size squares?", point="Squares must be the same size; these parts are different sizes, so No.",
              steps=["Look at each part in the top row.", "Are they the same width?", "Circle No."],
              ell="Frame: “The parts are not the same size.”", tier2="Measure two parts with a strip of paper.",
              watch="Circling Yes. Response: “Is the first part as wide as the last part?”"),
-        dict(intro="We draw the rows, then count.", point="4 rows of 2 = 8.",
+        dict(intro="We draw the rows, then count.", point="Lines across make 4 rows; each row has 2 squares, so 2 + 2 + 2 + 2 = 8.",
              steps=["Join the ticks across: 3 lines.", "Count one row: 2.", "2 + 2 + 2 + 2 = 8."],
              ell="Frame: “There are 4 rows of ___.”", tier2="Count on in 2s.",
              watch="Drawing lines down. Response: “Across makes rows.”", tools=GR(4, 2)),
     ],
     "youdo": [
-        dict(intro="Count the rows and the squares.", point="2 rows of 5 = 10.",
+        dict(intro="Count the rows and the squares.", point="Every row has 5 squares, so add the rows: 5 + 5 = 10.",
              steps=["1. Count the rows.", "2. Count one row.", "3. Add the rows."],
              tell="“Rows go across.”", ell="Frame: “There are ___ rows of ___.”",
              tier2="Cover one row.", watch="Writing 5 rows of 2. Response: “Sweep across: how many rows?”", tools=GR(2, 5)),
-        dict(intro="Draw 2 rows and 2 columns.", point="4 squares.",
+        dict(intro="Draw 2 rows and 2 columns.", point="2 rows, each with 2 same-size squares: 2 + 2 = 4.",
              steps=["1. One line across.", "2. One line down.", "3. Count."],
              tell="“Tick to tick with a ruler.”", ell="Frame: “There are ___ squares.”",
              tier2="Tiles first.", watch="Writing 2. Response: “Count the squares, not the lines.”", tools=GR(2, 2)),
-        dict(intro="Count the rows and the squares.", point="3 rows of 2 = 6.",
+        dict(intro="Count the rows and the squares.", point="Every row has 2 squares, so add the rows: 2 + 2 + 2 = 6.",
              steps=["1. Count the rows.", "2. Count one row.", "3. Add the rows."],
              tell="“Each row has the same number.”", ell="Frame: “There are ___ rows of ___.”",
              tier2="Count on in 2s.", watch="Writing 2 rows of 3. Response: “Rows go across.”", tools=GR(3, 2)),
-        dict(intro="Draw 3 rows and 4 columns.", point="12 squares.",
+        dict(intro="Draw 3 rows and 4 columns.", point="3 rows, each with 4 same-size squares: 4 + 4 + 4 = 12.",
              steps=["1. Two lines across.", "2. Three lines down.", "3. 4 + 4 + 4 = 12."],
              tell="“Use every tick.”", ell="Frame: “3 rows of 4 is ___.”",
              tier2="Tiles first.", watch="Missing a line. Response: “Each tick needs a line.”", tools=GR(3, 4)),
-        dict(intro="Check: same-size squares?", point="All the squares match: Yes.",
+        dict(intro="Check: same-size squares?", point="All the parts have the same size and 4 equal sides, so Yes.",
              steps=["1. Look at each square.", "2. Same size?", "3. Circle."],
              tell="“Check the rows and the columns.”", ell="Frame: “The squares are the same size.”",
              tier2="Lay a tile on two squares.", watch="Circling No because there are many squares. Response: “Same size, not same number.”"),
-        dict(intro="Draw the columns, then count.", point="4 rows of 3 = 12.",
+        dict(intro="Draw the columns, then count.", point="Lines down make 3 columns, so each of the 4 rows has 3 squares: 3 + 3 + 3 + 3 = 12.",
              steps=["1. Join the ticks down: 2 lines.", "2. Count one row: 3.", "3. 3 + 3 + 3 + 3 = 12."],
              tell="“Down makes columns.”", ell="Frame: “There are 4 rows of ___.”",
              tier2="Count on in 3s.", watch="Drawing lines across. Response: “The rows are there. Draw down.”", tools=GR(4, 3)),
-        dict(intro="Draw the tiles on the tray.", point="3 rows of 5 = 15 tiles.",
+        dict(intro="Draw the tiles on the tray.", point="Each row has 5 tiles, so add the 3 rows: 5 + 5 + 5 = 15 tiles.",
              steps=["1. Draw the lines across and down.", "2. Count one row: 5.", "3. 5 + 5 + 5 = 15."],
              tell="“Each tile is one square.”", ell="Frame: “There are ___ tiles.”",
              tier2="Tiles first.", watch="Writing 8 (3 + 5). Response: “3 rows of 5: add 5 three times.”",
              tools=GR(3, 5), reveals="Uses rows to count a real-life array."),
-        dict(intro="Check Hamad's count.", point="4 rows of 4 = 16, not 8.",
+        dict(intro="Check Hamad's count.", point="Each of the 4 rows has 4 squares: 4 + 4 + 4 + 4 = 16, not 8. Hamad counted only 2 rows.",
              steps=["1. Count the rows: 4.", "2. Count one row: 4.", "3. 4 + 4 + 4 + 4 = 16."],
              tell="“Count every row.”", ell="Frame: “Hamad is not right. There are ___ squares.”",
              tier2="Count on in 4s with fingers.", watch="Agreeing with 8. Response: “Count all 4 rows.”",
              tools=GR(4, 4), reveals="Checks a count with rows."),
     ],
     "exit": [
-        dict(intro="Draw 2 rows and 4 columns.", point="8 squares.",
+        dict(intro="Draw 2 rows and 4 columns.", point="2 rows, each with 4 same-size squares: 4 + 4 = 8.",
              ell="Read aloud. Gesture across and down.", tier2="Allow tiles.",
              watch="Uneven squares. Response: “Use the ticks.”", reveals="Partitions and counts.", tools=GR(2, 4)),
-        dict(intro="Count the rows and the squares.", point="4 rows of 3 = 12.",
+        dict(intro="Count the rows and the squares.", point="Every row has 3 squares, so add the 4 rows: 3 + 3 + 3 + 3 = 12.",
              ell="Frame: “There are ___ rows of ___.”", tier2="Cover all but one row.",
              watch="Writing 3 rows of 4. Response: “Rows go across.”", reveals="Counts by rows.", tools=GR(4, 3)),
     ],
