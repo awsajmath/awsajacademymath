@@ -280,3 +280,11 @@ _up(L, {
    "Make a ten: 7 + 3 + 5; use base 10 for 72 − 38; build both numbers with base 10; count in 5s 4 times.",
    learn=dict(intro="In this part we learn 3 words: altogether, left or difference, efficient.",
               point="The bar model shows what we know. Parts known: put them together (add). Whole known: take a part away (subtract)."))
+_k = dict(L["youdo"][2]["guide"].kw)
+_k.update(point="“How much more” compares 2 amounts: the difference. We take the smaller from the bigger, so subtract: 52 − 24.",
+          steps=["Read: how much MORE does Sara have?", "Draw 2 bars: Sara 52, Ben 24.", "The difference: subtract.", "Circle 52 − 24."],
+          tell="“How much more? Find the difference. The bigger number goes first.”",
+          ell="Frame: “I need to subtract because ___.” Point to “more” and the 2 bars.",
+          tier2="Draw the 2 bars, or line up 2 cube towers and count the extra cubes.",
+          watch="Circling 52 + 24 (“more” means add). Response: “Is the answer bigger than 52 or smaller?”")
+L["youdo"][2]["guide"] = _gd(**_k)

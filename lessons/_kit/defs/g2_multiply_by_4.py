@@ -83,9 +83,9 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="An array has 4 rows of 5. Write two × facts.",
-             work=vis(array(4, 5, r=11, gap=30)) + mult() + mult(), a="4 × 5 = 20, 5 × 4 = 20"),
+             svg=array(4, 5, r=11, gap=30), work=mult() + mult(), a="4 × 5 = 20, 5 × 4 = 20"),
         dict(wide=True, prompt="Double it twice to find 6 × 4.",
-             work=vis(dd(6)) + frame(f'6 × 4 = {BOX}'), a="6 → 12 → 24. 6 × 4 = 24"),
+             svg=dd(6), work=frame(f'6 × 4 = {BOX}'), a="6 → 12 → 24. 6 × 4 = 24"),
     ],
 )
 

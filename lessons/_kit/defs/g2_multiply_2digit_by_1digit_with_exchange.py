@@ -34,7 +34,7 @@ L = dict(
     ),
     ido=[
         dict(wide=True, multistep=False, prompt="Each shelf has 24 rolls. There are 4 shelves. Find how many rolls.",
-             svg=svg.side_by_side(to_chart(4, 2, 4), split_tree(24, 20, 4), gap=40),
+             svg=to_chart(4, 2, 4, r=18),
              work=eqs("4 × 4 = {B}{SP}20 × 4 = {B}", "{B} + {B} = {B}"), a="4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96 rolls",
              notes="DO: Partition 24 into 20 and 4. SAY: '4 rows of 4 ones: 16 ones. 4 rows of 2 tens: 8 tens, 80.' ASK: '16 ones. Can we exchange?' (10 ones for 1 ten.) SAY: '80 + 16 = 96.'"),
         dict(wide=True, prompt="Work out 26 × 3.", svg=to_chart(3, 2, 6),

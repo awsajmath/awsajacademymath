@@ -8,7 +8,6 @@ from defs.k_number_bonds_to_10 import pw
 from defs._k_w09 import tfn
 from defs._yb01 import (warrow, group, w4, wpics, wshape, wcmp, wtens, take_row, plain_row, vis, big, fr, frs, choices, TF, beside)
 
-FTN = frs("First there were {B}.", "Then {B} were taken away.", "Now there are {B}.")
 NOW = fr("Now there are {B}.")
 
 

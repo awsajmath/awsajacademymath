@@ -82,10 +82,10 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="There are 4 equal groups of 3. Write the addition and the multiplication.",
-             work=vis(groups(4, 3, r=11)) + frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
+             svg=groups(4, 3, r=11), work=frame(f'3 + 3 + 3 + 3 = {BOX}') + frame(f'{BOX} × 3 = {BOX}'),
              a="3 + 3 + 3 + 3 = 12 · 4 × 3 = 12"),
         dict(wide=True, prompt="Count in 3s: 0, 3, 6, ___, ___, ___, ___. Then finish 6 × 3.",
-             work=vis(jumps(3, 6, blanks={3, 4, 5, 6}, unit=56)) + frame(f'6 × 3 = {BOX}'),
+             svg=jumps(3, 6, blanks={3, 4, 5, 6}, unit=56), work=frame(f'6 × 3 = {BOX}'),
              a="9, 12, 15, 18 · 6 × 3 = 18"),
     ],
 )

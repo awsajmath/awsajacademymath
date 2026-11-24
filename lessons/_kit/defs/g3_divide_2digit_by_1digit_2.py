@@ -9,7 +9,7 @@ from defs._yb39 import (BOX, big, fr, vis, groups, rem_box, share, pwd, row, cho
 from defs._w07_g3 import clock
 
 RB = f"{BOX} r {BOX}"
-SH = lambda g, t, o, rt=0, ro=0: row(share(g, t, o, cw=130, r=15), rem_box(rt, ro, r=15), gap=26)
+SH = lambda g, t, o, rt=0, ro=0: row(share(g, t, o, cw=200, r=14), rem_box(rt, ro, r=15), gap=26)
 HT = ("T", "O")
 
 L = dict(
@@ -28,7 +28,7 @@ L = dict(
         Wb(f'Write the time.{vis(clock(9, 40, r=70))}{big(f"{BOX} : {BOX}")}', "9:40", "What time does the clock show?", "Time", "last term"),
     ],
     prereq=[
-        dict(q=f'72 ÷ 3 = ? Circle.{choices(["23", "24", "69"])}', a="24", slide="72 ÷ 3 = ? 23, 24 or 69?"),
+        dict(q=f'72 ÷ 3 = ? Circle.{choices(["23", "24", "69"])}', a="24", slide="72 ÷ 3 = ? 23, 24 or 69?", calc=False),
         dict(q=f'Exchange 1 ten.{big(f"1 ten = {BOX} ones")}', a="10", slide="1 ten = ___ ones"),
         dict(q=f'Partition 73.{big(f"73 = 60 + {BOX}")}', a="13", slide="73 = 60 + ___"),
     ],
@@ -45,7 +45,7 @@ L = dict(
         dict(prompt="Share 73 into 3 equal rows.", svg=SH(3, 2, 4, 0, 1), work=fr(f"73 ÷ 3 = {RB}"),
              a="7 tens: 2 in each row, 1 ten left. Exchange: 13 ones, 4 in each row, 1 left. 24 r 1.",
              notes="SAY: “Share the tens: 2 tens in each row. 1 ten is left. Exchange it for 10 ones.” “13 ones: 4 in each row. 1 one is left over.” One row is 24. 73 ÷ 3 = 24 r 1."),
-        dict(prompt="Find 87 ÷ 4. Use the part-whole model.", svg=pwd(87, [80, 7], 4, res=("20", "1 r 3"), ans="21 r 3"), work="",
+        dict(prompt="Find 87 ÷ 4. Use the part-whole model.", svg=pwd(87, [80, 7], 4, res=("20", "1 r 3"), show_eq=False), work=fr(f"87 ÷ 4 = {RB}"),
              a="80 ÷ 4 = 20. 7 ÷ 4 = 1 r 3. 87 ÷ 4 = 21 r 3.",
              notes="SAY: “87 = 80 + 7. 80 ÷ 4 = 20. 7 ÷ 4 = 1 group of 4 and 3 left over.” “20 + 1 = 21, remainder 3.” ASK: “Is 3 less than 4?” (Yes, so we are done.)"),
     ],
@@ -54,7 +54,7 @@ L = dict(
              notes="Partners count the groups: 5. Point to the cubes left over: 3. “23 ÷ 4 = 5 r 3.” ASK: “Can 3 make another group of 4?”"),
         dict(prompt="Share 58 into 3 equal rows.", svg=SH(3, 1, 9, 0, 1), work=fr(f"58 ÷ 3 = {RB}"), a="19 r 1",
              notes="ASK: “5 tens into 3 rows?” (1 each, 2 left.) “Exchange 2 tens: 20 ones + 8 = 28 ones.” 28 ones: 9 in each row, 1 left. 19 r 1."),
-        dict(prompt="Tiny says, “56 ÷ 4 has remainder 2, because 6 ÷ 4 = 1 r 2.” Do you agree?",
+        dict(wide=True, prompt="Tiny says, “56 ÷ 4 has remainder 2, because 6 ÷ 4 = 1 r 2.” Do you agree?",
              svg=SH(4, 1, 4), work=choices(["Agree", "Disagree"]) + fr(f"56 ÷ 4 = {BOX}"),
              a="Disagree. 1 ten is left: exchange it. 16 ones ÷ 4 = 4. 56 ÷ 4 = 14, no remainder.",
              notes="ASK: “What did Tiny do with the ten left over?” (Nothing.) SAY: “Exchange it: 16 ones. 4 in each row. No remainder.” 14."),

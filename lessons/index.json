@@ -538,6 +538,17 @@
    "ccss": "K.MD.A.2, 2.NBT.A.4"
   },
   {
+   "id": "G2_Compare_mass",
+   "grade": "G2",
+   "title": "Compare mass",
+   "path": "lessons/g2-compare-mass/",
+   "sheet": "lessons/g2-compare-mass/sheet.pdf",
+   "extra": "lessons/g2-compare-mass/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 5",
+   "ccss": "K.MD.A.2, 2.NBT.A.4"
+  },
+  {
    "id": "G2_Compare_units_inches_feet_yards_cm",
    "grade": "G2",
    "title": "Compare units: inches, feet, yards and centimeters",
@@ -630,7 +641,7 @@
    "path": "lessons/g2-make-decisions/",
    "sheet": "lessons/g2-make-decisions/sheet.pdf",
    "extra": "lessons/g2-make-decisions/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
