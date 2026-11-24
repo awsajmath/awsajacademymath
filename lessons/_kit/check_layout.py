@@ -366,6 +366,13 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
                 if sq < 7.5: add('FAIL', pi, lab, 'grid', f'grid squares {sq:.1f} mm, G4 and G5 squares are 8 mm')
                 elif sq > 8.5: add('WARN', pi, lab, 'grid', f'grid squares {sq:.1f} mm, G4 and G5 squares are 8 mm')
             compact = any('gwrap' in _cls(a) for a in anc)
+            cell0 = S.cell_of(anc)
+            cb0 = [x[1] for x in S.byel.get(id(cell0), []) if x[0] == pi] if cell0 is not None else []
+            if cb0 and not compact and sq:
+                below = (cb0[0].border_box_y() + cb0[0].border_height() - b.border_box_y() - b.border_height()) / S.mm
+                sides = (S.x(b) - S.x(cb0[0]), S.x(cb0[0]) + S.w(cb0[0]) - S.x(b) - S.w(b))
+                if below > sq + .5: add('FAIL', pi, lab, 'grid', f'grid paper stops {below:.0f} mm above the bottom of its cell (more than one square)')
+                if max(sides) > sq + .5: add('FAIL', pi, lab, 'grid', f'grid paper leaves {max(sides):.0f} mm blank at the side of its cell (more than one square)')
             cell = S.cell_of(anc)
             cb = [x[1] for x in S.byel.get(id(cell), []) if x[0] == pi] if cell is not None else []
             if not cb: continue

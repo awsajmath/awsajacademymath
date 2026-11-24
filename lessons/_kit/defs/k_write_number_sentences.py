@@ -251,3 +251,6 @@ for p, g in zip(L["exit"], [
         ell="Read aloud: “9 is equal to ___ plus 2.”", tier2="Read aloud; allow 9 counters to split.",
         watch="Writing 11 (adding 9 and 2). Note it for tomorrow."),
 ]): p["guide"] = g
+for _k in ("ido", "wedo", "youdo"):
+    for _p in L[_k]:
+        _p["wide"] = True
