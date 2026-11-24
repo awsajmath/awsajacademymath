@@ -11,6 +11,16 @@
    "ccss": "1.NBT.C.5"
   },
   {
+   "id": "G1_Add_across_a_10",
+   "grade": "G1",
+   "title": "Add across a 10",
+   "path": "lessons/g1-add-across-a-10/",
+   "sheet": "lessons/g1-add-across-a-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 9",
+   "ccss": "1.NBT.C.4, 1.OA.C.6"
+  },
+  {
    "id": "G1_Add_and_subtract_10s",
    "grade": "G1",
    "title": "Add and subtract 10s",
@@ -19,6 +29,16 @@
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
    "ccss": "1.NBT.C.4, 1.NBT.C.6"
+  },
+  {
+   "id": "G1_Add_to_the_next_10",
+   "grade": "G1",
+   "title": "Add to the next 10",
+   "path": "lessons/g1-add-to-the-next-10/",
+   "sheet": "lessons/g1-add-to-the-next-10/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 8",
+   "ccss": "1.NBT.C.4, 1.OA.C.6"
   },
   {
    "id": "G1_Add_two_2digit_across_10",
@@ -41,6 +61,16 @@
    "ccss": "1.NBT.C.4"
   },
   {
+   "id": "G1_Bonds_to_100_tens",
+   "grade": "G1",
+   "title": "Bonds to 100 (tens)",
+   "path": "lessons/g1-bonds-to-100-tens/",
+   "sheet": "lessons/g1-bonds-to-100-tens/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
+   "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
+  },
+  {
    "id": "G1_Count_faces_on_3D_shapes",
    "grade": "G1",
    "title": "Count faces on 3D shapes",
@@ -49,6 +79,16 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
    "ccss": "1.G.A.1, 2.G.A.1"
+  },
+  {
+   "id": "G1_Count_on_to_120",
+   "grade": "G1",
+   "title": "Count on to 120",
+   "path": "lessons/g1-count-on-to-120/",
+   "sheet": "lessons/g1-count-on-to-120/sheet.pdf",
+   "slides": 17,
+   "wrm": "Custom CCSS lesson · #13",
+   "ccss": "1.NBT.A.1"
   },
   {
    "id": "G1_Count_sides_on_2D_shapes",
@@ -921,6 +961,16 @@
    "ccss": "5.OA.A.2"
   },
   {
+   "id": "K_1_more_1_less",
+   "grade": "K",
+   "title": "1 more, 1 less",
+   "path": "lessons/k-1-more-1-less/",
+   "sheet": "lessons/k-1-more-1-less/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Spring Block 3 · Step 8",
+   "ccss": "K.CC.B.4"
+  },
+  {
    "id": "K_Addition_add_more",
    "grade": "K",
    "title": "Addition - add more",
@@ -949,6 +999,26 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 10",
    "ccss": "K.OA.A.2"
+  },
+  {
+   "id": "K_Count_from_50_to_100",
+   "grade": "K",
+   "title": "Count from 50 to 100",
+   "path": "lessons/k-count-from-50-to-100/",
+   "sheet": "lessons/k-count-from-50-to-100/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Summer Block 4 · Step 1",
+   "ccss": "K.CC.A.1, 1.NBT.A.1"
+  },
+  {
+   "id": "K_Count_in_10s",
+   "grade": "K",
+   "title": "Count in 10s",
+   "path": "lessons/k-count-in-10s/",
+   "sheet": "lessons/k-count-in-10s/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
+   "ccss": "K.CC.A.1, 2.NBT.A.2"
   },
   {
    "id": "K_Fact_families_addition_facts",
@@ -1029,6 +1099,26 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 6",
    "ccss": "K.OA.A.3"
+  },
+  {
+   "id": "K_Tens_to_100",
+   "grade": "K",
+   "title": "Tens to 100",
+   "path": "lessons/k-tens-to-100/",
+   "sheet": "lessons/k-tens-to-100/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Summer Block 4 · Step 2",
+   "ccss": "K.CC.A.1, 1.NBT.B.2"
+  },
+  {
+   "id": "K_The_number_line_to_100",
+   "grade": "K",
+   "title": "The number line to 100",
+   "path": "lessons/k-the-number-line-to-100/",
+   "sheet": "lessons/k-the-number-line-to-100/sheet.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 1 · Summer Block 4 · Step 4",
+   "ccss": "K.CC.A.2, 1.NBT.A.1"
   },
   {
    "id": "K_Write_number_sentences",
