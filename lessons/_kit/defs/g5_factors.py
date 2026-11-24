@@ -65,19 +65,19 @@ L = dict(
         dict(prompt="Is 4 a factor of 12? Use the stem.",
              work=yes_no() + S("□ is a factor of □ because □ × □ = □."), a="Yes. 4 is a factor of 12 because 4 × 3 = 12.",
              notes="Partners say the stem. Then the ÷ stem: “4 is a factor of 12 because 12 ÷ 4 = 3.” Then: “4 is a factor of 12 because 12 is in the 4 times table.”"),
-        dict(prompt="Tiny says: “0.5 × 22 = 11, so 0.5 is a factor of 11.” Do you agree?",
-             work=yes_no() + lines(1), a="No. Factors are whole numbers. The factors of 11 are 1 and 11.",
-             notes="SAY: “0.5 × 22 is 11, that is true. But factors are whole numbers.” ASK: “What are the factors of 11?” 1 and 11 only."),
+        dict(prompt="Tiny says: “2.5 × 6 = 15, so 2.5 is a factor of 15.” Do you agree?",
+             work=yes_no() + lines(1), a="No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
+             notes="SAY: “2.5 × 6 is 15, that is true. But factors are whole numbers.” ASK: “What are the factors of 15?” 1, 3, 5 and 15."),
     ],
     youdo=[
         dict(stars=1, prompt="Use the array. Complete the sentence.",
-             svg=arrays(16, [(2, 8)], r=10, gap=28),
+             svg=arrays(16, [(2, 8)], r=10, gap=28, label=False),
              work=S("□ and □ are both factors of 16."), a="2 and 8"),
         dict(stars=1, prompt="Complete the factor pairs of 12. List the factors.",
              svg=factor_bug(12, [(1, 12), (2, None), (3, None)]),
              work=S("Factors of 12: □ □ □ □ □ □"), a="2 × 6, 3 × 4. Factors: 1, 2, 3, 4, 6, 12."),
         dict(stars=1, prompt="Circle the factors of 30.",
-             work=choices([5, 15, 25, 3, 30, 4, 2, 12]), a="5, 15, 3, 30, 2"),
+             work=choices([5, 15, 25, 3, 30, 4, 2, 12, 60]), a="5, 15, 3, 30, 2"),
         dict(stars=2, prompt="Complete the factor pairs of 40. List all the factors.",
              svg=factor_bug(40, [(1, None), (2, None), (4, None), (5, None)]),
              work=S("Factors of 40: □ □ □ □ □ □ □ □"), a="1 × 40, 2 × 20, 4 × 10, 5 × 8. Factors: 1, 2, 4, 5, 8, 10, 20, 40."),
@@ -88,7 +88,7 @@ L = dict(
              a="64: 1, 2, 4, 8, 16, 32, 64 (7). 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 (10). 48 has more."),
         dict(stars=3, prompt="Tiny says: “20, 30 and 40 are all factors of 10.” Explain the mistake.",
              work=lines(2), a="They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10."),
-        dict(stars=3, prompt="Eva says: “My number is between 20 and 25. It has only two factors.” What is her number?",
+        dict(stars=3, prompt="Eva says: “My number is between 20 and 25. It has only two factors.” What is Eva's number?",
              work=S("Eva's number is □.") + lines(1), a="23 (factors 1 and 23)."),
     ],
     exit=[
@@ -115,7 +115,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Arrays of 6: 1 × 6 and 2 × 3, so 1, 2, 3, 6.</li><li>Factor bug for 18: 1, 2, 3 in order.</li><li>Rainbow for 24: stop when the pairs meet.</li></ol>
 <h4>Watch for</h4><ul><li><b>Forgets 1 and the number:</b> “Does 1 × 18 = 18? Start every list with 1.”</li><li><b>Random order:</b> “Go 1, 2, 3, 4 … in order.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the next divisor to test. Partner B says yes or no and the partner. Swap.</p>
-<h4>Watch for</h4><ul><li><b>5 written twice for 25:</b> “Write each factor once.”</li><li><b>0.5 is a factor of 11:</b> “Factors are whole numbers.”</li></ul>
+<h4>Watch for</h4><ul><li><b>5 written twice for 25:</b> “Write each factor once.”</li><li><b>2.5 is a factor of 15:</b> “Factors are whole numbers.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 4 a factor of 20: yes or no?” then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a times table square on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: build the array, list factors in order, say the stem. Leave ★★★ (Tiny, Eva) until listing is secure.</p>""",
@@ -170,9 +170,9 @@ for p, g in zip(L["wedo"], [
         student="“4 is a factor of 12 because 4 × 3 = 12.”",
         ell="Stem strip on the desk. Choral, then partner.", tier2="Give the array of 12 as 3 rows of 4.",
         watch="Saying “12 is a factor of 4”. “Factor goes INTO the number: 4 goes into 12.”"),
-    _gd(point="Factors are whole numbers only.", say="“Is 0.5 a whole number?”",
-        student="“I disagree. Factors are whole numbers. 11 has 1 and 11.”",
-        ell="Frame: “I disagree because ___.”", tier2="Forced choice: is 0.5 whole, yes or no?",
+    _gd(point="Factors are whole numbers only.", say="“Is 2.5 a whole number?”",
+        student="“I disagree. Factors are whole numbers. 15 has 1, 3, 5 and 15.”",
+        ell="Frame: “I disagree because ___.”", tier2="Forced choice: is 2.5 whole, yes or no?",
         watch="Agreeing because the product is right. “True product, but factors are whole numbers.”",
         reveals="Knows factors are integers."),
 ]): p["guide"] = g

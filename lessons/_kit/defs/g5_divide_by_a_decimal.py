@@ -6,8 +6,14 @@ chart where both numbers move one place (× 10) so the divisor is a whole number
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._g5_w09 import strip, hgrid, dpv, W
+import re
 
 C1, C2 = "#7fb8e0", "#f5b26b"
+
+
+def strip_q(*a, **k):
+    """the grouped tenths strip WITHOUT the group numbers (they would give the answer away); students number the groups."""
+    return W(re.sub(r'<text[^>]*fill="#E08A1E"[^>]*>\d+</text>', "", strip(*a, **k)))
 
 
 def groups_grid(n, size, cell=22, write=False):
@@ -59,7 +65,7 @@ L = dict(
         dict(prompt="Make the divisor a whole number: 3.6 ÷ 0.4",
              svg=W(dpv([3, 6, 0], cols=("Tens", "Ones", "Tenths"), cw=130, per_row=3, r=16, gap=34, labels="× 10: 3.6 → 36,  0.4 → 4")),
              work=S("3.6 ÷ 0.4 = 36 ÷ 4 = □"), a="9",
-             notes="SAY: “Dividing by 0.4 is tricky. Multiply BOTH numbers by 10: the groups stay the same.” Show 3.6 moving one place left to 36. “0.4 becomes 4. 36 ÷ 4 = 9.” Check: 9 × 0.4 = 3.6."),
+             notes="SAY: “Dividing by 0.4 is tricky. Multiply BOTH numbers by 10: the groups stay the same.” Show the digits of 3.6 moving one place left: 36. “0.4 becomes 4. 36 ÷ 4 = 9.” Check: 9 × 0.4 = 3.6."),
     ],
     wedo=[
         dict(prompt="Each colour group is 0.12. How many groups? 0.48 ÷ 0.12 = ?",
@@ -67,7 +73,7 @@ L = dict(
              work=S("0.48 ÷ 0.12 = □"), a="4",
              notes="ASK: “How many hundredths are shaded?” 48. “Each group is 12 hundredths. Count the groups.” 4. “48 hundredths ÷ 12 hundredths = 48 ÷ 12 = 4.”"),
         dict(prompt="How many 0.5s are in 2? 2 ÷ 0.5 = ?",
-             svg=strip(4, 1, unit_lab="0.5", cell=90, fs=24, whole_every=2),
+             svg=strip_q(4, 1, unit_lab="0.5", cell=90, fs=24, whole_every=2),
              work=S("2 ÷ 0.5 = □"), a="4",
              notes="ASK: “How many halves in 1 whole?” 2. “In 2 wholes?” 4. Partners say: “There are 4 groups of 0.5 in 2.”"),
         dict(prompt="Make the divisor a whole number: 4.8 ÷ 0.6",
@@ -79,9 +85,9 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="How many 0.5s are in 1? 1 ÷ 0.5 = ?",
-             svg=strip(10, 5), work=S("1 ÷ 0.5 = □"), a="2"),
+             svg=strip_q(10, 5), work=S("1 ÷ 0.5 = □"), a="2"),
         dict(stars=1, prompt="How many 0.2s are in 0.8? 0.8 ÷ 0.2 = ?",
-             svg=strip(8, 2), work=S("0.8 ÷ 0.2 = □"), a="4"),
+             svg=strip_q(8, 2), work=S("0.8 ÷ 0.2 = □"), a="4"),
         dict(stars=1, prompt="Each colour group is 0.12. 0.36 ÷ 0.12 = ?",
              svg=groups_grid(36, 12), work=S("0.36 ÷ 0.12 = □"), a="3"),
         dict(stars=2, prompt="Make the divisor a whole number: 2.7 ÷ 0.9",
@@ -110,7 +116,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Dividing by a decimal asks “how many groups of the divisor fit?”; model it with tenths strips and hundredths grids, then make the divisor a whole number by multiplying both numbers by 10. “There are ___ groups of ___ in ___.”</p>
 <div class="dnm"><b>Do not miss:</b> dividing by a number less than 1 gives a BIGGER answer (3 ÷ 0.5 = 6). Multiply BOTH numbers by 10, never just one.</div>
 <h4>Key model</h4><p>Tenths strip in groups → hundredths grid in colour groups → place value chart: both numbers × 10.</p>
-<h4>Avoid</h4><p>“Move the point” as a trick before students see why. Moving only the divisor's point.</p>""",
+<h4>Avoid</h4><p>Saying “move the point”: the point stays and the digits move. Multiplying only the divisor by 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, time, geometry.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>5 twos in 10.</li><li>0.6 × 10 = 6.</li><li>2.4 = 24 tenths.</li></ul>
 <div class="dnm"><b>Gate:</b> students must see division as “how many groups” and multiply a decimal by 10. If not, practise with counters: “How many 2s in 10?”</div>""",
@@ -124,7 +130,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Tenths strips, hundredths grids and a place value chart on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the strip and grid problems (how many groups). Leave ★★★ until × 10 both is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2.4 ÷ 0.3 = 8. Shows: makes the divisor whole.</li><li>0.6 ÷ 0.2 = 3. Shows: “how many groups” meaning.</li></ul>
-<h4>Show call</h4><p>Ben's 3 ÷ 0.5 = 1.5: “How many halves in 3 pizzas?”</p>""",
+<h4>Show call</h4><p>A student writes 4 ÷ 0.5 = 2. “How many halves are in 1? In 4?” (8)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of ___ in ___.” “I multiply both by 10: ___ ÷ ___.”</p><h4>Support</h4><p>Tenths strips, hundredths grids, a place value chart, play coins.</p>""",
 }
@@ -205,7 +211,7 @@ for p, g in zip(L["youdo"], [
         watch="Only scaling 0.7 (5.6 ÷ 7). “Both numbers.”"),
     _gd(point="★★ × 10 both: 60 ÷ 2 = 30.",
         steps="1. 6 × 10 = 60. 2. 0.2 × 10 = 2. 3. 60 ÷ 2 = 30.",
-        tell="“A whole number × 10 gets a 0. Look out: 6 becomes 60.”",
+        tell="“× 10: the digit 6 moves one place left. 6 ones become 6 tens: 60.”",
         ell="Frame: “There are 30 groups of 0.2 in 6.”", tier2="5 groups of 0.2 in 1, so 6 × 5.",
         watch="Writing 3 (6 ÷ 2). “Did you × 10 the 6 too?”"),
     _gd(point="★★★ ÷ by less than 1 gives a bigger answer.",

@@ -36,14 +36,14 @@ L = dict(
                ("bar model", "a drawing of the whole and its parts")],
         svg=bar_model(["0.18"] * 7, total="?", fs=22, w=520),
         rule="Draw the bar. Whole unknown: multiply. One part unknown: divide. Keep the decimal point in line.",
-        stem="I know ___, so I ___.",
+        stem="When the whole is unknown, I multiply. When the parts are unknown, I divide.",
     ),
     ido=[
         dict(prompt="A banana has a mass of 0.18 kg. What is the mass of 7 bananas?",
              svg=bar_model(["0.18"] * 7, total="?", fs=22, w=520),
              work=S("0.18 × 7 = □ kg"), a="1.26 kg",
              notes="THINK ALOUD: “I know one part. The whole is missing, so I multiply.” Column: “8 hundredths × 7 = 56 hundredths: write 6, exchange 5 tenths. 1 tenth × 7 = 7, + 5 = 12 tenths: write 2, exchange 1 one. 0 × 7 + 1 = 1.” 1.26 kg."),
-        dict(prompt="Ron washed the car 7 times. He earned $29.40. He got the same each time. How much each time?",
+        dict(prompt="Ron helped wash the car 7 times. Ron earned $29.40 and got the same amount each time. How much did Ron get each time?",
              svg=bar_model(["?"] * 7, total="$29.40", fs=22, w=520),
              work=S("$29.40 ÷ 7 = $□"), a="$4.20",
              notes="SAY: “I know the whole. One part is missing, so I divide.” Short division: 29 ÷ 7 = 4 r 1, 14 ÷ 7 = 2, 0 ÷ 7 = 0. “Money keeps 2 places: $4.20, not $4.2.”"),
@@ -61,7 +61,7 @@ L = dict(
              svg=bar_model(["0.7"] * 8, total="?", fs=22, w=480),
              work=S("0.7 × 8 = □ m"), a="5.6 m",
              notes="ASK: “Whole or part missing?” Whole: multiply. 7 × 8 = 56, so 7 tenths × 8 = 56 tenths = 5.6 m."),
-        dict(prompt="Comics cost $3.29 each. Sam buys 5 comics. She pays with a $20 bill. How much change does she get?",
+        dict(prompt="Comics cost $3.29 each. Sam buys 5 comics. Sam pays with a $20 bill. How much change does Sam get?",
              work=S("$3.29 × 5 = $□", "$20 − $□ = $□"), a="$16.45. $20 − $16.45 = $3.55.",
              notes="SAY: “Two steps. First the cost of 5 comics: multiply.” $16.45. “Then the change: subtract from $20.” Count on: $16.45 → $17 is $0.55, → $20 is $3: $3.55."),
         dict(prompt="The perimeter of a square is 0.64 m. What is the length of each side?",
@@ -76,12 +76,12 @@ L = dict(
         dict(stars=1, prompt="An apple has a mass of 0.12 kg. What is the mass of 9 apples?",
              svg=colmul("0.12", "9"),
              work=S("0.12 × 9 = □ kg"), a="1.08 kg"),
-        dict(stars=1, prompt="Huan saved the same amount each week for 5 weeks. He saved $16.65. How much each week?",
+        dict(stars=1, prompt="Huan saved the same amount each week for 5 weeks. Huan saved $16.65 in all. How much did Huan save each week?",
              svg=bar_model(["?"] * 5, total="$16.65", fs=24, w=420),
              work=S("$16.65 ÷ 5 = $□"), a="$3.33"),
-        dict(stars=2, prompt="5 cans of paint cost $23.40. How much does one can cost?",
-             svg=bus("23.40", 5),
-             work=S("One can costs $□"), a="$4.68"),
+        dict(stars=2, prompt="4 cans of paint cost $19.80. How much does one can cost?",
+             svg=bus("19.80", 4),
+             work=S("One can costs $□"), a="$4.95"),
         dict(stars=2, prompt="Eva jumped 4.6 m. Eva jumped twice as far as Jack. How far did Jack jump?",
              svg=cmp_bars([dict(name="Eva", n=2, cell="", right="4.6 m"), dict(name="Jack", n=1, cell="", right="?")], unit=110, h=46, lw=86),
              work=S("Jack jumped □ m"), a="2.3 m"),
@@ -95,7 +95,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="7 rods have a total length of 0.84 m. How long is one rod? Draw the bar.",
-             work=S("□ ÷ □ = □ m"), a="0.84 ÷ 7 = 0.12 m"),
+             work='<div class="drawbox"></div>' + S("□ ÷ □ = □ m"), a="0.84 ÷ 7 = 0.12 m"),
         dict(wide=True, prompt="A bottle of milk costs $1.09. How much do 5 bottles cost?",
              work=S("□ × □ = $□"), a="$1.09 × 5 = $5.45"),
     ],
@@ -105,7 +105,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 3 · Step 9 · Multiply and divide decimals in context"
 L["guide_url"] = "https://drive.google.com/file/d/1sgS7n4qJb24e5zozLXdGh321S6m05dU6/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Draw a bar model to decide the operation: the whole is unknown → multiply; one equal part is unknown → divide; then calculate with the decimal point lined up. “I know ___, so I ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Draw a bar model to decide the operation: the whole is unknown → multiply; one equal part is unknown → divide; then calculate with the decimal point lined up. “When the whole is unknown, I multiply. When the parts are unknown, I divide.”</p>
 <div class="dnm"><b>Do not miss:</b> money and measures keep their decimal places ($4.20, not $4.2). Two-step problems need both steps.</div>
 <h4>Key model</h4><p>Bar model (equal parts and a total) and comparison bars.</p>
 <h4>Avoid</h4><p>Guessing the operation from key words. Stopping after one step.</p>""",
@@ -122,9 +122,9 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and counters on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: one-step × and ÷ with a bar. Leave ★★★ (profit, pear and plum) until one-step problems are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.84 ÷ 7 = 0.12 m. Shows: chooses ÷ when a part is unknown.</li><li>$1.09 × 5 = $5.45. Shows: chooses × when the whole is unknown; 2 places for money.</li></ul>
-<h4>Show call</h4><p>A student's $4.2 for the car wash: “What is missing?”</p>""",
+<h4>Show call</h4><p>Show $18.60 ÷ 3 answered as $6.2. “Is this right for money? What is missing?” ($6.20)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“I know ___, so I ___.” “The whole is ___. One part is ___.”</p><h4>Support</h4><p>Bar model mat, squared paper, place value counters.</p>""",
+<h4>Sentence stems</h4><p>“When the whole is unknown, I multiply. When the parts are unknown, I divide.” “I know ___, so I ___.” “The whole is ___. One part is ___.”</p><h4>Support</h4><p>Bar model mat, squared paper, place value counters.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
                       tier2="Read the ★ questions aloud. Allow fraction strips and a clock.")
@@ -142,7 +142,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Whole unknown: multiply. One part unknown: divide. Draw the bar first.",
                        ell="Pre-teach 3 words: total, each, bar model. Point to the whole bar, then one part.",
-                       student="“I know ___, so I ___.” Rehearse: choral, partner, on your own.",
+                       student="“When the whole is unknown, I multiply. When the parts are unknown, I divide.” Rehearse: choral, partner, on your own.",
                        tier2="Bar model mat on the desk. Write the ? before choosing × or ÷.")
 for p, g in zip(L["ido"], [
     _gd(point="Whole unknown: 0.18 × 7 = 1.26 kg.", say="“I know one part. The whole is missing, so I multiply.”",
@@ -191,11 +191,11 @@ for p, g in zip(L["youdo"], [
         tell="“The total is given. Find one week.”",
         ell="Teach “each week”.", tier2="Play money into 5 piles.",
         watch="Multiplying. “Is one week more than all 5?”"),
-    _gd(point="★★ Part unknown: $23.40 ÷ 5.",
-        steps="1. 23 ÷ 5 = 4 r 3. 2. 34 ÷ 5 = 6 r 4. 3. 40 ÷ 5 = 8. 4. $4.68.",
-        tell="“Use the 0 in $23.40 to finish dividing.”",
-        ell="Frame: “I know the total, so I divide.”", tier2="Times table square: the 5 row.",
-        watch="Writing $4.6 r 4. “Keep going into the cents.”"),
+    _gd(point="★★ Part unknown: $19.80 ÷ 4.",
+        steps="1. 19 ÷ 4 = 4 r 3. 2. 38 dimes ÷ 4 = 9 r 2. 3. 20 cents ÷ 4 = 5. 4. $4.95.",
+        tell="“$19.80 has 0 cents. Exchange the 2 dimes left for 20 cents and keep dividing.”",
+        ell="Frame: “I know the total, so I divide.”", tier2="Times table square: the 4 row.",
+        watch="Writing $4.9 r 2. “Keep going into the cents.”"),
     _gd(point="★★ Twice as far: Jack's bar is half Eva's.",
         steps="1. Eva = 2 parts = 4.6 m. 2. Jack = 1 part. 3. 4.6 ÷ 2 = 2.3 m.",
         tell="“Look at the bars: who jumped further?”",

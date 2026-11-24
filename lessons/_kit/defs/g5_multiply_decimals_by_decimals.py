@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Work out 2.4 × 0.2. Estimate first.",
              work=S("Estimate: 2 × 0.2 = □", "24 × 2 = □", "2.4 × 0.2 = □"), a="0.4. 48. 0.48.",
              notes="ASK: “24 tenths × 2 tenths = ?” 48 hundredths = 0.48. “Is 0.48 close to our estimate 0.4? Yes.”"),
-        dict(prompt="Apples cost $1.20 a pound. Max buys 2.5 pounds. How much does he pay?",
+        dict(prompt="Apples cost $1.20 a pound. Max buys 2.5 pounds. How much does Max pay?",
              work=S("12 × 25 = □", "$1.20 × 2.5 = $□"), a="300. $3.00.",
              notes="SAY: “1.2 × 2.5: 12 × 25 = 300 hundredths = 3.00.” Estimate: “about $1 × 2.5 = $2.50, a bit more.” Write money with 2 places: $3.00."),
     ],
@@ -84,7 +84,7 @@ L = dict(
              work=S("35 × 4 = □", "3.5 × 0.4 = □"), a="140. 1.40 = 1.4."),
         dict(stars=3, prompt="Kim says: “0.3 × 0.2 = 0.6.” Is Kim correct? Explain.",
              work=yes_no() + lines(2), a="No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2."),
-        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Ella buys 1.5 yards. How much does she pay?",
+        dict(stars=3, prompt="Ribbon costs $2.40 a yard. Ella buys 1.5 yards. How much does Ella pay?",
              work=S("24 × 15 = □", "$2.40 × 1.5 = $□"), a="360. $3.60."),
     ],
     exit=[
@@ -116,7 +116,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundredths grids and coloured pencils on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the grid problems and tenths × tenths facts. Leave ★★★ until those are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.6 × 0.3 = 0.18. Shows: tenths × tenths = hundredths.</li><li>1.4 × 0.2 = 0.28. Shows: uses a whole-number fact and place value.</li></ul>
-<h4>Show call</h4><p>Kim's 0.3 × 0.2 = 0.6: “Shade it. How many squares?”</p>""",
+<h4>Show call</h4><p>A student writes 0.4 × 0.2 = 0.8. “Shade it. How many squares? Is 0.8 smaller than 0.2?” (0.08)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tenths × ___ tenths = ___ hundredths.” “My estimate is ___, so my answer makes sense.”</p><h4>Support</h4><p>Hundredths grids, coloured pencils, a place value chart.</p>""",
 }
@@ -152,13 +152,13 @@ for p, g in zip(L["ido"], [
     _gd(point="Whole-number fact, then hundredths.", say="“12 tenths × 3 tenths = 36 hundredths.”",
         student="“1.2 × 0.3 = 0.36 because 12 × 3 = 36.”",
         steps="1. Estimate: about 0.3. 2. 12 × 3 = 36. 3. Tenths × tenths: hundredths. 4. 0.36.",
-        ell="Point to each line and say “tenths”, “hundredths”.", tier2="Place value chart: put 36, slide 2 places.",
+        ell="Point to each line and say “tenths”, “hundredths”.", tier2="Place value chart: put 36, slide the digits 2 places right.",
         watch="Writing 3.6. “Check the estimate: about 0.3.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Shade and count: 0.24.", say="“How many squares are in both colours?”",
         ell="Frame: “The overlap is 24 hundredths.”", tier2="Give the grid with columns shaded.",
-        watch="Shading 6 rows and 4 rows. “Columns go up and down.”"),
+        watch="Shading 6 rows instead of 6 columns. “Columns go up and down.”"),
     _gd(point="2 tenths × 9 tenths = 18 hundredths.", say="“Is the answer more or less than 0.9?”",
         ell="Partners say the stem together.", tier2="Grid: shade 2 columns, 9 rows.",
         watch="Writing 1.8. “Tenths × tenths = hundredths: 0.18.”"),
