@@ -71,11 +71,11 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count the empty circles. Circle how many were taken away.", svg=stack(tf(6, 0, 2, s=72), cards([2, 6, 8], w=90, h=104, fs=62, gap=40), gap=36, write=True),
              a="2 (on the left)"),
-        dict(stars=1, prompt="First 5 apples. Now 3. Circle how many were taken away.", svg=stack(side(panel(group("apple", 5, s=56, per=3), "First"), panel(group("apple", 3, s=56, per=3), "Now"), gap=40), cards([3, 2, 5], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+        dict(stars=1, prompt="First 5 apples. Now 3. Circle how many were taken away.", svg=stack(side(panel(group("apple", 5, s=64, per=3), "First"), panel(group("apple", 3, s=64, per=3), "Now"), gap=30), cards([3, 2, 5], w=90, h=104, fs=62, gap=40), gap=30, write=True),
              a="2 (in the middle)"),
         dict(stars=2, prompt="Now there are 6. Draw an X on the ones taken away.", svg=stack(NOW(6), tf(8, s=72), gap=20, write=True),
              a="X on 2 counters: 2 were taken away"),
-        dict(stars=3, prompt="First 10 fish. Now 4. Circle how many were taken away.", svg=stack(side(panel(group("fish", 10, s=44, per=5), "First"), panel(group("fish", 4, s=44, per=2), "Now"), gap=30), cards([4, 6, 10], w=90, h=104, fs=62, gap=40), gap=30, write=True),
+        dict(stars=3, prompt="First 10 fish. Now 4. Circle how many were taken away.", svg=stack(panel(group("fish", 10, s=50, per=5), "First"), panel(group("fish", 4, s=50, per=4), "Now"), cards([4, 6, 10], w=90, h=104, fs=62, gap=40), gap=30, write=True),
              a="6 (in the middle)"),
     ],
     exit=[

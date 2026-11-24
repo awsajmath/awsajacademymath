@@ -252,7 +252,8 @@ body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
-.cell.stack > .vis { flex: 1 1 auto; } .cell.stack > .pwork { flex: none; text-align: center; }
+.cell.stack > .vis { flex: 1 1 auto; }
+.exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 2mm 1mm 8mm; text-align: center; position: relative; }

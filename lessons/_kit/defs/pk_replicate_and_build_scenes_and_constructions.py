@@ -39,7 +39,7 @@ L = dict(
              high=dict(q=f'Circle the plates that are shared equally.{V(side(F(side(dish(2, "apple", s=56, W=170, H=110), dish(2, "apple", s=56, W=170, H=110), gap=10)), F(side(dish(3, "apple", s=56, W=170, H=110), dish(1, "apple", s=56, W=170, H=110), gap=10)), gap=24))}',
                        a="the 2 plates with 2 apples each (on the left)", slide="Circle the plates that are shared equally.")),
         dict(low=dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=70))}', a="the tower of 5 (on the right)", slide="Circle the taller tower."),
-             high=dict(q=f'What comes next? Draw it.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=64))}', a="a banana", slide="Apple, banana, apple, banana, apple. What comes next?")),
+             high=dict(q=f'Draw what comes next.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=64))}', a="a banana", slide="Apple, banana, apple, banana, apple. Draw what comes next.")),
     ],
     prereq=[
         dict(q=f'Circle the cat <b>behind</b> the tree.{V(side(F(scene([("tree", 95, 175, 170), ("cat", 135, 190, 70)], 200, 200)), F(scene([("cat", 140, 120, 64), ("tree", 95, 175, 170)], 200, 200)), gap=30))}',
@@ -55,30 +55,30 @@ L = dict(
         stem="The ___ is ___ the ___.",
     ),
     ido=[
-        dict(prompt="I build a scene. Where does each thing go?", svg=_sc(FULL),
+        dict(prompt="Find where each thing goes.", svg=_sc(FULL),
              a="The girl is opposite the tree. The house is in between. The cat is behind the tree. The car is in front of the house.",
              notes="Build it with real toys on a green mat, one thing at a time. SAY: 'I put the tree here.' 'I put the girl opposite the tree.' "
                    "'I put the house in between the girl and the tree.' 'The cat is behind the tree.' 'The car is in front of the house.' Children point to each thing as you say its place."),
-        dict(prompt="Copy my scene. Put each thing in the same place.", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("tree", 65, 141, 114), ("house", 153, 135, 84)], 300, 190)), gap=24),
+        dict(prompt="Show the same scene. Use the same places.", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("tree", 65, 141, 114), ("house", 153, 135, 84)], 300, 190)), gap=24),
              a="a copy with the girl opposite the tree, the house in between, the cat behind the tree and the car in front of the house",
              notes="Leave your scene on show. Build the copy next to it, saying the place of each thing: 'My tree is here, the same. My car is in front of the house, the same.' "
                    "Point from one scene to the other for each thing. SAY: 'My scene is the same because the car is in front of the house.'"),
     ],
     wedo=[
-        dict(prompt="What is the same? What is different?", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 30 + 25, 170, 52)], 300, 190)), gap=24),
+        dict(prompt="Compare the scenes: same or different?", svg=side(F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 153, 172, 52)], 300, 190)), F(scene([("cat", 106, 116, 42), ("tree", 65, 141, 114), ("house", 153, 135, 84), ("child", 242, 145, 64, PINK), ("car", 30 + 25, 170, 52)], 300, 190)), gap=24),
              a="Same: the tree, the house, the girl and the cat. Different: the car is next to the tree, not in front of the house.",
              notes="Show both scenes. ASK: 'What is the same?' Children point: tree, house, girl, cat. ASK: 'What is different?' (the car) "
                    "'Where is the car here? Where is it there?' A child moves the toy car to make the copy the same. All say: 'The car is in front of the house.'"),
-        dict(prompt="Where does the ball go? Copy the scene.", svg=side(F(scene([("bench", 150, 170, 120), ("teddy", 150, 92, 60), ("ball", 150, 172, 44)], 300, 200)),
+        dict(prompt="Find the place for the ball. Show the same scene.", svg=side(F(scene([("bench", 150, 170, 120), ("teddy", 150, 92, 60), ("ball", 150, 172, 44)], 300, 200)),
                                                                         F(scene([("bench", 150, 170, 120), ("teddy", 150, 92, 60)], 300, 200)), gap=24),
              a="under the bench (the teddy is on the bench)",
              notes="Set out a toy bench, a teddy and a ball like the first picture. Build the copy, leaving the ball out. ASK: 'Where does the ball go?' "
                    "A child puts it under the bench. All say: 'The ball is under the bench.'"),
-        dict(prompt="Build the same tower.", svg=side(tower([R, B, Y], s=70), arrow(), tower(["w"] * 3, s=70, outline=True), gap=40),
+        dict(prompt="Show the same tower.", svg=side(tower([R, B, Y], s=70), arrow(), tower(["w"] * 3, s=70, outline=True), gap=40),
              a="red at the bottom, then blue, then yellow at the top",
              notes="Show a cube tower: red, blue, yellow. ASK: 'Which block is at the bottom?' (red) 'Next?' (blue) 'At the top?' (yellow) "
                    "A child builds the same tower with real cubes, bottom first. Stand the towers side by side: 'Is it the same?'"),
-        dict(prompt="Build the same house with blocks.", svg=side(blocks_house(s=80), arrow(), blocks_house(s=80, outline=True), gap=40),
+        dict(prompt="Show the same house with blocks.", svg=side(blocks_house(s=80), arrow(), blocks_house(s=80, outline=True), gap=40),
              a="a red block and a blue block side by side, the yellow roof on top",
              notes="Show a block model: 2 square blocks side by side and a triangle roof. ASK: 'What did I use?' (2 blocks and a triangle) "
                    "Children copy it with real blocks. SAY: 'The roof is on top. The red block is next to the blue block.'"),
@@ -100,7 +100,7 @@ L = dict(
              a="the cat (it is on the bench, then under the bench)"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy this scene with toys. Say where the cat is.", svg=scene([("cat", 178, 165, 60), ("tree", 120, 195, 160), ("house", 290, 190, 120)], 420, 240), work="",
+        dict(wide=True, prompt="1. Show the same scene with toys. 2. Explain where the cat is.", svg=scene([("cat", 178, 165, 60), ("tree", 120, 195, 160), ("house", 290, 190, 120)], 420, 240), work="",
              a="copies the scene: the cat behind the tree, the house next to the tree; says “The cat is behind the tree.”"),
     ],
 )
@@ -157,7 +157,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: copy, same, differe
                        tier2="Copy one thing at a time from a model on a tray next to the child.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we build a scene. We say where each thing goes.",
-        steps=["Put the tree on the mat.", "Put the girl opposite the tree.", "Put the house in between.", "Put the cat behind the tree and the car in front of the house."],
+        steps=["Put the tree on the mat.", "Put the girl opposite the tree.", "Put the house in between.", "1. Put the cat behind the tree. 2. Put the car in front of the house."],
         tools=[POS, {"k": "objects"}], point="Each thing has a place. Say the place as you put it.", say="“I put the house in between the girl and the tree.”",
         student="“The car is in front of the house.”", ell="Point and say each place word: opposite, in between, behind, in front of.",
         tier2="Hand the child one toy at a time; say its place together.",
@@ -169,7 +169,7 @@ for p, g in zip(L["ido"], [
         watch="Putting the car anywhere. Response: “Look at my scene. Where is the car? Put yours there.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find what is the same and what is different.",
+    _gd(intro="In this problem we compare: same or different.",
         steps=["Point to each thing in the first scene.", "Find it in the second scene.", "Find the thing in a new place: the car.", "Say: “The car is different.”"],
         tools=[POS], point="Same things, one in a different place: the car.", say="“What is different?”", student="“It is different because the car is next to the tree.”",
         ell="Thumbs up for same, shake head for different.", tier2="Check one thing at a time; cover the rest.",
@@ -226,7 +226,7 @@ L["warm4"] = [
     dict(q=f'Circle the <b>taller</b> tower.{V(towers([2, 5], s=44, gap=70))}', a="the tower of 5 (on the right)", slide="Circle the taller tower.", strand="Height", when="last term", calc=False),
     dict(q=f'Circle the plates shared equally.{V(stack(F(side(dish(2, "apple", s=50, W=150, H=96), dish(2, "apple", s=50, W=150, H=96), gap=8)), F(side(dish(3, "apple", s=50, W=150, H=96), dish(1, "apple", s=50, W=150, H=96), gap=8)), gap=12))}',
          a="the top 2 plates (2 apples on each)", slide="Circle the plates shared equally.", strand="Sharing", when="last month", calc=False),
-    dict(q=f'What comes next? Draw it.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=54))}', a="a banana", slide="Apple, banana, apple, banana, apple. What comes next?",
+    dict(q=f'Draw what comes next.{V(pattern(["apple", "banana", "apple", "banana", "apple"], s=54))}', a="a banana", slide="Apple, banana, apple, banana, apple. Draw what comes next.",
          strand="Pattern", when="last term", calc=False),
 ]
 L["student_intro"] = "In this lesson we will copy a scene."

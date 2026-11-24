@@ -41,8 +41,8 @@ L = dict(
     prereq=[
         dict(q=f'Circle the 2 towers that are the same.{V(towers_row([3, 2, 3], s=44, gap=40, cols=[RED, GRN, BLU]))}',
              a="the first and the last towers (3 and 3)", slide="Circle the 2 towers that are the same."),
-        dict(q=f'2 and 2. How many altogether?{V(stack(side(line_of("apple", 2, s=64, gap=14), line_of("apple", 2, s=64, gap=14), gap=60), numcards([3, 4, 5], **NC), gap=20))}',
-             a="4", slide="2 apples and 2 apples. How many altogether?"),
+        dict(q=f'Count 2 and 2. Find how many.{V(stack(side(line_of("apple", 2, s=64, gap=14), line_of("apple", 2, s=64, gap=14), gap=60), numcards([3, 4, 5], **NC), gap=20))}',
+             a="4", slide="Count 2 apples and 2 apples. Find how many."),
     ],
     intro=dict(
         vocab=[("double", "the same number 2 times"), ("the same", "equal: no more, no fewer"), ("altogether", "put them together and count")],
@@ -51,11 +51,11 @@ L = dict(
         stem="Double ___ is ___.",
     ),
     ido=[
-        dict(prompt="5 and 5. Double 5 is ___.", svg=tenframe(10, s=86, col=RED, col2=YEL),
+        dict(prompt="Count 5 and 5. Complete: double 5 is ___.", svg=tenframe(10, s=86, col=RED, col2=YEL),
              a="10. “Double 5 is 10.”",
              notes="Show 5 red counters on the top row. SAY: 'Now the same again.' Put 5 yellow on the bottom row. "
                    "Count all: 10. All say: 'Double 5 is 10. I can see 5 and 5.'"),
-        dict(prompt="This is 4. What was doubled?", svg=side(numcard(4, w=100, h=120, fs=80), _double(2, s=56, gap=40), gap=70),
+        dict(prompt="Find the number that was doubled to make 4.", svg=side(numcard(4, w=100, h=120, fs=80), _double(2, s=56, gap=40), gap=70),
              a="2. “Double 2 is 4.”",
              notes="Hold up card 4. SAY: 'This is a double. Which number doubled makes 4?' Build 4 cubes. Split them into 2 equal towers: 2 and 2. "
                    "All say: 'Double 2 is 4. This is double 2.'"),
@@ -65,11 +65,11 @@ L = dict(
              a="6. “Double 3 is 6.”",
              notes="ASK: 'How many spots on this wing?' (3) 'On the other wing?' (3) 'The same: it is a double.' "
                    "Count all the spots: 6. All say: 'Double 3 is 6. I can see 3 and 3.'"),
-        dict(prompt="Bingo! The card is 8. Which number is doubled?", svg=side(bingo((1, 2, 4, 3), s=110), numcard(8, w=110, h=130, fs=90), gap=70),
+        dict(prompt="Find the number doubled to make 8.", svg=side(bingo((1, 2, 4, 3), s=110), numcard(8, w=110, h=130, fs=90), gap=70),
              a="4. Put a counter on 4. “Double 4 is 8.”",
              notes="Children have a bingo board (1, 2, 3, 4) and counters. Show card 8. ASK: 'Which number doubled makes 8?' "
                    "Children build 8 cubes in 2 equal towers (4 and 4) if they need to. They cover 4. All say: 'Double 4 is 8.'"),
-        dict(prompt="The dice shows 1. Double 1 is ___. Find it on the caterpillar.", svg=stack(dice(1, s=120), caterpillar((6, 8, 4, 2, 10), s=96), gap=24),
+        dict(prompt="1. Find double 1. 2. Find it on the caterpillar.", svg=stack(dice(1, s=120), caterpillar((6, 8, 4, 2, 10), s=96), gap=24),
              a="2. Put a counter on 2.",
              notes="Roll a 1 to 5 dice (set it to 1). SAY: 'Double it.' Show 1 finger on each hand: 2. "
                    "A child puts a counter on 2 on the caterpillar. Roll again and repeat. ASK: 'Can you say it fast without fingers?'"),
@@ -83,12 +83,12 @@ L = dict(
         dict(stars=2, prompt="Color the same tower. Circle how many altogether.",
              svg=_w(stack(side(tower(3, s=60, col=RED), tower(0, s=60, empty=3), gap=50), numcards([5, 6, 7], **NC), gap=30)),
              a="3 cubes colored; circle 6 (double 3 is 6)"),
-        dict(stars=3, prompt="This is 10. Circle what was doubled.",
+        dict(stars=3, prompt="Circle the number doubled to make 10.",
              svg=_w(side(numcard(10, w=170, h=170, fs=110), stack(*[numcard(n, w=120, h=140, fs=96) for n in (4, 5, 6)], gap=30), gap=70)),
              a="5 (double 5 is 10)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show me double 4. What is it?", svg=tenframe(4, s=112, col=RED), work="",
+        dict(wide=True, prompt="Show double 4. Count it.", svg=tenframe(4, s=112, col=RED), work="",
              a="4 and 4 make 8: “Double 4 is 8.” (If time: “This is 6. Which number was doubled?” 3)"),
     ],
 )
@@ -98,10 +98,10 @@ L["warm4"] = [
       "the square (in the middle)", "Circle the square.", "Shape", "last term"),
     W("Circle the <b>shorter</b> one.", stack(F(thing("pencil", 200, col="#2f6fd1")), F(thing("pencil", 340, col="#3f9b3a")), gap=18),
       "the top pencil (blue)", "Circle the shorter one.", "Length", "last month"),
-    W("Loop groups of 2. How many groups?", seeds(6, s=70, gap=30, per=3),
-      "3 groups of 2", "Loop groups of 2. How many groups?", "Grouping", "last week"),
+    W("Circle groups of 2. Count the groups.", seeds(6, s=70, gap=30, per=3),
+      "3 groups of 2", "Circle groups of 2. Count the groups.", "Grouping", "last week"),
 ]
-L["student_intro"] = "In this lesson we will build doubles and say “double ___ is ___”."
+L["student_intro"] = "In this lesson we will build doubles."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Sum B4 Step 6), keyed to problem types ----------
@@ -135,7 +135,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; run a finger round each shape; lay 2 real pencils side by side; push real seeds into pairs.")
-L["learn_guide"] = _gd(intro="In this lesson we will build doubles and say “double ___ is ___”.",
+L["learn_guide"] = _gd(intro="In this lesson we will build doubles.",
                        point="A double is 2 equal groups joined together.",
                        ell="Pre-teach 3 words: double (hold up the same fingers on both hands), the same (two hands level), altogether (sweep hands together).",
                        student="“Double ___ is ___.” Rehearse: choral, partner, on your own.",

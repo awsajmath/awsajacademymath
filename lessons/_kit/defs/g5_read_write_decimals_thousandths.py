@@ -62,8 +62,8 @@ L = dict(
         dict(stars=2, prompt="Write 8.502 in expanded form.", svg=pv(C4, ["8", "5", "0", "2"]), work=frame(f'8.502 = 8 + {BOX} + {BOX}'), a="8 + 0.5 + 0.002"),
         dict(stars=2, prompt="Write the number: nine and forty-two thousandths.", svg=pv(C4, [None, None, None, None]), work=frame(BOX), a="9.042"),
         dict(stars=3, prompt="Complete the expanded form of 1.408.",
-             work=frame('1.408 = 1 × 1 + 4 × (1/10)') + frame(f'+ {BOX} × (1/100) + {BOX} × (1/1000)'), a="0 and 8"),
-        dict(stars=3, prompt="Ali writes five and six hundredths as 5.6. Circle. Write the number.", svg=pv(["O", "t", "h"], [None, None, None]),
+             work=frame('1.408 = 1 × 1 + 4 × 1/10') + frame(f'+ {BOX} × 1/100') + frame(f'+ {BOX} × 1/1000'), a="0 and 8"),
+        dict(stars=3, prompt="Ali writes five and six hundredths as 5.6. 1. Circle. 2. Write the number.", svg=pv(["O", "t", "h"], [None, None, None]),
              work=choices(["Ali is right.", "Ali is wrong."]) + frame(BOX), a="Ali is wrong. 5.06 (5.6 is five and six tenths)."),
     ],
     exit=[

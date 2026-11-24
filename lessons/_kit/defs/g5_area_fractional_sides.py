@@ -4,7 +4,7 @@ with unit squares of the right unit fraction side lengths, and show that the are
 lengths). The site data lists no EE for 5.NF.B.4.B; Tier 2 notes use the tiled unit square and counting.
 Pictures: a unit square cut into columns and rows with the rectangle shaded, and plain rectangles with side lengths, our own."""
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (area_rect, rect_sides, frame, vis, guide, P, finish5, warm_note, learn_note)
+from defs._cc_b5 import (area_rect, rect_sides, hstack, frame, vis, guide, P, finish5, warm_note, learn_note)
 
 AR = lambda c, r, sh: {"k": "array", "rows": r, "cols": c, "label": f"{sh} of {r*c} parts shaded"}
 GR = lambda c, r: {"k": "grid", "cols": c, "rows": r}
@@ -69,7 +69,8 @@ L = dict(
              work=frame(f'4/5 × 2/3 = {BOX} {SQ}'), a="8/15 square units"),
         dict(stars=3, prompt="A mat is 1 1/2 m long and 1/2 m wide. Find its area.", svg=rect_sides("1 1/2 m", "1/2 m", W=330, H=120),
              work=frame(f'{BOX} m²'), a="3/4 m² (3/2 × 1/2 = 3/4)"),
-        dict(stars=3, prompt="Rectangle A is 1/2 m by 1/2 m. Rectangle B is 1/4 m by 1 m. Circle the one with the greater area.",
+        dict(stars=3, prompt="Rectangle A is 1/2 m by 1/2 m. Rectangle B is 1/4 m by 1 m. Compare the areas. Circle.",
+             svg=hstack(rect_sides("1/2 m", "1/2 m", W=130, H=130, name="A"), rect_sides("1 m", "1/4 m", W=260, H=65, name="B", fill="#cfe3f7"), gap=30),
              work=choices(["A", "B", "the same"]), a="the same (both are 1/4 m²)"),
     ],
     exit=[

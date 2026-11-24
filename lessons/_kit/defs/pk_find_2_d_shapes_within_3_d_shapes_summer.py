@@ -79,7 +79,7 @@ L = dict(
         dict(stars=3, prompt="Draw the shape the box prints.", svg=stack(solid("cuboid", 150, "orange"), drawbox(240, 150), gap=20, write=True), a="a rectangle"),
     ],
     exit=[
-        dict(wide=True, prompt="Feel the tin. Circle the shape of its face.", svg=side(solid("cylinder", 150, "green"), opts(shp("square", 80), shp("circle", 84, FACE), shp("tri", 90), write=False), gap=50, write=True), work="",
+        dict(wide=True, prompt="Find the flat face of the tin. Circle its shape.", svg=side(solid("cylinder", 150, "green"), opts(shp("square", 80), shp("circle", 84, FACE), shp("tri", 90), write=False), gap=50, write=True), work="",
              a="the circle; then “It is a cylinder because it has circle faces.”"),
     ],
 )

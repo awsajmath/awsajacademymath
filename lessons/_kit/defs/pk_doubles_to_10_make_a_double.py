@@ -42,8 +42,8 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 12",
     warm_domains=["Mass", "Number"],
     prereq=[
-        dict(q=f'How many in the top row? Circle it.{V(side(dframe(3, 0, s=50), numcards([2, 3, 4], w=60, h=72, fs=46), gap=30))}', a="3",
-             slide="How many in the top row?"),
+        dict(q=f'Count the top row. Circle the number.{V(side(dframe(3, 0, s=50), numcards([2, 3, 4], w=60, h=72, fs=46), gap=30))}', a="3",
+             slide="Count the top row. Circle the number."),
         dict(q=f'Circle the double.{V(side(F(dframe(2, 2, s=44, cols=3)), F(dframe(2, 3, s=44, cols=3)), gap=30))}', a="the left frame (2 and 2)",
              slide="Circle the double: the same in each row."),
     ],
@@ -54,29 +54,29 @@ L = dict(
         stem="I have made double ___. Double ___ is ___.",
     ),
     ido=[
-        dict(prompt="What number did I roll? Make the double.", svg=roll(4, 4, 4),
+        dict(prompt="Count the dots. Show the double.", svg=roll(4, 4, 4),
              a="I rolled 4. “I have made double 4. Double 4 is 8.”",
              notes="Roll the dice: 4. Put 4 red counters in the top row. SAY: 'Now I make the same again.' Put 4 blue in the bottom row. "
                    "Point to each row: '4 here and 4 there. Double 4 is 8.'"),
-        dict(prompt="What number did I roll? Make the double.", svg=roll(1, 1, 1),
+        dict(prompt="Count the dots. Show the double.", svg=roll(1, 1, 1),
              a="I rolled 1. “I have made double 1. Double 1 is 2.”",
              notes="Roll: 1. Put 1 red in the top row. ASK: 'What do I put in the bottom row?' (1 blue) "
                    "SAY: 'The same again. Double 1 is 2.'"),
     ],
     wedo=[
-        dict(prompt="Roll 3. Make double 3.", svg=roll(3, 3, 3),
+        dict(prompt="Show double 3.", svg=roll(3, 3, 3),
              a="“I have made double 3. Double 3 is 6.”",
              notes="A child puts 3 red in the top row. Another child makes the same in the bottom row: 3 blue. "
                    "ASK: 'Are the rows the same?' Count all: 6. All say the stem."),
-        dict(prompt="Roll 2. Make double 2.", svg=roll(2, 2, 2),
+        dict(prompt="Show double 2.", svg=roll(2, 2, 2),
              a="“I have made double 2. Double 2 is 4.”",
              notes="Children build double 2 on their own ten frames with double-sided counters: 2 red on top, 2 blue below. "
                    "Partners check: 'Same in each row?' All say: 'Double 2 is 4.'"),
-        dict(prompt="Roll 5. Make double 5.", svg=roll(5, 5, 5),
+        dict(prompt="Show double 5.", svg=roll(5, 5, 5),
              a="“I have made double 5. Double 5 is 10.” The ten frame is full.",
              notes="Children put 5 red in the top row, then 5 blue. ASK: 'What do you notice?' (it is full) "
                    "SAY: 'Double 5 is 10.' Then the barrier game: one child shows some toy ducks, the partner builds the same."),
-        dict(prompt="This card says 8. Which 2 equal parts make it?", svg=side(card(8), dframe(0, 0, s=56), gap=50),
+        dict(prompt="Find 2 equal parts of 8.", svg=side(card(8), dframe(0, 0, s=56), gap=50),
              a="4 and 4. “Double 4 is 8.”",
              notes="Pick a numeral card: 8. Count out 8 counters. ASK: 'How can we make 2 rows the same?' Share them one to each row: 4 and 4. "
                    "SAY: '8 is double 4.' Try 5 and 3: 'Same? No. Not a double.'"),
@@ -86,13 +86,13 @@ L = dict(
              a="3 spots drawn: double 3 is 6"),
         dict(stars=1, prompt="Draw the same in the bottom row. Make double 2.", svg=dframe(2, 0, s=60, cols=3, write=True),
              a="2 dots drawn in the bottom row: double 2 is 4"),
-        dict(stars=2, prompt="Make a double: draw the same dots on the other side.", svg=domino(4, 0, s=130).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=2, prompt="Draw the same dots on the other side.", svg=domino(4, 0, s=130).replace('<svg ', '<svg data-write="1" ', 1),
              a="4 dots drawn on the empty side: double 4 is 8"),
         dict(stars=3, prompt="Draw 2 equal groups that make 6.", svg=stack(card(6, w=76, h=92), plates2(), gap=20),
              a="3 and 3: double 3 is 6"),
     ],
     exit=[
-        dict(wide=True, prompt="Roll a 3. Make double 3 on the ten frame. What is it?", svg=side(dice(3, s=110), dframe(0, 0, s=64), gap=60), work="",
+        dict(wide=True, prompt="1. Show double 3 on the ten frame. 2. Count it.", svg=side(dice(3, s=110), dframe(0, 0, s=64), gap=60), work="",
              a="3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)"),
     ],
 )
@@ -102,7 +102,7 @@ L["warm4"] = [
     dict(q=f'Circle the double.{V(side(hands(2, 2, s=90, gap=10), hands(2, 3, s=90, gap=10), gap=40))}', a="2 and 2",
          slide="Circle the double.", strand="Number", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will make doubles: the same amount again."
+L["student_intro"] = "In this lesson we will make doubles."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B5 Step 12), keyed to problem types ----------
@@ -229,3 +229,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I have made double ___.”", tier2="Allow real counters on a ten frame.",
         watch="Unequal rows. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(4), w.shape_pick("triangle", ["triangle", "circle", "square"], "triangle", when="last term"), _E[0], _E[1]])

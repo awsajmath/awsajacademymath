@@ -4,9 +4,24 @@ measurements in a larger unit in terms of a smaller unit; record measurement equ
 1 ft = 12 in, so 4 ft = 48 in) and its EE M.EE.4.MD.1 (identify the smaller unit that makes up a larger unit: inches in
 a foot) for the Tier 2 notes. We say "mass" in steps (Fixed math words); the title keeps the pacing's word "weight".
 Pictures: two-column tables, a yard bar, a pound bar of 16 ounces and a plain kitchen scale, our own."""
+import svg
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (conv_table, yard_bar, unit_bars, scale_pic, rect_sides, frame, vis, guide, P, finish5, warm_note, learn_note)
+from defs._cc_b5 import (conv_table, yard_bar, yard_row, unit_bars, scale_pic, rect_sides, frame, vis, guide, P, finish5, warm_note, learn_note)
 from defs._cc_b2 import measure
+
+def straight_split(a, r=170, fs=30):
+    """a straight line (180°) split by a ray: a° on the left, ? on the right."""
+    import math
+    ox, oy = r + 14, r * 0.62 + 14
+    rad = math.radians(180 - a)
+    b = (f'<line x1="14" y1="{oy}" x2="{ox + r}" y2="{oy}" stroke="#222" stroke-width="3.4"/>'
+         f'<line x1="{ox}" y1="{oy}" x2="{ox + r * 0.6 * math.cos(rad):.1f}" y2="{oy - r * 0.6 * math.sin(rad):.1f}" stroke="#1f4e8c" stroke-width="3.4"/>')
+    m1, m2 = math.radians(180 - a / 2), math.radians((180 - a) / 2)
+    rr = r * 0.5
+    b += f'<text x="{ox + rr * math.cos(m1):.1f}" y="{oy - rr * math.sin(m1) + fs * .36:.1f}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" text-anchor="middle">{a}°</text>'
+    b += f'<text x="{ox + rr * 1.15 * math.cos(m2):.1f}" y="{oy - rr * 1.15 * math.sin(m2) + fs * .36:.1f}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="#c4560c" text-anchor="middle">?</text>'
+    return svg._svg(2 * r + 28, oy + 10, b)
+
 
 CV = lambda n, each, unit: {"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": "?", "unit": unit, "answer": n * each}
 MC = lambda c: {"k": "multchart", "col": c}
@@ -17,15 +32,15 @@ L = dict(
     tools=["ruler", "scale", "barmodel", "multchart"],
     grade="Grade 4",
     title="Customary length and weight - inches, feet, yards, ounces and pounds",
-    ican="I can change feet to inches, yards to feet and pounds to ounces, and record them in a table.",
+    ican="I can convert feet to inches, yards to feet and pounds to ounces. I can record them in a table.",
     ccss="4.MD.A.1",
     wrm="Custom CCSS lesson · batch 5 · #7",
-    student_intro="In this lesson we will change big units to small units. We will use inches, feet, yards, ounces and pounds.",
+    student_intro="In this lesson we will convert big units to small units. We will use inches, feet, yards, ounces and pounds.",
     warm4=[
         dict(q='<p class="big">9 × 4 =</p>', a="36", slide="9 × 4 = ___", strand="Multiply", when="fluency", calc=True),
-        dict(q=f'Angles on a straight line make 180°.<p class="big">130° + {BOX}° = 180°</p>', a="50°",
+        dict(q=f'Find the missing angle.<div class="vis">{straight_split(130)}</div>{frame(f"130° + {BOX}° = 180°")}', a="50°",
              slide="130° + ___° = 180°", strand="Angles", when="last month", calc=False),
-        dict(q=f'Find the perimeter.<div class="vis">{rect_sides("6 cm", "3 cm", W=210, H=110)}</div>{frame(f"{BOX} cm")}', a="18 cm",
+        dict(q=f'Find the perimeter.<div class="vis">{rect_sides("6 cm", "3 cm", W=150, H=76)}</div>{frame(f"{BOX} cm")}', a="18 cm",
              slide="Find the perimeter of a rectangle 6 cm by 3 cm.", strand="Perimeter", when="last month", calc=False),
         dict(q=f'<p class="big">3/5 + 4/5 = {BOX}</p>', a="7/5 (or 1 2/5)", slide="3/5 + 4/5 = ___", strand="Fractions", when="last term", calc=False),
     ],
@@ -44,29 +59,29 @@ L = dict(
     ido=[
         dict(prompt="Complete the table.", svg=conv_table(["feet", "inches"], [[1, 12], [2, 24], [3, None], [4, None]]),
              work=frame(f'4 feet = {BOX} inches'), a="36 · 48 (4 feet = 48 inches)"),
-        dict(prompt="Change pounds to ounces.", svg=LB, work=frame(f'2 pounds = {BOX} ounces'),
+        dict(prompt="Convert pounds to ounces.", svg=LB, work=frame(f'2 pounds = {BOX} ounces'),
              a="32 ounces"),
         dict(prompt="Complete the table.", svg=conv_table(["yards", "feet"], [[1, 3], [2, None], [5, None]]),
              work=frame(f'5 yards = {BOX} feet'), a="6 · 15 (5 yards = 15 feet)"),
     ],
     wedo=[
-        dict(prompt="Change feet to inches.", work=frame(f'4 feet = {BOX} inches'), a="48"),
-        dict(prompt="Change pounds to ounces.", svg=scale_pic(3, "pounds"), work=frame(f'3 pounds = {BOX} ounces'), a="48"),
+        dict(prompt="Convert feet to inches.", work=frame(f'4 feet = {BOX} inches'), a="48"),
+        dict(prompt="Convert pounds to ounces.", svg=scale_pic(3, "pounds"), work=frame(f'3 pounds = {BOX} ounces'), a="48"),
         dict(prompt="Complete the table.", svg=conv_table(["yards", "feet"], [[2, None], [4, None], [6, None]]), work="", a="6, 12, 18"),
         dict(prompt="Compare. Circle >, < or =.", work='<p class="big">2 feet ○ 20 inches</p>' + choices(["<", ">", "="]), a="> (2 feet = 24 inches)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Change feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),
-        dict(stars=1, prompt="Change yards to feet.", svg=yard_bar(2), work=frame(f'2 yards = {BOX} feet'), a="6"),
-        dict(stars=1, prompt="Change pounds to ounces.", svg=conv_table(["pounds", "ounces"], [[1, 16], [2, None]]), work=frame(f'2 pounds = {BOX} ounces'), a="32"),
+        dict(stars=1, prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),
+        dict(stars=1, prompt="Convert yards to feet.", svg=yard_row(2), work=frame(f'2 yards = {BOX} feet'), a="6"),
+        dict(stars=1, prompt="Convert pounds to ounces.", svg=conv_table(["pounds", "ounces"], [[1, 16], [2, None]]), work=frame(f'2 pounds = {BOX} ounces'), a="32"),
         dict(stars=2, prompt="Complete the table.", svg=conv_table(["feet", "inches"], [[5, None], [6, None], [7, None]]), work="", a="60, 72, 84"),
         dict(stars=2, prompt="Complete the table.", svg=conv_table(["pounds", "ounces"], [[4, None], [5, None]]), work="", a="64, 80"),
         dict(stars=2, prompt="Compare. Circle >, < or =.", work='<p class="big">3 pounds ○ 50 ounces</p>' + choices(["<", ">", "="]), a="< (3 pounds = 48 ounces)"),
-        dict(stars=3, prompt="A bag of rice is 5 pounds. Find the mass in ounces.", svg=scale_pic(5, "pounds"), work=frame(f'{BOX} ounces'), a="80 ounces"),
-        dict(stars=3, prompt="Hamad is 4 feet 6 inches tall. Write the height in inches.", work=frame(f'{BOX} inches'), a="54 inches (4 × 12 = 48, 48 + 6 = 54)"),
+        dict(stars=3, prompt="A bag of rice has a mass of 5 pounds. Find the mass in ounces.", svg=scale_pic(5, "pounds"), work=frame(f'{BOX} ounces'), a="80 ounces"),
+        dict(stars=3, prompt="Hamad is 4 feet 6 inches tall. 1. Convert 4 feet to inches. 2. Write the height in inches.", work=frame(f'{BOX} inches'), a="54 inches (4 × 12 = 48, 48 + 6 = 54)"),
     ],
     exit=[
-        dict(wide=True, prompt="Change feet to inches.", work=frame(f'6 feet = {BOX} inches'), a="72"),
+        dict(wide=True, prompt="Convert feet to inches.", work=frame(f'6 feet = {BOX} inches'), a="72"),
         dict(wide=True, prompt="Complete the table.", svg=conv_table(["pounds", "ounces"], [[1, 16], [3, None], [6, None]]), work="", a="48, 96"),
     ],
 )
@@ -74,7 +89,7 @@ L = dict(
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
-    one="A big customary unit is made of small units: 1 foot = 12 inches, 1 yard = 3 feet, 1 pound = 16 ounces; to change big to small, multiply.",
+    one="A big customary unit is made of small units: 1 foot = 12 inches, 1 yard = 3 feet, 1 pound = 16 ounces; to convert big to small, multiply.",
     dnm="record each fact in a two-column table and add the same amount each row (12, 16 or 3). The number of small units is always bigger.",
     model="A two-column table (feet and inches, pounds and ounces), the yard bar (3 feet) and the pound bar (16 ounces).",
     avoid="Adding the unit fact (4 feet = 16 inches). Say: “4 groups of 12.” Say “mass”, not “weight”, in the steps.",
@@ -87,7 +102,7 @@ L["guide"] = guide(
     route=["Feet and inches table: 12, 24, 36, 48.", "Pounds and ounces: 16, 32.", "Yards and feet: 3, 6, 15."],
     ido_watch=["<b>Adding 1 each row (12, 13, 14):</b> “Each foot is 12 more inches.”"],
     talk="A says the unit fact, B fills one row of the table. Swap each row.",
-    wedo_watch=["<b>2 feet &lt; 20 inches because 2 is small:</b> “Change to inches first: 24 inches.”"],
+    wedo_watch=["<b>2 feet &lt; 20 inches because 2 is small:</b> “Convert to inches first: 24 inches.”"],
     stuck="Give real objects: a ruler (1 foot), a yardstick, a 1-pound bag. Count the inches on the ruler.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers, a yardstick and multiplication charts on the tables.",
     skip="Protect: feet to inches and pounds to ounces in a table. Leave the ★★★ Hamad problem for later.",
@@ -137,11 +152,11 @@ finish5(L, {
           "Writing 8 (5 + 3). Response: “5 groups of 3.”", [CV(5, 3, "feet")], ar=["yard", "foot"]),
     ],
     "wedo": [
-        P("In this problem we change 4 feet to inches.", "× 12.", ["1 foot = 12 inches.", "4 × 12 = 48."],
+        P("In this problem we convert 4 feet to inches.", "× 12.", ["1 foot = 12 inches.", "4 × 12 = 48."],
           "“Big unit to small unit: multiply.”", "“4 feet = ___ inches.”",
           "Partners say the frame together.", "Count in 12s.",
           "Writing 16. Response: “4 groups of 12.”", [CV(4, 12, "inches")], ar=["foot", "inch"]),
-        P("In this problem we change 3 pounds to ounces.", "× 16.", ["1 pound = 16 ounces.", "3 × 16 = 48."],
+        P("In this problem we convert 3 pounds to ounces.", "× 16.", ["1 pound = 16 ounces.", "3 × 16 = 48."],
           "“How many ounces in each pound?”", "“3 pounds = ___ ounces.”",
           "Point to the scale readout.", "Count on in 16s: 16, 32, 48.",
           "Writing 19. Response: “3 groups of 16.”", [CV(3, 16, "ounces"), {"k": "scale"}], ar=["pound", "ounce"]),
@@ -149,24 +164,24 @@ finish5(L, {
           "“Multiply each number of yards by 3.”", "“___ yards = ___ feet.”",
           "Point to each column of the table.", "Count in 3s.",
           "Writing 5, 7, 9 (adding 3). Response: “Yards times 3.”", [CV(6, 3, "feet")], ar=["table", "yard"]),
-        P("In this problem we compare 2 feet and 20 inches.", "Change to the same unit: 2 feet = 24 inches.",
+        P("In this problem we compare 2 feet and 20 inches.", "Convert to the same unit: 2 feet = 24 inches.",
           ["2 × 12 = 24 inches.", "24 is greater than 20.", "Circle >."],
           "“Same unit first.”", "“2 feet is ___ inches. ___ is greater than 20.”",
           "Point to “feet” and “inches”: two units.", "Hold 2 rulers next to a 20-inch strip.",
           "Circling < because 2 is small. Response: “Same unit first.”", [CV(2, 12, "inches")], ar=["compare", "greater than"]),
     ],
     "youdo": [
-        P("In this problem we change 2 feet to inches.", "★ × 12.", ["1 foot = 12 inches.", "2 × 12 = 24."],
+        P("In this problem we convert 2 feet to inches.", "★ × 12.", ["1 foot = 12 inches.", "2 × 12 = 24."],
           "“Use the table. Add 12.”", "“2 feet = ___ inches.”",
           "Point to the table rows.", "Count on 12 from 12.",
           "Writing 14. Response: “2 groups of 12.”", [CV(2, 12, "inches")], ar=["table"],
           tell="“Use the table. Add 12 for the next row.”"),
-        P("In this problem we change 2 yards to feet.", "★ × 3.", ["Count the feet in each yard: 3.", "Count the feet in both: 6."],
+        P("In this problem we convert 2 yards to feet.", "★ × 3.", ["Count the feet in each yard: 3.", "Count the feet in both: 6."],
           "“Count the feet in both yards.”", "“2 yards = ___ feet.”",
           "Point to each foot on the bars.", "Count the foot parts.",
           "Writing 5 (2 + 3). Response: “2 groups of 3.”", [CV(2, 3, "feet")], ar=["yard", "foot"],
           tell="“Count the feet in both yards.”"),
-        P("In this problem we change 2 pounds to ounces.", "★ × 16.", ["1 pound = 16 ounces.", "16 + 16 = 32."],
+        P("In this problem we convert 2 pounds to ounces.", "★ × 16.", ["1 pound = 16 ounces.", "16 + 16 = 32."],
           "“1 pound is 16 ounces. Add one more 16.”", "“2 pounds = ___ ounces.”",
           "Point to the table rows.", "Count on 16.",
           "Writing 18. Response: “2 groups of 16.”", [CV(2, 16, "ounces")], ar=["pound", "ounce"],
@@ -182,24 +197,24 @@ finish5(L, {
           "Writing 20. Response: “4 groups of 16.”", [CV(5, 16, "ounces")], ar=["pound", "ounce"],
           tell="“Start with 4 × 16. Then add 16.”"),
         P("In this problem we compare 3 pounds and 50 ounces.", "★★ 3 pounds = 48 ounces.", ["3 × 16 = 48.", "48 is less than 50.", "Circle <."],
-          "“Change to ounces first.”", "“3 pounds is ___ ounces.”",
+          "“Convert to ounces first.”", "“3 pounds is ___ ounces.”",
           "Point to “pounds” and “ounces”: two units.", "Use the table from We Do.",
-          "Circling >. Response: “Change to ounces first.”", [CV(3, 16, "ounces")], ar=["compare", "less than"],
-          tell="“Change to the same unit before you compare.”"),
+          "Circling >. Response: “Convert to ounces first.”", [CV(3, 16, "ounces")], ar=["compare", "less than"],
+          tell="“Convert to the same unit before you compare.”"),
         P("In this problem we find the mass of a 5-pound bag in ounces.", "★★★ 5 × 16 = 80.", ["1 pound = 16 ounces.", "5 × 16 = 80."],
           "“Pounds to ounces: multiply by 16.”", "“The mass is ___ ounces.”",
           "Pre-teach “bag of rice” and “mass”.", "Count on in 16s: 16, 32, 48, 64, 80.",
           "Writing 21. Response: “5 groups of 16.”", [CV(5, 16, "ounces"), {"k": "scale"}], ar=["mass", "pound"],
           tell="“Pounds to ounces: multiply by 16.”"),
-        P("In this problem we write 4 feet 6 inches in inches.", "★★★ Change the feet, then add the inches.",
+        P("In this problem we write 4 feet 6 inches in inches.", "★★★ Convert the feet, then add the inches.",
           ["4 feet = 4 × 12 = 48 inches.", "48 + 6 = 54 inches."],
-          "“Two steps: change the feet, then add the inches.”", "“4 feet is ___ inches. Plus 6 is ___.”",
+          "“Two steps: convert the feet, then add the inches.”", "“4 feet is ___ inches. Plus 6 is ___.”",
           "Pre-teach “tall” with a gesture.", "Mark 4 rulers and 6 more inches on a strip.",
-          "Writing 46. Response: “Change 4 feet to inches first.”", [CV(4, 12, "inches"), {"k": "ruler"}], ar=["foot", "inch"],
-          tell="“Two steps: change the feet, then add the inches.”"),
+          "Writing 46. Response: “Convert 4 feet to inches first.”", [CV(4, 12, "inches"), {"k": "ruler"}], ar=["foot", "inch"],
+          tell="“Two steps: convert the feet, then add the inches.”"),
     ],
     "exit": [
-        P("In this problem we change 6 feet to inches.", "× 12.", ["1 foot = 12 inches.", "6 × 12 = 72."],
+        P("In this problem we convert 6 feet to inches.", "× 12.", ["1 foot = 12 inches.", "6 × 12 = 72."],
           "“Big to small: multiply.”", "“6 feet = ___ inches.”",
           "Read the problem aloud once.", "Allow the fact card.",
           "Writing 18 (6 + 12). Response: “6 groups of 12.”", [CV(6, 12, "inches")], ar=["foot", "inch"],

@@ -109,7 +109,7 @@ L = dict(
              a="the 3 triangles (one points down, one points to the side, one points up)"),
         dict(stars=2, prompt="Circle the same shape. It is turned.", svg=stack(frame(shp("long", 140), pad=12, fill="#fff7d6"), opts(shp("square", 80), draw([P(rect(0, 0, 0.6, 2.2), "#3fae5a")], u=56), shp("tri", 86)), gap=26),
              a="the tall rectangle (in the middle)"),
-        dict(stars=3, prompt="Turn the triangle. Draw it in the space.", svg=side(pic(rocket(top=False) + [P([(0.5, 1.0), (1.5, 1.0), (1.0, 0.0)], ORG, kind="gap")], u=80), loose(draw([P([(0.5, 1.0), (1.5, 1.0), (1.0, 0.0)], ORG, 180)], u=80)), gap=40, write=True),
+        dict(stars=3, prompt="Draw the turned triangle in the space.", svg=side(pic(rocket(top=False) + [P([(0.5, 1.0), (1.5, 1.0), (1.0, 0.0)], ORG, kind="gap")], u=80), loose(draw([P([(0.5, 1.0), (1.5, 1.0), (1.0, 0.0)], ORG, 180)], u=80)), gap=40, write=True),
              a="a triangle drawn with its point up, in the space at the top of the rocket"),
     ],
     exit=[

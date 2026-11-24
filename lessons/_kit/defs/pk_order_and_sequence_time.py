@@ -17,7 +17,7 @@ L = dict(
     ican="I can put pictures in order: first, then, finally.",
     ccss="",
     wrm="WRM Reception · Spring Block 4 · Step 6",
-    student_intro="In this lesson we will put things in order and say “first”, “then” and “finally”.",
+    student_intro="In this lesson we will order events.",
     warm_domains=["Shapes", "Height"],
     warm4=[
         dict(q=f'<p>Circle the <b>triangle</b>.</p>{V(shapes(["square", "triangle", "circle"], s=62, gap=14))}',
@@ -26,8 +26,8 @@ L = dict(
              a="the orange tower", slide="Circle the taller tower.", strand="Height", when="last week"),
     ],
     prereq=[
-        dict(q=f'<p>What happens <b>first</b>? Circle it.</p>{V(cards(["plant", "seed"], s=110, gap=30))}',
-             a="the seed (right)", slide="Seed or flower: what happens first?"),
+        dict(q=f'<p>Circle what happens first.</p>{V(cards(["plant", "seed"], s=110, gap=30))}',
+             a="the seed (right)", slide="Circle what happens first: seed or flower."),
         dict(q=f'<p>Circle the timer that has <b>finished</b>.</p>{V(side(sandtimer(120, sand=1), sandtimer(120, sand=0), gap=50))}',
              a="the left timer (all the sand at the bottom)", slide="Circle the timer that has finished."),
     ],
@@ -38,46 +38,46 @@ L = dict(
         stem="First ___, then ___, finally ___.",
     ),
     ido=[
-        dict(prompt="How do we make a cheese sandwich?", svg=cards(["bread", "bread_cheese", "sandwich"], s=170, gap=30, labels=["1", "2", "3"]),
+        dict(prompt="Order the steps for a cheese sandwich.", svg=cards(["bread", "bread_cheese", "sandwich"], s=170, gap=30, labels=["1", "2", "3"]),
              a="First the bread, then the cheese, finally the sandwich is ready.",
              notes="Show real bread and cheese (or picture cards). Hold up a finger for each step. SAY: 'First, I take the bread. "
                    "Then, I put on the cheese. Finally, I put the bread on top.' All say it with fingers: first, then, finally."),
-        dict(prompt="On Thursday Jo bakes cookies.", svg=week({4: "cookie"}, s=96),
+        dict(prompt="Find Thursday. Jo bakes cookies.", svg=week({4: "cookie"}, s=96),
              a="Point to Thursday: “On Thursday Jo bakes cookies.”",
              notes="Sing the days of the week, pointing to each day from Sunday. Stop at Thursday: 'On Thursday Jo bakes cookies.' "
                    "ASK: 'Which day comes before Thursday?' (Wednesday) 'Which day comes after Thursday?' (Friday)"),
     ],
     wedo=[
-        dict(prompt="On Friday Jo goes to the park. Which day comes after Friday?", svg=week({4: "cookie", 5: "flower"}, s=96, qmark=6),
+        dict(prompt="Find the day after Friday.", svg=week({4: "cookie", 5: "flower"}, s=96, qmark=6),
              a="Saturday",
              notes="Point to Friday: 'On Friday Jo goes to the park.' Sing the days and stop: 'Friday, ...?' A child points to the next day. "
                    "All say: 'Saturday comes after Friday.'"),
-        dict(prompt="The pictures are mixed up. Put the plant in order.", svg=cards(["plant", "seed", "sprout"], s=160, gap=30),
+        dict(prompt="Order the plant pictures.", svg=cards(["plant", "seed", "sprout"], s=160, gap=30),
              a="First the seed, then the sprout, finally the flower.",
              notes="ASK: 'What happens first?' A child moves the seed card to the start. 'What happens then?' (the sprout) 'Finally?' (the flower) "
                    "All say: 'First the seed, then the sprout, finally the flower.'"),
-        dict(prompt="Put the chick pictures in order.", svg=cards(["chick", "egg", "egg_crack"], s=160, gap=30),
+        dict(prompt="Order the chick pictures.", svg=cards(["chick", "egg", "egg_crack"], s=160, gap=30),
              a="First the egg, then the crack, finally the chick.",
              notes="ASK: 'What do we see first?' (the egg) 'Then?' (the egg cracks) 'Finally?' (the chick comes out) "
                    "Children act it: curl up small (egg), wiggle (crack), stand up (chick)."),
-        dict(prompt="We have P.E. on Tuesday. Where does the ball go?", svg=week({}, s=96, qmark=2),
+        dict(prompt="Find Tuesday. Show the ball for P.E.", svg=week({}, s=96, qmark=2),
              a="on Tuesday",
              notes="Make a class timetable. Sing the days and point. ASK: 'When do we have P.E.?' (Tuesday) "
                    "A child sticks the ball picture on Tuesday. Add other events: library, swimming, a special day."),
     ],
     youdo=[
-        dict(stars=1, prompt="What comes first? Circle it.", svg=_w(cards(["sandwich", "bread"], s=140, gap=60)),
+        dict(stars=1, prompt="Circle what comes first.", svg=_w(cards(["sandwich", "bread"], s=140, gap=60)),
              a="the bread (right)"),
-        dict(stars=1, prompt="What happens next? Circle it.",
+        dict(stars=1, prompt="Circle what happens next.",
              svg=_w(stack(cards(["seed", "sprout"], s=96, gap=18), cards(["seed", "plant"], s=96, gap=60), gap=26)),
              a="the flower (bottom right)"),
-        dict(stars=2, prompt="Write 1, 2, 3 to put the towers in order: 1 cube, 3 cubes, 5 cubes.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
+        dict(stars=2, prompt="Write 1, 2, 3. Order the towers.", svg=_w(cards(["tower5", "tower1", "tower3"], s=80, gap=14, blanks=True, bs=76)),
              a="3, 1, 2 (the tower of 1 is first, then 3, then 5)"),
         dict(stars=3, prompt="Draw what happens finally.", svg=_w(side(cards(["egg", "egg_crack"], s=110, gap=20), drawspace(124, 124), gap=20)),
              a="a chick drawn in the last box"),
     ],
     exit=[
-        dict(wide=True, prompt="Put the pictures in order. Say: “First ___, then ___, finally ___.”", svg=cards(["sandwich", "bread", "bread_cheese"], s=110, gap=40), work="",
+        dict(wide=True, prompt="Order the pictures. Explain: “First ___, then ___.”", svg=cards(["sandwich", "bread", "bread_cheese"], s=110, gap=40), work="",
              a="First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” (Wednesday)"),
     ],
 )
@@ -126,7 +126,7 @@ for p, g in zip(L["prereq"], [
         tier2="Turn a real sand timer and watch.", watch="Circling the full top. Response: “Has the sand run down yet?”",
         stuck="Gate: if a child cannot order 2 pictures, order 2 first (seed, flower) and sing the days daily before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will put things in order and say “first”, “then” and “finally”.",
+L["learn_guide"] = _gd(intro="In this lesson we will order events.",
                        point="Things happen in order: first, then, finally.",
                        ell="Pre-teach 3 words with fingers: first (1 finger), then (2 fingers), finally (3 fingers).",
                        student="“First ___, then ___, finally ___.” Rehearse: choral, partner, on your own.",
@@ -196,3 +196,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “First ___, then ___, finally ___.”", tier2="Allow moving real cards.",
         watch="Keeping the mixed order. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(4), _E[0], _E[1], w.count("duck", 6, [5, 6, 7], when="last month")])

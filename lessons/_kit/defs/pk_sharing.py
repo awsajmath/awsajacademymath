@@ -20,7 +20,7 @@ L = dict(
     ccss="K.CC.B.5 (readiness)",
     wrm="WRM Reception · Summer Block 4 · Step 2",
     prereq=[
-        dict(q=f'Is it fair? Circle yes or no.{V(stack(PAIR(2, 2, "apple"), thumbs(70), gap=16))}', a="yes (2 and 2)", slide="Is it fair? Circle yes or no."),
+        dict(q=f'Compare the plates. Circle yes if it is fair.{V(stack(PAIR(2, 2, "apple"), thumbs(70), gap=16))}', a="yes (2 and 2)", slide="Compare the plates. Circle yes if it is fair."),
         dict(q=f'Count the shells.{V(crossed("shell", 8, 0, s=60, gap=14, per=4))}', a="8", slide="Count the shells."),
     ],
     intro=dict(

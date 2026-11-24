@@ -25,7 +25,7 @@ L = dict(
     warm_domains=["Number", "Shape", "Length", "Mass"],
     warm=[],
     prereq=[
-        dict(q=f'Count the raisins. How many?{V(raisins(6, s=74, gap=30, per=3))}', a="6", slide="Count the raisins. How many?"),
+        dict(q=f'Count the raisins.{V(raisins(6, s=74, gap=30, per=3))}', a="6", slide="Count the raisins."),
         dict(q=f'Circle the <b>equal</b> groups.{V(side(F(towers_row([3, 3], s=40, cols=[RED, RED])), F(towers_row([2, 4], s=40, cols=[BLU, BLU])), gap=40))}',
              a="the first picture (3 and 3: the same)", slide="Circle the equal groups."),
     ],
@@ -36,29 +36,29 @@ L = dict(
         stem="There are ___ groups of ___.",
     ),
     ido=[
-        dict(prompt="6 raisins. 3 on each biscuit. How many biscuits?", svg=stack(raisins(6, s=44, gap=18), biscuits(2, 3, s=150, gap=40), gap=30),
+        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(6, s=44, gap=18), biscuits(2, 3, s=150, gap=40), gap=30),
              a="2. “There are 2 groups of 3.”",
              notes="SAY: 'Each biscuit needs 3 raisins.' DO: Count 3 raisins onto the first biscuit: 1, 2, 3. Then 3 on the next. "
                    "ASK: 'Any raisins left?' (no) Point to each biscuit: 1, 2. All say: 'There are 2 groups of 3.'"),
-        dict(prompt="9 raisins. 3 on each biscuit. How many biscuits?", svg=stack(raisins(9, s=40, gap=14), biscuits(3, 3, s=140, gap=30), gap=30),
+        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=40, gap=14), biscuits(3, 3, s=140, gap=30), gap=30),
              a="3. “There are 3 groups of 3.”",
              notes="SAY: 'More raisins. Still 3 on each.' Put 3 on each biscuit, counting each group. "
                    "Point to the biscuits: 1, 2, 3. All say: 'There are 3 groups of 3.'"),
     ],
     wedo=[
-        dict(prompt="8 raisins. 2 on each biscuit. How many biscuits?", svg=stack(raisins(8, s=40, gap=14), biscuits(4, 2, s=120, gap=24), gap=30),
+        dict(prompt="Show 2 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(8, s=40, gap=14), biscuits(4, 2, s=120, gap=24), gap=30),
              a="4. “There are 4 groups of 2.”",
              notes="SAY: 'Now each biscuit needs 2 raisins.' A child puts 2 on each paper biscuit; the class counts 1, 2 each time. "
                    "ASK: 'How many biscuits?' Point and count: 4. All say: 'There are 4 groups of 2.'"),
-        dict(prompt="12 cubes. Make towers of 3. How many towers?", svg=stack(cubes(12, s=40, gap=10), towers_row([3, 3, 3, 3], s=44, gap=34), gap=30),
+        dict(prompt="Show towers of 3 cubes. Count the towers.", svg=stack(cubes(12, s=40, gap=10), towers_row([3, 3, 3, 3], s=44, gap=34), gap=30),
              a="4 towers of 3 (towers of 2 make 6 towers)",
              notes="Give a child 12 cubes. SAY: 'Make towers of 3.' Children check each tower: 3 cubes. Count the towers: 4. "
                    "ASK: 'Now towers of 2. More towers or fewer?' Build them: 6 towers. SAY: 'Same cubes. Smaller groups, more towers.'"),
-        dict(prompt="7 seeds. 3 seeds in each pot. What happens?", svg=pots(2, 3, left=1, w=120, h=120),
+        dict(prompt="Show 3 seeds in each pot. Find what is left.", svg=pots(2, 3, left=1, w=120, h=120),
              a="2 pots of 3. 1 seed is left over.",
              notes="Real pots and seeds. Put 3 seeds in a pot, then 3 in the next. ASK: 'Is there enough for another pot?' (no, 1 seed) "
                    "SAY: '1 is left over.' Do not push it into a pot: 'Then the groups are not equal.' ASK: 'What can we do?' (get 2 more seeds)"),
-        dict(prompt="8 children. Teams of 4. How many teams?", svg=children(8, s=84, gap=16),
+        dict(prompt="Show teams of 4. Count the teams.", svg=children(8, s=84, gap=16),
              a="2 teams of 4",
              notes="Call 8 children up for a relay race. SAY: 'Each team needs 4.' Children make a line of 4, then another line of 4. "
                    "Count the teams: 2. All say: 'There are 2 groups of 4.'"),
@@ -66,17 +66,17 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw 2 raisins on each biscuit.", svg=_w(biscuits(0, 0, s=150, gap=36, empty=3)),
              a="2 raisins on each of the 3 biscuits (6 raisins)"),
-        dict(stars=1, prompt="Loop groups of 2. Circle how many groups.",
+        dict(stars=1, prompt="1. Circle groups of 2. 2. Circle the number of groups.",
              svg=_w(stack(counters(6, s=74, gap=24), numcards([2, 3, 4], **NC), gap=34)),
              a="3 loops of 2; circle 3"),
-        dict(stars=2, prompt="Loop groups of 3. Color the one left over.", svg=_w(seeds(7, s=80, gap=30, per=4)),
+        dict(stars=2, prompt="1. Circle groups of 3. 2. Color the one left over.", svg=_w(seeds(7, s=80, gap=30, per=4)),
              a="2 loops of 3 seeds; 1 seed left over, colored"),
-        dict(stars=3, prompt="Loop teams of 4. Circle how many teams.",
+        dict(stars=3, prompt="1. Circle teams of 4. 2. Circle the number of teams.",
              svg=_w(stack(children(12, s=130, gap=24, per=4), numcards([2, 3, 4], w=90, h=110, fs=72, gap=30, write=False), gap=40)),
              a="3 loops of 4 children; circle 3"),
     ],
     exit=[
-        dict(wide=True, prompt="9 raisins. 3 on each biscuit. How many biscuits?", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
+        dict(wide=True, prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
              a="3 biscuits (3 groups of 3); 1 biscuit has none"),
     ],
 )
@@ -87,7 +87,7 @@ L["warm4"] = [
       "the top ribbon (pink)", "Circle the longer one.", "Length", "last month"),
     W("Circle the <b>heavier</b> one.", balance("feather", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last month"),
 ]
-L["student_intro"] = "In this lesson we will put the same number in each group and count the groups."
+L["student_intro"] = "In this lesson we will make equal groups."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Sum B4 Step 4), keyed to problem types ----------
@@ -121,7 +121,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; trace each shape with a finger; lay two real ribbons side by side; hold a real feather and a brick.")
-L["learn_guide"] = _gd(intro="In this lesson we will put the same number in each group and count the groups.",
+L["learn_guide"] = _gd(intro="In this lesson we will make equal groups.",
                        point="Grouping: the same number in each group, then count the groups.",
                        ell="Pre-teach 3 words: groups of (hold up a pot with 3 in it), equal (two hands level), left over (point to the one alone).",
                        student="“There are ___ groups of ___.” Rehearse: choral, partner, on your own.",

@@ -29,8 +29,8 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 11",
     warm_domains=["Length", "Number"],
     prereq=[
-        dict(q=f'How many fingers? Circle it.{V(side(hand(4, 130), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4", slide="How many fingers?"),
-        dict(q=f'2 here and 2 here. Double 2 is?{V(side(hands(2, 2, s=110, gap=16), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4",
+        dict(q=f'Count the fingers. Circle the number.{V(side(hand(4, 130), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4", slide="Count the fingers. Circle the number."),
+        dict(q=f'Count 2 and 2. Find double 2.{V(side(hands(2, 2, s=110, gap=16), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4",
              slide="2 here and 2 here. Double 2 is ___."),
     ],
     intro=dict(
@@ -40,25 +40,25 @@ L = dict(
         stem="I have found double ___. Double ___ is ___.",
     ),
     ido=[
-        dict(prompt="Double 5 is 10, let's say that again: double 5 is 10!", svg=hands(5, 5, s=170, gap=60),
+        dict(prompt="Show double 5. Double 5 is 10.", svg=hands(5, 5, s=170, gap=60),
              a="“I have found double 5. Double 5 is 10.”",
              notes="Sing the doubling rhyme. Hold up 5 fingers on each hand. SAY: '5 here and 5 here. The same on each hand.' "
                    "Count all: 10. All say: 'I have found double 5. Double 5 is 10.'"),
-        dict(prompt="Double 4 is 8, remember don't be late!", svg=hands(4, 4, s=170, gap=60),
+        dict(prompt="Show double 4. Double 4 is 8.", svg=hands(4, 4, s=170, gap=60),
              a="“I have found double 4. Double 4 is 8.”",
              notes="Children show 4 fingers on each hand. SAY: 'Same on each hand? Yes: a double.' Count both hands: 8. "
                    "All say: 'Double 4 is 8.'"),
     ],
     wedo=[
-        dict(prompt="Double 3 is 6, now we're in the mix!", svg=hands(3, 3, s=170, gap=60),
+        dict(prompt="Show double 3. Double 3 is 6.", svg=hands(3, 3, s=170, gap=60),
              a="“I have found double 3. Double 3 is 6.”",
              notes="Children show 3 on each hand and sing the line. ASK: 'How many on this hand? This hand? Altogether?' "
                    "Then double 2 is 4 and double 1 is 2 the same way."),
-        dict(prompt="Where can you see a double?", svg=ladybird(2, 2, s=230),
+        dict(prompt="Find a double.", svg=ladybird(2, 2, s=230),
              a="2 spots and 2 spots. “Double 2 is 4.”",
              notes="ASK: 'How many spots on this wing? On that wing?' (2 and 2) 'The same: it is a double.' Count all: 4. "
                    "All say: 'I have found double 2. Double 2 is 4.'"),
-        dict(prompt="Double or not a double? How do you know?", svg=side(F(domino(3, 3, s=100)), F(domino(3, 4, s=100)), gap=50),
+        dict(prompt="Compare the sides. Explain: double or not?", svg=side(F(domino(3, 3, s=100)), F(domino(3, 4, s=100)), gap=50),
              a="3 and 3 is a double. 3 and 4 is not a double (the sides are different).",
              notes="Show the picture cards. Children show thumbs up for a double, thumbs down for not a double. "
                    "ASK: 'How do you know?' Count each side: 3 and 3 are the same; 3 and 4 are different. Sort more cards into 2 hoops."),
@@ -70,7 +70,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the double.", svg=side(ladybird(3, 3, s=170), ladybird(3, 4, s=170), gap=50),
              a="the ladybird with 3 and 3 (on the left)"),
-        dict(stars=1, prompt="Double 3 is? Circle it.", svg=stack(hands(3, 3, s=120), numcards([4, 6, 7], w=60, h=72, fs=46), gap=14),
+        dict(stars=1, prompt="Find double 3. Circle the number.", svg=stack(hands(3, 3, s=120), numcards([4, 6, 7], w=60, h=72, fs=46), gap=14),
              a="6"),
         dict(stars=2, prompt="Circle every double.", svg=stack(side(domino(1, 1, s=70), domino(2, 3, s=70), gap=26), side(domino(5, 5, s=70), domino(4, 2, s=70), gap=26), gap=22),
              a="1 and 1, and 5 and 5"),
@@ -78,17 +78,17 @@ L = dict(
              a="the two 5 cards: double 5 is 10"),
     ],
     exit=[
-        dict(wide=True, prompt="Show double 4 on your fingers. Which card is a double?", svg=side(F(domino(3, 3, s=110)), F(domino(3, 4, s=110)), gap=70), work="",
+        dict(wide=True, prompt="1. Show double 4 on your fingers. 2. Find the double card.", svg=side(F(domino(3, 3, s=110)), F(domino(3, 4, s=110)), gap=70), work="",
              a="4 and 4: “Double 4 is 8.” 3 and 3 is a double; 3 and 4 is not."),
     ],
 )
 L["warm4"] = [
     dict(q=f'Circle the <b>longer</b> ribbon.{V(ribbons([6, 3], unit=44))}', a="the pink one",
          slide="Circle the longer ribbon.", strand="Measures: length", when="last month", calc=False),
-    dict(q=f'6 here and 4 here. How many altogether?{V(stack(side(rows_of([3, 3], "strawberry", s=46, gap=10), rows_of([2, 2], "strawberry", s=46, gap=10), gap=40), numcards([4, 6, 10], w=60, h=72, fs=46), gap=14))}',
-         a="10", slide="6 here and 4 here. How many altogether?", strand="Number", when="last week", calc=False),
+    dict(q=f'Count 6 and 4. Circle how many.{V(stack(side(rows_of([3, 3], "strawberry", s=46, gap=10), rows_of([2, 2], "strawberry", s=46, gap=10), gap=40), numcards([4, 6, 10], w=60, h=72, fs=46), gap=14))}',
+         a="10", slide="Count 6 and 4. Circle how many.", strand="Number", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will find doubles: the same number on each side."
+L["student_intro"] = "In this lesson we will find doubles."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B5 Step 11), keyed to problem types ----------
@@ -218,3 +218,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “Double ___ is ___.”", tier2="Allow counters on each side of the cards.",
         watch="Showing 4 and 1 more. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([4, 5, 6]), w.full("cup", "full", when="last term"), _E[0], _E[1]])

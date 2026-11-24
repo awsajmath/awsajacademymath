@@ -290,14 +290,15 @@ def side(*pics, gap=40, words=None):
     import re
     dims = [(float(re.search(r'width="([\d.]+)"', s).group(1)), float(re.search(r'height="([\d.]+)"', s).group(1))) for s in pics]
     H = max(h for _, h in dims) + (30 if words else 0)
+    slot = max(w for w, _ in dims)                    # equal slots, each picture centered in its slot
     x, body = 0, ""
     for i, (s, (w, h)) in enumerate(zip(pics, dims)):
         vb = re.search(r'viewBox="([^"]+)"', s).group(1)
         inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s)
-        body += f'<svg x="{x:.1f}" y="0" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
+        body += f'<svg x="{x+(slot-w)/2:.1f}" y="0" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>'
         if words:
-            body += f'<text x="{x+w/2:.1f}" y="{H-6}" {F} font-size="19" font-weight="700" text-anchor="middle">{words[i]}</text>'
-        x += w + gap
+            body += f'<text x="{x+slot/2:.1f}" y="{H-6}" {F} font-size="19" font-weight="700" text-anchor="middle">{words[i]}</text>'
+        x += slot + gap
     return svg._svg(x - gap, H, body)
 
 

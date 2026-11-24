@@ -59,8 +59,8 @@ L = dict(
     prereq=[
         dict(q=f'Circle the teddy <b>in front of</b> the box.{V(side(F(scene([("teddy", 110, 120, 60), ("box", 100, 180, 120)], 200, 190)), F(scene([("box", 95, 150, 110), ("teddy", 100, 185, 70)], 200, 190)), gap=30))}',
              a="the second picture (the teddy is in front of the box)", slide="Circle the teddy in front of the box."),
-        dict(q=f'Point to the slide. Point to the swing.{V(F(playground(ball=False, trees=False, W=300, H=190)))}',
-             a="points to the slide, then to the swing", slide="Point to the slide. Point to the swing."),
+        dict(q=f'Show the slide. Show the swing.{V(F(playground(ball=False, trees=False, W=300, H=190)))}',
+             a="points to the slide, then to the swing", slide="Show the slide. Show the swing."),
     ],
     intro=dict(
         vocab=[("above", "higher up"), ("under", "lower down"), ("in between", "in the middle of 2 things")],
@@ -69,25 +69,25 @@ L = dict(
         stem="The ___ is ___ the ___.",
     ),
     ido=[
-        dict(prompt="Where are the children?", svg=school(),
+        dict(prompt="Find the children.", svg=school(),
              a="“The children are in front of the school.”",
              notes="Show the school picture. SAY: 'I can see the school. I can see 3 children.' Point to the door, then to the children: "
                    "'The children are in front of the school.' All say it. Children stand in front of the classroom door and say it again."),
-        dict(prompt="Where are the plums?", svg=shelf(["banana", "plum", "apple"], W=360, s=66),
+        dict(prompt="Find the plums.", svg=shelf(["banana", "plum", "apple"], W=360, s=66),
              a="“The plums are under the bananas.” (The plums are above the apples.)",
              notes="Show the fruit shelf. Name each row: bananas, plums, apples. Point to the plums, then up to the bananas. "
                    "SAY: 'The plums are under the bananas.' Hold a flat hand up (bananas) and a fist under it (plums). All say it."),
     ],
     wedo=[
-        dict(prompt="Where are the trees?", svg=playground(ball=False),
+        dict(prompt="Find the trees.", svg=playground(ball=False),
              a="“The trees are behind the playground.” (behind the slide and the swing)",
              notes="Show the playground. ASK: 'What can you see?' (a slide, a swing, trees) 'Where are the trees?' "
                    "A child points. Help: 'The slide is at the front. The trees are at the back.' All say: 'The trees are behind the playground.'"),
-        dict(prompt="Are the apples above or under the strawberries?", svg=shelf(["pear", "apple", "strawberry"], W=360, s=66),
+        dict(prompt="Find the apples. Explain: above or under?", svg=shelf(["pear", "apple", "strawberry"], W=360, s=66),
              a="“The apples are above the strawberries.” (The apples are under the pears.)",
              notes="Name each row. A child points to the apples, then to the strawberries. ASK: 'Are the apples higher up or lower down?' "
                    "(higher up) All say: 'The apples are above the strawberries.' Challenge: 'Where are the apples from the pears?' (under)"),
-        dict(prompt="Where is the bird?", svg=bus(),
+        dict(prompt="Find the bird.", svg=bus(),
              a="“The bird is above the bus.”",
              notes="Show the bus picture. ASK: 'Where is the bird?' Children point up. SAY: 'Higher up: above.' All say: 'The bird is above the bus.' "
                    "Then act out a story walk with a teddy: 'Teddy goes under the table. Teddy goes in between the chairs.' Children say where teddy is."),
@@ -104,7 +104,7 @@ L = dict(
              a="a bird drawn higher up than the bus"),
     ],
     exit=[
-        dict(wide=True, prompt="Where is the ball? Say: The ball is in between the ___ and the ___.", svg=playground(W=460, H=270), work="",
+        dict(wide=True, prompt="Find the ball. Explain: “It is in between the ___ and the ___.”", svg=playground(W=460, H=270), work="",
              a="“The ball is in between the slide and the swing.”"),
     ],
 )

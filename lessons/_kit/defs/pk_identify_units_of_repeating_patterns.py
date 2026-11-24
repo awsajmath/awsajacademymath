@@ -25,9 +25,9 @@ L = dict(
     ican="I can find the repeat in a pattern.",
     ccss="",
     wrm="WRM Reception · Summer Block 5 · Step 1",
-    student_intro="In this lesson we will find the repeat in a pattern.",
+    student_intro="In this lesson we will find the repeat.",
     warm4=[
-        dict(q=f'Count the dots.{V(dice(5, s=130, face="#fff6dc"))}', a="5", slide="Count: how many dots?", strand="Number", when="fluency", calc=False),
+        dict(q=f'Count the dots.{V(dice(5, s=130, face="#fff6dc"))}', a="5", slide="Count the dots.", strand="Number", when="fluency", calc=False),
         dict(q=f'Circle the longer pencil.{V(stack(F(thing("pencil", L=300)), F(thing("pencil", L=170)), gap=20))}',
              a="the top pencil", slide="Circle the longer pencil.", strand="Length", when="last month", calc=False),
         dict(q=f'Circle the fair share.{V(stack(F(two_plates(3, 3, "date", s=54, pw=190)), F(two_plates(4, 2, "date", s=46, pw=190)), gap=16))}',
@@ -48,29 +48,29 @@ L = dict(
         stem="This is a ___ pattern. The repeat is ___.",
     ),
     ido=[
-        dict(prompt="What pattern can you see? What is the repeat?", svg=pulled([PB, YB, BB] * 3, 3, s=80),
+        dict(prompt="Find the pattern. Find the repeat.", svg=pulled([PB, YB, BB] * 3, 3, s=80),
              a="“This is a pink, yellow, blue pattern. The repeat is pink, yellow, blue.”",
              notes="SAY: 'Point and say it with me: pink, yellow, blue, pink, yellow, blue ...' DO: Lift the first 3 buttons down into a box. "
                    "SAY: 'Pink, yellow, blue. Then it goes again.' Pull down the next 3: 'Do they match?' Yes. All say: 'The repeat is pink, yellow, blue.'"),
-        dict(prompt="Big acorn, small acorn. What is the repeat?", svg=pulled([BIG, SML] * 4, 2, s=86),
+        dict(prompt="Find the repeat: big acorn, small acorn.", svg=pulled([BIG, SML] * 4, 2, s=86),
              a="“This is a big, small pattern. The repeat is big acorn, small acorn.”",
              notes="SAY: 'All the acorns are the same color. What changes?' Point: 'big, small, big, small.' DO: Pull out big, small. "
                    "SAY: 'The repeat is big, small. It goes again and again.' Children show big (arms wide) and small (hands close)."),
     ],
     wedo=[
-        dict(prompt="What is the repeat? Pull it out.", svg=pulled([("apple", None), ("banana", None), ("pear", None)] * 3, 3, s=80),
+        dict(prompt="Find the repeat. Show it.", svg=pulled([("apple", None), ("banana", None), ("pear", None)] * 3, 3, s=80),
              a="apple, banana, pear",
              notes="ASK: 'What pattern can you see?' Chant the fruit together. A child moves one repeat down (real fruit or fruit cards). "
                    "ASK: 'Does the next one match?' A child moves it. All say: 'The repeat is apple, banana, pear.'"),
-        dict(prompt="Clap, clap, jump. What is the repeat?", svg=cards(["clap", "clap", "jump"] * 2, s=80),
+        dict(prompt="Find the repeat: clap, clap, jump.", svg=cards(["clap", "clap", "jump"] * 2, s=80),
              a="clap, clap, jump",
              notes="Do the movement pattern outside or on the carpet: clap, clap, jump, clap, clap, jump. ASK: 'What is the repeat?' "
                    "Children say it and do it once: 'clap, clap, jump.' SAY: 'Now again!' The class does it 3 times."),
-        dict(prompt="Red, yellow, yellow. Build the repeat 3 times.", svg=stack(train([RED, YEL, YEL] * 3, s=56), ubox(3, 3, s=50, cube=True, write=False), gap=26),
+        dict(prompt="Show the repeat 3 times: red, yellow, yellow.", svg=stack(train([RED, YEL, YEL] * 3, s=56), ubox(3, 3, s=50, cube=True, write=False), gap=26),
              a="3 repeats of red, yellow, yellow",
              notes="Show a cube train: red, yellow, yellow, again and again. A child snaps off one repeat: 'red, yellow, yellow.' "
                    "Lay the 3 repeats side by side: 'They are all the same.' Children build one repeat each at their tables."),
-        dict(prompt="Where does the repeat start again?", svg=pline([("drum", None), ("bell", None), ("bell", None)] * 3, s=78, u=3, loops=1),
+        dict(prompt="Find where the repeat starts again.", svg=pline([("drum", None), ("bell", None), ("bell", None)] * 3, s=78, u=3, loops=1),
              a="after drum, bell, bell: the next drum",
              notes="Play it with a drum and a bell: drum, bell, bell. ASK: 'Where does it start again?' A child points to the second drum. "
                    "Loop the repeat with a finger. All say: 'The repeat is drum, bell, bell.'"),
@@ -130,7 +130,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; lay 2 real pencils side by side; share real dates onto 2 plates; trace each shape's sides.")
-L["learn_guide"] = _gd(intro="In this lesson we will find the repeat in a pattern.", point="The repeat is the part that comes again and again.",
+L["learn_guide"] = _gd(intro="In this lesson we will find the repeat.", point="The repeat is the part that comes again and again.",
                        ell="Pre-teach 3 words: pattern (point along the line), repeat (pull a part down), again (roll your hands: one more time).",
                        student="“This is a ___ pattern. The repeat is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Pull real cubes down from a line into a box.")
@@ -187,7 +187,7 @@ attach(L, {
             steps=["Say: stone, shell, stone, shell.", "Look at the 2 cards.", "Circle the card that matches the repeat."],
             tools=[OBJ], point="Choose the repeat.", ell="Frame: “The repeat is stone, shell.”", tier2="Real stones and shells to match.",
             tell="“Say the pattern first.”", watch="Circling stone, stone. Response: “Is there stone, stone in the pattern?”"),
-        _gd(intro="In this problem we draw a loop round 1 repeat in the cube tower.",
+        _gd(intro="In this problem we circle 1 repeat in the tower.",
             steps=["Start at the top. Say: yellow, yellow, green ...", "Find where yellow starts again.", "Draw a loop round yellow, yellow, green."],
             tools=[CUBE, PM], point="Loop one whole repeat.", ell="Frame: “The repeat is yellow, yellow, green.”", tier2="Build the tower with real cubes; snap off the repeat.",
             tell="“Stop when it starts again.”", watch="Looping 2 cubes. Response: “Is the green cube in your loop?”"),

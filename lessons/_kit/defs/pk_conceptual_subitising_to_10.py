@@ -21,7 +21,7 @@ L = dict(
     ican="I can see small groups and say how many altogether.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 5 · Step 4",
-    student_intro="In this lesson we will see small groups of dots and say how many altogether.",
+    student_intro="In this lesson we will see small groups of dots.",
     warm_domains=["Shapes", "Length"],
     warm4=[
         dict(q=f'<p>Circle the shape with <b>3 sides</b>.</p>{V(shapes(["circle", "square", "triangle"], s=62, gap=14))}',
@@ -30,10 +30,10 @@ L = dict(
              a="the yellow ribbon (bottom)", slide="Circle the shorter ribbon.", strand="Length", when="last month"),
     ],
     prereq=[
-        dict(q=f'<p>How many dots? Do not count. Circle the number.</p>{V(stack(dice(4, s=90), NUMS([3, 4, 5]), gap=16))}',
-             a="4", slide="How many dots? Say it fast: do not count."),
-        dict(q=f'<p>How many <b>red</b> dots? Circle the number.</p>{V(stack(dotgroups([3, 2], cols=[RED, BLU], r=14, step=30, gap=50), NUMS([2, 3, 5]), gap=16))}',
-             a="3", slide="How many red dots? Circle the number."),
+        dict(q=f'<p>Find how many dots. Circle the number.</p>{V(stack(dice(4, s=90), NUMS([3, 4, 5]), gap=16))}',
+             a="4", slide="Find how many dots. Do not count."),
+        dict(q=f'<p>Count the red dots. Circle the number.</p>{V(stack(dotgroups([3, 2], cols=[RED, BLU], r=14, step=30, gap=50), NUMS([2, 3, 5]), gap=16))}',
+             a="3", slide="Count the red dots. Circle the number."),
     ],
     intro=dict(
         vocab=[("part", "a small group"), ("whole", "all of them together"), ("altogether", "the whole: all counted")],
@@ -42,36 +42,36 @@ L = dict(
         stem="I see ___ and ___. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="What do you see? How do you see it?", svg=dotgroups([4, 2], r=24, step=52, gap=110),
+        dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([4, 2], r=24, step=52, gap=110),
              a="“I see 4 and 2. There are 6 altogether.”",
              notes="Show the dots for 3 seconds, then hide them. ASK: 'What did you see?' SAY: 'I saw 4 here and 2 here.' "
                    "Show again and point to each group: '4 and 2. 6 altogether.' Count all the dots to check."),
-        dict(prompt="What do you see? How do you see it?", svg=dotgroups([4, 4], r=24, step=52, gap=110),
+        dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([4, 4], r=24, step=52, gap=110),
              a="“I see 4 and 4. There are 8 altogether.”",
              notes="Flash the dots again. SAY: 'I see 4 and 4. I know 4 and 4 is 8.' Children show 4 fingers on each hand. "
                    "All say: 'There are 8 altogether.' Count to check."),
     ],
     wedo=[
-        dict(prompt="What do you see? How do you see it?", svg=dotgroups([6, 3], r=24, step=52, gap=110),
+        dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([6, 3], r=24, step=52, gap=110),
              a="“I see 6 and 3. There are 9 altogether.”",
              notes="Flash, then show. ASK: 'How many in this part? In this part?' Children use the stem with a partner: "
                    "'I see 6 and 3. There are 9 altogether.' Count to check."),
-        dict(prompt="What do you see? How do you see it?", svg=dotgroups([5, 2], r=24, step=52, gap=110),
+        dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([5, 2], r=24, step=52, gap=110),
              a="“I see 5 and 2. There are 7 altogether.”",
              notes="Flash the dots. Some children may see 5 as a dice pattern. ASK: 'Did anyone see it a different way?' "
                    "Accept '5 and 2' or '4 and 3': the whole is 7 both ways."),
-        dict(prompt="What do you see? How do you see it?", svg=dotgroups([9, 1], r=22, step=48, gap=110),
+        dict(prompt="Find the small groups. Explain what you see.", svg=dotgroups([9, 1], r=22, step=48, gap=110),
              a="“I see 9 and 1. There are 10 altogether.”",
              notes="Flash the dots. SAY: 'I see 9 and 1. 9 and 1 more is 10.' Show 10 fingers. All say: 'There are 10 altogether.'"),
-        dict(prompt="Look, then build it on your ten frame.", svg=tenframe(5, s=80, col=RED, n2=3, col2=YEL),
+        dict(prompt="Show it on your ten frame.", svg=tenframe(5, s=80, col=RED, n2=3, col2=YEL),
              a="5 and 3: 8 counters altogether",
              notes="Show the ten frame for a few seconds, then hide it. Children build what they saw on their own ten frames. "
                    "ASK: 'What number was it? How do you know?' ('5 on top and 3 more: 8.') Show it again to check."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many dots altogether? Circle the number.", svg=_w(stack(F(dotgroups([3, 3], r=18, step=38, gap=70)), NUMS([5, 6, 7]), gap=24)),
+        dict(stars=1, prompt="Count the dots altogether. Circle the number.", svg=_w(stack(F(dotgroups([3, 3], r=18, step=38, gap=70)), NUMS([5, 6, 7]), gap=24)),
              a="6 (3 and 3)"),
-        dict(stars=1, prompt="How many counters altogether? Circle the number.", svg=_w(stack(tenframe(5, s=60, n2=2, col2=BLU), NUMS([6, 7, 8]), gap=24)),
+        dict(stars=1, prompt="Count the counters altogether. Circle the number.", svg=_w(stack(tenframe(5, s=60, n2=2, col2=BLU), NUMS([6, 7, 8]), gap=24)),
              a="7 (5 and 2)"),
         dict(stars=2, prompt="Circle the 2 plates that show 8.",
              svg=_w(stack(side(dotgroups([4, 4], r=12, step=28, gap=36, plate=True), dotgroups([6, 1], r=12, step=28, gap=36, plate=True), gap=24),
@@ -81,7 +81,7 @@ L = dict(
              a="10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1"),
     ],
     exit=[
-        dict(wide=True, prompt="How many? Say: “I see ___ and ___. There are ___ altogether.” Then show 10 a different way.",
+        dict(wide=True, prompt="1. Explain: “I see ___ and ___. There are ___.” 2. Show 10 another way.",
              svg=side(dotgroups([5, 2], r=20, step=42, gap=60, plate=True), tenframe(0, s=60), gap=60), work="",
              a="“I see 5 and 2. There are 7 altogether.” Then 10 shown in two parts, for example 9 and 1 or 5 and 5."),
     ],
@@ -131,7 +131,7 @@ for p, g in zip(L["prereq"], [
         tier2="Sort red and blue counters into two groups.", watch="Counting all the dots. Response: “Only the red part.”",
         stuck="Gate: if a child cannot subitize to 5, practice dice and finger patterns before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will see small groups of dots and say how many altogether.",
+L["learn_guide"] = _gd(intro="In this lesson we will see small groups of dots.",
                        point="See the parts, then say the whole.",
                        ell="Pre-teach 3 words: part (cup one hand round a group), whole (arms round all of it), altogether (bring hands together).",
                        student="“I see ___ and ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",
@@ -201,3 +201,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I see ___ and ___. There are ___ altogether.”", tier2="Allow counters in two colors.",
         watch="Counting every dot. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([7, 8, 9]), _E[0], w.night(when="last term"), _E[1]])

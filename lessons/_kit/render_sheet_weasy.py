@@ -47,10 +47,13 @@ def _first_line_metrics_chrome(*args, **kw):
 
 
 def _flex_layout_min_height(context, box, *args, **kw):
-    h, mn, mx = box.height, getattr(box, 'min_height', 0), getattr(box, 'max_height', None)
-    if isinstance(h, (int, float)) and isinstance(mn, (int, float)):
-        if isinstance(mx, (int, float)): h = min(h, mx)
-        box.height = max(h, mn)
+    try:
+        h, mn, mx = getattr(box, 'height', None), getattr(box, 'min_height', 0), getattr(box, 'max_height', None)
+        if isinstance(h, (int, float)) and isinstance(mn, (int, float)):
+            if isinstance(mx, (int, float)): h = min(h, mx)
+            box.height = max(h, mn)
+    except Exception:                         # never let the clamp itself stop a sheet (seen once: a None height)
+        pass
     return _FLEX_LAYOUT(context, box, *args, **kw)
 
 
@@ -436,7 +439,7 @@ def _picture_sizes(doc):
                     if nat is None:
                         vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
                         nat = vb[3] if len(vb) == 4 else None
-                if nat: h = max(min(h, 3 * nat), min(20, h))
+                if nat: h = max(min(h, 4 * nat), min(20, h))
                 sizes[k] = (h * ar, h)
     return sizes
 

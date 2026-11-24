@@ -9,6 +9,8 @@ Adds, for every lesson listed in lessons/index.json (matched by grade + lesson t
   - a small green "▶" chip (a link to the lesson's slides) next to the lesson name everywhere else the
     site names a lesson without a paperclip: the support-block chips (Weekly Pacing, Units), the CCSS build
     list (Standards tab, Overview, Common Core page) and the Overview's CCSS summary
+  - same title, 2+ lessons in a grade (autumn vs spring "Compare mass"): each pacing row links the lesson whose
+    White Rose block/step (from its "wrm") is that row's; a support chip links the one taught last by its week
 
 Matching: grade + title, ignoring case and punctuation ("2-D" = "2D", "&" = "and"); a "#27 " or "S3 " in
 front, a trailing step number and "(review)" / "(pre-teach)" are dropped when the exact title has no lesson.
@@ -21,14 +23,27 @@ L = json.load(open(idx, encoding='utf-8'))['lessons']
 # must match clNorm in LOOKUP below
 norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', re.sub(r'(\d)\s*-\s*d\b', r'\1d', t.lower()).replace('&', ' and ')).strip()
 WR_GRADE = {'Reception': 'PK', 'Year 1': 'K', 'Year 2': 'G1', 'Year 3': 'G2', 'Year 4': 'G3', 'Year 5': 'G4', 'Year 6': 'G5'}
-reg = {}
+TERMS = ['Autumn', 'Spring', 'Summer']
+def entry(x):
+    e = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
+    m = re.search(r'WRM (Reception|Year \d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)', x.get('wrm') or '')
+    if m:  # White Rose position: lets the site tell apart same-title lessons (autumn vs spring "Compare mass")
+        e['wg'] = WR_GRADE[m.group(1)]
+        e['wb'] = [m.group(2), int(m.group(3)), int(m.group(4))]
+    return e
+order = lambda e: (TERMS.index(e['wb'][0]), e['wb'][1], e['wb'][2]) if 'wb' in e else (9, 0, 0)
+groups = {}
 for x in L:
-    reg[f"{x['grade']}|{norm(x['title'])}"] = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
+    groups.setdefault(f"{x['grade']}|{norm(x['title'])}", []).append(entry(x))
+reg = {}
+for k, es in groups.items():
+    es = sorted(es, key=lambda e: (order(e), e['path']))
+    reg[k] = dict(es[0], alts=es) if len(es) > 1 else es[0]   # 2+ lessons, same title: the site picks by block/step or week
 for x in L:  # second key: the grade whose White Rose year the lesson was built from (own-grade keys win)
     m = re.search(r'WRM (Reception|Year \d)', x.get('wrm') or '')
     g = m and WR_GRADE.get(m.group(1))
     if g and g != x['grade']:
-        reg.setdefault(f"{g}|{norm(x['title'])}", {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']})
+        reg.setdefault(f"{g}|{norm(x['title'])}", entry(x))
 
 s = open(site, encoding='utf-8').read()
 TAG = '<script id="__app" type="text/plain">'
@@ -95,11 +110,26 @@ else:
 LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();'
           'const clTail=x=>x.replace(/ (?:review|pre teach|preteach)$/,"").replace(/ (?:step|part|day|lesson|s) ?\\d+$/,"").replace(/ \\d$/,"");'
           'const clHead=x=>x.replace(/^(?:(?:no|step|lesson|s|b|w|wk) ?)?\\d+ (?:s ?\\d+ )?/,"");'
-          'function customLesson(gid,title){if(!title)return null;let t=String(title);const i=t.indexOf(" · ");'
+          'const clCache={};'
+          # global block number of each "Term Block n" in a grade, from the White Rose folder names in RES
+          'function clBlocks(gid){const c="b|"+gid;if(clCache[c])return clCache[c];const o={};const B=(RES[gid]||{}).b||{};'
+          'for(const[n,v]of Object.entries(B)){const m=/(Autumn|Spring|Summer)\\s*-\\s*Block\\s*(\\d+)/i.exec((v&&v.n)||"");if(m)o[m[1][0].toUpperCase()+m[1].slice(1).toLowerCase()+"|"+parseInt(m[2],10)]=String(n);}return clCache[c]=o;}'
+          'function clPos(gid,e){if(!e||!e.wb||e.wg!==gid)return null;const b=clBlocks(gid)[e.wb[0]+"|"+e.wb[1]];return b==null?null:b+"|"+e.wb[2];}'
+          # every place a title is taught in a grade's pacing: block|step -> first week
+          'function clOcc(gid,k){const c="o|"+gid+"|"+k;if(clCache[c])return clCache[c];const o={};const P=((window.PACING||{}).grades||{})[gid];'
+          'for(const w of(P&&P.weeks)||[]){const W=parseInt(String(w.wk).replace(/\\D/g,""),10);for(const tr of["standard","priority","intervention"])for(const st of((w.t||{})[tr]||{}).st||[]){'
+          'if(st.b==null||st.s==null||st.s==="SUP"||clNorm(st.n)!==k)continue;const p=st.b+"|"+st.s;if(!(p in o)||W<o[p])o[p]=W;}}return clCache[c]=o;}'
+          # 2+ places teach this title: link the lesson for this row (block/step), or for this week (support chips)
+          'function clPick(gid,k,r,b,s,wk){const occ=clOcc(gid,k),ps=Object.keys(occ);if(ps.length<2)return r;const C=r.alts||[r];'
+          'if(!C.some(e=>clPos(gid,e)))return r;let want=null;if(b!=null&&s!=null)want=b+"|"+s;'
+          'else if(wk!=null){const W=parseInt(String(wk).replace(/\\D/g,""),10);let bw=-1,lo=1e9,first=null;'
+          'for(const p of ps){if(occ[p]<=W&&occ[p]>bw){bw=occ[p];want=p;}if(occ[p]<lo){lo=occ[p];first=p;}}if(!want)want=first;}'
+          'if(!want||!(want in occ))return r;return C.find(e=>clPos(gid,e)===want)||null;}'
+          'function customLesson(gid,title,b,s,wk){if(!title)return null;let t=String(title);const i=t.indexOf(" · ");'
           'if(i>0&&RES_TAG_GRADE[t.slice(0,i)]){gid=RES_TAG_GRADE[t.slice(0,i)];t=t.slice(i+3);}'
           'if(gid&&RES_TAG_GRADE[gid])gid=RES_TAG_GRADE[gid];if(!gid)return null;'
           'const k=clNorm(t),hit=x=>(x&&CUSTOM_LESSONS[gid+"|"+x])||null;'
-          'return hit(k)||hit(clTail(k))||hit(clHead(k))||hit(clTail(clHead(k)))||null;}/*END_CL_LOOKUP*/')
+          'for(const x of[k,clTail(k),clHead(k),clTail(clHead(k))]){const r=hit(x);if(r)return clPick(gid,x,r,b,s,wk);}return null;}/*END_CL_LOOKUP*/')
 OLD_LOOKUP = ('const clNorm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();'
               'function customLesson(gid,title){return CUSTOM_LESSONS[gid+"|"+clNorm(title)]||null;}')
 CHIP = ('/*READY_CHIP*/function ReadyChip({cl,g,t,style}){cl=cl||customLesson(g,t);if(!cl)return null;'
@@ -133,9 +163,18 @@ def insert(anchor, add, where='after', count=1):
         return
     app = app.replace(anchor, new)
 
+# 0. same-title lessons: ResBadge passes its block/step (and week, for support rows) to the lookup
+app = app.replace('customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title)', 'customLesson(pillTag?RES_TAG_GRADE[pillTag]:gradeId,title,pillTag?null:block,pillTag?null:step,wk)')
+app = app.replace('function ResBadge({gradeId,block,step,unitName,pillTag,title,compact,flag,tk})', 'function ResBadge({gradeId,block,step,unitName,pillTag,title,compact,flag,tk,wk})', 1)
+app = app.replace('function WeekCell({k,t,TR,grade,setCc})', 'function WeekCell({k,t,TR,grade,setCc,wk})', 1)
+insert('React.createElement(WeekCell,{key:k,k:k,t:w.t[k],TR:TR,grade:grade,setCc:setCc', ',wk:w.wk')
+insert('React.createElement(ResBadge,{pillTag:sm.tag,title:sm.title,compact:true', ',wk:wk')
+insert('pills.map((p,x)=>React.createElement(SupportPill,{key:x,p:p', ',wk:w.wk')
+insert('.map((p,i)=>React.createElement(SupportPill,{key:i,p:p', ',wk:u.z')
+app = app.replace('function SupportPill({p}){const cl=customLesson(p.lookupTag||p.tag,p.name);', 'function SupportPill({p,wk}){const cl=customLesson(p.lookupTag||p.tag,p.name,null,null,wk);')
 # 1. support-block chips (Weekly Pacing support block, Units support blocks): wrap SupportPill
 if 'function SupportPillBase({p})' not in app:
-    app = app.replace('function SupportPill({p}){', 'function SupportPill({p}){const cl=customLesson(p.lookupTag||p.tag,p.name);const el=React.createElement(SupportPillBase,{p:p});'
+    app = app.replace('function SupportPill({p}){', 'function SupportPill({p,wk}){const cl=customLesson(p.lookupTag||p.tag,p.name,null,null,wk);const el=React.createElement(SupportPillBase,{p:p});'
                       'return cl?React.createElement("span",{style:{display:"inline-flex",alignItems:"flex-start"}},el,React.createElement(ReadyChip,{cl:cl,style:{marginLeft:-1,marginRight:4}})):el;}'
                       'function SupportPillBase({p}){', 1)
 # 2. CCSS build list rows ("#27 Odd and even numbers"): Standards tab, Overview, Common Core page

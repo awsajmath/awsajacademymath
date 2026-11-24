@@ -123,7 +123,7 @@ L = dict(
              a="the blue-green piece (flip it over)"),
     ],
     exit=[
-        dict(wide=True, prompt="Choose a shape. Make it fit. Circle it.", svg=side(pic(rect2(PUR), u=110), opts(shp("square", 80), shp("circle", 80), draw([P([(0, 0), (2, 0), (2, 1)], PUR, 180)], u=70), write=False), gap=40, write=True), work="",
+        dict(wide=True, prompt="Circle the shape that fits the space.", svg=side(pic(rect2(PUR), u=110), opts(shp("square", 80), shp("circle", 80), draw([P([(0, 0), (2, 0), (2, 1)], PUR, 180)], u=70), write=False), gap=40, write=True), work="",
              a="the triangle; the child turns it to fit and says “I turned it.”"),
     ],
 )

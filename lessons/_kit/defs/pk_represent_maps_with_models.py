@@ -35,8 +35,8 @@ L = dict(
     prereq=[
         dict(q=f'Circle the cat <b>next to</b> the box.{V(stack(F(pos("cat", "in", "box", W=210, H=150)), F(pos("cat", "next", "box", W=210, H=150)), gap=18))}',
              a="the bottom picture (the cat is next to the box)", slide="Circle the cat next to the box."),
-        dict(q=f'Look at the map. Circle the pond.{V(_map([("house", .2, .32, 90), ("pond", .7, .7, 120), ("tree", .72, .28, 76)], W=380, H=250))}',
-             a="the blue pond (bottom right)", slide="Look at the map. What can you see? Circle the pond."),
+        dict(q=f'Circle the pond on the map.{V(_map([("house", .2, .32, 90), ("pond", .7, .7, 120), ("tree", .72, .28, 76)], W=380, H=250))}',
+             a="the blue pond (bottom right)", slide="Circle the pond on the map."),
     ],
     intro=dict(
         vocab=[("map", "a picture that shows where things are"), ("model", "a small copy we build"), ("next to", "right beside")],
@@ -45,31 +45,31 @@ L = dict(
         stem="The ___ is next to the ___.",
     ),
     ido=[
-        dict(prompt="Look at the farm map. What can you see?", svg=_map(FARM, W=520, H=340, fence=.5),
+        dict(prompt="Find things on the farm map.", svg=_map(FARM, W=520, H=340, fence=.5),
              a="a tree, a cow, a fence, ducks in a pond and sheep",
              notes="SAY: 'This is a map of a farm. A map shows where things are.' Point to each thing and name it: tree, cow, fence, pond, ducks, sheep. "
                    "Children point on their own copy and say each word with you."),
-        dict(prompt="Build the model. Put the cow where the map shows.",
+        dict(prompt="Show the cow on the model. Use the map.",
              svg=side(_map(FARM, W=330, H=220, fence=.5), arrow(), _model([("tree", .14, .28, 60), ("cow", .4, .26, 66), (None, .27, .76, 70), (None, .76, .74, 70)], W=330, H=220, fence=.5), gap=20),
              a="The cow goes at the top, next to the tree. “The cow is next to the tree.”",
              notes="Put a tray beside the big map. SAY: 'I am making a model. A model is a small copy.' Put the toy tree first, in the same place as on the map. "
                    "Point to the cow on the map, then put the toy cow in the same place. SAY: 'The cow is next to the tree.' Children say it with you."),
     ],
     wedo=[
-        dict(prompt="Where are the ducks?", svg=_map(FARM, W=520, H=340, fence=.5),
+        dict(prompt="Find the ducks.", svg=_map(FARM, W=520, H=340, fence=.5),
              a="in the pond. “The ducks are in the pond.”",
              notes="ASK: 'Where are the ducks?' A child points on the map. All say: 'The ducks are in the pond.' A child puts toy ducks in a blue pond (a plate or felt) on the tray."),
-        dict(prompt="Where do the sheep go? Put them on the model.",
+        dict(prompt="Show the sheep on the model.",
              svg=side(_map(FARM, W=330, H=220, fence=.5), arrow(), _model([("tree", .14, .28, 60), ("cow", .4, .26, 66), ("ducks", .27, .76, 96), (None, .76, .74, 70)], W=330, H=220, fence=.5), gap=20),
              a="at the bottom, next to the pond. “The sheep are next to the pond.”",
              notes="ASK: 'Where are the sheep on the map?' Point: at the bottom, next to the pond. A child puts the toy sheep on the tray in the same place. "
                    "ASK: 'Is it the same place?' All say: 'The sheep are next to the pond.'"),
-        dict(prompt="Does the model match the map?",
+        dict(prompt="Compare the model and the map.",
              svg=side(caption(_map(FARM, W=330, H=220, fence=.5), "map"), caption(_model(SWAP, W=330, H=220, fence=.5), "model"), gap=40),
              a="No. The cow and the sheep are in the wrong places. Swap them.",
              notes="Point to the cow on the map, then on the model. ASK: 'Is the cow in the same place?' (no) Do the same for the sheep. "
                    "A child swaps the cow and the sheep on the tray. Check again: 'Now the model matches the map.'"),
-        dict(prompt="Build a park model. Use blocks and toys.", svg=_map(PARK, W=520, H=340),
+        dict(prompt="Show a park model with blocks and toys.", svg=_map(PARK, W=520, H=340),
              a="a model with the swings, the tree and the pond in the same places. “I have made a park.”",
              notes="Name each thing on the park map. ASK: 'What will you use to make the pond?' (a blue plate, blue paper) 'the tree?' (a block, a toy tree). "
                    "Groups build the park on a tray, one thing at a time, looking at the map. Each group says: 'I have made a park. The tree is next to the swings.'"),
@@ -89,7 +89,7 @@ L = dict(
              a="a tree drawn next to the house, at the top (as on the map)"),
     ],
     exit=[
-        dict(wide=True, prompt="Point to the cow on the map and the model. Where is it?",
+        dict(wide=True, prompt="1. Find the cow on the map. 2. Find it on the model.",
              svg=side(caption(_map(FARM, W=260, H=160, fence=.5), "map", fs=22), caption(_model(FARM, W=260, H=160, fence=.5), "model", fs=22), gap=40), work="",
              a="points to the cow on both; “The cow is next to the tree.”"),
     ],
@@ -228,3 +228,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The ___ is next to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
         watch="Pointing to the sheep on the model. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[1], _E[0], w.pattern_next(["star", "ball", "star", "ball"], ["ball", "star", "car"], "star", when="last month")])

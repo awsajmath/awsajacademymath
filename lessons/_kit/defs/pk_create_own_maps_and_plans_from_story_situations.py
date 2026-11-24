@@ -29,10 +29,10 @@ L = dict(
     wrm="WRM Reception · Summer Block 5 · Step 11",
     warm_domains=["Number", "Pattern"],
     prereq=[
-        dict(q=f'Walk your finger to school. What do you pass first?{V(road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=420, H=280))}',
-             a="the shop", slide="Walk your finger from the house to the school. What do you pass first?"),
-        dict(q=f'What comes <b>first</b>? Circle it.{V(stack(F(land("egg", 120)), F(land("chick", 120)), gap=18))}',
-             a="the egg, at the top (first the egg, then the chick)", slide="An egg and a chick. What comes first? Circle it."),
+        dict(q=f'Find what you pass first on the way.{V(road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=420, H=280))}',
+             a="the shop", slide="Find what you pass first on the way."),
+        dict(q=f'Circle what comes first.{V(stack(F(land("egg", 120)), F(land("chick", 120)), gap=18))}',
+             a="the egg, at the top (first the egg, then the chick)", slide="Circle what comes first: egg or chick."),
     ],
     intro=dict(
         vocab=[("story map", "a map of where a character goes"), ("route", "the way you go"), ("finally", "the last part")],
@@ -41,36 +41,36 @@ L = dict(
         stem="First, ___. Next, ___. Finally, ___.",
     ),
     ido=[
-        dict(prompt="Here is a map of Red Riding Hood's walk. Where is Red Riding Hood going?", svg=_sm(RRH, W=660, H=320, walker="girl"),
+        dict(prompt="Find where Red Riding Hood is going.", svg=_sm(RRH, W=660, H=320, walker="girl"),
              a="to Grandma's house (the purple house at the end of the path)",
              notes="Read Little Red Riding Hood first. SAY: 'This is a story map. It shows where Red Riding Hood goes.' Point to the start: 'Red Riding Hood starts at home.' "
                    "Follow the path with your finger to the end. SAY: 'The path ends at Grandma's house. Red Riding Hood is going to Grandma's house.'"),
-        dict(prompt="First, the trees. Next, the ducks. Then, the wolf. Finally, Grandma's house.", svg=_sm(RRH, W=660, H=320, walker="girl", trace=True),
+        dict(prompt="Show the trees, ducks, wolf, then Grandma's house.", svg=_sm(RRH, W=660, H=320, walker="girl", trace=True),
              a="trees, ducks, wolf, Grandma's house, in that order",
              notes="Trace the path slowly and stop at each place. SAY: 'First, Red Riding Hood passes the trees. Next, the ducks. Then, the wolf. Finally, Grandma's house.' "
                    "Hold up 1, 2, 3, 4 fingers. Children echo each line, then say it with a partner."),
     ],
     wedo=[
-        dict(prompt="What does Red Riding Hood pass after the ducks?", svg=_sm(RRH, W=660, H=320, walker="girl"),
+        dict(prompt="Find what comes after the ducks.", svg=_sm(RRH, W=660, H=320, walker="girl"),
              a="the wolf",
              notes="A child traces the path with a finger and stops at the ducks. ASK: 'What comes next?' (the wolf) All say: 'Next to the path is the wolf.' "
                    "Act it out: a child walks a toy figure along a paper path past toy trees, ducks and a wolf."),
-        dict(prompt="Change the story: Red Riding Hood goes to the park. Where does the park go?",
+        dict(prompt="Draw the park on the map.",
              svg=_sm(["house", "forest", "ducks", "wolf", "gap"], W=660, H=320, walker="girl"),
              a="at the end of the path, in the dashed box",
              notes="ASK: 'What if Red Riding Hood does not go to Grandma's house? What if Red Riding Hood goes to the park?' "
                    "A child points to the end of the path. Draw a park in the dashed box together. All say: 'I followed the map. It led me to the park.'"),
-        dict(prompt="Follow the bear hunt map. Where does it lead?", svg=_sm(HUNT, W=660, H=320, trace=True),
+        dict(prompt="Find the end of the bear hunt map.", svg=_sm(HUNT, W=660, H=320, trace=True),
              a="to the cave. “I followed the map. It led me to the cave.”",
              notes="Read a bear hunt story. Children follow the dotted path with a finger and say each place: grass, river, mud, forest, cave. "
                    "Act it: swish (grass), splash (river), squelch (mud), stumble (forest), tiptoe (cave). All say: 'I followed the map. It led me to the cave.'"),
-        dict(prompt="Make a story map. Use toys and a paper path.", svg=_sm(["house", "cow", "ducks", "sheep", "school"], W=660, H=320),
+        dict(prompt="Show a story map with toys and a path.", svg=_sm(["house", "cow", "ducks", "sheep", "school"], W=660, H=320),
              a="a path with toys placed along it; children tell the route",
              notes="Groups lay a paper path on the floor and put small-world toys along it (a farm story). A child walks a figure along the path and tells the route: "
                    "'First, the cow. Next, the ducks. Then, the sheep. Finally, school.' Ask each group: 'Where does your map take you?'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Trace the route to Grandma's house.", svg=story_map2(RRH, walker="girl", trace=True),
+        dict(stars=1, prompt="Draw the way to Grandma's house.", svg=story_map2(RRH, walker="girl", trace=True),
              a="a line traced along the path to Grandma's house"),
         dict(stars=1, prompt="Circle where the map leads.", svg=stack(story_map2(["grass", "river", "mud", "forest", None], H=380, trace=True), opts(land("cave", 80), land("house", 80), land("tree", 80), gap=24), gap=16, write=True),
              a="the cave"),
@@ -80,7 +80,7 @@ L = dict(
              a="any place drawn at the end of the path; the child says “It led me to ___.”"),
     ],
     exit=[
-        dict(wide=True, prompt="Follow the map with your finger. Where does it lead?", svg=_sm(["school", "palms", "ducks", "shop", "park"], W=560, H=250), work="",
+        dict(wide=True, prompt="Find the end of the map path.", svg=_sm(["school", "palms", "ducks", "shop", "park"], W=560, H=250), work="",
              a="to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”"),
     ],
 )
@@ -88,11 +88,11 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
     dict(q=f'Count the stars. Circle the number.{V(stack(grid_of("star", 7, per=4, s=56, gap=14), numcards([6, 7, 8], w=64, h=76, fs=50, gap=22, write=False), gap=18))}',
          a="7", slide="Count the stars. Circle the number.", strand="Number", when="last month", calc=False),
-    dict(q=f'What comes next? Circle it.{V(stack(pat(["apple", "banana", "apple", "banana", "apple"], s=50, gap=8), opts(land("apple", 70), land("banana", 70), gap=30), gap=16))}',
-         a="the banana", slide="Apple, banana, apple, banana, apple. What comes next? Circle it.", strand="Pattern", when="last term", calc=False),
+    dict(q=f'Circle what comes next.{V(stack(pat(["apple", "banana", "apple", "banana", "apple"], s=50, gap=8), opts(land("apple", 70), land("banana", 70), gap=30), gap=16))}',
+         a="the banana", slide="Apple, banana, apple, banana, apple. Circle what comes next.", strand="Pattern", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
-L["student_intro"] = "In this lesson we will make a map of a story."
+L["student_intro"] = "In this lesson we will draw a story map."
 
 # ---------- Guide D (Reception Sum B5 Step 11), keyed to problem types ----------
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 11 · Create own maps and plans from story situations"
@@ -133,7 +133,7 @@ for p, g in zip(L["prereq"], [
         point="Describe a route in order (last lesson).", say="“What do you pass first?”", ell="Frame: “First, I pass the ___.”",
         tier2="Move a toy person along the road.",
         watch="Saying the house. Response: “We start at the house. What do we pass?”"),
-    _gd(intro="In this problem we say what comes first: the egg or the chick.",
+    _gd(intro="In this problem we find what comes first.",
         steps=["Look at the egg and the chick.", "Ask: “Which comes first?”", "Circle the egg."],
         tools=[{"k": "numbertrack", "from": 1, "to": 2}],
         point="Order 2 events in a story.", say="“What happens first? Then what?”", ell="Frame: “First, the egg. Then, the chick.”",
@@ -219,3 +219,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I followed the map. It led me to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
         watch="Naming the shop as the end. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(5), _E[0], w.heavy("teddy", "feather", "left", when="last term"), _E[1]])

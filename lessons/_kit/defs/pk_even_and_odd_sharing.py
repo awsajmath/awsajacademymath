@@ -32,8 +32,8 @@ L = dict(
     warm_domains=["Number", "Capacity", "Position", "Pattern"],
     warm=[],
     prereq=[
-        dict(q=f'Is it fair? Circle yes or no.{V(side(stack(plate(3, s=50, pw=200), plate(3, s=50, pw=200), gap=16), stack(thumbs(True, 110), thumbs(False, 110), gap=30), gap=50))}',
-             a="yes (3 and 3: the same)", slide="3 counters and 3 counters. Is it fair? Circle yes or no."),
+        dict(q=f'Compare the plates. Circle yes or no.{V(side(stack(plate(3, s=50, pw=200), plate(3, s=50, pw=200), gap=16), stack(thumbs(True, 110), thumbs(False, 110), gap=30), gap=50))}',
+             a="yes (3 and 3: the same)", slide="Compare 3 and 3 counters. Circle yes or no."),
         dict(q=f'Circle the group of 6.{V(side(F(counters(6, s=50, gap=12, per=3)), F(counters(5, s=50, gap=12, per=3)), gap=40))}',
              a="the group on the left (6 counters)", slide="Circle the group of 6."),
     ],
@@ -45,25 +45,25 @@ L = dict(
         stem="I have an ___ number. I know because ___.",
     ),
     ido=[
-        dict(prompt="Card 6. Share 6 counters between 2. Odd or even?", svg=stack(_card_and(6, counters(6, s=56)), shared(3, s=50), gap=26),
+        dict(prompt="Show 6 counters in 2 groups. Find: odd or even.", svg=stack(_card_and(6, counters(6, s=56)), shared(3, s=50), gap=26),
              a="3 and 3: 2 equal groups. 6 is even.",
              notes="Turn over the card: 6. Count out 6 counters. SAY: 'Now we share to find out.' DO: Deal one to you, one to me, until none are left. "
                    "ASK: 'Are the groups equal?' (3 and 3) SAY: 'No counters left over. 6 is even.' All say: 'I have an even number. I know because there are 2 equal groups.'"),
-        dict(prompt="Card 5. Share 5 counters between 2. Odd or even?", svg=stack(_card_and(5, counters(5, s=56)), shared(2, left=1, s=50), gap=20),
+        dict(prompt="Show 5 counters in 2 groups. Find: odd or even.", svg=stack(_card_and(5, counters(5, s=56)), shared(2, left=1, s=50), gap=20),
              a="2 and 2, 1 left over. 5 is odd.",
              notes="Card 5. Count out 5. Share: one to you, one to me. ASK: 'Is there one left over?' Hold up the last counter. "
                    "SAY: 'We cannot share it. 1 is left over. 5 is odd.' All say: 'I have an odd number. I know because 1 is left over.'"),
     ],
     wedo=[
-        dict(prompt="Card 8. Share 8 counters between 2. Odd or even?", svg=stack(_card_and(8, counters(8, s=50, gap=12)), shared(4, s=46), gap=26),
+        dict(prompt="Show 8 counters in 2 groups. Find: odd or even.", svg=stack(_card_and(8, counters(8, s=50, gap=12)), shared(4, s=46), gap=26),
              a="4 and 4: 2 equal groups. 8 is even.",
              notes="Two children come to the front. A third child deals 8 counters: one to you, one to you. "
                    "ASK: 'Equal? Left over?' (4 and 4, none) All say: 'I have an even number. I know because there are 2 equal groups.'"),
-        dict(prompt="Card 3. Share 3 counters between 2. Odd or even?", svg=stack(_card_and(3, counters(3, s=56)), shared(1, left=1, s=56), gap=20),
+        dict(prompt="Show 3 counters in 2 groups. Find: odd or even.", svg=stack(_card_and(3, counters(3, s=56)), shared(1, left=1, s=56), gap=20),
              a="1 and 1, 1 left over. 3 is odd.",
              notes="Card 3. A child shares 3 counters between 2 plates. ASK: 'What is left?' (1 counter) "
                    "SAY: 'Odd: 1 left over.' All say: 'I have an odd number. I know because 1 is left over.'"),
-        dict(prompt="Share 4. Share 7. Put each card in the odd hoop or the even hoop.",
+        dict(prompt="1. Show 4, then 7, in 2 groups. 2. Order the cards: odd, even.",
              svg=stack(numcards([4, 7], w=90, h=110, fs=72, gap=60, write=False), hoops_txt(("even", "odd"), w=250, h=150), gap=20),
              a="4 in the even hoop (2 and 2); 7 in the odd hoop (3 and 3, 1 left over)",
              notes="Pairs of children pick a card, count out the counters and share them between the 2 of them. "
@@ -71,18 +71,18 @@ L = dict(
                    "Point to the hoops: 'even: 2, 4, ... odd: 3, 5, 7.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Share the 4 counters. Draw them on the 2 plates.", svg=_w(side(counters(4, s=70, gap=24, per=1), stack(plate(0, pw=230), plate(0, pw=230), gap=30), gap=50)),
+        dict(stars=1, prompt="Draw the 4 counters on the 2 plates.", svg=_w(side(counters(4, s=70, gap=24, per=1), stack(plate(0, pw=230), plate(0, pw=230), gap=30), gap=50)),
              a="2 counters on each plate (4 is even)"),
-        dict(stars=1, prompt="2 equal groups. Circle even or odd.", svg=_w(stack(plate(3, s=50, pw=210), plate(3, s=50, pw=210), eo_card("even"), eo_card("odd"), gap=22)),
+        dict(stars=1, prompt="Count the 2 equal groups. Circle even or odd.", svg=_w(stack(plate(3, s=50, pw=210), plate(3, s=50, pw=210), eo_card("even"), eo_card("odd"), gap=22)),
              a="even (3 and 3, none left over)"),
-        dict(stars=2, prompt="1 is left over. Circle even or odd.", svg=_w(stack(side(stack(plate(2, s=50, pw=210), plate(2, s=50, pw=210), gap=22), leftover(56), gap=30), eo_choice(write=False), gap=22)),
+        dict(stars=2, prompt="Find the 1 left over. Circle even or odd.", svg=_w(stack(side(stack(plate(2, s=50, pw=210), plate(2, s=50, pw=210), gap=22), leftover(56), gap=30), eo_choice(write=False), gap=22)),
              a="odd (2 and 2, 1 left over)"),
-        dict(stars=3, prompt="Share the 9 counters. Circle even or odd.",
+        dict(stars=3, prompt="Show 9 counters in 2 groups. Circle even or odd.",
              svg=_w(stack(counters(9, s=56, gap=16, per=3), plate(0, pw=230), plate(0, pw=230), eo_choice(write=False), gap=22)),
              a="4 and 4, 1 left over: odd"),
     ],
     exit=[
-        dict(wide=True, prompt="Share 8 counters between 2. Odd or even?", svg=side(counters(8, s=64, gap=16, per=4), stack(plate(0, pw=220), plate(0, pw=220), gap=20), gap=60), work="",
+        dict(wide=True, prompt="Show 8 counters in 2 groups. Explain: odd or even.", svg=side(counters(8, s=64, gap=16, per=4), stack(plate(0, pw=220), plate(0, pw=220), gap=20), gap=60), work="",
              a="4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)"),
     ],
 )
@@ -92,10 +92,10 @@ L["warm4"] = [
       "the glass on the right (water to the top)", "Circle the full glass.", "Capacity", "last term"),
     W("Circle the ball <b>on</b> the table.", side(F(pos("ball", "under", "table", W=150, H=150)), F(pos("ball", "on", "table", W=150, H=150)), gap=20),
       "the second picture (the ball is on the table)", "Circle the ball on the table.", "Position", "last term"),
-    W("What comes next? Draw it.", pattern(["apple", "ball", "apple", "ball"], s=64, gap=10),
-      "an apple", "Apple, ball, apple, ball. What comes next?", "Pattern", "last month"),
+    W("Draw what comes next.", pattern(["apple", "ball", "apple", "ball"], s=64, gap=10),
+      "an apple", "Apple, ball, apple, ball. Draw what comes next.", "Pattern", "last month"),
 ]
-L["student_intro"] = "In this lesson we will share between 2 and find out if a number is odd or even."
+L["student_intro"] = "In this lesson we will find odd and even."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Sum B4 Step 5), keyed to problem types ----------
@@ -129,7 +129,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; fill a real cup to the top; put a real ball on a table; say the pattern aloud and clap it.")
-L["learn_guide"] = _gd(intro="In this lesson we will share between 2 and find out if a number is odd or even.",
+L["learn_guide"] = _gd(intro="In this lesson we will find odd and even.",
                        point="Even: 2 equal groups. Odd: 1 left over.",
                        ell="Pre-teach 3 words: share (one to you, one to me with real counters), even (two hands level), odd (hold up 1 counter alone).",
                        student="“I have an ___ number. I know because ___.” Rehearse: choral, partner, on your own.",
@@ -175,7 +175,7 @@ attach(L,
             point="3 shares into 1 and 1 with 1 left over: odd.", say="“How many are left over?”", student="“I have an odd number. I know because 1 is left over.”",
             ell="Frame: “There is 1 left over.”", tier2="Use 3 big counters and 2 plates.",
             watch="Calling 3 even because it is small. Response: “Share it. Is 1 left over?”"),
-        _gd(intro="In this problem we sort cards into the odd hoop and the even hoop.",
+        _gd(intro="In this problem we sort cards: odd or even.",
             steps=["Pick a card.", "Count out the counters.", "Share them between 2.", "Put the card in the even or the odd hoop."],
             tools=[{"k": "equalgroups", "groups": 2, "each": 3, "total": 7, "remainder": 1, "item": "counters"}, {"k": "counters", "n": 4, "color": "yellow"}],
             point="Share to sort numbers: 4 even, 7 odd.", say="“Odd or even? How do you know?”", student="“I have an odd number. I know because 1 is left over.”",

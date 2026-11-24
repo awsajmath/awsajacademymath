@@ -41,18 +41,18 @@ L = dict(
     ican="I can find 2 parts that make 10.",
     ccss="K.OA.A.3, K.OA.A.4",
     wrm="WRM Reception · Spring Block 5 · Step 8",
-    student_intro="In this lesson we will find two parts that make 10.",
+    student_intro="In this lesson we will find 2 parts of 10.",
     warm_domains=["Order and sequence", "1 more"],
     warm4=[
-        dict(q=f'<p>What happens <b>first</b>? Circle it.</p>{V(cards(["plant", "sprout"], s=110, gap=30))}',
-             a="the sprout (right)", slide="Flower or sprout: what happens first?", strand="Order and sequence", when="last month"),
-        dict(q=f'<p>8 counters and 1 more. How many now? Circle it.</p>{V(stack(tenframe(8, s=44, n2=1, col2=GRN), NUMS([8, 9, 10], .9), gap=14))}',
-             a="9", slide="8 counters and 1 more. How many now?", strand="1 more", when="last week"),
+        dict(q=f'<p>Circle what happens first.</p>{V(cards(["plant", "sprout"], s=110, gap=30))}',
+             a="the sprout (right)", slide="Circle what happens first.", strand="Order and sequence", when="last month"),
+        dict(q=f'<p>Count 8 counters and 1 more. Circle the number.</p>{V(stack(tenframe(8, s=44, n2=1, col2=GRN), NUMS([8, 9, 10], .9), gap=14))}',
+             a="9", slide="Count 8 counters and 1 more. Circle the number.", strand="1 more", when="last week"),
     ],
     prereq=[
-        dict(q=f'<p>The whole is 6. Circle 2 plates that make 6.</p>{V(stack(side(P(4, r=11, step=26), P(1, r=11, step=26), P(2, r=11, step=26), gap=12), gap=0))}',
-             a="4 and 2", slide="The whole is 6. Which two plates make 6?"),
-        dict(q=f'<p>Is the ten frame full? Count. Circle the number.</p>{V(stack(tenframe(10, s=44), NUMS([8, 9, 10], .9), gap=14))}',
+        dict(q=f'<p>Find 2 plates that make 6. Circle them.</p>{V(stack(side(P(4, r=11, step=26), P(1, r=11, step=26), P(2, r=11, step=26), gap=12), gap=0))}',
+             a="4 and 2", slide="Find 2 plates that make 6. Circle them."),
+        dict(q=f'<p>Count the counters. Circle the number.</p>{V(stack(tenframe(10, s=44), NUMS([8, 9, 10], .9), gap=14))}',
              a="10", slide="Count the counters. Circle the number."),
     ],
     intro=dict(
@@ -62,30 +62,30 @@ L = dict(
         stem="___ and ___ are a bond to 10.",
     ),
     ido=[
-        dict(prompt="How many strawberries? Two children share them. How many could each child have?",
+        dict(prompt="Count the strawberries. Show 2 parts for 2 children.",
              svg=stack(line_of("strawberry", 10, s=56, gap=12), plates2(6, 4, "strawberry", s=200, ps=44), gap=26),
              a="10 strawberries. 6 and 4: “6 and 4 are a bond to 10.”",
              notes="Count the strawberries together: 10. SAY: 'Omar and Huda share them.' Move 6 onto one plate and 4 onto the other. "
                    "'The whole is 10. 6 is a part and 4 is a part. 6 and 4 are a bond to 10.' Count all to check."),
-        dict(prompt="Can you find a different way?", svg=plates2(8, 2, "strawberry", s=200, ps=44),
+        dict(prompt="Find a different way.", svg=plates2(8, 2, "strawberry", s=200, ps=44),
              a="8 and 2: “8 and 2 are a bond to 10.”",
              notes="ASK: 'Can we share them a different way?' Move strawberries: 8 on one plate, 2 on the other. "
                    "Count all: still 10. SAY: '8 and 2 are a bond to 10.' Show it on a ten frame: 8 red, 2 yellow."),
     ],
     wedo=[
-        dict(prompt="Another way: 5 and ...?", svg=plates2(5, 5, "strawberry", s=200, ps=44),
+        dict(prompt="Find another way: 5 and ___.", svg=plates2(5, 5, "strawberry", s=200, ps=44),
              a="5 and 5 are a bond to 10",
              notes="A child shares the strawberries so both children have the same. ASK: 'How many each?' (5) "
                    "All say: '5 and 5 are a bond to 10.' Hold up two hands of 5."),
-        dict(prompt="Another way: 3 and ...?", svg=plates2(3, 7, "strawberry", s=200, ps=44),
+        dict(prompt="Find another way: 3 and ___.", svg=plates2(3, 7, "strawberry", s=200, ps=44),
              a="3 and 7 are a bond to 10",
              notes="Put 3 on one plate. ASK: 'If 3 is a part, then the other part must be ...?' Count on from 3 to 10: 7. "
                    "All say: '3 and 7 are a bond to 10.'"),
-        dict(prompt="How many more pom poms to fill the egg box?", svg=eggbox(6, total=10, per=5, s=66),
+        dict(prompt="Count the gaps. Find how many more make 10.", svg=eggbox(6, total=10, per=5, s=66),
              a="4 more: 6 and 4 are a bond to 10",
              notes="SAY: 'This egg box has 10 holes. 6 are full.' ASK: 'How many more to make 10?' Count the empty holes: 4. "
                    "Put them in: 'Now it is full. 6 and 4 are a bond to 10.'"),
-        dict(prompt="10 cars park in two car parks. How many in each?", svg=carparks(9, 1),
+        dict(prompt="Show 10 cars in 2 car parks.", svg=carparks(9, 1),
              a="9 and 1 are a bond to 10",
              notes="Children park 10 toy cars in two car parks. ASK: 'How many here? How many there?' (9 and 1) "
                    "Move a car: 'Now?' (8 and 2) Record each way: 'How many different bonds to 10 can you find?'"),
@@ -93,15 +93,15 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw counters to make 10.", svg=_w(tenframe(6, s=66)),
              a="4 counters drawn; the ten frame is full"),
-        dict(stars=1, prompt="How many more pom poms to make 10? Circle the number.", svg=_w(stack(eggbox(8, total=10, per=5, s=54), NUMS([1, 2, 3]), gap=20)),
+        dict(stars=1, prompt="Count the gaps. Circle the number.", svg=_w(stack(eggbox(8, total=10, per=5, s=54), NUMS([1, 2, 3]), gap=20)),
              a="2"),
-        dict(stars=2, prompt="Join the parts that make 10.", svg=match([P(7), P(4)], [6, 3]),
+        dict(stars=2, prompt="Match the parts that make 10.", svg=match([P(7), P(4)], [6, 3]),
              a="7 to 3; 4 to 6"),
-        dict(stars=3, prompt="Color the ten frame in 2 colors to make a bond to 10. Say your 2 parts.", svg=_w(tenframe(0, s=70)),
+        dict(stars=3, prompt="Color the ten frame in 2 colors. Explain your 2 parts.", svg=_w(tenframe(0, s=70)),
              a="any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”"),
     ],
     exit=[
-        dict(wide=True, prompt="Make a bond to 10. Say: “___ is a part and ___ is a part.” Then: one part is 8. What is the other part?",
+        dict(wide=True, prompt="1. Show 2 parts of 10. Explain: “___ and ___ make 10.” 2. Find the part with 8.",
              svg=side(tenframe(0, s=60), tenframe(8, s=60), qbox(80), gap=40), work="",
              a="any two parts that make 10 (for example 6 and 4); the other part of 8 is 2"),
     ],
@@ -151,7 +151,7 @@ for p, g in zip(L["prereq"], [
         tier2="Fill a real frame one counter at a time.", watch="Circling 9. Response: “Count again. Is any box empty?”",
         stuck="Gate: if a child cannot say the whole and parts, redo Composition to 10 with two plates."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will find two parts that make 10.",
+L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts of 10.",
                        point="Two parts make 10; the whole stays 10.",
                        ell="Pre-teach 3 words: bond to 10 (two hands together make 10 fingers), part (one hand), whole (both hands).",
                        student="“___ and ___ are a bond to 10.” Rehearse: choral, partner, on your own.",
@@ -221,3 +221,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “___ is a part and ___ is a part.”", tier2="Allow real counters.",
         watch="Saying 8 for the other part. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(5), _E[0], w.shape_pick("square", ["square", "triangle", "circle"], "square", when="last term"), _E[1]])

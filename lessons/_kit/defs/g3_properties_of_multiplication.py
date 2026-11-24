@@ -28,7 +28,7 @@ L = dict(
         dict(q=f'<p class="big">352 − 27 = {SBOX}</p>', a="325", slide="352 − 27 = ___", strand="Add and subtract", when="last term", calc=True),
     ],
     prereq=[
-        dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___", calc=True),
+        dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___", calc=False),
         dict(q=f'Write the multiplication.<div class="vis">{arr(3, 5, r=10, gap=26)}</div><p class="big">3 × 5 = {SBOX}</p>', a="15", slide="3 rows of 5. 3 × 5 = ___"),
         dict(q=f'<p class="big">7 = 5 + {SBOX}</p>', a="2", slide="Split 7: 7 = 5 + ___"),
     ],
@@ -52,7 +52,7 @@ L = dict(
         dict(prompt="Circle the property: 6 × 9 = 9 × 6", work=choices(PROPS), a="commutative"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find both products.", svg=side(arr(2, 5, r=10, gap=26), arr(5, 2, r=10, gap=26), words=["2 × 5", "5 × 2"]),
+        dict(stars=1, prompt="Find both products.", svg=side(arr(2, 5, r=10, gap=26), arr(5, 2, r=10, gap=26), words=["2 × 5", "5 × 2"], gap=30),
              work=frame(f'2 × 5 = {SBOX}') + frame(f'5 × 2 = {SBOX}'), a="10 · 10"),
         dict(stars=1, prompt="Complete.", work=f'<p class="big">7 × 1 = {SBOX}</p>', a="7", calc=True),
         dict(stars=1, prompt="4 × 9 = 36. Complete.", work=f'<p class="big">9 × 4 = {SBOX}</p>', a="36", calc=False),

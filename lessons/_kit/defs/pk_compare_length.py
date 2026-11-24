@@ -17,7 +17,7 @@ L = dict(
     ican="I can say which is longer and which is shorter.",
     ccss="K.MD.A.2",
     wrm="WRM Reception · Spring Block 4 · Step 2",
-    student_intro="In this lesson we will line up the ends and find which is longer and which is shorter.",
+    student_intro="In this lesson we will find longer and shorter.",
     warm_domains=["Capacity", "Numbers to 8"],
     warm4=[
         dict(q=f'<p>Circle the <b>full</b> cup.</p>{V(side(container("cup", 0.2), container("cup", 1.0), container("cup", 0.0), gap=40))}',
@@ -38,29 +38,29 @@ L = dict(
         stem="The ___ is longer than the ___.",
     ),
     ido=[
-        dict(prompt="Which ribbon is longer?", svg=lengths([("ribbon", 230, GRN, 0), ("ribbon", 380, BLU, 0)]),
+        dict(prompt="Find the longer ribbon.", svg=lengths([("ribbon", 230, GRN, 0), ("ribbon", 380, BLU, 0)]),
              a="the blue ribbon. “The blue ribbon is longer than the green ribbon.”",
              notes="SAY: 'Look at the start line. Both ribbons start here.' Run a finger along each ribbon. "
                    "Point to the end that goes further: 'The blue ribbon goes further. The blue ribbon is longer than the green ribbon.' All say it."),
-        dict(prompt="Which pencil is longer? What must we do first?", svg=lengths([("pencil", 300, BLU, 0), ("pencil", 220, RED, 150)], start=False),
+        dict(prompt="1. Compare the ends. 2. Find the longer pencil.", svg=lengths([("pencil", 300, BLU, 0), ("pencil", 220, RED, 150)], start=False),
              a="Line up the ends first. Then we see the blue pencil is longer.",
              notes="SAY: 'The red pencil goes further to the right. Is it longer?' Think aloud: 'The ends are not lined up. That is not fair.' "
                    "Slide the red pencil back to the start (real pencils). 'Now I can see. The blue pencil is longer.'"),
     ],
     wedo=[
-        dict(prompt="Which ribbon is shorter?", svg=lengths([("ribbon", 200, PNK, 0), ("ribbon", 360, GRN, 0)]),
+        dict(prompt="Find the shorter ribbon.", svg=lengths([("ribbon", 200, PNK, 0), ("ribbon", 360, GRN, 0)]),
              a="the pink ribbon. “The pink ribbon is shorter than the green ribbon.”",
              notes="ASK: 'Are the ends lined up?' (yes) 'Which one does not go as far?' A child points to the pink ribbon. "
                    "All say: 'The pink ribbon is shorter than the green ribbon.' Then say it the other way: 'The green ribbon is longer.'"),
-        dict(prompt="Which pencil is longer?", svg=lengths([("pencil", 210, BLU, 0), ("pencil", 340, RED, 0)]),
+        dict(prompt="Find the longer pencil.", svg=lengths([("pencil", 210, BLU, 0), ("pencil", 340, RED, 0)]),
              a="the red pencil. “The red pencil is longer than the blue pencil.”",
              notes="Two real pencils on the table. A child lines up the ends on the table edge. ASK: 'Which goes further?' "
                    "All say: 'The red pencil is longer than the blue pencil.' ASK: 'So the blue pencil is ...?' (shorter)"),
-        dict(prompt="What do you notice?", svg=lengths([("ribbon", 320, YEL, 0), ("ribbon", 320, PUR, 0)]),
+        dict(prompt="Compare the 2 ribbons.", svg=lengths([("ribbon", 320, YEL, 0), ("ribbon", 320, PUR, 0)]),
              a="They are the same length. Both ends match.",
              notes="ASK: 'What do you notice?' A child lines up one end and runs a finger to the other end. "
                    "SAY: 'Both ends match. The ribbons are the same length.' Children hold up two hands at the same width."),
-        dict(prompt="Put the ribbons in order: longest to shortest.", svg=lengths([("ribbon", 260, GRN, 0), ("ribbon", 380, PNK, 0), ("ribbon", 150, BLU, 0)]),
+        dict(prompt="Order the ribbons: longest to shortest.", svg=lengths([("ribbon", 260, GRN, 0), ("ribbon", 380, PNK, 0), ("ribbon", 150, BLU, 0)]),
              a="pink (longest), green, blue (shortest)",
              notes="Three real ribbons. A child lines up the ends. ASK: 'Which is the longest? Which is the shortest?' "
                    "Lay them in order: pink, green, blue. Point along: 'longest ... shorter ... shortest.'"),
@@ -78,7 +78,7 @@ L = dict(
              a="a worm drawn from the start line that goes further than the yellow worm"),
     ],
     exit=[
-        dict(wide=True, prompt="Line up the ends. Which is longer? Circle it.", svg=lengths([("pencil", 230, ORG, 0), ("ribbon", 330, PUR, 0)]), work="",
+        dict(wide=True, prompt="Compare the ends. Circle the longer one.", svg=lengths([("pencil", 230, ORG, 0), ("ribbon", 330, PUR, 0)]), work="",
              a="the purple ribbon. “The ribbon is longer than the pencil.” Then: two equal ribbons are “the same length”."),
     ],
 )
@@ -130,7 +130,7 @@ for p, g in zip(L["prereq"], [
         watch="Circling the middle. Response: “The end is where it stops.”",
         stuck="Gate: if a child cannot show the two ends, go back to Explore length before the lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this lesson we will line up the ends and find which is longer and which is shorter.",
+L["learn_guide"] = _gd(intro="In this lesson we will find longer and shorter.",
                        point="Line up the ends; the one that goes further is longer.",
                        ell="Pre-teach 3 words: longer (hands far apart), shorter (hands close), same length (hands match).",
                        student="“The ___ is longer than the ___.” Rehearse: choral, partner, on your own.",
@@ -209,3 +209,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The ___ is longer than the ___.”", tier2="Allow real objects on a start line.",
         watch="Comparing without lining up. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[0], _E[1], w.position("cat", "in", "box", "front", when="last term")])

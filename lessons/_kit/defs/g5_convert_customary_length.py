@@ -6,11 +6,12 @@ EE M.EE.5.MD.1.a (tell time to the half or quarter hour) has no length access po
 the yard bar and real rulers. Pictures: conversion tables and a yard bar (3 feet, 36 inches), our own."""
 import svg
 from lessons import BOX, choices, _gd
-from defs._cc_b5 import (conv_table, yard_bar, frame, vis, guide, P, finish5, warm_note, learn_note)
+from defs._cc_b5 import (conv_table, yard_bar, yard_row, frame, vis, guide, P, finish5, warm_note, learn_note)
 
 CV = lambda n, each, unit: {"k": "barmodel", "mode": "equal", "groups": n, "each": each, "total": "?", "unit": unit, "answer": n * each}
 GP = lambda total, each, unit: {"k": "barmodel", "mode": "group", "total": total, "each": each, "groups": "?", "unit": unit, "answer": total // each}
 MC = lambda c: {"k": "multchart", "col": c}
+
 PW = lambda whole, parts, unit, ans: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": unit, "answer": ans}
 
 L = dict(
@@ -31,11 +32,11 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Complete.<p class="big">1 foot = {BOX} inches</p>', a="12", slide="1 foot = ___ inches"),
-        dict(q=f'1 yard is how many feet? Circle.{choices([3, 12, 36])}', a="3", slide="1 yard = ___ feet: 3, 12 or 36?"),
+        dict(q=f'Circle the feet in 1 yard.{choices([3, 12, 36])}', a="3", slide="1 yard = ___ feet: 3, 12 or 36?"),
         dict(q='<p class="big">4 × 12 =</p>', a="48", slide="4 × 12 = ___", calc=True),
     ],
     intro=dict(
-        vocab=[("convert", "change to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
+        vocab=[("convert", "convert to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
         svg=yard_bar(1, inches=True),
         rule="Big unit to small unit: multiply. Small unit to big unit: divide. 1 mile = 1,760 yards = 5,280 feet.",
         stem="1 ___ = ___ ___. So ___ ___ = ___ ___.",
@@ -49,8 +50,8 @@ L = dict(
     wedo=[
         dict(prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [5, None]]), work=frame(f'5 feet = {BOX} inches'), a="60"),
         dict(prompt="Convert yards to feet.", work=frame(f'4 yards = {BOX} feet'), a="12"),
-        dict(prompt="1 mile = 5,280 feet. Convert miles to feet.", work=frame(f'2 miles = {BOX} feet'), a="10,560"),
-        dict(prompt="Convert feet to yards.", svg=yard_bar(3), work=frame(f'9 feet = {BOX} yards'), a="3"),
+        dict(prompt="1 mile = 5,280 feet. Convert miles to feet.", work=frame(f'2 miles = 2 × 5,280 = {BOX} feet'), a="10,560"),
+        dict(prompt="Convert feet to yards.", svg=yard_row(3), work=frame(f'9 feet = {BOX} yards'), a="3"),
     ],
     youdo=[
         dict(stars=1, prompt="Convert feet to inches.", svg=conv_table(["feet", "inches"], [[1, 12], [2, None]]), work=frame(f'2 feet = {BOX} inches'), a="24"),
@@ -59,9 +60,9 @@ L = dict(
         dict(stars=2, prompt="Convert inches to feet.", work=frame(f'72 inches = {BOX} feet'), a="6"),
         dict(stars=2, prompt="Convert feet to yards.", work=frame(f'15 feet = {BOX} yards'), a="5"),
         dict(stars=2, prompt="Compare. Circle >, < or =.", work='<p class="big">4 feet ○ 50 inches</p>' + choices(["<", ">", "="]), a="< (4 feet = 48 inches)"),
-        dict(stars=3, prompt="A rope is 7 yards long. Ali cuts off 5 feet. How many feet are left?", work=frame(f'{BOX} feet'),
+        dict(stars=3, prompt="A rope is 7 yards long. Ali cuts off 5 feet. 1. Convert 7 yards to feet. 2. Find the feet left.", work=frame(f'{BOX} feet'),
              a="16 feet (7 × 3 = 21, 21 − 5 = 16)"),
-        dict(stars=3, prompt="A track is 440 yards long. 1 mile = 1,760 yards. How many laps make 1 mile?", work=frame(f'{BOX} laps'), a="4 laps (1,760 ÷ 440 = 4)"),
+        dict(stars=3, prompt="A track is 440 yards long. 1 mile = 1,760 yards. Find the laps in 1 mile.", work=frame(f'{BOX} laps'), a="4 laps (1,760 ÷ 440 = 4)"),
     ],
     exit=[
         dict(wide=True, prompt="Convert feet to inches.", work=frame(f'8 feet = {BOX} inches'), a="96"),
@@ -79,7 +80,7 @@ L["guide"] = guide(
     strands=["multiply facts", "fraction of an amount", "decimals", "angles"],
     checks=["1 foot = 12 inches.", "1 yard = 3 feet.", "4 × 12 = 48."],
     gate="if the unit facts are not known, give the fact card (12, 3, 36, 5,280) and practice with a real ruler and yardstick.",
-    vocab=[("convert", "change to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
+    vocab=[("convert", "convert to a different unit"), ("foot (feet)", "12 inches"), ("yard", "3 feet, or 36 inches")],
     words=["“Big unit to small unit: multiply.”", "“Small unit to big unit: divide.”", "“Will the number get bigger or smaller?”"],
     routine="Say the unit fact. Decide: multiply or divide. Calculate. Check that the answer makes sense.",
     route=["Table: feet to inches (× 12).", "Yards to feet (× 3).", "Inches to feet (÷ 12)."],
@@ -178,10 +179,10 @@ finish5(L, {
           tell="“Will the number get bigger or smaller?”"),
         P("In this problem we compare 4 feet and 50 inches.", "★★ Convert first: 4 feet = 48 inches.",
           ["4 × 12 = 48 inches.", "48 is less than 50.", "Circle <."],
-          "“Change to the same unit first.”", "“4 feet is ___ inches. ___ is less than 50.”",
+          "“Convert to the same unit first.”", "“4 feet is ___ inches. ___ is less than 50.”",
           "Point to “feet” and “inches”: two units.", "Convert with the table.",
           "Circling > (4 feet sounds big). Response: “Use the same unit.”", [CV(4, 12, "inches")], ar=["compare", "less than"],
-          tell="“Change to the same unit before you compare.”"),
+          tell="“Convert to the same unit before you compare.”"),
         P("In this problem we find how many feet of rope are left.", "★★★ Convert, then subtract.",
           ["Step 1: 7 yards = 7 × 3 = 21 feet.", "Step 2: 21 − 5 = 16 feet."],
           "“Two units. Convert first.”", "“First I convert. Then I subtract.”",

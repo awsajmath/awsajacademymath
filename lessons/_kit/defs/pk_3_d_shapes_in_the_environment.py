@@ -39,29 +39,29 @@ L = dict(
         stem="I can see a ___. I know it is a ___ because it has ___.",
     ),
     ido=[
-        dict(prompt="What do you know about this shape? What is the same?", svg=same(obj("can", 220), "cylinder", "purple", "tin"),
+        dict(prompt="Find the shape. Explain what is the same.", svg=same(obj("can", 220), "cylinder", "purple", "tin"),
              a="“This tin is a cylinder. It has a curved surface and circle faces.”",
              notes="Hold a real tin beside a cylinder. Rub the side of each: 'curved surface'. Touch the ends: 'circle faces'. "
                    "SAY: 'These shapes are the same because they both have a curved surface and 2 circle faces. The tin is a cylinder.'"),
-        dict(prompt="What do you know about this shape? What is the same?", svg=same(obj("gift", 200), "cube", "yellow", "box"),
+        dict(prompt="Find the shape. Explain what is the same.", svg=same(obj("gift", 200), "cube", "yellow", "box"),
              a="“This box is a cube. It has flat faces. The faces are all squares.”",
              notes="Hold a cube-shaped box beside a cube. Touch each face: 'flat, square'. "
                    "SAY: 'This box is a cube because all its faces are squares.' Compare with a cereal box: 'Is it a cube? No, its faces are rectangles: a cuboid.'"),
     ],
     wedo=[
-        dict(prompt="Shape hunt: find a cylinder. Find a sphere.", svg=SHELF,
+        dict(prompt="Find a cylinder. Find a sphere.", svg=SHELF,
              a="cylinders: the tin and the drum; spheres: the ball and the orange",
              notes="Children take turns to point to a shape on the shelf and name it: 'I can see a cylinder: the drum.' "
                    "Then go on a shape hunt round the classroom for cylinders and cubes, holding a real solid to compare."),
-        dict(prompt="Is this ball a sphere? How do you know?", svg=same(obj("ball", 200), "sphere", "red", "ball"),
+        dict(prompt="Find the sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
              a="Yes. “I know it is a sphere because it is round all over: a curved surface.”",
              notes="Pass round a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
                    "All say: 'I know it is a sphere because it has a curved surface.'"),
-        dict(prompt="Is the party hat a cone? How do you know?", svg=same(obj("hat", 200), "cone", "green", "party hat"),
+        dict(prompt="Find the cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
              a="Yes. “It is a cone because it has a point, a curved surface and a circle face.”",
              notes="Show a party hat beside a cone. Children point to the tip, the curved side and the round bottom. "
                    "ASK: 'Is the ice cream a cone too?' (the bottom part is, the scoop on top is a sphere)"),
-        dict(prompt="Is the castle tower a cylinder?", svg=side(castle(260), caption(solid3("cylinder", 190, "purple"), "cylinder", fs=28), gap=80),
+        dict(prompt="Find the cylinder in the castle.", svg=side(castle(260), caption(solid3("cylinder", 190, "purple"), "cylinder", fs=28), gap=80),
              a="Almost. It is nearly a cylinder, but the bumps on top stop it being a cylinder.",
              notes="ASK: 'Is the tower a cylinder? What is the same? What is different?' Point to the curved surface (same) and the bumps on top (different). "
                    "SAY: 'It is almost a cylinder.' Children find other 'almost' shapes in the room."),
@@ -78,7 +78,7 @@ L = dict(
              a="any cuboid object, for example a book, a box or a brick"),
     ],
     exit=[
-        dict(wide=True, prompt="Is this tin a cylinder? How do you know? Point to something in our room that is a cube.",
+        dict(wide=True, prompt="1. Find the cylinder. 2. Find a cube in our room.",
              svg=side(obj("can", 200), solid3("cylinder", 170, "purple"), solid3("cube", 150, "yellow"), gap=70), work="",
              a="Yes: a curved surface and circle faces. A cube: a dice or a cube-shaped box (all square faces)."),
     ],
@@ -89,7 +89,7 @@ L["warm4"] = [
     dict(q=f'Circle the shape that rolls.{V(row_fit([solid3("cube", 110, "yellow"), solid3("sphere", 110, "red")], cw=100, ch=100, gap=60))}', a="the sphere",
          slide="Circle the shape that rolls.", strand="Shape: 3-D", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will find 3-D shapes in things around us."
+L["student_intro"] = "In this lesson we will find 3-D shapes around us."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 4), keyed to problem types ----------
@@ -211,7 +211,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing a ball. Response: “Does it have flat faces?”", reveals="Finds and names a 3-D shape in the room. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we say why a tin is a cylinder and find a cube.",
+    _gd(intro="In this problem we find a cylinder and a cube.",
         steps=["Look at the tin and the cylinder.", "Say: “It has a curved surface and circle faces.”", "Look round the room.", "Point to a cube."],
         tools=[{"k": "shapes3d", "shapes": ["cylinder", "cube"]}],
         point="Find and justify a 3-D shape; match an object to a solid.",
@@ -219,3 +219,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I know it is a ___ because ___.”", tier2="Allow the real tin and a cube to hold.",
         watch="Pointing to a long box for a cube. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.nextnum([5, 6, 7]), _E[0], w.heavy("brick", "feather", "left", when="last term"), _E[1]])

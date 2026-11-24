@@ -95,7 +95,7 @@ L = dict(
         dict(stars=3, prompt="Draw a shape for the tent.", svg=gap_tent(), a="a triangle drawn in the space"),
     ],
     exit=[
-        dict(wide=True, prompt="Are these the same shape? Circle yes or no.", svg=side(shp("square", 110, SQ_O), shp("square", 110, SQ_O, rot=45), thumbs(), gap=50), work="",
+        dict(wide=True, prompt="Compare the 2 shapes. Circle yes if they are the same shape.", svg=side(shp("square", 110, SQ_O), shp("square", 110, SQ_O, rot=45), thumbs(), gap=50), work="",
              a="yes: both are squares; one is turned. Then the child chooses a circle for a wheel and says why."),
     ],
 )

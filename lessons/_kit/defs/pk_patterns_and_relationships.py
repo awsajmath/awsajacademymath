@@ -39,29 +39,29 @@ L = dict(
         stem="___ small rods measure the same as 1 long rod.",
     ),
     ido=[
-        dict(prompt="How many small rods measure the same as 1 purple rod?", svg=_rods([[4], [1, 1, 1, 1]], u=80),
+        dict(prompt="Count the small rods. Match 1 purple rod.", svg=_rods([[4], [1, 1, 1, 1]], u=80),
              a="4. “4 small rods measure the same as 1 purple rod.”",
              notes="Put a purple rod down. Line up small cream rods under it from the same start (the blue line). SAY: 'The ends match.' "
                    "Count the small rods: 1, 2, 3, 4. SAY: '4 small rods measure the same as 1 purple rod.' Children say it with you."),
-        dict(prompt="2 red rods measure the same as 1 purple rod. The purple rod is double.", svg=_rods([[4], [2, 2]], u=80),
+        dict(prompt="Compare 2 red rods and 1 purple rod.", svg=_rods([[4], [2, 2]], u=80),
              a="The purple rod is double the length of the red rod.",
              notes="Line up 2 red rods under the purple rod. Count: 2. SAY: 'Double means 2 the same make 1. The purple rod is double the length of the red rod.' "
                    "Children hold 2 red rods and 1 purple rod and check the ends match."),
     ],
     wedo=[
-        dict(prompt="How many small rods measure the same as 1 dark green rod?", svg=_rods([[6], [1, 1, 1, 1, 1, 1]], u=64),
+        dict(prompt="Count the small rods. Match 1 green rod.", svg=_rods([[6], [1, 1, 1, 1, 1, 1]], u=64),
              a="6. “6 small rods measure the same as 1 dark green rod.”",
              notes="A child lines up small rods under the dark green rod, from the blue line. Count together: 6. ASK: 'How do you know?' "
                    "(the ends match) All say: '6 small rods measure the same as 1 dark green rod.'"),
-        dict(prompt="Is it fair? Which rod is longer?", svg=rods([[5], [3]], u=64, offsets=[0, 3]),
+        dict(prompt="Find the longer rod.", svg=rods([[5], [3]], u=64, offsets=[0, 3]),
              a="Not fair: the rods do not start at the same place. Line them up: the yellow rod is longer.",
              notes="Show the rods with different starts. ASK: 'The green rod looks longer. Is it fair?' (no) A child moves the green rod back to the same start. "
                    "ASK: 'Which is longer now?' (the yellow rod) SAY: 'Line them up at the same start. Then check.'"),
-        dict(prompt="How many red rods measure the same as 1 dark green rod?", svg=_rods([[6], [2, 2, 2]], u=64),
+        dict(prompt="Count the red rods. Match 1 green rod.", svg=_rods([[6], [2, 2, 2]], u=64),
              a="3. “3 red rods measure the same as 1 dark green rod.”",
              notes="ASK: 'How many red rods do we need?' Take guesses. A child lines them up: 1, 2, 3. The ends match. "
                    "ASK: 'How can we check?' Line them up again and count. ASK: 'Is there another answer?' (6 small rods also match)"),
-        dict(prompt="Make stairs. Which rod is missing?", svg=_rods([[1], [2], [(3, "ghost")], [4], [5]], u=56, gap=10),
+        dict(prompt="Find the missing rod in the stairs.", svg=_rods([[1], [2], [(3, "ghost")], [4], [5]], u=56, gap=10),
              a="the light green rod (3). Each step is 1 longer.",
              notes="Build stairs with rods 1, 2, 4, 5 from the same start, leaving a gap. ASK: 'Which rod goes here? How do you know?' "
                    "A child tries rods until one fits: the light green rod. ASK: 'Is there another answer?' (a cream rod and a red rod also make 3)"),
@@ -77,19 +77,19 @@ L = dict(
              a="2 more red rods drawn; 3 red rods measure the same as the long rod"),
     ],
     exit=[
-        dict(wide=True, prompt="How many red rods measure the same as the brown rod?", svg=_rods([[8], [2, 2, 2, 2]], u=56), work="",
+        dict(wide=True, prompt="Count the red rods. Match the brown rod.", svg=_rods([[8], [2, 2, 2, 2]], u=56), work="",
              a="4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again."),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
-    dict(q=f'Look at the map. Circle the tree <b>next to</b> the house.{V(scene([("house", .25, .4, 100), ("tree", .52, .4, 84), ("tree", .82, .74, 84), ("pond", .3, .8, 100)], W=360, H=260))}',
-         a="the tree in the middle, at the top (next to the house)", slide="Look at the map. Circle the tree next to the house.", strand="Position", when="last week", calc=False),
+    dict(q=f'Circle the tree next to the house.{V(scene([("house", .25, .4, 100), ("tree", .52, .4, 84), ("tree", .82, .74, 84), ("pond", .3, .8, 100)], W=360, H=260))}',
+         a="the tree in the middle, at the top (next to the house)", slide="Circle the tree next to the house.", strand="Position", when="last week", calc=False),
     dict(q=f'Circle the <b>lighter</b> one.{V(balance("feather", "brick", heavy="right"))}', a="the feather (its side is up)",
          slide="Circle the lighter one.", strand="Mass", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
-L["student_intro"] = "In this lesson we will compare rods. We will find how many small rods match a long rod."
+L["student_intro"] = "In this lesson we will compare rods."
 
 # ---------- Guide D (Reception Sum B6 Step 2), keyed to problem types ----------
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 6 · Step 2 · Patterns and relationships"
@@ -143,7 +143,7 @@ L["learn_guide"] = _gd(intro="In this part we learn: measure the same as, double
                        student="“___ small rods measure the same as 1 long rod.” Rehearse: choral, partner, on your own.",
                        tier2="Give real rods and a start line on the table.")
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we find how many small rods match a purple rod.",
+    _gd(intro="In this problem we match small rods to a purple rod.",
         steps=["Put the purple rod at the start line.", "Line up small rods under it.", "Stop when the ends match.", "Count: 4."],
         tools=[{"k": "numbertrack", "from": 1, "to": 4}, {"k": "cube"}],
         point="Small rods in a line can measure the same as a long rod.", say="“How many small rods measure the same?”", student="“4 small rods measure the same as 1 purple rod.”",
@@ -157,7 +157,7 @@ for p, g in zip(L["ido"], [
         watch="Calling any longer rod double. Response: “Do 2 red rods match it exactly?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find how many small rods match a dark green rod.",
+    _gd(intro="In this problem we match small rods to a green rod.",
         steps=["Line up small rods from the start line.", "Stop when the ends match.", "Count: 6.", "Say the sentence."],
         tools=[{"k": "numbertrack", "from": 1, "to": 6}],
         point="Find how many small rods measure the same.", say="“How do you know?”", student="“6 small rods measure the same as 1 dark green rod.”",
@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
         point="A fair compare needs the same start.", say="“Is it fair? How can we check?”", student="“Line them up. The yellow rod is longer.”",
         ell="Thumbs up for fair, thumbs down for not fair.", tier2="Push both rods against a book edge.",
         watch="Saying the green rod is longer. Response: “Start them at the same place. Check again.”"),
-    _gd(intro="In this problem we find how many red rods match a dark green rod.",
+    _gd(intro="In this problem we match red rods to a green rod.",
         steps=["Guess first.", "Line up red rods from the start line.", "Count: 3.", "Check: line up and count again."],
         tools=[{"k": "numbertrack", "from": 1, "to": 6}],
         point="Different small rods give different answers.", say="“Is there another answer?”", student="“3 red rods measure the same as 1 dark green rod.”",
@@ -209,10 +209,15 @@ for p, g in zip(L["youdo"], [
         watch="Drawing past the end. Response: “Stop where the long rod stops.”", reveals="Shows that 3 red rods measure the same as a rod of 6."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we find how many red rods match the brown rod.",
+    _gd(intro="In this problem we match red rods to the brown rod.",
         steps=["Line up red rods from the start line.", "Stop when the ends match.", "Count: 4.", "Check: line up and count again."],
         tools=[{"k": "numbertrack", "from": 1, "to": 8}],
         point="Find and check a length relationship.", reveals="Lines up, counts 4 and checks. Then: shows a double and says how they know.",
         ell="Frame: “4 red rods measure the same as 1 brown rod.”", tier2="Allow real rods.",
         watch="Counting without lining up. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[1], _E[0], w.count("duck", 9, [8, 9, 10], when="last term")])

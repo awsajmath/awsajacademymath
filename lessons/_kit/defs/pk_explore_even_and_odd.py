@@ -28,7 +28,7 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 13",
     warm_domains=["Shape", "Number"],
     prereq=[
-        dict(q=f'How many cars? Touch and count.{V(rows_of([4, 4], "car", s=58, gap=14))}', a="8", slide="How many cars? Touch and count."),
+        dict(q=f'Count the cars.{V(rows_of([4, 4], "car", s=58, gap=14))}', a="8", slide="Count the cars."),
         dict(q=f'Circle the 2 groups that are the same.{V(stack(F(side(rows_of([3], "apple", s=50, gap=10), rows_of([3], "apple", s=50, gap=10), gap=40)), F(side(rows_of([3], "apple", s=50, gap=10), rows_of([2], "apple", s=50, gap=10), gap=40)), gap=18))}',
              a="the first box (3 and 3)", slide="Circle the 2 groups that are the same."),
     ],
@@ -39,29 +39,29 @@ L = dict(
         stem="___ is odd / even because ___.",
     ),
     ido=[
-        dict(prompt="How many eyes? Is it odd or even?", svg=show(alien(eyes=3, s=220, col=BLUE), 3),
+        dict(prompt="Count the eyes. Find: odd or even.", svg=show(alien(eyes=3, s=220, col=BLUE), 3),
              a="3 eyes. One is left over: “3 is odd.”",
              notes="Count the eyes: 3. Put 3 counters in the stood-up ten frame, 2 by 2. ASK: 'Does everyone have a partner?' "
                    "Point to the counter on its own: 'One is left over. 3 is an odd number.'"),
-        dict(prompt="How many eyes? Is it odd or even?", svg=show(alien(eyes=2, s=220, col=GREEN), 2),
+        dict(prompt="Count the eyes. Find: odd or even.", svg=show(alien(eyes=2, s=220, col=GREEN), 2),
              a="2 eyes. Everyone has a partner: “2 is even.”",
              notes="Count the eyes: 2. Put 2 counters side by side. SAY: 'Everyone has a partner. None left over. 2 is an even number.' "
                    "Children show 2 fingers, one on each hand, and touch them together: partners."),
     ],
     wedo=[
-        dict(prompt="How many teeth? Is it odd or even?", svg=show(alien(eyes=3, teeth=5, s=220, col=BLUE), 5),
+        dict(prompt="Count the teeth. Find: odd or even.", svg=show(alien(eyes=3, teeth=5, s=220, col=BLUE), 5),
              a="5 teeth. One is left over: “5 is odd.”",
              notes="A child counts the teeth: 5. Children fill the ten frame 2 by 2 with you. ASK: 'Is anyone left over?' (yes, 1) "
                    "All say: '5 is odd because one is left over.'"),
-        dict(prompt="How many arms? Is it odd or even?", svg=show(alien(eyes=2, arms=4, s=200, col=GREEN), 4),
+        dict(prompt="Count the arms. Find: odd or even.", svg=show(alien(eyes=2, arms=4, s=200, col=GREEN), 4),
              a="4 arms. Everyone has a partner: “4 is even.”",
              notes="Count the arms: 4. Fill the frame 2 by 2: 2 rows, full. ASK: 'Does everyone have a partner?' (yes) "
                    "All say: '4 is even because everyone has a partner.'"),
-        dict(prompt="How many hairs? Is it odd or even?", svg=show(alien(eyes=2, hairs=6, s=220, col=GREEN), 6),
+        dict(prompt="Count the hairs. Find: odd or even.", svg=show(alien(eyes=2, hairs=6, s=220, col=GREEN), 6),
              a="6 hairs. Everyone has a partner: “6 is even.”",
              notes="Count the hairs: 6. Fill 2 by 2: 3 full rows. ASK: 'Is anyone left over?' (no) "
                    "Children pair up 6 cubes on the table to check: even."),
-        dict(prompt="How many spots? Is it odd or even?", svg=show(alien(eyes=3, spots=7, s=220, col=BLUE), 7),
+        dict(prompt="Count the spots. Find: odd or even.", svg=show(alien(eyes=3, spots=7, s=220, col=BLUE), 7),
              a="7 spots. One is left over: “7 is odd.”",
              notes="Count the spots: 7. Fill 2 by 2. ASK: 'Is 7 big, so it is even?' (No: we pair them to check.) One is left over: 7 is odd. "
                    "Then the feely bag: a child takes a number shape and pairs up cubes to say odd or even."),
@@ -73,11 +73,11 @@ L = dict(
              a="the group of 4 (on the left): 4 is even"),
         dict(stars=2, prompt="Circle the alien with an even number of eyes.", svg=side(alien(eyes=3, s=150, col=BLUE), alien(eyes=4, s=150, col=GREEN), gap=20),
              a="the green alien (4 eyes)"),
-        dict(stars=3, prompt="Draw 5 spots on the alien. Join them in pairs. Odd or even?", svg=alien(eyes=2, s=260, col="#f2c94c", write=True),
+        dict(stars=3, prompt="1. Draw 5 spots. 2. Circle pairs. 3. Explain: odd or even.", svg=alien(eyes=2, s=260, col="#f2c94c", write=True),
              a="5 spots: 2 pairs and one left over, so 5 is odd"),
     ],
     exit=[
-        dict(wide=True, prompt="Pair up the counters. Odd or even? How do you know?",
+        dict(wide=True, prompt="Show the counters in pairs. Explain: odd or even.",
              svg=side(F(line_of("counter", 4, s=58, gap=16)), F(line_of("counter", 5, s=58, gap=16, col="#2f8fd8")), gap=50), work="",
              a="4 is even (everyone has a partner); 5 is odd (one left over)"),
     ],
@@ -85,10 +85,10 @@ L = dict(
 L["warm4"] = [
     dict(q=f'Circle the <b>square</b> shape.{V(choose(["triangle", "cube", "circle"], s=70, write=False))}', a="the square",
          slide="Circle the square.", strand="Shape", when="last term", calc=False),
-    dict(q=f'Double 4 is? Circle it.{V(side(hands(4, 4, s=100, gap=12), numcards([5, 8, 9], w=58, h=70, fs=44), gap=30))}', a="8",
+    dict(q=f'Find double 4. Circle the number.{V(side(hands(4, 4, s=100, gap=12), numcards([5, 8, 9], w=58, h=70, fs=44), gap=30))}', a="8",
          slide="Double 4 is ___.", strand="Number: doubles", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will pair things up to see if a number is odd or even."
+L["student_intro"] = "In this lesson we will find odd and even."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B5 Step 13), keyed to problem types ----------
@@ -191,7 +191,7 @@ for p, g in zip(L["youdo"], [
         point="Even: everyone has a partner.", ell="Frame: “Everyone has a partner, so it is even.”", tier2="Cover one group at a time.",
         tell="“Look for one left over.”",
         watch="Circling the group of 5 (more). Response: “Is one left over in this group?”"),
-    _gd(intro="In this problem we find the alien with an even number of eyes.",
+    _gd(intro="In this problem we find the alien with even eyes.",
         steps=["Count each alien's eyes.", "Pair them up with a finger.", "3: one left over, odd.", "4: partners, even. Circle it."],
         tools=[{"k": "tenframe", "count": 4}, {"k": "counters", "n": 4, "color": "red", "rows": 2}],
         point="★★ Count, pair, decide.", ell="Frame: “4 is even because ___.”", tier2="Put counters on the eyes and pair them.",
@@ -213,3 +213,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “___ is odd / even because ___.”", tier2="Allow real cubes to pair.",
         watch="Guessing without pairing. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(6), _E[0], w.count("star", 9, [8, 9, 10], when="last month"), _E[1]])

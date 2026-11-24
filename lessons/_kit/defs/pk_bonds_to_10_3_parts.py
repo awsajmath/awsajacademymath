@@ -22,9 +22,9 @@ L = dict(
     wrm="WRM Reception · Spring Block 5 · Step 10",
     warm_domains=["Position", "Number"],
     prereq=[
-        dict(q=f'6 counters. How many more make 10? Circle it.{V(side(tenframe(6, s=60), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4",
-             slide="6 counters. How many more make 10?"),
-        dict(q=f'Touch and count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Touch and count all the ducks."),
+        dict(q=f'Count the gaps. Circle how many more make 10.{V(side(tenframe(6, s=60), numcards([3, 4, 5], w=60, h=72, fs=46), gap=30))}', a="4",
+             slide="Count the gaps. Circle how many more make 10."),
+        dict(q=f'Count all the ducks.{V(rows_of([5, 5], "duck", s=56, gap=12))}', a="10", slide="Count all the ducks."),
     ],
     intro=dict(
         vocab=[("part", "some of them"), ("altogether", "all of them"), ("none", "not any: 0")],
@@ -33,29 +33,29 @@ L = dict(
         stem="There are ___ here, ___ there and ___ there. There are ___ altogether.",
     ),
     ido=[
-        dict(prompt="What do you see? How do you see it?", svg=scene(4, 5, 1),
+        dict(prompt="Count the ducks. Explain what you see.", svg=scene(4, 5, 1),
              a="“There are 4 here, 5 there and 1 there. There are 10 altogether.”",
              notes="SAY: 'What do you see?' Point to the log: count 4. The pond: 5. The grass: 1. Sweep all 3 places: 'altogether 10.' "
                    "All say the stem. SAY: '3 parts, still 10.'"),
-        dict(prompt="The ducks moved. What do you see now?", svg=scene(2, 5, 3),
+        dict(prompt="Count the ducks again. Explain what you see.", svg=scene(2, 5, 3),
              a="“There are 2 here, 5 there and 3 there. There are 10 altogether.”",
              notes="SAY: 'The ducks moved.' Count each place: 2 on the log, 5 in the pond, 3 on the grass. Count all from 1: 10. "
                    "SAY: 'A different way. Still 10 altogether.'"),
     ],
     wedo=[
-        dict(prompt="How many here? How many there? And there?", svg=scene(3, 3, 4),
+        dict(prompt="Count each part. Find 3 parts.", svg=scene(3, 3, 4),
              a="“There are 3 here, 3 there and 4 there. There are 10 altogether.”",
              notes="A child points and counts the log: 3. Another counts the pond: 3. Another the grass: 4. "
                    "ASK: 'How many altogether?' Count all together: 10. All say the stem."),
-        dict(prompt="Nobody is on the log. Is it still 10?", svg=scene(0, 8, 2),
+        dict(prompt="Count the ducks. Explain: is it still 10?", svg=scene(0, 8, 2),
              a="“There are 0 here, 8 there and 2 there. There are 10 altogether.”",
              notes="ASK: 'How many on the log?' (none, 0) 'In the pond?' 8. 'On the grass?' 2. "
                    "SAY: 'None on the log. That part is 0. Still 10 altogether.'"),
-        dict(prompt="4 red, 3 yellow. How many blue make 10?", svg=tenframe(7, s=72, cols=RYB(4, 3, 0)),
+        dict(prompt="Count red and yellow. Find how many blue make 10.", svg=tenframe(7, s=72, cols=RYB(4, 3, 0)),
              a="3 blue. “4 red, 3 yellow and 3 blue. 10 altogether.”",
              notes="Children shake 10 beans or counters in 3 colors and drop them. On the class ten frame: 4 red, 3 yellow. "
                    "ASK: 'How many gaps?' (3) A child fills them with blue. Count all: 10."),
-        dict(prompt="The train needs 10 dots. How many dots go on the last carriage?", svg=train([4, 3, None], s=110),
+        dict(prompt="Find the dots for the last carriage. Make 10.", svg=train([4, 3, None], s=110),
              a="3 dots. “4, 3 and 3 make 10.”",
              notes="Count the dots on carriage 1 (4) and carriage 2 (3): 7 so far. Count on with fingers to 10: 8, 9, 10. "
                    "ASK: 'How many dots on the last carriage?' (3) Children build it with counters, then check: 10 dots."),
@@ -66,14 +66,14 @@ L = dict(
              a="10"),
         dict(stars=1, prompt="Color 3 red, 3 yellow, 4 blue.", svg=tenframe(10, "ring", s=40),
              a="3 red, 3 yellow and 4 blue: 10 altogether"),
-        dict(stars=2, prompt="4 red, 3 yellow. Draw blue beans to make 10.",
+        dict(stars=2, prompt="Count 4 red and 3 yellow. Draw blue beans to 10.",
              svg=side(pombox(["RR", "RR"], s=40, kind="counter"), pombox(["YY", "Y"], s=40, kind="counter"), pombox(["   ", "   "], s=40, kind="counter"), gap=16),
              a="3 blue beans drawn"),
-        dict(stars=3, prompt="Draw 10 ducks: some on the log, some in the pond, some on the grass.", svg=scene(0, 0, 0, W=600, H=260).replace('<svg ', '<svg data-write="1" ', 1),
+        dict(stars=3, prompt="Draw 10 ducks. Draw some on the log, pond and grass.", svg=scene(0, 0, 0, W=600, H=260).replace('<svg ', '<svg data-write="1" ', 1),
              a="any 3 parts that make 10, for example 3, 5 and 2"),
     ],
     exit=[
-        dict(wide=True, prompt="Say: “___ here, ___ there and ___ there. ___ altogether.”",
+        dict(wide=True, prompt="Explain: “___ here, ___ there and ___ there. ___ altogether.”",
              svg=side(pombox(["RR", "RR"], s=56, kind="counter"), pombox(["YYY", "YY"], s=56, kind="counter"), pombox(["B"], s=56, kind="counter"), gap=40), work="",
              a="“4 here, 5 there and 1 there. 10 altogether.”"),
     ],
@@ -81,8 +81,8 @@ L = dict(
 L["warm4"] = [
     dict(q=f'Circle the cat <b>under</b> the table.{V(side(F(pos("cat", "on", "table", W=170, H=140)), F(pos("cat", "under", "table", W=170, H=140)), gap=24))}',
          a="picture 2", slide="Circle the cat under the table.", strand="Position", when="last term", calc=False),
-    dict(q=f'5 here and 5 here. How many altogether?{V(stack(side(rows_of([3, 2], "apple", s=48, gap=10), rows_of([3, 2], "apple", s=48, gap=10), gap=40), numcards([5, 9, 10], w=60, h=72, fs=46), gap=16))}',
-         a="10", slide="5 here and 5 here. How many altogether?", strand="Number", when="last week", calc=False),
+    dict(q=f'Count 5 and 5. Find how many altogether.{V(stack(side(rows_of([3, 2], "apple", s=48, gap=10), rows_of([3, 2], "apple", s=48, gap=10), gap=40), numcards([5, 9, 10], w=60, h=72, fs=46), gap=16))}',
+         a="10", slide="Count 5 and 5. Find how many altogether.", strand="Number", when="last week", calc=False),
 ]
 L["student_intro"] = "In this lesson we will make 10 with 3 parts."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -216,3 +216,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “___ here, ___ there and ___ there. ___ altogether.”", tier2="Allow the child to touch and move real counters.",
         watch="Missing the part of 1. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(4), _E[0], w.heavy("feather", "teddy", "right", when="last term"), _E[1]])

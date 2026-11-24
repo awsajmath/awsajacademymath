@@ -39,29 +39,29 @@ L = dict(
         stem="I have chosen this shape because ___.",
     ),
     ido=[
-        dict(prompt="What do you notice?", svg=row_fit([sh("sphere", "red", 200), sh("cone", "green", 200), sh("cylinder", "purple", 200)], cw=200, ch=200, gap=60),
+        dict(prompt="Compare the shapes.", svg=row_fit([sh("sphere", "red", 200), sh("cone", "green", 200), sh("cylinder", "purple", 200)], cw=200, ch=200, gap=60),
              a="“All these shapes have curved surfaces.”",
              notes="Hold up a real sphere, cone and cylinder. Children rub each one: 'curved'. ASK: 'What is the same?' "
                    "SAY: 'All these shapes have curved surfaces.' Roll each one on the carpet."),
-        dict(prompt="What do you notice?", svg=row_fit([sh("cube", "yellow", 200), sh("cuboid", "blue", 200), sh("pyramid", "pink", 200)], cw=200, ch=200, gap=60),
+        dict(prompt="Compare the shapes.", svg=row_fit([sh("cube", "yellow", 200), sh("cuboid", "blue", 200), sh("pyramid", "pink", 200)], cw=200, ch=200, gap=60),
              a="“All these shapes have flat faces.”",
              notes="Hold up a real cube, cuboid and pyramid. Children rub each face: 'flat'. SAY: 'All these shapes have flat faces.' "
                    "Try to roll them: they slide or stay."),
     ],
     wedo=[
-        dict(prompt="Which shapes roll down the ramp?", svg=ramp([sh("sphere", "red", 100), sh("cube", "yellow", 100)], W=560, H=300),
+        dict(prompt="Find the shapes that roll.", svg=ramp([sh("sphere", "red", 100), sh("cube", "yellow", 100)], W=560, H=300),
              a="the sphere rolls (curved surface); the cube stays or slides (flat faces)",
              notes="Set up a ramp. A child lets go of a sphere, then a cube, then a cylinder lying down. ASK: 'Which ones rolled? What is the same about them?' "
                    "Put them in 2 piles: 'rolls' and 'does not roll'."),
-        dict(prompt="Is the sphere good for stacking?", svg=tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130), sh("sphere", "red", 100)]),
+        dict(prompt="Explain: can the sphere stack?", svg=tower([sh("cuboid", "orange", 190), sh("cube", "yellow", 130), sh("sphere", "red", 100)]),
              a="No. The sphere rolls off: it has a curved surface.",
              notes="Build the tower: cuboid, cube, then try a sphere on top. ASK: 'What happens?' (it rolls off) "
                    "SAY: 'The sphere rolls. It is not good for stacking.' Try a cube on top instead: it stays."),
-        dict(prompt="Which shape is best for the bottom of the tower?", svg=row_fit([sh("cuboid", "orange", 150), sh("cylinder", "purple", 150), sh("pyramid", "pink", 150), sh("sphere", "red", 150)], cw=150, ch=150, gap=40),
+        dict(prompt="Find the best shape for the bottom.", svg=row_fit([sh("cuboid", "orange", 150), sh("cylinder", "purple", 150), sh("pyramid", "pink", 150), sh("sphere", "red", 150)], cw=150, ch=150, gap=40),
              a="the cuboid. “I have chosen this shape because it has a flat top and bottom.”",
              notes="Read Rapunzel. ASK: 'Which shape goes at the bottom of Rapunzel's tower?' Children test each real shape. "
                    "Model: 'I have chosen the cuboid because it has a flat top and a flat bottom.'"),
-        dict(prompt="Which shape is best for the top of the tower?", svg=side(tower([sh("cuboid", "orange", 170), sh("cube", "yellow", 120), sh("cube", "blue", 120)]),
+        dict(prompt="Find the best shape for the top.", svg=side(tower([sh("cuboid", "orange", 170), sh("cube", "yellow", 120), sh("cube", "blue", 120)]),
                                                                               row_fit([sh("cone", "green", 120), sh("sphere", "red", 120)], cw=120, ch=120, gap=40), gap=70),
              a="the cone: its flat face sits on the tower and it makes a pointed roof",
              notes="ASK: 'Rapunzel's tower needs a roof. Which shape?' Children try a cone and a sphere on top. "
@@ -72,14 +72,14 @@ L = dict(
              a="the sphere"),
         dict(stars=1, prompt="Circle the shape that is best for a tower.", svg=row_fit([sh("sphere", "red", 130), sh("cube", "blue", 130), sh("cone", "green", 130)], cw=110, ch=110, gap=30),
              a="the cube"),
-        dict(stars=2, prompt="Does it roll or stack? Join each shape.", svg=match_cols([sh("sphere", "red", 120), sh("cube", "yellow", 120), sh("cuboid", "blue", 120)],
+        dict(stars=2, prompt="Match each shape to roll or stack.", svg=match_cols([sh("sphere", "red", 120), sh("cube", "yellow", 120), sh("cuboid", "blue", 120)],
                                                                                          [ROLL_ICON, STACK_ICON], cw=120, ch=110, gap=90, rw=200),
              a="sphere to rolls; cube and cuboid to stacks"),
         dict(stars=3, prompt="Draw a tower. Choose shapes that stack.", svg=drawbox(400, 440),
              a="a tower of cubes or cuboids (a cone or pyramid only on top)"),
     ],
     exit=[
-        dict(wide=True, prompt="Pick a shape to build a tower. Say: “I chose it because ___.”",
+        dict(wide=True, prompt="Find a shape for a tower. Explain: “I chose it because ___.”",
              svg=row_fit([sh("sphere", "red", 130), sh("cube", "yellow", 130), sh("cone", "green", 130), sh("cuboid", "blue", 130)], cw=120, ch=120, gap=40), work="",
              a="the cube or the cuboid: “because it has flat faces”"),
     ],
@@ -90,7 +90,7 @@ L["warm4"] = [
     dict(q=f'Circle the cylinder.{V(row_fit([sh("cube", "yellow"), sh("cylinder", "purple"), sh("sphere", "red")], cw=90, ch=90, gap=30))}', a="the cylinder",
          slide="Circle the cylinder.", strand="Shape: 3-D", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will choose 3-D shapes that roll or stack, and say why."
+L["student_intro"] = "In this lesson we will find shapes that roll or stack."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 3), keyed to problem types ----------
@@ -210,7 +210,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing a sphere at the bottom. Response: “Will it stay? Why not?”", reveals="Chooses shapes for a purpose and explains. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we pick a shape for a tower and say why.",
+    _gd(intro="In this problem we find a shape for a tower.",
         steps=["Look at the 4 shapes.", "Pick one with flat faces.", "Say: “I chose it because it has flat faces.”"],
         tools=[{"k": "shapes3d", "shapes": ["sphere", "cube", "cone", "cuboid"]}],
         point="Choose by property and justify.",
@@ -218,3 +218,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “I chose it because ___.”", tier2="Allow real shapes to test.",
         watch="Choosing the sphere. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.fingers(3), w.night(when="last term"), _E[0], _E[1]])

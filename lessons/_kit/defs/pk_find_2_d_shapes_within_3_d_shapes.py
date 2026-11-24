@@ -44,29 +44,29 @@ L = dict(
         stem="This shape has a ___ face.",
     ),
     ido=[
-        dict(prompt="Which 2-D shapes can you see on the cube?", svg=face("cube", "red", "square", "square"),
+        dict(prompt="Find the 2-D shapes on the cube.", svg=face("cube", "red", "square", "square"),
              a="“The faces on this shape are squares.”",
              notes="Hold a real cube. SAY: 'Rub the flat part. That is a face.' Press a face into paint and print it: 'What shape is it?' (a square) "
                    "Turn it and print another face: a square again. All say: 'This shape has a square face.'"),
-        dict(prompt="Which 2-D shapes can you see on the cylinder?", svg=face("cylinder", "yellow", "circle", "circle"),
+        dict(prompt="Find the 2-D shapes on the cylinder.", svg=face("cylinder", "yellow", "circle", "circle"),
              a="“The faces on this shape are circles.”",
              notes="Hold a cylinder. Rub the flat end: 'a face'. Print it: a circle. Rub the side: 'This part is curved. It is not a face.' "
                    "All say: 'This shape has a circle face.'"),
     ],
     wedo=[
-        dict(prompt="Which 2-D shapes can you see on the cuboid?", svg=face("cuboid", "orange", "rect", "rectangle"),
+        dict(prompt="Find the 2-D shapes on the cuboid.", svg=face("cuboid", "orange", "rect", "rectangle"),
              a="“The faces on this shape are rectangles.”",
              notes="A child prints with a cuboid (a small box): a rectangle. ASK: 'Is it a square?' (no, it is longer) "
                    "All say: 'This shape has a rectangle face.'"),
-        dict(prompt="Which 2-D shape can you see on the cone?", svg=face("cone", "blue", "circle", "circle"),
+        dict(prompt="Find the 2-D shape on the cone.", svg=face("cone", "blue", "circle", "circle"),
              a="“The face on this shape is a circle.”",
              notes="A child rubs the bottom of a cone: 1 flat face. Print it: a circle. ASK: 'Can we print the pointy part?' (no, it is curved) "
                    "All say: 'This shape has a circle face.'"),
-        dict(prompt="Which 3-D shape could have made this footprint? How do you know?", svg=which("square"),
+        dict(prompt="Find the shape that made this print.", svg=which("square"),
              a="the cube: its faces are squares",
              notes="Show the square footprint. Children look at the 4 shapes. ASK: 'Which shape has a square face?' A child checks by pressing the real cube "
                    "on top of the print. 'It fits: the cube.'"),
-        dict(prompt="Which 3-D shape could have made this footprint? Could another shape?", svg=which("circle"),
+        dict(prompt="Find 2 shapes that make this print.", svg=which("circle"),
              a="the cylinder or the cone: both have a circle face",
              notes="Show the circle footprint. A child chooses the cylinder and checks. ASK: 'Could another shape have made it?' (the cone) "
                    "SAY: 'Both have a circle face.' Children predict, then print to check."),
@@ -74,7 +74,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the shape that made this print.", svg=stack(F(flat("circle", 90, PAINT)), row_fit([solid3("cube", 120, "red"), solid3("cylinder", 120, "yellow")], cw=110, ch=110, gap=60), gap=20),
              a="the cylinder"),
-        dict(stars=1, prompt="What shape is the face of the cube? Circle it.", svg=stack(solid3("cube", 120, "red"), side(flat("circle", 70, PAINT), flat("square", 70, PAINT), flat("triangle", 70, PAINT), gap=26), gap=20),
+        dict(stars=1, prompt="Circle the shape of a cube face.", svg=stack(solid3("cube", 120, "red"), side(flat("circle", 70, PAINT), flat("square", 70, PAINT), flat("triangle", 70, PAINT), gap=26), gap=20),
              a="the square"),
         dict(stars=2, prompt="Match each shape to its print.", svg=match_cols([solid3("cube", 120, "red"), solid3("cylinder", 120, "yellow"), solid3("cuboid", 120, "orange")],
                                                                               [flat("rect", 80, PAINT), flat("square", 80, PAINT), flat("circle", 80, PAINT)], cw=120, ch=96, gap=110),
@@ -83,7 +83,7 @@ L = dict(
              a="a circle"),
     ],
     exit=[
-        dict(wide=True, prompt="What shape is a face on the cube? Which 3-D shape made this circle print?",
+        dict(wide=True, prompt="1. Find the face of the cube. 2. Find the circle print shape.",
              svg=side(solid3("cube", 140, "red"), F(flat("circle", 110, PAINT)), gap=90), work="",
              a="a square; the cylinder or the cone"),
     ],
@@ -94,7 +94,7 @@ L["warm4"] = [
     dict(q=f'Circle the double.{V(side(domino(4, 4, s=70), domino(4, 3, s=70), gap=30))}', a="4 and 4",
          slide="Circle the double.", strand="Number: doubles", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will find the 2-D shapes on the flat faces of 3-D shapes."
+L["student_intro"] = "In this lesson we will find flat faces on 3-D shapes."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 2), keyed to problem types ----------
@@ -213,7 +213,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing a triangle. Response: “Can the pointy side print? Only the flat face.”", reveals="Predicts the 2-D face of a solid. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we name a face and find the shape that made a circle print.",
+    _gd(intro="In this problem we name a face. We find a circle print.",
         steps=["Point to a face on the cube.", "Say: “This shape has a square face.”", "Look at the circle print.", "Say: “The cylinder or the cone.”"],
         tools=[{"k": "shapes3d", "shapes": ["cube", "cylinder", "cone"]}, {"k": "shapes2d", "shapes": ["square", "circle"]}],
         point="Name the 2-D face of a solid; match a footprint to a solid.",
@@ -221,3 +221,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “This shape has a ___ face.”", tier2="Allow real shapes and a print to check.",
         watch="Saying “cube” for the face. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [w.dots(5), _E[0], w.count("apple", 10, [8, 9, 10], when="last month"), _E[1]])

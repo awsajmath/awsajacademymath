@@ -23,8 +23,8 @@ L = dict(
     wrm="WRM Reception · Spring Block 6 · Step 5",
     warm_domains=["Number", "Shape"],
     prereq=[
-        dict(q=f'Red, blue, red, blue ... What comes next? Circle it.{V(stack(train([RED, BLUE, RED, BLUE, RED, BLUE], s=48), side(train([RED], s=56), train([BLUE], s=56), gap=60), gap=18))}',
-             a="red", slide="Red, blue, red, blue ... What comes next?"),
+        dict(q=f'Circle what comes next.{V(stack(train([RED, BLUE, RED, BLUE, RED, BLUE], s=48), side(train([RED], s=56), train([BLUE], s=56), gap=60), gap=18))}',
+             a="red", slide="Red, blue, red, blue ... Circle what comes next."),
         dict(q=f'Circle the part that repeats.{V(objs(["apple", "banana"] * 3, s=56, gap=10))}', a="apple, banana", slide="Circle the part that repeats."),
     ],
     intro=dict(
@@ -34,29 +34,29 @@ L = dict(
         stem="I can see a pattern. The part that repeats is ___.",
     ),
     ido=[
-        dict(prompt="What pattern can you see? Copy the pattern.", svg=acts(["clap", "clap", "stamp"] * 3, s=70, gap=10),
+        dict(prompt="Find the pattern. Show the same pattern.", svg=acts(["clap", "clap", "stamp"] * 3, s=70, gap=10),
              a="clap, clap, stamp. “The part that repeats is clap, clap, stamp.”",
              notes="Do it slowly, pointing to each card: 'clap, clap, stamp; clap, clap, stamp ...' Children copy. "
                    "SAY: 'What part happens again?' Loop the first 3 cards with your hand: 'clap, clap, stamp.'"),
-        dict(prompt="What pattern can you see? Copy the pattern.", svg=acts(["clap", "stamp", "stamp"] * 3, s=70, gap=10),
+        dict(prompt="Find the pattern. Show the same pattern.", svg=acts(["clap", "stamp", "stamp"] * 3, s=70, gap=10),
              a="clap, stamp, stamp. “The part that repeats is clap, stamp, stamp.”",
              notes="ASK: 'Is it the same as before?' (no: 1 clap and 2 stamps) Children copy, saying it aloud. "
                    "SAY: 'Clap, stamp, stamp: that part repeats again and again.'"),
     ],
     wedo=[
-        dict(prompt="What pattern can you see? Which part repeats?", svg=acts(["head", "jump", "stamp"] * 3, s=70, gap=10),
+        dict(prompt="Find the pattern. Find the part that repeats.", svg=acts(["head", "jump", "stamp"] * 3, s=70, gap=10),
              a="head, jump, stamp: every one is different",
              notes="Children do it together: hands on head, jump, stamp. ASK: 'Are any the same?' (no, all different) "
                    "SAY: 'The part that repeats is head, jump, stamp.' A child loops it with a finger on the board."),
-        dict(prompt="What pattern can you see? Which part repeats?", svg=acts(["clap", "clap", "jump", "jump"] * 2, s=70, gap=10),
+        dict(prompt="Find the pattern. Find the part that repeats.", svg=acts(["clap", "clap", "jump", "jump"] * 2, s=70, gap=10),
              a="clap, clap, jump, jump",
              notes="Children copy: 'clap, clap, jump, jump ...' ASK: 'Is the part that repeats clap, jump?' (no: clap, clap, jump, jump) "
                    "Say it slowly and count: 4 in the part that repeats."),
-        dict(prompt="Stomp, dinosaur, dinosaur, stomp! What do you hear?", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
+        dict(prompt="Find the sound pattern: stomp, dinosaur, dinosaur.", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
              a="stamp, clap, clap, stamp: it starts and ends the same",
              notes="Sing: 'Stomp, dinosaur, dinosaur, stomp.' Children stamp for 'stomp' and clap for 'dinosaur'. "
                    "SAY: 'Stamp, clap, clap, stamp: it starts and ends with a stamp. Then it starts again.'"),
-        dict(prompt="Pattern Fish: which part repeats?", svg=objs(["fish", "star", "flower", "duck"] * 2, s=70, gap=10),
+        dict(prompt="Find the part that repeats.", svg=objs(["fish", "star", "flower", "duck"] * 2, s=70, gap=10),
              a="fish, star, flower, duck",
              notes="Read Pattern Fish. Point and say the objects together. ASK: 'When does the fish come again?' "
                    "A child loops fish, star, flower, duck. SAY: 'The part that repeats has 4 things.'"),
@@ -64,26 +64,26 @@ L = dict(
     youdo=[
         dict(stars=1, wide=True, prompt="Circle the part that repeats.", svg=objs(["duck", "duck", "fish"] * 3, s=64, gap=10),
              a="duck, duck, fish (the first 3)"),
-        dict(stars=1, wide=True, prompt="What comes next? Circle it.", svg=stack(objs(["ball", "car", "car"] * 2 + ["ball"], s=64, gap=10, blanks=1), side(F(objs(["ball"], s=64)), F(objs(["car"], s=64)), gap=60), gap=18),
+        dict(stars=1, wide=True, prompt="Circle what comes next.", svg=stack(objs(["ball", "car", "car"] * 2 + ["ball"], s=64, gap=10, blanks=1), side(F(objs(["ball"], s=64)), F(objs(["car"], s=64)), gap=60), gap=18),
              a="car"),
-        dict(stars=2, wide=True, prompt="What comes next? Circle it.", svg=stack(objs(["apple", "banana", "pear"] * 2 + ["apple", "banana"], s=60, gap=10, blanks=1),
+        dict(stars=2, wide=True, prompt="Circle what comes next.", svg=stack(objs(["apple", "banana", "pear"] * 2 + ["apple", "banana"], s=60, gap=10, blanks=1),
                                                                       side(F(objs(["apple"], s=60)), F(objs(["banana"], s=60)), F(objs(["pear"], s=60)), gap=40), gap=18),
              a="pear"),
         dict(stars=3, wide=True, prompt="Find the mistake. Circle it.", svg=objs(["star", "star", "flower", "star", "star", "flower", "star", "flower", "flower"], s=60, gap=10),
              a="the flower in place 8 (it should be a star: star, star, flower)"),
     ],
     exit=[
-        dict(wide=True, prompt="Copy my pattern, then keep it going. Show me the part that repeats.", svg=acts(["clap", "clap", "stamp"] * 2, s=70, gap=10, blanks=3), work="",
+        dict(wide=True, prompt="1. Show the same pattern. 2. Show the part that repeats.", svg=acts(["clap", "clap", "stamp"] * 2, s=70, gap=10, blanks=3), work="",
              a="clap, clap, stamp; the part that repeats is clap, clap, stamp"),
     ],
 )
 L["warm4"] = [
-    dict(q=f'How many dots? Circle it.{V(side(dice(6, s=110), numcards([5, 6, 7], w=58, h=70, fs=44), gap=30))}', a="6",
-         slide="How many dots?", strand="Number", when="last term", calc=False),
+    dict(q=f'Count the dots. Circle the number.{V(side(dice(6, s=110), numcards([5, 6, 7], w=58, h=70, fs=44), gap=30))}', a="6",
+         slide="Count the dots. Circle the number.", strand="Number", when="last term", calc=False),
     dict(q=f'Circle the shape that stacks.{V(row_fit([solid3("sphere", 110, "red"), solid3("cube", 110, "yellow")], cw=100, ch=100, gap=60))}', a="the cube",
          slide="Circle the shape that stacks.", strand="Shape: 3-D", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will find the part of a pattern that repeats."
+L["student_intro"] = "In this lesson we will find the repeat."
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B6 Step 5), keyed to problem types ----------
@@ -215,3 +215,8 @@ for p, g in zip(L["exit"], [
         ell="Frame: “The part that repeats is ___.”", tier2="Allow cards to point at.",
         watch="Repeating only clap, stamp. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
+
+# ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
+from defs import _pk_w4 as w
+_E = L["warm4"]
+w.w4(L, [_E[0], _E[1], w.count("apple", 9, [8, 9, 10], when="last month"), w.position("ball", "under", "table", "on", when="last term")])
