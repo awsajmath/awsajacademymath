@@ -200,3 +200,6 @@ body.guideopen.sheetmode #sheet{right:calc(min(330px,28vw) + 10px)}
 #more .mhead{font:700 12px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#9ab;padding:6px 4px 2px}
 #more button{text-align:left}#more button.mine{background:#2d4a2d;border-color:#4b7a4b}
 #lessonTools{display:none!important}
+/* fit the whole toolbar on a laptop or Chromebook screen (1366 px) without scrolling */
+@media (max-width:1500px){#bar{gap:4px;padding:0 6px}#bar button{min-width:38px;height:40px;padding:0 6px}#bar .sw{width:26px;height:26px;min-width:26px}#bar .sz{min-width:30px;width:30px}#bar .sep{margin:0 2px}#bar .pick button{min-width:34px;padding:0 6px}}
+@media (max-width:1400px){#bar button{font-size:13px}#bar .grp{gap:4px}}
