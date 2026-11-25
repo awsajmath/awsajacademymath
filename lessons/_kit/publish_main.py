@@ -464,7 +464,8 @@ def main(argv):
     handoff/team/publish_cache_<i>of<N>.json, no publishing (run it on other machines; a normal run merges them).
     --dry: check only. --no-push. -j N parallel checks (default 3, held back while under 2.5 GB is free).
     --first N: first push once N lessons pass (default 15) or after --first-min minutes (default 12) with any pass;
-    --every N: push again every N new passes (default 20)."""
+    --every N: push again every N new passes (default 20).
+    --every-min M: also push whatever new passes there are every M minutes."""
     import threading
     from concurrent.futures import wait, FIRST_COMPLETED
     dry, push = '--dry' in argv, '--no-push' not in argv
@@ -525,13 +526,16 @@ def main(argv):
         return ok, failed
 
     commits, published = [], set()
+    every_min, last_push = arg('--every-min', 0.0), [time.time()]
     def maybe_publish(final=False):
         ok, _ = passing()
         new = {c['id'] for c in ok} - published
         if dry or not new: return
         due = final or (not published and (len(new) >= first_n or (time.time() - t0) / 60 >= first_min)) \
-              or (published and len(new) >= every)
+              or (published and len(new) >= every) \
+              or (every_min > 0 and (time.time() - last_push[0]) / 60 >= every_min)
         if not due: return
+        last_push[0] = time.time()
         cm = publish_round(ok, push, new)
         if cm: commits.append(cm)
         if cm or not push: published.update(c['id'] for c in ok)
