@@ -1,0 +1,172 @@
+G1_Add_two_2digit_not_across_10
+  pages - 6 pages, cap for Grade 1 is 5 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
+G1_Calculate_with_money
+  p1 num-size Warm-up 2 digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more)
+  p3 space We Do 3 picture uses 34% of the free height in its cell (23 of 68 mm): scale it up
+G1_Make_patterns_with_2D_and_3D_shapes
+  p1 num-size Warm-up 2 digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more)
+G1_Measure_in_grams
+  p1 calc Check B option A cell: 37% of the cell is not grid paper (over 35%)
+  p1 num-size Check C digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more)
+  p1 num-size Warm-up 3 digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more)
+G1_Odd_and_even_numbers
+  p1 calc Check A option A cell: 37% of the cell is not grid paper (over 35%)
+G1_Sort_3D_shapes
+  p1 num-size Warm-up 3 digits 5.8 mm tall beside 18.0 mm boxes (ratio 0.32, want 0.5 or more)
+  x2 space Extra You Do 8 picture uses 44% of the free height in its cell (30 of 68 mm): scale it up
+  p4 center You Do 1 picture off center: 1.9 mm left, -29.9 mm right
+  p4 overflow You Do 1 part of the problem crosses its cell edge by 26.7 mm
+G1_Subtract_two_2digit_across_10
+  p1 center Check B answer line off center: 20.8 mm left, 1.7 mm right
+  p1 overflow Check B part of the problem crosses its cell edge by 15.8 mm
+G1_The_2_times_table
+  p4 calc You Do 4 option A cell: 41% of the cell is not grid paper (over 35%)
+G2_Add_up_to_four_two_digit_numbers
+  p1 num-size Check A digits 6.0 mm tall beside 17.0 mm boxes (ratio 0.36, want 0.5 or more)
+G2_Draw_polygons
+  p5 center You Do 8 answer line off center: 30.5 mm left, 17.3 mm right
+  p5 overflow You Do 8 problem runs past the side of the page
+  p5 overflow You Do 8 part of the problem crosses its cell edge by 9.7 mm
+G2_Estimate_on_a_number_line_to_1000
+  text You Do 2 slash fraction "300 / 400" (fractions are always stacked)
+  p1 calc Check B option A cell: 42% of the cell is not grid paper (over 35%)
+  p1 calc Check C option A cell: 42% of the cell is not grid paper (over 35%)
+  x1 space Extra You Do 3 picture uses 50% of the free height in its cell (24 of 48 mm): scale it up
+  p5 text Exit 1 slash fraction "900 / 1" (fractions are always stacked)
+G2_Hours_and_minutes_use_start_and_end_times
+  p1 calc Check C option A cell: 36% of the cell is not grid paper (over 35%)
+G2_Make_3D_shapes
+  x2 center Extra You Do 8 answer line off center: 47.9 mm left, 32.8 mm right
+  x2 overflow Extra You Do 8 problem runs past the side of the page
+  x2 overflow Extra You Do 8 part of the problem crosses its cell edge by 11.1 mm
+G2_Solve_longer_by_problems_bar_models
+  x2 center Extra You Do 6 answer line off center: 0.0 mm left, -22.3 mm right
+  x2 overflow Extra You Do 6 part of the problem crosses its cell edge by 19.0 mm
+  x2 overflow Extra You Do 8 problem runs past the side of the page
+  x2 space Extra You Do 6 picture uses 49% of the free height in its cell (38 of 77 mm): scale it up
+G2_Subtract_two_numbers_across_a_10
+  p2 overflow I Do 1 problem runs past the side of the page
+  p2 overflow I Do 1 part of the problem crosses its cell edge by 3.0 mm
+  p3 overflow I Do 2 problem runs past the side of the page
+  p3 overflow I Do 2 part of the problem crosses its cell edge by 3.0 mm
+  p3 text I Do 2 slash fraction "123 / 234" (fractions are always stacked)
+G3_Describe_translation_on_a_grid
+  p1 box-size Warm-up 2 answer box 10.3 mm tall, needs at least 14.4 (0.9 x 16 mm); 1 box(es)
+G3_Hundredths_as_fractions
+  pages - renderer could not keep the sheet within its page cap
+  p1 center Check C answer line off center: 1.1 mm left, 29.6 mm right
+  p1 overflow - content runs past the page body (renderer report)
+  p1 overflow Check A problem ends 17.2 mm below the page body
+  p1 overflow Check C problem ends 14.4 mm below the page body
+  p1 overflow Page 1 block ends 17.2 mm below the page body
+G3_Make_shapes
+  pages - 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
+  p3 center I Do 2 answer line off center: 0.3 mm left, -7.4 mm right
+  p3 overflow I Do 2 problem runs past the side of the page
+  p3 overflow I Do 2 part of the problem crosses its cell edge by 4.1 mm
+G3_Multiply_three_numbers
+  p5 num-size You Do 7 digits 4.3 mm tall beside 16.0 mm boxes (ratio 0.27, want 0.5 or more)
+G3_Perimeter_of_a_rectangle
+  pages - 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
+G3_Round_to_the_nearest_100
+  p3 num-size We Do 1 digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+  p4 num-size We Do 2 digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)
+G3_Tenths_as_fractions
+  p5 space You Do 4 picture uses 43% of the free height in its cell (23 of 53 mm): scale it up
+G4_Convert_between_metric_and_imperial_units
+  p1 calc Check A option A cell: 44% of the cell is not grid paper (over 35%)
+G4_Divide_by_10_100_and_1000
+  p1 overflow Check B part of the problem crosses its cell edge by 3.5 mm
+  p1 split Check B answer line 98 mm wide, its cell has 84 mm: it runs out of the box
+G4_Equivalent_fractions_decimals_and_percentages
+  p1 num-size Warm-up 2 digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more)
+G4_Find_the_whole
+  p3 num-size I Do 2 digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more) (x2)
+  p4 num-size We Do 2 digits 5.8 mm tall beside 15.6 mm boxes (ratio 0.37, want 0.5 or more)
+G4_Kilograms_and_kilometres
+  p1 calc Check A option A cell: 38% of the cell is not grid paper (over 35%)
+  p1 num-size Check C digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more)
+  p1 num-size Warm-up 2 digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more)
+G4_Measure_angles_up_to_180
+  p5 space You Do 7 picture uses 43% of the free height in its cell (34 of 80 mm): scale it up
+G4_Multiplicative_comparison_word_problems
+  p2 num-size I Do 2 digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more)
+  p3 num-size We Do 2 digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more)
+  p4 num-size We Do 3 digits 4.0 mm tall beside 15.6 mm boxes (ratio 0.26, want 0.5 or more)
+G4_Multiply_divide_multiples_of_10_basic_facts
+  x1 num-size Extra You Do 8 digits 5.1 mm tall beside 15.6 mm boxes (ratio 0.33, want 0.5 or more)
+G4_Round_to_check_answers
+  p4 center We Do 2 answer line off center: 33.4 mm left, 22.4 mm right
+  p4 overflow We Do 2 part of the problem crosses its cell edge by 6.6 mm
+  p4 overflow We Do 3 problem runs past the side of the page
+G4_Subtract_decimals_with_different_numbers_of_decimal_places
+  x1 center Extra You Do 6 answer line off center: 1.1 mm left, -15.9 mm right
+  x1 overflow Extra You Do 6 part of the problem crosses its cell edge by 12.7 mm
+G4_Subtract_two_mixed_numbers
+  p1 calc Check B option A cell: 40% of the cell is not grid paper (over 35%)
+G4_Thousandths_on_a_place_value_chart
+  p1 overflow Check B part of the problem crosses its cell edge by 5.1 mm
+  p1 split Check B answer line 71 mm wide, its cell has 54 mm: it runs out of the box
+G4_Use_known_facts_to_add_and_subtract_decimals_within_1
+  p5 calc You Do 4 option A cell: 39% of the cell is not grid paper (over 35%)
+G5_Add_and_subtract_decimals
+  p3 center We Do 2 answer line off center: 30.3 mm left, 20.4 mm right
+  p3 overflow We Do 2 problem runs past the side of the page
+  p3 overflow We Do 2 part of the problem crosses its cell edge by 5.6 mm
+G5_Angles_in_a_triangle
+  x1 center Extra You Do 3 answer line off center: 0.0 mm left, -28.3 mm right
+  x1 overflow Extra You Do 3 part of the problem crosses its cell edge by 25.0 mm
+  p2 overflow I Do 2 part of the problem crosses its cell edge by 2.1 mm
+  p2 split I Do 2 answer line 84 mm wide, its cell has 74 mm: it runs out of the box
+  p3 overflow I Do 3 part of the problem crosses its cell edge by 2.2 mm
+  p3 overflow We Do 1 part of the problem crosses its cell edge by 2.1 mm
+  p3 overflow We Do 2 part of the problem crosses its cell edge by 2.0 mm
+  p3 split I Do 3 answer line 85 mm wide, its cell has 74 mm: it runs out of the box
+  p3 split We Do 1 answer line 84 mm wide, its cell has 74 mm: it runs out of the box
+  p3 split We Do 2 answer line 84 mm wide, its cell has 74 mm: it runs out of the box
+  p4 overflow You Do 2 problem runs past the side of the page
+  p4 overflow You Do 4 part of the problem crosses its cell edge by 2.3 mm
+  p4 split You Do 4 answer line 85 mm wide, its cell has 74 mm: it runs out of the box
+G5_Calculate_with_metric_measures
+  x2 overflow Extra You Do 3 part of the problem crosses its cell edge by 9.7 mm
+  x2 split Extra You Do 3 answer line 101 mm wide, its cell has 74 mm: it runs out of the box
+G5_Find_pairs_of_values
+  p5 center You Do 7 picture off center: 1.9 mm left, -1.2 mm right
+G5_Introduction_to_the_ratio_symbol
+  p2 space I Do 1 picture uses 42% of the free height in its cell (32 of 78 mm): scale it up
+G5_Mental_calculations_and_estimation
+  p3 center We Do 3 answer line off center: 1.5 mm left, -8.2 mm right
+  p3 overflow We Do 3 part of the problem crosses its cell edge by 4.9 mm
+G5_Multiply_decimals_by_decimals
+  p1 num-size Check B digits 4.1 mm tall beside 15.6 mm boxes (ratio 0.26, want 0.5 or more)
+  p1 overflow Check B part of the problem crosses its cell edge by 8.6 mm
+  p1 split Check B answer line 77 mm wide, its cell has 55 mm: it runs out of the box
+  p5 calc You Do 3 option A cell: 35% of the cell is not grid paper (over 35%)
+K_Compare_numbers_to_20
+  x2 space Extra You Do 8 picture uses 44% of the free height in its cell (30 of 68 mm): scale it up
+K_Count_objects
+  p4 exit Exit ticket exit ticket starts 147 mm from the top, not in the bottom half (from 148.5 mm)
+K_Fact_families_the_eight_facts
+  pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
+  x1 box-shape Extra You Do 5 answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more)
+  p2 box-shape I Do 1 answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more)
+  p3 box-shape I Do 2 answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more)
+  p5 box-shape Exit 1 answer box 31 x 21 mm is only 1.47 x as wide as tall (want 1.5 or more)
+K_Recognise_and_name_2D_shapes
+  pages - 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
+  p1 center Check A picture off center: 1.9 mm left, -25.3 mm right
+  p1 overflow Check A part of the problem crosses its cell edge by 22.0 mm
+K_Sort_objects
+  p1 num-size Warm-up 4 digits 7.7 mm tall beside 20.0 mm boxes (ratio 0.39, want 0.5 or more)
+K_Subtraction_finding_the_difference
+  p1 center Check A answer line off center: 5.6 mm left, -1.3 mm right
+  p1 num-size Check C digits 5.9 mm tall beside 20.0 mm boxes (ratio 0.29, want 0.5 or more)
+  p1 overflow Check A part of the problem crosses its cell edge by 2.2 mm
+PK_Play_with_and_build_doubles
+  pages - 3 pages, cap for PK4 is 2 (move the rest to Extra Practice)
+  pages - renderer could not keep the sheet within its page cap
