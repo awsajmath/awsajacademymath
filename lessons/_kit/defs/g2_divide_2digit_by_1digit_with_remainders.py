@@ -5,7 +5,7 @@ over and cannot make another group is the remainder ("9 ÷ 4 = 2 remainder 1", w
 less than the divisor. Models: equal groups in loops with the remainder outside, jumps on a number line, a Tens | Ones
 chart with the left-over ones beside it. No short division. Test formats: multiple choice, "circle all that apply",
 True / False with "Explain", a missing number. Year build yb66."""
-from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, cq, groups, nline, share, pick)
+from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, cq, groups, nline, share, pick, W)
 
 EG = lambda g, e, r: {"k": "equalgroups", "groups": g, "each": e, "total": g * e + r, "remainder": r}
 NL = lambda to, step, n: {"k": "numberline", "from": 0, "to": to, "step": 1, "labels": "all",
@@ -46,7 +46,7 @@ L = dict(
              notes="2 full groups of 4 is 8. 1 is left over. 1 cannot make a group of 4, so it is the remainder."),
         dict(prompt="Count on in 3s. Find 25 ÷ 3.", svg=nline(0, 25, 1, 5, jumps=(0, 3, 8)), work=fr("25 ÷ 3 = {B} r {B}"), a="8 r 1",
              notes="8 jumps of 3 land on 24. 1 more to 25. Another jump of 3 is too far, so the remainder is 1."),
-        dict(prompt="Share 47 into 4 rows. Some ones are left.", svg=share(4, 1, 1, pile=(0, 3), r=26, cw=210), work=fr("47 ÷ 4 = {B} r {B}"), a="11 r 3",
+        dict(prompt="Share 47 into 4 rows. Some ones are left.", svg=W(share(4, 1, 1, pile=(0, 3), r=26, cw=210)), work=fr("47 ÷ 4 = {B} r {B}"), a="11 r 3",
              notes="4 tens: 1 ten in each row. 7 ones: 1 in each row, 3 left. 3 is less than 4, so the remainder is 3. Each row is 11."),
     ],
     wedo=[

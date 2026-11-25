@@ -14,10 +14,10 @@ from defs._k_w09 import trk
 
 BUN = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
 PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
-TO = lambda t, o, s=20: nc(tens_ones(t, o, s=s))
+TO = lambda t, o, s=28: nc(tens_ones(t, o, s=s))
 
 
-def tpw(t, o, whole, parts, s=18, r=46):
+def tpw(t, o, whole, parts, s=24, r=50):
     """tens and ones on top, the part-whole model below."""
     return svg.stack(TO(t, o, s), PW(whole, parts, r=r), gap=16)
 

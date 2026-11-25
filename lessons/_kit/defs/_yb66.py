@@ -291,7 +291,7 @@ def longmult(a, b, show=("a", "b", "p1", "p2", "t"), blanks=(), cw=46, rh=56, fs
 
 
 # ---------------------------------------------------------------- algebra: cubes and counters
-def xcubes(k, ones=0, letter="x", s=56, r=20, gap=14, total=None, fs=34):
+def xcubes(k, ones=0, letter="x", s=80, r=28, gap=16, total=None, fs=46):
     """k cubes (each cube is worth `letter`, written on it) and `ones` counters (each worth 1). total: a text on the
     right: "= 11"."""
     b = ""
@@ -315,7 +315,7 @@ def xcubes(k, ones=0, letter="x", s=56, r=20, gap=14, total=None, fs=34):
     return nc(svg._svg(round(x + 4), round(Hd), b))
 
 
-def ebar(parts, whole, unit=None, h=64, fs=34, w=560, fills=("#cfe6fa", "#ffe3a3", "#cdeccb")):
+def ebar(parts, whole, unit=None, h=92, fs=46, w=480, fills=("#cfe6fa", "#ffe3a3", "#cdeccb")):
     """an equation bar model: the whole (a number or a box) as a bar on top, the parts below. parts: list of
     (label, length); a letter part is blue, a number part is yellow."""
     tot = sum(L_ for _, L_ in parts)
@@ -351,3 +351,31 @@ def jugw(value, maxv=1000, n=10, labels=None, fs=30, h=280, w=140, pad=40, name=
 def cq(prompt, expr, a, **kw):
     """a bare calculation problem (option A grid cell): the expression in large type, the answer written on the grid."""
     return dict(prompt=prompt, work=f'<p class="big">{expr}</p>', calc=True, a=a, **kw)
+
+
+def htherm(lo, hi, step, label_every=None, value=None, w=600, fs=34, name=None):
+    """a horizontal thermometer in °C (fits a wide cell): the bulb on the left, numbers under the marks (true minus
+    sign), 0 drawn thick, red liquid up to value."""
+    label_every = label_every or step
+    bx, tube_y, th = 40, 46, 30
+    x0, x1 = bx + 46, w - 30
+    unit = (x1 - x0) / (hi - lo)
+    X = lambda v: x0 + (v - lo) * unit
+    b = (f'<rect x="{bx}" y="{tube_y - th / 2}" width="{x1 - bx + 18}" height="{th}" rx="15" fill="white" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+         f'<circle cx="{bx}" cy="{tube_y}" r="30" fill="{RED if value is not None else "white"}" stroke="{INK}" stroke-width="3" data-cell="0"/>')
+    if value is not None:
+        b += f'<rect x="{bx}" y="{tube_y - th / 2 + 7}" width="{X(value) - bx:.1f}" height="{th - 14}" fill="{RED}" data-cell="0"/>'
+        b += f'<circle cx="{bx}" cy="{tube_y}" r="22" fill="{RED}" data-cell="0"/>'
+    n = int(round((hi - lo) / step))
+    for i in range(n + 1):
+        v = round(lo + i * step, 6)
+        x = X(v)
+        major = abs(((v - lo) / label_every) - round((v - lo) / label_every)) < 1e-6
+        L_ = 26 if major else 16
+        sw = 5 if v == 0 else (3 if major else 2)
+        b += f'<line x1="{x:.1f}" y1="{tube_y + th / 2}" x2="{x:.1f}" y2="{tube_y + th / 2 + L_}" stroke="{INK}" stroke-width="{sw}"/>'
+        if major:
+            b += T(x, tube_y + th / 2 + L_ + fs + 2, num(v), fs)
+    b += T(w - 6, tube_y - th / 2 - 8, "°C", fs * 0.8, fill="#555", anchor="end")
+    Hd = tube_y + th / 2 + 30 + fs + 12
+    return svgw(w, Hd, b)

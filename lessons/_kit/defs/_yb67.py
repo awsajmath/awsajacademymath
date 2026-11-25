@@ -24,6 +24,49 @@ def _bx(x, y, w, h):
     return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="5" fill="white" stroke="#555" stroke-width="2.4"/>'
 
 
+def flat(s):
+    """turn every nested <svg x y width height viewBox> inside s into a <g transform> (the sheet sizes each <svg> it
+    finds as its own picture, so a picture must be ONE svg)."""
+    import re
+    out, stack, pos, depth = [], [], 0, 0
+    for m in re.finditer(r'<svg\b[^>]*>|</svg>', s):
+        out.append(s[pos:m.start()])
+        pos = m.end()
+        tag = m.group(0)
+        if tag == '</svg>':
+            depth -= 1
+            out.append(stack.pop())
+            continue
+        depth += 1
+        if depth == 1:
+            out.append(tag); stack.append('</svg>'); continue
+        a = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+        x, y = float(a.get('x', 0)), float(a.get('y', 0))
+        vb = [float(v) for v in a.get('viewBox', '0 0 1 1').split()]
+        w, h = float(a.get('width', vb[2])), float(a.get('height', vb[3]))
+        out.append(f'<g transform="translate({x:.1f},{y:.1f}) scale({w / vb[2]:.4f},{h / vb[3]:.4f}) translate({-vb[0]:g},{-vb[1]:g})">')
+        stack.append('</g>')
+    out.append(s[pos:])
+    return ''.join(out)
+
+
+def _g(s, x, y, k=1.0):
+    """an svg's content as a <g> moved to (x, y) and scaled by k (no nested <svg>: the sheet sizes only the outer one)."""
+    inner = s[s.index('>') + 1:s.rindex('</svg>')]
+    return f'<g transform="translate({x:.1f},{y:.1f}) scale({k:g})">{inner}</g>'
+
+
+def hrow(pics, gap=50):
+    """pictures side by side at their own size, bottoms lined up, as one flat svg."""
+    H = max(_wh(p)[1] for p in pics)
+    x, b = 0, ""
+    for p in pics:
+        w_, h_ = _wh(p)
+        b += _g(p, x, H - h_)
+        x += w_ + gap
+    return flat(nc(svg._svg(round(x - gap), round(H), b)))
+
+
 # ---------------------------------------------------------------- mass
 def oscale(item, value, maxv=100, major=10, minor=5, unit="g", r=120, label_every=None, s=110, name=None, fs=26):
     """a dial kitchen scale with an object standing on its pan; red pointer at value (None = no pointer).
@@ -31,13 +74,12 @@ def oscale(item, value, maxv=100, major=10, minor=5, unit="g", r=120, label_ever
     d = dial2(value, maxv=maxv, major=major, minor=minor, unit=unit, r=r, label_every=label_every)
     w_, h_ = _wh(d)
     top = s * 0.95
-    inner, _ = place(d, 0, top)
-    b = inner + thing(item, w_ / 2, top + 6, s)
+    b = _g(d, 0, top) + thing(item, w_ / 2, top + 6, s)
     Hd = top + h_
     if name:
         b += T(w_ / 2, Hd + fs + 4, name, fs + 4, fill=BLU)
         Hd += fs + 16
-    return nc(svg._svg(round(w_), round(Hd), b))
+    return flat(nc(svg._svg(round(w_), round(Hd), b)))
 
 
 def sack(label, x, y, w=120, h=140, col="#f3e2c0", fs=30):
@@ -104,7 +146,7 @@ def mbar(whole, parts, w=560, h=70, fs=32, unit="", fills=("#fde2c8", "#cfe6fa",
 
 
 # ---------------------------------------------------------------- algebra
-def _pan_items(items, cx, base, s=48, r=17):
+def _pan_items(items, cx, base, s=56, r=20):
     """letter cubes ("x") and counters (an int n) side by side on a pan whose top is y = base."""
     toks = []
     for it in items:
@@ -122,7 +164,7 @@ def _pan_items(items, cx, base, s=48, r=17):
     b = ""
     for t in cubes:
         b += (f'<rect x="{x:.1f}" y="{base - s - 2:.1f}" width="{s}" height="{s}" rx="4" fill="#4f8fcc" stroke="{INK}" stroke-width="2" data-cell="0"/>'
-              + T(x + s / 2, base - s / 2 + 9, t, 30, fill="white"))
+              + T(x + s / 2, base - s / 2 + 12, t, 34, fill="white"))
         x += s + 8
     if cubes and ones:
         x += 12
@@ -132,7 +174,7 @@ def _pan_items(items, cx, base, s=48, r=17):
     return b, max(s, ((ones + per - 1) // per) * (2 * r + 3))
 
 
-def abal(left, right, W_=620, s=48, fs=30, caps=None):
+def abal(left, right, W_=560, s=56, fs=34, caps=None):
     """a level algebra balance: left / right = lists of letter cubes ("x") and counters (int = that many counters).
     Both pans are level: both sides are worth the same. caps: (left text, right text) under the pans."""
     off = W_ / 4

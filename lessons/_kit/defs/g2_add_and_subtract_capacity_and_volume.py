@@ -5,7 +5,7 @@ milliliters, then put them back together ("5 L 900 mL"). To take milliliters fro
 Totals do not cross 1 liter in the milliliters. Models: measuring jugs (pour A into B), a part-whole model (liters part,
 milliliters part), a bar model for "how much is left". No column method. Test formats: multiple choice, "circle all
 that apply", True / False with "Explain", multi-step word problems with a working grid. Year build yb66."""
-from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, jugw, side, pw, bar)
+from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, jugw, side, pw, bar, W)
 
 JUG = lambda v: {"k": "jug", "value": v, "max": 1000, "step": 100, "unit": "ml"}
 CONV = {"k": "convert", "pair": "l-ml", "rows": [1, 2, 3, 4]}
@@ -28,7 +28,7 @@ L = dict(
     ccss="3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 11",
     prereq=[
-        dict(q=wq("Read the jug.", jugw(400, h=200, w=110, fs=26)) + fr("{B} mL"), a="400 mL", slide="Read the jug. How many milliliters?"),
+        dict(q=wq("Read the jug.", W(jugw(400, h=200, w=110, fs=26))) + fr("{B} mL"), a="400 mL", slide="Read the jug. How many milliliters?"),
         dict(q=wq("Complete.") + fr("1 L = {B} mL"), a="1,000", slide="1 liter is how many milliliters?"),
         calc("300 + 600 =", "900", "Add", "check"),
     ],
@@ -41,7 +41,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Jug A has 300 mL. Jug B has 600 mL. Pour A into B. Find the total.",
-             svg=side(jugw(300, name="A"), jugw(600, name="B")), work=fr("300 mL + 600 mL = {B} mL"), a="900 mL",
+             svg=W(side(jugw(300, name="A"), jugw(600, name="B"))), work=fr("300 mL + 600 mL = {B} mL"), a="900 mL",
              notes="Both amounts are in mL, so we add: 3 hundreds + 6 hundreds = 9 hundreds. 900 mL."),
         dict(prompt="Add 3 L 500 mL and 2 L 400 mL. Add the liters. Add the milliliters.", work=frs("3 L + 2 L = {B} L", "500 mL + 400 mL = {B} mL"),
              a="5 L 900 mL", notes="Liters with liters: 5 L. Milliliters with milliliters: 900 mL. Together: 5 L 900 mL."),
@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Jug A has 450 mL. Jug B has 250 mL. Pour A into B. Find the total.",
-             svg=side(jugw(450, n=20, labels=[10, 20], name="A"), jugw(250, n=20, labels=[10, 20], name="B")), work=fr("{B} mL"), a="700 mL"),
+             svg=W(side(jugw(450, n=20, labels=[10, 20], name="A"), jugw(250, n=20, labels=[10, 20], name="B"))), work=fr("{B} mL"), a="700 mL"),
         dict(prompt="Add 2 L 300 mL and 4 L 200 mL. Add the liters. Add the milliliters.", work=frs("2 L + 4 L = {B} L", "300 mL + 200 mL = {B} mL"),
              a="6 L 500 mL"),
         dict(prompt="Tiny says: “300 mL + 2 L = 302 mL.” Circle True or False. Explain.", work=TF + fr("{B} L {B} mL"),
@@ -58,8 +58,7 @@ L = dict(
         dict(prompt="Find 1 L − 400 mL.", work=fr("1,000 mL − 400 mL = {B} mL"), a="600 mL"),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Jug A has 200 mL. Jug B has 500 mL. Find the total.", svg=side(jugw(200, name="A"), jugw(500, name="B")),
-             work=fr("{B} mL"), a="700 mL"),
+        dict(stars=1, prompt="Add.", work=big("200 mL + 500 mL = {B} mL"), a="700 mL"),
         dict(stars=1, prompt="Subtract.", work=big("450 mL − 150 mL = {B} mL"), a="300 mL"),
         dict(stars=1, prompt="Add 1 L 200 mL and 3 L 500 mL. Add the liters. Add the milliliters.", work=frs("1 L + 3 L = {B} L", "200 mL + 500 mL = {B} mL"),
              a="4 L 700 mL"),
@@ -69,8 +68,8 @@ L = dict(
         dict(stars=2, prompt="A tank has 5 L 800 mL of water. Huda uses 2 L 300 mL. How much water is left?",
              work=fr("{B} L {B} mL"), a="3 L 500 mL", multistep=True),
         dict(stars=3, prompt="Jug M has 700 mL. Jug N has 300 mL. How much more is in jug M?",
-             svg=side(jugw(700, name="M"), jugw(300, name="N")), work=fr("{B} mL more"), a="400 mL"),
-        dict(stars=3, prompt="Circle all the pairs that make 1 L.", work=mc(["600 mL and 400 mL", "500 mL and 400 mL", "750 mL and 250 mL", "300 mL and 800 mL"]),
+             svg=W(side(jugw(700, name="M"), jugw(300, name="N"))), work=fr("{B} mL more"), a="400 mL"),
+        dict(stars=3, wide=True, prompt="Circle all the pairs that make 1 L.", work=mc(["600 mL and 400 mL", "500 mL and 400 mL", "750 mL and 250 mL", "300 mL and 800 mL"]),
              a="a) 600 mL and 400 mL and c) 750 mL and 250 mL"),
     ],
     exit=[
@@ -148,8 +147,8 @@ attach(L, {
           tools=[BARP(1000, [400, "?"])]),
     ],
     "youdo": [
-        N("In this problem we pour 2 jugs together.", "200 mL + 500 mL = 700 mL.", ["Read A.", "Read B.", "Add."], "Frame: “The total is ___ mL.”",
-          "Count the marks in 100s.", "Writing 7. Response: “Each mark is 100 mL.”", tell="“Read each jug first.”", tools=[JUG(700)]),
+        N("In this problem we add milliliters.", "Both are in mL: 2 hundreds + 5 hundreds = 7 hundreds. 700 mL.", ["2 + 5 = 7.", "700 mL."], "Frame: “The total is ___ mL.”",
+          "Pour 200 mL and 500 mL into 1 jug.", "Writing 7. Response: “7 hundreds.”", tell="“Same units: just add.”", tools=[JUG(700)]),
         N("In this problem we subtract milliliters.", "450 − 150 = 300 mL.", ["Subtract the hundreds: 400 − 100.", "Subtract the tens: 50 − 50.", "300 mL."],
           "Frame: “450 mL subtract 150 mL is ___ mL.”", "Number line in 50s.", "Writing 600 (added). Response: “Look at the sign.”",
           tell="“Look at the sign: − means subtract.”"),

@@ -6,7 +6,9 @@ bare numbers; draw a picture to show a sentence. Pictures are our own: two cube 
 Test formats practised: circle 1 answer, circle all that apply, True / False. K rules: at most 2 frame lines a problem,
 4-page sheet. Year build yb65."""
 from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, nc, W, choices
-from defs._yb18 import towers, towers_sym, frames2, cards, wshapes, group
+from defs._yb18 import towers, towers_sym as _tsym, frames2, cards, wshapes, group
+
+towers_sym = lambda a, b, sym=None: _tsym(a, b, sym=sym, s=42, fs=56)
 from defs._k_w09 import trk, tfn
 import svg
 
@@ -69,7 +71,7 @@ L = dict(
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=SIGN("five", 5) + SIGN(8, 2), a="five = 5 · 8 &gt; 2"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=SIGN(0, 3) + SIGN(9, 10), a="0 &lt; 3 · 9 &lt; 10"),
         dict(stars=2, prompt="Tiny says: “7 &gt; 4.” Circle True or False.", svg=towers_sym(7, 4), work=TF, a="True. 7 is greater than 4."),
-        dict(stars=3, prompt="Circle all the numbers that make it true.", work=big("6 &lt; {S}") + choices([3, 7, 9, 6]), a="7 and 9"),
+        dict(stars=3, prompt="Circle all the numbers that make it true.", work=big("6 &lt; {B}") + choices([3, 7, 9, 6]), a="7 and 9"),
         dict(stars=3, prompt="Draw a picture to show 2 is equal to 2.", svg=two_draw(), work=SIGN(2, 2), a="2 = 2"),
     ],
     exit=[

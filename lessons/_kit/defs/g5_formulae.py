@@ -28,7 +28,7 @@ L = dict(
     wrm="WRM Year 6 · Spring Block 2 · Step 5",
     prereq=[
         dict(q=wq("a = 10 and b = 4. Find the value.") + fr("3a + b = {B}"), a="34", slide="a = 10 and b = 4. Find 3a + b."),
-        dict(q=wq("Find the rule.", stable(["squares", "circles"], [["1", "2"], ["2", "4"], ["3", "6"]])) + fr("The rule is × {B}"), a="2",
+        dict(q=wq("Find the rule.", stable(["squares", "circles"], [["1", "2"], ["2", "4"], ["3", "6"]])) + fr("Rule: × {B}"), a="× 2",
              slide="1 square, 2 circles. 2 squares, 4 circles. What is the rule?"),
         dict(q=wq("A rectangle is 6 cm long and 4 cm wide. Find the area.") + fr("{B} cm²"), a="24 cm²",
              slide="A rectangle is 6 cm by 4 cm. Find the area."),

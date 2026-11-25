@@ -121,10 +121,10 @@ GR = {"k": "grid", "cols": 6, "rows": 10}
 attach(L, {
     "prereq": [
         N("In this problem we count the shaded blocks.", "Each block is 1, so 6 blocks is 6.", ["Touch each block.", "Count: 6."], "Frame: “There are 6 blocks.”",
-          "Build the column with 6 cubes.", "Writing 7 (counting a line). Response: “Count the blocks.”", tools=[{"k": "barchart", "cats": ["A"], "vals": [6], "step": 2, "max": 8}, CT(6)],
+          "Build the column with 6 cubes.", "Writing 7 (counting a line). Response: “Count the blocks.”", tools=[{"k": "barchart", "cats": ["A"], "vals": [6], "step": 1, "max": 8}, CT(6)],
           stuck="Gate: if 1 block is 1 is not secure, run the TA pre-teach first."),
         N("In this problem we find the tallest tower.", "The tallest has the most blocks: B, 7.", ["Look at the tops.", "B is highest.", "Circle B."],
-          "Frame: “B is the tallest.”", "Build 3 cube towers.", "Circling A (first). Response: “Which top is highest?”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 2, "max": 8}, CT(7)]),
+          "Frame: “B is the tallest.”", "Build 3 cube towers.", "Circling A (first). Response: “Which top is highest?”", tools=[{"k": "barchart", "cats": ["A", "B", "C"], "vals": [4, 7, 2], "step": 1, "max": 8}, CT(7)]),
         N("In this problem we subtract 7 from 9.", "9 − 7: count on from 7 to 9: 2.", ["Start at 7.", "Count on: 8, 9.", "2 jumps: 2."],
           "Frame: “9 take away 7 is 2.”", "Cube towers 9 and 7; count the extra.", "Writing 16. Response: “It is minus.”", tools=[CMP(9, 7, "9", "7")]),
     ],

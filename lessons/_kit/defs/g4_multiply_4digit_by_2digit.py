@@ -41,13 +41,13 @@ L = dict(
     ido=[
         dict(prompt="Watch: 2,342 × 21. Multiply by 1, then by 20. Then add.", svg=longmult(2342, 21, cw=58, rh=62, fs=42), a="2,342 + 46,840 = 49,182",
              notes="2,342 × 1 = 2,342. Write 0, then 2,342 × 2 tens = 46,840. Add: 49,182."),
-        cq("Multiply by 2, then by 30. Then add.", "2,313 × 32 =", "4,626 + 69,390 = 74,016",
+        cq("", "2,313 × 32 =", "4,626 + 69,390 = 74,016",
              notes="Estimate: 2,000 × 30 = 60,000. 2,313 × 2 = 4,626. 0, then 2,313 × 3 tens = 69,390. Add: 74,016. Close to 60,000? Yes."),
         cq("Estimate first: 6,000 × 30 = 180,000.", "6,324 × 33 =", "18,972 + 189,720 = 208,692",
              notes="6,324 × 3 = 18,972 (exchange the 12 ones). 0, then 6,324 × 3 tens = 189,720. Add: 208,692."),
     ],
     wedo=[
-        cq("", "1,234 × 21 =", "1,234 + 24,680 = 25,914"),
+        cq("", "3,142 × 21 =", "3,142 + 62,840 = 65,982"),
         dict(prompt="Tiny works out 2,541 × 42. Tiny's tens line is 2,541 × 4 = 10,164. Circle True or False. Explain.",
              work=TF + fr("2,541 × 40 = {B}"), a="False. The 4 is 4 tens: 2,541 × 40 = 101,640 (0 placeholder)."),
         dict(prompt="Estimate 4,958 × 26. Which is the closest? Circle it.", work=mc(["10,000", "150,000", "1,000,000"]),
@@ -55,7 +55,7 @@ L = dict(
         cq("", "4,958 × 26 =", "128,908 (29,748 + 99,160)"),
     ],
     youdo=[
-        cq("2,132 × 3 = 6,396. Now × 10, then add.", "2,132 × 13 =", "6,396 + 21,320 = 27,716", stars=1),
+        cq("", "2,132 × 13 =", "6,396 + 21,320 = 27,716", stars=1),
         cq("", "3,204 × 12 =", "6,408 + 32,040 = 38,448", stars=1),
         dict(stars=1, prompt="Complete. Remember the 0 placeholder.", work=big("1,423 × 20 = {B}"), a="28,460"),
         cq("", "3,516 × 24 =", "84,384 (14,064 + 70,320)", stars=2),
@@ -135,8 +135,8 @@ attach(L, {
           "Write each exchange small under the line.", "Forgetting the exchanged 1. Response: “Where did the 1 go? Add it.”", tools=[COL(6324, 33)]),
     ],
     "wedo": [
-        N("In this problem we multiply 1,234 by 21.", "× 1 = 1,234. 0, × 2 tens = 24,680. Add: 25,914.", ["Line 1: 1,234.", "Line 2: 24,680.", "Add: 25,914."],
-          "Frame: “The partial products are ___ and ___.”", "Column method tool, steps.", "Line 2 as 2,468. Response: “Write the 0 first.”", tools=[COL(1234, 21)]),
+        N("In this problem we multiply 3,142 by 21.", "× 1 = 3,142. 0, × 2 tens = 62,840. Add: 65,982.", ["Line 1: 3,142.", "Line 2: 62,840.", "Add: 65,982."],
+          "Frame: “The partial products are ___ and ___.”", "Column method tool, steps.", "Line 2 as 6,284. Response: “Write the 0 first.”", tools=[COL(3142, 21)]),
         N("In this problem we test Tiny's tens line.", "The 4 in 42 is 4 tens, so the line is 2,541 × 40 = 101,640. Tiny multiplied by 4.",
           ["The 4 is worth 40.", "2,541 × 4 = 10,164, × 10 = 101,640.", "Circle False."], "Frame: “Tiny is wrong because the 4 is ___.”",
           "Place value chart for × 10.", "Circling True. Response: “What is the 4 in 42 worth?”", tools=[COL(2541, 42)]),

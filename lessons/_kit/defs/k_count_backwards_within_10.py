@@ -12,7 +12,7 @@ from defs._k_w09 import trk, tfn
 
 TRK = lambda vals, cell=70, **k: trk(vals, cell=cell, h=66, fs=34, **k)
 NT = lambda a, b, **k: dict({"k": "numbertrack", "from": a, "to": b}, **k)
-TOW = lambda *ns: nc(towers(*ns, s=30, gap=30))
+TOW = lambda *ns: nc(towers(*ns, s=42, gap=34))
 
 WARM4 = [
     Wm(wq("Count the counters.", nc(tfn(8, cell=52)), "{B}"), "8", "Count the counters.", "Counting", "fluency"),

@@ -32,7 +32,7 @@ L = dict(
         dict(q=wq("1 cube is x. 1 counter is 1. Write the expression.", xcubes(2, 3)) + fr("{B}"), a="2x + 3",
              slide="1 cube is x. 1 counter is 1. 2 cubes and 3 counters: write the expression."),
         dict(q=wq("Complete.") + fr("x + x + x = {B}x"), a="3", slide="x + x + x = ___ x"),
-        calc("3 × 7 + 2 =", "23", "Order of operations", "check"),
+        dict(q=wq("Multiply first. Then add.") + fr("3 × 7 + 2 = {B}"), a="23", slide="3 × 7 + 2 = ___"),
     ],
     intro=dict(
         vocab=[("expression", "letters and numbers with no = sign: 2x + 3"), ("equation", "2 things that are equal: 2x + 3 = 11"),
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=3, prompt="Write 2 different equations for the bar model.", svg=ebar([("x", 1), ("x", 1), ("6", 1)], "30"),
              work=frs("{B}", "{B}"), a="2x + 6 = 30 and 30 − 6 = 2x (or 30 = x + x + 6)"),
         dict(stars=3, prompt="“Multiply n by 2, then add 3. The answer is 17.” Tiny writes 3 + 2n = 17. Circle True or False. Explain.",
-             work=TF + fr("2n + 3 = 17 is the same as {B}."), a="True. 2n + 3 and 3 + 2n are equal: adding works in any order."),
+             work=TF + fr("2n + 3 = {B} + 2n"), a="True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order."),
     ],
     exit=[
         dict(wide=True, prompt="Write the equation for the bar model.", svg=ebar([("a", 1), ("a", 1), ("a", 1)], "21"), work=fr("{B} = 21"), a="3a = 21"),

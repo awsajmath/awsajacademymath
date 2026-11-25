@@ -15,8 +15,16 @@ O3 = "{B}, {B}, {B}"
 O4 = "{B}, {B}, {B}, {B}"
 
 
-def chart(*nums):
-    return pvc([(n // 100, n // 10 % 10, n % 10) for n in nums], sign="", labels=[str(n) for n in nums])
+def chart(*nums, pad=56):
+    """a H T O chart of place value counters, one row per number, the number written at the left of its row
+    (the picture is widened on the left so the numbers are not cut off)."""
+    import re
+    s = pvc([(n // 100, n // 10 % 10, n % 10) for n in nums], sign="", labels=[str(n) for n in nums])
+    m = re.search(r'viewBox="([-0-9.]+) ([-0-9.]+) ([0-9.]+) ([0-9.]+)"', s)
+    x, y, w, h = (float(v) for v in m.groups())
+    s = s.replace(m.group(0), f'viewBox="{x - pad:g} {y:g} {w + pad:g} {h:g}"', 1)
+    s = re.sub(r'(<svg[^>]*?)\bwidth="([0-9.]+)"', lambda k: f'{k.group(1)}width="{float(k.group(2)) + pad:g}"', s, count=1)
+    return s
 
 
 WARM4 = [

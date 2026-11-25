@@ -17,7 +17,7 @@ def rl(lo, val, txt=None):
     """a number line from lo to lo + 0.1 in hundredths; the ends and halfway labeled with 2 decimal places, halfway
     dashed, a red arrow on val."""
     return nline(lo, round(lo + 0.1, 2), 0.01, label_list=[lo, round(lo + 0.05, 2), round(lo + 0.1, 2)], mid=round(lo + 0.05, 2),
-                 arrows=[(val, txt or f"{val:.2f}")], w=640, fs=32, dp=2)
+                 arrows=[(val, txt or f"{val:.2f}")], w=460, fs=34, dp=2)
 
 
 WARM4 = [
@@ -50,35 +50,35 @@ L = dict(
         stem="___ lies between ___ and ___. It is closer to ___, so ___ rounds to ___.",
     ),
     ido=[
-        dict(prompt="Round 3.72 to 1 decimal place.", svg=rl(3.7, 3.72), work=fr("3.72 rounds to {B}"), a="3.7",
+        dict(prompt="Round 3.72 to 1 decimal place.", svg=rl(3.7, 3.72), work=fr("{B}"), a="3.7",
              notes="3.72 is between 3.70 and 3.80. Halfway is 3.75. 3.72 is before halfway, so 3.7."),
-        dict(prompt="Round 3.48 to 1 decimal place.", svg=rl(3.4, 3.48), work=fr("3.48 rounds to {B}"), a="3.5",
+        dict(prompt="Round 3.48 to 1 decimal place.", svg=rl(3.4, 3.48), work=fr("{B}"), a="3.5",
              notes="3.48 is between 3.40 and 3.50. It is after halfway (3.45), so 3.5."),
-        dict(prompt="Round 6.95 to 1 decimal place.", svg=rl(6.9, 6.95), work=fr("6.95 rounds to {B}"), a="7.0",
+        dict(prompt="Round 6.95 to 1 decimal place.", svg=rl(6.9, 6.95), work=fr("{B}"), a="7.0",
              notes="6.95 is halfway between 6.90 and 7.00. Halfway rounds up: 7.0. We keep 1 decimal place, so we write 7.0."),
     ],
     wedo=[
-        dict(prompt="Round 5.63 to 1 decimal place.", svg=rl(5.6, 5.63), work=fr("5.63 rounds to {B}"), a="5.6"),
-        dict(prompt="Round 3.75 to 1 decimal place.", svg=rl(3.7, 3.75), work=fr("3.75 rounds to {B}"), a="3.8"),
-        dict(prompt="Tiny says: “34.04 rounds to 34 to 1 decimal place.” Circle True or False. Explain.", work=TF + fr("34.04 rounds to {B}"),
+        dict(prompt="Round 5.63 to 1 decimal place.", svg=rl(5.6, 5.63), work=fr("{B}"), a="5.6"),
+        dict(prompt="Round 3.75 to 1 decimal place.", svg=rl(3.7, 3.75), work=fr("{B}"), a="3.8"),
+        dict(prompt="Tiny says: “34.04 rounds to 34 to 1 decimal place.” Circle True or False. Explain.", work=TF + fr("34.04: {B}"),
              a="False. 1 decimal place keeps a tenths digit: 34.0."),
         dict(prompt="Round 10.65 to 1 decimal place. Circle it.", work=mc(["10.6", "10.7", "11"]), a="b) 10.7 (halfway rounds up)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Round 2.31 to 1 decimal place.", svg=rl(2.3, 2.31), work=fr("2.31 rounds to {B}"), a="2.3"),
-        dict(stars=1, prompt="Round 8.57 to 1 decimal place.", svg=rl(8.5, 8.57), work=fr("8.57 rounds to {B}"), a="8.6"),
-        dict(stars=1, prompt="Round to 1 decimal place.", work=frs("4.26 rounds to {B}", "7.92 rounds to {B}"), a="4.3; 7.9"),
+        dict(stars=1, prompt="Round 2.31 to 1 decimal place.", svg=rl(2.3, 2.31), work=fr("{B}"), a="2.3"),
+        dict(stars=1, prompt="Round 8.57 to 1 decimal place.", svg=rl(8.5, 8.57), work=fr("{B}"), a="8.6"),
+        dict(stars=1, prompt="Round to 1 decimal place.", work=frs("4.26: {B}", "7.92: {B}"), a="4.3; 7.9"),
         dict(stars=2, prompt="Circle all the numbers that round to 2.5.", work=mc(["2.45", "2.54", "2.56", "2.49"]), a="a) 2.45, b) 2.54 and d) 2.49"),
         dict(stars=2, prompt="Round 3,086.157 to the nearest tenth.", work=big("{B}"), a="3,086.2 (5 hundredths: halfway rounds up)"),
         dict(stars=2, prompt="A bottle holds 1.68 L. Round it to 1 decimal place.", work=fr("{B} L"), a="1.7 L"),
         dict(stars=3, prompt="A number has 2 decimal places. It rounds to 4.3. Find the smallest and the largest number it can be.",
              work=frs("smallest: {B}", "largest: {B}"), a="4.25 and 4.34"),
-        dict(stars=3, prompt="Max says: “9.96 rounds to 9.10.” Circle True or False. Explain.", work=TF + fr("9.96 rounds to {B}"),
+        dict(stars=3, prompt="Max says: “9.96 rounds to 9.10.” Circle True or False. Explain.", work=TF + fr("9.96: {B}"),
              a="False. 9.96 is between 9.90 and 10.00, after halfway: 10.0."),
     ],
     exit=[
-        dict(wide=True, prompt="Round 6.51 to the nearest tenth.", work=fr("6.51 rounds to {B}"), a="6.5"),
-        dict(wide=True, prompt="Round 10.65 to 1 decimal place.", work=fr("10.65 rounds to {B}"), a="10.7"),
+        dict(wide=True, prompt="Round 6.51 to the nearest tenth.", work=fr("6.51: {B}"), a="6.5"),
+        dict(wide=True, prompt="Round 10.65 to 1 decimal place.", work=fr("10.65: {B}"), a="10.7"),
     ],
 )
 L["student_intro"] = "In this lesson we will round a number to 1 decimal place. We find the closest tenth."

@@ -15,7 +15,7 @@ PVC = lambda d: {"k": "pvchart", "cols": ["T", "O", "t", "h"], "digits": d}
 
 def rl(lo, val, txt=None, step=0.1, dp=None):
     """a number line from lo to lo + 1 in tenths, the ends and the halfway point labeled, halfway dashed, a red arrow on val."""
-    return nline(lo, lo + 1, step, label_list=[lo, lo + 0.5, lo + 1], mid=lo + 0.5, arrows=[(val, txt or f"{val:g}")], w=640, fs=32, dp=dp)
+    return nline(lo, lo + 1, step, label_list=[lo, lo + 0.5, lo + 1], mid=lo + 0.5, arrows=[(val, txt or f"{val:g}")], w=460, fs=34, dp=dp)
 
 
 WARM4 = [
@@ -48,35 +48,35 @@ L = dict(
         stem="___ lies between ___ and ___. It is closer to ___, so ___ rounds to ___.",
     ),
     ido=[
-        dict(prompt="Round 12.3 to the nearest whole number.", svg=rl(12, 12.3), work=fr("12.3 rounds to {B}"), a="12",
+        dict(prompt="Round 12.3 to the nearest whole number.", svg=rl(12, 12.3), work=fr("{B}"), a="12",
              notes="12.3 is between 12 and 13. 12.5 is halfway. 12.3 is before halfway, so it is closer to 12."),
-        dict(prompt="Round 7.9 to the nearest whole number.", svg=rl(7, 7.9), work=fr("7.9 rounds to {B}"), a="8",
+        dict(prompt="Round 7.9 to the nearest whole number.", svg=rl(7, 7.9), work=fr("{B}"), a="8",
              notes="7.9 is between 7 and 8. It is after halfway (7.5), so it is closer to 8."),
-        dict(prompt="Round 8.5 to the nearest whole number.", svg=rl(8, 8.5), work=fr("8.5 rounds to {B}"), a="9",
+        dict(prompt="Round 8.5 to the nearest whole number.", svg=rl(8, 8.5), work=fr("{B}"), a="9",
              notes="8.5 is exactly halfway. At halfway we round up: 9."),
     ],
     wedo=[
-        dict(prompt="Round 4.6 to the nearest whole number.", svg=rl(4, 4.6), work=fr("4.6 rounds to {B}"), a="5"),
-        dict(prompt="Round 6.97 to the nearest whole number.", svg=rl(6, 6.97, step=0.1), work=fr("6.97 rounds to {B}"), a="7"),
-        dict(prompt="Tiny says: “5.2 rounds down to 4.” Circle True or False. Explain.", work=TF + fr("5.2 rounds to {B}"),
+        dict(prompt="Round 4.6 to the nearest whole number.", svg=rl(4, 4.6), work=fr("{B}"), a="5"),
+        dict(prompt="Round 6.97 to the nearest whole number.", svg=rl(6, 6.97, step=0.1), work=fr("{B}"), a="7"),
+        dict(prompt="Tiny says: “5.2 rounds down to 4.” Circle True or False. Explain.", work=TF + fr("5.2: {B}"),
              a="False. 5.2 is between 5 and 6, closer to 5. Rounding down keeps 5."),
         dict(prompt="Round 3.28 to the nearest whole number. Circle it.", work=mc(["3", "4", "3.3"]), a="a) 3 (3.28 is less than 3.5)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Round 2.4 to the nearest whole number.", svg=rl(2, 2.4), work=fr("2.4 rounds to {B}"), a="2"),
-        dict(stars=1, prompt="Round 15.8 to the nearest whole number.", svg=rl(15, 15.8), work=fr("15.8 rounds to {B}"), a="16"),
-        dict(stars=1, prompt="Round to the nearest whole number.", work=frs("3.6 rounds to {B}", "10.2 rounds to {B}"), a="4; 10"),
+        dict(stars=1, prompt="Round 2.4 to the nearest whole number.", svg=rl(2, 2.4), work=fr("{B}"), a="2"),
+        dict(stars=1, prompt="Round 15.8 to the nearest whole number.", svg=rl(15, 15.8), work=fr("{B}"), a="16"),
+        dict(stars=1, prompt="Round to the nearest whole number.", work=frs("3.6: {B}", "10.2: {B}"), a="4; 10"),
         dict(stars=2, prompt="Circle all the numbers that round to 8.", work=mc(["7.5", "8.4", "8.5", "7.49"]), a="a) 7.5 and b) 8.4"),
         dict(stars=2, prompt="Round 3,086.157 to the nearest whole number.", work=big("{B}"), a="3,086 (1 tenth is less than 5 tenths)"),
         dict(stars=2, prompt="A book costs QR 12.75. Round it to the nearest riyal.", work=fr("QR {B}"), a="QR 13"),
         dict(stars=3, prompt="A number has 1 decimal place. It rounds to 6. Find the smallest and the largest number it can be.",
              work=frs("smallest: {B}", "largest: {B}"), a="5.5 and 6.4"),
-        dict(stars=3, prompt="Rosie says: “9.5 rounds to 9. It is in the middle.” Circle True or False. Explain.", work=TF + fr("9.5 rounds to {B}"),
+        dict(stars=3, prompt="Rosie says: “9.5 rounds to 9. It is in the middle.” Circle True or False. Explain.", work=TF + fr("9.5: {B}"),
              a="False. 9.5 is halfway, and halfway rounds up: 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Round to the nearest whole number.", work=frs("6.4 rounds to {B}", "6.85 rounds to {B}"), a="6; 7"),
-        dict(wide=True, prompt="Round 3.28 to the nearest whole number. Explain.", work=fr("3.28 rounds to {B}. It is less than {B}."), a="3; 3.5"),
+        dict(wide=True, prompt="Round to the nearest whole number.", work=frs("6.4: {B}", "6.85: {B}"), a="6; 7"),
+        dict(wide=True, prompt="Round 3.28 to the nearest whole number. Explain.", work=frs("3.28: {B}", "It is less than {B}."), a="3; 3.5"),
     ],
 )
 L["student_intro"] = "In this lesson we will round a decimal to the nearest whole number. We use a number line."

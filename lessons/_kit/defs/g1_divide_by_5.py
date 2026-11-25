@@ -1,8 +1,8 @@
 """G1 · Divide by 5 (support block; WRM Year 2 content, W33).
 Sources: WRM Y2 Spring Block 2 (Multiplication and division) Step 16 teaching slides, worksheet, answers, true or false,
 TA pre-teach and its Guide D teaching guide (Curriculum Hub). Divide by 5 two ways: groups OF 5 (how many groups?) and
-sharing INTO 5 equal groups (how many in each?). Link to the 5 times-table: “4 × 5 = 20, so 20 ÷ 5 = 4,” and count back
-in 5s on a number line. Pictures are our own: plates of counters, arrays, hands, plain 5 dh coins (Qatari money).
+sharing INTO 5 equal groups (how many in each?). Link to the 5 times-table: “4 × 5 = 20, so 20 ÷ 5 = 4,” and count the
+jumps of 5 on a number line. Pictures are our own: plates of counters, arrays, hands, plain 5 dh coins (Qatari money).
 No remainders. Test formats practised: multiple choice (a, b, c), circle all the true equations, True / False with
 "Explain", a 2-step problem with its own working grid (multistep=True). Year build yb65."""
 from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc
@@ -12,7 +12,7 @@ from defs.g1_recognise_equal_groups import grp
 from defs._k_w09 import trk
 
 EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
-NL = lambda n: {"k": "numberline", "from": 0, "to": 5 * n, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * (i - 1), "−5"] for i in range(n, 0, -1)]}
+NL = lambda n: {"k": "numberline", "from": 0, "to": 5 * n, "step": 5, "labels": "all", "jumps": [[5 * i, 5 * i + 5, "+5"] for i in range(n)]}
 ARR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 MC5 = {"k": "multchart", "col": 5, "upTo": 12}
 G5 = lambda n: nc(groups(n, 5, r=13, per_row=4))
@@ -48,8 +48,8 @@ L = dict(
              notes="Groups OF 5: count the groups. 1, 2, 3 groups. 3 × 5 = 15, so 15 ÷ 5 = 3."),
         dict(prompt="Share 10 into 5 equal groups. Find how many in each.", svg=nc(grp([2, 2, 2, 2, 2])), work=big("10 ÷ 5 = {B}"), a="2",
              notes="INTO 5 groups: deal 1 to each plate, then again. 2 on each plate. 10 ÷ 5 = 2."),
-        dict(wide=True, prompt="Count back in 5s from 30 to 0. Count the jumps.", svg=nline(5, 6, unit=70, fs=24), work=big("30 ÷ 5 = {B}"), a="6",
-             notes="Jump back 5 each time: 25, 20, 15, 10, 5, 0. 6 jumps. 30 ÷ 5 = 6."),
+        dict(wide=True, prompt="Count in 5s from 0 to 30. Count the jumps.", svg=nline(5, 6, unit=70, fs=24), work=big("30 ÷ 5 = {B}"), a="6",
+             notes="Jump 5 each time: 5, 10, 15, 20, 25, 30. 6 jumps of 5 make 30. 30 ÷ 5 = 6."),
     ],
     wedo=[
         dict(prompt="25 dirhams in 5 dh coins. Find the coins.", svg=coins_row(5, 5, r=34), work=big("25 ÷ 5 = {B}"), a="5"),
@@ -80,8 +80,8 @@ L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 16 · Divide by
 L["guide_url"] = "https://drive.google.com/file/d/1YL77z0ORC8NPqEPXUSxFZ0t4Xse24Rfa/view"
 L["guide"] = guide(
     one="Dividing by 5 finds how many groups of 5, or how many in each of 5 equal groups, and the 5 times-table gives the answer: “___ × 5 = ___, so ___ ÷ 5 = ___.”",
-    dnm="name the action every time: groups OF 5 (count the groups) or INTO 5 groups (count 1 group). Check by counting back in 5s.",
-    model="Counters in groups of 5 and plates for sharing; then a number line counting back in 5s; then an array.",
+    dnm="name the action every time: groups OF 5 (count the groups) or INTO 5 groups (count 1 group). Check by counting the jumps of 5.",
+    model="Counters in groups of 5 and plates for sharing; then a number line in jumps of 5; then an array.",
     avoid="Remainders; short division; adding all the parts when only 1 group is asked for.",
     strands=["subtraction facts (fluency)", "divide by 2 (last week)", "money (last month)", "count in 10s (last term)"],
     checks=["5, 10, 15, 20, 25.", "4 × 5 = 20.", "3 groups of 5."],
@@ -90,7 +90,7 @@ L["guide"] = guide(
     words=["“Groups OF 5, or INTO 5 groups?”", "“How many groups? How many in each?”", "“Which 5 times-table fact helps?”", "“How do you know?”"],
     routine="Read: grouping or sharing? Model it with counters, say the times-table fact, write the division, check on a number line.",
     route=["Count in 5s and say 5 times-table facts.", "Read the problem: grouping or sharing?", "Make groups of 5, or share into 5 groups.",
-           "Link to the fact: “4 × 5 = 20, so 20 ÷ 5 = 4.”", "Count back in 5s on a number line.", "Then arrays and word problems."],
+           "Link to the fact: “4 × 5 = 20, so 20 ÷ 5 = 4.”", "Count the jumps of 5 on a number line.", "Then arrays and word problems."],
     ido_watch=["<b>Counts all the counters (15):</b> “How many GROUPS?”", "<b>Mixes grouping and sharing:</b> “Groups OF 5, or INTO 5 groups? Act it out.”"],
     talk="Partner A says a 5 times-table fact. Partner B says the division that goes with it.",
     wedo_watch=["<b>Counts dirhams, not coins:</b> “How many coins?”", "<b>Agrees with Tiny:</b> “Count in 5s to 35. How many jumps?”"],
@@ -125,7 +125,7 @@ attach(L, {
         N("In this problem we share into 5 groups.", "Deal 10 counters onto 5 plates: 2 each. 10 ÷ 5 = 2.", ["Deal 1 to each plate.", "Again.", "2 on each."],
           "Frame: “10 shared into 5 groups is 2 each.”", "Real plates and counters.", "Writing 5. Response: “How many on 1 plate?”",
           tools=[{"k": "barmodel", "mode": "share", "total": 10, "groups": 5, "each": "?"}]),
-        N("In this problem we count back in 5s.", "30, 25, 20, 15, 10, 5, 0: 6 jumps, so 30 ÷ 5 = 6.", ["Start at 30.", "Jump back 5 to 0.", "Count the jumps: 6."],
+        N("In this problem we count jumps of 5.", "0, 5, 10, 15, 20, 25, 30: 6 jumps of 5 make 30, so 30 ÷ 5 = 6.", ["Start at 0.", "Jump 5 each time to 30.", "Count the jumps: 6."],
           "Frame: “6 jumps of 5 make 30.”", "Hop a finger on the line.", "Writing 5. Response: “Count the jumps, not the numbers.”", tools=[NL(6)]),
     ],
     "wedo": [

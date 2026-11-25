@@ -209,3 +209,48 @@ def rpair(a, b, k=34, fs=40, gap=50, names=("A", "B"), labs=None):
         out += _lab(x0 + w / 2, H + fs * 0.8, nm, fs)
         x = x0 + max(w, len(lt) * fs * 0.56) + gap
     return svgw(x - gap + 6, H + fs * 1.5, out)
+
+
+def hthermo(hi, step, label_every=None, lo=0, value=None, arrow=None, w=520, fs=30, liquid=True, write=False):
+    """a big HORIZONTAL thermometer in °C (fits a sheet cell better than a tall one): the bulb on the left, the tube to
+    the right, marks every `step` below the tube, a number on every `label_every`. value: red liquid up to it.
+    arrow: a blue arrow (from above) pointing at that temperature. write: students color it (data-write)."""
+    label_every = label_every or step
+    bx, ty, th = 40, 46, 30
+    x0, x1 = 92, 92 + w
+    unit = w / (hi - lo)
+    X = lambda v: x0 + (v - lo) * unit
+    b = (f'<rect x="{bx}" y="{ty}" width="{x1 - bx + 26}" height="{th}" rx="15" fill="white" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+         f'<circle cx="{bx}" cy="{ty + th / 2}" r="32" fill="{RED if liquid and value is not None else "white"}" stroke="{INK}" stroke-width="3" data-cell="0"/>')
+    if value is not None and liquid:
+        b += f'<rect x="{bx}" y="{ty + 8}" width="{X(value) - bx:.1f}" height="{th - 16}" fill="{RED}" data-cell="0"/>'
+        b += f'<circle cx="{bx}" cy="{ty + th / 2}" r="24" fill="{RED}" data-cell="0"/>'
+    yb = ty + th
+    v = lo
+    while v <= hi + 1e-9:
+        x = X(v)
+        major = abs(((v - lo) / label_every) - round((v - lo) / label_every)) < 1e-9
+        L_ = 26 if major else 15
+        b += f'<line x1="{x:.1f}" y1="{yb}" x2="{x:.1f}" y2="{yb + L_}" stroke="{INK}" stroke-width="{3 if major else 2}"/>'
+        if major:
+            b += T(x, yb + 30 + fs * 0.85, f"{v:g}", fs)
+        v = round(v + step, 6)
+    if arrow is not None:
+        x = X(arrow)
+        b += (f'<line x1="{x:.1f}" y1="2" x2="{x:.1f}" y2="{ty - 14}" stroke="{BLU}" stroke-width="5"/>'
+              f'<polygon points="{x:.1f},{ty - 2} {x - 10:.1f},{ty - 18} {x + 10:.1f},{ty - 18}" fill="{BLU}" data-cell="0"/>')
+    b += T(x1 + 70, ty + th / 2 + fs * 0.33, "°C", fs, fill="#555")
+    return svgw(x1 + 110, yb + 30 + fs * 1.3, b, write)
+
+
+def hthermos(specs, gap=26, fs=40):
+    """horizontal thermometers stacked one under the other, a big letter at the left of each."""
+    pics = [hthermo(**s) for s in specs]
+    y, out, Wd = 0, "", 0
+    for i, p in enumerate(pics):
+        w_, h_ = _wh(p)
+        inner, _ = place(p, fs * 1.2, y)
+        out += inner + _lab(fs * 0.5, y + h_ * 0.4, "AB"[i], fs)
+        y += h_ + gap
+        Wd = max(Wd, w_ + fs * 1.2)
+    return svgw(Wd, y - gap, out)

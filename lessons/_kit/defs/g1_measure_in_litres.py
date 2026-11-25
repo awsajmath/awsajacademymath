@@ -1,0 +1,189 @@
+"""Grade 1 · Measure in litres (the site title keeps the WRM spelling; the lesson text uses US "liters").
+Sources: WRM Y2 Spring Block 4 (Mass, capacity and temperature) Step 7 teaching slides, worksheet, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). Milliliters make too many for a big container, so we use a bigger unit: the
+liter (L). Read a liter scale: find what each line is worth first (1, 2, 5 or 10 liters), then read the level; read
+halfway between 2 lines; total equal bottles; capacity from a half-full bucket; choose liters for big amounts and
+milliliters for small ones. All numbers 100 or less; no 1 L = 1,000 mL yet. Pictures are our own: buckets with a liter
+scale and plain bottles. Test formats practised: multiple choice, True / False with "Explain", shade a scale.
+Year build yb67."""
+from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, jug, beaker)
+from defs._yb46 import glasses
+from defs._yb47 import bottles
+
+JG = lambda v, mx, st: {"k": "jug", "value": v, "max": mx, "step": st, "minor": 1, "unit": "l"}
+
+
+def B(v, maxv=10, n=10, labels=None, **k):
+    """a bucket with a liter scale: n equal lines from 0 to maxv liters, numbers on `labels` (mark indexes; "all")."""
+    return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, **k)
+
+
+LINE = lambda: frs("Each line is worth {B} L.", "The volume is {B} L.")
+VOL = fr("{B} L")
+
+WARM4 = [
+    calc("8 + 7 =", "15", "Add within 20", "fluency"),
+    Wm(wq("A car is 30 g. A ball is 50 g. Find the total mass.") + fr("{B} g"), "80 g", "A car is 30 g. A ball is 50 g. Total mass?", "Mass", "last week"),
+    Wm(wq("Count in 5s.") + big("5, 10, 15, {B}"), "20", "Count in 5s: 5, 10, 15, ___", "Count in 5s", "last month"),
+    dict(q='<p class="big">68 − 35</p>', a="33", slide="68 − 35 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
+]
+
+L = dict(
+    id="G1_Measure_in_litres", warm_h=30, check_h=46,
+    tools=["jug", "numberline", "counters"],
+    grade="Grade 1",
+    title="Measure in litres",
+    ican="I can measure volume in liters. I find what each line is worth.",
+    ccss="3.MD.A.2",
+    wrm="WRM Year 2 · Spring Block 4 · Step 7",
+    prereq=[
+        dict(q=wq("Read the volume.", beaker(40, h=200, w=200)) + fr("{B} mL"), a="40 mL", slide="Read the volume in milliliters."),
+        dict(q=wq("Count in 2s.") + big("2, 4, 6, {B}"), a="8", slide="Count in 2s: 2, 4, 6, ___"),
+        dict(q=wq("Circle the full glass.", glasses([1, 0.4], labels="AB", s=0.8)) + choices(["A", "B"]), a="A", slide="Which glass is full?"),
+    ],
+    intro=dict(
+        vocab=[("liter", "a unit for a lot of liquid. We write L."), ("capacity", "the most a container can hold"),
+               ("volume", "how much liquid is in it now")],
+        svg=B(6, labels=[2, 4, 6, 8, 10]),
+        rule="Liters (L) measure big amounts of liquid. Find what each line is worth. Then read the level of the water.",
+        stem="Each line is worth ___ L. The volume of water is ___ L.",
+    ),
+    ido=[
+        dict(prompt="Read the volume.", svg=B(2, maxv=5, n=5, labels="all"), work=VOL, a="2 L",
+             notes="The lines go up in 1 liter: 1, 2, 3, 4, 5. The water is on the 2 line. The volume is 2 L."),
+        dict(prompt="Read the volume.", svg=B(8, n=5, labels="all"), work=LINE(), a="2 L; 8 L",
+             notes="The numbers go 2, 4, 6. Each line is worth 2 liters. The water is on the 8 line: 8 L."),
+        dict(prompt="Read the volume.", svg=B(3, n=5, labels="all"), work=VOL, a="3 L",
+             notes="Each line is worth 2 L. The water is halfway between 2 and 4. Halfway is 3: 3 L."),
+    ],
+    wedo=[
+        dict(prompt="Read the volume.", svg=B(15, maxv=20, n=4, labels="all"), work=LINE(), a="5 L; 15 L"),
+        dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
+        dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
+             a="False. A can is small: use milliliters."),
+        dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3, 6]),
+             work=fr("The capacity is {B} L."), a="6 L"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Read the volume.", svg=B(4, maxv=5, n=5, labels="all"), work=VOL, a="4 L"),
+        dict(stars=1, prompt="Read the volume.", svg=B(7, labels=[2, 4, 6, 8, 10]), work=VOL, a="7 L"),
+        dict(stars=1, prompt="Which holds about 1 liter? Circle it.", work=mc(["a spoon", "a big bottle", "a bath"]), a="b) a big bottle"),
+        dict(stars=2, prompt="Read the volume.", svg=B(14, maxv=20, n=10, labels=[5, 10]), work=LINE(), a="2 L; 14 L"),
+        dict(stars=2, prompt="Read the volume.", svg=B(35, maxv=50, n=5, labels="all"), work=VOL, a="35 L (halfway between 30 and 40)"),
+        dict(stars=2, prompt="Each bucket holds 10 L. Find the total.", svg=bottles(["10 L"] * 3, s=1.1, fs=28), work=VOL, a="30 L"),
+        dict(stars=3, prompt="Shade the bucket to show 6 L.", svg=B(None, n=5, labels="all", write=True), work="", a="Shade up to the 6 L line (the 3rd line)."),
+        dict(stars=3, prompt="Kim says: “Each line is worth 1 L, so the water is 3 L.” Circle True or False. Explain.",
+             svg=B(6, n=5, labels=[5]), work=TF + LINE(), a="False. Each line is worth 2 L, so the volume is 6 L."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Each line is worth 2 L. Read the volume.", svg=B(8, n=5, labels="all"), work=VOL, a="8 L"),
+        dict(wide=True, prompt="Would you measure a bath in liters or milliliters? Circle it.", work=choices(["liters", "milliliters"]), a="liters"),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure liquid in liters. We find what each line is worth, then read the level."
+finish_warm(L, WARM4, "Give cubes for box 1, a dial scale picture for box 2, a number line in 5s for box 3 and base ten for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 4 · Step 7 · Measure in litres"
+L["guide_url"] = "https://drive.google.com/file/d/1tsrI5Ozt4g53ZzWoq-YbdazlGO-Aio0G/view"
+L["guide"] = guide(
+    one="Liters measure big amounts of liquid; read the liter scale by finding what each line is worth first: “Each line is worth ___ L. The volume of ___ in the ___ is ___ liters.”",
+    dnm="not every scale goes up in 1: read 2 numbers and count the lines between them first. Liters for big amounts, milliliters for small.",
+    model="A bucket or big jug with a liter scale; real 1 L and 2 L bottles beside a small can.",
+    avoid="1 L = 1,000 mL and changing units; numbers over 100; reading the top of the bucket instead of the water.",
+    strands=["add within 20 (fluency)", "mass (last week)", "count in 5s (last month)", "subtract 2-digit numbers (last term)"],
+    checks=["40 mL on a beaker.", "2, 4, 6, 8.", "A full glass."],
+    gate="if a child cannot say what each line is worth (“each line is 2 liters”), stop and read liter scales together, counting up from 0.",
+    vocab=[("liter", "a unit for a lot of liquid. We write L."), ("capacity", "the most a container can hold"),
+           ("volume", "how much liquid is in it now")],
+    words=["“How much is each line worth? Count in 2s.”", "“Is it big or small: liters or milliliters?”",
+           "“Half full is 3 liters, so the capacity is ...?”", "“The volume of water in the bucket is ___ liters.”"],
+    routine="Find 2 numbers. Count the lines between them. Say what each line is worth. Find the water. Read it. Say L.",
+    route=["A bucket of milliliters is too many: we need liters.", "Show real 1 L and 2 L bottles.", "Read a scale in 1s (2 L).",
+           "Say the interval first: each line is 2 L (8 L).", "Read halfway between 2 lines (3 L).", "Total bottles; capacity from half full."],
+    ido_watch=["<b>Reads 4 for 8 L (counts lines):</b> “Each line is worth 2. Count 2, 4, 6, 8.”", "<b>Says 2 or 4 for 3 L:</b> “The water is between. What is halfway?”"],
+    talk="Partner A says what each line is worth. Partner B reads the level: “The volume is ___ L.” Swap.",
+    wedo_watch=["<b>Counts bottles (4):</b> “Each bottle is 2 L. Count in 2s.”", "<b>Says the capacity is 3 L:</b> “3 L is half. What is the full amount?”"],
+    stuck="Cover all but 2 numbered lines. “Is it 1 or 2 between them?” Then count up from 0 with a finger.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Real bottles and a bucket at a station.",
+    skip="Protect: find what each line is worth and read on a line. Leave halfway (★★ 5) and shading (★★★ 7) until on-line reading is secure.",
+    exits=["8 L: lines worth 2.", "Liters: a bath is a big amount."],
+    show="Show Tiny's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
+    stems="“Each line is worth ___ L.” “The volume is ___ L.” “The capacity is ___ L.” “I use liters because it is a big amount.”",
+    support="A bucket with a liter scale, 1 L and 2 L bottles, water or rice, a number line in 2s and 5s.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: liter, capacity and volume.",
+                      point="A liter is a big unit, so big containers need fewer of them. The capacity is the most the bucket can hold (10 L); the volume is the water in it now (6 L).",
+                      ell="Hold a 1 L bottle: “1 liter.” Point to the top line: “capacity”; point to the water: “volume”. Students echo.",
+                      student="“The volume of water in the bucket is 6 liters.” Choral, partner, alone.",
+                      tier2="Pour 1 L bottles into a bucket one at a time and count the liters.",
+                      watch="Students who say capacity for the water. Response: “Is the bucket full? The water now is the volume.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read milliliters.", "The lines go up in 10: the water is on 40 mL.", ["Count up in 10s.", "40 mL."], "Frame: “The volume is ___ mL.”",
+          "Finger on the water line.", "Reading 50 (the line above). Response: “Which line does the water touch?”", tools=[{"k": "jug", "value": 40, "max": 100, "step": 10, "minor": 1, "unit": "ml"}]),
+        N("In this problem we count in 2s.", "Count on 2 each time: 8.", ["2, 4, 6, 8."], "Choral count.", "Number line in 2s.",
+          "Writing 7. Response: “Each jump is 2.”", tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2}]),
+        N("In this problem we find full.", "Full means no more liquid can go in: A.", ["Look at the top.", "Circle A."], "Frame: “A is full.”",
+          "Fill a real cup.", "Circling B. Response: “Can more water go in?”", tools=[{"k": "jug", "scale": False, "jugs": [1, 0.4]}]),
+    ],
+    "ido": [
+        N("In this problem we read a scale in 1s.", "The lines go 1, 2, 3, 4, 5 liters. The water is on 2: 2 L.", ["Count the lines: 1, 2.", "The water is on 2.", "2 L."],
+          "Frame: “The volume is ___ L.”", "Pour 2 bottles of 1 L into a bucket.", "Reading 5 (the top). Response: “Find the water, not the top.”",
+          say="“How much is each line worth?”", tools=[JG(2, 5, 1)]),
+        N("In this problem the lines go up in 2s.", "The numbers are 2, 4, 6, 8, 10: each line is worth 2 liters. The water is on 8: 8 L.",
+          ["Read 2 numbers: 2 and 4.", "Each line is 2 L.", "Count 2, 4, 6, 8."], "Frame: “Each line is worth 2 L.”",
+          "Count in 2s on fingers.", "Reading 4 (counted lines). Response: “Each line is worth 2.”", tools=[JG(8, 10, 2)]),
+        N("In this problem we read between lines.", "The water is halfway between 2 and 4. Halfway between 2 and 4 is 3: 3 L.",
+          ["Find the lines below and above: 2 and 4.", "It is halfway.", "3 L."], "Frame: “Halfway between 2 and 4 is 3.”",
+          "Number line 0 to 4.", "Reading 2 or 4. Response: “Is the water on a line?”", tools=[JG(3, 10, 2)]),
+    ],
+    "wedo": [
+        N("In this problem the lines go up in 5s.", "5, 10, 15, 20: each line is worth 5 L. The water is on 15: 15 L.", ["Each line is 5 L.", "Count 5, 10, 15."],
+          "Frame: “Each line is worth 5 L.”", "Count in 5s on fingers.", "Reading 3 (counted lines). Response: “Count in 5s.”", tools=[JG(15, 20, 5)]),
+        N("In this problem we total liters.", "4 bottles of 2 L: 2, 4, 6, 8 L.", ["Touch each bottle.", "Count in 2s.", "8 L."],
+          "Frame: “4 bottles of 2 L is 8 L.”", "Real 2 L bottles.", "Writing 4 (counted bottles). Response: “Count the liters, not the bottles.”",
+          tools=[{"k": "numberline", "from": 0, "to": 10, "step": 2}]),
+        N("In this problem we choose the unit.", "A can is small. Liters are for big amounts, so a can is measured in milliliters.",
+          ["Is a can big or small?", "Small: milliliters.", "Circle False."], "Frame: “A can is small. I use milliliters.”",
+          "Hold a can next to a 2 L bottle.", "Circling True. Response: “Is a can bigger than a big bottle?”"),
+        N("In this problem we find capacity.", "Half full is 3 L. Full is 2 halves: 3 + 3 = 6 L. That is the capacity.",
+          ["The water is half: 3 L.", "Full is 2 halves.", "3 + 3 = 6 L."], "Frame: “The capacity is ___ L.”",
+          "Fill a half full bucket to the top with the same again.", "Writing 3. Response: “Is the bucket full? What is the most it holds?”",
+          tools=[JG(3, 6, 1)]),
+    ],
+    "youdo": [
+        N("In this problem we read a scale in 1s.", "Lines in 1s: the water is on 4: 4 L.", ["1. Count up from 0.", "2. Stop at the water.", "3. Write L."],
+          "Frame: “The volume is ___ L.”", "Finger on each line.", "Reading 5. Response: “Find the water line.”",
+          tell="“Count up from 0.”", tools=[JG(4, 5, 1)]),
+        N("In this problem not every line has a number.", "Numbers 2, 4, 6: each line is 1 L. The water is 1 line above 6: 7 L.",
+          ["1. Each line is 1 L.", "2. 6, then 7.", "3. 7 L."], "Frame: “The volume is ___ L.”", "Count every line from 0.",
+          "Reading 8 (next number). Response: “Count the lines between 6 and 8.”", tell="“Check what each line is worth.”", tools=[JG(7, 10, 1)]),
+        N("In this problem we choose a size.", "1 liter is a big bottle of water. A spoon is much less; a bath is much more.",
+          ["1. Picture each one.", "2. Which is about 1 L?", "3. Circle b)."], "Frame: “A big bottle holds about 1 liter.”",
+          "Show a real 1 L bottle.", "Circling a bath. Response: “A bath holds many bottles.”", tell="“Think: big or small?”"),
+        N("In this problem the lines go up in 2s.", "5 lines from 0 to 10: each is 2 L. The water is 2 lines above 10: 14 L.",
+          ["1. 0 to 10 is 5 lines: 2 L each.", "2. 10, 12, 14.", "3. 14 L."], "Frame: “Each line is worth 2 L.”",
+          "Count in 2s from 0 with a finger.", "Reading 12 or 7. Response: “Count in 2s.”", tell="“Find what each line is worth first.”",
+          tools=[JG(14, 20, 2)]),
+        N("In this problem we read halfway.", "Lines in 10s. The water is halfway between 30 and 40: 35 L.", ["1. Lines are 10 L.", "2. Between 30 and 40.", "3. Halfway is 35 L."],
+          "Frame: “Halfway between 30 and 40 is ___.”", "Number line 30 to 40.", "Reading 30 or 40. Response: “Is it on a line?”",
+          tell="“Look: on a line or between?”", tools=[JG(35, 50, 10)]),
+        N("In this problem we total liters.", "3 buckets of 10 L: 10, 20, 30 L.", ["1. Touch each bucket.", "2. Count in 10s.", "3. 30 L."],
+          "Frame: “3 lots of 10 L is ___ L.”", "Ten rods.", "Writing 3 or 13. Response: “Count the liters.”", tell="“Count in 10s.”"),
+        N("In this problem we shade a scale.", "Each line is 2 L. 6 L is the 3rd line: 2, 4, 6. Shade up to it.",
+          ["1. Each line is 2 L.", "2. Count 2, 4, 6.", "3. Shade up to that line."], "Frame: “6 L is the 3rd line.”",
+          "Finger walk up the lines.", "Shading to the 6th line. Response: “Each line is 2, not 1.”", tell="“Shade from the bottom.”",
+          tools=[JG(6, 10, 2)], reveals="Uses the interval to place a volume."),
+        N("In this problem we check Kim's reading.", "The top is 10 L and there are 5 lines, so each line is 2 L. The water is on the 3rd line: 6 L.",
+          ["1. 10 L in 5 lines: 2 L each.", "2. 2, 4, 6.", "3. Circle False."], "Frame: “Each line is worth 2 L. The volume is 6 L.”",
+          "Count in 2s up the lines.", "Circling True. Response: “Count in 1s to 10: do you get 5 lines?”", tell="“Check what each line is worth.”",
+          reveals="Finds the interval before reading."),
+    ],
+    "exit": [
+        N("In this problem we read a scale in 2s.", "2, 4, 6, 8: 8 L.", ["Count in 2s to the water."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 4. Note it.", reveals="Finds the interval and reads."),
+        N("In this problem we choose the unit.", "A bath is big: liters.", ["Big amount: liters."], "Read the question aloud.", "Read aloud.",
+          "Circling milliliters. Note it.", reveals="Chooses a sensible unit."),
+    ],
+})

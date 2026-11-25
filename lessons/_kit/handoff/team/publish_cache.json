@@ -231,10 +231,10 @@
   "checked": "2026-11-24 22:43"
  },
  "PK_1_more": {
-  "hash": "0ef888709092b42f3729da9cbf7045bd8a591d9b8ef9bcb95a80a4753ffccca4",
+  "hash": "338100d6ad61bdce374e1ceab75b9989ea78f590c5a8011342c16b925155d73f",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:55"
+  "checked": "2026-11-25 01:02"
  },
  "PK_Continue_patterns_beyond_10_10_13": {
   "hash": "1d641c6a0f779cfdfe79d989d0fb49c0b330d4f24e55ffdd715addf4c4327bd4",
@@ -869,19 +869,16 @@
   "checked": "2026-11-25 00:42"
  },
  "PK_Represent_6_7_and_8": {
-  "hash": "4f9960565adf1ffe72143bbad2cb66276ec583591684ce39c470abee0521695b",
+  "hash": "890d23d6b3c469b386b0669430a2f1b8d8708f2a2f33cec9fe5b38771d199ea1",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:30"
+  "checked": "2026-11-25 00:44"
  },
  "G3_Equivalent_fraction_families": {
-  "hash": "a82d39209da5e9daccd000d1932e0b58f722db9c04eabc3945cbfcd729f42b16",
-  "pass": false,
-  "reasons": [
-   "fraction: 193 slash fraction(s) (slides: \"1/2\" in \"quivalent fraction families A 1/2 and 2/4: same amount shaded?\"; slides: \"2/4\" in \"t fraction families A 1/2 and 2/4: same amount shaded? B How ma\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-24 22:49"
+  "hash": "04f746c75b4d1b3fd6635316cab7b6212ed1937fbdf86c6e0c919c6f6cdcb95f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:52"
  },
  "G1_Draw_2D_shapes": {
   "hash": "140b93e15ed69f570634b81cd30d9679b3a86e93f2ce2b84cb90cb892a590132",
@@ -902,10 +899,10 @@
   "checked": "2026-11-24 22:57"
  },
  "G5_The_first_quadrant": {
-  "hash": "5a17229d00dcba5e9dc582c054f5b0cff94413a11f6e455a3e1946c146a5c70e",
+  "hash": "14424085d394a63e5fdc4a470a32b2eb9584f77d7ae9582dac6e486ea0c76f9a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:55"
+  "checked": "2026-11-25 01:01"
  },
  "G5_Multiplication_as_scaling": {
   "hash": "9dcbd1aa50d54ea97a7374cafb3efaf5189d59db036dcce6101c4b2685b209be",
@@ -995,16 +992,16 @@
   "checked": "2026-11-25 00:42"
  },
  "PK_Make_arrangements_of_10": {
-  "hash": "0dbd87a052fc7bc3e6da85f56e63f317ab3969a4b118d1f16cbc6a9dc68d32da",
+  "hash": "a919c7cb1f64dd41a867afdc90fff8354f48f51b84ba00d0ed842ae8498bf63e",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:29"
+  "checked": "2026-11-25 00:43"
  },
  "PK_Recognise_and_name_3_D_shapes": {
-  "hash": "1b309cfc1b0444111e54b9dde743961166309c484aa76a666b2b48002f2aaae0",
+  "hash": "69fa035368eb49ee7b4ea73742d2425bc2bd248382ecbfac166f48f72b498924",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:30"
+  "checked": "2026-11-25 00:44"
  },
  "G4_Solve_problems_mult_and_div": {
   "hash": "31fd9e7eb69aef66ca1bf6d1a153d271e138369e30d13b85a9dac823ed1b3219",
@@ -1025,12 +1022,12 @@
   "checked": "2026-11-24 22:33"
  },
  "G1_Sort_2D_shapes": {
-  "hash": "0162e370b76d74cba8b83d054e9e15de1a6b37512bd1f69df87dc04e17510949",
+  "hash": "372b87dfb4629c6fc0f4a36b6a2cd1d201666b75787539a80de0ff168d86b0a0",
   "pass": false,
   "reasons": [
    "layout: 1 FAIL (p3 We Do 3 space: picture uses 45% of the free height in its cell (27 of 61 mm): scale it up)"
   ],
-  "checked": "2026-11-24 22:45"
+  "checked": "2026-11-25 00:49"
  },
  "PK_Build_numbers_beyond_10_14_20": {
   "hash": "1539871d2885a32f95e5cf72635ae228718e5bd883848de64b06a7cd02c1ce8e",
@@ -1874,28 +1871,28 @@
   "checked": "2026-11-24 22:40"
  },
  "G1_Count_vertices_on_2D_shapes": {
-  "hash": "46b878b53293f39ae1b719e48cfea2731bd53751e27bcee9337c58cde5b2ba6b",
+  "hash": "9b0ccdc7d52cc5b3dfbc47e5ca0e24d5eeeff9debb6a4fdd53674296f034a310",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:41"
+  "checked": "2026-11-25 00:48"
  },
  "G2_Add_and_subtract_on_a_number_line": {
-  "hash": "31cc3623e54efce9b4db8774fde3e6f5ba29b2c72b9cda2aa3a41628ccb76bc8",
+  "hash": "eb3adf996c86a01ffdf83f58b80a9f9f8941a78eccc2bbdbf89afae4a57b1a81",
   "pass": false,
   "reasons": [
-   "fraction: 4 slash fraction(s) (slides: \"1/2\" in \"9 10 11 12 3 Fractions Color 1/2 of the bar. 4 4 times table 4\"; slides: \"1/2\" in \"10 11 12 = 9 o’clock 3 Color 1/2 of the bar. = 2 of the 4 part\" ...)",
+   "fraction: 1 slash fraction(s) (slides: \"1/2\" in \"Color 1/2 of the bar.\")",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 22:45"
+  "checked": "2026-11-25 00:48"
  },
  "G2_Apply_number_bonds_within_10": {
-  "hash": "80c03745cefc9e4232696adb906695778f9fb184811f803adcb6f0c478114878",
+  "hash": "bc0124d0d0b2e640a5b03d13cbc9887ef80b5dc14f5ec96729da85ea0a08358b",
   "pass": false,
   "reasons": [
-   "fraction: 14 slash fraction(s) (slides: \"1/2\" in \"the fraction that is shaded: 1/2, 1/3 or 1/4? 4 Odd and even I\"; slides: \"1/3\" in \"fraction that is shaded: 1/2, 1/3 or 1/4? 4 Odd and even Is 7 o\" ...)",
+   "fraction: 4 slash fraction(s) (slides: \"1/2\" in \"the fraction that is shaded: 1/2, 1/3 or 1/4?\"; slides: \"1/3\" in \"fraction that is shaded: 1/2, 1/3 or 1/4?\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 22:45"
+  "checked": "2026-11-25 00:48"
  },
  "G1_Mixed_addition_and_subtraction": {
   "hash": "049d597a2a675e5bc269facfc2375d7b34d1536c77ef24c1bc524aea76968047",
@@ -2083,12 +2080,12 @@
   "checked": "2026-11-24 22:50"
  },
  "G5_Form_ordered_pairs": {
-  "hash": "e5bec1b0f060dd433a43d0dd080f27169aafbc43ae253a213e71d07c4d1669de",
+  "hash": "13472a11ca4ccdf23a033ae7c655f930c05a07e4e1ee15cece4c6128d80ac3c5",
   "pass": false,
   "reasons": [
    "layout: 2 FAIL (p1 Check B num-size: digits 4.2 mm tall beside 15.0 mm boxes (ratio 0.28, want 0.5 or more); p1 Warm-up 3 calc: option A cell: 39% of the cell is not grid paper (over 35%))"
   ],
-  "checked": "2026-11-24 22:53"
+  "checked": "2026-11-25 00:57"
  },
  "G5_Generate_two_sequences": {
   "hash": "3541cf537a826412e2786980a3d360459b916d5e0230494cf870e9b5b2220d11",
@@ -2409,5 +2406,26 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 00:31"
+ },
+ "K_Count_in_10s": {
+  "hash": "eace93c4eb29883b6cd5c0358810be8681e6e72033907c7f530961fd3338c0d4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:46"
+ },
+ "G2_Complements_to_100": {
+  "hash": "5e037fbd7f8dde03d1fbb14cb00d34368d6da834603f469d1efe0bb471a04f3d",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"3/4\" in \"3/4\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 00:48"
+ },
+ "G4_Common_factors": {
+  "hash": "a3ce98774a9b35578f2e7c2e62156c70268aae570ac6d2a3797e388b3b8841c4",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:55"
  }
 }

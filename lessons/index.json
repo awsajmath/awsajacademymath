@@ -334,6 +334,17 @@
    "ccss": "K.G.A.1"
   },
   {
+   "id": "G1_Divide_by_5",
+   "grade": "G1",
+   "title": "Divide by 5",
+   "path": "lessons/g1-divide-by-5/",
+   "sheet": "lessons/g1-divide-by-5/sheet.pdf",
+   "extra": "lessons/g1-divide-by-5/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 16",
+   "ccss": "3.OA.A.2, 3.OA.C.7"
+  },
+  {
    "id": "G1_Doubling_and_halving",
    "grade": "G1",
    "title": "Doubling and halving",
@@ -407,6 +418,28 @@
    "slides": 22,
    "wrm": "WRM Year 2 · Summer Block 1 · Step 9",
    "ccss": "1.G.A.3"
+  },
+  {
+   "id": "G1_Flexibly_partition_numbers_to_100",
+   "grade": "G1",
+   "title": "Flexibly partition numbers to 100",
+   "path": "lessons/g1-flexibly-partition-numbers-to-100/",
+   "sheet": "lessons/g1-flexibly-partition-numbers-to-100/sheet.pdf",
+   "extra": "lessons/g1-flexibly-partition-numbers-to-100/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Autumn Block 1 · Step 7",
+   "ccss": ""
+  },
+  {
+   "id": "G1_Four_operations_with_mass",
+   "grade": "G1",
+   "title": "Four operations with mass",
+   "path": "lessons/g1-four-operations-with-mass/",
+   "sheet": "lessons/g1-four-operations-with-mass/sheet.pdf",
+   "extra": "lessons/g1-four-operations-with-mass/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 4",
+   "ccss": "3.MD.A.2"
   },
   {
    "id": "G1_Introduce_the_multiplication_symbol",
@@ -746,6 +779,17 @@
    "ccss": "1.MD.C.4"
   },
   {
+   "id": "G1_Temperature",
+   "grade": "G1",
+   "title": "Temperature",
+   "path": "lessons/g1-temperature/",
+   "sheet": "lessons/g1-temperature/sheet.pdf",
+   "extra": "lessons/g1-temperature/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "G1_The_2_times_table",
    "grade": "G1",
    "title": "The 2 times-table",
@@ -807,7 +851,7 @@
    "path": "lessons/g2-add-and-subtract-capacity-and-volume/",
    "sheet": "lessons/g2-add-and-subtract-capacity-and-volume/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-capacity-and-volume/extra.pdf",
-   "slides": 19,
+   "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 11",
    "ccss": "3.MD.A.2"
   },
@@ -1399,6 +1443,17 @@
    "ccss": "2.OA.C.3"
   },
   {
+   "id": "G2_Order_numbers_to_1000",
+   "grade": "G2",
+   "title": "Order numbers to 1,000",
+   "path": "lessons/g2-order-numbers-to-1000/",
+   "sheet": "lessons/g2-order-numbers-to-1000/sheet.pdf",
+   "extra": "lessons/g2-order-numbers-to-1000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 13",
+   "ccss": ""
+  },
+  {
    "id": "G2_Partition_rectangle_rows_columns_squares",
    "grade": "G2",
    "title": "Partition a rectangle into rows and columns of squares",
@@ -1913,7 +1968,7 @@
    "path": "lessons/g3-describe-translation-on-a-grid/",
    "sheet": "lessons/g3-describe-translation-on-a-grid/sheet.pdf",
    "extra": "lessons/g3-describe-translation-on-a-grid/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 5",
    "ccss": ""
   },
@@ -1957,7 +2012,7 @@
    "path": "lessons/g3-draw-2-d-shapes-on-a-grid/",
    "sheet": "lessons/g3-draw-2-d-shapes-on-a-grid/sheet.pdf",
    "extra": "lessons/g3-draw-2-d-shapes-on-a-grid/extra.pdf",
-   "slides": 21,
+   "slides": 22,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 3",
    "ccss": ""
   },
@@ -2696,6 +2751,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Convert_between_metric_and_imperial_units",
+   "grade": "G4",
+   "title": "Convert between metric and imperial units",
+   "path": "lessons/g4-convert-between-metric-and-imperial-units/",
+   "sheet": "lessons/g4-convert-between-metric-and-imperial-units/sheet.pdf",
+   "extra": "lessons/g4-convert-between-metric-and-imperial-units/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 4",
+   "ccss": "4.MD.A.1, 4.MD.A.2"
+  },
+  {
    "id": "G4_Convert_improper_fractions_to_mixed_numbers",
    "grade": "G4",
    "title": "Convert improper fractions to mixed numbers",
@@ -2771,6 +2837,17 @@
    "ccss": ""
   },
   {
+   "id": "G4_Decimals_up_to_2_decimal_places",
+   "grade": "G4",
+   "title": "Decimals up to 2 decimal places",
+   "path": "lessons/g4-decimals-up-to-2-decimal-places/",
+   "sheet": "lessons/g4-decimals-up-to-2-decimal-places/sheet.pdf",
+   "extra": "lessons/g4-decimals-up-to-2-decimal-places/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 1",
+   "ccss": "4.NF.C.6"
+  },
+  {
    "id": "G4_Decompose_a_fraction",
    "grade": "G4",
    "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
@@ -2786,7 +2863,8 @@
    "title": "Divide a 4-digit number by a 1-digit number",
    "path": "lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
    "sheet": "lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 8",
    "ccss": "4.NBT.B.6"
   },
@@ -2801,11 +2879,23 @@
    "ccss": "4.NBT.B.6"
   },
   {
+   "id": "G4_Draw_lines_and_angles_accurately",
+   "grade": "G4",
+   "title": "Draw lines and angles accurately",
+   "path": "lessons/g4-draw-lines-and-angles-accurately/",
+   "sheet": "lessons/g4-draw-lines-and-angles-accurately/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 5",
+   "ccss": "4.G.A.1, 4.MD.C.6"
+  },
+  {
    "id": "G4_Efficient_division",
    "grade": "G4",
    "title": "Efficient division",
    "path": "lessons/g4-efficient-division/",
    "sheet": "lessons/g4-efficient-division/sheet.pdf",
+   "extra": "lessons/g4-efficient-division/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 10",
    "ccss": "4.NBT.B.6"
@@ -2833,6 +2923,28 @@
    "ccss": "4.NF.C.6"
   },
   {
+   "id": "G4_Equivalent_fractions_and_decimals_tenths",
+   "grade": "G4",
+   "title": "Equivalent fractions and decimals (tenths)",
+   "path": "lessons/g4-equivalent-fractions-and-decimals-tenths/",
+   "sheet": "lessons/g4-equivalent-fractions-and-decimals-tenths/sheet.pdf",
+   "extra": null,
+   "slides": 13,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 2",
+   "ccss": "4.NF.C.6"
+  },
+  {
+   "id": "G4_Equivalent_fractions_decimals_and_percentages",
+   "grade": "G4",
+   "title": "Equivalent fractions, decimals and percentages",
+   "path": "lessons/g4-equivalent-fractions-decimals-and-percentages/",
+   "sheet": "lessons/g4-equivalent-fractions-decimals-and-percentages/sheet.pdf",
+   "extra": "lessons/g4-equivalent-fractions-decimals-and-percentages/extra.pdf",
+   "slides": 15,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 15",
+   "ccss": "4.NF.C.5, 4.NF.C.6, 6.RP.A.3"
+  },
+  {
    "id": "G4_Estimate_volume",
    "grade": "G4",
    "title": "Estimate volume",
@@ -2849,8 +2961,9 @@
    "title": "Extend growing shape patterns",
    "path": "lessons/g4-extend-growing-shape-patterns/",
    "sheet": "lessons/g4-extend-growing-shape-patterns/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #19",
+   "extra": "lessons/g4-extend-growing-shape-patterns/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #37",
    "ccss": "4.OA.C.5"
   },
   {
@@ -2879,6 +2992,7 @@
    "title": "Find fractions equivalent to a non-unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
    "sheet": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/sheet.pdf",
+   "extra": "lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 2",
    "ccss": "4.NF.A.1"
@@ -2889,6 +3003,7 @@
    "title": "Find fractions equivalent to a unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
    "sheet": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/sheet.pdf",
+   "extra": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 1",
    "ccss": "4.NF.A.1"
@@ -2963,8 +3078,8 @@
    "title": "Millimetres and millilitres",
    "path": "lessons/g4-millimetres-and-millilitres/",
    "sheet": "lessons/g4-millimetres-and-millilitres/sheet.pdf",
-   "extra": null,
-   "slides": 16,
+   "extra": "lessons/g4-millimetres-and-millilitres/extra.pdf",
+   "slides": 17,
    "wrm": "WRM Year 5 · Summer Block 5 · Step 2",
    "ccss": "4.MD.A.1"
   },
@@ -3005,6 +3120,7 @@
    "title": "Multiples of 10, 100 and 1,000",
    "path": "lessons/g4-multiples-of-10-100-and-1000/",
    "sheet": "lessons/g4-multiples-of-10-100-and-1000/sheet.pdf",
+   "extra": "lessons/g4-multiples-of-10-100-and-1000/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 10",
    "ccss": "4.OA.B.4"
@@ -3015,8 +3131,9 @@
    "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
    "path": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
    "sheet": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #22",
+   "extra": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #39",
    "ccss": "4.OA.A.2"
   },
   {
@@ -3169,6 +3286,28 @@
    "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
+   "id": "G4_Round_to_1_decimal_place",
+   "grade": "G4",
+   "title": "Round to 1 decimal place",
+   "path": "lessons/g4-round-to-1-decimal-place/",
+   "sheet": "lessons/g4-round-to-1-decimal-place/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 11",
+   "ccss": "5.NBT.A.4"
+  },
+  {
+   "id": "G4_Round_to_the_nearest_whole_number",
+   "grade": "G4",
+   "title": "Round to the nearest whole number",
+   "path": "lessons/g4-round-to-the-nearest-whole-number/",
+   "sheet": "lessons/g4-round-to-the-nearest-whole-number/sheet.pdf",
+   "extra": "lessons/g4-round-to-the-nearest-whole-number/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 10",
+   "ccss": "5.NBT.A.4"
+  },
+  {
    "id": "G4_Short_division",
    "grade": "G4",
    "title": "Short division",
@@ -3241,6 +3380,17 @@
    "slides": 19,
    "wrm": "WRM Year 5 · Summer Block 1 · Step 1",
    "ccss": "4.MD.C.5"
+  },
+  {
+   "id": "G4_Understand_negative_numbers",
+   "grade": "G4",
+   "title": "Understand negative numbers",
+   "path": "lessons/g4-understand-negative-numbers/",
+   "sheet": "lessons/g4-understand-negative-numbers/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Summer Block 4 · Step 1",
+   "ccss": "6.NS.C.6"
   },
   {
    "id": "G5_1_step_function_machines",
@@ -3508,6 +3658,17 @@
    "ccss": "5.NF.B.4.B"
   },
   {
+   "id": "G5_Form_equations",
+   "grade": "G5",
+   "title": "Form equations",
+   "path": "lessons/g5-form-equations/",
+   "sheet": "lessons/g5-form-equations/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 6",
+   "ccss": "6.EE.B.6, 6.EE.B.7"
+  },
+  {
    "id": "G5_Form_expressions",
    "grade": "G5",
    "title": "Form expressions",
@@ -3718,6 +3879,17 @@
    "ccss": "5.NBT.A.3.A"
   },
   {
+   "id": "G5_Recipes",
+   "grade": "G5",
+   "title": "Recipes",
+   "path": "lessons/g5-recipes/",
+   "sheet": "lessons/g5-recipes/sheet.pdf",
+   "extra": "lessons/g5-recipes/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 10",
+   "ccss": "6.RP.A.3"
+  },
+  {
    "id": "G5_Rules_of_divisibility",
    "grade": "G5",
    "title": "Rules of divisibility",
@@ -3748,6 +3920,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 1 · Step 7",
    "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Solve_1_step_equations",
+   "grade": "G5",
+   "title": "Solve 1-step equations",
+   "path": "lessons/g5-solve-1-step-equations/",
+   "sheet": "lessons/g5-solve-1-step-equations/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 7",
+   "ccss": "6.EE.B.7"
   },
   {
    "id": "G5_Solve_multi_step_problems",
@@ -3966,6 +4149,17 @@
    "ccss": "K.G.B.6"
   },
   {
+   "id": "K_Count_backwards_within_10",
+   "grade": "K",
+   "title": "Count backwards within 10",
+   "path": "lessons/k-count-backwards-within-10/",
+   "sheet": "lessons/k-count-backwards-within-10/sheet.pdf",
+   "extra": "lessons/k-count-backwards-within-10/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 8",
+   "ccss": ""
+  },
+  {
    "id": "K_Count_by_making_groups_of_tens",
    "grade": "K",
    "title": "Count by making groups of tens",
@@ -4160,6 +4354,17 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "K_Less_than_greater_than_equal_to",
+   "grade": "K",
+   "title": "Less than, greater than, equal to",
+   "path": "lessons/k-less-than-greater-than-equal-to/",
+   "sheet": "lessons/k-less-than-greater-than-equal-to/sheet.pdf",
+   "extra": "lessons/k-less-than-greater-than-equal-to/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 12",
+   "ccss": ""
+  },
+  {
    "id": "K_Make_equal_groups_grouping",
    "grade": "K",
    "title": "Make equal groups - grouping",
@@ -4180,6 +4385,17 @@
    "slides": 21,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 10",
    "ccss": "K.OA.A.1, 1.OA.D.8"
+  },
+  {
+   "id": "K_Months_of_the_year",
+   "grade": "K",
+   "title": "Months of the year",
+   "path": "lessons/k-months-of-the-year/",
+   "sheet": "lessons/k-months-of-the-year/sheet.pdf",
+   "extra": "lessons/k-months-of-the-year/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 3",
+   "ccss": "K.CC.A.1 (readiness)"
   },
   {
    "id": "K_Number_bonds_to_10",

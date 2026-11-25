@@ -14,7 +14,7 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 
 def D(top, bot, ut, ub, w=None):
-    return dnl2(top, bot, ut, ub, step=110 if len(top) > 3 else 140)
+    return dnl2(top, bot, ut, ub, step=92 if len(top) > 3 else 112, fs=42, gap=66)
 
 
 WARM4 = [

@@ -5,7 +5,7 @@ minus sign (−3, read "negative 3"). Read scales below 0 one mark at a time: af
 Further below 0 is smaller (−10 is less than −1); colder means a smaller number. Pictures are our own: thermometers in
 °C with 0 drawn thick, number lines through 0. Test formats: multiple choice, "circle all that apply", True / False
 with "Explain", ordering. Year build yb66."""
-from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, nline, therm, therms, pick)
+from defs._yb66 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, nline, therm, therms, htherm, pick)
 
 NL = lambda lo, hi, marks=(), step=1: {"k": "numberline", "from": lo, "to": hi, "step": step, "labels": "all", "marks": list(marks)}
 
@@ -27,7 +27,7 @@ L = dict(
     wrm="WRM Year 5 · Summer Block 4 · Step 1",
     prereq=[
         dict(q=wq("Count back. Write the next number.") + big("3, 2, 1, {B}"), a="0", slide="Count back: 3, 2, 1, ___"),
-        dict(q=wq("Read the temperature.", therm(0, 10, 1, 2, value=6, h=220, fs=26)) + fr("{B} °C"), a="6 °C", slide="Read the thermometer."),
+        dict(q=wq("Read the temperature.", htherm(0, 10, 1, 2, value=6)) + fr("{B} °C"), a="6 °C", slide="Read the thermometer."),
         calc("23 − 23 =", "0", "Subtract", "check"),
     ],
     intro=dict(
@@ -38,37 +38,37 @@ L = dict(
         stem="___ is ___ below 0. ___ is colder than ___.",
     ),
     ido=[
-        dict(prompt="Read the temperature. Count down from 0.", svg=therm(-10, 10, 1, 2, value=-3), work=fr("{B} °C"), a="−3 °C",
+        dict(prompt="Read the temperature. Count down from 0.", svg=htherm(-6, 6, 1, 2, value=-3), work=fr("{B} °C"), a="−3 °C",
              notes="Each mark is 1 degree. The red stops 3 marks below 0: −3 °C, “negative 3 degrees”."),
-        dict(prompt="Write the missing numbers.", svg=nline(-6, 6, 1, w=700, fs=32, boxes=[-1, -4, -6]), a="−1, −4, −6",
-             notes="Count back from 0: −1, −2, −3, −4, −5, −6. After 0 comes −1, not −10."),
-        dict(prompt="Which is colder? Circle it.", svg=therms([dict(lo=-10, hi=10, step=1, label_every=2, value=-2, h=260),
-                                                              dict(lo=-10, hi=10, step=1, label_every=2, value=-5, h=260)]),
+        dict(wide=True, prompt="Write the missing numbers.", svg=nline(-5, 3, 1, w=560, fs=34, boxes=[-1, -3, -5]), a="−1, −3, −5",
+             notes="Count back from 0: −1, −2, −3, −4, −5. After 0 comes −1, not −10."),
+        dict(prompt="Which is colder? Circle it.", svg=therms([dict(lo=-6, hi=4, step=1, label_every=2, value=-2, h=260, fs=34),
+                                                              dict(lo=-6, hi=4, step=1, label_every=2, value=-5, h=260, fs=34)]),
              work=f'<p class="frame">{pick("A: −2 °C", "B: −5 °C")}</p>', a="B: −5 °C",
              notes="−5 is further below 0 than −2, so −5 °C is colder. −5 is less than −2."),
     ],
     wedo=[
-        dict(prompt="Read the temperature.", svg=therm(-10, 10, 1, 2, value=-7), work=fr("{B} °C"), a="−7 °C"),
-        dict(prompt="Write the missing numbers. The line counts in 2s.", svg=nline(-10, 10, 2, w=700, fs=32, boxes=[-2, -6]), a="−2, −6"),
+        dict(prompt="Read the temperature.", svg=htherm(-10, 4, 1, 2, value=-7), work=fr("{B} °C"), a="−7 °C"),
+        dict(wide=True, prompt="Write the missing numbers. The line counts in 2s.", svg=nline(-10, 6, 2, w=560, fs=34, boxes=[-2, -6]), a="−2, −6"),
         dict(prompt="Tiny counts down: “2, 1, 0, −10.” Circle True or False. Explain.", work=TF + fr("After 0 comes {B}."),
              a="False. After 0 comes −1. −10 is 10 below 0."),
         dict(prompt="Which is the coldest? Circle it.", work=mc(["−1 °C", "4 °C", "−8 °C", "0 °C"]), a="c) −8 °C"),
     ],
     youdo=[
-        dict(stars=1, prompt="Read the temperature.", svg=therm(-10, 10, 1, 2, value=-4), work=fr("{B} °C"), a="−4 °C"),
-        dict(stars=1, prompt="Write the number at A.", svg=nline(-5, 5, 1, w=640, fs=32, letters=[(-3, "A")]), work=big("A = {B}"), a="−3"),
+        dict(stars=1, prompt="Read the temperature.", svg=htherm(-6, 6, 1, 2, value=-4), work=fr("{B} °C"), a="−4 °C"),
+        dict(stars=1, prompt="Write the number at A.", svg=nline(-5, 5, 1, w=600, fs=32, letters=[(-3, "A")]), work=big("A = {B}"), a="−3"),
         dict(stars=1, prompt="Count back in 1s. Write the next 2 numbers.", work=big("2, 1, 0, {B}, {B}"), a="−1, −2"),
         dict(stars=2, prompt="Circle all the negative numbers.", work=mc(["−6", "6", "0", "−12"]), a="a) −6 and d) −12"),
         dict(stars=2, prompt="Order from coldest to warmest.", work=big("3 °C, −5 °C, −1 °C") + fr("{B}, {B}, {B}"), a="−5 °C, −1 °C, 3 °C"),
-        dict(stars=2, prompt="It is 4 °C. The temperature falls by 6 degrees. Find the new temperature.", svg=nline(-5, 5, 1, w=640, fs=32),
+        dict(stars=2, prompt="It is 4 °C. The temperature falls by 6 degrees. Find the new temperature.", svg=nline(-5, 5, 1, w=600, fs=32),
              work=fr("{B} °C"), a="−2 °C (4 back to 0, then 2 more)"),
-        dict(stars=3, prompt="Find the difference between −3 °C and 4 °C.", svg=nline(-5, 5, 1, w=640, fs=32), work=fr("{B} degrees"),
+        dict(stars=3, prompt="Find the difference between −3 °C and 4 °C.", svg=nline(-5, 5, 1, w=600, fs=32), work=fr("{B} degrees"),
              a="7 degrees (3 up to 0, then 4 more)"),
         dict(stars=3, prompt="Sam says: “−10 is greater than −1, because 10 is greater than 1.” Circle True or False. Explain.",
              work=TF + fr("{B} is greater."), a="False. −1 is greater. −10 is further below 0."),
     ],
     exit=[
-        dict(wide=True, prompt="Read the temperature.", svg=therm(-10, 10, 1, 2, value=-3, h=240), work=fr("{B} °C"), a="−3 °C"),
+        dict(wide=True, prompt="Read the temperature.", svg=htherm(-6, 6, 1, 2, value=-3), work=fr("{B} °C"), a="−3 °C"),
         dict(wide=True, prompt="Which is colder, −2 °C or −5 °C? Circle it. Explain.", work=f'<p class="frame">{pick("−2 °C", "−5 °C")}</p>' + fr("{B} is further below 0."),
              a="−5 °C. −5 is further below 0."),
     ],
@@ -123,8 +123,8 @@ attach(L, {
         N("In this problem we read a temperature below 0.", "The red stops 3 marks below 0. Below 0 is negative: −3 °C.", ["Find 0.", "Count down 1 mark at a time: −1, −2, −3.", "Write −3 °C."],
           "Frame: “It is 3 degrees below 0. −3 °C.”", "Count down with a finger from 0.", "Writing 3 °C. Response: “Is it above or below 0? Write the − sign.”",
           say="“Is it above or below 0?”", tools=[NL(-10, 10, [-3])]),
-        N("In this problem we complete a number line.", "Left of 0 the numbers go −1, −2, −3 ... They are less than 0.", ["Start at 0.", "Count back: −1, −2, −3, −4, −5, −6."],
-          "Frame: “1 less than 0 is −1.”", "Point to each mark from 0.", "Writing 1, 4, 6. Response: “Left of 0, write the − sign.”", tools=[NL(-6, 6)]),
+        N("In this problem we complete a number line.", "Left of 0 the numbers go −1, −2, −3 ... They are less than 0.", ["Start at 0.", "Count back: −1, −2, −3, −4, −5."],
+          "Frame: “1 less than 0 is −1.”", "Point to each mark from 0.", "Writing 1, 4, 6. Response: “Left of 0, write the − sign.”", tools=[NL(-5, 3)]),
         N("In this problem we compare 2 temperatures.", "−5 is 5 below 0. −2 is 2 below 0. −5 is further down, so it is colder.", ["Read A: −2 °C.", "Read B: −5 °C.", "Further below 0: B."],
           "Frame: “−5 °C is colder than −2 °C.”", "Point to how far below 0 each one is.", "Circling A because 2 < 5. Response: “Which red is lower?”",
           tools=[NL(-10, 10, [-2, -5])]),
