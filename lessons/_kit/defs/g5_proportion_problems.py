@@ -136,7 +136,7 @@ attach(L, {
           "Multiplication chart: the 4 column.", "Writing 8 (12 − 4). Response: “Multiply, not subtract.”", tools=[MC(4)]),
         N("In this problem we multiply money.", "2.68 × 3: 2 × 3 = 6, 0.68 × 3 = 2.04, so 8.04.", ["Multiply the whole riyals.", "Multiply the dirhams.", "Add: 8.04."],
           "Frame: “2.68 × 3 = 8.04.”", "Column method on the grid.", "Writing 6.204. Response: “Line up the decimal points.”",
-          tools=[{"k": "column", "op": "×", "a": "2.68", "b": "3"}]),
+          tools=[{"k": "pvchart", "cols": ["O", "t", "h"], "digits": "2.68"}]),
     ],
     "ido": [
         N("In this problem we find the multiplier.", "4 pens to 12 pens is × 3, so the price is × 3 too: QR 8.04.", ["Ring 4 to 12: × 3.", "Do × 3 to QR 2.68.", "QR 8.04."],
@@ -147,7 +147,7 @@ attach(L, {
           "Use 75 dirhams as 3 groups of 25 dh coins.", "Writing QR 0.77 (added 2). Response: “Find 1 roll first.”", tools=[BAR(5, 0.25)]),
         N("In this problem we change the units first.", "0.3 kg = 300 g. 6 cakes to 2 cakes is ÷ 3, so 300 g ÷ 3 = 100 g.",
           ["0.3 kg = 300 g.", "6 to 2 is ÷ 3.", "300 ÷ 3 = 100 g."], "Frame: “Same units first: 0.3 kg = 300 g.”", "A kg to g strip: 1 kg = 1,000 g.",
-          "Writing 0.1. Response: “The answer is in grams.”", tools=[{"k": "convert", "from": "kg", "to": "g", "value": 0.3}]),
+          "Writing 0.1. Response: “The answer is in grams.”", tools=[{"k": "convert", "pair": "kg-g", "rows": [0.3, 1]}]),
     ],
     "wedo": [
         N("In this problem we use a double number line.", "2 to 6 is × 3, so QR 18 × 3 = QR 54.", ["Ring 2 to 6: × 3.", "18 × 3 = 54."],
@@ -180,7 +180,7 @@ attach(L, {
           "Writing QR 7.80 (4.80 + 3). Response: “Find 3 eggs first.”", tell="“Find a helpful number, like 3.”"),
         N("In this problem we change the units.", "0.5 kg = 500 g. 1 cake: 500 ÷ 5 = 100 g. 3 cakes: 300 g.", ["0.5 kg = 500 g.", "500 ÷ 5 = 100.", "3 × 100 = 300 g."],
           "Frame: “Same units first: 0.5 kg = 500 g.”", "A kg to g strip.", "Writing 0.3. Response: “Write grams.”", tell="“Grams, not kilograms.”",
-          reveals="Changes units, then scales. Skip if overloaded.", tools=[{"k": "convert", "from": "kg", "to": "g", "value": 0.5}]),
+          reveals="Changes units, then scales. Skip if overloaded.", tools=[{"k": "convert", "pair": "kg-g", "rows": [0.5, 1]}]),
         N("In this problem we compare 2 shops.", "Find 1 pen in each shop: A 6 ÷ 4 = 1.50, B 8.40 ÷ 6 = 1.40. B is cheaper.",
           ["Shop A: 6 ÷ 4 = 1.50.", "Shop B: 8.40 ÷ 6 = 1.40.", "1.40 is less: Shop B."], "Frame: “1 pen costs QR ___ in Shop ___.”",
           "Do one shop at a time.", "Choosing A (fewer riyals). Response: “Compare 1 pen in each shop.”", tell="“Find 1 pen in each shop.”",

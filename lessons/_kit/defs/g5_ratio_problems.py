@@ -14,8 +14,8 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 WARM4 = [
     calc("8 × 7 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("A side is 4 cm. Enlarge it by scale factor 3.") + big("{B} cm"), "12 cm", "4 cm, scale factor 3. New length?",
-       "Scale factors", "last week"),
+    Wm(wq("It is 3 °C. It gets 5 °C colder. Write the new temperature.") + big("{B} °C"), "−2 °C",
+       "It is 3 °C. It gets 5 °C colder. What is the temperature now?", "Negative numbers", "last week"),
     Wm(wq("2 angles in a triangle are 70° and 50°. Find the third angle.") + big("{B} °"), "60°",
        "A triangle has angles 70° and 50°. Find the third angle.", "Angles", "last month"),
     calc("3/4 of 20 =", "15", "Fractions of amounts", "last term"),
@@ -90,7 +90,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve ratio problems. We find 1 part, then we multiply."
-finish_warm(L, WARM4, "Give a multiplication chart for box 1, a ruler for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a vertical number line from −10 to 10 for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
 
 L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 1 · Step 8 · Ratio problems"
 L["guide_url"] = "https://drive.google.com/file/d/14AEGiv80x3RPHBFZhoJRbWnkYih5htH7/view"
@@ -99,7 +99,7 @@ L["guide"] = guide(
     dnm="multiply, never add: 2 : 3 is the same as 4 : 6 (× 2), not 5 : 6 (+ 3). Find the value of 1 part first.",
     model="Bead groups, then a ratio table with the same arrow on both sides, then a bar model: 1 bar per thing, equal parts.",
     avoid="Sharing a total into a ratio with algebra; the a : b notation without the words “for every”.",
-    strands=["multiplication facts (fluency)", "scale factors (last week)", "angles (last month)", "fractions of amounts (last term)"],
+    strands=["multiplication facts (fluency)", "negative numbers (last week)", "angles (last month)", "fractions of amounts (last term)"],
     checks=["For every 2 red there are 3 blue.", "20 ÷ 4 = 5.", "7 × 5 = 35."],
     gate="if students still add to make a ratio bigger, stop. Build 2 red and 3 blue with counters, then add a whole group: 4 and 6.",
     vocab=[("ratio", "compares 2 amounts: for every 2 red there are 3 blue"), ("part", "1 equal box in a bar model"),

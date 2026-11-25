@@ -207,6 +207,10 @@ def solid(n, m=None, k=None, s=40, label=None, fs=30, fill=None):
                 Y0 = Hd - 5 - h * s - z * d
                 b += _cube(X0, Y0, s, d, fill)
     if label:
+        lw = len(label) * fs * 0.56 + 10
+        if lw > Wd:
+            b = f'<g transform="translate({(lw - Wd) / 2:.1f},0)">{b}</g>'
+            Wd = lw
         b += T(Wd / 2, Hd + fs + 6, label, fs)
         Hd += fs + 16
     return nc(svg._svg(round(Wd), round(Hd), b))
@@ -220,9 +224,13 @@ def flat(n, s=40, label=None, fs=30):
             b += f'<rect x="{5 + c * s}" y="{5 + r * s}" width="{s}" height="{s}" fill="#f6c17a" stroke="{INK}" stroke-width="1.8" data-cell="0"/>'
     Wd = Hd = n * s + 10
     if label:
+        lw = len(label) * fs * 0.56 + 10
+        if lw > Wd:
+            b = f'<g transform="translate({(lw - Wd) / 2:.1f},0)">{b}</g>'
+            Wd = lw
         b += T(Wd / 2, Hd + fs + 6, label, fs)
         Hd += fs + 16
-    return nc(svg._svg(Wd, Hd, b))
+    return nc(svg._svg(round(Wd), round(Hd), b))
 
 
 def side(*pics, gap=50):
