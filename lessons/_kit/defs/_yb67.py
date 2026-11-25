@@ -257,14 +257,15 @@ def tframes(frames, cell=56, gap=30, r=None, lab="0.1", fs=17):
 
 
 def hsq(runs, cell=26, gap=0, cross=0):
-    """a hundred square (1 whole = 100 hundredths): runs = [(count, color)] shaded in order, row by row.
+    """a hundred square (1 whole = 100 hundredths): runs = [(count, color)] shaded in order, down each column in turn
+    (1 column = 1 tenth, as in the Decimal grid tool).
     cross: the last `cross` shaded squares get an X (taken away)."""
     b = ""
     tot = sum(c for c, _ in runs)
     i = 0
     for cnt, col in runs:
         for _ in range(cnt):
-            rr, cc = divmod(i, 10)
+            cc, rr = divmod(i, 10)
             b += f'<rect x="{4 + cc * cell}" y="{4 + rr * cell}" width="{cell}" height="{cell}" fill="{col}" data-cell="0"/>'
             if cross and i >= tot - cross:
                 x, y = 4 + cc * cell, 4 + rr * cell

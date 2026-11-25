@@ -258,10 +258,10 @@
   "checked": "2026-11-24 20:58"
  },
  "PK_My_day_and_night": {
-  "hash": "5a0d3894d0feee9cc19b6247d3adcad7602eef92ff269fe1488a667969bb94eb",
+  "hash": "69ba8072888cd0684f08c477bb6e10fcece710b923ea6eb35758c10b17d07469",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:57"
+  "checked": "2026-11-25 01:05"
  },
  "PK_Compare_mass": {
   "hash": "74de6985c9fc5b824420c58633b26b5aad188b98200bacb59d366c2815546cb5",
@@ -561,10 +561,10 @@
   "checked": "2026-11-24 22:51"
  },
  "PK_Bonds_to_10_3_parts": {
-  "hash": "675e7bf92708afd69b7858738c455d82e7cca8c9e2fac8693b664f93f1f5a5ee",
+  "hash": "0ec33aed68c68df0a8b5fd0a27edad62174a9b7a52e0c2123c03167b07946c4d",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:55"
+  "checked": "2026-11-25 01:03"
  },
  "PK_Continue_patterns_beyond_10_14_20": {
   "hash": "77a54e146ae32df37ca26ce7369cdbee588a4f15b1e6e74b5431332e0da7d12d",
@@ -887,16 +887,16 @@
   "checked": "2026-11-24 22:42"
  },
  "PK_Combine_shapes_with_4_sides": {
-  "hash": "bafa930a13b8282d49e163b6f4c9ae7f733b3b4f60ac2f0666d6cf2c7d43f37c",
+  "hash": "f815e8ab8124736d47719eacd50916d72b35f1d1e01a4c933f7bc8964ee1c6e7",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:56"
+  "checked": "2026-11-25 01:04"
  },
  "PK_Identify_a_set": {
-  "hash": "93fc9cbac1cab5d3260db44f42f20495015fdfa70e31731c2eafe2765a397d6a",
+  "hash": "1f7218bbea013578e1a5b2d369595e12505c85880d92aba59d8ab109065b7eb4",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:57"
+  "checked": "2026-11-25 01:05"
  },
  "G5_The_first_quadrant": {
   "hash": "14424085d394a63e5fdc4a470a32b2eb9584f77d7ae9582dac6e486ea0c76f9a",
@@ -1030,16 +1030,16 @@
   "checked": "2026-11-25 00:49"
  },
  "PK_Build_numbers_beyond_10_14_20": {
-  "hash": "1539871d2885a32f95e5cf72635ae228718e5bd883848de64b06a7cd02c1ce8e",
+  "hash": "2b46a3f05151962a16514ed5522a9fd9336757ef158ff7429c2c2c771c1abc41",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:55"
+  "checked": "2026-11-25 01:04"
  },
  "PK_Find_1_2_and_3": {
-  "hash": "691e174b180a829a13d7ab802d73727626e2124b8422f4f937590bee7402d252",
+  "hash": "fc76480c229b283c21b4d1b897a5b713a3f7e91f9d7608780dbc1bcc6c73e841",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:57"
+  "checked": "2026-11-25 01:05"
  },
  "G5_Form_expressions": {
   "hash": "551a5ce6bcc853089bd7bb70c1f5d09be7a52b0c533102eb5909724d26a3c906",
@@ -2074,10 +2074,12 @@
   "checked": "2026-11-24 22:50"
  },
  "G2_The_4_times_table": {
-  "hash": "a7388492a3f8763a747a71971a34c862a3da6b8ea0750f4d573403a87b1e7a5d",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 22:50"
+  "hash": "7c692f93b2240874891710691605a9349511dc95026d22b08da731cf5c7088b1",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (check_layout timed out)"
+  ],
+  "checked": "2026-11-25 01:03"
  },
  "G5_Form_ordered_pairs": {
   "hash": "13472a11ca4ccdf23a033ae7c655f930c05a07e4e1ee15cece4c6128d80ac3c5",

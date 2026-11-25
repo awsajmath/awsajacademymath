@@ -529,6 +529,17 @@
    "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
   },
   {
+   "id": "G1_Measure_in_litres",
+   "grade": "G1",
+   "title": "Measure in litres",
+   "path": "lessons/g1-measure-in-litres/",
+   "sheet": "lessons/g1-measure-in-litres/sheet.pdf",
+   "extra": "lessons/g1-measure-in-litres/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 7",
+   "ccss": "3.MD.A.2"
+  },
+  {
    "id": "G1_Measure_in_metres",
    "grade": "G1",
    "title": "Measure in meters",
@@ -1279,6 +1290,17 @@
    "extra": "lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/extra.pdf",
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 8",
+   "ccss": "2.MD.B.6, 3.MD.A.2"
+  },
+  {
+   "id": "G2_Measure_capacity_and_volume_in_millilitres",
+   "grade": "G2",
+   "title": "Measure capacity and volume in millilitres",
+   "path": "lessons/g2-measure-capacity-and-volume-in-millilitres/",
+   "sheet": "lessons/g2-measure-capacity-and-volume-in-millilitres/sheet.pdf",
+   "extra": "lessons/g2-measure-capacity-and-volume-in-millilitres/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 7",
    "ccss": "2.MD.B.6, 3.MD.A.2"
   },
   {
@@ -2560,6 +2582,17 @@
    "ccss": "3.NF.A.1, 4.NF.C.6"
   },
   {
+   "id": "G3_Tenths_on_a_number_line",
+   "grade": "G3",
+   "title": "Tenths on a number line",
+   "path": "lessons/g3-tenths-on-a-number-line/",
+   "sheet": "lessons/g3-tenths-on-a-number-line/sheet.pdf",
+   "extra": "lessons/g3-tenths-on-a-number-line/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 4 · Step 4",
+   "ccss": "3.NF.A.2, 4.NF.C.6"
+  },
+  {
    "id": "G3_Thousands",
    "grade": "G3",
    "title": "Thousands",
@@ -3189,6 +3222,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Percentages_as_decimals",
+   "grade": "G4",
+   "title": "Percentages as decimals",
+   "path": "lessons/g4-percentages-as-decimals/",
+   "sheet": "lessons/g4-percentages-as-decimals/sheet.pdf",
+   "extra": "lessons/g4-percentages-as-decimals/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 14",
+   "ccss": "4.NF.C.6, 6.RP.A.3"
+  },
+  {
    "id": "G4_Perimeter_of_polygons",
    "grade": "G4",
    "title": "Perimeter of polygons",
@@ -3198,6 +3242,17 @@
    "slides": 16,
    "wrm": "WRM Year 5 · Spring Block 4 · Step 3",
    "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G4_Perimeter_of_rectangles",
+   "grade": "G4",
+   "title": "Perimeter of rectangles",
+   "path": "lessons/g4-perimeter-of-rectangles/",
+   "sheet": "lessons/g4-perimeter-of-rectangles/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-rectangles/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 1",
+   "ccss": "4.MD.A.3, 3.MD.D.8"
   },
   {
    "id": "G4_Perimeter_of_rectilinear_shapes",

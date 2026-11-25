@@ -1079,7 +1079,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             aw0 = max([int(x) for x in re.findall(r'data-aw="(\d+)"', u)] or [0])
             if aw0: bwf = max(bwf, aw0 * .52 + .6, 2.5 * H_ / F)     # a word or expression answer: wide, at least 2.5 x the box height
-            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6, 2.5 * H_ / F) if b.group(2) else bw:.2f}em"></span>', u.strip())
+            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}{" wbx" if b.group(2) else ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6) if b.group(2) else bw:.2f}em"></span>', u.strip())
             aw = max([int(x) for x in re.findall(r'data-aw="(\d+)"', ''.join(re.findall(r'<span class="box[^>]*>', u)))] or [0])
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
@@ -1149,6 +1149,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
+        # word and expression answers: at least 2.5 x the box height wide, for handwriting
+        html = re.sub(r'(<span class="box[^"]*\bwbx\b[^"]*" style="width:)max\(', lambda m: m.group(1) + f'max({2.5 * H_:.1f}mm, ', html)
         if digits and wordyf and f < FD:                                # a number unit beside a lead sentence keeps its full size
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
