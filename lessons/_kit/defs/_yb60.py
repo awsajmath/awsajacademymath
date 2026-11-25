@@ -178,6 +178,7 @@ def sline(degs, labels, R=200, fs=42, right=(), letters=None):
 def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, fs=32, verts=None, flip=False):
     """a triangle drawn from its base angles A (left) and B (right), base horizontal at the bottom. labels: at
     (left, right, top). ticks: {side: n} with sides 0 = base, 1 = right side, 2 = left side."""
+    A, B = min(max(A, 33), 62), min(max(B, 33), 62)       # drawn not to scale: no very thin triangles
     C = 180 - A - B
     a, bb = math.radians(A), math.radians(B)
     # top vertex from the left corner: distance along the left side
@@ -191,11 +192,11 @@ def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, f
 
 
 # ---------------------------------------------------------------- tables
-def ttable(head, rows, cw=None, rh=62, fs=34, hfill="#dcebfa", lfill="#eef5ec"):
+def ttable(head, rows, cw=None, rh=64, fs=40, hfill="#dcebfa", lfill="#eef5ec"):
     """a two-way table. head: column titles (first is the corner, often ""). rows: [[label, cells...]]. A cell that
     is None is an empty write-in box; "a", "b"... are red letters to find. The first column is shaded."""
     nc_ = len(head)
-    cw = cw or [170] + [140] * (nc_ - 1)
+    cw = cw or [165] + [110] * (nc_ - 1)
     Wd, Hd = sum(cw) + 8, rh * (len(rows) + 1) + 8
     b = ""
     write = False
@@ -210,7 +211,9 @@ def ttable(head, rows, cw=None, rh=62, fs=34, hfill="#dcebfa", lfill="#eef5ec"):
             else:
                 b += f'<rect x="{x}" y="{y}" width="{cw[c]}" height="{rh}" fill="{f}" stroke="{INK}" stroke-width="2.4" data-cell="0"/>'
                 red = str(t) in ("a", "b", "c", "d", "?")
-                b += T(x + cw[c] / 2, y + rh / 2 + fs * 0.35, t, fs if r and c else fs - 4, fill=RED if red else INK,
+                f0 = fs if r and c else (fs - 6 if c else fs - 8)
+                f0 = min(f0, (cw[c] - 12) / (0.56 * max(1, len(str(t)))))
+                b += T(x + cw[c] / 2, y + rh / 2 + f0 * 0.35, t, round(f0, 1), fill=RED if red else INK,
                        w="700" if (r == 0 or c == 0 or red) else "400")
             x += cw[c]
         y += rh
