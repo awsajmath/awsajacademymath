@@ -130,9 +130,21 @@ def net(kind, cell=90, cols=None, nums=False, fill="#cfe3f7"):
     return nc(svg._svg(round(2 * pad + (max(xs) - mx) * cell), round(2 * pad + (max(ys) - my) * cell), b))
 
 
-def nets_row(kinds, cell=40, gap=40, fs=40, letters=True):
-    """several nets side by side (bottoms lined up), a big letter A, B, C under each."""
-    return raw_row([net(k, cell=cell) for k in kinds], gap=gap, fs=fs, letters=letters)
+def nets_row(kinds, cell=50, gap=50, fs=44, per=4, letters=True):
+    """nets laid out in a grid (`per` in a row), each in an equal slot, a big letter A, B, C under each."""
+    pics = [net(k, cell=cell) for k in kinds]
+    sw = max(_wh(p)[0] for p in pics)
+    sh = max(_wh(p)[1] for p in pics)
+    b = ""
+    for i, p in enumerate(pics):
+        r, c = divmod(i, per)
+        w_, h_ = _wh(p)
+        x0, y0 = c * (sw + gap), r * (sh + fs + 40)
+        inner, _ = place(p, x0 + (sw - w_) / 2, y0 + (sh - h_) / 2)
+        b += inner + (T(x0 + sw / 2, y0 + sh + fs + 6, "ABCDEF"[i], fs) if letters else "")
+    rows = (len(pics) + per - 1) // per
+    cols = min(per, len(pics))
+    return nc(svg._svg(round(cols * (sw + gap) - gap), round(rows * (sh + fs + 40) - 20), b))
 
 
 def solids_row(kinds, size=130, gap=44, fs=30, names=None):
@@ -239,3 +251,30 @@ def pct_table(rows, head=("Color", "Percent"), cw=(220, 170), rh=58, fs=32):
                 b += T(x + cw[j] / 2, y + rh * 0.66, v, fs)
             x += cw[j]
     return svg._svg(Wd, Hd, b)
+
+
+# ---------------------------------------------------------------- G4: difference through zero
+def aline(lo, hi, step=1, label_every=None, arcs=(), w=680, fs=28, top=96, **k):
+    """a number line (negative numbers with a true minus) with labeled jump arcs above it: arcs = [(a, b, label)]
+    (label None = an empty box to write in, "" = no label)."""
+    s = nline(lo, hi, step, label_every=label_every, w=w, fs=fs, top=top, **k)
+    edge = max(34, max(len(num(lo)), len(num(hi))) * fs * 0.3 + 10)
+    x0, x1 = edge, w - edge
+    X = lambda v: x0 + (v - lo) * (x1 - x0) / (hi - lo)
+    b = ""
+    cols = [BLU, ORANGE, GRN]
+    for i, (a, c, lab) in enumerate(arcs):
+        xa, xc = X(a), X(c)
+        hgt = min(top - 40, max(22, abs(xc - xa) * 0.32))
+        col = cols[i % 3]
+        b += (f'<path d="M{xa:.1f},{top - 4} Q{(xa + xc) / 2:.1f},{top - 4 - 2 * hgt:.1f} {xc:.1f},{top - 4}" fill="none" '
+              f'stroke="{col}" stroke-width="3.6"/>')
+        d = 8 if c > a else -8
+        b += f'<polygon points="{xc:.1f},{top - 4} {xc - d:.1f},{top - 17} {xc - d * 0.2:.1f},{top - 18}" fill="{col}"/>'
+        ym = top - 4 - hgt - 8
+        if lab is None:
+            b += (f'<rect x="{(xa + xc) / 2 - 30:.1f}" y="{ym - fs * 1.25:.1f}" width="60" height="{fs * 1.4:.1f}" rx="5" fill="white" '
+                  f'stroke="#555" stroke-width="2.2"/>')
+        elif lab != "":
+            b += T((xa + xc) / 2, ym, lab, fs, fill=col)
+    return s[:s.rindex('</svg>')] + b + '</svg>'
