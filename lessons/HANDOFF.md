@@ -206,3 +206,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - Live (main): publish loop lessons/_kit/publish_main.py (gate v7). Re-run: `cd lessons/_kit && python3 publish_main.py -j 4 --every 15`. Checker caches: branches chkb0-5 (publisher reads origin/chk* automatically).
 - Content QA wave 2 (qa3-qa6) was interrupted; qa3-qa5 partially merged; logs in lessons/_kit/handoff/team/qa/.
 - Next steps: 1) finish round 7 renderer fixes + re-render the 210; 2) content fix teams on what still fails; 3) finish QA wave 2 (QA2.md); 4) merge any remaining yb*/qa* branches; 5) rebuild unit books (lessons/_kit/build_books.py) and host them (Drive suggested); 6) Tim decisions listed above in this file.
+- Round 7 renderer edits (unfinished, in the tree): see lessons/_kit/handoff/team/qa/round7_status.md. Samples 0 FAIL; calc-cell grid rule untested; re-render of the 210 stopped partway.
