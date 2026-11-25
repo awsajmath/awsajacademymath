@@ -1,0 +1,184 @@
+"""Grade 1 · Write numbers to 100 in expanded form.
+Sources: WRM Y2 Autumn Block 1 (Place value) Step 8 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub). A 2-digit number written as the value of its tens plus the value of its ones: 53 = 5 tens + 3 ones
+= 50 + 3 (not 5 + 3). Tens rods and ones cubes, then the part-whole model, then the number sentence; + can sit on
+either side of = (84 = 4 + 80). Pictures are our own.
+CCSS test items (1.NBT.B.2, 2.NBT.A.3): a base-ten picture (8 tens + 1 one): write the tens and ones; draw your own
+base-ten picture; expanded form to standard form and back; "Explain why 45 = 40 + 5". Test formats: circle all that
+apply, multiple choice, True / False with "Explain". Year build yb72."""
+import svg
+from lessons import coins_svg
+from defs._yb72 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc, W, INK
+from defs._yb01 import tens_ones
+from defs.g1_partition_numbers_to_100 import PW
+
+BUN = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
+TO = lambda t, o, s=20: nc(tens_ones(t, o, s=s))
+
+
+def drawbox(w=420, h=200, label="Draw here."):
+    """an empty frame to draw tens and ones in."""
+    b = (f'<rect x="4" y="4" width="{w}" height="{h}" rx="10" fill="white" stroke="#7a8794" stroke-width="2.4" stroke-dasharray="9 6"/>'
+         f'<text x="16" y="32" font-family="Andika, sans-serif" font-size="20" fill="#7a8794">{label}</text>')
+    return W(svg._svg(w + 8, h + 8, b))
+
+
+WARM4 = [
+    calc("8 + 5 =", "13", "Addition facts", "fluency"),
+    calc("14 − 6 =", "8", "Subtract across 10", "last week"),
+    Wm(wq("Count the tens and ones.", TO(6, 2, 16), "{B}"), "62", "6 tens and 2 ones. What number?", "Place value", "last month"),
+    Wm(wq("Count the coins.", coins_svg([10, 10, 10, 5]), "{B} dirhams"), "35 dirhams", "Count the coins: 10 dh, 10 dh, 10 dh, 5 dh.",
+       "Money", "last term"),
+]
+
+L = dict(
+    id="G1_Write_numbers_to_100_in_expanded_form", warm_h=30, check_h=46,
+    tools=["bundles", "partwhole", "pvchart", "hundred"],
+    grade="Grade 1",
+    title="Write numbers to 100 in expanded form",
+    ican="I can write a number to 100 in expanded form.",
+    ccss="1.NBT.B.2, 2.NBT.A.3",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 8",
+    prereq=[
+        dict(q=wq("Count the tens and ones.", TO(5, 3, 16), "{B} tens {B} ones"), a="5 tens 3 ones", slide="How many tens? How many ones?"),
+        dict(q=big("50 + 3 = {B}"), a="53", slide="50 + 3 = ___"),
+        dict(q=big("4 tens = {B}"), a="40", slide="4 tens = ___"),
+    ],
+    intro=dict(
+        vocab=[("expanded form", "a number written as tens + ones: 50 + 3"), ("value", "what a digit is worth: the 5 in 53 is 50"),
+               ("is equal to", "the same as: ="), ],
+        svg=svg.side_by_side(TO(5, 3), PW(53, [50, 3], r=46), gap=60),
+        rule="53 is 5 tens and 3 ones. 53 = 50 + 3. Write what each digit is worth.",
+        stem="___ is equal to ___ plus ___.",
+    ),
+    ido=[
+        dict(prompt="How many tens? How many ones? Complete.", svg=TO(5, 3), work=frs("53 = {B} tens + {B} ones", "53 = {B} + {B}"),
+             a="5 tens + 3 ones; 50 + 3", notes="Count the tens: 5 tens is 50. Count the ones: 3. 53 is equal to 50 plus 3."),
+        dict(prompt="Complete.", svg=TO(7, 6), work=big("76 = {B} + {B}"), a="70 + 6",
+             notes="7 tens is 70, 6 ones is 6. 76 = 70 + 6. The 7 is worth 70, so we write 70, not 7."),
+    ],
+    wedo=[
+        dict(prompt="How many tens? How many ones? Write the number.", svg=TO(8, 1),
+             work=frs("{B} tens {B} ones", "{B} + {B} = {B}"), a="8 tens 1 one; 80 + 1 = 81"),
+        dict(prompt="Complete.", svg=PW(44, [40, 4], r=50), work=big("44 = {B} + {B}"), a="40 + 4"),
+        dict(prompt="Alex says the missing number is 48. Circle True or False. Find the number.", work=TF + big("{B} = 4 + 80"),
+             a="False. 4 + 80 = 84."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete.", svg=TO(3, 6), work=big("36 = {B} + {B}"), a="30 + 6"),
+        dict(stars=1, prompt="Complete.", svg=PW(29, [20, 9], r=50), work=big("29 = {B} + {B}"), a="20 + 9"),
+        dict(stars=1, prompt="Write the number.", work=big("60 + 7 = {B}"), a="67"),
+        dict(stars=2, prompt="Write 45 in expanded form.", work=big("45 = {B} + {B}"), a="40 + 5"),
+        dict(stars=2, prompt="Draw 47 with tens and ones. Then complete.", svg=drawbox(), work=big("47 = {B} + {B}"),
+             a="4 tens and 7 ones; 40 + 7"),
+        dict(stars=2, prompt="Circle all that are equal to 58.", work=choices(["50 + 8", "5 + 8", "8 + 50", "80 + 5"]),
+             a="50 + 8 and 8 + 50"),
+        dict(stars=3, prompt="Explain why 45 = 40 + 5.", work=frs("45 has {B} tens and {B} ones.", "4 tens is {B}."),
+             a="4 tens and 5 ones; 4 tens is 40, so 45 = 40 + 5"),
+        dict(stars=3, prompt="Which is equal to 93? Circle it.", work=mc(["9 + 3", "90 + 3", "30 + 9"]), a="b) 90 + 3"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write 68 in expanded form.", work=big("68 = {B} + {B}"), a="60 + 8"),
+        dict(wide=True, prompt="Is 7 + 60 = 76? Circle True or False.", work=TF, a="False. 7 + 60 = 67."),
+    ],
+)
+L["student_intro"] = "In this lesson we will write numbers to 100 in expanded form. We write what each digit is worth: 53 = 50 + 3."
+finish_warm(L, WARM4, "Give counters for box 1, a ten frame for box 2, tens rods and ones cubes for box 3 and real 10 dh and 5 dh coins for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 8 · Write numbers to 100 in expanded form"
+L["guide_url"] = "https://drive.google.com/file/d/12ap5qPwHMWDR1NkBlxlK1d74rV-Kmq1a/view"
+L["guide"] = guide(
+    one="We write a 2-digit number in expanded form, the value of the tens plus the value of the ones: “53 is equal to 50 plus 3.”",
+    dnm="write the VALUE of each digit (50, not 5), joined by +. Read = as “is equal to”, never “makes”.",
+    model="Tens rods and ones cubes, then the part-whole model, then the number sentence beside it.",
+    avoid="Writing 45 = 4 + 5 (digits, not values); reading = as “makes”; column addition and 3-digit numbers.",
+    strands=["addition facts (fluency)", "subtract across 10 (last week)", "place value (last month)", "money (last term)"],
+    checks=["53 is 5 tens and 3 ones.", "50 + 3 = 53.", "4 tens = 40."],
+    gate="if a student cannot say “53 is 5 tens and 3 ones” or what the 5 is worth, stop. Build 53 with tens rods and ones cubes first.",
+    vocab=[("expanded form", "a number written as tens + ones: 50 + 3"), ("value", "what a digit is worth: the 5 in 53 is 50"),
+           ("is equal to", "the same as: =")],
+    words=["“How many tens? How many ones?”", "“What is the tens digit worth?”", "“How do you write that as a number sentence?”",
+           "“How does the part-whole model match the sentence?”"],
+    routine="Count the tens, count the ones, write ___ tens + ___ ones, write the values, say the sentence.",
+    route=["Read the number as tens and ones.", "Write ___ tens + ___ ones.", "Write the values: 50 + 3, not 5 + 3.",
+           "Say “53 is equal to 50 plus 3.”", "Match the part-whole model to the sentence (We Do).", "Then + on either side: 84 = 4 + 80."],
+    ido_watch=["<b>45 = 4 + 5:</b> “The 4 is in the tens. What is it worth? 40.”", "<b>Says “makes”:</b> “= means is equal to. Say it again.”"],
+    talk="Partner A points to the tens and says the value. Partner B points to the ones and says the value. Both say the sentence.",
+    wedo_watch=["<b>Agrees with Alex (48):</b> “Read 4 + 80. What is 80 + 4?”", "<b>Swaps tens and ones (18 for 81):</b> “Count the rods first.”"],
+    stuck="Use tens rods and ones cubes. Write “___ tens + ___ ones” first, then the values.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
+    skip="Protect: 53 = 50 + 3 said and written. Leave the Explain why and the multiple choice (★★★) until it is secure.",
+    exits=["68 = 60 + 8.", "7 + 60 = 76 is False (7 + 60 = 67)."],
+    show="Show “___ = 4 + 80” and Alex's answer 48. “Is Alex right? What is the missing number?”",
+    stems="“___ is equal to ___ plus ___.” “The ___ is worth ___.” “___ is a part, ___ is a part, the whole is ___.”",
+    support="Tens rods and ones cubes, a part-whole mat, a place value chart, a hundred square.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: expanded form, value and is equal to.",
+                      point="53 is 5 tens and 3 ones. 5 tens is worth 50, so 53 = 50 + 3. Expanded form shows the value of each digit.",
+                      ell="Point to the 5 rods: “50”. Point to the 3 cubes: “3”. Students echo “53 is equal to 50 plus 3.”",
+                      student="“53 is equal to 50 plus 3.” Choral, partner, alone.",
+                      tier2="Build 53 with tens rods and ones cubes. Pull the rods to one side: 50. The cubes: 3.",
+                      watch="Students who write 5 + 3. Response: “5 + 3 is 8. What is the 5 in 53 worth?”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we count tens and ones.", "5 rods are 5 tens, 3 cubes are 3 ones: that is 53.", ["Count the rods.", "Count the cubes."],
+          "Frame: “There are ___ tens and ___ ones.”", "Touch each rod as you count.", "Counting each rod as 1 one. Response: “A rod is 1 ten.”",
+          tools=[BUN(5, 3)]),
+        N("In this problem we join tens and ones.", "50 is 5 tens, 3 is 3 ones: together 53.", ["Read 50.", "Add 3 ones."], "Frame: “50 + 3 = ___.”",
+          "Tens rods and ones cubes.", "Writing 8 (5 + 3). Response: “50 is 5 tens. Show it.”", tools=[BUN(5, 3)]),
+        N("In this problem we find the value of tens.", "4 tens is 10, 20, 30, 40.", ["Count in 10s 4 times."], "Frame: “4 tens is ___.”",
+          "Count 4 rods in 10s.", "Writing 4. Response: “Count in 10s: 10, 20, 30, 40.”", tools=[BUN(4, 0)]),
+    ],
+    "ido": [
+        N("In this problem we write 53 two ways.", "5 tens and 3 ones. The 5 tens are worth 50. So 53 = 50 + 3.",
+          ["Count the tens: 5.", "Count the ones: 3.", "Write 5 tens + 3 ones.", "Write 50 + 3."], "Frame: “53 is equal to 50 plus 3.”",
+          "Tens rods and ones cubes.", "Writing 5 + 3. Response: “What is 5 tens worth?”", say="“What is the same? What is different?”",
+          tools=[BUN(5, 3), PWT(53, [50, 3])]),
+        N("In this problem we write 76 in expanded form.", "7 tens is 70, 6 ones is 6. 76 = 70 + 6.", ["Count the tens.", "Write the value: 70.", "Write the ones: 6."],
+          "Frame: “76 is equal to ___ plus ___.”", "Count rods in 10s.", "Writing 7 + 6. Response: “The 7 is in the tens. It is worth 70.”",
+          tools=[BUN(7, 6)]),
+    ],
+    "wedo": [
+        N("In this problem we count a base-ten picture.", "8 rods and 1 cube: 8 tens and 1 one. 80 + 1 = 81.", ["Count the rods: 8.", "Count the cubes: 1.", "80 + 1 = 81."],
+          "Frame: “There are ___ tens and ___ one.”", "Count the rods in 10s.", "Writing 18. Response: “The tens come first.”", tools=[BUN(8, 1)]),
+        N("In this problem we use a part-whole model.", "44 has parts 40 and 4. 44 = 40 + 4.", ["Read the parts.", "Write the sentence."],
+          "Frame: “44 is equal to ___ plus ___.”", "Part-whole mat with rods and cubes.", "Writing 4 + 4. Response: “Which 4 is the tens?”",
+          tools=[PWT(44, [40, 4])]),
+        N("In this problem we test Alex.", "4 + 80: 80 is 8 tens, 4 is 4 ones. That is 84, not 48.", ["Read each part.", "Tens first: 80.", "84. Circle False."],
+          "Frame: “Alex is wrong because ___.”", "Build 80 and 4 with rods and cubes.", "Agreeing with Alex. Response: “Which part is the tens?”",
+          tools=[BUN(8, 4)]),
+    ],
+    "youdo": [
+        N("In this problem we write 36.", "3 tens is 30, 6 ones is 6. 36 = 30 + 6.", ["Count the tens.", "Count the ones.", "Write the values."],
+          "Frame: “36 is equal to ___ plus ___.”", "Tens rods and ones cubes.", "Writing 3 + 6. Response: “What are 3 tens worth?”",
+          tell="“Write what each digit is worth.”", tools=[BUN(3, 6)]),
+        N("In this problem we read a part-whole model.", "The parts are 20 and 9. 29 = 20 + 9.", ["Read the parts.", "Write the sentence."],
+          "Frame: “29 is equal to ___ plus ___.”", "Point to each part.", "Writing 2 + 9. Response: “Look at the part: 20.”",
+          tell="“The parts are in the circles.”", tools=[PWT(29, [20, 9])]),
+        N("In this problem we write the number.", "60 is 6 tens, 7 is 7 ones: 67.", ["6 tens.", "7 ones.", "67."], "Frame: “60 + 7 = ___.”",
+          "Build it with rods and cubes.", "Writing 607. Response: “6 tens and 7 ones. How many digits?”", tell="“Tens digit first, then ones.”",
+          tools=[BUN(6, 7)]),
+        N("In this problem we write 45 in expanded form.", "4 tens is 40, 5 ones is 5. 45 = 40 + 5.", ["Find the tens: 40.", "Find the ones: 5."],
+          "Frame: “45 is equal to ___ plus ___.”", "Place value chart.", "Writing 4 + 5. Response: “4 + 5 is 9, not 45.”", tell="“The tens part ends in 0.”",
+          tools=[BUN(4, 5)]),
+        N("In this problem we draw 47.", "Draw 4 rods (sticks) and 7 cubes (dots). 47 = 40 + 7.", ["Draw 4 tens.", "Draw 7 ones.", "Write 40 + 7."],
+          "Frame: “I drew ___ tens and ___ ones.”", "Show how to draw a rod as a long stick and a cube as a dot.",
+          "Drawing 47 cubes. Response: “Draw a ten as 1 stick.”", tell="“A stick is 10. A dot is 1.”", tools=[BUN(4, 7)]),
+        N("In this problem we circle all that are equal to 58.", "58 = 50 + 8. 8 + 50 is the same (order does not matter). 5 + 8 = 13, 80 + 5 = 85.",
+          ["Read each one.", "Find the value.", "Circle every one that is 58."], "Frame: “___ is equal to 58.”", "Rods and cubes for each.",
+          "Circling 5 + 8. Response: “5 + 8 is 13.”", tell="“There can be more than 1 answer.”"),
+        N("In this problem we explain.", "45 has 4 tens and 5 ones. 4 tens is 40, so 45 = 40 + 5.", ["Count the tens and ones.", "Write the value of the tens."],
+          "Frame: “45 has ___ tens and ___ ones. 4 tens is ___.”", "Build 45 with rods and cubes.", "Writing 4. Response: “4 tens: count 10, 20, 30, 40.”",
+          tell="“Use the frame.”", tools=[BUN(4, 5)], reveals="Explains expanded form with place value."),
+        N("In this problem we choose the expanded form.", "93 is 9 tens and 3 ones: 90 + 3.", ["Find the tens value: 90.", "Find the ones: 3.", "Circle b)."],
+          "Frame: “93 is equal to ___ plus ___.”", "Place value chart.", "Circling 9 + 3. Response: “9 + 3 is 12.”", tell="“Check each one.”"),
+    ],
+    "exit": [
+        N("In this problem we write 68 in expanded form.", "68 = 60 + 8.", ["Tens, then ones."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 6 + 8. Note it.", reveals="Writes values, not digits."),
+        N("In this problem we test a sentence.", "7 + 60 is 67, not 76.", ["Find 7 + 60.", "Compare with 76."], "Read the question aloud.", "Read aloud.",
+          "Circling True. Note it.", reveals="Reads both sides of = by value."),
+    ],
+})

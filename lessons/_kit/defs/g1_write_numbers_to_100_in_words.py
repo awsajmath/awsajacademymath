@@ -1,0 +1,212 @@
+"""Grade 1 · Write numbers to 100 in words.
+Sources: WRM Y2 Autumn Block 1 (Place value) Step 6 teaching slides, worksheet and its Guide D teaching guide
+(Curriculum Hub). A number to 100 is written as its tens word and its ones word joined with a hyphen: 7 tens =
+seventy, 6 ones = six, 76 = seventy-six. Teens are one word; multiples of 10 have no ones word; twenty, thirty, forty,
+fifty are special. A word bank (numerals over words) stays on the sheet. Pictures are our own.
+CCSS test items (1.NBT.A.1, 2.NBT.A.3): words to numerals and numerals to words; count a big picture of single cubes in
+rows of 10 with a short last row and write how many. Test formats: multiple choice, circle all that apply,
+True / False with "Explain". Year build yb72."""
+import svg
+from lessons import lines
+from defs._yb72 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc, T, INK
+from defs._yb01 import tens_ones
+from defs.g1_partition_numbers_to_100 import PW
+from defs._k_w09 import trk
+
+BUN = lambda t, o: {"k": "bundles", "tens": t, "ones": o}
+PWT = lambda whole, parts: {"k": "partwhole", "whole": whole, "parts": parts}
+TO = lambda t, o, s=20: nc(tens_ones(t, o, s=s))
+WL = lines(1)
+
+ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"]
+TENS = ["", "ten", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+
+
+def word(n):
+    if n == 100: return "one hundred"
+    if n < 10: return ONES[n] or "zero"
+    if n < 20: return ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"][n - 10]
+    t, o = divmod(n, 10)
+    return TENS[t] + ("-" + ONES[o] if o else "")
+
+
+def bank(cw=96, rh=58, fs=21):
+    """a word bank: the ones words 1 to 9 on top, the tens words 10 to 90 below (numeral over word)."""
+    b = ""
+    for r, (vals, fill) in enumerate((([1, 2, 3, 4, 5, 6, 7, 8, 9], "#fde7e4"), ([10, 20, 30, 40, 50, 60, 70, 80, 90], "#fdf3cf"))):
+        for c, v in enumerate(vals):
+            x, y = 4 + c * cw, 4 + r * rh
+            b += (f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="{fill}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+                  + T(x + cw / 2, y + rh * 0.42, str(v), fs + 2) + T(x + cw / 2, y + rh * 0.84, word(v), fs, w="400"))
+    return svg._svg(8 + 9 * cw, 8 + 2 * rh, b)
+
+
+def cubes(n, s=30, gap=4, per=10):
+    """n single cubes in rows of 10 (the last row short): count them all."""
+    b = ""
+    for i in range(n):
+        r, c = divmod(i, per)
+        x, y = 4 + c * (s + gap) + (8 if c >= 5 else 0), 4 + r * (s + gap + 4)
+        b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#4f9bd9" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+    rows = (n + per - 1) // per
+    return svg._svg(8 + per * (s + gap) + 8, 8 + rows * (s + gap + 4), b)
+
+
+WARM4 = [
+    calc("9 + 4 =", "13", "Addition facts", "fluency"),
+    calc("15 − 7 =", "8", "Subtract across 10", "last week"),
+    Wm(wq("Count the tens and ones.", TO(4, 7, 16), "{B}"), "47", "4 tens and 7 ones. What number?", "Place value", "last month"),
+    Wm(wq("Count in 10s. What comes next?", trk([40, 50, 60, None], cell=70, h=60, fs=30)), "70", "40, 50, 60, ___", "Count in 10s", "last term"),
+]
+
+L = dict(
+    id="G1_Write_numbers_to_100_in_words", warm_h=30, check_h=46,
+    tools=["bundles", "partwhole", "hundred", "pvchart"],
+    grade="Grade 1",
+    title="Write numbers to 100 in words",
+    ican="I can write numbers to 100 in words.",
+    ccss="1.NBT.A.1, 2.NBT.A.3",
+    wrm="WRM Year 2 · Autumn Block 1 · Step 6",
+    prereq=[
+        dict(q=wq("Write 9 in words.") + WL, a="nine", slide="Write 9 in words."),
+        dict(q=wq("Write 17 in words.") + WL, a="seventeen", slide="Write 17 in words."),
+        dict(q=wq("Count the tens and ones.", TO(3, 5, 16), "{B} tens {B} ones"), a="3 tens 5 ones", slide="How many tens? How many ones?"),
+    ],
+    intro=dict(
+        vocab=[("numeral", "a number in digits: 76"), ("number word", "how we write it in words: seventy-six"),
+               ("hyphen", "a short line that joins 2 words: -")],
+        svg=bank(),
+        rule="Write the tens word. Write the ones word. Join them with a hyphen: seventy-six.",
+        stem="___ tens is ___. ___ ones is ___. The number is ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="76 is 7 tens and 6 ones. Write 76 in words. Use the word bank.", svg=bank(rh=78, fs=26), work=WL, a="seventy-six",
+             notes="7 tens is seventy. 6 ones is six. Join them with a hyphen: seventy-six."),
+        dict(prompt="Write 83 in words.", svg=PW(83, [80, 3], r=50), work=WL, a="eighty-three",
+             notes="80 is eighty. 3 is three. 83 is eighty-three. The word bank shows each word."),
+        dict(prompt="Write fifty-eight as a numeral.", work=big("fifty-eight = {B}"), a="58",
+             notes="fifty is 5 tens, eight is 8 ones. 58, not 508: 5 tens and 8 ones is a 2-digit number."),
+    ],
+    wedo=[
+        dict(prompt="Write the number in numerals and in words.", svg=TO(4, 5), work=big("{B}") + WL, a="45; forty-five"),
+        dict(prompt="Write 39 in words.", svg=PW(39, [30, 9], r=50), work=WL, a="thirty-nine"),
+        dict(prompt="Count the cubes. Write how many.", svg=cubes(48), work=big("{B} cubes"), a="48 cubes (4 rows of 10 and 8)"),
+        dict(prompt="Tiny says: “The number after twenty-nine is twenty-ten.” Circle True or False. Write the number.", work=TF + WL,
+             a="False. thirty"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write 70 in words.", svg=TO(7, 0), work=WL, a="seventy"),
+        dict(stars=1, prompt="Write 21 in words.", work=WL, a="twenty-one"),
+        dict(stars=1, prompt="Write the numeral.", work=big("sixty-four = {B}"), a="64"),
+        dict(stars=2, prompt="Count the cubes. Write how many.", svg=cubes(36), work=big("{B} cubes"), a="36 cubes"),
+        dict(stars=2, prompt="Write 87 in words.", work=WL, a="eighty-seven"),
+        dict(stars=2, prompt="Which is forty-two? Circle it.", work=mc(["402", "42", "24"]), a="b) 42"),
+        dict(stars=3, prompt="Circle all the words spelled the right way.", work=choices(["forty", "fourty", "twenty", "twoty"]),
+             a="forty and twenty"),
+        dict(stars=3, prompt="Tiny writes 57 as “five-seven”. Circle True or False. Write it the right way.", work=TF + WL,
+             a="False. fifty-seven"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Count the cubes. Write how many in numerals and in words.", svg=cubes(53), work=big("{B}") + WL,
+             a="53; fifty-three"),
+        dict(wide=True, prompt="Write the numeral.", work=big("ninety-one = {B}"), a="91"),
+    ],
+)
+L["student_intro"] = "In this lesson we will write numbers to 100 in words. We write the tens word, then the ones word, with a hyphen."
+finish_warm(L, WARM4, "Give counters for box 1, a ten frame for box 2, tens rods and ones cubes for box 3 and a hundred square for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 6 · Write numbers to 100 in words"
+L["guide_url"] = "https://drive.google.com/file/d/1ktVkW6nynEHFk75jNJZ9f09BFz8TVTCd/view"
+L["guide"] = guide(
+    one="We write a number to 100 in words: the tens word, then the ones word, joined with a hyphen (76 = seventy-six).",
+    dnm="tens word + ones word with a hyphen. Teens are one word. Multiples of 10 have no ones word. twenty, thirty, forty, fifty are special.",
+    model="Tens rods and ones cubes with the word bank (numerals over words) always on view.",
+    avoid="Digit by digit words (“five-seven” for 57); “twenty-ten”; writing 508 for fifty-eight; “twoty”, “fourty”.",
+    strands=["addition facts (fluency)", "subtract across 10 (last week)", "place value (last month)", "count in 10s (last term)"],
+    checks=["9 is nine.", "17 is seventeen.", "35 is 3 tens and 5 ones."],
+    gate="if words to 20 are not secure, stop. Read the word cards 11 to 20 in order and build each with rods and cubes first.",
+    vocab=[("numeral", "a number in digits: 76"), ("number word", "how we write it in words: seventy-six"),
+           ("hyphen", "a short line that joins 2 words: -")],
+    words=["“How many tens? Write the tens word.”", "“How many ones? Write the ones word.”", "“Join them with a hyphen.”",
+           "“Does twenty-ten make sense? What should it be?”"],
+    routine="Read the numeral, find the tens word, find the ones word, say it, write it with a hyphen, check the word bank.",
+    route=["How many tens? How many ones?", "Write the tens word: 7 tens is seventy.", "Write the ones word: 6 ones is six.",
+           "Join with a hyphen: seventy-six.", "Words to numerals: fifty-eight is 58.", "Special cases: 70 (no ones word), teens."],
+    ido_watch=["<b>“five-seven” for 57:</b> “5 tens is fifty, not five.”", "<b>508 for fifty-eight:</b> “5 tens and 8 ones. How many digits?”"],
+    talk="Partner A says the tens word. Partner B says the ones word. Both say the whole number, then write it.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Count on: 28, 29, 30. What is 30 in words?”", "<b>Counts cubes 1 by 1 and loses count:</b> “Each full row is 10. Count the rows in 10s.”"],
+    stuck="Use the word bank and word cards. Do a multiple of 10 first (seventy), then add the ones word.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Point to the word bank.",
+    skip="Protect: tens word + ones word + hyphen. Leave the spelling and Tiny problems (★★★) until this is secure.",
+    exits=["53; fifty-three.", "ninety-one = 91."],
+    show="Show Tiny: “The number after twenty-nine is twenty-ten.” “Do you agree? What should it be?”",
+    stems="“___ tens is ___.” “___ ones is ___.” “The number is ___.” “Each row is 10.”",
+    support="Word bank, numeral and word cards, tens rods and ones cubes, a hundred square.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: numeral, number word and hyphen.",
+                      point="76 is 7 tens and 6 ones. The tens word is seventy, the ones word is six. The word follows the tens and ones: seventy-six.",
+                      ell="Point to 76: “numeral”. Point to seventy-six: “number word”. Point to the -: “hyphen”. Students echo.",
+                      student="“7 tens is seventy. 6 ones is six. The number is seventy-six.” Choral, partner, alone.",
+                      tier2="Two word cards, seventy and six. Slide them together and put a hyphen between them.",
+                      watch="Students who say “seven-six”. Response: “7 tens is seventy. Find it in the word bank.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we write 9 in words.", "9 is nine.", ["Find 9 in the word bank.", "Write nine."], "Frame: “9 is ___.”",
+          "Word cards 1 to 10.", "Writing “nien”. Response: “Copy it from the word bank.”"),
+        N("In this problem we write 17 in words.", "17 is a teen: one word, seventeen.", ["Say it.", "Write seventeen."], "Frame: “17 is ___.”",
+          "Word cards 11 to 20.", "Writing “seven-ten”. Response: “Teens are one word: seventeen.”"),
+        N("In this problem we count tens and ones.", "3 rods and 5 cubes: 3 tens and 5 ones is 35.", ["Count the rods.", "Count the cubes."],
+          "Frame: “There are ___ tens and ___ ones.”", "Touch each rod.", "Counting a rod as 1. Response: “A rod is 10.”", tools=[BUN(3, 5)]),
+    ],
+    "ido": [
+        N("In this problem we write 76 in words.", "7 tens is seventy, 6 ones is six, so 76 is seventy-six.",
+          ["Count the tens: seventy.", "Count the ones: six.", "Join with a hyphen."], "Frame: “7 tens is ___. 6 ones is ___.”",
+          "Two word cards slide together.", "Writing “seven-six”. Response: “7 tens is seventy.”", say="“How many tens? Write the tens word.”",
+          tools=[BUN(7, 6)]),
+        N("In this problem we use a part-whole model.", "The parts 80 and 3 give the words eighty and three: eighty-three.",
+          ["Read the tens part: eighty.", "Read the ones part: three.", "Join: eighty-three."], "Frame: “The number is ___.”",
+          "Point to each part, then the word bank.", "Writing “eightythree”. Response: “Join with a hyphen.”", tools=[PWT(83, [80, 3])]),
+        N("In this problem we write a numeral from words.", "fifty is 5 tens, eight is 8 ones: 58.", ["fifty: 5 tens.", "eight: 8 ones.", "Write 58."],
+          "Frame: “fifty-eight is ___.”", "Build it with rods and cubes.", "Writing 508. Response: “5 tens and 8 ones. 2 digits.”", tools=[BUN(5, 8)]),
+    ],
+    "wedo": [
+        N("In this problem we write a number 2 ways.", "4 tens and 5 ones: 45, forty-five.", ["Count the tens and ones.", "Write 45.", "Write forty-five."],
+          "Frame: “The number is ___.”", "Word bank.", "Writing “fourty-five”. Response: “Check the word bank: forty.”", tools=[BUN(4, 5)]),
+        N("In this problem we write 39 in words.", "30 is thirty, 9 is nine: thirty-nine.", ["Tens word.", "Ones word.", "Hyphen."],
+          "Frame: “30 is ___. 9 is ___.”", "Point to each part.", "Writing “three-nine”. Response: “30 is thirty.”", tools=[PWT(39, [30, 9])]),
+        N("In this problem we count cubes in rows of 10.", "4 full rows of 10 is 40, and 8 more: 48.", ["Count the full rows in 10s.", "Count on the last row.", "Write 48."],
+          "Frame: “___ rows of 10 and ___ more is ___.”", "Cover the last row. Count in 10s.", "Counting 1 by 1 and losing count. Response: “Each row is 10.”",
+          tools=[BUN(4, 8)]),
+        N("In this problem we test Tiny.", "After 29 comes 30. 30 is thirty, not twenty-ten.", ["Count on from 29.", "Write 30 in words.", "Circle False."],
+          "Frame: “The number after 29 is ___.”", "Hundred square: find 29, then the next number.", "Agreeing with Tiny. Response: “10 ones make a new ten.”"),
+    ],
+    "youdo": [
+        N("In this problem we write 70 in words.", "7 tens is seventy. There are no ones, so there is no ones word.", ["Count the tens.", "Write seventy."],
+          "Frame: “7 tens is ___.”", "Word bank.", "Writing “seventy-zero”. Response: “No ones: just seventy.”",
+          tell="“0 ones: no ones word.”", tools=[BUN(7, 0)]),
+        N("In this problem we write 21 in words.", "2 tens is twenty, 1 one is one: twenty-one.", ["Tens word.", "Ones word.", "Hyphen."],
+          "Frame: “21 is ___.”", "Word bank.", "Writing “twoty-one”. Response: “2 tens is twenty.”", tell="“Use the word bank.”", tools=[BUN(2, 1)]),
+        N("In this problem we write a numeral.", "sixty is 6 tens, four is 4 ones: 64.", ["sixty: 6.", "four: 4.", "64."], "Frame: “sixty-four is ___.”",
+          "Build it.", "Writing 604. Response: “2 digits: tens and ones.”", tell="“Tens digit, then ones digit.”", tools=[BUN(6, 4)]),
+        N("In this problem we count cubes.", "3 full rows of 10 is 30, and 6 more: 36.", ["Count the rows in 10s.", "Count on.", "Write 36."],
+          "Frame: “___ rows of 10 and ___ more.”", "Cover the last row.", "Counting 1 by 1. Response: “Count the rows in 10s.”",
+          tell="“Each full row is 10.”", tools=[BUN(3, 6)]),
+        N("In this problem we write 87 in words.", "8 tens is eighty, 7 ones is seven: eighty-seven.", ["Tens word.", "Ones word.", "Hyphen."],
+          "Frame: “87 is ___.”", "Word bank.", "Writing “eight-seven”. Response: “8 tens is eighty.”", tell="“Join with a hyphen.”", tools=[BUN(8, 7)]),
+        N("In this problem we choose the numeral.", "forty is 4 tens, two is 2 ones: 42.", ["Find the tens: 4.", "Find the ones: 2.", "Circle b)."],
+          "Frame: “forty-two is ___.”", "Rods and cubes.", "Circling 402. Response: “2 digits, not 3.”", tell="“Check every choice.”"),
+        N("In this problem we check spelling.", "forty has no u. twenty, not twoty. These words are special.", ["Read each word.", "Check the word bank.", "Circle all the right ones."],
+          "Frame: “___ is spelled the right way.”", "Word bank.", "Circling fourty. Response: “Look at the word bank: forty.”",
+          tell="“There can be more than 1 answer.”"),
+        N("In this problem we test Tiny.", "57 is 5 tens and 7 ones: fifty-seven, not five-seven.", ["5 tens: fifty.", "7 ones: seven.", "Circle False."],
+          "Frame: “5 tens is ___.”", "Rods and cubes.", "Circling True. Response: “What are 5 tens?”", tell="“Say the tens word.”",
+          tools=[BUN(5, 7)], reveals="Words follow place value."),
+    ],
+    "exit": [
+        N("In this problem we count and write.", "5 rows of 10 and 3: 53, fifty-three.", ["Count.", "Numeral.", "Words."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Counting wrong or “five-three”. Note it.", reveals="Counts in 10s and writes the words."),
+        N("In this problem we write a numeral.", "ninety is 9 tens, one is 1: 91.", ["Write 91."], "Read the question aloud.", "Read aloud.",
+          "Writing 901. Note it.", reveals="Words to numerals."),
+    ],
+})
