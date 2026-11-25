@@ -14,7 +14,7 @@ COL = lambda a, b: {"k": "column", "op": "×", "a": a, "b": b, "mode": "steps"}
 
 WARM4 = [
     calc("7 × 8 =", "56", "Multiplication facts", "fluency"),
-    Wm(wq("Find the square number.") + big("6² = {B}"), "36", "6 squared = ___", "Square numbers", "last week"),
+    Wm(wq("Find the square number.") + fr("6² = {B}"), "36", "6 squared = ___", "Square numbers", "last week"),
     calc("3,476 + 2,315 =", "5,791", "Add 4-digit numbers", "last month"),
     Wm(wq("Find 1/4 of 20.") + big("{B}"), "5", "1/4 of 20 = ___", "Fractions of amounts", "last term"),
 ]
@@ -28,7 +28,7 @@ L = dict(
     ccss="6.EE.A.1",
     wrm="WRM Year 5 · Autumn Block 3 · Step 7",
     prereq=[
-        dict(q=wq("Write 3² as a multiplication.") + fr("3² = {B} × {B} = {B}"), a="3 × 3 = 9", slide="3 squared: write it as a multiplication."),
+        dict(q=wq("Find 3². It means 3 × 3.") + fr("3² = {B}"), a="9", slide="3 squared means 3 × 3. Find it."),
         calc("6 × 6 =", "36", "Multiply", "check"),
         calc("16 × 4 =", "64", "Multiply", "check"),
     ],
@@ -44,13 +44,13 @@ L = dict(
              solid(2, s=50, label="8 cubes")), work=fr("2 × 2 × 2 = {B}"), a="8",
              notes="6 cubes make a flat block, not a cube. 8 cubes make 2 long, 2 wide and 2 high: 2 × 2 × 2 = 8. 8 is a cube number."),
         dict(prompt="Find 4³. 1 layer is 4 × 4. There are 4 layers.", svg=solid(4, s=40), work=frs("4 × 4 = {B}", "{B} × 4 = {B}"),
-             a="16; 16 × 4 = 64", notes="1 layer is 4 × 4 = 16 cubes. 4 layers: 16 × 4 = 64. 4³ = 64."),
-        dict(prompt="Find 8³ in 2 steps.", work=frs("8 × 8 = {B}", "{B} × 8 = {B}"), a="64; 64 × 8 = 512",
+             a="16; 64", notes="1 layer is 4 × 4 = 16 cubes. 4 layers: 16 × 4 = 64. 4³ = 64."),
+        dict(prompt="Find 8³ in 2 steps.", work=frs("8 × 8 = {B}", "{B} × 8 = {B}"), a="64; 512",
              notes="8 × 8 = 64 (1 layer). 64 × 8 = 512 (8 layers). Use the column method for 64 × 8."),
     ],
     wedo=[
-        dict(prompt="Find 3³. Count 1 layer, then all the layers.", svg=solid(3, s=48), work=frs("3 × 3 = {B}", "{B} × 3 = {B}"), a="9; 9 × 3 = 27"),
-        dict(prompt="Tiny says: “5³ = 5 × 3 = 15.” Circle True or False. Explain.", work=TF + fr("5³ = 5 × 5 × 5 = {B}"),
+        dict(prompt="Find 3³. Count 1 layer, then all the layers.", svg=solid(3, s=48), work=frs("3 × 3 = {B}", "{B} × 3 = {B}"), a="9; 27"),
+        dict(prompt="Tiny says: “5³ = 5 × 3 = 15.” Circle True or False. Explain.", work=TF + fr("5³ = {B}"),
              a="False. The small 3 means 3 fives multiplied: 5 × 5 × 5 = 125."),
         dict(prompt="Which is the same as 2³? Circle it.", work=mc(["2 × 3", "2 × 2", "2 × 2 × 2", "3 × 3"]), a="c) 2 × 2 × 2"),
         dict(prompt="Compare. Write <, > or =.", work=big("3² {B} 2³"), a="> (9 > 8)"),
@@ -58,8 +58,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Count 1 layer. Then count all 3 layers.", svg=solid(3, s=48), work=frs("1 layer: {B} cubes", "3 layers: {B} cubes"),
              a="9 cubes; 27 cubes"),
-        dict(stars=1, prompt="Complete.", work=big("1³ = 1 × 1 × 1 = {B}"), a="1 (1 is a cube number)"),
-        dict(stars=1, prompt="Complete.", work=frs("5 × 5 = {B}", "{B} × 5 = {B}", "5³ = {B}"), a="25; 25 × 5 = 125; 125"),
+        dict(stars=1, prompt="Find 1³.", work=big("1 × 1 × 1 = {B}"), a="1 (1 is a cube number)"),
+        dict(stars=1, prompt="Find 5³ in 2 steps.", work=frs("5 × 5 = {B}", "{B} × 5 = {B}"), a="25; 125"),
         cq("", "6³ =", "216 (6 × 6 = 36, 36 × 6 = 216)", stars=2),
         dict(stars=2, prompt="Circle all the cube numbers.", work=mc(["8", "9", "27", "36"]), a="a) 8 and c) 27"),
         dict(stars=2, prompt="A box is a cube. 1 layer has 5 rows of 5 small cubes. There are 5 layers. How many small cubes are in the box?",

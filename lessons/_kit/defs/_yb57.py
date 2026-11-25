@@ -290,6 +290,7 @@ def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, s
     for (ax, ay), (bx, by) in inner:
         b += (f'<line x1="{pad + ax * s:.1f}" y1="{pady + ay * s:.1f}" x2="{pad + bx * s:.1f}" y2="{pady + by * s:.1f}" stroke="{INK}" '
               f'stroke-width="3" stroke-dasharray="9 7"/>')
+    box = []
     cx = sum(p[0] for p in P) / n if out is None else pad + out[0] * s
     cy = sum(p[1] for p in P) / n if out is None else pady + out[1] * s
     for j in range(n):
@@ -303,10 +304,15 @@ def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, s
             if (mx - cx) * nx + (my - cy) * ny < 0: nx, ny = -nx, -ny
             t = f"{labels[j]} {unit}" if unit and not str(labels[j]).endswith(unit) else str(labels[j])
             off = fs * 0.45 + 16 + abs(nx) * fs * 0.62 * len(t) / 2
-            b += T(mx + nx * off, my + ny * (fs * 0.62 + 14) + fs * 0.36, t, fs)
-    Wd = max(p[0] for p in P) + pad
-    Hd = max(p[1] for p in P) + pady
-    return svgw(Wd, Hd, b, write)
+            tx, ty = mx + nx * off, my + ny * (fs * 0.62 + 14) + fs * 0.36
+            b += T(tx, ty, t, fs)
+            tw = fs * 0.6 * len(t) / 2
+            box.append((tx - tw, ty - fs * 0.9, tx + tw, ty + fs * 0.25))
+    x0 = min([p[0] for p in P] + [q[0] for q in box]) - 18
+    y0 = min([p[1] for p in P] + [q[1] for q in box]) - 18
+    x1 = max([p[0] for p in P] + [q[2] for q in box]) + 18
+    y1 = max([p[1] for p in P] + [q[3] for q in box]) + 18
+    return svgw(x1 - x0, y1 - y0, f'<g transform="translate({-x0:.1f},{-y0:.1f})">{b}</g>', write)
 
 
 def shape_row(kinds, s=70, gap=30, fs=34, letters=True, ticks=False):

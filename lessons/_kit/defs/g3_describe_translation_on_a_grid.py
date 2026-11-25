@@ -159,9 +159,9 @@ attach(L, {
           tools=GM([(1, 1, "X"), (5, 3, "Y")])),
     ],
     "youdo": [
-        N("In this problem the point moves right.", "A to B: 4 squares right.", ["Count across: 4.", "Circle right."], "Frame: “4 squares right.”",
+        N("In this problem the point moves right.", "A to B: 4 squares right.", ["Count across: 4.", "Write → (right)."], "Frame: “4 squares right.”",
           "Slide a counter.", "Writing 6 (the coordinate). Response: “Count the jumps.”", tell="“Count jumps, not lines.”", tools=GM([(2, 3, "A"), (6, 3, "B")])),
-        N("In this problem the point moves down.", "C to D: 3 squares down.", ["Count down: 3.", "Circle down."], "Frame: “3 squares down.”",
+        N("In this problem the point moves down.", "C to D: 3 squares down.", ["Count down: 3.", "Write ↓ (down)."], "Frame: “3 squares down.”",
           "Slide a counter.", "Circling up. Response: “Is D higher or lower?”", tell="“Check the way.”", tools=GM([(5, 5, "C"), (5, 2, "D")])),
         N("In this problem the point moves 2 ways.", "E to F: 2 right and 3 up.", ["Across first: 2 right.", "Then up: 3."], "Frame: “2 squares right and 3 squares up.”",
           "Arrow cards.", "Only one direction. Response: “Count both.”", tell="“Across first, then up or down.”", tools=GM([(1, 1, "E"), (3, 4, "F")])),
