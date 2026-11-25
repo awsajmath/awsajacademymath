@@ -1638,6 +1638,39 @@
    "ccss": "K.CC.A.1, 1.NBT.B.2"
   },
   {
+   "id": "K_Add_subtract_within_5_column",
+   "grade": "K",
+   "title": "Add and subtract within 5 written vertically (column form)",
+   "path": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+   "sheet": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/sheet.pdf",
+   "extra": "lessons/k-add-and-subtract-within-5-written-vertically-column-form/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #32",
+   "ccss": "K.OA.A.5"
+  },
+  {
+   "id": "K_Add_by_counting_on_within_20",
+   "grade": "K",
+   "title": "Add by counting on within 20",
+   "path": "lessons/k-add-by-counting-on-within-20/",
+   "sheet": "lessons/k-add-by-counting-on-within-20/sheet.pdf",
+   "extra": "lessons/k-add-by-counting-on-within-20/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 2 · Step 1",
+   "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
+   "id": "K_Add_or_subtract_1_or_2",
+   "grade": "K",
+   "title": "Add or subtract 1 or 2",
+   "path": "lessons/k-add-or-subtract-1-or-2/",
+   "sheet": "lessons/k-add-or-subtract-1-or-2/sheet.pdf",
+   "extra": "lessons/k-add-or-subtract-1-or-2/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 17",
+   "ccss": "K.OA.A.5"
+  },
+  {
    "id": "K_Addition_add_more",
    "grade": "K",
    "title": "Addition - add more",
@@ -1666,6 +1699,61 @@
    "slides": 16,
    "wrm": "WRM Year 1 · Autumn Block 2 · Step 10",
    "ccss": "K.OA.A.2"
+  },
+  {
+   "id": "K_Before_and_after",
+   "grade": "K",
+   "title": "Before and after",
+   "path": "lessons/k-before-and-after/",
+   "sheet": "lessons/k-before-and-after/sheet.pdf",
+   "extra": "lessons/k-before-and-after/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Summer Block 6 · Step 1",
+   "ccss": "K.MD (readiness: time words)"
+  },
+  {
+   "id": "K_Build_and_draw_shapes",
+   "grade": "K",
+   "title": "Build and draw shapes",
+   "path": "lessons/k-build-and-draw-shapes/",
+   "sheet": "lessons/k-build-and-draw-shapes/sheet.pdf",
+   "extra": "lessons/k-build-and-draw-shapes/extra.pdf",
+   "slides": 20,
+   "wrm": "Custom CCSS lesson · #59",
+   "ccss": "K.G.B.5"
+  },
+  {
+   "id": "K_Compare_capacity",
+   "grade": "K",
+   "title": "Compare capacity",
+   "path": "lessons/k-compare-capacity/",
+   "sheet": "lessons/k-compare-capacity/sheet.pdf",
+   "extra": "lessons/k-compare-capacity/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 7",
+   "ccss": "K.MD.A.2"
+  },
+  {
+   "id": "K_Compare_groups_by_matching",
+   "grade": "K",
+   "title": "Compare groups by matching",
+   "path": "lessons/k-compare-groups-by-matching/",
+   "sheet": "lessons/k-compare-groups-by-matching/sheet.pdf",
+   "extra": "lessons/k-compare-groups-by-matching/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 10",
+   "ccss": "K.CC.C.6 (readiness)"
+  },
+  {
+   "id": "K_Compare_lengths_and_heights",
+   "grade": "K",
+   "title": "Compare lengths and heights",
+   "path": "lessons/k-compare-lengths-and-heights/",
+   "sheet": "lessons/k-compare-lengths-and-heights/sheet.pdf",
+   "extra": "lessons/k-compare-lengths-and-heights/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 1 · Spring Block 4 · Step 1",
+   "ccss": "K.MD.A.1, K.MD.A.2"
   },
   {
    "id": "K_Compare_numbers",
@@ -1701,6 +1789,17 @@
    "ccss": "K.G.B.6"
   },
   {
+   "id": "K_Count_by_making_groups_of_tens",
+   "grade": "K",
+   "title": "Count by making groups of tens",
+   "path": "lessons/k-count-by-making-groups-of-tens/",
+   "sheet": "lessons/k-count-by-making-groups-of-tens/sheet.pdf",
+   "extra": "lessons/k-count-by-making-groups-of-tens/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Spring Block 3 · Step 3",
+   "ccss": "K.NBT.A.1, 1.NBT.A.1"
+  },
+  {
    "id": "K_Count_from_20_to_50",
    "grade": "K",
    "title": "Count from 20 to 50",
@@ -1731,6 +1830,17 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 2",
    "ccss": "K.CC.A.1, 2.NBT.A.2"
+  },
+  {
+   "id": "K_Count_in_coins",
+   "grade": "K",
+   "title": "Count in coins (dirhams)",
+   "path": "lessons/k-count-in-coins/",
+   "sheet": "lessons/k-count-in-coins/sheet.pdf",
+   "extra": "lessons/k-count-in-coins/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Summer Block 5 · Step 4",
+   "ccss": ""
   },
   {
    "id": "K_Estimate_on_a_number_line_to_50",
@@ -2800,6 +2910,17 @@
    "ccss": ""
   },
   {
+   "id": "PK_Manipulate_shapes",
+   "grade": "PK",
+   "title": "Manipulate shapes",
+   "path": "lessons/pk-manipulate-shapes/",
+   "sheet": "lessons/pk-manipulate-shapes/sheet.pdf",
+   "extra": "lessons/pk-manipulate-shapes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Summer Block 3 · Step 3",
+   "ccss": "K.G.B.6"
+  },
+  {
    "id": "PK_Match_objects",
    "grade": "PK",
    "title": "Match objects",
@@ -3104,6 +3225,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Summer Block 1 · Step 6",
    "ccss": "K.CC.A.1, K.CC.A.2"
+  },
+  {
+   "id": "PK_Visualise_from_different_positions",
+   "grade": "PK",
+   "title": "Visualise from different positions",
+   "path": "lessons/pk-visualise-from-different-positions/",
+   "sheet": "lessons/pk-visualise-from-different-positions/sheet.pdf",
+   "extra": "lessons/pk-visualise-from-different-positions/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Summer Block 5 · Step 5",
+   "ccss": "K.G.A.1"
   }
  ]
 }

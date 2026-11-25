@@ -1,0 +1,173 @@
+"""Kindergarten · Compare groups by matching.
+Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 10 teaching slides, worksheet, answers and its Guide D
+teaching guide (Curriculum Hub). Match one to one: draw a line from each thing to one thing in the other group, then look
+for any left over. "Each bird can / can not have a worm." No exact difference and no &lt; &gt; yet. A group that is spread
+out is not more. Simplified for Kindergarten (SPED / ELL): at most 2 short lines per problem. Year build yb55.
+Support-block lesson in K W25 (no CCSS code on the site; K.CC.C.6 readiness)."""
+import svg
+from defs._yb55 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, wq, Wm, calc, nc, match, scatter_match, holds)
+from defs._yb40 import frames_v
+from defs._cc_b1 import row
+
+YN = fr(pick("Yes", "No"))
+OB = lambda *items: {"k": "objects", "items": [{"kind": k, "n": n} for k, n in items]}
+CT = lambda n: {"k": "counters", "n": n, "rows": 5}
+
+WARM4 = [
+    Wm(wq("Count the dots.", nc(svg.dots(9, per_row=5, r=16, gap=42)), "{B}"), "9", "Count the dots.", "Counting", "fluency"),
+    calc("4 + 3 =", "7", "Addition", "last term"),
+    Wm(wq("How many cups fill the jug?", holds("jug", 4, per=4), "{B} cups"), "4", "Count the cups.", "Capacity", "last week"),
+    Wm(wq("Write the number.", frames_v([10, 4], cell=40), "{B}"), "14", "1 full ten frame and 4. Write the number.", "Place value", "last month"),
+]
+
+L = dict(
+    id="K_Compare_groups_by_matching", warm_h=30, check_h=48,
+    tools=["objects", "counters", "tenframe", "numbertrack"],
+    grade="Kindergarten",
+    title="Compare groups by matching",
+    ican="I can match 1 to 1 to see if there are enough.",
+    ccss="K.CC.C.6 (readiness)",
+    wrm="WRM Year 1 · Autumn Block 1 · Step 10",
+    prereq=[
+        dict(q=wq("Count the birds.", nc(row("bird", 5, s=70)), "{B}"), a="5", slide="How many birds?"),
+        dict(q=wq("Count the apples.", nc(row("apple", 4, s=70)), "{B}"), a="4", slide="How many apples?"),
+        dict(q=wq("Count the dogs.", nc(row("dog", 6, s=60)), "{B}"), a="6", slide="How many dogs?"),
+    ],
+    intro=dict(
+        vocab=[("match", "1 with 1"), ("each", "every one"), ("enough", "1 for each, none left out")],
+        svg=match("bird", 4, "worm", 4, lines=4),
+        rule="Draw a line from each one to 1 in the other group. Look for any left over.",
+        stem="Each ___ can have a ___.",
+    ),
+    ido=[
+        dict(prompt="Can each bird have a worm? Circle Yes or No.", svg=match("bird", 5, "worm", 5, lines=5), work=YN, a="Yes",
+             notes="Each bird has a line to a worm. No bird is left over."),
+        dict(prompt="Can each dog have a bone? Circle Yes or No.", svg=match("dog", 5, "bone", 4, lines=4), work=YN, a="No",
+             notes="1 dog has no line. That dog has no bone."),
+    ],
+    wedo=[
+        dict(prompt="Draw lines. Can each child have an apple?", svg=match("child", 4, "apple", 3), work=YN, a="No (1 child has no apple)"),
+        dict(prompt="Draw lines. Can each cat have a ball?", svg=match("cat", 3, "ball", 5), work=YN, a="Yes (2 balls are left over)"),
+        dict(prompt="Draw lines. Can each bird have a worm?", svg=scatter_match("bird", 4, "worm", 4), work=YN, a="Yes"),
+        dict(prompt="4 children get in a car. The car has 5 seats. Draw lines. Can each child sit?", svg=match("child", 4, "seat", 5), work=YN,
+             a="Yes (1 seat is left over)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Draw lines. Can each bear have a cookie?", svg=match("bear", 3, "cookie", 3), work=YN, a="Yes"),
+        dict(stars=1, prompt="Draw lines. Can each child have a ball?", svg=match("child", 5, "ball", 4), work=YN, a="No"),
+        dict(stars=1, prompt="Draw lines. Can each dog have a bone?", svg=match("dog", 4, "bone", 6), work=YN, a="Yes"),
+        dict(stars=2, prompt="Draw 1 worm for each bird.", svg=match("bird", 4, "worm", 0), work="", a="4 worms, 1 under each bird"),
+        dict(stars=2, prompt="Draw lines. Can each child have a cookie?", svg=scatter_match("child", 5, "cookie", 5), work=YN, a="Yes"),
+        dict(stars=2, prompt="Draw lines. Is there a seat for each child?", svg=match("child", 6, "seat", 5, s=64), work=YN, a="No"),
+        dict(stars=3, prompt="Tiny says: “Each bird can have a worm.” Draw lines. Is Tiny right?", svg=scatter_match("bird", 5, "worm", 4), work=YN,
+             a="No. 1 bird has no worm. The worms are spread out, but there are not enough."),
+        dict(stars=3, prompt="Draw 1 ball for each cat.", svg=match("cat", 3, "ball", 0), work="", a="3 balls"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Draw lines. Can each child have an apple?", svg=match("child", 4, "apple", 3), work=YN, a="No"),
+        dict(wide=True, prompt="Draw lines. Can each frog have a cookie?", svg=match("frog", 3, "cookie", 4), work=YN, a="Yes"),
+    ],
+)
+L["student_intro"] = "In this lesson we will match 1 to 1. We find out if there are enough."
+finish_warm(L, WARM4, "Give counters for box 1 and box 2, real cups for box 3 and ten frames for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 10 · Compare groups by matching"
+L["guide_url"] = "https://drive.google.com/file/d/11_XNKwj0p6kXy-Xlqt0JpYlTcjsN0cTc/view"
+L["guide"] = guide(
+    one="Match 1 to 1 to compare 2 groups: draw a line from each one to 1 in the other group and look for any left over: “Each ___ can / can not have a ___.”",
+    dnm="1 line, 1 each. A group that is spread out is not more. Read which group must get one each.",
+    model="Real objects paired side by side (cups and lids), then lines on the picture.",
+    avoid="How many more (later steps); &lt; and &gt;; “bigger group” for a spread-out row.",
+    strands=["counting (fluency)", "addition (last term)", "capacity (last week)", "place value (last month)"],
+    checks=["Counts 5 birds.", "Counts 4 apples.", "Counts 6 dogs."],
+    gate="if touch-and-count is wobbly, practice counting one group by touching each one first.",
+    vocab=[("match", "1 with 1"), ("each", "every one"), ("enough", "1 for each, none left out")],
+    words=["“Give each bird 1 worm.”", "“Draw 1 line from each one.”", "“Are any left over?”"],
+    routine="Count it, match it with a line, look for left over, say it.",
+    route=["Pair real cups and lids.", "Draw a line from each bird to 1 worm.", "Look for left over: enough or not enough.",
+           "Spread-out groups: match, do not judge by the look.", "Draw 1 for each.", "Say the stem: can / can not."],
+    ido_watch=["<b>Draws 2 lines to one worm:</b> “1 line, 1 each.”",
+               "<b>Says the long row is more:</b> “Match them. Is any left over?”"],
+    talk="Partner A draws a line; partner B says “This bird can have a worm.” Swap.",
+    wedo_watch=["<b>Starts in the wrong group:</b> “Each child gets 1. Start at the children.”",
+                "<b>Says No when balls are left over:</b> “Does each cat have a ball? Left over balls are OK.”"],
+    stuck="Give real objects. Move one from each group together, then look at what is left.",
+    indep="Check every student's first ★ problem within 2 minutes. Real objects on the table.",
+    skip="Protect: draw lines and say Yes or No. Leave Tiny's problem and drawing 1 for each until it is secure.",
+    exits=["No: 1 child has no apple.", "Yes: 1 cookie is left over."],
+    show="Show 5 children and 5 hats spread far apart. “Is there a hat for each child? How do you know?” (Yes, match them: none left over.)",
+    stems="“Each ___ can have a ___.” “Each ___ can not have a ___.” “There are enough because ___.”",
+    support="Real objects (cups and lids, cubes), counters, pencil for lines.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: match, each, enough.",
+                      point="Matching 1 to 1 shows if a group runs out, without counting: a thing with no partner means not enough.",
+                      ell="Give each child 1 pencil: “each”. Pair 2 shoes: “match”. Chorus: “Each child can have a pencil.”",
+                      student="“Each bird can have a worm.” Rehearse: choral, partner, on your own.",
+                      tier2="Use real cups and lids before pictures.",
+                      watch="Students who say a spread-out row is more. Response: “Match them first.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we count birds.", "Touch each bird once: the last number is how many.", ["Touch and count.", "Write 5."],
+          "Frame: “There are 5 birds.”", "Push a counter onto each bird.", "Counting a bird twice. Response: “Touch each one once.”", tools=[CT(5)]),
+        N("In this problem we count apples.", "Touch each apple once: 4.", ["Touch and count.", "Write 4."], "Frame: “There are 4 apples.”",
+          "Cross off each apple as you count.", "Saying 5. Response: “Count again slowly.”", tools=[OB(("apple", 4))]),
+        N("In this problem we count dogs.", "Touch each dog once: 6.", ["Touch and count.", "Write 6."], "Frame: “There are 6 dogs.”",
+          "Count with a finger under each dog.", "Missing the last dog. Response: “Go to the end.”", tools=[CT(6)]),
+    ],
+    "ido": [
+        N("In this problem we see a match.", "Each bird has a line to 1 worm and none are left over, so there are enough.",
+          ["Follow each line.", "Look for a bird with no line.", "None: circle Yes."], "Frame: “Each bird can have a worm.”",
+          "Put a cube on each bird and a cube on each worm.", "Counting the lines only. Response: “Is any bird left over?”",
+          say="“Are there enough to match them all?”", tools=[OB(("apple", 5), ("ball", 5))]),
+        N("In this problem 1 dog is left over.", "4 lines, 5 dogs: 1 dog has no bone, so not enough.", ["Follow each line.", "Find the dog with no line.", "Circle No."],
+          "Frame: “Each dog can not have a bone.”", "Point to the dog with no line.", "Circling Yes. Response: “Does this dog have a bone?”",
+          student="“Each dog can not have a bone.”", tools=[OB(("teddy", 5), ("cube", 4))]),
+    ],
+    "wedo": [
+        N("In this problem we draw the lines.", "4 children, 3 apples: after 3 lines, 1 child is left over.", ["Draw 1 line from each child.", "Find the child with no apple.", "Circle No."],
+          "Frame: “Each child can not have an apple.”", "Give 4 cubes and 3 counters to pair.", "2 lines to 1 apple. Response: “1 line, 1 each.”",
+          tools=[OB(("teddy", 4), ("apple", 3))]),
+        N("In this problem things are left over.", "Each cat gets a ball; 2 balls are left, and that is OK.", ["Draw 1 line from each cat.", "Every cat has a ball.", "Circle Yes."],
+          "Frame: “Each cat can have a ball.”", "Pair real objects.", "Circling No because balls are left. Response: “Does each cat have one?”",
+          tools=[OB(("teddy", 3), ("ball", 5))]),
+        N("In this problem the worms are spread out.", "Spread out is not more: match them and none are left over.", ["Draw a line from each bird.", "Look for left over.", "Circle Yes."],
+          "Frame: “Each bird can have a worm.”", "Move cubes together to match.", "Saying there are more worms. Response: “Match them first.”",
+          tools=[CT(4)]),
+        N("In this problem we match children to seats.", "4 children, 5 seats: each child sits, 1 seat is empty.", ["Draw 1 line from each child.", "Check every child has a seat.", "Circle Yes."],
+          "Frame: “Each child can sit.”", "Act it out with 5 chairs.", "Circling No because a seat is empty. Response: “Does each child have a seat?”",
+          tools=[OB(("teddy", 4), ("cube", 5))]),
+    ],
+    "youdo": [
+        N("In this problem we match bears and cookies.", "3 and 3: all match.", ["1. Draw 1 line from each bear.", "2. Look for left over.", "3. Circle."],
+          "Frame: “Each bear can have a cookie.”", "Use real objects.", "2 lines to 1 cookie. Response: “1 line each.”", tell="“Start at the bears.”", tools=[OB(("teddy", 3), ("cube", 3))]),
+        N("In this problem 1 child is left over.", "5 children, 4 balls: not enough.", ["1. Draw 1 line from each child.", "2. Find the child with no ball.", "3. Circle No."],
+          "Frame: “Each child can not have a ball.”", "Pair cubes.", "Circling Yes. Response: “Look for a child with no line.”", tell="“Look for one left over.”",
+          tools=[OB(("teddy", 5), ("ball", 4))]),
+        N("In this problem bones are left over.", "Each dog gets a bone; 2 bones are left.", ["1. Draw 1 line from each dog.", "2. Every dog has a bone.", "3. Circle Yes."],
+          "Frame: “Each dog can have a bone.”", "Pair real objects.", "Circling No. Response: “Does each dog have one?”", tell="“Left over bones are OK.”",
+          tools=[OB(("teddy", 4), ("cube", 6))]),
+        N("In this problem we draw 1 for each.", "1 worm under each bird makes 4 worms.", ["1. Put a finger on a bird.", "2. Draw 1 worm under it.", "3. Do each bird."],
+          "Frame: “Each bird has a worm.”", "Place a counter under each bird first.", "Drawing too many. Response: “1 for each bird.”", tell="“1 worm under each bird.”",
+          tools=[CT(4)]),
+        N("In this problem the cookies are spread out.", "Match them: 5 and 5, none left over.", ["1. Draw a line from each child.", "2. Look for left over.", "3. Circle Yes."],
+          "Frame: “Each child can have a cookie.”", "Move cubes together.", "Saying there are more cookies. Response: “Match first.”", tell="“Spread out is not more.”",
+          tools=[CT(5)]),
+        N("In this problem 1 child has no seat.", "6 children, 5 seats: not enough.", ["1. Draw 1 line from each child.", "2. Find the child with no seat.", "3. Circle No."],
+          "Frame: “There is not a seat for each child.”", "Act it out with chairs.", "Circling Yes. Response: “Look at the last child.”", tell="“Check every child.”",
+          tools=[OB(("teddy", 6), ("cube", 5))]),
+        N("In this problem we check Tiny's idea.", "The worms are spread out, but 5 birds and 4 worms: 1 bird has no worm.",
+          ["1. Draw a line from each bird.", "2. Find the bird with no worm.", "3. Circle No."], "Frame: “Tiny is not right. 1 bird has no worm.”",
+          "Move cubes to match.", "Agreeing with Tiny. Response: “Match them. Is a bird left over?”", tell="“Match first. Do not look at the length.”",
+          reveals="Matches instead of judging by the look. Skip if overloaded.", tools=[CT(5)]),
+        N("In this problem we draw 1 for each.", "1 ball under each cat makes 3 balls.", ["1. Put a finger on a cat.", "2. Draw 1 ball under it.", "3. Do each cat."],
+          "Frame: “Each cat has a ball.”", "Place a counter under each cat first.", "Drawing 4. Response: “1 for each cat.”", tell="“1 ball under each cat.”",
+          reveals="Makes a matching group. Skip if overloaded.", tools=[OB(("ball", 3))]),
+    ],
+    "exit": [
+        N("In this problem we match children and apples.", "1 child has no apple: No.", ["Draw the lines."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Circling Yes. Note it.", reveals="Matches and spots the one left over."),
+        N("In this problem we match frogs and cookies.", "Each frog gets one; 1 cookie left: Yes.", ["Draw the lines."], "Read the question aloud.",
+          "Read aloud.", "Circling No because one is left. Note it.", reveals="Knows left over in the other group still means enough."),
+    ],
+})
