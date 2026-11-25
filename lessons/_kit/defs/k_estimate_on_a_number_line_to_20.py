@@ -1,0 +1,193 @@
+"""Kindergarten · Estimate on a number line to 20.
+Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 10 teaching slides, worksheet, answers, true or false, TA
+pre-teach and its Guide D teaching guide (Curriculum Hub). Estimate = a good guess of where a number goes. Read the 2
+ends, find halfway first (10 to 20: 15), then decide which end the number is closer to. A 0 to 10 line above the 10 to
+20 line shows 13 sits like 3 and 19 like 9. Estimates may differ: accept a range. Pictures are our own: big number
+lines, halfway marks, arrows, a paint spill. Test formats practised: circle 1 answer, True / False.
+K rules: at most 2 frame lines a problem, 4-page sheet. Year build yb71."""
+from defs._yb71 import N, attach, finish_warm, guide, gd, fr, TF, wq, Wm, nc, W, choices, pick, kline, kdraw, spill, stack2
+from defs._yb18 import wshapes
+from defs._yb40 import frames
+from defs._k_w09 import tfn, trk
+
+NL = lambda a, b, **k: dict({"k": "numberline", "from": a, "to": b, "labels": "ends"}, **k)
+TRK = lambda vals, **k: trk(vals, cell=70, h=66, fs=34, **k)
+H = 15  # halfway on 10 to 20
+
+WARM4 = [
+    Wm(wq("Circle the triangle.", wshapes("circle", "square", "tri")), "the triangle (on the right)", "Circle the triangle.", "Shape", "last term"),
+    Wm(wq("Count the counters.", nc(tfn(7, cell=52)), "{B}"), "7", "Count the counters.", "Counting", "fluency"),
+    Wm(wq("What is 1 more than 6?", TRK([5, 6, None])), "7", "What is 1 more than 6?", "1 more", "last month"),
+    Wm(wq("Count the counters.", nc(frames([10, 4], cell=40)), "{B}"), "14", "Count the counters. 10 and 4 more.", "Count within 20", "last week"),
+]
+
+L = dict(
+    id="K_Estimate_on_a_number_line_to_20", warm_h=30, check_h=48,
+    tools=["numberline", "numbertrack", "tenframe", "numcards"],
+    grade="Kindergarten",
+    title="Estimate on a number line to 20",
+    ican="I can estimate where a number goes on a number line to 20.",
+    ccss="K.CC.A.3",
+    wrm="WRM Year 1 · Spring Block 1 · Step 10",
+    prereq=[
+        dict(q=wq("Write the missing number.", kline(0, 10, 1, label_list=[0, 6, 8, 10], boxes=(7,), w=420, fs=32)), a="7",
+             slide="0, 1, 2, 3, 4, 5, 6, ___, 8, 9, 10"),
+        dict(q=wq("Write the number halfway.", kline(0, 10, 1, boxes=(5,), w=420, fs=32)), a="5", slide="What number is halfway between 0 and 10?"),
+        dict(q=wq("Is 2 closer to 0 or to 10? Circle.", kline(0, 10, 1, label_list=[0, 2, 10], w=420, fs=32)) + fr(pick("0", "10")), a="0",
+             slide="Is 2 closer to 0 or to 10?"),
+    ],
+    intro=dict(
+        vocab=[("estimate", "a good guess"), ("halfway", "the middle of the line"), ("closer to", "nearer to")],
+        svg=kline(10, 20, 1, label_list=[10, 15, 20], mid=H, arrows=[(13, "13")]),
+        rule="Read the 2 ends. Find halfway. Is the number before or after halfway? Then draw the arrow.",
+        stem="___ is halfway. ___ is closer to ___ than ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Find halfway on the 10 to 20 line.", svg=kline(10, 20, 1, boxes=(H,)), a="15",
+             notes="Read the ends: 10 and 20. Count the marks from each end to the middle: 15. “15 is halfway.”"),
+        dict(wide=True, prompt="Use the top line. Estimate 13 and 19.",
+             svg=stack2(kline(0, 10, 1, label_list=[0, 3, 5, 9, 10], arrows=[(3, ""), (9, "")]), kdraw(10, 20, 10, label_list=[10, 15, 20], room=72)),
+             a="13 goes under the 3. 19 goes under the 9, close to 20.",
+             notes="The lines are the same length. 3 is before halfway, so 13 is before 15. 9 is next to 10, so 19 is next to 20."),
+        dict(wide=True, prompt="Draw an arrow to estimate 17.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H), a="just after 15, between 15 and 20",
+             notes="17 is more than 15, so it is after halfway. It is closer to 15 than to 20."),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Which arrow shows 12? Circle.", svg=kline(10, 20, 10, label_list=[10, 15, 20], mid=H, arrows=[(18.5, "A"), (12, "B")]),
+             work=choices(["A", "B"]), a="B"),
+        dict(wide=True, prompt="Write 2 numbers between 10 and 15.", svg=kline(10, 20, 1, label_list=[10, 15, 20]), work=fr("{B} and {B}"),
+             a="any 2 of 11, 12, 13, 14"),
+        dict(wide=True, prompt="Tiny says: “The arrow shows 15.” Circle True or False.", svg=kline(10, 20, 10, label_list=[10, 20], arrows=[(12.8, "")]),
+             work=TF, a="False. 15 is halfway. The arrow is before halfway: about 13."),
+        dict(wide=True, prompt="The arrow is close to 20. What number could it be?", svg=kline(10, 20, 10, label_list=[10, 20], arrows=[(19, "")]),
+             work=fr("It could be {B}."), a="about 19 (accept 18 or 19)"),
+    ],
+    youdo=[
+        dict(stars=1, wide=True, prompt="Write the number halfway.", svg=kline(10, 20, 1, boxes=(H,)), a="15"),
+        dict(stars=1, wide=True, prompt="Write 2 numbers between 15 and 20.", svg=kline(10, 20, 1, label_list=[10, 15, 20]), work=fr("{B} and {B}"),
+             a="any 2 of 16, 17, 18, 19"),
+        dict(stars=1, wide=True, prompt="Is 12 closer to 10 or to 20? Circle.", svg=kline(10, 20, 10, label_list=[10, 12, 20], mid=H),
+             work=fr(pick("10", "20")), a="10"),
+        dict(stars=2, wide=True, prompt="Draw an arrow to estimate 16.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
+             a="just after 15 (between 15 and 20, near 15)"),
+        dict(stars=2, wide=True, prompt="Which arrow shows 18? Circle.", svg=kline(10, 20, 10, label_list=[10, 15, 20], mid=H, arrows=[(11, "A"), (14, "B"), (18, "C")]),
+             work=choices(["A", "B", "C"]), a="C"),
+        dict(stars=2, wide=True, prompt="Estimate the number at the arrow.", svg=kline(10, 20, 10, label_list=[10, 15, 20], mid=H, arrows=[(11, "")]),
+             work=fr("It is about {B}."), a="about 11 (accept 11 or 12)"),
+        dict(stars=3, wide=True, prompt="Paint covers a number. What could it be?", svg=spill(10, 20, 15.4, 19.6, label_list=[10, 20]),
+             work=fr("It could be {B}."), a="16, 17, 18 or 19 (the paint is after halfway, near 20)"),
+        dict(stars=3, wide=True, prompt="This line is 0 to 20. Write the number halfway.", svg=kline(0, 20, 1, label_list=[0, 20], boxes=(10,)),
+             a="10 (the ends are 0 and 20, so halfway is 10, not 15)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write the number halfway.", svg=kline(10, 20, 1, boxes=(H,)), a="15"),
+        dict(wide=True, prompt="Draw an arrow to estimate 17.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
+             a="just after 15, closer to 15 than to 20"),
+    ],
+)
+L["student_intro"] = "In this lesson we will estimate where a number goes on a number line. We find halfway first."
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 1 · Step 10 · Estimate on a number line to 20"
+L["guide_url"] = "https://drive.google.com/file/d/14vvULQuOQgRFPXNrD-WEKr7ueqNIdq_-/view"
+L["guide"] = guide(
+    one="We estimate where a number goes by finding halfway first, then the end it is closer to: “15 is halfway. 13 is closer to 10 than 20.”",
+    dnm="Find halfway first (10 to 20: 15), then decide which end is closer. An estimate is a good guess: close answers are all right.",
+    model="A 10 to 20 line under a matching 0 to 10 line: 13 sits under 3, 19 sits under 9. Halfway marked with a blue dashed line.",
+    avoid="Counting every mark (estimate instead). Asking for one exact answer. Saying halfway of 10 to 20 is 5.",
+    strands=["shape (last term)", "counting (fluency)", "1 more (last month)", "count within 20 (last week)"],
+    checks=["7 on a 0 to 10 line.", "Halfway on 0 to 10 is 5.", "2 is closer to 0."],
+    gate="if children cannot find halfway or say “closer to” on a 0 to 10 line, run the TA pre-teach first: children in a line, “Who is closer to the door?”",
+    vocab=[("estimate", "a good guess"), ("halfway", "the middle of the line"), ("closer to", "nearer to")],
+    words=["“What is the start? What is the end?”", "“What number is halfway? How do you know?”", "“Is it closer to 10 or to 20?”",
+           "“Use the 0 to 10 line to help you.”"],
+    routine="Point to both ends and say them. Find halfway and mark it. Say “before halfway” or “after halfway”. Draw the arrow. Say the stem.",
+    route=["Halfway on 0 to 10 is 5.", "Halfway on 10 to 20 is 15: read the ends first.", "Put a 0 to 10 line above: 13 sits under 3, 19 under 9.",
+           "Before or after halfway? Closer to which end?", "Draw the arrow and say the stem.", "Only then: what could a hidden number be? (a range)"],
+    ido_watch=["<b>Says halfway is 5:</b> “Read the ends: 10 and 20. What is in the middle?”", "<b>Counts every mark:</b> “Estimate. Is it before or after halfway?”"],
+    talk="Partner A finds halfway with a finger. Partner B says “before” or “after” and points to the closer end. Swap.",
+    wedo_watch=["<b>Says Tiny is right:</b> “Where is 15? Is the arrow there?”", "<b>Writes exactly 20:</b> “Close to 20, a little less.”"],
+    stuck="Mark only 10, 15 and 20. Ask: “Is it more or less than 15?” Then: “Closer to 10 or 20?”",
+    indep="Check every child's first ★ problem within 2 minutes. Read each problem aloud. A 0 to 20 number line on every table.",
+    skip="Protect: find halfway, say before or after, draw the arrow. Leave the paint spill and the 0 to 20 line (★★★) until 10 to 20 is secure.",
+    exits=["15 is halfway on 10 to 20.", "17: an arrow just after 15."],
+    show="Show an arrow at about 13. “Tiny says the arrow shows 15. True or false? How do you know?” False: 15 is halfway and the arrow is before it.",
+    stems="“___ is halfway.” “___ is closer to ___ than ___.” “My estimate is about ___.”",
+    support="A 0 to 10 line strip, a 0 to 20 number line, number cards, ten frames.",
+)
+finish_warm(L, WARM4, "Trace each shape with a finger; touch each counter once; say 6, then 1 more on the track; count 10, then 11, 12, 13, 14.")
+L["learn_guide"] = gd(intro="In this part we learn 3 words: estimate, halfway and closer to.",
+                      point="We do not count every mark. We find halfway, then see which end the number is closer to. 13 is less than 15, so it is before halfway, closer to 10.",
+                      ell="Halfway: 2 hands meet in the middle. Closer to: 1 hand near the other. Echo: “13 is closer to 10.”",
+                      student="“15 is halfway. 13 is closer to 10 than 20.” Choral, partner, alone.",
+                      tier2="Lay a 0 to 10 strip above the 10 to 20 line. Point to 3, then straight down: 13.",
+                      watch="Children who think there is one right answer. Response: “It is a good guess. Close answers are right.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we find a missing number.", "The marks go up by 1: 6, then 7, then 8.", ["Touch each mark from 0.", "Say the numbers.", "Write 7."],
+          "Frame: “After 6 comes 7.”", "Put a finger on each mark.", "Writing 8. Response: “Touch every mark. What comes after 6?”", tools=[NL(0, 10, labels="all")]),
+        N("In this problem we find halfway.", "Halfway is the middle: 5 steps from 0 and 5 steps from 10.", ["Find both ends.", "Find the middle mark.", "Write 5."],
+          "Halfway: 2 hands meet in the middle.", "Fold a 0 to 10 paper strip in half.", "Writing 10. Response: “10 is the end. Where is the middle?”",
+          stuck="Gate: run the TA pre-teach midpoint game first.", tools=[NL(0, 10)]),
+        N("In this problem we say which end is closer.", "2 is 2 steps from 0 and 8 steps from 10, so 2 is closer to 0.", ["Find 2.", "Look at 0. Look at 10.", "Circle 0."],
+          "Frame: “2 is closer to 0.”", "Hop a finger from 2 to each end and count the hops.", "Circling 10. Response: “Which end did you reach first?”", tools=[NL(0, 10)]),
+    ],
+    "ido": [
+        N("In this problem we find halfway on 10 to 20.", "The ends are 10 and 20. The middle is 15, not 5: halfway depends on the ends.",
+          ["Read the ends: 10 and 20.", "Find the middle mark.", "Write 15."], "Frame: “15 is halfway.”", "Count 5 marks from each end to the middle.",
+          "Writing 5. Response: “Read the ends: 10 and 20. What is in the middle?”", say="“What is the start? What is the end?”", tools=[NL(10, 20, labels="all")]),
+        N("In this problem we use a 0 to 10 line.", "The 2 lines are the same length. 13 sits under 3 and 19 sits under 9, so 19 is close to 20.",
+          ["Find 3 on the top line.", "Go straight down: 13.", "Find 9. Go down: 19."], "Point to 3, then 13: “same place”.",
+          "Lay a ruler from the top arrow straight down.", "Putting 19 in the middle. Response: “Where is 9 on the top line?”", tools=[NL(10, 20)]),
+        N("In this problem we draw an arrow for 17.", "17 is more than 15, so it goes after halfway. It is closer to 15 than to 20.",
+          ["Find halfway: 15.", "17 is more: go right.", "Draw the arrow just after 15."], "Frame: “17 is after halfway.”",
+          "Forced choice: before or after 15?", "Drawing the arrow at 20. Response: “Is 17 at the end? It is a little after 15.”", tools=[NL(10, 20, marks=[15])]),
+    ],
+    "wedo": [
+        N("In this problem we choose the arrow for 12.", "12 is less than 15, so it is before halfway, close to 10. That is B.",
+          ["Find halfway: 15.", "12 is less: look left.", "Circle B."], "Frame: “12 is closer to 10.”", "Forced choice: near 10 or near 20?",
+          "Circling A. Response: “Is 12 more than 15?”", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we write numbers between 10 and 15.", "Between means after 10 and before 15: 11, 12, 13 or 14.",
+          ["Find 10 and 15.", "Count the marks in between.", "Write 2 numbers."], "Between: 2 hands, the numbers in the gap.",
+          "Count on from 10 on a number track.", "Writing 10 or 15. Response: “Between means in the gap, not the ends.”", tools=[{"k": "numbertrack", "from": 10, "to": 15}]),
+        N("In this problem we check Tiny.", "15 is halfway. The arrow is before halfway, so it is less than 15: about 13.",
+          ["Find halfway in your head: 15.", "Is the arrow there?", "Circle False."], "Frame: “The arrow is before halfway.”",
+          "Mark 15 with a finger first.", "Circling True. Response: “Where is 15? Is the arrow there?”", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we estimate near 20.", "The arrow is just before 20, so the number is a little less than 20: about 19.",
+          ["Which end is it near? 20.", "A little less than 20.", "Write 19 (or 18)."], "Frame: “It could be 19.”",
+          "Count back from 20: 19, 18.", "Writing 20. Response: “Is the arrow on 20? A little less.”", tools=[NL(10, 20)]),
+    ],
+    "youdo": [
+        N("In this problem we find halfway.", "Ends 10 and 20, so halfway is 15.", ["Read the ends.", "Find the middle.", "Write 15."],
+          "Frame: “15 is halfway.”", "Count 5 marks from each end.", "Writing 5. Response: “Read the ends first.”", tell="“Read both ends first.”",
+          tools=[NL(10, 20, labels="all")]),
+        N("In this problem we write numbers between 15 and 20.", "Between 15 and 20: 16, 17, 18 or 19.", ["Find 15 and 20.", "Look at the gap.", "Write 2 numbers."],
+          "Frame: “16 is between 15 and 20.”", "Number track from 15 to 20.", "Writing 15 or 20. Response: “Not the ends: in between.”",
+          tell="“Between means in the gap.”", tools=[{"k": "numbertrack", "from": 15, "to": 20}]),
+        N("In this problem we say which end is closer.", "12 is before halfway (15), so it is closer to 10.", ["Find 12.", "Is it before 15?", "Circle 10."],
+          "Frame: “12 is closer to 10.”", "Hop from 12 to each end and count.", "Circling 20. Response: “Is 12 more than 15?”",
+          tell="“Look at halfway first.”", tools=[NL(10, 20, marks=[12, 15])]),
+        N("In this problem we draw an arrow for 16.", "16 is just after 15, so the arrow goes just right of halfway.", ["Find 15.", "16 is 1 more.", "Draw the arrow just after 15."],
+          "Frame: “16 is just after halfway.”", "Forced choice: before or after 15?", "Drawing it at 20. Response: “16 is just 1 more than 15.”",
+          tell="“Find 15 first.”", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we choose the arrow for 18.", "18 is after 15 and close to 20, so it is C.", ["Find halfway.", "18 is after it.", "Circle C."],
+          "Frame: “18 is closer to 20.”", "Cover the arrows before 15.", "Circling B. Response: “Is 18 more or less than 15?”",
+          tell="“Look at halfway first.”", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we estimate the arrow.", "The arrow is just after 10, so it is about 11.", ["Which end is it near? 10.", "A little more.", "Write 11."],
+          "Frame: “It is about 11.”", "Count on from 10: 11, 12.", "Writing 10. Response: “Is it on 10? A little more.”",
+          tell="“Which end is the arrow near?”", tools=[NL(10, 20)]),
+        N("In this problem we find a hidden number.", "The paint is after halfway, near 20, so the number could be 16, 17, 18 or 19.",
+          ["Find halfway: 15.", "The paint is after it.", "Write a number from 16 to 19."], "Frame: “It could be 17.”",
+          "Mark 15 first, then count on.", "Writing 12. Response: “Is the paint before or after halfway?”", tell="“Many answers are right.”",
+          reveals="Gives a range using halfway.", tools=[NL(10, 20, marks=[15])]),
+        N("In this problem we use a 0 to 20 line.", "The ends are 0 and 20 now, so halfway is 10, not 15.", ["Read the ends: 0 and 20.", "Find the middle.", "Write 10."],
+          "Frame: “10 is halfway.”", "Fold a 0 to 20 strip in half.", "Writing 15. Response: “Read the ends. What is in the middle of 0 and 20?”",
+          tell="“Read the ends first.”", reveals="Halfway depends on the ends.", tools=[NL(0, 20)]),
+    ],
+    "exit": [
+        N("In this problem we find halfway.", "Halfway on 10 to 20 is 15.", ["Read the ends.", "Write 15."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 5. Note it.", reveals="Halfway on 10 to 20."),
+        N("In this problem we estimate 17.", "17 is just after halfway.", ["Find 15.", "Draw just after it."], "Read the question aloud.", "Read aloud.",
+          "Arrow before 15 or at 20. Note it.", reveals="Uses halfway to estimate."),
+    ],
+})
