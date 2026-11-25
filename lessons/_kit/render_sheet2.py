@@ -625,7 +625,8 @@ def side_lines(cell):
     rest = [x for i, (k, x) in enumerate(parts) if i not in lines and i != vis[0]]
     if any(re.match(r'<(?:div|p)\b', x) and not re.match(r'<div class="(?:qh|gapfill)', x) for x in rest): return None
     work = ''.join(parts[i][1] for i in lines)
-    if any(len(BOXRE_ALL.findall(parts[i][1])) > 1 for i in lines): return None   # only simple one-box lines go beside
+    if any(len(BOXRE_ALL.findall(parts[i][1])) > 1 or 'class="pick"' in parts[i][1] or 'class="ch"' in parts[i][1] for i in lines):
+        return None                                            # only simple one-box lines go beside (no choice buttons)
     F0 = ANS_H.get(GRADE, 15) / 1.35
     side, ok = _answers(work, GRADE, 58)                       # (a margin: the column is about 70 mm)
     fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
@@ -718,7 +719,8 @@ def with_workspace(cell, avail=66):
 
 def _cell(p, n, cls='', stars=None):
     wa = str(p.get('a') or '')
-    expr = bool(re.search(r'[A-Za-z]', wa) and re.search(r'[+\u2212×÷=-]|\d[a-z]\b', wa))       # "2x + 3"
+    expr = bool(re.search(r'(?<![A-Za-z])\d*[a-z](?![A-Za-z])', wa) and not re.search(r'[A-Za-z]{2,}', wa)
+                and re.search(r'[+\u2212×÷=-]|\d[a-z]\b', wa))          # an algebraic expression such as "2x + 3"
     if isinstance(p.get('work'), str) and (expr or (re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa))) and len(BOXRE_ALL.findall(p['work'])) == 1:
         words = [w for w in re.split(r'[,;/·]|\band\b|\bor\b', wa) if w.strip()]
         alen = max(len(w.strip()) for w in words) if words else len(wa)       # (not `n`: that is the problem number)

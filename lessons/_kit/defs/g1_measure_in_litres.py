@@ -23,13 +23,13 @@ def B(v, maxv=10, n=10, labels=None, **k):
     return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, w=140 + _K[0], **k)
 
 
-LINE = lambda: frs("1 line = {B} L", "Volume = {B} L")
+LINE = lambda: frs("Line = {B} L", "Volume = {B} L")
 VOL = fr("{B} L")
 
 WARM4 = [
     calc("8 + 7 =", "15", "Add within 20", "fluency"),
     Wm(wq("A car is 30 g. A ball is 50 g. Find the total mass.") + fr("{B} g"), "80 g", "A car is 30 g. A ball is 50 g. Total mass?", "Mass", "last week"),
-    Wm(wq("Count in 5s.") + big("5, 10, 15, {B}"), "20", "Count in 5s: 5, 10, 15, ___", "Count in 5s", "last month"),
+    Wm(wq("Count in 5s: 5, 10, 15. What comes next? Circle it.") + mc(["16", "20", "25"]), "b) 20", "Count in 5s: 5, 10, 15, ___", "Count in 5s", "last month"),
     dict(q='<p class="big">68 − 35</p>', a="33", slide="68 − 35 = ___ (column method)", strand="Subtract 2-digit numbers", when="last term", calc=True),
 ]
 
@@ -43,7 +43,7 @@ L = dict(
     wrm="WRM Year 2 · Spring Block 4 · Step 7",
     prereq=[
         dict(q=wq("Read the volume.", beaker(40, h=200, w=200)) + fr("{B} mL"), a="40 mL", slide="Read the volume in milliliters."),
-        dict(q=wq("Count in 2s.") + big("2, 4, 6, {B}"), a="8", slide="Count in 2s: 2, 4, 6, ___"),
+        dict(q=wq("Count in 2s: 2, 4, 6. What comes next? Circle it.") + mc(["7", "8", "10"]), a="b) 8", slide="Count in 2s: 2, 4, 6, ___"),
         dict(q=wq("Circle the full glass.", glasses([1, 0.4], labels="AB", s=0.8)) + choices(["A", "B"]), a="A", slide="Which glass is full?"),
     ],
     intro=dict(

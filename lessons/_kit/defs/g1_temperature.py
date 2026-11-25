@@ -32,7 +32,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count in 10s. Write the missing number.", trk([10, 20, 30, None, 50], cell=70, h=60, fs=30)), a="40", slide="10, 20, 30, ___, 50"),
         dict(q=wq("Write the missing number.", trk([0, 2, 4, None, 8], cell=70, h=60, fs=30)), a="6", slide="0, 2, 4, ___, 8"),
-        dict(q=f'Which is greater? Circle it.{choices([25, 18])}', a="25", slide="Which is greater, 25 or 18?"),
+        dict(q=wq("Write the greater number: 25 or 18.") + big("{B}"), a="25", slide="Which is greater, 25 or 18?"),
     ],
     intro=dict(
         vocab=[("temperature", "how hot or cold something is"), ("thermometer", "a tool that measures temperature"),
@@ -42,11 +42,11 @@ L = dict(
         stem="Each mark is worth ___. The temperature is ___ °C.",
     ),
     ido=[
-        dict(prompt="Read the thermometer.", svg=hthermo(20, 2, 10, value=14), work=frs("1 mark = {B}", "It is {B} °C."), a="2 · 14 °C",
+        dict(wide=True, prompt="Read the thermometer.", svg=hthermo(20, 2, 10, value=14), work=big("1 mark = {B}") + big("{B} °C"), a="2 · 14 °C",
              notes="0 to 10 has 5 jumps, so each mark is 2. Count up in 2s from 10: 12, 14. It is 14 °C."),
         dict(prompt="Read the thermometer.", svg=hthermo(50, 5, 10, value=35), work=fr("It is {B} °C."), a="35 °C",
              notes="Each mark is 5. The red line stops halfway between 30 and 40: 35 °C."),
-        dict(prompt="Color the thermometer to show 30 °C.", svg=hthermo(50, 5, 10, liquid=False, value=0, write=True), a="Red line to 30 °C",
+        dict(prompt="Color the thermometer to show 30 °C.", svg=hthermo(50, 5, 10, liquid=False, value=0, write=True, w=300), a="Red line to 30 °C",
              notes="Find 30 on the scale. Color from the bulb up to 30. Stop on the mark."),
     ],
     wedo=[
@@ -60,9 +60,9 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Read the thermometer.", svg=hthermo(20, 1, 5, value=9), work=fr("It is {B} °C."), a="9 °C"),
         dict(stars=1, prompt="Read the thermometer.", svg=hthermo(50, 10, 10, value=40), work=fr("It is {B} °C."), a="40 °C"),
-        dict(stars=1, prompt="Read the thermometer.", svg=hthermo(100, 10, 10, value=60), work=fr("It is {B} °C."), a="60 °C"),
-        dict(stars=2, prompt="Read the thermometer.", svg=hthermo(20, 2, 10, value=16), work=frs("1 mark = {B}", "It is {B} °C."), a="2 · 16 °C"),
-        dict(stars=2, prompt="Color the thermometer to show 45 °C.", svg=hthermo(50, 5, 10, liquid=False, value=0, write=True), a="Red line to 45 °C"),
+        dict(stars=1, prompt="Read the thermometer.", svg=hthermo(100, 10, 20, value=60), work=fr("It is {B} °C."), a="60 °C"),
+        dict(stars=2, wide=True, prompt="Read the thermometer.", svg=hthermo(20, 2, 10, value=16), work=big("1 mark = {B}") + big("{B} °C"), a="2 · 16 °C"),
+        dict(stars=2, prompt="Color the thermometer to show 45 °C.", svg=hthermo(50, 5, 10, liquid=False, value=0, write=True, w=300), a="Red line to 45 °C"),
         dict(stars=2, prompt="Which temperature is the coldest? Circle it.", work=mc(["25 °C", "9 °C", "31 °C"]), a="b) 9 °C"),
         dict(stars=3, prompt="It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?", work=fr("{B} °C"),
              a="18 °C", multistep=True),
@@ -71,7 +71,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Each mark is worth the same. Read the arrow.", svg=hthermo(20, 2, 10, arrow=14, liquid=False, value=0),
-             work=frs("1 mark = {B}", "It is {B} °C."), a="2 · 14 °C"),
+             work=big("1 mark = {B}") + big("{B} °C"), a="2 · 14 °C"),
         dict(wide=True, prompt="It is 17 °C. It gets 3 °C colder. Find the new temperature.", work=fr("{B} °C"), a="14 °C"),
     ],
 )

@@ -41,9 +41,9 @@ L = dict(
     ccss="2.MD.B.6, 3.MD.A.2",
     wrm="WRM Year 3 · Spring Block 4 · Step 7",
     prereq=[
-        dict(q=wq("Complete.") + fr("1 liter = {B} mL"), a="1,000", slide="1 liter = ___ milliliters"),
+        dict(q=wq("How many mL make 1 liter?") + fr("{B} mL"), a="1,000", slide="1 liter = ___ milliliters"),
         calc("1,000 ÷ 10 =", "100", "Divide", "check"),
-        dict(q=wq("Count in 50s.") + big("50, 100, 150, {B}"), a="200", slide="Count in 50s: 50, 100, 150, ___"),
+        dict(q=wq("Count in 50s: 50, 100, 150. What comes next? Circle it.") + mc(["160", "200", "250"]), a="b) 200", slide="Count in 50s: 50, 100, 150, ___"),
     ],
     intro=dict(
         vocab=[("volume", "how much liquid is in it now"), ("capacity", "the most a container can hold"),

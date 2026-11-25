@@ -257,6 +257,8 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .warmrow.w4 .cell.hasgrid { display: flex; }
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwl > .vis { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); } .pw.pwl > .pwork { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); }
+.cell.sidel { display: flex; flex-direction: column; } .cell.sidel > .pw { flex: 1 1 auto; }
 .pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
@@ -274,7 +276,8 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
   background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
-.cell.mstep > .mleft { padding-top: 7mm; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+.cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -292,7 +295,8 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
-.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); }
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
+p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
 .frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
 body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
@@ -301,7 +305,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
 .qtxt { flex: none; }
 .checkrow .cell.vcell { display: flex; flex-direction: column; }
-.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: auto; align-self: stretch; box-sizing: border-box; margin-left: 0; margin-right: 0; }
 .warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
 .checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, div[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }

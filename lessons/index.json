@@ -535,7 +535,7 @@
    "path": "lessons/g1-measure-in-litres/",
    "sheet": "lessons/g1-measure-in-litres/sheet.pdf",
    "extra": "lessons/g1-measure-in-litres/extra.pdf",
-   "slides": 20,
+   "slides": 17,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 7",
    "ccss": "3.MD.A.2"
   },
@@ -3488,7 +3488,7 @@
    "path": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/",
    "sheet": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/sheet.pdf",
    "extra": "lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/extra.pdf",
-   "slides": 18,
+   "slides": 20,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 1",
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
@@ -4025,7 +4025,7 @@
    "path": "lessons/g5-scale-drawing/",
    "sheet": "lessons/g5-scale-drawing/sheet.pdf",
    "extra": "lessons/g5-scale-drawing/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 6 · Spring Block 1 · Step 5",
    "ccss": "6.RP.A.3"
   },
@@ -4334,6 +4334,17 @@
    "ccss": ""
   },
   {
+   "id": "K_Count_objects",
+   "grade": "K",
+   "title": "Count objects",
+   "path": "lessons/k-count-objects/",
+   "sheet": "lessons/k-count-objects/sheet.pdf",
+   "extra": "lessons/k-count-objects/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 2",
+   "ccss": "K.CC.B.4, K.CC.B.5"
+  },
+  {
    "id": "K_Describe_position_above_and_below",
    "grade": "K",
    "title": "Describe position - above and below",
@@ -4496,6 +4507,17 @@
    "ccss": ""
   },
   {
+   "id": "K_Make_equal_groups_sharing",
+   "grade": "K",
+   "title": "Make equal groups - sharing",
+   "path": "lessons/k-make-equal-groups-sharing/",
+   "sheet": "lessons/k-make-equal-groups-sharing/sheet.pdf",
+   "extra": "lessons/k-make-equal-groups-sharing/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "K_Missing_number_problems",
    "grade": "K",
    "title": "Missing number problems",
@@ -4571,6 +4593,17 @@
    "ccss": "K.OA.A.3"
   },
   {
+   "id": "K_Partition_into_tens_and_ones",
+   "grade": "K",
+   "title": "Partition into tens and ones",
+   "path": "lessons/k-partition-into-tens-and-ones/",
+   "sheet": "lessons/k-partition-into-tens-and-ones/sheet.pdf",
+   "extra": "lessons/k-partition-into-tens-and-ones/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Spring Block 3 · Step 5",
+   "ccss": "K.NBT.A.1, 1.NBT.B.2"
+  },
+  {
    "id": "K_Recognise_and_name_3D_shapes",
    "grade": "K",
    "title": "Recognise and name 3D shapes",
@@ -4624,6 +4657,28 @@
    "slides": 25,
    "wrm": "Custom CCSS lesson · #2",
    "ccss": "K.MD.B.3, K.CC.B.5"
+  },
+  {
+   "id": "K_Sort_objects",
+   "grade": "K",
+   "title": "Sort objects",
+   "path": "lessons/k-sort-objects/",
+   "sheet": "lessons/k-sort-objects/sheet.pdf",
+   "extra": "lessons/k-sort-objects/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 1",
+   "ccss": ""
+  },
+  {
+   "id": "K_Subtraction_find_a_part",
+   "grade": "K",
+   "title": "Subtraction - find a part",
+   "path": "lessons/k-subtraction-find-a-part/",
+   "sheet": "lessons/k-subtraction-find-a-part/sheet.pdf",
+   "extra": "lessons/k-subtraction-find-a-part/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 1 · Autumn Block 2 · Step 12",
+   "ccss": "K.OA.A.1"
   },
   {
    "id": "K_Subtraction_take_away_cross_out",
@@ -4870,8 +4925,8 @@
    "title": "Combine shapes with 4 sides",
    "path": "lessons/pk-combine-shapes-with-4-sides/",
    "sheet": "lessons/pk-combine-shapes-with-4-sides/sheet.pdf",
-   "extra": "lessons/pk-combine-shapes-with-4-sides/extra.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Autumn Block 6 · Step 2",
    "ccss": "K.G.B.6"
   },
@@ -4992,7 +5047,7 @@
    "path": "lessons/pk-compose-shapes/",
    "sheet": "lessons/pk-compose-shapes/sheet.pdf",
    "extra": "lessons/pk-compose-shapes/extra.pdf",
-   "slides": 16,
+   "slides": 17,
    "wrm": "WRM Reception · Summer Block 3 · Step 5",
    "ccss": "K.G.B.6"
   },
@@ -5124,7 +5179,7 @@
    "path": "lessons/pk-copy-2-d-shape-pictures/",
    "sheet": "lessons/pk-copy-2-d-shape-pictures/sheet.pdf",
    "extra": "lessons/pk-copy-2-d-shape-pictures/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Summer Block 3 · Step 7",
    "ccss": "K.G.B.6"
   },
@@ -5508,8 +5563,8 @@
    "title": "Find a balance",
    "path": "lessons/pk-find-a-balance/",
    "sheet": "lessons/pk-find-a-balance/sheet.pdf",
-   "extra": "lessons/pk-find-a-balance/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 14,
    "wrm": "WRM Reception · Spring Block 2 · Step 2",
    "ccss": "K.MD.A.2"
   },
@@ -5531,7 +5586,7 @@
    "path": "lessons/pk-grouping/",
    "sheet": "lessons/pk-grouping/sheet.pdf",
    "extra": "lessons/pk-grouping/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Summer Block 4 · Step 4",
    "ccss": "K.OA.A.1"
   },
@@ -5684,8 +5739,8 @@
    "title": "My day and night",
    "path": "lessons/pk-my-day-and-night/",
    "sheet": "lessons/pk-my-day-and-night/sheet.pdf",
-   "extra": "lessons/pk-my-day-and-night/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 14,
    "wrm": "WRM Reception · Autumn Block 6 · Step 4",
    "ccss": ""
   },
@@ -5696,7 +5751,7 @@
    "path": "lessons/pk-order-and-sequence-time/",
    "sheet": "lessons/pk-order-and-sequence-time/sheet.pdf",
    "extra": "lessons/pk-order-and-sequence-time/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Spring Block 4 · Step 6",
    "ccss": ""
   },
@@ -5739,8 +5794,8 @@
    "title": "Recognize and name 3-D shapes",
    "path": "lessons/pk-recognise-and-name-3-d-shapes/",
    "sheet": "lessons/pk-recognise-and-name-3-d-shapes/sheet.pdf",
-   "extra": "lessons/pk-recognise-and-name-3-d-shapes/extra.pdf",
-   "slides": 16,
+   "extra": null,
+   "slides": 15,
    "wrm": "WRM Reception · Spring Block 6 · Step 1",
    "ccss": "K.G.A.2, K.G.A.3"
   },
@@ -5773,7 +5828,7 @@
    "path": "lessons/pk-represent-1-2-and-3/",
    "sheet": "lessons/pk-represent-1-2-and-3/sheet.pdf",
    "extra": "lessons/pk-represent-1-2-and-3/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Autumn Block 3 · Step 3",
    "ccss": "K.CC.A.3, K.CC.B.5"
   },
@@ -5872,7 +5927,7 @@
    "path": "lessons/pk-sort-objects-to-a-type/",
    "sheet": "lessons/pk-sort-objects-to-a-type/sheet.pdf",
    "extra": "lessons/pk-sort-objects-to-a-type/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Autumn Block 1 · Step 4",
    "ccss": "K.MD.B.3"
   },

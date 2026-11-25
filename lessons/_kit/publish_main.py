@@ -32,7 +32,7 @@ DRAFT = os.path.abspath(os.path.join(KIT, '..', '..'))       # drafts working tr
 MAIN = '/home/user/main-wt'
 CACHE = os.path.join(KIT, 'handoff', 'team', 'publish_cache.json')
 PW = '/opt/node-tools/node_modules/playwright'
-GATE_VERSION = 4                                             # bump when the gate changes: every lesson is re-checked
+GATE_VERSION = 5                                             # bump when the gate changes: every lesson is re-checked
 TRAILER = ('Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n'
            'Claude-Session: https://claude.ai/code/session_0155K6GKFMbwnHerygqq1bUz')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']

@@ -1,9 +1,9 @@
 {
  "G4_Multiples": {
-  "hash": "8233d7ef82510ad7ce7e1dab81954956d2e79d18bd46aeb077369399b0724480",
+  "hash": "0dea658b06c3dff74bb66c1e26e2eea56d1e7c9aa43580bdf7c29f4aabd49b0d",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 23:08"
+  "checked": "2026-11-25 01:34"
  },
  "G1_10s_and_1s_on_the_number_line_to_100": {
   "hash": "1630275c49cc674a8c3a0e078d212dae2e39600c4059402c1768ef9bb09e4ee6",
@@ -1050,13 +1050,13 @@
   "checked": "2026-11-24 22:53"
  },
  "G3_Understand_improper_fractions": {
-  "hash": "5121f08b8d389473517de71c26dc04ebc931e165cfd3ddf568114ef4ba29e97d",
+  "hash": "95c2c04856a1760fcfd61513ca50d2313f2f76563d215b5f6c5d16bc4deb5e6c",
   "pass": false,
   "reasons": [
    "fraction: 55 slash fraction(s) (slides: \"12/4\" in \"Write the improper fraction: 12/4. 4. Count the wholes: 12/4 =\"; slides: \"12/4\" in \"n: 12/4. 4. Count the wholes: 12/4 = 3 wholes. WATCH FOR: Saying\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 23:04"
+  "checked": "2026-11-25 01:30"
  },
  "PK_Subitise_1_2_and_3": {
   "hash": "b4a3ad0477be76dd09d59782bb2411c9a3981554c604f30351e353f143ebbe02",
@@ -2106,12 +2106,10 @@
   "checked": "2026-11-24 23:05"
  },
  "G2_Subtract_2digit_from_3digit": {
-  "hash": "76112d84ab9b07daf831b6730a6afd1c175ad8bc08935398f316502871ae5eb2",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p1 Check B num-size: digits 4.2 mm tall beside 17.0 mm boxes (ratio 0.25, want 0.5 or more); p3 We Do 3 center: picture off center: 7.8 mm left, 10.8 mm right)"
-  ],
-  "checked": "2026-11-24 23:05"
+  "hash": "ccd8db8caad04058d224bfa2278e566ce4424e246b3e0b04ea8718441f5044fe",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:26"
  },
  "G4_Divide_with_remainders": {
   "hash": "18ac8d6de2935570f5d1057e28e66709a323c80b03ff32335454ac7b5ef6e290",
@@ -2543,5 +2541,148 @@
    "layout: 5 FAIL (p1 Extra You Do 8 overflow: problem runs past the side of the page; p1 Extra You Do 6 center: answer line off center: 41.8 mm left, 17.0 mm right; p1 Extra You Do 6 space: picture uses 24% of the free height in its cell (44 of 183 mm): scale it up ...)"
   ],
   "checked": "2026-11-25 01:24"
+ },
+ "G2_Multiples_of_10": {
+  "hash": "9543f27c8aaa66653c6197dc412d2a9dd3373d3f12ad72798ef2862673655d79",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:25"
+ },
+ "G2_One_step_word_problems_bar_models": {
+  "hash": "a2ef791bdc1fbc8c650921273a3a5b23390978fdcc7245f09673fe12243fab41",
+  "pass": false,
+  "reasons": [
+   "layout: 14 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 4 overflow: problem runs past the side of the page; p4 You Do 4 overflow: problem runs past the side of the page ...)"
+  ],
+  "checked": "2026-11-25 01:25"
+ },
+ "G2_Subtract_two_numbers_across_a_100": {
+  "hash": "a52538a7a9433c8db70a9292574645a3e5e7517adf5a81096905e290aaf060cb",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p4 You Do 3 calc: option A cell: 45% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 01:27"
+ },
+ "G3_Compare_and_order_mixed_numbers": {
+  "hash": "a1b99ee0fe23477b842b7bfb0a2ae5a292e8acbdb29b49d24804ba1aacbf4424",
+  "pass": false,
+  "reasons": [
+   "fraction: 5 slash fraction(s) (slides: \"3/5\" in \"udents work alone. ANSWERS: 2 3/5 2 1/2 | 1 1/4, 1 3/4, 2 1/4\"; slides: \"1/2\" in \"ork alone. ANSWERS: 2 3/5 2 1/2 | 1 1/4, 1 3/4, 2 1/4\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:27"
+ },
+ "G3_Convert_mixed_numbers_to_improper_fractions": {
+  "hash": "c5bacfff59cd3f02bbaf8eec921b755358ffa0953e2fe10e7918ff62d693b208",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"10/5\" in \"Students work alone. ANSWERS: 10/5 + 3/5 = 13/5\"; slides: \"3/5\" in \"s work alone. ANSWERS: 10/5 + 3/5 = 13/5\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:27"
+ },
+ "G2_Two_step_word_problems": {
+  "hash": "19e0ba800d0dec3ea58578d57da34a572a14e12936f229765f1ba5d6b3213f5c",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 I Do 1 space: picture uses 50% of the free height in its cell (35 of 71 mm): scale it up)"
+  ],
+  "checked": "2026-11-25 01:27"
+ },
+ "G3_Count_beyond_1": {
+  "hash": "a27933a3f6546fd78cb16b0cb05d2fdbd5a5df7ed31f66b52df48d4c7dde3b79",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:27"
+ },
+ "G3_Efficient_multiplication": {
+  "hash": "cbd86f109fa3665b2c7e4bc46ef3fd91de403eb4e9147ec4525290d9b86c85ef",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:29"
+ },
+ "G3_Number_lines_with_mixed_numbers": {
+  "hash": "7eeadf885cda2402c85a1bf8cb0994a54147472c4cc880174e0345ba267a2b6e",
+  "pass": false,
+  "reasons": [
+   "fraction: 2 slash fraction(s) (slides: \"1/2\" in \"number and a fraction, like 4 1/2\"; slides: \"1/6\" in \"1/6\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:29"
+ },
+ "G3_Partition_a_mixed_number": {
+  "hash": "cc7f3878c1a319cb0b6307507da1b48efd5abba89c30c0bc2e51ba3a43be4e39",
+  "pass": false,
+  "reasons": [
+   "fraction: 6 slash fraction(s) (slides: \"3/4\" in \"the 2 in 2 3/4\"; slides: \"3/4\" in \"the 3/4 in 2 3/4\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:29"
+ },
+ "G3_Partition_shapes_into_equal_areas": {
+  "hash": "a6b159013e4e3c06ea0288fe78efc217b66eaebfcd3a278cb67f735f5f802671",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:30"
+ },
+ "G3_Equivalent_fractions_on_a_number_line": {
+  "hash": "ca2ef685d62607f29d970b5c23711f5f594007162a419f40fd645060bd9eb79d",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:31"
+ },
+ "G3_Understand_the_whole": {
+  "hash": "cffa4b27d63ff0309bc28aed5279db79310b035c3d66562ef548caff2afc1d95",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:32"
+ },
+ "G4_Extend_growing_shape_patterns": {
+  "hash": "e102a08b27b02ac7efcaf4e7aa6bf072737eccac284a2c001dfda0849d15dce8",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"2/3\" in \"Which is smaller: 2/3 or 2/9?\"; slides: \"2/9\" in \"Which is smaller: 2/3 or 2/9?\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:32"
+ },
+ "G4_Common_multiples": {
+  "hash": "5fb1c5805f7b69c92daf8b5b8cdb8cdd8ba367ed063305da533eae6aa415daca",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p4 We Do 4 split: answer line 76 mm wide, its cell has 74 mm: it runs out of the box)"
+  ],
+  "checked": "2026-11-25 01:32"
+ },
+ "G4_Factors": {
+  "hash": "26ec0ff44e86fa5cb031ad69d5d6caecc9f03a51ba845c3350be72e3cffdedee",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:33"
+ },
+ "G4_Find_emergent_features": {
+  "hash": "76ee121899034b55e6e58aa5371db45086a0b03ff6f77d2455e8d6f46d224eff",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p2 We Do 2 space: picture uses 45% of the free height in its cell (25 of 56 mm): scale it up)"
+  ],
+  "checked": "2026-11-25 01:33"
+ },
+ "G4_Follow_a_given_rule_to_extend_a_number_pattern": {
+  "hash": "5537dbeae17c74285bef052ff8893ba20cd510dfbd22842507bfb60143bd0c90",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:33"
+ },
+ "G4_Multiples_of_10_100_and_1000": {
+  "hash": "9f0ec0f24c94c029f06e769a2e537a84ab9302d41bb6872b88dd1b84cd9e0065",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:34"
  }
 }
