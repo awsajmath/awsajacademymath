@@ -4,7 +4,7 @@ Sources: WRM Y5 Summer Block 3 (Decimals) Step 3 teaching slides, worksheet, TA 
 the rest (0.8 + 0.5: 0.8 + 0.2 = 1, 1 + 0.3 = 1.3); to subtract, take away down to 1, then the rest (1.3 − 0.7: 1.3 −
 0.3 = 1, 1 − 0.4 = 0.6). 10 tenths make 1 whole, so 0.8 + 0.5 is never 0.13. With hundredths, partition the second
 number so one part makes 1 (0.78 + 0.47 = 0.78 + 0.22 + 0.25). No column algorithm. Pictures are our own: ten frames of
-tenth counters, number lines with 2 labeled jumps and 1 marked in red, part-whole models. Test formats practised:
+tenth counters, number lines with 2 labeled jumps and 1 marked in red, part-whole models. Test formats practiced:
 multiple choice, "circle all that apply", True / False with "Explain", a multi-step word problem with its own working
 grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, tframes, hops, pwhole, W,
@@ -65,9 +65,9 @@ L = dict(
         dict(prompt="Add 0.6 + 0.5 by making 1.", svg=tframes([[(6, RED), (4, BLU)], [(1, BLU)]]), work=frs("0.6 + 0.4 = 1", "1 + {B} = {B}"),
              a="0.1; 1.1"),
         dict(prompt="Subtract 1.5 − 0.6. Write each jump.", svg=bridge(1.5, 0.6, add=False, boxes=True), work=fr("1.5 − 0.6 = {B}"),
-             a="− 0.5 and − 0.1; 0.9"),
+             a="0.9 (jumps: 0.5 back to 1, then 0.1 more)"),
         dict(prompt="Tiny says: “0.9 + 0.4 = 0.13.” Circle True or False. Explain.", work=TF + frs("0.9 + 0.1 = 1", "0.9 + 0.4 = {B}"),
-             a="False. 10 tenths make 1 whole: 0.9 + 0.4 = 1.3."),
+             a="1.3 · False: 10 tenths make 1 whole"),
         dict(prompt="Add 0.78 + 0.47. Partition 0.47 to make 1.", svg=pwhole("0.47", ["0.22", None]), work=frs("0.78 + 0.22 = 1", "1 + {B} = {B}"),
              a="0.25; 1.25", multistep=True),
     ],
@@ -80,7 +80,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the sums that are more than 1.", work=choices(["0.6 + 0.5", "0.3 + 0.6", "0.75 + 0.3", "0.45 + 0.5"]),
              a="0.6 + 0.5 (1.1) and 0.75 + 0.3 (1.05)"),
         dict(stars=3, prompt="A ribbon is 1.4 m long. Sara cuts off 0.6 m. Then she cuts off 0.5 m. How long is the ribbon now?",
-             work=fr("{B} m"), a="0.3 m (1.4 − 0.6 = 0.8; 0.8 − 0.5 = 0.3)", multistep=True),
+             work=fr("{B} m"), a="0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)", multistep=True),
         dict(stars=3, prompt="Kim says: “1.78 − 0.8 is more than 1.” Circle True or False. Explain.", work=TF + fr("1.78 − 0.8 = {B}"),
              a="False. 0.8 is more than 0.78, so the answer is less than 1: 0.98."),
     ],
@@ -102,7 +102,7 @@ L["guide"] = guide(
     avoid="The column algorithm before the make-1 idea is secure; adding digits with no exchange; mixing tenths and hundredths.",
     strands=["multiplication facts (fluency)", "add decimals (last week)", "rounding (last month)", "subtract 4-digit numbers (last term)"],
     checks=["0.8 + 0.2 = 1.", "8 + 5: 8 + 2 = 10, then 3: 13.", "0.5 is 0.2 and 0.3."],
-    gate="if complements to 1 are shaky, bridging fails: practise “0.8 and ___ make 1” on a ten frame before any crossing.",
+    gate="if complements to 1 are shaky, bridging fails: practice “0.8 and ___ make 1” on a ten frame before any crossing.",
     vocab=[("complement", "the number that makes 1: 0.8 and 0.2"), ("partition", "split a number into parts"), ("whole", "1 whole is 10 tenths")],
     words=["“How far is this number from 1?”", "“Make 1 first, then add the rest.”",
            "“Subtract down to 1, then take away what is left.”", "“How can you partition the second number to make 1?”"],

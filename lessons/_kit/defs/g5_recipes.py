@@ -4,7 +4,7 @@ Sources: WRM Y6 Spring Block 1 (Ratio) Step 10 teaching slides, worksheet, TA pr
 ratio table with the same arrow on both sides records it. When the target is not a multiple (serve 10 from a recipe for
 4) we find known amounts (8 and 2) and add; to find the greatest number we can make, we see how many times the recipe
 fits into what we have. Foods fit a school in Qatar (rice, hummus, date cookies, pancakes). Pictures are our own: recipe
-cards and ratio tables. Test formats practised: multiple choice, "circle all that apply", True / False with "Explain",
+cards and ratio tables. Test formats practiced: multiple choice, "circle all that apply", True / False with "Explain",
 multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, rtab, recipe)
 
@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="Date cookies for 12 people use 300 g flour. Find the flour for 6 people.",
              svg=rtab(["people", "flour (g)"], [[12, 300], [6, None]], arrows=[(0, 1, "?")]), a="÷ 2; 150 g"),
         dict(prompt="Ali makes the pancakes for 8 people. Ali says: “I need 4 eggs and 300 mL milk.” Circle True or False. Explain.",
-             svg=PANCAKE, work=TF + fr("Milk: 300 × 2 = {B} mL"), a="False. Every ingredient is × 2: 4 eggs AND 600 mL milk."),
+             svg=PANCAKE, work=TF + fr("Milk: 300 × 2 = {B} mL"), a="600 · False: every ingredient is doubled, 4 eggs AND 600 mL milk"),
         dict(prompt="A salad for 3 people uses 6 tomatoes. How many tomatoes for 9 people? Circle it.", work=mc(["12", "18", "9", "15"]),
              a="b) 18 (× 3)"),
     ],

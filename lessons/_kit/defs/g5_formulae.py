@@ -3,7 +3,7 @@ Sources: WRM Y6 Spring Block 2 (Algebra) Step 5 teaching slides, worksheet, TA p
 (Curriculum Hub). A formula is a rule with letters and an = sign that links 2 or more amounts (an expression has no =).
 Spot the rule in a table, write it in words, then in letters (c = 2s, l = 8s); say what each letter represents; meet
 familiar formulae (P = 4t, A = lw); substitute a value to find the other (c = 9h + 3, h = 4: c = 39). Prices are in
-Qatari riyals (QR). Pictures are our own: tables and word-to-letter strips. Test formats practised: multiple choice,
+Qatari riyals (QR). Pictures are our own: tables and word-to-letter strips. Test formats practiced: multiple choice,
 "circle all that apply", True / False with "Explain", multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, stable)
 
@@ -42,7 +42,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="1 square has 2 circles. s represents squares. c represents circles. Write a formula for c.",
-             svg=stable(["s", "c"], [["1", "2"], ["2", "4"], ["3", "6"]]), work=fr("c = {B}"), a="2s (c = 2s)",
+             svg=stable(["s", "c"], [["1", "2"], ["2", "4"], ["3", "6"]]), work=fr("c = {B}"), a="2s",
              notes="The rule in the table is × 2: circles = 2 × squares. In letters: c = 2s. It works for any number of squares."),
         dict(prompt="A spider has 8 legs. The formula is l = 8s. l represents legs. s represents spiders. Find l when s = 5.",
              work=fr("l = 8 × 5 = {B}"), a="40",
@@ -69,7 +69,7 @@ L = dict(
         dict(stars=2, prompt="A school trip costs c = 5p + 20. c is the cost in QR. p represents students. Find c when p = 10.",
              work=frs("5 × 10 = {B}", "c = QR {B}"), a="50; QR 70", multistep=True),
         dict(stars=3, prompt="Max says: “c = 9h + 3. When h = 4, c = 9 + 4 + 3 = 16.” Circle True or False. Explain.",
-             work=TF + fr("9h means 9 × h, so c = {B}."), a="False. 9h = 9 × 4 = 36, so c = 39."),
+             work=TF + fr("9h means 9 × h, so c = {B}."), a="39 · False: 9h means 9 times h, 36 and 3 more"),
         dict(stars=3, prompt="A square has side t. Circle all the formulae that are right.", work=choices(["P = 4t", "A = t × t", "P = t + 4", "A = 4t"]),
              a="P = 4t and A = t × t"),
     ],

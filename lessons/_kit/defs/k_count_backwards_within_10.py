@@ -17,7 +17,7 @@ TOW = lambda *ns: nc(towers(*ns, s=42, gap=34))
 WARM4 = [
     Wm(wq("Count the counters.", nc(tfn(8, cell=52)), "{B}"), "8", "Count the counters.", "Counting", "fluency"),
     Wm(wq("Circle the triangle.", wshapes("circle", "tri", "square")), "the triangle (in the middle)", "Circle the triangle.", "Shape", "last month"),
-    Wm(wq("Count in 5s. What comes next?", TRK([5, 10, 15, None])), "20", "5, 10, 15, ___", "Count in 5s", "last week"),
+    Wm(wq("Count in 5s. What comes next?", TRK([5, 10, 15, None], cell=90)), "20", "5, 10, 15, ___", "Count in 5s", "last week"),
     Wm(wq("Count them all.", nc(group("apple", 6, s=46, per=3)), "{B}"), "6", "How many apples?", "Counting", "last term"),
 ]
 

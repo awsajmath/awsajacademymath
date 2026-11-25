@@ -60,7 +60,7 @@ L = dict(
         dict(stars=1, prompt="Make groups of 5. Find the groups.", svg=G5(2), work=big("10 ÷ 5 = {B}"), a="2"),
         dict(stars=1, prompt="Each hand has 5 fingers. Count the hands.", svg=nc(hands(6, s=40)), work=big("30 ÷ 5 = {B}"), a="6"),
         dict(stars=1, prompt="Divide.", work=big("45 ÷ 5 = {B}"), a="9", calc=True),
-        dict(stars=2, prompt="5 children share 50 dirhams equally. Find how much each child gets.", work=big("50 ÷ 5 = {B}"), a="10 dirhams"),
+        dict(stars=2, prompt="5 children share 50 dirhams equally. Find how much each child gets.", work=fr("Each child gets {B} dirhams."), a="10 dirhams (50 ÷ 5)"),
         dict(stars=2, prompt="Complete.", work=big("6 × 5 = {B}") + big("30 ÷ 5 = {B}"), a="30 · 6"),
         dict(stars=2, prompt="Which fact helps with 35 ÷ 5? Circle it.", work=mc(["7 × 5 = 35", "35 + 5 = 40", "35 − 5 = 30"]), a="a) 7 × 5 = 35"),
         dict(stars=3, prompt="5 children share 25 stickers equally. Then each child gives 2 stickers away. How many does each child have now?",

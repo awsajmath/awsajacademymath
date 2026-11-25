@@ -17,8 +17,8 @@ DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 SUN = lambda: bar_graph(DAYS, [7, 4, 5, 0, 3], 8, step=2, cw=70, gap=22, ylab="Hours of sun", fs=34)
 FRUIT_C = ["Apple", "Banana", "Grape", "Orange"]
 FRUIT_V = [12, 20, 6, 8]
-FRUIT = lambda: bar_graph(FRUIT_C, FRUIT_V, 20, step=2, every=4, cw=110, gap=30, ylab="Children", fs=34)
-PTS = lambda: picgraph(["Team A", "Team B", "Team C", "Team D"], [6, 6, 13, 7], key=4, what="point", col="#5fb5ee")
+FRUIT = lambda: bar_graph(FRUIT_C, FRUIT_V, 20, step=2, every=4, cw=96, gap=24, ylab="Children", fs=34, H=380)
+PTS = lambda: picgraph(["Team A", "Team B", "Team C", "Team D"], [6, 6, 13, 7], key=4, what="point", col="#5fb5ee", per=4, lab_w=150)
 CMPW = lambda: f'<p class="frame">{pick("&gt;", "&lt;", "=")}</p>'
 
 WARM4 = [

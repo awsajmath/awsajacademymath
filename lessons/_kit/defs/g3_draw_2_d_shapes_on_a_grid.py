@@ -45,7 +45,7 @@ L = dict(
     wrm="WRM Year 4 · Summer Block 6 · Step 3",
     prereq=[
         dict(q=wq("Plot (3, 5). Label it P.", g()), a="P at (3, 5)", slide="Plot (3, 5): 3 across, then 5 up."),
-        dict(q=wq("Write the coordinates of B.", g([(5, 2, "B")], write=False)) + big(PAIR), a="(5, 2)", slide="Write the coordinates of B."),
+        dict(q=wq("Write the coordinates of B.", g([(5, 2, "B")], xmax=6, ymax=5)) + big(PAIR), a="(5, 2)", slide="Write the coordinates of B."),
         dict(q=wq("A triangle has how many vertices?") + choices(["3", "4", "5"]), a="3", slide="How many vertices does a triangle have?"),
     ],
     intro=dict(

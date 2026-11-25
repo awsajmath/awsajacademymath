@@ -3,7 +3,7 @@ Sources: WRM Y4 Spring Block 4 (Decimals A) Step 4 teaching slides, worksheet, T
 (Curriculum Hub). Between 2 whole numbers a number line splits into equal intervals, usually 10 tenths, so each mark is
 0.1 more: 0.1, 0.2 ... 0.9, then 1 (never 0.10); the same jumps work from any whole (4.1, 4.2 ...). Find the start,
 the end and the size of 1 interval before labeling: some lines count in 0.2 or 0.3. Then place a number using the
-midpoint. Pictures are our own number lines. Test formats practised: multiple choice, "circle all that apply", True /
+midpoint. Pictures are our own number lines. Test formats practiced: multiple choice, "circle all that apply", True /
 False with "Explain", and the CCSS test item "mark and label points on a 0 to 1 number line". Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, hops, W)
 
@@ -38,30 +38,30 @@ L = dict(
         stem="The start is ___. The end is ___. The line counts up in ___.",
     ),
     ido=[
-        dict(prompt="Complete the number line.", svg=hops(0, 1, 0.1, boxes=[0.3, 0.6, 0.8]), a="0.3; 0.6; 0.8",
+        dict(wide=True, prompt="Complete the number line.", svg=hops(0, 1, 0.1, boxes=[0.3, 0.6, 0.8]), a="0.3; 0.6; 0.8",
              notes="Start 0, end 1, 10 equal intervals. Each interval is 1 tenth: 0.1, 0.2, 0.3 ... After 0.9 comes 1."),
-        dict(prompt="Complete the number line.", svg=hops(4, 5, 0.1, boxes=[4.3, 4.7]), a="4.3; 4.7",
+        dict(wide=True, prompt="Complete the number line.", svg=hops(4, 5, 0.1, boxes=[4.3, 4.7]), a="4.3; 4.7",
              notes="Same jumps, new start. 4 to 5 in tenths: 4.1, 4.2, 4.3 ... The whole number stays 4 until we reach 5."),
-        dict(prompt="Find what each interval is worth. Then write the number at the arrow.", svg=hops(0, 1, 0.2, label_list=[0, 1], arrows=[(0.6, None)]),
+        dict(wide=True, prompt="Find what each interval is worth. Then write the number at the arrow.", svg=hops(0, 1, 0.2, label_list=[0, 1], arrows=[(0.6, None)]),
              work=fr("Each interval is {B}."), a="0.2; 0.6",
              notes="0 to 1 has only 5 intervals. 10 tenths shared into 5 jumps: 2 tenths each. Count 0.2, 0.4, 0.6."),
     ],
     wedo=[
-        dict(prompt="Write the number at the arrow.", svg=hops(2, 3, 0.1, label_list=[2, 3], arrows=[(2.4, "")]), work=fr("{B}"), a="2.4"),
-        dict(prompt="Complete the number line.", svg=hops(1.5, 2.5, 0.1, boxes=[1.9, 2, 2.1]), a="1.9; 2; 2.1"),
+        dict(wide=True, prompt="Write the number at the arrow.", svg=hops(2, 3, 0.1, label_list=[2, 3], arrows=[(2.4, "")]), work=fr("{B}"), a="2.4"),
+        dict(wide=True, prompt="Complete the number line.", svg=hops(1.5, 2.5, 0.1, boxes=[1.9, 2, 2.1]), a="1.9; 2; 2.1"),
         dict(prompt="Tiny says: “After 1.9 comes 1.10.” Circle True or False. Explain.", work=TF + fr("After 1.9 comes {B}."),
              a="False. 10 tenths make 1 whole, so after 1.9 comes 2."),
         dict(prompt="A number line goes from 0 to 1 in 5 equal intervals. What is each interval worth? Circle it.",
              work=mc(["0.1", "0.2", "0.5", "5"]), a="b) 0.2"),
     ],
     youdo=[
-        dict(stars=1, prompt="Complete the number line.", svg=hops(0, 1, 0.1, boxes=[0.2, 0.5, 0.9]), a="0.2; 0.5; 0.9"),
-        dict(stars=1, prompt="Write the number at the arrow.", svg=hops(0, 1, 0.1, label_list=[0, 0.5, 1], arrows=[(0.7, "")]), work=fr("{B}"), a="0.7"),
-        dict(stars=1, prompt="Complete the number line.", svg=hops(6, 7, 0.1, boxes=[6.4, 6.8]), a="6.4; 6.8"),
+        dict(wide=True, stars=1, prompt="Complete the number line.", svg=hops(0, 1, 0.1, boxes=[0.2, 0.5, 0.9]), a="0.2; 0.5; 0.9"),
+        dict(wide=True, stars=1, prompt="Write the number at the arrow.", svg=hops(0, 1, 0.1, label_list=[0, 0.5, 1], arrows=[(0.7, "")]), work=fr("{B}"), a="0.7"),
+        dict(wide=True, stars=1, prompt="Complete the number line.", svg=hops(6, 7, 0.1, boxes=[6.4, 6.8]), a="6.4; 6.8"),
         dict(stars=2, prompt="Find what each interval is worth. Then write the number at the arrow.",
              svg=hops(0, 1.5, 0.3, label_list=[0, 1.5], arrows=[(0.9, None)]), work=fr("Each interval is {B}."), a="0.3; 0.9"),
         dict(stars=2, prompt="Circle all the numbers between 2 and 3.", work=choices(["2.5", "3.2", "2.9", "1.3"]), a="2.5 and 2.9"),
-        dict(stars=2, prompt="Draw an arrow to show 1.6.", svg=W(hops(1, 2, 0.1, label_list=[1, 2])), work="", a="An arrow on the 6th mark after 1."),
+        dict(wide=True, stars=2, prompt="Draw an arrow to show 1.6.", svg=W(hops(1, 2, 0.1, label_list=[1, 2])), work="", a="An arrow on the 6th mark after 1."),
         dict(stars=3, prompt="The red mark is the midpoint. Write the number at the arrow.",
              svg=hops(2, 3, 0.1, label_list=[2, 3], arrows=[(2.5, "")], mark=[2.5]), work=fr("{B}"), a="2.5 (halfway between 2 and 3)"),
         dict(stars=3, wide=True, prompt="Mark and label each point: A is 0.4. B is 0.9. C is 0.1.", svg=W(hops(0, 1, 0.1, label_list=[0, 1], w=760)),

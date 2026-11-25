@@ -99,7 +99,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Triangle A has sides 8 cm and 10 cm. Triangle B has sides 16 cm and 20 cm. Are they similar? Explain.",
-             work=fr(YN + " Every side is × {B}"), a="Yes. Every side × 2."),
+             work=fr(YN) + fr("Every side is × {B}"), a="Yes. Every side × 2."),
         dict(wide=True, prompt="2 rectangles are similar. The small one is 4 cm wide and 6 cm long. The big one is 12 cm wide. Find its length.",
              work=fr("{B} cm"), a="18 cm (scale factor 3)", multistep=True),
     ],

@@ -3,7 +3,7 @@ Sources: WRM Y6 Spring Block 2 (Algebra) Step 4 teaching slides, worksheet, TA p
 (Curriculum Hub). Substitute = replace the letter with its value, then calculate. A cube stands for a letter (cube = a);
 3a means 3 × a, so we multiply first, then add. The same expression has a different value when the letter's value
 changes (a table of values); then 2 letters (2b − a). The letter's value is GIVEN, never its place in the alphabet.
-Pictures are our own: letter cubes and counters, substitution tables. Test formats practised: multiple choice,
+Pictures are our own: letter cubes and counters, substitution tables. Test formats practiced: multiple choice,
 "circle all that apply", True / False with "Explain", multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, cq, xcubes, stable)
 
@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="a = 4. Find the value of 3a + 1.", svg=xcubes(3, 1, letter="a"), work=frs("3 × 4 = {B}", "3a + 1 = {B}"), a="12; 13"),
         dict(prompt="Complete the table.", svg=stable(["a", "5a"], [["1", None], ["5", None], ["10", None]]), a="5 · 25 · 50"),
         dict(prompt="a = 5. Kim says: “2a = 25.” Circle True or False. Explain.", work=TF + fr("2a means 2 × a, so 2a = {B}."),
-             a="False. 2a means 2 × 5 = 10, not 25."),
+             a="10 · False: 2a means 2 times 5"),
         dict(prompt="m = 6. What is the value of 20 − 2m? Circle it.", work=mc(["8", "18", "12", "26"]), a="a) 8 (20 − 12)"),
     ],
     youdo=[
@@ -67,7 +67,7 @@ L = dict(
         dict(stars=3, prompt="The rule for a pattern is 4n + 1. Complete the table.", svg=stable(["n", "4n + 1"], [["1", None], ["2", None], ["10", None]]),
              a="5 · 9 · 41"),
         dict(stars=3, prompt="a = 4. Tiny says: “3a + 1 = 4, because a is 1.” Circle True or False. Explain.",
-             work=TF + fr("a = 4, so 3a + 1 = {B}."), a="False. The value of a is given: a = 4, so 3 × 4 + 1 = 13."),
+             work=TF + fr("a = 4, so 3a + 1 = {B}."), a="13 · False: the value of a is given as 4"),
     ],
     exit=[
         dict(wide=True, prompt="a = 4. Find the value of 3a + 1. Show the substitution.", work=frs("3 × 4 = {B}", "3a + 1 = {B}"), a="12; 13"),

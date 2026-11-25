@@ -5,20 +5,24 @@ guide (Curriculum Hub). Volume is how much liquid is in a container now; capacit
 scale, count the equal parts between 2 numbers, share the number by the parts to find 1 interval (1,000 ÷ 10 = 100,
 1,000 ÷ 4 = 250, 200 ÷ 10 = 20), then count up to the liquid; halfway between 2 marks is half an interval. Stay in mL
 (liters and mL together is the next step). The site lists no CCSS code for this support lesson; we label it 2.MD.B.6
-(read a number-line scale) and 3.MD.A.2. Pictures are our own measuring jugs. Test formats practised: multiple choice,
+(read a number-line scale) and 3.MD.A.2. Pictures are our own measuring jugs. Test formats practiced: multiple choice,
 True / False with "Explain", shade a scale, a 2-step problem with its own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, jugw, W)
 
 JG = lambda v, m=1000, st=100: {"k": "jug", "value": v, "max": m, "step": st, "minor": 1, "unit": "ml"}
 
 
+_K = [0]
+
+
 def J(v, maxv=1000, n=10, labels=None, write=False):
     """a measuring jug in mL (room on the left for "1,000 mL"); write=True: students shade it."""
-    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=150)
+    _K[0] += 1
+    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=150 + _K[0] % 9)   # 1 px apart: each jug sized on its own
     return W(s) if write else s
 
 
-IV = lambda: frs("Each interval is {B} mL.", "The volume is {B} mL.")
+IV = lambda: frs("1 interval = {B} mL", "Volume = {B} mL")
 ML = fr("{B} mL")
 
 WARM4 = [
@@ -61,7 +65,7 @@ L = dict(
         dict(prompt="Read the volume.", svg=J(80, maxv=200, labels=[5, 10]), work=IV(), a="20 mL; 80 mL"),
         dict(prompt="Shade the jug to show 300 mL.", svg=J(None, labels=[5, 10], write=True), work="", a="Shade up to the 3rd mark (300 mL)."),
         dict(prompt="Tiny says: “Every mark is 100 mL, so the volume is 200 mL.” Circle True or False. Explain.", svg=J(500, n=4, labels=[4]),
-             work=TF + fr("Each interval is {B} mL."), a="False. 1,000 ÷ 4 = 250, so the volume is 500 mL."),
+             work=TF + fr("Each interval is {B} mL."), a="250 · False: each interval is 250 mL, so the volume is 500 mL"),
     ],
     youdo=[
         dict(stars=1, prompt="Read the volume.", svg=J(300, labels=[5, 10]), work=ML, a="300 mL"),
@@ -74,7 +78,7 @@ L = dict(
         dict(stars=3, prompt="The liquid is halfway between 2 marks. Read the volume.", svg=J(500, n=5, labels=[5]), work=IV(),
              a="200 mL; 500 mL (halfway between 400 and 600)"),
         dict(stars=3, prompt="A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. How much water is left?",
-             work=ML, a="500 mL (1,000 − 300 − 200)", multistep=True),
+             work=ML, a="500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="The jug has 10 equal parts. Read the volume.", svg=J(400, labels=[10]), work=ML, a="400 mL"),

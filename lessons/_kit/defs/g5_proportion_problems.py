@@ -36,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=wq("Find the number that matches 3.", D([0, 1, 2, 3], [0, 10, 20, None], "packs", "pens", w=460), "{B} pens"), a="30",
              slide="1 pack has 10 pens. How many pens in 3 packs?"),
-        dict(q=wq("Find the missing number.") + big("4 × {B} = 12"), a="3", slide="4 × ___ = 12"),
+        dict(q=big("4 × {B} = 12"), a="3", slide="4 × ___ = 12"),
         calc("2.68 × 3 =", "8.04", "Multiply decimals", "check"),
     ],
     intro=dict(

@@ -4,7 +4,7 @@ Guide D teaching guide (Curriculum Hub). Mass can be added, subtracted, multipli
 the operation from the WHOLE question (no keyword tricks) and always write the unit (g or kg). Total mass: add. How
 much heavier or lighter: subtract (the difference). Equal bags: count in equal steps (6 lots of 2 kg). Share a mass
 into equal parts: divide by reasoning, no ÷ sign needed. Pictures are our own: dial scales with an object on top, flour
-sacks with their mass, bar models. Test formats practised (CCSS MD test): a one-step mass word problem in grams,
+sacks with their mass, bar models. Test formats practiced (CCSS MD test): a one-step mass word problem in grams,
 column addition and subtraction, multiple choice, True / False with "Explain", a 2-step problem with its own working
 grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, oscale, sacks, mbar,

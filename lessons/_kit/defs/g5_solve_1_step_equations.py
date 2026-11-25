@@ -3,7 +3,7 @@ Sources: WRM Y6 Spring Block 2 (Algebra) Step 7 teaching slides, worksheet, TA p
 (Curriculum Hub). An equation is balanced: both sides are worth the same. To solve it we do the same to both sides with
 the inverse operation (+ and −, × and ÷): x + 3 = 8, take 3 from both sides, x = 5. Models in order: a balance with
 letter cubes and counters, then a bar model (the whole on top), then a function machine run backwards. Check by
-substituting. Only 1-step equations. Pictures are our own. Test formats practised: multiple choice, True / False with
+substituting. Only 1-step equations. Pictures are our own. Test formats practiced: multiple choice, True / False with
 "Explain", multi-step problems with their own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, abal, ebar, machine)
 
@@ -29,7 +29,7 @@ L = dict(
     prereq=[
         dict(q=wq("Circle the inverse of × 3.") + mc(["+ 3", "÷ 3", "− 3"]), a="b) ÷ 3", slide="What undoes × 3? + 3, ÷ 3 or − 3?"),
         dict(q=big("{B} + 5 = 12"), a="7", slide="___ + 5 = 12"),
-        dict(q=wq("Write the equation for the bar model.", ebar([("a", 1), ("a", 1), ("a", 1)], "15")) + fr("{B} = 15"), a="3a = 15",
+        dict(q=wq("Write the equation for the bar model.", ebar([("a", 1), ("a", 1), ("a", 1)], "15")) + fr("{B} = 15"), a="3a",
              slide="3 equal parts make 15. Write the equation."),
     ],
     intro=dict(
@@ -58,7 +58,7 @@ L = dict(
         dict(stars=1, prompt="Solve a + 7 = 15.", work=fr("a = {B}"), a="8"),
         dict(stars=1, prompt="Solve 5b = 35.", work=fr("b = {B}"), a="7"),
         dict(stars=1, prompt="Solve m − 4 = 10.", svg=ebar([("10", 10), ("4", 4)], "m"), work=fr("m = {B}"), a="14"),
-        dict(stars=2, prompt="6n = 42. Circle the inverse. Then solve.", work=mc(["+ 6", "− 6", "× 6", "÷ 6"]) + fr("n = {B}"), a="d) ÷ 6; n = 7"),
+        dict(stars=2, prompt="6n = 42. Circle the inverse. Then solve.", work=mc(["+ 6", "− 6", "× 6", "÷ 6"]) + fr("n = {B}"), a="7 (circle d, divide by 6)"),
         dict(stars=2, prompt="Solve 12 = p − 6.", svg=ebar([("12", 12), ("6", 6)], "p"), work=fr("p = {B}"), a="18"),
         dict(stars=2, prompt="Solve q ÷ 3 = 9.", work=fr("q = {B}"), a="27"),
         dict(stars=3, prompt="Nijah solves x − 8 = 20. Nijah says: “x = 12.” Circle True or False. Explain.",

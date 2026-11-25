@@ -340,7 +340,7 @@ def hops(lo, hi, step, jumps=(), dp=1, w=680, fs=30, boxes=(), label_list=None, 
         xv = X(v)
         b += f'<line x1="{xv:.1f}" y1="{y - 14}" x2="{xv:.1f}" y2="{y + 14}" stroke="{INK}" stroke-width="2.6"/>'
         if any(abs(v - q) < 1e-6 for q in boxes):
-            bw = max(70, (len(num(v, dp)) + 1) * fs * 0.6)
+            bw = min(max(70, (len(num(v, dp)) + 1) * fs * 0.6), step * unit * 0.92)
             b += _bx(xv - bw / 2, y + 20, bw, fs * 1.5)
             write = True
         elif label_list is None or any(abs(v - q) < 1e-6 for q in label_list):

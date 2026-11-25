@@ -5,7 +5,7 @@ columns: 3 + 4 = 7, so 3 tenths + 4 tenths = 7 tenths (0.3 + 0.4 = 0.7); 34 + 15
 subtract the same units only (tenths with tenths, hundredths with hundredths); 0.4 is 4 tenths = 40 hundredths, so
 0.15 + 0.4 = 0.55, not 0.19. Exchange 10 hundredths for 1 tenth. No column algorithm yet; answers stay within 1.
 Pictures are our own: hundred squares in 2 colors, place value tables, tenths number lines, part-whole models. Test
-formats practised: multiple choice, "circle all that apply", True / False with "Explain", a multi-step word problem
+formats practiced: multiple choice, "circle all that apply", True / False with "Explain", a multi-step word problem
 with its own working grid. Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, hsq, pvtab, hops, pwhole,
                         BLUE_L, YEL)
@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the sums that equal 0.6.", work=choices(["0.2 + 0.4", "0.25 + 0.35", "0.51 + 0.1", "0.3 + 0.03"]),
              a="0.2 + 0.4 and 0.25 + 0.35"),
         dict(stars=3, prompt="A bottle has 0.75 L of juice. Sara drinks 0.2 L. Then Ali drinks 0.15 L. How much juice is left?",
-             work=fr("{B} L"), a="0.4 L (0.75 − 0.2 = 0.55; 0.55 − 0.15 = 0.4)", multistep=True),
+             work=fr("{B} L"), a="0.4 L (0.75 take away 0.2 is 0.55; 0.55 take away 0.15 is 0.4)", multistep=True),
         dict(stars=3, prompt="Ron says: “I know 63 − 1 = 62, so 0.63 − 0.1 = 0.62.” Circle True or False. Explain.",
              work=TF + frs("0.1 = {B} hundredths", "0.63 − 0.1 = {B}"), a="False. 0.1 is 1 tenth = 10 hundredths: 0.63 − 0.1 = 0.53."),
     ],

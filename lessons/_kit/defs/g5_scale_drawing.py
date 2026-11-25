@@ -18,7 +18,7 @@ shapes3 = grid_rects
 
 WARM4 = [
     calc("48 ÷ 6 =", "8", "Division facts", "fluency"),
-    Wm(wq("Write the square number.") + big("6 × 6 = {B}"), "36", "6 squared: 6 × 6 = ___", "Square numbers", "last week"),
+    calc("6 × 6 =", "36", "Square numbers", "last week"),
     calc("180 − 65 =", "115", "Angles on a line", "last month"),
     calc("2.5 × 4 =", "10", "Multiply decimals", "last term"),
 ]
@@ -61,13 +61,13 @@ L = dict(
         dict(prompt="B is turned. Tiny says: “B is not a scale drawing of A.” Circle True or False. Explain.",
              svg=shapes3([(3, 1, (1, 1), "A"), (2, 6, (6, 1), "B")], 9, 8, cell=44, fs=32), work=TF, a="False. B is 6 by 2: both sides × 2. Turning keeps the shape."),
         dict(prompt="A square has sides of 12 cm. Complete the table.",
-             svg=table(["1 square", "squares"], [["2 cm", "6"], ["3 cm", "?"], ["4 cm", "?"], ["12 cm", "?"]], cw=[170, 170], rh=52, fs=32),
+             svg=table(["1 square", "squares"], [["2 cm", "6"], ["3 cm", "?"], ["4 cm", "?"], ["12 cm", "?"]], cw=[200, 200], rh=70, fs=42),
              work=frs("3 cm: {B} squares", "4 cm: {B} squares", "12 cm: {B} squares"), a="4 · 3 · 1"),
         dict(prompt="Each square represents 4 m. A wall is 5 squares long. Find the real wall. Circle it.", work=mc(["9 m", "20 m", "5 m", "1 m"]),
              a="b) 20 m (5 × 4)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Each square represents 2 cm. A line is 10 cm. Find the squares.", work=fr("10 ÷ 2 = {B} squares"), a="5 squares"),
+        dict(stars=1, prompt="Each square represents 2 cm. A line is 10 cm. Find the squares.", work=fr("{B} squares"), a="5 squares (10 ÷ 2)"),
         dict(stars=1, wide=True, prompt="Each square represents 5 cm. Draw a square with sides of 15 cm.", svg=draw_grid(10, 5, cell=34),
              work=fr("15 ÷ 5 = {B} squares"), a="3 squares on each side"),
         dict(stars=1, prompt="This is a plan of a field. Each square represents 10 m. Find the real length.",
@@ -78,7 +78,7 @@ L = dict(
              svg=shapes3([(2, 1, (1, 2), "A"), (4, 2, (4, 2), "B"), (6, 3, (9, 2), "C"), (4, 1, (16, 2), "D"), (1, 2, (21, 2), "E")], 23, 6),
              a="B, C and E (D is stretched)"),
         dict(stars=2, prompt="Each square represents 2 m. Tiny says: “A wall 3 m long cannot be drawn.” Circle True or False. Explain.",
-             work=TF + fr("3 ÷ 2 = {B} squares"), a="False. 3 ÷ 2 = 1 1/2 squares. Half squares are fine."),
+             work=TF + fr("{B} squares"), a="False. 3 ÷ 2 = 1 1/2 squares. Half squares are fine."),
         dict(stars=3, prompt="Each square represents 5 cm. A rectangle is 8 squares by 5 squares. Find the real perimeter.",
              work=fr("{B} cm"), a="130 cm (26 squares × 5)", multistep=True),
         dict(stars=3, prompt="This is a plan of a room. Each square represents 2 m. Find the real length and width.",

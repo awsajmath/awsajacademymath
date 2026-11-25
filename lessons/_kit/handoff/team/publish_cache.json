@@ -1059,10 +1059,10 @@
   "checked": "2026-11-24 23:04"
  },
  "PK_Subitise_1_2_and_3": {
-  "hash": "b25c6f92f0e641f8c03bdc2801ccbbc94b3e297477d50a96658e90a8635ed109",
+  "hash": "b4a3ad0477be76dd09d59782bb2411c9a3981554c604f30351e353f143ebbe02",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:58"
+  "checked": "2026-11-25 01:06"
  },
  "PK_Compare_capacity": {
   "hash": "de123d347cb4850397a7d056a90b55dd8b75aed5eb39266f7039e4819b0711fe",
@@ -2429,5 +2429,19 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 00:55"
+ },
+ "K_Introduce_parts_and_wholes": {
+  "hash": "2dd8a5e406115378cf3bc03e946cdb6e1ef1896764e0571de10fed534b6c9673",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:07"
+ },
+ "K_Tens_to_100": {
+  "hash": "00c05e05e24d6b5c2a50db11466a477c29f1f6baf7f0e618ae093bbf1feebc9d",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:09"
  }
 }

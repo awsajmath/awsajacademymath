@@ -4,7 +4,7 @@ Guide D teaching guide (Curriculum Hub). Milliliters make too many for a big con
 liter (L). Read a liter scale: find what each line is worth first (1, 2, 5 or 10 liters), then read the level; read
 halfway between 2 lines; total equal bottles; capacity from a half-full bucket; choose liters for big amounts and
 milliliters for small ones. All numbers 100 or less; no 1 L = 1,000 mL yet. Pictures are our own: buckets with a liter
-scale and plain bottles. Test formats practised: multiple choice, True / False with "Explain", shade a scale.
+scale and plain bottles. Test formats practiced: multiple choice, True / False with "Explain", shade a scale.
 Year build yb67."""
 from defs._yb67 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, jug, beaker)
 from defs._yb46 import glasses
@@ -13,12 +13,17 @@ from defs._yb47 import bottles
 JG = lambda v, mx, st: {"k": "jug", "value": v, "max": mx, "step": st, "minor": 1, "unit": "l"}
 
 
+_K = [0]
+
+
 def B(v, maxv=10, n=10, labels=None, **k):
-    """a bucket with a liter scale: n equal lines from 0 to maxv liters, numbers on `labels` (mark indexes; "all")."""
-    return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, **k)
+    """a bucket with a liter scale: n equal lines from 0 to maxv liters, numbers on `labels` (mark indexes; "all").
+    Each bucket is 1 px wider than the last so the sheet does not size every bucket on a page as one picture."""
+    _K[0] += 1
+    return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, w=150 + _K[0] % 9, **k)
 
 
-LINE = lambda: frs("Each line is worth {B} L.", "The volume is {B} L.")
+LINE = lambda: frs("1 line = {B} L", "Volume = {B} L")
 VOL = fr("{B} L")
 
 WARM4 = [
@@ -60,7 +65,7 @@ L = dict(
         dict(prompt="Read the volume.", svg=B(15, maxv=20, n=4, labels="all"), work=LINE(), a="5 L; 15 L"),
         dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
         dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
-             a="False. A can is small: use milliliters."),
+             a="small · False: a can is small, so we use milliliters"),
         dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3, 6]),
              work=fr("The capacity is {B} L."), a="6 L"),
     ],

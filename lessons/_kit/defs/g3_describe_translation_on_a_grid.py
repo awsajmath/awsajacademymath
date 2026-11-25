@@ -26,9 +26,9 @@ TM = [(2, 1), (4, 1), (3, 3)]
 
 WARM4 = [
     calc("7 × 6 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("A film starts at 3:15. It ends at 4:00. How many minutes long is it?") + big("{B} minutes"), "45 minutes",
+    Wm(wq("A film starts at 3:15. It ends at 4:00. How many minutes long is it?") + fr("{B} minutes"), "45 minutes",
        "3:15 to 4:00. How many minutes?", "Problems with time", "last week"),
-    calc("QR 2.50 + QR 1.25 =", "QR 3.75", "Money", "last month"),
+    Wm(wq("Find the total of QR 2.50 and QR 1.25.") + fr("QR {B}"), "QR 3.75", "QR 2.50 + QR 1.25", "Money", "last month"),
     Wm(wq("Round 367 to the nearest 10.") + big("{B}"), "370", "Round 367 to the nearest 10.", "Rounding", "last term"),
 ]
 
@@ -69,7 +69,7 @@ L = dict(
              work=mc(["4 right and 2 up", "2 right and 4 up", "4 left and 2 up", "5 right and 3 up"]), a="a) 4 squares right and 2 squares up"),
     ],
     youdo=[
-        dict(stars=1, prompt="Describe the translation from A to B.", svg=g([(2, 3, "A"), (6, 3, "B")]), work=ONE(LR), a="4 squares right"),
+        dict(stars=1, prompt="Describe the translation from A to B.", svg=g([(2, 3, "A"), (6, 3, "B")], xmax=7), work=ONE(LR), a="4 squares right"),
         dict(stars=1, prompt="Describe the translation from C to D.", svg=g([(5, 5, "C"), (5, 2, "D")]), work=ONE(UD), a="3 squares down"),
         dict(stars=1, prompt="Describe the translation from E to F.", svg=g([(1, 1, "E"), (3, 4, "F")]), work=TWO, a="2 squares right and 3 squares up"),
         dict(stars=2, prompt="Describe the translation from G to H.", svg=g([(6, 5, "G"), (2, 3, "H")]), work=TWO, a="4 squares left and 2 squares down"),
