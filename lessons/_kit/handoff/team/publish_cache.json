@@ -195,12 +195,10 @@
   "checked": "2026-11-25 00:40"
  },
  "PK_Identify_and_name_shapes_with_4_sides": {
-  "hash": "98f6a32c361608d8856306d78a2a8a310c198219065071dbb44528ae66fb18ce",
-  "pass": false,
-  "reasons": [
-   "error: FileNotFoundError: [Errno 2] No such file or directory: '/home/user/awsajacademymath/lessons/pk-identify-and-name-shapes-with-4-sides/index.html' (re-run once the folder is rebuilt)"
-  ],
-  "checked": "2026-11-24 22:29"
+  "hash": "eae003bf969c2e0e49c5eb9882b0a23cd29415a1e7f9b73c4fbdcd80ad4bd4ce",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:43"
  },
  "G5_Solve_multi_step_problems": {
   "hash": "994eac22cb1897b8e642d1411374f66b858fb1e170f36f658dec47171a974c58",
