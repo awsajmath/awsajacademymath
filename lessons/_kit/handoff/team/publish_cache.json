@@ -32,40 +32,40 @@
   "checked": "2026-11-24 22:04"
  },
  "PK_Build_numbers_beyond_10_10_13": {
-  "hash": "fca819c0c1da7805b571934b8a2bfd4f1c1986b3156ecd7ddbc2edab83ab3733",
+  "hash": "31b96ca81c0e14ab5a156580dd12d0e3c9515b90bc4385df036c45eb9466ea19",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:03"
+  "checked": "2026-11-25 00:06"
  },
  "PK_Bonds_to_10_2_parts": {
-  "hash": "e76157f8480ee160d3d8395261cb6895bfdef7268ea1d0f26360c564a1e655a0",
+  "hash": "619ca06c33ba538a5364f2734a1d7b098d8335beb61059524f4c421efd1d5804",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:03"
+  "checked": "2026-11-25 00:06"
  },
  "PK_Composition_of_1_2_and_3": {
-  "hash": "8d03c5dddeb84a658b22c12405477266701f55e37755bc9f592f197dd8566186",
+  "hash": "8c22294806735a36effd84320ed865e44d8540e853ce266fc016051bafd9982e",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:04"
+  "checked": "2026-11-25 00:07"
  },
  "PK_Compare_numbers_to_10": {
-  "hash": "226b0054d9e6ea29015be6fd704a1aa0975814c18cc9218a05980f9d5a11f706",
+  "hash": "41924b26c26a53c54f13a8c0703b33da0e835a1b194ca30a4202c58c00e43c64",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:04"
+  "checked": "2026-11-25 00:07"
  },
  "PK_Composition_of_1_5": {
-  "hash": "2528b3fcceb55f0a1ee1c369ad690df330accd64345fa272e42630f530a03fda",
+  "hash": "5b9bceffc4241032c546c91cf6fb3b65c5a92e7933a55c56a35ace3bd425e83e",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:04"
+  "checked": "2026-11-25 00:08"
  },
  "PK_Composition_of_4_and_5": {
-  "hash": "8e5164a75160889c3b0411924bd1ac00a8bcc0bcc8ef2160dfe117ff696fe3c2",
+  "hash": "bc6a1183c49a1b1355346d0da764f5e4e09ee0708b1d0d79f73a2858d18d40e0",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:05"
+  "checked": "2026-11-25 00:08"
  },
  "PK_Composition_to_10": {
   "hash": "95bf2c4b43577a038ada985950bbd305e315cc055ed45d23fb512692abea0243",
@@ -74,52 +74,52 @@
   "checked": "2026-11-24 22:05"
  },
  "PK_Doubles_to_10_find_a_double": {
-  "hash": "25badf08a454a2ddb1c10fa2291e061a24208802e7acbe40f8189daec80b37f0",
+  "hash": "82149d468e4e71fc765c9a6d2a0d64cfe31fcb7bde701d1df5228712e260c2c4",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:05"
+  "checked": "2026-11-25 00:08"
  },
  "PK_Find_0_to_5": {
-  "hash": "0a7930fa7d14900333d020ea294a6b18269fb867403d15033ddfc996f16e6c5a",
+  "hash": "92ef128fbb56a9c4ca1b7f8cdf643144c051cfe6756b2564521ee6de4ea9f497",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:05"
+  "checked": "2026-11-25 00:09"
  },
  "PK_Introduce_zero": {
-  "hash": "66eed620ecc9362a2b0e891c2c7c0da3a4c1f1312708040308d34d4815ec4b70",
+  "hash": "1b0af9432037d9699f77a499afa1ed1854dc17e4a37de50315f5cfa43a00ca5d",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:05"
+  "checked": "2026-11-25 00:09"
  },
  "PK_Make_pairs_odd_and_even": {
-  "hash": "54809b2f59b3f22f9815107b98c73dedfd24192cc6bdc349aa506cd93c2f3d31",
+  "hash": "133934f476aa2f5c15b946945e201757e4a0791a51cc394feeb139f6d25f65f4",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:06"
+  "checked": "2026-11-25 00:09"
  },
  "PK_Represent_0_to_5": {
-  "hash": "079f5d8d65d2da324cc1380b078814c4d4de3a8a9223e11476133645417b7517",
+  "hash": "f2404238a674b6a563484a7be04cb0a7c0f198353f0bf05b3f9760edb168ebe5",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:06"
+  "checked": "2026-11-25 00:10"
  },
  "PK_Sort_objects_to_a_type": {
-  "hash": "31f597ffe75e5ca423492921e765edcac3cbdc4f9630ff36f622dfbf6154744e",
+  "hash": "8a00e17977e49c5b71062c9dda05b22a74cbf3740a6c537db2b0115522aaf5ed",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:06"
+  "checked": "2026-11-25 00:10"
  },
  "PK_Subitise_0_to_5": {
-  "hash": "5873b4a12301fb16c28ec522b988ac7a7b213d6dc40930342128120123f1dd5d",
+  "hash": "1d821073b8e8d235d949e06a5642e08656a1d3945b4e53aab3fb2e0224f75d42",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:06"
+  "checked": "2026-11-25 00:10"
  },
  "PK_Subitise_4_and_5": {
-  "hash": "cd0a9e16476650c5f371c691019009ddb406b82de13fba151f64b0db00bc53bd",
+  "hash": "2de01fe084fa60311c621ff742864ca14dce3791922237a3dc965ca7029cd6b3",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:06"
+  "checked": "2026-11-25 00:10"
  },
  "PK_Take_away": {
   "hash": "852b5cdb1cc14d3d3db5ea99ff20bec51e293e832f48c8e2d541a3a3ab9c838a",

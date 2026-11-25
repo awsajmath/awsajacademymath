@@ -23,15 +23,15 @@ S1 = [(0, 0), (2, 0), (2, 4), (5, 4), (5, 6), (0, 6)]                     # 2, 4
 S2 = [(0, 0), (4, 0), (4, 3), (10, 3), (10, 8), (0, 8)]                   # 4, a=3, b=6, 5, 10, 8 = 36
 S3 = [(0, 0), (9, 0), (9, 6), (5, 6), (5, 3), (0, 3)]                     # 9, 6, a=4, b=3, 5, 3 = 30
 W1 = [(0, 0), (6, 0), (6, 2), (4, 2), (4, 5), (2, 5), (2, 2), (0, 2)]     # T: 6, 2, 2, 3, 2, 3, 2, 2 = 22
-W2 = [(0, 0), (8, 0), (8, 5), (3, 5), (3, 2), (0, 2)]                     # 8, 5, a=5, 3, 3, 2
+W2 = [(0, 0), (9, 0), (9, 6), (4, 6), (4, 2), (0, 2)]                     # 9, 6, a=5, 4, 4, 2
 W3 = [(0, 0), (7, 0), (7, 6), (3, 6), (3, 2), (0, 2)]                     # 7, 6, (4), (4), 3, 2 = 26
 W4 = [(0, 0), (5, 0), (5, 7), (2, 7), (2, 3), (0, 3)]                     # 5, 7, 3, 4, 2, 3 = 24
 Y1 = [(0, 0), (4, 0), (4, 1), (5, 1), (5, 4), (0, 4)]                     # 4, 1, 1, 3, 5, 4 = 18
 Y2 = [(0, 0), (6, 0), (6, 2), (3, 2), (3, 6), (0, 6)]                     # 6, 2, 3, 4, 3, 6 = 24
 Y3 = [(0, 0), (3, 0), (3, 4), (7, 4), (7, 7), (0, 7)]                     # 3, a=4, 4, 3, 7, 7
 Y4 = [(0, 0), (5, 0), (5, 3), (9, 3), (9, 8), (0, 8)]                     # 5, a=3, b=4, 5, 9, 8 = 34
-Y5 = [(0, 0), (3, 0), (3, 4), (6, 4), (6, 0), (9, 0), (9, 7), (0, 7)]     # U: 3, 4, a=3, 4, 3, 7, 9, 7 = 40
-Y6 = [(0, 0), (6, 0), (6, 3), (2, 3), (2, 5), (0, 5)]                     # 6, 3, 4, 2, 2, 5 = 22
+Y5 = [(0, 0), (3, 0), (3, 4), (7, 4), (7, 0), (10, 0), (10, 7), (0, 7)]   # U: 3, 4, a=4, 4, 3, 7, 10, 7 = 42
+Y6 = [(0, 0), (6, 0), (6, 3), (2, 3), (2, 6), (0, 6)]                     # 6, 3, 4, 3, 2, 6 = 24
 Y8 = [(0, 0), (4, 0), (4, 1), (6, 1), (6, 4), (0, 4)]                     # 4, 1, 2, 3, 6, 4 = 20
 E1 = [(0, 0), (4, 0), (4, 5), (7, 5), (7, 8), (0, 8)]                     # 4, 5, 3, 3, 7, 8 = 30
 E2 = [(0, 0), (10, 0), (10, 4), (3, 4), (3, 7), (0, 7)]                   # 10, 4, a=7, 3, 3, 7
@@ -75,18 +75,18 @@ L = dict(
         dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S1, 46),
              work=frs("The shape has {B} sides.", "Perimeter = {B} cm"), a="6 sides; 2 + 4 + 3 + 2 + 5 + 6 = 22 cm",
              notes="Count each side in squares. Start at the top left corner. Mark each side as you count it."),
-        dict(prompt="Find a and b. Then find the perimeter.", svg=lab(S2, [4, "a", "b", 5, 10, 8]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 8 − 5 = 3 cm; b = 10 − 4 = 6 cm; 36 cm",
+        dict(prompt="Find a and b. Write them on the shape. Then find the perimeter.", svg=lab(S2, [4, "a", "b", 5, 10, 8]),
+             work=fr("Perimeter = {B} cm"), a="a = 8 − 5 = 3 cm; b = 10 − 4 = 6 cm; 36 cm",
              notes="a and 5 make the left side, 8: a = 8 − 5 = 3. 4 and b make the bottom, 10: b = 10 − 4 = 6. Then add all 6 sides: 36 cm.",
              multistep=True),
-        dict(prompt="Find a and b. Then find the perimeter.", svg=lab(S3, [9, 6, "a", "b", 5, 3]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 9 − 5 = 4 cm; b = 6 − 3 = 3 cm; 30 cm",
+        dict(prompt="Find a and b. Write them on the shape. Then find the perimeter.", svg=lab(S3, [9, 6, "a", "b", 5, 3]),
+             work=fr("Perimeter = {B} cm"), a="a = 9 − 5 = 4 cm; b = 6 − 3 = 3 cm; 30 cm",
              notes="a and 5 make the top, 9: a = 4. b and 3 make the right side, 6: b = 3. 9 + 6 + 4 + 3 + 5 + 3 = 30 cm.",
              multistep=True),
     ],
     wedo=[
         dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(W1, 44), work=fr("Perimeter = {B} cm"), a="22 cm"),
-        dict(prompt="Find a.", svg=lab(W2, [8, 5, "a", 3, 3, 2]), work=fr("a = {B} cm"), a="a = 8 − 3 = 5 cm"),
+        dict(prompt="Find a.", svg=lab(W2, [9, 6, "a", 4, 4, 2]), work=fr("a = {B} cm"), a="a = 9 − 4 = 5 cm"),
         dict(prompt="Tiny adds 7 + 6 + 3 + 2 = 18. Tiny says: “The perimeter is 18 cm.” Circle True or False.",
              svg=lab(W3, [7, 6, None, None, 3, 2]), work=TF + fr("Perimeter = {B} cm"), a="False. Tiny left out 2 sides of 4 cm: 26 cm."),
         dict(prompt="Circle the perimeter.", svg=lab(W4), work=mc(["12 cm", "20 cm", "24 cm", "27 cm"]), a="c) 24 cm"),
@@ -95,12 +95,12 @@ L = dict(
         dict(stars=1, prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(Y1, 46), work=fr("Perimeter = {B} cm"), a="18 cm"),
         dict(stars=1, prompt="Find the perimeter.", svg=lab(Y2, unit="m"), work=fr("Perimeter = {B} m"), a="24 m"),
         dict(stars=1, prompt="Find a.", svg=lab(Y3, [3, "a", 4, 3, 7, 7]), work=fr("a = {B} cm"), a="a = 7 − 3 = 4 cm"),
-        dict(stars=2, prompt="Find a and b. Then find the perimeter.", svg=lab(Y4, [5, "a", "b", 5, 9, 8]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 3 cm, b = 4 cm; 34 cm", multistep=True),
-        dict(stars=2, prompt="Find a. Then find the perimeter.", svg=lab(Y5, [3, 4, "a", 4, 3, 7, 9, 7], unit="m", sc=46),
-             work=frs("a = {B} m", "Perimeter = {B} m"), a="a = 9 − 3 − 3 = 3 m; 40 m", multistep=True),
+        dict(stars=2, prompt="Find a and b. Write them on the shape. Then find the perimeter.", svg=lab(Y4, [5, "a", "b", 5, 9, 8]),
+             work=fr("Perimeter = {B} cm"), a="a = 3 cm, b = 4 cm; 34 cm", multistep=True),
+        dict(stars=2, prompt="Find a. Write it on the shape. Then find the perimeter.", svg=lab(Y5, [3, 4, "a", 4, 3, 7, 10, 7], unit="m", sc=44),
+             work=fr("Perimeter = {B} m"), a="a = 10 − 3 − 3 = 4 m; 42 m", multistep=True),
         dict(stars=2, prompt="Which sum gives the perimeter? Circle it.", svg=lab(Y6),
-             work=mc(["6 + 5", "6 + 3 + 4 + 2 + 2 + 5", "6 + 3 + 2 + 5", "6 × 5"]), a="b) 6 + 3 + 4 + 2 + 2 + 5 = 22 cm"),
+             work=mc(["6 + 6", "6 + 3 + 4 + 3 + 2 + 6", "6 + 3 + 2 + 6", "6 × 6"]), a="b) 6 + 3 + 4 + 3 + 2 + 6 = 24 cm"),
         dict(stars=3, prompt="1. Find the area. 2. Find the perimeter.", svg=rect(9, 3),
              work=frs("Area = {B} square cm", "Perimeter = {B} cm"), a="Area 27 square cm; perimeter 24 cm", multistep=True),
         dict(stars=3, prompt="Tiny says: “A and B have the same perimeter.” Circle True or False. Explain.", svg=two_rects(),
@@ -179,8 +179,8 @@ attach(L, {
     "wedo": [
         N("In this problem we count on a grid.", "The T shape has 8 sides: 6, 2, 2, 3, 2, 3, 2, 2 = 22 cm.", ["Count the sides: 8.", "Mark and add: 22 cm."],
           "Frame: “The shape has 8 sides.”", "Number the sides 1 to 8.", "Writing 18. Response: “Did you count all 8 sides?”", tools=[G(6, 5)]),
-        N("In this problem we find one unknown side.", "a and 3 make the top, 8, so a = 8 − 3 = 5.", ["Find the long side: 8.", "Find the short side: 3.", "Subtract: 5."],
-          "Frame: “a and 3 make 8, so a = 5.”", "Bar model: 8 split into 3 and a.", "Writing 11. Response: “a is shorter than 8.”", tools=[BAR(8, 3)]),
+        N("In this problem we find one unknown side.", "a and 4 make the top, 9, so a = 9 − 4 = 5.", ["Find the long side: 9.", "Find the short side: 4.", "Subtract: 5."],
+          "Frame: “a and 4 make 9, so a = 5.”", "Bar model: 9 split into 4 and a.", "Writing 13. Response: “a is shorter than 9.”", tools=[BAR(9, 4)]),
         N("In this problem we check Tiny's sum.", "Tiny added only the labeled sides. The 2 unknown sides are 7 − 3 = 4 and 6 − 2 = 4, so the perimeter is 26 cm.",
           ["Count the sides: 6.", "Find the 2 unknown sides: 4 and 4.", "Add all 6: 26 cm. Circle False."], "Frame: “Tiny left out 2 sides.”",
           "Tick Tiny's numbers on the shape.", "Circling True. Response: “Count Tiny's numbers: 4. Count the sides: 6.”", tools=[G(7, 6)]),
@@ -201,11 +201,11 @@ attach(L, {
           ["Find a.", "Find b.", "Add all 6 sides on the grid."], "Frame: “a = ___, b = ___, the perimeter is ___ cm.”",
           "Write a and b on the shape before adding.", "Adding only 4 numbers. Response: “6 sides, 6 numbers.”",
           tell="“Find a and b first. Then add every side.”", tools=[BAR(8, 5), BAR(9, 5)]),
-        N("In this problem the shape has 8 sides.", "The 3 bottom parts make 9: a = 9 − 3 − 3 = 3 m; perimeter 40 m.",
-          ["Find a: 9 − 3 − 3 = 3.", "Count the sides: 8.", "Add all 8: 40 m."], "Frame: “3 and a and 3 make 9.”",
-          "Cover the shape and show 1 side at a time.", "a = 6. Response: “Take away both 3s.”",
-          tell="“The bottom has 3 parts. They make the top.”", tools=[BAR(9, 6), G(9, 7)]),
-        N("In this problem we choose the right sum.", "The perimeter needs all 6 sides: 6 + 3 + 4 + 2 + 2 + 5 = 22 cm.",
+        N("In this problem the shape has 8 sides.", "The 3 bottom parts make the top, 10: a = 10 − 3 − 3 = 4 m; perimeter 42 m.",
+          ["Find a: 10 − 3 − 3 = 4.", "Count the sides: 8.", "Add all 8: 42 m."], "Frame: “3 and a and 3 make 10.”",
+          "Cover the shape and show 1 side at a time.", "a = 7. Response: “Take away both 3s.”",
+          tell="“The bottom has 3 parts. They make the top.”", tools=[BAR(10, 6), G(10, 7)]),
+        N("In this problem we choose the right sum.", "The perimeter needs all 6 sides: 6 + 3 + 4 + 3 + 2 + 6 = 24 cm.",
           ["Count the sides: 6.", "Find the sum with 6 numbers.", "Circle b)."], "Frame: “The sum has 6 numbers, so it is b.”",
           "Cross out sums with too few numbers.", "Circling d). Response: “× gives area squares, not the way around.”",
           tell="“Count the numbers in each sum.”"),

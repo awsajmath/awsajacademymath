@@ -24,7 +24,7 @@ def tab_graph(cats, vals, top, step=1, heads=("Choice", "Children"), **k):
 WARM4 = [
     calc("9 + 6 =", "15", "Addition facts", "fluency"),
     Wm(wq("How many chose cat?", pic_graph(["Cat", "Dog"], [4, 6], per=6)) + big("{B}"), "4", "Read the Cat row.", "Picture graphs", "last week"),
-    calc("20 dh + 5 dh + 5 dh =", "30 dh", "Money", "last month"),
+    calc("25 dh + 5 dh =", "30 dh", "Money", "last month"),
     calc("52 − 18 =", "34", "Subtract 2-digit numbers", "last term"),
 ]
 

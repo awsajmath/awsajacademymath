@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Measure the angle.", svg=big_pic(protractor(125), 4), work=fr("{B}°"), a="125"),
-        dict(prompt="Circle all the obtuse angles.", svg=angles_row([100, 45, 160, 90], R=80, fs=34), work=choices(["A", "B", "C", "D"]), a="A and C"),
+        dict(prompt="Circle all the obtuse angles.", svg=big_pic(angles_row([100, 45, 160, 90], R=80, fs=34), 4), work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(prompt="Tiny says: “This angle is 140°.” Circle True or False.", svg=big_pic(protractor(40), 4), work=TF,
              a="False. Tiny read the wrong scale. The angle is acute: 40°."),
         dict(prompt="An angle measures 91°. Circle its type.", svg=None, work=KIND, a="obtuse (more than 90°)"),
@@ -60,7 +60,7 @@ L = dict(
         dict(stars=1, prompt="Measure the angle.", svg=big_pic(protractor(60), 4), work=fr("{B}°"), a="60"),
         dict(stars=1, prompt="An angle measures 89°. Circle its type.", svg=None, work=KIND, a="acute (less than 90°)"),
         dict(stars=2, prompt="Measure the angle.", svg=big_pic(protractor(150), 4), work=fr("{B}°"), a="150"),
-        dict(stars=2, prompt="Circle all the acute angles.", svg=angles_row([30, 120, 75, 200], R=80, fs=34), work=choices(["A", "B", "C", "D"]), a="A and C"),
+        dict(stars=2, prompt="Circle all the acute angles.", svg=big_pic(angles_row([30, 120, 75, 200], R=80, fs=34), 4), work=choices(["A", "B", "C", "D"]), a="A and C"),
         dict(stars=2, prompt="Use a protractor. Draw a 65° angle.", svg=draw_space(), work="", a="A 65° angle: an acute angle, a little more than 60°."),
         dict(stars=3, prompt="The small angle is 70°. Find the reflex angle.", svg=angle(70, R=130), work=True, multistep=True, a="360 − 70 = 290°"),
         dict(stars=3, prompt="Mo measures an acute angle. Mo says: “It is 140°.” Explain why Mo is wrong.", svg=None,

@@ -1051,7 +1051,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 u = re.sub(r'\bQR\s+(?=\d)', 'QR&nbsp;', u)
                 if long_ and len(re.findall(r'[A-Za-z]{2,}', txt)) < 3 and re.search(r'\s=\s', u):
                     # a number sentence that will not fit: the sum on one line, "= [ ]" centered on the line under it
-                    k = u.rindex(' = ') if ' = ' in u else u.rindex('= ')
+                    # break before the sign that gives the most even two lines (a box counts as its landscape width)
+                    def _w(x): return _em(_text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', x))) + len(re.findall(r'class="box', x)) * (1.5 * H_ / F + .3)
+                    cands = [m.start() for m in re.finditer(r' [=+\u2212×÷] ', u) if '<' not in u[m.start():m.start() + 3]]
+                    cands = [c for c in cands if u[:c].count('<span') == u[:c].count('</span>')] or [u.rindex(' = ') if ' = ' in u else u.rindex('= ')]
+                    k = min(cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
                     left, right = u[:k].strip(), u[k:].strip()
                     if 1.12 * _em(_text(_BOXT.sub(' ', left))) * FD > avail * .9:   # even the sum is too wide: break it at its signs
                         lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)

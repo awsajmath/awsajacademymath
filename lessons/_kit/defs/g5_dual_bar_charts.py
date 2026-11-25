@@ -38,7 +38,7 @@ L = dict(
     ccss="3.MD.B.3",
     wrm="WRM Year 6 · Spring Block 6 · Step 2",
     prereq=[
-        dict(q=wq("Read the bar for apples.", dbar(["Apples", "Dates", "Grapes"], [8, 6, 10], None, 2, 12, ph=170, fs=22, cw=110), "{B} children"), a="8",
+        dict(q=wq("Read the bar for apples.", big_pic(dbar(["Apples", "Dates", "Grapes"], [8, 6, 10], None, 2, 12, ph=170, fs=22, cw=110), 3.5), "{B} children"), a="8",
              slide="How many children chose apples?"),
         dict(q=wq("Write the missing number on the scale.", None, "0, 2, 4, {B}, 8"), a="6", slide="0, 2, 4, ___, 8"),
         dict(q='<p class="big">13 − 8 =</p>', a="5", slide="How many more is 13 than 8?", calc=True),
