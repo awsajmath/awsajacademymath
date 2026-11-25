@@ -11,7 +11,7 @@ from lessons import BOX, SBOX  # noqa: F401
 from defs._yb47 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, choices, TF, wq, Wm, calc, mc,  # noqa: F401
                         clock, dclock, dayline, nc, W, labeled, T, INK, RED, YEL, GRN, BLU, svgw, tf_rows)
 from defs._yb48 import angle, angles_row, table, draw_space  # noqa: F401
-from defs._yb13 import grid_plus, plotgrid, pbox, pboxes, given, wline, bubble, hstack, vstack  # noqa: F401
+from defs._yb13 import sized, grid_plus, plotgrid, pbox, pboxes, given, wline, bubble, hstack, vstack  # noqa: F401
 from defs._cc_b6 import cubes  # noqa: F401
 
 ORANGE = "#e07b00"
@@ -400,3 +400,9 @@ def dotgrid(cols=9, rows=7, cell=38):
     for r in range(rows + 1):
         b += f'<line x1="{o}" y1="{o + r * cell}" x2="{o + cols * cell}" y2="{o + r * cell}" stroke="#9fb4c8" stroke-width="1.5"/>'
     return W(svg._svg(2 * o + cols * cell, 2 * o + rows * cell, b))
+
+
+def big_pic(svg_text, k=4.5):
+    """keep a reading picture (graph, protractor) about k grade-box-heights tall on the sheet, so the sheet moves
+    problems to Extra Practice instead of shrinking the picture."""
+    return sized(svg_text, k)

@@ -6,17 +6,17 @@ by subtracting ("how many more", "the difference"); totals add. CCSS 3.MD.B.3 (s
 test Q3, 3.MD.B.3): draw bars on a graph with a scale of 2 from a table, then total and how many more.
 Test formats: 4-option multiple choice, True / False, "Explain why", multi-step on grid paper. Simplified for Grade 5
 (SPED / ELL). Data are our own; contexts fit a school in Qatar (Sunday to Thursday school week). Year build yb56."""
-from defs._yb56 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, dbar, table)
+from defs._yb56 import (big_pic, N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, dbar, table)
 
 DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu"]
 SCH, HOME = [12, 9, 13, 10, 15], [8, 11, 7, 10, 5]
-LUNCH = lambda ph=250, fs=24: dbar(DAYS, SCH, HOME, 2, 16, key=("School lunch", "Home lunch"), minor=1, ph=ph, fs=fs, ylab="Children")
+LUNCH = lambda ph=250, fs=24: big_pic(dbar(DAYS, SCH, HOME, 2, 16, key=("School lunch", "Home lunch"), minor=1, ph=ph, fs=fs, ylab="Children"))
 MON = ["Jan", "Feb", "Mar", "Apr"]
 AD, CH = [600, 800, 700, 900], [400, 1000, 500, 600]
-MUSEUM = lambda ph=250: dbar(MON, AD, CH, 200, 1000, key=("Adults", "Children"), minor=100, ph=ph, ylab="Visitors")
+MUSEUM = lambda ph=250: big_pic(dbar(MON, AD, CH, 200, 1000, key=("Adults", "Children"), minor=100, ph=ph, ylab="Visitors"))
 SP = ["Football", "Basketball", "Swimming", "Running"]
 G4, G5 = [14, 8, 10, 6], [10, 12, 6, 9]
-SPORT = lambda ph=210: dbar(SP, G4, G5, 2, 16, key=("Grade 4", "Grade 5"), ph=ph, fs=22, cw=120, ylab="Students")
+SPORT = lambda ph=210: big_pic(dbar(SP, G4, G5, 2, 16, key=("Grade 4", "Grade 5"), ph=ph, fs=22, cw=120, ylab="Students"))
 TOOLS = [{"k": "grid", "cols": 12, "rows": 10}, {"k": "ruler"}]
 NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}
 
