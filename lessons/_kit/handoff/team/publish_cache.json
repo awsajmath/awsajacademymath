@@ -1925,13 +1925,10 @@
   "checked": "2026-11-25 02:23"
  },
  "G3_Represent_numbers_to_10000": {
-  "hash": "7959114663294dd1732cbcd3238413cf48ae98d5b5684a09aedab6e573b50c4f",
-  "pass": false,
-  "reasons": [
-   "fraction: 6 slash fraction(s) (slides: \"1/4\" in \"ct 58 + 37 = 2 Fractions 3 − 1/4 = 3 Multiply × = 18 4 Mon\"; slides: \"1/4\" in \"0,000 1 58 + 37 = = 95 2 3 − 1/4 = = 2 3/4 3 × = 18 = 2 ×\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-25 02:23"
+  "hash": "e88bde46354fb3042b5f739209f733a05edd62d7272dfd8108742f1f482d599f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:47"
  },
  "G3_Roman_numerals": {
   "hash": "2c3c08dd225788d9c435fe9a2bc743da8b3e70510d2b0569ce5569a444ada49a",
@@ -2032,12 +2029,12 @@
   "checked": "2026-11-25 02:24"
  },
  "G2_The_4_times_table": {
-  "hash": "682d586959d423a660a550a39fb453dc3ec46f9021b65001a144f822f92dba1f",
+  "hash": "86bf2c206123cad33ad3742fcd870680e0b3f9249d265d87a8ae3026840b33e9",
   "pass": false,
   "reasons": [
    "layout: 2 FAIL (p1 Check A num-size: digits 4.3 mm tall beside 17.0 mm boxes (ratio 0.26, want 0.5 or more); p2 Extra Exit 2 num-size: digits 6.6 mm tall beside 17.0 mm boxes (ratio 0.39, want 0.5 or more))"
   ],
-  "checked": "2026-11-25 02:24"
+  "checked": "2026-11-25 02:47"
  },
  "G5_Form_ordered_pairs": {
   "hash": "250a3fee0b42ea42232d79b97ecadda9fc77f8028b2ae4120e642e2717c45a9a",
