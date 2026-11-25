@@ -86,23 +86,38 @@ def gm(notes=(), coins=()):
     return money_svg(notes=list(notes), coins=list(coins), grade="Grade 3")
 
 
-def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None, dash=()):
-    """a triangle (or any polygon) from unit points (y down). labels per side (None = none); ticks = equal-side
-    marks per side; right = index of a right-angle vertex; angles: list of (vertex index, color) arcs."""
+def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=False, angles=None, dash=(), marks=()):
+    """a triangle (or any polygon) from unit points (y down). labels per side (None = none), placed outside each side;
+    ticks = equal-side marks per side; right = index of a right-angle vertex; dash = dashed red lines ((x1, y1), (x2, y2))
+    in unit points (split lines, cut-outs); marks = [(x, y, "A")] region letters."""
     n = len(pts)
     P = [(x * s, y * s) for x, y in pts]
-    pad = fs * (2.2 if labels else 1.2)
-    minx, miny = min(p[0] for p in P) - pad, min(p[1] for p in P) - pad
+    area2 = sum(P[k][0] * P[(k + 1) % n][1] - P[(k + 1) % n][0] * P[k][1] for k in range(n))
+    sg = 1 if area2 > 0 else -1
+    labs = []
+    xs, ys = [p[0] for p in P], [p[1] for p in P]
+    for i in range(n):
+        if not (labels and labels[i]): continue
+        (x1, y1), (x2, y2) = P[i], P[(i + 1) % n]
+        dx, dy = x2 - x1, y2 - y1
+        d = math.hypot(dx, dy) or 1
+        vx, vy = dy / d * sg, -dx / d * sg            # outward normal
+        hw = len(str(labels[i])) * fs * 0.29
+        off = fs * 0.75 + abs(vx) * hw
+        lx, ly = (x1 + x2) / 2 + vx * off, (y1 + y2) / 2 + vy * off
+        labs.append((lx, ly, str(labels[i])))
+        xs += [lx - hw - 4, lx + hw + 4]
+        ys += [ly - fs * 0.7, ly + fs * 0.7]
+    pad = 10
+    minx, miny = min(xs) - pad, min(ys) - pad
+    Wd, Hd = max(xs) + pad - minx, max(ys) + pad - miny
     P = [(x - minx, y - miny) for x, y in P]
-    Wd = max(p[0] for p in P) + pad
-    Hd = max(p[1] for p in P) + pad
-    cx, cy = sum(p[0] for p in P) / n, sum(p[1] for p in P) / n
     b = (f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" '
          f'stroke-width="4" stroke-linejoin="round" data-cell="0"/>')
     for i in range(n):
-        (x1, y1), (x2, y2) = P[i], P[(i + 1) % n]
-        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
         if ticks and ticks[i]:
+            (x1, y1), (x2, y2) = P[i], P[(i + 1) % n]
+            mx, my = (x1 + x2) / 2, (y1 + y2) / 2
             dx, dy = x2 - x1, y2 - y1
             d = math.hypot(dx, dy)
             nx, ny = -dy / d, dx / d
@@ -110,12 +125,8 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
                 o = (k - (ticks[i] - 1) / 2) * 8
                 tx, ty = mx + dx / d * o, my + dy / d * o
                 b += f'<line x1="{tx-nx*9:.1f}" y1="{ty-ny*9:.1f}" x2="{tx+nx*9:.1f}" y2="{ty+ny*9:.1f}" stroke="{INK}" stroke-width="3"/>'
-        if labels and labels[i]:
-            vx, vy = mx - cx, my - cy
-            d = math.hypot(vx, vy) or 1
-            off = fs * 0.8 + abs(vx / d) * len(str(labels[i])) * fs * 0.3
-            lx, ly = mx + vx / d * off, my + vy / d * off
-            b += f'<text x="{lx:.1f}" y="{ly+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" text-anchor="middle">{labels[i]}</text>'
+    for lx, ly, t in labs:
+        b += f'<text x="{lx-minx:.1f}" y="{ly-miny+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="700" fill="{RED if t == "?" else INK}" text-anchor="middle">{t}</text>'
     if right is not None:
         c, a, d_ = P[right], P[right - 1], P[(right + 1) % n]
         q = 16
@@ -127,6 +138,8 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
     for (x1, y1), (x2, y2) in dash:
         b += (f'<line x1="{x1*s-minx:.1f}" y1="{y1*s-miny:.1f}" x2="{x2*s-minx:.1f}" y2="{y2*s-miny:.1f}" stroke="{RED}" '
               f'stroke-width="3.4" stroke-dasharray="10 7"/>')
+    for x, y, t in marks:
+        b += f'<text x="{x*s-minx:.1f}" y="{y*s-miny+fs*0.4:.1f}" {F} font-size="{fs+6}" font-weight="700" fill="{BLUE}" text-anchor="middle">{t}</text>'
     out = svg._svg(round(Wd), round(Hd), b)
     return W(out) if write else out
 
