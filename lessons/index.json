@@ -639,7 +639,8 @@
    "title": "Apply number bonds within 10",
    "path": "lessons/g2-apply-number-bonds-within-10/",
    "sheet": "lessons/g2-apply-number-bonds-within-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-apply-number-bonds-within-10/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 1",
    "ccss": "2.OA.B.2"
   },
@@ -1696,7 +1697,8 @@
    "title": "Round to the nearest 10",
    "path": "lessons/g3-round-to-the-nearest-10/",
    "sheet": "lessons/g3-round-to-the-nearest-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-10/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 14",
    "ccss": "3.NBT.A.1"
   },
@@ -1706,7 +1708,8 @@
    "title": "Round to the nearest 10, 100 or 1,000",
    "path": "lessons/g3-round-to-the-nearest-10-100-or-1000/",
    "sheet": "lessons/g3-round-to-the-nearest-10-100-or-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-round-to-the-nearest-10-100-or-1000/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 17",
    "ccss": "3.NBT.A.1, 4.NBT.A.3"
   },
@@ -2430,7 +2433,8 @@
    "title": "1-step function machines",
    "path": "lessons/g5-1-step-function-machines/",
    "sheet": "lessons/g5-1-step-function-machines/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-1-step-function-machines/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 1",
    "ccss": "5.OA.A.2"
   },
@@ -2440,7 +2444,8 @@
    "title": "2-step function machines",
    "path": "lessons/g5-2-step-function-machines/",
    "sheet": "lessons/g5-2-step-function-machines/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g5-2-step-function-machines/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 2",
    "ccss": "5.OA.A.2"
   },
