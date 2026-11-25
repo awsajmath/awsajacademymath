@@ -83,7 +83,7 @@ L = dict(
              svg=tiny_line(), work=TF + fr("The 2 angles are not at the same {B}."), multistep=False,
              a="False. The angles are not at the same point (not next to each other), so we cannot use 180°."),
         dict(stars=3, prompt="a and b are on a straight line. a is 3 times b. Find a and b.", svg=on_line([45], ["b", "a"]),
-             work=frs("b = " + DEG, "a = " + DEG), a="4 equal parts: 180 ÷ 4 = 45. b = 45°, a = 135°", multistep=True),
+             work=fr("b = " + DEG + "&nbsp;&nbsp; a = " + DEG), a="4 equal parts: 180 ÷ 4 = 45. b = 45°, a = 135°", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Find a.", svg=on_line([58], ["58°", "a"], R=170), work=fr("a = " + DEG), a="a = 180° − 58° = 122°"),

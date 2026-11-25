@@ -7,10 +7,10 @@ Grade 3 (SPED / ELL). Test formats practised: 4-option multiple choice, "circle 
 (the way back), 2-step items with their own working grid (multistep=True). Year build yb58."""
 from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, cg, PAIR, BLU, RED)
 
-LR = pick("right", "left")
-UD = pick("up", "down")
-ONE = lambda d: fr("{B} squares " + d)
-TWO = fr("{B} squares " + LR) + fr("and {B} squares " + UD)
+LR = pick("←", "→")
+UD = pick("↑", "↓")
+ONE = lambda d: fr("{S} squares " + d)
+TWO = fr("{S} squares " + LR) + fr("{S} squares " + UD)
 GM = lambda pts: [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [list(p) for p in pts]}]
 OR = "#e07b00"
 
@@ -49,7 +49,7 @@ L = dict(
     intro=dict(
         vocab=[("translation", "a slide: no turning, no flipping"), ("describe", "say the move in words"), ("vertex", "a corner of a shape")],
         svg=g([(1, 1, "A"), (4, 3, "B")]),
-        rule="Count across first: left or right. Then count up or down. Say both.",
+        rule="Count across first: left or right. Then count up or down. Circle the arrow: ← left, → right, ↑ up, ↓ down.",
         stem="The translation is ___ squares right / left and ___ squares up / down.",
     ),
     ido=[
@@ -82,7 +82,7 @@ L = dict(
         dict(stars=3, prompt="1. Describe X to Y. 2. Describe Y to X.", svg=g([(2, 1, "X"), (4, 4, "Y")]),
              work=frs("X to Y: {B} right, {B} up", "Y to X: {B} left, {B} down"), a="X to Y: 2 right, 3 up. Y to X: 2 left, 3 down.", multistep=True),
         dict(stars=3, prompt="The triangle moves so that M goes to (5, 3). 1. Describe the translation. 2. Draw the new triangle.",
-             svg=g(shapes=[(TM, BLU)], pts=[(2, 1, "M", BLU)], write=True), work=TWO, a="3 squares right and 2 squares up; new vertices (5, 3), (7, 3), (6, 5)",
+             svg=g(shapes=[(TM, BLU)], pts=[(2, 1, "M", BLU)]), work=TWO, a="3 squares right and 2 squares up; new vertices (5, 3), (7, 3), (6, 5)",
              multistep=True),
     ],
     exit=[

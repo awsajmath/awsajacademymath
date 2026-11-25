@@ -331,3 +331,21 @@ def ebar(parts, whole, unit=None, h=64, fs=34, w=560, fills=("#cfe6fa", "#ffe3a3
         b += T(x + pw_ / 2, 8 + h + h / 2 + fs * 0.36, lab, fs, fill=INK if isnum else BLU)
         x += pw_
     return svgw(w + 12, 2 * h + 14, b, write=whole is None)
+
+
+def jugw(value, maxv=1000, n=10, labels=None, fs=30, h=280, w=140, pad=40, name=None):
+    """the yb47 measuring jug in mL with room on the left so "1,000 mL" never crosses the edge; name: a letter under it."""
+    s = jug(value, maxv=maxv, n=n, labels=labels, fs=fs, h=h, w=w)
+    w_, h_ = _wh(s)
+    body = s[s.index('>') + 1:s.rindex('</svg>')]
+    inner = f'<g transform="translate({pad},0)">{body}</g>'
+    Hd = h_
+    if name:
+        inner += _lab((w_ + pad) / 2, h_ + fs * 0.7, name, fs * 1.2)
+        Hd += fs * 1.5
+    return svgw(w_ + pad, Hd, inner)
+
+
+def cq(prompt, expr, a, **kw):
+    """a bare calculation problem (option A grid cell): the expression in large type, the answer written on the grid."""
+    return dict(prompt=prompt, work=f'<p class="big">{expr}</p>', calc=True, a=a, **kw)

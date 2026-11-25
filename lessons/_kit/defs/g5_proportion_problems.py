@@ -5,7 +5,7 @@ line of the double number line, we do to the other. If there is no easy jump, fi
 multiply. Change units first when they are different (0.3 kg = 300 g). Prices are Qatari riyals (QR 2.68).
 Test formats practised: multiple choice, "circle all that apply", True / False with "Explain", multi-step problems with
 their own working grid (multistep=True). Year build yb65."""
-from defs._yb65 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, dnl, beads)
+from defs._yb65 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, dnl2, beads)
 
 NL = lambda a, b: {"k": "numberline", "from": 0, "to": b, "step": a, "labels": "all"}
 RT = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": ins}
@@ -13,13 +13,13 @@ BAR = lambda groups, each, total="?": {"k": "barmodel", "mode": "equal", "groups
 MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 
-def D(top, bot, ut, ub, w=540):
-    return dnl(top, bot, w=w, fs=34, unit_top=ut, unit_bot=ub)
+def D(top, bot, ut, ub, w=None):
+    return dnl2(top, bot, ut, ub, step=110 if len(top) > 3 else 140)
 
 
 WARM4 = [
     calc("9 × 6 =", "54", "Multiplication facts", "fluency"),
-    Wm(wq("Write the ratio of red to blue.", beads(1, 1, 2), "red : blue = {B} : {B}"), "1 : 2", "Write the ratio of red beads to blue beads.",
+    Wm(wq("Write the ratio red : blue.", beads(1, 1, 2), "{B} : {B}"), "1 : 2", "Write the ratio of red beads to blue beads.",
        "Ratio symbol", "last week"),
     calc("180 − 135 =", "45", "Angles on a line", "last month"),
     calc("0.4 × 3 =", "1.2", "Multiply decimals", "last term"),
@@ -36,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=wq("Find the number that matches 3.", D([0, 1, 2, 3], [0, 10, 20, None], "packs", "pens", w=460), "{B} pens"), a="30",
              slide="1 pack has 10 pens. How many pens in 3 packs?"),
-        dict(q=wq("4 to 12. What do we multiply by?") + big("4 × {B} = 12"), a="3", slide="4 × ___ = 12"),
+        dict(q=wq("Find the missing number.") + big("4 × {B} = 12"), a="3", slide="4 × ___ = 12"),
         calc("2.68 × 3 =", "8.04", "Multiply decimals", "check"),
     ],
     intro=dict(

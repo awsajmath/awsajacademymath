@@ -165,10 +165,10 @@
   "checked": "2026-11-24 22:14"
  },
  "PK_Compare_capacity_spring": {
-  "hash": "4a6234e36b6eefcd35a48264e5028e248d8ea4c19ed3a373c08e5aec0c1fa9fb",
+  "hash": "ca788d5b4407335936cc37b243b5f08ccb8d451ec85647913f2b36717dc74696",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:25"
+  "checked": "2026-11-25 00:34"
  },
  "PK_Compare_size": {
   "hash": "2ee516446d00f27d029f10ee74db2b0a9d096ff5cf5f268b9f71c8766562989b",
@@ -203,10 +203,10 @@
   "checked": "2026-11-24 22:29"
  },
  "G5_Solve_multi_step_problems": {
-  "hash": "e8a66f4b396d20f28c7f0398197f0f53520b8bc5cc1ee0df8b73cf89e579292a",
+  "hash": "994eac22cb1897b8e642d1411374f66b858fb1e170f36f658dec47171a974c58",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:24"
+  "checked": "2026-11-25 00:34"
  },
  "K_Addition_add_more": {
   "hash": "2444ef3b1b3ed2f6f89ffd11e3e08ef883359fbae7e2c1bae379087b6ec8e6cb",
@@ -581,10 +581,10 @@
   "checked": "2026-11-24 22:58"
  },
  "G2_The_3_times_table": {
-  "hash": "600dbe7260e846e47bd7b67477a3eb6933fba0a93dae84e9867f3f1cb9055012",
+  "hash": "17c781a76227a37c4a1d963d3e62fed875db0bd2f38f9d42bd7ce38e4a573402",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:21"
+  "checked": "2026-11-25 00:26"
  },
  "PK_3_D_shapes_in_the_environment": {
   "hash": "c407bb87f3c407b67c4bba3c638e4e0c4ae84bfde345c55547989ebcc22914a2",
@@ -823,10 +823,10 @@
   "checked": "2026-11-24 22:21"
  },
  "PK_Compare_amounts": {
-  "hash": "54320d216c8971f00a5d3986f204d488358d724cedb7127d65e87ed38244b6d7",
+  "hash": "a373506f4afd038fa45423ff732d629b2e7c9495294aea41ed6244c913583dad",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:25"
+  "checked": "2026-11-25 00:33"
  },
  "G5_Evaluate_expressions_with_brackets": {
   "hash": "84f500af2f32fa640b8754e199989c025dba9f174af70dc8a0b8ef05053a9f74",
@@ -955,10 +955,10 @@
   "checked": "2026-11-25 00:13"
  },
  "PK_Add_more": {
-  "hash": "a9362c525ef4a0482151d491f947002ea19fdea504cad0d42e4442579a262b8b",
+  "hash": "ac2273aeeeed957520b33a2b4bf11f6f9842713d460a8db0998116e5e1de9f12",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:24"
+  "checked": "2026-11-25 00:32"
  },
  "PK_Compare_length": {
   "hash": "74bbda66a04614ffb6c11144d97df911f55242d1c453810e3e6c83d12f7917a2",
@@ -1832,26 +1832,22 @@
   "checked": "2026-11-24 22:15"
  },
  "G2_Multiply_by_3": {
-  "hash": "cf560df1ee52207c4ca0715d4caa1c100fdbb9aeaed21273cd8dab792d72c36f",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p5 Exit 1 space: picture uses 36% of the free height in its cell (14 of 38 mm): scale it up; p2 Extra Exit 2 overflow: problem runs past the side of the page)"
-  ],
-  "checked": "2026-11-24 22:18"
- },
- "G2_Multiply_by_4": {
-  "hash": "06900f216835699c067a91207056d5ae1249c6af01c31e5b45285b40aba98244",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p2 Extra Exit 2 overflow: problem runs past the side of the page)"
-  ],
-  "checked": "2026-11-24 22:19"
- },
- "G2_Use_arrays": {
-  "hash": "9250816b476f8098661bd9e3a9c39d8bd23bef15e8a0b843dc3ef4924d24e808",
+  "hash": "796d3b2b00f185583ecc923d70cbfc3ca587db2f51c43a7a59b3d3d647639f8a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-24 22:21"
+  "checked": "2026-11-25 00:23"
+ },
+ "G2_Multiply_by_4": {
+  "hash": "2e0826def5f61c66fd561489c8f0d60afcee675f7d3f35ece215b7d669ce270e",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:25"
+ },
+ "G2_Use_arrays": {
+  "hash": "c6f374467b0dd9e062a9b9c8d673bec1401743c8825f9efe939166dfaddb53ce",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:29"
  },
  "K_Addition_problems": {
   "hash": "21c891f7d6b41fd71f4668e44dbac425e86fcb9871ea413632c0b10501acefa8",
@@ -2391,5 +2387,29 @@
    "layout: 1 FAIL (p1 Check B num-size: digits 5.5 mm tall beside 17.0 mm boxes (ratio 0.32, want 0.5 or more))"
   ],
   "checked": "2026-11-25 00:22"
+ },
+ "G3_Add_fractions_and_mixed_numbers": {
+  "hash": "07b1518f9b840cd663bd18b2fff6b3872b9419429f22a3ed126d8b81ad0b0b58",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:27"
+ },
+ "G3_Subtract_two_fractions": {
+  "hash": "88c8e09fa9a5f4d35313452627d0c597bd74f2a5f45e67132f59cda15d91abb7",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:29"
+ },
+ "G4_Solve_problems_with_multiplication": {
+  "hash": "37b2e176860493b1f340064e8be93395fe6bad293772703b5213aad12c6373a5",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:31"
+ },
+ "G5_Order_of_operations": {
+  "hash": "6315a4e4d6bbe155c8abf62a2aa47aca2c4c01a99d02c736031515344bc1aea7",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:31"
  }
 }

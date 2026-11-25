@@ -158,3 +158,54 @@ def thermos(specs, gap=30, fs=26, letters=True):
 def draw_grid(gw, gh, cell=34):
     """an empty square grid to draw a shape on (students draw into it)."""
     return gshape([], gw, gh, cell=cell, write=True)
+
+
+def grid_rects(specs, gw, gh, cell=26, fs=24):
+    """several rectangles on one sheet of squared paper: specs = [(w, h, (x, y), letter)]; the letter sits above each
+    shape. The first shape is blue, the others yellow."""
+    first = specs[0]
+    extra = [(rect_cells(w, h), SHAPE2, at) for (w, h, at, _) in specs[1:]]
+    labels = [(at[0] + w / 2, at[1] - 0.5, t) for (w, h, at, t) in specs]
+    return gshape(rect_cells(first[0], first[1]), gw, gh, cell=cell, at=first[2], extra=extra, labels=labels, fs=fs)
+
+
+def dnl2(top, bot, ut, ub, step=120, fs=34, gap=70):
+    """a double number line: top values (ut, e.g. "pens") over bottom values (ub, e.g. "QR"), the pairs lined up at
+    equal marks. A value "?" is red; None is left blank. The unit names sit in a column at the left, clear of the lines."""
+    n = len(top)
+    lw = max(len(ut), len(ub)) * fs * 0.58 + 24
+    x0 = lw + 30
+    Wd = x0 + (n - 1) * step + 50
+    yt = fs * 1.5
+    yb = yt + gap
+    b = ""
+    for y, u in ((yt, ut), (yb, ub)):
+        b += f'<line x1="{lw + 6}" y1="{y}" x2="{Wd - 8}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+        b += T(lw - 4, y + fs * 0.3, u, fs * 0.85, fill=BLU, anchor="end")
+    for i in range(n):
+        x = x0 + i * step
+        for y in (yt, yb):
+            b += f'<line x1="{x}" y1="{y - 11}" x2="{x}" y2="{y + 11}" stroke="{INK}" stroke-width="2.6"/>'
+        for v, y in ((top[i], yt - fs * 0.75), (bot[i], yb + fs * 1.15)):
+            if v is not None:
+                b += _lab(x, y, v, fs, RED if str(v) == "?" else INK)
+    return svgw(Wd, yb + fs * 1.9, b)
+
+
+def rpair(a, b, k=34, fs=40, gap=50, names=("A", "B"), labs=None):
+    """2 labeled rectangles side by side, bottoms lined up, drawn to scale (k px per cm): a, b = (length, width).
+    labs: [(top, left), (top, left)] label texts (default "3 cm"). The letter goes under each rectangle."""
+    labs = labs or [(f"{a[0]} cm", f"{a[1]} cm"), (f"{b[0]} cm", f"{b[1]} cm")]
+    H = max(a[1], b[1]) * k + fs * 1.4
+    x, out = 6, ""
+    for (L_, W_), (lt, ll), nm, fl in ((a, labs[0], names[0], SHAPE), (b, labs[1], names[1], SHAPE2)):
+        lw = len(ll) * fs * 0.56 + 10
+        x0 = x + lw
+        w, h = L_ * k, W_ * k
+        y0 = H - h
+        out += f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" fill="{fl}" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+        out += _lab(x0 + w / 2, y0 - fs * 0.6, lt, fs, RED if "?" in lt else INK)
+        out += T(x0 - 8, y0 + h / 2 + fs * 0.33, ll, fs, anchor="end", fill=RED if "?" in ll else INK)
+        out += _lab(x0 + w / 2, H + fs * 0.8, nm, fs)
+        x = x0 + max(w, len(lt) * fs * 0.56) + gap
+    return svgw(x - gap + 6, H + fs * 1.5, out)

@@ -16,9 +16,12 @@ M = lambda coins=(), notes=(), price=None: [{"k": "coins", **({"coins": list(coi
                                              **({"price": price} if price else {})}]
 
 
-def sets(*groups, per=2):
+WAYS = fr("Way 1: {S} + {S} + {S} + {S}") + fr("Way 2: {S} + {S} + {S} + {S}")
+
+
+def sets(*groups, per=3):
     """lettered coin sets A, B, C side by side."""
-    return labeled([C(*g, per=per, k=1.3) for g in groups], gap=40)
+    return labeled([C(*g, per=per, k=1.5) for g in groups], gap=50)
 
 
 WARM4 = [
@@ -52,24 +55,22 @@ L = dict(
              a="QR 10 and QR 5", notes="Read each value: QR 10, QR 5, QR 5, QR 1. Biggest first: QR 10. 10 and 5 more make 15. Circle QR 10 and one QR 5."),
         dict(prompt="Circle coins that make 35 dh.", svg=C(25, 10, 10, 5, 1, per=3), work=fr("{B} dh + {B} dh = 35 dh"),
              a="25 dh and 10 dh", notes="Biggest first: 25. Count on: 25, 35. Stop. SAY: “I choose 25 dh and 10 dh because their values make 35 dh.”"),
-        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=3), work=frs("Way 1: {B}", "Way 2: {B}"),
+        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=3), work=WAYS,
              a="25 + 10 + 5; 10 + 10 + 10 + 10", notes="Way 1: 25, 35, 40. Way 2: 10, 20, 30, 40. Both are right: there is more than one way."),
     ],
     wedo=[
-        dict(prompt="Circle coins that make 30 dh.", svg=C(25, 10, 10, 10, 5, 1, per=3), work=fr("I choose {B}"), a="25 + 5, or 10 + 10 + 10"),
+        dict(prompt="Circle coins that make 30 dh.", svg=C(25, 10, 10, 10, 5, 1, per=3), a="25 + 5, or 10 + 10 + 10"),
         dict(prompt="Circle notes that make QR 20.", svg=C(1000, 1000, 500, 100, per=2), work=big("QR 10 + QR {B} = QR 20"), a="QR 10 and QR 10"),
         dict(prompt="Tiny says: “3 coins make 3 dh.” Circle True or False.", svg=C(1, 5, 10), work=TF + fr("The coins make {B} dh."),
              a="False. The values make 1 + 5 + 10 = 16 dh."),
-        dict(wide=True, prompt="Circle all the sets that make 60 dh.", svg=sets((50, 10), (25, 25, 10), (10, 10, 10, 10, 10)),
-             work=choices(["A", "B", "C"]), a="A and B (C makes 50 dh)"),
+        dict(wide=True, prompt="Circle all the sets that make 60 dh.", svg=sets((50, 10), (25, 25, 10), (10, 10, 10, 10, 10)), a="A and B (C makes 50 dh)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle coins that make 15 dh.", svg=C(10, 5, 5, 1, 25, per=3), work=fr("I choose {B}"), a="10 + 5"),
+        dict(stars=1, prompt="Circle coins that make 15 dh.", svg=C(10, 5, 5, 1, 25, per=3), a="10 + 5"),
         dict(stars=1, prompt="Circle notes that make QR 6.", svg=C(500, 100, 100, 1000, per=2), work=big("QR {B} + QR {B} = QR 6"), a="QR 5 and QR 1"),
-        dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5), work=fr("I choose {B}"), a="25 + 25"),
-        dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)),
-             work=choices(["A", "B", "C"]), a="A and B (C makes 70 dh)"),
-        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=3), work=frs("Way 1: {B}", "Way 2: {B}"),
+        dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5), a="25 + 25"),
+        dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)), a="A and B (C makes 70 dh)"),
+        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=3), work=WAYS,
              a="10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)"),
         dict(stars=2, prompt="Tiny says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
              a="False. 25 + 5 + 1 = 31 dh."),
@@ -78,8 +79,8 @@ L = dict(
              work=fr("She needs QR {B} more."), a="10 + 5 = 15; 20 − 15 = 5: a QR 5 note", multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Circle coins that make 35 dh.", svg=C(25, 10, 5, 5, 1, per=5), work=fr("I choose {B}"), a="25 + 10, or 25 + 5 + 5"),
-        dict(wide=True, prompt="Find 2 ways to make QR 10.", svg=C(1000, 500, 500, 100, 100, per=5), work=frs("Way 1: {B}", "Way 2: {B}"),
+        dict(wide=True, prompt="Circle coins that make 35 dh.", svg=C(25, 10, 5, 5, 1, per=5), a="25 + 10, or 25 + 5 + 5"),
+        dict(wide=True, prompt="Find 2 ways to make QR 10.", svg=C(1000, 500, 500, 100, 100, per=5), work=WAYS,
              a="QR 10; QR 5 + QR 5"),
     ],
 )

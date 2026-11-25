@@ -11,8 +11,16 @@ GM = lambda pts, plot=False: [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points":
 NAMES = pick("triangle", "rectangle", "square")
 
 
-def g(pts=(), shapes=(), xmax=8, ymax=6, write=True, cell=44):
+def g(pts=(), shapes=(), xmax=8, ymax=6, write=False, cell=44):
     return cg(xmax, ymax, cell, pts=pts, shapes=shapes, write=write)
+
+
+def plot(vs, cell=46):
+    """the points to plot, written above an empty grid (the coordinates are not in the prompt)."""
+    from defs._yb58 import T, svg, vstack
+    txt = "   ".join(f"{'ABCDE'[i]} ({x}, {y})" for i, (x, y) in enumerate(vs))
+    row = svg._svg(len(txt) * 17 + 20, 50, T(10, 36, txt, 34, anchor="start"))
+    return vstack(row, g(cell=cell), gap=6, write=False)
 
 
 def lab(vs, letters="ABCDE"):
@@ -47,15 +55,15 @@ L = dict(
         stem="It has ___ vertices, so it is a ___.",
     ),
     ido=[
-        dict(prompt="Plot (1, 1), (1, 5), (4, 5) and (4, 1). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."),
-             a="a rectangle", notes="Across, then up for each point. Join A to B to C to D and back to A with a ruler. 4 vertices, opposite sides equal, square corners: a rectangle."),
-        dict(prompt="Plot (2, 1), (6, 1) and (4, 5). Join them in order. Name the shape.", svg=g(), work=fr("It has {B} vertices. It is a {B}."),
+        dict(wide=True, prompt="Plot the 4 points. Join them in order. Name the shape.", svg=plot([(1, 1), (1, 5), (4, 5), (4, 1)]), work=fr("It is a {B}."),
+             a="a rectangle (4 vertices)", notes="Across, then up for each point. Join A to B to C to D and back to A with a ruler. 4 vertices, opposite sides equal, square corners: a rectangle."),
+        dict(wide=True, prompt="Plot the 3 points. Join them in order. Name the shape.", svg=plot([(2, 1), (6, 1), (4, 5)]), work=fr("It has {B} vertices. It is a {B}."),
              a="3 vertices; a triangle", notes="3 points, 3 straight sides. Count the vertices: 3, so it is a triangle."),
         dict(prompt="A, B and C are 3 vertices of a rectangle. Find D. Plot it.", svg=g(lab([(1, 1), (1, 4), (5, 4)])), work=big("D " + PAIR),
              a="D (5, 1)", notes="Opposite sides of a rectangle are equal. D is under C (x = 5) and level with A (y = 1): (5, 1)."),
     ],
     wedo=[
-        dict(prompt="Plot (2, 1), (4, 1), (4, 3) and (2, 3). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."), a="a square"),
+        dict(wide=True, prompt="Plot the 4 points. Join them in order. Name the shape.", svg=plot([(2, 1), (4, 1), (4, 3), (2, 3)]), work=fr("It is a {B}."), a="a square (4 vertices)"),
         dict(prompt="Count the vertices. Circle the name.", svg=g(shapes=[([(1, 1), (5, 1), (4, 4), (2, 3)], BLU)], write=False),
              work=choices(["triangle", "quadrilateral", "pentagon"]), a="quadrilateral (4 vertices)"),
         dict(prompt="A, B and C are 3 vertices of a square. Find D. Plot it.", svg=g(lab([(2, 1), (5, 1), (5, 4)])), work=big("D " + PAIR), a="D (2, 4)"),
@@ -64,8 +72,8 @@ L = dict(
              a="False. Join the vertices in order around the shape: (1, 1), (4, 1), (4, 4), (1, 4) makes a square."),
     ],
     youdo=[
-        dict(stars=1, prompt="Plot (1, 1), (5, 1), (5, 3) and (1, 3). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."), a="a rectangle"),
-        dict(stars=1, prompt="Plot (1, 1), (5, 1) and (3, 4). Join them in order. Name the shape.", svg=g(), work=fr("It is a {B}."), a="a triangle"),
+        dict(stars=1, wide=True, prompt="Plot the 4 points. Join them in order. Name the shape.", svg=plot([(1, 1), (5, 1), (5, 3), (1, 3)]), work=fr("It is a {B}."), a="a rectangle (4 vertices)"),
+        dict(stars=1, wide=True, prompt="Plot the 3 points. Join them in order. Name the shape.", svg=plot([(1, 1), (5, 1), (3, 4)]), work=fr("It is a {B}."), a="a triangle (3 vertices)"),
         dict(stars=1, prompt="Count the vertices. Name the shape.", svg=g(shapes=[([(1, 1), (5, 1), (6, 3), (3, 5), (0, 3)], BLU)], write=False),
              work=fr("It has {B} vertices.") + choices(["quadrilateral", "pentagon", "hexagon"]), a="5 vertices; a pentagon"),
         dict(stars=2, prompt="A, B and C are 3 vertices of a rectangle. Find D. Plot it.", svg=g(lab([(2, 2), (2, 5), (6, 5)])), work=big("D " + PAIR), a="D (6, 2)"),
@@ -80,7 +88,7 @@ L = dict(
              a="False. It is a square turned: 4 equal sides and 4 right angles."),
     ],
     exit=[
-        dict(wide=True, prompt="Plot (2, 1), (6, 1) and (4, 5). Join them. Name the shape.", svg=g(cell=34), work=fr("It is a {B}."), a="a triangle (3 vertices)"),
+        dict(wide=True, prompt="Plot the 3 points. Join them in order. Name the shape.", svg=plot([(2, 1), (6, 1), (4, 5)]), work=fr("It is a {B}."), a="a triangle (3 vertices)"),
         dict(wide=True, prompt="(3, 1) and (3, 3) are 2 vertices of a square. Write the other 2.", svg=g([(3, 1, "A"), (3, 3, "B")], cell=34),
              work=fr(PAIR + " and " + PAIR), a="(1, 1) and (1, 3), or (5, 1) and (5, 3)"),
     ],

@@ -86,7 +86,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(W1, 44), work=fr("Perimeter = {B} cm"), a="22 cm"),
-        dict(prompt="Find a.", svg=lab(W2, [9, 6, "a", 4, 4, 2]), work=fr("a = {B} cm"), a="a = 9 − 4 = 5 cm"),
+        dict(prompt="Find a.", svg=lab(W2, [9, 6, "a", None, 4, 2]), work=fr("a = {B} cm"), a="a = 9 − 4 = 5 cm"),
         dict(prompt="Tiny adds 7 + 6 + 3 + 2 = 18. Tiny says: “The perimeter is 18 cm.” Circle True or False.",
              svg=lab(W3, [7, 6, None, None, 3, 2]), work=TF + fr("Perimeter = {B} cm"), a="False. Tiny left out 2 sides of 4 cm: 26 cm."),
         dict(prompt="Circle the perimeter.", svg=lab(W4), work=mc(["12 cm", "20 cm", "24 cm", "27 cm"]), a="c) 24 cm"),

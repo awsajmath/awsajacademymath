@@ -779,6 +779,17 @@
    "ccss": "2.NBT.B.5, 2.NBT.B.8"
   },
   {
+   "id": "G2_Add_and_subtract_capacity_and_volume",
+   "grade": "G2",
+   "title": "Add and subtract capacity and volume",
+   "path": "lessons/g2-add-and-subtract-capacity-and-volume/",
+   "sheet": "lessons/g2-add-and-subtract-capacity-and-volume/sheet.pdf",
+   "extra": "lessons/g2-add-and-subtract-capacity-and-volume/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Spring Block 4 · Step 11",
+   "ccss": "3.MD.A.2"
+  },
+  {
    "id": "G2_Add_and_subtract_on_a_number_line",
    "grade": "G2",
    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
@@ -930,6 +941,39 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Summer Block 2 · Step 2",
    "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - flexible partitioning",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 8",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
+  },
+  {
+   "id": "G2_Divide_2digit_by_1digit_no_exchange",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - no exchange",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 7",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
+  },
+  {
+   "id": "G2_Divide_2digit_by_1digit_with_remainders",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 9",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
   },
   {
    "id": "G2_Doubling_and_halving",
@@ -1183,6 +1227,17 @@
    "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
   },
   {
+   "id": "G2_Measure_in_millimetres",
+   "grade": "G2",
+   "title": "Measure in millimeters",
+   "path": "lessons/g2-measure-in-millimetres/",
+   "sheet": "lessons/g2-measure-in-millimetres/sheet.pdf",
+   "extra": "lessons/g2-measure-in-millimetres/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 2",
+   "ccss": "2.MD.A.1"
+  },
+  {
    "id": "G2_Measure_set_of_objects_nearest_unit",
    "grade": "G2",
    "title": "Measure lengths of a set of objects to the nearest whole unit",
@@ -1203,6 +1258,17 @@
    "slides": 18,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 3",
    "ccss": "2.MD.B.6, 3.MD.A.2"
+  },
+  {
+   "id": "G2_Metres_centimetres_and_millimetres",
+   "grade": "G2",
+   "title": "Meters, centimeters and millimeters",
+   "path": "lessons/g2-metres-centimetres-and-millimetres/",
+   "sheet": "lessons/g2-metres-centimetres-and-millimetres/sheet.pdf",
+   "extra": "lessons/g2-metres-centimetres-and-millimetres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 4",
+   "ccss": "2.MD.A.1, 4.MD.A.1"
   },
   {
    "id": "G2_Multiples_of_10",
@@ -1708,7 +1774,7 @@
    "path": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
    "sheet": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/sheet.pdf",
    "extra": "lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/extra.pdf",
-   "slides": 23,
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 2 · Step 7",
    "ccss": "3.MD.D.8"
   },
@@ -1742,6 +1808,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Spring Block 3 · Step 5",
    "ccss": "3.NF.A.1, 3.NF.A.3.D"
+  },
+  {
+   "id": "G3_Comparison_sum_and_difference",
+   "grade": "G3",
+   "title": "Comparison, sum and difference",
+   "path": "lessons/g3-comparison-sum-and-difference/",
+   "sheet": "lessons/g3-comparison-sum-and-difference/sheet.pdf",
+   "extra": "lessons/g3-comparison-sum-and-difference/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 4 · Summer Block 5 · Step 2",
+   "ccss": "3.MD.B.3"
   },
   {
    "id": "G3_Convert_between_analogue_and_digital_times",
@@ -1825,7 +1902,7 @@
    "path": "lessons/g3-distributive-and-additive-area/",
    "sheet": "lessons/g3-distributive-and-additive-area/sheet.pdf",
    "extra": "lessons/g3-distributive-and-additive-area/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "Custom CCSS lesson · #29",
    "ccss": "3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D"
   },
@@ -1858,7 +1935,7 @@
    "path": "lessons/g3-draw-2-d-shapes-on-a-grid/",
    "sheet": "lessons/g3-draw-2-d-shapes-on-a-grid/sheet.pdf",
    "extra": "lessons/g3-draw-2-d-shapes-on-a-grid/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 3",
    "ccss": ""
   },
@@ -2150,8 +2227,9 @@
    "title": "Partition shapes into equal areas",
    "path": "lessons/g3-partition-shapes-into-equal-areas/",
    "sheet": "lessons/g3-partition-shapes-into-equal-areas/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #32",
+   "extra": "lessons/g3-partition-shapes-into-equal-areas/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #26",
    "ccss": "3.G.A.2"
   },
   {
@@ -2174,6 +2252,17 @@
    "extra": "lessons/g3-perimeter-of-a-rectangle/extra.pdf",
    "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 2 · Step 4",
+   "ccss": "3.MD.D.8"
+  },
+  {
+   "id": "G3_Perimeter_of_polygons",
+   "grade": "G3",
+   "title": "Perimeter of polygons",
+   "path": "lessons/g3-perimeter-of-polygons/",
+   "sheet": "lessons/g3-perimeter-of-polygons/sheet.pdf",
+   "extra": "lessons/g3-perimeter-of-polygons/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 4 · Spring Block 2 · Step 9",
    "ccss": "3.MD.D.8"
   },
   {
@@ -2208,6 +2297,17 @@
    "slides": 20,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 2",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G3_Polygons",
+   "grade": "G3",
+   "title": "Polygons",
+   "path": "lessons/g3-polygons/",
+   "sheet": "lessons/g3-polygons/sheet.pdf",
+   "extra": "lessons/g3-polygons/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Summer Block 4 · Step 6",
+   "ccss": "3.G.A.1"
   },
   {
    "id": "G3_Properties_of_multiplication",
@@ -2901,6 +3001,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Perimeter_of_polygons",
+   "grade": "G4",
+   "title": "Perimeter of polygons",
+   "path": "lessons/g4-perimeter-of-polygons/",
+   "sheet": "lessons/g4-perimeter-of-polygons/sheet.pdf",
+   "extra": "lessons/g4-perimeter-of-polygons/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 3",
+   "ccss": "3.MD.D.8"
+  },
+  {
    "id": "G4_Perimeter_of_rectilinear_shapes",
    "grade": "G4",
    "title": "Perimeter of rectilinear shapes",
@@ -3492,13 +3603,24 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Proportion_problems",
+   "grade": "G5",
+   "title": "Proportion problems",
+   "path": "lessons/g5-proportion-problems/",
+   "sheet": "lessons/g5-proportion-problems/sheet.pdf",
+   "extra": "lessons/g5-proportion-problems/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 9",
+   "ccss": "6.RP.A.3"
+  },
+  {
    "id": "G5_Ratio_problems",
    "grade": "G5",
    "title": "Ratio problems",
    "path": "lessons/g5-ratio-problems/",
    "sheet": "lessons/g5-ratio-problems/sheet.pdf",
    "extra": "lessons/g5-ratio-problems/extra.pdf",
-   "slides": 21,
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 1 · Step 8",
    "ccss": "6.RP.A.3"
   },
@@ -3524,6 +3646,28 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Scale_drawing",
+   "grade": "G5",
+   "title": "Scale drawing",
+   "path": "lessons/g5-scale-drawing/",
+   "sheet": "lessons/g5-scale-drawing/sheet.pdf",
+   "extra": "lessons/g5-scale-drawing/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 5",
+   "ccss": "6.RP.A.3"
+  },
+  {
+   "id": "G5_Similar_shapes",
+   "grade": "G5",
+   "title": "Similar shapes",
+   "path": "lessons/g5-similar-shapes/",
+   "sheet": "lessons/g5-similar-shapes/sheet.pdf",
+   "extra": "lessons/g5-similar-shapes/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 7",
+   "ccss": "6.RP.A.3"
+  },
+  {
    "id": "G5_Solve_multi_step_problems",
    "grade": "G5",
    "title": "Solve multi-step problems",
@@ -3535,6 +3679,17 @@
    "ccss": "4.OA.A.3"
   },
   {
+   "id": "G5_Substitution",
+   "grade": "G5",
+   "title": "Substitution",
+   "path": "lessons/g5-substitution/",
+   "sheet": "lessons/g5-substitution/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 4",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C"
+  },
+  {
    "id": "G5_The_first_quadrant",
    "grade": "G5",
    "title": "The first quadrant",
@@ -3544,6 +3699,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G5_The_mean",
+   "grade": "G5",
+   "title": "The mean",
+   "path": "lessons/g5-the-mean/",
+   "sheet": "lessons/g5-the-mean/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 6",
+   "ccss": "5.MD.B.2"
   },
   {
    "id": "G5_Vertically_opposite_angles",
@@ -3993,7 +4159,7 @@
    "path": "lessons/k-recognise-and-name-3d-shapes/",
    "sheet": "lessons/k-recognise-and-name-3d-shapes/sheet.pdf",
    "extra": "lessons/k-recognise-and-name-3d-shapes/extra.pdf",
-   "slides": 20,
+   "slides": 19,
    "wrm": "WRM Year 1 · Autumn Block 3 · Step 1",
    "ccss": "K.G.A.2, K.G.A.3"
   },

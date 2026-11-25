@@ -60,6 +60,7 @@ def fig(segs, marks, S=1.0, fs=34, pad=26, dots=(), names=(), r=40):
             hw = len(str(lab)) * fs * 0.3
             need = (fs * 0.7 + hw * 0.6) / max(math.sin(d / 2), 0.16)
             lr = max(rr + fs * 0.6 + hw * 0.9, need)
+            if len(m) > 6 and m[6]: lr = min(lr, m[6])
             lx, ly = vx + lr * math.cos(mid), vy - lr * math.sin(mid)
             labs.append((lx, ly, str(lab)))
             xs += [lx - hw - 4, lx + hw + 4]; ys += [ly - fs * 0.6, ly + fs * 0.6]
@@ -89,7 +90,7 @@ def ray(deg, R):
     return (R * math.cos(a), R * math.sin(a))
 
 
-def on_line(dirs, labels, R=190, right=(), fs=42, r=40, rot=0):
+def on_line(dirs, labels, R=190, right=(), fs=48, r=40, rot=0):
     """a straight line (0° to 180°) with rays from the middle at the angles in dirs (between 0 and 180).
     labels: one per angle, left to right as counted from 0° (len = len(dirs) + 1). right: indexes of right angles."""
     O = (0, 0)
@@ -102,7 +103,7 @@ def on_line(dirs, labels, R=190, right=(), fs=42, r=40, rot=0):
     return fig(segs, marks, fs=fs, dots=[O])
 
 
-def at_point(dirs, labels, R=170, right=(), fs=42, r=40):
+def at_point(dirs, labels, R=170, right=(), fs=48, r=40):
     """rays from one point (angles around a point). dirs: ray directions (degrees, any order); labels: the angle
     from dirs[i] to dirs[i+1] (counterclockwise, after sorting), the last one wraps to the first."""
     O = (0, 0)
@@ -121,7 +122,7 @@ def at_point(dirs, labels, R=170, right=(), fs=42, r=40):
     return fig(segs, marks, fs=fs, dots=[O])
 
 
-def cross(t, labels, R=150, rot=0, fs=42, r=40):
+def cross(t, labels, R=150, rot=0, fs=48, r=40):
     """two straight lines that cross at angle t (degrees). labels: the 4 angles counterclockwise from the right arm:
     [t, 180 - t, t, 180 - t] in size."""
     ds = [rot, rot + t, rot + 180, rot + 180 + t]
@@ -132,7 +133,7 @@ def cross(t, labels, R=150, rot=0, fs=42, r=40):
     return fig(segs, [m for m in marks if m[3] is not None], fs=fs, dots=[O])
 
 
-def tri(A, B, labels, base=560, fs=42, r=38, right=None, names=None, ext=None, ext_lab=None, topx=None):
+def tri(A, B, labels, base=560, fs=56, r=52, right=None, names=None, ext=None, ext_lab=None, topx=None):
     """a triangle drawn to its true angles: A at the bottom-left, B at the bottom-right, C = 180 - A - B at the top.
     labels: [at A, at B, at C] (None = no label). right: index of the right angle (a square).
     names: 3 vertex letters. ext: extend the base past B to the right (an angle on a straight line), ext_lab its label."""
@@ -149,9 +150,12 @@ def tri(A, B, labels, base=560, fs=42, r=38, right=None, names=None, ext=None, e
         x = base * tb / (ta + tb); y = x * ta
     pC = (x, y)
     segs = [(pA, pB), (pB, pC), (pC, pA)]
-    marks = [(pA, pB, pC, labels[0], "right" if right == 0 else "arc", r),
-             (pB, pC, pA, labels[1], "right" if right == 1 else "arc", r),
-             (pC, pA, pB, labels[2], "right" if right == 2 else "arc", r)]
+    la, lb, lc = math.dist(pB, pC), math.dist(pA, pC), math.dist(pA, pB)
+    I = ((la * pA[0] + lb * pB[0] + lc * pC[0]) / (la + lb + lc), (la * pA[1] + lb * pB[1] + lc * pC[1]) / (la + lb + lc))
+    cap = lambda V: 0.85 * math.dist(V, I)          # labels stay inside, between the corner and the middle of the triangle
+    marks = [(pA, pB, pC, labels[0], "right" if right == 0 else "arc", r, cap(pA)),
+             (pB, pC, pA, labels[1], "right" if right == 1 else "arc", r, cap(pB)),
+             (pC, pA, pB, labels[2], "right" if right == 2 else "arc", r, cap(pC))]
     marks = [m for m in marks if m[3] is not None or m[4] == "right"]
     if ext:
         pE = (base + ext, 0)
@@ -173,7 +177,7 @@ def tri(A, B, labels, base=560, fs=42, r=38, right=None, names=None, ext=None, e
     return fig(segs, marks, fs=fs, names=nm)
 
 
-def bend(fs=42):
+def bend(fs=48):
     """a non-example: a straight line crossed by a bent line (not two straight lines)."""
     O = (0, 0)
     segs = [((-180, 0), (180, 0)), (O, ray(60, 170)), (O, ray(220, 170))]
@@ -288,7 +292,7 @@ def red(s, *words):
     return s
 
 
-def parts_at(dirs, labels, R=200, right=(), whole=None, whole_right=False, fs=42, r=46):
+def parts_at(dirs, labels, R=200, right=(), whole=None, whole_right=False, fs=48, r=46):
     """rays from one point at the directions in dirs (degrees, sorted); an angle mark between each pair of next rays
     (no wrap). whole: a label for the whole angle (a big outer arc). whole_right: the whole is a right angle (a square)."""
     O = (0, 0)
