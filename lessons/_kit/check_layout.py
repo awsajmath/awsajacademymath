@@ -573,7 +573,7 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             sec = q.split('-')[0]
             if not sec or sec in ('warm', 'pre', 'learn'): continue
             num = next((''.join(d.itertext()).strip() for d in el.iter() if 'num' in _cls(d)), '')
-            seq.setdefault(sec, []).append((pi, S.label(anc, el), num))
+            seq.setdefault('extra' if extra else sec, []).append((pi, S.label(anc, el), num))   # Extra Practice: one run 1, 2, 3 ...
     for sec, lst in seq.items():
         for k, (pi, lab, num) in enumerate(lst):
             if num != str(k + 1):

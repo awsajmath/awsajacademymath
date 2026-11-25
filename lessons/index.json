@@ -3747,8 +3747,9 @@
    "title": "Evaluate expressions with parentheses, brackets and braces",
    "path": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
    "sheet": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #25",
+   "extra": null,
+   "slides": 15,
+   "wrm": "Custom CCSS lesson · #54",
    "ccss": "5.OA.A.1"
   },
   {
