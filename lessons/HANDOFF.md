@@ -234,3 +234,7 @@ Do these together with round 7 (R7.md) and QA wave 3 (QA3.md); those sessions st
 11. **Unit tests (design first, with Tim)**: custom pre- and post-tests in our style for every unit and grade; plus a
     vertical diagnostic per domain that runs across grades (PK-5) to find where a student's skills stop; needs a map
     of how units flow between grades (unit progression map). Design doc first, then build.
+12. **Print checklist** (player Print button and site READY popup): a small checklist of parts, then "Open in new tab"
+    to print or save as PDF. Parts: Warm-up / prerequisites, Lesson (student sheet), Extra Practice, Teacher wording
+    (lesson / Extra Practice; Cards or Table). Presets: "Lesson only" (no warm-up, no Extra Practice), "Everything",
+    or tick any mix. One combined document opens in a new tab.
