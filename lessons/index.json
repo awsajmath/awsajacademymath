@@ -37,7 +37,8 @@
    "title": "Add across a 10",
    "path": "lessons/g1-add-across-a-10/",
    "sheet": "lessons/g1-add-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-add-across-a-10/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 9",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
   },
@@ -57,7 +58,8 @@
    "title": "Add to the next 10",
    "path": "lessons/g1-add-to-the-next-10/",
    "sheet": "lessons/g1-add-to-the-next-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-add-to-the-next-10/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 8",
    "ccss": "1.NBT.C.4, 1.OA.C.6"
   },
@@ -149,8 +151,9 @@
    "title": "Count on to 120",
    "path": "lessons/g1-count-on-to-120/",
    "sheet": "lessons/g1-count-on-to-120/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #13",
+   "extra": "lessons/g1-count-on-to-120/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #6",
    "ccss": "1.NBT.A.1"
   },
   {
@@ -417,7 +420,8 @@
    "title": "Estimate answers",
    "path": "lessons/g2-estimate-answers/",
    "sheet": "lessons/g2-estimate-answers/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g2-estimate-answers/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 20",
    "ccss": "2.NBT.B.7, 3.NBT.A.1"
   },
@@ -480,7 +484,8 @@
    "title": "Multiples of 10",
    "path": "lessons/g2-multiples-of-10/",
    "sheet": "lessons/g2-multiples-of-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-multiples-of-10/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
    "ccss": "2.NBT.A.2, 3.NBT.A.3"
   },
@@ -615,7 +620,8 @@
    "title": "Subtract a 2-digit number from a 3-digit number",
    "path": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/",
    "sheet": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-subtract-a-2-digit-number-from-a-3-digit-number/extra.pdf",
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 18",
    "ccss": "2.NBT.B.7"
   },
@@ -1980,6 +1986,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 5 · Step 8",
    "ccss": "K.OA.A.3, K.OA.A.4"
+  },
+  {
+   "id": "PK_Bonds_to_10_3_parts",
+   "grade": "PK",
+   "title": "Bonds to 10 (3 parts)",
+   "path": "lessons/pk-bonds-to-10-3-parts/",
+   "sheet": "lessons/pk-bonds-to-10-3-parts/sheet.pdf",
+   "extra": "lessons/pk-bonds-to-10-3-parts/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 10",
+   "ccss": "K.OA.A.1, K.OA.A.4"
   },
   {
    "id": "PK_Build_numbers_beyond_10_10_13",

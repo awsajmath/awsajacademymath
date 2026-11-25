@@ -1,0 +1,256 @@
+"""G4 · Follow a given rule to extend a number pattern (custom CCSS lesson #35, 4.OA.C.5).
+No White Rose step teaches this. Sources: CCSS 4.OA.C.5 and its Essential Element M.EE.4.OA.5 ("Use repeating
+patterns to make predictions": predict the next number on a number line with "add 2"), and the MW4K sheets the site
+lists (Patterns 03 "Showing pattern" hops on a number line, Patterns 05 growing and shrinking number series),
+reworded and redrawn: hop number lines and pattern tracks with the rule on arcs."""
+from lessons import BOX, SBOX, choices, yes_no, _gd
+from defs._g4_problems import S
+from defs._w09_g3g4 import strack, hopline, row, col
+
+T = strack
+H = hopline
+P = lambda *s: col(*s, gap=12)
+
+L = dict(
+    id="G4_Follow_a_given_rule_to_extend_a_number_pattern", warm_h=30, check_h=46,
+    tools=["numberline", "hundred", "multchart", "counters"],
+    grade="Grade 4",
+    title="Follow a given rule to extend a number pattern",
+    ican="I can follow a rule to find the next numbers in a pattern.",
+    ccss="4.OA.C.5",
+    wrm="Custom CCSS lesson · #35",
+    warm_domains=["Place value", "Fractions", "Measure", "Time"],
+    warm=[
+        dict(low=dict(q=f'The value of the 7 in 5,742 is<p class="big">{SBOX}</p>', a="700", slide="The value of the 7 in 5,742 is ___"),
+             high=dict(q=f'The value of the 4 in 346,018 is<p class="big">{SBOX}</p>', a="40,000", slide="The value of the 4 in 346,018 is ___")),
+        dict(low=dict(q=f'<p class="big">1/2 = {SBOX}/4</p>', a="2 (2/4)", slide="1/2 = ___/4"),
+             high=dict(q=f'<p class="big">2/3 = {SBOX}/6</p>', a="4 (4/6)", slide="2/3 = ___/6")),
+        dict(low=dict(q=f'A rectangle is 6 cm by 4 cm. Perimeter =<p class="big">{SBOX} cm</p>', a="20 cm", slide="A rectangle is 6 cm by 4 cm. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle is 15 m by 9 m. Perimeter =<p class="big">{SBOX} m</p>', a="48 m", slide="A rectangle is 15 m by 9 m. Perimeter = ___ m")),
+        dict(low=dict(q=f'Write quarter past 7 in digits.<p class="big">{SBOX}</p>', a="7:15", slide="Write quarter past 7 in digits. ___"),
+             high=dict(q=f'Write quarter to 9 in digits.<p class="big">{SBOX}</p>', a="8:45", slide="Write quarter to 9 in digits. ___")),
+    ],
+    prereq=[
+        dict(q=f'Count in 5s. {T(["15", "20", None, None], cw=60, ch=54, fs=26)}', a="25, 30", slide="Count in 5s: 15, 20, ___, ___"),
+        dict(q=f'<p class="big">47 + 6 = {SBOX}</p>', a="53", slide="47 + 6 = ___"),
+        dict(q=f'<p class="big">60 − 8 = {SBOX}</p>', a="52", slide="60 − 8 = ___"),
+    ],
+    intro=dict(
+        vocab=[("pattern", "numbers that follow a rule"), ("rule", "what you do each time, like add 3"), ("term", "one number in the pattern")],
+        svg=T(["4", "7", "10", "13", "16"], rule="+ 3"),
+        rule="Start at the first number. Do the rule each time. Check: the jump is the same every time.",
+        stem="The rule is ___. The next number is ___ because ___ + ___ = ___.",
+    ),
+    ido=[
+        dict(prompt="Start at 6. Add 2 each time.", svg=P(H(6, 18, start=6, jump=2, hops=2, w=420, fs=22), T(["6", "8", "10", None, None, None], rule="+ 2", cw=58, gap=10, fs=28)),
+             a="6, 8, 10, 12, 14, 16",
+             notes="SAY: 'The rule is add 2. Start at 6.' Hop on the line: 8, 10. THINK ALOUD: '10 + 2 = 12.' Write it. Keep going: 14, 16. CHECK: 'Every jump is 2.'"),
+        dict(prompt="Start at 71. Subtract 4 each time.", svg=T(["71", "67", None, None, None], rule="− 4", cw=72), a="71, 67, 63, 59, 55",
+             notes="SAY: 'Subtract means the numbers get smaller.' 67 − 4 = 63. Then 59, 55. ASK: 'Are the numbers getting bigger or smaller?' (Smaller.)"),
+        dict(prompt="Start at 3. Multiply by 2 each time.", svg=T(["3", "6", "12", None, None], rule="× 2", cw=72), a="3, 6, 12, 24, 48",
+             notes="SAY: 'A rule can be times too. × 2 means double.' 12 × 2 = 24. 24 × 2 = 48. ASK: 'Is the jump the same size each time?' (No: × 2 makes bigger jumps. The RULE stays the same.)"),
+    ],
+    wedo=[
+        dict(prompt="Start at 18. Add 8 each time.", svg=P(H(18, 58, step=2, label_every=5, start=18, jump=8, hops=1, w=420, fs=22), T(["18", None, None, None, None, None], rule="+ 8", cw=58, gap=10, fs=28)),
+             a="18, 26, 34, 42, 50, 58",
+             notes="Partner A hops on the line; partner B writes the number. Both say: 'The rule is add 8. The next number is 26 because 18 + 8 = 26.'"),
+        dict(prompt="Start at 60. Subtract 10 each time.", svg=T(["60", "50", "40", None, None], rule="− 10", cw=72), a="30, 20",
+             notes="ASK: 'Which digit changes when we subtract 10?' (The tens.) 40, 30, 20."),
+        dict(prompt="Find the rule. Then extend the pattern.", svg=T(["27", "25", "23", "21", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: subtract 2. 19, 17",
+             notes="ASK: 'What happens from 27 to 25?' (− 2.) 'And 25 to 23?' (− 2.) 'Same every time: the rule is subtract 2.' 21 − 2 = 19, 19 − 2 = 17."),
+        dict(prompt="Tiny says, “The rule is add 5: 5, 10, 15, 21.” What is the mistake?", svg=T(["5", "10", "15", "21"], rule="+ 5", cw=72),
+             work=choices(["5 to 10", "10 to 15", "15 to 21"]) + f'<p class="frame">The 4th number should be {BOX}</p>', a="The jump from 15 to 21 is + 6. The 4th number should be 20.",
+             notes="Check each jump aloud: 5 to 10 (+ 5), 10 to 15 (+ 5), 15 to 21 (+ 6!). Circle 15 to 21. SAY: 'Check every jump is the rule. 15 + 5 = 20, so the 4th number should be 20.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Start at 5. Add 5 each time.", svg=T(["5", "10", None, None, None], rule="+ 5", cw=72), a="15, 20, 25"),
+        dict(stars=1, prompt="Start at 40. Subtract 2 each time.", svg=T(["40", "38", None, None, None], rule="− 2", cw=72), a="36, 34, 32"),
+        dict(stars=1, prompt="Start at 12. Add 2 each time.", svg=P(H(12, 20, start=12, jump=2, hops=1, w=400, fs=22), T(["12", None, None, None, None], rule="+ 2", cw=66, gap=12)),
+             a="14, 16, 18, 20"),
+        dict(stars=2, prompt="Start at 77. Subtract 7 each time.", svg=T(["77", "70", None, None, None], rule="− 7", cw=72), a="63, 56, 49"),
+        dict(stars=2, prompt="Find the rule. Then extend the pattern.", svg=T(["3", "6", "9", "12", None, None], rules=[None, None, None, "", ""], cw=66), a="Rule: add 3. 15, 18"),
+        dict(stars=2, prompt="Start at 4. Multiply by 2 each time.", svg=T(["4", "8", None, None, None], rule="× 2", cw=72), a="16, 32, 64"),
+        dict(stars=3, prompt="Find the missing numbers.", svg=T(["48", "45", None, "39", None, "33"], cw=62), a="Rule: subtract 3. 42 and 36"),
+        dict(stars=3, prompt="A pattern starts at 7. The rule is add 4. Will 30 be in the pattern?", svg=T(["7", "11", None, None, None, None], rule="+ 4", cw=62),
+             work=yes_no() + f'<p class="frame">because {BOX}</p>', a="No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31)."),
+    ],
+    exit=[
+        dict(wide=True, work="", prompt="Start at 9. Add 6 each time.", svg=T(["9", None, None, None, None], rule="+ 6"), a="15, 21, 27, 33"),
+        dict(wide=True, work=f'<p class="frame">The rule is {BOX}</p>', prompt="Find the rule. Write the next number.", svg=T(["50", "46", "42", "38", None], cw=72), a="Subtract 4. 34"),
+    ],
+)
+
+# ---------- Custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A number pattern follows a rule; start at the first term and apply the same rule every time to find the next terms: “The rule is ___. The next number is ___ because ___.”</p>
+<div class="dnm"><b>Do not miss:</b> the SAME rule every time. Check every jump, not just the first one.</div>
+<h4>Key model</h4><p>Hops on a number line, then a pattern track with the rule on every arc.</p>
+<h4>Avoid</h4><p>Two-step rules and finding features (next lesson). Big numbers before the routine is secure.</p>
+<h4>SPED access (M.EE.4.OA.5)</h4><p>Predict the next number on a number line with “add 2”; copy and continue a pattern before predicting.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, fractions, measure, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Skip count in 5s.</li><li>Add a 1-digit number across 10.</li><li>Subtract a 1-digit number across 10.</li></ul>
+<div class="dnm"><b>Gate:</b> if adding or subtracting across 10 is not secure, use a number line for every step today.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = numbers that follow a rule</li><li><b>rule</b> = what you do each time</li><li><b>term</b> = one number in the pattern</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the rule? Where do we start?”</li><li>“Do the rule. What is the next term?”</li><li>“Is the jump the same every time?”</li></ul>
+<h4>Routine</h4><p>Read the start, read the rule, do the rule, write the term, check the jump.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Add 2 from 6 with hops, then a track.</li><li>Subtract 4 from 71: numbers get smaller.</li><li>Multiply by 2 from 3: the rule can be ×.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds the rule to the start every time (6 + 2, 6 + 2):</b> “Do the rule to the LAST number.”</li><li><b>Counts on in ones:</b> “The rule says jumps of 2.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A hops or says the calculation; partner B writes the term; both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Tiny (15 to 21):</b> “Check every jump.”</li><li><b>Rule not stated:</b> find the jump between two terms, then check another pair.</li></ul>
+<h4>If stuck</h4><p>A number line under the track. A hundred square for + 10 / − 10.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines and a hundred square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: add and subtract rules on a track. Leave × 2 and the ★★★ problems until the routine is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>9, 15, 21, 27, 33. Shows: applies a given rule.</li><li>Subtract 4, then 34. Shows: finds a rule and extends.</li></ul>
+<h4>Show call</h4><p>“Start at 3, add 5. Will 40 be in the pattern?” (No: 38, 43.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“The rule is ___. The next number is ___ because ___ + ___ = ___.”</p><h4>Support</h4><p>Number lines, a hundred square and a multiplication chart.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have a place value chart and a clock ready.")
+L["learn_guide"] = _gd(point="Same rule, every time, from the last term.",
+                       ell="Pre-teach 3 words: pattern, rule, term. Point to the arc: “the rule”; to a box: “a term”.",
+                       student="“The rule is ___. The next number is ___ because ___.” Rehearse: choral, partner, alone.",
+                       tier2="Hop on a number line before writing on the track (M.EE.4.OA.5: predict with add 2).")
+for p, g in zip(L["prereq"], [
+    _gd(point="Skip count in 5s.", say="“15, 20…”",
+        ell="Choral count in 5s with claps.", tier2="Use a hundred square: every 5th square.",
+        watch="Writing 21, 22. Response: “Count in 5s, not 1s.”",
+        stuck="Gate: if skip counting is not secure, count in 2s and 5s on a hundred square first."),
+    _gd(point="Add across 10.", say="“47 + 3 = 50, then 3 more.”",
+        ell="Frame: “47 plus 6 is ___.”", tier2="Hop on a number line.",
+        watch="Writing 413. Response: “Add the ones: 7 + 6 = 13. 1 ten more.”"),
+    _gd(point="Subtract across 10.", say="“60 − 8: back to 52.”",
+        ell="Frame: “60 minus 8 is ___.”", tier2="Count back on a number line.",
+        watch="Writing 48. Response: “Count back 8 from 60.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Apply an add rule from the start.", say="“The rule is add 2. Start at 6.”",
+        student="“The next number is 12 because 10 + 2 = 12.”",
+        ell="Point to the arc and say “add 2” each time.", tier2="Hop with a finger on the line.",
+        steps="1. Start at 6. 2. Add 2: 8, 10. 3. 10 + 2 = 12. 4. Keep going. 5. Check each jump.",
+        watch="Writing 8, 8, 8 (adding to 6 each time). Response: “Add to the LAST number.”"),
+    _gd(point="A subtract rule makes the numbers smaller.", say="“Subtract 4 each time.”",
+        student="“The next number is 63 because 67 − 4 = 63.”",
+        ell="Gesture down for smaller.", tier2="Count back 4 on a number line.",
+        steps="1. Start at 71. 2. Subtract 4: 67. 3. 67 − 4 = 63. 4. Keep going.",
+        watch="Adding 4. Response: “Read the sign on the arc: minus.”"),
+    _gd(point="A rule can be ×.", say="“× 2 means double.”",
+        student="“The next number is 24 because 12 × 2 = 24.”",
+        ell="Pre-teach “double” = × 2.", tier2="Use a multiplication chart for × 2.",
+        steps="1. Start at 3. 2. Double: 6, 12. 3. 12 × 2 = 24. 4. 24 × 2 = 48.",
+        watch="Adding 6 (the first jump). Response: “The rule is × 2, not + 6.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Add 8 with hops.", say="“Hop 8, then write.”", student="“The next number is 26 because 18 + 8 = 26.”",
+        ell="Partner A hops, partner B writes.", tier2="Count the hop on the line in 2s.",
+        watch="Counting the start as 1. Response: “Count the jumps, not the start.”"),
+    _gd(point="Subtract 10: only the tens change.", say="“Which digit changes?”", student="“60, 50, 40, 30, 20.”",
+        ell="Frame: “The tens digit goes down by 1.”", tier2="Use a hundred square: up one row.",
+        watch="Writing 39. Response: “Subtract 10, not 1.”"),
+    _gd(point="Find the rule from two terms, then check.", say="“What happens each time?”", student="“The rule is subtract 2.”",
+        ell="Frame: “From ___ to ___ is ___.”", tier2="Write the jump in each top box first.",
+        watch="Writing + 2. Response: “Are the numbers getting bigger or smaller?”"),
+    _gd(point="Check every jump (Tiny).", say="“Check each jump against the rule.”", student="“The jump from 15 to 21 is + 6. The 4th number should be 20.”",
+        ell="Frame: “The 4th number should be ___.”", tier2="Write each jump above the arc.",
+        watch="Missing the error. Response: “Check 15 to 21. Is it + 5?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Add 5 rule.",
+        steps="1. Start at 10. 2. Add 5. 3. Write it. 4. Add 5 again.",
+        tell="“Add to the last number, not the first.”", ell="Frame: “The next number is ___ because ___.”",
+        tier2="Hundred square: every 5th square.", watch="Writing 15, 15, 15. Response: “Add to the last number.”"),
+    _gd(point="Subtract 2 rule.",
+        steps="1. Start at 38. 2. Subtract 2. 3. Write it. 4. Repeat.",
+        tell="“The numbers get smaller.”", ell="Frame: “38 minus 2 is ___.”",
+        tier2="Count back on a number line.", watch="Writing 40, 42. Response: “Read the sign: minus.”"),
+    _gd(point="Hop, then write.",
+        steps="1. Hop + 2 on the line. 2. Write where you land. 3. Repeat to 20.",
+        tell="“Each hop is 2 jumps of 1 on this line.”", ell="Frame: “12 plus 2 is ___.”",
+        tier2="Finger on each hop.", watch="Hopping 1. Response: “The rule is 2.”"),
+    _gd(point="★★ Subtract 7 rule.",
+        steps="1. 70 − 7 = 63. 2. 63 − 7 = 56. 3. 56 − 7 = 49.",
+        tell="“Use your 7 times table backwards.”", ell="Frame: “70 minus 7 is ___.”",
+        tier2="Multiplication chart: the 7s column.", watch="Writing 64. Response: “70 − 7: back 7, not 6.”"),
+    _gd(point="★★ Find the rule, then extend.",
+        steps="1. Find each jump: + 3. 2. Check every jump. 3. 12 + 3 = 15. 4. 15 + 3 = 18.",
+        tell="“Write the jump in the top boxes first.”", ell="Frame: “The rule is ___.”",
+        tier2="Count on in 3s with fingers.", watch="Writing + 4 from 12. Response: “Use the same rule.”"),
+    _gd(point="★★ A × 2 rule.",
+        steps="1. 8 × 2 = 16. 2. 16 × 2 = 32. 3. 32 × 2 = 64.",
+        tell="“× 2 is double. The jumps get bigger.”", ell="Frame: “Double 8 is ___.”",
+        tier2="Double with counters or tens and ones.", watch="Adding 4 each time. Response: “The rule is × 2.”"),
+    _gd(point="★★★ Find the rule from a gap.", student="“The rule is subtract 3, so 42 and 36.”",
+        steps="1. 48 to 45: − 3. 2. Check 39 to 33: − 6 over two jumps. 3. Fill 42 and 36.",
+        tell="“Find the rule from the two numbers next to each other.”", ell="Frame: “The rule is ___.”",
+        tier2="Number line from 30 to 50.", watch="Writing 44. Response: “The rule is − 3, not − 1.”",
+        reveals="Finds a rule with gaps."),
+    _gd(point="★★★ Predict: is a number in the pattern?", student="“No. It goes 27, 31, so it skips 30.”",
+        steps="1. Extend: 15, 19, 23, 27, 31. 2. Is 30 there? 3. Explain.",
+        tell="“Keep going past 30, then look.”", ell="Frame: “No, because it jumps from ___ to ___.”",
+        tier2="Hop on a number line to 31.", watch="Saying yes because 30 is close. Response: “Is 30 one of the terms?”",
+        reveals="Uses the rule to predict."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Apply a given rule.", ell="Read the prompt aloud. Frame: “The next number is ___.”",
+        tier2="Allow a number line.", watch="Writing 15, 15… Response: “Add to the last number.”",
+        reveals="Applies + 6 four times: 15, 21, 27, 33."),
+    _gd(point="Find the rule and extend.", ell="Frame: “The rule is ___.”",
+        tier2="Allow a hundred square.", watch="Writing add 4. Response: “Bigger or smaller?”",
+        reveals="Finds subtract 4 and writes 34."),
+]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from lessons import lines as _lines
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, tf_rows, fillpics
+
+JL = lambda start, step, n, lo=None, hi=None: {"k": "numberline", "from": lo if lo is not None else min(start, start + step * n),
+                                               "to": hi if hi is not None else max(start, start + step * n),
+                                               "jumps": [[start + step * i, start + step * (i + 1), f"{'+' if step > 0 else '−'} {abs(step)}"] for i in range(n)]}
+RT = lambda rule, ins: {"k": "ruletable", "rule": rule, "inputs": list(ins)}
+swap(L, "youdo", 1, dict(stars=1, prompt="Start at 40. Subtract 2 each time. Which is the 4th number? Circle it.",
+                          svg=T(["40", "38", None, None], rule="− 2", cw=72), work=mc(["34", "32", "36", "30"]), a="a) 34 (40, 38, 36, 34)"),
+     intro="In this problem we find the 4th number and circle it.", point="★ Subtract 2 each time: 40, 38, 36, 34. The 4th number is 34.",
+     steps="1. Write 36 in box 3. 2. Write 34 in box 4. 3. Circle the 4th number: 34.",
+     tell="“Count the boxes: the 4th box is the 4th number.”", ell="Teach “4th”: point and count “1st, 2nd, 3rd, 4th”.",
+     tier2="Number line: start at 40, hop back 2 three times.", watch="Circling 32 (one hop too many). Response: “40 is the 1st number. Count again.”",
+     tools=[JL(40, -2, 3, 30, 42)])
+swap(L, "youdo", 5, dict(stars=2, prompt="Does each pattern follow its rule? Circle True or False.",
+                          work=tf_rows("Start at 5. Add 5: 5, 10, 15, 20", "Start at 30. Subtract 3: 30, 27, 23, 21", "Start at 2. Multiply by 2: 2, 4, 8, 16"),
+                          a="True. False (30, 27, 24, 21). True.", wide=True),
+     intro="In this problem we check if each pattern follows its rule.", point="★★ Check every jump: one wrong jump makes it False (27 to 23 is − 4, not − 3).",
+     steps="1. Read the rule. 2. Do the rule to each number. 3. Every jump right: True. One jump wrong: False.",
+     tell="“Check every jump, not only the first one.”", ell="Teach True = right, False = not right.",
+     tier2="Number line for each pattern; draw each hop.", watch="Calling the 2nd pattern True after the first jump. Response: “Check 27 to 23. Is that − 3?”",
+     tools=[JL(30, -3, 3, 18, 32), RT("× 2", (1, 2, 3, 4))])
+L["youdo"][7]["work"] = yes_no() + _lines(1)
+L["youdo"][7]["prompt"] = "A pattern starts at 7. The rule is add 4. Will 30 be in the pattern? Explain why."
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("6 × 8 ="), "48", "6 × 8 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("52 × 100 ="), "5,200", "52 × 100 = ___", "Multiply by 100", "last week", calc=True),
+        Wm(f'Round 4,682 to the nearest 1,000.{fr("{B}")}', "5,000", "Round 4,682 to the nearest 1,000.", "Rounding", "last month"),
+        Wm(f'Write quarter to 9 in digits.{fr("{B}")}', "8:45", "Write quarter to 9 in digits.", "Time", "last term"),
+    ],
+    student_intro="In this lesson we will follow a rule. We start at the first number and do the rule each time.",
+    warm_tier2="Multiplication chart for box 1; place value chart for box 2; number line for box 3; a clock for box 4.",
+    intros=dict(
+        prereq=["In this problem we count in 5s.", "In this problem we add 6 to 47.", "In this problem we subtract 8 from 60."],
+        ido=["In this problem we add 2 each time from 6.", "In this problem we subtract 4 each time from 71.", "In this problem we multiply by 2 each time from 3."],
+        wedo=["In this problem we add 8 each time from 18.", "In this problem we subtract 10 each time from 60.",
+              "In this problem we find the rule, then extend.", "In this problem we find Tiny's mistake."],
+        youdo=["In this problem we add 5 each time.", "", "In this problem we add 2 each time from 12.", "In this problem we subtract 7 each time from 77.",
+               "In this problem we find the rule, then extend.", "", "In this problem we find the missing numbers.", "In this problem we decide if 30 is in the pattern."],
+        exit=["In this problem we add 6 each time from 9.", "In this problem we find the rule and the next number."]),
+    tools=dict(
+        prereq=[[JL(15, 5, 2, 10, 35)], [JL(47, 3, 2, 45, 55)], [JL(60, -8, 1, 50, 62)]],
+        ido=[[JL(6, 2, 5, 4, 18)], [JL(71, -4, 4, 50, 72)], [RT("× 2", (1, 2, 3, 4, 5)), {"k": "multchart", "col": 2}]],
+        wedo=[[JL(18, 8, 5, 15, 60)], [JL(60, -10, 4, 10, 60), {"k": "hundred", "shade": [60, 50, 40, 30, 20]}], [JL(27, -2, 5, 15, 28)], [JL(5, 5, 3, 0, 25)]],
+        youdo=[[JL(5, 5, 4, 0, 30), {"k": "hundred", "multiples": 5, "window": [1, 30]}], None, [JL(12, 2, 4, 10, 22)], [JL(77, -7, 4, 45, 80), {"k": "multchart", "col": 7}],
+               [JL(3, 3, 5, 0, 20), {"k": "hundred", "multiples": 3, "window": [1, 20]}], None, [JL(48, -3, 5, 30, 50)],
+               [JL(7, 4, 6, 5, 32), {"k": "hundred", "shade": [7, 11, 15, 19, 23, 27, 31], "window": [1, 40]}]],
+        exit=[[JL(9, 6, 4, 5, 35)], [JL(50, -4, 4, 30, 52)]]))
+fillpics(L)

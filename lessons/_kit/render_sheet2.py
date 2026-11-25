@@ -625,8 +625,10 @@ def side_lines(cell):
     rest = [x for i, (k, x) in enumerate(parts) if i not in lines and i != vis[0]]
     if any(re.match(r'<(?:div|p)\b', x) and not re.match(r'<div class="(?:qh|gapfill)', x) for x in rest): return None
     work = ''.join(parts[i][1] for i in lines)
+    if any(len(BOXRE_ALL.findall(parts[i][1])) > 1 or 'class="pick"' in parts[i][1] or 'class="ch"' in parts[i][1] for i in lines):
+        return None                                            # only simple one-box lines go beside (no choice buttons)
     F0 = ANS_H.get(GRADE, 15) / 1.35
-    side, ok = _answers(work, GRADE, 68)
+    side, ok = _answers(work, GRADE, 58)                       # (a margin: the column is about 70 mm)
     fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
     if not ok or (fs and min(fs) < .7 * F0): return None
     head = ''.join(x for x in rest if not x.startswith('<div class="gapfill"'))
@@ -717,10 +719,13 @@ def with_workspace(cell, avail=66):
 
 def _cell(p, n, cls='', stars=None):
     wa = str(p.get('a') or '')
-    if isinstance(p.get('work'), str) and re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa) and len(BOXRE_ALL.findall(p['work'])) >= 1:
+    expr = bool(re.search(r'(?<![A-Za-z])\d*[a-z](?![A-Za-z])', wa) and not re.search(r'[A-Za-z]{2,}', wa)
+                and re.search(r'[+\u2212×÷=-]|\d[a-z]\b', wa))          # an algebraic expression such as "2x + 3"
+    if isinstance(p.get('work'), str) and (expr or (re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa))) and len(BOXRE_ALL.findall(p['work'])) == 1:
         words = [w for w in re.split(r'[,;/·]|\band\b|\bor\b', wa) if w.strip()]
-        n = max(len(w.strip()) for w in words) if words else len(wa)
-        p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(n, 14)}"></span>', p['work']))
+        alen = max(len(w.strip()) for w in words) if words else len(wa)       # (not `n`: that is the problem number)
+        if expr: alen = len(wa.strip())
+        p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(alen, 14)}"></span>', p['work']))
     ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
     if p.get('work') is True: p = dict(p, work='', multistep=True)
     if ms:
@@ -1076,8 +1081,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             nb = len(_BOXT.findall(u))
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
             aw0 = max([int(x) for x in re.findall(r'data-aw="(\d+)"', u)] or [0])
-            if aw0: bwf = max(bwf, aw0 * .52 + .6)                   # a word answer: as wide as the word
-            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6) if b.group(2) else bw:.2f}em"></span>', u.strip())
+            if aw0: bwf = max(bwf, aw0 * .52 + .6, 2.5 * H_ / F)     # a word or expression answer: wide, at least 2.5 x the box height
+            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}{" wbx" if b.group(2) else ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6) if b.group(2) else bw:.2f}em"></span>', u.strip())
             aw = max([int(x) for x in re.findall(r'data-aw="(\d+)"', ''.join(re.findall(r'<span class="box[^>]*>', u)))] or [0])
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
@@ -1104,8 +1109,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                         u = f'<span class="nw">{left}</span> <span class="nw">{right}</span>'
                         w = max(_em(_text(_BOXT.sub(' ', left))), _em(_text(_BOXT.sub(' ', right))) + bwf * len(_BOXT.findall(right)))
                     out.append(f'<span class="u wd ns">{u}</span>'); widest = max(widest, w); total += w + .8
-                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw))
-                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw))
+                    if '<span class="nw">' + left in u: parts.append((_em(_text(_BOXT.sub(' ', left))), len(_BOXT.findall(left)), bw, 0))
+                    parts.append((_em(_text(_BOXT.sub(' ', right))), len(_BOXT.findall(right)), bw, 2.5 * H_ if 'wbx' in right else 0))
                     continue
                 if long_:                                            # a number sentence that must wrap: keep "= 12" together
                     u = re.sub(r'([=+\u2212×÷<>])\s+(\d)', '\\1&nbsp;\\2', u)
@@ -1113,10 +1118,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 u = re.sub(r'((?:[^\s<>"]|<(?:b|i)>|</(?:b|i)>)*\s*<span class="box[^>]*></span>[.,?!¢]?)', r'<span class="nw">\1</span>', u)
                 w = max([_em(t) for t in txt.split()] + [_em(_text(_BOXT.sub(' ', g))) + bwf + .3 for g in re.findall(r'<span class="nw">(.*?</span>[.,?!¢]?)</span>', u)])
                 out.append(f'<span class="u wd{"" if nb else " lead"}{" ns" if long_ and len(re.findall(r"[A-Za-z]{2,}", txt)) < 3 else ""}">{u}</span>')
-                if not nb: parts.append((w, 0, 0))
+                if not nb: parts.append((w, 0, 0, 0))
+                elif 'wbx' in u: parts.append((max(_em(t) for t in txt.split()) if txt.split() else 0, 1, bw, 2.5 * H_))   # a word box keeps its 2.5 x width
             else:
                 w = _em(txt) + nb * (bwf + .3)
-                parts.append((_em(txt), nb, bw))
+                parts.append((_em(txt), nb, bw, 2.5 * H_ if 'wbx' in u else 0))
                 out.append(f'<span class="u">{u}</span>')
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
@@ -1129,7 +1135,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w) + .3 * g) for t, n, b in parts] + [widest * 1.08 * f if wordy else 0])
+            return max([1.12 * t * g + 1.04 * n * (max(b * g, floor_w, fl) + .3 * g) for t, n, b, fl in parts] + [widest * 1.08 * f if wordy else 0])
         av = avail * .94                                               # room for rounding in the estimate
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
@@ -1147,6 +1153,8 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             # Tim (Q4 change): landscape, like a picture frame: width = max(fitted answer width, 1.5 x height)
             return f'style="width:max({w:.2f}em, calc(1.5 * {hh}));height:{hh}"'
         html = re.sub(r'style="width:([0-9.]+)em(?:;height:([0-9.]+)em)?"', box, html)
+        # word and expression answers: at least 2.5 x the box height wide, for handwriting
+        html = re.sub(r'(<span class="box[^"]*\bwbx\b[^"]*" style="width:)max\(', lambda m: m.group(1) + f'max({2.5 * H_:.1f}mm, ', html)
         if digits and wordyf and f < FD:                                # a number unit beside a lead sentence keeps its full size
             em = FD / f
             dg = lambda h: re.sub(r'(<[^>]+>)|(?<![A-Za-z])(\d[\d,.]*(?![\dA-Za-z])|[+\u2212×÷=<>](?=\s|&nbsp;|<|$))', lambda m: m.group(1) or f'<span class="dg" style="font-size:{FD:.2f}mm">{m.group(2)}</span>', h)
