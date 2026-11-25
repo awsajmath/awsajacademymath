@@ -20,7 +20,7 @@ def B(v, maxv=10, n=10, labels=None, **k):
     """a bucket with a liter scale: n equal lines from 0 to maxv liters, numbers on `labels` (mark indexes; "all").
     Each bucket is 1 px wider than the last so the sheet does not size every bucket on a page as one picture."""
     _K[0] += 1
-    return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, w=150 + _K[0] % 9, **k)
+    return jug(v, maxv=maxv, n=n, labels=labels, unit="L", fs=34, w=140 + _K[0], **k)
 
 
 LINE = lambda: frs("1 line = {B} L", "Volume = {B} L")

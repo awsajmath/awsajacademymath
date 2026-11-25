@@ -34,7 +34,7 @@ L = dict(
     prereq=[
         dict(q=wq("In 0.34, what is the 3 worth? Circle it.") + mc(["3 ones", "3 tenths", "3 hundredths"]), a="b) 3 tenths",
              slide="In 0.34, what is the 3 worth?"),
-        dict(q=wq("Complete.") + fr("1 tenth = {B} hundredths"), a="10", slide="How many hundredths make 1 tenth?"),
+        dict(q=wq("How many hundredths make 1 tenth?") + big("{B}"), a="10", slide="How many hundredths make 1 tenth?"),
         calc("34 + 15 =", "49", "Add", "check"),
     ],
     intro=dict(

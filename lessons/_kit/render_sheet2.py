@@ -625,8 +625,9 @@ def side_lines(cell):
     rest = [x for i, (k, x) in enumerate(parts) if i not in lines and i != vis[0]]
     if any(re.match(r'<(?:div|p)\b', x) and not re.match(r'<div class="(?:qh|gapfill)', x) for x in rest): return None
     work = ''.join(parts[i][1] for i in lines)
+    if any(len(BOXRE_ALL.findall(parts[i][1])) > 1 for i in lines): return None   # only simple one-box lines go beside
     F0 = ANS_H.get(GRADE, 15) / 1.35
-    side, ok = _answers(work, GRADE, 68)
+    side, ok = _answers(work, GRADE, 58)                       # (a margin: the column is about 70 mm)
     fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
     if not ok or (fs and min(fs) < .7 * F0): return None
     head = ''.join(x for x in rest if not x.startswith('<div class="gapfill"'))
@@ -720,9 +721,9 @@ def _cell(p, n, cls='', stars=None):
     expr = bool(re.search(r'[A-Za-z]', wa) and re.search(r'[+\u2212×÷=-]|\d[a-z]\b', wa))       # "2x + 3"
     if isinstance(p.get('work'), str) and (expr or (re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa))) and len(BOXRE_ALL.findall(p['work'])) == 1:
         words = [w for w in re.split(r'[,;/·]|\band\b|\bor\b', wa) if w.strip()]
-        n = max(len(w.strip()) for w in words) if words else len(wa)
-        if expr: n = len(wa.strip())
-        p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(n, 14)}"></span>', p['work']))
+        alen = max(len(w.strip()) for w in words) if words else len(wa)       # (not `n`: that is the problem number)
+        if expr: alen = len(wa.strip())
+        p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(alen, 14)}"></span>', p['work']))
     ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
     if p.get('work') is True: p = dict(p, work='', multistep=True)
     if ms:

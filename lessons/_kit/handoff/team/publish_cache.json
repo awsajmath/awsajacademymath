@@ -2443,5 +2443,25 @@
    "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
   ],
   "checked": "2026-11-25 01:09"
+ },
+ "K_The_number_line_to_50": {
+  "hash": "356b3ce85c2be0671e50f586655cb52a04ca5572768282c9f82b2b7930f05b8c",
+  "pass": false,
+  "reasons": [
+   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
+  ],
+  "checked": "2026-11-25 01:10"
+ },
+ "G1_Add_to_the_next_10": {
+  "hash": "88ebc88b5ad3124a4b45fbfa77857c90efbca8321971e8e5c2b6213d92915d17",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:13"
+ },
+ "G1_Add_across_a_10": {
+  "hash": "6fc484ccbe34e9c7f8c1df91250efc1e5178d96f0632efc82c902097f7e95700",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:14"
  }
 }

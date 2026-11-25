@@ -18,7 +18,7 @@ _K = [0]
 def J(v, maxv=1000, n=10, labels=None, write=False):
     """a measuring jug in mL (room on the left for "1,000 mL"); write=True: students shade it."""
     _K[0] += 1
-    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=150 + _K[0] % 9)   # 1 px apart: each jug sized on its own
+    s = jugw(v, maxv=maxv, n=n, labels=labels, fs=30, h=300, w=140 + _K[0])   # 1 px apart: each jug sized on its own
     return W(s) if write else s
 
 
@@ -53,16 +53,16 @@ L = dict(
         stem="The scale has ___ equal parts, so each interval is ___ mL. The volume is ___ mL.",
     ),
     ido=[
-        dict(prompt="Read the volume.", svg=J(700, labels=[5, 10]), work=IV(), a="100 mL; 700 mL",
+        dict(wide=True, prompt="Read the volume.", svg=J(700, labels=[5, 10]), work=IV(), a="100 mL; 700 mL",
              notes="0 to 1,000 mL has 10 equal parts. 1,000 ÷ 10 = 100, so each interval is 100 mL. Count up: 100, 200 ... 700 mL."),
-        dict(prompt="Read the volume.", svg=J(750, n=4), work=IV(), a="250 mL; 750 mL",
+        dict(wide=True, prompt="Read the volume.", svg=J(750, n=4), work=IV(), a="250 mL; 750 mL",
              notes="Now there are only 4 parts. 1,000 ÷ 4 = 250 mL each. Count 250, 500, 750 mL. Not every mark is 100 mL."),
         dict(prompt="Read the volume.", svg=J(650, labels=[5, 10]), work=ML, a="650 mL",
              notes="Each interval is 100 mL. The liquid is halfway between 600 and 700. Half of 100 is 50: 650 mL."),
     ],
     wedo=[
-        dict(prompt="Read the volume.", svg=J(600, n=5, labels=[5]), work=IV(), a="200 mL; 600 mL"),
-        dict(prompt="Read the volume.", svg=J(80, maxv=200, labels=[5, 10]), work=IV(), a="20 mL; 80 mL"),
+        dict(prompt="Read the volume.", svg=J(600, n=5, labels=[5]), work=ML, a="600 mL"),
+        dict(prompt="Read the volume.", svg=J(80, maxv=200, labels=[5, 10]), work=ML, a="80 mL"),
         dict(prompt="Shade the jug to show 300 mL.", svg=J(None, labels=[5, 10], write=True), work="", a="Shade up to the 3rd mark (300 mL)."),
         dict(prompt="Tiny says: “Every mark is 100 mL, so the volume is 200 mL.” Circle True or False. Explain.", svg=J(500, n=4, labels=[4]),
              work=TF + fr("Each interval is {B} mL."), a="250 · False: each interval is 250 mL, so the volume is 500 mL"),
@@ -71,12 +71,12 @@ L = dict(
         dict(stars=1, prompt="Read the volume.", svg=J(300, labels=[5, 10]), work=ML, a="300 mL"),
         dict(stars=1, prompt="Read the volume.", svg=J(800, labels=[5, 10]), work=ML, a="800 mL"),
         dict(stars=1, prompt="Find what each interval is worth.", svg=J(None, n=5, labels=[5]), work=fr("1,000 mL ÷ 5 = {B} mL"), a="200 mL"),
-        dict(stars=2, prompt="Read the volume.", svg=J(500, n=4, labels=[4]), work=IV(), a="250 mL; 500 mL"),
-        dict(stars=2, prompt="Read the volume.", svg=J(140, maxv=200, labels=[5, 10]), work=IV(), a="20 mL; 140 mL"),
+        dict(stars=2, prompt="Read the volume.", svg=J(500, n=4, labels=[4]), work=ML, a="500 mL"),
+        dict(stars=2, prompt="Read the volume.", svg=J(140, maxv=200, labels=[5, 10]), work=ML, a="140 mL"),
         dict(stars=2, prompt="A jug shows 1,000 mL in 4 equal parts. What is each interval worth? Circle it.",
              work=mc(["100 mL", "250 mL", "400 mL", "4 mL"]), a="b) 250 mL"),
-        dict(stars=3, prompt="The liquid is halfway between 2 marks. Read the volume.", svg=J(500, n=5, labels=[5]), work=IV(),
-             a="200 mL; 500 mL (halfway between 400 and 600)"),
+        dict(stars=3, prompt="The liquid is halfway between 2 marks. Read the volume.", svg=J(500, n=5, labels=[5]), work=ML,
+             a="500 mL (halfway between 400 and 600)"),
         dict(stars=3, prompt="A jug has 1,000 mL of water. Ali pours 300 mL into a glass. Then he pours 200 mL into a cup. How much water is left?",
              work=ML, a="500 mL (1,000 take away 300 is 700; 700 take away 200 is 500)", multistep=True),
     ],

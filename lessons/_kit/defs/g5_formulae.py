@@ -57,14 +57,14 @@ L = dict(
         dict(prompt="Sam says: “The formula for spiders is s = 8l.” Test it with 1 spider. Circle True or False.",
              work=TF + frs("1 spider: {B} legs", "l = {B}s"), a="False. 1 spider has 8 legs, so l = 8s."),
         dict(prompt="A phone card costs QR 5. Then it costs QR 2 for each day (d). Write a formula for the cost (c).",
-             work=fr("c = {B}"), a="c = 2d + 5"),
+             work=fr("c = {B}"), a="2d + 5"),
     ],
     youdo=[
         dict(stars=1, prompt="l = 8s. Find l when s = 3.", work=fr("l = {B}"), a="24"),
         dict(stars=1, prompt="A = lw. A represents area, l length and w width. Find A when l = 7 cm and w = 3 cm.", work=fr("A = {B} cm²"), a="21 cm²"),
         dict(stars=1, prompt="The formula is c = 2s. Complete the table.", svg=stable(["s", "c"], [["4", None], ["10", None], ["25", None]]),
              a="8 · 20 · 50"),
-        dict(stars=2, prompt="An ant has 6 legs. a represents ants. Write a formula for the legs (l).", work=fr("l = {B}"), a="l = 6a"),
+        dict(stars=2, prompt="An ant has 6 legs. a represents ants. Write a formula for the legs (l).", work=fr("l = {B}"), a="6a"),
         dict(stars=2, prompt="c = 9h + 3. Find c when h = 2.", work=frs("9 × 2 = {B}", "c = {B}"), a="18; 21", multistep=True),
         dict(stars=2, prompt="A school trip costs c = 5p + 20. c is the cost in QR. p represents students. Find c when p = 10.",
              work=frs("5 × 10 = {B}", "c = QR {B}"), a="50; QR 70", multistep=True),
@@ -75,7 +75,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).", work=fr("c = {B}"),
-             a="c = 2k + 3"),
+             a="2k + 3"),
         dict(wide=True, prompt="c = 9h + 3. Find c when h = 5.", work=frs("9 × 5 = {B}", "c = {B}"), a="45; 48", multistep=True),
     ],
 )

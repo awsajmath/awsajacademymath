@@ -563,6 +563,22 @@ def check_sheet(L, RW, R2, doc, rep, html, extra=False):
             elif q not in keys: add('FAIL', pi, S.label(anc, el), 'link', f'data-q "{q}" has no guideProblems entry')
             elif not guide_of(q) and not q.startswith('warm'): add('WARN', pi, S.label(anc, el), 'link', f'"{q}" has no teacher note (Guide D) yet')
 
+    # ---- problem numbers: 1, 2, 3 ... in order within each section (and A, B, C on the check)
+    seq = {}
+    for pi, P in enumerate(S.pages):
+        for b, anc in P['boxes']:
+            el = b.element
+            if 'cell' not in _cls(el) or S.first(el)[1] is not b: continue
+            q = el.get('data-q') or ''
+            sec = q.split('-')[0]
+            if not sec or sec in ('warm', 'pre', 'learn'): continue
+            num = next((''.join(d.itertext()).strip() for d in el.iter() if 'num' in _cls(d)), '')
+            seq.setdefault(sec, []).append((pi, S.label(anc, el), num))
+    for sec, lst in seq.items():
+        for k, (pi, lab, num) in enumerate(lst):
+            if num != str(k + 1):
+                add('FAIL', pi, lab, 'numbers', f'problem number badge reads "{num}", expected {k + 1} in {SECTION.get(sec, sec)}'); break
+
     # ---- self-check
     sc = [S.els[k] for k in S.byel if 'selfcheck' in _cls(S.els[k])]
     if extra: pass

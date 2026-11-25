@@ -796,7 +796,7 @@
    "path": "lessons/g1-temperature/",
    "sheet": "lessons/g1-temperature/sheet.pdf",
    "extra": "lessons/g1-temperature/extra.pdf",
-   "slides": 18,
+   "slides": 17,
    "wrm": "WRM Year 2 · Spring Block 4 · Step 9",
    "ccss": ""
   },
@@ -2588,7 +2588,7 @@
    "path": "lessons/g3-tenths-on-a-number-line/",
    "sheet": "lessons/g3-tenths-on-a-number-line/sheet.pdf",
    "extra": "lessons/g3-tenths-on-a-number-line/extra.pdf",
-   "slides": 17,
+   "slides": 20,
    "wrm": "WRM Year 4 · Spring Block 4 · Step 4",
    "ccss": "3.NF.A.2, 4.NF.C.6"
   },
@@ -2672,7 +2672,7 @@
    "path": "lessons/g4-add-and-subtract-decimals-across-1/",
    "sheet": "lessons/g4-add-and-subtract-decimals-across-1/sheet.pdf",
    "extra": "lessons/g4-add-and-subtract-decimals-across-1/extra.pdf",
-   "slides": 20,
+   "slides": 21,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 3",
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
@@ -3471,6 +3471,17 @@
    "ccss": "6.NS.C.6"
   },
   {
+   "id": "G4_Understand_percentages",
+   "grade": "G4",
+   "title": "Understand percentages",
+   "path": "lessons/g4-understand-percentages/",
+   "sheet": "lessons/g4-understand-percentages/sheet.pdf",
+   "extra": "lessons/g4-understand-percentages/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 12",
+   "ccss": "4.NF.C.6, 6.RP.A.3"
+  },
+  {
    "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
    "grade": "G4",
    "title": "Use known facts to add and subtract decimals within 1",
@@ -3487,7 +3498,8 @@
    "title": "1-step function machines",
    "path": "lessons/g5-1-step-function-machines/",
    "sheet": "lessons/g5-1-step-function-machines/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-1-step-function-machines/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 1",
    "ccss": "5.OA.A.2"
   },
@@ -3497,7 +3509,8 @@
    "title": "2-step function machines",
    "path": "lessons/g5-2-step-function-machines/",
    "sheet": "lessons/g5-2-step-function-machines/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g5-2-step-function-machines/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 2",
    "ccss": "5.OA.A.2"
   },
@@ -3593,7 +3606,8 @@
    "title": "Common multiples",
    "path": "lessons/g5-common-multiples/",
    "sheet": "lessons/g5-common-multiples/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-common-multiples/extra.pdf",
+   "slides": 19,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 3",
    "ccss": "4.OA.B.4, 6.NS.B.4"
   },
@@ -3642,6 +3656,17 @@
    "ccss": "5.MD.A.1"
   },
   {
+   "id": "G5_Decimal_and_fraction_equivalents",
+   "grade": "G5",
+   "title": "Decimal and fraction equivalents",
+   "path": "lessons/g5-decimal-and-fraction-equivalents/",
+   "sheet": "lessons/g5-decimal-and-fraction-equivalents/sheet.pdf",
+   "extra": "lessons/g5-decimal-and-fraction-equivalents/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Spring Block 4 · Step 1",
+   "ccss": "5.NF.B.3, 4.NF.C.6"
+  },
+  {
    "id": "G5_Divide_whole_by_unit_fraction",
    "grade": "G5",
    "title": "Divide a whole number by a unit fraction",
@@ -3668,8 +3693,9 @@
    "title": "Divide by a decimal",
    "path": "lessons/g5-divide-by-a-decimal/",
    "sheet": "lessons/g5-divide-by-a-decimal/sheet.pdf",
-   "slides": 17,
-   "wrm": "Custom CCSS lesson · #14",
+   "extra": "lessons/g5-divide-by-a-decimal/extra.pdf",
+   "slides": 19,
+   "wrm": "Custom CCSS lesson · #53",
    "ccss": "5.NBT.B.7"
   },
   {

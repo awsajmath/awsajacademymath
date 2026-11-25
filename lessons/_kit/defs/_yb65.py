@@ -211,7 +211,7 @@ def rpair(a, b, k=34, fs=40, gap=50, names=("A", "B"), labs=None):
     return svgw(x - gap + 6, H + fs * 1.5, out)
 
 
-def hthermo(hi, step, label_every=None, lo=0, value=None, arrow=None, w=520, fs=30, liquid=True, write=False):
+def hthermo(hi, step, label_every=None, lo=0, value=None, arrow=None, w=380, fs=36, liquid=True, write=False):
     """a big HORIZONTAL thermometer in °C (fits a sheet cell better than a tall one): the bulb on the left, the tube to
     the right, marks every `step` below the tube, a number on every `label_every`. value: red liquid up to it.
     arrow: a blue arrow (from above) pointing at that temperature. write: students color it (data-write)."""
@@ -239,8 +239,8 @@ def hthermo(hi, step, label_every=None, lo=0, value=None, arrow=None, w=520, fs=
         x = X(arrow)
         b += (f'<line x1="{x:.1f}" y1="2" x2="{x:.1f}" y2="{ty - 14}" stroke="{BLU}" stroke-width="5"/>'
               f'<polygon points="{x:.1f},{ty - 2} {x - 10:.1f},{ty - 18} {x + 10:.1f},{ty - 18}" fill="{BLU}" data-cell="0"/>')
-    b += T(x1 + 70, ty + th / 2 + fs * 0.33, "°C", fs, fill="#555")
-    return svgw(x1 + 110, yb + 30 + fs * 1.3, b, write)
+    b += T(x1 + 52, ty + th / 2 + fs * 0.33, "°C", fs, fill="#555")
+    return svgw(x1 + 84, yb + 30 + fs * 1.3, b, write)
 
 
 def hthermos(specs, gap=26, fs=40):

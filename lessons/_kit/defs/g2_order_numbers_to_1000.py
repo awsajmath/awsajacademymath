@@ -20,6 +20,8 @@ def chart(*nums, pad=56):
     (the picture is widened on the left so the numbers are not cut off)."""
     import re
     s = pvc([(n // 100, n // 10 % 10, n % 10) for n in nums], sign="", labels=[str(n) for n in nums])
+    for n in nums:   # move each number left, clear of the chart, and line them up on the right
+        s = re.sub(rf'<text x="[0-9.]+"([^>]*)text-anchor="middle">{n}</text>', rf'<text x="26"\1text-anchor="end">{n}</text>', s, count=1)
     m = re.search(r'viewBox="([-0-9.]+) ([-0-9.]+) ([0-9.]+) ([0-9.]+)"', s)
     x, y, w, h = (float(v) for v in m.groups())
     s = s.replace(m.group(0), f'viewBox="{x - pad:g} {y:g} {w + pad:g} {h:g}"', 1)

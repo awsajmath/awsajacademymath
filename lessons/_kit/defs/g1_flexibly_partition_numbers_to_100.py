@@ -7,7 +7,7 @@ Test formats practised: circle all that apply, multiple choice (a, b, c), True /
 sentences. Year build yb65."""
 import svg
 from lessons import coins_svg
-from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc
+from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, nc, W
 from defs._yb01 import tens_ones
 from defs.g1_partition_numbers_to_100 import PW
 from defs._k_w09 import trk
@@ -18,8 +18,9 @@ TO = lambda t, o, s=28: nc(tens_ones(t, o, s=s))
 
 
 def tpw(t, o, whole, parts, s=24, r=50):
-    """tens and ones on top, the part-whole model below."""
-    return svg.stack(TO(t, o, s), PW(whole, parts, r=r), gap=16)
+    """tens and ones on the left, the part-whole model on the right."""
+    out = svg.side_by_side(TO(t, o, s), PW(whole, parts, r=r), gap=50)
+    return W(out) if None in parts else out
 
 
 WARM4 = [
