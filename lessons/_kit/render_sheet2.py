@@ -285,6 +285,7 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
   background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
 /* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
 .cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
 .cell.calcA .cband { flex: none; background: #fff; border-bottom: 0.4mm solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
@@ -639,6 +640,7 @@ def _head(html):
     return HEADRE.sub(r'<div class="qh">\1</div>', html, count=1)
 
 
+BOXRE_ALL = re.compile(r'<span class="box[^"]*"[^>]*></span>')
 MSTEP_RE = re.compile(r"\b(find the change|change\b|altogether|in all|in total|left over|how many (?:more|left)|each|total)\b", re.I)
 
 
@@ -686,6 +688,11 @@ def with_workspace(cell, avail=66):
 
 
 def _cell(p, n, cls='', stars=None):
+    wa = str(p.get('a') or '')
+    if isinstance(p.get('work'), str) and re.search(r'[A-Za-z]{3,}', wa) and not re.search(r'\d', wa) and len(BOXRE_ALL.findall(p['work'])) >= 1:
+        words = [w for w in re.split(r'[,;/·]|\band\b|\bor\b', wa) if w.strip()]
+        n = max(len(w.strip()) for w in words) if words else len(wa)
+        p = dict(p, work=re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-aw="{min(n, 14)}"></span>', p['work']))
     ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
     if p.get('work') is True: p = dict(p, work='', multistep=True)
     if ms:
@@ -996,7 +1003,7 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
 # answer needs, every line is centered, and a problem never splits from its boxes.
 ANS_H = {'PK4': 22, 'Kindergarten': 20, 'Grade 1': 18, 'Grade 2': 17, 'Grade 3': 16, 'Grade 4': 15, 'Grade 5': 15}
 _ANS = re.compile(r'<p class="(frame|big)((?: [\w-]+)*)">(.*?)</p>', re.S)
-_BOXT = re.compile(r'<span class="box( sm)?"></span>')
+_BOXT = re.compile(r'<span class="box( sm)?"(?: data-aw="(\d+)")?></span>')   # data-aw: a word answer's length in letters
 _CW = {**{c: .56 for c in '0123456789'}, ',': .28, '.': .28, ' ': .28, '+': .62, '−': .62, '-': .4, '×': .62, '÷': .62, '=': .62,
        '<': .62, '>': .62, '¢': .5, '$': .56, '(': .33, ')': .33, '/': .4, ':': .28}
 
@@ -1039,7 +1046,10 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             bw = _box_em(nd)
             nb = len(_BOXT.findall(u))
             bwf = max(bw, 1.5 * H_ / F) if nb else bw               # landscape boxes: at least 1.5 x the grade's height
-            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{bw:.2f}em"></span>', u.strip())
+            aw0 = max([int(x) for x in re.findall(r'data-aw="(\d+)"', u)] or [0])
+            if aw0: bwf = max(bwf, aw0 * .52 + .6)                   # a word answer: as wide as the word
+            u = _BOXT.sub(lambda b: f'<span class="box{b.group(1) or ""}" style="width:{max(bw, int(b.group(2)) * .52 + .6) if b.group(2) else bw:.2f}em"></span>', u.strip())
+            aw = max([int(x) for x in re.findall(r'data-aw="(\d+)"', ''.join(re.findall(r'<span class="box[^>]*>', u)))] or [0])
             FD = .5 * H_ / .725 * 1.03                               # digits at least half the box height (cap height .725)
             _nobox = re.sub(r'<span class="box[^"]*"[^>]*></span>', '', u.strip()).rstrip('.?! ')
             sumfirst = (bool(re.search(r'\s=\s*$', _nobox)) and u.strip().rstrip('.?! ').endswith('</span>')
