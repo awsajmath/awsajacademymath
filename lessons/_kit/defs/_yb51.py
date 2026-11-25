@@ -160,7 +160,7 @@ def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None
     minx, maxx = min(p[0] for p in P), max(p[0] for p in P)
     miny, maxy = min(p[1] for p in P), max(p[1] for p in P)
     lw = max([len(re.sub("<[^>]+>", "", str(t))) for t in labels.values()] + [0]) * fs * 0.55
-    padx, pady = 16 + lw, 16 + fs + 8
+    padx, pady = 12 + lw, 12 + fs
     ox, oy = padx - minx, pady - miny
     Q = [(x + ox, y + oy) for x, y in P]
     pp = " ".join(f"{x:.1f},{y:.1f}" for x, y in Q)
@@ -186,6 +186,7 @@ def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None
         u, v = (d[0] * k, d[1] * k), (d[2] * k, d[3] * k)
         b += (f'<path d="M{X+u[0]:.1f},{Y+u[1]:.1f} L{X+u[0]+v[0]:.1f},{Y+u[1]+v[1]:.1f} L{X+v[0]:.1f},{Y+v[1]:.1f}" '
               f'fill="none" stroke="{INK}" stroke-width="2"/>')
+    placed = []
     for i, t in labels.items():
         (x1, y1), (x2, y2) = Q[i], Q[(i + 1) % n]
         mx, my = (x1 + x2) / 2, (y1 + y2) / 2
@@ -196,8 +197,16 @@ def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None
         if isinstance(t, tuple):          # (text, "in"): put the label inside the shape (a height)
             t = t[0]; nx, ny = -nx, -ny
         tw = len(re.sub("<[^>]+>", "", str(t))) * fs * 0.55
-        lx = mx + nx * (12 + abs(nx) * tw / 2 + abs(ny) * 4)
-        ly = my + ny * (12 + abs(ny) * fs * 0.5) + fs * 0.36
+        tries = [(t_, k_) for k_ in range(5) for t_ in (0.5, 0.7, 0.3)]
+        for t_, k_ in tries:                      # slide along the edge, then push out, until it clears earlier labels
+            ex, ey = x1 + (x2 - x1) * t_, y1 + (y2 - y1) * t_
+            d = 12 + abs(nx) * tw / 2 + abs(ny) * fs * 0.5 + k_ * fs * 0.6
+            lx = ex + nx * d
+            ly = ey + ny * d + fs * 0.36
+            bb = (lx - tw / 2, ly - fs * 0.8, lx + tw / 2, ly + fs * 0.1)
+            if not any(bb[0] < o[2] and o[0] < bb[2] and bb[1] < o[3] and o[1] < bb[3] for o in placed):
+                break
+        placed.append(bb)
         b += _t(lx, ly, t, fs)
     if letter:
         cx = sum(p[0] for p in Q) / n; cy = sum(p[1] for p in Q) / n
@@ -249,14 +258,14 @@ def grid_shape(cols, rows, polys, cell=36, key=True, fs=20, dashed=(), write=Fal
     return W(s) if write else nc(s)
 
 
-def tri(pts, base=None, height=None, foot=None, top=None, sides=None, unit=34, fill="b", fs=24, letter=None):
+def tri(pts, base=None, height=None, foot=None, top=None, sides=None, unit=34, fill="b", fs=24, letter=None, extra=()):
     """a triangle with a base label (edge 0 = pts[0] to pts[1]), a dashed perpendicular height from `top` to `foot`
     (both in units) with its label beside it, and a right-angle mark at the foot. sides: {edge: label} for the other
     (slanted) sides. A right-angled triangle: give foot=None and put the height on an edge in `sides`."""
     lab = dict(sides or {})
     if base is not None:
         lab[0] = base
-    dashed, marks = [], []
+    dashed, marks = list(extra), []
     if foot is not None and top is not None:
         dashed.append((top, foot))
         bx, by = pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]
@@ -274,11 +283,14 @@ def tri(pts, base=None, height=None, foot=None, top=None, sides=None, unit=34, f
         m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', s)
         P = [(x * unit, y * unit) for x, y in pts]
         lw = max([len(re.sub("<[^>]+>", "", str(t))) for t in lab.values()] + [0]) * fs * 0.55
-        ox = 16 + lw - min(p[0] for p in P)
-        oy = 16 + fs + 8 - min(p[1] for p in P)
-        mx = (top[0] + foot[0]) / 2 * unit + ox + 10
-        my = (top[1] + foot[1]) / 2 * unit + oy + fs * 0.36
-        s = s.replace("</svg>", _t(mx, my, height, fs, anchor="start") + "</svg>")
+        ox = 12 + lw - min(p[0] for p in P)
+        oy = 12 + fs - min(p[1] for p in P)
+        left = foot[0] > (pts[0][0] + pts[1][0]) / 2          # put the label on the wider side of the triangle
+        mx = (top[0] + foot[0]) / 2 * unit + ox + (-10 if left else 10)
+        my = (top[1] * 0.35 + foot[1] * 0.65) * unit + oy + fs * 0.36
+        lab = (f'<text x="{mx:.1f}" y="{my:.1f}" {F} font-size="{fs}" font-weight="700" fill="{INK}" text-anchor="{"end" if left else "start"}" '
+               f'stroke="white" stroke-width="7" paint-order="stroke" stroke-linejoin="round">{height}</text>')
+        s = s.replace("</svg>", lab + "</svg>")
     return s
 
 
@@ -390,7 +402,7 @@ def kbox(kind, n, w=300, h=130, s=48, seed=3, label=None, fs=30):
     return nc(svg._svg(w + 6, H, b))
 
 
-def kboxes(*specs, w=280, h=130, s=46, gap=34):
+def kboxes(*specs, w=190, h=190, s=50, gap=30):
     """boxes of pictures side by side, A B C under them: specs = (kind, n), ..."""
     return row_of([kbox(k, n, w=w, h=h, s=s, seed=7 + i, label=chr(65 + i)) for i, (k, n) in enumerate(specs)], gap)
 
