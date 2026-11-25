@@ -1441,8 +1441,9 @@
    "title": "Evaluate expressions with parentheses, brackets and braces",
    "path": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
    "sheet": "lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/sheet.pdf",
-   "slides": 16,
-   "wrm": "Custom CCSS lesson · #25",
+   "extra": null,
+   "slides": 15,
+   "wrm": "Custom CCSS lesson · #54",
    "ccss": "5.OA.A.1"
   },
   {
@@ -2579,7 +2580,7 @@
    "path": "lessons/pk-copy-2-d-shape-pictures/",
    "sheet": "lessons/pk-copy-2-d-shape-pictures/sheet.pdf",
    "extra": "lessons/pk-copy-2-d-shape-pictures/extra.pdf",
-   "slides": 17,
+   "slides": 16,
    "wrm": "WRM Reception · Summer Block 3 · Step 7",
    "ccss": "K.G.B.6"
   },
