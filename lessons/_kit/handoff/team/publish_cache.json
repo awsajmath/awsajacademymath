@@ -237,10 +237,12 @@
   "checked": "2026-11-24 22:56"
  },
  "G5_1_step_function_machines": {
-  "hash": "724e9d3ebcfdebe513c0fdecb87044d07d09a62e4345c6b48e528c363c7d6fbd",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 22:51"
+  "hash": "7003b6c310ef28dbbc8645cec75645edaad926a5a191e58270949a1a965f3fca",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check C num-size: digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 02:24"
  },
  "G4_Multiply_divide_multiples_of_10_basic_facts": {
   "hash": "51d9ce1022cc8a2310d3b539e2936c9d58d035d8167761b872ec3a5aac0db03d",
@@ -553,10 +555,12 @@
   "checked": "2026-11-25 02:21"
  },
  "G5_2_step_function_machines": {
-  "hash": "496350337fda2e171d8561570cc5c0c113a01a3260639397700ea209054a1ccc",
-  "pass": true,
-  "reasons": [],
-  "checked": "2026-11-24 22:51"
+  "hash": "c05fea570f03643808c9a1824efb8790641600d482d06ffcc44bf6216600dc98",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p5 You Do 7 num-size: digits 5.3 mm tall beside 15.6 mm boxes (ratio 0.34, want 0.5 or more); p5 You Do 7 num-size: digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more); p5 You Do 7 num-size: digits 5.3 mm tall beside 15.6 mm boxes (ratio 0.34, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 02:24"
  },
  "PK_Bonds_to_10_3_parts": {
   "hash": "0ec33aed68c68df0a8b5fd0a27edad62174a9b7a52e0c2123c03167b07946c4d",
@@ -2403,10 +2407,10 @@
   "checked": "2026-11-25 02:21"
  },
  "G4_Common_factors": {
-  "hash": "a3ce98774a9b35578f2e7c2e62156c70268aae570ac6d2a3797e388b3b8841c4",
+  "hash": "d4d1e6e7643ad34492c4f29f09d1223c3a0c9e61c2826e4fc8fdbf9ce6bb9177",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 00:55"
+  "checked": "2026-11-25 02:24"
  },
  "K_Introduce_parts_and_wholes": {
   "hash": "2dd8a5e406115378cf3bc03e946cdb6e1ef1896764e0571de10fed534b6c9673",
