@@ -194,7 +194,7 @@ def tline(times, jumps=None, w=560, fs=32, blanks=(), scale=None, write=None):
     ms = [_mins(t) for t in times]
     gaps = [max(b - a, 1) for a, b in zip(ms, ms[1:])]
     # space each jump by the square root of its minutes, so small jumps still have room for a label
-    sp = [g ** 0.5 for g in gaps]
+    sp = [max(g ** 0.5, 3.6) for g in gaps]
     tot = sum(sp)
     x0, x1 = 50, w - 50
     xs = [x0]
