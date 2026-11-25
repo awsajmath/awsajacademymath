@@ -1,0 +1,160 @@
+"""Shared helpers for year batch yb65 (G5 W32: proportion problems, ratio problems, scale drawing, similar shapes;
+K W33: count backwards within 10, less than / greater than / equal to; G1 W33: flexibly partition numbers to 100,
+divide by 5, temperature; G2 W33: order numbers to 1,000). Not a lesson (the leading underscore keeps it from
+auto-loading).
+Re-exports the yb58 / yb48 note and sheet helpers and adds big, plain pictures: ratio tables with the same "× k" arrow
+on both sides, ratio bar models (equal parts, one bar per thing), bead groups (for every 2 red there are 3 blue),
+thermometers in °C with a marked scale, and a blank grid to draw on. Every picture uses svg._svg."""
+import svg
+from lessons import BOX, SBOX, coins_svg, notes_svg  # noqa: F401
+from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, pick, TF, wq, Wm, calc, mc, choices, rect,  # noqa: F401
+                        poly, raw_row, lettered_row, place, nc, W, T, INK, RED, YEL, GRN, BLU, tf_rows, vis, svgw,
+                        _lab, _wh, FILL, GREY, GRIDC, BLUE_L)
+from defs._yb48 import dnl, table  # noqa: F401
+from defs._yb42_g5 import gshape, rect_cells, SHAPE, SHAPE2  # noqa: F401
+
+ORANGE = "#e07b00"
+PINK = "#f4b6c8"
+GREEN_L = "#cdeccb"
+
+
+def _box(x, y, w, h):
+    return f'<rect x="{x + 10:.1f}" y="{y + 8:.1f}" width="{w - 20:.1f}" height="{h - 16:.1f}" rx="5" fill="white" stroke="#555" stroke-width="2.2"/>'
+
+
+def rtab(heads, rows, arrows=(), cw=140, rh=64, fs=36, hfill="#dcebfa", both=True):
+    """a ratio table: heads = column names; rows = lists of values (None = an empty box to write in, "?" = red ?).
+    arrows: [(row_a, row_b, label)] a curved arrow from row a to row b with the label ("× 4", "÷ 2", "?" = a box) on the
+    LEFT and (both=True) the same arrow on the RIGHT: whatever we do to one column we do to the other."""
+    n = len(heads)
+    aw = 130
+    x0 = aw if both else 10
+    Wd = x0 + n * cw + aw
+    Hd = rh * (len(rows) + 1) + 8
+    b = ""
+    write = False
+    for r, cells in enumerate([heads] + rows):
+        y = 4 + r * rh
+        for c, t in enumerate(cells):
+            x = x0 + c * cw
+            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="{hfill if r == 0 else "white"}" stroke="{INK}" stroke-width="2.6" data-cell="0"/>'
+            if t is None:
+                b += _box(x, y, cw, rh)
+                write = True
+            else:
+                b += _lab(x + cw / 2, y + rh / 2, t, fs * (0.8 if r == 0 else 1), RED if str(t) == "?" else INK)
+    for ra, rb, lab in arrows:
+        ya, yb = 4 + (ra + 1) * rh + rh / 2, 4 + (rb + 1) * rh + rh / 2
+        for side in ((-1, 1) if both else (1,)):
+            xe = x0 - 8 if side < 0 else x0 + n * cw + 8
+            k = 44 * side
+            b += (f'<path d="M{xe},{ya} C{xe + k},{ya} {xe + k},{yb} {xe},{yb}" fill="none" stroke="{BLU}" stroke-width="3.4"/>'
+                  f'<path d="M{xe + 11 * side},{yb - 8} L{xe},{yb} L{xe + 11 * side},{yb + 8}" fill="none" stroke="{BLU}" stroke-width="3.4"/>')
+            lx = xe + k + 8 * side
+            ym = (ya + yb) / 2
+            if lab == "?":
+                bx = lx if side > 0 else lx - 70
+                b += f'<rect x="{bx:.1f}" y="{ym - 24:.1f}" width="70" height="48" rx="5" fill="white" stroke="#555" stroke-width="2.2"/>'
+                write = True
+            else:
+                b += T(lx, ym + fs * 0.3, lab, fs * 0.8, fill=BLU, anchor="start" if side > 0 else "end")
+    return svgw(Wd, Hd, b, write)
+
+
+def rbars(rows, unit=76, h=62, fs=32, total=None, lw=None, cols=(BLUE_L, "#ffe3a3", GREEN_L, PINK)):
+    """a ratio bar model: one bar per thing, made of equal parts. rows = [(label, parts, value)] where value is the
+    text in every part (None = empty parts, "?" = a red ? in each part). total: a text on a brace to the right of all
+    the bars (e.g. "35 in all")."""
+    lw = lw or max(len(str(r[0])) for r in rows) * fs * 0.56 + 20
+    x0 = lw
+    nmax = max(r[1] for r in rows)
+    gap = 18
+    Hd = len(rows) * (h + gap) - gap + 8
+    Wd = x0 + nmax * unit + 12
+    b = ""
+    for i, (lab, n, v) in enumerate(rows):
+        y = 4 + i * (h + gap)
+        b += T(x0 - 14, y + h / 2 + fs * 0.36, lab, fs, anchor="end")
+        for k in range(n):
+            x = x0 + k * unit
+            b += f'<rect x="{x}" y="{y}" width="{unit}" height="{h}" fill="{cols[i % len(cols)]}" stroke="{INK}" stroke-width="2.8" data-cell="0"/>'
+            if v is not None:
+                b += _lab(x + unit / 2, y + h / 2, v, fs, RED if str(v) == "?" else INK)
+    if total:
+        xb = x0 + nmax * unit + 14
+        y1, y2 = 4, Hd - 4
+        b += (f'<path d="M{xb},{y1} C{xb + 14},{y1} {xb + 10},{(y1 + y2) / 2} {xb + 24},{(y1 + y2) / 2} '
+              f'C{xb + 10},{(y1 + y2) / 2} {xb + 14},{y2} {xb},{y2}" fill="none" stroke="{INK}" stroke-width="3"/>')
+        b += T(xb + 32, (y1 + y2) / 2 + fs * 0.36, total, fs, anchor="start", fill=RED if "?" in total else INK)
+        Wd = xb + 40 + len(total) * fs * 0.58
+    return svgw(Wd, Hd, b)
+
+
+def beads(groups, a, b, r=17, gap=6, ca=RED, cb=BLU, per_row=3, sep=26, write_last=False):
+    """`groups` groups of beads, each group = a red then b blue beads in a dashed loop (for every a red there are b
+    blue). per_row groups in a row."""
+    gw = (a + b) * (2 * r + gap) - gap + 20
+    gh = 2 * r + 20
+    rows_ = (groups + per_row - 1) // per_row
+    cols_ = min(groups, per_row)
+    out = ""
+    for g in range(groups):
+        x0 = 4 + (g % per_row) * (gw + sep)
+        y0 = 4 + (g // per_row) * (gh + sep)
+        out += f'<rect x="{x0}" y="{y0}" width="{gw}" height="{gh}" rx="{gh / 2}" fill="none" stroke="#7a8794" stroke-width="2.4" stroke-dasharray="7 5"/>'
+        for k in range(a + b):
+            cx = x0 + 10 + r + k * (2 * r + gap)
+            col = ca if k < a else cb
+            out += f'<circle cx="{cx}" cy="{y0 + gh / 2}" r="{r}" fill="{col}" stroke="{INK}" stroke-width="1.6" data-cell="0"/>'
+    return nc(svg._svg(8 + cols_ * (gw + sep) - sep, 8 + rows_ * (gh + sep) - sep, out))
+
+
+def thermo(hi, step, label_every=None, lo=0, value=None, arrow=None, h=360, fs=26, blank_label=None, liquid=True, name=None):
+    """a big vertical thermometer in °C. Marks every `step` from lo to hi, a number on every `label_every` (default: every
+    mark). value: the red liquid up to that temperature. arrow: a blue arrow pointing at that temperature (no liquid).
+    blank_label: a mark value whose number is left as an empty box. name: a word under the bulb."""
+    label_every = label_every or step
+    tx, tw = 60, 34
+    top, bot = 30, 30 + h
+    by = bot + 34
+    unit = h / (hi - lo)
+    Y = lambda v: bot - (v - lo) * unit
+    b = (f'<rect x="{tx}" y="{top - 16}" width="{tw}" height="{bot - top + 20}" rx="17" fill="white" stroke="{INK}" stroke-width="3" data-cell="0"/>'
+         f'<circle cx="{tx + tw / 2}" cy="{by}" r="30" fill="{RED if liquid and value is not None else "white"}" stroke="{INK}" stroke-width="3" data-cell="0"/>')
+    if value is not None and liquid:
+        b += f'<rect x="{tx + 8}" y="{Y(value):.1f}" width="{tw - 16}" height="{by - Y(value):.1f}" fill="{RED}" data-cell="0"/>'
+        b += f'<circle cx="{tx + tw / 2}" cy="{by}" r="22" fill="{RED}" data-cell="0"/>'
+    v = lo
+    k = 0
+    while v <= hi + 1e-9:
+        y = Y(v)
+        major = abs(((v - lo) / label_every) - round((v - lo) / label_every)) < 1e-9
+        L_ = 30 if major else 18
+        b += f'<line x1="{tx + tw}" y1="{y:.1f}" x2="{tx + tw + L_}" y2="{y:.1f}" stroke="{INK}" stroke-width="{3 if major else 2}"/>'
+        if major:
+            if blank_label is not None and abs(v - blank_label) < 1e-9:
+                b += f'<rect x="{tx + tw + 38}" y="{y - 21:.1f}" width="64" height="42" rx="5" fill="white" stroke="#555" stroke-width="2.2"/>'
+            else:
+                b += T(tx + tw + 40, y + fs * 0.36, f"{v:g}", fs, anchor="start")
+        v = round(v + step, 6)
+        k += 1
+    if arrow is not None:
+        y = Y(arrow)
+        b += (f'<line x1="4" y1="{y:.1f}" x2="{tx - 8}" y2="{y:.1f}" stroke="{BLU}" stroke-width="5"/>'
+              f'<polygon points="{tx - 4},{y:.1f} {tx - 20},{y - 10:.1f} {tx - 20},{y + 10:.1f}" fill="{BLU}" data-cell="0"/>')
+    b += T(tx + tw / 2, top - 22, "°C", fs * 0.9, fill="#555")
+    Hd = by + 40
+    if name:
+        b += T(tx + tw / 2 + 30, Hd + fs * 0.6, name, fs)
+        Hd += fs * 1.4
+    return svgw(tx + tw + 130, Hd, b, write=blank_label is not None)
+
+
+def thermos(specs, gap=30, fs=26, letters=True):
+    """several thermometers side by side with a letter under each; specs = dicts of thermo() keywords."""
+    return raw_row([thermo(**s) for s in specs], gap=gap, fs=40, letters=letters)
+
+
+def draw_grid(gw, gh, cell=34):
+    """an empty square grid to draw a shape on (students draw into it)."""
+    return gshape([], gw, gh, cell=cell, write=True)

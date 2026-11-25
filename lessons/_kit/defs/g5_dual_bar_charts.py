@@ -40,7 +40,7 @@ L = dict(
     prereq=[
         dict(q=wq("Read the bar for apples.", big_pic(dbar(["Apples", "Dates", "Grapes"], [8, 6, 10], None, 2, 12, ph=170, fs=22, cw=110), 3.5), "{B} children"), a="8",
              slide="How many children chose apples?"),
-        dict(q=wq("Write the missing number on the scale.", None, "0, 2, 4, {B}, 8"), a="6", slide="0, 2, 4, ___, 8"),
+        dict(q=wq("The scale counts in 2s. Write the next number.", None, "4, 6, {B}"), a="8", slide="4, 6, ___ (count in 2s)"),
         dict(q='<p class="big">13 − 8 =</p>', a="5", slide="How many more is 13 than 8?", calc=True),
     ],
     intro=dict(
@@ -77,7 +77,7 @@ L = dict(
         dict(stars=3, prompt="How many more students chose football than swimming? Use both grades.", svg=SPORT(), work=True, multistep=True,
              a="Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more."),
         dict(stars=3, prompt="Mo says: “More Grade 5 students chose swimming than Grade 4.” Explain why Mo is wrong.", svg=SPORT(),
-             work=fr("Grade 4: {B}. Grade 5: {B}.") + fr("Grade {B} has more."), a="10; 6; 4"),
+             work=fr("Grade 4: {B}") + fr("Grade 5: {B}") + fr("Grade {B} has more."), a="10; 6; 4"),
     ],
     exit=[
         dict(wide=True, prompt="How many children had school lunch on Thursday?", svg=LUNCH(ph=190, fs=22), work=fr("{B} children"), a="15"),
@@ -127,8 +127,8 @@ attach(L, {
     "prereq": [
         N("In this problem we read 1 bar.", "The scale goes up in 2s; the apples bar reaches 8.", ["Read the scale: 2s.", "Ruler across from the bar.", "Write 8."], "Frame: “The apples bar shows 8.”",
           "Lay a ruler from the bar top to the scale.", "Writing 4 (counting lines). Response: “Read the number, not the lines.”", tools=TOOLS),
-        N("In this problem we count a scale.", "The scale counts in 2s: 0, 2, 4, 6, 8.", ["Count in 2s.", "Write 6."], "Frame: “The scale goes up in 2s.”", "Count on fingers in 2s.",
-          "Writing 5. Response: “The numbers go up by 2.”", tools=[NL(0, 10, 2)]),
+        N("In this problem we count a scale.", "The scale counts in 2s: 4, 6, 8.", ["Count in 2s.", "Write 8."], "Frame: “The scale goes up in 2s.”", "Count on fingers in 2s.",
+          "Writing 7. Response: “The numbers go up by 2.”", tools=[NL(0, 10, 2)]),
         N("In this problem we find how many more.", "How many more means the difference: 13 − 8 = 5.", ["Larger minus smaller.", "13 − 8 = 5."], "Frame: “13 is 5 more than 8.”",
           "Count on from 8 to 13.", "Writing 21. Response: “How many more: subtract.”", tools=[NL(0, 15, 1)]),
     ],

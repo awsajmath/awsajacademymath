@@ -15,7 +15,7 @@ ABCD = choices(["A", "B", "C", "D"])
 
 WARM4 = [
     calc("8 × 6 =", "48", "Multiplication facts", "fluency"),
-    calc("QR 3.50 + QR 2.25 =", "QR 5.75", "Money", "last week"),
+    calc("QR 3 + QR 2.50 =", "QR 5.50", "Money", "last week"),
     Wm(wq("Find the area. Count the squares.", rect(4, 3, labels="none", grid=True)) + big("{B} squares"), "12", "Count the squares.",
        "Area", "last month"),
     calc("5,000 − 1,250 =", "3,750", "Subtract 4-digit numbers", "last term"),

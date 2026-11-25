@@ -305,3 +305,42 @@ def parts_at(dirs, labels, R=200, right=(), whole=None, whole_right=False, fs=42
         lab_pt = (R * 1.12 * math.cos(mid), R * 1.12 * math.sin(mid))
         return fig(segs, marks, fs=fs, dots=[O], names=[(lab_pt, whole, 0, 0)]).replace(f'fill="{RED}">{whole}<', f'fill="{PURP}">{whole}<')
     return fig(segs, marks, fs=fs, dots=[O])
+
+
+def named(items, size=96, gap=30, fs=26, per=None):
+    """solids in a row with their NAME under each (Learn picture). items: (kind, color, name)."""
+    per = per or len(items)
+    parts = [solid(k, size, c, pad=6) for k, c, _ in items]
+    dims = [_dims(p) for p in parts]
+    cw = max(size * 1.15, max(w for w, _ in dims))
+    Hm = max(h for _, h in dims)
+    rh = Hm + fs * 1.6
+    body = ""
+    for i, ((p, (w, h)), it) in enumerate(zip(zip(parts, dims), items)):
+        r, c = i // per, i % per
+        x = gap / 2 + c * (cw + gap)
+        y0 = r * (rh + 14)
+        body += _nest(p, x + (cw - w) / 2, y0 + Hm - h)[0]
+        body += T(x + cw / 2, y0 + Hm + fs * 1.2, it[2], fs)
+    cols = min(per, len(items))
+    rows = (len(items) + per - 1) // per
+    return nc(svg._svg(round(cols * (cw + gap)), round(rows * (rh + 14) - 14), body))
+
+
+def match3(solids_, things, size=92, gap=40):
+    """a row of solids on top and a row of everyday objects under it, a dot under / over each to join with a line."""
+    top = [_sol(s, size) for s in solids_]
+    bot = [thing3d(t, size) for t in things]
+    n = len(top)
+    cw = max(max(_dims(p)[0] for p in top + bot), size * 1.1)
+    Ht = max(_dims(p)[1] for p in top)
+    Hb = max(_dims(p)[1] for p in bot)
+    gapv = 120
+    body = ""
+    for i in range(n):
+        x = gap / 2 + i * (cw + gap)
+        w, h = _dims(top[i]); body += _nest(top[i], x + (cw - w) / 2, Ht - h)[0]
+        body += f'<circle cx="{x + cw / 2:.1f}" cy="{Ht + 16}" r="8" fill="{INK}"/>'
+        w, h = _dims(bot[i]); body += _nest(bot[i], x + (cw - w) / 2, Ht + gapv)[0]
+        body += f'<circle cx="{x + cw / 2:.1f}" cy="{Ht + gapv - 16}" r="8" fill="{INK}"/>'
+    return W(svg._svg(round(n * (cw + gap)), round(Ht + gapv + Hb + 4), body))

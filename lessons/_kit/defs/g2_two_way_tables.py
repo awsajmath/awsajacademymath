@@ -69,7 +69,7 @@ L = dict(
              svg=ttable(["", "Boys", "Girls"], [["Swim", 8, 7], ["Run", 3, 6]]), work=frs("1. {B} children", "2. {B} more"), a="15; 6", multistep=True),
         dict(stars=3, wide=True, prompt="Complete the table. Use the totals.",
              svg=ttable(["", "Boys", "Girls", "Total"], [["Cats", 4, None, 9], ["Dogs", None, 4, 7], ["Total", 7, None, 16]], w0=130, w=110, rh=58, fs=28),
-             work="", a="Cats girls 5; Dogs boys 3; Girls total 9", multistep=True),
+             work="", a="Cats girls 5; Dogs boys 3; Girls total 9", multistep=False),
         dict(stars=3, prompt="Circle True or False. The Girls total is 9. Explain.",
              svg=ttable(["", "Boys", "Girls"], [["Red", 4, 3], ["Blue", 2, 6]]), work=TF + fr("{B} + {B} = 9"), a="True. 3 + 6 = 9."),
     ],

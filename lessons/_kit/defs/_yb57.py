@@ -324,3 +324,89 @@ def shape_grid(kinds, per=3, s=64, cw=200, ch=190, fs=32, ticks=False):
         b += T((j % per) * cw + cw / 2, (j // per) * ch + ch - 8, chr(65 + j), fs)
     rows = (len(kinds) + per - 1) // per
     return nc(svg._svg(per * cw, rows * ch, b))
+
+
+# ---------------------------------------------------------------- G3: picture graphs with a key
+def _sym(cx, cy, r, part=1.0, col="#f6a04d"):
+    """a circle symbol; part 0.5 = the left half, 0.25 = a quarter, 0.75 = three quarters (pie cut from the top)."""
+    if part >= 1:
+        return f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{col}" stroke="{INK}" stroke-width="2.2"/>'
+    a = 360 * part
+    x1, y1 = cx + r * math.sin(math.radians(a)), cy - r * math.cos(math.radians(a))
+    return (f'<path d="M{cx:.1f},{cy:.1f} L{cx:.1f},{cy - r:.1f} A{r},{r} 0 {1 if a > 180 else 0} 1 {x1:.1f},{y1:.1f} Z" '
+            f'fill="{col}" stroke="{INK}" stroke-width="2.2"/>')
+
+
+def picgraph(cats, vals, key=4, what="child", r=24, gap=12, lab_w=150, fs=28, per=None, title=None, col="#f6a04d", write=False):
+    """a picture graph: one row per category; vals are the real amounts, drawn as vals/key symbols (part symbols for
+    halves and quarters of the key). A row value None = an empty row to draw in. Key under the graph: ● = key ___."""
+    per = per or max(int(math.ceil((v or 0) / key)) for v in vals) + 1
+    rh = 2 * r + 20
+    Wd = lab_w + per * (2 * r + gap) + 24
+    top = (fs + 18) if title else 0
+    b = T(Wd / 2, fs + 4, title, fs) if title else ""
+    for i, (c, v) in enumerate(zip(cats, vals)):
+        y = top + 6 + i * rh
+        b += (f'<rect x="4" y="{y}" width="{Wd - 8}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+              f'<line x1="{lab_w}" y1="{y}" x2="{lab_w}" y2="{y + rh}" stroke="{INK}" stroke-width="2"/>' + T(lab_w / 2, y + rh / 2 + fs * .36, c, fs))
+        if v is None:
+            write = True
+            continue
+        n, left = 0, v / key
+        while left > 1e-9:
+            b += _sym(lab_w + 14 + r + n * (2 * r + gap), y + rh / 2, r, min(1, left), col)
+            left -= 1
+            n += 1
+    ky = top + 6 + len(cats) * rh + 40
+    b += (T(lab_w - 14, ky + fs * .36, "Key:", fs, anchor="end") + _sym(lab_w + 14 + r, ky, r, 1, col)
+          + T(lab_w + 30 + 2 * r, ky + fs * .36, f"= {key} {what if key == 1 else what + ('ren' if what == 'child' else 's')}", fs, anchor="start"))
+    return svgw(Wd, ky + r + 12, b, write)
+
+
+# ---------------------------------------------------------------- G5: cube towers (the mean)
+TCOL = ["#5fb5ee", "#f6a04d", "#8fd18a", "#ffd84d", "#c59be6", "#ef7f6c"]
+
+
+def towers(vals, s=34, gap=40, fs=30, mean=None, nums=True, labels=None, level=False):
+    """cube towers side by side (one color each) with the number under each. mean: a red dashed line at that height.
+    level=True draws every tower at the mean height (cubes keep their colors moved across)."""
+    n = len(vals)
+    H = max(vals) * s
+    pad = 16
+    b = ""
+    if level:
+        m = sum(vals) // n
+        pool = [TCOL[i % 6] for i, v in enumerate(vals) for _ in range(v)]
+        cols = [pool[i * m:(i + 1) * m] for i in range(n)]
+        vals = [m] * n
+        H = max(H, m * s)
+    else:
+        cols = [[TCOL[i % 6]] * v for i, v in enumerate(vals)]
+    for i, v in enumerate(vals):
+        x = pad + i * (s + gap)
+        for j in range(v):
+            y = pad + H - (j + 1) * s
+            b += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{cols[i][j]}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
+        if nums:
+            b += T(x + s / 2, pad + H + fs + 8, labels[i] if labels else v, fs)
+    Wd = 2 * pad + n * (s + gap) - gap
+    if mean is not None:
+        y = pad + H - mean * s
+        b += f'<line x1="6" y1="{y}" x2="{Wd - 6}" y2="{y}" stroke="{RED}" stroke-width="3.5" stroke-dasharray="10 7"/>'
+    return svgw(Wd, pad + H + (fs + 16 if nums else 8), b)
+
+
+def arrow_between(a, c, gap=26, fs=30):
+    """picture a, a right arrow, picture c (towers before and after levelling)."""
+    def wh(p):
+        m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', p)
+        return float(m.group(1)), float(m.group(2))
+    (wa, ha), (wc, hc) = wh(a), wh(c)
+    H = max(ha, hc)
+    ar = f'<line x1="{wa + gap}" y1="{H / 2}" x2="{wa + gap + 50}" y2="{H / 2}" stroke="{INK}" stroke-width="5"/><polygon points="{wa + gap + 66},{H / 2} {wa + gap + 48},{H / 2 - 12} {wa + gap + 48},{H / 2 + 12}" fill="{INK}"/>'
+    ia = re.sub(r'^<svg[^>]*>|</svg>$', '', a)
+    ic = re.sub(r'^<svg[^>]*>|</svg>$', '', c)
+    x2 = wa + 2 * gap + 66
+    b = (f'<svg x="0" y="{H - ha}" width="{wa}" height="{ha}" viewBox="0 0 {wa} {ha}">{ia}</svg>' + ar
+         + f'<svg x="{x2}" y="{H - hc}" width="{wc}" height="{hc}" viewBox="0 0 {wc} {hc}">{ic}</svg>')
+    return nc(svg._svg(round(x2 + wc), round(H), b))

@@ -441,6 +441,17 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G1_Make_equal_groups_sharing",
+   "grade": "G1",
+   "title": "Make equal groups – sharing",
+   "path": "lessons/g1-make-equal-groups-sharing/",
+   "sheet": "lessons/g1-make-equal-groups-sharing/sheet.pdf",
+   "extra": "lessons/g1-make-equal-groups-sharing/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Spring Block 2 · Step 8",
+   "ccss": "3.OA.A.2"
+  },
+  {
    "id": "G1_Make_the_same_amount",
    "grade": "G1",
    "title": "Make the same amount (riyals and dirhams)",
@@ -450,6 +461,39 @@
    "slides": 21,
    "wrm": "WRM Year 2 · Spring Block 1 · Step 5",
    "ccss": "2.MD.C.8"
+  },
+  {
+   "id": "G1_Measure_in_grams",
+   "grade": "G1",
+   "title": "Measure in grams",
+   "path": "lessons/g1-measure-in-grams/",
+   "sheet": "lessons/g1-measure-in-grams/sheet.pdf",
+   "extra": "lessons/g1-measure-in-grams/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 2",
+   "ccss": "K.MD.A.2, 2.MD.A.1 (readiness)"
+  },
+  {
+   "id": "G1_Measure_in_metres",
+   "grade": "G1",
+   "title": "Measure in meters",
+   "path": "lessons/g1-measure-in-metres/",
+   "sheet": "lessons/g1-measure-in-metres/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 2",
+   "ccss": "1.MD.A.2, 2.MD.A.1"
+  },
+  {
+   "id": "G1_Measure_in_millilitres",
+   "grade": "G1",
+   "title": "Measure in millilitres",
+   "path": "lessons/g1-measure-in-millilitres/",
+   "sheet": "lessons/g1-measure-in-millilitres/sheet.pdf",
+   "extra": "lessons/g1-measure-in-millilitres/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 6",
+   "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)"
   },
   {
    "id": "G1_Missing_number_problems",
@@ -592,6 +636,17 @@
    "slides": 20,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 3",
    "ccss": "1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6"
+  },
+  {
+   "id": "G1_Shape_patterns_with_turns",
+   "grade": "G1",
+   "title": "Shape patterns with turns",
+   "path": "lessons/g1-shape-patterns-with-turns/",
+   "sheet": "lessons/g1-shape-patterns-with-turns/sheet.pdf",
+   "extra": "lessons/g1-shape-patterns-with-turns/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 5",
+   "ccss": "1.G.A.1"
   },
   {
    "id": "G1_Word_problems_within_20_bar_models",
@@ -1046,7 +1101,7 @@
    "path": "lessons/g2-make-3d-shapes/",
    "sheet": "lessons/g2-make-3d-shapes/sheet.pdf",
    "extra": "lessons/g2-make-3d-shapes/extra.pdf",
-   "slides": 24,
+   "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 10",
    "ccss": "2.G.A.1"
   },
@@ -1283,7 +1338,7 @@
    "path": "lessons/g2-recognise-and-describe-2d-shapes/",
    "sheet": "lessons/g2-recognise-and-describe-2d-shapes/sheet.pdf",
    "extra": "lessons/g2-recognise-and-describe-2d-shapes/extra.pdf",
-   "slides": 22,
+   "slides": 20,
    "wrm": "WRM Year 3 · Summer Block 4 · Step 7",
    "ccss": ""
   },
@@ -1490,7 +1545,7 @@
    "path": "lessons/g2-two-way-tables/",
    "sheet": "lessons/g2-two-way-tables/sheet.pdf",
    "extra": "lessons/g2-two-way-tables/extra.pdf",
-   "slides": 22,
+   "slides": 21,
    "wrm": "WRM Year 3 · Summer Block 5 · Step 6",
    "ccss": "2.MD.D.10"
   },
@@ -2786,7 +2841,7 @@
    "path": "lessons/g4-perimeter-of-rectilinear-shapes/",
    "sheet": "lessons/g4-perimeter-of-rectilinear-shapes/sheet.pdf",
    "extra": "lessons/g4-perimeter-of-rectilinear-shapes/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 5 · Spring Block 4 · Step 2",
    "ccss": "3.MD.D.8"
   },
@@ -2992,13 +3047,24 @@
    "ccss": "5.NF.B.5, 4.OA.A.2"
   },
   {
+   "id": "G5_Angles_in_a_triangle",
+   "grade": "G5",
+   "title": "Angles in a triangle",
+   "path": "lessons/g5-angles-in-a-triangle/",
+   "sheet": "lessons/g5-angles-in-a-triangle/sheet.pdf",
+   "extra": "lessons/g5-angles-in-a-triangle/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 4",
+   "ccss": "4.MD.C.7"
+  },
+  {
    "id": "G5_Calculate_angles",
    "grade": "G5",
    "title": "Calculate angles",
    "path": "lessons/g5-calculate-angles/",
    "sheet": "lessons/g5-calculate-angles/sheet.pdf",
    "extra": "lessons/g5-calculate-angles/extra.pdf",
-   "slides": 21,
+   "slides": 20,
    "wrm": "WRM Year 6 · Summer Block 1 · Step 2",
    "ccss": "4.MD.C.7"
   },
@@ -3390,6 +3456,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G5_Vertically_opposite_angles",
+   "grade": "G5",
+   "title": "Vertically opposite angles",
+   "path": "lessons/g5-vertically-opposite-angles/",
+   "sheet": "lessons/g5-vertically-opposite-angles/sheet.pdf",
+   "extra": "lessons/g5-vertically-opposite-angles/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 3",
+   "ccss": "4.MD.C.7"
   },
   {
    "id": "G5_Volume_of_composite_solids",

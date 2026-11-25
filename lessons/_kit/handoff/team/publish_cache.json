@@ -847,12 +847,10 @@
   "checked": "2026-11-24 22:26"
  },
  "K_Number_bonds_within_10": {
-  "hash": "112a09c1d83d4c7892c030ccd5ca1d8a203547a019015591c60cd825fdff2781",
-  "pass": false,
-  "reasons": [
-   "layout: 2 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p0  pages: renderer could not keep the sheet within its page cap)"
-  ],
-  "checked": "2026-11-24 22:11"
+  "hash": "81d5e0e1c560d9b06282535261dd4ce707947ba2d8d15c47b2d3d8bcbecbc6ca",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:14"
  },
  "PK_Explore_even_and_odd": {
   "hash": "159b19f2f3b575f12d6bb217c783e7c5813a3bc50338429fa9a2033747907f4f",
@@ -921,20 +919,16 @@
   "checked": "2026-11-24 21:01"
  },
  "K_Write_number_sentences": {
-  "hash": "0672aa23233f01e32f2d5c38182cd360bdeccbf96220c27a57f1c0ad2d34fa27",
-  "pass": false,
-  "reasons": [
-   "layout: 6 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 55.3 mm below the page body; p1 Check A overflow: problem ends 55.3 mm below the page body ...)"
-  ],
-  "checked": "2026-11-24 22:13"
+  "hash": "7393c50c65bf631d5bb1a544969f24eea23924bd43255cd119832b988b707ecb",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:15"
  },
  "K_Systematic_number_bonds_within_10": {
-  "hash": "08fae9bc3164409c6e9709c1ed57c191f15cc8047a310aa88c08278c344cdcfa",
-  "pass": false,
-  "reasons": [
-   "layout: 8 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 66.3 mm below the page body; p1 Check A overflow: problem ends 66.3 mm below the page body ...)"
-  ],
-  "checked": "2026-11-24 22:12"
+  "hash": "15528d144a90780ae198fe55cb7f058aafc7f915912d71974dd8d3a8ab987580",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:15"
  },
  "G3_Number_line_to_1000": {
   "hash": "a7073acd8ecc297d1bc1cf72fc7f4921c62909495a6bcbfb404f5d2d07ab9bf0",
@@ -955,12 +949,10 @@
   "checked": "2026-11-24 22:21"
  },
  "K_Find_a_part": {
-  "hash": "78d810ca1d10459e199bf7bb988639de1d516c8c9b1c2fff2a2de29aad10971a",
-  "pass": false,
-  "reasons": [
-   "layout: 4 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p6 Exit ticket exit: exit ticket is 151 mm tall, more than half a page (148.5 mm); p6 Exit ticket exit: exit ticket starts 133 mm from the top, not in the bottom half (from 148.5 mm) ...)"
-  ],
-  "checked": "2026-11-24 22:10"
+  "hash": "4cd4aa3b3f7767c6e62189852bbe3d88608693ffc3b3143e209e7794813b7035",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:13"
  },
  "PK_Add_more": {
   "hash": "a9362c525ef4a0482151d491f947002ea19fdea504cad0d42e4442579a262b8b",
@@ -975,12 +967,10 @@
   "checked": "2026-11-24 22:25"
  },
  "K_Fact_families_addition_facts": {
-  "hash": "da4d1741483f2d5d8d2a8bc18310f41373b5e54e9254033592a35db479c2be11",
-  "pass": false,
-  "reasons": [
-   "layout: 7 FAIL (p1  overflow: content runs past the page body (renderer report); p1 Page 1 overflow: block ends 17.4 mm below the page body; p1 Check A overflow: problem ends 17.4 mm below the page body ...)"
-  ],
-  "checked": "2026-11-24 22:09"
+  "hash": "0b1e79ed6ec1529effcabd2dac1377a3a66118dc436d010118dd90bb90c58b14",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 00:12"
  },
  "PK_Composition_of_6_7_and_8": {
   "hash": "c4074e785cf18c030040694562b8ee7b964efb880a42baf0d2a10dd3f291abeb",
@@ -2373,5 +2363,21 @@
    "layout: 7 FAIL (p2 I Do 1 overflow: problem runs past the side of the page; p3 I Do 2 overflow: problem runs past the side of the page; p1 Check C calc: option A cell: 45% of the cell is not grid paper (over 35%) ...)"
   ],
   "checked": "2026-11-25 00:01"
+ },
+ "K_Part_whole_model": {
+  "hash": "a99df52bcd94d7efd781d0922d58488f74efee34b3d084fbd9a46a8e39ad3730",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p3 We Do 1 space: picture uses 43% of the free height in its cell (53 of 122 mm): scale it up)"
+  ],
+  "checked": "2026-11-25 00:14"
+ },
+ "G1_Add_and_subtract_10s": {
+  "hash": "a654417a7747cf3649d247cd6a9e377419a0f2683774d3f74a111e0e11c63fdd",
+  "pass": false,
+  "reasons": [
+   "layout: 4 FAIL (p1 Extra You Do 5 overflow: problem runs past the side of the page; p1 Extra You Do 5 center: answer line off center: 25.3 mm left, 15.5 mm right; p1 Extra You Do 5 overflow: part of the problem crosses its cell edge by 5.2 mm ...)"
+  ],
+  "checked": "2026-11-25 00:16"
  }
 }

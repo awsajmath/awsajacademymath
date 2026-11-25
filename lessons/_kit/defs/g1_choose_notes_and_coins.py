@@ -1,0 +1,182 @@
+"""Grade 1 · Choose notes and coins, taught in dirhams and riyals.
+Sources: WRM Y2 Spring Block 1 (Money) Step 4 teaching slides, worksheet, TA pre-teach, answers and its Guide D teaching
+guide (Curriculum Hub). Choose coins or notes whose values add to a target amount: read each value, choose the biggest
+that fits first, keep a running total, stop at the amount. There is more than one right way. Choose by value, not by
+the number or the size of the coins. Plain dirham coins (1, 5, 10, 25, 50 dh) and riyal notes (QR 1, 5, 10, 50); no
+mixed riyal-and-dirham targets and no exchanging. Test formats practised: "circle all the sets", True / False (Tiny
+counts coins, not values), find 2 ways, a 2-step word problem with its own working grid (multistep=True).
+Year build yb58."""
+from defs._yb58 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, choices)
+from defs._yb36 import tally
+from defs._yb18 import labeled
+from defs._k_w09 import trk
+from defs.g1_count_money_pence import C
+
+M = lambda coins=(), notes=(), price=None: [{"k": "coins", **({"coins": list(coins)} if coins else {}), **({"notes": list(notes)} if notes else {}),
+                                             **({"price": price} if price else {})}]
+
+
+def sets(*groups, per=2):
+    """lettered coin sets A, B, C side by side."""
+    return labeled([C(*g, per=per, k=1.3) for g in groups], gap=40)
+
+
+WARM4 = [
+    calc("6 + 7 =", "13", "Add within 20", "fluency"),
+    Wm(wq("How much money?", C(10, 10, 5)) + big("{B} dh"), "25 dh", "How much money? 10 dh, 10 dh, 5 dh", "Count money", "last week"),
+    Wm(wq("Count the tally marks.", tally(8)) + big("{B}"), "8", "Count the tally marks.", "Tally charts", "last month"),
+    Wm(wq("Find half of 8.") + big("{B}"), "4", "Find half of 8.", "Find a half", "last term"),
+]
+
+L = dict(
+    id="G1_Choose_notes_and_coins", warm_h=30, check_h=46,
+    tools=["coins", "partwhole", "numbertrack"],
+    grade="Grade 1",
+    title="Choose notes and coins",
+    ican="I can choose notes and coins to make an amount.",
+    ccss="2.MD.C.8",
+    wrm="WRM Year 2 · Spring Block 1 · Step 4",
+    prereq=[
+        dict(q=wq("What is this coin worth?", C(25, k=2.0)) + choices(["25 dh", "5 dh"]), a="25 dh", slide="What is this coin worth: 25 dh or 5 dh?"),
+        dict(q=wq("How much money?", C(10, 10, 5, 1)) + big("{B} dh"), a="26 dh", slide="How much money? 10 dh, 10 dh, 5 dh, 1 dh"),
+        dict(q=wq("Count in 5s.", trk([5, 10, 15, None], cell=64, h=60, fs=30)), a="20", slide="Count in 5s: 5, 10, 15, ___"),
+    ],
+    intro=dict(
+        vocab=[("coin", "metal money: dirhams (dh)"), ("note", "paper money: riyals (QR)"), ("value", "how much it is worth")],
+        svg=C(1000, 500, 25, 10, per=2, k=1.5),
+        rule="Read the value of each coin. Choose the biggest that fits. Add as you go. Stop at the amount.",
+        stem="I choose ___ because it has a value of ___.",
+    ),
+    ido=[
+        dict(prompt="Circle notes that make QR 15.", svg=C(1000, 500, 500, 100, per=2), work=big("QR 10 + QR {B} = QR 15"),
+             a="QR 10 and QR 5", notes="Read each value: QR 10, QR 5, QR 5, QR 1. Biggest first: QR 10. 10 and 5 more make 15. Circle QR 10 and one QR 5."),
+        dict(prompt="Circle coins that make 35 dh.", svg=C(25, 10, 10, 5, 1, per=3), work=fr("{B} dh + {B} dh = 35 dh"),
+             a="25 dh and 10 dh", notes="Biggest first: 25. Count on: 25, 35. Stop. SAY: “I choose 25 dh and 10 dh because their values make 35 dh.”"),
+        dict(prompt="Find 2 ways to make 40 dh.", svg=C(25, 10, 10, 10, 10, 5, per=3), work=frs("Way 1: {B}", "Way 2: {B}"),
+             a="25 + 10 + 5; 10 + 10 + 10 + 10", notes="Way 1: 25, 35, 40. Way 2: 10, 20, 30, 40. Both are right: there is more than one way."),
+    ],
+    wedo=[
+        dict(prompt="Circle coins that make 30 dh.", svg=C(25, 10, 10, 10, 5, 1, per=3), work=fr("I choose {B}"), a="25 + 5, or 10 + 10 + 10"),
+        dict(prompt="Circle notes that make QR 20.", svg=C(1000, 1000, 500, 100, per=2), work=big("QR 10 + QR {B} = QR 20"), a="QR 10 and QR 10"),
+        dict(prompt="Tiny says: “3 coins make 3 dh.” Circle True or False.", svg=C(1, 5, 10), work=TF + fr("The coins make {B} dh."),
+             a="False. The values make 1 + 5 + 10 = 16 dh."),
+        dict(wide=True, prompt="Circle all the sets that make 60 dh.", svg=sets((50, 10), (25, 25, 10), (10, 10, 10, 10, 10)),
+             work=choices(["A", "B", "C"]), a="A and B (C makes 50 dh)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle coins that make 15 dh.", svg=C(10, 5, 5, 1, 25, per=3), work=fr("I choose {B}"), a="10 + 5"),
+        dict(stars=1, prompt="Circle notes that make QR 6.", svg=C(500, 100, 100, 1000, per=2), work=big("QR {B} + QR {B} = QR 6"), a="QR 5 and QR 1"),
+        dict(stars=1, prompt="Circle coins that make 50 dh.", svg=C(25, 25, 10, 5), work=fr("I choose {B}"), a="25 + 25"),
+        dict(stars=2, wide=True, prompt="Circle all the sets that make 75 dh.", svg=sets((50, 25), (25, 25, 25), (50, 10, 10)),
+             work=choices(["A", "B", "C"]), a="A and B (C makes 70 dh)"),
+        dict(stars=2, prompt="Find 2 ways to make 20 dh.", svg=C(10, 10, 5, 5, 5, 5, per=3), work=frs("Way 1: {B}", "Way 2: {B}"),
+             a="10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)"),
+        dict(stars=2, prompt="Tiny says: “These 3 coins make 3 dh.” Circle True or False.", svg=C(25, 5, 1), work=TF + fr("The coins make {B} dh."),
+             a="False. 25 + 5 + 1 = 31 dh."),
+        dict(stars=3, prompt="A pen costs 60 dh. Pay with 2 coins. Which 2 coins?", work=fr("{B} dh and {B} dh"), a="50 dh and 10 dh"),
+        dict(stars=3, prompt="Sara has QR 10 and QR 5. She needs QR 20. Which note does she still need?", svg=C(1000, 500, per=2),
+             work=fr("She needs QR {B} more."), a="10 + 5 = 15; 20 − 15 = 5: a QR 5 note", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle coins that make 35 dh.", svg=C(25, 10, 5, 5, 1, per=5), work=fr("I choose {B}"), a="25 + 10, or 25 + 5 + 5"),
+        dict(wide=True, prompt="Find 2 ways to make QR 10.", svg=C(1000, 500, 500, 100, 100, per=5), work=frs("Way 1: {B}", "Way 2: {B}"),
+             a="QR 10; QR 5 + QR 5"),
+    ],
+)
+L["student_intro"] = "In this lesson we will choose notes and coins to make an amount. There is more than one way."
+finish_warm(L, WARM4, "Read every box aloud. Give a number track for box 1, real coins for box 2, sticks to make tallies for box 3 and 8 counters to share for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 1 · Step 4 · Choose notes and coins"
+L["guide_url"] = "https://drive.google.com/file/d/10Bw-4dnUgNuQI2CL4c9iAZPaLXrLIPq3/view"
+L["guide"] = guide(
+    one="We choose notes or coins whose values add to an amount, and there are many right ways: “I choose ___ because it has a value of ___.”",
+    dnm="choose by value, not by how many coins or how big they look. Biggest first, count on, stop at the amount. Praise every right way.",
+    model="Real (plastic) dirham coins and riyal notes sorted by value; circle a group; count on from the biggest.",
+    avoid="Insisting on one answer; mixing riyals and dirhams in one amount; exchanging (100 dh = QR 1 comes later).",
+    strands=["add within 20 (fluency)", "count money (last week)", "tally charts (last month)", "find a half (last term)"],
+    checks=["Knows a 25 dh coin.", "Counts 10, 10, 5, 1: 26 dh.", "Counts in 5s to 20."],
+    gate="children must know each coin's value and count a mixed set. Without value, choosing is guessing: sort real coins by value first.",
+    vocab=[("coin", "metal money: dirhams (dh)"), ("note", "paper money: riyals (QR)"), ("value", "how much it is worth")],
+    words=["“Choose coins to make ___.”", "“Why did you choose those? What is their value?”", "“Biggest first. Count on. Stop.”",
+           "“Can you make it a different way?”"],
+    routine="Read the amount, read each value, choose the biggest that fits, count on, stop at the amount, say the stem.",
+    route=["Recap: count a mixed set of coins.", "Choose notes: QR 15.", "Choose coins: 35 dh, biggest first.", "Find 2 ways to make 40 dh.",
+           "Practice: circle a set; circle all the sets.", "Then: Tiny counts coins, not values."],
+    ido_watch=["<b>Counts coins, not values (3 coins = 3 dh):</b> “Read each value. Add the values.”", "<b>Goes past the amount:</b> “Count on. Stop at 35.”"],
+    talk="Partner A names the amount; partner B chooses real coins and says the stem. Then find another way.",
+    wedo_watch=["<b>Agrees with Tiny:</b> “Read each coin: 1, 5, 10. Add them.”", "<b>Circles only one set:</b> “Circle all. Check each set.”"],
+    stuck="Give real coins sorted by value. Forced choice: “10 dh or 1 dh to help make 30?”",
+    indep="Real coins and notes on every table. Read each problem aloud. Check every child's first ★ problem within 2 minutes.",
+    skip="Protect: choose coins to make an amount and say why. Leave the Tiny items and the word problems until it is secure.",
+    exits=["25 + 10 (or 25 + 5 + 5).", "QR 10; QR 5 + QR 5."],
+    show="Write “40 dh”. “Mona uses 4 coins. Ali uses 3 coins. Both are right. How?”",
+    stems="“I choose ___ because it has a value of ___.” “Another way is ___.” “The coins make ___ dh.”",
+    support="Plastic dirham coins and riyal notes, a sorting tray by value, a number track to 100.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: coin, note, value.",
+                      point="Each coin or note has a value; we add the values, not the number of coins. Many sets can have the same total value.",
+                      ell="Hold up each coin: “This coin has a value of 25 dirhams.” Children echo. Point to the number on it.",
+                      student="“I choose 25 dh and 10 dh because they make 35 dh.” Rehearse: choral, partner, on your own.",
+                      tier2="Give real coins sorted in a tray by value, biggest on the left.",
+                      watch="Children who pick the biggest-looking coin. Response: “Read the number. That is the value.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read a coin.", "The number on the coin is its value: 25 dh.", ["Read the number.", "Circle 25 dh."],
+          "Frame: “This coin has a value of 25 dirhams.”", "Hold a real coin.", "Circling 5 dh. Response: “Read the number on it.”", tools=M([25])),
+        N("In this problem we count a mixed set.", "Count on from the biggest: 10, 20, 25, 26.", ["Start with 10.", "Count on: 20, 25, 26."],
+          "Frame: “There are 26 dirhams.”", "Touch each coin as you count.", "Writing 4 (counted coins). Response: “Add the values.”", tools=M([10, 10, 5, 1])),
+        N("In this problem we count in 5s.", "5, 10, 15, 20.", ["Say the 5s.", "Write 20."], "Choral count in 5s.", "Show 5 fingers each time.",
+          "Writing 16. Response: “Jump 5, not 1.”", tools=[{"k": "numbertrack", "from": 0, "to": 25}]),
+    ],
+    "ido": [
+        N("In this problem we choose notes.", "QR 10 is the biggest that fits; QR 10 and QR 5 make QR 15.", ["Read each note.", "Choose QR 10.", "Add QR 5: QR 15."],
+          "Frame: “I choose QR 10 and QR 5.”", "Use real notes.", "Choosing QR 5 + QR 5 + QR 1 (QR 11). Response: “Count on. Is it 15?”",
+          say="“Biggest first. Count on. Stop.”", tools=M(notes=[10, 5, 5, 1], price="QR 15")),
+        N("In this problem we choose coins.", "25 is the biggest that fits; 25 and 10 make 35.", ["Choose 25 dh.", "Count on 10: 35.", "Stop."],
+          "Frame: “I choose 25 dh because it has a value of 25.”", "Use real coins.", "Circling 4 coins. Response: “Add the values, not the coins.”",
+          tools=M([25, 10, 10, 5, 1], price="35 dh")),
+        N("In this problem we find 2 ways.", "Many sets make 40: 25 + 10 + 5, or 10 + 10 + 10 + 10.", ["Way 1: start with 25.", "Way 2: use only 10s.", "Check each makes 40."],
+          "Frame: “Another way is ___.”", "Make each way with real coins.", "Thinking only one is right. Response: “Both make 40. Both are right.”",
+          student="“Another way is 10, 10, 10, 10.”", tools=M([25, 10, 10, 10, 10, 5], price="40 dh")),
+    ],
+    "wedo": [
+        N("In this problem we choose coins for 30 dh.", "25 + 5 = 30, or 10 + 10 + 10 = 30.", ["Biggest first: 25.", "Count on: 30.", "Or use 10s."],
+          "Frame: “I choose ___.”", "Real coins.", "Choosing 25 + 10. Response: “Is that 30? Count on.”", tools=M([25, 10, 10, 10, 5, 1], price="30 dh")),
+        N("In this problem we choose notes for QR 20.", "QR 10 + QR 10 = QR 20.", ["Choose QR 10.", "Count on 10: 20."],
+          "Frame: “I choose 2 QR 10 notes.”", "Real notes.", "Choosing QR 10 + QR 5 + QR 1. Response: “That is 16.”", tools=M(notes=[10, 10, 5, 1], price="QR 20")),
+        N("In this problem we check Tiny.", "Tiny counted the coins. The values make 1 + 5 + 10 = 16 dh.", ["Read each value.", "Add: 16.", "Circle False."],
+          "Frame: “The coins make 16 dh.”", "Real coins: read each one aloud.", "Circling True. Response: “Read each value.”", tools=M([1, 5, 10])),
+        N("In this problem we circle all the sets.", "A: 50 + 10 = 60. B: 25 + 25 + 10 = 60. C: 50. So A and B.", ["Count A.", "Count B.", "Count C."],
+          "Frame: “___ makes 60 dh.”", "One set at a time; cover the others.", "Circling only A. Response: “Check every set.”", tools=M([50, 10], price="60 dh")),
+    ],
+    "youdo": [
+        N("In this problem we choose coins for 15 dh.", "10 + 5 = 15.", ["Biggest that fits: 10.", "Add 5: 15."], "Frame: “I choose ___.”",
+          "Real coins.", "Choosing 25. Response: “Is 25 more than 15?”", tell="“The 25 dh coin is too big.”", tools=M([10, 5, 5, 1, 25], price="15 dh")),
+        N("In this problem we choose notes for QR 6.", "QR 5 + QR 1 = QR 6.", ["Choose QR 5.", "Add QR 1: 6."], "Frame: “I choose QR 5 and QR 1.”",
+          "Real notes.", "Choosing QR 10. Response: “Too big.”", tell="“Biggest that fits first.”", tools=M(notes=[5, 1, 1, 10], price="QR 6")),
+        N("In this problem we choose coins for 50 dh.", "25 + 25 = 50.", ["Choose 25.", "Count on 25: 50."], "Frame: “I choose ___.”",
+          "Real coins.", "Choosing all 4 coins (65). Response: “Stop at 50.”", tell="“Stop when you reach 50.”", tools=M([25, 25, 10, 5], price="50 dh")),
+        N("In this problem we circle all the sets.", "A: 75. B: 75. C: 70. So A and B.", ["Count each set.", "Circle every set that makes 75."],
+          "Frame: “___ makes 75 dh.”", "One set at a time.", "Circling C. Response: “Count again: 50, 60, 70.”",
+          tell="“There may be more than 1.”", tools=M([50, 25], price="75 dh")),
+        N("In this problem we find 2 ways to make 20 dh.", "10 + 10, 10 + 5 + 5, or 5 + 5 + 5 + 5.", ["Find one way.", "Find a different way."],
+          "Frame: “Another way is ___.”", "Real coins.", "Writing the same way twice. Response: “Use different coins.”",
+          tell="“2 different ways.”", tools=M([10, 10, 5, 5, 5, 5], price="20 dh")),
+        N("In this problem we check Tiny.", "25 + 5 + 1 = 31 dh, not 3.", ["Read each value.", "Add: 31.", "Circle False."],
+          "Frame: “The coins make 31 dh.”", "Read each coin aloud.", "Circling True. Response: “Is it the number of coins?”",
+          tell="“Add the values, not the coins.”", tools=M([25, 5, 1])),
+        N("In this problem we pay with 2 coins.", "50 + 10 = 60.", ["Biggest that fits: 50.", "What makes 60? 10."], "Frame: “I pay with ___ and ___.”",
+          "Real coins.", "Choosing 25 + 25 (50). Response: “Is that 60?”", tell="“Only 2 coins.”", reveals="Chooses under a rule. Skip if overloaded.",
+          tools=M([50, 25, 10, 5], price="60 dh")),
+        N("In this problem we find what is missing.", "Sara has 10 + 5 = 15. 15 and 5 more make 20: a QR 5 note.", ["Count Sara's notes: 15.", "Count on to 20: 5.", "She needs QR 5."],
+          "Pre-teach “still need”. Frame: “She needs QR ___ more.”", "Real notes; count on.", "Writing QR 20. Response: “How much does she have already?”",
+          tell="“Count what she has first.”", reveals="2-step money problem. Skip if overloaded.", tools=M(notes=[10, 5], price="QR 20")),
+    ],
+    "exit": [
+        N("In this problem we choose coins for 35 dh.", "25 + 10 or 25 + 5 + 5.", ["Biggest first.", "Count on."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Choosing by number of coins. Note it.", reveals="Chooses by value to a target."),
+        N("In this problem we find 2 ways.", "QR 10; QR 5 + QR 5 (or with QR 1 notes).", ["Find one way.", "Find another."], "Read the question aloud.",
+          "Read aloud.", "One way only. Note it.", reveals="Sees more than one way."),
+    ],
+})

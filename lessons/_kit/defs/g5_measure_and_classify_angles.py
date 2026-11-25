@@ -30,8 +30,8 @@ L = dict(
     ccss="4.MD.C.5, 4.MD.C.6",
     wrm="WRM Year 6 · Summer Block 1 · Step 1",
     prereq=[
-        dict(q=wq("A right angle measures", None, "{B}°"), a="90", slide="A right angle is ___°"),
-        dict(q=wq("A straight line measures", None, "{B}°"), a="180", slide="A straight line is ___°"),
+        dict(q=wq("Write the degrees in a right angle.", None, "{B}°"), a="90", slide="A right angle is ___°"),
+        dict(q=wq("Write the degrees in a straight line.", None, "{B}°"), a="180", slide="A straight line is ___°"),
         dict(q='<p class="big">180 − 146 =</p>', a="34", slide="180 − 146 = ___", calc=True),
     ],
     intro=dict(

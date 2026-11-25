@@ -8,7 +8,7 @@ formats practised: write the name, circle all, circle 1 answer (a, b, c), True /
 Pictures are our own. Year build yb57."""
 from defs._yb47 import N, attach, finish_warm, guide, gd, wq, fr, frs, big, calc, Wm, TF, pick, clock, dotpaper
 from defs._yb38 import mc
-from defs._yb36 import finish, bar_parts
+from defs._yb36 import finish, bar_parts, SF
 from defs._yb57 import pshape, shape_row, shape_grid
 
 SH = lambda *names: {"k": "shapes2d", "shapes": list(names), "show": ["sides", "vertices"]}
@@ -18,7 +18,7 @@ NAME = fr("It is a {B}.")
 WARM4 = [
     calc("6 × 3 =", "18", "Times tables", "fluency"),
     Wm(wq("Write the time.", clock(4, 15, r=96), "{B}"), "4:15", "What time does the clock show?", "Time", "last month"),
-    Wm(wq("What fraction is shaded?", bar_parts(2, 1, w=220, h=70)) + fr("1/{S}"), "1/2", "What fraction is shaded?", "Fractions", "last week"),
+    Wm(wq(f"Is {SF(1, 2)} shaded? Circle.", bar_parts(2, 1, w=220, h=70)) + f'<p class="frame">{pick("Yes", "No")}</p>', "Yes", "Is 1 half shaded?", "Fractions", "last week"),
     dict(q='<p class="big">52 − 17 =</p>', a="35", slide="52 − 17 = ___ (column method)", strand="Subtract 2-digit numbers",
          when="last term", calc=True),
 ]

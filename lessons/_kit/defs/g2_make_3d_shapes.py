@@ -68,7 +68,7 @@ L = dict(
              svg=skeleton("cuboid", 150), work=frs("1. {B} edges", "2. {B} straws"), a="12; 24", multistep=True),
         dict(stars=3, prompt="Ali has 10 straws and 6 clay balls. Can Ali make a square-based pyramid? Circle Yes or No. Explain.",
              svg=solid("pyramid", 110), work=fr(pick("Yes", "No")) + fr("A pyramid needs {B} straws and {B} clay balls."),
-             a="Yes. It needs 8 straws and 5 clay balls.", multistep=True),
+             a="Yes. It needs 8 straws and 5 clay balls.", multistep=False),
         dict(stars=3, prompt="Annie turns a rectangular prism. Is it a new shape? Circle Yes or No. Explain.",
              svg=row_pics([solid("cuboid", 120), solid("tall", 120)]), work=fr(pick("Yes", "No")) + fr("It is the {B} shape, turned."),
              a="No. It is the same shape, turned: the edges are the same lengths."),
