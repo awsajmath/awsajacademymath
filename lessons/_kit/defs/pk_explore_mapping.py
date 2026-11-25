@@ -1,0 +1,236 @@
+"""PK4 · Explore mapping (Summer Block 5).
+Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 8: the teaching slides (a map of a school seen from
+above: "What can you see on the map?", "I can see a playground / school / car park.", "The playground is next to the
+school.", "The playground is below the car park.", "The car park is above the road."; Your turn: explore aerial maps of
+the local area and find the school), the step page (notes and guidance, key questions "What can you see on the map?",
+"Where is ___?", "Can you follow my map to ___?", stem "I can see ___.", adult-led activities: story maps (What the
+Ladybird Heard, Me on the Map), maze maps (The Secret Path), aerial maps of the local area, a world map with small-world
+animals) and its Guide D teaching guide. The map is redrawn as a school in Qatar (car park, road, school, playground,
+football pitch, a garden with palm trees)."""
+import svg
+from lessons import _gd
+from defs._w07_k import _w
+from defs._pk_a import (one, choose, frame, side, stack, line_of, grid_of, pos, balance, container, pattern, INK, BLU)
+from defs._pk_b9d import school_map, table_views, ROUTE_GARDEN, ROUTE_PITCH
+
+V = lambda s: f'<div class="vis">{s}</div>'
+F = lambda s: frame(s, pad=8)
+M = lambda **k: school_map(**k)
+
+
+def _next(kinds, s=62, gap=12):
+    """a picture pattern in a row, then a dashed box with ? (no white fill: it is not a box to write in)."""
+    q = svg._svg(s + 8, s + 8, f'<rect x="4" y="4" width="{s}" height="{s}" rx="8" fill="none" stroke="{BLU}" stroke-width="3" stroke-dasharray="8 6"/>'
+                               f'<text x="{4+s/2}" y="{4+s*0.72}" font-family="Andika, sans-serif" font-size="{s*0.6}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+    return side(line_of(kinds, len(kinds), s=s, gap=gap), q, gap=gap)
+
+L = dict(
+    id="PK_Explore_mapping", warm_h=30, check_h=46,
+    tools=["gridmap", "grid", "position", "objects", "shapes3d"],
+    grade="PK4",
+    title="Explore mapping",
+    ican="I can find places on a map.",
+    ccss="K.G.A.1",
+    wrm="WRM Reception · Summer Block 5 · Step 8",
+    warm_domains=["Number", "Mass"],
+    warm=[
+        dict(low=dict(q=f'Count the flowers.{V(grid_of("flower", 7, per=4, s=64, gap=18))}', a="7", slide="Count the flowers."),
+             high=dict(q=f'Circle the <b>heavier</b> one.{V(balance("ball", "brick", heavy="right"))}', a="the brick (its side is down)", slide="Circle the heavier one.")),
+        dict(low=dict(q=f'Circle what comes next.{V(stack(_next(["apple", "banana", "apple", "banana"]), choose(["apple", "banana"], s=64, write=False), gap=14))}',
+                      a="the apple", slide="Apple, banana, apple, banana. Circle what comes next."),
+             high=dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0.5, s=120), container("cup", 1, s=120), container("cup", 0, s=120), gap=30))}',
+                       a="the middle cup", slide="Circle the full cup.")),
+    ],
+    prereq=[
+        dict(q=f'Circle the table seen from <b>above</b>.{V(side(F(table_views()[0]), F(table_views()[1]), gap=24))}',
+             a="the right picture (the table top with 2 plates)", slide="A bird looks down. Circle the table seen from above."),
+        dict(q=f'Circle the ball <b>next to</b> the box.{V(side(F(pos("ball", "in", "box", W=200, H=160)), F(pos("ball", "next", "box", W=200, H=160)), gap=24))}',
+             a="the right picture (the ball is next to the box)", slide="Circle the ball next to the box."),
+    ],
+    intro=dict(
+        vocab=[("map", "a picture of a place from above"), ("above", "higher on the map"), ("below", "lower on the map")],
+        svg=M(),
+        rule="A map shows a real place from above.",
+        stem="I can see a ___.",
+    ),
+    ido=[
+        dict(prompt="Find things on the map.", svg=M(rings=["playground"]),
+             a="“I can see a playground.”",
+             notes="SAY: 'This is a map of a school. A bird looks down from the sky.' Point to the playground. SAY: 'I can see a playground.' "
+                   "Touch the slide and the round climbing frame. Children say it with you."),
+        dict(prompt="Find the playground next to the school.", svg=M(hand="school"),
+             a="“The playground is next to the school.”",
+             notes="Point to the school, then the playground. SAY: 'The playground is next to the school. They are side by side.' "
+                   "Children put 2 hands side by side: next to. All say the sentence."),
+    ],
+    wedo=[
+        dict(prompt="Find the parking lot.", svg=M(hand="car park"),
+             a="“I can see a parking lot.” It has cars in it.",
+             notes="ASK: 'What else can you see?' Take answers: road, cars, trees, soccer field. A child comes and points to the parking lot. "
+                   "Count the cars together. All say: 'I can see a parking lot.'"),
+        dict(prompt="Explain where the parking lot is.", svg=M(rings=["car park", "road"]),
+             a="“The parking lot is above the road.”",
+             notes="Trace from the road up to the parking lot with a finger. SAY: 'On the map, above means higher on the page.' "
+                   "ASK: 'Where is the parking lot?' Children answer: 'The parking lot is above the road.'"),
+        dict(prompt="Find the palm trees.", svg=M(hand="garden"),
+             a="“The garden is next to the parking lot.” It is above the road.",
+             notes="ASK: 'What can you see here?' (palm trees, a garden) 'Where is the garden?' Forced choice: 'Next to the parking lot or below the school?' "
+                   "All say: 'The garden is next to the parking lot.'"),
+        dict(prompt="Show the way from the school to the garden.", svg=M(route=ROUTE_GARDEN),
+             a="out of the school door, along the path, over the crossing, to the garden",
+             notes="Start at the dot by the school door. Trace the dashed line with a finger: 'Out of the door, along the path, over the crossing, to the garden.' "
+                   "Children trace in the air. ASK: 'Can you follow my map to the garden?'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the playground.", svg=M(), a="the playground (the orange place with the slide), below the road"),
+        dict(stars=1, prompt="Circle the parking lot.", svg=M(), a="the parking lot (the gray place with the cars), at the top"),
+        dict(stars=2, prompt="Circle the place next to the parking lot.", svg=M(), a="the garden with the palm trees (top right)"),
+        dict(stars=3, prompt="Draw a line from the school to the soccer field.", svg=M(), a="a line out of the school door, along the path, down to the soccer field (at the bottom)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="1. Find 1 thing on the map. 2. Find the road.", svg=M(), work="", multistep=False,
+             a="names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”"),
+    ],
+)
+L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
+
+# ---------- Guide D (Reception Sum B5 Step 8), keyed to problem types ----------
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 5 · Step 8 · Explore mapping"
+L["guide_url"] = "https://drive.google.com/file/d/1WWJHKPsSWUAH3aJua0lRb0YqfSAZrHV9/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A map is a picture of a real place seen from above. Children find places on it and say where they are: “I can see a ___. The ___ is next to / above / below the ___.”</p>
+<div class="dnm"><b>Do not miss:</b> things on the map stand for real things. Link each one to the real place.</div>
+<h4>Key model</h4><p>A map of a school seen from above, next to a photo or a walk of your own school.</p>
+<h4>Avoid</h4><p>Drawing maps (that is a later step). Reading the map as a side picture.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, mass, patterns, capacity.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Circle the table seen from above.</li><li>Circle the ball next to the box.</li></ul>
+<div class="dnm"><b>Gate:</b> if a child cannot say what a thing looks like from above, hold a toy over a model and look down together before the map.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>map</b> = a picture of a place from above</li><li><b>above</b> = higher on the map</li><li><b>below</b> = lower on the map</li></ul>
+<h4>Teacher words</h4><ul><li>“What can you see on the map?”</li><li>“Where is the ___?”</li><li>“Can you follow my map to the ___?”</li></ul>
+<h4>Routine</h4><p>Find it on the map, name it, say where it is. Keep the map on show.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>A bird looks down: “I can see a playground.”</li><li>Point to the school and the playground: “The playground is next to the school.”</li></ol>
+<h4>Watch for</h4><ul><li><b>Reads the map side-on:</b> hold a toy over a model: “What does a bird see?”</li></ul>""",
+    "We Do": """<h4>Whole-class activities</h4><p>Find the parking lot, say it is above the road, find the garden next to the parking lot, then follow a dashed route from the school door to the garden.</p>
+<h4>Watch for</h4><ul><li><b>“Above means up in the sky”:</b> “On the map, above means higher on the page.” Trace it with a finger.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the map. Check every child's first ★ problem within 2 minutes.</p>
+<h4>Skip if overloaded</h4><p>Protect: find and name places on the map. Leave next to (★★) and the route (★★★) until finding places is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>“Tell me 1 thing you can see on this map.” Child names a place.</li><li>“Find the road. Where is it?” Child says: below the parking lot.</li></ul>
+<h4>Show call</h4><p>Show the school map again. “Point to the playground. What is next to it? What can you see above the road?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
+<h4>Sentence stems</h4><p>“I can see a ___.” “The ___ is next to the ___.” “The ___ is above the ___.”</p><h4>Support</h4><p>Show a photo of your own school grounds beside the map.</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 8 slides and adult-led ideas (story maps in What the Ladybird Heard and Me on the Map, maze maps from The Secret Path, aerial maps of the local area, a world map with small-world animals). Materials: a printed school map, an aerial photo or online map of your own school, small-world toys.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Children point first, then circle. Help: touch each flower; say the pattern aloud; push down on 2 real objects; pour water into a real cup.")
+# the school map as a grid map: each place in the square where it is on the map (4 across, 5 up), a bug at the school door
+SCHOOL_GM = {"k": "gridmap", "cols": 4, "rows": 5, "mode": "arrows", "start": [1, 2],
+             "items": [[1, 4, "parking lot"], [3, 4, "garden"], [0, 3, "road"], [3, 3, "road"], [2, 2, "playground"], [2, 0, "soccer field"]]}
+_MAP = [SCHOOL_GM, {"k": "position"}]
+_route = lambda r, show=True: [dict(SCHOOL_GM, route=r, showRoute=show), {"k": "position"}]
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the table seen from above.",
+        steps=["Look at each table.", "Ask: “What does a bird see?”", "A bird sees the top.", "Circle the table top."],
+        tools=[{"k": "shapes3d", "shape": "cuboid"}, {"k": "objects"}],
+        point="From above we see the top of things, like a bird looking down. We cannot see the legs.", say="“A bird looks down. What does it see? Why not the legs?”", ell="Frame: “From above I see the top.” Gesture: hand flat, look down.",
+        tier2="Stand up and look down on a real table with 2 plates.",
+        watch="Circling the side view. Response: “Can a bird see the legs? The top is in the way. Look down.”",
+        stuck="Gate: if from above is not secure, look down on real objects and a model before the map."),
+    _gd(intro="In this problem we find the ball next to the box.",
+        steps=["Look at each ball.", "Ask: “Is it in or next to?”", "Circle the ball next to the box."],
+        tools=[{"k": "position"}, {"k": "objects"}],
+        point="Next to means at the side of something, touching or close.", say="“Where is the ball? How do you know?”", ell="Frame: “The ball is next to the box.” Gesture: 2 hands side by side.",
+        tier2="Put a real ball in a box, then next to it.",
+        watch="Circling the ball in the box. Response: “In is inside. Next to is at the side.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: map, above, below.",
+                       point="A map shows a real place from above. Things on the map stand for real things.",
+                       ell="Pre-teach 3 words: map (show a map), above (hand higher on the page), below (hand lower on the page).",
+                       student="“I can see a ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Show a photo of your own school beside the map. Find one place on both.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we look at a map. What can you see?",
+        steps=["Say: “A bird looks down on the school.”", "Point to the playground.", "Say: “I can see a playground.”"],
+        tools=_MAP,
+        point="A map is a picture from above. Each shape stands for a real place we know.", say="“What can you see on the map? How do you know it is that?”", student="“I can see a playground.”",
+        ell="Frame: “I can see a ___.” Point first, then say.", tier2="Cover all but the playground.",
+        watch="Says “a ball” for the round climbing frame. Response: “It is a climbing frame. From above we see only its top.”"),
+    _gd(intro="In this problem we say where the playground is.",
+        steps=["Point to the school.", "Point to the playground.", "Say: “The playground is next to the school.”"],
+        tools=_MAP,
+        point="On a map, next to means at the side: the playground is at the side of the school.", say="“What is next to the school? How do you know?”", student="“The playground is next to the school.”",
+        ell="Gesture: 2 hands side by side for next to.", tier2="Put 2 counters side by side on the map.",
+        watch="Says “near” or “there”. Response: “Is it at the side of the school? Say the position word: next to.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the parking lot.",
+        steps=["Ask: “What else can you see?”", "A child points to the parking lot.", "Count the cars.", "Say: “I can see a parking lot.”"],
+        tools=_MAP,
+        point="Things on the map stand for real things: small boxes are cars seen from above.", say="“What else can you see? How do you know they are cars?”", student="“I can see a parking lot.”",
+        ell="Frame: “I can see ___.” Name: car, parking lot.", tier2="Show a photo of a car from above.",
+        watch="Calls the cars boxes. Response: “Look down on a toy car. From above it looks like a box like this.”"),
+    _gd(intro="In this problem we say where the parking lot is.",
+        steps=["Find the road.", "Move your finger up the page.", "Find the parking lot.", "Say: “The parking lot is above the road.”"],
+        tools=_MAP,
+        point="On a map, above means higher on the page: the parking lot is higher up the page than the road.", say="“Where is the parking lot? How do you know?”", student="“The parking lot is above the road.”",
+        ell="Gesture: hand higher on the page for above.", tier2="Forced choice: “Above or below the road?”",
+        watch="Thinks above means up in the sky. Response: “On the map, above means higher on the page.” Trace it."),
+    _gd(intro="In this problem we find the palm trees.",
+        steps=["Point to the palm trees.", "Say: “It is a garden.”", "Look at the side: the parking lot.", "Say: “The garden is next to the parking lot.”"],
+        tools=_MAP,
+        point="Next to means at the side: the garden is at the side of the parking lot.", say="“Where is the garden? What is at its side?”", student="“The garden is next to the parking lot.”",
+        ell="Frame: “The ___ is next to the ___.”", tier2="Forced choice: “Next to the parking lot or below the school?”",
+        watch="Says the garden is next to the school. Response: “Put a finger on the garden. What is at its side?”"),
+    _gd(intro="In this problem we follow a map to the garden.",
+        steps=["Start at the dot by the school door.", "Follow the dashed line.", "Go along the path and over the crossing.", "Stop at the garden."],
+        tools=_route("1 up, 2 right, 1 up"),
+        point="We can follow a map to go somewhere: the path shows the way in order.", say="“Can you follow my map to the garden? Where do we go first?”", student="“I go out of the door, along the path, to the garden.”",
+        ell="Say each part as you trace it.", tier2="Walk the route in the real school grounds.",
+        watch="Jumps straight to the garden. Response: “We cannot fly there. Follow the line. Where does it go first?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we find the playground.",
+        steps=["Look at the map.", "Find the slide and the climbing frame.", "Circle the playground."],
+        tools=_MAP,
+        point="Find the playground by what it has: we see the slide from above.", ell="Frame: “I can see a playground.”", tier2="Show a photo of a playground from above first.",
+        tell="“Look for the slide.”",
+        watch="Circling the soccer field. Response: “Is there a slide? The soccer field has goals for football.”"),
+    _gd(intro="In this problem we find the parking lot.",
+        steps=["Look at the map.", "Find the cars.", "Circle the parking lot."],
+        tools=_MAP,
+        point="The parking lot is the whole place where the cars are, seen from above.", ell="Frame: “I can see a parking lot.”", tier2="Put a toy car on the map to help.",
+        tell="“Look for the cars.”",
+        watch="Circling one car. Response: “That is one car. The parking lot is the whole place with the cars.”"),
+    _gd(intro="In this problem we find the place next to the parking lot.",
+        steps=["Find the parking lot.", "Look at its side.", "Circle the place next to it."],
+        tools=_MAP,
+        point="★★ Next to on a map means at the side, not above or below.", ell="Frame: “The garden is next to the parking lot.”", tier2="Put a finger on the parking lot. Slide it to the side.",
+        tell="“Next to is at the side, not below.”",
+        watch="Circling the road (below). Response: “Is the road at the side? Below is lower on the map.”"),
+    _gd(intro="In this problem we draw a line from the school to the soccer field.",
+        steps=["Find the school door.", "Go along the path.", "Go down the path to the soccer field.", "Draw the line."],
+        tools=_route("1 up, 2 right, 3 down, 1 left", show=False),
+        point="★★★ Follow a route on the map: stay on the path, as we would walk.", ell="Frame: “I go along the path to the soccer field.”", tier2="Trace with a finger first, then draw.",
+        tell="“Stay on the path. Do not go over the road.”",
+        watch="Drawing a line across the playground. Response: “Can we walk there? Where is the path? Follow it.”", reveals="Follows a route on a map. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem you tell me about the map.",
+        steps=["Ask: “Tell me 1 thing you can see.”", "Child names a place.", "Ask: “Find the road. Where is it?”", "Child says: “below the parking lot.”"],
+        tools=_MAP,
+        point="Read the map and say where a place is, from another place.", reveals="Names a place on the map; finds the road and says it is below the parking lot. Note who reads the map side-on.",
+        ell="Frame: “I can see a ___.” “The road is ___ the parking lot.”", tier2="Allow pointing first, then a forced choice: above or below.",
+        watch="Saying “up there”. Note it; do not correct during the exit ticket."),
+]): p["guide"] = g
+
+# ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).
+L["warm4"] = [
+    dict(q=f'Count the flowers.{V(grid_of("flower", 7, per=4, s=64, gap=18))}', a="7", slide="Count the flowers.", strand="Number", when="fluency", calc=False),
+    dict(q=f'Circle the <b>heavier</b> one.{V(balance("ball", "brick", heavy="right"))}', a="the brick (its side is down)", slide="Circle the heavier one.", strand="Mass", when="last term", calc=False),
+    dict(q=f'Circle what comes next.{V(stack(_next(["apple", "banana", "apple", "banana"]), choose(["apple", "banana"], s=64, write=False), gap=14))}',
+         a="the apple", slide="Apple, banana, apple, banana. Circle what comes next.", strand="Patterns", when="last week", calc=False),
+    dict(q=f'Circle the <b>full</b> cup.{V(side(container("cup", 0.5, s=120), container("cup", 1, s=120), container("cup", 0, s=120), gap=30))}',
+         a="the middle cup", slide="Circle the full cup.", strand="Capacity", when="last term", calc=False),
+]
+L["student_intro"] = "In this lesson we will find places on a map."

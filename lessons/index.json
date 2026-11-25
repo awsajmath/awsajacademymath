@@ -2373,6 +2373,17 @@
    "ccss": "K.G.B.6"
   },
   {
+   "id": "PK_Deepen_understanding",
+   "grade": "PK",
+   "title": "Deepen understanding",
+   "path": "lessons/pk-deepen-understanding/",
+   "sheet": "lessons/pk-deepen-understanding/sheet.pdf",
+   "extra": "lessons/pk-deepen-understanding/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Reception · Summer Block 6 · Step 1",
+   "ccss": ""
+  },
+  {
    "id": "PK_Describe_position",
    "grade": "PK",
    "title": "Describe position",
@@ -2513,6 +2524,17 @@
    "slides": 17,
    "wrm": "WRM Reception · Spring Block 4 · Step 1",
    "ccss": "K.MD.A.1"
+  },
+  {
+   "id": "PK_Explore_mapping",
+   "grade": "PK",
+   "title": "Explore mapping",
+   "path": "lessons/pk-explore-mapping/",
+   "sheet": "lessons/pk-explore-mapping/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Reception · Summer Block 5 · Step 8",
+   "ccss": "K.G.A.1"
   },
   {
    "id": "PK_Explore_own_pattern_rules",
