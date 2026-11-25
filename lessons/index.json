@@ -839,7 +839,8 @@
    "title": "Number line to 1,000",
    "path": "lessons/g3-number-line-to-1000/",
    "sheet": "lessons/g3-number-line-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-number-line-to-1000/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 3",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
@@ -890,7 +891,8 @@
    "title": "Partition numbers to 1,000",
    "path": "lessons/g3-partition-numbers-to-1000/",
    "sheet": "lessons/g3-partition-numbers-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-partition-numbers-to-1000/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 2",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -921,7 +923,8 @@
    "title": "Represent numbers to 1,000",
    "path": "lessons/g3-represent-numbers-to-1000/",
    "sheet": "lessons/g3-represent-numbers-to-1000/sheet.pdf",
-   "slides": 17,
+   "extra": null,
+   "slides": 16,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 1",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
   },
@@ -1212,6 +1215,7 @@
    "title": "Find fractions equivalent to a unit fraction",
    "path": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
    "sheet": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/sheet.pdf",
+   "extra": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 1",
    "ccss": "4.NF.A.1"
@@ -1319,9 +1323,10 @@
   {
    "id": "G4_Recognise_equivalent_fractions",
    "grade": "G4",
-   "title": "Recognise equivalent fractions",
+   "title": "Recognize equivalent fractions",
    "path": "lessons/g4-recognise-equivalent-fractions/",
    "sheet": "lessons/g4-recognise-equivalent-fractions/sheet.pdf",
+   "extra": "lessons/g4-recognise-equivalent-fractions/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 3",
    "ccss": "4.NF.A.1"
