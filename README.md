@@ -28,4 +28,6 @@ Domain cards on each grade overview expand to show the scheduled lessons and dom
 
 CCSS build list: after a rebuild, run `tools/domain-sequence/ccss_build/ccss_build_list.py index.html preview/docs` and `render_pdfs.js preview/docs` (the six `*-CCSS-Build-Lessons-2026-27.pdf` reports, by unit and build-by date), then `patch_site.py index.html component.js`. The patch puts the dated build list on each grade's Standards tab and the Standards page, and a CCSS BUILD LIST button in each grade header. It is safe to run twice.
 
+AWSAJ pill: resources a grade team sends for a lesson (Grade 1 slides and sheets, KG lesson plans) are listed in `awsaj/index.json` and show in that lesson's paperclip under a maroon AWSAJ pill. Plans written as pages live in `awsaj/<grade>/`; Drive files are linked, not copied (some are paid resources). After any rebuild, and after `patch_site_lessons.py`, run `python3 lessons/_kit/patch_site_awsaj.py index.html awsaj/index.json`. It is safe to run twice.
+
 Lesson tracking: a lesson that is not its grade's own White Rose step (copied in from another grade, or matched to files by its title) is recorded under its title (`grade|-|title`), so it never shares a record with another lesson.
