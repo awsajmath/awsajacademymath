@@ -63,7 +63,8 @@ L = dict(
     id="G1_Make_a_pound", warm_h=30, check_h=46,
     tools=["coins", "numberline", "hundred", "partwhole"],
     grade="Grade 1",
-    title="Make a pound",
+    title="Make a riyal",
+    slug="g1-make-a-pound",  # old title "Make a pound": the slug keeps the live URL
     ican="I can make 1 riyal with coins. 100 dirhams make QR 1.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 8",

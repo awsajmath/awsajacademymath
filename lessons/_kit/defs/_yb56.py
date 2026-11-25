@@ -221,7 +221,7 @@ def symgrid(cols, rows, cells, line, cell=40, write=True, done=False):
 
 
 # ---------------------------------------------------------------- reflection / translation on a coordinate grid
-def mgrid(xmax=10, ymax=10, cell=32, shape=(), image=(), mirror=None, pts=(), write=False, fill="#9ecbe8", ifill="#f6c35a"):
+def mgrid(xmax=10, ymax=10, cell=32, shape=(), image=(), mirror=None, pts=(), write=False, fill="#9ecbe8", ifill="#f6c35a", k=6.0):
     """a first-quadrant grid with a shape (list of (x, y) vertices, blue), an image (yellow) and a mirror line:
     ('x', 5) the vertical line x = 5 or ('y', 4) the horizontal line y = 4, dashed orange."""
     polys = []
@@ -233,7 +233,7 @@ def mgrid(xmax=10, ymax=10, cell=32, shape=(), image=(), mirror=None, pts=(), wr
     if mirror:
         kw["vline" if mirror[0] == "x" else "hline"] = mirror[1]
     if write:
-        return plotgrid(xmax, ymax, cell=cell, polys=polys, pts=list(pts), **kw)
+        return plotgrid(xmax, ymax, cell=cell, k=k, polys=polys, pts=list(pts), **kw)
     return grid_plus(xmax, ymax, cell=cell, polys=polys, pts=list(pts), **kw)
 
 

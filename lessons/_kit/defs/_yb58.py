@@ -280,3 +280,22 @@ def red(s, *words):
     for w_ in words:
         s = _re.sub(r'(<text[^>]*?fill=")[^"]*("[^>]*>)' + _re.escape(w_) + r'(</text>)', r'\g<1>' + RED + r'\g<2>' + w_ + r'\g<3>', s)
     return s
+
+
+def parts_at(dirs, labels, R=200, right=(), whole=None, whole_right=False, fs=34, r=46):
+    """rays from one point at the directions in dirs (degrees, sorted); an angle mark between each pair of next rays
+    (no wrap). whole: a label for the whole angle (a big outer arc). whole_right: the whole is a right angle (a square)."""
+    O = (0, 0)
+    ds = sorted(dirs)
+    segs = [(O, ray(d, R)) for d in ds]
+    marks = []
+    for i in range(len(ds) - 1):
+        marks.append((O, ray(ds[i], R), ray(ds[i + 1], R), labels[i], "right" if i in right else "arc", r + (i % 2) * 16))
+    if whole_right:
+        marks.append((O, ray(ds[0], R), ray(ds[-1], R), None, "right", 34))
+    if whole:
+        marks.append((O, ray(ds[0], R), ray(ds[-1], R), None, "arc", R * 0.72))
+        mid = math.radians((ds[0] + ds[-1]) / 2)
+        lab_pt = (R * 0.92 * math.cos(mid), R * 0.92 * math.sin(mid))
+        return fig(segs, marks, fs=fs, dots=[O], names=[(lab_pt, whole, 0, 0)]).replace(f'fill="{RED}">{whole}<', f'fill="{PURP}">{whole}<')
+    return fig(segs, marks, fs=fs, dots=[O])

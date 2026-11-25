@@ -32,8 +32,8 @@ L = dict(
     prereq=[
         dict(q=wq("Circle the name of the shape.", solid("cube", 120)) + fr(pick("cube", "sphere", "cone")), a="cube", slide="Name the shape."),
         dict(q=wq("Count the faces of a cube.", solid("cube", 120, nums=True)) + big("{B} faces"), a="6", slide="How many faces does a cube have?"),
-        dict(q=wq("Circle the rectangular prism.", solids(["cylinder", "cuboid", "pyramid"], size=90)) + choices(["A", "B", "C"]), a="B",
-             slide="Which one is a rectangular prism?"),
+        dict(q=wq("Circle the name of the shape.", solid("cuboid", 120)) + fr(pick("cylinder", "rectangular prism", "cone")), a="rectangular prism",
+             slide="Name the shape."),
     ],
     intro=dict(
         vocab=[("edge", "where 2 faces meet: a straw"), ("vertex", "a corner where edges meet: a clay ball"), ("face", "a flat surface")],
@@ -121,8 +121,8 @@ attach(L, {
         N("In this problem we count faces.", "A cube has 6 flat faces: top, bottom, front, back and 2 sides.", ["Touch each face.", "Count: 6."],
           "Frame: “A cube has 6 faces.”", "Put a sticker on each face of a real cube.", "Writing 3 (the faces you see). Response: “Count the back too.”",
           tools=[S3("cube", "faces")]),
-        N("In this problem we find a rectangular prism.", "B has 6 rectangle faces: a rectangular prism.", ["Look at each shape.", "Circle B."],
-          "Frame: “B is a rectangular prism.”", "Compare with a real box shape.", "Circling C. Response: “Does C have a point at the top?”", tools=[S3("cuboid", "faces")]),
+        N("In this problem we name a rectangular prism.", "It has 6 rectangle faces: a rectangular prism.", ["Look at the faces.", "Circle rectangular prism."],
+          "Frame: “It is a rectangular prism.”", "Compare with a real box shape.", "Circling cylinder. Response: “Does it have a curved surface?”", tools=[S3("cuboid", "faces")]),
     ],
     "ido": [
         N("In this problem we count a cube frame.", "Straws are edges: 12. Clay balls are vertices: 8.", ["Touch each straw: 12.", "Touch each ball: 8.", "Write both."],

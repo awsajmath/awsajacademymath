@@ -388,12 +388,12 @@
   "checked": "2026-11-24 23:50"
  },
  "G2_Compare_units_inches_feet_yards_cm": {
-  "hash": "ec3299875aff5249a3063e463366783bbc19522889d379f7c997a2be641b26f3",
+  "hash": "c621b635b772d6faabac160920d572e0a4fcd9f236a6ef2f6db40b678091a405",
   "pass": false,
   "reasons": [
-   "layout: 2 FAIL (p2 I Do 1 space: picture uses 44% of the free height in its cell (34 of 78 mm): scale it up; p4 You Do 2 space: picture uses 50% of the free height in its cell (44 of 87 mm): scale it up)"
+   "layout: 1 FAIL (p3 We Do 1 space: picture uses 44% of the free height in its cell (25 of 55 mm): scale it up)"
   ],
-  "checked": "2026-11-24 21:01"
+  "checked": "2026-11-25 00:01"
  },
  "G2_Measure_in_millimetres": {
   "hash": "9110bd1bc4c8b81350a51dded6b0fec31ef9dd86a1bb95d8941cac841296577e",
@@ -2349,5 +2349,29 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-24 23:58"
+ },
+ "G2_Add_and_subtract_10s": {
+  "hash": "b948cb146ba3086d254cf375370fcd531a527d8ce60701d21e97ceae113a0e36",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check B calc: option A cell: 38% of the cell is not grid paper (over 35%))"
+  ],
+  "checked": "2026-11-25 00:00"
+ },
+ "G2_Add_two_numbers_across_a_10": {
+  "hash": "0824296a2e1a80fbc18f121936bb6db7c88e14b1c826c72b82d87e3d6b253068",
+  "pass": false,
+  "reasons": [
+   "layout: 5 FAIL (p4 I Do 2 overflow: problem runs past the side of the page; p0  pages: 6 pages, cap for Grade 2 is 5 (move the rest to Extra Practice); p4 I Do 2 overflow: part of the problem crosses its cell edge by 3.0 mm ...)"
+  ],
+  "checked": "2026-11-25 00:00"
+ },
+ "G2_Add_two_numbers_no_exchange": {
+  "hash": "fff7b069308ebe5dc4a44514d269be789fcb63fb22eb40d234864a6bd1decd07",
+  "pass": false,
+  "reasons": [
+   "layout: 7 FAIL (p2 I Do 1 overflow: problem runs past the side of the page; p3 I Do 2 overflow: problem runs past the side of the page; p1 Check C calc: option A cell: 45% of the cell is not grid paper (over 35%) ...)"
+  ],
+  "checked": "2026-11-25 00:01"
  }
 }

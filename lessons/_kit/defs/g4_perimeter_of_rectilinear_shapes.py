@@ -14,7 +14,7 @@ G = lambda c, r: {"k": "grid", "cols": c, "rows": r}
 BAR = lambda whole, part: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": [part, "?"]}
 
 
-def lab(pts, labels="auto", unit="cm", sc=40, fs=34):
+def lab(pts, labels="auto", unit="cm", sc=50, fs=36):
     """a labeled rectilinear shape; letters a and b are the unknown sides (red)."""
     return red(poly(pts, labels, unit, sc, fs, right=True), "a", "b")
 
@@ -39,7 +39,7 @@ E2 = [(0, 0), (10, 0), (10, 4), (3, 4), (3, 7), (0, 7)]                   # 10, 
 
 def two_rects():
     from defs._yb48 import raw_row
-    return raw_row([lab(Y8, sc=34, fs=30), lab([(0, 0), (6, 0), (6, 4), (0, 4)], [6, 4, None, None], sc=34, fs=30)])
+    return raw_row([lab(Y8, sc=40, fs=32), lab([(0, 0), (6, 0), (6, 4), (0, 4)], [6, 4, None, None], sc=40, fs=32)])
 
 
 WARM4 = [
@@ -73,32 +73,32 @@ L = dict(
     ),
     ido=[
         dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(S1, 46),
-             work=frs("The shape has {B} sides.", "The perimeter is {B} cm."), a="6 sides; 2 + 4 + 3 + 2 + 5 + 6 = 22 cm",
+             work=frs("The shape has {B} sides.", "Perimeter = {B} cm"), a="6 sides; 2 + 4 + 3 + 2 + 5 + 6 = 22 cm",
              notes="Count each side in squares. Start at the top left corner. Mark each side as you count it."),
         dict(prompt="Find a and b. Then find the perimeter.", svg=lab(S2, [4, "a", "b", 5, 10, 8]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "The perimeter is {B} cm."), a="a = 8 − 5 = 3 cm; b = 10 − 4 = 6 cm; 36 cm",
+             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 8 − 5 = 3 cm; b = 10 − 4 = 6 cm; 36 cm",
              notes="a and 5 make the left side, 8: a = 8 − 5 = 3. 4 and b make the bottom, 10: b = 10 − 4 = 6. Then add all 6 sides: 36 cm.",
              multistep=True),
         dict(prompt="Find a and b. Then find the perimeter.", svg=lab(S3, [9, 6, "a", "b", 5, 3]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "The perimeter is {B} cm."), a="a = 9 − 5 = 4 cm; b = 6 − 3 = 3 cm; 30 cm",
+             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 9 − 5 = 4 cm; b = 6 − 3 = 3 cm; 30 cm",
              notes="a and 5 make the top, 9: a = 4. b and 3 make the right side, 6: b = 3. 9 + 6 + 4 + 3 + 5 + 3 = 30 cm.",
              multistep=True),
     ],
     wedo=[
-        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(W1, 44), work=fr("The perimeter is {B} cm."), a="22 cm"),
+        dict(prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(W1, 44), work=fr("Perimeter = {B} cm"), a="22 cm"),
         dict(prompt="Find a.", svg=lab(W2, [8, 5, "a", 3, 3, 2]), work=fr("a = {B} cm"), a="a = 8 − 3 = 5 cm"),
         dict(prompt="Tiny adds 7 + 6 + 3 + 2 = 18. Tiny says: “The perimeter is 18 cm.” Circle True or False.",
-             svg=lab(W3, [7, 6, None, None, 3, 2]), work=TF + fr("The perimeter is {B} cm."), a="False. Tiny left out 2 sides of 4 cm: 26 cm."),
+             svg=lab(W3, [7, 6, None, None, 3, 2]), work=TF + fr("Perimeter = {B} cm"), a="False. Tiny left out 2 sides of 4 cm: 26 cm."),
         dict(prompt="Circle the perimeter.", svg=lab(W4), work=mc(["12 cm", "20 cm", "24 cm", "27 cm"]), a="c) 24 cm"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(Y1, 46), work=fr("The perimeter is {B} cm."), a="18 cm"),
-        dict(stars=1, prompt="Find the perimeter.", svg=lab(Y2, unit="m"), work=fr("The perimeter is {B} m."), a="24 m"),
+        dict(stars=1, prompt="Find the perimeter. 1 square = 1 cm.", svg=gridshape(Y1, 46), work=fr("Perimeter = {B} cm"), a="18 cm"),
+        dict(stars=1, prompt="Find the perimeter.", svg=lab(Y2, unit="m"), work=fr("Perimeter = {B} m"), a="24 m"),
         dict(stars=1, prompt="Find a.", svg=lab(Y3, [3, "a", 4, 3, 7, 7]), work=fr("a = {B} cm"), a="a = 7 − 3 = 4 cm"),
         dict(stars=2, prompt="Find a and b. Then find the perimeter.", svg=lab(Y4, [5, "a", "b", 5, 9, 8]),
-             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "The perimeter is {B} cm."), a="a = 3 cm, b = 4 cm; 34 cm", multistep=True),
-        dict(stars=2, prompt="Find a. Then find the perimeter.", svg=lab(Y5, [3, 4, "a", 4, 3, 7, 9, 7], unit="m", sc=36),
-             work=frs("a = {B} m", "The perimeter is {B} m."), a="a = 9 − 3 − 3 = 3 m; 40 m", multistep=True),
+             work=frs("a = {B} cm&nbsp;&nbsp; b = {B} cm", "Perimeter = {B} cm"), a="a = 3 cm, b = 4 cm; 34 cm", multistep=True),
+        dict(stars=2, prompt="Find a. Then find the perimeter.", svg=lab(Y5, [3, 4, "a", 4, 3, 7, 9, 7], unit="m", sc=46),
+             work=frs("a = {B} m", "Perimeter = {B} m"), a="a = 9 − 3 − 3 = 3 m; 40 m", multistep=True),
         dict(stars=2, prompt="Which sum gives the perimeter? Circle it.", svg=lab(Y6),
              work=mc(["6 + 5", "6 + 3 + 4 + 2 + 2 + 5", "6 + 3 + 2 + 5", "6 × 5"]), a="b) 6 + 3 + 4 + 2 + 2 + 5 = 22 cm"),
         dict(stars=3, prompt="1. Find the area. 2. Find the perimeter.", svg=rect(9, 3),
@@ -108,8 +108,8 @@ L = dict(
              multistep=True),
     ],
     exit=[
-        dict(wide=True, prompt="Find the perimeter.", svg=lab(E1, sc=30, fs=30), work=fr("The perimeter is {B} cm."), a="30 cm"),
-        dict(wide=True, prompt="Find a.", svg=lab(E2, [10, 4, "a", 3, 3, 7], sc=30, fs=30), work=fr("a = {B} cm"), a="a = 10 − 3 = 7 cm"),
+        dict(wide=True, prompt="Find the perimeter.", svg=lab(E1, sc=36, fs=32), work=fr("Perimeter = {B} cm"), a="30 cm"),
+        dict(wide=True, prompt="Find a.", svg=lab(E2, [10, 4, "a", 3, 3, 7], sc=36, fs=32), work=fr("a = {B} cm"), a="a = 10 − 3 = 7 cm"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the perimeter of rectilinear shapes. We find the unknown sides first."

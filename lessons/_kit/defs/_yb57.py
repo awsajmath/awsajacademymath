@@ -215,3 +215,112 @@ def row(pics, gap=40, fs=34, letters=True, valign="bottom"):
         x += w + gap
     out = svg._svg(round(x - gap + 4), round(H + (fs + 14 if letters else 4)), b)
     return W(out) if any('data-write' in p[:200] for p in pics) else out
+
+
+# ---------------------------------------------------------------- G2 / G3 / G4: 2D shapes
+PFILL = ["#cfe0f5", "#fde2c8", "#e6d6f2", "#cfe8c8", "#fff3b0", "#d8f0ee", "#fde2e2"]
+PTS = {
+    "triangle": [(0.8, 0), (1.6, 1.3), (0, 1.3)],
+    "tri_scalene": [(0.35, 0), (1.8, 1.1), (0, 1.1)],
+    "tri_right": [(0, 0), (0, 1.2), (1.5, 1.2)],
+    "square": [(0, 0), (1.2, 0), (1.2, 1.2), (0, 1.2)],
+    "square_turned": [(0.75, 0), (1.5, 0.75), (0.75, 1.5), (0, 0.75)],
+    "rectangle": [(0, 0), (1.9, 0), (1.9, 1.0), (0, 1.0)],
+    "rhombus": [(0.45, 0), (1.5, 0), (1.05, 1.0), (0, 1.0)],
+    "kite": [(0.6, 0), (1.2, 0.45), (0.6, 1.5), (0, 0.45)],
+    "quad": [(0, 0.25), (1.25, 0), (1.55, 1.05), (0.2, 1.25)],
+    "trapezoid": [(0.45, 0), (1.35, 0), (1.8, 1.0), (0, 1.0)],
+    "pentagon": None, "hexagon": None, "octagon": None, "heptagon": None,
+    "pent_irr": [(0, 0.55), (0.55, 0), (1.6, 0.2), (1.35, 1.2), (0.25, 1.25)],
+    "pent_house": [(0, 0.65), (0.75, 0), (1.5, 0.65), (1.5, 1.5), (0, 1.5)],
+    "hex_irr": [(0, 0.55), (0.45, 0), (1.5, 0.05), (1.9, 0.7), (1.25, 1.3), (0.3, 1.15)],
+    "hex_L": [(0, 0), (0.8, 0), (0.8, 0.8), (1.7, 0.8), (1.7, 1.5), (0, 1.5)],
+    "oct_irr": [(0.3, 0), (1.1, 0), (1.1, 0.35), (1.6, 0.35), (1.6, 1.2), (0.6, 1.2), (0.6, 0.8), (0, 0.8)],
+    "cross": [(0.5, 0), (1, 0), (1, 0.5), (1.5, 0.5), (1.5, 1), (1, 1), (1, 1.5), (0.5, 1.5), (0.5, 1), (0, 1), (0, 0.5), (0.5, 0.5)],
+}
+NSIDES = {"pentagon": 5, "hexagon": 6, "heptagon": 7, "octagon": 8}
+
+
+def reg_pts(n, rot=None):
+    rot = (-90 if n % 2 else -90 + 180 / n) if rot is None else rot
+    P = [(math.cos(math.radians(rot + 360 * i / n)), math.sin(math.radians(rot + 360 * i / n))) for i in range(n)]
+    mx, my = min(p[0] for p in P), min(p[1] for p in P)
+    return [(x - mx, y - my) for x, y in P]
+
+
+def _tick(x1, y1, x2, y2, k=1, L=11):
+    """k small equal-side marks across the middle of a side."""
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+    d = math.hypot(x2 - x1, y2 - y1) or 1
+    ux, uy = (x2 - x1) / d, (y2 - y1) / d
+    b = ""
+    for t in range(k):
+        o = (t - (k - 1) / 2) * 8
+        cx, cy = mx + ux * o, my + uy * o
+        b += f'<line x1="{cx - uy * L:.1f}" y1="{cy + ux * L:.1f}" x2="{cx + uy * L:.1f}" y2="{cy - ux * L:.1f}" stroke="{INK}" stroke-width="3"/>'
+    return b
+
+
+def pshape(kind, s=110, fill=None, ticks=False, labels=None, unit="cm", fs=30, sw=4, write=False, i=0, pad=None, out=None):
+    """one polygon: kind = a PTS name, 'pentagon' / 'hexagon' / 'heptagon' / 'octagon' (regular), 'curved_tri'
+    (2 straight sides and 1 curved side), 'open' (not closed) or a list of points. s = pixels per unit.
+    ticks: equal-side marks on every side (regular shapes). labels: one length per side (None = no label) written
+    outside the side with the unit ('7 cm'); out: point the labels away from this center (default the middle)."""
+    fill = fill or PFILL[i % len(PFILL)]
+    if kind == "curved_tri":
+        b = (f'<path d="M14,{14 + s * 1.2:.1f} L{14 + s * 1.5:.1f},{14 + s * 1.2:.1f} L{14 + s * 0.75:.1f},14 '
+             f'Q{14 - s * 0.35:.1f},{14 + s * 0.45:.1f} 14,{14 + s * 1.2:.1f} Z" fill="{fill}" stroke="{INK}" stroke-width="{sw}" stroke-linejoin="round"/>')
+        return svgw(28 + s * 1.5, 28 + s * 1.2, b, write)
+    if kind == "open":
+        b = (f'<polyline points="14,{14 + s * .25:.1f} 14,{14 + s * 1.2:.1f} {14 + s * 1.4:.1f},{14 + s * 1.2:.1f} {14 + s * 0.9:.1f},14" '
+             f'fill="none" stroke="{INK}" stroke-width="{sw}" stroke-linejoin="round"/>')
+        return svgw(28 + s * 1.4, 28 + s * 1.2, b, write)
+    if kind == "circle":
+        b = f'<circle cx="{14 + s * .65:.1f}" cy="{14 + s * .65:.1f}" r="{s * .65:.1f}" fill="{fill}" stroke="{INK}" stroke-width="{sw}"/>'
+        return svgw(28 + s * 1.3, 28 + s * 1.3, b, write)
+    pts = kind if isinstance(kind, list) else (reg_pts(NSIDES[kind]) if kind in NSIDES else PTS[kind])
+    lab_pad = (fs * 2.6 if labels else 0)
+    pad = pad if pad is not None else 14 + lab_pad
+    P = [(pad + x * s, pad + y * s) for x, y in pts]
+    n = len(P)
+    b = (f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" stroke-width="{sw}" '
+         f'stroke-linejoin="round"/>')
+    cx = sum(p[0] for p in P) / n if out is None else pad + out[0] * s
+    cy = sum(p[1] for p in P) / n if out is None else pad + out[1] * s
+    for j in range(n):
+        (x1, y1), (x2, y2) = P[j], P[(j + 1) % n]
+        if ticks:
+            b += _tick(x1, y1, x2, y2)
+        if labels and labels[j] is not None:
+            mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+            d = math.hypot(x2 - x1, y2 - y1) or 1
+            nx, ny = -(y2 - y1) / d, (x2 - x1) / d
+            if (mx - cx) * nx + (my - cy) * ny < 0: nx, ny = -nx, -ny
+            t = f"{labels[j]} {unit}" if unit and not str(labels[j]).endswith(unit) else str(labels[j])
+            off = fs * 0.4 + 10 + abs(nx) * fs * 0.62 * len(t) / 2
+            b += T(mx + nx * off, my + ny * (fs * 0.5 + 10) + fs * 0.36, t, fs)
+    Wd = max(p[0] for p in P) + pad
+    Hd = max(p[1] for p in P) + pad
+    return svgw(Wd, Hd, b, write)
+
+
+def shape_row(kinds, s=70, gap=30, fs=34, letters=True, ticks=False):
+    """shapes side by side (bottoms lined up), letters A, B, C under them."""
+    return row([pshape(k, s, i=j, ticks=ticks) for j, k in enumerate(kinds)], gap=gap, fs=fs, letters=letters)
+
+
+def shape_grid(kinds, per=3, s=64, cw=200, ch=190, fs=32, ticks=False):
+    """shapes in a grid of equal cells (for "circle all"), a letter under each."""
+    b = ""
+    for j, k in enumerate(kinds):
+        p = pshape(k, s, i=j, ticks=ticks)
+        m = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', p)
+        w, h = float(m.group(1)), float(m.group(2))
+        sc = min(1, (cw - 16) / w, (ch - 46) / h)
+        x = (j % per) * cw + (cw - w * sc) / 2
+        y = (j // per) * ch + (ch - 40 - h * sc) / 2
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', p)
+        b += f'<svg x="{x:.1f}" y="{y:.1f}" width="{w * sc:.1f}" height="{h * sc:.1f}" viewBox="0 0 {w} {h}">{inner}</svg>'
+        b += T((j % per) * cw + cw / 2, (j // per) * ch + ch - 8, chr(65 + j), fs)
+    rows = (len(kinds) + per - 1) // per
+    return nc(svg._svg(per * cw, rows * ch, b))

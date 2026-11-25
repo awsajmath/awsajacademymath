@@ -22,7 +22,8 @@ L = dict(
     id="G1_Count_money_pounds_and_pence", warm_h=30, check_h=46,
     tools=["coins", "partwhole", "numbertrack", "hundred"],
     grade="Grade 1",
-    title="Count money - pounds and pence",
+    title="Count money - riyals and dirhams",
+    slug="g1-count-money-pounds-and-pence",  # old title "Count money - pounds and pence": the slug keeps the live URL
     ican="I can count riyals and dirhams and write QR ___ and ___ dh.",
     ccss="2.MD.C.8",
     wrm="WRM Year 2 · Spring Block 1 · Step 3",
