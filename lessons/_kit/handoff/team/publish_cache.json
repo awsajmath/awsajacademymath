@@ -2096,10 +2096,10 @@
   "checked": "2026-11-24 23:05"
  },
  "G2_Subtract_2digit_from_3digit": {
-  "hash": "ccd8db8caad04058d224bfa2278e566ce4424e246b3e0b04ea8718441f5044fe",
+  "hash": "294c8775b9d5ebff81f7318b762c327dae194d5ac14c1a5d665b4982f9935234",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 01:26"
+  "checked": "2026-11-25 02:33"
  },
  "G4_Divide_with_remainders": {
   "hash": "18ac8d6de2935570f5d1057e28e66709a323c80b03ff32335454ac7b5ef6e290",
@@ -2527,46 +2527,37 @@
   "checked": "2026-11-25 02:33"
  },
  "G2_One_step_word_problems_bar_models": {
-  "hash": "a2ef791bdc1fbc8c650921273a3a5b23390978fdcc7245f09673fe12243fab41",
-  "pass": false,
-  "reasons": [
-   "layout: 14 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 4 overflow: problem runs past the side of the page; p4 You Do 4 overflow: problem runs past the side of the page ...)"
-  ],
-  "checked": "2026-11-25 01:25"
+  "hash": "a25c30ede160b4ad4cb0e2fb044a6c6398ba88e014ea98d7398280ef8047c0e0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:33"
  },
  "G2_Subtract_two_numbers_across_a_100": {
-  "hash": "a52538a7a9433c8db70a9292574645a3e5e7517adf5a81096905e290aaf060cb",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p4 You Do 3 calc: option A cell: 45% of the cell is not grid paper (over 35%))"
-  ],
-  "checked": "2026-11-25 01:27"
+  "hash": "89cc0d1437f54fc530bef177f541a9a90bfc17045f7d985c0a5abc79d7812ed0",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:34"
  },
  "G3_Compare_and_order_mixed_numbers": {
-  "hash": "a1b99ee0fe23477b842b7bfb0a2ae5a292e8acbdb29b49d24804ba1aacbf4424",
-  "pass": false,
-  "reasons": [
-   "fraction: 5 slash fraction(s) (slides: \"3/5\" in \"udents work alone. ANSWERS: 2 3/5 2 1/2 | 1 1/4, 1 3/4, 2 1/4\"; slides: \"1/2\" in \"ork alone. ANSWERS: 2 3/5 2 1/2 | 1 1/4, 1 3/4, 2 1/4\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-25 01:27"
+  "hash": "c3d747ef28139f4e0a7148fb00c0cd8c124c315ee196c0b3b450ba1fe42b306f",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:34"
  },
  "G3_Convert_mixed_numbers_to_improper_fractions": {
-  "hash": "c5bacfff59cd3f02bbaf8eec921b755358ffa0953e2fe10e7918ff62d693b208",
+  "hash": "c421e0b1f4b9efae8db9df6513c92d8a1a2246e09a1fca9a825ed34a793235b3",
   "pass": false,
   "reasons": [
    "fraction: 3 slash fraction(s) (slides: \"10/5\" in \"Students work alone. ANSWERS: 10/5 + 3/5 = 13/5\"; slides: \"3/5\" in \"s work alone. ANSWERS: 10/5 + 3/5 = 13/5\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-25 01:27"
+  "checked": "2026-11-25 02:34"
  },
  "G2_Two_step_word_problems": {
-  "hash": "19e0ba800d0dec3ea58578d57da34a572a14e12936f229765f1ba5d6b3213f5c",
-  "pass": false,
-  "reasons": [
-   "layout: 1 FAIL (p2 I Do 1 space: picture uses 50% of the free height in its cell (35 of 71 mm): scale it up)"
-  ],
-  "checked": "2026-11-25 01:27"
+  "hash": "f6f202cde34a6997e2573c640696a262693cbdf9e116b6a043c67979b4b62049",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:34"
  },
  "G3_Count_beyond_1": {
   "hash": "a27933a3f6546fd78cb16b0cb05d2fdbd5a5df7ed31f66b52df48d4c7dde3b79",

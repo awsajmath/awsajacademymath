@@ -1862,7 +1862,8 @@
    "title": "Add two or more fractions",
    "path": "lessons/g3-add-two-or-more-fractions/",
    "sheet": "lessons/g3-add-two-or-more-fractions/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-add-two-or-more-fractions/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 11",
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },

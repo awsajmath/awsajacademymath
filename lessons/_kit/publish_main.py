@@ -32,7 +32,7 @@ DRAFT = os.path.abspath(os.path.join(KIT, '..', '..'))       # drafts working tr
 MAIN = '/home/user/main-wt'
 CACHE = os.path.join(KIT, 'handoff', 'team', 'publish_cache.json')
 PW = '/opt/node-tools/node_modules/playwright'
-GATE_VERSION = 6                                             # bump when the gate changes: every lesson is re-checked
+GATE_VERSION = 7                                             # bump when the gate changes: every lesson is re-checked
 TRAILER = ('Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n'
            'Claude-Session: https://claude.ai/code/session_0155K6GKFMbwnHerygqq1bUz')
 GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
@@ -223,8 +223,7 @@ def check(c):
     reasons = []
     a = audit(c['L'])
     if a: reasons.append(f'audit: {len(a)} missing ({"; ".join(a[:3])}{" ..." if len(a) > 3 else ""})')
-    f = fractions(c)
-    if f: reasons.append(f'fraction: {len(f)} slash fraction(s) ({"; ".join(f[:2])}{" ..." if len(f) > 2 else ""})')
+    # slash fractions no longer block publishing (teacher, 25 Nov); the renderer stacks them anyway
     if reasons:                                   # audit / fraction already fail it: skip the slow render
         return reasons + ['layout: not checked (fix the above first)']
     lf = layout(c['id'])
