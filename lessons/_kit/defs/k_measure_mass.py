@@ -1,0 +1,191 @@
+"""Kindergarten · Measure mass (support block).
+Sources: WRM Y1 Spring Block 5 (Mass and volume) Step 2 teaching slides, worksheet, answers, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). Mass is measured in cubes on a balance scale: add cubes until the scale is
+level, then count the cubes on the other side: “The mass of the apple is 3 cubes.” A tilted scale shows heavier or
+lighter, not the mass. One kind of cube all the way through. No grams yet. Pictures are our own: balance scales with
+everyday objects and red cubes. Test formats: True / False, "circle all that apply". At most 2 number lines per
+problem (K). Year build yb45 (24 Nov)."""
+from defs._yb45 import fr, big_boxes, N, attach, finish_warm, guide, gd, wq, Wm, TF, choices, pick, balance, labeled, W, finish
+from defs._yb01 import group, domino
+from defs._yb18 import towers
+from defs._k_w09 import trk
+
+C = lambda n: ["cube"] * n
+YN = choices(["Yes", "No"])
+SC = lambda l, r: {"k": "scale", "mode": "balance", "left": l, "right": r}
+
+
+def lv(obj, n, s=92, Wd=380):
+    """an object balanced by n cubes (level)."""
+    return balance(obj, C(n), "level", s=s, W=Wd)
+
+
+WARM4 = [
+    Wm(wq("How many apples?", group("apple", 7, s=48, per=4), "{B}"), "7", "Count the apples.", "Count", "fluency"),
+    Wm(wq("What comes next?", trk([16, 17, 18, None], cell=64, h=60, fs=30)), "19", "16, 17, 18, ___", "Count to 20", "last week"),
+    Wm(wq("Circle the heavier one.", balance("melon", "clip", "left", s=70, W=300)) + choices(["melon", "clip"]), "melon",
+       "Which is heavier: the melon or the clip?", "Heavier and lighter", "last month"),
+    Wm(wq("Add.", domino(3, 4, s=36), "3 + 4 = {B}"), "7", "3 + 4 = ___", "Add within 10", "last term"),
+]
+
+L = dict(
+    id="K_Measure_mass", warm_h=30, check_h=48,
+    tools=["scale", "cube", "counters"],
+    grade="Kindergarten",
+    title="Measure mass",
+    ican="I can measure mass with cubes on a balance scale.",
+    ccss="K.MD.A.1, K.MD.A.2 (readiness)",
+    wrm="WRM Year 1 · Spring Block 5 · Step 2",
+    prereq=[
+        dict(q=wq("Circle the heavier one.", balance("book", "pencil", "left", s=70, W=300)) + choices(["book", "pencil"]), a="the book",
+             slide="Which is heavier: the book or the pencil?"),
+        dict(q=wq("Is the scale level?", balance(C(2), C(2), "level", s=70, W=300)) + YN, a="Yes", slide="Is the scale level?"),
+        dict(q=wq("How many cubes?", towers(6, s=34), "{B}"), a="6", slide="Count the cubes."),
+    ],
+    intro=dict(
+        vocab=[("mass", "how heavy something is"), ("balance scale", "the tool we put things on to compare"),
+               ("level", "both sides are the same height")],
+        svg=lv("apple", 3, s=86),
+        rule="Add cubes until the scale is level. Count the cubes. That is the mass.",
+        stem="The mass of the ___ is ___ cubes.",
+    ),
+    ido=[
+        dict(prompt="The scale is level. Count the cubes.", svg=lv("apple", 3), work=fr("{B} cubes"), a="3",
+             notes="Level: the apple and 3 cubes have the same mass."),
+        dict(prompt="The scale is level. Count the cubes.", svg=lv("bottle", 9), work=fr("{B} cubes"), a="9"),
+    ],
+    wedo=[
+        dict(prompt="The scale is level. Count the cubes.", svg=lv("book", 6), work=fr("{B} cubes"), a="6"),
+        dict(prompt="The apple side is down. Is the mass 2 cubes?", svg=balance("apple", C(2), "left"), work=YN,
+             a="No. The apple is heavier than 2 cubes. Add more cubes until it is level."),
+        dict(prompt="The mass of the car is 5 cubes. Draw 5 cubes on the scale.", svg=W(balance("car", [], "level")), work="",
+             a="5 cubes drawn on the empty side."),
+        dict(wide=True, prompt="Circle the heavier one.", svg=labeled([lv("pencil", 2, s=70, Wd=300), lv("book", 7, s=70, Wd=300)], gap=30),
+             work=choices(["pencil", "book"]), a="the book (7 cubes is more than 2 cubes)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the cubes.", svg=lv("bottle", 4), work=fr("{B} cubes"), a="4"),
+        dict(stars=1, prompt="Count the cubes.", svg=lv("ball", 2), work=fr("{B} cubes"), a="2"),
+        dict(stars=1, prompt="Count the cubes.", svg=lv("melon", 8), work=fr("{B} cubes"), a="8"),
+        dict(stars=2, prompt="The mass of the pencil is 3 cubes. Draw 3 cubes on the scale.", svg=W(balance("pencil", [], "level")), work="",
+             a="3 cubes drawn on the empty side."),
+        dict(stars=2, prompt="Tiny says: “The mass of the bag is 5 cubes.” Circle True or False.", svg=balance("bag", C(5), "left"), work=TF,
+             a="False. The bag side is down: the bag is heavier."),
+        dict(wide=True, stars=2, prompt="Circle the heavier one.", svg=labeled([lv("apple", 3, s=70, Wd=300), lv("can", 6, s=70, Wd=300)], gap=30),
+             work=choices(["apple", "can"]), a="the can (6 cubes)"),
+        dict(wide=True, stars=3, prompt="Circle all the scales that show a mass of 4 cubes.",
+             svg=labeled([lv("cup", 4, s=62, Wd=260), balance("cup", C(4), "left", s=62, W=260), lv("ball", 4, s=62, Wd=260)], gap=24),
+             work=choices(["A", "B", "C"]), a="A and C (level). Not B (tilted)."),
+        dict(stars=3, prompt="The book balances 7 cubes. Ali takes away 2 cubes. Which side goes down?", svg=lv("book", 7, s=80),
+             work=choices(["the book", "the cubes"]), a="the book (it is now heavier than 5 cubes)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="The scale is level. Count the cubes.", svg=lv("can", 7, s=80), work=fr("{B} cubes"), a="7"),
+        dict(wide=True, prompt="The ball side is down. Is the mass of the ball 4 cubes?", svg=balance("ball", C(4), "left", s=80), work=YN,
+             a="No. The ball is heavier than 4 cubes."),
+    ],
+)
+L["student_intro"] = "In this lesson we will measure mass with cubes on a balance scale."
+finish_warm(L, WARM4, "Give counters for box 1, a number track for box 2, a balance scale for box 3 and cubes for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 5 · Step 2 · Measure mass"
+L["guide_url"] = ""
+L["guide"] = guide(
+    one="We measure mass by adding cubes until the scale is level: “The mass of the apple is 3 cubes.”",
+    dnm="only a level scale gives the mass. A tilted scale tells heavier or lighter. Count only the cubes on the other side, all the same kind of cube.",
+    model="A real balance scale and one kind of cube (multilink) all lesson.",
+    avoid="Grams, kilograms and dial scales: mass is in cubes only.",
+    strands=["count (fluency)", "count to 20 (last week)", "heavier and lighter (last month)", "add within 10 (last term)"],
+    checks=["The book is heavier.", "The scale is level.", "6 cubes."],
+    gate="if a student cannot tell a level scale from a tilted one, stay on that first: an empty scale, then add one object at a time.",
+    vocab=[("mass", "how heavy something is"), ("balance scale", "the tool we put things on to compare"), ("level", "both sides are the same height")],
+    words=["“How many cubes balance it?”", "“Is the scale level? Then the mass is that many cubes.”", "“Is it down? Add more cubes.”"],
+    routine="Object on one side → add cubes one at a time → stop when level → count the cubes → say the stem.",
+    route=["Apple and 3 cubes: level, so 3 cubes.", "Bottle and 9 cubes: level, so 9 cubes."],
+    ido_watch=["<b>Reads a tilted scale as the mass:</b> “Is it level? Not yet. Add cubes.”",
+               "<b>Counts the apple too:</b> “Count only the cubes.”"],
+    talk="A puts an object on the scale. B adds cubes one at a time and says “level?” each time. Both say the stem.",
+    wedo_watch=["<b>Says the apple is 2 cubes on a tilted scale:</b> “The apple side is down. Is it level?”",
+                "<b>Draws the wrong number of cubes:</b> “Touch and count each cube you drew.”"],
+    stuck="Use a real scale and real cubes. Add one cube at a time and say “down, down, level!”",
+    indep="Check every student's first ★ problem within 2 minutes. A balance scale and cubes on every table. Read each problem aloud.",
+    skip="Protect: count the cubes on a level scale and say the stem. Leave the ★★★ problems until level is secure.",
+    exits=["Can = 7 cubes: reads a level scale.", "Ball down against 4: not 4, heavier than 4 (level vs tilted)."],
+    show="Show an orange that balances 5 cubes. “Tiny says the mass is 6 cubes. True or false? How do you know?” (False: 5.)",
+    stems="“The mass of the ___ is ___ cubes.” “The ___ is heavier than ___ cubes.”",
+    support="A balance scale, multilink cubes, an apple, a book, a cup, a spoon, a can.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: mass, balance scale, level.",
+                      point="When the scale is level, both sides have the same mass, so the cubes tell us the mass of the object.",
+                      ell="Act it out: arms as a scale. One arm down (“heavier”), both arms flat (“level”). Students copy and say the word.",
+                      student="“The mass of the apple is 3 cubes.” Choral, partner, on your own.",
+                      tier2="Add real cubes one at a time to a real scale; stop at level and count together.",
+                      watch="Students who count cubes on a tilted scale. Response: “Is it level yet?”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we find the heavier one.", "The book side went down: the book is heavier.", ["Find the lower side.", "Circle the book."],
+          "Frame: “The book is heavier.”", "Hold a book and a pencil.", "Circling the pencil. Response: “Which side is down?”", tools=[SC(["apple"], ["cube"])]),
+        N("In this problem we look for level.", "Both sides are the same height: level.", ["Look at both sides.", "Same height? Circle Yes."],
+          "Frame: “The scale is level.”", "Hold arms flat: level.", "Circling No. Response: “Is one side down?”", tools=[SC(["cube", "cube"], ["cube", "cube"])]),
+        N("In this problem we count cubes.", "Touch each cube once: 6.", ["Touch and count.", "Write 6."], "Frame: “There are 6 cubes.”",
+          "Move each cube as you count.", "Counting a cube twice. Response: “Touch, count, move.”",
+          stuck="Gate: if level vs tilted is not secure, play with an empty scale first.", tools=[{"k": "counters", "n": 6, "rows": 3}]),
+    ],
+    "ido": [
+        N("In this problem the scale is level.", "Level means the same mass: the apple has the same mass as 3 cubes.", ["Is it level? Yes.", "Count the cubes: 3.", "Say the stem."],
+          "Frame: “The mass of the apple is 3 cubes.”", "Real apple and cubes.", "Counting the apple too. Response: “Count only the cubes.”",
+          say="“How many cubes balance it?”", tools=[SC(["apple"], ["cube"] * 3)]),
+        N("In this problem the bottle is level with 9 cubes.", "Level, so the mass is 9 cubes.", ["Is it level?", "Count the cubes: 9."],
+          "Frame: “The mass of the bottle is 9 cubes.”", "Count the cubes in rows of 3.", "Losing count. Response: “Count each row: 3, 6, 9.”",
+          tools=[SC(["cup"], ["cube"] * 9)]),
+    ],
+    "wedo": [
+        N("In this problem the book is level with 6 cubes.", "Level: 6 cubes.", ["Is it level?", "Count: 6."], "Partner says the stem.",
+          "Count with a finger.", "Writing 5. Response: “Touch each cube.”", tools=[SC(["apple"], ["cube"] * 6)]),
+        N("In this problem the scale is not level.", "The apple side is down: the apple is heavier than 2 cubes, so its mass is more than 2.",
+          ["Is it level? No.", "The apple is down: heavier.", "Circle No."], "Frame: “The apple is heavier than 2 cubes.”",
+          "Add one cube at a time on a real scale.", "Saying 2. Response: “It is not level. Add more cubes.”", tools=[SC(["apple"], ["cube", "cube"])]),
+        N("In this problem we draw cubes.", "The mass is 5 cubes, so 5 cubes make it level.", ["Draw 1 cube.", "Count as you draw to 5."],
+          "Frame: “I drew 5 cubes.”", "Put 5 real cubes on first, then draw them.", "Drawing too many. Response: “Count each one you drew.”",
+          tools=[SC(["car"], ["cube"] * 5)]),
+        N("In this problem we compare 2 masses.", "The book is 7 cubes, the pencil 2 cubes: 7 is more, so the book is heavier.",
+          ["Read each mass.", "Which is more cubes?", "Circle the book."], "Frame: “The book is heavier. 7 is more than 2.”",
+          "Build 2 towers: 2 cubes and 7 cubes.", "Circling the pencil. Response: “Which needs more cubes?”", tools=[SC(["apple"], ["cube"] * 7)]),
+    ],
+    "youdo": [
+        N("In this problem the bottle is level with 4 cubes.", "★ Level: 4 cubes.", ["Is it level?", "Count the cubes.", "Write 4."],
+          "Frame: “The mass of the bottle is 4 cubes.”", "Real scale and cubes.", "Counting the cup. Response: “Only the cubes.”",
+          tell="“Count only the cubes.”", tools=[SC(["cup"], ["cube"] * 4)]),
+        N("In this problem the ball is level with 2 cubes.", "★ Level: 2 cubes.", ["Is it level?", "Count: 2."], "Frame: “The mass of the ball is 2 cubes.”",
+          "Count with a finger.", "Writing 1. Response: “Touch each cube.”", tell="“Check it is level.”", tools=[SC(["cup"], ["cube"] * 2)]),
+        N("In this problem the melon is level with 8 cubes.", "★ Level: 8 cubes.", ["Count the rows: 3, 6.", "Count on: 7, 8."],
+          "Frame: “The mass of the melon is 8 cubes.”", "Cross off each cube as you count.", "Writing 6. Response: “Count the top row too.”",
+          tell="“Cross off each cube.”", tools=[SC(["apple"], ["cube"] * 8)]),
+        N("In this problem we draw 3 cubes.", "★★ The mass is 3 cubes: 3 cubes make it level.", ["Draw 1, 2, 3 cubes.", "Stop at 3."],
+          "Frame: “I drew 3 cubes.”", "Put 3 real cubes first.", "Drawing 4. Response: “Count the cubes you drew.”", tell="“Count as you draw.”",
+          tools=[SC(["cup"], ["cube"] * 3)]),
+        N("In this problem we check Tiny.", "★★ The bag side is down: heavier than 5 cubes, so not 5.", ["Is it level? No.", "Circle False."],
+          "Frame: “False. The bag is heavier.”", "Show it on a real scale.", "Circling True. Response: “Level means the mass. Is it level?”",
+          tell="“Only a level scale shows the mass.”", tools=[SC(["apple"], ["cube"] * 5)]),
+        N("In this problem we compare 2 masses.", "★★ The can is 6 cubes, the apple 3 cubes: the can is heavier.", ["Read each mass.", "Circle the one with more cubes."],
+          "Frame: “The can is heavier. 6 is more than 3.”", "Build towers of 3 and 6.", "Circling the apple. Response: “Which needs more cubes?”",
+          tell="“More cubes means heavier.”", tools=[SC(["apple"], ["cube"] * 6)]),
+        N("In this problem we find every scale that shows 4 cubes.", "★★★ A and C are level with 4 cubes. B is tilted: not 4.",
+          ["Look at each scale.", "Is it level?", "Circle all the level ones."], "Frame: “A is level, so the mass is 4 cubes.”",
+          "Cover the other pictures.", "Circling B. Response: “Is B level?”", tell="“Circle all that apply.”", reveals="Level vs tilted. Skip if overloaded.",
+          tools=[SC(["cup"], ["cube"] * 4)]),
+        N("In this problem we take cubes away.", "★★★ 7 cubes balance the book. Take 2 away: 5 cubes are lighter, so the book side goes down.",
+          ["Take 2 away: 5 cubes.", "Which is heavier now?", "That side goes down."], "Frame: “The book goes down.”",
+          "Do it on a real scale.", "Circling the cubes. Response: “Fewer cubes: lighter. Lighter goes up.”", reveals="Reasons about the tilt. Skip if overloaded.",
+          tell="“Fewer cubes are lighter.”", tools=[SC(["apple"], ["cube"] * 5)]),
+    ],
+    "exit": [
+        N("In this problem the can is level with 7 cubes.", "Level: 7 cubes.", ["Count the cubes."], "Read the sentence aloud.", "Read aloud; no prompting.",
+          "Writing 6 or 8. Note it.", reveals="Reads a level scale."),
+        N("In this problem the ball side is down.", "Not level, so not 4: heavier than 4 cubes.", ["Is it level?", "Circle No."], "Read aloud.",
+          "Read aloud.", "Circling Yes. Note it; reteach level.", reveals="Level vs tilted."),
+    ],
+})
+big_boxes(L)
+finish(L)
