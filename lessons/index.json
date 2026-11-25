@@ -460,6 +460,17 @@
    "ccss": "1.NBT.B.2"
   },
   {
+   "id": "G1_Word_problems_within_20_bar_models",
+   "grade": "G1",
+   "title": "Solve one-step word problems within 20 using bar models",
+   "path": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+   "sheet": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/sheet.pdf",
+   "extra": "lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · #2",
+   "ccss": "1.OA.A.1"
+  },
+  {
    "id": "G1_Sort_2D_shapes",
    "grade": "G1",
    "title": "Sort 2D shapes",
@@ -1143,6 +1154,17 @@
    "ccss": "2.G.A.3, 3.NF.A.1"
   },
   {
+   "id": "G2_Units_of_time",
+   "grade": "G2",
+   "title": "Units of time",
+   "path": "lessons/g2-units-of-time/",
+   "sheet": "lessons/g2-units-of-time/sheet.pdf",
+   "extra": "lessons/g2-units-of-time/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 11",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G2_Use_arrays",
    "grade": "G2",
    "title": "Use arrays",
@@ -1218,6 +1240,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
+   "grade": "G3",
+   "title": "Add up to two 4-digit numbers - no exchange",
+   "path": "lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/",
+   "sheet": "lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/sheet.pdf",
+   "extra": "lessons/g3-add-up-to-two-4-digit-numbers-no-exchange/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 2 · Step 2",
+   "ccss": "3.NBT.A.2, 4.NBT.B.4"
+  },
+  {
    "id": "G3_Calculate_with_money",
    "grade": "G3",
    "title": "Calculate with money (US: dollars & cents)",
@@ -1279,6 +1312,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 7",
    "ccss": "3.NF.A.1, 4.NF.B.3.B"
+  },
+  {
+   "id": "G3_Correspondence_problems",
+   "grade": "G3",
+   "title": "Correspondence problems",
+   "path": "lessons/g3-correspondence-problems/",
+   "sheet": "lessons/g3-correspondence-problems/sheet.pdf",
+   "extra": "lessons/g3-correspondence-problems/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Spring Block 1 · Step 14",
+   "ccss": "3.OA.A.3, 3.OA.D.8"
   },
   {
    "id": "G3_Count_beyond_1",
@@ -1746,6 +1790,17 @@
    "ccss": "4.NBT.A.1, 4.NBT.A.2"
   },
   {
+   "id": "G3_Translate_on_a_grid",
+   "grade": "G3",
+   "title": "Translate on a grid",
+   "path": "lessons/g3-translate-on-a-grid/",
+   "sheet": "lessons/g3-translate-on-a-grid/sheet.pdf",
+   "extra": "lessons/g3-translate-on-a-grid/extra.pdf",
+   "slides": 23,
+   "wrm": "WRM Year 4 · Summer Block 6 · Step 4",
+   "ccss": "4.G.A.1, 5.G.A.1"
+  },
+  {
    "id": "G3_Understand_improper_fractions",
    "grade": "G3",
    "title": "Understand improper fractions",
@@ -1774,6 +1829,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 1",
    "ccss": "3.NF.A.1"
+  },
+  {
+   "id": "G3_Write_money_using_decimals",
+   "grade": "G3",
+   "title": "Write money using decimals",
+   "path": "lessons/g3-write-money-using-decimals/",
+   "sheet": "lessons/g3-write-money-using-decimals/sheet.pdf",
+   "extra": "lessons/g3-write-money-using-decimals/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Summer Block 2 · Step 1",
+   "ccss": "4.MD.A.2, 4.NF.C.6"
   },
   {
    "id": "G4_10_100_1000_10000_100000_more_or_less",
@@ -1806,6 +1872,17 @@
    "slides": 21,
    "wrm": "WRM Year 5 · Summer Block 3 · Step 6",
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
+  },
+  {
+   "id": "G4_Add_whole_numbers_more_than_four_digits",
+   "grade": "G4",
+   "title": "Add whole numbers with more than four digits",
+   "path": "lessons/g4-add-whole-numbers-with-more-than-four-digits/",
+   "sheet": "lessons/g4-add-whole-numbers-with-more-than-four-digits/sheet.pdf",
+   "extra": "lessons/g4-add-whole-numbers-with-more-than-four-digits/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 2 · Step 2",
+   "ccss": "4.NBT.B.4"
   },
   {
    "id": "G4_Calculate_angles_around_a_point",
@@ -1944,6 +2021,17 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #32",
    "ccss": "4.MD.A.1"
+  },
+  {
+   "id": "G4_Decimals_up_to_2_decimal_places",
+   "grade": "G4",
+   "title": "Decimals up to 2 decimal places",
+   "path": "lessons/g4-decimals-up-to-2-decimal-places/",
+   "sheet": "lessons/g4-decimals-up-to-2-decimal-places/sheet.pdf",
+   "extra": "lessons/g4-decimals-up-to-2-decimal-places/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 1",
+   "ccss": "4.NF.C.6"
   },
   {
    "id": "G4_Decompose_a_fraction",
@@ -2184,6 +2272,17 @@
    "ccss": "4.NBT.A.2"
   },
   {
+   "id": "G4_Numbers_to_1000000",
+   "grade": "G4",
+   "title": "Numbers to 1,000,000",
+   "path": "lessons/g4-numbers-to-1000000/",
+   "sheet": "lessons/g4-numbers-to-1000000/sheet.pdf",
+   "extra": "lessons/g4-numbers-to-1000000/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 4",
+   "ccss": "4.NBT.A.2"
+  },
+  {
    "id": "G4_Order_fractions_less_than_1",
    "grade": "G4",
    "title": "Order fractions less than 1",
@@ -2246,6 +2345,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 3",
    "ccss": "4.NF.A.1"
+  },
+  {
+   "id": "G4_Reflection_in_horizontal_and_vertical_lines",
+   "grade": "G4",
+   "title": "Reflection in horizontal and vertical lines",
+   "path": "lessons/g4-reflection-in-horizontal-and-vertical-lines/",
+   "sheet": "lessons/g4-reflection-in-horizontal-and-vertical-lines/sheet.pdf",
+   "extra": "lessons/g4-reflection-in-horizontal-and-vertical-lines/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Summer Block 2 · Step 6",
+   "ccss": "4.G.A.1, 5.G.A.1"
   },
   {
    "id": "G4_Round_within_1000000",
@@ -2405,6 +2515,17 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G5_Compare_and_order_any_integers",
+   "grade": "G5",
+   "title": "Compare and order any integers",
+   "path": "lessons/g5-compare-and-order-any-integers/",
+   "sheet": "lessons/g5-compare-and-order-any-integers/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Autumn Block 1 · Step 6",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2"
+  },
+  {
    "id": "G5_Convert_customary_units_of_length",
    "grade": "G5",
    "title": "Convert customary units of length (inches, feet, yards, miles)",
@@ -2455,6 +2576,17 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 8",
    "ccss": "5.NBT.B.7"
+  },
+  {
+   "id": "G5_Draw_pie_charts",
+   "grade": "G5",
+   "title": "Draw pie charts",
+   "path": "lessons/g5-draw-pie-charts/",
+   "sheet": "lessons/g5-draw-pie-charts/sheet.pdf",
+   "extra": "lessons/g5-draw-pie-charts/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Spring Block 6 · Step 5",
+   "ccss": "4.MD.C.6, 6.RP.A.3"
   },
   {
    "id": "G5_Endofyear_investigation_projects",
@@ -2571,6 +2703,17 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 16",
    "ccss": "5.OA.A.2, 4.NBT.A.3"
+  },
+  {
+   "id": "G5_Multi_step_problems",
+   "grade": "G5",
+   "title": "Multi-step problems",
+   "path": "lessons/g5-multi-step-problems/",
+   "sheet": "lessons/g5-multi-step-problems/sheet.pdf",
+   "extra": null,
+   "slides": 15,
+   "wrm": "WRM Year 6 · Autumn Block 3 · Step 9",
+   "ccss": "5.NF.A.2"
   },
   {
    "id": "G5_Powers_of_10_with_exponents",
@@ -2751,6 +2894,17 @@
    "slides": 17,
    "wrm": "Custom end-of-year lesson · no WRM step",
    "ccss": "5.OA.A.1"
+  },
+  {
+   "id": "G5_Round_any_integer",
+   "grade": "G5",
+   "title": "Round any integer",
+   "path": "lessons/g5-round-any-integer/",
+   "sheet": "lessons/g5-round-any-integer/sheet.pdf",
+   "extra": "lessons/g5-round-any-integer/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 6 · Autumn Block 1 · Step 7",
+   "ccss": "4.NBT.A.3, 5.NBT.A.1"
   },
   {
    "id": "G5_Rules_of_divisibility",
