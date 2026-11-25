@@ -110,11 +110,12 @@ def nl(lo, hi, n, labels="ends", arrows=(), boxes=(), w=700, fs=None, small=0, m
     arrows: values to point at with a red arrow from above (an arrow at a value between marks is fine).
     arrow_labels: letters over the arrows (e.g. "A"). boxes: mark indexes with an empty answer box under them.
     small: small ticks inside each interval (e.g. 1 = one midpoint tick). hl: (i, j) shade intervals i..j in blue."""
-    x0, x1 = 60, w - 60
+    fs = fs or (24 if max(len(fmt(lo)), len(fmt(hi))) > 7 else 27)
+    mg = max(60, max(len(fmt(int(lo))), len(fmt(int(hi)))) * fs * 0.3 + 12)
+    x0, x1 = mg, w - mg
     y = 86
     step = (hi - lo) / n
     pos = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
-    fs = fs or (24 if max(len(fmt(lo)), len(fmt(hi))) > 7 else 27)
     b = ""
     if hl:
         i, j = hl
@@ -123,6 +124,7 @@ def nl(lo, hi, n, labels="ends", arrows=(), boxes=(), w=700, fs=None, small=0, m
           f'<polygon points="{x0 - 40},{y} {x0 - 26},{y - 8} {x0 - 26},{y + 8}" fill="{INK}"/>'
           f'<polygon points="{x1 + 40},{y} {x1 + 26},{y - 8} {x1 + 26},{y + 8}" fill="{INK}"/>')
     write = False
+    placed, rows2 = [], [False]
     for i in range(n + 1):
         x = pos(lo + i * step)
         b += f'<line x1="{x:.1f}" y1="{y - 16}" x2="{x:.1f}" y2="{y + 16}" stroke="{INK}" stroke-width="3"/>'
@@ -134,7 +136,17 @@ def nl(lo, hi, n, labels="ends", arrows=(), boxes=(), w=700, fs=None, small=0, m
         if i in boxes:
             bw = max(fs * 0.62 * len(fmt(int(hi))) + 16, 90)
             xb = min(max(x, bw / 2 + 4), w - bw / 2 - 4)
-            b += f'<rect x="{xb - bw / 2:.1f}" y="{y + 24}" width="{bw:.1f}" height="{fs + 20}" rx="5" fill="white" stroke="#555" stroke-width="2.2" data-cell="1"/>'
+            # row 0 under the line; drop to row 1 when it would touch an end label or the box before it
+            lw_ = lambda v: fs * 0.62 * len(fmt(int(v))) / 2 + 6
+            hit_end = (0 not in boxes and xb - bw / 2 < x0 + lw_(lo)) or (n not in boxes and xb + bw / 2 > x1 - lw_(hi))
+            hit_prev = bool(placed) and placed[-1][1] == 0 and xb - bw / 2 < placed[-1][0] + 4
+            row = 1 if hit_end or hit_prev else 0
+            yb = y + 24 + row * (fs + 30)
+            if row:
+                b += f'<line x1="{x:.1f}" y1="{y + 18}" x2="{xb:.1f}" y2="{yb}" stroke="#888" stroke-width="1.6" stroke-dasharray="4 3"/>'
+                rows2[0] = True
+            placed.append((xb + bw / 2, row))
+            b += f'<rect x="{xb - bw / 2:.1f}" y="{yb}" width="{bw:.1f}" height="{fs + 20}" rx="5" fill="white" stroke="#555" stroke-width="2.2" data-cell="1"/>'
             write = True
         elif lab:
             v = lo + i * step
@@ -145,7 +157,7 @@ def nl(lo, hi, n, labels="ends", arrows=(), boxes=(), w=700, fs=None, small=0, m
               f'<polygon points="{x:.1f},{y - 18} {x - 9:.1f},{y - 32} {x + 9:.1f},{y - 32}" fill="{RED}"/>')
         if arrow_labels:
             b += _t(x, y - 68, arrow_labels[k], 26, RED)
-    out = svg._svg(w, y + fs + 52, b)
+    out = svg._svg(w, y + fs + 52 + (fs + 30 if rows2[0] else 0), b)
     return W(out) if write else nc(out)
 
 

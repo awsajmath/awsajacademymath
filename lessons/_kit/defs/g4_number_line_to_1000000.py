@@ -47,7 +47,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Label the marks.", svg=nl(4000, 5000, 4, labels="ends", boxes=(1, 2, 3)), work=fr(EACH), a="250; 4,250, 4,500, 4,750",
              notes="4 intervals: 1,000 ÷ 4 = 250. Count up in 250s."),
-        dict(wide=True, prompt="Estimate the number at the arrow.", svg=nl(0, 100000, 10, labels={0, 3, 4, 10}, arrows=(35500,)), work=fr(f"The arrow is about {wb(7)}."),
+        dict(wide=True, prompt="Estimate the number at the arrow.", svg=nl(30000, 40000, 2, labels="all", arrows=(35500,)), work=fr(f"The arrow is about {wb(7)}."),
              a="about 35,000", notes="The arrow is between 30,000 and 40,000. The midpoint is 35,000. The arrow is very near it."),
         dict(wide=True, prompt="Tiny says: “The arrow points to 750,000.” Circle True or False. Explain.", svg=nl(0, 1000000, 5, labels="ends", arrows=(600000,)),
              work=TF + fr(ARR), a="False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
