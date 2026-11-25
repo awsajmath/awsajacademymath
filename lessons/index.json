@@ -178,7 +178,8 @@
    "title": "Count faces on 3D shapes",
    "path": "lessons/g1-count-faces-on-3d-shapes/",
    "sheet": "lessons/g1-count-faces-on-3d-shapes/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-count-faces-on-3d-shapes/extra.pdf",
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
    "ccss": "1.G.A.1, 2.G.A.1"
   },
