@@ -1,0 +1,194 @@
+"""Grade 3 · Write money using decimals (G3 W37).
+Sources: WRM Year 4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, answers, true or false, TA pre-teach and
+its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
+coins labeled with the riyal decimal (0.50, 0.25, 0.10, 0.05, 0.01). QR 1 = 100 dirhams, so 1 dirham is one hundredth
+of a riyal (4.NF.C.6: 45 dh = 45 hundredths of QR 1 = QR 0.45) and dirhams always fill the 2 places after the decimal
+point. This W37 lesson revisits the step (the site also lists it in W22 as "Pounds, tens, ones and pence") with new
+numbers, the hundredths-as-a-fraction link, a 0 to QR 1 number line and short money word problems (4.MD.A.2).
+Pictures: money in rows, a money place value chart (QR 10 · QR 1 · 0.10 · 0.01), a hundred square (QR 1), a number
+line. Test formats practised: 4-option multiple choice, circle all that apply, True / False with "Explain why",
+draw money, a 2-step money word problem with its own working grid. Year build yb70."""
+import svg
+from lessons import lines
+from defs._yb70 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices
+from defs._yb37_dec import hsq
+from defs._yb42_dec import nline
+from defs._yb50_money import mon, mpv, COINS, PVC, DG
+
+DRAW = '<div class="drawbox"></div>'
+NLM = lambda v: {"k": "numberline", "from": 0, "to": 1, "step": 0.1, "labels": "all", "marks": [v]}
+
+WARM4 = [
+    calc("6 × 9 =", "54", "Multiplication", "fluency"),
+    Wm(big("7 tenths = {B}"), "0.7", "Write 7 tenths as a decimal.", "Decimals", "last week"),
+    Wm(big("1 hour = {B} minutes"), "60", "How many minutes are in 1 hour?", "Time", "last month"),
+    Wm(big("Round 345 to the nearest 10. {B}"), "350", "Round 345 to the nearest 10.", "Place value", "last term"),
+]
+
+L = dict(
+    id="G3_Write_money_using_decimals", warm_h=30, check_h=46,
+    tools=["coins", "decimalgrid", "pvchart", "numberline"],
+    grade="Grade 3",
+    title="Write money using decimals",
+    ican="I can write an amount of money in riyals with a decimal point.",
+    ccss="4.MD.A.2, 4.NF.C.6",
+    wrm="WRM Year 4 · Summer Block 2 · Step 1",
+    prereq=[
+        dict(q=fr("QR 1 = {B} dh"), a="100", slide="How many dirhams make QR 1?"),
+        dict(q=fr("45 hundredths = {B}"), a="0.45", slide="Write 45 hundredths as a decimal."),
+        dict(q=fr("3 tenths 2 hundredths = {B}"), a="0.32", slide="Write 3 tenths and 2 hundredths as a decimal."),
+    ],
+    intro=dict(
+        vocab=[("riyal", "Qatar money: QR 1 = 100 dirhams"), ("dirham", "1 dirham = QR 0.01, one hundredth of a riyal"),
+               ("decimal point", "the dot between the riyals and the dirhams")],
+        svg=svg.stack(mon((1, 1, 1), (25, 10, 10), per=6), mpv("3.45", cols=("O", "t", "h"), cw=120), gap=20),
+        rule="QR 1 = 100 dirhams. Riyals go before the decimal point. Dirhams fill the 2 places after it. QR 3 and 45 dh = QR 3.45.",
+        stem="There is QR ___ and ___ dh. That is QR ___.",
+    ),
+    ido=[
+        dict(prompt="Count the money. Write the amount.", svg=mon((1, 1, 1), (25, 10, 10), per=3),
+             work=fr("QR {B} and {B} dh") + fr("QR {B}"), a="QR 3 and 45 dh = QR 3.45",
+             notes="Notes: QR 3. Coins: 25 + 10 + 10 = 45 dh. Riyals before the point, dirhams after: QR 3.45."),
+        dict(prompt="The square is QR 1. Each small square is 1 dirham. Write the shaded amount.", svg=hsq(45, cell=17),
+             work=fr("{B} dh = {B} hundredths of QR 1") + fr("= QR {B}"), a="45 dh = 45 hundredths of QR 1 = QR 0.45",
+             notes="100 small squares make QR 1, so 1 square is 1 hundredth. 45 squares: 45 hundredths: QR 0.45."),
+        dict(prompt="Write QR 2 and 5 dh as a decimal.", svg=mon((1, 1), (5,), per=3), work=fr("QR {B}"),
+             a="QR 2.05", notes="5 dh is 5 hundredths. The tenths place is empty: write 0. QR 2.05, not QR 2.5."),
+    ],
+    wedo=[
+        dict(prompt="Count the money. Write the amount.", svg=mon((10, 5), (50, 25, 10, 5), per=2), work=fr("QR {B}"),
+             a="QR 15.90", notes="Notes: 10 + 5 = QR 15. Coins: 50 + 25 + 10 + 5 = 90 dh. QR 15.90."),
+        dict(prompt="Write each amount as a decimal.", work=frs("QR 8 and 60 dh = QR {B}", "QR 8 and 6 dh = QR {B}"),
+             a="QR 8.60. QR 8.06", notes="60 dh = 6 tenths: QR 8.60. 6 dh = 6 hundredths: QR 8.06."),
+        dict(wide=True, prompt="The line goes from QR 0 to QR 1. Write the amount at the arrow.",
+             svg=nline(0, 1, n=10, dp=0, labels="ends", arrows={0.7: "A"}, w=520, fs=36, top=80), work=fr("A = QR {B}"),
+             a="QR 0.70 (70 dh)", notes="10 jumps make QR 1, so 1 jump is 10 dh. 7 jumps: 70 dh = QR 0.70."),
+        dict(prompt="Mo says: “QR 1 and 1 dh = QR 1.1.” Circle True or False. Explain why.", work=TF + fr("QR 1 and 1 dh = QR {B}"),
+             a="False. 1 dh is 1 hundredth: QR 1.01."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count the money. Write the amount.", svg=mon((5, 1), (50, 10, 1, 1), per=3), work=fr("QR {B}"), a="QR 6.62"),
+        dict(stars=1, prompt="Write each amount as a decimal.", work=frs("QR 4 and 38 dh = QR {B}", "QR 12 and 9 dh = QR {B}"), a="QR 4.38. QR 12.09"),
+        dict(stars=1, prompt="The square is QR 1. Each small square is 1 dh. Write the shaded amount.", svg=hsq(76, cell=15), work=fr("QR {B}"),
+             a="QR 0.76"),
+        dict(stars=2, prompt="Which shows QR 7 and 40 dh? Circle one.", work=mc(["QR 7.04", "QR 7.40", "QR 74", "QR 0.74"]), a="b) QR 7.40"),
+        dict(stars=2, prompt="Circle all that show 25 dirhams.", work=mc(["QR 0.25", "25 hundredths of QR 1", "QR 25", "QR 0.52"]),
+             a="a) and b)"),
+        dict(stars=2, prompt="Draw notes and coins to show QR 6.46.", work=DRAW,
+             a="For example: QR 5 + QR 1 + 0.25 + 0.10 + 0.10 + 0.01 (= 46 dh)."),
+        dict(stars=3, prompt="Ahmed has a QR 5 note and 3 coins of 0.25. Then he gets a 0.50 coin. How much money does he have now?",
+             work=frs("He has QR {B}.", "Now he has QR {B}."), a="QR 5.75; QR 5.75 + QR 0.50 = QR 6.25", multistep=True),
+        dict(stars=3, prompt="Tiny says: “I can make exactly QR 1.50 with 3 coins.” Circle True or False. Explain why.",
+             work=TF + fr("because") + lines(1), a="True: 0.50 + 0.50 + 0.50 = QR 1.50."),
+    ],
+    exit=[
+        dict(wide=True, prompt="There is QR 6 and 30 dh. Write it as a decimal.", work=fr("QR {B}"), a="QR 6.30"),
+        dict(wide=True, prompt="Write QR 9 and 4 dh as a decimal.", work=fr("QR {B}"), a="QR 9.04"),
+    ],
+)
+L["student_intro"] = "In this lesson we will write money with a decimal point. Riyals go before the point. Dirhams fill the 2 places after it."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a tenths strip for box 2, a clock for box 3 and a number line for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 1 · Write money using decimals"
+L["guide_url"] = "https://drive.google.com/file/d/1DziGQm44DLZcpMvcRtAZRypY3r80O7ch/view"
+L["guide"] = guide(
+    one="QR 1 = 100 dirhams, so 1 dirham is one hundredth of a riyal: riyals go before the decimal point and dirhams fill the 2 places after it: “There is QR ___ and ___ dh. That is QR ___.”",
+    dnm="dirhams always fill 2 places (tenths and hundredths): QR 2 and 5 dh is QR 2.05, not QR 2.5; QR 1 and 1 dh is QR 1.01, not QR 1.1.",
+    model="Plain notes and coins sorted into riyals and dirhams, then a money place value chart (QR 1 · 0.10 · 0.01); a hundred square is QR 1 (each small square = 1 dh).",
+    avoid="Changing whole amounts into dirhams (375 dh = QR 3.75): that is the next step. Reading QR 1.05 as “one point five”: say “QR 1 and 5 dirhams”.",
+    strands=["multiplication (fluency)", "decimals (last week)", "time (last month)", "place value (last term)"],
+    checks=["QR 1 = 100 dirhams.", "45 hundredths = 0.45.", "3 tenths 2 hundredths = 0.32."],
+    gate="if QR 1 = 100 dh = 100 hundredths is not secure, the decimal point means nothing: make QR 3.45 with notes and coins and with 1, 0.1 and 0.01 counters: “What is the same?”",
+    vocab=[("riyal", "Qatar money: QR 1 = 100 dirhams"), ("dirham", "one hundredth of a riyal"), ("decimal point", "the dot between riyals and dirhams")],
+    words=["“How many dirhams make QR 1?”", "“How many riyals? How many dirhams?”", "“Where does 5 dh go: tenths or hundredths?”",
+           "“How many digits after the point?”"],
+    routine="Sort the money (notes, then coins), count the riyals, count the dirhams, put them in the chart, say it, write it.",
+    route=["Count QR 3 and 45 dh: QR 3.45.", "45 small squares of QR 1: 45 hundredths = QR 0.45.", "QR 2 and 5 dh: QR 2.05 (a 0 in the tenths).",
+           "QR 15.90 from notes and coins.", "QR 8.60 and QR 8.06 side by side.", "Mo's mistake: QR 1.01, not QR 1.1."],
+    ido_watch=["<b>Writes QR 2.5 for QR 2 and 5 dh:</b> “5 dh is 5 hundredths. Which place is empty?”", "<b>Writes QR 345:</b> “Riyals before the point. Where are the dirhams?”"],
+    talk="Partner A sorts the money into notes and coins. Partner B says “There is QR ___ and ___ dh.” Both write the decimal.",
+    wedo_watch=["<b>Agrees with Mo:</b> “Is 1 dh a tenth or a hundredth?”", "<b>Reads the arrow as QR 7:</b> “The whole line is QR 1. Each jump is 10 dh.”"],
+    stuck="Put the coins on a money chart: QR 1 notes in Ones, 0.10 coins in Tenths, 0.01 coins in Hundredths. Then read the digits.",
+    indep="Check every student's first ★ problem within 2 minutes. Coin sets and money charts on the tables.",
+    skip="Protect: count money and write the decimal (★), multiple choice. Leave the draw, 2-step and Explain problems until writing one amount is secure.",
+    exits=["QR 6.30. Shows: riyals and dirhams split, 2 places.", "QR 9.04. Shows: 4 dh in the hundredths, 0 in the tenths."],
+    show="Show a QR 1 note and a 0.01 coin. “Is it QR 1.10 or QR 1.01? How do you know?” (QR 1.01: 1 dh is a hundredth.)",
+    stems="“There is QR ___ and ___ dh.” “That is QR ___.” “1 dirham is 1 hundredth of a riyal.” “Riyals go before the point.”",
+    support="Plain coin and note sets, a money place value chart, hundred squares (QR 1), a 0 to QR 1 number line.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: riyal, dirham, decimal point.",
+                      point="100 dirhams make QR 1, so 1 dirham is 1 hundredth of a riyal. That is why dirhams take 2 places after the point.",
+                      ell="Point to the notes: “riyals”. Point to the coins: “dirhams”. Point to the dot: “decimal point”. Students echo.",
+                      student="“There is QR 3 and 45 dh. That is QR 3.45.” Rehearse: choral, partner, on your own.",
+                      tier2="Lay the money on the chart: notes in Ones, coins in Tenths and Hundredths. Read the digits.",
+                      watch="Students who write 1 digit of dirhams. Response: “Dirhams always fill 2 places.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we remember QR 1.", "100 dirhams make QR 1.", ["Think: 100 dh = QR 1.", "Write 100."], "Frame: “QR 1 = 100 dh.”",
+          "Count 4 coins of 0.25 (25 dh each).", "Writing 10. Response: “Count 25, 50, 75, 100.”",
+          stuck="Gate: if this is not secure, count coins to QR 1 first.", tools=[COINS((), (25, 25, 25, 25))]),
+        N("In this problem we write hundredths.", "45 hundredths = 4 tenths and 5 hundredths: 0.45.", ["0 ones.", "4 tenths, 5 hundredths.", "0.45."],
+          "Frame: “45 hundredths = 0.45.”", "Shade 45 squares of a hundred square.", "Writing 45.0. Response: “Hundredths go after the point.”", tools=[DG(45)]),
+        N("In this problem we write tenths and hundredths.", "3 tenths go in the first place after the point, 2 hundredths in the second: 0.32.",
+          ["0 ones.", "Tenths: 3.", "Hundredths: 2."], "Frame: “3 tenths 2 hundredths = 0.32.”", "Place value chart.", "Writing 0.23. Response: “Tenths come first.”",
+          tools=[PVC("0.32")]),
+    ],
+    "ido": [
+        N("In this problem we count notes and coins.", "QR 3 in notes and 45 dh in coins: riyals before the point, 45 dh after it: QR 3.45.",
+          ["Count the notes: QR 3.", "Count the coins: 25, 35, 45 dh.", "Write QR 3 and 45 dh.", "Write QR 3.45."], "Point to the notes, then the coins. Frame: “There is QR ___ and ___ dh.”",
+          "Sort real money into 2 piles.", "Writing QR 345. Response: “Where does the point go?”", say="“How many riyals? How many dirhams?”",
+          tools=[COINS((1, 1, 1), (25, 10, 10))]),
+        N("In this problem we see dirhams as hundredths.", "QR 1 is cut into 100 equal squares, so 1 dh is 1 hundredth. 45 squares = 45 hundredths = QR 0.45.",
+          ["Count the shaded columns: 4 tens.", "Count the rest: 5.", "45 hundredths.", "QR 0.45."], "Frame: “45 dh is 45 hundredths of QR 1.”",
+          "Shade a hundred square together.", "Writing QR 45. Response: “Is it more than QR 1? The whole square is QR 1.”", tools=[DG(45)]),
+        N("In this problem we hold the tenths place.", "5 dh is 5 hundredths, so it goes in the second place; the tenths place gets a 0: QR 2.05.",
+          ["QR 2 before the point.", "No 0.10 coins: 0 tenths.", "5 hundredths.", "QR 2.05."], "Frame: “0 tenths and 5 hundredths.”",
+          "Money chart: put the coin in Hundredths.", "Writing QR 2.5. Response: “QR 2.5 is QR 2 and 50 dh.”", tools=[PVC("2.05")]),
+    ],
+    "wedo": [
+        N("In this problem we count bigger amounts.", "Notes: QR 10 + QR 5 = QR 15. Coins: 50 + 25 + 10 + 5 = 90 dh. QR 15.90.",
+          ["Count the notes.", "Count the coins, biggest first.", "Write QR 15.90."], "Partners say: “There is QR 15 and 90 dh.”", "Count coins on a hundred chart.",
+          "Writing QR 15.9 or QR 15.09. Response: “90 dh is 9 tenths.”", tools=[COINS((10, 5), (50, 25, 10, 5))]),
+        N("In this problem we compare 60 dh and 6 dh.", "60 dh is 6 tenths of QR 1; 6 dh is 6 hundredths. So QR 8.60 and QR 8.06.",
+          ["60 dh: 6 tenths, 0 hundredths.", "6 dh: 0 tenths, 6 hundredths.", "Write both."], "Frame: “60 dh is 6 tenths. 6 dh is 6 hundredths.”",
+          "Money chart for each.", "Writing QR 8.6 for both. Response: “Are 60 dh and 6 dh the same?”", tools=[PVC("8.60"), PVC("8.06")]),
+        N("In this problem we read a money number line.", "QR 1 is split into 10 equal jumps, so each jump is 10 dh. A is 7 jumps: 70 dh = QR 0.70.",
+          ["The line is QR 0 to QR 1.", "10 jumps: 10 dh each.", "Count 7 jumps: 70 dh.", "QR 0.70."], "Frame: “Each jump is ___ dh.”",
+          "Count jumps with a finger.", "Writing QR 7. Response: “The whole line is QR 1.”", tools=[NLM(0.7)]),
+        N("In this problem we check Mo.", "1 dh is 1 hundredth, so it goes in the second place: QR 1.01. QR 1.1 is QR 1 and 10 dh.",
+          ["1 dh: hundredths.", "0 tenths.", "QR 1.01.", "Circle False."], "Frame: “It is false because 1 dh is ___.”", "Money chart: 0.01 coin in Hundredths.",
+          "Circling True. Response: “Is 1 dh a tenth or a hundredth?”", tools=[PVC("1.01")]),
+    ],
+    "youdo": [
+        N("In this problem we count money.", "QR 5 + QR 1 = QR 6. 50 + 10 + 1 + 1 = 62 dh. QR 6.62.", ["Count the notes.", "Count the coins.", "Write QR 6.62."],
+          "Frame: “There is QR ___ and ___ dh.”", "Real coins.", "Writing QR 6.26. Response: “Count the coins again.”", tell="“Notes first, then coins.”",
+          tools=[COINS((5, 1), (50, 10, 1, 1))]),
+        N("In this problem we write from words.", "38 dh fills 2 places: QR 4.38. 9 dh is 9 hundredths: QR 12.09.", ["Riyals before the point.", "Dirhams in 2 places."],
+          "Frame: “QR ___ and ___ dh = QR ___.”", "Money chart.", "Writing QR 12.9. Response: “9 dh is 9 hundredths.”", tell="“Always 2 digits after the point.”",
+          tools=[PVC("12.09")]),
+        N("In this problem we read a hundred square.", "76 of 100 squares: 76 hundredths of QR 1 = QR 0.76.", ["Count the full columns: 7 tens.", "Count the rest: 6.", "QR 0.76."],
+          "Frame: “___ squares = QR ___.”", "Count columns of 10.", "Writing QR 76. Response: “The whole square is QR 1.”", tell="“Count the columns in 10s.”", tools=[DG(76)]),
+        N("In this problem we choose the amount.", "40 dh is 4 tenths: QR 7.40.", ["QR 7 before the point.", "40 dh: 4 tenths, 0 hundredths.", "Circle b)."],
+          "Frame: “40 dh is ___ tenths.”", "Money chart.", "Circling QR 7.04. Response: “Is it 4 dh or 40 dh?”", tell="“Read each one aloud.”", tools=[PVC("7.40")]),
+        N("In this problem we circle all that are 25 dh.", "25 dh = 25 hundredths of QR 1 = QR 0.25. QR 25 is much more. QR 0.52 is 52 dh.",
+          ["Say each one in dirhams.", "Circle every 25 dh."], "Frame: “QR 0.25 is 25 dh.”", "A hundred square with 25 shaded.",
+          "Circling only 1. Response: “Check all 4.”", tell="“There can be more than 1 answer.”", tools=[DG(25)]),
+        N("In this problem we draw money.", "QR 6.46 is QR 6 and 46 dh: for example QR 5 + QR 1, then 25 + 10 + 10 + 1 dh.",
+          ["QR 6: draw notes.", "46 dh: draw coins.", "Check the total."], "Frame: “QR 6 and 46 dh.”", "Real money to build it first.",
+          "Drawing 6 coins and 46 notes. Response: “Notes are riyals. Coins are dirhams.”", tell="“Draw the riyals first.”", tools=[COINS((5, 1), (25, 10, 10, 1))]),
+        N("In this problem we add more money.", "QR 5 + 75 dh = QR 5.75. 75 dh + 50 dh = 125 dh = QR 1.25, so QR 5 + QR 1.25 = QR 6.25.",
+          ["Step 1: QR 5 and 75 dh = QR 5.75.", "Step 2: add 50 dh.", "75 + 50 = 125 dh = QR 1 and 25 dh.", "QR 6.25."],
+          "Pre-teach “gets”. Frame: “Now he has QR ___.”", "Real coins: swap 4 coins of 0.25 for QR 1.", "Writing QR 5.125. Response: “100 dh make QR 1.”",
+          tell="“2 steps: count, then add.”", reveals="Money as a decimal in a 2-step story. Skip if overloaded.", tools=[COINS((5,), (25, 25, 25, 50))]),
+        N("In this problem we check Tiny.", "0.50 + 0.50 + 0.50 = 150 dh = QR 1.50. True.", ["Try 3 coins of 0.50.", "50 + 50 + 50 = 150 dh.", "150 dh = QR 1.50."],
+          "Frame: “It is true because ___.”", "Real 0.50 coins.", "Saying False (“no QR 1 coin”). Response: “Try three 0.50 coins.”", tell="“Try the biggest coins first.”",
+          reveals="Reasons about coin values. Skip if overloaded.", tools=[COINS((), (50, 50, 50))]),
+    ],
+    "exit": [
+        N("In this problem we write an amount.", "QR 6 and 30 dh = QR 6.30.", ["Riyals, point, 2 places of dirhams."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing QR 6.3 or QR 6.03. Note it.", reveals="Splits riyals and dirhams, 2 places."),
+        N("In this problem we hold the tenths place.", "QR 9 and 4 dh = QR 9.04.", ["0 tenths, 4 hundredths."], "Read the question aloud.", "Read aloud.",
+          "Writing QR 9.4. Note it.", reveals="Puts 4 dh in the hundredths."),
+    ],
+})
