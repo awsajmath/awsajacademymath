@@ -7,7 +7,7 @@ ways (75% = 50% + 25% = 3 × 25% = 100% − 25%). Finding a percentage of an amo
 Test formats: 4-option multiple choice, circle all that apply, True / False, Explain why, a multi-step problem with a
 work grid. Year build yb69."""
 import svg
-from defs._yb69 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
+from defs._yb69 import (unstack, N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, big_boxes, finish, hsq, pbar, pcards, MS)
 
 DG = lambda n: {"k": "decimalgrid", "grid": 100, "shaded": n}
@@ -212,3 +212,4 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+unstack(L)

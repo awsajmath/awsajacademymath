@@ -6,7 +6,7 @@ number line shows the order. Never compare by the raw digits (11% is less than 0
 descending = greatest first. Pictures are our own (a 0 to 1 number line, value cards). Test formats: <, >, = boxes,
 4-option multiple choice, circle all that apply, True / False, Explain why, a multi-step problem with a work grid.
 Year build yb69."""
-from defs._yb69 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
+from defs._yb69 import (unstack, N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, big_boxes, finish, hsq, pcards, MS, pick, fdp_line, ftab)
 
 DG = lambda n: {"k": "decimalgrid", "grid": 100, "shaded": n}
@@ -184,3 +184,4 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+unstack(L)

@@ -6,7 +6,7 @@ amount; hundredths are the bridge: 56% = 56 out of 100 = 56 hundredths = 0.56. M
 writing both in the same form (14% = 0.14, so 14% is less than 0.4). Ordering a whole set is the next step. Pictures are
 our own (hundred squares, a fraction, decimal and percent table). Test formats: circle all that apply, 4-option
 multiple choice, True / False, Explain why, a multi-step problem with a work grid. Year build yb69."""
-from defs._yb69 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
+from defs._yb69 import (unstack, N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, big_boxes, finish, hsq, pbar, MS, scale100, pick, ftab)
 
 DG = lambda n: {"k": "decimalgrid", "grid": 100, "shaded": n}
@@ -185,3 +185,4 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+unstack(L)

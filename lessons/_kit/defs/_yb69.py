@@ -248,3 +248,23 @@ def trains(ns, s=40, gap=22, fs=40, cols=(GRN, YEL, BLU), nums=True, blank_row=N
             b += _t(8 + k * s + 30, y + s / 2 + fs * 0.36, k, fs)
     W_ = 8 + (10 if blank_row is not None else mx) * s + (70 if nums else 10)
     return nc(svg._svg(W_, 12 + n * (s + gap) - gap, b))
+
+
+_SF = __import__("re").compile(r'<span class="sfrac"><span class="fn">(\d+)</span><span class="fd">(\d+)</span></span>')
+
+
+def unstack(L):
+    """write given fractions (stacked HTML spans with digits only) back as plain "n/d" text in every problem, warm-up
+    and check: the sheet and the slides both stack plain "n/d" text, but the slides drop the HTML spans (they show
+    "17 20"). Fractions with an answer box stay as HTML (the sheet needs the box stacked)."""
+    fix = lambda s: _SF.sub(r"\1/\2", s) if isinstance(s, str) else s
+    for sec in ("prereq", "ido", "wedo", "youdo", "exit"):
+        for p in L[sec]:
+            for k in ("q", "work", "prompt"):
+                if k in p: p[k] = fix(p[k])
+    for w in L.get("warm4", []):
+        w["q"] = fix(w["q"])
+    for row in L.get("warm", []):
+        for side in ("low", "high"):
+            if side in row: row[side]["q"] = fix(row[side]["q"])
+    return L

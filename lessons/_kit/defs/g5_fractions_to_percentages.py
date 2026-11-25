@@ -6,7 +6,7 @@ makes the denominator 100, multiply the numerator AND the denominator by it, the
 an amount is a later step. Pictures are our own (a fraction with the same × arrow on top and bottom, hundred squares,
 100% bars). Test formats: 4-option multiple choice, circle all that apply, True / False, Explain why, a multi-step
 problem with a work grid. Year build yb69."""
-from defs._yb69 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
+from defs._yb69 import (unstack, N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, big_boxes, finish, hsq, pbar, pcards, MS, scale100, pick)
 
 DG = lambda n: {"k": "decimalgrid", "grid": 100, "shaded": n}
@@ -178,3 +178,4 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+unstack(L)

@@ -5,7 +5,7 @@ first; to find a value, go up from the time to the line, then across to the numb
 number to the line, then down; a difference is 2 readings subtracted; between 2 recorded points we can only estimate.
 Pictures are our own (line graphs of a school day in Qatar, a plant and a tree). Test formats: 3 and 4-option multiple
 choice, circle all that apply, True / False, Explain why, a multi-step problem with a work grid. Year build yb69."""
-from defs._yb69 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
+from defs._yb69 import (unstack, N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, lines, yes_no, mc, tf_rows,
                         choices, big_boxes, finish, MS, pick, W)
 from defs._yb13 import sized
 from defs._yb54 import uniq
@@ -195,3 +195,4 @@ attach(L, {
 })
 big_boxes(L)
 finish(L)
+unstack(L)
