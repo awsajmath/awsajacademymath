@@ -91,7 +91,7 @@ def tri(pts, s=60, fs=26, labels=None, ticks=None, right=None, fill=FILL, write=
     marks per side; right = index of a right-angle vertex; angles: list of (vertex index, color) arcs."""
     n = len(pts)
     P = [(x * s, y * s) for x, y in pts]
-    pad = fs * (3.2 if labels else 1.2)
+    pad = fs * (2.2 if labels else 1.2)
     minx, miny = min(p[0] for p in P) - pad, min(p[1] for p in P) - pad
     P = [(x - minx, y - miny) for x, y in P]
     Wd = max(p[0] for p in P) + pad
