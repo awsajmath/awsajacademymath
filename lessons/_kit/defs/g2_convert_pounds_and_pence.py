@@ -1,0 +1,188 @@
+"""Grade 2 · Convert pounds and pence (site title "Convert pounds and pence (US: dollars & cents)"), taught in Qatari
+money: riyals (QR) and dirhams (dh).
+Sources: WRM Y3 Summer Block 2 (Money) Step 2 teaching slides and its Guide D teaching guide (Curriculum Hub).
+QR 1 = 100 dh. Group 100 dh to make each riyal; the dirhams left stay dirhams ("QR 1 and 82 dh"). Riyals and dirhams
+to dirhams: the riyals are hundreds, then add the dirhams (QR 2 and 24 dh = 224 dh). Dirhams to riyals and dirhams:
+pull out each 100 (645 dh = QR 6 and 45 dh). No decimal points (as in the WRM step). Plain coins labeled "25 dh" and
+plain notes. CCSS test type added (gaps_by_lesson.md, MD test Q9, 2.MD.C.8): total a written list of notes and coins
+with no pictures. Test formats: 3-option multiple choice, true or false with "Explain", a 2-step compare problem with
+a working grid. Year build yb41 (24 Nov)."""
+import svg
+from defs._yb41 import (N, attach, finish_warm, guide, gd, finish, vis, big, fr, frs, choices, TF, wq, Wm, calc, nc, lines,
+                        mc, money_svg, coins_svg, notes_svg, row_of)  # noqa: F401
+from defs._k_w09 import trk
+
+G2 = "Grade 2"
+C = lambda *v: coins_svg(list(v), grade=G2)
+CG = lambda *g: coins_svg([list(x) for x in g], grade=G2, sep=46)
+M = lambda notes=(), coins=(): money_svg(list(notes), list(coins), grade=G2)
+RD = "QR {B} and {B} dh"
+PW = lambda whole, parts: svg.part_whole(whole, parts, r=48, gap=30)
+
+
+def lst(*items):
+    """the test format: a written list of notes and coins (no pictures)."""
+    return f'<p class="frame">{", ".join(i.replace(" ", "&nbsp;") for i in items)}</p>'
+
+
+WARM4 = [
+    calc("70 + 30 =", "100", "Bonds to 100", "fluency"),
+    Wm(wq("Count in 100s.", trk([100, 200, 300, None, None], cell=72, h=60, fs=28)), "400, 500", "Count in 100s: 100, 200, 300, ___, ___", "Count in 100s", "last month"),
+    Wm(big("3 hundreds, 4 tens and 5 ones = {B}"), "345", "3 hundreds, 4 tens and 5 ones = ___", "Place value", "last term"),
+    Wm(big("4 × 5 = {B}"), "20", "4 × 5 = ___", "Multiplication", "last week"),
+]
+
+L = dict(
+    id="G2_Convert_pounds_and_pence", warm_h=30, check_h=46,
+    tools=["coins", "partwhole", "hundred", "pvchart"],
+    grade=G2,
+    title="Convert riyals and dirhams",
+    slug="g2-convert-pounds-and-pence-us-dollars-cents",  # old title "Convert pounds and pence (US: dollars & cents)": the slug keeps the live URL
+    ican="I can change riyals and dirhams into dirhams, and back.",
+    ccss="2.MD.C.8",
+    wrm="WRM Year 3 · Summer Block 2 · Step 2",
+    prereq=[
+        dict(q=big("50 + {B} = 100"), a="50", slide="50 + ___ = 100"),
+        dict(q=wq("How much money?", C(50, 25, 10)) + fr("{B} dh"), a="85 dh", slide="How much money? 50 dh, 25 dh, 10 dh"),
+        dict(q=wq("Complete the part-whole model.", PW(100, [45, None])), a="55", slide="100 is 45 and ___."),
+    ],
+    intro=dict(
+        vocab=[("riyal", "QR 1 is 100 dirhams"), ("dirham", "dh: the smaller unit"), ("convert", "write it a new way, same value")],
+        svg=row_of([CG((50, 50), (25, 25, 25, 25)), notes_svg([1], w=110, h=60)], 40),
+        rule="QR 1 = 100 dh. Each 100 dh makes 1 riyal. The dirhams left stay dirhams.",
+        stem="There are ___ riyals and ___ dirhams. That is ___ dirhams.",
+    ),
+    ido=[
+        dict(prompt="Circle coins that make QR 1. How much money is there?", svg=C(50, 25, 25, 50, 10, 10, 1, 1),
+             work=fr(RD), a="QR 1 and 72 dh",
+             notes="Circle 50, 25, 25: 100 dh, that is QR 1. Count what is left: 50, 60, 70, 71, 72 dh. QR 1 and 72 dh."),
+        dict(prompt="Convert QR 1 and 65 dh to dirhams.", svg=PW(None, ["100 dh", "65 dh"]), work=fr("QR 1 and 65 dh = {B} dh"), a="165 dh",
+             notes="QR 1 is 100 dh. 100 + 65 = 165. The riyal is the hundreds digit."),
+    ],
+    wedo=[
+        dict(prompt="How much money? Write it 2 ways.", work=lst("QR 1", "QR 1", "25 dh", "25 dh", "10 dh", "5 dh", "1 dh") + fr(RD) + fr("That is {B} dh."),
+             a="QR 2 and 66 dh = 266 dh", notes="Notes first: QR 2. Coins: 25, 50, 60, 65, 66 dh. QR 2 and 66 dh is 200 + 66 = 266 dh."),
+        dict(prompt="Convert QR 3 and 7 dh to dirhams.", work=fr("QR 3 and 7 dh = {B} dh"), a="307 dh",
+             notes="QR 3 is 300 dh. 300 + 7 = 307. There are no tens: write 0 in the tens."),
+        dict(prompt="Which is equal to 150 dh? Circle.", work=mc(["QR 1 and 50 dh", "QR 15", "QR 1 and 5 dh"]), a="a) QR 1 and 50 dh",
+             notes="150 is 1 hundred and 50: QR 1 and 50 dh."),
+        dict(prompt="Tiny says: “QR 5 and 1 dh = 51 dh.” True or false? Explain.", work=TF + fr("QR 5 and 1 dh = {B} dh") + fr("I know because ___.") + lines(1),
+             a="False. QR 5 is 500 dh, so it is 501 dh.", notes="QR 5 is 500 dh, not 50. 500 + 1 = 501 dh. False."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Convert to dirhams.", work=fr("QR 3 and 52 dh = {B} dh"), a="352 dh"),
+        dict(stars=1, prompt="Convert to riyals and dirhams.", work=fr("718 dh = " + RD), a="QR 7 and 18 dh"),
+        dict(stars=1, prompt="How much money? Write it 2 ways.", svg=C(50, 50, 25, 25, 10), work=fr("{B} dh") + fr(RD), a="160 dh = QR 1 and 60 dh"),
+        dict(stars=2, prompt="How much money? Write it 2 ways.", work=lst("QR 5", "QR 1", "50 dh", "25 dh", "10 dh", "1 dh") + fr(RD) + fr("That is {B} dh."),
+             a="QR 6 and 86 dh = 686 dh"),
+        dict(stars=2, prompt="Convert to riyals and dirhams.", work=fr("409 dh = " + RD), a="QR 4 and 9 dh"),
+        dict(stars=2, prompt="Which is equal to QR 5 and 50 dh? Circle.", work=mc(["505 dh", "550 dh", "5,050 dh"]), a="b) 550 dh"),
+        dict(stars=3, prompt="Crayons cost QR 1 and 65 dh. A game costs 650 dh. Which costs more? How much more?",
+             work=True, multistep=True, a="The game. 165 dh and 650 dh: 650 − 165 = 485 dh more (QR 4 and 85 dh)."),
+        dict(stars=3, prompt="How many 50 dh coins make QR 3? Explain.", svg=C(50), work=fr("{B} coins") + fr("I know because ___.") + lines(1),
+             a="6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Convert QR 2 and 24 dh to dirhams.", work=fr("QR 2 and 24 dh = {B} dh"), a="224 dh"),
+        dict(wide=True, prompt="Convert 645 dh to riyals and dirhams.", work=fr("645 dh = " + RD), a="QR 6 and 45 dh"),
+    ],
+)
+L["student_intro"] = "In this lesson we will convert money. QR 1 is 100 dirhams."
+finish_warm(L, WARM4, "Use base 10 tens for box 1, a hundred chart for box 2, place value counters for box 3 and an array for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 2 · Step 2 · Convert pounds and pence (taught as riyals and dirhams)"
+L["guide_url"] = "https://drive.google.com/file/d/1cGMndHx-Vj7zORlpLlENs5w5B13fcXzT/view"
+L["guide"] = guide(
+    one="QR 1 = 100 dh, so each group of 100 dirhams makes 1 riyal and the dirhams left stay dirhams: “There are ___ riyals and ___ dirhams.”",
+    dnm="QR 1 is 100 dh, not 10 dh. Riyals to dirhams: the riyals are the hundreds, then add the dirhams. Dirhams to riyals: pull out each 100.",
+    model="Coins circled in groups of 100 dh; a part-whole model with a riyals part and a dirhams part; a place value chart (H T O).",
+    avoid="Decimal points (QR 2.24): write “QR 2 and 24 dh”. Treating riyals and dirhams as one number (QR 5 and 1 dh = 51 dh).",
+    strands=["bonds to 100 (fluency)", "count in 100s (last month)", "place value (last term)", "multiplication (last week)"],
+    checks=["50 + 50 = 100.", "50 + 25 + 10 = 85 dh.", "100 is 45 and 55."],
+    gate="if a student cannot say QR 1 = 100 dh, stop: build 100 dh with coins (2 × 50 dh, 4 × 25 dh) until they can (TA pre-teach).",
+    vocab=[("riyal", "QR 1 is 100 dirhams"), ("dirham", "dh: the smaller unit"), ("convert", "write it a new way, same value")],
+    words=["“How many dirhams make QR 1?”", "“Circle 100 dh. That is 1 riyal.”", "“What is left? Those stay dirhams.”", "“The riyals are the hundreds.”"],
+    routine="Circle each 100 dh, count the riyals, name the dirhams left, say it 2 ways.",
+    route=["Build QR 1 = 100 dh with coins.", "Make 100 dh different ways.", "Circle 100 dh in a set: count the riyals.", "Name the dirhams left.",
+           "Riyals and dirhams to dirhams: hundreds, then add.", "Dirhams to riyals and dirhams: pull out each 100."],
+    ido_watch=["<b>Writes QR 1 and 5 dh as 15 dh:</b> “QR 1 is 100 dh. 100 + 5 = 105.”", "<b>Loses the dirhams left:</b> “What is left after QR 1?”"],
+    talk="Partner A says an amount in riyals and dirhams. Partner B says it in dirhams. Swap.",
+    wedo_watch=["<b>Writes 37 dh for QR 3 and 7 dh:</b> “QR 3 is 300 dh. Use a place value chart.”", "<b>Agrees with Tiny:</b> “How many dirhams is QR 5?”"],
+    stuck="Use a place value chart: riyals go in the hundreds, dirhams in the tens and ones.",
+    indep="Check every student's first ★ problem within 2 minutes. Play coins, notes and place value charts on the tables. Read each question aloud.",
+    skip="Protect: QR 1 = 100 dh and converting both ways. Leave the crayons and game problem until converting is secure.",
+    exits=["224 dh: riyals and dirhams to dirhams.", "QR 6 and 45 dh: dirhams to riyals and dirhams."],
+    show="Show 409 dh. “Is it QR 4 and 90 dh? How do you know?” (4 hundreds, 0 tens, 9 ones: QR 4 and 9 dh.)",
+    stems="“There are ___ riyals and ___ dirhams.” “QR ___ and ___ dh = ___ dh.”",
+    support="Play coins and QR 1 notes, a place value chart, part-whole mats, a hundred chart.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: riyal, dirham, convert.",
+                      point="QR 1 and 100 dh have the same value, so we can write money 2 ways. Each 100 dh is 1 riyal.",
+                      ell="Hold up a QR 1 note and 2 coins of 50 dh: “same value”. Say “convert” and swap them. Students echo each word.",
+                      student="“QR 1 and 65 dh is 165 dh.” Rehearse: choral, partner, on your own.",
+                      tier2="Put riyals in the hundreds column and dirhams in the tens and ones of a place value chart. Read the number.",
+                      watch="Students who think QR 1 is 10 dh. Response: “Count the coins that make QR 1: 100.”")
+
+CO = lambda notes=(), coins=(), **k: {"k": "coins", "bills": list(notes), "coins": list(coins), "grade": G2, **k}
+PV = lambda n: {"k": "pvchart", "n": n}
+attach(L, {
+    "prereq": [
+        N("In this problem we find a bond to 100.", "5 + 5 = 10, so 50 + 50 = 100.", ["5 + 5 = 10.", "50 + 50 = 100."], "Frame: “50 and 50 make 100.”",
+          "Use base 10 tens.", "Writing 5. Response: “Count in tens.”", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[50, 100, "+50"]]}]),
+        N("In this problem we count coins.", "Start with the greatest coin: 50, 75, 85.", ["50.", "75.", "85."], "Frame: “There are 85 dirhams.”",
+          "Touch each coin.", "Writing 3. Response: “What is each coin worth?”", tools=[CO((), (50, 25, 10))]),
+        N("In this problem we complete a part-whole model.", "100 is the whole; 45 and 55 make 100.", ["Whole: 100.", "Part: 45.", "45 + 55 = 100."], "Frame: “100 is 45 and 55.”",
+          "Use a hundred chart.", "Writing 65. Response: “Count on from 45.”",
+          stuck="Gate: if QR 1 = 100 dh is not secure, build it with coins first.", tools=[{"k": "partwhole", "whole": 100, "parts": [45, "?"]}]),
+    ],
+    "ido": [
+        N("In this problem we find QR 1 in a set.", "100 dh makes QR 1; the dirhams left stay dirhams.", ["Circle 50, 25, 25: QR 1.", "Count the rest: 72 dh.", "QR 1 and 72 dh."],
+          "Frame: “There is 1 riyal and 72 dirhams.”", "Sort real coins into a 100 dh pile.", "Writing 172 riyals. Response: “Which part is riyals?”",
+          say="“Circle 100 dh. That is 1 riyal.”", student="“There is QR 1 and 72 dh.”", tools=[CO((), (50, 25, 25, 50, 10, 10, 1, 1))]),
+        N("In this problem we convert to dirhams.", "QR 1 is 100 dh; add the 65 dh: 165 dh.", ["QR 1 = 100 dh.", "100 + 65 = 165.", "165 dh."],
+          "Frame: “QR 1 and 65 dh is 165 dh.”", "Put 1 in the hundreds of a place value chart.", "Writing 65 or 1,065. Response: “QR 1 is 100 dh.”",
+          say="“The riyals are the hundreds.”", tools=[PV(165)]),
+    ],
+    "wedo": [
+        N("In this problem we total a written list.", "Notes first, then coins greatest first, then say it 2 ways.", ["QR 1, QR 1: QR 2.", "25, 50, 60, 65, 66 dh.", "QR 2 and 66 dh = 266 dh."],
+          "Point to each word: riyal or dirham?", "Cross out each item as you count it.", "Writing 68 (counting every item as the same). Response: “Notes first, then coins.”",
+          reveals="Test format: a written list, no pictures.", tools=[CO((1, 1), (25, 25, 10, 5, 1))]),
+        N("In this problem there are no tens.", "QR 3 is 300 dh; 300 + 7 = 307.", ["QR 3 = 300 dh.", "Add 7.", "307 dh."], "Frame: “QR 3 and 7 dh is 307 dh.”",
+          "Use a place value chart: 0 tens.", "Writing 37. Response: “How many dirhams is QR 3?”", tools=[PV(307)]),
+        N("In this problem we choose the match.", "150 is 1 hundred and 50: QR 1 and 50 dh.", ["150 = 100 + 50.", "QR 1 and 50 dh.", "Circle a."], "Read each choice aloud.",
+          "Use a place value chart.", "Circling QR 15. Response: “QR 15 is 1,500 dh.”", tools=[PV(150)]),
+        N("In this problem we check Tiny.", "QR 5 is 500 dh, so QR 5 and 1 dh is 501 dh: false.", ["QR 5 = 500 dh.", "500 + 1 = 501.", "False."],
+          "Frame: “False. It is 501 dh because ___.”", "Build it on a place value chart.", "Saying true. Response: “How many dirhams is QR 5?”", tools=[PV(501)]),
+    ],
+    "youdo": [
+        N("In this problem we convert to dirhams.", "QR 3 is 300 dh; 300 + 52 = 352.", ["QR 3 = 300 dh.", "Add 52.", "352 dh."], "Frame: “QR 3 and 52 dh is 352 dh.”",
+          "Use a place value chart.", "Writing 55. Response: “QR 3 is 300 dh.”", tell="“The riyals are the hundreds.”", tools=[PV(352)]),
+        N("In this problem we convert to riyals and dirhams.", "718 is 7 hundreds and 18.", ["7 hundreds: QR 7.", "18 left.", "QR 7 and 18 dh."], "Frame: “718 dh is QR 7 and 18 dh.”",
+          "Use a place value chart.", "Writing QR 71 and 8 dh. Response: “How many hundreds?”", tell="“Pull out each 100.”", tools=[PV(718)]),
+        N("In this problem we count coins.", "50, 100, 125, 150, 160: 160 dh = QR 1 and 60 dh.", ["Count greatest first.", "160 dh.", "QR 1 and 60 dh."],
+          "Frame: “There is QR 1 and 60 dh.”", "Circle 100 dh first.", "Writing QR 160. Response: “Which part makes QR 1?”", tell="“Circle 100 dh first.”",
+          tools=[CO((), (50, 50, 25, 25, 10))]),
+        N("In this problem we total a written list.", "Notes: QR 6. Coins: 50, 75, 85, 86 dh. QR 6 and 86 dh = 686 dh.", ["Notes first: QR 6.", "Coins: 86 dh.", "686 dh."],
+          "Point to each: riyal or dirham?", "Cross out each item.", "Adding all numbers to 92. Response: “Riyals and dirhams are different.”",
+          tell="“Count the notes first. Then the coins.”", tools=[CO((5, 1), (50, 25, 10, 1))]),
+        N("In this problem there are no tens.", "409 is 4 hundreds, 0 tens, 9 ones: QR 4 and 9 dh.", ["4 hundreds: QR 4.", "9 left.", "QR 4 and 9 dh."],
+          "Frame: “409 dh is QR 4 and 9 dh.”", "Use a place value chart.", "Writing QR 4 and 90 dh. Response: “How many tens?”", tell="“Check the tens digit.”", tools=[PV(409)]),
+        N("In this problem we choose the match.", "QR 5 is 500 dh; 500 + 50 = 550.", ["QR 5 = 500 dh.", "Add 50.", "Circle b."], "Read each choice aloud.",
+          "Use a place value chart.", "Circling 505. Response: “Is it 50 dh or 5 dh?”", tell="“Convert first. Then circle.”", tools=[PV(550)]),
+        N("In this problem we compare 2 prices.", "Two steps: convert both to dirhams, then compare and subtract.", ["QR 1 and 65 dh = 165 dh.", "650 dh is more.", "650 − 165 = 485 dh."],
+          "Frame: “The ___ costs more. It is ___ more.”", "Use a place value chart for each price.", "Saying the crayons (165 looks like 1 and 65). Response: “Convert both first.”",
+          tell="“Step 1: convert. Step 2: compare.”", reveals="Plans 2 steps. Skip if overloaded.", tools=[PV(165), PV(650)]),
+        N("In this problem we count 50 dh coins.", "2 coins make QR 1, so QR 3 needs 6.", ["2 coins = QR 1.", "QR 3: 2, 4, 6.", "6 coins."],
+          "Frame: “6 coins, because 2 coins make QR 1.”", "Use play coins.", "Writing 3. Response: “How many 50 dh coins make QR 1?”",
+          tell="“Start with QR 1.”", reveals="Reasons with QR 1 = 100 dh. Skip if overloaded.", tools=[CO((), (50,) * 6)]),
+    ],
+    "exit": [
+        N("In this problem we convert to dirhams.", "224 dh.", ["QR 2 = 200 dh.", "Add 24."], "Read the question aloud.", "Read aloud; no prompting.",
+          "Writing 26. Note it.", reveals="Riyals and dirhams to dirhams."),
+        N("In this problem we convert to riyals and dirhams.", "QR 6 and 45 dh.", ["6 hundreds: QR 6.", "45 left."], "Read the question aloud.", "Read aloud.",
+          "Writing QR 64 and 5 dh. Note it for tomorrow.", reveals="Dirhams to riyals and dirhams."),
+    ],
+})
+from defs._yb19 import keep_amounts
+keep_amounts(L)
+finish(L)

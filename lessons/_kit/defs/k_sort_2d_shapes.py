@@ -1,0 +1,224 @@
+"""Kindergarten · Sort 2D shapes.
+Sources: WRM Year 1 Autumn Block 3 Step 4 teaching slides, worksheet, TA pre-teach, answers, true or false and its
+Guide D teaching guide (Curriculum Hub). Pictures are redrawn as clean svg: lettered shapes above two labeled
+sorting hoops (students write the letters in the hoops), and hoops already filled to read or check."""
+import svg
+from lessons import _gd
+from defs._cc_b1 import w4, fr, big, vis, choices, dotgrid
+from defs._k_w09 import trk
+from defs.k_number_bonds_to_10 import wlines
+from defs._g1_shapes import pics, hoops, pic, SQUARE, TRI, RECT, THIN, HOUSE, TRI_R, SCALENE
+from defs.k_recognise_and_name_2d_shapes import mh, row, one, sh, DIA, TRI_D, SQ_T, RECT_T, TF, YN
+
+RED, BLUE, YEL = "#f4a3a3", "#a9cdf2", "#fff0a8"
+
+
+def sortpic(items, labels, mm=56, wide=False, stacked=False):
+    """lettered shapes on top, two labeled hoops under them; students write the letters in the hoops.
+    Half-width cells: 3 shapes a row and narrow hoops, so the picture stays big; wide: 1 row of shapes."""
+    n = len(items)
+    if stacked:   # exit ticket (it grows into its half page): 1 row of shapes above wide hoops
+        top = pics(items, size=96, per=n, letters=True, box=None, write=False, gap=60)
+        s = svg.stack(top, hoops(labels, w=300, h=170, gap=60, write=False), gap=10)
+        return mh(s, mm).replace('<svg ', '<svg data-write="1" ', 1)
+    if wide:   # shapes on the left (3 a row), hoops on the right: big shapes in a full-width cell
+        top = pics(items, size=100, per=3 if n > 3 else 2, letters=True, box=None, write=False, gap=46)
+        hp_ = hoops(labels, w=230, h=250, gap=26, write=False)
+        s = svg.side_by_side(top, hp_, gap=30)
+        return mh(s, mm).replace('<svg ', '<svg data-write="1" ', 1)
+    else:
+        top = pics(items, size=78, per=3 if n > 3 else n, letters=True, box=None, write=False, gap=44)
+        hp_ = hoops(labels, w=196, h=150, gap=18, write=False)
+    s = svg.stack(top, hp_, gap=10)
+    return mh(s, mm).replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def hp(labels, groups, mm=34, write=False):
+    """sorting hoops with shapes already in them."""
+    return mh(hoops(labels, groups, w=230, h=160, size=58, write=write), mm)
+
+
+W4, WARM = w4([
+    dict(q=big("5 − 1 ="), a="4", slide="5 − 1 = ___", strand="Subtract", when="fluency", calc=True),
+    dict(q=f'Circle the <b>shorter</b> line.{vis(wlines(200, 110))}', a="the bottom line", slide="Circle the shorter line.", strand="Length", when="last term"),
+    dict(q=f'Write the number <b>after</b> 29.{vis(trk([28, 29, None], cell=62, h=58, fs=27))}', a="30", slide="Write the number after 29: 28, 29, ___", strand="Number", when="last month"),
+    dict(q=f'Count backwards.{vis(trk([50, 49, 48, None], cell=62, h=58, fs=27))}', a="47", slide="Count backwards: 50, 49, 48, ___", strand="Counting", when="last week"),
+])
+
+L = dict(
+    id="K_Sort_2D_shapes", warm_h=30, check_h=46,
+    tools=["shapes2d", "counters", "grid"],
+    grade="Kindergarten",
+    title="Sort 2D shapes",
+    ican="I can sort 2D shapes into groups and say my rule.",
+    ccss="K.G.A.2, K.G.B.4",
+    wrm="WRM Year 1 · Autumn Block 3 · Step 4",
+    warm_domains=["Subtract", "Length", "Number", "Counting"],
+    warm4=W4, warm=WARM,
+    prereq=[
+        dict(q=f'Circle the <b>triangle</b>.{vis(pics([(SQUARE, "blue"), (TRI, "pink"), ("circle", "yellow")], size=84, per=3, letters=False, write=False, gap=26))}',
+             a="the triangle (middle)", slide="Circle the triangle."),
+        dict(q=f'Count the sides.{vis(pic((RECT, "green"), 90, write=False))}{big("{B}")}', a="4", slide="How many sides does this shape have?"),
+        dict(q=f'Circle Yes or No. Is it still a square?{vis(pic((DIA, "yellow"), 66, write=False))}{YN}', a="Yes", slide="This square is turned. Is it still a square?"),
+    ],
+    intro=dict(
+        vocab=[("sort", "put things into groups"), ("side", "a straight edge of a shape"), ("rule", "how we choose the group")],
+        svg=hp(["3 sides", "4 sides"], [[(TRI, "pink"), (TRI_R, "yellow")], [(SQUARE, "green"), (RECT, "blue")]]),
+        rule="Choose 1 rule. Check every shape. Put it in the group that fits.",
+        stem="I sorted the shapes by ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Sort the shapes by color. Write the letters.", svg=sortpic([(SQUARE, RED), (TRI, BLUE), ("circle", RED), (RECT, BLUE)], ["red", "blue"], wide=True),
+             a="red: A, C · blue: B, D",
+             notes="SAY: “Our rule is color.” Point to A. ASK: “Red or blue?” Write A in the red hoop. SAY: “I sorted the shapes by color.”"),
+        dict(wide=True, prompt="Sort the shapes. Write the letters.", svg=sortpic([("circle", "green"), (SQ_T, "purple"), (SQUARE, "orange"), ("circle", "pink"), (TRI, "yellow")], ["circles", "squares"], wide=True),
+             a="circles: A, D · squares: B, C · E is in no group",
+             notes="THINK ALOUD: “B is turned. 4 sides, all the same. It is still a square.” ASK: “Where does E go?” (Nowhere: it is a triangle.)"),
+    ],
+    wedo=[
+        dict(prompt="Circle how the shapes are sorted.", svg=hp([None, None], [[(TRI, "orange"), (TRI_R, "blue"), (TRI_D, "green")], [(SQUARE, "pink"), (DIA, "yellow"), (SQ_T, "blue")]]),
+             work=choices(["by color", "by shape"]), a="by shape (triangles and squares)",
+             notes="ASK: “What is the same in this group?” Count the sides: 3, 3, 3. Then 4, 4, 4. SAY: “I sorted the shapes by shape.”"),
+        dict(wide=True, prompt="Sort by sides. Write the letters.", svg=sortpic([(TRI, "pink"), (RECT, "blue"), (DIA, "yellow"), (SCALENE, "green"), (SQUARE, "purple")], ["3 sides", "4 sides"], wide=True),
+             a="3 sides: A, D · 4 sides: B, C, E",
+             notes="Partners: A counts the sides, B writes the letter. ASK: “Do squares and rectangles go together now?” (Yes: all have 4 sides.)"),
+        dict(prompt="Tiny sorted these. Circle the mistake.", svg=hp(["triangles", "squares"], [[(TRI, "yellow"), (TRI_R, "yellow")], [(SQUARE, "yellow"), (RECT, "yellow"), (SQ_T, "yellow")]], write=True),
+             a="the rectangle in the squares group",
+             notes="ASK: “Are all 4 sides the same?” Check each shape in the squares hoop. The long shape has 2 long and 2 short sides: a rectangle."),
+        dict(prompt="These shapes are sorted a new way. Circle how.", svg=hp([None, None], [[(TRI, RED), (SQUARE, RED), ("circle", RED)], [(TRI, BLUE), (RECT, BLUE), ("circle", BLUE)]]),
+             work=choices(["by color", "by shape"]), a="by color (red and blue)",
+             notes="ASK: “Is every shape in this group the same shape?” (No.) “The same color?” (Yes.) SAY: “We can sort in more than 1 way.”"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the label for this group.", svg=hp(["?"], [[(TRI, "pink"), (TRI_R, "blue"), (TRI_D, "yellow"), (SCALENE, "green")]], mm=30),
+             work=choices(["triangles", "circles"]), a="triangles"),
+        dict(stars=1, prompt="Circle the label for this group.", svg=hp(["?"], [[("circle", "pink"), ("circle", "blue"), ("circle", "yellow"), ("circle", "green")]], mm=30),
+             work=choices(["squares", "circles"]), a="circles"),
+        dict(wide=True, stars=1, prompt="Sort the shapes. Write the letters.", svg=sortpic([(TRI, "blue"), ("circle", "pink"), ("circle", "yellow"), (TRI_R, "green")], ["triangles", "circles"], wide=True),
+             a="triangles: A, D · circles: B, C"),
+        dict(stars=2, prompt="Circle how the shapes are sorted.", svg=hp([None, None], [[(SQUARE, YEL), (TRI, YEL), ("circle", YEL)], [(RECT, RED), (TRI_R, RED), (SQ_T, RED)]]),
+             work=choices(["by color", "by shape"]), a="by color (yellow and red)"),
+        dict(wide=True, stars=2, prompt="Sort by sides. Write the letters.", svg=sortpic([(SQ_T, "blue"), (TRI, "yellow"), (THIN, "pink"), (TRI_D, "green"), (RECT, "purple")], ["3 sides", "4 sides"], wide=True),
+             a="3 sides: B, D · 4 sides: A, C, E"),
+        dict(wide=True, stars=2, prompt="Sort the shapes. Write the letters.", svg=sortpic([(TRI, "pink"), (HOUSE, "green"), (SQUARE, "blue"), (TRI_R, "yellow")], ["triangles", "not triangles"], wide=True),
+             a="triangles: A, D · not triangles: B, C"),
+        dict(stars=3, prompt="Max sorted these. Is Max correct? Circle Yes or No.", svg=hp(["triangles", "not triangles"], [[(TRI, "blue"), (TRI_D, "pink")], [(TRI_R, "green"), (SCALENE, "yellow")]]),
+             work=YN + fr("The shapes in both groups have {S} sides."), a="No. All the shapes have 3 sides. They are all triangles."),
+        dict(stars=3, prompt="Draw a shape that is not a triangle.", svg=dotgrid(6, 4, 40), a="any shape without 3 sides, for example a square"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Sort the shapes. Write the letters.", svg=sortpic([(TRI, "blue"), (DIA, "pink"), (SQUARE, "yellow"), (TRI_R, "green"), (SQ_T, "orange")], ["triangles", "squares"], stacked=True),
+             a="triangles: A, D · squares: B, C, E"),
+        dict(wide=True, prompt="Circle the label for this group.", svg=hp(["?"], [[(DIA, "green"), (SQUARE, "pink"), (SQ_T, "yellow")]], mm=30), work=choices(["squares", "rectangles"]),
+             a="squares (some are turned: 4 sides, all the same)"),
+    ],
+)
+L["student_intro"] = "In this lesson we will sort 2D shapes into groups. We will say our rule."
+
+# ---------- Guide D (Y1 Aut B3 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 4 · Sort 2-D shapes"
+L["guide_url"] = "https://drive.google.com/file/d/1jG6etGB0u88a0YW9m1gPh1VsK_FR6OlU/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We sort shapes into groups by 1 rule (color, shape or number of sides), then say the rule: “I sorted the shapes by ___.”</p>
+<div class="dnm"><b>Do not miss:</b> a turned square still goes with the squares. The same shapes can be sorted in more than 1 right way.</div>
+<h4>Key model</h4><p>Real shape tiles dropped into 2 hoops with a label card on each. The rule stays visible.</p>
+<h4>Avoid</h4><p>Saying color sorting is wrong: it is a real rule. The words vertex and polygon (later).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, length, number, counting.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Name a triangle.</li><li>Count the sides of a rectangle: 4.</li><li>A turned square is still a square.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot name and count the sides of a triangle and a square, run the TA pre-teach (odd one out) first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put things into groups</li><li><b>side</b> = a straight edge of a shape</li><li><b>rule</b> = how we choose the group</li></ul>
+<h4>Teacher words</h4><ul><li>“How have these shapes been sorted?”</li><li>“What is the same about this group?”</li><li>“Can you sort them a different way?”</li></ul>
+<h4>Routine</h4><p>See it, touch it, say it, sort it. Choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Sort by color: an easy first rule.</li><li>Sort the same kind of task by shape: circles and squares. A turned square is a square. One shape fits no group.</li></ol>
+<h4>Watch for</h4><ul><li><b>Puts the triangle in a hoop anyway:</b> “Is it a circle? Is it a square? Then it stays out.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A sorts 4 tiles into 2 hoops. B guesses the rule: “You sorted by ___.” Swap.</p>
+<h4>Watch for</h4><ul><li><b>Sorts by color when the rule is shape:</b> “What is our rule this time? Count the sides.”</li><li><b>A rectangle in the squares group:</b> “Are all 4 sides the same?”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape tiles and 2 paper hoops on the tables. Read each question aloud.</p>
+<h4>Skip if overloaded</h4><p>Protect: sort by 1 rule and say it. Leave Max and the drawing until single-rule sorting is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Triangles A, D; squares B, C, E. Shows: sorts by shape in any turn.</li><li>Squares (some turned). Shows: turning does not change a shape.</li></ul>
+<h4>Show call</h4><p>Two hoops: squares (2 squares) and triangles (a turned square and a triangle). “Sorted right? True or false? How do you know?” (False: the turned shape has 4 sides, all the same.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“I sorted the shapes by ___.” “These shapes go together because ___.”</p><h4>Support</h4><p>Shape tiles, 2 hoops and label cards, a feely bag.</p>""",
+}
+L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
+    steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
+    point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
+    tier2="Read every box aloud. Help: fingers for 5 − 1; lay cubes along each line; find 29 on a number track; count back on a track.")
+for p, g in zip(L["prereq"], [
+    _gd(intro="In this problem we find the triangle.", steps=["Look at each shape.", "Count the sides: 3 is a triangle.", "Circle it."], tools=[sh("square", "triangle", "circle")],
+        point="Name a triangle by its 3 sides.", say="“Which one has 3 sides?”", ell="Point and name: square, triangle, circle.", tier2="Hold a real triangle tile next to the picture.",
+        watch="Circling the square. Response: “Count the sides. A triangle has 3.”",
+        stuck="Gate: if naming is shaky, run the TA pre-teach first."),
+    _gd(intro="In this problem we count the sides of a rectangle.", steps=["Trace each side with a finger.", "Count: 1, 2, 3, 4.", "Write 4."], tools=[sh("rectangle")],
+        point="Count sides.", say="“Go around once.”", ell="Gesture: slide a finger along a side for “side”.", tier2="Put a counter on each side.",
+        watch="Writing 2 (only the long sides). Response: “Count the short sides too.”"),
+    _gd(intro="In this problem we look at a turned square.", steps=["Count the sides: 4.", "Are they all the same? Yes.", "Circle Yes."], tools=[{"k": "shapes2d", "shapes": ["square"], "rotate": 45, "show": ["sides"]}],
+        point="Turning does not change a shape.", say="“Is it still a square if I turn it?”", ell="Gesture: turn your hand for “turned”.", tier2="Turn a real square tile on its corner and back.",
+        watch="Saying “a diamond”. Response: “Turn it back. 4 sides, all the same: a square.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: sort, side and rule.", point="Shapes in a group are the same in one way: the rule. We choose the rule.",
+                       ell="Pre-teach 3 words: sort, side, rule. Say “group” for the shapes in 1 hoop. Drop real tiles into 2 hoops as you say them.",
+                       student="“I sorted the shapes by ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Real tiles and 2 hoops first. Keep the label card on each hoop.")
+for p, g in zip(L["ido"], [
+    _gd(intro="In this problem we sort shapes by color.", steps=["Our rule is color.", "Look at A: red. Write A in the red hoop.", "Do B, C and D.", "Say: “I sorted the shapes by color.”"],
+        tools=[sh("square", "triangle", "circle", "rectangle", show=())],
+        point="A rule tells us where each shape goes. Color is a real rule.", say="“Red or blue?”", student="“I sorted the shapes by color.”",
+        ell="Point to each hoop label; read red, blue.", tier2="Sort real colored tiles into 2 hoops first.", watch="Writing a letter in both hoops. Response: “Each shape goes in 1 group.”"),
+    _gd(intro="In this problem we sort shapes into circles and squares.", steps=["Look at each shape. Name it.", "Circles: A, D. Squares: B, C.", "E is a triangle: no group."],
+        tools=[sh("circle", "square", "triangle")],
+        point="We sort by shape name. A turned square is still a square because it has 4 sides, all the same.", say="“B is turned. Count the sides.”", student="“B is a square. It is turned.”",
+        ell="Frame: “A is a ___. It goes in ___.”", tier2="Turn a square tile to match B.", watch="Leaving B out. Response: “Turn it back. Still a square?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(intro="In this problem we find the rule for the groups.", steps=["Look at group 1. Count the sides: 3, 3, 3.", "Look at group 2: 4, 4, 4.", "The colors are mixed. Circle by shape."],
+        tools=[sh("triangle", "square")],
+        point="Find the rule: what is the same in each group.", say="“What is the same about this group?”", student="“They are sorted by shape.”",
+        ell="Frame: “These shapes are all ___.”", tier2="Forced choice: “Same color or same shape?”", watch="Circling by color. Response: “Is every shape in this group the same color?”"),
+    _gd(intro="In this problem we sort by the number of sides.", steps=["Count the sides of each shape.", "3 sides: A, D. 4 sides: B, C, E.", "Write each letter in its hoop."],
+        tools=[sh("triangle", "square", "rectangle")],
+        point="Sides can be the rule. Squares and rectangles go together: both have 4 sides.", say="“Count the sides. Which group?”", student="“B has 4 sides. It goes here.”",
+        ell="Partners count aloud together.", tier2="Put a counter on each side.", watch="Keeping the rectangle out of “4 sides”. Response: “Count. How many sides?”"),
+    _gd(intro="In this problem we check Tiny's groups.", steps=["Check each shape in the squares group.", "Are all 4 sides the same?", "The long shape: no. Circle it."],
+        tools=[sh("square", "rectangle")],
+        point="Check every shape against the rule.", say="“Are all 4 sides the same?”", student="“The rectangle is not a square.”",
+        ell="Frame: “This is not a ___. It is a ___.”", tier2="Lay 4 equal sticks on each shape.", watch="Circling the turned square. Response: “Turn it. 4 sides, all the same?”"),
+    _gd(intro="In this problem we see a new way to sort.", steps=["Look at group 1. Same shape? No.", "Same color? Yes: red.", "Circle by color."],
+        tools=[sh("triangle", "square", "circle", show=())],
+        point="The same shapes can be sorted in more than 1 right way.", say="“Is every shape the same shape? The same color?”", student="“They are sorted by color.”",
+        ell="Frame: “I sorted the shapes by ___.”", tier2="Sort the same 6 tiles 2 ways with real hoops.", watch="Saying it is wrong. Response: “Color is a rule too.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(intro="In this problem we name a group of shapes.", steps=["Count the sides of each shape: 3.", "They are all triangles.", "Circle triangles."], tools=[sh("triangle")],
+        point="A label names the rule.", ell="Read both labels with the class.", tier2="Count the sides of 1 shape with a finger.", tell="“Some are turned. Count the sides.”",
+        watch="Circling circles. Response: “Are they round?”"),
+    _gd(intro="In this problem we name a group of shapes.", steps=["Look at each shape.", "Round all the way: circles.", "Circle circles."], tools=[sh("circle")],
+        point="A label names the rule.", ell="Read both labels with the class.", tier2="Trace one shape with a finger.", tell="“Do they have corners?”",
+        watch="Circling squares. Response: “Count the corners. 0.”"),
+    _gd(intro="In this problem we sort triangles and circles.", steps=["Name each shape.", "Write A and D in triangles.", "Write B and C in circles."], tools=[sh("triangle", "circle")],
+        point="Sort by shape name.", ell="Frame: “A is a ___.”", tier2="Sort real tiles first.", tell="“Each letter goes in 1 hoop.”",
+        watch="Putting D with the circles. Response: “Count its sides.”"),
+    _gd(intro="In this problem we find the rule for the groups.", steps=["Look at group 1: different shapes.", "Look at the color: all yellow.", "Circle by color."], tools=[sh("square", "triangle", "circle", show=())],
+        point="★★ Find a color rule.", ell="Frame: “They are all ___.”", tier2="Forced choice: “Same color or same shape?”", tell="“Look for what is the same in a group.”",
+        watch="Circling by shape. Response: “Is every shape in this group the same shape?”"),
+    _gd(intro="In this problem we sort by the number of sides.", steps=["Count the sides of each shape.", "3 sides: B, D.", "4 sides: A, C, E."], tools=[sh("triangle", "square", "rectangle")],
+        point="★★ Sort by sides; turned shapes too.", ell="Count aloud with a partner.", tier2="Put a counter on each side.", tell="“Long or thin, turned or not: count the sides.”",
+        watch="Putting the thin rectangle with 3 sides. Response: “Count again: 4.”"),
+    _gd(intro="In this problem we sort triangles and not triangles.", steps=["Count the sides of each shape.", "3 sides: A, D.", "Not 3 sides: B, C."], tools=[sh("triangle", "pentagon", "square")],
+        point="★★ Count, do not guess.", ell="Teach “not” with a head shake.", tier2="Put a counter on each side.", tell="“Look out for the house. Count its sides.”",
+        watch="Putting the house with triangles. Response: “Count: 5 sides.”"),
+    _gd(intro="In this problem we check Max's groups.", steps=["Count the sides of each shape.", "All have 3 sides.", "Circle No. Write 3."], tools=[sh("triangle")],
+        point="★★★ Every shape is a triangle, so the not triangles group is wrong.", ell="Frame: “No. They all have 3 sides.”", tier2="Count the sides of each shape with counters.",
+        tell="“Check every shape against the label.”", watch="Saying yes because the shapes look different. Response: “Count the sides.”", reveals="Checks a sort against its rule. Skip if overloaded."),
+    _gd(intro="In this problem we draw a shape that is not a triangle.", steps=["Choose a shape: a square.", "Join the dots: 4 straight sides.", "Check: not 3 sides."], tools=[{"k": "dots"}, sh("square", "rectangle")],
+        point="★★★ Any shape without 3 sides is not a triangle.", ell="Frame: “My shape has ___ sides.”", tier2="Give dashed lines to draw over.",
+        tell="“Count your sides. Not 3.”", watch="Drawing a triangle. Response: “How many sides? A triangle has 3.”", reveals="Uses the rule to make a shape. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we sort triangles and squares.", steps=["Count the sides of each shape.", "Triangles: A, D.", "Squares: B, C, E."], tools=[sh("triangle", "square")],
+        point="Sort by shape in any turn.", reveals="Triangles A, D; squares B, C, E. Students who leave out B or E think turning changes a shape.", ell="Read the task aloud once.",
+        tier2="Read aloud; no other help.", watch="Leaving out the turned squares. Note it; do not correct during the exit ticket."),
+    _gd(intro="In this problem we name a group of squares. Some are turned.", steps=["Count the sides of each shape: 4.", "Are all 4 sides the same? Yes.", "Circle squares."], tools=[{"k": "shapes2d", "shapes": ["square"], "rotate": 45, "show": ["sides"]}],
+        point="Turning does not change a shape, so the turned squares belong in the squares group.", reveals="squares. Knows a turned square is still a square.", ell="Read the task aloud once.",
+        tier2="Read aloud; no other help.", watch="Circling rectangles. Note it for tomorrow's warm-up."),
+]): p["guide"] = g

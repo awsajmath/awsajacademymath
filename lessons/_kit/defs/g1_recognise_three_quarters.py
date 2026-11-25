@@ -1,0 +1,197 @@
+"""Grade 1 · Recognise three quarters.
+Sources: WRM Y2 Summer Block 1 (Fractions) Step 13 teaching slides, worksheet, answers, TA pre-teach and its Guide D
+teaching guide (Curriculum Hub). Three quarters is 3 of the 4 equal parts of a whole; which 3 parts does not matter;
+the parts must be equal; 3 quarters shaded leaves 1 quarter not shaded. The written fraction is always stacked (3 over
+4). CCSS test type added (gaps_by_lesson.md, 1.G.A.3 G Q6): multiple choice with WORD options (one quarter, two
+quarters, three quarters, one whole), including a fully shaded whole. Pictures are our own. Year build yb38."""
+from defs._yb38 import (N, attach, finish_warm, guide, gd, vis, big, fr, frf, choices, pick, TF, wq, Wm, calc, nc, labeled,
+                        mc, W, bar4, rect_parts, circle_parts, square_grid, tri4, cubes_row, dots_row, glass, svg, RED, BLU)
+
+Q4 = [90, 90, 90, 90]
+WRITE = frf("{F}")
+P = lambda *w: '<p class="frame">' + pick(*w) + '</p>'
+
+
+def cube3d(s=110):
+    """a plain cube drawing (3D shape)."""
+    a = s * 0.3
+    b = (f'<rect x="4" y="{4+a}" width="{s}" height="{s}" fill="#cfe3f7" stroke="#222" stroke-width="3"/>'
+         f'<polygon points="4,{4+a} {4+a},4 {4+a+s},4 {4+s},{4+a}" fill="#e6f0fb" stroke="#222" stroke-width="3"/>'
+         f'<polygon points="{4+s},{4+a} {4+a+s},4 {4+a+s},{4+s} {4+s},{4+a+s}" fill="#9ec3e8" stroke="#222" stroke-width="3"/>')
+    return nc(svg._svg(8 + s + a, 8 + s + a, b))
+
+
+WARM4 = [
+    calc("14 − 6 =", "8", "Subtract within 20", "fluency"),
+    Wm(wq("Find 10 more.", None, "10 more than 34 is {B}."), "44", "10 more than 34 is ___.", "Place value", "last term"),
+    Wm(wq("How many faces?", cube3d(), "{B} faces"), "6 faces", "How many faces does a cube have?", "3D shapes", "last month"),
+    Wm(wq("Find half.", rect_parts([1, 1], shaded=(0,), w=200, h=80), "Half of 10 is {B}."), "5", "Half of 10 is ___.", "Fractions", "last week"),
+]
+
+L = dict(
+    id="G1_Recognise_three_quarters", warm_h=30, check_h=46,
+    tools=["fractionbar", "fractioncircles", "partition"],
+    grade="Grade 1",
+    title="Recognise three quarters",
+    ican="I can find and shade three quarters: 3 of 4 equal parts.",
+    ccss="1.G.A.3",
+    wrm="WRM Year 2 · Summer Block 1 · Step 13",
+    prereq=[
+        dict(q=wq("Circle the shape with 4 equal parts.", labeled([bar4(widths=(1, 1, 1, 1), w=150, h=70), bar4(widths=(1, 2, 1, 3), w=150, h=70)], gap=30))
+             + choices(["A", "B"]), a="A", slide="Which shape has 4 equal parts?"),
+        dict(q=wq("Circle the shape with 1 quarter shaded.", labeled([circle_parts(Q4, shaded=(0,), r=48), circle_parts([180, 180], shaded=(0,), r=48)], gap=30))
+             + choices(["A", "B"]), a="A", slide="Which circle has 1 quarter shaded?"),
+        dict(q=wq("How many quarters are shaded?", bar4((0, 1), w=200, h=70), "{B}"), a="2", slide="How many quarters are shaded?"),
+    ],
+    intro=dict(
+        vocab=[("quarter", "1 of 4 equal parts"), ("equal parts", "parts that are the same size"), ("three quarters", "3 of 4 equal parts")],
+        svg=nc(svg.side_by_side(bar4((0, 1, 2), w=260, h=90), circle_parts(Q4, shaded=(0, 1, 2), r=55), gap=50)),
+        rule="The whole has 4 equal parts. 3 parts are shaded. That is three quarters: 3/4.",
+        stem="The whole has 4 equal parts. 3 parts are shaded. This is three quarters.",
+    ),
+    ido=[
+        dict(prompt="Complete the sentences.", svg=bar4((0, 1, 2), w=320, h=100),
+             work=fr("The whole has {B} equal parts.") + fr("{B} parts are shaded."), a="4 equal parts. 3 parts are shaded: three quarters.",
+             notes="Shade 1 part: 1 quarter. 2 parts: 2 quarters. 3 parts: 3 quarters."),
+        dict(prompt="Write the fraction that is shaded.", svg=circle_parts(Q4, shaded=(0, 1, 2), r=80), work=WRITE, a="3/4",
+             notes="3 shaded parts: the numerator 3. 4 equal parts: the denominator 4."),
+        dict(prompt="Does this show three quarters? Circle yes or no.", svg=bar4((0, 1, 2), widths=(1, 1, 2, 1), w=320, h=100),
+             work=choices(["yes", "no"]), a="no. The parts are not equal.",
+             notes="4 parts, 3 shaded, but the parts are not equal: they are not quarters."),
+    ],
+    wedo=[
+        dict(prompt="Circle the words.", svg=square_grid(2, 2, shaded=(0, 1, 3), s=170), work=P("one quarter", "three quarters"), a="three quarters"),
+        dict(prompt="Color three quarters of the bar.", svg=bar4(w=340, h=100, write=True), work="", a="any 3 of the 4 parts colored"),
+        dict(prompt="Tiny says: “This is three quarters.” Circle True or False.", svg=bar4((0, 1), w=320, h=100),
+             work=TF, a="False. 2 parts are shaded: two quarters."),
+        dict(prompt="Complete the sentence.", svg=cubes_row([RED, RED, RED, BLU], s=80), work=fr("{B} of the 4 cubes are red."),
+             a="3. Three quarters of the cubes are red."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="How many quarters are shaded?", svg=bar4((1, 2, 3), w=320, h=100), work=fr("{B} quarters"), a="3 quarters"),
+        dict(stars=1, prompt="Color three quarters of the square.", svg=W(nc(square_grid(2, 2, s=170))), work="",
+             a="any 3 of the 4 parts colored"),
+        dict(stars=1, prompt="How much is shaded? Circle it.", svg=bar4((0, 1, 2, 3), w=320, h=100),
+             work=mc(["one quarter", "two quarters", "three quarters", "one whole"]), a="d) one whole"),
+        dict(stars=2, wide=True, prompt="Circle all the shapes that show three quarters.",
+             svg=labeled([circle_parts(Q4, shaded=(1, 2, 3), r=50), bar4((0, 1, 2), widths=(1, 2, 1, 1), w=120, h=100),
+                          square_grid(2, 2, shaded=(0, 2, 3), s=100), bar4((0, 1), w=120, h=100)], gap=24),
+             work=choices(["A", "B", "C", "D"]), a="A and C (B has unequal parts; D is two quarters)"),
+        dict(stars=2, prompt="How much is shaded? Circle it.", svg=tri4((0, 1, 3), s=170),
+             work=mc(["one quarter", "two quarters", "three quarters", "one whole"]), a="c) three quarters"),
+        dict(stars=2, prompt="Write the fraction that is shaded.", svg=square_grid(1, 4, shaded=(0, 2, 3), s=220),
+             work=WRITE, a="3/4"),
+        dict(stars=3, prompt="3 quarters are shaded. How much is not shaded? Circle it.", svg=bar4((0, 1, 2), w=320, h=100),
+             work=mc(["one quarter", "two quarters", "three quarters"]), a="a) one quarter"),
+        dict(stars=3, prompt="Tiny says: “This shape has three quarters shaded.” Explain why Tiny is wrong.",
+             svg=bar4((0, 1, 2), widths=(1, 3, 1, 1), w=320, h=100), work=fr("The parts are not {B}."), a="equal"),
+    ],
+    exit=[
+        dict(wide=True, prompt="1. Color three quarters of the bar. 2. Write the fraction.", svg=bar4(w=360, h=100, write=True), work=WRITE,
+             a="any 3 parts colored; 3/4"),
+        dict(wide=True, prompt="3 parts are shaded. How much is not shaded? Circle it.", svg=circle_parts(Q4, shaded=(0, 1, 2), r=70),
+             work=mc(["one quarter", "three quarters", "one whole"]), a="a) one quarter"),
+    ],
+)
+L["student_intro"] = "In this lesson we will find three quarters. Three quarters is 3 of 4 equal parts."
+finish_warm(L, WARM4, "Give cubes for box 1, base ten for box 2, a cube to hold for box 3 and paper to fold for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 13 · Recognise three-quarters"
+L["guide_url"] = "https://drive.google.com/file/d/1YEgaCifadLVul74dO_T8TDFiqgWyp7H-/view"
+L["guide"] = guide(
+    one="Three quarters is 3 of the 4 equal parts of a whole: “The whole has 4 equal parts. 3 parts are shaded. This is three quarters.”",
+    dnm="the 4 parts must be equal, and any 3 of them make three quarters. 3 quarters shaded leaves 1 quarter not shaded.",
+    model="A paper strip folded into 4 equal parts: shade 1, 2, then 3 parts, counting “one quarter, two quarters, three quarters”.",
+    avoid="Finding three quarters of an amount (next step); “3 out of 4” as a score.",
+    strands=["subtract within 20 (fluency)", "place value (last term)", "3D shapes (last month)", "fractions (last week)"],
+    checks=["4 equal parts.", "1 quarter shaded.", "2 quarters shaded."],
+    gate="if “equal parts” is shaky, three quarters falls apart: check “Are the 4 parts the same size?” first.",
+    vocab=[("quarter", "1 of 4 equal parts"), ("equal parts", "parts that are the same size"), ("three quarters", "3 of 4 equal parts")],
+    words=["“Are the 4 parts equal? How do you know?”", "“How many equal parts? How many are shaded?”",
+           "“Three of the four parts are shaded: this is three quarters.”"],
+    routine="Fold into 4, check equal, shade 3, say and write three quarters.",
+    route=["Recap a bar of 4 equal parts: each is a quarter.", "Shade 1, then 2 parts: one quarter, two quarters.", "Shade a third part: three quarters.",
+           "Write it stacked: 3 shaded over 4 equal parts.", "Non-examples: are the parts equal? How many shaded?", "Any 3 parts; 1 quarter is not shaded."],
+    ido_watch=["<b>Calls 4 unequal parts quarters:</b> “Are all 4 parts the same size? Then they are not quarters.”",
+               "<b>Writes the fraction upside down:</b> “Top: shaded parts (3). Bottom: equal parts (4).”"],
+    talk="Partner A shades 3 parts of a strip. Partner B checks equal parts and says the stem. Swap.",
+    wedo_watch=["<b>Agrees with Tiny (2 shaded):</b> “Count the shaded parts. 2? Then it is two quarters.”",
+                "<b>Thinks only the first 3 parts count:</b> “Any 3 of the 4 parts make three quarters.”"],
+    stuck="Circle 3 of 4 cubes to make “3 of 4” concrete, then go back to the shape.",
+    indep="Check every student's first ★ problem within 2 minutes. Paper strips and fraction circles on the tables. Read each question aloud.",
+    skip="Protect: 4 equal parts, shade 3, name three quarters. Leave “not shaded” and Explain why until naming is secure.",
+    exits=["Colors 3 parts and writes 3 over 4.", "One quarter: knows the part not shaded."],
+    show="Show Tiny's shape: 3 of 4 parts shaded, parts not equal. “Do you agree with Tiny? Why not?”",
+    stems="“The whole has 4 equal parts.” “3 parts are shaded.” “This is three quarters.”",
+    support="Paper strips, fraction circles, cubes in 2 colors, crayons.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: quarter, equal parts, three quarters.",
+                      point="Three quarters is 3 of 4 equal parts: the parts must be the same size, and we count the shaded quarters.",
+                      ell="Fold a strip into 4. Point to each part: “a quarter”. Shade 3, counting “one quarter, two quarters, three quarters”. Students echo.",
+                      student="“The whole has 4 equal parts. 3 parts are shaded. This is three quarters.”",
+                      tier2="Students fold and shade their own strip before they look at any picture.",
+                      watch="Students who accept unequal parts. Response: “Are the parts the same size?”")
+
+FB = lambda sh: {"k": "fractionbar", "den": 4, "shaded": sh}
+FC = lambda sh: {"k": "fractioncircles", "den": 4, "shaded": sh}
+attach(L, {
+    "prereq": [
+        N("In this problem we find 4 equal parts.", "Equal parts are the same size.", ["Look at A and B.", "Which parts are the same size?", "Circle A."],
+          "Frame: “A has 4 equal parts.”", "Fold paper into 4.", "Circling B. Response: “Are the parts the same size?”", tools=[FB(0)]),
+        N("In this problem we find 1 quarter shaded.", "1 of 4 equal parts is a quarter.", ["Count the parts.", "4 parts, 1 shaded.", "Circle A."],
+          "Frame: “A has 1 quarter shaded.”", "Use fraction circles.", "Circling B (a half). Response: “How many parts?”", tools=[FC(1)]),
+        N("In this problem we count quarters.", "2 of 4 equal parts are shaded: 2 quarters.", ["Count shaded parts.", "Write 2."],
+          "Frame: “2 quarters are shaded.”", "Shade a strip.", "Writing 4. Response: “Only the shaded parts.”", tools=[FB(2)]),
+    ],
+    "ido": [
+        N("In this problem we build three quarters.", "Count the equal parts (4), then the shaded parts (3).", ["Count the parts: 4.", "Are they equal? Yes.", "Count shaded: 3."],
+          "Frame: “The whole has 4 equal parts. 3 parts are shaded.”", "Shade a strip part by part.", "Saying 3 equal parts. Response: “Count every part.”",
+          say="“How many equal parts? How many are shaded?”", tools=[FB(3)]),
+        N("In this problem we write the fraction.", "The denominator counts the equal parts (4); the numerator counts the shaded parts (3).",
+          ["Count the equal parts: 4. Write it under the bar.", "Count the shaded parts: 3. Write it on top."], "Frame: “3 is the numerator. 4 is the denominator.”",
+          "Point to top then bottom.", "Writing 4 over 3. Response: “Top: shaded. Bottom: equal parts.”", tools=[FC(3)]),
+        N("In this problem the parts are not equal.", "3 of 4 parts are shaded, but unequal parts are not quarters.", ["Count the parts: 4.", "Are they equal? No.", "Circle no."],
+          "Frame: “No. The parts are not equal.”", "Cut the bar and compare the parts.", "Circling yes. Response: “Are all 4 parts the same size?”", tools=[FB(3)]),
+    ],
+    "wedo": [
+        N("In this problem 3 of 4 parts are shaded.", "3 equal parts shaded: three quarters.", ["Count the parts: 4.", "Count shaded: 3.", "Circle three quarters."],
+          "Partner says the stem.", "Use fraction squares.", "Circling one quarter (counts the white). Response: “Count the shaded parts.”", tools=[FB(3)]),
+        N("In this problem we color three quarters.", "Any 3 of the 4 equal parts.", ["Count the parts: 4.", "Color 3.", "Say “three quarters”."],
+          "Count aloud: one quarter, two quarters, three quarters.", "Color with the teacher, 1 part at a time.", "Coloring all 4. Response: “Stop at 3.”", tools=[FB(0)]),
+        N("In this problem we check Tiny's idea.", "Only 2 of the 4 parts are shaded: two quarters.", ["Count shaded: 2.", "Circle False."],
+          "Frame: “False. It is two quarters.”", "Point to each shaded part.", "Circling True. Response: “Count the shaded parts.”", tools=[FB(2)]),
+        N("In this problem 3 of 4 cubes are red.", "3 of 4 equal cubes: three quarters are red.", ["Count the cubes: 4.", "Count red: 3.", "Write 3."],
+          "Frame: “Three quarters of the cubes are red.”", "Use real cubes.", "Writing 1 (blue). Response: “How many red?”", tools=[{"k": "cube"}]),
+    ],
+    "youdo": [
+        N("In this problem we count quarters.", "3 of 4 equal parts are shaded.", ["Count shaded parts.", "Write 3."], "Frame: “3 quarters are shaded.”",
+          "Point to each shaded part.", "Writing 4. Response: “Only the shaded parts.”", tell="“Count only the shaded parts.”", tools=[FB(3)]),
+        N("In this problem we color three quarters of a square.", "Any 3 of the 4 equal parts.", ["Count the parts: 4.", "Color 3."],
+          "Count aloud as you color.", "Color 1 part at a time.", "Coloring 4. Response: “Stop at 3.”", tell="“Color 3 parts, not 4.”", tools=[FB(0)]),
+        N("In this problem all 4 parts are shaded.", "4 of 4 quarters is one whole.", ["Count shaded: 4.", "4 quarters make 1 whole.", "Circle d)."],
+          "Frame: “All 4 parts are shaded. It is one whole.”", "Shade a full strip.", "Circling three quarters. Response: “Is any part white?”",
+          tell="“Read all 4 answers first.”", tools=[FB(4)]),
+        N("In this problem we find every three quarters.", "A: 3 of 4 equal. B: parts not equal. C: 3 of 4 equal. D: 2 of 4.",
+          ["Check equal parts.", "Count shaded.", "Circle A and C."], "Frame: “A and C show three quarters.”",
+          "Cover each shape in turn.", "Circling B. Response: “Are the parts equal?”", tell="“There can be more than 1 answer.”", tools=[FB(3), FC(3)]),
+        N("In this problem a triangle has 4 equal parts.", "3 of the 4 equal parts are shaded: three quarters.", ["Count the parts: 4.", "Count shaded: 3.", "Circle c)."],
+          "Frame: “It is three quarters.”", "Trace each part.", "Circling one quarter. Response: “Count the shaded parts.”",
+          tell="“Count the parts first.”", tools=[FB(3)]),
+        N("In this problem we write the fraction.", "3 shaded of 4 equal parts: 3 over 4.", ["Count parts: 4 (bottom).", "Count shaded: 3 (top)."],
+          "Frame: “3 is the numerator. 4 is the denominator.”", "Point top, then bottom.", "Writing 4 over 3. Response: “Top: shaded.”",
+          tell="“Shaded on top. All the equal parts below.”", tools=[FB(3)]),
+        N("In this problem we find the part not shaded.", "3 quarters shaded, so 1 quarter is not shaded; together they make the whole.",
+          ["Count white parts: 1.", "1 of 4 is one quarter.", "Circle a)."], "Frame: “One quarter is not shaded.”",
+          "Cover the shaded parts.", "Circling three quarters. Response: “Look at the white part.”", tell="“Look at the white parts.”",
+          reveals="3 quarters and 1 quarter make 1 whole. Skip if overloaded.", tools=[FB(3)]),
+        N("In this problem Tiny is wrong.", "Quarters must be equal parts; Tiny's parts are not equal.", ["Look at the parts.", "Are they the same size? No.", "Write equal."],
+          "Frame: “The parts are not equal.”", "Cut out the parts and compare.", "Saying “3 are shaded, so it is right”. Response: “Are they quarters?”",
+          tell="“Check the parts are the same size.”", reveals="Explains why. Skip if overloaded.", tools=[FB(3)]),
+    ],
+    "exit": [
+        N("In this problem we color and write three quarters.", "3 of 4 parts; 3 over 4.", ["Color 3.", "Write 3 over 4."], "Read both steps aloud.",
+          "Read aloud; no prompting.", "Coloring 4 or writing 4 over 3. Note it.", reveals="Shows and writes three quarters."),
+        N("In this problem we find what is not shaded.", "1 quarter.", ["Count the white part."], "Read the choices aloud.",
+          "Read aloud.", "Circling three quarters. Note it.", reveals="Knows 3 quarters and 1 quarter make a whole."),
+    ],
+})
