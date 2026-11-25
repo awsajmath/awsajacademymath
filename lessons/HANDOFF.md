@@ -196,3 +196,4 @@ Each has a ready brief in lessons/_kit/handoff/briefs/ (COMMON.md first). Builde
 - yb67 (for Tim): G2 millilitres lesson labelled 2.MD.B.6 + 3.MD.A.2 (no site code). G1 Measure in litres coded 3.MD.A.2 but stays within 100 L, no conversion (WRM Y2).
 - Slash fractions (Tim, 25 Nov): don't worry about them; no longer block publishing (WARN only). The renderer still stacks fractions.
 - Stacked fractions stay (Tim, 25 Nov): keep rendering fractions stacked; only the publish block was removed.
+- Slash fractions to fix later: lessons/_kit/handoff/team/qa/slash_fractions_to_fix.md (rendered pages that still show a/b) and slash_fractions_in_defs.txt (defs that type a/b). Not a publish blocker.

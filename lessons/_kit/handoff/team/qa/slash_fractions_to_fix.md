@@ -1,0 +1,190 @@
+# Lessons that still SHOW slash fractions (25 Nov)
+Not a publish blocker (Tim). Fix later: write fractions in the defs so the renderer stacks them.
+
+185 lessons
+
+- g1-add-three-1-digit-numbers: index.html: 1/4
+- g1-bonds-to-10: index.html: 1/2
+- g1-non-unit-fractions: index.html: 1/3
+- g1-order-objects-and-numbers: index.html: 1/3
+- g1-recognise-a-half: index.html: 1/2
+- g1-recognise-the-equivalence-of-a-half-and-two-quarters: index.html: 1/2, 2/4
+- g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones: index.html: 1/2
+- g2-add-fractions: index.html: 1/5, 2/5, 3/9, 4/9
+- g2-add-up-to-four-two-digit-numbers: index.html: 1/3, 1/5
+- g2-apply-number-bonds-within-10: index.html: 1/2, 1/3, 1/4
+- g2-compare-and-order-non-unit-fractions: index.html: 2/7, 3/8, 4/7, 5/7, 6/8
+- g2-complements-to-100: index.html: 3/4
+- g2-equivalent-fractions-on-a-number-line: index.html: 1/2, 1/3, 1/4, 1/5, 2/3, 3/4
+- g2-fractions-and-scales: index.html: 1/2, 1/3, 1/4, 2/3, 3/4
+- g2-non-unit-fractions-of-a-set-of-objects: index.html: 3/4
+- g2-partition-the-whole: index.html: 1/3, 1/5, 2/7, 3/7, 5/8
+- g2-subtract-fractions: index.html: 2/11, 3/5, 4/5, 7/11
+- g2-subtract-two-numbers-across-a-10: index.html: 1/2, 1/4
+- g2-understand-the-whole: index.html: 1/10, 2/10, 2/5
+- g2-use-scales: index.html: 1/4
+- g2-years-months-and-days: index.html: 1/2
+- g3-add-and-subtract-1s-10s-100s-and-1000s: index.html: 3/5, 3/8
+- g3-add-two-4-digit-numbers-more-than-one-exchange: index.html: 2/5, 2/9
+- g3-add-two-4-digit-numbers-one-exchange: index.html: 3/5, 3/8
+- g3-add-up-to-two-4-digit-numbers-no-exchange: index.html: 2/7, 3/7, 5/7
+- g3-area-as-multiplication: index.html: 3/4
+- g3-build-a-line-plot-from-inch-measurements: index.html: 11/4, 13/4, 3/2, 3/8, 5/2, 5/8
+- g3-checking-strategies: index.html: 1/3, 2/3, 2/4
+- g3-compare-and-order-mixed-numbers: index.html: 1/10, 1/2, 1/3, 1/4, 1/5, 1/6
+- g3-compare-and-order-non-unit-fractions: index.html: 1/9, 2/3, 2/5, 2/6, 2/7, 2/9
+- g3-convert-mixed-numbers-to-improper-fractions: index.html: 10/5, 13/5, 3/5
+- g3-describe-position-using-coordinates: index.html: 1/3, 1/5
+- g3-divide-a-2-digit-number-by-a-1-digit-number-1: sheet.html: 1/4, 2/4; index.html: 1/4, 2/4, 3/4
+- g3-divide-a-2-digit-number-by-a-1-digit-number-2: index.html: 1/4, 3/4, 5/4
+- g3-divide-a-number-by-1-and-itself: index.html: 5/8
+- g3-divide-by-10: index.html: 2/6, 3/6, 5/6
+- g3-efficient-subtraction: index.html: 1/4, 2/4, 3/4
+- g3-equivalent-fractions-on-a-number-line: index.html: 1/2, 1/3, 1/4, 1/5, 15/9, 2/3
+- g3-estimate-answers: index.html: 3/4
+- g3-estimate-on-a-number-line-to-10000: index.html: 4/10
+- g3-factor-pairs: index.html: 2/5
+- g3-find-1-10-100-1000-more-or-less: index.html: 1/5, 2/5, 3/5
+- g3-find-missing-lengths-in-rectilinear-shapes: index.html: 1/4
+- g3-flexibly-partition-decimals: sheet.html: 1/4; index.html: 1/4
+- g3-fractions-on-a-number-line: index.html: 1/6
+- g3-halves-and-quarters-as-decimals: index.html: 36/100
+- g3-hundredths-as-decimals: sheet.html: 1/100, 2/8, 5/8; index.html: 1/100, 2/8, 3/10, 3/100, 3/8, 36/100
+- g3-hundredths-as-fractions: index.html: 3/10
+- g3-hundredths-on-a-place-value-chart: index.html: 3/4, 3/8
+- g3-informal-written-methods-for-multiplication: index.html: 3/8, 5/8
+- g3-make-a-whole-with-hundredths: index.html: 100/100, 34/100, 40/100, 60/100, 66/100
+- g3-make-a-whole-with-tenths: extra.html: 3/10, 6/10; index.html: 10/10, 2/10, 3/10, 4/10, 6/10, 7/10
+- g3-multiply-a-2-digit-number-by-a-1-digit-number: index.html: 3/4, 7/4
+- g3-multiply-a-3-digit-number-by-a-1-digit-number: index.html: 3/4, 6/8
+- g3-multiply-three-numbers: index.html: 2/7, 3/7, 5/7
+- g3-number-line-to-1000: index.html: 3/9, 4/9, 7/9
+- g3-number-line-to-10000: sheet.html: 3/6, 4/6; index.html: 1/6, 3/6, 3/8, 4/6, 5/8
+- g3-number-lines-with-mixed-numbers: index.html: 1/2, 1/4, 1/6, 2/4, 3/4, 3/8
+- g3-partition-a-mixed-number: index.html: 1/2, 1/4, 1/5, 2/5, 3/4, 3/5
+- g3-partition-numbers-to-1000: index.html: 3/8, 4/8, 7/8
+- g3-patterns-on-the-multiplication-table: index.html: 1/4
+- g3-perimeter-on-a-grid: index.html: 3/4
+- g3-properties-of-multiplication-commutative-identity-and-distributive: index.html: 1/4
+- g3-represent-numbers-to-1000: index.html: 2/5, 4/5
+- g3-represent-numbers-to-10000: index.html: 1/4, 3/4
+- g3-roman-numerals: index.html: 2/9, 6/9
+- g3-round-to-the-nearest-10: index.html: 3/7, 6/7
+- g3-round-to-the-nearest-100: index.html: 7/10
+- g3-round-to-the-nearest-1000: index.html: 3/4, 7/4
+- g3-subtract-from-mixed-numbers: index.html: 1/16, 1/4, 1/5, 15/16, 2/4, 2/5
+- g3-subtract-from-whole-amounts: index.html: 1/3, 1/5, 10/10, 10/8, 13/5, 15/5
+- g3-subtract-two-4-digit-numbers-no-exchange: index.html: 3/8, 5/8
+- g3-subtract-two-4-digit-numbers-one-exchange: index.html: 1/6, 5/6, 6/6
+- g3-tenths-as-decimals: index.html: 1/10, 4/7, 4/9
+- g3-tenths-as-fractions: index.html: 10/10, 2/10, 3/8, 4/10, 4/8, 5/10
+- g3-thousands: index.html: 3/5
+- g3-two-step-word-problems-with-the-four-operations: index.html: 1/2
+- g3-understand-improper-fractions: index.html: 1/4, 12/2, 12/4, 12/5, 12/6, 15/3
+- g3-understand-the-numerators-of-non-unit-fractions: index.html: 1/2, 1/3, 1/4, 1/5, 1/6, 1/7
+- g3-understand-the-whole: index.html: 2/10, 3/10, 5/9
+- g4-10-100-1000-10000-100000-more-or-less: index.html: 000/10, 000/100
+- g4-add-and-subtract-fractions-with-the-same-denominator: index.html: 1/5, 7/4, 9/4
+- g4-add-fractions-with-total-greater-than-1: index.html: 1/2, 1/3, 1/4, 1/5, 1/6, 10/15
+- g4-add-fractions-within-1: index.html: 1/10, 1/12, 1/2, 1/3, 1/4, 1/5
+- g4-add-tenths-and-hundredths-rename-tenths-as-hundredths: index.html: 1/10, 10/100, 15/100, 19/100, 2/10, 2/100
+- g4-add-to-a-mixed-number: index.html: 1/2, 1/3, 1/4, 1/5, 1/6, 1/7
+- g4-add-two-mixed-numbers: index.html: 1/10, 1/2, 1/3, 1/4, 1/5, 1/6
+- g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle: index.html: 3/6, 45/100
+- g4-calculate-a-fraction-of-a-quantity: index.html: 2/9, 3/5, 3/8, 4/8, 7/8, 8/9
+- g4-calculate-angles-around-a-point: index.html: 7/10
+- g4-compare-and-order-fractions-greater-than-1: sheet.html: 1/5, 11/7, 13/10, 3/4, 5/2, 7/4; extra.html: 1/8, 3/7, 5/8, 9/14; index.html: 1/2, 1/3, 1/4, 1/5, 1/8, 10/4
+- g4-compare-fractions-less-than-1: sheet.html: 1/2, 1/3, 1/7, 2/5, 3/11, 3/4; extra.html: 1/2, 2/3, 3/10, 3/18, 3/23, 5/6; index.html: 1/2, 1/3, 1/4, 1/7, 12/15, 2/3
+- g4-convert-improper-fractions-to-mixed-numbers: sheet.html: 1/3, 10/3, 107/10, 11/4, 22/3, 23/6; extra.html: 1/2, 31/8; index.html: 07/10, 1/2, 1/3, 1/4, 1/9, 10/3
+- g4-convert-mixed-numbers-to-improper-fractions: sheet.html: 1/2, 1/3, 1/4, 1/5, 1/6, 11/5; extra.html: 1/6; index.html: 1/2, 1/3, 1/4, 1/5, 1/6, 1/7
+- g4-cube-numbers: index.html: 1/4
+- g4-cubic-centimetres: index.html: 1/5, 2/5
+- g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds: index.html: 2/5, 7/5
+- g4-decimal-sequences: index.html: 3/4, 5/8, 6/8
+- g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings: sheet.html: 1/8, 3/5, 3/8, 4/5, 4/6, 5/6; extra.html: 5/7, 6/10; index.html: 1/10, 1/4, 1/5, 1/6, 1/7, 1/8
+- g4-equivalent-fractions-and-decimals: index.html: 1/2, 1/4, 3/5, 3/8, 4/8, 5/8
+- g4-equivalent-fractions-and-decimals-hundredths: index.html: 2/5, 3/5, 4/5, 7/5
+- g4-estimate-area: index.html: 2/3
+- g4-extend-growing-shape-patterns: index.html: 2/3, 2/9
+- g4-find-fractions-equivalent-to-a-non-unit-fraction: index.html: 3/4
+- g4-find-fractions-equivalent-to-a-unit-fraction: index.html: 1/2, 1/3, 1/4, 1/5
+- g4-find-the-whole: index.html: 1/4
+- g4-fraction-of-an-amount: index.html: 1/5, 3/5
+- g4-inverse-operations-addition-and-subtraction: sheet.html: 1/3; index.html: 1/3
+- g4-line-plots-with-fractions: index.html: 1/4, 11/4, 14/8, 2/5, 2/8, 24/8
+- g4-measurement-word-problems-distance-time-mass-money-and-capacity: extra.html: 3/4; index.html: 2/8, 3/4, 5/8, 7/8
+- g4-multi-step-addition-and-subtraction-problems: index.html: 2/3, 4/6
+- g4-multi-step-word-problems-divide-and-interpret-the-remainder: index.html: 1/1, 1/2, 1/4
+- g4-multiply-a-4-digit-number-by-a-2-digit-number: index.html: 2/8, 3/8, 5/8
+- g4-multiply-a-mixed-number-by-an-integer: index.html: 1/3, 1/4, 1/5, 1/6, 1/9, 2/5
+- g4-multiply-a-non-unit-fraction-by-an-integer: index.html: 11/4, 15/8, 2/8, 3/4, 3/8, 5/8
+- g4-multiply-a-unit-fraction-by-an-integer: index.html: 1/5, 11/4, 2/3, 2/9, 3/4, 5/3
+- g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30: index.html: 3/8, 4/8, 7/8
+- g4-numbers-to-10000: index.html: 3/4
+- g4-numbers-to-100000: index.html: 1/3, 1/5
+- g4-order-fractions-less-than-1: sheet.html: 1/2, 1/4, 1/5, 1/9, 10/12, 2/5; index.html: 1/10, 1/2, 1/3, 1/4, 1/5, 1/7
+- g4-perimeter-of-rectilinear-shapes: index.html: 2/5, 3/5, 4/5, 7/5
+- g4-points-lines-line-segments-and-rays: index.html: 3/4
+- g4-problem-solving-with-coordinates: sheet.html: 3/10, 7/10; index.html: 3/10, 4/10, 7/10
+- g4-read-and-plot-coordinates: sheet.html: 2/8, 3/8; index.html: 2/8, 3/8, 5/8
+- g4-read-and-write-numbers-to-1000000: index.html: 1/4, 3/4, 4/4
+- g4-recognise-equivalent-fractions: index.html: 1/4
+- g4-subtract-fractions: index.html: 0/4, 1/10, 1/2, 1/3, 1/4, 1/5
+- g4-subtract-from-a-mixed-number: index.html: 0/3, 1/12, 1/14, 1/2, 1/3, 1/4
+- g4-subtract-from-a-mixed-number-breaking-the-whole: index.html: 1/14, 1/3, 1/4, 1/5, 1/6, 1/7
+- g4-subtract-two-mixed-numbers: index.html: 1/6, 3/5, 3/6, 4/6
+- g4-thousandths-as-fractions: index.html: 1/100, 1/5, 2/5, 3/5
+- g4-use-fractions-as-operators: index.html: 1/3
+- g5-add-and-subtract-any-two-fractions: index.html: 1/1, 1/12, 1/2, 1/3, 1/4, 1/5
+- g5-add-and-subtract-simple-fractions: index.html: 0/4, 1/15, 1/2, 1/3, 1/4, 1/5
+- g5-add-mixed-numbers: index.html: 1/10, 1/12, 1/2, 1/3, 1/4, 1/5
+- g5-add-or-multiply: index.html: 3/4, 6/8
+- g5-angles-in-a-triangle: index.html: 1/2, 1/3, 5/6
+- g5-angles-in-a-triangle-missing-angles: index.html: 1/2, 3/10, 4/5
+- g5-angles-in-quadrilaterals: index.html: 3/4
+- g5-area-of-a-parallelogram: index.html: 2/3
+- g5-calculate-angles: index.html: 2/3
+- g5-common-multiples: index.html: 2/3, 3/5, 3/6
+- g5-compare-and-order-denominator: index.html: 1/2, 10/15, 11/18, 2/3, 2/5, 3/10
+- g5-compare-and-order-numerator: index.html: 1/2, 1/3, 1/4, 1/5, 1/7, 2/3
+- g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left: sheet.html: 1/10; extra.html: 1/10; index.html: 1/10, 1/2, 1/3, 2/4, 3/4
+- g5-consolidation-of-arithmetic: index.html: 1/4, 2/4, 3/4
+- g5-convert-customary-units-of-length-inches-feet-yards-miles: index.html: 3/4
+- g5-decimal-and-fraction-equivalents: index.html: 2/3, 2/7, 4/5, 6/7, 8/15
+- g5-divide-a-fraction-by-an-integer: index.html: 1/27, 2/7, 6/10
+- g5-divide-a-whole-number-by-a-unit-fraction: index.html: 1/2, 1/3, 1/4, 1/5, 1/6
+- g5-divide-any-fraction-by-an-integer: index.html: 2/3, 3/5
+- g5-draw-pie-charts: index.html: 1/4
+- g5-draw-shapes-accurately: index.html: 3/4
+- g5-equivalent-fractions-and-simplifying: index.html: 1/2, 1/5, 10/15, 12/16, 15/21, 18/24
+- g5-equivalent-fractions-on-a-number-line: index.html: 1/3, 1/4, 1/5, 1/8, 12/8, 2/16
+- g5-find-the-area-of-a-rectangle-with-fractional-side-lengths: index.html: 1/2, 1/3, 1/4, 1/5, 1/6, 2/3
+- g5-form-equations: index.html: 1/5
+- g5-formulae: index.html: 3/4
+- g5-fraction-line-plots: index.html: 1/2, 1/4, 3/2, 4/4, 4/8
+- g5-fraction-of-an-amount: index.html: 11/4, 3/4, 5/6
+- g5-fraction-of-an-amount-find-the-whole: index.html: 1/3, 7/3
+- g5-fractions-as-division: index.html: 2/9, 3/4, 4/5, 8/9
+- g5-mental-calculations-and-estimation: index.html: 3/8, 4/8, 7/8
+- g5-mixed-questions-with-fractions: index.html: 1/2, 1/4, 2/3, 3/4
+- g5-multi-step-problems: index.html: 1/2, 1/3, 1/4, 1/6, 1/8, 11/4
+- g5-multiplication-as-scaling: index.html: 1/2, 2/3, 2/8, 3/4, 3/8, 5/4
+- g5-multiply-and-divide-decimals-in-context: index.html: 2/5
+- g5-multiply-fractions-by-fractions: index.html: 1/12, 3/20, 3/4, 3/5, 6/40, 6/5
+- g5-multiply-fractions-by-integers: index.html: 1/5, 1/8, 3/4, 3/5, 7/8, 8/5
+- g5-numbers-to-1000000: index.html: 3/5
+- g5-numbers-to-10000000: index.html: 1/2, 2/3, 2/4, 3/4
+- g5-powers-of-10: index.html: 1/3
+- g5-ratio-and-fractions: index.html: 2/5
+- g5-ratio-problems: index.html: 3/4
+- g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form: index.html: 3/8
+- g5-reasoning-tasks: index.html: 1/6, 2/3, 5/6
+- g5-recipes: index.html: 1/2
+- g5-similar-shapes: index.html: 1/2, 1/4, 3/4
+- g5-subtract-mixed-numbers: index.html: 1/12, 1/2, 1/3, 1/4, 1/5, 1/6
+- g5-the-mean: index.html: 3/4
+- g5-understand-percentages: index.html: 3/4
+- g5-use-scale-factors: index.html: 2/5
+- g5-vertically-opposite-angles: index.html: 3/4
+- g5-volume-counting-cubes: index.html: 3/4
+- g5-volume-of-a-cuboid: index.html: 1/2, 1/4

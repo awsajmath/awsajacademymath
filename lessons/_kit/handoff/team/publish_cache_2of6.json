@@ -1,0 +1,20 @@
+{
+ "PK_Doubles_to_10_find_a_double": {
+  "hash": "1c223263e2bd13f482b0fcc8754603e891235ad5086d66d5c773faac8aafa3cf",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:37"
+ },
+ "PK_Subitise_0_to_5": {
+  "hash": "13aa456743c9b489478f7521e3d4d56c5cf663382948e5aa784738563d8e25fe",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:37"
+ },
+ "PK_Combine_2_groups": {
+  "hash": "7c254ae9fb0522550a4bc41a613b9aa95785d786570eab03ff8508647b911daa",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:37"
+ }
+}
