@@ -1,0 +1,187 @@
+"""Grade 3 · Solve problems with money (US: dollars & cents) (2.MD.C.8, 4.MD.A.2), taught in Qatari money (QR 3.60).
+Sources: WRM Y4 Summer Block 2 (Money) Step 6 teaching slides, worksheet, answers, true or false, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). Choose the operation for a money word problem by drawing a bar model first
+(more, each, share, difference, change), then calculate. Pictures redrawn: bar models (part-whole, equal parts,
+compare), a count-up number line, shop items with price tags. Test formats added: 3-option multiple choice ("Which
+calculation?"), circle all that apply, true or false with "Explain why", multi-step problems with their own grid.
+Year build yb53 (24 Nov)."""
+from defs._yb53 import (gd, N, attach, finish_warm, guide, big, fr, pick, wq, Wm, calc, TF, choices, keep_amounts,
+                        mc, lines, shop, bar2, jline)
+
+C = lambda bills=(), coins=(): {"k": "coins", "bills": list(bills), "coins": list(coins), "grade": 3}
+PW = lambda whole, parts: {"k": "barmodel", "mode": "partwhole", "whole": whole, "parts": parts, "unit": "QR"}
+EQ = lambda g, e, t="?": {"k": "barmodel", "mode": "equal", "groups": g, "each": e, "total": t, "unit": "QR"}
+SH = lambda t, g: {"k": "barmodel", "mode": "share", "total": t, "groups": g, "each": "?", "unit": "QR"}
+CMP = lambda a, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": "A", "value": a}, {"label": "B", "value": b}], "diff": "?", "unit": "QR"}
+QR = fr("QR {B}")
+
+WARM4 = [
+    calc("4 × 9 =", "36", "Multiplication", "fluency"),
+    Wm(big("QR 3.45 + QR 2.30 =") + big("QR {B}"), "QR 5.75", "QR 3.45 + QR 2.30 = ___", "Money", "last week"),
+    Wm(big("1 m = {B} cm"), "100", "1 m = ___ cm", "Length", "last month"),
+    calc("36 ÷ 4 =", "9", "Division", "last term"),
+]
+
+L = dict(
+    id="G3_Solve_problems_with_money", warm_h=30, check_h=46,
+    tools=["barmodel", "coins", "numberline", "column"],
+    grade="Grade 3",
+    title="Solve problems with money (US: dollars & cents)",
+    ican="I can solve word problems with money.",
+    ccss="2.MD.C.8, 4.MD.A.2",
+    wrm="WRM Year 4 · Summer Block 2 · Step 6",
+    prereq=[
+        dict(q=big("QR 1 − 50 dh =") + big("{B} dh"), a="50 dh", slide="QR 1 − 50 dh = ___ dh"),
+        dict(q=big("35 + {B} = 100"), a="65", slide="35 + ___ = 100"),
+        dict(q=big("3 × QR 2 =") + big("QR {B}"), a="QR 6", slide="3 × QR 2 = QR ___"),
+    ],
+    intro=dict(
+        vocab=[("each", "for every one"), ("total", "all the amounts together"), ("difference", "how much more one amount is")],
+        svg=bar2(["QR 3.60", "QR 3.60", "QR 3.60"], whole=None, w=480, h=60, fs=28),
+        rule="3 caps cost QR 3.60 each. The bar has 3 equal parts. 3 × QR 3 = QR 9. 3 × 60 dh = 180 dh = QR 1.80. Total: QR 10.80.",
+        stem="First I need to ___. Then I need to ___.",
+    ),
+    ido=[
+        dict(prompt="A pen costs QR 2.40. A book costs QR 3 more than the pen. How much is the book?",
+             svg=bar2(["QR 2.40", "QR 3"], whole=None, w=420, h=58, fs=28), work=QR, a="QR 5.40",
+             notes="“More than” the pen: the book's bar is the pen's bar plus QR 3. QR 2.40 + QR 3 = QR 5.40."),
+        dict(prompt="Caps cost QR 3.60 each. Find the cost of 3 caps.", svg=shop([("cap", "QR 3.60")], s=100, fs=28), work=QR, a="QR 10.80",
+             notes="Each means equal parts: 3 × QR 3.60. 3 × QR 3 = QR 9. 3 × 60 dh = 180 dh = QR 1.80. QR 10.80."),
+        dict(prompt="Find the difference between QR 17.30 and QR 32.45.",
+             svg=jline([(0.04, "QR 17.30"), (0.26, "QR 18"), (0.7, "QR 32"), (0.95, "QR 32.45")], [(0, 1, "+70 dh"), (1, 2, "+QR 14"), (2, 3, "+45 dh")], fs=24, w=620),
+             work=QR, a="QR 15.15", notes="Difference: count up. + 70 dh to QR 18, + QR 14 to QR 32, + 45 dh to QR 32.45. QR 14 + 115 dh = QR 15.15."),
+    ],
+    wedo=[
+        dict(prompt="Rosie buys 2 drinks for QR 1.50 each and a sandwich for QR 4.25. How much does she spend?", work=QR, a="QR 7.25", multistep=True,
+             notes="Step 1: 2 × QR 1.50 = QR 3. Step 2: QR 3 + QR 4.25 = QR 7.25."),
+        dict(prompt="5 friends share QR 12.50 equally. How much does each friend get?", svg=bar2(["?", "?", "?", "?", "?"], whole="QR 12.50", w=440, h=56, fs=28),
+             work=QR, a="QR 2.50", notes="Share means divide: 12.50 = 1,250 dh. 1,250 ÷ 5 = 250 dh = QR 2.50. Check: 5 × QR 2.50 = QR 12.50."),
+        dict(prompt="Huda has QR 20. She buys a bag for QR 12.75. Which calculation finds her change? Circle it.",
+             work=mc(["20 + 12.75", "20 − 12.75", "12.75 − 20"]) + fr("Her change is QR {B}"), a="b) 20 − 12.75; QR 7.25",
+             notes="Change is what is left: subtract the price from what she pays. Count up: + 25 dh to QR 13, + QR 7 to QR 20: QR 7.25."),
+        dict(prompt="A toy costs QR 7.95. A book costs QR 4.50. Tiny says the book is QR 3.45 cheaper. Is Tiny right? Explain.",
+             work=fr(pick("yes", "no")) + fr("because") + lines(1), a="Yes. QR 7.95 − QR 4.50 = QR 3.45.",
+             notes="Cheaper by: find the difference. Riyals 7 − 4 = 3, dirhams 95 − 50 = 45: QR 3.45. Tiny is right."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="A juice costs QR 2.25. A bag costs QR 3.50. Find the total.", svg=shop([("juice", "QR 2.25"), ("bag", "QR 3.50")], s=90, fs=26),
+             work=QR, a="QR 5.75"),
+        dict(stars=1, prompt="Omar has QR 10. He spends QR 6.40. How much is left?", work=QR, a="QR 3.60"),
+        dict(stars=1, prompt="Pencils cost QR 1.25 each. Find the cost of 4 pencils.", svg=bar2(["QR 1.25"] * 4, whole=None, w=440, h=56, fs=26), work=QR, a="QR 5.00"),
+        dict(stars=2, prompt="Find the difference between QR 8.20 and QR 15.50.", work=QR, a="QR 7.30"),
+        dict(stars=2, prompt="A book costs QR 6.50. A pen costs half the price of the book. Ali says the pen costs QR 3.50. True or false? Explain why.",
+             work=TF + fr("because") + lines(1), a="False. Half of QR 6.50 is QR 3.25."),
+        dict(stars=2, prompt="Circle all the totals that are less than QR 10.",
+             work=choices(["2 × QR 4.80", "QR 6.50 + QR 3.75", "3 × QR 3.20"]), a="2 × QR 4.80 (QR 9.60) and 3 × QR 3.20 (QR 9.60)"),
+        dict(stars=3, prompt="Caps cost QR 3.60 each. Ali buys 3 caps. The shop takes QR 5 off the total. How much does Ali pay?",
+             work=QR, a="QR 5.80", multistep=True),
+        dict(stars=3, prompt="Sara has QR 15. She buys 2 books for QR 4.75 each. She shares the money left equally with her brother. How much does each get?",
+             work=QR, a="QR 2.75", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the difference between QR 17.30 and QR 32.45.", work=QR, a="QR 15.15"),
+        dict(wide=True, prompt="Rosie buys 2 drinks for QR 1.50 each and a sandwich for QR 4.25. How much does she spend?", work=QR, a="QR 7.25", multistep=False),
+    ],
+)
+L["student_intro"] = "In this lesson we will solve word problems with money. We draw a bar model first."
+finish_warm(L, WARM4, "Use 4 × 9 = 36 from doubling 2 × 9; add riyals then dirhams; use a meter stick; share 36 counters into 4 groups.")
+
+L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 6 · Solve problems with money"
+L["guide_url"] = "https://drive.google.com/file/d/1Oka8XHrBpHzt9RXsypBms55RHNJkRPV5/view"
+L["guide"] = guide(
+    one="We choose the operation for a money problem by drawing a bar model (more, each, share, difference, change), then calculate: “First I need to ___. Then I need to ___.”",
+    dnm="draw the bar before calculating. “Each” means equal parts (multiply), “share” means divide, “difference” and “change” mean subtract (count up).",
+    model="Bar models: part-whole for totals and change, equal parts for each and share, 2 bars for difference; a count-up number line.",
+    avoid="Key-word tricks without the picture (“more” does not always mean add). Calculating before reading the whole question.",
+    strands=["multiplication (fluency)", "money (last week)", "length (last month)", "division (last term)"],
+    checks=["QR 1 − 50 dh = 50 dh.", "35 dh + 65 dh = QR 1.", "3 × QR 2 = QR 6."],
+    gate="if bonds to QR 1 (35 + 65) are not quick, change and difference problems fail: run the TA pre-teach (bonds to 100) first.",
+    vocab=[("each", "for every one"), ("total", "all the amounts together"), ("difference", "how much more one amount is")],
+    words=["“What do we know? What do we find?”", "“Draw the bar. Is it parts of a whole, equal parts or 2 bars?”",
+           "“First I need to ___. Then I need to ___.”", "“Does the answer make sense? Check with an estimate.”"],
+    routine="Read it, draw the bar, say the steps, calculate, check with an estimate.",
+    route=["More than: add to the smaller amount (pen and book).", "Each: equal parts, multiply (3 caps).",
+           "Difference: count up on a number line.", "2 steps: multiply, then add (Rosie).", "Share: divide (5 friends).", "Change: subtract from what is paid."],
+    ido_watch=["<b>Adds 3 caps as QR 3.60 + 3:</b> “Each cap costs QR 3.60. Draw 3 equal parts.”",
+               "<b>Subtracts digit by digit for the difference:</b> “Count up from the smaller amount.”"],
+    talk="Partner A draws the bar. Partner B says the steps. Together: “First I need to ___. Then I need to ___.” Swap.",
+    wedo_watch=["<b>Stops after step 1 (QR 3):</b> “Did Rosie buy only the drinks?”", "<b>Divides 12.50 as 12 ÷ 5:</b> “Change to dirhams: 1,250 dh.”"],
+    stuck="Act it out with notes and coins, then draw the bar. Use smaller numbers first (3 caps at QR 3).",
+    indep="Check every student's first ★ problem within 2 minutes. Keep notes, coins and bar model strips on the tables. Read each question aloud.",
+    skip="Protect: 1-step problems with a bar model. Leave the ★★★ problems until students choose the operation well.",
+    exits=["QR 15.15: difference by counting up.", "QR 7.25: 2 steps (multiply, then add)."],
+    show="Show 3 caps at QR 3.60 with QR 5 off as QR 5.80 and as QR 15.80. “Which is right? Why?” (Take off: subtract. QR 5.80.)",
+    stems="“First I need to ___. Then I need to ___.” “The bar shows ___.” “The answer is about ___, so it makes sense.”",
+    support="Plain QR notes and coins, bar model strips, blank number lines.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: each, total, difference.",
+                      point="The bar model shows the story. Equal parts mean each (multiply or divide), parts of a whole mean total or change, 2 bars mean difference.",
+                      ell="Point to 1 part: “each”. Sweep the whole bar: “total”. Show the gap between 2 bars: “difference”. Students echo.",
+                      student="“First I need to multiply. 3 × QR 3.60 = QR 10.80.” Choral, partner, alone.",
+                      tier2="Put 3 caps (pictures) with QR 3.60 each. Add the riyals, then the dirhams.")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we take from QR 1.", "QR 1 is 100 dh; take 50 dh: 50 dh is left.", ["QR 1 = 100 dh.", "100 − 50 = 50."], "Frame: “50 dh is left.”",
+          "Swap a QR 1 note for coins.", "Writing 0.50 dh. Response: “How many dirhams?”", tools=[C((1,))]),
+        N("In this problem we make QR 1.", "35 and 65 make 100, so 35 dh + 65 dh = QR 1.", ["Count up from 35 to 40: 5.", "40 to 100: 60.", "65."],
+          "Frame: “35 and 65 make 100.”", "Use a bead string of 100.", "Writing 75. Response: “Count up from 35.”", tools=[C((), (25, 10))]),
+        N("In this problem we multiply riyals.", "3 lots of QR 2 is QR 6.", ["2, 4, 6.", "QR 6."], "Frame: “3 × QR 2 = QR 6.”", "Count out 3 groups of QR 2.",
+          "Writing QR 5 (adds). Response: “3 lots of 2.”", stuck="Gate: if bonds to 100 are not secure, run the TA pre-teach first.", tools=[EQ(3, 2)]),
+    ],
+    "ido": [
+        N("In this problem the book costs more.", "“More than” the pen: the book's bar is the pen's bar and QR 3 more, so add.",
+          ["Draw the pen bar: QR 2.40.", "Book bar: QR 2.40 and QR 3 more.", "QR 2.40 + QR 3 = QR 5.40."], "Frame: “The book costs ___ more, so I add.”",
+          "Draw 2 bars, one longer.", "Writing QR 0.60 (subtracts). Response: “The book costs more: is it bigger?”",
+          say="“Draw the bar. What do we find?”", student="“First I need to add.”", tools=[CMP(2.4, 5.4)]),
+        N("In this problem we buy 3 caps.", "Each cap costs the same: 3 equal parts, so multiply.", ["3 × QR 3 = QR 9.", "3 × 60 dh = 180 dh = QR 1.80.", "QR 9 + QR 1.80 = QR 10.80."],
+          "Pre-teach “each”. Frame: “3 caps at QR 3.60 each.”", "Lay 3 sets of QR 3.60 in coins and notes.", "Writing QR 9.180. Response: “180 dh is QR 1.80.”",
+          tools=[EQ(3, 3.6)]),
+        N("In this problem we find a difference.", "Difference means how much more: count up from QR 17.30 to QR 32.45.",
+          ["+ 70 dh to QR 18.", "+ QR 14 to QR 32.", "+ 45 dh to QR 32.45.", "QR 14 + 70 dh + 45 dh = QR 15.15."], "Frame: “I count up ___, ___ and ___.”",
+          "Count up with coins and notes.", "Writing QR 15.25 (adds dirhams wrong). Response: “70 + 45 = 115 dh = QR 1.15.”",
+          tools=[{"k": "numberline", "from": 17, "to": 33, "step": 1, "labels": "ends", "jumps": [[17.3, 18, "+70 dh"], [18, 32, "+QR 14"], [32, 32.45, "+45 dh"]]}]),
+    ],
+    "wedo": [
+        N("In this problem Rosie buys 3 things.", "Two steps: multiply for the 2 drinks, then add the sandwich.", ["2 × QR 1.50 = QR 3.", "QR 3 + QR 4.25 = QR 7.25."],
+          "Frame: “First I need to multiply. Then I need to add.”", "Draw the bar on the grid: 2 equal parts and 1 more part.",
+          "Adding QR 1.50 + QR 4.25 only. Response: “How many drinks?”", tools=[PW("?", [1.5, 1.5, 4.25])]),
+        N("In this problem friends share money.", "Share equally: divide the whole into 5 equal parts.", ["QR 12.50 = 1,250 dh.", "1,250 ÷ 5 = 250 dh.", "QR 2.50 each.", "Check: 5 × 2.50 = 12.50."],
+          "Pre-teach “share equally”.", "Share notes and coins into 5 piles (exchange notes for coins).", "Writing QR 2.10 (12 ÷ 5 and 50 ÷ 5). Response: “Exchange first: 1,250 dh.”",
+          tools=[SH(12.5, 5)]),
+        N("In this problem we choose the calculation.", "Change is what is left after paying: subtract the price from QR 20.",
+          ["Change: subtract.", "Big amount first: 20 − 12.75.", "Count up: + 25 dh, + QR 7.", "QR 7.25."], "Frame: “Change means subtract.”",
+          "Draw a part-whole bar: QR 20, QR 12.75 and ?", "Circling a). Response: “Does Huda get more money or less?”", tools=[PW(20, [12.75, "?"])]),
+        N("In this problem we check Tiny's idea.", "Cheaper by means the difference: QR 7.95 − QR 4.50.", ["Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.", "QR 3.45: Tiny is right."],
+          "Frame: “Tiny is right because ___.”", "Draw 2 bars to compare.", "Adding the prices. Response: “Cheaper: how much less?”", tools=[CMP(7.95, 4.5)]),
+    ],
+    "youdo": [
+        N("In this problem we find a total.", "Total: add the 2 prices.", ["Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.", "QR 5.75."], "Frame: “The total is ___.”",
+          "Use notes and coins.", "Writing QR 1.25 (subtracts). Response: “Total: all together.”", tell="“Total means add.”", tools=[PW("?", [2.25, 3.5])]),
+        N("In this problem Omar spends money.", "Left: subtract. Count up from QR 6.40 to QR 10.", ["+ 60 dh to QR 7.", "+ QR 3 to QR 10.", "QR 3.60."],
+          "Frame: “___ is left.”", "Draw the bar: QR 10, QR 6.40, ?", "Writing QR 4.60. Response: “Count up from QR 6.40.”", tell="“Left: count up to QR 10.”", tools=[PW(10, [6.4, "?"])]),
+        N("In this problem we buy 4 pencils.", "Each: 4 equal parts. 4 × QR 1.25.", ["4 × QR 1 = QR 4.", "4 × 25 dh = 100 dh = QR 1.", "QR 5.00."],
+          "Frame: “4 × QR 1.25 = ___.”", "Use 4 sets of QR 1 and 25 dh.", "Writing QR 4.100. Response: “100 dh is QR 1.”", tell="“Each: equal parts.”", tools=[EQ(4, 1.25)]),
+        N("In this problem we find a difference.", "Count up from QR 8.20 to QR 15.50.", ["+ 80 dh to QR 9.", "+ QR 6 to QR 15.", "+ 50 dh.", "QR 6 + 130 dh = QR 7.30."],
+          "Frame: “The difference is ___.”", "Use a number line.", "Writing QR 7.70. Response: “Check: QR 8.20 + your answer.”", tell="“Difference: count up.”", tools=[CMP(15.5, 8.2)]),
+        N("In this problem we check a half.", "Half of QR 6.50: half of QR 6 is QR 3, half of 50 dh is 25 dh: QR 3.25.", ["Half of 6 = 3.", "Half of 50 = 25.", "QR 3.25: false."],
+          "Frame: “It is false because ___.”", "Share QR 6.50 in coins into 2 piles.", "Circling true (halves the 6 and the 5 wrong). Response: “Half of 50 dh?”",
+          tell="“Halve the riyals. Halve the dirhams.”", tools=[SH(6.5, 2)]),
+        N("In this problem we circle all that apply.", "Work out each total, then compare with QR 10.", ["2 × 4.80 = 9.60: yes.", "6.50 + 3.75 = 10.25: no.", "3 × 3.20 = 9.60: yes."],
+          "Frame: “___ is less than QR 10.”", "Estimate first, then check.", "Circling only 1. Response: “Check every total.”", tell="“Work out each one. Then circle.”"),
+        N("In this problem Ali buys 3 caps.", "Two steps: multiply (QR 10.80), then subtract the QR 5 taken off.", ["3 × QR 3.60 = QR 10.80.", "QR 10.80 − QR 5 = QR 5.80."],
+          "Frame: “First I need to ___. Then I need to ___.”", "Draw the bar on the grid.", "Adding the QR 5. Response: “Takes off: less to pay.”",
+          tell="“Step 1: multiply. Step 2: subtract.”", reveals="Plans 2 steps.", tools=[EQ(3, 3.6)]),
+        N("In this problem Sara buys and shares.", "Three steps: 2 × QR 4.75 = QR 9.50; QR 15 − QR 9.50 = QR 5.50; QR 5.50 ÷ 2 = QR 2.75.",
+          ["2 × QR 4.75 = QR 9.50.", "QR 15 − QR 9.50 = QR 5.50.", "Half of QR 5.50 = QR 2.75."], "Frame: “First ___. Then ___. Last ___.”",
+          "Draw each step's bar on the grid.", "Stopping at QR 5.50. Response: “She shares it. How much each?”", tell="“3 steps. Use the grid.”",
+          reveals="Chains 3 steps. Skip if overloaded.", tools=[PW(15, [9.5, "?"])]),
+    ],
+    "exit": [
+        N("In this problem we find a difference.", "QR 15.15.", ["Count up 70 dh, QR 14, 45 dh."], "Read the question aloud.", "Read aloud.",
+          "Writing QR 49.75 (adds). Note it; do not correct now.", reveals="Difference means subtract."),
+        N("In this problem Rosie buys 3 things.", "QR 7.25.", ["2 × 1.50 = 3.", "3 + 4.25."], "Read the question aloud.", "Read aloud.",
+          "Writing QR 5.75 (one drink). Note it for tomorrow.", reveals="Plans 2 steps."),
+    ],
+})
+keep_amounts(L)

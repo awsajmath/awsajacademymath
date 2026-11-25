@@ -1,0 +1,210 @@
+"""G2 · Subtract 10s across a 100. WRM Y3 Autumn Block 2 Step 9.
+Sources: the step's teaching slides (240 − 60 on a 10s track, 430 − 80 counted back in 10s and in two jumps,
+247 − 70, missing digits, which calculations cross a hundred, Nijah's error) and its Guide D teaching guide.
+Pictures (defs/_yb15.py, defs/_w07_g2.py): a big 10s number track, empty number lines with two jumps back (to the
+hundred, then the rest). A mental method: no column method. CCSS test formats: true or false, circle all that apply,
+explain, a 2-step word problem with a working grid."""
+from lessons import BOX, choices, coins_svg
+from defs._yb04 import finish, N, guide, warm_guide, gd, W, fr, big, vis
+from defs._yb15 import enl, track, nl_tool, PV
+import svg
+
+TR = dict(w=70, h=54, fs=24)
+TF = choices(["True", "False"])
+PW = lambda w, p: {"k": "partwhole", "whole": w, "parts": p}
+
+
+def back(a, sub, hund, boxes=True, Wd=560):
+    """a − sub on an empty line: first jump back in tens to `hund` (the hundred, or just past it when there are ones),
+    then the rest. boxes=True: the numbers and jumps to fill."""
+    end = a - sub
+    if boxes:
+        return enl([end, hund, a], jumps=[(a, hund, None), (hund, end, None)], boxes=[hund, end], Wd=Wd)
+    return enl([end, hund, a], jumps=[(a, hund, f"−{a - hund}"), (hund, end, f"−{hund - end}")], Wd=Wd)
+
+
+L = dict(
+    id="G2_Subtract_10s_across_a_100", warm_h=30, check_h=46,
+    tools=["numberline", "numbertrack", "pvchart", "partwhole", "rod", "flat"],
+    grade="Grade 2",
+    title="Subtract 10s across a 100",
+    ican="I can subtract 10s across a 100. I jump back to the hundred first.",
+    ccss="2.NBT.B.7",
+    wrm="WRM Year 3 · Autumn Block 2 · Step 9",
+    student_intro="In this lesson we will subtract 10s across a 100. We will jump back to the hundred first.",
+    warm4=[
+        W(big("15 − 8 ="), "7", "15 − 8 = ___", "Subtract facts", "fluency", calc=True),
+        W(big("380 + 50 ="), "430", "380 + 50 = ___", "Add 10s", "last week", calc=True),
+        W(f'Count the money.{vis(coins_svg([50, 25, 10, 5], grade="Grade 2"))}{fr(BOX + " dirhams")}', "90 dirhams",
+          "Count the money: 50, 25, 10 and 5 dirhams.", "Money", "last month"),
+        W(f'Count in 10s back.{vis(track(["460", "450", "440", ""], w=74, h=60, fs=26))}', "430", "Count back in 10s: 460, 450, 440, ___",
+          "Place value", "last term"),
+    ],
+    prereq=[
+        dict(q=f'Count back in 10s.{vis(track(["320", "310", "", ""], w=74, h=62, fs=26))}', a="300, 290", slide="Count back in 10s: 320, 310, ___, ___"),
+        dict(q=big("100 − 40 ="), a="60", slide="100 − 40 = ___", calc=True),
+        dict(q=f'Complete.{vis(svg.part_whole(80, [30, None], r=30))}', a="50", slide="80 is 30 and ___"),
+    ],
+    intro=dict(
+        vocab=[("multiple of 100", "100, 200, 300, 400 ..."), ("partition", "split a number: 80 = 30 + 50"),
+               ("count back", "go down: 430, 420, 410")],
+        svg=back(430, 80, 400, boxes=False, Wd=520),
+        rule="Jump back to the hundred first. Then subtract the rest of the tens. The ones digit stays the same.",
+        stem="The hundred before ___ is ___. ___ is ___ and ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Count back 6 tens from 330.", svg=track(["270", "280", "290", "300", "310", "320", "330"], **TR),
+             work=fr(f"330 − 60 = {BOX}"), a="270",
+             notes="Finger on 330. Count back 6 tens: 320, 310, 300, 290, 280, 270. SAY: “We went past 300. The hundreds digit changed from 3 to 2.”"),
+        dict(wide=True, prompt="Jump back to the hundred. Work out 430 − 80.", svg=back(430, 80, 400, boxes=False),
+             work=fr(f"430 − 80 = {BOX}"), a="80 = 30 + 50 · 430 − 30 = 400 · 400 − 50 = 350",
+             notes="THINK ALOUD: “The hundred before 430 is 400. 430 to 400 is 30. 80 is 30 and 50. 400 − 50 = 350.” ASK: “Why split 80 into 30 and 50?”"),
+    ],
+    wedo=[
+        dict(wide=True, prompt="Work out 247 − 70. Fill in the jumps and the numbers.", svg=back(247, 70, 207), work=fr(f"247 − 70 = {BOX}"),
+             a="−40 to 207 · −30 to 177 · 177",
+             notes="ASK: “Jump back in tens only. 247 to 207 is 40.” 70 is 40 and 30. 207 − 30 = 177. SAY: “The ones digit 7 stays the same.”"),
+        dict(prompt="Circle all that cross a hundred.", work=choices(["450 − 30", "420 − 50", "610 − 20", "380 − 70"]),
+             a="420 − 50 and 610 − 20",
+             notes="ASK for each: “How many tens to the hundred? Is that less than what we take away?” 420: 2 tens, take 5: crosses. 610: 1 ten, take 2: crosses."),
+        dict(prompt="Find the missing number. 530 − ___ = 470.", svg=enl([470, 500, 530], jumps=[(530, 500, "−30"), (500, 470, "−30")], Wd=420),
+             work=fr(f"530 − {BOX} = 470"), a="60",
+             notes="SAY: “From 530 back to 500 is 3 tens. From 500 back to 470 is 3 tens. 6 tens altogether: 60.”"),
+        dict(prompt="Nijah says 728 − 50 = 723. Is Nijah right?", work=choices(["Yes", "No"]) + fr(f"728 − 50 = {BOX}"),
+             a="No. Nijah took away 5 ones. 728 − 50 = 678",
+             notes="ASK: “50 is 5 what?” (tens). SAY: “Take away tens. The ones digit stays 8.” 728 − 20 = 700, 700 − 30 = 670 + 8: 678."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count back in 10s. Circle the next number.", svg=track(["520", "510", "500", "?"], w=62, h=50, fs=22),
+             work=choices(["499", "490", "400"]), a="490"),
+        dict(stars=1, prompt="Use the number line. Work out 340 − 60.", svg=back(340, 60, 300), work="", a="−40 to 300 · −20 to 280 · 280"),
+        dict(stars=1, prompt="Work out 210 − 30.", work=big("210 − 30 ="), calc=True, a="180"),
+        dict(stars=2, prompt="Use the number line. Work out 615 − 50.", svg=back(615, 50, 605), work="", a="−10 to 605 · −40 to 565 · 565"),
+        dict(stars=2, prompt="True or false?", work=big("403 − 20 = 383") + TF, a="True: 403 − 20 = 383"),
+        dict(stars=2, prompt="Circle the missing digit.", work=big("5?2 − 60 = 462") + choices(["0", "1", "2"]), a="2 (522 − 60 = 462)"),
+        dict(stars=3, prompt="Explain why 430 − 80 crosses a hundred.", work='<div class="wline"></div><div class="wline"></div>',
+             a="430 has only 3 tens. We take away 8 tens, so we go past 400."),
+        dict(stars=3, work=True, multistep=True, prompt="A shop has 325 pens. It sells 40 pens on Sunday. It sells 50 pens on Monday. How many pens are left?",
+             a="325 − 40 = 285 · 285 − 50 = 235 pens"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Work out 436 − 70. Fill in the jumps and the numbers.", work=vis(back(436, 70, 406, Wd=600)),
+             a="−30 to 406 · −40 to 366 · 366"),
+        dict(wide=True, prompt="1. Complete. 2. Circle the digits that changed.", work=fr(f"260 − 90 = {BOX}") + choices(["only the tens", "the tens and the hundreds"]),
+             a="170 · the tens and the hundreds"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 9 · Subtract 10s across a 100"
+L["guide_url"] = "https://drive.google.com/file/d/19TagL7qWG5CjR_WgqwLCGUTK3tBDFQmw/view"
+L["guide"] = guide(
+    one="Taking away tens can cross a hundred, so the hundreds digit changes too; jump back to the hundred first, then take away the rest: “The hundred before 430 is 400. 80 is 30 and 50.”",
+    dnm="partition the tens so the first jump lands on the hundred (80 = 30 + 50). We take away tens only, so the ones digit never changes (728 − 50 = 678, not 723).",
+    model="An empty number line with two jumps back, backed by a 10s track and base 10 (1 flat swaps for 10 rods).",
+    avoid="The column method. Counting back one ten at a time once the two-jump method is shown.",
+    strands=["subtract facts", "add 10s", "money", "count back in 10s"],
+    checks=["Count back in 10s across a hundred: 320, 310, 300, 290.", "Bonds to 100 in tens: 100 − 40.", "Partition a multiple of 10: 80 = 30 + 50."],
+    gate="if counting back in 10s past a hundred is not secure (310, 300, 290), run the TA pre-teach on a 10s track first.",
+    vocab=[("multiple of 100", "100, 200, 300 ..."), ("partition", "split a number: 80 = 30 + 50"), ("count back", "go down: 430, 420, 410")],
+    words=["“What is the hundred before 430?”", "“How many tens get us there? How many are left?”",
+           "“Did the ones digit change? Why not?”", "“What changed: the tens only, or the hundreds too?”"],
+    routine="Read it, find the hundred, partition the tens, make two jumps, say what changed. Choral, partner, alone.",
+    route=["330 − 60 on a 10s track: count back past 300.", "430 − 80: back to 400 (− 30), then − 50.", "Compare with counting back in 10s: two jumps are faster."],
+    ido_watch=["<b>Stops at the hundred</b> (430 − 80 = 400): “How many tens are still to take away?”",
+               "<b>Hundreds digit not changed</b> (430 − 80 = 450): “We went past 400. What is the hundred now?”"],
+    talk="Partner A says the first jump (“− 40 to 207”), partner B says the rest (“− 30 to 177”). Swap.",
+    wedo_watch=["<b>Takes ones, not tens</b> (Nijah: 728 − 50 = 723): “50 is 5 tens. Which digit is the tens?”",
+                "<b>Jumps to 200 from 247</b>: “Jump in tens only: 247 − 40 = 207.”"],
+    stuck="Give the first jump (430 − 30 = 400), then ask “How many tens are left?”",
+    indep="Check every student's first ★ problem within 2 minutes. Base 10, a 10s track and blank number lines on the tables.",
+    skip="Protect: jump back to the hundred, then the rest, on a number line. Leave the explain and pens problems until the jumps are secure.",
+    exits=["436 − 70: − 30 to 406, − 40 to 366. Shows: two jumps in tens, ones digit kept.", "260 − 90 = 170; the tens and the hundreds changed."],
+    show="“Ali says 512 − 30 = 482. Is Ali right?” (Yes: − 10 to 502, then − 20 to 482.)",
+    stems="“The hundred before ___ is ___.” · “___ is ___ and ___.” · “The ones digit stays the same.”",
+    support="Base 10 (flats and rods), a 10s number track, blank number lines, part-whole mats.")
+L["warm_guide"] = warm_guide(["subtract facts", "add 10s", "money", "count back in 10s"],
+                             "Read the boxes aloud. Have base 10 and play dirham coins (5, 10, 25, 50 dh) on the table.")
+L["learn_guide"] = gd(intro="In this lesson we will subtract 10s across a 100.",
+    point="Taking away tens can go past a hundred. 1 hundred is 10 tens, so when we cross it the hundreds digit changes too.",
+    ell="Pre-teach 3 words: multiple of 100, partition, count back. Point to 100, 200, 300 on a line. Gesture: a hand jumping left for “back”.",
+    student="“The hundred before ___ is ___. ___ is ___ and ___.” Choral, partner, alone.",
+    tier2="Model first: swap 1 flat for 10 rods and take rods away. Keep a 10s track on the board all lesson.",
+    watch="Students who take away ones. Response: “50 is 5 tens. Take away rods, not cubes.”")
+
+NL = lambda a, b, js: nl_tool(min(a, b, *[y for _, y in js]), max(a, b), js)
+finish(L, {
+    "prereq": [
+        N("In this problem we count back in 10s past 300.", "Counting back in 10s crosses a hundred: 30 tens, then 29 tens.",
+          ["Read 320, 310.", "10 less: 300.", "10 less: 290."], "Frame: “10 less than 300 is ___.”", "Count rods back: 32 tens, 31 tens, 30 tens, 29 tens.",
+          "Writing 200 after 300. Response: “300 is 30 tens. 1 ten less is 29 tens: 290.”", tools=[{"k": "numbertrack", "from": 280, "to": 330}],
+          stuck="Gate: if this is not secure, run the TA pre-teach first."),
+        N("In this problem we find 100 − 40.", "4 + 6 = 10, so 40 + 60 = 100. 100 − 40 = 60.",
+          ["4 and 6 make 10.", "So 40 and 60 make 100.", "Write 60."], "Frame: “40 and ___ make 100.”", "10 rods: take 4 away, count the rest.",
+          "Writing 6. Response: “6 tens: 60.”", tools=[NL(0, 100, [(100, 60)])]),
+        N("In this problem we partition 80.", "80 is 30 and 50. This split lets us jump back to a hundred first.",
+          ["The whole is 80.", "One part is 30.", "80 − 30 = 50."], "Frame: “80 is 30 and ___.”", "8 rods: move 3 away, count the rest.",
+          "Writing 110 (adds). Response: “The parts are smaller than the whole.”", tools=[PW(80, [30, "?"])]),
+    ],
+    "ido": [
+        N("In this problem we count back 6 tens from 330.", "Taking tens away can cross a hundred, so the hundreds digit changes too.",
+          ["Finger on 330.", "Count back 6 tens: 320, 310, 300, 290, 280, 270.", "Write 270."], "Hold up a finger for each ten. Frame: “Before 300 comes ___.”",
+          "Count rods back. At 300, swap 1 flat for 10 rods.", "Stopping at 300. Response: “That is 3 tens. We take 6 tens.”",
+          tools=[{"k": "numbertrack", "from": 270, "to": 330}], say="“We passed 300. Which digits changed?”", student="“330 − 60 = 270.”"),
+        N("In this problem we jump back to the hundred to work out 430 − 80.", "Partition 80 so the first jump lands on 400: 30 and 50. Two jumps are faster than 8.",
+          ["The hundred before 430 is 400.", "430 − 30 = 400.", "80 is 30 and 50.", "400 − 50 = 350."], "Frame: “The hundred before 430 is ___.”",
+          "Part-whole mat for 80 = 30 + 50 beside the line.", "Writing 450 (adds). Response: “Subtract: the jumps go back.”",
+          tools=[NL(430, 350, [(430, 400), (400, 350)]), PW(80, [30, 50])], say="“Why split 80 into 30 and 50?”", student="“430 − 80 = 350.”"),
+    ],
+    "wedo": [
+        N("In this problem we work out 247 − 70.", "Jump back in tens: 247 − 40 = 207 (the ones stay 7). 70 is 40 and 30. 207 − 30 = 177.",
+          ["247 − 40 = 207.", "70 is 40 and 30.", "207 − 30 = 177."], "Frame: “First I take ___. Then I take ___.”",
+          "Base 10: 2 flats, 4 rods, 7 cubes. Take 4 rods, swap a flat, take 3 rods.", "Jumping to 200 (takes the ones too). Response: “Take tens only.”",
+          tools=[NL(247, 177, [(247, 207), (207, 177)])]),
+        N("In this problem we circle all that cross a hundred.", "A subtraction crosses a hundred when we take more tens than the number has: 420 has 2 tens, take 5.",
+          ["Read the tens digit.", "Compare with the tens we take.", "More? It crosses. Circle it."], "Frame: “___ has ___ tens. We take ___ tens.”",
+          "Build each with rods.", "Circling 450 − 30. Response: “450 has 5 tens. Take 3. Do we pass 400?”", tools=[PV(420)]),
+        N("In this problem we find the missing number: 530 − ___ = 470.", "Count the jumps back: 30 to 500, then 30 to 470. 60 in all.",
+          ["530 back to 500: 30.", "500 back to 470: 30.", "30 + 30 = 60."], "Frame: “I took ___ and ___. That is ___.”",
+          "Count rods back on a 10s track.", "Writing 470 or 6. Response: “How many tens did we jump?”", tools=[NL(530, 470, [(530, 500), (500, 470)])]),
+        N("In this problem we check Nijah: 728 − 50 = 723.", "Nijah took 5 ones. 50 is 5 tens: 728 − 20 = 708, 708 − 30 = 678.",
+          ["50 is 5 tens.", "728 − 20 = 708.", "708 − 30 = 678.", "Circle No."], "Frame: “Nijah is not right because ___.”",
+          "Build 728: take 5 rods, not 5 cubes.", "Agreeing with Nijah. Response: “Which digit is the tens?”", tools=[PV(728), NL(728, 678, [(728, 708), (708, 678)])]),
+    ],
+    "youdo": [
+        N("In this problem we count back in 10s past 500.", "10 less than 500 is 490: the hundreds digit changes.",
+          ["1. Read 520, 510, 500.", "2. 10 less than 500.", "3. Circle 490."], "Frame: “10 less than 500 is ___.”", "Count rods back.",
+          "Circling 499 (1 less). Response: “10 less, not 1 less.”", tell="“Count back in 10s, not 1s.”", tools=[{"k": "numbertrack", "from": 480, "to": 520}]),
+        N("In this problem we work out 340 − 60 on a number line.", "340 back to 300 is 40. 60 is 40 and 20. 300 − 20 = 280.",
+          ["1. Jump back to 300: − 40.", "2. 60 is 40 and 20.", "3. Jump − 20: 280."], "Frame: “The hundred before 340 is ___.”", "Part-whole mat for 60.",
+          "Writing 320. Response: “Did we take all 60?”", tell="“Jump to the hundred first.”", tools=[NL(340, 280, [(340, 300), (300, 280)])]),
+        N("In this problem we work out 210 − 30 on grid paper.", "210 back to 200 is 10. 30 is 10 and 20. 200 − 20 = 180.",
+          ["1. 210 − 10 = 200.", "2. 200 − 20 = 180.", "3. Write 180."], "Frame: “First ___. Then ___.”", "10s track from 170 to 210.",
+          "Writing 280 (hundreds not changed). Response: “We went past 200.”", tell="“Did you cross a hundred?”", tools=[NL(210, 180, [(210, 200), (200, 180)])]),
+        N("In this problem we work out 615 − 50.", "Jump in tens: 615 − 10 = 605. 50 is 10 and 40. 605 − 40 = 565. The ones stay 5.",
+          ["1. 615 − 10 = 605.", "2. 50 is 10 and 40.", "3. 605 − 40 = 565."], "Frame: “The ones digit stays ___.”", "Base 10 for 615.",
+          "Writing 610 (takes 5 ones). Response: “50 is 5 tens.”", tell="“Keep the ones digit.”", tools=[NL(615, 565, [(615, 605), (605, 565)])]),
+        N("In this problem we decide true or false: 403 − 20 = 383.", "403 has 0 tens, so taking 2 tens crosses 400: 393, 383. True.",
+          ["1. Count back 2 tens: 393, 383.", "2. Compare with 383.", "3. Circle True."], "Frame: “It is true because ___.”", "10s track from 383 to 403.",
+          "Circling False (thinks 403 − 20 = 401). Response: “20 is 2 tens.”", tell="“Work it out first. Then decide.”", tools=[NL(403, 383, [(403, 393), (393, 383)])]),
+        N("In this problem we find the missing digit: 5?2 − 60 = 462.", "Work back: 462 + 60 = 522, so the missing digit is 2.",
+          ["1. Add back: 462 + 40 = 502.", "2. 502 + 20 = 522.", "3. Circle 2."], "Frame: “462 + 60 = ___.”", "Try each digit with a 10s track.",
+          "Circling 0. Response: “Check: 502 − 60. Is it 462?”", tell="“Use the inverse: add 60 to 462.”", tools=[NL(522, 462, [(522, 500), (500, 462)])],
+          reveals="Uses the inverse to reason about place value."),
+        N("In this problem we explain why 430 − 80 crosses a hundred.", "430 has only 3 tens. Taking 8 tens means we go past 400 into the 300s.",
+          ["1. 430 has 3 tens.", "2. We take 8 tens.", "3. 8 is more than 3, so we pass 400."], "Frame: “It crosses because ___ has ___ tens.”",
+          "Build 430 with base 10: 3 rods are not enough.", "Writing the answer only. Response: “Tell me why, with the tens.”",
+          tell="“Use the word tens.”", tools=[PV(430)], reveals="Explains crossing a hundred."),
+        N("In this problem we solve a 2-step word problem about pens.", "Two subtractions: 325 − 40 = 285, then 285 − 50 = 235.",
+          ["1. Sells 40: 325 − 40 = 285.", "2. Sells 50: 285 − 50 = 235.", "3. Write 235 pens."], "Pre-teach “sells” and “left”. Frame: “After Sunday there are ___.”",
+          "Draw two jumps on the grid.", "Doing only one step. Response: “What happens on Monday?”",
+          tell="“2 steps. Use the grid for both.”", tools=[NL(325, 235, [(325, 285), (285, 235)])], reveals="Solves a 2-step problem."),
+    ],
+    "exit": [
+        N("In this problem we work out 436 − 70.", "Jump in tens: 436 − 30 = 406, 406 − 40 = 366. The ones stay 6.",
+          ["− 30 to 406.", "− 40 to 366."], "Read the prompt aloud once.", "Number line only. This is the check.",
+          "Writing 400 as the first jump. Note who takes the ones.", tools=[NL(436, 366, [(436, 406), (406, 366)])], reveals="Two jumps in tens."),
+        N("In this problem we find 260 − 90 and say which digits changed.", "260 − 60 = 200, 200 − 30 = 170. The tens and the hundreds changed.",
+          ["260 − 90 = 170.", "Circle the tens and the hundreds."], "Frame: “The ___ changed.”", "Accept a number line drawing.",
+          "Circling only the tens. Note it: reteach crossing a hundred.", tools=[NL(260, 170, [(260, 200), (200, 170)])], reveals="Knows the hundreds digit changes."),
+    ],
+})

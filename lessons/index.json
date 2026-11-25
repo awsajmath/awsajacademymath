@@ -128,6 +128,17 @@
    "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4"
   },
   {
+   "id": "G1_Compare_mass",
+   "grade": "G1",
+   "title": "Compare mass",
+   "path": "lessons/g1-compare-mass/",
+   "sheet": "lessons/g1-compare-mass/sheet.pdf",
+   "extra": "lessons/g1-compare-mass/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 1",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "G1_Compare_numbers",
    "grade": "G1",
    "title": "Compare numbers",
@@ -191,6 +202,17 @@
    "ccss": "1.NBT.A.1"
   },
   {
+   "id": "G1_Count_money_pence",
+   "grade": "G1",
+   "title": "Count money - dirhams",
+   "path": "lessons/g1-count-money-pence-us-dollars-cents/",
+   "sheet": "lessons/g1-count-money-pence-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g1-count-money-pence-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 2 · Spring Block 1 · Step 1",
+   "ccss": "2.MD.C.8"
+  },
+  {
    "id": "G1_Count_objects_to_100_by_making_10s",
    "grade": "G1",
    "title": "Count objects to 100 by making 10s",
@@ -232,6 +254,17 @@
    "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
    "ccss": "1.G.A.1"
+  },
+  {
+   "id": "G1_Describe_movement_and_turns",
+   "grade": "G1",
+   "title": "Describe movement and turns",
+   "path": "lessons/g1-describe-movement-and-turns/",
+   "sheet": "lessons/g1-describe-movement-and-turns/sheet.pdf",
+   "extra": "lessons/g1-describe-movement-and-turns/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 2 · Summer Block 4 · Step 4",
+   "ccss": "K.G.A.1"
   },
   {
    "id": "G1_Divide_by_5",
@@ -361,6 +394,17 @@
    "ccss": "1.NBT.B.3"
   },
   {
+   "id": "G1_Quarter_past_and_quarter_to",
+   "grade": "G1",
+   "title": "Quarter past and quarter to",
+   "path": "lessons/g1-quarter-past-and-quarter-to/",
+   "sheet": "lessons/g1-quarter-past-and-quarter-to/sheet.pdf",
+   "extra": "lessons/g1-quarter-past-and-quarter-to/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 2 · Summer Block 2 · Step 2",
+   "ccss": "2.MD.C.7"
+  },
+  {
    "id": "G1_Recognise_a_third",
    "grade": "G1",
    "title": "Recognise a third",
@@ -468,6 +512,17 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "G2_Add_1s_across_a_10",
+   "grade": "G2",
+   "title": "Add 1s across a 10",
+   "path": "lessons/g2-add-1s-across-a-10/",
+   "sheet": "lessons/g2-add-1s-across-a-10/sheet.pdf",
+   "extra": "lessons/g2-add-1s-across-a-10/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 6",
+   "ccss": "2.NBT.B.5"
+  },
+  {
    "id": "G2_Add_2digit_and_3digit_numbers",
    "grade": "G2",
    "title": "Add 2-digit and 3-digit numbers",
@@ -541,6 +596,17 @@
    "ccss": "2.OA.B.2"
   },
   {
+   "id": "G2_Compare_and_order_unit_fractions",
+   "grade": "G2",
+   "title": "Compare and order unit fractions",
+   "path": "lessons/g2-compare-and-order-unit-fractions/",
+   "sheet": "lessons/g2-compare-and-order-unit-fractions/sheet.pdf",
+   "extra": "lessons/g2-compare-and-order-unit-fractions/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 2",
+   "ccss": "3.NF.A.1, 3.NF.A.3.D"
+  },
+  {
    "id": "G2_Compare_mass",
    "grade": "G2",
    "title": "Compare mass",
@@ -573,6 +639,17 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G2_Divide_2digit_by_1digit_flexible_partitioning",
+   "grade": "G2",
+   "title": "Divide a 2-digit number by a 1-digit number - flexible partitioning",
+   "path": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/",
+   "sheet": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/sheet.pdf",
+   "extra": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 1 · Step 8",
+   "ccss": "3.OA.A.2, 4.NBT.B.6"
+  },
+  {
    "id": "G2_Doubling_and_halving",
    "grade": "G2",
    "title": "Doubling and halving",
@@ -581,6 +658,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 11",
    "ccss": "2.OA.C.3, 3.OA.A.1, 3.OA.A.2"
+  },
+  {
+   "id": "G2_Equivalent_lengths_cm_and_mm",
+   "grade": "G2",
+   "title": "Equivalent lengths (centimetres and millimetres)",
+   "path": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/",
+   "sheet": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/sheet.pdf",
+   "extra": "lessons/g2-equivalent-lengths-centimetres-and-millimetres/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 6",
+   "ccss": "2.MD.A.1, 4.MD.A.1"
   },
   {
    "id": "G2_Estimate_answers",
@@ -602,6 +690,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 11",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
+  },
+  {
+   "id": "G2_Fractions_and_scales",
+   "grade": "G2",
+   "title": "Fractions and scales",
+   "path": "lessons/g2-fractions-and-scales/",
+   "sheet": "lessons/g2-fractions-and-scales/sheet.pdf",
+   "extra": "lessons/g2-fractions-and-scales/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 3 · Spring Block 3 · Step 6",
+   "ccss": ""
   },
   {
    "id": "G2_Interpret_bar_charts",
@@ -656,6 +755,17 @@
    "slides": 22,
    "wrm": "WRM Year 3 · Spring Block 2 · Step 1",
    "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1"
+  },
+  {
+   "id": "G2_Measure_in_millimetres",
+   "grade": "G2",
+   "title": "Measure in millimeters",
+   "path": "lessons/g2-measure-in-millimetres/",
+   "sheet": "lessons/g2-measure-in-millimetres/sheet.pdf",
+   "extra": "lessons/g2-measure-in-millimetres/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Spring Block 2 · Step 2",
+   "ccss": "2.MD.A.1"
   },
   {
    "id": "G2_Measure_set_of_objects_nearest_unit",
@@ -764,6 +874,17 @@
    "ccss": ""
   },
   {
+   "id": "G2_Partition_numbers_to_100",
+   "grade": "G2",
+   "title": "Partition numbers to 100",
+   "path": "lessons/g2-partition-numbers-to-100/",
+   "sheet": "lessons/g2-partition-numbers-to-100/sheet.pdf",
+   "extra": "lessons/g2-partition-numbers-to-100/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 2",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
    "id": "G2_Reasoning_about_multiplication",
    "grade": "G2",
    "title": "Reasoning about multiplication",
@@ -794,6 +915,17 @@
    "slides": 21,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 5",
    "ccss": "2.NBT.A.1, 2.NBT.A.3"
+  },
+  {
+   "id": "G2_Represent_numbers_to_100",
+   "grade": "G2",
+   "title": "Represent numbers to 100",
+   "path": "lessons/g2-represent-numbers-to-100/",
+   "sheet": "lessons/g2-represent-numbers-to-100/sheet.pdf",
+   "extra": "lessons/g2-represent-numbers-to-100/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 1 · Step 1",
+   "ccss": "2.NBT.A.1"
   },
   {
    "id": "G2_Show_measurement_data_on_a_line_plot",
@@ -827,6 +959,28 @@
    "ccss": "2.OA.A.1"
   },
   {
+   "id": "G2_Subtract_10s_across_a_100",
+   "grade": "G2",
+   "title": "Subtract 10s across a 100",
+   "path": "lessons/g2-subtract-10s-across-a-100/",
+   "sheet": "lessons/g2-subtract-10s-across-a-100/sheet.pdf",
+   "extra": "lessons/g2-subtract-10s-across-a-100/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 9",
+   "ccss": "2.NBT.B.7"
+  },
+  {
+   "id": "G2_Subtract_1s_across_a_10",
+   "grade": "G2",
+   "title": "Subtract 1s across a 10",
+   "path": "lessons/g2-subtract-1s-across-a-10/",
+   "sheet": "lessons/g2-subtract-1s-across-a-10/sheet.pdf",
+   "extra": "lessons/g2-subtract-1s-across-a-10/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 3 · Autumn Block 2 · Step 8",
+   "ccss": "2.NBT.B.5"
+  },
+  {
    "id": "G2_Subtract_2digit_from_3digit",
    "grade": "G2",
    "title": "Subtract a 2-digit number from a 3-digit number",
@@ -856,6 +1010,17 @@
    "slides": 17,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 16",
    "ccss": "2.NBT.B.7"
+  },
+  {
+   "id": "G2_Tell_the_time_to_the_minute",
+   "grade": "G2",
+   "title": "Tell the time to the minute",
+   "path": "lessons/g2-tell-the-time-to-the-minute/",
+   "sheet": "lessons/g2-tell-the-time-to-the-minute/sheet.pdf",
+   "extra": "lessons/g2-tell-the-time-to-the-minute/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 3",
+   "ccss": "2.MD.C.7, 3.MD.A.1"
   },
   {
    "id": "G2_The_3_times_table",
@@ -912,6 +1077,28 @@
    "ccss": "2.OA.C.4"
   },
   {
+   "id": "G2_Years_months_and_days",
+   "grade": "G2",
+   "title": "Years, months and days",
+   "path": "lessons/g2-years-months-and-days/",
+   "sheet": "lessons/g2-years-months-and-days/sheet.pdf",
+   "extra": "lessons/g2-years-months-and-days/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 3 · Summer Block 3 · Step 6",
+   "ccss": "2.MD.C.7"
+  },
+  {
+   "id": "G3_11_times_table_and_division_facts",
+   "grade": "G3",
+   "title": "11 times-table and division facts",
+   "path": "lessons/g3-11-times-table-and-division-facts/",
+   "sheet": "lessons/g3-11-times-table-and-division-facts/sheet.pdf",
+   "extra": "lessons/g3-11-times-table-and-division-facts/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 9",
+   "ccss": "3.OA.B.6, 3.OA.C.7"
+  },
+  {
    "id": "G3_9_times_table_and_division_facts",
    "grade": "G3",
    "title": "9 times-table and division facts",
@@ -943,6 +1130,17 @@
    "ccss": "3.NF.A.1, 4.NF.B.3"
   },
   {
+   "id": "G3_Calculate_with_money",
+   "grade": "G3",
+   "title": "Calculate with money (US: dollars & cents)",
+   "path": "lessons/g3-calculate-with-money-us-dollars-cents/",
+   "sheet": "lessons/g3-calculate-with-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g3-calculate-with-money-us-dollars-cents/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 4 · Summer Block 2 · Step 5",
+   "ccss": "3.OA.D.8, 4.MD.A.2"
+  },
+  {
    "id": "G3_Compare_and_order_mixed_numbers",
    "grade": "G3",
    "title": "Compare and order mixed numbers",
@@ -972,6 +1170,17 @@
    "slides": 19,
    "wrm": "WRM Year 4 · Summer Block 5 · Step 2",
    "ccss": "3.MD.B.3"
+  },
+  {
+   "id": "G3_Convert_from_the_24_hour_clock",
+   "grade": "G3",
+   "title": "Convert from the 24 hour clock",
+   "path": "lessons/g3-convert-from-the-24-hour-clock/",
+   "sheet": "lessons/g3-convert-from-the-24-hour-clock/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 4 · Summer Block 3 · Step 5",
+   "ccss": "3.MD.A.1"
   },
   {
    "id": "G3_Convert_mixed_numbers_to_improper_fractions",
@@ -1014,6 +1223,17 @@
    "slides": 19,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 12",
    "ccss": "3.OA.B.5, 3.OA.B.6"
+  },
+  {
+   "id": "G3_Draw_line_graphs",
+   "grade": "G3",
+   "title": "Draw line graphs",
+   "path": "lessons/g3-draw-line-graphs/",
+   "sheet": "lessons/g3-draw-line-graphs/sheet.pdf",
+   "extra": "lessons/g3-draw-line-graphs/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 4 · Summer Block 5 · Step 4",
+   "ccss": ""
   },
   {
    "id": "G3_Efficient_multiplication",
@@ -1132,6 +1352,17 @@
    "ccss": "3.MD.A.2"
   },
   {
+   "id": "G3_Multiples_of_3",
+   "grade": "G3",
+   "title": "Multiples of 3",
+   "path": "lessons/g3-multiples-of-3/",
+   "sheet": "lessons/g3-multiples-of-3/sheet.pdf",
+   "extra": "lessons/g3-multiples-of-3/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 1",
+   "ccss": "3.OA.C.7, 4.OA.B.4"
+  },
+  {
    "id": "G3_Multiply_and_divide_by_7",
    "grade": "G3",
    "title": "Multiply and divide by 7",
@@ -1140,6 +1371,17 @@
    "extra": "lessons/g3-multiply-and-divide-by-7/extra.pdf",
    "slides": 19,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 7",
+   "ccss": "3.OA.B.5, 3.OA.C.7"
+  },
+  {
+   "id": "G3_Multiply_and_divide_by_9",
+   "grade": "G3",
+   "title": "Multiply and divide by 9",
+   "path": "lessons/g3-multiply-and-divide-by-9/",
+   "sheet": "lessons/g3-multiply-and-divide-by-9/sheet.pdf",
+   "extra": "lessons/g3-multiply-and-divide-by-9/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 4 · Autumn Block 4 · Step 4",
    "ccss": "3.OA.B.5, 3.OA.C.7"
   },
   {
@@ -1249,6 +1491,17 @@
    "ccss": "5.G.A.1, 5.G.A.2"
   },
   {
+   "id": "G3_Properties_of_multiplication",
+   "grade": "G3",
+   "title": "Properties of multiplication: commutative, identity and distributive",
+   "path": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+   "sheet": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/sheet.pdf",
+   "extra": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · #22",
+   "ccss": "3.OA.B.5"
+  },
+  {
    "id": "G3_Represent_numbers_to_1000",
    "grade": "G3",
    "title": "Represent numbers to 1,000",
@@ -1308,6 +1561,17 @@
    "slides": 17,
    "wrm": "WRM Year 4 · Autumn Block 1 · Step 15",
    "ccss": "3.NBT.A.1"
+  },
+  {
+   "id": "G3_Solve_problems_with_money",
+   "grade": "G3",
+   "title": "Solve problems with money (US: dollars & cents)",
+   "path": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
+   "sheet": "lessons/g3-solve-problems-with-money-us-dollars-cents/sheet.pdf",
+   "extra": "lessons/g3-solve-problems-with-money-us-dollars-cents/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 4 · Summer Block 2 · Step 6",
+   "ccss": "2.MD.C.8, 4.MD.A.2"
   },
   {
    "id": "G3_Subtract_from_mixed_numbers",
@@ -1434,6 +1698,17 @@
    "ccss": "4.NBT.B.4, 5.NBT.B.7"
   },
   {
+   "id": "G4_Calculate_angles_around_a_point",
+   "grade": "G4",
+   "title": "Calculate angles around a point",
+   "path": "lessons/g4-calculate-angles-around-a-point/",
+   "sheet": "lessons/g4-calculate-angles-around-a-point/sheet.pdf",
+   "extra": "lessons/g4-calculate-angles-around-a-point/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 5 · Summer Block 1 · Step 6",
+   "ccss": "4.MD.C.7"
+  },
+  {
    "id": "G4_Common_factors",
    "grade": "G4",
    "title": "Common factors",
@@ -1463,6 +1738,28 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 8",
    "ccss": "4.NF.A.2"
+  },
+  {
+   "id": "G4_Compare_and_order_numbers_to_1000000",
+   "grade": "G4",
+   "title": "Compare and order numbers to 1,000,000",
+   "path": "lessons/g4-compare-and-order-numbers-to-1000000/",
+   "sheet": "lessons/g4-compare-and-order-numbers-to-1000000/sheet.pdf",
+   "extra": "lessons/g4-compare-and-order-numbers-to-1000000/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 11",
+   "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G4_Compare_and_order_numbers_to_100000",
+   "grade": "G4",
+   "title": "Compare and order numbers to 100,000",
+   "path": "lessons/g4-compare-and-order-numbers-to-100000/",
+   "sheet": "lessons/g4-compare-and-order-numbers-to-100000/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 10",
+   "ccss": "4.NBT.A.2"
   },
   {
    "id": "G4_Compare_calculations",
@@ -1504,6 +1801,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 4 · Step 5",
    "ccss": "4.NF.B.3"
+  },
+  {
+   "id": "G4_Convert_units_of_time",
+   "grade": "G4",
+   "title": "Convert units of time",
+   "path": "lessons/g4-convert-units-of-time/",
+   "sheet": "lessons/g4-convert-units-of-time/sheet.pdf",
+   "extra": "lessons/g4-convert-units-of-time/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 5 · Step 5",
+   "ccss": "4.MD.A.1"
   },
   {
    "id": "G4_Cubic_centimetres",
@@ -1567,6 +1875,28 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Spring Block 1 · Step 10",
    "ccss": "4.NBT.B.6"
+  },
+  {
+   "id": "G4_Efficient_strategies_for_adding_and_subtracting_decimals",
+   "grade": "G4",
+   "title": "Efficient strategies for adding and subtracting decimals",
+   "path": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/",
+   "sheet": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/sheet.pdf",
+   "extra": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Summer Block 3 · Step 8",
+   "ccss": "4.NBT.B.4, 5.NBT.B.7"
+  },
+  {
+   "id": "G4_Estimate_area",
+   "grade": "G4",
+   "title": "Estimate area",
+   "path": "lessons/g4-estimate-area/",
+   "sheet": "lessons/g4-estimate-area/sheet.pdf",
+   "extra": "lessons/g4-estimate-area/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Spring Block 4 · Step 6",
+   "ccss": "3.MD.C.5, 3.MD.C.6, 4.MD.A.3"
   },
   {
    "id": "G4_Extend_growing_shape_patterns",
@@ -1700,6 +2030,39 @@
    "ccss": "4.NBT.B.5"
   },
   {
+   "id": "G4_Multiply_a_3_digit_number_by_a_2_digit_number",
+   "grade": "G4",
+   "title": "Multiply a 3-digit number by a 2-digit number",
+   "path": "lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/",
+   "sheet": "lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/sheet.pdf",
+   "extra": "lessons/g4-multiply-a-3-digit-number-by-a-2-digit-number/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 5 · Spring Block 1 · Step 4",
+   "ccss": "5.NBT.B.5"
+  },
+  {
+   "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+   "grade": "G4",
+   "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+   "path": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+   "sheet": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/sheet.pdf",
+   "extra": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom CCSS lesson · #27",
+   "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6"
+  },
+  {
+   "id": "G4_Number_line_to_1000000",
+   "grade": "G4",
+   "title": "Number line to 1,000,000",
+   "path": "lessons/g4-number-line-to-1000000/",
+   "sheet": "lessons/g4-number-line-to-1000000/sheet.pdf",
+   "extra": "lessons/g4-number-line-to-1000000/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 9",
+   "ccss": "4.NBT.A.2"
+  },
+  {
    "id": "G4_Order_fractions_less_than_1",
    "grade": "G4",
    "title": "Order fractions less than 1",
@@ -1710,6 +2073,28 @@
    "ccss": "4.NF.A.2"
   },
   {
+   "id": "G4_Partition_numbers_to_1000000",
+   "grade": "G4",
+   "title": "Partition numbers to 1,000,000",
+   "path": "lessons/g4-partition-numbers-to-1000000/",
+   "sheet": "lessons/g4-partition-numbers-to-1000000/sheet.pdf",
+   "extra": "lessons/g4-partition-numbers-to-1000000/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 5 · Autumn Block 1 · Step 8",
+   "ccss": "4.NBT.A.2"
+  },
+  {
+   "id": "G4_Percentages_as_decimals",
+   "grade": "G4",
+   "title": "Percentages as decimals",
+   "path": "lessons/g4-percentages-as-decimals/",
+   "sheet": "lessons/g4-percentages-as-decimals/sheet.pdf",
+   "extra": "lessons/g4-percentages-as-decimals/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 5 · Spring Block 3 · Step 14",
+   "ccss": "4.NF.C.6, 6.RP.A.3"
+  },
+  {
    "id": "G4_Prime_numbers",
    "grade": "G4",
    "title": "Prime numbers",
@@ -1718,6 +2103,17 @@
    "slides": 17,
    "wrm": "WRM Year 5 · Autumn Block 3 · Step 5",
    "ccss": "4.OA.B.4"
+  },
+  {
+   "id": "G4_Read_and_interpret_timetables",
+   "grade": "G4",
+   "title": "Read and interpret timetables",
+   "path": "lessons/g4-read-and-interpret-timetables/",
+   "sheet": "lessons/g4-read-and-interpret-timetables/sheet.pdf",
+   "extra": "lessons/g4-read-and-interpret-timetables/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 5 · Spring Block 5 · Step 5",
+   "ccss": "4.MD.A.2"
   },
   {
    "id": "G4_Recognise_equivalent_fractions",
@@ -1835,6 +2231,17 @@
    "ccss": "4.NBT.B.4"
   },
   {
+   "id": "G5_Circles",
+   "grade": "G5",
+   "title": "Circles",
+   "path": "lessons/g5-circles/",
+   "sheet": "lessons/g5-circles/sheet.pdf",
+   "extra": "lessons/g5-circles/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Summer Block 1 · Step 9",
+   "ccss": ""
+  },
+  {
    "id": "G5_Common_factors",
    "grade": "G5",
    "title": "Common factors",
@@ -1866,6 +2273,17 @@
    "ccss": "5.MD.A.1"
   },
   {
+   "id": "G5_Divide_any_fraction_by_an_integer",
+   "grade": "G5",
+   "title": "Divide any fraction by an integer",
+   "path": "lessons/g5-divide-any-fraction-by-an-integer/",
+   "sheet": "lessons/g5-divide-any-fraction-by-an-integer/sheet.pdf",
+   "extra": "lessons/g5-divide-any-fraction-by-an-integer/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Autumn Block 4 · Step 4",
+   "ccss": "5.NF.B.7"
+  },
+  {
    "id": "G5_Divide_by_10_100_and_1000",
    "grade": "G5",
    "title": "Divide by 10, 100 and 1,000",
@@ -1894,6 +2312,17 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 8",
    "ccss": "5.NBT.B.7"
+  },
+  {
+   "id": "G5_Endofyear_investigation_projects",
+   "grade": "G5",
+   "title": "End-of-year investigation projects",
+   "path": "lessons/g5-end-of-year-investigation-projects/",
+   "sheet": "lessons/g5-end-of-year-investigation-projects/sheet.pdf",
+   "extra": "lessons/g5-end-of-year-investigation-projects/extra.pdf",
+   "slides": 18,
+   "wrm": "Custom end-of-year lesson · no WRM step",
+   "ccss": "5.OA.A.1"
   },
   {
    "id": "G5_Equivalent_fractions_decimals_and_percentages",
@@ -1946,6 +2375,17 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #30",
    "ccss": "5.OA.B.3"
+  },
+  {
+   "id": "G5_Formulae",
+   "grade": "G5",
+   "title": "Formulae",
+   "path": "lessons/g5-formulae/",
+   "sheet": "lessons/g5-formulae/sheet.pdf",
+   "extra": null,
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 2 · Step 5",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C"
   },
   {
    "id": "G5_Fractions_to_percentages",
@@ -2029,6 +2469,39 @@
    "ccss": "5.NBT.B.7"
   },
   {
+   "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
+   "grade": "G5",
+   "title": "Multiply up to a 4-digit number by a 2-digit number",
+   "path": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
+   "sheet": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/sheet.pdf",
+   "extra": "lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 7",
+   "ccss": "5.NBT.B.5"
+  },
+  {
+   "id": "G5_Numbers_to_10000000",
+   "grade": "G5",
+   "title": "Numbers to 10,000,000",
+   "path": "lessons/g5-numbers-to-10000000/",
+   "sheet": "lessons/g5-numbers-to-10000000/sheet.pdf",
+   "extra": "lessons/g5-numbers-to-10000000/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Autumn Block 1 · Step 2",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2"
+  },
+  {
+   "id": "G5_Order_fractions_decimals_and_percentages",
+   "grade": "G5",
+   "title": "Order fractions, decimals and percentages",
+   "path": "lessons/g5-order-fractions-decimals-and-percentages/",
+   "sheet": "lessons/g5-order-fractions-decimals-and-percentages/sheet.pdf",
+   "extra": "lessons/g5-order-fractions-decimals-and-percentages/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 4 · Step 6",
+   "ccss": "4.NF.A.2, 6.RP.A.3"
+  },
+  {
    "id": "G5_Order_of_operations",
    "grade": "G5",
    "title": "Order of operations",
@@ -2037,6 +2510,28 @@
    "slides": 17,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
    "ccss": "5.OA.A.1"
+  },
+  {
+   "id": "G5_Place_value_integers_and_decimals",
+   "grade": "G5",
+   "title": "Place value - integers and decimals",
+   "path": "lessons/g5-place-value-integers-and-decimals/",
+   "sheet": "lessons/g5-place-value-integers-and-decimals/sheet.pdf",
+   "extra": "lessons/g5-place-value-integers-and-decimals/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Spring Block 3 · Step 2",
+   "ccss": "5.NBT.A.1, 5.NBT.A.3"
+  },
+  {
+   "id": "G5_Place_value_within_1",
+   "grade": "G5",
+   "title": "Place value within 1",
+   "path": "lessons/g5-place-value-within-1/",
+   "sheet": "lessons/g5-place-value-within-1/sheet.pdf",
+   "extra": "lessons/g5-place-value-within-1/extra.pdf",
+   "slides": 16,
+   "wrm": "WRM Year 6 · Spring Block 3 · Step 1",
+   "ccss": "5.NBT.A.1, 5.NBT.A.3"
   },
   {
    "id": "G5_Primes_to_100",
@@ -2049,6 +2544,17 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Ratio_problems",
+   "grade": "G5",
+   "title": "Ratio problems",
+   "path": "lessons/g5-ratio-problems/",
+   "sheet": "lessons/g5-ratio-problems/sheet.pdf",
+   "extra": "lessons/g5-ratio-problems/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 6 · Spring Block 1 · Step 8",
+   "ccss": "6.RP.A.3"
+  },
+  {
    "id": "G5_Reason_from_known_facts",
    "grade": "G5",
    "title": "Reason from known facts",
@@ -2058,6 +2564,17 @@
    "slides": 16,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 17",
    "ccss": "5.NBT.B.5, 3.OA.B.5"
+  },
+  {
+   "id": "G5_Reasoning_tasks",
+   "grade": "G5",
+   "title": "Reasoning tasks",
+   "path": "lessons/g5-reasoning-tasks/",
+   "sheet": "lessons/g5-reasoning-tasks/sheet.pdf",
+   "extra": "lessons/g5-reasoning-tasks/extra.pdf",
+   "slides": 17,
+   "wrm": "Custom end-of-year lesson · no WRM step",
+   "ccss": "5.OA.A.1"
   },
   {
    "id": "G5_Rules_of_divisibility",
@@ -2103,6 +2620,17 @@
    "ccss": "5.G.A.2"
   },
   {
+   "id": "G5_Solve_problems_with_division",
+   "grade": "G5",
+   "title": "Solve problems with division",
+   "path": "lessons/g5-solve-problems-with-division/",
+   "sheet": "lessons/g5-solve-problems-with-division/sheet.pdf",
+   "extra": "lessons/g5-solve-problems-with-division/extra.pdf",
+   "slides": 18,
+   "wrm": "WRM Year 6 · Autumn Block 2 · Step 13",
+   "ccss": "5.NBT.B.6, 4.OA.A.3"
+  },
+  {
    "id": "G5_The_first_quadrant",
    "grade": "G5",
    "title": "The first quadrant",
@@ -2112,6 +2640,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
+  },
+  {
+   "id": "G5_Translations",
+   "grade": "G5",
+   "title": "Translations",
+   "path": "lessons/g5-translations/",
+   "sheet": "lessons/g5-translations/sheet.pdf",
+   "extra": "lessons/g5-translations/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 6 · Summer Block 2 · Step 4",
+   "ccss": "5.G.A.1"
   },
   {
    "id": "G5_Understand_percentages",
@@ -2125,6 +2664,17 @@
    "ccss": "6.RP.A.3"
   },
   {
+   "id": "G5_Volume_counting_cubes",
+   "grade": "G5",
+   "title": "Volume - counting cubes",
+   "path": "lessons/g5-volume-counting-cubes/",
+   "sheet": "lessons/g5-volume-counting-cubes/sheet.pdf",
+   "extra": "lessons/g5-volume-counting-cubes/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Year 6 · Spring Block 5 · Step 7",
+   "ccss": "5.MD.C.3, 5.MD.C.4"
+  },
+  {
    "id": "G5_Write_and_interpret_numerical_expressions",
    "grade": "G5",
    "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -2133,6 +2683,17 @@
    "slides": 16,
    "wrm": "Custom CCSS lesson · #26",
    "ccss": "5.OA.A.2"
+  },
+  {
+   "id": "K_1_less",
+   "grade": "K",
+   "title": "1 less",
+   "path": "lessons/k-1-less/",
+   "sheet": "lessons/k-1-less/sheet.pdf",
+   "extra": "lessons/k-1-less/extra.pdf",
+   "slides": 25,
+   "wrm": "WRM Year 1 · Autumn Block 1 · Step 9",
+   "ccss": "K.CC.B.4"
   },
   {
    "id": "K_1_more",
@@ -2547,6 +3108,17 @@
    "ccss": "1.G.A.3"
   },
   {
+   "id": "K_Full_and_empty",
+   "grade": "K",
+   "title": "Full and empty",
+   "path": "lessons/k-full-and-empty/",
+   "sheet": "lessons/k-full-and-empty/sheet.pdf",
+   "extra": "lessons/k-full-and-empty/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 5 · Step 4",
+   "ccss": "K.MD.A.1"
+  },
+  {
    "id": "K_Introduce_parts_and_wholes",
    "grade": "K",
    "title": "Introduce parts and wholes",
@@ -2577,6 +3149,17 @@
    "slides": 19,
    "wrm": "WRM Year 1 · Summer Block 1 · Step 7",
    "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
+   "id": "K_Make_equal_groups_grouping",
+   "grade": "K",
+   "title": "Make equal groups - grouping",
+   "path": "lessons/k-make-equal-groups-grouping/",
+   "sheet": "lessons/k-make-equal-groups-grouping/sheet.pdf",
+   "extra": "lessons/k-make-equal-groups-grouping/extra.pdf",
+   "slides": 22,
+   "wrm": "WRM Year 1 · Summer Block 1 · Step 8",
+   "ccss": ""
   },
   {
    "id": "K_Measure_capacity",
@@ -2847,6 +3430,17 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Spring Block 3 · Step 6",
    "ccss": "K.CC.A.2, 1.NBT.A.1"
+  },
+  {
+   "id": "K_Understand_10",
+   "grade": "K",
+   "title": "Understand 10",
+   "path": "lessons/k-understand-10/",
+   "sheet": "lessons/k-understand-10/sheet.pdf",
+   "extra": "lessons/k-understand-10/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 2",
+   "ccss": "K.NBT.A.1"
   },
   {
    "id": "K_Understand_20",
