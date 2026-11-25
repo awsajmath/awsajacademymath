@@ -601,6 +601,41 @@ def _tighten(svg):
     return head + svg[head_end:]
 
 
+def _flatten(svg):
+    """Nested <svg x y width height viewBox> inside a picture become <g transform=...> (the browser and WeasyPrint then
+    size the picture as one drawing). Scale is uniform and centred, like preserveAspectRatio="xMidYMid meet"."""
+    head_end = svg.index('>') + 1
+    body, tail = svg[head_end:svg.rindex('</svg>')], '</svg>'
+    if '<svg' not in body: return svg
+    def one(m):
+        a = m.group(1)
+        g = lambda k, d=None: (lambda r: float(r.group(1)) if r else d)(re.search(r'\b' + k + r'="([-0-9.]+)"', a))
+        x, y, w, h = g('x', 0.0), g('y', 0.0), g('width'), g('height')
+        vb = re.search(r'viewBox="([-0-9. ,]+)"', a)
+        tr = f'translate({x:g},{y:g})'
+        if vb and w and h:
+            try: vx, vy, vw, vh = [float(v) for v in re.split(r'[ ,]+', vb.group(1).strip())]
+            except ValueError: vx = vy = 0; vw, vh = w, h
+            sc = min(w / vw, h / vh) if vw and vh else 1
+            ox, oy = (w - vw * sc) / 2, (h - vh * sc) / 2
+            tr = f'translate({x + ox:g},{y + oy:g}) scale({sc:g}) translate({-vx:g},{-vy:g})'
+        keep = re.sub(r'\s(?:x|y|width|height|viewBox|xmlns|preserveAspectRatio)="[^"]*"', '', a)
+        return f'<g transform="{tr}"{keep}>'
+    body = re.sub(r'<svg\b([^>]*)>', one, body).replace('</svg>', '</g>')
+    return svg[:head_end] + body + tail
+
+
+def flatten_svgs(html):
+    out, i = [], 0
+    while True:
+        j = html.find('<svg', i)
+        if j < 0: out.append(html[i:]); break
+        o = RH.outer_svg(html[j:])
+        if not o: out.append(html[i:]); break
+        out.append(html[i:j]); out.append(_flatten(_tighten(o))); i = j + len(o)
+    return ''.join(out)
+
+
 def tighten_svgs(html):
     out, i = [], 0
     while True:
@@ -793,12 +828,13 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
         inner = _num_space(inner, L.get('grade'), *((0.8, 55) if cls == 'p1' else (1, 180)))
-        inner = RH.stack_fracs(tighten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
+        inner = RH.stack_fracs(flatten_svgs(flexcells(inner)))                # teacher: fractions are always stacked, never "4/6"
         B_.append(f'<div class="blk {cls}{" grow" if grow else ""}"{" data-newpage=\"1\"" if newpage else ""}>{inner}</div>')
     G_ = L.get('grade')
     def rows(cells, per=2, cls=''):
         out, pend = [], []
         for c in cells:
+            c = flatten_svgs(c)                             # nested pictures are sized as one drawing
             half, fits = _answers(c, G_, 84)
             if not FULL.match(c) and (not fits or _needs_full(_num_space(c, G_), G_)):
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)

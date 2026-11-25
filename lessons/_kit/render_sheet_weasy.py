@@ -448,12 +448,7 @@ def _picture_sizes(doc):
                 sizes[k] = (h * ar, h, (b.padding_width() - h * ar) / 2 if len(kids) == 1 else None)
                 vbk = (c.get('viewBox') or c.get('viewbox') or c.get('src') or '').strip()
                 if vbk: kinds.setdefault((pi, vbk), []).append(k)
-    for ks in kinds.values():                     # the same picture on one page prints at one size (the smallest)
-        if len(ks) < 2: continue
-        hmin = min(sizes[k][1] for k in ks)
-        for k in ks:
-            w, h, al = sizes[k]; nw = w * hmin / h
-            sizes[k] = (nw, hmin, al + (w - nw) / 2 if al is not None else None)
+    # (pictures of one kind are no longer shrunk to the smallest on the page: each fills its own cell)
     return sizes
 
 
@@ -610,7 +605,7 @@ def build_pdf(L, pdf_path, extra_path=None):
         keep = [i for i in range(n) if i not in order[:r]]
         M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small, mstep_compact=mc), fc, cache)
         M.half_exit = L.get('grade') != 'PK4'            # PK4 (2 pages): the exit ticket keeps its own height
-        level, t, pages, over0 = _plan(M, min(4, cap))
+        level, t, pages, over0 = _plan(M, cap)            # plan for the cap, at the lowest squeeze level that fits it
         alone = M.exit is not None and len(pages[-1]) < 2
         ok = not over0 and len(pages) <= cap and not alone
         score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, mc, wd, r)

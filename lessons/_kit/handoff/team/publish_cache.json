@@ -2715,5 +2715,45 @@
    "layout: not checked (fix the above first)"
   ],
   "checked": "2026-11-25 01:35"
+ },
+ "G5_Common_factors": {
+  "hash": "783f4f59ce59b6cb88df02266cd9c19979e043ea839abb9802e845a86a9b033b",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:36"
+ },
+ "G5_Divide_decimals_by_integers": {
+  "hash": "273e9035951d4182f1d7a22fa4b38c652403218b71f17f64cce023d64091f0b8",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p3 We Do 2 overflow: problem runs past the side of the page)"
+  ],
+  "checked": "2026-11-25 01:36"
+ },
+ "G5_Divide_by_a_decimal": {
+  "hash": "cdd004e3d72c9ee1cadd898043fa67133842c7ce84e72a20e5538a504d62d850",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p4 You Do 3 center: answer line off center: 0.3 mm left, -9.4 mm right; p4 You Do 3 overflow: part of the problem crosses its cell edge by 6.6 mm; p4 youdo-2 contain: ans frame sticks out 8.0 mm past the right edge of its cell)"
+  ],
+  "checked": "2026-11-25 01:36"
+ },
+ "G5_Mental_calculations_and_estimation": {
+  "hash": "1eebb46a46c74dc9d5cb53b4358699df3f863166db87084a744fd5592e56b3c4",
+  "pass": false,
+  "reasons": [
+   "fraction: 3 slash fraction(s) (slides: \"3/8\" in \"3/8 + 4/8 = ___\"; slides: \"4/8\" in \"3/8 + 4/8 = ___\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:36"
+ },
+ "G5_Multiply_and_divide_decimals_in_context": {
+  "hash": "dbeb0b998c698b8db57ee66d3320c88c566d208b63f0dde6d1c4a09a1925689d",
+  "pass": false,
+  "reasons": [
+   "fraction: 1 slash fraction(s) (slides: \"2/5\" in \"Find 2/5 of 30.\")",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:36"
  }
 }

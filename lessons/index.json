@@ -140,6 +140,17 @@
    "ccss": "2.MD.C.8"
   },
   {
+   "id": "G1_Compare_mass",
+   "grade": "G1",
+   "title": "Compare mass",
+   "path": "lessons/g1-compare-mass/",
+   "sheet": "lessons/g1-compare-mass/sheet.pdf",
+   "extra": "lessons/g1-compare-mass/extra.pdf",
+   "slides": 21,
+   "wrm": "WRM Year 2 · Spring Block 4 · Step 1",
+   "ccss": "K.MD.A.2"
+  },
+  {
    "id": "G1_Compare_number_sentences",
    "grade": "G1",
    "title": "Compare number sentences",
