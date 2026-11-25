@@ -123,7 +123,7 @@ _SHAPES = {   # outline as a path in a 100 x 160 box (open top for glass, bucket
 }
 
 
-def cont(kind="glass", frac=0.5, lab=None, s=1.4, fs=26, mark=False):
+def cont(kind="glass", frac=0.5, lab=None, s=2.0, fs=26, mark=False):
     """a plain container filled to `frac` of its height (no scale). lab: text under it. mark: a dashed line at 1/2."""
     from math import isclose  # noqa: F401
     path = _SHAPES[kind]
