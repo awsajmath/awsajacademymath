@@ -8,6 +8,7 @@ Re-exports the yb45 / yb61 / yb67 note and sheet helpers and adds big, plain pic
 subtraction in place value columns, towers and number cards to order, shapes and counters split into quarters.
 Every picture uses svg._svg."""
 import svg
+from defs._yb13 import sized
 from lessons import BOX, SBOX, lines, yes_no  # noqa: F401
 from defs._yb45 import (N, attach, finish_warm, guide, gd, fr, frs, big, calc, Wm, vis, sf, sfrac, mc, tf_rows,  # noqa: F401
                         choices, big_boxes, finish, hsq, pbar, pcards, MS, W, nc, pick, T, INK, dline)
@@ -101,13 +102,13 @@ def ftab(rows, heads=("Fraction", "Decimal", "Percent"), cw=190, rh=96, fs=36):
     hh = 56
     b = ""
     for j, h in enumerate(heads):
-        b += (f'<rect x="{4 + j * cw}" y="4" width="{cw}" height="{hh}" fill="#dcebfa" stroke="{INK}" stroke-width="2.4"/>'
+        b += (f'<rect data-cell="0" x="{4 + j * cw}" y="4" width="{cw}" height="{hh}" fill="#dcebfa" stroke="{INK}" stroke-width="2.4"/>'
               + _t(4 + j * cw + cw / 2, 4 + hh / 2 + 10, h, 28))
     for i, r in enumerate(rows):
         y = 4 + hh + i * rh
         for j, v in enumerate(r):
             x = 4 + j * cw
-            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2.4"/>'
+            b += f'<rect data-cell="0" x="{x}" y="{y}" width="{cw}" height="{rh}" fill="white" stroke="{INK}" stroke-width="2.4"/>'
             cx, cy = x + cw / 2, y + rh / 2
             if isinstance(v, tuple):
                 b += _fr(cx, cy - 2, v[0], v[1], fs * 0.9)
@@ -119,3 +120,93 @@ def ftab(rows, heads=("Fraction", "Decimal", "Percent"), cw=190, rh=96, fs=36):
                 b += _t(cx, cy + fs * 0.36, v, fs)
     s = svg._svg(8 + len(heads) * cw, 8 + hh + len(rows) * rh, b)
     return W(s) if any(v is None for r in rows for v in r) else nc(s)
+
+
+PVH = {"T": ("Tens", "#e3d7f3"), "O": ("Ones", "#fdeebd"), "t": ("Tenths", "#d6ecd0"), "h": ("Hundredths", "#cfe6fa")}
+
+
+def colsub(a, b, op="−", ans=None, cols=None, cw=112, rh=78, fs=52, exch=None, slash=None, size=5.5):
+    """a column calculation of two decimals in place value columns (a header row: Tens, Ones, Tenths, Hundredths),
+    decimal points lined up in one column, the sign in front of row 2 and an answer row of empty boxes (or the digits
+    of `ans`). exch: {column index: small red digit} written above row 1 (an exchange); slash: column indexes whose
+    row-1 digit is crossed out."""
+    da, db = a.split("."), b.split(".")
+    dp = max(len(da[1]), len(db[1]))
+    wh = max(len(da[0]), len(db[0]), len(ans.split(".")[0]) if ans else 1)
+    keys = cols or (["T"] * (wh > 1) + ["O"] + ["t", "h"][:dp])
+    n = len(keys)
+    x0, hh = 64, 56
+
+    def digits(s):
+        w, f = s.split(".")
+        w = w.rjust(n - dp)
+        f = f.ljust(dp)
+        return list(w) + list(f)
+    b_ = ""
+    for c, k in enumerate(keys):
+        nm, col = PVH[k]
+        b_ += f'<rect data-cell="0" x="{x0 + c * cw}" y="4" width="{cw}" height="{hh}" fill="{col}" stroke="{INK}" stroke-width="2.2"/>'
+        b_ += _t(x0 + c * cw + cw / 2, 4 + hh / 2 + 7, nm, 18 if len(nm) > 6 else 22)
+    top = 4 + hh + (30 if exch else 10)
+    rows = [digits(a), digits(b)]
+    for r, ds in enumerate(rows):
+        y = top + r * rh
+        for c, d in enumerate(ds):
+            if d.strip():
+                b_ += _t(x0 + c * cw + cw / 2, y + rh * 0.72, d, fs)
+                if r == 0 and slash and c in slash:
+                    b_ += f'<line x1="{x0 + c * cw + cw / 2 - 20}" y1="{y + rh * 0.78}" x2="{x0 + c * cw + cw / 2 + 20}" y2="{y + rh * 0.22}" stroke="{RED}" stroke-width="3.4"/>'
+        b_ += f'<circle cx="{x0 + (n - dp) * cw}" cy="{y + rh * 0.68}" r="6" fill="{INK}"/>'
+    for c, t in (exch or {}).items():
+        b_ += _t(x0 + c * cw + cw / 2 + (14 if len(str(t)) > 1 else 0), top + 6, t, 28, RED)
+    b_ += _t(x0 / 2, top + rh + rh * 0.72, op, fs)
+    yl = top + 2 * rh + 6
+    b_ += f'<line x1="{x0 - 50}" y1="{yl}" x2="{x0 + n * cw}" y2="{yl}" stroke="{INK}" stroke-width="5"/>'
+    ya = yl + 12
+    if ans:
+        for c, d in enumerate(digits(ans)):
+            if d.strip():
+                b_ += _t(x0 + c * cw + cw / 2, ya + rh * 0.72, d, fs, BLU)
+    else:
+        for c in range(n):
+            b_ += f'<rect x="{x0 + c * cw + 10}" y="{ya + 4}" width="{cw - 20}" height="{rh - 8}" rx="6" fill="white" stroke="#555" stroke-width="2.4"/>'
+    b_ += f'<circle cx="{x0 + (n - dp) * cw}" cy="{ya + rh * 0.68}" r="6" fill="{INK}"/>'
+    s = svg._svg(x0 + n * cw + 10, ya + rh + 10, b_)
+    return sized(s, size)
+
+
+def ejumps(start, jumps, ask=(), ask_jump=(), w=640, fs=32, back=False, size=4.5):
+    """an empty number line (not to scale, as in the WRM slides): it starts at `start` and makes the jumps in order,
+    each arc the same width with its label above ("+ 1", "− 0.33"). The number under each point is written in; values
+    listed in `ask` (point indexes, 0 = start) are empty boxes; `ask_jump` are jump indexes whose label is a box.
+    back: the line is read right to left (subtraction): the start is on the right."""
+    n = len(jumps)
+    x0, x1, y = 70, w - 70, 130
+    xs = [x0 + (x1 - x0) * i / n for i in range(n + 1)]
+    if back:
+        xs = xs[::-1]
+    vals = [start]
+    for lab, v in jumps:
+        vals.append(v)
+    b = (f'<line x1="{x0 - 30}" y1="{y}" x2="{x1 + 30}" y2="{y}" stroke="{INK}" stroke-width="3.4"/>')
+    write = False
+    for i, (x, v) in enumerate(zip(xs, vals)):
+        b += f'<line x1="{x:.1f}" y1="{y - 14}" x2="{x:.1f}" y2="{y + 14}" stroke="{INK}" stroke-width="3"/>'
+        if i in ask:
+            b += f'<rect data-cell="1" x="{x - 50:.1f}" y="{y + 22}" width="100" height="{fs * 1.6:.0f}" rx="6" fill="white" stroke="#555" stroke-width="2.4"/>'
+            write = True
+        else:
+            b += _t(x, y + 26 + fs, v, fs)
+    for j, (lab, v) in enumerate(jumps):
+        xa, xc = xs[j], xs[j + 1]
+        hgt = 52
+        b += f'<path d="M{xa:.1f},{y - 8} Q{(xa + xc) / 2:.1f},{y - 8 - 2 * hgt} {xc:.1f},{y - 8}" fill="none" stroke="{BLU}" stroke-width="3.6"/>'
+        d = 1 if xc > xa else -1
+        b += f'<polygon points="{xc:.1f},{y - 6} {xc - 14 * d:.1f},{y - 16} {xc - 4 * d:.1f},{y - 22}" fill="{BLU}"/>'
+        if j in ask_jump:
+            b += f'<rect data-cell="1" x="{(xa + xc) / 2 - 56:.1f}" y="{y - 8 - hgt - fs * 1.7:.1f}" width="112" height="{fs * 1.5:.0f}" rx="6" fill="white" stroke="#555" stroke-width="2.4"/>'
+            write = True
+        else:
+            b += _t((xa + xc) / 2, y - hgt - 18, lab, fs, BLU)
+    s = svg._svg(w, y + 40 + fs * 1.6, b)
+    return sized(s, size) if write else nc(s)
