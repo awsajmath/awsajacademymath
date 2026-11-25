@@ -48,6 +48,7 @@
    "title": "Add and subtract 10s",
    "path": "lessons/g1-add-and-subtract-10s/",
    "sheet": "lessons/g1-add-and-subtract-10s/sheet.pdf",
+   "extra": "lessons/g1-add-and-subtract-10s/extra.pdf",
    "slides": 17,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
    "ccss": "1.NBT.C.4, 1.NBT.C.6"
@@ -518,7 +519,8 @@
    "title": "Subtract two 2-digit numbers (not across a 10)",
    "path": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/",
    "sheet": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g1-subtract-two-2-digit-numbers-not-across-a-10/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
    "ccss": "1.NBT.C.6, 2.NBT.B.5"
   },
