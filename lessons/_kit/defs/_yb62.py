@@ -268,3 +268,31 @@ def ctrack(vals, cell=60, h=54, fs=26):
             b += T(x + cell / 2, 4 + h / 2 + fs * 0.36, v, fs, "400")
     out = svg._svg(8 + len(vals) * cell, h + 8, b)
     return W(out) if None in vals else out
+
+
+# ---------------------------------------------------------------- base 10 in equal groups (related calculations)
+def b10_groups(groups, each, tens=False, s=20, gap=18, per_row=None, col="#f2c300"):
+    """`groups` circles, each holding `each` ones cubes (tens=False) or `each` ten rods (tens=True)."""
+    per_row = per_row or (groups if groups <= 4 else (groups + 1) // 2)
+    if tens:
+        iw, ih = each * (s * 0.9 + 6), 10 * s * 0.9
+    else:
+        iw, ih = each * (s + 6), s
+    R = max(iw, ih) / 2 + 16
+    b = ""
+    for g in range(groups):
+        cx = 4 + R + (g % per_row) * (2 * R + gap)
+        cy = 4 + R + (g // per_row) * (2 * R + gap)
+        b += f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" fill="#fff8e1" stroke="{INK}" stroke-width="2.2" data-cell="0"/>'
+        x0, y0 = cx - iw / 2, cy - ih / 2
+        for i in range(each):
+            if tens:
+                w = s * 0.9
+                x = x0 + i * (w + 6) + 3
+                for k in range(10):
+                    b += f'<rect x="{x:.1f}" y="{y0 + k * w:.1f}" width="{w:.1f}" height="{w:.1f}" fill="{col}" stroke="{INK}" stroke-width="1.2" data-cell="0"/>'
+            else:
+                x = x0 + i * (s + 6) + 3
+                b += f'<rect x="{x:.1f}" y="{y0:.1f}" width="{s}" height="{s}" fill="{RED}" stroke="{INK}" stroke-width="1.4" data-cell="0"/>'
+    nr = (groups + per_row - 1) // per_row
+    return svg._svg(8 + min(groups, per_row) * (2 * R + gap) - gap, 8 + nr * (2 * R + gap) - gap, b)
