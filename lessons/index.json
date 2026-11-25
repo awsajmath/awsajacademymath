@@ -6,7 +6,8 @@
    "title": "10 more, 10 less",
    "path": "lessons/g1-10-more-10-less/",
    "sheet": "lessons/g1-10-more-10-less/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-10-more-10-less/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
    "ccss": "1.NBT.C.5"
   },
