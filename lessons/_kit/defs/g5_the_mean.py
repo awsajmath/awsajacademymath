@@ -32,7 +32,7 @@ L = dict(
     ccss="5.MD.B.2",
     wrm="WRM Year 6 · Spring Block 6 · Step 6",
     prereq=[
-        dict(q='<p class="big">7 + 3 + 5 =</p>', a="15", slide="7 + 3 + 5 = ___", calc=True),
+        dict(q=big("7 + 3 + 5 = {B}"), a="15", slide="7 + 3 + 5 = ___", calc=False),
         dict(q='<p class="big">15 ÷ 3 =</p>', a="5", slide="15 ÷ 3 = ___", calc=True),
         dict(q='<p class="big">6 × 4 =</p>', a="24", slide="6 × 4 = ___", calc=True),
     ],

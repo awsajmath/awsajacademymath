@@ -247,7 +247,7 @@ def longmult(a, b, show=("a", "b", "p1", "p2", "t"), blanks=(), cw=46, rh=56, fs
     a row ({col_from_right: digit})."""
     ones, tens = b % 10, b // 10 * 10
     p1, p2, t = a * ones, a * tens, a * b
-    n = n or len(str(t)) + 1
+    n = n or max(len(str(t)), len(str(p2)))
     keys = ["HTh", "TTh", "Th", "H", "T", "O"][-n:] if n <= 6 else ["M"] + ["HTh", "TTh", "Th", "H", "T", "O"]
     heads_col = {"O": "#f8cfca", "T": "#fdeebd", "H": "#d6ecd0", "Th": "#d3e3f8", "TTh": "#e6dcf3", "HTh": "#f3e0cf"}
     lx = 50

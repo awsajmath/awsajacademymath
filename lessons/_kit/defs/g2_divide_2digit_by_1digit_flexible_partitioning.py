@@ -68,7 +68,7 @@ L = dict(
         dict(stars=3, prompt="Huda and her 3 friends share 92 beads equally. How many beads does each girl get?",
              work=fr("{B} beads"), a="23 (4 girls: 80 ÷ 4 = 20, 12 ÷ 4 = 3)", multistep=True),
         dict(stars=3, prompt="Jack partitions 48 into 40 and 8 to divide by 3. Explain a better way.",
-             work=fr("Partition 48 into {B} and {B}.") + fr("48 ÷ 3 = {B}"), a="30 and 18 (both multiples of 3); 10 + 6 = 16"),
+             work=frs("48 = {B} + {B}", "48 ÷ 3 = {B}"), a="30 and 18 (both multiples of 3); 10 + 6 = 16"),
     ],
     exit=[
         dict(wide=True, prompt="Find 42 ÷ 3. Partition 42 into 2 multiples of 3.", svg=pwd(42, [None, None], 3), a="30 and 12; 10 + 4 = 14"),
