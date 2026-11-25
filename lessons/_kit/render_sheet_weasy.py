@@ -444,7 +444,8 @@ def _picture_sizes(doc):
                     if nat is None:
                         vb = [float(v) for v in re.split(r'[ ,]+', (c.get('viewBox') or c.get('viewbox') or '').strip()) if v]
                         nat = vb[3] if len(vb) == 4 else None
-                if nat: h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
+                if nat and not c.get('data-write'): h = max(min(h, 6 * nat), min(20, h))   # fill the cell; only absurd blow-ups are capped
+                # (a picture students draw or write on, such as a blank graph, always grows to fill its cell)
                 sizes[k] = (h * ar, h, (b.padding_width() - h * ar) / 2 if len(kids) == 1 else None)
                 vbk = (c.get('viewBox') or c.get('viewbox') or c.get('src') or '').strip()
                 if vbk: kinds.setdefault((pi, vbk), []).append(k)
@@ -600,15 +601,18 @@ def build_pdf(L, pdf_path, extra_path=None):
     # multi-step work areas side by side first; if the sheet cannot keep its cap that way, the compact variant
     # (problem on top, grid below) is tried with the same moves (teacher: page caps always win)
     plans = [(False, wd, r) for wd, r in plans] + [(True, wd, r) for wd, r in plans]
-    for mc, wd, r in plans:
+    # Teacher (Q5): never shrink pictures to fit. Every move to Extra Practice is tried at full size (level 0) first;
+    # the sheet is squeezed (levels 1, 2) only when no set of moves fits the cap at full size.
+    plans = [(sq, mc, wd, r) for sq in (False, True) for mc, wd, r in plans]
+    for sq, mc, wd, r in plans:
         wedo = list(range(nw - wd))
         keep = [i for i in range(n) if i not in order[:r]]
         M = Measure(*_parts(L, youdo=keep, wedo=wedo, exits=exits, exit_small=small, mstep_compact=mc), fc, cache)
         M.half_exit = L.get('grade') != 'PK4'            # PK4 (2 pages): the exit ticket keeps its own height
-        level, t, pages, over0 = _plan(M, cap)            # plan for the cap, at the lowest squeeze level that fits it
+        level, t, pages, over0 = _plan(M, cap if sq else 10 ** 6)   # no squeeze on the first pass
         alone = M.exit is not None and len(pages[-1]) < 2
         ok = not over0 and len(pages) <= cap and not alone
-        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, mc, wd, r)
+        score = (0 if ok else 1, len(pages) + (100 if over0 else 0), alone, sq, mc, wd, r)
         if best is None or score < best[0]: best = (score, keep, wedo, M, level, t, pages, mc)
         if ok: break
     _, keep, wedo, M, level, t, pages, mcomp = best
