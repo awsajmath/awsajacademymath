@@ -6,10 +6,10 @@
   "checked": "2026-11-25 01:34"
  },
  "G1_10s_and_1s_on_the_number_line_to_100": {
-  "hash": "7cf193aba09f746c1a865807656817a3a857fede695c18705a73f210534979c6",
+  "hash": "d399b485ccb63c2a34f9249234d3bcc568f62ba29f48b253de765bd51b0d0e2f",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:18"
+  "checked": "2026-11-25 02:44"
  },
  "G1_10s_on_the_number_line_to_100": {
   "hash": "3e74bae3cca1ac3288adc3b761ad05be48dc41d2ff6d8e28b1c2c7948733af91",
@@ -202,24 +202,24 @@
   "checked": "2026-11-25 02:41"
  },
  "K_Addition_add_more": {
-  "hash": "a7514a565a5a565a7c4640b4c91de1b257262fbc3a13ff5a9f2ebdf847873038",
+  "hash": "77b2e7fba00c5f1ded7412778e52f6ff66b1f13dce537d9bda6c72fdf949c78b",
   "pass": false,
   "reasons": [
    "layout: 5 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 2 overflow: problem runs past the side of the page; p4 You Do 1 center: answer line off center: 3.5 mm left, 0.2 mm right ...)"
   ],
-  "checked": "2026-11-25 02:16"
+  "checked": "2026-11-25 02:43"
  },
  "G1_Compare_numbers": {
-  "hash": "a1a69bb940d1d371a1f41438290f598f645d6aed586eee5f3b7fbe857455986c",
+  "hash": "c7c820e6303455cb2c12b1d8c2e8049cf9055dc59b1f7bb84f6143f5936a1ffb",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:19"
+  "checked": "2026-11-25 02:44"
  },
  "G1_Estimate_numbers_on_a_number_line": {
-  "hash": "6c27b147c64019fec853a7ac2a33d238bc9cdd04cb3cf0b5171c1d7e3ce49e96",
+  "hash": "7eb7c986dd612ddcb686d977e6d8ada3ecdbb712ba98efb54623fe7d79d8254f",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:45"
  },
  "PK_1_more": {
   "hash": "23476a105e8acd15ebafefa40331c632297ce10b9c3ad3c01ec926e4f9afb9ac",
@@ -526,26 +526,26 @@
   "checked": "2026-11-25 02:42"
  },
  "K_Addition_add_together": {
-  "hash": "f4e1b30217449a9993f27f55aa015748d3164b85f27e7f5d59b3248926c1488a",
+  "hash": "0c9a7018212d5d5c523227e00e02e4c62c5bd730c276b5328f66c00cef5e80e1",
   "pass": false,
   "reasons": [
    "layout: 6 FAIL (p2 I Do 2 overflow: problem runs past the side of the page; p3 We Do 2 overflow: problem runs past the side of the page; p4 You Do 4 overflow: problem runs past the side of the page ...)"
   ],
-  "checked": "2026-11-25 02:16"
+  "checked": "2026-11-25 02:43"
  },
  "G1_Count_faces_on_3D_shapes": {
-  "hash": "d9c01ea169a18e32799e00a20dd92a3f51ac4d16a2ac115ab25c2d14bdb6d68a",
+  "hash": "f94dbd3e6648997e7ebbad0a35dd23d979468241b0eb140d96cc200b8e566a25",
   "pass": false,
   "reasons": [
    "layout: 1 FAIL (p1 Warm-up 4 num-size: digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more))"
   ],
-  "checked": "2026-11-25 02:19"
+  "checked": "2026-11-25 02:44"
  },
  "G1_Lines_of_symmetry_on_shapes": {
-  "hash": "71dc047f17412bd806d9e3431e0f4d253d0203c6207f0ca6c58978ed9fca101d",
+  "hash": "ad92ac7ca0f06fb2b2b969e900a5706c5bcde1850749d5de6dafd9e788e2923a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:45"
  },
  "G5_2_step_function_machines": {
   "hash": "c05fea570f03643808c9a1824efb8790641600d482d06ffcc44bf6216600dc98",
@@ -868,10 +868,10 @@
   "checked": "2026-11-25 02:23"
  },
  "G1_Draw_2D_shapes": {
-  "hash": "53416a67f730556ad9519a2db48c12ac5c7caa96ee32737292712c4df0a58b9f",
+  "hash": "4d6c7f812d8933168ff5a308325f4ed074ee6a50f574fc5fb0ffe4df0366b83a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:20"
+  "checked": "2026-11-25 02:45"
  },
  "PK_Combine_shapes_with_4_sides": {
   "hash": "91522076761b7686cbff4dad7861789905e9d06cbb078aebf19849b6e2e5a78b",
@@ -995,22 +995,22 @@
   "checked": "2026-11-25 02:41"
  },
  "G1_Count_in_2s_5s_and_10s": {
-  "hash": "cda5a7b698aaaa666ea767231097d6487ae7a688ffd976e3b5ec604a9c3eee9c",
+  "hash": "3f4061bc6b741a56628c78fc4913b8c04e02679305c90cc7727801e0a0ee6955",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:20"
+  "checked": "2026-11-25 02:44"
  },
  "K_Estimate_on_a_number_line_to_50": {
-  "hash": "61505db8a0772fb064ae2ef40e053596ef08f01466f0a0a633ba9d5bc40441a1",
+  "hash": "312788d808568dddf3659d3b640d4e9a737e5f0e552582cf6dab458e9ecb57eb",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:18"
+  "checked": "2026-11-25 02:44"
  },
  "G1_Sort_2D_shapes": {
-  "hash": "23e7b66bf96d5b9633a6042eb73384351628083344f3cd28e73c03a2b3bd2290",
+  "hash": "15f1cadedf173a7c215fc2545a01830b34d4c5ef66038020ab149744253e5865",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:45"
  },
  "PK_Build_numbers_beyond_10_14_20": {
   "hash": "3cf78c6458d2d12de646c042d94a9e1aae315099272f354ad5c3c65c24a4d95f",
@@ -1810,72 +1810,68 @@
   "checked": "2026-11-25 02:39"
  },
  "K_Addition_problems": {
-  "hash": "ff70a9a4d1fe57629bff3e6744d17c019191b50341993f83f43021b154519376",
+  "hash": "912a03d7806a921de9c92db98a2f4a0ddfc26bae6837de9f804653a93cd2a729",
   "pass": false,
   "reasons": [
    "layout: 4 FAIL (p0  pages: 6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p4 We Do 2 center: picture off center: 1.9 mm left, -12.8 mm right; p0  pages: renderer could not keep the sheet within its page cap ...)"
   ],
-  "checked": "2026-11-25 02:17"
+  "checked": "2026-11-25 02:43"
  },
  "K_The_number_line_to_100": {
-  "hash": "86099c03ef030dbbdf501168191515465d41b2de0e5e672c54555a2cfb2ee1c6",
+  "hash": "dac24f95e4ccbee93dfc063581f2bf6ad471e4a2057c8da46b8499044b52b10c",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:18"
+  "checked": "2026-11-25 02:44"
  },
  "G1_10_more_10_less": {
-  "hash": "51ddccc359720464008a7080622d11709bf0a14cf3e6627be61cfde31fe2a4bf",
+  "hash": "b5a7d6f926dbf03a6f0c6f5bc57a1a7c7e10d11253b7b24b75038e007f9b1511",
   "pass": false,
   "reasons": [
    "layout: 9 FAIL (p1 Check A num-size: digits 4.6 mm tall beside 18.0 mm boxes (ratio 0.26, want 0.5 or more); p3 I Do 2 num-size: digits 7.0 mm tall beside 18.8 mm boxes (ratio 0.37, want 0.5 or more); p3 We Do 1 num-size: digits 7.0 mm tall beside 18.8 mm boxes (ratio 0.37, want 0.5 or more) ...)"
   ],
-  "checked": "2026-11-25 02:19"
+  "checked": "2026-11-25 02:44"
  },
  "G1_Count_sides_on_2D_shapes": {
-  "hash": "0aded6071b09adb10250efc099b4dc7d55dd2b5a83318dc2815f759ddc9b5883",
+  "hash": "c6512ba2469b7faf3b5cfc6fa95fb684074cae9af3bd8e2c9957663576b91e33",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:20"
+  "checked": "2026-11-25 02:44"
  },
  "G1_Count_vertices_on_2D_shapes": {
-  "hash": "f64dc42cb432ba01357ed14c8ae5db04b517a5f8cd436c835e6c2878e0238c63",
+  "hash": "ca509c90636450198979dfe9910540227edf79a455ba03121dcacb3c60b659db",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:45"
  },
  "G2_Add_and_subtract_on_a_number_line": {
-  "hash": "823751b2cff40613846f639485f3d5f7a11ea78544c4a4f0a2b6af8bf1132823",
+  "hash": "2329d15b4d25ce60814e7df2df017634dab0439926cf575286f0ef80478b01df",
   "pass": false,
   "reasons": [
-   "fraction: 1 slash fraction(s) (slides: \"1/2\" in \"Color 1/2 of the bar.\")",
-   "layout: not checked (fix the above first)"
+   "layout: 5 FAIL (p2 I Do 1 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more); p3 I Do 2 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more); p1 Extra You Do 5 num-size: digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more) ...)"
   ],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:45"
  },
  "G2_Apply_number_bonds_within_10": {
-  "hash": "dc10ca184ea4ea7dd55c751e63bf6c084000e38c86d8007491b6d3c5904346f2",
-  "pass": false,
-  "reasons": [
-   "fraction: 4 slash fraction(s) (slides: \"1/2\" in \"the fraction that is shaded: 1/2, 1/3 or 1/4?\"; slides: \"1/3\" in \"fraction that is shaded: 1/2, 1/3 or 1/4?\" ...)",
-   "layout: not checked (fix the above first)"
-  ],
-  "checked": "2026-11-25 02:21"
+  "hash": "c070a5bddcb346f428d7bdd62ceb69cc52b89331e93c5c8d18fdf40fd028abd2",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 02:46"
  },
  "G1_Mixed_addition_and_subtraction": {
-  "hash": "1f5a03d63b0dc0de95b4f58b4b55a721004450e51c2d4f7cc8720167083cf1ef",
+  "hash": "9a50b61e263f0a6b32c2256e3070ec7c9f67bc7a5a40317a98c1d4a021fee095",
   "pass": false,
   "reasons": [
    "layout: 5 FAIL (p1 Check C center: answer line off center: 20.9 mm left, 1.9 mm right; p2 I Do 1 space: picture uses 45% of the free height in its cell (26 of 57 mm): scale it up; p3 We Do 1 space: picture uses 49% of the free height in its cell (30 of 61 mm): scale it up ...)"
   ],
-  "checked": "2026-11-25 02:22"
+  "checked": "2026-11-25 02:46"
  },
  "G2_Estimate_on_a_number_line_to_1000": {
-  "hash": "024a520d1e7e60df1133b19a39f9838a66f528e999e541fafd7539ea29fcb5db",
+  "hash": "6248e53986372fabc5854fc1123a01aeafff0d6d9d1f7aef664449a67eca422f",
   "pass": false,
   "reasons": [
-   "layout: 5 FAIL (p1 Check B calc: option A cell: 42% of the cell is not grid paper (over 35%); p1 Check C calc: option A cell: 42% of the cell is not grid paper (over 35%); p0 You Do 2 text: slash fraction \"300 / 400\" (fractions are always stacked) ...)"
+   "layout: 3 FAIL (p1 Check B calc: option A cell: 42% of the cell is not grid paper (over 35%); p1 Check C calc: option A cell: 42% of the cell is not grid paper (over 35%); p1 Extra You Do 3 space: picture uses 50% of the free height in its cell (24 of 48 mm): scale it up)"
   ],
-  "checked": "2026-11-25 02:22"
+  "checked": "2026-11-25 02:46"
  },
  "G2_Number_line_to_100": {
   "hash": "ab6bb98c140807aab62b298a136052a4b57810fb2b1eb9e99f43a95a9c8afecf",
@@ -1884,27 +1880,26 @@
   "checked": "2026-11-25 02:23"
  },
  "G2_Odd_and_even_numbers": {
-  "hash": "48efaddf8cb65988754ba379367a7fa9d4b56861d3a096d818cb5069773c3a00",
+  "hash": "9b3684fa6e02b563a13de1f1fe78f59ffb1d18897334963c17f6e9c57ee5c0d8",
   "pass": false,
   "reasons": [
    "layout: 7 FAIL (p3 We Do 2 overflow: problem runs past the side of the page; p1 Check A num-size: digits 6.6 mm tall beside 17.0 mm boxes (ratio 0.39, want 0.5 or more); p3 We Do 2 center: answer line off center: 41.4 mm left, 11.0 mm right ...)"
   ],
-  "checked": "2026-11-25 02:22"
+  "checked": "2026-11-25 02:46"
  },
  "G2_Subtract_two_numbers_across_a_10": {
-  "hash": "78f0a87725a1aaf1006a6ad7aac45c6a36dc81e4957c598ba845f9e3d7ab01ee",
+  "hash": "4426add16c1b99d412b2e8608ba46fafd526ab62a2cc7942e74d8d4c76d84cf4",
   "pass": false,
   "reasons": [
-   "fraction: 10 slash fraction(s) (slides: \"1/2\" in \"ions What fraction is shaded: 1/2 or 1/4? 3 Count in 50s Count\"; slides: \"1/4\" in \"at fraction is shaded: 1/2 or 1/4? 3 Count in 50s Count in 50s:\" ...)",
-   "layout: not checked (fix the above first)"
+   "layout: 6 FAIL (p2 I Do 1 overflow: problem runs past the side of the page; p3 I Do 2 overflow: problem runs past the side of the page; p2 I Do 1 overflow: part of the problem crosses its cell edge by 3.0 mm ...)"
   ],
-  "checked": "2026-11-25 02:23"
+  "checked": "2026-11-25 02:46"
  },
  "G2_Reasoning_about_multiplication": {
-  "hash": "b2972fbb1f0c597970ec347a40b2c048ca8db1407c19d482b1e393822de0df1b",
+  "hash": "6941ca6e8923454e4eb5ea6b52ef63dced608f60a47240d2511fe4b5e03994bf",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:23"
+  "checked": "2026-11-25 02:46"
  },
  "G3_Estimate_on_a_number_line_to_10000": {
   "hash": "3118aeee18ef9d853a85ddb580d68a021ec6bc42294aedec6cf96c133f35c6a4",
@@ -2371,19 +2366,18 @@
   "checked": "2026-11-25 02:41"
  },
  "K_Count_in_10s": {
-  "hash": "05ac82f90ecb658985d88d5e2accee0e97c5397675c35b7a933df88d10483c93",
+  "hash": "51b6b6f80e9a585afe29fc61e210a0faa495e559e9197152a9d08e0c2af4618a",
   "pass": true,
   "reasons": [],
-  "checked": "2026-11-25 02:17"
+  "checked": "2026-11-25 02:43"
  },
  "G2_Complements_to_100": {
-  "hash": "7c426568532b890b9f07fe2b26cbb4f3d441806c84cd8c486c7c99b74525e349",
+  "hash": "62c7dfd1a6e0bd39469203d4a3264bf9b4d74e5fbe86a47881f9a29baf6e1937",
   "pass": false,
   "reasons": [
-   "fraction: 1 slash fraction(s) (slides: \"3/4\" in \"3/4\")",
-   "layout: not checked (fix the above first)"
+   "layout: 1 FAIL (p1 Check C calc: option A cell: 42% of the cell is not grid paper (over 35%))"
   ],
-  "checked": "2026-11-25 02:21"
+  "checked": "2026-11-25 02:46"
  },
  "G4_Common_factors": {
   "hash": "d4d1e6e7643ad34492c4f29f09d1223c3a0c9e61c2826e4fc8fdbf9ce6bb9177",
