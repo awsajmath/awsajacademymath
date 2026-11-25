@@ -14,7 +14,7 @@ WARM4 = [
     calc("12 × 4 =", "48", "Multiply", "fluency"),
     Wm(f'Each cube is 1 cm³. Find the volume.{vis(cuboid(3, 2, 2, s=30))}{big("{B} cm³")}', "12 cm³", "Each cube is 1 cm³. Find the volume.",
        "Volume", "last week"),
-    Wm(big(sf(1, 2) + " + " + sf(1, 4) + " = " + sf("{B}", 4)), "3", "1/2 + 1/4 = ?/4", "Fractions", "last month"),
+    Wm(big(sf(1, 2) + " + " + sf(1, 4) + " = " + sf("{B}", 4)), "3", "1/2 + 1/4 = ___ fourths", "Fractions", "last month"),
     calc("3.25 − 1.1 =", "2.15", "Decimals", "last term"),
 ]
 

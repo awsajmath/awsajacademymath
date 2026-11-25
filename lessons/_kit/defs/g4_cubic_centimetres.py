@@ -32,7 +32,7 @@ WARM4 = [
     Wm(f'Count the squares. Write the area.{vis(grid_shape(5, 3, [(0, 0), (4, 0), (4, 2), (2, 2), (2, 3), (0, 3)], curved=False, cell=36, scale=None)[0])}'
        f'{big("{B} cm²")}', "10 cm²", "Count the squares. Write the area.", "Area", "last week"),
     calc("345 + 278 =", "623", "Add", "last term"),
-    Wm(big(sf(2, 5) + " + " + sf(1, 5) + " = " + sf("{B}", 5)), "3", "2/5 + 1/5 = ?/5", "Fractions", "last month"),
+    Wm(big(sf(2, 5) + " + " + sf(1, 5) + " = " + sf("{B}", 5)), "3", "2/5 + 1/5 = ___ fifths", "Fractions", "last month"),
 ]
 
 L = dict(

@@ -62,7 +62,7 @@ WARM4 = [
     calc("0.6 + 0.3 =", "0.9", "Decimals", "last month"),
     Wm(f'Find the perimeter.{vis(rect_lab(6, 4, w=240, hpx=110))}{big("{B} cm")}', "20 cm", "A rectangle is 6 cm long and 4 cm wide. Find the perimeter.",
        "Perimeter", "last week"),
-    Wm(big(sf(2, 3) + " = " + sf("{B}", 6)), "4", "2/3 = ?/6", "Fractions", "last term"),
+    Wm(big(sf(2, 3) + " = " + sf("{B}", 6)), "4", "2/3 = ___ sixths", "Fractions", "last term"),
 ]
 
 L = dict(
