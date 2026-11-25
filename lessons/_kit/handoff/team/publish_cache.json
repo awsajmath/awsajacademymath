@@ -249,13 +249,13 @@
   "checked": "2026-11-24 22:51"
  },
  "G4_Multiply_divide_multiples_of_10_basic_facts": {
-  "hash": "2a608326c6cc6a1891201b8702db469defcda72077705c4712386e0a00dbb870",
+  "hash": "51d9ce1022cc8a2310d3b539e2936c9d58d035d8167761b872ec3a5aac0db03d",
   "pass": false,
   "reasons": [
-   "fraction: 10 slash fraction(s) (slides: \"3/8\" in \"− 23,450 = 4 Fractions Find 3/8 + 4/8. 3 8 4 8 Warm-up answ\"; slides: \"4/8\" in \"450 = 4 Fractions Find 3/8 + 4/8. 3 8 4 8 Warm-up answers Mu\" ...)",
+   "fraction: 3 slash fraction(s) (slides: \"3/8\" in \"Find 3/8 + 4/8.\"; slides: \"4/8\" in \"Find 3/8 + 4/8.\" ...)",
    "layout: not checked (fix the above first)"
   ],
-  "checked": "2026-11-24 20:58"
+  "checked": "2026-11-25 01:35"
  },
  "PK_My_day_and_night": {
   "hash": "69ba8072888cd0684f08c477bb6e10fcece710b923ea6eb35758c10b17d07469",
@@ -2130,12 +2130,12 @@
   "checked": "2026-11-24 23:08"
  },
  "G5_Add_and_subtract_decimals": {
-  "hash": "c315ceb2d8c5c274beed75620197df9b8ac7668fb06372e8263bea37e22472ae",
+  "hash": "47bf876a60e4de3c13b00e970a3d1ab9524e66d6b484713a54f37df54fca22ad",
   "pass": false,
   "reasons": [
-   "layout: 1 FAIL (p5 You Do 6 center: picture off center: 1.9 mm left, 4.9 mm right)"
+   "layout: 4 FAIL (p3 We Do 2 overflow: problem runs past the side of the page; p3 We Do 2 center: answer line off center: 30.3 mm left, 20.4 mm right; p3 We Do 2 overflow: part of the problem crosses its cell edge by 5.6 mm ...)"
   ],
-  "checked": "2026-11-24 23:08"
+  "checked": "2026-11-25 01:35"
  },
  "G4_Short_division": {
   "hash": "574eee668e747aa5e5a61312875c9a5eaa2b916c6cc36f3f49f0aba531fc1757",
@@ -2684,5 +2684,36 @@
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 01:34"
+ },
+ "G4_Multiplicative_comparison_times_as_many": {
+  "hash": "9981346a3b4a35f6f47483ba58514dea1257fc0dcf4fe424d3ff71617744a324",
+  "pass": false,
+  "reasons": [
+   "layout: 1 FAIL (p1 Check C num-size: digits 6.8 mm tall beside 15.0 mm boxes (ratio 0.45, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 01:35"
+ },
+ "G4_Multiplicative_comparison_word_problems": {
+  "hash": "23ebb32669a8bcd429544b17fb3767a6884f6f17fb0a67edbbde829e09e4b2d7",
+  "pass": false,
+  "reasons": [
+   "layout: 3 FAIL (p2 I Do 2 num-size: digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more); p3 We Do 2 num-size: digits 5.0 mm tall beside 15.6 mm boxes (ratio 0.32, want 0.5 or more); p3 We Do 3 num-size: digits 4.0 mm tall beside 15.6 mm boxes (ratio 0.26, want 0.5 or more))"
+  ],
+  "checked": "2026-11-25 01:35"
+ },
+ "G4_Prime_numbers": {
+  "hash": "f4b5e1e709b6fd1968957e7a2ab1437020b857b6ade783bcde0005453749fab8",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:35"
+ },
+ "G5_Common_multiples": {
+  "hash": "0b82968382af1548b7cef0e335c22a6f9014a29adacec4bc6ac61a82a29c4443",
+  "pass": false,
+  "reasons": [
+   "fraction: 4 slash fraction(s) (slides: \"2/3\" in \"fraction is equal to 1 half: 2/3, 3/6 or 3/5?\"; slides: \"3/6\" in \"tion is equal to 1 half: 2/3, 3/6 or 3/5?\" ...)",
+   "layout: not checked (fix the above first)"
+  ],
+  "checked": "2026-11-25 01:35"
  }
 }
