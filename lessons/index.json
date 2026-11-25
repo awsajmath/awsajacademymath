@@ -169,7 +169,8 @@
    "title": "Count vertices on 2D shapes",
    "path": "lessons/g1-count-vertices-on-2d-shapes/",
    "sheet": "lessons/g1-count-vertices-on-2d-shapes/sheet.pdf",
-   "slides": 16,
+   "extra": "lessons/g1-count-vertices-on-2d-shapes/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
    "ccss": "1.G.A.1"
   },
@@ -756,7 +757,8 @@
    "title": "Equivalent fraction families",
    "path": "lessons/g3-equivalent-fraction-families/",
    "sheet": "lessons/g3-equivalent-fraction-families/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g3-equivalent-fraction-families/extra.pdf",
+   "slides": 22,
    "wrm": "WRM Year 4 · Spring Block 3 · Step 10",
    "ccss": "3.NF.A.3.B, 4.NF.A.1"
   },
@@ -1582,7 +1584,8 @@
    "title": "The first quadrant",
    "path": "lessons/g5-the-first-quadrant/",
    "sheet": "lessons/g5-the-first-quadrant/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g5-the-first-quadrant/extra.pdf",
+   "slides": 18,
    "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
    "ccss": "5.G.A.1, 5.G.A.2"
   },
@@ -2407,6 +2410,17 @@
    "ccss": "K.OA.A.1"
   },
   {
+   "id": "PK_Doubles_to_10_make_a_double",
+   "grade": "PK",
+   "title": "Doubles to 10 (make a double)",
+   "path": "lessons/pk-doubles-to-10-make-a-double/",
+   "sheet": "lessons/pk-doubles-to-10-make-a-double/sheet.pdf",
+   "extra": "lessons/pk-doubles-to-10-make-a-double/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 12",
+   "ccss": "K.OA.A.1"
+  },
+  {
    "id": "PK_Even_and_odd_sharing",
    "grade": "PK",
    "title": "Even and odd sharing",
@@ -2723,6 +2737,17 @@
    "slides": 15,
    "wrm": "WRM Reception · Spring Block 1 · Step 1",
    "ccss": "K.CC.A.3, K.CC.B.4"
+  },
+  {
+   "id": "PK_Make_arrangements_of_10",
+   "grade": "PK",
+   "title": "Make arrangements of 10",
+   "path": "lessons/pk-make-arrangements-of-10/",
+   "sheet": "lessons/pk-make-arrangements-of-10/sheet.pdf",
+   "extra": "lessons/pk-make-arrangements-of-10/extra.pdf",
+   "slides": 17,
+   "wrm": "WRM Reception · Spring Block 5 · Step 9",
+   "ccss": "K.CC.B.5, K.OA.A.3"
   },
   {
    "id": "PK_Make_pairs_odd_and_even",

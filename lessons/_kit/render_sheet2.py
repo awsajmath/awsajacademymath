@@ -267,6 +267,8 @@ body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * 
 .warmrow.w4 .cell.hasgrid { display: flex; }
 .warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
 .warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwl > .vis { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); } .pw.pwl > .pwork { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); }
+.cell.sidel { display: flex; flex-direction: column; } .cell.sidel > .pw { flex: 1 1 auto; }
 .pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
 .pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
 .cell.stack > .vis { flex: 1 1 auto; }
@@ -610,6 +612,28 @@ def tighten_svgs(html):
     return ''.join(out)
 
 
+def side_lines(cell):
+    """A full-width cell with a picture and 2 or more answer lines: the picture on the left (58%) where it can grow,
+    the answer lines in a column beside it (42%). Returns None when the lines would not fit that column at full size."""
+    if re.search(r'class="[^"]*\b(mstep|stack|calcA|hasgrid)\b', cell[:300]) or 'class="pw' in cell: return None
+    m = re.match(r'(<div\b[^>]*class="[^"]*"[^>]*>)(.*)</div>$', cell, re.S)
+    if not m: return None
+    parts = _children(m.group(2))
+    vis = [i for i, (k, x) in enumerate(parts) if x.startswith('<div class="vis"')]
+    lines = [i for i, (k, x) in enumerate(parts) if re.match(r'<p class="(?:frame|big)', x)]
+    if len(vis) != 1 or len(lines) < 2 or min(lines) < vis[0]: return None
+    rest = [x for i, (k, x) in enumerate(parts) if i not in lines and i != vis[0]]
+    if any(re.match(r'<(?:div|p)\b', x) and not re.match(r'<div class="(?:qh|gapfill)', x) for x in rest): return None
+    work = ''.join(parts[i][1] for i in lines)
+    F0 = ANS_H.get(GRADE, 15) / 1.35
+    side, ok = _answers(work, GRADE, 68)
+    fs = [float(x) for x in re.findall(r'class="ans[^"]*" style="font-size:(?:calc\()?([0-9.]+)mm', side)]
+    if not ok or (fs and min(fs) < .7 * F0): return None
+    head = ''.join(x for x in rest if not x.startswith('<div class="gapfill"'))
+    return (m.group(1).replace('class="', 'class="sidel ', 1) + head +
+            f'<div class="pw pwl">{parts[vis[0]][1]}<div class="pwork">{side}</div></div></div>')
+
+
 def flexcells(html):
     """wrap the loose inline content at the top level of every problem cell in <div class="qtxt">."""
     out, pos = [], 0
@@ -775,7 +799,8 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
                 c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             if FULL.match(c):
                 if pend: out.append(pend); pend = []
-                out.append([_num_space(_answers(c, G_, 164)[0], G_, avail=172, hmax=64)])
+                sl = side_lines(c)                          # a picture with 2+ answer lines: lines in a column beside it
+                out.append([_num_space(sl if sl else _answers(c, G_, 164)[0], G_, avail=100 if sl else 172, hmax=64)])
             else:
                 pend.append(_num_space(half, G_, avail=84, hmax=60))
                 if len(pend) == per: out.append(pend); pend = []
