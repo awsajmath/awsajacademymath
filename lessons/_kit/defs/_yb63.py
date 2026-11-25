@@ -465,3 +465,30 @@ def thermo_h(t, lo=-10, hi=10, unit=None, w=560, fs=26, label_every=1, name=None
             b += T(x, y0 + th + 18 + fs, ns(v), fs, "700" if v == 0 else "400")
     b += T(X(hi) + 30, y0 + th + 18 + fs, "°C", fs, anchor="start")
     return nc(svg._svg(round(X(hi) + 30 + fs * 1.6), round(y0 + th + 26 + fs), b))
+
+
+def dnl2(top, bot, labels, w=560, fs=34, lab_w=None, gap=90):
+    """a double number line for ratios: labels = (top name, bottom name) in a left column; top / bot = values at
+    equal marks (None = an empty box to write in)."""
+    lab_w = lab_w or max(len(labels[0]), len(labels[1])) * fs * 0.56 + 16
+    n = len(top)
+    x0, x1 = lab_w + 24, w - fs * 0.95 - 10
+    yt = fs + 18
+    yb = yt + gap
+    b = ""
+    for y, name in ((yt, labels[0]), (yb, labels[1])):
+        b += f'<line x1="{x0 - 10}" y1="{y}" x2="{x1 + 10}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+        b += T(lab_w, y + fs * 0.36, name, fs, fill=BLU, anchor="end")
+    bw, bh = fs * 1.9, fs * 1.35
+    for i in range(n):
+        x = x0 + (x1 - x0) * i / max(n - 1, 1)
+        for y, v, above in ((yt, top[i], True), (yb, bot[i], False)):
+            b += f'<line x1="{x:.1f}" y1="{y - 10}" x2="{x:.1f}" y2="{y + 10}" stroke="{INK}" stroke-width="2.5"/>'
+            ty = y - 16 if above else y + 16 + fs
+            if v is None:
+                by = y - 14 - bh if above else y + 14
+                b += f'<rect x="{x - bw / 2:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="white" stroke="{INK}" stroke-width="2.2"/>'
+            else:
+                b += T(x, ty, v, fs)
+    out = svg._svg(w, round(yb + 20 + fs * 1.4), b)
+    return W(out) if (None in top or None in bot) else nc(out)
