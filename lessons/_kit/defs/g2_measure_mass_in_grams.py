@@ -1,0 +1,194 @@
+"""Grade 2 · Measure mass in grams.
+Sources: WRM Y3 Spring Block 4 (Mass and capacity) Step 2 teaching slides, worksheet, answers, true or false, TA
+pre-teach and its Guide D teaching guide (Curriculum Hub). Mass is how heavy something is; we measure it in grams (g).
+A dial scale is a number line bent into a circle: find the start and the end, count the intervals, work out what 1
+interval is worth (50 ÷ 5 = 10), then count on to the arrow; halfway between 600 g and 700 g is 650 g. Balance scales:
+level means equal, so total the weights. Kilograms wait for the next step. Pictures are our own: dial scales with an
+object on the pan, a level balance with weights. CCSS test items (3.MD.A.2): a one-step mass word problem in grams
+(164 g − 96 g) and a best-estimate multiple choice. Test formats: multiple choice, column subtraction, True / False
+with "Explain", a 2-step word problem with its own working grid. Year build yb68."""
+from defs._yb68_m import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, nline, jugw, dscale,
+                          wbal, col_sum, W)
+
+DIAL = lambda v, mx=1000, st=100: {"k": "scale", "mode": "dial", "value": v, "max": mx, "step": st, "minor": 2, "unit": "g"}
+NL = lambda to, step: {"k": "numberline", "from": 0, "to": to, "step": step, "labels": "all"}
+BARP = lambda w, p: {"k": "barmodel", "mode": "partwhole", "whole": w, "parts": p, "unit": "g"}
+
+D1000 = dict(maxv=1000, major=100, minor=50, r=150, fs=28)
+D1000b = dict(maxv=1000, major=100, minor=100, r=150, fs=28)
+D500 = dict(maxv=500, major=50, minor=10, r=150, fs=28)
+
+WARM4 = [
+    calc("7 × 4 =", "28", "Multiplication facts", "fluency"),
+    Wm(wq("Read the jug.", jugw(300, h=220, w=110, fs=26)) + fr("{B} mL"), "300 mL", "Read the jug. How many milliliters?", "Capacity", "last week"),
+    calc("48 ÷ 4 =", "12", "Divide 2-digit numbers", "last month"),
+    calc("352 + 140 =", "492", "Add 3-digit numbers", "last term"),
+]
+
+L = dict(
+    id="G2_Measure_mass_in_grams", warm_h=30, check_h=46,
+    tools=["scale", "numberline", "barmodel", "column"],
+    grade="Grade 2",
+    title="Measure mass in grams",
+    ican="I can read a scale and measure mass in grams.",
+    ccss="3.MD.A.2",
+    wrm="WRM Year 3 · Spring Block 4 · Step 2",
+    prereq=[
+        dict(q=wq("Write the number at the arrow.", nline(0, 100, 10, label_list=[0, 100], arrows=[(60, "")], w=560, fs=30)) + fr("{B}"),
+             a="60", slide="The line goes from 0 to 100 in 10s. What number is at the arrow?"),
+        dict(q=wq("Count on in 50s.") + fr("100, 150, 200, {B}, {B}"), a="250, 300", slide="100, 150, 200, ___, ___"),
+        calc("50 ÷ 5 =", "10", "Divide", "check"),
+    ],
+    intro=dict(
+        vocab=[("mass", "how heavy something is"), ("gram", "a unit of mass: g"), ("interval", "1 gap between 2 marks on a scale")],
+        svg=dscale("melon", 300, **D1000b),
+        rule="Find the start and the end. Count the intervals. Find what 1 interval is worth. Then count on to the arrow.",
+        stem="There are ___ intervals. The scale counts up in ___s. The mass is ___ g.",
+    ),
+    ido=[
+        dict(prompt="What is the mass of the melon?", svg=dscale("melon", 300, **D1000b), work=fr("{B} g"), a="300 g",
+             notes="The scale goes from 0 g to 1,000 g in 100s. Count 100, 200, 300. The arrow is on 300: 300 g."),
+        dict(prompt="What is the mass of the apples?", svg=dscale("apple", 650, **D1000), work=fr("{B} g"), a="650 g",
+             notes="The arrow is halfway between 600 and 700. Halfway is 650: 650 g."),
+        dict(prompt="What is the mass of the box? Find 1 interval first.", svg=dscale("book", 30, **D500),
+             work=frs("50 ÷ 5 = {B} g", "The mass is {B} g"), a="10 g; 30 g",
+             notes="From 0 to 50 there are 5 intervals. 50 ÷ 5 = 10, so it counts in 10s: 10, 20, 30. 30 g."),
+    ],
+    wedo=[
+        dict(prompt="What is the mass of the rice?", svg=dscale("rice", 800, **D1000), work=fr("{B} g"), a="800 g"),
+        dict(prompt="What is the mass of the book?", svg=dscale("book", 170, **D500), work=fr("{B} g"), a="170 g"),
+        dict(prompt="The apples have a mass of 650&nbsp;g. Draw an arrow on the scale.", svg=W(dscale("apple", None, **D1000)),
+             a="An arrow halfway between 600 g and 700 g"),
+        dict(prompt="The scales balance. What is the mass of the apple?", svg=wbal(["apple"], ["100 g", "50 g", "50 g", "50 g"]),
+             work=fr("{B} g"), a="250 g (100 + 50 + 50 + 50)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="What is the mass of the can?", svg=dscale("can", 200, **D1000b), work=fr("{B} g"), a="200 g"),
+        dict(stars=1, prompt="What is the mass of the bag?", svg=dscale("bag", 450, **D1000), work=fr("{B} g"), a="450 g"),
+        dict(stars=1, wide=True, prompt="What is the mass of the eraser? Find 1 interval first.", svg=dscale("eraser", 60, **D500),
+             work=frs("1 interval = {B} g", "The mass is {B} g"), a="10 g; 60 g"),
+        dict(stars=2, prompt="What is the best estimate for the mass of an apple? Circle it.", work=mc(["2 g", "200 g", "2,000 g"]),
+             a="b) 200 g"),
+        dict(stars=2, prompt="Noor has 164&nbsp;g of dates. She eats 96&nbsp;g. How many grams are left?", svg=col_sum(164, 96, "−"),
+             work=fr("{B} g"), a="68 g"),
+        dict(stars=2, prompt="Tiny says: “The mass is 700&nbsp;g.” Circle True or False. Explain.", svg=dscale("melon", 650, **D1000),
+             work=TF + fr("{B} g"), a="False. The arrow is halfway between 600 g and 700 g: 650 g."),
+        dict(stars=3, prompt="3 equal boxes balance 100&nbsp;g and 50&nbsp;g. Find the mass of 1 box.", svg=wbal(["box", "box", "box"], ["100 g", "50 g"]),
+             work=frs("100 + 50 = {B} g", "{B} ÷ 3 = {B} g"), a="150 g; 150 ÷ 3 = 50 g", multistep=True),
+        dict(stars=3, prompt="Sara has 250&nbsp;g of rice. She buys 140&nbsp;g more. Then she uses 90&nbsp;g. How much rice is left?",
+             work=frs("250 + 140 = {B} g", "{B} − 90 = {B} g"), a="390 g; 390 − 90 = 300 g", multistep=True),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find 1 interval. Then find the mass.", svg=dscale("eraser", 40, **D500),
+             work=frs("1 interval = {B} g", "The mass is {B} g"), a="10 g; 40 g"),
+        dict(wide=True, prompt="The arrow is halfway between 600&nbsp;g and 700&nbsp;g. Find the mass.", work=fr("{B} g"), a="650 g"),
+    ],
+)
+L["student_intro"] = "In this lesson we will read scales. We measure mass in grams."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a real measuring jug for box 2, counters for box 3 and base 10 for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 2 · Measure mass in grams"
+L["guide_url"] = "https://drive.google.com/file/d/1i5E6JyXVtK1G_1kEsOGREe8_4ZALPBX7/view"
+L["guide"] = guide(
+    one="Mass is how heavy something is, measured in grams (g); we read a dial by working out 1 interval first: “There are ___ intervals. The scale counts up in ___s. The mass is ___ g.”",
+    dnm="find what 1 interval is worth before reading: (end − start) ÷ number of intervals. Not every mark is 100 g. Count the gaps, not the lines.",
+    model="A dial scale “unrolled” into a straight number line; then a level balance with weights.",
+    avoid="Kilograms and 1 kg = 1,000 g (next step); adding and subtracting masses as the main focus.",
+    strands=["multiplication facts (fluency)", "capacity (last week)", "divide 2-digit numbers (last month)", "add 3-digit numbers (last term)"],
+    checks=["The arrow is at 60.", "100, 150, 200, 250, 300.", "50 ÷ 5 = 10."],
+    gate="if students cannot find what 1 interval is worth on a straight number line, stay there first. A dial is a number line bent into a circle.",
+    vocab=[("mass", "how heavy something is"), ("gram", "a unit of mass: g"), ("interval", "1 gap between 2 marks on a scale")],
+    words=["“What are the start and the end of the scale?”", "“How many intervals? What is 1 interval worth?”",
+           "“Let's draw the dial as a straight number line.”", "“Count on from the number. Where does the arrow point?”"],
+    routine="Point to the start and the end, count the gaps, find 1 interval, count on to the arrow, say the mass with g.",
+    route=["Mass in grams: which is heavier?", "Dial in 100s: count 100, 200, 300.", "Halfway between 600 and 700: 650.",
+           "A dial in 10s: 50 ÷ 5 = 10.", "Count on from a number: 150, 160, 170.", "Last: a level balance, total the weights."],
+    ido_watch=["<b>Every mark is 100 g:</b> “Find the start and the end. How many gaps?”", "<b>Reads 700 for halfway:</b> “Halfway between 600 and 700 is …?”"],
+    talk="Partner A points to the start, the end and the arrow. Partner B says the stem: “The scale counts up in ___s. The mass is ___ g.”",
+    wedo_watch=["<b>Draws the arrow on 600 or 700:</b> “Halfway: between the 2 numbers.”", "<b>Counts only 100 g:</b> “Level means equal. Add every weight.”"],
+    stuck="Give the interval value (“each gap is 10 g”), let them count on, then ask them to explain.",
+    indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. 2-step problems have a grid to work on.",
+    skip="Protect: find 1 interval, read a 100s dial, read a 10s dial. Leave the balance sharing (★★★ 7) until dials are secure.",
+    exits=["10 g; 40 g.", "650 g."],
+    show="Show grapes on a dial with the arrow halfway between 600 g and 700 g. “Tiny says 700 g. True or false? Prove it.”",
+    stems="“There are ___ intervals.” “The scale counts up in ___s.” “The mass of the ___ is ___ g.” “The scales balance, so the masses are equal.”",
+    support="A real kitchen scale, 100 g and 50 g weights, a straight number line to 1,000, base 10.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: mass, gram and interval.",
+                      point="Mass is how heavy something is. A dial scale is a number line in a circle: the arrow points to the mass. We find what 1 interval is worth, then count on.",
+                      ell="Hold a melon and a pencil: “heavy”, “light”. Point to 1 gap on the dial: “interval”. Students echo.",
+                      student="“The scale counts up in 100s. The mass is 300 g.” Choral, partner, alone.",
+                      tier2="Put real objects on a kitchen scale. Trace the dial with a finger from 0.",
+                      watch="Students who count the lines, not the gaps. Response: “Put your finger in each gap and count.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we read a number line.", "0 to 100 in 10 gaps: each gap is 10. The arrow is on the 6th mark: 60.",
+          ["Each gap is 10.", "Count 10, 20 … 60."], "Frame: “The arrow is on ___.”", "Point to each mark and count in 10s.",
+          "Writing 6. Response: “Each gap is worth 10.”", tools=[NL(100, 10)]),
+        N("In this problem we count in 50s.", "Each step adds 50: 200, 250, 300.", ["Say the numbers.", "Add 50 each time."],
+          "Frame: “___ and 50 more is ___.”", "Number line in 50s.", "Writing 210. Response: “Add 50, not 10.”"),
+        N("In this problem we divide.", "Share 50 into 5 equal parts: 10 each. This is how we find 1 interval.", ["5 × 10 = 50.", "So 50 ÷ 5 = 10."],
+          "Frame: “50 ÷ 5 = ___.”", "5 tens shared into 5 groups.", "Writing 5. Response: “How many in each group?”"),
+    ],
+    "ido": [
+        N("In this problem we read a dial in 100s.", "The scale goes from 0 g to 1,000 g in 100s. The arrow is on 300: 300 g.",
+          ["Point to 0. Point to 1,000.", "Count in 100s to the arrow.", "300 g."], "Frame: “The scale counts up in 100s. The mass is ___ g.”",
+          "Draw the dial as a straight number line beside it.", "Writing 3. Response: “Each number is 100 g.”",
+          say="“What are the start and the end of the scale?”", tools=[DIAL(300)]),
+        N("In this problem we read halfway.", "The arrow is between 600 and 700, in the middle. Halfway is 650: 650 g.",
+          ["Find the 2 numbers: 600 and 700.", "The arrow is in the middle.", "Halfway is 650 g."], "Frame: “It is halfway between ___ and ___.”",
+          "Straight number line from 600 to 700 with the middle marked.", "Writing 700. Response: “Is it on 700 or before it?”", tools=[DIAL(650)]),
+        N("In this problem we find 1 interval.", "0 to 50 has 5 gaps. 50 ÷ 5 = 10, so each gap is 10 g. Count 10, 20, 30: 30 g.",
+          ["Start 0, end 50.", "5 gaps: 50 ÷ 5 = 10.", "Count in 10s: 30 g."], "Frame: “There are 5 intervals. The scale counts up in 10s.”",
+          "Put a finger in each gap and count.", "Counting 6 lines. Response: “Count the gaps, not the lines.”", tools=[DIAL(30, 500, 50)]),
+    ],
+    "wedo": [
+        N("In this problem we read a dial.", "Each number is 100 g. The arrow is on 800: 800 g.", ["Count in 100s.", "800 g."],
+          "Frame: “The mass is ___ g.”", "Trace the dial from 0 with a finger.", "Writing 8. Response: “Each number is 100 g.”", tools=[DIAL(800)]),
+        N("In this problem we count on in 10s.", "Each gap is 10 g. From 150, count 160, 170: 170 g.", ["Find 1 interval: 10 g.", "Start at 150.", "Count on: 160, 170."],
+          "Frame: “I start at 150 and count on in 10s.”", "Unroll: a number line from 150 to 200 in 10s.", "Writing 152. Response: “Each gap is 10 g.”",
+          tools=[DIAL(170, 500, 50)]),
+        N("In this problem we draw an arrow.", "650 g is halfway between 600 g and 700 g. Draw the arrow in the middle.",
+          ["Find 600 and 700.", "Find the middle.", "Draw the arrow to it."], "Frame: “650 is halfway between ___ and ___.”",
+          "Point to 600, point to 700, then the middle.", "Drawing it on 600. Response: “650 is more than 600.”", tools=[DIAL(650)]),
+        N("In this problem we read a balance.", "Level means equal. The weights are 100 + 50 + 50 + 50 = 250 g, so the apple is 250 g.",
+          ["Level: the same mass.", "Add the weights.", "250 g."], "Frame: “The scales balance, so the masses are equal.”",
+          "Real balance with weights.", "Writing 100. Response: “Add every weight.”"),
+    ],
+    "youdo": [
+        N("In this problem we read a dial in 100s.", "The arrow is on 200: 200 g.", ["Count in 100s.", "200 g."], "Frame: “The mass is ___ g.”",
+          "Trace from 0 with a finger.", "Writing 2. Response: “Each number is 100 g.”", tell="“Start at 0. Count in 100s.”", tools=[DIAL(200)]),
+        N("In this problem we read halfway.", "The arrow is halfway between 400 and 500: 450 g.", ["Find the 2 numbers.", "Halfway is 450 g."],
+          "Frame: “It is halfway between ___ and ___.”", "Straight number line from 400 to 500.", "Writing 500. Response: “Halfway, not on 500.”",
+          tell="“Look for halfway.”", tools=[DIAL(450)]),
+        N("In this problem we find 1 interval.", "0 to 50 has 5 gaps: 50 ÷ 5 = 10. Count 10, 20 … 60: 60 g.", ["50 ÷ 5 = 10.", "Count in 10s to the arrow.", "60 g."],
+          "Frame: “The scale counts up in 10s.”", "Finger in each gap.", "Writing 12 (counting gaps). Response: “Each gap is 10 g.”",
+          tell="“Find 1 interval first.”", tools=[DIAL(60, 500, 50)]),
+        N("In this problem we estimate.", "An apple is light, but not as light as a paper clip (1 g). 200 g is the best estimate.",
+          ["Think: a paper clip is about 1 g.", "An apple is much heavier.", "Circle b)."], "Frame: “An apple is about ___ g.”",
+          "Hold an apple and a 100 g weight.", "Circling 2 g. Response: “2 g is like 2 paper clips.”", tell="“Think of a real apple.”"),
+        N("In this problem we subtract mass.", "She eats some, so subtract: 164 − 96 = 68 g. Exchange 1 ten and 1 hundred.",
+          ["Ones: 4 − 6: exchange 1 ten.", "Tens: 5 − 9: exchange 1 hundred.", "68 g."], "Frame: “___ g are left.”",
+          "Base 10 on a place value mat.", "Writing 132 (smaller from larger). Response: “Can we take 6 from 4? Exchange.”",
+          tell="“Start with the ones. Exchange if you need to.”", tools=[{"k": "column", "op": "−", "a": 164, "b": 96}]),
+        N("In this problem we check Tiny.", "The arrow is halfway between 600 and 700, not on 700. The mass is 650 g.",
+          ["Find the 2 numbers.", "Halfway: 650 g.", "Circle False."], "Frame: “Tiny is wrong. The mass is ___ g.”",
+          "Straight number line from 600 to 700.", "Circling True. Response: “Is the arrow on 700?”", tell="“Look where the arrow is.”",
+          tools=[DIAL(650)]),
+        N("In this problem we share on a balance.", "The 3 boxes balance 150 g. Equal boxes: 150 ÷ 3 = 50 g each.",
+          ["Add the weights: 150 g.", "Share by 3: 50 g."], "Frame: “3 boxes are 150 g, so 1 box is ___ g.”",
+          "Share 15 tens into 3 groups: 5 tens each.", "Writing 150. Response: “That is 3 boxes. Find 1.”",
+          tell="“Find the total first. Then share.”", tools=[BARP(150, [50, 50, 50])]),
+        N("In this problem we do 2 steps.", "She buys more: 250 + 140 = 390 g. She uses some: 390 − 90 = 300 g.",
+          ["Step 1: 250 + 140 = 390.", "Step 2: 390 − 90 = 300."], "Frame: “First ___. Then ___.”",
+          "Bar model: 250 and 140 make the whole; then take 90.", "Answering 390. Response: “Then she uses 90 g.”",
+          tell="“Do 1 step at a time.”", tools=[BARP(390, [90, "?"])], reveals="Solves a 2-step mass problem."),
+    ],
+    "exit": [
+        N("In this problem we find 1 interval.", "50 ÷ 5 = 10 g. Count 10, 20, 30, 40: 40 g.", ["50 ÷ 5 = 10.", "40 g."],
+          "Read the question aloud.", "Read aloud; no prompting.", "Writing 4 or 200. Note it.", reveals="Interval value and count on."),
+        N("In this problem we read halfway.", "Halfway between 600 and 700 is 650 g.", ["650 g."], "Read the question aloud.",
+          "Read aloud.", "Writing 700. Note it.", reveals="Reads between marks."),
+    ],
+})
