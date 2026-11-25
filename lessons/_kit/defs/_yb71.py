@@ -203,7 +203,17 @@ def piechart(parts, r=150, fs=30, key=True, labels="pct", title=None, kw=None):
         b += T(x, y + f2 * 0.36, txt, f2, fill=(RED if txt == "?" else INK))
     Wd = 2 * r + 20
     Hd = cy + r + 10
-    if key:
+    if key == "below":
+        cols_ = 2
+        kw = kw or max(len(p[0]) for p in parts) * fs * 0.56 + fs + 30
+        for i, p in enumerate(parts):
+            rr, cc = divmod(i, cols_)
+            x, y = 10 + cc * kw, Hd + 14 + rr * (fs + 14)
+            b += (f'<rect x="{x}" y="{y:.1f}" width="{fs}" height="{fs}" fill="{PIE_COLS[i % len(PIE_COLS)]}" stroke="{INK}" '
+                  f'stroke-width="2" data-cell="0"/>' + T(x + fs + 10, y + fs * 0.82, p[0], fs, anchor="start"))
+        Wd = max(Wd, 10 + cols_ * kw)
+        Hd += 14 + ((len(parts) + 1) // 2) * (fs + 14)
+    elif key:
         kx = Wd + 20
         kw = kw or max(len(p[0]) for p in parts) * fs * 0.56 + 60
         ky = cy - len(parts) * (fs + 16) / 2
