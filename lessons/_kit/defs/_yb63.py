@@ -492,3 +492,20 @@ def dnl2(top, bot, labels, w=560, fs=34, lab_w=None, gap=90):
                 b += T(x, ty, v, fs)
     out = svg._svg(w, round(yb + 20 + fs * 1.4), b)
     return W(out) if (None in top or None in bot) else nc(out)
+
+
+def segbar(parts, cell=70, fs=34, total=None):
+    """one bar split into all the parts of a ratio: parts = [(n, color, label)]; each part of the bar holds its label,
+    a brace under each colored group shows how many parts it has; total: a label over the whole bar."""
+    n = sum(p[0] for p in parts)
+    top = fs + 16 if total else 6
+    b, x = "", 6
+    if total:
+        b += (f'<path d="M6,{top - 4} L6,{top - 12} L{6 + n * cell},{top - 12} L{6 + n * cell},{top - 4}" fill="none" stroke="{INK}" stroke-width="2.4"/>'
+              + T(6 + n * cell / 2, top - 18, total, fs))
+    for k, col, lab in parts:
+        for j in range(k):
+            b += f'<rect x="{x}" y="{top}" width="{cell}" height="{cell}" fill="{col}" stroke="{INK}" stroke-width="2.4" data-cell="0"/>'
+            b += T(x + cell / 2, top + cell / 2 + fs * 0.36, lab, fs)
+            x += cell
+    return nc(svg._svg(12 + n * cell, top + cell + 8, b))
