@@ -272,3 +272,27 @@ _guard_title()
 def wb(n=8, sm=False):
     """an answer box wide enough for an answer of n characters (e.g. 7 for "260,000")."""
     return f'<span class="box{" sm" if sm else ""}" data-aw="{n}"></span>'
+
+
+def pw(whole, parts, bw=150, bh=64, gap=18, fs=30):
+    """a part-whole model for big numbers: the whole in a wide box on top, the parts in boxes below, joined by lines.
+    None = an empty box to write in. Numbers are written with commas."""
+    n = len(parts)
+    Wd = n * bw + (n - 1) * gap + 8
+    ww = max(bw * 1.4, 200)
+    b = ""
+    wx, wy = Wd / 2, 4
+    py = wy + bh + 60
+    for i in range(n):
+        px = 4 + i * (bw + gap) + bw / 2
+        b += f'<line x1="{wx}" y1="{wy + bh}" x2="{px}" y2="{py}" stroke="{INK}" stroke-width="2.4"/>'
+    def box(cx, y, w, v, fill):
+        out = f'<rect x="{cx - w / 2:.1f}" y="{y}" width="{w:.1f}" height="{bh}" rx="10" fill="{fill}" stroke="{INK}" stroke-width="2.4" data-cell="{1 if v is None else 0}"/>'
+        if v is not None:
+            out += _t(cx, y + bh / 2 + fs * 0.36, fmt(v) if isinstance(v, int) else v, fs)
+        return out
+    b += box(wx, wy, ww, whole, "#fff8e1")
+    for i, p in enumerate(parts):
+        b += box(4 + i * (bw + gap) + bw / 2, py, bw, p, "white")
+    out = svg._svg(Wd, py + bh + 6, b)
+    return W(out) if whole is None or None in parts else nc(out)
