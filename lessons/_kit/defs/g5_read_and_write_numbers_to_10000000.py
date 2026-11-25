@@ -1,0 +1,180 @@
+"""Grade 5 · Read and write numbers to 10,000,000 (G5 W01).
+Sources: WRM Year 6 Autumn Block 1 (Place value) Step 3 teaching slides, worksheet, answers and its Guide D teaching
+guide (Curriculum Hub). Commas split a number into parts (millions, thousands, ones); read each part in full, then say
+its label (1,250,341 is one million, two hundred fifty thousand, three hundred forty-one); 0 placeholders (2,046,143);
+teen and -ty words (5,317,418); a part-whole model to build the words (4,326,509 = 4,000,000 + 326,000 + 509); half a
+million is 500,000. US number words (no “and” inside a whole number). Simplified for Grade 5 (SPED / ELL). Test
+formats practised: word form, standard form, expanded form, 4-option multiple choice, circle all that apply,
+True / False, "Explain". Year build yb78."""
+from defs._yb78 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvc, pwl,
+                        eq_svg, expand, PVT, lines, Q, bx, KEYS)
+
+C7 = KEYS
+WRD = lines(1)
+WRD2 = lines(2)
+
+WARM4 = [
+    calc("96 ÷ 4 =", "24", "Divide", "fluency"),
+    Wm(wq("Circle all the factors of 12.", None, None) + choices(["1", "2", "5", "6", "8", "12"]), "1, 2, 6, 12",
+       "Which are factors of 12: 1, 2, 5, 6, 8, 12?", "Factors", "last term"),
+    Wm(wq("How many grams are in 2 kg?", None, "{B} g"), "2,000", "2 kilograms = ___ grams", "Mass", "last term"),
+    Wm(wq("Circle the greater decimal.", None, None) + choices(["0.45", "0.5"]), "0.5", "Which is greater: 0.45 or 0.5?", "Decimals", "last term"),
+]
+
+L = dict(
+    id="G5_Read_and_write_numbers_to_10000000", warm_h=30, check_h=46,
+    tools=["pvchart", "partwhole", "grid"],
+    grade="Grade 5",
+    title="Read and write numbers to 10,000,000",
+    ican="I can read and write numbers to 10,000,000 in words and in digits.",
+    ccss="5.NBT.A.1, 4.NBT.A.2",
+    wrm="WRM Year 6 · Autumn Block 1 · Step 3",
+    prereq=[
+        Q("Write 326 in words.", "three hundred twenty-six", "Say 326 in words.", None, None),
+        Q("Write 4326509 with commas.", "4,326,509", "Put commas in 4326509.", None, bx("4,326,509")),
+        Q("What is the value of the 2 in 2,046,143?", "2,000,000", "The value of the 2 in 2,046,143 is ___.", None, bx("2,000,000")),
+    ],
+    intro=dict(
+        vocab=[("word form", "a number in words: one million, two hundred fifty thousand, three hundred forty-one"),
+               ("standard form", "a number in digits: 1,250,341"), ("hyphen", "the short line in twenty-six, forty-one")],
+        svg=pwl("1,250,341", ["1,000,000", "250,000", "341"], fs=36),
+        rule="Read each part between the commas. Then say its label: million, thousand. The ones part has no label.",
+        stem="The part before the first comma is ___ million. The next part is ___ thousand. The last part is ___.",
+    ),
+    ido=[
+        dict(prompt="Write 1,250,341 in words.", svg=pwl("1,250,341", ["1,000,000", "250,000", "341"], fs=36), work=WRD2,
+             a="one million, two hundred fifty thousand, three hundred forty-one",
+             notes="Part 1: one, say “million”. Part 2: two hundred fifty, say “thousand”. Part 3: three hundred forty-one. A comma in the words at each comma."),
+        dict(prompt="Write two million, forty-six thousand, one hundred forty-three in digits.", svg=pvc(None, C7, mode="write", group=True), work="",
+             a="2,046,143", notes="Millions: 2. Thousands part: forty-six = 046 (3 places, so a 0 holds the hundreds). Ones part: 143."),
+    ],
+    wedo=[
+        dict(prompt="Complete. Then write 4,326,509 in words.", svg=pwl("4,326,509", ["4,000,000", None, "509"], fs=36), work=WRD2,
+             a="326,000; four million, three hundred twenty-six thousand, five hundred nine"),
+        dict(prompt="Write in digits.", work=fr("five million, three hundred seventeen thousand, four hundred eighteen") + fr(bx("5,317,418")),
+             a="5,317,418"),
+        dict(prompt="Complete.", work=frs(f"half a million = {bx('', 8)}", f"three and a half million = {bx('', 9)}"), a="500,000; 3,500,000"),
+        dict(prompt="Tiny says: “7,010,005 is seven million, ten thousand, five.” Circle True or False.", work=TF, a="True"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write 2,615,307 in words.", svg=pwl("2,615,307", ["2,000,000", "615,000", "307"], fs=36), work=WRD2,
+             a="two million, six hundred fifteen thousand, three hundred seven"),
+        dict(stars=1, prompt="Write in digits.", work=fr("four million, two hundred thousand, sixty") + fr(bx("4,200,060")), a="4,200,060"),
+        dict(stars=1, prompt="Write 3,704,215 in expanded form.", svg=expand(3704215, per=2)[0], work="", calc=False,
+             a="3,000,000 + 700,000 + 4,000 + 200 + 10 + 5"),
+        dict(stars=2, prompt="Which is six million, thirteen thousand, thirty? Circle.", work=mc(["6,130,030", "6,013,030", "6,013,300", "6,300,013"]),
+             a="b) 6,013,030"),
+        dict(stars=2, prompt="Circle all the numbers that are greater than half a million.", work=choices(["499,000", "550,000", "1,500,000", "50,000"]),
+             a="550,000 and 1,500,000"),
+        dict(stars=2, prompt="Write 9,080,800 in words.", work=WRD2, a="nine million, eighty thousand, eight hundred"),
+        dict(stars=3, prompt="Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.", work=TF + fr(bx("1,070,012")),
+             a="False: 1,070,012. Seventy thousand is 070 in the thousands part."),
+        dict(stars=3, prompt="Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.",
+             work=fr("505 is one {B} part.") + WRD, a="thousands. The 3 digits between the commas make one number: 505 thousand."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write in digits: two million, eighty-three thousand, twelve. Then write half a million.", work=frs(f"Digits: {bx('2,083,012')}", f"Half a million: {bx('500,000')}"),
+             a="2,083,012; 500,000"),
+        dict(wide=True, prompt="Write 4,505,604 in words.", work=WRD2, a="four million, five hundred five thousand, six hundred four"),
+    ],
+)
+L["prereq"][0]["q"] += WRD
+L["student_intro"] = "In this lesson we will read and write numbers to 10,000,000 in words and in digits."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1 and box 2, a 1 kg and a 1 g picture card for box 3 and a hundredths grid for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 1 · Step 3 · Read and write numbers to 10,000,000"
+L["guide_url"] = "https://drive.google.com/file/d/1tuyZuU4Dh9QdapLnnAbrl_o-4oR615nH/view"
+L["guide"] = guide(
+    one="A big number is read and written in parts split by commas (millions, thousands, ones); say each part in full, then its label: “The part before the first comma is ___ million ...”",
+    dnm="every part between commas has 3 digits (forty-six thousand = 046). US words: no “and” inside a whole number; hyphens in twenty-six, forty-one.",
+    model="A part-whole model that splits the number at the commas (1,250,341 = 1,000,000 + 250,000 + 341); a grouped place value chart.",
+    avoid="Reading digit by digit; “and” after million or thousand; decimals and rounding (later).",
+    strands=["divide (fluency)", "factors (last term)", "mass (last term)", "decimals (last term)"],
+    checks=["326 in words.", "4,326,509 with commas.", "The 2 in 2,046,143 is 2,000,000."],
+    gate="if 3-digit words or commas are not secure, practice reading 6-digit numbers in 2 parts first.",
+    vocab=[("word form", "a number in words"), ("standard form", "a number in digits"), ("hyphen", "the short line in twenty-six")],
+    words=["“What does each part between the commas tell you?”", "“Read the part, then say its label.”", "“Which places hold 0? We do not say them.”"],
+    routine="Split at the commas, read each part, add its label, write it, check the 0s.",
+    route=["1,250,341 in words.", "Words to digits: 2,046,143 (the 0 in 046).", "4,326,509 with a part-whole model.",
+           "Teen words: 5,317,418.", "Half a million and three and a half million.", "Tiny: 7,010,005."],
+    ido_watch=["<b>Writes 2,46,143:</b> “Each part has 3 digits. Forty-six is 046.”", "<b>Says “and”:</b> “No and. Say the label, then the next part.”"],
+    talk="Partner A reads one part, partner B says its label; then swap and write the number.",
+    wedo_watch=["<b>Writes 5,370,480:</b> “thir-TEEN or THIR-ty? Say it slowly.”", "<b>Writes 3,05,000 for 3 and a half million:</b> “Half a million is 500,000.”"],
+    stuck="Write the number in a grouped chart first. Cover all but one part. Read that part, then its label.",
+    indep="Check every student's first ★ problem within 2 minutes. Grouped charts and a number word card on the tables.",
+    skip="Protect: read and write with the comma split. Leave the error and Explain items until the split is secure.",
+    exits=["2,083,012; 500,000. Shows: 0 placeholders and half a million.", "four million, five hundred five thousand, six hundred four. Shows: 505 is one part."],
+    show="Show 8,040,900 on the chart. “Read it. Which parts have 0s? Why do we still write them?”",
+    stems="“The part before the first comma is ___ million.” “The next part is ___ thousand.” “The last part is ___.”",
+    support="A grouped place value chart, a part-whole model, a number word card, mini whiteboards.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: word form, standard form, hyphen.",
+                      point="Commas split the number into parts. Each part is read like a 3-digit number, then we say its label: million, thousand.",
+                      ell="Point to each comma and say the label: “million”, “thousand”. Students echo.",
+                      student="“The part before the first comma is 1 million. The next part is 250 thousand. The last part is 341.” Choral, partner, on your own.",
+                      tier2="Cover all but one part. Read it. Then show the next part.",
+                      watch="Students who read straight across. Response: “Stop at each comma. Say the label.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we write a 3-digit number in words.", "326 = three hundred twenty-six. The hyphen joins twenty and six.", ["Say the hundreds.", "Say the tens and ones.", "Write it."],
+          "Word card.", "Say it first, then write.", "Writing “three two six”. Response: “Say the place words.”", stuck="Gate: if this is not secure, practice 3-digit words first."),
+        N("In this problem we put in commas.", "From the right, every 3 digits: 509, 326, 4. 4,326,509.", ["Start at the ones.", "Comma every 3 digits."],
+          "Frame: “Group in 3s from the right.”", "Chart.", "Grouping from the left. Response: “Start at the ones.”", tools=[PVT(4326509, C7)]),
+        N("In this problem we find a value.", "The 2 is in the millions: 2,000,000.", ["Find the 2.", "Which group?", "Write the value."],
+          "Frame: “The 2 is worth ___.”", "Grouped chart.", "Writing 2,000. Response: “Which group is it in?”", tools=[PVT(2046143, C7)]),
+    ],
+    "ido": [
+        N("In this problem we write words.", "1,250,341 = 1 million + 250 thousand + 341. Read each part, then say its label.",
+          ["Part 1: one, say “million”.", "Part 2: two hundred fifty, say “thousand”.", "Part 3: three hundred forty-one.", "Commas in the words too."],
+          "Point to each part as you say it.", "Cover all but one part.", "Saying “one million and ...”. Response: “No and. Label, then the next part.”",
+          say="“What does this part tell you?”", tools=[{"k": "partwhole", "whole": 1250341, "parts": [1000000, 250000, 341]}]),
+        N("In this problem we write digits.", "two million: 2. forty-six thousand: 046 (3 digits, so 0 hundreds). one hundred forty-three: 143.",
+          ["Write 2 in the millions.", "Thousands part: 0, 4, 6.", "Ones part: 1, 4, 3.", "2,046,143."], "Frame: “The thousands part is ___.”",
+          "Grouped chart.", "Writing 2,46,143. Response: “Each part has 3 digits.”", student="“The 0 holds the hundred thousands.”", tools=[PVT(2046143, C7)]),
+    ],
+    "wedo": [
+        N("In this problem we use a part-whole model.", "4,326,509 = 4,000,000 + 326,000 + 509. Each part gives words: four million, three hundred twenty-six thousand, five hundred nine.",
+          ["Find the middle part: 326,000.", "Read each part.", "Add the labels.", "Write the words."], "Frame: “The next part is ___ thousand.”",
+          "Part-whole model.", "Writing 326 for the part. Response: “It is 326 thousand.”", tools=[{"k": "partwhole", "whole": 4326509, "parts": [4000000, 326000, 509]}]),
+        N("In this problem we listen for teen and -ty.", "three hundred seventeen thousand: 317. four hundred eighteen: 418. 5,317,418.",
+          ["Millions: 5.", "Thousands: 317.", "Ones: 418."], "Say “seven-TEEN”, “eigh-TEEN” slowly.", "Word card: teen and -ty words.",
+          "Writing 5,370,480. Response: “teen is 1 ten.”", tools=[PVT(5317418, C7)]),
+        N("In this problem we use half a million.", "1 million = 1,000,000. Half of it is 500,000. 3 and a half million = 3,000,000 + 500,000 = 3,500,000.",
+          ["Half of 1,000,000: 500,000.", "3 million + half a million.", "3,500,000."], "Frame: “Half a million is ___.”", "Number line 0 to 1,000,000.",
+          "Writing 3,050,000. Response: “Half a million is 500,000.”", tools=[{"k": "numberline", "from": 0, "to": 1000000, "step": 100000}]),
+        N("In this problem we check Tiny.", "7,010,005: 7 millions, 010 thousands = ten thousand, 005 = five. True.", ["Read each part.", "Say the labels.", "Circle True."],
+          "Frame: “It is true because ___.”", "Grouped chart.", "Circling False because of the 0s. Response: “Read each part.”", tools=[PVT(7010005, C7)]),
+    ],
+    "youdo": [
+        N("In this problem we write words.", "2 million, 615 thousand, 307: two million, six hundred fifteen thousand, three hundred seven.",
+          ["Read each part.", "Say each label.", "Write with commas."], "Frame: “___ million, ___ thousand, ___.”", "Part-whole model.",
+          "Writing “sixty-fifteen”. Response: “615 is six hundred fifteen.”", tell="“Stop at each comma.”", tools=[{"k": "partwhole", "whole": 2615307, "parts": [2000000, 615000, 307]}]),
+        N("In this problem we write digits.", "4 million, 200 thousand, 060: 4,200,060.", ["Millions: 4.", "Thousands: 200.", "Ones: 060."], "Frame: “The ones part is ___.”",
+          "Grouped chart.", "Writing 4,200,60. Response: “3 digits after each comma.”", tell="“3 digits in each part.”", tools=[PVT(4200060, C7)]),
+        N("In this problem we write expanded form.", "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5. No part for the 0.", ["Chart.", "Write each value.", "Skip the 0."],
+          "Frame: “The ___ is worth ___.”", "Values under a chart.", "Writing 70,000 for the 7. Response: “Count the places.”", tell="“6 digits are not 0: 6 parts.”",
+          tools=[PVT(3704215, C7)]),
+        N("In this problem we choose digits.", "six million: 6. thirteen thousand: 013. thirty: 030. 6,013,030.", ["Millions: 6.", "Thousands: 013.", "Ones: 030.", "Circle b)."],
+          "Read the choices aloud.", "Grouped chart.", "Circling a) 6,130,030. Response: “Thirteen or one hundred thirty?”", tell="“Write it first, then find it.”",
+          tools=[PVT(6013030, C7)]),
+        N("In this problem we compare with half a million.", "Half a million is 500,000. 550,000 and 1,500,000 are greater. 499,000 and 50,000 are less.",
+          ["Write 500,000.", "Compare each number.", "Circle all greater."], "Frame: “___ is greater than 500,000.”", "Number line to 1,500,000.",
+          "Circling 499,000. Response: “Compare the hundred thousands.”", tell="“Half a million: 500,000.”", tools=[{"k": "numberline", "from": 0, "to": 1500000, "step": 100000}]),
+        N("In this problem we write words with 0s.", "9 million, 080 thousand, 800: nine million, eighty thousand, eight hundred.", ["Read each part.", "Skip the 0s.", "Write it."],
+          "Frame: “___ million, ___ thousand, ___.”", "Chart.", "Writing “eight hundred thousand”. Response: “080 is eighty.”", tell="“We do not say 0.”", tools=[PVT(9080800, C7)]),
+        N("In this problem we find an error.", "seventy thousand is 070 in the thousands part, so 1,070,012. 1,700,012 is seven hundred thousand.",
+          ["Write each part: 1, 070, 012.", "Compare.", "Circle False.", "Write 1,070,012."], "Frame: “seventy thousand is ___.”", "Chart.",
+          "Agreeing. Response: “Is the 7 worth 700,000 or 70,000?”", tell="“3 digits in each part.”", reveals="Words to digits with 0s. Skip if overloaded.",
+          tools=[PVT(1070012, C7)]),
+        N("In this problem we explain.", "The 3 digits between 2 commas are one part. 505 thousand = five hundred five thousand.",
+          ["Find the thousands part: 505.", "Read it as one number.", "Write the reason."], "Frame: “505 is one ___ part.”", "Cover the other parts.",
+          "Reading “five hundred, five thousand”. Response: “Read the whole part, then the label.”", tell="“Read the whole part.”", tools=[PVT(1505000, C7)]),
+    ],
+    "exit": [
+        N("In this problem we write digits.", "2,083,012 and half a million = 500,000.", ["Millions: 2.", "Thousands: 083.", "Ones: 012.", "500,000."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 2,83,12. Note it.", reveals="0 placeholders and half a million."),
+        N("In this problem we write words.", "4 million, 505 thousand, 604: four million, five hundred five thousand, six hundred four.", ["Read each part.", "Add labels."],
+          "Read aloud.", "Read aloud.", "Writing “five hundred, five thousand”. Note it.", reveals="505 is one part."),
+    ],
+})
