@@ -75,9 +75,6 @@ G2_The_4_times_table
 G2_Use_scales
   FAIL  p1   calc       Check A         option A cell: 42% of the cell is not grid paper (over 35%)
   FAIL  x2   space      Extra You Do 8  picture uses 45% of the free height in its cell (47 of 105 mm): scale it up
-G3_Add_two_or_more_fractions
-  FAIL       pages      -               6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)
-  FAIL       pages      -               renderer could not keep the sheet within its page cap
 G3_Divide_2digit_by_1digit_2
   FAIL  x1   calc       Extra You Do 3  option A cell: 40% of the cell is not grid paper (over 35%)
   FAIL  x1   calc       Extra You Do 5  option A cell: 40% of the cell is not grid paper (over 35%)
