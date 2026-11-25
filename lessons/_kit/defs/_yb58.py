@@ -132,7 +132,7 @@ def cross(t, labels, R=180, rot=0, fs=42, r=40):
     return fig(segs, [m for m in marks if m[3] is not None], fs=fs, dots=[O])
 
 
-def tri(A, B, labels, base=420, fs=42, r=38, right=None, names=None, ext=None, ext_lab=None):
+def tri(A, B, labels, base=420, fs=42, r=38, right=None, names=None, ext=None, ext_lab=None, topx=None):
     """a triangle drawn to its true angles: A at the bottom-left, B at the bottom-right, C = 180 - A - B at the top.
     labels: [at A, at B, at C] (None = no label). right: index of the right angle (a square).
     names: 3 vertex letters. ext: extend the base past B to the right (an angle on a straight line), ext_lab its label."""
@@ -157,6 +157,12 @@ def tri(A, B, labels, base=420, fs=42, r=38, right=None, names=None, ext=None, e
         pE = (base + ext, 0)
         segs.append((pB, pE))
         marks.append((pB, pE, pC, ext_lab, "arc", r + 8))
+    if topx:      # the 2 sides carry on past the top vertex: the vertically opposite angle above it
+        k = 0.45
+        pX1 = (pC[0] + (pC[0] - pA[0]) * k, pC[1] + (pC[1] - pA[1]) * k)
+        pX2 = (pC[0] + (pC[0] - pB[0]) * k, pC[1] + (pC[1] - pB[1]) * k)
+        segs += [(pC, pX1), (pC, pX2)]
+        marks.append((pC, pX1, pX2, topx, "arc", r + 4))
     nm = []
     if names:
         cx, cy = (pA[0] + pB[0] + pC[0]) / 3, (pA[1] + pB[1] + pC[1]) / 3

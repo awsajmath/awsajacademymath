@@ -622,7 +622,7 @@ def build_pdf(L, pdf_path, extra_path=None):
     # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
     moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
              [['exit', i] for i in range(nx) if i not in exits])
-    rep.update(mstepCompact=mcomp, cap=cap, overCap=not ok, youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
+    rep.update(mstepCompact=mcomp, cap=cap, overCap=len(pages) > cap or bool(best[0][1] >= 100), youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
     dropped = []
     if moved:
         # Teacher rule: the Extra Practice sheet is at most EXTRA_CAP pages. If the moved problems need more, the
