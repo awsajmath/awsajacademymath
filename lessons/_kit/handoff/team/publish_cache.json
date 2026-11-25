@@ -350,12 +350,12 @@
   "checked": "2026-11-24 23:27"
  },
  "K_Recognise_and_name_2D_shapes": {
-  "hash": "2e5cc03dec7b01100add10a8d535d3daa2d22eaefcfe387d3bc0190b6c84ced1",
+  "hash": "159c574a5e273de001a360f7841ac3f3a6f9449014cb31d7166140b0f94f44be",
   "pass": false,
   "reasons": [
-   "layout: 10 FAIL (p1 Check B center: picture off center: 17.3 mm left, 5.8 mm right; p1 Check C center: picture off center: 19.5 mm left, 6.5 mm right; p2 I Do 1 center: picture off center: 15.7 mm left, 5.2 mm right ...)"
+   "layout: 5 FAIL (p0  pages: 5 pages, cap for Kindergarten is 4 (move the rest to Extra Practice); p1 Check A center: picture off center: 1.9 mm left, -25.3 mm right; p1 Check A overflow: part of the problem crosses its cell edge by 22.0 mm ...)"
   ],
-  "checked": "2026-11-24 23:35"
+  "checked": "2026-11-25 01:56"
  },
  "G1_Compose_and_recompose_shapes": {
   "hash": "5e160fc85094b763180edee3a872ab1774e5ac0e7313d581ae8cb79da0797cf8",
@@ -2978,6 +2978,12 @@
  },
  "K_Recognise_a_quarter_of_a_quantity": {
   "hash": "255c46f06b27dc2ba0dc852417d7111be80022adc9f4e964571388f1a7dcb7f6",
+  "pass": true,
+  "reasons": [],
+  "checked": "2026-11-25 01:56"
+ },
+ "K_Recognise_coins": {
+  "hash": "5c9958a5c694d1b99304965ecd6f16a2806ce217206f7a01bf3d66185e7a215a",
   "pass": true,
   "reasons": [],
   "checked": "2026-11-25 01:56"
