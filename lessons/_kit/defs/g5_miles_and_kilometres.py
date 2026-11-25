@@ -1,0 +1,180 @@
+"""Grade 5 · Miles and kilometres (US spelling in student text: kilometers; the site title keeps its spelling).
+Sources: WRM Y6 Autumn Block 5 (Converting units) Step 4 teaching slides, worksheet, answers, TA pre-teach and its
+Guide D teaching guide (Curriculum Hub). 5 miles is approximately equal to 8 km (≈ means close, not exact), so 1 mile
+is longer than 1 km. Convert by scaling both numbers by the same factor on a double number line or a ratio table
+(10 miles ≈ 16 km; 40 km ≈ 25 miles), never by adding (the "+ 5" error). Compare distances and speed limits in miles
+and km; a 2-step cycling problem. CCSS 5.MD.A.1 as listed on the site; the metric fact 1 km = 1,000 m is kept warm.
+Test formats practised: 4-option multiple choice, True / False with "Explain why", &lt; &gt; =, a 2-step word problem
+with a working grid. Pictures are our own: mile and km bars, double number lines, ratio tables, road signs. Year build yb49."""
+from defs._yb49 import (N, attach, finish_warm, guide, gd, big, fr, choices, TF, wq, Wm, calc, mc, finish,
+                        mk_bars, dnl2, ctable, sign, named)
+
+CV = lambda rows: {"k": "convert", "from": "miles", "to": "km", "factor": 1.6, "rows": rows}
+NL = lambda to, n: {"k": "numberline", "from": 0, "to": to, "step": to // n, "labels": "all"}
+GR = {"k": "grid", "cols": 12, "rows": 8}
+MK = lambda rows: ctable(["miles", "km"], rows, cw=[200, 200])
+
+WARM4 = [
+    calc("8 × 7 =", "56", "Multiply", "fluency"),
+    Wm(wq("Complete.", None, None) + fr("2 km = {B} m"), "2,000", "2 km = ___ m", "Convert metric units", "last week"),
+    calc("4.6 × 10 =", "46", "Decimals", "last term"),
+    Wm(wq("Complete.", None, None) + fr("3 feet = {B} inches"), "36", "3 feet = ___ inches", "Customary length", "last month"),
+]
+
+L = dict(
+    id="G5_Miles_and_kilometres", warm_h=30, check_h=46,
+    tools=["convert", "numberline", "barmodel", "grid"],
+    grade="Grade 5",
+    title="Miles and kilometres",
+    ican="I can use 5 miles ≈ 8 km to convert between miles and kilometers.",
+    ccss="5.MD.A.1",
+    wrm="WRM Year 6 · Autumn Block 5 · Step 4",
+    prereq=[
+        calc("5 × 4 =", "20", "Multiply", "check"),
+        calc("8 × 4 =", "32", "Multiply", "check"),
+        dict(q=wq("Circle what ≈ means.", None, None) + choices(["exactly equal to", "approximately equal to"]), a="approximately equal to",
+             slide="What does ≈ mean: exactly equal to or approximately equal to?"),
+    ],
+    intro=dict(
+        vocab=[("mile", "a long distance: about 1.6 km"), ("kilometer (km)", "1,000 meters"), ("≈", "approximately equal to: close, not exact")],
+        svg=mk_bars(),
+        rule="5 miles ≈ 8 km. Multiply or divide both numbers by the same number. Never add.",
+        stem="5 miles ≈ 8 km, so ___ miles ≈ ___ km.",
+    ),
+    ido=[
+        dict(prompt="Use the bars. Circle True or False. 1 mile is longer than 1 km.", wide=True, svg=mk_bars(w=600), work=TF, a="True",
+             notes="5 mile bars fill the same length as 8 km bars, so each mile bar is longer than each km bar."),
+        dict(prompt="Complete. Use the double number line.", wide=True,
+             svg=dnl2([0, 5, 10, 15], [0, 8, 16, None]), work=fr("15 miles ≈ {B} km"), a="24",
+             notes="15 is 5 × 3, so multiply 8 by 3 too: 24. Do the same to both numbers."),
+        dict(prompt="Convert 40 km to miles. Use the table.", svg=MK([[5, 8], [None, 40]]), work=fr("40 km ≈ {B} miles"), a="25",
+             notes="8 × 5 = 40, so multiply 5 by 5 too: 25 miles. Find the scale factor from the km."),
+    ],
+    wedo=[
+        dict(prompt="Convert 10 miles to km.", svg=MK([[5, 8], [10, None]]), work=fr("{B} km"), a="16"),
+        dict(prompt="Convert 160 km to miles.", svg=None, multistep=True, work_grid=True, work=fr("{B} miles"), a="100 (8 × 20 = 160, 5 × 20 = 100)"),
+        dict(prompt="Huda says: “5 miles ≈ 8 km, so 10 miles ≈ 13 km.” Circle True or False. Explain why.", wide=True, svg=None,
+             work=TF + fr("10 miles ≈ {B} km"), a="False: she added 5; double both: 16 km"),
+        dict(prompt="Road A has a 30 miles per hour limit. Road B has a 50 km per hour limit. Circle the higher speed.", wide=True,
+             svg=named([sign(30, "mph"), sign(50, "km/h")], ["Road A", "Road B"]), work=fr("30 miles ≈ {B} km") + choices(["Road A", "Road B"]),
+             a="48; Road B (50 km per hour is more than about 48 km per hour)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Complete.", svg=None, work=fr("5 miles ≈ {B} km"), a="8"),
+        dict(stars=1, prompt="Use the double number line.", wide=True,
+             svg=dnl2([0, 5, 10, 15, 20], [0, 8, 16, 24, None]), work=fr("20 miles ≈ {B} km"), a="32"),
+        dict(stars=1, prompt="Circle the true sentence.", wide=True, svg=None,
+             work=mc(["1 km is longer than 1 mile.", "1 mile is longer than 1 km.", "1 mile = 1 km.", "2 km is longer than 2 miles."]), a="b) 1 mile is longer than 1 km."),
+        dict(stars=2, prompt="Convert 640 km to miles.", svg=None, multistep=True, work_grid=True, work=fr("{B} miles"), a="400"),
+        dict(stars=2, prompt="Convert 45 miles to km.", svg=None, multistep=True, work_grid=True, work=fr("{B} km"), a="72 (× 9)"),
+        dict(stars=2, prompt="Convert 2.5 miles to km.", svg=MK([[5, 8], [2.5, None]]), work=fr("{B} km"), a="4 (half of each)"),
+        dict(stars=3, prompt="Ali cycles 15 miles on day 1. He cycles 32 km on day 2. 1. Convert 15 miles to km. 2. Find the total in km.",
+             multistep=True, work=True, a="56 km (15 miles ≈ 24 km; 24 + 32 = 56)"),
+        dict(stars=3, prompt="Which is farther: 50 miles or 75 km? Explain why.", svg=None, wide=True,
+             work=fr("50 miles ≈ {B} km") + choices(["50 miles", "75 km"]), a="50 miles (≈ 80 km, more than 75 km)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="5 miles ≈ 8 km. Convert 20 miles to km.", svg=None, work=fr("20 miles ≈ {B} km"), a="32"),
+        dict(wide=True, prompt="Convert 40 km to miles.", svg=None, work=fr("40 km ≈ {B} miles"), a="25"),
+    ],
+)
+L["student_intro"] = "In this lesson we will use 5 miles ≈ 8 km to convert between miles and kilometers."
+finish_warm(L, WARM4, "Give a multiplication chart for box 1, a meter stick for box 2, a place value chart for box 3 and a ruler in inches for box 4.")
+
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 5 · Step 4 · Miles and kilometres"
+L["guide_url"] = "https://drive.google.com/file/d/1fmDdJ277G-MgA9SlUXVMPb6zfTA9Rskh/view"
+L["guide"] = guide(
+    one="5 miles is approximately equal to 8 km, and we convert by multiplying or dividing both numbers by the same scale factor: “5 miles ≈ 8 km, so ___ miles ≈ ___ km.”",
+    dnm="scale both numbers, never add: 10 miles is 5 × 2, so 8 × 2 = 16 km (not 13). ≈ means approximately: miles and km are close, not exact.",
+    model="Two bars (5 mile blocks over 8 km blocks), a double number line (miles over km) and a ratio table.",
+    avoid="Saying 1 km is longer than 1 mile; writing = for this conversion; using 1.6 before the 5 : 8 fact is secure.",
+    strands=["multiply (fluency)", "convert metric units (last week)", "decimals (last term)", "customary length (last month)"],
+    checks=["5 × 4 = 20.", "8 × 4 = 32.", "≈ means approximately equal to."],
+    gate="if students think a kilometer is longer than a mile, stop: show the bars (5 mile blocks = 8 km blocks) before any calculating.",
+    vocab=[("mile", "about 1.6 km"), ("kilometer (km)", "1,000 meters"), ("≈", "approximately equal to")],
+    words=["“Which is longer, 1 mile or 1 km? How do you know?”", "“What did you do to the 5? Do the same to the 8.”",
+           "“Is it exact or approximate?”"],
+    routine="Read it, find the fact 5 ≈ 8, find the scale factor, scale both, say the sentence.",
+    route=["Context: some countries use miles, most use km.", "Teach ≈ and the fact 5 miles ≈ 8 km with the bars.",
+           "1 mile is longer than 1 km (the bars).", "Miles to km: scale both on a double number line (× 2, × 3).",
+           "Km to miles: find the factor from the km (40 = 8 × 5).", "Contrast with the + 5 error; compare speed limits."],
+    ido_watch=["<b>Adds 5 to both (10 miles ≈ 13 km):</b> “What did you do to the 5? Do the same to the 8.”",
+               "<b>Multiplies the km by 5 for 40 km:</b> “40 is the km. How many 8s make 40?”"],
+    talk="Partner A says the miles, partner B finds the factor and says the km: “10 miles ≈ 16 km.” Swap.",
+    wedo_watch=["<b>Says 30 miles per hour is less than 50 km per hour without converting:</b> “Convert to the same unit first.”",
+                "<b>Writes = instead of ≈:</b> “It is close, not exact: use ≈.”"],
+    stuck="Give the ratio table with 5 and 8 at the top. Build the next row × 2 with them, then return to the problem.",
+    indep="Check every student's first ★ problem within 2 minutes. Bars and a blank double number line on every desk. Read each question aloud.",
+    skip="Protect: 5 miles ≈ 8 km and scaling both numbers. Leave the cycling problem and Explain items until scaling is secure.",
+    exits=["32: scales miles to km (× 4).", "25: reverses the direction (40 = 8 × 5)."],
+    show="Show 40 km. “How many 8s make 40? So how many 5s?”",
+    stems="“5 miles ≈ 8 km, so ___ miles ≈ ___ km.” “I multiplied both numbers by ___.” “1 mile is longer than 1 km.”",
+    support="Mile and km bars, a double number line, a ratio table, a multiplication chart.",
+)
+L["learn_guide"] = gd(intro="In this part we learn 3 words: mile, kilometer, approximately equal to.",
+                      point="5 mile blocks cover the same distance as 8 km blocks, so each mile is longer and 5 miles ≈ 8 km.",
+                      ell="Point to the ≈ sign: “approximately equal to: close, not exact.” Students echo and trace the sign.",
+                      student="“5 miles is approximately equal to 8 kilometers.” Rehearse: choral, partner, on your own.",
+                      tier2="Lay 5 long strips (miles) over 8 short strips (km) so the ends line up.",
+                      watch="Students who think 1 km is longer. Response: “Count the blocks: fewer miles fill the same length.”")
+
+attach(L, {
+    "prereq": [
+        N("In this problem we multiply 5 by 4.", "4 groups of 5 is 20.", ["Count in 5s 4 times.", "Write 20."], "Frame: “5 × 4 = 20.”",
+          "Use a multiplication chart.", "Writing 9 (5 + 4). Response: “4 groups of 5.”", tools=[GR]),
+        N("In this problem we multiply 8 by 4.", "4 groups of 8 is 32: double 8 is 16, double again 32.", ["Double 8: 16.", "Double 16: 32."], "Frame: “8 × 4 = 32.”",
+          "Use a multiplication chart.", "Writing 12. Response: “4 groups of 8.”", tools=[GR]),
+        N("In this problem we read the ≈ sign.", "≈ means close, not exact.", ["Look at the wavy lines.", "Wavy means about.", "Circle approximately equal to."],
+          "Frame: “≈ means approximately equal to.”", "Compare = and ≈ on cards.", "Circling exactly. Response: “The lines are wavy: about.”"),
+    ],
+    "ido": [
+        N("In this problem we compare a mile and a km.", "5 miles fill the same length as 8 km, so each mile is longer.",
+          ["Count the mile blocks: 5.", "Count the km blocks: 8.", "Same length: fewer, longer blocks.", "Circle True."],
+          "Frame: “1 mile is longer than 1 km.”", "Lay strips on the bars.", "Circling False (8 is more). Response: “Fewer blocks fill the same length, so each is longer.”",
+          say="“Which block is longer? How do you know?”"),
+        N("In this problem we scale on a double number line.", "15 is 5 × 3, so the km is 8 × 3 = 24.", ["Find the factor: 5 × 3 = 15.", "Do the same to 8: 8 × 3.", "Write 24."],
+          "Frame: “5 miles ≈ 8 km, so 15 miles ≈ 24 km.”", "Count the jumps on the line.", "Writing 18 (15 + 3). Response: “Multiply, do not add.”",
+          tools=[CV([5, 10, 15]), NL(15, 3)]),
+        N("In this problem we convert km to miles.", "40 km is 8 × 5, so the miles are 5 × 5 = 25.", ["Find the factor: 8 × 5 = 40.", "Do the same to 5: 5 × 5.", "Write 25."],
+          "Frame: “40 km ≈ 25 miles.”", "Use the ratio table.", "Writing 64 (40 × 1.6). Response: “40 is the km. Go the other way.”", tools=[CV([5, 25])]),
+    ],
+    "wedo": [
+        N("In this problem we double both.", "10 is 5 × 2, so the km is 8 × 2 = 16.", ["Factor: × 2.", "8 × 2 = 16."], "Frame: “10 miles ≈ 16 km.”",
+          "Use the table.", "Writing 13. Response: “Double both.”", tools=[CV([5, 10])]),
+        N("In this problem we convert km to miles.", "160 = 8 × 20, so the miles are 5 × 20 = 100.", ["Find the factor: 160 ÷ 8 = 20.", "5 × 20 = 100.", "Write 100."],
+          "Frame: “100 miles ≈ 160 km.”", "Use 16 = 8 × 2 first, then × 10.", "Writing 256. Response: “Is 160 the miles or the km?”", tools=[CV([5, 100])]),
+        N("In this problem we check Huda’s idea.", "She added 5 to both. Scaling: 10 is 5 × 2, so 8 × 2 = 16.", ["10 = 5 × 2.", "8 × 2 = 16.", "Circle False."],
+          "Frame: “Huda is wrong because we multiply, not add.”", "Show the bars: 2 sets of 5 miles over 2 sets of 8 km.", "Agreeing. Response: “Is 10 miles 2 sets of 5 miles?”",
+          tools=[CV([5, 10])]),
+        N("In this problem we compare speeds.", "30 miles ≈ 48 km, so 30 miles per hour is a bit less than 50 km per hour.",
+          ["30 = 5 × 6.", "8 × 6 = 48.", "Compare 48 and 50.", "Circle Road B."], "Frame: “50 km per hour is faster than 30 miles per hour.”",
+          "Use the ratio table.", "Circling A (30 miles sounds far). Response: “Convert to km first.”", tools=[CV([5, 30])]),
+    ],
+    "youdo": [
+        N("In this problem we write the fact.", "5 miles ≈ 8 km.", ["Say the fact.", "Write 8."], "Frame: “5 miles ≈ 8 km.”", "Show the bars.",
+          "Writing 5. Response: “Look at the km bars.”", tell="“5 miles ≈ 8 km is the key fact.”"),
+        N("In this problem we use a double number line.", "20 = 5 × 4, so 8 × 4 = 32.", ["Factor: × 4.", "8 × 4 = 32."], "Frame: “20 miles ≈ 32 km.”",
+          "Count the jumps of 8.", "Writing 28. Response: “Count on in 8s.”", tell="“Count on in 8s on the km line.”", tools=[CV([5, 10, 15, 20])]),
+        N("In this problem we choose the true sentence.", "1 mile is longer than 1 km.", ["Read all 4.", "Think of the bars.", "Circle b."],
+          "Frame: “1 mile is longer than 1 km.”", "Show the bars.", "Circling a. Response: “Fewer miles fill the same length.”", tell="“Read all 4 sentences first.”"),
+        N("In this problem we convert km to miles.", "640 = 8 × 80, so 5 × 80 = 400.", ["640 ÷ 8 = 80.", "5 × 80 = 400."], "Frame: “400 miles ≈ 640 km.”",
+          "Use 64 = 8 × 8 first.", "Writing 1,024. Response: “640 is the km.”", tell="“Find the factor from the km.”", tools=[CV([5, 400])]),
+        N("In this problem we convert miles to km.", "45 = 5 × 9, so 8 × 9 = 72.", ["45 ÷ 5 = 9.", "8 × 9 = 72."], "Frame: “45 miles ≈ 72 km.”",
+          "Use a multiplication chart.", "Writing 48 (45 + 3). Response: “Multiply both.”", tell="“Find the factor first.”", tools=[CV([5, 45])]),
+        N("In this problem we halve both.", "2.5 is half of 5, so half of 8 is 4.", ["2.5 = 5 ÷ 2.", "8 ÷ 2 = 4."], "Frame: “2.5 miles ≈ 4 km.”",
+          "Fold the bars in half.", "Writing 5.5. Response: “Do the same to both: halve.”", tell="“You can divide both too.”", tools=[CV([2.5, 5])]),
+        N("In this problem we do 2 steps.", "15 miles ≈ 24 km; 24 + 32 = 56 km.", ["Convert: 15 = 5 × 3, 8 × 3 = 24.", "Add: 24 + 32 = 56."],
+          "Frame: “Ali cycles about 56 km.”", "Use a table on the grid.", "Adding 15 + 32. Response: “Make the units the same first.”",
+          tell="“Do step 1, then step 2.”", reveals="Converts before adding. Skip if overloaded.", tools=[CV([5, 15]), GR]),
+        N("In this problem we compare distances.", "50 miles ≈ 80 km, more than 75 km.", ["50 = 5 × 10, 8 × 10 = 80.", "Compare 80 and 75.", "Circle 50 miles."],
+          "Frame: “50 miles is farther because it is about 80 km.”", "Use the table.", "Circling 75 km (75 > 50). Response: “Change to the same unit.”",
+          tell="“Change to the same unit, then compare.”", tools=[CV([5, 50])]),
+    ],
+    "exit": [
+        N("In this problem we convert miles to km.", "20 = 5 × 4; 8 × 4 = 32.", ["Find the factor.", "Scale 8."], "Read the question aloud.",
+          "Read aloud; no prompting.", "Writing 23. Note it.", reveals="Scales miles to km."),
+        N("In this problem we convert km to miles.", "40 = 8 × 5; 5 × 5 = 25.", ["Find the factor from the km.", "Scale 5."], "Read the question aloud.",
+          "Read aloud.", "Writing 64. Note it.", reveals="Reverses the direction."),
+    ],
+})
+finish(L)
