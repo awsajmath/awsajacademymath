@@ -3,7 +3,8 @@ Sources: WRM Y6 Autumn Block 2 (Four operations) Step 4 teaching slides, workshe
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a hundred square with multiples of 5 and 10,
 a divisibility rules card (ones digit rules blue, digit sum rules green, combined rules orange), digit sums with
 write-in boxes, and tick tables. The rule for 7 is not taught (as in WRM)."""
-from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from lessons import BOX, SBOX, choices, yes_no, lines
+from defs._yb18 import gd as _gd
 from defs._g4_problems import S
 from defs._g4_fractions import row
 from defs._w10_g4g5 import grid100, rules_card, digit_sum, tick_table
@@ -235,3 +236,68 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “every” = all of them.", tier2="Allow a times table square.",
         watch="Answering true. Note it: ask them to test 14 tomorrow."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# landscape answer boxes, CCSS test formats (circle all that apply, a) b) c) d), true / false) ----------
+from defs._yb31 import upgrade, finish, done, big_boxes, Wm, big, mc, tf_line, TF, ARR, HUN, MC
+
+for i, d in ((0, 5), (1, 2), (5, 6)):
+    L["youdo"][i]["prompt"] = f"Circle all the numbers divisible by {d}."
+L["wedo"][2].update(prompt="Is it true or false? Circle.", work=tf_line("Every even number is divisible by 4."),
+                    a="False. 6 is even, but 6 ÷ 4 = 1 r 2.")
+L["youdo"][2].update(prompt="Is 261 divisible by 9? Circle the answer.",
+                     work=mc(["Yes, the digit sum is 9", "No, it ends in 1", "No, it is odd"]), a="a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29)")
+L["exit"][1]["work"] = TF + lines(1)
+L["wedo"][1].update(prompt="÷ 4: halve it. Is the half even? Test 92 and 74.",
+                    work=S("Half of 92 = □", "Half of 74 = □") + '<p class="frame">Divisible by 4: <span class="pick">92</span> <span class="pick">74</span></p>')
+L["ido"][2].update(wide=True, svg=rules_card(["2", "3", "6"], hi="6", w=540, rh=52, fs=24))
+
+WARM4 = [
+    Wm(big("72 ÷ 8 ="), "9", "72 ÷ 8 = ___", "Divide", "fluency", calc=True),
+    Wm(f'Circle all the multiples of 6.{mc(["12", "16", "24", "32"], letters=False)}', "12 and 24", "Circle all the multiples of 6: 12, 16, 24, 32.", "Multiples", "last week"),
+    Wm(big("4.68 rounded to the nearest tenth is {B}"), "4.7", "Round 4.68 to the nearest tenth.", "Decimals", "last month"),
+    Wm(f'A rectangle is 8 cm long and 3 cm wide.{big("Perimeter = {B} cm")}', "22", "A rectangle is 8 cm long and 3 cm wide. Perimeter = ___ cm", "Measurement", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we test if 96 is a multiple of 4.", steps=["Count in 4s or use 4 × 24.", "4 × 24 = 96.", "Yes, 96 is a multiple of 4."], tools=[MC(4)]),
+        dict(intro="In this problem we find the ones digit.", steps=["The ones digit is the last digit.", "5,462: the last digit is 2."], tools=[{"k": "pvchart", "n": 5462}]),
+        dict(intro="In this problem we add the digits of 801.", steps=["8 + 0 + 1.", "= 9."]),
+    ],
+    "ido": [
+        dict(intro="In this problem we look at multiples of 10 and 5.", steps=["Multiples of 10 end in 0.", "Multiples of 5 end in 0 or 5.", "Test 2,300 and 2,375."], tools=[HUN(window=[1, 30])]),
+        dict(intro="In this problem we test 513 with the digit sum.", steps=["5 + 1 + 3 = 9.", "9 is divisible by 3: yes.", "9 is divisible by 9: yes."], tools=[MC(9)]),
+        dict(intro="In this problem we test 84 for 6 with two rules.", steps=["6 = 2 × 3.", "84 is even: ÷ 2 yes.", "8 + 4 = 12: ÷ 3 yes.", "Both yes: ÷ 6 yes."], tools=[MC(6)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we test 63 and 57 for 9.", steps=["6 + 3 = 9: yes.", "5 + 7 = 12: not ÷ 9.", "12 is ÷ 3, so 57 is ÷ 3."], tools=[MC(9)]),
+        dict(intro="In this problem we halve to test for 4.", steps=["Halve 92: 46. Even: yes.", "Halve 74: 37. Odd: no."], tools=[MC(4)]),
+        dict(intro="In this problem we check a sentence about even numbers.", point="Divisible by 4 means divisible by 2, but not the other way: 6 is even and not divisible by 4.",
+             steps=["Find an even number: 6.", "6 ÷ 4 = 1 r 2.", "Not every even number works: False."], tools=[MC(4)]),
+        dict(intro="In this problem we tick a table for 3, 4 and 12.", steps=["Test ÷ 3 with the digit sum.", "Test ÷ 4 by halving.", "÷ 12 needs both."], tools=[MC(12)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we circle numbers divisible by 5.", tools=[HUN(multiples=5)]),
+        dict(intro="In this problem we circle even numbers.", tools=[HUN(multiples=2)]),
+        dict(intro="In this problem we test 261 for 9.", point="★ Digit sum 2 + 6 + 1 = 9, so 261 is divisible by 9.",
+             steps="1. Add the digits: 2 + 6 + 1 = 9. 2. 9 is divisible by 9. 3. Circle a).",
+             tell="“Add the digits. Do not look at the last digit for 9.”", ell="Read each choice aloud. Frame: “The digit sum is ___.”",
+             tier2="Digit sum boxes: write 2, 6, 1 in boxes and add.",
+             watch="Circling c) (thinking odd numbers are never divisible). Response: “Odd numbers can be ÷ 9. Add the digits.”", tools=[MC(9)]),
+        dict(intro="In this problem we test 7,425 with three rules.", tools=[MC(9)]),
+        dict(intro="In this problem we tick a table for 3, 4 and 12.", tools=[MC(12)]),
+        dict(intro="In this problem we find numbers divisible by 6.", tools=[MC(6)]),
+        dict(intro="In this problem we check Dora's idea.", tools=[HUN(multiples=5)]),
+        dict(intro="In this problem we pack 315 books in boxes.", tools=[MC(9)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we test 702 for 3, 6 and 9.", steps=["7 + 0 + 2 = 9: ÷ 3 and ÷ 9.", "702 is even and ÷ 3: ÷ 6."]),
+        dict(intro="In this problem we check a sentence about 4.", steps=["Test 14: it ends in 4.", "14 ÷ 4 = 3 r 2.", "Circle False."]),
+    ],
+}, WARM4, "In this lesson we will use rules to test if a number is divisible by 2, 3, 4, 5, 6, 9 or 10.",
+   "Multiplication chart for boxes 1 and 2; number line from 4.6 to 4.7 for box 3; draw the rectangle for box 4.",
+   learn=dict(intro="In this part we learn 3 words: divisible by, ones digit, digit sum.",
+              point="A rule saves dividing. The ones digit works for 2, 5 and 10 because 10 is divisible by them; the digit sum works for 3 and 9."))
+big_boxes(L)
+done(L)

@@ -193,6 +193,17 @@
    "ccss": "1.NBT.A.1, 2.MD.B.6"
   },
   {
+   "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+   "grade": "G1",
+   "title": "Fact families - addition and subtraction bonds within 20",
+   "path": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+   "sheet": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/sheet.pdf",
+   "extra": "lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Autumn Block 2 · Step 2",
+   "ccss": "1.OA.B.3, 1.OA.B.4, 1.OA.C.6"
+  },
+  {
    "id": "G1_Introduce_the_multiplication_symbol",
    "grade": "G1",
    "title": "Introduce the multiplication symbol",
@@ -212,6 +223,17 @@
    "slides": 16,
    "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
    "ccss": "1.G.A.1, 4.G.A.3"
+  },
+  {
+   "id": "G1_Measure_in_centimetres",
+   "grade": "G1",
+   "title": "Measure in centimetres",
+   "path": "lessons/g1-measure-in-centimetres/",
+   "sheet": "lessons/g1-measure-in-centimetres/sheet.pdf",
+   "extra": "lessons/g1-measure-in-centimetres/extra.pdf",
+   "slides": 19,
+   "wrm": "WRM Year 2 · Spring Block 3 · Step 1",
+   "ccss": "1.MD.A.2, 2.MD.A.1"
   },
   {
    "id": "G1_Mixed_addition_and_subtraction",
@@ -1569,6 +1591,17 @@
    "ccss": "5.OA.A.2"
   },
   {
+   "id": "K_1_more_and_1_less",
+   "grade": "K",
+   "title": "1 more and 1 less",
+   "path": "lessons/k-1-more-and-1-less/",
+   "sheet": "lessons/k-1-more-and-1-less/sheet.pdf",
+   "extra": "lessons/k-1-more-and-1-less/extra.pdf",
+   "slides": 20,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 7",
+   "ccss": "K.CC.B.4"
+  },
+  {
    "id": "K_1_more_1_less",
    "grade": "K",
    "title": "1 more, 1 less",
@@ -1848,6 +1881,17 @@
    "slides": 17,
    "wrm": "WRM Year 1 · Summer Block 4 · Step 4",
    "ccss": "K.CC.A.2, 1.NBT.A.1"
+  },
+  {
+   "id": "K_The_number_line_to_20",
+   "grade": "K",
+   "title": "The number line to 20",
+   "path": "lessons/k-the-number-line-to-20/",
+   "sheet": "lessons/k-the-number-line-to-20/sheet.pdf",
+   "extra": "lessons/k-the-number-line-to-20/extra.pdf",
+   "slides": 24,
+   "wrm": "WRM Year 1 · Spring Block 1 · Step 8",
+   "ccss": "K.CC.A.3"
   },
   {
    "id": "K_The_number_line_to_50",

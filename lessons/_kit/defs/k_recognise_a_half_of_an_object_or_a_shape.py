@@ -246,7 +246,8 @@ L = dict(
     id="K_Recognise_a_half_of_an_object_or_a_shape", warm_h=30, check_h=46,
     tools=["shapes2d", "grid", "counters"],
     grade="Kindergarten",
-    title="Recognise a half of an object or a shape",
+    title="Recognize a half of an object or a shape",
+    slug="k-recognise-a-half-of-an-object-or-a-shape",  # site title "Recognise ..."; US spelling on the page
     ican="I can tell if an object or a shape is cut in half.",
     ccss="1.G.A.3",
     wrm="WRM Year 1 · Summer Block 2 · Step 1",
@@ -265,10 +266,10 @@ L = dict(
         stem="The whole is split into 2 equal parts. There are 2 halves in a whole.",
     ),
     ido=[
-        dict(prompt="Is the orange cut in half? Circle Yes or No.", svg=one("orange", size=180, cut=(V, 0)), work=YN,
+        dict(prompt="Circle Yes or No. Is the orange cut in half?", svg=one("orange", size=180, cut=(V, 0)), work=YN,
              a="Yes. The whole is split into 2 equal parts.",
              notes="DO: Point to the whole orange, then to each part. ASK: “Are the 2 parts the same size?” SAY: “Yes. 2 equal parts. Each part is a half.”"),
-        dict(prompt="Tiny says: “I cut the cake in half.” Is Tiny right? Circle Yes or No. Circle equal or not equal.", svg=one("cake", size=180, cut=(H, 0.5)), work=YN + EQ,
+        dict(prompt="Tiny says: “I cut the cake in half.” Is Tiny right? Circle 2 answers.", svg=one("cake", size=180, cut=(H, 0.5)), work=YN + EQ,
              a="No. The parts are not equal.",
              notes="THINK ALOUD: “I see 2 parts. Is one part bigger? Yes. The parts are not equal, so it is not a half.” Fold a paper circle off-center to show it."),
     ],
@@ -302,7 +303,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Circle the circle that shows a half.", svg=row([dict(shape="circle", cut=(V, -0.5), shade=-1), dict(shape="circle", cut=(V, 0), shade=-1)], size=140),
              a="B"),
-        dict(wide=True, prompt="Is half of the square shaded? Circle Yes or No. Circle equal or not equal.", svg=one("square", size=140, cut=(D, 0), shade=1), work=YN + EQ, a="Yes. The 2 parts are equal."),
+        dict(wide=True, prompt="Is half of the square shaded? Circle 2 answers.", svg=one("square", size=140, cut=(D, 0), shade=1), work=YN + EQ, a="Yes. The 2 parts are equal."),
     ],
 )
 L["student_intro"] = "In this lesson we will find out if a whole is cut in half. A half is 1 of 2 equal parts."

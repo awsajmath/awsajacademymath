@@ -50,7 +50,7 @@ GRIDT = {"k": "grid", "cols": 10, "rows": 10}
 
 L = dict(
     id="G5_The_first_quadrant", warm_h=30, check_h=48,
-    tools=["grid", "numberline", "counters", "timer"],
+    tools=["coordgrid", "grid", "numberline", "counters", "timer"],
     grade="Grade 5",
     title="The first quadrant",
     ican="I can read and plot points (x, y) on a coordinate grid: across first, then up.",

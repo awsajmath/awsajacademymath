@@ -18,9 +18,31 @@ def _road(stops, W=600, H=240, **k):
     return road(stops, W, H, **k)
 
 
+def MAPG(items, cols=8, rows=5, goal=None):
+    """the grid map tool as this problem's picture map: each (name, fx, fy, size) goes in the square at the same place
+    (a word card), and a bug starts in the bottom-left corner to walk to things ("next to")."""
+    sq = lambda fx, fy: [min(cols - 1, int(fx * cols)), rows - 1 - min(rows - 1, int(fy * rows))]
+    its = [sq(fx, fy) + [n] for n, fx, fy, *_ in items if n and n != "x"]
+    d = {"k": "gridmap", "cols": cols, "rows": rows, "items": its, "start": [0, 0], "mode": "arrows"}
+    xs = [sq(fx, fy) for n, fx, fy, *_ in items if n == "x"]
+    if xs: d["goal"] = xs[0]
+    return d
+
+
+def ROAD(stops, gap_at=(), rows=3):
+    """the grid map tool as this problem's route map: the stops in order along a road (the middle row), "up" stops
+    above it and "down" stops below (rows=1: all on the path); a bug starts at the first stop and Follow the route
+    walks it to the last. gap_at / None: the empty place to draw."""
+    n = len(stops)
+    st = [(s, "up") if not isinstance(s, tuple) else s for s in stops]
+    its = [[2 * i, (2 if side == "up" else 0) if rows == 3 else 0, k] for i, (k, side) in enumerate(st) if k and k != "gap" and i not in gap_at]
+    return {"k": "gridmap", "cols": 2 * n - 1, "rows": rows, "items": its, "start": [0, 1 if rows == 3 else 0], "face": "right",
+            "mode": "arrows", "route": f"{2 * n - 2} right"}
+
+
 L = dict(
     id="PK_Create_own_maps_from_familiar_places", warm_h=30, check_h=46,
-    tools=["grid", "numbertrack", "counters"],
+    tools=["gridmap", "grid", "numbertrack", "counters"],
     grade="PK4",
     title="Create own maps from familiar places",
     ican="I can draw a map of a place I know.",
@@ -131,7 +153,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we match a map to a model.",
         steps=["Find the tree on the map: on the left.", "Look at each model.", "Find the tree on the left.", "Circle that model."],
-        tools=[{"k": "grid", "cols": 6, "rows": 4}],
+        tools=[dict(MAPG([("tree", .25, .4), ("pond", .7, .6)], 4, 3), label="Grid map: the map")],
         point="A model matches the map when each thing is in the same place: the tree is next to the pond.", say="“Where is the tree on the map? Where is it on this model?”", ell="Frame: “The tree is next to the pond.”",
         tier2="Put a real toy tree and a blue plate on a tray to match the map.",
         watch="Circling the first model. Response: “Is the tree in the same place? Look at what it is next to.”"),
@@ -150,13 +172,13 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: map, route, first a
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we start Sara's map. First, the house.",
         steps=["Point to the road.", "Draw the house at the start.", "Say: “First, Sara leaves the house.”"],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
+        tools=[ROAD([("house", "up"), (None, "down"), (None, "down"), (None, "up")])],
         point="A route map starts where we start. Sara starts at the house, so it goes at the start of the road.", say="“First, Sara leaves the house. Where does the house go? Why?”", student="“First, the house.”",
         ell="Hold up 1 finger for first.", tier2="Put a toy house at the start of a paper road.",
         watch="Drawing the house in the middle. Response: “Where does Sara start? The start of the road.”"),
     _gd(intro="In this problem we add what Sara passes, in order.",
         steps=["Say: “Next, the trees.” Draw them.", "Say: “Then, the park.” Draw it.", "Say: “Finally, the school.” Draw it.", "Point along the road and say all 4."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4}],
+        tools=[ROAD(WAY)],
         point="Draw each place in the order we pass it, so the map shows the real way.", say="“Next ... then ... finally ... How do you know what comes next?”", student="“First the house, next the trees, then the park, finally the school.”",
         ell="Fingers 1, 2, 3, 4 with first, next, then, finally.", tier2="Give 4 photo cards to put in order on the road.",
         watch="Putting the school before the park. Response: “Walk it. Which do we get to first?”"),
@@ -164,7 +186,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we read Sara's map. What does Sara pass first?",
         steps=["Start at the house.", "Walk a finger along the road.", "Say the first place: the trees.", "Say the next place: the park."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
+        tools=[ROAD(WAY)],
         point="Read a route map in order from the start: the first place after the house is first.", say="“What does Sara pass first? How do you know?”", student="“First, I pass the trees. Next, I pass the park.”",
         ell="Frame: “First, I pass the ___.”", tier2="Move a toy person along the road and stop at each place.",
         watch="Saying the house is passed first. Response: “Sara starts at the house. What do we pass after it?”"),
@@ -176,13 +198,13 @@ for p, g in zip(L["wedo"], [
         watch="Putting the carpet anywhere. Response: “Look at our room. What is the carpet next to? Put it there on the map.”"),
     _gd(intro="In this problem we follow a treasure map. X marks the spot.",
         steps=["Find the X.", "Say what is next to the X: the tree.", "Go to the real tree.", "Find the treasure."],
-        tools=[{"k": "grid", "cols": 8, "rows": 6}],
+        tools=[MAPG([("palm", .18, .35), ("x", .45, .35), ("bush", .78, .35), ("park", .3, .78), ("house", .78, .76)], 6, 4)],
         point="A map helps someone find a place: the X shows where, next to the palm tree.", say="“Where did you find the treasure? How did the map help?”", student="“The treasure is next to the tree.”",
         ell="Say and point: “X marks the spot.”", tier2="Walk with an adult holding the map; stop at each place.",
         watch="Going to the bush. Response: “Look at the map. What is next to the X?”"),
     _gd(intro="In this problem we add a shop to Sara's map.",
         steps=["Find the park.", "Find the dashed box next to it.", "Draw the shop there.", "Say the whole route."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 5, "hide": [4]}],
+        tools=[ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("shop", "up"), ("school", "up")], gap_at=(3,))],
         point="The shop goes next to the park, because that is where it is on the route.", say="“The shop is next to the park. Where do we draw it? Why?”", student="“House, trees, park, shop, school.”",
         ell="Frame: “The shop is next to the ___.”", tier2="Give a shop photo card to place first.",
         watch="Drawing the shop at the end. Response: “Is it next to the park or next to the school?”"),
@@ -190,19 +212,19 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we trace the way to school.",
         steps=["Put your pencil on the green dot.", "Follow the dots along the road.", "Stop at the school."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 3, "marker": 1}],
+        tools=[ROAD([("house", "up"), ("palms", "down"), ("school", "up")])],
         point="Follow the road from the start to the end, past each place in order.", ell="Frame: “I go from the house to the school.”", tier2="Trace with a finger first, then the pencil.",
         tell="“Start at the green dot.”",
         watch="Going off the road. Response: “Stay on the road. That is the way Sara walks.”"),
     _gd(intro="In this problem we find what Sara passes first.",
         steps=["Start at the house.", "Walk a finger along the road.", "Stop at the first place.", "Circle it."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
+        tools=[ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")])],
         point="The first place Sara passes is the one after the house: the palm trees.", ell="Frame: “First, Sara passes the trees.”", tier2="Move a counter along the road.",
         tell="“Start at the house.”",
         watch="Circling the house or the school. Response: “Sara starts at the house. Sara does not pass it. What is next?”"),
     _gd(intro="In this problem we draw the park next to the trees.",
         steps=["Find the trees.", "Find the dashed box next to them.", "Draw the park in the box."],
-        tools=[{"k": "grid", "cols": 8, "rows": 4}],
+        tools=[ROAD([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], gap_at=(2,))],
         point="★★ Put the park next to the trees, so the map shows the real place.", ell="Frame: “The park is next to the trees.”", tier2="Show a park photo; draw just a swing.",
         tell="“Draw it in the dashed box.”",
         watch="Drawing the park by the school. Response: “Next to the trees. Find the trees first.”"),
@@ -216,7 +238,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we follow a map. What do we pass first?",
         steps=["Start at the house.", "Walk a finger along the road.", "Say what comes first and next.", "Say where it ends."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
+        tools=[ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])],
         point="Follow a map and say the places in order from the start.", reveals="Names the shop, then the trees, then the school. Note who skips or jumbles the order.",
         ell="Frame: “First, I pass the ___. Next, I pass the ___.”", tier2="Allow pointing to each place first.",
         watch="Starting at the school. Note it; do not correct during the exit ticket."),

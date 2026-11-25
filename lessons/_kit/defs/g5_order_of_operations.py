@@ -2,8 +2,9 @@
 Sources: WRM Y6 Autumn Block 2 (Four operations) Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: WRM's priority pyramid,
 counter arrays, and expressions with color-coded brackets and numbered step badges (1 = do this first).
-Powers are on the pyramid (as in WRM) but not practiced: CCSS 5.OA.A.1 has no exponents. Money is in dollars."""
-from lessons import BOX, SBOX, choices, _gd
+Powers are on the pyramid (as in WRM) but not practiced: CCSS 5.OA.A.1 has no exponents. Money is Qatari riyals (QR)."""
+from lessons import BOX, SBOX, choices
+from defs._yb18 import gd as _gd
 from defs._g5_expressions import expr, pyramid, counters, RED_C, BLUE_C, YEL_C, tokens
 from defs._g5_algebra import vstack, hstack
 
@@ -95,9 +96,9 @@ L = dict(
         dict(stars=3, prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many are left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Annie has {SBOX} left.</p>',
              a="35 − 3 × 7 = 35 − 21 = 14"),
-        dict(stars=3, prompt="Dora has $100. Dora is given $25 more. Then Dora buys 7 books for $5 each. Write one calculation. How much is left?",
+        dict(stars=3, prompt="Dora has QR 100. Dora is given QR 25 more. Then Dora buys 7 books for QR 5 each. Write one calculation. How much is left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Dora has ${SBOX} left.</p>',
-             a="100 + 25 − 7 × 5 = 125 − 35 = $90"),
+             a="100 + 25 − 7 × 5 = 125 − 35 = QR 90"),
     ],
     exit=[
         dict(wide=True, prompt="Work it out: 25 + 9 × 13", svg=Q("25 + 9 × 13"), work="", a="9 × 13 = 117, 25 + 117 = 142"),
@@ -243,3 +244,100 @@ for p, g in zip(L["exit"], [
         watch="Brackets round 5 × 5 (gives 30). Note who does not check.",
         reveals="Uses brackets to control the order."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# Qatari money, multi-step problems with grid paper (work=True), CCSS test formats (true / false, a) b) c) d),
+# 45 ÷ (17 − 8), insert brackets in 35 − 27 ÷ 2 = 4) ----------
+from defs._yb31 import upgrade, finish, done, calc, Wm, wq, vis, big, mc, tf_line, ARR, MC, NL, CNT
+
+L["prereq"][0].update(q=f'Circle the calculation for the counters.<div class="vis">{counters(2, [(4, RED_C)], r=13, gap=31)}</div>{choices(["2 + 4", "2 × 4", "4 − 2"])}',
+                      a="2 × 4 (2 rows of 4 = 8)", slide="2 rows of 4 counters. Which calculation: 2 + 4, 2 × 4 or 4 − 2?")
+L["prereq"][2].update(q=f'<p class="big">8 − 3 + 2 =</p>', calc=True)
+# ★ 18 − 2 × 6 becomes a true / false equation (test format); ★★ 24 ÷ 4 + 2 × 3 becomes 45 ÷ (17 − 8) (CCSS test item)
+L["youdo"][2] = dict(stars=1, prompt="Is it true or false? Circle.", work=tf_line("18 − 2 × 6 = 96"),
+                     a="False. × first: 2 × 6 = 12, 18 − 12 = 6.")
+L["youdo"][3]["work"] = mc(["4 × 1 + 2", "4 × (1 + 2)", "4 + 1 + 2"]) + f'<p class="frame">= {SBOX}</p>'
+L["youdo"][3]["a"] = "b) 4 × (1 + 2) = 12"
+L["youdo"][4] = dict(stars=2, prompt="Number the steps. Then work it out.", svg=Q("45 ÷ (17 − 8)"), work="",
+                     a="17 − 8 = 9, 45 ÷ 9 = 5")
+L["youdo"][5] = dict(stars=2, prompt="Draw brackets to make each one correct.",
+                     svg=_w(vstack(expr("35 − 27 ÷ 2 = 4", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
+                     work="", a="(35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20")
+L["youdo"][6].update(prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. "
+                     "Write one calculation. How many stickers are left?", work=True)
+L["youdo"][7].update(prompt="Dora has QR 100. Dora gets QR 25 more. Dora buys 7 books. Each book costs QR 5. "
+                     "Write one calculation. How much money is left?", work=True, a="100 + 25 − 7 × 5 = 125 − 35 = QR 90")
+
+WARM4 = [
+    Wm(big("9 × 7 ="), "63", "9 × 7 = ___", "Multiply", "fluency", calc=True),
+    Wm(f'Circle all the factors of 12.{mc(["3", "5", "6", "8"], letters=False)}', "3 and 6", "Circle all the factors of 12: 3, 5, 6, 8.", "Factors", "last week"),
+    Wm(big("3,000 − 1,275 ="), "1,725", "3,000 − 1,275 = ___", "Subtract", "last month", calc=True),
+    Wm(big("2 km 80 m = {B} m"), "2,080", "2 km 80 m = ___ m", "Measurement", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we match counters to a calculation.", steps=["Count the rows: 2.", "Count in each row: 4.", "2 rows of 4 is 2 × 4.", "Circle 2 × 4."],
+             tools=[ARR(2, 4)]),
+        dict(intro="In this problem we build 5 × 4, then add 4 more.", steps=["Build 5 rows of 4: 20.", "Add 4 more counters.", "Count: 24."],
+             tools=[ARR(5, 4), CNT(24)]),
+        dict(intro="In this problem + and − are on the same level.", steps=["Start on the left: 8 − 3 = 5.", "Then 5 + 2 = 7."],
+             tools=[NL(0, 10)]),
+    ],
+    "ido": [
+        dict(intro="In this problem Dexter adds 1 apple to each bag.", steps=["Each bag has 5 + 1.", "Brackets first: 5 + 1 = 6.", "Then 6 × 6 = 36."],
+             tools=[ARR(6, 6)]),
+        dict(intro="In this problem × and + are in one calculation.", steps=["× is higher on the pyramid.", "Step 1: 5 × 2 = 10.", "Step 2: 2 + 10 = 12."],
+             tools=[ARR(2, 5), CNT(12)]),
+        dict(intro="In this problem the same numbers give different answers.", steps=["Top: × first. 2 × 3 = 6. 8 − 6 = 2.", "Bottom: brackets first. 8 − 2 = 6. 6 × 3 = 18."],
+             tools=[ARR(3, 6)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we number the steps with brackets.", steps=["Brackets first: write 1 under +.", "2 + 1 = 3.", "Then 3 × 3 = 9."], tools=[ARR(3, 3)]),
+        dict(intro="In this problem ÷ and − are in one calculation.", steps=["÷ is higher: write 1 under ÷.", "12 ÷ 4 = 3.", "Then 20 − 3 = 17."], tools=[NL(0, 20)]),
+        dict(intro="In this problem we check Tiny's answer.", steps=["× first: 6 × 2 = 12.", "10 + 12 = 22, not 32.", "Brackets: (10 + 6) × 2 = 32."], tools=[ARR(2, 16)]),
+        dict(intro="In this problem + and − are on one level.", steps=["Same level: left to right.", "10 − 3 = 7.", "7 + 4 = 11."], tools=[NL(0, 12)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we do × before +.", tools=[ARR(3, 5)]),
+        dict(intro="In this problem the brackets come first.", tools=[ARR(5, 7)]),
+        dict(intro="In this problem we check if the equation is true.", point="★ True or false: × before −, so 18 − 2 × 6 = 6, not 96.",
+             steps="1. Number the steps: × is 1, − is 2. 2. 2 × 6 = 12. 3. 18 − 12 = 6. 4. 6 is not 96: circle False.",
+             tell="“Work it out first. Then compare with the answer given.”", ell="Frame: “It is false because ___ comes first.”",
+             tier2="Cover 18 − with a card until 2 × 6 is done.",
+             watch="Circling True (18 − 2 = 16, 16 × 6 = 96, left to right). Response: “Which is higher on the pyramid, − or ×?”",
+             tools=[ARR(2, 6)]),
+        dict(intro="In this problem we match counters to a calculation.", tools=[ARR(4, 3)]),
+        dict(intro="In this problem the brackets hold a subtraction.", point="★★ Brackets first: 17 − 8 = 9, then 45 ÷ 9 = 5.",
+             steps="1. Write 1 under −, 2 under ÷. 2. Step 1: 17 − 8 = 9. 3. Step 2: 45 ÷ 9 = 5.",
+             tell="“Look for brackets first. The ÷ waits.”", ell="Frame: “Brackets come first, so I do 17 − 8.”",
+             tier2="Multiplication chart: find 45 in the 9 column.",
+             watch="45 ÷ 17 first, or ignoring brackets: 45 ÷ 17 does not work. Response: “Brackets are at the top of the pyramid.”",
+             tools=[MC(9)]),
+        dict(intro="In this problem we draw brackets to make it true.", point="★★ Brackets change the order: (35 − 27) ÷ 2 = 8 ÷ 2 = 4; (3 + 2) × 4 = 20.",
+             steps="1. Work it out with no brackets. 2. Try brackets round two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
+             tell="“Try, then check. Brackets go round the part you want first.”", ell="Frame: “I put brackets round ___ so it is ___.”",
+             tier2="Forced choice: “Brackets round 35 − 27, or round 27 ÷ 2?” Then check.",
+             watch="Brackets round 27 ÷ 2 (not a whole number). Response: “Work it out. Is it 4?”"),
+        dict(intro="In this problem Annie gives stickers to friends.", tools=[ARR(3, 7)]),
+        dict(intro="In this problem Dora spends riyals on books.",
+             steps="1. Start: QR 100. 2. Gets more: + 25. 3. Books: 7 × 5. 4. One calculation: 100 + 25 − 7 × 5. 5. × first: 35. 6. 125 − 35 = QR 90.",
+             tell="“Write the story in order. Then use the pyramid. The books cost 7 × 5.”",
+             ell="Pre-teach “gets” (+) and “buys” (−). Underline each in the story.",
+             watch="125 − 7 = 118, then × 5 (left to right). Response: “Which is higher on the pyramid?”",
+             tier2="Riyal notes: QR 100 and QR 25, then take away 7 notes of QR 5.", tools=[ARR(7, 5)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we work out 25 + 9 × 13.", steps=["× first: 9 × 13 = 117.", "Then 25 + 117 = 142."]),
+        dict(intro="In this problem we draw brackets to make 50.", steps=["Try (5 + 5) × 5.", "10 × 5 = 50. True."]),
+    ],
+}, WARM4, "In this lesson we will use the order of operations. Brackets first, then × and ÷, then + and −.",
+   "Multiplication chart for box 1; factor pairs with counters for box 2; grid paper for box 3; 1 km = 1,000 m card for box 4.",
+   learn=dict(intro="In this part we learn 3 words: operation, priority, brackets.",
+              point="Operations have a priority order: brackets, then × and ÷, then + and −. The order changes the answer, so we agree on one order."))
+L["youdo"][7]["guide"] = L["youdo"][7]["guide"].replace("$", "QR ")
+done(L)
+# keep the CCSS test items on the main sheet: the first ★ / ★★ stay, the rest move from the end
+_y = L["youdo"]
+_y[4]["stars"], _y[2]["stars"] = 1, 2
+L["youdo"] = [_y[0], _y[4], _y[1], _y[5], _y[2], _y[3], _y[6], _y[7]]

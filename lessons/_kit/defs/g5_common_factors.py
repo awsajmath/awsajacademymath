@@ -225,3 +225,65 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Point to the word “common”.", tier2="Allow the 24 list from question 1.",
         watch="Listing 5 or 8. Note it: re-teach “in both”."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, circ, tf_rows, fillpics
+
+MC = lambda col, **k: dict(k="multchart", col=col, **k)
+AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
+swap(L, "prereq", 0, dict(q=f'Circle all the factors of 16.{circ(["1", "2", "3", "4", "6", "8", "16"])}', a="1, 2, 4, 8, 16",
+                           slide="Circle all the factors of 16: 1, 2, 3, 4, 6, 8, 16."),
+     intro="In this problem we circle every factor of 16.", point="Factors come in pairs: 1 × 16, 2 × 8, 4 × 4. 3 and 6 do not divide 16 exactly.",
+     say="“Does 3 go into 16 exactly?”", ell="Frame: “___ is a factor of 16 because ___ × ___ = 16.”",
+     tier2="16 counters: make equal rows.", watch="Circling 6 (6 + 10 = 16). Response: “Factors multiply: 6 × what = 16?”",
+     stuck="Gate: if students cannot find factor pairs, practice with arrays before common factors.", tools=[AR(2, 8), MC(4, hit=[4, 4])])
+swap(L, "youdo", 4, dict(stars=2, prompt="Which number is NOT a common factor of 20 and 60? Circle it.",
+                          work=mc(["4", "5", "6", "10"]), a="c) 6 (6 is not a factor of 20)"),
+     intro="In this problem we find the number that is not a common factor.", point="★★ 4, 5 and 10 divide 20 and 60 exactly. 6 divides 60 but not 20.",
+     steps="1. Test each number with 20. 2. Test it with 60. 3. The one that fails a test is NOT a common factor. 4. Circle c.",
+     tell="“Look out for NOT. It must divide BOTH numbers.”", ell="Point to NOT. Frame: “6 is not a factor of 20 because ___.”",
+     tier2="Multiplication chart: is 20 in the 6 column?", watch="Circling 4. Response: “4 × 5 = 20 and 4 × 15 = 60. 4 works.”",
+     tools=[MC(6), AR(4, 5)])
+swap(L, "youdo", 5, dict(stars=2, prompt="Circle True or False for each one.",
+                          work=tf_rows("5 is a common factor of 15 and 20.", "4 is a common factor of 12 and 18.", "1 is a common factor of 7 and 9."),
+                          a="True. False (4 is not a factor of 18). True.", wide=True),
+     intro="In this problem we check if each sentence is true.", point="★★ A common factor divides both numbers exactly: 4 divides 12 but not 18.",
+     steps="1. Divide the first number. 2. Divide the second number. 3. Both exact: True. One not exact: False.",
+     tell="“Check BOTH numbers each time.”", ell="Teach True = right, False = not right.",
+     tier2="Counters: share 18 into groups of 4. Is any left?", watch="Calling the 2nd True after checking only 12. Response: “Check 18 too: 18 ÷ 4 has 2 left.”",
+     tools=[MC(4), MC(5)])
+for _s, _i in (("ido", 2), ("wedo", 2), ("youdo", 7)):
+    L[_s][_i]["multistep"] = True
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("8 × 6 ="), "48", "8 × 6 = ___", "Times facts", "fluency", calc=True),
+        Wm(f'Round 7.46 to 1 decimal place.{fr("{B}")}', "7.5", "Round 7.46 to 1 decimal place.", "Decimals", "last week"),
+        Wm(calc("6,000 − 2,450 ="), "3,550", "6,000 − 2,450 = ___", "Subtract", "last month", calc=True),
+        Wm(f'How many lines of symmetry does a square have? Circle.{mc(["1", "2", "4"])}', "c) 4",
+           "How many lines of symmetry does a square have: 1, 2 or 4?", "Geometry", "last term"),
+    ],
+    student_intro="In this lesson we will find common factors: factors that are in both lists.",
+    warm_tier2="Multiplication chart for box 1; number line for box 2; place value chart for box 3; a paper square to fold for box 4.",
+    intros=dict(
+        prereq=["", "In this problem we decide if 7 is a factor of 21.", "In this problem we list the factors of 11."],
+        ido=["In this problem we find the common factors of 10 and 20.", "In this problem we sort the factors of 12 and 8.",
+             "In this problem we find Tommy's number."],
+        wedo=["In this problem we sort factors of 15 and 24.", "In this problem we find the common factors of 12 and 20.",
+              "In this problem we find how many party bags Alex can make.", "In this problem we explain if 1 is always a common factor."],
+        youdo=["In this problem we ring the common factors of 6 and 9.", "In this problem we sort factors of 8 and 10.",
+               "In this problem we check if 4 is a common factor of 32 and 44.", "In this problem we find the common factors of 20 and 50.",
+               "", "", "In this problem we find the greatest common factor of 24 and 36.", "In this problem we find the greatest number of bags."],
+        exit=["In this problem we list all the factors of 24.", "In this problem we find the common factors of 24 and 30."]),
+    tools=dict(
+        prereq=[None, [MC(7, hit=[3, 7])], [AR(1, 11)]],
+        ido=[[MC(10), MC(5)], [AR(3, 4), AR(2, 4)], [MC(3), MC(5)]],
+        wedo=[[AR(3, 5), AR(4, 6)], [AR(3, 4), AR(4, 5)], [MC(5), MC(7)], [AR(1, 7)]],
+        youdo=[[AR(2, 3), AR(3, 3)], [AR(2, 4), AR(2, 5)], [MC(4, hit=[8, 4]), MC(4, hit=[11, 4])], [AR(4, 5), AR(5, 10)], None, None,
+               [AR(4, 6), AR(6, 6)], [AR(4, 6), AR(3, 6)]],
+        exit=[[AR(4, 6), MC(6)], [AR(5, 6), MC(6)]]))
+fillpics(L, skip={("ido", 1), ("ido", 2), ("wedo", 0), ("youdo", 1)})
+L["youdo"][7]["work"] = fr("Bags: {B}") + fr("Pencils in each bag: {B}") + fr("Erasers in each bag: {B}")
+L["prereq"][0]["q"] = f'Circle all the factors of 16.{circ(["2", "3", "4", "6", "8"])}'
+L["prereq"][0].update(a="2, 4, 8", slide="Circle all the factors of 16: 2, 3, 4, 6, 8.")

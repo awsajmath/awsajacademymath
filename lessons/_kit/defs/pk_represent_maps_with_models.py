@@ -26,9 +26,20 @@ def _model(items, W=420, H=280, **k):
     return scene(items, W, H, style="model", **k)
 
 
+def MAPG(items, cols=8, rows=5, goal=None):
+    """the grid map tool as this problem's picture map: each (name, fx, fy, size) goes in the square at the same place
+    (a word card), and a bug starts in the bottom-left corner to walk to things ("next to")."""
+    sq = lambda fx, fy: [min(cols - 1, int(fx * cols)), rows - 1 - min(rows - 1, int(fy * rows))]
+    its = [sq(fx, fy) + [n] for n, fx, fy, *_ in items if n and n != "x"]
+    d = {"k": "gridmap", "cols": cols, "rows": rows, "items": its, "start": [0, 0], "mode": "arrows"}
+    xs = [sq(fx, fy) for n, fx, fy, *_ in items if n == "x"]
+    if xs: d["goal"] = xs[0]
+    return d
+
+
 L = dict(
     id="PK_Represent_maps_with_models", warm_h=30, check_h=46,
-    tools=["grid", "counters", "shapes3d"],
+    tools=["gridmap", "grid", "counters", "shapes3d"],
     grade="PK4",
     title="Represent maps with models",
     ican="I can build a model of a map.",
@@ -147,7 +158,7 @@ for p, g in zip(L["prereq"], [
         watch="Circling the cat in the box. Response: “Is it in or next to? Next to is beside.”"),
     _gd(intro="In this problem we look at a map. Where is the pond?",
         steps=["Name each thing on the map.", "Find the blue pond.", "Circle it."],
-        tools=[{"k": "grid", "cols": 6, "rows": 4}],
+        tools=[MAPG([("house", .2, .32), ("pond", .7, .7), ("tree", .72, .28)], 6, 4)],
         point="A map uses pictures for real things: the blue shape is the water of the pond.", say="“What can you see on the map?”", ell="Point and say: house, tree, pond. Children repeat each word.",
         tier2="Hold a blue plate: “This is a pond.” Then find it on the map.",
         watch="Circling the tree. Response: “A pond has water. Which one is blue?”",
@@ -160,13 +171,13 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: map, model, next to
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we look at a farm map. What can you see?",
         steps=["Point to each thing.", "Say its name: tree, cow, fence, pond, ducks, sheep.", "Children say it after you."],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[MAPG(FARM)],
         point="A map is a picture from above. It shows what is there and where.", say="“What can you see on the map?”", student="“I can see a cow.”",
         ell="Point and name; children echo. Frame: “I can see a ___.”", tier2="Give the real toys to hold as each one is named.",
         watch="Naming without pointing. Response: “Show me where it is.”"),
     _gd(intro="In this problem we build the model. Where does the cow go?",
         steps=["Put the toy tree in the same place as the map.", "Find the cow on the map.", "Put the toy cow in the same place.", "Say: “The cow is next to the tree.”"],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[MAPG(FARM)],
         point="Each toy goes where its picture is on the map, so the model shows the same places.", say="“Where is the cow on the map? Put it there.”", student="“The cow is next to the tree.”",
         ell="Point to the map, then to the tray: “here ... here”.", tier2="Put the map under a clear tray so toys sit right on the pictures.",
         watch="Putting the cow anywhere. Response: “Look at the map. Same place.”"),
@@ -174,25 +185,25 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the ducks on the map.",
         steps=["Find the ducks.", "Say where they are: in the pond.", "Put toy ducks in the pond on the tray."],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[MAPG(FARM)],
         point="Say where a thing is with a place word: in, next to. The word tells someone where to look.", say="“Where are the ducks?”", student="“The ducks are in the pond.”",
         ell="Frame: “The ___ are in the ___.”", tier2="Forced choice: “In the pond or next to the tree?”",
         watch="Saying only “there”. Response: “Use a place word: in, next to.”"),
     _gd(intro="In this problem we put the sheep on the model.",
         steps=["Find the sheep on the map.", "Say: “next to the pond”.", "Put the toy sheep there.", "Check: same place?"],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[MAPG(FARM)],
         point="Look at the map first: what is the sheep next to? Put the toy in the same place.", say="“Is it the same place? How do you know?”", student="“The sheep are next to the pond.”",
         ell="Frame: “The sheep are next to the ___.”", tier2="Point on the map with one hand and on the tray with the other.",
         watch="Putting the sheep next to the cow. Response: “Check the map. What are the sheep next to?”"),
     _gd(intro="In this problem we check the model. Does it match the map?",
         steps=["Find the cow on the map, then on the model.", "Same place? No.", "Check the sheep too.", "Swap the cow and the sheep."],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[dict(MAPG(FARM), label="Grid map: the map"), dict(MAPG(SWAP), label="Grid map: the model")],
         point="Check one thing at a time. Same animals is not enough; each must be in the same place.", say="“Is the cow in the same place?”", student="“No. The cow goes next to the tree.”",
         ell="Thumbs up for “same”, thumbs down for “not the same”.", tier2="Cover all but one animal; check one at a time.",
         watch="Saying “yes” because the same animals are there. Response: “Same animals, but are they in the same places?”"),
     _gd(intro="In this problem we build a park model from the map.",
         steps=["Name the swings, the tree and the pond.", "Choose a toy or block for each.", "Put each one in its place.", "Say: “I have made a park.”"],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}, {"k": "shapes3d", "shapes": ["cube", "cuboid", "cylinder"]}],
+        tools=[MAPG(PARK), {"k": "shapes3d", "shapes": ["cube", "cuboid", "cylinder"]}],
         point="A blue plate can stand for the pond, because a pond is water. Choose things like the map.", say="“What will you use to make the pond?”", student="“I have made a park. The tree is next to the swings.”",
         ell="Frame: “I used a ___ for the ___.”", tier2="Start with 2 things only: the tree and the pond.",
         watch="Building a random scene. Response: “Look at the map first. What goes here?”"),
@@ -200,7 +211,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the tree on the map and on the model.",
         steps=["Find the tree on the map.", "Circle it.", "Find the tree on the model.", "Circle it."],
-        tools=[{"k": "grid", "cols": 6, "rows": 4}],
+        tools=[MAPG(HOME, 6, 4)],
         point="The tree is on the map and on the model: the same thing, shown 2 ways.", ell="Frame: “The tree is next to the house.”", tier2="Give a toy tree to hold while looking.",
         tell="“Find it on both.”",
         watch="Circling only one tree. Response: “It is on the map and on the model. Find 2.”"),
@@ -212,13 +223,13 @@ for p, g in zip(L["youdo"], [
         watch="Drawing the ducks next to the house. Response: “Look at the map. Where are the ducks?”"),
     _gd(intro="In this problem we find the model that matches the map.",
         steps=["Find the sheep on the map: next to the tree.", "Look at each model.", "Find the sheep next to the tree.", "Circle that model."],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[dict(MAPG(LANE), label="Grid map: the map"), dict(MAPG(LANE_SWAP), label="Grid map: model A"), dict(MAPG(LANE), label="Grid map: model B")],
         point="★★ A good model has the same things in the same places. Check where the sheep is.", ell="Frame: “This model matches. The sheep is next to the tree.”", tier2="Check one thing at a time; cover the rest.",
         tell="“Look at where the sheep is.”",
         watch="Circling the first model because it has the same animals. Response: “Same animals. Same places?”"),
     _gd(intro="In this problem we draw the tree on the model.",
         steps=["Find the tree on the map.", "Say where it is: next to the house.", "Draw the tree next to the house on the model."],
-        tools=[{"k": "grid", "cols": 6, "rows": 4}],
+        tools=[MAPG(HOME, 6, 4)],
         point="★★★ Look at the map: what is the tree next to? Draw it in the same place.", ell="Frame: “The tree is next to the house.”", tier2="Point to the gap first: “here?” then draw.",
         tell="“Look at the map first.”",
         watch="Drawing the tree by the pond. Response: “Is the tree next to the pond on the map?”", reveals="Reads a position on the map and uses it on the model."),
@@ -226,7 +237,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the house on the map and on the model.",
         steps=["Point to the house on the map.", "Point to the house on the model.", "Say: “The house is next to the tree.”"],
-        tools=[{"k": "grid", "cols": 8, "rows": 5}],
+        tools=[MAPG(SCHOOL)],
         point="Match a thing on a map to the model and say where it is.", reveals="Matches the house on both and uses “next to”. Note who names it but cannot say where.",
         ell="Frame: “The ___ is next to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
         watch="Pointing to the tree on the model. Note it; do not correct during the exit ticket."),

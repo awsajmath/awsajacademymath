@@ -228,3 +228,55 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Teach “every 4 days”.", tier2="Allow a calendar strip to mark.",
         watch="Answering 24 or 10. Note it: re-teach with lists of 4s and 6s."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, circ, fillpics
+
+HS = lambda **k: dict(k="hundred", **k)
+MC = lambda col, **k: dict(k="multchart", col=col, **k)
+swap(L, "youdo", 2, dict(stars=1, prompt="Continue the lists. What is the first common multiple of 3 and 4? Circle it.",
+                          svg=mult_rows([3, 4], count=7, blank_from=2), work=mc(["7", "12", "24", "1"]), a="b) 12"),
+     intro="In this problem we find the first common multiple of 3 and 4.", point="★ 12 is the first number in both lists: 3 × 4 = 12 and 4 × 3 = 12.",
+     steps="1. Count in 3s. 2. Count in 4s. 3. Find the first number in both rows: 12. 4. Circle b.",
+     tell="“Look out: 7 is 3 + 4, not a multiple. Look for the first match.”", ell="Frame: “The first common multiple of 3 and 4 is ___.”",
+     tier2="Times table square rows 3 and 4.", watch="Circling 24 (a common multiple, not the first). Response: “Is 12 in both rows? It comes first.”",
+     tools=[MC(3), HS(multiples=3, window=[1, 30])])
+swap(L, "youdo", 5, dict(stars=2, prompt="Circle all the common multiples of 6 and 9.",
+                          svg=mult_rows([6, 9], count=9), work=circ(["18", "27", "36", "45", "54"]), a="18, 36, 54", wide=True),
+     intro="In this problem we circle every common multiple of 6 and 9.", point="★★ 18, 36 and 54 are in both lists; 27 and 45 are only in the 9s.",
+     steps="1. Read the 6 row. 2. Read the 9 row. 3. For each number: is it in both rows? 4. Circle every one that is.",
+     tell="“Circle ALL that fit. Check each number in both rows.”", ell="Teach “circle all”. Frame: “___ is in both lists.”",
+     tier2="Hundred square: shade the 6s, ring the 9s.", watch="Circling 27 or 45. Response: “Is 27 in the 6 row?”",
+     tools=[MC(6), HS(multiples=6, window=[1, 60])])
+L["youdo"][6]["multistep"] = True
+L["youdo"][7]["multistep"] = True
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("7 × 9 ="), "63", "7 × 9 = ___", "Times facts", "fluency", calc=True),
+        Wm(calc("4.6 × 10 ="), "46", "4.6 × 10 = ___", "Decimals", "last week", calc=True),
+        Wm(calc("24,350 + 18,775 ="), "43,125", "24,350 + 18,775 = ___", "Add", "last month", calc=True),
+        Wm(f'Circle the fraction equal to 1 half.{mc(["2/3", "3/6", "3/5"])}', "b) 3/6", "Which fraction is equal to 1 half: 2/3, 3/6 or 3/5?", "Fractions", "last term"),
+    ],
+    student_intro="In this lesson we will find common multiples: numbers in both times tables. We find the first one.",
+    warm_tier2="Multiplication chart for box 1; place value chart for box 2; grid paper for box 3; fraction strips for box 4.",
+    intros=dict(
+        prereq=["In this problem we count on in 7s.", "In this problem we decide if 24 is a multiple of 6.", "In this problem we choose factor or multiple."],
+        ido=["In this problem we find numbers that are shaded and ringed.", "In this problem we find the common multiples of 4 and 6.",
+             "In this problem we find how tall the 2 towers could be."],
+        wedo=["In this problem we sort numbers into the Venn diagram.", "In this problem we continue the lists of 5s and 7s.",
+              "In this problem we decide who is right: Jack or Rosie.", "In this problem we find the first common multiple of 6 and 8."],
+        youdo=["In this problem we ring the common multiples of 2 and 3.", "In this problem we check if 36 is a common multiple of 4 and 9.", "",
+               "In this problem we write 5 common multiples of 3 and 12.", "In this problem we sort numbers into the Venn diagram.", "",
+               "In this problem we find the tower heights between 50 cm and 100 cm.", "In this problem we find the smallest same number of hot dogs and buns."],
+        exit=["In this problem we find 3 common multiples of 4 and 8.", "In this problem we find when Nia and Kim next play on the same day."]),
+    tools=dict(
+        prereq=[[MC(7)], [MC(6, hit=[4, 6])], [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]],
+        ido=[[HS(multiples=5, window=[1, 60])], [MC(4), MC(6)], [MC(5), MC(8)]],
+        wedo=[[MC(4), MC(7)], [HS(multiples=5, window=[1, 70])], [MC(4), MC(6)], [MC(6), MC(8)]],
+        youdo=[[HS(multiples=2, window=[1, 20])], [MC(9, hit=[4, 9])], None, [MC(12)], [HS(multiples=4, window=[1, 80])], None,
+               [MC(3), MC(8)], [MC(10), MC(8)]],
+        exit=[[MC(4), MC(8)], [MC(4), MC(6)]]))
+fillpics(L, skip={("ido", 0), ("wedo", 0), ("youdo", 4)})
+L["ido"][0]["svg"] = grid100(60, shade=set(range(5, 61, 5)), ring=set(range(6, 61, 6)), cell=34, fs=16, write=True)

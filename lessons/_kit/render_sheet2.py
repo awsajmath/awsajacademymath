@@ -311,7 +311,7 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
 .qtxt { flex: none; }
 .checkrow .cell.vcell { display: flex; flex-direction: column; }
-.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: 100%; box-sizing: border-box; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: auto; align-self: stretch; box-sizing: border-box; margin-left: 0; margin-right: 0; }
 .warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
 .checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
 .checkrow .cell .vis, body[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
@@ -477,7 +477,15 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     colw = (avail - 3 * (len(texts) - 1)) / len(texts)
     f = min(cap, min((colw - (23 if len(texts) == 1 else 6)) / (max(_em(_text(t)), 2) * 1.25) for t in texts))
     rows = max(calc_rows(_text(t)) for t in texts) + (3 if len(texts) > 1 else 0)
-    band = f * 1.3 + 3 + (6 if prompt else 0)
+    lines1 = None
+    if len(texts) == 1 and f < .4 * H_:                 # a long calculation in a narrow slot: two balanced lines
+        t0 = texts[0]
+        ops = [m.start() for m in re.finditer(r'\s[+\u2212×÷-]\s', t0)]
+        if ops:
+            mid = len(t0) / 2; k = min(ops, key=lambda o: abs(o - mid))
+            lines1 = [t0[:k].strip(), t0[k:].strip()]
+            f = min(cap, (colw - 14) / (max(_em(_text(x)) for x in lines1) * 1.15))
+    band = f * 1.3 * (2 if lines1 else 1) + 3 + (6 if prompt else 0)
     if prompt: rows += 1                                            # a short command above: one more row keeps the grid share
     if any(re.search(r'\d\s*/\s*\d', _text(t)) for t in texts):   # stacked fractions: a taller band, and more grid under it
         band += f * 1.2; rows += 2
@@ -488,7 +496,8 @@ def calc_cell(text, q, num, tag='', cls='', avail=92.5, prompt=''):
     else: pr = ''
     head = f'<span class="num">{num}</span>{tag}{pr}'
     if len(texts) == 1:
-        body = (f'<div class="cband">{head}<p class="cq" style="font-size:{f:.2f}mm">{texts[0]}</p></div><div class="cgrid"></div>')
+        cq1 = ''.join(f'<p class="cq" style="font-size:{f:.2f}mm">{t}</p>' for t in (lines1 or texts))
+        body = (f'<div class="cband">{head}{cq1}</div><div class="cgrid"></div>')
     else:
         cols = ''.join(f'<div class="csub"><div class="cband"><p class="cq" style="font-size:{f:.2f}mm">{t}</p></div><div class="cgrid"></div></div>'
                        for t in texts)
@@ -677,8 +686,8 @@ def with_workspace(cell, avail=66):
 
 
 def _cell(p, n, cls='', stars=None):
-    if p.get('work') is True: p = dict(p, work='')
-    ms = is_multistep(p)
+    ms = is_multistep(p)                                   # (before work=True is cleared: it is the multi-step flag)
+    if p.get('work') is True: p = dict(p, work='', multistep=True)
     if ms:
         st = f'<span class="stars">{"★" * stars}</span>' if stars else ''
         body = _head(RS.cell(dict(p, wide=False, multistep=None), n, cls, stars))
@@ -971,7 +980,14 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
             mh = min(lo, 120)                                        # mm; never taller than 120 mm
             if mh * W / Hh > maxw: mh = maxw * Hh / W                # never wider than its space
         return svg.replace(head, head[:-1] + f' style="min-height:{mh:.1f}mm"' + '>', 1)
-    return re.sub(r'<svg\b.*?</svg>', fix, html, flags=re.S)
+    out, i = [], 0                                   # each whole picture (nested <svg> inside it are kept together)
+    while True:
+        j = html.find('<svg', i)
+        if j < 0: out.append(html[i:]); break
+        o = RH.outer_svg(html[j:])
+        if not o: out.append(html[i:]); break
+        out.append(html[i:j]); out.append(fix(re.match(r'.*', o, re.S))); i = j + len(o)
+    return ''.join(out)
 
 
 
@@ -992,6 +1008,9 @@ def _em(t):
 
 def _box_em(nd):
     return max(1.1, .56 * nd + .5)
+
+
+UNIT_WORDS = re.compile(r'\b(?:ones?|tens?|hundreds?|thousands?|minutes?|hours?|seconds?|days?|weeks?|cm|mm|km|kg|ml|dirhams?|riyals?|wholes?|halves|thirds?|quarters?|fifths?|sixths?|eighths?|tenths?|groups?|rows?|degrees?)\b', re.I)
 
 
 def _answers(cell, grade, avail, wr=.72, floor=False):
@@ -1032,7 +1051,11 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
                 u = re.sub(r'\bQR\s+(?=\d)', 'QR&nbsp;', u)
                 if long_ and len(re.findall(r'[A-Za-z]{2,}', txt)) < 3 and re.search(r'\s=\s', u):
                     # a number sentence that will not fit: the sum on one line, "= [ ]" centered on the line under it
-                    k = u.rindex(' = ') if ' = ' in u else u.rindex('= ')
+                    # break before the sign that gives the most even two lines (a box counts as its landscape width)
+                    def _w(x): return _em(_text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', x))) + len(re.findall(r'class="box', x)) * (1.5 * H_ / F + .3)
+                    cands = [m.start() for m in re.finditer(r' [=+\u2212×÷] ', u) if '<' not in u[m.start():m.start() + 3]]
+                    cands = [c for c in cands if u[:c].count('<span') == u[:c].count('</span>')] or [u.rindex(' = ') if ' = ' in u else u.rindex('= ')]
+                    k = min(cands, key=lambda c: max(_w(u[:c]), _w(u[c:])))
                     left, right = u[:k].strip(), u[k:].strip()
                     if 1.12 * _em(_text(_BOXT.sub(' ', left))) * FD > avail * .9:   # even the sum is too wide: break it at its signs
                         lw = re.sub(r'([+\u2212×÷])\s+', '\\1&nbsp;', left)
@@ -1059,7 +1082,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
             widest = max(widest, w); total += w + .8
         wordy = any('u wd"' in o for o in out)                        # a sentence with boxes (a lead line alone is not)
         digits = (bool(re.search(r'\d', _text(_BOXT.sub(' ', inner)))) and 'class="box' in inner
-                  and not re.search(r'[A-Za-z]{3,}', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner))))   # a bare number sentence (units like cm, kg allowed)
+                  and not re.search(r'[A-Za-z]{3,}', re.sub(UNIT_WORDS, ' ', re.sub(r'^\s*[A-Z][a-z]+:', '', _text(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ', inner))))))   # a bare number sentence (units, place-value words and a "Mo:" label allowed)
         FD = .5 * H_ / .725 * 1.03                                     # teacher: digits never under half the box height
         wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)

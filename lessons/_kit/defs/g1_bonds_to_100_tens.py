@@ -18,17 +18,8 @@ L = dict(
     ican="I can use bonds to 10 to find bonds to 100 in tens.",
     ccss="1.NBT.B.2, 1.NBT.C.4, K.OA.A.4",
     wrm="WRM Year 2 · Autumn Block 2 · Step 4",
-    warm_domains=["Time", "Data", "Length", "Shapes"],
-    warm=[
-        dict(low=dict(q=f'How many days are in a week?<p class="big">{SBOX} days</p>', a="7", slide="How many days are in a week? ___ days"),
-             high=dict(q=f'Tomorrow is <b>Friday</b>. What day is today?{choices(["Thursday", "Saturday"])}', a="Thursday", slide="Tomorrow is Friday. What day is today? Thursday or Saturday?")),
-        dict(low=dict(q=f'Class vote. How many ✓? {SBOX}<p class="big">✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓</p>', a="5", slide="Class vote. How many ✓? ✓ ✗ ✓ ✗ ✓ ✓ ✗ ✓"),
-             high=dict(q=f'Which has more votes, ✓ or ✗? {SBOX}<p class="big">✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗</p>', a="✗ (5 ✗, 3 ✓)", slide="Which has more votes, ✓ or ✗? ✗ ✓ ✗ ✗ ✓ ✗ ✓ ✗")),
-        dict(low=dict(q=f'Which is <b>taller</b>?{choices(["a camel", "a cat"])}', a="a camel", slide="Which is taller: a camel or a cat?"),
-             high=dict(q=f'How many cubes long? <div class="vis">{svg.pencil_cubes(7)}</div> {SBOX} cubes', a="7 cubes", slide="How many cubes long is the pencil?")),
-        dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
-             high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),
-    ],
+    warm_domains=["Add", "Money", "Place value", "10 more"],
+    warm=[],   # replaced by the 4-box spaced warm-up L["warm4"] (yb26)
     prereq=[
         dict(q=f'<p class="big">3 + {SBOX} = 10</p>', a="7", slide="3 + ___ = 10"),
         dict(q=f'<div class="vis">{rod_ones(s=12)}</div><p class="big">1 ten = {SBOX} ones</p>', a="10", slide="1 ten = ___ ones"),
@@ -49,7 +40,7 @@ L = dict(
              notes="DO: Count the red rows in tens: 70. ASK: 'How many white rows?' 3 rows: 30. SAY: '7 + 3 = 10, so 70 + 30 = 100.' All 100 beads stay."),
     ],
     wedo=[
-        dict(prompt="Write the bond to 100.", svg=hsq(5, cell=20), work=eq("{B} + {B} = 100"), a="50 + 50 = 100",
+        dict(prompt="The yellow is 50. Find the white.", svg=hsq(5, cell=20), work=eq("50 + {B} = 100"), a="50 + 50 = 100",
              notes="ASK: 'How many rows are yellow? 5 tens: 50. How many white? 50.' Partners say: 'If 5 + 5 = 10, then 50 + 50 = 100.'"),
         dict(prompt="How many more to make 100?", svg=rek(9, r=8), work=eq("90 + {B} = 100"), a="10",
              notes="ASK: 'What goes with 9 to make 10? 1. So 90 + 10 = 100.' Count the white row to check: 1 row is 10."),
@@ -73,7 +64,7 @@ L = dict(
              a="Any 3, e.g. 10 + 90, 50 + 50, 70 + 30"),
     ],
     exit=[
-        dict(wide=True, prompt="Complete.", svg=rek(4, r=8), work=eq("40 + {B} = 100") + eq("{S} tens + {S} tens = 100"), a="60 · 4 tens + 6 tens"),
+        dict(wide=True, prompt="Complete.", svg=rek(4, r=8), work=eq("40 + {B} = 100"), a="60 (4 tens + 6 tens = 10 tens)"),
         dict(wide=True, prompt="If 8 + 2 = 10, what is 80 + ___ = 100? How do you know?", work=eq("80 + {B} = 100") + lines(1),
              a="20. 8 + 2 = 10, so 8 tens + 2 tens = 10 tens = 100."),
     ],
@@ -162,3 +153,46 @@ for p, g in zip(L["exit"], [
     _gd(point="Bond to 10 to bond to 100, with a reason.", reveals="20, and a reason using 8 + 2 = 10.", ell="Allow a sentence frame: “8 + 2 = 10, so ___.”",
         tier2="Read aloud; accept a spoken reason.", watch="Writing 2. Note it for tomorrow."),
 ]): p["guide"] = g
+
+# ---------- New design (yb26): spaced warm-up, student line, intro + tools on every problem, test formats ----------
+from defs._yb26 import finish, W, big, coins_row, tf_rows  # noqa: E402
+from defs._yb22 import fix_prompts  # noqa: E402
+from lessons import BOX  # noqa: E402
+
+L["youdo"][4] = dict(stars=2, prompt="True or false? Circle.", work=tf_rows("40 + 60 = 100", "20 + 70 = 100", "50 + 50 = 100"),
+    a="True · False (20 + 80 = 100) · True", guide=_gd(intro="In this problem we decide if each bond to 100 is true or false. Tests ask it this way.",
+        steps=["Cover the 0s: 4 + 6, 2 + 7, 5 + 5.", "Is it a bond to 10?", "Yes: the tens make 100. Circle True.", "No: circle False."],
+        tools=[{"k": "hundred", "end": 100, "multiples": 10}, {"k": "rekenrek", "beads": 100, "show": 40}],
+        point="4 tens + 6 tens = 10 tens = 100, because 4 + 6 = 10.", ell="Teach “true” (it is right) and “false” (it is wrong). Thumbs up, thumbs down.",
+        tier2="Build each with tens rods: do they make 10 rods?", tell="“Look at the tens digits. Do they make 10?”",
+        watch="Circling True for 20 + 70. Response: “2 tens and 7 tens is 9 tens: 90.”"))
+fix_prompts(L)
+finish(L, "In this lesson we will use bonds to 10 to find bonds to 100. We use tens.",
+       [W(big("7 + 3 ="), "10", "7 + 3 = ___", "Add", "fluency", calc=True),
+        W(f'How much money?<div class="vis">{coins_row(3, 10, r=28)}</div><p class="big">{BOX} dirhams</p>', "30 dirhams", "How much money? 3 coins of 10 dh.", "Money", "last term"),
+        W(f'Count the tens and ones.<div class="vis">{svg.base10(3, 6)}</div><p class="frame">{BOX} tens {BOX} ones</p>', "3 tens 6 ones (36)", "Count the tens and ones.", "Place value", "last month"),
+        W(f"10 more than 46 is<p class=\"big\">{SBOX}</p>", "56", "10 more than 46 is ___", "10 more", "last week")],
+       "add, money, place value, 10 more",
+       "Read every box aloud. Let students point first. Help: a ten frame for 7 + 3; count the coins in 10s; touch each rod, then each cube; add 1 rod for 10 more.",
+       dict(prereq=["In this problem we find the bond to 10 for 3.", "In this problem we see that 1 ten is 10 ones.", "In this problem we count in tens to 100."],
+            ido=["In this problem we see 3 + 7 = 10 and 30 + 70 = 100.", "In this problem we see 1 + 9 = 10 and 10 + 90 = 100.", "In this problem we find 70 + ___ = 100."],
+            wedo=["In this problem we write the bond to 100 on the hundred square.", "In this problem we find 90 + ___ = 100.", "In this problem we find Tiny's mistake.",
+                  "In this problem we find the one that is NOT a bond to 100."],
+            youdo=["In this problem we find 60 + ___ = 100.", "In this problem we write the bonds we see.", "In this problem we use 5 + 5 to find 50 + 50.",
+                   "In this problem we fill in the missing tens.", "", "In this problem we complete a pattern.", "In this problem we check Tiny. Is 6 + 40 = 100?",
+                   "In this problem we write 3 bonds to 100."],
+            exit=["In this problem we find 40 + ___ = 100.", "In this problem we use 8 + 2 = 10 to find 80 + ___ = 100."]),
+       dict(prereq=[[{"k": "tenframe", "count": 3}], [{"k": "bundles", "tens": 1, "ones": 0}], [{"k": "hundred", "end": 100, "multiples": 10}]],
+            ido=[[{"k": "rekenrek", "beads": 100, "show": 30}], [{"k": "rekenrek", "beads": 100, "show": 10}], [{"k": "rekenrek", "beads": 100, "show": 70}]],
+            wedo=[[{"k": "hundred", "end": 100, "shade": list(range(1, 51))}], [{"k": "rekenrek", "beads": 100, "show": 90}], [{"k": "bundles", "tens": 3, "ones": 0}],
+                  [{"k": "hundred", "end": 100, "multiples": 10}]],
+            youdo=[[{"k": "rekenrek", "beads": 100, "show": 60}], [{"k": "bundles", "tens": 2, "ones": 0}], [{"k": "tenframe", "count": 5}],
+                   [{"k": "hundred", "end": 100, "multiples": 10}], None, [{"k": "hundred", "end": 100, "multiples": 10}], [{"k": "bundles", "tens": 6, "ones": 0}],
+                   [{"k": "rekenrek", "beads": 100}]],
+            exit=[[{"k": "rekenrek", "beads": 100, "show": 40}], [{"k": "bundles", "tens": 8, "ones": 0}]]))
+# rekenreks and hundred squares here are pictures to read, not to write in: off-white beads and squares (sheet sizing)
+from defs._yb26 import nowrite  # noqa: E402
+for _k in ("prereq", "ido", "wedo", "youdo", "exit"):
+    for _p in L[_k]:
+        if _p.get("svg") and ("<circle" in _p["svg"] or "hsq" or True) and 'data-write' not in _p["svg"][:80]:
+            _p["svg"] = nowrite(_p["svg"])

@@ -1,7 +1,7 @@
 """G5 · Mental calculations and estimation.
 Sources: WRM Y6 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach, true or false and its Guide D
 teaching guide (Curriculum Hub). Pictures are redrawn: a strategy card (partition, round and adjust, same
-difference, double and halve, factors), rounding number lines, and a price list in US dollars."""
+difference, double and halve, factors), rounding number lines, and a price list in Qatari riyals (QR)."""
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._g5_w09 import card, round_line, price_tag, LIST
@@ -72,18 +72,18 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Partition to add.",
              work=S("25 + 48", "20 + 40 = □ &nbsp; 5 + 8 = □", "25 + 48 = □"), a="60, 13, 73"),
-        dict(stars=1, prompt="Round and adjust: $49 + $79",
-             work=S("$50 + $80 = □", "$49 + $79 = □"), a="$130. $130 − $2 = $128."),
+        dict(stars=1, prompt="Round and adjust: QR 49 + QR 79",
+             work=S("QR 50 + QR 80 = □", "QR 49 + QR 79 = □"), a="QR 130. QR 130 − QR 2 = QR 128."),
         dict(stars=1, prompt="Round and adjust: 99 cm × 5",
              work=S("100 cm × 5 = □", "99 cm × 5 = □"), a="500 cm. 500 − 5 = 495 cm."),
-        dict(stars=2, prompt="Work out $10 − $5.99. Count on.",
-             work=S("$5.99 → $6 is □", "$6 → $10 is □", "$10 − $5.99 = □"), a="$0.01 + $4 = $4.01"),
+        dict(stars=2, prompt="Work out QR 10 − QR 5.99. Count on.",
+             work=S("QR 5.99 → QR 6 is □", "QR 6 → QR 10 is □", "QR 10 − QR 5.99 = □"), a="QR 0.01 + QR 4 = QR 4.01"),
         dict(stars=2, prompt="Estimate 720 − 290. Round to the nearest 100.",
              svg=round_line(200, 300, 10, 290, near=300, blank=True),
              work=S("720 − 290 ≈ □ − □ = □"), a="700 − 300 = 400 (exact: 430)"),
-        dict(stars=2, prompt="Estimate the total cost of all four cars.",
-             svg=price_tag([("Car A", "$2,750"), ("Car B", "$19,500"), ("Car C", "$24,999"), ("Car D", "$45,000")], title="Cars for sale"),
-             work=S("≈ □ + □ + □ + □", "≈ □"), a="$3,000 + $20,000 + $25,000 + $45,000 ≈ $93,000"),
+        dict(stars=2, prompt="Estimate the total cost of all 4 things.",
+             svg=price_tag([("Bike", "QR 2,750"), ("Boat", "QR 19,500"), ("Car", "QR 24,999"), ("Truck", "QR 45,000")], title="Prices"),
+             work=S("≈ □ + □ + □ + □", "≈ □"), a="QR 3,000 + QR 20,000 + QR 25,000 + QR 45,000 ≈ QR 93,000"),
         dict(stars=3, prompt="Choose the best method: 4 × 23 × 5",
              work=S("4 × 5 = □", "□ × 23 = □"), a="4 × 5 = 20. 20 × 23 = 460."),
         dict(stars=3, prompt="Is 29 × 59 more or less than 1,800? Explain without working it out.",
@@ -177,30 +177,30 @@ for p, g in zip(L["youdo"], [
         tell="“Tens with tens, ones with ones.”",
         ell="Frame: “20 plus 40 is 60.”", tier2="Base 10 blocks for 25 and 48.",
         watch="Writing 613. “Add 60 and 13: 73.”"),
-    _gd(point="Round up, add, then take back $2.",
-        steps="1. $49 → $50, $79 → $80. 2. $50 + $80 = $130. 3. You added $2: take $2 off.",
+    _gd(point="Round up, add, then take back QR 2.",
+        steps="1. QR 49 → QR 50, QR 79 → QR 80. 2. QR 50 + QR 80 = QR 130. 3. You added QR 2: take QR 2 off.",
         tell="“Look out: you rounded TWO numbers, so take 2 off.”",
-        ell="Teach “dollars”. Frame: “I took off ___.”", tier2="Play dollar bills.",
-        watch="Taking off $1 only. “How many did you add in total?”"),
+        ell="Teach “riyals” (QR). Frame: “I took off ___.”", tier2="Play QR notes.",
+        watch="Taking off QR 1 only. “How many did you add in total?”"),
     _gd(point="99 × 5 = 100 × 5 − 5.",
         steps="1. 100 × 5 = 500. 2. That is 5 too many. 3. 500 − 5 = 495.",
         tell="“5 lots of 1 extra: take 5 off, not 1.”",
         ell="Frame: “I took off 5 because ___.”", tier2="Draw 5 bars of 99, each 1 short of 100.",
         watch="Answering 499. “You added 1 five times.”"),
-    _gd(point="★★ Count on from $5.99 to $10.",
-        steps="1. $5.99 → $6: 1 cent. 2. $6 → $10: $4. 3. Add: $4.01.",
-        tell="“Hop to the next dollar first. Look out: 1 cent is $0.01.”",
-        ell="Teach “cent” and “change”.", tier2="Coins: give a penny, then $4.",
-        watch="Writing $5.01 or $4.99. “Count on: 1 cent, then $4.”"),
+    _gd(point="★★ Count on from QR 5.99 to QR 10.",
+        steps="1. QR 5.99 → QR 6: 1 dirham (QR 0.01). 2. QR 6 → QR 10: QR 4. 3. Add: QR 4.01.",
+        tell="“Hop to the next riyal first. Look out: 1 dirham is QR 0.01.”",
+        ell="Teach “dirham” and “change”.", tier2="Coins: give a 1 dirham coin, then QR 4 in notes.",
+        watch="Writing QR 5.01 or QR 4.99. “Count on: 1 dirham, then QR 4.”"),
     _gd(point="★★ Round each to the nearest 100, then subtract.",
         steps="1. 720 ≈ 700. 2. 290 is near 300: ring it on the line. 3. 700 − 300 = 400.",
         tell="“Ring the nearer hundred on the line first. Look at the tens digit.”",
         ell="Teach “≈” = about.", tier2="Number line with 700 and 800 marked too.",
         watch="Rounding 290 to 200. “9 tens: round up.”"),
     _gd(point="★★ Round prices to estimate a total.",
-        steps="1. Round each price to the nearest $1,000. 2. Add the round numbers.",
-        tell="“$24,999 is almost $25,000.”",
-        ell="Teach “total” = all together.", tier2="Round two cars only.",
+        steps="1. Round each price to the nearest QR 1,000. 2. Add the round numbers.",
+        tell="“QR 24,999 is almost QR 25,000.”",
+        ell="Teach “total” = all together.", tier2="Round 2 prices only first.",
         watch="Adding exact prices with errors. “Estimate: use round numbers.”"),
     _gd(point="★★★ Reorder to make × 20.",
         steps="1. Spot 4 × 5 = 20. 2. 20 × 23 = 460.",
@@ -221,3 +221,60 @@ for p, g in zip(L["exit"], [
         ell="Read it aloud. Point to “≈”.", tier2="Allow a number line.",
         watch="Exact answer only (580). Note it: re-teach “estimate means round first”."),
 ]): p["guide"] = g
+
+
+# ---------- New design (yb28, 24 Nov): spaced 4-box warm-up, intro lines, tools, landscape boxes, test formats ----------
+from defs._yb28 import upgrade28, swap, Wm, calc, fr, mc, tf_rows, fillpics
+
+NLJ = lambda a, b, jumps, **k: dict(k="numberline", **{"from": a, "to": b}, jumps=jumps, **k)
+PVT = lambda d: {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": d}
+swap(L, "youdo", 2, dict(stars=1, prompt="Is each strategy correct? Circle True or False.",
+                          work=tf_rows("99 × 5 = 500 − 5", "39 + 13 = 40 + 13 + 1", "34 − 29 = 35 − 30"),
+                          a="True. False (40 + 13 − 1: we added 1 too many). True.", wide=True),
+     intro="In this problem we check 3 strategies.", point="★ Round and adjust: if we round up, we take the extra off. Same difference: add 1 to both numbers.",
+     steps="1. Read one line. 2. What did we round? 3. Did we take the extra back off? 4. Circle True or False.",
+     tell="“Rounded up? Then take it back off: minus, not plus.”", ell="Teach True = right, False = not right. Frame: “We rounded ___ up, so we take ___ off.”",
+     tier2="Number line: 39 + 13 as 40 + 13, then hop back 1.", watch="Calling 39 + 13 = 40 + 13 + 1 true. Response: “40 is 1 more than 39. Take the 1 back off.”",
+     tools=[NLJ(35, 55, [[39, 40, "+ 1"], [40, 53, "+ 13"], [53, 52, "− 1"]])])
+swap(L, "youdo", 4, dict(stars=2, prompt="Which is the best estimate of 720 − 290? Circle it.",
+                          svg=round_line(200, 300, 10, 290, near=300, blank=True), work=mc(["300", "400", "500", "1,000"]),
+                          a="b) 400 (700 − 300; exact: 430)"),
+     intro="In this problem we choose the best estimate.", point="★★ Round each number to the nearest 100: 720 ≈ 700, 290 ≈ 300, so 700 − 300 = 400.",
+     steps="1. 720 ≈ 700. 2. 290 is near 300: ring it on the line. 3. 700 − 300 = 400. 4. Circle b.",
+     tell="“Round first. Then subtract the round numbers.”", ell="Teach “≈” = about. Frame: “720 − 290 is about ___.”",
+     tier2="Number line with 700 and 800 marked too.", watch="Circling 1,000 (added). Response: “Is it + or −? Look at the sign.”",
+     tools=[NLJ(200, 800, [[700, 400, "− 300"]], step=100, labels="all")])
+L["youdo"][5]["multistep"] = True
+L["youdo"][5]["work"] = fr("Total ≈ QR {B}")
+L["youdo"][5]["prompt"] = "Round each price to the nearest QR 1,000. Estimate the total cost of all 4 things."
+
+upgrade28(L,
+    warm4=[
+        Wm(calc("9 × 7 ="), "63", "9 × 7 = ___", "Times facts", "fluency", calc=True),
+        Wm(f'Is 51 a prime number? Circle.{mc(["Yes", "No"])}', "No (51 = 3 × 17)", "Is 51 a prime number?", "Primes", "last week"),
+        Wm(f'Round 46,280 to the nearest 1,000.{fr("{B}")}', "46,000", "Round 46,280 to the nearest 1,000.", "Rounding", "last month"),
+        Wm(calc("3/8 + 4/8 ="), "7/8", "3/8 + 4/8 = ___", "Fractions", "last term", calc=True),
+    ],
+    student_intro="In this lesson we will choose a quick way to calculate in our heads. We round to estimate and check.",
+    warm_tier2="Multiplication chart for box 1; arrays for box 2; number line for box 3; fraction strips for box 4.",
+    intros=dict(
+        prereq=["In this problem we round 39 to the nearest 10.", "In this problem we double 18.", "In this problem we add 40 and 13."],
+        ido=["In this problem we add 39 + 13 in 2 ways.", "In this problem we subtract 34 − 29 with the same difference.",
+             "In this problem we find 36 × 5 by doubling and halving."],
+        wedo=["In this problem we choose a strategy for 38 + 21.", "In this problem we find 3,001 − 2,999 in our heads.",
+              "In this problem we estimate 680 − 410.", "In this problem we find 15 × 14 with factors."],
+        youdo=["In this problem we partition to add 25 + 48.", "In this problem we round and adjust to add prices.", "",
+               "In this problem we count on to find QR 10 − QR 5.99.", "", "In this problem we estimate the total cost.",
+               "In this problem we choose the best order for 4 × 23 × 5.", "In this problem we explain if 29 × 59 is more or less than 1,800."],
+        exit=["In this problem we add 57 + 35 and say our strategy.", "In this problem we estimate 790 − 210."]),
+    tools=dict(
+        prereq=[[NLJ(30, 40, [], labels="all")], [{"k": "pvchart", "digits": "18"}], [NLJ(40, 60, [[40, 50, "+ 10"], [50, 53, "+ 3"]])]],
+        ido=[[NLJ(35, 55, [[39, 40, "+ 1"], [40, 53, "+ 13"], [53, 52, "− 1"]])], [NLJ(25, 40, [[29, 34, "+ 5"], [30, 35, "+ 5"]])],
+             [{"k": "array", "rows": 5, "cols": 36}, {"k": "multchart", "col": 5}]],
+        wedo=[[NLJ(35, 60, [[38, 58, "+ 20"], [58, 59, "+ 1"]])], [NLJ(2990, 3010, [[2999, 3000, "+ 1"], [3000, 3001, "+ 1"]])],
+              [NLJ(400, 700, [[410, 400, "≈"], [680, 700, "≈"]], step=10, labels=[400, 500, 600, 700])], [{"k": "multchart", "col": 7}]],
+        youdo=[[PVT("73")], [{"k": "coins", "bills": [50, 10, 10, 5, 1, 1, 1, 1], "price": "QR 128"}], None,
+               [NLJ(5, 10, [[5.99, 6, "+ 0.01"], [6, 10, "+ 4"]], decimals=2)], None, [PVT("93,000")],
+               [{"k": "multchart", "col": 5, "hit": [4, 5]}], [{"k": "multchart", "col": 6, "hit": [3, 6]}]],
+        exit=[[NLJ(55, 95, [[57, 87, "+ 30"], [87, 92, "+ 5"]])], [NLJ(200, 800, [[800, 600, "− 200"]], step=100, labels="all")]]))
+fillpics(L)

@@ -1,8 +1,9 @@
 """G4 · Multiplicative comparison: times as many (custom CCSS lesson #38, 4.OA.A.1).
 No White Rose step exists. Written for SPED/ELL from the standard and its Essential Element.
-Key model: comparison bar models (one bar of 1 cell, the other n cells of the same size). Money is in dollars."""
+Key model: comparison bar models (one bar of 1 cell, the other n cells of the same size). Money is Qatari riyals (QR)."""
 import svg
-from lessons import SBOX, lines, choices, yes_no, _gd
+from lessons import SBOX, lines, choices, yes_no
+from defs._yb18 import gd as _gd
 from defs._g4_fractions import row, col
 from defs._g4_problems import S, groups, BLUE, LORANGE
 from defs._w10_g4g5 import cmp_bars, times_bars, LGREEN
@@ -26,8 +27,8 @@ L = dict(
              high=dict(q=f'<p class="big">2,458 + 1,375 = {SBOX}</p>', a="3,833", slide="2,458 + 1,375 = ___")),
         dict(low=dict(q=f'<p class="frame">470 = {SBOX} hundreds {SBOX} tens</p>', a="4 hundreds 7 tens", slide="470 = ___ hundreds ___ tens"),
              high=dict(q=f'<p class="frame">6,305 = 6,000 + {SBOX} + 5</p>', a="300", slide="6,305 = 6,000 + ___ + 5")),
-        dict(low=dict(q=f'4 dimes + 3 nickels =<p class="big">{SBOX}¢</p>', a="55¢", slide="4 dimes + 3 nickels = ___¢"),
-             high=dict(q=f'A snack is 80¢. You have 2 quarters. How much more do you need?<p class="big">{SBOX}¢</p>', a="30¢", slide="A snack is 80¢. You have 2 quarters. How much more do you need? ___¢")),
+        dict(low=dict(q=f'<p class="big">QR 5 + QR 3 = {SBOX}</p>', a="QR 8", slide="QR 5 + QR 3 = ___"),
+                  high=dict(q=f'<p class="big">QR 10 − QR 4 = {SBOX}</p>', a="QR 6", slide="QR 10 − QR 4 = ___")),
     ],
     prereq=[
         dict(q=f'Look at the groups.{groups(15, 5, r=10)}<p class="frame">5 + 5 + 5 = {SBOX} × 5 = {SBOX}</p>', a="3 × 5 = 15",
@@ -65,11 +66,11 @@ L = dict(
              svg=times_bars(6, 3, "6", "18", right_b="18"),
              work=TA("18", "6") + TA("18", "3"), a="18 is 3 times as many as 6. 18 is 6 times as many as 3.",
              notes="Partner A says the bars: 3 sixes. Partner B turns it around: 6 threes. 'One equation, two sentences.'"),
-        dict(prompt="A pen costs $4. A book costs 5 times as much as the pen. How much is the book?",
-             svg=cmp_bars([dict(name="Pen", n=1, cell="$4", right="$4", fill=LORANGE),
-                           dict(name="Book", n=5, cell="$4", right="?")]),
-             work=S("b = □ × □", "The book costs $□"), a="b = 5 × 4 = 20. The book costs $20.",
-             notes="SAY: 'Times as much is for money. b stands for the book.' ASK: 'How many $4 cells?' 5. b = 5 × 4 = 20. The book costs $20."),
+        dict(prompt="A pen costs QR 4. A book costs 5 times as much as the pen. How much is the book?",
+             svg=cmp_bars([dict(name="Pen", n=1, cell="4", right="QR 4", fill=LORANGE),
+                           dict(name="Book", n=5, cell="4", right="?")]),
+             work=S("b = □ × □", "The book costs QR □"), a="b = 5 × 4 = 20. The book costs QR 20.",
+             notes="SAY: 'Times as much is for money. b stands for the book.' ASK: 'How many QR 4 cells?' 5. b = 5 × 4 = 20. The book costs QR 20."),
         dict(prompt="Which bars show “12 is 3 times as many as 4”?",
              svg=row(col(svg._svg(60, 30, '<text x="30" y="24" font-size="24" font-weight="700" text-anchor="middle" font-family="Andika, sans-serif">A</text>'),
                          times_bars(4, 3, "", "", right_s="4", right_b="12", unit=50, lw=20)),
@@ -88,10 +89,10 @@ L = dict(
              svg=times_bars(5, 3, "5", "15", right_b="15", unit=56), work=S("□ = □ × □"), a="15 = 3 × 5"),
         dict(stars=2, prompt="42 = 6 × 7. Write two sentences.",
              work=TA("42", "7") + TA("42", "6"), a="42 is 6 times as many as 7. 42 is 7 times as many as 6."),
-        dict(stars=2, prompt="Kim has $8. Joe has 4 times as much money. How much does Joe have?",
-             svg=cmp_bars([dict(name="Kim", n=1, cell="$8", right="$8", fill=LORANGE),
-                           dict(name="Joe", n=4, cell="$8", right="?")], unit=56, lw=80),
-             work=S("j = □ × □", "Joe has $□"), a="j = 4 × 8 = 32. Joe has $32."),
+        dict(stars=2, prompt="Kim has QR 8. Joe has 4 times as much money. How much does Joe have?",
+             svg=cmp_bars([dict(name="Kim", n=1, cell="8", right="QR 8", fill=LORANGE),
+                           dict(name="Joe", n=4, cell="8", right="?")], unit=56, lw=80),
+             work=S("j = □ × □", "Joe has QR □"), a="j = 4 × 8 = 32. Joe has QR 32."),
         dict(stars=2, prompt="Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
              svg=cmp_bars([dict(name="Mia", n=5, cell="", fill="white"), dict(name="Leo", n=5, cell="", fill="white")],
                           unit=50, lw=80, write=True),
@@ -179,9 +180,9 @@ for p, g in zip(L["wedo"], [
         ell="Partner A says “18 is 3 times as many as 6.” Partner B turns it around.",
         tier2="Forced choice: “18 is 3 times as many as 6, or 3 times as many as 3?”",
         watch="Writing 18 is 3 times as many as 3. “Look at the bar: 3 copies of which number?”"),
-    _gd(point="Times as much is for money: b = 5 × 4 = $20.", say="“What does b stand for?”", student="“The book costs 5 times as much as the pen.”",
-        ell="Teach “costs” and “times as much” (money). Point to the $ sign.",
-        tier2="Use play $1 bills: 5 piles of $4.", watch="Answering $9 (4 + 5). “Is it 5 more, or 5 times as much?”"),
+    _gd(point="Times as much is for money: b = 5 × 4 = QR 20.", say="“What does b stand for?”", student="“The book costs 5 times as much as the pen.”",
+        ell="Teach “costs” and “times as much” (money). Point to “QR”.",
+        tier2="Use play QR 1 notes: 5 piles of QR 4.", watch="Answering QR 9 (4 + 5). “Is it 5 more, or 5 times as much?”"),
     _gd(point="Times as many is copies, not more. A is 3 copies of 4; B is 3 more.", say="“Which big bar is made of copies of the small bar?”",
         ell="Teach “more” vs “times”. Gesture: add one block (more) vs make copies (times).",
         tier2="Build both with cubes: 4 then 4, 4, 4 (A); 4 then 4 and 3 (B).",
@@ -208,12 +209,12 @@ for p, g in zip(L["youdo"], [
         tell="“Use both numbers. Each one gets a turn as the small amount.”",
         ell="Frame both sentences; partners say them before writing.",
         tier2="Draw a quick bar for 7 with 6 copies.", watch="Writing the same sentence twice. “Swap the 6 and the 7.”"),
-    _gd(point="★★ Money: j = 4 × 8 = $32.",
-        steps="1. Kim has $8. 2. Joe has 4 copies of $8. 3. j = 4 × 8 = 32. 4. Answer: Joe has $32.",
-        tell="“Times as much money means copies of $8. Look out: do not add 4.”",
+    _gd(point="★★ Money: j = 4 × 8 = QR 32.",
+        steps="1. Kim has QR 8. 2. Joe has 4 copies of QR 8. 3. j = 4 × 8 = 32. 4. Answer: Joe has QR 32.",
+        tell="“Times as much money means copies of QR 8. Look out: do not add 4.”",
         ell="Point to “times as much”. Frame: “Joe has 4 times as much as Kim.”",
         tier2="Times table square: find 4 × 8. Or skip count 8s on the cells.",
-        watch="Answering $12 (8 + 4). “Is it 4 more dollars or 4 copies of $8?”"),
+        watch="Answering QR 12 (8 + 4). “Is it 4 more riyals or 4 copies of QR 8?”"),
     _gd(point="★★ Draw it: shade 1 cell for Mia, 3 cells for Leo; l = 3 × 7 = 21.",
         steps="1. Shade 1 cell for Mia and write 7. 2. Shade 3 cells for Leo, 7 in each. 3. l = 3 × 7 = 21.",
         tell="“Every cell is 7. Leo's bar is 3 copies.”",
@@ -243,3 +244,65 @@ for p, g in zip(L["exit"], [
         tier2="Read aloud and allow cubes or a times table square.",
         watch="Writing 9 + 4 = 13. Note it: re-teach with bars."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# Qatari money, landscape boxes, test formats (a) b) c) d), true / false) ----------
+from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, TF, BAR, MC, ARR, BOX
+
+L["youdo"][2].update(prompt="15 is 3 times as many as 5. Circle the equation.",
+                     work=mc(["15 = 3 + 5", "15 = 3 × 5", "5 = 3 × 15", "15 = 5 − 3"]), a="b) 15 = 3 × 5")
+L["youdo"][6].update(prompt="Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?",
+                     work=TF + lines(1), a="False. 3 more than 4 is 7. 12 is 3 times as many as 4.")
+
+WARM4 = [
+    Wm(big("6 × 8 ="), "48", "6 × 8 = ___", "Multiply", "fluency", calc=True),
+    Wm(f'Circle all the multiples of 5.{mc(["15", "22", "40", "54"], letters=False)}', "15 and 40", "Circle all the multiples of 5: 15, 22, 40, 54.", "Multiples", "last week"),
+    Wm(big("2,458 + 1,375 ="), "3,833", "2,458 + 1,375 = ___", "Add", "last month", calc=True),
+    Wm(f'Write the value of the 3 in 6,305.{big("{B}")}', "300", "Write the value of the 3 in 6,305.", "Place value", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we see equal groups as ×.", steps=["3 groups of 5.", "5 + 5 + 5 = 3 × 5.", "= 15."], tools=[ARR(3, 5)]),
+        dict(intro="In this problem we multiply 6 by 4.", steps=["6 × 4: 4 groups of 6.", "= 24."], tools=[MC(4)]),
+        dict(intro="In this problem we double 8.", steps=["Double means 2 times.", "2 × 8 = 16."], tools=[BAR(("8", 8), ("double", 16))]),
+    ],
+    "ido": [
+        dict(intro="In this problem Ben has 4 times as many cards as Ali.", steps=["Ali: 3 cards, 1 bar.", "Ben: 4 copies of 3.", "12 = 4 × 3.", "12 is 4 times as many as 3."], tools=[BAR(("Ali", 3), ("Ben", 12))]),
+        dict(intro="In this problem we say 35 = 5 × 7 two ways.", steps=["5 copies of 7: 35 is 5 times as many as 7.", "7 copies of 5: 35 is 7 times as many as 5."], tools=[BAR(("7", 7), ("35", 35))]),
+        dict(intro="In this problem we write a sentence as an equation.", steps=["24 is 6 times as many as 4.", "Is → =. Times as many as → ×.", "24 = 6 × 4."], tools=[BAR(("4", 4), ("24", 24))]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we write a sentence and an equation.", steps=["Blue is 5 copies of 2.", "10 is 5 times as many as 2.", "10 = 5 × 2."], tools=[BAR(("Red", 2), ("Blue", 10))]),
+        dict(intro="In this problem we write 18 = 3 × 6 two ways.", steps=["18 is 3 times as many as 6.", "18 is 6 times as many as 3."], tools=[BAR(("6", 6), ("18", 18))]),
+        dict(intro="In this problem a book costs 5 times as much as a pen.", steps=["5 copies of QR 4.", "b = 5 × 4 = 20.", "The book costs QR 20."], tools=[BAR(("Pen", 4), ("Book", 20))]),
+        dict(intro="In this problem we choose the right bars.", steps=["A: 3 copies of 4 = 12.", "B: 4 and 3 more = 7.", "A matches. 12 = 3 × 4."], tools=[BAR(("4", 4), ("12", 12))]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we write the equation for the bars.", tools=[BAR(("7", 7), ("28", 28))]),
+        dict(intro="In this problem we finish the sentence.", tools=[BAR(("5", 5), ("20", 20))]),
+        dict(intro="In this problem we choose the equation.", point="★ “Times as many” is ×, “is” is =: 15 = 3 × 5.",
+             steps="1. 15 is → 15 =. 2. 3 times as many as 5 → 3 × 5. 3. Circle b).",
+             tell="“Times means ×. Is means =.”", ell="Read each choice aloud. Point to the × sign.",
+             tier2="Bars: 1 bar of 5, then 3 copies of 5.", watch="Circling a) 15 = 3 + 5. Response: “Is 3 + 5 equal to 15?”",
+             tools=[BAR(("5", 5), ("15", 15))]),
+        dict(intro="In this problem we write two sentences for 42.", tools=[MC(7)]),
+        dict(intro="In this problem Joe has 4 times as much money.", tools=[BAR(("Kim", 8), ("Joe", 32))]),
+        dict(intro="In this problem we shade the bars.", tools=[BAR(("Mia", 7), ("Leo", 21))]),
+        dict(intro="In this problem we check Tiny's sentence.", point="★★★ 12 = 3 × 4 means 3 copies of 4, not 3 more, so it is false.",
+             steps="1. 3 more than 4 is 7. 2. 3 times as many as 4 is 12. 3. Tiny is wrong: circle False.",
+             tell="“More means add. Times as many means copies.”", ell="Frame: “It is false because 12 is ___ times as many as 4.”",
+             tier2="Cubes: build 4, then 3 copies of 4.", watch="Circling True. Response: “Is 4 + 3 equal to 12?”", tools=[BAR(("4", 4), ("12", 12))]),
+        dict(intro="In this problem we fill in both numbers for 56.", tools=[MC(8)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we write two sentences for 30.", steps=["30 is 6 times as many as 5.", "30 is 5 times as many as 6."]),
+        dict(intro="In this problem a big dog weighs 4 times as much as a puppy.", steps=["d = 4 × 9.", "d = 36 pounds."]),
+    ],
+}, WARM4, "In this lesson we will say times as many. 12 = 4 × 3 means 12 is 4 times as many as 3.",
+   "Multiplication chart for boxes 1 and 2; grid paper for box 3; place value chart for box 4.",
+   learn=dict(intro="In this part we learn 3 words: compare, times as many, equation.",
+              point="Times as many means copies of the small amount: 4 copies of 3 make 12, so 12 = 4 × 3."))
+L["youdo"][7]["work"] = f'<p class="frame">56 is {BOX} times as many as 8.</p><p class="frame">56 is {BOX} times as many as 7.</p>'
+big_boxes(L)
+done(L)

@@ -302,3 +302,7 @@ L["youdo"][1].update(prompt="26 + 10 = 36. Use the inverse.", work=eqn("36 − 1
 _p = L["youdo"].pop(2); _p["stars"] = 3; L["youdo"].insert(4, _p)   # yb23: the 56 − 23 check as the first ★★★ (page cap)
 L["guide"]["Exit"] = L["guide"]["Exit"].replace("Fact family for 32, 13, 45. Shows: all four facts from one model.",
                                                 "45 − 32 = 13 and 45 − 13 = 32. Shows: whole − part = the other part.")
+L["ido"][0]["wide"] = True
+L["ido"][1]["wide"] = True
+L["youdo"][0]["wide"] = True
+L["youdo"][3]["wide"] = True

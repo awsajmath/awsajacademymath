@@ -1156,6 +1156,17 @@
   const DIRS = ['up', 'right', 'down', 'left'];
   const DIR_ALIAS = { up: 0, north: 0, n: 0, right: 1, east: 1, e: 1, down: 2, south: 2, s: 2, left: 3, west: 3, w: 3 };
   const dirOf = (v, d) => { if (fin(num(v))) return ((Math.round(num(v) / 90) % 4) + 4) % 4; const k = DIR_ALIAS[String(v == null ? '' : v).trim().toLowerCase()]; return k == null ? d : k; };
+  // plain shapes for the grid map (drawn in a 100 box like the picture counters), and one lookup for both
+  const SHAPE_ICON = {
+    circle: c => `<circle cx="50" cy="50" r="38" fill="${c}" stroke="${INK}" stroke-width="5"/>`,
+    square: c => `<rect x="14" y="14" width="72" height="72" fill="${c}" stroke="${INK}" stroke-width="5"/>`,
+    triangle: c => `<path d="M50 10 L90 84 L10 84 Z" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`,
+    heart: c => `<path d="M50 86 C20 64 8 46 14 30 C20 14 42 12 50 30 C58 12 80 14 86 30 C92 46 80 64 50 86 Z" fill="${c}" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`,
+  };
+  // pictures drawn side-on, facing right (car) or left (fish): turned so that they face up, the way the character faces
+  const SIDE_ON = { car: -90, fish: 90 };
+  const SHAPE_COL = { circle: 'blue', square: 'red', triangle: 'green', heart: 'pink' };
+  const PIC = k => { k = String(k == null ? '' : k).toLowerCase(); return SHAPE_ICON[k] ? (c => SHAPE_ICON[k](colOf(c || SHAPE_COL[k]))) : ICON[k] ? (c => ICON[k](colOf(c || KIND_COL[k]))) : null; };
   function charSVG(kind, s, col) {
     const k = s / 100;
     if (kind === 'arrow') {
@@ -1163,7 +1174,7 @@
       return `<g transform="scale(${k})"><path d="M-16 34 L-16 -78 L-48 -78 L0 -150 L48 -78 L16 -78 L16 34 Z" fill="${c}" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>` +
         `<circle cx="0" cy="0" r="22" fill="#fff" stroke="${INK}" stroke-width="6"/><circle cx="0" cy="0" r="8" fill="${INK}"/></g>`;
     }
-    if (kind === 'bot' || !ICON[kind]) {
+    if (kind === 'bot' || (!ICON[kind] && !SHAPE_ICON[kind])) {
       // a friendly round bug, looking the way it faces (eyes and a pointed nose at the top)
       const c = col || '#2fb36b';
       return `<g transform="scale(${k})"><path d="M0 -62 L20 -40 L-20 -40 Z" fill="${ORANGE}" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
@@ -1173,9 +1184,10 @@
         `<circle cx="-16" cy="-22" r="5" fill="${INK}"/><circle cx="16" cy="-22" r="5" fill="${INK}"/>` +
         `<path d="M-12 14 q12 10 24 0" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/></g>`;
     }
-    // a picture (teddy, car, ...) with a red pointer above its head showing which way it faces
-    return `<g transform="scale(${k})"><path d="M-18 -50 L0 -74 L18 -50 Z" fill="#e5484d" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
-      `<g transform="translate(-46 -46) scale(.92)">${ICON[kind](colOf(col || KIND_COL[kind] || 'brown'))}</g></g>`;
+    // a shape: no pointer (it does not face a way); a picture (teddy, car, ...) with a red pointer above its head showing which way it faces
+    if (SHAPE_ICON[kind]) return `<g transform="scale(${k}) translate(-46 -46) scale(.92)">${PIC(kind)(col)}</g>`;
+    return `<g transform="scale(${k})"><path d="M-20 -54 L0 -82 L20 -54 Z" fill="#e5484d" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/>` +
+      `<g transform="${SIDE_ON[kind] ? `rotate(${SIDE_ON[kind]}) ` : ''}translate(-46 -46) scale(.92)">${ICON[kind](colOf(col || KIND_COL[kind] || 'brown'))}</g></g>`;
   }
   const TURN_NAME = ['no turn', 'quarter turn', 'half turn', 'three-quarter turn', 'full turn'];
   const turnName = q => q <= 4 ? TURN_NAME[q] : q % 4 === 0 ? (q / 4) + ' full turns' : q + ' quarter turns';
@@ -1317,7 +1329,8 @@
     const coordG = /^G[3-9]/.test(grade());
     const f = frame(b), st = Object.assign({ coords: coordG, char: 'bot' }, cfg, { rev: {} });
     let C, Rr, pts, cellS, bx, by, W, H, x, y, h, ang, log, hist, trail, marks, mode, busy = null, hideMoves = !!st.hide, msgT = null;
-    const coords = () => !!st.coords;
+    const coords = () => !!st.coords, noChar = () => st.char === 'none' || st.char === false, rot = () => SHAPE_ICON[st.char] ? 0 : ang;
+    let showPts = false;
     function setup() {
       const n = int(st.size, coords() ? (/^G5/.test(grade()) ? 10 : 8) : 5);
       C = clamp(int(st.cols, n), 1, 15); Rr = clamp(int(st.rows, n), 1, 15);
@@ -1332,7 +1345,9 @@
       cellS = Math.floor(Math.min(110, 680 / (coords() ? C : C), 540 / (coords() ? Rr : Rr)));
       const gw = cellS * C, gh = cellS * Rr; W = Math.max(900, gw + pad * 2 + 20); H = gh + (coords() ? 120 : 50);
       bx = (W - gw) / 2 + (coords() ? 10 : 0); by = coords() ? 56 : 25;
-      pts = { obst: pairs(st.obstacles), items: pairs(st.items || st.points), goal: pairs(st.goal)[0] || null };
+      // plot: true hides all the items (they are the points to plot); toPlot: hidden points to plot beside items that stay shown
+      const its = pairs(st.items || st.points), tp = pairs(st.toPlot);
+      pts = { obst: pairs(st.obstacles), items: st.plot ? [] : its, hidden: st.plot ? its.concat(tp) : tp, goal: pairs(st.goal)[0] || null };
       draw();
     }
     const at = (px, py) => coords() ? [bx + px * cellS, by + (Rr - py) * cellS] : [bx + (px + 0.5) * cellS, by + (Rr - 1 - py + 0.5) * cellS];
@@ -1342,8 +1357,10 @@
     const VEC = [[0, 1], [1, 0], [0, -1], [-1, 0]];
     function itemSVG(it, big) {
       const [cx, cy] = at(it[0], it[1]), lab = it[2], s = cellS * (big ? 0.8 : 0.7);
-      if (lab && ICON[String(lab).toLowerCase()]) { const k = String(lab).toLowerCase(); return `<g transform="translate(${cx - s / 2} ${cy - s / 2}) scale(${s / 100})">${ICON[k](colOf(KIND_COL[k]))}</g>`; }
+      if (lab && PIC(lab)) return `<g transform="translate(${cx - s / 2} ${cy - s / 2}) scale(${s / 100})">${PIC(lab)()}</g>`;
       if (coords()) return `<path d="M${cx - 10} ${cy - 10} L${cx + 10} ${cy + 10} M${cx + 10} ${cy - 10} L${cx - 10} ${cy + 10}" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>` + (lab ? T(cx + 14, cy - 18, String(lab), 24, '#c0392b', 'start') : '');
+      // a word (a place on a map: house, pond, school) is a card; a letter or number is a blue counter
+      if (lab && String(lab).length > 2) { const w = cellS * 0.94, hh = Math.min(cellS * 0.5, 44); return `<rect x="${cx - w / 2}" y="${cy - hh / 2}" width="${w}" height="${hh}" rx="8" fill="#fff8dc" stroke="#b8900a" stroke-width="3"/>` + T(cx, cy, String(lab), fitSize(String(lab), w, Math.min(24, hh * 0.6))); }
       return `<circle cx="${cx}" cy="${cy}" r="${s * 0.32}" fill="#3b7dd8" stroke="${INK}" stroke-width="3"/>` + (lab ? T(cx, cy, String(lab), Math.min(26, s * 0.4), '#fff') : '');
     }
     function star(cx, cy, r, fill) {
@@ -1369,15 +1386,19 @@
         for (let i = 0; i < C; i++) for (let j = 0; j < Rr; j++) g += `<rect x="${bx + i * cellS}" y="${by + j * cellS}" width="${cellS}" height="${cellS}" fill="${(i + j) % 2 ? '#eef6e8' : '#f7fbf3'}" stroke="#8fae7e" stroke-width="2"/>`;
         g += `<rect x="${bx}" y="${by}" width="${gw}" height="${gh}" fill="none" stroke="${INK}" stroke-width="4"/>`;
       }
-      // start marker
+      // start marker (none on a picture grid with no character)
       const [sx, sy] = at(st._s[0], st._s[1]), q = cellS * 0.46;
+      if (!noChar()) {
       g += coords() ? `<circle cx="${sx}" cy="${sy}" r="${q * 0.7}" fill="none" stroke="${GREEN}" stroke-width="4" stroke-dasharray="7 5"/>`
         : `<rect x="${sx - q}" y="${sy - q}" width="${q * 2}" height="${q * 2}" rx="8" fill="#c8f0d2" stroke="${GREEN}" stroke-width="3"/>`;
       g += (coords() ? T(sx + 8, sy - q * 0.95, 'Start', clamp(cellS * 0.26, 14, 18), GREEN, 'start') : T(sx, sy + q - 12, 'Start', clamp(cellS * 0.2, 12, 18), GREEN));
+      }
       pts.obst.forEach(o => { if (!inside(o[0], o[1])) return; const [ox, oy] = at(o[0], o[1]), r = cellS * 0.42; g += `<g><rect x="${ox - r}" y="${oy - r}" width="${2 * r}" height="${2 * r}" rx="8" fill="#8d8d8d" stroke="${INK}" stroke-width="3"/><path d="M${ox - r} ${oy} h${2 * r} M${ox} ${oy - r} v${r} M${ox - r / 2} ${oy} v${r} M${ox + r / 2} ${oy} v${r}" stroke="#5c5c5c" stroke-width="3"/></g>`; });
       pts.items.forEach(it => { g += itemSVG(it, true); });
+      if (showPts) pts.hidden.forEach(it => { g += itemSVG(it, true); });
+      else marks.forEach(m => { const it = pts.hidden.find(i => i[0] === m[0] && i[1] === m[1] && i[2]); if (it) { const [cx, cy] = at(m[0], m[1]); g += T(cx + 14, cy - 18, String(it[2]), 24, GREEN, 'start'); } });
       if (pts.goal) {
-        const [gx, gy] = at(pts.goal[0], pts.goal[1]), k = pts.goal[2] && ICON[String(pts.goal[2]).toLowerCase()];
+        const [gx, gy] = at(pts.goal[0], pts.goal[1]), k = pts.goal[2] && PIC(pts.goal[2]);
         g += `<g class="tk-goal">${k ? itemSVG(pts.goal, true) : star(gx, gy, cellS * 0.38, '#f5c518')}</g>`;
       }
       return g;
@@ -1398,14 +1419,14 @@
     function draw() {
       const [cx, cy] = at(x, y);
       f.view.innerHTML = svgOpen(W, H) + board() + routeSVG() + `<g class="tk-gtrail">${trailSVG()}</g>` +
-        `<g class="tk-gchar" style="transform:translate(${cx}px,${cy}px) rotate(${ang}deg)"><g class="tk-gin">${charSVG(st.char || 'bot', cellS * (coords() ? 0.85 : 0.78))}</g></g></svg>`;
+        (noChar() ? '' : `<g class="tk-gchar" style="transform:translate(${cx}px,${cy}px) rotate(${rot()}deg)"><g class="tk-gin">${charSVG(st.char || 'bot', cellS * (coords() ? 0.85 : 0.78))}</g></g>`) + '</svg>';
       readout();
     }
     function place(ms) {
-      const c = f.view.querySelector('.tk-gchar'); if (!c) return draw();
+      const c = f.view.querySelector('.tk-gchar'); if (!c) { if (!noChar()) draw(); return; }
       const [cx, cy] = at(x, y);
       c.style.transition = ms ? `transform ${ms}ms ease-in-out` : 'none';
-      c.style.transform = `translate(${cx}px,${cy}px) rotate(${ang}deg)`;
+      c.style.transform = `translate(${cx}px,${cy}px) rotate(${rot()}deg)`;
       f.view.querySelector('.tk-gtrail').innerHTML = trailSVG();
       readout();
     }
@@ -1416,6 +1437,11 @@
       return parts.map(p => p.m === 'L' ? 'turn left' : p.m === 'R' ? 'turn right' : p.m === 'f' ? p.n + ' forwards' : p.m === 'b' ? p.n + ' backwards' : p.n + ' ' + p.m).join(', ');
     }
     function readout(msg) {
+      if (noChar() && !coords()) { f.out.innerHTML = ''; return; }
+      if (noChar()) {
+        f.out.innerHTML = marks.length ? `<span>Plotted: <b class="tk-word">${marks.map(m => `(${m[0]}, ${m[1]})`).join(', ')}</b></span>` : '<span class="tk-small">Tap a point where 2 lines cross to plot it.</span>';
+        return;
+      }
       const steps = log.filter(m => m !== 'L' && m !== 'R').length, tn = log.length - steps, mt = movesText();
       const atGoal = pts.goal && pts.goal[0] === x && pts.goal[1] === y;
       let o = `<span class="tk-gmoves">Moves: ${mt ? (hideMoves ? hq(st, 'm', mt) : '<b class="tk-word">' + esc(mt) + '</b>') : '<span class="tk-small">none yet</span>'}</span>`;
@@ -1481,6 +1507,7 @@
           if (k >= 0) marks.splice(k, 1); else marks.push([tx, ty]);
           draw(); return;
         }
+        if (noChar()) return;
         const dx = tx - x, dy = ty - y;
         if (Math.abs(dx) + Math.abs(dy) === 1) stepTo(dx > 0 ? 1 : dx < 0 ? 3 : dy > 0 ? 0 : 2, 380);
       },
@@ -1492,15 +1519,22 @@
       pad.innerHTML = '';
       const B = (l, fn, cls) => { const x2 = btn(pad, l, () => { if (!busy) fn(); }); x2.className = cls; return x2; };
       if (mode === 'turns') {
-        B('↰ Turn left', () => move('L'), 'tl'); B('⬆ Forwards', () => move('f'), 'fw'); B('↱ Turn right', () => move('R'), 'tr'); B('⬇ Backwards', () => move('b'), 'bw');
+        // a track (one row or one column): no turns, only forwards and backwards
+        const track = Rr === 1 || C === 1;
+        if (!track) B('↰ Turn left', () => move('L'), 'tl');
+        B('⬆ Forwards', () => move('f'), 'fw');
+        if (!track) B('↱ Turn right', () => move('R'), 'tr');
+        B('⬇ Backwards', () => move('b'), 'bw');
       } else {
         B('↑ Up', () => move('up'), 'up'); B('← Left', () => move('left'), 'lf'); B('→ Right', () => move('right'), 'rt'); B('↓ Down', () => move('down'), 'dn');
       }
       pad.className = 'tk-gpad ' + mode;
+      pad.style.display = noChar() ? 'none' : '';
     }
     pads();
     if (st.route) btn(f.btns, '▶ Follow the route', play, 'tk-main');
-    btn(f.btns, '↶ Undo', () => { if (!busy) undo(); });
+    if (st.plot || st.toPlot) { const sb = btn(f.btns, 'Show the points', () => { showPts = !showPts; sb.textContent = showPts ? 'Hide the points' : 'Show the points'; draw(); }, 'tk-main'); }
+    btn(f.btns, '↶ Undo', () => { if (busy) return; if (noChar()) { marks.pop(); draw(); } else undo(); });
     btn(f.btns, '⟲ Start again', () => { clearTimeout(busy); busy = null; const m = mode; setup(); mode = m; pads(); readout(); });
     const mb = btn(f.btns, '', () => { mode = mode === 'turns' ? 'arrows' : 'turns'; log = []; hist = []; trail = [[x, y]]; mb.textContent = mbt(); pads(); place(0); });
     const mbt = () => mode === 'turns' ? 'Use up, down, left, right' : 'Use forwards and turns'; mb.textContent = mbt();
@@ -1509,10 +1543,11 @@
     const sp = { start: ptxt(st.start), goal: ptxt(st.goal), obstacles: ptxt(st.obstacles) };
     fields(f.row, [fld(st, 'cols', 'Across'), fld(st, 'rows', 'Up'), fld(sp, 'start', 'Start x,y', 'text'), fld(sp, 'goal', 'Goal x,y', 'text'),
       fld(sp, 'obstacles', 'Walls x,y; x,y', 'text'), fld(st, 'coords', 'Coordinates (x, y)', 'chk'),
-      fld(st, 'char', 'Picture', 'sel', [['bot', 'bug'], ['arrow', 'arrow'], ['teddy', 'teddy'], ['car', 'car'], ['fish', 'fish']])], () => {
+      fld(st, 'char', 'Picture', 'sel', [['bot', 'bug'], ['arrow', 'arrow'], ['teddy', 'teddy'], ['car', 'car'], ['fish', 'fish'], ['ball', 'ball'], ['star', 'star'], ['circle', 'circle'], ['square', 'square'], ['triangle', 'triangle'], ['heart', 'heart'], ['none', 'none']].concat(PIC(st.char) || ['bot', 'arrow', 'none'].includes(st.char) ? [] : [[st.char, st.char]]))], () => {
       st.start = sp.start; st.goal = sp.goal; st.obstacles = sp.obstacles; st.mode = null; setup(); pads(); mb.textContent = mbt();
     });
     setup(); pads(); mb.textContent = mbt();
+    if (noChar()) mb.style.display = hb.style.display = 'none';
   }
 
   const X = window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
@@ -1539,6 +1574,8 @@
     convert: ['⇄ Convert units', c => open('p-convert', 'Convert units: tap ? to show', c, convert, 120, 70)],
     turns: ['↻ Turns and directions', c => open('p-turns', 'Turns: tap a turn, or drag the arrow round', c, turns, 110, 60)],
     gridmap: ['🗺 Grid map moves', c => open('p-gridmap', 'Grid map: move with the buttons, or drag', c, gridmap, 90, 50)],
+    // the coordinate grid is the grid map with axes and no character: xmax / ymax, points [[x, y, "A"]], plot: true (points hidden; tap to plot)
+    coordgrid: ['⌗ Coordinate grid', c => { const g = c && c.k ? c : { k: 'coordgrid' }; open('p-gridmap', 'Coordinate grid: tap a point to plot it', Object.assign({ coords: true, char: 'none', cols: g.xmax != null ? g.xmax : (g.size || 10), rows: g.ymax != null ? g.ymax : (g.size || 10), items: g.points }, g), gridmap, 90, 50); }],
   });
   window.AwsajTools2 = { keys: Object.keys(X), parseRule, applyRule, dotPos, parseRoute, pairs };
 })();

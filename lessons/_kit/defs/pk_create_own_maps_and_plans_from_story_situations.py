@@ -19,9 +19,25 @@ def _sm(stops, W=620, H=300, **k):
     return story_map(stops, W, H, **k)
 
 
+def ROAD(stops, gap_at=(), rows=3):
+    """the grid map tool as this problem's route map: the stops in order along a road (the middle row), "up" stops
+    above it and "down" stops below (rows=1: all on the path); a bug starts at the first stop and Follow the route
+    walks it to the last. gap_at / None: the empty place to draw."""
+    n = len(stops)
+    st = [(s, "up") if not isinstance(s, tuple) else s for s in stops]
+    its = [[2 * i, (2 if side == "up" else 0) if rows == 3 else 0, k] for i, (k, side) in enumerate(st) if k and k != "gap" and i not in gap_at]
+    return {"k": "gridmap", "cols": 2 * n - 1, "rows": rows, "items": its, "start": [0, 1 if rows == 3 else 0], "face": "right",
+            "mode": "arrows", "route": f"{2 * n - 2} right"}
+
+
+def PATH(stops):
+    """the grid map tool as this problem's story map: the stops in order along one path (None or "gap": the place to draw)."""
+    return ROAD([{"granny": "Grandma"}.get(s, s) for s in stops], rows=1)
+
+
 L = dict(
     id="PK_Create_own_maps_and_plans_from_story_situations", warm_h=30, check_h=46,
-    tools=["grid", "numbertrack", "counters"],
+    tools=["gridmap", "grid", "numbertrack", "counters"],
     grade="PK4",
     title="Create own maps and plans from story situations",
     ican="I can make a map of a story.",
@@ -129,7 +145,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 2 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we follow a route. What do we pass first?",
         steps=["Start at the house.", "Walk a finger along the road.", "Stop at the first place: the shop."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 3, "marker": 1}],
+        tools=[ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])],
         point="A route goes in order from the start. The first thing we pass is the one nearest the start.", say="“What do you pass first? How do you know?”", ell="Frame: “First, I pass the ___.”",
         tier2="Move a toy person along the road.",
         watch="Saying the house. Response: “We start at the house. Move along the road. What do we pass?”"),
@@ -148,13 +164,13 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: story map, route, f
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we read a story map. Where is Red Riding Hood going?",
         steps=["Point to the start.", "Follow the path to the end.", "Say: “Red Riding Hood is going to Grandma's house.”"],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4}],
+        tools=[PATH(RRH)],
         point="A story map shows where a character goes. The end of the path is where Red Riding Hood is going.", say="“Where does the path end? So where is Red Riding Hood going?”", student="“Red Riding Hood is going to Grandma's house.”",
         ell="Point and say: start, end.", tier2="Put a finger at the start; slide it to the end.",
         watch="Pointing to the wolf. Response: “Red Riding Hood passes the wolf. Keep going to the end of the path.”"),
     _gd(intro="In this problem we tell the route in order.",
         steps=["Trace the path slowly.", "Stop at each place.", "Say first, next, then, finally.", "Children echo."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4}],
+        tools=[PATH(RRH)],
         point="Tell a route with order words. The order is the order we meet each place on the path.", say="“First ... next ... then ... finally ... How do you know the order?”", student="“First, the trees. Next, the ducks. Then, the wolf. Finally, Grandma's house.”",
         ell="Fingers 1, 2, 3, 4 with the order words.", tier2="Give 4 picture cards to put in order.",
         watch="Mixing the order. Response: “Follow the path with your finger. Which do we get to first?”"),
@@ -162,25 +178,25 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find what comes after the ducks.",
         steps=["Trace the path to the ducks.", "Keep going.", "Stop at the next place: the wolf."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 2}],
+        tools=[PATH(RRH)],
         point="What comes next is the next place along the path, going forward.", say="“What comes after the ducks? How do you know?”", student="“Next, the wolf.”",
         ell="Frame: “After the ducks is the ___.”", tier2="Walk a figure along a floor path with toys.",
         watch="Saying the trees. Response: “The trees come before: they are behind us. Go forward.”"),
     _gd(intro="In this problem we change the story. Red Riding Hood goes to the park.",
         steps=["Find the end of the path.", "Say: “Now the path ends at the park.”", "Draw the park in the dashed box.", "Say the new route."],
-        tools=[{"k": "grid", "cols": 8, "rows": 4}],
+        tools=[PATH(["house", "forest", "ducks", "wolf", "gap"])],
         point="A new story makes a new map. The new place goes at the end, because that is where Red Riding Hood goes now.", say="“What if Red Riding Hood goes to the park? Where does it go on the map? Why?”", student="“I followed the map. It led me to the park.”",
         ell="Frame: “It led me to the ___.”", tier2="Swap the toy house for a toy swing at the end of the floor path.",
         watch="Drawing the park at the start. Response: “Where does the path end? Red Riding Hood goes there last. Draw it there.”"),
     _gd(intro="In this problem we follow the bear hunt map.",
         steps=["Start at the grass.", "Follow the dots.", "Say each place.", "Say where it ends: the cave."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 5}],
+        tools=[PATH(HUNT)],
         point="Follow a story map to the end: the cave is where the path stops.", say="“Where does the map lead? How do you know?”", student="“I followed the map. It led me to the cave.”",
         ell="Use the actions for each place: swish, splash, squelch, stumble, tiptoe.", tier2="Walk the route on floor mats.",
         watch="Stopping at the forest. Response: “Is that the end of the path? Keep going.”"),
     _gd(intro="In this problem we make a story map with toys.",
         steps=["Lay a paper path on the floor.", "Put toys along the path.", "Walk a figure along it.", "Tell the route."],
-        tools=[{"k": "grid", "cols": 8, "rows": 4}],
+        tools=[PATH(["house", "cow", "ducks", "sheep", "school"])],
         point="A story map has a path, so we can tell the places in order.", say="“Where does your map take you? What do you pass first?”", student="“First, the cow. Next, the ducks. Finally, school.”",
         ell="Frame: “First, ___. Finally, ___.”", tier2="Use 3 toys only.",
         watch="Toys in a pile with no path. Response: “A pile has no order. Put each toy beside the path.”"),
@@ -188,25 +204,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we trace the route to Grandma's house.",
         steps=["Put your pencil at Red Riding Hood.", "Follow the dots.", "Stop at Grandma's house."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 4, "marker": 1}],
+        tools=[PATH(RRH)],
         point="Follow the path from start to end: it leads to Grandma's house.", ell="Frame: “It led me to Grandma's house.”", tier2="Trace with a finger first.",
         tell="“Stay on the path.”",
         watch="Stopping at the wolf. Response: “Is that the end? Go to the end of the path.”"),
     _gd(intro="In this problem we find where the map leads.",
         steps=["Follow the dots.", "Find the end.", "Look at the 3 pictures.", "Circle the cave."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 5}],
+        tools=[PATH(["grass", "river", "mud", "forest", None])],
         point="A story map ends where the path stops: the cave.", ell="Frame: “It led me to the cave.”", tier2="Retell the bear hunt with actions first.",
         tell="“Follow it to the end.”",
         watch="Circling the tree (the forest). Response: “The forest comes before the end. Keep going.”"),
     _gd(intro="In this problem we find what comes after the river.",
         steps=["Trace the path to the river.", "Keep going.", "Circle the next place: the mud."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 2}],
+        tools=[PATH(HUNT)],
         point="★★ After the river is the next place forward: the mud.", ell="Frame: “After the river is the mud.”", tier2="Put a counter on the river, then move it one place.",
         tell="“After means next.”",
         watch="Circling the grass. Response: “The grass is before the river. Go forward one place.”"),
     _gd(intro="In this problem we draw a new end for the route.",
         steps=["Follow the path to the dashed box.", "Choose a place.", "Draw it in the box.", "Say: “It led me to ___.”"],
-        tools=[{"k": "grid", "cols": 8, "rows": 4}],
+        tools=[PATH(["house", "palms", "ducks", "gap"])],
         point="★★★ The end of the route goes at the end of the path.", ell="Frame: “I followed the map. It led me to the ___.”", tier2="Choose from 3 picture cards: shop, park, school.",
         tell="“Draw it at the end.”",
         watch="Drawing in the middle of the path. Response: “Where does the path end? Your place goes there.”", reveals="Invents a new destination and tells the route."),
@@ -214,7 +230,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we follow a map. Where does it lead?",
         steps=["Start at the school.", "Follow the path with a finger.", "Say where it ends.", "Say one thing next to the path."],
-        tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 1}],
+        tools=[PATH(["school", "palms", "ducks", "shop", "park"])],
         point="Follow a map and describe the route in order, from start to end.", reveals="Says “It led me to the park” and names things beside the path. Note who stops early.",
         ell="Frame: “I followed the map. It led me to the ___.”", tier2="Allow pointing first, then the stem with the teacher.",
         watch="Naming the shop as the end. Note it; do not correct during the exit ticket."),

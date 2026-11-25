@@ -4,7 +4,8 @@ answers, and its Guide D teaching guide (Curriculum Hub). Numbers are kept close
 for SPED/ELL. Pictures are redrawn as svg: bar models for the word problems, an area bar for × 99 / × 101
 (× 100 then adjust), and the factor-pair steps as write-in frames."""
 import svg
-from lessons import SBOX, lines, choices, yes_no, _gd
+from lessons import SBOX, lines, choices, yes_no
+from defs._yb18 import gd as _gd
 from defs._g4_fractions import eqm, says, row, col
 from defs._g4_problems import S, bar_model, adjust_bar, BLUE, LORANGE
 
@@ -24,8 +25,8 @@ L = dict(
              high=dict(q=f'<p class="big">4/6 = {SBOX}/3</p>', a="2 (2/3)", slide="4/6 = ___/3")),
         dict(low=dict(q=f'Ali reads from 5:05 for 40 minutes. Ali stops at<p class="big">{SBOX}</p>', a="5:45", slide="Ali reads from 5:05 for 40 minutes. Ali stops at ___"),
              high=dict(q=f'Ali reads from 5:50 to 6:25. How many minutes?<p class="big">{SBOX} minutes</p>', a="35", slide="Ali reads from 5:50 to 6:25. How many minutes? ___ minutes")),
-        dict(low=dict(q=f'Is 3 quarters more than 8 dimes?{choices(["Yes", "No"])}', a="No: 75¢ is less than 80¢", slide="Is 3 quarters more than 8 dimes?"),
-             high=dict(q=f'Is 7 dimes more than 13 nickels?{choices(["Yes", "No"])}', a="Yes: 70¢ is more than 65¢", slide="Is 7 dimes more than 13 nickels?")),
+        dict(low=dict(q=f'<p class="big">QR 5 + QR 3 = {SBOX}</p>', a="QR 8", slide="QR 5 + QR 3 = ___"),
+                  high=dict(q=f'<p class="big">QR 10 − QR 4 = {SBOX}</p>', a="QR 6", slide="QR 10 − QR 4 = ___")),
         dict(low=dict(q=f'<p class="big">456 + 237 = {SBOX}</p>', a="693", slide="456 + 237 = ___"),
              high=dict(q=f'<p class="big">1,470 + 299 = {SBOX}</p>', a="1,769", slide="1,470 + 299 = ___")),
     ],
@@ -67,10 +68,10 @@ L = dict(
              svg=eqm(["121 × 12  =  121 × 3 × 4"], fs=34),
              work=S("121 × 3 = □", "□ × 4 = □"), a="121 × 3 = 363, 363 × 4 = 1,452",
              notes="ASK: 'Which factor pair of 12 can we use?' 3 × 4 (or 6 × 2). Partner A: 121 × 3 = 363. Partner B: 363 × 4 = 1,452."),
-        dict(prompt="12 children raise $85 each. 8 children raise $40 each. How much do they raise altogether?",
+        dict(prompt="12 children raise QR 85 each. 8 children raise QR 40 each. How much do they raise altogether?",
              svg=row(bar_model(["85", "…", "85"], None, "12 children", w=260), bar_model(["40", "…", "40"], None, "8 children", w=260), gap=30),
-             work=S("12 × 85 = □", "8 × 40 = □", "□ + □ = □"), a="1,020 + 320 = $1,340",
-             notes="ASK: 'How many groups? What is in each group?' Two × then +. 'First I ___, then I ___, then I added.' $1,340."),
+             work=S("12 × 85 = □", "8 × 40 = □", "□ + □ = □"), a="1,020 + 320 = QR 1,340",
+             notes="ASK: 'How many groups? What is in each group?' Two × then +. 'First I ___, then I ___, then I added.' QR 1,340."),
     ],
     youdo=[
         dict(stars=1, prompt="Work out 41 × 100. Then use it to work out 41 × 99.", svg=adjust_bar(41, 99),
@@ -173,7 +174,7 @@ for p, g in zip(L["wedo"], [
         ell="Partner A says “121 × 3 = 363”, partner B says “363 × 4 = 1,452”.",
         tier2="Give the factor pairs of 12 on a card. × 4 as double, double.",
         stuck="List the factor pairs of 12 first.", watch="Using × 3 then × 9 (3 + 9 = 12). “Multiply the factors: does 3 × 9 make 12?”"),
-    _gd(point="Two products, then add: $1,340.", say="“You found one group. What about the 8 children?”",
+    _gd(point="Two products, then add: QR 1,340.", say="“You found one group. What about the 8 children?”",
         ell="Teach “raise” = collect money and “altogether” = all together. Frame: “First I ___, then I ___, then I added.”",
         tier2="One bar for each group of children.", watch="Stopping at 1,020. “Did you find the 8 children too?”"),
 ]): p["guide"] = g
@@ -238,3 +239,75 @@ for p, g in zip(L["exit"], [
         tier2="Read aloud. Allow column addition.",
         watch="Writing 39,475 (adding 1) or 39,474 + 28. Note it: re-teach with the area bar."),
 ]): p["guide"] = g
+
+
+# ---------- Year build yb31 (24 Nov): 4-box spaced warm-up, student line, intro / steps / tools on every note,
+# Qatari money, multi-step problems with grid paper (work=True), landscape boxes, test formats (a) b) c) d),
+# true / false) ----------
+from defs._yb31 import upgrade, finish, done, big_boxes, Wm, big, mc, tf_line, ARR, MC, COL, BAR
+
+L["ido"][0].update(work=True, wide=True, svg=None)
+L["wedo"][3].update(prompt="12 children raise QR 85 each. 8 children raise QR 40 each. How much do they raise altogether?",
+                    work=True, svg=None, a="12 × 85 = 1,020. 8 × 40 = 320. 1,020 + 320 = QR 1,340.")
+L["youdo"][1].update(prompt="Find 32 × 99. Circle the answer.", work=mc(["3,199", "3,168", "3,232", "3,100"]),
+                     a="b) 3,168 (3,200 − 32)")
+L["youdo"][6].update(prompt="Is it true or false? Circle.", work=tf_line("45 × 99 = 4,500 − 1"),
+                     a="False. × 99 is × 100, then take away 1 lot of 45: 4,500 − 45 = 4,455.")
+L["youdo"][7].update(prompt="A truck goes 123 km a day for 43 days. A train goes 132 km a day for 34 days. Which goes further? How much further?",
+                     work=True, a="Truck: 123 × 43 = 5,289 km. Train: 132 × 34 = 4,488 km. The truck goes 801 km further.")
+
+WARM4 = [
+    Wm(big("7 × 8 ="), "56", "7 × 8 = ___", "Multiply", "fluency", calc=True),
+    Wm(f'Circle all the multiples of 4.{mc(["12", "18", "20", "30"], letters=False)}', "12 and 20", "Circle all the multiples of 4: 12, 18, 20, 30.", "Multiples", "last week"),
+    Wm(big("1,470 + 299 ="), "1,769", "1,470 + 299 = ___", "Add", "last month", calc=True),
+    Wm(f'Ali reads from 5:05 for 40 minutes.{big("Ali stops at {B}")}', "5:45", "Ali reads from 5:05 for 40 minutes. Ali stops at ___", "Time", "last term"),
+]
+upgrade(L, {
+    "prereq": [
+        dict(intro="In this problem we multiply by 100.", steps=["× 100: each digit moves 2 places to the left.", "35 × 100 = 3,500."], tools=[{"k": "pvchart", "n": 3500}]),
+        dict(intro="In this problem we list the factors of 12.", steps=["1 × 12.", "2 × 6.", "3 × 4.", "Write 1, 2, 3, 4, 6, 12."], tools=[ARR(3, 4)]),
+        dict(intro="In this problem we choose the operation.", steps=["12 flights, the same miles each time.", "Equal groups: ×."]),
+    ],
+    "ido": [
+        dict(intro="In this problem a plane makes 12 flights.", steps=["Split 12 into 10 and 2.", "1,497 × 10 = 14,970.", "1,497 × 2 = 2,994.", "14,970 + 2,994 = 17,964 miles."],
+             tools=[COL("×", 1497, 12)]),
+        dict(intro="In this problem we find 37 × 99.", steps=["37 × 100 = 3,700.", "99 is 1 lot less.", "3,700 − 37 = 3,663."], tools=[COL("-", 3700, 37)]),
+        dict(intro="In this problem we use a factor pair for 18.", steps=["18 = 6 × 3.", "152 × 6 = 912.", "912 × 3 = 2,736."], tools=[COL("×", 152, 6), COL("×", 912, 3)]),
+    ],
+    "wedo": [
+        dict(intro="In this problem we find 23 × 99.", steps=["23 × 100 = 2,300.", "Take away 1 lot of 23.", "2,277."], tools=[COL("-", 2300, 23)]),
+        dict(intro="In this problem we find 43 × 101.", steps=["43 × 100 = 4,300.", "Add 1 lot of 43.", "4,343."], tools=[COL("+", 4300, 43)]),
+        dict(intro="In this problem we use a factor pair for 12.", steps=["12 = 3 × 4.", "121 × 3 = 363.", "363 × 4 = 1,452."], tools=[COL("×", 121, 3)]),
+        dict(intro="In this problem children raise riyals.", point="Two equal-group parts, then add: 12 × 85 and 8 × 40.",
+             steps=["12 × 85 = 1,020.", "8 × 40 = 320.", "1,020 + 320 = QR 1,340."], tools=[COL("×", 85, 12), COL("+", 1020, 320)]),
+    ],
+    "youdo": [
+        dict(intro="In this problem we use 41 × 100 to find 41 × 99.", tools=[COL("-", 4100, 41)]),
+        dict(intro="In this problem we choose the right answer for 32 × 99.", point="★ 32 × 99 is 32 × 100, then take away 1 lot of 32: 3,168.",
+             steps="1. 32 × 100 = 3,200. 2. Take away 32. 3. 3,168. 4. Circle b).",
+             tell="“Estimate first: about 3,200. Take away 32, not 1.”", ell="Read each choice aloud. Frame: “32 × 100 is ___.”",
+             tier2="Area bar: 100 lots of 32, cross out 1 lot.",
+             watch="Circling a) 3,199 (took away 1). Response: “How many lots of 32 are too many? 1 lot of 32.”", tools=[COL("-", 3200, 32)]),
+        dict(intro="In this problem a kitchen makes dinners for 5 days.", tools=[COL("×", 134, 5)]),
+        dict(intro="In this problem we use 21 × 1,000.", tools=[COL("-", 21000, 21)]),
+        dict(intro="In this problem we use a factor pair for 8.", tools=[COL("×", 235, 2), COL("×", 470, 4)]),
+        dict(intro="In this problem we use a fact we know.", tools=[COL("+", 390, 26)]),
+        dict(intro="In this problem we check if an equation is true.", point="★★★ × 99 means take away 1 lot of 45, not 1: 4,455, so it is false.",
+             steps="1. 45 × 100 = 4,500. 2. × 99 is 1 lot of 45 less. 3. 4,500 − 45 = 4,455. 4. 4,499 is wrong: circle False.",
+             tell="“What is taken away: 1 or 1 lot of 45?”", ell="Frame: “It is false because ___.”",
+             tier2="Area bar: 100 rows of 45, cross out 1 row of 45.",
+             watch="Circling True. Response: “Count the rows we crossed out. Each row is 45.”", tools=[COL("-", 4500, 45)]),
+        dict(intro="In this problem a truck and a train travel.", tools=[COL("×", 123, 43), COL("×", 132, 34), COL("-", 5289, 4488)]),
+    ],
+    "exit": [
+        dict(intro="In this problem we find 51 × 99 quickly.", steps=["51 × 100 = 5,100.", "5,100 − 51 = 5,049."]),
+        dict(intro="In this problem we use 1,462 × 27.", steps=["28 is 1 more lot than 27.", "39,474 + 1,462 = 40,936."]),
+    ],
+}, WARM4, "In this lesson we will solve word problems with multiplication. We choose a quick way to multiply.",
+   "Multiplication chart for boxes 1 and 2; grid paper for box 3; clock for box 4.",
+   learn=dict(intro="In this part we learn 3 words: efficient, factor pair, adjust.",
+              point="Equal groups mean ×. 99 is 1 less than 100, so × 99 is × 100 take away 1 lot of the number."))
+for p in (L["wedo"][3], L["youdo"][7]):
+    p["guide"] = p["guide"].replace("$", "QR ")
+big_boxes(L)
+done(L)
